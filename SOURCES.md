@@ -44,6 +44,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-20 | @vezmenov · [PR #126](https://github.com/DenisSergeevitch/whales2human/pull/126) | [T-126](theories/current/coda-sonar.md) | [S62R](#s62r-remote-codas), [S120](#s120-dominica-pulse-intervals) · Join twelve names from [#62](https://github.com/DenisSergeevitch/whales2human/pull/62) and [#120](https://github.com/DenisSergeevitch/whales2human/pull/120). Check raw forecasts, clip coverage, clocks and sample reuse. |
 | 2026-12-20 | @vezmenov · [PR #129](https://github.com/DenisSergeevitch/whales2human/pull/129) | [T-129](theories/current/role-free.md) | [S01](#s01-dominica-dialogues), [S05](#s05-birth-encounter), [S62R](#s62r-remote-codas) · Recount [#104](https://github.com/DenisSergeevitch/whales2human/pull/104) on development views. Compare uniform starts and whole-train shifts. Use [#62](https://github.com/DenisSergeevitch/whales2human/pull/62) birth and Remote timestamps without labels. |
 | 2026-12-20 | @vezmenov · [PR #151](https://github.com/DenisSergeevitch/whales2human/pull/151) | [T-151](theories/failed/duration-before-entry.md) | [S19A](#s19a-retagged-deployment), [S04](#s04-may-recordings) · Audit linked pair availability, predict duration from earlier openings and history. Reuse T-58 views and T02 sheets. |
+| 2026-12-20 | @vezmenov · [PR #220](https://github.com/DenisSergeevitch/whales2human/pull/220) | [T02](theories/current/short-echo.md) | [S220C](#s220c-ceti-example), [S120](#s120-dominica-pulse-intervals), [S62R](#s62r-remote-codas) · Match S220C against all 276 S120 CETI22/23 names and check 33 [#62](https://github.com/DenisSergeevitch/whales2human/pull/62) WAVs. Test separated delays and planted pulses. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
 
@@ -242,6 +243,26 @@ and original timing and forecast code are included.
 ## S117A Azores audit
 
 **Alec Burslem, Marga Cerdà, Txema Brotons, Luke Rendell, Mónica A. Silva and Rui Prieto**. [Headbutting Behavior Between Sperm Whales Documented Using Unoccupied Aerial Vehicles](https://doi.org/10.1111/mms.70153), *Marine Mammal Science* (2026). Field observations, acoustic and visual annotations and synchronized film by the original team. [Supplementary deposit](https://doi.org/10.17605/OSF.IO/GUDBK), Case 1, 12 August 2020, version 1. [T-117](theories/failed/azores-turn.md) orders CODA(S) blocks from [Aco_audit_case1.csv](https://osf.io/download/y3htf/?version=1) and computes channel-zero peak ranks from [Case1.mp4](https://osf.io/download/fvwcd/?version=1). Both SHA-256 values are in the [analysis](experiments/azores_turn.py). The [visual audit](https://osf.io/download/56b7j/?version=1), SHA-256 `fdbebdd5783435a92a66c69b2ad4a3f0e144d52d6d441ff7c020679cc95a8ef6`, was inspected for context only. Located via [#113](https://github.com/DenisSergeevitch/whales2human/pull/113). No separate data license identified in the deposit metadata. Link only. No original files redistributed.
+
+## S220C CETI example
+
+**Guy Gubnitsky and Project CETI**, [Click separator, first release](https://doi.org/10.5281/zenodo.14965260)
+(4 March 2025, v1.0, deposited as GuyGuva, CC BY 4.0).
+[Release ZIP](https://zenodo.org/api/records/14965260/files/Project-CETI%2FClick-separator-v1.0.zip/content)
+SHA-256 `1fcaf0a357181d808ed292621da3ce620d834d90f3df9227dab73a2579de271b`.
+The Audio/Codas.wav member matches
+[Audio/Clicks_example.wav](https://github.com/Project-CETI/Click-separator/blob/8aee41a51bc997fde1e4ffef2fc5c815eab2639a/Audio/Clicks_example.wav),
+SHA-256 `8b097aaf1a3b674213e5e3e44f4ec9351305e60e0fc79ba5f0de5f2df63f6043`.
+The [main script](https://github.com/Project-CETI/Click-separator/blob/8aee41a51bc997fde1e4ffef2fc5c815eab2639a/Click_separator.m)
+supplies nominal receiver depth, sound speed and passband.
+See Gubnitsky, Mevorach, Tchernov and Diamant,
+[Source separation of sperm whales’ echolocation clicks](https://doi.org/10.1109/TASLPRO.2025.3602321)
+(2025). Credit the original team for the recording example and
+[S120](#s120-dominica-pulse-intervals) for separate timing annotations.
+The clip does not name individual recordists or whales.
+[T02](theories/current/short-echo.md) checks overlap and estimates
+short-delay paths in the first 85 s. No external analysis code or
+models run. No audio, source rows or plots redistributed.
 
 ## Adding credit
 

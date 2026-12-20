@@ -77,7 +77,7 @@ def compare_marks(root, t, raw):
         cross = signal.correlate(train, table, method="fft")
         counts = np.rint(cross).astype(int)
         pos = np.argmax(counts)
-        ranking.append((-counts[pos], name, 1000+pos-z[-1]))
+        ranking.append((-int(counts[pos]), name, int(1000+pos-z[-1])))
     print("top (-matches, name, offset ms)", sorted(ranking)[:5])
     score, name, offset = min(ranking)
     z = np.unique(np.rint(np.array(by_name[name])*1000).astype(int))
@@ -109,10 +109,13 @@ def compare_marks(root, t, raw):
     print("later ranking", sorted(later, reverse=True)[:3])
     print("neighbor scores", [(d, test(d, 1000, 41000)[0], test(d)[0]) for d in range(-2, 4)])
     ticks = np.unique(np.rint(np.array(by_name[name])*FS).astype(int))-155*FS
-    for lo, hi in [(1, 41), (41, 85)]:
+    for lo, hi in [(0, 1), (1, 41), (41, 85)]:
         q = ticks[(ticks >= lo*FS) & (ticks < hi*FS-2*MS)]
         err = [min(abs(t-j)) for j in q]
         samples = [np.argmax(abs(raw[j-192:j+193]))-192 for j in q]
+        for tick, e in zip(q, samples):
+            if abs(e) > 24 or tick == q[0] or tick == q[-1]:
+                print("anchor sample, signed difference", int(tick), int(e))
         print("round 155", lo, len(q), "peaks within .5ms", sum(e <= 48 for e in err),
               "raw within .25ms", sum(abs(e) <= 24 for e in samples),
               "raw median absolute samples", np.median(np.abs(samples)))
@@ -145,7 +148,7 @@ def identify(x, peaks, long=False):
             count["ratio"] += 1
         elif best-magnitude.max() < .05:
             count["rival"] += 1
-        elif any(min(abs(p-q), abs(p+lag-q)) <= MS for q in seen[sign][-100:]):
+        elif any(min(abs(p-q), abs(p+lag-q)) <= MS for q in seen[sign]):
             count["reuse"] += 1
         else:
             seen[sign].extend([p, p+lag])
@@ -203,6 +206,9 @@ def trials(rows, planted, label):
                 answers[target] = a, b
                 reason = "scored"
             break
+        if label == "inverted":
+            recent = sum(100*MS <= t-x[-1][0] <= FS for x in runs.values())
+            print("history", *b, "earlier", recent, reason)
         count[reason] += 1
     print(label, "runs", len(runs), "gates", dict(count))
     if not answers:
@@ -251,15 +257,16 @@ def path_test(x, t):
     trials(marks, matches, "injected")
 
 
-def run(path, comparison):
+def run(path, comparison, remote):
     raw, fs = sf.read(checked(path, WAV), dtype="int32")
     assert fs == FS and raw.shape == (85*FS+1,)
     raw = raw[:-1]
     x = signal.sosfilt(FILTER, raw/2**31)
     t = peaks(x)
     print("peaks", len(t))
+    if remote:
+        compare_audio(remote, raw)
     if comparison:
-        compare_audio(comparison, raw)
         compare_marks(comparison, t, raw.astype(float))
     path_test(x, t)
 
@@ -268,5 +275,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("wav", type=Path)
     parser.add_argument("--comparison", type=Path)
+    parser.add_argument("--remote", type=Path, help="directory containing Remote")
     args = parser.parse_args()
-    run(args.wav, args.comparison)
+    run(args.wav, args.comparison, args.remote)
