@@ -94,10 +94,12 @@ class Trial:
     missing: bool
     active: bool
     sound: tuple
+    wait: float | None
+    still_a: bool
 
     @property
     def y(self):
-        return int(self.target != 0)
+        return int(self.target != 0) if self.wait is None else self.wait
 
 
 def read_sound(root, clip):
@@ -129,7 +131,7 @@ def triple(peaks):
     return bool((left & right).any())
 
 
-def listen(wav, t, prev_b, a_times, b_times):
+def listen(wav, t, prev_b, a_times, b_times, repeat, rows):
     """Post-selection checks only. Do not use sound flags to fit or predict."""
     ref = level(wav, prev_b.clicks)
     ratio = level(wav, a_times) / ref if ref else float("inf")
@@ -140,10 +142,18 @@ def listen(wav, t, prev_b, a_times, b_times):
         peaks = peaks[abs(peaks-round((click-t)*RATE)) > 180]
     flags = [triple(peaks[segment[peaks] >= ref/k]) for k in (4, 2, 8)]
     shared = any(abs(a-b) <= .002 for a in a_times for b in b_times)
-    return (ref, ratio, shared, *flags)
+    available = sum(all(abs(b-a) > .003 for a in a_times) for b in b_times)
+    confirmed = 0
+    if repeat:
+        b_marks = [v for r in rows if r.role == "B" for v in r.clicks]
+        for v in repeat.clicks:
+            if (all(abs(v-b) > .003 for b in b_marks) and v*RATE < len(wav)
+                    and level(wav, [v]) >= ratio*ref/4):
+                confirmed += 1
+    return (ref, ratio, shared, *flags, available, confirmed)
 
 
-def extract(root, tables, disputed, panel, details):
+def extract(root, tables, disputed, panel, details, horizon):
     trials, counts = [], Counter()
     if panel == "dev":
         tags = set(DEV)
@@ -201,23 +211,26 @@ def extract(root, tables, disputed, panel, details):
             b_times = [v for r in entries for v in r.clicks if v <= t+1]
             active = any(v >= t+.8 for v in b_times)
             # No later observations are used to construct either forecast.
-            if wav is None and rows[-1].t < t+2:
+            if wav is None and rows[-1].t < t+horizon:
                 reason = "edge"
-            elif wav is not None and not coverage(wav, min(last_a.t, last_b.t), t+2):
+            elif wav is not None and not coverage(wav, min(last_a.t, last_b.t), t+horizon):
                 reason = "signal_gap"
             if reason:
                 counts[reason] += 1
                 if details:
                     print("unscored", clip, cue.row, reason)
                 continue
-            sound = () if wav is None else listen(wav, t, last_b, prefix, b_times)
-            target = next((r.row for r in rows if r.role == "A" and t+1 < r.t <= t+2), 0)
+            repeat = next((r for r in rows if r.role == "A" and t+1 < r.t <= t+horizon), None)
+            target = repeat.row if repeat else 0
+            wait = (repeat.t-t-1 if repeat else 7.) if horizon == 8 else None
+            sound = () if wav is None else listen(wav, t, last_b, prefix, b_times, repeat, rows)
             trials.append(Trial(day, clip, cue.row, last_a.row, last_b.row,
-                                tuple(r.row for r in entries), target, x, not entries, active, sound))
+                                tuple(r.row for r in entries), target, x, not entries, active, sound,
+                                wait, prefix[-1] >= t+.8))
     reasons = ("history", "short", "third", "already", "disputed", "B_overlap",
                "A_overlap", "edge", "signal_gap")
     assert counts["A"] == len(trials)+sum(counts[k] for k in reasons)
-    assert len({(e.clip, e.target) for e in trials if e.target}) == sum(e.y for e in trials)
+    assert len({(e.clip, e.target) for e in trials if e.target}) == sum(bool(e.target) for e in trials)
     print(panel, dict(counts), "scored", len(trials))
     return trials
 
@@ -236,6 +249,9 @@ def fit(data):
     for features in (z[:, :-1], z):
         beta = np.zeros(features.shape[1])
         penalty = np.diag([0]+[5]*(len(beta)-1))
+        if data[0].wait is not None:
+            models.append(np.linalg.solve(features.T @ features+penalty, features.T @ y))
+            continue
         for _ in range(60):
             p = expit(features @ beta)
             gradient = features.T @ (p-y) + penalty @ beta
@@ -255,45 +271,51 @@ def predict(model, data, flag=None):
     if flag is not None:
         x[:, -1] = flag
     z = np.column_stack((np.ones(len(x)), (x-mu)/sd))
-    return np.column_stack((expit(z[:, :-1] @ base), expit(z @ plus)))
+    values = np.column_stack((z[:, :-1] @ base, z @ plus))
+    return expit(values) if data[0].wait is None else values.clip(0, 7)
 
 
-def report(label, data, probabilities):
+def loss(data, predictions):
+    y = np.array([e.y for e in data])
+    diff = abs(predictions-y[:, None])
+    return diff**2 if data[0].wait is None else diff
+
+
+def average(data, errors):
+    days = np.array([e.day for e in data])
+    return np.mean([errors[days == d].mean(0) for d in sorted(set(days))], axis=0)
+
+
+def report(label, data, predictions):
     if not data:
         print(label, "no cases")
         return
     y = np.array([e.y for e in data])
     missing = np.array([e.missing for e in data])
-    errors = (probabilities-y[:, None])**2
-    weights = np.zeros(len(data))
-    days = np.array([e.day for e in data])
-    for day in np.unique(days):
-        mask = days == day
-        weights[mask] = 1/mask.sum()
-    base, plus = weights @ errors / weights.sum()
-    misses = ((probabilities >= .5) != y[:, None]).sum(0)
-    print(f"{label} n={len(y)} missing={y[missing].sum()}/{missing.sum()} "
-          f"entered={y[~missing].sum()}/{(~missing).sum()} "
-          f"Brier={base:.7f}->{plus:.7f} gain={base-plus:+.7f} misses={misses.tolist()}")
+    base, plus = average(data, loss(data, predictions))
+    if data[0].wait is None:
+        misses = ((predictions >= .5) != y[:, None]).sum(0)
+        scores = f"missing={y[missing].sum()}/{missing.sum()} entered={y[~missing].sum()}/{(~missing).sum()}"
+        metric = f"misses={misses.tolist()} Brier"
+    else:
+        scores = " ".join(f"{k}={y[m].mean():.4f}/{m.sum()}" if m.any() else f"{k}=-/0"
+                          for k, m in (("missing", missing), ("entered", ~missing)))
+        metric = f"capped={sum(not e.target for e in data)} MAE"
+    print(f"{label} n={len(y)} {scores} {metric}={base:.7f}->{plus:.7f} gain={base-plus:+.7f}")
     return base-plus
 
 
-def show(data, probabilities):
-    print("clip cue last_A last_B B_entries A_repeat prior_prompt active P0 P1 "
-          "B_level A/B shared pulse_1/4 pulse_1/2 pulse_1/8")
-    for e, (base, plus) in zip(data, probabilities):
+def show(data, predictions):
+    print("clip cue last_A last_B B_entries A_repeat prompt B_active A_active y base plus "
+          "B_level A/B shared pulse_1/4 pulse_1/2 pulse_1/8 unmasked_B supported_A")
+    for e, (base, plus) in zip(data, predictions):
         entries = ",".join(map(str, e.entries)) or "-"
         print(e.clip, e.cue, e.last_a, e.last_b, entries, e.target, int(e.x[-1]),
-              int(e.active), f"{base:.9f} {plus:.9f}",
-              " ".join(f"{v:.5f}" if i < 2 else str(int(v)) for i, v in enumerate(e.sound)))
+              int(e.active), int(e.still_a), f"{e.y:.7f} {base:.9f} {plus:.9f}",
+              *(f"{v:.5f}" if i < 2 else str(int(v)) for i, v in enumerate(e.sound)))
 
 
-def subset(name, data, probabilities, keep):
-    mask = [keep(e) for e in data]
-    report(name, [e for e, selected in zip(data, mask) if selected], probabilities[mask])
-
-
-def development(data):
+def development(data, details):
     predictions = np.zeros((len(data), 2))
     for day in sorted({e.day for e in data}):
         test = [e for e in data if e.day == day]
@@ -303,7 +325,79 @@ def development(data):
         report(day, test, p)
         print("training slope", round(model[-1][-1], 7))
     report("development", data, predictions)
-    show(data, predictions)
+    if details:
+        show(data, predictions)
     model = fit(data)
     print("frozen slope", round(model[-1][-1], 7))
     return model
+
+
+def rotate(model, data, observed):
+    blocks = defaultdict(list)
+    for i, e in enumerate(data):
+        blocks[e.clip].append(i)
+    movable = [ids for ids in blocks.values() if len({data[i].missing for i in ids}) > 1]
+    flag = np.array([e.missing for e in data])
+    rng = random.Random(0)
+    null = []
+    for _ in range(1999):
+        shifted = flag.copy()
+        for ids in blocks.values():
+            shifted[ids] = np.roll(flag[ids], rng.randrange(len(ids)))
+        b, p = average(data, loss(data, predict(model, data, shifted)))
+        null.append(b-p)
+    tail = sum(g >= observed-1e-12 for g in null)
+    print(f"movable {len(movable)}/{len(blocks)} clips {sum(map(len, movable))}/{len(data)} rows "
+          f"null gain={np.mean(null):+.7f} tail=({tail}+1)/2000={(tail+1)/2000:.4f}")
+
+
+def evaluate(model, data, label):
+    if not data:
+        print(label, "no cases")
+        return
+    p = predict(model, data)
+    gain = report(label, data, p)
+
+    def subset(name, keep):
+        mask = [keep(e) for e in data]
+        report(name, [e for e, ok in zip(data, mask) if ok], p[mask])
+
+    for day in sorted({e.day for e in data}):
+        subset(day, lambda e: e.day == day)
+    show(data, p)
+    if label != "May":
+        return
+    for clip in sorted({e.clip for e in data}):
+        subset("drop "+clip, lambda e: e.clip != clip)
+    rotate(model, data, gain)
+    subset("prior prompt", lambda e: e.x[-1])
+    subset("B not active", lambda e: not e.active)
+    subset("A not active", lambda e: not e.still_a)
+    subset("both clear", lambda e: not e.active and not e.still_a)
+    if data[0].wait is not None:
+        subset("observed return", lambda e: bool(e.target))
+    for i, k in enumerate((4, 2, 8), 3):
+        print("peak fraction 1/"+str(k))
+        for name, group in (("marked B", [e for e in data if e.entries]),
+                            ("3+ unmasked B", [e for e in data if e.sound[6] >= 3]),
+                            ("no marked B", [e for e in data if not e.entries])):
+            print(name, f"{sum(e.sound[i] for e in group)}/{len(group)}")
+        subset("omit suspect", lambda e: not (e.missing and e.sound[i]))
+    subset("B louder and no shared click", lambda e: e.sound[1] < 1 and not e.sound[2])
+    print("repeats with >=3 supported clicks", sum(e.sound[7] >= 3 for e in data),
+          "/", sum(bool(e.target) for e in data))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("root", type=Path, help="directory containing S01/ and S04/")
+    parser.add_argument("--details", action="store_true", help="include development rows and exclusions")
+    args = parser.parse_args()
+    tables, disputed = read_tables(args.root)
+    for h in (2, 8):
+        print("Horizon", h)
+        panels = [extract(args.root, tables, disputed, name, args.details, h)
+                  for name in ("dev", "May", "alternate")]
+        model = development(panels[0], args.details)
+        evaluate(model, panels[1], "May")
+        evaluate(model, panels[2], "alternate May 20 only")
