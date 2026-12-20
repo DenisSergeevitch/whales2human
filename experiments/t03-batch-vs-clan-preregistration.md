@@ -1,6 +1,6 @@
 # T03 pre-registration: annotation batch or biological clan?
 
-Local exploratory analysis registered before running the decomposition. Owner unassigned; pull request `PR #TBD (local)`. This document preserves the selected plan and the operational details needed to execute it without ambiguity. It does not introduce a new biological replication: the launch analysis already scored the W01 outcomes in S01–S05, so every result here is a sensitivity/diagnostic reanalysis of previously seen annotations.
+Exploratory analysis registered before running the decomposition. Owner @metravod; pull request [#206](https://github.com/DenisSergeevitch/whales2human/pull/206). This document preserves the selected plan and the operational details needed to execute it without ambiguity. It does not introduce a new biological replication: the launch analysis already scored the W01 outcomes in S01–S05, so every result here is a sensitivity/diagnostic reanalysis of previously seen annotations.
 
 ## Question
 

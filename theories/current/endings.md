@@ -6,7 +6,7 @@
 
 ## Registered batch-versus-clan diagnostic
 
-The frozen plan is in [experiments/t03-batch-vs-clan-preregistration.md](../../experiments/t03-batch-vs-clan-preregistration.md) (first local plan commit `69754fe`; a pre-scoring clarification commit `444437e` resolved the S02 location shorthand `JPN` to `JPN_Og` and stated the upper-tail test for nonnegative partial R²). The implementation is [experiments/t03_batch_vs_clan.py](../../experiments/t03_batch_vs_clan.py). No W01 threshold or endpoint was changed after scoring. A development run used deliberately small resampling counts only to check syntax and control totals; all inference below uses the registered 10,000 permutations and 10,000 bootstrap resamples.
+The frozen plan is in [experiments/t03-batch-vs-clan-preregistration.md](../../experiments/t03-batch-vs-clan-preregistration.md) (first plan commit `395b91e`; a pre-scoring clarification commit `48174fa` resolved the S02 location shorthand `JPN` to `JPN_Og` and stated the upper-tail test for nonnegative partial R²). The implementation is [experiments/t03_batch_vs_clan.py](../../experiments/t03_batch_vs_clan.py) (implementation commit `eac28d3`). No W01 threshold or endpoint was changed after scoring. A development run used deliberately small resampling counts only to check syntax and control totals; all inference below uses the registered 10,000 permutations and 10,000 bootstrap resamples.
 
 The acoustic rule, trigger time and matched-peer comparison are exactly those of [W01](../../discoveries/closing.md). The primary endpoints were:
 
