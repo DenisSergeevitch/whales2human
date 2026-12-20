@@ -8,7 +8,7 @@ This is the ledger for the work published here. The original researchers collect
 
 | Date | Owner and PR | Work | Sources and use |
 | --- | --- | --- | --- |
-| 2026-12-20 | @batoiodae · Draft pending | [W02 speed check](experiments/dive_measured.md) | [S01](#s01-dominica-dialogues) call times and intervals, [S06](#s06-depth-and-posture) pressure for speed and return on 45 W02 trips |
+| 2026-12-20 | @batoiodae · [#356](https://github.com/DenisSergeevitch/whales2human/pull/356) | [W02 speed check](experiments/dive_measured.md) | [S01](#s01-dominica-dialogues) call times and intervals, [S06](#s06-depth-and-posture) pressure for speed and return on 45 W02 trips |
 | 2026-12-20 | @DenisSergeevitch · launch | [W01](discoveries/closing.md), [F03](theories/failed/one-click-left.md) | [S01](#s01-dominica-dialogues)–[S05](#s05-birth-encounter) · Inter-click intervals for the ending rules |
 | 2026-12-20 | @DenisSergeevitch · launch | [W02](discoveries/dive.md), [F02](theories/failed/descent-command.md) | [S01](#s01-dominica-dialogues), [S06](#s06-depth-and-posture) · Roles, onset times, depth and pitch |
 | 2026-12-20 | @DenisSergeevitch · launch | [F04](theories/failed/dive-state.md) | [S01](#s01-dominica-dialogues), [S06](#s06-depth-and-posture) · Archived development and holdout comparison of coda type with dive state |
