@@ -103,7 +103,8 @@ def compare_marks(root, t):
 
 def run(path, comparison):
     raw, fs = sf.read(checked(path, WAV), dtype="int32")
-    assert fs == FS and raw.shape == (85*FS,)
+    assert fs == FS and raw.shape == (85*FS+1,)
+    raw = raw[:-1]
     x = signal.sosfilt(FILTER, raw/2**31)
     t = peaks(x)
     print("peaks", len(t))

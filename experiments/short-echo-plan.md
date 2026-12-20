@@ -75,3 +75,9 @@ external analysis code.
   and how many eligible histories recover planted sources.
   Recount decisive cases independently. Replay with a small
   Python program, external pinned files and no hand labeling.
+
+## Before the first overlap score
+
+The duration display rounded to 85.000 s, but the file has an
+additional sample exactly at 85 s. The size assertion failed before
+detection. Check 8,160,001 samples, then use the 85 complete seconds.
