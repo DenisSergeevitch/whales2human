@@ -1232,12 +1232,16 @@ def main():
     print(f"  positive in {positive}/{len(good)} qualified batches"
           + (f" ({positive/len(good):.1%})" if good else ""))
 
+    within_families = {"PALI", "SH", "RI"}
+    qualified_families = {family for family, _ in contrast_results if family in within_families}
     significant = defaultdict(int)
     for family, result in contrast_results:
-        if result["p"].get("Y_imm", 1) < .05 or result["p"].get("G_cliff", 1) < .05:
+        if family in within_families and (result["p"].get("Y_imm", 1) < .05 or result["p"].get("G_cliff", 1) < .05):
             significant[family] += 1
     print("\nDecision aids (not a substitute for reading the preregistered thresholds):")
-    print(f"  contrast families with at least one significant Y_imm/G_cliff shift: {sorted(significant)}")
+    print(f"  qualified within-clan contrast families: {len(qualified_families)}/3 ({sorted(qualified_families)})")
+    print(f"  qualified families with at least one significant Y_imm/G_cliff shift: {sorted(significant)}")
+    print("  The within-GAL-2013 clan contrast is reported separately and is not counted as one of the three batch-contrast families.")
     print("  S03 is descriptive only; no outcome threshold was changed after scoring.")
 
 
