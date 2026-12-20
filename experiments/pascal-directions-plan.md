@@ -183,3 +183,19 @@ presence of unresolved propagation cannot support coordinated turns.
 | `25` | `1544081436.160926032741.flac` | `1744979099690216` | `32158204` | `aa2PtHGYBoXlqIaV5wDOAg==` |
 | `25` | `1544081436.160927061742.flac` | `1744980264773073` | `27219295` | `ILkbGkQg+Fn97LEdobAY+A==` |
 | `28` | `1544044581.160928033437.flac` | `1744989846514296` | `30540746` | `8noBrQNZwBFNLGdaggmTyg==` |
+
+## After the single reserved pass
+
+Three of 18 dates, 182 scored, .106 microseconds worse. The
+81-case check saved .056 but lost to B history and shifts. Under
+the support rule the result is inconclusive. Keep that verdict.
+Check the absolute time join independently on all 21 excerpts.
+On the three contributing test dates measure whether the initial
+minute's Pm annotations lie within 3 ms of a first-channel energy
+peak, against displacements of ±0.25 and ±0.50 seconds. Use the
+middle 58 seconds to avoid crossing file edges. This checks only
+the literal filename clock. For every scored pulse compare the
+lag with a separate native-rate zero-phase 6–24 kHz waveform
+search, whole physical lag range, 1 ms template and ±25 microseconds
+tolerance, then rescore cases passing throughout. These retrospective
+checks cannot add a date or establish species or hearing.
