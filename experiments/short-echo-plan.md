@@ -81,3 +81,32 @@ external analysis code.
 The duration display rounded to 85.000 s, but the file has an
 additional sample exactly at 85 s. The size assertion failed before
 detection. Check 8,160,001 samples, then use the 85 complete seconds.
+
+## Implementation detail before path scoring
+
+The peak screen found 1,985 candidates. For suppression within
+each detector mode compare direct and inferred reflected samples
+to both samples of every earlier accepted pair. Keep the first
+candidate chronologically. At the issue time check that A had
+no newer mark through B, then take the most recent qualifying A.
+On the frozen histories require every cross-pair delay difference
+at least 1 ms. Report a counter even if there is no eligible pair.
+Keep sample precision for assignment. For the planted test use
+1 ms windowed noise pulses
+with 20 times the filtered background RMS of the first second.
+Make regular scores and planted diagnostics separate. A planted
+pulse matches within 0.5 ms at exactly the added echo delay.
+
+## Precision check after matching
+
+No exact S62R windows. Among 276 S120 names the first part picked
+CETI23-016 on sheet A (25 February 2023). At −155001 ms 23/23
+early and 52/53 later ms matched, versus at most 19 on local shifts.
+Only one later match within half a millisecond. The grid method takes
+the earliest tied offset. Keep this score. Also check the natural
+round value of −155 s against both peaks and maxima of raw absolute
+samples within ±2 ms. Count nearby maxima within 0.25 ms. Compare
+against all other names at their own best training offsets and
+report any ties of the best alignment. This diagnostic can refine
+the likely clock. It cannot provide new confirmation using the same
+later segment. One release may have supplied the other's marks.
