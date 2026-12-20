@@ -1159,24 +1159,50 @@ def main():
     print_misses(collections)
     print_gcliff_examples(pacific.eligible)
 
-    qualified = defaultdict(lambda: {"dates": set(), "matched": 0, "delta_num": 0.0})
-    for c in pacific.eligible:
-        if c.clan == MISSING_CLAN or not c.matched:
-            continue
-        q = qualified[c.batch]
-        q["dates"].add(c.date)
-        q["matched"] += 1
-        q["delta_num"] += c.delta
-    good = []
-    for batch, q in sorted(qualified.items()):
-        if len(q["dates"]) >= 3 and q["matched"] >= 10:
-            good.append((batch, q["delta_num"] / q["matched"], len(q["dates"]), q["matched"]))
+    def matched_batch_summary(calls, include_missing_clan):
+        summary = defaultdict(lambda: {"dates": set(), "matched": 0, "delta_num": 0.0})
+        for c in calls:
+            if not c.matched or (not include_missing_clan and c.clan == MISSING_CLAN):
+                continue
+            q = summary[c.batch]
+            q["dates"].add(c.date)
+            q["matched"] += 1
+            q["delta_num"] += c.delta
+        good = []
+        for batch, q in sorted(summary.items()):
+            if len(q["dates"]) >= 3 and q["matched"] >= 10:
+                good.append((batch, q["delta_num"] / q["matched"], len(q["dates"]), q["matched"]))
+        return good, summary
+
+    good, all_batch_summary = matched_batch_summary(pacific.eligible, True)
+    _, known_batch_summary = matched_batch_summary(pacific.eligible, False)
     positive = sum(x[1] > 0 for x in good)
-    print("\nQualified-batch matched-peer criterion (at least 3 dates and 10 matched forecasts):")
+    print("\nQualified-batch matched-peer criterion (at least 3 dates and 10 matched forecasts; all valid S02 rows):")
     for batch, delta, nd, nm in good:
         print(f"  {batch}: Delta_w01 {delta:+.3f} on {nm} matched forecasts across {nd} dates")
     print(f"  positive in {positive}/{len(good)} qualified batches"
           + (f" ({positive/len(good):.1%})" if good else ""))
+    print("  Count reconciliation against the known-clan factorial subset:")
+    reconciliation = []
+    for batch, q in sorted(all_batch_summary.items()):
+        known = known_batch_summary.get(batch)
+        known_dates = len(known["dates"]) if known else 0
+        known_matched = known["matched"] if known else 0
+        if len(q["dates"]) != known_dates or q["matched"] != known_matched:
+            all_delta = q["delta_num"] / q["matched"]
+            known_delta = known["delta_num"] / known_matched if known_matched else float("nan")
+            reconciliation.append((batch, q["matched"], len(q["dates"]), all_delta,
+                                   known_matched, known_dates, known_delta))
+    if reconciliation:
+        for batch, nm, nd, delta, known_nm, known_nd, known_delta in reconciliation:
+            if known_delta == delta:
+                print(f"  {batch}: all valid rows {nm} forecasts/{nd} dates vs known-clan-only "
+                      f"{known_nm} forecasts/{known_nd} dates; Delta_w01 {delta:+.3f} either way")
+            else:
+                print(f"  {batch}: all valid rows {nm} forecasts/{nd} dates Delta_w01 {delta:+.3f} vs "
+                      f"known-clan-only {known_nm} forecasts/{known_nd} dates Delta_w01 {known_delta:+.3f}")
+    else:
+        print("  no batch count changes when rows with missing clan are excluded")
 
     within_families = {"PALI", "SH", "RI"}
     qualified_families = {family for family, _ in contrast_results if family in within_families}

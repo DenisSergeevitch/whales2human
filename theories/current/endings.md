@@ -91,8 +91,10 @@ The overall matched excess hides inconsistent batch-level behavior. Only two bat
 
 | Batch | Mean `Delta_w01` | Matched forecasts | Dates with matched forecasts |
 | --- | ---: | ---: | ---: |
-| ESP-2000 | **+0.000** | 40 | 3 |
+| ESP-2000 | **+0.000** | 45 | 4 |
 | GAL-2013 | **+0.205** | 44 | 7 |
+
+The batch-level count uses all valid S02 rows because neither same-date peer matching nor `Delta_w01` requires a clan label. In ESP-2000, five matched rows from 2000-07-31 have `#N/A` in `clan_name`; restricting the tally to the known-clan factorial-decomposition population would instead give **40 matched forecasts on 3 dates**. Both counts have exactly zero mean excess, so this correction changes neither the registered thresholds nor the verdict.
 
 Only **1/2 = 50%** of qualified batches were positive, below the pre-registered 75% requirement for supporting a stable structural interpretation. In ESP-2000 every W01 forecast ended within two clicks, but comparable peers did too; in GAL-2013 the rule retained an advantage over peers.
 
@@ -112,6 +114,7 @@ The internal-tail diagnostic was also heterogeneous but underpowered. Among batc
 - S01 was restricted to the seven development dates; the spent dates from 2015-04-01 onward were not used. Eleven launch-defined near-duplicate cross-tag views were excluded before scoring.
 - S02 had 730 repeated exact `(date, gaps)` rows only when very short sequences were included; there were **0** exact duplicates among rows with at least eight gaps and **0** among eligible rows. S03 and S05 likewise had no exact duplicates at analysis length.
 - An independent recount from the source CSV reproduced 354 eligible S02 calls, 285 forecasts, remaining-click counts `[195, 66, 7, 17]`, 268 within two, the key PALI cell counts and the longest 13-click continuation.
+- A second direct recount reproduced the ESP-2000 reconciliation: **45 matched forecasts on 4 dates** using all valid S02 rows, or **40 on 3 dates** after excluding five rows on 2000-07-31 whose `clan_name` is `#N/A`; the mean matched excess is exactly zero under both counting rules.
 - The additive least-squares calculation was cross-checked against an independent dense Gram–Schmidt projection; the maximum absolute residual-sum-of-squares difference was **4.29 × 10⁻¹²**.
 
 ## Verdict and strongest limitation
