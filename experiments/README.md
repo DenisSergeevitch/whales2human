@@ -1634,3 +1634,25 @@ groups, and mean control error minus actual error. Expect 465027 and
 201364 combinations at least as good as observed, then 168719 for the
 strict Gulf repeat. The three differences in metres give source-only
 minus observed, source-only minus grouped, and grouped minus observed.
+
+## T-213 Next marked turn
+
+Use a Python 3.11+ environment with xlrd 2.0.2. Place the 27 unchanged
+[S04 launch sheets](#other-recordings) in an external directory D under
+S04 with the original filenames. Save the [S19A CSV](../SOURCES.md#s19a-retagged-deployment)
+as roles.csv directly under D. The script verifies the files.
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv -o "$D/roles.csv"
+python -I experiments/next_turn.py "$D" --rows
+```
+
+See [plan](next-turn-plan.md) and [counts](../theories/failed/next-turn.md).
+No manual labeling. Each hit gives date, recording, A and B rows (header
+counts as one), roles, delay from A end in seconds, first intervening
+role or next, first B since onset, bounded window, next from end and
+first B from end. Summary lines give codas, anchor-role opportunities,
+bounded codas and unique hit targets before any boundary filter, then
+observed / mean shifted counts. Expect 107 / 74.705 overall, 44 / 32.430
+adjacent by onset and 59 / 42.035 by end. The last lines show ranges
+when omitting one date or recording.
