@@ -91,3 +91,28 @@ assignment. The first file had many strong events separated by about
 Do not treat these as separate regular whale clicks. Use a past-only
 noise reference with the stricter screen. Preserve the shifted
 channel check. No second-minute forecast examined at this stage.
+
+## First receiver experiment, then stronger ambiguity check
+
+At f8b2ab7 there were 32 scored B returns on 18, none on 20 or
+27, and none on shifted channels. Station 18 MAE in microseconds
+for last, A quarter step, opposite, B quarter step and median of
+the last three B changes was 8.174, 8.689, 8.189, 7.461, 6.171.
+There were 1,906 ambiguous links. A pulse fitting two histories
+started a new one without terminating either candidate. The
+first lag-compatible return could then be attributed to an
+unrelated history. This version cannot resolve those links.
+
+Keep detector and predictors. In the revised primary analysis retire
+all possible parents at a tie. Use each accepted mark once. Check
+the entire active set for subpulses. Require an unambiguous link
+back to B on return. Record other possible early returns rather
+than jumping to a cleaner match. Add an alternative source check
+on histories with consistent lag sign, same polarity across paths,
+strong agreement and at least one pair of closely spaced onsets.
+An individual making ordinary clicks could still change rhythm.
+Test the full procedure on two synthetic trains and again on one
+train with a moving reflection. On pilot 20 the file has 343 Pm
+marks then none after second 50. For pilot 27 even the whole
+file gives just three candidate peaks on the first channel at the
+chosen threshold despite 1,936 Pm markers. Keep these files.
