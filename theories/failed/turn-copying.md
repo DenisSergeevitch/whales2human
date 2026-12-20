@@ -127,7 +127,7 @@ is known (Result 2). The content-free rhythm predicts *that* the partner is in
 an active exchange; it does not predict the partner's next move better than the
 shared local state already does. For this annotation table, "signal → specific
 response" is not supported; a shared schedule and shared repertoire are. This
-matches the published turn-taking observations (Schulz et al. 2008: whales
+matches the published turn-taking observations ([Schulz et al. 2008](../../SOURCES.md#s13-schulz-2008-sperm-whale-coda-interactions): whales
 respond within 2 s, often overlapping/matching) and the Sharma et al. 2024 note
 that coda duration varies smoothly within an exchange — our flat decay curve is
 exactly that smooth drift.
@@ -208,7 +208,7 @@ priority, because there a recipient's movement can be measured directly.
   and S06/S07/S08 archives are in the ledger; a pre-registered adjacency
   contrast on one of them, with role assignment independent of timing, would
   turn this exploratory negative into a testable claim.
-- **External check.** Schulz et al. 2008 reported response within 2 s and
+- **External check.** [Schulz et al. 2008](../../SOURCES.md#s13-schulz-2008-sperm-whale-coda-interactions) reported response within 2 s and
   matching/overlap — consistent with our 1.65 s median lag and shared rhythm;
   a replication on their sample with the adjacency control would discriminate
   content-matching from shared drift.
