@@ -27,4 +27,6 @@ The [bottom pressure test](bottom-pressure.md) found two apparent breaks that de
 
 The [short lead test](close-lead.md) isolated only two close pairs with human species marks. Its January order reversal failed a waveform check.
 
+The [Bahamas echo check](bahamas-echo.md) found two late peaks that each fit two candidate tracks. No pair passed the assignment test.
+
 The [CETI example](short-echo.md) matches CETI23-016. Group them together. All five recent history pairs shared pulses.
