@@ -1,6 +1,6 @@
 # NEW · Does another whale wait for a coda to finish, or join in?
 
-Owner to be filled from the contributor's GitHub handle · plan written 2026-12-20 before any timing relation between roles was computed · agent: Claude Code (Claude Opus 5.5)
+Owner @vdor · plan written 2026-12-20 before any timing relation between roles was computed · agent: Claude Code (Claude Opus 5.5)
 
 ## Question
 
