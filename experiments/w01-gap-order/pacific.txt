@@ -1,0 +1,22 @@
+pacific {'eligible': 354, 'no_later_trigger': 69, 'trigger_at_nine': 159, 'forced_success': 85, 'scored': 31, 'forced_failure': 10}
+1989-04-20: n=1; observed=1; rotation=0.50000; reversed=0; shuffle=0.50000; observed-only=1; reversed-only=0
+1989-05-02: n=2; observed=2; rotation=0.80000; reversed=0; shuffle=0.80000; observed-only=2; reversed-only=0
+2000-07-31: n=2; observed=2; rotation=1.35000; reversed=0; shuffle=1.35000; observed-only=2; reversed-only=0
+2000-08-05: n=2; observed=2; rotation=1.15000; reversed=0; shuffle=1.05000; observed-only=2; reversed-only=0
+2000-08-06: n=1; observed=1; rotation=0.75000; reversed=0; shuffle=0.75000; observed-only=1; reversed-only=0
+2007-02-09: n=1; observed=1; rotation=0.60000; reversed=0; shuffle=0.60000; observed-only=1; reversed-only=0
+2007-10-11: n=4; observed=4; rotation=1.35934; reversed=0; shuffle=1.25934; observed-only=4; reversed-only=0
+2007-10-15: n=2; observed=2; rotation=0.32828; reversed=0; shuffle=0.29234; observed-only=2; reversed-only=0
+2008-09-20: n=1; observed=1; rotation=0.06667; reversed=0; shuffle=0.00220; observed-only=1; reversed-only=0
+2008-09-23: n=2; observed=2; rotation=0.53571; reversed=0; shuffle=0.39286; observed-only=2; reversed-only=0
+2008-09-24: n=2; observed=2; rotation=0.87273; reversed=0; shuffle=0.87273; observed-only=2; reversed-only=0
+2008-09-25: n=2; observed=2; rotation=0.54286; reversed=0; shuffle=0.33297; observed-only=2; reversed-only=0
+2013-02-07: n=1; observed=1; rotation=0.40000; reversed=0; shuffle=0.30000; observed-only=1; reversed-only=0
+2013-02-11: n=3; observed=3; rotation=1.62500; reversed=0; shuffle=1.62500; observed-only=3; reversed-only=0
+2013-02-12: n=1; observed=1; rotation=0.22222; reversed=0; shuffle=0.08333; observed-only=1; reversed-only=0
+2013-02-15: n=1; observed=1; rotation=0.75000; reversed=0; shuffle=0.75000; observed-only=1; reversed-only=0
+2013-05-22: n=1; observed=1; rotation=0.50000; reversed=0; shuffle=0.50000; observed-only=1; reversed-only=0
+2014-05-16: n=2; observed=2; rotation=1.50000; reversed=0; shuffle=1.50000; observed-only=2; reversed-only=0
+pooled: n=31; observed=31; rotation=13.85281; reversed=0; shuffle=12.96076; observed-only=31; reversed-only=0
+equal-date rates: observed 100.00%; rotation 45.61%; reversed 0.00%; shuffle 42.43%
+without 2007-10-11: n=27; observed=27; rotation=12.49347; reversed=0; shuffle=11.70142; observed-only=27; reversed-only=0
