@@ -1,4 +1,7 @@
-"""T-60. Does a change inside incoming clicks predict a larger turn?"""
+"""T-60. Does a change inside incoming clicks predict a larger net turn?
+
+See net-turn-plan.md for the original rule and the order of the checks.
+"""
 import argparse
 import csv
 import hashlib
@@ -120,7 +123,7 @@ class Event:
     changed: int
     prior: float
     suspect: bool
-    features: list
+    features: list  # movement, counts, lag, role switch, then four opening gaps
     angle: float
 
 
@@ -177,13 +180,17 @@ def wearer(tag):
     return "sw078a" if tag == "sw085a" else tag
 
 
-def rotate(events):
+def runs_of(events):
     runs = []
     for e in events:
         if not runs or e.tag != runs[-1][-1].tag or e.tick - runs[-1][-1].tick > 600:
             runs.append([])
         runs[-1].append(e)
-    return [run[i - 1].changed for run in runs for i in range(len(run))]
+    return runs
+
+
+def rotate(events):
+    return [run[i - 1].changed for run in runs_of(events) for i in range(len(run))]
 
 
 def fit(x, y, train, test):
@@ -240,7 +247,7 @@ def score(label, events, pred, detail=False):
         print("Wearer groups with both labels",
               sum(len({e.changed for e in events if wearer(e.tag) == w}) == 2 for w in by_group))
     if detail:
-        mae = np.mean([np.sqrt(err[tags == t]).mean(axis=0) for t in set(tags)], axis=0)
+        mae = np.mean([np.sqrt(err[tags == t]).mean(axis=0) for t in dict.fromkeys(tags)], axis=0)
         print("Date-mean absolute errors", *(f"{x:.6f}" for x in mae))
         print("Lower / higher / same error", (err[:, 1] < err[:, 0]).sum(),
               (err[:, 1] > err[:, 0]).sum(), (err[:, 1] == err[:, 0]).sum())
@@ -251,9 +258,30 @@ def score(label, events, pred, detail=False):
                       *(f"{mean(getattr(e, k) for e in group):.4f}" for k in ("prior", "angle")))
 
 
+def influence(events, pred):
+    """Post-score sensitivity on the one transfer date. Never change the fitted models."""
+    loss = (pred[:, :2] - np.array([e.angle for e in events])[:, None]) ** 2
+
+    def omitted(indices):
+        a, b = np.delete(loss, indices, axis=0).mean(axis=0)
+        return 100 * (1 - b / a)
+
+    start = 0
+    for run in runs_of(events):
+        end = start + len(run)
+        gain = omitted(slice(start, end))
+        print(f"Omit run {run[0].row}-{run[-1].row} ({len(run)}) gain {gain:+.4f}%")
+        start = end
+    gains = [omitted(i) for i in range(len(events))]
+    best = int(np.argmax(gains))
+    print(f"Best single omission {events[best].row} gain {gains[best]:+.4f}%")
+
+
 def report(dev, transfer, show):
     events = dev if transfer is None else transfer
     pred = forecast(dev, transfer)
+    print("Distinct openings", len({r for e in events for r in (e.old, e.row)}),
+          "runs", len(runs_of(events)))
     score("Development" if transfer is None else "Transfer", events, pred, True)
     print("Labels altered by rotation", sum(e.changed != v for e, v in zip(events, rotate(events))))
     for label, keep in [("Quiet before onset", lambda e: e.prior <= 5),
@@ -266,6 +294,8 @@ def report(dev, transfer, show):
     largest = Counter(e.tag for e in dev).most_common(1)[0][0]
     rest = [e for e in dev if e.tag != largest]
     score(f"Refit without {largest}", rest if transfer is None else events, forecast(rest, transfer))
+    if transfer is not None:
+        influence(events, pred)
     if show:
         print("tag old row tick change prior_deg other_tag actual base pulse rotation base_SE pulse_SE")
         for e, (base, pulse, rot) in zip(events, pred):
