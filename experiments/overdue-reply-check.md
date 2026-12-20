@@ -41,3 +41,21 @@ call's median peak, with ±2 ms tolerance and excluding marks within 3 ms
 of B. This is a check on marked events only. The same predeclared 25–400 ms
 triple rule tests unlabelled pulses. Record any disagreement. Use a second
 implementation for both outcomes and scores before claiming a result.
+
+## After the two transfer scores, before checking the intervening audio
+
+At 4dd9de6 there were 5/40 repeats after no marked entry versus 0/28
+after an entry. Brier 0.0601621 → 0.0601931. The capped wait lost
+0.0419627 s. All five repeats came from 140b/25. The quarter-level
+screen found 12/28 positive windows (4/6 with three unmasked B marks),
+flagged 143a/3 cues 16 and 18 and supported only four of the five repeats.
+The five cue/target row pairs and 2 s and 8 s tables are now known.
+
+Check a narrower reading of the raw counts: did B stay unmarked all
+the way to each repeat? Report the first subsequent B onset relative
+to cue, forecast and repeat. Any intervening entry contradicts uninterrupted
+absence in that example. Report same-role overlap and whether A was already
+clicking after the one-second deadline. Inspect the sounds at these marks
+and both flagged no-entry windows. Compare with local offsets away from
+the marks. Do not change the planned events, models or score. This is
+a retrospective timing and source audit, not a new prediction.
