@@ -5,8 +5,9 @@ import hashlib
 import random
 from collections import Counter, defaultdict
 from dataclasses import dataclass
-from itertools import accumulate, combinations
+from itertools import accumulate, combinations, pairwise
 from pathlib import Path
+from typing import NamedTuple
 
 import numpy as np
 import soundfile as sf
@@ -81,6 +82,17 @@ def read_tables(root):
     return tables, disputed
 
 
+class Sound(NamedTuple):
+    reference: float
+    ratio: float
+    shared: bool
+    quarter: bool
+    half: bool
+    eighth: bool
+    unmasked: int
+    supported: int
+
+
 @dataclass
 class Trial:
     day: str
@@ -93,7 +105,7 @@ class Trial:
     x: tuple
     missing: bool
     active: bool
-    sound: tuple
+    sound: Sound | None
     wait: float | None
     still_a: bool
 
@@ -134,7 +146,9 @@ def triple(peaks):
 def listen(wav, t, prev_b, a_times, b_times, repeat, rows):
     """Post-selection checks only. Do not use sound flags to fit or predict."""
     ref = level(wav, prev_b.clicks)
-    ratio = level(wav, a_times) / ref if ref else float("inf")
+    if ref <= 0:
+        raise ValueError("No reference peak")
+    ratio = level(wav, a_times) / ref
     start = round(t*RATE)
     segment = wav[start:start+RATE+1]
     peaks, _ = find_peaks(segment, height=ref/8)
@@ -150,7 +164,7 @@ def listen(wav, t, prev_b, a_times, b_times, repeat, rows):
             if (all(abs(v-b) > .003 for b in b_marks) and v*RATE < len(wav)
                     and level(wav, [v]) >= ratio*ref/4):
                 confirmed += 1
-    return (ref, ratio, shared, *flags, available, confirmed)
+    return Sound(ref, ratio, shared, *flags, available, confirmed)
 
 
 def extract(root, tables, disputed, panel, details, horizon):
@@ -223,7 +237,7 @@ def extract(root, tables, disputed, panel, details, horizon):
             repeat = next((r for r in rows if r.role == "A" and t+1 < r.t <= t+horizon), None)
             target = repeat.row if repeat else 0
             wait = (repeat.t-t-1 if repeat else 7.) if horizon == 8 else None
-            sound = () if wav is None else listen(wav, t, last_b, prefix, b_times, repeat, rows)
+            sound = None if wav is None else listen(wav, t, last_b, prefix, b_times, repeat, rows)
             trials.append(Trial(day, clip, cue.row, last_a.row, last_b.row,
                                 tuple(r.row for r in entries), target, x, not entries, active, sound,
                                 wait, prefix[-1] >= t+.8))
@@ -312,7 +326,7 @@ def show(data, predictions):
         entries = ",".join(map(str, e.entries)) or "-"
         print(e.clip, e.cue, e.last_a, e.last_b, entries, e.target, int(e.x[-1]),
               int(e.active), int(e.still_a), f"{e.y:.7f} {base:.9f} {plus:.9f}",
-              *(f"{v:.5f}" if i < 2 else str(int(v)) for i, v in enumerate(e.sound)))
+              *(f"{v:.5f}" if i < 2 else str(int(v)) for i, v in enumerate(e.sound or ())))
 
 
 def development(data, details):
@@ -379,13 +393,81 @@ def evaluate(model, data, label):
     for i, k in enumerate((4, 2, 8), 3):
         print("peak fraction 1/"+str(k))
         for name, group in (("marked B", [e for e in data if e.entries]),
-                            ("3+ unmasked B", [e for e in data if e.sound[6] >= 3]),
+                            ("3+ unmasked B", [e for e in data if e.sound.unmasked >= 3]),
                             ("no marked B", [e for e in data if not e.entries])):
             print(name, f"{sum(e.sound[i] for e in group)}/{len(group)}")
         subset("omit suspect", lambda e: not (e.missing and e.sound[i]))
-    subset("B louder and no shared click", lambda e: e.sound[1] < 1 and not e.sound[2])
-    print("repeats with >=3 supported clicks", sum(e.sound[7] >= 3 for e in data),
+    subset("B louder and no shared click", lambda e: e.sound.ratio < 1 and not e.sound.shared)
+    print("repeats with >=3 supported clicks", sum(e.sound.supported >= 3 for e in data),
           "/", sum(bool(e.target) for e in data))
+
+
+def audit(root, tables, data):
+    print("Retrospective sound audit")
+    groups = {clip: sorted(rows, key=lambda r: (r.t, r.row))
+              for (_, _, clip), rows in tables.items() if clip in {e.clip for e in data}}
+    fs = RATE
+    bounds = []
+    for clip, rows in sorted(groups.items()):
+        wav = read_sound(root, clip)
+        by_row = {r.row: r for r in rows}
+        subset = [e for e in data if e.clip == clip]
+        for e in subset:
+            cue = by_row[e.cue]
+            t = cue.t
+            start = round(t*fs)
+            ref = e.sound.reference
+            window = wav[start:start+fs+1]
+            entries = [by_row[i] for i in e.entries]
+            first = max((level(wav, [b.t]) for b in entries), default=0)
+            bounds.append((e, window.max()/ref, first/ref))
+            if e.missing and e.sound.quarter:
+                peaks, _ = find_peaks(window, height=ref/4)
+                lag = np.array([min(abs(i-round((u-t)*fs)) for u in cue.clicks if u <= t+1)
+                                for i in peaks])
+                lag = lag[lag > 180]/60
+                print(clip, e.cue, "unmasked peaks", len(lag),
+                      f"nearest A offsets {lag.min():.3f}..{lag.max():.3f} ms")
+            if not e.target:
+                continue
+            repeat = by_row[e.target]
+            b = next((r for r in rows if r.role == 'B' and r.t > t), None)
+            print(clip, e.cue, "->", e.target, "ms from cue",
+                  f"repeat={(repeat.t-t)*1000:.3f} endA={(cue.clicks[-1]-t)*1000:.3f}",
+                  f"max/ref 1s={window.max()/ref:.4f}",
+                  f"to repeat={wav[start:round(repeat.t*fs)-120].max()/ref:.4f}")
+            if b:
+                print("next B", b.row, f"from cue={(b.t-t)*1000:.3f}",
+                      f"from deadline={(b.t-t-1)*1000:+.3f} from repeat={(b.t-repeat.t)*1000:+.3f}")
+            for r in [cue, repeat]+([b] if b and b.t < repeat.t else []):
+                print("  row", r.row, f"median={level(wav, r.clicks):.4f}",
+                      f"offset={level(wav, [u+.015 for u in r.clicks]):.4f}")
+        if any(e.target for e in subset):
+            # In this sample only one clip contains repeats. Other shifts cannot affect this total.
+            flags = np.array([e.missing for e in subset], dtype=int)
+            hits = [np.dot(np.roll(flags, i), [e.y for e in subset]) for i in range(len(flags))]
+            print(clip, "same-clip shifts", sorted(Counter(hits).items()),
+                  f"mean={np.mean(hits):.4f} >=observed={sum(v >= hits[0] for v in hits)}/{len(hits)}")
+            sheet = xlrd.open_workbook(root/"S04"/(clip+".xls")).sheet_by_index(0)
+
+            def difference(a, b):
+                return abs(sheet.cell_value(a-1, 3)-sheet.cell_value(b-1, 3))
+
+            pairs = [(e.cue, e.target) for e in subset if e.target]
+            print(clip, "IPI differences (ms)", [(a, b, round(difference(a, b), 3)) for a, b in pairs])
+            for role in ("B", "A"):
+                deltas = [difference(a.row, b.row) for a, b in pairwise(r for r in rows if r.role == role)
+                          if b.t-a.t <= 8 and (a.row, b.row) not in pairs]
+                print("other adjacent", role, "n", len(deltas), "min q1 median q3 max",
+                      np.percentile(deltas, [0, 25, 50, 75, 100]))
+    for k in (2, 4, 8):
+        low = [e for e, peak, _ in bounds if e.missing and peak < 1/k]
+        positive = [(peak, first) for e, peak, first in bounds if not e.missing]
+        print("below 1/"+str(k), "no marked B", len(low), "repeats", sum(e.y for e in low),
+              "marked B", sum(p < 1/k for p, _ in positive), "/", len(positive),
+              "marked B onset below", sum(f < 1/k for _, f in positive))
+        for day in sorted({e.day for e in low}):
+            print(day, "below", [(e.clip, e.cue) for e in low if e.day == day])
 
 
 if __name__ == "__main__":
@@ -401,3 +483,5 @@ if __name__ == "__main__":
         model = development(panels[0], args.details)
         evaluate(model, panels[1], "May")
         evaluate(model, panels[2], "alternate May 20 only")
+        if h == 2:
+            audit(args.root, tables, panels[1])
