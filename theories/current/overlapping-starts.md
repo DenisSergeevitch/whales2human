@@ -49,6 +49,23 @@ Most overlaps are not like this. Of the 621 overlapping pairs on the development
 
 The dip after A's coda ends holds on the development dates only.
 
+## Why the 2023 birth encounter cannot test this
+
+The obvious independent check is [S05](../../SOURCES.md#s05-birth-encounter): a different encounter, annotated by a different team. It cannot be used, for two reasons.
+
+- Its codas came from an automated annotator that works on 7-second buffers of a single omnidirectional hydrophone.
+- The annotator's authors write that *"no classifier is currently proposed to distinguish between codas of individual whales"* ([Gubnitsky et al. 2025](https://doi.org/10.1038/s41598-025-97009-z), the S04 paper).
+
+The `SegmentWhale` column behaves like an order count within such a segment. It is not a voice. In all 17 files, **every** coda labelled *k* > 1 has a label *k* − 1 coda in the preceding 7 s. That holds for 1,266/1,266 label-2 codas and 1,762/1,762 overall. A whale identity would not give 100%.
+
+Label 2 therefore exists only when it overlaps or closely follows label 1. Any cross-label timing in S05 is built in by the labelling, whether it points to an excess, a deficit or a turn. We did not run the overlap test there.
+
+Several open PRs use S05 labels as "local roles" or "local tracks" in cross-voice tests: #22, #38 and #42. Their S05 transfers should be re-read with this in mind.
+
+```sh
+python3 -I experiments/s05_labels.py "$D/S05/Haifa_annotations.csv"
+```
+
 ## What this means, and what it cannot show
 
 The first sound of A's coda predicts that B is *more* likely to begin within about one coda length on either side of it. It does not predict that B will begin once A has finished. In this sample, A's coda does not mark a turn boundary that B respects.

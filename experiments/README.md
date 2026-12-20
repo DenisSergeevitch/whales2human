@@ -129,6 +129,8 @@ python3 -I experiments/overlap_posthoc.py "$D/S01/sperm-whale-dialogues.csv"
 
 Expect development pooled counts of **651, 663 and 255** starts before, during and after another role's coda. The expected values are about 362, 375 and 362. The decision is `chorus candidate`. On the later dates the counts are **107, 109 and 41**, with the decision `excess confirmed`. Expected values come from 1,000 seeded rotations. The post hoc script drops near-duplicates and gives **534 vs 342.23** on the development dates and **55 vs 42.60** on the later dates. See [the report](../theories/current/overlapping-starts.md).
 
+`python3 -I experiments/s05_labels.py "$D/S05/Haifa_annotations.csv"` shows why S05 cannot test this. Every `SegmentWhale` label *k* > 1 follows a label *k* − 1 within 7 s: 1,266/1,266 for label 2, and 1,762/1,762 overall.
+
 ## Contributions
 
 When reporting a discrepancy, give the source release, command, environment, observed value and comparison. Include the failing case in your PR. Preserve the public launch result when proposing a correction and link the two records in [LOG.md](../LOG.md).
