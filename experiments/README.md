@@ -118,6 +118,36 @@ python3 -I experiments/fourth.py
 
 The four Caribbean groups give **51/107 versus 34/1,293**, with **48/99 versus 12 expected** after matching. The summary replay does not regenerate the original pairings or the reassignment of clicks hidden by overlap. Use [the selection rules](../discoveries/fourth-click.md) and [sources](../SOURCES.md) to challenge those steps.
 
+## Third click forecast
+
+[T-88](../theories/failed/third-click.md) uses the [S01 file above](#start-with-one-file), checked by SHA-256. Use Python 3.11+ with the standard library. Run from the repository root, with `D` still set as above.
+
+```sh
+python3 -I experiments/third_click.py "$D/S01/sperm-whale-dialogues.csv" --cases
+```
+
+Expect **509** forecasts on seven dates. Average each date's absolute errors equally. History misses by **22.951 ms** and adjusting for the other voice by **25.502 ms**. The best single weight in hindsight saves **0.144491 ms**. The [plan](third-click-plan.md) fixes the comparison. [Additional checks](third-click-challenge.md) are exploratory.
+
+The final CSV section gives every scored case. `p,a,b` are source row numbers counting the header as 1. Times there are microseconds. Add a quarter of `surprise_us` to `base_us` and compare with `actual_us`. The next two fields show absolute misses. `clear` flags the retrospective collision check. Omit `--cases` for totals only. No manual choices are needed to replay the annotations.
+
+### Third click on four other dates
+
+The [transfer](third-click-transfer-plan.md) needs the same S01 file plus the [27 S04 sheets and S05 CSV](#other-recordings), all outside the clone. Keep [S19A](../SOURCES.md#s19a-retagged-deployment) in the original replay folder `S88A`. This folder name predates the shared source ID adopted in [#37](https://github.com/DenisSergeevitch/whales2human/pull/37). For the optional waveform check, download the 13 FLACs in [this manifest](third-click-audio.sha256) from the [S04 audio folder](https://drive.google.com/drive/folders/1Q6jTnLI9OhtLmjRDMKodFG4sNUi2bCUE) into `$D/S04`. Keep the original bytes and filenames.
+
+```sh
+mkdir -p "$D/S88A"
+f=dswp-2014-2016-retagged-maor-2025.csv
+curl -fLsS "https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/$f" -o "$D/S88A/$f"
+python3 -m venv "$D/third-env"
+P="$D/third-env/bin/python"
+"$P" -m pip install xlrd==2.0.2 numpy==2.4.6 soundfile==0.13.1
+"$P" -I experiments/third_click_transfer.py "$D" --audio --cases
+```
+
+Tested with Python 3.12.3. Without `--audio`, only xlrd is required. The inputs are checked against SHA-256. Expect **750** primary cases, **44.706 → 44.148 ms** against **41.873 ms** for repetition, and **29 of 84** waveform passes. The [report](../theories/failed/third-click.md#four-separate-dates) explains why the transfer failed.
+
+With `--cases`, the final table gives the recording, row numbers, timings in microseconds and displaced cue where available. For May, rows refer to sheet one. The last 20 cases (`sw140a`) are the separate alternate view. They never enter the primary score or its rotation. `within` is the weakest within-call waveform correlation and `margin` is P–B similarity minus the larger of P–A and A–B. Blank cells mean no comparison. No manual reassignment of marks is required.
+
 ## Ongoing trains
 
 [T-11](../theories/failed/overlap.md) needs the [S01](../SOURCES.md#s01-dominica-dialogues) dialogue CSV from [Start with one file](#start-with-one-file), all 27 [S04](../SOURCES.md#s04-may-recordings) sheets and the [S05](../SOURCES.md#s05-birth-encounter) Haifa CSV from [Other recordings](#other-recordings) under the same external `D`. The script checks the launch hashes. With Python 3.11+ run from the root
@@ -357,6 +387,31 @@ table. Expect 12 manual-supported forecasts, 15 automated, one
 later, zero primary transfer and three additional. The nine
 extra channels in the [local check](lead_local.py) give no buoy
 passing all criteria. No manual matching.
+
+## Shared foraging
+
+[Plan](shared-foraging-plan.md) · [analysis](shared_foraging.py) · [results](../theories/failed/shared-foraging.md).
+Use [S23](../SOURCES.md#s23-norway-sonar-states) and [S95T](../SOURCES.md#s95t-norway-deployment-clocks).
+Use an empty external directory D, Python 3.14.8 and curl.
+Table 1 clock values are in the script. No manual matching.
+
+```sh
+python3 -m venv "$D/env"
+P="$D/env/bin/python"
+"$P" -m pip install numpy==2.5.5 scipy==1.18.1
+file=spermwhale_sonar_state_series.csv
+curl -fsSL --retry 2 "https://zenodo.org/api/records/5014421/files/$file/content" -o "$D/$file"
+"$P" -I experiments/shared_foraging.py "$D/$file" --details
+```
+
+Expect 7,182 training rows and 654, 652 and 658 target minutes.
+Brier .06676689 to .06695817, shift tail .864. The ten-minute
+alternative saves .00017082 and the joint upper tail is .194.
+Each minute line prints tag, target and two donor window starts
+in seconds since midnight July 18 UTC, cue, outcome and the six
+probabilities in the order of the forecast table. Donors are
+alphabetical excluding the recipient. All source hashes checked
+by the script for the input CSV.
 
 ## Spectral entry test
 
