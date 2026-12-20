@@ -1,4 +1,4 @@
-# NEW · Two whales start codas together, and do not wait for the other to finish
+# T-104 · Two whales start codas together, and do not wait for the other to finish
 
 **While whale A is clicking a coda, whale B starts its own coda about 1.8 times as often as the two whales' own rhythms predict.** B does not wait for A to finish. Starts are just as common in the coda-length before A begins, and *less* common in the coda-length after A ends. When B does start, the timing does not depend on how long A's coda lasts. This is closer to two voices starting at the same time (chorusing) than to listening and then replying.
 
