@@ -1,0 +1,120 @@
+"""T02. Check reuse and test a short echo cue in a single CETI recording."""
+import argparse
+from collections import Counter, defaultdict
+import hashlib
+from pathlib import Path
+
+import numpy as np
+import openpyxl
+from scipy import ndimage, signal
+import soundfile as sf
+
+MS = 96
+FS = 1000*MS
+WAV = "8b097aaf1a3b674213e5e3e44f4ec9351305e60e0fc79ba5f0de5f2df63f6043"
+BOOK = "8e54f3e28d422e004c0f9be8ede57bc4be7744584ef63f45cf6561229749927e"
+FILTER = signal.butter(4, [2000, 24000], fs=FS, btype="bandpass", output="sos")
+
+
+def checked(p, expected):
+    with p.open("rb") as f:
+        if hashlib.file_digest(f, "sha256").hexdigest() != expected:
+            raise ValueError(p.name)
+    return p
+
+
+def compare_audio(root, raw):
+    manifest = Path(__file__).with_name("paired-opening.sha256")
+    snippets = [(s, raw[s*FS:(s+1)*FS].tobytes()) for s in range(2, 85, 10)]
+    files = channels = 0
+    hits = Counter()
+    for line in manifest.read_text().splitlines():
+        sha, name = line.split()
+        if not name.endswith(".WAV"):
+            continue
+        x, fs = sf.read(checked(root/name, sha), dtype="int32", always_2d=True)
+        assert fs == FS
+        files += 1
+        for i, data in enumerate(x.T):
+            channels += 1
+            samples = data.tobytes()
+            for sec, needle in snippets:
+                pos = samples.find(needle)
+                while pos != -1:
+                    if pos % 4 == 0:
+                        hits[name, i, pos//4-sec*FS] += 1
+                    pos = samples.find(needle, pos+1)
+    print("S62R", files, channels, len(snippets), "matches", hits.most_common(5))
+
+
+def peaks(x):
+    power = (x.reshape(-1, MS//4)**2).sum(1)
+    prev = np.median(power.reshape(-1, 4000), axis=1)
+    threshold = 16*np.repeat(np.r_[np.inf, prev[:-1]], 4000)
+    idx = np.flatnonzero((power > threshold) & (power == ndimage.maximum_filter1d(power, 9)))
+    return idx*(MS//4)+MS//8
+
+
+def compare_marks(root, t):
+    book = openpyxl.load_workbook(checked(root/"IPI_dataset.xlsx", BOOK),
+                                 read_only=True, data_only=True)
+    by_name = defaultdict(list)
+    for sheet in book:
+        for r in sheet.iter_rows(min_row=2, values_only=True):
+            key = str(r[3]).strip()
+            if key.startswith(("CETI22", "CETI23")):
+                by_name[key].append(float(r[4]))
+    print("S120", len(by_name), sum(map(len, by_name.values())))
+    pulse = np.zeros(85000, dtype=bool)
+    pulse[np.minimum(84999, np.rint(t/MS).astype(int))] = True
+    mask = ndimage.maximum_filter1d(pulse, 3)
+    train = mask[1000:41000].astype(float)
+    ranking = []
+    for name, times in sorted(by_name.items()):
+        z = np.unique(np.rint(np.array(times)*1000).astype(int))
+        table = np.zeros(z[-1]-z[0]+1)
+        table[z-z[0]] = 1
+        cross = signal.correlate(train, table, method="fft")
+        counts = np.rint(cross).astype(int)
+        pos = np.argmax(counts)
+        ranking.append((-counts[pos], name, 1000+pos-z[-1]))
+    print("top (-matches, name, offset ms)", sorted(ranking)[:5])
+    score, name, offset = min(ranking)
+    z = np.unique(np.rint(np.array(by_name[name])*1000).astype(int))
+
+    def test(delta, lo=41000, hi=85000):
+        r = z+offset+delta
+        r = r[(r >= lo) & (r < hi)]
+        return int(mask[r].sum()), len(r)
+
+    fit, n = test(0, 1000, 41000)
+    assert fit == -score
+    hold, m = test(0)
+    decoy = [test(d)[0] for d in range(-1000, 1001, 10) if d]
+    print("fit", fit, n, "later", hold, m, "decoy max", max(decoy),
+          "tail", (1+sum(v >= hold for v in decoy))/201)
+    ticks = np.unique(np.rint(np.array(by_name[name])*FS).astype(int))+offset*MS
+    for lo, hi in [(1000, 41000), (41000, 85000)]:
+        q = ticks[(ticks >= lo*MS) & (ticks < hi*MS)]
+        err = [min(abs(t-j)) for j in q]
+        print("samples", lo, len(q), "within 0.5 ms", sum(x <= 48 for x in err),
+              "median deviation ms", np.median(err)/MS if err else "NA")
+
+
+def run(path, comparison):
+    raw, fs = sf.read(checked(path, WAV), dtype="int32")
+    assert fs == FS and raw.shape == (85*FS,)
+    x = signal.sosfilt(FILTER, raw/2**31)
+    t = peaks(x)
+    print("peaks", len(t))
+    if comparison:
+        compare_audio(comparison, raw)
+        compare_marks(comparison, t)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("wav", type=Path)
+    parser.add_argument("--comparison", type=Path)
+    args = parser.parse_args()
+    run(args.wav, args.comparison)
