@@ -45,7 +45,7 @@ class Coda:
         self.role = str(int(float(r["Whale"])))
         self.start = float(r["TsTo"])
         self.n = int(r["nClicks"])
-        self.gaps = [float(r[f"ICI{k}"]) for k in range(1, self.n)]
+        self.gaps = [float(r[f"ICI{k}"]) for k in range(1, min(self.n, 41))]
         self.end = self.start + sum(self.gaps)
         label = r["guy_coda_type"].strip()
         self.type = str(self.n) if secondary else (label or None)
@@ -59,7 +59,7 @@ def disputed(rows):
     for i, r in enumerate(rows):
         n = int(r["nClicks"])
         if str(int(float(r["Whale"]))) == "1" and n >= 2:
-            by_day[r["Tag"][2:5]].append((r["Tag"], i + 2, n, [float(r[f"ICI{k}"]) for k in range(1, n)]))
+            by_day[r["Tag"][2:5]].append((r["Tag"], i + 2, n, [float(r[f"ICI{k}"]) for k in range(1, min(n, 41))]))
     flagged = set()
     for rs in by_day.values():
         for a in range(len(rs)):
