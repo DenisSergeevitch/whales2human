@@ -39,4 +39,6 @@ The Pacific comparison shrinks to **86.3% versus 70.8%** when all 28 matched dat
 
 We can forecast how the annotation ends. Consistent rules for cutting a recording into calls could help generate the result. A tenth of a second is a useful threshold to test. We have no evidence for a strict biological boundary or a word meaning “finished.”
 
+[Rejoining rows](../theories/current/moved-boundary.md) less than 600 ms apart left the Dominica gain over peers at +18.33, from +19.33. The planned check on that test could not pass as written, so it gives no verdict. The birth labels count overlapping calls, so they cannot show one caller continuing.
+
 [Run this from original tables](../experiments/README.md#start-with-one-file) · [Why the exact prediction failed](../theories/failed/one-click-left.md) · [Test the boundary](../theories/current/endings.md)
