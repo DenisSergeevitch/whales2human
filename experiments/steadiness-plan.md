@@ -61,3 +61,13 @@ Use original files under external D/S14 and D/S06.
 python3 -I experiments/steadiness.py "$D" --details
 python3 -I experiments/steadiness.py "$D" --transfer --details
 ```
+
+## Timing clarification before scoring
+
+The six-second placebo above actually ends on the first grid tick **at or after**
+onset (up to 0.1 s late). Retain that comparison and also require beating the
+same forecast moved one more tick earlier, ending strictly before click one.
+Use that strict end tick for the prior-steadying screen. Compare issue ticks for
+spacing. Count other annotated starts in [tick − 30 s, tick]. Use population
+scaling and all training rows with equal weight. For each placebo shift the
+entire feature window and outcome, retaining the actual call label and cohort.
