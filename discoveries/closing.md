@@ -22,7 +22,7 @@ The exact [rule](../experiments/closing.py) uses the following steps.
 | [Main Pacific collection](../SOURCES.md#s02-pacific-codas) | 354 | 69 | 268 / 285 | 47 |
 | [Separate Galápagos sample](../SOURCES.md#s03-galapagos-codas) | 18 | 5 | 10 / 13 | 6 |
 
-The Caribbean result is **154/162 forecasts** out of 223 eligible starts. One birth encounter supplies over half the forecasts. We chose the two-click allowance after seeing Caribbean outcomes. We fixed it before transferring it to the two Pacific collections. Both archives had been used for other questions.
+The Caribbean result is **154/162 forecasts** out of 223 eligible starts. One birth encounter supplies over half the forecasts; [a T03 rescore](../theories/current/endings.md#third-check-w01-on-the-birth-encounter-without-quick-same-layer-follow-ups) tests it without quick same-layer follow-ups. We chose the two-click allowance after seeing Caribbean outcomes. We fixed it before transferring it to the two Pacific collections. Both archives had been used for other questions.
 
 ## Could a listener just count clicks?
 

@@ -54,7 +54,7 @@ class Call:
         return self.times[1]-self.t if len(self.times) > 1 else 0
 
 
-def recordings(root, anonymous):
+def recordings(root, anonymous, *, s01_only=False):
     recs, credits = defaultdict(list), defaultdict(list)
 
     def store(day, tag, rec, call, use=True):
@@ -64,6 +64,8 @@ def recordings(root, anonymous):
             recs[day, rec].append(call)
 
     for name in sorted(FILES):
+        if s01_only and not name.startswith("S01/"):
+            continue
         if name.startswith(("S04/", "Remote/")) and name.endswith(".xls"):
             may = name.startswith("S04/")
             if not (may or anonymous):

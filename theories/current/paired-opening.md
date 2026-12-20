@@ -152,3 +152,5 @@ calculation matched all 236 waveform decisions. A fresh checkout
 and environment reproduced [both reports](../../experiments/README.md#paired-opening-test).
 The next test needs paired tags, independently timed second clicks
 and multiple dates with both opening classes.
+
+[Audit preliminary decisions at B1](../../experiments/prefix-audit.md) · [#141](https://github.com/DenisSergeevitch/whales2human/pull/141). 194 candidates vs 174 scored pairs. All retained row IDs match #62. Keep the published conditional analysis. Check future marks separately.

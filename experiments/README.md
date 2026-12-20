@@ -601,6 +601,14 @@ Tested with Python 3.12.3. Without `--audio`, only xlrd is required. The inputs 
 
 With `--cases`, the final table gives the recording, row numbers, timings in microseconds and displaced cue where available. For May, rows refer to sheet one. The last 20 cases (`sw140a`) are the separate alternate view. They never enter the primary score or its rotation. `within` is the weakest within-call waveform correlation and `margin` is P–B similarity minus the larger of P–A and A–B. Blank cells mean no comparison. No manual reassignment of marks is required.
 
+## Audit preliminary decisions at B1
+
+[T02 check and limits](prefix-audit.md) · [#141](https://github.com/DenisSergeevitch/whales2human/pull/141). 194 candidates vs 174 scored pairs. All retained row IDs match #62.
+
+```sh
+python3 -I experiments/prefix_audit.py "$D"
+```
+
 ## Ongoing trains
 
 [T-11](../theories/failed/overlap.md) needs the [S01](../SOURCES.md#s01-dominica-dialogues) dialogue CSV from [Start with one file](#start-with-one-file), all 27 [S04](../SOURCES.md#s04-may-recordings) sheets and the [S05](../SOURCES.md#s05-birth-encounter) Haifa CSV from [Other recordings](#other-recordings) under the same external `D`. The script checks the launch hashes. With Python 3.11+ run from the root
@@ -3037,3 +3045,21 @@ separate May reader and enumerated training peers and local ratios
 again. It recovered all 77 primary rows and their four errors.
 A numerical search on each linear interval of each guard set checked
 the exact ceilings. All 24 April assignments were recounted.
+
+## Call endings
+
+[T03](../theories/current/endings.md) asks whether a W01 ending hides a continuing train. [endings_followup.py](endings_followup.py) loads `closing.py` for its eligibility, duplicate removal and peer matching, then measures how soon the same local `Whale` label resumes in the same file. It follows the [plan](endings-followup-plan.md) committed before scoring.
+
+```sh
+python3 -I experiments/endings_followup.py --dominica "$D/S01/sperm-whale-dialogues.csv"
+```
+
+Expect 115 eligible, 74 forecasts, 71/74 within two and 54 matched. 67 forecasts have a documented follow-up, 65 of them within two. Resumption within 0.3 s gives **0/43 versus 0.00** expected, and within 0.5 s **2/43 versus 1.50**.
+
+[endings_floor.py](endings_floor.py) follows the [floor plan](endings-floor-plan.md). It measures the interval from each call's end to the next start in the same file, by label and for any label. Expect S01 same label **0/3,429** in [0, 0.3 s) and S05 **524/5,628**. Any label gives 138/3,614 and 603/5,616; pairs with tied starts are skipped, 98 of them in S05. S05 `SegmentWhale` is reproduced by overlap order alone ([#159](https://github.com/DenisSergeevitch/whales2human/pull/159)), so its same-label count is not a same-caller figure. [label_order.py](label_order.py) replays that rule on both tables: expect S05 5,730/5,731 as released and 5,731/5,731 with gaps rounded to 1 ns, and S01 1,470/3,840. It also counts overlapping same-label pairs against 20 seeded within-file shuffles: S01 1/3,429 against a mean of 383.0 (351 to 405), S05 0/5,628 against 975.0.
+
+```sh
+python3 -I experiments/label_order.py --dominica "$D/S01/sperm-whale-dialogues.csv" --birth "$D/S05/Haifa_annotations.csv"
+```
+
+[endings_rescore.py](endings_rescore.py) follows the [rescore plan](endings-rescore-plan.md). It replays `closing.py --birth` as annotated, with suspect calls excluded and with each suspect call merged with its single next same-layer call. Expect 79/84, **71/76** and 71/84 within two, and matched 72/76 vs 42.17, **64/68 vs 32.33** and 64/76 vs 42.17.
