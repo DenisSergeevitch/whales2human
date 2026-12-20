@@ -55,7 +55,7 @@ def peaks(x):
     return idx*(MS//4)+MS//8
 
 
-def compare_marks(root, t):
+def compare_marks(root, t, raw):
     book = openpyxl.load_workbook(checked(root/"IPI_dataset.xlsx", BOOK),
                                  read_only=True, data_only=True)
     by_name = defaultdict(list)
@@ -101,6 +101,156 @@ def compare_marks(root, t):
               "median deviation ms", np.median(err)/MS if err else "NA")
 
 
+    later = []
+    for _, key, delta in ranking:
+        times = np.unique(np.rint(np.array(by_name[key])*1000).astype(int))+delta
+        use = times[(times >= 41000) & (times < 85000)]
+        later.append((int(mask[use].sum()), key, len(use)))
+    print("later ranking", sorted(later, reverse=True)[:3])
+    print("neighbor scores", [(d, test(d, 1000, 41000)[0], test(d)[0]) for d in range(-2, 4)])
+    ticks = np.unique(np.rint(np.array(by_name[name])*FS).astype(int))-155*FS
+    for lo, hi in [(1, 41), (41, 85)]:
+        q = ticks[(ticks >= lo*FS) & (ticks < hi*FS-2*MS)]
+        err = [min(abs(t-j)) for j in q]
+        samples = [np.argmax(abs(raw[j-192:j+193]))-192 for j in q]
+        print("round 155", lo, len(q), "peaks within .5ms", sum(e <= 48 for e in err),
+              "raw within .25ms", sum(abs(e) <= 24 for e in samples),
+              "raw median absolute samples", np.median(np.abs(samples)))
+
+
+def identify(x, peaks, long=False):
+    low = (23 if long else 3)*MS
+    high = low+17*MS
+    seen = {1: [], -1: []}
+    marks = {1: [], -1: []}
+    count = Counter()
+    for p in peaks:
+        if p+high+MS//2 > len(x):
+            continue
+        direct = x[p-MS//2:p+MS//2]
+        window = x[p+low-MS//2:p+high+MS//2]
+        sums = np.r_[0., np.cumsum(window**2)]
+        energy = sums[MS:]-sums[:-MS]
+        power = direct@direct
+        cos = np.correlate(window, direct)/np.sqrt(power*np.maximum(energy, 1e-30))
+        magnitude = abs(cos)
+        i = magnitude.argmax()
+        best = magnitude[i]
+        magnitude[max(0, i-24):i+25] = 0
+        sign = 1 if cos[i] > 0 else -1
+        lag = low+i
+        if best < .65:
+            count["weak"] += 1
+        elif not .005*power <= energy[i] <= power:
+            count["ratio"] += 1
+        elif best-magnitude.max() < .05:
+            count["rival"] += 1
+        elif any(min(abs(p-q), abs(p+lag-q)) <= MS for q in seen[sign][-100:]):
+            count["reuse"] += 1
+        else:
+            seen[sign].extend([p, p+lag])
+            marks[sign].append((int(p), int(lag)))
+    print("path screen", low//MS, dict(count), "negative positive", len(marks[-1]), len(marks[1]))
+    return marks
+
+
+def near(x, y):
+    return abs(x[1]-y[1]) <= 24
+
+
+def trials(rows, planted, label):
+    runs = {}
+    count = Counter()
+    for j, p in enumerate(rows):
+        if p[0]+2050*MS > 85*FS:
+            count["edge"] += 1
+            continue
+        prior = [q for q in rows[:j] if near(p, q)]
+        if len(prior) < 2:
+            count["short"] += 1
+            continue
+        u, v = prior[-2:]
+        a, b = v[0]-u[0], p[0]-v[0]
+        if min(a, b) < 300*MS or max(a, b) > 1500*MS or 5*max(a, b) > 3*(a+b):
+            count["irregular"] += 1
+            continue
+        runs[j] = (u, v, p)
+    answers = {}
+    for j, b in runs.items():
+        t = b[-1][0]
+        reason = "no A"
+        for k in reversed(runs):
+            a = runs[k]
+            age = t-a[-1][0]
+            if age > FS:
+                break
+            if age < 100*MS or any(near(a[-1], z) for z in rows[k+1:j+1]):
+                continue
+            if min(abs(x[1]-y[1]) for x in a for y in b) < MS:
+                reason = "lag"
+                continue
+            if np.ptp([x[0]-y[0] for x, y in zip(a, b)]) <= 5*MS:
+                reason = "copy"
+                continue
+            target = next((z for z in rows[j+1:] if near(z, b[-1])), None)
+            if not target or target[0]-t > 2*FS:
+                reason = "missing"
+            elif target[0]-t <= 50*MS:
+                reason = "underway"
+            elif target in answers:
+                reason = "repeat"
+            else:
+                answers[target] = a, b
+                reason = "scored"
+            break
+        count[reason] += 1
+    print(label, "runs", len(runs), "gates", dict(count))
+    if not answers:
+        return
+    cases = []
+    recovered = 0
+    for target, (a, b) in answers.items():
+        last_a = a[-1][0]-a[-2][0]
+        last_b = b[-1][0]-b[-2][0]
+        mean = (b[-1][0]-b[0][0])/2
+        y = target[0]-b[-1][0]
+        cases.append((b[-1][0], last_a, last_b, mean, y))
+        if planted:
+            recovered += all(x in planted for x in (*a, *b, target))
+        else:
+            print("case", label, *a, *b, target)
+    t, a, b, m, y = np.array(cases).T
+    loss = np.abs(np.stack([b, m, .75*b+.25*a, 1.25*b-.25*a])-y)/MS
+    rotated = [abs(.75*b+.25*np.roll(a, i)-y).mean()/MS for i in range(1, len(a))]
+    print(label, "last mean update reverse", loss.mean(1), "tail",
+          (1+sum(e <= loss[2].mean()+1e-10 for e in rotated))/len(t), "planted", recovered)
+    for keep in (t < 42.5*FS, t >= 42.5*FS):
+        print("half", keep.sum(), loss[:, keep].mean(1) if keep.any() else "NA")
+
+
+def path_test(x, t):
+    for long in (False, True):
+        marks = identify(x, t, long)
+        trials(marks[-1], set(), "long" if long else "inverted")
+        if not long:
+            trials(marks[1], set(), "positive")
+    rng = np.random.default_rng(188)
+    planted = []
+    y = x.copy()
+    for start, step, lag in [(2000, 650, 7), (2200, 720, 16)]:
+        for tick in range(start, 84950, step):
+            p = tick*MS
+            pulse = np.hanning(MS)*rng.normal(size=MS)
+            pulse *= 20*np.std(x[:FS])/np.std(pulse)
+            for q, scale in [(p, 1.), (p+lag*MS, -.5)]:
+                y[q-MS//2:q+MS//2] += pulse*scale
+            planted.append((p, lag*MS))
+    marks = identify(y, peaks(y))[-1]
+    matches = {q for q in marks if any(q[1] == lag and abs(q[0]-p) <= 48 for p, lag in planted)}
+    print("injected", len(planted), "found", len(matches))
+    trials(marks, matches, "injected")
+
+
 def run(path, comparison):
     raw, fs = sf.read(checked(path, WAV), dtype="int32")
     assert fs == FS and raw.shape == (85*FS+1,)
@@ -110,7 +260,8 @@ def run(path, comparison):
     print("peaks", len(t))
     if comparison:
         compare_audio(comparison, raw)
-        compare_marks(comparison, t)
+        compare_marks(comparison, t, raw.astype(float))
+    path_test(x, t)
 
 
 if __name__ == "__main__":
