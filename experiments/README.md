@@ -2444,3 +2444,23 @@ Run the [independent check](clan_depth_check.py) after the two corrected
 runs have verified the inputs. It rebuilds cases and both forecasts from
 those inputs without importing the scorer. Expect exclusions 2383, 2550,
 2554 and `matched 461` with maximum discrepancy below 10⁻⁸.
+
+## Does a matching caller coda draw a quicker reply?
+
+[T-380](../theories/failed/match-latency.md) · [plan](match-latency-plan.md) · [scorer](match_latency.py) · [independent check](match_latency_check.py). The pre-specified test asks whether a caller's coda rhythm shape matching the listener's previous coda shortens the listener's reply latency beyond the listener's own rhythm, recent activity and the caller's tempo. Python 3.11+ standard library only; tested on Python 3.14.0. Keep the original files outside the checkout.
+
+Prepare `$D/S01/sperm-whale-dialogues.csv` (Sharma et al., S01, SHA-256 `1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2`) and optionally `$D/S05/Haifa_annotations.csv` (Aluma et al., S05, SHA-256 `a5be2fc8c5f35efd3b5f815de7c9fcd4791e1e1e1e7eda8c116e399372f1e5b7`) from the sources in [SOURCES.md](../SOURCES.md#s01-dominica-dialogues). The script checks hashes and accepts either the CSV path or a directory containing `S01/sperm-whale-dialogues.csv`.
+
+```sh
+python3 -I experiments/match_latency.py "$D/S01/sperm-whale-dialogues.csv" \
+  --birth "$D/S05/Haifa_annotations.csv" --rotations 999
+python3 -I experiments/match_latency.py "$D/S01/sperm-whale-dialogues.csv" \
+  --secondary --no-transfer --rotations 999
+python3 -I experiments/match_latency.py "$D/S01/sperm-whale-dialogues.csv" \
+  --alt --no-transfer --rotations 0
+python3 -I experiments/match_latency.py "$D/S01/sperm-whale-dialogues.csv" \
+  --no-transfer --no-screen --rotations 999
+python3 -I experiments/match_latency_check.py "$D/S01/sperm-whale-dialogues.csv"
+```
+
+Expected primary development output: 694 cross-view rows flagged; **282** eligible opportunities on **6** dates (`20140416` 9, `20140424` 6, `20150302` 204, `20150319` 25, `20150326` 32, `20150331` 6), matched **143**, unmatched **139**; raw medians **1.8305 s** matched vs **2.2285 s** unmatched; date-mean LODO MSE gain **−0.02869242**; per-date gains +0.01314650, −0.02043844, −0.01586034, −0.00008212, −0.00029220, −0.14862790; positive **1/6**; sign-flip **p=.1562**; full-model match coefficient **−0.064817**; in-sample MSE .38969042 → .38854062; rotation tail **.990**. `--secondary` (click-count definition) gives 282 opportunities, 180 matched, mean gain −0.03125911, 2/6 dates, sign-flip p=.3125, rotation .991, coefficient −0.066042. `--alt` gives 248 opportunities on 4 dates, mean +0.00886576, 2/4 dates, sign-flip p=.500. `--no-screen` post hoc gives 299 opportunities, 151 matched, mean gain −0.00667881, 1/6 dates, rotation .317. Later S01 reuse: 71 opportunities, date-mean −0.00534753, 2/6 positive. S05 reuse: 319 opportunities, 10/17 recordings positive, recording-mean +0.00086776. The checker recomputes the primary counts, per-date gains, sign-flip and in-sample errors independently and prints `CHECK OK`.
