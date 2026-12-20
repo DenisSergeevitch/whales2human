@@ -93,6 +93,31 @@ python3 -I experiments/fourth.py
 
 The four Caribbean groups give **51/107 versus 34/1,293**, with **48/99 versus 12 expected** after matching. The summary replay does not regenerate the original pairings or the reassignment of clicks hidden by overlap. Use [the selection rules](../discoveries/fourth-click.md) and [sources](../SOURCES.md) to challenge those steps.
 
+## Equal delays
+
+[T-69 report](../theories/failed/equal-delay.md) · [Plan and decisions](equal-delay-plan.md) · [Forecasts](equal_delay.py) · [Paired source checks](delay_audit.py). Tested with Python 3.12.14 and libsndfile 1.2.2. Follow [Start with one file](#start-with-one-file) for S01. That CSV alone suffices for the development replay.
+
+```sh
+D="$HOME/whales2human-inputs"
+python3 -I experiments/equal_delay.py "$D" --events
+```
+
+For May, download the 27 [listed worksheets](#other-recordings) plus `sw140b_Coda_19.xls`, `sw140b_Coda_21.xls` and `sw140b_Coda_26.xls` from [S04 worksheets](https://drive.google.com/drive/folders/18QCPA8cVxPD4j2qKmZoVAfSkJGHuSi5K) to `$D/S04`. For the additional audio check, put the original FLACs for `sw140a_Coda_15`, `sw140a_Coda_16`, `sw140b_Coda_19` and `sw140b_Coda_21` in the same folder from [S04 audio](https://drive.google.com/drive/folders/1Q6jTnLI9OhtLmjRDMKodFG4sNUi2bCUE). Keep original names and bytes. The scripts check the [launch](inputs.sha256) and [supplement](equal-delay.sha256) hashes. No manual scoring.
+
+```sh
+python3 -m venv "$D/delay-env"
+PY="$D/delay-env/bin/python"
+"$PY" -m pip install xlrd==2.0.2 soundfile==0.13.1 numpy==2.4.6
+"$PY" -I experiments/equal_delay.py "$D" --may --events
+mkdir -p "$D/retagged"
+curl -fLsS https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv -o "$D/retagged/dswp-2014-2016-retagged-maor-2025.csv"
+"$PY" -I experiments/delay_audit.py "$D"
+```
+
+- Development gives **173 forecasts**, mean absolute error **904.735 vs 2,394.965 ms** (clock vs equal). May gives **56 forecasts**, **1,379.142 vs 2,472.397 ms**. Read the two additional May sections separately. Never pool the views.
+- `CASE` gives recording, two preceding B row numbers, A and returning B rows (header = 1), clock, equal, actual and shifted delays from A, both absolute errors in ms, then four flags for quiet, disputed history or return, complementary pair and complementary four. `LINK` shows matched marks and the two focal flags. `FOUR` identifies the relaxed history matches. A positive gain favors equal spacing.
+- The audit prints ten tag joins, including the 8.1042763 s gap sum versus the 1.1542763 s duration on S01 row 3514. Expect only the third May exchange to pass both audio contrasts. [Credits and terms](../SOURCES.md#s69a-deployment-cross-check).
+
 ## Contributions
 
 When reporting a discrepancy, give the source release, command, environment, observed value and comparison. Include the failing case in your PR. Preserve the public launch result when proposing a correction and link the two records in [LOG.md](../LOG.md).
