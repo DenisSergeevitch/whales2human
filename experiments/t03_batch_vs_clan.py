@@ -90,7 +90,9 @@ class Collection:
     rows_with_8: int
     eligible: list
     duplicate_rows: int
+    duplicate_with8: int
     duplicate_eligible: int
+    launch_near_duplicates: int = 0
 
 
 @dataclass
@@ -152,8 +154,8 @@ def ici_values(row, maximum=None):
 def parse_pacific(path):
     check_hash("pacific", path)
     eligible, total, with8 = [], 0, 0
-    duplicate_rows = duplicate_eligible = 0
-    seen_all, seen_eligible = set(), set()
+    duplicate_rows = duplicate_with8 = duplicate_eligible = 0
+    seen_all, seen_with8, seen_eligible = set(), set(), set()
     with path.open(encoding="utf-8-sig", newline="") as stream:
         for line, row in enumerate(csv.DictReader(stream), start=2):
             total += 1
@@ -165,6 +167,9 @@ def parse_pacific(path):
             if len(gaps) < 8:
                 continue
             with8 += 1
+            if key in seen_with8:
+                duplicate_with8 += 1
+            seen_with8.add(key)
             pace = opening(gaps)
             if pace is None:
                 continue
@@ -175,14 +180,14 @@ def parse_pacific(path):
             eligible.append(Call("S02", f"line {line}, coda_number {row.get('coda_number', '')}", line,
                                  row["date"], batch, clean_clan(row.get("clan_name")), row["loc"], row["year"],
                                  row.get("coda_type", ""), gaps, pace))
-    return Collection("S02", path, total, with8, eligible, duplicate_rows, duplicate_eligible)
+    return Collection("S02", path, total, with8, eligible, duplicate_rows, duplicate_with8, duplicate_eligible)
 
 
 def parse_galapagos(path):
     check_hash("galapagos", path)
     eligible, total, with8 = [], 0, 0
-    duplicate_rows = duplicate_eligible = 0
-    seen_all, seen_eligible = set(), set()
+    duplicate_rows = duplicate_with8 = duplicate_eligible = 0
+    seen_all, seen_with8, seen_eligible = set(), set(), set()
     with path.open(encoding="utf-8-sig", newline="") as stream:
         for line, row in enumerate(csv.DictReader(stream), start=2):
             total += 1
@@ -195,6 +200,9 @@ def parse_galapagos(path):
             if len(gaps) < 8:
                 continue
             with8 += 1
+            if key in seen_with8:
+                duplicate_with8 += 1
+            seen_with8.add(key)
             pace = opening(gaps)
             if pace is None:
                 continue
@@ -207,7 +215,7 @@ def parse_galapagos(path):
             eligible.append(Call("S03", f"line {line}, codanum {row.get('codanum', '')}", line,
                                  date, "S03-Galapagos", "UNASSIGNED_S03", "GAL", date[:4],
                                  row.get("autovbycoda", ""), gaps, pace))
-    return Collection("S03", path, total, with8, eligible, duplicate_rows, duplicate_eligible)
+    return Collection("S03", path, total, with8, eligible, duplicate_rows, duplicate_with8, duplicate_eligible)
 
 
 def parse_dominica(path):
@@ -226,7 +234,17 @@ def parse_dominica(path):
     eligible = []
     seen = defaultdict(list)
     duplicate_rows = 0
+    exact_rows = exact_with8 = 0
+    seen_exact, seen_exact_with8 = set(), set()
     for line, rec, day, tag, gaps in raw:
+        exact_key = (day, tuple(gaps))
+        if exact_key in seen_exact:
+            exact_rows += 1
+        seen_exact.add(exact_key)
+        if len(gaps) >= 8:
+            if exact_key in seen_exact_with8:
+                exact_with8 += 1
+            seen_exact_with8.add(exact_key)
         previous = seen[day, len(gaps)]
         if any(tag != other and max(abs(a - b) for a, b in zip(gaps, old)) < .002
                for other, old in previous):
@@ -240,14 +258,14 @@ def parse_dominica(path):
         if pace is not None:
             eligible.append(Call("S01", f"line {line}, REC {rec}", line, day, "S01-Dominica-dev",
                                  "CARIBBEAN_DESCRIPTIVE", "DOM", "", "", gaps, pace))
-    return Collection("S01", path, total, len(raw), eligible, duplicate_rows, 0)
+    return Collection("S01", path, total, len(raw), eligible, exact_rows, exact_with8, 0, duplicate_rows)
 
 
 def parse_birth(path):
     check_hash("birth", path)
     eligible, total, with8 = [], 0, 0
-    duplicate_rows = duplicate_eligible = 0
-    seen_all, seen_eligible = set(), set()
+    duplicate_rows = duplicate_with8 = duplicate_eligible = 0
+    seen_all, seen_with8, seen_eligible = set(), set(), set()
     with path.open(encoding="utf-8-sig", newline="") as stream:
         for line, row in enumerate(csv.DictReader(stream), start=2):
             total += 1
@@ -261,6 +279,9 @@ def parse_birth(path):
             if len(gaps) < 8:
                 continue
             with8 += 1
+            if key in seen_with8:
+                duplicate_with8 += 1
+            seen_with8.add(key)
             if opening(gaps) is None or max(gaps[:2]) > .23 + 1e-10:
                 continue
             gaps = [round(x, 7) for x in gaps]
@@ -273,7 +294,7 @@ def parse_birth(path):
             loc = f"line {line}, {row.get('Recording', '')}/{row.get('Coda', '')}"
             eligible.append(Call("S05", loc, line, "2023-07-08", "S05-birth", "CARIBBEAN_DESCRIPTIVE",
                                  "DOM", "2023", "", gaps, pace))
-    return Collection("S05", path, total, with8, eligible, duplicate_rows, duplicate_eligible)
+    return Collection("S05", path, total, with8, eligible, duplicate_rows, duplicate_with8, duplicate_eligible)
 
 
 def score_calls(calls):
@@ -458,13 +479,84 @@ def categorical_sse_multi(ys, factors, weights):
     return out
 
 
+def one_factor_sse_multi(ys, values, weights):
+    """Exact weighted residual sum of squares for a single categorical factor."""
+    totals = defaultdict(float)
+    numerators = [defaultdict(float) for _ in ys]
+    yty = [0.0] * len(ys)
+    for value, w in zip(values, weights):
+        totals[value] += w
+    for i, value in enumerate(values):
+        w = weights[i]
+        for m, y in enumerate(ys):
+            numerators[m][value] += w * y[i]
+            yty[m] += w * y[i] * y[i]
+    out = []
+    for m in range(len(ys)):
+        fitted = sum(numerators[m][value] ** 2 / totals[value] for value in totals)
+        sse = yty[m] - fitted
+        if sse < 0 and sse > -1e-10 * max(1.0, yty[m]):
+            sse = 0.0
+        out.append(max(0.0, sse))
+    return out
+
+
+def two_factor_sse_multi(ys, clans, batches, weights):
+    """Weighted SSE for clan + batch by absorbing batch group means.
+
+    This is the Frisch-Waugh form of the same additive least-squares fit, but
+    the remaining dense system has only clan-count-minus-one columns.
+    """
+    clan_levels = sorted(set(clans))
+    q = max(0, len(clan_levels) - 1)
+    totals = defaultdict(float)
+    sum_y = [defaultdict(float) for _ in ys]
+    sum_x = [defaultdict(float) for _ in range(q)]
+    for i, batch in enumerate(batches):
+        w = weights[i]
+        totals[batch] += w
+        for m, y in enumerate(ys):
+            sum_y[m][batch] += w * y[i]
+        clan = clans[i]
+        for j, level in enumerate(clan_levels[1:]):
+            if clan == level:
+                sum_x[j][batch] += w
+    mean_y = [{b: sum_y[m][b] / totals[b] for b in totals} for m in range(len(ys))]
+    mean_x = [{b: sum_x[j][b] / totals[b] for b in totals} for j in range(q)]
+    if q == 0:
+        return [sum(weights[i] * (y[i] - mean_y[m][batches[i]]) ** 2
+                    for i in range(len(weights))) for m, y in enumerate(ys)]
+    a = [[0.0] * q for _ in range(q)]
+    cs = [[0.0] * q for _ in ys]
+    yty = [0.0] * len(ys)
+    for i, batch in enumerate(batches):
+        w = weights[i]
+        x = [(1.0 if clans[i] == clan_levels[j + 1] else 0.0) - mean_x[j][batch] for j in range(q)]
+        for u in range(q):
+            for v in range(q):
+                a[u][v] += w * x[u] * x[v]
+        for m, y in enumerate(ys):
+            yr = y[i] - mean_y[m][batch]
+            yty[m] += w * yr * yr
+            for u in range(q):
+                cs[m][u] += w * x[u] * yr
+    betas = cholesky_solve_multi(a, cs)
+    out = []
+    for beta, c, total in zip(betas, cs, yty):
+        sse = total - sum(b * cc for b, cc in zip(beta, c))
+        if sse < 0 and sse > -1e-8 * max(1.0, total):
+            sse = 0.0
+        out.append(max(0.0, sse))
+    return out
+
+
 def model_sse(stats, outcomes, weights, clans, batches, model):
     if model == "full":
-        factors = list(zip(clans, batches))
+        return two_factor_sse_multi(outcomes, clans, batches, weights)
     elif model == "clan":
-        factors = [(x,) for x in clans]
+        return one_factor_sse_multi(outcomes, clans, weights)
     elif model == "batch":
-        factors = [(x,) for x in batches]
+        return one_factor_sse_multi(outcomes, batches, weights)
     else:
         raise ValueError(model)
     return categorical_sse_multi(outcomes, factors, weights)
@@ -596,7 +688,10 @@ def bootstrap_simple(groups, statistic, iterations, seed):
     for _ in range(iterations):
         sample = [groups[rng.randrange(len(groups))] for _ in groups]
         values.append(statistic(sample))
-    return percentile_linear(values, .025), percentile_linear(values, .975), values
+    valid = [x for x in values if not math.isnan(x)]
+    if len(valid) < max(2, iterations // 2):
+        return float("nan"), float("nan"), values
+    return percentile_linear(valid, .025), percentile_linear(valid, .975), values
 
 
 def build_date_info(calls):
@@ -634,8 +729,15 @@ def collection_summary(name, coll):
               f"{len(scored['matched'])} vs {scored['exact_expected']:.2f}")
     else:
         print("  no within-date matches")
-    print(f"  exact duplicate (date,gaps) rows: {coll.duplicate_rows} of all parsed rows; "
-          f"{coll.duplicate_eligible} extra eligible rows")
+    print(f"  levels: {coll.total_rows} total -> {coll.rows_with_8} with >=8 gaps -> {eligible} eligible -> "
+          f"{issued} forecasts -> {len(scored['matched'])} matched; eligible dates/batches/clans = "
+          f"{len({c.date for c in coll.eligible})}/{len({c.batch for c in coll.eligible})}/{len({c.clan for c in coll.eligible})}; "
+          f"forecast dates/batches/clans = {len({c.date for c in scored['forecasts']})}/"
+          f"{len({c.batch for c in scored['forecasts']})}/{len({c.clan for c in scored['forecasts']})}")
+    print(f"  exact duplicate (date,gaps): {coll.duplicate_rows} extra rows of any length, "
+          f"{coll.duplicate_with8} extra rows with >=8 gaps, {coll.duplicate_eligible} extra eligible rows")
+    if coll.launch_near_duplicates:
+        print(f"  launch near-duplicate cross-tag views excluded before scoring: {coll.launch_near_duplicates}")
     return scored
 
 
@@ -697,7 +799,7 @@ def cell_bootstrap(calls, iterations, seed):
 
 
 def print_cell_table(calls, iterations, seed):
-    print("\n(batch, clan) cells in S02. Proportions are forecast-count weighted; intervals use date-cluster bootstrap.")
+    print("\n(batch, clan) cells in S02. Proportions are forecast-count weighted; intervals use date-cluster bootstrap. One-date cells have degenerate intervals by construction.")
     print("batch | clan | dates | eligible | forecasts | Y_imm [95% CI] | Y_w01 [95% CI] | matched Delta_w01 [95% CI] | internal gaps median/P95/max ms")
     cells = group_rows_by_cell(calls)
     for index, ((batch, clan), group) in enumerate(sorted(cells.items())):
@@ -1028,12 +1130,13 @@ def print_overall_uncertainty(date_info, iterations, bootstrap, seed):
 
 
 def print_lodo_batch_table(date_info):
-    print("\nDate-level audit table for scored S02 dates (known clan only):")
-    print("date | batch | clan | forecasts | Y_imm | Y_w01 | internal P95 ms")
+    print("\nDate-level audit table for scored S02 dates (primary marks dates used in the known-clan decomposition):")
+    print("date | batch | clan | primary | forecasts | Y_imm | Y_w01 | internal P95 ms")
     for d in date_info:
-        if d.clan == MISSING_CLAN or not d.forecasts:
+        if not d.forecasts:
             continue
-        print(f"{d.date} | {d.batch} | {d.clan} | {d.forecasts} | {d.imm_hits}/{d.forecasts} | "
+        primary = "yes" if d.clan != MISSING_CLAN else "no"
+        print(f"{d.date} | {d.batch} | {d.clan} | {primary} | {d.forecasts} | {d.imm_hits}/{d.forecasts} | "
               f"{d.w01_hits}/{d.forecasts} | {1000*d.p95:.1f}")
 
 
