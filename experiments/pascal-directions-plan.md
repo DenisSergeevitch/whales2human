@@ -116,3 +116,70 @@ train with a moving reflection. On pilot 20 the file has 343 Pm
 marks then none after second 50. For pilot 27 even the whole
 file gives just three candidate peaks on the first channel at the
 chosen threshold despite 1,936 Pm markers. Keep these files.
+
+## Freeze for the 18 reserved files
+
+The new rule ends every competing history immediately. It admits
+more subsequent tracks than leaving old alternatives active. On pilot
+18, 235 returns, 78 with the extra check. Last vs A update MAE
+8.538 vs 9.534 microseconds. The median of B's own last three
+lag changes did much better (5.758). Preserve this secondary
+comparison on the reserved files. Neither other pilot supplied a
+pair. A single delayed copy in noise passed no pair and two planted
+trains yielded 36. Giving two independent trains the same drifting
+delays saved over 10 microseconds against Last but lost to B trend.
+This is a warning against interpreting any gain over Last alone.
+
+Lock [the program](pascal_directions.py) and the object generations
+below before retrieving the remaining audio. Process at 96 kHz,
+3.5–24 kHz. Detect energy peaks at 18 times previous block median.
+Require cross-channel correlation magnitude ≥.78, agreement ≥.55
+on each half, margin .05 against competing lags and 10 times the
+second channel reference. Use parabolic refinement
+of the absolute peak. Limit integer lag to 662 samples. Test a
+9,611-sample channel displacement separately.
+
+Suppress later same-band marks within 20 ms. Link at most 16 samples
+from last lag in 1.5 s. Require four clicks with common polarity
+and gaps .3 to 1.3 s (largest ≤1.5 times smallest). Require ≥60
+samples of lag separation between paths throughout and ≥20 ms
+separation between any A and B marks. Reject three cross times
+within a 12 ms window at any common shift. Take the first qualifying
+A at 50–300 ms after B in the second minute. Forecast at A +20 ms.
+Follow the first detected B-band arrival in 1.5 s of B. Count
+returns already present by the forecast, competing, sign mismatched
+and missing separately. Test the same cases requiring consistent lag
+sign, the same polarity and ≥.85 correlation throughout including
+the target, plus at least one A/B time gap ≤150 ms in the history.
+
+Compare the latest A quarter-step with Last, its opposite, B's
+quarter-step, B's median increment and the median combining B's
+three increments with A's earlier two. Use 999 random sets of
+nonzero rotations per file, seed 285, plus-one tail. Do not select
+winners by the secondary checks. Repeat the key score from row
+locators. A same-direction gain without beating trend or in the
+presence of unresolved propagation cannot support coordinated turns.
+
+| Station | Object | GCS generation | Bytes | Pilot SHA-256 or reserved GCS MD5 in base64 |
+| --- | --- | --- | --- | --- |
+| `2` | `1543540773.160821132406.flac` | `1744948114462880` | `29806627` | `M/nNXqRi3/h5l+EXPLao7g==` |
+| `11` | `DASBR2_20160901_170400.flac` | `1744914195541031` | `46186110` | `DgX70XJyW8GrVm+AU8x3kA==` |
+| `21` | `1677758505.160904200434.flac` | `1744956425673175` | `31270909` | `KRxA3Gv1XUlHHDsBTrNMmg==` |
+| `21` | `1677758505.160905105434.flac` | `1744956540727876` | `33325179` | `ItlU5ukN3YUr5kBrpl3e0g==` |
+| `12` | `1543540774.160906210146.flac` | `1744922314990857` | `31985683` | `U2l8JfjQDWhXdTfOVfywCw==` |
+| `12` | `1543540774.160907025146.flac` | `1744922356408361` | `34559042` | `XtHxKZqIda2MwSwNNEXuwA==` |
+| `18` | `DASBR4_20160909_054400.flac` | `1744938404612640` | `48915733` | `1089e364142166e321ca581873b69e1577ae97e03d6d3edba64f205f365c4299` |
+| `12` | `1543540774.160910032146.flac` | `1744922998385578` | `31758768` | `k+JGONEBQ1tqCeidxC2UXg==` |
+| `11` | `DASBR2_20160911_011600.flac` | `1744917805369322` | `45978204` | `2fkWtbZPGfnTaWJ33qYd2w==` |
+| `16` | `1544044581.160912010202.flac` | `1744933549105238` | `36110136` | `7yfpSX0ThrZfZha64/CIzQ==` |
+| `20` | `1543540773.160913085711.flac` | `1744952218044664` | `31049247` | `558a32eb6aab681c7d6421e12029bd516b29b0dfb6ca308027d94300fdb3f93a` |
+| `16` | `1544044581.160914064202.flac` | `1744934011993211` | `31745750` | `S8NprN4uizGr0JK1K8p8OQ==` |
+| `12` | `1543540774.160915182146.flac` | `1744924184738559` | `26855095` | `XWT9INjZYTx18wTaA9x7sQ==` |
+| `12` | `1543540774.160917063146.flac` | `1744924503426906` | `34298248` | `RR5RjRnD3ekVVqGs5CNyWg==` |
+| `16` | `1544044581.160919053202.flac` | `1744935058458368` | `30737045` | `baTSOQuymH+fklkpl25vhw==` |
+| `22` | `1678532634.160923203441.flac` | `1744965282305224` | `37049574` | `lDtO4sQaAc2eaduZkfVHYQ==` |
+| `28` | `1544044581.160924235833.flac` | `1744986592111580` | `33030433` | `gp7MJprNiWD6H34PpRtIQA==` |
+| `27` | `1677738025.160925002350.flac` | `1744984518144942` | `32562891` | `f2879ed665193f7981c8677e4a97a5e1e372429e2e6e81f2fd683fa3a34724aa` |
+| `25` | `1544081436.160926032741.flac` | `1744979099690216` | `32158204` | `aa2PtHGYBoXlqIaV5wDOAg==` |
+| `25` | `1544081436.160927061742.flac` | `1744980264773073` | `27219295` | `ILkbGkQg+Fn97LEdobAY+A==` |
+| `28` | `1544044581.160928033437.flac` | `1744989846514296` | `30540746` | `8noBrQNZwBFNLGdaggmTyg==` |

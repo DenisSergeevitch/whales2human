@@ -3,7 +3,6 @@ import argparse
 import hashlib
 from collections import Counter
 from dataclasses import dataclass
-from math import ceil
 from pathlib import Path
 from statistics import median
 
@@ -78,20 +77,22 @@ def filtered(raw, rate):
 
 
 def tracks(pulses, counts):
-    """Keep distinct clicks. Take the nearest prior lag, without time extrapolation."""
+    """Keep distinct clicks. Never continue competing histories."""
     histories = []
     for c in pulses:
+        histories = [h for h in histories if c.i-h[-1].i <= 1.5*R]
         if any(c.i-h[-1].i < WAIT and abs(c.lag-h[-1].lag) <= 16
-               for h in reversed(histories[-100:])):
+               for h in histories):
             counts["subpulse"] += 1
             continue
-        recent = [h for h in histories if c.i-h[-1].i <= 1.5*R and abs(c.lag-h[-1].lag) <= 16]
+        recent = [h for h in histories if abs(c.lag-h[-1].lag) <= 16]
         if len(recent) == 1:
             h, = recent
             h.append(c)
         else:
             if recent:
                 counts["ambiguous"] += 1
+                histories = [h for h in histories if h not in recent]
             h = [c]
             histories.append(h)
         # Expose an immutable snapshot. The same list can grow later.
@@ -129,8 +130,9 @@ def select(pulses, end, counts):
             continue
         counts["anchor"] += 1
         future = seq[j+1:]
-        hit = next((h[-1] for h in future if abs(h[-1].lag-z.lag) <= 16
+        link = next((h for h in future if abs(h[-1].lag-z.lag) <= 16
                     and h[-1].i-z.i <= 1.5*R), None)
+        hit = link[-1] if link else None
         a = next((h for h in future if .05*R <= h[-1].i-z.i <= .30*R
                   and h[-1].i >= 60*R and regular(h) and separate(h, b)), None)
         if not a:
@@ -139,6 +141,8 @@ def select(pulses, end, counts):
             counts["already"] += 1
         elif not hit:
             counts["missing"] += 1
+        elif len(link) < 2 or link[-2] != z:
+            counts["competing"] += 1
         elif hit.corr*z.corr <= 0:
             counts["polarity"] += 1
         else:
@@ -154,12 +158,131 @@ def inspect(x, y):
     return cases
 
 
-if __name__ == "__main__":
-    import sys
-    for name in sys.argv[1:]:
-        data, fs = sf.read(name)
-        print(Path(name).name)
+def strict(a, b, hit):
+    # Apply only after scoring the main rule. Same delay sign reduces
+    # a direct vs surface ambiguity without establishing emitter identity.
+    return (min(z.lag*b[-1].lag for z in a+b+(hit,)) > 0
+            and min(np.sign(b[-1].corr)*z.corr for z in a+b+(hit,)) >= .85
+            and min(abs(c.i-d.i) for c in a for d in b) <= .15*R)
+
+
+def score(a, b, hit):
+    change = np.diff([z.lag for z in b])
+    step = (a[-1].lag-a[-2].lag)/4
+    # Two local trends. The shared control uses B's previous increments
+    # and those of A up to, but excluding, A's most recent pulse.
+    trend = median(change)
+    common = median([*change, *np.diff([z.lag for z in a[:-1]])])
+    return US*np.array([hit.lag-b[-1].lag, 0, step, -step, change[-1]/4, trend, common])
+
+
+def summary(cases, details=False):
+    for i, (a, b, z) in enumerate(cases):
+        if details:
+            print("case", i, int(strict(a, b, z)), *(f"{v.i}:{v.lag:.7f}" for v in a+b+(z,)))
+    if not cases:
+        return
+    m = np.stack([score(*case) for case in cases])
+    loss = abs(m[:, :1]-m[:, 1:])
+    better = loss[:, 0]-loss[:, 1]
+    subset = np.array([strict(*c) for c in cases])
+    print("loss", len(loss), *np.round(loss.mean(0), 5), "wins", sum(better > 0))
+    if any(subset):
+        print("strict", sum(subset), *np.round(loss[subset].mean(0), 5))
+    return m, subset
+
+
+def pool(results, mask_strict=False):
+    labels = sorted(results)
+    days = []
+    rng = np.random.default_rng(285)
+    for station, f in labels:
+        m, mask = results[station, f]
+        if mask_strict:
+            m = m[mask]
+        if not len(m):
+            continue
+        loss = abs(m[:, :1]-m[:, 1:])
+        displaced = [abs(m[:, 0]-np.roll(m[:, 2], k)).mean() for k in range(1, len(m))]
+        days.append((station, f, loss.mean(0), len(m),
+                     rng.choice(displaced, size=999) if displaced else None))
+    if not days:
+        print("no eligible returns")
+        return
+    def report(group, name):
+        if group:
+            mean = np.mean([d[2] for d in group], axis=0)
+            print(name, "dates", len(group), "scores", sum(d[3] for d in group),
+                  "MAE", *np.round(mean, 6), "saving", round(mean[0]-mean[1], 6))
+    report(days, "all" if not mask_strict else "strict")
+    possible = [d for d in days if d[-1] is not None]
+    if possible:
+        actual = np.mean([d[2][1] for d in possible])
+        shifted = np.mean([d[-1] for d in possible], 0)
+        print("shift", len(possible), "dates", actual, shifted.mean(),
+              (1+sum(shifted <= actual))/1000)
+    if not mask_strict:
+        for i in [0, 1]:
+            for key in sorted({d[i] for d in days}):
+                report([d for d in days if d[i] != key], f"omit {key}")
+
+
+def planted(echo=False, drift=False):
+    """Put shaped bipolar transients in independent noise. Seconds use channel 1."""
+    rng = np.random.default_rng(171)
+    fs = 192000
+    raw = rng.normal(0, .002, (fs*90, 2))
+    t = np.arange(-100, 100)/fs
+    def plant(at, lag, shape):
+        wave = np.sin(2*np.pi*shape*t)*np.exp(-(t/.00014)**2)
+        for k, shift in enumerate((0, lag)):
+            i = round(fs*at+shift*fs/R)
+            raw[i-100:i+100, k] += .2*wave
+    for at in np.arange(53, 89, .51):
+        tilt = 8*np.sin(2*np.pi*at/6) if drift else 0
+        plant(at, -340+tilt, 11500)
+        if echo:
+            plant(at+.08+.0004*np.sin(at), 360, 11500)
+    if not echo:
+        for at in np.arange(53.13, 89, .61):
+            tilt = 8*np.sin(2*np.pi*at/6) if drift else 0
+            plant(at, -155+tilt, 15000)
+    return filtered(raw, fs)
+
+
+def main(root, dev, details):
+    for echo, drift in [(False, False), (True, False), (False, True)]:
+        print("plant", echo, drift)
+        cases = inspect(*planted(echo, drift))
+        summary(cases)
+    scores = {}
+    manifest = Path(__file__).with_name("pascal-files.sha256")
+    for line in manifest.read_text().splitlines():
+        d, f, generation, size, digest = line.split()
+        if (int(d) in PILOT) != dev:
+            continue
+        file = root/f
+        with file.open("rb") as stream:
+            if file.stat().st_size != int(size) or hashlib.file_digest(stream, "sha256").hexdigest() != digest:
+                raise ValueError(f"Check {f}, generation {generation}")
+        data, fs = sf.read(file)
+        print("file", d, f, fs, len(data), flush=True)
         x, y = filtered(data, fs)
         del data
-        inspect(x, y)
+        cases = inspect(x, y)
+        if cases:
+            scores[d, f] = summary(cases, details)
+        print("displaced", end=" ")
         inspect(x, np.roll(y, 9611))
+        del x, y
+    pool(scores)
+    pool(scores, True)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("root", type=Path)
+    parser.add_argument("--dev", action="store_true")
+    parser.add_argument("--details", action="store_true")
+    args = parser.parse_args()
+    main(args.root, args.dev, args.details)
