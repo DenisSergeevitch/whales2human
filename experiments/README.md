@@ -344,6 +344,64 @@ other CSV rows (one-based with header), seconds since other start,
 observed log movement, baseline, update and squared-error saving.
 Offsets in samples label the earlier-motion and clock controls.
 
+## Pitch delay
+
+[T-132 result](../theories/failed/pitch-delay.md) · [Plan and checks](pitch-delay-plan.md)
+· [Script](pitch_delay.py). Tested with Python 3.14.7 on macOS.
+The synthetic counterexample needs no whale data.
+
+```sh
+D="$(mktemp -d)"
+python3 -m venv "$D/env"
+P="$D/env/bin/python"
+"$P" -m pip install numpy==2.5.3 scipy==1.18.1
+"$P" -I experiments/pitch_delay.py --synthetic
+```
+
+At .18 Hz with zero true delay, the delayed template wins **360/360**
+times under the .20 Hz lower limit and **0/360** under .15 Hz.
+At .30 Hz both choose the correct timing for all phases in both conditions.
+
+Use [S19A](../SOURCES.md#s19a-retagged-deployment) for arrival times
+and [S06 v2](../SOURCES.md#s06-depth-and-posture) for pitch and pressure.
+Download the eight indicated MAT files individually into D or use the
+full archive below (about 3 GB). The script checks SHA-256 against
+[inputs.sha256](inputs.sha256) and the two T-37 hashes for S19A and
+103a. No manual matching or audio interpretation required.
+
+```sh
+curl -fsSL --retry 2 'https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv' -o "$D/calls.csv"
+# Skip these archive steps if you already have the eight files.
+curl -fsSL --retry 2 'https://data.mendeley.com/public-api/zip/msvscjgtfp/download/2' -o "$D/jacobs.zip"
+for tag in 14_106a 14_114b 14_119b 15_061b 15_078a 15_085a 15_090b 16_103a; do
+    unzip -jn "$D/jacobs.zip" "*/sw${tag}prh10.mat" -d "$D"
+done
+"$P" -I experiments/pitch_delay.py "$D" --details
+"$P" -I experiments/pitch_delay.py "$D" --transfer --details
+```
+
+Omit `--details` for summaries. Expect 90/213 delay wins, correlation
+.350118 → .349820, 52 matched pairs, 18 two-tag cases and 65/128 sign
+flips. Transfer alone gives 14/23, .388356 → .401037, no matches.
+The wider grid gives gains of −.085631 and −.092117. Both sets are used.
+
+Each `event` gives tag, CSV row (header = 1), last pre-arrival sample
+(zero-based), frequency, reference sample or dash, isolation and pulse
+flags, ordinary and delayed correlations, then gains on the actual,
+earlier, artificially shifted and reference windows. Last are extended
+frequency and gain. `skip` gives the first failed screen. `link` gives
+the other tag, offset shift in seconds (0 or 30) and the two CSV rows.
+For row 3634 expect k=16982, reference 16000, .20 → .18 Hz and
++.715189 → −.011540 gain.
+
+A separate Codex implementation used decimal times, direct scans,
+least squares at each frequency and a different time origin. It
+recovered all 236 forecast anchors, 52 control indices, two-tag
+counts, synthetic wins and primary correlations within 10⁻⁹. It caught
+three exactly .10 ms ties in the extra pulse screen. The
+[decision log](pitch-delay-plan.md) preserves the initial result.
+This checks the same measurements. The published commands run one implementation.
+
 ## Vertical array
 
 [Plan](vertical-plan.md) · [detector](vertical.py) · [independent check](vertical_check.py) · [result](../theories/failed/vertical-order.md).
@@ -943,6 +1001,41 @@ mkdir -p "$D/S23"
 curl -fLsS https://zenodo.org/api/records/5014421/files/spermwhale_sonar_state_series.csv/content -o "$D/S23/spermwhale_sonar_state_series.csv"
 python3 -I experiments/positive_control.py "$D/S23/spermwhale_sonar_state_series.csv" --explore
 The [plan](positive-control-plan.md) was frozen before any outcome. Expect 31 exposure and 4 control period starts; **1 exposure and 1 control scored**; verdict *FAILS* for both outcomes. Lines after `EXPLORATORY` were added afterwards. They show 5 of 6 whales with a lower buzz share during exposure, and the looser design at **5 cues, O 4, E 1.93, p 0.0683**. A second implementation written only from the plan reproduced the planned counts.
+## Type switching
+
+[Plan](type-switch-plan.md) · [analysis](type_switch.py) · [result](../theories/failed/type-switch.md).
+Uses the [S01](../SOURCES.md#s01-dominica-dialogues) dialogue CSV and the
+[S05](../SOURCES.md#s05-birth-encounter) Haifa CSV under the same external `D`.
+Both are SHA-256 checked. Standard library only, Python 3.11+.
+
+```sh
+python3 -I experiments/type_switch.py "$D" --transfer
+python3 -I experiments/type_switch.py "$D" --secondary
+python3 -I experiments/type_switch.py "$D" --margin 0.2
+python3 -I experiments/type_switch.py "$D" --alt
+```
+
+Each run first prints the post hoc cross-view screen (added after review, not
+in the frozen plan): 58 role-1 links touching 109 rows. Expect 298 development
+cases, a date-mean gain of −0.00383 bits and a future
+placebo of +0.02810, with an MH log OR of +0.0385 and a rotation tail of .432.
+S05 gives 319 cases, 33/82 vs 47/237 and a pooled gain of +0.00303. The later
+S01 dates give 89 cases and +0.00586. `--secondary` gives 298 cases and
++0.00285, `--margin 0.2` 376 and −0.00158, `--alt` 265 and −0.01990. Add
+`--no-screen` for the earlier version: 299 cases and −0.00379, S05 +0.00308,
+later S01 93 and +0.00573, secondary +0.00291, margin 377 and −0.00156, alt
+266 and −0.02007. Add `--details` for one `op` line per
+case. Each line gives the date, recording, the `P_B`, `C_A` and `X_B` rows
+(one-based with header), the cue, the future placebo, the outcome and the
+baseline features. No manual decisions. After review, both codas of every
+transition in the two history-rate features must have ended by `X_B` minus
+the margin. No case changed, so all of the expected values above still hold.
+Each run first prints a reconciled inventory. With `--transfer` expect
+development 2,453 candidate codas = 298 retained + 2,155 excluded, S05
+5,731 = 319 + 5,412 and later S01 592 = 89 + 503 (1 and 4 disputed role-1
+credits; earlier version 299 + 2,154 and 93 + 499). The exclusions include
+113, 200 and 11 ineligible `X_B` and 190, 96 and 69 first codas of a role.
+These two counts were not reported in the first version.
 
 ## Buzz peaks and pitch
 
