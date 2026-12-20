@@ -113,8 +113,12 @@ def notebook_cases(rows, orn):
                 if not near or max(orn[k] for k in near) != 0:
                     continue
                 group = 0
-            cases.append(dict(i=idx, orn=group, change=int(flip or last),
-                              flip=int(flip), last=int(last),
+            other = any(conv[k] != conv[j] and rows[block[k]]["whale"] != rows[idx]["whale"]
+                        for k in range(j + 1, min(len(conv) - 1, j + 5)))
+            r = rows[idx]
+            cases.append(dict(i=idx, row=r["row"], book=r["book"], tag=r["tag"],
+                              day=r["day"], orn=group, change=int(flip or last),
+                              flip=int(flip), last=int(last), other=int(other),
                               from_end=len(block) - 1 - j))
     return cases
 
@@ -140,6 +144,131 @@ def phase1(rows, orn):
     print("rows out of time order within a recording book:", order)
 
 
+def stratum(x):
+    return (x["book"], min(x["from_end"], 5))
+
+
+def mh_or(cases, outcome, labels=None):
+    tab = defaultdict(lambda: [0, 0, 0, 0])
+    for k, x in enumerate(cases):
+        g = x["orn"] if labels is None else labels[k]
+        tab[stratum(x)][(0 if g else 2) + (0 if x[outcome] else 1)] += 1
+    num = den = 0.0
+    for a, b, c, d in tab.values():
+        n = a + b + c + d
+        num += a * d / n
+        den += b * c / n
+    return num / den if den else float("inf")
+
+
+def permute(cases, outcome, observed, rng):
+    idx = defaultdict(list)
+    for k, x in enumerate(cases):
+        idx[stratum(x)].append(k)
+    labels = [x["orn"] for x in cases]
+    hits = 0
+    for _ in range(DRAWS):
+        new = labels[:]
+        for ks in idx.values():
+            vals = [labels[k] for k in ks]
+            rng.shuffle(vals)
+            for k, v in zip(ks, vals):
+                new[k] = v
+        if mh_or(cases, outcome, new) >= observed - 1e-12:
+            hits += 1
+    return (hits + 1) / (DRAWS + 1)
+
+
+def expected(cases, outcome):
+    """Ornamented hits expected from control rates in the same stratum."""
+    rate = defaultdict(lambda: [0, 0])
+    for x in cases:
+        if not x["orn"]:
+            rate[stratum(x)][0] += x[outcome]
+            rate[stratum(x)][1] += 1
+    e = n = 0.0
+    for x in cases:
+        if x["orn"] and rate[stratum(x)][1]:
+            h, m = rate[stratum(x)]
+            e += h / m
+            n += 1
+    return e, n
+
+
+def views(rows):
+    per = Counter((r["day"], r["tag"]) for r in rows)
+    best = {}
+    for (day, tag), n in sorted(per.items()):
+        if day not in best or n > per[(day, best[day])]:
+            best[day] = tag
+    return best
+
+
+def odds(a, b, c, d):
+    return (a * d) / (b * c) if b * c else float("inf")
+
+
+def score(rows, orn, show_rows):
+    cases = notebook_cases(rows, orn)
+    rng = random.Random(SEED)
+    (a, b), (c, d) = two_by_two(cases)
+    print(f"Reproduction: ornamented {a}/{a + b} changed, others {c}/{c + d}, OR {odds(a, b, c, d):.3f}")
+
+    orn_c = [x for x in cases if x["orn"]]
+    end_only = sum(1 for x in orn_c if x["last"] and not x["flip"])
+    print(f"S1 end credit only: {end_only} of {a} ornamented changes; "
+          f"ornamented codas last in block {sum(x['last'] for x in orn_c)}/{len(orn_c)}, "
+          f"others {sum(x['last'] for x in cases if not x['orn'])}/{c + d}")
+
+    f = Counter((x["orn"], x["flip"]) for x in cases)
+    print(f"S2 flip only, unstratified: ornamented {f[1, 1]}/{f[1, 1] + f[1, 0]}, "
+          f"others {f[0, 1]}/{f[0, 1] + f[0, 0]}, OR {odds(f[1, 1], f[1, 0], f[0, 1], f[0, 0]):.3f}")
+
+    obs = mh_or(cases, "flip")
+    p = permute(cases, "flip", obs, rng)
+    e, n = expected(cases, "flip")
+    hit = sum(x["flip"] for x in orn_c)
+    drop = [x for x in cases if x["day"] != "2015-03-02"]
+    no_big = mh_or(drop, "flip")
+    print(f"PRIMARY flip, MH by book x remaining: OR {obs:.3f}, permutation p {p:.4f}; "
+          f"ornamented {hit}/{len(orn_c)} vs {e:.2f} expected over {n:.0f} matched; "
+          f"without 2015-03-02 OR {no_big:.3f}")
+    if obs >= 1.30 and p < 0.05 and no_big > 1:
+        verdict = "SURVIVES position"
+    elif obs < 1.15 or p >= 0.10:
+        verdict = "FAILS"
+    else:
+        verdict = "INCONCLUSIVE"
+    print("Decision:", verdict)
+
+    best = views(rows)
+    one = [x for x in cases if best[x["day"]] == x["tag"]]
+    o1 = mh_or(one, "flip")
+    print(f"S3 one view per date: ornamented {sum(x['orn'] for x in one)}, OR {o1:.3f}, "
+          f"p {permute(one, 'flip', o1, rng):.4f}")
+
+    o4 = mh_or(cases, "other")
+    e4, _ = expected(cases, "other")
+    print(f"S4 other-whale flip: ornamented {sum(x['other'] for x in orn_c)}/{len(orn_c)} vs "
+          f"{e4:.2f} expected, OR {o4:.3f}, p {permute(cases, 'other', o4, rng):.4f}")
+
+    print("S5 date | ornamented | flips | expected | leave-date-out MH OR")
+    for day in sorted({x["day"] for x in orn_c}):
+        sub = [x for x in cases if x["day"] == day]
+        ed, nd = expected(sub, "flip")
+        hd = sum(x["flip"] for x in sub if x["orn"])
+        rest = mh_or([x for x in cases if x["day"] != day], "flip")
+        print(f"  {day} | {sum(x['orn'] for x in sub)} | {hd} | {ed:.2f} | {rest:.3f}")
+
+    misses = [x for x in orn_c if not x["flip"]]
+    print(f"S6 ornamented without flip: {len(misses)}; first five CSV rows:",
+          [x["row"] for x in misses[:5]])
+    if show_rows:
+        for x in orn_c:
+            print("row", x["row"], x["day"], x["tag"], "remaining", x["from_end"],
+                  "flip", x["flip"], "other", x["other"], "last", x["last"])
+
+
 def main(argv):
     if len(argv) < 3:
         raise SystemExit(__doc__)
@@ -149,7 +278,7 @@ def main(argv):
     if "--phase1" in argv:
         phase1(rows, orn)
         return
-    raise SystemExit("Scoring is added after the plan is frozen.")
+    score(rows, orn, "--rows" in argv)
 
 
 if __name__ == "__main__":
