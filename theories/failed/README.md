@@ -43,5 +43,6 @@ A failed prediction rules out a particular explanation under particular conditio
 | [T-213 Next marked turn](next-turn.md) | Only 35.8% of the delayed excess survived requiring adjacency by onset. | Separate starts already known by the last click. |
 | [T-227 · Follow the caller’s earlier vertical pace](vertical-pace.md) | On 53 paired openings the five-second depth error rose from 0.28119 to 0.28250 m. | Separate shared motion before the first click from a later change by the second animal. |
 | [T-216 · Regular activity on a second tag](regular-time.md) | Small gains against motion and feeding context lost to B history on two pairs. | Require measured range and enough low-activity minutes. |
+| [T-317 · B copies the coda type it has just heard](type-matching.md) | Adding A's latest expert type worsened the held-out forecast by 0.0086 bits (date mean), on 0 of 4 large dates. After leaving its own type, B landed on A's type 31 times vs 31.45 expected. | Separate self-repetition from copying: score only cases where B's previous type differs from A's latest. |
 
 [Live questions](../current/) · [Experiment log](../../LOG.md) · [Source credits](../../SOURCES.md)

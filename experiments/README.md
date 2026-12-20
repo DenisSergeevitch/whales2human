@@ -1720,3 +1720,26 @@ and v, actual future depth and six forecasts in metres. Positive
 changes mean deeper. Clean excludes other marked series during the
 two seconds on either tag. The earlier control shifts the observation
 and target windows together and keeps the original fast labels.
+
+## T-317 type matching
+
+[T-317](../theories/failed/type-matching.md) uses the [S19A](../SOURCES.md#s19a-retagged-deployment)
+retagged table only (SHA-256 `17b37605…069856`, checked by the script). Save it as
+`$D/S19A/dswp-2014-2016-retagged-maor-2025.csv` outside the checkout. Tested with
+Python 3.13.18, NumPy 2.5.3 and SciPy 1.18.1. No manual decisions.
+
+```sh
+D="$HOME/whales2human-inputs"
+mkdir -p "$D/S19A"
+curl -fLsS https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv -o "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv"
+python3 -I experiments/type_matching.py "$D" --details      # expert types
+python3 -I experiments/type_matching.py "$D" --secondary --later
+python3 -I experiments/type_matching_check.py "$D"          # separate recount
+```
+
+Expect 2,423 development codas = 582 retained + 1,841 excluded, 334 matches
+against 341.09 expected, date-mean gain **−0.00858** bits, decoy rank 3.0%,
+older cue −0.00286, verdict REFUTED. sw103a: 23 cases, 8 matches, gain −0.00362.
+Click count: −0.00938. Spent dates: 144 cases, −0.00061. The recount prints the
+same per-date cases and matches and 31/248 matches when `P_B` differs from `C_A`.
+Runs in about 15 s.
