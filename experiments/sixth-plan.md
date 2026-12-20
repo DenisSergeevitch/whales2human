@@ -1,0 +1,38 @@
+# Does a sixth click predict a sixth click in the next voice?
+
+20 December 2026 · @vicistomin with OpenAI Codex · exploratory plan before scoring
+
+[W04](../discoveries/fourth-click.md) suggests a call's own acceleration already predicts its length. [T03](../theories/current/endings.md) asks how much depends on annotation. Test whether a preceding voice helps predict continuation **after seeing the new call through click five**. The hypothesis is positive matching. A sixth mark by A raises the predicted chance of a sixth by B. This is a fixed count and horizon, without classifying an ornament.
+
+Earlier work on these recordings is known, including [#4](https://github.com/DenisSergeevitch/whales2human/pull/4) on turn copying, [#15](https://github.com/DenisSergeevitch/whales2human/pull/15) on half-second counts, [#22](https://github.com/DenisSergeevitch/whales2human/pull/22) on overlapping clicks and [#25](https://github.com/DenisSergeevitch/whales2human/pull/25) on single-call acceleration. The new comparison tests the information in one extra mark over **both five-click prefixes**. I have seen these sources and earlier outcomes, including the birth data for another question. I have not scored this rule.
+
+## Forecast
+
+1. Use [S01](../SOURCES.md#s01-dominica-dialogues) development dates only, one selected view in date order (sw106a, 114b, 119a, 061b, 078a, 085a, 090a). Add [S04](../SOURCES.md#s04-may-recordings) sw140b and 143a. Use the [27 first sheets](README.md#other-recordings) except those with blank roles and disputed sw140b 27 and sw143a 8 as in #11. B is role 1 or Focal 1, any other role can be A (May Focal 0 pooled). Flag B if a role 1 on another tag that day matches all first four gaps within 2 ms. Use only prefixes for this conservative audit. Exclude flagged B from prediction and continuation history, leave every start in chronological order.
+2. Within each REC or sheet take **the immediately preceding onset** A before each B, before filtering either. No skipping unsuitable calls. Require distinct roles, unique onset times for both, and B starting 50–6000 ms after A inclusive. Require five marked clicks in each call. Issue at B5 only if A5 was at least 500 ms earlier. Define a sixth as the next mark in the same annotated call within 400 ms after its fifth, for both A and B. This gives 100 ms clearance even for a negative cue. Predict annotated continuation only. No mark in the window need not mean silence.
+3. Reserve [S05](../SOURCES.md#s05-birth-encounter) for one separate transfer after freezing the tagged analysis. Use segment-local tracks, any distinct A and B, TfS in seconds plus intervals within Recording. Keep starts of internal-zero rows (898, 3123, 3546) as barriers but treat them as having no usable gaps. All segments together count as one encounter. Fit on all eligible tagged dates. Never refit on S05.
+
+## Rival and falsification
+
+- Shared pace or a local run of long calls could explain matching. Predict using ridge logistic regression, once with the following history and once adding only the binary A6 mark. For each prefix use natural logs of the first four gaps, elapsed time to click five and the fourth gap divided by the median of the first three, plus the W04 sharp indicator. Add log onset lag, counts of all and B starts in the 20 s immediately before A, and the number and add-one smoothed fraction with a sixth among B's earlier five-click calls starting within 60 s before A whose 400 ms windows closed by A's start. Same file only.
+- Leave one whole date out. On training rows standardize each predictor to population SD one (constant features zero), penalize slopes with 5 times their sum of squares added to summed negative log likelihood. No tuning. Average squared probability error (Brier score) within each test date, then equally across dates. Gain = baseline minus augmented. Show raw counts by A6, paired errors, cue coefficient direction, equal-date and pooled results, and range after deleting each date and **refitting**. Keep row locators for every miss.
+- Rotate A6 labels cyclically in onset order within recording, A role and A five-click span bin (<600 ms or longer). Refit every fold for 999 draws, seed 20261220. Count movable observations and add-one upper tail. This challenges specificity, with imperfect rhythm matching and limited exchangeability.
+- Rescore fixed predictions separately where A's full window closed ≥100 ms before B started, where some **other call** has a mark in the file at or after B5 + 400 ms, and excluding pairs with any of the first five or in-window sixth marks within 8 ms of another role's mark. The latter two are retrospective checks for edge effects and attribution. Also refit on S01 alone with and without [S06](../SOURCES.md#s06-depth-and-posture) pre-A downward speed added to both models (W02 trailing five-sample depth medians at 6 and 1 s before A, same release stops, common covered cases).
+- Require ≥5 scored dates, ≥20 examples each with and without A6, and ≥20 B6 positives and negatives. With that support retire the specific rule for nonpositive gain or a nonpositive full tagged cue coefficient. A candidate needs gain ≥0.005, improvement on ≥2/3 of scored dates, positive gain after every deletion and in each check, ≥20 movable cases, rotation tail ≤0.05 and positive transfer. Otherwise inconclusive. The separate encounter cannot rescue a failed tagged rule. No claim of hearing or causality. Independently reconstruct cases and scores.
+
+Replay from the repository root with Python 3.12, NumPy 2.4.6, SciPy 1.15.3 and xlrd 2.0.2. Run `python3 -I experiments/sixth.py "$D" --details --movement`, adding `--birth` for transfer. Use only the original [hash-checked inputs](inputs.sha256) outside the repository.
+
+## After tagged scores, before transfer
+
+The positive raw contrast (20/57 vs 37/289) did not improve held-out forecasts (0.12592253 vs 0.12946091 Brier). Retire the rule. Only 26/999 shifted versions did as well as the real cue. A disrupted cue may be worse than an unhelpful real one.
+
+Preserve the verdict and the transfer exactly as defined. Two **post hoc diagnostics on the tagged observations only** will examine this tension.
+
+1. For the raw count with both sixth marks, calculate the exact expectation and upper tail over the same file, A role and A span rotations. Show how much can move and the two cue groups' expected B6 totals from the original held-out baseline. This tests whether 20 is unusual in local context.
+2. Is the information already present in B's opening? Mask B's seven shape variables in both models and refit on the same tagged pairs, then repeat separately on the early subset with A's window resolved before B starts. Keep both A's prefix and the history. This deliberately weaker comparison still conditions on B reaching click five. It cannot establish a real-time forecast of entry.
+
+No further tuning. The score for S05 will use both prefixes and the fixed tagged fit, irrespective of the diagnostic results.
+
+## After both runs
+
+S05 scored 0.05385592 vs 0.05383498 (gain +0.00002094). It is now used. Four of the eight forecast pairs on the most influential date, sw106a, fall beyond the [W02 pressure stop](dive.py). All four were misses for the added cue relative to baseline. Because the wearer label there may be unreliable, do one post hoc audit of attribution. Keep both May dates and refit the tagged comparison excluding every S01 pair without pre-A movement coverage under the planned W02 rule. List those pairs and show both scores. This checks sensitivity to assignment, without changing the model, primary sample, transfer or decision.
