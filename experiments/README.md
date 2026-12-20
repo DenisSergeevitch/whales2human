@@ -1245,6 +1245,31 @@ probabilities in the order of the forecast table. Donors are
 alphabetical excluding the recipient. All source hashes checked
 by the script for the input CSV.
 
+## Return clock
+
+[Plan](return-clock-plan.md) · [analysis](return_clock.py) · [result](../theories/current/return-clock.md).
+Use the S01 dialogues and all 27 S04 worksheets [above](#other-recordings).
+Keep `D` outside the checkout. Add the [S19A](../SOURCES.md#s19a-retagged-deployment)
+table. All inputs are checksum checked. Tested on Python 3.14.8.
+
+```sh
+curl -fLsS https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv -o "$D/dswp-2014-2016-retagged-maor-2025.csv"
+python3 -m venv "$D/clock-env"
+"$D/clock-env/bin/python" -m pip install numpy==2.5.5 scipy==1.18.1 xlrd==2.0.2
+"$D/clock-env/bin/python" -I experiments/return_clock.py "$D" --details
+```
+
+After the [two-tag correction](../theories/current/return-clock.md#two-tag-correction),
+expect 493 development returns (+.0000501 bits) and 133 transfer returns
+(+.0272439, shift tail .012). Details show conflicting links and abstained
+windows before the retained trials. Add `--original` for the first estimates.
+The original run has 523 development returns (+.0058412 bits), 133 transfer returns
+(+.0288154 bits), shift tail .010. Last digits can vary with math libraries.
+Each `trial` line gives date, recording, 1-based anchor and return rows
+(including the header), seconds, flag for A within 100 ms before return,
+baseline bits, updated bits and savings. Post hoc checks follow. Use
+`--development-only` to skip transfer and diagnostics.
+
 ## Pursuit rate
 
 [PR #101](https://github.com/DenisSergeevitch/whales2human/pull/101)

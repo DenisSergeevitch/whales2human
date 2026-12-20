@@ -45,3 +45,5 @@ A [PASCAL direction forecast](pascal-directions.md) scored 182 returns. Only one
 The [Bahamas echo check](bahamas-echo.md) found two late peaks that each fit two candidate tracks. No pair passed the assignment test.
 
 Off [Guadeloupe](guadeloupe.md), 74 regular windows yielded no recent pair with disjoint arrivals. A single mark entered five windows.
+
+The [return clock](return-clock.md) tested time until the next marked start. It missed two criteria and leaves the joint pattern question open.
