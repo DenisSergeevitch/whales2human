@@ -44,7 +44,7 @@ For each binary endpoint, aggregate scored forecasts to a date-level proportion.
 
 The equal-weight-per-date version is a co-primary sensitivity, not a replacement. Report both weighted and equal-weight values before interpreting either.
 
-Null controls use 10,000 deterministic date-cluster permutations. For the batch null, permute batch labels among whole dates within each clan and compute `R2(batch | clan)` and `T_var`. For the clan null, permute clan labels among whole dates within each batch. The primary decision uses the batch-null two-sided permutation p-value for `R2(batch | clan)`, as pre-specified for E1; the clan-null and both `T_var` permutation distributions are reported beside it. Use the `(1 + exceedances)/(1 + permutations)` two-sided convention.
+Null controls use 10,000 deterministic date-cluster permutations. For the batch null, permute batch labels among whole dates within each clan and compute `R2(batch | clan)` and `T_var`. For the clan null, permute clan labels among whole dates within each batch. Because a partial `R2` is nonnegative and E1 predicts an excess of batch explanatory power, its randomization p-value is the upper tail, `(1 + count(null >= observed))/(1 + permutations)`. `T_var` and the two-group contrasts use two-sided empirical-tail p-values, `min(1, 2 * min(P(null <= observed), P(null >= observed)))`, with the same plus-one correction. The clan-null and both `T_var` permutation distributions are reported beside the primary batch null.
 
 Uncertainty uses 10,000 date-cluster bootstrap resamples. Report percentile 95% intervals for `Y_imm`, `Y_w01`, `Delta_w01` and `T_var`, and the date/batch decomposition tables needed to audit the estimate.
 
@@ -53,7 +53,7 @@ Uncertainty uses 10,000 date-cluster bootstrap resamples. Report percentile 95% 
 Primary batch labels remain unmerged except where this plan explicitly permits adjacent-season grouping:
 
 1. Within PALI: `ESP-2000` versus `GAL-2013`; and `ESP-2000` versus `GAL-2014` if the latter qualifies.
-2. Within SH: adjacent `JPN-2007`/`JPN-2008` combined versus adjacent `GAL-2013`/`GAL-2014` combined; if `MID-2013` has at least two dates, also report its pairwise comparisons with those two groups.
+2. Within SH: adjacent `JPN_Og-2007`/`JPN_Og-2008` combined versus adjacent `GAL-2013`/`GAL-2014` combined; if `MID-2013` has at least two dates, also report its pairwise comparisons with those two groups. The upstream shorthand `JPN` is resolved to the only S02 SH Japanese location code, `JPN_Og`; this is a label resolution, not a threshold or outcome change.
 3. Within RI: adjacent `JPN_Ku-2007`/`JPN_Ku-2008` combined versus `GAL-1985` and versus `SOC-1999`, plus `GAL-1985` versus `SOC-1999` when cells qualify.
 4. Within batch `GAL-2013`: PALI versus all non-PALI clans, with individual clan cells tabulated.
 5. Cross-team Galápagos diagnostic: S03 versus all S02 GAL rows, reporting `Y_imm`, `Y_w01` and `G_cliff`. Because dates and sampling frames differ, this is descriptive unless a defensible overlapping population subset is explicit in the output.
