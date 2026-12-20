@@ -130,4 +130,6 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-21 in [#384](https://github.com/DenisSergeevitch/whales2human/pull/384). No discovery changed. [T-384](theories/failed/third-gap.md) failed both third-gap comparisons.*
 
+*Reviewed 2026-12-21 in [#387](https://github.com/DenisSergeevitch/whales2human/pull/387). No discovery changed. [T-387](theories/current/gap-transfer.md) had only four usable April updates.*
+
 *Reviewed 2026-12-20 in [PR #285](https://github.com/DenisSergeevitch/whales2human/pull/285). No discovery changed. The [PASCAL direction forecast](theories/current/pascal-directions.md) had only three test dates and no direct-path or listener identification for W03.*

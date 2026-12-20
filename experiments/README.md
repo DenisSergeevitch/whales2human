@@ -2652,3 +2652,33 @@ A separate local reconstruction used decimal timestamps, direct
 mark comparisons and explicit peer rotations. It recovered the
 293 assignments and forecasts. A second enumeration generated
 breakpoints separately for each margin and reproduced both bounds.
+
+## T-387 Third gap transfer
+
+[Plan](gap-transfer-plan.md) · [Results](../theories/current/gap-transfer.md)
+
+Save [S19A](../SOURCES.md#s19a-retagged-deployment) as roles.csv
+and the 27 [S04 worksheets](#other-recordings) in S04 one level
+above the checkout. From the root in a fresh Python 3.11+ environment
+run
+
+```sh
+python -m pip install xlrd==2.0.2
+python -I experiments/gap_transfer.py ../roles.csv ../S04 --details
+```
+
+The script checks S19A and [S04 hashes](inputs.sha256). No manual
+classification. Expect 849 training prefixes, 12, 41 and 24 primary
+forecasts, and 4, 35 and 22 updates. Score rows give tag, guard,
+trials, updates, distinct A, singletons, wins, losses and four errors
+(base, cue, historical and rotation). Case rows give recording,
+B and A rows including header, usable A4 lead or dash, clear target
+flag, target, base and four absolute errors in ms. Expect equal-date
+64.403, 68.937, 64.030 and 68.501 ms. Bound lines give savings in ms,
+then weight and guard for the worst-date and mean objectives.
+
+A separate local pass used the earlier #384 prefix selector with a
+separate May reader and enumerated training peers and local ratios
+again. It recovered all 77 primary rows and their four errors.
+A numerical search on each linear interval of each guard set checked
+the exact ceilings. All 24 April assignments were recounted.
