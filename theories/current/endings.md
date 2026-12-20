@@ -13,7 +13,7 @@ The acoustic rule, trigger time and matched-peer comparison are exactly those of
 - `Y_imm`: no clicks remain after the first qualifying gap of at least 100 ms (`rem == 0`).
 - `Y_w01`: at most two clicks remain (`rem <= 2`).
 - `Delta_w01`: `Y_w01` minus the same-date matched-peer expectation.
-- `G_cliff`: the tail of internal intervals from the gap ending at click nine onward.
+- `G_cliff`: the tail of internal intervals from the gap ending at click nine onward. Percentiles use the nearest-rank rule; inferential contrasts first summarize the 95th percentile within each date.
 
 The independence unit was a whole recording date. The primary decomposition used S02 rows with a known clan: **263 forecasts on 40 dates, 19 batches and 5 clans**. Rows with missing clan contributed **22 forecasts on 7 dates** and were excluded only from the primary factorial decomposition; they were retained in the overall launch control and in the explicit missing-clan sensitivity.
 
