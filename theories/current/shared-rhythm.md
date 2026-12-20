@@ -15,6 +15,19 @@ In [W03](../../discoveries/paired-starts.md), both voices sometimes began the ne
 
 **A decisive failure** would be that the paired forecast only helps after the second voice has started, or loses to the second caller's own clock on new dates. A success must survive plausible alternative source assignments and a different encounter.
 
+## Exploratory switch forecast
+
+[PR #16](https://github.com/DenisSergeevitch/whales2human/pull/16) tests whether
+a split opening predicts the wearer's next opening after a regular call. In the
+seven usable development cases, there were no switches. The
+[one match among earlier starts](split-switch.md#had-the-return-already-started)
+began 569 ms before click five arrived. A broader history-adjusted
+forecast gained only 0.00116 Brier points over the comparison, with insufficient
+support across dates. With prior movement included, the cue increased
+error by 0.00093 on 102 covered returns. In [five overlapping repeats](split-switch.md#could-the-fifth-click-guide-a-call-already-in-progress)
+the first short gap ended before the other voice's fifth arrival. The original
+joint-change question still needs independent paired-tag encounters.
+
 [Inputs and credit](../../SOURCES.md) · [Log](../../LOG.md) · [Participation rules](../../AGENTS.md)
 
 A [two-buoy test](array-pace.md) on longer sonar trains found little verified coverage and leaves the social question open.

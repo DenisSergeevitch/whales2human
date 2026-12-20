@@ -245,6 +245,82 @@ python3 -I experiments/paired_starts.py
 
 The script rotates outcomes cyclically within each recording, preserving their order. Expect **3/4 versus 0/15**, a mean of 0.98 among the four under rotation, and **3/8** at 300 ms. The rotation replay takes the acoustic analysis as input. A new interpretation of the tracks should preserve the original scoring alongside the proposed change.
 
+## Split switch
+
+[T02](../theories/current/split-switch.md) tests the tag wearer's next opening
+after another role's fifth arrival. Reuse the S01 dialogue CSV downloaded in
+[Start with one file](#start-with-one-file) and keep the source outside the
+checkout. The scripts reject a changed checksum. Tested on Python 3.11.1
+with NumPy 2.2.6, no manual annotations or other dependencies.
+
+```sh
+python3 -m venv "$D/split-env"
+"$D/split-env/bin/python" -m pip install numpy==2.2.6
+"$D/split-env/bin/python" -I experiments/split_switch.py "$D/S01/sperm-whale-dialogues.csv" --details --sensitivity
+"$D/split-env/bin/python" -I experiments/split_switch_check.py "$D/S01/sperm-whale-dialogues.csv"
+```
+
+The [frozen primary plan](split-switch-plan.md) gives seven scored returns,
+0/2 after split cues and 0/5 after other cues, equal-date Brier 0 vs 0.
+The [broadened sensitivity](split-switch-sensitivity.md) gives 105 returns,
+7/24 vs 10/81, Brier .07866787 history vs .07750676 with cue, sign-flip 42/128.
+At a one-second margin the gain reverses to −.00272153. The separate
+[post hoc count](../theories/current/split-switch.md#could-shifting-the-cue-produce-just-as-many-matches)
+prints four blocks, 19 returns and 1 match vs 1.333333 under rotation.
+Only one block can change that count. Of 270 offset combinations, 240
+tie or beat it. The planned multi-date model rotation remains unavailable.
+The independent checker reproduces both sets of triples and probabilities
+using Decimal timestamps and an augmented least-squares design. It also
+shifts the returns instead of the cues and combines the four frequency
+tables. Expect `1 observed, 4/3 expected, 240/270 tied or higher`. The
+checker verifies the overall mean from the split counts in each group.
+Detailed case rows give source locators (header is row one), derived labels
+and probabilities. Both tests are exploratory on reused dates.
+
+With `--details`, the [timing audit](../theories/current/split-switch.md#had-the-return-already-started)
+also prints excluded matches. The sole regular-to-split match with a split
+cue was already underway (rows 1783/1784/1785, −568.770 ms). With any
+valid prior, expect 23/30 vs 11/88 among returns already underway and
+1/6 vs 5/12 in the next 250 ms. The checker recounts each band separately.
+The scores above exclude both early groups.
+
+### Prior motion and click order
+
+The same detailed S01 command prints all 23 early matches. Read B4−A5 as
+the time the second voice finished its first short gap minus the time of the
+first voice's fifth click. Seven leads exceeded 2 ms, five of 15 after
+screening. The checker recomputes signed margins using decimal prefix sums.
+
+To add the [motion comparison](../theories/current/split-switch.md#does-prior-movement-explain-the-forecast-gain),
+use Python 3.12 (tested with 3.12.16). Keep `D` as above. Retrieve the seven
+`prh10.mat` files below from [Jacobs et al., S06 version 2](../SOURCES.md#s06-depth-and-posture).
+The following uses the public **Download All** ZIP (about 3 GB) and extracts
+only those files (about 328 MiB). Skip downloading and extracting if the
+files already exist in `$D/S06`. Both programs check the [pinned hashes](inputs.sha256).
+
+```sh
+mkdir -p "$D/S06"
+curl -fLsS https://data.mendeley.com/public-api/zip/msvscjgtfp/download/2 -o "$D/S06-v2.zip"
+for tag in sw14_106a sw14_114b sw14_119a sw15_061b sw15_078a sw15_085a sw15_090b
+do
+    unzip -jn "$D/S06-v2.zip" "*/${tag}prh10.mat" -d "$D/S06"
+done
+python3 -m venv "$D/motion-env"
+P="$D/motion-env/bin/python"
+"$P" -m pip install numpy==2.3.5 scipy==1.17.0
+"$P" -I experiments/split_switch.py "$D/S01/sperm-whale-dialogues.csv" --details --sensitivity --tags "$D/S06"
+"$P" -I experiments/split_switch_check.py "$D/S01/sperm-whale-dialogues.csv" --tags "$D/S06"
+```
+
+Expect 7/7 primary and 102/105 broader returns with coverage. For the 102,
+motion-adjusted Brier is .07107497 vs .07200714. Excluding 22 triples with
+competing marks or disputed history gives .08694207 vs .08698232. Read
+`mark` as two CSV rows with near-coincident clicks and `history` as a flagged
+earlier row. Compare the checker's `motion` and `adjusted-screened` lines by
+prior, cue and target row. The last two columns are the paired probabilities.
+The [primary plan](split-switch-plan.md) and [later checks](split-switch-sensitivity.md)
+record what was known before each step.
+
 ## Fourth click
 
 [W04](../discoveries/fourth-click.md) comes with [counts by source and day](fourth-by-day.csv). Each row records the number of sharp and mild openings, the number in each group reaching seven, the matched subset and its reference. The reference is stored in sixths because a case can have one, two or three comparison calls. Divide the sum of `expected_sixths` by six.
