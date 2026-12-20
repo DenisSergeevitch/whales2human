@@ -781,6 +781,12 @@ files for 14_114b, 14_119b, 15_061b, 15_078a, 15_085a, 15_090a and
 and [S58B](../SOURCES.md#s58b-spectral-labels) tables as follows.
 All inputs are SHA-256 checked. Tested on Python 3.14.8.
 
+## Sustained order
+
+[T02 · lead runs](lead-runs/README.md) tests the next two pairs after
+a switch, revisits the earlier entry forecast and audits source assignments
+on two receivers and in audio. [Verdict and limitations](../theories/failed/sustained-lead.md).
+
 ## Paired opening test
 
 [Plan](paired-opening-plan.md) · [analysis](paired_opening.py) · [results](../theories/current/paired-opening.md).
