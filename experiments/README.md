@@ -93,6 +93,110 @@ python3 -I experiments/fourth.py
 
 The four Caribbean groups give **51/107 versus 34/1,293**, with **48/99 versus 12 expected** after matching. The summary replay does not regenerate the original pairings or the reassignment of clicks hidden by overlap. Use [the selection rules](../discoveries/fourth-click.md) and [sources](../SOURCES.md) to challenge those steps.
 
+## Missing entry
+
+[T-48 result](../theories/failed/overdue-reply.md) · [Plan](overdue-reply-plan.md) · [Later decisions](overdue-reply-check.md) · [Replay](overdue_reply.py)
+
+Use Python 3.12.3 from the repository root. Follow **Start with one file**
+for the [S01](../SOURCES.md#s01-dominica-dialogues) CSV. Download the 27
+original Excel files listed in **Other recordings** to `$D/S04` from the
+[S04 worksheets](https://drive.google.com/drive/folders/18QCPA8cVxPD4j2qKmZoVAfSkJGHuSi5K).
+Use the same directory for [S04 audio](https://drive.google.com/drive/folders/1Q6jTnLI9OhtLmjRDMKodFG4sNUi2bCUE).
+Keep original names, e.g. `sw140b_Coda_25.flac`. Only 17 clips are needed.
+
+- sw140a numbers 2, 3, 15, 16 (alternate view)
+- sw140b numbers 11, 12, 13, 14, 25
+- sw143a numbers 1 through 7 and 9
+
+```sh
+D="$HOME/whales2human-inputs"
+python3 -m venv "$D/reply-env"
+PY="$D/reply-env/bin/python"
+"$PY" -m pip install numpy==1.26.4 scipy==1.11.4 soundfile==0.13.1 xlrd==2.0.2
+"$PY" -I experiments/overdue_reply.py "$D" --details > "$D/overdue.txt"
+grep -E '^(Horizon|development|May n=|movable|repeats with|below 1/2)' "$D/overdue.txt"
+```
+
+The script checks [table hashes](inputs.sha256) and [audio hashes](overdue-audio.sha256)
+before reading. No manual relabeling. Expect 235 development and 68 May
+forecasts (Brier 0.0601621 → 0.0601931 on May dates), then 227 and 65
+for capped waits (May absolute error 1.4072402 → 1.4492028 s). The
+`alternate` block replaces the May 20 instrument and reports only that day.
+
+### Reading the tables
+
+Header is row one. Starts are sorted by time within S01 REC or S04
+worksheet. Each line names the cue, preceding A and B, B entries in
+[0,1] (`-` for none), first A repeat up to the horizon after one second
+(0 if unmarked), prior prompt entry, B and A activity in [0.8,1], outcome
+and two predictions. With `--details`, development rows and rejected cues
+are also printed. Use the plan for the exact model inputs. Each date has
+equal weight at scoring. Scaling uses population SD in training only.
+The second model adds the standardized flag and refits all coefficients.
+Rotate the flags in time order within each test clip, without refitting.
+
+The May columns continue with the median absolute peak of the last B
+(±2 ms per click), A prefix level divided by that reference, any shared
+A/B marks within 2 ms, three peak-search flags, available B clicks and
+supported repeat clicks. For the search take absolute local maxima on
+the 60 kHz recording in second one, mask within 3 ms of A marks, then
+seek any triple with both gaps 25–400 ms at each fraction of the reference.
+For a repeat count marked clicks with a ±2 ms peak at least one quarter
+of A's prefix level and more than 3 ms from B marks. Three such clicks
+pass this diagnostic. These sound checks never enter the models.
+
+### Denominators and checks
+
+- **S01.** Seven development tags in date order, 106a, 114b, 119a,
+  061b, 078a, 085a, 090a. Other views only screen competing wearer
+  credits. The six spent dates are excluded. 103 excerpts, 2,491 calls,
+  13,973 clicks, 1,033 role-2 starts. Exclude in order 554 for history,
+  one short prefix, 91 third roles, two early repeats, three disputed
+  histories or entries and 139 B overlaps. Eight of 243 opportunities
+  lack a later mark at or beyond two seconds, 16 at eight seconds.
+  This edge check cannot establish coverage. We inherit role uncertainty
+  ([#21](https://github.com/DenisSergeevitch/whales2human/pull/21)).
+- **S04.** The [source team](../SOURCES.md#s04-may-recordings) supplies
+  focal labels. Sort the first worksheet by column five. A is Focal 0
+  and B is Focal 1. The 23 primary clips contain 670 calls and 3,952
+  clicks. Drop eight unlabeled clips (243 calls) and 140b/27 and 143a/8
+  (116 calls) for source uncertainty, following [#3](https://github.com/DenisSergeevitch/whales2human/pull/3).
+  Of 122 remaining A starts, exclude 31 for history, four early repeats,
+  17 B overlaps and one A overlap. No double wearer credits survived
+  to this panel. Of 69 windows, 140b/12 row 23 spans at least 10 ms
+  of digital zeros. Three more exceed the file at eight seconds. The
+  alternate 140a has 88 calls, 469 clicks, 49 A starts, 26 lacking history,
+  seven B overlaps, one extra file edge at eight seconds.
+- **Independent check.** Codex rebuilt trials by traversing sorted
+  A-to-A intervals with decimal timestamps, solved logistic fits by BFGS
+  and ridge by augmented least squares, and decoded FLAC separately with
+  FFmpeg. The second calculation matched all selected rows, targets and
+  three peak flags and agreed on predictions within 0.00000002. The first
+  check used zero-based worksheet rows by mistake. Correcting its locators
+  required no change to the replay. This checks the same recordings.
+
+### Connecting the two studies
+
+For the post hoc overlap count only, save the original output of the
+[PR #40 replay](https://github.com/flowghost/whales2human/blob/4924a9135fd1bce3b61755b546886b481471de50/experiments/README.md#return-time)
+as `$D/returns.txt` and use the detailed output above. Join only the primary
+unscored source rows to the first development table. Expect 34 old cues,
+13 eligible here, repeat pair (1025, 1026).
+
+```sh
+"$PY" -I - "$D" <<'PY'
+import sys
+from pathlib import Path
+d = Path(sys.argv[1])
+old = (d/"returns.txt").read_text().split("primary n=")[0]
+ids = {int(s.split()[1]) for s in old.splitlines() if s.startswith("unscored ")}
+new = (d/"overdue.txt").read_text().split("May n=")[0]
+rows = [s.split() for s in new.splitlines() if s.startswith("sw")]
+pairs = [(int(r[1]), int(r[5])) for r in rows if int(r[1]) in ids]
+print(len(ids), len(pairs), [p for p in pairs if p[1]])
+PY
+```
+
 ## Contributions
 
 When reporting a discrepancy, give the source release, command, environment, observed value and comparison. Include the failing case in your PR. Preserve the public launch result when proposing a correction and link the two records in [LOG.md](../LOG.md).
