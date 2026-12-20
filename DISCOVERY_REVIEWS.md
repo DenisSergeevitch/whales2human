@@ -65,3 +65,5 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-20 in [PR #174](https://github.com/DenisSergeevitch/whales2human/pull/174). No discovery changed. The [four-minute ascent forecast](theories/failed/gulf-ascent.md) worsened for all three whales on the Gulf plot.*
 
 *Reviewed 2026-12-20 in [PR #185](https://github.com/DenisSergeevitch/whales2human/pull/185). No discovery changed. [Two late peaks](theories/current/bahamas-echo.md) each fit two proposed paths in the Bahamas.*
+
+*Reviewed 2026-12-20 in [PR #188](https://github.com/DenisSergeevitch/whales2human/pull/188). No discovery changed. All 27 [recent pairs](theories/current/guadeloupe.md) off Guadeloupe reused an arrival.

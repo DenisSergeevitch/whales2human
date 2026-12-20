@@ -660,6 +660,33 @@ Only the optional --plant control should pass track 3. The detector
 uses decoded samples, so use the pinned decoder and check counts
 if moving to a different platform. No manual assignments.
 
+## Guadeloupe echoes
+
+[Path check](../theories/current/guadeloupe.md) · [Plan](guadeloupe-plan.md) ·
+[S188G](../SOURCES.md#s188g-guadeloupe-echoes). From the repository root
+with Python 3.14.8, curl and an empty external directory D. Allow about
+0.82 GB downloaded and 1.16 GB of WAVs plus the environment. If the
+server declines ranges, extract the 25 [listed](guadeloupe.sha256)
+WAVs from ZIP 121020 into D and omit --download.
+
+```sh
+python3 -m venv "$D/env"
+"$D/env/bin/python" -m pip install numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0
+"$D/env/bin/python" -I experiments/guadeloupe.py "$D" --download --details
+"$D/env/bin/python" -I experiments/guadeloupe.py "$D" --plant
+```
+
+Check 1,343 inverted matches, 1,159 kept, 74 regular histories,
+zero qualifying pairs. The 27 recent lines give minute, last samples
+and periods for A then B (two starts followed by two periods), shared
+count and signed range separation in samples. No shared count is zero.
+Train lines give four starts, four lags and median period in samples.
+History lines give distinct starts, windows sharing a mark and largest
+reuse count. Strongest lines give peak indices, aligned lag, filtered
+cosine, raw and filtered correlations. With --plant only, expect
+150/150 recovered and 19 scored cases in the first minute. No manual
+assignments. No measurements from injected signals enter the field test.
+
 ## Bottom pressure test
 
 [Plan](bottom-pressure-plan.md) · [analysis](bottom_pressure.py) · [results](../theories/current/bottom-pressure.md).
