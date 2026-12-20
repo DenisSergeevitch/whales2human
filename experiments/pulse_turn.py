@@ -53,11 +53,12 @@ class Call:
 
 def read_calls(root, tags):
     calls = defaultdict(list)
+    dates = {t[:5] for t in tags}
     path = checked(root, "retagged/dswp-2014-2016-retagged-maor-2025.csv")
     with path.open(encoding="utf-8-sig", newline="") as stream:
         for row, r in enumerate(csv.DictReader(stream), 2):
             tag = r["Tag"]
-            if tag[:5] not in {t[:5] for t in tags}:
+            if tag[:5] not in dates:
                 continue
             role = int(r["Whale"])
             if not (role == 1 and float(r["Focal"]) == 1 and int(r["IDN"]) > 0 or
@@ -230,7 +231,7 @@ def score(label, events, pred, detail=False):
     base, pulse, shifted = np.mean(daily, axis=0)
     print(f"{label} changed {cue.sum()}/{len(cue)} MSE {base:.6f} {pulse:.6f} {shifted:.6f}"
           f" gain {100*(1-pulse/base):+.4f}% shifted {100*(1-shifted/base):+.4f}%")
-    if detail:
+    if detail and len(by_group) > 1:
         gains = list(by_group.values())
         flips = [sum(s*g for s, g in zip(signs, gains))
                  for signs in product((-1, 1), repeat=len(gains))]
@@ -238,6 +239,9 @@ def score(label, events, pred, detail=False):
               f"{sum(x >= sum(gains)-1e-10 for x in flips)}/{len(flips)}")
         print("Wearer groups with both labels",
               sum(len({e.changed for e in events if wearer(e.tag) == w}) == 2 for w in by_group))
+    if detail:
+        mae = np.mean([np.sqrt(err[tags == t]).mean(axis=0) for t in set(tags)], axis=0)
+        print("Date-mean absolute errors", *(f"{x:.6f}" for x in mae))
         print("Lower / higher / same error", (err[:, 1] < err[:, 0]).sum(),
               (err[:, 1] > err[:, 0]).sum(), (err[:, 1] == err[:, 0]).sum())
         for flag in (0, 1):
@@ -253,7 +257,9 @@ def report(dev, transfer, show):
     score("Development" if transfer is None else "Transfer", events, pred, True)
     print("Labels altered by rotation", sum(e.changed != v for e, v in zip(events, rotate(events))))
     for label, keep in [("Quiet before onset", lambda e: e.prior <= 5),
-                        ("No other-tag match", lambda e: not e.suspect)]:
+                        ("No other-tag match", lambda e: not e.suspect),
+                        ("All gaps >=20 ms", lambda e: min(e.features[-4:]) >= Decimal(".02")),
+                        ("Same role number", lambda e: not e.features[-5])]:
         subset = [e for e in events if keep(e)]
         if subset:
             score(label, subset, pred[[keep(e) for e in events]])
