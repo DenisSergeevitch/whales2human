@@ -1866,3 +1866,24 @@ O="$D/mark-out"
 Both calculators check input fingerprints. Expect three synthetic tests and the prefix checks to pass. Expect 360 decisions with 185 continuations, probability differences below 1e-7, and 37/37 matching endpoints. In summary.txt the two changes and gains are phase then pace. On S01 expect 296 decisions with history Brier .052710, phase .053684 and pace .050554. The log includes sheet exclusions, counts of failed positions, all dated scores, reversals, refits and controls. In pairs.txt cue1 is phase and cue2 is pace.
 
 Join the two headerless tables by excerpt and B row. Fields are excerpt, B row, k, A row, A click index, continued (1 if yes), phase sign, pace sign, then probabilities from position, history, phase and pace, then clean prefix (1 if yes). Rows include the header and click indices start at one. For an optional historical check, append the cases TSV from the [#231 replay](https://github.com/weals-theater/whales2human/blob/111a49ee840b5cb2b0aebac48421f835f0f44fe0/experiments/README.md#one-click-inside-a-completed-gap) as a third argument to mark_verify.py. The main replay has no dependency on that branch.
+
+## T-246 Buzz endings
+
+Download [S101B Data Sheet 1](../SOURCES.md#s101b-buzz-tables) as
+sheet.zip outside the repository. Use Python 3.11+ standard library.
+
+```sh
+python -I experiments/buzz_ends.py ../sheet.zip --rows
+```
+
+[Plan](buzz-ends-plan.md) and [interpretation](../theories/current/buzz-ends.md).
+No manual labelling. Times rounded to milliseconds. Each row gives
+B and A mark IDs, B age in seconds, whether A was at least five
+seconds old five seconds earlier, A ending flag, B ending outcome,
+prior rate decline and depth band. Discordant lines give positive
+and negative B/A pairs, age and positive-case outcome. Score columns
+are matched positive and negative counts, weighted fractions ending
+in each and their difference. Expect 7/14, 1/3 and 4/13 with
+differences .17435897, 0 and .04210526. Drop lines count estimable
+and total deletions then give extrema. Clock lines show tag, number
+of estimable shifts, extrema and nearest negative settings in ms.
