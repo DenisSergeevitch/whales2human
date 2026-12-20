@@ -174,14 +174,19 @@ def count(times, t0, t1, left_closed):
 
 # ---------------------------------------------------------------- codas
 
-def read_codas(root, stage, only=None):
-    """Codas and bouts per tag. `only` picks S01 tags by name instead of by stage."""
+def read_codas(root, stage, only=None, s14=()):
+    """Codas and bouts per tag. `only` picks S01 tags by name instead of by stage.
+
+    Tags named in `s14` are read from S14 instead of S01. Added after scoring: S01 times
+    on sw133a run 7,446.34 s later than S14 and than its own REC names."""
     path = root / S01[0]
     check(path, S01[1])
     out = defaultdict(lambda: {"wearer": [], "other": [], "recs": defaultdict(list)})
     with path.open(encoding="utf-8-sig", newline="") as f:
         for row_no, r in enumerate(csv.DictReader(f), start=2):
             tag = r["REC"][:6]
+            if tag in s14:
+                continue
             if only is not None:
                 if tag not in only:
                     continue
@@ -190,13 +195,16 @@ def read_codas(root, stage, only=None):
             t, dur = float(r["TsTo"]), float(r["Duration"])
             out[tag]["wearer" if r["Whale"] == "1" else "other"].append((t, dur, row_no))
             out[tag]["recs"][r["REC"]].append((t, dur))
+    want = set(s14)
     if stage == "later" and only is None:
+        want |= {n for n, v in TAGS.items() if v[4] == "S14"}
+    if want:
         path = root / S14[0]
         check(path, S14[1])
         with path.open(encoding="utf-8-sig", newline="") as f:
             for row_no, r in enumerate(csv.DictReader(f), start=2):
                 tag = r["Tag"]
-                if tag not in TAGS or TAGS[tag][4] != "S14":
+                if tag not in want:
                     continue
                 t, dur = float(r["TsTo"]), float(r["Duration"])
                 out[tag]["wearer" if r["Focal"] == "1.0" else "other"].append((t, dur, row_no))
@@ -502,13 +510,15 @@ def main():
     sens.add_argument("--fresh-anchors", type=float, metavar="S",
                       help="keep anchors with no other-whale coda onset in the previous S s")
     sens.add_argument("--drop-date", help="leave out one date, YYYY-MM-DD")
+    ap.add_argument("--sw133a-s14", action="store_true",
+                    help="exploratory, added after scoring: take sw133a coda times from S14, whose clock matches its REC names")
     ap.add_argument("--own-anchors", action="store_true",
                     help="exploratory, added after scoring: anchor on the wearer's own codas instead")
     args = ap.parse_args()
     W = args.window or W
     J = args.jitter or J
     ONSET_DEG = args.onset_deg or ONSET_DEG
-    codas = read_codas(args.inputs, args.stage)
+    codas = read_codas(args.inputs, args.stage, s14={"sw133a"} if args.sw133a_s14 else ())
     items = []
     for name, (stage, date, fname, digest, src) in TAGS.items():
         if stage != args.stage or date == args.drop_date:

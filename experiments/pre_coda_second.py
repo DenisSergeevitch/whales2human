@@ -75,10 +75,10 @@ def monte_carlo(rows, b, rng):
     return obs, sum(float(n[:, b].mean()) for _, n in rows), (1 + np.sum(tot >= obs - 1e-9)) / (1 + REPS)
 
 
-def load(inputs, stage):
+def load(inputs, stage, s14=()):
     """[(tag name, date, Tag, codas)] for a stage."""
     if stage == "untouched":
-        codas = L.read_codas(inputs, stage, only=set(UNTOUCHED))
+        codas = L.read_codas(inputs, stage, only=set(UNTOUCHED), s14=s14)
         items = [(n, d, f, h) for n, (d, f, h) in UNTOUCHED.items()]
     else:
         codas = L.read_codas(inputs, stage)
@@ -140,14 +140,15 @@ def profile(inputs, stage, clear):
               f"{acc['own'][0][k]:4.0f}/{acc['own'][1][k]:6.2f}")
 
 
-def score(inputs, stage, clear=None, fresh=None):
+def score(inputs, stage, clear=None, fresh=None, s14=()):
     rng = np.random.default_rng(SEED)
     sets = defaultdict(list)   # (role, timing) -> rows
     dates = defaultdict(lambda: defaultdict(list))
     print(f"Stage {stage}" + (f", exploratory: anchors clear of the other role by {clear} s" if clear else "")
-          + (f", exploratory: no coda in the {fresh} s before" if fresh else ""))
+          + (f", exploratory: no coda in the {fresh} s before" if fresh else "")
+          + (", exploratory: sw133a times from S14" if s14 else ""))
     print("tag      date        role   anchors   onset [-1,0) obs/exp   [0,1) obs/exp   turn [-1,0) obs/exp   [0,1) obs/exp")
-    for name, date, tag, d in load(inputs, stage):
+    for name, date, tag, d in load(inputs, stage, s14):
         timing = {"onset": tag.onsets, "turn": turn_times(tag)}
         heard, own = [c[0] for c in d["other"]], [c[0] for c in d["wearer"]]
         for role, anchors in (("heard", clear_of(heard, own, clear)), ("own", clear_of(own, heard, clear))):
@@ -177,7 +178,7 @@ def score(inputs, stage, clear=None, fresh=None):
             rows = dates[("heard", tname)][date]
             ex.append(sum(int(r[0][0]) - r[1][:, 0].mean() for r in rows))
         print(f"  {date}  {len(dates[('heard', 'onset')][date]):4d} anchors  {ex[0]:+7.2f} / {ex[1]:+7.2f}")
-    if clear or fresh:
+    if clear or fresh or s14:
         return
     if stage == "untouched":
         o, e, p = res[("heard", "onset", 0)]
@@ -203,13 +204,14 @@ def main():
     ap.add_argument("--clear", type=float, help="exploratory: drop anchors with a coda of the other role within this many s")
     ap.add_argument("--profile", action="store_true", help="exploratory: 0.25 s profile by turn time")
     ap.add_argument("--fresh", type=float, help="exploratory: keep anchors with no coda in this many s before")
+    ap.add_argument("--sw133a-s14", action="store_true", help="exploratory: take sw133a coda times from S14")
     a = ap.parse_args()
     if a.calibrate:
         calibrate(a.inputs)
     elif a.stage and a.profile:
         profile(a.inputs, a.stage, a.clear)
     elif a.stage:
-        score(a.inputs, a.stage, a.clear, a.fresh)
+        score(a.inputs, a.stage, a.clear, a.fresh, {"sw133a"} if a.sw133a_s14 else ())
     else:
         ap.error("give --calibrate or --stage")
 

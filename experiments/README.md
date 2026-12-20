@@ -120,7 +120,7 @@ python3 -m venv "$D/lag-env" && "$D/lag-env/bin/python" -m pip install numpy==2.
 
 Expect **1,699** development anchors with 305 moves before against 272.36 expected and 260 after against 265.37. The lead-lag index is −0.0182, with p = 0.1328 for a negative value. The forward gain is −0.762 mbit/s and the reverse gain −3.372 mbit/s. Later dates give 416 anchors, 125 against 138.58 before and 123 against 131.33 after, with gains of +11.593 and +2.886 mbit/s. Both stages end with "neither supported". The synthetic run prints "as expected" for every world except reaction replicate 3, which the plan reports. Each command finishes in seconds. Sensitivity runs add one flag from `--help`. [lead_lag_explore.py](lead_lag_explore.py) prints the checks made after scoring. sw16_133a appears in the later tag table with 0 anchors. It was added after scoring and changes no number.
 
-The [follow-up](../theories/failed/coda-lead-lag.md#follow-up--the-second-before-a-heard-coda) asks whether the listener turns in the second before a heard coda. [pre_coda_second.py](pre_coda_second.py) follows its own [plan](pre-coda-second-plan.md) and reuses the T-79 move detector. The untouched date needs `sw16_133bprh13.mat`.
+The [follow-up](../theories/failed/coda-lead-lag.md#follow-up--the-second-before-a-heard-coda) asks whether the listener turns in the second before a heard coda. [pre_coda_second.py](pre_coda_second.py) follows its own [plan](pre-coda-second-plan.md) and reuses the T-79 move detector. The untouched date needs `sw16_133bprh13.mat`, and `--sw133a-s14` needs the S14 table.
 
 ```sh
 "$D/lag-env/bin/python" -I experiments/pre_coda_second.py "$D" --calibrate
@@ -130,7 +130,7 @@ The [follow-up](../theories/failed/coda-lead-lag.md#follow-up--the-second-before
 "$D/lag-env/bin/python" -I experiments/pre_coda_second.py "$D" --stage dev --fresh 5   # exploratory
 ```
 
-Expect 7,909 onsets in the calibration, with a median head start of 0.3 s. The untouched date gives "heard onset [-1,0) observed 5 expected 4.67 p 0.5042" and ends "does not replicate". Development dates give 56 against 27.42 by onset and 56 against 27.56 by turn time. Later dates give 23 against 14.11 and 20 against 13.98. With `--fresh 5`, development heard codas give 6 against 5.25 before by turn time, and 11 against 5.15 in the second after. The fixed seed reproduces every p-value.
+Expect 7,909 onsets in the calibration, with a median head start of 0.3 s. The untouched date gives "heard onset [-1,0) observed 5 expected 4.67 p 0.5042" and ends "does not replicate". Development dates give 56 against 27.42 by onset and 56 against 27.56 by turn time. Later dates give 23 against 14.11 and 20 against 13.98. With `--fresh 5`, development heard codas give 6 against 5.25 before by turn time, and 11 against 5.15 in the second after. `--sw133a-s14` takes sw133a's coda times from S14, whose clock matches its REC names. It gives 7 against 5.73 on the untouched date. With `lead_lag.py --stage later --sw133a-s14`, the later lead-lag index is −0.0088. The fixed seed reproduces every p-value.
 
 ## Contributions
 
