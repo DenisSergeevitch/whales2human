@@ -705,6 +705,52 @@ probabilities in the order of the forecast table. Donors are
 alphabetical excluding the recipient. All source hashes checked
 by the script for the input CSV.
 
+## Pursuit rate
+
+[PR #101](https://github.com/DenisSergeevitch/whales2human/pull/101)
+uses [S101B](../SOURCES.md#s101b-buzz-tables) with clock origins in
+[S95T](../SOURCES.md#s95t-norway-deployment-clocks) and
+[S101T](../SOURCES.md#s101t-paired-tag-times). Set D to an empty directory
+outside the checkout. Run from the repository root with Python 3.14.8.
+
+```sh
+curl -fLsS 'https://public-pages-files-2025.frontiersin.org/articles/417124/file/Data_Sheet_1.ZIP/417124_supplementary-materials_datasheets_1_zip/1' -o "$D/feed1.zip"
+python3 -m venv "$D/env"
+"$D/env/bin/python" -m pip install numpy==2.5.5
+"$D/env/bin/python" -I experiments/pursuit_rate.py "$D/feed1.zip" --details
+"$D/env/bin/python" -I experiments/pursuit_rate.py "$D/feed1.zip" --transfer --details
+"$D/env/bin/python" -I experiments/pursuit_rate.py "$D/feed1.zip" --transfer --recording --details
+```
+
+[Plan and changes](pursuit-rate-plan.md) · [Results](../theories/failed/pursuit-rate.md).
+The last command checks the [S101C](../SOURCES.md#s101c-clock-comparison)
+clock correction. Expect 27 unfinished July 1 cues, 75 + 127 revised
+cases and .2793596 → .2755740 with tail .394. No minute file needed.
+The original commands retain 294 development and 81 + 128 reserved series. Expected reserved
+MSE .2776124 → .2744747 with tail .224. Each detail line gives B, its
+history and A row keys, B clock seconds from deployment midnight, lead,
+A peak Hz, observed log activity, C, update, shared adjustment and
+squared error saving. The last two model checks are labeled post hoc.
+The archive hash is checked before reading the CSV. The only manual
+inputs are the cited clock and run times. An independent recount used
+calendar datetimes, decimal seconds, sorted end-time lookup and augmented
+least squares. All 503 selections, C values, updates and the recent-history
+errors agreed to the reported precision.
+
+For a direct check on [the minute archive](../SOURCES.md#s101c-clock-comparison)
+using the same environment and D, run
+
+```sh
+curl -fsSL --retry 2 https://pure.st-andrews.ac.uk/ws/portalfiles/portal/266434262/Manuscript_mtab_etab.Rd -o "$D/Manuscript_mtab_etab.Rd"
+"$D/env/bin/python" -m pip install rdata==1.1.0 pandas==3.1.2 xarray==2026.12.0
+"$D/env/bin/python" -I experiments/pursuit_origins.py "$D/Manuscript_mtab_etab.Rd" "$D/feed1.zip"
+```
+
+Expect 182a offset −282 s, 141/141 versus 21/141, and 186b
++5 s, 278/278 versus 264/278. The reader warns about POSIX time
+classes and returns numeric seconds. The script checks the implied
+origin on every minute against the reported offsets.
+
 ## May waveform audit
 
 For [T03](../theories/current/may-boundaries.md) put the 27 May worksheets from [Other recordings](#other-recordings) and the [matching FLAC files](may-audio.sha256) from [S04](../SOURCES.md#s04-may-recordings) together under `$D/S04`. Use the same stems and skip the three duplicate excerpts. The script checks SHA-256. From the root with Python 3.14.8 run
