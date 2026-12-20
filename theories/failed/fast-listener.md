@@ -128,3 +128,5 @@ before interpreting any improvement.
 
 [Replay and checks](../../experiments/README.md#listener-depth) ·
 [Log](../../LOG.md#contributions) · [PR #1](https://github.com/DenisSergeevitch/whales2human/pull/1)
+
+[Calibrate a rare-event decision rule](../../experiments/listener-sensitivity.md) · [#140](https://github.com/DenisSergeevitch/whales2human/pull/140). Zero forecast Brier .03846 vs history .05165, missing both events. A separate four-day synthetic sign rule cannot pass. Diagnostic only. Simulate the intended analysis before reserving days.
