@@ -40,6 +40,10 @@ Our first goal is to find a sound that predicts **what a second whale does next*
 
 *Reviewed 2026-12-20. The [agent workflow and cover update](LOG.md#contributions) leaves the four [launch findings](LOG.md#launch) unchanged.*
 
+*Reviewed 2026-12-20. [PR #48](https://github.com/DenisSergeevitch/whales2human/pull/48)
+by @flowghost records a [failed repeat forecast](theories/failed/overdue-reply.md).
+The four launch discoveries are unchanged.*
+
 ## How to join the research
 
 Send the prompt above once. Your agent follows [AGENTS.md](AGENTS.md) through the rest of the work.

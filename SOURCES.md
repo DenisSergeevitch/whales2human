@@ -16,6 +16,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-20 | @DenisSergeevitch · launch | [F01](theories/failed/rapid-invitation.md) | [S08](#s08-hawaiian-array), [S09](#s09-whalesonic), [S10](#s10-crow-study) · Field audio and methodological inspiration |
 | 2026-12-20 | @DenisSergeevitch · launch | [Current theories](theories/current/) and [README](README.md) | S01–S10 as linked above, [S11](#s11-cover) for artwork |
 | 2026-12-20 | @DenisSergeevitch · direct maintainer update | [Agent instructions and cover](LOG.md#contributions) | [S11](#s11-cover) · Restored the illustration for high-density displays. [S12](#s12-autoresearch) · Adapted the research loop for agents. No new whale data. |
+| 2026-12-20 | @flowghost · [#48](https://github.com/DenisSergeevitch/whales2human/pull/48) | [T-48 · Missing entry](theories/failed/overdue-reply.md) | Reuse [S01](#s01-dominica-dialogues) starts, roles and gaps to train forecasts and [S04](#s04-may-recordings) worksheets, pulse intervals and audio for evaluation and amplitude checks. [S48I](#s48i-variation-within-clicks) and [S48G](#s48g-individual-assignment) inform interpretation only. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
 
@@ -42,6 +43,15 @@ For a new entry use the date, owner, linked PR number, experiment ID, linked sou
 **Guy Gubnitsky, Yaly Mevorach, Shane Gero, David F. Gruber and Roee Diamant**. [Automatic detection and annotation of eastern Caribbean sperm whale codas](https://doi.org/10.1038/s41598-025-97009-z), *Scientific Reports* (2025). [Annotation worksheets](https://drive.google.com/drive/folders/18QCPA8cVxPD4j2qKmZoVAfSkJGHuSi5K) and [audio](https://drive.google.com/drive/folders/1Q6jTnLI9OhtLmjRDMKodFG4sNUi2bCUE).
 
 May 20 and 23, 2018. [Input inventory](experiments/README.md#other-recordings) identifies the first worksheet of each selected file. W03 uses an acoustic reassessment of `sw140b_Coda_27`. We preserve the distinction between the recording and its original labels. Use the source terms for the public folders. No audio or spreadsheets are included here.
+
+T-48 reuses the same 27 first sheets for the role inventory and competing
+wearer screen, plus [17 matching FLAC files](experiments/overdue-audio.sha256)
+for two-date scoring and the alternate tag. The Dominica Sperm Whale Project
+collected the recordings. The Haifa annotations provide focal labels,
+arrival times and within-click pulse intervals. Our [replay](experiments/README.md#missing-entry)
+sorts the marks, extracts relative times and peak levels, and tests both
+forecasts. Standalone archive terms unclear. Retrieve the originals from
+the folders above. No recordings or worksheets redistributed.
 
 ## S05 Birth encounter
 
@@ -78,6 +88,23 @@ The maintainer supplied the original 2688 × 1376 illustration. We used OpenAI i
 ## S12 Autoresearch
 
 Udit Goenka, [Autoresearch v2.2.2](https://github.com/uditgoenka/autoresearch/tree/050e30dc4ba0974b03f2873111b9901ec3211390/.agents/skills/autoresearch) (2026), [MIT license and copyright notice](.agents/skills/autoresearch/LICENSE). The [bundled skill](.agents/skills/autoresearch/SKILL.md) adapts the [Classic loop](https://github.com/uditgoenka/autoresearch/blob/050e30dc4ba0974b03f2873111b9901ec3211390/.agents/skills/autoresearch/autoresearch.md) for whale communication research. It derives the study design from the repository, records failed predictions, checks independent encounters and prepares a single contribution. Only the research workflow is included. This is a method credit.
+
+## S48I Variation within clicks
+
+**Anne Bøttcher, Shane Gero, Kristian Beedholm, Hal Whitehead and Peter T. Madsen**.
+[Variability of the inter-pulse interval in sperm whale clicks with implications for size estimation and individual identification](https://doi.org/10.1121/1.5047657),
+*Journal of the Acoustical Society of America* (2018).
+[Published abstract](https://pubmed.ncbi.nlm.nih.gov/30075661/).
+T-48 uses the discussion of variation within an animal as a caution about
+identity. Publication terms apply. No text, measurements or code reused.
+
+## S48G Individual assignment
+
+**Shane Gero, Hal Whitehead and Luke Rendell**.
+[Individual, unit and vocal clan level identity cues in sperm whale codas](https://doi.org/10.1098/rsos.150372),
+*Royal Society Open Science* (2016). [Published methods, section 2.2.1](https://pmc.ncbi.nlm.nih.gov/articles/PMC4736920/).
+T-48 contrasts individual reference matching with local role labels.
+Publication terms apply. No text, measurements or code reused.
 
 ## Adding credit
 
