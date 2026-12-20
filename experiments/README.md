@@ -83,6 +83,34 @@ python3 -I experiments/paired_starts.py
 
 The script rotates outcomes cyclically within each recording, preserving their order. Expect **3/4 versus 0/15**, a mean of 0.98 among the four under rotation, and **3/8** at 300 ms. The rotation replay takes the acoustic analysis as input. A new interpretation of the tracks should preserve the original scoring alongside the proposed change.
 
+## Return time
+
+The [T02 negative result](../theories/failed/return-time.md) tests the
+[500 ms plan](return-plan.md). Follow **Start with one file** and **Dive
+forecasts** above for the S01 CSV and 12 S06 files. No audio or hand-marking
+step is required. We used Python 3.12.3, NumPy 1.26.4 and SciPy 1.11.4.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install numpy==1.26.4 scipy==1.11.4
+.venv/bin/python -I experiments/return_time.py "$D/S01/sperm-whale-dialogues.csv" "$D/S06" > "$D/returns.txt"
+```
+
+[return_time.py](return_time.py) checks each input it uses against
+[inputs.sha256](inputs.sha256). Primary tags in date order are 106a, 114b,
+119a, 061b, 078a, 085a and 090a. The alternate panel swaps 106a, 114b,
+119a, 078a and 090a for 106b, 114a, 119b, 078c and 090b respectively.
+114a has one wearer mark and no incoming calls, so needs no sensors.
+078b contributes to the duplicate screen in S01 only.
+
+Expect 206 returns, 18 quick, equal-date log errors 1.269443 and 1.281713,
+rotation tail 0.8035. The first 34 unscored cues lack a return in range.
+The primary table lists every cue, target and two preceding wearer rows
+(header is one), quick flag, observed and predicted seconds, both absolute
+log errors, two-role flag and possible shared-click or echo flag. A larger
+`plus_loss` means the cue hurt. The [audit](return-audit.md) and alternate
+panel repeat their own accounting. Do not pool them with the primary run.
+
 ## Fourth click
 
 [W04](../discoveries/fourth-click.md) comes with [counts by source and day](fourth-by-day.csv). Each row records the number of sharp and mild openings, the number in each group reaching seven, the matched subset and its reference. The reference is stored in sixths because a case can have one, two or three comparison calls. Divide the sum of `expected_sixths` by six.
