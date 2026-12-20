@@ -199,3 +199,22 @@ lag with a separate native-rate zero-phase 6–24 kHz waveform
 search, whole physical lag range, 1 ms template and ±25 microseconds
 tolerance, then rescore cases passing throughout. These retrospective
 checks cannot add a date or establish species or hearing.
+
+## Literal clock failed as an event identifier
+
+The three first-minute joins put 12/83, 25/146 and 51/265 markers
+on peaks. The second is below every displaced comparison, so the
+filename clock alone cannot credit individual returns. At native
+rate 494 of 506 distinct pulses agreed within 25 microseconds.
+Removing the 14 affected forecasts changed the sign but saved
+only .063 microseconds. The three-date limit remains.
+
+As a clock diagnostic only, fit one offset per contributing file
+on Pm times from second 1 through just before 59. Try ±500 ms in
+0.5 ms steps, maximizing first-channel peak matches within 3 ms.
+Break ties by smallest absolute displacement then earlier offset.
+Carry it unchanged to seconds 61 through just before 117. Compare
+zero and shifts ±.25 and ±.50 s relative to this fitted offset.
+Also compare to actual B return times on the three scored files
+using the same tolerance and decoys. Count distinct hits rather
+than assigning identities. No selection or change to the forecast.
