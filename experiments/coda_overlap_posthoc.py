@@ -59,10 +59,12 @@ def local_null(recs, days, s_max, draws=1000):
             if r["day"] not in days:
                 continue
             hi = r["lo"] + r["span"]
+            shifts = {}  # one shift per B role per REC per draw, as in the frozen null (fix from #104 review)
             for a, b, A, B in r["pairs"]:
                 A_in = [x for x in A if x["t0"] - x["d"] >= r["lo"] and x["t0"] + 2 * x["d"] <= hi]
-                sh = rng.uniform(2, s_max) * rng.choice((-1, 1))
-                n = ov.window_counts(A_in, [x["t0"] + sh for x in B])
+                if b not in shifts:
+                    shifts[b] = rng.uniform(2, s_max) * rng.choice((-1, 1))
+                n = ov.window_counts(A_in, [x["t0"] + shifts[b] for x in B])
                 for w in ov.WINDOWS:
                     t[w] += n[w]
         totals.append(t)

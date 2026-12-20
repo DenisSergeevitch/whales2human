@@ -41,9 +41,11 @@ Most overlaps are not like this. Of the 621 overlapping pairs on the development
 | After dropping B codas that start within 100 ms of an A coda, or copy its gaps within 30 ms | Development | Later |
 | --- | ---: | ---: |
 | During, rotation null | 534 vs 342.2 (1.56, p = .001) | 55 vs 42.6 (1.29, p = .09) |
-| During, local shift of 2–10 s (keeps the activity bout) | 517 vs 383.0 (1.35, p = .001) | 51 vs 38.4 (1.33, p = .08) |
-| During, local shift of 2–30 s | 517 vs 349.6 (1.48, p = .001) | 51 vs 32.0 (1.59, p = .004) |
+| During, local shift of 2–10 s (keeps the activity bout) | 517 vs 382.7 (1.35, p = .001) | 51 vs 38.3 (1.33, p = .08) |
+| During, local shift of 2–30 s | 517 vs 351.2 (1.47, p = .001) | 51 vs 32.0 (1.59, p = .002) |
 | After, rotation null | 253 vs 331.4 (0.76) | 38 vs 40.9 (0.93) |
+
+The local nulls draw one shift per B role per recording, as the frozen null does. An earlier version drew one per A→B pair, which made the null slightly too narrow. @RenatBogdanov found this in review. The correction changed no verdict.
 
 **What survives the duplicate filter.** On the development dates the excess is robust. On the later dates it keeps the same direction but no longer passes p ≤ .05 under the planned null. A good part of the later-date excess came from near-identical marks.
 
