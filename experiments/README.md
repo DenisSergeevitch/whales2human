@@ -891,6 +891,12 @@ roles (1 wearer, 0 pooled others, −1 unknown), lag, A and B gaps
 in seconds, baseline and updated quick probabilities, and Brier
 saving. Audio rows give recording, row pair, minimum within-series
 and maximum between-series correlations. Remote sheets have no header.
+## Positive control
+[Positive control](../theories/failed/positive-control.md) tests the listener-response design on sperm whales exposed to sonar and killer-whale sounds. Standard library only.
+mkdir -p "$D/S23"
+curl -fLsS https://zenodo.org/api/records/5014421/files/spermwhale_sonar_state_series.csv/content -o "$D/S23/spermwhale_sonar_state_series.csv"
+python3 -I experiments/positive_control.py "$D/S23/spermwhale_sonar_state_series.csv" --explore
+The [plan](positive-control-plan.md) was frozen before any outcome. Expect 31 exposure and 4 control period starts; **1 exposure and 1 control scored**; verdict *FAILS* for both outcomes. Lines after `EXPLORATORY` were added afterwards. They show 5 of 6 whales with a lower buzz share during exposure, and the looser design at **5 cues, O 4, E 1.93, p 0.0683**. A second implementation written only from the plan reproduced the planned counts.
 
 ## Buzz peaks and pitch
 

@@ -48,6 +48,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-20 | @vezmenov · [PR #151](https://github.com/DenisSergeevitch/whales2human/pull/151) | [T-151](theories/failed/duration-before-entry.md) | [S19A](#s19a-retagged-deployment), [S04](#s04-may-recordings) · Audit linked pair availability, predict duration from earlier openings and history. Reuse T-58 views and T02 sheets. |
 | 2026-12-20 | @ildarshidullin-png · [#119](https://github.com/DenisSergeevitch/whales2human/pull/119) | [T-119](theories/failed/buzz-peaks.md) | Reuse [S101B](#s101b-buzz-tables), [S101T](#s101t-paired-tag-times) and [S95T](#s95t-norway-deployment-clocks) from [#101](https://github.com/DenisSergeevitch/whales2human/pull/101) and [#95](https://github.com/DenisSergeevitch/whales2human/pull/95). Correct attachment labels using [S148M](#s148m-norwegian-minute-records) via [#148](https://github.com/DenisSergeevitch/whales2human/pull/148). Reselect earlier buzzes and retest peak counts against pitch variation, timing controls and hindsight bounds. |
 | 2026-12-20 | @vezmenov · [PR #7](https://github.com/DenisSergeevitch/whales2human/pull/7) | [T03 / #7](theories/current/may-boundaries.md) | Reuse [S04](#s04-may-recordings) W01 worksheets with 27 [audio counterparts](experiments/may-audio.sha256) for suffix-blind waveform searches, marked recovery and shifted controls. No audio redistributed. |
+| 2026-12-20 | @siriusfreak · [#89](https://github.com/DenisSergeevitch/whales2human/pull/89) | [Positive control](theories/failed/positive-control.md) | [S23](#s23-norway-sonar-states) · Per-minute buzz, state and exposure labels of 12 tagged whales; counts only, no rows redistributed. |
 | 2026-12-20 | @vezmenov · [PR #220](https://github.com/DenisSergeevitch/whales2human/pull/220) | [T02](theories/current/short-echo.md) | [S220C](#s220c-ceti-example), [S120](#s120-dominica-pulse-intervals), [S62R](#s62r-remote-codas) · Match S220C against all 276 S120 CETI22/23 names and check 33 [#62](https://github.com/DenisSergeevitch/whales2human/pull/62) WAVs. Test separated delays and planted pulses. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
@@ -234,6 +235,8 @@ ID follows [#89](https://github.com/DenisSergeevitch/whales2human/pull/89).
 T-95 uses tag ID, seconds since attachment, depth, ODBA, exposure
 phase, RL and the team's binary buzz annotations. Hold out all
 three sw05_199 deployments. No estimated behavior states used.
+
+[T-89](theories/failed/positive-control.md) ([#89](https://github.com/DenisSergeevitch/whales2human/pull/89)) uses `tagid`, `sfromtot`, `buzz`, `state` and `experiment` from the same file as a positive control for the repository's listener-response design. Counts only, no rows redistributed. No sperm whale coda data are involved.
 
 ## S95T Norway deployment clocks
 
