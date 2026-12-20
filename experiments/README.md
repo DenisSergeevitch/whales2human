@@ -93,6 +93,32 @@ python3 -I experiments/fourth.py
 
 The four Caribbean groups give **51/107 versus 34/1,293**, with **48/99 versus 12 expected** after matching. The summary replay does not regenerate the original pairings or the reassignment of clicks hidden by overlap. Use [the selection rules](../discoveries/fourth-click.md) and [sources](../SOURCES.md) to challenge those steps.
 
+## Lead and lag
+
+[T-79](../theories/failed/coda-lead-lag.md) asks whether another whale's coda comes before or after the tag wearer's next quick turn. It needs NumPy and SciPy, the S01 dialogue table, the S14 retagged table and 20 processed S06 tag files. The [script](lead_lag.py) checks every SHA-256 before use. The [plan](lead-lag-plan.md) fixes all settings.
+
+| Stage | Files ending in `prh10.mat` (one `prh13.mat`) |
+| --- | --- |
+| Development | `sw14_106a`, `sw14_106b`, `sw14_114b`, `sw14_119a`, `sw14_119b`, `sw15_061b`, `sw15_078a`, `sw15_078b`, `sw15_078c`, `sw15_085a`, `sw15_090a`, `sw15_090b` |
+| Later | `sw15_091a`, `sw15_091b`, `sw15_097a`, `sw15_100a`, `sw15_100b`, `sw16_103a`, `sw16_115b`, `sw16_134aprh13.mat` |
+
+Mendeley refused scripted downloads of single files in December 2026. [s06_extract.py](s06_extract.py) reads only the named files from the dataset's public zip and checks each against Mendeley's listed SHA-256. We used Python 3.13.5, NumPy 2.4.6 and SciPy 1.15.3.
+
+```sh
+D="$HOME/whales2human-inputs"
+mkdir -p "$D/S01" "$D/S06" "$D/S14"
+curl -fLsS https://raw.githubusercontent.com/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/sperm-whale-dialogues.csv -o "$D/S01/sperm-whale-dialogues.csv"
+file=dswp-2014-2016-retagged-maor-2025.csv
+curl -fLsS "https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/$file" -o "$D/S14/$file"
+python3 -I experiments/s06_extract.py "$D/S06" sw14_106aprh10.mat sw14_106bprh10.mat  # and the other 18 files above
+python3 -m venv "$D/lag-env" && "$D/lag-env/bin/python" -m pip install numpy==2.4.6 scipy==1.15.3
+"$D/lag-env/bin/python" -I experiments/lead_lag_synthetic.py --reps 4
+"$D/lag-env/bin/python" -I experiments/lead_lag.py "$D" --stage dev --details
+"$D/lag-env/bin/python" -I experiments/lead_lag.py "$D" --stage later --details
+```
+
+Expect **1,699** development anchors with 305 moves before against 272.36 expected and 260 after against 265.37. The lead-lag index is −0.0182, with p = 0.1328 for a negative value. The forward gain is −0.762 mbit/s and the reverse gain −3.372 mbit/s. Later dates give 416 anchors, 125 against 138.58 before and 123 against 131.33 after, with gains of +11.593 and +2.886 mbit/s. Both stages end with "neither supported". The synthetic run prints "as expected" for every world except reaction replicate 3, which the plan reports. Each command finishes in seconds. Sensitivity runs add one flag from `--help`. [lead_lag_explore.py](lead_lag_explore.py) prints the checks made after scoring.
+
 ## Contributions
 
 When reporting a discrepancy, give the source release, command, environment, observed value and comparison. Include the failing case in your PR. Preserve the public launch result when proposing a correction and link the two records in [LOG.md](../LOG.md).

@@ -1,4 +1,4 @@
-"""T-NEW lead-lag. Does another whale's coda come before or after the tag wearer's next move?
+"""T-79 lead-lag. Does another whale's coda come before or after the tag wearer's next move?
 
 Reads the S01 dialogue table, the S14 retagged table (one 2016 tag only) and the
 S06 processed tag files from an external input folder. Checks every SHA-256.
@@ -56,7 +56,8 @@ J = 60.0            # s, uniform jitter half-width for the null
 JSTEP = 0.5         # s, jitter grid
 BOUT_GAP = 30.0     # s, codas closer than this in one REC form a bout
 FRESH = 5.0         # s, look-back for the fresh cue in the forecasts
-RIDGE = 1.0         # L2 penalty on standardized logistic coefficients
+RIDGE = 1.0         # L2 penalty on standardized Poisson coefficients
+LAG_EDGES = np.arange(-10.0, 10.0 + 1e-9, 2.0)  # descriptive lag profile, 2 s bins
 
 
 def sha256(path):
@@ -246,6 +247,28 @@ def lead_lag(tag, anchors, moves, bouts):
     return rows
 
 
+def lag_profile(tag, anchors, moves, bouts, edges):
+    """Observed and within-bout-jitter expected move onsets in lag bins (move time minus anchor)."""
+    obs, exp = np.zeros(len(edges) - 1), np.zeros(len(edges) - 1)
+    offsets = np.arange(-J, J + JSTEP / 2, JSTEP)
+    starts = np.array([b[0] for b in bouts])
+    lo, hi = edges[0], edges[-1]
+    for c in anchors:
+        if not tag.submerged(c + lo, c + hi):
+            continue
+        b0, b1 = bouts[int(np.searchsorted(starts, c, "right")) - 1]
+        near = moves[(moves >= c + lo) & (moves < c + hi)] - c
+        obs += np.histogram(near, edges)[0]
+        acc, k = np.zeros(len(edges) - 1), 0
+        for u in offsets:
+            x = c + u
+            if b0 <= x <= b1 and tag.submerged(x + lo, x + hi):
+                acc += np.histogram(moves[(moves >= x + lo) & (moves < x + hi)] - x, edges)[0]
+                k += 1
+        exp += acc / k
+    return obs, exp
+
+
 def sign_flip(values):
     """One-sided exact p for mean > 0 under whole-date sign flips."""
     v = np.asarray(values, float)
@@ -349,12 +372,13 @@ def forecast(by_date, spec, fit_dates=None):
 
 # ---------------------------------------------------------------- report
 
-def run(items, exclude_own=None, fresh_anchors=None, details=False, quiet=False):
+def run(items, exclude_own=None, fresh_anchors=None, details=False, quiet=False, own_anchors=False):
     """items: (name, date, Tag, codas). Prints the report and returns the decisive numbers."""
     say = (lambda *a: None) if quiet else print
     say("tag     date        sub_h  moves  wearer other anchors  bouts")
     per_date = defaultdict(list)
     grids = defaultdict(list)
+    profile = [np.zeros(len(LAG_EDGES) - 1), np.zeros(len(LAG_EDGES) - 1)]
     for name, date, tag, d in items:
         moves = tag.onsets
         if exclude_own:
@@ -362,10 +386,14 @@ def run(items, exclude_own=None, fresh_anchors=None, details=False, quiet=False)
             for t, dur, _ in d["wearer"]:
                 keep &= ~((moves >= t - exclude_own) & (moves <= t + dur + exclude_own))
             moves = moves[keep]
-        anchors = [c[0] for c in d["other"]]
+        anchors = [c[0] for c in d["wearer" if own_anchors else "other"]]
         if fresh_anchors:
             anchors = [a for k, a in enumerate(anchors) if k == 0 or a - anchors[k - 1] > fresh_anchors]
         rows = lead_lag(tag, anchors, moves, d["bouts"])
+        if details:
+            o, e = lag_profile(tag, anchors, moves, d["bouts"], LAG_EDGES)
+            profile[0] += o
+            profile[1] += e
         per_date[date].extend(rows)
         grids[date].extend(grid_rows(tag, d, moves))
         say(f"{name}  {date}  {tag.sub.sum() / tag.fs / 3600:5.2f}  {len(moves):5d}  "
@@ -427,6 +455,10 @@ def run(items, exclude_own=None, fresh_anchors=None, details=False, quiet=False)
         say(f"\nDecision (plan v2): H_C cue {'SUPPORTED' if hc else 'not supported'}; "
             f"H_R reaction {'SUPPORTED' if hr else 'not supported'}")
     if details:
+        say("\nLag profile, all dates pooled: move onset minus coda onset (s), observed vs within-bout jitter")
+        for k in range(len(LAG_EDGES) - 1):
+            say(f"  [{LAG_EDGES[k]:+5.1f}, {LAG_EDGES[k + 1]:+5.1f})  {profile[0][k]:5.0f}  {profile[1][k]:7.2f}"
+                f"  {profile[0][k] - profile[1][k]:+7.2f}")
         say("\nPer-anchor rows (tag-clock seconds): date, onset, before, after")
         for date in sorted(per_date):
             for r in per_date[date]:
@@ -459,6 +491,8 @@ def main():
     sens.add_argument("--fresh-anchors", type=float, metavar="S",
                       help="keep anchors with no other-whale coda onset in the previous S s")
     sens.add_argument("--drop-date", help="leave out one date, YYYY-MM-DD")
+    ap.add_argument("--own-anchors", action="store_true",
+                    help="exploratory, added after scoring: anchor on the wearer's own codas instead")
     args = ap.parse_args()
     W = args.window or W
     J = args.jitter or J
@@ -474,7 +508,7 @@ def main():
         items.append((name, date, Tag(path), d))
     print(f"Stage {args.stage}: {len(items)} tags on {len({i[1] for i in items})} dates. "
           f"W={W:g} s, J={J:g} s, onset {ONSET_DEG:g} deg/s")
-    run(items, args.exclude_own, args.fresh_anchors, args.details)
+    run(items, args.exclude_own, args.fresh_anchors, args.details, own_anchors=args.own_anchors)
 
 
 if __name__ == "__main__":

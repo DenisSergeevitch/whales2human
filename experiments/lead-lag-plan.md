@@ -87,3 +87,11 @@ python -I experiments/lead_lag.py "$D" --stage later   # once, after the develop
 - A world where codas follow moves was missed by the reverse forecast (gain +1.03 mbit/s on 4 of 7 dates). "Any coda in the next 10 s" is nearly always true inside a bout, so the binary outcome saturates. Fix: Poisson counts for both outcomes and both added predictors, and a sign-flip p ≤ 0.05 for the gain instead of counting positive dates.
 
 After the change all three synthetic worlds came out as designed in 11 of 12 runs at coupling 0.4 (the miss was a reaction world at p = 0.055). No setting was tuned on whale data.
+
+**After scoring (commit following 17fd778).** The development and later stages were each run once under v2. Results are in [T-79](../theories/failed/coda-lead-lag.md). Neither direction was supported on development dates and neither transferred. These additions came after scoring and change no decision:
+
+- The 2 s lag profile promised above was implemented after the first run. It prints with `--details`.
+- `--own-anchors` and [lead_lag_explore.py](lead_lag_explore.py) are exploratory: a 0.5 s profile, a timing shift and the sign of each added coefficient.
+- [s06_extract.py](s06_extract.py) retrieves S06 files. The per-file Mendeley links refused scripted downloads.
+- On later dates, both forecasts are refit leave-one-date-out among the later dates, as the v2 code did. They are not trained on development dates.
+
