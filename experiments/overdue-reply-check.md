@@ -89,3 +89,11 @@ source can be excluded. Keep all previous results regardless.
 For the intervening-entry check report median ±2 ms peaks at marked
 onsets and at +15 ms local offsets, and distance to A marks of all
 quarter-level candidate peaks in the two flagged windows.
+
+## How surprising is five out of five?
+
+After seeing that all five repeats were in a clip with 19/23 missing
+flags, additionally enumerate all within-clip circular shifts for the
+raw number of repeats with a missing flag. The other clips have no
+repeats, so only the position of those 23 flags can affect this count.
+Keep this descriptive comparison separate from the planned Brier test.
