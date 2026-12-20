@@ -96,3 +96,45 @@ The four Caribbean groups give **51/107 versus 34/1,293**, with **48/99 versus 1
 ## Contributions
 
 When reporting a discrepancy, give the source release, command, environment, observed value and comparison. Include the failing case in your PR. Preserve the public launch result when proposing a correction and link the two records in [LOG.md](../LOG.md).
+
+## Vertical steadiness
+
+[T-41](../theories/failed/vertical-steadiness.md) uses [S14](../SOURCES.md#s14-retagged-dialogues)
+for both caller labels and times. Download the eight processed tag files below
+from [Jacobs et al., S06 v2](https://data.mendeley.com/datasets/msvscjgtfp/2)
+into the external `$D/S06` directory. No audio, notebooks or S01 file needed.
+
+| Stage | Files ending in `prh10.mat` |
+| --- | --- |
+| Development | `sw14_106a`, `sw14_114b`, `sw14_119a`, `sw15_061b`, `sw15_078a`, `sw15_085a`, `sw15_090a` |
+| Transfer only | `sw16_103a` |
+
+For example, the first file is `sw14_106aprh10.mat`. The [script](steadiness.py)
+checks [all input hashes](inputs.sha256) before using each file. We used Python 3.12.3.
+
+```sh
+D="$HOME/whales2human-inputs"
+mkdir -p "$D/S14" "$D/S06"
+file=dswp-2014-2016-retagged-maor-2025.csv
+curl -fLsS "https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/$file" -o "$D/S14/$file"
+python3.12 -m venv "$D/steady-env"
+PY="$D/steady-env/bin/python"
+"$PY" -m pip install numpy==2.4.6 scipy==1.15.3
+"$PY" -I experiments/steadiness.py "$D" --details
+"$PY" -I experiments/steadiness.py "$D" --transfer --details
+```
+
+Expect 182 development forecasts, 53 fast, date-mean MSE 0.005501423
+without tempo and 0.005536691 with it. Transfer has just one forecast,
+row 3115, MSE 0.000044738 and 0.000001818. Both runs print exclusions.
+Each `row` line gives S14 row number (header 1), issue tick (10 Hz, zero
+origin), fast flag, observed SD, history forecast, forecast adding tempo
+and whether the error got worse, better or tied. Omit `--details` for totals.
+
+The [rules](steadiness-plan.md) use the first four gaps, decimal timestamps
+and the trailing median of five pressure samples. The overlap screen uses every
+available mark through one second, including prior calls' clicks. Row 396
+lists 54 clicks but the 40 available gaps already sum to its reported duration.
+Missing marks could hide competition. The preliminary two-tag count allows
+any clock offset, requires positive opening gaps differing by less than 2 ms
+each and counts possible links, including repeats. It never supplies forecasts.
