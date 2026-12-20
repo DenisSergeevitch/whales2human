@@ -1,0 +1,2 @@
+galapagos {'eligible': 18, 'trigger_at_nine': 9, 'no_later_trigger': 5, 'forced_success': 4}
+pooled: n=0; observed=0; rotation=0.00000; reversed=0; shuffle=0.00000; observed-only=0; reversed-only=0

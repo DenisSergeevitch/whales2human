@@ -1,6 +1,6 @@
 # T-88 · Can a late third click predict a late third click in another voice?
 
-**Retire this timing rule.** Shifting the forecast by a quarter of the other voice’s timing deviation raised the average miss from **22.95 to 25.50 milliseconds**. Even choosing the most favorable single weight after seeing all 509 answers could save only **0.14 ms** of the planned 2 ms. On [four separate dates](#four-separate-dates), the adjustment helped by 0.56 ms but lost to repeating B’s first gap.
+**Retire this timing rule.** Shifting the forecast by a quarter of the other voice’s timing deviation raised the average miss from **22.95 to 25.50 milliseconds**. Even choosing the most favorable single weight after seeing all 509 answers could save only **0.14 ms** of the planned 2 ms. The later [recipient test is inconclusive](#why-we-withdrew-the-birth-encounter-as-a-listener-test). On the date driving the gain, [timing and row order](#a-reconstruction-with-the-label-column-hidden) reproduce every label and all 644 forecasts without identifying any caller.
 
 [@GusevV1987](https://github.com/GusevV1987) · [PR #88](https://github.com/DenisSergeevitch/whales2human/pull/88) · [Frozen plan](../../experiments/third-click-plan.md) · [Replay and all misses](../../experiments/README.md#third-click-forecast)
 
@@ -56,9 +56,42 @@ We use only local annotations, with [disputed wearer credits](https://github.com
 
 **Independent arithmetic.** Codex reconstructed the triples and neighbor search separately using SQLite window functions and joins. All 509 triples, history forecasts, A deviations and observed waits agreed. A second check of the bound uses a weighted median. If the baseline residual is `e = observed − forecast` and A's deviation is `s`, then `|e − w·s| = |s|·|e/s − w|` for nonzero `s`. Take the median of `e/s` weighted by `|s|` divided by that date's case count, constrained to [0, 1]. Zero deviations add a constant. Exact fractions give **4263/145105** (row 3233), the same optimum. These checks reuse the data. The linked Python replay reproduces the scores directly.
 
+## Why we withdrew the birth encounter as a listener test
+
+**[Correction #159](https://github.com/DenisSergeevitch/whales2human/pull/159) after scoring.** We treated a repeated `SegmentWhale` number in the [Haifa birth annotations](../../SOURCES.md#s05-birth-encounter) as a continuing local voice. [PR #104](https://github.com/DenisSergeevitch/whales2human/pull/104) questioned that reading. The [birth study](https://doi.org/10.1038/s41598-025-27438-3) reports automated coda annotation. The [detector paper](https://doi.org/10.1038/s41598-025-97009-z) describes selecting focal and non-focal pairs on near-field tags and explicitly lacks a classifier for individual callers. Neither paper establishes a persistent voice ID in this column. A much simpler rule reproduces almost all the numbers.
+
+Sort by start time within each recording, breaking ties by source row. Of 1,762 marks numbered above 1, **all 1,762** have the previous number within seven seconds at or before their start (98 simultaneous). In 1,749 cases the immediately preceding row has that number. Randomly ordering the same counts within each recording would give 945.34 expected adjacent matches, summing `count(k) × count(k−1) / file size` over k > 1. This is a structural comparison only. It does not establish the detector's exact window or implementation.
+
+Start a run at each 1 and count positions from there. This reproduces 5,714 of 5,731 labels in 3,969 runs, including 1,745 of the 1,762 noninitial labels. There are exceptions. Row 639 has label 5 in position 7. The check retains the original reset flags, so it does not reconstruct labels from times alone.
+
+**All 644 birth forecasts cross a reset** between B's supposed prior call P and its target call. For example, rows 2/5/6 have labels 1/4/1. The last 1 begins a new run. We have no independent evidence tying it to the whale behind the first 1. Replacing the numbers with positions and repeating the unchanged lookup keeps 640 identical triples and predictions, loses four and adds six. The apparent 3.36 ms gain in that encounter becomes 3.40 ms. It survives discarding nearly all label information except where numbering restarts.
+
+### A reconstruction with the label column hidden
+
+We tried a stronger [post-score check](../../experiments/third-click-challenge.md#can-timing-alone-reproduce-the-labels). Ignore the labels, including all reset flags. Process each recording separately in start-time order, breaking ties by CSV row. Draw each call from its first to its last marked click, summing all intervals including internal zeros.
+
+**Assign 1 if no earlier call is still active. Otherwise assign one more than the largest number on a call still active.** Count touching endpoints as overlap. Use only previously generated numbers. The [standalone script](../../experiments/birth_labels.py) reads the real labels for comparison after generating the predictions.
+
+This gives **5,731 of 5,731** labels and reproduces **all 644** original birth predictions without any speaker-identification input. It is an overlap-chain number. For example, in `CETI23-277` rows 2–5 form a chain numbered 1, 2, 3, 4. Row 4 starts after row 2 has ended, while row 3 is still active. It gets 3 even though only one earlier call is active. Row 6 starts after the chain ends and gets 1.
+
+| Alternative assignment | Labels reproduced |
+| --- | ---: |
+| One plus maximum active number, counting touches | 5,731 / 5,731 |
+| Same rule, excluding touches | 5,729 / 5,731 |
+| One plus number of active calls, counting touches | 5,493 / 5,731 |
+| Maximum rule, reversing row order for equal starts | 5,542 / 5,731 |
+
+Rows 639 and 4091 are the two strict-overlap misses. The code rounds starts and each interval to nanoseconds for stable arithmetic. That precision does not describe the recorder. Rounding the two endpoints to microseconds also recovers every label. Retaining every decimal digit gives one miss, row 4091. The sum for row 4089 falls short of that start by 2 × 10⁻¹⁵ seconds in the CSV. We checked the recording, label, start and interval fields against the journal supplement. A separate longest-path calculation on the timings also reproduced every number.
+
+**Availability matters.** Recompute the numbers using only the marks up to B2, ending each call at its latest mark so far. B's number changes in 13 of 644 cases. In rows 176/177, B begins at 252.064375 s and B2 arrives at 252.212375 s. The preceding call's last mark so far was at 252.047075 s, before B began. Its next mark at 252.302475 s extends it across B's start, changing B's reconstructed number from 1 to 2. Without the later mark both A and B would be numbered 1 in this example, so even the different-label eligibility check would change. This is a retrospective reconstruction. It does not prove that a particular detector used future information.
+
+The first check used reset flags, so it was partly circular. The timing reconstruction needs neither estimated voices nor the original reset flags, but tied row order and the annotations themselves could encode other information. Several whales could still have been calling. These numbers cannot independently establish persistence across calls. Tests using only the gaps inside a single marked call do not require that assumption.
+
+**Consequence.** Excluding the birth leaves 106 opportunities across three dates. Error rises from 41.76 to 42.14 ms, versus 39.71 ms by repetition. Restricting further to the 52 with B marked 1 gives 56.41 → 55.09 ms, versus 52.25 ms by repetition. Neither subset meets the [four-date minimum](../../experiments/third-click-transfer-plan.md). **The recipient transfer is inconclusive.** The development failure stands.
+
 ## Four separate dates
 
-Could the original failure be peculiar to those seven dates? We committed the [transfer plan](../../experiments/third-click-transfer-plan.md) locally before scoring and kept all 509 development cases as the only reference set. The later recordings are separate from that set, although other studies have already examined these encounters. **The direction changed, but the rule still failed.** Its 0.56 ms saving missed the 2 ms floor and simply repeating B's first gap was better.
+Could the original failure be peculiar to those seven dates? We committed the [transfer plan](../../experiments/third-click-transfer-plan.md) locally before scoring and kept all 509 development cases as the only reference set. The later recordings are separate from that set, although other studies have already examined these encounters. **Original four-date calculation, retained as an annotation check.** Its 0.56 ms saving missed the 2 ms floor and simply repeating B's first gap was better.
 
 | Recording date | Cases | History (ms) | With A3 | Repeat | Wins over history |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -68,7 +101,7 @@ Could the original failure be peculiar to those seven dates? We committed the [t
 | [8 Jul 2023](../../SOURCES.md#s05-birth-encounter) | 644 | 53.53 | 50.17 | 48.37 | 371 |
 | **Equal dates** | **750** | **44.71** | **44.15** | **41.87** | **418** |
 
-**One encounter changes the sign.** The birth supplied 644 cases on a single date. Without it, the adjustment raised error from 41.77 to 42.14 ms. Across the four date omissions, savings ranged from −0.38 to +1.11 ms. This is a sensitivity range, not a confidence interval. On 716 cases with a same-recording, same-direction shift, the real pairing missed by 42.63 ms and the displaced one by 41.80 ms. On the 643 cases clear of the specified collisions the adjustment saved 1.30 ms, still below target.
+**One encounter changes the sign.** The birth supplied 644 label-based cases on one date. Without it, the adjustment raised error from 41.76 to 42.14 ms. Across the four date omissions, savings ranged from −0.38 to +1.12 ms. This is a sensitivity range, not a confidence interval. On 716 cases with a same-recording, same-direction shift, the real pairing missed by 42.63 ms and the displaced one by 41.80 ms. On the 643 cases clear of the specified collisions the adjustment saved 1.30 ms, still below target.
 
 Using the development optimum unchanged gave 44.46 ms. Choosing a single weight with hindsight on these four dates could save at most **0.86 ms** (weight 0.184945), with or without clipping. This is a different bound from the original seven-date calculation.
 
@@ -77,7 +110,7 @@ Using the development optimum unchanged gave 44.46 ms. Choosing a single weight 
 The May worksheets separate a focal mark from a pooled other role. We compared the shapes of the first two pulses in each call, without using B3. Of 84 primary triples, 37 had weak within-call similarity and 18 more failed to distinguish the two roles by the planned margin. On the **29 passing cases**, error went from 55.57 to 55.81 ms. On 20 May (20 passes) it grew from 87.31 to 90.11 ms. On 23 May (9 passes) it fell from 23.83 to 21.51 ms. Tag placement, orientation and echoes can all change the waveform. This check does not establish identity or reception.
 
 - A contrary example on the better day is `sw143a_Coda_2`, rows 5/7/8. The audio screen passed. A was 50.634 ms late relative to the reference. B took 432.567 ms, **earlier** than the 441.816 ms forecast. Following A raised the miss from 9.249 to 21.908 ms.
-- At the birth, `CETI23-292`, rows 4628/4630/4631, A was 155.072 ms early and the adjustment cut B's miss from 40.888 to 2.120 ms. Local roles cannot tell us which animals made those clicks.
+- As an annotation example at the birth, `CETI23-292`, rows 4628/4630/4631, A was 155.072 ms early and the adjustment cut B's miss from 40.888 to 2.120 ms. We cannot tell whether A and B were different animals.
 - On all 44 May trials with B marked focal, adding A3 saved 0.53 ms. Replacing the 20 May tag with sw140a instead of counting two views together gave 20 alternate cases (39.52 → 46.04 ms, 7 waveform passes). The four-date saving reversed to a 0.79 ms loss.
 
 ### What entered the transfer?

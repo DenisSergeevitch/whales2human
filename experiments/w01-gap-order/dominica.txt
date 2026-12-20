@@ -1,0 +1,9 @@
+dominica {'eligible': 115, 'scored': 70, 'no_later_trigger': 41, 'trigger_at_nine': 2, 'forced_failure': 1, 'forced_success': 1}
+2014-04-16: n=7; observed=7; rotation=0.98361; reversed=0; shuffle=0.37500; observed-only=7; reversed-only=0
+2015-03-02: n=40; observed=39; rotation=7.31400; reversed=0; shuffle=2.89307; observed-only=39; reversed-only=0
+2015-03-19: n=4; observed=4; rotation=0.90404; reversed=0; shuffle=0.51667; observed-only=4; reversed-only=0
+2015-03-26: n=9; observed=8; rotation=0.98904; reversed=0; shuffle=0.19138; observed-only=8; reversed-only=0
+2015-03-31: n=10; observed=10; rotation=1.76597; reversed=0; shuffle=0.52158; observed-only=10; reversed-only=0
+pooled: n=70; observed=68; rotation=11.95666; reversed=0; shuffle=4.49769; observed-only=68; reversed-only=0
+equal-date rates: observed 97.28%; rotation 16.72%; reversed 0.00%; shuffle 6.57%
+without 2015-03-02: n=30; observed=29; rotation=4.64266; reversed=0; shuffle=1.60462; observed-only=29; reversed-only=0
