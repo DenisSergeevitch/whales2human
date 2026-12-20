@@ -59,3 +59,16 @@ clicking after the one-second deadline. Inspect the sounds at these marks
 and both flagged no-entry windows. Compare with local offsets away from
 the marks. Do not change the planned events, models or score. This is
 a retrospective timing and source audit, not a new prediction.
+
+## Source challenge after inspecting the five pairs
+
+Row 36 enters between rows 34 and 35. Four of the five pairs have
+worksheet inter-pulse differences above 0.7 ms. These were noticed
+after seeing the rows. Compare all five absolute differences with
+those between consecutive focal marks on the same sheet no more than
+eight seconds apart, and between successive non-focal marks outside
+the five pairs there. Report the actual distribution, without an
+identity cutoff. These are different arrival classes with uncertain
+paths. Nearby focal marks are an imperfect reference for one animal.
+An inter-pulse difference cannot identify a caller. No rescoring based
+on this post hoc observation.
