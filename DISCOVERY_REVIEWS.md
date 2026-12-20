@@ -150,4 +150,6 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-20 in [#15](https://github.com/DenisSergeevitch/whales2human/pull/15). No discovery changed. The [click-count forecast](theories/failed/count-copy.md) lost to repeating the wearer’s own count, 82 to 104 correct in 114 cases.*
 
+*Reviewed 2026-12-20 in [PR #136](https://github.com/DenisSergeevitch/whales2human/pull/136). No discovery changed. Restored and checked the [spectral](experiments/README.md#spectral-entry-test) and [paired](experiments/README.md#paired-opening-test) replay instructions.*
+
 *Reviewed 2026-12-20 in [PR #285](https://github.com/DenisSergeevitch/whales2human/pull/285). No discovery changed. The [PASCAL direction forecast](theories/current/pascal-directions.md) had only three test dates and no direct-path or listener identification for W03.*

@@ -2172,6 +2172,25 @@ files for 14_114b, 14_119b, 15_061b, 15_078a, 15_085a, 15_090a and
 and [S58B](../SOURCES.md#s58b-spectral-labels) tables as follows.
 All inputs are SHA-256 checked. Tested on Python 3.14.8.
 
+```sh
+f=dswp-2014-2016-retagged-maor-2025.csv
+curl -fLsS "https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/$f" -o "$D/$f"
+for f in codamd.csv codasp.csv; do
+  curl -fLsS "https://raw.githubusercontent.com/Project-CETI/coda-vowel-phonology/be751b8761c87813754dba10ad7068a9e71367c0/$f" -o "$D/$f"
+done
+python3 -m venv "$D/spectrum-env"
+P="$D/spectrum-env/bin/python"
+"$P" -m pip install numpy==2.5.5 scipy==1.18.1
+"$P" -I experiments/spectral_entry.py "$D" --details
+```
+
+Expect 464 manual forecasts, development savings −.000420, transfer
+unavailable. Automatic selection gives 407 plus seven, savings −.000939
+and +.001589. Each trial line reports tag, recording, S19A rows
+(count the header), manual and automatic categories, type, seconds
+from anchor end to next start, observed switch, baseline and updated
+probabilities and Brier saving.
+
 ## Spectral changes between clicks
 
 [T-215](../theories/failed/spectral-change.md) · [Plan](spectral-change-plan.md)
@@ -2297,22 +2316,6 @@ Tested with Python 3.14.8 and libsndfile 1.2.2.
 ```sh
 f=dswp-2014-2016-retagged-maor-2025.csv
 curl -fLsS "https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/$f" -o "$D/$f"
-for f in codamd.csv codasp.csv; do
-  curl -fLsS "https://raw.githubusercontent.com/Project-CETI/coda-vowel-phonology/be751b8761c87813754dba10ad7068a9e71367c0/$f" -o "$D/$f"
-done
-python3 -m venv "$D/spectrum-env"
-P="$D/spectrum-env/bin/python"
-"$P" -m pip install numpy==2.5.5 scipy==1.18.1
-"$P" -I experiments/spectral_entry.py "$D" --details
-```
-
-Expect 464 manual forecasts, development savings −.000420, transfer
-unavailable. Automatic selection gives 407 plus seven, savings −.000939
-and +.001589. Each trial line reports tag, recording, S19A rows
-(count the header), manual and automatic categories, type, seconds
-from anchor end to next start, observed switch, baseline and updated
-probabilities and Brier saving.
-
 python3 -m venv "$D/paired-env"
 P="$D/paired-env/bin/python"
 "$P" -m pip install numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0 xlrd==2.0.2
