@@ -601,6 +601,36 @@ two chances of 1/5 each. A single observed overlap gives a ratio of
 endpoints, occupied-track sets and the same random uniforms matched
 the four distributions and threshold counts.
 
+## Gulf ascent test
+
+[Report](../theories/failed/gulf-ascent.md) · [Plan](gulf-ascent-plan.md) ·
+[S160W](../SOURCES.md#s160w-norway-2019-paired-tags) ·
+[S174G](../SOURCES.md#s174g-gulf-trio).
+Run from the root with an empty external D, Python 3.14.8 and curl.
+
+```sh
+f=Supplementary_data.Rdata
+curl -fsSL --retry 2 "https://raw.githubusercontent.com/PaulWens/sperm-whale-RL-v-Distance/0a36e4c7cccc514bf19796b3ae5f087bda9d4904/$f" -o "$D/$f"
+python3 -m venv "$D/env"
+P="$D/env/bin/python"
+"$P" -m pip install rdata==1.1.0 numpy==2.5.5 pandas==3.1.2 scipy==1.18.1 xarray==2026.12.0 pypdf==7.4.2 pillow==13.0.0
+curl -fsSL --retry 2 'https://espis.boem.gov/final%20reports/3041.pdf' -o "$D/swss.pdf"
+"$P" -I experiments/gulf_ascent.py "$D/$f" --gulf "$D/swss.pdf" --details
+```
+
+Omit --gulf and its path for Norway only. Expect time-class warnings
+as rdata returns numeric epoch seconds. Check 946 Norwegian predictions
+and 429 Gulf predictions, respective average savings .003446 and
+−.002938. Each detail line gives recipient, original one-based table
+row or local minute from midnight, donor flags, target and both
+probabilities. The automated test reads Figure 5.7.6 directly and
+needs no manual marks. For an independent reading use the 1200 by 900
+Im12 on PDF page 128. Record visible hollow triangle center columns
+(zero based) by eye, one space-separated line per panel from top to
+bottom, and supply that external text file with --manual. Approximate
+crowded centers separately where visible. The hand sensitivity depends
+on this judgment. The paper's exposure interval is hard-coded.
+
 ## Bottom pressure test
 
 [Plan](bottom-pressure-plan.md) · [analysis](bottom_pressure.py) · [results](../theories/current/bottom-pressure.md).
