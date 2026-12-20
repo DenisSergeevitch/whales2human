@@ -1748,3 +1748,30 @@ bounded codas and unique hit targets before any boundary filter, then
 observed / mean shifted counts. Expect 107 / 74.705 overall, 44 / 32.430
 adjacent by onset and 59 / 42.035 by end. The last lines show ranges
 when omitting one date or recording.
+
+## Vertical pace
+
+[T-227 report](../theories/failed/vertical-pace.md) · [plan](vertical-pace-plan.md) ·
+[post hoc checks](vertical-pace-checks.md) · [script](vertical_pace.py)
+
+Use the [vertical gap](#vertical-gap) setup from the repository root.
+Keep the same external directory with the [S01 CSV](#start-with-one-file),
+all twelve [S06 files](#dive-forecasts) from Jacobs et al. v2 and the
+[S19A table](../SOURCES.md#s19a-retagged-deployment) at
+`Assayag/roles.csv`. Acquire the MAT files manually. No manual scoring.
+[convergence.py](convergence.py) verifies checksums and selects links.
+Tested with Python 3.12.16, NumPy 2.3.5 and SciPy 1.17.0.
+
+```sh
+D="$HOME/whales2human-inputs"
+"$D/gap-env/bin/python" -I experiments/vertical_pace.py "$D" --details
+```
+
+Expect 53 pairs, 15 fast. Equal-date absolute errors in metres are
+0.28118601 (continue), 0.44194117 (damp) and 0.28250330 (cue).
+Of 240 distinct rotations, 234 did at least as well. Details give
+S01 A/B line numbers (header 1), fast and clean flags, changes u
+and v, actual future depth and six forecasts in metres. Positive
+changes mean deeper. Clean excludes other marked series during the
+two seconds on either tag. The earlier control shifts the observation
+and target windows together and keeps the original fast labels.
