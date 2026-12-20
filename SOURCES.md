@@ -29,6 +29,8 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-20 | @vezmenov · [#82](https://github.com/DenisSergeevitch/whales2human/pull/82) | [T-82](theories/failed/later-repertoire.md) | Reuse [S01](#s01-dominica-dialogues) from W04 with [S82R](#s82r-recording-identifiers) to identify companions and forecast the next observed date, keys 1–4930. |
 | 2026-12-20 | @vezmenov · [#87](https://github.com/DenisSergeevitch/whales2human/pull/87) | [T02](theories/current/close-lead.md) | Reuse [S09](#s09-whalesonic) from F01 for synchronized peaks, station tracks and local lags. Match [S87M](#s87m-norway-annotations) WAV and human boxes to the original December file. |
 | 2026-12-20 | @vezmenov · [#95](https://github.com/DenisSergeevitch/whales2human/pull/95) | [T-95](theories/failed/shared-foraging.md) | Reuse [S23](#s23-norway-sonar-states) from [#89](https://github.com/DenisSergeevitch/whales2human/pull/89), fit on nine other tags, align three simultaneous tags with [S95T](#s95t-norway-deployment-clocks) and forecast terminal buzz indicators. |
+| 2026-12-20 | @vdor · [PR #104](https://github.com/DenisSergeevitch/whales2human/pull/104) | [Overlapping starts](theories/current/overlapping-starts.md) | Reuse [S01](#s01-dominica-dialogues) `sperm-whale-dialogues.csv` (same checksum): roles, onsets and click gaps, one tag per date, all 13 dates. [S13](#s13-schulz-overlap) cited as related work only. Reuse [S05](#s05-birth-encounter) labels and start times only to show that `SegmentWhale` is a segment order index. Its cross-label timing was not scored. |
+| 2026-12-20 | @vdor · [PR #104](https://github.com/DenisSergeevitch/whales2human/pull/104) | [Overlapping starts](theories/current/overlapping-starts.md) | Reuse [S19A](#s19a-retagged-deployment) (same SHA-256, revision `aab40e2`): `Tag`, `REC`, `TsTo`, `nClicks`, `ICI1`–`ICI40`, `Focal`, `Date`, `IPI1`–`IPI40` for all 23 tags, one tag per date. Join to [S01](#s01-dominica-dialogues) rows by tag and start time. Counts only; no rows redistributed. Same recordings as S01, so a re-annotation check, not new observations. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
 
@@ -60,7 +62,7 @@ May 20 and 23, 2018. [Input inventory](experiments/README.md#other-recordings) i
 
 **Yaniv Aluma, Zethra Baron, Ricardo Barrett, Courtney Baumgartner, Gašper Beguš and colleagues**, Project CETI, the Dominica Sperm Whale Project and the University of Haifa annotation team. [Description of a collaborative sperm whale birth and shifts in coda vocal styles during key events](https://doi.org/10.1038/s41598-025-27438-3), *Scientific Reports*. [Full credits and supplements](https://pmc.ncbi.nlm.nih.gov/articles/PMC13022504/).
 
-The [Haifa annotation CSV](https://drive.google.com/file/d/15y5Yt0IKtH9wzFNWkyzNdDUnhp-a62Kn/view) corresponds to the first supplementary workbook. The 17 segments represent one encounter on 8 July 2023. SHA-256 `a5be2fc8c5f35efd3b5f815de7c9fcd4791e1e1e1e7eda8c116e399372f1e5b7`. The paper has a CC BY-NC-ND 4.0 notice. We link to the source files and report aggregate calculations.
+The [Haifa annotation CSV](https://drive.google.com/file/d/15y5Yt0IKtH9wzFNWkyzNdDUnhp-a62Kn/view) corresponds to the first supplementary workbook. The 17 segments represent one encounter on 8 July 2023. The codas come from the automated annotator of [S04](#s04-may-recordings) on one omnidirectional hydrophone. `SegmentWhale` is an order index within a detection segment, not a whale or track: every label *k* > 1 follows a label *k* − 1 coda within 7 s (1,762/1,762, [check](experiments/s05_labels.py), [PR #104](https://github.com/DenisSergeevitch/whales2human/pull/104)). Do not use it for cross-voice timing. SHA-256 `a5be2fc8c5f35efd3b5f815de7c9fcd4791e1e1e1e7eda8c116e399372f1e5b7`. The paper has a CC BY-NC-ND 4.0 notice. We link to the source files and report aggregate calculations.
 
 ## S06 Depth and posture
 
@@ -103,6 +105,14 @@ The maintainer supplied the original 2688 × 1376 illustration. We used OpenAI i
 ## S12 Autoresearch
 
 Udit Goenka, [Autoresearch v2.2.2](https://github.com/uditgoenka/autoresearch/tree/050e30dc4ba0974b03f2873111b9901ec3211390/.agents/skills/autoresearch) (2026), [MIT license and copyright notice](.agents/skills/autoresearch/LICENSE). The [bundled skill](.agents/skills/autoresearch/SKILL.md) adapts the [Classic loop](https://github.com/uditgoenka/autoresearch/blob/050e30dc4ba0974b03f2873111b9901ec3211390/.agents/skills/autoresearch/autoresearch.md) for whale communication research. It derives the study design from the repository, records failed predictions, checks independent encounters and prepares a single contribution. Only the research workflow is included. This is a method credit.
+
+## S13 Schulz overlap
+
+**Tyler M. Schulz, Hal Whitehead, Shane Gero and Luke Rendell**. Overlapping and matching of codas in vocal interactions between sperm whales: insights into communication function, *Animal Behaviour* 76(6): 1977–1988 (2008). [DOI 10.1016/j.anbehav.2008.07.032](https://doi.org/10.1016/j.anbehav.2008.07.032). Cited for its report that codas fall within 2 s of another whale's coda more often than chance. No data, figures or code used. PR #4 proposes the same ID for this paper; merge whichever lands first and renumber the other.
+
+## Adding credit
+
+Keep source IDs stable. Add the researchers or data stewards, title, year, persistent link, recording or table identifiers, revision or checksum, license or unresolved terms, and what you changed or measured. Link to the full author list when shortening it. Give separate credit for field collection, annotation, code and later reuse where appropriate. Log a correction in a new PR if attribution changes. The [project MIT license](LICENSE) applies to original project work and grants no new permission over third-party material.
 
 ## S19A Retagged deployment
 

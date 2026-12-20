@@ -468,6 +468,29 @@ roles (1 wearer, 0 pooled others, −1 unknown), lag, A and B gaps
 in seconds, baseline and updated quick probabilities, and Brier
 saving. Audio rows give recording, row pair, minimum within-series
 and maximum between-series correlations. Remote sheets have no header.
+## Overlapping starts
+
+[The plan](coda-overlap-plan.md) was committed before scoring. Uses the S01 file from [Start with one file](#start-with-one-file).
+
+```sh
+python3 -I experiments/coda_overlap.py "$D/S01/sperm-whale-dialogues.csv"
+python3 -I experiments/coda_overlap_posthoc.py "$D/S01/sperm-whale-dialogues.csv"
+```
+
+Expect development pooled counts of **651, 663 and 255** starts before, during and after another role's coda. The expected values are about 362, 375 and 362. The decision is `chorus candidate`. On the later dates the counts are **107, 109 and 41**, with the decision `excess confirmed`. Expected values come from 1,000 seeded rotations. The post hoc script drops near-duplicates and gives **534 vs 342.23** on the development dates and **55 vs 42.60** on the later dates. See [the report](../theories/current/overlapping-starts.md).
+
+**Voice check and bout correction.** Put the [S19A](../SOURCES.md#s19a-retagged-deployment) table in `$D/S19A/`. [The voice check plan](coda-overlap-voices-plan.md) was committed before scoring.
+
+```sh
+S19A="$D/S19A/dswp-2014-2016-retagged-maor-2025.csv"
+python3 -I experiments/coda_overlap_voices.py "$S19A" --dialogues "$D/S01/sperm-whale-dialogues.csv"
+python3 -I experiments/coda_overlap_voices_posthoc.py "$S19A"
+python3 -I experiments/coda_overlap_bouts.py "$D/S01/sperm-whale-dialogues.csv" "$S19A"
+```
+
+The voice check prints the primary as **293 vs 158.15** (O/E 1.853, date bootstrap 1.38–2.24) and the bridge as 0 wearer/wearer pairs among 653 joined T-104 pairs. The bout correction (post hoc) prints **663 vs 477.81** for S01 development during and **293 vs 214.59** for S19A two-voice. After the coda ends it prints 255 vs 463.94 and 112 vs 208.73.
+
+`python3 -I experiments/s05_labels.py "$D/S05/Haifa_annotations.csv"` shows why S05 cannot test this. Every `SegmentWhale` label *k* > 1 follows a label *k* − 1 within 7 s: 1,266/1,266 for label 2, and 1,762/1,762 overall.
 
 ## Contributions
 
