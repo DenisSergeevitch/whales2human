@@ -107,3 +107,15 @@ opening) and #7 (T03) were read before freezing. They predict a pace or a depth 
 voice's opening. This plan scores the form of two adjacent starts, on dates none of them
 uses for this question. The closed #4 from this account tested a different question on the
 same table.
+
+## Amendments made before the later dates were scored
+
+Both were made while checking the script on the development dates, and committed before
+any outcome by lag was computed on the later dates.
+
+1. **Random source.** The rotation and bootstrap draws use Python's `random.Random(0)`
+   instead of NumPy, so the replay needs no third-party package. Draw counts are unchanged.
+2. **Exchange, for reporting only.** The two roles' calls usually overlap, so consecutive
+   pairs rarely share a call. An exchange is therefore a run of eligible pairs in one
+   segment between the same two roles whose starts are less than 16 s apart. It is used to
+   report how many independent stretches stand behind a count; it is not a test block.
