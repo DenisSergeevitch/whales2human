@@ -87,13 +87,15 @@ class Event:
     pair: bool
     ambiguous: bool
     x: tuple
+    disputed_count: bool
 
 
 def marks(group):
     """Retrospective sensitivity only. Flag shared clicks and possible delayed copies."""
     marked, echoes = set(), set()
     times = [(t, c.row) for c in group for t in accumulate(c.gaps, initial=c.t)]
-    for (t, i), (u, j) in zip(sorted(times), sorted(times)[1:]):
+    times.sort()
+    for (t, i), (u, j) in zip(times, times[1:]):
         if j != i and u-t <= .002:
             marked.update((i, j))
     for a, b in combinations(group, 2):
@@ -102,7 +104,7 @@ def marks(group):
     return marked, echoes
 
 
-def extract(calls, disputed, folder, tags):
+def extract(calls, disputed, folder, tags, prefix=False):
     events = []
     counts = Counter()
     for tag in tags:
@@ -137,7 +139,11 @@ def extract(calls, disputed, folder, tags):
                 if a.row in disputed or b.row in disputed:
                     counts["disputed_history"] += 1
                     continue
-                if b.t+sum(b.gaps) >= c.t:
+                gaps = b.gaps
+                if prefix:
+                    while gaps and b.t+sum(gaps) > f:
+                        gaps = gaps[:-1]
+                if b.t+sum(gaps) >= c.t:
                     counts["overlap"] += 1
                     continue
                 k = math.floor(10*c.t)
@@ -150,7 +156,7 @@ def extract(calls, disputed, folder, tags):
                 used.add(b.row)
                 recent = [r for r in group if c.t-16 <= r.t < c.t]
                 n = sum(r.role == 1 for r in recent)
-                x = (math.log(b.t-a.t), math.log(f-b.t), sum(b.gaps), len(b.gaps)+1,
+                x = (math.log(b.t-a.t), math.log(f-b.t), sum(gaps), len(gaps)+1,
                      n, len(recent)-n, p[k], (p[k]-p[k-50])/5, pitch[k])
                 fast = len(c.gaps) >= 4 and sum(c.gaps[:4]) <= .5
                 pair = c.role == 2 and all(r.role <= 2 for r in group if c.t-16 <= r.t <= f)
@@ -164,9 +170,15 @@ def extract(calls, disputed, folder, tags):
                     print("unscored", c.row, "disputed", y.row)
                 else:
                     bad = any(r.row in shared | echo for r in (a, b, c, y))
-                    events.append(Event(c, y, (a.row, b.row), fast, y.t-f, pair, bad, x))
+                    if y.t*10 >= len(p):
+                        counts["beyond_sensor"] += 1
+                    suspect = any(r.row in disputed for r in recent)
+                    events.append(Event(c, y, (a.row, b.row), fast, y.t-f, pair, bad, x, suspect))
                     counts["scored"] += 1
-    print(dict(counts))
+    print(dict(counts), "beyond sensor:", counts["beyond_sensor"])
+    reasons = ("no_second", "started", "history", "disputed_history", "overlap", "sensor",
+               "repeat", "missing", "disputed_return", "scored")
+    assert sum(counts[key] for key in reasons) == counts["incoming"]
     assert len({e.target.row for e in events}) == len(events)
     return events
 
@@ -211,6 +223,10 @@ def score(events, label, full=False):
     for d, m, slope in zip(unique, masks, slopes):
         print(d, m.sum(), bit[m].sum(), f"{b[m].mean():.6f} {a[m].mean():.6f} "
               f"{(b[m]-a[m]).mean():+.6f} {slope:+.5f}")
+    for value in (1, 0):
+        waits = [e.wait for e in events if e.fast == value]
+        if waits:
+            print(f"fast={value} n={len(waits)} median seconds={np.median(waits):.5f}")
     print("seconds MAE", *(round(weights @ abs(np.exp(y)-np.exp(p)), 6) for p in (base, plus)))
     print("plus better/worse/tied", (a<b).sum(), (a>b).sum(), (a==b).sum())
     print("cue target previous last fast wait_s base_s plus_s base_loss plus_loss pair ambiguous")
@@ -248,5 +264,10 @@ if __name__ == "__main__":
     score([e for e in primary if e.wait > .2], "later")
     score([e for e in primary if e.pair], "two roles")
     score([e for e in primary if not e.ambiguous], "clean marks")
+    print("Retrospective checks")
+    score([e for e in primary if not e.disputed_count], "undisputed counts")
+    audit = extract(calls, disputed, args.tags, PRIMARY, prefix=True)
+    print("identical events and features:", audit == primary)
+    score(audit, "prefix")
     print("Alternate panel")
     score(extract(calls, disputed, args.tags, ALTERNATE), "alternate")
