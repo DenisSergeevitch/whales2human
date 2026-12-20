@@ -32,6 +32,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-20 in [PR #88](https://github.com/DenisSergeevitch/whales2human/pull/88). The [third-click test](theories/failed/third-click.md) leaves the four [launch findings](LOG.md#launch) unchanged.*
 
+*Reviewed 2026-12-20 in [#38](https://github.com/DenisSergeevitch/whales2human/pull/38). No discovery changed. A [sixth annotated mark](theories/failed/sixth-click.md) did not reliably improve forecasts on new dates. Close marks and uncertain tag attachment limit interpretation.*
+
 *Reviewed 2026-12-20 in [#133](https://github.com/DenisSergeevitch/whales2human/pull/133). The [clip boundary check](theories/failed/window-timing.md) leaves the launch findings unchanged.*
 
 *Reviewed 2026-12-20. The [paired-depth forecast](theories/current/convergence.md) in [#49](https://github.com/DenisSergeevitch/whales2human/pull/49) was inconclusive and leaves the four [launch findings](LOG.md#launch) unchanged.*
@@ -51,6 +53,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-20 in [#162](https://github.com/DenisSergeevitch/whales2human/pull/162). No discovery changed. In the [sustained-order test](https://github.com/Bzunami/whales2human/blob/fefe20532d3795c50b3f7fdc601788fe420f1175/theories/failed/sustained-lead.md#what-the-forecast-had-to-beat), the new first voice started both following pairs in 17/24 complete cases, compared with 64/93 after unchanged order. The difference was small and uncertain, and no May change had two complete follow-up pairs.*
 
 *Reviewed 2026-12-20 in [#14](https://github.com/DenisSergeevitch/whales2human/pull/14). No discovery changed. The [paired descent test](theories/current/paired-descent.md) found all 28 descents already underway and no matched comparison for a new start.*
+
+*Reviewed 2026-12-20, updated 2026-12-21 in [PR #6](https://github.com/DenisSergeevitch/whales2human/pull/6). No discovery changed. Repeating the wearer's last pace beat the [five-click forecast](theories/failed/recipient-pace.md) on seven development dates. All five [two-tag candidates](theories/failed/recipient-pace.md#can-we-check-who-made-all-three-calls) came from one later descent. The [clock correction](theories/failed/recipient-pace.md#may-12-clock-check) increases the later forecast error.*
 
 *Reviewed 2026-12-20 in [PR #16](https://github.com/DenisSergeevitch/whales2human/pull/16). No discovery changed. In the [split-opening test](theories/current/split-switch.md), neither of the two split cues from one recording preceded a switch. We [excluded an apparent match](theories/current/split-switch.md#had-the-return-already-started) that began 569 ms before the fifth click reached the recorder. Voice assignments and direct paths remain uncertain. The [prior-motion check](theories/current/split-switch.md#does-prior-movement-explain-the-forecast-gain) found no reliable gain across 102 returns.*
 
@@ -95,5 +99,7 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-20 in [#246](https://github.com/DenisSergeevitch/whales2human/pull/246). No discovery changed. [Paired buzz endings](theories/current/buzz-ends.md) lacked ten matched positive decisions on any date. A 300 ms clock shift reversed the July 5 difference.*
 
 *Reviewed 2026-12-20 in [#19](https://github.com/DenisSergeevitch/whales2human/pull/19). The [return clock](theories/current/return-clock.md) was inconclusive. No discovery changed. The [listener result](theories/failed/fast-listener.md) in [PR #1](https://github.com/DenisSergeevitch/whales2human/pull/1) stands. The [overlap result](theories/failed/overlap.md) in [PR #11](https://github.com/DenisSergeevitch/whales2human/pull/11) is unchanged.*
+
+*Reviewed 2026-12-20 in [#26](https://github.com/DenisSergeevitch/whales2human/pull/26). No discovery changed. A [listener's own reply tempo](theories/failed/listener-tempo.md) on other days improved its reply forecast by only 0.019 s, which 20 of 63 pretend whales matched, once replies that had already started were excluded. The score conditions on an annotated reply from the wearer within ten seconds. The overlapping replies remain only in the [retrospective comparison](theories/failed/listener-tempo.md#original-result-a-retrospective-comparison-of-signed-delays).*
 
 *Reviewed 2026-12-20 in [PR #220](https://github.com/DenisSergeevitch/whales2human/pull/220). No discovery changed. The [CETI clip](theories/current/short-echo.md) aligns with CETI23-016. None of the five recent pairs had separate pulse histories.*
