@@ -248,16 +248,16 @@ def bridge(rows, dialogues):
     codas, _ = ov.load(dialogues)
     primary, _ = ov.choose_views(codas)
     recs, _ = ov.build(codas, {d: t for d, t in primary.items() if d in DEV})
-    idx = defaultdict(list)
+    idx = defaultdict(list)  # by tag: S19A writes REC `sw061b00` for three S01 recordings
     for r in rows:
-        idx[r["rec"]].append(r)
+        idx[r["tag"]].append(r)
 
     def match(c):
-        cands = [r for r in idx.get(c["rec"], []) if abs(r["t0"] - c["t0"]) < 0.005]
+        cands = [r for r in idx.get("sw" + c["tag"], []) if abs(r["t0"] - c["t0"]) < 0.005]
         return min(cands, key=lambda r: abs(r["t0"] - c["t0"])) if cands else None
 
     every = {id(c): c for r in recs for p in r["pairs"] for c in p[2]}  # each coda once
-    present = [c for c in every.values() if c["rec"] in idx]
+    present = [c for c in every.values() if "sw" + c["tag"] in idx]
     joined = sum(1 for c in present if match(c) is not None)
     kinds = defaultdict(int)
     n = 0
@@ -273,8 +273,8 @@ def bridge(rows, dialogues):
                             continue
                         cl = sorted(str(m["cls"]) for m in (mx, my))
                         kinds["/".join(cl)] += 1
-    print(f"S01 development codas: {len(every)}; on recordings S19A covers: {len(present)}; "
-          f"joined within 5 ms: {joined}")
+    print(f"S01 development codas: {len(every)}; on tags S19A covers: {len(present)}; "
+          f"joined within 5 ms: {joined}")  # tag-level join, corrected after review
     print(f"T-104 development in-pairs: {n}")
     for k, v in sorted(kinds.items(), key=lambda kv: -kv[1]):
         print(f"  {k:<10} {v}")
