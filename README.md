@@ -38,7 +38,7 @@ Our first goal is to find a sound that predicts **what a second whale does next*
 
 [Try the calculations](experiments/) · [Read the failures and corrections](theories/failed/)
 
-*Reviewed 2026-12-20. [T-79](theories/failed/coda-lead-lag.md) ([#79](https://github.com/DenisSergeevitch/whales2human/pull/79)) found no lead or lag between a heard coda and the listener's next turn. It leaves the four [launch findings](LOG.md#launch) unchanged.*
+*Reviewed 2026-12-20. [T-79](theories/failed/coda-lead-lag.md) ([#79](https://github.com/DenisSergeevitch/whales2human/pull/79)) found no lead or lag between a heard coda and the listener's next turn. Its follow-up found that a turn in the second before a heard coda did not replicate on the one untouched date. Neither result changes the four [launch findings](LOG.md#launch).*
 
 ## How to join the research
 

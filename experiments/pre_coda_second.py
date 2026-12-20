@@ -44,11 +44,11 @@ def turn_times(tag):
     return np.asarray(out)
 
 
-def anchor_counts(tag, anchors, moves, bouts):
+def anchor_counts(tag, anchors, moves, bouts, edges=EDGES):
     """Per anchor: observed counts in each bin and the counts at every valid within-bout jitter."""
     offsets = np.arange(-L.J, L.J + L.JSTEP / 2, L.JSTEP)
     starts = np.array([b[0] for b in bouts])
-    lo, hi = EDGES[0], EDGES[-1]
+    lo, hi = edges[0], edges[-1]
     rows = []
     for c in anchors:
         if not tag.submerged(c - REACH, c + REACH):
@@ -56,12 +56,12 @@ def anchor_counts(tag, anchors, moves, bouts):
         b0, b1 = bouts[int(np.searchsorted(starts, c, "right")) - 1]
         if not b0 <= c <= b1:
             raise ValueError(f"anchor {c} outside its bout")
-        obs = np.histogram(moves[(moves >= c + lo) & (moves < c + hi)] - c, EDGES)[0]
+        obs = np.histogram(moves[(moves >= c + lo) & (moves < c + hi)] - c, edges)[0]
         null = []
         for u in offsets:
             x = c + u
             if b0 <= x <= b1 and tag.submerged(x - REACH, x + REACH):
-                null.append(np.histogram(moves[(moves >= x + lo) & (moves < x + hi)] - x, EDGES)[0])
+                null.append(np.histogram(moves[(moves >= x + lo) & (moves < x + hi)] - x, edges)[0])
         rows.append((obs, np.array(null)))
     return rows
 
@@ -82,7 +82,7 @@ def load(inputs, stage):
         items = [(n, d, f, h) for n, (d, f, h) in UNTOUCHED.items()]
     else:
         codas = L.read_codas(inputs, stage)
-        items = [(n, d, f, h) for n, (s, d, f, h, src) in L.TAGS.items() if s == stage]
+        items = [(n, d, f, h) for n, (s, d, f, h, src) in L.TAGS.items() if s == stage and n not in UNTOUCHED]
     out = []
     for name, date, fname, digest in items:
         if name not in codas:
@@ -107,16 +107,51 @@ def calibrate(inputs):
         print(f"  {k / 10:.1f} s  {np.mean(np.isclose(lead, k / 10)):6.1%}")
 
 
-def score(inputs, stage):
+def clear_of(anchors, others, s):
+    """Anchors with no coda from the other list within s seconds (exploratory, added after scoring)."""
+    if s is None:
+        return anchors
+    o = np.sort(np.asarray(others, float))
+    return [c for c in anchors if not np.any(np.abs(o - c) <= s)]
+
+
+def fresh_only(anchors, every, s):
+    """Anchors with no coda of any role in the s seconds before them (exploratory, added after scoring)."""
+    if s is None:
+        return anchors
+    e = np.sort(np.asarray(every, float))
+    return [c for c in anchors if not np.any((e >= c - s) & (e < c))]
+
+
+def profile(inputs, stage, clear):
+    """Exploratory, added after scoring: 0.25 s profile by turn time, heard and own codas."""
+    edges = np.arange(-2.0, 1.0 + 1e-9, 0.25)
+    acc = {r: [np.zeros(len(edges) - 1), np.zeros(len(edges) - 1)] for r in ("heard", "own")}
+    for name, date, tag, d in load(inputs, stage):
+        heard, own = [c[0] for c in d["other"]], [c[0] for c in d["wearer"]]
+        for role, anchors in (("heard", clear_of(heard, own, clear)), ("own", clear_of(own, heard, clear))):
+            for o, null in anchor_counts(tag, anchors, turn_times(tag), d["bouts"], edges):
+                acc[role][0] += o
+                acc[role][1] += null.mean(axis=0)
+    print(f"Stage {stage}, turn time minus coda onset, 0.25 s bins" + (f", anchors clear of the other role by {clear} s" if clear else ""))
+    print("bin (s)            heard obs/exp     own obs/exp")
+    for k in range(len(edges) - 1):
+        print(f"[{edges[k]:+5.2f}, {edges[k + 1]:+5.2f})   {acc['heard'][0][k]:4.0f}/{acc['heard'][1][k]:6.2f}     "
+              f"{acc['own'][0][k]:4.0f}/{acc['own'][1][k]:6.2f}")
+
+
+def score(inputs, stage, clear=None, fresh=None):
     rng = np.random.default_rng(SEED)
     sets = defaultdict(list)   # (role, timing) -> rows
     dates = defaultdict(lambda: defaultdict(list))
-    print(f"Stage {stage}")
+    print(f"Stage {stage}" + (f", exploratory: anchors clear of the other role by {clear} s" if clear else "")
+          + (f", exploratory: no coda in the {fresh} s before" if fresh else ""))
     print("tag      date        role   anchors   onset [-1,0) obs/exp   [0,1) obs/exp   turn [-1,0) obs/exp   [0,1) obs/exp")
     for name, date, tag, d in load(inputs, stage):
         timing = {"onset": tag.onsets, "turn": turn_times(tag)}
-        for role, key in (("heard", "other"), ("own", "wearer")):
-            anchors = [c[0] for c in d[key]]
+        heard, own = [c[0] for c in d["other"]], [c[0] for c in d["wearer"]]
+        for role, anchors in (("heard", clear_of(heard, own, clear)), ("own", clear_of(own, heard, clear))):
+            anchors = fresh_only(anchors, heard + own, fresh)
             line, n = [], 0
             for tname, moves in timing.items():
                 rows = anchor_counts(tag, anchors, moves, d["bouts"])
@@ -142,6 +177,8 @@ def score(inputs, stage):
             rows = dates[("heard", tname)][date]
             ex.append(sum(int(r[0][0]) - r[1][:, 0].mean() for r in rows))
         print(f"  {date}  {len(dates[('heard', 'onset')][date]):4d} anchors  {ex[0]:+7.2f} / {ex[1]:+7.2f}")
+    if clear or fresh:
+        return
     if stage == "untouched":
         o, e, p = res[("heard", "onset", 0)]
         rep = o > e and p <= ALPHA
@@ -163,11 +200,16 @@ def main():
     ap.add_argument("inputs", type=Path)
     ap.add_argument("--stage", choices=["dev", "later", "untouched"])
     ap.add_argument("--calibrate", action="store_true")
+    ap.add_argument("--clear", type=float, help="exploratory: drop anchors with a coda of the other role within this many s")
+    ap.add_argument("--profile", action="store_true", help="exploratory: 0.25 s profile by turn time")
+    ap.add_argument("--fresh", type=float, help="exploratory: keep anchors with no coda in this many s before")
     a = ap.parse_args()
     if a.calibrate:
         calibrate(a.inputs)
+    elif a.stage and a.profile:
+        profile(a.inputs, a.stage, a.clear)
     elif a.stage:
-        score(a.inputs, a.stage)
+        score(a.inputs, a.stage, a.clear, a.fresh)
     else:
         ap.error("give --calibrate or --stage")
 

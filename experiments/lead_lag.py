@@ -44,6 +44,9 @@ TAGS = {  # tag: (stage, date, S06 file, SHA-256 from the Mendeley v2 listing, c
     "sw103a": ("later", "2016-04-12", "sw16_103aprh10.mat", "5a6a8e10032a2e332dacbd10a29df5ffca0023308f6287500fb1381a1717171d", "S14"),
     "sw115b": ("later", "2016-04-24", "sw16_115bprh10.mat", "e15234d27247d4f55229e7116210c88b654761db105df60cff16fb31ef0fe274", "S01"),
     "sw134a": ("later", "2016-05-13", "sw16_134aprh13.mat", "c325460e2ad22bbdc32c7c736cf769d5f2fdedbf7959d04efdc71ea652349ed6", "S01"),
+    # Correction: the plan wrongly said sw133a had no S06 file. Adding it changes no number:
+    # none of its heard codas has a fully submerged 10 s window either side.
+    "sw133a": ("later", "2016-05-12", "sw16_133aprh10.mat", "06f68cfe256c7cb2e5f8cc4cab128b8bb4d399bf58aebb8ddd2094a639066261", "S01"),
 }
 
 # Frozen settings. See the plan before changing anything.

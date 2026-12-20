@@ -59,4 +59,10 @@ python -I experiments/pre_coda_second.py "$D" --stage later
 
 ## Changes after this commit
 
-None yet.
+**Scored once after commit 9096871.** The untouched date gave 5 onsets in [−1, 0) s against 4.67 expected, p = 0.50: **does not replicate**. Rule 2 was not reached. The discovery check (rule 3) survived: 56 vs 27.56 by turn time. Results and interpretation are in [T-79](../theories/failed/coda-lead-lag.md#follow-up--the-second-before-a-heard-coda).
+
+What differed from the plan:
+
+- No sw133a heard coda was eligible, so "sw133a alone" is empty, and the test rests on sw133b. Its expected count was 4.67 for 127 anchors, or 0.037 per anchor. That is more than twice the development rate the power section assumed, so the actual power for a doubling was about 0.61, not 0.34–0.40.
+- I added sw133a to the T-79 later stage in [lead_lag.py](lead_lag.py), which corrects the T-79 plan. This scorer keeps the untouched tags out of its own `later` stage, so the stages stay disjoint.
+- Added after scoring, exploratory only: `--profile` (0.25 s profile by turn time), `--clear S` (drop codas with a coda of the other role within S s) and `--fresh S` (keep codas with no coda in the previous S s). They suggested the coda-rhythm reading. That reading has not been tested.
