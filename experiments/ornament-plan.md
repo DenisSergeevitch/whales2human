@@ -86,3 +86,27 @@ an unseen test.
 The dialogue table is a partial annotation; an unmarked coda is not silence.
 "Chorusing" is defined by start times in one recording, not by what either
 whale heard. A failed claim here retires this operational version only.
+
+## Amendment 1 · after the primary score, before these checks (post hoc)
+
+Seen by now: the primary passed (MH OR 1.601, p 0.016, 1.320 without
+2015-03-02); S3 one view per date OR 1.955; S4 other-whale flip OR 1.232,
+p 0.154; per-date excess is carried mostly by 2014-04-16 and 2015-03-02.
+The primary decision stands as scored. The checks below try to break it and
+are labelled post hoc.
+
+- PH1. Date-cluster bootstrap of the primary MH OR: resample the 13 dates
+  with replacement, 2,000 draws; report the 2.5–97.5% range.
+- PH2. Nearby matched control: strata = block × remaining bin, so each
+  ornament is compared only with controls in its own block.
+- PH3. All other codas as controls: drop the authors' rule that excludes
+  codas within four positions of an ornament.
+- PH4. Same caller: strata = book × local role × remaining bin.
+- PH5. Who forms the pairs: share of greedy < 2 s pairs whose two codas come
+  from different roles.
+- PH6. Date sign: dates with observed flips above versus below expected.
+
+**Interpretation rule, fixed now:** the result is reported as *fragile* if
+the PH1 range includes 1 or at least two of PH2–PH4 give MH OR < 1.15;
+otherwise as *robust to these checks*. Either way it stays a timing
+association on one annotation, not a meaning.
