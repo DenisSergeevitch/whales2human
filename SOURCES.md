@@ -17,6 +17,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-20 | @DenisSergeevitch · launch | [Current theories](theories/current/) and [README](README.md) | S01–S10 as linked above, [S11](#s11-cover) for artwork |
 | 2026-12-20 | @DenisSergeevitch · direct maintainer update | [Agent instructions and cover](LOG.md#contributions) | [S11](#s11-cover) · Restored the illustration for high-density displays. [S12](#s12-autoresearch) · Adapted the research loop for agents. No new whale data. |
 | 2026-12-20 | @vezmenov · [PR #1](https://github.com/DenisSergeevitch/whales2human/pull/1) | [T01 / F05](theories/failed/fast-listener.md) | Reuse [S01](#s01-dominica-dialogues) dialogue roles, starts and click gaps with [S06](#s06-depth-and-posture) v2 pressure and pitch from the [W02 inputs](experiments/README.md#dive-forecasts). [Listener replay](experiments/README.md#listener-depth) selects one tag per development date, forecasts 20 s depth changes and checks alternate tags, movement and interleaving. No new data. |
+| 2026-12-20 | @OWNER · PR pending | [Overlapping starts](theories/current/overlapping-starts.md) | Reuse [S01](#s01-dominica-dialogues) `sperm-whale-dialogues.csv` (same checksum): roles, onsets and click gaps, one tag per date, all 13 dates. [S13](#s13-schulz-overlap) cited as related work only. No new data. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
 
@@ -79,6 +80,10 @@ The maintainer supplied the original 2688 × 1376 illustration. We used OpenAI i
 ## S12 Autoresearch
 
 Udit Goenka, [Autoresearch v2.2.2](https://github.com/uditgoenka/autoresearch/tree/050e30dc4ba0974b03f2873111b9901ec3211390/.agents/skills/autoresearch) (2026), [MIT license and copyright notice](.agents/skills/autoresearch/LICENSE). The [bundled skill](.agents/skills/autoresearch/SKILL.md) adapts the [Classic loop](https://github.com/uditgoenka/autoresearch/blob/050e30dc4ba0974b03f2873111b9901ec3211390/.agents/skills/autoresearch/autoresearch.md) for whale communication research. It derives the study design from the repository, records failed predictions, checks independent encounters and prepares a single contribution. Only the research workflow is included. This is a method credit.
+
+## S13 Schulz overlap
+
+**Tyler M. Schulz, Hal Whitehead, Shane Gero and Luke Rendell**. Overlapping and matching of codas in vocal interactions between sperm whales: insights into communication function, *Animal Behaviour* 76(6): 1977–1988 (2008). [DOI 10.1016/j.anbehav.2008.07.032](https://doi.org/10.1016/j.anbehav.2008.07.032). Cited for its report that codas fall within 2 s of another whale's coda more often than chance. No data, figures or code used. PR #4 proposes the same ID for this paper; merge whichever lands first and renumber the other.
 
 ## Adding credit
 

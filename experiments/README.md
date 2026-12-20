@@ -118,6 +118,17 @@ python3 -I experiments/fourth.py
 
 The four Caribbean groups give **51/107 versus 34/1,293**, with **48/99 versus 12 expected** after matching. The summary replay does not regenerate the original pairings or the reassignment of clicks hidden by overlap. Use [the selection rules](../discoveries/fourth-click.md) and [sources](../SOURCES.md) to challenge those steps.
 
+## Overlapping starts
+
+[The plan](overlap-plan.md) was committed before scoring. Uses the S01 file from [Start with one file](#start-with-one-file).
+
+```sh
+python3 -I experiments/overlap.py "$D/S01/sperm-whale-dialogues.csv"
+python3 -I experiments/overlap_posthoc.py "$D/S01/sperm-whale-dialogues.csv"
+```
+
+Expect development pooled counts of **651, 663 and 255** starts before, during and after another role's coda. The expected values are about 362, 375 and 362. The decision is `chorus candidate`. On the later dates the counts are **107, 109 and 41**, with the decision `excess confirmed`. Expected values come from 1,000 seeded rotations. The post hoc script drops near-duplicates and gives **534 vs 342.23** on the development dates and **55 vs 42.60** on the later dates. See [the report](../theories/current/overlapping-starts.md).
+
 ## Contributions
 
 When reporting a discrepancy, give the source release, command, environment, observed value and comparison. Include the failing case in your PR. Preserve the public launch result when proposing a correction and link the two records in [LOG.md](../LOG.md).

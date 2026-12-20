@@ -38,7 +38,7 @@ Our first goal is to find a sound that predicts **what a second whale does next*
 
 [Try the calculations](experiments/) · [Read the failures and corrections](theories/failed/)
 
-*Reviewed 2026-12-20 in [PR #1](https://github.com/DenisSergeevitch/whales2human/pull/1). No discovery changed. The [short listener forecast](theories/failed/fast-listener.md) failed on the development recordings.*
+*Reviewed 2026-12-20 in PR pending. No discovery changed. [Overlapping starts](theories/current/overlapping-starts.md) opens as a current theory: another whale started during a coda 1.77 times as often as rotation predicts, and did not wait for it to end.*
 
 ## How to join the research
 
