@@ -16,7 +16,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-20 | @DenisSergeevitch · launch | [F01](theories/failed/rapid-invitation.md) | [S08](#s08-hawaiian-array), [S09](#s09-whalesonic), [S10](#s10-crow-study) · Field audio and methodological inspiration |
 | 2026-12-20 | @DenisSergeevitch · launch | [Current theories](theories/current/) and [README](README.md) | S01–S10 as linked above, [S11](#s11-cover) for artwork |
 | 2026-12-20 | @DenisSergeevitch · direct maintainer update | [Agent instructions and cover](LOG.md#contributions) | [S11](#s11-cover) · Restored the illustration for high-density displays. [S12](#s12-autoresearch) · Adapted the research loop for agents. No new whale data. |
-| 2026-12-20 | @neurogen-dev · [#4](https://github.com/DenisSergeevitch/whales2human/pull/4) | [F05](theories/failed/turn-copying.md) | [S01](#s01-dominica-dialogues) · Reused the dialogue table (coda timing, role labels, inter-click intervals) for the turn-prediction adjacency test. No new external material. |
+| 2026-12-20 | @neurogen-dev · [#4](https://github.com/DenisSergeevitch/whales2human/pull/4) | [F05](theories/failed/turn-copying.md) | [S01](#s01-dominica-dialogues) · Reused the dialogue table (coda timing, role labels, inter-click intervals) for the turn-prediction adjacency test. [S13](#s13-schulz-2008-sperm-whale-coda-interactions) · Related-work context only (turn-taking/matching); no data used. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
 
@@ -80,6 +80,11 @@ The maintainer supplied the original 2688 × 1376 illustration. We used OpenAI i
 
 Udit Goenka, [Autoresearch v2.2.2](https://github.com/uditgoenka/autoresearch/tree/050e30dc4ba0974b03f2873111b9901ec3211390/.agents/skills/autoresearch) (2026), [MIT license and copyright notice](.agents/skills/autoresearch/LICENSE). The [bundled skill](.agents/skills/autoresearch/SKILL.md) adapts the [Classic loop](https://github.com/uditgoenka/autoresearch/blob/050e30dc4ba0974b03f2873111b9901ec3211390/.agents/skills/autoresearch/autoresearch.md) for whale communication research. It derives the study design from the repository, records failed predictions, checks independent encounters and prepares a single contribution. Only the research workflow is included. This is a method credit.
 
+## S13 Schulz 2008 sperm whale coda interactions
+
+**Tyler M. Schulz, Hal Whitehead, Shane Gero and Luke Rendell**. [Overlapping and matching of codas in vocal interactions between sperm whales: insights into communication function](https://doi.org/10.1016/j.anbehav.2008.07.032), *Animal Behaviour* 76(6): 1977–1988 (2008). We cite it only as related work: it reports that interacting sperm whales often take turns, respond within about two seconds and sometimes match codas. **No data, figures or code from it are used**; F05 does not reanalyse these recordings. It is credited because F05's answer-bearing result (adjacency control on coda duration) is a direct methodological reply to the reported "matching".
+
 ## Adding credit
+
 
 Keep source IDs stable. Add the researchers or data stewards, title, year, persistent link, recording or table identifiers, revision or checksum, license or unresolved terms, and what you changed or measured. Link to the full author list when shortening it. Give separate credit for field collection, annotation, code and later reuse where appropriate. Log a correction in a new PR if attribution changes. The [project MIT license](LICENSE) applies to original project work and grants no new permission over third-party material.

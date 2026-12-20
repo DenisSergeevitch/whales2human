@@ -89,14 +89,48 @@ the 13 encounter groups the immediate and far estimates are close. The
 correlation between consecutive turns is local coda-type persistence, not a
 response to the specific call.
 
+## Result 3 — the rhythm is real: a shared clock, not independent calling
+
+A positive control confirms the coupling is genuine. For every ongoing B turn
+(two consecutive B codas 0–15 s apart, 2,727 turns), ask whether an A coda falls
+in the gap. Compare the observed fraction with a null that circularly shifts A's
+whole train by a random offset within the file, preserving each whale's rate but
+destroying the phase relation.
+
+| Ongoing B turns | With an intervening A coda | Circular-shift null |
+| ---: | ---: | ---: |
+| 2,727 | **0.508** | 0.146 ± 0.020 |
+
+The two trains interleave in about half of turns, more than three times the
+chance level for the same call rates. So the rhythm is a real shared clock; the
+negative above is not a power failure — the same data show strong interleaving
+while showing no content-specific effect.
+
+## Result 3 — the shared rhythm is real, so the negative is not a power failure
+
+Before accepting "shared state," it is fair to ask whether the two trains even
+interact. They do. For every ongoing B turn (two consecutive B codas 0–15 s
+apart, 2,727 turns), an A coda falls inside the gap in **50.8%** of cases. Under
+a circular-shift null that keeps each whale's rate but destroys the phase
+relationship, the same measure is **14.6% ± 2.0%** (500 draws). The two trains
+interleave far more than chance: a real shared clock and turn-taking structure.
+So the negative is specific — content carries nothing *on top of* that clock —
+not an absence of coupling.
+
 ## What this means for the central question
 
-One whale's clicks predict **that the other will call again soon and roughly
-when** — but through the shared turn-taking rhythm (turn gap median 4.5 s,
-answer lag median 1.65 s), not through the acoustic content of the call. Once
-you control for the local shared state, the specific coda adds nothing about the
-partner's next move. For this annotation table, "signal → specific response" is
-not supported; a shared schedule and shared repertoire are.
+Two whales' coda trains are genuinely interleaved (Result 3), on a tight local
+rhythm (turn gap median 4.5 s, answer lag median 1.65 s). But the *acoustic
+content* of one whale's coda carries no extra information about the other's next
+coda: not its timing (Result 1), and not its form once the local coda-type state
+is known (Result 2). The content-free rhythm predicts *that* the partner is in
+an active exchange; it does not predict the partner's next move better than the
+shared local state already does. For this annotation table, "signal → specific
+response" is not supported; a shared schedule and shared repertoire are. This
+matches the published turn-taking observations (Schulz et al. 2008: whales
+respond within 2 s, often overlapping/matching) and the Sharma et al. 2024 note
+that coda duration varies smoothly within an exchange — our flat decay curve is
+exactly that smooth drift.
 
 ## Interdisciplinary context (interpretation only, no new data)
 
@@ -155,6 +189,52 @@ partial correlation clearly above the 10–40 s control. On the behaviour side,
 the open [T01 dive-intention test](../current/dive-intention.md) remains the
 priority, because there a recipient's movement can be measured directly.
 
+### Continuation directions from the literature and repo
+
+- **Within this question (content channel).** The negative is on *duration*.
+  S01 also codes rhythm (ICI pattern) and tempo; test whether *rhythm class*
+  (not duration) of the immediate coda predicts the partner's next *rhythm
+  class* above the same 10–40 s control. This is the open part of T02.
+- **Behaviour channel (T01).** The open gap is movement: use S06 depth/posture
+  to test whether any coda feature predicts a listener's *next dive*, with the
+  listener's prior movement as the baseline — [PR #1](https://github.com/DenisSergeevitch/whales2human/pull/1)
+  is the first attempt and a negative.
+- **Causality, not correlation.** Transfer entropy / variable-lag Granger
+  (information-theoretic, handles non-linear and lag-varying coupling) on the
+  interleaved click trains is the natural next statistic; it asks whether one
+  train improves prediction of the other beyond its own history, which is the
+  formal version of the question this page answers negatively for content.
+- **Independent data.** S02 (Pacific), S03 (Galápagos), S05 (birth encounter)
+  and S06/S07/S08 archives are in the ledger; a pre-registered adjacency
+  contrast on one of them, with role assignment independent of timing, would
+  turn this exploratory negative into a testable claim.
+- **External check.** Schulz et al. 2008 reported response within 2 s and
+  matching/overlap — consistent with our 1.65 s median lag and shared rhythm;
+  a replication on their sample with the adjacency control would discriminate
+  content-matching from shared drift.
+
+## Related work (same repository, different samples/controls)
+
+This independent adjacency control is consistent with several concurrent
+contributions on the same launch data; none is a replication on new encounters.
+
+- **PR #1** (@vezmenov, T01): a fast opening from another source did not improve
+  a shallow listener's 20 s depth forecast. The movement-side analogue of this
+  negative.
+- **PR #12** (@kotlyarovsa, T-12): a time-reversed mirror test of whether the tag
+  wearer follows a coda it just heard; gain came from one exchange and vanished
+  within a coda type — inconclusive, no robust following. Cites this PR as the
+  adjacency control.
+- **PR #5, #6, #8, #9** (@vezmenov, @aumkara, @Tmit1, @hey-dmitri, T02): other
+  voices' opening pace / tempo did not beat the wearer's own recent history in
+  next-opening forecasts.
+- **PR #10, #11, #13**: nearby recipient-entry / overlap / orientation tests.
+
+Taken together these converge on the same picture: **timing coupling is real,
+but specific acoustic content adds little to predicting a partner's next move.**
+The next discriminating test needs independent encounters with role assignment
+that does not rely on the timing being tested.
+
 ## Reproduce
 
 ```sh
@@ -165,8 +245,9 @@ python3 -I experiments/turn_prediction.py --dialogues "$D/S01/sperm-whale-dialog
 
 Expect 1,495 turn opportunities in 36 files / 13 encounter groups, timing partial
 correlations ≤ 0.04, the flat decay table above, raw form partial +0.397 with
-positive control +0.678, rank check +0.770 (immediate) vs +0.718 (10–40 s), and
-adjacency effect −0.000 with 95% CI [−0.106, +0.106]. The script checks the S01
+positive control +0.678, rank check +0.770 (immediate) vs +0.718 (10–40 s),
+adjacency effect −0.000 with 95% CI [−0.106, +0.106], and rhythm coupling
+0.508 vs 0.146 ± 0.020 (2,727 ongoing turns). The script checks the S01
 SHA-256 before reading and stores no data.
 
 [S01 credit](../../SOURCES.md#s01-dominica-dialogues) · [Plan](../../experiments/plan-turn-prediction.md) ·

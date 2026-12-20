@@ -255,6 +255,54 @@ def rank_adjacency(opps):
     return spearman(imm, y), spearman(far, y)
 
 
+def rhythm_coupling(codas):
+    """Positive control for the shared clock (synchronization surrogate test).
+
+    For every ongoing B turn (two consecutive B codas 0-15 s apart), ask whether
+    an A coda falls in the gap. Compare the observed fraction with a null that
+    circularly shifts A's whole train by a random offset within the file, which
+    keeps each whale's rate but destroys the phase relationship. A large excess
+    shows the two trains genuinely interleave (turn-taking / shared period), not
+    just that each whale calls at some average rate.
+    """
+    by_file = defaultdict(list)
+    for c in codas:
+        by_file[c["file"]].append(c)
+    rng = random.Random(SEED)
+
+    def fraction(pairs, a_onsets):
+        return sum(1 for b0, b1 in pairs if any(b0 < a < b1 for a in a_onsets))
+
+    observed = total = 0
+    blocks = []
+    for group in by_file.values():
+        roles = Counter(c["role"] for c in group).most_common(2)
+        if len(roles) < 2 or roles[1][1] < MIN_ROLE_CODAS:
+            continue
+        for b_role, a_role in ((roles[0][0], roles[1][0]), (roles[1][0], roles[0][0])):
+            b_on = sorted(c["onset"] for c in group if c["role"] == b_role)
+            a_on = sorted(c["onset"] for c in group if c["role"] == a_role)
+            if len(b_on) < 3 or len(a_on) < MIN_ROLE_CODAS:
+                continue
+            pairs = [(b_on[i - 1], b_on[i]) for i in range(1, len(b_on))
+                     if 0 < b_on[i] - b_on[i - 1] <= TURN_MAX_LAG]
+            if not pairs:
+                continue
+            observed += fraction(pairs, a_on)
+            total += len(pairs)
+            base = min(min(a_on), min(b_on))
+            blocks.append((pairs, a_on, base, max(max(a_on), max(b_on)) - base))
+    nulls = []
+    for _ in range(500):
+        hit = 0
+        for pairs, a_on, base, span in blocks:
+            shift = rng.uniform(0.0, span)
+            shifted = [(a + shift) % span + base for a in a_on]
+            hit += fraction(pairs, shifted)
+        nulls.append(hit / total)
+    return observed / total, mean(nulls), pstdev(nulls), total
+
+
 def sensitivity(opps):
     print("\nSensitivity: opportunities per encounter, and key estimates with each")
     print("encounter dropped in turn (point estimates, no bootstrap).")
@@ -328,6 +376,14 @@ def main():
     decay_curve(opps)
     form_test(opps)
     sensitivity(opps)
+
+    obs, nmean, nsd, nturns = rhythm_coupling(codas)
+    print("\nRhythm coupling (positive control for a shared clock):")
+    print(f"  ongoing B turns (gap 0-15 s): {nturns}")
+    print(f"  fraction with an intervening A coda: observed={obs:.3f}  "
+          f"circular-shift null={nmean:.3f} +/- {nsd:.3f}")
+    print("  A large excess means the two trains interleave beyond their separate rates:"
+          " a real shared rhythm.")
 
     print("\nReading: a flat decay curve and a near-zero adjacency effect mean any")
     print("recent coda predicts the partner about as well as the specific preceding")
