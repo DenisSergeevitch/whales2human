@@ -798,6 +798,57 @@ peaks name the sensor, tick, RMS/background ratio and competing
 peak offset. Buoy lookup uses Tetra-A at 100 kHz on each recorder
 from 852 to 874 seconds, hashing little-endian float32 bytes.
 
+## Spectra across receivers
+
+[T-202](../theories/failed/sensor-shape.md) · [Plan](sensor-shape-plan.md)
+· [Scorer](sensor_shape.py). Use the original files outside the
+checkout. Tested with Python 3.14.7 and libsndfile 1.2.2.
+
+For [S04](../SOURCES.md#s04-may-recordings), take both the first-sheet
+workbooks and the corresponding mono FLACs in the linked public
+folders. Download `sw140a_Coda_{2,3,15,16}` and
+`sw140b_Coda_{19,21,26}`, one .xls and .flac per stem, to the same
+directory D. [Exact names and SHA-256](sensor-shape.sha256).
+Include the three b files omitted in the launch replay. The code
+matches rows automatically. Leave the worksheets in original order.
+
+```sh
+D="$HOME/whales2human-inputs/T202"
+mkdir -p "$D"
+python3 -m venv "$D/env"
+P="$D/env/bin/python"
+"$P" -m pip install numpy==2.5.3 scipy==1.18.1 soundfile==0.14.0 xlrd==2.0.2
+# Put the 14 S04 files in D before running this line.
+"$P" -I experiments/sensor_shape.py "$D" --details
+```
+
+For [S09](../SOURCES.md#s09-whalesonic), only two files from the
+[bottom manifest](bottom-pressure.sha256) are required (about
+614 MB). The two arms can run separately. Both verify hashes.
+
+```sh
+url=https://libdrive.ethz.ch/public.php/dav/files/teraP2NGnZWWSAi/BottomHydrophones/flac
+for day in 19 21; do
+  file="2023-12-$day--22-00-00.flac"
+  curl -fLsS --retry 2 "$url/$file" -o "$D/$file" || exit 1
+done
+"$P" -I experiments/sensor_shape.py "$D" --north --details
+```
+
+Expect 9 + 13 timing links. R compares the same click across sensors,
+C different clicks on one sensor, X exchanged links across sensors.
+The first `both primary` line gives 0/4 wins against each, median
+R/C 1.059975. Ignoring roles gives 2 and 1 wins in 10 comparisons.
+Norway gives 14/18 and 28/29 against C, 16/18 and 29/29 against X,
+equal-date R/C .756576. Strict and short are separate sensitivities.
+
+`link` prints files, one-based worksheet rows including the header,
+focal flags, length, worst gap discrepancy and onset residual in
+60 kHz ticks. `case` gives the two linked row pairs or path IDs
+and two triples of 50 kHz ticks from file start, rule and usable
+index count, then distances and ratios. `index` shows minimum peak
+to background ratio, clipping flag and shifted ratio.
+
 ## Clip boundary check
 
 [T-133](../theories/failed/window-timing.md) asks whether an isolated excerpt's length can give away a marked ending. Use the [S01 file](#start-with-one-file) and [S07 audio](../SOURCES.md#s07-wham-clips). This is a historical archive test. [First plan](window-check-plan.md) · [Length-blind lookup](window-identity-plan.md) · [Later challenges](window-guard-plan.md).
@@ -1548,3 +1599,38 @@ rows with prior, other and target CSV line numbers, indicators, forecast
 probabilities, losses and the clarity check. Equal-date loss is 0.167958
 at baseline, 0.168675 with the flag and 0.175879 after rotation.
 No manual labeling is needed.
+
+## T-199 Trio choice
+
+Use a Python environment with NumPy, Pillow and pypdf (tested with
+Python 3.14, NumPy 2.4.6, Pillow 13.0.0 and pypdf 6.19.0). Store the
+[S23 CSV](../SOURCES.md#s23-norway-sonar-states) and
+[S174G report](../SOURCES.md#s174g-gulf-trio) outside the repository.
+
+```sh
+curl -fLsS https://zenodo.org/records/5014421/files/spermwhale_sonar_state_series.csv -o ../norway.csv
+curl -fLsS https://www.govinfo.gov/content/pkg/GOVPUB-I-655edc11032789b4b456bbb93b8fd9d6/pdf/GOVPUB-I-655edc11032789b4b456bbb93b8fd9d6.pdf -o ../swss.pdf
+python experiments/trio_choice.py ../norway.csv ../swss.pdf --rows
+```
+
+The script checks the CSV and raw Im12 hashes. The same JPEG stream
+from PDF page 128 can replace the PDF with a .jpg suffix. Use get_data()
+on the Im12 XObject without re-encoding it. No manual mark selection.
+Read the [plan](trio-choice-plan.md) and [result](../theories/failed/trio-choice.md).
+
+Each row shows source and cue locator, nearer then farther tag and
+starting locator, flag, projected and observed closure contrasts and
+absolute error saved in metres. Locators are CSV lines including header
+or plot minutes after midnight. Summary rows give label (or mark shift
+in minutes and prior-motion filter), trials, marked count, mean absolute
+errors for motion, update, unconditional update and rotation, then
+marked wins and losses. Expect 368 trials in Norway and 378 in the Gulf,
+with error rising by 0.162 and 0.857 m. The strict symbol repeat prints
+its own Gulf rows.
+
+Append `--audit` for the [rotation check](../theories/failed/trio-choice.md#why-did-actual-timing-beat-the-average-shift).
+Cell rows show source, mixed and total groups, trials and marks in mixed
+groups, and mean control error minus actual error. Expect 465027 and
+201364 combinations at least as good as observed, then 168719 for the
+strict Gulf repeat. The three differences in metres give source-only
+minus observed, source-only minus grouped, and grouped minus observed.
