@@ -234,6 +234,8 @@ def main():
     expm = np.array([dict(zip(*bprobs[i])).get(o["ca"], dict(zip(*bprobs[i]))["other"])
                      if o["ca"] in bprobs[i][0] else dict(zip(*bprobs[i]))["other"]
                      for i, o in enumerate(ops)])
+    cexp = np.array([dict(zip(*cprobs[i])).get(o["ca"] if o["ca"] in cprobs[i][0] else "other")
+                     for i, o in enumerate(ops)])
     print("\nDate | cases | B matched A | baseline expected | base bits | cue bits | gain")
     for d in dates:
         ii = [i for i, o in enumerate(ops) if o["date"] == d]
@@ -259,6 +261,13 @@ def main():
     pbm = np.array([o["pb"] == o["ca"] for o in ops])
     print("\n2x2: B matched A | P_B already of A's type: "
           f"yes {match[pbm].sum()}/{pbm.sum()}, no {match[~pbm].sum()}/{(~pbm).sum()}")
+    print(f"   when P_B differs from C_A, baseline expected {expm[~pbm].sum():.2f} matches,"
+          f" cue-model expected {cexp[~pbm].sum():.2f}; held-out gain on these cases {gain[~pbm].mean():+.5f}")
+    for name, cueb in (("baseline", None), ("cue", "ca")):
+        cl, lp0 = classes_and_prior([c for cs in dev_tags.values() for c in cs])
+        w = fit(*tensor(ops, cl, lp0, cueb))
+        print(f"   {name} weights fit on all development cases:",
+              ", ".join(f"{k} {v:+.3f}" for k, v in zip(FEATS + ["cue_latest_A"], w)))
     for lo, hi in ((0.5, 2), (2, 5), (5, 10.0001)):
         ii = [i for i, o in enumerate(ops) if lo <= o["lag"] < hi]
         if ii:
