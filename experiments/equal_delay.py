@@ -6,7 +6,7 @@ from collections import Counter, defaultdict
 from dataclasses import dataclass
 from itertools import accumulate, combinations, pairwise, product
 from pathlib import Path
-from statistics import mean
+from statistics import mean, median
 
 DEV = ("sw106a", "sw114b", "sw119a", "sw061b", "sw078a", "sw085a", "sw090a")
 EXTRA = {19, 21, 26}
@@ -76,9 +76,16 @@ def similar(a, b, n):
                 for x, y in zip(a.gaps[:n], b.gaps[:n])))
 
 
+def unique(pairs):
+    degree = Counter(c for pair in pairs for c in pair)
+    return [(a, b) for a, b in pairs if degree[a] == degree[b] == 1]
+
+
 def audit(groups, details):
     """Retrospective only. Never use another clock to forecast a return."""
     partners = defaultdict(dict)
+    short = defaultdict(dict)
+    intact = defaultdict(dict)
     for left, right in combinations(sorted(groups), 2):
         if left[:5] != right[:5] or left[:6] == right[:6]:
             continue
@@ -92,18 +99,33 @@ def audit(groups, details):
         modes = [s for s in bins if len(bins[s]) == best]
         if best < 3 or len(modes) != 1:
             continue
-        pairs = bins[modes[0]]
-        degree = Counter(c for pair in pairs for c in pair)
+        pairs = unique(bins[modes[0]])
         roles = Counter()
         for a, b in pairs:
-            if degree[a] == degree[b] == 1:
-                partners[a][right] = b
-                partners[b][left] = a
-                roles[f"{int(a.focal)}{int(b.focal)}"] += 1
-                if details:
-                    print("LINK", left, a.row, right, b.row, int(a.focal), int(b.focal))
+            partners[a][right] = b
+            partners[b][left] = a
+            roles[f"{int(a.focal)}{int(b.focal)}"] += 1
+            if details:
+                print("LINK", left, a.row, right, b.row, int(a.focal), int(b.focal))
         print("ALIGN", left, right, modes[0], best, dict(roles))
-    return partners
+        if not pairs:
+            continue
+        # Post-development diagnostic for three-click histories.
+        offset = median(b.t - a.t for a, b in pairs)
+        pool = [(a, b) for a, b in product(groups[left], groups[right]) if similar(a, b, 2)]
+
+        def near(shift):
+            return unique([(a, b) for a, b in pool if abs(b.t-a.t-offset-shift) <= .02+EPS])
+
+        decoys = sum(len(near(k)) for k in range(-10, 11) if k)
+        print("SHORT", left, right, len(near(0)), "20 decoys", decoys)
+        for a, b in near(0):
+            short[a][right], short[b][left] = b, a
+            if (len(a.clicks) == len(b.clicks) and
+                    all(abs((x-y)-(u-v)) <= .002+EPS
+                        for (y, x), (v, u) in zip(pairwise(a.clicks), pairwise(b.clicks)))):
+                intact[a][right], intact[b][left] = b, a
+    return partners, short, intact
 
 
 @dataclass
@@ -195,7 +217,8 @@ def summary(label, cases, show_days=False):
     return gains
 
 
-def report(groups, keys, partners, details):
+def report(groups, keys, links, details):
+    partners, short, intact = links
     recordings = defaultdict(list)
     for key in keys:
         for c in groups[key]:
@@ -222,7 +245,11 @@ def report(groups, keys, partners, details):
     summary("No double credits", [c for c in cases if not disputed(c, partners)])
     summary("Both starts", [c for c in cases if corroborated(c, partners)])
     summary("All four", [c for c in cases if corroborated(c, partners, True)])
-    for tag in keys:
+    summary("Short four", [c for c in cases if corroborated(c, short, True)])
+    summary("Intact four", [c for c in cases if corroborated(c, intact, True)])
+    summary("No additional A", [c for c in cases if not any(
+        not d.focal and c.calls[2].t < d.t < c.calls[3].t for d in recordings[c.calls[2].rec])])
+    for tag in sorted({k[:6] for k in keys}):
         subset = [c for c in cases if c.calls[2].rec.startswith(tag)]
         if subset:
             top = Counter(c.calls[2].rec for c in subset).most_common(1)[0][0]
@@ -230,6 +257,9 @@ def report(groups, keys, partners, details):
     if details:
         print("CASE rec old B0 A B1 clock equal actual shifted err_clock err_equal quiet double pair full")
         for c in cases:
+            for key in sorted(corroborated(c, short, True)):
+                print("FOUR", c.calls[2].rec, *(x.row for x in c.calls), key,
+                      *(short[x][key].row for x in c.calls))
             print("CASE", c.calls[2].rec, *(x.row for x in c.calls),
                   *(f"{x:.6f}" for x in (1000*c.clock, 1000*c.lag, 1000*c.actual,
                                          1000*c.shifted, *c.errors()[:2])),
