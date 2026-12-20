@@ -17,9 +17,10 @@ from scipy.ndimage import median_filter
 DEV = ("106a", "114b", "119a", "061b", "078a", "085a", "090a")
 TEST = "103a"
 # W02 release flags, in file seconds. No flag listed for 090a or 103a.
-RELEASE = dict(zip(DEV[:6], [30655, 23390, 33470, 26830, 35600, 34260]))
-HASHES = {name: h for h, name in (s.split() for s in
-          Path(__file__).with_name("inputs.sha256").read_text().splitlines() if s.strip())}
+RELEASE = {"106a": 30655, "114b": 23390, "119a": 33470,
+           "061b": 26830, "078a": 35600, "085a": 34260}
+MANIFEST = Path(__file__).with_name("inputs.sha256")
+HASHES = {name: h for h, name in (s.split() for s in MANIFEST.read_text().splitlines() if s)}
 
 
 def checked(root, name):
@@ -40,10 +41,11 @@ class Call(NamedTuple):
 def annotations(root, transfer):
     path = checked(root, "S14/dswp-2014-2016-retagged-maor-2025.csv")
     tags = defaultdict(list)
+    days = {d[:3] for d in DEV}
     with path.open(newline="", encoding="utf-8-sig") as f:
         for i, row in enumerate(csv.DictReader(f), 2):
             tag = row["Tag"][2:]
-            if tag[:3] not in {d[:3] for d in DEV} and not (transfer and tag == TEST):
+            if tag[:3] not in days and not (transfer and tag == TEST):
                 continue
             # Row 396 reports 54 clicks. The CSV has 40 gaps, summing to
             # its stated duration. Only supplied marks can be screened.
@@ -178,8 +180,10 @@ def gain(base, cue):
 def score(groups, transfer, details):
     rng = np.random.default_rng(0)
     losses, nulls, stable = [], [], []
+    absolute, refit = [], []
     for tag in ([TEST] if transfer else DEV):
         test = groups[tag]
+        reduced = [r for d in DEV if d not in (tag, "061b") for r in groups[d]]
         train = [r for d in DEV if d != tag for r in groups[d]]
         if not test:
             print(tag, "no forecasts")
@@ -189,20 +193,26 @@ def score(groups, transfer, details):
             y, base, _ = fit(train, test, shift, False)
             _, cue, slope = fit(train, test, shift, True)
             scores.extend((mse(y, base), mse(y, cue)))
-        keep = [w[61][0][6] >= w[61][0][4] for _, _, w in test]
+        # Strict placebo ends one tick before ceil(onset). Compare its
+        # target with the immediately preceding five seconds of motion.
+        keep = [w[61][1] >= w[61][0][6] for _, _, w in test]
         if any(keep):
             stable.append((mse(y[keep], base[keep]), mse(y[keep], cue[keep])))
+        if tag != "061b":
+            refit.append([mse(y, fit(reduced, test, 0, flag)[1]) for flag in (False, True)])
         carry = [w[0][0][6] for _, _, w in test]
         losses.append([*scores, mse(y, carry)])
-        worse = abs(y-np.maximum(0, cue)) > abs(y-np.maximum(0, base))
-        print(f"{tag} n={len(y)} worse={sum(worse)} no_prior_fall={sum(keep)} "
+        eb, ec = abs(y-np.maximum(0, base)), abs(y-np.maximum(0, cue))
+        absolute.append((eb.mean(), ec.mean()))
+        verdict = np.where(ec > eb, "worse", np.where(ec < eb, "better", "tie"))
+        print(f"{tag} n={len(y)} worse={sum(ec > eb)} ties={sum(ec == eb)} no_prior_fall={sum(keep)} "
               f"fast_coef={slope:.8f} base={scores[4]:.9f} cue={scores[5]:.9f} "
               f"gain={gain(*scores[4:]):+.3f}%")
         nulls.append(rotations(rng, test, y, cue, slope))
         if details:
-            for (row, tick, w), actual, b, a, miss in zip(test, y, base, cue, worse):
+            for (row, tick, w), actual, b, a, result in zip(test, y, base, cue, verdict):
                 print(f"row {row} {tick} {w[0][0][-1]} {actual:.10f} {max(0,b):.10f} "
-                      f"{max(0,a):.10f} {'worse' if miss else 'other'}")
+                      f"{max(0,a):.10f} {result}")
     if not losses:
         return
     pre, pre_cue, strict, strict_cue, base, cue, carry = np.mean(losses, axis=0)
@@ -210,6 +220,10 @@ def score(groups, transfer, details):
     print(f"placebo gain 60 ticks={gain(pre,pre_cue):+.4f}% 61 ticks={gain(strict,strict_cue):+.4f}%")
     if stable:
         print(f"no prior fall ({len(stable)} dates) gain={gain(*np.mean(stable, axis=0)):+.4f}%")
+    for label, scores in [("MAE", absolute), ("MSE without 061b", refit)]:
+        if scores:
+            b, c = np.mean(scores, axis=0)
+            print(f"{label} base={b:.9f} cue={c:.9f} gain={gain(b,c):+.4f}%")
     null = np.mean(nulls, axis=0)
     print(f"shifted MSE={null.mean():.9f}, as good or better={sum(null <= cue+1e-14)}/1000")
     if len(losses) > 1:
