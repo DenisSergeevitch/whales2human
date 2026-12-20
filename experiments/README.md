@@ -98,6 +98,52 @@ python3 -m venv "$D/listener-env"
 
 For a direct spot check, take dialogue rows 420, 904 and 466 on `sw15_061bprh10.mat`. Set `i = floor(10 * (TsTo + ICI1 + ICI2 + ICI3 + ICI4))`. With zero-based indices, subtract the median of pressure samples `i-4` through `i` from the median of `i+196` through `i+200`. Expect **+3.4735, +5.2650 and −4.1724 m**, respectively. A separate local recount using sliding medians, direct timestamp searches and augmented least squares matched all six sets of rows, depth changes and forecasts at printed precision. This is a calculation check on the same data. The command above runs the published analysis only.
 
+## Paired descent
+
+[T01](../theories/current/paired-descent.md) uses the [plan](paired-descent-plan.md)
+and [additional checks](paired-descent-checks.md). Follow [Start with one file](#start-with-one-file)
+to set `D` and retrieve the [S01](../SOURCES.md#s01-dominica-dialogues) dialogue CSV.
+From [Jacobs et al. v2](https://data.mendeley.com/datasets/msvscjgtfp/2)
+([S06](../SOURCES.md#s06-depth-and-posture)), save six original files in
+`$D/S06` outside the checkout. Use `sw14_119aprh10.mat`, `sw14_119bprh10.mat`,
+`sw15_078aprh10.mat`, `sw15_078cprh10.mat`, `sw15_090aprh10.mat` and
+`sw15_090bprh10.mat`. The script verifies every input against
+[inputs.sha256](inputs.sha256). No manual pair selection. Tested on Python 3.13.1.
+
+```sh
+python3 -m venv "$D/paired-env"
+"$D/paired-env/bin/python" -m pip install numpy==2.2.2 scipy==1.15.2
+"$D/paired-env/bin/python" -I experiments/paired_descent.py "$D" --details
+```
+
+Expect 273 linked pairs, 97 after source checks, **0/1 fast and 0/5 slow**
+eligible runs, no matched comparison. Without the onset gates expect
+24/25 vs 4/72. Speed ten seconds earlier scores 97/97 on those broader
+windows. Each detail row lists caller and listener tags, their S01 rows
+(header is row one), tempo, selection, movement veto, run outcome and
+depth (m), speed (m/s), pitch (degrees) for each tag at its first click.
+Each section names its filter or time shift. A 0/0 means no opportunity.
+
+The [coverage audit](paired-coverage-plan.md) and [sensor scan](paired-time-plan.md)
+use the same files. We also verified this replay on Python 3.12.14,
+NumPy 2.3.5 and SciPy 1.17.0.
+
+```sh
+python3 -IB experiments/paired_coverage.py "$D" --details
+```
+
+For each timing radius, `bracket 0` covers all 385 wearer openings.
+`bracket 1` restricts the source to the span of matched starts. The
+categories are original links kept, disputed credits or competing
+clicks, a nearby start without a matching opening, and no nearby start.
+At ±1 s expect 317 covered, 85 possibly clear and zero possible onsets.
+In the separate motion scan `between` restricts the other tag to the
+span of its matched starts. `inspect` lists the run start on that tag
+and each inclusive interval of hypothetical first clicks in seconds
+on both tag clocks. The source times use the rounded offset. Multiple
+intervals may predict one run. These are targets for checking original
+recordings. No sound is imputed.
+
 ## Paired starts
 
 ```sh
@@ -658,6 +704,19 @@ in seconds since midnight July 18 UTC, cue, outcome and the six
 probabilities in the order of the forecast table. Donors are
 alphabetical excluding the recipient. All source hashes checked
 by the script for the input CSV.
+
+## May waveform audit
+
+For [T03](../theories/current/may-boundaries.md) put the 27 May worksheets from [Other recordings](#other-recordings) and the [matching FLAC files](may-audio.sha256) from [S04](../SOURCES.md#s04-may-recordings) together under `$D/S04`. Use the same stems and skip the three duplicate excerpts. The script checks SHA-256. From the root with Python 3.14.8 run
+
+```sh
+python3 -m venv "$D/pulse-env"
+"$D/pulse-env/bin/python" -m pip install numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0 xlrd==2.0.2
+"$D/pulse-env/bin/python" -I experiments/closing.py --may "$D/S04"
+"$D/pulse-env/bin/python" -I experiments/boundary.py "$D"
+```
+
+The [plan](boundary-plan.md) fixes the windows and thresholds. Expect 12 eligible calls, eight abstentions, four annotation hits. At .70 expect zero triples in the four forecast windows, recovery of 2/3 marked triples in the matched set and 5/6 in the broader set. The sets overlap. Read each line as time in ms from the anchor and second-highest absolute normalized waveform match. An asterisk means a mark from another row within 2 ms. Row numbers include the header. Search uses the same two-pass fourth-order Butterworth bandpass on templates and candidates, no hand corrections. A separate computation with explicit sample windows and dot products matched all 19 searches and 19 shifted windows.
 
 ## Coda and first-click clocks
 

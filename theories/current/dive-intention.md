@@ -6,6 +6,14 @@
 
 [F05](../failed/fast-listener.md) tested a shorter movement on the same development dates. The fast opening added no forecast benefit and both qualifying movements came from one date. The independent departure test remains open.
 
+## What two tags showed
+
+In the [paired descent check](paired-descent.md), all 28 windows with later
+downward movement came from four excursions on one date. The potential
+listener was already descending ten seconds before click one in each case.
+Only six openings qualified for the onset test. No date had both speeds,
+so there were **zero matched pairs**. The test still needs new encounters.
+
 ## Proposed test
 
 - Find independently identifiable callers and listeners with synchronized clocks and movement records. Document the uncertainty in role and propagation time. Use an existing observational recording.

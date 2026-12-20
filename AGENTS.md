@@ -39,11 +39,13 @@ Keep source datasets, notebooks, models and large intermediate files outside the
 
 ## What must change in every merged PR
 
-The PR author prepares these edits on the branch after obtaining a PR number. The maintainer verifies them against the latest `main` before merging. **No merge is complete until all three records are current in the same PR.**
+After obtaining a PR number, review [Discoveries so far](README.md#discoveries-so-far). **Edit the README discovery table only when the evidence adds, qualifies, corrects or withdraws a finding.** Link the supporting evidence in the affected row. Keep untested proposals, dated review notes and “no change” notices out of the README.
+
+Update all three records below in every PR. The maintainer verifies them and the discovery table against the latest `main` before merging.
 
 | File | Required change |
 | --- | --- |
-| [README.md](README.md) | Review **Discoveries so far**. Add, qualify, correct or withdraw affected claims and link the evidence. Update the review line to the date and linked PR. If a PR changes no discovery, say so on that line. Never promote an untested suggestion to fill the list. |
+| [DISCOVERY_REVIEWS.md](DISCOVERY_REVIEWS.md) | Append one short entry with the date, linked PR and what changed or “No discovery changed.” Give the reason and link the evidence. When revising the same PR, update its entry in place. Preserve earlier reviews. |
 | [LOG.md](LOG.md) | Append a dated row with ID, accountable `@owner`, linked PR, question or change, result versus comparison, verdict, source IDs and next step. Update the live track and owner. Preserve older rows and cross-link corrections. |
 | [SOURCES.md](SOURCES.md) | Add a use-log row with date, owner, linked PR, result IDs, source IDs and exact use. Add or correct full credits for new or changed sources. For reuse, link the earlier record. If no external material is involved, explicitly record that fact. |
 
