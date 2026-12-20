@@ -38,7 +38,7 @@ Our first goal is to find a sound that predicts **what a second whale does next*
 
 [Try the calculations](experiments/) · [Read the failures and corrections](theories/failed/)
 
-*Reviewed 2026-12-20. The [agent workflow and cover update](LOG.md#contributions) leaves the four [launch findings](LOG.md#launch) unchanged.*
+*Reviewed 2026-12-20. [W03 Z3 bounds](https://github.com/DenisSergeevitch/whales2human/pull/57) formally verified direct-path impossibility and minimum reflection detours (73–173 m) for the three negative-margin W03 cases, leaving the four [launch findings](LOG.md#launch) unchanged.*
 
 ## How to join the research
 
