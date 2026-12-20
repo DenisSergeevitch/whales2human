@@ -101,6 +101,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-21 | @TeaOwl [#372](https://github.com/DenisSergeevitch/whales2human/pull/372) | [T-372 Trio activity](theories/failed/trio-effort.md) | [S23](#s23-norway-sonar-states), [S95T](#s95t-norway-deployment-clocks). Reuse [#199](https://github.com/DenisSergeevitch/whales2human/pull/199) Norwegian clocks and S23 sw05_199a/b/c keys, elapsed seconds, phase, depth, buzz flags and ODBA to rank relative activity changes in two companions. |
 | 2026-12-21 | @TeaOwl [#384](https://github.com/DenisSergeevitch/whales2human/pull/384) | [T-384 Third gap](theories/failed/third-gap.md) | [S19A](#s19a-retagged-deployment). Reuse [#158](https://github.com/DenisSergeevitch/whales2human/pull/158) development tag selection. Read Tag, REC, Focal, Whale, TsTo, nClicks, ICI fields and IPI1–3 on 13 views to check prefix credits, timing, gap forecasts and pulse separation. No pairing or history columns used. |
 | 2026-12-21 | @TeaOwl [#387](https://github.com/DenisSergeevitch/whales2human/pull/387) | [T-387 Third gap transfer](theories/current/gap-transfer.md) | [S19A](#s19a-retagged-deployment), [S04](#s04-may-recordings). Reuse [#384](https://github.com/DenisSergeevitch/whales2human/pull/384) development prefixes and [#88](https://github.com/DenisSergeevitch/whales2human/pull/88) transfer inventory. Use S19A roles, starts and gaps including sw103a and S04 first-sheet focal labels and click times on 140a/b and 143a. Check assignments and third-gap errors. |
+| 2026-12-21 | @9yocat-rgb [#402](https://github.com/DenisSergeevitch/whales2human/pull/402) | [T-402 Buzz slowdown](theories/failed/buzz-slowdown.md) | Reuse [#246](https://github.com/DenisSergeevitch/whales2human/pull/246) [S101B](#s101b-buzz-tables) marks and bins, [S95T](#s95t-norway-deployment-clocks), [S101T](#s101t-paired-tag-times), [S101C](#s101c-clock-comparison) and [S148M](#s148m-norwegian-minute-records) for coverage, movement and clocks. [S243C](#s243c-individual-buzz-clicks) gaps for forecasts, [S299R](#s299r-regular-search-trains) for timing and label checks. See [S402P](#s402p-buzz-ending-comparisons) for reuse and comparisons. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
 
@@ -815,6 +816,83 @@ and the EC1 comparison. Published versions, [CC BY 4.0](https://creativecommons.
 Credit the original Dominica teams for field and acoustic attribution.
 Use only the group names and historical contrast for T-358. All scored
 intervals come from S28V, S01 or S19A.
+
+## S243C Individual buzz clicks
+
+Saana Isojunno and Patrick J. O. Miller (2018),
+[Movement and Biosonar Behavior During Prey Encounters Indicate That Male Sperm Whales Switch Foraging Strategy With Depth](https://doi.org/10.3389/fevo.2018.00200),
+*Frontiers in Ecology and Evolution*. Credit Mark Johnson, Peter Madsen
+and the 3S teams for collection and access as in [S101B](#s101b-buzz-tables),
+and the authors for the audio review, detections and clipping flags.
+Article CC BY. No separate supplement license identified. Link only.
+
+- [Data Sheet 2](https://public-pages-files-2025.frontiersin.org/articles/417124/file/data_sheet_2.zip/417124_supplementary-materials_datasheets_2_zip/1),
+  SHA-256 `8570ec455897b00bd1295b0309d14320a253b2d0811f3d9b9708a76877c5a476`.
+  Use sw05_199a/b/c for development.
+- [Data Sheet 3](https://public-pages-files-2025.frontiersin.org/articles/417124/file/data_sheet_3.zip/417124_supplementary-materials_datasheets_3_zip/1),
+  SHA-256 `dd62b9ca0150e62d8506d0577e5868fa3eeacadb4135265ca11557a28b17b9c4`.
+  Use sw17_182a/b and sw17_186a/b for transfer.
+
+Following @Waland2 in [#243](https://github.com/DenisSergeevitch/whales2human/pull/243),
+[T-402](theories/failed/buzz-slowdown.md) reads `sfromtot` and `clipped`
+in `C_table_<tag>.mat`. Compute counts, last detections and changes in
+median gap, and compare fixed windows with S101B rates.
+
+## S299R Regular search trains
+
+Saana Isojunno, Alexander M. von Benda-Beckmann, Paul J. Wensveen,
+Petter H. Kvadsheim, Frans-Peter A. Lam, Kalliopi C. Gkikopoulou,
+Viivi Pöyhönen, Peter L. Tyack, Benjamin Benti, Ilias Foskolos,
+Jacqueline Bort, Miguel Neves, Nicoletta Biassoni and Patrick J. O.
+Miller, [Sperm whales exhibit variation in echolocation tactics with depth and sea state but not naval sonar exposures](https://doi.org/10.1111/mms.12890),
+*Marine Mammal Science* 38 (2022), 682–704, online 2021. Credit
+the 3S crews for deployments and tracking and the authors for
+annotation, detection, tag processing and track reconstruction.
+[Methods §2.2](https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/26546/IsojunnoEtAl2021.pdf?sequence=1)
+describes the position estimates. Article copyright retained by
+its rightsholders.
+
+[Isojunno, MaskingIndicators](https://github.com/Saana-I/MaskingIndicators/tree/e45445912aa1e1ed5793fa9ff62fbbcaf1c6232a),
+[Supplement_data.csv](https://raw.githubusercontent.com/Saana-I/MaskingIndicators/e45445912aa1e1ed5793fa9ff62fbbcaf1c6232a/Supplement_data.csv),
+SHA-256 `6727f0d724cfdc52c54b620380b85d944ce3f41bfdc4be2b305550523005587d`.
+No separate license identified for the dataset. Reuse S292R from
+[@Waland2's #292](https://github.com/DenisSergeevitch/whales2human/pull/292)
+and S299R from [@TeaOwl's #299](https://github.com/DenisSergeevitch/whales2human/pull/299).
+[T-402](theories/failed/buzz-slowdown.md) takes tag, label, elapsed
+and UTC starts, duration, detection count for empty records, initial
+depth and estimated positions on sw17_182a/b and sw17_186a/b. Check
+track steps and match buzz starts to S101B to compare endpoints
+and sound travel times. Retrospective checks only. No positions,
+tables, articles or third-party code redistributed.
+
+## S402P Buzz ending comparisons
+
+For [T-402](theories/failed/buzz-slowdown.md), reuse the following
+2026 whales2human work under the [project MIT license](LICENSE).
+Read and ran @TeaOwl's [T-246 comparison](https://github.com/DenisSergeevitch/whales2human/blob/cedd3293cae4dae9f9f2bc6c4637d60b61572e89/experiments/buzz_ends.py)
+on the seven S101B tags. Reconstruct the positive cues, matches and
+discordant cases. [#330](https://github.com/DenisSergeevitch/whales2human/pull/330)
+examines repeated marks. [#385](https://github.com/DenisSergeevitch/whales2human/pull/385)
+by @9yocat-rgb examines travel to a **regular search** ending.
+See also @vezmenov's [position check](https://github.com/DenisSergeevitch/whales2human/pull/385#issuecomment-7895524065)
+and @antonakulov's [#401](https://github.com/DenisSergeevitch/whales2human/pull/401)
+on pair separation. No code from open PRs executed.
+
+- Reuse [S101B](#s101b-buzz-tables) Table 2 and Data Sheet 1. Use
+  `btab` starts, keys and durations on the seven tags including
+  unclassified marks. Check the first `ltab` widths against durations
+  on all 28 tags and half-second rates on the seven. The separate
+  [T-236](theories/failed/mid-buzz.md) question concerned movement.
+- Recheck @ildarshidullin-png's [T-119 clocks](theories/failed/buzz-peaks.md#which-buzzes-were-actually-in-the-past)
+  and [S101C](#s101c-clock-comparison). Use [S95T](#s95t-norway-deployment-clocks)
+  Table 1 and [S101T](#s101t-paired-tag-times) Tables 3.7–8 for wearers,
+  coverage, attachment checks and session overlaps.
+- Decode [S148M](#s148m-norwegian-minute-records) `mtab` on all seven
+  tags. Take Tag_ID, Start_UTC, sfromtot, depth_first, pitch_mean,
+  fl_rate, nBUZZ, BUZZ_prop and RC_prop for clocks, preceding activity
+  and movement. Compare available Lat and Lon to S299R retrospectively.
+  Use the pinned field definitions. Only derived summaries, case keys
+  and original analyses shared.
 
 ## Adding credit
 

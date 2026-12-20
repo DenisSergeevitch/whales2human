@@ -2627,3 +2627,19 @@ separate May reader and enumerated training peers and local ratios
 again. It recovered all 77 primary rows and their four errors.
 A numerical search on each linear interval of each guard set checked
 the exact ceilings. All 24 April assignments were recounted.
+
+## T-402 Buzz slowdown
+
+Follow the [downloads and replay](buzz-slowdown/README.md) with
+Python 3.13 and the pinned packages. From the root, with the input
+directory outside the checkout, the two main commands are
+
+```sh
+python -I experiments/buzz-slowdown/score.py "$D" --rows > "$D/frozen.txt"
+python -I experiments/buzz-slowdown/check.py "$D" "$D/frozen.txt"
+```
+
+Expect 221 training decisions and 82 and 125 on the two 2017 pairs.
+Adding A's change in click spacing saved −.002681 and +.018473 nats.
+See the [failed rule](../theories/failed/buzz-slowdown.md) and
+[T-246 travel check](buzz-slowdown/README.md#could-the-sound-arrive).

@@ -101,3 +101,14 @@ On new paired recordings, measure arrivals and mark endings blind
 to the other tag. Repeat the frozen comparison with both caller
 directions represented and enough matched decisions to check prior
 slowing and depth together. Keep dates separate.
+
+## Follow-up on the two 2017 hits
+
+[T-402](../failed/buzz-slowdown.md#could-a-more-recent-cue-have-arrived)
+reproduced the comparison. Using [estimated tracks](../../SOURCES.md#s299r-regular-search-trains)
+on the original clocks, even a sound at A's onset was too late for
+both 2017 hits, including the sole July 5 win. The five 2005 wins
+lack positions. The [timing and bin checks](../../experiments/buzz-slowdown/README.md#could-the-sound-arrive)
+also show why a future rate or depth control should use windows fixed
+from onset. The first bin width encodes part of the eventual end time.
+The primary comparison above uses only the marked times.
