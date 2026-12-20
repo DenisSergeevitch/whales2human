@@ -2435,6 +2435,60 @@ differences .17435897, 0 and .04210526. Drop lines count estimable
 and total deletions then give extrema. Clock lines show tag, number
 of estimable shifts, extrema and nearest negative settings in ms.
 
+## T-366 Local dialect and the next speaker
+
+[Failed forecast and dates](../theories/failed/local-turn.md) ·
+[Plan and revisions](local-turn-plan.md) ·
+[Scorer](local_turn.py) · [Independent arithmetic audit](local_turn_audit.py)
+
+From the root, set `D` to an external directory. Tested with Python
+3.14.6. Use the two CSVs from [S01](../SOURCES.md#s01-dominica-dialogues),
+the [S19A](../SOURCES.md#s19a-retagged-deployment) CSV and the eight
+[S06 v2](../SOURCES.md#s06-depth-and-posture) tag files below.
+The scorers check SHA-256 before use. Skip the ZIP step (about 3 GB)
+if you already have the eight MAT files in `$D/S06`.
+
+```sh
+D="$HOME/whales2human-inputs"
+mkdir -p "$D/S01" "$D/S06"
+C=https://raw.githubusercontent.com/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data
+for file in DominicaCodas.csv sperm-whale-dialogues.csv; do
+    curl -fsSL --retry 2 "$C/$file" -o "$D/S01/$file"
+done
+F=dswp-2014-2016-retagged-maor-2025.csv
+curl -fsSL --retry 2 "https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/$F" -o "$D/$F"
+curl -fsSL --retry 2 https://data.mendeley.com/public-api/zip/msvscjgtfp/download/2 -o "$D/jacobs.zip"
+for tag in 14_106a 14_114b 14_119b 15_061b 15_078a 15_085a 15_090b 16_103a; do
+    unzip -jo "$D/jacobs.zip" "*/sw${tag}prh10.mat" -d "$D/S06"
+done
+python3 -m venv "$D/local-turn-env"
+P="$D/local-turn-env/bin/python"
+"$P" -m pip install numpy==2.5.5 scipy==1.18.1
+"$P" -I experiments/local_turn.py "$D" --details > "$D/dev-turns.txt"
+"$P" -I experiments/local_turn_audit.py "$D" < "$D/dev-turns.txt"
+"$P" -I experiments/local_turn.py "$D" --transfer --details > "$D/later-turns.txt"
+"$P" -I experiments/local_turn_audit.py "$D" < "$D/later-turns.txt"
+```
+
+Omit `--details` and redirection for just the summaries. Expect 226/870
+and 8/51 wearer starts, equal-date savings +.01150133 and −.00006001
+bits. Each `turn` lists tag, cue and successor CSV rows (header is 1),
+wearer outcome, seconds after click four, signed log-odds increment in
+bits, history and updated probabilities, and saving. `excluded` gives
+a reason for each rejected nonwearer anchor. No pretrained model or
+new labels needed. The audit recalculates adjacency and the update
+from the CSV, using the printed baseline. It also counts wearer starts
+by sign and errors when picking the more likely role. Expect the worst
+placement on 114b to save
+.08184170 and the best on 090b to lose .01759580. For the original
+recording boundaries pass `--as-released` to both development commands.
+
+Optional manual provenance check, separate from scoring. In
+[S28V](../SOURCES.md#s28v-caribbean-repertoires) filter `FULL` for REC starting
+with `sw103a`. All 135 rows have SGUnit ZZZ, FVUnit EE and FVgrp 84.
+See EE under the red branch in Figure 1, then compare Tables S2 and S3.
+These labels do not independently identify either speaker.
+
 ## T-358 Caribbean dialect and depth
 
 [Plan and decisions](clan-depth-plan.md) · [Results](../theories/failed/clan-depth.md)
