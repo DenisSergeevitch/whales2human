@@ -12,6 +12,21 @@ column names, row counts per tag and date, role-label counts and the overall
 frequency of the 23 expert type labels (`1+1+3` is 55% of all rows). I had not
 looked at any sequence, any pair of neighbouring types or any match rate.
 
+## Related open work
+
+[#252](https://github.com/DenisSergeevitch/whales2human/pull/252) (@yesetsissenov,
+open) asks whether the caller's coda *click-count class* predicts the reply's
+class on S01, against the recipient's previous class, and reports a retired
+rule (gain −0.00488, 2/7 dates). I found it after freezing the design above and
+before scoring. This test differs in ways that could change the answer:
+expert rhythm labels (`guy_coda_type`, so `1+1+3` and `5R1` are different types
+although both have five clicks); a shared-state baseline built from the recent
+mix of *all* roles' types; decoys that replace only the cue while keeping every
+baseline feature, so recipient-history strata are preserved (the issue raised
+in review of #252); an older-cue control; and a transfer date outside S01.
+Agreement would be an independent re-check with a different type definition,
+not a replication on new encounters.
+
 ## Question and the two explanations
 
 Role A ends a coda of type `t`. Within seconds another role B starts a coda.
