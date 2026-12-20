@@ -93,6 +93,49 @@ python3 -I experiments/fourth.py
 
 The four Caribbean groups give **51/107 versus 34/1,293**, with **48/99 versus 12 expected** after matching. The summary replay does not regenerate the original pairings or the reassignment of clicks hidden by overlap. Use [the selection rules](../discoveries/fourth-click.md) and [sources](../SOURCES.md) to challenge those steps.
 
+## Rhythm and roll
+
+[T-32 result](../theories/failed/rhythm-roll.md) · [Original plan and attempts](rhythm-roll-plan.md) · [Replay](rhythm_roll.py). Run from the checkout with Python 3.12.13. Get the [S01 dialogue CSV](#start-with-one-file) and download seven [S06 v2](../SOURCES.md#s06-depth-and-posture) files manually under `$D/S06`. Their names end in `prh10.mat` and start with sw14_106a, sw14_114b, sw14_119a, sw15_061b, sw15_078a, sw15_085a and sw15_090a. The script checks [launch hashes](inputs.sha256). No raw files belong in the checkout.
+
+```sh
+D="$HOME/whales2human-inputs"
+python3.12 -m venv "$D/roll-env"
+PY="$D/roll-env/bin/python"
+"$PY" -m pip install numpy==2.4.6 scipy==1.17.1
+"$PY" -I experiments/rhythm_roll.py "$D" --details
+"$PY" -I experiments/rhythm_roll.py "$D" --transfer --details
+```
+
+Expect date-mean absolute error **20.477159° → 20.684352°** for development and **9.330212° → 9.275084°** for transfer. The first `case` block lists every primary forecast, including worse errors. Header row is one. Subtract `err_aug` from `err_base` to measure improvement. Later blocks repeat the calculation for the three restrictions in the [plan](rhythm-roll-plan.md). All dates have been used for this test.
+
+### Count the cases
+
+| Step | Development | Transfer |
+| --- | ---: | ---: |
+| Selected tags / codas / reconstructed marks | 4 / 1,536 / 8,611 | 3 / 955 / 5,362 |
+| Non-1 starts | 986 | 539 |
+| No preceding start of that role in that REC within 16 s | 125 | 83 |
+| Missing or out-of-range opening gaps | 57 | 20 |
+| Competing marks / wearer active | 95 / 264 | 60 / 172 |
+| Missing or post-release history / steep pitch | 16 / 79 | 0 / 34 |
+| Within 6 s of an accepted decision | 173 | 79 |
+| Issued / missing future coverage | 177 / 0 | 91 / 0 |
+| Scored / distinct REC labels | 177 / 11 | 91 / 29 |
+
+For either four-click opening, check other rows on the tag in file order. Stop at the first conflict. Within a row check ±2 ms collisions first, then wearer activity and possible copies. Only marks through the decision count. No extra pairs failed solely for an unfinished prior opening or a possible wearer copy. The two 0.1 µs gaps in S01 row 1671 round to ties and fail the opening rule. Eight otherwise eligible 24 April decisions all exceeded 60° of absolute pitch. REC labels can pool bouts. A prior opening can itself have been a cue. Weight whole recording dates equally. No other tag from the same date enters the score. The [six spent dates](#which-recordings-count) are excluded.
+
+Take the fourth arrival as the deadline. Use the last 10 Hz sample at or before it as index i (zero-based). The target compares mean roll over samples i+1 through i+5 and i+51 through i+55. Compute shortest arcs between circular means. The code checks roll radians against `atan2(Aw[:,1], Aw[:,2])` on each sensor interval and applies the [W02](dive.py) release limits. It checks that changing held-out labels preserves predictions. A separate calculation with decimal timestamps and augmented least squares recovered all 268 pairs and both predictions to 1e−8 degrees. A second calculation shifting only the cue contribution before clipping reproduced the transfer rotation tail.
+
+For the optional post-score attribution check, fetch [S14](../SOURCES.md#s14-retagged-dialogues). No authors' code or precomputed pairings are needed.
+
+```sh
+mkdir -p "$D/S14"
+curl -fLsS https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv -o "$D/S14/dswp-2014-2016-retagged-maor-2025.csv"
+"$PY" -I experiments/rhythm_roll.py "$D" --transfer --audit
+```
+
+The audit checks both openings once per distinct S01 row. It matches tag and onset rounded to 0.1 ms, requiring each of three gaps within 2 µs. Expect 502/511 unique matches with Focal 0. S01 rows 272, 558, 561, 893 and 2272 have a same-start candidate with different intervals. Rows 903, 1026, 3134 and 1363 lack a candidate. Earlier scores stay fixed.
+
 ## Contributions
 
 When reporting a discrepancy, give the source release, command, environment, observed value and comparison. Include the failing case in your PR. Preserve the public launch result when proposing a correction and link the two records in [LOG.md](../LOG.md).
