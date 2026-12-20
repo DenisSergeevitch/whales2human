@@ -30,3 +30,5 @@ The [short lead test](close-lead.md) isolated only two close pairs with human sp
 The [Bahamas echo check](bahamas-echo.md) found two late peaks that each fit two candidate tracks. No pair passed the assignment test.
 
 Off [Guadeloupe](guadeloupe.md), 74 regular windows yielded no recent pair with disjoint arrivals. A single mark entered five windows.
+
+The [midpoint forecast](../failed/sonar-midpoint.md) lost to repeating the last sonar gap. A cue arriving before halfway at a recorder may already be past halfway at the other source. Check its arrival on the recipient's tag.
