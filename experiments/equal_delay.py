@@ -31,7 +31,9 @@ class Call:
 
 def load(root, may):
     checks = {}
-    for line in Path(__file__).with_name("inputs.sha256").read_text().splitlines():
+    manifests = ("inputs.sha256", "equal-delay.sha256")
+    lines = [line for m in manifests for line in Path(__file__).with_name(m).read_text().splitlines()]
+    for line in lines:
         digest, name = line.split()
         checks[name] = digest
 
@@ -52,7 +54,8 @@ def load(root, may):
                     groups[tag].append(Call(r["REC"], n, r["Whale"] == "1", clicks))
     else:
         import xlrd
-        for file in sorted(k for k in checks if k.startswith("S04/") and k.endswith(".xls")):
+        for file in sorted(k for k in checks if k.startswith(("S04/sw140", "S04/sw143a"))
+                           and k.endswith(".xls")):
             rec = Path(file).stem
             sheet = xlrd.open_workbook(str(checked(file))).sheet_by_index(0)
             missing = 0

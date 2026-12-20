@@ -16,6 +16,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-20 | @DenisSergeevitch · launch | [F01](theories/failed/rapid-invitation.md) | [S08](#s08-hawaiian-array), [S09](#s09-whalesonic), [S10](#s10-crow-study) · Field audio and methodological inspiration |
 | 2026-12-20 | @DenisSergeevitch · launch | [Current theories](theories/current/) and [README](README.md) | S01–S10 as linked above, [S11](#s11-cover) for artwork |
 | 2026-12-20 | @DenisSergeevitch · direct maintainer update | [Agent instructions and cover](LOG.md#contributions) | [S11](#s11-cover) · Restored the illustration for high-density displays. [S12](#s12-autoresearch) · Adapted the research loop for agents. No new whale data. |
+| 2026-12-20 | @laruss · [#69](https://github.com/DenisSergeevitch/whales2human/pull/69) | [T-69](theories/failed/equal-delay.md) | Reuse [S01](#s01-dominica-dialogues) for seven dates of role sequences, starts and cross-tag gap checks. Reuse [S04](#s04-may-recordings) for May forecasts, adding three alternate views and four FLACs to check attribution. [S69A](#s69a-deployment-cross-check) for the April wearer cross-check. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
 
@@ -78,6 +79,12 @@ The maintainer supplied the original 2688 × 1376 illustration. We used OpenAI i
 ## S12 Autoresearch
 
 Udit Goenka, [Autoresearch v2.2.2](https://github.com/uditgoenka/autoresearch/tree/050e30dc4ba0974b03f2873111b9901ec3211390/.agents/skills/autoresearch) (2026), [MIT license and copyright notice](.agents/skills/autoresearch/LICENSE). The [bundled skill](.agents/skills/autoresearch/SKILL.md) adapts the [Classic loop](https://github.com/uditgoenka/autoresearch/blob/050e30dc4ba0974b03f2873111b9901ec3211390/.agents/skills/autoresearch/autoresearch.md) for whale communication research. It derives the study design from the repository, records failed predictions, checks independent encounters and prepares a single contribution. Only the research workflow is included. This is a method credit.
+
+## S69A Deployment cross-check
+
+**Maor Assayag, Shane Gero, Orr Paradise and Roee Diamant**. [Exploring statistical relations between coda sequences of Dominica sperm whale pairs](https://doi.org/10.1080/09524622.2026.2684665), *Bioacoustics* (2026). Field recordings by the Dominica Sperm Whale Project. [Retagged CSV at aab40e2](https://github.com/MaorAssayag/coda-sequences-relations-and-prediction/blob/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv), also used in [#60](https://github.com/DenisSergeevitch/whales2human/pull/60). The [license file](https://github.com/MaorAssayag/coda-sequences-relations-and-prediction/blob/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/LICENSE) says Apache 2.0, the README says MIT and separate data terms are unclear. Retrieve from the authors.
+
+T-69 checks deployment names, focal codes and IDN for ten [S01](#s01-dominica-dialogues) marks on 29 April 2014 by unique onset within 2 ms on the same tag. These are related annotations. For [S04](#s04-may-recordings), recordings by the Dominica Sperm Whale Project, annotations from Gubnitsky et al., we use first-sheet focal labels and arrivals in all 30 May worksheets. The three extra 140b files (19, 21, 26) serve only as alternate views. On 140a 15/16 and 140b 19/21 we measure local versus remote peak levels and nearby comparison windows. Separate archive terms unclear. [Launch hashes](experiments/inputs.sha256) and [additional hashes](experiments/equal-delay.sha256) identify the files. No source tables or audio are distributed.
 
 ## Adding credit
 

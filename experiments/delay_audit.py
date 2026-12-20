@@ -11,7 +11,8 @@ import xlrd
 
 def checked(root, name):
     path = root / name
-    hashes = Path(__file__).with_name("inputs.sha256").read_text().splitlines()
+    manifests = ("inputs.sha256", "equal-delay.sha256")
+    hashes = [line for m in manifests for line in Path(__file__).with_name(m).read_text().splitlines()]
     if f"{sha256(path.read_bytes()).hexdigest()}  {name}" not in hashes:
         raise ValueError(f"Check input {name}")
     return path

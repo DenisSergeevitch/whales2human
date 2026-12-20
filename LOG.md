@@ -11,6 +11,7 @@
 | T01 | [Dive intentions](theories/current/dive-intention.md) | A new encounter with two identifiable whales and movement recorded before the cue | Unclaimed · [check PRs](https://github.com/DenisSergeevitch/whales2human/pulls?q=is%3Apr+is%3Aopen+T01) |
 | T02 | [A shared change of rhythm](theories/current/shared-rhythm.md) | An independently assigned pair where the earlier rhythm predicts the change before either new call | Unclaimed · [check PRs](https://github.com/DenisSergeevitch/whales2human/pulls?q=is%3Apr+is%3Aopen+T02) |
 | T03 | [Where a call ends](theories/current/endings.md) | An independently annotated recording that separates a real ending from an annotation boundary | Unclaimed · [check PRs](https://github.com/DenisSergeevitch/whales2human/pulls?q=is%3Apr+is%3Aopen+T03) |
+| T-69 | [Equal delays between starts](theories/failed/equal-delay.md) · exact rule retired | Identify both wearers across the entire sequence on new recordings | @laruss · [#69](https://github.com/DenisSergeevitch/whales2human/pull/69) |
 
 Before a PR merges, the draft PR is the live ownership record. Put the track ID at the start of its title. Two contributors may deliberately test the same claim independently. Link the related work and say how the samples differ.
 
@@ -38,3 +39,4 @@ Add one dated row per PR. Use the actual PR link and owner. Preserve earlier row
 | Date | ID | Owner | PR | Prediction or change | Evidence and comparison | Decision and next step | Sources |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-20 | [Agent workflow](.agents/skills/autoresearch/SKILL.md) | @DenisSergeevitch | Direct maintainer update | Bundle autoresearch and replace the soft cover | The starter delegates scientific decisions and one PR to the contributor's agent. The lossless cover has two image pixels per display pixel. | No finding changed. The three research tracks remain open. | [S11](SOURCES.md#s11-cover), [S12](SOURCES.md#s12-autoresearch) |
+| 2026-12-20 | [T-69](theories/failed/equal-delay.md) | @laruss | [#69](https://github.com/DenisSergeevitch/whales2human/pull/69) | Does B wait as long after A as A waited after B? | B's own rhythm won on seven development and two May dates. May mean absolute error 1.379 s vs 2.472 s for equal delays over 56 returns. | Failed for marked starts. Pair identity remains inconclusive. Seek independent source labels for all four calls. | [S01](SOURCES.md#s01-dominica-dialogues), [S04](SOURCES.md#s04-may-recordings), [S69A](SOURCES.md#s69a-deployment-cross-check) |
