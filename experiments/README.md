@@ -1590,3 +1590,31 @@ groups, and mean control error minus actual error. Expect 465027 and
 201364 combinations at least as good as observed, then 168719 for the
 strict Gulf repeat. The three differences in metres give source-only
 minus observed, source-only minus grouped, and grouped minus observed.
+
+## Feeding buzz warning
+
+[T-304 evidence](../theories/failed/buzz-warning.md) ·
+[Plan](buzz-warning-plan.md) · [Code](buzz_warning.py) ·
+[S160W](../SOURCES.md#s160w-norway-2019-paired-tags) ·
+[S164F](../SOURCES.md#s164f-double-deployments).
+From the checkout root with Python 3.13.13 and curl, use an empty
+external directory. No manual annotation steps.
+
+```sh
+D=$(mktemp -d)
+f=Supplementary_data.Rdata
+curl -fsSL --retry 2 "https://raw.githubusercontent.com/PaulWens/sperm-whale-RL-v-Distance/0a36e4c7cccc514bf19796b3ae5f087bda9d4904/$f" -o "$D/$f"
+python3.13 -m venv "$D/env"
+P="$D/env/bin/python"
+"$P" -m pip install rdata==1.1.0 numpy==2.5.5 pandas==3.1.2 scipy==1.18.1 xarray==2026.12.0
+"$P" -I experiments/buzz_warning.py "$D/$f" --details
+```
+
+The script verifies SHA-256. Expect two time-class warnings from rdata
+as it returns numeric epoch seconds. Check 203/678 vs 256/836 changes,
+Brier .17972053 → .18082901 and 967/999 rotations at least as good.
+Omit `--details` for summaries alone. The optional CSV after the summary
+gives pair, recipient and donor, one-based mtab rows of the decision
+and donor minute, seconds since that minute ended, zero-based recipient
+block, flag, outcome, three subset indicators and probabilities before
+and after the warning. A flagged non-event is a worsened prediction.

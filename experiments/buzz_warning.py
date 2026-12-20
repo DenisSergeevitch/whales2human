@@ -74,6 +74,7 @@ def collect(tags):
                                  lag_s=(t - ta[j - 1]) / 1000, block=i // 15,
                                  flag=int(za[j - 2]), event=int(y), x=x,
                                  baseline=baseb[hb].all() and basea[ha].all(),
+                                 steady=(abs(np.diff(db[hb], n=2)) < 30).all(),
                                  no_recent=not yb[-3:].any()))
                 counts["used"] += 1
             print(b, len(tb), dict(counts))
@@ -117,6 +118,11 @@ def report(label, f):
     best = np.clip(-(w @ (err * step)) / denom, 0, 1) if denom else 0
     print(f"  Brier {old:.8f} -> {new:.8f}, saving {old-new:+.8f}, "
           f"hindsight fraction {best:.6f}, saving {old-w @ (err+best*step).pow(2):.8f}")
+    if label in set(f.pair):
+        # Post-result diagnostic. Each row sees each flag in its block equally often.
+        freq = f.groupby(["B", "block"]).flag.transform("mean")
+        gain = err**2 - (err + .05 * (1 - f.p))**2
+        print(f"  always {old - w @ gain:.8f}, exact shift {old - w @ (freq * gain):.8f}")
     return w
 
 
@@ -154,6 +160,7 @@ def main():
         report("omit " + pair, f[f.pair != pair])
     report("baseline", f[f.baseline])
     report("no recent B mark", f[f.no_recent])
+    report("steady history", f[f.steady])
     timing(f, report("all", f))
     if args.details:
         print(f.drop(columns="x").to_csv(index=False), end="")
