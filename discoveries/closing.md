@@ -37,6 +37,8 @@ At the same click number, take up to three similar calls from the same date and 
 
 The Pacific comparison shrinks to **86.3% versus 70.8%** when all 28 matched dates count equally. Nine dates favored the forecast, eighteen tied and one favored the peers. No separate Galápagos call met the matching conditions. The raw fraction includes many calls that were short enough to succeed at click nine regardless of their gaps.
 
+An exploratory [sensitivity sweep](../experiments/closing-sensitivity.md) varied the trigger threshold (60–200 ms), the starting click (9–12) and the allowance (0–4) one at a time on the same eligible calls. In the Pacific the matched advantage stayed positive for thresholds 60–150 ms, all four starting clicks and allowances 0–3, and vanished at 200 ms (16/17 vs 16.00 expected, 53 calls on 9 matched dates). The launch settings are therefore not special within that range; an allowance of zero, ending on the long gap, gave the strongest relative gap (82/129 vs 14.33 expected). Those rows reuse the same calls and do not confirm the rule on new encounters.
+
 We can forecast how the annotation ends. Consistent rules for cutting a recording into calls could help generate the result. A tenth of a second is a useful threshold to test. We have no evidence for a strict biological boundary or a word meaning “finished.”
 
 [Run this from original tables](../experiments/README.md#start-with-one-file) · [Why the exact prediction failed](../theories/failed/one-click-left.md) · [Test the boundary](../theories/current/endings.md)

@@ -375,6 +375,18 @@ in seconds, baseline and updated quick probabilities, and Brier
 saving. Audio rows give recording, row pair, minimum within-series
 and maximum between-series correlations. Remote sheets have no header.
 
+## Ending sensitivity sweep
+
+[Plan and results](closing-sensitivity.md) · [analysis](closing_sensitivity.py) · [independent check](closing_sensitivity_check.py) · [saved grid](closing-sensitivity.csv).
+Use the [S01 dialogues](#start-with-one-file) and the [S02 Pacific table](#other-recordings) already described above; no new inputs. Standard library only, Python 3.11+.
+
+```sh
+python3 -I experiments/closing_sensitivity.py --dominica "$D/S01/sperm-whale-dialogues.csv" --pacific "$D/S02/pacific_coda_data.csv" --csv experiments/closing-sensitivity.csv
+python3 -I experiments/closing_sensitivity_check.py --dominica "$D/S01/sperm-whale-dialogues.csv" --pacific "$D/S02/pacific_coda_data.csv"
+```
+
+Expect the launch counts 74 issued / 71 hits / 52 of 54 matched in Dominica and 285 / 268 / 123 of 129 in Pacific, then 34 saved grid rows matching the independent recount. See the [results](closing-sensitivity.md) for the threshold, starting-click and allowance tables.
+
 ## Contributions
 
 When reporting a discrepancy, give the source release, command, environment, observed value and comparison. Include the failing case in your PR. Preserve the public launch result when proposing a correction and link the two records in [LOG.md](../LOG.md).
