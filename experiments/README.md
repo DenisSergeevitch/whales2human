@@ -93,6 +93,35 @@ python3 -I experiments/fourth.py
 
 The four Caribbean groups give **51/107 versus 34/1,293**, with **48/99 versus 12 expected** after matching. The summary replay does not regenerate the original pairings or the reassignment of clicks hidden by overlap. Use [the selection rules](../discoveries/fourth-click.md) and [sources](../SOURCES.md) to challenge those steps.
 
+## Net turns after a change in pulse spacing
+
+[T-60](../theories/failed/net-turn.md) · [Plan and decision log](net-turn-plan.md) · [Replay](net_turn.py). Run from the repository root. We used Python 3.12.14, NumPy 2.4.6 and SciPy 1.15.3. The script verifies all selected files against [inputs.sha256](inputs.sha256). No annotation edits are needed.
+
+Use the [Assayag et al. table](../SOURCES.md#s60a-retagged-dominica-annotations) and the eight [Jacobs et al. v2](../SOURCES.md#s06-depth-and-posture) files below. If you already have W02, add only the CSV and `sw16_103aprh10.mat`. Download individual files from [Mendeley Data](https://data.mendeley.com/datasets/msvscjgtfp/2) into `$D/S06` or use the optional archive commands (about 3 GB).
+
+```sh
+D="$HOME/whales2human-inputs"
+mkdir -p "$D/retagged" "$D/S06"
+curl -fLsS https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv -o "$D/retagged/dswp-2014-2016-retagged-maor-2025.csv"
+
+# Optional if downloading individual files
+curl -fLsS https://data.mendeley.com/public-api/zip/msvscjgtfp/download/2 -o "$D/jacobs.zip"
+for tag in 14_106a 14_114b 14_119a 15_061b 15_078a 15_085a 15_090a 16_103a; do
+    unzip -jn "$D/jacobs.zip" "*/sw${tag}prh10.mat" -d "$D/S06"
+done
+
+python3.12 -m venv "$D/net-turn-env"
+"$D/net-turn-env/bin/python" -m pip install numpy==2.4.6 scipy==1.15.3
+"$D/net-turn-env/bin/python" -I experiments/net_turn.py "$D" --events
+"$D/net-turn-env/bin/python" -I experiments/net_turn.py "$D" --events --transfer
+```
+
+The first run scores 641 cases across seven dates. Expect date-mean squared error **36.939183 → 36.904578** deg² (shifted 36.653015). The second trains on all seven and scores 26 cases on 12 April 2016. Expect **25.840262 → 26.033344** (shifted 27.091361). The best single omission, row 3224, saves 0.6082%.
+
+`--events` lists all misses as well as wins. Columns give tag, previous and current CSV rows (header = 1), issue tick in tenths of a second, change flag, pre-onset angle, other-tag match flag, observed angle, three predictions and both primary squared errors. The source assignments are inherited. The angle and all forecasts are reconstructed.
+
+As an independent arithmetic check, a separate calculation used integer nanosecond timestamps, a scan of competing marks, haversine angles and augmented least squares in original units. For each training set, append a row per slope with only that feature set to its training population SD times √10 and response zero. Leave the intercept unpenalized. It recovered all 667 pairs, issue ticks and flags, and agreed with observations and predictions within 0.00000001°. This checks reproducibility on the same data.
+
 ## Contributions
 
 When reporting a discrepancy, give the source release, command, environment, observed value and comparison. Include the failing case in your PR. Preserve the public launch result when proposing a correction and link the two records in [LOG.md](../LOG.md).
