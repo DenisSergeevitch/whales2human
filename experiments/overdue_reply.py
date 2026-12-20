@@ -1,0 +1,309 @@
+"""T-48. Predict a repeat in second two from a missing entry in second one."""
+import argparse
+import csv
+import hashlib
+import random
+from collections import Counter, defaultdict
+from dataclasses import dataclass
+from itertools import accumulate, combinations
+from pathlib import Path
+
+import numpy as np
+import soundfile as sf
+import xlrd
+from scipy.special import expit
+from scipy.signal import find_peaks
+
+HERE = Path(__file__).resolve().parent
+DEV = dict(zip("106a 114b 119a 061b 078a 085a 090a".split(),
+               "2014-04-16 2014-04-24 2014-04-29 2015-03-02 2015-03-19 2015-03-26 2015-03-31".split()))
+RATE = 60000
+HASH = {name: h for file in ("inputs.sha256", "overdue-audio.sha256")
+        for h, name in (s.split() for s in (HERE/file).read_text().splitlines())}
+
+
+def checked(root, name):
+    path = root/name
+    with path.open("rb") as f:
+        if hashlib.file_digest(f, "sha256").hexdigest() != HASH[name]:
+            raise ValueError(f"Different input: {name}")
+    return path
+
+
+@dataclass(frozen=True)
+class Call:
+    row: int
+    role: str
+    clicks: tuple
+
+    @property
+    def t(self):
+        return self.clicks[0]
+
+
+def read_tables(root):
+    """Return day/tag/clip -> calls. Source row 1 is always the header."""
+    tables = defaultdict(list)
+    wearers = defaultdict(list)
+    dates = {tag[:3]: day for tag, day in DEV.items()}
+    with checked(root, "S01/sperm-whale-dialogues.csv").open(encoding="utf-8-sig", newline="") as f:
+        for i, r in enumerate(csv.DictReader(f), 2):
+            tag = r["REC"][2:6]
+            if tag[:3] not in dates:
+                continue
+            day = dates[tag[:3]]
+            role = {"1": "B", "2": "A"}.get(r["Whale"], "other")
+            gaps = tuple(float(r[f"ICI{k}"]) for k in range(1, int(r["nClicks"])))
+            if role == "B":
+                wearers[day, len(gaps)].append((tag, r["REC"], i, gaps))
+            if tag in DEV:
+                times = tuple(accumulate(gaps, initial=float(r["TsTo"])))
+                tables[day, tag, r["REC"]].append(Call(i, role, times))
+    for name in sorted(HASH):
+        if not name.startswith("S04/") or not name.endswith(".xls"):
+            continue
+        path = checked(root, name)
+        tag = path.stem[2:6]
+        day = "2018-05-23" if tag == "143a" else "2018-05-20"
+        sheet = xlrd.open_workbook(str(path)).sheet_by_index(0)
+        for i in range(1, sheet.nrows):
+            values = sheet.row_values(i)
+            role = {0: "A", 1: "B", "": "unknown"}[values[1]]
+            times = tuple(float(v) for v in values[4:] if v != "")
+            tables[day, tag, path.stem].append(Call(i+1, role, times))
+            if role == "B":
+                wearers[day, len(times)-1].append((tag, path.stem, i+1, np.diff(times)))
+    disputed = set()
+    for group in wearers.values():
+        for (tag, clip, i, u), (other, rec, j, v) in combinations(group, 2):
+            if tag != other and all(abs(a-b) < .002 for a, b in zip(u, v)):
+                disputed.update(((clip, i), (rec, j)))
+    return tables, disputed
+
+
+@dataclass
+class Trial:
+    day: str
+    clip: str
+    cue: int
+    last_a: int
+    last_b: int
+    entries: tuple
+    target: int
+    x: tuple
+    missing: bool
+    active: bool
+    sound: tuple
+
+    @property
+    def y(self):
+        return int(self.target != 0)
+
+
+def read_sound(root, clip):
+    path = checked(root, f"S04/{clip}.flac")
+    raw, rate = sf.read(path)
+    if rate != RATE or raw.ndim != 1 or len(raw) != sf.info(path).frames:
+        raise ValueError(f"Check recording {clip}")
+    return np.abs(raw)
+
+
+def coverage(wav, start, stop):
+    if start < 0 or stop*RATE >= len(wav):
+        return False
+    zeros = wav[int(start*RATE):round(stop*RATE)+1] == 0
+    edges = np.flatnonzero(np.diff(np.r_[False, zeros, False]))
+    return not np.any(edges[1::2]-edges[::2] >= RATE//100)
+
+
+def level(wav, times):
+    positions = np.rint(np.asarray(times)*RATE).astype(int)
+    return np.median([wav[max(0, i-120):i+121].max() for i in positions])
+
+
+def triple(peaks):
+    # Test every possible middle peak for both an earlier and a later neighbor.
+    lo, hi = 1500, 24000
+    left = peaks.searchsorted(peaks-lo, side="right") > peaks.searchsorted(peaks-hi)
+    right = peaks.searchsorted(peaks+hi, side="right") > peaks.searchsorted(peaks+lo)
+    return bool((left & right).any())
+
+
+def listen(wav, t, prev_b, a_times, b_times):
+    """Post-selection checks only. Do not use sound flags to fit or predict."""
+    ref = level(wav, prev_b.clicks)
+    ratio = level(wav, a_times) / ref if ref else float("inf")
+    start = round(t*RATE)
+    segment = wav[start:start+RATE+1]
+    peaks, _ = find_peaks(segment, height=ref/8)
+    for click in a_times:
+        peaks = peaks[abs(peaks-round((click-t)*RATE)) > 180]
+    flags = [triple(peaks[segment[peaks] >= ref/k]) for k in (4, 2, 8)]
+    shared = any(abs(a-b) <= .002 for a in a_times for b in b_times)
+    return (ref, ratio, shared, *flags)
+
+
+def extract(root, tables, disputed, panel, details):
+    trials, counts = [], Counter()
+    if panel == "dev":
+        tags = set(DEV)
+    else:
+        tags = {"140b", "143a"} if panel == "May" else {"140a"}
+    for (day, tag, clip), rows in sorted(tables.items()):
+        if tag not in tags:
+            continue
+        rows = sorted(rows, key=lambda r: (r.t, r.row))
+        counts.update(clips=1, codas=len(rows), clicks=sum(len(r.clicks) for r in rows))
+        if any(r.role == "unknown" for r in rows):
+            counts.update(unlabeled_clips=1, unlabeled=len(rows))
+            continue
+        if clip in {"sw140b_Coda_27", "sw143a_Coda_8"}:
+            counts.update(disputed_clips=1, disputed_rows=len(rows))
+            continue
+        wav = None if panel == "dev" else read_sound(root, clip)
+        counts["disputed_B"] += sum((clip, r.row) in disputed for r in rows)
+        for cue in rows:
+            if cue.role != "A":
+                continue
+            counts["A"] += 1
+            t = cue.t
+            past = [r for r in rows if t-8 <= r.t < t]
+            first = [r for r in rows if t <= r.t <= t+1]
+            a = [r for r in past if r.role == "A"]
+            b = [r for r in past if r.role == "B"]
+            entries = [r for r in first if r.role == "B"]
+            prefix = [v for v in cue.clicks if v <= t+1]
+            if not a or not b:
+                reason = "history"
+            elif len(prefix) < 2:
+                reason = "short"
+            elif any(r.role == "other" for r in past+first):
+                reason = "third"
+            elif any(r.role == "A" and r != cue for r in first):
+                reason = "already"
+            elif any((clip, r.row) in disputed for r in b+entries):
+                reason = "disputed"
+            elif any(t <= v <= t+1 for r in b for v in r.clicks):
+                reason = "B_overlap"
+            elif any(t <= v <= t+1 for r in a for v in r.clicks):
+                reason = "A_overlap"
+            else:
+                reason = None
+            if reason:
+                counts[reason] += 1
+                if details:
+                    print("skip", clip, cue.row, reason)
+                continue
+            last_a, last_b = a[-1], b[-1]
+            prompt = any(last_a.t <= r.t <= last_a.t+1 for r in b)
+            x = (np.log(t-last_a.t), np.log(t-last_b.t), len(a), len(b),
+                 len(prefix), prefix[-1]-t, prompt)
+            b_times = [v for r in entries for v in r.clicks if v <= t+1]
+            active = any(v >= t+.8 for v in b_times)
+            # No later observations are used to construct either forecast.
+            if wav is None and rows[-1].t < t+2:
+                reason = "edge"
+            elif wav is not None and not coverage(wav, min(last_a.t, last_b.t), t+2):
+                reason = "signal_gap"
+            if reason:
+                counts[reason] += 1
+                if details:
+                    print("unscored", clip, cue.row, reason)
+                continue
+            sound = () if wav is None else listen(wav, t, last_b, prefix, b_times)
+            target = next((r.row for r in rows if r.role == "A" and t+1 < r.t <= t+2), 0)
+            trials.append(Trial(day, clip, cue.row, last_a.row, last_b.row,
+                                tuple(r.row for r in entries), target, x, not entries, active, sound))
+    reasons = ("history", "short", "third", "already", "disputed", "B_overlap",
+               "A_overlap", "edge", "signal_gap")
+    assert counts["A"] == len(trials)+sum(counts[k] for k in reasons)
+    assert len({(e.clip, e.target) for e in trials if e.target}) == sum(e.y for e in trials)
+    print(panel, dict(counts), "scored", len(trials))
+    return trials
+
+
+def design(data):
+    return np.array([(*e.x, e.missing) for e in data], dtype=float)
+
+
+def fit(data):
+    x = design(data)
+    mu, sd = x.mean(0), x.std(0)
+    sd[sd < 1e-12] = 1
+    z = np.column_stack((np.ones(len(x)), (x-mu)/sd))
+    y = np.array([e.y for e in data])
+    models = []
+    for features in (z[:, :-1], z):
+        beta = np.zeros(features.shape[1])
+        penalty = np.diag([0]+[5]*(len(beta)-1))
+        for _ in range(60):
+            p = expit(features @ beta)
+            gradient = features.T @ (p-y) + penalty @ beta
+            hessian = (features.T * (p*(1-p))) @ features + penalty
+            if np.max(abs(gradient)) < 1e-9:
+                break
+            beta -= np.linalg.solve(hessian, gradient)
+        else:
+            raise ArithmeticError("Fit did not converge")
+        models.append(beta)
+    return mu, sd, *models
+
+
+def predict(model, data, flag=None):
+    mu, sd, base, plus = model
+    x = design(data)
+    if flag is not None:
+        x[:, -1] = flag
+    z = np.column_stack((np.ones(len(x)), (x-mu)/sd))
+    return np.column_stack((expit(z[:, :-1] @ base), expit(z @ plus)))
+
+
+def report(label, data, probabilities):
+    if not data:
+        print(label, "no cases")
+        return
+    y = np.array([e.y for e in data])
+    missing = np.array([e.missing for e in data])
+    errors = (probabilities-y[:, None])**2
+    weights = np.zeros(len(data))
+    days = np.array([e.day for e in data])
+    for day in np.unique(days):
+        mask = days == day
+        weights[mask] = 1/mask.sum()
+    base, plus = weights @ errors / weights.sum()
+    misses = ((probabilities >= .5) != y[:, None]).sum(0)
+    print(f"{label} n={len(y)} missing={y[missing].sum()}/{missing.sum()} "
+          f"entered={y[~missing].sum()}/{(~missing).sum()} "
+          f"Brier={base:.7f}->{plus:.7f} gain={base-plus:+.7f} misses={misses.tolist()}")
+    return base-plus
+
+
+def show(data, probabilities):
+    print("clip cue last_A last_B B_entries A_repeat prior_prompt active P0 P1 "
+          "B_level A/B shared pulse_1/4 pulse_1/2 pulse_1/8")
+    for e, (base, plus) in zip(data, probabilities):
+        entries = ",".join(map(str, e.entries)) or "-"
+        print(e.clip, e.cue, e.last_a, e.last_b, entries, e.target, int(e.x[-1]),
+              int(e.active), f"{base:.9f} {plus:.9f}",
+              " ".join(f"{v:.5f}" if i < 2 else str(int(v)) for i, v in enumerate(e.sound)))
+
+
+def subset(name, data, probabilities, keep):
+    mask = [keep(e) for e in data]
+    report(name, [e for e, selected in zip(data, mask) if selected], probabilities[mask])
+
+
+def development(data):
+    predictions = np.zeros((len(data), 2))
+    for day in sorted({e.day for e in data}):
+        test = [e for e in data if e.day == day]
+        model = fit([e for e in data if e.day != day])
+        p = predict(model, test)
+        predictions[[e.day == day for e in data]] = p
+        report(day, test, p)
+        print("training slope", round(model[-1][-1], 7))
+    report("development", data, predictions)
+    show(data, predictions)
+    model = fit(data)
+    print("frozen slope", round(model[-1][-1], 7))
+    return model
