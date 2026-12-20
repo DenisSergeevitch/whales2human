@@ -6,8 +6,9 @@
 [W03](../../discoveries/paired-starts.md) cannot be repeated on those dates at all: its
 regular-opening requirement is met by 6 of 810 calls, which leaves **0 opportunities**.
 
-This retires the general reading of W03's "two voices change together" for this annotation
-table. It does not overturn W03's three examples or their timing bound.
+This leaves the general reading of W03's "two voices change together" unestablished: it holds on
+the development recordings, where it rests on two deployments, and not on the six later dates.
+W03's three examples and their timing bound are not overturned.
 
 ## What was tested
 
@@ -53,9 +54,9 @@ pairs in one segment between the same two roles, less than 16 s apart.
 primary result is **not supported**: the difference is +1.0 pp with a tail of 0.546, above
 the 0.5 line set in the plan. The 95% interval from resampling whole deployment days is
 −5.0 to +5.4 pp, and a plain two-proportion interval is −5.2 to +7.2 pp; leaving each day
-out in turn gives −1.3 to +2.1 pp. The sample therefore
-rules out a convergence larger than about 5 to 7 pp, which is the size seen on the
-development dates and far below the 3 of 4 in W03's selected pairs.
+out in turn gives −1.3 to +2.1 pp. The later dates therefore cannot confirm the
+development-date size (+6.8 pp): it sits at the edge of both intervals. The rate is far below
+the 3 of 4 in W03's selected pairs.
 
 By deployment day, close against far, both split five:
 
@@ -102,6 +103,32 @@ and would not survive a correction for them. A separate permutation null gives 0
 0.033 rather than 0.018. And a shared bout is not excluded: closeness marks a tight exchange,
 and a tight exchange may be one in which split fives are the usual form. A forecast made
 before the second voice enters would settle it; that is still [T02](../current/shared-rhythm.md).
+
+Exact tests on the same counts, with the six duplicate views kept, give p = 0.030 here
+(9/63 against 3/85), p = 0.037 when the earlier voice's previous call was also not a split
+five (7/51 against 2/68), p = 0.28 on the development dates, and p = 0.029 with both samples
+pooled (24/254 against 25/489). In 6 of the 9 close cases the earlier voice's call opened
+fast, with its fifth click under half a second after the first; the close/far contrast is
+there with and without those calls.
+
+## Checks added after scoring
+
+These were not in the plan. They ask whether the null on the later dates depends on the
+eligibility rule or on the split-five definition. They keep the six duplicate views, so the
+counts are 81 close and 103 far.
+
+| Check | Later dates | Development dates |
+| --- | --- | --- |
+| Both split five, as planned | 4/81 vs 4/103 | 24/237 vs 17/474 |
+| No condition on the previous calls | 4/97 vs 4/127 | 28/286 vs 19/598 |
+| Previous call within 60 s, end condition dropped | 4/82 vs 4/107 | 24/253 vs 17/516 |
+| Same click count in both calls | 61/81 (75.3%) vs 79/103 (76.7%) | 146/237 (61.6%) vs 290/474 (61.2%) |
+| Gaps agree within 20 ms, any form | 22/81 (27.2%) vs 28/103 (27.2%) | 7/237 (3.0%) vs 11/474 (2.3%) |
+
+On the later dates close pairs are no more alike by any of the three measures. On the
+development dates the extra split-five pairs belong to that one category; click counts and
+gaps are no more alike in close pairs there either. Without the two deployments sw061b and
+sw085a the development contrast is 1/87 against 3/145.
 
 ## The timing bound on the later dates
 
