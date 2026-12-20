@@ -1,0 +1,43 @@
+# T-48 · Development decision before opening the May scores
+
+The [original test](overdue-reply-plan.md) is unchanged. At 5fc2cc9 there
+were only three second-two repeats on 235 scored S01 opportunities
+(2/116 missing, 1/119 entered). Leave-day-out Brier 0.0109941 → 0.0111008,
+all three missed by both models. The standardized training slope is +0.0346641.
+The median of all 957 within-excerpt gaps between successive role-2 starts
+on the primary instruments is 4.2677 s. May clip lengths, counts, within-row
+ordering and annotation bounds have been checked. No May repeat scores,
+pulse checks or inter-call distributions viewed.
+
+## Secondary test
+
+One change in outcome: model the entire wait over the same time scale
+as the eight-second history, without searching for a better binary cutoff.
+From t+1 measure seconds until the next A start, capped at t+8 (seven seconds
+at risk). An absent mark in a fully covered window scores seven. Require
+coverage to t+8 for *both* short and long waits, including the same S01
+excerpt-edge proxy to t+8. Use identical features, flags and folds. Ridge
+on seconds, summed squared residuals plus five times squared standardized
+slopes, free intercept. Clip predictions to [0,7]. Predict shorter waits
+after a missing B start. Compare equal-date mean absolute error in seconds
+and the same frozen-model rotation control. Report the uncapped-event subset
+as a selection diagnostic. Same external dates as the original forecast.
+
+With >=20 opportunities, >=5 per flag value overall and both values each day,
+a nonnegative fitted flag slope, less than 0.10 s gain, or a loss on either
+day defeats this secondary forecast. Otherwise require the original
+sensitivity and rotation guards. Less support or failed guards means
+inconclusive. This development-motivated extension cannot rescue the first test.
+
+## Transfer checks
+
+Show whether A was still clicking in the last 200 ms of the first second,
+as well as the original B activity control. For positive pulse controls
+separate cases with at least three available unmasked B clicks in-window
+from all B starts. Compare level ratios and inspect suspected hidden replies
+using independent peak times. For outcome quality report how many marked
+repeats have three clicks in the sound above one quarter of the initiating
+call's median peak, with ±2 ms tolerance and excluding marks within 3 ms
+of B. This is a check on marked events only. The same predeclared 25–400 ms
+triple rule tests unlabelled pulses. Record any disagreement. Use a second
+implementation for both outcomes and scores before claiming a result.
