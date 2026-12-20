@@ -11,12 +11,14 @@ These are open questions. Each page proposes a test. No result has been counted 
 | [T-49 · Drawing level](convergence.md) | Synchronized tag pairs with both tempos and evidence separating the caller’s movement from the recipient’s. |
 | [T02 · Split openings](split-switch.md) | Test both cue types on independent paired tags. The two split trials came from one recording and the movement check was inconclusive. |
 | [T-37 · Entry and movement](entry-motion.md) | Independent clocks, movement and background noise at the start of a wearer series. |
+| [T-39 · Fourth click and turns](fourth-turn.md) | New paired tags with strong and weak accelerations at similar opening durations. |
 | [T-58 · Spectrum and the next voice](spectral-entry.md) | A new pair with both roles measured and independently assigned spectral categories. |
 | [T-126 · Codas and first clicks](coda-sonar.md) | Uncut audio with time origins and separately identified whales. |
 | [T-129 · Overlap without roles](role-free.md) | Independent assignment before comparing observed and rotated starts. |
 | [T-158 · Same or different caller](partner-switch.md) | Compare replies to similar openings from two independently localized senders for the same recipient. |
 | [T-176 · Alternating voices](alternating-voices.md) | Check whether pulse intervals distinguish repeated callers on independently localized pairs, with two receiver views. |
 | [T03 · May waveform audit](may-boundaries.md) | A search missed a marked continuation. Test recovery on independently localized calls. |
+| [T-71 · Voice marker](voice-marker.md) | Pulse intervals measured from raw tag audio of new deployments, to check who made each call before any listener test. |
 | [T-246 Buzz endings](buzz-ends.md) | New simultaneous tags with measured arrivals and enough matched endings in both directions. |
 | [T-387 Third gap transfer](gap-transfer.md) | All 24 cue assignments preserved the four April gains. Seek more independently localized turns per recording. |
 
