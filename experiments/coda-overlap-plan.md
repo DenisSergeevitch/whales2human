@@ -46,5 +46,5 @@ For each A coda with onset `a0`, end `a1`, length `d = a1 − a0`, count B onset
 No threshold, window or null will be changed after scoring. Any later variant is labelled post hoc.
 
 ```sh
-python3 -I experiments/overlap.py "$D/S01/sperm-whale-dialogues.csv"
+python3 -I experiments/coda_overlap.py "$D/S01/sperm-whale-dialogues.csv"
 ```

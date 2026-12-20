@@ -2,7 +2,7 @@
 
 **While whale A is clicking a coda, whale B starts its own coda about 1.8 times as often as the two whales' own rhythms predict.** B does not wait for A to finish. Starts are just as common in the coda-length before A begins, and *less* common in the coda-length after A ends. When B does start, the timing does not depend on how long A's coda lasts. This is closer to two voices starting at the same time (chorusing) than to listening and then replying.
 
-[Plan, frozen before scoring](../../experiments/overlap-plan.md) · [scorer](../../experiments/overlap.py) · [post hoc challenges](../../experiments/overlap_posthoc.py) · [S01 dialogues](../../SOURCES.md#s01-dominica-dialogues) · related work: [Schulz et al. 2008](../../SOURCES.md#s13-schulz-overlap)
+[Plan, frozen before scoring](../../experiments/coda-overlap-plan.md) · [scorer](../../experiments/coda_overlap.py) · [post hoc challenges](../../experiments/coda_overlap_posthoc.py) · [S01 dialogues](../../SOURCES.md#s01-dominica-dialogues) · related work: [Schulz et al. 2008](../../SOURCES.md#s13-schulz-overlap)
 
 ## What we measured
 
@@ -93,8 +93,8 @@ If the excess holds when the voices are separated by sound path, the chorus expl
 ## Reproduce
 
 ```sh
-python3 -I experiments/overlap.py "$D/S01/sperm-whale-dialogues.csv"          # frozen rule, about 10 s
-python3 -I experiments/overlap_posthoc.py "$D/S01/sperm-whale-dialogues.csv"  # post hoc filter and local nulls, about 20 s
+python3 -I experiments/coda_overlap.py "$D/S01/sperm-whale-dialogues.csv"          # frozen rule, about 10 s
+python3 -I experiments/coda_overlap_posthoc.py "$D/S01/sperm-whale-dialogues.csv"  # post hoc filter and local nulls, about 20 s
 ```
 
 **Correction after the plan.** The plan's year rule ("1xx = 2014") mislabelled four later tags (100, 115, 133, 134) as 2014. The scorer now treats only tags 106, 114 and 119 as 2014. This changes the printed dates only. The split between development and later dates, and every count, are unchanged.

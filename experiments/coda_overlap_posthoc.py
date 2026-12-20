@@ -1,18 +1,18 @@
-"""Post hoc challenges to the overlap result (written after seeing overlap.py output).
+"""Post hoc challenges to the overlap result (written after seeing coda_overlap.py output).
 
 1. Drop near-duplicates: any B coda starting within 100 ms of an A coda, or with the
    same click count and every ICI within 30 ms of an overlapping A coda.
 2. Local null: shift B's whole train by a uniform offset in [-S, -2] or [2, S] seconds
    (S = 10 and 30), without wrapping, keeping only A codas whose windows stay inside
    the recording span. Preserves B's rhythm and the local activity bout.
-Usage: python3 -I experiments/overlap_posthoc.py path/to/sperm-whale-dialogues.csv
+Usage: python3 -I experiments/coda_overlap_posthoc.py path/to/sperm-whale-dialogues.csv
 """
 import random
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-import overlap as ov  # noqa: E402
+import coda_overlap as ov  # noqa: E402
 
 
 def near_duplicate(b, a_codas):

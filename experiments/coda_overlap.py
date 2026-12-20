@@ -1,7 +1,7 @@
 """NEW. Does another whale start a coda while one is still clicking?
 
-Implements experiments/overlap-plan.md. Standard library only.
-Usage: python3 -I experiments/overlap.py path/to/sperm-whale-dialogues.csv
+Implements experiments/coda-overlap-plan.md. Standard library only.
+Usage: python3 -I experiments/coda_overlap.py path/to/sperm-whale-dialogues.csv
 """
 import csv
 from bisect import bisect_left, bisect_right
