@@ -71,3 +71,19 @@ Use that strict end tick for the prior-steadying screen. Compare issue ticks for
 spacing. Count other annotated starts in [tick − 30 s, tick]. Use population
 scaling and all training rows with equal weight. For each placebo shift the
 entire feature window and outcome, retaining the actual call label and cohort.
+
+## Development decision before transfer
+
+At 8c76e47 the date-mean MSE rose from 0.005501423 to 0.005536691 on
+182 forecasts. Retire this improvement claim on development. The second
+calculation agreed on every forecast but caught a window indexing error
+in the prior-steadying subset. The first script compared the two histories
+*before the placebo*, giving +0.3049% on 88. Compare the strict placebo
+outcome with its immediate history as planned (87, −1.4247%). This changes
+neither model. Spacing before coverage puts one additional excluded 106a
+event under spacing rather than coverage. Keep that order.
+
+The 125 cases on 061b include two conspicuously large targets (178, 360).
+Keep both. As sensitivity checks report mean absolute error on the same
+predictions, then refit excluding 061b altogether, including for transfer.
+These checks cannot replace the registered MSE or change the transfer gates.
