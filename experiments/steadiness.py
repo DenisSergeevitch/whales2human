@@ -83,8 +83,11 @@ def openings(calls, count):
             count["focal_or_disputed"] += 1
             continue
         p = c.gaps[:4]
-        if len(p) < 4 or min(p) < Decimal(".01") or sum(p) > 1:
-            count["no_prefix"] += 1
+        if len(p) < 4:
+            count["under_five"] += 1
+            continue
+        if min(p) < Decimal(".01") or sum(p) > 1:
+            count["short_gap" if min(p) < Decimal(".01") else "late_fifth"] += 1
             continue
         lo = bisect_left(times, c.start - Decimal(".25"))
         hi = bisect_right(times, c.start + 1)
@@ -189,21 +192,27 @@ def score(groups, transfer, details):
             print(tag, "no forecasts")
             continue
         scores = []
-        for shift in (60, 61, 0):
-            y, base, _ = fit(train, test, shift, False)
-            _, cue, slope = fit(train, test, shift, True)
-            scores.extend((mse(y, base), mse(y, cue)))
+        for shift in (60, 61):
+            before, b, _ = fit(train, test, shift, False)
+            _, c, _ = fit(train, test, shift, True)
+            scores.extend((mse(before, b), mse(before, c)))
+        y, base, _ = fit(train, test, 0, False)
+        _, cue, slope = fit(train, test, 0, True)
+        scores.extend((mse(y, base), mse(y, cue)))
         # Strict placebo ends one tick before ceil(onset). Compare its
         # target with the immediately preceding five seconds of motion.
         keep = [w[61][1] >= w[61][0][6] for _, _, w in test]
         if any(keep):
             stable.append((mse(y[keep], base[keep]), mse(y[keep], cue[keep])))
         if tag != "061b":
-            refit.append([mse(y, fit(reduced, test, 0, flag)[1]) for flag in (False, True)])
+            _, b, _ = fit(reduced, test, 0, False)
+            _, c, reduced_slope = fit(reduced, test, 0, True)
+            refit.append((mse(y, b), mse(y, c)))
+            print(f"{tag} without 061b fast_coef={reduced_slope:.8f}")
         carry = [w[0][0][6] for _, _, w in test]
         losses.append([*scores, mse(y, carry)])
         eb, ec = abs(y-np.maximum(0, base)), abs(y-np.maximum(0, cue))
-        absolute.append((eb.mean(), ec.mean()))
+        absolute.append((eb.mean(), ec.mean(), abs(y-carry).mean()))
         verdict = np.where(ec > eb, "worse", np.where(ec < eb, "better", "tie"))
         print(f"{tag} n={len(y)} worse={sum(ec > eb)} ties={sum(ec == eb)} no_prior_fall={sum(keep)} "
               f"fast_coef={slope:.8f} base={scores[4]:.9f} cue={scores[5]:.9f} "
@@ -220,10 +229,13 @@ def score(groups, transfer, details):
     print(f"placebo gain 60 ticks={gain(pre,pre_cue):+.4f}% 61 ticks={gain(strict,strict_cue):+.4f}%")
     if stable:
         print(f"no prior fall ({len(stable)} dates) gain={gain(*np.mean(stable, axis=0)):+.4f}%")
-    for label, scores in [("MAE", absolute), ("MSE without 061b", refit)]:
-        if scores:
-            b, c = np.mean(scores, axis=0)
-            print(f"{label} base={b:.9f} cue={c:.9f} gain={gain(b,c):+.4f}%")
+    else:
+        print("no prior fall: no cases")
+    b, c, last = np.mean(absolute, axis=0)
+    print(f"MAE base={b:.9f} cue={c:.9f} carry={last:.9f} gain={gain(b,c):+.4f}%")
+    if refit:
+        b, c = np.mean(refit, axis=0)
+        print(f"MSE without 061b base={b:.9f} cue={c:.9f} gain={gain(b,c):+.4f}%")
     null = np.mean(nulls, axis=0)
     print(f"shifted MSE={null.mean():.9f}, as good or better={sum(null <= cue+1e-14)}/1000")
     if len(losses) > 1:
