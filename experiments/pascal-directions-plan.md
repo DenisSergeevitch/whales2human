@@ -218,3 +218,16 @@ zero and shifts ±.25 and ±.50 s relative to this fitted offset.
 Also compare to actual B return times on the three scored files
 using the same tolerance and decoys. Count distinct hits rather
 than assigning identities. No selection or change to the forecast.
+
+## Attribution check after the clock fit
+
+Fitted offsets of +7.5, +9.5 and +7.5 ms put 405/415 second-minute
+Pm marks on an energy peak vs 88 with zero offset. On the third
+file the earlier −.25 s first-minute control changed by one (44
+then 45) after changing the arithmetic from direct differences to
+search insertion at the tolerance boundary. Check using integers.
+Only 105/182 distinct returns had a Pm time within 3 ms after
+correction. As a retrospective challenge require both the last
+A cue and the B return to have a corrected match. Then require
+every mark in the two histories as well. Count the same checks
+at the four decoy shifts. Do not assign a species from the match.

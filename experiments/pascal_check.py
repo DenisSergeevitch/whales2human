@@ -16,14 +16,28 @@ from .pascal_directions import energy, filtered
 SHA = "4722f87af5fb01470adfab5a3a988a8ac84a95f44df38029fee2d720b0698386"
 
 
-def align(events, x):
+def align(events, x, rows):
     power, bg = energy(x)
     locs = np.flatnonzero(power == maximum_filter1d(power, 385))
     locs = locs[(locs > 24800) & (locs < len(x)-800)]
     times = locs[power[locs] >= 18*bg[locs//24000]] / 96000
-    marks = [q for q in events if 1 <= q < 59]
-    print("marks", len(marks), *(sum(np.any(abs(times-q-offset) <= .003) for q in marks)
-                                  for offset in (0, -.5, -.25, .25, .5)))
+    def count(query, pool):
+        i = np.searchsorted(pool, query-.003)
+        j = np.searchsorted(pool, query+.003, side="right")
+        return int(sum(j > i))
+
+    train = np.array([q for q in events if 1 <= q < 59])
+    test = np.array([q for q in events if 61 <= q < 117])
+    offsets = (0, -.5, -.25, .25, .5)
+    print("marks", len(train), *(count(train+o, times) for o in offsets))
+    fit = max(np.arange(-1000, 1001)/2000,
+              key=lambda v: (count(train+v, times), -abs(v), -v))
+    print("offset", fit, count(train+fit, times), "test", len(test),
+          count(test, times), *(count(test+fit+o, times) for o in offsets))
+    targets = np.unique([r[-1][0] for r in rows])/96000
+    pool = np.sort(events)
+    print("B returns", len(targets), count(targets, pool),
+          *(count(targets-fit-o, pool) for o in offsets))
 
 
 def native(f, idx):
@@ -97,9 +111,9 @@ def main(root, log):
             continue
         with (root/n).open("rb") as stream:
             assert hashlib.file_digest(stream, "sha256").hexdigest() == sha
-        raw, rate = sf.read(root/n, frames=61*288000)
+        raw, rate = sf.read(root/n)
         x, _ = filtered(raw, rate)
-        align(events, x)
+        align(events, x, cases[n])
         del raw, x, _
         answer = recheck(root/n, cases[n])
         if answer is not None:
