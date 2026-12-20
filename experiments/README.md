@@ -165,6 +165,18 @@ Offsets are witness minus primary, measured at latest A and estimated
 from B history. Expect 32 development and 25 transfer cases, transfer
 MAE 45.340 → 45.955 ms, rotation tail .691. The optional reset changes
 coverage, leaving the same scored cases.
+## Ornaments
+
+[T-115](../theories/current/ornament-chorus.md) needs the [S01](../SOURCES.md#s01-dominica-dialogues) dialogue CSV from [Start with one file](#start-with-one-file) and the authors' ornament labels from the same revision. The labels are a Python pickle. The script never unpickles it: it walks the opcodes with `pickletools` and accepts only a flat list of small integers. Standard library, Python 3.9 or newer.
+
+```sh
+mkdir -p "$D/S01/sharma-code"
+curl -fLsS https://raw.githubusercontent.com/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/ornaments.p -o "$D/S01/sharma-code/ornaments.p"
+python3 -I experiments/ornament.py "$D/S01/sperm-whale-dialogues.csv" "$D/S01/sharma-code/ornaments.p"
+python3 -I experiments/ornament.py "$D/S01/sperm-whale-dialogues.csv" "$D/S01/sharma-code/ornaments.p" --posthoc
+```
+
+[Plan and amendment](ornament-plan.md). The first command reproduces the notebook's **93/57 and 1524/1461**, then gives the primary **78/150 vs 64.66 expected, MH OR 1.601, p 0.0160**, 1.320 without 2015-03-02, and the S1–S6 checks. `--rows` lists every ornamented case with its row number (header = row 1). The second gives the post hoc checks, including the date bootstrap **0.853 to 2.192**. The script takes about 10 s and 30 s. Permutation and bootstrap use fixed seeds. `--phase1` prints the feasibility counts examined before the plan was frozen. No manual decisions.
 
 ## Contributions
 
