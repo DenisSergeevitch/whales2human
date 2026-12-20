@@ -1,0 +1,7 @@
+# Does interval order help predict seven clicks?
+
+Exploratory T03 check, 2026-12-21. Written locally before scoring after reviewing W04 and counting available four-click prefixes per recorder. Use the pinned S01 dialogue CSV, original labels. Group by three-digit deployment day (13 day codes). Use the tag with most annotations per day, breaking ties alphabetically. Exclude every row sharing an exact onset on that tag, rows with fewer than four clicks and prefixes containing a gap below 15 ms or nonfinite. No filtering by final duration, speaker or later gaps.
+
+At click four predict an annotated count of at least seven. Both models use the same three natural log intervals. Baseline sorts each triple by value. Challenger preserves chronological order. Find the 25 nearest training examples by squared Euclidean distance, ties by S01 row number. Probability = (1 + hits) / 27. Use mean squared probability error (Brier), sorted minus ordered, averaged first within each date and then equally across dates.
+
+Leave one development date out at a time (106, 114, 119, 061, 078, 085, 090). Require mean gain at least 0.002 and wins on at least 5/7. Fit on all seven and score each remaining already-used date once. Require positive mean gain and wins on at least 4/6 there. Both checks must pass. Report each date, worst miss and sensitivity to omitting any one date from the mean. Do not tune. No inference about comprehension, causality or a pristine holdout.
