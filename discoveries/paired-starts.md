@@ -27,4 +27,8 @@ Within 250 ms, **3 of 4** pairs both changed to split fives. Farther apart, **0 
 
 The close exception was rows 1796/1797. Widen the boundary to 300 ms and the result becomes **3 of 8**. An unchanged pair starts just 250.6 ms apart. This is an exploratory association after hearing both starts. It does not predict whether the other whale will enter.
 
+## What later dates showed
+
+The six later dates in the same table have almost no regular openings (6 of 810 calls), so the rule above finds **0 opportunities** there. Without that eligibility condition, close pairs were two split fives on **4 of 79**, against **4 of 99** farther apart. These three examples are therefore not representative of close starts in general; see [F06](../theories/failed/paired-forms.md).
+
 [Sharma et al. dialogues](../SOURCES.md#s01-dominica-dialogues) · [Gubnitsky et al. May recordings](../SOURCES.md#s04-may-recordings) · [19 opportunities](../experiments/paired-starts.csv) · [Replay](../experiments/README.md#paired-starts) · [A harder prediction](../theories/current/shared-rhythm.md)

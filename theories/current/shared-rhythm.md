@@ -13,4 +13,8 @@ In [W03](../../discoveries/paired-starts.md), both voices sometimes began the ne
 
 **A decisive failure** would be that the paired forecast only helps after the second voice has started, or loses to the second caller's own clock on new dates. A success must survive plausible alternative source assignments and a different encounter.
 
+## Evidence so far
+
+[F06](../failed/paired-forms.md) scored the form of adjacent starts on the six later dates. Close pairs were two split fives on 4 of 79, against 4 of 99 farther apart, and the W03 eligibility rule has 0 opportunities there. A forecast made before the second voice enters has not been scored.
+
 [Inputs and credit](../../SOURCES.md) · [Log](../../LOG.md) · [Participation rules](../../AGENTS.md)

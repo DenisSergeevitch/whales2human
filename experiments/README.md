@@ -83,6 +83,24 @@ python3 -I experiments/paired_starts.py
 
 The script rotates outcomes cyclically within each recording, preserving their order. Expect **3/4 versus 0/15**, a mean of 0.98 among the four under rotation, and **3/8** at 300 ms. The rotation replay takes the acoustic analysis as input. A new interpretation of the tracks should preserve the original scoring alongside the proposed change.
 
+## Paired forms
+
+[F06](../theories/failed/paired-forms.md) asks whether two voices that start within 250 ms are both using the split-five form more often than two that start 250–1,500 ms apart. It uses W03's definitions and the same dialogue file as [Start with one file](#start-with-one-file). The [plan](paired-forms-plan.md) was committed before the six later dates were scored.
+
+```sh
+python3 -I experiments/paired_forms.py --dialogues "$D/S01/sperm-whale-dialogues.csv" --check experiments/paired-starts.csv --csv experiments/paired-forms.csv
+```
+
+`--check` requires the 13 Dominica rows of [paired-starts.csv](paired-starts.csv) to come back from the strict rule before anything else is printed. Expect, for the later dates, **178 eligible pairs** in 33 segments, 9 tags and 6 deployment days, **close 79, far 99**, both split five **4/79 against 4/99** with rotation tail **0.5461**, the later voice a split five 23/79 against 17/99, and **0** opportunities under the strict W03 rule. For the development dates, printed as exploratory context, expect **692** pairs, **24/229 against 17/463**, tail **0.0067**, and 13 strict opportunities. The derived [pairs](paired-forms.csv) carry the source row numbers and the decisions. The script uses only the standard library; it takes a few seconds.
+
+A [second implementation](paired_forms_recount.py), written separately, rebuilds the later-date pairs and compares them with the derived table.
+
+```sh
+python3 -I experiments/paired_forms_recount.py "$D/S01/sperm-whale-dialogues.csv" experiments/paired-forms.csv
+```
+
+Expect `same pairs as the derived table: True` and the same 4/79, 4/99, 9/61 and 3/81. It also prints a within-segment permutation null: about 0.54 for the primary outcome and about 0.03 for the secondary contrast.
+
 ## Fourth click
 
 [W04](../discoveries/fourth-click.md) comes with [counts by source and day](fourth-by-day.csv). Each row records the number of sharp and mild openings, the number in each group reaching seven, the matched subset and its reference. The reference is stored in sixths because a case can have one, two or three comparison calls. Divide the sum of `expected_sixths` by six.

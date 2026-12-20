@@ -13,6 +13,7 @@ import csv
 import hashlib
 import random
 from collections import Counter, defaultdict
+from math import sqrt
 from pathlib import Path
 
 HASH = "1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2"
@@ -248,8 +249,12 @@ def report(name, pairs, zero_lag, dropped, note):
           f"days with both: {sum(any(p['lag_ms'] <= 250 for p in pairs if p['day'] == d) and any(p['lag_ms'] > 250 for p in pairs if p['day'] == d) for d in days)}")
     print("  primary outcome, both new calls are split fives:")
     describe("all eligible pairs", pairs, "both_split")
+    _, far, hits_close, hits_far, difference = contrast(pairs, "both_split")
     low, high, used = day_bootstrap(pairs, "both_split", 250.0, BOOTSTRAP, 0)
     print(f"    day bootstrap 95% interval [{low:+.3f}, {high:+.3f}] from {used} draws")
+    rate_close, rate_far = hits_close / len(close), hits_far / len(far)
+    spread = sqrt(rate_close * (1 - rate_close) / len(close) + rate_far * (1 - rate_far) / len(far))
+    print(f"    plain two-proportion 95% interval [{difference - 1.96 * spread:+.3f}, {difference + 1.96 * spread:+.3f}]")
     print("    leave-one-day-out: " + ", ".join(f"{d} {v:+.3f}" for d, v in leave_one_day_out(pairs, "both_split", 250.0).items()))
     print("  secondary:")
     describe("1 later voice is a split five", pairs, "later_split")
@@ -282,7 +287,6 @@ def check_published(pairs, path):
     """The strict rule must return the Dominica rows of the published W03 table."""
     with path.open(newline="", encoding="utf-8") as stream:
         published = [r for r in csv.DictReader(stream) if r["recording"][:6] in DATES]
-    strict = {p["segment"]: p for p in pairs if p["previous_regular"]}
     by_rows = {(p["earlier"]["row"], p["later"]["row"]): p for p in pairs if p["previous_regular"]}
     missing, different = [], []
     for row in published:
