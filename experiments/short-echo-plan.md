@@ -110,3 +110,12 @@ against all other names at their own best training offsets and
 report any ties of the best alignment. This diagnostic can refine
 the likely clock. It cannot provide new confirmation using the same
 later segment. One release may have supplied the other's marks.
+
+## After path scoring
+
+16 primary histories, 4 positive and 0 long, no qualifying pairs
+in any. Inspect why the primary histories lack A. Print B’s three
+times, lag estimates and number of regular endings 100–1000 ms
+earlier, including stale paths. Check the first unscored second of
+the linked WAV and the archive row locators with raw maxima as a
+diagnostic only. Do not shift the training or test periods.
