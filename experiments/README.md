@@ -687,6 +687,61 @@ cosine, raw and filtered correlations. With --plant only, expect
 150/150 recovered and 19 scored cases in the first minute. No manual
 assignments. No measurements from injected signals enter the field test.
 
+## PASCAL directions
+
+[Plan](pascal-directions-plan.md) · [Results and controls](../theories/current/pascal-directions.md)
+· [S285P](../SOURCES.md#s285p-pascal-recordings) ·
+[S285A](../SOURCES.md#s285a-adrift-markers). Run from the repository root.
+Set D to an empty external directory. Tested with Python 3.14.8.
+The [manifest](pascal-files.sha256) lists station, filename,
+GCS object generation, bytes and SHA-256. No manual annotation.
+
+```sh
+mkdir -p "$D"
+base=https://storage.googleapis.com/noaa-passive-bioacoustic/swfsc/audio/pascal
+while read -r station name generation size sha; do
+  if ! test -f "$D/$name"; then
+    curl -fLsS --retry 2 "$base/swfsc-pascal_$station/audio/$name?generation=$generation" -o "$D/$name"
+  fi
+done < experiments/pascal-files.sha256
+curl -fLsS --retry 2 https://raw.githubusercontent.com/SAEL-SWFSC/Adrift/b2a26508f8e19e3606fb503770e9b51c05ca07d9/data/AllDetections_wGPS.csv -o "$D/AllDetections_wGPS.csv"
+python3 -m venv "$D/env"
+P="$D/env/bin/python"
+"$P" -m pip install numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0
+"$P" -I experiments/pascal_directions.py "$D" --dev --details > "$D/pilot.log"
+"$P" -I experiments/pascal_directions.py "$D" --details > "$D/test.log"
+"$P" -m experiments.pascal_check "$D" "$D/test.log" > "$D/check.log"
+```
+
+Pilot and test start with three synthetic checks (two stationary
+sources, delayed copy, two sources with common drift). Expect
+36, 0 and 7 scores. For each file see detector, history and
+exclusion counts followed by case rows where available, then a
+displaced-channel control. Case fields are zero-based index,
+strict flag and nine sample-index/lag pairs in 96 kHz units for
+A history, B history and B return. Loss columns are Last, A,
+opposite, B quarter-step, B trend and Shared, in microseconds.
+Expect 235 pilot and 182 test scores. Check log counts nominal
+markers by minute. For scored files `marks` gives the training
+denominator, zero offset and −.50, −.25, +.25, +.50 second controls.
+`offset` gives fitted seconds and train matches, then later denominator,
+zero, fitted and four shifts relative to fit. `matched` gives shift,
+B returns with a marker, A cue and B together, and all nine.
+Expect 41 pairs and 11 full histories on September 23.
+`native` gives confirmed pulses, distinct pulses, original and
+confirmed case counts and the corresponding Last and A errors.
+
+To audit selection independently, list the NOAA bucket
+`noaa-passive-bioacoustic` via the public GCS JSON API,
+prefix `swfsc/audio/pascal/`, paginating with nextPageToken.
+Use FLAC basenames under station prefixes ending in an underscore
+and station number, ignoring a trailing .1 before .flac.
+Read the final YYMMDDhhmmss or YYYYMMDD_hhmmss in UTC.
+Match Pm by integer PASCAL station suffix, using timestamps in
+[start, start + 60 s). Follow the [date and drift
+split](pascal-directions-plan.md#independent-observations).
+The listing can grow. Use the frozen generations for scoring.
+
 ## Bottom pressure test
 
 [Plan](bottom-pressure-plan.md) · [analysis](bottom_pressure.py) · [results](../theories/current/bottom-pressure.md).

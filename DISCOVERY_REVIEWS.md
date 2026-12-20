@@ -67,3 +67,5 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-20 in [PR #185](https://github.com/DenisSergeevitch/whales2human/pull/185). No discovery changed. [Two late peaks](theories/current/bahamas-echo.md) each fit two proposed paths in the Bahamas.*
 
 *Reviewed 2026-12-20 in [PR #188](https://github.com/DenisSergeevitch/whales2human/pull/188). No discovery changed. All 27 [recent pairs](theories/current/guadeloupe.md) off Guadeloupe reused an arrival.
+
+*Reviewed 2026-12-20 in [PR #285](https://github.com/DenisSergeevitch/whales2human/pull/285). No discovery changed. The [PASCAL direction forecast](theories/current/pascal-directions.md) had only three test dates and no direct-path or listener identification for W03.*

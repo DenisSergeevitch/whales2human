@@ -20,24 +20,35 @@ def align(events, x, rows):
     power, bg = energy(x)
     locs = np.flatnonzero(power == maximum_filter1d(power, 385))
     locs = locs[(locs > 24800) & (locs < len(x)-800)]
-    times = locs[power[locs] >= 18*bg[locs//24000]] / 96000
-    def count(query, pool):
-        i = np.searchsorted(pool, query-.003)
-        j = np.searchsorted(pool, query+.003, side="right")
-        return int(sum(j > i))
+    # A millisecond is 96,000 ticks. Sample and metadata clocks are exact
+    # integers here, including when a displacement lands on the boundary.
+    times = locs[power[locs] >= 18*bg[locs//24000]] * 1000
 
-    train = np.array([q for q in events if 1 <= q < 59])
-    test = np.array([q for q in events if 61 <= q < 117])
-    offsets = (0, -.5, -.25, .25, .5)
-    print("marks", len(train), *(count(train+o, times) for o in offsets))
-    fit = max(np.arange(-1000, 1001)/2000,
-              key=lambda v: (count(train+v, times), -abs(v), -v))
-    print("offset", fit, count(train+fit, times), "test", len(test),
-          count(test, times), *(count(test+fit+o, times) for o in offsets))
-    targets = np.unique([r[-1][0] for r in rows])/96000
-    pool = np.sort(events)
-    print("B returns", len(targets), count(targets, pool),
-          *(count(targets-fit-o, pool) for o in offsets))
+    def matches(query, pool):
+        i = np.searchsorted(pool, query-288000)
+        j = np.searchsorted(pool, query+288000, side="right")
+        return j > i
+
+    train = np.array([round(q*96e6) for q in events if 1 <= q < 59])
+    test = np.array([round(q*96e6) for q in events if 61 <= q < 117])
+    offsets = (0, -48000000, -24000000, 24000000, 48000000)
+    print("marks", len(train), *(sum(matches(train+o, times)) for o in offsets))
+    fit = max(range(-48000000, 48000001, 48000),
+              key=lambda v: (sum(matches(train+v, times)), -abs(v), -v))
+    print("offset", fit/96e6, sum(matches(train+fit, times)), "test", len(test),
+          sum(matches(test, times)), *(sum(matches(test+fit+o, times)) for o in offsets))
+    pool = np.sort([round(t*96e6) for t in events])
+    idx = np.array([[i*1000 for i, _ in row] for row in rows])
+    assert len(set(idx[:, -1])) == len(idx)
+    print("literal returns", len(rows), sum(matches(idx[:, -1], pool)))
+    for offset in offsets:
+        ok = matches(idx, pool+fit+offset)
+        pair = ok[:, 3] & ok[:, 8]
+        print("matched", offset/96e6, sum(ok[:, 8]), sum(pair), sum(ok.all(axis=1)))
+        if not offset and any(pair):
+            lag = np.array([[v for _, v in row] for row in rows])[pair]
+            delta = lag[:, 8]-lag[:, 7]
+            print("pair errors", np.mean(abs(delta)), np.mean(abs(delta-(lag[:, 3]-lag[:, 2])/4)))
 
 
 def native(f, idx):
