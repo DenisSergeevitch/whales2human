@@ -140,11 +140,9 @@ def clean_clan(value):
     return MISSING_CLAN if value in NA_VALUES else value
 
 
-def ici_values(row, maximum=None):
+def ici_values(row):
     keys = [k for k in row if k.startswith("ICI")]
     keys.sort(key=lambda k: int(k[3:]))
-    if maximum is not None:
-        keys = keys[:maximum]
     gaps = [float(row[k] or 0) for k in keys]
     while gaps and gaps[-1] == 0:
         gaps.pop()
@@ -428,57 +426,6 @@ def cholesky_solve_multi(matrix, columns):
     raise ArithmeticError(f"could not solve categorical design: {last_error}")
 
 
-def categorical_sse_multi(ys, factors, weights):
-    """Weighted residual sums of squares for additive categorical factors.
-
-    `factors` is a row sequence of tuples. Only normal equations are formed;
-    each row has at most one nonzero dummy per factor, so the construction is sparse.
-    """
-    if not ys:
-        raise ValueError("no outcomes")
-    nrows = len(factors)
-    nfac = len(factors[0])
-    levels = []
-    maps = []
-    offsets = []
-    offset = 1
-    for f in range(nfac):
-        lev = sorted({row[f] for row in factors})
-        levels.append(lev)
-        maps.append({v: i for i, v in enumerate(lev)})
-        offsets.append(offset)
-        offset += max(0, len(lev) - 1)
-    p = offset
-    active = []
-    for row in factors:
-        cols = [0]
-        for f, value in enumerate(row):
-            index = maps[f][value]
-            if index:
-                cols.append(offsets[f] + index - 1)
-        active.append(cols)
-    a = [[0.0] * p for _ in range(p)]
-    cs = [[0.0] * p for _ in ys]
-    yty = [0.0] * len(ys)
-    for i, cols in enumerate(active):
-        w = weights[i]
-        for x in cols:
-            for z in cols:
-                a[x][z] += w
-            for m, y in enumerate(ys):
-                cs[m][x] += w * y[i]
-        for m, y in enumerate(ys):
-            yty[m] += w * y[i] * y[i]
-    betas = cholesky_solve_multi(a, cs)
-    out = []
-    for beta, c, total in zip(betas, cs, yty):
-        sse = total - sum(b * cc for b, cc in zip(beta, c))
-        if sse < 0 and sse > -1e-8 * max(1.0, total):
-            sse = 0.0
-        out.append(max(0.0, sse))
-    return out
-
-
 def one_factor_sse_multi(ys, values, weights):
     """Exact weighted residual sum of squares for a single categorical factor."""
     totals = defaultdict(float)
@@ -559,7 +506,6 @@ def model_sse(stats, outcomes, weights, clans, batches, model):
         return one_factor_sse_multi(outcomes, batches, weights)
     else:
         raise ValueError(model)
-    return categorical_sse_multi(outcomes, factors, weights)
 
 
 def decomposition_from_sse(sse_full, sse_clan, sse_batch):
