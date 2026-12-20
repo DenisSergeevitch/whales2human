@@ -113,6 +113,9 @@ class Tag:
         valid = ok.copy()
         valid[:-lag] &= ok[lag:]
         valid[-lag:] = False
+        step = np.einsum("nji,njk->nik", R[:-1], R[1:])
+        self.rate = np.full(len(p), np.nan)  # deg/s within each 1/fs step (pre_coda_second.py)
+        self.rate[:-1] = np.degrees(np.arccos(np.clip((np.trace(step, axis1=1, axis2=2) - 1) / 2, -1, 1))) * fs
         self._finish(omega, valid)
 
     @classmethod
@@ -120,6 +123,7 @@ class Tag:
         """For synthetic checks: a tag built from given depth and reorientation speed."""
         self = cls.__new__(cls)
         self.fs, self.depth = float(fs), np.asarray(depth, float)
+        self.rate = None
         self._finish(np.asarray(omega, float), np.isfinite(omega))
         return self
 
@@ -167,19 +171,23 @@ def count(times, t0, t1, left_closed):
 
 # ---------------------------------------------------------------- codas
 
-def read_codas(root, stage):
+def read_codas(root, stage, only=None):
+    """Codas and bouts per tag. `only` picks S01 tags by name instead of by stage."""
     path = root / S01[0]
     check(path, S01[1])
     out = defaultdict(lambda: {"wearer": [], "other": [], "recs": defaultdict(list)})
     with path.open(encoding="utf-8-sig", newline="") as f:
         for row_no, r in enumerate(csv.DictReader(f), start=2):
             tag = r["REC"][:6]
-            if tag not in TAGS or TAGS[tag][0] != stage or TAGS[tag][4] != "S01":
+            if only is not None:
+                if tag not in only:
+                    continue
+            elif tag not in TAGS or TAGS[tag][0] != stage or TAGS[tag][4] != "S01":
                 continue
             t, dur = float(r["TsTo"]), float(r["Duration"])
             out[tag]["wearer" if r["Whale"] == "1" else "other"].append((t, dur, row_no))
             out[tag]["recs"][r["REC"]].append((t, dur))
-    if stage == "later":
+    if stage == "later" and only is None:
         path = root / S14[0]
         check(path, S14[1])
         with path.open(encoding="utf-8-sig", newline="") as f:
