@@ -24,7 +24,7 @@ HOURS = 3.0
 DATES = [f"2000-01-0{k}" for k in range(1, 8)]
 
 
-def world(kind, seed):
+def world(kind, seed, effect=0.4):
     rng = np.random.default_rng(seed)
     T = HOURS * 3600
     bouts, t = [], 300.0
@@ -42,9 +42,10 @@ def world(kind, seed):
     moves = [x for x in np.cumsum(rng.exponential(1 / 0.01, 400)) if x < T - 20]
     moves += [x for a, b in bouts for x in a + np.cumsum(rng.exponential(1 / 0.03, 30)) if x < b]
     if kind == "cue":
-        moves += [c + rng.uniform(0.5, 5) for c in other if rng.random() < 0.4]
+        moves += [c + rng.uniform(0.5, 5) for c in other if rng.random() < effect]
     if kind == "reaction":
-        other += [m + rng.uniform(0.5, 5) for m in moves if in_bout(m) and rng.random() < 0.4]
+        added = [m + rng.uniform(0.5, 5) for m in moves if in_bout(m) and rng.random() < effect]
+        other += [x for x in added if in_bout(x)]  # annotation only covers bouts
     # moves closer than 3.5 s merge, as the onset rule requires 3 s below threshold
     moves = np.sort(moves)
     kept = [moves[0]]
@@ -65,23 +66,27 @@ def world(kind, seed):
 
 
 def verdict(out):
-    def ok(excess, p, fc):
-        g, pos, n, drop = fc
-        return excess > 0 and p <= 0.05 and g > 0 and pos >= 5 and drop > 0
-    return (ok(out["after"], out["p_after"], out["forward"]),
-            ok(out["before"], out["p_before"], out["reverse"]))
+    return L.decide(out)
 
 
 if __name__ == "__main__":
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--reps", type=int, default=1, help="independent seed sets per world")
+    ap.add_argument("--effect", type=float, default=0.4, help="coupling probability in cue and reaction")
+    a = ap.parse_args()
     expected = {"none": (False, False), "cue": (True, False), "reaction": (False, True)}
     for kind in ("none", "cue", "reaction"):
-        items = []
-        for k, date in enumerate(DATES):
-            tag, d = world(kind, 1000 * (1 + list(expected).index(kind)) + k)
-            items.append((f"syn{k}", date, tag, d))
-        out = L.run(items, quiet=True)
-        hc, hr = verdict(out)
-        print(f"{kind:9s} anchors {out['anchors']:5d}  excess before {out['before']:+.4f} (p {out['p_before']:.4f})"
-              f"  after {out['after']:+.4f} (p {out['p_after']:.4f})  forward gain {out['forward'][0]:+.2f}"
-              f" ({out['forward'][1]}/7)  reverse gain {out['reverse'][0]:+.2f} ({out['reverse'][1]}/7)"
-              f"  -> H_C {hc}, H_R {hr}  {'as expected' if (hc, hr) == expected[kind] else 'UNEXPECTED'}")
+        for rep in range(a.reps):
+            items = []
+            for k, date in enumerate(DATES):
+                seed = 1000 * (1 + list(expected).index(kind)) + k + 100000 * rep
+                tag, d = world(kind, seed, a.effect)
+                items.append((f"syn{k}", date, tag, d))
+            out = L.run(items, quiet=True)
+            hc, hr = verdict(out)
+            print(f"{kind:9s} rep {rep} anchors {out['anchors']:5d}  excess before {out['before']:+.4f}"
+                  f"  after {out['after']:+.4f}  index {out['index']:+.4f} (p+ {out['p_index_pos']:.4f},"
+                  f" p- {out['p_index_neg']:.4f})  forward gain {out['forward'][0]:+.2f} (p {out['forward'][4]:.3f})"
+                  f"  reverse gain {out['reverse'][0]:+.2f} (p {out['reverse'][4]:.3f})  -> H_C {hc}, H_R {hr}"
+                  f"  {'as expected' if (hc, hr) == expected[kind] else 'UNEXPECTED'}")

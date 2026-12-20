@@ -204,25 +204,39 @@ def read_codas(root, stage):
                     end = max(end, t + dur)
                 last = t
             bouts.append((start, end))
-        d["bouts"] = sorted(bouts)
+        merged = []
+        for b0, b1 in sorted(bouts):
+            if merged and b0 <= merged[-1][1]:
+                merged[-1] = (merged[-1][0], max(merged[-1][1], b1))
+            else:
+                merged.append((b0, b1))
+        d["bouts"] = merged
     return out
 
 
 # ---------------------------------------------------------------- analysis 1
 
-def lead_lag(tag, anchors, moves):
-    """Observed and jitter-expected move onsets before and after each anchor."""
+def lead_lag(tag, anchors, moves, bouts):
+    """Observed and jitter-expected move onsets before and after each anchor.
+
+    The jittered anchor stays inside the anchor's own coda bout, so the null keeps
+    the exchange context and only breaks timing within it."""
     rows = []
     offsets = np.arange(-J, J + JSTEP / 2, JSTEP)
+    starts = np.array([b[0] for b in bouts])
     for c in anchors:
         if not tag.submerged(c - W, c + W):
             continue
+        k_b = int(np.searchsorted(starts, c, "right")) - 1
+        b0, b1 = bouts[k_b]
+        if not b0 <= c <= b1:
+            raise ValueError(f"anchor {c} outside its bout")
         before = count(moves, c - W, c, True)
         after = count(moves, c, c + W, False)
         eb, ea, k = 0.0, 0.0, 0
         for u in offsets:
             x = c + u
-            if tag.submerged(x - W, x + W):
+            if b0 <= x <= b1 and tag.submerged(x - W, x + W):
                 eb += count(moves, x - W, x, True)
                 ea += count(moves, x, x + W, False)
                 k += 1
@@ -265,14 +279,14 @@ def grid_rows(tag, d, moves):
                 "dz": dz,
                 "own30": count(wearer, t - 30, t, False),
                 "oth30": count(other, t - 30, t, False),
-                "cue": int(count(other, t - FRESH, t, False) > 0),
-                "y_move": int(count(moves, t, t + W, False) > 0),
+                "cue": count(other, t - FRESH, t, False),
+                "y_move": count(moves, t, t + W, False),
                 # reverse
                 "r_since": math.log1p(min(since_other, 30.0)),
-                "own5": int(count(wearer, t - FRESH, t, False) > 0),
+                "own5": count(wearer, t - FRESH, t, False),
                 "om30": tag.mean_omega(t - 30, t),
-                "move": int(count(moves, t - FRESH, t, False) > 0),
-                "y_coda": int(count(other, t, t + W, False) > 0),
+                "move": count(moves, t - FRESH, t, False),
+                "y_coda": count(other, t, t + W, False),
             })
     return rows
 
@@ -281,17 +295,19 @@ FORWARD = (["f_om5", "f_om30", "f_since", "depth", "dz", "own30", "oth30"], "cue
 REVERSE = (["r_since", "oth30", "own30", "own5", "om30", "depth", "dz"], "move", "y_coda")
 
 
-def fit_logistic(X, y):
+def fit_poisson(X, y):
+    """Ridge-penalized Poisson regression with log link, standardized features."""
     mu, sd = X.mean(0), X.std(0)
     sd[sd == 0] = 1
     Z = np.column_stack([np.ones(len(X)), (X - mu) / sd])
     beta = np.zeros(Z.shape[1])
+    beta[0] = math.log(max(y.mean(), 1e-6))
     pen = np.full(Z.shape[1], RIDGE)
     pen[0] = 0
     for _ in range(100):
-        p = 1 / (1 + np.exp(-Z @ beta))
-        g = Z.T @ (p - y) + pen * beta
-        H = (Z * (p * (1 - p))[:, None]).T @ Z + np.diag(pen)
+        lam = np.exp(np.clip(Z @ beta, -30, 30))
+        g = Z.T @ (lam - y) + pen * beta
+        H = (Z * lam[:, None]).T @ Z + np.diag(pen)
         step = np.linalg.solve(H, g)
         beta -= step
         if np.abs(step).max() < 1e-10:
@@ -299,15 +315,16 @@ def fit_logistic(X, y):
     return mu, sd, beta
 
 
-def log_loss_bits(model, X, y):
+def loss_bits(model, X, y):
+    """Negative Poisson log-likelihood per grid second, in bits (log y! dropped, it cancels)."""
     mu, sd, beta = model
     Z = np.column_stack([np.ones(len(X)), (X - mu) / sd])
-    p = np.clip(1 / (1 + np.exp(-Z @ beta)), 1e-9, 1 - 1e-9)
-    return -(y * np.log2(p) + (1 - y) * np.log2(1 - p))
+    lam = np.exp(np.clip(Z @ beta, -30, 30))
+    return (lam - y * np.log(np.maximum(lam, 1e-12))) / math.log(2)
 
 
 def forecast(by_date, spec, fit_dates=None):
-    """Leave-one-date-out log-loss gain (bits per grid second) from adding the test variable.
+    """Leave-one-date-out Poisson loss gain (bits per grid second) from adding the test variable.
 
     With fit_dates given, fit once on those dates and score every date in by_date."""
     base, test, outcome = spec
@@ -324,9 +341,9 @@ def forecast(by_date, spec, fit_dates=None):
         Xb_te = np.array([[r[k] for k in base] for r in held], float)
         Xf_tr = np.column_stack([Xb_tr, [r[test] for r in train]])
         Xf_te = np.column_stack([Xb_te, [r[test] for r in held]])
-        lb = log_loss_bits(fit_logistic(Xb_tr, y_tr), Xb_te, y_te)
-        lf = log_loss_bits(fit_logistic(Xf_tr, y_tr), Xf_te, y_te)
-        out[date] = (len(held), int(y_te.sum()), int(sum(r[test] for r in held)), lb.mean(), lf.mean())
+        lb = loss_bits(fit_poisson(Xb_tr, y_tr), Xb_te, y_te)
+        lf = loss_bits(fit_poisson(Xf_tr, y_tr), Xf_te, y_te)
+        out[date] = (len(held), int(y_te.sum()), int(sum(r[test] > 0 for r in held)), lb.mean(), lf.mean())
     return out
 
 
@@ -348,7 +365,7 @@ def run(items, exclude_own=None, fresh_anchors=None, details=False, quiet=False)
         anchors = [c[0] for c in d["other"]]
         if fresh_anchors:
             anchors = [a for k, a in enumerate(anchors) if k == 0 or a - anchors[k - 1] > fresh_anchors]
-        rows = lead_lag(tag, anchors, moves)
+        rows = lead_lag(tag, anchors, moves, d["bouts"])
         per_date[date].extend(rows)
         grids[date].extend(grid_rows(tag, d, moves))
         say(f"{name}  {date}  {tag.sub.sum() / tag.fs / 3600:5.2f}  {len(moves):5d}  "
@@ -382,8 +399,11 @@ def run(items, exclude_own=None, fresh_anchors=None, details=False, quiet=False)
         say(f"Equal-date mean excess per anchor: before {out['before']:+.4f} (p={out['p_before']:.4f}, "
             f"{out['dates_before']}/{len(eb_d)} dates > 0), after {out['after']:+.4f} "
             f"(p={out['p_after']:.4f}, {out['dates_after']}/{len(ea_d)} dates > 0)")
-        say(f"Lead-lag index (after minus before): {np.mean(ll_d):+.4f}, "
-            f"sign-flip p for > 0 {sign_flip(ll_d):.4f}, for < 0 {sign_flip([-x for x in ll_d]):.4f}")
+        out.update(index=np.mean(ll_d), p_index_pos=sign_flip(ll_d), p_index_neg=sign_flip([-x for x in ll_d]),
+                   dates_index_pos=sum(x > 0 for x in ll_d))
+        say(f"Lead-lag index (excess after minus excess before): {out['index']:+.4f}, "
+            f"{out['dates_index_pos']}/{len(ll_d)} dates > 0, sign-flip p for > 0 {out['p_index_pos']:.4f}, "
+            f"for < 0 {out['p_index_neg']:.4f}")
 
     for key, label, spec in (
             ("forward", "Forward: other coda in last 5 s -> wearer move onset in next 10 s", FORWARD),
@@ -398,16 +418,30 @@ def run(items, exclude_own=None, fresh_anchors=None, details=False, quiet=False)
         if gains:
             g = np.array(gains)
             drop = np.delete(g, np.argmax(g)).mean() if len(g) > 1 else float("nan")
-            out[key] = (g.mean(), int((g > 0).sum()), len(g), drop)
+            out[key] = (g.mean(), int((g > 0).sum()), len(g), drop, sign_flip(g))
             say(f"Equal-date gain {g.mean():+.3f} mbit/s, positive on {int((g > 0).sum())}/{len(g)} dates, "
                 f"without the best date {drop:+.3f}, sign-flip p {sign_flip(g):.4f}")
 
+    if "index" in out and "forward" in out and "reverse" in out:
+        hc, hr = decide(out)
+        say(f"\nDecision (plan v2): H_C cue {'SUPPORTED' if hc else 'not supported'}; "
+            f"H_R reaction {'SUPPORTED' if hr else 'not supported'}")
     if details:
         say("\nPer-anchor rows (tag-clock seconds): date, onset, before, after")
         for date in sorted(per_date):
             for r in per_date[date]:
                 say(date, f"{r[0]:.3f}", r[1], r[2])
     return out
+
+
+def decide(out):
+    """Plan v2 rules. Each direction needs Analysis 1 and Analysis 2."""
+    def gain_ok(fc):
+        g, pos, n, drop, p = fc
+        return g > 0 and p <= 0.05 and drop > 0
+    hc = out["index"] > 0 and out["p_index_pos"] <= 0.05 and out["after"] > 0 and gain_ok(out["forward"])
+    hr = out["index"] < 0 and out["p_index_neg"] <= 0.05 and out["before"] > 0 and gain_ok(out["reverse"])
+    return hc, hr
 
 
 def main():

@@ -25,33 +25,34 @@ My expectation, from the earlier "already underway" cases, is H_R over H_C. I wi
 
 ## Analysis 1 · lead and lag around each heard coda (primary)
 
-For every other-whale coda onset c with the window [c − 10 s, c + 10 s] eligible, count move onsets in [c − 10, c) ("before") and (c, c + 10] ("after"). The null moves the anchor uniformly by u in [−60, 60] s on a 0.5 s grid, keeping only offsets whose window is eligible, and averages the same two counts. This keeps the slow context (dive phase, social bout) and breaks timing at the 10 s scale.
+For every other-whale coda onset c with the window [c − 10 s, c + 10 s] eligible, count move onsets in [c − 10, c) ("before") and (c, c + 10] ("after"). The null moves the anchor uniformly by u in [−60, 60] s on a 0.5 s grid, keeping only positions **inside the anchor's own coda bout** whose window is eligible, and averages the same two counts. This keeps the exchange context and breaks timing within it.
 
-- excess_before = observed before − jitter expectation. Positive supports H_R.
-- excess_after = observed after − jitter expectation. Positive is required for H_C.
-- Unit of inference: the recording **date**. Per-anchor excess is averaged within a date, then dates are weighted equally. One-sided exact p from flipping the sign of whole dates (2^n arrangements). Multiple tags on one date stay together.
+- excess_before = observed before − jitter expectation. excess_after likewise.
+- **Lead-lag index** = excess_after − excess_before per anchor. Positive means moves follow codas (H_C). Negative means codas follow moves (H_R).
+- Unit of inference: the recording **date**. Per-anchor values are averaged within a date, then dates are weighted equally. One-sided exact p from flipping the sign of whole dates (2^n arrangements). Multiple tags on one date stay together.
 
 ## Analysis 2 · forecasts in both directions (primary)
 
-On a 1 s grid inside bouts, from 5 s after the bout start to 10 s before its end, with [t − 30, t + 10] eligible. Logistic regression, standardized features, ridge penalty 1, fit on the other dates and scored on the held-out date. Score: mean log-loss in bits per grid second. Gain = baseline minus full, reported in millibits.
+On a 1 s grid inside bouts, from 5 s after the bout start to 10 s before its end, with [t − 30, t + 10] eligible. Poisson regression with log link, standardized features, ridge penalty 1, fit on the other dates and scored on the held-out date. Score: mean negative Poisson log-likelihood in bits per grid second. Gain = baseline minus full, reported in millibits.
 
-- **Forward (H_C).** Outcome: a move onset in (t, t + 10]. Baseline: mean ω over the last 5 s and over the 25 s before that, log time since the last move onset (cap 120 s), log depth, vertical speed over 5 s, wearer coda onsets and other coda onsets in the last 30 s. Added: any other-whale coda onset in (t − 5, t].
-- **Reverse (H_R).** Outcome: an other-whale coda onset in (t, t + 10]. Baseline: log time since the last other-whale coda (cap 30 s), other and wearer coda onsets in the last 30 s, any wearer coda onset in the last 5 s, mean ω over the last 30 s, log depth, vertical speed. Added: any move onset in (t − 5, t].
+- **Forward (H_C).** Outcome: the number of move onsets in (t, t + 10]. Baseline: mean ω over the last 5 s and over the 25 s before that, log time since the last move onset (cap 120 s), log depth, vertical speed over 5 s, wearer coda onsets and other coda onsets in the last 30 s. Added: the number of other-whale coda onsets in (t − 5, t].
+- **Reverse (H_R).** Outcome: the number of other-whale coda onsets in (t, t + 10]. Baseline: log time since the last other-whale coda (cap 30 s), other and wearer coda onsets in the last 30 s, wearer coda onsets in the last 5 s, mean ω over the last 30 s, log depth, vertical speed. Added: the number of move onsets in (t − 5, t].
 
 ## Decision rules on the seven development dates
 
-- **H_R supported** if excess_before > 0 with sign-flip p ≤ 0.05 **and** the reverse gain is positive on the equal-date mean, positive on at least 5 of the scorable dates, and still positive after removing the date with the largest gain.
-- **H_C supported** by the same two conditions with excess_after and the forward gain.
-- If one condition passes and the other fails, the direction is **inconclusive**. If neither passes, the direction is **not supported**. A raw count above the jitter expectation without the forecast gain is association only.
-- **Fail condition for my expectation.** H_R fails if excess_before ≤ 0 or its p > 0.05 or the reverse gain fails the rule.
+- **H_R supported** if the lead-lag index is negative with sign-flip p ≤ 0.05 and excess_before > 0, **and** the reverse gain is positive on the equal-date mean with sign-flip p ≤ 0.05 and stays positive after removing the date with the largest gain.
+- **H_C supported** by the mirror conditions: index positive with p ≤ 0.05, excess_after > 0, and the forward gain rule.
+- If one analysis passes and the other fails, that direction is **inconclusive**. If neither passes, it is **not supported**. A lead or lag without the forecast gain is association only.
+- **Fail condition for my expectation.** H_R fails if the index is not negative at p ≤ 0.05, or excess_before ≤ 0, or the reverse gain fails the rule.
+- **Power.** In the synthetic check, a coupling probability of 0.4 per event was detected in 7 of 8 replicate worlds and 0.15 in 2 of 6, with no false positive in 4 uncoupled worlds and no wrong direction in any. "Not supported" therefore excludes only strong coupling.
 
 ## Later dates, scored once after freezing
 
-Five later S01 dates with S06 files and a wearer (2015-04-01, 04-07, 04-10, 2016-04-24, 05-13), plus sw103a on 2016-04-12 from S14, six dates in all. These dates were used by [F04](../theories/failed/dive-state.md) and other PRs for other questions, so they are **not a pristine holdout**. They are untouched by this question and no setting will be chosen on them. Same statistics. A direction "transfers" if its excess has the same sign with p ≤ 0.05 and its forecast gain is positive on the equal-date mean and on at least two thirds of scorable dates. The later stage is run once, whatever the development result.
+Five later S01 dates with S06 files and a wearer (2015-04-01, 04-07, 04-10, 2016-04-24, 05-13), plus sw103a on 2016-04-12 from S14, six dates in all. These dates were used by [F04](../theories/failed/dive-state.md) and other PRs for other questions, so they are **not a pristine holdout**. They are untouched by this question and no setting will be chosen on them. Same statistics and the same rule as on development dates. A direction that passes there **transfers** only if it passes here too. The later stage is run once, whatever the development result.
 
 ## Checks and sensitivity (secondary, reported in full, cannot rescue a failed primary)
 
-1. Horizon 5 s and 20 s. 2. Jitter 30 s and 120 s. 3. Onset threshold 15 and 30°/s. 4. Drop moves from 2 s before to 2 s after each wearer coda (own calling or tag vibration). 5. Only anchors with no other-whale coda in the previous 10 s. 6. Leave out the date with the most anchors. 7. A synthetic positive control in which moves follow codas, and one in which codas follow moves, run through the same code before scoring ([lead_lag_synthetic.py](lead_lag_synthetic.py)). 8. Independent recount of the decisive per-date counts by a second implementation.
+1. Horizon 5 s and 20 s. 2. Jitter 30 s and 120 s. 3. Onset threshold 15 and 30°/s. 4. Drop moves from 2 s before to 2 s after each wearer coda (own calling or tag vibration). 5. Only anchors with no other-whale coda in the previous 10 s. 6. Leave out the date with the most anchors. 7. Synthetic worlds with no coupling, moves following codas, and codas following moves, run through the same code before scoring ([lead_lag_synthetic.py](lead_lag_synthetic.py), `--reps 4` and `--effect 0.15`). 8. Independent recount of the decisive per-date counts by a second implementation.
 
 ## Strongest rivals and what this cannot exclude
 
@@ -80,4 +81,9 @@ python -I experiments/lead_lag.py "$D" --stage later   # once, after the develop
 
 ## Changes after this commit
 
-None yet.
+**v2, before any scoring of real codas against movement.** [Plan v1](https://github.com/HiGal/whales2human/blob/7a28654/experiments/lead-lag-plan.md) failed its own synthetic control:
+
+- With ±60 s jitter over the whole record, a world with no coupling showed excess moves both before and after codas (+0.05 per anchor, p = 0.0078 for both), because moves are more common inside coda bouts and the jitter left them. Fix: keep the jittered anchor inside its own bout, and use the lead-lag index (after minus before), which a shared context cannot tilt.
+- A world where codas follow moves was missed by the reverse forecast (gain +1.03 mbit/s on 4 of 7 dates). "Any coda in the next 10 s" is nearly always true inside a bout, so the binary outcome saturates. Fix: Poisson counts for both outcomes and both added predictors, and a sign-flip p ≤ 0.05 for the gain instead of counting positive dates.
+
+After the change all three synthetic worlds came out as designed in 11 of 12 runs at coupling 0.4 (the miss was a reaction world at p = 0.055). No setting was tuned on whale data.
