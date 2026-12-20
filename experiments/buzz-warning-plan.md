@@ -61,3 +61,14 @@ No cutoff search. Next test needs new pairs and verified arrivals.
 Replay from root with the pinned S160W input and rdata stack used for
 [T-174](README.md#gulf-ascent-test). Run
 `python3 -I experiments/buzz_warning.py "$D/Supplementary_data.Rdata" --details`.
+
+## After scoring · why did 241 improve?
+
+Code 2dd1a46 gave .17972053 → .18082901, one improving pair (241),
+967/999 rotations at least as good. The planned warning failed. On
+the same rows, diagnose whether 241 simply needed higher probabilities.
+For each pair compare with raising every forecast and with the exact
+mean loss of the same block rotations (average losses, not predictions).
+Check the change was not already happening over the whole history by
+requiring all four available prior pace changes below 30. Keep models
+and scores frozen. These descriptive checks cannot reverse the verdict.
