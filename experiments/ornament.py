@@ -6,7 +6,7 @@ change in chorusing behavior from the following whale".
 Plan: experiments/ornament-plan.md. Standard library only.
 
 Usage:
-  python3 -I experiments/ornament.py DIALOGUES.csv ORNAMENTS.p [--phase1] [--rows]
+  python3 -I experiments/ornament.py DIALOGUES.csv ORNAMENTS.p [--phase1 | --posthoc] [--rows]
 
 ORNAMENTS.p is the authors' 0/1 list. It is never unpickled: the bytes are
 walked with pickletools and only a flat list of small integers is accepted.
@@ -94,11 +94,11 @@ def interrupt_states(block, t):
     return out
 
 
-def notebook_cases(rows, orn):
+def notebook_cases(rows, orn, all_controls=False):
     """Every scored coda: (index, ornamented?, changed?, end_credit_only?, pos_from_end)."""
     t = [r["t"] for r in rows]
     cases = []
-    for block in notebook_blocks(rows):
+    for bno, block in enumerate(notebook_blocks(rows)):
         conv = interrupt_states(block, t)
         if not block or t[block[-1]] - t[block[0]] == 0:
             continue
@@ -110,13 +110,14 @@ def notebook_cases(rows, orn):
                 group = 1
             else:
                 near = block[max(0, j - 4):min(len(conv) - 1, j + 4)]
-                if not near or max(orn[k] for k in near) != 0:
+                if not all_controls and (not near or max(orn[k] for k in near) != 0):
                     continue
                 group = 0
             other = any(conv[k] != conv[j] and rows[block[k]]["whale"] != rows[idx]["whale"]
                         for k in range(j + 1, min(len(conv) - 1, j + 5)))
             r = rows[idx]
             cases.append(dict(i=idx, row=r["row"], book=r["book"], tag=r["tag"],
+                              block=bno, whale=r["whale"],
                               day=r["day"], orn=group, change=int(flip or last),
                               flip=int(flip), last=int(last), other=int(other),
                               from_end=len(block) - 1 - j))
@@ -148,11 +149,11 @@ def stratum(x):
     return (x["book"], min(x["from_end"], 5))
 
 
-def mh_or(cases, outcome, labels=None):
+def mh_or(cases, outcome, labels=None, key=stratum):
     tab = defaultdict(lambda: [0, 0, 0, 0])
     for k, x in enumerate(cases):
         g = x["orn"] if labels is None else labels[k]
-        tab[stratum(x)][(0 if g else 2) + (0 if x[outcome] else 1)] += 1
+        tab[key(x)][(0 if g else 2) + (0 if x[outcome] else 1)] += 1
     num = den = 0.0
     for a, b, c, d in tab.values():
         n = a + b + c + d
@@ -269,6 +270,58 @@ def score(rows, orn, show_rows):
                   "flip", x["flip"], "other", x["other"], "last", x["last"])
 
 
+def posthoc(rows, orn):
+    """Amendment 1 checks, run after the primary score (post hoc)."""
+    cases = notebook_cases(rows, orn)
+    rng = random.Random(SEED + 1)
+    days = sorted({x["day"] for x in cases})
+    by_day = defaultdict(list)
+    for x in cases:
+        by_day[x["day"]].append(x)
+    boot = []
+    for _ in range(DRAWS):
+        pick = [x for d in (rng.choice(days) for _ in days) for x in by_day[d]]
+        boot.append(mh_or(pick, "flip"))
+    boot.sort()
+    lo, hi = boot[int(0.025 * DRAWS)], boot[int(0.975 * DRAWS) - 1]
+    print(f"PH1 date bootstrap of primary MH OR: {lo:.3f} to {hi:.3f}")
+
+    ph2 = mh_or(cases, "flip", key=lambda x: (x["block"], min(x["from_end"], 5)))
+    allc = notebook_cases(rows, orn, all_controls=True)
+    ph3 = mh_or(allc, "flip")
+    ph4 = mh_or(cases, "flip", key=lambda x: (x["book"], x["whale"], min(x["from_end"], 5)))
+    print(f"PH2 within-block strata OR {ph2:.3f}")
+    print(f"PH3 all other codas as controls: {sum(1 - x['orn'] for x in allc)} controls, OR {ph3:.3f}")
+    print(f"PH4 same caller strata OR {ph4:.3f}")
+
+    t = [r["t"] for r in rows]
+    same = diff = 0
+    for block in notebook_blocks(rows):
+        j = 0
+        while j < len(block) - 1:
+            if t[block[j + 1]] - t[block[j]] < 2:
+                if rows[block[j]]["whale"] == rows[block[j + 1]]["whale"]:
+                    same += 1
+                else:
+                    diff += 1
+                j += 2
+            else:
+                j += 1
+    print(f"PH5 greedy pairs: {diff} between different roles, {same} within one role")
+
+    up = down = 0
+    for d in days:
+        e, n = expected(by_day[d], "flip")
+        h = sum(x["flip"] for x in by_day[d] if x["orn"])
+        if n and h > e + 1e-9:
+            up += 1
+        elif n and h < e - 1e-9:
+            down += 1
+    print(f"PH6 dates above expected {up}, below {down}")
+    fragile = lo <= 1 or sum(v < 1.15 for v in (ph2, ph3, ph4)) >= 2
+    print("Interpretation:", "fragile" if fragile else "robust to these checks")
+
+
 def main(argv):
     if len(argv) < 3:
         raise SystemExit(__doc__)
@@ -277,6 +330,9 @@ def main(argv):
         raise SystemExit(f"{len(orn)} labels for {len(rows)} codas")
     if "--phase1" in argv:
         phase1(rows, orn)
+        return
+    if "--posthoc" in argv:
+        posthoc(rows, orn)
         return
     score(rows, orn, "--rows" in argv)
 

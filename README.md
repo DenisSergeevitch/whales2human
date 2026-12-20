@@ -38,7 +38,7 @@ Our first goal is to find a sound that predicts **what a second whale does next*
 
 [Try the calculations](experiments/) · [Read the failures and corrections](theories/failed/)
 
-*Reviewed 2026-12-20 in [PR #11](https://github.com/DenisSergeevitch/whales2human/pull/11). No discovery changed. The [overlap test](theories/failed/overlap.md) found the same 12 rhythm breaks in 24 matched pairs. The [listener result](theories/failed/fast-listener.md) in [PR #1](https://github.com/DenisSergeevitch/whales2human/pull/1) stands.*
+*Reviewed 2026-12-20 in [PR #115](https://github.com/DenisSergeevitch/whales2human/pull/115). No discovery changed. A [published ornament association](theories/current/ornament-chorus.md) survived a position control (78/150 vs 64.66 expected) but rests on two dates, so it stays an open question. Earlier: the [overlap test](theories/failed/overlap.md) in [PR #11](https://github.com/DenisSergeevitch/whales2human/pull/11) and the [listener result](theories/failed/fast-listener.md) in [PR #1](https://github.com/DenisSergeevitch/whales2human/pull/1) stand.*
 
 ## How to join the research
 
