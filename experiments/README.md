@@ -46,6 +46,20 @@ To compare checksums for the files you have, run this from the checkout on macOS
 grep '  S04/' experiments/inputs.sha256 | (cd "$D" && shasum -a 256 -c -)
 ```
 
+## Annotation batch versus clan
+
+[T03](../theories/current/endings.md) decomposes the frozen W01 ending rule by Pacific annotation batch (`loc × year`) and clan. It is an exploratory sensitivity analysis of already scored annotations, not a new biological replication. Keep the CSVs outside the checkout as above. The full replay is:
+
+```sh
+python3 -I experiments/t03_batch_vs_clan.py \
+  --pacific "$D/S02/pacific_coda_data.csv" \
+  --galapagos "$D/S03/codasp.galapagos.20260423.csv" \
+  --dominica "$D/S01/sperm-whale-dialogues.csv" \
+  --birth "$D/S05/Haifa_annotations.csv"
+```
+
+The script checks SHA-256, uses only the Python standard library and defaults to 10,000 date-cluster permutations plus 10,000 bootstrap resamples. Expect the launch controls **268/285** within two for S02 and **10/13** for S03, a primary known-clan population of **263 forecasts on 40 dates**, `T_var` **+0.437** for immediate endings and **+0.647** for the two-click rule, and batch-null p-values **0.4207** and **0.3693**. The [pre-registration](t03-batch-vs-clan-preregistration.md) records the frozen decision rules. The Pacific-only form is `python3 -I experiments/t03_batch_vs_clan.py --pacific "$D/S02/pacific_coda_data.csv"`.
+
 ## Which recordings count
 
 The [Dominica dialogue file](../SOURCES.md#s01-dominica-dialogues) has 13 dates. Its development dates are 2014-04-16, 2014-04-24, 2014-04-29, 2015-03-02, 2015-03-19, 2015-03-26 and 2015-03-31. The six remaining dates from 2015-04-01 onward have already been scored. [F04](../theories/failed/dive-state.md) preserves the result. They cannot provide another unseen test. Do not select settings on them.
