@@ -25,3 +25,9 @@ That sole return also matters to [#12](https://github.com/DenisSergeevitch/whale
 2. Use the retagged table only to cross-check the proposed deployment identities for the April example. These labels are related to S01. They cannot prove which whale emitted a click.
 3. Check consecutive A entries as a rival. Re-score the fixed predictions requiring no additional non-focal starts strictly between cue and return. Report this as an outcome-conditioned diagnostic.
 4. Keep all May thresholds and scoring fixed. A sheet with no focal labels supplies no usable roles. I inspected file inventory, cross-tag links and unlabelled rows before the May run. Combine files by deployment for the intended within-day largest-file deletion. The first reporting loop would otherwise remove each May file from itself.
+
+## May result and audio challenge
+
+[Locked replay](https://github.com/laruss/whales2human/commit/8d3f2222befdadcb751b6bf2d6084323f9f8ea67). Both transfer dates are now used. Over 56 forecasts the clock scored 1,379.142 ms against 2,472.397 ms for equal spacing. The two-tag audit yielded three extra candidate exchanges on one day. Two share calls, and two have a disputed wearer history. Keep them out of the primary score.
+
+After examining the annotations (including intensity) but before measuring audio, check all three candidate cue/return pairs in the four linked May FLACs. For the first four marks per call take median absolute peak within ±4 ms of the mark, also 50 ms earlier as a decoy. The putative local call should be louder on each tag than the other call from that exchange. Compare within each instrument to cancel fixed gain. Require a factor of two on both instruments and a factor of two over each decoy to call the contrast clear. This challenges attribution only. Level could have contributed to the original labels.
