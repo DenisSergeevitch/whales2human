@@ -466,6 +466,51 @@ Expect 72 pairs, four close forecasts at 26.455 ms MAE before and
 after shifting, 26/30 wider forecasts scored. Zero pairs on the other
 dates or with reversed channels.
 
+## Sparring tempo
+
+[T-137](../theories/failed/sparring-tempo.md) · [Plan and calibration](sparring-tempo-plan.md).
+Put the [S130](../SOURCES.md#s130-mauritius-sparring) article in an
+external D. Tested with Python 3.14.8. The analysis verifies the PDF
+hash and all eight counts. No figures are saved or edited.
+
+```sh
+PDF="$D/berkenbaum-v1.pdf"
+curl -fLsS https://arxiv.org/pdf/2609.12593 -o "$PDF"
+python3 -m venv "$D/spar-env"
+P="$D/spar-env/bin/python"
+"$P" -m pip install numpy==2.5.5 scipy==1.18.1 pypdf==7.4.2
+"$P" -I experiments/sparring_tempo.py "$PDF" --details
+```
+
+For the [review](https://github.com/DenisSergeevitch/whales2human/pull/137#pullrequestreview-6431635585) discrepancy run
+`"$P" experiments/sparring_boundary.py "$PDF"` from the same directory.
+Expect Ali 44 excluded at 606.697 ms. Adding that case alone gives
+18.474 → 18.932 ms. This uses only the PDF and reviewer aggregates.
+
+Optional comparison if the [validated table](https://sabiod.lis-lab.fr/pub/CIANSCAPE/JASA_Physeter_VocalSparring/01_data/20230504_085452_validated_clicks.csv)
+is accessible. Filter to scene 8, sort T_H0 in seconds separately
+for tracks 8 and 9, export one value per line without headers to
+`$D/ali.txt` (82) and `$D/daren.txt` (53). Append
+`--times "$D/ali.txt" "$D/daren.txt"` to the boundary command to
+compare one-based case indices and errors. The file reader was checked
+with exported figure times, giving 48 cases with identical keys and
+scores. The reviewer reports 49 cases and 17.799 → 17.436 ms using
+the table. That step remains unverified locally.
+
+If the default version changes, use [v1](https://arxiv.org/pdf/2609.12593v1).
+Expect scenes 3 and 8, 205 forecasts, MAE 19.490539 to 19.837006 ms.
+Scenes 4 and 9, 143 forecasts, 23.640800 to 24.317877 ms. Each case
+gives scene, B name, A, B and stale A stem indices (one-based within
+each color, zero if absent), B clock seconds, clipped A change,
+observed mean gap, seven predictions in header order and saving (ms).
+
+Tick endpoints and colors are fixed from visual inspection. A second
+implementation used integer color contrasts and neighborhood comparisons
+at raster row 410, then rational clock differences and a backward
+history scan. It matched the 676 stem count, all 348 cases, targets and
+predictions within .00000051 ms and all four corrected sign subsets.
+The first sign subsets and reason for the change are in the plan.
+
 ## Duration at onset
 
 [PR #151](https://github.com/DenisSergeevitch/whales2human/pull/151)
@@ -676,6 +721,44 @@ keeps individual reconstructions and source rows outside the checkout.
 Each JSON line begins with `{`. Times are elapsed seconds after the first
 click, which is omitted. The four flank IDs give previous B, next B,
 previous A and next A in that order. See [the extra comparison](masked-checks.md).
+
+## Three earlier codas
+
+[T-152](../theories/failed/dialogue-history.md) · [Plan](dialogue-history-plan.md) ·
+[Post hoc check](dialogue-history-check.md). Keep `D` outside the checkout.
+Use the S01 dialogue CSV from [Start with one file](#start-with-one-file).
+For transfer, manually download all 27 original S04 spreadsheets and the
+S05 CSV as in [Other recordings](#other-recordings), plus the S19A CSV
+below. No manual labeling. The [script](dialogue_history.py) verifies
+[launch hashes](inputs.sha256) and the [S19A hash](../SOURCES.md#s19a-retagged-deployment)
+before use. Tested with Python 3.14.7 from the repo root.
+
+```sh
+python3 -m venv "$D/dialogue-env"
+py="$D/dialogue-env/bin/python"
+"$py" -I -m pip install numpy==2.5.3 xlrd==2.0.2
+"$py" -I experiments/dialogue_history.py "$D"
+f=dswp-2014-2016-retagged-maor-2025.csv
+curl -fLsS https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/$f -o "$D/$f"
+"$py" -I experiments/dialogue_history.py "$D" --transfer --details > "$D/dialogue.txt"
+"$py" -I experiments/dialogue_history.py "$D" --transfer --project
+```
+
+Expect 184 development, 45 transfer and 600 birth cases. Latest minus
+ordered squared error averages −.176595, −.730342 and −.210614.
+With `--project` expect −.063856, −.144594 and −.181538. All development
+and transfer dates are scored once per case within a run. Replays use
+the same data.
+
+`flow` lists first exclusions per date (missing entries are zero).
+`check` gives contributing records, cases with distinct older vectors
+and counts of invalid predictions in model order. Each `case` gives
+date, recording, three A rows oldest first, prior B row, target B row
+(one-based with header), four observed additional counts, 24 predictions
+and six squared errors in repeat, own, latest, mean, ordered, swapped
+order, possible echo flag and lag in seconds. A miss relative to latest
+has fifth error greater than third. The echo and 500 ms checks filter
+test cases only. Leave-one-record ranges keep all dates represented.
 
 ## Later repertoire
 
@@ -1219,3 +1302,19 @@ are built in. The recording lead line gives date code, n, number below
 For duration.py and duration_motion.py append --attachment for the
 original scores or --strict to exclude nominal equality at 30 seconds.
 The lead line appears in duration.py. The transfer script is unchanged.
+
+## Timing risk
+
+[T-156](../theories/failed/timing-risk.md) uses the unmodified
+[S01 dialogue CSV](../SOURCES.md#s01-dominica-dialogues) outside the checkout.
+Run from the repository root with Python 3.11+ and the standard library.
+
+~~~sh
+python -I experiments/timing_risk.py /path/to/sperm-whale-dialogues.csv
+~~~
+
+The script checks the file hash and reuses the #88 selection. Expect 509
+rows with prior, other and target CSV line numbers, indicators, forecast
+probabilities, losses and the clarity check. Equal-date loss is 0.167958
+at baseline, 0.168675 with the flag and 0.175879 after rotation.
+No manual labeling is needed.
