@@ -97,6 +97,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-20 | @vezmenov · [#19](https://github.com/DenisSergeevitch/whales2human/pull/19) | [T02](theories/current/return-clock.md) | Reuse [S01](#s01-dominica-dialogues) development dialogues and [S04](#s04-may-recordings) launch sheets from W03. Add [S19A](#s19a-retagged-deployment) sw103a. Convert marked clicks and role labels to conditional next-start forecasts. [Correction](theories/current/return-clock.md#two-tag-correction) matches focal S01 gap vectors before selecting a view and refits with disputed histories withheld. |
 | 2026-12-20 | @vsem-azamat · [#26](https://github.com/DenisSergeevitch/whales2human/pull/26) | [T-26](theories/failed/listener-tempo.md) | Reuse [S01](#s01-dominica-dialogues) dialogue roles, starts, durations and click gaps for reply delays on the development dates, the six F04-spent dates only in a labelled secondary. New use of the 2014–2016 rows of S01 `DominicaCodas.csv` (`Date`, `nClicks`, `ICI1`–`ICI9`, `IDN`), joined only to name each tag's wearer. Cite wearer facts from [S27G](#s27g-gero-thesis), renamed from S15 and shared with [#27](https://github.com/DenisSergeevitch/whales2human/pull/27). The Project CETI coda-vowel-phonology focal metadata (the repository credited in [S58B](#s58b-spectral-labels)) were viewed only to cross-check whale names and are not used. Delays and medians are printed, not stored. No new data, no download and no rows republished. |
 | 2026-12-20 | @Waland2 · [#358](https://github.com/DenisSergeevitch/whales2human/pull/358) | [T-358](theories/failed/clan-depth.md) | [S28V](#s28v-caribbean-repertoires) and [S358G](#s358g-unit-labels) for the reference and group checks. Reuse [S01](#s01-dominica-dialogues) for seven dates and cross-tag timing, [S19A](#s19a-retagged-deployment) for assignments, Unit and sw103a transfer, [S06](#s06-depth-and-posture) for pressure and pitch on the eight [T-37 views](theories/current/entry-motion.md). No raw data bundled. |
+| 2026-12-20 | @Waland2 · [#366](https://github.com/DenisSergeevitch/whales2human/pull/366) | [T-366](theories/failed/local-turn.md) | Reuse [S01](#s01-dominica-dialogues) catalogue for earlier openings and clan labels, dialogues for duplicate and boundary checks. [S19A](#s19a-retagged-deployment) roles, gaps and onsets for conditional next starts. [S06](#s06-depth-and-posture) pressure and pitch histories on eight tags. [S28V](#s28v-caribbean-repertoires) repertoire premise and recording audit, shared workbook with [#358](https://github.com/DenisSergeevitch/whales2human/pull/358). Add supplement Tables S2 and S3. [S02](#s02-pacific-codas) and [S03](#s03-galapagos-codas) headers only for feasibility. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
 
@@ -754,6 +755,19 @@ ID used by @vsem-azamat in [#28](https://github.com/DenisSergeevitch/whales2huma
   Read the colour above EE in the repertoire dendrogram. Article
   and workbook [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
   No worksheet, figure or recordings included.
+
+[T-366](theories/failed/local-turn.md) uses section 3.1 for the acoustic premise.
+After scoring, we checked recording IDs, dates and unit labels on FULL.
+On 12 April 2016, 135 sw103a rows plus 104 others give 239 for EE,
+as in Table S2. Figure 1 puts EE in the EC2 cluster. Table S3 has no
+EE photo-ID entry. These records overlap [S01](#s01-dominica-dialogues)
+and [S19A](#s19a-retagged-deployment).
+
+- [Figures and tables v2](https://doi.org/10.6084/m9.figshare.19732271.v2),
+  [rsos211737_si_001.docx](https://ndownloader.figshare.com/files/35110074),
+  SHA-256 `a88ea7e59f682472efe14892d858a30d293a53fcc6bdb17561eafcccaed83408`.
+  Vachon et al., [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  No source tables or figures redistributed.
 
 ## S358G Unit labels
 
