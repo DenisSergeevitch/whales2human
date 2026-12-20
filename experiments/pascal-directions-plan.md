@@ -76,3 +76,18 @@ with an untouched waveform check on separate dates.
   original test, all exclusions, source hashes and a replay outside
   the raw data. Publish no coordinates, tables of original detections
   or audio.
+
+## Pilot inspection before scoring
+
+On the opening 30 seconds, after resampling to 96 kHz and filtering
+3.5–24 kHz, I tried interchannel correlations of .50, .65 and .78
+with a .05 margin over competitors more than about .2 ms away.
+Above .78 in absolute value there were 1,508, 286 and zero candidates
+on stations 18, 20 and 27. Moving one channel by 9,611 samples
+left 37, 69 and zero. These were preliminary counts with the same
+quarter-second block supplying its own noise reference and no path
+assignment. The first file had many strong events separated by about
+3 ms on the same path. The second showed runs with gaps under .1 s.
+Do not treat these as separate regular whale clicks. Use a past-only
+noise reference with the stricter screen. Preserve the shifted
+channel check. No second-minute forecast examined at this stage.
