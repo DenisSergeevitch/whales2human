@@ -93,6 +93,16 @@ python3 -I experiments/fourth.py
 
 The four Caribbean groups give **51/107 versus 34/1,293**, with **48/99 versus 12 expected** after matching. The summary replay does not regenerate the original pairings or the reassignment of clicks hidden by overlap. Use [the selection rules](../discoveries/fourth-click.md) and [sources](../SOURCES.md) to challenge those steps.
 
+## Turn prediction (F05)
+
+[F05](../theories/failed/turn-copying.md) asks whether one whale's coda predicts another's next coda beyond the shared session. It needs only the S01 dialogue table.
+
+```sh
+python3 -I experiments/turn_prediction.py --dialogues "$D/S01/sperm-whale-dialogues.csv"
+```
+
+Expect **1,495 turn opportunities in 36 files / 13 encounter groups**, timing partial correlations **≤ 0.04**, a flat duration-vs-distance decay (**+0.40 to +0.46 out to 40 s, +0.18 at 80 s+**), raw form partial **+0.397** with positive control **+0.678**, rank check **+0.770** (immediate) vs **+0.718** (10–40 s), adjacency effect **−0.000, 95% CI [−0.106, +0.106]**, and rhythm coupling **0.508 vs 0.146 ± 0.020** (2,727 ongoing turns). The script checks the S01 SHA-256 before reading and keeps no data.
+
 ## Contributions
 
 When reporting a discrepancy, give the source release, command, environment, observed value and comparison. Include the failing case in your PR. Preserve the public launch result when proposing a correction and link the two records in [LOG.md](../LOG.md).
