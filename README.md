@@ -38,7 +38,7 @@ Our first goal is to find a sound that predicts **what a second whale does next*
 
 [Try the calculations](experiments/) · [Read the failures and corrections](theories/failed/)
 
-*Reviewed 2026-12-20 in [#87](https://github.com/DenisSergeevitch/whales2human/pull/87). No discovery changed. The [short lead test](theories/current/close-lead.md) had two close cases supported by human marks. The [listener result](theories/failed/fast-listener.md) in [PR #1](https://github.com/DenisSergeevitch/whales2human/pull/1) stands. The [overlap result](theories/failed/overlap.md) in [PR #11](https://github.com/DenisSergeevitch/whales2human/pull/11) is unchanged.*
+*Reviewed 2026-12-20 in [PR #104](https://github.com/DenisSergeevitch/whales2human/pull/104). No discovery changed. [Overlapping starts](theories/current/overlapping-starts.md) stays a current theory, corrected: the 1.77× excess of starts during another whale's coda was inflated by recording units that span hours; within activity bouts it is about 1.4× and unresolved, while starts in the coda-length after a coda ends are about 0.55× chance in both annotation tables. Earlier: in [#87](https://github.com/DenisSergeevitch/whales2human/pull/87) the [short lead test](theories/current/close-lead.md) had two close cases supported by human marks; the [listener result](theories/failed/fast-listener.md) in [PR #1](https://github.com/DenisSergeevitch/whales2human/pull/1) and the [overlap result](theories/failed/overlap.md) in [PR #11](https://github.com/DenisSergeevitch/whales2human/pull/11) are unchanged.*
 
 ## How to join the research
 

@@ -1,10 +1,67 @@
-# T-104 · Two whales start codas together, and do not wait for the other to finish
+# T-104 · Whales seldom start just after another whale's coda ends; the excess during a coda is smaller than first reported
 
-**While whale A is clicking a coda, whale B starts its own coda about 1.8 times as often as the two whales' own rhythms predict.** B does not wait for A to finish. Starts are just as common in the coda-length before A begins, and *less* common in the coda-length after A ends. When B does start, the timing does not depend on how long A's coda lasts. This is closer to two voices starting at the same time (chorusing) than to listening and then replying.
+**Status: open, corrected on 2026-12-20.** In the coda-length right after whale A's coda ends, whale B starts a coda only about **0.55 times** as often as chance. That holds in both annotation tables and under every control we tried. **Whale B also starts *during* A's coda more often than chance, about 1.4 times, not the 1.77 first reported.** Whether that part comes from two whales starting together or from annotation is unresolved. With strict voice controls it moves toward 1. It did not appear on the one date T-104 had not seen.
 
-[Plan, frozen before scoring](../../experiments/coda-overlap-plan.md) · [scorer](../../experiments/coda_overlap.py) · [post hoc challenges](../../experiments/coda_overlap_posthoc.py) · [S01 dialogues](../../SOURCES.md#s01-dominica-dialogues) · related work: [Schulz et al. 2008](../../SOURCES.md#s13-schulz-overlap)
+[Plan, frozen before scoring](../../experiments/coda-overlap-plan.md) · [scorer](../../experiments/coda_overlap.py) · [post hoc challenges](../../experiments/coda_overlap_posthoc.py) · [S19A voice check plan](../../experiments/coda-overlap-voices-plan.md) · [voice check](../../experiments/coda_overlap_voices.py) · [bout correction](../../experiments/coda_overlap_bouts.py) · [S01 dialogues](../../SOURCES.md#s01-dominica-dialogues) · [S19A retagged table](../../SOURCES.md#s19a-retagged-deployment) · related work: [Schulz et al. 2008](../../SOURCES.md#s13-schulz-overlap), [#124](https://github.com/DenisSergeevitch/whales2human/pull/124), [#129](https://github.com/DenisSergeevitch/whales2human/pull/129)
 
-## What we measured
+## Correction: the null spread codas across hour-long silences
+
+The frozen null rotates B's codas anywhere within a recording unit (`REC`). Most units last one to three minutes. A few do not.
+
+- S01 `sw061b003` spans 6,761 s with a 2,502 s silence.
+- S01 `sw100b003` spans 775 s.
+- In the [S19A](../../SOURCES.md#s19a-retagged-deployment) table, `sw061b00` merges three S01 units over 10,515 s.
+
+Rotating across those silences moves B's codas away from A's bouts. That makes the expected count too low and the ratio too high. A blind reimplementation of the voice check found the S19A unit. An adversarial review found the S01 ones.
+
+[`coda_overlap_bouts.py`](../../experiments/coda_overlap_bouts.py) splits every unit into bouts wherever consecutive starts are more than 30 s apart, then runs the frozen rotation inside each bout. This correction was written after scoring. Splitting at 60 s gives the same picture.
+
+| Rotation null | Before A | **During A** | **After A** |
+| --- | ---: | ---: | ---: |
+| S01, 7 development dates, frozen (whole unit) | 651 vs 361.6 (1.80) | 663 vs 374.6 (1.77) | 255 vs 362.5 (0.70) |
+| S01, 7 development dates, within bouts | 651 vs 464.7 (1.40) | **663 vs 477.8 (1.39)** | **255 vs 463.9 (0.55)** |
+| S01, 6 later dates, within bouts | 107 vs 60.5 (1.77) | 109 vs 63.9 (1.71) | 41 vs 60.8 (0.67) |
+
+All have p ≤ .03. The sections below keep the original frozen numbers for the record. Read them as superseded by this table.
+
+## Check with voices separated by inter-pulse interval (S19A)
+
+**Question.** [#129](https://github.com/DenisSergeevitch/whales2human/pull/129) showed that roles allocated by timing can produce 1.77 from independent starts. Does the excess survive when the two voices differ by something other than timing?
+
+[Assayag et al. 2026](../../SOURCES.md#s19a-retagged-deployment) re-annotated the same DSWP tag recordings. Their table adds each click's inter-pulse interval (IPI), a body-size marker measured from the click itself. We froze a [plan](../../experiments/coda-overlap-voices-plan.md) (commit `383f34e`) before computing any cross-voice timing in S19A.
+
+**Definitions.**
+
+- **Wearer:** a `Focal` coda whose median IPI is within 0.10 ms of the tag's wearer signature.
+- **Two-voice other:** a `Focal = 0` coda whose IPI differs from that signature by more than 0.10 ms.
+
+This is the same set of codas, so it is a re-annotation check, not a replication. Only 2016-04-12 (sw103a) is new to T-104.
+
+| Development dates, both directions pooled | During | After | Rule |
+| --- | ---: | ---: | --- |
+| Frozen rule (whole-unit rotation) | 293 vs 158.2 (1.85; dates 1.38–2.24) | 112 vs 154.5 (0.73) | passes, but inflated by `sw061b00` |
+| Within bouts (post hoc) | **293 vs 214.6 (1.37; dates 1.27–1.58)** | **112 vs 208.7 (0.54)** | just above the 1.30 bar |
+| Within bouts, steady click IPI only (MAD ≤ 0.02 ms) | 143 vs 115.1 (1.24; dates 1.07–1.52) | 55 vs 112.4 (0.49) | below the bar: inconclusive |
+| Within bouts, same-size "other" (IPI within 0.10 ms) | 189 vs 104.6 (1.81; dates 0.79–1.96) | 36 vs 102.5 (0.35) | — |
+| 2016-04-12 alone, two-voice, within bouts | 9 vs 7.6 (1.19, p = .69) | 0 vs 7.0 | not replicated (low power) |
+
+**Independent check.** A second agent implemented the plan from its text alone. It got 294 vs 159.87 (1.84). The one-pair difference comes from IPI cells beyond the click count. It also found the merged unit.
+
+An adversarial reviewer then reran the score under further post hoc nulls, all within bouts (1.30–1.45), and under combined filters. Steady IPI plus T-104's near-duplicate filter gave **115 vs 106.4 (1.08, p = .39)**. That is one of many variants tried after seeing the data, so it is a pointer, not a verdict.
+
+**What weakens "voices assigned without timing".**
+
+- **The wearer flag is not independent.** In S19A, `Focal = 1` exactly when the role is 1 (1,423/1,423). The S19A role equals the S01 role on 3,736 of 3,747 joined codas. Only the IPI is new.
+- **IPI depends on overlap.** "Other" codas that overlap a wearer coda sit closer to the wearer's IPI: median distance 0.17 vs 0.28 ms. Their click IPIs are also less steady (45% vs 37% with MAD > 0.02 ms). Overlapping clicks may blend the two whales' pulses, or wearer clicks may be credited to the other whale.
+- **No T-104 pair is the wearer counted twice.** Joining S01 to S19A by tag and start time (2,303 of 2,332 development codas within 5 ms) classifies 653 of T-104's 663 overlap pairs:
+  - 293 are wearer vs an IPI-distinct whale;
+  - 184 are wearer vs a same-size whale;
+  - 163 are between two non-wearers;
+  - 0 are wearer vs wearer.
+
+**What holds.** In every table, null and filter, B starts less often in the coda-length after A's coda ends: about 0.5 on the development dates. On the later dates the same window gives 0.67 in S01 and 0.87 (not significant) for S19A two-voice pairs. This matches the 0.25–2 s reply dip that [#124](https://github.com/DenisSergeevitch/whales2human/pull/124) reports on tags. The "before" and "during" excesses are one overlap seen from two sides: "before" for A→B is "during" for B→A. They are not two separate findings.
+
+## What we measured (original frozen analysis)
 
 For every coda of role A, we took its length `d`. A typical coda lasts about 1 s. We counted role B's coda starts in three windows of that same length:
 
@@ -70,33 +127,43 @@ python3 -I experiments/s05_labels.py "$D/S05/Haifa_annotations.csv"
 
 ## What this means, and what it cannot show
 
-The first sound of A's coda predicts that B is *more* likely to begin within about one coda length on either side of it. It does not predict that B will begin once A has finished. In this sample, A's coda does not mark a turn boundary that B respects.
+The end of A's coda predicts that B will **not** start for about another coda-length. The start of A's coda goes with a modest excess of B starts around it, about 1.4 under a bout-preserving null. We cannot yet tell whether that is two whales starting together or one sound split between two labels.
 
-This fits the [Schulz et al. 2008](../../SOURCES.md#s13-schulz-overlap) report that codas fall within 2 s of another whale's coda more often than chance. It also fits [W03](../../discoveries/paired-starts.md), where the second voice started before the first voice's second click. It sharpens both: the excess sits around A's *start*, and the slot right after A's *end* is under-used.
+This fits [Schulz et al. 2008](../../SOURCES.md#s13-schulz-overlap), who report that codas fall within 2 s of another whale's coda more often than chance. It also fits [W03](../../discoveries/paired-starts.md), where a second voice started before the first voice's second click, and [#124](https://github.com/DenisSergeevitch/whales2human/pull/124)'s reply dip.
 
 **Limits:**
 
-- Roles are local labels assigned after the fact.
-- Overlapping clicks could have been split between roles incorrectly.
-- Annotators may look harder near a coda they have already marked.
+- Roles are local labels assigned after the fact. The S19A wearer flag is the same label.
+- IPI separates whales only by body size. It is less reliable exactly where codas overlap.
+- Annotators may look harder near a coda they have already marked. S01 contains selected dialogue segments.
 - Shared events (both whales reacting to the same thing) are not excluded.
-- One date dominates.
-- The later dates are reused recordings.
+- 2015-03-02 supplies about half of all overlaps.
+- S19A re-annotates the S01 recordings. The one new date has 9 overlaps.
 
-None of this shows intent, a reply or a meaning. It is a timing association in one annotation table.
+None of this shows intent, a reply or a meaning. It is a timing association in one set of recordings.
 
-**Next decisive test.** Use an independently annotated recording, preferably with two tagged whales or an array that separates the voices by direction. Then:
+**Next decisive test.** Separate voices with two tags, so that each wearer is identified on its own tag, and score within bouts.
 
-1. Count starts during, before and after the other voice's coda against the same rotation null.
-2. Report waveform evidence for every overlap closer than 100 ms.
+S19A has four dates where this is possible. Codas heard on both tags sit at a constant clock offset:
 
-If the excess holds when the voices are separated by sound path, the chorus explanation stands. If it disappears, this was an annotation artifact.
+- sw119a/b: 73 of 75 matches within 1 s of −1,870.16 s;
+- sw078a/c: 9 of 9 at −2,466.84 s;
+- sw090a/b: 176 of 179 at −1,449.72 s;
+- sw091a/b: 60 of 88 at −2,000.20 s.
+
+That gives only a few dozen expected overlaps. A frozen plan should state its power. Truly new encounters (CETI 2023+) with two tags or an array would be better.
+
+If wearer-B starts fall inside wearer-A codas at about 1.4 within bouts, the chorus explanation stands. If they do not, the excess was annotation. In either case, the deficit after A ends should hold.
 
 ## Reproduce
 
 ```sh
 python3 -I experiments/coda_overlap.py "$D/S01/sperm-whale-dialogues.csv"          # frozen rule, about 10 s
 python3 -I experiments/coda_overlap_posthoc.py "$D/S01/sperm-whale-dialogues.csv"  # post hoc filter and local nulls, about 20 s
+S19A="$D/S19A/dswp-2014-2016-retagged-maor-2025.csv"
+python3 -I experiments/coda_overlap_voices.py "$S19A" --dialogues "$D/S01/sperm-whale-dialogues.csv"  # frozen voice check, about 8 s
+python3 -I experiments/coda_overlap_voices_posthoc.py "$S19A"  # post hoc local shifts (no wrap; superseded by bouts), about 20 s
+python3 -I experiments/coda_overlap_bouts.py "$D/S01/sperm-whale-dialogues.csv" "$S19A"  # bout correction, about 25 s
 ```
 
 **Correction after the plan.** The plan's year rule ("1xx = 2014") mislabelled four later tags (100, 115, 133, 134) as 2014. The scorer now treats only tags 106, 114 and 119 as 2014. This changes the printed dates only. The split between development and later dates, and every count, are unchanged.
