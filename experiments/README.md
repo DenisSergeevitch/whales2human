@@ -2217,6 +2217,60 @@ truncated a May timestamp (sw140b_Coda_12, rows 4/7/6). Preserving
 22 places removed the representation discrepancy. This checks the
 same tables, not a replication. The published script uses Decimal.
 
+## Which depth to follow
+
+[T01 report](../theories/current/buzz-choice.md) ·
+[Plan and changes](buzz-choice-plan.md) ·
+[2005 replay](#buzz-and-depth) ·
+[2019 archive](../SOURCES.md#s160w-norway-2019-paired-tags).
+From the repository root in a POSIX shell, use Python 3.13 (tested
+with 3.13.13), curl and a temporary directory outside the repository.
+The scripts verify both SHA-256 values. No R installation required.
+
+```sh
+D=$(mktemp -d)
+CSV="$D/spermwhale_sonar_state_series.csv"
+RDA="$D/Supplementary_data.Rdata"
+curl -fsSL --retry 2 https://zenodo.org/records/5014421/files/spermwhale_sonar_state_series.csv -o "$CSV"
+curl -fsSL --retry 2 https://raw.githubusercontent.com/PaulWens/sperm-whale-RL-v-Distance/0a36e4c7cccc514bf19796b3ae5f087bda9d4904/Supplementary_data.Rdata -o "$RDA"
+python3 -m venv "$D/env"
+P="$D/env/bin/python"
+"$P" -m pip install rdata==1.1.0 numpy==2.5.5 pandas==3.1.2 xarray==2026.12.0
+"$P" -I experiments/buzz_depth.py "$CSV" > "$D/replay.txt"
+"$P" -I experiments/buzz_choice.py "$RDA" --training-only
+"$P" -I experiments/buzz_choice.py "$RDA" --details > "$D/transfer.txt"
+"$P" -I experiments/buzz_choice_audit.py "$CSV" "$RDA" --verify "$D/replay.txt" "$D/transfer.txt" --details
+```
+
+The R reader warns about POSIXct and POSIXt and supplies epoch
+seconds. Expect 8,867 training windows. In `transfer.txt` look for
+`informative 0` with 120 minutes, Shared 67.79937 and Buzz 68.01542 m.
+The audit reloads the sources, checks the unshifted informative rows
+(211 and 120), 2019 time stamps and lags, and the errors and 120
+history predictions to 1e−8 m.
+Expect direction agreement 98/98 and 52/52 and 7 and 5 disagreements
+with choosing deeper. The audit derives the optimal weight range
+0.21887–0.29838 independently. Omit `--verify` and both text paths
+for a standalone calculation.
+
+- `case` gives donor clock shift in seconds (or matched local row),
+  recipient tag and row, two donor rows in tag order, target row,
+  zero-based marked index, informative and prior-approach flags, both
+  layer estimates, initial and target depths, Motion, Shared, Buzz and
+  Swap forecasts and their four absolute errors in metres. Final
+  fields are UTC milliseconds since midnight and both unshifted lags
+  from donor minute ends in ms. S160W rows count from one in `mtab`.
+- `history` gives B row, two positive neighbour counts, then forecasts
+  and absolute errors for B alone, weighted context and Buzz.
+  `audit` gives B and donor rows, marked index, both original choices,
+  target and five history predictions (own, context, Buzz, equal,
+  more likely). `disagree` gives recipient and marked donor tags and
+  rows, then absolute errors for deeper and Buzz.
+- Manual checks concern wearer assignment, sensor status and experiment
+  timing in S160W Tables 1–2 and [S164F](../SOURCES.md#s164f-double-deployments)
+  Table 3.1, pp. 25, 54–55, 88 and Figs 3.11–3.12. No manual outcome
+  labels. Both deployment groups have been scored.
+
 ## Buzz duration
 
 [T-123](../theories/failed/duration.md) requires the original

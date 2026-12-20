@@ -75,6 +75,12 @@ points from its current depth toward the marked layer. This interval
 can overlap the buzz bin. The guard cannot date a response and could
 remove an early one. The question concerns movement still to come.
 
+[The 2019 transfer](../current/buzz-choice.md#why-the-direction-check-gives-away-the-answer)
+also checked this restriction on the 2005 rows. Within the 98 retained
+cases, B's direction and the two depths recover every marked choice.
+This limits the interpretation of that subset. The scores and the
+failed verdict on 211 minutes stand.
+
 The cue improved 74 forecasts and worsened 137. Coverage exceeded the
 30 total and five per recipient floors. The required 1 m improvement
 failed. Dropping any Table 1 hour left 2.42–3.68 m excess error. These are
