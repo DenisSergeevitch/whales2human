@@ -1841,3 +1841,28 @@ A rises, prior slowdowns and MAE for repeat, B alone, B plus A,
 unconditional extra reduction and rotated A. Expect 33, 8 and 15
 primary trials with increased error on all three dates. The best
 in-sample multiplier is 1, .935 and 1 respectively.
+
+## One more mark
+
+[T02 and endings](../theories/failed/next-click-mark.md) · [Plan](next-click-mark-plan.md) · [#242](https://github.com/DenisSergeevitch/whales2human/pull/242).
+
+Use Python 3.11+ and an external directory D. Follow [Start with one file](#start-with-one-file) for S01/sperm-whale-dialogues.csv and [Other recordings](#other-recordings) for the 27 original S04/*.xls files. Use a directory containing just those 27 sheets for S04. The only additional file is the [S19A table](../SOURCES.md#s19a-retagged-deployment). From the repository root, with D set to an absolute path, run
+
+```sh
+mkdir -p "$D/S19A" "$D/mark-out"
+curl -fLsS https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv -o "$D/S19A/retag.csv"
+python3 -m venv "$D/mark-env"
+P="$D/mark-env/bin/python"
+O="$D/mark-out"
+"$P" -m pip install xlrd==2.0.2
+"$P" -I experiments/mark_tests.py
+"$P" -I experiments/mark_prefix.py
+"$P" -I experiments/next_click_mark.py "$D" --cases > "$O/main.tsv" 2> "$O/summary.txt"
+"$P" -I experiments/mark_recount.py "$D" > "$O/recount.tsv" 2> "$O/recount.txt"
+"$P" -I experiments/mark_verify.py "$O/main.tsv" "$O/recount.tsv"
+"$P" -I experiments/next_click_mark.py "$D" --pairs > "$O/pairs.txt" 2> "$O/pairs-log.txt"
+```
+
+Both calculators check input fingerprints. Expect three synthetic tests and the prefix checks to pass. Expect 360 decisions with 185 continuations, probability differences below 1e-7, and 37/37 matching endpoints. In summary.txt the two changes and gains are phase then pace. On S01 expect 296 decisions with history Brier .052710, phase .053684 and pace .050554. The log includes sheet exclusions, counts of failed positions, all dated scores, reversals, refits and controls. In pairs.txt cue1 is phase and cue2 is pace.
+
+Join the two headerless tables by excerpt and B row. Fields are excerpt, B row, k, A row, A click index, continued (1 if yes), phase sign, pace sign, then probabilities from position, history, phase and pace, then clean prefix (1 if yes). Rows include the header and click indices start at one. For an optional historical check, append the cases TSV from the [#231 replay](https://github.com/weals-theater/whales2human/blob/111a49ee840b5cb2b0aebac48421f835f0f44fe0/experiments/README.md#one-click-inside-a-completed-gap) as a third argument to mark_verify.py. The main replay has no dependency on that branch.
