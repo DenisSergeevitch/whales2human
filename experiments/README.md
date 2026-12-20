@@ -1275,6 +1275,52 @@ every row and stopped at a singleton. Retaining that onset agreed
 with the primary code. Independent sample-by-sample peak searches
 and dot products reproduced the four similarity values.
 
+## Newborn contact
+
+[Plan](newborn-contact-plan.md) · [Results](../theories/failed/newborn-contact.md) ·
+[S237M](../SOURCES.md#s237m-newborn-contacts) and [S05](../SOURCES.md#s05-birth-encounter).
+Run from the root with an empty external directory D. Python 3.14.8.
+
+```sh
+python3 -m venv "$D/contact-env"
+P="$D/contact-env/bin/python"
+"$P" -m pip install pymupdf==2.3 openpyxl==3.1.5
+curl -fsSL --retry 2 'https://nul.repository.guildhe.ac.uk/id/eprint/2887/1/Science_Maalouf_sperm-whale-birth-nonkin-cooperation.pdf' -o "$D/birth-accepted.pdf"
+curl -fsSL --retry 2 'https://pmc-oa-opendata.s3.amazonaws.com/PMC13022504.1/41598_2025_27438_MOESM1_ESM.xlsx' -o "$D/birth.xlsx"
+"$P" - "$D" <<'PY'
+import csv, openpyxl, sys
+from pathlib import Path
+root = Path(sys.argv[1])
+book = openpyxl.load_workbook(root / "birth.xlsx", read_only=True, data_only=True)
+with (root / "Haifa.csv").open("x", encoding="utf-8", newline="") as out:
+    csv.writer(out).writerows(book.active.iter_rows(min_row=2, values_only=True))
+book.close()
+PY
+"$P" -m experiments.newborn_contact "$D/birth-accepted.pdf" "$D/Haifa.csv" --curve --details
+```
+
+Expect 599, 424 and 118 colored points plus 309, 71 and 86
+unavailable points. Use PDF page 30, foreground panel S8D, filled
+markers only. Their first path point lies 0.163 pt below the
+center (0.326 for missing). Use the 0 and 5 ticks at y 236.422
+and 194.624 pt from the top. The three panels share the minute
+scale. The code checks every foreground line endpoint against
+markers, with maximum discrepancy 0.0131 pt. No manual matching.
+
+Expect 132 visible triples and 105 nominal forecasts. The 16 fast
+updates break even. Case lines give seconds relative to delivery,
+the panel reference tick, three counts in sixths, recording, CSV
+row counting the header, fast flag and saving in 24ths of a contact.
+Shift lines give seconds, forecasts, fast forecasts and mean saving.
+Sixty of 121 common shifts improve on History.
+
+A separate pypdf 7.4.2 check read the strokes in the decoded PDF stream
+in bottom-up coordinates. Using the 4 and 12 minute ticks in the
+first panel and 24 and 33 in the second, an exhaustive nearest-time
+search and positional CSV parsing recovered all 105 rows and count
+triples, 1,947 error units for each rule (History and Fast), the
+shift range and the adverse example.
+
 ## Next opening
 
 [PR #5](https://github.com/DenisSergeevitch/whales2human/pull/5) uses the [S01](../SOURCES.md#s01-dominica-dialogues) dialogue CSV from [Start with one file](#start-with-one-file) and all 27 [S04](../SOURCES.md#s04-may-recordings) worksheets from [Other recordings](#other-recordings) under the external directory `D`. The script verifies their hashes. No audio or manual reassignment is needed. From the root with Python 3.11+ run
