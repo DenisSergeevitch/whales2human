@@ -72,3 +72,20 @@ identity cutoff. These are different arrival classes with uncertain
 paths. Nearby focal marks are an imperfect reference for one animal.
 An inter-pulse difference cannot identify a caller. No rescoring based
 on this post hoc observation.
+
+## Post hoc signal bound
+
+The triple detector misses many labelled entries. In 143a/3 the
+unmasked peaks also appear close to A's own pulses. Having seen the
+five repeats' marked levels, test a more conservative, descriptive
+bound on the *recording* without masking any samples. Check whether
+the absolute maximum throughout the first second is below half the
+preceding B median peak. Use the original quarter and eighth levels
+too. Compare with every annotated positive window and with peaks
+around actual B starts. Report repeat counts and repeat the bound
+until 2 ms short of each repeat. No subthreshold response or weak
+source can be excluded. Keep all previous results regardless.
+
+For the intervening-entry check report median ±2 ms peaks at marked
+onsets and at +15 ms local offsets, and distance to A marks of all
+quarter-level candidate peaks in the two flagged windows.
