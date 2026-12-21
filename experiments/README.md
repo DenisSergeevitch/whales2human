@@ -1527,6 +1527,44 @@ Only the optional --plant control should pass track 3. The detector
 uses decoded samples, so use the pinned decoder and check counts
 if moving to a different platform. No manual assignments.
 
+## Guadeloupe file cuts
+
+[Result and file counts](../theories/current/guadeloupe-remaining.md) ·
+[Join plan](guadeloupe-remaining-plan.md) · [S188G](../SOURCES.md#s188g-guadeloupe-echoes).
+Use Bash and Python 3.12.3 with NumPy 2.4.6, SciPy 1.15.3 and
+SoundFile 0.13.1. Allow 9 GB of free space outside the checkout
+and roughly half an hour on one core. Keep all outputs external.
+A local copy of the original ZIP can replace the download.
+
+```sh
+set -euo pipefail
+export OPENBLAS_NUM_THREADS=1
+D=$(mktemp -d)
+Z="$D/121020.zip"
+curl --proto '=https' -fLSs --retry 2 --max-filesize 7865129049 \
+  https://www.seanoe.org/data/00965/107662/data/121020.zip -o "$Z"
+python3 -I experiments/guadeloupe_sequence.py "$Z"
+for cut in files joins decoy
+do
+    python3 -I experiments/guadeloupe_cuts.py "$Z" "$cut" > "$D/$cut.jsonl"
+done
+python3 -I experiments/guadeloupe_count.py \
+  "$D/files.jsonl" "$D/joins.jsonl" "$D/decoy.jsonl" > "$D/counts.json"
+cat "$D/counts.json"
+```
+
+The sequence and detection programs verify the ZIP digest and
+the 241 names. No extraction or manual waveform decisions.
+Expect 240 matching counter increments, three output lengths
+241/240/230 and 6, 3 and 3 selected pairs respectively.
+The summary separates the initial 25 files from the other 216.
+`before_edge` lists all counts before the optional exclusion.
+`kept` outside that field is the number of selected pairs left
+after the indicated screen. `near` is zero in every condition.
+Only the joined windows restrict the fourth pulse to [20,40) s.
+The original-file measurement and the recut windows
+reuse the same recording.
+
 ## Guadeloupe echoes
 
 [Path check](../theories/current/guadeloupe.md) · [Plan](guadeloupe-plan.md) ·
