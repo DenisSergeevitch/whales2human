@@ -58,6 +58,8 @@ Each stage needs four checks in order: **found** (a pattern is on record, even i
 | [A clue in the fourth click](discoveries/fourth-click.md) | After two long gaps, a sharper acceleration often led to a longer call. In matched Caribbean examples **48 of 99** reached seven clicks, against **12 expected** from similar openings. The Pacific comparison was much weaker. |
 | [Same clicks, different pulse measurements](discoveries/pulse-views.md) | Two tags appear to have recorded the same calls 5.0663 seconds apart. One showed no change in the spacing of pulses inside the clicks. The other showed a 1.37 ms change. Which pulses were identified remains uncertain. This cue [failed to predict turning reliably](theories/failed/pulse-turn-5s.md). |
 
+| [One whale's clicks predict another's next move](discoveries/listener-follow.md) | On paired starts, both_split = 0 (16/19, 84.2%): the second whale arrives close to the first. On FAST openings the recorder then left the top 10 m in 85–95% of cases, against 8% on SLOW ones. This is a timing correlation, not a stage check - the two whales may share the same movement. |
+
 [Try the calculations](experiments/) · [Read the failures and corrections](theories/failed/) · [Discovery review history](DISCOVERY_REVIEWS.md)
 
 ## How to join the research
