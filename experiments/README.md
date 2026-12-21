@@ -1651,6 +1651,53 @@ It reproduced all 76 scored raw peak decisions. Exhaustive pairing
 of the 16 printed histories gave five time-neighbors with 1, 2, 1,
 1 and 2 shared pulses. No manual matching.
 
+## Calf stay
+
+[Plan](calf-stay-plan.md) · [Results](../theories/current/calf-stay.md)
+· [Hashes](calf-stay.sha256). From the repository root with Python
+3.14.8 and D set to an empty external directory. Allow 1 GB plus
+the environment. The first script checks all 17 files. No manual marks.
+
+```sh
+mkdir -p "$D"
+raw=https://raw.githubusercontent.com
+curl -fsSL --retry 2 "$raw/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/sperm-whale-dialogues.csv" -o "$D/sperm-whale-dialogues.csv"
+file=dswp-2014-2016-retagged-maor-2025.csv
+curl -fsSL --retry 2 "$raw/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/$file" -o "$D/$file"
+tags=https://elsevier.digitalcommonsdata.com/public-files/datasets/msvscjgtfp/files
+curl -fsSL --retry 2 "$tags/2c31b89a-60b6-49cf-8d41-097e9b534d3e/file_downloaded" -o "$D/sw14_106aprh10.mat"
+curl -fsSL --retry 2 "$tags/ce2011a4-318c-44a0-bd69-f294450fe6d8/file_downloaded" -o "$D/sw14_106bprh10.mat"
+curl -fsSL --retry 2 "$tags/db0de7b4-56c8-41eb-826a-b4d0aa7cbc72/file_downloaded" -o "$D/sw14_119aprh10.mat"
+curl -fsSL --retry 2 "$tags/aee25f53-1201-420d-abaf-8125b012f5c8/file_downloaded" -o "$D/sw14_119bprh10.mat"
+curl -fsSL --retry 2 "$tags/db5224fd-a9de-4309-a43d-734e19d1a3d3/file_downloaded" -o "$D/sw15_078aprh10.mat"
+curl -fsSL --retry 2 "$tags/945a363a-72c7-4a28-ae5b-ab2817e8841a/file_downloaded" -o "$D/sw15_078bprh10.mat"
+curl -fsSL --retry 2 "$tags/ada762ea-9210-4f48-af5c-1316204ad967/file_downloaded" -o "$D/sw15_078cprh10.mat"
+curl -fsSL --retry 2 "$tags/b3458fd3-b4bd-416a-ac1f-814f1c34def1/file_downloaded" -o "$D/sw15_090aprh10.mat"
+curl -fsSL --retry 2 "$tags/47108743-c5e1-4ebc-a4c4-f35ef2bf8df0/file_downloaded" -o "$D/sw15_090bprh10.mat"
+curl -fsSL --retry 2 "$tags/f002e98a-51bc-4a7e-adf4-414984bdb90b/file_downloaded" -o "$D/sw15_091aprh10.mat"
+curl -fsSL --retry 2 "$tags/d93e9108-2c46-4301-b5cc-4563c22951cf/file_downloaded" -o "$D/sw15_091bprh10.mat"
+curl -fsSL --retry 2 "$tags/141fb6c6-4764-43b6-bcc4-3dc6b68ce10c/file_downloaded" -o "$D/sw15_100aprh10.mat"
+curl -fsSL --retry 2 "$tags/a877ae86-bd37-4646-88f6-29ead14f2e7e/file_downloaded" -o "$D/sw15_100bprh10.mat"
+curl -fsSL --retry 2 "$tags/d0af1f15-e019-4f98-baca-01ae7c4bf321/file_downloaded" -o "$D/sw16_133aprh10.mat"
+curl -fsSL --retry 2 "$tags/b844b5a5-d3e9-494b-a6b0-780dfed8e99d/file_downloaded" -o "$D/sw16_133bprh13.mat"
+python3 -m venv "$D/env"
+P="$D/env/bin/python"
+"$P" -m pip install numpy==2.5.5 scipy==1.18.1
+"$P" -I experiments/calf_stay.py "$D" > "$D/stay.log"
+"$P" -I experiments/calf_posture.py "$D" "$D/stay.log"
+cat "$D/stay.log"
+```
+
+Expect 12 cases, 12 correct from tempo, 10 from recipient speed alone,
+12 from either speed. No 2016 recipient survives the exclusions.
+The case lines give S01 row, A, B, fast, both speeds in m/s, B pitch
+in degrees, visit delay in seconds, mapped B onset and fifth click
+in ns and matching B rows with signed fifth-click residuals in ns.
+The check reports sound, speed and speed with pitch, then depth,
+time since shallow and peak depth alone and each with speed.
+Expect 12, 10, 10, 10, 8, 10, 12, 11, 12. Path shortfalls in ms are
+at 1,536 then 1,600 m/s, each for the observed gap then 20 m less.
+
 ## Bottom pressure test
 
 [Plan](bottom-pressure-plan.md) · [analysis](bottom_pressure.py) · [results](../theories/current/bottom-pressure.md).
@@ -2134,6 +2181,69 @@ python3 -m venv "$D/pulse-env"
 ```
 
 The [plan](boundary-plan.md) fixes the windows and thresholds. Expect 12 eligible calls, eight abstentions, four annotation hits. At .70 expect zero triples in the four forecast windows, recovery of 2/3 marked triples in the matched set and 5/6 in the broader set. The sets overlap. Read each line as time in ms from the anchor and second-highest absolute normalized waveform match. An asterisk means a mark from another row within 2 ms. Row numbers include the header. Search uses the same two-pass fourth-order Butterworth bandpass on templates and candidates, no hand corrections. A separate computation with explicit sample windows and dot products matched all 19 searches and 19 shifted windows.
+
+## The other voice's own timing
+
+[T02 result](../theories/failed/recipient-clock.md) · [plan and later
+diagnostics](recipient-clock-plan.md). Keep the [S01 dialogue
+CSV](#start-with-one-file) and [27 S04 worksheets](#other-recordings)
+in the external directory D above. Add only the [S19A
+CSV](../SOURCES.md#s19a-retagged-deployment) below. Tested with Python
+3.12.14. Run from the repository root.
+
+~~~sh
+mkdir -p "$D/retagged" "$D/audit"
+curl -fLsS https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv -o "$D/retagged/codas.csv"
+python3.12 -m venv "$D/clock-env"
+P="$D/clock-env/bin/python"
+"$P" -m pip install numpy==2.3.5 scipy==1.17.0 xlrd==2.0.2
+export OPENBLAS_NUM_THREADS=1
+"$P" -I experiments/recipient_checks.py
+"$P" -I experiments/recipient_clock.py "$D" --details > "$D/audit/clocks.txt"
+"$P" -I experiments/recipient_forecast.py "$D" --details > "$D/audit/forecast.txt"
+"$P" -I experiments/recipient_checks.py "$D" > "$D/audit/checks.txt"
+"$P" -I experiments/recipient_audit.py "$D" "$D/audit/clocks.txt" "$D/audit/forecast.txt"
+grep '^transfer delayed' "$D/audit/clocks.txt"
+grep '^loss primary transfer' "$D/audit/forecast.txt"
+grep -E '^(same|past|both) transfer' "$D/audit/checks.txt"
+~~~
+
+The first check uses no whale files. Expect nine synthetic delayed pairs
+against nine at equal elapsed time for steady clocks, then nine against
+0.25 with a changing pace and an imposed response. The remaining calls
+check SHA-256 before parsing. Use the first S04 worksheet, Focal from
+column two and first and last marked clicks from column five onward.
+For CSVs use Whale, TsTo and the sum of positive intervals through
+nClicks. Round each time or gap to integer nanoseconds. No manual
+assignment. The one-second padding on either side is for rotations
+only. With padded span L use shifts 5 + k(L−10)/200 s for k = 0…199.
+
+- Expect 107 vs 74.705, then 97 vs 59.810 shifted and 93.02951
+  age-matched on 396 opportunities. Each anchor row starts with date,
+  recording, source row (header 1), other role, prior start category,
+  exclusion and number of comparisons. Five groups give observed,
+  rotated, same-age, nearest and filtered counts. Each group gives
+  delayed all, delayed first, early all and early first. Missing
+  controls print nan.
+- Expect 543 later intervals and loss 3.18135, 3.17631 and 3.18354.
+  Each bin row gives date, recording, current and next source rows,
+  role, zero-based quarter, hit, fixed and true ending flags, then
+  three probabilities. Loss lines end in each simpler model's loss
+  minus the full model's loss. Positive favors the full model.
+  Risk rows count marks, intervals, unclosed intervals, nonpositive
+  gaps and gaps over ten seconds. Exposure rows list bins, hits,
+  flagged bins, their hits and the three expected hit counts.
+- On the same 396 opportunities expect 76.05858 for a random moment
+  per interval and 59.85377 weighted by available time. With earlier
+  comparisons only, expect 91 vs 83.70660 on 372 opportunities.
+
+The [independent audit](recipient_audit.py) reads the same source files
+and the two detailed logs. It imports none of the scoring scripts.
+It checks 6,902 opportunities using direct time differences, rebuilds
+the 54,425 forecast bins, refits the three primary models with Newton’s
+method and separately integrates the random placements. Expect all
+labels to match and the maximum probability difference to be below
+0.00001. The date loss tolerance is 0.000001. Keep assertions enabled.
 
 ## Coda and first-click clocks
 

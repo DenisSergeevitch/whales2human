@@ -52,4 +52,9 @@ Off [Guadeloupe](guadeloupe.md), 74 regular windows yielded no recent pair with 
 
 The [return clock](return-clock.md) tested time until the next marked start. It missed two criteria and leaves the joint pattern question open.
 
+In the [delayed-start test](../failed/recipient-clock.md), much of
+the peak also appeared at the same time since B last started. Adding
+A's actual ending worsened forecasts on all three later dates. Test
+a change of pace where the two schedules diverge.
+
 The [CETI example](short-echo.md) matches CETI23-016. Group them together. All five recent history pairs shared pulses.
