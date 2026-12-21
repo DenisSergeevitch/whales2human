@@ -190,4 +190,6 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-21 by @gulldan in [#81](https://github.com/DenisSergeevitch/whales2human/pull/81). No discovery changed. The [two-tag check](theories/current/two-tag-order.md) had one conditional April example and no reliable forecast gain. The [May replay](theories/current/two-tag-order.md#replay-on-20-may-2018) had no qualifying pair.*
 
+*Reviewed 2026-12-20 in [#230](https://github.com/DenisSergeevitch/whales2human/pull/230). No discovery changed. Both [three-click forecasts](theories/failed/approach-three.md) missed the development target and lost on both May dates.*
+
 *Reviewed 2026-12-20 in [PR #285](https://github.com/DenisSergeevitch/whales2human/pull/285). No discovery changed. The [PASCAL direction forecast](theories/current/pascal-directions.md) had only three test dates and no direct-path or listener identification for W03.*

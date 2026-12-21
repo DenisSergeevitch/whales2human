@@ -3732,3 +3732,23 @@ done
 ```
 
 Expect 2,634 channels, both controls within 1 ms of 0.5 s, 21,981 and 22,088 possible broad placements (22,017 and 22,189 shifted) and zero tight placements. The same command repeats May. Both audio checks use the absolute output of a forward-backward third-order Butterworth bandpass from 2 to 18 kHz. The ±1 ms local maxima for WhAM must exceed six times the channel median. May uses the local median within ±50 ms. See [the plan](two-tag-audio-plan.md) for the distinct matching and control windows.
+
+## Approaching the other opening
+
+[T02 report](../theories/failed/approach-three.md) · [Frozen rules](approach-three-plan.md). Keep the inputs outside the clone. Get the [S01 CSV](#start-with-one-file) and exactly the 27 [S04 worksheets](#other-recordings) in their original formats. Save the [S19A table](../SOURCES.md#s19a-retagged-deployment) as indicated below. The programs verify the file versions. Source data and audio are not bundled. Python 3.11+ and xlrd 2.0.2 suffice. Run from the repository root, with D set to your external input directory.
+
+```sh
+mkdir -p "$D/S19A" "$D/out"
+curl -fLsS https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv -o "$D/S19A/retag.csv"
+python3 -m venv "$D/env"
+P="$D/env/bin/python"
+"$P" -m pip install xlrd==2.0.2
+"$P" -I experiments/approach_three.py "$D" --cases > "$D/out/primary.tsv" 2> "$D/out/summary.txt"
+"$P" -I experiments/approach_three.py "$D" --skips > "$D/out/skips.tsv"
+"$P" -I experiments/approach_independent.py "$D" > "$D/out/independent.tsv" 2> "$D/out/recount.txt"
+"$P" -I experiments/check_approach.py "$D/out/primary.tsv" "$D/out/independent.tsv"
+```
+
+Expect 827 unique matches over 17 fields. Each tab-separated row has the excerpt name, original line numbers of current A, prior A, last B and next mark (header 1), outcome, history probability, both cue signs, both candidate probabilities, clean flag, two older-B signs, swapped shape sign and two rotation signs. Pairs are span then shape. NA identifies unavailable controls. The skip list has excerpt, line and reason for 2,197 exclusions within included excerpts. Ten omitted sheets are listed separately in the summary.
+
+Development date means for history, span and shape are .237195, .240432 and .237179. The same scores for April 2016 are .246514, .231775 and .246434 and for May 2018 are .259609, .264267 and .263013. The 2016 case listing and excerpt deletions are post hoc. No manual choice determines a forecast.
