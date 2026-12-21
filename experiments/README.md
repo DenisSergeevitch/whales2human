@@ -2959,6 +2959,26 @@ retained targets touching them (all 2015-03-31). It then applies the
 [#159](https://github.com/DenisSergeevitch/whales2human/pull/159) overlap rule
 to S05 and should print 5,731 of 5,731 `SegmentWhale` labels reproduced in 17
 recordings (3,969 label 1), 0 mismatches.
+## Identity coda reply
+
+[T-189](../theories/failed/identity-reply.md) uses [S19A](../SOURCES.md#s19a-retagged-deployment) (`dswp-2014-2016-retagged-maor-2025.csv`) and the [S05](../SOURCES.md#s05-birth-encounter) Haifa CSV under the external directory `D`, as `$D/S19A/` and `$D/S05/`. Both scripts check SHA-256 and use only the Python standard library. Neither needs manual decisions. From the repository root run
+
+```sh
+python3 -I experiments/identity_reply.py "$D"            # about 70 s with 2 x 1,000 shuffles
+python3 -I experiments/identity_reply_check.py "$D"      # separate recount, no shuffles
+```
+
+Tested with Python 3.12. The [plan](identity-reply-plan.md) fixes the tags, eligibility, features and the four failure criteria. Expected output from `identity_reply.py`:
+
+- Development reconciliation: 2,423 coda rows = 1,153 events + 1,270 excluded. That gives 599 scored 1+1+3 and 310 other triggers. The exclusions print "recipient already calling" (plan step 3: a start strictly inside the caller's coda) as 288 / 125 and the post hoc labelled "extra screen: active at t0 or starts at t0" as 19 / 26 (1+1+3 / other). The earlier version printed them merged as 307 / 151. On later dates the split is 55 / 37 and 7 / 10 (earlier merged 62 / 47).
+- Leave-one-date-out: a date-averaged gain of −0.0007 that is positive on 4/7 dates, with negative coefficients in 0/7 folds. The shuffle 95th percentile is +0.0010, and 349/1,000 shuffles did at least as well.
+- Without sw061b: −0.0015, with 360/1,000. Bound with unknowns at 10 s: −0.0012. `VERDICT: fails`.
+- Later dates: gains of +0.0006, +0.0026, +0.0001 and +0.0026 on sw091b, sw100b, sw133b and sw134a. The development-fit coefficient is +0.0228.
+- S05, printed as an annotation-consistency check only (not recipient evidence, see [#159](https://github.com/DenisSergeevitch/whales2human/pull/159)): a ratio threshold of 1.20 (2,334/2,423), 5,731 rows = 2,932 events + 2,799 excluded, and a recording-averaged gain of +0.0002, positive on 9/17. The earlier version gave 2,931 + 2,800 with Python 3.12 `sum` (2,930 with left-to-right addition). Both scripts now use `math.fsum(start, intervals)` rounded to 1 ns, with equal rounded times as ties (an end at t0 counts as finished), so counts no longer depend on the Python version. S19A results do not change.
+- Wearer split (descriptive, post hoc correction after review): the disputed-credit screen across all S19A tag views finds 58 links touching 109 role-1 rows. It removes 3 scored sw090b events. Wearer-as-recipient medians are 2.667 / 3.022 s (n 170 / 131), and other-recipient medians are 2.487 / 2.679 s (n 428 / 177). The unscreened local-role split of the earlier version is still printed: 2.671 / 3.036 s (171 / 132) and 2.487 / 2.670 s (428 / 178). The post hoc leave-one-date-out without the screened events gives −0.0007, 4/7 positive and 0/7 negative coefficients.
+- Planned-rule sensitivity (post hoc, printed last): only starts strictly inside the caller's coda exclude. Development: 2,423 rows = 1,198 events + 1,225 excluded, 615 / 329 scored. Leave-one-date-out −0.0005, positive on 5/7, negative coefficients 0/7, shuffle 95th percentile +0.0010 and 343/1,000. Without sw061b −0.0014 (349/1,000). Bound −0.0010. `planned-rule criteria: fails (a False; b True; c False; d False)`. Later dates +0.0002, +0.0027, −0.0000 and +0.0012 (coefficient +0.0194). S05 3,103 events, +0.0003 on 10/17. The checker prints the same split as `already_*` and `extra_*` columns and repeats the planned-rule counts and leave-one-date-out (−0.00048, 5/7).
+
+`--details` lists every development event with its S19A row (header = 1), roles, label and latency or `unknown`. The checker prints the same per-tag counts and mean absolute errors to five decimals.
 
 ## Time to the next buzz
 
