@@ -17,7 +17,8 @@ def orientation(sensor, sign):
 
 
 def audit(folder, tag, sensor):
-    path = next((folder / "S06").glob(f"sw??_{tag}prh10.mat"))
+    name, = [key for key in source.HASHES if key.endswith(f"_{tag}prh10.mat")]
+    path = source.checked(folder, name)
     mat = loadmat(path, variable_names=["Aw", "Mw"])
     for sign in (-1, 1):
         rotation = orientation(sensor[::10], sign)
@@ -73,13 +74,15 @@ def forecast(x, y, groups, keep):
 
 
 def losses(tags, mask, y, p, q):
-    return np.array([[np.mean((v[tags == d]-y[tags == d])**2) for v in (p, q)]
-                     for d in np.unique(tags[mask])])
+    rows = []
+    for d in np.unique(tags[mask]):
+        m = mask & (tags == d)
+        rows.append([np.mean((v[m]-y[m])**2) for v in (p, q)])
+    return np.array(rows)
 
 
 def summary(tags, mask, y, p, q):
-    return np.mean([[(v[m]-y[m]) @ (v[m]-y[m])/m.sum() for v in (p, q)]
-                    for d in np.unique(tags[mask]) if (m := mask & (tags == d)).any()], axis=0)
+    return losses(tags, mask, y, p, q).mean(axis=0)
 
 
 def score(trials, sensors, transfer):
