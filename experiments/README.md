@@ -4232,7 +4232,7 @@ depth separations. No manual steps.
 
 ## Remote loudness and onset order
 
-[Report](../theories/current/remote-loudness-join.md) · [Pre-registered plan](remote-loudness-join-plan.md) · [Scorer](remote_loudness_join.py) · [Independent check](remote_loudness_join_check.py).
+[T-1033 report](../theories/current/remote-loudness-join.md) ([PR #1033](https://github.com/DenisSergeevitch/whales2human/pull/1033)) · [Pre-registered plan](remote-loudness-join-plan.md) · [Scorer](remote_loudness_join.py) · [Independent check](remote_loudness_join_check.py).
 
 Uses the 33 matched [S62R](../SOURCES.md#s62r-remote-codas) remote WAV and Haifa XLS pairs (`Remote/CETI22-*` and `Remote/CETI23-*`), SHA-256 verified against [paired-opening.sha256](paired-opening.sha256). Keep all source files under an external directory `$D/Remote/` outside the checkout. Tested on Python 3.11.12 with `numpy==2.4.6`, `scipy==1.17.1`, `soundfile==0.14.0`, and `xlrd==2.0.2`.
 

@@ -1,6 +1,6 @@
 # Remote loudness asymmetry does not reproduce the directional joining excess on S62R
 
-[T02 · Shared rhythm](shared-rhythm.md) · `@dreamdes7` · pre-registered on reused remote archive · 2026-12-21
+[T-1033](https://github.com/DenisSergeevitch/whales2human/pull/1033) · [T02 · Shared rhythm](shared-rhythm.md) · `@dreamdes7` · pre-registered on reused remote archive · 2026-12-21
 
 Related: [#737](https://github.com/DenisSergeevitch/whales2human/pull/737) (wearer onset-joining), [#865](https://github.com/DenisSergeevitch/whales2human/pull/865) (lead-placebo directional ratio `1.57` on S19A and `1.76` on May 2018), [#908](https://github.com/DenisSergeevitch/whales2human/pull/908) (May 2018 pulse-recovery masking asymmetry), [#914](https://github.com/DenisSergeevitch/whales2human/pull/914) (stereo source check on `sw061b`), [#579](https://github.com/DenisSergeevitch/whales2human/pull/579) (quiet overlapping train audit on S62R), [#62](paired-opening.md), [#126](coda-sonar.md) and [#129](role-free.md).
 

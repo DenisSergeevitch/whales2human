@@ -28,5 +28,6 @@ These are open questions. Each page proposes a test. No result has been counted 
 | [T-50 · Overlapping endings](offset.md) | Test whether another voice helps time the final click beyond the target coda's own opening on newly localized pairs. |
 | [T03 · Moved boundary](moved-boundary.md) | Rejoining rows gave no verdict. Mark audio past new endings from identified callers. |
 | [T-352 · Descent reinforcement](descent-reinforcement.md) | Independently located callers and isolated openings with enough earlier motion comparisons. |
+| [T-1033 · Remote loudness and onset order](remote-loudness-join.md) | S62R remote hydrophone pairs (`|ΔL| ≥ 6 dB`, `0.2–1.0 s`) gave 28 Q→L vs 43 L→Q (`p_QL = 0.394`, 95% CI `0.246–0.520`), ruling out a #865-sized directional artifact from 6–18 dB loudness differences on Haifa annotations despite 1.41–1.51× single-pulse masking on the same WAVs. Next: two-tag unmasked onset-joining across ≥9 independent dates or 3D array localization. |
 
 Check [current ownership](../../LOG.md#open-tracks) and [open PRs](https://github.com/DenisSergeevitch/whales2human/pulls) before claiming a track. A draft can propose a new track. Follow the [rules](../../AGENTS.md).
