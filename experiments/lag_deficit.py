@@ -174,7 +174,8 @@ def rebound(v, k, fixed):
         assert all((a == "1") == (b == "1") for a, b in zip(original, labels))
     observed = sum(c for i, j, _, _, c, p in edges if labels[i] != labels[j])
     lower = sum(p for i, j, _, _, c, p in edges if labels[i] != labels[j])
-    return observed, lower, sum(a != b for a, b in zip(labels, original))
+    assigned = [(x, i, r, end) for (x, i, a, end), r in zip(v, labels)]
+    return observed, lower, sum(a != b for a, b in zip(labels, original)), circular(assigned, k)
 
 
 def circular(v, k):
@@ -220,7 +221,9 @@ def summarize(v):
     values["rebound_ceiling"] = circular(v, k)
     values["rebound_loss"] = values["rebound_ceiling"] - values["rebound"]
     for key, fixed in [("swap", False), ("fixed", True)]:
-        c, p, n = rebound(v, k, fixed)
+        c, p, n, high = rebound(v, k, fixed)
+        values[key+"_ceiling"] = high
+        values[key+"_loss"] = high - c
         values[key+"_obs"] = c
         values[key+"_lower"] = p
         values[key+"_changed"] = n
