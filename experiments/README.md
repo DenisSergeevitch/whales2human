@@ -4229,3 +4229,7 @@ q = +0.11 m on 090a–090b (linear clock, 7.94 h) and third-voice residuals
 of −4.1 to +4.2 ms. Each bout line lists its first and last S01 row (the
 header is row 1), its links in each direction, change, standard error and
 depth separations. No manual steps.
+
+## T02 · A lull under changing caller labels
+
+[Result and replay](lag-deficit.md) · [Exploratory plan](lag-deficit-plan.md). On the retained S01 starts in [#1027](https://github.com/DenisSergeevitch/whales2human/pull/1027), 365 close pairs across labels suffice for a pooled deficit one to three seconds apart against the short shifts with up to five labels. The following rebound can reverse if membership of label 1 may change.

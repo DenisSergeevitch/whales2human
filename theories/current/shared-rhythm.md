@@ -58,3 +58,7 @@ In the [delayed-start test](../failed/recipient-clock.md), much of
 the peak also appeared at the same time since B last started. Adding
 A's actual ending worsened forecasts on all three later dates. Test
 a change of pace where the two schedules diverge.
+
+## Which lag contrasts survive a change of callers?
+
+On the fixed S01 selection of [#1027](https://github.com/DenisSergeevitch/whales2human/pull/1027), [a bound over assignments](../../experiments/lag-deficit.md) shows that enough close pairs across labels force a shortage at one to three seconds relative to the short shifts. A reassignment keeping every close pair's same/different status can reverse the rebound at three to four seconds. Fixing label 1 as well as the number of labels and overlap statuses prevents that reversal. This limits what the lag pattern tells us about caller-specific responses. Try prediction given each caller's own timing and joint activity on independent recordings.

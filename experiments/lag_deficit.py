@@ -194,6 +194,52 @@ def circular(v, k):
                for z in (y-x, length-(y-x)) if z < reach)
 
 
+def anchored(v, k, width=6):
+    """Bound E - C at 3–4 s when membership of label 1 and clash statuses stay fixed."""
+    has_one = any(r == "1" for _, _, r, _ in v)
+    if k == 2 and has_one:
+        return circular(v, k) - sum(a != b and 3*U <= y-x < 4*U
+                                    for (x, _, a, _), (y, _, b, _) in combinations(v, 2))
+    reach = (2 * (k-1) + 4) * U
+    span = v[-1][0] - v[0][0]
+    assert span > 2 * reach
+    index = {}
+    for i, row in enumerate(v):
+        if row[2] != "1":
+            index[i] = len(index)
+    adj = [[] for _ in index]
+    expiry = list(range(len(index)))
+    pads = set()
+    seam = []
+    fixed = F()
+    scale = factorial(k-1) * (3*W)**(k-1) * k * (k-1)
+    for i, j in combinations(range(len(v)), 2):
+        x, _, a, end = v[i]
+        y, _, b, _ = v[j]
+        z = y - x
+        clash = end > y
+        assert not clash or a != b
+        if span-z < reach and not (a == b == "1"):
+            seam.append(span-z)
+        if z >= reach and not clash:
+            continue
+        if z < reach and not clash and (a == "1") == (b == "1"):
+            pads.add(z)
+        cost = probability(k, z, 3*U, 4*U) - int(3*U <= z < 4*U)
+        if i not in index or j not in index:
+            fixed += cost * (a != b)
+        elif index[j] - index[i] > width:
+            fixed += cost if clash else max(0, cost)
+        elif cost or clash:
+            assert (cost*scale).denominator == 1
+            adj[index[j]].append((index[i], int(cost*scale), clash))
+            expiry[index[i]] = max(expiry[index[i]], index[j])
+    # Permit all possible cross pairs at the seam together at any possible pad.
+    fixed += max((sum(probability(k, z+p, 3*U, 4*U) for z in seam if z+p < reach)
+                  for p in pads), default=0)
+    return fixed + F(maximum(k-int(has_one), 0, adj, expiry), scale)
+
+
 def summarize(v):
     k = len(set(row[2] for row in v))
     values = Counter()
@@ -218,6 +264,7 @@ def summarize(v):
         values[key] = max(x for x in nums if x is not None)
     values["rebound"] = sum(c for i, j, _, _, c, p in pairs(v, k, 3*U, 4*U)
                             if v[i][2] != v[j][2])
+    values["anchored"] = anchored(v, k)
     values["rebound_ceiling"] = circular(v, k)
     values["rebound_loss"] = values["rebound_ceiling"] - values["rebound"]
     for key, fixed in [("swap", False), ("fixed", True)]:
@@ -275,6 +322,19 @@ def test():
                            if reward or sum(b for i, j, b, w in costs if a[i] == a[j]) <= budget)
                 assert upper(v, k, **opts) == best
                 assert upper(v, k, width=2, **opts) >= best
+    for k in (2, 3, 4):
+        for one in (0, 1):
+            v = [(t*W, i, str(1 + i%k + one*k), t*W+U)
+                 for i, t in enumerate([0, 1, 5, 7, 9, 65, 69])]
+            bound = anchored(v, k, 3)
+            for seq in product(set(x[2] for x in v), repeat=len(v)):
+                if len(set(seq)) < k or any((x[2]=="1") != (r=="1") for x, r in zip(v, seq)):
+                    continue
+                u = [(x, i, r, end) for (x, i, a, end), r in zip(v, seq)]
+                if any(a == b and end > y for (x, _, a, end), (y, _, b, _) in combinations(u, 2)):
+                    continue
+                c = sum(a != b and 3*U <= y-x < 4*U for (x, _, a, _), (y, _, b, _) in combinations(u, 2))
+                assert circular(u, k) - c <= bound
     print("Hand checks and 36 exhaustive comparisons passed")
 
 
