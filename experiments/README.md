@@ -4229,3 +4229,25 @@ q = +0.11 m on 090a–090b (linear clock, 7.94 h) and third-voice residuals
 of −4.1 to +4.2 ms. Each bout line lists its first and last S01 row (the
 header is row 1), its links in each direction, change, standard error and
 depth separations. No manual steps.
+
+## Paired peaks
+
+[T-573](../theories/current/paired-crests.md) · [plan](paired-crests-plan.md).
+From the repository root with Python 3.12.8 and NumPy 2.0.1, use
+[S101B](../SOURCES.md#s101b-buzz-tables) outside the clone. No manual labels.
+
+```sh
+D="$(mktemp -d)"
+curl -fLsS --retry 2 'https://public-pages-files-2025.frontiersin.org/articles/417124/file/Data_Sheet_1.ZIP/417124_supplementary-materials_datasheets_1_zip/1' -o "$D/buzz.zip"
+python3 -I experiments/paired_crests.py "$D/buzz.zip" > "$D/scores"
+python3 -I experiments/crest_audit.py "$D/buzz.zip" > "$D/audit"
+grep -E '^variant|^all |^equal' "$D/scores"
+grep '^timed' "$D/audit"
+```
+
+Expect 12 training, 8 and 1 test cases, all five losses zero.
+Event rows give P, A, B, cue, outcome and probabilities for B alone,
+context, cue, displaced and band-displaced cues. Summary rows give n,
+cue positives, outcome positives, joint positives, closer, worse and
+mean losses in the same order. Audit triples give opening then whole
+A/B indicators (None if unavailable). Expect 41, 19 and 18 timed cases.
