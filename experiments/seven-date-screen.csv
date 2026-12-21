@@ -1,0 +1,40 @@
+pr,owner,head,wins,ties_ruled_out,quote
+8,Tmit1,7b206977aba8,1,0,harder to predict on six of seven dates
+22,vicistomin,18908ad52f3d,1,0,increased error on six of seven dates
+91,abarsegov,fcbd468dcd56,1,0,increased error on six of seven dates
+156,TeaOwl,4e321d8d9501,3,1,reduced Brier loss on only three of seven dates
+161,Takexito,3d90e0d2c0b7,2,1,Positive on 2 of 7 dates
+189,Takexito,d6e5aa7bce65,4,1,Dates with positive gain | 4/7
+214,Takexito,3f172622a03c,4,1,Dates with positive gain | 4/7
+219,Takexito,251b59dc4dce,3,1,Dates with positive gain | 3/7
+232,Waland2,38b36fbcbccd,5,1,helped on five of seven earlier dates
+233,Waland2,10fb0c9c2dcb,2,0,beat the two-voice forecast on five of seven dates
+240,yesetsissenov,95759db1a467,2,1,positive on 2/7 dates
+250,yesetsissenov,ed5c531fd6b6,5,1,(5/7 dates)
+252,yesetsissenov,30304d523286,2,1,(2/7 dates)
+253,yesetsissenov,1ff5684cb4db,5,1,(5/7 dates)
+254,yesetsissenov,ecb2d08f7b05,5,1,(5/7 dates)
+255,yesetsissenov,bf5bcc9716a2,4,1,(4/7 dates)
+256,yesetsissenov,4962701c1bc1,1,1,(1/7 dates)
+257,yesetsissenov,70e4cfde87de,5,1,(5/7 dates)
+258,yesetsissenov,8840fdc26e34,2,1,(2/7 dates)
+259,yesetsissenov,8560efc1df15,4,1,(4/7 dates)
+260,yesetsissenov,c1895356a4a1,4,1,(4/7 dates)
+261,yesetsissenov,32490d9ae4ef,7,1,(7/7 dates)
+262,yesetsissenov,e76f59ac56ce,1,1,(1/7 dates)
+263,yesetsissenov,3711e54ab525,1,1,(1/7 dates)
+264,yesetsissenov,7ae6effae30b,5,1,(5/7 dates)
+265,yesetsissenov,6d6f96ceade9,4,1,(4/7 dates)
+267,yesetsissenov,d829002e931a,2,1,(2/7 dates)
+268,yesetsissenov,becdd5df0ee0,1,1,(1/7 dates)
+269,yesetsissenov,ee56933e337d,7,1,(7/7 dates)
+274,yesetsissenov,eac09dca0354,5,1,(5/7 dates)
+281,eugeneasib,343c7dc32d07,3,1,only three of seven days
+329,Waland2,7d1a246ab82a,3,0,raised turning error on four of seven dates
+335,hege17,ee9d9755b429,3,1,(3/7 dates)
+343,lemonleks,b42f5475a717,5,1,+0.005175] | 5/7 | 0.417 | Fail
+358,Waland2,36d814f631bd,2,1,Only two of seven dates improved
+359,khakhulin,23cf5e969530,4,1,It won 4/7 and 0/3
+366,Waland2,246d76acc1a3,3,1,Just 3/7 earlier dates improved
+376,aumkara,9133d60dd8f2,1,0,won on six of seven development dates
+413,khakhulin,863e20a5050d,4,1,They helped on 4/7 and 1/3 dates

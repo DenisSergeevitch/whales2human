@@ -46,3 +46,21 @@ Tests share dates, rows and baselines and are not independent. The owner
 interval does not remove that. Unreported attempts are invisible. A win count
 ignores effect size. A null here cannot show that whales ignore each other,
 only that this set of screens does not stand out from chance.
+
+## Selection notes, fixed before any tally
+
+39 rows in [the table](seven-date-screen.csv), read from 420 PRs. A reworded
+search for other seven-date counts found no further row.
+
+- Six rows report only "worse on k of seven" without ruling out ties
+  (`ties_ruled_out` = 0). The plan would drop them. All have at least three
+  losses, so none can reach five wins whatever the ties. Dropping them would
+  remove only low counts and favor a signal. Keep them in the primary share,
+  take 7 - k as the most wins possible, and report the share without them.
+- #260 counts dates improved although its coefficient had the wrong sign.
+- Excluded: #6 (seven dates compare repetition with a fitted model, not the cue
+  with its history), #108 (its PR text gives six dates but no seven-date count),
+  #251 and other counts of six or fewer dates, #298 and #271 (no complete win
+  count), #242 and #349 (count given only for a sensitivity run), #346 (best case
+  in hindsight), #394 (removes a boost), #356 and #412 (no other voice), #324 and
+  #339 (other recordings), #218 (no forecast).
