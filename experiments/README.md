@@ -4229,3 +4229,19 @@ q = +0.11 m on 090a–090b (linear clock, 7.94 h) and third-voice residuals
 of −4.1 to +4.2 ms. Each bout line lists its first and last S01 row (the
 header is row 1), its links in each direction, change, standard error and
 depth separations. No manual steps.
+
+## T-595 Four identical opening orders
+
+[Report](../theories/failed/four-repeats.md) · [Plan](four-repeats-plan.md)
+
+Use Python 3.13.11 with the standard library only. Get the pinned inputs from
+[Diamant et al. (2026), S82R](../SOURCES.md#s82r-recording-identifiers) and [Sharma et al. (2024), S01](../SOURCES.md#s01-dominica-dialogues).
+Place `Results.xlsx` and `sperm-whale-dialogues.csv` one directory above the checkout.
+Run from the repository root with assertions enabled.
+
+```sh
+python3.13 -B experiments/four_repeats.py ../Results.xlsx ../sperm-whale-dialogues.csv
+```
+
+The [script](four_repeats.py) checks the source digests and prints aggregate results.
+Four identical orders occurred in 21 of 104 recorded excerpts. The date-balanced rate was 19.1% versus 3.4% to 14.6% expected across five generators. The [shared reader and models](opening_history.py) are included in this branch.
