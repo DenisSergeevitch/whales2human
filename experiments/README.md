@@ -4232,7 +4232,7 @@ depth separations. No manual steps.
 
 ## BMH-7 3D TDOA and 35-date blind pace test
 
-[Plan](bmh-3d-pace-plan.md) · [manifest](bmh-3d-pace.sha256) · [primary pipeline](bmh_3d_pace.py) · [independent checker](bmh_3d_pace_check.py) · [report](../theories/current/bmh-3d-pace.md).
+[T-1064](../theories/current/bmh-3d-pace.md) · [#1064](https://github.com/DenisSergeevitch/whales2human/pull/1064) · [Plan](bmh-3d-pace-plan.md) · [manifest](bmh-3d-pace.sha256) · [primary pipeline](bmh_3d_pace.py) · [independent checker](bmh_3d_pace_check.py).
 
 Uses [S09 WhaleSonic](../SOURCES.md#s09-whalesonic) Bottom Hydrophones (7 channels, 200 kHz, CC BY 4.0) with piecewise-linear clock-residual interpolation from `bottom_hydrophones.yaml`. Keep all downloaded metadata, click caches, and temporary FLACs in an external directory `$D` outside this checkout. `--stream-clean` streams each of the 70 reserved FLAC files from ETH Zurich, verifies exact SHA-256 against `experiments/bmh-3d-pace.sha256`, caches compact click times (`< 30 MB` total), deletes each 300 MB FLAC immediately (peak disk `< 700 MB`), and scores the blind set. Tested with Python 3.13, `numpy==2.4.6`, `scipy==1.17.1`, `soundfile==0.14.0`, and `pyyaml`.
 

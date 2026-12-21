@@ -1,6 +1,6 @@
-# 3D TDOA localization and 35-date blind pace-coupling test on WhaleSonic bottom hydrophones
+# T-1064 · 3D TDOA localization and 35-date blind pace-coupling test on WhaleSonic bottom hydrophones
 
-[T02](shared-rhythm.md) · [F01](../failed/rapid-invitation.md) · `@dreamdes7` · 2026-12-22
+[T02](shared-rhythm.md) · [F01](../failed/rapid-invitation.md) · [#1064](https://github.com/DenisSergeevitch/whales2human/pull/1064) · `@dreamdes7` · 2026-12-22
 
 **Inconclusive (underpowered for small effects; strictly negative point estimate and 95% CI).** Across **35 strictly blind independent calendar dates** (`70` ten-minute 7-channel 200 kHz FLAC files = 11 h 40 min of raw audio; zero files overlapping [`#29`](array-pace.md), [`#70`](bottom-pressure.md), or development dates), our clock-corrected `BMH-7` 3D TDOA pipeline recovered **67 independently 3D-localized sperm whales** across 24 dates and **104 causal 10-second recipient windows across 9 independent dates** (7 dates never analyzed in any prior PR), with **0 false windows** on the Shifted-Cluster Decoy Control across all 70 files (`1` decoy whale, `0` decoy windows).
 
