@@ -4229,3 +4229,30 @@ q = +0.11 m on 090a–090b (linear clock, 7.94 h) and third-voice residuals
 of −4.1 to +4.2 ms. Each bout line lists its first and last S01 row (the
 header is row 1), its links in each direction, change, standard error and
 depth separations. No manual steps.
+
+## Matching turn direction
+
+[T-529 results](../theories/failed/turn-copy.md) · [Plan](turn-copy/plan.md) ·
+[S529C](../SOURCES.md#s529c-regular-clicks) and [S06 v2](../SOURCES.md#s06-depth-and-posture).
+From root with Python 3.12, curl and about 1 GB outside git, run
+
+```sh
+python3 -m venv ../turnenv
+py=../turnenv/bin/python
+"$py" -m pip install numpy==2.5.5 scipy==1.18.1
+X=experiments/turn-copy
+"$py" -I "$X/fetch.py" ../data
+"$py" -I "$X/score.py" ../data > ../rows.csv
+"$py" -I "$X/check.py" ../data ../rows.csv
+```
+
+No manual labeling. The scorer checks [all input hashes](turn-copy/files.sha256)
+and prints tag counts, clock checks, exclusions and controls to stderr.
+The private CSV lists every decision by A and first-clock cutoff second.
+A miss has updated ≥.5 and future ≤0 or updated <.5 and future >0.
+Expect 4,218 + 903 rows, equal-date .244233 → .244337 and 218 rotations.
+A clean clone with fresh environment and the same inputs produced identical
+CSV and stderr. A second implementation reconstructed all retained turns
+with sine/cosine sums and A flags with decimal intervals, then checked
+updates and recomputed losses using saved baseline predictions. It does
+not independently select rows or refit ridge.
