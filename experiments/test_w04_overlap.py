@@ -1,7 +1,10 @@
 """Synthetic checks for the frozen W04 overlap audit."""
+import io
+from contextlib import redirect_stdout
 from pathlib import Path
 import sys
 import unittest
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import w04_overlap as w
@@ -58,6 +61,19 @@ class Checks(unittest.TestCase):
         self.assertTrue(w.duplicate_view(first, [first]))
         self.assertTrue(w.duplicate_view(duplicate, [first]))
         self.assertFalse(w.duplicate_view(different, [first]))
+
+    def test_duplicate_view_is_an_overlap_partner(self):
+        copy = coda(1, (0, .3, .6, .8, .85), rec="a", tag="a")
+        duplicate = coda(2, (10.2, 10.5, 10.7, 10.9, 10.95), rec="b", tag="b")
+        target = coda(3, (10, 10.301, 10.601, 10.701, 10.751), rec="b", tag="b")
+        loaded = ({}, [copy, target], {}, [copy, duplicate, target])
+        with patch.object(w, "load", return_value=loaded), patch.object(
+                w, "overlap_rows", wraps=w.overlap_rows) as overlap, redirect_stdout(io.StringIO()):
+            w.run_source("s01", Path("unused"))
+        self.assertEqual(
+            [{row.row for row in call.args[0]} for call in overlap.call_args_list],
+            [{1, 2, 3}, {1, 3}])
+        self.assertIn(3, w.overlap_rows([copy, duplicate, target]))
 
 
 if __name__ == "__main__":

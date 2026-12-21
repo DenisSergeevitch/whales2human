@@ -27,7 +27,7 @@ DATES = {
 
 def read(path, source):
     assert hashlib.sha256(path.read_bytes()).hexdigest() == HASHES[source]
-    valid, previous, eligible = [], defaultdict(list), []
+    valid, all_valid, previous, eligible = [], [], defaultdict(list), []
     with path.open(encoding="utf-8-sig", newline="") as stream:
         for number, raw in enumerate(csv.DictReader(stream), 2):
             tag = raw["REC"][:6]
@@ -47,6 +47,7 @@ def read(path, source):
             item = {"row": number, "tag": tag, "date": DATES[tag],
                     "rec": raw["REC"], "role": raw.get("Whale", ""),
                     "n": n, "gaps": gaps, "times": times}
+            all_valid.append(item)
             old = previous[DATES[tag], n]
             if any(other["tag"] != tag and len(other["gaps"]) == len(gaps) and
                    all(abs(a - b) < .002 for a, b in zip(gaps, other["gaps"]))
@@ -59,7 +60,7 @@ def read(path, source):
                 eligible.append(item)
             else:
                 item["sharp"] = None
-    return valid, eligible
+    return valid, eligible, all_valid
 
 
 def peers_for(sharp, mild):
@@ -71,10 +72,10 @@ def peers_for(sharp, mild):
     return peers[:3]
 
 
-def disjoint(valid, eligible):
+def disjoint(partners, eligible):
     flagged = set()
-    for i, left in enumerate(valid):
-        for right in valid[i + 1:]:
+    for i, left in enumerate(partners):
+        for right in partners[i + 1:]:
             if left["rec"] == right["rec"] and max(
                     left["times"][0], right["times"][0]) < min(
                     left["times"][-1], right["times"][-1]) - 1e-9:
@@ -156,6 +157,14 @@ def rejoined(valid, eligible, same_role):
 
 
 EXPECTED_DISJOINT = {
+    "s01": {"sharp": 63, "mild": 368, "overlap_eligible": 278,
+            "disjoint_sharp": 20, "disjoint_mild": 133, "matched": 20,
+            "observed": 12, "expected": "17/6", "difference": "55/6"},
+    "s19a": {"sharp": 62, "mild": 364, "overlap_eligible": 274,
+             "disjoint_sharp": 20, "disjoint_mild": 132, "matched": 20,
+             "observed": 12, "expected": "17/6", "difference": "55/6"},
+}
+EXPECTED_DISJOINT_RETAINED = {
     "s01": {"sharp": 63, "mild": 368, "overlap_eligible": 276,
             "disjoint_sharp": 21, "disjoint_mild": 134, "matched": 21,
             "observed": 12, "expected": "17/6", "difference": "55/6"},
@@ -177,10 +186,13 @@ def main():
     parser.add_argument("--s19a", type=Path, required=True)
     args = parser.parse_args()
     for source, path in (("s01", args.s01), ("s19a", args.s19a)):
-        valid, eligible = read(path, source)
-        actual = disjoint(valid, eligible)
+        valid, eligible, all_valid = read(path, source)
+        actual = disjoint(all_valid, eligible)
         assert actual == EXPECTED_DISJOINT[source], (source, actual)
-        print(source, "disjoint", actual)
+        print(source, "disjoint (all valid partners)", actual)
+        retained = disjoint(valid, eligible)
+        assert retained == EXPECTED_DISJOINT_RETAINED[source], (source, retained)
+        print(source, "disjoint (retained partners)", retained)
         for same_role in (True, False):
             actual = rejoined(valid, eligible, same_role)
             assert actual == EXPECTED_JOINED[source, same_role], (source, same_role, actual)

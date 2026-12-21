@@ -512,7 +512,7 @@ The four Caribbean groups give **51/107 versus 34/1,293**, with **48/99 versus 1
 
 ### Overlap and boundary audit
 
-The [frozen W04 plan](w04-overlap-plan.md) and [results](w04-overlap-results.md) in [PR #494](https://github.com/DenisSergeevitch/whales2human/pull/494) test strict-overlap exclusions and 600 ms rejoining on the seven development encounters. The disjoint reading retains **12/21 vs 2.8333 expected** in both S01 and S19A, but only four dates contribute and whole-date sign-flip `p=0.125`; this is exploratory, not biological replication. Run `w04_overlap.py`, the five synthetic tests, and the independent `w04_overlap_check.py` with the commands in the results record.
+The [frozen W04 plan](w04-overlap-plan.md) and [results](w04-overlap-results.md) in [PR #494](https://github.com/DenisSergeevitch/whales2human/pull/494) test strict-overlap exclusions and 600 ms rejoining on the seven development encounters. The plan-primary all-valid partner reading gives **12/20 vs 2.8333 expected** on three dates in both S01 and S19A, so the frozen verdict is **inconclusive** (`p=0.125`). A retained-partner sensitivity preserves the earlier **12/21** four-date result; any-voice rejoining lowers O/E to about 1.6–1.7. This is exploratory, not biological replication. Run `w04_overlap.py`, the synthetic tests, and the independent `w04_overlap_check.py` with the commands in the results record.
 
 ## Fourth click and turns
 

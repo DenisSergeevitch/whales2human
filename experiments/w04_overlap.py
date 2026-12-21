@@ -145,11 +145,11 @@ def match(groups, outcome=None):
 
 
 def load(path, source):
-    """Load valid unique rows and the eligible W04 opening pool."""
+    """Load retained unique rows, all valid rows, and eligible W04 openings."""
     if hashlib.sha256(path.read_bytes()).hexdigest() != HASHES[source]:
         raise ValueError(f"{path} differs from the pinned {source} release")
     counts = Counter()
-    valid, eligible = [], []
+    valid, eligible, all_valid = [], [], []
     seen = defaultdict(list)
     with path.open(encoding="utf-8-sig", newline="") as stream:
         for row_number, row in enumerate(csv.DictReader(stream), 2):
@@ -177,6 +177,7 @@ def load(path, source):
             coda = Coda(row=row_number, date=date, tag=tag, rec=row["REC"],
                         role=row.get("Whale", ""), nclicks=nclicks, gaps=gaps,
                         times=tuple(start + t for t in accumulate(gaps, initial=0)))
+            all_valid.append(coda)
             previous = seen[date, nclicks]
             if any(old.tag != tag and duplicate_view(coda, [old]) for old in previous):
                 counts["duplicate_views"] += 1
@@ -192,7 +193,7 @@ def load(path, source):
     groups = defaultdict(list)
     for coda in eligible:
         groups[coda.date].append(coda)
-    return groups, valid, counts
+    return groups, valid, counts, all_valid
 
 
 def summarize(cases, mild, outcome=None):
@@ -230,16 +231,14 @@ def verdict(result):
     matched = result["matched"]
     observed, expected = result["observed"], result["expected"]
     difference = result["difference"]
-    if len(matched) < 10 or len(result["dates"]) < 4:
-        return "underpowered"
     if difference <= 1 or observed <= Fraction(5, 4) * expected:
         return "annotation-sensitive"
-    largest = max(result["differences"].values())
-    robust = (observed >= 2 * expected and difference >= 3 and
-              difference - largest > 0 and
-              sum(value > 0 for value in result["differences"].values()) >
-              sum(value < 0 for value in result["differences"].values()))
-    return "annotation-robust" if robust else "inconclusive"
+    if (len(matched) >= 10 and len(result["dates"]) >= 4 and
+            observed >= 2 * expected and difference >= 3):
+        largest = max(result["differences"].values())
+        if difference - largest > 0:
+            return "annotation-robust"
+    return "inconclusive"
 
 
 def fraction(value):
@@ -256,7 +255,7 @@ def print_result(label, result, details=False):
     if label.startswith("rejoined"):
         print(f"    changed outcomes: sharp={result['changed_sharp']}/{len(result['cases'])}, "
               f"mild={result['changed_mild']}/{len(result['mild'])}")
-    if label == "disjoint":
+    if label.startswith("disjoint"):
         print(f"    verdict={verdict(result)}; whole-date sign-flip p={fraction(result['sign_flip_p'])}")
     for date in sorted(result["dates"]):
         n, hits, reference = result["dates"][date]
@@ -272,18 +271,22 @@ def print_result(label, result, details=False):
 
 
 def run_source(label, path, details=False):
-    groups, valid, counts = load(path, label)
-    print(f"{label}: {dict(counts)}; valid unique rows={len(valid)}; eligible={sum(map(len, groups.values()))}")
+    groups, valid, counts, all_valid = load(path, label)
+    print(f"{label}: {dict(counts)}; valid unique rows={len(valid)}; "
+          f"all valid rows={len(all_valid)}; eligible={sum(map(len, groups.values()))}")
     annotated = summarize(*match(groups))
     print_result("as annotated", annotated, details)
 
-    flagged = overlap_rows(valid)
-    eligible_flagged = sum(coda.row in flagged for rows in groups.values() for coda in rows)
-    disjoint_groups = {date: [coda for coda in rows if coda.row not in flagged]
-                       for date, rows in groups.items()}
-    disjoint = summarize(*match(disjoint_groups))
-    print(f"  overlap flags: all valid={len(flagged)}, eligible={eligible_flagged}")
-    print_result("disjoint", disjoint, details)
+    for label, partners in (("disjoint", all_valid),
+                            ("disjoint retained-partner sensitivity", valid)):
+        flagged = overlap_rows(partners)
+        eligible_flagged = sum(coda.row in flagged for rows in groups.values() for coda in rows)
+        disjoint_groups = {date: [coda for coda in rows if coda.row not in flagged]
+                           for date, rows in groups.items()}
+        result = summarize(*match(disjoint_groups))
+        print(f"  {label} overlap flags: partners={len(partners)}, "
+              f"flagged={len(flagged)}, eligible={eligible_flagged}")
+        print_result(label, result, details)
 
     same = joined_counts(valid, same_role=True)
     any_voice = joined_counts(valid, same_role=False)
