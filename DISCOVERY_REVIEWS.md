@@ -159,3 +159,5 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-20 in [#107](https://github.com/DenisSergeevitch/whales2human/pull/107). No discovery changed. [Moving the call boundary](theories/current/moved-boundary.md) left [W01](discoveries/closing.md) with +18.33 of its +19.33 gain in Dominica. The planned check could not pass as written, so the test gives no verdict. The birth labels cannot identify a continuing caller.*
 
 *Reviewed 2026-12-20 for [#52](https://github.com/DenisSergeevitch/whales2human/pull/52). The [uneven-spacing test](theories/failed/regularity.md) leaves all four discoveries unchanged. Adding the other voice’s unevenness increased average error from 5.41 to 5.46 points in 78 returns.*
+
+*Reviewed 2026-12-20 in [#30](https://github.com/DenisSergeevitch/whales2human/pull/30). No discovery changed. The [recipient pitch forecast](theories/failed/recipient-pitch.md) saved 0.239° over history, below the planned 0.25° minimum, and lost to holding pitch fixed.*
