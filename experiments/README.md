@@ -3048,3 +3048,13 @@ check gives 74 complete triples. Expect 76 returns at the stricter
 gap limit and 60 with alternate tags. `--details` prints each source
 line's disposition for A and the prior, A and return lines, predictions
 and errors for each scored case. No manual labels or external model.
+
+## Seven-date screens together
+
+[Result and limits](seven-date-screen.md). Of 39 reported screens on the seven
+development dates, 10 won on at least five, against 8.84 from coin flips.
+Inconclusive. Needs no whale data.
+
+```sh
+python -I experiments/seven_date_screen.py
+```
