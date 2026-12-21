@@ -3258,3 +3258,27 @@ gains within 0.0000005 ms. Separate calculations also recovered the
 motion scores and direct B lookup. Truncating each REC at B3 preserved
 all 966 eligibility decisions and the selected prefix features. These
 are computation checks on the same dates.
+
+## Third role after two starts
+
+[T-51](../theories/failed/thirdvoice.md) · [Plan](thirdvoice-plan.md) ·
+[Sharma et al., S01](../SOURCES.md#s01-dominica-dialogues).
+Use the original CSV and `D` from [Start with one file](#start-with-one-file).
+Python 3.11+ standard library only. No manual assignments.
+
+```sh
+python3 -I experiments/thirdvoice.py "$D/S01/sperm-whale-dialogues.csv" --details
+```
+
+Expect 201 forecasts and 188 scores on five dates, with outside roles
+in 29/56 close and 48/132 farther starts. Equal-date Brier rises from
+0.164423 to 0.166424 after adding the cutoff. The script prints every
+refit and shift, then a separate post hoc check without earlier outside
+clicks crossing the pair (150 scores, gain +0.001415).
+
+Omit `--details` for summaries. With it, `skip` gives the reason and
+source lines, counting the header as line 1. Each `case` gives the
+segment, three source lines, close and outside flags, prior appearance
+of C's label, clearance in ms, two probabilities, two squared errors
+and an earlier outside click flag. Recount by averaging each error
+column within deployment, then averaging the five means.
