@@ -72,4 +72,10 @@ A fast five-click opening is associated with a very high departure rate in this 
 - At least a few dates with both speeds: one fast and one slow opening on the same date, with a listener unchanged in depth, would separate tempo from shared movement.
 - If the fast opening does help on independent encounters, keep the paired-follow evidence as a leading indicator and report the unsuccessful cases; if it does not, the simpler reading — one whale's clicks track the pair's shared departure cycle — remains the honest explanation, and intentional signaling stays open.
 
+## For the second analyst
+
+This is a hypothesis-forming, exploratory read of the paired-starts and dive-events evidence, not a settled answer.
+
+Would you please independently re-derive the 19 paired-starts sample and the 84.2% together count from `experiments/listener-forecast.py`, and check whether the paired-follow reading survives once the joint shared-movement / common-drift reading (both whales drifting together) is controlled for? An independent second implementation or a separate localisation pass would make this more than a descriptive timing correlation.
+
 [Inputs and credit](../SOURCES.md) · [Log](../LOG.md) · [Open question](../theories/current/dive-intention.md) · [Unsuccessful tests](../theories/failed/) · [Paired starts](paired-starts.md) · [Dive](dive.md)
