@@ -4229,3 +4229,20 @@ q = +0.11 m on 090a–090b (linear clock, 7.94 h) and third-voice residuals
 of −4.1 to +4.2 ms. Each bout line lists its first and last S01 row (the
 header is row 1), its links in each direction, change, standard error and
 depth separations. No manual steps.
+
+## Remote loudness and onset order
+
+[T-1033 report](../theories/current/remote-loudness-join.md) ([PR #1033](https://github.com/DenisSergeevitch/whales2human/pull/1033)) · [Pre-registered plan](remote-loudness-join-plan.md) · [Scorer](remote_loudness_join.py) · [Independent check](remote_loudness_join_check.py).
+
+Uses the 33 matched [S62R](../SOURCES.md#s62r-remote-codas) remote WAV and Haifa XLS pairs (`Remote/CETI22-*` and `Remote/CETI23-*`), SHA-256 verified against [paired-opening.sha256](paired-opening.sha256). Keep all source files under an external directory `$D/Remote/` outside the checkout. Tested on Python 3.11.12 with `numpy==2.4.6`, `scipy==1.17.1`, `soundfile==0.14.0`, and `xlrd==2.0.2`.
+
+```sh
+python3 -m venv "$D/remote-loud-env"
+P="$D/remote-loud-env/bin/python"
+"$P" -m pip install numpy==2.4.6 scipy==1.17.1 soundfile==0.14.0 xlrd==2.0.2
+"$P" -I experiments/remote_loudness_join.py --test
+"$P" -I experiments/remote_loudness_join.py "$D" --details --posthoc
+"$P" -I experiments/remote_loudness_join_check.py "$D"
+```
+
+Expect `--test` to pass (`collision_guard=20.00dB echo_screen=1/1`). On `$D`, expect `1,184` raw rows, `78` exact duplicates removed, `1,106` deduplicated codas, and `1,060` level-valid codas. Primary `W_join` (`0.2–1.0 s`, `|ΔL| ≥ 6 dB`): **`28 Q → L` vs `43 L → Q`** across `14` stem-clusters (`p_QL = 0.394366`, 95% CI `0.245606–0.520014`, `OR_QL = 0.6512`, `W_ctrl = 104 / 119 = 0.466368`, `Δp = −0.072002`, exact sign-flip `p_two = 0.169434`, `VERDICT: H_SYM_SUPPORTED`). Overlap split: `18 / 38` overlapping vs `10 / 5` non-overlapping. Test B circular rotations: `Low → High` `27/67.37 (0.4008)` vs `High → Low` `40/68.54 (0.5836)` (median split, `R_dir = 0.6868`). Test C pulse injection (`n = 1,332` paired placements per attenuation): `97.90%` vs `87.84%` (`6 dB`), `91.59%` vs `65.09%` (`12 dB`), `81.01%` vs `53.60%` (`18 dB`). The independent checker matches every count, ratio, sensitivity, and injection score identically. No manual steps.
