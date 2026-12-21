@@ -99,6 +99,16 @@ We ran the pressure replay with NumPy 2.4.6 and SciPy 1.15.3. It reconstructs th
 python3 -I experiments/listener_sensitivity.py
 ```
 
+## Listener follow (W05)
+
+The [listener-forecast](listener-forecast.py) script reads only the derived rows committed in this repository - no downloads, no environment. Run from the root with the committed files:
+
+```sh
+python3 -I experiments/listener-forecast.py
+```
+
+It recomputes the two listener-side findings reported in [W05](../discoveries/listener-follow.md) from three committed tables: paired-start `lag_ms` and `both_split` in [paired-starts.csv](paired-starts.csv) (19 pairs, mean lag 452.4 ms, 84.2% with `both_split` = 0), same-pair intervals in [two-tag-starts.csv](two-tag-starts.csv) (37 intervals, mean first-gap 284 ms (median 321 ms), mean duration difference 1.15 ms (max 5.2 ms), classes inside/after/later = 9/10/18), and FAST vs SLOW openings in [dive-events.csv](dive-events.csv) (45 events; FAST 85.0% descending and 95.0% away vs SLOW 8.0% and 8.0%). This is a timing correlation, not a stage check.
+
 ## Listener depth
 
 [F05](../theories/failed/fast-listener.md) uses the [S01](../SOURCES.md#s01-dominica-dialogues) dialogue CSV from [Start with one file](#start-with-one-file) and the [S06](../SOURCES.md#s06-depth-and-posture) v2 tag files from [Dive forecasts](#dive-forecasts). Download the listed files manually to the same external `D` directory. The listener script checks SHA-256 against [inputs.sha256](inputs.sha256). It reads eleven of the twelve sensor files. The third-ranked 078b contributes only to the annotation inventory. No manual row selection or audio interpretation is needed to reproduce these calculations.
