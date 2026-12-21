@@ -1,4 +1,4 @@
-# T02 · After two paces approach, does the other voice move away?
+# T-741 · After two paces approach, does the other voice move away?
 
 On seven development dates, when the preceding voice's opening interval
 moved toward role 1's last opening, role 1's next opening moved farther
