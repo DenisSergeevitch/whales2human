@@ -2,8 +2,9 @@
 
 **A close waveform match across four channels can fail a basic
 travel-time check.** In one example, three absolute correlations
-above .93 gave a span of 59.67 ms on an 80 m array. At 1,536 m/s,
-a single direct pulse can span at most 52.08 ms. This rules out that
+above .93 gave a span of 59.67 ms on an 80 m array. At our chosen
+[benchmark](#what-speed-does-the-bound-assume) of 1,536 m/s, a single
+direct pulse can span at most 52.08 ms. This rules out that
 combination of assignments, timing and direct paths. It does not tell
 us which assumption failed.
 
@@ -71,6 +72,38 @@ matches, not a correction to the original localization study.
   fraction is undefined. Rotating onsets cannot make a second train
   in this file. We do not infer a rate of calling from these sparse
   matches.
+
+## What speed does the bound assume?
+
+[Correction to #43](https://github.com/DenisSergeevitch/whales2human/pull/43#issuecomment-7889497489)
+in [PR #361](https://github.com/DenisSergeevitch/whales2human/pull/361). [Jacobs et al.](../../SOURCES.md#s06-depth-and-posture)
+used 1,536 m/s for **seafloor sediment**. Their model used a separate
+water profile. Our original screen borrowed the number for a simple
+constant-speed calculation. We have no measured water speed for these
+paths. Retain the original screen and vary that assumption alone.
+
+Of the same 2,699 matches, how many fail with **1 ms slack** throughout?
+
+| Assumed speed (m/s) | Span exceeds 80 m travel time plus slack | No feasible assignment |
+| ---: | ---: | ---: |
+| 1,400 | 143 | 505 |
+| 1,450 | 342 | 878 |
+| 1,500 | 518 | 1,230 |
+| 1,536 | 638 | 1,432 |
+
+The second count includes the first. The earlier 783 used zero
+slack for the span. For each assignment take the smallest ratio
+of sensor distance to absolute time difference minus 1 ms, skipping
+nonpositive denominators. Maximize this speed over assignments.
+This separate calculation agrees for every match at all four speeds.
+
+For file 005 the detector gives 4,296 samples at 72 kHz. Even with
+slack the full span requires a speed at most 80 / (0.0596667 − 0.001)
+≈ 1,364 m/s. All four sensors together require at most 1,328 m/s.
+The example fails every listed screen. The **number** rejected
+depends strongly on speed. These are sensitivity checks of fixed
+matches. No reclassification of trains or inference of animal
+behavior follows from them.
 
 ## How could the check fail?
 
