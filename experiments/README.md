@@ -3862,3 +3862,34 @@ P="$D/env/bin/python"
 Expect 827 unique matches over 17 fields. Each tab-separated row has the excerpt name, original line numbers of current A, prior A, last B and next mark (header 1), outcome, history probability, both cue signs, both candidate probabilities, clean flag, two older-B signs, swapped shape sign and two rotation signs. Pairs are span then shape. NA identifies unavailable controls. The skip list has excerpt, line and reason for 2,197 exclusions within included excerpts. Ten omitted sheets are listed separately in the summary.
 
 Development date means for history, span and shape are .237195, .240432 and .237179. The same scores for April 2016 are .246514, .231775 and .246434 and for May 2018 are .259609, .264267 and .263013. The 2016 case listing and excerpt deletions are post hoc. No manual choice determines a forecast.
+
+## Return deadline
+
+[T02, #381](../theories/failed/return-deadline.md) compares role forecasts
+under the [fixed plan](return-deadline-plan.md). Run at the repository
+root with Python 3.11+ and the standard library (tested with 3.14.6).
+Use a fresh external directory. Check the source terms for
+[S01](../SOURCES.md#s01-dominica-dialogues) and
+[S19A](../SOURCES.md#s19a-retagged-deployment). Both programs require
+the pinned SHA-256 of each file.
+
+```sh
+D=$(mktemp -d)
+mkdir -p "$D/S01" "$D/S19A"
+curl -fLsS https://raw.githubusercontent.com/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/sperm-whale-dialogues.csv -o "$D/S01/sperm-whale-dialogues.csv"
+curl -fLsS https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv -o "$D/S19A/retag.csv"
+python3 -IB experiments/return_deadline_tests.py
+python3 -IB experiments/return_deadline.py "$D"
+python3 -IB experiments/return_deadline.py "$D" --cases > "$D/primary.tsv"
+python3 -IB experiments/return_deadline_check.py "$D" > "$D/independent.tsv"
+wc -l "$D/primary.tsv"
+cmp "$D/primary.tsv" "$D/independent.tsv"
+```
+
+Expect 24 synthetic boundary cases, a 37.682899% drop ratio and
+1,430 rows with no difference. The independent program writes its
+rational-arithmetic summaries to stderr. Tab-separated fields are
+view, current A, prior A, prior B and immediate next line (header is
+line one), B next, direction (+1 B first, −1 A first, 0 unchanged),
+count and projected probabilities, E, W, P, Full and lag in nanoseconds.
+WP is W and P. Keep the local decision tables outside the checkout.
