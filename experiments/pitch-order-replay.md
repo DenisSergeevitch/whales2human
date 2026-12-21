@@ -98,6 +98,12 @@ so a size .05 test valid for every nuisance mean cannot beat
 Φ(b√I − 1.644854), using the unrounded quantile in code. The projected
 test attains it. At I = 0 a random .05 rejection attains size.
 
+For an unrestricted general category slope c, the *i* minus *a*
+differences are c+b and c−b. A positive interaction can appear
+with both pointing up. Detecting it is a weaker requirement than
+establishing the proposed reversal. This benchmark only addresses
+the interaction.
+
 These numbers assume fixed design, known variance and independent
 residuals. There is no general power bound for correlated errors.
 Pooling category effects across dates or rhythms changes the question.

@@ -12,9 +12,17 @@ import runpy
 import sys
 
 
+
+def checked(file,digest):
+    from hashlib import sha256
+    path = Path(__file__).with_name(file)
+    if not __debug__ or path.is_symlink() or sha256(path.read_bytes()).hexdigest()!=digest:
+        raise ValueError("Check local study dependency")
+    return runpy.run_path(str(path))
+
 def audit(root):
     # Reuse only the hashed archive reader, decoded calls and #995 roster.
-    src = runpy.run_path(str(Path(__file__).with_name("pitch_order_source.py")))
+    src = checked("pitch_order_source.py","815c767c96f6cf9d373188ef617472b57433c77a87a1087faae73b2c40145de4")
     calls, dates = src["roster"](root, F)
     parent, accepted, *_ = src["selection"](root, Decimal)
     by_row = {c.idx:c for table in calls.values() for c in table}

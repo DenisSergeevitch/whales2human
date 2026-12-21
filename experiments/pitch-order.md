@@ -2,8 +2,9 @@
 
 T01 · exploratory support study · @ZabelinK with OpenAI Codex · 21 December 2026
 
-**Only one of four recording dates lets us make the comparison. Even on
-that day the closest complete set spans over four hours.** We wanted to
+**With the caller, rhythm and a one-metre depth margin fixed, only
+one of four dates lets us make the comparison. The closest complete
+set on the recorded clocks spans over four hours.** We wanted to
 know whether, after one type of sound, a companion tilts up more when
 the caller is above it and down more when the caller is below it.
 The whales could be at very different points in their dives four hours
@@ -18,7 +19,9 @@ same comparison with A below B. A general tendency to tilt up after
 *i* alone cannot demonstrate the predicted reversal. Neither can a
 tendency to tilt toward the shallower animal regardless of the sound.
 
-Use the 116 linked calls of [#620](https://github.com/DenisSergeevitch/whales2human/pull/620)
+The [data and credits](pitch-order-replay.md#inputs-and-commands)
+cover S01 for dates, S19A for clicks, S58B for categories and
+S06 for depth and sensor coverage. Use the 116 linked calls of [#620](https://github.com/DenisSergeevitch/whales2human/pull/620)
 from four already studied Dominica dates. Take the average pressure
 depth over one second before the opening on each device. Require the
 depths to differ by **more than one metre** in the same direction even
@@ -58,8 +61,9 @@ The spaced design reaches **63.88%** even for a category difference
 that shifts up one residual standard deviation in one order and down
 one in the other. No spacing schedule obeying the five-second rule
 does better. Keeping overlapping windows would reach 79.69% under
-the same independence assumption. These are properties of a particular
-model, with no estimate of the size or existence of a biological effect.
+the same independence assumption. This benchmark tests whether the label contrast changes with depth
+order. Both contrasts could still point the same way. No biological
+effect has been estimated.
 
 ## Could a different clock, calibration or sampling rule fix it?
 
@@ -77,7 +81,8 @@ This matters because [#1065](https://github.com/DenisSergeevitch/whales2human/pu
 found that depth a minute earlier predicted the sound category almost as
 well as current depth. The best common clearance for a complete group
 within any one minute here is **under 0.563 m**, even allowing an arbitrary
-constant depth correction and pooling rhythms. Pooling rhythms cuts the
+constant depth correction and pooling rhythms, retaining the
+one-sample protection. Pooling rhythms cuts the
 minimum span at 1 m to 7,197.4 s on the native clocks, or 7,141.7 s
 with an optimal depth correction.
 
@@ -91,6 +96,10 @@ also cover the disputed April clocks.
 
 ## Scope and next observation
 
+[#30](https://github.com/DenisSergeevitch/whales2human/pull/30)
+already used signed five-second pitch with opening tempo.
+[#345](https://github.com/DenisSergeevitch/whales2human/pull/345)
+also found that depth tracks the label within a rhythm.
 Earlier forecasts failed for [absolute tilt](https://github.com/DenisSergeevitch/whales2human/pull/467)
 and [change in vertical travel](https://github.com/DenisSergeevitch/whales2human/pull/620).
 This asks for a signed change of B alone in opposite directions given
@@ -98,7 +107,9 @@ the caller's position. [#995](https://github.com/DenisSergeevitch/whales2human/p
 used the same links to study support for a later call. No prior result
 is upgraded here.
 
-Both tags may share assignment errors. Pressure order cannot establish
+[#877](https://github.com/DenisSergeevitch/whales2human/pull/877)
+shows how hard it is to credit the source across two tags. Both
+tags may share assignment errors. Pressure order cannot establish
 a bearing or whether the other whale heard the sound. Shared dive
 phase, a tilt already in progress, beam orientation and copying the
 caller could mimic a response. The four dates reuse wearers. Whole-file

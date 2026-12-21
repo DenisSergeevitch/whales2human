@@ -8,6 +8,14 @@ import runpy
 import sys
 
 
+
+def checked(file,digest):
+    from hashlib import sha256
+    path = Path(__file__).with_name(file)
+    if not __debug__ or path.is_symlink() or sha256(path.read_bytes()).hexdigest()!=digest:
+        raise ValueError("Check local study dependency")
+    return runpy.run_path(str(path))
+
 def windows(observations, margins, clearance):
     """Sweep by start, ending the window at each successive call.
 
@@ -47,9 +55,8 @@ def windows(observations, margins, clearance):
 
 
 def run(root):
-    here = Path(__file__).parent
-    data = runpy.run_path(str(here/"pitch_order.py"))
-    src = runpy.run_path(str(here/"pitch_order_source.py"))
+    data = checked("pitch_order.py","743bec487ecd5b03f6132e69f2b9bee69b008d5dd443576ca09066bf25154f60")
+    src = checked("pitch_order_source.py","815c767c96f6cf9d373188ef617472b57433c77a87a1087faae73b2c40145de4")
     calls = data["inputs"](root)({})
     # Among these records IDN is always available. Compare the same roster.
     assert len(calls)==116 and all(c.named for c in calls)

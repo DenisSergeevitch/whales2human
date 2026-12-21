@@ -30,6 +30,14 @@ class Call(NamedTuple):
     high: F
 
 
+
+def checked(file,digest):
+    from hashlib import sha256
+    path = Path(__file__).with_name(file)
+    if not __debug__ or path.is_symlink() or sha256(path.read_bytes()).hexdigest()!=digest:
+        raise ValueError("Check local study dependency")
+    return runpy.run_path(str(path))
+
 def strata(calls, rhythm=True):
     groups = defaultdict(list)
     for c in calls:
@@ -198,7 +206,7 @@ def test():
 
 
 def inputs(root):
-    reader = runpy.run_path(str(Path(__file__).with_name("pitch_order_source.py")))
+    reader = checked("pitch_order_source.py","815c767c96f6cf9d373188ef617472b57433c77a87a1087faae73b2c40145de4")
     read = reader["selection"]
     original = read(root,Decimal)
     assert original == read(root,float)
