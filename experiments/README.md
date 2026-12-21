@@ -1688,6 +1688,46 @@ It reproduced all 76 scored raw peak decisions. Exhaustive pairing
 of the 16 printed histories gave five time-neighbors with 1, 2, 1,
 1 and 2 shared pulses. No manual matching.
 
+## First voice
+
+[Plan and decisions](first-voice-plan.md) · [Results and controls](../theories/failed/first-voice.md)
+· [S01](../SOURCES.md#s01-dominica-dialogues), [S19A](../SOURCES.md#s19a-retagged-deployment).
+From the repository root with Python 3.14.8 and D set to an empty
+external directory. Leave both source files and logs there.
+
+```sh
+mkdir -p "$D"
+curl -fsSL --retry 2 https://raw.githubusercontent.com/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/DominicaCodas.csv -o "$D/DominicaCodas.csv"
+file=dswp-2014-2016-retagged-maor-2025.csv
+curl -fsSL --retry 2 "https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/$file" -o "$D/$file"
+python3 -m venv "$D/env"
+P="$D/env/bin/python"
+"$P" -m pip install numpy==2.5.5 scipy==1.18.1
+"$P" -I experiments/first_voice.py "$D" > "$D/dev.log"
+"$P" -I experiments/first_voice.py "$D" --later > "$D/later.log"
+"$P" -I experiments/first_voice_check.py "$D" "$D/dev.log" "$D/later.log"
+"$P" -I experiments/first_voice.py "$D" --audit-clocks
+curl -fLsS --retry 2 https://raw.githubusercontent.com/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/sperm-whale-dialogues.csv -o "$D/sperm-whale-dialogues.csv"
+"$P" -I experiments/first_voice_gaps.py "$D"
+"$P" -I experiments/first_voice.py "$D" --recover > "$D/positive.log"
+"$P" -I experiments/first_voice.py "$D" --recover --later > "$D/positive-later.log"
+"$P" -I experiments/first_voice_check.py "$D" "$D/positive.log" "$D/positive-later.log" --recover
+grep -v '^trial ' "$D/dev.log" "$D/later.log"
+```
+
+Expect 184 known and five unknown development cases in the original
+audit. Main decisions give 45 development and 13 later. Trial rows
+give date, CSV lines for A, W and C, different flag, target line
+(zero for no marked start with later follow-up) and timing forecast.
+The three errors compare timing, adjusted and opposite. The second
+reader gives hits and totals for similar then different, date-adjusted
+difference and six errors for timing, adjustment, always subtract,
+always add, .5 and .5 with adjustment. It verifies all 58 first
+choices and checks that line 396 excludes its whole recording.
+The optional positive-gap sensitivity also needs S01 dialogues.
+Expect 3,930 count-complete rows and a second check of 83 and 16
+predictions. All source line numbers count the header as one.
+
 ## Calf stay
 
 [Plan](calf-stay-plan.md) · [Results](../theories/current/calf-stay.md)
