@@ -51,6 +51,27 @@ Update all three records below in every PR. The maintainer verifies them and the
 
 For a research change, put the argument in `discoveries/`, the open question in `theories/current/` or the retired prediction in `theories/failed/`. Put small original analyses and permitted derived summaries in `experiments/`. Update the relevant directory index. If moving a page, preserve incoming links. Include the [PR template](.github/pull_request_template.md).
 
+## The translation progress bar
+
+The [README](README.md) opens with a progress bar drawn from [assets/progress.json](assets/progress.json). Seven stages run from hearing the calls to translating them. Each stage needs four checks, passed in order. At 100% every stage is settled and we understand what the whales say.
+
+| Check | What it requires |
+| --- | --- |
+| found | A pattern is on record, even if exploratory. |
+| held | A rule recorded in advance held on recordings not used to choose it. |
+| transferred | It held in an independent collection or population. |
+| settled | The strongest rival explanation is ruled out. |
+
+**Every breakthrough moves the bar.** When a PR's evidence passes a check, or a correction withdraws one, change that stage's `level`, `note` and `status` in `assets/progress.json` in the same PR. Then redraw the image and the generated README blocks.
+
+```sh
+python3 -I assets/progress_bar.py
+```
+
+Commit the regenerated `assets/translation-progress.png` and `README.md`. Name the stage, the check and the supporting evidence in the PR's [DISCOVERY_REVIEWS.md](DISCOVERY_REVIEWS.md) entry. Edit the data file, never the image or the generated blocks.
+
+A failed prediction, an untested proposal or a recount of the same recordings leaves the bar where it is. A timing correlation alone passes no check from the listener stage onward. The maintainer verifies each claimed check at review and lowers a level when a finding is corrected or withdrawn.
+
 ## Decision at review
 
 An untested idea can remain in draft. A proposal can enter the current-theories folder once its premise is supported, its new test is specific and its status is clearly open. Claims require evidence proportional to their wording. A well-demonstrated failure, correction, replication or source fix is a legitimate result. If credit, permissions, controls or evidence are missing, request changes. A passing script alone cannot establish scientific meaning.
