@@ -75,3 +75,25 @@ then add `--later` with a separate output path. Keep D (clall.txt and
 S06/) and all outputs outside the project. Report every exclusion,
 line locators, outcomes and paired losses. Rebuild the key result
 independently. Record implementation decisions and failed attempts here.
+
+## Implementation lock before any real scores
+
+Round click times to nanoseconds. Use the last regular gap's ending
+line per block for the pace check. Retain the recent line as locator.
+Use the full common sensor grid through release minus 30 s where T-13
+lists a release. Require finite inputs. Check each tag's depth at
+covered click times. A's target heading is the mean over the second
+through u. Use wrapped net turns, mean vertical speeds (positive down),
+absolute depth difference and prior closure in degrees. A positive
+prior means B was already closing in the 5 s up to issue. For q use
+the same history as p. Fit by Newton iteration.
+
+Use seed 480 for rotations including zero within the ordered pair's
+eligible times, blocks anchored at tag one's origin. Rebuild and
+refit the 10 s delay check and both rotations of the second instrument.
+The wider duplicate audit doubles tolerance to 6 ms and rejects end
+times from u−80 to u+30 s, using future information for diagnosis only.
+The prior-closure subset keeps the original forecasts. To check
+sensitivity replace the answer with M with probability 0.20, fitting
+to the expected labels and reporting expected binary losses. This is
+a scale check, not a power estimate.
