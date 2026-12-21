@@ -4229,3 +4229,15 @@ q = +0.11 m on 090a–090b (linear clock, 7.94 h) and third-voice residuals
 of −4.1 to +4.2 ms. Each bout line lists its first and last S01 row (the
 header is row 1), its links in each direction, change, standard error and
 depth separations. No manual steps.
+
+## Cross-whale rubato (tempo drift)
+
+[T-950 · Cross-whale rubato](../theories/failed/rubato-drift.md) ([PR #950](https://github.com/DenisSergeevitch/whales2human/pull/950)) tests whether caller *a*'s coda-to-coda tempo drift (`delta_A = log10(pace(A2)/pace(A1))`) predicts recipient *b*'s next coda tempo drift (`delta_B = log10(pace(B2)/pace(B1))`) on [S19A](../SOURCES.md#s19a-retagged-deployment). Plan frozen before downloading S19A in [rubato-drift-plan.md](rubato-drift-plan.md). Standard library only; verifies S19A SHA-256 (`17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`) outside the checkout.
+
+```sh
+D="$HOME/whales2human-inputs"
+python3 -I experiments/rubato_drift.py "$D" --shuffles 1000 --details
+python3 -I experiments/rubato_drift_check.py "$D"
+```
+
+Expect **757/2,423** scored development transitions across seven dates (109 disputed role-1 rows across all S19A tags; 3 scored DEV events touch them), equal-date MAE **0.09065** (Repeat), **0.10612** (History), **0.10586** (Full), Gain **+0.00026** (date-boot 95% CI [-0.00015, +0.00090], 4/7 positive dates, 7/7 positive slopes, 1,000-shuffle 95th pct **+0.00107**, $p = 0.2867$), pooled Gain **−0.00013**, and later-date exploratory transfer Gain **−0.00002** across 217 transitions (3/7 positive). Verdict: **FAILED**. `rubato_drift_check.py` independently verifies all counts and metrics using QR-OLS.
