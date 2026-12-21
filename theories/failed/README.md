@@ -6,6 +6,7 @@ A failed prediction rules out a particular explanation under particular conditio
 | --- | --- | --- |
 | [F01 · A fast repeat brings the other whale in](rapid-invitation.md) | Similar break rates after ordinary clicks. One apparent reply reached another buoy before the proposed cue. | Verify arrival order and compare the other whale's own pace. |
 | [F02 · A change of call initiates a dive](descent-command.md) | In two compelling examples the listener had already tilted downward. | Look for earlier cues and measure posture as well as depth. |
+| [T-386 · First voice change](first-voice.md) | The reversal lost on 45 separate histories. No later recording had both categories. | Count each prior turn once and check for calls already in progress. |
 | [F03 · Exactly one click remains](one-click-left.md) | In the Pacific many sequences ended on the long gap itself. | The weaker forecast of zero to two more clicks transferred better. |
 | [Positive control · Our listener design detects a known response](positive-control.md) | Only 1 of 31 sonar or killer-whale exposures could be scored, so the control did not pass and is inconclusive about sensitivity. | Report scorable cues beside every null. Freeze a design that scores most cues before testing codas. |
 | [F04 · Coda type and dive state replicate](dive-state.md) | The six later dates missed the prespecified significance threshold. | Keep the failed test visible and seek independent encounters. |
