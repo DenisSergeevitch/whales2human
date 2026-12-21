@@ -4229,3 +4229,19 @@ q = +0.11 m on 090a–090b (linear clock, 7.94 h) and third-voice residuals
 of −4.1 to +4.2 ms. Each bout line lists its first and last S01 row (the
 header is row 1), its links in each direction, change, standard error and
 depth separations. No manual steps.
+
+## Banking while turning
+
+[T-567 report](../theories/current/bank-turn.md) · [Frozen plan](bank-turn-plan.md) · [Scorer](bank_turn.py) · [Independent arithmetic](check_bank_turn.py)
+
+From the root, run [Pitch motion](#pitch-motion) setup through the pip install line only, including the two CSV downloads and all eight S06 v2 files. Keep D and P as defined there. The scripts verify [SHA-256](inputs.sha256) before using the inputs. No manual event choices.
+
+```sh
+export OPENBLAS_NUM_THREADS=1
+"$P" -I experiments/bank_turn.py "$D" > "$D/dev.txt"
+"$P" -I experiments/bank_turn.py "$D" --transfer > "$D/extra.txt"
+grep '^primary' "$D/dev.txt" "$D/extra.txt"
+"$P" -I experiments/check_bank_turn.py "$D" "$D/dev.txt" "$D/extra.txt"
+```
+
+Expect MSE 0.019734 → 0.020351 and 0.016490 → 0.015678, then 368 checks within 1e−10. Each `row` gives tag, S19A line counting header as 1, issue tick, tempo, observed overlap, history and augmented predictions, S01 agreement and clearance, partner line (0 if absent), and pulse contrast flag. A miss increases absolute error. The checker also prints the range of fractional gains after single row and recording deletions on 103a.
