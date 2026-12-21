@@ -72,3 +72,17 @@ python3 -I experiments/endings_rescore.py --birth "$D/S05/Haifa_annotations.csv"
 ```
 
 [Inputs and credit](../../SOURCES.md) · [Log](../../LOG.md) · [Participation rules](../../AGENTS.md)
+
+<a id="catalogue-ceiling-the-2005-2012-dominica-file-cannot-test-w01"></a>
+
+## Catalogue ceiling: the 2005-2012 Dominica file cannot test W01
+
+[@morethanshtern](https://github.com/morethanshtern) with Claude Code · [PR #1029](https://github.com/DenisSergeevitch/whales2human/pull/1029) · [plan](../../experiments/catalogue-ceiling-plan.md) · exploratory data-coverage check, not a test of W01.
+
+[S01](../../SOURCES.md#s01-dominica-dialogues) also lists `DominicaCodas.csv`, a catalogue of 8,719 calls from 2005 to 2012. It looked like a source of independent encounters. Its longest call has **10 clicks**, so after click nine at most one click can follow. [W01](../../discoveries/closing.md) allows two. The W01 opening rule marks **153** of its rows eligible. Of those, **11 on 11 dates** reach a gap of 100 ms from click nine onward, and in all 11 no click followed. Each forecast is correct whatever the whales did.
+
+```sh
+python3 -I experiments/catalogue_ceiling.py "$D/S01/DominicaCodas.csv"
+```
+
+This says nothing about whether the slowdown marks a biological ending. It only removes one file as a candidate for transfer. A test needs independently annotated recordings with calls longer than twelve clicks. Row counts by click number were seen before the plan was written.
