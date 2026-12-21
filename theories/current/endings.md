@@ -22,6 +22,10 @@ Compare with calls at the same click number, elapsed time and initial pace. Repe
 
 An independent replay of the frozen 600 ms moved-boundary plan is in [PR #167](https://github.com/DenisSergeevitch/whales2human/pull/167). Its score rule survives, but literal trigger-gap cuts abstain in every forecast, so the plan-compliant verdict is **no verdict**. It reuses the same encounters and is not biological replication; the proposed blind annotation test above remains necessary. For S05, `SegmentWhale` is an overlap index, not proof of caller continuity; any-voice results are sensitivity checks.
 
+## W04 overlap and boundary check
+
+[PR #494](https://github.com/DenisSergeevitch/whales2human/pull/494) applies the frozen W04 rule after removing strictly overlapping annotated intervals and separately rejoining rows less than 600 ms apart. The plan-primary reading uses all basic-valid rows as potential overlap partners, including duplicate views outside the W04 gates, and leaves **12/20 matched sharp cases versus 2.8333 expected** on three dates in both S01 and S19A; the frozen verdict is **inconclusive** (`p=0.125`). A retained-partner sensitivity preserves the earlier **12/21** four-date result. Any-voice rejoining changes 9 sharp and 106/102 mild outcomes and reduces O/E to about 1.6–1.7. This is an exploratory qualification of [W04](../../discoveries/fourth-click.md), not biological replication; the independent blind-annotation test above remains necessary. [Results and replay](../../experiments/w04-overlap-results.md).
+
 ## First check on existing annotations
 
 [@pafs](https://github.com/pafs) · [PR 149](https://github.com/DenisSergeevitch/whales2human/pull/149) · [plan](../../experiments/endings-followup-plan.md) committed before scoring · sensitivity check on the Dominica development dates, not confirmation.

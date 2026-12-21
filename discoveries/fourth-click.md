@@ -24,4 +24,8 @@ The Caribbean result uses many calls from one birth encounter. It is an explorat
 
 The development sample excludes disputed duplicate assignments. Row 110 uses a nine-click reconstruction from [WhAM clip 1301](../SOURCES.md#s07-wham-clips). We left out the May file that inspired this comparison, `sw143a_Coda_8`. Later checks suggested at least one apparent seven could combine two shorter calls. We retain the original score and flag the ambiguity.
 
+## Overlap and boundary qualification
+
+[PR #494](https://github.com/DenisSergeevitch/whales2human/pull/494) applies the frozen rule to the same seven development encounters in S01 and S19A. Using every basic-valid row as a potential overlap partner, including duplicate views outside the W04 gates, the primary disjoint reading leaves **12/20 matched sharp cases versus 2.8333 expected** on three dates; the frozen verdict is **inconclusive** (`p=0.125`). A retained-partner sensitivity preserves the earlier **12/21** four-date result. The disjoint O/E is 4.24, but 600 ms any-voice rejoining reduces it to about 1.6–1.7 and changes many mild outcomes. This is an exploratory qualification of the annotation sensitivity, not independent biological replication. See the [results and replay](../experiments/w04-overlap-results.md).
+
 [Counts by date and how to add them](../experiments/README.md#fourth-click) · [Test the ending against independent annotations](../theories/current/endings.md)

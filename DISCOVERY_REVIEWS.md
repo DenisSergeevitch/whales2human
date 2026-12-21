@@ -2,6 +2,8 @@
 
 Each entry records how a pull request affected the [published discoveries](README.md#discoveries-so-far). See the [experiment log](LOG.md) for the comparisons, contributors and next steps.
 
+*Reviewed 2026-12-21 in [PR #494](https://github.com/DenisSergeevitch/whales2human/pull/494). W04 is qualified, not replaced: the plan-primary [overlap and boundary audit](discoveries/fourth-click.md#overlap-and-boundary-qualification), using every basic-valid row as a potential overlap partner, gives 12/20 disjoint matched sharp cases versus 17/6 expected on three dates in both S01 and S19A, so the frozen verdict is inconclusive (sign-flip p=0.125). A retained-partner sensitivity preserves the earlier 12/21 four-date result; any-voice rejoining lowers O/E to about 1.6–1.7. This reused-encounter analysis is not biological replication.*
+
 *Reviewed 2026-12-20 in [PR 149](https://github.com/DenisSergeevitch/whales2human/pull/149). No discovery changed. The [T03 follow-up check](theories/current/endings.md#first-check-on-existing-annotations) found no early same-label resumption after W01 endings, the [floor comparison](theories/current/endings.md#second-check-withdrawn-birth-encounter-labels-are-not-callers) was withdrawn because S05 labels are reproduced by overlap order, and the [W01 rescore](theories/current/endings.md#third-check-w01-on-the-birth-encounter-without-quick-same-layer-follow-ups) kept the birth result under an end-only sensitivity.*
 
 *Reviewed 2026-12-20 in [#306](https://github.com/DenisSergeevitch/whales2human/pull/306). No discovery changed. The [order-preserving check](discoveries/closing-gap-order.md) uses existing annotations and does not resolve the boundary explanation.*
