@@ -2,6 +2,23 @@
 
 **When one whale opens loud and fast, a paired neighbor follows nearly all the time — but the evidence still cannot separate a signal from shared movement.**
 
+## Plan (exploratory)
+
+**Acoustic distinction:** one whale's five-click fast opening vs the slow-opening contrast.
+**Prediction:** a fast opening is followed by the paired listener entering/departing within a similar window.
+**Caller/recipient:** earlier whale (sender) / later whale (listener) in a paired start.
+**Behavior:** movement/departure.
+**Horizon:** follow-together and the fast/slow departure split in the event window; no 60 s horizon tested here.
+**Unit of comparison:** per pair (paired starts), per event (dive-events).
+**Expected direction:** fast → follow/depart; slow → less so.
+**Competing explanation:** shared movement cycle - same ascent/descent drives both whales.
+**Who qualifies:** clean paired starts; abstain when either assignment is ambiguous or events overlap.
+**Score:** follow-together rate (both_split = 0) and descent/away rate; comparison: slow openings as control; split: by date.
+**Failure:** the 85% vs 8% gap does not survive matched controls or the shared-cycle reading.
+**Data examined:** paired-starts.csv, two-tag-starts.csv, dive-events.csv (all in this repository).
+
+**Exploratory:** outcomes were already visible before this plan was written down; this is an association after both starts were heard, not a prediction made before the fact.
+
 ## What the paired data show
 
 The strongest listener-side lead in this repository comes from two sets of **paired** surface events, both reproducible from files committed here.
