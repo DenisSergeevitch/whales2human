@@ -4229,3 +4229,25 @@ q = +0.11 m on 090a–090b (linear clock, 7.94 h) and third-voice residuals
 of −4.1 to +4.2 ms. Each bout line lists its first and last S01 row (the
 header is row 1), its links in each direction, change, standard error and
 depth separations. No manual steps.
+
+## Buzz axis
+
+[T-576 report](../theories/failed/buzz-axis.md) · [plan](buzz-axis-plan.md).
+Python 3.12.8. From the root in a fresh environment use
+[S101B Data Sheet 1](../SOURCES.md#s101b-buzz-tables) unchanged.
+
+```sh
+python3 -m pip install numpy==2.0.1 pandas==3.0.3
+curl -fLsS https://public-pages-files-2025.frontiersin.org/articles/417124/file/Data_Sheet_1.ZIP/417124_supplementary-materials_datasheets_1_zip/1 -o ../axis.zip
+python3 -I experiments/buzz_axis.py ../axis.zip --details > ../axis.txt
+python3 -I experiments/check_buzz_axis.py ../axis.zip ../axis.txt
+```
+
+The first script checks SHA-256 and prints exclusions, controls and
+every forecast with squared errors. B and R locate the target and its
+history, A and P the donor and its predecessor. The second independently
+scans CSV rows with decimal clocks and solves augmented least squares.
+All 291 quadruples matched and maximum prediction discrepancy was
+below 1.1e-14. Expect adjusted errors .03539571 (182), .01775846
+(186), .03627176 (199) and 271/999 rotations matching or beating
+the observed saving. No manual row decisions.
