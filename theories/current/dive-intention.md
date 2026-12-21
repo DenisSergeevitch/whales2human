@@ -28,6 +28,16 @@ The two studies share [one fast opening on 19 March 2015](one-minute-departure.m
 
 The [review index](dive-windows.md) compares 10 m and 30 m crossings on the same dives. The [available clips](annotation-coverage.md) cover none of the 70 ascents without a marked fifth click. Checking for missed calls requires continuous audio for the [blind review](../../experiments/recipient/README.md#blind-audit).
 
+## Can we compare tilts toward a particular caller?
+
+An [outcome-free check](../../experiments/pitch-order.md) asks whether
+the other animal's pitch change differs between two spectral labels
+in opposite depth orders. At a one-metre pressure margin, all four
+combinations occur in a fixed direction and rhythm on just one of
+four recording dates. The nearest complete set spans over four hours.
+A test within a common dive phase needs more paired observations.
+The opening-speed question remains open.
+
 ## Proposed test
 
 - Find independently identifiable callers and listeners with synchronized clocks and movement records. Document the uncertainty in role and propagation time. Use an existing observational recording.

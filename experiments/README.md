@@ -3775,6 +3775,15 @@ gap limit and 60 with alternate tags. `--details` prints each source
 line's disposition for A and the prior, A and return lines, predictions
 and errors for each scored case. No manual labels or external model.
 
+## Paired tilt and relative depth
+
+[Support for a signed five-second comparison](pitch-order.md) ·
+[inputs, commands and checks](pitch-order-replay.md). On the four
+paired dates only one supplies both hand categories in both depth
+orders with one calling direction, fixed rhythm and a one-metre
+margin. The closest such set spans 14,673.5 s. No tilt response
+was scored.
+
 ## Recipient pitch
 
 [T01 result and exclusions](../theories/failed/recipient-pitch.md) ·
