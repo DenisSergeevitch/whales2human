@@ -168,4 +168,6 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-20. The [shallow-return forecast](theories/failed/resurfacing.md) in [#53](https://github.com/DenisSergeevitch/whales2human/pull/53) changes no discovery. [W02](discoveries/dive.md) concerns the caller. Using the other voice’s tempo increased the average forecast error for a return to shallow water.*
 
+*Reviewed 2026-12-20 in [#84](https://github.com/DenisSergeevitch/whales2human/pull/84). No discovery changed. The [within-coda timing correction](theories/failed/syntax.md) increased error against the opening beat in all 21 Pacific years tested.*
+
 *Reviewed 2026-12-20 in [PR #220](https://github.com/DenisSergeevitch/whales2human/pull/220). No discovery changed. The [CETI clip](theories/current/short-echo.md) aligns with CETI23-016. None of the five recent pairs had separate pulse histories.*
