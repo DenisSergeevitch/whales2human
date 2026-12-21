@@ -17,7 +17,7 @@ W = U // 2
 TAGS = "106a 106b 114a 114b 119a 119b 061b 078a 078b 078c 085a 090a 090b".split()
 
 
-def read(root):
+def read(root, use_gaps=False):
     data = (root / "S01/sperm-whale-dialogues.csv").read_bytes()
     assert sha256(data).hexdigest() == "1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2"
     rows = defaultdict(list)
@@ -27,6 +27,8 @@ def read(root):
             continue
         x = Decimal(r["TsTo"]) * U
         duration = sum(Decimal(r[f"ICI{j}"]) for j in range(1, int(r["nClicks"]))) * U
+        if not use_gaps:
+            duration = Decimal(r["Duration"]) * U
         assert x == int(x) and (duration > 0 or int(r["nClicks"]) == 1)
         rows[section].append((int(x), i, r["Whale"], x + duration))
     out = {}
@@ -344,4 +346,6 @@ if __name__ == "__main__":
     if sys.argv[1:] == ["--test"]:
         test()
     else:
-        report(read(Path(sys.argv[1])))
+        if len(sys.argv) > 2 and sys.argv[2:] != ["--gaps"]:
+            raise SystemExit("Pass data root and optionally --gaps")
+        report(read(Path(sys.argv[1]), len(sys.argv) > 2))
