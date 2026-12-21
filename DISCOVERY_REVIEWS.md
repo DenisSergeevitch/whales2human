@@ -122,6 +122,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-20 in [#179](https://github.com/DenisSergeevitch/whales2human/pull/179). No discovery changed. Adding [repeated feeding buzzes](theories/failed/repeated-buzz.md) to the forecast of another whale’s vertical reversal raised log loss from .372745 to .374465.*
 
+*Reviewed 2026-12-20 in [#186](https://github.com/DenisSergeevitch/whales2human/pull/186). No discovery changed. The [middle-click rule](theories/failed/offbeat.md) missed its target for predicting when another whale reached its highest pitch angle.*
+
 *Reviewed 2026-12-20 in [#213](https://github.com/DenisSergeevitch/whales2human/pull/213). No discovery changed. [Adjacent starts](theories/failed/next-turn.md) accounted for 35.8% of the delayed excess from onset and 52.5% from the last click. The latter fell below half without two disputed sheets.*
 
 *Reviewed 2026-12-20 in [#204](https://github.com/DenisSergeevitch/whales2human/pull/204). No discovery changed. All 59 [regional rhythm matches](theories/failed/regional-rhythm.md) on the development dates continued the previous rhythm. One of 12 later matches was a switch.*
@@ -185,5 +187,7 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-20 in [#92](https://github.com/DenisSergeevitch/whales2human/pull/92). No discovery changed. Adding the [order of two previous openings](theories/failed/context.md) worsened the joint forecast of the next marked role and wait in both development and transfer.*
 
 *Reviewed 2026-12-20 in [#244](https://github.com/DenisSergeevitch/whales2human/pull/244). No discovery changed. A [caller's coda vowel](theories/failed/vowel-move.md) did not improve the forecast of another tagged whale's next 10 s depth change on four dates (−0.0202 m², 2/4 dates, shuffle p = 0.368, after a past-only sensor-index correction; earlier version −0.0226 m², p = 0.404). Where the listener descended more after category a, it was already descending before the coda ended.*
+
+*Reviewed 2026-12-21 by @gulldan in [#81](https://github.com/DenisSergeevitch/whales2human/pull/81). No discovery changed. The [two-tag check](theories/current/two-tag-order.md) had one conditional April example and no reliable forecast gain. The [May replay](theories/current/two-tag-order.md#replay-on-20-may-2018) had no qualifying pair.*
 
 *Reviewed 2026-12-20 in [PR #285](https://github.com/DenisSergeevitch/whales2human/pull/285). No discovery changed. The [PASCAL direction forecast](theories/current/pascal-directions.md) had only three test dates and no direct-path or listener identification for W03.*
