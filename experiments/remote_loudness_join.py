@@ -716,7 +716,60 @@ def run_self_tests():
           f"inj_12dB={b_12}vs{a_12}")
 
 
-def run_analysis(root: Path, details: bool = False):
+def _partial_echo_matches(a_ts: tuple, b_ts: tuple, tol_ns: int = 5 * MS) -> tuple[int, float]:
+    """Post hoc helper: max clicks in B matching A + tau within tol_ns for constant tau > 0."""
+    best = 0
+    best_tau = 0
+    for ta in a_ts:
+        for tb in b_ts:
+            tau = tb - ta
+            if tau <= 0:
+                continue
+            cnt = sum(1 for x in b_ts if any(abs((x - y) - tau) <= tol_ns for y in a_ts))
+            if cnt > best:
+                best = cnt
+                best_tau = tau
+    return best, best_tau / MS
+
+
+def run_posthoc_diagnostics(j6_all: list[PairRec], codas_by_stem: dict[str, list[Coda]]):
+    """Post hoc diagnostics (added after frozen scoring; leaves all frozen scores unchanged)."""
+    from scipy import stats
+
+    print("\n=== POST HOC DIAGNOSTICS (exploratory, added after scoring) ===")
+    pe5, pe10 = [], []
+    for p in j6_all:
+        b5, _ = _partial_echo_matches(p.a.ts, p.b.ts, 5 * MS)
+        b10, _ = _partial_echo_matches(p.a.ts, p.b.ts, 10 * MS)
+        pe5.append((p, b5, b5 / len(p.b.ts)))
+        pe10.append((p, b10, b10 / len(p.b.ts)))
+
+    for label, subset in [
+        ("const-lag >=3 clicks & >=80% B (5ms)", [x[0] for x in pe5 if x[1] >= 3 and x[2] >= 0.80]),
+        ("const-lag >=3 clicks & >=60% B (5ms)", [x[0] for x in pe5 if x[1] >= 3 and x[2] >= 0.60]),
+        ("excluding const-lag >=3 & >=60% (5ms)", [x[0] for x in pe5 if not (x[1] >= 3 and x[2] >= 0.60)]),
+        ("excluding const-lag >=3 & >=60% (10ms)", [x[0] for x in pe10 if not (x[1] >= 3 and x[2] >= 0.60)]),
+    ]:
+        ql = sum(p.dl_db > 0 for p in subset)
+        lq = sum(p.dl_db < 0 for p in subset)
+        pql = ql / (ql + lq) if (ql + lq) else float("nan")
+        print(f"  {label:40s}: Q->L={ql:2d} L->Q={lq:2d} tot={ql+lq:2d} p_QL={pql:.4f}")
+
+    rhos = []
+    for stem in sorted(codas_by_stem):
+        val = [c for c in codas_by_stem[stem] if c.level_db is not None]
+        if len(val) >= 6:
+            ts = np.array([c.t_start / SEC for c in val])
+            lv = np.array([c.level_db for c in val])
+            r1 = float(np.corrcoef(lv[:-1], lv[1:])[0, 1])
+            rt = float(stats.spearmanr(ts, lv).statistic)
+            rhos.append((stem, len(val), r1, rt))
+    print(f"  temporal_loudness_drift (files={len(rhos)}): "
+          f"median_lag1_r={np.median([x[2] for x in rhos]):.4f} "
+          f"median_abs_spearman_time={np.median([abs(x[3]) for x in rhos]):.4f}")
+
+
+def run_analysis(root: Path, details: bool = False, posthoc: bool = False):
     sos_3_20 = signal.butter(4, [3000, 20000], fs=FS, btype="bandpass", output="sos")
     funnel = Counter()
     all_pairs: list[PairRec] = []
@@ -875,16 +928,20 @@ def run_analysis(root: Path, details: bool = False):
                   f"ovl={int(p.overlapping)} LA={p.a.level_db:.2f} LB={p.b.level_db:.2f} "
                   f"dL={p.dl_db:+.2f} {tag} wf={p.wf_pass}")
 
+    if posthoc:
+        run_posthoc_diagnostics(j6_all, codas_by_stem)
+
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("root", nargs="?", type=Path, help="External data directory containing Remote/")
     ap.add_argument("--test", action="store_true", help="Run synthetic unit tests only")
     ap.add_argument("--details", action="store_true", help="Print per-pair rows")
+    ap.add_argument("--posthoc", action="store_true", help="Append labelled post hoc diagnostics")
     args = ap.parse_args()
     if args.test:
         run_self_tests()
     elif args.root is not None:
-        run_analysis(args.root, details=args.details)
+        run_analysis(args.root, details=args.details, posthoc=args.posthoc)
     else:
         ap.error("Provide root directory or --test")
