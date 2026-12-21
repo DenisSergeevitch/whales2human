@@ -67,6 +67,7 @@ A failed prediction rules out a particular explanation under particular conditio
 | [T-51 · Two close starts predict a third role next](thirdvoice.md) | Adding a 250 ms cutoff raised date-averaged error from 0.164423 to 0.166424. | Account for recent outside participation, continuous delay and who is still clicking. |
 | [T-53 · Adjust the odds of a shallow return by tempo](resurfacing.md) | Movement and activity gave lower probability error across seven dates. All nine fast forecasts were already at the minimum. | Compare both tempos at similar depths, speeds and pitch on new paired tags. |
 | [T-84 · A coda compensates for a timing deviation](syntax.md) | Correcting a quarter of the deviation increased error in all 21 Pacific years tested. | Preserve the opening beat and the last gap as separate baselines. Test against independently marked clicks. |
+| [T-83 · A file split isolates sound](waveforms.md) | 793 of 1,501 WhAM clips shared exact audio with another file. | Keep linked clips together and verify original recording dates. |
 | [T-384 Third gap](third-gap.md) | The other third gap raised error from 26.572 to 27.148 ms. Even selecting time margin and weight in hindsight saved at most 0.787 ms. | Verify caller assignments on new paired openings. |
 
 [Live questions](../current/) · [Experiment log](../../LOG.md) · [Source credits](../../SOURCES.md)
