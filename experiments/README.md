@@ -4223,3 +4223,64 @@ then inside observed and expected. Of 2,491 anchors, 531 can change
 their after count. The equal-date result is 9.049374 vs 9.365735
 per 100 (lower tail .2268). See the [plan](fixed-starts-plan.md)
 and [post hoc checks](fixed-starts-checks.md).
+## Size and reply
+
+[T-403](../theories/failed/size-reply.md) · [plan](size-reply-plan.md). Inputs: [S19A](../SOURCES.md#s19a-retagged-deployment) `dswp-2014-2016-retagged-maor-2025.csv` (SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`) and [S01](../SOURCES.md#s01-dominica-dialogues) `DominicaCodas.csv` ([checksum](inputs.sha256)), saved as `$D/S19A/` and `$D/S01/`. Both scripts verify the hashes. The scorer needs NumPy (tested with 2.2.2); the checker uses only the standard library.
+
+```sh
+python -I experiments/size_reply.py --self-test
+python3 -I experiments/size_reply_check.py --self-test
+python -I experiments/size_reply.py "$D"            # primary, 1000 shuffles, about 6 s
+python -I experiments/size_reply.py "$D" --strict   # post hoc: float IPIs, tolerance 0
+python -I experiments/size_reply.py "$D" --ipi float              # post hoc: first-scored float band
+python -I experiments/size_reply.py "$D" --ipi decimal            # post hoc: unsnapped decimal strings
+python -I experiments/size_reply.py "$D" --end-rule columns       # post hoc: only >40-gap codas unknown
+python -I experiments/size_reply.py "$D" --coverage any           # post hoc: frozen rule, any later coda shows coverage
+python -I experiments/size_reply.py "$D" --wearer-ipi all         # post hoc: first-scored rule, flagged wearer codas in the IPI
+python3 -I experiments/size_reply_check.py "$D"     # independent check, same model
+python3 -I experiments/size_reply_check.py "$D" --coverage-any    # checker, frozen coverage rule
+python3 -I experiments/size_reply_check.py "$D" --wearer-ipi-all  # checker, flagged wearer codas in the IPI
+```
+
+Revised after review (post hoc, five fixes in both scripts; see [Revision](../theories/failed/size-reply.md#revision)). Codas with an incomplete gap vector have an unknown end. A wearer coda still running at the cue start counts as already calling. The 0.10 ms IPI band is compared exactly on each tag's 1/120 or 1/125 ms grid. A non-reply needs another annotated coda in the same tag and REC starting within 30 s after the 3 s horizon (fix 4). Duplicate-flagged wearer codas never enter the wearer IPI (fix 5).
+
+Expected (primary, after fixes 4 and 5): fix 5 adds `excluded wearer IPI only flagged: 0`; development 75 candidates had a flagged wearer coda among the latest five (now duplicate in history 59, voice close to wearer 16; 0 retained), later 37 (29, 8; 0 retained); development voice close to wearer 126 and duplicate in history 61 (was 128 and 59), later unchanged (36, 31); every other number is the same as after fix 4. `--wearer-ipi all` (and the checker's `--wearer-ipi-all`) reproduces the fix-4 output. After fix 4: start-to-start gaps n 3700, median 3.54 s, 99th pct 13.15 s, 11 above 30 s. Development: 2 non-replies under the frozen rule are unknown (both smaller, sw061b rows 456 and 1176, 65.0 s and 760.0 s); later dates 0. 272 retained (267 known, 5 unknown); other exclusion counts as below. Larger 11/41 vs smaller 94/226; date-mean gain −0.002571357 (3/6 positive, coefficient negative in 5/6 folds); MH tag-stratified −0.146021951 (date bootstrap 95% −0.4772 to +0.0980), date-stratified −0.135934610; shuffle p = 0.8800; dominant date (179 cases) dropped −0.007997312, MH −0.276025237; bounds −0.003152390 (unknown = 1) and −0.001783854 (unknown = 0); `fails`. Later dates −0.008465980. Post hoc block: 149 distinct wearer codas, first cue per anchor 9/23 vs 68/126 (MH −0.106423213); run position −0.168960049; without sw078a +0.015. `--ipi float`/`decimal`: identical labels. `--strict`: 121 close voices (122 before fix 5), 277 retained, 12/45 vs 94/227, gain −0.002380469, MH −0.146020851, `fails`. `--end-rule columns`: 134 close voices (136 before fix 5), 280 known, 12/46 vs 99/234, gain −0.000445343, MH −0.159592911, `fails`. `--coverage any` reproduces the previous block exactly. The checker writes the same 2,510 case labels and the same scores to nine decimals.
+
+Earlier version (after three review fixes, before fix 4): 457 duplicate-flagged rows (281 wearer rows). Development 1,876 candidates = 272 retained (269 known, 3 unknown) + 93 end unknown + 847 no recent wearer coda + 243 cue overlaps wearer coda + 232 wearer already calling + 1 no IPI + 128 voice close to wearer + 59 duplicate in history + 1 duplicate in target. Later 634 = 50 retained (44 known) + 584 excluded (157 no focal label, 5 end unknown). Larger 11/41 vs smaller 94/228 wearer starts within 3 s; date-mean Brier gain −0.002601282 (3/6 dates positive, coefficient negative in 5/6 folds); MH tag-stratified −0.144064533 (date bootstrap 95% −0.4772 to +0.1013), date-stratified −0.134018532; shuffle p = 0.8840; dominant date 2015-03-02 (181 cases) dropped and refit −0.007997312, MH −0.276025237; bounds −0.003385300 (unknown = 1) and −0.001783854 (unknown = 0); `VERDICT (development): fails`. Later dates −0.008456897. Post hoc (review) block: wearer 3/279 and non-wearer 538/892 consecutive pairs differ by > 0.10 ms; 150 distinct wearer codas, first cue per anchor 9/23 vs 68/127 (MH −0.103287185); MH by tag view and run position −0.166135314; leaving out sw078a +0.018. `--ipi float` and `--ipi decimal`: identical labels (float gain −0.002601282, dominant −0.007997327). `--strict`: 122 close voices, 277 retained, larger 12/45 vs smaller 94/229, gain −0.002411559 (coefficients negative in 6/6 folds), MH −0.143854613, verdict `fails`. `--end-rule columns`: 20 end unknown, 285 retained, 12/46 vs 99/236, gain −0.000486640, MH −0.157626872, `fails`. Both self-tests pass. The checker writes the same 2,510 case labels (`--cases`) and the same scores to nine decimals.
+
+Earlier version (first scored, before the review fixes): 457 duplicate-flagged rows (281 wearer rows). Development 1,876 candidates = 307 retained (304 known, 3 unknown) + 863 no recent wearer coda + 267 cue overlaps wearer coda + 220 wearer already calling + 1 no IPI + 152 voice close to wearer + 65 duplicate in history + 1 duplicate in target. Later 634 = 54 retained + 580 excluded (157 no focal label). Larger 13/52 vs smaller 106/252 wearer starts within 3 s; date-mean Brier gain −0.000030194 (5/6 dates positive, coefficient negative in 6/6 folds); MH tag-stratified −0.185140559 (date bootstrap 95% −0.4772 to −0.0231), date-stratified −0.166518081; shuffle p = 0.8290; dominant date 2015-03-02 dropped and refit −0.007411251; bounds −0.001532163 (unknown = 1) and +0.000670506 (unknown = 0); `VERDICT (development): fails`. Later dates −0.016638585. `--strict`: 146 close voices, 312 retained, larger 14/56 vs smaller 106/253, gain +0.000061175 with coefficients negative in 6/6 folds, MH −0.181772739, verdict `fails`. The checker writes the same 2,510 case labels (`--cases`) and the same scores to nine decimals.
+## Pair distance
+
+[T-297](../theories/current/pair-range.md) uses the
+[S01](../SOURCES.md#s01-dominica-dialogues) dialogue CSV and `DominicaCodas.csv`,
+the [S19A](../SOURCES.md#s19a-retagged-deployment) retagged table for date
+lookup and, optionally, eight [S06](../SOURCES.md#s06-depth-and-posture) v2
+depth files (078a, 078c, 090a, 090b, 091a, 091b, 119a, 119b). Every input is
+checked against [pair-range.sha256](pair-range.sha256), with paths relative
+to `$D`. The acoustic part needs only Python 3.11+ and the standard library.
+The depth rival needs SciPy. We used NumPy 2.2.2 and SciPy 1.15.2.
+
+~~~sh
+python3 -I experiments/pair_range.py --selftest
+python3 -I experiments/pair_range.py "$D"
+"$D/listener-env/bin/python" -I experiments/pair_range.py "$D" --depth
+python3 -I experiments/pair_range.py "$D" --speed 1536
+~~~
+
+Expect 368 candidate links on five tag pairs: 152 directed, 51 with role 1 on
+both tags, 111 with role 1 on neither, 21 with a competing click and 33
+outside the ±1.5 s window. They form 18 bouts, 12 qualifying and 6 excluded.
+The score is closing 0, opening 3 and stable 9. With 1536 m/s it is 0, 4 and
+8. The frozen verdict is inconclusive with fewer than six non-stable bouts.
+These classes assume the caller credits are right. If one source made the
+codas, a real range change is fitted as clock drift and scored stable, so
+the 0 closing does not exclude closing. `--selftest` now also checks this
+case (post hoc): one caller, alternating credits, a true 6 m approach over
+120 s and zero drift give a stable bout with −33.3 ppm of fitted drift. The
+selftest output is unchanged (`selftest passed`), and so is the bout output
+apart from the two-way label (earlier version: `two-way (drift-free) bouts`).
+The two-way bouts give q = 0.37, 1.89 and 2.74 m. The exploratory day fits give
+q = +0.11 m on 090a–090b (linear clock, 7.94 h) and third-voice residuals
+of −4.1 to +4.2 ms. Each bout line lists its first and last S01 row (the
+header is row 1), its links in each direction, change, standard error and
+depth separations. No manual steps.
