@@ -4229,3 +4229,33 @@ q = +0.11 m on 090a–090b (linear clock, 7.94 h) and third-voice residuals
 of −4.1 to +4.2 ms. Each bout line lists its first and last S01 row (the
 header is row 1), its links in each direction, change, standard error and
 depth separations. No manual steps.
+
+## BMH-7 3D TDOA and 35-date blind pace test
+
+[T-1064](../theories/current/bmh-3d-pace.md) · [#1064](https://github.com/DenisSergeevitch/whales2human/pull/1064) · [Plan](bmh-3d-pace-plan.md) · [manifest](bmh-3d-pace.sha256) · [primary pipeline](bmh_3d_pace.py) · [independent checker](bmh_3d_pace_check.py).
+
+Uses [S09 WhaleSonic](../SOURCES.md#s09-whalesonic) Bottom Hydrophones (7 channels, 200 kHz, CC BY 4.0) with piecewise-linear clock-residual interpolation from `bottom_hydrophones.yaml`. Keep all downloaded metadata, click caches, and temporary FLACs in an external directory `$D` outside this checkout. `--stream-clean` streams each of the 70 reserved FLAC files from ETH Zurich, verifies exact SHA-256 against `experiments/bmh-3d-pace.sha256`, caches compact click times (`< 30 MB` total), deletes each 300 MB FLAC immediately (peak disk `< 700 MB`), and scores the blind set. Tested with Python 3.13, `numpy==2.4.6`, `scipy==1.17.1`, `soundfile==0.14.0`, and `pyyaml`.
+
+```sh
+D="$HOME/whales2human-bmh3d"
+mkdir -p "$D/meta" "$D/cache" "$D/dev"
+curl -fLsS "https://libdrive.ethz.ch/public.php/dav/files/teraP2NGnZWWSAi/BottomHydrophones/metadata/bottom_hydrophones.yaml" -o "$D/meta/bottom_hydrophones.yaml"
+curl -fLsS "https://libdrive.ethz.ch/public.php/dav/files/teraP2NGnZWWSAi/BottomHydrophones/metadata/channels.yaml" -o "$D/meta/channels.yaml"
+python3 -m venv "$D/env"
+P="$D/env/bin/python"
+"$P" -m pip install numpy==2.4.6 scipy==1.17.1 soundfile==0.14.0 pyyaml
+
+# 1. Synthetic unit tests (zero external data required)
+"$P" -I experiments/bmh_3d_pace.py --test
+"$P" -I experiments/bmh_3d_pace_check.py --test
+
+# 2. Optional 3-site GPS speaker ground truth & dev decoy check (place the 5 excluded dev/cal FLACs in "$D/dev")
+"$P" -I experiments/bmh_3d_pace.py --calibrate --meta-dir "$D/meta" --dev-dir "$D/dev"
+
+# 3. Full 35-date (70-file) blind run + independent zero-shared-code verification
+"$P" -I experiments/bmh_3d_pace.py --stream-clean --meta-dir "$D/meta" --cache-dir "$D/cache" --out-json "$D/results.json"
+"$P" -I experiments/bmh_3d_pace.py --score-cache --meta-dir "$D/meta" --cache-dir "$D/cache" --out-json "$D/replay.json"
+"$P" -I experiments/bmh_3d_pace_check.py --meta-dir "$D/meta" --cache-dir "$D/cache" --primary-json "$D/results.json"
+```
+
+Expect calibration 3D speaker errors (`RAW → +CORR`): Site C `66.9 → 8.0 m` (7ch), Site A `32.3 → 6.4 m` (7ch), Site B `10.2 → 4.4 m` (`0.8 m` 2D, 6ch), and `0` decoy whales/windows on both excluded development files. On the 70 blind reserved files (35 dates), expect `67` 3D whales (`24` dates), `104` scored causal windows (`9` dates, `6` with `≥ 5`), `1` decoy whale and `0` decoy windows, equal-date LODO MSE `M0 = 0.051460 → M1 = 0.054547` (`Gain = −0.003087`, `−6.00%`, 95% CI `[−0.006157, −0.000270]`, `p_shift = 0.9920`), persistence `0.065931`, matched future-$A$ placebo (`n = 48`, `7` dates) `+0.002196` vs past-$A$ `+0.002123`, synthetic power `0% / 4% / 22%` at `β = 0.10 / 0.20 / 0.30`, and verdict `INCONCLUSIVE (underpowered)`. The independent TRF + SVD checker verifies primary LODO MSE to `< 10⁻¹⁰` and independently recovers `77` whales / `149` windows / `0` decoy windows with `M0 = 0.061817 → M1 = 0.063214` (`Gain = −0.001396`). No manual labeling steps.

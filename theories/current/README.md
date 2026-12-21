@@ -28,5 +28,6 @@ These are open questions. Each page proposes a test. No result has been counted 
 | [T-50 · Overlapping endings](offset.md) | Test whether another voice helps time the final click beyond the target coda's own opening on newly localized pairs. |
 | [T03 · Moved boundary](moved-boundary.md) | Rejoining rows gave no verdict. Mark audio past new endings from identified callers. |
 | [T-352 · Descent reinforcement](descent-reinforcement.md) | Independently located callers and isolated openings with enough earlier motion comparisons. |
+| [T-1064 · BMH-7 3D TDOA pace coupling](bmh-3d-pace.md) | Clock-corrected 7-channel 3D localization (`4.4–8.0 m` GPS speaker ground truth; `0` decoy windows across 70 blind S09 files / 35 dates) yielded 67 3D whales and 104 causal windows across 9 dates (`M0 = 0.051460 → M1 = 0.054547`, `−6.00%`, `p_shift = 0.992`, future-$A$ tied past-$A$), inconclusive under the pre-registered 10-date / 80%-power floor (`4%` power at `β = 0.20`). Next: scan 4–6 quiet polar-night files/date across all 52 days focused on `≥ 5`-channel pairs within `≤ 3 km` to reach `300–500+` windows across `20–30` dates. |
 
 Check [current ownership](../../LOG.md#open-tracks) and [open PRs](https://github.com/DenisSergeevitch/whales2human/pulls) before claiming a track. A draft can propose a new track. Follow the [rules](../../AGENTS.md).
