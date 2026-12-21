@@ -38,7 +38,7 @@ For the optional May replay, use `xlrd==2.0.2` in a virtual environment. The fir
 - `sw140b` numbers 7, 8, 11, 12, 13, 14, 25, 27, 28, 30, 31, 33, 36, 38
 - `sw143a` numbers 1 through 9
 
-We omit `sw140b` numbers 19, 21 and 26 as overlapping views. The [input checksums](inputs.sha256) are relative to `$D` and cover all 27 spreadsheets, the five source CSVs and the 12 W02 tag files. They identify the launch inputs. The scripts do not fetch or execute source code.
+We omit `sw140b` numbers 19, 21 and 26 as overlapping views. The [input checksums](inputs.sha256) are relative to `$D` and cover all 27 spreadsheets, the five source CSVs and the 12 W02 tag files. The inventory also includes the retagged table and 2016 tag for [pitch motion](#pitch-motion). The scripts do not fetch or execute source code.
 
 To compare checksums for the files you have, run this from the checkout on macOS or Linux. Change the source prefix to the collection you are checking.
 
@@ -80,7 +80,7 @@ python3 -I experiments/dive.py
 
 The [45 derived events](dive-events.csv) have source row locators and three binary decisions. `fast` means the fifth click arrived under half a second from the first. `descending` means prior downward speed reached 0.9 m/s. `away` means at least 20 minutes to the next sustained visit to the top 10 m. This script recomputes **42 sound hits, 43 movement hits and 26.24 expected**. It counts every possible reassignment of fast labels within a tag and compares whole dates separately.
 
-For the original sensor replay, download the 12 processed `prh10.mat` files listed under S06 in [inputs.sha256](inputs.sha256) from [Jacobs et al.](../SOURCES.md#s06-depth-and-posture). Put them in `$D/S06`. Together they occupy about 577 MB. Install NumPy and SciPy in an isolated environment. The example also installs the optional May reader.
+For the original sensor replay, download the 12 processed 2014 and 2015 `prh10.mat` files listed under S06 in [inputs.sha256](inputs.sha256) from [Jacobs et al.](../SOURCES.md#s06-depth-and-posture). Put them in `$D/S06`. Together they occupy about 577 MB. Install NumPy and SciPy in an isolated environment. The example also installs the optional May reader.
 
 ```sh
 python3 -m venv .venv
@@ -2176,7 +2176,8 @@ zero, best nonnegative coefficient and resulting saving.
 [Plan](shared-foraging-plan.md) · [analysis](shared_foraging.py) · [results](../theories/failed/shared-foraging.md).
 Use [S23](../SOURCES.md#s23-norway-sonar-states) and [S95T](../SOURCES.md#s95t-norway-deployment-clocks).
 Use an empty external directory D, Python 3.14.8 and curl.
-Table 1 clock values are in the script. No manual matching.
+Table 1 clock values are in the script. The second run shifts all three
+clocks two hours earlier as in #148. Scores must agree. No manual matching.
 
 ```sh
 python3 -m venv "$D/env"
@@ -2185,16 +2186,33 @@ P="$D/env/bin/python"
 file=spermwhale_sonar_state_series.csv
 curl -fsSL --retry 2 "https://zenodo.org/api/records/5014421/files/$file/content" -o "$D/$file"
 "$P" -I experiments/shared_foraging.py "$D/$file" --details
+"$P" -I experiments/shared_foraging.py "$D/$file" --details --recording
 ```
 
 Expect 7,182 training rows and 654, 652 and 658 target minutes.
 Brier .06676689 to .06695817, shift tail .864. The ten-minute
 alternative saves .00017082 and the joint upper tail is .194.
 Each minute line prints tag, target and two donor window starts
-in seconds since midnight July 18 UTC, cue, outcome and the six
+in seconds since midnight July 18 on the selected clock, cue, outcome and the six
 probabilities in the order of the forecast table. Donors are
 alphabetical excluding the recipient. All source hashes checked
 by the script for the input CSV.
+
+For [PR #157](https://github.com/DenisSergeevitch/whales2human/pull/157),
+compare the same tags against [S148M](../SOURCES.md#s148m-norwegian-minute-records)
+using D, P and file above.
+
+```sh
+curl -fsSL --retry 2 https://pure.st-andrews.ac.uk/ws/portalfiles/portal/266434262/Manuscript_mtab_etab.Rd -o "$D/Manuscript_mtab_etab.Rd"
+"$P" -m pip install rdata==1.1.0 pandas==3.1.2 xarray==2026.12.0
+"$P" -I experiments/foraging_depth_clock.py "$D/$file" "$D/Manuscript_mtab_etab.Rd"
+```
+
+Expect 1,054, 679 and 652 common rows. Median absolute differences
+in first depth are .138, .155 and .183 m on elapsed time. The R reader
+warns about the timestamp class and returns numeric epoch seconds.
+The script checks them against each origin. A separate nearest-time
+search through all rows recovered all counts, medians and worst rows.
 
 ## Feeding buzzes after a gap
 
@@ -3517,6 +3535,61 @@ in each and their difference. Expect 7/14, 1/3 and 4/13 with
 differences .17435897, 0 and .04210526. Drop lines count estimable
 and total deletions then give extrema. Clock lines show tag, number
 of estimable shifts, extrema and nearest negative settings in ms.
+
+## Pitch motion
+
+[Result and misses](../theories/failed/three-click-pitch.md) · [Plan and decisions](three-click-pitch-plan.md) · [Scorer](three_click_pitch.py)
+
+From the repository root with Python 3.12, curl and unzip. The two tables are [SP1](../SOURCES.md#sp1-retagged-openings) and [S01](../SOURCES.md#s01-dominica-dialogues). Use the eight [S06 v2](../SOURCES.md#s06-depth-and-posture) files listed below. Download them individually from [Mendeley](https://data.mendeley.com/datasets/msvscjgtfp/2) or use the archive commands (3.03 GB before extraction). The script checks [SHA-256](inputs.sha256) before parsing. No hand editing needed.
+
+```sh
+D="$HOME/whales2human-inputs"
+mkdir -p "$D/S01" "$D/S06" "$D/retagged"
+curl -fLsS https://raw.githubusercontent.com/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/sperm-whale-dialogues.csv -o "$D/S01/sperm-whale-dialogues.csv"
+curl -fLsS https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv -o "$D/retagged/dswp-2014-2016-retagged-maor-2025.csv"
+
+# Skip the archive and loop if you already have the eight tag files.
+curl -fLsS https://data.mendeley.com/public-api/zip/msvscjgtfp/download/2 -o "$D/jacobs.zip"
+for tag in 14_106a 14_114b 14_119a 15_061b 15_078a 15_085a 15_090a 16_103a; do
+    unzip -jn "$D/jacobs.zip" "*/sw${tag}prh10.mat" -d "$D/S06"
+done
+
+python3.12 -m venv "$D/pitch-env"
+P="$D/pitch-env/bin/python"
+"$P" -m pip install numpy==2.3.5 scipy==1.17.0
+"$P" -I experiments/three_click_pitch.py "$D" --events
+"$P" -I experiments/three_click_pitch.py "$D" --transfer --events
+```
+
+Expect **342 forecasts** with history MSE 0.12088648 and tempo MSE 0.12162882, then **26** with 0.13595929 and 0.13950681. Tested with Python 3.12.14. Omit `--events` for summaries. Each detail row gives the SP1 line (header = 1), issue tick in tenths of a second, tempo, attribution checks, observed motion, three predictions and both squared errors. A positive `partner_row` points to the second tag. S01 is unavailable for 103a. For 103a the S01 and second-tag flags default to zero because those checks are unavailable. `NA` in the pulse check indicates insufficient history or measurements.
+
+### What gets scored
+
+On one recorder per date, require non-focal, IDN zero, local role >1, two gaps of 20–600 ms and a span ≤1 s. Use only reported intervals for competing clicks, from 100 ms before onset through issue inclusive. Require 31 s of prior and 10 s of subsequent finite sensor coverage, respecting the [W02 release limits](dive.py) and dropping the last minute of each file. Take the earliest eligible decision, then wait at least ten seconds. These are counts of annotations excluded in sequence. The last two columns give date-specific mean squared errors.
+
+| Date · tag | Starts | Role | Gaps | Competing | Coverage | Spacing | Scored | History | + tempo |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2014-04-16 · 106a | 105 | 50 | 2 | 28 | 15 | 5 | 5 | .127503 | .126077 |
+| 2014-04-24 · 114b | 50 | 28 | 0 | 10 | 0 | 6 | 6 | .102132 | .105402 |
+| 2014-04-29 · 119a | 95 | 59 | 0 | 6 | 0 | 17 | 13 | .059706 | .060402 |
+| 2015-03-02 · 061b | 1,270 | 407 | 15 | 435 | 0 | 220 | 193 | .189309 | .189236 |
+| 2015-03-19 · 078a | 182 | 70 | 2 | 54 | 0 | 31 | 25 | .125293 | .126297 |
+| 2015-03-26 · 085a | 427 | 199 | 2 | 154 | 0 | 29 | 43 | .121980 | .122675 |
+| 2015-03-31 · 090a | 333 | 142 | 0 | 92 | 0 | 42 | 57 | .120283 | .121312 |
+| **Development** | **2,462** | **955** | **21** | **779** | **15** | **350** | **342** | **.120886** | **.121629** |
+| 2016-04-12 · 103a | 134 | 47 | 11 | 27 | 0 | 23 | 26 | .135959 | .139507 |
+
+There are 65 and 7 distinct SP1 recording labels. Labels can be truncated and several excerpts may belong to one encounter. Keep each date intact. Hold out 078a and 085a together (same wearer). Do not use the [six spent dates](#which-recordings-count). The separate 103a date has now been scored for this prediction.
+
+### Measurement and checks
+
+- Issue at tick `ceil(10 × TsTo) + 10`. For the next 100 pitch samples subtract a fitted straight line. With an unnormalized Fourier transform, sum the squared magnitudes at bins 2–4, double, take the square root and divide by 100. Score `ln(1 + RMS in degrees)`. The comparison windows end at issue and 100 ticks earlier. Movement at issue can include the first second since the sound began. The placebo ends its outcome strictly before click one.
+- [History features and fit](three-click-pitch-plan.md#compare-the-same-forecasts) include pressure, recent motion and counts of marked starts. Add only `−log₂(first-to-third seconds)`. All scaling and fitting use training dates. No future movement, final coda length or pair label enters the forecasts. Source assignments are retrospective. Filtering in the supplied tag files may blur exact boundaries.
+- Cyclic orders are drawn independently inside stretches with at most 120 s between successive decisions, including the unshifted order. Refit on rotated training cues. On transfer also enumerate the 864 rotations of the five test stretches alone. [The log](three-click-pitch-plan.md) preserves the failed and reversed controls, including the weaker-half score, and the original and revised S01 matches.
+- [Attribution checks](../SOURCES.md#sp3-attribution-methods) do not select the primary sample. On simultaneous tags 266 four-gap matches fell at the three selected clock offsets versus two in the 60 displaced bins combined. Offset selection used these recordings. Of the 342 forecasts, seven had a unique, complementary and uncontested match with both five-click prefixes inside one second. A two-gap resemblance alone flagged 62 possible copies. A direct path and actual arrival at the animal remain unverified.
+- Separately compare the median spacing of pulses **within** the first three clicks with earlier wearer calls. More than 0.10 ms difference flagged 230/322 and 16/22 checkable incoming calls, including all seven pairs. It also flagged 55/885 and 4/37 wearer calls, including 20/40 on 106a. Pulse spacing and role annotation may be related. See the [audit](three-click-pitch-plan.md#after-transfer-a-challenge-to-the-source-labels) for the abstentions and limits.
+
+A separate calculation on these same files used integer nanoseconds, sine and cosine projections, and least squares with penalty rows in original units. It recovered all 368 decisions, the seven pairings, both rotation counts and the forecast errors to eight decimal places. This checks arithmetic on the same recordings.
 
 ## T-366 Local dialect and the next speaker
 
