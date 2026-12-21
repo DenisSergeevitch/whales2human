@@ -162,6 +162,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-21 in [#384](https://github.com/DenisSergeevitch/whales2human/pull/384). No discovery changed. [T-384](theories/failed/third-gap.md) failed both third-gap comparisons.*
 
+*Reviewed 2026-12-20 in [#389](https://github.com/DenisSergeevitch/whales2human/pull/389). No discovery changed. The [May comparison](theories/failed/level-delay.md) had zero votes in the primary test and one in one window after dropping clipped positions. Five across both were needed. It cannot assign a caller or change W03.*
+
 *Reviewed 2026-12-21 in [#387](https://github.com/DenisSergeevitch/whales2human/pull/387). No discovery changed. [T-387](theories/current/gap-transfer.md) had only four usable April updates.*
 
 *Reviewed 2026-12-20 in [#15](https://github.com/DenisSergeevitch/whales2human/pull/15). No discovery changed. The [click-count forecast](theories/failed/count-copy.md) lost to repeating the wearer’s own count, 82 to 104 correct in 114 cases.*
@@ -197,5 +199,7 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-20 in [PR #332](https://github.com/DenisSergeevitch/whales2human/pull/332). No discovery changed. The [recipient check](theories/current/calf-stay.md) ties the opening with prior movement and depth. W02 measures the caller.*
 
 *Reviewed 2026-12-20 in [#381](https://github.com/DenisSergeevitch/whales2human/pull/381). No discovery changed. The [return deadline](theories/failed/return-deadline.md) changed which role forecasts were scored. The shift missed the planned threshold and local roles do not identify listeners.*
+
+*Reviewed 2026-12-21 in [#420](https://github.com/DenisSergeevitch/whales2human/pull/420). No discovery changed. The [short-lead share](theories/failed/return-competition.md) failed its date-omission rule. The recordings and labels were already used.*
 
 *Reviewed 2026-12-20 in [PR #220](https://github.com/DenisSergeevitch/whales2human/pull/220). No discovery changed. The [CETI clip](theories/current/short-echo.md) aligns with CETI23-016. None of the five recent pairs had separate pulse histories.*
