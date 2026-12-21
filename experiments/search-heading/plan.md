@@ -14,7 +14,7 @@ No turns joined to search clicks yet. All dates have been studied.
 be searching together. If so, hearing A's pace relative to B's should
 help predict B turning toward A's earlier heading. Shared dive phase,
 motion already underway or similar prey could produce the same pattern.
-This is about body heading, not bearing to A or distance between whales.
+We measure body heading. Bearing to A and distance remain unknown.
 
 ## Before scoring
 
@@ -122,3 +122,20 @@ potential weaknesses without amending the forecast.
 3. A fixed B turn could partly precede the cue. In addition to the
    five-second check, test cases where B ended no closer to the fixed
    target at each 5 s step from t−15 to t. Keep full-model forecasts.
+
+## Separate check and interpretation
+
+The [unchanged rule](https://github.com/Waland2/whales2human/commit/2a7e7b82aa3b9f7be6bf156805413beacfc3bd45)
+also lost on the 506 opportunities on 091 (0.246253841 → 0.249062754).
+This comparison used all four earlier dates for training. No tuning on
+091. After scoring, the simpler comparison beat 0.5 but the update
+still lost. Four of 81 compass combinations helped, all below 1%.
+See [challenges](challenge.py) and the [report](../../theories/failed/search-heading.md).
+
+Post hoc we also let the strength vary by date, match status, their
+combination or recipient tag and match, fitting directly to answers.
+Check the apparent gain against simply correcting the day's average.
+After [T-95](../../theories/failed/two-tags.md), count large simultaneous
+depth differences as a check on the separate deployments. This does
+not assign individual clicks. After scoring, only a comment and the
+formatting of per-date output changed in the primary script.

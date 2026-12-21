@@ -29,11 +29,11 @@ class Test(unittest.TestCase):
         np.testing.assert_equal(result, [1, 0, 1])
         a = tag('119a', S//2, 0)
         # Right endpoint at 10 belongs to the earlier block.
-        a.gaps[a.at == 10*S] = S
-        self.assertEqual(a.pace(20*S)[:2], (.5, .5))
+        a.gaps[(a.at > 10*S) & (a.at <= 15*S)] = S
+        self.assertEqual(a.pace(20*S)[:2], (.5, .75))
         a.gaps[a.at > 20*S] = S
-        self.assertEqual(a.pace(20*S)[:2], (.5, .5))
-        self.assertEqual(a.pace(30*S)[:2], (.5, 1.))
+        self.assertEqual(a.pace(20*S)[:2], (.5, .75))
+        self.assertEqual(a.pace(30*S)[:2], (.75, 1.))
 
     def test_all_four_gaps_and_latest_completion(self):
         x = np.arange(5)*S
@@ -64,6 +64,14 @@ class Test(unittest.TestCase):
         y = np.array([1., 0., 0., 0., 0.])
         p = s["logistic"](x, y, np.array([0, 1, 1, 1, 1]), x[:1])
         self.assertAlmostEqual(p[0], .5)
+
+    def test_incomplete_followup(self):
+        a, b = tag('119a', S//2, 40), tag('119b', 540_000_000, 359)
+        b.stop = 35*S
+        b.z = b.z[:350]
+        windows = s["sample"]([a,b])
+        # Only a has the sensor endpoint at second 40.
+        self.assertEqual([(r.b, r.t) for r in windows if r.t == 30], [('119a', 30)])
 
 
 if __name__ == "__main__":

@@ -93,7 +93,7 @@ class Tag:
         i = (t-self.offset) // (S//10)
         if i < 159 or i >= len(self.z):
             return None
-        # Columns at cutoff and five and fifteen seconds earlier.
+        # Rows at cutoff and five and fifteen seconds earlier.
         ticks = i - np.array([0, 50, 150])[:, None] - np.arange(10)
         z = self.z[ticks].mean(axis=1)
         pitch = np.degrees(self.pitch[ticks[0]].mean())
@@ -252,7 +252,7 @@ def summary(scored, details=False, path=None, plant=False):
             use = days == day
             print(day, 'n', use.sum(), 'closer/matched and closer/unmatched',
                   *[f'{int(y[g].sum())}/{g.sum()}' for g in (use & (m==1), use & (m==0))],
-                  'loss %.9f -> %.9f' % (base[use].mean(), (base-saving)[use].mean()),
+                  f'loss {base[use].mean():.9f} -> {(base-saving)[use].mean():.9f}',
                   'better', (saving[use] > 0).sum())
         print('better/worse/tie', (saving > 0).sum(), (saving < 0).sum(), (saving == 0).sum())
         print('steep endpoint', sum(abs(row.end_pitch)>45 for row in rows))

@@ -773,6 +773,16 @@ include S19A locators, pulse medians and reference medians in ms. Four
 cases pass the sign test and none of those also passes the pulse check.
 No manual labels are needed.
 
+## T-480 Search clicks and heading
+
+[Question and results](../theories/failed/search-heading.md) ·
+[Plan](search-heading/plan.md) · [Download, commands and checks](search-heading/README.md)
+· [Hashes](search-heading/files.sha256). With [Marques's click table](../SOURCES.md#s480c-dominica-search-clicks)
+and [Jacobs et al.'s paired tags](../SOURCES.md#s06-depth-and-posture),
+predict whether B turns toward A's fixed earlier heading. Expect
+2,425 forecasts on four dates and 506 on a separate date. Adding the
+tempo match raised Brier loss in both comparisons.
+
 ## Recipient acceleration
 
 [T-18](../theories/failed/acceleration.md) tests a [fixed increase](acceleration-plan.md)
