@@ -57,3 +57,13 @@ rotations and positive matched outcome contrast each date. Otherwise
 retire this forecast if supported. Require positive context gains on
 both dates under sensitivity checks to advance. Show date deletion
 range and recipient results. Two dates cannot establish transfer.
+
+## Diagnostic after scoring
+
+The frozen eight-bin rule produced zero positive cues and outcomes in
+12 training and 8 + 1 test cases. Keep the gate and verdict. To locate
+the bottleneck, count repeated peaks among all usable individual
+openings before pairing and across entire good records (at least
+eight full bins, all good). Inspect the same paired cases for later
+peaks. Longer records give more chances. This is a descriptive check
+only. No new forecast or independent test.
