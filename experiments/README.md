@@ -510,6 +510,10 @@ python3 -I experiments/fourth.py
 
 The four Caribbean groups give **51/107 versus 34/1,293**, with **48/99 versus 12 expected** after matching. The summary replay does not regenerate the original pairings or the reassignment of clicks hidden by overlap. Use [the selection rules](../discoveries/fourth-click.md) and [sources](../SOURCES.md) to challenge those steps.
 
+### Overlap and boundary audit
+
+The [frozen W04 plan](w04-overlap-plan.md) and [results](w04-overlap-results.md) in [PR #494](https://github.com/DenisSergeevitch/whales2human/pull/494) test strict-overlap exclusions and 600 ms rejoining on the seven development encounters. The disjoint reading retains **12/21 vs 2.8333 expected** in both S01 and S19A, but only four dates contribute and whole-date sign-flip `p=0.125`; this is exploratory, not biological replication. Run `w04_overlap.py`, the five synthetic tests, and the independent `w04_overlap_check.py` with the commands in the results record.
+
 ## Fourth click and turns
 
 [T-39 report](../theories/current/fourth-turn.md) · [Plan](bend-plan.md) · [Checks and timing of decisions](bend-audit.md) · [Replay](bend.py)
