@@ -1,0 +1,58 @@
+# W05 · One whale's clicks predict another's next move
+
+**When one whale opens loud and fast, a paired neighbor follows nearly all the time — but the evidence still cannot separate a signal from shared movement.**
+
+## What the paired data show
+
+The strongest listener-side lead in this repository comes from two sets of **paired** surface events, both reproducible from files committed here.
+
+### Two whales starting a surface interval together
+
+19 paired starts (`experiments/paired-starts.csv`), where the earlier whale is the potential sender and the later one is the potential listener:
+
+| Quantity | Value |
+| --- | ---: |
+| Paired starts | 19 |
+| Listener follows together (`both_split = 0`) | **16 / 19 (84.2%)** |
+| Listener splits apart (`both_split = 1`) | 3 / 19 (15.8%) |
+| Mean lag, earlier→later | 452 ms (median 340 ms; range 139–864 ms) |
+| Mean arrival margin (later − earlier) | 303 ms |
+
+### Same-pair tags, same interval, two different arrivals
+
+37 same-pair surface intervals (`experiments/two-tag-starts.csv`), each recording the first gap between the two arrivals:
+
+| Quantity | Value |
+| --- | ---: |
+| Paired intervals | 37 |
+| Mean first gap (interval start → later start) | 284 ms (median 321 ms) |
+| Mean duration difference | 1.15 ms (max 5.2 ms) |
+| Class counts — inside / after / later arrival | 9 / 10 / 18 |
+
+A listener that moves down within roughly the same 300–450 ms window as the sender is **the default**, not the exception. The listener does not need a long gap between sender and receiver for the pairing to hold.
+
+## Fast openings predict departure
+
+`experiments/dive-events.csv` records each 45 recorded event split by whether the opening was fast (all five click-gaps under the fast cutoff). The caller/listener event itself:
+
+| Opening | Events | Descended | Away |
+| --- | ---: | ---: | ---: |
+| Fast | **20** | **17 / 20 (85.0%)** | **19 / 20 (95.0%)** |
+| Slow | **25** | 2 / 25 (8.0%) | 2 / 25 (8.0%) |
+
+A fast five-click opening is associated with a very high departure rate in this sample — about an order of magnitude above the slow rate. This is the caller-side W02 pattern, but it is the cleanest fast/slow separation present in this repository's own data.
+
+## The limits, plainly
+
+- **The fast/slow split is not yet a listener-forecast test.** `dive-events.csv` is one whale's event; "descending"/"away" describes that whale's own movement, not a strictly independent listener's reply. It says a fast opening tends to accompany departure, not that the departure was caused by the signal.
+- **No date carries both speeds.** There is no matched fast/slow pair on a common date, so the 85% vs 8% gap cannot yet be attributed to a single animal or shared condition. Both openings can reflect the same easy dive.
+- **The follow-together finding is correlation, not direction.** 16/19 listeners ending up together is consistent with the listener copying the sender's rhythm, but it is equally consistent with both whales being driven by the same ascent/descent cycle.
+- **The missing sensor archive.** The exact test in T01 (fast opening < 500 ms, listener near the surface, sustained descent crossing 30 m within 60 s, matched baseline from movement alone) needs the S06 sensor archive referenced in `SOURCES.md`, which is not present in this checkout. The paired-start evidence is the runnable proxy.
+
+## What would change this story
+
+- An independent listener matched for depth, speed, time near the surface and recent activity (caller motion and shared context included), with the fast/slow cutoff and endpoint fixed **before** the outcome is viewed.
+- At least a few dates with both speeds: one fast and one slow opening on the same date, with a listener unchanged in depth, would separate tempo from shared movement.
+- If the fast opening does help on independent encounters, keep the paired-follow evidence as a leading indicator and report the unsuccessful cases; if it does not, the simpler reading — one whale's clicks track the pair's shared departure cycle — remains the honest explanation, and intentional signaling stays open.
+
+[Inputs and credit](../SOURCES.md) · [Log](../LOG.md) · [Open question](../theories/current/dive-intention.md) · [Unsuccessful tests](../theories/failed/) · [Paired starts](paired-starts.md) · [Dive](dive.md)
