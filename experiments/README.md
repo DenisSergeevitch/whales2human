@@ -4229,3 +4229,19 @@ q = +0.11 m on 090a–090b (linear clock, 7.94 h) and third-voice residuals
 of −4.1 to +4.2 ms. Each bout line lists its first and last S01 row (the
 header is row 1), its links in each direction, change, standard error and
 depth separations. No manual steps.
+
+## T-593 Two-order simulator selection
+
+[Report](../theories/failed/second-history.md) · [Plan](second-history-plan.md)
+
+Use Python 3.13.11 with the standard library only. Get the pinned inputs from
+[Diamant et al. (2026), S82R](../SOURCES.md#s82r-recording-identifiers) and [Sharma et al. (2024), S01](../SOURCES.md#s01-dominica-dialogues).
+Place `Results.xlsx` and `sperm-whale-dialogues.csv` one directory above the checkout.
+Run from the repository root with assertions enabled.
+
+```sh
+python3.13 -B experiments/second_history.py ../Results.xlsx ../sperm-whale-dialogues.csv
+```
+
+The [script](second_history.py) checks the source digests and prints aggregate results.
+Two preceding orders beat one by 0.0459 bits per target, but lost to repetition by 0.0367 on disjoint triples. The simulator passed 51 of 52 required comparisons. The [shared reader and models](opening_history.py) are included in this branch.
