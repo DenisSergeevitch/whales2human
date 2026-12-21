@@ -10,9 +10,14 @@ root of heading angular variance minus the square root of pitch angular
 variance across that buzz. A longer pursuit by A might mark prey that
 also lead B to search more sideways. This is a test of two posture
 summaries. Near vertical, a small turn can swing heading sharply.
-[Isojunno and Miller (2018), S101B Table 2](../../SOURCES.md#s101b-buzz-tables)
-describe a fourth-order low-pass filter for pitch with a tag-specific
-0.04–0.07 Hz cutoff and no matching specification for heading.
+In [article Table 1](https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2018.00200/full),
+[Isojunno and Miller (2018), S101B](../../SOURCES.md#s101b-buzz-tables)
+define the two within-buzz angular variances. They describe a fourth-order
+Butterworth low-pass filter for pitch with a deployment-specific
+0.04–0.07 Hz cutoff and give no matching specification for heading.
+We used the separate Supplementary Table 2 data report to map
+`head_var` and `pitch_var` to these measures and check the timing
+fields `sfromtot` and `duration`.
 Prior B values help with persistent scale differences but cannot undo
 smoothing, magnetometer problems or dependence on how long B pursues.
 There is no physical path reconstruction here.
@@ -26,7 +31,9 @@ All three groups were already explored. This changes the target from
 [heading alone](https://github.com/DenisSergeevitch/whales2human/pull/377)
 or [pitch alone](buzz-peaks.md), and uses continuous length instead of
 [peak timing](https://github.com/DenisSergeevitch/whales2human/pull/555).
-No retuning or independent biological replication.
+No retuning or independent biological replication. All three groups
+met the planned minimum of 30 targets and 10 distinct cues. Each
+had to beat copying and save at least 1% against ridge.
 
 Hold out each entire deployment including overnight recordings and
 all directions. Fit ridge on the other two using both whales' earlier
