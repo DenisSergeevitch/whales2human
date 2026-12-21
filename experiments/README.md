@@ -1270,7 +1270,13 @@ P="$D/vertical-env/bin/python"
 "$P" -I experiments/vertical.py "$D" --details
 "$P" -I experiments/vertical_check.py "$D"
 "$P" -I experiments/vertical.py "$D" --details --without-geometry
+"$P" -m experiments.vertical_speed "$D"
 ```
+
+The [speed check](vertical_speed.py) repeats detection and tests all
+2,699 matches at four assumed speeds. Expect 505, 878, 1,230 and
+1,432 geometry exclusions with 1 ms slack. The original 1,536 m/s
+benchmark comes from the paper’s sediment model.
 
 Expect file 005 span 59.6701 ms at full rate, 59.6667 ms in the
 detector. Full run 28 files with channel 2 zero, 2,699 matches, 1,432

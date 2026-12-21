@@ -141,3 +141,22 @@ normalized correlation to 3, 10% minimum RMS and ±68 ms, nominal
 80/1536 s plus 1 ms. Check the effect of allowing one polarity flip.
 Also remove only the geometry veto in a separate diagnostic to see
 whether it alone prevents pairing. Never promote those matches.
+
+## Correction and sensitivity plan after review
+
+2026-12-20 · @vezmenov · [maintainer's note on #43](https://github.com/DenisSergeevitch/whales2human/pull/43#issuecomment-7889497489).
+The reference to the paper's nominal 1536 m/s above was imprecise.
+[Jacobs et al., p. 4](https://doi.org/10.1242/jeb.246442) assign that
+value to sediment. Our constant-speed calculation chose it as a
+benchmark. Keep all original scores and the decision history.
+
+Reproduction on the same April 13 deployment. No new animal outcome.
+Before rerunning, the file 005 span and the two earlier bounds are
+known. Keep all matched lags and compare 1400, 1450, 1500 and
+1536 m/s as hypotheses with 1 ms total slack. Count failures of
+the 80 m bound and failures of all four-sensor assignments at each
+speed. Verify independently by solving for each match's largest
+compatible constant speed. Report the speed where file 005 would
+just pass the span test. If even one geometry works for this example
+at 1400 m/s the statement about that stress test must change.
+Do not infer any local water speed or identify a new source.
