@@ -97,3 +97,28 @@ The prior-closure subset keeps the original forecasts. To check
 sensitivity replace the answer with M with probability 0.20, fitting
 to the expected labels and reporting expected binary losses. This is
 a scale check, not a power estimate.
+
+## Development decision and challenges
+
+[Locked scorer](https://github.com/Waland2/whales2human/commit/d78fafb2b9325f93bf6ab0a4050404afad407d2d).
+All four dates cleared support. At 2,425 decisions the equal-date
+loss rose from 0.250948425 to 0.252443005. It rose on three dates.
+Retire the update. Removing 078 or rotating the second instrument
+−10° reverses the sign. Even the history model lost to 0.5. Keep the
+planned 091 comparison as written, regardless of the result.
+
+On **development only**, after seeing those results, check three
+potential weaknesses without amending the forecast.
+
+1. Compare a simpler history (initial gap, prior closure, B's 5 s and
+   15 s turns) and 0.5. Use the same q, then check the simple raw
+   comparison with both probabilities set to 0.5. Refit the full
+   model with both 078 and 090 withheld together since a wearer
+   recurs ([T-210](../recipient-sex-plan.md)). Also check each tag
+   direction and steep endpoints.
+2. Mix −10°, 0° and +10° separately by date. Test all 81 combinations
+   refitting p and q. These are illustrative sensitivities, not a
+   distribution of actual errors.
+3. A fixed B turn could partly precede the cue. In addition to the
+   five-second check, test cases where B ended no closer to the fixed
+   target at each 5 s step from t−15 to t. Keep full-model forecasts.
