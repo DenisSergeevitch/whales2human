@@ -40,7 +40,7 @@ For the optional May replay, use `xlrd==2.0.2` in a virtual environment. The fir
 - `sw140b` numbers 7, 8, 11, 12, 13, 14, 25, 27, 28, 30, 31, 33, 36, 38
 - `sw143a` numbers 1 through 9
 
-We omit `sw140b` numbers 19, 21 and 26 as overlapping views. The [input checksums](inputs.sha256) are relative to `$D` and cover all 27 spreadsheets, the five source CSVs and the 12 W02 tag files. The inventory also includes the retagged table and 2016 tag for [pitch motion](#pitch-motion). The scripts do not fetch or execute source code.
+We omit `sw140b` numbers 19, 21 and 26 as overlapping views. The [input checksums](inputs.sha256) are relative to `$D` and cover all 27 spreadsheets, the five source CSVs and the 12 W02 tag files. The [movement input check](#movement-input-check) covers both names of the retagged table and the 2016 tag for [recipient turns](#recipient-turns) and [pitch motion](#pitch-motion). The scripts do not fetch or execute source code.
 
 To compare checksums for the files you have, run this from the checkout on macOS or Linux. Change the source prefix to the collection you are checking.
 
@@ -945,8 +945,8 @@ and [follow-up checks](turn-checks.md). Get the S01 dialogue CSV as in
 place the W02 `prh10.mat` files under `$D/S06`. The replay needs all except
 `sw15_078bprh10.mat`. If using Download All, unzip outside the checkout
 and place the eleven files directly in that folder. There is no need
-to open the audio. The script checks [SHA-256](inputs.sha256) on each
-input. There are no manual event selections.
+to open the audio. The script checks each input against the [launch](inputs.sha256) and
+[movement](motion-transfer.sha256) inventories. There are no manual event selections.
 
 Run from the repository root with Python 3.12 (tested on 3.12.13).
 
@@ -3201,6 +3201,76 @@ gain. Expect 12 and 3 distinct late controls. Under fixed totals
 and independent doubled odds the chance of both gains being
 positive is .39096.
 
+## Paired swing
+
+[Evidence](../theories/failed/paired-swing.md) · [Plan and recorded decisions](paired-swing-plan.md)
+· [Scorer](paired_swing.py) · [Reconstruction](paired_swing_check.py).
+From repository root with Python 3.14.8 and D set to an empty
+external directory. Get Assayag et al. [S19A](../SOURCES.md#s19a-retagged-deployment)
+and eight Jacobs et al. [S06](../SOURCES.md#s06-depth-and-posture)
+v2 sensor files (about 400 MB). Both [launch](inputs.sha256)
+and [additional](recipient-pace.sha256) checksum lists are used.
+S19A appears as S14 in the latter. The download loop retries
+short error responses. If unavailable, obtain the same named
+files from the v2 release. The fifth pair has no eligible roles
+and needs only the annotation table.
+
+```sh
+mkdir -p "$D"
+file=dswp-2014-2016-retagged-maor-2025.csv
+curl -fsSL --retry 2 "https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/$file" -o "$D/$file"
+base=https://elsevier.digitalcommonsdata.com/public-files/datasets/msvscjgtfp/files
+while read -r name id; do
+  sha=$(awk -v path="S06/$name" '$2 == path { print $1; exit }' experiments/inputs.sha256 experiments/recipient-pace.sha256)
+  for suffix in '' '?version=2' '' '?version=2'; do
+    if [ -f "$D/$name" ] && printf '%s  %s\n' "$sha" "$D/$name" | shasum -a 256 -c -; then
+      break
+    fi
+    curl -fsSL --retry 3 "$base/$id/file_downloaded$suffix" -o "$D/$name.part" || continue
+    if printf '%s  %s\n' "$sha" "$D/$name.part" | shasum -a 256 -c -; then
+      mv "$D/$name.part" "$D/$name"
+    else
+      sleep 3
+    fi
+  done
+  printf '%s  %s\n' "$sha" "$D/$name" | shasum -a 256 -c - || exit 1
+done <<'FILES'
+sw14_119aprh10.mat db0de7b4-56c8-41eb-826a-b4d0aa7cbc72
+sw14_119bprh10.mat aee25f53-1201-420d-abaf-8125b012f5c8
+sw15_078aprh10.mat db5224fd-a9de-4309-a43d-734e19d1a3d3
+sw15_078cprh10.mat ada762ea-9210-4f48-af5c-1316204ad967
+sw15_090aprh10.mat b3458fd3-b4bd-416a-ac1f-814f1c34def1
+sw15_090bprh10.mat 47108743-c5e1-4ebc-a4c4-f35ef2bf8df0
+sw15_091aprh10.mat f002e98a-51bc-4a7e-adf4-414984bdb90b
+sw15_091bprh10.mat d93e9108-2c46-4301-b5cc-4563c22951cf
+FILES
+python3 -m venv "$D/env"
+P="$D/env/bin/python"
+"$P" -m pip install numpy==2.5.5 scipy==1.18.1
+"$P" -I experiments/paired_swing.py "$D" > "$D/earlier.log"
+"$P" -I experiments/paired_swing.py "$D" --later > "$D/all.log"
+grep -E '^(clock|filter|result)' "$D/all.log"
+"$P" -I experiments/paired_swing_check.py "$D" "$D/all.log"
+```
+
+Clock rows give day, gap matches, best support and offset, clock
+matches, exclusions and eligible pairs. Case rows in all.log
+give A, B, table lines, B issue in seconds, signed control shift,
+match distance, three swings (older, previous, next) in degrees
+at cue and control, recording bracket flag, overlap flag, reuse
+flag and three wins (before, raw, change). Result rows give
+cases, dates, wins, equal-date win shares (change, before, raw),
+log loss, saving versus even odds and sign-flip tail. Earlier
+and later should give 24/50 and 12/28 with gains −.0359948
+and −.1084020 nats.
+
+The second script checks all 78 control shifts and three outcomes
+independently. Verified rows repeat the primary results through
+the saving versus even odds. Date rows give counts and wins for primary,
+earlier controls, within 30 s and both restrictions together.
+Common gives the intersection size and wins in that order.
+All-win counts cues winning under every selection.
+
 ## Bottom pressure test
 
 [Plan](bottom-pressure-plan.md) · [analysis](bottom_pressure.py) · [results](../theories/current/bottom-pressure.md).
@@ -3405,6 +3475,53 @@ Both screens leave 568 triples. The gain is −0.016363 bits per target and the 
 python3 -IB experiments/test_count_order_release.py
 python3 -IB experiments/count_order_release.py "$D/S01/sperm-whale-dialogues.csv" "$D/S19A/retagged.csv" > "$D/release284.json"
 ```
+
+## Masked overlap check
+
+[Measurement audit](masked-overlap.md) · [plan](masked-overlap-plan.md)
+· [original masking study](../theories/failed/masked.md). Use the
+original [S05 table](../SOURCES.md#s05-birth-encounter) stored under
+an external directory D. Python 3.11+ standard library only.
+The full sample runs without fitting any model.
+
+```sh
+python3 -I experiments/masked_overlap.py "$D/S05/Haifa_annotations.csv"
+```
+
+Expect 1,419 masks. The original two rules settle 117 positive
+and 280 negative cases without error. A displaced-duration control
+makes 20 mistakes. The count rule from [the review](https://github.com/DenisSergeevitch/whales2human/pull/437#issuecomment-7899224015)
+adds 302 positive cases. Omitting the file argument runs the tiny
+examples only. The hashes labelled `seal` cover the diagnostic
+decisions before checking them against target endpoints.
+
+For the optional clipping sensitivity also supply the
+[S01 dialogue CSV](#start-with-one-file) and [S19A table](../SOURCES.md#s19a-retagged-deployment)
+as for [the original analysis](#missing-coda). These commands use
+no original notebooks, models or third-party code.
+
+```sh
+python3 -I experiments/masked_columns.py "$D/S05/Haifa_annotations.csv" \
+  "$D/S01/sperm-whale-dialogues.csv" "$D/Assayag/roles.csv"
+```
+
+Expect 326 training masks. Two values in the first five columns
+hit a clipping limit. The same 117, 280 and 302 conclusions survive.
+
+The optional [selection and model check](masked_selection.py)
+uses those same inputs and NumPy 2.4.6. Run from the repository
+root. It prints file totals and independently rebuilds the original
+birth comparison.
+
+```sh
+OPENBLAS_NUM_THREADS=1 python3 -I experiments/masked_selection.py "$D/S05/Haifa_annotations.csv" \
+    "$D/S01/sperm-whale-dialogues.csv" "$D/Assayag/roles.csv"
+```
+
+Expect 134 of the 889 original survivors to reach the next start.
+Edit loss falls from 0.346385 to 0.342964 with the richer design.
+Use the hidden call’s order within each file for the displaced
+duration control.
 
 ## Missing coda
 
@@ -5523,6 +5640,54 @@ in each and their difference. Expect 7/14, 1/3 and 4/13 with
 differences .17435897, 0 and .04210526. Drop lines count estimable
 and total deletions then give extrema. Clock lines show tag, number
 of estimable shifts, extrema and nearest negative settings in ms.
+
+## Movement input check
+
+[Recipient turns](#recipient-turns) and [Pitch motion](#pitch-motion) both
+use the 103a sensor on 12 April 2016. They store the same retagged table
+under two names. The [three paths](motion-transfer.sha256) keep their
+original SHA-256 hashes when the shared list changes. Where both lists
+name a file, the hashes must agree.
+
+We tested the original two proposed deletions in [#418](https://github.com/DenisSergeevitch/whales2human/pull/418)
+against `9fd51e07`. The turn follow-up stopped at `retag.csv` and
+the pitch transfer at `S06/sw16_103aprh10.mat`. The later [revision
+`c549e468`](https://github.com/DenisSergeevitch/whales2human/pull/418/commits/c549e468184b74ba2d2b64e739136f2c2fe925a4)
+removes seven shared rows, leaving 44. It uses the same three hashes
+and both reader files as #438 at `d0fb4b43`. The four other rows
+are already covered by [the vowel study](vowel_move.py).
+
+The check below builds two temporary lists that differ by exactly
+the three movement rows, even when the checkout already omits them.
+Use a fresh **D** with the two tables, both local names of the retagged
+table and the sensor files for both studies. Set **P** to a Python
+interpreter with NumPy and SciPy. Run from the repository root.
+
+```sh
+(
+  set -eu
+  tmp=$(mktemp -d)
+  trap 'rm -rf -- "$tmp"' EXIT
+  cp experiments/recipient_turn.py experiments/three_click_pitch.py "$tmp/"
+  cp experiments/motion-transfer.sha256 "$tmp/"
+  awk 'NR==FNR {pin[$2]=$1; next}
+       $2 in pin {if (pin[$2]!=$1) exit 1; next}
+       {print}' "$tmp/motion-transfer.sha256" experiments/inputs.sha256 > "$tmp/reduced.sha256"
+  cat "$tmp/reduced.sha256" "$tmp/motion-transfer.sha256" > "$tmp/shared.sha256"
+  for pass in shared reduced; do
+    cp "$tmp/$pass.sha256" "$tmp/inputs.sha256"
+    "$P" -I "$tmp/recipient_turn.py" "$D" --followup --details > "$tmp/$pass.turn"
+    "$P" -I "$tmp/three_click_pitch.py" "$D" --transfer --events > "$tmp/$pass.pitch"
+  done
+  cmp "$tmp/shared.turn" "$tmp/reduced.turn"
+  cmp "$tmp/shared.pitch" "$tmp/reduced.pitch"
+)
+```
+
+Both comparisons should be silent. The 21 turn forecasts give mean
+absolute errors of 5.426264° and 6.059135°. The 26 pitch forecasts give
+mean squared errors of 0.13595929 and 0.13950681. Both use the same
+2016 deployment. This check adds no independent encounter.
 
 ## Pitch motion
 
