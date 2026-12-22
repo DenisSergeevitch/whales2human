@@ -1,0 +1,25 @@
+five known dates: correlation +0.410
+  against records turned round: chance +0.001, p 0.0002
+  against records moved 15 to 90 min: chance +0.017, p 0.0002
+    2014-04-29: 119a/b +0.34
+    2015-03-02: 061b/c +0.61
+    2015-03-19: 078a/b -0.27, 078a/c +0.35, 078b/c -0.29
+    2015-03-31: 090a/b +0.79
+    2015-04-01: 091a/b +0.37
+three unused dates: correlation -0.050
+  against records turned round: chance +0.002, p 0.6358
+  against records moved 15 to 90 min: chance -0.043, p 0.5096
+    2014-04-16: 106a/b +0.03
+    2014-04-24: 114a/b -0.24
+    2015-04-10: 100a/b +0.07
+
+no vote: the log may be an hour off. Best of -1, 0 and +1 h on each unused date, chance given the same choice
+  +0.018, chance +0.112, p 0.7616
+
+no vote: other depth limits
+  50 m, five known dates: +0.422, chance +0.002, p 0.001
+  50 m, three unused dates: +0.005, chance +0.003, p 0.492
+  100 m, five known dates: +0.423, chance +0.002, p 0.001
+  100 m, three unused dates: -0.025, chance +0.003, p 0.576
+  400 m, five known dates: +0.405, chance +0.002, p 0.001
+  400 m, three unused dates: -0.087, chance +0.000, p 0.700
