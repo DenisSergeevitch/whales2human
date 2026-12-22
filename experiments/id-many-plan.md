@@ -40,3 +40,21 @@ targets within each training site, proportional to their original
 weights. Keep evaluation unmodified. Report direct versus both fits,
 including older hits and absent errors on both sites and the repeat.
 This is a post-score intervention on reused dates.
+
+## Five-step feedback after both fits
+
+Freeze Weight and compare direct on identical five-mark targets.
+Seed all eligible histories at each #1570 block start, keeping only
+blocks whose entire expanded seed plus queries share no marks with
+previous retained blocks. Keep seed IDs fixed. Direct uses the latest
+two seed IDs in fixed order as before. Weight can use all seeded IDs.
+Update only issued tracks. At each step pass only histories whose
+newest two marks are still in bounds. Withhold if fewer than two
+remain, never add new tracks. Report full block scores against the
+same expanded seed truth (correct assignment for any seed, abstain for
+nonseed), issues and nonseed errors by site, date and step. Compare
+against an oracle that refreshes eligible or stale seeds with actual
+labels after every prediction. Require higher exact share and hit
+share than direct, precision >=95%, nonseed false issues <=2% pooled
+and by held site and in the repeat. Check omission of each day.
+No threshold changes or interpretation as verified identity.
