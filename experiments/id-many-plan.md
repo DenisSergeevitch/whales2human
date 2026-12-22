@@ -27,3 +27,16 @@ wrong assignments, previously correct losses and paired results at
 the smaller issued count per date ranked by best candidate probability.
 Report a disjoint sensitivity reserving all candidate marks and target
 greedily in time order. Inferred labels are not identified whales.
+
+## After the failed rejection test
+
+Unchanged targets, date weighting, feature scaling, penalty, .95
+cutoff and success criteria. Add a second loss term for each training
+query with an eligible answer and K >= 3. Remove its true candidate
+and train the remaining list against absent. Weight each such term
+the same as its original. Compare with a control that instead adds
+the same total weight spread uniformly over naturally absent training
+targets within each training site, proportional to their original
+weights. Keep evaluation unmodified. Report direct versus both fits,
+including older hits and absent errors on both sites and the repeat.
+This is a post-score intervention on reused dates.
