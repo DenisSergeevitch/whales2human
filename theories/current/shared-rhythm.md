@@ -2,6 +2,17 @@
 
 **Question.** Can we predict that both animals will switch from even clicks to two long and two short gaps before hearing the second animal enter?
 
+## When to revisit a timing question
+
+| Question | Recordings to stop retesting for this question | Latest synthesis | What would reopen the question |
+| --- | --- | --- | --- |
+| Does the tag wearer pause for two seconds after another whale finishes a coda? | S19A and S04 | [#1402 · Pause](pause-summary.md#where-we-stop) | Two calling whales wearing synchronized tags in a new encounter, so we can identify each caller and account for the wearer's own rhythm. |
+| Does one whale start within a second because it heard the other begin? | S19A and S04 | [#1408 · Joining](joining-summary.md#next-test) | Synchronized tags, or tags and a hydrophone array in the same new encounter, to tell whether the sound reached each whale before it started. |
+
+Moving the pause cutoff from 2.0 to 2.2 seconds on S19A alone sends us back to [#1402](pause-summary.md#where-we-stop). A suspected timestamp error still merits an audit. A [ten-second count](ten-second-total.md) asked a different question on familiar recordings. Did a whale add a call or move one forward? That test was inconclusive. Check any new pair with the [data audit](../../.agents/skills/whale-data-audit/SKILL.md) before treating it as independent.
+
+## Evidence on shared rhythm
+
 [Full correction by click four](../failed/gap-payback.md) after another role entered increased error on all seven dates. @ignatnikitenko ([#1532](https://github.com/DenisSergeevitch/whales2human/pull/1532)) proposes measuring the beat before entry on fresh localized pairs.
 
 In [W03](../../discoveries/paired-starts.md), both voices sometimes began the new pattern before the first new gap was complete. A pair could share a schedule, each continuing its own rhythm. [Rapid repetition alone](../failed/rapid-invitation.md) failed to distinguish the two explanations. A narrow exploratory test of whether a split-five opening predicts which role starts next [failed on reused development recordings](../failed/next-role.md); it does not close this broader joint-change question.
@@ -84,6 +95,8 @@ restarts each exceeded local timing controls by less than three
 percentage points. A common beat predicted both returns with 925 ms
 error vs 899 ms for a shared period with separate starting times.
 
+The [gap-magnitude forecast](../failed/gap-size-checks.md) ([#1270](https://github.com/DenisSergeevitch/whales2human/pull/1270)) tested a different endpoint: the unsigned change in the returning role’s first gap. The other role’s cue raised error on the original and expanded development panels and on a small separate encounter. This retires the fixed 25% update, not the broader joint-switch question.
+
 ## Does the cue predict reply tempo?
 
 At the marked reply start, adding the cue's tempo reduced error
@@ -102,6 +115,14 @@ reverse the mean at fixed predictions. [Earlier voices](../failed/background-tem
 also failed to improve a separate wearer forecast on later dates.
 The joint change question needs a forecast before the second start,
 with recent tempo and sound arrival checked on new localized pairs.
+
+## When both voices return
+
+If B starts one second after A and both repeat at equal periods, B should still lag by one second. A model favoring nearly simultaneous returns predicts a smaller gap. In [the paired-return test](../../experiments/duet/README.md) (@ERuban, [#1604](https://github.com/DenisSergeevitch/whales2human/pull/1604)), we changed how the two predicted times fit together without changing either voice's individual timing distribution.
+
+Both labels returned within eight seconds in 120 of 154 later windows. Their starts fell within half a second of each other in 66. Favoring proximity beat a simple shared tempo on all six dates. Against a stricter tempo rule it won on three, and its average advantage disappeared without 24 April 2016 (three pairs). Neither comparison favored proximity on average in May 2018, where the labels were coarser. The [lag correction](../../experiments/duet/challenge.md) followed the first run.
+
+This cannot tell us whether a whale will answer. Compare the two clocks on fresh staggered openings with both animals localized, their earlier motion measured and continuous coverage of possible nonreturns.
 
 ## Can one return settle several forecasts?
 
@@ -205,6 +226,13 @@ The [two-clock power check](phase-clock.md) asks a different question
 after the second click. On seven reused dates, the two periods limit a
 test of which cycle contains the next wearer start.
 
+## Can the ending supply the caller once the opening gives length?
+
+[Length and voice](../failed/length-and-voice.md) found only one correct
+8i count in 32 openings. Closing shape lost its overall advantage across
+7i–9i. On separate tag recordings, adding closing change did not improve
+timing. Two known senders to one recipient remain untested.
+
 ## Does 7i have a shared opening?
 
 The [7i comparison](../failed/seven-ending.md) found no advantage
@@ -255,3 +283,7 @@ The [fixed-landmark latest-gap forecast](../failed/observed-tail-opening.md) in 
 The [gap-order forecast](../failed/gap-reordering.md) tested whether rearranging the relative lengths of A's opening gaps forecasts the amount of change in B's next opening. On seven reused S01 dates it missed the history, repetition and historical-median comparisons. The shifted cues did better, leaving a localized forecast with prior movement and measured cue arrivals untested.
 
 The [delayed reply forecast](../failed/reply-window.md) lost on three dates. Penalizing early returns alone helped, but using the recipient’s own last click did as well on average.
+
+[Avoiding a projected overlap](../failed/hawaii-phase.md) raised error on all three October minutes of [Hawaii pace](hawaii-pace.md). Nine more dates yielded no eligible pairs.
+
+On the public S01 table ([#1258](https://github.com/DenisSergeevitch/whales2human/pull/1258), exploratory), joint split-five switches cluster in close two-voice starts on development dates (24/232 vs 17/463 after removing two-tag copies; 31 of the 50 joint switches from 2015-03-02) but not on the already scored dates (5/80 vs 4/92). The earlier call's split-five shape does not rank the later switch beyond a within-recording shuffle (AUC 0.577, p≈0.25) and is mostly not complete before the later start, so it is a co-occurrence check, not a forecast. New paired tags with independently assigned voices remain needed. [Notes](../../experiments/w03-public-labels-funnels-part1.md).

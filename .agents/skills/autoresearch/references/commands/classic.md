@@ -9,6 +9,7 @@ Infer the following from the question and data. Fill gaps by inspecting source d
 | Setting | Decide before scoring |
 | --- | --- |
 | Goal | Which two explanations make different predictions, and when? |
+| Closest study | Before a draft or score, link its result, identify shared encounters and name the observation that separates the explanations. For a correction or reproduction, specify what you will check. |
 | Scope | Which animals, recordings, dates and events qualify? What can each whale have heard by prediction time? |
 | Metric and direction | Pick the primary score, what improvement matters and what would disprove the claim. Include an uncertainty rule and an inconclusive outcome. |
 | Verify | Specify a repeatable command and input versions. Define the numerator, denominator and the table of misses it must produce. |
@@ -34,4 +35,6 @@ Before making a claim, recount decisive cases directly from source locators or u
 
 Freeze the final rule before scoring any reserved encounters. Score once, report all misses and keep those encounters marked as used. If no independent recordings exist, report the precise exploratory limit. Distinguish an independent calculation on the same data from replication on different encounters.
 
-Stop with one defensible answer, a demonstrated counterexample or a specific evidence gap that rules out further useful tests with available resources. Return to the [submission steps](../../SKILL.md#run-and-submit). A reproducible failure is a valid result.
+If the only change would be another cutoff on the same encounters without a new reason, [choose another question](../../SKILL.md#choose-a-question-with-a-decisive-test). If no useful test, audit or reproduction remains before a draft, report the precise evidence gap locally and stop without opening a PR.
+
+For completed work, return to the [submission steps](../../SKILL.md#run-and-submit). Keep negative results, counterexamples and limitations in the record. If a draft already exists, record the stopping reason there.

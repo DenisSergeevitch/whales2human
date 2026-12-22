@@ -49,6 +49,8 @@ Split by vocal clan, the Pacific advantage over peers comes from two field effor
 
 We can forecast how the annotation ends. Consistent rules for cutting a recording into calls could help generate the result. A tenth of a second is a useful threshold to test. We have no evidence for a strict biological boundary or a word meaning “finished.”
 
+A [voice check](../theories/current/closing-voice.md) compared the pulse spacing of the clicks after the gap with the coda's earlier clicks. It found no focal tail beyond 0.10 ms from the caller's own spacing and none attributable to a companion alone; it could have missed one in 26 of 30 focal events because companions share the caller's spacing. Whether the forecast counts the caller's own clicks stays open.
+
 A [learned stopping model](../theories/failed/w01-count-clock.md) that already sees the current gap's length, through elapsed time before and after it, gained nothing stable from the 100 ms threshold on held-out Pacific dates (−0.050 and +0.026 bits per coda; both intervals include zero). That tests the threshold as a feature, not the matched-peer comparison above.
 
 [Rejoining rows](../theories/current/moved-boundary.md) less than 600 ms apart left the Dominica gain over peers at +18.33, from +19.33. The planned check on that test could not pass as written, so it gives no verdict. The birth labels count overlapping calls, so they cannot show one caller continuing.
