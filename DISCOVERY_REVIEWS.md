@@ -2480,3 +2480,5 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 in [#1526](https://github.com/DenisSergeevitch/whales2human/pull/1526). No discovery changed. [Who waits?](theories/failed/who-waits.md) asks whether the first of two companions to come up waits or the second hurries. In 19 cases on six reused dates neither is shown (place among its own rests .49, p .55, and .44, p .18). Five pairs left within a minute, where the first had stayed longer and the second had not cut its rest, a lead after the score. No progress check moves.*
 
+*Reviewed 2026-12-22 in PR (number pending). No discovery changed. [Listener data from other toothed whales](experiments/kw-dtag.md) adds the open Tennessen et al. killer-whale DTag records as a source. Their loader reproduces the published counts. None of the six same-day tag pairs is simultaneous within one population. It also records one candidate false-killer-whale pair behind a Dryad login. This is a data audit with no pattern, so Stage 4 (Listener) stays at 0 of 4 and no progress check moves.*
+
