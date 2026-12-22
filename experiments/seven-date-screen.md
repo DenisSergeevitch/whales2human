@@ -26,19 +26,28 @@ held out of training. All reuse [S01](../SOURCES.md#s01-dominica-dialogues).
 | Largest owner only | 8/20, 40.0% | 22.7% |
 | Six rows with possible ties removed | 10/33, 30.3% | 22.7% |
 
-## The ten that reached five
+## Correction of 22 December
 
-This breakdown was chosen after the tally. The figures are those in each PR.
+After these texts were read, @yesetsissenov rescored #250 to #274, because the
+code had kept cues that another caller overlapped. Five counts changed: #252
+from 2 to 4, #256 from 1 to 5, #258 from 2 to 1, #261 from 7 to 6 and #262 from
+1 to 2. The table, its quotes and the primary result above stay as frozen on 21
+December. With the corrected counts, a post hoc tally gives **11/39 (28.2%)**,
+owner interval 0.0% to 40.0%. Still inconclusive. @YevgeniyMovsesov and
+@DenisSergeevitch found this in review, and both recounted the frozen result.
 
-- **Average forecast got worse in five**: #250, #254, #257, #264, #343.
-  Small wins on most dates were outweighed by larger losses.
-- **Shuffled cues did about as well in two**: #253 (p = .63) and #261 (p = .60).
-  #261 won on **all seven** dates, and its median shuffled cue gained more.
+## The eleven that reach five after the correction
+
+This breakdown was chosen after the tally. Figures for #250 to #274 are the
+corrected ones.
+
+- **Average forecast got worse in seven**: #250, #254, #256, #257, #264, #274
+  and #343. Small wins on most dates were outweighed by larger losses.
+- **Shuffled cues did comparably well in two**: #253 (p = .83) and #261, which
+  won six dates (p = .26). #261 had won all seven before the correction.
 - **#232** worsened on its separate date.
-- **#274** (p = .034) missed its series threshold of .05/21, and dropping one
-  date could reverse it.
-- **#269** won on all seven with p = .001. Its owner then showed that the tempo
-  of all recent calls accounts for the gain.
+- **#269** won on all seven, but p = .007 misses its series threshold of .0024.
+  Its owner also showed that the tempo of all recent calls removes the gain.
 
 So a date count alone does not separate a response from a shared rhythm, or
 even from a shuffled cue. Report it beside the average gain, a within-recording
@@ -64,7 +73,8 @@ python -I experiments/seven_date_screen.py
 ```
 
 Python 3.12, standard library, no whale data. Expect 39 screens, 12 owners,
-10/39, interval 0.0% to 36.0%, verdict inconclusive. PR texts were read on
+10/39, interval 0.0% to 36.0%, verdict inconclusive, then 11/39 with the
+corrected counts. PR texts were read on
 21 December 2026. `head` gives each PR's revision then, and each `quote` was
 matched against its text. Row selection was manual. A separate one-line tally
 of the table gave the same 10/39 and mean of 3.231 wins.
