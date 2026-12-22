@@ -48,3 +48,4 @@ If any pair had 2τ < −2 ms, or if τ varied by more than 10 ms between pairs 
 ## Revisions (after the plan commit b33ffaf4)
 
 - **2026-12-22, naming only:** the track is T-1182, after the PR number. The frozen heading still says T-NEW. No rule changed.
+- **2026-12-22, after review, post hoc:** `--ipi` compares each paired coda's pulse interval (the median over clicks per view, mean of two views) with the wearer signatures published in #747. The conclusions are now conditional on the `Focal` credits. Close-pair lags are given exactly (62.55 and 172.85 ms). The frozen counts and verdict are unchanged.

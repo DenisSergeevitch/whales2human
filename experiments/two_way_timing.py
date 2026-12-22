@@ -19,6 +19,8 @@ DATES = {"sw106a": "2014-04-16", "sw106b": "2014-04-16", "sw114a": "2014-04-24",
          "sw119a": "2014-04-29", "sw119b": "2014-04-29", "sw078a": "2015-03-19", "sw078b": "2015-03-19",
          "sw078c": "2015-03-19", "sw090a": "2015-03-31", "sw090b": "2015-03-31", "sw091a": "2015-04-01",
          "sw091b": "2015-04-01", "sw100a": "2015-04-10", "sw100b": "2015-04-10"}
+# Post hoc, after review: per-wearer IPI signatures (ms) published by #747 (theories/current/pair-voice.md)
+SIGNATURES = {"sw090a": 3.458, "sw090b": 3.342, "sw091a": 2.917, "sw091b": 3.108, "sw119a": 3.150, "sw119b": 2.933}
 GAP_TOL, MIN_MATCH, OFF_WIN, PAIR_WIN, CLOSE, SLACK = 0.001, 5, 1.5, 2.0, 0.5, 0.002
 
 
@@ -36,7 +38,10 @@ def read(path):
         ici = tuple(float(r[f"ICI{k}"]) for k in range(1, n))
         if any(g <= 0 for g in ici):
             continue
-        recs[(r["Tag"], r["REC"])].append(dict(row=i, t=float(r["TsTo"]), n=n, ici=ici, focal=r["Focal"] == "1.0"))
+        ipis = sorted(float(r[f"IPI{k}"]) for k in range(1, n + 1) if r.get(f"IPI{k}") and float(r[f"IPI{k}"]) > 0)
+        ipi = (ipis[len(ipis) // 2] if len(ipis) % 2 else (ipis[len(ipis) // 2 - 1] + ipis[len(ipis) // 2]) / 2) \
+            if len(ipis) >= 3 else None
+        recs[(r["Tag"], r["REC"])].append(dict(row=i, t=float(r["TsTo"]), n=n, ici=ici, focal=r["Focal"] == "1.0", ipi=ipi))
     return recs
 
 
@@ -76,7 +81,7 @@ def main():
                 da, db = ya["t"] - xa["t"], yb["t"] - xb["t"]
                 if abs(da) <= PAIR_WIN and abs(db) <= PAIR_WIN:
                     tau, lag = (da - db) / 2, (da + db) / 2
-                    pairs.append(dict(date=d, A=ka[0], B=kb[0], rec=(ka[1], kb[1]), rows=(xa["row"], xb["row"], ya["row"], yb["row"]),
+                    pairs.append(dict(date=d, A=ka[0], B=kb[0], views=((xa, xb), (ya, yb)), rec=(ka[1], kb[1]), rows=(xa["row"], xb["row"], ya["row"], yb["row"]),
                                       da=da, db=db, tau=tau, L=lag, t=xa["t"],
                                       close=abs(da) <= CLOSE and abs(db) <= CLOSE,
                                       blind=abs(lag) <= tau + SLACK))
@@ -104,7 +109,7 @@ def main():
     print(f"\nclose pairs (|delta| <= {CLOSE} s on both tags): {len(close)}; blind {nb_}, sequential {len(close) - nb_}")
     if close:
         absl = sorted(abs(p["L"]) * 1e3 for p in close)
-        print("  |L| ms sorted: " + ", ".join(f"{x:.1f}" for x in absl))
+        print("  |L| ms sorted: " + ", ".join(f"{x:.2f}" for x in absl))
     if bad or jumps:
         verdict = "inconclusive (matches or credits unreliable)"
     elif len(close) < 8:
@@ -122,6 +127,29 @@ def main():
         k, n = sum(p["L"] > 0 for p in cs), len(cs)
         pv = min(1.0, 2 * sum(math.comb(n, i) for i in range(0, min(k, n - k) + 1)) / 2 ** n)
         print(f"  {d} {cs[0]['A']} first {k}, {cs[0]['B']} first {n - k} (two-sided binomial p {pv:.3f})")
+    if "--ipi" in sys.argv:
+        ipi_check(pairs)
+
+
+def ipi_check(pairs):
+    """Post hoc, after review (2026-12-22): does each coda's pulse interval sit nearer the
+    signature of the wearer it is credited to? Rule and signatures from #747."""
+    print("\nPOST HOC (after review): IPI of each paired coda against #747's signatures")
+    print("date        pair rows (X on a, Y on b)  X link IPI  nearer  Y link IPI  nearer  close")
+    agree = tot = 0
+    for p in sorted(pairs, key=lambda p: (p["date"], p["t"])):
+        out = []
+        for (va, vb), who in zip(p["views"], (p["A"], p["B"])):
+            if va["ipi"] is None or vb["ipi"] is None:
+                out.append(("  n/a ", "-"))
+                continue
+            link = (va["ipi"] + vb["ipi"]) / 2
+            other = p["B"] if who == p["A"] else p["A"]
+            ok = abs(link - SIGNATURES[who]) < abs(link - SIGNATURES[other])
+            agree, tot = agree + ok, tot + 1
+            out.append((f"{link:6.3f}", "credited" if ok else "OTHER"))
+        print(f"  {p['date']}  {p['rows'][0]}/{p['rows'][3]}  {out[0][0]}  {out[0][1]:8s}  {out[1][0]}  {out[1][1]:8s}  {p['close']}")
+    print(f"codas nearer the credited wearer's signature: {agree}/{tot}")
 
 
 if __name__ == "__main__":

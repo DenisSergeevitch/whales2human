@@ -29076,5 +29076,9 @@ Expect for development: 1 exclusion, 29 recordings under 20 s, 107 tag-recording
 python3 -I experiments/two_way_timing.py "$D/S19A/retag.csv"
 ```
 
-Expect matched codas 63 (2014-04-29), 156 (2015-03-31) and 55 (2015-04-01), and none on the other four dates. 35 matched codas on 2014-04-29 are credited to both tags. There are 15 cross-wearer pairs, every pair is listed with its S19A rows, and none fails a validity check. 2τ is positive in 15/15 (τ 0.10 to 2.60 ms). There are 3 close pairs (|L| 27.5, 62.6 and 172.9 ms), all sequential, and the script prints `VERDICT: inconclusive (too few close pairs)`.
+Expect matched codas 63 (2014-04-29), 156 (2015-03-31) and 55 (2015-04-01), and none on the other four dates. 35 matched codas on 2014-04-29 are credited to both tags. There are 15 cross-wearer pairs, every pair is listed with its S19A rows, and none fails a validity check. 2τ is positive in 15/15 (τ 0.10 to 2.60 ms). There are 3 close pairs (|L| 27.50, 62.55 and 172.85 ms), all sequential, and the script prints `VERDICT: inconclusive (too few close pairs)`. Post hoc, after review, `--ipi` adds the pulse-interval check against #747's signatures. In all three close pairs both codas are nearer the credited wearer. In rows 2689–2699, five codas credited to sw091b read 2.27–2.98 ms and none of them is nearer SAM.
+
+```sh
+python3 -I experiments/two_way_timing.py "$D/S19A/retag.csv" --ipi
+```
 
