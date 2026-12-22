@@ -2,19 +2,25 @@
 
 Run from the root of a clone with **Python 3.11 or newer**. We used Python 3.12.4. Keep source material outside the checkout. The commands below use the original researchers' files or small summaries of our own decisions. The [source ledger](../SOURCES.md) identifies which is which.
 
-## First-pulse departure and wearer return
+## Dive floor
 
-[Result](../theories/failed/first-pulse-departure.md) · [frozen plan](first-pulse-departure/plan.md).
-Use Python 3.11+ and the pinned [S19A](../SOURCES.md#s19a-retagged-deployment)
-CSV. The scorer checks the SHA-256. An optional local `--trace FILE` gives
-each prediction and loss, indexed by source lines.
+[T-1659](../theories/current/dive-floor.md) · [Plan](dive-floor-plan.md).
+Outside the checkout save [S148M](../SOURCES.md#s148m-norwegian-minute-records)
+Manuscript_mtab_etab.Rd as m.Rd, [S101B](../SOURCES.md#s101b-buzz-tables)
+Data Sheet 1 as b.zip and the pinned [S299R](../SOURCES.md#s299r-regular-search-trains)
+Supplement_data.csv as r.csv. Set INPUT to their directory. Use Python
+3.12 in a virtual environment. The first script verifies all three hashes.
 
 ```sh
-python3 -I experiments/first-pulse-departure/score.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv"
+python3 -m pip install rdata==1.1.0 pandas==3.1.2 numpy==2.5.5
+python3 -I experiments/dive_floor.py "$INPUT"
+python3 -I experiments/dive_floor_check.py "$INPUT"
 ```
 
-Expect 590 issues and 386 unique marked returns. Equal-date log-latency
-MAE rises from .588979 to .599225 on adding pulse departure to the comparison.
+Expect nominal MAEs 126.45, 125.20 and 125.45 m (prior, recent,
+earlier). The final attribution check retains 18 dives (142.58, 140.99,
+141.25 m). The second script prints comparisons, dives and differing classes
+by group (15 13 2, 1 1 0, 5 5 0). No manual event selection.
 
 ## W04 with one endpoint missing
 
@@ -381,6 +387,8 @@ interpretation audit, not a held-out test or biological replication. See the
 
 [T-1427 · Weber's law in call timing](weber/README.md)
 
+[T-1644 · Simple ratios in the rhythm of calls](ratios/README.md)
+
 [T-1609 · Calls and wind](wind/README.md)
 
 [T-1607 · The last call of an exchange](last-word/README.md)
@@ -424,6 +432,8 @@ The [three-role order replay](three-order/README.md) measures sensitivity to mis
 [T-1200 · Agreement and absent caller names](name-or-abstain.md)
 
 [T-1519 · Grouping four marks and naming both tracks](id-joint.md)
+
+[T-1660 · Cross-date waveform agreement](id-pulseshape.md)
 
 [T-1407 · Rejecting omitted catalogue IDs](id-unknown.md)
 
@@ -21341,6 +21351,20 @@ balanced accuracies and abstention rates for A, B1 and B3. It was
 written by the same agent and checks the scoring only, not the waveform
 measurements. No manual steps.
 
+## First-pulse departure and wearer return
+
+[Result](../theories/failed/first-pulse-departure.md) · [frozen plan](first-pulse-departure/plan.md).
+Use Python 3.11+ and the pinned [S19A](../SOURCES.md#s19a-retagged-deployment)
+CSV. The scorer checks the SHA-256. An optional local `--trace FILE` gives
+each prediction and loss, indexed by source lines.
+
+```sh
+python3 -I experiments/first-pulse-departure/score.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv"
+```
+
+Expect 590 issues and 386 unique marked returns. Equal-date log-latency
+MAE rises from .588979 to .599225 on adding pulse departure to the comparison.
+
 ## Pulse intervals of other whales
 
 [audio-ipi.md](../theories/current/audio-ipi.md) (detail of the
@@ -39648,6 +39672,8 @@ before the first click or after issue, respectively.
 | 091ab, separate | 50,241 | 499 | 438 | 61 | 6 |
 
 
+
+
 No duplicate times, competing links, exact copies of seven gaps or
 missing histories or outcomes. Starts must be within 3 s on #429's
 clock. The ten shifts per date gave one candidate in all (+30 s on
@@ -39706,6 +39732,36 @@ to .701, 2.216, 1.993 and .696 s. Direction rows name B's tag.
 Recording pair rows name the omitted pair. Each prints retained cue
 rows, reset wins against cycle and the four mean errors.
 
+## Missing codas
+
+[Report](../theories/current/missing-codas.md) · [Expected output](missed-codas/output.txt) · [Rule of the second judge](missed-codas/judge-rule.txt) · [Third judge](missed-codas/output-judge3.txt)
+
+The numbers on the page, from counts in this folder. Python 3.9 or later, nothing to install or download.
+
+```sh
+python3 -I experiments/missed-codas/count.py
+python3 -I experiments/missed-codas/judge3.py
+```
+
+The search itself, from the sound. Put the 30 sheets and 30 FLAC files of [S04](../SOURCES.md#s04-may-recordings) in `$D/S04`, and `DominicaCodas.csv` ([S01](../SOURCES.md#s01-dominica-dialogues)) and the S19A table as `s19a.csv` ([S19A](../SOURCES.md#s19a-retagged-deployment)) in `$D`. Python 3.12, numpy 2.3.5, scipy 1.16.3, soundfile 0.13.1, xlrd 2.0.2. Set `OUT` to a folder outside the checkout. Allow about six minutes on three cores.
+
+```sh
+E="$PWD/experiments/missed-codas"
+(cd "$D" && sha256sum -c "$E/inputs.sha256")
+"$P" -I "$E/find.py" "$D" "$OUT" 3
+```
+
+Expect 153 finds after the screens and 101 accepted, and without a judge 9.8% for all rhythms and 7.2% for 1+1+3 alone. The program writes a blind sheet for a listener (`sheet.csv`) and its key (`key.csv`) to `$OUT`. They hold times from the S04 sound, so do not publish them.
+
+- [recordings.csv](missed-codas/recordings.csv): listed codas and accepted finds for each recording, by loudness in dB over the background. `accepted_over_recall` divides each find by the share of planted codas of that loudness the search recovers.
+- [judging.csv](missed-codas/judging.csv): how many items of each kind got each answer. y yes, p probable, n no. The first judge has only y and n.
+- [answers.csv](missed-codas/answers.csv): answers to the 153 finds in order of time. `s` is an accepted find on the edges of a listed coda. `-` was not shown to the first judge.
+- [weights.json](missed-codas/weights.json): frozen weights of the search. The file for a day was learned without that day.
+
+- [judge-3.csv](missed-codas/judge-3.csv): counts of the third judge's items by kind, loudness and rhythm, with the answers of all judges. The 24 repeats are left out.
+- [judge-3-rule.txt](missed-codas/judge-3-rule.txt) and [judge-3-instructions.txt](missed-codas/judge-3-instructions.txt): rule and instructions, unchanged since before the pictures. Hashes in [judge-3.sha256](missed-codas/judge-3.sha256).
+
+Not repeatable from here: the training of the weights, the planted codas, the pictures the judges saw, and the third judge's checks of loudness against the wearer, long echoes and the authors' detector.
 ## T-746 Buzz recency
 
 [Plan](buzz-recency-746-plan.md) · [Matching checks](buzz-recency-check.md) · [Report](../theories/failed/buzz-recency-746.md)
@@ -39792,6 +39848,21 @@ log median gap and five predictions. The two-donor line reports near
 and far only. Surrogate 0 and 1 use the primary and stricter screens.
 The three final summary values for exclusions are minimum, median
 and maximum across 99 draws (strict 54, 67, 77).
+
+## Down again
+
+[Result](../theories/failed/down-again.md) · [Plan](down-again/plan.md) · [Expected output](down-again/output.txt).
+Needs the same three files in `$D` as [Stay for food](#stay-for-food). The scorer checks their SHA-256. Python 3.13.5, numpy 2.5.5, pandas 3.1.2, rdata. No manual steps, under a minute each. No script prints a click time.
+
+```sh
+"$P" -I experiments/down-again/down_again.py "$D" --plan
+"$P" -I experiments/down-again/down_again.py "$D"
+"$P" -I experiments/down-again/checks.py "$D"
+"$P" -I experiments/down-again/recount.py "$D"
+"$P" -I experiments/down-again/depth_first_try.py "$D" --plan
+```
+
+Expect 57 hunts, a pause changed by -0%, p shorter .4674, and the same slope of -0.0034 from the recount. `checks.py` was chosen after the score. `depth_first_try.py` was set aside before scoring.
 
 ## T-799 Marked gaps
 [Plan](marked-break-plan.md) · [Report](../theories/failed/marked-break.md)
@@ -39936,6 +40007,21 @@ python3 -I -B experiments/pulse_swap_field.py "$D" "$DECODER"
 ```
 
 The first verifies the 295 panel entries before scoring. Entries repeat material across roles, quality rules and alternate file lists. Panel 23+ includes file 8. Clean 1, role 0, base total gives 7/7 and 13/14 searched waveform wins. The second verifies 128 stored prediction patterns by digest before comparing them with hidden marks, including 12 rows from file 8. The two main panels give 54/76 and 38/40. The programs read input files locally and print summaries. No listening step.
+
+## Size and pace
+
+[Result](../theories/failed/size-pace.md) · [Plan](size-pace/plan.md) · Expected output: [score](size-pace/score.txt), [recount](size-pace/recount.txt), [power](size-pace/power.txt), [rehearsal](size-pace/rehearsal.txt).
+Python 3 with numpy 2.3.5 and openpyxl 3.1.5. `$D/IPI_dataset.xlsx` is the workbook linked under [S120](../SOURCES.md#s120-dominica-pulse-intervals). The scorer checks its hash.
+
+```sh
+E=experiments/size-pace
+python3 -s $E/size_pace.py "$D/IPI_dataset.xlsx" --score      # the result
+python3 -s $E/recount_score.py "$D/IPI_dataset.xlsx"          # second scorer
+python3 -s $E/size_pace.py "$D/IPI_dataset.xlsx" --rehearse   # false pace, not a result
+python3 -s $E/size_pace.py "$D/IPI_dataset.xlsx"              # counts and power
+```
+
+Expect 439 trains, slope −0.012, p .5938 (slower) and .0156 (below +0.10), row 4. The first three commands take seconds, the last a few minutes.
 
 ## Dive in turns
 
@@ -40166,3 +40252,46 @@ python -I experiments/first_under_check.py ../data
 ```
 
 B crossed in 11/25 matched cases versus 1.5 expected. Only one date reached ten matches. Independent extraction with native 10 Hz indices and explicit one-second scans recovered the 7, 12 and 6 matches and all three expectations.
+
+## Company below
+
+[Result](../theories/failed/company-below.md) · [Plan](company-below/plan.md) · [Expected output](company-below/output.txt) · [Recount](company-below/recount-output.txt) · [After the score](company-below/after-score-output.txt) · [Leaving the surface](company-below/departure-output.txt).
+Needs `clall.txt` of S429C (417 MB) in `$D`. Only `departure.py` also needs the nine `.mat` files named in [inputs.sha256](company-below/inputs.sha256) from the [S06 v2 release](https://data.mendeley.com/datasets/msvscjgtfp/2) in `$D/S06`. The programs check the hashes, the recount does not. Imports [companion_stop.py](companion-stop/companion_stop.py). Python 3.13, numpy 2.5.5, scipy 1.18.1. The score takes two minutes, each other part under one.
+
+```sh
+P="$D/env/bin/python"; E=experiments/company-below
+"$P" $E/company_below.py "$D/clall.txt" --plan
+"$P" $E/company_below.py "$D/clall.txt"
+"$P" $E/recount.py "$D/clall.txt"
+for part in windows clocks ends lead; do "$P" $E/after_score.py "$D/clall.txt" $part; done
+"$P" $E/departure.py "$D/clall.txt" "$D/S06"
+```
+
+Expect +1.25 min, p .0061. `after_score.py` and `departure.py` were written after the score. No step is manual.
+
+The second test, on other whales, needs only the table in this folder and takes seconds: [plan](company-below/plan-other-sea.md), [output](company-below/other-sea-output.txt), [recount](company-below/other-sea-recount-output.txt).
+
+```sh
+"$P" $E/other_sea.py $E/dives.csv --plan
+"$P" $E/other_sea.py $E/dives.csv
+"$P" $E/other_sea_recount.py $E/dives.csv
+```
+
+Expect 100 against 95.0 after, p .70, `not repeated`.
+
+## Shorter rest
+
+[Result](../theories/failed/shorter-rest.md) · [Plan](shorter-rest/plan.md) · [Expected output](shorter-rest/output.txt).
+Needs `accessory.csv.zip` (46 MB, the file ["Sperm whales Gulf of California 2007-2008-accessory.csv.zip"](https://datarepository.movebank.org/server/api/core/bitstreams/a5dc3831-4e4e-44b3-b02b-a7caa129af9e/content)) from [Movebank](https://doi.org/10.5441/001/1.rj857167) in `$G`,
+and for two of the programs `clall.txt` of [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales). Hashes are checked. The first run writes a cache `gulf2007.npz` in `$G`. Python 3.13.5, numpy 2.5.5. No manual steps.
+
+```sh
+"$P" -I experiments/shorter-rest/shorter_rest.py "$G" --plan
+"$P" -I experiments/shorter-rest/shorter_rest.py "$G"
+"$P" -I experiments/shorter-rest/checks.py "$G"
+"$P" -I experiments/shorter-rest/recount.py "$G"
+"$P" -I experiments/shorter-rest/old_dates.py "$D/clall.txt"
+"$P" -I experiments/shorter-rest/calibrate.py "$D/clall.txt"
+```
+
+Expect 222 rests, a share of 0.52 against 0.50, +0.2 min (-0.5 to +0.9). About a minute each. `--plan 200` gives the published power table in about five minutes on eight processes. `checks.py` and `old_dates.py` were chosen after the score.

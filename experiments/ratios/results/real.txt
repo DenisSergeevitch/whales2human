@@ -1,0 +1,9 @@
+Pacific                     cells 121  on the beat 15%, other factors 24%  as high at 81.8% of factors | 4:3 27%, 3:2 9%, 2:1 4%, 5:2 2%, 3:1 2%
+                            ratios, deciles: [1.23 1.26 1.29 1.34 1.38 1.45 1.59 1.84 2.18]
+Mediterranean and Dominica  cells  41  on the beat 24%, other factors 23%  as high at 50.9% of factors | 4:3 27%, 3:2 11%, 2:1 8%, 5:2 0%, 3:1 6%
+                            ratios, deciles: [1.22 1.29 1.32 1.39 1.41 1.48 1.57 1.83 2.07]
+  Mediterranean alone       cells  27  on the beat 25%, other factors 23%  as high at 57.1% of factors | 4:3 27%, 3:2 13%, 2:1 12%, 5:2 0%, 3:1 0%
+                            ratios, deciles: [1.24 1.3  1.32 1.39 1.41 1.5  1.57 1.84 2.04]
+  Dominica alone            cells  14  on the beat 24%, other factors 23%  as high at 52.1% of factors | 4:3 27%, 3:2 7%, 2:1 0%, 5:2 0%, 3:1 17%
+                            ratios, deciles: [1.21 1.27 1.3  1.35 1.41 1.43 1.52 1.65 2.88]
+equal neighbors, within 5%: 25% of neighboring gaps, mean over all cells
