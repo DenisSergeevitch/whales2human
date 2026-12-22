@@ -28,7 +28,7 @@ class Group:
     """Return one minimum of C-price*S and its continuation count."""
     def __init__(self,b):
         self.b = b
-        self.n = n = len(b)
+        self.n = len(b)
         starts = [c.t for c in b]
         self.gaps = [0]+[y-x for x,y in pairwise(starts)]
         self.release = [bisect_left(starts,c.end,i+1) for i,c in enumerate(b)]
@@ -66,6 +66,7 @@ class Group:
                 best = min(best,(w,s))
             return best
 
+        # A true sequence always provides at least one route below INF.
         result = visit(0,self.m,False,0,0)
         visit.cache_clear()
         assert result[0]<=self.C-price*self.S
@@ -165,9 +166,50 @@ def free_check(data):
             print('free S, lock, omit 061, lower seconds',keep,drop,low/r.UNIT)
 
 
+@cache
+def feasible(g):
+    prices = range(28*r.UNIT//10,39*r.UNIT//10,r.UNIT//10)
+    options = switch.candidates(g.b,prices)
+    for count,(cost,q) in options.items():
+        assert Counter(q)==Counter(c.role for c in g.b)
+        if r.collision(g.b):
+            assert q==bytes(c.role for c in g.b)
+        else:
+            assert all(x.end<=y.t or q[i]!=q[j] for i,x in enumerate(g.b)
+                       for j,y in enumerate(g.b) if i<j)
+        paid = [y.t-x.t for (x,y),(a,b) in zip(pairwise(g.b),pairwise(q),strict=True)
+                if a==b and x.t<y.t]
+        assert count==len(paid) and cost==sum(paid)
+    return [(v,k) for k,(v,_) in options.items()]
+
+
+def panels(data):
+    for keep in (True,False):
+        subset = [g for g in data if (keep or g.b[0].i!=3508) and g.b[0].date!='061']
+        days = sorted({g.b[0].date for g in subset})
+        tags = [sorted({g.b[0].rec[:6] for g in subset if g.N and g.b[0].date==d})
+                for d in days]
+        values = []
+        for panel in product(*tags):
+            use = [g for g in subset if g.b[0].rec[:6] in panel]
+            n,t = sum(g.N for g in use),sum(g.T for g in use)
+            p = -(-t//n)
+            low = sum(g.solve(p)[0] for g in use)
+            c,s = map(sum,zip(*(min(feasible(g),key=lambda q:q[0]*n-q[1]*t) for g in use)))
+            high = c*n-s*t
+            assert 0<s<n and low*n<=high
+            values.append((low/r.UNIT,high/n/r.UNIT,c*(n-s)/(s*(t-c)),panel))
+        print('free, no 061, lock',keep,len(values),sum(x[0]>0 for x in values),
+              sum(x[1]<0 for x in values),min(x[2] for x in values),
+              min(values),max(values),flush=True)
+        print('unresolved',sum(v[0]<=0<=v[1] for v in values))
+        assert all(v[0]>0 or v[1]<0 for v in values)
+
+
 def main(bouts):
     data = [Group(b) for b in bouts]
     free_check(data)
+    panels(data)
     for width in (0,5,6,None):
         groups = defaultdict(list)
         for g in data:
@@ -175,6 +217,7 @@ def main(bouts):
         rows = []
         seqs = []
         print('key length',width,'groups',len(groups))
+        # With one group or REC grouping the upper value is the observed string.
         for gs in groups.values():
             low,p = estimate(gs)
             strings = possible(gs,p) if width in (5,6) else [bytes(x.role for x in g.b) for g in gs]
