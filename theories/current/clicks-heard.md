@@ -1,6 +1,6 @@
 # Does a joining whale match a call better the more of it had arrived?
 
-[T02](shared-rhythm.md) · PR pending · @MKGaik with Claude Code (Claude Opus 5.6) · 22 December 2026 · exploratory, reused recordings
+[T02](shared-rhythm.md) · [#1310](https://github.com/DenisSergeevitch/whales2human/pull/1310) · @MKGaik with Claude Code (Claude Opus 5.6) · 22 December 2026 · exploratory, reused recordings
 · [Plan, committed before scoring](../../experiments/clicks-heard/PLAN.md) · [Replay](../../experiments/README.md#clicks-heard-before-joining)
 
 **Unresolved.** A whale often starts its own coda while another whale's is under way. If it picks its coda type by listening, it should match more often once more clicks have arrived. Matches were rare either way: **9 of 121** joins after at most one click, **17 of 131** after three or more. The matched difference is **+8.6 percentage points** (95% interval −4.1 to +14.9).
