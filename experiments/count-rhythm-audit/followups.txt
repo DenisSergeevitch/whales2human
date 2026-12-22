@@ -1,0 +1,75 @@
+rows 22068
+as on the page: n 62, link +0.616, p2 0.0003, p1 0.0002
+inside clan and place: n 41, link +0.656, p2 0.0428, p1 0.0169
+1. IRREGULAR EARLIER GAPS
+earlier gaps within 0.5-2 of median, 10+ codas: kept 5703/6022 fives, 1973/2618 sixes, 43 enc {'FP': 4, 'PO': 6, 'REG': 19, 'RI': 6, 'SH': 8}
+     kept codas +0.608 p 0.0056 | ALL codas in the same encounters +0.541 p 0.0075 | only fives filtered +0.590 p 0.0039 | only sixes filtered +0.542 p 0.0110
+earlier gaps within 0.5-2 of median, 5+ codas: kept 5703/6022 fives, 1973/2618 sixes, 60 enc {'FP': 13, 'PO': 7, 'REG': 19, 'RI': 8, 'SH': 10, 'SI': 3}
+     kept codas +0.666 p 0.0001 | ALL codas in the same encounters +0.623 p 0.0001 | only fives filtered +0.645 p 0.0001 | only sixes filtered +0.617 p 0.0002
+earlier gaps within 0.6-1.7 of median, 10+ codas: kept 5576/6022 fives, 1760/2618 sixes, 38 enc {'FP': 3, 'PO': 6, 'REG': 19, 'RI': 4, 'SH': 6}
+     kept codas +0.547 p 0.0501 | ALL codas in the same encounters +0.403 p 0.0801 | only fives filtered +0.489 p 0.0374 | only sixes filtered +0.387 p 0.1512
+earlier gaps within 0.6-1.7 of median, 5+ codas: kept 5576/6022 fives, 1760/2618 sixes, 51 enc {'FP': 6, 'PO': 7, 'REG': 19, 'RI': 7, 'SH': 9, 'SI': 3}
+     kept codas +0.674 p 0.0029 | ALL codas in the same encounters +0.660 p 0.0003 | only fives filtered +0.691 p 0.0002 | only sixes filtered +0.568 p 0.0102
+earlier gaps within 0.7-1.5 of median, 10+ codas: kept 5405/6022 fives, 1596/2618 sixes, 33 enc {'PO': 6, 'REG': 19, 'RI': 4, 'SH': 4}
+     kept codas +0.415 p 0.1771 | ALL codas in the same encounters +0.446 p 0.0073 | only fives filtered +0.503 p 0.0061 | only sixes filtered +0.320 p 0.2967
+earlier gaps within 0.7-1.5 of median, 5+ codas: kept 5405/6022 fives, 1596/2618 sixes, 41 enc {'PO': 7, 'REG': 19, 'RI': 5, 'SH': 7, 'SI': 3}
+     kept codas +0.465 p 0.0801 | ALL codas in the same encounters +0.419 p 0.0738 | only fives filtered +0.411 p 0.0774 | only sixes filtered +0.419 p 0.1436
+earlier gaps within 0.75-1.35 of median, 10+ codas: kept 5232/6022 fives, 1486/2618 sixes, 28 enc {'PO': 6, 'REG': 18, 'SH': 4}
+     kept codas -0.193 p 0.4564 | ALL codas in the same encounters +0.253 p 0.0180 | only fives filtered +0.269 p 0.0406 | only sixes filtered -0.276 p 0.2738
+earlier gaps within 0.75-1.35 of median, 5+ codas: kept 5232/6022 fives, 1486/2618 sixes, 35 enc {'PO': 7, 'REG': 19, 'RI': 3, 'SH': 6}
+     kept codas -0.068 p 0.8178 | ALL codas in the same encounters +0.332 p 0.2664 | only fives filtered +0.190 p 0.4707 | only sixes filtered +0.030 p 0.9269
+earlier gaps within 0.8-1.25 of median, 10+ codas: kept 5004/6022 fives, 1347/2618 sixes, 27 enc {'PO': 6, 'REG': 18, 'SH': 3}
+     kept codas -0.116 p 0.7051 | ALL codas in the same encounters +0.217 p 0.0920 | only fives filtered +0.194 p 0.1252 | only sixes filtered -0.085 p 0.8138
+earlier gaps within 0.8-1.25 of median, 5+ codas: kept 5004/6022 fives, 1347/2618 sixes, 34 enc {'PO': 7, 'REG': 19, 'RI': 3, 'SH': 5}
+     kept codas -0.184 p 0.6919 | ALL codas in the same encounters +0.322 p 0.3311 | only fives filtered +0.199 p 0.5039 | only sixes filtered +0.021 p 0.9478
+without fives with a doubled earlier gap: kept 5776/6022 fives, 2618/2618 sixes, 56 enc {'FP': 10, 'PO': 7, 'REG': 19, 'RI': 7, 'SH': 10, 'SI': 3}
+     kept codas +0.690 p 0.0001 | ALL codas in the same encounters +0.672 p 0.0002 | only fives filtered +0.690 p 0.0001 | only sixes filtered +0.672 p 0.0002
+without sixes with a split gap: kept 6022/6022 fives, 2017/2618 sixes, 44 enc {'FP': 9, 'PO': 7, 'REG': 19, 'RI': 3, 'SH': 6}
+     kept codas +0.463 p 0.0307 | ALL codas in the same encounters +0.469 p 0.0294 | only fives filtered +0.469 p 0.0294 | only sixes filtered +0.463 p 0.0307
+without either: kept 5776/6022 fives, 2017/2618 sixes, 43 enc {'FP': 8, 'PO': 7, 'REG': 19, 'RI': 3, 'SH': 6}
+     kept codas +0.563 p 0.0121 | ALL codas in the same encounters +0.469 p 0.0371 | only fives filtered +0.557 p 0.0101 | only sixes filtered +0.464 p 0.0388
+  FP 5 kept [('sssL', 79), ('ssss', 14), ('LLLs', 1)] dropped [('ssLL', 216), ('sssL', 51), ('LssL', 34), ('sLLL', 26), ('LsLL', 15)]
+  PO 5 kept [('sssL', 472), ('ssss', 92)] dropped [('sssL', 19), ('sLLL', 7), ('ssLL', 3), ('LssL', 1), ('ssss', 1)]
+  REG 5 kept [('ssss', 4032), ('sssL', 33)] dropped [('ssss', 118), ('sssL', 19), ('ssLL', 17), ('LssL', 9), ('sLss', 6)]
+  RI 5 kept [('sssL', 73), ('ssss', 30)] dropped [('ssLL', 65), ('sssL', 45), ('ssss', 8), ('LLss', 7), ('sLLL', 6)]
+  SH 5 kept [('ssss', 115), ('sssL', 30), ('sLss', 1)] dropped [('ssLL', 64), ('sssL', 43), ('ssss', 29), ('LLss', 25), ('Lsss', 18)]
+  SI 5 kept [('ssss', 32)] dropped [('ssss', 34), ('sLLL', 22), ('ssLL', 13), ('sssL', 3), ('sLsL', 1)]
+  FP 6 kept [('sssss', 21), ('ssssL', 4), ('Lssss', 1)] dropped [('sssLL', 474), ('sssss', 60), ('ssLLL', 53), ('sLLLL', 38), ('LssLL', 29)]
+  PO 6 kept [('ssssL', 345), ('sssss', 41)] dropped [('ssssL', 38), ('sssLL', 13), ('sssLs', 2), ('Lssss', 2), ('sssss', 2)]
+  REG 6 kept [('sssss', 759), ('ssssL', 21), ('LLsss', 1)] dropped [('sssss', 15), ('ssLLL', 10), ('LLLss', 8), ('Lssss', 7), ('sssLL', 7)]
+  RI 6 kept [('ssssL', 28), ('sssss', 9)] dropped [('sssLL', 75), ('ssLLL', 38), ('LLsss', 15), ('sssss', 8), ('ssssL', 7)]
+  SH 6 kept [('sssss', 36), ('ssssL', 25)] dropped [('sssLL', 44), ('ssLLL', 30), ('LssLL', 25), ('LsssL', 21), ('sssss', 17)]
+  SI 6 kept [('sssss', 56)] dropped [('sLLLL', 64), ('ssLLL', 18), ('sssss', 11), ('sssLL', 1), ('LsssL', 1)]
+
+2. OTHER CLAN, SAME PLACE AND YEAR
+all: pairs 172, +0.130, p1 0.0449
+without ('CHL_N', 2000) pairs 130, +0.128, p1 0.0595
+without ('ECU', 1991) pairs 170, +0.127, p1 0.0435
+without ('GAL', 1985) pairs 162, +0.137, p1 0.0410
+without ('GAL', 1987) pairs 94, +0.244, p1 0.0315
+without ('GAL', 1989) pairs 166, +0.138, p1 0.0325
+without ('GAL', 1991) pairs 170, +0.134, p1 0.0320
+without ('GAL', 2013) pairs 170, +0.118, p1 0.0560
+without ('GAL', 2014) pairs 168, +0.059, p1 0.1884
+without ('PNG', 2001) pairs 170, +0.118, p1 0.0495
+without ('TON', 2003) pairs 148, +0.148, p1 0.0115
+evenly spaced encounters of 2014: [('FP', 'GAL'), ('SH', 'GAL')]
+without these two: main n 60 +0.535 p 0.0014; place n 37 +0.496 p 0.1967
+without FP one: main n 61 +0.567 p 0.0005; place n 40 +0.561 p 0.1266
+without RI Japan 2007: main n 59 +0.503 p 0.0018; place n 38 +0.646 p 0.0865
+without all five: main n 57 +0.343 p 0.0388; place n 34 +0.442 p 0.4169
+
+3. SAME DAY'S FOURS OR SEVENS: date values, straight line inside clans taken off, then encounter means
+given same-day 4s, 3+ of each: 116 dates, 82 encounters; raw +0.511 p 0.0001; relative +0.402 p 0.0029
+given same-day 4s, 5+ of each: 84 dates, 60 encounters; raw +0.561 p 0.0007; relative +0.449 p 0.0050
+given same-day 7s, 3+ of each: 120 dates, 77 encounters; raw +0.672 p 0.0001; relative +0.460 p 0.0007
+given same-day 7s, 5+ of each: 90 dates, 56 encounters; raw +0.719 p 0.0001; relative +0.578 p 0.0003
+largest change of an encounter mean when each date is stretched 0.5 to 2 times: 4.440892098500626e-16
+no link, but every last gap of an encounter wrong by a common factor of about 11%: mean link +0.14, 97.5th +0.43, at +.616 or more 0.001
+no link, but every last gap of an encounter wrong by a common factor of about 22%: mean link +0.38, 97.5th +0.62, at +.616 or more 0.027
+no link, but every last gap of an encounter wrong by a common factor of about 35%: mean link +0.58, 97.5th +0.74, at +.616 or more 0.389
+
+4. DUPLICATES ACROSS ENCOUNTERS
+five in two encounters (0.19, 0.175, 0.175, 0.65) {(('FP', 727666), '1993-04-13'), (('FP', 727650), '1993-03-28')}
+five in two encounters (0.133, 0.13, 0.123, 0.137) {(('REG', 730219), '2000-04-10'), (('SH', 732960), '2007-10-11')}
+pairs of encounters sharing most fives within 1 ms (share of the smaller, count): [(0.06697819314641744, 43, 'REG', 2000, 'REG', 2000), (0.047619047619047616, 1, 'RI', 2007, 'RI', 2007), (0.045454545454545456, 2, 'REG', 1995, 'REG', 1987), (0.02857142857142857, 1, 'FP', 1993, 'FP', 1993), (0.02702702702702703, 1, 'SH', 2007, 'REG', 2000)]

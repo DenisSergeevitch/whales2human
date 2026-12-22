@@ -68,7 +68,7 @@ Data: [Sharma et al. dialogue table](../../SOURCES.md#s01-dominica-dialogues). D
 - **Shuffled cue** (1,000 permutations within date and stratum): median −0.00082, 95th percentile +0.00323. p = 0.6054.
 - **Rotated cue** (1,000 rotations within recording and caller): median −0.00071, 95th percentile +0.00137. p = 0.6993.
 - **Pooled coefficient** +0.0660 (expected positive).
-- **Later dates** (reuse check): +0.00049, positive on 5/6.
+- **Later dates** (reuse check): +0.00049, positive on 5/6. *Post hoc sensitivity checks, added 2026-12-22 in [#1654](https://github.com/DenisSergeevitch/whales2human/pull/1654):* +0.00058, 4/5 without 1 April 2015, and +0.00085, 3/3 with those dates also joined when at most three days apart. Both use calendar gaps only and do not show that 31 March and 1 April are one encounter: the first has codas of units F and U, the second of unit S, with no identified whale in common. Six dates joined by recorded unit (S, J, A): +0.00065, 3/3. Joined by an identified whale in common: +0.00065, 4/4. All three units were also recorded on development dates ([units and whales by date](../../experiments/README.md#1654-s01-later-dates)). The verdict comes from the development dates and stays.
 
 **Reading.** Knowing that the caller changed click count did not improve the forecast of a change by the recipient. This is a statement about the forecast, not about cause. The cue and outcome are the exact complements of #266 (`steady-caller`), which was closed for that reason. It repeats the negative answer of [T-135](type-switch.md) on the same recordings and adds no independent evidence.
 
