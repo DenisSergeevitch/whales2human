@@ -28,6 +28,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T03 · May waveform audit](may-boundaries.md) | A search missed a marked continuation. Test recovery on independently localized calls. |
 | [T-71 · Voice marker](voice-marker.md) | Pulse intervals measured from raw tag audio of new deployments, to check who made each call before any listener test. |
 | [T-246 Buzz endings](buzz-ends.md) | New simultaneous tags with measured arrivals and enough matched endings in both directions. |
+| [T-334 · Gulf depth forecast](gulf-layer.md) | Three synchronized tags on new dates with pressure and verified feeding buzz arrivals before the recipient changes course. |
 | [T-387 Third gap transfer](gap-transfer.md) | All 24 cue assignments preserved the four April gains. Seek more independently localized turns per recording. |
 | [T-50 · Overlapping endings](offset.md) | Test whether another voice helps time the final click beyond the target coda's own opening on newly localized pairs. |
 | [T03 · Moved boundary](moved-boundary.md) | Rejoining rows gave no verdict. Mark audio past new endings from identified callers. |

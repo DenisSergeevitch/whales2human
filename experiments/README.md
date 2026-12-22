@@ -4127,6 +4127,100 @@ with `sw103a`. All 135 rows have SGUnit ZZZ, FVUnit EE and FVgrp 84.
 See EE under the red branch in Figure 1, then compare Tables S2 and S3.
 These labels do not independently identify either speaker.
 
+## T-334 Gulf depth forecast
+
+[Question and results](../theories/current/gulf-layer.md) ·
+[Decision history](gulf-layer-plan.md) ·
+[S23](../SOURCES.md#s23-norway-sonar-states) and [S95T](../SOURCES.md#s95t-norway-deployment-clocks) ·
+[S174G](../SOURCES.md#s174g-gulf-trio) · [S344L](../SOURCES.md#s344l-three-tag-distances)
+
+From the repository root in a POSIX shell, using Python 3.13
+(tested with 3.13.13). Keep downloads and detailed outputs outside
+the repository. No manual mark selection.
+
+```sh
+d="$(mktemp -d)"
+python3.13 -m venv "$d/env"
+py="$d/env/bin/python"
+"$py" -m pip install numpy==2.4.6 Pillow==12.2.0 pypdf==6.10.1
+curl -fLsS https://zenodo.org/records/5014421/files/spermwhale_sonar_state_series.csv -o "$d/norway.csv"
+curl -fLsS https://www.govinfo.gov/content/pkg/GOVPUB-I-655edc11032789b4b456bbb93b8fd9d6/pdf/GOVPUB-I-655edc11032789b4b456bbb93b8fd9d6.pdf -o "$d/swss.pdf"
+curl -fLsS 'https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/7720/A_description_of_LATTE_outputs_with_appendices_V2.pdf?isAllowed=y&sequence=3' -o "$d/latte.pdf"
+"$py" -I -B experiments/test_gulf_layer.py
+"$py" -I -B experiments/buzz_depth.py "$d/norway.csv" > "$d/norway.txt"
+"$py" -I -B experiments/gulf_layer.py "$d/swss.pdf" --rows > "$d/gulf.txt"
+"$py" -I -B experiments/gulf_layer_checks.py "$d/swss.pdf" > "$d/checks.txt"
+"$py" -I -B experiments/gulf_layer_latte.py "$d/swss.pdf" "$d/latte.pdf" > "$d/latte.txt"
+grep -E '^(primary 0 |range |LATTE grid 0 clock 0 |common (SWSS|LATTE) )' "$d"/*.txt
+```
+
+Expect five tests. Scripts verify the CSV, the original Im12 image
+in SWSS PDF page 128 and the LATTE V2 PDF by SHA-256. The Norway
+script uses the S95T Table 1 offsets directly. Summary columns after
+the count give motion, Shared, Cue, Swap, average rotation and saving,
+then wins and losses for the Gulf. Expect 211 Norway decisions
+(−2.8543 m), 59 Gulf (+0.39831 m at 31/37), 55 stricter Gulf
+(+0.39091 m at 36/37) and 55 with LATTE depths (−0.23346 m).
+The 46 common decisions give −0.29348 and −0.81686 m.
+
+### Reading the cases
+
+- SWSS clock labels are minutes from local midnight. At shift zero,
+  `case 0 top 711 mid 1` means forecast the top whale at 11:51
+  using a middle-panel mark in minute 709. The 1 indicates sufficient
+  contrast. Next come current depth, two-minute change, marked layer,
+  target, four predictions and four absolute errors in the same order.
+  Shift s uses the bin starting at t−2−s. The LATTE case lines start
+  with recipient, minute, marked companion and target and show only
+  informative decisions at zero shift.
+- Each gate counts one exclusion per recipient minute, in script
+  order. The original 885 minutes lose 2 current depths, 131 shallow,
+  6 history, 4 follow-up and 73 without both companions. Neither
+  companion has a detected mark in 415, both in 51. Of 203 left, 144
+  fail contrast. With LATTE the corresponding losses are 78, 128, 9,
+  4, 8, 404, 51 and 148. Missing follow-up carries no score.
+- The [T-199 extractor](trio_choice.py) uses a colored depth trace
+  and a 37-pixel hollow triangle at zero-based (254, 170). The
+  11:00 and 15:00 ticks span columns 249 to 966. The three panels
+  give 62/61/70 marked columns and 56/56/64 occupied minutes over
+  311/305/269 samples. The printed rates imply about 193 events in
+  total, close to 193 columns. Locally they disagree (13 top columns
+  before exposure vs about 16 implied). Overlapping symbols and plot
+  edges prevent a census. The 12:16–14:20 window from Miller et al.
+  includes a 19-minute interruption. Exclude any touching four-minute
+  span for the outside-window check.
+- LATTE times come from horizontal dot centers. Use the complete
+  red series endpoints for 2450 and 43694 s. Check the four time
+  ticks within 1.5 s, and scale depth with the 0 and −800 m ticks.
+  The code tests the [documented gaps](gulf-layer-plan.md#the-full-record-failed-its-count-check)
+  before matching. The fixed alternative has 58.10 m mean error
+  over the three panels, 58.05 m if pooling individual samples as
+  in [#344](https://github.com/DenisSergeevitch/whales2human/pull/344).
+
+### Rechecking the arithmetic
+
+A column moved by at most one pixel can reach at most two adjacent
+minutes. `bounds` carries the occupied panels into the next minute.
+For each occupancy and count so far it retains the smallest and largest
+total savings plus separate minimum counts per recipient. Divide by
+each final nonzero count before taking extremes. The synthetic tests
+compare with exhaustive independent column moves, including collisions.
+
+OpenAI Codex wrote the scorer and separately recounted from source
+with PyMuPDF 1.26.7, an explicit outline, rational arithmetic and
+LATTE dots ordered by unique horizontal position. All 1,198 one-mark
+rows across both thresholds and three clock settings agreed, as did
+all 55 LATTE rows and 22 LATTE settings. For an independent check of
+the bounds, group columns sharing possible minutes, enumerate placements
+within each connected group and optimize total saving minus a trial
+mean times count until the optimum is zero. This gave the same extrema
+(−79/17 and +103/28 m at 31/37). Enumerating changes of nearest column
+and mark bin directly reproduced all 239 boundaries and 239 intervals.
+The check used the same recordings. The commands above replay the
+reported calculations and synthetic tests. The separate recount used
+temporary code. T-199 output with `--rows --audit` was byte-identical
+to the version before exposing the depth and symbol columns.
+
 ## T-358 Caribbean dialect and depth
 
 [Plan and decisions](clan-depth-plan.md) · [Results](../theories/failed/clan-depth.md)

@@ -153,7 +153,8 @@ def evaluate(tags, shift=0, guard=False):
         rotation_audit(tags, groups)
 
 
-def gulf(path, threshold=31):
+def gulf_pixels(path, threshold=31):
+    """Keep the original depth and symbol columns available for timing checks."""
     if path.suffix.lower() == ".pdf":
         page = PdfReader(path).pages[127]
         data = page["/Resources"]["/XObject"]["/Im12"].get_data()
@@ -172,19 +173,39 @@ def gulf(path, threshold=31):
     rgb = np.asarray(image, dtype=int)
     red, green, blue = np.moveaxis(rgb, -1, 0)
     trace = (np.ptp(rgb, axis=-1)>55) & (green <= np.maximum(red, blue)+55)
-    result = {}
     for name, origin, left, right in (("top", 68, 156, 1085), ("mid", 334, 174, 1085),
                                       ("low", 600, 278, 1082)):
         band = hits[origin+14:origin+179, left-7:right-6]
         cols = np.flatnonzero(band.max(axis=0) >= threshold)+left
-        minute = set(660+((cols-249)*240)//717)
+        depth = {}
+        for x in range(left, right+1):
+            dark = np.flatnonzero(trace[origin-2:origin+185, x])
+            depth[x] = float(4*(np.median(dark)-2)) if dark.size else float("nan")
+        yield name, depth, cols
+
+
+def sample_gulf(pixels, second=0):
+    """Apply one grid origin to marks and depths on all three panels."""
+    # 717 columns in 240 minutes = 4800/239 seconds per column.
+    # Keep marks on a bin boundary in the later bin, even for fractional origins.
+    s, d = second.numerator, second.denominator
+    for name, depth, cols in pixels:
+        minute = set(660+((cols-249)*4800*d-s*239)//(239*60*d))
         rows = {}
         for t in range(600, 960):
-            x = round(249+(t-660)*717/240)
-            if left <= x <= right:
-                dark = np.flatnonzero(trace[origin-2:origin+185, x])
-                z = 4*(np.median(dark)-2) if dark.size else float("nan")
-                rows[t*60] = float(z), int(t in minute), t
+            x = round(249+((t-660)*60+second)*239/4800)
+            if x in depth:
+                rows[t*60+second] = depth[x], int(t in minute), t
+        yield name, rows, cols, minute
+
+
+def gulf_panels(path, threshold=31):
+    return sample_gulf(gulf_pixels(path, threshold))
+
+
+def gulf(path, threshold=31):
+    result = {}
+    for name, rows, cols, minute in gulf_panels(path, threshold):
         print(name, "columns", len(cols), "minutes", len(minute), "samples", len(rows))
         result[name] = rows
     return result
