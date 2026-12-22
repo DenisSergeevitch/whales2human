@@ -397,6 +397,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *2026-12-22 · @Nafarion · [#1360](https://github.com/DenisSergeevitch/whales2human/pull/1360). No discovery changed. [Duration and shape](theories/failed/duration-shape.md) failed the planned robustness tests on reused recordings. The selected 8i exception lacks independent replication. No listener or progress check changes.*
 
+*2026-12-22 · @Nafarion · [#1571](https://github.com/DenisSergeevitch/whales2human/pull/1571). No discovery changed. Seven further sensitivity checks left the listener question unresolved. [Length and voice](theories/failed/length-and-voice.md) failed the joint and timing comparisons. The broader prefix check does not retest W04 under matched conditions.*
+
 *Reviewed 2026-12-20 in [PR #361](https://github.com/DenisSergeevitch/whales2human/pull/361). No discovery changed. The [separate array check](theories/failed/vertical-order.md#what-speed-does-the-bound-assume) still rejects the same assignment at all four assumed speeds. The correction concerns sediment attribution and conditional counts.*
 
 *Reviewed 2026-12-20 in [PR #157](https://github.com/DenisSergeevitch/whales2human/pull/157). No discovery changed. The [2005 clock check](theories/failed/shared-foraging.md#check-against-depth-without-matching-buzzes) preserves all 1,964 forecasts.*
@@ -1535,6 +1537,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-21 in [#1042](https://github.com/DenisSergeevitch/whales2human/pull/1042). No discovery changed. [T-1042](theories/failed/voice-context.md) The comparison lacked confirmed partner switches.*
 
+*Reviewed 2026-12-22 in [#1570](https://github.com/DenisSergeevitch/whales2human/pull/1570). No discovery changed. [T-1570](theories/current/id-adeonline.md) With self updates only 394 of 2,719 five-mark blocks were entirely correct.*
+
 *Reviewed 2026-12-22 in [#1188](https://github.com/DenisSergeevitch/whales2human/pull/1188). No discovery changed. [T-1188](theories/current/rhythm-maturation.md) Insufficient support. One caller increased and another reversed under duration control.*
 
 *Reviewed 2026-12-22 in [#1195](https://github.com/DenisSergeevitch/whales2human/pull/1195). No discovery changed. [T-1195](theories/current/individual-repeat.md) The personal advantage was fragile.*
@@ -2356,6 +2360,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-22 in [#1308](https://github.com/DenisSergeevitch/whales2human/pull/1308). No discovery changed. [T03](theories/failed/extra-mark.md) refutes automatic erasure in a synthetic insertion test. It does not establish any real boundary error.*
 
 *Reviewed 2026-12-22 in [#1347](https://github.com/DenisSergeevitch/whales2human/pull/1347). No discovery changed. The [paired comparison](experiments/remote-reply-gap/split-results.md) found 578 losses on conservative blocks and none on [T-1056](theories/current/remote-shortage.md)’s split when only 13 joint candidates varied. With those 13 fixed and 12 others varying, 695 choices lose on both splits. This sensitivity test on reused recordings leaves the parent verdict and progress unchanged.*
+
+*Reviewed 2026-12-22 in [#1563](https://github.com/DenisSergeevitch/whales2human/pull/1563). No discovery changed. [Omitting one joint start](experiments/remote-reply-gap/priority.md) gives 17 shared timing losses without ID 19. All include ID 21. The earlier [stress test](experiments/remote-reply-gap/split-results.md) kept all 13 joint starts. These hypothetical annotations reuse the same recordings and leave [T-1056](theories/current/remote-shortage.md) and progress unchanged.*
 
 *Reviewed 2026-12-22 in [#1301](https://github.com/DenisSergeevitch/whales2human/pull/1301). No discovery changed. The [third-click risk warning](theories/failed/risk-availability.md) missed its main target. The apparent success on alternate tags lost a test date and adds no independent encounter.*
 *2026-12-22 · @Nafarion · [#1267](https://github.com/DenisSergeevitch/whales2human/pull/1267). No discovery changed. [Typical pace](theories/current/typical-pace.md) yielded nearly as many returns after shuffling. The personal spacing advantage reversed on matched reference days from other years. No new listener evidence.*

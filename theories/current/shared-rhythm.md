@@ -218,6 +218,13 @@ The [two-clock power check](phase-clock.md) asks a different question
 after the second click. On seven reused dates, the two periods limit a
 test of which cycle contains the next wearer start.
 
+## Can the ending supply the caller once the opening gives length?
+
+[Length and voice](../failed/length-and-voice.md) found only one correct
+8i count in 32 openings. Closing shape lost its overall advantage across
+7i–9i. On separate tag recordings, adding closing change did not improve
+timing. Two known senders to one recipient remain untested.
+
 ## Does 7i have a shared opening?
 
 The [7i comparison](../failed/seven-ending.md) found no advantage
