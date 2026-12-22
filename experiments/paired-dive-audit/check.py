@@ -1,8 +1,20 @@
-"""Zero-shared-code independent verifier for experiments/paired-dive-audit/audit.py."""
+"""Zero-shared-code independent verifier for machine-derived counts in audit.py.
+
+Independently re-verifies file SHA-256 digests, Dominica S01/S19A modal links,
+S600Z buzz tables and all 228 25 Hz DSWP trajectories, Norway S148M/S160W
+overlaps and shallow minutes, S300A train labels/overlaps/shallow buzzes,
+S429C multi-tag groups and deduplicated partition, S340A PANGAEA pairwise
+overlap intervals, Burslem OSF tables, and tools/check_pair_inventory.py
+classification arithmetic. Nine-gate yes/no/unknown flags in inventory.csv are
+analyst-coded judgments and are checked for schema validity and arithmetic,
+not independently inferred from raw waveforms.
+"""
 
 from __future__ import annotations
 
 import argparse
+import array
+import ast
 import csv
 import gzip
 import hashlib
@@ -11,6 +23,7 @@ import math
 import struct
 import subprocess
 import sys
+import zipfile
 from collections import Counter, defaultdict
 from decimal import Decimal
 from pathlib import Path
@@ -22,6 +35,24 @@ def sha256_file(path: Path) -> str:
         for chunk in iter(lambda: f.read(65536), b""):
             h.update(chunk)
     return h.hexdigest()
+
+
+def read_depths_array(npz_path: Path) -> list[float]:
+    """Independent pure-stdlib reader using array.array('d') slicing."""
+    with zipfile.ZipFile(npz_path) as zf:
+        blob = zf.read("xyz_m.npy")
+    assert blob[:6] == b"\x93NUMPY"
+    ver = blob[6]
+    hlen = struct.unpack("<H", blob[8:10])[0] if ver == 1 else struct.unpack("<I", blob[8:12])[0]
+    off = 10 if ver == 1 else 12
+    meta = ast.literal_eval(blob[off : off + hlen].decode("latin1").strip())
+    assert meta["descr"] == "<f8" and not meta["fortran_order"] and meta["shape"][1] == 3
+    arr = array.array("d")
+    arr.frombytes(blob[off + hlen :])
+    if sys.byteorder != "little":
+        arr.byteswap()
+    assert len(arr) == meta["shape"][0] * 3
+    return list(arr[2::3])
 
 
 def decode_rdata_mtab(path: Path) -> tuple[dict[str, list], dict[str, object]]:
@@ -221,15 +252,30 @@ def check_norway_bruteforce(
 def verify_all(data_dir: Path, audit_json: Path, inventory_csv: Path) -> None:
     reported = json.loads(audit_json.read_text(encoding="utf-8"))
 
-    # 1. Independently check all 17 file hashes from inputs.sha256
+    # 1. Independently verify all 17 pinned file hashes + canonical S06 v2 manifest
     hash_file = Path(__file__).with_name("inputs.sha256")
+    s600z_map = {
+        "s600z_DATA_POLICY.md": "DATA_POLICY.md",
+        "s600z_manifest.csv": "data/manifest.csv",
+        "s600z_dswp_buzz_events.csv": "data/dswp/buzz_events.csv",
+        "s600z_dswp_trajectory_index.csv": "data/dswp/trajectory_index.csv",
+        "s600z_ceti2024_buzz_features.csv": "data/ceti2024/buzz_features.csv",
+    }
     for line in hash_file.read_text(encoding="utf-8").splitlines():
         if not line.strip():
             continue
         digest, fname = line.split(None, 1)
-        assert sha256_file(data_dir / fname.strip()) == digest.strip(), fname
+        fname = fname.strip()
+        target = data_dir / fname
+        if not target.exists() and fname in s600z_map:
+            target = data_dir / "s600z_repo" / s600z_map[fname]
+        assert sha256_file(target) == digest.strip(), fname
 
-    # 2. Independently check Dominica S01 & S19A Decimal matching
+    s06_items = json.loads((data_dir / "s06_files.json").read_text(encoding="utf-8"))
+    s06_canon = "".join(sorted(f"{x['filename']} {x['content_details']['sha256_hash']}\n" for x in s06_items))
+    assert hashlib.sha256(s06_canon.encode("utf-8")).hexdigest() == reported["dominica_s01_s19a_s06"]["s06_manifest_sha256"]
+
+    # 2. Independently verify Dominica S01 & S19A Decimal matching
     pairs = [
         ("106a", "106b"), ("114a", "114b"), ("119a", "119b"),
         ("078a", "078b"), ("078a", "078c"), ("078b", "078c"),
@@ -241,20 +287,63 @@ def verify_all(data_dir: Path, audit_json: Path, inventory_csv: Path) -> None:
             rep = reported["dominica_s01_s19a_s06"][key]["pairs"][pk]
             assert rep["modal_links"] == links and rep["anchored"] == anc, (key, pk, rep, links, anc)
 
-    # 3. Independently check S600Z depth floors
-    for rel, fname, dcol in [
-        ("data/dswp/buzz_events.csv", "s600z_dswp_buzz_events.csv", "avg_depth_m"),
-        ("data/ceti2024/buzz_features.csv", "s600z_ceti2024_buzz_features.csv", "depth_mean_m"),
-    ]:
-        with (data_dir / fname).open(encoding="utf-8", newline="") as f:
-            vals = [float(r[dcol]) for r in csv.DictReader(f) if r[dcol] not in ("", "NA", "nan", "NaN")]
-        rep = reported["dswp_ceti2024_s600z"]["tables"][rel]
-        assert rep["finite_depths"] == len(vals)
-        assert rep["min_depth_m"] == round(min(vals), 2)
-        assert rep["shallow_le_10m"] == 0 and sum(v <= 10.0 for v in vals) == 0
-        assert rep["shallow_le_50m"] == 0 and sum(v <= 50.0 for v in vals) == 0
+    # 3. Independently verify S600Z buzz tables (including missing depths) AND all 228 25 Hz DSWP trajectories
+    repo_dir = data_dir / "s600z_repo"
+    with (repo_dir / "data/manifest.csv").open(encoding="utf-8", newline="") as f:
+        manifest = {r["path"]: r["sha256"] for r in csv.DictReader(f)}
 
-    # 4. Independently check Norway S148M & S160W via independent XDR decoder + brute-force sweep
+    for rel, dcol in [
+        ("data/dswp/buzz_events.csv", "avg_depth_m"),
+        ("data/ceti2024/buzz_features.csv", "depth_mean_m"),
+    ]:
+        with (repo_dir / rel).open(encoding="utf-8", newline="") as f:
+            rows = list(csv.DictReader(f))
+        vals = [float(r[dcol]) for r in rows if r[dcol] not in ("", "NA", "nan", "NaN")]
+        rep = reported["dswp_ceti2024_s600z"]["tables"][rel]
+        assert rep["rows"] == len(rows)
+        assert rep["finite_depths"] == len(vals)
+        assert rep["missing_depths"] == len(rows) - len(vals)
+        assert rep["min_depth_m"] == round(min(vals), 2)
+        assert rep["shallow_le_10m"] == sum(v <= 10.0 for v in vals) == 0
+        assert rep["shallow_le_50m"] == sum(v <= 50.0 for v in vals) == 0
+
+    with (repo_dir / "data/dswp/trajectory_index.csv").open(encoding="utf-8", newline="") as f:
+        trows = list(csv.DictReader(f))
+    tot_n = tot_le10 = with_le10 = start_le10 = end_le10 = 0
+    tot_sec = le10_sec = 0.0
+    t_deps = set()
+    for r in trows:
+        rel = "data/dswp/" + r["file"]
+        p = repo_dir / rel
+        assert sha256_file(p) == manifest[rel], rel
+        fs = float(r["sampling_rate_hz"])
+        zs = read_depths_array(p)
+        assert len(zs) == int(r["n_samples"])
+        t_deps.add(r["deployment_id"])
+        tot_n += len(zs)
+        tot_sec += len(zs) / fs
+        c10 = sum(1 for z in zs if not math.isnan(z) and z <= 10.0)
+        tot_le10 += c10
+        le10_sec += c10 / fs
+        if c10 > 0:
+            with_le10 += 1
+        if zs[0] <= 10.0:
+            start_le10 += 1
+        if zs[-1] <= 10.0:
+            end_le10 += 1
+    rep_t = reported["dswp_ceti2024_s600z"]["dswp_trajectories"]
+    assert rep_t["files_verified_against_manifest"] == len(trows) == 228
+    assert rep_t["distinct_deployments"] == len(t_deps) == 32
+    assert rep_t["total_samples"] == tot_n
+    assert rep_t["total_minutes"] == round(tot_sec / 60.0, 2)
+    assert rep_t["shallow_le_10m_samples"] == tot_le10
+    assert rep_t["shallow_le_10m_seconds"] == round(le10_sec, 2)
+    assert rep_t["shallow_le_10m_minutes"] == round(le10_sec / 60.0, 2)
+    assert rep_t["trajectories_with_shallow_le_10m"] == with_le10 == 228
+    assert rep_t["trajectories_starting_le_10m"] == start_le10
+    assert rep_t["trajectories_ending_le_10m"] == end_le10
+
+    # 4. Independently verify Norway S148M & S160W via independent XDR decoder + linear sweep
     df148, env148 = decode_rdata_mtab(data_dir / "S148M_Manuscript_mtab_etab.Rd")
     got148 = check_norway_bruteforce(
         df148, env148, "Tag_ID", "Start_UTC", "depth_first", "nBUZZ", "RC_prop", "Session", None
@@ -262,14 +351,13 @@ def verify_all(data_dir: Path, audit_json: Path, inventory_csv: Path) -> None:
     assert len(df148["Tag_ID"]) == reported["norway_s148m"]["rows"] == 26165
     assert len(got148) == reported["norway_s148m"]["overlapping_pairs"] == 5
     for p in reported["norway_s148m"]["pairs"]:
-        exp = got148[p["pair"]]
         assert (
             p["overlap_min"],
             p["both_shallow_le_10m_min"],
             p["both_shallow_baseline_min"],
             p["both_shallow_buzz_min"],
             p["both_shallow_rc_min"],
-        ) == exp, (p, exp)
+        ) == got148[p["pair"]], p
 
     df160, env160 = decode_rdata_mtab(data_dir / "S160W_Supplementary_data.Rdata")
     got160 = check_norway_bruteforce(
@@ -278,32 +366,96 @@ def verify_all(data_dir: Path, audit_json: Path, inventory_csv: Path) -> None:
     assert len(df160["ind"]) == reported["norway_s160w"]["rows"] == 17710
     assert len(got160) == reported["norway_s160w"]["overlapping_pairs"] == 11
     for p in reported["norway_s160w"]["pairs"]:
-        exp = got160[p["pair"]]
         assert (
             p["overlap_min"],
             p["both_shallow_le_10m_min"],
             p["both_shallow_baseline_min"],
             p["both_shallow_buzz_min"],
             p["both_shallow_rc_min"],
-        ) == exp, (p, exp)
+        ) == got160[p["pair"]], p
 
-    # 5. Independently check S300A, S429C, S340A
+    # 5. Independent full recount of S300A (rows, labels, shallow RC & buzzes, overlapping GMT pairs)
+    s300_lbl: Counter[str] = Counter()
+    s300_spans: dict[str, list[str]] = defaultdict(list)
+    s300_sh_rc = s300_sh_bz = 0
     with (data_dir / "S300A_Supplement_data.csv").open(encoding="utf-8", newline="") as f:
-        s300a_rows = list(csv.DictReader(f))
-    assert len(s300a_rows) == reported["norway_s300a"]["rows"] == 9391
-    assert sum(1 for r in s300a_rows if "coda" in r["label"].lower()) == 0
+        s300_rows = list(csv.DictReader(f))
+    for r in s300_rows:
+        s300_lbl[r["label"]] += 1
+        if r["GMTtime"]:
+            s300_spans[r["ind"]].append(r["GMTtime"])
+        try:
+            dep = float(r["depth_first"])
+        except ValueError:
+            dep = float("nan")
+        if not math.isnan(dep) and dep <= 10.0:
+            if r["label"] == "RC":
+                s300_sh_rc += 1
+            elif "BUZZ" in r["label"]:
+                s300_sh_bz += 1
+    s300_ids = sorted(s300_spans)
+    s300_ov = []
+    for i in range(len(s300_ids)):
+        for j in range(i + 1, len(s300_ids)):
+            a, b = s300_ids[i], s300_ids[j]
+            if max(min(s300_spans[a]), min(s300_spans[b])) <= min(max(s300_spans[a]), max(s300_spans[b])):
+                s300_ov.append(f"{a}x{b}")
+    rep_300 = reported["norway_s300a"]
+    assert rep_300["rows"] == len(s300_rows) == 9391
+    assert rep_300["distinct_tags"] == len(s300_ids) == 15
+    assert rep_300["labels"] == dict(s300_lbl)
+    assert rep_300["shallow_le_10m_rc"] == s300_sh_rc == 247
+    assert rep_300["shallow_le_10m_buzz"] == s300_sh_bz == 0
+    assert rep_300["overlapping_gmt_pairs"] == s300_ov == ["sw17_182axsw17_182b", "sw17_186axsw17_186b"]
 
-    with (data_dir / "ListOfTagsUsed.txt").open(encoding="utf-8") as f:
-        lines = f.read().splitlines()[1:]
-    assert len(lines) == reported["multisite_s429c"]["total_tags"] == 118
+    # 6. Independent full recount of S429C ListOfTagsUsed.txt (tags, areas, all 22 groups, partition)
+    s429_area: Counter[str] = Counter()
+    s429_grp: dict[str, list[str]] = defaultdict(list)
+    with (data_dir / "ListOfTagsUsed.txt").open(encoding="utf-8", newline="") as f:
+        rdr = csv.reader(f, delimiter=" ")
+        next(rdr)
+        for row in rdr:
+            tag, area, year = row[1], row[2], row[3]
+            s429_area[area] += 1
+            s429_grp[f"{area}_{year}_{tag[5:8]}"].append(tag)
+    s429_multi = {k: sorted(v) for k, v in sorted(s429_grp.items()) if len(v) > 1}
+    rep_429 = reported["multisite_s429c"]
+    assert rep_429["total_tags"] == sum(s429_area.values()) == 118
+    assert rep_429["by_area"] == dict(s429_area)
+    assert rep_429["multitag_sameday_groups"] == len(s429_multi) == 22
+    assert rep_429["groups"] == s429_multi
+    mapped_all = [g for gs in rep_429["deduplicated_group_mapping"].values() for g in gs]
+    assert len(mapped_all) == len(set(mapped_all)) == 22
+    assert set(mapped_all) == set(s429_multi)
 
+    # 7. Independent full recount of S340A PANGAEA pairwise timestamp overlaps
     for key, fname in [("PANGAEA_964726", "S340A_p1.tab"), ("PANGAEA_968456", "S340A_p2.tab")]:
         txt = (data_dir / fname).read_text(encoding="utf-8").split("*/", 1)[1].strip().splitlines()
-        rdr = list(csv.DictReader(txt, delimiter="\t"))
-        assert len(rdr) == reported["azores_pangaea_s340a"][key]["rows"]
-        assert reported["azores_pangaea_s340a"][key]["overlapping_pairs"] == 0
+        rows = list(csv.DictReader(txt, delimiter="\t"))
+        by_id: dict[str, list[str]] = defaultdict(list)
+        for r in rows:
+            by_id[r["Spec ID"]].append(r["Date/Time"])
+        wins = [(min(v), max(v)) for v in by_id.values()]
+        n_ov = 0
+        for i in range(len(wins)):
+            for j in range(i + 1, len(wins)):
+                if max(wins[i][0], wins[j][0]) <= min(wins[i][1], wins[j][1]):
+                    n_ov += 1
+        rep_p = reported["azores_pangaea_s340a"][key]
+        assert rep_p["rows"] == len(rows)
+        assert rep_p["distinct_ids"] == len(by_id)
+        assert rep_p["unordered_pairs"] == len(wins) * (len(wins) - 1) // 2
+        assert rep_p["overlapping_pairs"] == n_ov == 0
 
-    # 6. Run repo's official tools/check_pair_inventory.py directly on emitted CSV
+    # 8. Independent recount of Burslem OSF tables
+    with (data_dir / "burslem_956fs.csv").open(encoding="utf-8", newline="") as f:
+        gl_rows = list(csv.DictReader(f))
+    with (data_dir / "burslem_m2s4z.csv").open(encoding="utf-8", newline="") as f:
+        bc_rows = list(csv.DictReader(f))
+    assert reported["azores_osf_burslem"]["glide_rows"] == len(gl_rows) == 47
+    assert reported["azores_osf_burslem"]["body_condition_rows"] == len(bc_rows) == 90
+
+    # 9. Verify tools/check_pair_inventory.py output matches inventory CSV arithmetic
     repo_root = Path(__file__).resolve().parents[2]
     checker = repo_root / "tools" / "check_pair_inventory.py"
     proc = subprocess.run(
@@ -313,10 +465,14 @@ def verify_all(data_dir: Path, audit_json: Path, inventory_csv: Path) -> None:
         text=True,
     )
     line = proc.stdout.strip()
-    assert "groups 16 candidates 0" in line, line
-    assert reported["blinded_inventory"]["groups"] == 16
+    assert "groups 19 candidates 0" in line, line
+    assert reported["blinded_inventory"]["groups"] == 19
     assert reported["blinded_inventory"]["candidates"] == 0
-    print("INDEPENDENT CHECK PASSED: all hashes, counts, overlaps, shallow windows, and tools/check_pair_inventory.py agree 100%.")
+    print(
+        "INDEPENDENT CHECK PASSED: all pinned file hashes, 228 DSWP trajectories, "
+        "Dominica links, Norway overlaps, S300A/S429C/S340A/Burslem recounts, and "
+        "tools/check_pair_inventory.py arithmetic agree 100%."
+    )
     print("tools/check_pair_inventory.py ->", line)
 
 

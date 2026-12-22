@@ -253,9 +253,9 @@ and sensitivity only.
 
 ## T01 · Public multi-tag archive audit
 
-Pure-stdlib feasibility audit of 16 public multi-tag and comparison archive groups against the nine-gate [paired-data.md](../theories/current/paired-data.md) checklist (`tools/check_pair_inventory.py`), with SHA-256 verification of 17 downloaded public files plus the canonical `S06` v2 manifest digest and a zero-shared-code independent verifier. No behavioral outcomes are fitted or scored.
+Pure-stdlib feasibility audit of 19 deduplicated public multi-tag and comparison archive groups against the nine-gate [paired-data.md](../theories/current/paired-data.md) checklist (`tools/check_pair_inventory.py`), with SHA-256 verification of 17 downloaded public files, the canonical `S06` v2 manifest digest, and all 228 DSWP 25 Hz dive trajectories (`data/dswp/trajectories/T###.npz`), plus a zero-shared-code verifier for all machine-derived counts. No behavioral outcomes are fitted or scored.
 
-See [paired-dive-audit/README.md](paired-dive-audit/README.md) for download commands and expected outputs, [paired-dive-audit/plan.md](paired-dive-audit/plan.md) for the frozen audit plan, and [theories/current/paired-dive-audit.md](../theories/current/paired-dive-audit.md) for the archive-by-archive results (`groups 16 candidates 0`).
+See [paired-dive-audit/README.md](paired-dive-audit/README.md) for download commands and expected outputs, [paired-dive-audit/plan.md](paired-dive-audit/plan.md) for the frozen audit plan, and [theories/current/paired-dive-audit.md](../theories/current/paired-dive-audit.md) for the archive-by-archive results (`groups 19 candidates 0`).
 
 ```sh
 python3 -I experiments/paired-dive-audit/audit.py --selftest

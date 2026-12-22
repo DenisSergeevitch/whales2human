@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import ast
 import bisect
 import csv
 import gzip
@@ -11,6 +12,7 @@ import json
 import math
 import re
 import struct
+import zipfile
 from collections import Counter, defaultdict
 from itertools import combinations, product
 from pathlib import Path
@@ -41,6 +43,30 @@ INVENTORY_FIELDS = [
     "followup_coverage",
 ]
 NORWAY_DOUBLE_TAGS = {("sw19_248a", "sw19_248b"), ("sw19_250a", "sw19_250b")}
+S429C_GROUP_PARTITION = {
+    "Dominica_2014_106": "grp_01_dom1416",
+    "Dominica_2014_114": "grp_01_dom1416",
+    "Dominica_2014_119": "grp_01_dom1416",
+    "Dominica_2015_061": "grp_01_dom1416",
+    "Dominica_2015_078": "grp_01_dom1416",
+    "Dominica_2015_090": "grp_01_dom1416",
+    "Dominica_2015_091": "grp_01_dom1416",
+    "Dominica_2015_100": "grp_01_dom1416",
+    "Dominica_2018_140": "grp_03_dom18_140",
+    "Azores_2010_222": "grp_08_az2010",
+    "Azores_2010_228": "grp_08_az2010",
+    "Azores_2021_215": "grp_10_az21_215",
+    "Mediterranean_2003_249": "grp_12_med03",
+    "Mediterranean_2003_253": "grp_12_med03",
+    "GoM_2002_238": "grp_13_gom0203",
+    "GoM_2002_239": "grp_13_gom0203",
+    "GoM_2002_240": "grp_13_gom0203",
+    "GoM_2002_254": "grp_13_gom0203",
+    "GoM_2003_165": "grp_13_gom0203",
+    "Delaware_2003_197": "grp_14_del2003",
+    "Delaware_2003_206": "grp_14_del2003",
+    "Kaikoura_2013_061": "grp_15_nz2013",
+}
 
 
 def load_expected_hashes(path: Path) -> dict[str, str]:
@@ -59,6 +85,37 @@ def verify_file(path: Path, expected: str) -> Path:
     if actual != expected:
         raise ValueError(f"SHA-256 mismatch for {path.name}: {actual} != {expected}")
     return path
+
+
+def read_npz_xyz_depths(npz_path: Path) -> tuple[int, list[float]]:
+    """Read float64 (n, 3) xyz_m array from a compressed .npz without NumPy."""
+    with zipfile.ZipFile(npz_path) as zf:
+        raw = zf.read("xyz_m.npy")
+    if raw[:6] != b"\x93NUMPY":
+        raise ValueError(f"Invalid NPY magic in {npz_path.name}")
+    major = raw[6]
+    if major == 1:
+        hlen = struct.unpack("<H", raw[8:10])[0]
+        off = 10
+    elif major in (2, 3):
+        hlen = struct.unpack("<I", raw[8:12])[0]
+        off = 12
+    else:
+        raise ValueError(f"Unsupported NPY version {major} in {npz_path.name}")
+    hdr = ast.literal_eval(raw[off : off + hlen].decode("latin1").strip())
+    if (
+        hdr.get("descr") != "<f8"
+        or hdr.get("fortran_order") is not False
+        or len(hdr.get("shape", ())) != 2
+        or hdr["shape"][1] != 3
+    ):
+        raise ValueError(f"Unexpected array layout in {npz_path.name}: {hdr}")
+    n = int(hdr["shape"][0])
+    body = raw[off + hlen :]
+    if len(body) != n * 24:
+        raise ValueError(f"Byte length mismatch in {npz_path.name}")
+    depths = [z for _, _, z in struct.iter_unpack("<ddd", body)]
+    return n, depths
 
 
 class XdrRDataReader:
@@ -270,9 +327,18 @@ def audit_dominica_codas(data_dir: Path, hashes: dict[str, str]) -> dict:
     }
 
 
+def _resolve_s600z_file(data_dir: Path, repo_rel: str, flat_name: str) -> Path:
+    repo_candidate = data_dir / "s600z_repo" / repo_rel
+    if repo_candidate.exists():
+        return repo_candidate
+    return data_dir / flat_name
+
+
 def audit_s600z(data_dir: Path, hashes: dict[str, str]) -> dict:
-    verify_file(data_dir / "s600z_DATA_POLICY.md", hashes["s600z_DATA_POLICY.md"])
-    mpath = verify_file(data_dir / "s600z_manifest.csv", hashes["s600z_manifest.csv"])
+    policy_path = _resolve_s600z_file(data_dir, "DATA_POLICY.md", "s600z_DATA_POLICY.md")
+    verify_file(policy_path, hashes["s600z_DATA_POLICY.md"])
+    mpath = _resolve_s600z_file(data_dir, "data/manifest.csv", "s600z_manifest.csv")
+    verify_file(mpath, hashes["s600z_manifest.csv"])
     with mpath.open(encoding="utf-8", newline="") as f:
         mrows = {r["path"]: r["sha256"] for r in csv.DictReader(f)}
 
@@ -281,12 +347,12 @@ def audit_s600z(data_dir: Path, hashes: dict[str, str]) -> dict:
         ("data/dswp/trajectory_index.csv", "s600z_dswp_trajectory_index.csv", "deployment_id", "max_depth_m"),
         ("data/ceti2024/buzz_features.csv", "s600z_ceti2024_buzz_features.csv", "unit_id", "depth_mean_m"),
     ]
-    out = {"manifest_entries": len(mrows), "tables": {}}
+    out: dict[str, object] = {"manifest_entries": len(mrows), "tables": {}}
     for rel, fname, id_col, depth_col in checks:
         expected = mrows[rel]
         if expected != hashes[fname]:
             raise ValueError(f"Manifest vs pinned hash mismatch for {fname}")
-        path = verify_file(data_dir / fname, expected)
+        path = verify_file(_resolve_s600z_file(data_dir, rel, fname), expected)
         with path.open(encoding="utf-8", newline="") as f:
             reader = csv.DictReader(f)
             cols = list(reader.fieldnames or [])
@@ -303,6 +369,7 @@ def audit_s600z(data_dir: Path, hashes: dict[str, str]) -> dict:
             "distinct_ids": len({r[id_col] for r in rows}),
             "depth_col": depth_col,
             "finite_depths": len(depths),
+            "missing_depths": len(rows) - len(depths),
             "min_depth_m": round(min(depths), 2),
             "max_depth_m": round(max(depths), 2),
             "shallow_le_10m": sum(d <= 10.0 for d in depths),
@@ -310,6 +377,74 @@ def audit_s600z(data_dir: Path, hashes: dict[str, str]) -> dict:
             "coda_columns": coda_cols,
             "utc_columns": utc_cols,
         }
+
+    # Audit all 228 reconstructed 25 Hz DSWP dive trajectories listed in trajectory_index.csv
+    repo_dir = data_dir / "s600z_repo"
+    tidx_path = _resolve_s600z_file(
+        data_dir, "data/dswp/trajectory_index.csv", "s600z_dswp_trajectory_index.csv"
+    )
+    with tidx_path.open(encoding="utf-8", newline="") as f:
+        trows = list(csv.DictReader(f))
+    if not (repo_dir / "data" / "dswp" / trows[0]["file"]).exists():
+        raise FileNotFoundError(
+            "Missing extracted S600Z trajectories under <data_dir>/s600z_repo/data/dswp/trajectories/"
+        )
+
+    total_samples = 0
+    total_sec = 0.0
+    shallow_samples = 0
+    shallow_sec = 0.0
+    traj_with_shallow = 0
+    traj_starts_shallow = 0
+    traj_ends_shallow = 0
+    rates: Counter[float] = Counter()
+    deps: set[str] = set()
+    min_z = float("inf")
+    max_z = float("-inf")
+    verified_hashes = 0
+
+    for row in trows:
+        rel = "data/dswp/" + row["file"]
+        tpath = verify_file(repo_dir / rel, mrows[rel])
+        verified_hashes += 1
+        fs = float(row["sampling_rate_hz"])
+        rates[fs] += 1
+        deps.add(row["deployment_id"])
+        n, zs = read_npz_xyz_depths(tpath)
+        if n != int(row["n_samples"]):
+            raise ValueError(f"Sample count mismatch for {rel}: {n} != {row['n_samples']}")
+        total_samples += n
+        total_sec += n / fs
+        le10 = sum(1 for z in zs if not math.isnan(z) and z <= 10.0)
+        shallow_samples += le10
+        shallow_sec += le10 / fs
+        if le10 > 0:
+            traj_with_shallow += 1
+        if zs[0] <= 10.0:
+            traj_starts_shallow += 1
+        if zs[-1] <= 10.0:
+            traj_ends_shallow += 1
+        mz, xz = min(zs), max(zs)
+        if mz < min_z:
+            min_z = mz
+        if xz > max_z:
+            max_z = xz
+
+    out["dswp_trajectories"] = {
+        "files_verified_against_manifest": verified_hashes,
+        "distinct_deployments": len(deps),
+        "sampling_rates_hz": {str(k): v for k, v in sorted(rates.items())},
+        "total_samples": total_samples,
+        "total_minutes": round(total_sec / 60.0, 2),
+        "shallow_le_10m_samples": shallow_samples,
+        "shallow_le_10m_seconds": round(shallow_sec, 2),
+        "shallow_le_10m_minutes": round(shallow_sec / 60.0, 2),
+        "trajectories_with_shallow_le_10m": traj_with_shallow,
+        "trajectories_starting_le_10m": traj_starts_shallow,
+        "trajectories_ending_le_10m": traj_ends_shallow,
+        "min_depth_m": round(min_z, 4),
+        "max_depth_m": round(max_z, 4),
+    }
     return out
 
 
@@ -466,11 +601,17 @@ def audit_s429c(data_dir: Path, hashes: dict[str, str]) -> dict:
         for (area, year, day), tags in sorted(groups.items())
         if len(tags) > 1
     }
+    if set(multi) != set(S429C_GROUP_PARTITION):
+        raise ValueError("S429C group partition out of sync with ListOfTagsUsed.txt")
+    by_target: dict[str, list[str]] = defaultdict(list)
+    for gname, target in S429C_GROUP_PARTITION.items():
+        by_target[target].append(gname)
     return {
         "total_tags": sum(by_area.values()),
         "by_area": dict(sorted(by_area.items())),
         "multitag_sameday_groups": len(multi),
         "groups": multi,
+        "deduplicated_group_mapping": {k: sorted(v) for k, v in sorted(by_target.items())},
     }
 
 
@@ -521,40 +662,51 @@ def audit_burslem(data_dir: Path, hashes: dict[str, str]) -> dict:
 
 
 def build_blinded_inventory() -> list[dict[str, str]]:
-    """Build opaque-key blinded feasibility rows for tools/check_pair_inventory.py."""
+    """Build analyst-coded, deduplicated opaque-key rows for tools/check_pair_inventory.py.
+
+    Every multi-tag deployment across S429C's 22 same-day groups is assigned to
+    exactly one physical archive group (no double-counting). These flags are
+    analyst judgments grounded in the machine-audited counts and repository ledger.
+    """
     rows = [
-        # grp_01: Dominica 2014-2016 S01+S19A+S06 (spent; 0 matched dates with both tempos at <=10 m level)
+        # grp_01: Dominica 2014-2016 DTAGs (S01 + S19A + S06 v2 + 8 overlapping S429C groups; spent)
         ("grp_01_dom1416", "no", "yes", "unknown", "unknown", "no", "yes", "yes", "no", "yes"),
-        # grp_02: Dominica 2018 S06 vertical array (array WAVs only, no paired tag motion)
+        # grp_02: Dominica 2018-04-13 vertical cable array (S06 v2 30 WAVs; spent in #43/#1218)
         ("grp_02_dom18arr", "no", "yes", "unknown", "yes", "unknown", "no", "no", "no", "no"),
-        # grp_03: Dominica DSWP + CETI 2024 S590Z/S600Z/S601Z/S704C (deep buzzes >=323.5m/414.7m, no codas, no UTC clock)
-        ("grp_03_ceti2024", "yes", "no", "no", "no", "no", "no", "no", "no", "no"),
-        # grp_04: Norway 2005 & 2017 S148M + S300A (spent in T-373; 1-min grid; 0 codas; no cross-tag arrival)
-        ("grp_04_nor0517", "no", "yes", "no", "no", "no", "yes", "yes", "no", "yes"),
-        # grp_05: Norway 2019 S160W (spent in T-373; 1-min grid; 0 codas/RC; 0 shallow buzzes)
-        ("grp_05_nor2019", "no", "yes", "no", "no", "no", "yes", "yes", "no", "yes"),
-        # grp_06: Multi-site click catalogue S429C/S300T (click times + depth-at-click only; 0 codas; no continuous surface/pitch)
-        ("grp_06_s429c", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
-        # grp_07: Azores PANGAEA S340A (0 overlapping tag pairs across 66/55 pairs; binned dive summaries; 0 codas)
-        ("grp_07_azpang", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
-        # grp_08: Azores 2010 paired tags S300Z/S365O (pm10_222a/b, 228a/b: social codas+depth exist in PDF plots, raw files not public)
-        ("grp_08_az2010", "yes", "yes", "unknown", "no", "unknown", "no", "no", "unknown", "unknown"),
-        # grp_09: Azores OSF S-PAIR-RECORDS Burslem 2025 (body-condition/glide summaries only; no time series or codas)
-        ("grp_09_azburs", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
-        # grp_10: Gulf of Mexico SWSS 2002-2003 S174G/S344L/S344J (PDF plots + 254c 1 Hz depth; no public raw coda/pitch streams; airgun exposures)
-        ("grp_10_gom0203", "no", "yes", "no", "no", "no", "no", "no", "no", "no"),
-        # grp_11: North Atlantic R/V Delaware 2003 S300C/S300D (report PDFs; WHOAS depth handles gated; no public coda/pitch streams)
-        ("grp_11_del2003", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
-        # grp_12: Kaikoura 2013 S-PAIR-RECORDS Guerra 2017 + S429C (pm13_061a/b: click-at-depth only; foraging males; no codas/pitch)
-        ("grp_12_nz2013", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
-        # grp_13: Alaska SEASWAP 2007 S1230A (dissertation PDF plots only; depredating males; no public tag files or codas)
-        ("grp_13_ak2007", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
-        # grp_14: Nemuro Strait 2013-2014 S1230J (3 single tags on separate dates; 0 overlapping pairs)
-        ("grp_14_jp1314", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
-        # grp_15: Virginia VACAPES 2025 S300E (report PDF only; no public tag files, no codas, missing depth cal)
-        ("grp_15_va2025", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
-        # grp_16: Video/array collections (Mauritius S147M/S130/S-MAU-APP, Bahamas S185B, ADEON SAON, Avatars S987A: no listener depth/pitch tag)
-        ("grp_16_vidarr", "yes", "yes", "unknown", "unknown", "unknown", "no", "no", "no", "no"),
+        # grp_03: Dominica 2018-05-20 sw18_140a/b (S429C + S04; spent in #493/#516/#749/#1229; no public continuous pressure/pitch)
+        ("grp_03_dom18_140", "no", "yes", "unknown", "unknown", "unknown", "no", "no", "no", "no"),
+        # grp_04: DSWP 2014-2018 foraging release (S590Z/S600Z/S601Z: 3,686 deep buzzes >=323.5m + 228 25 Hz 3D paths with 73.29 min <=10m; pseudonymous, no crosswalk/UTC/codas/pitch)
+        ("grp_04_dswp_s600z", "unknown", "no", "no", "no", "no", "unknown", "no", "unknown", "unknown"),
+        # grp_05: Project CETI 2024 foraging table (S590Z/S704C: 336 buzz rows, 231 finite depths >=414.72m + 105 missing; 0 trajectories/codas/UTC)
+        ("grp_05_ceti2024", "yes", "no", "no", "no", "no", "no", "no", "no", "no"),
+        # grp_06: Norway 2005 & 2017 (S148M + S300A; spent in T-373; 1-min grid; 0 codas; no cross-tag arrival)
+        ("grp_06_nor0517", "no", "yes", "no", "no", "no", "yes", "yes", "no", "yes"),
+        # grp_07: Norway 2019 (S160W; spent in T-373; 1-min grid; 0 codas/RC; 0 shallow buzzes)
+        ("grp_07_nor2019", "no", "yes", "no", "no", "no", "yes", "yes", "no", "yes"),
+        # grp_08: Azores 2010 pm10_222a/b & pm10_228a/b (S300Z + S365O + 2 overlapping S429C groups; spent in #365/#630/#958/#1229)
+        ("grp_08_az2010", "no", "yes", "unknown", "no", "unknown", "no", "no", "unknown", "unknown"),
+        # grp_09: Azores 2017-2020 PANGAEA (S340A: 0 overlapping pairs across 66/55 pairs; binned dive metrics; 0 codas)
+        ("grp_09_azpang", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
+        # grp_10: Azores 2021-08-03 sw21_215a/b (S429C non-overlapping group; spent in #300/#429/#1229; click-at-depth only)
+        ("grp_10_az21_215", "no", "yes", "no", "no", "no", "no", "no", "no", "no"),
+        # grp_11: Azores 2021-2022 OSF body-condition & glide (S-PAIR-RECORDS Burslem 2025 BUH2X; 4 same-day label pairs, summaries only)
+        ("grp_11_azburs", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
+        # grp_12: Mediterranean 2003 sw03_249a/b/c & sw03_253a/b/c (S429C non-overlapping groups; click-at-depth only; 0 codas/pitch)
+        ("grp_12_med03", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
+        # grp_13: Gulf of Mexico SWSS 2002-2003 (S174G/S344L/S344J/S1020D + 5 overlapping S429C groups; spent; airgun exposures; no public paired coda/pitch streams)
+        ("grp_13_gom0203", "no", "yes", "no", "no", "no", "no", "no", "no", "no"),
+        # grp_14: North Atlantic R/V Delaware 2003 (S300C/S300D + 2 overlapping S429C groups; report PDFs; WHOAS depth handles gated; no public coda/pitch)
+        ("grp_14_del2003", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
+        # grp_15: Kaikoura 2013 pm13_061a/b (S-PAIR-RECORDS Guerra 2017 + 1 overlapping S429C group; foraging males; click-at-depth only)
+        ("grp_15_nz2013", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
+        # grp_16: Alaska SEASWAP 2007 (S1230A; dissertation PDF plots only; depredating males; no public tag files/codas)
+        ("grp_16_ak2007", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
+        # grp_17: Nemuro Strait 2013-2014 (S1230J; 3 single tags on separate dates; 0 overlapping pairs)
+        ("grp_17_jp1314", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
+        # grp_18: Virginia VACAPES 2025 (S300E; report PDF only; no public tag files, missing depth calibration)
+        ("grp_18_va2025", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
+        # grp_19: Video & passive/towed arrays (Mauritius S147M/S130/S-MAU-APP, Bahamas S185B, ADEON SAON, Avatars S987A: no listener depth/pitch tag)
+        ("grp_19_vidarr", "yes", "yes", "unknown", "unknown", "unknown", "no", "no", "no", "no"),
     ]
     return [dict(zip(INVENTORY_FIELDS, row)) for row in rows]
 
@@ -587,7 +739,6 @@ def _pack_synthetic_rdx2() -> bytes:
         return struct.pack(">I", 1) + charsxp(name)
 
     def pairlist(tag_bytes: bytes, car_bytes: bytes, cdr_bytes: bytes) -> bytes:
-        # LISTSXP (2) with HAS_TAG (1<<10 = 1024)
         return struct.pack(">I", 2 | 1024) + tag_bytes + car_bytes + cdr_bytes
 
     nil = struct.pack(">I", 254)
@@ -600,12 +751,21 @@ def _pack_synthetic_rdx2() -> bytes:
         realsxp([0.2, 0.5, 0.0, 0.0]),
         strsxp(["Baseline", "Baseline", "Baseline", "Baseline"]),
     ]
-    # VECSXP (19) with HAS_ATTR (1<<9 = 512)
     attr = pairlist(symsxp("names"), strsxp(col_names), nil)
     df = struct.pack(">Ii", 19 | 512, len(cols)) + b"".join(cols) + attr
     top = pairlist(symsxp("mtab"), df, nil)
     header = b"RDX2\nX\n" + struct.pack(">III", 2, 0x030501, 0x020300)
     return gzip.compress(header + top)
+
+
+def _write_synthetic_npz(path: Path, points: list[tuple[float, float, float]]) -> None:
+    hdr_dict = f"{{'descr': '<f8', 'fortran_order': False, 'shape': ({len(points)}, 3), }}"
+    pad = (16 - ((10 + len(hdr_dict) + 1) % 16)) % 16
+    hdr = (hdr_dict + " " * pad + "\n").encode("latin1")
+    npy = b"\x93NUMPY\x01\x00" + struct.pack("<H", len(hdr)) + hdr
+    npy += b"".join(struct.pack("<ddd", *pt) for pt in points)
+    with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+        zf.writestr("xyz_m.npy", npy)
 
 
 def run_selftest() -> None:
@@ -628,14 +788,20 @@ def run_selftest() -> None:
         assert p0["both_shallow_buzz_min"] == 0
         assert p0["both_shallow_rc_min"] == 1
 
+        npz_path = td / "T001.npz"
+        _write_synthetic_npz(npz_path, [(0.0, 0.0, 2.5), (1.0, 0.0, 10.0), (2.0, 0.0, 15.0)])
+        n_pts, zs = read_npz_xyz_depths(npz_path)
+        assert n_pts == 3 and zs == [2.5, 10.0, 15.0]
+        assert sum(z <= 10.0 for z in zs) == 2
+
     inv = build_blinded_inventory()
     summary = classify_inventory(inv)
-    assert summary["groups"] == 16
+    assert summary["groups"] == 19
     assert summary["candidates"] == 0
     candidate_row = dict.fromkeys(INVENTORY_FIELDS, "yes")
     candidate_row["group"] = "synthetic_pass"
     assert classify_inventory([candidate_row])["candidates"] == 1
-    print("SELFTEST OK: synthetic RDX2 parser, overlap logic, and 9-gate inventory passed.")
+    print("SELFTEST OK: synthetic RDX2 parser, NPZ trajectory parser, overlap logic, and 9-gate inventory passed.")
 
 
 def run_audit(data_dir: Path, write_inventory: Path | None, json_out: Path | None) -> dict:

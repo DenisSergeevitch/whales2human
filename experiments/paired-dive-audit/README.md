@@ -4,16 +4,16 @@ Run from the repository root with **Python 3.11 or newer** (pure standard librar
 
 ## 1. Download pinned public inputs into `$D`
 
+The `sperm-whale-foraging-tactics` archive tarball (`8ae26d84773c1748a65d23e0a3a6799161f6f79e`, ~309 MB) provides `DATA_POLICY.md`, `data/manifest.csv`, `data/dswp/buzz_events.csv`, `data/dswp/trajectory_index.csv`, `data/ceti2024/buzz_features.csv`, and all **228** reconstructed 25 Hz DSWP dive trajectories (`data/dswp/trajectories/T###.npz`).
+
 ```sh
 set -eu
 D=$(mktemp -d)
 curl -fsSL https://raw.githubusercontent.com/TiagoAMarques/SpermWhaleCueRates/f35af43d1978877a95bf832dc5c2b2725512b377/ListOfTagsUsed.txt -o "$D/ListOfTagsUsed.txt"
 curl -fsSL 'https://data.mendeley.com/public-api/datasets/msvscjgtfp/files?folder_id=root&version=2' -o "$D/s06_files.json"
-curl -fsSL https://raw.githubusercontent.com/nplresearch/sperm-whale-foraging-tactics/8ae26d84773c1748a65d23e0a3a6799161f6f79e/DATA_POLICY.md -o "$D/s600z_DATA_POLICY.md"
-curl -fsSL https://raw.githubusercontent.com/nplresearch/sperm-whale-foraging-tactics/8ae26d84773c1748a65d23e0a3a6799161f6f79e/data/manifest.csv -o "$D/s600z_manifest.csv"
-curl -fsSL https://raw.githubusercontent.com/nplresearch/sperm-whale-foraging-tactics/8ae26d84773c1748a65d23e0a3a6799161f6f79e/data/dswp/buzz_events.csv -o "$D/s600z_dswp_buzz_events.csv"
-curl -fsSL https://raw.githubusercontent.com/nplresearch/sperm-whale-foraging-tactics/8ae26d84773c1748a65d23e0a3a6799161f6f79e/data/dswp/trajectory_index.csv -o "$D/s600z_dswp_trajectory_index.csv"
-curl -fsSL https://raw.githubusercontent.com/nplresearch/sperm-whale-foraging-tactics/8ae26d84773c1748a65d23e0a3a6799161f6f79e/data/ceti2024/buzz_features.csv -o "$D/s600z_ceti2024_buzz_features.csv"
+curl -fsSL https://github.com/nplresearch/sperm-whale-foraging-tactics/archive/8ae26d84773c1748a65d23e0a3a6799161f6f79e.tar.gz -o "$D/s600z_repo.tar.gz"
+tar -xzf "$D/s600z_repo.tar.gz" -C "$D"
+mv "$D"/sperm-whale-foraging-tactics-8ae26d84773c1748a65d23e0a3a6799161f6f79e "$D/s600z_repo"
 curl -fsSL https://raw.githubusercontent.com/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/sperm-whale-dialogues.csv -o "$D/S01.csv"
 curl -fsSL https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv -o "$D/S19A.csv"
 curl -fsSL https://raw.githubusercontent.com/Saana-I/MaskingIndicators/e45445912aa1e1ed5793fa9ff62fbbcaf1c6232a/Supplement_data.csv -o "$D/S300A_Supplement_data.csv"
@@ -42,17 +42,19 @@ python3 -I experiments/paired-dive-audit/check.py "$D" "$D/audit_summary.json" "
 ## Expected outputs
 
 - `tools/check_pair_inventory.py --self-test`: `Blinded inventory examples passed`
-- `audit.py --selftest`: `SELFTEST OK: synthetic RDX2 parser, overlap logic, and 9-gate inventory passed.`
+- `audit.py --selftest`: `SELFTEST OK: synthetic RDX2 parser, NPZ trajectory parser, overlap logic, and 9-gate inventory passed.`
 - `tools/check_pair_inventory.py "$D/inventory.csv"`:
   ```text
-  groups 16 candidates 0 overlapping reasons {'fresh': 5, 'source_verified': 16, 'clock_bounded': 15, 'both_tempos': 16, 'prior_coverage': 16, 'motion_a': 13, 'motion_b': 13, 'followup_coverage': 13, 'split_checked': 1}
+  groups 19 candidates 0 overlapping reasons {'fresh': 9, 'source_verified': 19, 'clock_bounded': 18, 'both_tempos': 19, 'prior_coverage': 19, 'motion_a': 16, 'motion_b': 16, 'followup_coverage': 16, 'split_checked': 2}
   ```
-- `check.py`: `INDEPENDENT CHECK PASSED: all hashes, counts, overlaps, shallow windows, and tools/check_pair_inventory.py agree 100%.`
+- `check.py`: `INDEPENDENT CHECK PASSED: all pinned file hashes, 228 DSWP trajectories, Dominica links, Norway overlaps, S300A/S429C/S340A/Burslem recounts, and tools/check_pair_inventory.py arithmetic agree 100%.`
+
+Note: `check.py` independently verifies all machine-derived file hashes, counts, trajectories, overlaps, and `tools/check_pair_inventory.py` tally arithmetic; the nine-gate `yes`/`no`/`unknown` flags in `inventory.csv` are analyst-coded judgments documented in [paired-dive-audit.md](../../theories/current/paired-dive-audit.md).
 
 ## Files
 
-- [plan.md](plan.md) — frozen audit plan committed before script implementation
-- [inputs.sha256](inputs.sha256) — pinned SHA-256 digests for all 17 downloaded files (plus canonical `S06` v2 manifest digest `769e16d8…0c6d` verified inside `audit.py`)
-- [audit.py](audit.py) — pure-stdlib verifier and blinded inventory builder with `--selftest`
-- [check.py](check.py) — independent zero-shared-code verifier using a separate XDR RData decoder, `Decimal` 4-gap matching, and direct invocation of `tools/check_pair_inventory.py`
-- [Report](../../theories/current/paired-dive-audit.md) — full archive-by-archive table and prioritized steward targets
+- [plan.md](plan.md) — frozen audit plan committed before script implementation (unchanged)
+- [inputs.sha256](inputs.sha256) — pinned SHA-256 digests for all 17 downloaded files (plus canonical `S06` v2 manifest digest `769e16d8…0c6d` and all 228 DSWP trajectory SHA-256 digests verified against `data/manifest.csv`)
+- [audit.py](audit.py) — pure-stdlib verifier (including 228-trajectory NPZ depth audit and deduplicated 19-group blinded inventory builder) with `--selftest`
+- [check.py](check.py) — zero-shared-code verifier using a separate `array.array('d')` NPZ reader, separate recursive XDR RData decoder, `Decimal` 4-gap matching, full `S300A`/`S429C`/`S340A`/Burslem recounts, and direct invocation of `tools/check_pair_inventory.py`
+- [Report](../../theories/current/paired-dive-audit.md) — full deduplicated archive-by-archive table and prioritized steward targets
