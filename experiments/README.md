@@ -4769,6 +4769,8 @@ depth separations. No manual steps.
 ## Partner call and fluke strokes
 ## W03 voice check
 ## Reply direction
+## Pace following
+## Reverse pace
 
 [Partner call and strokes](../theories/current/partner-fluke.md) needs the [S19A table](../SOURCES.md#s19a-retagged-deployment) and eight [S06](../SOURCES.md#s06-depth-and-posture) tag files: `sw14_119a/b`, `sw15_078a/c`, `sw15_090a/b` and `sw15_091a/b`, each `prh10.mat`. Their SHA-256 values are in [inputs.sha256](inputs.sha256). Use NumPy and SciPy as for the [dive replay](#dive-forecasts).
 
@@ -4898,3 +4900,70 @@ Tested with Python 3.12. The [plan](pace-following-plan.md) fixes the tags, elig
 Earlier version (`--no-screen`, first published): 494 retained, 0 duplicate. Gain −0.000423 (4/7, coefficient 7/7). Shuffle q95 +0.000721, with 283/1,000 at least as good. Without 2015-03-02 −0.001422 (3/6). Placebo unchanged. Power +0.015891 (6/7). S05 coefficient +0.020667, gain −0.001871 (7/17). Split shuffle median +0.087, with 123/1,000 at least as large (now +0.088 and 125/1,000 with the corrected median). `VERDICT: fails`.
 
 `--details` lists every development event with its S01 row (header = 1), caller role, P, Q, T and the activity count. The checker prints the same counts (including the 109 disputed rows and 3 dropped events), per-date MSEs, S05 gains and the pooled observed split (0.926854 vs 1.030962, difference 0.104107; `--no-screen` 0.926950 vs 1.030556) to six decimals, with and without the screen.
+
+## T-218 Fixed starts
+
+Use the 27 unchanged [S04 launch worksheets](#other-recordings) in
+S04 under an external directory D. Download the pinned [S01](../SOURCES.md#s01-dominica-dialogues)
+and [S19A](../SOURCES.md#s19a-retagged-deployment) files there. Python
+3.11+ with xlrd 2.0.2. No manual labels or repository dependencies
+beyond inputs.sha256. The later sample reader follows #213.
+
+```sh
+curl -fLsS https://raw.githubusercontent.com/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/sperm-whale-dialogues.csv -o "$D/dialogues.csv"
+curl -fLsS https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv -o "$D/roles.csv"
+python -I experiments/fixed_roles.py "$D" --rows
+```
+
+See [plan](fixed-roles-plan.md) and [result](../theories/failed/fixed-roles.md).
+Pair lines give date or tag, recording, two source rows including
+header, observed role change and exact change probability. Date and
+total lines give recordings, codas, eligible pairs, variable pairs,
+observed changes, expected changes and the add-one upper tail.
+Ordered lines give recordings permitting only zero shift, variable
+pairs and mean changes. Expect 107 vs 134.5814 later and 672 vs
+922.9556 on development dates at zero buffer. The script repeats
+with 0.2 s clearance and without two disputed sheets.
+
+For [nearby delays](../theories/failed/fixed-roles.md#nearby-delays-with-every-role-and-time-intact)
+append `--nearby` to the same command. Cell lines list date, recording,
+matching rule, anchor role, intervening count, early, central and late
+lists of (anchor row, target row, role change), then the exact control
+fraction. Summary columns after the rule are central pairs after ties,
+central and neighboring tie exclusions, supported pairs, distinct
+controls, observed changes, matched mean count and difference in
+fractions. Expect 96 versus 105.95522 on 264 later pairs and 609
+versus 731.13930 on 1,400 earlier pairs with either side allowed.
+
+[T-219](../theories/failed/reverse-pace.md) asks whether another voice's next coda-to-coda period follows the tag wearer's latest period. It uses only the [S01](../SOURCES.md#s01-dominica-dialogues) dialogue CSV at `$D/S01/sperm-whale-dialogues.csv`. The script checks SHA-256 against [inputs.sha256](inputs.sha256) and uses only the Python standard library. It involves no manual decisions. The [plan](reverse-pace-plan.md) fixes the tags, duplicate rule, eligibility, features and criteria. From the repository root:
+
+```sh
+python3 -I experiments/reverse_pace.py "$D"            # about 15 s with 1,000 shuffles
+python3 -I experiments/reverse_pace.py "$D" --details  # adds per-REC gains on 2015-03-02 and every event row
+python3 -I experiments/reverse_pace.py "$D" --as-scored  # earlier version, without the previous-coda end check
+```
+
+Tested with Python 3.12. Expected output:
+
+- **Duplicate flags** (role 1 against role 1 on another tag of the same date): 37 each on 119a/119b and 8 each on 090a/090b. Matches against any role on the other tag: 53 on each of 119a and 119b, 23 on 090a and 22 on 090b, and 5 on each of 078a and 078c.
+- **Reconciliation:** 3,840 rows = 2,453 development-tag + 577 sibling-tag (flagging only) + 810 unused. The 2,453 = 860 role 1 + 1,593 recipient codas. The 1,593 = 562 retained + 133 first + 43 previous period out of range + 113 no next + 1 early + 36 over 30 s + 693 no cue + 9 cue out of range + 2 duplicate-blocked + 1 `prev_open`. Retained by date: 23, 13, 355, 53, 104 and 14 (none on 2014-04-29).
+- **Leave one date out:** gain +0.000245, positive on 2/6 dates, positive coefficient in 5/6. Shuffle q95 +0.008362, with 886/1,000 at least as good. Without 2015-03-02: −0.002426, 2/5. `Verdict: FAIL`.
+- **Placebo** on 496 events: real −0.000619 (2/6) and future +0.002874 (5/6). **Third voice** on 176 events: wearer −0.006618 (1/3) and other −0.020758 (0/3).
+- **Power** with 25% injected: +0.017739 (5/6). **Any-role duplicate blocking:** 541 events, +0.000213 (2/6).
+- **Forward direction:** 491 retained, gain −0.000388, 4/7.
+- **Median T/P by date:** listed for faster vs slower-or-equal wearer pace.
+
+`--details` also prints the per-recording gains for 2 March 2015 (8 of 13 negative) and each event's S01 row (header = 1), date, recipient role, P, Q and T.
+
+**End check (post hoc, after review).** The plan requires every feature coda to end by τ, with end = start + sum of gaps. The first scored version did not check this for the recipient's previous coda. It now excludes such a case as `prev_open`, after `dup_block`, in both scripts. Only one case is affected: row 3516 on sw119b001_1020, whose previous coda, row 3514, ends at 1041.468 s after τ = 1040.254 s. Row 3514's `Duration` (1.154 s) disagrees with its gap sum (8.104 s, ICI5 = 6.95 s). It is the only S01 row with a difference over 10 ms. `--as-scored` reproduces the earlier version: 563 retained, gain +0.001966 on 3/7 dates, q95 +0.010499 with 809/1,000, −0.003675 without 2015-03-02, placebo +0.005226 vs +0.000921 on 497, power +0.026253 (6/7), any-role 541 events +0.000213. Forward direction, third voice and median T/P are identical in both versions.
+
+The plan did not cover one-click recipient codas. The primary floors their zero duration at 1 ms. A sensitivity run excludes the one such coda (row 1908) instead. The separate recount, written from the plan without reading the scorer, uses the same exclusion:
+
+```sh
+python3 -I experiments/reverse_pace.py "$D" --drop-one-click
+python3 -I experiments/reverse_pace_check.py "$D/S01/sperm-whale-dialogues.csv"   # about 3 s, 200 shuffles
+```
+
+Both print 561 retained (prev_open 1, one_click 1; 103 on 2015-03-26) and a gain of −0.000161 on 2/6 dates. Without 2015-03-02 the gain is −0.003146. The placebo gives +0.002951 against −0.001353 for the real cue on 495 events. Power gives +0.017998, and the any-role sensitivity −0.000445 on 540 events. The scorer reports 915/1,000 shuffles at least as good (q95 +0.008324) and the checker 93% of 200 (seed 12345, q95 +0.008202). The checker also prints the `prev_open` row pair.
+
+Earlier version: append `--as-scored` to both commands. Both then print 562 retained and +0.001657 on 3/7 dates, −0.005613 without 2015-03-02, placebo +0.005315 vs +0.000351 on 496, power +0.026561. The scorer reports 854/1,000 and the checker 87% of 200.
