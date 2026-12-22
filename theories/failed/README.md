@@ -785,6 +785,7 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 | [T-643 · Overlap phase reset](overlap-phase-reset.md) | Across 219 turns on seven S01 dates (185 overlapped, 34 clean replies), adding overlap to history raised equal-date $\log_{10}$-wait MSE from 0.051364 to 0.051644 (−0.000281; shuffle $p = 0.4810$). No sensitivity met the pass criteria (the 1.0 s window gave a small equal-date gain of +0.001011 on 5/7 dates, below the +0.005 bar, with pooled gain −0.002306 and $p = 0.1290$), and `sw103a` transfer lost (−0.000153). | Test on new independently localized paired tags with continuous coverage and balanced clean vs overlapped replies. |
 | [T-305 · Calf depth after a buzz](jocasta.md) | A deeper forecast lost on non-descents and hurt full-speed estimates. | Match the two panel origins separately and test the circle displacement against pressure. |
 | [T01 · A nearby coda predicts a longer break](azores-angles.md) | Earlier marks raised error on all four Azores dates. | Compare the plotted clocks using the wearer’s own calls. |
+| [T-1640 · Call before rest](rest-warning.md) | Date-mean Brier loss rose from .014060 to .014093 over 1,807 decisions. Rotations gave .014285. | Repeat with continuous audio on new dates and compare calls within the same surface activity. |
 | [T01 · Rise after a slow click](slow-ascent.md) | Predicting a shallower recipient depth raised error by 2.77 m, by 7.62 m with a timing margin. | Seek exact slow-click times and measured arrivals before recipients start to turn. |
 | [T02 · Paired drifters](paired-drifters.md) | No forecast possible. Twenty matches on four channels could be a single train. | Test clock alignment separately and reject drifting echoes. |
 | [T02 · Late arrivals](late-arrivals.md) | After a late click, adding 20 ms made forecasts worse on all nine supported 2018 dates. | Resolve earlier competing returns and identify callers independently. |
@@ -822,5 +823,7 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 | [T-566 · Two-way turns](gap-sweep.md) | The gap adjustment raised error on all four dates. | Verify reception on new tags. |
 | [T-568 · Uneven search clicks](search-jitter.md) | Error increased on three of four dates | Verify separate sources and record through pauses |
 | [T-687 · Faster search clicks predict more activity in another whale](search-effort.md) | The March 2 loss outweighed three small gains on both clock readings. B’s own history scored best overall. | Check response sensitivity and clock alignment before interpreting small gains. |
+| [T02 · First-gap change magnitude](gap-size.md) | 42.53 vs 40.46 ms on seven dates | Test localized pairs and verified arrivals. |
+| [T02 · Gap-size checks](gap-size-checks.md) | Both checks missed the margin | Keep 2016 separate. |
 
 [Live questions](../current/) · [Experiment log](../../LOG.md) · [Source credits](../../SOURCES.md)

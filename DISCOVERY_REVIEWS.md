@@ -296,6 +296,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-20 in [#359](https://github.com/DenisSergeevitch/whales2human/pull/359). No discovery changed. [The delayed-start test](theories/failed/recipient-clock.md) reproduced the timing peak, but knowing the actual last click worsened forecasts on all three later dates.*
 
+*Reviewed 2026-12-21 on [#1254](https://github.com/DenisSergeevitch/whales2human/pull/1254). **One finding added**: [hunting whales tend to share a course](discoveries/shared-course.md). It held in a later season, nearly all of it at one site, and three whales in the Bahamas agree. On 2026-12-22 we corrected the forecast. It looked a few seconds ahead, and without that its gain is 4.8% (-0.3 to 8.2) instead of 7.3%. The shared course held, the forecast is not confirmed. The progress bar stays where it is, because a shared course is a shared situation and passes no check at the listener stage.*
+
 *Reviewed 2026-12-20 in [#26](https://github.com/DenisSergeevitch/whales2human/pull/26). No discovery changed. A [listener's own reply tempo](theories/failed/listener-tempo.md) on other days improved its reply forecast by only 0.019 s, which 20 of 63 pretend whales matched, once replies that had already started were excluded. The score conditions on an annotated reply from the wearer within ten seconds. The overlapping replies remain only in the [retrospective comparison](theories/failed/listener-tempo.md#original-result-a-retrospective-comparison-of-signed-delays).*
 
 *Reviewed 2026-12-20 in [#363](https://github.com/DenisSergeevitch/whales2human/pull/363). No discovery changed. The [feeding buzz transfer](theories/current/buzz-gap.md) missed the coverage minimum on two deployments and lost to the recipient’s own history.*
@@ -2480,6 +2482,7 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-22 in [#1492](https://github.com/DenisSergeevitch/whales2human/pull/1492). No discovery changed. [A whale's own feeding](theories/failed/feed-and-stay.md) did not tell how much longer it stays down: +0.24 min per buzz, p .085, on 185 reused hunts, and +0.03 with depth and the first buzz held. No progress check moved.*
 
 *Reviewed 2026-12-20 in [PR #241](https://github.com/DenisSergeevitch/whales2human/pull/241). No discovery changed. The [irregularity warning](theories/failed/pulse-risk.md) increased error within one encounter. No two eligible paths on 12 testable transfer dates after separating August 19 reuse and excluding a three-channel recording.*
+*2026-12-22 · T02, @aaomelchenko, [#1270](https://github.com/DenisSergeevitch/whales2human/pull/1270). No discovery changed. [Gap magnitude](theories/failed/gap-size.md) missed the forecast margin on reused dates. The [boundary and encounter checks](theories/failed/gap-size-checks.md) also missed the margin.*
 
 *Reviewed 2026-12-22 in [#1546](https://github.com/DenisSergeevitch/whales2human/pull/1546). No discovery changed. [Joint departures after tagging](theories/current/after-tagging.md) asks whether companions leave the surface together only as a first reaction to the tags. From hour 3 on there are 6 joint departures against 0.8 by chance (p .0009), as many as in the first three hours. They outlast the first hours. The boat is not ruled out and no signal is claimed. No progress check moves.*
 
@@ -2529,8 +2532,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-21 in [#792](https://github.com/DenisSergeevitch/whales2human/pull/792). No discovery changed. [T-792 Depth peer](theories/failed/depth-peer.md) is inconclusive after the March clock correction. Only 28 blocks remain, below 50.*
 
 *Reviewed 2026-12-21 in [#799](https://github.com/DenisSergeevitch/whales2human/pull/799). No discovery changed. [T-799 Marked gaps](theories/failed/marked-break.md) found no consistent warning of a long interval on the other tag.*
-
 *Reviewed 2026-12-21 in [#825](https://github.com/DenisSergeevitch/whales2human/pull/825). No discovery changed. [T-825 Hidden returns](theories/failed/hidden-return.md) found inadequate sensitivity at full sample rate.*
 
 *Reviewed 2026-12-22 in [#1163](https://github.com/DenisSergeevitch/whales2human/pull/1163). No discovery changed. The [calf roll update](theories/failed/calf-bank.md) increased error in one reused encounter and was sensitive to timing.*
 
+*Reviewed 2026-12-22 by @vezmenov in [#1640](https://github.com/DenisSergeevitch/whales2human/pull/1640).* No discovery changed. [T-1640 · Call before rest](theories/failed/rest-warning.md) · Only three dates supplied positive windows. Unmarked periods have unknown acoustic coverage.
