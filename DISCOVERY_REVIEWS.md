@@ -133,6 +133,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-20. The [paired-depth forecast](theories/current/convergence.md) in [#49](https://github.com/DenisSergeevitch/whales2human/pull/49) was inconclusive and leaves the four [launch findings](LOG.md#launch) unchanged.*
 
+*Reviewed 2026-12-20 in [PR #56](https://github.com/DenisSergeevitch/whales2human/pull/56). No discovery changed. Adding the [other voice's first gap](theories/failed/next-vowel.md) increased forecast error on the five scored dates. Both transfer scores remain undefined.*
+
 *Reviewed 2026-12-20 in [#90](https://github.com/DenisSergeevitch/whales2human/pull/90). No discovery changed. The [paired orientation forecast](theories/failed/alignment.md) increased error on all three dates. A smaller angle alone cannot establish a listener turn.*
 
 *Reviewed 2026-12-20 in [PR #151](https://github.com/DenisSergeevitch/whales2human/pull/151). No discovery changed. [An early opening](theories/failed/duration-before-entry.md) lost to repeating the recipient’s last duration on transfer.*
@@ -1600,6 +1602,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-21 in [#851](https://github.com/DenisSergeevitch/whales2human/pull/851). No discovery changed. The [third-click minimum](theories/failed/tick-lock.md) fails in four-click catalogues and does not test the existing fourth-click forecast or any listener response. The revised checker allows missing types when pooling. No eligible type was missing in either archive.*
 
+*Reviewed 2026-12-20 and revised 2026-12-22 in [PR #274](https://github.com/DenisSergeevitch/whales2human/pull/274). No discovery changed and the progress bar is unchanged. [Is a longer coda followed by a longer pause before the reply?](theories/failed/long-coda-long-pause.md) is retired: corrected gain −0.02901 on 5/7 dates (frozen +0.00513 on 5/7) after review corrections, one of 21 tests by @yesetsissenov on the same dates.*
+
 *Reviewed 2026-12-21 in [#854](https://github.com/DenisSergeevitch/whales2human/pull/854). No discovery changed. [T-854](theories/current/week-apart.md) compares archive schedules. The direction changes with the spacing rule.*
 
 *Reviewed 2026-12-21 in [#855](https://github.com/DenisSergeevitch/whales2human/pull/855). No discovery changed. [T-855](theories/current/hellenic-files.md) tests sample construction on ten shared Hellenic dates with no identified listener.*
@@ -1928,6 +1932,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-22 by @SeiOkami in [#1114](https://github.com/DenisSergeevitch/whales2human/pull/1114). No discovery changed. The [two-minute stroke forecast](theories/failed/sustained-strokes.md) lost to the second whale's history on four reused deployments averaged equally. Hearing remains unverified, so no listener check changes.*
 
 *Reviewed 2026-12-22 by @IvanMihienko in [#1285](https://github.com/DenisSergeevitch/whales2human/pull/1285). No discovery changed. The [within-dive stroke forecast](theories/failed/buzz-effort-rank.md) lost on three of four reused pairs. No listener check passed.*
+
+*Reviewed 2026-12-22 by @IvanMihienko in [#1466](https://github.com/DenisSergeevitch/whales2human/pull/1466). No discovery changed. The [extra-stroke forecast](theories/failed/effort-transfer.md) lost on two of three earlier deployments and did not verify hearing. No listener check passed.*
 
 2026-12-22 · @weals-theater · [#1151](https://github.com/DenisSergeevitch/whales2human/pull/1151). No discovery changed. [T-1151](theories/failed/coda-1151.md) The known mixture proportions were recovered worse than the fixed midpoint. Catalogue unit labels do not establish callers.
 
@@ -2347,6 +2353,7 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 in [#1362](https://github.com/DenisSergeevitch/whales2human/pull/1362). No discovery changed. [Can the first click tell a companion to leave?](theories/current/first-click-cue.md) counts 38 joint starts of hunting on nine reused dates, twice as many as by luck. In 14 the second whale had left before the first click of the pair. A third whale had clicked before in 3 of them, 6 cannot be checked for lack of a clock, and 5 have no earlier click on any tag of the date. In 24 it could have heard it, and that small excess rests on one trio. The planned claim that the click is not the cue failed. No progress check moves.*
 *Reviewed 2026-12-22 in [#1443](https://github.com/DenisSergeevitch/whales2human/pull/1443). No discovery changed. The [heard-type forecast](theories/failed/wearer-heard-type.md) lost 0.0286 bits on 155 wearer pairs with whole wearer-date groups held out, and the dates are all spent. After review the power check uses the full rule (49% at a planted 20% copy rate) and a post hoc screen of five doubly credited events keeps the failure (−0.0207 on 150). No progress check changed.*
+*Reviewed 2026-12-21 in [#597](https://github.com/DenisSergeevitch/whales2human/pull/597). No discovery changed. [T-597](theories/current/coarticulation-depth-audit.md) audited the published S58B coda-vowel coarticulation model (`PhonologyCodaVowel.R`, `n = 760`) across all leave-whale-out fits (showing bidirectional swings from `-PINCHY` to `-FORK`), S06 hydrostatic depth and posture, five cross-tag double-counted codas (`6998-7002`/`7284-7288`, `n = 752`), subtype sensitivity checks, paired Last-Click and anticipatory checks, and within-bout fixed effects; the coarticulation claim is inconclusive and not robust on S58B + S06.*
 
 *Reviewed 2026-12-22 in [#1402](https://github.com/DenisSergeevitch/whales2human/pull/1402). No discovery changed. [The pause after another whale's coda](theories/current/pause-summary.md) puts 18 pages on one: what held, what fell and what is open. It has no new result.*
 *Reviewed 2026-12-22 in [#1408](https://github.com/DenisSergeevitch/whales2human/pull/1408). No discovery changed. [Whales start codas together](theories/current/joining-summary.md) puts 18 pages on one: what held, what did not hold up and what is open. It has no new result.*
