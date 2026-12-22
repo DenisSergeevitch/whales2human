@@ -2210,3 +2210,5 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-22 in [#1366](https://github.com/DenisSergeevitch/whales2human/pull/1366). No discovery changed. The [coherent donor-history control](theories/failed/buzz-coherent-shifts.md) failed: 1,542 reused decisions, joint 36.998080 → 37.072676 m with latest flag, 188/200 displaced histories at least actual. No progress check moved.*
 
 *Reviewed 2026-12-22 in [#1367](https://github.com/DenisSergeevitch/whales2human/pull/1367). No discovery changed. [Shared sonar](theories/failed/received-run.md) worsened error across possible listeners. The source remains unresolved. Progress unchanged.*
+
+*Reviewed 2026-12-22 in [#1370](https://github.com/DenisSergeevitch/whales2human/pull/1370). No discovery changed. A test with a known maker, first made by @tutaf, narrows [Whose shared clicks?](theories/current/click-maker.md). With 1% of clicks lost the rule is right in 92% of names, and it gives a name to a third whale's clicks in 64% of cases. A name says which of the two tagged whales is likelier. No progress check moves.*
