@@ -892,6 +892,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-21 in [#592](https://github.com/DenisSergeevitch/whales2human/pull/592). No discovery changed. [T-592](theories/failed/timing-links.md) · The roster was small and deliberately selected. Only one unfamiliar pair shared a social unit. No progress check changed.*
 
+*Reviewed 2026-12-22 in [#1157](https://github.com/DenisSergeevitch/whales2human/pull/1157). No discovery changed. The [exploratory G0, G1, G2 and G3 audit](theories/failed/gap-boundaries.md) reuses previously studied recordings. The fitted boundaries depend on model choices and on which clicks people retained.*
+
 *Reviewed 2026-12-21 in [#594](https://github.com/DenisSergeevitch/whales2human/pull/594). No discovery changed. [T-594](theories/failed/extra-peaks.md) · Unmatched peaks may be echoes, other pulses or unmarked sounds. The effect of adding ship noise was never scored. No progress check changed.*
 
 *Reviewed 2026-12-21 in [#596](https://github.com/DenisSergeevitch/whales2human/pull/596). No discovery changed. [T-596 Earlier clocks](theories/failed/early-clocks.md) found 28 missing clocks and small rounding effects. Depth results remained mixed across four dates.*
