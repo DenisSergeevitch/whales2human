@@ -1,0 +1,27 @@
+Bouts with the first tag at the surface (nearest listed call of that tag before the bout and after it, s)
+  sw078c hears sw078a     6173 to    6384 s  listed   0/ 51  last before   5232  next after  14825
+  sw078c hears sw078a     6995 to    7009 s  listed   0/  4  last before   6054  next after  14200
+  sw090a hears sw090b     4732 to    4809 s  listed   0/ 27  last before   2389  next after    311
+  sw090a hears sw090b    14640 to   14656 s  listed   2/  5  last before   1454  next after      4
+  sw090a hears sw090b    14673 to   14673 s  listed   1/  1  last before      3  next after   6671
+  sw090a hears sw090b    29071 to   29071 s  listed   1/  1  last before   7661  next after      9
+  sw090a hears sw090b    33091 to   33128 s  listed   0/  8  last before     11  next after    490
+  sw090b hears sw090a    11736 to   11736 s  listed   1/  1  last before      5  next after   1454
+  sw090b hears sw090a    13199 to   13199 s  listed   1/  1  last before      4  next after      8
+  sw090b hears sw090a    27621 to   27664 s  listed  16/ 19  last before   7661  next after      4
+  sw091a hears sw091b    29411 to   29459 s  listed   0/ 18  last before  14212  next after    inf
+  sw091b hears sw091a    12572 to   12618 s  listed   0/ 21  last before   6524  next after    446
+  sw119b hears sw119a     1690 to    1692 s  listed   1/  2  last before    498  next after      3
+every bout
+  surface  bouts  13  calls  23/159  mean share 0.44  none listed 6  all listed 4
+  under    bouts  35  calls 760/786  mean share 0.95  none listed 1  all listed 20
+  surface minus under, bouts shuffled inside 3 dates: -41 points, one-sided p 0.0009
+bouts of 3 calls or more
+  surface  bouts   8  calls  18/153  mean share 0.16  none listed 6  all listed 0
+  under    bouts  34  calls 760/785  mean share 0.98  none listed 0  all listed 20
+  surface minus under, bouts shuffled inside 2 dates: -76 points, one-sided p 0.0001
+Calls by what the first tag lists around them
+  within  30 s | surface: both sides 17/20, one side 6/15, neither 0/124 | under: both sides 684/703, one side 76/82, neither 0/1 | deep: both sides 19/19, one side 11/11, neither 0/59
+  within  60 s | surface: both sides 17/20, one side 6/18, neither 0/121 | under: both sides 694/715, one side 66/70, neither 0/1 | deep: both sides 23/23, one side 7/7, neither 0/59
+  within 120 s | surface: both sides 17/20, one side 6/18, neither 0/121 | under: both sides 708/729, one side 52/56, neither 0/1 | deep: both sides 23/23, one side 7/7, neither 0/59
+  within 300 s | surface: both sides 17/20, one side 6/18, neither 0/121 | under: both sides 712/733, one side 48/52, neither 0/1 | deep: both sides 23/23, one side 7/7, neither 0/59

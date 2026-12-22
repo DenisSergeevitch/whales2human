@@ -1,0 +1,17 @@
+wearer codas credited to two wearers 109 rows
+before another whale's call: starts 125, tags 17, dates 12
+   M1 turning  +2.8 rank points (-2.3 to +7.8)  p 0.2860   dates above zero 9/12   without sw061b +5.6 p 0.0652
+   M2 effort  -11.2 rank points (-16.2 to -6.2)  p 0.0001   dates above zero 3/12   without sw061b -9.8 p 0.0010
+   M3 depth   +17.6 rank points (+12.5 to +22.7)  p 0.0001   dates above zero 11/12   without sw061b +16.2 p 0.0001
+after another whale's call: starts 125, tags 17, dates 12
+   M1 turning  +3.3 rank points (-1.7 to +8.4)  p 0.1959   dates above zero 7/12   without sw061b +6.3 p 0.0390
+   M2 effort   -7.8 rank points (-12.8 to -2.8)  p 0.0025   dates above zero 4/12   without sw061b -4.3 p 0.1552
+   M3 depth   +18.3 rank points (+13.3 to +23.3)  p 0.0001   dates above zero 11/12   without sw061b +19.3 p 0.0001
+before the wearer's own call: starts 74, tags 20, dates 13
+   M1 turning  +2.1 rank points (-4.5 to +8.6)  p 0.5383   dates above zero 7/13   without sw061b +0.1 p 0.9668
+   M2 effort  -10.0 rank points (-16.6 to -3.5)  p 0.0022   dates above zero 3/13   without sw061b -8.7 p 0.0192
+   M3 depth   +17.7 rank points (+11.1 to +24.2)  p 0.0001   dates above zero 11/13   without sw061b +13.0 p 0.0002
+after the wearer's own call: starts 74, tags 20, dates 13
+   M1 turning +12.3 rank points (+5.7 to +18.8)  p 0.0003   dates above zero 11/13   without sw061b +11.7 p 0.0013
+   M2 effort   +4.5 rank points (-1.9 to +10.9)  p 0.1843   dates above zero 7/13   without sw061b +7.6 p 0.0429
+   M3 depth   +17.0 rank points (+10.5 to +23.6)  p 0.0001   dates above zero 9/13   without sw061b +13.1 p 0.0002
