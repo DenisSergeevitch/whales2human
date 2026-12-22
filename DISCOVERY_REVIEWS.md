@@ -422,3 +422,19 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-21 in [#393](https://github.com/DenisSergeevitch/whales2human/pull/393). No discovery changed. [T-393](theories/failed/bridge.md) missed all three minimum gains at re-entry.*
 
+*Reviewed 2026-12-20 in [#394](https://github.com/DenisSergeevitch/whales2human/pull/394). No discovery changed. The [overdue return](theories/failed/overdue-return.md) revision lost on 20 May and the matched control left little scope to isolate an exact deadline.*
+
+*Reviewed 2026-12-21 in [#395](https://github.com/DenisSergeevitch/whales2human/pull/395). No discovery changed. [T-395](theories/current/role-arrival.md) found the arrival difference going with the role label in one two-tag recording, which is the opposite-wearer check of [#14](https://github.com/DenisSergeevitch/whales2human/pull/14) on a fourth date if role 1 marks the wearer, one pair clearing the allowance for tag motion and no contrast in 37 of 41 recordings. It is an audit of labels on recordings already examined, so the [translation progress bar](AGENTS.md#the-translation-progress-bar) stays where it is.*
+
+*Reviewed 2026-12-20 in [#398](https://github.com/DenisSergeevitch/whales2human/pull/398). No discovery changed. The [first-click forecast](theories/current/first-beat.md) uses previously studied recordings. The timing comparison is exploratory and the acoustic features did not reliably improve forecasts. [W03](discoveries/paired-starts.md) concerns the order of arrivals.*
+
+*Reviewed 2026-12-21 in [#399](https://github.com/DenisSergeevitch/whales2human/pull/399). No discovery changed. [T-399](theories/failed/return-shape.md) lost against repetition on three transfer dates.*
+
+*Reviewed 2026-12-21 in [#404](https://github.com/DenisSergeevitch/whales2human/pull/404). No discovery changed. [T-404](theories/failed/reply-gap-marks.md) found no loud unmarked wearer codas 0–2 s after another whale's coda in the S04 audio, so missing wearer marks do not explain [T-124](https://github.com/DenisSergeevitch/whales2human/pull/124)'s 2018 shortage. The verdict rests on a click-by-click check added after scoring; unmarked faint codas from other whales are not tested here; open PRs #997 and #888 (Arm A) test them.*
+
+*Reviewed 2026-12-20 in [#405](https://github.com/DenisSergeevitch/whales2human/pull/405). No discovery changed. The [warning split](theories/current/warning-expiry.md) concerns the timing of marked returns. Five of six comparable dates have just one upcoming alert and the screened contrast misses the planned size. After [review](https://github.com/DenisSergeevitch/whales2human/pull/405#pullrequestreview-6433133175), both wearer models had greater 250 ms loss than a constant 50% on these six dates.*
+
+*Reviewed 2026-12-21 in [#408](https://github.com/DenisSergeevitch/whales2human/pull/408). No discovery changed. [T-408](theories/failed/pitch-phase.md) raised error for the listener's next tilt. W02 concerns the caller's dive and W03 the order of sounds.*
+
+*Reviewed 2026-12-20 in [#416](https://github.com/DenisSergeevitch/whales2human/pull/416). No discovery changed. [The chorus-join test](theories/current/chorus-join.md) is an evidence gap: only one date had five overlaps between other whales (8/24 wearer starts vs 93/296 after single codas after post hoc review fixes 1–6, below the minimum data, with a negative Brier gain; 3/13 vs 61/180 after fixes 1–5, whose unbounded end for zero-gap codas reversed the sign; 8/25 vs 101/315 after fixes 1–4; 8/25 vs 101/318 after fixes 1–3; first scored 9/26 vs 111/345). The post hoc `--positive-gaps` sensitivity (credited to @vezmenov) gives 8/25 vs 101/314. Post hoc fix 7 stops a skipped shuffle null from satisfying the support gate. It changed no number. The verdict did not change.*
+
