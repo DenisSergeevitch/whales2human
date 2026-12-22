@@ -70,3 +70,77 @@ later half fits, earlier half tests: 28 stretches fitted, 32018 of 401401 clocks
   the other 17: 9 to 17 right, median 15. With no correction 13
   stretches whose answer depends on the clock chosen: 14
   majority over those clocks: 17 right, p 0.0001
+
+$ missed.py clall.txt 0
+  misses 0.0%, tagged whale made them, as planned      : 563 of 919 named (61%), right 99.3%
+  misses 0.0%, tagged whale made them, tolerant        : 567 of 919 named (62%), right 98.6%
+  misses 0.0%, tagged whale made them, tolerant, @tutaf: 561 of 919 named (61%), right 99.3%
+  misses 0.0%, third whale made them, as planned      : 545 of 872 named (62%)
+  misses 0.0%, third whale made them, tolerant        : 553 of 872 named (63%)
+  misses 0.0%, third whale made them, tolerant, @tutaf: 544 of 872 named (62%)
+
+$ missed.py clall.txt 0.005
+  misses 0.5%, tagged whale made them, as planned      : 568 of 914 named (62%), right 96.1%
+  misses 0.5%, tagged whale made them, tolerant        : 548 of 914 named (60%), right 98.2%
+  misses 0.5%, tagged whale made them, tolerant, @tutaf: 541 of 914 named (59%), right 98.9%
+  misses 0.5%, third whale made them, as planned      : 552 of 870 named (63%)
+  misses 0.5%, third whale made them, tolerant        : 538 of 870 named (62%)
+  misses 0.5%, third whale made them, tolerant, @tutaf: 526 of 870 named (60%)
+
+$ missed.py clall.txt 0.01
+  misses 1.0%, tagged whale made them, as planned      : 578 of 911 named (63%), right 91.9%
+  misses 1.0%, tagged whale made them, tolerant        : 520 of 911 named (57%), right 98.1%
+  misses 1.0%, tagged whale made them, tolerant, @tutaf: 514 of 911 named (56%), right 98.8%
+  misses 1.0%, third whale made them, as planned      : 557 of 870 named (64%)
+  misses 1.0%, third whale made them, tolerant        : 514 of 870 named (59%)
+  misses 1.0%, third whale made them, tolerant, @tutaf: 499 of 870 named (57%)
+
+$ missed.py clall.txt real
+  tolerant on sw19_241a/b: 40 of 50 named, heard first in 100.0%, p 0.0001
+  sw14_119a b: 1 shared stretches, maker not told
+  sw15_061b c: 2 shared stretches, maker b, b
+  sw15_078c d: 1 shared stretches, maker not told
+  sw15_090a b: 3 shared stretches, maker a, b, b
+  sw15_091a b: 3 shared stretches, maker a, b, a
+  sw18_140a b: 1 shared stretches, maker not told
+  sw21_215a b: 1 shared stretches, maker not told
+  sw14_119a  own 0  other's 0  unnamed 1
+  sw14_119b  own 0  other's 0  unnamed 1
+  sw15_061b  own 2  other's 0  unnamed 0
+  sw15_061c  own 0  other's 1  unnamed 0
+  sw15_078c  own 0  other's 0  unnamed 1
+  sw15_078d  own 0  other's 0  unnamed 1
+  sw15_090a  own 1  other's 2  unnamed 0
+  sw15_090b  own 1  other's 1  unnamed 0
+  sw15_091a  own 1  other's 1  unnamed 1
+  sw15_091b  own 1  other's 1  unnamed 1
+  sw18_140a  own 0  other's 0  unnamed 1
+  sw18_140b  own 0  other's 0  unnamed 1
+  sw19_241a  own 0  other's 4  unnamed 6
+  sw19_241b  own 2  other's 1  unnamed 1
+  close pairs: own 6, other's 6, unnamed 8
+  Norway: own 2, other's 5, unnamed 7
+  tolerant, @tutaf on sw19_241a/b: 40 of 50 named, heard first in 100.0%, p 0.0001
+  sw14_119a b: 1 shared stretches, maker not told
+  sw15_061b c: 2 shared stretches, maker b, b
+  sw15_078c d: 1 shared stretches, maker not told
+  sw15_090a b: 3 shared stretches, maker a, b, b
+  sw15_091a b: 3 shared stretches, maker a, not told, a
+  sw18_140a b: 1 shared stretches, maker not told
+  sw21_215a b: 1 shared stretches, maker not told
+  sw14_119a  own 0  other's 0  unnamed 1
+  sw14_119b  own 0  other's 0  unnamed 1
+  sw15_061b  own 2  other's 0  unnamed 0
+  sw15_061c  own 0  other's 1  unnamed 0
+  sw15_078c  own 0  other's 0  unnamed 1
+  sw15_078d  own 0  other's 0  unnamed 1
+  sw15_090a  own 1  other's 2  unnamed 0
+  sw15_090b  own 1  other's 1  unnamed 0
+  sw15_091a  own 1  other's 0  unnamed 2
+  sw15_091b  own 0  other's 1  unnamed 2
+  sw18_140a  own 0  other's 0  unnamed 1
+  sw18_140b  own 0  other's 0  unnamed 1
+  sw19_241a  own 0  other's 4  unnamed 6
+  sw19_241b  own 2  other's 1  unnamed 1
+  close pairs: own 5, other's 5, unnamed 10
+  Norway: own 2, other's 5, unnamed 7

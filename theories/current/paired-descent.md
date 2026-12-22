@@ -76,6 +76,10 @@ dates or training fits enter the test.
 | 2015-03-31 · 090a/b | 188 | 24/24 | 4/48 | — | 0/4 |
 | Total runs / openings | 273 | 24/25 | 4/72 | 0/1 | 0/5 |
 
+A [source-label audit](paired-descent-sources.md) found the same sole
+wearer credit for all six forecasts in the S19A annotation export.
+Both exports reuse the same recordings.
+
 The only eligible fast prediction, rows **1350/1501**, was a false alarm.
 [PR #2](https://github.com/DenisSergeevitch/whales2human/pull/2) examined
 [the same opening on 19 March](https://github.com/astandrik/whales2human/blob/911282e4b4a132d8d80845d9e12f89f3ae1a86d7/theories/current/one-minute-departure.md#a-fast-opening-on-two-tags).

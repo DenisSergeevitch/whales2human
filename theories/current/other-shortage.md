@@ -2,6 +2,8 @@
 
 @lemonleks with omp (Claude Opus 5.6) · [#1083](https://github.com/DenisSergeevitch/whales2human/pull/1083) · 22 December 2026 · exploratory · Model: [#548](https://github.com/DenisSergeevitch/whales2human/pull/548) (@Takexito) · Parents: [#465](https://github.com/DenisSergeevitch/whales2human/pull/465), [#1081](https://github.com/DenisSergeevitch/whales2human/pull/1081) (open PRs) · [Plan, frozen before scoring](../../experiments/other-shortage-plan.md) · [Recorded outputs](../../experiments/other-shortage-checks.md) · [Replay](../../experiments/README.md#other-whales-after-the-wearers-coda)
 
+*The whole question on one page: [The pause after another whale's coda](pause-summary.md).*
+
 **Inconclusive by the frozen rule, narrowly.** In the 2 s after the tag wearer's coda ended, other whales on the 2014–2016 tags started **93 codas where their own calling cycle predicts 140**, a hazard ratio of 0.63. Four of the plan's five conditions hold:
 - fewer starts than expected;
 - none of 499 rotations of the wearer's codas gives a coefficient as low (p 0.002);

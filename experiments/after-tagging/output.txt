@@ -1,0 +1,34 @@
+$ after_tagging.py S06
+from hour 3 on: 6 joint departures, by chance 0.80, p 0.0009
+first 3 hours:  6 joint departures, by chance 0.58, p 0.0002
+-> joint departures outlast the first three hours
+
+$ checks.py S06
+  from hour 3, as planned             6 joint, by chance 0.80, p 0.0008
+  from hour 2                         8 joint, by chance 1.04, p 0.0004
+  from hour 4                         5 joint, by chance 0.63, p 0.0030
+  from hour 5                         4 joint, by chance 0.46, p 0.0078
+  from hour 6                         2 joint, by chance 0.29, p 0.0416
+  within 10 s                         5 joint, by chance 0.13, p 0.0002
+  within 30 s                         6 joint, by chance 0.40, p 0.0002
+  within 120 s                        6 joint, by chance 1.61, p 0.0116
+  surface at 5 m                      6 joint, by chance 0.80, p 0.0008
+  surface at 25 m                     6 joint, by chance 0.81, p 0.0008
+  slides up to 20 min                 6 joint, by chance 0.89, p 0.0028
+  slides up to 60 min                 6 joint, by chance 0.76, p 0.0008
+  without sw14_119                    6 joint, by chance 0.62, p 0.0008
+  without sw15_061                    4 joint, by chance 0.73, p 0.0154
+  without sw15_078                    6 joint, by chance 0.61, p 0.0004
+  without sw15_090                    3 joint, by chance 0.69, p 0.0310
+  without sw15_091                    5 joint, by chance 0.61, p 0.0026
+  without sw16_133                    6 joint, by chance 0.75, p 0.0012
+joint departures, hours after the later tagging: sw14_119ab 0.7, sw15_061bc 0.1, sw15_061bc 2.0, sw15_061bc 4.2, sw15_061bc 5.1, sw15_090ab 1.2, sw15_090ab 5.5, sw15_090ab 7.9, sw15_090ab 8.9, sw15_091ab 1.6, sw15_091ab 2.6, sw15_091ab 3.6
+share of departures that are joint: before hour 3 6 of 21, after 6 of 37
+early minus late share +0.12, joint marks shuffled within pairs: p two-sided 0.711
+both up beyond their shares, min per joint hour, whole record  +3.51, by chance +0.15 (-1.26 to +2.02), p high 0.001
+both up beyond their shares, min per joint hour, first 3 hours +3.53, by chance +0.09 (-1.94 to +2.24), p high 0.001
+both up beyond their shares, min per joint hour, from hour 3   +3.37, by chance +0.21 (-1.38 to +2.33), p high 0.005
+
+$ recount.py S06
+hours 3 to 99: 6 joint, by chance 0.79, p 0.0004
+hours 0 to 3: 6 joint, by chance 0.56, p 0.0004
