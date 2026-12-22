@@ -30,6 +30,8 @@ The [review index](dive-windows.md) compares 10 m and 30 m crossings on the same
 
 [T01 pitch cycles](../failed/pitch-cycles.md) tested ongoing movement. A fast opening failed to predict more regular pitch in a ten-second window. The separate date had no eligible fast opening.
 
+In the [five-click order test](../failed/depth-order.md), knowing which half of the opening was quicker worsened five-second depth forecasts relative to movement and the same sorted gaps. Both models gave the same up or down prediction in all 371 cases. Most movement was already underway. Seek comparable openings before a new tilt on independently identified pairs.
+
 ## Proposed test
 
 - Find independently identifiable callers and listeners with synchronized clocks and movement records. Document the uncertainty in role and propagation time. Use an existing observational recording.

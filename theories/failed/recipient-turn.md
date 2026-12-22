@@ -191,3 +191,5 @@ wearer's ongoing angular velocity, with the same check before arrival.
 [Log](../../LOG.md#contributions) · [PR #13](https://github.com/DenisSergeevitch/whales2human/pull/13)
 
 [T-835](../current/previous-cue.md) found that only 9 of the 207 forecasts with an incoming opening in the previous 10 s had a different tempo from it, against about 51 under the original shifts. With so few disagreements, the comparison with the preceding tempo is limited, and the failure above stands. A pass could not have credited the current call rather than a persistent acoustic state ([PR #835](https://github.com/DenisSergeevitch/whales2human/pull/835)).
+
+[T-891](../current/injected-response.md) calibrated this design by injecting synthetic turns after every slow opening. It passed in 0 of 200 replicates up to 20° injected (+10.8° realized, above the median natural 10 s turn) and in all 200 at 40°. The 1° saving was the binding criterion. This failure therefore does not rule out turning responses of up to 10–20°.

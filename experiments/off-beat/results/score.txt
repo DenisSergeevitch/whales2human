@@ -1,0 +1,58 @@
+gate: intervals 1002, starts 959, heard 262, expected 135.90, HR 2.5381
+caller onsets: on-beat 783, off-beat 692, no beat 878
+
+cue             starts  expected  O/E
+heard on           97     48.90  1.98
+heard off          91     49.15  1.85
+heard none         78     41.11  1.90
+unheard on        108     68.86  1.57
+unheard off        73     67.04  1.09
+unheard none       92     68.87  1.34
+
+model coefficients: heard on +0.8975, heard off +0.8990, heard none +0.9608, unheard on +0.6155, unheard off +0.3179, unheard none +0.5128, other end 2 s -0.2114, other ends 60 s -0.3157, other onsets 60 s +0.3196, own ends 60 s -0.3079, due +0.8433, no own period +0.1474, beat +0.1818
+heard off                      2.457 (1.752-3.447)
+unheard off                    1.374 (0.908-2.081)
+R = heard off / unheard off    1.788 (1.382-2.314)
+heard on                       2.453 (1.710-3.519)
+unheard on                     1.850 (0.977-3.506)
+heard on / heard off           0.998 (0.828-1.205)
+heard none                     2.614 (2.022-3.378)
+unheard none                   1.670 (1.030-2.707)
+beat                           1.199 (1.048-1.373)
+due                            2.324 (1.257-4.297)
+
+rotations 499: p heard off 0.002 (null HR 1.07), p R 0.010 (null R 1.00), p beat 0.048
+
+READING: follows the sound, masking open
+
+held-out gain per start, all heard cues +0.05280, off-beat cue alone +0.01761
+date        starts  off O     E  gain all  gain off  HR off without date  R without date
+2014-04-16     73      7   1.73  +0.07405  +0.04183         2.30               1.74
+2014-04-24     23      0   0.74  -0.04116  -0.02474         2.49               1.80
+2014-04-29      2      0   0.00  -0.00672  -0.00398         2.46               1.79
+2015-03-02    378     47  23.70  +0.06378  +0.02348         2.85               1.70
+2015-03-19     60      3   4.01  +0.01203  -0.02197         2.56               1.84
+2015-03-26    184     13   9.11  +0.02709  +0.00261         2.56               1.99
+2015-03-31     59      3   1.69  +0.00929  +0.01171         2.43               1.78
+2015-04-01     21      6   2.98  +0.18205  +0.07689         2.40               1.74
+2015-04-07     13      2   0.30  +0.12135  +0.09849         2.40               1.75
+2015-04-10     67      3   1.14  +0.05705  +0.01145         2.43               1.76
+2016-04-12     40      3   0.74  +0.07741  +0.03217         2.38               1.84
+2016-04-24      6      0   0.00  +0.04951  +0.00487         2.46               1.79
+2016-05-12     18      1   0.19  +0.04392  +0.03322         2.43               1.78
+2016-05-13     15      3   2.81  +0.16125  +0.00737         2.47               1.75
+
+Attempts to break it
+as frozen                          starts   959 | heard off  91/ 49.15 HR 2.46 (1.75-3.45) | unheard off  73/ 67.04 HR 1.37 (0.91-2.08) | R 1.79 (1.38-2.31) | on/off 1.00 (0.83-1.20)
+tolerance 0.3 s                    starts   959 | heard off 114/ 61.75 HR 2.44 (1.68-3.55) | unheard off 109/ 89.15 HR 1.58 (0.98-2.56) | R 1.54 (1.13-2.10) | on/off 1.08 (0.83-1.41)
+tolerance 0.75 s                   starts   959 | heard off  68/ 34.67 HR 2.61 (1.67-4.08) | unheard off  54/ 44.08 HR 1.60 (1.08-2.37) | R 1.63 (1.21-2.21) | on/off 0.87 (0.69-1.09)
+tolerance 1.0 s                    starts   959 | heard off  55/ 27.95 HR 2.53 (1.46-4.36) | unheard off  38/ 33.61 HR 1.52 (0.81-2.86) | R 1.66 (1.29-2.13) | on/off 0.96 (0.71-1.31)
+windows 0.2-1 s                    starts   959 | heard off  65/ 35.81 HR 2.06 (1.79-2.38) | unheard off  49/ 52.50 HR 0.96 (0.69-1.33) | R 2.16 (1.52-3.07) | on/off 0.93 (0.76-1.13)
+pulse interval unlike wearer       starts   959 | heard off  63/ 36.31 HR 1.93 (1.12-3.32) | unheard off  38/ 42.83 HR 0.87 (0.72-1.06) | R 2.21 (1.16-4.21) | on/off 0.83 (0.70-0.99)
+no click shared with wearer        starts   959 | heard off  78/ 46.79 HR 1.97 (1.57-2.46) | unheard off  59/ 60.69 HR 1.06 (0.79-1.42) | R 1.85 (1.31-2.61) | on/off 0.89 (0.63-1.26)
+without sw061b                     starts   581 | heard off  44/ 25.44 HR 2.85 (1.44-5.61) | unheard off  45/ 37.82 HR 1.67 (1.32-2.11) | R 1.70 (0.95-3.07) | on/off 1.03 (0.54-1.95)
+without wearer 5151 (3 tags)       starts   722 | heard off  74/ 35.16 HR 2.77 (0.76-10.08) | unheard off  54/ 51.63 HR 1.30 (0.69-2.46) | R 2.13 (1.07-4.25) | on/off 0.89 (0.45-1.77)
+without wearer 5759 (2 tags)       starts   929 | heard off  84/ 46.73 HR 2.34 (1.82-3.02) | unheard off  72/ 64.86 HR 1.38 (0.91-2.10) | R 1.70 (1.27-2.28) | on/off 1.04 (0.82-1.32)
+without wearer 5981 (2 tags)       starts   924 | heard off  88/ 45.95 HR 2.48 (1.73-3.55) | unheard off  68/ 62.48 HR 1.38 (0.91-2.09) | R 1.80 (1.37-2.36) | on/off 0.97 (0.81-1.17)
+without wearer 5987 (2 tags)       starts   918 | heard off  90/ 48.22 HR 2.46 (1.73-3.49) | unheard off  70/ 64.21 HR 1.37 (0.90-2.10) | R 1.79 (1.39-2.31) | on/off 0.98 (0.81-1.19)
+roles swapped                      starts  1637 | heard off  85/ 46.98 HR 2.30 (1.43-3.70) | unheard off  69/ 64.23 HR 1.35 (1.01-1.79) | R 1.71 (1.17-2.49) | on/off 1.09 (0.82-1.43)

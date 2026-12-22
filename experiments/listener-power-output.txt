@@ -1,0 +1,32 @@
+
+quarter-step
+  w=0    gain=   -5.895 ms  all conditions=fail  n=282 tail=0.992
+  w=0.1  gain=   -1.655 ms  all conditions=fail  n=283 tail=0.844
+  w=0.25 gain=   +4.481 ms  all conditions=fail  n=284 tail=0.055
+  w=0.5  gain=   +8.325 ms  all conditions=PASS  n=284 tail=0.008
+  w=0.75 gain=  +10.353 ms  all conditions=PASS  n=285 tail=0.008
+  w=1    gain=  +11.798 ms  all conditions=PASS  n=283 tail=0.008
+
+gap-change
+  w=0    gain=   -3.615 ms  all conditions=fail  n=71
+  w=0.1  gain=   +0.257 ms  all conditions=fail  n=71
+  w=0.25 gain=   +6.094 ms  all conditions=PASS  n=71
+  w=0.5  gain=  +11.230 ms  all conditions=PASS  n=71
+  w=0.75 gain=  +13.418 ms  all conditions=PASS  n=71
+  w=1    gain=  +14.890 ms  all conditions=PASS  n=71
+
+partner-shape
+  w=0    gain=   -0.001994  all conditions=fail  n=98 relative=-0.020
+  w=0.1  gain=   +0.000787  all conditions=fail  n=98 relative=+0.008
+  w=0.25 gain=   +0.009591  all conditions=PASS  n=98 relative=+0.087
+  w=0.5  gain=   +0.027065  all conditions=PASS  n=98 relative=+0.210
+  w=0.75 gain=   +0.045389  all conditions=PASS  n=98 relative=+0.304
+  w=1    gain=   +0.066632  all conditions=PASS  n=98 relative=+0.388
+
+third-gap
+  w=0    gain=   -0.576 ms  all conditions=fail  updates=212 base=26.572 cue=27.148
+  w=0.1  gain=   +0.730 ms  all conditions=fail  updates=212 base=27.427 cue=26.697
+  w=0.25 gain=   +2.931 ms  all conditions=fail  updates=212 base=28.929 cue=25.998
+  w=0.5  gain=   +4.458 ms  all conditions=PASS  updates=212 base=32.289 cue=27.830
+  w=0.75 gain=   +5.066 ms  all conditions=PASS  updates=212 base=35.917 cue=30.850
+  w=1    gain=   +5.180 ms  all conditions=PASS  updates=211 base=39.462 cue=34.282
