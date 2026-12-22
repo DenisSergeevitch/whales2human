@@ -380,4 +380,14 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-20 in [#329](https://github.com/DenisSergeevitch/whales2human/pull/329). No discovery changed. [Regional gap order](theories/failed/dialect-turn.md) raised error for a second whale's turning. W03 concerns arrival order and W04 concerns call length.*
 
+*Reviewed 2026-12-20 in [#330](https://github.com/DenisSergeevitch/whales2human/pull/330). No discovery changed. [T-330](theories/failed/end-decoys.md) finds three disjoint wins and leaves the T-246 question open.*
+
+*Reviewed 2026-12-20 in [#337](https://github.com/DenisSergeevitch/whales2human/pull/337). No discovery changed. [T-337](theories/failed/stage-lull.md) failed to predict extra quieting in young recipients. [W04](discoveries/fourth-click.md) concerns how long the caller continues.*
+
+*Reviewed 2026-12-20 in [#338](https://github.com/DenisSergeevitch/whales2human/pull/338). No discovery changed. [Predicting the interior clicks](theories/current/within-rhythm.md) missed the early rotation criterion. W03 concerns when the second voice starts.*
+
+*Reviewed 2026-12-20 in [#341](https://github.com/DenisSergeevitch/whales2human/pull/341) by @ildarshidullin-png. No discovery changed. [T-341](theories/current/paired-turn-cue.md) · The matched turns lack an accelerated comparison and leave the timing evidence in W03 unchanged.*
+
+*Reviewed 2026-12-20 in [#343](https://github.com/DenisSergeevitch/whales2human/pull/343). No discovery changed. In [T-343](theories/failed/identified-floor.md) both directions failed development and passed confirmation. A post-hoc audit traces the later-date gains, and T-255's, to a baseline that treated unseen listener history as 60 s of silence.*
+
 *Reviewed 2026-12-20 in [#345](https://github.com/DenisSergeevitch/whales2human/pull/345), author @antonakulov. No discovery changed. The [S58B vowel depth and S82R URN audit](theories/current/ship-noise-vowel-audit.md) documents a depth transition of a/i vowels strictly within 1+1+3 across both development dates (169/446 shallow to 164/171 deep, p = 5.52e-45), already-scored later dates (0/30 to 24/26, p = 7.46e-14), and excluding sw061b (166/352 to 65/71, p = 3.70e-13; 78.4% pooled / 83.4% equal-date 12-date LODO CV accuracy), severe depth/speed confounding of S82R URN labels (82.7 vs 15.9 m; 1.077 vs 0.253 m/s), 51 BOTH_1 vs 50 distinct cross-tag URN splits, and 1-hour TagOnTime offsets on sw078a/c and sw090a/b.*
