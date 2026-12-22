@@ -66,6 +66,8 @@ The two trips the sound won against the 0.9 m/s movement rule had descent speeds
 
 [Plan](../experiments/w02-later-plan.md) · [replay](../experiments/README.md#w02-on-the-later-dates) · @aklto · [#876](https://github.com/DenisSergeevitch/whales2human/pull/876).
 
+The [record-end check](dive-right-edge.md) found no additional annotated wearer forecasts after dropping the fixed 1,205-second follow-up gate on the development tags.
+
 ## How we read the tag
 
 - Use the development dates and usable tag-wearer assignments with at least five clicks. Exclude ambiguous duplicate assignments and conflicting click times. An excursion runs between sustained visits to the shallow band. Require at least 20 minutes plus five seconds of future coverage.

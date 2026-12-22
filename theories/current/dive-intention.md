@@ -57,6 +57,11 @@ downward speed at the fourth start.
 
 In the [five-click order test](../failed/depth-order.md), knowing which half of the opening was quicker worsened five-second depth forecasts relative to movement and the same sorted gaps. Both models gave the same up or down prediction in all 371 cases. Most movement was already underway. Seek comparable openings before a new tilt on independently identified pairs.
 
+The [vertical braking forecast](../failed/vertical-braking.md) fixed direction
+before the opening and tested slower travel during the ongoing rise or descent.
+Opening speed increased forecast error on both reused date panels. Compare the
+next rule with the recipient's speed and the sender's own motion on synchronized tags.
+
 ## Proposed test
 
 - Find independently identifiable callers and listeners with synchronized clocks and movement records. Document the uncertainty in role and propagation time. Use an existing observational recording.
