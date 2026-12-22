@@ -9235,6 +9235,16 @@ The [prefix lookup](waveforms-report.md#can-a-lookup-copy-the-next-100-ms) recov
 
 The CSV assigns files to 1,029 groups including 708 singletons. Keep each group together when splitting data. These groups cannot establish the number of independent encounters. The second search should report 599 overlapping pairs touching 793 files. For all four tests and individual pulse choices use `python3 -I experiments/waveforms.py "$D" --details`.
 
+## T-1245 · Linked changes
+
+[Question and input links](../theories/current/linked-changes.md) · [Plan](linked-changes-plan.md) · [Date scores](linked-changes-dates.csv) · S19A, S06. Python 3.13 with NumPy 2.3.5.
+
+```sh
+python3 -I experiments/linked-changes.py /path/to/retagged.csv
+```
+
+7 joint changes against 2.21 rotated, 3 persistent against 0.21. Excess on only 4 and 3 of 13 dates.
+
 ## Previous openings
 
 [T-92](../theories/failed/context.md) · @weals-theater with OpenAI Codex · [#92](https://github.com/DenisSergeevitch/whales2human/pull/92) · [Plan](context-plan.md)
