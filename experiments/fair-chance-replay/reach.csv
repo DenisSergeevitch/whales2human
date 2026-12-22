@@ -1,0 +1,18 @@
+page,plausible,found_80,published,replayed,any_cue,share,this_cue,any_verdict,this_verdict,basis
+before-both,0.0154782,0.00142018,1107 .171980 .171999,1107 0.17198 0.171999,0.171029,0.09,0.127949,keeps,keeps,script
+echo-pace,0.000901584,8.86631e-05,,,,,,keeps,cannot tell,by form: a measured cue with a fitted weight can carry the outcome itself
+final-slowdown,0.0130149,0.00187739,1646 -0.00118,1646 -0.00118425,0.144538,0.09,0.128245,keeps,keeps,script
+depth-order,0.013869,0.00383796,349 .15410 .15458,349 0.154102 0.154585,0.146772,0.09,0.0663157,keeps,keeps,script
+buzz-clustering,0.0481694,0.00105045,,,,,,cannot tell,cannot tell,published numbers allow up to 0.078
+gap-shrink,1.87118,0.0173542,,,,,,cannot tell,cannot tell,yes/no cue with a fitted weight; the page gives no spread of the misses
+pitch-delay,0.3,0.225982,213 .350118 .349820,213 0.350118 0.34982,0.11267,2.66,0.0621299,no room,no room,script; delay on in every scored case; a planted 300 ms delay gains 0.0581
+dialect-clock,67.068,27.0068,147 1341.36 1351.23,147 1341.36 1351.23,295.371,0.23,20.4339,keeps,no room,script; cue between 71 and 622 ms
+count-order,0.07,0.0687188,582 0.5754 0.5981,582 0.575387 0.598096,0.394808,0.18,0.182772,keeps,keeps,script
+speedup-invites,0.0136314,0.00136854,1307 -0.00024,1307 -0.000243937,0.151435,0.09,0.105632,keeps,keeps,script
+fixed-roles,0.2361,0.0907174,285 107 134.581,285 107 134.581,0.527785,0.45,0.264627,keeps,keeps,script; the best labels are found by search
+calling-listener,0.000256401,0.000187685,1037 188 .0028489 .0028438,1037 188 0.00284894 0.00284378,0.00158354,0.16,7.48215e-05,keeps,no room,script; cue on in every scored case; any size of shift per date 0.000760
+gulf-ascent,0.0082773,0.00480982,,,,,,cannot tell,cannot tell,published numbers allow 0.0000 to 0.0100
+fourth-budget,0.1,0.028375,56 26 28,56 26 28,0.0714286,1.40,0.0714286,no room,no room,script; both readings are the same
+turns-motion,0.0054948,0.00158056,1360 .109896 .110748,1360 0.109896 0.110748,0.0572379,0.10,0.0314543,keeps,keeps,script
+count-direction,0.013473,0.0114041,149 -0.00532,149 -0.00532157,0.143979,0.09,0.111356,keeps,keeps,script
+turn-length,0.0099477,0.00103384,686 -0.00077,686 -0.00076939,0.0988764,0.10,0.0621107,keeps,keeps,script

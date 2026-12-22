@@ -124,7 +124,7 @@ Side by side with the parent:
 | Starts / cue events (O) | 959 / 262 | 248 / 53 |
 | O/E_own | 1.93 | 1.88 |
 | O/E_rot | 1.71 | 1.65 |
-| HR | 2.54 (jackknife 2.24–2.87) | 2.10 (profile 1.51–2.89) |
+| HR | 2.54 (jackknife 2.24–2.87, [too narrow](wearer-join-interval.md); sensitivity range 2.06–3.13) | 2.10 (profile 1.51–2.89) |
 | Held-out gain | +0.065 | +0.027 |
 | Excess within 0.2 s | yes (2.13) | no (1.02) |
 
