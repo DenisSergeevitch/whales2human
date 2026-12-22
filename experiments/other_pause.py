@@ -41,15 +41,19 @@ class Mark:
 
 
 def norm_date(d):
-        # Dates look like 'DD-MM-YYYY'. Some have a non-Latin placeholder
-    # (Hebrew letters) in the day or month slot meaning the day is unknown.
+    # Dates look like 'DD-MM-YYYY'. The month may be written with a Hebrew
+    # month name: מרץ = 03 (March), מאי = 05 (May). Those dates are known.
+    # Day and year are always numeric in the pinned file.
+    HEBREW_MONTHS = {"מרץ": "03", "מאי": "05"}
     parts = d.split("-")
     if len(parts) != 3:
         return None, False
     day, mon, yr = parts
+    if mon in HEBREW_MONTHS:
+        mon = HEBREW_MONTHS[mon]
     def num(s):
         return s.isascii() and s.isdigit()
-    known = num(day) and num(mon)
+    known = num(day) and num(mon) and num(yr)
     key = (day if num(day) else "UU") + "-" + (mon if num(mon) else "UU") + "-" + yr
     return key, known
 
@@ -68,14 +72,19 @@ def build(raw):
             dur = float(r["Duration"])
         except (ValueError, TypeError):
             continue
+        # Role comes from Whale only: Whale == 1 is the tag wearer (role 1);
+        # every Whale >= 2 is merged into the other role (role 0). Focal is
+        # not required: it is blank on 157 rows (all Whale >= 2), and where
+        # present Focal == 1.0 iff Whale == 1.
         try:
-            focal = float(r["Focal"])
+            whale = int(r.get("Whale"))
         except (ValueError, TypeError):
             continue
-        role = int(r["Whale"]) if r.get("Whale") in ("0", "1") else None
-        if role is None:
-            role = 1 if focal == 1.0 else (0 if focal == 0.0 else None)
-        if role is None:
+        if whale == 1:
+            role = 1
+        elif whale >= 2:
+            role = 0
+        else:
             continue
         ics = []
         for k in range(1, n):  # n clicks -> n-1 inter-click intervals
@@ -88,7 +97,6 @@ def build(raw):
         ok = (
             n >= 2
             and n <= 41
-            and focal in (0.0, 1.0)
             and len(ics) >= 1
             and all(x > 0 for x in ics)
             and abs(sum(ics) - dur) <= 1e-3
@@ -350,17 +358,9 @@ def perm_control(rows, by_day, label):
         train = [r for r in rows if r["day"] != d]
         if len(train) < 2:
             continue
-        # assign permuted O to each row
-        perm_rows = []
-        for r in train:
-            pool = strata.get((r["day"], r["count"]), [r])
-            o = pool[rng.randrange(len(pool))]["o_pause"]
-            perm_rows.append(dict(r, o_pause=o))
-        for r in test:
-            pool = strata.get((r["day"], r["count"]), [r])
-            o = pool[rng.randrange(len(pool))]["o_pause"]
-            perm_rows.append(dict(r, o_pause=o, _test=True))
-        # Actually simpler: keep train/test split, just swap O values
+        # Permuted O: draw from rows of the same (day, count) stratum, seed
+        # 20261222, so the marginal distribution of O and the focal history
+        # are preserved while the specific pairing is broken.
         train_perm = []
         test_perm = []
         for r in train:

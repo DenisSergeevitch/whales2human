@@ -31,12 +31,16 @@ def isnum(s):
 
 
 def daykey(d):
+    # Month may be a Hebrew name: מרץ = 03, מאי = 05. Those dates are known.
+    HEBREW_MONTHS = {"מרץ": "03", "מאי": "05"}
     p = d.split("-")
     if len(p) != 3:
         return "?", False
     dd, mm, yy = p
+    if mm in HEBREW_MONTHS:
+        mm = HEBREW_MONTHS[mm]
     return (dd if isnum(dd) else "UU") + "-" + (mm if isnum(mm) else "UU") + "-" + yy, \
-        (isnum(dd) and isnum(mm))
+        (isnum(dd) and isnum(mm) and isnum(yy))
 
 
 def parse_mark(r, idx):
@@ -44,18 +48,19 @@ def parse_mark(r, idx):
     try:
         n = int(r["nClicks"])
         dur = float(r["Duration"])
-        focal = float(r["Focal"])
         start = float(r["TsTo"])
+        whale = int(r["Whale"])
     except (ValueError, TypeError, KeyError):
         return None
-    role = None
-    if r.get("Whale") in ("0", "1"):
-        role = int(r["Whale"])
-    elif focal == 1.0:
+    # Role from Whale only: 1 = tag wearer, >= 2 merged into the other role.
+    # Focal is not required (blank on 157 rows, all Whale >= 2).
+    if whale == 1:
         role = 1
-    elif focal == 0.0:
+    elif whale >= 2:
         role = 0
-    if role is None or focal not in (0.0, 1.0) or not (2 <= n <= 41):
+    else:
+        return None
+    if not (2 <= n <= 41):
         return None
     ics = []
     for k in range(1, n):

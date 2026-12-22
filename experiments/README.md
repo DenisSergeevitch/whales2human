@@ -37162,7 +37162,7 @@ python3 -I experiments/other_pause.py <retagged.csv>
 python3 -I experiments/other_pause_check.py <retagged.csv>
 ```
 
-Expect 2,092 parent starts, 1,912 primary starts, 1,477 on known dates and 926 switches. The date-mean Brier gain of B+O over B is **-0.000721**, positive on 6 of 13 dates, with delete-one minimum -0.000829. The verdict is **FAIL**: the permuted control beats or matches the actual pairing. The [results page](../theories/failed/other-role-pause.md) gives the per-date table and limits.
+Expect 2,092 parent starts, 1,912 primary starts on 14 known dates and 1,198 switches. The date-mean Brier gain of B+O over B is **-0.000381**, positive on 7 of 14 dates, with delete-one minimum -0.000444. The verdict is **FAIL**: the permuted control beats or matches the actual pairing. The [results page](../theories/failed/other-role-pause.md) gives the per-date table and limits.
 
 ## Peak placement
 
