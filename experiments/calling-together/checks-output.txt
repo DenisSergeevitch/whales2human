@@ -1,0 +1,28 @@
+1. codas falling evenly in time, one rate for all: joint stays with a coda, expected 6.2, seen 8, p 0.114
+   if length did not matter: expected 4.0, p 0.0015
+   dates with both kinds of ending: 4, with 18 stays, joint 10
+   sw14_119: joint 1 of 1 with a coda, apart 0 of 3
+   sw15_061: joint 2 of 3 with a coda, apart 1 of 1
+   sw15_078: joint 0 of 0 with a coda, apart 0 of 7
+   sw15_090: joint 4 of 4 with a coda, apart 0 of 2
+   sw15_091: joint 1 of 2 with a coda, apart 1 of 2
+2. codas from both tags pooled need both tags: joint departures by offset error on the new dates
+   sw14_106: departures within 60 s at the clock used 0, an hour earlier 0, an hour later 0, any offset within 2 h: mean 0.08, most 1
+   sw14_114: departures within 60 s at the clock used 0, an hour earlier 0, an hour later 0, any offset within 2 h: mean 0.15, most 2
+   sw15_100: departures within 60 s at the clock used 0, an hour earlier 0, an hour later 0, any offset within 2 h: mean 0.03, most 1
+   sw16_133: departures within 60 s at the clock used 1, an hour earlier 0, an hour later 1, any offset within 2 h: mean 0.14, most 2
+3. listed codas on the new dates, whole records
+   sw14_106: a 105 codas, 0 of 5 own rests hold one, b 68 codas, 1 of 7 own rests hold one
+   sw14_114: a 1 codas, 0 of 5 own rests hold one, b 50 codas, 1 of 7 own rests hold one
+   sw15_100: a 47 codas, 1 of 2 own rests hold one, b 173 codas, 1 of 7 own rests hold one
+   sw16_133: a 52 codas, 1 of 7 own rests hold one, b 157 codas, 0 of 5 own rests hold one
+4. definitions: together within, surface line -> joint with a coda, apart with a coda, equal time difference and p
+      5 m,   30 s: 8 of 10, 2 of 15, +0.233, p 0.186
+      5 m,   60 s: 8 of 10, 2 of 15, +0.233, p 0.186
+      5 m,  120 s: 8 of 10, 2 of 15, +0.233, p 0.186
+     10 m,   30 s: 8 of 10, 2 of 15, +0.233, p 0.186
+     10 m,   60 s: 8 of 10, 2 of 15, +0.233, p 0.186
+     10 m,  120 s: 8 of 10, 2 of 15, +0.233, p 0.186
+     25 m,   30 s: 9 of 10, 2 of 15, +0.233, p 0.129
+     25 m,   60 s: 9 of 10, 2 of 15, +0.233, p 0.129
+     25 m,  120 s: 9 of 10, 2 of 15, +0.233, p 0.129
