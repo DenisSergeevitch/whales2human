@@ -1405,6 +1405,8 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-22 | @Danikanik · [#1546](https://github.com/DenisSergeevitch/whales2human/pull/1546) | [Joint departures after tagging](theories/current/after-tagging.md) | Reuse [S06](#s06-depth-and-posture) v2 p and fs of 13 tags (119a/b, 061b/c, 078a/b/c, 090a/b, 091a/b, 133a/b), hashes in [inputs.sha256](experiments/after-tagging/inputs.sha256). Pair offsets from [T-1229](theories/current/companion-stop.md) and #1452. `output.txt` lists the hours of joint departures, credit to Jacobs et al., CC BY 4.0. No traces included. |
 | 2026-12-20 | @TeaOwl [#170](https://github.com/DenisSergeevitch/whales2human/pull/170) | [T-170](theories/current/stroke-restart.md) | Reuse [S160W](#s160w-norway-2019-paired-tags) from [#160](https://github.com/DenisSergeevitch/whales2human/pull/160). Match baseline minutes in experiments 1, 3, 8 and 9, forecast stroke detection following zero strokes and rotate donor buzz flags. |
 | 2026-12-20 | @TeaOwl [#175](https://github.com/DenisSergeevitch/whales2human/pull/175) | [T-175](theories/current/paired-lull.md) | Reuse [S160W](#s160w-norway-2019-paired-tags) from [#160](https://github.com/DenisSergeevitch/whales2human/pull/160) and [#170](https://github.com/DenisSergeevitch/whales2human/pull/170). Predict two-minute gaps after marked starts. Rotate flags and refit after deleting time blocks. |
+| 2026-12-20 | @TeaOwl [#181](https://github.com/DenisSergeevitch/whales2human/pull/181) | [T-181](theories/current/buzz-bin.md) | Reuse [S23](#s23-norway-sonar-states) flags and depths and [S95T](#s95t-norway-deployment-clocks) relative offsets from [#95](https://github.com/DenisSergeevitch/whales2human/pull/95). Compare [S101B](#s101b-buzz-tables) starts and durations from [#123](https://github.com/DenisSergeevitch/whales2human/pull/123). Transfer from [S160W](#s160w-norway-2019-paired-tags) histories in [#175](https://github.com/DenisSergeevitch/whales2human/pull/175). |
+| 2026-12-20 | @TeaOwl [#181](https://github.com/DenisSergeevitch/whales2human/pull/181) | [T-181 correction](theories/current/buzz-bin.md#why-can-start-records-disagree) | Reuse [S23](#s23-norway-sonar-states) minute flags and [S101B](#s101b-buzz-tables) starts, durations and rate bins across all 12 shared tags. Check internal fast runs in carry-only minutes. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
 
@@ -2438,6 +2440,16 @@ align these starts with [S148M](#s148m-norwegian-minute-records).
 The two archives share observations. The check compares counts at
 one-minute resolution.
 
+T-181 reads sw05_199a/b/c, elapsed starts and durations in
+IsojunnoMiller_2018_btab.csv for transfer. The follow-up reads both
+that CSV and IsojunnoMiller_2018_ltab.csv on the 12 tags shared with
+S23. Credit the 2018 team for rate detection and time binning. Only
+the CSVs enter the analysis. Archive inventory also checked table
+names and dimensions in the bundled Rd using a passive data reader.
+Used binned-rate and timing definitions. The S23
+[methods on p. 79](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1890/15-0040#page=4)
+specify scoring by start time.
+
 ## S243C Individual buzz clicks
 
 **Saana Isojunno and Patrick J. O. Miller**,
@@ -2976,6 +2988,11 @@ For [#170](https://github.com/DenisSergeevitch/whales2human/pull/170), credit th
 Credit the separate [verification by @siriusfreak](https://github.com/DenisSergeevitch/whales2human/pull/170#issuecomment-7891018648) for the S160W replay at 9e7f254.
 
 For [#175](https://github.com/DenisSergeevitch/whales2human/pull/175), credit the original team for stroke detection and baseline selection.
+  Use mtab datetime, ind, depth_first, BUZZ_pres and fluken with
+  fitBool_baseline for 241a/b, 244a, 245a, 255b/c and 259a/b.
+  Also checked the GMT setting in Supplementary_code.R.
+
+For [#181](https://github.com/DenisSergeevitch/whales2human/pull/181), credit the original team for stroke detection and baseline selection.
   Use mtab datetime, ind, depth_first, BUZZ_pres and fluken with
   fitBool_baseline for 241a/b, 244a, 245a, 255b/c and 259a/b.
   Also checked the GMT setting in Supplementary_code.R.
