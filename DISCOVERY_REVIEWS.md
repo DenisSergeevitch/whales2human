@@ -2,6 +2,10 @@
 
 Each entry records how a pull request affected the [published discoveries](README.md#discoveries-so-far). See the [experiment log](LOG.md) for the comparisons, contributors and next steps.
 
+*Reviewed 2026-12-21 in [#193](https://github.com/DenisSergeevitch/whales2human/pull/193). The [per-clan length split](discoveries/closing-clan-ceiling.md) of the 129 matched cases gives PALI 9/9 vs 9.00 and SH 5/9 vs 1.00 on ≥12-click forecasts. The SH excess includes +2 on 2007-10-11 and 2008-09-23 and −1 on 2013-05-22. That split describes these samples and does not establish the cause of the clan difference. Launch and #46 counts unchanged.*
+
+*Reviewed 2026-12-21 in [#221](https://github.com/DenisSergeevitch/whales2human/pull/221). The [W03 cutoff check](discoveries/paired-starts-robustness.md) finds the largest joint lag is 235.8 ms. The exact 3/4 vs 0/15 split holds at 240 ms and 250 ms. Wider cutoffs keep all three joint events near and dilute the near fraction. W03 remains a timing bound in selected cases.*
+
 *Reviewed 2026-12-20 in [PR #34](https://github.com/DenisSergeevitch/whales2human/pull/34). No discovery changed. A [tempo-following test](theories/failed/rubato-following.md) (T-34) did not detect an advantage for the heard coda over the other voice's later coda on six Dominica dates; weak or mutual following is still possible. Its run on the 2023 birth encounter is a [descriptive check on annotation lanes](theories/failed/rubato-following.md#descriptive-check-on-annotation-roles-the-2023-birth-encounter), not a replication: `SegmentWhale` is rebuilt from timing, not caller identity. None of the four [launch findings](LOG.md#launch) changes.*
 
 *Reviewed 2026-12-20 in [PR #8](https://github.com/DenisSergeevitch/whales2human/pull/8). No discovery changed. The [fixed adjustment to another voice](theories/failed/quarter-step.md) worsened the next opening forecast: on 282 recorded returns, equal-date mean absolute error was 34.47 ms versus 28.58 ms for the baseline and 24.57 ms for repeating the wearer’s previous opening gap.*
@@ -849,6 +853,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-21 in [#689](https://github.com/DenisSergeevitch/whales2human/pull/689). No discovery changed. [T-689 Last other role](theories/failed/last-voice.md) found no gain from the final gap ratio on six previously examined dates.*
 
+*Reviewed 2026-12-21 in [#96](https://github.com/DenisSergeevitch/whales2human/pull/96). No discovery changed. The [five-click pitch test](theories/failed/pitch-cycles.md) missed its 5% threshold on seven days. The separate recording had no eligible fast opening.*
+
 *Reviewed 2026-12-21 in [#690](https://github.com/DenisSergeevitch/whales2human/pull/690). No discovery changed. The [matched donor histories](theories/current/donorpairs.md) test supports an archival comparison on reused calls. Clan assignment can itself depend on timing. Independent confirmation remains open.*
 
 *Reviewed 2026-12-21 in [#692](https://github.com/DenisSergeevitch/whales2human/pull/692). No discovery changed. The [spectral change location](theories/current/hinge.md) test missed the five-point margin and lost to shortest-gap placement. The change was supplied in advance.*
@@ -1255,4 +1261,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-22 in [#1076](https://github.com/DenisSergeevitch/whales2human/pull/1076). No discovery changed. [T-1076](theories/current/adult-practice.md) found an unstable adult average in within-caller repetitions, without testing listener timing.*
 
 *Reviewed 2026-12-22 in [#1081](https://github.com/DenisSergeevitch/whales2human/pull/1081). No discovery changed. [Listener rule on known wearers](theories/current/listener-rule.md) ran the pulse-interval rule of open PRs #1056 and #1068 blind on the 2014–2016 tags, where the wearer is known. Both frozen readings are undetermined. Neither remote result differs detectably from tags put through the same rule, so their contrast with labelled tags is not evidence that the collections differ. Listeners that are mostly not the wearer show a deeper shortage after other codas end (HR 0.57, 0.35–0.93). By an addendum frozen before it ran, misread callers do not make it, though that test is weak: with callers from the labels it is 0.62 (0.30–1.29).*
+
+*Reviewed 2026-12-20 in [#299](https://github.com/DenisSergeevitch/whales2human/pull/299). No discovery changed. The [first search interval update](theories/failed/first-gap.md) lost on both dates. The timing contradiction affects unfiltered single-detection rows outside the source paper's analysis.*
+
+*Reviewed 2026-12-20 in [PR #316](https://github.com/DenisSergeevitch/whales2human/pull/316). No discovery changed. The [opening level update](theories/failed/search-level.md) lost on both pairs after the target quality check. The recurring association concerns detection quality.*
 
