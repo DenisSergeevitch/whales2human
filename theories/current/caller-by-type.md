@@ -107,6 +107,11 @@ cannot isolate age or establish recognition by whales.
 
 The [duration follow-up](../failed/duration-shape.md) confirms 57.08% for duration and 44.29% for centered shape on the same 171 calls. Only one pair shared enough dates to match training and test conditions.
 
+The [variability follow-up](../failed/caller-variability.md) matched candidate
+IDs within the same date, type and unit. Keeping mean templates fixed,
+caller-specific spread raised accuracy from 61.51% to 64.18%, below the
+planned five-point gain. This analysis also used retrospective credits.
+
 ## Inventory and scope
 
 Use Sharma et al., Project CETI and Dominica Sperm Whale Project
