@@ -33,3 +33,25 @@ held hit on each track. This is a label sensitivity only.
 Matching a local timing association cannot establish individual ID.
 Channel orientation, level-dependent noise and autocorrelated behavior
 can all create persistent track-specific spectra.
+
+## Stress tests after the 20/20 primary result
+
+Keep the same rule and report new intervals separately. Score all
+six first pairs used in #1600's clock audit at the frozen correction.
+These labels reuse timing evidence, so also report only windows 5–9
+starting after the 384 clock screen. In all 20 pairs the correction
+makes three more complete 15 s windows possible at seconds 150–195.
+Report those as a separate tail sample. Apply the same support and
+effect criteria without pooling to rescue a thin subset.
+
+For the original and additional comparisons examine consistent mapping
+after reversing the temporal roles (705 [0,5), 384 [10,15), require
+three marks on each), using only the earliest comparison per file
+and unordered pair of track labels, and repeating channel 1 extraction
+on channel 2 at unchanged marks. Report the latter separately from
+channel 1. Check if level-dependent noise might explain the shape
+contrast by subtracting median background power per band from per-click
+power and renormalizing. Use the same 50 ms earlier background cuts.
+Clip corrected band power at 1% of the observed band power. Also
+report pairing by band-limited peak level above that background.
+These checks are descriptive, with no identity or generalization claim.
