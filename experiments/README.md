@@ -485,6 +485,8 @@ The [three-role order replay](three-order/README.md) measures sensitivity to mis
 
 [T-1155 · Spectrum at matched depths](matched-phase.md)
 
+[T-1561 · Joining six annotated marks](id-stitch.md)
+
 [T-1412 · Background sound and delay profiles](id-negative.md)
 
 [T-1183 · Within-day rhythm dispersion](juvenile-support.md)
@@ -29646,6 +29648,62 @@ scalar check. Columns match the original transfer output. Expect
 selection. Losses survive every single omission for 15/17 CETI23 rules
 and 17/17 S05 rules.
 
+## Coda 1555
+
+[Does B return to its earlier pace in two steps?](../theories/failed/coda-1555.md) · [Plan before scoring](https://github.com/weals-theater/whales2human/blob/48d74c794a4f228da1207133a601796512757bd4/experiments/pace-waypoint-plan.md)
+
+From the repository root use Python 3.12+ in a clean environment, tested with 3.14.6. Set `CLICKS` to a local [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) clall.txt from T. A. Marques and original field crews, supplement revision f35af43. SHA-256 `266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2` checked before use. No separate license identified. Keep data and case logs outside Git. Set `D` to an existing output directory.
+
+```sh
+python3 -m pip install numpy==2.5.5 scipy==1.18.1
+python3 -IB experiments/coda_1555.py "$CLICKS" > "$D/main.log"
+python3 -IB experiments/coda_1555_check.py experiments/coda_1555.py "$CLICKS" > "$D/check.log"
+grep -v '^flow ' "$D/main.log" | sed '/^day -1 /,$d' | diff -u "$D/check.log" -
+grep -E '^(train|day 0|mean|omit) ' "$D/main.log"
+```
+
+Expect empty diff for all nominal predictions, 7,107 cases and supported mean .42995555 vs .42753438 shared and .42891656 B only. The check rebuilds eligibility and outcomes, scans all training rows by distance and scores with integer probability numerators over 6,800. Both share the input reader, clock and group assignment, support and printing.
+
+* Input gives tag, raw and distinct counts and first and last ns. Train gives rows per date in code order. Flow gives second-recorder shift in seconds, date, B and successive exclusions for extent or follow-up, B, bands, A, copy risk and missing values, then retained.
+* Case gives B, zero-based B and A indices, real and older flags, class, class after swapping future triples, four B votes and four shared votes. Classes 0–3 denote two-step, direct, other and irregular.
+* Day gives shift, date, windows, triggers, four class counts on triggers, union and intersection sizes, support flag, losses for updated, shared and B, older minus updated on the union and shared minus updated after swapping. Mean averages the last five over supported dates equally. Omit gives remaining shared minus updated loss.
+
+Reproduce the additional calibration check using
+
+```sh
+awk '$1=="case" && $5==1 && $2!~/^sw03/ {
+  k=substr($2,1,8); n[k]++; y[k]+=($7==0); p[k]+=($13+.25)/85
+} END {
+  for(k in n){obs+=y[k]/n[k]; expected+=p[k]/n[k]}
+  print obs/4, expected/4, .95*expected/4+.05
+}' "$D/main.log"
+```
+
+Run the added check from the repository root.
+
+```sh
+PYTHONPATH=experiments python3 -B - "$CLICKS" <<'PY'
+from pathlib import Path
+import sys
+import coda_1555 as model
+import coda_1555_check as check
+model.TRAIN = {d:v for d,v in model.TRAIN.items() if d!='sw19_241'}
+model.TEST = {d:v for d,v in model.TEST.items() if not d.startswith('sw17_')}
+from contextlib import redirect_stdout
+from io import StringIO
+def scored(*functions):
+    log = StringIO()
+    with redirect_stdout(log):
+        model.run(Path(sys.argv[1]),[0],*functions)
+    return [r for r in log.getvalue().splitlines() if not r.startswith('flow ')]
+rows = scored(model.trials,model.vote,model.evaluate)
+assert rows == scored(check.build,check.full,check.losses)
+print(*[r for r in rows if r.startswith(('day ','mean '))],sep='\n')
+PY
+```
+
+Dropping the 2019 training date and both 2017 test dates leaves 72 votes plus one pseudovote. With divisor 73, mean loss on the two supported dates is .478012 updated, .478135 shared and .474888 B only. The update still wins narrowly on 10 August and loses on 16 August. Its mean gain of .000123 over shared falls short of the required .002. The integer check uses denominator 5,840 and agrees on all 3,704 cases. The original seven-date check above still uses 6,800.
+
 ## Missing cue bounds
 
 [T-992](../theories/current/cue-envelope.md) uses Python 3.11+,
@@ -39156,4 +39214,22 @@ P="$D/env/bin/python"; E=experiments/dive-in-turns
 ```
 
 Expect +1.23, p .0008, `together`. `after.py` was chosen after the score. `table.py --check` needs no download: it recomputes the score from the committed `dives.csv` and gives the same +1.23, p .0008, and +.50, two-sided p .17 without the first six hours.
+
+## T-775 Clock correction
+
+[Plan](pace-transfer-clock-plan.md) · [Results](../theories/failed/pace-transfer.md#march-clock-correction)
+
+Use the [T-775 input and environment](#t-775-pace-transfer) and D.
+The original command reproduces the superseded sample. For the
+corrected scores run
+
+```sh
+python -I experiments/pace_transfer_clock.py "$D/clall.txt" --rows
+```
+
+Expect 509 March forecasts and 2,034 total. The measured fit gives
+.011020, .011161, .011272, .011047, .010104 and .010114 in the
+original column order. Case lines follow the same schema. The extent
+lines show elapsed seconds on each tag. The history-only check issues
+2,332 decisions and scores 2,028. No manual steps.
 
