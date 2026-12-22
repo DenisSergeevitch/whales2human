@@ -4,13 +4,15 @@ Run from the root of a clone with **Python 3.11 or newer**. We used Python 3.12.
 
 ## Twain
 
-[T-1527 report](../theories/current/twain.md) · [Plan](twain-plan.md) · [McCowan et al., S1527](../SOURCES.md#s1527-twain)
+[T-1527 report](../theories/current/twain.md) · [Figure and eight study comparisons](twain-archives.md) · [Plan](twain-plan.md) · [McCowan et al., S1527](../SOURCES.md#s1527-twain)
 
 Put the original `TimelineOfInteraction.pdf` from [Zenodo 8247515](https://zenodo.org/records/8247515) in an external directory `$D`. The two Python 3.11+ readers use Poppler's `pdftotext` (tested with 26.03.0). Run from the repository root. No downloaded code is executed.
 
 ~~~sh
 python3 -I experiments/twain.py "$D/TimelineOfInteraction.pdf" > "$D/main.txt"
 python3 -I experiments/twain_check.py "$D/TimelineOfInteraction.pdf" > "$D/check.txt"
+python3 -I experiments/twain_figure.py "$D/TimelineOfInteraction.pdf" > "$D/twain.svg"
+diff -u experiments/twain.svg "$D/twain.svg"
 sed -E '/^(Clocks|Miss|.*ties)/d; s/ \[[0-9]+,[0-9]+\]//' "$D/main.txt" | diff -u "$D/check.txt" -
 ~~~
 

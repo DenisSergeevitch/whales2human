@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="552" viewBox="0 0 1000 552">
+<title>Twain and the playback team, Alaska, 2021</title>
+<desc>Counts in both directions are near the shifted means at ten seconds. At fifteen seconds 27 of 35 whale calls precede a broadcast, against a mean of 17.28.</desc>
+<rect width="1000" height="552" fill="#f8fafc" rx="18"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="38" text-anchor="start" font-size="15" font-weight="700" fill="#00776e">T-1527   /   ALASKA   /   ONE HUMPBACK ENCOUNTER</text>
+<text x="32" y="82" text-anchor="start" font-size="34" font-weight="700" fill="#143249">Who followed whom?</text>
+<text x="32" y="115" text-anchor="start" font-size="21" font-weight="400" fill="#143249">After the first three broadcasts, the team adjusted the timing to Twain’s calls.</text>
+<circle cx="40" cy="154" r="8" fill="#143249" stroke="white" stroke-width="2"/>
+<text x="58" y="160" text-anchor="start" font-size="17" font-weight="400" fill="#143249">Observed count</text>
+<rect x="222" y="148" width="44" height="12" rx="6" fill="#c6d5e0"/>
+<text x="278" y="160" text-anchor="start" font-size="17" font-weight="400" fill="#143249">Middle 95% of shifted counts</text>
+<text x="608" y="160" text-anchor="start" font-size="17" font-weight="400" fill="#486176">1,082 shifts per comparison</text>
+<rect x="16" y="215" width="968" height="90" rx="10" fill="#e1f1ef"/>
+<text x="32" y="201" text-anchor="start" font-size="15" font-weight="700" fill="#486176">Window</text>
+<text x="149" y="201" text-anchor="start" font-size="15" font-weight="700" fill="#486176">Event order</text>
+<text x="800" y="201" text-anchor="start" font-size="15" font-weight="700" fill="#486176">Observed</text>
+<text x="900" y="201" text-anchor="start" font-size="15" font-weight="700" fill="#486176">Shift mean</text>
+<text x="350.0" y="201" text-anchor="middle" font-size="15" font-weight="400" fill="#486176">0</text>
+<path d="M350.0 210v287" stroke="#d4dfe8"/>
+<text x="417.5" y="201" text-anchor="middle" font-size="15" font-weight="400" fill="#486176">5</text>
+<path d="M417.5 210v287" stroke="#d4dfe8"/>
+<text x="485.0" y="201" text-anchor="middle" font-size="15" font-weight="400" fill="#486176">10</text>
+<path d="M485.0 210v287" stroke="#d4dfe8"/>
+<text x="552.5" y="201" text-anchor="middle" font-size="15" font-weight="400" fill="#486176">15</text>
+<path d="M552.5 210v287" stroke="#d4dfe8"/>
+<text x="620.0" y="201" text-anchor="middle" font-size="15" font-weight="400" fill="#486176">20</text>
+<path d="M620.0 210v287" stroke="#d4dfe8"/>
+<text x="687.5" y="201" text-anchor="middle" font-size="15" font-weight="400" fill="#486176">25</text>
+<path d="M687.5 210v287" stroke="#d4dfe8"/>
+<text x="755.0" y="201" text-anchor="middle" font-size="15" font-weight="400" fill="#486176">30</text>
+<path d="M755.0 210v287" stroke="#d4dfe8"/>
+<text x="32" y="247" text-anchor="start" font-size="21" font-weight="700" fill="#143249">10 s</text>
+<text x="32" y="277" text-anchor="start" font-size="15" font-weight="400" fill="#486176">Primary</text>
+<text x="149" y="246" text-anchor="start" font-size="18" font-weight="700" fill="#00776e">Boat → Twain</text>
+<rect x="444.5" y="234" width="162.0" height="12" rx="6" fill="#c6d5e0"/>
+<circle cx="525.5" cy="240" r="8" fill="#00776e" stroke="white" stroke-width="2"/>
+<text x="835" y="246" text-anchor="middle" font-size="19" font-weight="700" fill="#143249">13/38</text>
+<text x="940" y="246" text-anchor="middle" font-size="19" font-weight="400" fill="#143249">12.63</text>
+<text x="149" y="286" text-anchor="start" font-size="18" font-weight="700" fill="#b34313">Twain → boat</text>
+<rect x="444.5" y="274" width="135.0" height="12" rx="6" fill="#c6d5e0"/>
+<circle cx="512.0" cy="280" r="8" fill="#b34313" stroke="white" stroke-width="2"/>
+<text x="835" y="286" text-anchor="middle" font-size="19" font-weight="700" fill="#143249">12/35</text>
+<text x="940" y="286" text-anchor="middle" font-size="19" font-weight="400" fill="#143249">11.96</text>
+<text x="32" y="344" text-anchor="start" font-size="21" font-weight="700" fill="#143249">5 s</text>
+<text x="32" y="374" text-anchor="start" font-size="15" font-weight="400" fill="#486176">Sensitivity</text>
+<text x="149" y="343" text-anchor="start" font-size="18" font-weight="700" fill="#00776e">Boat → Twain</text>
+<rect x="377.0" y="331" width="135.0" height="12" rx="6" fill="#c6d5e0"/>
+<circle cx="431.0" cy="337" r="8" fill="#00776e" stroke="white" stroke-width="2"/>
+<text x="835" y="343" text-anchor="middle" font-size="19" font-weight="700" fill="#143249">6/38</text>
+<text x="940" y="343" text-anchor="middle" font-size="19" font-weight="400" fill="#143249">6.32</text>
+<text x="149" y="383" text-anchor="start" font-size="18" font-weight="700" fill="#b34313">Twain → boat</text>
+<rect x="377.0" y="371" width="121.5" height="12" rx="6" fill="#c6d5e0"/>
+<circle cx="377.0" cy="377" r="8" fill="#b34313" stroke="white" stroke-width="2"/>
+<text x="835" y="383" text-anchor="middle" font-size="19" font-weight="700" fill="#143249">2/35</text>
+<text x="940" y="383" text-anchor="middle" font-size="19" font-weight="400" fill="#143249">6.01</text>
+<text x="32" y="441" text-anchor="start" font-size="21" font-weight="700" fill="#143249">15 s</text>
+<text x="32" y="471" text-anchor="start" font-size="15" font-weight="400" fill="#486176">Sensitivity</text>
+<text x="149" y="440" text-anchor="start" font-size="18" font-weight="700" fill="#00776e">Boat → Twain</text>
+<rect x="525.5" y="428" width="162.0" height="12" rx="6" fill="#c6d5e0"/>
+<circle cx="606.5" cy="434" r="8" fill="#00776e" stroke="white" stroke-width="2"/>
+<text x="835" y="440" text-anchor="middle" font-size="19" font-weight="700" fill="#143249">19/38</text>
+<text x="940" y="440" text-anchor="middle" font-size="19" font-weight="400" fill="#143249">18.88</text>
+<text x="149" y="480" text-anchor="start" font-size="18" font-weight="700" fill="#b34313">Twain → boat</text>
+<rect x="512.0" y="468" width="135.0" height="12" rx="6" fill="#c6d5e0"/>
+<circle cx="714.5" cy="474" r="8" fill="#b34313" stroke="white" stroke-width="2"/>
+<text x="835" y="480" text-anchor="middle" font-size="19" font-weight="700" fill="#143249">27/35</text>
+<text x="940" y="480" text-anchor="middle" font-size="19" font-weight="400" fill="#143249">17.28</text>
+<text x="32" y="532" text-anchor="start" font-size="16" font-weight="400" fill="#486176">McCowan et al. (2023)  •  Hydrophone A log  •  Each window counts once. Windows can overlap.</text>
+</g></svg>
