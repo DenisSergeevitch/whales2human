@@ -30,7 +30,7 @@
       "goal": "Tie a call to what the caller itself does next.",
       "level": 1,
       "note": "FAST CLICKS, THEN A LONG DIVE: 19 OF 20. EXPLORATORY",
-      "status": "[W02](discoveries/dive.md) links a fast opening to a long dive on 19 of 20 trips. It is exploratory, and earlier swimming speed predicted the dive just as well. A [planned replication](theories/failed/dive-state.md) of coda type against dive state missed its threshold."
+      "status": "[W02](discoveries/dive.md) links a fast opening to a long dive on 19 of 20 trips. It is exploratory, and earlier swimming speed predicted the dive just as well. On [six later dates](discoveries/dive.md#later-dates-sensitivity-check) the unchanged rule was weakened: 9 of 9 fast openings against 4 of 9 slower ones, 14 of 18 right against 16 of 18 for speed. A [planned replication](theories/failed/dive-state.md) of coda type against dive state missed its threshold."
     },
     {
       "name": "LISTENER",

@@ -1,0 +1,15 @@
+# Does unstable pulse spacing predict an earlier miss of a depth projection?
+
+2026-12-21 · @weals-theater with OpenAI Codex. Exploratory. These dates, their tags, coda timing and movement have been studied repeatedly. No new outcome scores yet.
+
+Forecast when a potential recipient will first stray by one metre from its own extrapolated path. Compare a within-opening pulse spread with motion history, pulse centre and timing. Different from a between-call pulse change in #536, a turn in #644 and endpoint interpolation in #701.
+
+At the third click require positive opening gaps spanning ≤1 s and three positive within-click pulse intervals. Predict earlier divergence for pulse range ≥0.10 ms. Variable pulse estimates could accompany changes of relative orientation or reflect poor measurements. The estimates are retrospective proxies and may depend on annotation choices.
+
+Extrapolate the signed mean vertical speed of the last four seconds at each of the next eight seconds. Score urgency as 9 minus first integer second with absolute error ≥1 m, or zero if never. This bounded score treats later misses as censored. Also test 0.5 m instead of 1 m.
+
+Use [S19A](../SOURCES.md#s19a-retagged-deployment) starts in recorder time and [S06](../SOURCES.md#s06-depth-and-posture) pressure depth and pitch. A focal-zero row with local role other than 1 is a candidate sound from another animal. The wearer is the possible recipient. Exclude a competing start from 0.1 s before onset through the decision. Reject incomplete or nonfinite sensor windows. No assumption of hearing, silence or a known caller.
+
+The main rival is ongoing motion in the same bout. Use eight-second projection urgency as both outcome and earlier predictor on adjacent intervals. Represent each second by median depth and pitch in the preceding second excluding its right boundary. Forecast with history (prior outcome, depth, pitch, recent signed and absolute motion, wearer and nonwearer start counts in 12 s, opening span, relative gap difference and median of three pulse intervals) then add the one cue. Compare also to repeating the prior outcome. Fit linear ridge with penalty 10 on standardized training features, free intercept. Keep overlapping examples but also thin greedily to nonoverlapping outcome windows. Shift all sensor windows back 24 s for a timing control and rotate the cue one eligible event each way within date.
+
+Hold out development dates one at a time (114b, 119b, 078a, 085a, 090b). Train on development for spent later dates (091a, 097a, 100b, 133a, 134a), one view per date. Require at least 40 cases across four dates and 10 of each cue state per set or call coverage inconclusive. In each set require a positive cue slope in every fit, ≥2% lower date-average mean squared error than history, improvement on a majority of dates, lower loss than persistence and both rotations, and greater relative gain than at the earlier time. Report date omissions. A miss retires this forecast, no discovery claim.

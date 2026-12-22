@@ -8,6 +8,7 @@ from dataclasses import dataclass
 from itertools import accumulate, product, takewhile
 from math import ceil, degrees
 from pathlib import Path
+from runpy import run_path
 from statistics import median
 
 import numpy as np
@@ -19,17 +20,13 @@ DEVELOPMENT = {"14_106a": 30655, "14_114b": 23390, "14_119a": 33470,
 TRANSFER = {"16_103a": None}
 EPS = 1e-9  # seconds, to absorb decimal-to-binary rounding at tick boundaries
 
+study_manifest = run_path(str(Path(__file__).with_name("check_inputs.py")))["study_manifest"]
+HASHES = study_manifest("pulse_turn_5s.sha256")
+
 
 def checked(root, name):
-    digests = {}
-    for manifest in ("inputs.sha256", "pulse_turn_5s.sha256"):
-        for line in Path(__file__).with_name(manifest).read_text().splitlines():
-            sha, file = line.split()
-            if file in digests:
-                raise ValueError(f"Duplicate checksum entry for {file}")
-            digests[file] = sha
     path = root / name
-    if hashlib.sha256(path.read_bytes()).hexdigest() != digests[name]:
+    if hashlib.sha256(path.read_bytes()).hexdigest() != HASHES[name]:
         raise ValueError(f"Unexpected checksum for {name}")
     return path
 
