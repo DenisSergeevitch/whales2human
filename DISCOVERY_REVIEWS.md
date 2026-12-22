@@ -2625,3 +2625,4 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 in [#1452](https://github.com/DenisSergeevitch/whales2human/pull/1452). No discovery changed. [Last minute, new pair](theories/failed/last-minute-new-pair.md) tried to test the two leads of #1405 on 133a and 133b, a pair not used there but on an already scored date, by a plan pushed before the download. The pair never left the surface together after a shared stay (0 of 4), so there is no verdict. No progress check moves.*
 
+*Reviewed 2026-12-22 in [#1724](https://github.com/DenisSergeevitch/whales2human/pull/1724). No discovery changed. [T01 · A tilt before a descent](theories/failed/tilt-warning.md) retires a tilt warning. The two hits fall on adjacent dates. Both tags can show a tilt before either crosses 10 m in a joint departure. Earlier cues and ordinary movement remain possible.*
