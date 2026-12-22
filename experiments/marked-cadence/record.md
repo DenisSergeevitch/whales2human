@@ -55,3 +55,26 @@ command in a new directory. All 15 fresh downloads matched their pins.
 The two implementations and five synthetic tests were written before
 scoring. The checker uses the same plan and was written by the same
 agent, so agreement checks calculations, not independent review.
+
+## Development at `95bec865a`, before looking at later scores
+
+599 opportunities, 352 on beat, 7 mixed dates. MSE .206702292 →
+.204145592, +1.237%, 200 better, 152 worse and 247 unchanged.
+The fixed shift comparison gave 2/999 as good, but motion alone
+scored .193122122. Three date deletions reverse the gain. Disjoint
+anchors gave −.001089007 and the 20 ms screen −.003245747. Only
+21 triples have a unique other-wearer link on each call (G −.011683343).
+The independent calculation matched all 599 forecasts. Retire the
+specified update by the motion guard even before later scoring.
+
+### One diagnostic change, frozen before its own score
+
+The acoustic context variables make the development comparator weaker.
+Does the **same** 0.10 step help the stronger model? Remove only the
+nine context columns from both forecasts. Keep every opportunity,
+weight, window, comparison against the cyclic shift mean and step
+size, including zero on off-beat calls. Report its signed gain, the
+same hindsight bound and the change before the call in both panels.
+This is a secondary diagnostic prompted by development. It cannot
+replace the primary comparison or count as confirmation. No other
+changes to the forecasting rule. Later scores are still unseen.
