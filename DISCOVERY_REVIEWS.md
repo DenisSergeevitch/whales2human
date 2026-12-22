@@ -2544,4 +2544,4 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 in [#1163](https://github.com/DenisSergeevitch/whales2human/pull/1163). No discovery changed. The [calf roll update](theories/failed/calf-bank.md) increased error in one reused encounter and was sensitive to timing.*
 
-*Reviewed 2026-12-22 in [#PRNUM](https://github.com/DenisSergeevitch/whales2human/pull/PRNUM). No discovery changed and the progress bar is unchanged. [Two kinds of coda in turn on a 1975 tape](theories/current/coda-click-kinds.md) describes one encounter in public Watkins cuts. The pattern was seen before it was counted, and one channel cannot show how many whales called.*
+*Reviewed 2026-12-22 in [#NEWPR](https://github.com/DenisSergeevitch/whales2human/pull/NEWPR). No discovery changed and the progress bar is unchanged. [Two kinds of coda in turn on a 1975 tape](theories/current/coda-click-kinds.md) describes one encounter in public Watkins cuts. The pattern was seen before it was counted, and one channel cannot show how many whales called.*
