@@ -6,7 +6,9 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 
 | Claim we set aside | What defeated it | What to preserve |
 | --- | --- | --- |
+| [T-1365 · Calls change with the moon](moon.md) | On 206 Pacific dates length changed by −2.5% (p .58) and clicks by −3.4% (p .46) from new to full moon. | A planted 15% change is found in 75% of sets. Smaller ones need a fixed recorder. |
 | [T-1349 · Two whales dive in step only when close](range-and-step.md) | From 0.2 to 2.4 km, distance did not predict it: Spearman −.12, p = .30, on 27 blocks of one day. A 30-minute window leans towards a link, p = .04 to .09. | The pair's separation changed by at least 2.0 km. Test on pairs with GPS or a shared clock. |
+| [T-1367 · Shared sonar](received-run.md) | After quickening, predicting quieter movement raised error averaged over both possible listeners. | Identify the source independently of timing. |
 | [T-1335 · Calls in time with the caller's strokes](swim-rhythm.md) | Beat shifted calls (p .015), but so did other whales' calls, and the preferred phase did not carry over between bouts (.576, p .19). | Score bouts, not calls, when comparing two regular rhythms. |
 | [T-1348 · Stereo swing](stereo-swing.md) | A 2° increase after a delay change raised error from 2.940° to 3.077°. | Correct for prior tag rotation on independent pairs. |
 | [T-1361 · Pitch alignment](even-pitch.md) | Moving toward the caller’s pitch after regular openings raised error on four dates. | Seek direct arrivals and more irregular openings in matched dive phases. |
