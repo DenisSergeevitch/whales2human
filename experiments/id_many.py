@@ -31,7 +31,7 @@ def prepare(r, width):
     return i, j, np.c_[x.mean(1), abs(x[:, 0]-x[:, 1])]
 
 
-def fit(train, width):
+def fit(train, width, intervention=None):
     full = {k: np.concatenate([r[k] for r in train]) for k in ('x', 'k', 'y')}
     i, j, x = prepare(full, width)
     y = full['y']
@@ -50,6 +50,17 @@ def fit(train, width):
         return log_softmax(logits, axis=1)
 
     z = design(x)
+    augment = (y < OUT) & (full['k'] >= 3)
+    if intervention == 'weight':
+        missing = y == OUT
+        weight[missing] *= 1 + weight[augment].sum()/weight[missing].sum()
+    elif intervention == 'remove':
+        keep = augment[i] & (j != y[i])
+        extra = len(y) + np.cumsum(augment)[i[keep]] - 1
+        z = np.vstack([z, z[keep]])
+        i, j = np.r_[i, extra], np.r_[j, j[keep]]
+        weight = np.r_[weight, weight[augment]]
+        y = np.r_[y, np.full(augment.sum(), OUT)]
     truth = (y[i] == j)
     index = np.arange(len(y))
 
@@ -60,7 +71,7 @@ def fit(train, width):
         return -weight @ p[index, y] + .5*(w[1:]@w[1:]), grad
 
     opt = minimize(loss, np.zeros(z.shape[1]), method='L-BFGS-B', jac=True,
-                   options={'ftol': 1e-13, 'maxiter': 2000})
+                   options={'ftol': 1e-15, 'gtol': 1e-8, 'maxiter': 2000, 'maxls': 100})
     if not opt.success:
         raise RuntimeError(opt.message)
 
@@ -118,13 +129,16 @@ def report(group, rows):
 if __name__ == '__main__':
     sys.path.insert(0, str(Path(sys.argv[1]).resolve()))
     import id_adeonline_neither as prior
+    intervention = sys.argv[3] if len(sys.argv) > 3 else None
+    if intervention not in (None, 'weight', 'remove'):
+        raise ValueError('use weight or remove')
     data = read(Path(sys.argv[2]))
     original = []
     print('group model queries issues hits olderHits older absentErrors absent lost')
     for site in ('SAV', 'BLE', 'repeat'):
         train = list(data['BLE' if site == 'SAV' else 'SAV'].values())
         baseline = prior.fit([dict(x=r['x'][:, :2], y=np.minimum(2, r['y'])) for r in train])
-        models = [lambda r: baseline(r['x'][:, :2])[:, :2], fit(train, 15), fit(train, 20)]
+        models = [lambda r: baseline(r['x'][:, :2])[:, :2], fit(train, 15), fit(train, 20, intervention)]
         daily = []
         for day, r in data[site].items():
             result = score(r, models)
