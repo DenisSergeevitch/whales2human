@@ -51,6 +51,7 @@ def exposure(bouts,kind,locked):
     dates = sorted(by_day)
     items = {z:pieces(by_tag[z],kind,locked) for z in tags}
     totals = []
+    complete = []
     failed = []
     for panel in product(*[[z for z in tags if z[2:5]==d] for d in dates]):
         vector = [items[z] for z in panel]
@@ -60,6 +61,10 @@ def exposure(bouts,kind,locked):
             failed.append(panel)
             continue
         totals.append((abs(fractions[0]),max(map(abs,fractions))))
+        if all(z[0]+z[1] for z in vector):
+            complete.append(totals[-1])
+    print('one contributing tag per date',len(complete),'passing pooled and passing all',
+          [sum(v<=F(1,4) for v in group) for group in zip(*complete)])
     print(kind,'panels',len(totals),'undefined',len(failed))
     for label,metric in zip(('all dates','worst incl omissions'),zip(*totals)):
         print(label,'pass',sum(v<=F(1,4) for v in metric),'min / max',r.rnd(min(metric)),r.rnd(max(metric)))
