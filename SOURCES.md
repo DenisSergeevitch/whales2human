@@ -1416,6 +1416,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-20 | @TeaOwl [#181](https://github.com/DenisSergeevitch/whales2human/pull/181) | [T-181 correction](theories/current/buzz-bin.md#why-can-start-records-disagree) | Reuse [S23](#s23-norway-sonar-states) minute flags and [S101B](#s101b-buzz-tables) starts, durations and rate bins across all 12 shared tags. Check internal fast runs in carry-only minutes. |
 | 2026-12-20 | @Waland2 · [#289](https://github.com/DenisSergeevitch/whales2human/pull/289) | [T-289](theories/current/calf-ascent.md) | Extend [S-T18](#s-t18-tag-wearers) from [#162](https://github.com/DenisSergeevitch/whales2human/pull/162) to pulse spacing, arrival angles, levels and calf dive plots. Reuse [S06](#s06-depth-and-posture) v2 for tag identification, pressure and pitch, and [S289C](#s289c-jonah-clock) for J's clock. |
 | 2026-12-20 | @TeaOwl [#312](https://github.com/DenisSergeevitch/whales2human/pull/312) | [T-312 Zero pauses](theories/failed/zero-pause.md) | [S101B](#s101b-buzz-tables), [S101T](#s101t-paired-tag-times), [S101C](#s101c-clock-comparison), [S299R](#s299r-regular-search-trains). Reuse btab and Table 2, paired windows and reported origins. Match buzz ends to regular marks on 15 tags and score rate changes on two July pairs. |
+| 2026-12-20 | @vezmenov · [PR #220](https://github.com/DenisSergeevitch/whales2human/pull/220) | [T02](theories/current/short-echo.md) | [S220C](#s220c-ceti-example), [S120](#s120-dominica-pulse-intervals), [S62R](#s62r-remote-codas) · Match S220C against all 276 S120 CETI22/23 names and check 33 [#62](https://github.com/DenisSergeevitch/whales2human/pull/62) WAVs. Test separated delays and planted pulses. |
 | 2026-12-20 | @Anarh2404 · [#348](https://github.com/DenisSergeevitch/whales2human/pull/348) | [T03 / #348](theories/current/closing-voice.md) | Reuse [S19A](#s19a-retagged-deployment) at `aab40e2`, all 23 tag streams: the W01 opening and trigger on the retagged rows, the per-click `IPI1…IPIn` columns as the voice cue, `Focal`, `Whale`, `Name` and `codaNUM2018`. Reuse the [S01](#s01-dominica-dialogues) dialogue CSV at `7228c8e` only to recover the S01 recording labels: 3,747 retagged rows are matched by exact start time so that voices are grouped per S01 recording, because the retagged REC `sw061b00` pools three of them. Seven development dates carry the verdict; six spent dates and `sw103a` are sensitivity. Also fetched all 1,501 [S07](#s07-wham-clips) clips at `a2e5d6d` (digest verified) and failed to locate the events' audio by click pattern; the [S07 join](theories/current/caller-audio.md#which-public-audio-can-be-joined-to-labels) of #748 shows that clips 1204–1422 hold 13 focal events and line 52, which were not measured. No audio, source rows or measurements redistributed. |
 | 2026-12-21 | @TeaOwl [#360](https://github.com/DenisSergeevitch/whales2human/pull/360) | [T-360 Joint search](theories/failed/joint-search.md) | [S299R](#s299r-regular-search-trains), [S101T](#s101t-paired-tag-times), [S101C](#s101c-clock-comparison). Reuse [#299](https://github.com/DenisSergeevitch/whales2human/pull/299) paired intervals and clocks to compare switches with ongoing regular trains. |
 | 2026-12-21 | @TeaOwl [#367](https://github.com/DenisSergeevitch/whales2human/pull/367) | [T-367 Stroke halving](theories/current/halving.md) | [S160W](#s160w-norway-2019-paired-tags), [S164F](#s164f-double-deployments). Reuse [#164](https://github.com/DenisSergeevitch/whales2human/pull/164) device assignments and minutes for paired stroke forecasts and a separate instrument agreement check. |
@@ -7057,6 +7058,33 @@ Surface sightings by the Woods Hole Oceanographic Institution. Archive note on c
 **US Naval Oceanographic Office** (February 1969), *Current Meter Measurements, Tongue of the Ocean, March and April 1964*, Informal Report 69-10, [DTIC AD0851484](https://apps.dtic.mil/sti/html/tr/AD0851484/index.html).
 Used for one number, near-bottom peaks of about 0.5 knot. **We read only the abstract as quoted by a search engine**, not the report. Check the tables before relying on it.
 
+## S220C CETI example
+
+**Guy Gubnitsky and Project CETI**, [Click separator, first release](https://doi.org/10.5281/zenodo.14965260)
+(4 March 2025, v1.0, deposited as GuyGuva, CC BY 4.0).
+[Release ZIP](https://zenodo.org/api/records/14965260/files/Project-CETI%2FClick-separator-v1.0.zip/content)
+SHA-256 `1fcaf0a357181d808ed292621da3ce620d834d90f3df9227dab73a2579de271b`.
+The Audio/Codas.wav member matches
+[Audio/Clicks_example.wav](https://github.com/Project-CETI/Click-separator/blob/8aee41a51bc997fde1e4ffef2fc5c815eab2639a/Audio/Clicks_example.wav),
+SHA-256 `8b097aaf1a3b674213e5e3e44f4ec9351305e60e0fc79ba5f0de5f2df63f6043`.
+The [main script](https://github.com/Project-CETI/Click-separator/blob/8aee41a51bc997fde1e4ffef2fc5c815eab2639a/Click_separator.m)
+supplies nominal receiver depth, sound speed and passband.
+See Gubnitsky, Mevorach, Tchernov and Diamant,
+[Source separation of sperm whales’ echolocation clicks](https://doi.org/10.1109/TASLPRO.2025.3602321)
+(2025). Credit the original team for the recording example and
+[S120](#s120-dominica-pulse-intervals) for separate timing annotations.
+The clip does not name individual recordists or whales.
+[T02](theories/current/short-echo.md) checks overlap and estimates
+short-delay paths in the first 85 s. No external analysis code or
+models run. No audio, source rows or plots redistributed.
+
+The [S506E Click-separator WAV](#s506e-public-audio-examples)
+and this release member are byte-identical. Count the recording
+once. The [timing match](theories/current/short-echo.md) to
+CETI23-016 is inferred from clicks. The CC BY 4.0 statement
+above applies to the archived release and does not establish
+terms for the separate near-field example.
+
 ## Adding credit
 
 Keep source IDs stable. Add the researchers or data stewards, title, year, persistent link, recording or table identifiers, revision or checksum, license or unresolved terms, and what you changed or measured. Link to the full author list when shortening it. Give separate credit for field collection, annotation, code and later reuse where appropriate. Log a correction in a new PR if attribution changes. The [project MIT license](LICENSE) applies to original project work and grants no new permission over third-party material.
@@ -7172,6 +7200,9 @@ not be verified. Links only. No sound or external code redistributed.
   See also the detection study credited under [S04](#s04-may-recordings).
 * [Click-separator example](https://github.com/Project-CETI/Click-separator/blob/8aee41a51bc997fde1e4ffef2fc5c815eab2639a/Audio/Clicks_example.wav)
   (96 kHz mono). SHA-256 `8b097aaf1a3b674213e5e3e44f4ec9351305e60e0fc79ba5f0de5f2df63f6043`.
+  The [S220C example](#s220c-ceti-example) has this same SHA-256.
+  See that entry for the archived release and the proposed match to
+  CETI23-016. The near-field FLAC is separate.
 
 ## S704C CETI coverage
 

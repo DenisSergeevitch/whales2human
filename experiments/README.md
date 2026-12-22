@@ -38063,6 +38063,50 @@ with S101B Data Sheet 1 and S299R Supplement_data.csv. Expect 67 late
 regular trains after zero pauses and higher Brier loss with A on 26
 and 70 resolved trials. No extra packages or manual joins.
 
+## Short echo
+
+[Report](../theories/current/short-echo.md) · [Plan and checks](short-echo-plan.md) ·
+[S220C](../SOURCES.md#s220c-ceti-example). Python 3.14.8 and libsndfile
+1.2.2, from the repository root with an external directory D.
+
+```sh
+python3 -m venv "$D/echo-env"
+P="$D/echo-env/bin/python"
+"$P" -m pip install numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0 openpyxl==3.1.5
+repo=https://raw.githubusercontent.com/Project-CETI
+W="$D/Clicks_example.wav"
+curl -fsSL --retry 2 "$repo/Click-separator/8aee41a51bc997fde1e4ffef2fc5c815eab2639a/Audio/Clicks_example.wav" -o "$W"
+"$P" -I experiments/short_echo.py "$W"
+project=Predicting-Mesoscale-Movements-of-Sperm-Whale-Units-in-the-Caribbean-Through-Social-Dynamics
+curl -fsSL --retry 2 "$repo/$project/547f93d41a4d0c8fc4fa2dc1bd36a9dd1d3aef0c/IPI_dataset.xlsx" -o "$D/IPI_dataset.xlsx"
+"$P" -I experiments/short_echo.py "$W" --comparison "$D"
+```
+
+The WAV alone gives 16, 4 and 0 histories, no eligible natural
+pairs and 237/243 planted recoveries. History tuples give direct
+sample and lag in samples, zero-based at 96 kHz. The comparison
+adds [S120](../SOURCES.md#s120-dominica-pulse-intervals). Expect
+CETI23-016 at −155001 ms with 23/23 then 52/53 hits. At −155 s
+the raw sample check gives 22/23 and 53/53 within 24 samples.
+The first second is outside that test.
+
+To repeat the exact waveform screen, also put the 33 WAVs in
+[paired-opening.sha256](paired-opening.sha256) in `$D/Remote`
+from [S62R](../SOURCES.md#s62r-remote-codas). Append
+`--remote "$D"` to the last command above. Expect zero snippets
+matching on 34 channels. No annotation sheets needed for this step.
+The optional byte check below uses the [Zenodo copy](../SOURCES.md#s220c-ceti-example).
+
+```sh
+curl -fsSL --retry 2 'https://zenodo.org/api/records/14965260/files/Project-CETI%2FClick-separator-v1.0.zip/content' -o "$D/v1.zip"
+unzip -p "$D/v1.zip" '*/Audio/Codas.wav' | cmp - "$W"
+```
+
+A separate check read the worksheet XML and Zenodo PCM directly.
+It reproduced all 76 scored raw peak decisions. Exhaustive pairing
+of the 16 printed histories gave five time-neighbors with 1, 2, 1,
+1 and 2 shared pulses. No manual matching.
+
 ## Closing-gap voice check
 
 [T03 result](../theories/current/closing-voice.md) · [Plan, frozen before scoring, with notes added after review](tail-voice-plan.md)
