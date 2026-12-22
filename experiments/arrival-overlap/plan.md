@@ -96,3 +96,20 @@ same count floors as (3). Report exclusions and date influence.
 
 Recount key outcomes independently. Keep changed assumptions and failed
 comparisons visible. No outcome here suffices to prove meaning or cognition.
+
+## Details locked before clock or overlap scores, after the linkage count
+
+The reciprocal count gave 13 on 091 and one on 140. No other outcome yet.
+Use 0.5 s age bins, capped previous period, scheduled-return flag, own and
+other activity for 8 s, click counts at ages [0,.2), [.2,.8), [.8,2),
+plus a nonfocal click indicator in the cue band. Older and future controls
+are individual alternatives to the same baseline. Count recorded starts in
+(t,t+.2], with mirrored cue in (t+.2,t+.8]. Cap prior period at 10 s,
+default 10. As an additional diagnostic use any nonfocal click in the band
+preceded by ≥0.6 s without another nonfocal click, without access to coda
+boundaries. Still requires role marks. Pitch and movement controls use
+depth at −1 s and prior 2 and 10 s speed. Unavailable movement is flagged.
+For the overlap controls use floor bins, match only onset-anchored pairs
+on the observed record, preserve that pairing under displacement.
+Use clip bounds. Audio check uses peak absolute successive sample difference
+within 2 ms vs the higher peak at ±25 ms. Displacements need not be silent.
