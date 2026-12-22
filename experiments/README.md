@@ -38003,6 +38003,15 @@ placements. Long means at least 27. Totals labeled span restrict to
 whole minutes between the first and last retained starts, independently
 of the baseline subset. A missing baseline group has no eligible rows.
 
+## T-312 Zero pauses
+
+[Plan](zero-pause-plan.md) · [Results and input links](../theories/failed/zero-pause.md)
+
+Run `python -I experiments/zero_pause.py ../sheet.zip ../search.csv --rows`
+with S101B Data Sheet 1 and S299R Supplement_data.csv. Expect 67 late
+regular trains after zero pauses and higher Brier loss with A on 26
+and 70 resolved trials. No extra packages or manual joins.
+
 ## Short echo
 
 [Report](../theories/current/short-echo.md) · [Plan and checks](short-echo-plan.md) ·
