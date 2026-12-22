@@ -46,3 +46,5 @@ These checks were added after the planned result. They are not a test.
 **Next test.** Freeze a design on this dataset that scores most cues: a per-whale rate model of buzzing with a regression on exposure, instead of eligibility-gated onsets. Predefine its coverage and precision targets without treating the one-cue result as a sensitivity estimate. Then apply it unchanged to coda cues on two-tag days.
 
 [Plan](../../experiments/positive-control-plan.md) · [Replay](../../experiments/README.md#positive-control) · [Log](../../LOG.md) · [Source](../../SOURCES.md#s23-norway-sonar-states)
+
+[T-891](../current/injected-response.md) takes the synthetic route: it injects responses of known size into the development records and reruns three listener designs' rules, keeping every cue.

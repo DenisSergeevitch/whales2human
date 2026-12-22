@@ -1,0 +1,13 @@
+post hoc: 16 onsets with clicks listed on two tags left out
+
+== PRIMARY without them: 133 dives, 22 tags, 9 dates
+onset depth, spread around the whale's own nearby dives: SD 77.3 m
+wrong clocks: mean +2.9 m, SD 19.0 m, two-sided 5% limit 37.1 m
+power for a planted shift: 10 m 8%, 20 m 19%, 30 m 36%, 40 m 56%, 50 m 75%, 60 m 88%
+TRUE CLOCK: -3.4 m when a companion clicks (95% -43.4 to +30.8), p = 0.7438
+
+== SECOND SET without them: 198 dives, 28 tags, 12 dates
+onset depth, spread around the whale's own nearby dives: SD 83.5 m
+wrong clocks: mean +1.3 m, SD 15.3 m, two-sided 5% limit 29.4 m
+power for a planted shift: 10 m 10%, 20 m 27%, 30 m 52%, 40 m 76%, 50 m 91%, 60 m 98%
+TRUE CLOCK: +4.9 m when a companion clicks (95% -25.8 to +33.0), p = 0.8182

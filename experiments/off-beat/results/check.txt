@@ -1,0 +1,12 @@
+flagged rows 457, intervals 1002, starts 959
+heard on         97 against   48.90 expected
+heard off        91 against   49.15 expected
+heard none       78 against   41.11 expected
+unheard on      108 against   68.86 expected
+unheard off      73 against   67.04 expected
+unheard none     92 against   68.87 expected
+coefficients +0.89748 +0.89903 +0.96076 +0.61545 +0.31794 +0.51279 -0.21143 -0.31566 +0.31957 -0.30791 +0.84326 +0.14737 +0.18184
+heard off              2.4572 (1.7518-3.4466)
+unheard off            1.3743 (0.9077-2.0807)
+R                      1.7880 (1.3816-2.3139)
+heard on / heard off   0.9985 (0.8276-1.2046)

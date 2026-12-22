@@ -121,6 +121,10 @@ Moving 241a 15 seconds earlier also turned this pair's gain after
 a gap into a loss of .003806 against count. The subgroup deserves
 a new test. It cannot rescue the original prediction.
 
+[T-1273](buzz-after-gap.md) reproduced the four gains, then trained on
+2019 and tested the gap rule on the earlier tags. Only one of three
+groups improved. This reverse comparison reuses the same encounters.
+
 ## What would settle it?
 
 [Isojunno and the field teams](../../SOURCES.md#s148m-norwegian-minute-records)
