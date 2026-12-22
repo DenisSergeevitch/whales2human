@@ -30176,9 +30176,9 @@ checks and the clock and coverage sensitivities.
 
 [Count measurable returns and check the design limit](tempo-support.md) with CPython 3.13. The upper bound and the example at 82 run without recordings.
 
-## T-PRNUM · Last word
+## T-1281 · Last word
 
-[T-PRNUM](../theories/failed/last-word.md) follows its [frozen plan](last-word-plan.md). Input: Assayag et al.'s
+[T-1281](../theories/failed/last-word.md) follows its [frozen plan](last-word-plan.md). Input: Assayag et al.'s
 table ([S19A](../SOURCES.md#s19a-retagged-deployment)) at `$D/S14/`; the scorer checks its SHA-256. It uses the
 standard library and `exchange_core.py`. The recount needs NumPy (tested with Python 3.13.18, NumPy 2.5.3).
 

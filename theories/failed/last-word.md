@@ -1,7 +1,7 @@
-# T-PRNUM · Does the whale that opens an exchange also have the last word?
+# T-1281 · Does the whale that opens an exchange also have the last word?
 
-[PR #PRNUM](https://github.com/DenisSergeevitch/whales2human/pull/PRNUM) · @fatalbazuka with Claude (Anthropic, Opus 5.6)
-· [Plan, frozen before scoring](../../experiments/last-word-plan.md) · [Replay](../../experiments/README.md#t-PRNUM--last-word)
+[PR #1281](https://github.com/DenisSergeevitch/whales2human/pull/1281) · @fatalbazuka with Claude (Anthropic, Opus 5.6)
+· [Plan, frozen before scoring](../../experiments/last-word-plan.md) · [Replay](../../experiments/README.md#t-1281--last-word)
 · parent [T02](../current/shared-rhythm.md) · **exploratory, reused recordings**
 
 **No.** The whale that opened an exchange also closed it in 29 of 67 cases. Its share of the calling
