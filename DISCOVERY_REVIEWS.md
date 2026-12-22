@@ -2133,3 +2133,4 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 in [#1232](https://github.com/DenisSergeevitch/whales2human/pull/1232). No discovery changed. [Wrong labels and the silence](theories/current/wrong-labels.md) finds that the silence after another whale's coda in the 2014–2016 recordings has the pattern that wrong caller labels would make, and that about one in ten would be enough. So it does not by itself show that whales hold back. A wearer that holds back only after whales of its own size would leave the same pattern. In 2018 it stays open. Joining cannot come from this kind of wrong label, which lowers it.*
 
+*Reviewed 2026-12-22 · PR unassigned. No discovery changed. The [T-642 marked-cadence forecast](theories/failed/marked-cadence.md) lost to movement alone on both panels of reused dates and raised later context error. The listener stage and progress bar stay unchanged.*
