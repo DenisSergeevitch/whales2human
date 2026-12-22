@@ -1,0 +1,46 @@
+T-1298
+  BAL    23 dates  -0.2405  adjusted p 0.40168
+  EC1    58 dates  -1.0344  adjusted p 0.00050
+  FP     26 dates  -0.1072  adjusted p 0.40168
+  HEL    37 dates  +0.2352  adjusted p 0.04020
+  PALI   15 dates  -0.8873  adjusted p 0.00105
+  PO     15 dates  -0.6737  adjusted p 0.00050
+  REG    50 dates  +0.0522  adjusted p 0.40168
+  RI     19 dates  -0.4853  adjusted p 0.00780
+  SH     47 dates  -0.3552  adjusted p 0.00050
+  SI     16 dates  -0.2145  adjusted p 0.00780
+after the screen, exact ties at 10% count as equal
+  BAL    22 dates  -0.2947  adjusted p 0.24059
+  EC1    57 dates  -1.0041  adjusted p 0.00050
+  FP     26 dates  -0.0438  adjusted p 0.70426
+  HEL    37 dates  +0.2603  adjusted p 0.02500
+  PALI   15 dates  -0.8873  adjusted p 0.00105
+  PO     15 dates  -0.6805  adjusted p 0.00050
+  REG    50 dates  +0.0607  adjusted p 0.24059
+  RI     19 dates  -0.4011  adjusted p 0.03060
+  SH     47 dates  -0.3428  adjusted p 0.00050
+  SI     16 dates  -0.2205  adjusted p 0.00690
+after the screen, exact ties do not count as equal
+  BAL    22 dates  -0.2947  adjusted p 0.24779
+  EC1    57 dates  -1.0041  adjusted p 0.00050
+  FP     26 dates  -0.0438  adjusted p 0.70791
+  HEL    37 dates  +0.2603  adjusted p 0.02475
+  PALI   15 dates  -0.8873  adjusted p 0.00050
+  PO     15 dates  -0.6803  adjusted p 0.00050
+  REG    50 dates  +0.0607  adjusted p 0.24779
+  RI     19 dates  -0.4014  adjusted p 0.02780
+  SH     47 dates  -0.3431  adjusted p 0.00050
+  SI     16 dates  -0.2205  adjusted p 0.00660
+codas removed, ties equal / not equal: BAL 223/219, EC1 907/906, FP 279/278, HEL 73/73, PALI 132/132, PO 197/194, REG 623/605, RI 165/162, SH 907/885, SI 42/42
+slope made by 5% missed, tempo shuffled: EC1 -0.115, PALI -0.032, PO -0.052, RI -0.042, SH -0.004, SI -0.017
+slope made by 5% overlapped, tempo shuffled: EC1 -0.130, PALI -0.030, PO -0.052, RI -0.045, SH -0.073, SI -0.068
+added after the score: exact p of SI with a slope taken off. It is third from last in the Holm order, so it needs p <= .05 / 3
+  0.000: p 0.0015
+  0.050: p 0.0073
+  0.060: p 0.0110
+  0.068: p 0.0134
+  0.071: p 0.0140
+  0.075: p 0.0154
+  0.080: p 0.0203
+  0.090: p 0.0339
+  0.100: p 0.0415
