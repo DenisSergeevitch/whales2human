@@ -1,0 +1,11 @@
+# Can past pressure reject a false partner when two tags ride one whale?
+
+@vezmenov with OpenAI Codex · [Two devices](https://github.com/DenisSergeevitch/whales2human/pull/164) and [shared runs](../theories/failed/shared-span.md)
+
+A pair of apparently different rhythms may be one animal with missed detections. Can a pressure screen reject that error without discarding most true two-tag opportunities? Use 3S assignments in S164F. The negative control is 2019 day 248 a/b on one whale. The comparison is day 241 a/b on distinct whales. Two reused deployments only. The prediction is device separation at a landmark. No behavior, caller credit or audibility inferred.
+
+Use A's elapsed clock, add 6586 and 4230 seconds respectively to B per the corrected #507 log. On positive whole minutes of A since 60 s through A's last mark, require on both lists a finite median depth from ≥3 finite observations in each of six trailing ten-second bins (left open). Require both final medians ≥100 m. Baseline declares distinct if median click spacings over the minute differ by ≥10% of the smaller median, using all within-minute consecutive marks. Test an added requirement that at least five bin medians differ by ≥20 m. Physical separation in depth can exclude one body under credible pressure calibration, but does not prove that the local tags recorded their own wearers. Same-layer swimming can defeat the screen.
+
+Success needs ≥30 baseline calls per date, zero false splits retained on 248 and ≥75% retained on 241 at nominal clock and B ±3 s. Report lost calls, examples and sensitivity to omitting any occupied A-clock hour (floor minute/60). A false split is decisive against specificity. Smaller samples are inconclusive. Independently recount from time bins. Run `python -I experiments/one_body.py clall.txt` with Python 3.14.
+
+Local [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) clall.txt (SHA-256 266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2). Deduplicate identical elapsed seconds within tag. Keep all views, directions and reannotations of a day together. Saw the tag inventory and earlier repository work. Reused dates are exploratory. Verify decisive counts independently. Raw data and coordinates stay private.

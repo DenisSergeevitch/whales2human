@@ -49,6 +49,9 @@ What this page adds to T-1384 is the comparison with random minutes of the same 
 
 **The tag may explain much of it.** @boris-timofeenko showed in [#1487](https://github.com/DenisSergeevitch/whales2human/pull/1487) that a tag at the surface lists about 10% of the calls that a second tag lists (its corrected count). Where the tag can hear, codas are listed about as often at the end of an ascent as at the start of a descent ([#1502](https://github.com/DenisSergeevitch/whales2human/pull/1502)). So neither the silence before leaving nor the calls after it are shown to belong to leaving.
 
+**Two notes from a recount by @YevgeniyMovsesov** ([review of #1405](https://github.com/DenisSergeevitch/whales2human/pull/1405#pullrequestreview-6466190739)). The plan does not say where a stay begins: the program takes the last moment below 50 m before it. Read as the last moment below 10 m, luck gives .5 and not 1.5, with the same verdict.
+Stays whose beginning is not on record are left out, as planned. With them there are 12 joint stays, 11 with a coda within two minutes, and 20 apart, 2 with one. Both of those are one departure of 078a, with its own coda 50 s later, so a coda can also follow the whale that leaves first and alone.
+
 ## Limits
 
 - **Ten joint departures on four dates, all reused.** The second table was made after the score.
