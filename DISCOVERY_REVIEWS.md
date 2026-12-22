@@ -2,6 +2,8 @@
 
 Each entry records how a pull request affected the [published discoveries](README.md#discoveries-so-far). See the [experiment log](LOG.md) for the comparisons, contributors and next steps.
 
+*Reviewed 2026-12-20 in [PR #34](https://github.com/DenisSergeevitch/whales2human/pull/34). No discovery changed. A [tempo-following test](theories/failed/rubato-following.md) (T-34) did not detect an advantage for the heard coda over the other voice's later coda on six Dominica dates; weak or mutual following is still possible. Its run on the 2023 birth encounter is a [descriptive check on annotation lanes](theories/failed/rubato-following.md#descriptive-check-on-annotation-roles-the-2023-birth-encounter), not a replication: `SegmentWhale` is rebuilt from timing, not caller identity. None of the four [launch findings](LOG.md#launch) changes.*
+
 *Reviewed 2026-12-20 in [PR 149](https://github.com/DenisSergeevitch/whales2human/pull/149). No discovery changed. The [T03 follow-up check](theories/current/endings.md#first-check-on-existing-annotations) found no early same-label resumption after W01 endings, the [floor comparison](theories/current/endings.md#second-check-withdrawn-birth-encounter-labels-are-not-callers) was withdrawn because S05 labels are reproduced by overlap order, and the [W01 rescore](theories/current/endings.md#third-check-w01-on-the-birth-encounter-without-quick-same-layer-follow-ups) kept the birth result under an end-only sensitivity.*
 
 *Reviewed 2026-12-20 in [#306](https://github.com/DenisSergeevitch/whales2human/pull/306). No discovery changed. The [order-preserving check](discoveries/closing-gap-order.md) uses existing annotations and does not resolve the boundary explanation.*
@@ -59,6 +61,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-20 in [#114](https://github.com/DenisSergeevitch/whales2human/pull/114). No discovery changed. Adding other voices increased the error when reconstructing a [missing coda](theories/failed/masked.md) on each of three transfer dates.*
 
 *Reviewed 2026-12-20 in [#167](https://github.com/DenisSergeevitch/whales2human/pull/167). No discovery changed. The [moved-boundary sensitivity replay](experiments/moved-boundary-results.md#review-comparison) reproduces the score-rule survival in both implementations, but literal trigger-gap cuts abstain in 74/74 and 84/84 forecasts, so the plan-compliant verdict is `no verdict`. S05 `SegmentWhale` is treated as an overlap index, not caller continuity; the next step is blind annotation on new encounters with continuous post-ending coverage.*
+
+*Reviewed 2026-12-20 in [#169](https://github.com/DenisSergeevitch/whales2human/pull/169). No discovery changed. The [listener audit](theories/failed/listener-clock.md) found an extra forecast built on a 0.3 µs interval. Counting close marks once left the result of [#1](https://github.com/DenisSergeevitch/whales2human/pull/1) unchanged.*
 
 *Reviewed 2026-12-20 in [#119](https://github.com/DenisSergeevitch/whales2human/pull/119). No discovery changed. The [corrected pursuit forecast](theories/failed/buzz-peaks.md) missed the required improvement on both dates.*
 
@@ -227,5 +231,41 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-20 in [#403](https://github.com/DenisSergeevitch/whales2human/pull/403). No discovery changed. [T-403](theories/failed/size-reply.md) found no rise in wearer starts after larger callers (11/41 vs 94/226 after five post hoc review fixes; 11/41 vs 94/228 after three; first scored 13/52 vs 106/252). The earlier reversed association is no longer reliable.*
 
 *Reviewed 2026-12-20 in [#297](https://github.com/DenisSergeevitch/whales2human/pull/297). No discovery changed. In [pair distance](theories/current/pair-range.md), no bout of codas linked between two tags was scored as closing (0 of 12). Opposite caller credits gave nearly equal delays, so timing cannot confirm which tagged whale called. If one whale made those codas, a real approach would be fitted as clock drift, so the score does not exclude closing and does not show fixed geometry. (Earlier version of this entry: "showed the whales closing in (0 of 12)".)*
+
+*Reviewed 2026-12-21 in [#25](https://github.com/DenisSergeevitch/whales2human/pull/25). Qualified [W04](discoveries/fourth-click.md) with the failed ungated continuous ranking ([fourth-click-universal.md](theories/failed/fourth-click-universal.md)): the lower fourth-click ratio picked the longer call in 25.25% (23,727 wins and 2 ties of 93,980 pairs) of single-encounter S05 birth comparisons and a mean of 42.18% (0.421765) across 50 Pacific REG dates (39/50 below half, 51,791 pairs). The original gated W04 comparison remains intact.*
+
+*Reviewed 2026-12-20 in [#27](https://github.com/DenisSergeevitch/whales2human/pull/27). No discovery changed. The [life-stage test](theories/current/role-from-voice.md) was inconclusive and labels no voice by age. The planned pooled comparison ranked young whales above adults in 32 of 45 pairs; the same-unit count of 12/15 is a separate descriptive check. The [listener result](theories/failed/fast-listener.md) in [PR #1](https://github.com/DenisSergeevitch/whales2human/pull/1) and the [overlap result](theories/failed/overlap.md) in [PR #11](https://github.com/DenisSergeevitch/whales2human/pull/11) are unchanged.*
+
+*Reviewed 2026-12-21 in [#33](https://github.com/DenisSergeevitch/whales2human/pull/33). No discovery changed. The [next-role test](theories/failed/next-role.md) retired the split-opening forecast after augmentation worsened every scored date; the April and May fixed-model checks are coverage only.*
+
+*Reviewed 2026-12-20 in [#46](https://github.com/DenisSergeevitch/whales2human/pull/46). No discovery changed. Scored inside each [vocal clan](theories/failed/clan-shared-ending.md) of the same Pacific rows (exploratory reanalysis), the [slowdown](discoveries/closing.md) beat its same-clan peers in Palindrome (84/84 vs 74.00) and Short (13/17 vs 5.83), and all of that advantage came from two field efforts. The frozen label is “dialect-specific” only because Rapid-Increasing tied its peers at 17/18 vs 17.00, a comparator near its ceiling (0.94 expected per forecast), so it does not establish a difference between clans.*
+
+*Reviewed 2026-12-21 in [#68](https://github.com/DenisSergeevitch/whales2human/pull/68). No discovery changed. Added a conditional four-buoy Norway [arrival-order timing constraint](theories/failed/s09-arrival-order.md) linked to [F01](theories/failed/rapid-invitation.md): all 16 elements agree on sign reversal across buoys A–D, while alternative arrival, cross-buoy association, and surface-echo checks remain open and D was seen before selecting the example.*
+
+*Reviewed 2026-12-20 in [#76](https://github.com/DenisSergeevitch/whales2human/pull/76), author @siriusfreak. No discovery changed. The [partner-stroke test](theories/current/partner-fluke.md) was inconclusive, with 5 of the 15 required calls.*
+
+*Reviewed 2026-12-20 in [#77](https://github.com/DenisSergeevitch/whales2human/pull/77), author @siriusfreak. No discovery changed. A [voice check](discoveries/paired-starts.md#voice-check) finds that neither of W03's two decisive March pairs meets the echo criterion, and one stays ambiguous by voice. W03's wording is unchanged.*
+
+*Reviewed 2026-12-21 in [#122](https://github.com/DenisSergeevitch/whales2human/pull/122), author @siriusfreak. No discovery changed. The PR adds a [literature and public-data map](LITERATURE.md) of what published work and public datasets cover; no recordings were reanalysed.*
+
+*Reviewed 2026-12-20 in [#124](https://github.com/DenisSergeevitch/whales2human/pull/124), author @siriusfreak. No discovery changed. A [reply-direction test](theories/current/reply-gap.md) shows that the shortage of replies within 2 s also holds for the tagged whale's own replies, which carry no travel delay. It stays open until more independent encounters are tested.*
+
+*Reviewed 2026-12-20 in [#147](https://github.com/DenisSergeevitch/whales2human/pull/147). No discovery changed. The inventory is a proposal for qualifying future records. No new sample was scored. [Evidence](theories/current/paired-data.md).*
+
+*Reviewed 2026-12-20 in [#165](https://github.com/DenisSergeevitch/whales2human/pull/165). No discovery changed. The [companion-addressee intake audit](theories/current/companion-addressee.md) stops at coverage on historical Dominica recordings and keeps real form-vs-companion distances blind.*
+
+*Reviewed 2026-12-20 in [PR #180](https://github.com/DenisSergeevitch/whales2human/pull/180). No discovery changed. The [Gulf stopping forecast](theories/failed/gulf-click-clock.md) lost on the only pair passing the clock check.*
+
+*Reviewed 2026-12-20 in [#183](https://github.com/DenisSergeevitch/whales2human/pull/183). Withholding birth rows that share click times leaves 74/79 ending forecasts correct there, against 79/84 originally. The [interruption test](theories/failed/overlap-audit.md) still fails.*
+
+*Reviewed 2026-12-21 in [#187](https://github.com/DenisSergeevitch/whales2human/pull/187). No discovery changed. The [within-click dip](theories/current/third-pulse.md) failed on the [remote recordings](experiments/third-pulse-transfer.md) and differed between [paired receivers](experiments/third-pulse-views.md).*
+
+*Reviewed 2026-12-20 in [#198](https://github.com/DenisSergeevitch/whales2human/pull/198). No discovery changed. The [May audio audit](theories/failed/may-opening.md) found overlapping calls attributed to the same whale. Repeating its last opening gap still gave the smallest average error.*
+
+*Reviewed 2026-12-20 in [#209](https://github.com/DenisSergeevitch/whales2human/pull/209). No discovery changed. A sharp fourth click still helped predict the caller’s length in the early sample. On two May dates, [predicting a later return by the other voice](theories/failed/fourth-return.md) did no better than shifting the cue among calls.*
+
+*Reviewed 2026-12-20 in [#211](https://github.com/DenisSergeevitch/whales2human/pull/211). No discovery changed. For [another whale's time underwater](theories/failed/long-return.md), five clicks predicted 30 of 34 trips correctly and the whale's earlier descent speed predicted 32.*
+
+*Reviewed 2026-12-20 in [#212](https://github.com/DenisSergeevitch/whales2human/pull/212). No discovery changed. [Timing the same clicks on two tags](theories/current/stretch.md) predicted turns less accurately than repeating the recipient's last turn.*
 
 *Reviewed 2026-12-20 in [#214](https://github.com/DenisSergeevitch/whales2human/pull/214). No discovery changed. The [T-214 pace test](theories/failed/pace-following.md) found that another annotated role's recent calling pace did not help forecast the next coda of role 1, the presumed wearer (a gain of −0.000388 in squared log error over seven dates, 261/1,000 shuffles as good, and a loss on the 2023 encounter). These figures follow a post hoc, conservative screen that excludes candidate matches of codas credited to role 1 on two tags; the matches are not confirmed duplicates. The result concerns forecast performance for annotated roles, not which animal called or heard. The earlier, unscreened figures were −0.000423 and 283/1,000. Both versions fail.*

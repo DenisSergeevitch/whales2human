@@ -84,9 +84,15 @@ def opening(gaps):
 
 
 def calls(source, path):
+    for _, call in numbered_calls(source, path):
+        yield call
+
+
+def numbered_calls(source, path):
+    """Number source_rows yields from 2. For birth this is the CSV row."""
     rows = may_rows(path) if source == "may" else source_rows(source, path)
     seen = defaultdict(list)
-    for day, tag, gaps in rows:
+    for row, (day, tag, gaps) in enumerate(rows, 2):
         if len(gaps) < 8:
             continue
         if source in ("dominica", "may"):
@@ -102,12 +108,16 @@ def calls(source, path):
             gaps = [round(x, 7) for x in gaps]
         pace = opening(gaps)
         if pace is not None:
-            yield day, gaps, pace
+            yield row, (day, gaps, pace)
 
 
 def score(source, path):
+    score_calls(source, calls(source, path))
+
+
+def score_calls(source, selected):
     by_day = defaultdict(list)
-    for day, gaps, pace in calls(source, path):
+    for day, gaps, pace in selected:
         by_day[day].append((gaps, pace))
     if not by_day:
         raise ValueError(f"No eligible calls in {source}")

@@ -27,6 +27,17 @@ Within 250 ms, **3 of 4** pairs both changed to split fives. Farther apart, **0 
 
 The close exception was rows 1796/1797. Widen the boundary to 300 ms and the result becomes **3 of 8**. An unchanged pair starts just 250.6 ms apart. This is an exploratory association after hearing both starts. It does not predict whether the other whale will enter.
 
+## Voice check
+
+A [later check](../experiments/w03-voices-plan.md) compared the pulse interval (IPI) of the two voices in the two decisive March pairs. A reflection from the surface or seabed would repeat the same clicks: same IPI and nearly the same gaps.
+
+| Pair | IPI earlier / later | Difference | Largest gap difference | Planned reading |
+| --- | --- | ---: | ---: | --- |
+| Rows 1784/1785 | 2.96 / 3.31 ms | 0.35 ms | 30 ms | Distinct by the planned rule. The later voice is close to the tag wearer, FORK (3.32 ms). The earlier row's median rests on three clicks near 2.95 ms; its two other click values (7.57 and 7.83 ms) are measurement outliers |
+| Rows 1917/1918 | 3.28 / 3.38 ms | 0.09 ms | 40 ms | Ambiguous: below the 0.10 ms rule, though the click ranges 3.283–3.292 and 3.358–3.417 ms do not overlap |
+
+**Neither pair meets the specified echo criterion** (same voice and every gap within 2 ms). Their gap patterns differ by 30–40 ms, which rules out a simple delayed copy under matching click marks. It cannot eliminate every alternative assignment of these clicks to sources. For 1917/1918, IPI cannot say whether the two sources were two whales of similar size. Its five clicks interleave with the other call's, which one whale making one click at a time is unlikely to produce. Under the frozen rule the voice check leaves the premise **unresolved** for that pair. For the May 2018 pair, S19A has no IPI. A [pre-registered attempt](../experiments/w03-voices-may-plan.md) to measure it from the audio failed on its own terms. The waveform method matched the annotators' IPI on only 32 of 74 isolated calls (70 % required). The pair could not be located uniquely, because 14,937 candidate trains at six start times fit its timing. That pair stays unchecked, and this failed validation limits any voice claim for May 2018. [Replay](../experiments/README.md#w03-voice-check).
+
 [Sharma et al. dialogues](../SOURCES.md#s01-dominica-dialogues) · [Gubnitsky et al. May recordings](../SOURCES.md#s04-may-recordings) · [19 opportunities](../experiments/paired-starts.csv) · [Replay](../experiments/README.md#paired-starts) · [A harder prediction](../theories/current/shared-rhythm.md)
 
 A [separate April array test](../theories/failed/vertical-order.md) found a strong waveform match inconsistent with direct arrival on all four channels. It yielded no usable pairs and leaves the examples here unchanged.

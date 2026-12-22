@@ -1,0 +1,48 @@
+Load exclusions: positive gap after a zero 3; double assignment (both rows dropped) 161
+Opportunities: 1341 on 17 recordings (clusters), 17 recordings
+  per recording: CETI23-277 106, CETI23-278 127, CETI23-279 84, CETI23-280 5, CETI23-281 28, CETI23-282 66, CETI23-283 36, CETI23-285 111, CETI23-286 26, CETI23-287 103, CETI23-288 19, CETI23-289 16, CETI23-290 35, CETI23-291 17, CETI23-292 373, CETI23-293 167, CETI23-294 22
+  click counts: 4:30, 5:1310, 6:1
+Abstentions: no heard cue 2903; no own previous coda of this length 806; no unheard mirror 496; duplicate view on another tag 20; n<3 or zero duration 1
+
+PRIMARY  b_heard +0.371  b_unheard +0.356  D +0.015  recording-bootstrap 95% D [-0.087, +0.107]  b_heard [+0.317, +0.428]
+Leave-one-recording-out D: CETI23-277 +0.006, CETI23-278 +0.021, CETI23-279 +0.012, CETI23-280 +0.015, CETI23-281 +0.016, CETI23-282 -0.010, CETI23-283 +0.027, CETI23-285 +0.024, CETI23-286 +0.020, CETI23-287 +0.034, CETI23-288 +0.027, CETI23-289 +0.008, CETI23-290 +0.005, CETI23-291 +0.021, CETI23-292 +0.012, CETI23-293 +0.011, CETI23-294 +0.012  (16/17 positive)
+Out-of-sample MSE own-only vs own+heard (x1000):
+  CETI23-277 n=106   49.215   40.984  better
+  CETI23-278 n=127   77.333   61.372  better
+  CETI23-279 n= 84   22.975   21.874  better
+  CETI23-280 n=  5   22.015   17.437  better
+  CETI23-281 n= 28   54.741   55.821  worse
+  CETI23-282 n= 66  108.933   98.804  better
+  CETI23-283 n= 36   38.129   39.660  worse
+  CETI23-285 n=111   44.950   43.203  better
+  CETI23-286 n= 26   22.487   24.611  worse
+  CETI23-287 n=103   30.779   29.704  better
+  CETI23-288 n= 19   57.697   58.022  worse
+  CETI23-289 n= 16   22.537   20.372  better
+  CETI23-290 n= 35   25.850   21.489  better
+  CETI23-291 n= 17   18.599   19.687  worse
+  CETI23-292 n=373   63.918   56.892  better
+  CETI23-293 n=167   19.324   19.171  better
+  CETI23-294 n= 22   67.462   67.006  better
+  improved on 12/17 recordings (17 with >=5 targets)
+Most influential rows (target,own,heard,mirror file lines): (4874, 4861, 4873, 4879); (4851, 4839, 4849, 4859); (4873, 4860, 4871, 4884)  D without them -0.013
+Secondary (target voice 1): n=601  b_heard +0.311  b_unheard +0.354  D -0.043
+Secondary (target voice not 1): n=740  b_heard +0.412  b_unheard +0.354  D +0.058
+
+Sensitivity: inject y' = y + k(h - y), rerun the frozen decision (2,000 resamples each)
+  k=0.05  D +0.065 [-0.037, +0.154]  lodo+ 17/17  oos 12/17  fail
+  k=0.10  D +0.114 [+0.018, +0.198]  lodo+ 17/17  oos 14/17  PASS
+  k=0.15  D +0.163 [+0.072, +0.243]  lodo+ 17/17  oos 16/17  PASS
+  k=0.20  D +0.212 [+0.127, +0.287]  lodo+ 17/17  oos 17/17  PASS
+  k=0.25  D +0.262 [+0.182, +0.332]  lodo+ 17/17  oos 17/17  PASS
+  k=0.30  D +0.311 [+0.236, +0.376]  lodo+ 17/17  oos 17/17  PASS
+  k=0.35  D +0.360 [+0.291, +0.421]  lodo+ 17/17  oos 17/17  PASS
+  k=0.40  D +0.409 [+0.345, +0.465]  lodo+ 17/17  oos 17/17  PASS
+  k=0.45  D +0.459 [+0.400, +0.510]  lodo+ 17/17  oos 17/17  PASS
+  k=0.50  D +0.508 [+0.454, +0.554]  lodo+ 17/17  oos 17/17  PASS
+Sign check: inject toward the unheard mirror, y' = y + k(f - y)
+  k=0.20  D -0.188
+  k=0.40  D -0.391
+
+Detection threshold: k = 0.1
+VERDICT: NO DETECTABLE FOLLOWING. Upper 95% bound on D: +0.107

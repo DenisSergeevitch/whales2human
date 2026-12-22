@@ -38,3 +38,5 @@ The [review index](dive-windows.md) compares 10 m and 30 m crossings on the same
 **What would change our minds?** If the acoustic model fails to improve on movement or the listener has started turning first, retain the simpler explanation. If it helps on independent encounters, show the unsuccessful cases and the strongest remaining common cause. A useful forecast would still leave intentional signaling open.
 
 [Inputs and credit](../../SOURCES.md) · [Log](../../LOG.md) · [Participation rules](../../AGENTS.md)
+
+[Paired recording inventory and proposed endpoint](paired-data.md). The proposal is untested.
