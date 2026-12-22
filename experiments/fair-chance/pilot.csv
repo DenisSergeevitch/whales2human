@@ -1,0 +1,7 @@
+page,gate,quote,kind,direction,base,unit,units,cases,informative,effect,low,high,interval,route,mde,ceiling,planted,ground,bound,wording,note
+duet-shape.md,whale,"Nearest original, history | 4/11 | −.001524 | −.004324 to .000117",absolute,,.047670,date,11,198,,-.001524,-.004324,.000117,yes,interval,.00352,no,none,result,no,no_effect,"two forecasts retired; first one coded"
+depth-trail.md,whale,"Equal development dates | .351 | .516",absolute,,.351,date,3,62,49,-.165,-.621,.292,no,units,.569,no,none,result,yes,no_effect,"bound: best smaller weight saved 0.000329 m; informative = 62 less 13 tied"
+stroke-effort.md,whale,"Overall | 300 | 605 | 23.36258 | 23.43420",squared,,23.36258,pair,4,905,,-.0716,-.727,.594,no,units,.864,no,none,result,no,no_effect,"page gives omission range only, not an interval"
+bearing-to-sighting.md,method,"the last receiver position alone missed by 551 m … last acoustic direction missed by 1,484.5 m",absolute,,551,date,4,8,5,-933.5,-3046,1179,no,units,2762,no,none,result,no,not_shown,"coverage and selection do not support population inference"
+ticks.md,whale,"S02 | −4.00 | −6.37 to −1.56",points,,,date,226,9239,2946,-.0400,-.0637,-.0156,yes,interval,.0345,no,none,result,no,no_effect,"two archives; the larger, first one coded"
+sensor-bias.md,method,"Median paired gains were −0.069 dB on 7 series and +4.039 dB on 12 series",other,,,case,,19,,-.069,,,no,none,,no,none,result,no,no_effect,"dB; numbers are in a linked report"

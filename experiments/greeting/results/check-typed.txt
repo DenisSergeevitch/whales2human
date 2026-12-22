@@ -1,0 +1,4 @@
+Pacific        first five days 194  rank of typicality against the middle -0.012  p 0.3924
+Pacific        last five  days 194  rank of typicality against the middle -0.013  p 0.3699
+Mediterranean  first five days 65  rank of typicality against the middle +0.025  p 0.3572
+Mediterranean  last five  days 65  rank of typicality against the middle -0.043  p 0.0690

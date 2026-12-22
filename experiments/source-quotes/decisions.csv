@@ -1,0 +1,10 @@
+rank,kind,grade,reason
+19,split,minor,"The paper shows individual cues in five tagged whales and says only that its results hint at a unit effect"
+11,split,not checked,"Everything matches except r = -0.490, which is printed only inside Fig. 4 and not in the text we had"
+17,loose,minor,"The paper asks for sessions under identical conditions, not for the same slow structure"
+18,loose,minor,"The abstract says moderate intensity, not weak"
+42,loose,minor,"The windows are around onset for the main data set, but around the end of the buzz for the Azores whale"
+50,loose,minor,"18.2 min separates surfacing between hunts from longer stays. The paper keeps the word resting for the longer ones"
+53,loose,minor,"The paper says DTag and does not name version 2"
+65,loose,minor,"Table 2 lists all contacts visible in the videos, not selected ones"
+83,loose,minor,"Pieces drop out at the next mention of the same object, not on the next trial"
