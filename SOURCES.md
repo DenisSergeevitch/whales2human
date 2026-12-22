@@ -1472,7 +1472,6 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-22 | @loglapa · [#1582](https://github.com/DenisSergeevitch/whales2human/pull/1582) | [T-1582 · Spaced feeding attempts](theories/failed/buzz-spacing-motion.md) | Reuse [S160W](SOURCES.md#s160w-norway-2019-paired-tags) from [#401](theories/failed/norway-pair-separation.md), study minute times, baseline mask, wearer buzz presence and first depth on 241a/b, 244a/245a, 255b/c and 259a/b for matched displacement and shifted controls. Reuse [S164F](#s164f-double-deployments) Table 3.8 for deployment and synchrony evidence. |
 | 2026-12-22 | @SeiOkami · [#1733](https://github.com/DenisSergeevitch/whales2human/pull/1733) | [T02 First-pulse departure](theories/failed/first-pulse-departure.md) | Reuse Assayag, Gero, Paradise and Diamant and DSWP [S19A](#s19a-retagged-deployment), as in [#398](https://github.com/DenisSergeevitch/whales2human/pull/398). Use Tag, REC, Whale, Focal, TsTo, nClicks, ICI1–40 and IPI1 for histories, timing, pulse departure and the comparison with absolute spacing on 14 spent dates. Alternate tags screen disputed credits. No source rows, audio or new source. |
 
-
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
 
 ## Which recordings overlap
