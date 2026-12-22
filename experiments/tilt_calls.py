@@ -60,6 +60,9 @@ def overlap(alarms,starts,w,delta=0,skip=True):
         # Include the boundaries in both checks to favor a possible overlap.
         before = [s for s in times if u-30<=s<=u-2]
         counts["with table"] += 1
+        counts["inside listing range"] += min(times)<=u-30 and u+12<=max(times)
+        if end is not None:
+            counts["hit inside range"] += min(times)<=u-30 and u+12<=max(times)
         counts["before"] += bool(before)
         if before:
             counts["recipient "+tag] += 1
