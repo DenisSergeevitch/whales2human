@@ -196,6 +196,26 @@ def measured(grouped,tags,by):
 
 
 
+def april(records,by):
+    # Post hoc. Also fit one trajectory on the tabulated clock across all seven groups.
+    day = [c for c in records if c[0][0].day=='2015-04-01']
+    pooled = sorted([xy for c in day for xy in c],key=lambda xy:xy[0].times[0])
+    assert len(day)==7 and len(pooled)==57
+    linked = {(x.i,y.i) for x,y in r.links(by['sw091a'],by['sw091b'])}
+    for c in day+[pooled]:
+        p = [t for row in traces(c,'non') for t in row]
+        errors = [float(r.error(positions(p,d))) for d in (0,F('1.14'),lo,hi)]
+        print('April record',c[0][0].i,len(c),len(p),errors,'fit',describe(fit(p,6,(F(-8),F(8)))))
+        if c[0][0].i==2716 and len(c)==15:
+            cross = [(r.match(x,by),r.match(y,by)) for x,y in c]
+            print('nonunique under S19A', [c[i][0].i for i,(x,y) in enumerate(cross)
+                                           if (x.i,y.i) not in linked])
+    earlier, = [c for c in day if c[0][0].i==2701]
+    later, = [c for c in day if c[0][0].i==2716]
+    print('gap between linked A marks, seconds',
+          float((later[0][0].times[0]-earlier[-1][0].times[-1])/1000))
+
+
 def smaller(records,overlaps):
     # Post hoc. Intersect the two April cases with equal corrections.
     # Work in [-8,8], check timing order throughout the surviving region.
@@ -234,6 +254,7 @@ def main(root):
     ev,by = r.events(list(r.load(root,r.S19)))
     measured(grouped,tags,by)
     interleaved = [[(x,u),(y,v)] for x,y,u,v in ev]
+    april(grouped.values(),by)
     smaller(grouped.values(),interleaved)
     for rule in ('raw','non','wear'):
         compare(pairs,rule)

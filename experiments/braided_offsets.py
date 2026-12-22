@@ -122,15 +122,19 @@ def certificate(events):
 def perturb(events):
     # Post hoc sensitivity. Pretend starts were rounded to the nearest 0.1 ms.
     assert all((10*t.times[0]).denominator==1 for e in events for t in e)
-    for sign in (-1,1):
+    threshold = 1-optimize(prepare(events,False),F(6))[0]
+    print('critical B-only perturbation, ms',float(threshold))
+    for delta in (-F(1,25),threshold,F(1,25)):
         changed = []
-        for (x,y,u,v),z in zip(events,(sign,-sign),strict=True):
-            shifted = (x,y,u.advance([F(z,25)]*len(u.times)),v.advance([F(-z,25)]*len(v.times)))
+        for (x,y,u,v),z in zip(events,(delta,-delta),strict=True):
+            shifted = (x,y,u.advance([z]*len(u.times)),v.advance([-z]*len(v.times)))
             assert r.overlaps(shifted)
             changed.append(shifted)
         for rate in map(F,(0,6)):
             best = optimize(prepare(changed,False),rate)
-            print('perturbation',sign)
+            if rate==6 and delta>0:
+                assert best[0]==1-threshold+delta
+            print('perturbation',float(delta))
             verify(changed,False,rate,best)
 
 
