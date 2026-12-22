@@ -38632,6 +38632,17 @@ last history row IDs on A and B, target count and maximum gap, recent
 and stale changes in seconds, raw history estimate and three clipped
 predictions. Omit --details to suppress these lines.
 
+## Slow landmark
+
+[Plan](slow-landmark-plan.md) · [T-1634 · Slow departures at 30 m](../theories/current/slow-landmark.md) · Python 3.14.8, NumPy 2.5.5 and SciPy 1.18.1.
+
+```sh
+python -I experiments/slow_landmark.py ..
+python -I experiments/slow_landmark_check.py ..
+```
+
+Returns were 1/3 with a nonfocal coda by 30 m and 5/9 without, compared with 1/6 and 5/6 using the longer window. An independent connected-component extraction of excursions recovered 1/3 and 5/9 and the disjoint tag sets.
+
 ## T-825 Hidden returns
 
 [Plan](hidden-return-plan.md) · [Report](../theories/failed/hidden-return.md)
