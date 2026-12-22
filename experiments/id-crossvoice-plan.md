@@ -55,3 +55,28 @@ power and renormalizing. Use the same 50 ms earlier background cuts.
 Clip corrected band power at 1% of the observed band power. Also
 report pairing by band-limited peak level above that background.
 These checks are descriptive, with no identity or generalization claim.
+
+## Missing candidates after the two-way result
+
+Keep the same 14 transfer pairs, original ten windows. For every
+noncolliding #1600 link with at least three late marks as before,
+use all AMAR705 tracks with at least three [10,15) marks as the
+candidate list. Require a competitor. Construct one additional trial
+by deleting only the linked candidate. Reuse the AMAR384 query.
+The other candidates may be track fragments. This is a masked
+reference test, not verified stranger detection.
+
+Rank independently by RMS distance of the 12-band median spectra.
+Compare absolute median peak difference and absolute difference of
+median per-mark peak above the 50 ms earlier cut. Require a unique
+nearest track. On other dates only, set each distance cutoff just
+below the smallest masked nearest distance, then apply unchanged to
+the excluded date. Report correct, wrong and withheld for intact,
+and false issues for masked, by date and overall. Compare mandatory
+nearest without a cutoff, and restrict to the guarded timing subset
+with unchanged cutoffs. Require >=30 queries across >=3 dates, >=95%
+precision among intact issues, >=25% correct per query and <=5%
+masked assignments pooled, no more than 10% on any date, and >=5
+points more correct per query over each level comparator. Require
+positive gain over both when omitting any one test day. Repeated
+queries within a file remain dependent.
