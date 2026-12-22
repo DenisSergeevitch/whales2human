@@ -30,7 +30,7 @@ We looked at 2018-2019 recordings first, froze the [plan](../experiments/adeon/h
 | Planned version, neighbours from another day | 0.2% | -3.6% on average, worse in all of 20 random choices |
 
 Intervals are 95% and resample station-days. A shared velocity of 0.173 means a common speed of about 0.6 m/s. The baseline forecast uses the whale's own last 30 s and its own mean over up to four minutes.
-**Two days carry 53% of the weight.** Without them the shared velocity halves and stays above zero.
+**Two days carry 53% of the common-velocity weight.** Without them the pooled shared velocity halves and its interval stays above zero. A [station-day audit](shared-course-leverage.md) found all opposite-side pairs at BLE. Their negative product survives both removing the two days and giving each contributing day equal weight. The equal-day common-velocity interval includes zero.
 
 Tables: [every whale and 30 s](../experiments/adeon/heading-windows.csv), [every pair](../experiments/adeon/heading-pairs.csv), [every forecast](../experiments/adeon/heading-forecasts.csv), [recordings](../experiments/adeon/heading-recordings.csv), [station-days](../experiments/adeon/heading-days.csv), [checksums of the audio](../experiments/adeon/test-files.csv). [One command](../experiments/README.md#shared-course) scores them again without the audio.
 

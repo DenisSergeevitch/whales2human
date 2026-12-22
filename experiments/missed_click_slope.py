@@ -4,11 +4,13 @@
   python -s -E missed_click_slope.py --rates sperm-whale-dialogues.csv dswp-2014-2016-retagged-maor-2025.csv DominicaCodas.csv
 
 Rows, date rule, slope and sign-flip test come unchanged from longer_faster.py (T-1298). Needs NumPy.
+Corrected after the score: neighbouring dates are one encounter, so the reading flips whole encounters. The test by date is still printed.
 Only --score computes a slope with real tempo that T-1298 has not published. --control shuffles tempo within every date first.
 """
 import collections
 import concurrent.futures
 import csv
+import datetime
 import hashlib
 import pathlib
 import sys
@@ -23,6 +25,8 @@ TOLERANCE = .1  # every gap within 10%, from T-1489
 LIMIT = .05  # share of codas with a wrong click count, from --rates
 DETECTOR = .3  # share left incomplete by the published automatic detector
 RATES = (.01, LIMIT, .1, .2, DETECTOR)
+JOIN = 3  # dates of a group up to this many days apart are one encounter. The others are shown beside it
+JOINS = (1, 2, JOIN)
 SHA = ("53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45",
        "96bbf264286eadc94c3d2d68229b133fa135733f759c0bad915c66ccd7a84acf",
        "67148f6eed6d8373755eabe9409941e4fc033d34c365949d3a77897f5ebe2d71")
@@ -153,9 +157,34 @@ def slopes(rows):
     return {k: np.array([lf.slope(x, y) for x, y in v]) for k, v in lf.by_day(rows).items()}
 
 
-def tested(b, rng, draws=20000):
-    """T-1298's sign flips and Holm step on given date slopes."""
-    return lf.test({k: [(v, 0) for v in d] for k, d in b.items()}, rng, lambda v, _: v, draws)
+def tested(b, rng, draws=20000, unit=None):
+    """T-1298's sign flips and Holm step on given date slopes. With unit = encounters(rows, join) whole encounters are flipped."""
+    flipped = {k: np.bincount(unit[k], d) for k, d in b.items()} if unit else b
+    result = lf.test({k: [(v, 0) for v in d] for k, d in flipped.items()}, rng, lambda v, _: v, draws)
+    return {k: [b[k].mean(), p, b[k], holm] for k, (_, p, _, holm) in result.items()}
+
+
+def calendar(group, d):
+    """The three tables write year-month-day (Pacific), month/day/year (Mediterranean) and day/month/year (Dominica)."""
+    if d[0] > 31:
+        return datetime.date(*d)
+    return datetime.date(d[2], d[0], d[1]) if group in ("BAL", "HEL") else datetime.date(*d[::-1])
+
+
+def encounters(rows, join):
+    """{group: number of the encounter of each date slope, in the order of slopes(rows)}"""
+    days = collections.defaultdict(list)
+    for (k, d), index in sorted(by_date(rows).items()):
+        n = [len(rows[j][3]) for j in index]
+        if len(n) >= 20 and len(n) - max(collections.Counter(n).values()) >= 5:  # as in lf.by_day, checked below
+            days[k].append(calendar(k, d).toordinal())
+    out = {}
+    for k, b in slopes(rows).items():
+        assert len(days[k]) == len(b), k
+        order = np.argsort(days[k])
+        out[k] = np.empty(len(b), int)
+        out[k][order] = np.r_[0, np.cumsum(np.diff(np.array(days[k])[order]) > join)]
+    return out
 
 
 def passes(result):
@@ -178,12 +207,14 @@ def worst(table):
 
 
 def survivors(rows, bias, rng, draws=20000):
-    """(all three, T-1298's test, after the screen, after taking off the slope that errors alone make)"""
+    """(all three, T-1298's test, after the screen, after taking off the slope that errors alone make, all three by encounter)"""
     b = slopes(rows)
-    raw = passes(tested(b, rng, draws))
-    screen = passes(tested(slopes(without(rows, suspects(rows)["missed"])), rng, draws))
-    offset = passes(tested({k: v - bias[k] for k, v in b.items()}, rng, draws))
-    return raw & screen & offset, raw, screen, offset
+    kept = without(rows, suspects(rows)["missed"])
+    steps = (b, rows), (slopes(kept), kept), ({k: v - bias[k] for k, v in b.items()}, rows)
+    raw, screen, offset = (passes(tested(v, rng, draws)) for v, _ in steps)
+    own = rng.spawn(1)[0]  # leaves the draws of the test by date as they were
+    whole = [passes(tested(v, own, draws, encounters(r, JOIN))) for v, r in steps]
+    return raw & screen & offset, raw, screen, offset, set.intersection(*whole)
 
 
 # --- commands
@@ -265,7 +296,7 @@ def power(rows, scenario, rng, worlds=100):
     kind, rate, slope = scenario
     spread = {k: v - v.mean() for k, v in slopes(rows).items()}
     bias = worst(error_slope(rows, LIMIT, np.random.default_rng(lf.SEED)))
-    seen = [collections.Counter() for _ in range(4)]
+    seen = [collections.Counter() for _ in range(5)]
     for _ in range(worlds):
         world = shuffled(rows, rng, slope, spread)
         if kind:
@@ -273,7 +304,7 @@ def power(rows, scenario, rng, worlds=100):
         for c, s in zip(seen, survivors(world, bias, rng, 2000)):
             c.update(s)
     text = [f"  planted {slope:+.1f}, {kind or 'no error'} {rate:.0%}"]
-    return "\n".join(text + [f"    {t:9s}" + line({k: c[k] / worlds for k in SIX}, "{:.2f}") for t, c in zip(("survives", "T-1298", "screen", "offset"), seen)])
+    return "\n".join(text + [f"    {t:9s}" + line({k: c[k] / worlds for k in SIX}, "{:.2f}") for t, c in zip(("survives", "T-1298", "screen", "offset", "by enc."), seen)])
 
 
 def control(rows, processes):
@@ -316,7 +347,7 @@ def score(rows, rng):
     for k in SIX:
         failed = [title.split(",")[0] for title, result in steps.items() if k not in passes(result)]
         print(f"  {k:5s} " + ("falls: " + ", ".join(failed) if failed else "SURVIVES"))
-    print(f"READING: {len(set.intersection(*map(passes, steps.values())))} of 6 survive")
+    print(f"BY DATE: {len(set.intersection(*map(passes, steps.values())))} of 6 survive")
     for rate in RATES:
         w = worst(table[rate])
         print(f"errors in {rate:.0%}: pass with the slope taken off", sorted(passes(tested({k: v - w[k] for k, v in b.items()}, rng))), " taken off", line(w))
@@ -326,6 +357,28 @@ def score(rows, rng):
     for name, f in flag.items():
         v = [slopes(without(rows, placebo(rows, f, rng))) for _ in range(200)]
         print(f"as many codas removed at random, {name}: ", line({k: np.mean([w[k].mean() for w in v if k in w]) for k in b}))
+    by_encounter(rows, b, flag, {rate: worst(t) for rate, t in table.items()})
+
+
+def by_encounter(rows, b, flag, bias):
+    """Correction after the score: whole encounters are flipped. Holm step over all ten groups, however few encounters a group has."""
+    kept, strict = without(rows, flag["missed"]), without(rows, flag["missed"] | flag["extra"] | flag["joined"])
+    steps = {"T-1298": (b, rows), "screen": (slopes(kept), kept), "offset": ({k: v - bias[LIMIT][k] for k, v in b.items()}, rows)}
+    others = {"all three kinds of suspects out": (slopes(strict), strict)}
+    others |= {f"offset at {rate:.0%} errors": ({k: v - bias[rate][k] for k, v in b.items()}, rows) for rate in RATES}
+    for join in JOINS:
+        rng, passed = np.random.default_rng([lf.SEED, join]), []
+        print(f"\nBY ENCOUNTER, dates up to {join} days apart joined" + (" (main rule)" if join == JOIN else ""))
+        for title, (v, r) in steps.items():
+            unit = encounters(r, join)
+            result = tested(v, rng, 200000, unit)
+            passed.append(passes(result))
+            for k, (mean, p, d, holm) in result.items():
+                print(f"  {title:7s} {k:5s} {len(d):3d} dates {unit[k].max() + 1:3d} encounters  {mean:+.3f}  p {p:.5f}  adjusted {holm:.5f}")
+        survive = set.intersection(*passed)
+        print(f"  {'READING' if join == JOIN else 'reading'}: {len(survive)} of 6 survive, {sorted(survive)}")
+        for title, (v, r) in others.items():
+            print(f"  {title}: pass", sorted(passes(tested(v, rng, 200000, encounters(r, join)))))
 
 
 def main():

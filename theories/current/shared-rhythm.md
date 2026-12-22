@@ -217,7 +217,9 @@ The [return clock](return-clock.md) tested time until the next marked start. It 
 In the [delayed-start test](../failed/recipient-clock.md), much of
 the peak also appeared at the same time since B last started. Adding
 A's actual ending worsened forecasts on all three later dates. Test
-a change of pace where the two schedules diverge.
+a change of pace where the two schedules diverge. Splitting those
+cases where [the two clocks disagree](divergent-clock.md) was
+inconclusive on the same dates: 1.43 on development dates, 1.08 later.
 
 The [order test](join-order.md) was inconclusive. A later timing check
 found 127 of 275 cued returns before click two against about 109 expected
