@@ -1,6 +1,8 @@
 # T-1339 · Coda duration on opposite dive legs
 
-**Evidence gap.** Across 12 reused Dominica deployments, only seven
+**Evidence gap.** Across 12 reused Dominica deployments, 610 candidates
+occur on 10 dates; the 2016-04-12 `103a` and 2016-04-24 `115b` files
+have no eligible marks. Only seven
 `1+1+3` pairs from one dive met the matching rules. The plan required
 20 pairs across four dates. A second calculation recovers all seven.
 
@@ -43,9 +45,17 @@ depth matches. The speed limit left the maximum number of pairs intact.
 
 In that one dive, four pairs were longer on ascent and three shorter.
 The mean ascent-minus-descent log duration was +0.04259, a geometric
-mean ratio of 1.0435 against 1.000 for equal durations. With the only
-contributing date removed there is no estimate. An interval across
-dates is unavailable. This leaves the phase question open.
+mean ratio of 1.0435 against 1.000 for equal durations. The two
+shallower matches, at 44–48 m, were 523/750 and 525/747: ascent
+durations were 1.0923 and 1.1014 s versus 0.9563 and 0.9457 s on
+descent, increases of about 14.2% and 16.5% (log differences +0.133
+and +0.153). The other five matches, at 77–89 m, average about +0.003
+in log duration. Each ascent mark is about 9–11 minutes later than its
+descent mate. Dive leg is therefore confounded with elapsed time, and
+the seven pairs are repeated observations from one dive, not seven
+independent replicates. With the only contributing date removed there
+is no estimate. An interval across dates is unavailable. This leaves
+the phase question open.
 
 ## Checks and scope
 

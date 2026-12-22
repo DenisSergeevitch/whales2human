@@ -21,8 +21,13 @@ in `summary.json` and all candidate row decisions, including each
 selected pair, in `audit.json`. Expect 610 candidates, 67 descent and
 32 ascent calls, maximum disjoint pair capacities of 18 within dive,
 7 within depth and 7 within depth and speed. All final pairs share one
-dive on one date. The same-date mean log ratio is +0.042588 and the
-prespecified verdict is a support gap.
+dive on one date. The 610 candidates occur on 10 dates; `sw103a` and
+`sw115b` have no eligible marks. The same-date mean log ratio is
++0.042588. Two pairs at 44–48 m contribute +0.153 and +0.133; the five
+pairs at 77–89 m average +0.003. The ascent members are each about
+9–11 minutes later than their descent members. This confounds leg with
+elapsed time, and seven pairs in one dive are not independent
+replicates. The prespecified verdict is a support gap.
 
 The checker uses the original marks and sensors with the same checksum
 and disputed-credit loader, then independently rebuilds the depth runs,
