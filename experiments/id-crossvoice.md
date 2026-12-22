@@ -88,3 +88,44 @@ in the extra log follows the same weighting. The reported tests rely
 on offline directional grouping and species screening. Similar short
 term spectra can be a property of a propagation path. A useful next
 test would withhold the matching track entirely on some trials.
+
+## Masking a candidate breaks the result
+
+[Post-score plan](id-crossvoice-plan.md#missing-candidates-after-the-two-way-result)
+at 603cdeb31 · [Counts and cutoffs](id-crossvoice-mask.txt).
+Use the same src variable as above and run
+
+```sh
+python3 -IB experiments/id_crossvoice_mask.py "$src" ../inputs
+```
+
+Ask each eligible 384 query separately. Keep every 705 track with
+at least three late marks, including competitors without timing
+links. This includes windows with only one qualified reference link.
+There were 3, 17, 31 and 9 queries with two, three, four and five
+candidates respectively. Requiring a choice gave **37/60** for
+nearest spectrum and 26/60 each for peak and background-relative
+level. All 60 missing-candidate trials would get a false assignment.
+
+To allow rejection, hide the linked track and find the nearest
+remaining candidate. On each date, accept a unique best match only
+if its distance is below every such masked minimum on the other dates.
+Use the same cutoff for intact and masked lists. The timing reference
+may split one physical source into several candidates.
+
+| Date | Queries | Correct intact | Wrong intact | Withheld | Issued after masking |
+|---|---:|---:|---:|---:|---:|
+| 2019-10-30 |15|1|0|14|0|
+| 2019-10-31 |25|4|4|17|4|
+| 2019-11-02 |2|0|0|2|0|
+| 2019-11-05 |18|0|0|18|0|
+
+**Failed.** Spectrum gave 5/9 correct among issued intact, 5/60
+correct across all queries and 4/60 false assignments after masking.
+All four false assignments were on Oct 31 (16%). Requiring guarded
+support left 5/8 intact and 3/58 false after masking. Peak and
+background-relative peak gave zero correct intact, issuing twice
+and once respectively. The two-way assignment compares contrasts
+that cancel an additive recorder effect. This individual decision
+does not. Candidate count, competing fragments and query mix also
+changed, so the drop cannot be assigned to any one cause.
