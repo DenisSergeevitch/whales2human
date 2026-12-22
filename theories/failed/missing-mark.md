@@ -2,7 +2,7 @@
 
 [T02](../current/shared-rhythm.md) · @ZabelinK with OpenAI Codex · exploratory · [prediction before scoring](../../experiments/missing-mark-plan.md) · [replay](../../experiments/README.md#one-missing-interior-click)
 
-**The predicted ten-point advantage failed.** A fixed rule usually recovered a common five-click rhythm from four remaining clicks, whether a vessel detector fired or stayed off. It also called **22 of 28 recorded fours** examples of that rhythm. A second rule with perfect protection against false alarms on older calls exposed **19 of those 28** to possible false alarms on later dates. This matters before interpreting how another whale acts after a call. A sequence of four clicks could already be complete.
+**The predicted ten-point advantage failed.** A fixed rule usually recovered a common five-click rhythm from four remaining clicks, whether a vessel detector fired or stayed off. It also called **22 of 28 recorded fours** examples of that rhythm. A second rule with perfect protection against false alarms on older calls exposed **19 of those 28** to possible false alarms on later dates. At the recorded times the second rule called 14 of 28 fours H. The count reaches 19 when each interior time can move by ±0.5% of the span and the span by ±20 ms. Of those 19, twelve come from 16 April 2014 and five from the EC2 date, 12 April 2016. This clustering limits what the pooled count tells us about other encounters. A sequence of four clicks could already be complete.
 
 Consider two synthetic sets of gaps in milliseconds.
 
