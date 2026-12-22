@@ -38632,6 +38632,17 @@ last history row IDs on A and B, target count and maximum gap, recent
 and stale changes in seconds, raw history estimate and three clipped
 predictions. Omit --details to suppress these lines.
 
+## Quiet ascent
+
+[Plan](quiet-ascent-plan.md) · [T-1635 · A pause before ascent](../theories/current/quiet-ascent.md) · Python 3.14.8, NumPy 2.5.5 and SciPy 1.18.1.
+
+```sh
+python -I experiments/quiet_ascent.py ../clall.txt ../S06 --rows
+python -I experiments/quiet_ascent_check.py ../clall.txt ../S06
+```
+
+Two rises followed ten cues. Date-mean Brier loss was .108378 with the cue, .108441 without and .108506 with rotations. A separate pressure-grid and time-index implementation reproduced all four opportunity counts, 199 rises and two after cues.
+
 ## T-825 Hidden returns
 
 [Plan](hidden-return-plan.md) · [Report](../theories/failed/hidden-return.md)
