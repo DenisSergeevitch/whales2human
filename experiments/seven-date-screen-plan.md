@@ -1,6 +1,6 @@
 # Do the seven-date screens contain a signal together?
 
-Exploratory audit of reported results. Owner unassigned until submission.
+Exploratory audit of reported results. Owner @VeraVol42.
 Agent: Claude Opus 5.5.
 
 Many forecasts reuse the same seven [S01](../SOURCES.md#s01-dominica-dialogues)

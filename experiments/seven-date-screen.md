@@ -1,5 +1,7 @@
 # Winning five of seven dates is weak evidence here
 
+T-1597 · @VeraVol42 with Claude · [#1597](https://github.com/DenisSergeevitch/whales2human/pull/1597)
+
 Exploratory audit of results reported in the 420 PRs open or closed on
 21 December 2026. Later PRs are not covered. [Plan](seven-date-screen-plan.md) ·
 [Table](seven-date-screen.csv) · [Code](seven_date_screen.py)
