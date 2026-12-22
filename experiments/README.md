@@ -38304,3 +38304,154 @@ trigonometric sums, verifies locators, refits the exported designs
 with BFGS (probability tolerance 1e−6) and checks loss changes to
 1e−12. It does not independently enumerate exclusions.
 
+## Gap sweep
+
+[T-566](../theories/failed/gap-sweep.md) · [plan](gap-sweep/plan.md)
+· [nine SHA-256 pins](gap-sweep/files.sha256). From the root with Python
+3.12.8, curl, network access and external storage, run
+
+```sh
+python3 -m venv ../sweep-env
+../sweep-env/bin/pip install numpy==2.2.6 scipy==1.15.3
+../sweep-env/bin/python -I experiments/gap-sweep/fetch.py ../data
+../sweep-env/bin/python -I experiments/gap-sweep/score.py ../data > ../cases.csv 2> ../results
+../sweep-env/bin/python -I experiments/gap-sweep/check.py ../data ../cases.csv
+```
+
+No manual labeling. The downloader reads the supplement as text.
+Scoring checks the hashes, then reports raw and unique clicks, regular
+intervals and median absolute depth error in metres. The exclusion counts
+precede rows giving variant, day, flagged count and positives, other
+count and positives, baseline Brier and saving. The private CSV gives
+sender, first-tag grid second, gap, prior and future two-way indicators
+and both probabilities. Filter gap=1 and y=0 for every failed warning.
+Expect 10,946 rows and a check saving of −0.000172321 (rounded).
+
+## Uneven search clicks
+
+[T-568 result](../theories/failed/search-jitter.md) · [Plan](search-jitter/plan.md)
+· [S568C](../SOURCES.md#s568c-search-trains) · [S06](../SOURCES.md#s06-depth-and-posture)
+
+Tested with Python 3.12.8, NumPy 2.0.1 and SciPy 1.18.0. From the
+repository root use an external data directory. Inspect the pinned #480
+downloader before running. It reads the supplement as plain text.
+Alternatively supply the [eleven named files](search-jitter/files.sha256)
+in the same layout. No manual classification.
+
+```sh
+D="$(mktemp -d)"
+E=experiments/search-jitter
+mkdir -p "$D/ref/experiments/search"
+cp "$E/files.sha256" "$D/ref/experiments/search/"
+curl -fsSL https://raw.githubusercontent.com/Waland2/whales2human/8b86605a7f9675a8c83e07167982d8a6b90c6702/experiments/search-heading/fetch.py -o "$D/ref/experiments/search/fetch.py"
+cat "$D/ref/experiments/search/fetch.py"
+python3 -I "$D/ref/experiments/search/fetch.py" "$D/data"
+python3 -I "$E/score.py" "$D/data"
+python3 -I "$E/check.py" "$D/data"
+```
+
+Expect 1,981 scores, development MSE .13308923 (B), .13376936
+(shared), .13562059 (adjusted), 797/999 rotations at least as good.
+The scorer verifies hashes before reading, prints sequential exclusions
+and overwrites jitter.csv outside the repository. Each row gives day of
+year, A index in the pair (0 first), first-tag seconds, final A, B and
+target mark line numbers counting the header, latest A J, placebo flag
+(−1 unavailable), high flag, target, predictions and signed residuals.
+The checker separately uses decimal timestamps, lag differences,
+scalar medians and augmented least squares. Expect the same 319, 472,
+471, 433 and 286 windows by chronological date, predictions within
+1e−10. This checks implementation on the same recordings.
+
+## Turns after shared search clicks
+
+[T-610](../theories/current/shared-search.md) · [plan](shared-search/plan.md)
+· [primary](shared-search/score.py) · [recount](shared-search/check.py).
+Work from the repository root with an external input directory. Fetch
+Marques et al.'s 417,146,705-byte file from the public link on
+[lines 65–69 of the supplement](https://github.com/TiagoAMarques/SpermWhaleCueRates/blob/f35af43d1978877a95bf832dc5c2b2725512b377/SpermWhaleCueRatesSuppPub1.Rmd#L65-L69).
+From [Jacobs et al. v2](https://doi.org/10.17632/msvscjgtfp.2)
+download the ten sensor files listed below, unchanged, into `$D/S06`.
+Archive retrieval is the only manual step. No manual scoring or
+author scripts. Tested with Python 3.12.16.
+
+```sh
+D="$HOME/whales2human-inputs"
+mkdir -p "$D/S06"
+# Save clall.txt from the supplement at "$D/clall.txt".
+# S06 files, all ending in prh10.mat
+# sw14_119a  sw14_119b  sw15_061b  sw15_061c  sw15_078a  sw15_078c
+# sw15_090a  sw15_090b  sw15_091a  sw15_091b
+python3.12 -m venv "$D/turn-env"
+P="$D/turn-env/bin/python"
+"$P" -m pip install numpy==2.2.6 scipy==1.15.3
+"$P" -I experiments/shared-search/score.py "$D" --rows "$D/development.csv"
+"$P" -I experiments/shared-search/check.py "$D" "$D/development.csv"
+"$P" -I experiments/shared-search/score.py "$D" --april --rows "$D/april.csv"
+"$P" -I experiments/shared-search/check.py "$D" "$D/april.csv" --april
+```
+
+The scorer checks SHA-256 before reading. Each row names both first
+and last source lines (header 1). Suffix 0 means the first tag as
+recipient, 1 the second. Use `variant=main` for primary rows. `stay`,
+`history`, `cue` and `simple` are errors in degrees for no turn,
+history, adjusted history and the post-score adjustment to no turn.
+Negative `save` marks a miss relative to history. Positive `prior`
+or `closer` means turning toward the other's fixed starting direction
+before the first click or after issue, respectively.
+
+| Pair | Marks | Matches | Excluded for spacing | Forecasts | Bouts |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 119ab | 57,787 | 461 | 408 | 53 | 3 |
+| 061bc | 46,870 | 448 | 394 | 54 | 4 |
+| 078ac | 63,429 | 0 | 0 | 0 | 0 |
+| 090ab | 53,602 | 436 | 385 | 51 | 3 |
+| 091ab, separate | 50,241 | 499 | 438 | 61 | 6 |
+
+No duplicate times, competing links, exact copies of seven gaps or
+missing histories or outcomes. Starts must be within 3 s on #429's
+clock. The ten shifts per date gave one candidate in all (+30 s on
+061). Start a new bout after more than 15 s between candidate issue
+times. After keeping a match, require both next starts after issue
+and at least 5 s between decisions. Keep one pair per date and the
+[spent April date](#which-recordings-count) separate. Use the click
+clock on 091, which differs by 11.27 s from the coda clock in #429.
+The offsets come from whole recordings, so this is a retrospective
+test. A missing match cannot certify silence.
+
+Expected savings over history with free caller assignments are
+−1.530154° to +0.733381° and −0.491849° to +1.477137° respectively.
+The independent checker scans timestamps, computes angles from chord
+lengths and interpolates directions with sine weights. It checks
+all 158 and 61 main rows, including neighbors and errors within
+0.0000001°. It enumerates fixed assignments. Expect `beat stay 0`
+in both sets. For each switch count and last recipient retain the
+largest weighted gain so far, allowing either role at each bout start.
+Expect 12 changes to reach 0.5° on development, zero in April.
+
+**Delay check, post hoc.** At each eighth click take the two depths
+at the local marks. With gap z metres, assume 5 m total depth
+uncertainty, at most 12 m from source to own tag, 1,500 m/s and
+2 ms delay error. The lower bound on remote minus local time is
+`L = (max(0, z − 5 − 12) − 12)/1500 − .002` seconds. For a change
+from the first caller to the second, the right-minus-left delay
+must fall by at least the sum of successive L values less 50 ppm
+times the longer elapsed interval. Reverse the sign for the opposite
+switch. These scenario bounds need direct arrivals. They reject
+neither direction at 148 and 55 boundaries. Depth differences
+cannot measure horizontal range. In each pair of overlapping files
+at least 10,086 one-second samples differ
+by over 100 m in depth, supporting separate tracks. File coverage
+can include time off the animal. Median absolute pressure differences
+at clicks between the two archives range from 0.044 to 0.827 m.
+
+## Station front
+
+[Plan](station-front-plan.md) · [T-1620 · Regional activity](../theories/current/station-front.md) · Python 3.14.8 and NumPy 2.5.5.
+
+```sh
+curl -fL https://data.griidc.org/download/dataset/4056 -o ../gulf22.zip
+python -I experiments/station_front.py ../gulf22.zip --rows
+python -I experiments/station_front_check.py ../gulf22.zip
+```
+
+On 55 later dates, Brier loss rose from .133820 to .134403. There were 98 surges against 100 required. An independent minute-key pass recovered 13/98 and 349/3928 directly from the three CSVs.
