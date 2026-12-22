@@ -37,6 +37,7 @@ def forecast_shift(by):
         if by[d] and m is not None:
             out[d] = (sum((e["close"] - e["p"]) ** 2 for e in by[d]) / len(by[d]),
                       sum((e["close"] - min(1, max(0, e["p"] + m))) ** 2 for e in by[d]) / len(by[d]))
+    if not out: return math.nan, math.nan        # one date left: no forecast possible
     return tuple(sum(v[k] for v in out.values()) / len(out) for k in (0, 1))
 
 

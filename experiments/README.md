@@ -30176,6 +30176,23 @@ checks and the clock and coverage sensitivities.
 
 [Count measurable returns and check the design limit](tempo-support.md) with CPython 3.13. The upper bound and the example at 82 run without recordings.
 
+## T-PRNUM · Last word
+
+[T-PRNUM](../theories/failed/last-word.md) follows its [frozen plan](last-word-plan.md). Input: Assayag et al.'s
+table ([S19A](../SOURCES.md#s19a-retagged-deployment)) at `$D/S14/`; the scorer checks its SHA-256. It uses the
+standard library and `exchange_core.py`. The recount needs NumPy (tested with Python 3.13.18, NumPy 2.5.3).
+
+```sh
+F=dswp-2014-2016-retagged-maor-2025.csv
+python3 -I experiments/last_word.py --self-check
+python3 -I experiments/last_word.py "$D/S14/$F"
+python3 -I experiments/last_word_check.py "$D/S14/$F"
+```
+
+Expected: **67** exchanges, opener closed **29**, expected **30.9**, excess **−0.028 [−0.147, +0.102]**, `retire`.
+The recount prints the same counts and scores, with a slightly different interval from its own random
+draws. No manual steps.
+
 ## T-1115
 
 [Ten company studies](../theories/failed/company-signals.md) · [Plan](company-signals-plan.md) · [Replay](company_signals.py)
