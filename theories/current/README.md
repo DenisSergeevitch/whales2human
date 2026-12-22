@@ -6,6 +6,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 
 | Track | What a new contributor could bring |
 | --- | --- |
+| [T-1160 · Opening distributions](tempo-distribution.md) | Compare switching and heavy-tailed drift on new dates with noise and missed events independently assessed. |
 | [T-525 · Sustained roll](side-roll.md) | New paired recordings with both opening rhythms and enough banks from near level. |
 | [T-528 Rapid repeats](doublets.md) | New paired deployments with enough prior clusters on each date. |
 | [T-667 · Long pauses and speaker credits](long-gap-support.md) | Localize both callers around a 4–8 s gap. None of the ten cases from [#551](https://github.com/DenisSergeevitch/whales2human/pull/551) has reciprocal wearer credits on two tags. |

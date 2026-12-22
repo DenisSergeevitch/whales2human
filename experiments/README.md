@@ -27653,3 +27653,15 @@ checks and the clock and coverage sensitivities.
 
 [Count measurable returns and check the design limit](tempo-support.md) with CPython 3.13. The upper bound and the example at 82 run without recordings.
 
+
+## T-1160 Opening distributions
+
+[Report](../theories/current/tempo-distribution.md) · [Plan](tempo-distribution-plan.md) · [Date summaries](tempo-distribution.csv) · [Script](tempo-distribution.py)
+
+From the root with Python 3.11+ and the standard library, run
+
+```sh
+python3 -I experiments/tempo-distribution.py
+```
+
+On 880 next openings, switching beat Gaussian drift by 1.408 bits and heavy-tailed drift by 0.216. Copying had lower absolute log error than the switching mean. This checks date arithmetic from [Diamant et al. (2026), S82R](../SOURCES.md#s82r-recording-identifiers) and [Sharma et al. (2024), S01](../SOURCES.md#s01-dominica-dialogues). The original fits and auxiliary checks are described in the report. No external files are required for this summary check.
