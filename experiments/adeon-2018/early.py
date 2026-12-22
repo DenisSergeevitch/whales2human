@@ -87,7 +87,7 @@ def one_track(a):
     if not 100 <= len(d) <= MOST: return path.stem, None
     w, _ = lander.whales(d, cal, depth); return path.stem, (w, len(d), noise) if w else None
 
-def track(folder, dep, out):
+def track(folder, dep, out, jobs):
     depth = lander.DEPTH[dep.split("/")[0]]; paths = sorted(Path(folder).glob("*.npz")); tables = []
     for q in paths:
         with np.load(q) as z:
@@ -95,7 +95,7 @@ def track(folder, dep, out):
     cal = lander.fit_up(tables, lander.fit_array(tables))
     for _ in range(2): cal = lander.refine_up(tables, cal, depth)
     print({k: (np.round(v, 3).tolist() if isinstance(v, (np.ndarray, float)) else v) for k, v in cal.items()})
-    with Pool(8) as p: r = dict(p.imap_unordered(one_track, [(q, cal, depth) for q in paths], chunksize=4))
+    with Pool(jobs) as p: r = dict(p.imap_unordered(one_track, [(q, cal, depth) for q in paths], chunksize=4))
     files = {k + ".flac": v for k, v in r.items() if v}
     with open(out, "wb") as f: pickle.dump(dict(depth=depth, station=dep, cal=cal, files=files), f)
     print(len(paths), "segments,", len(files), "with whales,", sum(len(v[0]) for v in files.values()), "trains")
@@ -110,4 +110,4 @@ if __name__ == "__main__":
         with Pool(a.jobs) as pool: r = list(pool.imap_unordered(detect, todo))
         print(len(todo), "recordings,", r.count(1), "new,", r.count(-1), "errors,", round(time.time() - t), "s")
     else:
-        w = Path(a.args[0]); track(w / (a.args[2] if len(a.args) > 2 else "clicks"), json.loads((w / "index.json").read_text())["deployment"], a.args[1])
+        w = Path(a.args[0]); track(w / (a.args[2] if len(a.args) > 2 else "clicks"), json.loads((w / "index.json").read_text())["deployment"], a.args[1], a.jobs)

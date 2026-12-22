@@ -4,13 +4,14 @@
 
 PARENT is experiments/adeon of #1254 at commit 3bca269f. Speeds are bearing rate x range over 120 s. Predictors use clicks before the forecast only,
 and the outcome uses the range known at the forecast."""
-import argparse, datetime as dt, pickle, sys
+import argparse, datetime as dt, os, pickle, sys
 from multiprocessing import Pool
 sys.path.insert(0, sys.argv[1])
 import numpy as np
 from heading import PRIOR, SPREAD, axis, boot
 from neighbours import copy_share, separation, sperm
 
+JOBS = int(os.environ.get("JOBS", 8))
 W, BACK = 120, (1 / 3, 1.5)          # s, window; h, the earlier course comes from 20 to 90 min before
 NAN = (np.nan,) * 4
 
@@ -44,7 +45,7 @@ def load(paths, skip=()):
     for p in paths:
         with open(p, "rb") as f: d = pickle.load(f)
         jobs += [(k, v[0], d["depth"], d["station"][:3]) for k, v in sorted(d["files"].items()) if k.split(".")[-2][:8] not in skip]
-    with Pool(8) as p: return p.map(recording, jobs, chunksize=4)
+    with Pool(JOBS) as p: return p.map(recording, jobs, chunksize=4)
 
 def solve(v):
     """Common velocity from one row (speed, error, bearing) per whale, shrunk towards zero."""
@@ -126,7 +127,7 @@ def report(F, wide, draws=200):
     print(f"neighbours at least {wide:.0f} degrees away"); a = show("A neighbours, given own movement", day, own, z[:, 0], z[:, 3])
     b = show("B neighbours, given own and earlier course", day[g], e[g], z[g, 0], z[g, 3]); show("  earlier course, given own", day[g], own[g], z[g, 0], z[g, 4])
     show("D change of the neighbours, given own", day[c], own[c], z[c, 0], z[c, 5]); m = moments(F)
-    with Pool(8) as p: sim = np.array(p.map(shared_only, [(F, m, s, wide) for s in range(draws)], chunksize=5))
+    with Pool(JOBS) as p: sim = np.array(p.map(shared_only, [(F, m, s, wide) for s in range(draws)], chunksize=5))
     print("  shared course only:", {k: round(float(v), 3) for k, v in m.items()})
     for n, v, s in (("A", a, sim[:, 0]), ("B", b, sim[:, 1])): print(f"C {n} observed {v:+.3f}, whales that only share a course {s.mean():+.3f} (95% {np.percentile(s, 2.5):+.3f} to {np.percentile(s, 97.5):+.3f}), share at or above observed {(s >= v).mean():.3f}")
 
