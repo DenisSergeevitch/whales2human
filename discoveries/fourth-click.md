@@ -28,4 +28,6 @@ The development sample excludes disputed duplicate assignments. Row 110 uses a n
 
 **Does the other voice leave room?** In a [follow-up on reused recordings](../theories/failed/fourth-return.md), sharp openings predicted the caller reaching seven on the early dates. Delaying the predicted start of the other voice failed the comparison with shifted cues. On the May dates only one group allowed the labels to move.
 
+**Outside the launch comparison.** On 1981–1995 and 2018–2020 Caribbean recordings outside the published W04 launch comparison, the frozen rule gave 7/19 matched sharp cases reaching seven against 0.33 expected, on nine matched dates, five of them with hits ([T-28](fourth-click-new-encounters.md)). 10 of the 19 cases carry the unit label `UNK`, so the number of independent whale groups is unknown, and the source audio is not public, so a coda-boundary convention is not excluded. The 2018–2020 hits all come from two days of Dominica project files. These are recordings of the same population outside the W04 launch comparison, not a new population; the Mediterranean collection has no eligible openings.
+
 [Counts by date and how to add them](../experiments/README.md#fourth-click) · [Test the ending against independent annotations](../theories/current/endings.md) · [Birth-exclusion robustness](fourth-click-birth-robust.md)

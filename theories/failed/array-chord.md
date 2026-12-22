@@ -7,6 +7,8 @@ speed tested. At 1,400 m/s with 1 ms slack both channels 1 and 4 would
 then need the single slot 80 m from channel 3. No assignment works.
 That alternate correlation was only +.460. We do not accept the peak.
 
+*Update, 22 December 2026: [T-1218](../current/vertical-line.md) finds which assumption failed. The hydrophones are about 25 m apart, not 20, and the cable bends. The clocks are in step. On such a cable the path of file 005 is possible.*
+
 A second problem concerns the original, stronger matches. Could their
 four times fit one direct pulse if we varied the speed freely? In the
 straight, constant-speed model below, the fastest possible fit at

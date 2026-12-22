@@ -2,7 +2,7 @@
 
 A map of published work and public data relevant to one question: **does a sperm whale's sound predict what another whale does next, beyond that whale's prior behaviour and the shared situation?** Searched 2026-12-20. Where noted, a summary comes from an abstract and the full text was not read. Check the original before citing a number. Add papers by PR, and say what each one changes for a test here.
 
-[Sources we use](SOURCES.md) · [Open questions](theories/current/) · [Failed tests](theories/failed/) · [Log](LOG.md)
+[Sources we use](SOURCES.md) · [Published results by strength of support](discoveries/published.md) · [Open questions](theories/current/) · [Failed tests](theories/failed/) · [Log](LOG.md)
 
 ## The short version
 
@@ -11,7 +11,7 @@ A map of published work and public data relevant to one question: **does a sperm
   - Codas occur in multi-whale exchanges, and overlap more often than chance.
   - Coda form shifts with context: a birth, pilot whales, ship noise.
   - The estimated median active space of a coda is about 4 km (Jacobs et al. 2024), depending on depths and noise.
-- **Not established in the works examined here** (some read from abstracts only). That a coda changes what a *different, identified* whale does next. The gap is whether an identified partner’s call adds information beyond the listener’s own observed prior behaviour; the strongest published forecasting claim (WhaleLM) is not framed that way. No coda playback to sperm whales appears in the works we checked.
+- **Not established in the works examined here** (some read from abstracts only). That a coda changes what a *different, identified* whale does next. The gap is whether an identified partner’s call adds information beyond the listener’s own observed prior behaviour; the strongest published forecasting claim (WhaleLM) is not framed that way. The only systematic coda playback to sperm whales that we found is Rendell & Whitehead 2005, *Mar Mamm Sci* [doi:10.1111/j.1748-7692.2005.tb01230.x](https://doi.org/10.1111/j.1748-7692.2005.tb01230.x). It played codas of the own clan and of another clan to four groups off northern Chile, saw no consistent reaction and had low power ([details and three older reports](discoveries/published.md#responses-shown-by-experiment)).
 - **Disputed.** Whether whales "take turns". Under a within-whale null, quick replies within 2 s are *rarer* than chance, not commoner. A provisional, unmerged analysis on tags ([draft #124](https://github.com/DenisSergeevitch/whales2human/pull/124)) finds the same depletion when the tagged whale itself replies (O/E 0.49) and when another whale replies (0.50) on the S19A dates. On separate 2018 tags the other-whale interval (0.62–1.05) includes parity.
 
 ## 1. Exchanges and timing

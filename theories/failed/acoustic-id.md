@@ -136,11 +136,22 @@ conditions and we cannot separate those from an individual signature.
 Omit one scored date at a time with fits fixed. The full score
 ranges from .5183 to .5372 in development and .3516 to .4545
 on replay. Dropping 26 March, the largest known group, leaves
-6.02% date-weighted recall. Dropping each true name instead gives
-.5245–.5343 where defined and .3516–.4567 on replay. Dropping
-FORK makes development recall undefined. The replay deficit to P
-persists under every single deletion, though removing LAIUS drops
-the false-name rate to 8.65%. These are influence ranges.
+6.02% date-weighted recall. Dropping one true name at a time gives
+**.5229–.5343** in development where defined and .3516–.4567 on
+replay. The endpoints in development come from omitting TBB and
+PINCHY respectively. Dropping FORK makes development recall undefined.
+The replay deficit to P persists under every single deletion, though
+removing LAIUS drops the false-name rate to 8.65%. These are
+influence ranges.
+
+**Correction [#1167](https://github.com/DenisSergeevitch/whales2human/pull/1167) to [#182](https://github.com/DenisSergeevitch/whales2human/pull/182).**
+As [@DenisSergeevitch noted in review](https://github.com/DenisSergeevitch/whales2human/pull/182#pullrequestreview-6451439284),
+the original lower endpoint .5245 is the score without ATWOOD.
+Omitting FRUIT gives .5238. All 17 eligible calls on 29 April 2014
+were TBB’s only development calls. Thus `omit TBB` and
+`omit 2014-04-29` remove the same rows and both give .5229 in the
+[scorer](../../experiments/acoustic_id.py) output. The fits, predictions
+and verdict are unchanged.
 
 ### Check the errors
 

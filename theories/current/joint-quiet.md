@@ -63,3 +63,58 @@ or calibrated significance test.
 Seek repeated events on several new dates with verified source and
 wearer clocks. Match on prior pitch trend, swimming phase and activity
 before the call. Require the margin after removing any one date.
+
+## Third-party check (@aklto, same dates)
+
+A [separately coded recheck](../../experiments/joint-quiet-recheck.md)
+rebuilt the same 51 cues and 17 hits. It matched shifts of both tags on
+each tag's absolute pre-window level (×1.25). 36 cues from three dates
+could be matched. The 15 that abstained include both March 19 cues and
+4 of the 17 hits. On the 36, the gain without April 1 is 24.3 points
+(36.7% vs 12.4%). March 31 holds 30 of them, in six time clusters over
+eight hours, and alone gives 33.3% vs 16.2%. So the absolute pre-window
+level does not explain the gain on the matchable cues. Regression
+toward a local baseline was not tested by the plan, and significance is
+not calibrated. Three hits (2196, 2200, 2207) do look like regression cases.
+
+This does not contradict the fragility above. Without April 1, the
+gain rises from 8.3 to 23.5 points with all 10–300 s shifts as controls
+and only the 36 scored cues, mostly because March 19 (0 of 2) drops
+out. The matching itself adds about one point. With March 19 counted at
+zero gain, the matched gain without April 1 is 16.2 points.
+
+After other external codas on the same tags, no gain over matched
+shifts was detected (+4.9 points). *Corrected after @DenisSergeevitch's
+review of #1179 (post hoc).* The recheck had called 237 of them
+strictly single-tag, but its match ignored codas that the other tag
+logged as its own wearer's. 164 of the 475 candidates match a coda on
+another tag, almost all a wearer row. 311 codas logged on one tag only,
+171 scored, gain 4.5 points (5.3 on March 31, against 8.2 for each tag
+alone at the joint cues). Whether codas logged on two tags differ stays
+open. 161 of the 164 match a wearer row, so they are mostly the other
+tagged whale's own codas, which #1112's selector removes from the joint
+cues. They gain 17.8 points on March 31 (46 codas, descriptive) and 0.1
+with equal dates, pulled down by three March 19 codas at −27.6 (9.3
+without March 19). This says nothing about third-party codas heard on
+two tags.
+
+*Added after #1179 was opened (post hoc).* @abarsegov with OpenAI Codex
+ran three exploratory checks on the same records
+([#1179 comment](https://github.com/DenisSergeevitch/whales2human/pull/1179#issuecomment-7942924496),
+[write-up](https://github.com/abarsegov/whales2human/blob/dc4c8b78b4813cad33b8c836eb30e5226942fa26/experiments/joint-mirror-results.md)),
+and the recheck recomputed them with the same numbers. Against the
+recheck's matched controls, the earlier side gains 9.1 points where the
+later side gains 24.3, leaving 15.2 points from two dates. Their pairing
+statistic E is the joint later rate at the same coda minus the rate when
+the two tags are paired across different codas of the same time
+cluster; D is E minus its earlier-side version. Their frozen
+synchronized-shift test moves both tags and all cues together, with
+equal date weights fixed in advance. E is reached by 55 of 436 shifts
+(12.6%) with equal dates, and D by 33 (7.6%) pooled; the rule allowed at
+most 5%. They note that the favourable two-date result cannot replace
+those requirements. So joint settling is not shown to be specific to the
+coda times. In the recheck's reading, each failure has its own cause: E
+with equal dates fails through the two-cue March 19 date, D pooled
+through the bulk of March 31. Their table shows that March 31, which
+holds 39 of the 49 cues, does not show specificity on its own (E reached
+by 46 shifts, D by 123).

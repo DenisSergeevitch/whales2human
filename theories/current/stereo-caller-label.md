@@ -18,7 +18,7 @@ to test.
   can drift or jump as the tag moves. The label uses no loudness, no
   `Focal` flag and no table pulse interval, but it does use the
   annotated click times.
-  - Our open [tag audio audit (#748)](https://github.com/DenisSergeevitch/whales2human/pull/748)
+  - Our [tag audio audit (#748, merged 2026-12-22)](https://github.com/DenisSergeevitch/whales2human/pull/748)
     found that the table's caller labels track loudness, so agreement
     with them cannot validate identity. Its stereo rule, one
     absolute-lag threshold against the focal flag, was uninformative

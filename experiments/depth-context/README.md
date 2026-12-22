@@ -123,3 +123,5 @@ python3 -IB experiments/depth-context/verify.py "$out"
 phase scores, depth support and exclusions. [Verify](verify.py)
 recounts all 12 model losses in 68 daily rows from 8,778 predictions
 across repeated analyses and reports means on fully covered tags.
+
+[Day decomposition](residuals.md) · [#1172](https://github.com/DenisSergeevitch/whales2human/pull/1172). Matching forecast spread recovers .002106 of the .005345 centered manual gain. Ranking improved on four of five mixed-label dates.

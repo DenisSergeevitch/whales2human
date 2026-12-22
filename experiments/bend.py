@@ -9,6 +9,7 @@ from decimal import Decimal
 from itertools import accumulate, product
 from math import acos, cos, degrees, log, sin
 from pathlib import Path
+from runpy import run_path
 
 import numpy as np
 from scipy.io import loadmat
@@ -19,9 +20,9 @@ TEST = "103a"
 FLAGS = {"106a": 30655, "114b": 23390, "119a": 33470, "061b": 26830,
          "078a": 35600, "085a": 34260}
 TOL = Decimal(".002")
-HASHES = {name: digest for digest, name in
-          (line.split() for line in Path(__file__).with_name("inputs.sha256")
-           .read_text().splitlines() if line.strip() and not line.startswith("#"))}
+
+study_manifest = run_path(str(Path(__file__).with_name("check_inputs.py")))["study_manifest"]
+HASHES = study_manifest("bend.sha256")
 
 
 def checked(root, name):

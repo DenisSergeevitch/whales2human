@@ -220,6 +220,21 @@ another non-wearer start within 3 s after 10/41 larger-caller cues and
   caller. The table cannot separate interleaved callers from off-axis
   distortion of a single caller's IPI. It therefore cannot show that a
   non-wearer's class is stable from one coda to the next.
+- **Table errors (added by [#748](https://github.com/DenisSergeevitch/whales2human/pull/748), corrected 2026-12-22 after review).**
+  A blind check against tag audio found about 22.5 % of S19A pulse
+  intervals of other whales' codas wrong on sw061b, almost all too low
+  and at table values of 2.72 ms or below
+  ([audit](../current/audio-ipi.md#what-depends-on-non-wearer-table-ipis)).
+  Re-running this scorer with non-wearer values perturbed by that
+  profile (200 draws) leaves the pooled difference negative in 182 draws
+  (median −0.063, −0.170 to +0.021). The larger-caller group grows from
+  41 to a median of 71 codas (59–83), and 31 of those were not larger in
+  the published labels. Nearly all of these changes fall on 2 March 2015,
+  where 120 of the 179 development cases have a non-wearer value at or
+  below 2.72 ms. The size classes on that date therefore carry many
+  table errors. The first version of this note used a uniform error
+  model, an unrealistic worst case, and said that table errors dominate
+  group membership; that is withdrawn.
 - 126 development codas lay within 0.10 ms of the wearer and were not
   used. Some may be other whales of the wearer's size.
 

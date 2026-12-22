@@ -1,0 +1,16 @@
+case,reading,note
+2,3.11,clean P0 P1 P2 P3 at 0 3.11 6.22 9.37
+6,3.0-3.2,loud complex clicks; P0-P1 3.00-3.23 and P1-P2 3.15-3.18 vary between clicks
+11,ambiguous,overlapping clicks of another source; weak 3.1 candidate only
+12,ambiguous,dense multipath 0 0.68 1.39 2.87 3.8; no regular train
+14,2.42-2.58,sharp -2.45 0 2.55 only; spacings 2.45 and 2.55
+15,3.12,broad hump -0.15 and sharp spike 0 repeat at 2.96 and 3.1; P2 6.08
+21,3.15-3.35,weak; P1 3.15-3.33 P2 6.46-6.54 P3 9.62; other-source clicks overlap
+22,3.13,clean spike train 0 3.12 6.26 with hump before each
+23,3.18,train 0 3.2 6.35 9.53 12.7 plus a copy at +1.07 (echo)
+24,3.15,0 3.14 6.32; hump 2.2-2.4 in between
+25,3.08-3.3,P0 -3.1; 0; 3.2-3.39; 6.32-6.48; 9.66: mean spacing 3.19
+26,3.05-3.15,messy; train 0 3.05 6.1 9.3 12.4 with an echo copy at +1.01; another source in one click
+32,3.08-3.2,P1 onset 2.99-3.11; P2 6.17-6.36; P3 9.35-9.59; P4 12.6: mean 3.15
+33,2.64,reverberant but 2.64 5.27 7.89 10.61 repeat in all clicks; variable 1.2-1.5 peak is not on the train
+36,ambiguous,decaying reverberation only, nothing after 3.2 ms

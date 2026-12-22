@@ -6,6 +6,25 @@ In [W03](../../discoveries/paired-starts.md), both voices sometimes began the ne
 
 Once both voices were already clicking, [moving the next forecast away from a close approach](../failed/click-separation.md) increased timing error. The earlier prediction below remains open.
 
+[Start order at click four](../failed/onset-order.md) also lost to B's
+own rhythm. In 32 of 40 pairs scored in both directions, both series
+shortened their intervals. [Holding dates and opening classes fixed](../../experiments/onset-order/shape.md)
+gave 30.73 expected. Both series followed the W03 split five in 15 of 17
+large joint changes. [Eleven of those 15](../../experiments/onset-order/advance.md)
+already had two split prefixes. In both changes from regular openings
+both tracks stretched their fourth gap. Seek new cases with a stretch
+on just one independently localized track.
+
+[Counting shared repetitions](../../experiments/onset-order/phrase.md)
+gave a timing gain that reversed without March 19. Both switches to
+the other named form occurred on March 26. The same transition had
+one visible prior round in one annotation and six in another.
+
+[After a one-sided change](../../experiments/onset-order/lead.md),
+first matches came once on return one, twice on two and never on
+three. Only five of 17 changes had complete follow-up. Seek localized
+pairs where the first role does not repeat before the match.
+
 [A related first-gap forecast](../failed/latest-gap.md) lost to the last opening assigned to the wearer. Whether both voices will change together remains open.
 
 In [#1089](../failed/reversal.md), the cue improved on B's recent reversal
@@ -24,6 +43,10 @@ Moving the decision to the [first click](../failed/first-click-clock.md) allowed
 A [related forecast on development dates](../failed/quarter-step.md) moved the next opening toward another voice after its second click. That raised error by 5.90 ms. It leaves the earlier joint switch question open.
 
 The [turn and call forecast](../failed/section-support.md) lost on four of five later dates. A [methods note](../../experiments/section-support.md) checks whether an association can be tested within sections.
+
+In a [two-tag timing check](../failed/click-order.md), both recorders put click three after the other start in 19 of 28 pairs. One date supplied 26 pairs. The second tag ruled out no additional clicks. Order alone missed every simulated shift of 10 ms or less.
+
+The [return history comparison](../failed/return-history.md) found a stronger timing baseline by allowing a peak near the returning role's previous period and including recent starts. Adding the other role's continuing clicks increased average loss. Test the timing baseline on new localized tracks before attributing a switch to the other whale.
 
 ## Proposed test
 
@@ -96,6 +119,16 @@ The [whole-track check](../../experiments/track-roles.md) found a small timing g
 ## Can a second recorder recover the ornament label?
 
 [#1052](https://github.com/DenisSergeevitch/whales2human/pull/1052) compares directions on fixed source labels. A [paired source check](../../experiments/ornament-agreement.md) finds seven disagreements on candidate views across two dates. One survives matching the nearby click counts and local role pattern. Before relying on this cue for joint changes, check whether independent annotation on both channels preserves the candidate and when it becomes identifiable. Neither recording alone gives ground truth.
+
+## Does a close pair predict the next one?
+
+Allow general clustering. After two starts 1–5 ticks apart, do the next two roles start close together more often than after longer gaps? Holding both timing distributions and the order fixed in law, [a design calculation](../../experiments/recurrence-power.md) finds at most 27.44% and 31.38% power at 5% size on two views, even optimizing disjoint forecast times for a specified contrast. This failed the 80% requirement before scoring the association. More separate encounters and a model that generates successive histories are needed.
+
+The [cross-voice tempo forecast and shape sensitivity](../failed/tempo-forecast.md#review-correction-cross-tag-focal-claims) ([PR #9](https://github.com/DenisSergeevitch/whales2human/pull/9)) also failed after excluding a disputed focal opportunity identified in review. On 54 opportunities from five development dates, the wearer’s last span beat both forecasts; shifted cues also beat actual ones. This does not test joint starts or movement. New independently assigned paired tags remain needed. This overlaps the [merged recipient-pace test (#6)](../failed/recipient-pace.md) on 31/54 cue/target pairs; neither is independent evidence. [Comparison](../failed/tempo-forecast.md#relation-to-the-merged-recipient-pace-test-6).
+
+@ignatnikitenko ([#491](https://github.com/DenisSergeevitch/whales2human/pull/491)) tested [waiting until a regular opening is impossible](../failed/regular-deadline.md). The 200 ms wait fails only if W03’s caller assignments and direct paths hold. The [voice check](https://github.com/DenisSergeevitch/whales2human/pull/77) leaves March 1917/1918 ambiguous and May A6/b6 unlocated in the audio. March 1784/1785, the only pair separated by voice, fits. Test shorter expectations against B’s own rhythm on new dates.
+
+The [side-by-side test](side-by-side.md) followed up to 16 foraging whales at once by direction off Hawaii. Their search clicks show no clear response to each other. Others follow less than about 5% of a change of pace, and one click moves another's by less than about 4 ms. The question about codas remains open.
 
 ## Which lag contrasts survive a change of callers?
 
