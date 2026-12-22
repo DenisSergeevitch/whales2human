@@ -1,0 +1,38 @@
+early1: 6 start times, 30 min
+  planned, 8 kHz: T-1152 limits FAILED, clicks 8750, one channel shifted 225, all shifted 2
+    {'strong': 7590.0, 'x': 5.3004, 'y': 5.1664, 'z': 5.963, 'xy': 91.101, 'xz': 91.0288, 'yz': 87.4007, 'cond': 14.299, 'leg_cv': 0.06359}
+  planned: a click from within 8 degrees 0.4 to 1.5 s earlier 0.843, in another file 0.080
+  post hoc, as recorded: 0.978 of 8948 clicks fit the array, channel offsets (us) [-2.1 -2.1  0.4] SD over files [2.5 1.9 4.2], click to click 1.35 deg
+  post hoc, channel 4 late by 125 us: 0.015 of 8943 clicks fit the array, channel offsets (us) [  -2.1 -126.9    0.5] SD over files [2.6 1.9 4.2], click to click 1.55 deg
+
+early2: 6 start times, 72 min
+  planned, 8 kHz: T-1152 limits FAILED, clicks 8434, one channel shifted 224, all shifted 1
+    {'strong': 7237.0, 'x': 5.0782, 'y': 5.4766, 'z': 6.1693, 'xy': 89.7064, 'xz': 99.4583, 'yz': 87.4074, 'cond': 16.193, 'leg_cv': 0.08087}
+  planned: a click from within 8 degrees 0.4 to 1.5 s earlier 0.937, in another file 0.003
+  post hoc, as recorded: 0.983 of 8582 clicks fit the array, channel offsets (us) [-2.5 -4.  19.1] SD over files [ 4.8  5.3 16.6], click to click 1.32 deg
+  post hoc, channel 4 late by 125 us: 0.054 of 8558 clicks fit the array, channel offsets (us) [  -2.5 -128.8   19.1] SD over files [ 4.9  5.3 16.4], click to click 1.88 deg
+
+known: 12 start times, 96 min
+  planned, 8 kHz: T-1152 limits FAILED, clicks 57762, one channel shifted 1907, all shifted 3
+    {'strong': 52061.0, 'x': 5.1816, 'y': 5.2872, 'z': 5.4694, 'xy': 92.5693, 'xz': 92.0183, 'yz': 87.2549, 'cond': 4.888, 'leg_cv': 0.02237}
+  planned, 16 kHz: T-1152 limits passed, clicks 64118, shifts not run
+    {'strong': 58844.0, 'x': 5.2007, 'y': 5.3325, 'z': 5.4373, 'xy': 91.1962, 'xz': 92.369, 'yz': 88.6076, 'cond': 5.064, 'leg_cv': 0.01818}
+  planned: a click from within 8 degrees 0.4 to 1.5 s earlier 0.932, in another file 0.085
+  post hoc, as recorded: 0.977 of 59098 clicks fit the array, channel offsets (us) [-7.1  0.8  4.4] SD over files [5.2 2.3 9.7], click to click 1.29 deg
+  post hoc, channel 4 late by 125 us: 0.329 of 58894 clicks fit the array, channel offsets (us) [  -7.1 -123.9    4.4] SD over files [5.2 2.3 9.6], click to click 1.31 deg
+  post hoc, 16 kHz: 0.998 of 64238 clicks fit the array, channel offsets (us) [-6.3  3.5  3.8] SD over files [3.2 1.8 6.4], click to click 0.71 deg
+  planned: 16 kHz clicks 64118, found at 8 kHz within 1 ms 44736, directions differ by 1.49 deg (median), 95% below 3.91
+post hoc, development files: clicks at 16 and 8 kHz, runs at 16 and 8 kHz, runs found in both, backwards at 16 and 8 kHz
+  AMAR384.20191003T134618Z.flac 3030 1546 7 0 0 0 0
+  AMAR384.20181129T100618Z.flac 8155 7526 6 3 2 0 0
+  AMAR705.20191102T163958Z.flac 8572 8132 8 5 5 0 0
+  AMAR384.20191003T140618Z.flac 5103 3203 4 4 2 0 0
+  AMAR384.20191030T052618Z.flac 4811 4070 4 1 1 0 0
+  AMAR384.20181129T094618Z.flac 8867 8001 3 0 0 0 0
+  AMAR384.20181129T112618Z.flac 4527 3993 4 3 2 0 0
+  AMAR384.20191004T014618Z.flac 9539 8458 3 2 2 0 0
+  AMAR384.20181129T104618Z.flac 6786 6055 2 1 1 0 0
+  AMAR384.20181129T114618Z.flac 6895 6113 2 1 1 0 0
+  AMAR384.20181129T124618Z.flac 2750 1770 2 1 0 0 0
+  AMAR384.20191003T144618Z.flac 4450 3545 2 1 1 0 0
+  all 73485 62412 47 22 17 0 0

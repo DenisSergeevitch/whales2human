@@ -116,6 +116,14 @@ also failed to improve a separate wearer forecast on later dates.
 The joint change question needs a forecast before the second start,
 with recent tempo and sound arrival checked on new localized pairs.
 
+## When both voices return
+
+If B starts one second after A and both repeat at equal periods, B should still lag by one second. A model favoring nearly simultaneous returns predicts a smaller gap. In [the paired-return test](../../experiments/duet/README.md) (@ERuban, [#1604](https://github.com/DenisSergeevitch/whales2human/pull/1604)), we changed how the two predicted times fit together without changing either voice's individual timing distribution.
+
+Both labels returned within eight seconds in 120 of 154 later windows. Their starts fell within half a second of each other in 66. Favoring proximity beat a simple shared tempo on all six dates. Against a stricter tempo rule it won on three, and its average advantage disappeared without 24 April 2016 (three pairs). Neither comparison favored proximity on average in May 2018, where the labels were coarser. The [lag correction](../../experiments/duet/challenge.md) followed the first run.
+
+This cannot tell us whether a whale will answer. Compare the two clocks on fresh staggered openings with both animals localized, their earlier motion measured and continuous coverage of possible nonreturns.
+
 ## Can one return settle several forecasts?
 
 Yes. In [#255](https://github.com/DenisSergeevitch/whales2human/pull/255)

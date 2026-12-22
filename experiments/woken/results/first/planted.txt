@@ -1,0 +1,4 @@
+starts 36, effort times 1: +0.3 rank points, found 0.02
+starts 36, effort times 1.1: +14.5 rank points, found 0.90
+starts 36, effort times 1.2: +20.9 rank points, found 1.00
+starts 36, effort times 1.4: +28.5 rank points, found 1.00
