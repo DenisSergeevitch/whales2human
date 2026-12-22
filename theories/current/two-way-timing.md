@@ -1,6 +1,6 @@
 # T-1182 · When two tagged whales start codas close together, who started first at the source?
 
-[PR #1182](https://github.com/DenisSergeevitch/whales2human/pull/1182) · @maxoon-netizen · 2026-12-22 · exploratory reanalysis · [frozen plan](../../experiments/two-way-timing-plan.md) · [reproduce](../../experiments/README.md#two-way-timing-on-two-tag-dates)
+[PR #1182](https://github.com/DenisSergeevitch/whales2human/pull/1182) · @maxoon-netizen (Max Solomonenko) · 2026-12-22 · exploratory reanalysis · [frozen plan](../../experiments/two-way-timing-plan.md) · [reproduce](../../experiments/README.md#two-way-timing-on-two-tag-dates)
 
 **Inconclusive: too few pairs.** Only 15 pairs of codas, one credited to each of two tagged whales and recorded on both tags, exist in S19A, and only 3 of them start within 0.5 s of each other. The frozen rule needed 8. In all 15 pairs, though, the two tags agree on the lag between the codas to within 5.2 ms. None of the 15 was a "blind" start, where neither whale could have heard the other's onset before starting. **All of this assumes the `Focal` credits are right.** If one whale made both codas of a pair, the two lags would also agree and 2τ would be near zero, so the timing alone cannot tell two close whales from one source credited to both tags. A post hoc pulse-interval check (below) supports two voices in the 3 close pairs, but not in 4 of the other pairs. *(Made conditional 2026-12-22 after review.)*
 
