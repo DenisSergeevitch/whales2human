@@ -1,0 +1,28 @@
+rank,plan,decision,reason
+1,role-renaming-plan.md,use,
+2,vowel-switch-plan.md,use,
+3,buzz-bend-plan.md,out,constants: recording origins and joint time bounds are given only through #119 and #236
+4,deep-cadence-plan.md,use,
+5,rhythm-maturation-plan.md,out,program: caller ages come from role_from_voice.py
+6,role-recovery-plan.md,use,
+7,tempo-return-plan.md,out,program: the fit is search_time.py and recording origins come from #119
+8,final-buzz-plan.md,use,
+9,calf-gap-plan.md,out,input: marks read from a drawing in a paper
+10,mbarc-flip-audit-plan.md,out,input: raw audio
+11,remote-join-plan.md,out,program: imports three earlier programs unchanged
+12,array-pace-plan.md,out,input: raw audio
+13,two-tags-plan.md,use,
+14,search-time-plan.md,use,
+15,backtrack-plan.md,out,program: reuses the cases and predictors of T-179 exactly
+16,five-click-scaling-plan.md,out,no blind score: all outcomes were seen before the commit
+17,recipient-pace-plan.md,out,constants: tag release cuts are given only in the W02 program
+18,size-wait-plan.md,use,
+19,three-order/missing-voices-plan.md,out,no score: an audit without a decision rule
+20,depth-credit-plan.md,use,
+21,buzz-origins-plan.md,out,no score: a literature search and thirty sensitivity passes under another plan's rules
+22,depth-order-plan.md,out,constants: tag release cuts are given only in three_click_pitch.py
+23,dive-phase-plan.md,use,
+24,sustained-strokes-plan.md,use,
+25,paired-snr-plan.md,out,input: raw audio and results known before the commit
+26,reciprocity-plan.md,use,
+53,wearer-join-plan.md,control,supported result whose plan was written for a blind check

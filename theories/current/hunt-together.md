@@ -41,7 +41,7 @@ All in the stricter form, chosen after the score.
 Moving one record by 10 minutes still gives +.25, by 30 minutes +.12. They overlap in time and need not leave together.
 
 **Corrected 2026-12-22.** The first version of this page read the last chance level as "most of it is shared dives". That does not follow, and dive-by-dive coordination is **not shown** here.
-A stricter follow-up, pending in [#1357](https://github.com/DenisSergeevitch/whales2human/pull/1357) ([page at that commit](https://github.com/DenisSergeevitch/whales2human/blob/4feaf0451/theories/failed/stay-in-step.md)), asks whether starting together after a rest is enough.
+A stricter follow-up, [T-1357](../failed/stay-in-step.md), asked whether starting together after a rest is enough. It is enough to explain the link, and no adjustment dive by dive was detected.
 
 ## Which pairs
 

@@ -6,11 +6,15 @@ This is a good first project for someone who has access to a new, independently 
 
 The [May waveform audit](may-boundaries.md) found no clear contradiction but missed one of three marked continuations in matched windows. The boundary question remains open.
 
+The [closing-gap voice check](closing-voice.md) asked whether the clicks that follow a W01 closing gap, from one to fourteen per valid event here (twenty in one excluded event), carry the caller's own pulse spacing or a companion's. None of 30 valid focal events and 1 of 17 non-focal events showed a tail more than 0.10 ms from the caller. That is inconclusive: at least one companion lies within 0.10 ms of the caller's pulse spacing in 26 of the 30 focal events, and none is separable in 20, so a companion's click could pass unnoticed. The question needs a cue that separates same-sized companions, such as per-click level or angle of arrival.
+
 [Moving the boundary](moved-boundary.md) in [PR #107](https://github.com/DenisSergeevitch/whales2human/pull/107) rejoined rows less than 600 ms apart on the old recordings. W01 kept most of its Dominica advantage, but the test gives no verdict. Clicks that nobody marked remain untested. [Listening past the end](post-ending-audio.md) in [PR #619](https://github.com/DenisSergeevitch/whales2human/pull/619) found no peak passing the similarity rule after any of 18 matched W01 forecasts in WhAM audio (0.00 expected). On those clips the rule recovered known clicks in only 13 of 18. That is two short of the frozen minimum, so again no verdict.
 
 In [T-38](../failed/sixth-click.md), a sixth mark in the preceding voice did not reliably improve forecasts of a sixth in the next one. Both outcomes depended on where the annotations stopped. That leaves the independent check below open.
 
 On the S62R remote audio, a pulse-interval test of whether [7-click rows are merged calls](remote-sevens.md) left 7 of 9 W04 sharp sevens unresolved. One row showed a pulse-interval break after click 4, but it overlaps another annotated row. One row read as a single source.
+
+A [one-click omission replay](../failed/w04-first-mark.md) created two new sharp sevens in the Pacific catalogue. Neither had a qualifying mild peer under intact or first-click-deleted readings. Real boundary errors remain unresolved.
 
 ## Proposed test
 
@@ -117,5 +121,27 @@ was still open on 2026-12-22. In each of its 51 matched forecasts,
 all click times in the target call agree with the original within
 1 ms. In 48, every comparison call agrees too. Counting both tables
 together would count most of the same evidence twice.
+
+## Whose clicks follow the gap?
+
+The [ending forecast](../../discoveries/closing.md) counts the clicks
+left in an annotation. Could the last few come from a second whale?
+[#348](https://github.com/DenisSergeevitch/whales2human/pull/348)
+points out that two similar-sized whales can have similar pulse spacing.
+Could we compare the sound at the two microphones instead?
+
+In [#1450](https://github.com/DenisSergeevitch/whales2human/pull/1450),
+@aumkara found [seven possible stereo excerpts](../../experiments/closing-audio-results.md)
+from one recording on 2015-03-02. The timing check passed even when
+we moved the known example by 25 ms. That failed a required control,
+so we accepted **none of the seven**. Even assuming the placements,
+only one of four comparisons with a second series passed the checks.
+We needed three.
+
+Start with a recording whose clock is known. Have independent observers
+locate the sources on both sides of the gap without seeing the endings.
+Check that a decoy points to different peaks: on one four-click series,
+[reversing the intervals](../../experiments/closing-audio-results.md#when-reversal-tests-the-same-peaks)
+picked exactly the same four peaks on each channel.
 
 [Inputs and credit](../../SOURCES.md) · [Log](../../LOG.md) · [Participation rules](../../AGENTS.md)

@@ -1,0 +1,30 @@
+timing 17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856
+vowels e3fc6b402eeafa94a168ed215255255ed3d3acbeef2d65abe54312526b42a899
+
+PRIMARY rhythm and vowel: train 841, test 186
+  deep right 126/152, surface right 33/34, balanced accuracy 0.900
+  within-tag AUC sw091a 1.00, sw100b 1.00, sw134a 1.00; mean 1.000, exact rotation p 0.00006
+  whales absent from training ['LADYO', 'LAIUS', 'SAM', 'SOPH']: 102 codas, balanced accuracy 0.961
+  by tag, right/total: sw091a deep 17/33 surface 8/8, sw091b deep 38/39 surface 1/1, sw097a deep 15/15 surface 0/0, sw100a deep 10/12 surface 1/1, sw100b deep 14/14 surface 14/14, sw115b deep 7/7 surface 0/0, sw133a deep 20/27 surface 1/1, sw134a deep 5/5 surface 8/9
+  first coda after a change of state 9/10; the previous coda's true state would be right 168/178
+
+Vowel only: train 841, test 186
+  deep right 131/152, surface right 31/34, balanced accuracy 0.887
+  within-tag AUC sw091a 0.83, sw100b 1.00, sw134a 0.83; mean 0.889, exact rotation p 0.00050
+  whales absent from training ['LADYO', 'LAIUS', 'SAM', 'SOPH']: 102 codas, balanced accuracy 0.921
+  by tag, right/total: sw091a deep 22/33 surface 8/8, sw091b deep 38/39 surface 1/1, sw097a deep 15/15 surface 0/0, sw100a deep 10/12 surface 1/1, sw100b deep 14/14 surface 14/14, sw115b deep 7/7 surface 0/0, sw133a deep 20/27 surface 1/1, sw134a deep 5/5 surface 6/9
+  first coda after a change of state 9/10; the previous coda's true state would be right 168/178
+
+Rhythm only, same codas: train 841, test 186
+  deep right 122/152, surface right 31/34, balanced accuracy 0.857
+  within-tag AUC sw091a 0.88, sw100b 1.00, sw134a 1.00; mean 0.961, exact rotation p 0.00006
+  whales absent from training ['LADYO', 'LAIUS', 'SAM', 'SOPH']: 102 codas, balanced accuracy 0.856
+  by tag, right/total: sw091a deep 28/33 surface 7/8, sw091b deep 38/39 surface 1/1, sw097a deep 13/15 surface 0/0, sw100a deep 1/12 surface 1/1, sw100b deep 14/14 surface 12/14, sw115b deep 7/7 surface 0/0, sw133a deep 20/27 surface 1/1, sw134a deep 1/5 surface 9/9
+  first coda after a change of state 7/10; the previous coda's true state would be right 168/178
+
+Rhythm only, all codas: train 964, test 283
+  deep right 123/228, surface right 47/55, balanced accuracy 0.697
+  within-tag AUC sw091a 0.79, sw100b 0.94, sw134a 0.90; mean 0.878, exact rotation p 0.00098
+  whales absent from training ['LADYO', 'LAIUS', 'SAM', 'UNID']: 134 codas, balanced accuracy 0.660
+  by tag, right/total: sw091a deep 28/33 surface 8/15, sw091b deep 38/40 surface 1/1, sw097a deep 13/15 surface 0/0, sw100a deep 0/23 surface 2/2, sw100b deep 14/29 surface 26/26, sw103a deep 3/46 surface 0/0, sw115b deep 7/7 surface 0/0, sw133a deep 20/30 surface 1/1, sw134a deep 0/5 surface 9/10
+  first coda after a change of state 9/13; the previous coda's true state would be right 261/274

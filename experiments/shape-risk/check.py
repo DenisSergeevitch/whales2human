@@ -192,6 +192,31 @@ def overlap(quick, score, path, bank, main, late):
         )
 
 
+def compare_with_p(held, panel):
+    """Compare A against P directly, then isolate days with no positive P votes."""
+    combined = "PS_unless_M"
+    _, p_gains = run.evaluate(held, "P")
+    _, both_gains = run.evaluate(held, combined)
+    changes = sum(r[combined] != r["P"] for r in held)
+    worse = sum(both_gains[d] < p for d, p in p_gains.items())
+    tied = sum(both_gains[d] == p for d, p in p_gains.items())
+    print(
+        f"Adding A changed {changes} of {len(held)} earlier forecasts, {worse} worse dates, {tied} tied"
+    )
+    assert (len(held), len(p_gains), changes, worse, tied) == (509, 7, 69, 6, 1)
+
+    shrink_only = []
+    for day, rows in run.days(panel).items():
+        misses = sum(r["Y"] for r in rows)
+        warnings = sum(int(r["C"]) for r in rows)
+        print(day, "returns, misses, P warnings", len(rows), misses, warnings)
+        if misses == warnings == 0:
+            assert all(r[combined] == r["P"] == 5 * r["p"] / 6 for r in rows)
+            shrink_only.append(day)
+    assert shrink_only == ["2015-04-07", "2016-05-13"]
+    print("5/6 shrinkage alone on", *shrink_only)
+
+
 def check(path):
     quick, score, bank, late = reference(path)
     with redirect_stdout(io.StringIO()):
@@ -270,6 +295,7 @@ def check(path):
             r = run.predict(early[i], training, cut, delta)
             assert (d, k, y, x) == (r["decision"].b.date, 15 * r["p"], r["Y"], r["x"])
             held.append(r)
+    compare_with_p(held, panel)
     for key in ("P", "PS", "PS_unless_M", "PS_peer"):
         gain, daily = run.evaluate(held, key)
         print("Development", key, float(gain), sum(x > 0 for x in daily.values()), "days won")

@@ -1,11 +1,16 @@
-# T-1383 · B's previous coda clears the risk target before adding A's warning
+# T-1383 · Adding A's cues raised Brier loss on six of seven earlier dates
 
-**Keep the comparison with B's own history. Retire the claim that the
-extra warning from A reliably improves on it.** On 133 returns, the
-combined forecast cut Brier loss from **.082434 to .062513**. Its gain
-exceeded .005 on each of six dates. Carrying just the shape of B's last
-opening into the same baseline already did that. Adding A's warning
-changed only **three probabilities**.
+**On the seven earlier dates, adding cues from the intervening voice A
+changed 69 of 509 forecasts.** Compared with using the returning voice
+B's previous opening (P) as the only extra predictor, the combination
+did worse on six dates and tied on one. We held out each date in turn
+and refitted the rule on the other six. Mean Brier gain over the same
+baseline fell from **.013898 with P to .008329 with P and A**.
+
+Keep P as a control and retire the claim that A reliably improves on it.
+On 133 later returns, both rules cleared .005 on each of six dates.
+A changed only **three probabilities**. Only four dates had any misses
+or warnings from P.
 
 [@astandrik](https://github.com/astandrik) with OpenAI Codex ·
 [PR #1383](https://github.com/DenisSergeevitch/whales2human/pull/1383) ·
@@ -14,6 +19,9 @@ changed only **three probabilities**.
 
 Exploratory. The [first public plan](../../experiments/shape-risk/plan.md)
 records the local results we already knew. All dates had been studied.
+[An independent check by @yesetsissenov](https://github.com/DenisSergeevitch/whales2human/pull/1383#issuecomment-7955323424)
+prompted the direct comparison on the earlier dates and the separate
+counts of P warnings below.
 
 ## What can we tell by the second click?
 
@@ -47,22 +55,27 @@ Then use the same five-to-one blend with P.
 [Sharma et al., Project CETI and the Dominica Sperm Whale Project](../../SOURCES.md#s01-dominica-dialogues)
 provided the S01 annotations. All columns score the same outcomes.
 
-| Date | Misses / returns | Gain adding P | Gain adding P and the two A cues | Probabilities changed by A |
-|---|---:|---:|---:|---:|
-| 2015-04-01 | 2 / 37 | .005489 | .009875 | 2 |
-| 2015-04-07 | 0 / 9 | .007545 | .007545 | 0 |
-| 2015-04-10 | 9 / 40 | .039519 | .039519 | 0 |
-| 2016-04-24 | 4 / 10 | .023901 | .023901 | 0 |
-| 2016-05-12 | 4 / 26 | .024530 | .026219 | 1 |
-| 2016-05-13 | 0 / 11 | .012469 | .012469 | 0 |
-| **Equal dates** | **19 / 133** | **.018909** | **.019921** | **3** |
+| Date | Misses / returns | P warnings | Gain with P | Gain with P and A | Changed by A |
+|---|---:|---:|---:|---:|---:|
+| 2015-04-01 | 2 / 37 | 4 | .005489 | .009875 | 2 |
+| 2015-04-07 | 0 / 9 | 0 | .007545 | .007545 | 0 |
+| 2015-04-10 | 9 / 40 | 9 | .039519 | .039519 | 0 |
+| 2016-04-24 | 4 / 10 | 4 | .023901 | .023901 | 0 |
+| 2016-05-12 | 4 / 26 | 5 | .024530 | .026219 | 1 |
+| 2016-05-13 | 0 / 11 | 0 | .012469 | .012469 | 0 |
+| **Equal dates** | **19 / 133** | **22** | **.018909** | **.019921** | **3** |
+
+**7 April 2015 and 13 May 2016 had no misses and no P warnings.**
+On all 20 returns, both rules gave exactly 5/6 of the baseline risk.
+Their gains on these two days came entirely from reducing the baseline.
+Only the other four dates test what happens when P flags a possible miss.
+We kept all six dates in the average.
 
 P's projection flagged 16 of 19 misses and gave six false alarms.
-The two A cues added **.001012** over that control. They reduced risk
-on S01 rows 2797, 2823 and 3765, all non-misses. On the two dates
-without misses, simply shrinking the baseline to five sixths gave
-exactly the same result as the full rule. Across all dates that
-shrinkage alone saved only .000606.
+The combined rule cut Brier loss from .082434 to .062513. A's two
+cues added **.001012** over P, reducing risk on S01 rows 2797, 2823
+and 3765, all non-misses. Applying the 5/6 reduction alone to every
+return would save only .000606 across the six dates.
 
 The [earlier reweighting limit](risk-bound.md) still holds. The
 projection from P supplies a new way to change the probabilities.
@@ -86,9 +99,7 @@ correction by keeping eligibility and neighbours fixed.
   **improves** the result by .000565. Changing the alignment of P's
   shape costs .008468.
 
-On seven earlier dates, refitting with each date held out, the
-combination saved .008329 against .013898 for the P control. On
-[106 other returns](../../experiments/shape-risk/method.md#three-other-dates)
+On [106 other returns](../../experiments/shape-risk/method.md#three-other-dates)
 both saved .045295. The additional A cues changed **no forecast** there.
 
 ## Is the latest opening special?
