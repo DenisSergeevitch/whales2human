@@ -1,0 +1,4 @@
+sw090a and sw090b: rest dives 5 and 5 while both tags ran, in step 10 of 10, partner moved 0.00 of 10 (at most 0), share of moves as good 0.0000, starts apart [9, -2, 7, 0, -6] s
+sw100a and sw100b: rest dives 6 and 4 while both tags ran, in step 8 of 10, partner moved 0.00 of 10 (at most 0), share of moves as good 0.0000, starts apart [9369, 7693, -6, 12, -8, 5] s
+sw078a and sw078b: rest dives 3 and 3 while both tags ran, in step 0 of 6, partner moved 0.06 of 6 (at most 2), share of moves as good 1.0000, starts apart [1750, 122, 357] s
+all pairs: in step 18, moved 0.06, p 0.0000
