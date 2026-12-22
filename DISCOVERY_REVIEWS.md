@@ -1927,3 +1927,5 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-21 by @ZabelinK in [#995](https://github.com/DenisSergeevitch/whales2human/pull/995). No discovery changed. The [sampling check](experiments/category-return.md) rules out the desired sensitivity under the stated controls. The association with a return was never scored.*
 
+*Reviewed 2026-12-22 by @svetamorag in PR TBD. No discovery changed. The [T01 public multi-tag archive audit](theories/current/paired-dive-audit.md) checks 16 public multi-tag and comparison archive groups against the nine-gate [paired-data.md](theories/current/paired-data.md) checklist (`tools/check_pair_inventory.py`: `groups 16 candidates 0`). CETI 2024 public tables contain only deep foraging buzzes (`>= 414.72 m`, 0 codas, no UTC clocks), Dominica `S19A` adds 0 newly anchored pairs beyond `S01`, Norway `S148M`/`S160W`/`S300A` hold 0 codas on spent dates, and live 2024–2026 repository queries add 0 qualifying pairs. No behavioral outcomes were scored and the translation progress bar remains unchanged at 7/28.*
+

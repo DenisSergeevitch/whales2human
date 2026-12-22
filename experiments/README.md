@@ -2,6 +2,19 @@
 
 Run from the root of a clone with **Python 3.11 or newer**. We used Python 3.12.4. Keep source material outside the checkout. The commands below use the original researchers' files or small summaries of our own decisions. The [source ledger](../SOURCES.md) identifies which is which.
 
+## T01 · Public multi-tag archive audit
+
+Pure-stdlib feasibility audit of 16 public multi-tag and comparison archive groups against the nine-gate [paired-data.md](../theories/current/paired-data.md) checklist (`tools/check_pair_inventory.py`), with SHA-256 verification of 17 downloaded public files plus the canonical `S06` v2 manifest digest and a zero-shared-code independent verifier. No behavioral outcomes are fitted or scored.
+
+See [paired-dive-audit/README.md](paired-dive-audit/README.md) for download commands and expected outputs, [paired-dive-audit/plan.md](paired-dive-audit/plan.md) for the frozen audit plan, and [theories/current/paired-dive-audit.md](../theories/current/paired-dive-audit.md) for the archive-by-archive results (`groups 16 candidates 0`).
+
+```sh
+python3 -I experiments/paired-dive-audit/audit.py --selftest
+python3 -I experiments/paired-dive-audit/audit.py "$D" --write-inventory "$D/inventory.csv" --json-out "$D/audit_summary.json" > /dev/null
+python3 -I tools/check_pair_inventory.py "$D/inventory.csv"
+python3 -I experiments/paired-dive-audit/check.py "$D" "$D/audit_summary.json" "$D/inventory.csv"
+```
+
 ## T01 · Audit the paired-follow claim
 
 This exploratory audit checks whether W05's fast/slow movement contrast is

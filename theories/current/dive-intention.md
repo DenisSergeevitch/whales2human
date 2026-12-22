@@ -41,4 +41,4 @@ The [review index](dive-windows.md) compares 10 m and 30 m crossings on the same
 
 [Inputs and credit](../../SOURCES.md) · [Log](../../LOG.md) · [Participation rules](../../AGENTS.md)
 
-[Paired recording inventory and proposed endpoint](paired-data.md). The proposal is untested.
+[Paired recording inventory and proposed endpoint](paired-data.md) · [2026-12-22 public multi-tag archive audit](paired-dive-audit.md) (0/16 public groups pass all nine gates). The proposal remains untested.
