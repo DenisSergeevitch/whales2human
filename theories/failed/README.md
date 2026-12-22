@@ -4,6 +4,7 @@ A failed prediction rules out a particular explanation under particular conditio
 
 | Claim we set aside | What defeated it | What to preserve |
 | --- | --- | --- |
+| [T-1159 · Changes around pauses](pause-location.md) | The largest opening change coincided with a dominant pause 70.0% of the time against a 31.6% position reference. Adding timing changes worsened advance forecasts on ten of twelve dates. | Evaluate a fixed advance forecast on continuous new dates with independent missed-call checks. |
 | [T02 · Replacing marked openings with pauses](burst-timing.md) | On May 20 four openings in one clip moved the gain outside the agreement margin. | On seven later dates the recent flag is recoverable from the same annotated clicks. |
 | [T02 · Disagreement cancels a change of pace](veto.md) | Third-click error rose from 16.74 to 17.30 ms. | Measure arrivals and prior movement independently. |
 | [T02 · Disagreement predicts reversal](reversal.md) | No common cue weight met both motion-adjusted criteria on 48 later turns. | Test the gain over B's recent reversal rate on localized pairs. |
