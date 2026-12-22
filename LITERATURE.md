@@ -58,6 +58,7 @@ A map of published work and public data relevant to one question: **does a sperm
 | Bousquet, Sumpter & Manser 2011, *Proc R Soc B* [doi:10.1098/rspb.2010.1739](https://doi.org/10.1098/rspb.2010.1739) | Departure modelled against the *number of distinct callers* (a quorum) | Single-call tests miss cumulative effects |
 | Quick & Janik 2012, *Proc R Soc B* [doi:10.1098/rspb.2011.2537](https://doi.org/10.1098/rspb.2011.2537) | Anchor on a behavioural event (a join) and ask whether calls precede it | Call rate is tied to behavioural state; match on it |
 | Jensen et al. 2011, *Proc R Soc B* [doi:10.1098/rspb.2010.2604](https://doi.org/10.1098/rspb.2010.2604); Aguilar de Soto et al. 2020, *Sci Rep* [doi:10.1038/s41598-019-55911-3](https://doi.org/10.1038/s41598-019-55911-3) | Paired tags on other deep divers | Tag caller assignment (own versus other) is fragile; synchrony can arise from shared schedules |
+| Carletta et al. 2005, AMI Meeting Corpus [doi:10.1007/11677482_3](https://doi.org/10.1007/11677482_3) | People whose replies are known, with exact word times and one microphone each. Run a listener test on them before trusting its failure on whales | Our test of what comes next [misses them](theories/current/human-control.md) in 100 of 100 samples |
 
 ## 5. Public data checked for new encounters
 
