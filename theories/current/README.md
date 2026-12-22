@@ -13,14 +13,17 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T03 · Endings](endings.md) | [All 77 birth successors](birth-layers.md) can be recovered from timing. Check caller identity independently. Independent boundaries for a call, preferably from another recording team. First checks on existing annotations: [PR 149](https://github.com/DenisSergeevitch/whales2human/pull/149). |
 | [T-49 · Drawing level](convergence.md) | Synchronized tag pairs with both tempos and evidence separating the caller’s movement from the recipient’s. |
 | [W03 / T02 · Overdue click](overdue.md) | Test the timing bounds on a new localized pair with verified direct paths. |
+| [T-357 · What follows a shorter reply?](clarification-repeat.md) | Slow repeats occurred after 0/21 shorter and 2/35 equal-count replies on development. No comparable pairs met all criteria. Inconclusive. Seek independently tracked alternating turns with both reply types close in time and observed fifth turns. |
 | [T02 · Split openings](split-switch.md) | Test both cue types on independent paired tags. The two split trials came from one recording and the movement check was inconclusive. |
 | [T-210 · Recipient sex](recipient-sex.md) | Age-matched companions of both sexes where sex and a rising trajectory give different forecasts. |
 | [T-27 · Life stage from a whale's own codas](role-from-voice.md) | Young whales from units other than F, J and U, or later years, each compared with adults of its own unit and year. The pooled test on 14 whales was inconclusive. |
 | [T-287 · Young whales and tilt](young-tilt.md) | New synchronized pairs with both quick and slow openings from the same adults around calves, juveniles and adults. |
+| [T-341 · Following a turn](paired-turn-cue.md) | Seven of 112 paired openings qualified. None accelerated. One recipient turned with the caller, one turned against and five were neutral. Inconclusive. Seek both opening types during comparable turns on at least two new paired dates. |
 | [T-37 · Entry and movement](entry-motion.md) | Independent clocks, movement and background noise at the start of a wearer series. |
 | [T-39 · Fourth click and turns](fourth-turn.md) | New paired tags with strong and weak accelerations at similar opening durations. |
 | [T-225 · Count repetition after overlap](overlap-repeat.md) | The [matching audit](repeat-bounds.md) shows why new dates are needed. Test disjoint windows with validated caller labels on independent encounters. |
 | [T-58 · Spectrum and the next voice](spectral-entry.md) | A new pair with both roles measured and independently assigned spectral categories. See [the outcome-selection and date-provenance audit](spectral-selection.md). |
+| [T-392 · Extra clicks](extra-click.md) | Test whether adding one click to a repeated rhythm predicts the tagged whale switching between prompt and later starts on new dates. |
 | [T-126 · Codas and first clicks](coda-sonar.md) | Uncut audio with time origins and separately identified whales. |
 | [T-319 · Interior click spacing](interference.md) | Check near-coincident clicks on synchronized audio with blind labels before testing for spacing on new dates. |
 | [T-129 · Overlap without roles](role-free.md) | Independent assignment before comparing observed and rotated starts. |
@@ -29,8 +32,11 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-158 · Same or different caller](partner-switch.md) | Compare replies to similar openings from two independently localized senders for the same recipient. |
 | [T-176 · Alternating voices](alternating-voices.md) | Check whether pulse intervals distinguish repeated callers on independently localized pairs, with two receiver views. |
 | [T-297 · Pair distance](pair-range.md) | Credits verified independently of timing on two-tag codas, or three synchronized tags. No bout was scored closing during calling (0 of 12), but opposite credits gave nearly equal delays. If one whale made those codas, real closing would be fitted as clock drift. |
+| [T-338 · Within a Caribbean rhythm](within-rhythm.md) | Compare the latest caller with the recipient’s own pace on new paired tags in two dialects. |
+| [T-355 · Returning to an earlier opening](dialogue-return.md) | On ten development disagreements, relative spacing got 3 right, tempo 7 and repeating the latest opening 8. Inconclusive. Seek consecutive exchanges with independently located callers and opposing cues on new dates. |
 | [T03 · May waveform audit](may-boundaries.md) | A search missed a marked continuation. Test recovery on independently localized calls. |
 | [T-71 · Voice marker](voice-marker.md) | Pulse intervals measured from raw tag audio of new deployments, to check who made each call before any listener test. |
+| [T-362 · Deep rise](deep-rise.md) | Coda marks from continuous tag audio while the wearer is level at depth. On the 13 frozen tags, annotated codas at 50 m or deeper fell only in descents and ascents, so 0/384 cases rose. Post hoc, 061b adds 40 cued level times and 12 rises in three 40 s runs on one tag and one date, with no uncued comparison. On all 19 tags (755 retained, 12/346 vs 0/409, 1 scorable date) still an evidence gap. |
 | [T-246 Buzz endings](buzz-ends.md) | New simultaneous tags with measured arrivals and enough matched endings in both directions. |
 | [T-293 · Spectra and body turns](paired-turns.md) | Verify a change in bearing to one known caller with calibrated recordings at two other tracked whales. |
 | [T-387 Third gap transfer](gap-transfer.md) | All 24 cue assignments preserved the four April gains. Seek more independently localized turns per recording. |
@@ -46,5 +52,6 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-105 · Entries between clicks](entry-phase.md) | Inconclusive. Test whether missed overlaps affect the timing with independently tracked voices. |
 | [T-150 · When click rate peaks](peak-position.md) | Distinguish an effect of the latest buzz from ordinary peak timing with new pairs, known range and a fixed rule for ties. |
 | [T-190 Early renewal](renew.md) | Does a within-buzz return to rapid clicks predict one on another tag? The paired sample lost all 33 positives. |
+| [T-345 - S58B vowel depth and S82R URN audit](ship-noise-vowel-audit.md) | Control for continuous depth (`log(1 + depth/10)`) and exclude `BOTH_1` duplicates on spectral vowel tracks; test ship noise on depth/speed-matched multi-tag or stationary sensors after fixing 1-hour `TagOnTime` offsets. |
 
 Check [current ownership](../../LOG.md#open-tracks) and [open PRs](https://github.com/DenisSergeevitch/whales2human/pulls) before claiming a track. A draft can propose a new track. Follow the [rules](../../AGENTS.md).
