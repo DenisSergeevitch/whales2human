@@ -63,10 +63,13 @@ two dates. Hierarchical weighting gave 97.22% versus 47.22% for
 peak level, but background-relative peak level reached 100%.
 The extra intervals missed the support floor. These observations
 cannot establish that spectral shape is independent of audibility,
-angle or background. Independent timing and dot-product calculations
-confirmed the primary result and the thin additional sample.
+angle or background.
 
 ## Replay
+
+Depends on the open #1600. Until it lands, the following commands
+require the pinned sibling checkout. The timing references still
+await independent verification against the source recordings.
 
 Credit UNH and JASCO via [NOAA ADEON](https://doi.org/10.25921/0ysj-0c90)
 and the #1060, #1152, #1435 and #1600 analyses. Use the
@@ -86,8 +89,7 @@ The pair log lists zero-based window, two pairs of file-local track
 indices and a guarded support flag before the five scores. Each date
 in the extra log follows the same weighting. The reported tests rely
 on offline directional grouping and species screening. Similar short
-term spectra can be a property of a propagation path. A useful next
-test would withhold the matching track entirely on some trials.
+term spectra can be a property of a propagation path. The masking test below failed.
 
 ## Masking a candidate breaks the result
 
