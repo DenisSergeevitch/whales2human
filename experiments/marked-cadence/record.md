@@ -109,3 +109,18 @@ date's sample size. Compute the minimum, maximum and mean over those
 selections. The extremes see outcomes and cannot be deployed. Check
 the arithmetic independently. This is a selection audit, not a new
 forecast or a way to rescue the result.
+
+## Selection audit and source follow-up
+
+With the original date weights, restricting to 20 ms loses on five
+later dates. The single remaining 133a case contributes +.143484078
+on that date. Excluding that date leaves −.005515541. Among all
+2,015,539,200 maximum disjoint choices on the later panel, the mean
+gain is −.003173471, with 824,065,824 positive. Independent graph
+enumeration agrees on each later date. This is post hoc on fixed
+predictions, not a randomization test.
+
+After scoring I also inspected the movement before w and whether the
+window lies between two undisputed wearer marks. The latter uses future
+coverage and is strictly descriptive. The support script reproduces
+these checks and checks overlap with the parent's actual triplets.
