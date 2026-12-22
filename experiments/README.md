@@ -36245,6 +36245,17 @@ python3 -I experiments/shared_pause_posthoc.py "$D"
 
 Expect 3,933 rows, 157 without a role or `Focal`, 59 after release, 36 in ties and **1,049** arrivals with 415 role changes. On all pauses the gain is +0.045329 on 11 of 12 dates. In the shared range (10th–90th percentiles of both outcomes) it is **+0.006827** on 8 of 11 dates, permutation **2/1000** (seed 20261222), and the verdict is **SUPPORTED (exploratory)**. The main script runs in about 30 s with 1,000 permutations. The recount finds the same counts, +0.006788 in the shared range and 1/1000, about 25 s. `--details` lists every arrival with its S19A line (the header is line 1). The post hoc script takes about 100 s. It gives the role-change table by pause and the fixed lower limits (2.5–10 s: +0.000633, 49/200). The [results page](../theories/current/shared-pause.md) explains them.
 
+## Other-role pause as a cue for a role change (negative result)
+
+[other_pause.py](other_pause.py) follows the [pre-score plan](other-pause-plan.md), committed before any score. It asks whether the other local role's most recent pause predicts a change of role at a marked coda start in [S19A](../SOURCES.md#s19a-retagged-deployment) beyond the focal role's own history and shared rhythm. Standard library only, no network. [other_pause_check.py](other_pause_check.py) is an independent implementation from the same plan.
+
+```sh
+python3 -I experiments/other_pause.py <retagged.csv>
+python3 -I experiments/other_pause_check.py <retagged.csv>
+```
+
+Expect 2,092 parent starts, 1,912 primary starts, 1,477 on known dates and 926 switches. The date-mean Brier gain of B+O over B is **-0.000721**, positive on 6 of 13 dates, with delete-one minimum -0.000829. The verdict is **FAIL**: the permuted control beats or matches the actual pairing. The [results page](../theories/failed/other-role-pause.md) gives the per-date table and limits.
+
 ## Peak placement
 
 [T01 plan](peak-placement-plan.md) · [Results and limits](../theories/failed/peak-placement.md)
