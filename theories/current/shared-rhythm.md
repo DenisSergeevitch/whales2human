@@ -2,6 +2,17 @@
 
 **Question.** Can we predict that both animals will switch from even clicks to two long and two short gaps before hearing the second animal enter?
 
+## When to revisit a timing question
+
+| Question | Recordings to stop retesting for this question | Latest synthesis | What would reopen the question |
+| --- | --- | --- | --- |
+| Does the tag wearer pause for two seconds after another whale finishes a coda? | S19A and S04 | [#1402 · Pause](pause-summary.md#where-we-stop) | Two calling whales wearing synchronized tags in a new encounter, so we can identify each caller and account for the wearer's own rhythm. |
+| Does one whale start within a second because it heard the other begin? | S19A and S04 | [#1408 · Joining](joining-summary.md#next-test) | Synchronized tags, or tags and a hydrophone array in the same new encounter, to tell whether the sound reached each whale before it started. |
+
+Moving the pause cutoff from 2.0 to 2.2 seconds on S19A alone sends us back to [#1402](pause-summary.md#where-we-stop). A suspected timestamp error still merits an audit. A [ten-second count](ten-second-total.md) asked a different question on familiar recordings. Did a whale add a call or move one forward? That test was inconclusive. Check any new pair with the [data audit](../../.agents/skills/whale-data-audit/SKILL.md) before treating it as independent.
+
+## Evidence on shared rhythm
+
 [Full correction by click four](../failed/gap-payback.md) after another role entered increased error on all seven dates. @ignatnikitenko ([#1532](https://github.com/DenisSergeevitch/whales2human/pull/1532)) proposes measuring the beat before entry on fresh localized pairs.
 
 In [W03](../../discoveries/paired-starts.md), both voices sometimes began the new pattern before the first new gap was complete. A pair could share a schedule, each continuing its own rhythm. [Rapid repetition alone](../failed/rapid-invitation.md) failed to distinguish the two explanations. A narrow exploratory test of whether a split-five opening predicts which role starts next [failed on reused development recordings](../failed/next-role.md); it does not close this broader joint-change question.
@@ -83,6 +94,8 @@ The [return history comparison](../failed/return-history.md) found a stronger ti
 restarts each exceeded local timing controls by less than three
 percentage points. A common beat predicted both returns with 925 ms
 error vs 899 ms for a shared period with separate starting times.
+
+The [gap-magnitude forecast](../failed/gap-size-checks.md) ([#1270](https://github.com/DenisSergeevitch/whales2human/pull/1270)) tested a different endpoint: the unsigned change in the returning role’s first gap. The other role’s cue raised error on the original and expanded development panels and on a small separate encounter. This retires the fixed 25% update, not the broader joint-switch question.
 
 ## Does the cue predict reply tempo?
 
@@ -204,6 +217,13 @@ and measure when each was recognizable.
 The [two-clock power check](phase-clock.md) asks a different question
 after the second click. On seven reused dates, the two periods limit a
 test of which cycle contains the next wearer start.
+
+## Can the ending supply the caller once the opening gives length?
+
+[Length and voice](../failed/length-and-voice.md) found only one correct
+8i count in 32 openings. Closing shape lost its overall advantage across
+7i–9i. On separate tag recordings, adding closing change did not improve
+timing. Two known senders to one recipient remain untested.
 
 ## Does 7i have a shared opening?
 

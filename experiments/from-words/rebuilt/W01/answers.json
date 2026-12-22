@@ -1,0 +1,308 @@
+{
+ "primary": {
+  "dominica": {
+   "eligible": 115,
+   "no_forecast": 41,
+   "correct": 71,
+   "forecasts": 74,
+   "dates_with_forecasts": 5,
+   "matched": 54,
+   "matched_correct": 52,
+   "matched_expected": 32.6667
+  },
+  "may": {
+   "eligible": 12,
+   "no_forecast": 8,
+   "correct": 4,
+   "forecasts": 4,
+   "dates_with_forecasts": 2,
+   "matched": 2,
+   "matched_correct": 2,
+   "matched_expected": 0.0
+  },
+  "birth": {
+   "eligible": 96,
+   "no_forecast": 12,
+   "correct": 79,
+   "forecasts": 84,
+   "dates_with_forecasts": 1,
+   "matched": 76,
+   "matched_correct": 72,
+   "matched_expected": 42.1667
+  },
+  "pacific": {
+   "eligible": 354,
+   "no_forecast": 69,
+   "correct": 268,
+   "forecasts": 285,
+   "dates_with_forecasts": 47,
+   "matched": 129,
+   "matched_correct": 123,
+   "matched_expected": 105.1667,
+   "matched_dates": 28,
+   "equal_date_correct_pct": 86.31,
+   "equal_date_expected_pct": 70.782,
+   "dates_favor_forecast": 9,
+   "dates_tie": 18,
+   "dates_favor_peers": 1
+  },
+  "galapagos": {
+   "eligible": 18,
+   "no_forecast": 5,
+   "correct": 10,
+   "forecasts": 13,
+   "dates_with_forecasts": 6,
+   "matched": 0,
+   "matched_correct": 0,
+   "matched_expected": 0.0
+  }
+ },
+ "other": {
+  "peers_only_rule1": {
+   "explanation": "Peers pass rule 1 but need not pass the 30-60 ms median test.",
+   "figures": {
+    "dominica": {
+     "eligible": 115,
+     "no_forecast": 41,
+     "correct": 71,
+     "forecasts": 74,
+     "dates_with_forecasts": 5,
+     "matched": 54,
+     "matched_correct": 52,
+     "matched_expected": 32.6667
+    },
+    "may": {
+     "eligible": 12,
+     "no_forecast": 8,
+     "correct": 4,
+     "forecasts": 4,
+     "dates_with_forecasts": 2,
+     "matched": 2,
+     "matched_correct": 2,
+     "matched_expected": 0.0
+    },
+    "birth": {
+     "eligible": 96,
+     "no_forecast": 12,
+     "correct": 79,
+     "forecasts": 84,
+     "dates_with_forecasts": 1,
+     "matched": 76,
+     "matched_correct": 72,
+     "matched_expected": 42.1667
+    },
+    "pacific": {
+     "eligible": 354,
+     "no_forecast": 69,
+     "correct": 268,
+     "forecasts": 285,
+     "dates_with_forecasts": 47,
+     "matched": 144,
+     "matched_correct": 137,
+     "matched_expected": 117.1667,
+     "matched_dates": 28,
+     "equal_date_correct_pct": 87.976,
+     "equal_date_expected_pct": 71.14,
+     "dates_favor_forecast": 10,
+     "dates_tie": 17,
+     "dates_favor_peers": 1
+    },
+    "galapagos": {
+     "eligible": 18,
+     "no_forecast": 5,
+     "correct": 10,
+     "forecasts": 13,
+     "dates_with_forecasts": 6,
+     "matched": 0,
+     "matched_correct": 0,
+     "matched_expected": 0.0
+    }
+   }
+  },
+  "peer_gap_at_forecast_click_ignored": {
+   "explanation": "Peers are barred only by long gaps ending before the forecast click, not the one ending at it.",
+   "figures": {
+    "dominica": {
+     "eligible": 115,
+     "no_forecast": 41,
+     "correct": 71,
+     "forecasts": 74,
+     "dates_with_forecasts": 5,
+     "matched": 65,
+     "matched_correct": 62,
+     "matched_expected": 51.8333
+    },
+    "may": {
+     "eligible": 12,
+     "no_forecast": 8,
+     "correct": 4,
+     "forecasts": 4,
+     "dates_with_forecasts": 2,
+     "matched": 2,
+     "matched_correct": 2,
+     "matched_expected": 0.0
+    },
+    "birth": {
+     "eligible": 96,
+     "no_forecast": 12,
+     "correct": 79,
+     "forecasts": 84,
+     "dates_with_forecasts": 1,
+     "matched": 80,
+     "matched_correct": 76,
+     "matched_expected": 66.3333
+    },
+    "pacific": {
+     "eligible": 354,
+     "no_forecast": 69,
+     "correct": 268,
+     "forecasts": 285,
+     "dates_with_forecasts": 47,
+     "matched": 218,
+     "matched_correct": 208,
+     "matched_expected": 197.5,
+     "matched_dates": 32,
+     "equal_date_correct_pct": 90.774,
+     "equal_date_expected_pct": 75.972,
+     "dates_favor_forecast": 8,
+     "dates_tie": 23,
+     "dates_favor_peers": 1
+    },
+    "galapagos": {
+     "eligible": 18,
+     "no_forecast": 5,
+     "correct": 10,
+     "forecasts": 13,
+     "dates_with_forecasts": 6,
+     "matched": 8,
+     "matched_correct": 5,
+     "matched_expected": 5.3333
+    }
+   }
+  },
+  "peer_ties_last_first": {
+   "explanation": "Equal peer scores broken by latest file position instead of earliest.",
+   "figures": {
+    "dominica": {
+     "eligible": 115,
+     "no_forecast": 41,
+     "correct": 71,
+     "forecasts": 74,
+     "dates_with_forecasts": 5,
+     "matched": 54,
+     "matched_correct": 52,
+     "matched_expected": 32.6667
+    },
+    "may": {
+     "eligible": 12,
+     "no_forecast": 8,
+     "correct": 4,
+     "forecasts": 4,
+     "dates_with_forecasts": 2,
+     "matched": 2,
+     "matched_correct": 2,
+     "matched_expected": 0.0
+    },
+    "birth": {
+     "eligible": 96,
+     "no_forecast": 12,
+     "correct": 79,
+     "forecasts": 84,
+     "dates_with_forecasts": 1,
+     "matched": 76,
+     "matched_correct": 72,
+     "matched_expected": 42.1667
+    },
+    "pacific": {
+     "eligible": 354,
+     "no_forecast": 69,
+     "correct": 268,
+     "forecasts": 285,
+     "dates_with_forecasts": 47,
+     "matched": 129,
+     "matched_correct": 123,
+     "matched_expected": 105.1667,
+     "matched_dates": 28,
+     "equal_date_correct_pct": 86.31,
+     "equal_date_expected_pct": 70.782,
+     "dates_favor_forecast": 9,
+     "dates_tie": 18,
+     "dates_favor_peers": 1
+    },
+    "galapagos": {
+     "eligible": 18,
+     "no_forecast": 5,
+     "correct": 10,
+     "forecasts": 13,
+     "dates_with_forecasts": 6,
+     "matched": 0,
+     "matched_correct": 0,
+     "matched_expected": 0.0
+    }
+   }
+  },
+  "no_duplicate_removal": {
+   "explanation": "Every tag view kept.",
+   "figures": {
+    "dominica": {
+     "eligible": 124,
+     "no_forecast": 49,
+     "correct": 72,
+     "forecasts": 75,
+     "dates_with_forecasts": 5,
+     "matched": 55,
+     "matched_correct": 53,
+     "matched_expected": 34.0
+    },
+    "may": {
+     "eligible": 12,
+     "no_forecast": 8,
+     "correct": 4,
+     "forecasts": 4,
+     "dates_with_forecasts": 2,
+     "matched": 2,
+     "matched_correct": 2,
+     "matched_expected": 0.0
+    }
+   }
+  },
+  "pacific_date_and_place": {
+   "explanation": "Pacific peers must share date and loc.",
+   "figures": {
+    "eligible": 354,
+    "no_forecast": 69,
+    "correct": 268,
+    "forecasts": 285,
+    "dates_with_forecasts": 47,
+    "matched": 129,
+    "matched_correct": 123,
+    "matched_expected": 105.1667,
+    "matched_dates": 28,
+    "equal_date_correct_pct": 86.31,
+    "equal_date_expected_pct": 70.782,
+    "dates_favor_forecast": 9,
+    "dates_tie": 18,
+    "dates_favor_peers": 1
+   }
+  },
+  "pacific_full_dates_only": {
+   "explanation": "Pacific rows with only a year in date are left out.",
+   "figures": {
+    "eligible": 354,
+    "no_forecast": 69,
+    "correct": 268,
+    "forecasts": 285,
+    "dates_with_forecasts": 47,
+    "matched": 129,
+    "matched_correct": 123,
+    "matched_expected": 105.1667,
+    "matched_dates": 28,
+    "equal_date_correct_pct": 86.31,
+    "equal_date_expected_pct": 70.782,
+    "dates_favor_forecast": 9,
+    "dates_tie": 18,
+    "dates_favor_peers": 1
+   }
+  }
+ }
+}

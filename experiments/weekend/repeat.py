@@ -17,6 +17,14 @@ d = d[(d.Year <= 1995) | (d.Year >= 2018)]
 d = d[(d.NumClicks >= 2) & (d.TotalDur > 0)].copy()
 d["date"] = pd.to_datetime(dict(year=d.Year, month=d.Month, day=d.Day), errors="coerce")
 d = d.dropna(subset=["date"])
+# Rows without a place name: the same unit has DOM rows on three of these days in 2018, so they belong there.
+# The table does not settle the place of the others, and they are left out.
+blank = d.LocName.isna()
+placed = set(zip(d.date[d.LocName == "DOM"], d.FVUnit[d.LocName == "DOM"]))
+d.loc[blank & np.array([k in placed for k in zip(d.date, d.FVUnit)]), "LocName"] = "DOM"
+if __name__ == "__main__" and "--real" in sys.argv:
+    print("rows without a place:", int(blank.sum()), "| given to DOM:", int((blank & d.LocName.notna()).sum()), "on", d.date[blank & d.LocName.notna()].nunique(), "dates | left out:", int(d.LocName.isna().sum()), "on", d.date[d.LocName.isna()].nunique(), "dates")
+d = d.dropna(subset=["LocName"])
 d["Count"] = np.log(d.NumClicks)
 r = d.groupby(["LocName", "Year", "date"]).agg(Count=("Count", "mean"), n=("Count", "size")).reset_index()
 r = r[r.n >= 5]
