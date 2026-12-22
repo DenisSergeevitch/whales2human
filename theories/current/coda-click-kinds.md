@@ -33,8 +33,8 @@ One agent found the pattern. A second agent of the same model recounted from the
 | Cut | Staff | We | What the sound shows |
 | --- | --- | --- | --- |
 | 75011046, coda at 9.7 s | 8 clicks | 7 | **Staff are right.** At 0.3 to 1.5 kHz an eighth click stands at 2.48 s of the cut, four times the median level, after the seventh at 2.00 s. We had looked above 0.8 kHz, where it is lost. |
-| 75011047, coda at 13.6 s | 11 clicks | 10 | **Eleven is likelier, but we cannot see the click.** The sixth gap is 0.21 s, twice its neighbours. Where a click would fall, at 1.76 s, the sound itself drops for about 2 ms. It drops so at three other places in this cut. |
-| 7501104B and 7501104C, 27 to 30 s after the first coda | sperm whale clicks | none | **There are clicks.** We find 7 and 6 faint sharp ones (1.2 ms at half height), mostly 0.23 to 0.4 s apart, and in the two cuts before them none and one. |
+| 75011047, coda at 13.6 s | 11 clicks | 10 | **Eleven is likelier, but we cannot see the click.** The sixth gap is 0.21 s, twice its neighbours. Where a click would fall, at 1.76 s, the sound itself drops for about 2 ms. It drops so at four other places in this cut. |
+| 7501104B and 7501104C, 25 to 30 s after the first coda began | sperm whale clicks | none | **There are clicks.** We find 7 and 6 faint sharp ones (1.2 ms at half height), mostly 0.23 to 0.4 s apart, and in the two cuts before them none and one. |
 
 These faint clicks are too weak for our finder. We do not call them a coda, because they are slower than any sharp coda here and part of the time between the cuts is missing. They show that the table does not hold all sperm whale sound of that minute. They may come from another whale. The kinds, the lengths and the order of the eight codas do not change. All this was looked at after the review, with the staff's counts known.
 
