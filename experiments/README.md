@@ -30066,6 +30066,38 @@ python3 -I experiments/sixth_abroad.py "$D/S02/pacific_coda_data.csv"
 
 Equal-date Brier loss 0.20667 for the same clan, 0.24271 for other clans and 0.17171 pooled on 127 dates. Retire the same-clan restriction. Test independent clan assignments and train endings.
 
+## Skipped replies
+
+[T02 · Can intervening search starts hide replies?](../theories/failed/skipped-replies.md)
+uses [S299R](../SOURCES.md#s299r-regular-search-trains), the
+[3S data processed by Isojunno et al.](https://doi.org/10.1111/mms.12890).
+[Plan](skipped-replies-plan.md) · [Clock diagnostics](skipped-replies-checks.md).
+Use [Supplement_data.csv](https://raw.githubusercontent.com/Saana-I/MaskingIndicators/e45445912aa1e1ed5793fa9ff62fbbcaf1c6232a/Supplement_data.csv)
+outside the checkout. SHA-256
+`6727f0d724cfdc52c54b620380b85d944ce3f41bfdc4be2b305550523005587d`.
+No source rows or coordinates redistributed. The two overnight pairs,
+time origins and coverage follow [Sound travel](#sound-travel) with
+a 150 s trim, one b-clock per deployment and fixed membership across shifts.
+Use CPython 3.12.16 and NumPy 2.3.5. The primary code imports the existing
+[sound_travel.py](sound_travel.py) reader from #649, SHA-256
+`057f8fae0b64f3161d908753f4bbf64c9f06f9bf8ad01ff9a1cbe914d1f22136`.
+From the repository root with the CSV in the parent directory, use new
+output paths outside the checkout.
+
+```sh
+python3 -IB experiments/test_skipped_replies.py
+python3 -IB experiments/skipped_replies.py ../Supplement_data.csv > ../primary.json
+python3 -IB experiments/recount_skipped.py ../Supplement_data.csv > ../recount.json
+python3 -IB experiments/test_skipped_replies.py ../primary.json ../recount.json
+```
+
+Expect 10 tests, then 812 matching counts and corrections per deployment.
+The primary JSON gives selection counts, examples, tested clocks, signed
+shift scores, corrections in microseconds and hour deletions. K is 2 vs
+median 3 for 182 (187/202 shifts at least as high), 16 vs 18 for 186
+(165/202). Best adjacent-only counts are 1 and 2. Reversing time preserves
+the symmetric score. No identified response follows from such a match.
+
 ## Matching neighbouring turns
 
 [T-1021 plan](role-neighbours-plan.md) · [Results](../theories/current/role-neighbours.md)
@@ -35395,6 +35427,28 @@ cmp "$D/far-groups-codas.csv" experiments/far-groups-codas.csv
 ## Five-click tempo slope bridge (#1181)
 
 [Protocol](tempo-sign-bridge-plan.md) · [Report, inputs, commands and complete expected scores](../theories/failed/tempo-sign-bridge.md#reproduction-and-credits) · [Scorer](tempo_sign_bridge.py) · [Independent check](tempo_sign_bridge_check.py). Exact #9 selection and a motion-free projection of #6 selection on S01, not a reconstruction of its S06-conditioned 114 cases. 54 vs 118 cases, 34 common triples. H1 scale-alone false; H2 composite selection sufficient under common raw-change model. All 24 additions lose to persistence. No new biological replication.
+
+## Shared descents after a chorus
+
+[T-474 · #1743](https://github.com/DenisSergeevitch/whales2human/pull/1743)
+· [Coverage](chorus-views-plan.md) · [Second tag](chorus-witness-plan.md)
+· [Review](chorus-review-plan.md) · [Long calls and wear](chorus-transfer-plan.md)
+· [Results](../theories/current/chorus-views.md)
+
+Set `S19A` to the [retagged CSV](../SOURCES.md#s19a-retagged-deployment),
+`D/S06` to the external directory of [v2 traces](../SOURCES.md#s06-depth-and-posture)
+and `WEAR` to [deployments.csv from #1632](https://github.com/DenisSergeevitch/whales2human/blob/bc9f08023039d4dfd22b32d861d4913583ce358c/experiments/behaviour-labels/deployments.csv).
+Use Python 3.11+ with NumPy and SciPy. Input hashes are checked.
+
+```sh
+python3 -I experiments/chorus_views.py "$S19A" "$D/S06"
+python3 -I experiments/chorus_views.py "$S19A" "$D/S06" --details --witness --review --wear "$WEAR"
+```
+
+Expect 265 and 1,963 lines. The 25 primary successes cover 19
+distinct tag/crossing pairs. Three descents count for both labels.
+`bound wear close long 192 14 14 13 4 0` means none of 192 choices
+passes both minima with long calls and full follow-up at closure.
 
 ## Chorus before a dive
 
@@ -41330,6 +41384,90 @@ P="$D/env/bin/python"; E=experiments/come-closer
 
 Expect 744 rows, 254 after a mark, +0.019 m/s, p 0.3327, and in the evening 679 rows, +0.006 with the planned cue and −0.054 with the fair one. For feeding beside a companion 1,422 rows, +0.008 and −0.036. `checks.py`, `checks_2.py` and `checks_3.py` were chosen after their scores.
 
+## Matched-rate test
+
+[A partner's call did not make the listener swim more](../theories/failed/partner-strokes.md) uses the inputs of the [positive control](#positive-control) and the [partner-stroke test](#partner-call-and-fluke-strokes). It imports `partner_fluke.py` and `positive_control.py` from this folder.
+
+```sh
+.venv/bin/python -I experiments/matched_rate.py "$D/S23/spermwhale_sonar_state_series.csv" "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" "$D/S06"
+```
+
+Expected output:
+
+- **Stage 1:** 13 exposures, D 15.22, p 0.0006; controls p 0.49; *PASS*; calibration 0.600 at n = 5 and 1.000 at n = 10.
+- **Stage 2:** 32 partner calls, X −0.669, p 0.70; third-whale 9 calls, X +2.087, p 0.004; *FAIL (design powered at this n in Stage 1)*.
+
+A second implementation written only from the [plan](matched-rate-plan.md) gave the same counts and verdicts. Its p values differ by under 0.02 because it uses a separate random stream.
+
+## Other-voice strokes
+
+```sh
+.venv/bin/python -I experiments/other_voice_strokes.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" "$D/S06"
+```
+
+Expect 12 tags and 154 other-voice cues: X −0.515, p 0.5715. The own-call decoy gives 154 cues, p 0.3766. Verdict *FAIL*. `--onset-exclusion` reruns the earlier onset-based reference exclusion as a sensitivity: 150 cues, p 0.5720. A second implementation written from the [plan](other-voice-strokes-plan.md) gave p 0.539.
+
+## Disagreeing clocks
+
+[T02 result](../theories/current/divergent-clock.md) · [plan](divergent-clock-plan.md).
+Use the inputs and environment from [the other voice's own timing](#the-other-voices-own-timing).
+No manual steps.
+
+~~~sh
+"$P" -I experiments/divergent_clock.py "$D"
+~~~
+
+The synthetic line comes first: 7 Disagree cases for B with 7 observed vs 0.00.
+On Disagree, expect 2,462 development cases with 271 observed vs 189.405
+expected (ratio 1.431) and 236 later cases with 50 vs 46.311 (1.080).
+Each line gives pool, class, date or `all`, cases, observed delayed starts,
+the same-elapsed expectation and the ratio. The classes add back to
+3,350 and 396 matched cases. `early-overdue`, `early-ahead` and
+`disagree-not-overdue` were added after scoring. Expect 184 vs 147.614
+and 36 vs 33.910 on the last.
+
+## Coda context
+
+[T-1111](../theories/failed/coda-context.md) · [Plan](coda-context-plan.md). Python 3.11 and NumPy. Put
+[S19A](../SOURCES.md#s19a-retagged-deployment) at `$D/S19A/dswp-2014-2016-retagged-maor-2025.csv`. The first
+script checks its SHA-256. No manual steps.
+
+~~~sh
+D="$HOME/whales2human-inputs"
+python3 experiments/coda_context.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv"
+python3 experiments/coda_context_check.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv"
+~~~
+
+Expect 3,070 codas, 2,739 in sample A and 2,065 in sample B. Partner added: **+0.0328** bits [−0.0334, +0.1244], 9/14
+dates. Unheard later partner codas: **+0.0575**. Own last coda instead of anyone's: **+0.8163**, 14/14 dates. The
+second script is a separate implementation written from the plan. The first also runs the copying simulations added after
+review, about 30 seconds in all.
+
+## Overlapping companion codas and body turns
+
+Reproduces the unified 65-test Stage 4 (Listener) overlap suite in [`theories/failed/overlap-turn.md`](../theories/failed/overlap-turn.md) and [`experiments/overlap-suite/SUMMARY.md`](overlap-suite/SUMMARY.md) (pure Python 3.12 standard library, no third-party packages). Place the verified external inputs outside the checkout (`retagged/dswp-2014-2016-retagged-maor-2025.csv`, `S01/sperm-whale-dialogues.csv`, and the 21 `S06` v2 `.mat` files under `S06/` matching [`overlap-turn.sha256`](overlap-turn.sha256)).
+
+```sh
+# 1. Verify hashes and run Iteration 1 self-tests, primary scorer, and zero-shared-code checker
+(cd /path/to/inputs && sha256sum -c /path/to/whales2human/experiments/overlap-turn.sha256)
+python3 -I experiments/overlap_turn.py --selftest
+python3 -I experiments/overlap_turn.py /path/to/inputs
+python3 -I experiments/overlap_turn_check.py /path/to/inputs
+
+# 2. Replay Iterations 02–11 (each folder contains plan.md, score.py, independent check.py, report.md)
+for d in experiments/overlap-suite/iter02 experiments/overlap-suite/iter03 experiments/overlap-suite/iter04 \
+         experiments/overlap-suite/iter05 experiments/overlap-suite/iter06 experiments/overlap-suite/iter07 \
+         experiments/overlap-suite/iter08 experiments/overlap-suite/iter09 experiments/overlap-suite/iter10 \
+         experiments/overlap-suite/iter11; do
+  python3 -I "$d/score.py" --selftest
+  python3 -I "$d/check.py" /path/to/inputs
+done
+
+# 3. Replay all 50 expansion tasks (T01–T50) and run the zero-shared-code cross-pillar verifier
+python3 -I experiments/overlap-suite/core.py --selftest
+python3 -I experiments/overlap-suite/run_all.py /path/to/inputs
+python3 -I experiments/overlap-suite/verify_50.py /path/to/inputs
+```
 
 ## One missing interior click
 
