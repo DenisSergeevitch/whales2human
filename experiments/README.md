@@ -38701,7 +38701,7 @@ right slope of 1/3. Keep the original inputs outside the repository.
 
 [Two additional checks](../theories/failed/gap-size-checks.md) · [Complete replay](gap-size/README.md#complete-replay-including-both-follow-ups).
 
-## T-NEWPR · Two kinds of coda in 1975
+## T-1652 · Two kinds of coda in 1975
 
 Method and result: [theory page](../theories/current/coda-click-kinds.md), [rule](watkins-1975/rule.md). Get the 476 cuts named in [cuts.sha1](watkins-1975/cuts.sha1) from the [WHOI Watkins database](https://cis.whoi.edu/science/B/whalesounds/) once it returns. We checked FLAC files of the third-party copy described in [S63W](../SOURCES.md#s63w-watkins-database); other containers will not match the SHA-1 list. Keep the sound outside the clone and do not repost it. `$CUTS` is the folder with the FLAC files. Python 3.12, numpy 2.5.5, scipy 1.16.3, soundfile 0.14.0.
 

@@ -1,6 +1,6 @@
 # Two kinds of coda in turn on a 1975 tape
 
-T-NEWPR · @yesetsissenov · [#NEWPR](https://github.com/DenisSergeevitch/whales2human/pull/NEWPR) · [S63W](../../SOURCES.md#s63w-watkins-database)
+T-1652 · @yesetsissenov · [#1652](https://github.com/DenisSergeevitch/whales2human/pull/1652) · [S63W](../../SOURCES.md#s63w-watkins-database)
 
 **On one tape of 12 September 1975, six sperm whale codas in 19 seconds alternate between sharp clicks and drawn-out clicks. Two more codas follow, both sharp.** This is a description of one encounter. The pattern was seen before it was counted, so it is not a test. One microphone channel cannot tell whether one whale or two made them.
 
@@ -50,4 +50,4 @@ One encounter, two agents of one model and no human listener. Staff chose the cu
 
 ## Source
 
-William A. Watkins and colleagues made the recordings. Credit: Watkins Marine Mammal Sound Database, Woods Hole Oceanographic Institution. Personal and academic use. No sound and no catalogue text is included. [Replay](../../experiments/README.md#t-NEWPR--two-kinds-of-coda-in-1975).
+William A. Watkins and colleagues made the recordings. Credit: Watkins Marine Mammal Sound Database, Woods Hole Oceanographic Institution. Personal and academic use. No sound and no catalogue text is included. [Replay](../../experiments/README.md#t-1652--two-kinds-of-coda-in-1975).
