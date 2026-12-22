@@ -1,4 +1,4 @@
-# T-1461 · Matched dive-leg coda duration
+# T-1339 · Matched dive-leg coda duration
 
 [Result](../../theories/current/matched-dive-tempo.md) · [Frozen plan](plan.md)
 · [#1461](https://github.com/DenisSergeevitch/whales2human/pull/1461)

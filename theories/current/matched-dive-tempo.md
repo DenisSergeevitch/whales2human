@@ -1,4 +1,4 @@
-# T-1461 · Coda duration on opposite dive legs
+# T-1339 · Coda duration on opposite dive legs
 
 **Evidence gap.** Across 12 reused Dominica deployments, only seven
 `1+1+3` pairs from one dive met the matching rules. The plan required
@@ -63,7 +63,7 @@ The independent checker reconstructs row eligibility from the verified
 source inputs, calculates maximum pair capacity with augmenting paths,
 and reconstructs durations from the four raw click intervals. It agrees
 on the full set of exclusions, attributes and counts and on the mean.
-The same recordings had prior uses, including [#1353](turn-allocation.md)
+The same recordings had prior uses, including [#1353](../failed/turn-allocation.md)
 and [#1339](pressure-tempo.md). Seven disjoint pairs from the same dive
 give one date for inference. The next useful test needs new recordings
 with wearer calls on both legs in overlapping depth ranges across
