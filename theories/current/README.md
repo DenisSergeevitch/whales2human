@@ -2,7 +2,7 @@
 
 These are open questions. Each page proposes a test. No result has been counted from the proposed future sample.
 
-For T01, check the [blinded inventory proposal](paired-data.md) before requesting new paired records.
+For T01, check the [blinded inventory proposal](paired-data.md) before requesting new paired records. The [six paired-descent cases](paired-descent-sources.md) agree within the broader agreement between overlapping annotation exports.
 
 | Track | What a new contributor could bring |
 | --- | --- |
@@ -33,6 +33,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T01 · Rhythm before descent](turns-rhythm.md) | Compare relative pause timing on independent shallow pairs. Repetition occurred without descent. |
 | [T01 · Eight windows](turns-onset.md) | Test one versus more switches before independent departures. Two qualifying windows shared one descent. |
 | [T01 · Dive intentions](dive-intention.md) | New recordings before either whale turns. Our [two-tag check](paired-descent.md) found only one eligible fast opening. See [recipient contrast](recipient-contrast.md). One stretch supplied 16 of 20 forecasts for 199c. See [pursuit gap](pursuit-gap.md). The benefit of click rate after a pause differed between dates. The [one-minute test](one-minute-departure.md) also needs new encounters. Continuous audio would let us [check for missed calls](annotation-coverage.md). |
+| [W02 · Returns at the end of tag records](../../discoveries/dive-right-edge.md) | The launch data have zero annotated wearer forecasts in the last 1,205 s. Keep short returns observable near verified attachment ends on independent dates. |
 | [T-1003 · When can the long-stay test pass?](stay-resolution.md) | Exploratory. Check both cue types within movement cells and justify exchange units before new scoring. |
 | [T01 · Prior depth and a long stay](calf-stay.md) | Match recipient depth, motion and recorded arrivals. The two speed errors occurred at 589 and 890 m. |
 | [T01 · Movement on other dates](dive-intention.md#can-motion-on-other-dates-explain-both-speed-errors) | A vote from other dates matched all 12 decisions. Can it hold with examples as deep as the two recipients and without depending on March 2? |
@@ -66,6 +67,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-49 · Drawing level](convergence.md) | Synchronized tag pairs with both tempos and evidence separating the caller’s movement from the recipient’s. |
 | [W03 / T02 · Overdue click](overdue.md) | Test the timing bounds on a new localized pair with verified direct paths. |
 | [W03 · A missed direct peak](w03-delayed-pick.md) | One of two pairs on one reused date withstands any one late A1 or A2 pick under the split-five constraints. Seek new synchronized views with blind first arrivals and independent source identities. |
+| [W03 · Partially shared marks](w03-shared-marks.md) | 3/166 flagged, +0.86 percentage points vs shifted prefixes, below the five-point target. Both March W03 switches survive. Annotate the three flagged pairs on synchronized channels. |
 | [T-357 · What follows a shorter reply?](clarification-repeat.md) | Slow repeats occurred after 0/21 shorter and 2/35 equal-count replies on development. No comparable pairs met all criteria. Inconclusive. Seek independently tracked alternating turns with both reply types close in time and observed fifth turns. |
 | [T-1199 · Can both speakers be traced?](reply-source.md) | Two tags give a–b–b and b–b–a. Seek uninterrupted alternating turns on new dates. |
 | [T-1035 · Can a recording contain both sides of a comparison?](pair-span.md) | Log both arms and empty visits. Retrospective window effects cannot identify a response. |
@@ -111,7 +113,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-914 · Stereo caller label](stereo-caller-label.md) | Longer continuous stereo tag audio (with the wearer's usual clicks) to score #548 and #737 under a direction label on more than one date. On the 2-hour stereo subset of sw061b, 31 of 36 #737 key pairs (mostly overlapping codas) are two sources, so at most 6 of 37 key events could be one source; #548, #465 and #516/#738 lack coverage. |
 | [T-748 · Tag audio audit of caller labels and pulse intervals](caller-audio.md) ([IPI detail](audio-ipi.md)) | Labels track loudness, so agreement cannot validate identity; on the one S19A tag with joined audio (sw061b), pulse intervals of other whales' codas are wrong in about a fifth of views, almost all too low and at 2.72 ms or below, and one receiver's waveform does no better. Needs a label independent of loudness (tag arrival order, array positions) and two-receiver audio of the 2015 pairs. |
 | [T-749 · Caller labels from two tags](two-tag-labels.md) | Evidence gap. Tag orientation for sw140a/b, a third synchronized receiver, or two tagged whales calling at least about 10 m apart: on the public pair the label-free clock zero came from other whales, and codas credited to the two wearers differ in delay by no more than movement, body geometry or one pulse slip allow. That fits wearers within a few metres or credits that do not separate two sources, and these recordings cannot tell which, so arrival order cannot replace loudness here. |
-| [T02 · Caller by type](caller-by-type.md) | Test 5R1 with age-matched peers on shared recording dates and independently assigned callers, including unfamiliar animals. |
+| [T02 · Caller by type](caller-by-type.md) | [Caller-specific spread](../failed/caller-variability.md) fell short of its planned gain. Test 5R1 with age-matched peers on shared recording dates and independently assigned callers, including unfamiliar animals. |
 | [T-246 Buzz endings](buzz-ends.md) | New simultaneous tags with measured arrivals and enough matched endings in both directions. |
 | [T-293 · Spectra and body turns](paired-turns.md) | Verify a change in bearing to one known caller with calibrated recordings at two other tracked whales. |
 | [T02 · Skipped turns](skipped-turns.md) | Find continuous synchronized recordings where two independently localized callers stay in range through a missed turn. |
@@ -301,7 +303,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-855 · Two Hellenic recordings](hellenic-files.md) | Obtain multiple equal-duration recordings per date with independently assigned callers. |
 | [T-867 · Six deletions](six-deletions.md) | Check whether endpoint matches persist with independent blind annotation of continuous recordings. |
 | [T-877 · Depth-bound credits](depth-credit.md) | On the current annotation coverage, depth cannot check a credit: all 333 shared views had the wearers within 8.7 m, and all 31 far credited codas fall outside the other tag's annotated span. Confirm with the Dominica Sperm Whale Project that audio exists at the 26 usable predicted times, then annotate it blind and score it with a clock reference that does not come from the credited codas. |
-| [T-1125 · Replacing the matched quarter of distinctive Pacific coda occurrences](coda-1125.md) | Repeat on new surveys with independently assigned memberships and label changes forced on both sides. |
+| [T-1125 · Replacing the matched quarter of distinctive Pacific coda occurrences](coda-1125.md) | [Opening rhythm improved catalogue recovery](../../experiments/clan-openings/README.md) with full donors. Masking dates reduced support. Repeat on new surveys with independently assigned membership. |
 | [T-952 · Three gap assignments](order-cost.md) | Minimum spacing helped against history but lost to unrelated training endings in the Caribbean. Check that comparison on new Galápagos dates. |
 | [T-962 · Rounding click times](click-rounding.md) | New matches depend on grid offset. Compare both rounding methods using independent sample-level click picks. |
 | [T-963 · All training endings](foreign-endings.md) | On new dates compare against endings from training calls matched by opening pace and shape. |
@@ -402,6 +404,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T02 · Shared drift](shared-drift.md) | Measure receiver rotation. A common tilt mimics an improvement when predicting the delay of one train from another. |
 | [T02 · Past-context paired-view links](past-context-links.md) | Past-only onset features recover 174/227 retrospective links, below 80% (184/227 eligible; 182/184 needed); five #9 cases have complete alternate inputs. Aligned margins do not independently establish forecast-time availability. Calibrate clocks and assign independent recipients using only actually available samples. |
 | [T-1262 · Repetition and the next voice](role-recovery.md) | Both tests were inconclusive with shifted labels. Locate both callers and test the 250 ms forecast on new dates with complete follow-up. |
+| [W04 · Sharpness beyond recent coda lengths](w04-recent-lengths.md) | On reused dates the gain was +.00752, with an interval crossing zero. Test on new continuous recordings with independent callers and boundaries. |
 | [T-63 · W04 hits recounted blind](w04-recount.md) | Audio or click times for at least 5 of #28's 7 W04 hits, or the time base of the public Watkins cuts. The blind recount is frozen and waits for them. |
 | [T-891 · Listener sensitivity](injected-response.md) | Report a synthetic detectable effect beside each new listener pass rule. #13 needed a 40° injected turn and #18 missed its own +25% effect. Calibrate other reused designs the same way. |
 | [Longer codas, faster clicks?](longer-faster.md) | Within a day longer codas are faster in six of ten groups, flat in the Regular clan and reversed off Greece, there unsurely. New recordings of these two groups. |
