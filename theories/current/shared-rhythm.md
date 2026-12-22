@@ -2,13 +2,19 @@
 
 **Question.** Can we predict that both animals will switch from even clicks to two long and two short gaps before hearing the second animal enter?
 
-In [W03](../../discoveries/paired-starts.md), both voices sometimes began the new pattern before the first new gap was complete. A pair could share a schedule, each continuing its own rhythm. [Rapid repetition alone](../failed/rapid-invitation.md) failed to distinguish the two explanations.
+In [W03](../../discoveries/paired-starts.md), both voices sometimes began the new pattern before the first new gap was complete. A pair could share a schedule, each continuing its own rhythm. [Rapid repetition alone](../failed/rapid-invitation.md) failed to distinguish the two explanations. A narrow exploratory test of whether a split-five opening predicts which role starts next [failed on reused development recordings](../failed/next-role.md); it does not close this broader joint-change question.
+
+Once both voices were already clicking, [moving the next forecast away from a close approach](../failed/click-separation.md) increased timing error. The earlier prediction below remains open.
 
 [A related first-gap forecast](../failed/latest-gap.md) lost to the last opening assigned to the wearer. Whether both voices will change together remains open.
+
+In [T02-10](../failed/entry-density.md), four clicks by 400 ms failed to improve the main forecast of an early entry. On two later dates, shifting the cues preserved the apparent gain. Only eight May cases could vary under that comparison. The first-click question below remains open. Seek recordings with both opening speeds in the same localized exchanges and continuous coverage of each animal.
 
 A [five-click forecast](../failed/recipient-pace.md) on the Dominica development dates lost to repeating the wearer's own pace. Both W03 Dominica pairs already had wearer clicks by that cutoff. A forecast of the joint switch needs an earlier decision.
 
 The [two-tag check](../failed/recipient-pace.md#can-we-check-who-made-all-three-calls) found five candidate turns within 22 seconds on 2015-04-01. The two animals were already descending. A new test needs multiple encounters and motion history for both animals.
+
+A [related forecast on development dates](../failed/quarter-step.md) moved the next opening toward another voice after its second click. That raised error by 5.90 ms. It leaves the earlier joint switch question open.
 
 ## Proposed test
 

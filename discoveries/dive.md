@@ -35,3 +35,7 @@ The half-second rule and the 20-minute horizon were specified after earlier expl
 [Sharma et al. dialogue records](../SOURCES.md#s01-dominica-dialogues) · [Jacobs et al. sensor data](../SOURCES.md#s06-depth-and-posture) · [The posture counterexample](../theories/failed/descent-command.md) · [How to test for a listener response](../theories/current/dive-intention.md)
 
 [Opening replay and two-row sensitivity](../experiments/source-replay.md) · [#139](https://github.com/DenisSergeevitch/whales2human/pull/139). Excluding the two candidate disputes in #71 leaves sound at 40/43 and movement at 41/43. Caller identity remains uncertain.
+
+[Applying the same rule to another whale's calls](../theories/failed/long-return.md)
+gave 30/34 correct for the tag wearer against 32/34 from its own earlier
+descent. Twenty-five trips also appear in the caller sample above.

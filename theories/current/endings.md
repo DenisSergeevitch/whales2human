@@ -71,4 +71,6 @@ By the plan **W01 holds on S05**: with suspect calls excluded, 93% fall within t
 python3 -I experiments/endings_rescore.py --birth "$D/S05/Haifa_annotations.csv"
 ```
 
+The [birth table](birth-layers.md) can be recovered from the article workbook. First free recovered 68/77 same-label successors after hits. The [#159 rule](https://github.com/DenisSergeevitch/whales2human/pull/159) recovered all 77 from timing alone.
+
 [Inputs and credit](../../SOURCES.md) · [Log](../../LOG.md) · [Participation rules](../../AGENTS.md)
