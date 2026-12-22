@@ -1,0 +1,86 @@
+$ together_again.py D --plan
+departures from hour 3 on: {'4400837': 75, '4405841': 77, '4405843': 21, '4405963': 55}
+  if a companion due within 15 min joins in 0% of cases: found in 3%
+  if a companion due within 15 min joins in 10% of cases: found in 99%
+  if a companion due within 15 min joins in 15% of cases: found in 100%
+  if a companion due within 15 min joins in 30% of cases: found in 100%
+
+$ together_again.py D
+departures from hour 3 on: {'4400837': 75, '4405841': 77, '4405843': 21, '4405963': 55}
+from hour 3 on: 19 joint departures, by chance 14.3 (8 to 23), p 0.1310 -> not repeated
+
+$ checks.py D
+  as planned                              19 joint, by chance  14.1 (7 to 22), p 0.1225
+  first 3 hours                            3 joint, by chance   1.5 (0 to 4), p 0.1690
+  from hour 6                             14 joint, by chance  11.9 (6 to 19), p 0.3020
+  from hour 12                            11 joint, by chance   8.7 (3 to 15), p 0.2620
+  within 10 s                              6 joint, by chance   2.4 (0 to 6), p 0.0390
+  within 30 s                             12 joint, by chance   7.1 (2 to 13), p 0.0650
+  within 120 s                            55 joint, by chance  28.2 (18 to 40), p 0.0005
+  dives from 100 m                        22 joint, by chance  15.3 (8 to 24), p 0.0675
+  surface at 5 m                          20 joint, by chance  14.1 (7 to 22), p 0.0810
+  surface at 20 m                         22 joint, by chance  14.4 (8 to 22), p 0.0410
+  slides up to 20 min                     19 joint, by chance  14.4 (7 to 23), p 0.1455
+  slides up to 60 min                     19 joint, by chance  14.1 (7 to 22), p 0.1200
+  only 4400837 and 4405841                 4 joint, by chance   4.5 (1 to 9), p 0.6630
+  only 4400837 and 4405843                 2 joint, by chance   1.3 (0 to 4), p 0.3905
+  only 4400837 and 4405963                 4 joint, by chance   3.0 (0 to 7), p 0.3620
+  only 4405841 and 4405843                 2 joint, by chance   1.3 (0 to 4), p 0.3915
+  only 4405841 and 4405963                 6 joint, by chance   3.1 (0 to 9), p 0.0820
+  only 4405843 and 4405963                 1 joint, by chance   1.0 (0 to 3), p 0.6225
+  without 4400837                          9 joint, by chance   5.4 (1 to 12), p 0.0970
+  without 4405841                          7 joint, by chance   5.4 (1 to 10), p 0.2920
+  without 4405843                         14 joint, by chance  10.7 (5 to 18), p 0.1710
+  without 4405963                          8 joint, by chance   7.0 (2 to 13), p 0.4035
+  arrivals instead of departures          27 joint, by chance  14.4 (8 to 23), p 0.0055
+  control, 4405963 and 4400829, far apart   0 joint, by chance   0.7 (0 to 3), p 1.0000
+  control, 4405963 and 4405883, far apart   2 joint, by chance   4.0 (1 to 8), p 0.9390
+  control, 4405963 and 4405910, far apart   4 joint, by chance   2.9 (0 to 7), p 0.3290
+  control, 4405963 and 4405922, far apart   0 joint, by chance   0.3 (0 to 2), p 1.0000
+three whales of the paper, time to the companion's nearest departure, count by minute 0-1, 1-2, ... 9-10: [14, 30, 12, 10, 9, 8, 7, 8, 8, 3]
+
+$ after.py D
+departures: later minus earlier-listed whale, counts per minute from -5 to +5
+   837-841 [0, 2, 3, 3, 2, 2, 7, 2, 4, 5]
+   837-843 [0, 0, 2, 1, 2, 0, 1, 2, 2, 1]
+   837-963 [2, 1, 2, 4, 1, 3, 4, 3, 1, 2]
+   841-843 [0, 2, 0, 0, 2, 0, 1, 2, 0, 1]
+   841-963 [0, 0, 1, 4, 1, 5, 8, 1, 2, 0]
+   843-963 [2, 1, 0, 2, 0, 1, 1, 0, 0, 1]
+arrivals: later minus earlier-listed whale, counts per minute from -5 to +5
+   837-841 [4, 4, 2, 4, 1, 4, 3, 1, 5, 1]
+   837-843 [0, 0, 1, 1, 1, 3, 1, 0, 3, 1]
+   837-963 [2, 0, 3, 2, 5, 3, 2, 0, 1, 1]
+   841-843 [0, 1, 0, 0, 0, 1, 3, 1, 2, 0]
+   841-963 [1, 2, 1, 1, 2, 4, 7, 4, 0, 2]
+   843-963 [0, 2, 0, 0, 2, 1, 0, 0, 1, 0]
+nearest departures 0 to 60 s apart: 19, by chance 14.3, p 0.1260
+nearest arrivals 0 to 60 s apart: 27, by chance 14.6, p 0.0060
+nearest departures 60 to 120 s apart: 36, by chance 14.4, p 0.0005
+nearest arrivals 60 to 120 s apart: 24, by chance 14.7, p 0.0100
+nearest departures 120 to 180 s apart: 18, by chance 14.3, p 0.1965
+nearest arrivals 120 to 180 s apart: 13, by chance 14.6, p 0.6930
+nearest departures 180 to 240 s apart: 15, by chance 14.2, p 0.4530
+nearest arrivals 180 to 240 s apart: 21, by chance 14.5, p 0.0675
+best clocks within 2 min: 39 joint departures, the same search on slid records 22.6, p 0.005
+
+$ recount.py D
+departures {'4400837': 75, '4405841': 77, '4405843': 21, '4405963': 55}
+19 joint departures, by chance 14.2, p 0.1260
+
+$ review.py D   (after the comment by @tutaf)
+commonest reading near the surface, m: {'4400837': -1.95, '4405841': 1.05, '4405843': 3.05, '4405963': -0.95}
+4405963 against 4405841, nearest departures within 120 s: follows 13, leads 5
+4405963 against 4405841, nearest arrivals within 120 s: follows 11, leads 3
+as read
+  departures within 60 s                               19, by chance 14.2, p 0.1320
+  departures within 120 s                              55, by chance 28.5, p 0.0005
+  departures within 120 s, without 4405841-4405963     37, by chance 22.2, p 0.0044
+  arrivals within 60 s                                 27, by chance 14.6, p 0.0056
+  arrivals within 60 s, without 4405841-4405963        21, by chance 11.4, p 0.0059
+sensor zero corrected
+  departures within 60 s                               21, by chance 14.2, p 0.0586
+  departures within 120 s                              55, by chance 28.5, p 0.0004
+  departures within 120 s, without 4405841-4405963     37, by chance 22.2, p 0.0041
+  arrivals within 60 s                                 27, by chance 14.6, p 0.0059
+  arrivals within 60 s, without 4405841-4405963        21, by chance 11.4, p 0.0063

@@ -1,0 +1,28 @@
+sw078a sw078b no copies
+sw078a hears sw078c: copies   9, offset   +2466.8 s, same gaps             surface   0/ 17  below   9/ 23
+sw078a hears sw078c: copies   9, offset   +2466.8 s, same number of clicks surface   0/ 17  below  16/ 23
+sw078b sw078a no copies
+sw078b sw078c copies on one clock 4 - left out
+sw078c hears sw078a: copies   9, offset   -2466.8 s, same gaps             surface   6/118  below   3/  8
+sw078c hears sw078a: copies   9, offset   -2466.8 s, same number of clicks surface  11/118  below   6/  8
+sw078c sw078b copies on one clock 4 - left out
+sw090a hears sw090b: copies 176, offset   +1449.7 s, same gaps             surface   1/ 42  below 104/141
+sw090a hears sw090b: copies 176, offset   +1449.7 s, same number of clicks surface   4/ 42  below 133/141
+sw090b hears sw090a: copies 176, offset   -1449.7 s, same gaps             surface  11/ 21  below  93/123
+sw090b hears sw090a: copies 176, offset   -1449.7 s, same number of clicks surface  18/ 21  below 119/123
+sw091a hears sw091b: copies  60, offset   +2000.2 s, same gaps             surface   0/ 18  below   1/  1
+sw091a hears sw091b: copies  60, offset   +2000.2 s, same number of clicks surface   0/ 18  below   1/  1
+sw091b hears sw091a: copies  60, offset   -2000.2 s, same gaps             surface   0/ 49  below   1/  1
+sw091b hears sw091a: copies  60, offset   -2000.2 s, same number of clicks surface   0/ 49  below   1/  1
+sw100a sw100b copies on one clock 1 - left out
+sw100b sw100a copies on one clock 1 - left out
+sw106a sw106b no copies
+sw106b sw106a no copies
+sw114a sw114b no copies
+sw114b sw114a no copies
+sw119a hears sw119b: copies  74, offset   +1870.2 s, same gaps             surface   0/  0  below  53/ 73
+sw119a hears sw119b: copies  74, offset   +1870.2 s, same number of clicks surface   0/  0  below  73/ 73
+sw119b hears sw119a: copies  74, offset   -1870.2 s, same gaps             surface   1/  2  below  51/ 71
+sw119b hears sw119a: copies  74, offset   -1870.2 s, same number of clicks surface   1/  2  below  71/ 71
+same gaps: pairs 4, loss at the surface +42 points, shifted +2, excess +40 (+20 to +60), one-sided p 0.0002
+same number of clicks: pairs 4, loss at the surface +58 points, shifted -0, excess +58 (+33 to +84), one-sided p 0.0002

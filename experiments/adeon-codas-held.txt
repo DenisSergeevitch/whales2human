@@ -1,0 +1,166 @@
+Three outputs. The first is the corrected score. The last is the first score, which does not stand: ten encounters
+in it have development dates two days away, one more is linked to a development date through a dropped buffer date,
+and one run had no full quiet time. It was made by the script as of commit 44ec5c2da.
+
+$ --report held (corrected after review, 22 December 2026)
+held: 1338 files, 0 not scanned
+recorder split files hours clicks generic-runs codas copies reversed-codas pairs<10s pairs<60s reversed-pairs<60s
+  pair AMAR384.20190416T184618Z 360.7s n8 102deg 366.8s n10 21deg
+  pair AMAR384.20190416T184618Z 366.8s n10 21deg 389.8s n8 100deg
+  pair AMAR507.20190516T023913Z 248.7s n9 113deg 306.5s n8 168deg
+BLE 3 held 279 35.6 682464 2963 32 0 1 1 2 0
+BLE 3 shared 84 10.7 442153 1660 4 4 0 0 0 0
+BLE 4 held 519 66.1 1035558 4995 11 1 8 0 0 0
+BLE 4 shared 144 18.3 440225 1866 10 0 1 0 0 0
+CHB 3 held 27 3.4 80043 1225 6 1 2 0 1 0
+HAT 3 held 18 2.3 18210 110 1 0 0 0 0 0
+JAX 4 held 141 17.9 195254 2136 9 1 11 0 0 1
+JAX 4 shared 3 0.4 850 0 0 0 0 0 0 0
+SAV 3 held 45 5.7 103229 1043 0 0 1 0 0 0
+SAV 4 held 42 5.3 61214 274 0 1 0 0 0 0
+WIL 4 held 36 4.6 57291 917 5 1 1 0 0 0
+day BLE 2018-12-18 held 3.1 h, 2 codas, 1 reversed
+day BLE 2019-04-16 held 3.4 h, 25 codas, 0 reversed
+day BLE 2019-04-17 held 1.1 h, 2 codas, 0 reversed
+day BLE 2019-05-16 held 1.9 h, 3 codas, 0 reversed
+day BLE 2019-10-15 shared 3.1 h, 3 codas, 0 reversed
+day BLE 2019-11-05 shared 8.4 h, 4 codas, 1 reversed
+day BLE 2020-01-26 held 2.7 h, 0 codas, 2 reversed
+day BLE 2020-03-26 shared 1.5 h, 1 codas, 0 reversed
+day BLE 2020-04-14 held 3.1 h, 8 codas, 0 reversed
+day BLE 2020-06-09 shared 2.3 h, 6 codas, 0 reversed
+day BLE 2020-06-15 held 3.1 h, 0 codas, 1 reversed
+day BLE 2020-06-25 held 3.1 h, 1 codas, 0 reversed
+day BLE 2020-06-26 held 6.9 h, 1 codas, 2 reversed
+day BLE 2020-07-06 held 5.0 h, 1 codas, 3 reversed
+day CHB 2018-12-30 held 1.1 h, 2 codas, 2 reversed
+day CHB 2019-05-16 held 0.8 h, 4 codas, 0 reversed
+day HAT 2019-01-04 held 1.1 h, 1 codas, 0 reversed
+day JAX 2020-06-20 held 2.7 h, 6 codas, 9 reversed
+day JAX 2020-11-24 held 0.4 h, 1 codas, 0 reversed
+day JAX 2020-12-11 held 1.1 h, 2 codas, 2 reversed
+day SAV 2019-04-30 held 1.1 h, 0 codas, 1 reversed
+day WIL 2019-11-30 held 0.4 h, 1 codas, 1 reversed
+day WIL 2019-12-01 held 0.8 h, 2 codas, 0 reversed
+day WIL 2019-12-20 held 1.1 h, 2 codas, 0 reversed
+
+SCORED: encounters without a development date
+encounters (first date: codas, reversed, files with a pair) {'2018-12-18': [2, 1, 0], '2019-04-15': [27, 0, 1], '2019-05-16': [3, 0, 0], '2020-01-26': [0, 2, 0], '2020-04-14': [8, 0, 0], '2020-06-15': [0, 1, 0], '2020-06-25': [2, 2, 0], '2020-07-03': [1, 3, 0]}
+BLE: 52 encounters, codas 43, reversed 9, sign-flip p = 0.1641
+largest encounter 2019-04-15: 27 codas; without it p = 0.3281
+files with two directions within 60 s: 1 of 798
+timing: 0 files on 0 encounters have two voices with 3 codas each
+timing: too few cases, not scored
+
+FOR COMPARISON: with the shared encounters, the set scored before the review
+encounters (first date: codas, reversed, files with a pair) {'2018-12-18': [2, 1, 0], '2019-04-15': [27, 0, 1], '2019-05-16': [3, 0, 0], '2019-10-15': [3, 0, 0], '2019-11-05': [4, 1, 0], '2020-01-26': [0, 2, 0], '2020-03-24': [1, 0, 0], '2020-04-14': [8, 0, 0], '2020-06-09': [6, 0, 0], '2020-06-15': [0, 1, 0], '2020-06-25': [2, 2, 0], '2020-07-03': [1, 3, 0]}
+BLE: 63 encounters, codas 57, reversed 10, sign-flip p = 0.0269
+largest encounter 2019-04-15: 27 codas; without it p = 0.0537
+files with two directions within 60 s: 1 of 1026
+timing: 0 files on 0 encounters have two voices with 3 codas each
+timing: too few cases, not scored
+
+$ adeon_codas_check.py (corrected in the same two ways)
+encounters left out because of a development date: {'BLE': 11, 'JAX': 1}
+1. recorder files codas copies reversed reversed_copies
+   BLE3 279 37 1 2 2
+   BLE4 519 12 1 9 1
+   CHB3 27 6 1 2 0
+   HAT3 18 0 0 0 0
+   JAX4 141 9 1 13 1
+   SAV3 45 0 0 1 2
+   SAV4 42 0 1 0 0
+   WIL4 36 4 2 0 1
+2. BLE encounters 52; those with codas or reversed codas:
+   2018-12-18 2018-12-18 codas 3 reversed 1
+   2019-04-15 2019-04-18 codas 30 reversed 1
+   2019-05-16 2019-05-19 codas 4 reversed 0
+   2020-01-26 2020-02-01 codas 0 reversed 2
+   2020-04-14 2020-04-15 codas 9 reversed 0
+   2020-06-15 2020-06-16 codas 0 reversed 1
+   2020-06-25 2020-06-30 codas 2 reversed 3
+   2020-07-03 2020-07-08 codas 1 reversed 3
+   sum of differences 38, exact one-sided sign-flip p = 0.141
+3. files with two directions within 60 s: 2
+   BLE3 AMAR384.20190416T184618Z  356.24 s at 101.3 deg, 366.84 s at 20.6 deg
+   BLE3 AMAR384.20190416T184618Z  360.69 s at 101.3 deg, 366.84 s at 20.6 deg
+   BLE3 AMAR384.20190416T184618Z  366.84 s at 20.6 deg, 389.79 s at 99.8 deg
+   CHB3 AMAR507.20190516T023913Z  248.66 s at 112.9 deg, 306.53 s at 167.9 deg
+4. files where two directions have three codas each: 0
+
+==== FIRST SCORE, WITHDRAWN ====
+
+$ --report held
+held: 1338 files, 0 not scanned
+recorder files hours clicks generic-runs codas copies reversed-codas pairs<10s pairs<60s reversed-pairs<60s
+  pair AMAR384.20190416T184618Z 360.7s n8 102deg 366.8s n10 21deg
+  pair AMAR384.20190416T184618Z 366.8s n10 21deg 389.8s n8 100deg
+  pair AMAR507.20190516T023913Z 248.7s n9 113deg 306.5s n8 168deg
+BLE 3 363 46.3 1124617 4623 37 4 1 1 2 0
+BLE 4 663 84.4 1475783 6861 21 1 9 0 0 0
+CHB 3 27 3.4 80043 1225 6 1 2 0 1 0
+HAT 3 18 2.3 18210 110 1 0 0 0 0 0
+JAX 4 144 18.3 196104 2136 9 1 11 0 0 1
+SAV 3 45 5.7 103229 1043 0 0 1 0 0 0
+SAV 4 42 5.3 61214 274 0 1 0 0 0 0
+WIL 4 36 4.6 57291 917 5 1 1 0 0 0
+day BLE 2018-12-18 3.1 h, 2 codas, 1 reversed
+day BLE 2019-04-16 3.4 h, 25 codas, 0 reversed
+day BLE 2019-04-17 1.1 h, 2 codas, 0 reversed
+day BLE 2019-05-16 1.9 h, 3 codas, 0 reversed
+day BLE 2019-10-15 3.1 h, 4 codas, 0 reversed
+day BLE 2019-11-05 8.4 h, 4 codas, 1 reversed
+day BLE 2020-01-26 2.7 h, 0 codas, 2 reversed
+day BLE 2020-03-26 1.5 h, 1 codas, 0 reversed
+day BLE 2020-04-14 3.1 h, 8 codas, 0 reversed
+day BLE 2020-06-09 2.3 h, 6 codas, 0 reversed
+day BLE 2020-06-15 3.1 h, 0 codas, 1 reversed
+day BLE 2020-06-25 3.1 h, 1 codas, 0 reversed
+day BLE 2020-06-26 6.9 h, 1 codas, 2 reversed
+day BLE 2020-07-06 5.0 h, 1 codas, 3 reversed
+day CHB 2018-12-30 1.1 h, 2 codas, 2 reversed
+day CHB 2019-05-16 0.8 h, 4 codas, 0 reversed
+day HAT 2019-01-04 1.1 h, 1 codas, 0 reversed
+day JAX 2020-06-20 2.7 h, 6 codas, 9 reversed
+day JAX 2020-11-24 0.4 h, 1 codas, 0 reversed
+day JAX 2020-12-11 1.1 h, 2 codas, 2 reversed
+day SAV 2019-04-30 1.1 h, 0 codas, 1 reversed
+day WIL 2019-11-30 0.4 h, 1 codas, 1 reversed
+day WIL 2019-12-01 0.8 h, 2 codas, 0 reversed
+day WIL 2019-12-20 1.1 h, 2 codas, 0 reversed
+encounters (first date: codas, reversed, files with a pair) {'2018-12-18': [2, 1, 0], '2019-04-15': [27, 0, 1], '2019-05-16': [3, 0, 0], '2019-10-15': [4, 0, 0], '2019-11-05': [4, 1, 0], '2020-01-26': [0, 2, 0], '2020-03-24': [1, 0, 0], '2020-04-14': [8, 0, 0], '2020-06-09': [6, 0, 0], '2020-06-15': [0, 1, 0], '2020-06-25': [2, 2, 0], '2020-07-03': [1, 3, 0]}
+BLE: 63 encounters, codas 58, reversed 10, sign-flip p = 0.0244
+files with two directions within 60 s: 1 of 1026
+timing: 0 files on 0 encounters have two voices with 3 codas each
+timing: too few cases, not scored
+
+$ adeon_codas_check.py
+1. recorder files codas copies reversed reversed_copies
+   BLE3 363 42 3 2 3
+   BLE4 663 23 2 11 1
+   CHB3 27 6 1 2 0
+   HAT3 18 0 0 0 0
+   JAX4 144 9 1 13 1
+   SAV3 45 0 0 1 2
+   SAV4 42 0 1 0 0
+   WIL4 36 4 2 0 1
+2. BLE encounters 63; those with codas or reversed codas:
+   2018-12-18 2018-12-18 codas 3 reversed 1
+   2019-04-15 2019-04-18 codas 30 reversed 1
+   2019-05-16 2019-05-19 codas 4 reversed 0
+   2019-10-15 2019-10-16 codas 4 reversed 0
+   2019-11-05 2019-11-06 codas 5 reversed 2
+   2020-01-26 2020-02-01 codas 0 reversed 2
+   2020-03-24 2020-03-29 codas 1 reversed 0
+   2020-04-14 2020-04-15 codas 9 reversed 0
+   2020-06-09 2020-06-09 codas 6 reversed 0
+   2020-06-15 2020-06-16 codas 0 reversed 1
+   2020-06-25 2020-06-30 codas 2 reversed 3
+   2020-07-03 2020-07-08 codas 1 reversed 3
+   sum of differences 52, exact one-sided sign-flip p = 0.0232
+3. files with two directions within 60 s: 2
+   BLE3 AMAR384.20190416T184618Z  356.24 s at 101.3 deg, 366.84 s at 20.6 deg
+   BLE3 AMAR384.20190416T184618Z  360.69 s at 101.3 deg, 366.84 s at 20.6 deg
+   BLE3 AMAR384.20190416T184618Z  366.84 s at 20.6 deg, 389.79 s at 99.8 deg
+   CHB3 AMAR507.20190516T023913Z  248.66 s at 112.9 deg, 306.53 s at 167.9 deg
+4. files where two directions have three codas each: 0

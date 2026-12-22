@@ -1,0 +1,11 @@
+# Does independent tag depth also rule out a repeated click train?
+
+@vezmenov with OpenAI Codex · [One body](https://github.com/DenisSergeevitch/whales2human/pull/1628) and [shared clicks](https://github.com/DenisSergeevitch/whales2human/pull/610)
+
+Try to break the inference that passing #1628 permits two independent acoustic histories. A third animal or a copy on the other receiver can produce a shared train even with distinct depths and dissimilar average rhythms. This is a retrospective counterexample search, without a behavioral claim or dependence on knowing the emitter.
+
+Use #1229 clocks on sw14_119ab, sw15_061bc, sw15_090ab, sw18_140ab, sw21_215ab, adding 1870.17, 3833.84, 1449.72, 2093.46 and 13570.05 s to the second tag, respectively. Include #1628 positive separation date sw19_241ab (+4230 s) separately. Other dates are new to this screen but already studied. Omit the disputed April and 078 clocks. No alignment fitted. Use one minute ending at each positive multiple of 60 s on A through its last mark. Require six trailing ten-second bins each with ≥3 finite depths on each tag, both last medians ≥100 m, median gaps differing by ≥10% of smaller and ≥5 bin median depths differing by ≥20 m. Bins open on left. Use only marks inside the minute.
+
+Look within retained minutes for eight consecutive timestamps in each list. Require starts within 3 s, all gaps .2–1.5 s, SD of A gaps ≥.01 s and corresponding gaps within .002 s. Count a minute once and give a witness. Compare with B shifted ±30, ±60 and ±90 seconds for matching only (keep actual minute eligibility). Any nominal match with no decoy on that minute refutes a guarantee of independent histories under this operational definition. Report deleted-date range, hours, and whether it happens beyond the original pair. Absence of a match cannot establish independence. Recount with direct enumeration. Run `python -I experiments/separate_depths.py clall.txt`.
+
+Local [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) clall.txt (SHA-256 266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2). First depth at each distinct tag time. Keep all views, directions and reannotations of a day together. Saw the tag inventory and earlier repository work. Reused dates are exploratory. Verify decisive counts independently.

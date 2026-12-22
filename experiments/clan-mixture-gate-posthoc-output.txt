@@ -1,0 +1,56 @@
+POST HOC, AFTER INDEPENDENT REVIEW. None of these checks is in the frozen plan.
+S03 against all S02 GAL clans: TV at EM fit 0.14071; TV minimum 0.11334; 23 dates
+
+Held-out year coverage: dates, rows, SI and PALI rows in the year and left in the reference
+  1985: 22 dates,  1871 rows; SI    0 held,  903 left; PALI     0 held,  1860 left
+  1987: 32 dates,  2711 rows; SI   38 held,  865 left; PALI     0 held,  1860 left
+  1989: 13 dates,  1232 rows; SI    0 held,  903 left; PALI     0 held,  1860 left
+  1995:  8 dates,   762 rows; SI    0 held,  903 left; PALI     0 held,  1860 left
+  1999: 11 dates,   879 rows; SI  865 held,   38 left; PALI     0 held,  1860 left
+  2013: 14 dates,  2112 rows; SI    0 held,  903 left; PALI  1639 held,   221 left
+  2014: 17 dates,   928 rows; SI    0 held,  903 left; PALI   221 held,  1639 left
+  S03 is fit against SI 903 and PALI 1860 rows
+
+B. T-203's p arm (parametric bootstrap, 300 draws, T-203's EM settings; p floor 0.0033)
+  S03 against all S02 GAL clans: chi-square 67.73, p 0.0033
+  year  median_TV_em  median_p  p<0.01  p_at_floor  TV>0.10_or_p<0.01
+  1985       0.06988    0.0033   0.820       0.645              0.820
+  1987       0.05176    0.0831   0.100       0.035              0.100
+  1989       0.09539    0.0033   1.000       0.990              1.000
+  1995       0.06629    0.0100   0.615       0.245              0.615
+  1999       0.14423    0.0033   1.000       1.000              1.000
+  2013       0.10663    0.0033   0.925       0.740              0.925
+  2014       0.08191    0.0033   0.970       0.660              0.970
+  (A: the median TV column repeats the frozen primary medians; same draws)
+  A. median TV minimum, same draws: 1985 0.06794 1987 0.04760 1989 0.08755 1995 0.05650 1999 0.11805 2013 0.09895 2014 0.06483
+  p arm: median p < 0.01 in 6/7 held-out years (5/6 without 1999); S03 p 0.0033 is no lower than 5 of the medians
+  T-203's whole gate (TV > 0.10 or p < 0.01) fires in most draws of 6/7 years
+
+C. Reference-size control (TV at EM fit; the thin clan reference is drawn from the held-out year itself; test = date-spread draw from the rest of that year)
+  1999: SI reference = 38 random rows of 1999 (primary uses 38 from other years); sample 687; median 0.12607; 5-95% 0.09295-0.14954; > 0.10 0.905
+  1999: SI reference = 432 random rows of 1999 (primary uses 38 from other years); sample 447; median 0.07429; 5-95% 0.04700-0.11053; > 0.10 0.100
+  2013: PALI reference = 221 random rows of 2013 (primary uses 221 from other years); sample 687; median 0.05437; 5-95% 0.03435-0.08158; > 0.10 0.005
+  2013: PALI reference = 819 random rows of 2013 (primary uses 221 from other years); sample 687; median 0.04796; 5-95% 0.03370-0.06806; > 0.10 0.000
+  S03 with its SI reference thinned to 38 random rows (all years): median 0.14415; 5-95% 0.10268-0.14487; share at or below S03's TV without 1999 (0.08477) 0.000
+  S03 with its PALI reference thinned to 221 random rows (all years): median 0.14128; 5-95% 0.12361-0.14203; share at or below S03's TV without 2013 (0.14437) 1.000
+
+D. S03 scored against each held-out year's reduced reference
+  without 1985: TV at EM fit 0.11031; TV minimum 0.09941; p 0.0033; weights REG=0.00 PO=0.31 PALI=0.00 SH=0.29 SI=0.03 FP=0.00 RI=0.37
+  without 1987: TV at EM fit 0.11371; TV minimum 0.09696; p 0.0033; weights REG=0.00 PO=0.35 PALI=0.00 SH=0.18 SI=0.14 FP=0.00 RI=0.33
+  without 1989: TV at EM fit 0.12382; TV minimum 0.10590; p 0.0033; weights REG=0.00 PO=0.10 PALI=0.00 SH=0.41 SI=0.04 FP=0.32 RI=0.14
+  without 1995: TV at EM fit 0.14304; TV minimum 0.11931; p 0.0033; weights REG=0.00 PO=0.20 PALI=0.20 SH=0.31 SI=0.30 FP=0.00 RI=0.00
+  without 1999: TV at EM fit 0.08477; TV minimum 0.07131; p 0.0033; weights REG=0.00 PO=0.20 PALI=0.00 SH=0.35 SI=0.45 FP=0.00 RI=0.00
+  without 2013: TV at EM fit 0.14437; TV minimum 0.11475; p 0.0033; weights REG=0.00 PO=0.29 PALI=0.00 SH=0.33 SI=0.09 FP=0.06 RI=0.23
+  without 2014: TV at EM fit 0.12349; TV minimum 0.11149; p 0.0033; weights REG=0.00 PO=0.23 PALI=0.23 SH=0.14 SI=0.37 FP=0.00 RI=0.04
+  range 0.08477-0.14437; below 0.10 in 1/7
+
+E. Frozen rule thresholds re-read (post hoc)
+  primary, all 7 years, TV at EM fit: 2/7 medians > 0.10; max 0.14423; S03 0.14071 -> gate uncalibrated (T-203 qualified)
+  primary without 1999, TV at EM fit: 1/6 medians > 0.10; max 0.10663; S03 0.14071 -> gate supported
+  primary without 1999, TV minimum:   0/6 medians > 0.10; max 0.09895; S03 0.11334 -> gate supported
+  extra seeds (median TV at EM fit over the same number of draws):
+    1989: seeds 1-4 0.09544 0.09590 0.09605 0.09536; seed 203 0.09539
+    1999: seeds 1-4 0.14378 0.14423 0.14495 0.14390; seed 203 0.14423
+    2013: seeds 1-4 0.10688 0.10338 0.10742 0.10538; seed 203 0.10663
+  half-year split medians 1985 0.07729 1987 0.06046 1989 0.09949 1995 0.08793 1999 0.11775 2013 0.09889 2014 0.08242
+  half-year split, TV at EM fit:      1/7 medians > 0.10; max 0.11775; S03 0.14071 -> gate supported
