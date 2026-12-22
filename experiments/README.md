@@ -249,7 +249,8 @@ should print `All common rows and forecasts checked.` and 81 positive
 settings. None reaches .001. Reusing these deployments tests calculation
 and sensitivity only.
 
-<<<<<<< HEAD
+[T02 · Third click after another role enters](../theories/failed/entry-half.md#replay) · 282 openings.
+
 ## T01 · Public multi-tag archive audit
 
 Pure-stdlib feasibility audit of 16 public multi-tag and comparison archive groups against the nine-gate [paired-data.md](../theories/current/paired-data.md) checklist (`tools/check_pair_inventory.py`), with SHA-256 verification of 17 downloaded public files plus the canonical `S06` v2 manifest digest and a zero-shared-code independent verifier. No behavioral outcomes are fitted or scored.
@@ -262,9 +263,6 @@ python3 -I experiments/paired-dive-audit/audit.py "$D" --write-inventory "$D/inv
 python3 -I tools/check_pair_inventory.py "$D/inventory.csv"
 python3 -I experiments/paired-dive-audit/check.py "$D" "$D/audit_summary.json" "$D/inventory.csv"
 ```
-=======
-[T02 · Third click after another role enters](../theories/failed/entry-half.md#replay) · 282 openings.
->>>>>>> origin/main
 
 ## T01 · Audit the paired-follow claim
 
