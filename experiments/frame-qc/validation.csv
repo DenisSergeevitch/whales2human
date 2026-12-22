@@ -1,0 +1,23 @@
+field,unit_or_vocabulary,why
+deployment_id,opaque ID,Keep the entire recording together
+encounter_id,opaque ID,Group simultaneous tags and repeat views
+animal_group,opaque optional,Group repeat deployments when known independently
+file_sha256,hex,Pin the exact release and identify the sensor stream
+device,model firmware serial alias,Interpret axes and sampling
+reference_source,video or independent rigid sensor,Identify evidence separate from the transformation
+reference_locator,clip ID and frame or sample range,Permit blinded reassessment
+coverage_begin_end,s since tag-on,Limit exposure to continuously observed periods
+tag_on_off,s since tag-on,Distinguish release and handling
+reference_sync,offset drift uncertainty in s,Match sensor and external clocks
+event_begin_end,s since tag-on with uncertainty,Score abrupt and gradual transitions
+mount_state,verified fixed or changed or unknown or released,Support positive and negative labels
+body_motion,turn or straight or unknown,Allow simultaneous turn and slip
+body_orientation,independent quaternion and frame convention,Separate motion from instrument orientation
+mount_before_after,independent quaternion and uncertainty in degrees,Quantify actual relative change
+OTAB,row ID t1 t2 p0 r0 h0 s and rad,Track applied calibration separately from independent labels
+processing,toolbox version interpolation axes units declination,Rebuild converted channels
+fs_time,Hz and per-channel timestamps or sample numbers,Track gaps and noninteger rates
+sensor_validity,per-channel clipping dropout spikes magnetic interference,Define technical exclusions
+observer_id,blind pseudonym,Prevent scores from leaking into annotation
+confidence_disagreement,confidence second reading adjudication,Keep uncertain events separate
+review_mask,verified time and reasons for exclusions,Measure exposure and abstention

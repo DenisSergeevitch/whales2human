@@ -1,0 +1,15 @@
+first_object,channels,rate,header_sha256
+adeon/audio/ble/adeon_ble_amar501.1/audio/AMAR501.1.20171129T195231Z.flac,1,8000,dfd8d5a45e74994a630375513f9a7dbb16bd014ff4448e08fb13d83aa414f829
+adeon/audio/ble/adeon_ble_amar508.1/audio/AMAR508.1.20180610T160934Z.flac,1,8000,413af1954fbeeebf5225bcfa65c65c57dafb71ea4ada61178ab5f8544975758a
+adeon/audio/sav/adeon_sav_amar505.1/audio/AMAR505.1.20180614T203401Z.flac,1,8000,e0ee2c3ee27d2782eaa272a0ed62daf660b9c68cc7bfc61bd919b8c6909e6e6a
+adeon/audio/sav/adeon_sav_amar510.1/audio/AMAR510.1.20171127T185633Z.flac,1,8000,b91936f0c5416c6bef416d66f7b8d834475af55a473e60290be4557c960159db
+adeon/audio/chb/adeon_chb_amar493.1/audio/AMAR493.1.20180613T161936Z.flac,1,8000,be45efbb7cb8450db4bf3393a2d10431c23aa78286b43656f5c9dba2ac11ac92
+adeon/audio/chb/adeon_chb_amar507.1/audio/AMAR507.1.20171203T123047Z.flac,1,8000,dcf4e34c8f8a492954fcb67979ee92a2ca44298d854b804a6cccdbdf8a5317a1
+adeon/audio/wil/adeon_wil_amar379.1/audio/AMAR379.1.20180615T221759Z.flac,1,8000,94d532b3a9acd212f0f989f6c780992e485df32a61c7adea8ff4a4fcace1d421
+adeon/audio/wil/adeon_wil_amar511.1/audio/AMAR511.1.20171125T233356Z.flac,1,8000,b0de74fe16f382bbca79cf7b0795eb5fe131cca50341515978c24919f9796ec2
+adeon/audio/jax/adeon_jax_amar494.1/audio/AMAR494.1.20180612T170103Z.flac,1,8000,c105207c1c806ceef94307b5f2510693aa7e64ab4cfd00550c95274beee01639
+adeon/audio/jax/adeon_jax_amar504.1/audio/AMAR504.1.20171201T223951Z.flac,1,8000,8c9ed5e0955e0cc3296f4cacaf9f0e64d126b97c1f837d38a126bcbba76243d0
+adeon/audio/vac/adeon_vac_amar375.1/audio/AMAR375.1.20171210T215946Z.flac,1,8000,2327f5a75122615c4f4717d9733fc8396e5625363ca35a45c6f56b9a449aed0c
+adeon/audio/vac/adeon_vac_amar506.1/audio/AMAR506.1.20180620T170044Z.flac,1,8000,87a0bc0f03bd751c4b7e14c34bf728c49f0fa41c87fc03d8db1090abb42ea285
+adeon/audio/hat/adeon_hat_amar381.1/audio/AMAR381.1.20180618T170050Z.flac,1,8000,07d5b67a9dd44b90ad906fba90f4bbf5a3308a830241d88efd8fa6d750caf07f
+adeon/audio/hat/adeon_hat_amar509.1/audio/AMAR509.1.20171124T125956Z.flac,1,8000,216f0d11c21048a36b4a69e9ac35140e6f719c49a201abfdf0463655589d6964

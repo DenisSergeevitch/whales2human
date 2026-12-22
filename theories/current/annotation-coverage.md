@@ -4,6 +4,20 @@
 
 [PR #2](https://github.com/DenisSergeevitch/whales2human/pull/2) · [Original forecast](one-minute-departure.md) · [Matched dives](dive-windows.md#same-excursion-and-depth-opposite-direction) · [Replay](../../experiments/recipient/README.md) · [56 cuts for the operator](../../experiments/recipient/blind-cuts.csv)
 
+## Role-stratified window replay
+
+[PR #407](https://github.com/DenisSergeevitch/whales2human/pull/407) adds a [frozen methodological plan](../../experiments/review-window-roles-plan.md) and replay. On the 12 tags shared by S01 and the published window index (128 windows; six `103a` windows excluded), complete five-click prefixes exceed the uniform circular-shift expectation in both local-role strata:
+
+| S01 local role | Observed complete prefixes | Expected | Observed / expected |
+| --- | ---: | ---: | ---: |
+| All | 1,035 / 2,545 available | 227.992 | 4.540 |
+| `Whale=1` | 404 / 921 | 85.054 | 4.750 |
+| `Whale>1` | 631 / 1,624 | 142.938 | 4.415 |
+
+Forty windows contain a complete prefix. Leave-one-tag-out ratios remain above four in every stratum (all 4.379–4.900; role 1 4.487–5.155; roles >1 4.201–4.769). By the planned rule other roles exceed expectation in every leave-one-out, but the excess is no larger than the wearer's, so no other-voice specificity is shown; the rival is favoured. Deduplicating identical onset/count groups gives 1,034 / 227.757 overall; three cross-role groups are omitted from the role strata in that sensitivity check. Keeping the single `check_tail=1` window gives the primary result; excluding it gives 1,035 / 227.710. An independent parser and rational-arithmetic checker matched every tag and sensitivity variant and verified the input hashes.
+
+This is a descriptive annotation-coverage result on already viewed recordings, not independent biological replication. The circular shift preserves the window time budget, not annotation effort; S01 role labels are local annotations, not proven acoustic voice identities. It does not establish hearing, silence or a response. A decisive biological test still needs new independent synchronized caller/recipient recordings with continuous coverage and blind annotation. [Replay instructions](../../experiments/README.md#role-stratified-s01-replay).
+
 ## What could change the count?
 
 We revisited the same 81 dives on 13 contributing dates. For each dive we matched seconds at similar depths between 30 and 90 m on the same tag, 3,462 s per direction overall. One marked fifth arrival in those seconds makes a side positive. We found 17 down only, seven up only, four both and 53 neither. Roles can pool callers. We count recorded marks. Hearing is unknown.

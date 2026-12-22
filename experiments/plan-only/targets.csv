@@ -1,0 +1,78 @@
+rank,quantity,kind,published
+1,comparable marks,count,3919
+1,role disputes,count,0
+1,matched returns,count,3185
+1,changed returns,count,0
+1,verdict,verdict,inconclusive
+2,retained cases,count,498
+2,cases with heard = 1,count,248
+2,vowel switches,count,30
+2,held-out log loss without the cue,score,.23278
+2,held-out log loss with the cue,score,.23371
+2,standardised cue coefficient on all dates,score,-.288
+2,verdict,verdict,inconclusive
+4,scored decisions,count,40
+4,increases,count,5
+4,Motion Brier on 061b,score,.197449
+4,Motion plus cue,score,.194904
+4,Context Brier on 061b,score,.194770
+4,Context plus cue,score,.192761
+4,verdict,verdict,fails
+6,starts at X,count,970
+6,loss at X before interactions,score,.134156
+6,loss at X with interactions,score,.130512
+6,starts at 250 ms,count,714
+6,loss at 250 ms before interactions,score,.177049
+6,loss at 250 ms with interactions,score,.175344
+6,verdict,verdict,inconclusive
+8,scored minutes,count,964
+8,final minutes,count,52
+8,lulls,count,84
+8,shared Brier over equal pairs,score,.036452
+8,shared plus lull Brier,score,.036618
+8,verdict,verdict,fails
+13,cases 248a to b,count,558
+13,own nearest completed and guarded errors 248a to b,count,154 0 154 142
+13,cases 250a to b,count,1144
+13,own nearest completed and guarded errors 250a to b,count,252 133 251 271
+13,median depth gaps 248 and 250 in metres,score,3.3 18.0
+13,verdict,verdict,holds
+14,forecasts on 1 July,count,58
+14,forecasts on 5 July,count,84
+14,context C on 1 July,score,2.55307
+14,pace F on 1 July,score,2.75834
+14,context C on 5 July,score,1.94858
+14,pace F on 5 July,score,1.96324
+14,verdict,verdict,fails
+18,qualifying codas,count,631
+18,codas in strata with both classes,count,480
+18,forward difference in seconds,score,-.127
+18,backward difference in seconds,score,.007
+18,D in seconds,score,-.151
+18,verdict,verdict,fails
+20,matched candidates,count,0
+20,unmatched candidates,count,31
+20,verdict,verdict,inconclusive
+23,eligible cases,count,137
+23,pooled skill,score,-.0037
+23,verdict,verdict,inconclusive
+24,starts with a sustained rise,count,20
+24,starts,count,95
+24,zeros with a sustained rise,count,181
+24,zeros,count,1048
+24,H log loss,score,.432792
+24,C log loss,score,.436452
+24,F log loss,score,.433883
+24,verdict,verdict,fails
+26,qualifying quadruples,count,125
+26,rotatable quadruples,count,112
+26,equal-date concordance in percent,score,48.71
+26,rotation reference in percent,score,45.62
+26,verdict,verdict,inconclusive
+53,retained intervals,count,1002
+53,events,count,959
+53,events with the cue,count,262
+53,expected events with the cue,score,135.90
+53,cue coefficient,score,.9314
+53,held-out gain,score,.0654
+53,verdict,verdict,supported

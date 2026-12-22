@@ -6,11 +6,11 @@ The row manifest fixes the original sample, including the errors.
 """
 import argparse
 import csv
-import hashlib
 from collections import Counter, defaultdict
 from itertools import product
 from math import comb, floor
 from pathlib import Path
+from runpy import run_path
 from statistics import mean
 
 HERE = Path(__file__).resolve().parent
@@ -24,24 +24,29 @@ def grouped(items, key):
 
 
 def reconstruct(rows, dialogues, tags):
+    # Resolve the shared checker locally even under isolated Python (-I).
+    verify = run_path(str(HERE / "check_inputs.py"))["verify"]
+    verify("S01/sperm-whale-dialogues.csv", dialogues)
+    deployments = grouped(rows, "tag")
+    paths = {}
+    for tag, group in deployments.items():
+        year = group[0]["date"][2:4]
+        path = tags / f"sw{year}_{tag[2:]}prh10.mat"
+        verify(f"S06/{path.name}", path)
+        paths[tag] = path
+
     import numpy as np
     from scipy.io import loadmat
     from scipy.ndimage import median_filter
 
-    if hashlib.sha256(dialogues.read_bytes()).hexdigest() != (
-        "1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2"
-    ):
-        raise ValueError("This reproduction uses row numbers from the release in SOURCES.md")
     with dialogues.open(encoding="utf-8-sig", newline="") as stream:
         calls = dict(enumerate(csv.DictReader(stream), start=2))
     # Suspected tag release times in file seconds. Stop 30 s before each flag.
     flags = {"sw061b": 26830, "sw078a": 35600, "sw085a": 34260, "sw090b": 32485,
              "sw106a": 30655, "sw106b": 32175, "sw114b": 23390,
              "sw119a": 33470, "sw119b": 31620}
-    for tag, group in grouped(rows, "tag").items():
-        year = group[0]["date"][2:4]
-        path = tags / f"sw{year}_{tag[2:]}prh10.mat"
-        data = loadmat(path, squeeze_me=True, variable_names=["p", "fs"])
+    for tag, group in deployments.items():
+        data = loadmat(paths[tag], squeeze_me=True, variable_names=["p", "fs"])
         if data["fs"] != 10:
             raise ValueError(f"{tag}: expected 10 Hz pressure")
         raw = np.asarray(data["p"], dtype=float)
@@ -127,5 +132,8 @@ if __name__ == "__main__":
         for field in ("fast", "descending", "away"):
             event[field] = int(event[field])
     if args.tags:
-        reconstruct(events, args.dialogues, args.tags)
+        try:
+            reconstruct(events, args.dialogues, args.tags)
+        except ValueError as exc:
+            parser.error(str(exc))
     report(events)

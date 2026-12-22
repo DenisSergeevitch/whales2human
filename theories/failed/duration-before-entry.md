@@ -132,3 +132,21 @@ uses three earlier openings and predicts click counts on overlapping dates.
 [T-88](third-click.md) forecasts the third click after B’s second.
 [Replay](../../experiments/README.md#duration-at-onset) ·
 [PR #151](https://github.com/DenisSergeevitch/whales2human/pull/151)
+
+## Can the choice of ending rescue the forecast?
+
+**No, for the two annotations and fixed development forecasts.**
+[@aumkara’s #1234](https://github.com/DenisSergeevitch/whales2human/pull/1234)
+[matched all 554 targets](../../experiments/duration-boundaries.md)
+to the same recorder in [S01](../../SOURCES.md#s01-dominica-dialogues).
+Twelve marked durations differ from [S19A](../../SOURCES.md#s19a-retagged-deployment).
+Giving each date equal weight, every one of the 4,096 ways to choose
+an ending per target improves on history, but only by 0.84–4.36%.
+Even the best falls short of 5%.
+
+One target illustrates why the calculation holds history fixed.
+The [extra 6.95 s interval](hidden-turns.md) on S01 line 3514 would
+put the previous call’s end 2.375 s **after** the start on S19A
+line 3610. The original forecast uses the shorter duration on line
+3608 and passes the 400 ms check. Rebuilding eligibility or fitting
+new models could change the bound. The transfer result stands.

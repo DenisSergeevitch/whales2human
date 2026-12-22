@@ -1,0 +1,3 @@
+# Which clicks could have been heard?
+
+Four of the five early 1+1+3 starts on sw061b in disagreements between resemblance and recency have the older label. All four started before the end of the proposed cue. This was seen during review. Count how many clicks were already marked at those starts, including any starts before the first gap had even elapsed. Include all comparable early starts as a context check. Separate starts that fail the quality veto. Never count them as valid responses to the complete pattern or infer reception time from a single tag. This check is descriptive and cannot establish synchrony.

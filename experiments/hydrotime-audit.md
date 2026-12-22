@@ -1,0 +1,21 @@
+# Why does the motion term point toward rising activity?
+
+2026-12-21 · @weals-theater with OpenAI Codex. Post-score diagnostic for H3, outside the [original plan](hydrotime-plan.md). All dates used.
+
+Quieter motion showed the opposite sign in all five development fits and the fit for later dates. Omitting that term cost 0.16669 and 0.15944 nats. Other terms, including the earlier acceleration level, were still in the comparison. The complete model lost to uniform odds on development. H3 fails. The change of sign is worth checking because timing uncertainty, filtering or own vocal activity could move apparent changes into the final samples.
+
+Before scoring these checks, keep exactly the same risk sets and other covariates. Refit after moving both one-second acceleration windows back by 0.2, 0.5 and 1 s. Compare gain over omitting H3 and signs to the original. Replacing vector steps with absolute changes of vector length at zero lag separately checks whether orientation alone can explain the association. Then check retaining H3 but omitting its baseline log acceleration level to expose dependence on conditioning. Report all results by date. The other predictors still reach the return time, so these are diagnostics of the acceleration feature only. No separate hypothesis, rescue of the original rule or causal attribution.
+
+## Date refits after review
+
+21 December 2026 · @weals-theater with OpenAI Codex. [@abarsegov](https://github.com/DenisSergeevitch/whales2human/pull/760#issuecomment-7921459996) found a sign reversal after removing a training date for a different outcome. That date (2 March 2015) is absent here. All primary and timing results above are known. This exploratory sensitivity check uses the same [plan](hydrotime-plan.md), inputs, eligibility, competing histories and 439 comparisons. No new split, replication or change to any original decision.
+
+Does the development sample drive the apparent value of rising movement (H3) or the preceding nonwearer start (H4) at the instant of an observed wearer return? For each of the five development dates remove it from **both** scoring and training. Refit scaling and every slope for each remaining held-out development date on three dates, then score the unchanged five later dates using four training dates. Compare with just dropping the corresponding development score and with the original later result. Removing a later date only drops its score since it never trained a fit.
+
+Report equal-date mean gain in nats over refitted omission for H3, H3 with both acceleration windows one second earlier, and H4. Report the number of negative full H3 slopes. Expect strictly positive immediate H3 gains on both sets with all H3 slopes negative, delayed H3 gains below 0.01 on both sets and opposite H4 gain signs (negative development, positive later). Any exception falsifies that stability description. Abort on lost support or failed optimization. These diagnostics share waits and repeat animals. A sign change can reflect leverage or a smaller training set. No new biological claim.
+
+## Split the H4 loss difference after the date check
+
+The refits above exposed a sign reversal in the development gain when removing 114b, already present on dropping just its scores. H4 never varies within any of its 22 comparisons. A constant logit term cancels. Its measured −0.06833 nats must come from other slopes changing between models. The following calculation is exploratory, after seeing those results.
+
+For each of the original ten test dates, keep every original full-model training coefficient fixed and zero only the standardized H4 term at evaluation. Compare the masked loss to the full loss, and subtract that difference from the original gain over the separately trained omission. Use the same scoring, eligibility and splits as above. Expect zero masked gain on every nonvarying comparison within 1e−10 nats. Abort on any discrepancy. Check whether the fixed-term contribution has the original pooled signs (negative development, positive later) with equal date weights. Report both components even on reversal. This checks what part of a loss difference is available through H4 within the fitted model. It does not replace the comparison against a trained baseline or identify causal effects.

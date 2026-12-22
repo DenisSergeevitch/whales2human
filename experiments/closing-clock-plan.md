@@ -1,0 +1,9 @@
+# Do the same clicks trigger W01 on a coarser clock?
+
+@weals-theater with OpenAI Codex. Exploratory sensitivity of [W01](../discoveries/closing.md), distinct from changing a common threshold in [#154](https://github.com/DenisSergeevitch/whales2human/pull/154). I saw W01 and F03 summaries and the replay code, no phase scores. No new animals or validation dates.
+
+Freeze [S01](../SOURCES.md#s01-dominica-dialogues) development calls, first views and eligibility as exported by closing.py (115 starts, 74 forecasts). Test the trigger alone. At click nine or later, the first gap ≥100 ms forecasts at most two more annotated clicks, otherwise abstain. No caller or listener assignment, hearing, silence, behavior or biological ending inferred.
+
+Quantize cumulative click times to a 10 ms clock with arbitrary origin per call. Enumerate all phase intervals exactly. Compare with individually rounded gaps (nearest, ties up), which ignore shared click endpoints. Also report 1 and 5 ms grids. These are hypothetical export resolutions, not measured errors. A near-threshold earlier gap could move a forecast forward even if the pooled success fraction looks stable.
+
+Predict ≥90% of the 74 forecasts retain the original click for **every** phase, pooled and after each single recording-date deletion. Below that on either criterion fails. No forecasts after deletion gives no verdict. Report dates, changes among abstentions, misses and uniform-phase expected counts. On invariant forecasts compare with W01 same-date peers, retaining only peers still below trigger through the comparison click at all phases (original pace, time and ranking). This descriptive check conditions on stability, not a live prediction. If no peers, omit from matched scores. Independently check the key stability count via bounds on individual gaps. No retuning.

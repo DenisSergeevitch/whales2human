@@ -10,6 +10,10 @@ ordinary when allowing all six comparisons.
 
 [Plan, thresholds and challenges](../../experiments/shared-foraging-plan.md) · [analysis](../../experiments/shared_foraging.py) · [replay](../../experiments/README.md#shared-foraging)
 
+[Follow-up on four new 2019 pairs](delayed-buzz.md). The older window
+helped two and hurt two. A recent-error correction on B beat the same
+correction with the donor cue. The original 2005 result follows.
+
 ## Three clocks on one day
 
 [Isojunno et al., S23](../../SOURCES.md#s23-norway-sonar-states)
@@ -21,7 +25,7 @@ and [Teloni et al., Table 1](../../SOURCES.md#s95t-norway-deployment-clocks)
 let us align three wearers **without matching their behavior**.
 
 On 18 July 2005 in Norway, add the reported seconds since tag-on
-to 13:05:47, 14:43:15 and 16:57:12 UTC for sw05_199a, b and c.
+to 13:05:47, 14:43:15 and 16:57:12 on the Table 1 clock for sw05_199a, b and c.
 Continue through midnight. One deployment day, three individuals.
 Teloni et al. report separate sightings except for a single surface
 observation of a and b within a few hundred metres. There are no
@@ -29,6 +33,52 @@ continuous pair distances here. Treat each buzz as a possible feeding
 attempt attributed to the wearer by the source team. We do not have
 individual pulses or recordings to check assignment, echoes, exact
 start or reception.
+
+**Correction to clock labels.** Table 1 says UTC. The separate
+[minute archive comparison](../../SOURCES.md#s95t-norway-deployment-clocks)
+puts all three recording origins exactly two hours earlier. We retain
+the Table 1 clock throughout for reproducibility. Moving all three
+series back by 7,200 s shifts all printed times equally. Each of the
+1,964 targets keeps both donor windows and all six probabilities.
+The same hours are dropped together. This cannot identify absolute UTC.
+
+### Check against depth, without matching buzzes
+
+The clock issue surfaced in [#148](https://github.com/DenisSergeevitch/whales2human/pull/148)
+and [#101](https://github.com/DenisSergeevitch/whales2human/pull/101).
+The [second minute archive](../../SOURCES.md#s148m-norwegian-minute-records)
+gives both a timestamp and elapsed seconds per minute. Subtracting them
+on every row gives 11:05:47, 12:43:15 and 14:57:12 in the archive's
+UTC convention. Each is two hours earlier than Table 1.
+
+Which minute contains the same depth observation? Match by tag and
+nearest whole second of elapsed time. The competing join takes the
+Table 1 label literally and adds 7,200 s to the elapsed time sought
+in the minute archive. On the common cases below, the first number
+is median absolute depth difference in metres at equal elapsed time.
+The second is the difference when matching the two UTC labels instead.
+Both fields favor equal elapsed time on every tag.
+
+| Tag | S23 rows | Minute rows | Elapsed matches | Both joins | First depth | Mean depth |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 199a | 1,054 | 1,539 | 1,054 | 1,054 | .138 / 68.222 | 5.872 / 65.779 |
+| 199b | 799 | 799 | 799 | 679 | .155 / 164.937 | 6.336 / 163.569 |
+| 199c | 773 | 772 | 772 | 652 | .183 / 387.794 | 5.811 / 401.228 |
+
+On the 2,385 common rows even the largest first-depth difference at
+equal elapsed time was only 1.573 m (S23 row 3464). Joining by UTC
+labels gave a miss of 1,804.633 m on row 3265. All matched time
+differences from the intended offsets were below .201 s. For 199a
+only one of 485 additional minutes after S23 had a nonmissing buzz
+start count. Extra depth coverage cannot establish acoustic silence.
+
+Use elapsed time for these tags when comparing the releases. This is
+a timing correction on the same recordings. It does not show which
+absolute clock is correct, establish that a receiver heard a call or
+provide a second test of the forecast. [PR #157](https://github.com/DenisSergeevitch/whales2human/pull/157)
+preserves the original scores and the alternate clock replay.
+
+### Relative clock check
 
 A check **after forecasting** uses positive received sonar levels
 (RL) on each pair of tags at nearest minute starts. On a and b,
@@ -101,7 +151,7 @@ The unadjusted buzz rate was lower with an A buzz, 14.15% vs
 15.34% vs 19.71%. Opposite adjustment helped b and c but hurt a.
 Its shift tail was .147. No strong evidence for avoidance.
 
-For b at 22:38:15 UTC the update raised .385 to .443 with no
+For b at 22:38:15 on Table 1 (20:38:15 on the recording clock) the update raised .385 to .443 with no
 buzz. Five minutes later it raised .331 to .374 with a buzz.
 At .5, false alarms stayed at 10, 24 and 30. Misses changed
 from 51, 41 and 15 to 50, 43 and 14. The detailed replay prints
@@ -110,9 +160,9 @@ all forecasts and both donor times.
 ## Can one period explain the result?
 
 Dropping any B gave savings −.000387 to −.000060, dropping any
-one donor −.000325 to −.000130. Deleting any UTC hour left
+one donor −.000325 to −.000130. Deleting any clock hour left
 −.000235 to −.000109. The positive hours begin at 22, 23, 00,
-01 and 04 UTC. Seven others were negative. With no buzz in B's
+01 and 04 on Table 1. Seven others were negative. With no buzz in B's
 last three minutes the change was −.000073 (1,407 forecasts).
 Requiring no positive RL on any tag in ten prior complete bins
 gave −.000187 (1,812). Also trimming 15 minutes per end left
@@ -135,10 +185,32 @@ as much (add-one tail **.194**). This post hoc check includes
 the primary, opposite, three lag alternatives and the future.
 It cannot cover all exploratory work. Rotations preserve the
 within-donor sequence cyclically but disrupt trends. They never
-supply forecast inputs. An independent calculation using UTC
+supply forecast inputs. An independent calculation using Table 1
 datetimes and Newton updates reproduced the count, all 11,784
 probabilities within 0.0000002 and the joint tail.
 
 Retire this positive update on this day. Test another simultaneous
 deployment with independent clocks, pair distances, movement and
 foraging marks before drawing conclusions about coordination.
+
+## Which deployments have already been used?
+
+The [Norway audit](../../experiments/norway-overlap.md) groups 14 PRs by deployment
+and checks the [delayed forecast](delayed-buzz.md) against the
+[depth forecast](https://github.com/DenisSergeevitch/whales2human/pull/163).
+Both used the same four 2019 pairs. Of 1,737 recipient minutes in the
+depth study, 1,606 were also scored for a buzz. Keep both outcomes
+with their original deployment when reserving new observations.
+
+## Can an unknown return to regular clicks change the result?
+
+On the two 2017 pairs, keep [#153's](https://github.com/DenisSergeevitch/whales2human/pull/153)
+[onset forecasts on corrected clocks](../../experiments/buzz-clock-scores.md).
+Only 31 of 86 recorded zero pauses have a qualifying regular train
+within two seconds. Four have a later train and 51 remain unresolved.
+Four more outcomes are unknown among the longer pauses.
+[Even assigning all 55 in favor of the rate cue](../../experiments/buzz-regular.md#bound-the-effect-of-every-missing-outcome)
+leaves it behind a fixed increase on both dates. A constant .50 beats both
+on resolved cases. Keep the prediction retired. Check the early labels
+on `182a_48` and `182a_50` first: withdrawing those two would allow
+either ranking on July 1.

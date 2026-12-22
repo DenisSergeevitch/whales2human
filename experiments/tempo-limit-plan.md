@@ -1,0 +1,9 @@
+# Follow-up after the support gate
+
+[T02 · Original plan](tempo-plan.md) · @ZabelinK with OpenAI Codex · exploratory
+
+We counted 44 informative returns in 55 opportunities on the primary later dates. We did not examine the association scores. The earlier entropy bound of 51 applies to a particular fixed number of informative observations and to an expected information budget. It does not rule out 55 perfect opportunities. The .5 baseline agreement benchmark of 84 is specific to one experiment.
+
+A sharper design question is whether **any** model could reach 80% detection power at 5% size under a hard cap on opportunities. Give the analyst both exact conditional laws. Let the baseline and cue direction depend on the entire observed past. Require identical binary margins at each history under the two laws, with a cross-product odds change by at most a factor of three in either direction. Keep all other outcome probabilities fixed conditional on history. Include early stopping but cap the number of informative transitions on every path. The most favorable such model gives a necessary sample size for this particular forecast contrast. A favorable example need never resemble whale behavior.
+
+This second calculation was developed after counting support, including trial designs with varying probability of agreement. A fixed probability .4281 worked at 82 with boundary randomization. Balanced adaptive numerical searches fell short at 81, as did a search over unequal margins. We previously investigated the narrow gap between the best construction and a relaxed upper bound. The proof here is retrospective. It uses no estimate of the actual association. Keep a negative conclusion if the bounds do not separate 81 from 82. The script certifies a simpler example at .428 and verifies the upper bound by integer inequalities. The four-cell bound is specific to the stated information restrictions.

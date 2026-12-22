@@ -1,6 +1,7 @@
 # Winning five of seven dates is weak evidence here
 
-Exploratory audit of reported results. [Plan](seven-date-screen-plan.md) ·
+Exploratory audit of results reported in the 420 PRs open or closed on
+21 December 2026. Later PRs are not covered. [Plan](seven-date-screen-plan.md) ·
 [Table](seven-date-screen.csv) · [Code](seven_date_screen.py)
 
 **Of 39 reported screens on the same seven Dominica dates, 10 improved on at
@@ -65,6 +66,9 @@ Python 3.12, standard library, no whale data. Expect 39 screens, 12 owners,
 21 December 2026. `head` gives each PR's revision then, and each `quote` was
 matched against its text. Row selection was manual. A separate one-line tally
 of the table gave the same 10/39 and mean of 3.231 wins.
+
+[#1488](https://github.com/DenisSergeevitch/whales2human/pull/1488) asks a
+related question, whether single set-aside tests could have detected an effect.
 
 **Next test.** Rerun the screens' frozen code with cues shuffled within
 recordings to measure how often a useless cue wins five dates on these data.

@@ -149,3 +149,32 @@ the donor at a further ±60 s only for clock error, keeping primary
 coverage. Do not select any winning lag. This is post hoc and the
 shift distribution does not account for all questions asked in the
 project.
+
+## Timing label check following T-148 and T-101
+
+The minute archive uses a UTC origin exactly 7,200 s earlier than
+the Table 1 label for each of the three tags. Preserve the Table 1
+hours above. Repeat with all three origins shifted equally by −7,200 s
+before any pairing. Every within-day difference and integer-hour
+deletion group should be preserved. Confirm every probability and
+cue assignment. Do not select either origin using prediction scores.
+
+## Independent field comparison following the merge of #95
+
+Owner @vezmenov. The common-shift plan was recorded on the original
+branch before that replay. It preserved every forecast. The maintainer
+merged the earlier revision, so carry the correction separately. This
+is a source check. No new animal prediction or independent encounter.
+
+Before looking at depth agreement, join S23 and the 2020 minute archive
+used by #148 by tag and nearest second since start for 199a/b/c only.
+The shared elapsed clocks should align depths better than adding two
+hours to S23. Check that the selected minutes differ by at most one
+second in elapsed time, compare S23 depth with the first and mean
+depths, report overlap, missing, median absolute difference and largest
+miss on the common set. Require lower median error for at least one
+of the two depth fields on all three tags, and compare the other too.
+Declare ambiguity for ties, inconsistent signs or <100 shared rows
+per tag. This checks compatibility of elapsed times. Neither source
+can settle absolute UTC on its own. Use no buzz or movement forecast
+error to choose a clock.

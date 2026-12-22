@@ -1,0 +1,40 @@
+Development training counts, raw/scoreable/invalid:
+  2014-04-16: 107/79/0
+  2014-04-24: 50/50/0
+  2014-04-29: 95/93/0
+  2015-03-02: 1284/1034/0
+  2015-03-19: 185/182/0
+  2015-03-26: 436/429/0
+  2015-03-31: 334/332/0
+Locked coefficient +1.500000000000; training outcome median 171.962500 ms
+Archive intake: 7 calendar years, 14 days, 14 group labels, 0 group labels spanning days
+  selected distinct rows: 1551
+  identical duplicates dropped: 0
+  under five annotated clicks: 66
+  invalid opening: 0
+  scoreable openings: 1485
+Exact first-four ICI overlap with development archive, capped by multiplicity: 0
+Forecasts clipped at zero: 2
+Errors in ms: last gap | early mean | training median | trained shape
+  1981: 376 openings, 3 days; 111.9131 | 119.9090 | 36.8404 | 104.2454
+  1983: 36 openings, 1 days; 116.0976 | 123.4948 | 34.9708 | 124.3868
+  1984: 209 openings, 2 days; 170.5836 | 177.9166 | 37.0900 | 160.2029
+  1987: 44 openings, 1 days; 160.9231 | 168.3473 | 39.5684 | 147.3914
+  1990: 657 openings, 4 days; 113.7809 | 118.1867 | 26.7505 | 115.6375
+  1994: 74 openings, 1 days; 107.9569 | 118.6567 | 26.8736 | 97.3602
+  1995: 89 openings, 2 days; 104.3212 | 113.0432 | 32.9378 | 97.0099
+Equal-year mean: 126.5109 | 134.2220 | 33.5760 | 120.8906
+Equal-day mean: 123.2607 | 130.3494 | 32.7851 | 118.4893
+Gain over last gap: +5.6203 ms (+4.44%), paired year interval [-0.1677, +10.5042] ms
+  codas: 924 wins, 0 ties, 561 losses
+  days: 11 wins, 0 ties, 3 losses
+  years: 5 wins, 0 ties, 2 losses
+Gain over early mean: +13.3315 ms (+9.93%), paired year interval [+6.9578, +19.0097] ms
+  codas: 976 wins, 0 ties, 509 losses
+  days: 11 wins, 0 ties, 3 losses
+  years: 6 wins, 0 ties, 1 losses
+1981-1987: 665 openings, 7 days, 4 years; 139.8794 | 147.4169 | 37.1174 | 134.0566
+1990-1995: 820 openings, 7 days, 3 years; 108.6863 | 116.6289 | 28.8540 | 103.3359
+Omit largest year 1990: 828 openings, 10 days, 6 years; 128.6326 | 136.8946 | 34.7135 | 121.7661
+Omit largest day 1990-04-02: 1122 openings, 13 days, 7 years; 125.1727 | 132.7481 | 33.6840 | 119.8942
+Prespecified verdict: inconclusive incremental transfer

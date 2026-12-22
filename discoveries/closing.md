@@ -24,6 +24,14 @@ The exact [rule](../experiments/closing.py) uses the following steps.
 
 The Caribbean result is **154/162 forecasts** out of 223 eligible starts. One birth encounter supplies over half the forecasts; [a T03 rescore](../theories/current/endings.md#third-check-w01-on-the-birth-encounter-without-quick-same-layer-follow-ups) tests it without quick same-layer follow-ups. We chose the two-click allowance after seeing Caribbean outcomes. We fixed it before transferring it to the two Pacific collections. Both archives had been used for other questions.
 
+**Two birth rows count the same ending.** In [S05](../SOURCES.md#s05-birth-encounter)
+rows 2005 and 2006, the same gap crosses the threshold and both
+annotations end on the same next mark. The [shared-click audit](../theories/failed/overlap-audit.md#where-the-same-ending-counted-twice)
+withheld every birth row sharing any time with another row in its
+segment. This leaves **74/79** in that encounter and **149/157**
+across the Caribbean. The matched birth comparison becomes 69/73 vs
+38.83 expected. The original counts below are by annotation.
+
 ## Could a listener just count clicks?
 
 At the same click number, take up to three similar calls from the same date and collection. Their elapsed time must be within 100 ms and starting pace within 10 ms. They must not yet have crossed 100 ms from click nine onward. Rank them by the difference in elapsed time plus four times the pace difference. Use their fraction ending within two clicks as the expectation for each matched forecast.
@@ -37,8 +45,18 @@ At the same click number, take up to three similar calls from the same date and 
 
 The Pacific comparison shrinks to **86.3% versus 70.8%** when all 28 matched dates count equally. Nine dates favored the forecast, eighteen tied and one favored the peers. No separate Galápagos call met the matching conditions. The raw fraction includes many calls that were short enough to succeed at click nine regardless of their gaps.
 
+Split by vocal clan, the Pacific advantage over peers comes from two field efforts: Palindrome calls from Galápagos in 2013 (42/42 against 32.00) and Short calls from Ogasawara in 2007–2008 (8/11 against 0.83). Everything else scores 64/66 against 64.00, and Rapid-Increasing ties its peers at 17/18 against 17.00. This re-splits the same rows ([T-46](../theories/failed/clan-shared-ending.md), [#46](https://github.com/DenisSergeevitch/whales2human/pull/46)).
+
 We can forecast how the annotation ends. Consistent rules for cutting a recording into calls could help generate the result. A tenth of a second is a useful threshold to test. We have no evidence for a strict biological boundary or a word meaning “finished.”
+
+A [learned stopping model](../theories/failed/w01-count-clock.md) that already sees the current gap's length, through elapsed time before and after it, gained nothing stable from the 100 ms threshold on held-out Pacific dates (−0.050 and +0.026 bits per coda; both intervals include zero). That tests the threshold as a feature, not the matched-peer comparison above.
 
 [Rejoining rows](../theories/current/moved-boundary.md) less than 600 ms apart left the Dominica gain over peers at +18.33, from +19.33. The planned check on that test could not pass as written, so it gives no verdict. The birth labels count overlapping calls, so they cannot show one caller continuing.
 
-[Run this from original tables](../experiments/README.md#start-with-one-file) · [Why the exact prediction failed](../theories/failed/one-click-left.md) · [Test the boundary](../theories/current/endings.md)
+A [per-clan length split](closing-clan-ceiling.md) (T-193, [PR #193](https://github.com/DenisSergeevitch/whales2human/pull/193)) of the 129 matched cases gives PALI 9/9 vs 9.00 and SH 5/9 vs 1.00 on ≥12-click forecasts. The SH excess includes +2 on 2007-10-11 and 2008-09-23 and −1 on 2013-05-22. That split describes these samples and does not establish the cause of the clan difference. See also the [ceiling algebra](https://github.com/DenisSergeevitch/whales2human/pull/93).
+
+A [timing stress test](../theories/current/pivot-stress.md) moved at most one interior click by 1 ms on each of the 28 matched Pacific dates. Rebuilding the matches left 11.29 percentage points of the 15.53-point advantage, counting any lost date as zero. A single change to a reused comparison call could affect six forecasts. This checks the same table under simulated errors.
+
+[Run this from original tables](../experiments/README.md#start-with-one-file) · [Why the exact prediction failed](../theories/failed/one-click-left.md) · [Test the boundary](../theories/current/endings.md) · [Clan length-split qualification](closing-clan-ceiling.md)
+
+On the narrower question of warning **before** the last marked click (one or two clicks still to come), the slowdown beat two controls on the Dominica development dates but not in the main Pacific collection. See the [advance-warning comparison](../theories/failed/advance-warning.md).

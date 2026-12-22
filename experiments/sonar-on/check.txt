@@ -1,0 +1,8 @@
+1. 149 dives, 91 with a clicking companion, slope +11.74 m
+   rows of the first script: 149, without a partner here: 0
+2. onsets sharing clicks with a companion: 16, companion silent before 15
+   by tag: sw15_061b 1, sw15_061c 2, sw15_078d 1, sw15_090a 3, sw15_090b 2, sw15_091a 2, sw15_091b 3, sw18_140a 1, sw18_140b 1
+   without them: slope -3.41 m on 133 dives; clicking minus silent -0.3 m, shuffle p = 0.987
+3. whales with both cues: 16, 114 dives. Clicking minus silent +10.1 m, shuffle p = 0.571
+4. measured 50 m crossing on 11 tags, 64 dives, median descent 1.36 m/s
+   cues changed 1, slope +17.17 m; same tags with the assumed speed +25.46 m

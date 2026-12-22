@@ -1,0 +1,13 @@
+Pacific                            D +0.0539 (+0.0260 to +0.0817)  p 0.0002  dates 130  below 0 37  groups 381  calls 10109  click scatter -4.1 ms
+Mediterranean                      D +0.1850 (+0.0978 to +0.2722)  p 0.0012  dates 13  below 0 1  groups 20  calls 268  click scatter -9.0 ms
+Dominica                           D +0.0611 (+0.0215 to +0.1006)  p 0.0023  dates 80  below 0 26  groups 132  calls 5979  click scatter -10.0 ms
+Pacific without GAL                D +0.0792 (+0.0292 to +0.1293)  p 0.0019  dates 53  below 0 17  groups 131  calls 5753  click scatter -3.3 ms
+Pacific, ranks                     D +0.0361 (+0.0049 to +0.0674)  p 0.0223  dates 130  below 0 54  groups 381  calls 10109
+Mediterranean, ranks               D +0.1290 (+0.0587 to +0.1993)  p 0.0012  dates 13  below 0 2  groups 20  calls 268
+Dominica, ranks                    D +0.0572 (+0.0152 to +0.0991)  p 0.0080  dates 80  below 0 27  groups 132  calls 5979
+forecast fitted in the Pacific: mean 0.802, or mean 0.803 and last gap +0.143
+  Pacific        squared error 0.630510 to 0.627050, -0.55%, lower on 70 of 130 dates
+  Mediterranean  squared error 0.728685 to 0.692074, -5.02%, lower on 9 of 13 dates
+  Dominica       squared error 0.834687 to 0.848449, +1.65%, lower on 32 of 80 dates
+marked on two tags: 508 calls, 2171 gaps, exactly equal 0.043
+  error of one click 7.36 ms, from the middle 95% 2.84 ms

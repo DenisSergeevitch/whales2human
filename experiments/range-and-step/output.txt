@@ -1,0 +1,45 @@
+$ range_and_step.py D --plan
+  45 named stretches in 30 blocks, 99 clocks fit (slack 20 ms)
+  horizontal range: median 867 m, 199 to 2379 m; a block's range moves by 374 m (median) across the clocks
+  change over the day, smallest any clock allows: 2038 m
+  27 blocks have an hour of both depths
+  true link +0.0: passes in 3%
+  true link -0.4: passes in 55%
+  true link -0.6: passes in 93%
+  true link -0.8: passes in 100%
+
+$ range_and_step.py D
+  45 named stretches in 30 blocks, 99 clocks fit (slack 20 ms)
+  horizontal range: median 867 m, 199 to 2379 m; a block's range moves by 374 m (median) across the clocks
+  change over the day, smallest any clock allows: 2038 m
+  in step (depth correlation over the hour): median +0.32
+  range against being in step: Spearman -0.12, p 0.296  -> no such link shown
+  nearer half +0.37, farther half +0.32
+
+$ checks.py D
+each clock line by itself: Spearman -0.17 to -0.03, 0% of 99 would pass
+30 minutes of depth instead of 60, the blocks of the score (27): Spearman -0.31, p 0.093  -> no such link shown
+30 minutes of depth instead of 60, every block with that window (28): Spearman -0.32, p 0.036  -> closer, more in step
+40 minutes of depth instead of 60, the blocks of the score (27): Spearman -0.23, p 0.111  -> no such link shown
+40 minutes of depth instead of 60, every block with that window (28): Spearman -0.24, p 0.054  -> no such link shown
+50 minutes of depth instead of 60, the blocks of the score (27): Spearman -0.15, p 0.241  -> no such link shown
+50 minutes of depth instead of 60, every block with that window (28): Spearman -0.15, p 0.232  -> no such link shown
+90 minutes of depth instead of 60, the blocks of the score (27): Spearman -0.11, p 0.352  -> no such link shown
+90 minutes of depth instead of 60, every block with that window (27): Spearman -0.11, p 0.352  -> no such link shown
+120 minutes of depth instead of 60, the blocks of the score (26): Spearman -0.19, p 0.327  -> no such link shown
+120 minutes of depth instead of 60, every block with that window (26): Spearman -0.19, p 0.327  -> no such link shown
+17 blocks in the source's baseline only: Spearman -0.11, p 0.412
+change of range that every clock line requires, without any one block: at least 1463 m
+in step more than two whales diving at unrelated times? The other whale's depth moved by 2 to 10 hours, wrapped round
+  nearer half  199 to 863 m  median +0.39, moved -0.04, as high in 9.9% of 203
+  farther half 871 to 2379 m  median +0.32, moved +0.05, as high in 9.9% of 203
+  all          199 to 2379 m  median +0.32, moved +0.02, as high in 8.4% of 203
+
+$ recount.py D
+45 stretches, 30 blocks, 99 clocks, 27 with depth
+range 199 to 2379 m, median 867, least change 2038 m
+Spearman -0.11, p 0.333
+
+$ no_names.py D
+50 stretches in 31 blocks, no names used: 2302 clocks fit
+range changes by at least 2028 m over the day, 1461 m without any one block

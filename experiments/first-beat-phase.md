@@ -1,0 +1,5 @@
+# Does the excess survive exact phase matching?
+
+Post hoc sensitivity. In 199 pairs with a 250 ms grid, 23 returns came by 250 ms after an actual decision versus 11 after a matched control. A grid spacing the size of the endpoint might distort risk. The counts among the 133 pairs with disjoint outcomes were 17 and nine.
+
+For each eligible incoming wearer-target test as in the match plan, now move the test to a different interval in the same REC using the exact time elapsed since the previous wearer onset. Apply the same decision and outcome rules. The recorded previous wearer interval must differ by ≤250 ms, the previous other age by ≤1 s. Retain the same due flag and >250 ms since any previous other mark. Assign globally nearest in previous period and other age as before. Report swaps with and without allowing a target in both groups. Show risk counts and signed differences per date, with one-sided date flips on the risk difference, and report omission of each date. Include a stricter 50 ms previous period check. Check the subsequent 250–500 ms as a timing control. These are associations among selected observed returns. No causal inference or untouched tests.

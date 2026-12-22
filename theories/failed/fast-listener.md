@@ -6,6 +6,10 @@ later in **0 of 9** fast cases and **2 of 28** slower ones. Both movements
 came from one tag on one day. The prediction failed on these recordings.
 There is too little independent evidence to tell how often it works elsewhere.
 
+The [annotation audit](listener-clock.md) found an apparent fifth click
+only 0.3 µs after the fourth in a second release. Counting near-coincident
+marks once recovered the same 37 opportunities and both movements.
+
 This tests a short movement within [T01](../current/dive-intention.md).
 [W02](../../discoveries/dive.md) concerned the caller staying submerged.
 Its 42/45 score cannot be transferred to a listener. The

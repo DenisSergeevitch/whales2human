@@ -1,0 +1,64 @@
+{
+  "title": "WHALES TO HUMAN",
+  "subtitle": "TRANSLATION PROGRESS",
+  "goal": "100% = WE UNDERSTAND WHAT THE WHALES SAY",
+  "checks": [
+    {"name": "found", "meaning": "a pattern is on record, even if exploratory"},
+    {"name": "held", "meaning": "a rule recorded in advance held on recordings not used to choose it"},
+    {"name": "transferred", "meaning": "it held in an independent collection or population"},
+    {"name": "settled", "meaning": "the strongest rival explanation is ruled out"}
+  ],
+  "frontier": "LISTENER",
+  "frontier_note": "WE ARE HERE: CAN A CALL PREDICT WHAT THE LISTENER DOES?",
+  "stages": [
+    {
+      "name": "HEAR",
+      "goal": "Split the clicks into calls and tell who made each one.",
+      "level": 3,
+      "note": "CODAS CATALOGUED IN TWO OCEANS. CALLER OFTEN UNSURE",
+      "status": "Published catalogues sort codas by rhythm and tempo in [Caribbean](SOURCES.md#s01-dominica-dialogues) and [Pacific](SOURCES.md#s02-pacific-codas) recordings. [Where a call ends](theories/current/endings.md) and who made it are still disputed in our own tests."
+    },
+    {
+      "name": "PATTERN",
+      "goal": "Forecast the sound itself: how a call continues and ends.",
+      "level": 3,
+      "note": "CALL ENDINGS FORECAST: 154/162, THEN 268/285 PACIFIC",
+      "status": "[W01](discoveries/closing.md) forecasts how soon a rapid sequence ends and transferred from the Caribbean to the Pacific. Counting alone explains part of that success."
+    },
+    {
+      "name": "CALLER",
+      "goal": "Tie a call to what the caller itself does next.",
+      "level": 1,
+      "note": "FAST CLICKS, THEN A LONG DIVE: 19 OF 20. EXPLORATORY",
+      "status": "[W02](discoveries/dive.md) links a fast opening to a long dive on 19 of 20 trips. It is exploratory, and earlier swimming speed predicted the dive just as well. On [six later dates](discoveries/dive.md#later-dates-sensitivity-check) the unchanged rule was weakened: 9 of 9 fast openings against 4 of 9 slower ones, 14 of 18 right against 16 of 18 for speed. A [planned replication](theories/failed/dive-state.md) of coda type against dive state missed its threshold."
+    },
+    {
+      "name": "LISTENER",
+      "goal": "Forecast what another whale does next from a call, beyond its own earlier behavior and what both whales were experiencing.",
+      "level": 0,
+      "note": "NO FORECAST OF A LISTENER HAS HELD. {retired}+ IDEAS RETIRED",
+      "status": "Open. This is [the question we are working on](theories/current/dive-intention.md). No forecast of a listener has held, and more than {retired} predictions sit in the [failed theories](theories/failed/)."
+    },
+    {
+      "name": "CAUSE",
+      "goal": "Show that the call, and not the shared situation, produces the response.",
+      "level": 0,
+      "note": "DOES THE CALL CAUSE THE RESPONSE? NOT TESTED YET",
+      "status": "Not started. It needs playback or a natural experiment, and this repository [does not authorize playback](AGENTS.md#credit-and-data-handling)."
+    },
+    {
+      "name": "MEANING",
+      "goal": "Give calls meanings that predict behavior across situations and groups.",
+      "level": 0,
+      "note": "NO CALL HAS A MEANING THAT SURVIVED A TEST",
+      "status": "Not started. No call has a meaning that survived a test."
+    },
+    {
+      "name": "TRANSLATE",
+      "goal": "Read a new exchange and be right about what follows.",
+      "level": 0,
+      "note": "A NEW EXCHANGE, UNDERSTOOD ON FIRST HEARING",
+      "status": "Not started. Reaching it is what 100% means."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="750" viewBox="0 0 960 750" role="img" aria-labelledby="title description">
+<title id="title">Temperature improved predictions in only three of seven years</title>
+<desc id="description">The overall mean squared error rose 3.90%. The largest losses were in 1987 and 2013.</desc>
+<rect width="960" height="750" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="38" text-anchor="start" font-size="15" fill="#00766c" font-weight="700">GALÁPAGOS   /   SPERM WHALE CODAS</text>
+<text x="32" y="82" text-anchor="start" font-size="28" fill="#102f42" font-weight="700">Temperature improved predictions in only three of seven years</text>
+<text x="32" y="116" text-anchor="start" font-size="18" fill="#425f70" font-weight="400">Effect on prediction error of adding the previous three days’ mean temperature anomaly</text>
+<text x="32" y="162" text-anchor="start" font-size="16" fill="#425f70" font-weight="700">Test year</text>
+<text x="162" y="162" text-anchor="end" font-size="16" fill="#425f70" font-weight="700">Days</text>
+<text x="205" y="162" text-anchor="start" font-size="16" fill="#b3432a" font-weight="700">Higher error</text>
+<text x="777" y="162" text-anchor="end" font-size="16" fill="#00766c" font-weight="700">Lower error</text>
+<text x="924" y="162" text-anchor="end" font-size="16" fill="#425f70" font-weight="700">MSE gain</text>
+<rect x="32.000" y="177.000" width="894.000" height="1.000" fill="#d9e3e7"/>
+<rect x="22.000" y="543.000" width="916.000" height="55.000" fill="#edf4f6"/>
+<rect x="245.000" y="179.000" width="1.000" height="417.000" fill="#d9e3e7"/>
+<text x="245" y="622" text-anchor="middle" font-size="16" fill="#425f70" font-weight="400">-30%</text>
+<rect x="365.000" y="179.000" width="1.000" height="417.000" fill="#d9e3e7"/>
+<text x="365" y="622" text-anchor="middle" font-size="16" fill="#425f70" font-weight="400">-20%</text>
+<rect x="485.000" y="179.000" width="1.000" height="417.000" fill="#d9e3e7"/>
+<text x="485" y="622" text-anchor="middle" font-size="16" fill="#425f70" font-weight="400">-10%</text>
+<rect x="605.000" y="179.000" width="1.500" height="417.000" fill="#425f70"/>
+<text x="605" y="622" text-anchor="middle" font-size="16" fill="#425f70" font-weight="400">0</text>
+<rect x="725.000" y="179.000" width="1.000" height="417.000" fill="#d9e3e7"/>
+<text x="725" y="622" text-anchor="middle" font-size="16" fill="#425f70" font-weight="400">+10%</text>
+<text x="32" y="214" text-anchor="start" font-size="20" fill="#102f42" font-weight="700">1985</text>
+<text x="162" y="214" text-anchor="end" font-size="18" fill="#425f70" font-weight="400">14</text>
+<rect x="605.000" y="198.000" width="128.549" height="18.000" fill="#00766c"/>
+<circle cx="733.549" cy="207" r="4" fill="#00766c"/>
+<text x="924" y="214" text-anchor="end" font-size="20" fill="#00766c" font-weight="700">+10.71%</text>
+<text x="32" y="262" text-anchor="start" font-size="20" fill="#102f42" font-weight="700">1987</text>
+<text x="162" y="262" text-anchor="end" font-size="18" fill="#425f70" font-weight="400">21</text>
+<rect x="376.312" y="246.000" width="228.688" height="18.000" fill="#b3432a"/>
+<circle cx="376.312" cy="255" r="4" fill="#b3432a"/>
+<text x="924" y="262" text-anchor="end" font-size="20" fill="#b3432a" font-weight="700">−19.06%</text>
+<text x="32" y="310" text-anchor="start" font-size="20" fill="#102f42" font-weight="700">1989</text>
+<text x="162" y="310" text-anchor="end" font-size="18" fill="#425f70" font-weight="400">7</text>
+<rect x="602.075" y="294.000" width="2.925" height="18.000" fill="#b3432a"/>
+<circle cx="602.075" cy="303" r="4" fill="#b3432a"/>
+<text x="924" y="310" text-anchor="end" font-size="20" fill="#b3432a" font-weight="700">−0.24%</text>
+<text x="32" y="358" text-anchor="start" font-size="20" fill="#102f42" font-weight="700">1995</text>
+<text x="162" y="358" text-anchor="end" font-size="18" fill="#425f70" font-weight="400">6</text>
+<rect x="605.000" y="342.000" width="4.018" height="18.000" fill="#00766c"/>
+<circle cx="609.018" cy="351" r="4" fill="#00766c"/>
+<text x="924" y="358" text-anchor="end" font-size="20" fill="#00766c" font-weight="700">+0.33%</text>
+<text x="32" y="406" text-anchor="start" font-size="20" fill="#102f42" font-weight="700">1999</text>
+<text x="162" y="406" text-anchor="end" font-size="18" fill="#425f70" font-weight="400">10</text>
+<rect x="597.274" y="390.000" width="7.726" height="18.000" fill="#b3432a"/>
+<circle cx="597.274" cy="399" r="4" fill="#b3432a"/>
+<text x="924" y="406" text-anchor="end" font-size="20" fill="#b3432a" font-weight="700">−0.64%</text>
+<text x="32" y="454" text-anchor="start" font-size="20" fill="#102f42" font-weight="700">2013</text>
+<text x="162" y="454" text-anchor="end" font-size="18" fill="#425f70" font-weight="400">8</text>
+<rect x="221.512" y="438.000" width="383.488" height="18.000" fill="#b3432a"/>
+<circle cx="221.512" cy="447" r="4" fill="#b3432a"/>
+<text x="924" y="454" text-anchor="end" font-size="20" fill="#b3432a" font-weight="700">−31.96%</text>
+<text x="32" y="502" text-anchor="start" font-size="20" fill="#102f42" font-weight="700">2014</text>
+<text x="162" y="502" text-anchor="end" font-size="18" fill="#425f70" font-weight="400">9</text>
+<rect x="605.000" y="486.000" width="0.656" height="18.000" fill="#00766c"/>
+<circle cx="605.656" cy="495" r="4" fill="#00766c"/>
+<text x="924" y="502" text-anchor="end" font-size="20" fill="#00766c" font-weight="700">+0.05%</text>
+<text x="32" y="577" text-anchor="start" font-size="20" fill="#102f42" font-weight="700">Overall</text>
+<text x="162" y="577" text-anchor="end" font-size="18" fill="#425f70" font-weight="400">75</text>
+<rect x="558.246" y="561.000" width="46.754" height="18.000" fill="#b3432a"/>
+<circle cx="558.246" cy="570" r="4" fill="#b3432a"/>
+<text x="924" y="577" text-anchor="end" font-size="20" fill="#b3432a" font-weight="700">−3.90%</text>
+<text x="32" y="664" text-anchor="start" font-size="17" fill="#425f70" font-weight="400">Gain = percentage reduction in mean squared error (MSE) relative to the baseline.</text>
+<text x="32" y="690" text-anchor="start" font-size="17" fill="#425f70" font-weight="400">Overall gain compares the two average errors, weighting each survey year equally.</text>
+<text x="32" y="728" text-anchor="start" font-size="15" fill="#425f70" font-weight="400">Hersh et al. (2022)  /  NOAA OISST v2.1  /  75 days and 338 overlapping pairs</text>
+</g>
+</svg>

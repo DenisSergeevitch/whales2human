@@ -1,0 +1,42 @@
+
+[squared loss]
+follow change b=0.02               gain=-0.00207 dates= 3.0/13 detected=0/1
+follow change b=0.05               gain=-0.00121 dates= 3.0/13 detected=0/1
+follow change b=0.1                gain=+0.00098 dates= 5.0/13 detected=0/1
+follow change b=0.2                gain=+0.00721 dates= 9.0/13 detected=1/1
+follow change b=0.3                gain=+0.01475 dates=10.0/13 detected=1/1
+follow change b=0.5                gain=+0.03127 dates=11.0/13 detected=1/1
+match f=0.02, T-1215 features      gain=-0.00319 dates= 2.5/13 detected=0/20
+match f=0.05, T-1215 features      gain=-0.00397 dates= 2.8/13 detected=0/20
+match f=0.1, T-1215 features       gain=-0.00449 dates= 3.5/13 detected=0/20
+match f=0.2, T-1215 features       gain=-0.00527 dates= 3.5/13 detected=0/20
+match f=0.3, T-1215 features       gain=-0.00517 dates= 4.0/13 detected=0/20
+match f=0.5, T-1215 features       gain=-0.00409 dates= 5.0/13 detected=0/20
+match f=0.02, with opening ratio   gain=-0.00645 dates= 8.8/13 detected=0/20
+match f=0.05, with opening ratio   gain=-0.00562 dates= 8.6/13 detected=1/20
+match f=0.1, with opening ratio    gain=-0.00236 dates= 8.7/13 detected=1/20
+match f=0.2, with opening ratio    gain=+0.00959 dates= 9.2/13 detected=9/20
+match f=0.3, with opening ratio    gain=+0.03450 dates= 9.7/13 detected=17/20
+match f=0.5, with opening ratio    gain=+0.12418 dates=11.2/13 detected=20/20
+REAL data, with opening ratio      gain=-0.00559 dates= 9.0/13 detected=0/1
+
+[absolute loss]
+follow change b=0.02               gain=+0.00064 dates= 6.0/13 detected=0/1
+follow change b=0.05               gain=+0.00329 dates=11.0/13 detected=1/1
+follow change b=0.1                gain=+0.00739 dates=11.0/13 detected=1/1
+follow change b=0.2                gain=+0.01777 dates=12.0/13 detected=1/1
+follow change b=0.3                gain=+0.02845 dates=12.0/13 detected=1/1
+follow change b=0.5                gain=+0.05206 dates=13.0/13 detected=1/1
+match f=0.02, T-1215 features      gain=-0.00053 dates= 6.5/13 detected=0/20
+match f=0.05, T-1215 features      gain=-0.00052 dates= 6.5/13 detected=0/20
+match f=0.1, T-1215 features       gain=-0.00039 dates= 6.5/13 detected=1/20
+match f=0.2, T-1215 features       gain=-0.00049 dates= 6.5/13 detected=1/20
+match f=0.3, T-1215 features       gain=-0.00031 dates= 5.8/13 detected=1/20
+match f=0.5, T-1215 features       gain=+0.00017 dates= 6.8/13 detected=0/20
+match f=0.02, with opening ratio   gain=-0.00032 dates= 6.1/13 detected=3/20
+match f=0.05, with opening ratio   gain=+0.00004 dates= 7.4/13 detected=5/20
+match f=0.1, with opening ratio    gain=+0.00037 dates= 7.3/13 detected=4/20
+match f=0.2, with opening ratio    gain=+0.00064 dates= 7.8/13 detected=6/20
+match f=0.3, with opening ratio    gain=+0.00274 dates= 9.2/13 detected=12/20
+match f=0.5, with opening ratio    gain=+0.05380 dates= 9.9/13 detected=13/20
+REAL data, with opening ratio      gain=-0.00086 dates= 4.0/13 detected=0/1

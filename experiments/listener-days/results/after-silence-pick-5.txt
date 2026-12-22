@@ -1,0 +1,38 @@
+calls scored per date {'2014-04-16': 6, '2014-04-29': 5, '2015-03-02': 28, '2015-03-19': 16, '2015-03-26': 14, '2015-03-31': 34, '2015-04-01': 14, '2015-04-10': 8, '2016-04-12': 8} left out {'2014-04-24': 3, '2015-04-07': 2, '2016-04-24': 0, '2016-05-12': 3, '2016-05-13': 3}
+dates 9
+calls after silence at their true times {'2014-04-16': 1, '2014-04-24': 1, '2014-04-29': 2, '2015-03-02': 22, '2015-03-19': 10, '2015-03-26': 7, '2015-03-31': 27, '2015-04-01': 12, '2015-04-07': 0, '2015-04-10': 5, '2016-04-12': 5, '2016-04-24': 1, '2016-05-12': 1, '2016-05-13': 2}
+false alarms {'Voice': 0.2998, 'Dive': 0.0585, 'Turn': 0.109, 'Effort': 0.043}
+every date reacts
+  Voice  q 0.05  N80 None  power at 3 6 9 9 30 dates 0.018 0.02 0.027 0.027 0.085
+  Voice  q 0.10  N80 44  power at 3 6 9 9 30 dates 0.062 0.092 0.164 0.164 0.622
+  Voice  q 0.20  N80 15  power at 3 6 9 9 30 dates 0.138 0.317 0.532 0.532 0.989
+  Voice  q 0.33  N80 8  power at 3 6 9 9 30 dates 0.24 0.697 0.916 0.916 1.0
+  Dive   q 0.05  N80 None  power at 3 6 9 9 30 dates 0.017 0.024 0.033 0.033 0.086
+  Dive   q 0.10  N80 83  power at 3 6 9 9 30 dates 0.036 0.067 0.109 0.109 0.402
+  Dive   q 0.20  N80 20  power at 3 6 9 9 30 dates 0.084 0.25 0.438 0.438 0.925
+  Dive   q 0.33  N80 9  power at 3 6 9 9 30 dates 0.151 0.558 0.817 0.817 1.0
+  Turn   q 0.05  N80 None  power at 3 6 9 9 30 dates 0.013 0.012 0.013 0.013 0.032
+  Turn   q 0.10  N80 142  power at 3 6 9 9 30 dates 0.027 0.033 0.05 0.05 0.191
+  Turn   q 0.20  N80 33  power at 3 6 9 9 30 dates 0.06 0.126 0.209 0.209 0.759
+  Turn   q 0.33  N80 14  power at 3 6 9 9 30 dates 0.118 0.348 0.584 0.584 0.997
+  Effort q 0.05  N80 None  power at 3 6 9 9 30 dates 0.04 0.052 0.072 0.072 0.146
+  Effort q 0.10  N80 68  power at 3 6 9 9 30 dates 0.06 0.114 0.163 0.163 0.451
+  Effort q 0.20  N80 18  power at 3 6 9 9 30 dates 0.126 0.32 0.494 0.494 0.962
+  Effort q 0.33  N80 9  power at 3 6 9 9 30 dates 0.237 0.638 0.851 0.851 1.0
+half of dates react
+  Voice  q 0.05  N80 None  power at 3 6 9 9 30 dates 0.009 0.014 0.022 0.022 0.077
+  Voice  q 0.10  N80 58  power at 3 6 9 9 30 dates 0.019 0.038 0.08 0.08 0.466
+  Voice  q 0.20  N80 20  power at 3 6 9 9 30 dates 0.039 0.113 0.289 0.289 0.958
+  Voice  q 0.33  N80 14  power at 3 6 9 9 30 dates 0.086 0.23 0.493 0.493 0.998
+  Dive   q 0.05  N80 None  power at 3 6 9 9 30 dates 0.017 0.027 0.035 0.035 0.094
+  Dive   q 0.10  N80 106  power at 3 6 9 9 30 dates 0.033 0.067 0.098 0.098 0.342
+  Dive   q 0.20  N80 34  power at 3 6 9 9 30 dates 0.053 0.139 0.247 0.247 0.768
+  Dive   q 0.33  N80 20  power at 3 6 9 9 30 dates 0.069 0.208 0.394 0.394 0.936
+  Turn   q 0.05  N80 None  power at 3 6 9 9 30 dates 0.012 0.01 0.014 0.014 0.034
+  Turn   q 0.10  N80 171  power at 3 6 9 9 30 dates 0.022 0.03 0.04 0.04 0.16
+  Turn   q 0.20  N80 45  power at 3 6 9 9 30 dates 0.037 0.078 0.14 0.14 0.608
+  Turn   q 0.33  N80 22  power at 3 6 9 9 30 dates 0.069 0.157 0.316 0.316 0.916
+  Effort q 0.05  N80 None  power at 3 6 9 9 30 dates 0.034 0.055 0.064 0.064 0.134
+  Effort q 0.10  N80 75  power at 3 6 9 9 30 dates 0.053 0.107 0.151 0.151 0.424
+  Effort q 0.20  N80 28  power at 3 6 9 9 30 dates 0.094 0.217 0.338 0.338 0.849
+  Effort q 0.33  N80 17  power at 3 6 9 9 30 dates 0.132 0.307 0.508 0.508 0.974

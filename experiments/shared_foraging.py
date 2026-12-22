@@ -18,7 +18,7 @@ ON = {'sw05_199a': 13*3600+5*60+47,
       'sw05_199c': 16*3600+57*60+12}
 
 
-def read(path):
+def read(path, recording=False):
     if hashlib.sha256(path.read_bytes()).hexdigest() != SHA:
         raise ValueError('Check version of sonar state series')
     rows = defaultdict(dict)
@@ -26,6 +26,8 @@ def read(path):
         for r in csv.DictReader(source):
             name = r['tagid']
             t = round(float(r['sfromtot']))+ON.get(name, 0)
+            if recording and name in ON:
+                t -= 7200
             assert t not in rows[name] and r['buzz'] in ('0', '1')
             rows[name][t] = (float(r['depth']), np.log1p(float(r['ODBA'])),
                              r['experiment'] != 'Baseline',
@@ -210,7 +212,7 @@ def report(data, signals, details):
             n += len(use)
             if len(use):
                 scores.append(np.mean(use))
-        print('hour UTC', h, n, 'saving without', round(fmean(scores), 8),
+        print('hour on selected clock', h, n, 'saving without', round(fmean(scores), 8),
               round(mean_by_tag(data, 'gain', 'rest'), 8))
     rng = random.Random(94)
     ref = mean_by_tag(data, 'gain')
@@ -292,8 +294,10 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('csv', type=Path)
     parser.add_argument('--details', action='store_true')
+    parser.add_argument('--recording', action='store_true',
+                        help='Use the minute archive origin, two hours before Table 1')
     opt = parser.parse_args()
-    raw = read(opt.csv)
+    raw = read(opt.csv, opt.recording)
     forecasts, base = prepare(raw)
     main = trials(raw, forecasts)
     compare(main, forecasts, base)

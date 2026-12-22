@@ -1,0 +1,14 @@
+id	report	pdf_page	local_anchor	date	group_and_observed_action	mover_toward_partner	acoustic_annotation	coda_end_to_motion_seconds
+M01	1	5	after pair first seen	2023-03-01	Caroline passes while Delphine rests vertically lower in the water; Delphine then starts moving to join Caroline. Physical contact not stated.	Delphine	report_does_not_time_or_assign_a_coda	NA
+M02	4	8	after first entry	2023-04-02	The named pair pass together; later both are in a seven-animal group.	not_stated	report_does_not_time_or_assign_a_coda	NA
+M03	4	11-12	after the 10:00 sighting	2023-04-06	The adults rub against one another and click as they approach three juveniles; their mutual physical contact is described again later.	approach_toward_juveniles_not_each_other	clicks_collective_no_individual_rhythm_or_time	NA
+M04	5	6	first entry after 08:15	2023-04-23	Delphine accompanies Caroline past the observers. Much later an aggregation socializes and sounds; not an individual cue for the earlier pass.	not_stated	report_does_not_time_or_assign_a_coda_to_pair	NA
+M05	7	12	10:25 entry	2023-05-19	Observers enter to a pair already swimming together; Caroline and Delphine travel side by side, touch and make sounds.	approach_onset_not_seen	sounds_collective_no_coda_id_or_clock	NA
+M06	8	4	second entry	2023-05-24	The two are already touching and moving calmly when seen.	approach_onset_not_seen	report_does_not_time_or_assign_a_coda	NA
+M07	8	6	11:15	2023-05-25	Both are described closing and starting physical contact; which whale began to close first is not stated.	joint_not_disaggregated	report_does_not_time_or_assign_a_coda	NA
+M08	8	6	later than 11:15	2023-05-25	Later passes include the pair together, followed by Andreas and Adelie.	not_stated	report_does_not_time_or_assign_a_coda	NA
+M09	8	6	first two entries from 10:25; 10:50	2023-05-26	The two adults are calm at the surface and later move toward Chesna and three others.	approach_toward_others	report_does_not_time_or_assign_a_coda	NA
+M10	8	10	11:45 entry	2023-05-30	Both are side by side making sounds when observers enter; the earlier tail-slaps are not assigned to a coda.	approach_onset_not_seen	sounds_collective_no_coda_id_or_clock	NA
+M11	9	5	one minute after 09:45	2023-06-09	After Zoe leaves rest, Caroline and Delphine start moving while caressing, and the trio swims on.	motion_together_not_new_approach_to_partner	report_does_not_time_or_assign_a_coda	NA
+M12	9	5	minutes after 10:35 entry	2023-06-09	Caroline surfaces, Delphine joins her, and they start physical contact.	Delphine	report_does_not_time_or_assign_a_coda	NA
+M13	9	9	09:50 entry	2023-06-14	Caroline and Delphine seen caressing, followed by Emy and Adelie.	approach_onset_not_seen	report_does_not_time_or_assign_a_coda	NA
