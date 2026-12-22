@@ -3109,6 +3109,98 @@ time since shallow and peak depth alone and each with speed.
 Expect 12, 10, 10, 10, 8, 10, 12, 11, 12. Path shortfalls in ms are
 at 1,536 then 1,600 m/s, each for the observed gap then 20 m less.
 
+## Second sensor
+
+[Results](../theories/failed/second-sensor.md) · [Plan and decisions](second-sensor-plan.md)
+· [Clock and comparison](second_sensor.py) · [Independent refit](second_sensor_check.py).
+Run at repository root with Python 3.14.8 and D set to an empty
+external directory. Get Assayag et al. [S19A](../SOURCES.md#s19a-retagged-deployment)
+and 21 Jacobs et al. [S06](../SOURCES.md#s06-depth-and-posture) v2 files,
+about 1 GB. The DOI archive occasionally returned a JSON error
+with HTTP success. The shell checks bytes and retries. If necessary
+obtain the named files manually from the credited release and
+rerun with the same D. Both [original pins](inputs.sha256) and
+[later pins](recipient-pace.sha256) are checked by the scorer.
+The retagged file is named S14 in that older manifest.
+
+```sh
+mkdir -p "$D"
+file=dswp-2014-2016-retagged-maor-2025.csv
+curl -fsSL --retry 2 "https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/$file" -o "$D/$file"
+base=https://elsevier.digitalcommonsdata.com/public-files/datasets/msvscjgtfp/files
+while read -r name id; do
+  sha=$(awk -v path="S06/$name" '$2 == path { print $1; exit }' experiments/inputs.sha256 experiments/recipient-pace.sha256)
+  for suffix in '' '?version=2' '' '?version=2'; do
+    if [ -f "$D/$name" ] && printf '%s  %s\n' "$sha" "$D/$name" | shasum -a 256 -c -; then
+      break
+    fi
+    curl -fsSL --retry 3 "$base/$id/file_downloaded$suffix" -o "$D/$name.part" || continue
+    if printf '%s  %s\n' "$sha" "$D/$name.part" | shasum -a 256 -c -; then
+      mv "$D/$name.part" "$D/$name"
+    else
+      sleep 3
+    fi
+  done
+  printf '%s  %s\n' "$sha" "$D/$name" | shasum -a 256 -c - || exit 1
+done <<'FILES'
+sw14_106aprh10.mat 2c31b89a-60b6-49cf-8d41-097e9b534d3e
+sw14_106bprh10.mat ce2011a4-318c-44a0-bd69-f294450fe6d8
+sw14_114bprh10.mat 389922a9-6923-407e-8d69-f834061e4108
+sw14_119aprh10.mat db0de7b4-56c8-41eb-826a-b4d0aa7cbc72
+sw14_119bprh10.mat aee25f53-1201-420d-abaf-8125b012f5c8
+sw15_061bprh10.mat 85d44da1-2cd0-4687-88bf-d35bede7abf4
+sw15_078aprh10.mat db5224fd-a9de-4309-a43d-734e19d1a3d3
+sw15_078bprh10.mat 945a363a-72c7-4a28-ae5b-ab2817e8841a
+sw15_078cprh10.mat ada762ea-9210-4f48-af5c-1316204ad967
+sw15_085aprh10.mat 20d25476-9dbb-46b5-bffc-28552848707f
+sw15_090aprh10.mat b3458fd3-b4bd-416a-ac1f-814f1c34def1
+sw15_090bprh10.mat 47108743-c5e1-4ebc-a4c4-f35ef2bf8df0
+sw15_091aprh10.mat f002e98a-51bc-4a7e-adf4-414984bdb90b
+sw15_091bprh10.mat d93e9108-2c46-4301-b5cc-4563c22951cf
+sw15_097aprh10.mat 9721f3a7-6bb0-4a2d-b97c-3c38c320ae64
+sw15_100aprh10.mat 141fb6c6-4764-43b6-bcc4-3dc6b68ce10c
+sw15_100bprh10.mat a877ae86-bd37-4646-88f6-29ead14f2e7e
+sw16_103aprh10.mat 7afdebfe-4510-4aac-b3ce-c891c653445e
+sw16_115bprh10.mat 92ff96cd-594c-4ec4-a3cd-61081fb17c0f
+sw16_133aprh10.mat d0af1f15-e019-4f98-baca-01ae7c4bf321
+sw16_134aprh13.mat 49580b0b-3642-43a8-a8ea-f467cbbda7a3
+FILES
+python3 -m venv "$D/env"
+P="$D/env/bin/python"
+"$P" -m pip install numpy==2.5.5 scipy==1.18.1
+"$P" -I experiments/second_sensor.py "$D" > "$D/earlier.log"
+"$P" -I experiments/second_sensor.py "$D" --later > "$D/all.log"
+grep -E '^(summary|date both|rotation|omit both)' "$D/all.log"
+"$P" -I experiments/second_sensor_check.py "$D" "$D/all.log" > "$D/check.log"
+tail -8 "$D/check.log"
+"$P" -I experiments/second_balance.py "$D" "$D/all.log"
+```
+
+Count lines give tag, wait flag (0 end, 1 half second with release
+guard), cue flag, candidates, eligible, pitch delays, paired outcomes,
+calibration checks and exclusions. Outcome digits give pitch then M,
+1 for delayed and x for unverified. Cue rows give tag, wait flag,
+S19A line, issue and deadline sample indices, pitch delay, paired
+code, relative error, depth-rate class and no-new-click flag.
+Matched rows give tag, cue line, five grid seconds and six codes.
+Date rows give ordinal day, sets, informative sets, hits on cued
+moments and control slots, distinct controls and gain. Summary
+lines also give dates and winning dates before gain.
+
+Expect 54 sets, 7 joint delays and 37 in controls, then 23 sets,
+1 and 6. The check independently reads the logged locators,
+computes deadlines with decimals, uses a direct-form filter and
+augmented least squares, and recounts the resulting judgments.
+Late rows give tag, wait, source line, code, issue, last allowed
+sample, projected crossing through the extended deadline (inf
+if absent) and calibration error. Final rows show counts and
+gains with −.1, zero and +.1 period changes to that deadline.
+Expect central gains −.03329770 and −.00152646. The [review
+check](second_balance.py) gives sets, cue hits, control hits and
+gain. Expect 12 and 3 distinct late controls. Under fixed totals
+and independent doubled odds the chance of both gains being
+positive is .39096.
+
 ## Bottom pressure test
 
 [Plan](bottom-pressure-plan.md) · [analysis](bottom_pressure.py) · [results](../theories/current/bottom-pressure.md).
@@ -7833,6 +7925,42 @@ least-squares solve. It reproduced the 202 test assignments, bin
 endpoints, primary forecasts and sign rotation counts. The initial
 diagnostic subtracted ltab identifiers, which are nonconsecutive.
 Counting actual bins corrected the inventory without changing scores.
+
+## Surface codas and the next dive's depth
+
+[T-428](../theories/current/dive-depth.md) · @Takexito · [#428](https://github.com/DenisSergeevitch/whales2human/pull/428) · [Plan](dive-depth-plan.md)
+
+Use the external directory `D` above with [S19A](../SOURCES.md#s19a-retagged-deployment) at `$D/S19A/dswp-2014-2016-retagged-maor-2025.csv`, [S01](../SOURCES.md#s01-dominica-dialogues) `DominicaCodas.csv` at `$D/S01/` and the 23 [S06](../SOURCES.md#s06-depth-and-posture) `prh` files under `$D/S06/` (103a and 114a were added after the #428 review). Both scripts refuse files that do not match [dive-depth.sha256](dive-depth.sha256). Tested with Python 3.12, NumPy 2.2.2 and SciPy 1.15.2. No manual steps.
+
+```sh
+python3 -m venv "$D/dive-env"
+"$D/dive-env/bin/python" -m pip install numpy==2.2.2 scipy==1.15.2
+"$D/dive-env/bin/python" -I experiments/dive_depth.py "$D" --test --details
+"$D/dive-env/bin/python" -I experiments/dive_depth_check.py "$D"
+```
+
+The self-tests run first. They check that a depth sample after t0 cannot change any feature, that running or later codas stay out of the cue, that unknown-end and duplicate-flagged rows block selection, every exclusion reason, and that a planted shallower effect cannot return "supported". Then expect 457 flagged rows and 165 candidate dives (10 + 0 + 6 + 11 + 1 + 15 + 4 + 10 + 4 + 104 = 165), with no tag lacking a sensor file. Earlier versions: before 114a was pinned, 10 + 0 + 6 + 10 + 1 + 14 + 4 + 10 + 4 + 100 = 159; before 103a, 10 + 0 + 5 + 9 + 1 + 14 + 4 + 10 + 4 + 95 = 152. The development held-out MSE on 67 dives should be **24,485.847574** without the cue and **24,560.067774** with it, a gain of **−74.220200** (earlier version on 63 dives: 25,809.436120, 25,912.638412, −103.202292). The cue dives give a residual of +47.68 m (n = 7; earlier +43.93 m) and 4 of 7 are deeper. G3 is +1,428.0755 m² (earlier +1,438.0275). The bootstrap interval is −1.57 to +185.58 m (earlier −2.88 to +203.07 m), and the primary block ends `PRIMARY verdict: inconclusive`. The spent later-date secondary scores 37 dives on 6 dates with 4 cue dives. Its MSE is **7,593.975336** without the cue and **7,254.134871** with it (gain **+339.8405**; earlier 7,633.304279, 7,277.080444, +356.2238). The variant without 103a, 32 dives with gain +197.4761 (earlier +226.2243), is printed beside it. A post hoc section (added after the #428 review, not a verdict gate) follows the primary run. With the first n − 1 positive gaps where their sum equals `Duration`, 11 of 14 unknown ends are filled (396, 1637 and 1802 stay unknown) and 69 development dives give G1 **+200.1275** and G3 **−168.7979** m² (earlier 65 dives, +192.2770 and −186.1283). With `TsTo + Duration` for every unknown end, 71 dives give G1 **−58.2564** and G3 **−145.3888** m² (earlier 67 dives, −81.2080 and −163.3590). Both print `verdict would stay inconclusive`. The checker prints the same reason counts, the same development and later-date MSEs to six decimals, and the same post hoc G1 and G3 values (+200.127460 / −168.797857 and −58.256424 / −145.388774). A second post hoc block (added after @siriusfreak's recount, not a verdict gate) re-admits the target-blocked paired dive on 2015-03-31. The scorer prints a clock offset of 1449.71 s between 090a and 090b (t0 difference after the offset +3.1 s), the five cue codas found on both tags, and three runs. Both views give G1 **−2,112.8135** m², 1/7 positive coefficients and −20.79 m on 9 cue dives. The 090a view alone gives −846.9253, 2/7 and +19.58 m. The 090b view alone gives −2,071.5313, 1/7 and −1.11 m. All three print `verdict: refuted`. The checker prints the same three G1 values and residuals to six decimals (−2112.813457 / −20.788417, −846.925264 / +19.583488, −2071.531268 / −1.105427) with `refutation rule: refuted`. The next post hoc block breaks down G3: 2015-03-26 contributes +1,470.23 of the pooled +1,428.0755 m² (date gain +17,936.79), the other dates −42.15, and the 085a cue dive prints `max 815.5 m, baseline 1208.1, with cue 1069.4, residual -392.6`, with a G3 mean cue-dive residual of −156.73 m (n=2). The exploratory coda-count block prints Spearman rho −0.3214 on 7 cue dives, the raw-count run (G1 +2,265.6946, 0/7 positive coefficients, G3 −1,776.0941, `inconclusive`), and the last-1/5/10-min windows (5 cue dives, −22.28 m, G1 −2,595.4105 / −2,577.7209 / −2,621.8971, each `refuted`). The exploratory time-of-day block prints `TagOnTime 090a - 090b = 2150 s`, cue dives from 13.57 to 17.50 h, non-cue residuals +49.27 m (n=29) in that window and −165.82 m (n=15) from 18 to 6 h, and cue-dive residuals of +3.29, −4.88, −0.66 (061b non-cue dive coded day), −12.20, +26.26 and +39.14 m with a night indicator from 17.5, 18, 18, 18.5, 19 and 20 h. The power block prints 72 / 229 independent cue dives for 80% power at a +47.68 m shift (non-cue SD 143.93, cue SD 257.42 m), power 0.442 / 0.172 with 30 dives and 0.287 / 0.122 as 5 whale means (84 / 269, 0.387 / 0.153 and 0.252 / 0.110 for +43.93 m). With `--cases FILE` both programs write a per-dive table for direct comparison.
+
+## Stroke pause after a coda
+
+[T-426](../theories/current/stroke-pause.md) · [plan](stroke-pause-plan.md). Inputs: [S19A](../SOURCES.md#s19a-retagged-deployment) `dswp-2014-2016-retagged-maor-2025.csv`, [S01](../SOURCES.md#s01-dominica-dialogues) `DominicaCodas.csv` (only `Date`) and 22 [S06](../SOURCES.md#s06-depth-and-posture) v2 `prh` files (21 are read; `sw16_133bprh13.mat` is pinned but skipped because `sw133b` has no wearer label), saved as `$D/S19A/`, `$D/S01/` and `$D/S06/`. [stroke-pause.sha256](stroke-pause.sha256) lists every file. Both scripts verify the hashes. `sw16_103aprh10.mat` was added after review (it matches [inputs.sha256](inputs.sha256)). It only enters the later-date secondary. Tested with Python 3.12, NumPy 2 and SciPy 1.15+. SciPy reads the MAT files and supplies the Butterworth coefficients. The checker uses no NumPy code of its own.
+
+```sh
+python -I experiments/stroke_pause.py "$D" --test     # look-ahead, selection, floor, placebo-timing and direction self-tests, about 10 s
+python -I experiments/stroke_pause.py "$D" --details  # primary, 1000 permutations, about 2 min; --details adds the post hoc case list
+python -I experiments/stroke_pause_check.py "$D" --cases checker.tsv   # independent recount, pure-Python model, several minutes
+python -I experiments/stroke_pause_check.py --test   # checker's synthetic self-tests (placebo timing, unknown p), under 1 s
+python -I experiments/stroke_pause.py "$D" --zero-ici-unknown        # post hoc sensitivity: earlier zero-interval end rule, about 2 min
+python -I experiments/stroke_pause_check.py "$D" --zero-ici-unknown  # the same sensitivity in the checker
+python -I experiments/stroke_pause.py "$D" --diagnostics --perms 0   # post hoc diagnostics after review (bands, units, dives, own codas), about 1 min
+python -I experiments/stroke_pause_check.py "$D" --diagnostics       # the same diagnostics in the checker (no random dive bootstrap)
+```
+
+Expected (primary, plan rule: a coda end is unknown only above 40 clicks; both scripts print `coda end rule: more than 40 clicks = unknown (plan rule)`): 457 duplicate-flagged rows. Cue candidates 2,510 = 144 retained + 2,366 excluded with reasons (the exclusion counts on the [result page](../theories/current/stroke-pause.md#counts-and-exclusions); no `cue end unknown` or `coda end unknown`). Controls 72,307 = 21,103 retained + 51,204 excluded (325 coda nearby). Duplicates remove 88 + 10 cue cases and 24 + 18 controls. Development: 15/95 cue cases (54 of them, with 12 delays, on `061b`) and 825/12,890 controls delayed. Fold gains −0.000026465, −0.000209473, +0.000003340, +0.000686612, −0.000142307 and +0.000100630. Mean +0.0000687230 (3/6 positive). Cue coefficient positive in 6/6 folds. MH by tag +0.0926 (date bootstrap 95% −0.0324 to +0.1411). Dropping 2015-03-02 and refitting gives −0.0000247789. Permutation p 0.013. `PRIMARY (development dates) verdict: inconclusive` (majority-of-dates and dominant-date gates fail). With `--perms 0` the scorer prints `permutation p: not computed (--perms 0); the support gate cannot pass` (earlier version printed `0.0` and let that gate pass). `stroke_pause_check.py "$D" --p 0.013` prints `verdict from the gates with permutation p 0.013: inconclusive`; without `--p` its p is unknown and the gate cannot pass. Later dates 4/49 cues, mean +0.0003624721 (1/7 positive), MH +0.0007. 2016-04-12 (`103a`) gives 1/16 cues vs 79/1,091 controls and gain −0.000535284. Placebo (P measured at the placebo moment): 92 scored on all dates, 15 `no placebo-local timing`; development pairs 60 (8 cue-only, 3 before-only, 0 both); under both timing rules 56 development pairs shared, 0 labels changed; all dates 86 shared, 1 label changed (`103a` line 3159). Earlier timing version (P at the cue end, still printed as a sensitivity): 92 scored, 5 `placebo window overlaps cue`, 60 pairs (8, 3). Annotated-span controls 247, mean −0.0050136, MH +0.1534. Passing `--cases` to both scripts writes the 21,247 cases; `stroke_pause_check.py "$D" --compare FILE` on the scorer's file reports 21,247 shared, 0 Y disagreements, max feature difference 5e-10, and the checker prints the same fold, dominant-date and later-date gains to nine decimals.
+
+Expected with `--zero-ici-unknown` (post hoc sensitivity; this was the published primary until the review of #426 showed it is not the plan's rule — the numbers below are reproduced exactly, except the "without `sw103a`" values, which also need that file removed): 457 duplicate-flagged rows. Cue candidates 2,510 = 138 retained + 2,372 excluded with reasons (the exclusion counts on the [result page](../theories/current/stroke-pause.md#counts-and-exclusions)). Controls 72,307 = 21,103 retained + 51,204 excluded. Duplicates remove 88 + 10 cue cases and 24 + 18 controls. Development: 14/91 cue cases (51 of them, with 11 delays, on `061b`) and 825/12,890 controls delayed. Fold gains −0.000024657, −0.000161758, +0.000002855, +0.000435840, −0.000119946 and +0.000087982. Mean +0.0000367195 (3/6 positive). Cue coefficient positive in 6/6 folds. MH by tag +0.0888 (date bootstrap 95% −0.0319 to +0.1380). Dropping 2015-03-02 and refitting gives −0.0000247751. Permutation p 0.053. `PRIMARY (development dates) verdict: inconclusive`. With `--perms 0` the scorer prints `permutation p: not computed (--perms 0); the support gate cannot pass` (earlier version printed `0.0` and let that gate pass). `stroke_pause_check.py "$D" --p 0.053` prints `verdict from the gates with permutation p 0.053: inconclusive`; without `--p` its p is unknown and the gate cannot pass. Later dates mean +0.0003494970 (1/7 positive), MH +0.0040. 2016-04-12 (`103a`) gives 1/16 cues vs 79/1,091 controls and gain −0.000458715. Placebo (P measured at the placebo moment, corrected after review): 89 scored on all dates, 15 `no placebo-local timing`; development pairs 59 (8 cue-only, 3 before-only, 0 both); under both rules 55 development pairs shared, 0 labels changed; all dates 83 shared, 1 label changed (`103a` line 3159). Earlier version (P at the cue end, still printed as a sensitivity): 89 scored, 5 `placebo window overlaps cue`, 59 pairs (8, 3). Annotated-span controls 247, mean −0.0050933, MH +0.1469. Passing `--cases` to both scripts writes the 21,241 cases. Their labels match, and the checker prints the same fold, dominant-date and later-date gains to nine decimals. Earlier version without `sw103a`: 122 cues, 67,837 controls (20,012 retained), later mean +0.0004841990 (1/6), MH +0.0112, 20,134 cases. Development numbers are unchanged.
+
+Expected with `--diagnostics` (**post hoc**, added after the review of #426 by @siriusfreak; plan rule; not part of the verdict; the scorer prints them under `DIAGNOSTICS`, the checker repeats every line except the random dive bootstrap). Development, MH risk difference by tag: descending (depth rate > 0.3 m/s) 4/34 cues vs 310/5,557 controls, +0.060; level 2/13 vs 196/3,024, +0.086; ascending 9/48 vs 319/4,309, +0.115. Depth 20–100 m 6/52 vs 38/583, +0.039; 100–300 m 8/40 vs 64/1,182, +0.144; ≥ 300 m 1/3 vs 723/11,125, +0.268. Matched on tag, direction and depth within 25 m: 88 cues, 14 delayed observed vs 10.79 expected (`061b` 11 vs 4.95; without `061b` 3 vs 5.84 on 38 cues); stratified by tag × direction × 25 m bin, 13 vs 9.92 on 82 cues, MH +0.0872. Units (dive = run of samples at ≥ 10 m; episode = cues on one tag ≤ 600 s apart): 95 cue cases in 9 tags, 26 episodes (31 at 120 s), 23 dives; 15 delays in 3 tags, 9 episodes, 9 dives, 6 of them in one `061b` dive. Dive bootstrap (2000 draws over 100 dives, seed 20261221): +0.0926, 95% +0.0077 to +0.1730; without `061b` +0.0166, −0.0600 to +0.1127. Own coda ends scored with the cue rules: other-whale 15/95 vs own 5/81; without `061b` 3/41 vs 1/38; without `061b`, dives holding both kinds, 0/18 vs 0/27. Controls with an annotated coda starting in (t, F + P/2]: 18 of 12,890 (2 delayed), including the only control (t 16,150 s, delayed) in the dominant `061b` dive; dropping them gives MH +0.0930, mean gain +0.0001189988 (3/6 positive), dominant-date refit −0.0000311499. Delayed cue line 741 lies inside that control's outcome window. Descending or level listeners: 6/47 vs 506/8,581 (MH +0.068); without `061b` 2/21 (+0.044). Upward crossings of the band-passed whale-frame z acceleration (`Aw`) in the outcome window: delayed cues 6/15, not delayed 70/80.
 
 ## T-379 Vertical speed
 
