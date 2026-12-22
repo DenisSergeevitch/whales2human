@@ -2381,6 +2381,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 by @SeiOkami in [#1456](https://github.com/DenisSergeevitch/whales2human/pull/1456). No discovery changed. The [six-case annotation crosswalk](theories/current/paired-descent-sources.md) agrees within the archive-wide agreement on overlapping annotations. Five case credits were already in [#66](https://github.com/DenisSergeevitch/whales2human/pull/66). The T01 physical caller assignment gains no support.*
 
+*Reviewed 2026-12-22 in [#1457](https://github.com/DenisSergeevitch/whales2human/pull/1457) by @SeiOkami. No discovery changed. [Buzz start versus carryover](theories/current/buzz-start-or-carry.md) yielded one matched comparison per reused deployment, below the requirement of ten. No listener check passed.*
+
 *Reviewed 2026-12-22 by @SeiOkami in [#1460](https://github.com/DenisSergeevitch/whales2human/pull/1460). No discovery changed. For [Pacific form contrasts](theories/current/pacific-form-tempo.md), exact pairs imported from other clans lowered error from .337418 to .249967 against a length-only rule on 184 reused dates. The transfer lost in SI and to the same-clan forecast on common support. The catalogue labels use acoustic information, so independent evidence is still needed.*
 
 *Reviewed 2026-12-22 by @SeiOkami in [#1463](https://github.com/DenisSergeevitch/whales2human/pull/1463). No discovery changed. The [W04 endpoint replay](theories/failed/w04-first-mark.md) creates two sharp seven-click annotations on reused S02, neither with an eligible mild peer. This is a simulated omission on existing annotations. No progress check moved.*

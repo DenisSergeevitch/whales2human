@@ -6,6 +6,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 
 | Track | What a new contributor could bring |
 | --- | --- |
+| [T01 · Buzz start versus carryover](buzz-start-or-carry.md) | One matched comparison on each of three reused deployment groups. Seek more paired bouts with comparable buzz time and independently measured arrivals. |
 | [T-1421 · Speed of calls over decades](tempo-decades.md) | No common creep over five series (p .14). Caribbean `1+1+3` and the Pacific both lean to about −4% per decade. Test one unit over 20 digital years. |
 | [T-1427 · Weber's law in call timing](weber.md) | Open. Errors of 7 to 9 ms in even calls are about the size of marking errors. For Dominica and one Pacific clan they are closer to fixed milliseconds than to a fixed percentage. |
 | [T-1442 · Hush, then call](hush-then-call.md) | A retrospective check on seven tags that did not suggest it: a listed coda only after leaving the surface in 7 of 22 dives, only before in 1 (p = .035). Without two spent dates 4 to 0 of 14 (p = .0625). The tag hears little at the surface, so compare moments when it can hear. |
