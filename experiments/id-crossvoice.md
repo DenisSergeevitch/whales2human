@@ -131,3 +131,37 @@ and once respectively. The two-way assignment compares contrasts
 that cancel an additive recorder effect. This individual decision
 does not. Candidate count, competing fragments and query mix also
 changed, so the drop cannot be assigned to any one cause.
+
+## Replay without audio
+
+[Track summaries](id-crossvoice-windows.jsonl) cover 42 windows and
+60 individual queries. The [checker](id_crossvoice_check.py) uses the
+Python 3.11 standard library. It checks all 20 two-way assignments
+for five features against the original pair log, recomputes daily
+averages with and without the guard, then rebuilds the held-day
+cutoffs and compares every daily and aggregate row of the candidate
+test with the original counts. [Output](id-crossvoice-check.txt)
+
+```sh
+python3 -IB experiments/id_crossvoice_check.py | diff -u experiments/id-crossvoice-check.txt -
+```
+
+Each JSON line identifies two recordings, a zero-based 15 s window
+and the offset subtracted from the second recorder's timestamps.
+Marks are in seconds within that window. Each AMAR384 query supplies
+its file-local track ID, the AMAR705 timing target and the guarded
+support flag. Candidates include unlinked AMAR705 rivals. For each
+track the table gives median full and bandpass spectra, peak dB,
+cepstral delay in ms, the full spectrum 50 ms earlier, and the median
+of per-mark peak dB differences from that earlier cut. Scalar fields
+use one-element lists. Both scoring rules start from these summaries.
+This checks decisions conditional on the selected windows, timing
+links and feature extraction. It cannot verify those inputs.
+
+To regenerate from the recordings and caches in the full replay,
+use the same pinned sibling and environment.
+
+```sh
+python3 -IB experiments/id_crossvoice_export.py ../research-id-twoarrays/experiments ../inputs > ../inputs/crossvoice-windows.jsonl
+cmp ../inputs/crossvoice-windows.jsonl experiments/id-crossvoice-windows.jsonl
+```
