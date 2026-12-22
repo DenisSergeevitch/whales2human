@@ -84,6 +84,37 @@ def controls(rows):
             sum(b*n for (a,b),n in paired.items()),sum(n for (a,b),n in paired.items() if a!=b))
 
 
+def pair_limits(items):
+    # dp[i] summarizes every best schedule in the first i windows.
+    dp = [(0,0,0)]
+    for j,q in enumerate(items):
+        choices = [dp[-1]]
+        for i,p in enumerate(items[:j]):
+            if q[1]-p[1]<3 or q[3]-p[3]>30:
+                continue
+            allowed = sum(t[1]<=p[1]-3 for t in items[:i])
+            n,lo,hi = dp[allowed]
+            a,b = p[4:6]
+            c,d = q[4:6]
+            gain = (a==b)+(c==d)-(a==d)-(b==c)
+            choices.append((n+1,lo+gain,hi+gain))
+        m = max(x[0] for x in choices)
+        dp.append((m,min(x[1] for x in choices if x[0]==m),max(x[2] for x in choices if x[0]==m)))
+    return dp[-1]
+
+
+def schedules(rows,by_id):
+    values = []
+    for _,v in groupby(rows,key=lambda x:x[0]):
+        items = list(v)
+        n,lo,hi = pair_limits(items)
+        size,x,y,_ = controls(items)
+        assert size<=n and (size<n or lo<=x-y<=hi)
+        values.append((by_id[items[0][2]][0].date,n,lo,hi))
+    for day in ['none']+sorted(set(x[0] for x in values)):
+        print('pairs omit',day,*[sum(x[i] for x in values if x[0]!=day) for i in (1,2,3)])
+
+
 def copies(groups):
     by_tag = defaultdict(list)
     for g in groups:
@@ -175,6 +206,12 @@ def main(path):
     assert all(abs(a-b)<1e-8 for a,b in zip(summarize(rows),r.estimate(r.cases(groups))))
     assert controls(rows)==(87,110,107,13)
     print('independent',summarize(rows),controls(rows))
+    for hit in (True,False):
+        part = [(x,z,y) for x,z,y in r.cases(groups) if (x.role==y.role)==hit]
+        print('return',hit,'mean incoming outgoing',
+              sum(z.time-x.time for x,z,y in part)/(r.UNIT*len(part)),
+              sum(y.time-z.time for x,z,y in part)/(r.UNIT*len(part)),
+              'prior series still active',sum(x.end>y.time for x,z,y in part))
     by_id = {z.row:(z,y) for x,z,y in r.cases(groups)}
     recent = [item for item in rows if item[-1]]
     print('recent',summarize(recent),controls(recent))
@@ -188,6 +225,9 @@ def main(path):
             if z.gaps and (y.time<z.time+z.gaps[0])==early:
                 out.append(item)
         print('before second',early,summarize(out))
+    for label,seq in [('all',rows),('recent',recent)]:
+        print('maximum pairs, lowest and highest hit advantage',label)
+        schedules(seq,by_id)
     matches = copies(data)
     loc = {x.row:(g[0].row,i) for g in data for i,x in enumerate(g)}
     n = 0
