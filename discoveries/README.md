@@ -5,7 +5,7 @@ A **coda** is a short pattern of clicks. A **gap** is the interval from one clic
 | Record | Prediction | Status | What you can inspect |
 | --- | --- | --- | --- |
 | [W01](closing.md) | How soon a rapid sequence ends | Transferred across collections | Raw annotation replay, same-date controls, abstentions; [order-preserving sensitivity check](closing-gap-order.md) and [smooth cuts](smooth-cut.md) and [a repeated ending](../theories/failed/overlap-audit.md#where-the-same-ending-counted-twice) |
-| [W02](dive.md) | How long the caller stays submerged | Exploratory, seven dates | All 45 decisions, movement comparison, [equal-date sensitivity](dive-equal-date.md) and original sensor replay for the selected events |
+| [W02](dive.md) | How long the caller stays submerged | Exploratory, seven dates | All 45 decisions, movement comparison, [equal-date sensitivity](dive-equal-date.md) and original sensor replay for the selected events. [Five disagreements](dive-measurement.md) and [a possible tie under overlap](dive-overlap.md) |
 | [W03](paired-starts.md) | When two voices can start a different rhythm | A timing bound in selected cases | 19 derived pairs, an exception and rotations within recordings |
 | [W03 robustness](paired-starts-robustness.md) | How fragile the synchrony association is | Qualification (T-221), reanalysis | Boundary curve, leave-one-out, overlapping histories, rotation tail |
 | [W04](fourth-click.md) | Whether a call will reach seven clicks | Stronger in the Caribbean sample | Counts by date, coverage and matched openings |

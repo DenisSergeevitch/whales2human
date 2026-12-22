@@ -22,6 +22,16 @@ A second forecast asks only whether the tag was already descending at least 0.9 
 
 These are the trips a critic should examine first. A large raw association leaves little information about whether the sound adds anything once the animal's motion is known.
 
+A [measurement check](dive-measurement.md) found likely second views of
+both March 31 calls from neighboring start times. The opening closer to
+the sound cutoff measured 507.15 and 511.19 ms. Both views gave the same
+forecast. Shifting the pressure clock by up to ten samples in either
+direction kept all nine decisions on sw061b and three on sw090b. In row
+1197, any four of the five clicks span more than 500 ms. A single misplaced
+mark cannot explain the sound miss. [Exchanging two pairs of marks](dive-overlap.md)
+can produce a tie. Pulse spacing favors the original grouping and the
+target audio remains unverified.
+
 <a id="later-dates-held-test"></a>
 
 ## Later dates (sensitivity check)
