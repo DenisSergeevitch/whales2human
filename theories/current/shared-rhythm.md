@@ -218,6 +218,13 @@ The [two-clock power check](phase-clock.md) asks a different question
 after the second click. On seven reused dates, the two periods limit a
 test of which cycle contains the next wearer start.
 
+## Can the ending supply the caller once the opening gives length?
+
+[Length and voice](../failed/length-and-voice.md) found only one correct
+8i count in 32 openings. Closing shape lost its overall advantage across
+7i–9i. On separate tag recordings, adding closing change did not improve
+timing. Two known senders to one recipient remain untested.
+
 ## Does 7i have a shared opening?
 
 The [7i comparison](../failed/seven-ending.md) found no advantage
@@ -268,3 +275,5 @@ The [fixed-landmark latest-gap forecast](../failed/observed-tail-opening.md) in 
 The [gap-order forecast](../failed/gap-reordering.md) tested whether rearranging the relative lengths of A's opening gaps forecasts the amount of change in B's next opening. On seven reused S01 dates it missed the history, repetition and historical-median comparisons. The shifted cues did better, leaving a localized forecast with prior movement and measured cue arrivals untested.
 
 The [delayed reply forecast](../failed/reply-window.md) lost on three dates. Penalizing early returns alone helped, but using the recipient’s own last click did as well on average.
+
+[Avoiding a projected overlap](../failed/hawaii-phase.md) raised error on all three October minutes of [Hawaii pace](hawaii-pace.md). Nine more dates yielded no eligible pairs.
