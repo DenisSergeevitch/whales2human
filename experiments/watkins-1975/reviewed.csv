@@ -1,0 +1,234 @@
+pass,item,set,cut,first_click_s,clicks_found,verdict
+1,0,tape 75011 backwards,7501102E,0.102,8,other
+1,1,tape 75011,7501104C,0.236,3,other
+1,2,control tapes,7501205V,0.934,6,other
+1,3,control tapes,75012051,1.439,9,other
+1,4,tape 75011,7501102I,3.235,4,fast train
+1,5,tape 75011,7501100L,2.342,6,fast train
+1,6,tape 75011,7501102B,2.116,4,fast train
+1,7,control tapes,75010007,0.942,6,fast train
+1,8,tape 75011,7501102E,0.886,8,other
+1,9,tape 75011,7501101Z,0.973,3,other
+1,10,tape 75011,75011013,1.864,4,fast train
+1,11,tape 75011,75011004,0.977,5,fast train
+1,12,tape 75011,7501100L,1.116,5,fast train
+1,13,tape 75011 backwards,7501102H,2.750,3,fast train
+1,14,control tapes,7501205Y,0.716,3,other
+1,15,tape 75011,7501102F,0.218,4,other
+1,16,tape 75011,7501104E,0.653,3,coda
+1,17,tape 75011 backwards,7501102B,1.074,5,fast train
+1,18,control tapes,7501204O,1.051,5,other
+1,19,tape 75011,7501101U,2.351,7,fast train
+1,20,tape 75011 backwards,7501100L,1.076,6,fast train
+1,21,tape 75011,7501104F,1.991,3,other
+1,22,control tapes,7501205Q,0.161,4,other
+1,23,tape 75011 backwards,7501101R,0.886,7,fast train
+1,24,control tapes,7501204M,1.071,3,other
+1,25,tape 75011 backwards,75011004,0.025,5,fast train
+1,26,tape 75011,7501101Q,0.044,4,fast train
+1,27,tape 75011,7501100X,1.358,6,fast train
+1,28,control tapes,7501206K,0.221,3,other
+1,29,tape 75011 backwards,75011021,1.212,3,fast train
+1,30,control tapes,7501204O,0.834,6,other
+1,31,control tapes,7501204F,0.047,12,other
+1,32,tape 75011,7501101X,3.012,5,fast train
+1,33,tape 75011,7501100W,0.040,4,fast train
+1,34,control tapes,7501205K,1.479,3,other
+1,35,tape 75011 backwards,7501102F,2.587,3,other
+1,36,tape 75011 backwards,7501104C,1.330,3,other
+1,37,tape 75011,75011042,0.271,7,coda
+1,38,control tapes,75010003,0.551,6,fast train
+1,39,tape 75011 backwards,7501100Y,1.065,3,fast train
+1,40,tape 75011,75011003,0.531,4,fast train
+1,41,tape 75011 backwards,7501101V,3.005,3,fast train
+1,42,control tapes,75012061,0.143,6,other
+1,43,tape 75011 backwards,75011010,2.577,5,fast train
+1,44,tape 75011 backwards,7501101M,0.115,4,fast train
+1,45,tape 75011,75011023,2.188,10,fast train
+1,46,control tapes,75010004,2.084,4,fast train
+1,47,tape 75011 backwards,7501104F,1.008,3,other
+1,48,tape 75011 backwards,7501102F,2.331,4,other
+1,49,tape 75011 backwards,75011003,2.407,3,fast train
+1,50,tape 75011 backwards,7501100S,0.291,5,long group
+1,51,control tapes,7501205L,1.443,3,other
+1,52,control tapes,75012070,0.491,3,coda
+1,53,tape 75011,7501101S,2.427,7,fast train
+1,54,tape 75011 backwards,7501104B,0.245,3,other
+1,55,tape 75011,7501100X,1.989,3,fast train
+1,56,control tapes,7501205G,1.562,5,other
+1,57,tape 75011,7501102A,1.093,4,fast train
+1,58,tape 75011 backwards,7501100L,1.395,3,fast train
+1,59,control tapes,7501204T,2.943,3,other
+1,60,tape 75011 backwards,7501102B,2.109,9,fast train
+1,61,tape 75011 backwards,7501101X,0.241,3,fast train
+1,62,control tapes,75012073,0.178,4,other
+1,63,tape 75011 backwards,7501104O,2.549,3,other
+1,64,tape 75011 backwards,7501102B,0.069,5,fast train
+1,65,tape 75011,7501102H,0.264,6,fast train
+1,66,control tapes,75012074,0.724,8,other
+1,67,tape 75011 backwards,7501101Z,1.770,3,other
+1,68,tape 75011,7501100X,2.333,4,fast train
+1,69,tape 75011,7501100L,1.774,5,fast train
+1,70,control tapes,7501205V,1.457,5,other
+1,71,control tapes,7501206U,0.958,3,other
+1,72,tape 75011 backwards,75011025,2.111,4,fast train
+1,73,tape 75011,7501101R,0.180,3,fast train
+1,74,tape 75011 backwards,7501101T,0.063,3,fast train
+1,75,tape 75011,75011045,0.572,4,coda
+1,76,tape 75011,7501101Y,0.226,3,other
+1,77,tape 75011,7501104B,1.303,3,other
+1,78,tape 75011,7501104E,0.408,5,coda
+1,79,tape 75011,7501100S,0.710,5,long group
+1,80,tape 75011 backwards,7501100W,2.927,3,fast train
+1,81,tape 75011 backwards,7501100W,0.706,4,fast train
+1,82,tape 75011,7501104D,0.315,4,coda
+1,83,tape 75011,7501101S,2.536,4,fast train
+1,84,control tapes,75010004,1.008,3,fast train
+1,85,control tapes,7501205M,1.013,4,other
+1,86,tape 75011,7501102E,1.241,7,other
+1,87,tape 75011 backwards,7501100L,2.778,3,fast train
+1,88,control tapes,7501204L,0.682,3,other
+1,89,tape 75011 backwards,75011004,0.768,4,fast train
+1,90,control tapes,7501206W,1.305,3,coda
+1,91,tape 75011,75011024,1.057,5,fast train
+1,92,control tapes,75012012,2.241,4,other
+1,93,tape 75011,7501101M,1.863,4,fast train
+2,0,tape 75011 backwards,7501102I,3.294,8,"train, thin clicks or whistle"
+2,1,control tapes,75012007,1.579,4,"train, thin clicks or whistle"
+2,2,tape 75011 backwards,7501104D,0.179,12,coda
+2,3,tape 75011 backwards,75011013,0.312,9,"train, thin clicks or whistle"
+2,4,tape 75011 backwards,7501101O,0.003,6,"train, thin clicks or whistle"
+2,5,tape 75011,75011013,2.799,8,"train, thin clicks or whistle"
+2,6,tape 75011 backwards,7501102H,0.044,7,"train, thin clicks or whistle"
+2,7,tape 75011 backwards,7501100Z,1.984,7,"train, thin clicks or whistle"
+2,8,control tapes,7501203W,0.921,4,"few clicks, slow or uneven"
+2,9,tape 75011 backwards,7501102C,1.387,12,"train, thin clicks or whistle"
+2,10,control tapes,75010002,2.530,8,"train, thin clicks or whistle"
+2,11,tape 75011 backwards,75011045,2.206,10,coda
+2,12,control tapes,7501203F,0.653,4,"train, thin clicks or whistle"
+2,13,tape 75011,7501101N,0.093,6,"train, thin clicks or whistle"
+2,14,tape 75011 backwards,75011047,1.190,10,coda
+2,15,control tapes,75012051,0.415,9,"train, thin clicks or whistle"
+2,16,tape 75011,75011042,0.197,8,coda
+2,17,tape 75011,7501102D,0.008,6,"train, thin clicks or whistle"
+2,18,tape 75011 backwards,75011003,0.613,8,"train, thin clicks or whistle"
+2,19,tape 75011 backwards,7501102A,0.752,6,"train, thin clicks or whistle"
+2,20,tape 75011 backwards,7501100R,1.234,6,"train, thin clicks or whistle"
+2,21,tape 75011 backwards,7501101Q,3.071,9,"train, thin clicks or whistle"
+2,22,tape 75011,75011047,1.116,10,coda
+2,23,tape 75011 backwards,75011048,2.494,4,"few clicks, slow or uneven"
+2,24,tape 75011 backwards,7501101N,1.936,6,"train, thin clicks or whistle"
+2,25,control tapes,75010008,1.874,15,"train, thin clicks or whistle"
+2,26,control tapes,75010002,1.928,5,"train, thin clicks or whistle"
+2,27,control tapes,75010003,0.552,10,"train, thin clicks or whistle"
+2,28,control tapes,7501200B,0.556,4,over 12 clicks by eye
+2,29,control tapes,75012007,1.176,7,"train, thin clicks or whistle"
+2,30,control tapes,75010014,2.206,7,"few clicks, slow or uneven"
+2,31,control tapes,75012052,0.739,8,"train, thin clicks or whistle"
+2,32,tape 75011,75011048,0.753,4,"few clicks, slow or uneven"
+2,33,control tapes,7501204M,0.582,4,"train, thin clicks or whistle"
+2,34,tape 75011,7501100L,0.579,6,"train, thin clicks or whistle"
+2,35,tape 75011 backwards,7501101N,2.526,4,"train, thin clicks or whistle"
+2,36,tape 75011,75011014,0.986,11,"train, thin clicks or whistle"
+2,37,control tapes,75010002,3.284,7,"train, thin clicks or whistle"
+2,38,control tapes,7501203E,1.996,4,"train, thin clicks or whistle"
+2,39,control tapes,75010007,0.699,6,"train, thin clicks or whistle"
+2,40,tape 75011,7501101O,1.146,7,"train, thin clicks or whistle"
+2,41,tape 75011 backwards,7501102C,0.001,4,"train, thin clicks or whistle"
+2,42,tape 75011,7501104E,0.278,10,coda
+2,43,tape 75011,75011045,0.259,10,coda
+2,44,control tapes,7501203F,1.444,4,"train, thin clicks or whistle"
+2,45,control tapes,75012047,2.047,6,"train, thin clicks or whistle"
+2,46,control tapes,75010004,1.985,4,"train, thin clicks or whistle"
+2,47,tape 75011 backwards,7501104E,0.364,10,coda
+2,48,control tapes,75012055,1.909,4,"train, thin clicks or whistle"
+2,49,tape 75011 backwards,75011013,1.374,13,"train, thin clicks or whistle"
+2,50,tape 75011,75011023,0.265,4,"train, thin clicks or whistle"
+2,51,tape 75011,7501102A,0.955,6,"train, thin clicks or whistle"
+2,52,tape 75011,75011013,1.289,13,"train, thin clicks or whistle"
+2,53,control tapes,7501000X,1.282,8,"train, thin clicks or whistle"
+2,54,tape 75011,7501100Z,0.059,7,"train, thin clicks or whistle"
+2,55,tape 75011,75011003,1.758,8,"train, thin clicks or whistle"
+2,56,tape 75011,7501100R,0.099,6,"train, thin clicks or whistle"
+2,57,tape 75011,75011014,0.083,4,"train, thin clicks or whistle"
+2,58,tape 75011,7501101N,1.175,6,"train, thin clicks or whistle"
+2,59,control tapes,75010013,1.594,10,"train, thin clicks or whistle"
+2,60,tape 75011,7501102I,0.095,8,"train, thin clicks or whistle"
+2,61,tape 75011,7501104D,0.315,12,coda
+2,62,tape 75011 backwards,7501101N,3.014,6,"train, thin clicks or whistle"
+2,63,tape 75011,75011003,2.391,7,"train, thin clicks or whistle"
+2,64,tape 75011 backwards,75011023,2.840,4,"train, thin clicks or whistle"
+2,65,control tapes,7501206W,1.305,5,"train, thin clicks or whistle"
+2,66,tape 75011 backwards,7501100S,0.429,9,over 12 clicks by eye
+2,67,control tapes,7501204W,0.963,7,"few clicks, slow or uneven"
+2,68,tape 75011,7501101Q,0.004,9,"train, thin clicks or whistle"
+2,69,control tapes,75010005,1.052,41,"train, thin clicks or whistle"
+2,70,tape 75011,7501102H,3.261,7,"train, thin clicks or whistle"
+2,71,tape 75011 backwards,75011042,0.882,8,coda
+2,72,control tapes,7501202D,0.055,4,"few clicks, slow or uneven"
+2,73,tape 75011,7501101N,0.593,4,"train, thin clicks or whistle"
+2,74,tape 75011 backwards,7501100L,3.055,6,"train, thin clicks or whistle"
+2,75,control tapes,75012051,1.390,11,"train, thin clicks or whistle"
+2,76,tape 75011 backwards,75011014,2.207,4,"train, thin clicks or whistle"
+2,77,tape 75011 backwards,75011014,0.780,11,"train, thin clicks or whistle"
+2,78,tape 75011 backwards,7501102D,2.897,6,"train, thin clicks or whistle"
+2,79,control tapes,75010003,1.247,9,"train, thin clicks or whistle"
+2,80,control tapes,7501204Z,0.069,41,"train, thin clicks or whistle"
+2,81,control tapes,75012049,1.745,5,"train, thin clicks or whistle"
+2,82,tape 75011,7501100S,0.645,9,over 12 clicks by eye
+2,83,tape 75011 backwards,75011003,0.138,7,"train, thin clicks or whistle"
+2,84,control tapes,75010004,0.045,8,"train, thin clicks or whistle"
+2,85,tape 75011,7501102C,0.368,12,"train, thin clicks or whistle"
+2,86,control tapes,7501203T,0.894,4,"few clicks, slow or uneven"
+2,87,control tapes,7501204V,0.240,5,"few clicks, slow or uneven"
+3,0,tape 75011,7501101O,,,none
+3,1,control tapes,7501202P,,,slow single clicks
+3,2,tape 75011,75011005,,,none
+3,3,control tapes,75012062,,,none
+3,4,control tapes,75012049,,,none
+3,5,control tapes,7501204A,,,not accepted
+3,6,tape 75011,7501102P,,,none
+3,7,"tape 75011, 938-1020 s",75011041,,,none
+3,8,tape 75011,75011057,,,none
+3,9,tape 75011,7501102A,,,none
+3,10,tape 75011,7501103S,,,none
+3,11,"tape 75011, 938-1020 s",7501103Y,,,none
+3,12,control tapes,7501203V,,,not accepted
+3,13,tape 75011,7501106D,,,none
+3,14,"tape 75011, 938-1020 s",7501104B,,,none
+3,15,"tape 75011, 938-1020 s",75011046,,,"coda, drawn out"
+3,16,tape 75011,7501100C,,,none
+3,17,control tapes,75010013,,,none
+3,18,tape 75011,7501102Z,,,none
+3,19,control tapes,7501206P,,,none
+3,20,"tape 75011, 938-1020 s",7501104G,,,none
+3,21,"tape 75011, 938-1020 s",75011048,,,"coda, drawn out"
+3,22,"tape 75011, 938-1020 s",7501104D,,,coda
+3,23,tape 75011,7501102G,,,none
+3,24,control tapes,7501205Q,,,none
+3,25,"tape 75011, 938-1020 s",75011049,,,none
+3,26,control tapes,7501204D,,,not accepted
+3,27,"tape 75011, 938-1020 s",7501104E,,,coda
+3,28,control tapes,75012004,,,none
+3,29,"tape 75011, 938-1020 s",7501104I,,,none
+3,30,control tapes,75012071,,,none
+3,31,tape 75011,7501101N,,,none
+3,32,"tape 75011, 938-1020 s",75011045,,,coda
+3,33,"tape 75011, 938-1020 s",7501104J,,,none
+3,34,"tape 75011, 938-1020 s",75011040,,,none
+3,35,control tapes,7501201U,,,none
+3,36,control tapes,75012057,,,long irregular knocks
+3,37,control tapes,7501000I,,,long irregular knocks
+3,38,"tape 75011, 938-1020 s",75011043,,,"coda, drawn out"
+3,39,"tape 75011, 938-1020 s",7501103X,,,none
+3,40,tape 75011,7501103F,,,none
+3,41,"tape 75011, 938-1020 s",7501104F,,,none
+3,42,"tape 75011, 938-1020 s",7501104H,,,none
+3,43,"tape 75011, 938-1020 s",7501104C,,,none
+3,44,tape 75011,75011059,,,none
+3,45,"tape 75011, 938-1020 s",7501104A,,,none
+3,46,tape 75011,7501103O,,,none
+3,47,"tape 75011, 938-1020 s",75011047,,,coda
+3,48,"tape 75011, 938-1020 s",7501103Z,,,none
+3,49,"tape 75011, 938-1020 s",75011044,,,none
+3,50,"tape 75011, 938-1020 s",75011042,,,coda

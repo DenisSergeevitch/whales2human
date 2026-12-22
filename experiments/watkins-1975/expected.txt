@@ -1,5 +1,7 @@
-tape 75011: 72 series, 26 of 4-12 clicks
-control tapes: 39 series, 30 of 4-12 clicks
+tape 75011: 72 series, 26 of 4-12 clicks and 1 longer and slow, 27 for the eye
+control tapes: 39 series, 30 of 4-12 clicks and 3 longer and slow, 33 for the eye
+tape 75011 backwards: 73 series, 27 of 4-12 clicks and 1 longer and slow, 28 for the eye
+88 for the eye in all, 88 entries reviewed, the same ones: True
 start_s clicks median_gap_ms quarter_ms half_ms peak/noise centre_kHz background_dB(0.5-2,2-5,5-10kHz)
   0.0   8    93   7.7   2.2   25  4.0  -79 -80 -78
   3.3   5   189  27.6  17.3    7  0.8  -79 -80 -76

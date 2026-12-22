@@ -38832,7 +38832,8 @@ Method and result: [theory page](../theories/current/coda-click-kinds.md), [rule
   python3 experiments/watkins-1975/two_kinds.py "$CUTS" measure; } | diff - experiments/watkins-1975/expected.txt
 ```
 
-The search takes a few minutes and only lists series of clicks. Deciding which of them are codas, and reading the click times stored in the script, was done by eye.
+The search takes a few minutes. It rebuilds the 88 series of the second pass (27 from tape 75011, 33 from control tapes, 28 from tape 75011 backwards) and stops with an error if they differ from [reviewed.csv](watkins-1975/reviewed.csv), which holds the verdict on every entry. Those verdicts, and the click times stored in the script, were made by eye. The finder of the first pass is described in the rule and not included.
+
 ## Last minute
 
 [Result](../theories/failed/last-minute.md) · [Plan](last-minute/plan.md) · [Expected output](last-minute/output.txt).

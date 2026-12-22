@@ -25,7 +25,7 @@ If the order were luck, three of each kind would alternate in 2 of 20 orders. Wi
 
 One agent found the pattern. A second agent of the same model recounted from the sound, told of the claim but not of the cuts or times. It wrote its [rule](../../experiments/watkins-1975/rule.md) first, changed the finder once after its first pass because it broke groups apart, and saved its answer before opening the first count. Both have the same eight codas, starts, click counts and kinds.
 
-- **Finding.** On coded pictures the recount found the five sharp codas, and none on 238 control cuts from two other tapes of that day. It found the three drawn-out codas only when it looked closer at that minute of tape, so they were not found blind.
+- **Finding.** On coded pictures the recount found the five sharp codas, and accepted none of 33 series from 238 control cuts of two other tapes of that day. Its first pass had accepted two short groups on control tapes, and the rule of the second pass was written after that was known. [Every verdict](../../experiments/watkins-1975/reviewed.csv) is listed. It found the three drawn-out codas only when it looked closer at that minute of tape, so they were not found blind.
 - **Archive staff**, working long before us, list seven of the eight as sperm whale codas, including all three drawn-out ones. The eighth is listed as sperm whale clicks.
 
 ## What could make two kinds

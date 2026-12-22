@@ -1,8 +1,10 @@
 """Eight codas on Watkins tape 75011: find low click series, then measure click length.
 
-two_kinds.py AUDIO_DIR search    series of low clicks on 238 cuts of tape 75011 and 238 control cuts
+two_kinds.py AUDIO_DIR search    series of low clicks on 238 cuts of tape 75011, forwards and backwards, and 238 control cuts,
+                                 checked against the entries of the second pass in reviewed.csv
 two_kinds.py AUDIO_DIR measure   click lengths, order, background and added noise for the eight codas
 """
+import csv
 import hashlib
 import itertools
 import sys
@@ -13,6 +15,7 @@ import soundfile as sf
 from scipy.signal import butter, hilbert, sosfiltfilt, welch
 
 AUDIO = Path(sys.argv[1])
+REVIEWED = Path(__file__).with_name("reviewed.csv")
 MANIFEST = dict(line.split()[::-1] for line in Path(__file__).with_name("cuts.sha1").read_text().splitlines())
 # Cut, its start after the first cut (s), clicks read by eye (s into the cut)
 CODAS = [
@@ -43,7 +46,7 @@ def envelope(x, rate, smooth):
 
 
 def series(x, rate):
-    """Runs of at least four clicks: 6 times the median, highest within 30 ms, split at long gaps."""
+    """Click times (s) of runs of at least four: 6 times the median, highest within 30 ms, split at long gaps."""
     e, r = envelope(x, rate, .002)
     w, found = int(.03 * r), []
     top = np.flatnonzero((e[1:-1] >= e[:-2]) & (e[1:-1] > e[2:]) & (e[1:-1] >= 6 * np.median(e))) + 1
@@ -55,7 +58,7 @@ def series(x, rate):
         gaps = np.diff(kept) / r
         breaks = np.flatnonzero((gaps > .45) | (gaps > 2.2 * np.median(gaps))) + 1
         if not len(breaks) and len(kept) == len(run):
-            found.append(kept)
+            found.append(np.array(kept) / r)
             return
         edges = [0, *breaks, len(kept)]
         for a, b in zip(edges, edges[1:]):
@@ -89,9 +92,26 @@ def centre(x, rate, t):
 
 
 def search():
-    for label, keep in (("tape 75011", True), ("control tapes", False)):
-        counts = [len(s) for name in sorted(MANIFEST) if name.startswith("75011") == keep for s in series(*read(name))]
-        print(f"{label}: {len(counts)} series, {sum(n <= 12 for n in counts)} of 4-12 clicks")
+    """Every series of 4-12 clicks, and every longer one with a middle gap of 65 ms or more, went to the eye."""
+    shown = set()
+    for label, target, step in (("tape 75011", True, 1), ("control tapes", False, 1), ("tape 75011 backwards", True, -1)):
+        short = slow = total = 0
+        for name in sorted(MANIFEST):
+            if name.startswith("75011") != target:
+                continue
+            x, rate = read(name)
+            for t in series(x[::step], rate):
+                few, wide = len(t) <= 12, np.median(np.diff(t)) >= .065
+                total, short, slow = total + 1, short + few, slow + (wide and not few)
+                if few or wide:
+                    shown.add((label, name[:-5], f"{t[0]:.3f}", str(len(t))))
+        print(f"{label}: {total} series, {short} of 4-12 clicks and {slow} longer and slow, {short + slow} for the eye")
+    with open(REVIEWED) as f:
+        seen = [r for r in csv.DictReader(f) if r["pass"] == "2"]
+    same = shown == {(r["set"], r["cut"], r["first_click_s"], r["clicks_found"]) for r in seen}
+    print(f"{len(shown)} for the eye in all, {len(seen)} entries reviewed, the same ones: {same}")
+    if not same:
+        raise SystemExit(1)
 
 
 def measure():

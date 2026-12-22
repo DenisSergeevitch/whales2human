@@ -1,4 +1,4 @@
-The two rules below are as saved before each pass. Added afterwards: this line, and the count of what the eye accepted, at the end.
+The two rules below are as saved before each pass. Added afterwards: this line, and the count of what the eye saw and accepted, at the end. The verdict on every entry of the three passes is in [reviewed.csv](reviewed.csv).
 
 # Rule, written before any sound of these cuts was looked at
 Known beforehand from the task: a claim of eight codas, the first six alternating between 5-8 ms and 10-36 ms clicks in 19 s. Not known: which cuts, which times. Catalogue notes not read.
@@ -18,7 +18,8 @@ Reason: the first finder cuts pieces from long trains and loses groups under pil
 Band 0.8-4.5 kHz, below most of the thin clicks. Envelope over 2 ms. Click = highest within 30 ms, at least 6 times the cut's median. Series = clicks at least 25% of the series' median peak, split where a gap is over 0.45 s or over 2.2 times the median gap of the series. At least 4 clicks. Coda candidate: 4-12 clicks. Longer = train. Every series of 4-12 clicks, and every longer one with median gap 65 ms or more, goes to a shuffled coded sheet; the eye says coda / part of train / other and may correct which clicks belong. Same on control and reversed. Kinds, durations and order as in RULE.md, on 2-20 kHz and also on 0.8-4.5 kHz.
 
 # What the eye accepted
-Pass 1, 94 coded groups: seven coda entries, six distinct cuts, four on tape 75011 and two on control tapes (75012070, 7501206W). The two controls were not accepted in pass 2.
-Pass 2, 88 coded series: ten entries, which are five codas on tape 75011, each seen forward and reversed. None on control tapes.
+"Reversed" always means the 238 cuts of tape 75011 played backwards. The control cuts were not reversed.
+Pass 1, 94 coded groups (37 from tape 75011, 27 from control tapes, 30 reversed), found by the first rule, which two_kinds.py does not repeat: seven coda entries, six distinct cuts, four on tape 75011 and two on control tapes (75012070, 7501206W). The two controls were not accepted in pass 2, whose rule was written after they were known.
+Pass 2, 88 coded series. Tape 75011 gives 26 of 4-12 clicks and 1 longer and slow, the control tapes 30 and 3, tape 75011 backwards 27 and 1. `two_kinds.py search` rebuilds all 88 and compares them with reviewed.csv. Accepted: ten entries, which are five codas on tape 75011, each seen forward and reversed. None on control tapes.
 Pass 3, 51 coded cuts, 23 of them chosen from 938-1020 s: the same five and the three slow drawn-out groups. That choice was not blind.
-Reversed sound returns the same groups mirrored, so it tests click shape and not the count.
+Reversed sound returns the same five codas mirrored, so it tests click shape and not the count.
