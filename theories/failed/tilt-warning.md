@@ -2,7 +2,7 @@
 
 [T01](../current/dive-intention.md) · @ZabelinK with OpenAI Codex · exploratory · [Plan](../../experiments/tilt-warning-plan.md) · [Replay](../../experiments/README.md#tilt-warnings)
 
-**Retire this warning rule.** Only two of 86 alerts were followed within ten seconds of issue by two consecutive one-second readings at least three metres deeper on the companion's tag. Smaller or briefer movements did not count. Both hits were on adjacent dates. After recalibration, a pressure cue gave a larger gain on the same baseline. Yet on **eight of twelve** known joint deep departures both tags showed an earlier tilt before either crossed 10 m, even allowing a second of clock error. A signal triggered at that crossing would be too late to start those measured tilts.
+**Retire this warning rule.** Only two of 86 alerts were followed within ten seconds of issue by two consecutive one-second readings at least three metres deeper on the companion's tag. Smaller or briefer movements did not count. Both hits were on adjacent dates. After recalibration, a pressure cue gave a larger gain on the same baseline. Separately, on **eight of twelve** known joint deep departures both tags showed an earlier tilt before either crossed 10 m, even allowing a second of clock error. An ordinary dive can begin with a downward turn before the animal reaches 10 m. Under the stated timing assumptions the eight pairs rule out a signal at that crossing as the trigger for those earlier tilts. They do not establish coordination.
 
 ## Why ask?
 
@@ -58,6 +58,6 @@ Separately reconstruct #1546's 12 joint deep departures. They do not have to pas
 | All offsets through ±1 s, 15–25° | 8/12 | 8/12 |
 | All offsets through ±3 s, 15–25° | 6/12 | 4/12 |
 
-The planned grid and a later [continuous check](../../experiments/tilt-warning-bounds.md) agree. The latter includes any fractional second phase, relative drift up to 10 parts per million and either tilt threshold anywhere from 15° to 25°. Dropping both 090 and 091 leaves three of five confirmed at ±1 s and one of five at ±3 s. The measurements can include unrelated early dips and tag motion. Nothing here identifies when an animal decided to dive.
+The planned grid and a later [continuous check](../../experiments/tilt-warning-bounds.md) agree. The latter includes any fractional second phase, relative drift up to 10 parts per million and either tilt threshold anywhere from 15° to 25°. Dropping both 090 and 091 leaves three of five confirmed at ±1 s and one of five at ±3 s. These twelve pairs were selected for joint departures. They do not tell us how unusual early tilting is on independent dives. The measurements can include unrelated early dips and tag motion. Nothing here identifies when an animal decided to dive.
 
 Seek independent encounters with two known wearers and continuous localized acoustics, including unsuccessful preparations. A useful cue should precede movement already visible on the companion and improve forecasts beyond pressure, both animals' histories and plausible clock shifts. A later cue might change the continuation of an already started movement. That question remains open.
