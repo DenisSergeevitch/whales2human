@@ -25,7 +25,7 @@ follow-up. Please omit exact locations, identities, private correspondence and
 outcome counts by cue. What attribution, retention and aggregate reporting
 terms would apply?
 
-This is a draft request. No contact or field intervention has taken place.
+This draft has not been sent. Check the [archive request register](https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-7963041122) for requests already reported by other contributors before proposing another.
 
 ## Which records could help?
 
@@ -58,6 +58,11 @@ The script reports overlapping reasons without printing keys. Only rows with
 all yes qualify for further review. This conservative screen covers feasibility,
 not evidence of an effect. The steward checks recording coverage independently
 of observed response. Keep previously inspected groups out of confirmation.
+
+Passing this screen leaves the groups unreserved. The [synthetic reservation
+pilot](../../tools/blinded-pilot.md) shows how a steward can detect competing
+requests before releasing outcomes. Keep this feasibility table and the
+mapping to recording keys private.
 
 ## Candidate test for new encounters
 

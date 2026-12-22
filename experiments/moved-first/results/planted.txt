@@ -1,0 +1,5 @@
+wearer codas credited to two wearers 109 rows
+starts 125
+M1 turning 0%: +0.0 points, found 0.03 | 20%: +5.3 points, found 0.38 | 40%: +9.4 points, found 0.85 | 60%: +15.0 points, found 1.00
+M2 effort 0%: +0.6 points, found 0.03 | 20%: +2.7 points, found 0.08 | 40%: +6.0 points, found 0.48 | 60%: +7.2 points, found 0.63
+M3 depth 0%: +1.4 points, found 0.02 | 20%: +2.5 points, found 0.13 | 40%: +3.8 points, found 0.20 | 60%: +5.2 points, found 0.33

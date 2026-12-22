@@ -9,3 +9,7 @@ On T-1056’s original split, every one of those 8,192 primary choices retains p
 The [separate stress test](../../experiments/remote-reply-gap/split-results.md#smallest-stress-failures) keeps all 13 and varies the other 12 candidates. It gives 695 losses on T-1056’s split and 3,128 on conservative blocks among 4,096 choices. All 695 are shared. Giving each fold equal weight leaves both families positive on both splits.
 
 The original study’s verdict stands. These are reused [S62R recordings](../../SOURCES.md#s62r-remote-codas). [Matched controls](../../experiments/remote-reply-blind/README.md) failed to establish the disputed boundaries. Seek independent source and boundary judgments before treating any additions as real starts.
+
+## Does every shared stress loss require ID 19?
+
+That prediction failed in a [follow-up with one joint group omitted](../../experiments/remote-reply-gap/priority.md). Without ID 19, sixteen choices lose on both splits when ID 8 is absent and one when ID 6 is absent. All 17 treat ID 21 as a start. The original stress test kept all 13 joint groups, including 6 and 8, so its result stands. Review the possible continuations at 17.514 and 21.342 s in CETI23-223 together. The extra combinations were tried on the same recordings.
