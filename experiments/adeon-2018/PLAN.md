@@ -61,3 +61,17 @@ Each site and the result without the heaviest station-day are reported whatever 
 
 The author of #1254 used the same site in later years, so this is another season and not another population. Whales in different recordings may be the same animals.
 The tracker was developed on 5-minute recordings and is used here on 19-minute ones. I will report the number of tracks before the scores.
+
+## Outcome, 2026-12-22
+
+Added after the score. Everything above is as frozen in commit 694131c3.
+
+| Deployment | On the ellipsoid | Echo-delay error | Vertical estimates differ by | Recordings with whales, trains | Enters |
+| --- | --- | --- | --- | --- | --- |
+| BLE AMAR508 | 97.1% | 25 ms | 2.2 degrees | 282, 2,466 | yes |
+| WIL AMAR379 | 94.7% | 25 ms | 0.9 degrees | 42, 136 | yes, but no forecast |
+| SAV AMAR505 | 88.4% | 99 ms | 18.0 degrees | 2, 16 | no |
+
+A and B: no verdict, 7 and 6 station-days. C: not passed. [Result and weak points](../../theories/current/adeon-2018-neighbours.md).
+
+Changes after the freeze: `check.py` was added before any test track existed. The number of workers became a setting. `breakdown.py` was written after the score and changes no result.
