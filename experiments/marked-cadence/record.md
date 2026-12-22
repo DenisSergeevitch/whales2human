@@ -86,3 +86,26 @@ Diagnostic at `970caf72adab07a039ae58afc0397ebc789ec121`: motion
 Primary case CSV unchanged byte for byte. Commit this entry before
 running the later panel. No threshold or forecast will be selected
 from those outcomes.
+
+## Later evaluation at `605b2e5af62e40c32517a4d13e3470dac585c8da`
+
+115 opportunities, 72 on beat, 6 mixed dates. MSE .207759472 →
+.210205387, **−1.177%**. Motion .200390564, motion plus step
+.202113644. Earlier outcome +.006385653 vs actual −.002445915.
+868 of 999 cyclic shifts did at least as well. **Retire**. The second
+implementation matched all 714 opportunities and scores. Removing all
+marks and sensor samples after decision did not change any of them.
+The unchanged parent on its different later panel gave 67/126 marked,
+.150237919 → .150059241. No further fitting or threshold changes.
+
+### Post hoc questions after seeing both panels
+
+Two fixed-fit sensitivities improve on later dates despite losing on
+development. Under the 20 ms screen a single remaining 133a forecast,
+line 3716, decides the sign. Greedy disjoint triples improve at all
+six leave-one-later-date-out comparisons. Check **all** maximum-size
+row-disjoint selections on the same frozen forecasts, retaining each
+date's sample size. Compute the minimum, maximum and mean over those
+selections. The extremes see outcomes and cannot be deployed. Check
+the arithmetic independently. This is a selection audit, not a new
+forecast or a way to rescue the result.
