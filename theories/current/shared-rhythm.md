@@ -84,6 +84,8 @@ restarts each exceeded local timing controls by less than three
 percentage points. A common beat predicted both returns with 925 ms
 error vs 899 ms for a shared period with separate starting times.
 
+The [gap-magnitude forecast](../failed/gap-size-checks.md) ([#1270](https://github.com/DenisSergeevitch/whales2human/pull/1270)) tested a different endpoint: the unsigned change in the returning role’s first gap. The other role’s cue raised error on the original and expanded development panels and on a small separate encounter. This retires the fixed 25% update, not the broader joint-switch question.
+
 ## Does the cue predict reply tempo?
 
 At the marked reply start, adding the cue's tempo reduced error
