@@ -4,7 +4,6 @@ from csv import DictReader
 from fractions import Fraction as F
 from hashlib import sha256
 from itertools import pairwise
-from math import prod
 from pathlib import Path
 import random
 from statistics import mean, stdev
@@ -89,8 +88,9 @@ def moments(own, rivals, length):
 def expected(rows, padding):
     """Return the cut and full-circle quantities plus closure diagnostics."""
     cut, ring, closure = [0]*10, [0]*4, [0]*4
+    fixed = [0]*4
     if len(rows) == 1:
-        return cut, ring, closure
+        return cut, ring, closure, fixed
     length = rows[-1][0]-rows[0][0]+padding
     times = defaultdict(list)
     for t, role in rows:
@@ -109,6 +109,11 @@ def expected(rows, padding):
             terminal += (d*(1-survival)-lag)/length
             v, m1, m2 = lookup[min(d, F(30))]
             same = v if d <= 30 else 0
+            if j < len(own)-1 and d <= 30:
+                fixed[0] += v
+                fixed[1] += d*v
+                fixed[2] += 1-v
+                fixed[3] += m1
             ring[0] += same
             ring[1] += same*d
             ring[2] += 1-v
@@ -124,7 +129,15 @@ def expected(rows, padding):
                     closure[2+i] += mass*(1-d/length)
     assert all_lags == length and seam_probability == 1 and terminal == len(cyclic)-1
     assert min(cut) >= 0 and sum(cut[::2]) <= len(rows)-1
-    return cut, ring, closure
+    if padding == 30:
+        # Only roles spanning the entire bout can close at the cap.
+        spanning = sum(ts[0] == rows[0][0] and ts[-1] == rows[-1][0]
+                       for ts in times.values())
+        assert closure[0]+closure[2] == spanning*(1-30/length)
+        assert closure[1] == 30*closure[0]
+    elif padding > 30:
+        assert not any(closure)
+    return cut, ring, closure, fixed
 
 
 def combine(items):
@@ -221,13 +234,19 @@ def main(root):
           sum(len(rows)-1 for k, rows in bouts)-sum(counts[::2]))
     print('bouts with both classes', sum(v[0]>0 and sum(v[2::2])>0 for v in data))
     report('observed', data)
-    for pad in PAD:
+    for pad in (*PAD, F('29.9999'), F('30.0001')):
         before = [expected(rows, pad) for key, rows in bouts]
-        cut, ring, closure = zip(*before)
+        cut, ring, closure, fixed = zip(*before)
         report('cut, padding '+str(pad), cut)
         print('wrapped counts and lags, ratio', fmt(combine(ring)), fmt([ratio(combine(ring))]))
         print('cut surviving closures, same and preempted', fmt(combine(closure)))
-        for key in ['no ties', 'multiple roles']+dates:
+        no_closure = [[x-y for x, y in zip(v[:4], extra)] for v, extra in zip(cut, closure)]
+        print('without closure and anchored, near counts and lags, ratio')
+        for variant in (no_closure, fixed):
+            total = combine(variant)
+            print(fmt(total), fmt([ratio(total)]))
+        differences = []
+        for key in ['no ties', 'multiple roles']+(dates if pad in PAD else []):
             if key == 'no ties':
                 use = [i for i in range(len(data)) if i not in tied]
             elif key == 'multiple roles':
@@ -237,7 +256,18 @@ def main(root):
             pairs = []
             for near in (False, True):
                 pairs += [ratio(four(combine(v[i] for i in use), near)) for v in (data, cut)]
-            print('subset or omitted day', key, 'all and near, observed vs cut', fmt(pairs))
+            if key == 'no ties':
+                for i in use:
+                    assert sum(data[i][:4:2]) == sum(fixed[i][::2])
+            pairs += [ratio(combine(v[i] for i in use)) for v in (no_closure, fixed)]
+            if key in dates:
+                differences.append([pairs[2]-r for r in pairs[3:]])
+            print('subset or omitted day', key,
+                  'all and near, observed vs cut, then near without closure and anchored',
+                  fmt(pairs))
+        if differences:
+            print('near, date omission residual ranges, cut, no closure, anchored',
+                  fmt(z for col in zip(*differences) for z in (min(col), max(col))))
         if pad == 4:
             random_check(bouts, combine(cut))
 
