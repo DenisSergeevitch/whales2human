@@ -20,7 +20,7 @@ def load(module, pin):
 
 
 h = load('graph', '6c6d012fda4ed3acdacfec236f0859ed3222289b3cc92818d6496ab52cf6d378')
-f = load('field', 'a5a2350d7f552389ba8147ab58f54a4e67a2b30498ddf8a06792fc9567cc6a1f')
+f = load('field', 'bcf7621bca4a55205c8d9caee1af1fa4c0060a92a3f4e215e1322529defe391a')
 
 
 def points(g, dimensions):
@@ -44,6 +44,8 @@ class Boxes:
         return bits
 
     def covers(self, point):
+        if not self.near(point,1):
+            return False
         bits = self.near(point)
         if not bits:
             return False
@@ -86,6 +88,10 @@ def test():
     assert cube.covers((0,0,0)) and not cube.covers((0,0,F(1001,1000)))
     assert not Boxes([[(0,),(F(2001,1000),)]]).covers((1,))
     assert not Boxes([]).covers((0,))
+    assert compatible([F(70,100),F(20,100),F(20,100)])
+    assert compatible([F(35,100),F(55,100),F(20,100)])
+    assert compatible([F(35,100),F(35,100),F(40,100)])
+    assert not compatible([F(1,100),F(1,100),F(1,100)])
     print("Coverage checks passed")
 
 
@@ -103,11 +109,73 @@ def result(accepted, rivals, block, target):
             any(not rivals.near(p,1) for p in block))
 
 
+def compatible(g):
+    """Can this recorded four be H with one interior mark missing?"""
+    x,y,z = map(F,g)
+    m = F(1,100)
+    for gaps in ((x/2,x/2,y,z), (x,y-m,m,z), (x,y,z/2,z/2)):
+        if min(gaps)>=m and f.shape(gaps):
+            return True
+    return False
+
+
+def tradeoff(kept, panel):
+    """Post hoc. Require zero false alarms on all older rivals."""
+    dims = (0,1,2)
+    for omit_ec2 in (False,True):
+        later = [c.g for c in panel.values()
+                 if not (omit_ec2 and c.when.isoformat()=='2016-04-12')]
+        fours = [g for g in later if len(g)==3]
+        other = [g for g in later if len(g)==4 and not f.shape(g)]
+        assert len(fours)//20==1
+        # One box per recorded four, even when coordinates repeat.
+        centers = [next(iter(points(g,dims))) for g in fours]
+        conflicts = [sum(1<<j for j,p in enumerate(centers)
+                         if any(all(abs(a-b)<=2 for a,b in zip(p,q)) for q in block))
+                     for block in kept]
+        exposed = h.union(conflicts)
+        only = [conflicts.count(1<<j) for j in range(len(fours))]
+        best = max(only)
+        count = conflicts.count(0)+best
+        # Try all later four permissions attaining the upper bound.
+        witnesses = []
+        for j,k in enumerate(only):
+            if k!=best:
+                continue
+            accepted = Boxes(block for block,mask in zip(kept,conflicts)
+                             if not mask & ~(1<<j))
+            errors = sum(any(accepted.near(p) for p in points(g,dims)) for g in other)
+            if errors*20<=len(other):
+                witnesses.append(errors)
+        assert witnesses
+        print("Omit EC2",omit_ec2,"four edges, touched, most unique, retained, other errors",
+              sum(m.bit_count() for m in conflicts),len(kept)-conflicts.count(0),
+              best,count,min(witnesses))
+        n,e = len(fours),exposed.bit_count()
+        can = sum(compatible(fours[j]) for j in h.bits(exposed))
+        total = sum(map(compatible,fours))
+        # Split the last observed gap in half, even at adverse times.
+        def last(g):
+            (x,y), = points(g,(0,1))
+            span = sum(map(F,g))-F(1,50)
+            shortest = min(x-1,y-x-2,(199-y)/2)
+            return (span*shortest>=2 and 2*x+y>203 and 3*y-2*x>205
+                    and 12*(y-1)>=1400)
+        stable = sum(last(fours[j]) for j in h.bits(exposed))
+        print("All compatible, remaining false alarms and total",total,e-can,n-total)
+        print("Robust equal final split among exposed, others",stable,sum(map(last,fours))-stable)
+        need = next(k for k in range(e+1) if n>k and (e-k)*20<=n-k)
+        print("Recorded fours, exposed, H compatible among exposed, removals needed",
+              n,e,can,need)
+
+
 def compare(library, panel, dimensions, expected):
     rivals = Boxes(points(g,dimensions) for g in library if not f.shape(g))
     positives = [points(g,dimensions) for g in library if f.shape(g)]
     kept = [block for block in positives if not any(rivals.near(p) for p in block)]
     assert len(kept)==expected
+    if dimensions==(0,1,2):
+        tradeoff(kept,panel)
     accepted = Boxes(kept)
     print("Dimensions",dimensions,"older H retained",len(kept))
     table = defaultdict(list)

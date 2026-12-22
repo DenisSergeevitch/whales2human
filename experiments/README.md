@@ -38003,3 +38003,22 @@ placements. Long means at least 27. Totals labeled span restrict to
 whole minutes between the first and last retained starts, independently
 of the baseline subset. A missing baseline group has no eligible rows.
 
+## One missing interior click
+
+[T02 report](../theories/failed/missing-mark.md) · [original plan](missing-mark-plan.md) · [field checks](missing-mark-checks.md) · [older catalogue](missing-mark-caps.md) · [later-date test](missing-mark-transfer.md)
+
+Python 3.11+ with its standard library. Put Sharma et al. [S01](../SOURCES.md#s01-dominica-dialogues) `DominicaCodas.csv` and `sperm-whale-dialogues.csv` from [revision 7228c8e](https://github.com/Project-CETI/sw-combinatoriality/tree/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data) in `data/S01/`. The latter is for the recording-label sensitivity only. Put Diamant et al. [S82R](../SOURCES.md#s82r-recording-identifiers) [Results.xlsx](https://github.com/Project-CETI/Database-for-ship-noise/blob/3c0fe9dc49c08c315995ae92e4de9045e07f2b82/Results.xlsx) in `data/S82R/`. DSWP collection and annotation, Project CETI releases. Respect the original terms. Separate redistribution rights for these inputs are unclear. No source rows are included. The scripts verify the catalogue, dialogues and workbook against the SHA-256 values in the source ledger before use. Only the required worksheet and shared strings are parsed, without spreadsheet execution.
+
+From the repository root run each command below. Omitting all arguments after a script name runs its small checks alone.
+
+```sh
+python3 -I -B experiments/missing_mark_field.py data --stress --split
+python3 -I -B experiments/missing_mark_graph.py data/S01/DominicaCodas.csv --omit-dates
+python3 -I -B experiments/missing_mark_frontier.py data/S01/DominicaCodas.csv
+python3 -I -B experiments/missing_mark_limit.py data/S01/DominicaCodas.csv
+python3 -I -B experiments/missing_mark_caps.py data/S01/DominicaCodas.csv
+python3 -I -B experiments/missing_mark_clock.py data/S01/DominicaCodas.csv
+python3 -I -B experiments/missing_mark_transfer.py data
+```
+
+Expect 221 matched H, +2.0324 points, 194 nominal and nine guaranteed under timing uncertainty. On 1,741 older H the best balanced accuracy at .005 is .815123 against 1,522 rivals. The 5% pooled and separate caps permit 593 and 399 H respectively. The unrelated auxiliary number gives 806.60 expected fitted hits with the specified 76 permissions. Keeping duration at ±20 ms and fractions at ±.005 gives 1,015 older guarantees with zero older false alarms. Accepting just their boxes guarantees 10/670 later H and exposes 19/28 later fours.

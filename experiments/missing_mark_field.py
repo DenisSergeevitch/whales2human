@@ -572,6 +572,9 @@ def posthoc(lib, rows):
     print('H, nominal, robust, robust by erased mark 2 3 4',
           len(nominal),sum(nominal.values()),sum(robust.values()),
           *map(sum,zip(*views_ok.values())))
+    for flag in '01':
+        group = [robust[i] for i in robust if rows[i].flag==flag]
+        print('robust H by flag, successes and total',flag,sum(group),len(group))
     show('robust URN0 URN1 gap',comparison(cells,robust))
 
     def fixed(m):
