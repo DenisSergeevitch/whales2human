@@ -6,7 +6,6 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 
 | Track | What a new contributor could bring |
 | --- | --- |
-| [T-1160 · Opening distributions](tempo-distribution.md) | Compare switching and heavy-tailed drift on new dates with noise and missed events independently assessed. |
 | [T-525 · Sustained roll](side-roll.md) | New paired recordings with both opening rhythms and enough banks from near level. |
 | [T-528 Rapid repeats](doublets.md) | New paired deployments with enough prior clusters on each date. |
 | [T-667 · Long pauses and speaker credits](long-gap-support.md) | Localize both callers around a 4–8 s gap. None of the ten cases from [#551](https://github.com/DenisSergeevitch/whales2human/pull/551) has reciprocal wearer credits on two tags. |
@@ -111,6 +110,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-534 · Switch transfer](switch-transfer.md) | Resolve ambiguous links before scoring switches on independent paired dates. |
 | [T02 · Paired tempo](paired-pull.md) | Separate the other opening from a wearer-only rule on synchronized tags with localized callers. |
 | [T-540 · Next opening order](coda-order.md) | Test the previous order beyond recent pace and repetition on new dates with independent caller assignments. |
+| [T-1160 · Opening distributions](tempo-distribution.md) | Compare switching and heavy-tailed drift on new dates with noise and missed events independently assessed. |
 | [T-546 · Variety in four calls](variety-next.md) | Only four changes, all fixed under the timing control. Seek recordings in which the control can move the cue on actual changes. |
 | [T-547 · Within-dive buzz timing](buzz-within.md) | The planned forecast lost to B alone on four pairs. Test the alternative update with measured arrivals on new pairs hunting in the same layer. |
 | [T-549 · Search time and pitch](search-pitch.md) | Test sustained level posture on new paired tags with measured arrivals. B’s history beat the click adjustment on all three deployments. |
