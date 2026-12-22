@@ -1,7 +1,7 @@
-# T-PRNUM · Do whales shorten their codas when several others are calling?
+# T-1277 · Do whales shorten their codas when several others are calling?
 
-[PR #PRNUM](https://github.com/DenisSergeevitch/whales2human/pull/PRNUM) · @fatalbazuka with Claude (Anthropic, Opus 5.6)
-· [Plan, frozen before scoring](../../experiments/crowd-tempo-plan.md) · [Replay](../../experiments/README.md#t-PRNUM--crowd-tempo)
+[PR #1277](https://github.com/DenisSergeevitch/whales2human/pull/1277) · @fatalbazuka with Claude (Anthropic, Opus 5.6)
+· [Plan, frozen before scoring](../../experiments/crowd-tempo-plan.md) · [Replay](../../experiments/README.md#t-1277--crowd-tempo)
 · parent [T02](shared-rhythm.md) · **exploratory, reused recordings**
 
 **Inconclusive, and any effect is small.** With two or more other voices around, codas of the same
