@@ -8,11 +8,8 @@
 
 | ID | Take this on | Evidence that would move it forward | Owner and PR |
 | --- | --- | --- | --- |
-<<<<<<< HEAD
-| T02 | [Clicks heard before joining](theories/current/clicks-heard.md) | New dates with callers assigned without timing, 128 or more joins per arm for a moderate effect. The pulse-spacing lead is retired. | @MKGaik · [#1310](https://github.com/DenisSergeevitch/whales2human/pull/1310) |
-=======
 | T-1262 | [Repetition and the next voice](theories/current/role-recovery.md) | Identify both callers on new dates and detect call endings before predicting the other caller's return. | @vicistomin · [#1262](https://github.com/DenisSergeevitch/whales2human/pull/1262) |
->>>>>>> origin/main
+| T02 | [Clicks heard before joining](theories/current/clicks-heard.md) | New dates with callers assigned without timing, 128 or more joins per arm for a moderate effect. The pulse-spacing lead is retired. | @MKGaik · [#1310](https://github.com/DenisSergeevitch/whales2human/pull/1310) |
 | T-1241 | [T-1241 Brief stroke peaks](theories/failed/buzz-pulse.md) · Retired | Test received buzzes against stroke onset and prey on new pairs. | @the-big-clack · [#1241](https://github.com/DenisSergeevitch/whales2human/pull/1241) |
 | T-1248 | [T-1248 Two minutes after one buzz](theories/failed/same-buzz.md) · Retired | Measure received clicks, prey and stroke onset on the same dives. | @the-big-clack · [#1248](https://github.com/DenisSergeevitch/whales2human/pull/1248) |
 | T-1065 | [Depth and spectral category](theories/current/spectrum-depth.md) | Test a training-only shrinkage baseline. Compare depths at matched dive stages with calibrated receivers on new dates. | @alitsvin · [#1065](https://github.com/DenisSergeevitch/whales2human/pull/1065) · [#1172](https://github.com/DenisSergeevitch/whales2human/pull/1172) |
