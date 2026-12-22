@@ -9,6 +9,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-1388 · The last gap of a call](last-gap.md) | Slow endings are loosely tied to the opening in two seas. Separately, in Dominica calls without a slow ending the last gap stays alike within one caller for seconds. Find slow endings with known callers. |
 | [T-1374 · An inner clock in calls](inner-clock.md) | No clock. Long even calls hold one speed, and a slow last gap in the Pacific is only weakly tied to the opening. Test what sets that last gap. |
 | [T-1339 · Call length and depth](pressure-tempo.md) | No common effect: +.025 per tenfold pressure, 95% −.079 to +.130. Test `1+1+3` below 5 m on new tags. |
+| [T-1461 · Coda duration on opposite dive legs](matched-dive-tempo.md) | Seven matched pairs in one dive. Seek new tags with annotated `1+1+3` on both legs at overlapping depths. |
 | [T-1376 · Does the last dive count more?](dive-memory.md) | On 43 single-tag dates neighbouring dives are alike in depth and in the silence before them, not clearly in length. Do not shuffle a whale's dives freely in companion tests. |
 | [T02 · Both roles' pauses](role-clocks.md) | The gain fell from .002462 on 521 starts to .000075 after refitting on 344 with earlier controls. Test on localized pairs with a decision before the next start. |
 | [T03 · W01 from both ends](w01-both-ends.md) | Blind annotators to time direction on new recordings and test which way the gain follows. |

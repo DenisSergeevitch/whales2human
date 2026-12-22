@@ -102,13 +102,19 @@ def check(table, folder, out):
             by_dive[dive][leg].append(loc)
         used = set()
         selected = defaultdict(list)
+        raw = {loc: row for loc, _, row in rows}
         for d, u in stored["pairs"]:
             a, b = cases[d], cases[u]
             if (d in used or u in used or a[0] != b[0] or a[1] != "descent" or
                     b[1] != "ascent" or not has_edge(a, b, True)):
                 raise ValueError(f"Invalid pair for {tag}")
             used.update((d, u))
-            selected[a[0]].append(math.log(b[4] / a[4]))
+            down_span, up_span = (sum(float(raw[loc][f"ICI{k}"]) for k in range(1, 5))
+                                  for loc in (d, u))
+            if not (math.isclose(down_span, a[4], abs_tol=1e-12) and
+                    math.isclose(up_span, b[4], abs_tol=1e-12)):
+                raise ValueError(f"Click intervals do not sum to duration for {tag}")
+            selected[a[0]].append(math.log(up_span / down_span))
         counts = Counter()
         counts["leg_dives"] = len(by_dive)
         for dive, group in by_dive.items():
