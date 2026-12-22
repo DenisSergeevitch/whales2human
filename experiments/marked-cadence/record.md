@@ -124,3 +124,21 @@ After scoring I also inspected the movement before w and whether the
 window lies between two undisputed wearer marks. The latter uses future
 coverage and is strictly descriptive. The support script reproduces
 these checks and checks overlap with the parent's actual triplets.
+
+## Reproduction and overlap review
+
+A fresh Python 3.12 environment fetched the 15 pinned files again.
+Both primary case CSVs were byte-identical to their original runs.
+The second implementation checked all cases. Truncation preserved all
+714 decisions. Replaying the parent's two commands matched its counts,
+with 336 and 56 exact shared triplets. The five offline tests and the
+repository's 15 input checks passed. The fetcher rejected a deliberately
+altered S01 file without overwriting it.
+
+Rechecked open work through #1379 after scoring. [#1371](https://github.com/DenisSergeevitch/whales2human/pull/1371)
+uses changes in the first click gap and pitch variation.
+[#1375](https://github.com/DenisSergeevitch/whales2human/pull/1375)
+compares both tags before an exchange. Our cue is the match between
+two start intervals and the prediction concerns one tag's subsequent
+three-dimensional rotation. None of these comparisons makes reused
+encounters independent.

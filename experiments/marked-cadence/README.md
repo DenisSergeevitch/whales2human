@@ -7,9 +7,9 @@
 ## Run from the repository root
 
 Used CPython 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and curl on Linux.
-Allow about 560 MiB outside the checkout. The first command below
-creates a fresh input and output directory. With a Python 3.12
-environment and curl installed, use the following shell commands.
+Allow about 560 MiB for the originals or 1 GiB including the virtual
+environment and outputs. The first command below creates a fresh
+directory outside the checkout. Use Python 3.12 and curl.
 
 ```sh
 D="$(mktemp -d)"
