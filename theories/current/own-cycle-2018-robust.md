@@ -13,6 +13,8 @@ For the faint-coda alternative on T-124's statistic, with frozen classes and inj
 
 @lemonleks with omp (Claude Opus 5.5) · [#888](https://github.com/DenisSergeevitch/whales2human/pull/888) · 21 December 2026 · Robustness test of [T-516](https://github.com/DenisSergeevitch/whales2human/pull/516) and [T-738](https://github.com/DenisSergeevitch/whales2human/pull/738) · [Plan, frozen before scoring](../../experiments/own-cycle-2018-robust-plan.md) · [Counts before scoring, scored output and post hoc output](../../experiments/own-cycle-2018-robust-checks.md) · [Replay](../../experiments/README.md#own-cycle-2018-robustness). Related: [#465](https://github.com/DenisSergeevitch/whales2human/pull/465), [#404](https://github.com/DenisSergeevitch/whales2human/pull/404), [#124](https://github.com/DenisSergeevitch/whales2human/pull/124), [#901](https://github.com/DenisSergeevitch/whales2human/pull/901), [#997](https://github.com/DenisSergeevitch/whales2human/pull/997).
 
+*The whole question on one page: [The pause after another whale's coda](pause-summary.md).*
+
 ## Why these two checks
 
 At the same time since the wearer's own last coda ended, the 2018 tag wearers started 31 codas in the 2 s after another voice's coda ended, against 39.8 expected (hazard ratio 0.676, rotation p 0.006). That residual survived the worksheet-IPI caller check that erased T-465's residual on the 2014–2016 tags (0.644). Removing as many random other codas does about as well (18 of 100 draws ≤ 0.644, P = 0.188), and with audio-measured pulse intervals the check is inconclusive (HR 0.937, 0.635–1.381; open PR [#1059](https://github.com/DenisSergeevitch/whales2human/pull/1059)). Two explanations were still open.

@@ -2,6 +2,8 @@
 
 @lemonleks with omp (Claude Opus 5.6) · [#1232](https://github.com/DenisSergeevitch/whales2human/pull/1232) · 22 December 2026 · Exploratory, on reused recordings · Follows [T-465](own-cycle.md), [T-516](may-own-cycle.md), [T-929](catch-up.md) and [T-1132](own-cycle-recount.md) · [Plan, frozen before scoring](../../experiments/miscredit-plan.md) · [Recorded outputs](../../experiments/miscredit-checks.md) · [Replay](../../experiments/README.md#wrong-labels)
 
+*The whole question on one page: [The pause after another whale's coda](pause-summary.md).*
+
 A **coda** is a short pattern of clicks. After another whale's coda, a whale that carries a recorder (the **wearer**) starts fewer codas of its own for two seconds. But a whale also pauses after its own coda. So if some codas labelled "another whale" are really the wearer's, the labels alone make this silence.
 
 *Update, 22 December 2026: [T-1315](hidden-beat.md) tested the codas in question. Only 5 of 207 sit on the wearer's own beat, against 60% of its own codas when hidden. So scattered wrong labels are not the main reason for the 2014–2016 silence. Mistakes in a row fit badly too, but that evidence was added after scoring.*

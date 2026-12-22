@@ -1,0 +1,41 @@
+$ end_together.py S06 --plan
+73 whole dives, 12 pairs begun within 60 s on 4 dates, 16 within 5 min
+  sw14_119a: 9 dives of 47 min, spread 7.0
+  sw14_119b: 8 dives of 55 min, spread 9.1
+  sw15_061b: 7 dives of 48 min, spread 2.7
+  sw15_061c: 6 dives of 45 min, spread 1.5
+  sw15_078a: 8 dives of 48 min, spread 11.5
+  sw15_078b: 3 dives of 46 min, spread 23.2
+  sw15_078c: 2 dives of 47 min, spread 2.0
+  sw15_090a: 7 dives of 53 min, spread 4.3
+  sw15_090b: 7 dives of 47 min, spread 7.6
+  sw15_091a: 9 dives of 41 min, spread 7.0
+  sw15_091b: 7 dives of 52 min, spread 3.8
+  if the ends lie 0% nearer than by chance: found in 4%
+  if the ends lie 25% nearer than by chance: found in 22%
+  if the ends lie 50% nearer than by chance: found in 75%
+  if the ends lie 75% nearer than by chance: found in 100%
+
+$ end_together.py S06
+back at the surface: median 4.9 min apart, own dive times in another order 6.0, p 0.2216  -> not shown
+turn for the surface: median 5.3 min apart, own dive times in another order 6.8, p 0.2274
+
+$ checks.py S06
+  as planned                           12 pairs, median  4.9 min apart, by chance  6.0, as near p 0.2205, as far p 0.7805
+  turn at 70% of the depth             12 pairs, median  4.0 min apart, by chance  6.1, as near p 0.1115, as far p 0.8895
+  turn at 90% of the depth             12 pairs, median  7.0 min apart, by chance  9.0, as near p 0.2320, as far p 0.7685
+  begun within 5 min                   16 pairs, median  3.8 min apart, by chance  6.7, as near p 0.0285, as far p 0.9720
+  without sw14_119                     11 pairs, median  5.4 min apart, by chance  5.8, as near p 0.4095, as far p 0.5950
+  without sw15_061                      8 pairs, median  7.2 min apart, by chance  9.0, as near p 0.1850, as far p 0.8155
+  without sw15_090                      8 pairs, median  3.7 min apart, by chance  6.0, as near p 0.0485, as far p 0.9520
+  without sw15_091                      9 pairs, median  3.1 min apart, by chance  4.3, as near p 0.2440, as far p 0.7585
+  a trend over the day taken out       12 pairs, median  5.4 min apart, by chance  5.9, as near p 0.4025, as far p 0.5980
+  dive times of the two whales, own mean taken out: r +0.42, p 0.1228
+  ends within 1 min in 3, 2 min 4, 5 min 6, 10 min 10 of 12
+  by date, median minutes apart: sw14_119 1.8 (1), sw15_061 1.9 (4), sw15_090 7.5 (4), sw15_091 8.4 (3)
+
+$ recount.py S06
+73 dives, 12 pairs, median 4.9 min apart, by chance 6.0, as near in 877 of 4000
+
+$ table_061.py --check S06 dives-061.csv
+12 pairs, 4 from 061: median 4.9 min apart, by chance 6.0, p 0.2216
