@@ -126,6 +126,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-50 · Overlapping endings](offset.md) | Test whether another voice helps time the final click beyond the target coda's own opening on newly localized pairs. [Check forecast separation before sizing collection](offset-effort.md). |
 | [T03 · Moved boundary](moved-boundary.md) | Rejoining rows gave no verdict. Mark audio past new endings from identified callers. |
 | [T03 · Audio after the ending](post-ending-audio.md) | After no W01 forecast did a peak pass the similarity rule (0/18, 0.00 expected), but the frozen minimum was 20, and on these clips the rule recovered known clicks in only 13/18. Need more independently annotated audio with padding after the end. |
+| [T03 · Closing-gap voice check](closing-voice.md) | Pulse spacing could have missed a companion in 26 of 30 focal events and separated none in 20. Bring per-click level or angle of arrival from a multichannel tag or array, marked blind to the rule. |
 | [T02 · Warning expiry](warning-expiry.md) | Test both sides of the projected return time repeatedly within independently localized pairs. |
 | [T-352 · Descent reinforcement](descent-reinforcement.md) | Independently located callers and isolated openings with enough earlier motion comparisons. |
 | [T-1013 · Companion age and spectrum coverage](age-spectrum.md) | Same adult following independently localized callers from multiple age classes on several dates. |
@@ -428,5 +429,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-175 · Paired buzz gaps](paired-lull.md) | Test gaps after confirmed starts on both wearers in new deployments. |
 | [T-181 · Buzz bins](buzz-bin.md) | Compare original audio audits at internal rate changes and test new pairs. |
 | [T-289 · Calf ascent](calf-ascent.md) | Compare first-year and older recipients of the same adult's clicks with synchronized pressure histories. |
+| [T-367 Stroke halving](halving.md) | Only one pair reached 20 matches. Test sharp reductions on synchronized motion records with pre-arrival trends. |
+| [T-509 · Search pace and departure](shallow-search.md) | Verify arrivals and tag attachment on new pairs. Test once per surface visit against time shallow and both movement histories. |
 
 Check [current ownership](../../LOG.md#open-tracks) and [open PRs](https://github.com/DenisSergeevitch/whales2human/pulls) before claiming a track. A draft can propose a new track. Follow the [rules](../../AGENTS.md).
