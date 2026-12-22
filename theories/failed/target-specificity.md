@@ -8,7 +8,7 @@ T02 · @ZabelinK with OpenAI Codex · exploratory · [Plan](../../experiments/ta
 
 In [Sharma et al. S01](../../SOURCES.md#s01-dominica-dialogues) the 1,379 positive gaps between consecutive starts with the same role average 2.08 times the 2,225 with different roles. That compares repeating with changing. To test *which* other role, take three consecutive starts X, 1, Y. X and Y must have labels other than 1. Call X=Y a return. For example, 2–1–2 and 2–1–3 both contain two switches. Role 1 may represent the tag wearer, but [#21](role-one.md) documents conflicting credits.
 
-Stay in one REC, break at gaps over 30 s and require all three times untied. The bet on X uses the middle onset. We evaluate it conditionally on Y being an outside role and on the complete bout containing at least two outside numbers. This requires hindsight. [#420](return-competition.md) asks about short openings. [#1086](returning-partner.md) uses a previous follower. Here we keep the full sequence of switch times.
+Stay in one REC, break at gaps over 30 s and require all three times untied. The bet on X uses the middle onset. We evaluate it conditionally on Y being an outside role and on the complete bout containing at least two outside numbers. This requires hindsight. [#420](return-competition.md) asks about short openings. [#158](../current/partner-switch.md) asks whether sender identity predicts the reply’s first gap. [#1086](returning-partner.md) and [#1249](../current/follower-age.md) use a previous follower and test the effect of delay. Here we keep the full sequence of switch times.
 
 Exclude the bout starting on line 3508. Using the recorded intervals, three series overlap where there are only two labels. See the [interval problem](hidden-turns.md) on line 3514. This removes one return. Of 538 remaining cases, 251 have only one outside number in the bout. Every one must be a return. The other 287 come from 32 bouts on nine of the 13 previously used dates.
 
@@ -46,7 +46,9 @@ Requiring two outside numbers already active in the preceding 30 s leaves 80 ret
 
 ## Could the same animal be answering?
 
-Ten misses begin while X is still marked active. In 55 of 287 cases Y begins before the second middle click and in another 52 between the second and last middle clicks. One middle mark is a singleton. Requiring both gaps to allow the earlier series to finish leaves 60 returns in 77 cases and a +.482 s outgoing difference. Selecting a clear gap changes the comparison.
+Ten misses are forced by nonoverlap because Y starts before X ends. Removing them post hoc leaves 200 returns in 277 cases. The outgoing difference stays negative at −.325 s, but the within-bout contribution changes sign to +.103 s. This restriction uses Y’s time.
+
+In 55 of 287 cases Y begins before the second middle click and in another 52 between the second and last middle clicks. One middle mark is a singleton. Requiring both gaps to allow the earlier series to finish leaves 60 returns in 77 cases and a +.482 s outgoing difference. Selecting a clear gap changes the comparison.
 
 Following [#217](next-role-agreement.md), check another tag without matching on labels. Among the 287, 28 middle calls match uniquely. Seven triples match in order and timing, all on March 31 from 090a to 090b. Six are returns and one is a miss. These are **two runs of overlapping triples**, with middle lines 2077 and 2079 in one run and 2231, 2233, 2235, 2237 and 2239 in the other. At most four triples can be selected without sharing a row. The second tag agrees about X=Y in all seven. It gives **none** of the matched positions role 1. For example, middle lines 2079 and 2365 link 2–1–3 with 3–4–4. Even adjacent switches can disagree. The nine triples with opposite role-1 credits across tags in the larger sample are all from bouts with only one outside number.
 

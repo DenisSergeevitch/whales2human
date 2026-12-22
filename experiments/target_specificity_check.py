@@ -258,6 +258,12 @@ def main(path):
         print('maximum pairs, lowest and highest hit advantage',label)
         schedules(seq,by_id)
         split_means(seq)
+    # After seeing the ten overlaps, remove cases where X cannot occupy Y.
+    occupied = {z.row for x,z,y in r.cases(groups) if x.end>y.time}
+    eligible = [item for item in rows if item[2] not in occupied]
+    assert len(occupied)==10 and summarize(eligible)[:2]==(277,200)
+    print('post hoc excluding X active at Y',summarize(eligible))
+    split_means(eligible)
     matches = copies(data)
     loc = {x.row:(g[0].row,i) for g in data for i,x in enumerate(g)}
     linked = []
