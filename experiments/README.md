@@ -19637,6 +19637,13 @@ uniform hits and 4,111 assignments. Details show four source lines,
 opposite-credit flag, H1 indicators and bound, H2 losses, then H3
 choice count and ranks counting ties against recovery.
 
+[Which pulse was timed](braided-retiming.md) checks the timing bound
+against a shift of an entire train on one recorder. See the [five replay
+commands](braided-retiming.md#replay) and the two pinned table names.
+The S19A file above is called `retagged.csv` in that replay. Moving a
+putative nonwearer view 2.75 ms earlier resolves one April 1 overlap
+and creates a failure in the other on the same pair of recorders.
+
 ## Hydrotime
 
 [T-760 · Matched return times](../theories/failed/hydrotime.md) · [Plan](hydrotime-plan.md) · [Script](hydrotime.py)
