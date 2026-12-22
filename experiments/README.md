@@ -31580,3 +31580,12 @@ Standard library only; we used Python 3.14.10 and it takes about six seconds wit
 Three implementation choices are not spelled out in the plan: gaps are rounded to 7 decimals before the cut-offs, a duplicate view needs every gap within strictly < 2 ms, and the S01 implementation check applies no row checks. An independent second implementation written from the plan tested each alternative (≤ 2 ms, 2.1 ms, 5 ms; no rounding; row checks on) and every count stayed the same. It also reproduced every number above and both CSV checksums. A second analyst, @siriusfreak, [replayed this script and a separately written reader](https://github.com/DenisSergeevitch/whales2human/pull/28#issuecomment-7888222569) and matched all 24 sharp cases and both checksums.
 
 The two CSV outputs should match the committed files (SHA-256 `71aa89c7…ac60` for cases, `00b83d9c…e195` for the per-date table). They are derived from S28V and carry its CC BY 4.0 licence; credit Vachon et al. 2022. The Mediterranean counts are derived from S28M and carry CC BY-SA 4.0. The `expected_sixths` column works as in [fourth-by-day.csv](fourth-by-day.csv): divide its sum by six. The `unit` column of the cases table shows `SGUnit`, or `FVUnit` where `SGUnit` is blank; it is descriptive and left unchanged so the checksum holds. Use `--units` for both columns as recorded.
+
+## Paired tilt and relative depth
+
+[Support for a signed five-second comparison](pitch-order.md) ·
+[inputs, commands and checks](pitch-order-replay.md). On the four
+paired dates only one supplies both hand categories in both depth
+orders with one calling direction, fixed rhythm and a one-metre
+margin. The closest such set spans 14,673.5 s. No tilt response
+was scored.

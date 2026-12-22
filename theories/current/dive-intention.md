@@ -30,6 +30,16 @@ The [review index](dive-windows.md) compares 10 m and 30 m crossings on the same
 
 [T01 pitch cycles](../failed/pitch-cycles.md) tested ongoing movement. A fast opening failed to predict more regular pitch in a ten-second window. The separate date had no eligible fast opening.
 
+## Can we compare tilts toward a particular caller?
+
+An [outcome-free check](../../experiments/pitch-order.md) asks whether
+the other animal's pitch change differs between two spectral labels
+in opposite depth orders. At a one-metre pressure margin, all four
+combinations occur in a fixed direction and rhythm on just one of
+four recording dates. The nearest complete set spans over four hours.
+A test within a common dive phase needs more paired observations.
+The opening-speed question remains open.
+
 ## Proposed test
 
 - Find independently identifiable callers and listeners with synchronized clocks and movement records. Document the uncertainty in role and propagation time. Use an existing observational recording.
