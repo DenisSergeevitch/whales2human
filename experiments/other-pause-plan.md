@@ -167,9 +167,16 @@ and the result re-run. The verdict is unchanged.
 
 - **Role:** from `Whale` only — `Whale == 1` is the tag wearer (role 1);
   every `Whale >= 2` is merged into the other role (role 0). `Focal` is
-  not required: it is blank on 157 rows (all `Whale >= 2`), and where
-  present `Focal == 1.0` exactly when `Whale == 1`. The earlier claim
-  that `Focal` and `Whale` agree on all rows was wrong.
+  required only as a screen (it is blank on all 157 sw133b rows, which are
+  excluded, leaving 3,762 rows on 22 tags); where present `Focal == 1.0`
+  exactly when `Whale == 1`. The earlier claim that `Focal` and `Whale`
+  agree on all rows was wrong. Excluding sw133b changes no qualifying
+  start, so the corrected cohort and scores are unchanged from the
+  previous correction.
+- **Sensitivity:** `--sensitivity` reruns the test with distinct Whale
+  ids (change of Whale; pauses from the two most recent codas of the
+  same Whale). Gain **-0.000023**, 7/14 dates positive, delete-one minimum
+  -0.000112 — FAIL as well.
 - **Dates:** the month may be a Hebrew name, מרץ = 03 and מאי = 05.
   Those dates are known; the earlier run treated them as open and dropped
   26-03-2015. All 14 dates are now in the primary result.

@@ -120,6 +120,19 @@ pairing of the other role's pause to the focal's start is therefore not
 doing any of the work; if anything the extra term adds noise. This is
 one of the pre-registered disproof conditions.
 
+## Sensitivity: distinct Whale identities
+
+The primary test merges every Whale >= 2 into one other role. The
+sensitivity run (--sensitivity) instead uses distinct Whale ids:
+y is a change of Whale, /last_ic/count come from the two most
+recent codas of C's Whale, and o_pause from the two most recent codas
+of the Whale of the most recent prior coda not by C's Whale. On 2,301
+starts (1,644 switches) over the same 14 dates the gain is **−0.000023**,
+positive on 7/14 dates, delete-one minimum −0.000112 — FAIL as well, and
+the permuted control is slightly worse than the actual pairing
+(0.148547 vs 0.148479). Merging the other role is therefore not what
+carries the negative result.
+
 ## What this does and does not say
 
 - It does **not** prove that one whale's timing cannot matter to another.

@@ -34,6 +34,7 @@ class Mark:
     count: int
     last_ici: float
     role: int
+    whale: int
 
     @property
     def end(self):
@@ -74,9 +75,11 @@ def build(raw):
             continue
         # Role comes from Whale only: Whale == 1 is the tag wearer (role 1);
         # every Whale >= 2 is merged into the other role (role 0). Focal is
-        # not required: it is blank on 157 rows (all Whale >= 2), and where
-        # present Focal == 1.0 iff Whale == 1.
+        # required only as a screen (it is blank on all 157 sw133b rows, which
+        # are then excluded, leaving 22 tags); where present Focal == 1.0 iff
+        # Whale == 1, so it does not define the role.
         try:
+            focal = float(r["Focal"])
             whale = int(r.get("Whale"))
         except (ValueError, TypeError):
             continue
@@ -97,12 +100,13 @@ def build(raw):
         ok = (
             n >= 2
             and n <= 41
+            and focal in (0.0, 1.0)
             and len(ics) >= 1
             and all(x > 0 for x in ics)
             and abs(sum(ics) - dur) <= 1e-3
         )
         last_ici = ics[-1] if ics else 0.0
-        m = Mark(i, tag, rec, start, dur, n, last_ici, role)
+        m = Mark(i, tag, rec, start, dur, n, last_ici, role, whale)
         if ok:
             groups[(tag, rec)].append(m)
     return groups
@@ -144,6 +148,8 @@ def segmentize(groups):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("table")
+    ap.add_argument("--sensitivity", action="store_true",
+                    help="also score a sensitivity run with distinct Whale identities")
     args = ap.parse_args()
     raw = read(args.table, RAW_SHA)
     groups = build(raw)
@@ -228,6 +234,47 @@ def main():
         print("abstain: insufficient known-date rows/dates")
         return
     score(known_parent, "primary")
+    if args.sensitivity:
+        score(sensitivity_rows(segs, tag_day, tag_known), "sensitivity (distinct Whale)")
+
+
+def sensitivity_rows(segs, tag_day, tag_known):
+    """Sensitivity: roles are distinct Whale ids, not merged.
+    y = 1 iff X's Whale differs from C's Whale; v/last_ic/count from the two
+    most recent codas of C's Whale; o_pause from the two most recent codas
+    of the Whale of the most recent prior coda not by C's Whale."""
+    rows = []
+    for seg in segs:
+        tag = seg[0].tag
+        day = tag_day.get(tag, "?")
+        known = tag_known.get(tag, False)
+        for i in range(3, len(seg)):
+            x, C, B, A = seg[i], seg[i - 1], seg[i - 2], seg[i - 3]
+            prior = seg[:i]
+            if len({m.whale for m in prior}) < 2:
+                continue
+            own = [m for m in prior if m.whale == C.whale]
+            if len(own) < 2:
+                continue
+            other_marks = [m for m in prior if m.whale != C.whale]
+            other_whale = other_marks[-1].whale
+            other = [m for m in prior if m.whale == other_whale]
+            if len(other) < 2:
+                continue
+            c1, c0 = own[-1], own[-2]
+            o1, o0 = other[-1], other[-2]
+            rows.append({
+                "tag": tag, "day": day, "known": known, "i": i,
+                "y": int(x.whale != C.whale),
+                "u": x.start - C.end,
+                "v": c1.start - c0.end,
+                "last_ic": math.log(max(c1.last_ici, 1e-6)),
+                "count": c1.count,
+                "repeat": 1 if C.whale == B.whale else 0,
+                "phase": 1 if A.whale != B.whale else 0,
+                "o_pause": o1.start - o0.end,
+            })
+    return [r for r in rows if r["known"]]
 
 
 def ridge_fit(X, y, lam=0.05):
