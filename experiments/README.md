@@ -38658,3 +38658,14 @@ right slope of 1/3. Keep the original inputs outside the repository.
 
 [Two additional checks](../theories/failed/gap-size-checks.md) · [Complete replay](gap-size/README.md#complete-replay-including-both-follow-ups).
 
+## Rest warning
+
+[Plan](rest-warning-plan.md) · [T-1640 · Call before rest](../theories/failed/rest-warning.md) · Python 3.14.8, NumPy 2.5.5, SciPy 1.18.1 and pandas 3.1.2.
+
+```sh
+curl -fL https://raw.githubusercontent.com/yesetsissenov/whales2human/e33605985a5ebffab84a531f1ef7bdd573ea38a1/experiments/behaviour-labels/deployments.csv -o ../data/deployments.csv
+python -I experiments/rest_warning.py ../data --rows
+python -I experiments/rest_warning_check.py ../data
+```
+
+Date-mean Brier loss rose from .014060 to .014093 over 1,807 decisions. Rotations gave .014285. A separate rolling-median and connected-component reader reproduced 1,807 decisions, 86 cues and 38 positive windows with zero overlap.

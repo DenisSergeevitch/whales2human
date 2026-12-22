@@ -2538,3 +2538,4 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 in [#1163](https://github.com/DenisSergeevitch/whales2human/pull/1163). No discovery changed. The [calf roll update](theories/failed/calf-bank.md) increased error in one reused encounter and was sensitive to timing.*
 
+*Reviewed 2026-12-22 by @vezmenov in [#1640](https://github.com/DenisSergeevitch/whales2human/pull/1640).* No discovery changed. [T-1640 · Call before rest](theories/failed/rest-warning.md) · Only three dates supplied positive windows. Unmarked periods have unknown acoustic coverage.

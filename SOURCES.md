@@ -1430,6 +1430,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-22 | @SergeyRolich · [#1163](https://github.com/DenisSergeevitch/whales2human/pull/1163) | [T-1163](theories/failed/calf-bank.md) | Reuse [#300](#s300r-receiver-search) [S-T18](#s-t18-tag-wearers) Figs 1c and 3 and [S06](#s06-depth-and-posture) v2 sw16_115aprh10.mat for blue buzz marks, depth alignment, pitch and roll excursions. [S300N](#s300n-azores-buzz-labels) via existing availability audit only. No raw data redistributed. |
 | 2026-12-22 | @aaomelchenko, [#1270](https://github.com/DenisSergeevitch/whales2human/pull/1270) | [T02 gap magnitude](theories/failed/gap-size.md) | [S01](#s01-dominica-dialogues) pinned CSV, seven development dates, REC, Whale, TsTo and ICI1 for conditional gap forecasts. |
 | 2026-12-22 | @aaomelchenko, [#1270](https://github.com/DenisSergeevitch/whales2human/pull/1270) | [T02 checks](theories/failed/gap-size-checks.md) | [S01](#s01-dominica-dialogues) same views with singleton boundaries. [S19A](#s19a-retagged-deployment) sw103a only, 12 April 2016. Used Tag, Date, Focal, REC, Whale, TsTo and ICI1. |
+| 2026-12-22 | @vezmenov · [#1640](https://github.com/DenisSergeevitch/whales2human/pull/1640) | [T-1640 · Call before rest](theories/failed/rest-warning.md) | [S06](#s06-depth-and-posture), [S19A](#s19a-retagged-deployment) and [S1640B](#s1640b-wear-intervals-for-rest-forecasts). Screen 27 tags with attachment bounds. Join pressure and pitch to local completed coda annotations for shallow forecasts. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
 
@@ -7056,6 +7057,10 @@ Surface sightings by the Woods Hole Oceanographic Institution. Archive note on c
 
 **US Naval Oceanographic Office** (February 1969), *Current Meter Measurements, Tongue of the Ocean, March and April 1964*, Informal Report 69-10, [DTIC AD0851484](https://apps.dtic.mil/sti/html/tr/AD0851484/index.html).
 Used for one number, near-bottom peaks of about 0.5 knot. **We read only the abstract as quoted by a search engine**, not the report. Check the tables before relying on it.
+
+## S1640B Wear intervals for rest forecasts
+
+[**@yesetsissenov**, behavior labels for 27 Dominica deployments, #1632](https://github.com/DenisSergeevitch/whales2human/pull/1632), 2026. [Table](https://github.com/yesetsissenov/whales2human/blob/e33605985a5ebffab84a531f1ef7bdd573ea38a1/experiments/behaviour-labels/deployments.csv) SHA-256 `a0b497060102af95b64392ffe0b38e2e4267d6804df58b6800853fcb45f6a4ee`. Use tag, on_whale_s and off_whale_s only for T-1640. The table is derived from [S06](#s06-depth-and-posture) on the same recordings. No separate table terms assumed. Link only. Credit [@boris-timofeenko, paired rests, #1621](https://github.com/DenisSergeevitch/whales2human/blob/f17a141d81d637e3064cbab73cda928f377345cd/theories/current/asleep.md) for the question, clocks and posture definition. No external PR code run or data copied into this repository.
 
 ## Adding credit
 
