@@ -2,6 +2,7 @@
 from collections import Counter,defaultdict
 from csv import reader
 from decimal import Decimal
+from fractions import Fraction
 from hashlib import sha256
 from io import StringIO
 from itertools import combinations,groupby
@@ -61,6 +62,34 @@ def summarize(rows):
     post = avg(0,7)-avg(1,7)
     pre = avg(0,6)-avg(1,6)
     return len(rows),len(by_role[1]),float(post),float(pre),float(post-pre)
+
+
+def split_means(rows):
+    # Post hoc. Replace each lag by the mean for its bout. The contribution
+    # after centering comes only from bouts with both returns and misses.
+    hits = sum(x[4]==x[5] for x in rows)
+    misses = len(rows)-hits
+    mix = [0,0]
+    within = [0,0]
+    mixed = []
+    for _,v in groupby(rows,key=lambda x:x[0]):
+        bout = list(v)
+        h = sum(x[4]==x[5] for x in bout)
+        m = len(bout)-h
+        for j in (0,1):
+            avg = sum(Fraction(x[7-j]) for x in bout)/len(bout)
+            mix[j] += (Fraction(m,misses)-Fraction(h,hits))*avg
+            if m and h:
+                other = sum(Fraction(x[7-j]) for x in bout if x[4]!=x[5])/m
+                same = sum(Fraction(x[7-j]) for x in bout if x[4]==x[5])/h
+                within[j] += Fraction(m*h*len(rows),len(bout)*hits*misses)*(other-same)
+                if not j:
+                    mixed.append(other-same)
+    assert all(abs(float(a+b)-c)<1e-10 for a,b,c in zip(mix,within,summarize(rows)[2:4]))
+    print('post hoc mix and within for outgoing, incoming and difference',
+          *[f'{float(v):.7f}' for pair in zip(mix+[mix[0]-mix[1]],within+[within[0]-within[1]])
+            for v in pair])
+    print('mixed bouts and equal-bout outgoing difference',len(mixed),float(sum(mixed)/len(mixed)))
 
 
 def controls(rows):
@@ -228,9 +257,10 @@ def main(path):
     for label,seq in [('all',rows),('recent',recent)]:
         print('maximum pairs, lowest and highest hit advantage',label)
         schedules(seq,by_id)
+        split_means(seq)
     matches = copies(data)
     loc = {x.row:(g[0].row,i) for g in data for i,x in enumerate(g)}
-    n = 0
+    linked = []
     for g in groups:
         for i in r.positions(g):
             x,z,y = g[i-1:i+2]
@@ -243,9 +273,21 @@ def main(path):
                 rec,j = loc[p.row]
                 if l and mid and u and (loc[l.row],loc[u.row])==((rec,j-1),(rec,j+1)):
                     if max(abs(x.time-z.time-l.time+p.time),abs(y.time-z.time-u.time+p.time))<=r.UNIT//10:
-                        n += 1
+                        linked.append((z.row,p.row,x.role==y.role,
+                                       {x.row,z.row,y.row,l.row,p.row,u.row}))
                         print('roles',z.row,p.row,(x.role,z.role,y.role),(l.role,mid.role,u.role))
-    assert n==7
+    assert len(linked)==7
+    runs = []
+    for local,other,hit,used in linked:
+        if not runs or not used.intersection(runs[-1][1]):
+            runs.append(([],set()))
+        runs[-1][0].append(local)
+        runs[-1][1].update(used)
+    assert all(a.isdisjoint(b) for (_,a),(_,b) in combinations(runs,2))
+    largest = max(k for k in range(len(linked)+1) for subset in combinations(linked,k)
+                  if len(set().union(*(v[3] for v in subset)))==6*k)
+    print('linked middle runs, returns, maximum row-disjoint',
+          [v for v,_ in runs],sum(x[2] for x in linked),largest)
     for runs in (False,True):
         stress(groups,matches,runs)
 
