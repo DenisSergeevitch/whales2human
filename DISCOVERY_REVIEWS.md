@@ -1506,6 +1506,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 in [#1074](https://github.com/DenisSergeevitch/whales2human/pull/1074). No discovery changed. [T-1074](theories/current/silent-repeat.md) had insufficient matched windows to resolve repeat frequency.*
 
+*Reviewed 2026-12-22 in [#1608](https://github.com/DenisSergeevitch/whales2human/pull/1608). No discovery changed. [T-1608](theories/current/id-crossvoice.md) Later windows gave 9/10 but missed the support floor. Tracks remain anonymous.*
+
 *Reviewed 2026-12-22 in [#1193](https://github.com/DenisSergeevitch/whales2human/pull/1193). No discovery changed. [T-1193](theories/current/maternal-rhythm.md) Insufficient support for maternal convergence.*
 
 *Reviewed 2026-12-22 in [#1468](https://github.com/DenisSergeevitch/whales2human/pull/1468). No discovery changed. [T-1468](theories/current/id-stream.md) Too few disagreements to test arbitration.*

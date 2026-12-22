@@ -412,6 +412,8 @@ The [three-role order replay](three-order/README.md) measures sensitivity to mis
 
 [T-1074 · Repeating after three seconds](silent-repeat.md)
 
+[T-1608 · Spectral pairing across bottom landers](id-crossvoice.md)
+
 [T-1193 · Change in resemblance to the mother](maternal-rhythm.md)
 
 [T-1468 · One new click on a stereo tag](id-stream.md)
