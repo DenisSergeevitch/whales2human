@@ -2615,3 +2615,4 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 2026-12-22 · [#1582](https://github.com/DenisSergeevitch/whales2human/pull/1582) · No discovery changed. [T-1582 · Spaced feeding attempts](theories/failed/buzz-spacing-motion.md) missed the predicted increase on the only nearby pair. No listener check passed.
 
+*Reviewed 2026-12-22 in [#1713](https://github.com/DenisSergeevitch/whales2human/pull/1713) by @SeiOkami. No discovery changed. [T-416 Sequential sources](theories/current/sequential-sources.md) yielded zero pace-matched changes versus repetitions across 14 spent dates, so the response contrast is unestimated.*
