@@ -20,8 +20,9 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-37 · Entry and movement](entry-motion.md) | Independent clocks, movement and background noise at the start of a wearer series. |
 | [T-39 · Fourth click and turns](fourth-turn.md) | New paired tags with strong and weak accelerations at similar opening durations. |
 | [T-225 · Count repetition after overlap](overlap-repeat.md) | The [matching audit](repeat-bounds.md) shows why new dates are needed. Test disjoint windows with validated caller labels on independent encounters. |
-| [T-58 · Spectrum and the next voice](spectral-entry.md) | A new pair with both roles measured and independently assigned spectral categories. |
+| [T-58 · Spectrum and the next voice](spectral-entry.md) | A new pair with both roles measured and independently assigned spectral categories. See [the outcome-selection and date-provenance audit](spectral-selection.md). |
 | [T-126 · Codas and first clicks](coda-sonar.md) | Uncut audio with time origins and separately identified whales. |
+| [T-319 · Interior click spacing](interference.md) | Check near-coincident clicks on synchronized audio with blind labels before testing for spacing on new dates. |
 | [T-129 · Overlap without roles](role-free.md) | Independent assignment before comparing observed and rotated starts. |
 | [T-310 · Moving closer or farther in rhythm](reciprocity.md) | Test the next move on new, independently localized and nonoverlapping calls. The original three scores were unchanged when we reversed the order. |
 | [T-212 · Five clicks on two tags](stretch.md) | Check timing against measured separation, then predict the recipient's turn on new dates. |
