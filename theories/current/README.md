@@ -6,11 +6,13 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 
 | Track | What a new contributor could bring |
 | --- | --- |
+| [T-1507 · Codas off California](california-codas.md) | Not shown. Nine blind-marked leads in 33 hours, at most two in one encounter. A second reader accepted 19 and would count two encounters. Listen to encounter 63 first. |
 | [T01 · Buzz start versus carryover](buzz-start-or-carry.md) | One matched comparison on each of three reused deployment groups. Seek more paired bouts with comparable buzz time and independently measured arrivals. |
 | [T-1546 · Joint departures after tagging](after-tagging.md) | From hour 3 after tagging, companions left the surface within a minute of each other 6 times against 0.8 by chance (p = .0009), as often as in the first three hours. | Test a day after tagging, or with a log of the boat. |
 | [T02 · Crop boundaries](margin-count.md) | Test counting without crop information on a fresh continuous recording. |
 | [T-1421 · Speed of calls over decades](tempo-decades.md) | No common creep over five series (p .14). Caribbean `1+1+3` and the Pacific both lean to about −4% per decade. Test one unit over 20 digital years. |
 | [T-1427 · Weber's law in call timing](weber.md) | Open. Errors of 7 to 9 ms in even calls are about the size of marking errors. For Dominica and one Pacific clan they are closer to fixed milliseconds than to a fixed percentage. |
+| [T-1514 · Two tags on one whale](two-tags-one-lag.md) | Two tags on one whale read lags of seconds where the truth is zero. Two whales, Norway only, and one of the two numbers is doubtful. Find such a pair with fast pressure. |
 | [T-1442 · Hush, then call](hush-then-call.md) | A retrospective check on seven tags that did not suggest it: a listed coda only after leaving the surface in 7 of 22 dives, only before in 1 (p = .035). Without two spent dates 4 to 0 of 14 (p = .0625). The tag hears little at the surface, so compare moments when it can hear. |
 | [T02 · Can a whale answer the order of two gaps?](answer-order.md) | No later recording excerpt had both cue directions among eligible starts. Look for each order in comparable contexts and control for the caller following the listener. |
 | [T-1388 · The last gap of a call](last-gap.md) | Slow endings are loosely tied to the opening in two seas. Separately, in Dominica calls without a slow ending the last gap stays alike within one caller for seconds. Find slow endings with known callers. |
@@ -25,6 +27,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-1362 · Can the first click tell a companion to leave?](first-click-cue.md) | Of 38 joint starts, 14 second whales left before the first click of the pair (a third whale had clicked before in 3, 6 cannot be checked, 5 had no earlier click on any tag) and 24 could have heard one. Find when those 24 turned down, on tags with sound and pressure. |
 | [T02 · Both roles' pauses](role-clocks.md) | The gain fell from .002462 on 521 starts to .000075 after refitting on 344 with earlier controls. Test on localized pairs with a decision before the next start. |
 | [T03 · W01 from both ends](w01-both-ends.md) | Blind annotators to time direction on new recordings and test which way the gain follows. |
+| [T03 · W01 ninth-click prefix order](w01-prefix-rise.md) | Timing order raised equal-date loss on reused S02, with an inconclusive interval at the planned gain. Try the frozen comparison on new continuous audio with blinded boundaries. |
 | [T-1136 · Calf ascent](calf-path.md) | Check whether a fourth click arrives before new slowing using continuous synchronized tags and independent source positions. |
 | [T02 · Near-minimal a/i pairs](minimal-vowels.md) | Seek non-overlapping calls with the same gaps and posture, plus an independently recorded listener. |
 | [T-1065 · Depth and spectral category](spectrum-depth.md) | Compare depths at matched dive stages with calibrated receivers on new dates. |
@@ -340,7 +343,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-506 · Opening pace after a return](rhythm-return.md) | Seek independently attributed returns and audio coverage. Only three control pairs qualified. A single interval reversed the forecast comparison on six shared histories. [Workbook match, unresolved waveform](rhythm-return.md#where-is-the-disputed-mark). |
 | [T-1118 · Two common types in one recording file](coda-1118.md) | Repeat in independent continuous recordings split into equal durations before assigning types or dialects. |
 | [T-672 · Double interval midpoints](midpoint.md) | Obtain at least 20 doubles on six paired dates with synchronized recordings and blind independent click assignments. |
-| [T-1389 · Which role gives the longer coda next?](coda-1389.md) | Check independent roles on new dates with enough changes in call size. |
+| [T-1389 · Which role gives the longer coda next?](coda-1389.md) | Check independent roles on new dates with enough changes in call size and [separated onset reversals](coda-1389.md#when-the-roles-reverse-onset-order). |
 | [T-691 · Timing error in Pacific ending controls](pivot-stress.md) | One interior 1 ms shift per matched date leaves 11.29 points. Estimate joint timing and segmentation errors from independent annotations. |
 | [T-1106 · Weak stereo neighbours](coda-1106.md) | Use new recordings with timed two-channel injections at known levels and establish sensitivity before revisiting any field candidate. |
 | [T-704 · Motion coverage and rate](sensor-loss.md) | Available units ranked higher in 26 of 30 pairs. Upper tail 11/286. Check selection on independent instruments and dates. |
