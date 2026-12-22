@@ -46,3 +46,12 @@ Implementation choices fixed before scoring the triplets:
   development date from training for later. Also remove a whole block
   wherever it occurs. Report signed improvements without rounding
   before applying the plan. No rescue by an alternative threshold.
+
+## Before running development
+
+A local alias for S19A in the older retrieval manifest differs from
+the source basename. Corrected the URL lookup before using the fetch
+command in a new directory. All 15 fresh downloads matched their pins.
+The two implementations and five synthetic tests were written before
+scoring. The checker uses the same plan and was written by the same
+agent, so agreement checks calculations, not independent review.

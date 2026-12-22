@@ -51,9 +51,9 @@ def download(url, limit):
 def fetch(root):
     if root.resolve().is_relative_to(HERE.parent):
         raise ValueError("Use an external data directory")
-    urls = {key: url for _, _, key, url in
+    urls = {source + "/" + url.rsplit("/", 1)[-1]: url for source, _, _, url in
             (line.split("\t") for line in (HERE / "lead-runs/inputs.tsv").read_text().splitlines())
-            if key in (S01, S19A) and url.startswith("https://raw.githubusercontent.com/")}
+            if source in ("S01", "S19A") and url.startswith("https://raw.githubusercontent.com/")}
     catalog = {}
     for key, digest in sorted(hashes().items()):
         path = root / key
