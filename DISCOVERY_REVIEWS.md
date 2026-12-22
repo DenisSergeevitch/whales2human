@@ -2492,3 +2492,5 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-22 in [#1542](https://github.com/DenisSergeevitch/whales2human/pull/1542). No discovery changed. [T-1542](theories/failed/pace-bracket.md) failed to beat persistence on reused anonymous streams. No listener check passed.*
 *Reviewed 2026-12-20 in [#170](https://github.com/DenisSergeevitch/whales2human/pull/170). No discovery changed. Only 11 [stroke restart forecasts](theories/current/stroke-restart.md) followed a marked buzz start. The detector recorded restarts in 6 of those 11 minutes and 27 of the other 42. Two pairs had no marked starts among eligible cases. The test remains inconclusive.*
 
+*Reviewed 2026-12-20 in [#175](https://github.com/DenisSergeevitch/whales2human/pull/175). No discovery changed. The [buzz gap forecast](theories/current/paired-lull.md) improved on two of four deployments. The test required three. These shared encounters leave the prediction inconclusive.*
+
