@@ -1,0 +1,48 @@
+# Decision record · T-642 marked cadence
+
+## Before the first score, 2026-12-22 UTC
+
+[Plan](plan.md) in `3c6742e590c7dd030da58cb8163a78d21957a86e` on
+`bf5f856a73fc53278f3cc39c422be853563dd873`. Public open PRs checked
+through #1364. GitHub authentication unavailable, no draft or reservation.
+Pinned inputs matched. The unchanged parent program on development gave
+430/780 marked, MSE .193875429 → .190232585. No new outcomes viewed.
+
+Implementation choices fixed before scoring the triplets:
+
+- Reconstruct mark times with decimal arithmetic. S19A has 20 zero
+  gaps inside the reported spans, including a 54-click row with just
+  40 gap columns. Stop each reconstructed stream at the first nonpositive
+  or unavailable gap. Do not repair marks from later entries. A missing
+  prefix fails. Check competing clicks on the full primary tag, across
+  roles and excerpts. A 20 ms screen uses the same fixed forecasts.
+- Number calls by CSV line with header 1. Count all nonwearer starts,
+  then the subset with two previous starts of that local role in the
+  same REC. Process by w and line. Mark the first eligible disjoint
+  triple greedily among issued forecasts. No later exclusion frees an
+  earlier reservation. Treat known end buffers as administrative
+  censoring, counted after issue if only follow-up is affected.
+- Audit original S01 role by tag and start (133a offset in the plan).
+  In a separate retrospective screen flag any wearer row with a complete
+  equal-length, positive-gap wearer match within 2 ms per gap on another
+  same-day tag at any time. Drop **windows** with flagged wearer
+  counts in the trailing history for sensitivity, without refitting.
+  Check same-day cross-tag support for A using the published #244 offsets,
+  ±0.5 s, the same gap criterion, unique links in both directions and
+  ±10 s decoys. This does not select forecasts. Compare the median of ≥2
+  valid first-three IPIs at w against ≥10 earlier wearer medians complete
+  before w (#642, SP3), near within 0.10 ms. Check that test on wearer
+  calls too. These checks do not certify an animal's identity.
+- Use the w−16 to w+1 history requirement on the main clock. In clock
+  sensitivity shift sensor reads only and use complete cases. For the
+  earlier outcome use motion features ending at w−5. Refit that model
+  and the w−1 version. Plant reductions of .10 and .25 in y on beat
+  in both training and evaluation and refit the baselines. This checks
+  score sensitivity to injected changes, not power on new encounters.
+- Resample dates and draw rotations separately with NumPy default_rng.
+  Use chronological index within sorted (tag, REC, role) keys, drawing
+  only for mixed groups. Remove each scored date from both panels in
+  turn for development, each later date from evaluation and each
+  development date from training for later. Also remove a whole block
+  wherever it occurs. Report signed improvements without rounding
+  before applying the plan. No rescue by an alternative threshold.
