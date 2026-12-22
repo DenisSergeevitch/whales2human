@@ -21,7 +21,7 @@ def checked(p,pin):
     return raw.decode("utf-8-sig")
 
 
-def tables(root):
+def tables(root,w):
     for source,file,pin in (
         ("S01","S01/sperm-whale-dialogues.csv",
          "1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2"),
@@ -30,7 +30,8 @@ def tables(root):
         starts = defaultdict(list)
         for row in csv.DictReader(io.StringIO(checked(root/file,pin))):
             tag = row.get("Tag",row["REC"][:6])[2:]
-            starts[tag].append(D(row["TsTo"]))
+            if D(row["TsTo"]) < w.STOP.get(tag,10**6):
+                starts[tag].append(D(row["TsTo"]))
         yield source,starts
 
 
@@ -85,7 +86,7 @@ if __name__=="__main__":
     streams = w.read(root,path.parent/"after-tagging"/"inputs.sha256")
     alarms = list(alerts(w,streams))
     assert len(alarms)==86 and sum(t is not None for _,_,t in alarms)==2
-    inputs = dict(tables(root))
+    inputs = dict(tables(root,w))
     x,y = [sorted(d["133a"]) for d in inputs.values()]
     assert len(x)==len(y)==52 and all(abs(a-b-D("7446.3355"))<D(".0001")
                                       for a,b in zip(x,y))
