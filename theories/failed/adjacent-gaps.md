@@ -4,7 +4,7 @@
 
 When two adjacent codas carry different labels, their starts average **2.253 s** apart. When the label repeats, they average **4.685 s**. Could the recorded starts and the number of switches alone make that difference inevitable?
 
-**It matters where we keep the switches.** Even giving each tag its own observed number of switches, the two averages can reverse without moving a single click. Keep that count within each recording excerpt and the different-label mean must be shorter. Neither condition forces a twofold difference. Fix the calls assigned to the presumed tag wearer and the direction holds even without fixing the number of switches.
+**It matters where we keep the switches.** Even giving each tag its own observed number of switches, the two averages can reverse without moving a single click. Keep that count within each recording excerpt and the pooled different-label mean must be shorter. Neither condition forces a twofold difference. Fix the calls assigned to the presumed tag wearer and the direction holds even without fixing the number of switches.
 
 These are restrictions on a statistic. The hypothetical labelings disregard evidence such as direction and pulse structure. They do not replace the field assignments. The observed schedule could itself contain real coordination.
 
@@ -41,7 +41,7 @@ These follow-ups came after the per-bout search. [Plan and search changes](../..
 
 Choosing one contributing recorder per date leaves 192 combinations. Every combination including 061 admits a reversal with S fixed by tag. Omit 061 and free S. Now 144 combinations force the original direction and 48 allow reversal. Delete the incompatible bout too and the split is **137 and 55**. For example, 078a, 085a, 090a, 091a, 097a, 100b, 106a, 114b, 115b, 119a, 133a and 134a allow .96133. These combinations change coverage. They are neither independent samples nor a reliable way of removing duplicates.
 
-[Two suspected close pairs](../current/role-free.md) and [another disputed pair](../current/interference.md) fall on 061. Remove the entire bouts starting on 778 and 892 and the tag-count lower bound is 1.00268. Removing 3508 as well gives .99872, which alone leaves the sign open. These exclusions remove many unchallenged calls. We do not conclude that a disputed mark explains 061.
+[Two suspected close pairs](../current/role-free.md) and [another disputed pair](../current/interference.md) fall on 061. Remove the entire bouts starting on 778 and 892 and the tag-count lower bound is 1.00268. Removing 3508 as well gives a lower bound of .99872. That initially left the sign open. Refitting the search on 061 yields a checked example at .99978, just below parity. Both calculations keep the original order through ties. These exclusions remove many unchallenged calls. We do not conclude that a disputed mark explains 061.
 
 ## Does overlap account for most of the average difference?
 
@@ -67,7 +67,7 @@ The [independent-phase calculation](../../experiments/ratio-phase.md) changes ti
 
 ## Replay
 
-Python 3.13 standard library. Set `DATA` to a directory containing `S01/sperm-whale-dialogues.csv` from the linked S01 release at 7228c8e. The reader checks the file pin. The article is CC BY 4.0. Separate table terms are unclear. No source rows are included.
+Python 3.13 standard library. Set `DATA` to a directory containing `S01/sperm-whale-dialogues.csv` from the linked S01 release at 7228c8e. The reader checks the file pin. The [S01 ledger](../../SOURCES.md#s01-dominica-dialogues) records a [CC BY 4.0 Zenodo release](https://doi.org/10.5281/zenodo.10817697) with the same dialogue checksum. Separate table terms are unspecified in the GitHub copy. No source rows are included.
 
 ```sh
 for part in bounds solver tighten sensitivity switch wearer date

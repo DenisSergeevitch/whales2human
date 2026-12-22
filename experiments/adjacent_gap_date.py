@@ -148,9 +148,16 @@ def report(rows,width):
                 march = [g for g,_,_ in sub if g.b[0].date=='061']
                 assert {g.b[0].rec[:6] for g in march}=={'sw061b'}
                 _,price = estimate(march)
-                vals = [(g,g.solve(price)[0]+price*g.S,g.C) for g in march]
+                local = possible(march,price)
+                vals = []
+                for g,q in zip(march,local,strict=True):
+                    assert Counter(q)==Counter(c.role for c in g.b)
+                    assert all(q[i]!=q[j] or x.end<=y.t for i,x in enumerate(g.b)
+                               for j,y in enumerate(g.b) if i<j)
+                    paid = sum((x==y)*gap for (x,y),gap in zip(pairwise(q),g.gaps[1:],strict=True))
+                    vals.append((g,g.solve(price)[0]+price*g.S,paid))
                 vals.extend(v for v in subset if v[0].b[0].date!='061')
-                print('omit 778 and 892, refitted lower',float(ratio(vals)[0]))
+                print('omit 778 and 892, refitted',list(map(float,ratio(vals))))
             print('omit 778 and 892, same prices',float(ratio(sub)[0]))
 
 
