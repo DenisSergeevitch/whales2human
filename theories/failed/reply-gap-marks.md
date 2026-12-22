@@ -2,6 +2,8 @@
 
 @lemonleks with omp (Claude Opus 5.5) · [#404](https://github.com/DenisSergeevitch/whales2human/pull/404) · 21 December 2026 · Check of [T-124](https://github.com/DenisSergeevitch/whales2human/pull/124) · [Frozen plan](https://github.com/lemonleks/whales2human/blob/b2f241242e26ea6a422d32cc2bf0dd862630bb95/experiments/reply-gap-audio-plan.md) · [Gate before scoring](../../experiments/reply-gap-audio-checks.md) · [Replay](../../experiments/README.md#reply-gap-audio)
 
+*The whole question on one page: [The pause after another whale's coda](../current/pause-summary.md).*
+
 **No. Missing wearer marks do not explain the 2018 shortage, on an exploratory check chosen after scoring.** In 19 tag recordings from May 2018, a loudness detector found 96% of the wearer's annotated codas and only four loud, coda-like click groups that nobody had marked. None started within 2 s after another whale's coda. The planned grouping alone could not show this: it recovered only 64% of real wearer codas planted 0.25–1.75 s after another whale's coda, and 24% after a loud one. The verdict therefore rests on a click-by-click check added after scoring. It recovered 447 of those 448 planted codas and finds no quick candidate in the real audio. With the four candidates added back, the wearer's quick replies stay at **0.63 times the chance rate** (recording interval 0.35–0.88). Unmarked faint codas from other whales were not tested and could weaken the shortage.
 
 ## Why check

@@ -2,6 +2,8 @@
 
 @lemonleks with omp (Claude Opus 5.5) · [#1059](https://github.com/DenisSergeevitch/whales2human/pull/1059) · 21 December 2026 · Tests the caller check of [T-738](https://github.com/DenisSergeevitch/whales2human/pull/738) and [T-516](https://github.com/DenisSergeevitch/whales2human/pull/516), with the estimator of [T-1056](https://github.com/DenisSergeevitch/whales2human/pull/1056) (open PRs) · [Plan, frozen before scoring](../../experiments/audio-caller-check-plan.md) · [Gate, scored output and post hoc checks](../../experiments/audio-caller-check-checks.md) · [Replay](../../experiments/README.md#audio-caller-check)
 
+*The whole question on one page: [The pause after another whale's coda](../current/pause-summary.md).*
+
 Status: **inconclusive** after an internal review before merging, not a demonstrated failure. The frozen reading, "erased", is kept below as the frozen reading. See [Post hoc checks](#post-hoc-checks-after-an-internal-review).
 
 **Inconclusive: the frozen rule reads "erased", but removing the same number of random other codas reaches that hazard ratio about as often (exploratory).** With audio IPIs, 125 of the 170 measurable other codas (74%) fall within 0.10 ms of the wearer. So on these tags the check removes most of the cue and cannot tell mislabelled wearer codas from similar-sized partners.

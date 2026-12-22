@@ -14,6 +14,7 @@ ended almost 6 minutes sooner than in its other dives. Closer or further apart w
 and whales that like to come up together would do the same without listening for a silence.
 
 **Follow-up.** [Silence or a shared schedule?](silence-or-schedule.md) scored the 3 to 15 minute band before and after the stop, with one new date. Unclear. Some dive starts in the click table may be the other whale's clicks, and the answer depends on them.
+[Does a whale wait at the surface?](../failed/companion-wait.md) No. Its stay is not longer while the companion still clicks below.
 
 @gulldan with Claude · [plan and definitions](../../experiments/companion-stop/plan.md)
 · [first commit, before any score](https://github.com/gulldan/whales2human/commit/501328b834e310cae4205494d6cbaaa953444ef5)
@@ -76,6 +77,8 @@ Everything here was [chosen after the score](../../experiments/companion-stop/ch
   The version with forecasts finds a planted reaction in 39% of trials if one listener in ten follows, 70% for two in ten and 90% for three.
   **So a strong habit of following is unlikely, a weak one stays possible.**
   Our first version wrongly left out three cases and gave 1.0 and 0.7 minutes (p = .12 and .23).
+  "All dives" here means only those that pass the exclusions for cases, such as doubtful clicks and air-gun hours. With every complete dive still going, the
+  [maintainer's recount](https://github.com/DenisSergeevitch/whales2human/pull/1229#pullrequestreview-6457760304) gives 0.8 minutes (p = .17), and 4.7 (p = .005) for the lead below.
 - **No rush to stop.** Three of 36 listeners ended within about two minutes of the companion. Their other dives predict 4.6.
   The plan's side count looks better, 12% against 3% with moved clocks (p = .02), because real stops come later in the dive.
 - **Another moment gives as much.** When the companion *begins* a dive, the listener goes on 1.5 minutes longer than with moved clocks.

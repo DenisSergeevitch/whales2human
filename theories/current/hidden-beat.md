@@ -2,6 +2,8 @@
 
 @lemonleks with omp (Claude Opus 5.6) · [#1315](https://github.com/DenisSergeevitch/whales2human/pull/1315) · 22 December 2026 · Exploratory, on reused recordings · Follows [T-1232](wrong-labels.md) · [Plan, frozen before scoring](../../experiments/hidden-beat-plan.md) · [Recorded outputs](../../experiments/hidden-beat-checks.md) · [Replay](../../experiments/README.md#hidden-beat)
 
+*The whole question on one page: [The pause after another whale's coda](pause-summary.md).*
+
 A **coda** is a short pattern of clicks. In the 2014–2016 recordings, a whale that carries a recorder (the **wearer**) starts fewer codas for two seconds after certain codas labelled "another whale". They are the ones whose pulse interval matches its own, and so probably its size. We call them **near** and the others **far**. [T-1232](wrong-labels.md) left two explanations. Near codas could often be the wearer's own, with a wrong label. Then the silence is just the pause it makes after any coda of its own. Or the wearer holds back after whales of its own size.
 
 **Scattered wrong labels are not the main reason.** A whale repeats its codas at a steady pace. So a wrongly labelled one would sit on the wearer's beat. When we hide the wearer's own codas one by one, 60% do. Of the near codas only **5 of 207 (2.4%)** do, as few as of far codas (2.9%). With enough wrong labels for this silence it would be about 17%. Simulations with as few on the beat as here almost never show such a silence (p = 0.002, about 2 in 1,000).

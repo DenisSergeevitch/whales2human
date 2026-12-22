@@ -1,0 +1,6 @@
+E1 calls of others Roll: -0.28 degrees (-1.70 to +1.00)  p 0.6731  dates 14 tags 20  positive 8
+E2 calls of others Turn: -1.53 degrees (-4.16 to +0.76)  p 0.2297  dates 9 tags 11  positive 3
+E3 calls of others mean size of a tag's side 1.075, shifted 0.777  p 0.0105  tags 20
+E1 calls of own    Roll: -0.02 degrees (-1.30 to +1.25)  p 0.9745  dates 13 tags 19  positive 13
+E2 calls of own    Turn: +0.63 degrees (-0.96 to +2.68)  p 0.4459  dates 8 tags 10  positive 6
+E3 calls of own    mean size of a tag's side 1.228, shifted 0.772  p 0.0005  tags 19

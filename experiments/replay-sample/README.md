@@ -48,7 +48,7 @@ Most sections were tested by their authors on other versions. We used Python 3.1
 - Sections are not independent. By the last edit of the heading, 18 of 40 come from one contributor group and 21 include their own second program. Many share the same source tables. The intervals treat sections as independent and are too narrow for a claim about contributors.
 - Values printed by a program but not stated in the guide were not checked systematically.
 
-**Next decisive test.** Give someone the frozen plan and the source data without our code, let them write the calculation and compare. That tests the method, which a replay cannot.
+**Next decisive test.** Give someone the frozen plan and the source data without our code, let them write the calculation and compare. That tests the method, which a replay cannot. [T-1359](../plan-only/README.md) did this for 12 plans.
 
 ## Repeat it
 

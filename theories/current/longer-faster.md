@@ -61,5 +61,12 @@ All numbers here come from the corrected run. The plan is as it was committed.
 
 **What would settle it:** new recordings of the Regular clan and of Greek units, with coda forms fixed in advance.
 
+A [Pacific form-pair follow-up](pacific-form-tempo.md) transferred the tempo
+contrast of the same shorter and longer forms between clans. Transfer lowered
+mean absolute log error from .337418 for a length-only rule to .249967 over
+184 reused dates. It lost in SI and was weaker than the same clan's history
+where that was available. The result applies to form pairs with cross-clan
+support in the existing catalogue.
+
 Data: [S01](../../SOURCES.md#s01-dominica-dialogues), [S02](../../SOURCES.md#s02-pacific-codas) and [S28M](../../SOURCES.md#s28m-mediterranean-dialects). No rows included.
 The Mediterranean slopes and medians here derive from data under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) and are shared under the same terms.

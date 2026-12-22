@@ -1,0 +1,20 @@
+Pacific: groups 181 dates 63 calls 6391  gaps 81 to 366 ms  typical error 6.7 ms, 3.4% of the gap; marking would give 4.8 ms
+  call-weighted root mean square 4.2% of the gap; groups at the 5% floor after removing the marking error 23 of 181
+  between groups, all, marking removed: beta +0.71 (-0.37 to +1.25)  open
+  between groups, all, marking kept: beta +0.26 (-0.14 to +0.44)  motor
+  between groups, without clan REG, marking removed: beta +1.12 (+0.22 to +2.38)  open
+  between groups, without clan REG, marking kept: beta +0.63 (+0.12 to +1.17)  open
+  between groups, gaps of 100 ms or more, marking removed: beta +0.60 (-0.40 to +1.38)  open
+  between groups, gaps of 100 ms or more, marking kept: beta +0.21 (-0.14 to +0.44)  motor
+  within groups: beta +0.04 (-0.21 to +0.42)  motor
+  error in ms by quarter of gap: 81-185 ms: 9.9; 185-205 ms: 7.9; 205-234 ms: 7.7; 234-366 ms: 6.4
+Dominica: groups 30 dates 24 calls 1288  gaps 77 to 326 ms  typical error 8.8 ms, 6.0% of the gap; marking would give 4.8 ms
+  call-weighted root mean square 5.9% of the gap; groups at the 5% floor after removing the marking error 0 of 30
+  between groups, all, marking removed: beta +0.58 (+0.15 to +0.90)  counter
+  between groups, all, marking kept: beta +0.28 (+0.08 to +0.40)  open
+  between groups, without clan EC2, marking removed: beta +0.72 (-0.70 to +1.72)  open
+  between groups, without clan EC2, marking kept: beta +0.26 (-0.36 to +0.67)  open
+  between groups, gaps of 100 ms or more, marking removed: beta +0.53 (+0.20 to +0.80)  counter
+  between groups, gaps of 100 ms or more, marking kept: beta +0.31 (+0.14 to +0.46)  open
+  within groups: beta -0.42 (-1.12 to +0.82)  open
+  error in ms by quarter of gap: 77-85 ms: 8.3; 85-128 ms: 7.3; 128-282 ms: 9.9; 282-326 ms: 9.9
