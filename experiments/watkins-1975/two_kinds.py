@@ -3,6 +3,7 @@
 two_kinds.py AUDIO_DIR search    series of low clicks on 238 cuts of tape 75011, forwards and backwards, and 238 control cuts,
                                  checked against the entries of the second pass in reviewed.csv
 two_kinds.py AUDIO_DIR measure   click lengths, order, background and added noise for the eight codas
+two_kinds.py AUDIO_DIR staff     where the archive's staff list more than we counted (written after the review of #1652)
 """
 import csv
 import hashlib
@@ -38,9 +39,9 @@ def read(name):
     return (x if x.ndim == 1 else x[:, 0]), rate
 
 
-def envelope(x, rate, smooth):
+def envelope(x, rate, smooth, band=(800, 4500)):
     """Envelope at 0.8-4.5 kHz, below most pilot whale sound, thinned to about 10 kHz."""
-    y = sosfiltfilt(butter(4, (800, 4500), "band", fs=rate, output="sos"), x)
+    y = sosfiltfilt(butter(4, band, "band", fs=rate, output="sos"), x)
     n, step = int(rate * smooth), rate // 10000
     return np.convolve(np.abs(hilbert(y)), np.ones(n) / n, "same")[::step], rate / step
 
@@ -148,4 +149,29 @@ def measure():
                   f"{max(t[0] for t in tries):5.1f}")
 
 
-{"search": search, "measure": measure}[sys.argv[2]]()
+def peaks(x, rate, smooth, band, least, alone):
+    """Time (s) and level (times the median) of every envelope peak, the highest within `alone` s either side."""
+    e, r = envelope(x, rate, smooth, band)
+    e, w = e / np.median(e), int(alone * r)
+    return [(i / r, e[i]) for i in np.flatnonzero(e >= least) if e[i] == e[max(0, i - w):i + w + 1].max()]
+
+
+def staff():
+    x, rate = read("75011046.flac")
+    print("75011046, 0.3-1.5 kHz, peaks over 4 times the median: s (level)")
+    print("  " + " ".join(f"{t:.2f} ({v:.0f})" for t, v in peaks(x, rate, .004, (300, 1500), 4, .05)))
+    x, rate = read("75011047.flac")
+    n = rate // 500
+    level = np.sqrt((x[:len(x) // n * n].reshape(-1, n) ** 2).mean(1))
+    dips = np.flatnonzero(level < .35 * np.median(level)) / 500
+    print("75011047, 2 ms pieces under 35% of the median level: s", *(f"{t:.3f}" for t in dips))
+    print("faint clicks: peaks over 2.5 times the median at 0.8-4.5 kHz and, within 5 ms, over 5 times at 2-20 kHz")
+    for name in ("75011049", "7501104A", "7501104B", "7501104C"):
+        x, rate = read(name + ".flac")
+        high = [t for t, _ in peaks(x, rate, .001, (2000, 20000), 5, .03)]
+        at = [t for t, _ in peaks(x, rate, .002, (800, 4500), 2.5, .03) if any(abs(t - u) < .005 for u in high)]
+        half = f", half height {np.median(spans(x, rate, at, .5)[:, 0]):.1f} ms" if at else ""
+        print(f"  {name} ({len(x) / rate:.1f} s): {len(at)} at", " ".join(f"{t:.2f}" for t in at) + half)
+
+
+{"search": search, "measure": measure, "staff": staff}[sys.argv[2]]()

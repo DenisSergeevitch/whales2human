@@ -23,3 +23,4 @@ Pass 1, 94 coded groups (37 from tape 75011, 27 from control tapes, 30 reversed)
 Pass 2, 88 coded series. Tape 75011 gives 26 of 4-12 clicks and 1 longer and slow, the control tapes 30 and 3, tape 75011 backwards 27 and 1. `two_kinds.py search` rebuilds all 88 and compares them with reviewed.csv. Accepted: ten entries, which are five codas on tape 75011, each seen forward and reversed. None on control tapes.
 Pass 3, 51 coded cuts, 23 of them chosen from 938-1020 s: the same five and the three slow drawn-out groups. That choice was not blind.
 Reversed sound returns the same five codas mirrored, so it tests click shape and not the count.
+After review (22 December): pass 1 saw three faint clicks in each of 7501104B and 7501104C and called them other, pass 3 called both cuts none. `two_kinds.py staff` finds 7 and 6 faint sharp clicks there. The verdicts stay as they were given.

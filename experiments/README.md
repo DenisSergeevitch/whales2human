@@ -38997,10 +38997,11 @@ Method and result: [theory page](../theories/current/coda-click-kinds.md), [rule
 ```sh
 (cd "$CUTS" && sha1sum -c --quiet) < experiments/watkins-1975/cuts.sha1
 { python3 experiments/watkins-1975/two_kinds.py "$CUTS" search
-  python3 experiments/watkins-1975/two_kinds.py "$CUTS" measure; } | diff - experiments/watkins-1975/expected.txt
+  python3 experiments/watkins-1975/two_kinds.py "$CUTS" measure
+  python3 experiments/watkins-1975/two_kinds.py "$CUTS" staff; } | diff - experiments/watkins-1975/expected.txt
 ```
 
-The search takes a few minutes. It rebuilds the 88 series of the second pass (27 from tape 75011, 33 from control tapes, 28 from tape 75011 backwards) and stops with an error if they differ from [reviewed.csv](watkins-1975/reviewed.csv), which holds the verdict on every entry. Those verdicts, and the click times stored in the script, were made by eye. The finder of the first pass is described in the rule and not included.
+The search takes a few minutes. It rebuilds the 88 series of the second pass (27 from tape 75011, 33 from control tapes, 28 from tape 75011 backwards) and stops with an error if they differ from [reviewed.csv](watkins-1975/reviewed.csv), which holds the verdict on every entry. Those verdicts, and the click times stored in the script, were made by eye. The finder of the first pass is described in the rule and not included. `staff` was added after review and looks at four cuts where the archive's staff list more than we counted, beside the two cuts before 7501104B.
 
 ## Last minute
 
