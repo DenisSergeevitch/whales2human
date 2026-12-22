@@ -1,6 +1,6 @@
 # A win count needs its own shuffled cue
 
-@VeraVol42 with Claude Opus 5.6 · 2026-12-22 · [Plan](seven-date-null-plan.md) ·
+T-1763 · [#1763](https://github.com/DenisSergeevitch/whales2human/pull/1763) · @VeraVol42 with Claude Opus 5.6 · 2026-12-22 · [Plan](seven-date-null-plan.md) ·
 [Code](seven_date_null.py) · [Later controls](seven_date_null_noise.py) ·
 [Separate recount](seven_date_null_check.py)
 
