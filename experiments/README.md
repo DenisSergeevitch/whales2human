@@ -6472,6 +6472,16 @@ curl -fLsS https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relation
 
 The [shared checksums](inputs.sha256) cover the launch and transfer files. The replay verifies the local file `retagged.csv` against the `retag.csv` digest and checks `S06/sw16_103aprh10.mat` when transfer and sensors are both enabled. The S19A CSV and the extra S06 tag cover the same sw103a deployment used in [#37](#entry-and-movement). No manual relabelling is needed. The first six counts per tag are marks across views, selected marks, recording segments, clicks, disputed wearer marks and wearer starts. The May count starts after unlabelled and disputed sheets are removed. `--details` prints source rows (header = 1) for the previous wearer call, incoming cue and return, plus both probabilities. H and A mark errors at 0.5 for history and the added cue, respectively. F flags at most 200 ms of lead, C a competing start by forecast, E a possible echo, I an intervening start through return and X a competing click within 2 ms. See [the report](../theories/failed/entry-density.md) for all exclusions and the interpretation of the checks.
 
+## T-1247 · Pulse and rhythm
+
+[Question and input links](../theories/current/pulse-and-rhythm.md) · [Plan](pulse-and-rhythm-plan.md) · [Date scores](pulse-and-rhythm-dates.csv) · S19A, S06, S02. Python 3.13 with NumPy 2.3.5.
+
+```sh
+python3 -I experiments/pulse-and-rhythm.py /path/to/retagged.csv /path/to/pacific_coda_data.csv
+```
+
+Adding pulse spacing to timing cut four-wearer Brier from 0.8801 to 0.5622 on 412 calls. Clan gain fell from 0.06988 to 0.00523 across years.
+
 ## Pulse repeat
 
 [T-192](../theories/failed/pulse-repeat.md) tests a warning on two
