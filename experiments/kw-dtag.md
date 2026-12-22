@@ -59,6 +59,30 @@ Dryad's file downloads now return 401 through the API ("must have current bearer
 - The search is not exhaustive. Figshare, Movebank, NCEI and institutional repositories were not searched systematically for other toothed whales.
 - One overlap of 45 minutes on two whales of another species is a pilot, not independent encounters. It could at most show whether the method works on a known caller and a separately tagged listener.
 
+## Post hoc after review (added after the results commit)
+
+A reviewer subagent found that the audit above paired only deployments that share a file-name day. It also never applied plan rule 2, at least 10 min of overlap from the clocks. Several pairs on consecutive days were never compared, for example SRKW oo14_263m and 264m (tags 242 and 245) and SRKW oo10_264m and 265m (tags 236 and 244). Its other points: "sequential" was measured from the start of the last file rather than its end, the recount reused the same day rule and header layout, and the claims above about external sources were firmer than the branch shows.
+
+**Fix.** [`kw_dtag/overlap_all.py`](kw_dtag/overlap_all.py) reads the headers of the first and last audio file of **all 25** deployments (49 fragments, [heads.sha256](kw_dtag/heads.sha256)). Each recording interval runs from the start of the first file to the start of the last file plus D. D = 45 min 06 s, the longest mean span per file in any multi-file deployment. The script checks all 300 pairs.
+
+- **Clock as read:** 0 pairs of different tags overlap at all.
+- **Every header date that disagrees with its file-name day shifted back 24 h** (oo09_245b, oo10_261m, oo10_264m, oo10_265m, oo11_224b): 1 overlap. That pair is oo10_261a (NRKW) with oo10_261m (SRKW), at most 49 min. The two whales are from different populations, so it is still not a usable pair. **0 same-population pairs with ≥ 10 min.**
+- **Shifting only tag 244 in 2010** gives SRKW 264m and 265m up to 382 min of overlap. That scenario is inconsistent: the 264m header (tag 236) also reads one day after its file name, and the file names (days 264 and 265) and the headers as read both put the two deployments a day apart. I report it so the reader can judge.
+
+**Correction to the text above.** It is not only tag 244 that reads one day after the file name in 2010. All three 2010 SRKW deployments do (tags 236 and 244), as do oo09_245b and oo11_224b. For 224b, the clock shows it simply started after midnight. The time zone of the header clock is unknown.
+
+**Revised verdict.** It is unchanged: no usable pair. It now rests on all 300 pairs under the as-read clock and the consistent shift, not on same-day pairs alone. It still depends on the inferred header layout. Only the six same-day pairs also have an independent argument, the shared physical tag.
+
+**Other limits the review raised that I did not fix:**
+
+- `recount.py` shares the inferred header layout and the same-day rule with `check.py`. It is a re-implementation, not an independent method. `overlap_all.py` has no separate recount.
+- The paper's tagging totals do not add up from what I read. 34 + 23 = 57 tagged, 25 published, and the listed exclusions are 3 + 2 + 9 + 1 = 15, which leaves 17 unexplained. Some may be 2012 deployments outside this analysis.
+- The prh `TT` matrix lists more dives than the table (224b: 24 against 1; 248a: 32 against 11). The table also drops dives under 4 s and those in the first 5 min. I have not reconciled the rest.
+- The plan said 64 KB header reads. The code reads 4 KB, which holds all 16 header bytes used.
+- The plan and the results commit are 14 min apart. The commit order shows that the plan came first. It cannot show what I had not looked at in between. The "already seen" list in the plan is my own statement.
+- The false-killer-whale overlap rests only on the paper's Table 1, as I read it from a copy at pacificwhale.org. The dolphin "two tags at once" comes from the Dryad abstract. Neither data file was seen. "The only open lead" refers to my own incomplete search.
+- Open PRs were screened by title and the first 600 characters of each body. Only #1476 and #1575 were read in full.
+
 ## Reproduce
 
 See [experiments/README.md](README.md#killer-whale-dtag-pairs).
