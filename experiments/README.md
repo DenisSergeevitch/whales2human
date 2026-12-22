@@ -29068,3 +29068,13 @@ python3 -I experiments/arrival_order_check.py "$D/S19A/retag.csv"               
 
 Expect for development: 1 exclusion, 29 recordings under 20 s, 107 tag-recordings, 1,116 wearer and 1,450 other-voice starts. H 136 (null mean 76.1, 97.5% 105.0, share 0.000), M 181 (79.0), H+M 317 (null 97.5% 198.0), asymmetry −42.1 (null 97.5% +30.9, share 0.993), core 40 (17.1). 3/7 dates with more excess before the start. Without 2015-03-02 the asymmetry is −29.9. `VERDICT: co-onset without a hearing order`. Reused dates: 16 exclusions, H 53 (19.9), M 46 (20.8), asymmetry +7.9 (share 0.152), the same verdict. The checker prints `exclusions 1; observed H 136, M 181, core 40` and null means H 77.2 and M 79.5 from its own random stream, within 2% of the scorer.
 
+## Two-way timing on two-tag dates
+
+[T-1182](../theories/current/two-way-timing.md) · [frozen plan](two-way-timing-plan.md) · [#1182](https://github.com/DenisSergeevitch/whales2human/pull/1182). Input: [S19A](../SOURCES.md#s19a-retagged-deployment) saved as `$D/S19A/retag.csv` (SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`, checked by the script). Standard library only, under 1 s.
+
+```sh
+python3 -I experiments/two_way_timing.py "$D/S19A/retag.csv"
+```
+
+Expect matched codas 63 (2014-04-29), 156 (2015-03-31) and 55 (2015-04-01), and none on the other four dates. 35 matched codas on 2014-04-29 are credited to both tags. There are 15 cross-wearer pairs, every pair is listed with its S19A rows, and none fails a validity check. 2τ is positive in 15/15 (τ 0.10 to 2.60 ms). There are 3 close pairs (|L| 27.5, 62.6 and 172.9 ms), all sequential, and the script prints `VERDICT: inconclusive (too few close pairs)`.
+

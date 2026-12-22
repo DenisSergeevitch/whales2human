@@ -45,4 +45,6 @@ If any pair had 2τ < −2 ms, or if τ varied by more than 10 ms between pairs 
 
 `experiments/two_way_timing.py` uses only the standard library and prints every pair with its S19A row numbers, so each value can be audited by hand.
 
-## Revisions (after the plan commit)
+## Revisions (after the plan commit b33ffaf4)
+
+- **2026-12-22, naming only:** the track is T-1182, after the PR number. The frozen heading still says T-NEW. No rule changed.
