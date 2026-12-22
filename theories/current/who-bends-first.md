@@ -58,6 +58,9 @@ In 7 stays that ended apart the last minute did stand out (rank .79, p = .002). 
 
 Chosen after the score, and not shown. The lag shrinks from 4.3 s at the bend to 2.3 s at 50 m, in 7 of 10 pairs (p = .28), and is 3.2 s at 100 m. The second whale does not dive faster than on its own other dives.
 
+**Two notes from a recount by @YevgeniyMovsesov** ([review of #1428](https://github.com/DenisSergeevitch/whales2human/pull/1428#pullrequestreview-6466157683)). The plan does not say how deep a dive must go: it is 200 m, and 400 m gives the same ten pairs. At 100 m there are 11, median 4.7 s, with the same verdict.
+The flip at −1 s rests on 0.1 to 0.2 s in one pair of 31 March 2015, the slipped tag, and does not appear in that recount. The flips at −2 and +2 s do.
+
 ## Limits
 
 - **Ten joint departures on four dates**, four of them on one.

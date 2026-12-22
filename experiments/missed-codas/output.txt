@@ -1,0 +1,54 @@
+$ count.py
+recordings 30, minutes 71.3, 20 May 53.3
+found and accepted       101 missing, 818 listed: 11.0% (20 May 12.9%, 23 May 2.4%)
+  only the answer yes    84 missing, 818 listed: 9.3% (20 May 10.9%, 23 May 2.4%)
+  20 May                 97 missing, 654 listed
+  23 May                 4 missing, 164 listed
+  one of each two views  100 missing, 786 listed: 11.3% (20 May 13.4%, 23 May 2.4%)
+  spread between files, not an error range: 28 files or overlapping pairs drawn again: 4.8 to 16.3%
+divided by finder recall 152 missing, 818 listed: 15.7% (20 May 18.4%, 23 May 2.7%)
+  under 25 dB            5 missing, 0 listed: 100.0% (20 May 100.0%)
+  25 to 40 dB            43 missing, 18 listed: 70.5% (20 May 72.9%, 23 May 0.0%)
+  40 to 55 dB            45 missing, 175 listed: 20.5% (20 May 22.4%, 23 May 4.2%)
+  over 55 dB             8 missing, 625 listed: 1.3% (20 May 1.0%, 23 May 2.1%)
+in three recordings      68 of 101; without them 33 missing, 617 listed: 5.1% (20 May 6.0%, 23 May 2.4%)
+19 launch sheets that mark the wearer 32 missing, 500 listed: 6.0% (20 May 7.7%, 23 May 2.4%)
+  the same without sheet 27         10 missing, 418 listed: 2.3% (20 May 2.3%, 23 May 2.4%)
+8 sheets that do not mark the wearer  58 missing, 231 listed: 20.1% (20 May 20.1%)
+
+second judge, blind: items, yes or probable, yes
+  listed        20 May   50  50  47
+  listed        23 May   30  30  29
+  find          20 May  148  98  80
+  find          23 May    5   4   4
+  near miss     20 May   40  12   2
+  near miss     23 May   40   3   1
+  reversed find 20 May   44  16   8
+  reversed find 23 May    1   0   0
+  empty         20 May   25   0   0
+  empty         23 May   20   0   0
+  reversed, left out, score under 0: accepted 0 of 11
+  reversed, left out, dropped by the screens: accepted 2 of 2
+  reversed finds on an accepted coda: accepted 15 of 16
+  reversed finds elsewhere: accepted 1 of 29
+  share after taking off that error: 10.8%
+
+two judges on the same items
+  finds: 45, agree 89%, kappa 0.71
+  reversed finds: 17, agree 71%, kappa 0.21
+  all: 63, agree 84%, kappa 0.67
+  finds: both accept 31, first only 1, second only 4, neither 9
+  mistyped answers among the finds 1, accepted before and after 101 and 101, only yes 85 and 84
+
+if a person accepts k of the finds at 40 dB or louder, share missing among codas at 40 dB or louder
+  53: 6.2%, 40: 4.8%, 27: 3.3%, 10: 1.2%
+
+$ find.py
+minutes 71.3, listed codas of 4 to 10 clicks 818
+day 140: finds 159, after the screens 148, accepted 97; finds in reversed time 105, of these on accepted codas 39
+day 143: finds 8, after the screens 5, accepted 4; finds in reversed time 1, of these on accepted codas 0
+no judge, all rhythms: finds 153, reversed 64, share 9.8%
+no judge, 1+1+3 only: finds 75, reversed 12, share 7.2%
+accepted finds that trail a louder copy: 0, that lead one (chance): 0
+listed on one tag of 20 May and heard on the other: 64, with no row there: 4
+sheet for a listener: 53 accepted finds at 40 dB or louder and 53 listed codas
