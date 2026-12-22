@@ -4028,6 +4028,21 @@ python3 -B -m unittest discover -s experiments -p 'test_alternating_voices.py'
 
 Both file hashes and the 144 scored row tuples from [#24](https://github.com/DenisSergeevitch/whales2human/pull/24) are checked. No other branch, network or manual assignments are required. Expect 75 matched, 17 supporting the recorded grouping, 36 disagreements and 22 unresolved. Neither control grouping passes in any window. The callers remain unidentified. With `--details` each line starting with `cue` gives the S01 data row of the third call, link status, then grouping and classification for full and early medians. A dash indicates no usable measurement.
 
+## T-355 · Returning to an earlier opening
+
+[T-355](../theories/current/dialogue-return.md) · [Plan](dialogue-return/plan.md) · [Analysis](dialogue-return/return.py) · [Check](dialogue-return/check.py)
+
+Set `S19` to the [S19A](../SOURCES.md#s19a-retagged-deployment) retagged `dswp-2014-2016-retagged-maor-2025.csv` and `S05` to the [S05](../SOURCES.md#s05-birth-encounter) original `Haifa_annotations.csv`, both outside the tree. Python 3.14.7 standard library.
+
+```sh
+F=experiments/dialogue-return
+python3 -I "$F/return.py" "$S19" --birth "$S05"
+python3 -I "$F/return.py" "$S19" --birth "$S05" --details |
+  python3 -I "$F/check.py" "$S19" "$S05"
+```
+
+On ten development disagreements, relative spacing got 3 right, tempo 7 and repeating the latest opening 8. Only 21 cases on three dates qualified against a minimum of 30 on four dates. The check covers 407 cases including later dates and a single birth.
+
 ## Same or different caller
 
 [T-158](../theories/current/partner-switch.md) · [Plan](partner-switch-plan.md) ·
@@ -6825,6 +6840,53 @@ directly. It matched the counts for all 3,794 original shifts and
 726 extra trio shifts, the primary total and the no-loss and opportunity
 counts. No manual pairing.
 
+## T-345 S58B vowel depth and S82R URN audit
+
+[T-345](../theories/current/ship-noise-vowel-audit.md) (plan:
+[ship-noise-vowel-depth-plan.md](ship-noise-vowel-depth-plan.md)) uses
+[S82R](../SOURCES.md#s82r-recording-identifiers) (`Results.xlsx` and
+`codasp_w_urn.csv` at commit `3c0fe9dc...`),
+[S58B](../SOURCES.md#s58b-spectral-labels) (`codamd.csv`), and
+[S06 v2](../SOURCES.md#s06-depth-and-posture) `.mat` files stored outside
+the checkout. Run from the repository root with Python 3.11+, `numpy`, and
+`scipy` (no third-party Excel package required).
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/Project-CETI/Database-for-ship-noise/3c0fe9dc49c08c315995ae92e4de9045e07f2b82/Results.xlsx -o "$D/S82R/Results.xlsx"
+curl -fsSL https://raw.githubusercontent.com/Project-CETI/Database-for-ship-noise/3c0fe9dc49c08c315995ae92e4de9045e07f2b82/codasp_w_urn.csv -o "$D/S82R/codasp_w_urn.csv"
+curl -fsSL https://raw.githubusercontent.com/Project-CETI/coda-vowel-phonology/be751b8761c87813754dba10ad7068a9e71367c0/codamd.csv -o "$D/S58B/codamd.csv"
+python3 -I experiments/ship_noise_vowel_audit.py \
+  --results-xlsx "$D/S82R/Results.xlsx" \
+  --codasp-urn "$D/S82R/codasp_w_urn.csv" \
+  --s06 "$D/S06" \
+  --s58b "$D/S58B/codamd.csv" \
+  --boot-reps 1000
+```
+
+The script checks SHA-256 digests of `Results.xlsx`, `codasp_w_urn.csv`,
+and `codamd.csv` and verifies `1,375/1,375` exact parity between `S82R`
+and `S58B`. Expect `a` vs `i` median depth `82.4` vs `6.8 m` (`p = 5.01e-101`;
+development `< 2015-04-01`: `71.9` vs `6.9 m`, `n = 934`, LODO CV `77.7%`
+pooled / `78.4%` equal-date; later already-scored `>= 2015-04-01`: `104.4` vs
+`2.6 m`, `n = 180`), 12-date depth-only LODO CV accuracy `78.4%` pooled
+(`83.4%` equal-date), strictly `1+1+3` shallow-to-deep transition `35.5%` to
+`95.4%` (`p = 5.49e-53`; development `169/446` to `164/171`, `p = 5.52e-45`;
+later dates `0/30` to `24/26`, `p = 7.46e-14`; excluding `sw061b` `166/352`
+to `65/71`, `p = 3.70e-13`; `URN = 0` `35.3%` to `95.0%`; `5/5` tags), `8/8`
+tags (`6` named whales), `URN = 1` median `82.7 m` / `1.077 m/s` vs `URN = 0`
+`15.9 m` / `0.253 m/s` (`p = 1.75e-36`), pooled `M2` `p = 0.844` (date-boot
+`p = 0.888`, bout-boot `p = 0.998`), `autovbycoda` null across `M2`/`M3`
+(`p = 0.238-0.288`), manual `M3` bout-boot `p = 0.132` vs date-boot
+`p = 0.012`, `<= 15 s` cross-tag `URN` split (`BOTH_1` `6/51`,
+`kappa = +0.764`; distinct calls `34/50`, `kappa = -0.206`), and `1-hour`
+`TagOnTime` offsets on `sw078a/c` (`-3,599.2 s`) and `sw090a/b`
+(`+3,599.7 s`, shared coda `6998/7284`). Verdict: the shallow-to-deep `a`/`i`
+shift holds within `1+1+3` across development dates, later dates, and without
+`sw061b`, confounding unadjusted `URN` contrasts, while any residual
+manual-label `URN` effect remains unresolved across clustering schemes. No
+manual labeling needed.
+
+
 ## Fourth click and age
 
 [T-337 report](../theories/failed/stage-lull.md) · [Plan](stage-lull-plan.md)
@@ -6957,6 +7019,37 @@ for mode in "" censor history; do "$P" -I experiments/identified_floor_t255_audi
 ```
 
 Both scripts check input fingerprints. Tested with Python 3.13.3, NumPy 2.3.5 and xlrd 2.0.2. Each run except `--power` takes about two seconds; `--power` takes about 80 s. The default run prints the development dates. Expect D1 equal-date gain −0.000439 on 5/7 dates, shuffle p 0.416583, coefficient 0.315401, and D2 −0.000580 on 4/7, p 0.597403, coefficient 0.090986, both `fail`. `--confirm` prints D1 +0.002698 on 6/7, p 0.000999, and D2 +0.002126 on 6/7, p 0.003996, both `pass`, followed by the two frozen lines that apply. It reports eight skipped sw140b sheets whose `Focal` column is empty. The recount prints the same counts, Brier scores and gains without shuffles. `--cases` lists 49 development cues with at least 7 recent caller codas where the wearer started within 10 s. Columns are tag, date, REC, S19A row (header is row 1), cue and seconds from cue end to the wearer's start. `--power` reproduces the table in the checks file. `--audit` is a post-scoring audit, not part of the plan; both scripts print the same five variants, matching the [report table](../theories/failed/identified-floor.md#audit-after-scoring). The T-255 loop needs S01 as in [Start with one file](#start-with-one-file) and prints development +0.00097, −0.00041 and −0.00099. No manual steps.
+
+## Could another pairing have worked?
+
+[Forecast limits](forecast-limits/README.md) reuses [the third-click triples](#third-click-forecast)
+for [T-346](../theories/failed/forecast-limits.md). Run
+`python3 -IB experiments/forecast-limits/audit.py "$D"` with S01 alone.
+Expect best gains of 0.954 and 1.949 ms against context. The optional
+transfer separates 106 other cases from the 644 birth rows.
+
+## Pace stability
+
+[T02 · #349](../theories/failed/pace-stability.md) · [Plan](pace-stability-plan.md)
+
+Follow [One more mark](#one-more-mark) for Python 3.11+, xlrd 2.0.2,
+the 29 files outside the repository and the variables D, P and O.
+The two parent readers check all files. Only S01 development decisions
+enter the following calculations. From the repository root run
+
+```sh
+"$P" -I experiments/pace_stability.py "$D" > "$O/stability.txt" 2> "$O/stability.log"
+"$P" -I experiments/pace_stability_check.py "$D" > "$O/alternate.txt" 2> "$O/alternate.log"
+"$P" -I experiments/verify_pace_stability.py "$O/stability.txt" "$O/alternate.txt"
+```
+
+Expect 51 matching scenarios and 38 deletions preserving every date,
+none with nonpositive gain. Two other deletions remove a date and one
+reverses the gain. Both logs identify excluded lines 3227 and 3228.
+The first log gives all eight original decisions on 16 April.
+The score files list counts and four losses for the parent, fixed fits,
+refit, zero margin, seven screened dates and 40 refitted omissions.
+No manual matching is required.
 
 ## T-345 S58B vowel depth and S82R URN audit
 

@@ -251,6 +251,10 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-20 | @ildarshidullin-png · [#341](https://github.com/DenisSergeevitch/whales2human/pull/341) | [T-341](theories/current/paired-turn-cue.md) | Reuse [S01](#s01-dominica-dialogues) timing and roles from [#14](https://github.com/DenisSergeevitch/whales2human/pull/14), [S19A](#s19a-retagged-deployment) focal flags and [S06](#s06-depth-and-posture) v2 heading, pitch and depth. Match three-click openings on six tags, check a shorter second gap and compare signed turns after steady headings. No new encounters. |
 | 2026-12-20 | @lemonleks [#343](https://github.com/DenisSergeevitch/whales2human/pull/343) | [T-343 Identified listener](theories/failed/identified-floor.md) | Reuse [S19A](#s19a-retagged-deployment) for development and [S19A](#s19a-retagged-deployment) and [S04](#s04-may-recordings) for confirmation. Use focal labels and click times to test both calling directions. Use [S01](#s01-dominica-dialogues) only to rerun [T-255](https://github.com/DenisSergeevitch/whales2human/pull/255). No new data or external material. |
 | 2026-12-20 | @antonakulov, [#345](https://github.com/DenisSergeevitch/whales2human/pull/345) | [T-345](theories/current/ship-noise-vowel-audit.md) | Reuse [S82R](#s82r-recording-identifiers) (`Results.xlsx` and `codasp_w_urn.csv` from the same pinned commit `3c0fe9dc...`) for `URN`, `AIS_Data`, `TagOnTime`, `TsTo`, `ICI`, and vowel labels, [S58B](#s58b-spectral-labels) (`codamd.csv`) for exact `1,375/1,375` `codanum`/`handv`/`codatype`/`Duration` parity verification, and [S06](#s06-depth-and-posture) v2 (23 matched `.mat` files, reading per-file `fs` including `12.5 Hz`) for depth and vertical velocity. No third-party data redistributed. |
+| 2026-12-20 | @astandrik · [#346](https://github.com/DenisSergeevitch/whales2human/pull/346) | [T-346](theories/failed/forecast-limits.md) | Reuse [#88](theories/failed/third-click.md) [S01](#s01-dominica-dialogues) triples and [S04](#s04-may-recordings), [S19A](#s19a-retagged-deployment) transfer. Audit [S05](#s05-birth-encounter) timing labels. Compare the two [assignment rules](#s346m-forecast-limits). Reuse [#2](theories/current/one-minute-departure.md) [S06](#s06-depth-and-posture) traces for rotation controls with #1, #18 and #37. |
+| 2026-12-20 | @weals-theater with OpenAI Codex · [#349](https://github.com/DenisSergeevitch/whales2human/pull/349) | [T02 pace stability](theories/failed/pace-stability.md) | Reuse [S01](#s01-dominica-dialogues) Sharma et al., CETI and DSWP, seven development dates. Screen closing times with [dive flags](experiments/dive.py) and refit [#242](theories/failed/next-click-mark.md) by excerpt. Parent readers also check [S04](#s04-may-recordings) and [S19A](#s19a-retagged-deployment), neither scored. |
+| 2026-12-20 | @ildarshidullin-png · [#355](https://github.com/DenisSergeevitch/whales2human/pull/355) | [T-355](theories/current/dialogue-return.md) | Reuse [S19A](#s19a-retagged-deployment) from [#37](https://github.com/DenisSergeevitch/whales2human/pull/37) and [S05](#s05-birth-encounter) from [W01](discoveries/closing.md). Reconstruct opening spans, second-click fractions, order and local roles from starts and gaps. Compare two previous spans, the recipient’s history and rotations on one tag per date. Other tags screen credit. The birth replay uses overlap labels only, following the [T-88 correction](theories/failed/third-click.md#why-we-withdrew-the-birth-encounter-as-a-listener-test). |
+
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
 
@@ -1615,6 +1619,38 @@ T-64 plans to use the 17 `*_segmentations.hdf5` files (per-frame centroids, orie
 **Alaa Maalouf, Joseph DelPreto, Maxime Lucas, Simone Poetto, Jacob Andreas, Antonio Torralba, Shane Gero, Giovanni Petri, Daniela Rus and David Gruber**. [Cooperation by non-kin during birth underpins sperm whale social complexity](https://doi.org/10.1126/science.ady9280), *Science* 391(6792): 1355–1360 (2026). This is the paper the S64D dataset accompanies.
 
 Code, read as text only and never run: [Project-CETI/whale-birth-data-and-analysis-suite at `440ccab6c877b757a44e358330eaecb01fa42494`](https://github.com/Project-CETI/whale-birth-data-and-analysis-suite/tree/440ccab6c877b757a44e358330eaecb01fa42494) ([Zenodo archive](https://doi.org/10.5281/zenodo.18016792); no licence file at that revision) and [Project-CETI/segmentations_infrastructure at `22772d5ba39ee99f527462ff0612ebc79cd76c24`](https://github.com/Project-CETI/segmentations_infrastructure/tree/22772d5ba39ee99f527462ff0612ebc79cd76c24) (MIT, copyright 2026 Joseph DelPreto and MIT CSAIL / Project CETI). T-64 used them to learn the HDF5 layout, that orientations are in image coordinates, that the loader reads no drone yaw, and that the analysis refers to internal coda tables with absolute `coda_start_times_s` that are not public. We found no boat-to-whale distance in this code or the S64D metadata. No code, figures or data from the paper or repositories are included here. Renamed from S22 in the first draft of #64. The same paper is credited separately as [S237M](#s237m-newborn-contacts) for T-237's use of Figure S8D.
+
+## S346M Forecast limits
+
+**T-346 methods and comparison inputs (2026).** Reuse the
+[S01](#s01-dominica-dialogues), [S04](#s04-may-recordings),
+[S05](#s05-birth-encounter), [S06](#s06-depth-and-posture) and
+[S19A](#s19a-retagged-deployment) versions and terms above. No raw
+files or generated proof tables are included. Keep the original credits
+for field work, annotation and reuse.
+
+- **@GusevV1987**, [#88](theories/failed/third-click.md), the row
+  definitions, neighbours and transfer, and
+  [#159, timing-only labels](https://github.com/GusevV1987/whales2human/blob/24847fda80ec5415fbfd5b21f28602d592f7ea6a/theories/failed/third-click.md)
+  after [@vdor's #104](https://github.com/DenisSergeevitch/whales2human/pull/104).
+  Independently recompute the overlap chains and treat S05 as a table check.
+- **@Shalimov04**, [#308, choosing between rhythms](https://github.com/Shalimov04/whales2human/blob/621739b6390587723e0ebe64d7460ecf4ddf9c81/experiments/pace_choice.py).
+  Reimplement the tie rule and compare all 509 cases. These project
+  code revisions carry the [MIT license](LICENSE). The new bounds and
+  their interpretation belong to this submission.
+- **H. W. Kuhn**, [The Hungarian method for the assignment problem](https://doi.org/10.1002/nav.3800020109)
+  (1955), minimum cost via sign reversal. **G. Peyré and M. Cuturi**,
+  [Computational Optimal Transport](https://arxiv.org/abs/1803.00567v4)
+  (2020 revision), Remark 2.28, sorted matching. **E. Seneta**,
+  [The weighted median and multiple regression](https://doi.org/10.1111/j.1467-842X.1983.tb00390.x)
+  (1983), absolute loss.
+- **R. E. Tarone**, [A modified Bonferroni method for discrete data](https://pubmed.ncbi.nlm.nih.gov/2364136/)
+  (1990), attainable levels. **J. Hemerik and J. Goeman**,
+  [Exact testing with random permutations](https://doi.org/10.1007/s11749-017-0571-1)
+  (2018), Section 2 on group tests. **A. E. Yuan and W. Shou**,
+  [time-shift tests](https://doi.org/10.1371/journal.pbio.3002758)
+  (2024), Figure 2B on calibration. Method citations only. No article
+  text, figures or code from those papers are bundled.
 
 ## Adding credit
 
