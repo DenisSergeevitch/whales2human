@@ -2,6 +2,32 @@
 
 Run from the root of a clone with **Python 3.11 or newer**. We used Python 3.12.4. Keep source material outside the checkout. The commands below use the original researchers' files or small summaries of our own decisions. The [source ledger](../SOURCES.md) identifies which is which.
 
+## Twain
+
+[T-1527 report](../theories/current/twain.md) · [Figure and eight study comparisons](twain-archives.md) · [Plan](twain-plan.md) · [McCowan et al., S1527](../SOURCES.md#s1527-twain)
+
+Put the original `TimelineOfInteraction.pdf` from [Zenodo 8247515](https://zenodo.org/records/8247515) in an external directory `$D`. The two Python 3.11+ readers use Poppler's `pdftotext` (tested with 26.03.0). Run from the repository root. No downloaded code is executed.
+
+~~~sh
+python3 -I experiments/twain.py "$D/TimelineOfInteraction.pdf" > "$D/main.txt"
+python3 -I experiments/twain_check.py "$D/TimelineOfInteraction.pdf" > "$D/check.txt"
+python3 -I experiments/twain_figure.py "$D/TimelineOfInteraction.pdf" > "$D/twain.svg"
+diff -u experiments/twain.svg "$D/twain.svg"
+sed -E '/^(Clocks|Miss|.*ties)/d; s/ \[[0-9]+,[0-9]+\]//' "$D/main.txt" | diff -u "$D/check.txt" -
+~~~
+
+Expect no diff over 36 comparisons. The main reader checks the file hash, joins the 82 rows in order across the two page pairs, and reports ties, misses and exclusions. E is the broadcast trigger and T the whale trigger. The other reader uses raw text order and counts the union of possible shifts per trigger. It checks hits, denominators, null means and upper tails, not the quantiles. Both were written by the same agent.
+
+Use seconds 218 through 1300 inclusive, the first and last marked events relative to 11:16:00. Video outside those boundaries does not guarantee annotation coverage. This gives 1,083 integer positions and 1,082 nonzero rotations. In the block version use the first three full 300 s intervals from 218. Apply each of 299 nonzero offsets to the target marks within their own block. Exclude triggers whose response window crosses the boundary. One trigger can score at most one hit. Report the nearest-rank 2.5% and 97.5% counts over rotations. Do not use the wall-clock column to impute seconds for T33.
+
+For the optional post hoc check put both original MP4s in the same directory. With FFmpeg 7.1.1, Python 3.12, NumPy 2.5.5 and SciPy 1.18.1, run the following command using the interpreter with those packages.
+
+~~~sh
+python3 -I experiments/twain_audio.py "$D"
+~~~
+
+The script decodes each export to mono at 4 kHz and filters it at 100–1,100 Hz. It scans for normalized waveform similarity to its own 216.25–218.25 s segment, keeping positive peaks at least 3 s apart at a descriptive threshold of 0.19. Peak times use a fixed reference 0.75 s into the segment. Threshold, band and segment were chosen after inspecting the recording. Expect 38 matches in A, including the reference, and 36 in B. E8 and E17 have no B match within 100 ms. These are candidate matches to the repeated broadcast, not 36 new animal labels. The `approx` rows use the two rounded A peaks specified in the report. Different decoder builds may move peaks slightly.
+
 ## W04 with one endpoint missing
 
 [Results](../theories/failed/w04-first-mark.md) ·
