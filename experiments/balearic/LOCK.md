@@ -1,0 +1,5 @@
+# Balearic research lock and repository history
+
+The Watkins result was already known when this follow-up was designed. The team projected only region, year, dates, repertoire labels and coda identifiers from the new archive subset before freezing [the Balearic plan](PLAN.md). The fixed training used the same seven S01 development dates as Watkins and saved [its fitted output](training-lock.json) before opening the Balearic intervals or click counts. [PLAN.sha256](PLAN.sha256) and [TRAINING.sha256](TRAINING.sha256) identify the original plan and output. A separate replay used exact interval arithmetic to reconstruct the cohort and a separately formulated linear program to check the fit and scores.
+
+The original pre-score `balearic.py` had SHA-256 `d79ec9c300de1c9af7cf616ded68affaf5cb20b2b9fcd78e7bd0873e62819dc5`. The repository replay uses a sibling import of the packaged Watkins code and reads its development tag map directly. The original and packaged versions produce the same results on the verified inputs. This commit imports the research artifacts after scoring.
