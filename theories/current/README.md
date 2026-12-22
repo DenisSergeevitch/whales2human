@@ -46,6 +46,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-27 · Life stage from a whale's own codas](role-from-voice.md) | Young whales from units other than F, J and U, or later years, each compared with adults of its own unit and year. The pooled test on 14 whales was inconclusive. |
 | [T-287 · Young whales and tilt](young-tilt.md) | New synchronized pairs with both quick and slow openings from the same adults around calves, juveniles and adults. |
 | [T-341 · Following a turn](paired-turn-cue.md) | Seven of 112 paired openings qualified. None accelerated. One recipient turned with the caller, one turned against and five were neutral. Inconclusive. Seek both opening types during comparable turns on at least two new paired dates. |
+| [T-1216 · Order of changes](change-order.md) | Compare both directions after verified arrivals on new tag pairs with pre-cue observations. |
 | [T-37 · Entry and movement](entry-motion.md) | Independent clocks, movement and background noise at the start of a wearer series. |
 | [T-39 · Fourth click and turns](fourth-turn.md) | New paired tags with strong and weak accelerations at similar opening durations. See the [deployment audit](paired-records.md) before combining records. |
 | [T-225 · Count repetition after overlap](overlap-repeat.md) | The [matching audit](repeat-bounds.md) shows why new dates are needed. Test disjoint windows with validated caller labels on independent encounters. |

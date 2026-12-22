@@ -1648,6 +1648,12 @@ earlier activity ratio, observed log activity, three log forecasts and gain.
 Negative gain marks a loss. This reconstructs the test given the published
 role labels, processed sensors and W02 release cutoffs.
 
+## T-1216 · Order of changes
+
+[Evidence](../theories/current/change-order.md) · [Plan](change-order-plan.md) · [Dates](change-order.csv) · [Replay](change-order.py)
+
+Run `python3 -I experiments/change-order.py` from the root for the date arithmetic. The evidence page gives the source replay for S82R, S01. On 11 shared dates, agreement minus earlier agreement was −0.6 percentage points toward role 1 and +1.8 toward role 2.
+
 ## Partner rhythm change
 
 [T-271](../theories/failed/partner-shape.md) tests whether the preceding
