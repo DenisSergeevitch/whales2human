@@ -28060,6 +28060,10 @@ and a separate same-year match count and gain. The last check does not
 apply to study 9. Its `forecast` rows give baseline, adjusted probability
 and next-calendar-day outcome for the current companion.
 
+## T02 · Does a second recorder agree on the ornament?
+
+[Source check and replay](ornament-agreement.md) · [Plan and known evidence](ornament-agreement-plan.md). Of 407 S01 candidate links between recordings, 11 have either ornament flag positive and seven disagree. All five unequal-count disputes admit a timing match at 2 ms only with interior omissions. One equal-count dispute survives matching the caller's count sequence and local role pattern.
+
 ## T-1136 · Calf ascent
 
 [Plan](calf-path-plan.md) · [report](../theories/current/calf-path.md).
