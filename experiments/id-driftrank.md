@@ -75,3 +75,35 @@ ratio to adjoining context, and population standard deviations learned
 on the other drift. Sentinel peaks of −1 preserve empty attempts.
 Maximum score ties prefer earlier peaks. Both suggestions are withheld
 on collision. Trial histories and search windows are offline.
+
+## Last 136 files
+
+[Plan](id-driftrank-replay-plan.md) 44037ea45 · [Counts per date](id-driftrank-replay.txt)
+
+On the remaining manifest files both drifts failed 30% recovery in
+the primary disjoint test. Combined agreement was 451/477 (94.55%)
+but only 451/1,976 targets were found (22.82%). A separate Newton
+solver reproduced these totals from the feature tables. Keep the wide
+models frozen. All manifest files have now been used.
+
+| Held drift | Supported files | Disjoint hits / calls | Targets | Replacements | All hits / calls | All targets | All replacements |
+|---|---:|---:|---:|---:|---:|---:|---:|
+|4|44/57|81/87|658|6|558/585|3998|27|
+|17|72/79|370/390|1318|24|3080/3231|10102|168|
+
+Greedy separation uses the first through last reference marks.
+Feature windows and trials from the same file may remain dependent.
+The second drift exceeded 30% only on overlapping trials. The other
+reference never accounted for an error within 1 ms. The unmatched
+suggestions may include echoes or other genuine clicks.
+
+Continue from the replay above. The build downloads about 7 GB.
+The two final build arguments select shard zero of one. Four shards
+with indices 0 through 3 and total 4 give the same cache.
+
+```sh
+replay() { python3 -IB experiments/id_driftrank_replay.py "$D" "$S" ../search/experiments "$@"; }
+replay build 0 1
+replay score "$D/base--wide.csv" > "$D/final.txt"
+cmp "$D/final.txt" experiments/id-driftrank-replay.txt
+```
