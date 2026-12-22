@@ -105,3 +105,9 @@ On new paired recordings, measure arrivals and mark endings blind
 to the other tag. Repeat the frozen comparison with both caller
 directions represented and enough matched decisions to check prior
 slowing and depth together. Keep dates separate.
+
+[The T-471 history forecast](../failed/buzz-history.md) used 73 of
+these 91 decisions, including unmatched marks. Raising the chance
+of an ending after a positive cue hurt on both dates with at least
+five of each cue value. The six matched wins and the original
+coverage shortfall still stand.
