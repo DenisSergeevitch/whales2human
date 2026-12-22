@@ -209,6 +209,14 @@ def summary(all_rows, later):
         value = {"pulse": "far", "link": "wearer"}.get(key, True)
         ix = [i for i, r in enumerate(rows) if r.screens[key] == value]
         gain([rows[i] for i in ix], p[ix], key)
+    # Diagnostic added after development. No changes to the primary forecasts.
+    for key in ("main", "earlier"):
+        sub, q = predict(all_rows, later, key)
+        q[:, 3] = q[:, 2]
+        q[:, 4] = q[:, 3] - STEP*np.array([r.beat for r in sub])
+        gain(sub, q, f"motion step {key}")
+        if key == "main":
+            rotations(sub, q)
     for delta in (.10, .25):
         gain(*predict(all_rows, later, plant=delta), f"plant {delta}")
     if len(rows) < (30 if later else 100) or mixed < (2 if later else 4):
