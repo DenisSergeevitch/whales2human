@@ -89,6 +89,10 @@ test of which cycle contains the next wearer start.
 
 The [whole-track check](../../experiments/track-roles.md) found a small timing gain even under the least favorable assignment of a single role in each section, with the original training labels and clock fixed. All 59 rapid links in the two-choice sections switch either way. Some refits permit losses under adverse evaluation choices. This leaves the joint change of rhythm open.
 
+## Does an extra final click favor a later change?
+
+[Comparing directions on the same calls](../../experiments/ornament-time.md) adds a paired check to [#115](https://github.com/DenisSergeevitch/whales2human/pull/115), [#116](https://github.com/DenisSergeevitch/whales2human/pull/116) and [#1034](https://github.com/DenisSergeevitch/whales2human/pull/1034). On all S01 recorders the forward excess exceeds the backward excess for every maximum pairing. With one recorder per date, some equally large pairings reverse the difference. Even the original difference is not unusual under a whole-date symmetry check. Pairing itself can use a future start. For a listener test, identify the two callers independently and forecast the other caller's behavior using only information available at issue time.
+
 ## Which lag contrasts survive a change of callers?
 
 On the fixed S01 selection of [#1027](https://github.com/DenisSergeevitch/whales2human/pull/1027), [a bound over assignments](../../experiments/lag-deficit.md) shows that enough close pairs across labels force a shortage at one to three seconds relative to the short shifts. A reassignment keeping every close pair's same/different status can reverse the rebound at three to four seconds. Fixing label 1 as well as the number of labels and overlap statuses prevents that reversal. This limits what the lag pattern tells us about caller-specific responses. Try prediction given each caller's own timing and joint activity on independent recordings.

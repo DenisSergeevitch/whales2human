@@ -201,3 +201,16 @@ and checks the [delayed forecast](delayed-buzz.md) against the
 Both used the same four 2019 pairs. Of 1,737 recipient minutes in the
 depth study, 1,606 were also scored for a buzz. Keep both outcomes
 with their original deployment when reserving new observations.
+
+## Can an unknown return to regular clicks change the result?
+
+On the two 2017 pairs, keep [#153's](https://github.com/DenisSergeevitch/whales2human/pull/153)
+[onset forecasts on corrected clocks](../../experiments/buzz-clock-scores.md).
+Only 31 of 86 recorded zero pauses have a qualifying regular train
+within two seconds. Four have a later train and 51 remain unresolved.
+Four more outcomes are unknown among the longer pauses.
+[Even assigning all 55 in favor of the rate cue](../../experiments/buzz-regular.md#bound-the-effect-of-every-missing-outcome)
+leaves it behind a fixed increase on both dates. A constant .50 beats both
+on resolved cases. Keep the prediction retired. Check the early labels
+on `182a_48` and `182a_50` first: withdrawing those two would allow
+either ranking on July 1.
