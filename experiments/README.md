@@ -367,6 +367,10 @@ interpretation audit, not a held-out test or biological replication. See the
 
 [T-1427 · Weber's law in call timing](weber/README.md)
 
+[T-1609 · Calls and wind](wind/README.md)
+
+[T-1607 · The last call of an exchange](last-word/README.md)
+
 [T-1605 · Wear in common calls](worn-words/README.md)
 
 [T-1017 · Replay the two-tag spectral comparison](spectral-imitation.md#replay) · Inconclusive across dates.
@@ -13340,6 +13344,32 @@ starts. Check tied onsets against the entire segment. Rebuild
 timing screens and pulse flags directly and score as P plus one
 quarter of the difference. This recovered all triples, flags,
 individual errors and primary and pulse means on the same data.
+
+## Three tags with a sign error
+
+[Three tags with a sign error](../discoveries/compass-repair.md) needs Python 3.12, NumPy and SciPy. `D/S06` holds the 27 `prh` files of [S06](../SOURCES.md#s06-depth-and-posture) v2, for example from the [archive](https://data.mendeley.com/public-api/zip/msvscjgtfp/download/2).
+
+```sh
+R=experiments/compass-repair/repair.py
+python3 -I "$R" check "$D/S06"
+python3 -I "$R" turns "$D/S06"
+python3 -I "$R" placement "$D/S06"
+```
+
+Expect [check.txt](compass-repair/check.txt), [turns.txt](compass-repair/turns.txt) and [placement.txt](compass-repair/placement.txt), in under two minutes together.
+
+**Run a published program on repaired files.** Copy the inputs and this folder, repair the copy and give it the new checksums:
+
+```sh
+N="$D-repaired"; mkdir "$N"
+for f in "$D"/*; do [ "$(basename "$f")" = S06 ] || cp -R "$f" "$N"/; done
+python3 -I "$R" write "$D/S06" "$N/S06" mag
+cp -R experiments "$N-experiments"
+python3 -I "$R" patch "$D/S06" "$N/S06" "$N-experiments"
+python3 "$N-experiments/stillness.py" "$N" --only fresh
+```
+
+Use `acc` instead of `mag` to blame the accelerometer. Expect .4548, *p* .0158, and .0301 without 15_061. The other programs and what they should give are in [replays.csv](compass-repair/replays.csv). Their inputs are described in their own sections.
 
 ## Overdue return
 
@@ -39670,6 +39700,17 @@ in order are change in absolute travel, next absolute travel and the
 earlier change. Summary columns follow that order. Bounds show maximum
 pair count then minimum and maximum wins.
 
+## Broken clocks
+
+[Plan](broken-clocks-plan.md) · [T-1627 · Broken trains](../theories/failed/broken-clocks.md) · Python 3.14.8, NumPy 2.5.5 and SciPy 1.18.1.
+
+```sh
+python -I experiments/broken_clocks.py ../clall.txt
+python -I experiments/broken_clocks_check.py ../clall.txt
+```
+
+Zero of ten candidate pairs matched. The positive control gave three separated minutes and the strongest cross-date decoy one. A separate endpoint-bin enumeration compared elapsed times directly and recovered zero candidate hits, 21 control origins and both additional ab origins.
+
 ## T-784 Depth surprise
 
 [Plan](depth-surprise-plan.md) · [Further checks](depth-surprise-check.md) · [Report](../theories/failed/depth-surprise.md)
@@ -40035,4 +40076,41 @@ share the type in 41 forecasts (excess +0.0268) and not in 238
 (peers kept; 39.9% at or below). *Replaced: "matched peers 123/129 vs
 105.17 with the template at 113.17 on the same 129" was listed
 without the caveat.*
+
+## Received dive
+
+[T-1611 report](../theories/failed/received-dive.md) · [plan](received-dive-plan.md) · [Burslem et al. S117A](../SOURCES.md#s117a-azores-audit). Python 3.11+ and FFmpeg for the optional film check. Use a directory outside the checkout. Each input is checked against its v1 SHA-256 before use.
+
+```sh
+D=$(mktemp -d)
+curl -fLsS 'https://osf.io/download/y3htf/?version=1' -o "$D/aco"
+curl -fLsS 'https://osf.io/download/56b7j/?version=1' -o "$D/vis"
+python3 -I experiments/received_dive.py "$D"
+curl -fLsS 'https://osf.io/download/fvwcd/?version=1' -o "$D/film.mp4"
+python3 -I experiments/received_dive.py "$D" --audio
+```
+
+Expect cue, persistence and elapsed errors (1, 5, 0), rotation 42/1050 and recount 85 1 0. The independent recount uses manually transcribed windows. No user labeling required. The audio option checks first-channel transients and does not change predictions.
+
+## One body
+
+[Plan](one-body-plan.md) · [T-1628 · One body, two tags](../theories/current/one-body.md) · Python 3.14.8.
+
+```sh
+python -I experiments/one_body.py ../clall.txt
+python -I experiments/one_body_check.py ../clall.txt
+```
+
+For unequal rhythms the depth screen retained 0/57 minutes on one whale and 258/305 on two, against accepting all by rhythm alone. Independent binning by ceiling of elapsed time and the second smallest depth difference reproduced both nominal counts.
+
+## Med stop
+
+[Plan](med-stop-plan.md) · [T-1629 · Two-minute warning](../theories/failed/med-stop.md) · Python 3.14.8.
+
+```sh
+python -I experiments/med_stop.py ../clall.txt
+python -I experiments/med_stop_check.py ../clall.txt
+```
+
+Two of six B runs ended against 1.67 expected at the same age. Excess .056 missed the .20 target. The second program starts from each B run on its local clock, searches sorted warnings and recovers six opportunities, two ends and 1.667 expected.
 

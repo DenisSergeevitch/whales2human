@@ -1,0 +1,12 @@
+Pacific                              count    dates 206  wind 1.4 to 6.3 m/s  r +0.033  3 to 10 m/s +2.2% (-6.3% to +11.5%)  p 0.6724  one-sided 0.4058
+Pacific                              tempo    dates 206  wind 1.4 to 6.3 m/s  r +0.050  3 to 10 m/s +3.1% (-4.1% to +10.9%)  p 0.4933  one-sided 0.1944
+Pacific                              repeats  dates 178  wind 1.4 to 6.3 m/s  r -0.071  3 to 10 m/s -2.1 points (-6.0 points to +1.8 points)  p 0.4118  one-sided 0.3212
+Mediterranean                        count    dates  83  wind 2.3 to 5.1 m/s  r -0.243  3 to 10 m/s -7.1% (-13.0% to -0.9%)  p 0.0626  one-sided 0.0263
+Mediterranean                        tempo    dates  83  wind 2.3 to 5.1 m/s  r -0.028  3 to 10 m/s -2.2% (-16.3% to +14.2%)  p 0.8153  one-sided 0.4078
+Mediterranean                        repeats  dates  56  wind 2.5 to 5.1 m/s  r -0.081  3 to 10 m/s -2.5 points (-10.0 points to +5.0 points)  p 0.5898  one-sided 0.2473
+Dominica                             count    dates  90  wind 4.1 to 9.1 m/s  r +0.131  3 to 10 m/s +3.8% (-5.1% to +13.4%)  p 0.2221  one-sided 0.0942
+Dominica                             tempo    dates  90  wind 4.1 to 9.1 m/s  r -0.155  3 to 10 m/s -17.1% (-46.7% to +29.0%)  p 0.2028  one-sided 0.1017
+Mediterranean + Dominica             count    dates 173  wind 2.6 to 8.5 m/s  r -0.011  3 to 10 m/s -0.3% (-5.4% to +5.0%)  p 0.8920  one-sided 0.4554
+Mediterranean + Dominica             tempo    dates 173  wind 2.6 to 8.5 m/s  r -0.119  3 to 10 m/s -12.0% (-26.8% to +5.8%)  p 0.1254  one-sided 0.0633
+Pacific + Mediterranean + Dominica   count    dates 379  wind 1.6 to 7.8 m/s  r +0.019  3 to 10 m/s +1.0% (-4.8% to +7.1%)  p 0.7644  one-sided 0.4417
+Pacific + Mediterranean + Dominica   tempo    dates 379  wind 1.6 to 7.8 m/s  r -0.054  3 to 10 m/s -4.5% (-11.9% to +3.4%)  p 0.2846  one-sided 0.1653

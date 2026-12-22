@@ -1,0 +1,19 @@
+page,program,quantity,original_files,magnetometer_turned,accelerometer_turned,verdict
+theories/current/stillness.md,stillness.py --only fresh,"prediction 1: share outranked, p by date, p without the date with most calls (each p .025 allowed)",.4470 .0040 .0088,.4548 .0158 .0301,.4548 .0158 .0301,held -> inconclusive
+theories/current/stillness.md,stillness.py --only rest,"prediction 3: the same",.4250 .0037 .0072,.4240 .0046 .0087,.4240 .0046 .0087,unchanged
+theories/current/stillness.md,stillness.py --followup,"both together after the call: share, p by date, p without the date with most calls",.436 .0021 .0050,.440 .0036 .0095,not run,unchanged
+theories/current/stillness.md,stillness.py --followup,"deeper after than before the call: p",.2717,.2624,not run,unchanged
+theories/current/heard-call.md,heard_call.py,"largest distance and p after the call, before the call",.1170 .0041 .1529 .0001,.1170 .0044 .1548 .0001,not run,unchanged
+theories/failed/alignment.md,alignment.py,"date-mean error in degrees, history and with the cue",8.113 8.589,5.885 6.474,6.606 6.630,unchanged
+theories/failed/alignment.md,alignment.py --details --audit,"pairs that got closer, of these B turned away",31 8,33 9,33 10,unchanged
+experiments/README.md#recipient-turns,recipient_turn.py,saving in degrees with the tempo,-0.2405,-0.2415,-0.2415,unchanged
+theories/failed/cumulative-turn.md,cumulative_turn.py,saving in degrees with the cue (0.10 needed),-0.0035,-0.0034,-0.0034,unchanged
+theories/failed/rare-turn.md,rare_turn.py,gain on the later dates,-0.00815,-0.00802,-0.00802,unchanged
+theories/failed/matched-turn.md,matched_turn.py,"separate date: better in 16, change of squared error",7 +3.04%,7 +2.96%,7 +2.92%,unchanged
+theories/current/fourth-turn.md,bend.py,saving in degrees with the cue (0.5 needed),0.089,0.091,0.091,unchanged
+theories/failed/paired-swing.md,paired_swing.py,windows of 50 with a larger swing,24,25,25,unchanged
+theories/failed/turn-window.md,turn_window.py,"three earlier dates: difference between listener and caller, listener better on 29 April 2014",-0.1251 2 of 11,-0.1057 4 of 11,-0.1057 4 of 11,unchanged
+theories/failed/turn-excess.md,turn-excess/score.py,change of error with the cue on seven dates,+0.178%,+0.182%,+0.113%,unchanged
+theories/failed/turn-allocation.md,turn-allocation/score.py,change of error with the cue on seven dates,+0.243%,+0.207%,+0.247%,unchanged
+theories/failed/incoming-rotation.md,incoming/score.py,change of error with the caller label on earlier dates (other whale's calls),+0.839%,+0.929%,+0.914%,unchanged
+theories/current/paired-turn-cue.md,paired-turn-cue/turn.py,"openings that qualified, strict and broad",7 20,7 24,7 24,unchanged
