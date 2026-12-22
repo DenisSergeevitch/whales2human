@@ -1,6 +1,6 @@
 # T01 · Public multi-tag archive audit against the paired-data gate (2026-12-22)
 
-[T01 · Dive intentions](dive-intention.md) · [Paired-data gate](paired-data.md) · @svetamorag (with Antigravity agent) · PR TBD · 2026-12-22 · exploratory inventory audit (no outcomes scored)
+[T01 · Dive intentions](dive-intention.md) · [Paired-data gate](paired-data.md) · @svetamorag (with Antigravity agent) · [#1476](https://github.com/DenisSergeevitch/whales2human/pull/1476) · 2026-12-22 · exploratory inventory audit (no outcomes scored)
 
 **Zero of 16 audited public multi-tag and comparison archive groups currently pass the nine-gate [paired-data.md](paired-data.md) checklist for an independent T01 dive-departure listener test.** Running the repository's [blinded inventory checker](../../tools/check_pair_inventory.py) over all 16 public groups yields **`groups 16 candidates 0`**, with every group failing `source_verified` (16/16), `both_tempos` (16/16), and `prior_coverage` (16/16). In particular:
 
