@@ -1121,6 +1121,15 @@ stereo frames. The spectral check recovers the control in clip 1260.
 python3 -I experiments/listener_sensitivity.py
 ```
 
+## Win counts of useless cues
+
+[Result](seven-date-null.md). Shuffled cues win at least five of seven dates in
+27.4% of runs, 5% to 85% by screen. Needs NumPy and S01, under two minutes.
+
+```sh
+python -I experiments/seven_date_null.py "$D/S01/sperm-whale-dialogues.csv"
+```
+
 ## Listener depth
 
 [F05](../theories/failed/fast-listener.md) uses the [S01](../SOURCES.md#s01-dominica-dialogues) dialogue CSV from [Start with one file](#start-with-one-file) and the [S06](../SOURCES.md#s06-depth-and-posture) v2 tag files from [Dive forecasts](#dive-forecasts). Download the listed files manually to the same external `D` directory. The listener script checks SHA-256 against [inputs.sha256](inputs.sha256). It reads eleven of the twelve sensor files. The third-ranked 078b contributes only to the annotation inventory. No manual row selection or audio interpretation is needed to reproduce these calculations.
