@@ -1,6 +1,7 @@
 """Offline release checks. Run with python3 -I experiments/test_inputs.py."""
 import hashlib
 from pathlib import Path
+from runpy import run_path
 import shutil
 import subprocess
 import sys
@@ -83,6 +84,39 @@ class ReleaseChecks(unittest.TestCase):
         self.assertTrue(set(keys) <= shared)
         self.assertEqual(sum(k.startswith("S06/") for k in keys), 12)
         self.assertNotIn("S06/sw16_103aprh10.mat", keys)
+
+    def test_study_sees_only_launch_and_its_own_supplement(self):
+        self.pin(DIALOGUES, CSV)
+        sensor = "S06/sw16_103aprh10.mat"
+        self.pin(sensor, b"later", launch=False)
+        self.pin("S06/unrelated.mat", b"another study", launch=False)
+        extra = self.scripts / "study.sha256"
+        extra.write_text(f"{hashlib.sha256(b'later').hexdigest()}  {sensor}\n")
+        select = run_path(str(self.scripts / "check_inputs.py"))["study_manifest"]
+        self.assertEqual(set(select()), {DIALOGUES})
+        self.assertEqual(set(select(extra.name)), {DIALOGUES, sensor})
+        self.assertEqual(set(select()), {DIALOGUES})
+
+    def test_study_rejects_conflicts_and_duplicate_pins(self):
+        self.pin(DIALOGUES, CSV)
+        self.pin("retag.csv", b"later", launch=False)
+        first, later = self.manifest.read_text().splitlines(keepends=True)
+        extra = self.scripts / "study.sha256"
+        for rows, reason in [(first, "Duplicate launch"), (later * 2, "Duplicate entry"),
+                             (first.replace(DIALOGUES, "retag.csv"), "Conflicting hashes")]:
+            with self.subTest(reason=reason):
+                extra.write_text(rows)
+                select = run_path(str(self.scripts / "check_inputs.py"))["study_manifest"]
+                with self.assertRaisesRegex(ValueError, reason):
+                    select(extra.name)
+
+    def test_replay_manifests_keep_the_2016_sensor_separate(self):
+        select = run_path(str(HERE / "check_inputs.py"))["study_manifest"]
+        launch = set(select())
+        for study, table in [("bend", "retag.csv"), ("pulse_turn_5s", "retagged/codas.csv")]:
+            with self.subTest(study=study):
+                files = set(select(study + ".sha256"))
+                self.assertEqual(files, launch | {table, "S06/sw16_103aprh10.mat"})
 
     def test_missing_or_duplicate_launch_key_fails(self):
         self.pin(DIALOGUES, CSV)

@@ -66,7 +66,7 @@ Added 2026-12-21 after the first result and the reviews of [#474](https://github
 
 Added 2026-12-22 after the [maintainer's review](https://github.com/DenisSergeevitch/whales2human/pull/474#pullrequestreview-6453447942). The text above is still unchanged.
 
-- **Source label.** The claim section cites "S-PUB", which is no entry in [SOURCES.md](../SOURCES.md). The preprint's entry is [S-WLM](../SOURCES.md#s-wlm-whalelm-preprint).
+- **Source label.** The claim section cites "S-PUB". In [SOURCES.md](../SOURCES.md) that entry holds other papers. The preprint's entry is [S-WLM](../SOURCES.md#s-wlm-whalelm-preprint).
 - **Long `1+1+3`.** The claim section says the long `1+1+3` type. The acoustic distinction below it then takes any `guy_coda_type == "1+1+3"`, and the plan did not say that this is wider. The planned label stays as written. The script now also prints a long-only line, post hoc, with a cut of 1.075 s on coda duration chosen after the outcomes were seen.
 - **Odds ratio.** "Fisher odds ratio 8.94, p = 8.2e-7" does not follow from the two percentages, which give 8.46. The bioRxiv text prints it in the next sentence, on pre-dive call sequences that mostly contain a repeated `1+1+3/5` coda, and a later version attaches it to the percentages. The preprint gives no counts.
 - **Exchange and baseline.** The claim section says that the main text defines no exchange and names no baseline, and that the supplement was not read. Two passages of the supplement were read on 2026-12-22. Its glossary calls an exchange a period in which codas are made by more than one whale. Its section 2.2 tests a baseline from the whale's current state as predicted from the calls. Neither changes a planned rule.

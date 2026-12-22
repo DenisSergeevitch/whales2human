@@ -9,12 +9,12 @@ base = Path(__file__).resolve().parent
 sys.path.insert(0, str(base.parent))
 import caller_state_score as cs
 from recipient_turn import PRIMARY, sensors
-root = Path(sys.argv[1])
-out = Path(sys.argv[2])
-out.mkdir(parents=True, exist_ok=False)
-assert len(set(PRIMARY.values())) == len(PRIMARY)
-with (root/'Assayag/roles.csv').open() as f:
-    labels = {r['codaNUM2018']: r for r in csv.DictReader(f)}
+def load_labels(root):
+    assert len(set(PRIMARY.values())) == len(PRIMARY)
+    with (root/'Assayag/roles.csv').open() as f:
+        return {r['codaNUM2018']: r for r in csv.DictReader(f)}
+
+
 tables = defaultdict(list)
 
 
@@ -22,7 +22,7 @@ def emit(table, **row):
     tables[table].append(row)
 
 
-def build(auto):
+def build(auto, root, labels):
     panel = cs.panel(root, auto)
     for tag, date in PRIMARY.items():
         subset = [r for r in panel if r['tag'] == tag]
@@ -65,7 +65,7 @@ def build(auto):
 
 
 def evaluate(auto, history):
-    rows = list(build(auto))
+    rows = list(build(auto, root, labels))
     panel = ('auto' if auto else 'manual') + ('_history' if history else '')
     tags = np.array([r['tag'] for r in rows])
     blocks = np.array([r['block'] for r in rows])
@@ -152,11 +152,16 @@ def evaluate(auto, history):
              past_corr=np.corrcoef(d[idx], [r['past'] for r in rows if r['tag']==tag])[0, 1],
              future_corr=np.corrcoef(d[idx], [r['lead'] for r in rows if r['tag']==tag])[0, 1])
 
-for auto in (False, True):
-    for history in (False, True):
-        evaluate(auto, history)
-for name, data in tables.items():
-    with (out/(name+'.csv')).open('w', newline='') as f:
-        writer = csv.DictWriter(f, fieldnames=data[0])
-        writer.writeheader()
-        writer.writerows(data)
+if __name__ == '__main__':
+    root = Path(sys.argv[1])
+    out = Path(sys.argv[2])
+    out.mkdir(parents=True, exist_ok=False)
+    labels = load_labels(root)
+    for auto in (False, True):
+        for history in (False, True):
+            evaluate(auto, history)
+    for name, data in tables.items():
+        with (out/(name+'.csv')).open('w', newline='') as f:
+            writer = csv.DictWriter(f, fieldnames=data[0])
+            writer.writeheader()
+            writer.writerows(data)

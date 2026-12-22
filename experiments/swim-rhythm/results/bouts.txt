@@ -1,0 +1,35 @@
+gap 15 s  own   around: mean u 0.582  p 0.177  dates 11  calls 591  bouts 140
+gap 15 s  own   before: mean u 0.585  p 0.180  dates 10  calls 315  bouts 91
+gap 15 s  other around: mean u 0.554  p 0.263  dates 12  calls 978  bouts 137
+gap 15 s  other before: mean u 0.486  p 0.550  dates 8  calls 563  bouts 106
+gap 30 s  own   around: mean u 0.576  p 0.192  dates 11  calls 591  bouts 109
+gap 30 s  own   before: mean u 0.624  p 0.088  dates 10  calls 315  bouts 76
+gap 30 s  other around: mean u 0.589  p 0.154  dates 11  calls 964  bouts 100
+gap 30 s  other before: mean u 0.459  p 0.652  dates 8  calls 563  bouts 78
+gap 60 s  own   around: mean u 0.568  p 0.220  dates 11  calls 591  bouts 91
+gap 60 s  own   before: mean u 0.602  p 0.137  dates 10  calls 315  bouts 66
+gap 60 s  other around: mean u 0.603  p 0.117  dates 11  calls 964  bouts 88
+gap 60 s  other before: mean u 0.518  p 0.434  dates 8  calls 544  bouts 68
+planted share 0.00  found in 0.050 of sets
+planted share 0.10  found in 0.190 of sets
+planted share 0.20  found in 0.660 of sets
+planted share 0.33  found in 0.990 of sets
+planted share 0.50  found in 1.000 of sets
+coherence of strokes over 20 s, at own calls and 30 to 600 s away
+  sw106a 0.520 0.627
+  sw106b 0.506 0.481
+  sw114b 0.460 0.601
+  sw119b 0.652 0.391
+  sw061b 0.462 0.517
+  sw078a 0.518 0.373
+  sw078c 0.388 0.444
+  sw085a 0.644 0.501
+  sw090a 0.539 0.509
+  sw090b 0.554 0.602
+  sw091a 0.684 0.545
+  sw091b 0.662 0.615
+  sw100a 0.404 0.645
+  sw100b 0.713 0.547
+  sw103a 0.642 0.587
+  sw133a 0.497 0.529
+  steadier at calls on 9 of 16 tags, mean difference +0.021

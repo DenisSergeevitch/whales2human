@@ -1,0 +1,2 @@
+Pacific: groups 181  beta by pairs +0.22, without a tenth of the dates +0.10 to +0.30  rank correlation of error and gap -0.19
+Dominica: groups 30  beta by pairs +0.15, without a tenth of the dates +0.12 to +0.30  rank correlation of error and gap +0.35

@@ -1,0 +1,9 @@
+Development training counts, raw/scoreable/invalid:
+  2014-04-16: 107/79/0
+  2014-04-24: 50/50/0
+  2014-04-29: 95/93/0
+  2015-03-02: 1284/1034/0
+  2015-03-19: 185/182/0
+  2015-03-26: 436/429/0
+  2015-03-31: 334/332/0
+Locked coefficient +1.500000000000; training outcome median 171.962500 ms

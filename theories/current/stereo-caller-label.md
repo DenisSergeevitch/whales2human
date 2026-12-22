@@ -18,7 +18,7 @@ to test.
   can drift or jump as the tag moves. The label uses no loudness, no
   `Focal` flag and no table pulse interval, but it does use the
   annotated click times.
-  - Our open [tag audio audit (#748)](https://github.com/DenisSergeevitch/whales2human/pull/748)
+  - Our [tag audio audit (#748, merged 2026-12-22)](https://github.com/DenisSergeevitch/whales2human/pull/748)
     found that the table's caller labels track loudness, so agreement
     with them cannot validate identity. Its stereo rule, one
     absolute-lag threshold against the focal flag, was uninformative
@@ -311,7 +311,7 @@ script). These numbers do not change the frozen verdict.
     on one whale). One source without labels crosses 4 µs in 6 % of
     consecutive codas 2–5 s apart (see the post hoc section above).
 - **Hydrophone spacing unverified.** No published spacing was found for
-  the DSWP DTAG-3. DTAG-2 used 2.5 cm ([Shaffer et al. 2013](https://doi.org/10.1121/1.4776177)).
+  the DSWP DTAG-3. DTAG-2 used 2.5 cm ([Shaffer et al. 2013](https://doi.org/10.1121/1.4776177), who write "DTag" without a version).
   Coda delays measured on at least 5 clicks span −28.5 to +12.8 µs
   (41.3 µs). A constant channel offset shifts this range but cannot
   widen it, so either the spacing is at least about 3.1 cm (3.05–3.18 cm

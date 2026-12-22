@@ -8,23 +8,23 @@ from pathlib import Path
 
 
 @cache
-def manifest():
+def manifest(filename="inputs.sha256"):
     entries = {}
-    path = Path(__file__).resolve().with_name("inputs.sha256")
+    path = Path(__file__).resolve().with_name(filename)
     try:
         lines = path.read_text(encoding="utf-8").splitlines()
     except OSError as exc:
-        raise ValueError(f"Cannot read inputs.sha256 ({exc.strerror})") from exc
+        raise ValueError(f"Cannot read {filename} ({exc.strerror})") from exc
     for number, line in enumerate(lines, 1):
         match = re.fullmatch(r"([0-9a-f]{64})  ([\w-][\w.-]*(?:/[\w-][\w.-]*)*)", line)
         if not match:
-            raise ValueError(f"Invalid inputs.sha256 line {number}")
+            raise ValueError(f"Invalid {filename} line {number}")
         digest, key = match.groups()
         if key in entries:
-            raise ValueError(f"Duplicate entry for {key} in inputs.sha256")
+            raise ValueError(f"Duplicate entry for {key} in {filename}")
         entries[key] = digest
     if not entries:
-        raise ValueError("Empty inputs.sha256")
+        raise ValueError(f"Empty {filename}")
     return entries
 
 
@@ -60,6 +60,21 @@ def launch_keys():
             raise ValueError(f"{key} from {path.name} is missing from inputs.sha256")
         seen.add(key)
     return keys
+
+
+def study_manifest(supplement=None):
+    """Select the fixed launch files and, optionally, one study's extra paths."""
+    shared = manifest()
+    selected = {key: shared[key] for key in launch_keys()}
+    if supplement:
+        for key, digest in manifest(supplement).items():
+            if key in selected:
+                raise ValueError(f"Duplicate launch entry for {key} in {supplement}")
+            # Later studies may also need this path in the shared inventory.
+            if key in shared and shared[key] != digest:
+                raise ValueError(f"Conflicting hashes for {key} in {supplement} and inputs.sha256")
+            selected[key] = digest
+    return selected
 
 
 def main():

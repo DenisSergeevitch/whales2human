@@ -8,6 +8,8 @@ direct pulse can span at most 52.08 ms. This rules out that
 combination of assignments, timing and direct paths. It does not tell
 us which assumption failed.
 
+*Update, 22 December 2026: [T-1218](../current/vertical-line.md) finds which assumption failed. The hydrophones are about 25 m apart, not 20, and the cable bends. The clocks are in step. On such a cable the path of file 005 is possible.*
+
 We had hoped to test whether a second whale could wait for another's
 first gap, on a different day from [W03](../../discoveries/paired-starts.md).
 Our detector found **no usable pair**. The failed method and the
@@ -131,3 +133,17 @@ All analyses use one date. The next test needs verified channel mapping,
 timing calibration and independent direct-path assignments before testing
 [shared rhythm](../current/shared-rhythm.md) or an arrival reversal
 like [F01](rapid-invitation.md).
+
+*Later evidence, 2026-12-21, corrected 2026-12-22 ([#750](https://github.com/DenisSergeevitch/whales2human/pull/750)).*
+On the same 30 files, [array identity](../current/array-identity.md#what-can-produce-the-channel-4-contrast-after-review)
+found two interleaved sources whose lags agree within 1 ms on channels
+1 and 5 but differ by 10.20 ms on channel 4. Distant direct arrivals on
+the published straight line cannot produce that, and constant clock
+offsets cancel in the comparison. Close sources with large clock
+offsets, a different arrival matched on channel 4, or a longer line
+bent at channel 3 (measured in the open
+[#1218](https://github.com/DenisSergeevitch/whales2human/pull/1218))
+can. Bending cannot by itself lengthen a direct-path span; wider
+spacing can: at 25 m, as #1218 measures, the clicks matched there exceed
+the bound 10 and 19 times instead of 315 and 266.
+The counts and the verdict on this page are unchanged.

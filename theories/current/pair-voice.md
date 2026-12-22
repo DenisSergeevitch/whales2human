@@ -219,8 +219,9 @@ These are post hoc checks.
 These checks are post hoc. An open audit,
 [#748](https://github.com/DenisSergeevitch/whales2human/pull/748),
 reports from blind waveform readings that S19A IPIs of codas not made by the tag wearer are wrong in
-**22.5%** of cases (census, 17.0–29.5%; 31.6% in the first sample). Most
-errors are half readings or an early arrival taken as the first pulse.
+**22.5%** of cases (census, 17.0–29.5%; 31.6% in the first sample). About
+a quarter of the table's errors are half readings, and most of the rest
+read 0.64–0.85 of the true interval.
 Every link here has one such far view. That PR's bound script imports this
 branch's `pair_voice.py` unchanged and reruns the frozen rule. In each of 200
 draws it corrupts every far view at random with that probability: doubled in
@@ -246,6 +247,17 @@ This is a worst case for these links. The two tags' S19A values agree within
 0.10 ms on 60 of 68 links on 31 March and 39 of 48 on 1 April. The near-view
 counts above do not use far views at all. We reran the script on this branch
 and reproduced both tables exactly.
+
+**Corrected bound ([#748](https://github.com/DenisSergeevitch/whales2human/pull/748), 2026-12-22).**
+After review, #748 replaced the uniform model above with the profile it
+measured: the error probability depends on the table value, 19 of 20
+errors are too low, all at 2.72 ms or below, and a quarter are halves.
+Only 21 of the 583 non-wearer values on these four tags are that low.
+With that model, two voices hold in 200 of 200 draws on 1 April and in
+150 of 200 on 31 March. Every changed draw on 31 March contains a
+simulated too-high error, the audit's single error of that kind. The
+uniform runs above are an unrealistic worst case
+([bounds](audio-ipi.md#what-depends-on-non-wearer-table-ipis)).
 
 ## Checks against the obvious objections
 

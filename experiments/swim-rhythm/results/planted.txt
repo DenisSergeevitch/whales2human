@@ -1,0 +1,7 @@
+stroke rate, Hz {'sw106a': 0.155, 'sw106b': 0.21, 'sw114a': 0.205, 'sw114b': 0.18, 'sw119a': 0.205, 'sw119b': 0.225, 'sw061b': 0.175, 'sw078a': 0.185, 'sw078b': 0.195, 'sw078c': 0.235, 'sw085a': 0.195, 'sw090a': 0.185, 'sw090b': 0.19, 'sw091a': 0.21, 'sw091b': 0.21, 'sw097a': 0.215, 'sw100a': 0.205, 'sw100b': 0.22, 'sw103a': 0.2, 'sw115b': 0.215, 'sw133a': 0.19, 'sw134a': 0.205}
+own codas that count {'sw106a': 19, 'sw106b': 28, 'sw114a': 0, 'sw114b': 22, 'sw119a': 8, 'sw119b': 13, 'sw061b': 154, 'sw078a': 26, 'sw078b': 6, 'sw078c': 10, 'sw085a': 61, 'sw090a': 71, 'sw090b': 28, 'sw091a': 22, 'sw091b': 40, 'sw097a': 5, 'sw100a': 13, 'sw100b': 34, 'sw103a': 34, 'sw115b': 5, 'sw133a': 16, 'sw134a': 3} 618
+share moved 0.00  found in 0.035 of sets  mean u 0.509  dates 10
+share moved 0.10  found in 0.145 of sets  mean u 0.549  dates 9
+share moved 0.20  found in 0.615 of sets  mean u 0.651  dates 9
+share moved 0.33  found in 1.000 of sets  mean u 0.785  dates 10
+share moved 0.50  found in 1.000 of sets  mean u 0.909  dates 9

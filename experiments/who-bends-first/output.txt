@@ -1,0 +1,72 @@
+$ who_bends_first.py S06 --plan
+10 joint departures, 10 stays that ended apart, 49 other departures
+  other departures: from the bend to gone, median 2.8 s, middle half 2.1 to 3.5, over 30 s in 0
+
+$ who_bends_first.py S06   (as planned; two gaps are a slipped tag, see corrected.py)
+from the first bend to the second: median 7.9 s; within 3 s in 2 of 10, within 10 s in 5
+  the second bent before the first was gone in 4 of 10  -> the second may follow the departure
+  headings alike in the last minute, together: rank 0.56 among the minutes of the same stay (9 stays, .50 by luck), p 0.2902
+  headings alike in the last minute, apart: rank 0.80 among the minutes of the same stay (7 stays, .50 by luck), p 0.0034
+
+$ corrected.py S06 --plan
+other departures: 49, level at the surface missing in 1, more than 20 degrees from flat in 0
+  from the bend to gone, median 2.8 s, middle half 2.3 to 3.1, over 30 s in 0
+
+$ corrected.py S06
+pair, seconds from the first bend to the second, level at the surface of the two tags in degrees, bend to gone in seconds
+  14_119a/b:  10.2  levels -8 and +4, bend to gone 2.4 and 2.3
+  15_061b/c:   0.1  levels -0 and +0, bend to gone 2.3 and 3.5, second bent before the first was gone
+  15_061b/c:  15.7  levels -0 and +1, bend to gone 2.7 and 3.5
+  15_061b/c:   4.7  levels -0 and +0, bend to gone 2.2 and 3.0
+  15_090a/b:   4.8  levels +0 and +13, bend to gone 3.0 and 3.7
+  15_090a/b:   0.4  levels -0 and +13, bend to gone 4.6 and 4.0, second bent before the first was gone
+  15_090a/b:   0.5  levels +1 and -43, bend to gone 3.4 and 4.2, second bent before the first was gone
+  15_090a/b:   3.9  levels +0 and -52, bend to gone 3.3 and 0.4
+  15_091a/b:  24.4  levels -0 and +13, bend to gone 1.8 and 4.2
+  15_091a/b:   3.6  levels +0 and +12, bend to gone 1.8 and 3.8
+median 4.3 s; within 3 s in 3 of 10, within 10 s in 7
+  the second bent before the first was gone in 3 of 10  -> the second may follow the departure
+  headings alike in the last minute, together: rank 0.60 (10 stays, .50 by luck), p 0.1302
+  headings alike in the last minute, apart: rank 0.79 (7 stays, .50 by luck), p 0.0024
+
+$ checks.py S06
+  corrected                    10 pairs, median  4.3 s, within 3 s 3, within 10 s 7, second bent before the first was gone 3
+  bend at 5 degrees            10 pairs, median  3.9 s, within 3 s 4, within 10 s 7, second bent before the first was gone 4
+  bend at 20 degrees           10 pairs, median  4.3 s, within 3 s 3, within 10 s 7, second bent before the first was gone 3
+  level from 60 to 20 s before 10 pairs, median  4.3 s, within 3 s 3, within 10 s 7, second bent before the first was gone 3
+  level from 300 to 20 s before 10 pairs, median  4.2 s, within 3 s 3, within 10 s 7, second bent before the first was gone 3
+  level from 120 to 40 s before 10 pairs, median  4.2 s, within 3 s 3, within 10 s 7, second bent before the first was gone 3
+  without the two shifted       8 pairs, median  4.7 s, within 3 s 2, within 10 s 5, second bent before the first was gone 2
+  no pitch at all: from the first whale below 2 m to the second, median 4.0 s, within 3 s 4, within 10 s 7
+  without sw14_119              9 pairs, median  3.9 s, within 3 s 3, within 10 s 7, second bent before the first was gone 3
+  without sw15_061              7 pairs, median  3.9 s, within 3 s 2, within 10 s 5, second bent before the first was gone 2
+  without sw15_090              6 pairs, median  7.4 s, within 3 s 1, within 10 s 3, second bent before the first was gone 1
+  without sw15_091              8 pairs, median  4.3 s, within 3 s 3, within 10 s 6, second bent before the first was gone 3
+  second tag moved by -2 s     10 pairs, median  4.6 s, within 3 s 5, within 10 s 8, second bent before the first was gone 5
+  second tag moved by -1 s     10 pairs, median  4.3 s, within 3 s 5, within 10 s 8, second bent before the first was gone 4
+  second tag moved by +1 s     10 pairs, median  4.2 s, within 3 s 3, within 10 s 7, second bent before the first was gone 3
+  second tag moved by +2 s     10 pairs, median  4.2 s, within 3 s 5, within 10 s 7, second bent before the first was gone 5
+  first to bend: 14_119a 1, 15_061b 1, 15_061c 2, 15_090a 2, 15_090b 2, 15_091a 2
+  the first to bend is also the first below 10 m in 9 of 10
+  headings alike in the last 30 s: rank 0.57 (10 stays), p 0.2278
+  headings alike in the last 120 s: rank 0.63 (10 stays), p 0.0729
+  mean cosine between the headings in the last minute, median +0.98, above .7 in 9 of 10
+
+$ after.py S06
+  to  10 m: first  10.8 s, second  10.8 s, second quicker in 7 of 10, two-sided p 0.857; in these pairs lag at the bend 4.3 s, at this depth 3.6 s, smaller in 6; second against its own other dives +0.4 s
+  to  20 m: first  18.9 s, second  19.0 s, second quicker in 6 of 10, two-sided p 0.654; in these pairs lag at the bend 4.3 s, at this depth 3.4 s, smaller in 5; second against its own other dives +0.3 s
+  to  50 m: first  41.6 s, second  40.7 s, second quicker in 7 of 10, two-sided p 0.275; in these pairs lag at the bend 4.3 s, at this depth 2.3 s, smaller in 7; second against its own other dives -0.1 s
+  to 100 m: first  79.2 s, second  79.5 s, second quicker in 6 of 10, two-sided p 0.262; in these pairs lag at the bend 4.3 s, at this depth 3.2 s, smaller in 5; second against its own other dives +0.7 s
+
+$ recount.py S06
+10 joint departures, median gap between the bends 4.3 s, within 3 s 3, within 10 s 7, second bent before the first was gone 3
+
+$ review.py S06
+true clocks: 10 pairs, median gap 4.3 s, within 10 s 70%, second bent after the first was gone 70%
+clocks moved by 5 to 90 min: 349 pairs, median gap 27.4 s, within 10 s 19%, second bent after the first was gone 95%
+every pair last above 10 m within 60 s, however short the stay: 12, median gap 4.7 s, within 3 s 3, within 10 s 9
+
+$ table_061.py --check departures-061.csv
+departure 1: 0.1 s from the first bend to the second
+departure 2: 15.7 s from the first bend to the second
+departure 3: 4.6 s from the first bend to the second

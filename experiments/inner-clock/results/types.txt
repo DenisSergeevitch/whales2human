@@ -1,0 +1,30 @@
+Dominica      LLss      dates  67 calls  4431  D +0.068  above 0 on 69%  gaps ms [304, 293, 158, 148]  spread ms [54.6, 48.6, 19.0, 19.7]
+              neighbors [0.69, 0.42, 0.49]  two apart [0.38, 0.52]  first-last 0.55
+Dominica      EEEE      dates  24 calls  1230  D +0.082  above 0 on 75%  gaps ms [198, 199, 196, 202]  spread ms [23.0, 21.5, 19.4, 19.5]
+              neighbors [0.49, 0.67, 0.61]  two apart [0.51, 0.49]  first-last 0.48
+Mediterranean ssLL      dates   8 calls    93  D +0.203  above 0 on 100%  gaps ms [55, 87, 129, 187]  spread ms [12.3, 21.5, 22.8, 25.8]
+              neighbors [0.87, 0.71, 0.58]  two apart [0.63, 0.43]  first-last 0.45
+Pacific       EEEE      dates  54 calls  4158  D +0.037  above 0 on 80%  gaps ms [166, 185, 176, 172]  spread ms [14.5, 19.2, 18.9, 16.9]
+              neighbors [0.79, 0.82, 0.79]  two apart [0.78, 0.76]  first-last 0.72
+Pacific       EEEEEEE   dates  27 calls   919  D -0.005  above 0 on 37%  gaps ms [189, 188, 189, 191, 194, 197, 210]  spread ms [24.5, 23.1, 22.4, 21.4, 20.0, 19.6, 19.8]
+              neighbors [0.86, 0.87, 0.9, 0.9, 0.88, 0.84]  two apart [0.84, 0.9, 0.87, 0.88, 0.84]  first-last 0.8
+Pacific       sssL      dates  27 calls   740  D +0.058  above 0 on 63%  gaps ms [209, 203, 220, 449]  spread ms [19.1, 17.0, 16.9, 26.4]
+              neighbors [0.62, 0.45, 0.24]  two apart [0.45, 0.37]  first-last 0.3
+Pacific       EEEEE     dates  27 calls   604  D +0.037  above 0 on 59%  gaps ms [227, 227, 226, 223, 226]  spread ms [29.3, 28.2, 26.7, 25.7, 26.9]
+              neighbors [0.8, 0.83, 0.82, 0.78]  two apart [0.83, 0.74, 0.72]  first-last 0.74
+Pacific       EEEEEE    dates  28 calls   579  D +0.006  above 0 on 46%  gaps ms [216, 217, 219, 220, 223, 230]  spread ms [18.5, 18.8, 17.8, 17.5, 17.9, 18.7]
+              neighbors [0.83, 0.88, 0.87, 0.85, 0.74]  two apart [0.83, 0.86, 0.85, 0.76]  first-last 0.73
+Pacific       sssLL     dates  17 calls   505  D +0.042  above 0 on 76%  gaps ms [167, 141, 145, 357, 545]  spread ms [21.3, 17.7, 16.5, 37.9, 24.8]
+              neighbors [0.61, 0.49, 0.39, 0.03]  two apart [0.52, 0.37, 0.18]  first-last 0.13
+Pacific       ssssL     dates  16 calls   396  D +0.074  above 0 on 62%  gaps ms [200, 196, 196, 219, 371]  spread ms [17.3, 19.3, 17.5, 18.8, 29.2]
+              neighbors [0.4, 0.63, 0.58, 0.36]  two apart [0.42, 0.51, 0.37]  first-last 0.2
+Pacific       ssLL      dates  18 calls   368  D +0.045  above 0 on 56%  gaps ms [111, 114, 231, 323]  spread ms [15.4, 16.8, 26.5, 20.4]
+              neighbors [0.28, 0.45, 0.06]  two apart [0.37, 0.14]  first-last 0.01
+Pacific       ssssLL    dates  12 calls   189  D +0.166  above 0 on 75%  gaps ms [139, 138, 145, 164, 253, 377]  spread ms [19.6, 18.6, 18.2, 20.0, 42.1, 40.3]
+              neighbors [0.34, 0.65, 0.68, 0.6, 0.45]  two apart [0.24, 0.57, 0.36, 0.38]  first-last 0.25
+Pacific       EEEEEEEE  dates   8 calls   131  D +0.010  above 0 on 50%  gaps ms [209, 209, 210, 211, 213, 216, 218, 226]  spread ms [20.6, 18.7, 18.8, 18.6, 17.5, 17.6, 19.1, 21.4]
+              neighbors [0.86, 0.91, 0.88, 0.92, 0.86, 0.81, 0.75]  two apart [0.88, 0.9, 0.85, 0.85, 0.86, 0.75]  first-last 0.69
+Pacific       sLLLL     dates   8 calls   102  D -0.109  above 0 on 25%  gaps ms [50, 177, 233, 302, 307]  spread ms [5.5, 16.8, 16.1, 18.1, 14.6]
+              neighbors [-0.3, -0.3, 0.12, 0.29]  two apart [0.21, -0.05, 0.06]  first-last -0.01
+Pacific       sssssLL   dates   5 calls    68  D +0.259  above 0 on 100%  gaps ms [117, 107, 96, 109, 150, 226, 351]  spread ms [21.2, 14.5, 11.6, 13.9, 23.3, 30.3, 29.7]
+              neighbors [0.14, 0.67, 0.75, 0.65, 0.63, 0.44]  two apart [-0.05, 0.56, 0.42, 0.33, 0.05]  first-last 0.19
