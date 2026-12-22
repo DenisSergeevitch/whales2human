@@ -1,0 +1,72 @@
+# What others have found, and what it means for our question
+
+A map of published work and public data relevant to one question: **does a sperm whale's sound predict what another whale does next, beyond that whale's prior behaviour and the shared situation?** Searched 2026-12-20. Where noted, a summary comes from an abstract and the full text was not read. Check the original before citing a number. Add papers by PR, and say what each one changes for a test here.
+
+[Sources we use](SOURCES.md) · [Open questions](theories/current/) · [Failed tests](theories/failed/) · [Log](LOG.md)
+
+## The short version
+
+- **Established.**
+  - Codas mark clan, and to a lesser degree unit and individual identity. They are socially learned.
+  - Codas occur in multi-whale exchanges, and overlap more often than chance.
+  - Coda form shifts with context: a birth, pilot whales, ship noise.
+  - The estimated median active space of a coda is about 4 km (Jacobs et al. 2024), depending on depths and noise.
+- **Not established in the works examined here** (some read from abstracts only). That a coda changes what a *different, identified* whale does next. The gap is whether an identified partner’s call adds information beyond the listener’s own observed prior behaviour; the strongest published forecasting claim (WhaleLM) is not framed that way. No coda playback to sperm whales appears in the works we checked.
+- **Disputed.** Whether whales "take turns". Under a within-whale null, quick replies within 2 s are *rarer* than chance, not commoner. A provisional, unmerged analysis on tags ([draft #124](https://github.com/DenisSergeevitch/whales2human/pull/124)) finds the same depletion when the tagged whale itself replies (O/E 0.49) and when another whale replies (0.50) on the S19A dates. On separate 2018 tags the other-whale interval (0.62–1.05) includes parity.
+
+## 1. Exchanges and timing
+
+| Work | What it reports | Meaning for tests here |
+| --- | --- | --- |
+| Sharma, Gero, Payne et al. 2024, *Nat Commun* [doi:10.1038/s41467-024-47221-8](https://doi.org/10.1038/s41467-024-47221-8) ([S01](SOURCES.md#s01-dominica-dialogues)) | A coda "alphabet" (rhythm, tempo, rubato, ornamentation). Defines a turn as a coda by another whale within 2 s after the previous one ends | Source of most timing PRs. The 2 s window is a definition, not a finding |
+| Schulz, Whitehead, Gero & Rendell 2008, *Anim Behav* [doi:10.1016/j.anbehav.2008.07.032](https://doi.org/10.1016/j.anbehav.2008.07.032) | Overlap and type matching above chance under timing-preserving randomisation | Origin of "matching as bonding"; the outcome is acoustic, not behavioural |
+| Cordivari 2026, EcoEvoRxiv [doi:10.32942/X2F100](https://doi.org/10.32942/X2F100) (abstract) | Pre-registered surrogates on S01. Overlap 25.4 % against 15.6 %; turns 0.136 against 0.234 (below chance). Rubato is structure, but cross-whale tempo covariation is reproduced by a null without coupling | The closest method to ours. It flags propagation delay as untested |
+| Bond 2026, bioRxiv [doi:10.64898/2026.03.11.711226](https://doi.org/10.64898/2026.03.11.711226) (abstract) | The abstract reports active turn-taking: cross-whale latency about half the same-whale continuation | The abstract describes no surrogate comparison; we did not check the full text. A shorter cross-whale gap is expected if each whale calls about every 4 s |
+| Sharma et al. 2024, WhaleLM, bioRxiv [doi:10.1101/2024.10.31.621071](https://doi.org/10.1101/2024.10.31.621071) (abstract) | The abstract reports that coda sequences predict current context and future actions. [Appendix B.2](https://openreview.net/pdf/936e6d2df1dc29a10db7c7a387c0f1f19a809034.pdf#page=14) considers predicted current behaviour | The question here is narrower: whether an identified partner’s call adds information beyond the listener’s observed prior behaviour. Data not yet public |
+| Gubnitsky, Mevorach, Gero, Gruber & Diamant 2025, *Sci Rep* [doi:10.1038/s41598-025-97009-z](https://doi.org/10.1038/s41598-025-97009-z) ([S04](SOURCES.md#s04-may-recordings)) | Automatic coda detection that separates simultaneous callers. A configurable 7 s detection buffer (Fig. 10) is distinct from the measured last-to-first click gap between codas (Fig. 4) | The buffer is a detector setting, not a biological limit on response windows |
+
+## 2. Who can hear whom
+
+| Work | What it reports | Meaning |
+| --- | --- | --- |
+| Jacobs et al. 2024, *J Exp Biol* [doi:10.1242/jeb.246442](https://doi.org/10.1242/jeb.246442) ([S06](SOURCES.md#s06-depth-and-posture)) | Source level 161 dB; median active space about 4 km | Potential audibility over kilometres under the modelled source level, depths and noise. It does not give a particular listener's probability of hearing, which depends on source and receiver depths and noise. Hearing alone is not evidence of a response |
+| Rendell & Whitehead 2024, [doi:10.1242/jeb.247784](https://doi.org/10.1242/jeb.247784); reply [doi:10.1242/jeb.247896](https://doi.org/10.1242/jeb.247896) | Dispute over whether codas reach other units | "Third-whale" calls may come from far away |
+| Gero, Whitehead & Rendell 2016, *R Soc Open Sci* [doi:10.1098/rsos.150372](https://doi.org/10.1098/rsos.150372) | Identity cues at clan, unit and individual level; 5R1 varies by individual | Coda type alone is a weak caller marker; use pulse interval or tag geometry ([#71](https://github.com/DenisSergeevitch/whales2human/pull/71)) |
+| Berkenbaum, Glotin, Sarano et al. 2026, arXiv [2609.12593](https://arxiv.org/abs/2609.12593) (abstract) | Three hydrophones plus video assign click trains to individuals. Errors reach 26 % when trains overlap | Overlapping calls are where attribution fails, and also where timing effects live |
+
+## 3. Context and disturbance
+
+| Work | What it reports | Meaning |
+| --- | --- | --- |
+| Aluma, Gero, Gruber et al. 2026, *Sci Rep* ([S05](SOURCES.md#s05-birth-encounter)) | Coda style shifts at a birth and with pilot whales | One encounter. The drone video of the same event ([doi:10.7910/DVN/SWIHAN](https://doi.org/10.7910/DVN/SWIHAN), CC BY-NC-ND, behind a guestbook) adds listener positions |
+| Curé et al. 2013, *Sci Rep* [doi:10.1038/srep01579](https://doi.org/10.1038/srep01579) | After killer-whale playback, male sperm whales shortened dives, joined others and produced codas | The only experimental link from a stimulus to coda and social behaviour, and the stimulus is from another species |
+| Isojunno et al. 2016, *Ecol Appl* [doi:10.1890/15-0040](https://doi.org/10.1890/15-0040) ([S23](SOURCES.md#s23-norway-sonar-states)) | Foraging drops during sonar and killer-whale sounds | Used as a positive control. The frozen onset design in merged [#89](https://github.com/DenisSergeevitch/whales2human/pull/89) scored only 1 of 31 exposures. In draft [#106](https://github.com/DenisSergeevitch/whales2human/pull/106) a matched design scored 13 of 31, and subsets of 10 drawn from those 13 all reached p < 0.05. That is an exploratory subset check on these specific exposures, not a general sample size |
+| Diamant et al. 2026, *Ecol Inform* [doi:10.1016/j.ecoinf.2026.103881](https://doi.org/10.1016/j.ecoinf.2026.103881) (abstract) | With ship noise: shorter gaps between clicks and more a-vowel codas | Noise is a shared-situation confound for any coda-form cue |
+| Beguš, Sprouse et al. 2025, *Open Mind* [doi:10.1162/opmi.a.252](https://doi.org/10.1162/opmi.a.252); Beguš et al. 2026, *Proc R Soc B* [doi:10.1098/rspb.2025.2994](https://doi.org/10.1098/rspb.2025.2994) | Spectral "vowel" categories within codas | No receiver response is shown; orientation and noise could produce part of the pattern |
+
+## 4. How others test whether a signal changes a receiver
+
+| Work | Design to borrow | Pitfall it warns about |
+| --- | --- | --- |
+| Strandburg-Peshkin, Papageorgiou, Crofoot & Farine 2018, *Phil Trans R Soc B* [doi:10.1098/rstb.2017.0006](https://doi.org/10.1098/rstb.2017.0006) | Event-based "initiate and follow" against base rates | Leadership metrics confound influence with a shared response to the environment |
+| Hart, Weiss, Brent & Franks 2022, *Behav Ecol Sociobiol* [doi:10.1007/s00265-022-03254-x](https://doi.org/10.1007/s00265-022-03254-x) | Permute exchangeable units only: encounters or dates, never calls | Datastream permutations inflate false positives |
+| Harris 2020, bioRxiv [doi:10.1101/2020.11.29.402719](https://doi.org/10.1101/2020.11.29.402719); Elber-Dorozko & Loewenstein 2018, *eLife* [doi:10.7554/eLife.34248](https://doi.org/10.7554/eLife.34248) | Pair a series with one from a *different* session that has the same slow structure | Slow drift (dive cycle) produces "nonsense correlations" |
+| Demartsev et al. 2018, *Curr Biol* [doi:10.1016/j.cub.2018.09.065](https://doi.org/10.1016/j.cub.2018.09.065); Demartsev et al. 2024, *Phil Trans R Soc B* [doi:10.1098/rstb.2023.0188](https://doi.org/10.1098/rstb.2023.0188) | Meerkat collars: a reply null built from another day's track; reply probability binned by caller–receiver distance | Without distance, broadcast and exchange are indistinguishable |
+| Bousquet, Sumpter & Manser 2011, *Proc R Soc B* [doi:10.1098/rspb.2010.1739](https://doi.org/10.1098/rspb.2010.1739) | Departure modelled against the *number of distinct callers* (a quorum) | Single-call tests miss cumulative effects |
+| Quick & Janik 2012, *Proc R Soc B* [doi:10.1098/rspb.2011.2537](https://doi.org/10.1098/rspb.2011.2537) | Anchor on a behavioural event (a join) and ask whether calls precede it | Call rate is tied to behavioural state; match on it |
+| Jensen et al. 2011, *Proc R Soc B* [doi:10.1098/rspb.2010.2604](https://doi.org/10.1098/rspb.2010.2604); Aguilar de Soto et al. 2020, *Sci Rep* [doi:10.1038/s41598-019-55911-3](https://doi.org/10.1038/s41598-019-55911-3) | Paired tags on other deep divers | Tag caller assignment (own versus other) is fragile; synchrony can arise from shared schedules |
+
+## 5. Public data checked for new encounters
+
+None of the public 2023–2026 releases we checked adds new, independent sperm whale encounters with both caller attribution and listener movement. Each candidate below is missing at least one of the two.
+
+| Data | Licence and access | Why it is not yet a new encounter |
+| --- | --- | --- |
+| Zaffina et al. 2026, [sperm-whale-foraging-tactics](https://github.com/nplresearch/sperm-whale-foraging-tactics) v1.0.0 | Derived data CC BY 4.0, code MIT, open | DSWP 2014–2018 tags, plus 336 buzzes from 2024 CETI tags. Pseudonymised, with no absolute times and no codas. The providers keep the crosswalk to field IDs private |
+| Project CETI [coda-vowel-phonology](https://github.com/Project-CETI/coda-vowel-phonology) (OSF 9t6qu) | No licence stated | Same DSWP tags as S19A. A second label source, not new whales |
+| Hersh et al. 2026, Mediterranean codas, [osf.io/w39rm](https://osf.io/w39rm/) | CC BY-SA 4.0, open | No caller and no start times within a recording. [#28](https://github.com/DenisSergeevitch/whales2human/pull/28) examined these data and switched to Caribbean data after checking eligibility |
+| Pérez-Jorge, Oliveira et al. 2024, Azores dive metrics, [PANGAEA 964726](https://doi.org/10.1594/PANGAEA.964726) | CC BY 4.0, open | 12 tags, none overlapping in time |
+| CETI birth video, [doi:10.7910/DVN/SWIHAN](https://doi.org/10.7910/DVN/SWIHAN) | CC BY-NC-ND 4.0, guestbook | The S05 encounter again, with listener positions |
+| Mine, Hatt, Ram et al. 2026, [Zenodo 24194869](https://doi.org/10.5281/zenodo.24194869) | CC BY 4.0, open | A subset of S09; callers unknown |
+
+**What would unlock a real test:** raw CETI 2024 multi-tag data, the WhaleLM release, or caller localisation on the WhaleSonic array. A contributor who finds any of these public should add it here and in [SOURCES.md](SOURCES.md).

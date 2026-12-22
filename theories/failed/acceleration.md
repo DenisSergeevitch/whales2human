@@ -133,3 +133,5 @@ A decisive next test needs new paired tags with verified sound paths,
 movement on both animals and independent scoring of when movement starts.
 Freeze the prediction before checking those dates. The current result
 leaves intentional signaling unresolved.
+
+[T-835](../current/previous-cue.md) found that only 10 of the 249 forecasts with an incoming opening in the previous 10 s had a different tempo from it, against about 27 under the original shifts. With so few disagreements, the comparison with the preceding tempo is limited, and the failure above stands. A pass could not have credited the current call rather than a persistent acoustic state ([PR #835](https://github.com/DenisSergeevitch/whales2human/pull/835)).

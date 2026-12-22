@@ -4,7 +4,6 @@ Follows endings-rescore-plan.md. Forecast and peers are closing.py's. Times in s
 """
 import argparse
 import csv
-import hashlib
 import importlib.util
 from collections import defaultdict
 from decimal import Decimal
@@ -20,8 +19,7 @@ TIGHT = .3
 
 def calls(path):
     """closing.calls for the birth encounter, keeping each call's suspect end (next same-label call within 0.3 s) and the next call's clicks."""
-    if hashlib.sha256(path.read_bytes()).hexdigest() != closing.HASHES["birth"]:
-        raise ValueError(f"{path.name} differs from the release in SOURCES.md")
+    closing.verify(closing.CSV_FILES["birth"], path)
     with path.open(encoding="utf-8-sig", newline="") as stream:
         table = list(csv.DictReader(stream))
     parsed = []

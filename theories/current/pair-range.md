@@ -25,6 +25,21 @@ cannot separate these. Paired-tag designs that treat the role-1 tag as the
 caller and the other tag as the listener cannot use these timings to confirm
 the credit.
 
+**Follow-up, [#747](https://github.com/DenisSergeevitch/whales2human/pull/747) (@egbred).** The
+[pulse-interval check](pair-voice.md) found two voices behind the opposite
+credits on 31 March and 1 April 2015 by a rule frozen in advance. On 1 April
+the credits alternate within bouts and still separate (−0.188 ms against
+−0.192 ms expected). On 31 March the PINCHY-credited links read 3.425 ms and
+the FORK-credited ones 3.279 ms, against signatures 0.117 ms apart. There,
+FORK's credits come from one 65 s bout plus one coda, so the bout-level p is
+0.10. Replacing each link's IPI with those of the other links in its bout
+leaves agreement unchanged on 31 March (51/68 against 50.3) but not on
+1 April (43/48 against 24.5). So 31 March shows which wearer dominated each
+bout, not who made each credited coda. Voice-verified links give q = +0.11 m on 31 March, but with about
+±1.3 m bout-level uncertainty. The arrangement reading is therefore not
+excluded there, but it is not shown. 29 April 2014 stayed inconclusive. The
+closing score above is unchanged.
+
 [Plan](../../experiments/pair-range-plan.md) ·
 [Script](../../experiments/pair_range.py) ·
 [Replay](../../experiments/README.md#pair-distance)
@@ -200,6 +215,12 @@ separately for verified credits. If verified opposite-direction codas still
 give q near zero, the arrangement explanation stands. A new sample with
 three or more synchronized tags would then allow true positions rather than
 path differences.
+
+The pulse-spacing part is done in [the voice check](pair-voice.md). It found
+two voices on 1 April, coda by coda, and on 31 March, where the result
+rests on one FORK bout and separates bouts, not codas. Verified q is +0.11 m (about ±1.3 m by bout) and
++1.89 m. 29 April is inconclusive. Blind audio IPIs for FORK's bout and for
+rows 2100 and 2152, and three synchronized tags, remain open.
 
 ## Checks
 
