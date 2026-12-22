@@ -26,6 +26,8 @@ Raw correct calls went from 84 to 89. Balanced mean rank improved from 2.04 to 1
 * [After scoring](../../experiments/rhythm-roles/plan.md#additional-diagnostics-after-the-primary-tests) we removed each ID in turn. The last five still beat full calls each time. Removing 7i left just **52.46% vs 52.10%**. The closing advantage is fragile across types. Age, unit, duration and the recording schedule can all help match a label.
 * Next test the first and last five of 7i on new dates with independently localized, age-matched peers in the same unit. Fix the roster before testing. Overlap of these windows means a positive contrast would only localize a difference between their unmatched intervals.
 
+[First five of six](six-edges.md) compared similarity to earlier five-click calls. The [duration and shape follow-up](duration-shape.md) tested identification and found no overall closing advantage after centering each window.
+
 ## Marked exchanges for tests 2 and 3
 
 [Assayag et al. 2026, S19A](../../SOURCES.md#s19a-retagged-deployment) retagged DSWP data. Use one tag per development day shared with S01, leave the six previously spent dates out, and keep 103a separate. Of 2,461 development rows remove three incomplete excerpts (sw061b002_14375, sw085a001_1109, sw085a002_9376, 239 rows). Reconstruct times from TsTo and positive gaps, collapsing zero gaps. Of 2,222 remaining rows, 1,629 have five distinct clicks. One carries a 6R label. Use 1,364 split (1+1+3) and 264 other named five-click forms from guy_coda_type.

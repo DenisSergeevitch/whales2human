@@ -4,7 +4,9 @@
 
 A **coda** is a short pattern of clicks. After another whale's coda, a whale that carries a recorder (the **wearer**) starts fewer codas of its own for two seconds. But a whale also pauses after its own coda. So if some codas labelled "another whale" are really the wearer's, the labels alone make this silence.
 
-**In the 2014–2016 recordings they could.** There the silence follows mostly codas that match the wearer's own pulse interval. A wearer that holds back after every coda would not leave that pattern (p = 0.004: about 4 in 1,000 such simulations look like it). Wrong labels would. It would take about one wrong label in ten, more than one in four of the matching codas. A first direct look at one tag found fewer. A follow-up excludes scattered wrong labels, because almost none of these codas sits on the wearer's own beat. Against mistakes in a row it is weaker ([#1315](https://github.com/DenisSergeevitch/whales2human/pull/1315), in review).
+*Update, 22 December 2026: [T-1315](hidden-beat.md) tested the codas in question. Only 5 of 207 sit on the wearer's own beat, against 60% of its own codas when hidden. So scattered wrong labels are not the main reason for the 2014–2016 silence. Mistakes in a row fit badly too, but that evidence was added after scoring.*
+
+**In the 2014–2016 recordings they could.** There the silence follows mostly codas that match the wearer's own pulse interval. A wearer that holds back after every coda would not leave that pattern (p = 0.004: about 4 in 1,000 such simulations look like it). Wrong labels would. It would take about one wrong label in ten, more than one in four of the matching codas. A first direct look at one tag found fewer.
 
 **In the 2018 recordings it stays open.** There the silence follows mostly codas that do *not* match, and ordinary wrong labels do not explain that (p = 0.009). After matching codas we see no clear silence. But this rests on the pulse intervals in the worksheets. With intervals measured from the audio we cannot tell the two explanations apart.
 

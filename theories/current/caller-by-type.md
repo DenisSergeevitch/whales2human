@@ -105,6 +105,8 @@ calls, unit alone gave 42.54% vs 38.89% and unit plus age gave
 reference day chosen at random instead gave 54.58%. These checks
 cannot isolate age or establish recognition by whales.
 
+The [duration follow-up](../failed/duration-shape.md) confirms 57.08% for duration and 44.29% for centered shape on the same 171 calls. Only one pair shared enough dates to match training and test conditions.
+
 ## Inventory and scope
 
 Use Sharma et al., Project CETI and Dominica Sperm Whale Project
