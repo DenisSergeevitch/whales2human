@@ -6,9 +6,11 @@ This is a good first project for someone who has access to a new, independently 
 
 The [May waveform audit](may-boundaries.md) found no clear contradiction but missed one of three marked continuations in matched windows. The boundary question remains open.
 
-[Moving the boundary](moved-boundary.md) in [PR #107](https://github.com/DenisSergeevitch/whales2human/pull/107) rejoined rows less than 600 ms apart on the old recordings. W01 kept most of its Dominica advantage, but the test gives no verdict. Clicks that nobody marked remain untested.
+[Moving the boundary](moved-boundary.md) in [PR #107](https://github.com/DenisSergeevitch/whales2human/pull/107) rejoined rows less than 600 ms apart on the old recordings. W01 kept most of its Dominica advantage, but the test gives no verdict. Clicks that nobody marked remain untested. [Listening past the end](post-ending-audio.md) in [PR #619](https://github.com/DenisSergeevitch/whales2human/pull/619) found no peak passing the similarity rule after any of 18 matched W01 forecasts in WhAM audio (0.00 expected). On those clips the rule recovered known clicks in only 13 of 18. That is two short of the frozen minimum, so again no verdict.
 
 In [T-38](../failed/sixth-click.md), a sixth mark in the preceding voice did not reliably improve forecasts of a sixth in the next one. Both outcomes depended on where the annotations stopped. That leaves the independent check below open.
+
+On the S62R remote audio, a pulse-interval test of whether [7-click rows are merged calls](remote-sevens.md) left 7 of 9 W04 sharp sevens unresolved. One row showed a pulse-interval break after click 4, but it overlaps another annotated row. One row read as a single source.
 
 ## Proposed test
 
@@ -70,5 +72,50 @@ By the plan **W01 holds on S05**: with suspect calls excluded, 93% fall within t
 ```sh
 python3 -I experiments/endings_rescore.py --birth "$D/S05/Haifa_annotations.csv"
 ```
+
+The [birth table](birth-layers.md) can be recovered from the article workbook. First free recovered 68/77 same-label successors after hits. The [#159 rule](https://github.com/DenisSergeevitch/whales2human/pull/159) recovered all 77 from timing alone.
+
+## Which call comes next?
+
+In [#1165](https://github.com/DenisSergeevitch/whales2human/pull/1165),
+@aumkara checked how much the result depends on the next annotation.
+In [Dominica](../../experiments/ending-interval-audit.md), removing
+possible duplicates first can stretch a 2.986 s interval to 20.982 s.
+Record the next start on each recorder before deciding which view to keep.
+
+In the [birth encounter](../../SOURCES.md#s05-birth-encounter),
+[#167](moved-boundary.md) joined sequences across gaps under 600 ms.
+Of 76 matched forecasts, 57 still succeeded against 33 expected.
+[Changing three links](../../experiments/ending-interval-audit.md#three-links-change-the-score)
+keeps every click and each segment's number of short gaps. One forecast
+now gets five more clicks. The 56 remaining successes against the same
+33 expected retain 77.09% of the original advantage, down from 80.45%.
+The failed control in #167 still leaves the test without a verdict.
+
+On continuous audio, first check whether the sequence across the
+[106.58 ms gap in CETI23-287](../../experiments/ending-interval-audit.md#a-short-stretch-to-check-first)
+comes from one source. The earlier call serves as a comparison 20 times.
+Keep the scores hidden from annotators. A shared track alone cannot
+identify the caller or establish silence between calls.
+
+## One click left or nineteen?
+
+On 2015-03-19 the slowdown at click 20 left one more click in
+[S01](../../SOURCES.md#s01-dominica-dialogues) line 1362. After a
+503 ms gap another 18 clicks followed. [S19A](../../SOURCES.md#s19a-retagged-deployment)
+line 1347 puts all 39 in one row. The same forecast now misses.
+Neither version has matched controls for this example.
+
+In [#1187](https://github.com/DenisSergeevitch/whales2human/pull/1187),
+@aumkara found all [three short intervals after W01 hits](../../experiments/ending-interval-audit.md#disjoint-transitions-and-short-intervals)
+inside longer rows. The other two share one incomplete row. Compare
+[both stretches](../../experiments/w01-overlap.md#where-a-marked-ending-falls-inside-a-longer-row)
+against continuous sound before deciding where to cut.
+
+@siriusfreak's [#78](https://github.com/DenisSergeevitch/whales2human/pull/78)
+was still open on 2026-12-22. In each of its 51 matched forecasts,
+all click times in the target call agree with the original within
+1 ms. In 48, every comparison call agrees too. Counting both tables
+together would count most of the same evidence twice.
 
 [Inputs and credit](../../SOURCES.md) · [Log](../../LOG.md) · [Participation rules](../../AGENTS.md)
