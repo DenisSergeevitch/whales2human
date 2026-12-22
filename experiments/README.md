@@ -324,6 +324,8 @@ interpretation audit, not a held-out test or biological replication. See the
 
 [T02 · Does a listener follow the sound, or the beat?](#off-beat-starts)
 
+[T-1406 · One-sided listening](which-ear/README.md)
+
 [T-1409 · Calls at the weekend](weekend/README.md)
 
 [T-1388 · The last gap of a call](last-gap/README.md)
@@ -11690,6 +11692,37 @@ an effect of −1.27 minutes and p = .0376. The checks begin with −0.83 and p 
 listener's other dives. `checks.py` takes about a minute on a laptop, the others less.
 [recount.py](companion-stop/recount.py) is the independent recount written from the plan alone. It needs pandas and gives
 the same cases, −1.26 minutes and p = .0395.
+
+## Waiting for a companion
+
+[T-1326](../theories/failed/companion-wait.md) · [plan and definitions](companion-wait/plan.md) · expected output:
+[score](companion-wait/output.txt), [depth check](companion-wait/surface_time.txt), [second program](companion-wait/recount.txt),
+[after the score](companion-wait/after_score.txt). Inputs: `clall.txt` of
+[S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) as in the section above, and 23 `prh` files of
+[S06](../SOURCES.md#s06-depth-and-posture) v2, named in [pressure.sha256](companion-wait/pressure.sha256). The scripts read every tag in the depth folder
+and the archive holds more, so the second and third lines below give these 23 a folder of their own. No manual steps.
+
+```sh
+D="$HOME/whales2human-inputs"
+mkdir -p "$D/S06-23" && while read -r _ f; do ln -sf "$D/S06/$f" "$D/S06-23/$f"; done < experiments/companion-wait/pressure.sha256
+(cd "$D/S06-23" && shasum -a 256 -c -) < experiments/companion-wait/pressure.sha256
+P=(uv run --no-project --with numpy==2.5.5 --with scipy==1.18.1 python -B)
+"${P[@]}" experiments/companion-wait/companion_wait.py "$D/S429C/clall.txt" --plan
+"${P[@]}" experiments/companion-wait/companion_wait.py "$D/S429C/clall.txt"
+"${P[@]}" experiments/companion-wait/surface_time.py "$D/S429C/clall.txt" "$D/S06-23"
+"${P[@]}" experiments/companion-wait/surface_time.py "$D/S429C/clall.txt" "$D/S06-23" --score
+"${P[@]}" experiments/companion-wait/recount.py "$D/S429C/clall.txt" --score
+"${P[@]}" experiments/companion-wait/after_score.py "$D/S429C/clall.txt" "$D/S06-23"
+```
+
+`--plan` prints the counts and the planted waits, never scores the right clock and takes about five minutes. The others take about a minute each.
+Expect 165 stays, a share of 0.35 against 0.52 by chance, p = .009 and .018, and −1.2 minutes (−2.0 to −0.3). Stays read from depth give 54 stays, 0.35 and
+p = .054 and .172. [recount.py](companion-wait/recount.py) was written from the plan alone and gives 0.3476, p = .0089 and .0176.
+[after_score.py](companion-wait/after_score.py) was written after the score. It draws again, so its p for the same score differs in the third digit.
+Its `--stays` lists single stays from an unlicensed table: keep that output local.
+
+The plan overlooked a depth record of the same archive, `sw15_061cprh10.mat` (SHA-256 `be609b63d2a8ba9a4d7e23b41a7eacd070009fd6d3e4eaf0a24536f62df9caa2`).
+Linked into the same folder it makes `surface_time.py --score` give 59 stays, 0.35 and p = .053 and .166.
 
 ## A companion's last hunt
 
@@ -36759,3 +36792,21 @@ python3 -I experiments/coarticulation_depth_audit.py --inputs-root "$D" --boot-r
 ~~~
 
 Expect `--selftest` to print `selftest passed`. On the full inputs, expect `1097 pairs, 19 tags, 13 dates (7 dev / 6 later; R subset: 7 dates = 5 dev / 2 later), max TsTo-deltasec err = 2e-09 s`; integrity `310/1097 (28.26%) date-swapped rows across 7 tags (172/760 in R subset); 111 cross-bout pairs (max 17377.36 s); 26 subtype-flagged rows (14 in R)`; R exact (`n = 760`) exact-R GLMM raw `beta = +1.3062` (`p = 0.00217462`) and `+depth` `+1.0139` (`p = 0.0259527`); R leave-outs (pooled raw / `+depth`, all flags kept): `-PINCHY` `+0.3165` (`0.544972`) / `-0.0680` (`0.901161`), `-FORK` `+2.0100` (`5.2473e-05`) / `+1.6174` (`0.00273032`), `-PINCHY-FORK` `+1.4212` (`0.040535`) / `+0.7806` (`0.310811`), `-ATWOOD` `+0.7856` (`0.0811867`) / `+0.6625` (`0.144123`), `-TBB` `+1.1112` (`0.0134258`) / `+0.4937` (`0.329275`); cross-tag duplicates: `2` exchanges (`10` coda pairs; `8` pairs in R -> `n = 752` pooled raw `+1.0857`, `p = 0.00915285`, `+depth` `+0.7790`, `p = 0.0713278`; `23` pairs in all `1,097` -> `n = 1,074` pooled raw `+0.5626`, `p = 0.0674004`); shallow `P < 20 m` (`n = 434`) pooled raw `+0.7629` (`p = 0.0992107`) and exact-R raw `+1.0260` (`p = 0.0335578`); previous coda unflagged (`n = 740`) pooled raw `+1.2638` (`p = 0.002803`); excluding only 1 `Overlap` row (`n = 759`) pooled raw `+0.8856` (`p = 0.0371821`) and exact-R `+depth` `+0.8203` (`p = 0.100879`); R clean (`n = 745`) pooled raw `+0.6255` (`p = 0.227213`, 95% CI `[-0.3898, 1.6408]`), `+depth` `+0.2890` (`p = 0.598476`, 95% CI `[-0.7866, 1.3646]`, simulated power `0.542/0.726` at `beta = 1.033/1.306`); paired McNemar `ai` Click 1 vs Last Click R exact `8->10/22` (`p = 0.753906`) and R clean `6->8/16` (`p = 0.726562`); and continuous within-bout `BoutFE + Depth` on R clean `f1pk` `ia = -58.9 Hz` (`p = 0.625343`), `ai = -10.5 Hz` (`p = 0.950539`) and `specpk` `ia = -170.5 Hz` (`p = 0.065831`), `ai = -274.9 Hz` (`p = 0.179345`). Verdict: inconclusive / not robust on S58B + S06. No manual steps.
+
+## Which click is which across receivers?
+
+[T02 result](../theories/failed/cross-phase.md) · [Plan](cross-phase-plan.md) · [Offsets](cross-phase-grid.md) · [Later cuts](cross-phase-tail.md) · [One sample](cross-phase-edge.md) · [Constant level](cross-phase-level.md) · [Candidate lists](cross-phase-coherent.md)
+
+Use CPython 3.13, NumPy 2.5.5 and a local FLAC decoder. Set `D` to an external directory with the seven [pinned S04](sensor-shape.sha256) worksheets and the corresponding recordings for A15, A16, B19 and B21. See [Gubnitsky et al.](../SOURCES.md#s04-may-recordings) for the public folders. Separate data terms unclear. Set `DECODER` to the absolute path of the trusted `flac` executable. The [program](cross_phase.py) checks hashes of all inputs used and the [existing sheet reader](burst_input.py). No manual scoring.
+
+```sh
+python3 -I -B experiments/cross_phase.py "$D" --decoder "$DECODER"
+python3 -I -B experiments/cross_phase.py "$D" --decoder "$DECODER" --grid
+python3 -I -B experiments/cross_phase.py "$D" --decoder "$DECODER" --tail
+python3 -I -B experiments/cross_phase.py "$D" --decoder "$DECODER" --edges
+python3 -I -B experiments/cross_phase.py "$D" --decoder "$DECODER" --levels
+python3 -I -B experiments/cross_phase_coherent.py "$D" --decoder "$DECODER"
+```
+
+Expect 9 and 13 links. Joint phase gives 2 and 5 exact orders. Grid method 0 compares changes of phase, method 1 individual phases. Metrics are true-order score, advantage over the mean and best rival, and exact order. The edge check gives zero always-correct joint orders in both excerpts. Level checks list phase changes, power, energy rank and 12 ms late power, in order. Match lines give wins, ties, links recovered globally and the score gap to the second assignment. Centered fourth-click late comparisons give 34 and 74 wins and recover four links in each excerpt. Per-frequency phase on the supplied fourth marks recovers all 22. With all eligible marks, 6 and 4 are recovered by direction and one in both directions. Timing recovers all 22 in each direction.
+
