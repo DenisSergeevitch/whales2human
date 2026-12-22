@@ -6466,6 +6466,33 @@ python3 -I experiments/check_phase_witness.py "$D/witness.tsv" "$D/other.tsv"
 
 Expect 37 B pairs, 17 matched A prefixes and 16 full recoveries. The first log lists every failure by row, counts by recording, clock perturbations, controls and mean absolute errors in ms. Both headerless tables give left and right B rows, k, left A row and j, left sign, right local A row and j, right sign, matched A flag, full match flag and left and right next B gaps in ns. Rows count the header and click indices start at one. Positive means late. NA means the right local gate failed or the following mark was unavailable. Optionally pass the [#242 pairs.txt file](https://github.com/weals-theater/whales2human/blob/717942eee96888c376759d7b9f6ca59cef028a72/experiments/README.md#one-more-mark) as the third argument to check_phase_witness.py to check all B keys and continuation flags.
 
+## Paired stay-down
+
+[T-325 report](../theories/failed/paired-stay.md) · [plan](paired-stay-plan.md) ·
+[script](paired_stay.py) · [independent check](paired_stay_check.py)
+
+Keep the [S01 CSVs](#start-with-one-file) (`sperm-whale-dialogues.csv` and `DominicaCodas.csv`) in `$D/S01`. Put the [S19A table](../SOURCES.md#s19a-retagged-deployment) in `$D/S19A`. From [Jacobs et al. v2](../SOURCES.md#s06-depth-and-posture), download these 13 `prh10.mat` files manually to `$D/S06`: 106a, 106b, 119a, 119b (`sw14_`), and 078a, 078b, 078c, 090a, 090b, 091a, 091b, 100a, 100b (`sw15_`). Both scripts verify every input against [inputs.sha256](inputs.sha256). Apart from that download, there are no manual steps. Tested with Python 3.12, NumPy 2.2.2 and SciPy 1.15.2.
+
+```sh
+python3 -m venv "$D/stay-env"
+"$D/stay-env/bin/python" -m pip install numpy==2.2.2 scipy==1.15.2
+"$D/stay-env/bin/python" -I experiments/paired_stay.py "$D"
+"$D/stay-env/bin/python" -I experiments/paired_stay_check.py "$D"
+```
+
+Expected output:
+
+- 109 flagged duplicate rows.
+- Offsets −1870.161 (119), −2466.838 (078a→c), −1449.714 (090) and −2000.202 s (091). 106, 078a→b, 078b→c and 100 have no anchor.
+- 665 caller candidates, 31 caller events and 9 blocked. Of the excluded candidates, 152 are at ≤10 m at the fifth click and 71 have a conflicting click among clicks 1–5.
+- 38 recipient candidates, 12 scored.
+- Primary: fast 8/8 away and slower 0/4 away. Sound 12, descent 10. Within-tag p 0.1000000000, stratified p 0.2500000000.
+- Later-tag caller control: 9/10 against 6.3333, p 0.1111111111. Its movement baseline is the caller's own descent (also 9/10), not a recipient's.
+
+`EVENT` lines give caller tag, S01 row (header is row 1), date, fast, descending and away. `CASE` lines give caller tag, row, recipient tag, fast, recipient descending, caller descending and recipient away. The check also prints the 10 duplicate-blocked cases (`blocked duplicate`) and exact fractions for each p value. `--test` runs only the built-in checks: samples after the cutoff cannot change depth or the descent flag, and a collision on click 6 cannot change which opening is selected (synthetic tag).
+
+Earlier version (post hoc correction after review): add `--full-row-eligibility` to either script to check gaps and conflicting clicks on every click of a row, as first published. It gives 150 shallow and 73 conflicting-click exclusions. Every other number is unchanged. Add `--cue-window-only` to reproduce the first duplicate block, which missed a flagged cue row starting before its excursion start. It changes nothing on these data. With both flags, the output matches the first published run.
+
 ## Sudden movement after a coda
 
 [T-286](../theories/failed/sudden-move.md) · [Plan](sudden-move-plan.md) ·
