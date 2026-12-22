@@ -78,3 +78,11 @@ same hindsight bound and the change before the call in both panels.
 This is a secondary diagnostic prompted by development. It cannot
 replace the primary comparison or count as confirmation. No other
 changes to the forecasting rule. Later scores are still unseen.
+
+## Freeze for the later panel, 2026-12-22 UTC
+
+Diagnostic at `970caf72adab07a039ae58afc0397ebc789ec121`: motion
+.193122122 → .191685605, +0.744%. Earlier gain −.007708362.
+Primary case CSV unchanged byte for byte. Commit this entry before
+running the later panel. No threshold or forecast will be selected
+from those outcomes.
