@@ -32314,3 +32314,14 @@ gawk -v FPAT='[^,]*|"[^"]*"' -f experiments/clicks-heard/recount.awk "$D/locator
 ```
 
 Expect 121 blind and 131 informed cases, `PRIMARY informed-blind +0.086 [-0.041, +0.149] p 0.0130 without 2015-03-02 +0.047 -> FAILED`, and a recount of `blind 9/121 informed 17/131 difference +0.086` with no dose mismatches. `seeds` shows why the report does not adopt the printed verdict. The recount rebuilds arrivals, B's previous coda, types and the weighted difference from the raw table. It takes the case list from the scorer, so it does not check eligibility. `--power` repeats the planted outcomes in about 30 s.
+
+**On other recordings.** [Plan](clicks-heard/TRANSFER.md). Fetch `Remote/` and `S04/` with the [remote-shortage loop](remote-shortage-files.tsv) into `$D`, about 0.9 GB, and put `retag.csv` in `$D/S01/`. Use the same packages as `remote_shortage.py` (numpy 2.3.5, scipy 1.16.3, soundfile 0.13.1, xlrd 2.0.2). Each run takes under a minute.
+
+```sh
+"$P" -I experiments/clicks-heard/transfer.py "$D" --frame
+"$P" -I experiments/clicks-heard/transfer.py "$D" --score > "$D/transfer.txt"
+"$P" -I experiments/clicks-heard/transfer_recount.py "$D" "$D/transfer.txt"
+"$P" -I experiments/clicks-heard/repertoire.py "$D"
+```
+
+Expect `blind matches 4/22, expected 1.4`, `informed matches 13/73, expected 7.8` and `PRIMARY -0.048 [-0.250, +0.143] p 0.7089 without CETI23-222 +0.028 -> UNRESOLVED`. The recount finds no dose or window errors in 95 cases. Its cruder type rule changes 13 match decisions. The planted-outcome power in the plan came from a scratch script and is not included. It drew independent outcomes at the stated rates on these 95 cases and applied the shuffle test 400 times.
