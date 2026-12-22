@@ -47,6 +47,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-964 · Equal recording hours for quick openings](opening-effort.md) | Estimate independent-group yield, coverage and calibration on an unseen pilot. |
 | [T02 · Two listeners](two-listeners.md) | One later series was corroborated in 73 windows. None had noise labels on both tags. Seek synchronized recordings where the quieter side switches between two known wearers. |
 | [T02 · Waiting for the last click](yield-turn.md) | Of 80 pairs due nearly together, 75 overlapped. Seek variable endings on independently localized pairs with complete coverage. |
+| [T02 · An unexpected click during overlap](unexpected-click.md) | Most overdue clicks were series endings. Test the response to a genuinely unexpected gap with independently verified arrivals. |
 | [T02 · Movement before an exchange](pair-motion.md) | Both tags changed intensity together before 4 of 7 possible switches vs 6 earlier. Seek clean controls and independent caller locations on new dates. |
 | [T02 · Joint settling](joint-quiet.md) | Seek more synchronized pairs per date with known third callers. One April window supplies 25 of the 31.25 points above shifted controls. |
 | [T02 · Intervening train](paired-cut.md) | Check a delay forecast on two verified tracks. All nine comparisons on the 1987 recording lost. |

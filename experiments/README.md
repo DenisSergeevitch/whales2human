@@ -33841,6 +33841,77 @@ of one another among the 80 pairs and a mean of 41.0667 after
 rotating timing errors. Optional runs should give 73/78 overlaps
 for S01, 75/80 for S81A and 4/6 for May. No input files included.
 
+## An unexpected click during overlap
+
+[T02 report](../theories/current/unexpected-click.md) · [Plan](unexpected-click-plan.md)
+· [Scorer](unexpected_click.py) · [Independent check](unexpected_click_check.py)
+· [Diagnostics](unexpected_click_controls.py) · [Later decisions](unexpected-click-checks.md)
+
+From the repository root, put the original files outside the clone
+under an absolute `D`. Use a fresh path for the local forecast log.
+Tested with Python 3.13.7. No manual matching.
+
+- The main run needs [S19A](../SOURCES.md#s19a-retagged-deployment)
+  `S19A/dswp-2014-2016-retagged-maor-2025.csv` as pinned in
+  [audience-identity.sha256](audience-identity.sha256) and
+  [S01](../SOURCES.md#s01-dominica-dialogues) `S01/sperm-whale-dialogues.csv`
+  from [inputs.sha256](inputs.sha256) for the shortened sw061b00 lookup.
+- For `--other` add [S81A](../SOURCES.md#s81a-april-annotations)
+  `S81A/Shane_Annotations.xlsx` (AllCodas) and all 30 [S04](../SOURCES.md#s04-may-recordings)
+  worksheet and FLAC pairs in `S04/`. Use the original filenames in
+  [inputs](inputs.sha256), [May audio](may-audio.sha256) and the
+  [additional pairs](sensor-shape.sha256).
+- For `--coverage` supply all 33 WAV/XLS pairs
+  in `Remote/` from [paired-opening.sha256](paired-opening.sha256)
+  and the 1,501 WAVs in `S07/` from [clips](lead-runs/clips.sha256)
+  and [more](lead-runs/more.sha256). For the primary comparison
+  alone omit every optional switch except the local log path.
+- For `--sensors` add all 23 [S06](../SOURCES.md#s06-depth-and-posture)
+  MAT files in `S06/` from [dive-depth.sha256](dive-depth.sha256).
+  The [#1413 inputs](yield_turn.py) and [sensor reader](own_start.py)
+  check the source digests.
+
+~~~sh
+python3.13 -m venv "$D/env"
+PY="$D/env/bin/python"
+"$PY" -m pip install numpy==2.5.5 scipy==1.18.1 openpyxl==3.1.5 xlrd==2.0.2 soundfile==0.13.1
+export VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+"$PY" -I experiments/unexpected_click.py "$D" --other --log "$D/events.json"
+"$PY" -I experiments/unexpected_click_check.py "$D" "$D/events.json"
+"$PY" -I experiments/unexpected_click_controls.py "$D" "$D/events.json" --other --sensors --coverage
+~~~
+
+Group by REC, resolving sw061b00 with the unique S01 suffix within
+0.1 ms of its onset. Exclude invalid rows from the library and
+the pairs. Require positive intervals and agreement with duration
+within 0.5 ms. Reconstruct marked times from onset and intervals
+rounded to 100 ns. Double these units for medians. Use the first
+integer tick at or above the deadline for half-open windows.
+These are arithmetic units only. All three scripts use the pinned
+source readers above or the [separate decimal reader](yield_turn_check.py).
+
+The local log contains candidate marks, classes, outcomes, recovery
+flags and IDs of matches for each source. Times are multiples of
+1/20,000,000 s. The indices j and k count completed A intervals
+and observed B clicks at the forecast origin, respectively. Lines
+include the header. Each comparison row in the output gives matched
+positions, exposed pairs, distinct control positions and dates,
+followed by exposed and control means, their difference and the
+earlier B count difference. The directional test changes the sign
+for slow and overdue. Zero dates cancel from the sign enumeration.
+The second script retains those ties explicitly.
+
+Expect 1,830 S19A candidates, 1,788 with follow-up. Of 46 fast,
+30 slow and 795 overdue positions, 36, 14 and 461 have controls.
+The main differences in clicks are −.217172, −.188889 and −.231706.
+The independent script checks each exposure and control using the
+original CSVs, rational cutoffs and separate distance calculations.
+Expect 55/4096 flips for overdue. In the later diagnostic, 36
+matched positions have high continuation expectations. Expect
+41 roughly double intervals in the retained May worksheets and
+two local peaks at the projected mark among them. No raw files,
+motion traces or event logs in the repository.
+
 ## Movement before an exchange
 
 [T02 report](../theories/current/pair-motion.md) · [Plan](pair-motion-plan.md)
