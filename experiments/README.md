@@ -30065,6 +30065,30 @@ loss .074742 for the same date versus .094483 for another date of
 the same named wearer. Only two of four target dates favor the
 same date. Both dates per wearer are reused.
 
+## Coda 1432
+
+[Report](../theories/failed/coda-1432.md) · [Plan](https://github.com/weals-theater/whales2human/blob/3612e17aefc1026d84791c9c913ca0bed6d5fdbf/experiments/phase-only-template-decay-plan.md). Use Python 3.11+, NumPy, SoundFile and xlrd. Tested on Python 3.14.6, NumPy 2.5.5. Set MAY to the directory containing all 27 [S04](../SOURCES.md#s04-may-recordings) FLAC/XLS pairs, D to an existing scratch directory. Both programs verify the 54 input hashes from inputs.sha256 and may-audio.sha256. Credit Gubnitsky, Mevorach, Gero, Gruber and Diamant with DSWP and CETI. Separate terms for the inputs unclear. Keep them and logs outside Git. No manual steps beyond locating the files.
+
+```sh
+python3 -IB experiments/coda_1432.py "$MAY" experiments > "$D/phase.log"
+python3 -IB experiments/coda_1432_check.py "$MAY" experiments > "$D/direct.log"
+grep '^pair ' "$D/phase.log" | diff -u - "$D/direct.log"
+grep -E '^(counts|summary sw|summary omit-sw143a_Coda_7)' "$D/phase.log"
+```
+
+Expect 218 pair lines and no differences. Main uses the pinned [#1220 loader](coda_1220.py). Pair gives file, one-based sheet rows, same role and within 3 dB flags, then twice the assignment credits of the two phases, second, magnitude and summed 199 permutations. Summary gives pair count, accuracies in that order, averaged over permutations for the last column. Expect 195 pairs at .8461538 vs .8205128, 23 pairs at .8260870 vs .7391304, and .7000000 vs .8000000 without file 7 on May 23.
+
+The default preserves the original 5–20 kHz match. For the full tapered snippet repeat with the optional flag. The phase scoring band stays fixed.
+
+```sh
+python3 -IB experiments/coda_1432.py "$MAY" experiments --whole > "$D/whole.log"
+python3 -IB experiments/coda_1432_check.py "$MAY" experiments --whole > "$D/whole-check.log"
+grep '^pair ' "$D/whole.log" | diff -u - "$D/whole-check.log"
+grep -E '^(counts|summary sw|summary omit-sw143a_Coda_7)' "$D/whole.log"
+```
+
+Expect 218 matching pair lines again. On May 20 both rules scored 159/193. On May 23 the two-phase rule scored 22/25 against 21/25 and 9/12 against 10/12 without file 7. The May 20 tie retires the advantage.
+
 ## Hydrocue
 
 [T-756 · Uncertain continuation](../theories/failed/hydrocue.md) · [Plan](hydrocue-plan.md) · [Script](hydrocue.py)
@@ -36847,4 +36871,38 @@ python3 -I -B experiments/cross_phase_coherent.py "$D" --decoder "$DECODER"
 ```
 
 Expect 9 and 13 links. Joint phase gives 2 and 5 exact orders. Grid method 0 compares changes of phase, method 1 individual phases. Metrics are true-order score, advantage over the mean and best rival, and exact order. The edge check gives zero always-correct joint orders in both excerpts. Level checks list phase changes, power, energy rank and 12 ms late power, in order. Match lines give wins, ties, links recovered globally and the score gap to the second assignment. Centered fourth-click late comparisons give 34 and 74 wins and recover four links in each excerpt. Per-frequency phase on the supplied fourth marks recovers all 22. With all eligible marks, 6 and 4 are recovered by direction and one in both directions. Timing recovers all 22 in each direction.
+
+## End together
+
+[Result](../theories/failed/end-together.md) · [Plan](end-together/plan.md) · [Expected output](end-together/output.txt).
+Needs the 11 `prh10.mat` files named in [inputs.sha256](end-together/inputs.sha256) from the [S06 v2 release](https://data.mendeley.com/datasets/msvscjgtfp/2) in `$D/S06`, checked by hash. Python 3.12.16, numpy 2.2.6, scipy 1.18.1.
+
+```sh
+P="$D/env/bin/python"; E=experiments/end-together
+"$P" -I $E/end_together.py "$D/S06" --plan
+"$P" -I $E/end_together.py "$D/S06"
+"$P" -I $E/checks.py "$D/S06"
+"$P" -I $E/recount.py "$D/S06"
+"$P" -I $E/table_061.py --check "$D/S06" $E/dives-061.csv
+```
+
+Expect 73 dives, 12 pairs, 4.9 against 6.0 min and `not shown`.
+
+## Hush then call
+
+[Result](../theories/current/hush-then-call.md) · [Plan](hush-then-call/plan.md) · [Expected output](hush-then-call/output.txt).
+Needs `clall.txt` of [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) ([how to get it](#depth-at-click-times)) and the coda table of [S19A](../SOURCES.md#s19a-retagged-deployment) as `retag.csv` in `$D`. The scripts check both by hash. Only `--old` needs the S06 files of nine tags in `$D/S06`. Python 3.12.16, numpy 2.2.6, scipy 1.18.1.
+
+```sh
+P="$D/env/bin/python"; E=experiments/hush-then-call
+"$P" -I $E/hush.py "$D/clall.txt" "$D/retag.csv" --old "$D/S06"
+"$P" -I $E/hush.py "$D/clall.txt" "$D/retag.csv" --plan
+"$P" -I $E/hush.py "$D/clall.txt" "$D/retag.csv"
+"$P" -I $E/checks.py "$D/clall.txt" "$D/retag.csv"
+"$P" -I $E/after.py "$D/clall.txt" "$D/retag.csv"
+"$P" -I $E/review.py "$D/clall.txt" "$D/retag.csv"
+"$P" -I $E/recount.py "$D/clall.txt" "$D/retag.csv"
+```
+
+Expect 22 dives, 7 only after, 1 only before, p 0.0352 and `held`. `after.py` was written after the score.
 
