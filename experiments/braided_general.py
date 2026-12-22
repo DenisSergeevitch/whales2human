@@ -75,7 +75,8 @@ def positions(points,d):
     return [(a+b*d,c+e*d) for a,b,c,e in points]
 
 
-def fit(points,rate=6):
+def fit(points,rate=6,band=r.BAND):
+    lo,hi = band
     # Partition at A-order crossings. Each signed lag bound is then affine.
     cuts = {lo,hi}
     for (a,b,_,_),(u,v,_,_) in combinations(points,2):
@@ -194,12 +195,46 @@ def measured(grouped,tags,by):
                 print(label,len(p),[round(float(r.error(positions(p,0),rate)),9) for rate in (0,6)])
 
 
+
+def smaller(records,overlaps):
+    # Post hoc. Intersect the two April cases with equal corrections.
+    # Work in [-8,8], check timing order throughout the surviving region.
+    intervals = [(F(-8),F(8))]
+    for calls in overlaps:
+        if calls[0][0].day!='2015-04-01':
+            continue
+        p = [t for row in traces(calls,'non') for t in row]
+        w = fit(p,6,(F(-8),F(8)))
+        print('April equal',calls[0][0].i,describe(w))
+        intervals = [(max(a,l),min(b,h)) for a,b in intervals for l,h in w if max(a,l)<=min(b,h)]
+    (l,h), = intervals
+    print('both April overlaps',describe(intervals))
+    for label,groups in (('overlap',overlaps),('record',records)):
+        fails = []
+        partial = []
+        for calls in groups:
+            p = [t for row in traces(calls,'non') for t in row]
+            w = fit(p,6,(l,h))
+            if label=='overlap':
+                for d in (l,h):
+                    e = [calls[i][k] for k in (0,1) for i in (0,1)]
+                    assert r.overlaps([t.advance((d*int(t.role!='1'),)*len(t.times)) for t in e])
+                assert all(b==v or not l<=(a-u)/(v-b)<=h
+                           for (a,b,_,_),(u,v,_,_) in combinations(p,2))
+            if not w:
+                fails.append(calls[0][0].i)
+            elif w!=intervals:
+                partial.append((calls[0][0].i,describe(w)))
+        print('small equal',label,'failed',fails,'partial',partial)
+
+
 def main(root):
     grouped,tags = recordings(root)
     pairs = roster(grouped)
     ev,by = r.events(list(r.load(root,r.S19)))
     measured(grouped,tags,by)
     interleaved = [[(x,u),(y,v)] for x,y,u,v in ev]
+    smaller(grouped.values(),interleaved)
     for rule in ('raw','non','wear'):
         compare(pairs,rule)
         all_marks(grouped.values(),rule,'record')
