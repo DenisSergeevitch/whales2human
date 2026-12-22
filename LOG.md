@@ -8,6 +8,8 @@
 
 | ID | Take this on | Evidence that would move it forward | Owner and PR |
 | --- | --- | --- | --- |
+| T01 | [Fast opening vs the listener's own prior movement](experiments/t01_listener_opening_vs_movement.md) · Negative result | The frozen Brier gain is +0.0145 on the seven S01 dates, but every per-date fast slope is negative and the fast group has zero movements (0/20). The movement-only explanation remains in place. | @kirillkoncha · [#1](https://github.com/kirillkoncha/whales2human/pull/1) |
+
 | T-1479 | [First and last calls of a day](theories/failed/greeting.md) · First calls not shown, last calls open | Type the 808 untyped Pacific calls blind to their place and score the last calls again. Record an encounter from the arrival of a second group to its departure, with known callers. | @boris-timofeenko · [#1479](https://github.com/DenisSergeevitch/whales2human/pull/1479) |
 | T-1481 | [Magnetic storms](theories/failed/magnetic.md) · Not supported | Long recordings of males at high latitudes with the record of the nearest magnetic observatory. | @boris-timofeenko · [#1481](https://github.com/DenisSergeevitch/whales2human/pull/1481) |
 | T-1507 | [Codas on buoys off California](theories/current/california-codas.md) · Not shown | Have a person who knows codas listen to the nine leads, then test other files of CCES drift 17 with a rule for even runs fixed first. | @yesetsissenov · [#1507](https://github.com/DenisSergeevitch/whales2human/pull/1507) |

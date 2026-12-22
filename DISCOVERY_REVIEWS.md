@@ -2599,3 +2599,5 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 
 *Reviewed 2026-12-22 in [#1559](https://github.com/DenisSergeevitch/whales2human/pull/1559). No discovery changed. The [T-775 clock correction](theories/failed/pace-transfer.md#march-clock-correction) excludes 719 forecasts and the update still loses on eight dates.*
+2026-12-22 · [#1](https://github.com/kirillkoncha/whales2human/pull/1) · T01 · No discovery changed. The frozen listener-opening gain is positive (+0.0145) on the seven S01 dates, but every per-date fast slope is negative and the fast group has zero movements (0/20). The movement-only explanation remains. · [experiments/t01_listener_opening_vs_movement_scored.md](experiments/t01_listener_opening_vs_movement_scored.md)
+
