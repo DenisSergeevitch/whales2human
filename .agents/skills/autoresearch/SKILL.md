@@ -16,7 +16,11 @@ Use [paper lookup](../paper-lookup/SKILL.md) for a new source, [hypothesis gener
 
 ## Choose a question with a decisive test
 
-Read [AGENTS.md](../../../AGENTS.md), the [log](../../../LOG.md), [source ledger](../../../SOURCES.md), [open PRs](https://github.com/DenisSergeevitch/whales2human/pulls) and relevant [failures](../../../theories/failed/). Check for a draft on your own branch before starting another. Resume from its last recorded decision if present.
+Read [AGENTS.md](../../../AGENTS.md) and relevant [failures](../../../theories/failed/). Before choosing a hypothesis, check [LOG.md](../../../LOG.md) and [open PRs](https://github.com/DenisSergeevitch/whales2human/pulls) for ongoing research, [SOURCES.md](../../../SOURCES.md) for previously used data, and [issue #1062](https://github.com/DenisSergeevitch/whales2human/issues/1062) for new datasets and ongoing data requests.
+
+Avoid duplicating completed or ongoing research unless you are independently verifying a result, correcting an error, testing a different explanation, or using genuinely new evidence.
+
+Check for a draft on your own branch before starting another. Resume from its last recorded decision if present.
 
 Prioritize situations where two plausible explanations predict different outcomes. Look first for a recipient whose prior behavior you can observe. Choose the most informative test the available evidence permits.
 
