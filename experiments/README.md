@@ -269,6 +269,8 @@ and sensitivity only.
 
 [T02 · Third click after another role enters](../theories/failed/entry-half.md#replay) · 282 openings.
 
+[T02 · Recovery of the beat by click four](../theories/failed/gap-payback.md#replay) · 208 matched pairs and a separate reconstruction.
+
 ## T01 · Audit the paired-follow claim
 
 This exploratory audit checks whether W05's fast/slow movement contrast is
@@ -369,6 +371,8 @@ The [three-role order replay](three-order/README.md) measures sensitivity to mis
 [T-1477 · Interleavings without supplied marks](id-detector.md)
 
 [T-1043 · First-click receiver calibration](sensor-bias.md)
+
+[T-1535 · Absent names on a different recorder](id-outsiders.md)
 
 [T-1410 · Similarity on two dates](id-distance.md)
 
@@ -947,6 +951,16 @@ stereo frames. The spectral check recovers the control in clip 1260.
 
 ```sh
 python3 -I experiments/listener_sensitivity.py
+```
+
+## Seven-date screens together
+
+[Result and limits](seven-date-screen.md). Of 39 screens reported by
+21 December 2026 on the seven development dates, 10 won on at least five,
+against 8.84 from coin flips. Inconclusive. Needs no whale data.
+
+```sh
+python -I experiments/seven_date_screen.py
 ```
 
 ## Listener depth
@@ -37723,12 +37737,19 @@ P="$D/env/bin/python"; E=experiments/who-waits
 
 Expect 19 cases, .49 and .44, both `not shown`. `after.py` and the end of `checks.py` were chosen after the score.
 
-## Seven-date screens together
+## Call memory
 
-[Result and limits](seven-date-screen.md). Of 39 screens reported by
-21 December 2026 on the seven development dates, 10 won on at least five,
-against 8.84 from coin flips. Inconclusive. Needs no whale data.
+[Plan](call-memory-plan.md) · [analysis](call_memory.py) · [separate check](call_memory_check.py) · [result](../theories/failed/call-memory.md).
+
+Uses the [S01](../SOURCES.md#s01-dominica-dialogues) dialogue CSV, whose SHA-256 the analysis checks. NumPy for the analysis, standard library for the check. Tested on Python 3.11.0 and NumPy 2.4.6.
 
 ```sh
-python -I experiments/seven_date_screen.py
+python3 -I experiments/call_memory.py --dialogues "$D/S01/sperm-whale-dialogues.csv" --turns 400
+python3 -I experiments/call_memory_check.py "$D/S01/sperm-whale-dialogues.csv"
+python3 -I experiments/call_memory.py --dialogues "$D/S01/sperm-whale-dialogues.csv" --turns 200 --kinds count
+python3 -I experiments/call_memory.py --dialogues "$D/S01/sperm-whale-dialogues.csv" --turns 200 --kinds fine
+python3 -I experiments/call_memory.py --dialogues "$D/S01/sperm-whale-dialogues.csv" --simulate 12 --turns 40 --part 8
 ```
+
+About two minutes for the first and one for each of the next three. Expect 3,115 targets on 13 dates, bits 1.539, 1.565, 1.442, 1.442, 1.436 and 1.432, then `NOT SHOWN` for both `WEAR` and `PULL`. The check prints the same bits and the direct count, +0.039. The last command runs one planted world (0 to 10) in about three minutes. Number 8 gives `WEAR` 12 of 12.
+
