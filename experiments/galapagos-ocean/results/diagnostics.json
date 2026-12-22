@@ -1,0 +1,21 @@
+{
+  "seed": 20261221,
+  "draws": 1999,
+  "below": 0,
+  "tied": 0,
+  "above": 1999,
+  "upper_tail": 1.0,
+  "fraction_beaten": 0.0,
+  "shift_quantiles_05_50_95": [
+    -0.00013937089728668293,
+    6.42982464126151e-05,
+    0.0003387086919695723
+  ],
+  "weighted_correlations": {
+    "km": 0.29805511753715275,
+    "days": 0.41526235370353304,
+    "log1p_km": 0.2621567194064213,
+    "log1p_days": 0.5039500244483291
+  },
+  "verdict": "evidence against the specified prediction"
+}

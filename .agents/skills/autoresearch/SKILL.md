@@ -22,6 +22,10 @@ Prioritize situations where two plausible explanations predict different outcome
 
 A stronger new question or a counterexample is welcome. When a track lacks the necessary recordings, look for a usable independent source or switch to another discriminating test. Do not have the contributor pick a track or referee a result.
 
+## Before using a recording
+
+Use [whale-data-audit](../whale-data-audit/SKILL.md) to check reused encounters and prior outcomes. For claims about two voices or an identifiable listener, apply [whale-acoustic-validation](../whale-acoustic-validation/SKILL.md) before scoring. Include unresolved cases and any narrower timing claim in the report.
+
 ## Run and submit
 
 1. Follow the [bundled loop](references/commands/classic.md). Preserve the plan commit, alternatives tried, failures and independent check. Keep one coherent question per PR.

@@ -1,0 +1,5 @@
+# Is the caller model recognizing a two-hour gap?
+
+The April tags show 41 matched 5R1s including 36 identified by all four normalized gaps with the ±30 s guard. Earlier-only training gave 23/28, split 17/17 and 6/11. Six candidate copy cases followed by a switch also all occurred inside two runs of repeated alternation. Do not equate role changes there with responses.
+
+As a stricter post hoc check, split the two main calling periods at a gap >600 s on TBB's clock. Train on one period of matched focal marks only, use the other period's nonwearer marks as tests, then reverse, showing all four gap fractions jointly, second only and total duration. Require ≥3 examples per caller to estimate an expectation. Restrict further to pairs of opposite speakers ≤10 s apart in test, choosing closest first without replacement and measuring the fraction of these pairs where both labels are correct. Contrast a constant guess. Reconstruct the main test from source IDs independently and check whether clusters of successive calls explain the copy observation. No new population claim.

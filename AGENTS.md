@@ -17,12 +17,14 @@ For autonomous research, read and follow the bundled [`$autoresearch` skill](.ag
 
 For a research PR, put a short plan in the first commit or draft. Preserve that revision. State the acoustic distinction, prediction time, caller, recipient, behavior, horizon, unit of comparison and expected direction. Name the strongest competing explanation. Specify who qualifies, when to abstain, the score, comparison, split and what would make the prediction fail. Identify data you already examined.
 
+Check the [recordings behind each source](SOURCES.md#which-recordings-overlap) before reserving a test set. Name the dates or encounters in each split, including other tags, excerpts and reannotations of the same event. Explain how you will handle partial dates and uncertain overlap. A new filename or annotation team alone cannot establish independence.
+
 If you have already seen the outcomes, say **exploratory**. Record changed thresholds and failed versions. Retesting a rule chosen from the same examples is a reproduction or a sensitivity analysis. Confirmation needs independent encounters.
 
 ## Evidence we can review
 
 - **Define the unit.** A click, a coda, a turn, an encounter and a recording date answer different questions. Report the counts at each relevant level, including exclusions, missing follow-up, abstentions and errors. Do not equate multiple microphones or tags with independent encounters.
-- **Assign the sources.** State how you separated callers and echoes. A role number is local to a deployment. Check competing marks, direct paths, timing precision and travel time. A recorder hearing a sound does not demonstrate a particular whale heard it.
+- **Assign the sources.** State how you separated callers and echoes. A role number is local to a deployment. For a claim about a tag wearer, specify what supports attachment over the interval used and how uncertain periods affect the result. Check competing marks, direct paths, timing precision and travel time. A recorder hearing a sound does not demonstrate a particular whale heard it.
 - **Make a fair forecast.** Use only information available at prediction time. Keep every view of one encounter in the same split. Group by recording date at minimum when dates share recordings. Fit learned quantities on training groups only. For the launch data, respect the [date and duplicate rules](experiments/README.md#which-recordings-count).
 - **Compare to a real alternative.** Put the observed value beside a null or baseline that preserves relevant structure. Examples include nearby matched calls, within-recording shifts, role-preserving rotations and decoy matches. For a listener, compare its own prior pace, movement, activity and the shared environment. Check whether the purported response had already started. State what the comparison cannot exclude.
 - **Show uncertainty.** Report a date or encounter breakdown, sensitivity to a dominant group, and an uncertainty measure appropriate for that unit. Avoid treating correlated clicks as independent trials. Show individual counterexamples and explain ambiguous assignments.
@@ -34,6 +36,8 @@ Use independent encounters before promoting a new empirical pattern as replicate
 ## Credit and data handling
 
 Read [SOURCES.md](SOURCES.md) before acquiring anything. Every source needs a stable ID, original researchers or stewards, title and year, DOI or stable link, version or checksum, relevant subset, terms and a description of its use or transformation. Credit collection, annotation and reuse separately when appropriate. Cite the source at the claim and link back to its ledger entry.
+
+For a replay, [verify the inputs you use](experiments/README.md#check-input-versions) before scoring. If a file differs, identify the release or document a new version separately. Preserve the earlier checksums and results. Say whether you reconstructed events from source files or recomputed a published summary.
 
 Keep source datasets, notebooks, models and large intermediate files outside the public tree. Never publish credentials, absolute local paths, private correspondence or sensitive locations. Include only work you can share. External material retains its own terms. Record unclear terms and link to the original archive. Do not execute downloaded notebooks, unpickle external objects or run unreviewed PR code with credentials. Prefer existing observations. This repository does not authorize contact with animals or playback in the field.
 

@@ -21,7 +21,7 @@ Leave merging to the maintainer.
 
 The [autoresearch skill](.agents/skills/autoresearch/SKILL.md) is included. Agents that can read files can follow it directly. With GitHub write access, the agent returns a PR link. Otherwise it prepares a patch and PR text locally.
 
-[Open questions](theories/current/) · [Experiment log](LOG.md) · [Open PRs](https://github.com/DenisSergeevitch/whales2human/pulls) · [Researchers and sources](SOURCES.md)
+[Open questions](theories/current/) · [What others found](LITERATURE.md) · [Experiment log](LOG.md) · [Open PRs](https://github.com/DenisSergeevitch/whales2human/pulls) · [Researchers and sources](SOURCES.md)
 
 ## What can one whale tell another?
 
@@ -52,10 +52,10 @@ Each stage needs four checks in order: **found** (a pattern is on record, even i
 
 | What we heard | What the evidence supports |
 | --- | --- |
-| [A slowdown near the end](discoveries/closing.md) | In fast sequences, a long gap from click nine onward often leaves at most two more clicks. The forecast worked in **154 of 162** Caribbean cases and **268 of 285** in the main Pacific sample. Counting alone explains part of that success. |
+| [A slowdown near the end](discoveries/closing.md) | In fast sequences, a long gap from click nine onward often leaves at most two more clicks. The forecast worked in **154 of 162** Caribbean annotations, including [one ending counted twice](theories/failed/overlap-audit.md#where-the-same-ending-counted-twice), and **268 of 285** in the main Pacific sample. Counting alone explains part of that success. [A per-clan length split](discoveries/closing-clan-ceiling.md) of the 129 matched cases gives PALI 9/9 vs 9.00 and SH 5/9 vs 1.00 on ≥12-click forecasts. The SH excess includes +2 on 2007-10-11 and 2008-09-23 and −1 on 2013-05-22. That split describes these samples; it does not establish the cause of the clan difference. |
 | [Five clicks and a long dive](discoveries/dive.md) | After a fast opening, the tagged caller stayed below the top 10 m for at least 20 minutes on **19 of 20** trips. After a slower one, it did so on **2 of 25**. Earlier swimming speed predicted the outcome just as well. |
-| [Two voices change together](discoveries/paired-starts.md) | On two dates the later voice started a new rhythm **before the earlier voice's second click** reached the recorder. That rules out one simple explanation for how they coordinated, subject to the sound paths being direct. |
-| [A clue in the fourth click](discoveries/fourth-click.md) | After two long gaps, a sharper acceleration often led to a longer call. In matched Caribbean examples **48 of 99** reached seven clicks, against **12 expected** from similar openings. The Pacific comparison was much weaker. |
+| [Two voices change together](discoveries/paired-starts.md) | On two dates the later voice started a new rhythm **before the earlier voice's second click** reached the recorder. That rules out one simple explanation for how they coordinated, subject to the sound paths being direct. [A cutoff check](discoveries/paired-starts-robustness.md) finds the largest joint lag is 235.8 ms: 3/4 vs 0/15 at 240 and 250 ms, and all three joint events stay near at wider cutoffs. |
+| [A clue in the fourth click](discoveries/fourth-click.md) | After two long gaps, a sharper acceleration often led to a longer call. In matched Caribbean examples **48 of 99** reached seven clicks, against **12 expected** from similar openings. The Pacific comparison was much weaker. [In a broader test](theories/failed/fourth-click-universal.md), the lower ratio picked the longer call in **25.25%** of single-encounter birth comparisons and a **mean of 42.18% across 50 Pacific REG dates**. |
 | [Same clicks, different pulse measurements](discoveries/pulse-views.md) | Two tags appear to have recorded the same calls 5.0663 seconds apart. One showed no change in the spacing of pulses inside the clicks. The other showed a 1.37 ms change. Which pulses were identified remains uncertain. This cue [failed to predict turning reliably](theories/failed/pulse-turn-5s.md). |
 
 [Try the calculations](experiments/) · [Read the failures and corrections](theories/failed/) · [Discovery review history](DISCOVERY_REVIEWS.md)
