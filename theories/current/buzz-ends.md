@@ -7,6 +7,10 @@ date. These are repeated comparisons on three previously used dates.
 No date reached the [planned minimum](../../experiments/buzz-ends-plan.md)
 of ten decisions per cue in mixed groups.
 
+[T-330](../failed/end-decoys.md) finds three comparisons without
+shared marks. Nearby shifts tie or beat that score in 20.27% of
+combinations. The absence of losses is rarer under a later check.
+
 ## What is the comparison?
 
 At 5, 10, 15, ... seconds of an ongoing B buzz, take the other wearer
@@ -101,3 +105,9 @@ On new paired recordings, measure arrivals and mark endings blind
 to the other tag. Repeat the frozen comparison with both caller
 directions represented and enough matched decisions to check prior
 slowing and depth together. Keep dates separate.
+
+[The T-471 history forecast](../failed/buzz-history.md) used 73 of
+these 91 decisions, including unmatched marks. Raising the chance
+of an ending after a positive cue hurt on both dates with at least
+five of each cue value. The six matched wins and the original
+coverage shortfall still stand.

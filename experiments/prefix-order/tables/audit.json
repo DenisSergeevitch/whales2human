@@ -1,0 +1,42 @@
+{
+  "advertised_clicks": 22365,
+  "dates": 14,
+  "dual_links": 58,
+  "dual_rows": 109,
+  "duplicate_credit": 2,
+  "eligible": 533,
+  "expanded_breaks": {
+    "after_rejection": 280,
+    "pause": 179,
+    "record_or_bout": 24,
+    "s01_break": 1,
+    "tag_start": 6
+  },
+  "expanded_edges": 43,
+  "expanded_mixed": 3,
+  "extra_marks": 15,
+  "extra_rows": 0,
+  "focal": 1423,
+  "historical": 4930,
+  "noise": 29,
+  "plain_single_unit": 1619,
+  "prior_calls": 445,
+  "prior_wearers": 7,
+  "recordings": 233,
+  "recovered_section": 73,
+  "relabeled": 16,
+  "rows": 3933,
+  "screened": 562,
+  "strict_breaks": {
+    "after_rejection": 280,
+    "no_pair_support": 6,
+    "pause": 179,
+    "record_or_bout": 24,
+    "s01_break": 1,
+    "tag_start": 6
+  },
+  "strict_edges": 37,
+  "strict_mixed": 3,
+  "tags": 23,
+  "unknown_ends": 14
+}

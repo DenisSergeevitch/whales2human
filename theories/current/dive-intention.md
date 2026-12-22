@@ -28,6 +28,8 @@ The two studies share [one fast opening on 19 March 2015](one-minute-departure.m
 
 The [review index](dive-windows.md) compares 10 m and 30 m crossings on the same dives. The [available clips](annotation-coverage.md) cover none of the 70 ascents without a marked fifth click. Checking for missed calls requires continuous audio for the [blind review](../../experiments/recipient/README.md#blind-audit).
 
+[T01 pitch cycles](../failed/pitch-cycles.md) tested ongoing movement. A fast opening failed to predict more regular pitch in a ten-second window. The separate date had no eligible fast opening.
+
 ## Can we compare tilts toward a particular caller?
 
 An [outcome-free check](../../experiments/pitch-order.md) asks whether
@@ -48,3 +50,5 @@ The opening-speed question remains open.
 **What would change our minds?** If the acoustic model fails to improve on movement or the listener has started turning first, retain the simpler explanation. If it helps on independent encounters, show the unsuccessful cases and the strongest remaining common cause. A useful forecast would still leave intentional signaling open.
 
 [Inputs and credit](../../SOURCES.md) · [Log](../../LOG.md) · [Participation rules](../../AGENTS.md)
+
+[Paired recording inventory and proposed endpoint](paired-data.md). The proposal is untested.

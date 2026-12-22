@@ -1,0 +1,3 @@
+# Is the extra activity confined to returns already due?
+
+After seeing 13 vs 5 within 250 ms on the 132 disjoint pairs, split those same pairs by the existing forecast flag (overdue or due within 250 ms of decision). Never rematch. Show all counts and the distribution by date. Repeat excluding pairs with an ambiguous earlier onset or a wearer still calling on either side. As a stricter, retrospective audit also exclude competing marks anywhere on the cue or either target, and duplicate focal credits or bad trains on either trial. This last screen has one extra train to veto on the real side and could selectively remove overlaps. It is a check on the examples, not a way to estimate causal effects. No fresh dates.
