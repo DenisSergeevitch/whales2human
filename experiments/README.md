@@ -27653,3 +27653,15 @@ checks and the clock and coverage sensitivities.
 
 [Count measurable returns and check the design limit](tempo-support.md) with CPython 3.13. The upper bound and the example at 82 run without recordings.
 
+
+## T-1157 Learned boundaries
+
+[Report](../theories/failed/gap-boundaries.md) · [Plan](gap-boundaries-plan.md) · [Date summaries](gap-boundaries.csv) · [Script](gap-boundaries.py)
+
+From the root with Python 3.11+ and the standard library, run
+
+```sh
+python3 -I experiments/gap-boundaries.py
+```
+
+The segment model cost 1.2732 bits per gap against 1.1973 for ordered history with pause recency. Its only win came on the date with 12 forecasts. This checks date arithmetic from [Diamant et al. (2026), S82R](../SOURCES.md#s82r-recording-identifiers) and [Sharma et al. (2024), S01](../SOURCES.md#s01-dominica-dialogues) plus [Gubnitsky et al. (2025), S04](../SOURCES.md#s04-may-recordings). The original fits and auxiliary checks are described in the report. No external files are required for this summary check.
