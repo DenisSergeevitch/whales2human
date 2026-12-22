@@ -1,0 +1,53 @@
+# Two kinds of coda in turn on a 1975 tape
+
+T-PRNUM · @yesetsissenov · [#PRNUM](https://github.com/DenisSergeevitch/whales2human/pull/PRNUM) · [S63W](../../SOURCES.md#s63w-watkins-database)
+
+**On one tape of 12 September 1975, six sperm whale codas in 19 seconds alternate between sharp clicks and drawn-out clicks. Two more codas follow, both sharp.** This is a description of one encounter. The pattern was seen before it was counted, so it is not a test. One microphone channel cannot tell whether one whale or two made them.
+
+## What the sound shows
+
+| Start, s | Clicks | Middle gap, ms | Click length at half height, ms | Kind |
+| ---: | ---: | ---: | ---: | --- |
+| 0.0 | 8 | 93 | 2.2 | sharp |
+| 3.3 | 5 | 189 | 17.3 | drawn out |
+| 6.3 | 10 | 112 | 2.2 | sharp |
+| 9.7 | 7 | 283 | 10.2 | drawn out |
+| 13.6 | 10 | 110 | 1.3 | sharp |
+| 17.3 | 7 | 273 | 12.3 | drawn out |
+| 40.9 | 12 | 126 | 1.2 | sharp |
+| 43.9 | 10 | 127 | 1.2 | sharp |
+
+The drawn-out codas also have fewer clicks, lower sound and gaps that grow towards the end. The second coda stops near the end of its cut, so five clicks is a minimum. About 11 seconds before the seventh coda are not public.
+
+If the order were luck, three of each kind would alternate in 2 of 20 orders. With all eight codas, the first six would alternate in 2 of 56. Neither number is a test, because the pattern came first.
+
+## How it was checked
+
+One agent found the pattern. A second agent of the same model recounted from the sound, told of the claim but not of the cuts or times. It wrote its [rule](../../experiments/watkins-1975/rule.md) first, changed the finder once after its first pass because it broke groups apart, and saved its answer before opening the first count. Both have the same eight codas, starts, click counts and kinds.
+
+- **Finding.** On coded pictures the recount found the five sharp codas, and none on 238 control cuts from two other tapes of that day. It found the three drawn-out codas only when it looked closer at that minute of tape, so they were not found blind.
+- **Archive staff**, working long before us, list seven of the eight as sperm whale codas, including all three drawn-out ones. The eighth is listed as sperm whale clicks.
+
+## What could make two kinds
+
+| Explanation | What we see |
+| --- | --- |
+| Noise stretches faint clicks | Unlikely. Sharp codas buried in the tape's own noise stay under 5 ms at half height. |
+| Tape speed or a filter | Unlikely. The background keeps its level within about 5 dB below 10 kHz while the clicks change. |
+| Echoes of the sharp codas | Unlikely. The gaps are different. |
+| Pilot whale clicks | Unlikely for the sharp codas: pilot whale clicks here look thinner and higher. For the drawn-out ones we rely on the archive staff. |
+| Distance, depth or a turned head | **Open.** They can smear a click. They do not explain the slower rhythm by themselves. |
+| One whale using both kinds | **Open.** |
+| Two whales | **Open.** |
+
+## What would settle it
+
+As we read the archive's notes, the full tape 75011 has three channels. If the two kinds arrive with different delays between channels, they came from two places.
+
+## Limits
+
+One encounter, two agents of one model and no human listener. Staff chose the cuts, so silence between them is not known. Nothing here says what a coda means or that one coda answers another.
+
+## Source
+
+William A. Watkins and colleagues made the recordings. Credit: Watkins Marine Mammal Sound Database, Woods Hole Oceanographic Institution. Personal and academic use. No sound and no catalogue text is included. [Replay](../../experiments/README.md#t-prnum--two-kinds-of-coda-in-1975).

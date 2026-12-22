@@ -1,0 +1,29 @@
+tape 75011: 72 series, 26 of 4-12 clicks
+control tapes: 39 series, 30 of 4-12 clicks
+start_s clicks median_gap_ms quarter_ms half_ms peak/noise centre_kHz background_dB(0.5-2,2-5,5-10kHz)
+  0.0   8    93   7.7   2.2   25  4.0  -79 -80 -78
+  3.3   5   189  27.6  17.3    7  0.8  -79 -80 -76
+  6.3  10   112   3.3   2.2   22  5.0  -80 -84 -78
+  9.7   7   283  29.8  10.2    6  1.8  -80 -81 -76
+ 13.6  10   110   4.0   1.3   16  3.6  -81 -79 -76
+ 17.3   7   273  26.7  12.3   13  1.2  -79 -83 -79
+ 40.9  12   126   8.5   1.2   20  5.1  -81 -82 -78
+ 43.9  10   127   4.2   1.2   51  2.3  -79 -83 -78
+sDsDsD first six alternate in 2 of 20 orders
+sDsDsDss first six alternate in 2 of 56 orders
+sharp codas under the cut's own click-free sound, 40 tries: start_s power peak/noise largest_half_ms
+  0.0   4  10.9   2.3
+  0.0  10   7.5   2.4
+  0.0  20   5.6   2.8
+  6.3   4  10.0   2.3
+  6.3  10   6.9   2.4
+  6.3  20   5.1   2.4
+ 13.6   4   7.7   2.1
+ 13.6  10   5.4   2.6
+ 13.6  20   4.1   4.2
+ 40.9   4   9.1   1.4
+ 40.9  10   6.3   1.6
+ 40.9  20   4.7   2.5
+ 43.9   4  21.9   1.3
+ 43.9  10  14.9   1.4
+ 43.9  20  10.8   2.0
