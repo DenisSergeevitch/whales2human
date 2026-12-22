@@ -427,6 +427,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-170 · Stroke restart](stroke-restart.md) | New paired recordings with raw pitch and observer checks of zero minutes. |
 | [T-175 · Paired buzz gaps](paired-lull.md) | Test gaps after confirmed starts on both wearers in new deployments. |
 | [T-181 · Buzz bins](buzz-bin.md) | Compare original audio audits at internal rate changes and test new pairs. |
+| [T-289 · Calf ascent](calf-ascent.md) | Compare first-year and older recipients of the same adult's clicks with synchronized pressure histories. |
 | [T02 · PASCAL arrival direction](pascal-directions.md) | Check synchronized motion after measuring receiver tilt. Only three of 18 reserved dates supplied pairs. |
 
 Check [current ownership](../../LOG.md#open-tracks) and [open PRs](https://github.com/DenisSergeevitch/whales2human/pulls) before claiming a track. A draft can propose a new track. Follow the [rules](../../AGENTS.md).
