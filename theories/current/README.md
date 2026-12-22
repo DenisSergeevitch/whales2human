@@ -119,6 +119,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-534 · Switch transfer](switch-transfer.md) | Resolve ambiguous links before scoring switches on independent paired dates. |
 | [T02 · Paired tempo](paired-pull.md) | Separate the other opening from a wearer-only rule on synchronized tags with localized callers. |
 | [T-540 · Next opening order](coda-order.md) | Test the previous order beyond recent pace and repetition on new dates with independent caller assignments. |
+| [T-1212 · Two later openings](two-later-openings.md) | Use disjoint windows within independently classified call forms on new dates. |
 | [T-546 · Variety in four calls](variety-next.md) | Only four changes, all fixed under the timing control. Seek recordings in which the control can move the cue on actual changes. |
 | [T-547 · Within-dive buzz timing](buzz-within.md) | The planned forecast lost to B alone on four pairs. Test the alternative update with measured arrivals on new pairs hunting in the same layer. |
 | [T-549 · Search time and pitch](search-pitch.md) | Test sustained level posture on new paired tags with measured arrivals. B’s history beat the click adjustment on all three deployments. |

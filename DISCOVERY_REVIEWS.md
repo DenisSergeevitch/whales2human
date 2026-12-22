@@ -1230,6 +1230,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-21 in [#999](https://github.com/DenisSergeevitch/whales2human/pull/999). No discovery changed. [T-999](theories/failed/alert-limits.md) bounds a previously failed prediction under daily totals, without new recordings or a change to W03.*
 
+*Reviewed 2026-12-22 in [#1212](https://github.com/DenisSergeevitch/whales2human/pull/1212). No discovery changed. The [H2 comparison](theories/current/two-later-openings.md) reuses previously examined dates. Adjacent windows can count one transition repeatedly as the reference median catches up.*
+
 *Reviewed 2026-12-21 in [#1000](https://github.com/DenisSergeevitch/whales2human/pull/1000). No discovery changed. [T-1000](theories/failed/join-pulse.md) missed its development target. Only one forecast changed in 51 two-tag pauses. The [early return follow-up](experiments/join-advance.md) failed its timing control. One May response precedes click two under uncertain roles. Neither establishes a reaction.*
 
 *Reviewed 2026-12-21 in [#1003](https://github.com/DenisSergeevitch/whales2human/pull/1003). No discovery changed. [T-1003](theories/current/stay-resolution.md) bounds conditional tests on published counts and artificial sequences. It adds no tagged case and does not change W02.*

@@ -705,6 +705,12 @@ timer in milliseconds. An alarm also requires A's second click still pending.
 The separate repeat check prints four negative updated B1 margins and
 one negative frozen B1 margin. A negative A2 margin also vetoes an alarm.
 
+## T-1212 · Two later openings
+
+[Evidence](../theories/current/two-later-openings.md) · [Plan](two-later-openings-plan.md) · [Dates](two-later-openings.csv) · [Replay](two-later-openings.py)
+
+Run `python3 -I experiments/two-later-openings.py` from the root for the date arithmetic. The evidence page gives the source replay for S82R, S01. Both later openings were nearer the new level in 64/80 large-change windows versus 199/456 smaller ones.
+
 ## T-999 Can any common step rescue the opening-change forecast?
 
 [Plan](alert-limits/plan.md) · [Reproduction](alert-limits/) · [Results](../theories/failed/alert-limits.md)
