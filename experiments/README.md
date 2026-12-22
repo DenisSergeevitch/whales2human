@@ -15134,6 +15134,18 @@ gives 62.52% and 67.25%. The script reports file resampling ranges,
 invalid draws, repeat uncertainty, displaced slots and all restrictions.
 No manual thresholds or label changes are needed.
 
+## T-1159 Changes around pauses
+
+[Report](../theories/failed/pause-location.md) · [Plan](pause-location-plan.md) · [Date summaries](pause-location.csv) · [Script](pause-location.py)
+
+From the root with Python 3.11+ and the standard library, run
+
+```sh
+python3 -I experiments/pause-location.py
+```
+
+The largest opening change coincided with a dominant pause 70.0% of the time against a 31.6% position reference. Adding timing changes worsened advance forecasts on ten of twelve dates. This checks date arithmetic from [Diamant et al. (2026), S82R](../SOURCES.md#s82r-recording-identifiers) and [Sharma et al. (2024), S01](../SOURCES.md#s01-dominica-dialogues). The original fits and auxiliary checks are described in the report. No external files are required for this summary check.
+
 ## T-591 Ship-noise labels from timing
 
 [Report](../theories/failed/noise-gaps.md) · [Plan](noise-gaps-plan.md)
@@ -27653,15 +27665,3 @@ checks and the clock and coverage sensitivities.
 
 [Count measurable returns and check the design limit](tempo-support.md) with CPython 3.13. The upper bound and the example at 82 run without recordings.
 
-
-## T-1159 Changes around pauses
-
-[Report](../theories/failed/pause-location.md) · [Plan](pause-location-plan.md) · [Date summaries](pause-location.csv) · [Script](pause-location.py)
-
-From the root with Python 3.11+ and the standard library, run
-
-```sh
-python3 -I experiments/pause-location.py
-```
-
-The largest opening change coincided with a dominant pause 70.0% of the time against a 31.6% position reference. Adding timing changes worsened advance forecasts on ten of twelve dates. This checks date arithmetic from [Diamant et al. (2026), S82R](../SOURCES.md#s82r-recording-identifiers) and [Sharma et al. (2024), S01](../SOURCES.md#s01-dominica-dialogues). The original fits and auxiliary checks are described in the report. No external files are required for this summary check.

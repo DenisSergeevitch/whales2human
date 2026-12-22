@@ -4,7 +4,6 @@ A failed prediction rules out a particular explanation under particular conditio
 
 | Claim we set aside | What defeated it | What to preserve |
 | --- | --- | --- |
-| [T-1159 · Changes around pauses](pause-location.md) | The largest opening change coincided with a dominant pause 70.0% of the time against a 31.6% position reference. Adding timing changes worsened advance forecasts on ten of twelve dates. | Evaluate a fixed advance forecast on continuous new dates with independent missed-call checks. |
 | [T02 · Replacing marked openings with pauses](burst-timing.md) | On May 20 four openings in one clip moved the gain outside the agreement margin. | On seven later dates the recent flag is recoverable from the same annotated clicks. |
 | [T02 · Disagreement cancels a change of pace](veto.md) | Third-click error rose from 16.74 to 17.30 ms. | Measure arrivals and prior movement independently. |
 | [T02 · Disagreement predicts reversal](reversal.md) | No common cue weight met both motion-adjusted criteria on 48 later turns. | Test the gain over B's recent reversal rate on localized pairs. |
@@ -274,6 +273,7 @@ A failed prediction rules out a particular explanation under particular conditio
 | [T-588 April training](april-training.md) | On 109 later calls, all 21 April label placements beat omitting April. The observed gain reversed without March 19 in the average. | Use independently timed arrivals and fresh training exchanges. |
 | [T-589 · One click signals a handoff](first-handoff.md) | Level won both dates. Shape also classified intensity-only labels above 50%. | Keep the first-click test, with independent positions and matched levels. |
 | [T-591 · Ship-noise labels from timing](noise-gaps.md) | Adding the three interior click positions raised loss from 1.1946 to 1.2215 bits per opening. The full model lost on all four dates. | Use independent exposure measurements and new dates with comparable activity. |
+| [T-1159 · Changes around pauses](pause-location.md) | The largest opening change coincided with a dominant pause 70.0% of the time against a 31.6% position reference. Adding timing changes worsened advance forecasts on ten of twelve dates. | Evaluate a fixed advance forecast on continuous new dates with independent missed-call checks. |
 | [T-592 · Cross-year links from timing](timing-links.md) | The rule accepted all four genuine links and all three unfamiliar callers. Balanced accuracy was 50%, the same as always accepting. | Test a new threshold on more independently identified, within-unit pairs. |
 | [T-594 · Extra peaks before noise mixing](extra-peaks.md) | The fixed detector matched 814 of 820 annotated clicks within 3 ms. It added 3,386 unmatched peaks and recovered zero of 149 isolated trains exactly. | Validate a revised detector on independently marked new recordings before mixing noise. |
 | [T-596 Earlier clocks](early-clocks.md) | Earlier marks gave no clock for 28/206. All 178 available offsets stayed within 89.8 ms of the full estimate. The category helped on two of four dates under both clocks. | Fix clock offsets independently before scoring. |
