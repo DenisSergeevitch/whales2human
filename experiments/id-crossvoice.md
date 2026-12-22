@@ -1,0 +1,90 @@
+# Spectra matched local tracks across landers on different clicks
+
+T-1608 · [Plan](id-crossvoice-plan.md) at 1caa19be1 · [Pair outcomes](id-crossvoice-counts.txt) · [Further checks](id-crossvoice-extra.txt)
+
+**A small conditional result.** The 12-band spectrum recovered 20
+of 20 two-way assignments against timing links, compared with 13/20
+for peak level. There were only nine distinct within-file pairs of
+links, four file pairs and three dates. The method is given two
+matching tracks in unknown order. Neither source discovery nor
+identification by name was tested.
+
+## Reference and held clicks
+
+We reused the 14 transfer pairs in [#1600](https://github.com/DenisSergeevitch/whales2human/pull/1600).
+Its original filename timing failed. Its subsequent −51 s correction
+was estimated on other files on these dates. The first array's
+seconds [2,7) determine a track correspondence by click timing
+with local lags within ±2 s. We discarded every collision on the
+second array and required three or more marks there in [10,15)
+using only the coarse correction. Under the lag bound these cannot
+be the same pulses used in the first array's summaries.
+
+For two links, hide the mapping, take median feature vectors and
+compare summed squared distances under the two possible mappings.
+Ties receive half credit. This cancels a common additive channel
+offset in the distance comparison. Different source directions can
+still interact with the channel. The primary channel uses #1435's
+gain-normalized 0.5–7.8 kHz shape. The background comparison applies
+the same measure 50 ms earlier, without claiming these cuts are silent.
+
+| Date | File pairs | Windows | Full spectrum | Peak | Background |
+|---|---:|---:|---:|---:|---:|
+| 2019-10-30 |1|1|100%|100%|100%|
+| 2019-10-31 |2|7|100%|91.67%|27.78%|
+| 2019-11-05 |1|8|100%|41.67%|50%|
+| Equal dates |4|16|100%|77.78%|59.26%|
+
+Average within windows, then files, then dates. Narrowing the band
+to 2–7.5 kHz gave 93.52% and cepstral delay 33.33%. The full
+spectrum met the planned criteria. Dropping November 5 left only
+4.17 points over peak level. Reversing all pair labels together
+within each date gives eight patterns and one reaches 100%. This
+coarse reference cannot support a precise population estimate.
+Requiring a guarded later timing hit on both links kept 17/17,
+15 windows and the same dates.
+
+## Checks specified after seeing the primary result
+
+[Second plan](id-crossvoice-plan.md#stress-tests-after-the-2020-primary-result)
+at d2ff1feae. Keeping only the earliest occurrence of each within-file
+link pair left 9/9, eight windows. Reversing early and late recorder
+roles on the original eligible pairs gave 96.67% across 15 windows.
+The alternate hydrophone at the same times also gave 100% in the
+original direction. It shares the same array and source estimates.
+Subtracting the median local background power per band, retaining
+at least 1% of observed power, gave 100%. Peak level above the
+earlier cut reached 83.33%.
+
+None of the six timing-screen file pairs had two eligible links.
+Three additional windows per file, seconds 150–195, contributed
+**9/10** correct comparisons, six windows, three file pairs and
+two dates. Hierarchical weighting gave 97.22% versus 47.22% for
+peak level, but background-relative peak level reached 100%.
+The extra intervals missed the support floor. These observations
+cannot establish that spectral shape is independent of audibility,
+angle or background. Independent timing and dot-product calculations
+confirmed the primary result and the thin additional sample.
+
+## Replay
+
+Credit UNH and JASCO via [NOAA ADEON](https://doi.org/10.25921/0ysj-0c90)
+and the #1060, #1152, #1435 and #1600 analyses. Use the
+[pinned source and manifest](https://github.com/alitsvin/whales2human/tree/c14b613eaa10c27ad0e2dc7a7128647687c0b849/experiments)
+in ../research-id-twoarrays. Follow its id-twoarrays-replay.md for the
+original 40 files and caches, excluding the automatic-only additions.
+Use Python 3.11, NumPy 2.3.5, SciPy 1.17.1 and SoundFile. From this
+repository root run
+
+```sh
+src=../research-id-twoarrays/experiments
+python3 -IB experiments/id_crossvoice.py "$src" ../inputs
+python3 -IB experiments/id_crossvoice_extra.py "$src" ../inputs
+```
+
+The pair log lists zero-based window, two pairs of file-local track
+indices and a guarded support flag before the five scores. Each date
+in the extra log follows the same weighting. The reported tests rely
+on offline directional grouping and species screening. Similar short
+term spectra can be a property of a propagation path. A useful next
+test would withhold the matching track entirely on some trials.
