@@ -8,6 +8,7 @@ This is the ledger for the work published here. The original researchers collect
 
 | Date | Owner and PR | Work | Sources and use |
 | --- | --- | --- | --- |
+| 2026-12-22 | @artkruglov · [#1527](https://github.com/DenisSergeevitch/whales2human/pull/1527) | [T-1527 · Twain timing](theories/current/twain.md) | [S1527](#s1527-twain), McCowan et al. Event times from one log, two-direction shifts and a waveform check against two exports of the same exchange. Derived counts only. |
 | 2026-12-22 | @boris-timofeenko · [#1427](https://github.com/DenisSergeevitch/whales2human/pull/1427) | [T-1427 Weber's law in call timing](theories/current/weber.md) | Reuse dates, places, clan and type labels and click intervals of even calls from Hersh et al. [S02](#s02-pacific-codas) and `DominicaCodas.csv` of Sharma et al. [S01](#s01-dominica-dialogues). The marking error comes from T-1374 and rests on Assayag et al. [S19A](#s19a-retagged-deployment). No new source and no source rows published. |
 | 2026-12-22 | @cheack · [#1443](https://github.com/DenisSergeevitch/whales2human/pull/1443) | [T-1443 The type a wearer just heard](theories/failed/wearer-heard-type.md) | Reuse Assayag et al. [S19A](#s19a-retagged-deployment) (`Tag`, `TsTo`, `Duration`, `guy_coda_type`, `Focal`, `IDN`, `Date`; SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856` verified in code), all tags except sw133b and sw114a. All dates spent. No new source and no source rows published. |
 | 2026-12-22 | @SeiOkami with OpenAI Codex · [#1463](https://github.com/DenisSergeevitch/whales2human/pull/1463) | [T03 · W04 with a missing first click](theories/failed/w04-first-mark.md) | Reuse dates, years and ordered intervals from Hersh et al. and the Pacific field and archive teams [S02 v2](#s02-pacific-codas), pinned SHA-256, as in the [W04 launch comparison](discoveries/fourth-click.md). Delete either marked endpoint and assess mild peer availability. No source rows redistributed. |
@@ -1356,6 +1357,12 @@ Use the [version checks](experiments/README.md#check-input-versions) to identify
 [S10](#s10-crow-study), [S11](#s11-cover) and [S12](#s12-autoresearch) credit the inspiration, illustration and workflow. They supply no whale observations.
 
 **Pacific date exceptions.** Counting the header as row 1 in [S02 version 2](#s02-pacific-codas), rows 21927–21962 have only `1992` in `date`. Row 19264 has `date=1986-06-03` and `year=1987`. None of these 37 rows met the [W01 opening rule](discoveries/closing.md#try-it-by-ear-or-by-hand). Preserve the source values. For new date-based splits, explain how you handle these uncertainties before scoring.
+
+## S1527 Twain
+
+**Brenda McCowan, Josephine Hubbard, Lisa Walker, Fred Sharpe, Jodi Frediani and Laurance Doyle** (2023). [Interactive bioacoustic playback as a tool for detecting and exploring nonhuman intelligence: “conversing” with an Alaskan humpback whale](https://doi.org/10.7717/peerj.16349), PeerJ. Their [Zenodo data, v1, 8 November 2023](https://doi.org/10.5281/zenodo.8247515) carry [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The authors supplied the field observations, E/T labels, timeline and two hydrophone/video alignments. See also their [companion Dryad record](https://doi.org/10.5061/dryad.ht76hdrn0) for metadata. No Dryad file enters this score.
+
+[T-1527](theories/current/twain.md) uses the printed Day 2 timeline and audio from both MP4 exports of the same 2021 Alaska humpback encounter. The readers make second-bin event comparisons and a separate template audit. Timeline SHA-256 and MP4 MD5 checks are pinned in [the scorer](experiments/twain.py) and [the audio check](experiments/twain_audio.py). No raw media or source table copied here. All views share the same episode. These data are separate from the sperm whale samples and supply no new sperm whale encounter.
 
 ## S01 Dominica dialogues
 
