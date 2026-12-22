@@ -38513,6 +38513,18 @@ by over 100 m in depth, supporting separate tracks. File coverage
 can include time off the animal. Median absolute pressure differences
 at clicks between the two archives range from 0.044 to 0.827 m.
 
+## Station front
+
+[Plan](station-front-plan.md) · [T-1620 · Regional activity](../theories/current/station-front.md) · Python 3.14.8 and NumPy 2.5.5.
+
+```sh
+curl -fL https://data.griidc.org/download/dataset/4056 -o ../gulf22.zip
+python -I experiments/station_front.py ../gulf22.zip --rows
+python -I experiments/station_front_check.py ../gulf22.zip
+```
+
+On 55 later dates, Brier loss rose from .133820 to .134403. There were 98 surges against 100 required. An independent minute-key pass recovered 13/98 and 349/3928 directly from the three CSVs.
+
 ## T-735 Restart wait
 
 [Plan](restart-wait-plan.md) · [After scoring](restart-wait-check.md) · [Report](../theories/current/restart-wait.md)
