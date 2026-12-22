@@ -24,6 +24,8 @@ A [robustness check](fourth-click-birth-robust.md) (T-197, [PR #197](https://git
 
 The Caribbean result uses many calls from one birth encounter. It is an exploratory comparison after inspecting the collections. The small Pacific advantage after matching is a reason to test local recording and repertoire differences. Most sharp Caribbean examples still stop before seven.
 
+**Is it the same call in both oceans?** [Apparently not](fourth-click-tail-opening.md). The 29 Caribbean sevens with this opening continue in one shared rhythm: 19 from outside the launch set and 10 from the older Dominica row above. Other calls with a closely matched third gap come near it too. The 18 Pacific ones do not, and their late gaps are uneven. This may be why the Pacific score is weak.
+
 The development sample excludes disputed duplicate assignments. Row 110 uses a nine-click reconstruction from [WhAM clip 1301](../SOURCES.md#s07-wham-clips). We left out the May file that inspired this comparison, `sw143a_Coda_8`. Later checks suggested at least one apparent seven could combine two shorter calls. We retain the original score and flag the ambiguity.
 
 **Are the sevens merged calls?** On the Dominica development dates, gaps 4–6 of the 30 sharp sevens [repeat across bouts](fourth-click-tails.md) more closely than merges of real neighboring calls. That makes accidental merging an unlikely main source. It does not exclude selective merging or a longer coda type.
@@ -33,5 +35,7 @@ The development sample excludes disputed duplicate assignments. Row 110 uses a n
 **Does the other voice leave room?** In a [follow-up on reused recordings](../theories/failed/fourth-return.md), sharp openings predicted the caller reaching seven on the early dates. Delaying the predicted start of the other voice failed the comparison with shifted cues. On the May dates only one group allowed the labels to move.
 
 **Outside the launch comparison.** On 1981–1995 and 2018–2020 Caribbean recordings outside the published W04 launch comparison, the frozen rule gave 7/19 matched sharp cases reaching seven against 0.33 expected, on nine matched dates, five of them with hits ([T-28](fourth-click-new-encounters.md)). 10 of the 19 cases carry the unit label `UNK`, so the number of independent whale groups is unknown, and the source audio is not public, so a coda-boundary convention is not excluded. The 2018–2020 hits all come from two days of Dominica project files. These are recordings of the same population outside the W04 launch comparison, not a new population; the Mediterranean collection has no eligible openings.
+
+**Do the sevens elsewhere share a rhythm?** Gaps 4–6 of 12 sharp sevens on other dates [match those from Dominica 2014–2015](fourth-click-tail-transfer.md) far better than merged calls do. They are not clearly separated from intact calls of similar tempo. Mild sevens match too. Four of ten birth rows do not fit. Without them the matched birth score is 6/21 vs 1.67.
 
 [Counts by date and how to add them](../experiments/README.md#fourth-click) · [Test the ending against independent annotations](../theories/current/endings.md) · [Birth-exclusion robustness](fourth-click-birth-robust.md)
