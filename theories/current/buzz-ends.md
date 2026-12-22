@@ -7,6 +7,10 @@ date. These are repeated comparisons on three previously used dates.
 No date reached the [planned minimum](../../experiments/buzz-ends-plan.md)
 of ten decisions per cue in mixed groups.
 
+[T-330](../failed/end-decoys.md) finds three comparisons without
+shared marks. Nearby shifts tie or beat that score in 20.27% of
+combinations. The absence of losses is rarer under a later check.
+
 ## What is the comparison?
 
 At 5, 10, 15, ... seconds of an ongoing B buzz, take the other wearer

@@ -242,6 +242,10 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-20 | @TeaOwl [#322](https://github.com/DenisSergeevitch/whales2human/pull/322) | [T-322 Contact clock](theories/failed/contact-clock.md) | [S05](#s05-birth-encounter), [S237M](#s237m-newborn-contacts). Reuse [#237](https://github.com/DenisSergeevitch/whales2human/pull/237) Haifa first four gaps, starts, approximate file origins and Figure S8D visibility and counts. Sweep continuous clock offsets. |
 | 2026-12-20 | @Takexito · [#325](https://github.com/DenisSergeevitch/whales2human/pull/325) | [T-325](theories/failed/paired-stay.md) | Reuse [S01](#s01-dominica-dialogues) dialogue roles, `TsTo`, click counts and gaps, with the `DominicaCodas.csv` `Date` column for tag dates. Reuse [S19A](#s19a-retagged-deployment) `Tag` and `codaNUM2018` only for the date join. Reuse [S06](#s06-depth-and-posture) v2 10 Hz pressure for 106a, 106b, 119a, 119b, 078a, 078b, 078c, 090a, 090b, 091a, 091b, 100a and 100b. [S18](#s18-tag-fields) is used to interpret `fs`. Derived: cross-tag clock offsets from coda links, trailing-median depth, descent flags, 20-min stay-down outcomes and 12 recipient cases. Checksums added for 091a, 091b, 100a, 100b and the S19A table. Same recordings, no new observations, no data redistributed. |
 | 2026-12-20 | @Takexito · [#325](https://github.com/DenisSergeevitch/whales2human/pull/325) | [T-325](theories/failed/paired-stay.md) review revision | Same inputs and checksums as the row above ([S01](#s01-dominica-dialogues), [S06](#s06-depth-and-posture), [S19A](#s19a-retagged-deployment), [S18](#s18-tag-fields)). The caller eligibility checks now read only clicks 1–5 of each S01 row. The duplicate block now also rejects any flagged S01 cue row. No new data or external material. |
+| 2026-12-20 | @ildarshidullin-png · [#327](https://github.com/DenisSergeevitch/whales2human/pull/327) | [T-327](theories/failed/rhythm-peak-change.md) | Reuse [S19A](#s19a-retagged-deployment) for times and focal credits, [S58B](#s58b-spectral-labels) for wearer names and duration, [S182C](#s182c-click-spectra) for first and last click peaks after [#215](https://github.com/DenisSergeevitch/whales2human/pull/215), [S06](#s06-depth-and-posture) v2 for prior depth and pitch after [#132](https://github.com/DenisSergeevitch/whales2human/pull/132). Seven development dates only. Test third-click contrast and competing pulse marks. |
+| 2026-12-20 | @ildarshidullin-png · [#328](https://github.com/DenisSergeevitch/whales2human/pull/328) | [T-328](theories/failed/overlap-gap-repair.md) | Reuse [S19A](#s19a-retagged-deployment) after [#213](https://github.com/DenisSergeevitch/whales2human/pull/213) for series, gaps and focal status, and [S04](#s04-may-recordings) first sheets from the 27 launch clips plus sw140b 19, 21 and 26 for reciprocal and competing roles after [#202](https://github.com/DenisSergeevitch/whales2human/pull/202). Compare near overlaps with the same and adjacent positions on the next coda. Check release flags and disputed sheets separately. |
+| 2026-12-20 | @Waland2 [#329](https://github.com/DenisSergeevitch/whales2human/pull/329) | [T-329](theories/failed/dialect-turn.md) | Reuse [S01](#s01-dominica-dialogues) keys 1–4930 and [S02](#s02-pacific-codas) before 2014 for gap-order frequencies. Check on [S28V](#s28v-caribbean-codas) 2019–20 and [S03](#s03-galapagos-codas) 2023. Use S01 dialogues and [S19A](#s19a-retagged-deployment) for starts, attribution, competing marks, pulse checks and the extra date. Derive turns and motion histories from [S06](#s06-depth-and-posture). |
+| 2026-12-20 | @TeaOwl [#330](https://github.com/DenisSergeevitch/whales2human/pull/330) | [T-330 Disjoint endings](theories/failed/end-decoys.md) | Reuse [S101B](#s101b-buzz-tables), [S95T](#s95t-norway-deployment-clocks), [S101T](#s101t-paired-tag-times), [S148M](#s148m-norwegian-minute-records) from [#246](https://github.com/DenisSergeevitch/whales2human/pull/246). Same seven tags, btab starts and durations, published clock corrections and joint windows. Rebuild comparisons after shifts. No new S148M decoding. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
 
@@ -398,6 +402,13 @@ for the caller replay, eleven of those for listener selections and six
 release. 103a overlaps T-37. We used 091b, 097a, 100b, 115b and 133a for
 the descriptive [F04](theories/failed/dive-state.md) date check. No sensor
 traces redistributed.
+
+[T-329](theories/failed/dialect-turn.md) uses pressure, pitch, heading
+and sample rates for [14 views](experiments/README.md#t-329-regional-rhythm-and-turning).
+We computed angles between successive one-second orientations.
+See [launch hashes](experiments/inputs.sha256) and [additional files](experiments/lead-runs/motion.tsv).
+The remaining file is `sw16_115bprh10.mat`, SHA-256
+`e15234d27247d4f55229e7116210c88b654761db105df60cff16fb31ef0fe274`.
 
 ## S07 WhAM clips
 
@@ -1399,6 +1410,18 @@ and [S19A](#s19a-retagged-deployment).
   SHA-256 `a88ea7e59f682472efe14892d858a30d293a53fcc6bdb17561eafcccaed83408`.
   Vachon et al., [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
   No source tables or figures redistributed.
+
+### S28V Caribbean codas
+
+The Royal Society, figshare v1, 9 May 2022.
+Credit the authors and Caribbean field and annotation teams including
+the Dominica Sperm Whale Project. Thanks to @vsem-azamat for identifying
+this archive in [#28](https://github.com/DenisSergeevitch/whales2human/pull/28).
+[T-329](theories/failed/dialect-turn.md) takes all 6,181 rows of
+`FULL` with calendar year 2019 or 2020, excluding the older years
+that overlap S01. This selection uses year regardless of survey.
+We used dates, click counts and the first four intervals to compute
+daily scores. We did not assign clans or redistribute the workbook.
 
 ## S358G Unit labels
 
