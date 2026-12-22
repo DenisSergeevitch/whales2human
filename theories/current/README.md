@@ -6,6 +6,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 
 | Track | What a new contributor could bring |
 | --- | --- |
+| [T-1302 · Neighbours in 2018](adeon-2018-neighbours.md) · @palsol [#1302](https://github.com/DenisSergeevitch/whales2human/pull/1302) | More dates with two whales at once, for example from BLE AMAR501. The plan stays as it is. |
 | [T-1136 · Calf ascent](calf-path.md) | Check whether a fourth click arrives before new slowing using continuous synchronized tags and independent source positions. |
 | [T-1065 · Depth and spectral category](spectrum-depth.md) | Compare depths at matched dive stages with calibrated receivers on new dates. |
 | [T-1137 · First vertical burst](first-burst.md) | Check whether the nearer companion moves first with independently timed direct arrivals. |

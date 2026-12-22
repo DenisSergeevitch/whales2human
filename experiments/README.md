@@ -229,6 +229,24 @@ from training alone, context, added B and cycled B. Within each
 panel probabilities come first, then durations on qualifying gaps.
 Date rows give target sum then losses in the same model order.
 
+## T-1302 · Neighbours in the 2018 ADEON recordings
+
+[Result](../theories/current/adeon-2018-neighbours.md) · [Plan](adeon-2018/PLAN.md). Python 3.11 or newer with numpy, scipy, numba and soundfile. We used 3.12, numpy 2.5.5, scipy 1.18.1, numba 0.68.1 and soundfile 0.14.0.
+The audio is about 30 GB. It is streamed and not stored. The click tracker comes from [#1254](https://github.com/DenisSergeevitch/whales2human/pull/1254) at commit 3bca269f. Put the three `ADEON2_2018-06` tables of [SADEONP](../SOURCES.md#sadeonp-adeon-hourly-marine-mammal-presence-spreadsheets-and-ctd-metadata) in `$D`.
+
+```sh
+D="$HOME/whales2human-inputs/adeon-2018"; mkdir -p "$D/parent"; X=experiments/adeon-2018
+git fetch origin pull/1254/head && git archive 3bca269f experiments/adeon | tar -x -C "$D/parent"; P="$D/parent/experiments/adeon"
+python3 $X/early.py "$P" hours "$D/ADEON2_2018-06_BLE.csv" ble/adeon_ble_amar508 "$D/ble508"     # also WIL wil/adeon_wil_amar379 and SAV sav/adeon_sav_amar505
+python3 $X/early.py "$P" detect "$D/ble508"
+python3 $X/early.py "$P" track "$D/ble508" "$D/ble508.pkl"
+python3 $X/score.py "$P" "$D/ble508.pkl" "$D/wil379.pkl" --skip 20181105 20181106
+python3 $X/check.py "$D/ble508.pkl" "$D/wil379.pkl" --skip 20181105 20181106
+```
+
+Expect 324 recordings, 862 whales, A +0.268 on 403 forecasts and B +0.181 on 390. The scores take under a minute. A and B can also be recomputed from [forecasts.csv](adeon-2018/forecasts.csv) without any audio: correlate `next` with `neighbours`
+after removing from both, by least squares without intercept, `last` and `older_minus_last`, and for B also `earlier_course`. [`breakdown.py`](adeon-2018/breakdown.py) writes the tables. No manual step.
+
 ## Start with one file
 
 This reproduces the Dominica part of [W01](../discoveries/closing.md) and [F03](../theories/failed/one-click-left.md) from [Sharma et al.](../SOURCES.md#s01-dominica-dialogues). It needs no model, account or third-party Python package.
