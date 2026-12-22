@@ -10,6 +10,10 @@ ordinary when allowing all six comparisons.
 
 [Plan, thresholds and challenges](../../experiments/shared-foraging-plan.md) · [analysis](../../experiments/shared_foraging.py) · [replay](../../experiments/README.md#shared-foraging)
 
+[Follow-up on four new 2019 pairs](delayed-buzz.md). The older window
+helped two and hurt two. A recent-error correction on B beat the same
+correction with the donor cue. The original 2005 result follows.
+
 ## Three clocks on one day
 
 [Isojunno et al., S23](../../SOURCES.md#s23-norway-sonar-states)
