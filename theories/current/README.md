@@ -43,6 +43,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T02 · Mariana delay](mariana.md) | The longer gap lost in one event. The second day could never meet the separation rule. Check identified animals. |
 | [T-964 · Equal recording hours for quick openings](opening-effort.md) | Estimate independent-group yield, coverage and calibration on an unseen pilot. |
 | [T02 · Two listeners](two-listeners.md) | One later series was corroborated in 73 windows. None had noise labels on both tags. Seek synchronized recordings where the quieter side switches between two known wearers. |
+| [T02 · Waiting for the last click](yield-turn.md) | Of 80 pairs due nearly together, 75 overlapped. Seek variable endings on independently localized pairs with complete coverage. |
 | [T02 · Movement before an exchange](pair-motion.md) | Both tags changed intensity together before 4 of 7 possible switches vs 6 earlier. Seek clean controls and independent caller locations on new dates. |
 | [T02 · Joint settling](joint-quiet.md) | Seek more synchronized pairs per date with known third callers. One April window supplies 25 of the 31.25 points above shifted controls. |
 | [T02 · Intervening train](paired-cut.md) | Check a delay forecast on two verified tracks. All nine comparisons on the 1987 recording lost. |
@@ -318,6 +319,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-1008 · Hidden time](hidden-time.md) | Three of five timing candidates beat all controls in mean error on all nine transfers. None clears every lower bound. Test natural omissions. |
 | [T-1381 · A pressure cut or a calibration step?](coda-1381.md) | Test blind fault labels with independent timing and intact controls from one jump detector. |
 | [T-531 · Flat pressure before a dive](last-ascent.md) | Independent attachment or release times for shallow recipients. Flat pressure preceded 26 of 89 crossings at the first eligible minute. The 061c magnetic signal turns 14.85 times. Both complete warning losses survive the clock correction. Attachment remains unknown. |
+| [T-1380 · An overdue detection during a turn](coda-1380.md) | Test new synchronized pairs with verified coverage and both event orders on each date. |
 | [T-699 · Next buzz roll speed](buzz-roll.md) | Compare roll extraction on synchronized calibration recordings before testing the same forecast on new tags. |
 | [T-1261 · Which gaps vary together on later dates?](coda-1261.md) | Freeze types and obtain independent marks on new dates, testing five or more clicks under both form and call weighting. |
 | [T-705 · Return and reversal](onset-race.md) | Inconclusive, exploratory. Brier rose from .028675 to .029107. Of 46 exposed returns, 45 came from 061b. Only two dates had both exposures. Seek independent pairs with both exposures on six dates. |
