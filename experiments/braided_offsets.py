@@ -97,10 +97,55 @@ def verify(events,first,rate,best):
           'low',low[1],'high',high[1])
 
 
+def certificate(events):
+    # Independent lower bounds. Choose two cross-train contrasts with a common
+    # additive bias. On [-8,8] the sum of their A spacings is constant.
+    edges,_ = prepare(events,False)
+    points = {k:(d,t) for d,t,k in edges}
+    for j in (1,4):
+        x,t = points[(2684,5,j)]
+        y,u = points[(2675,5,5)]
+        assert t < -cap and u > cap
+        if j==1:
+            v = (x-y-4)*1000/(u-t)
+            a = F('6.1')
+            err = F(1)
+        else:
+            v = F(6)
+            a = F('7.8')
+            err = (x-y-v*(u-t)/1000)/4
+        b = x-2*err-v*(a-t)/1000-a
+        print('certificate',j,'difference',float(x-y),'time sum',float(u-t),'speed',v)
+        verify(events,False,v,(err,a,b,(None,(2684,5,j)),(None,(2675,5,5))))
+
+
+def perturb(events):
+    # Post hoc sensitivity. Pretend starts were rounded to the nearest 0.1 ms.
+    assert all((10*t.times[0]).denominator==1 for e in events for t in e)
+    for sign in (-1,1):
+        changed = []
+        for (x,y,u,v),z in zip(events,(sign,-sign),strict=True):
+            shifted = (x,y,u.advance([F(z,25)]*len(u.times)),v.advance([F(-z,25)]*len(v.times)))
+            assert r.overlaps(shifted)
+            changed.append(shifted)
+        for rate in map(F,(0,6)):
+            best = optimize(prepare(changed,False),rate)
+            print('perturbation',sign)
+            verify(changed,False,rate,best)
+
+
 def main(root):
     cases,_ = r.events(list(r.load(root,r.S19)))
     events = [e for e in cases if e[0].day=='2015-04-01']
     assert [e[0].i for e in events]==[2675,2684]
+    certificate(events)
+    perturb(events)
+    data = prepare(events,False)
+    shifted = bounds(data,F(6),F('1.14'))
+    print('equal corrections')
+    err,a,b,low,high = shifted
+    example = (max((low[0]-2*a)/2,(2*a-high[0])/2,err),a,a,low,high)
+    verify(events,False,F(6),example)
     for first in (True,False):
         data = prepare(events,first)
         for rate in map(F,(0,6,12)):
