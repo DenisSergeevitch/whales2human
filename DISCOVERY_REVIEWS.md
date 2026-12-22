@@ -1801,9 +1801,13 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 2026-12-22 · @weals-theater · [#1131](https://github.com/DenisSergeevitch/whales2human/pull/1131). No discovery changed. [T-1131](theories/failed/coda-1131.md) The prediction lost to both controls. The stricter two-date comparison had too few pairs and units.
 
+2026-12-22 · @weals-theater · [#1580](https://github.com/DenisSergeevitch/whales2human/pull/1580). No discovery changed. [T-1580](theories/failed/coda-1580.md) Changing width failed to reduce misses in May. Only two dialogue dates offered pairs and role labels cannot establish hearing.
+
 2026-12-22 · @weals-theater · [#1094](https://github.com/DenisSergeevitch/whales2human/pull/1094). No discovery changed. [T-1094](theories/failed/coda-1094.md) The proposed specificity failed in two previously examined archives. There is no new evidence of a production clock.
 
 2026-12-22 · @weals-theater · [#1130](https://github.com/DenisSergeevitch/whales2human/pull/1130). No discovery changed. [T-1130](theories/current/coda-1130.md) The advantage reverses on one form and after equalizing total variance. No independent noise calibration.
+
+2026-12-22 · @weals-theater · [#1579](https://github.com/DenisSergeevitch/whales2human/pull/1579). No discovery changed. [T-1579](theories/failed/coda-1579.md) A local pace rule lost to the final gap alone on simulated late copies. This does not establish errors in the actual detections.
 
 2026-12-22 · @weals-theater · [#811](https://github.com/DenisSergeevitch/whales2human/pull/811). No discovery changed. [T-811](theories/current/coda-811.md) The observed gain persists within rows but using A failed to beat B alone in both windows. Both windows reuse one day.
 
@@ -2174,6 +2178,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 in [#1144](https://github.com/DenisSergeevitch/whales2human/pull/1144). No discovery changed. The [stroke forecast](theories/failed/stroke-break.md) lost on three of four reused pairs and establishes no listener check.*
 *Reviewed 2026-12-22 in [#1153](https://github.com/DenisSergeevitch/whales2human/pull/1153). No discovery changed. The [depth bend forecast](theories/failed/click-brake.md) missed both thresholds and cannot establish reception.*
+
+*Reviewed 2026-12-22 by @alex-karo in [#1581](https://github.com/DenisSergeevitch/whales2human/pull/1581).* No discovery changed. [Click pace and depth](theories/failed/depth-direction.md) failed on five of six reused dates. The pressure check recovered missing outcomes without a net gain. No listener check passed.
 
 *Reviewed 2026-12-21 by @ZabelinK in [#1040](https://github.com/DenisSergeevitch/whales2human/pull/1040). No discovery changed. The [recurrence study](experiments/recurrence-power.md) bounds power over disjoint schedules for a specified recurrence comparison. The design failed before scoring the association.*
 
@@ -2603,3 +2609,5 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 
 *Reviewed 2026-12-22 in [#1559](https://github.com/DenisSergeevitch/whales2human/pull/1559). No discovery changed. The [T-775 clock correction](theories/failed/pace-transfer.md#march-clock-correction) excludes 719 forecasts and the update still loses on eight dates.*
+*Reviewed 2026-12-22 in [#1572](https://github.com/DenisSergeevitch/whales2human/pull/1572). No discovery changed. [One coda told whether its caller was deep or near the surface](theories/current/caller-depth.md) on 126/152 and 33/34 later codas. The dates are spent, most of the skill is the depth link already in [#345](https://github.com/DenisSergeevitch/whales2human/pull/345), and the caller's previous state does better. No progress check moved.*
+

@@ -29520,6 +29520,21 @@ Check sw165b and the clock ticks visually on Figure 1, PDF page 6. No manual sco
 
 Expect 21 common starts. Printed order 9.86898 m, best other 11.15692 m, zero for the plot 9.54416 m. Output tuples give table hours in plot order. Timing rows report selected, nominal and zero errors in metres. Expect `decision fail` and five timing failures. Relative-minute endpoints and adjacent differences overlap.
 
+## Coda 1580
+
+[Report](../theories/failed/coda-1580.md) · [Plan](https://github.com/weals-theater/whales2human/blob/eee5234d4a622f55de10813f5674d353b8f9e626/experiments/duration-budget-plan.md)
+
+From repository root use Python 3.11+ and xlrd 2.0.2. Set DIALOG to [S01](../SOURCES.md#s01-dominica-dialogues) sperm-whale-dialogues.csv at 7228c8e and MAY to the directory of 27 [S04](../SOURCES.md#s04-may-recordings) launch XLS files. Both programs check the [input hashes](inputs.sha256). Separate dataset terms unclear. Keep data and logs local. Set D to an existing scratch directory.
+
+```sh
+python3 -IB experiments/coda_1580.py "$DIALOG" "$MAY" > "$D/ranges"
+python3 -IB experiments/coda_1580_check.py "$DIALOG" "$MAY" > "$D/rebuilt"
+grep -E '^(case|day) ' "$D/ranges" | diff -u - "$D/rebuilt"
+grep -E '^(summary|loss|omit) ' "$D/ranges"
+```
+
+Expect 462 matching lines including the added trim panel. After source and pairing flag, case gives date, record, older A, last B, current A and next B row numbers, three group indicators, change flag, signed error, shared and count-only half-widths in ns, next and prior flags and six misses. Column order for misses is shared, updated, next, prior, swapped and count-only. Day gives size and rates. Loss gives column from zero, low and high counts and summed half-widths in quarter ns. Summary gives dates, cases, flagged, next-flag changes and equal-date miss rates. Omit gives extremes of shared minus updated rates on dropping a date. Expect 3 vs 5 misses in 20 matched May cases.
+
 ## Matching fifth peaks
 
 [T-1009 plan](fifth-owner-plan.md)
@@ -29546,6 +29561,19 @@ the mean, worst omission, lower bootstrap quantile and no-rail
 mean. Expect 100 and 49 correct primary matches and 100 and
 52 fourth-only before weighting. The second run reuses the
 file inventory and checks the primary with a separate calculation.
+
+## Coda 1579
+
+[Report](../theories/failed/coda-1579.md) · [Plan](https://github.com/weals-theater/whales2human/blob/625f81be4e5ae5b6dcbc19aeb9095878eb7e8ed0/experiments/restart-copy-plan.md). Python 3.11+ standard library. From the repository root set CLICKS to [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) clall.txt (Marques supplement f35af43 and original teams), TRAIN to [S299R](../SOURCES.md#s299r-regular-search-trains) Supplement_data.csv (Isojunno et al., 3S, e454459), and D to an existing scratch directory. No separate data licenses identified. Keep data and case logs outside Git. Programs verify SHA-256.
+
+```sh
+python3 -IB experiments/coda_1579.py "$CLICKS" "$TRAIN" > "$D/copy.log"
+python3 -IB experiments/coda_1579_check.py "$CLICKS" > "$D/scan.log"
+grep '^case ' "$D/copy.log" | diff -u - "$D/scan.log"
+grep -E '^(flow|miss|score|omit)' "$D/copy.log"
+```
+
+Expect an empty diff for 9,027 case lines and omit none .5589703 .6081646 .4876460. Case lists tag, zero-based original and donor starts among unique times, first donor use, gap below 50 ms and doubled credits for gain, after, before. Flow lists tag, raw and distinct counts, history failures, potential donors, gaps below 2 ms, missing follow-up, unmatched and matched. Miss gives the first loss by tag with indices and twice the original median, following gap, pair spacing, donor median and planted following gap in ns. Score gives subset, deployment day, count, gain ties and three accuracies. Omit gives 2017 date means excluding one date. The optional second input adds the early subset and flagged tag list.
 
 ## Tempo midpoints
 
@@ -33665,6 +33693,38 @@ Expect [552 cases](../theories/failed/stroke-break.md), 385 away,
 equal-pair Brier .180958226 to .180457497. The private CSV gives every
 forecast, R row pair, outcome and error. The independent join checks
 247, 97, 132 and 76 cases. No manual scoring.
+
+## T-1581 Click pace and depth
+
+[Result](../theories/failed/depth-direction.md) · [Plan](depth-direction/plan.md)
+· [Pressure check](depth-direction/coverage.md). Run from the repository root.
+Tested with Python 3.14.7, NumPy 2.5.5 and SciPy 1.18.1.
+Use an external directory D. Keep the inputs and cases.csv there.
+
+1. Save clall.txt from “Related Files” in the [Marques supplement](https://github.com/TiagoAMarques/SpermWhaleCueRates/blob/f35af43d1978877a95bf832dc5c2b2725512b377/SpermWhaleCueRatesSuppPub1.Rmd)
+   in D. Use the download option. Do not run the supplement.
+   Both programs check the [S429C hash](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales).
+2. For the coverage check, save the six [Jacobs et al. S06 v2](../SOURCES.md#s06-depth-and-posture)
+   files in D/S06. Use the [file list](frame-qc/files.tsv) for sw14_119a/b,
+   sw15_061b/c and sw15_090a/b, each with suffix prh10.mat.
+   The [Elsevier host in #1515](https://github.com/DenisSergeevitch/whales2human/pull/1515)
+   worked for all six files. The check verifies the hashes before reading pressure.
+3. In a Python environment with NumPy and SciPy, set D to the directory
+   from step 1 and run the commands below. Omit the final S06 argument
+   for the primary check alone. That check needs only NumPy.
+
+```sh
+python3 -I experiments/depth-direction/score.py "$D/clall.txt" "$D/cases.csv"
+python3 -I experiments/depth-direction/check.py "$D/clall.txt" "$D/cases.csv" "$D/S06"
+```
+
+Expect 716 forecasts, 407 blocks, mean squared errors 5.796230 and
+5.872748, and 812 of 999 shifts at least as good. The CSV gives the
+block start, direction, last A and B row keys, first and last target
+row keys, signed cue, outcome and predictions. The independent program
+checks each row and prints the two errors. With pressure, expect 395
+previously scored plus 93 recovered, 6.452332 and 6.500070 over all 488.
+There is no manual selection.
 
 ## T-1153 Depth bends
 
@@ -39246,4 +39306,16 @@ Expect 509 March forecasts and 2,034 total. The measured fit gives
 original column order. Case lines follow the same schema. The extent
 lines show elapsed seconds on each tag. The history-only check issues
 2,332 decisions and scores 2,028. No manual steps.
+
+## Caller depth
+
+[Result](../theories/current/caller-depth.md) · [Rule](caller-depth/plan.md) · [Expected output](caller-depth/output.txt).
+Needs the `dswp-2014-2016-retagged-maor-2025.csv` file of [S19A](../SOURCES.md#s19a-retagged-deployment) and `codamd.csv` of [S58B](../SOURCES.md#s58b-spectral-labels), kept outside the checkout in `D`.
+The scorer checks both SHA-256 values. Python 3 with numpy and scipy. No manual steps.
+
+```sh
+"$P" -I experiments/caller-depth/score.py --timing "$D/dswp-2014-2016-retagged-maor-2025.csv" --vowels "$D/codamd.csv"
+```
+
+It takes a few seconds. Expect 126/152, 33/34 and balanced accuracy 0.900.
 
