@@ -1,0 +1,20 @@
+all calls: dates 14  false alarms {'Voice': 0.114, 'Dive': 0.102, 'Turn': 0.079, 'Effort': 0.053}
+  Voice  N80 at q .10 .20 .33: 7 6 6
+  Dive   N80 at q .10 .20 .33: None None 52
+  Turn   N80 at q .10 .20 .33: 18 7 6
+  Effort N80 at q .10 .20 .33: 56 13 8
+all calls after 21 silent seconds: dates 9  false alarms {'Voice': 0.453, 'Dive': 0.068, 'Turn': 0.089, 'Effort': 0.034}
+  Voice  N80 at q .10 .20 .33: 20 8 7
+  Dive   N80 at q .10 .20 .33: 44 11 7
+  Turn   N80 at q .10 .20 .33: 76 16 8
+  Effort N80 at q .10 .20 .33: 36 11 7
+5 random calls after silence per date: dates 9  false alarms {'Voice': 0.24, 'Dive': 0.059, 'Turn': 0.119, 'Effort': 0.064}
+  Voice  N80 at q .10 .20 .33: 44 15 9
+  Dive   N80 at q .10 .20 .33: 80 21 10
+  Turn   N80 at q .10 .20 .33: None 40 16
+  Effort N80 at q .10 .20 .33: 48 15 8
+10 random calls after silence per date: dates 5  false alarms {'Voice': 0.0, 'Dive': 0.0, 'Turn': 0.0, 'Effort': 0.0}
+  Voice  N80 at q .10 .20 .33: 35 11 7
+  Dive   N80 at q .10 .20 .33: None 48 7
+  Turn   N80 at q .10 .20 .33: 80 23 9
+  Effort N80 at q .10 .20 .33: 23 10 7

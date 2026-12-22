@@ -35,6 +35,8 @@ Expect `original   n=413   dates=12   equal-date=-0.004639   pooled=-0.001277`. 
 
 [Diamant, Gruber, Gero and Beguš, 2026](../../SOURCES.md#s82r-recording-identifiers) supplied S82R allcodas timing and focal labels. [Sharma et al., 2024](../../SOURCES.md#s01-dominica-dialogues) supplied S01 dialogue times, local roles and linkage, with fieldwork and original annotation by Gero and the Dominica Sperm Whale Project. Project CETI hosts the pinned releases. Use original links only. No separate S82R data license was found. The S01 deposit has CC BY 4.0 terms. See [T-686](../../experiments/galapagos-ocean/extensions/SOURCES.md#dominica) for the derived overlap flags.
 
+[T-1264](partner-loss-audit.md) refit this comparison with absolute loss on S01 rows alone. The partner terms still did not pass.
+
 ## Decision
 
 Retire this partner forecast. Test a fixed update on new synchronized recordings with independent caller locations.
