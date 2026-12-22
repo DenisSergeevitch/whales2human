@@ -102,3 +102,37 @@ Files are checked by SHA. The two recent candidates matched cached
 features exactly on this run. An independent Newton solver confirmed
 the TAS counts for all three fits. A looser optimizer tolerance moved
 one correct repeat decision across .95 in Weight (6650/6682).
+
+## Five-step feedback
+
+[Plan](id-many-plan.md#five-step-feedback-after-both-fits) at 9777fdaba.
+[Complete results by date, step and omission](id-many-roll.txt).
+Use the same inputs as above and run the following command.
+
+```sh
+python3 -IB experiments/id_many_roll.py "$src" ../inputs
+```
+
+Starting at the #1570 blocks, reserving every extra seed mark as well
+as all targets retained 1764/2719 original and 1756/2062 repeat blocks.
+Both policies must assign any seeded track and abstain for unseeded
+tracks. Thus direct cannot earn credit by withholding on an older
+seed. Step zero in the log aggregates all five steps. Issues include
+errors and complete success requires all five decisions correct.
+
+| Held sample | Direct hits / issued | Weight hits / issued | Direct to Weight false issues / unseeded | Direct to Weight complete / blocks |
+|---|---:|---:|---:|---:|
+| BLE |1645/1683|2705/2711|15 to 1 / 200|121 to 102 / 1230|
+| SAV |756/767|750/750|2 to 0 / 105|33 to 29 / 534|
+| Original |2401/2450|3455/3461|17 to 1 / 305|154 to 131 / 1764|
+| Extra BLE |2135/2172|2967/2995|2 to 7 / 174|68 to 63 / 1756|
+
+**Failed.** Weight assigned more marks correctly overall but completed
+fewer blocks on each site. Omitting each original date left the change
+between −2.50 and −0.54 percentage points. Repeat omissions ranged
+from −1.05 to +0.39 points. Repeat false issues exceeded 2% even
+after any date omission. The oracle refreshed actual seed histories
+after each step and scored 3563/3573 original and 2832/2844 repeat.
+Its exact counts must equal Weight by construction since the histories
+can diverge only after the first error. A correct refresh can move
+a mark outside the trained age or confidence range.
