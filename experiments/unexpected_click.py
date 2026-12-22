@@ -101,6 +101,13 @@ def collect(dataset, ref, shift=0):
                 totals["prefix"] += 1
                 if q and 9 * P <= 5 * q <= 11 * P:
                     totals["double"] += 1
+                    # After the first run, expose where the recovery screen loses cases.
+                    steady = all(
+                        4 * P <= 5 * (a[k] - a[k - 1]) <= 6 * P for k in (j - 1, j)
+                    )
+                    totals["double_steady"] += int(steady)
+                    totals["double_steady_next"] += int(steady and j + 2 < len(a))
+                    totals["double_next"] += int(j + 2 < len(a))
                 if recovered:
                     holes.append((rec, r.line, j, p, P, q))
                 if i + 1 == len(g):
