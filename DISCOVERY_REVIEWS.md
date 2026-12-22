@@ -2614,4 +2614,4 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-22 in [#1572](https://github.com/DenisSergeevitch/whales2human/pull/1572). No discovery changed. [One coda told whether its caller was deep or near the surface](theories/current/caller-depth.md) on 126/152 and 33/34 later codas. The dates are spent, most of the skill is the depth link already in [#345](https://github.com/DenisSergeevitch/whales2human/pull/345), and the caller's previous state does better. No progress check moved.*
 
 2026-12-22 · [#1582](https://github.com/DenisSergeevitch/whales2human/pull/1582) · No discovery changed. [T-1582 · Spaced feeding attempts](theories/failed/buzz-spacing-motion.md) missed the predicted increase on the only nearby pair. No listener check passed.
-
+*Reviewed 2026-12-22 in [#1733](https://github.com/DenisSergeevitch/whales2human/pull/1733) · @SeiOkami. No discovery changed. [First-pulse departure](theories/failed/first-pulse-departure.md) increased mean absolute log-latency error from .588979 to .599225. Five dates met the per-date case floor, one short of the plan.*

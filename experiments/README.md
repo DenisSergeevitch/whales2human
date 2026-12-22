@@ -2,6 +2,20 @@
 
 Run from the root of a clone with **Python 3.11 or newer**. We used Python 3.12.4. Keep source material outside the checkout. The commands below use the original researchers' files or small summaries of our own decisions. The [source ledger](../SOURCES.md) identifies which is which.
 
+## First-pulse departure and wearer return
+
+[Result](../theories/failed/first-pulse-departure.md) · [frozen plan](first-pulse-departure/plan.md).
+Use Python 3.11+ and the pinned [S19A](../SOURCES.md#s19a-retagged-deployment)
+CSV. The scorer checks the SHA-256. An optional local `--trace FILE` gives
+each prediction and loss, indexed by source lines.
+
+```sh
+python3 -I experiments/first-pulse-departure/score.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv"
+```
+
+Expect 590 issues and 386 unique marked returns. Equal-date log-latency
+MAE rises from .588979 to .599225 on adding pulse departure to the comparison.
+
 ## W04 with one endpoint missing
 
 [Results](../theories/failed/w04-first-mark.md) ·
