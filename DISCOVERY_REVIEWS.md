@@ -2615,3 +2615,5 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 2026-12-22 · [#1582](https://github.com/DenisSergeevitch/whales2human/pull/1582) · No discovery changed. [T-1582 · Spaced feeding attempts](theories/failed/buzz-spacing-motion.md) missed the predicted increase on the only nearby pair. No listener check passed.
 
+*Reviewed 2026-12-22 by @SeiOkami in [#1719](https://github.com/DenisSergeevitch/whales2human/pull/1719). No discovery changed. For the [same Pacific coda form](theories/current/pacific-clan-area-tempo.md), tempo from the same clan elsewhere gave .278827 error versus .415021 for other clans locally on 75 reused dates. Only 204 of 2,198 cells had paired donors, and each had just one donor year. No progress check changed.*
+

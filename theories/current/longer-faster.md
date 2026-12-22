@@ -70,5 +70,11 @@ mean absolute log error from .337418 for a length-only rule to .249967 over
 where that was available. The result applies to form pairs with cross-clan
 support in the existing catalogue.
 
+A [clan-versus-area follow-up](pacific-clan-area-tempo.md) held the
+catalogue form and donor year fixed. Same-clan samples from elsewhere
+gave .278827 absolute log error versus .415021 for local other-clan
+samples on 75 reused dates. Only 204 of 2,198 cells had both kinds of
+donor, and none had two paired donor years.
+
 Data: [S01](../../SOURCES.md#s01-dominica-dialogues), [S02](../../SOURCES.md#s02-pacific-codas) and [S28M](../../SOURCES.md#s28m-mediterranean-dialects). No rows included.
 The Mediterranean slopes and medians here derive from data under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) and are shared under the same terms.
