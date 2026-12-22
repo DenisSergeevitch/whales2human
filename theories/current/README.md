@@ -431,6 +431,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-175 · Paired buzz gaps](paired-lull.md) | Test gaps after confirmed starts on both wearers in new deployments. |
 | [T-181 · Buzz bins](buzz-bin.md) | Compare original audio audits at internal rate changes and test new pairs. |
 | [T-289 · Calf ascent](calf-ascent.md) | Compare first-year and older recipients of the same adult's clicks with synchronized pressure histories. |
+| [T02 · PASCAL arrival direction](pascal-directions.md) | Check synchronized motion after measuring receiver tilt. Only three of 18 reserved dates supplied pairs. |
 | [T-367 Stroke halving](halving.md) | Only one pair reached 20 matches. Test sharp reductions on synchronized motion records with pre-arrival trends. |
 | [T-509 · Search pace and departure](shallow-search.md) | Verify arrivals and tag attachment on new pairs. Test once per surface visit against time shallow and both movement histories. |
 | [T-610 · Turns after shared search clicks](shared-search.md) | Determine whether callers switch within a train. With one caller per bout, the five-second forecast always lost on average to keeping direction. |

@@ -1416,6 +1416,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-20 | @TeaOwl [#181](https://github.com/DenisSergeevitch/whales2human/pull/181) | [T-181 correction](theories/current/buzz-bin.md#why-can-start-records-disagree) | Reuse [S23](#s23-norway-sonar-states) minute flags and [S101B](#s101b-buzz-tables) starts, durations and rate bins across all 12 shared tags. Check internal fast runs in carry-only minutes. |
 | 2026-12-20 | @Waland2 · [#289](https://github.com/DenisSergeevitch/whales2human/pull/289) | [T-289](theories/current/calf-ascent.md) | Extend [S-T18](#s-t18-tag-wearers) from [#162](https://github.com/DenisSergeevitch/whales2human/pull/162) to pulse spacing, arrival angles, levels and calf dive plots. Reuse [S06](#s06-depth-and-posture) v2 for tag identification, pressure and pitch, and [S289C](#s289c-jonah-clock) for J's clock. |
 | 2026-12-20 | @TeaOwl [#312](https://github.com/DenisSergeevitch/whales2human/pull/312) | [T-312 Zero pauses](theories/failed/zero-pause.md) | [S101B](#s101b-buzz-tables), [S101T](#s101t-paired-tag-times), [S101C](#s101c-clock-comparison), [S299R](#s299r-regular-search-trains). Reuse btab and Table 2, paired windows and reported origins. Match buzz ends to regular marks on 15 tags and score rate changes on two July pairs. |
+| 2026-12-20 | @vezmenov · [PR #285](https://github.com/DenisSergeevitch/whales2human/pull/285) | [T02](theories/current/pascal-directions.md) | [S285P](#s285p-pascal-recordings), [S285A](#s285a-adrift-markers) · Select PASCAL files on first-minute Pm counts, match pressure across receivers and test path forecasts and marker timing. |
 | 2026-12-20 | @Anarh2404 · [#348](https://github.com/DenisSergeevitch/whales2human/pull/348) | [T03 / #348](theories/current/closing-voice.md) | Reuse [S19A](#s19a-retagged-deployment) at `aab40e2`, all 23 tag streams: the W01 opening and trigger on the retagged rows, the per-click `IPI1…IPIn` columns as the voice cue, `Focal`, `Whale`, `Name` and `codaNUM2018`. Reuse the [S01](#s01-dominica-dialogues) dialogue CSV at `7228c8e` only to recover the S01 recording labels: 3,747 retagged rows are matched by exact start time so that voices are grouped per S01 recording, because the retagged REC `sw061b00` pools three of them. Seven development dates carry the verdict; six spent dates and `sw103a` are sensitivity. Also fetched all 1,501 [S07](#s07-wham-clips) clips at `a2e5d6d` (digest verified) and failed to locate the events' audio by click pattern; the [S07 join](theories/current/caller-audio.md#which-public-audio-can-be-joined-to-labels) of #748 shows that clips 1204–1422 hold 13 focal events and line 52, which were not measured. No audio, source rows or measurements redistributed. |
 | 2026-12-21 | @TeaOwl [#360](https://github.com/DenisSergeevitch/whales2human/pull/360) | [T-360 Joint search](theories/failed/joint-search.md) | [S299R](#s299r-regular-search-trains), [S101T](#s101t-paired-tag-times), [S101C](#s101c-clock-comparison). Reuse [#299](https://github.com/DenisSergeevitch/whales2human/pull/299) paired intervals and clocks to compare switches with ongoing regular trains. |
 | 2026-12-21 | @TeaOwl [#367](https://github.com/DenisSergeevitch/whales2human/pull/367) | [T-367 Stroke halving](theories/current/halving.md) | [S160W](#s160w-norway-2019-paired-tags), [S164F](#s164f-double-deployments). Reuse [#164](https://github.com/DenisSergeevitch/whales2human/pull/164) device assignments and minutes for paired stroke forecasts and a separate instrument agreement check. |
@@ -6490,9 +6491,9 @@ Survey of Cetacean Abundance Levels (PASCAL-2016) Raw Audio](https://doi.org/10.
 NOAA National Centers for Environmental Information. Accessed 20 December
 2026. Principal investigator Shannon Rankin. Use the
 [public collection under NCEI distribution, citation and liability terms](https://data.noaa.gov/waf/NOAA/NESDIS/NGDC/MGG/passive_acoustic/iso/xml/SWFSC-PASCAL_Raw_Audio.xml).
-[Station, file, generation, size and SHA-256](https://github.com/vezmenov/whales2human/blob/059e1dfc9295593c99e0e051eb18501238b95a0d/experiments/pascal-files.sha256)
+[Station, file, generation, size and SHA-256](experiments/pascal-files.sha256)
 for 21 stereo recordings from August and September 2016.
-[T02](https://github.com/vezmenov/whales2human/blob/059e1dfc9295593c99e0e051eb18501238b95a0d/theories/current/pascal-directions.md) measures relative
+[T02](theories/current/pascal-directions.md) measures relative
 arrival times, including independent comparisons at native rate.
 
 [Paired drifters](theories/failed/paired-drifters.md) adds
@@ -6539,7 +6540,7 @@ OCS Study BOEM 2024-047 per the compendium citation.
 AllDetections_wGPS.csv SHA-256
 `4722f87af5fb01470adfab5a3a988a8ac84a95f44df38029fee2d720b0698386`.
 In [#285](https://github.com/DenisSergeevitch/whales2human/pull/285) use UTC, species and DriftName only, PASCAL Pm rows for
-[selection and subsequent clock checks](https://github.com/vezmenov/whales2human/blob/059e1dfc9295593c99e0e051eb18501238b95a0d/experiments/pascal_check.py).
+[selection and subsequent clock checks](experiments/pascal_check.py).
 Thanks to @GusevV1987 for the compendium lead in
 [#279](https://github.com/DenisSergeevitch/whales2human/pull/279),
 which uses a separate 2018 survey. No original table included.

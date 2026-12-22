@@ -257,3 +257,5 @@ The [fixed-landmark latest-gap forecast](../failed/observed-tail-opening.md) in 
 The [gap-order forecast](../failed/gap-reordering.md) tested whether rearranging the relative lengths of A's opening gaps forecasts the amount of change in B's next opening. On seven reused S01 dates it missed the history, repetition and historical-median comparisons. The shifted cues did better, leaving a localized forecast with prior movement and measured cue arrivals untested.
 
 The [delayed reply forecast](../failed/reply-window.md) lost on three dates. Penalizing early returns alone helped, but using the recipient’s own last click did as well on average.
+
+A [PASCAL direction forecast](pascal-directions.md) scored 182 returns. Only one date supplied nearby species markers for both the cue and the return.
