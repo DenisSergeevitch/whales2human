@@ -1121,6 +1121,16 @@ stereo frames. The spectral check recovers the control in clip 1260.
 python3 -I experiments/listener_sensitivity.py
 ```
 
+## Seven-date screens together
+
+[Result and limits](seven-date-screen.md). Of 39 screens reported by
+21 December 2026 on the seven development dates, 10 won on at least five,
+against 8.84 from coin flips. Inconclusive. Needs no whale data.
+
+```sh
+python -I experiments/seven_date_screen.py
+```
+
 ## Listener depth
 
 [F05](../theories/failed/fast-listener.md) uses the [S01](../SOURCES.md#s01-dominica-dialogues) dialogue CSV from [Start with one file](#start-with-one-file) and the [S06](../SOURCES.md#s06-depth-and-posture) v2 tag files from [Dive forecasts](#dive-forecasts). Download the listed files manually to the same external `D` directory. The listener script checks SHA-256 against [inputs.sha256](inputs.sha256). It reads eleven of the twelve sensor files. The third-ranked 078b contributes only to the annotation inventory. No manual row selection or audio interpretation is needed to reproduce these calculations.
