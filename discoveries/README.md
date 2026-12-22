@@ -13,5 +13,6 @@ A **coda** is a short pattern of clicks. A **gap** is the interval from one clic
 | [Galápagos clan mixture](galapagos-clan-mixture.md) | Whether seven S02 clan distributions mix to S03 lengths | Exploratory (T-203), reanalysis | Likelihood-fit TV, direct TV minimum, bootstrap limits |
 | [S03 subset fits](s03-misfit-diagnosis.md) | How classified and unclassified S03 codas fit separate clan mixtures | Exploratory (T-229), reanalysis | Per-subset TV, overlapping bootstrap intervals |
 | [W01 clan length split](closing-clan-ceiling.md) | How the W01 matched rows split by clan and length | Qualification (T-193), reanalysis | Per-clan length decomposition of the #46 rows |
+| [W04 birth exclusion](fourth-click-birth-robust.md) | Whether the Caribbean W04 advantage depends on the birth encounter | Qualification (T-197), reanalysis | Birth-exclusion counts, two annotation estimates, strict 160 ms boundary |
 
 Some findings predict recorded structure. Others describe the caller's own behavior. The [recipient question](../theories/current/dive-intention.md) remains open. See [unsuccessful tests](../theories/failed/) before proposing a new experiment.

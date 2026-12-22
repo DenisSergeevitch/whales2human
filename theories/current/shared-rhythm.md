@@ -8,6 +8,11 @@ Once both voices were already clicking, [moving the next forecast away from a cl
 
 [A related first-gap forecast](../failed/latest-gap.md) lost to the last opening assigned to the wearer. Whether both voices will change together remains open.
 
+In [#1089](../failed/reversal.md), the cue improved on B's recent reversal
+rate, but the later gain came from agreement. Test the fixed 10% update
+on fresh localized pairs with both cues on each date. Record every
+return and compare displaced directions within the same exchange.
+
 In [T02-10](../failed/entry-density.md), four clicks by 400 ms failed to improve the main forecast of an early entry. On two later dates, shifting the cues preserved the apparent gain. Only eight May cases could vary under that comparison. The first-click question below remains open. Seek recordings with both opening speeds in the same localized exchanges and continuous coverage of each animal.
 
 A [five-click forecast](../failed/recipient-pace.md) on the Dominica development dates lost to repeating the wearer's own pace. Both W03 Dominica pairs already had wearer clicks by that cutoff. A forecast of the joint switch needs an earlier decision.
@@ -17,6 +22,8 @@ The [two-tag check](../failed/recipient-pace.md#can-we-check-who-made-all-three-
 Moving the decision to the [first click](../failed/first-click-clock.md) allowed a forecast before the second marked start. Repeating the wearer's last interval between calls beat adjusting it for the other voice's change on six of seven dates. Only one of the two Dominica joint switches placed the wearer second under the published assignments.
 
 A [related forecast on development dates](../failed/quarter-step.md) moved the next opening toward another voice after its second click. That raised error by 5.90 ms. It leaves the earlier joint switch question open.
+
+The [turn and call forecast](../failed/section-support.md) lost on four of five later dates. A [methods note](../../experiments/section-support.md) checks whether an association can be tested within sections.
 
 ## Proposed test
 
@@ -73,6 +80,10 @@ The [order test](join-order.md) was inconclusive. A later timing check
 found 127 of 275 cued returns before click two against about 109 expected
 at equal elapsed time. Check the order with independently assigned starts
 and measure when each was recognizable.
+
+The [two-clock power check](phase-clock.md) asks a different question
+after the second click. On seven reused dates, the two periods limit a
+test of which cycle contains the next wearer start.
 
 ## Which lag contrasts survive a change of callers?
 

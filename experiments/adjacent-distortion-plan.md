@@ -1,0 +1,11 @@
+# Does moving a single click account for the most unusual rhythms?
+
+Exploratory challenge to the measurement assumptions behind [T03](../theories/current/endings.md). The [#691](https://github.com/DenisSergeevitch/whales2human/pull/691) perturbation tests an ending result. Here the question is whether real deviations from comparison rhythms look like one displaced interior mark. Prior work has used S01. I checked its header, first row and earlier results, not this score.
+
+Use [S01 dialogues](../SOURCES.md#s01-dominica-dialogues), seven W01 development dates only. At the end of each annotated five-click row with four positive intervals, compare its four interval shares with the Euclidean nearest five-click shape from other dates (ties to earlier CSV line). Keep only the first recorder alphabetically per date among qualifying tags to avoid paired views. This is retrospective geometry, no forecast of behavior, caller or listener assignment or assumption of coverage.
+
+Sort each date's rows by decreasing distance, breaking ties by ascending CSV line. Take the first ceil(n/4) as outliers and compare with the rest. Require eight rows per evaluation date and four qualifying dates, else inconclusive. Exact matches get zero repair gain. Moving one interior mark reallocates time between neighboring intervals. Score the maximum fraction of squared error removable by one such move under fixed total duration (relax ordering, an optimistic upper bound). Rival: normalizing the four intervals forces compensation even for distributed changes. Compare with the mean of all 24 reorderings of the four residuals, refitting the best adjacent pair each time. Compute the excess over reorderings separately for outliers and others.
+
+Prediction: outliers show at least 0.05 more excess than the rest averaged equally over dates, positive outlier excess overall and positive difference in every leave-one-score-date-out mean. Otherwise retire the prediction. Report daily errors, cases, leave-one-out range and independent arithmetic check. No threshold search. A pass would motivate blind waveform re-marking, never establish a marking error.
+
+Run python3 -I experiments/adjacent_distortion.py /path/to/sperm-whale-dialogues.csv to print counts and score contrasts.

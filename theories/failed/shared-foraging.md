@@ -192,3 +192,12 @@ probabilities within 0.0000002 and the joint tail.
 Retire this positive update on this day. Test another simultaneous
 deployment with independent clocks, pair distances, movement and
 foraging marks before drawing conclusions about coordination.
+
+## Which deployments have already been used?
+
+The [Norway audit](../../experiments/norway-overlap.md) groups 14 PRs by deployment
+and checks the [delayed forecast](delayed-buzz.md) against the
+[depth forecast](https://github.com/DenisSergeevitch/whales2human/pull/163).
+Both used the same four 2019 pairs. Of 1,737 recipient minutes in the
+depth study, 1,606 were also scored for a buzz. Keep both outcomes
+with their original deployment when reserving new observations.
