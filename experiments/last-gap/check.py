@@ -5,6 +5,7 @@ pairs of calls: half the mean squared difference inside a date against that betw
 """
 import csv
 import random
+import re
 import statistics as st
 import sys
 from collections import defaultdict
@@ -37,8 +38,8 @@ for path, (sea, day, clan, kind, number) in zip(sys.argv[1:3], names):
         n = int(float(r["nclicks"]))
         if len(r[day]) > 4 and 4 <= n <= 10 and r.get("codacontam", "clean") == "clean":
             gaps = [1000 * float(r[f"ICI{k}"] or 0) for k in range(1, n)]
-            if min(gaps) > 0 and r[number].replace(".", "").isdigit():
-                groups[(r["loc"], r[clan], r[kind], n), r[day]].append((float(r[number]), gaps))
+            if min(gaps) > 0 and (order := re.search(r"(\d+)(\.0)?$", r[number])):
+                groups[(r["loc"], r[clan], r[kind], n), r[day]].append((int(order[1]), gaps))
     kept = {}
     for key, rows in groups.items():
         mid = [st.median(c) for c in zip(*(g for _, g in rows))]

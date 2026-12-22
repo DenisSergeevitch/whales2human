@@ -1,0 +1,14 @@
+Tempo Pacific                      days 132  first to last call -1.1% (-3.2 to +1.1)  p 0.3395  one-sided 0.1693  up on 65
+Tempo Mediterranean                days  55  first to last call +5.0% (-0.4 to +10.7)  p 0.0686  one-sided 0.0355  up on 36
+Tempo Dominica                     days  66  first to last call -0.3% (-4.2 to +3.7)  p 0.8629  one-sided 0.4307  up on 32
+Tempo Mediterranean + Dominica     days 121  first to last call +2.0% (-1.2 to +5.4)  p 0.2228  one-sided 0.1141  up on 68
+Tempo all three                    days 253  first to last call +0.4% (-1.5 to +2.3)  p 0.6803  one-sided 0.3393  up on 133
+Tempo Pacific without GAL          days  52  first to last call -1.9% (-5.5 to +1.8)  p 0.3194  one-sided 0.1572  up on 25
+Tempo Pacific against turned days: p 0.2335
+Count Pacific                      days 168  first to last call +0.5% (-3.8 to +5.0)  p 0.8221  one-sided 0.4074  up on 80
+Count Mediterranean                days  69  first to last call -0.0% (-5.2 to +5.4)  p 0.9907  one-sided 0.4947  up on 31
+Count Dominica                     days  75  first to last call +23.1% (+15.9 to +30.7)  p 0.0000  one-sided 0.0000  up on 59
+Count Mediterranean + Dominica     days 144  first to last call +11.4% (+6.7 to +16.3)  p 0.0000  one-sided 0.0000  up on 90
+Count all three                    days 312  first to last call +5.4% (+2.2 to +8.7)  p 0.0014  one-sided 0.0009  up on 170
+Count Pacific without GAL          days  58  first to last call +4.8% (-2.9 to +13.2)  p 0.2202  one-sided 0.1100  up on 28
+Count Pacific against turned days: p 0.8204

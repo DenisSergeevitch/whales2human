@@ -1,0 +1,82 @@
+$ last_minute.py S06 retag.csv --plan
+stays with both whales up: 25, left together 10, apart 15
+  left together, by date: sw14_119 1, sw15_061 3, sw15_078 0, sw15_090 4, sw15_091 2
+  any coda during the stay: together 8 of 10, apart 2 of 15
+  a minute taken at random from the joint stays holds a coda in 1.5 of 10
+  if 30% of joint departures have one: 'usually' in 14%, 'not the usual' in 86%
+  if 50% of joint departures have one: 'usually' in 63%, 'not the usual' in 37%
+  if 60% of joint departures have one: 'usually' in 82%, 'not the usual' in 18%
+  if 70% of joint departures have one: 'usually' in 95%, 'not the usual' in 5%
+  if 80% of joint departures have one: 'usually' in 99%, 'not the usual' in 1%
+
+$ last_minute.py S06 retag.csv
+a coda in the last 60 s before leaving together: 0 of 10, by luck 1.5, as many p 1.0000, as few p 0.1875  -> a coda is not the usual last step
+  by date: sw14_119 0 of 1, sw15_061 0 of 3, sw15_078 0 of 0, sw15_090 0 of 4, sw15_091 0 of 2
+
+$ checks.py S06 retag.csv
+planned
+  as planned                                  0 of 10, by luck  1.5, as many p 1.0000, as few p 0.1885
+  last 30 s                                   0 of 10, by luck  1.2, as many p 1.0000, as few p 0.2721
+  last 120 s                                  0 of 10, by luck  2.0, as many p 1.0000, as few p 0.0890
+  last 300 s                                  0 of 10, by luck  3.5, as many p 1.0000, as few p 0.0032
+  surface above 5 m                           0 of 10, by luck  1.5, as many p 1.0000, as few p 0.1795
+  surface above 25 m                          1 of 10, by luck  1.5, as many p 0.8093, as few p 0.5548
+  together within 10 s                        0 of  8, by luck  1.3, as many p 1.0000, as few p 0.2233
+  together within 30 s                        0 of 10, by luck  1.5, as many p 1.0000, as few p 0.1908
+  together within 120 s                       0 of 10, by luck  1.5, as many p 1.0000, as few p 0.1929
+  without sw14_119                            0 of  9, by luck  1.2, as many p 1.0000, as few p 0.2490
+  without sw15_061                            0 of  7, by luck  1.2, as many p 1.0000, as few p 0.2445
+  without sw15_090                            0 of  6, by luck  0.6, as many p 1.0000, as few p 0.4894
+  without sw15_091                            0 of  8, by luck  1.3, as many p 1.0000, as few p 0.2251
+  clock without the skipped seconds           0 of 10, by luck  1.5, as many p 1.0000, as few p 0.1870
+  with stays that began before the tag        0 of 12, by luck  2.0, as many p 1.0000, as few p 0.0903
+  apart, no comparison possible               0 of 15, by luck  0.3, as many p 1.0000, as few p 0.6979
+  stays with a coda in the last minute, by marked wearers: {}
+after the score
+  last coda before leaving together, minutes: 0-1 0, 1-2 0, 2-3 0, 3-5 0, 5-10 5, over 10 3
+  a coda in the two minutes after the first whale left: 9 of 10
+  any coda in the stay (seen before the plan): together 8 of 10, apart 2 of 15
+    codas dealt out again within each date: 8 joint stays with codas, by luck 6.2, p 0.0947
+    the same, only stays of 9 min or more: 8 joint stays with codas, by luck 7.5, p 0.4947
+    median length of a stay: together 12 min, apart 5 min
+
+$ after.py S06 retag.csv
+stays with a coda, by time from the first departure, minutes
+  together  -10 to -5: 5, -5 to -2: 0, -2 to 0: 0, 0 to 1: 6, 1 to 2: 9, 2 to 5: 6, 5 to 10: 0  of 10
+  apart     -10 to -5: 2, -5 to -2: 1, -2 to 0: 0, 0 to 1: 0, 1 to 2: 0, 2 to 5: 1, 5 to 10: 3  of 15
+does a coda come before the second whale has left?
+  of 9 joint departures followed by a coda within 2 min, the coda came before the second whale left in 0
+every departure of a tag with codas, own clock only, one tag at a time
+   -300 to    0 s:  2 of 36, at random times between the first and last coda  6.5, as many p 0.9954, as few p 0.0240
+   -120 to    0 s:  1 of 36, at random times between the first and last coda  4.1, as many p 0.9908, as few p 0.0650
+    -60 to    0 s:  1 of 36, at random times between the first and last coda  3.2, as many p 0.9708, as few p 0.1400
+      0 to   60 s: 13 of 36, at random times between the first and last coda  3.2, as many p 0.0002, as few p 1.0000
+      0 to  120 s: 21 of 36, at random times between the first and last coda  4.1, as many p 0.0002, as few p 1.0000
+      0 to  300 s: 21 of 36, at random times between the first and last coda  6.5, as many p 0.0002, as few p 1.0000
+silence before leaving, among joint stays with a coda in the stay
+  at least 5 min in 8 of 8, by luck 3.8, all of them p 0.00143
+clock: joint departures followed by a coda within 2 min if codas are moved
+   -600 s: before 0, after 0
+   -300 s: before 2, after 0
+   -120 s: before 9, after 6
+    -60 s: before 6, after 9
+    -30 s: before 2, after 9
+     +0 s: before 0, after 9
+    +30 s: before 0, after 8
+    +60 s: before 0, after 6
+   +120 s: before 0, after 0
+   +300 s: before 2, after 0
+   +600 s: before 5, after 4
+a coda within 2 min after the first departure, together against apart
+  all stays: together 9 of 10, apart 0 of 15; dealt out again within dates 5.7, p 0.0023
+  only while the table still lists codas on either tag: together 9 of 10, apart 0 of 9; dealt out again within dates 6.4, p 0.0075
+  without 078c after its skip of unknown length: together 9 of 10, apart 0 of 10
+
+$ recount.py S06 retag.csv
+10 joint, 15 apart; a coda in the last minute in 0, by luck 1.48
+silent for the last 5 min in 10, a coda in the 2 min after the first departure in 9
+
+$ review.py S06 retag.csv
+together, 10 stays: a coda on either tag in the 2 min after the first departure 9; on a tag in the 2 min after its own departure 9 (first whale's tag 7, second whale's tag 8); on either tag in the 2 min after the second departure 9
+apart, 15 stays: a coda on either tag in the 2 min after the first departure 0; on a tag in the 2 min after its own departure 3 (first whale's tag 0, second whale's tag 3); on either tag in the 2 min after the second departure 3
+own departures, together against apart, codas dealt out again within each date: p 0.0461
