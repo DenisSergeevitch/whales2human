@@ -300,6 +300,8 @@ interpretation audit, not a held-out test or biological replication. See the
 
 [T02 · Does a listener follow the sound, or the beat?](#off-beat-starts)
 
+[T-1406 · One-sided listening](which-ear/README.md)
+
 [T-1409 · Calls at the weekend](weekend/README.md)
 
 [T-1388 · The last gap of a call](last-gap/README.md)
@@ -307,6 +309,8 @@ interpretation audit, not a held-out test or biological replication. See the
 [T-1374 · Neighboring gaps in a call](inner-clock/README.md)
 
 [T-1365 · Calls and the moon](moon/README.md)
+
+[T-1421 · Speed of calls over decades](tempo-decades/README.md)
 
 [T-1427 · Weber's law in call timing](weber/README.md)
 
@@ -374,6 +378,8 @@ The [three-role order replay](three-order/README.md) measures sensitivity to mis
 
 [T-1071 · Repeat speed after a gap](slower-retries.md)
 
+[T-1411 · Predicting catalogue labels on later dates](id-block.md)
+
 [T-1072 · Posture at the last click](head-hold.md)
 
 [T-1414 · Two adult labels on shared dates](id-pair.md)
@@ -405,6 +411,8 @@ The [three-role order replay](three-order/README.md) measures sensitivity to mis
 [T-1077 · Expanding the adult rhythm reference](rhythm-stability.md)
 
 [T-1155 · Spectrum at matched depths](matched-phase.md)
+
+[T-1412 · Background sound and delay profiles](id-negative.md)
 
 [T-1183 · Within-day rhythm dispersion](juvenile-support.md)
 
@@ -11666,6 +11674,37 @@ an effect of −1.27 minutes and p = .0376. The checks begin with −0.83 and p 
 listener's other dives. `checks.py` takes about a minute on a laptop, the others less.
 [recount.py](companion-stop/recount.py) is the independent recount written from the plan alone. It needs pandas and gives
 the same cases, −1.26 minutes and p = .0395.
+
+## Waiting for a companion
+
+[T-1326](../theories/failed/companion-wait.md) · [plan and definitions](companion-wait/plan.md) · expected output:
+[score](companion-wait/output.txt), [depth check](companion-wait/surface_time.txt), [second program](companion-wait/recount.txt),
+[after the score](companion-wait/after_score.txt). Inputs: `clall.txt` of
+[S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) as in the section above, and 23 `prh` files of
+[S06](../SOURCES.md#s06-depth-and-posture) v2, named in [pressure.sha256](companion-wait/pressure.sha256). The scripts read every tag in the depth folder
+and the archive holds more, so the second and third lines below give these 23 a folder of their own. No manual steps.
+
+```sh
+D="$HOME/whales2human-inputs"
+mkdir -p "$D/S06-23" && while read -r _ f; do ln -sf "$D/S06/$f" "$D/S06-23/$f"; done < experiments/companion-wait/pressure.sha256
+(cd "$D/S06-23" && shasum -a 256 -c -) < experiments/companion-wait/pressure.sha256
+P=(uv run --no-project --with numpy==2.5.5 --with scipy==1.18.1 python -B)
+"${P[@]}" experiments/companion-wait/companion_wait.py "$D/S429C/clall.txt" --plan
+"${P[@]}" experiments/companion-wait/companion_wait.py "$D/S429C/clall.txt"
+"${P[@]}" experiments/companion-wait/surface_time.py "$D/S429C/clall.txt" "$D/S06-23"
+"${P[@]}" experiments/companion-wait/surface_time.py "$D/S429C/clall.txt" "$D/S06-23" --score
+"${P[@]}" experiments/companion-wait/recount.py "$D/S429C/clall.txt" --score
+"${P[@]}" experiments/companion-wait/after_score.py "$D/S429C/clall.txt" "$D/S06-23"
+```
+
+`--plan` prints the counts and the planted waits, never scores the right clock and takes about five minutes. The others take about a minute each.
+Expect 165 stays, a share of 0.35 against 0.52 by chance, p = .009 and .018, and −1.2 minutes (−2.0 to −0.3). Stays read from depth give 54 stays, 0.35 and
+p = .054 and .172. [recount.py](companion-wait/recount.py) was written from the plan alone and gives 0.3476, p = .0089 and .0176.
+[after_score.py](companion-wait/after_score.py) was written after the score. It draws again, so its p for the same score differs in the third digit.
+Its `--stays` lists single stays from an unlicensed table: keep that output local.
+
+The plan overlooked a depth record of the same archive, `sw15_061cprh10.mat` (SHA-256 `be609b63d2a8ba9a4d7e23b41a7eacd070009fd6d3e4eaf0a24536f62df9caa2`).
+Linked into the same folder it makes `surface_time.py --score` give 59 stays, 0.35 and p = .053 and .166.
 
 ## A companion's last hunt
 
@@ -34108,6 +34147,62 @@ Without `--minutes` the same two commands fetch and rebuild whole tables (167 GB
 - **Largest push left.** Data sets with a beat no larger than the real one: 20.5% at 3.00 ms, 13.5% at 3.25 ms, 10.5% at 3.50 ms, 6.0% at 3.75 ms, 2.5% at 4.00 ms.
 - **Audio.** 111 clicks in the first three minutes of 16 July, identical to the table.
 
+## After another whale's coda
+
+[Plan](hawaii-coda-effect-plan.md) · [scorer](hawaii_coda_effect.py) · [second scorer](hawaii_coda_effect_check.py) · [held-out clicks as text](hawaii-coda-effect-clicks.txt) and their [reader](hawaii_coda_effect_tables.py) · [detections, encounters, wiring and what was left out](hawaii-coda-effect-detections.csv) · [minutes with MD5](hawaii-coda-effect-minutes.txt) · [clicks from audio](hawaii_coda_effect_clicks.py) · [by encounter](hawaii_coda_effect_encounters.py) · [recorded outputs](hawaii-coda-effect-checks.md) · [result](../theories/current/hawaii-coda-effect.md).
+
+**Held-out dates, from this repository alone.** The text holds the time and direction of every click on the 26 dates, no audio. With `D` an absolute path outside the repository:
+
+```sh
+python3 -m venv "$D/env"
+"$D/env/bin/python" -m pip install numpy==2.3.5 scipy==1.16.3
+P="$D/env/bin/python"
+"$P" -I experiments/hawaii_coda_effect.py "$D/coda" --test
+"$P" -I experiments/hawaii_coda_effect_check.py "$D/coda" --test
+"$P" -I experiments/hawaii_coda_effect_tables.py "$D/coda"
+"$P" -I experiments/hawaii_coda_effect.py "$D/coda" --held-out --gate
+"$P" -I experiments/hawaii_coda_effect.py "$D/coda" --held-out
+"$P" -I experiments/hawaii_coda_effect_check.py "$D/coda" --held-out
+```
+
+Expect 42 tables and 101,428 clicks, 4.5 expected bouts, then 2 bouts and "READING: too few cases". Each command takes under a minute.
+
+**By encounter, post hoc.** `DetectionData.xlsx` is the [survey workbook](https://storage.googleapis.com/noaa-pifsc-bioacoustic/metadata/DCLDE2020%20DetectionData.xlsx) of [S08](../SOURCES.md#s08-hawaiian-array).
+
+```sh
+"$P" -I experiments/hawaii_coda_effect_encounters.py --workbook "$D/DetectionData.xlsx"
+"$P" -I experiments/hawaii_coda_effect_encounters.py "$D/coda"
+"$P" -I experiments/hawaii_coda_effect_encounters.py "$D/coda" --check
+"$P" -I experiments/hawaii_coda_effect_encounters.py "$D/coda" --controls
+```
+
+Expect 63 detections in 30 encounters, same as the list; 37 tables in 24 held-out encounters, 4.4 expected bouts, 2 bouts and "READING: too few cases"; then +0.0137 from the second scorer. `--controls` has the corrected choice of ordinary clicks and bursts, and with `--development "$D/S08K"` it does the development dates.
+
+**Development dates.** Fetch the click tables into `$D/S08K` as in [Side by side](#side-by-side), then:
+
+```sh
+"$P" -I experiments/hawaii_coda_effect.py "$D/S08K" --procs 2
+"$P" -I experiments/hawaii_coda_effect.py "$D/S08K" --power 200 --procs 2
+"$P" -I experiments/hawaii_coda_effect.py "$D" --mix --moves 499 --procs 2
+"$P" -I experiments/hawaii_coda_effect_check.py "$D/S08K" --moves 499
+```
+
+Expect 77 bouts, 152 pairs, −0.0019 and p 0.8410. A few minutes each.
+
+**From NOAA's audio.** Needs the `flac` command. For the smallest table, about 0.4 GB passes through:
+
+```sh
+"$P" -I experiments/hawaii_coda_effect_clicks.py "$D/audio" --fetch --only 1706-172
+"$P" -I experiments/hawaii_coda_effect_clicks.py "$D/audio" --only 1706-172
+```
+
+Expect 50 clicks, "same as the published table". Without `--only` the second command makes all 42 tables. They need about 280 GB of downloads, of which some 30 GB stay at 50 kHz; `--fetch` without `--only` takes every detection. The wiring needs that too, because detections with few loud clicks borrow the ratio of others: about 500 GB, then
+
+```sh
+"$P" -I experiments/hawaii_coda_effect_clicks.py "$D/audio" --wiring --procs 8
+```
+
+**What was tested.** This code was written after the score, from the scripts that made the scored tables. From the 50 kHz audio it gives all 42 tables again, with every hash the same. `--fetch` was tested on two detections (four minutes). The choice of wiring repeats the list for all 51 detections that it decides, starting from the lags and noise that the first scripts had measured. Measuring those again from audio was tested on four detections only, not on the whole set. The 11 published wirings are taken over, and detection 236 is skipped.
 ## Forecasting the second half
 
 [T02 result](../theories/current/past-phase.md) · [Plan](past-phase/plan.md) · [Inputs, counts and case columns](past-phase/README.md)
@@ -36722,4 +36817,34 @@ python3 -I experiments/wearer_heard_type_check.py "$D/retagged.csv"
 ```
 
 Expect 155 opportunities in 8 groups, pooled gain −0.02857 bits, shuffle p 0.6187, placebo +0.04289 and `VERDICT FAIL`. The second command adds `--runs 400` for the figures below (about 10 min) and prints full-rule power 0.00, 0.07, 0.49 at planted copy rates 0.05, 0.10, 0.20 and, post hoc, 0.88 and 0.98 at 0.30 and 0.40 (seed fixed). The `--posthoc` flag screens the five opportunities whose X is also credited to another wearer and expects −0.02070 bits on 150, shuffle p 0.5747. The check prints `opps 155 X==H 81 X==P 123` from separate code. The `--counts` flag prints groups and counts only.
+
+## T-597 Coda-vowel coarticulation depth audit
+
+[T-597](../theories/current/coarticulation-depth-audit.md) ([exploratory plan](coarticulation-depth-plan.md), [script](coarticulation_depth_audit.py)) audits the published adjacent-coda vowel coarticulation claim in [S58B](../SOURCES.md#s58b-spectral-labels) (`focal-coarticulation-metadata.csv`, `codamd.csv`, and `PhonologyCodaVowel.R` lines 211 to 265) joined to [S81A](../SOURCES.md#s81a-april-annotations) (`Shane_Annotations.xlsx`) and 19 [S06](../SOURCES.md#s06-depth-and-posture) v2 `.mat` deployments (18 at `10.0 Hz` and `sw16_134aprh13.mat` at `12.5 Hz`). Requires Python 3.11+, NumPy, and SciPy; all 22 input SHA-256 digests are verified automatically at runtime.
+
+Place the unmodified source files under `$D` (`$D/S58B/` or `$D/coda-vowel-phonology/`, `$D/S81A/` or `$D/DSWP/`, and `$D/S06/`) and run:
+
+~~~sh
+python3 -I experiments/coarticulation_depth_audit.py --selftest
+python3 -I experiments/coarticulation_depth_audit.py --inputs-root "$D" --boot-reps 1000 --seed 20261221 --json-out /tmp/t597_coarticulation.json
+~~~
+
+Expect `--selftest` to print `selftest passed`. On the full inputs, expect `1097 pairs, 19 tags, 13 dates (7 dev / 6 later; R subset: 7 dates = 5 dev / 2 later), max TsTo-deltasec err = 2e-09 s`; integrity `310/1097 (28.26%) date-swapped rows across 7 tags (172/760 in R subset); 111 cross-bout pairs (max 17377.36 s); 26 subtype-flagged rows (14 in R)`; R exact (`n = 760`) exact-R GLMM raw `beta = +1.3062` (`p = 0.00217462`) and `+depth` `+1.0139` (`p = 0.0259527`); R leave-outs (pooled raw / `+depth`, all flags kept): `-PINCHY` `+0.3165` (`0.544972`) / `-0.0680` (`0.901161`), `-FORK` `+2.0100` (`5.2473e-05`) / `+1.6174` (`0.00273032`), `-PINCHY-FORK` `+1.4212` (`0.040535`) / `+0.7806` (`0.310811`), `-ATWOOD` `+0.7856` (`0.0811867`) / `+0.6625` (`0.144123`), `-TBB` `+1.1112` (`0.0134258`) / `+0.4937` (`0.329275`); cross-tag duplicates: `2` exchanges (`10` coda pairs; `8` pairs in R -> `n = 752` pooled raw `+1.0857`, `p = 0.00915285`, `+depth` `+0.7790`, `p = 0.0713278`; `23` pairs in all `1,097` -> `n = 1,074` pooled raw `+0.5626`, `p = 0.0674004`); shallow `P < 20 m` (`n = 434`) pooled raw `+0.7629` (`p = 0.0992107`) and exact-R raw `+1.0260` (`p = 0.0335578`); previous coda unflagged (`n = 740`) pooled raw `+1.2638` (`p = 0.002803`); excluding only 1 `Overlap` row (`n = 759`) pooled raw `+0.8856` (`p = 0.0371821`) and exact-R `+depth` `+0.8203` (`p = 0.100879`); R clean (`n = 745`) pooled raw `+0.6255` (`p = 0.227213`, 95% CI `[-0.3898, 1.6408]`), `+depth` `+0.2890` (`p = 0.598476`, 95% CI `[-0.7866, 1.3646]`, simulated power `0.542/0.726` at `beta = 1.033/1.306`); paired McNemar `ai` Click 1 vs Last Click R exact `8->10/22` (`p = 0.753906`) and R clean `6->8/16` (`p = 0.726562`); and continuous within-bout `BoutFE + Depth` on R clean `f1pk` `ia = -58.9 Hz` (`p = 0.625343`), `ai = -10.5 Hz` (`p = 0.950539`) and `specpk` `ia = -170.5 Hz` (`p = 0.065831`), `ai = -274.9 Hz` (`p = 0.179345`). Verdict: inconclusive / not robust on S58B + S06. No manual steps.
+
+## Which click is which across receivers?
+
+[T02 result](../theories/failed/cross-phase.md) · [Plan](cross-phase-plan.md) · [Offsets](cross-phase-grid.md) · [Later cuts](cross-phase-tail.md) · [One sample](cross-phase-edge.md) · [Constant level](cross-phase-level.md) · [Candidate lists](cross-phase-coherent.md)
+
+Use CPython 3.13, NumPy 2.5.5 and a local FLAC decoder. Set `D` to an external directory with the seven [pinned S04](sensor-shape.sha256) worksheets and the corresponding recordings for A15, A16, B19 and B21. See [Gubnitsky et al.](../SOURCES.md#s04-may-recordings) for the public folders. Separate data terms unclear. Set `DECODER` to the absolute path of the trusted `flac` executable. The [program](cross_phase.py) checks hashes of all inputs used and the [existing sheet reader](burst_input.py). No manual scoring.
+
+```sh
+python3 -I -B experiments/cross_phase.py "$D" --decoder "$DECODER"
+python3 -I -B experiments/cross_phase.py "$D" --decoder "$DECODER" --grid
+python3 -I -B experiments/cross_phase.py "$D" --decoder "$DECODER" --tail
+python3 -I -B experiments/cross_phase.py "$D" --decoder "$DECODER" --edges
+python3 -I -B experiments/cross_phase.py "$D" --decoder "$DECODER" --levels
+python3 -I -B experiments/cross_phase_coherent.py "$D" --decoder "$DECODER"
+```
+
+Expect 9 and 13 links. Joint phase gives 2 and 5 exact orders. Grid method 0 compares changes of phase, method 1 individual phases. Metrics are true-order score, advantage over the mean and best rival, and exact order. The edge check gives zero always-correct joint orders in both excerpts. Level checks list phase changes, power, energy rank and 12 ms late power, in order. Match lines give wins, ties, links recovered globally and the score gap to the second assignment. Centered fourth-click late comparisons give 34 and 74 wins and recover four links in each excerpt. Per-frequency phase on the supplied fourth marks recovers all 22. With all eligible marks, 6 and 4 are recovered by direction and one in both directions. Timing recovers all 22 in each direction.
 
