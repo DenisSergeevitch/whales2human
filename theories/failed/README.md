@@ -9,6 +9,7 @@ A failed prediction rules out a particular explanation under particular conditio
 | [F01 · A fast repeat brings the other whale in](rapid-invitation.md) | Similar break rates after ordinary clicks. One apparent reply reached another buoy before the proposed cue. | Verify arrival order and compare the other whale's own pace. |
 | [F01 · Could either December 29 pulse be a reply?](s09-arrival-order.md) | If both marks are the same first arrivals across buoys, their opposite orders rule out both directions. | The path assignments remain uncertain. |
 | [T-512 · Stretching the end of a repeat](repeat-emphasis.md) | No positive forecast gain on 130 development or 30 later repeats. All four starts inside the last gap preceded its expected end. | Test the current ending and the change separately. Time the other role before interpreting a response. |
+| [T-537 · Two returns after a short ending](short-return.md) | The two predicted waits shifted together. Correct orders fell from 206 to 204 of 330, then held at 75 of 113. | Verify gap counts before comparing the two waits on new localized pairs. |
 | [F02 · A change of call initiates a dive](descent-command.md) | In two compelling examples the listener had already tilted downward. | Look for earlier cues and measure posture as well as depth. |
 | [T-386 · First voice change](first-voice.md) | The reversal lost on 45 separate histories. No later recording had both categories. | Count each prior turn once and check for calls already in progress. |
 | [T01 · More codas before rising](deep-cadence.md) | Two adjacent hits on one date. Even the best common increase saved under .00207. | Require distinct turns and check what a one-second delay changes. |
@@ -193,5 +194,6 @@ A failed prediction rules out a particular explanation under particular conditio
 | [T-521 · Stroke stop](stroke-stop.md) | Neither drop preceded zero stroke detections. Both pairs lost to movement and activity history. |
 | [T-522 · Next feeding minute depth](buzz-step.md) | Buzz depth raised error versus mean depth on three of four pairs. | Verify exact depth at each buzz. |
 | [T-524 · Longest gap position](gap-position.md) | Adding A raised squared error from .103099 to .103997 on 75 returns. | Use new localized pairs. |
+| [T-533 · Extra clicks reset the wearer's pause](overhang.md) | Average error across dates rose for 307 early and 94 later returns. | Both May dates improved against context. Check caller credits and negative duration estimates before interpreting those gains. |
 
 [Live questions](../current/) · [Experiment log](../../LOG.md) · [Source credits](../../SOURCES.md)
