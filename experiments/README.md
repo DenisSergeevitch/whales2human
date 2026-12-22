@@ -32167,3 +32167,21 @@ the two T-1248 commands above in the same shell.
 Expect 145, 103 and 61 matched pairs with equal-group differences
 −.090347, −.110219 and +.043651. Both matching methods must agree.
 
+
+## Which voice returns
+
+[Result](../theories/failed/target-specificity.md) · [First plan](target-specificity-plan.md) · [Restricted label exchanges](target-specificity-checks.md) · [Local comparison choices](target-specificity-pairs.md)
+
+Use the original [S01](../SOURCES.md#s01-dominica-dialogues) dialogue CSV from Sharma et al. (2024), Project CETI and DSWP. The [Zenodo copy](https://doi.org/10.5281/zenodo.10817697) lists CC BY 4.0 and matches repository revision 7228c8e. No separate table terms in the repository. Scripts check the SHA-256 pin and use REC, local Whale, TsTo, click count and intervals. No raw inputs included. Set DATA to a directory outside the checkout containing S01. Run at the repository root with Python 3.13, standard library only.
+
+```sh
+python3 -I -B experiments/target_specificity.py "$DATA/S01/sperm-whale-dialogues.csv"
+python3 -I -B experiments/target_specificity_bounds.py "$DATA/S01/sperm-whale-dialogues.csv"
+python3 -I -B experiments/target_specificity_check.py "$DATA/S01/sperm-whale-dialogues.csv"
+```
+
+[Cases and links](target_specificity.py) gives counts and timing in seconds, 200/287 and −.5326305. The initial inventory lists the first line including the header, tag, bout size, cases, returns, outside role counts and number of equal outside adjacencies. Times use exact 10⁻⁷ s units from the decimal text. This precision does not establish physical arrival order. Within a date match equal counts ≥4 with every interval within 2 ms and unique in both directions for each tag pair. Require consecutive counterparts and both lags within 100 ms. Expect seven timed triples in the primary sample.
+
+[Bounds](target_specificity_bounds.py) merges consecutive equal outside labels into runs when preserving the switch pattern. At each run track each number's remaining supply, first unoccupied slot, previous number and required return count for timing scores. Bound the remaining cost by enforcing the most frequent label's supply and relaxing the rest. The exact search checks completed assignments on uncompressed rows. At fixed return counts, maximizing total return lag minimizes the outgoing advantage. Apply the same rule to outgoing minus incoming. Exhaustive enumeration checks all objectives in 18 small groups. Expect 53 individually unavoidable, 77–270 jointly. The free and pin columns change outside adjacency constraints. A 0 suffix removes nonoverlap. Undefined differences print nan.
+
+[Checks](target_specificity_check.py) rebuilds the roster and chronological pairs with a separate decimal reader. Expect 110 versus 107, and a range from −12 to +7. Exchange guards 0 through 3 cumulatively require no extra restriction, protection of all possible duplicate views under the ≥4 click interval rule even if ambiguous, equal counts and the same 100 ms first-gap bin. Blocks 0 uses individual positions and 1 entire runs. Objective 2 concerns outgoing lag and 3 subtracts incoming lag. First gives the minimum number of exchanges needed to cross zero within this limited class. No fitting or manual matching.

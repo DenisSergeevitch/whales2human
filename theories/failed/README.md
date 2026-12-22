@@ -4,6 +4,7 @@ A failed prediction rules out a particular explanation under particular conditio
 
 | Claim we set aside | What defeated it | What to preserve |
 | --- | --- | --- |
+| [T02 · Faster return from the previous voice](target-specificity.md) | That label came back in 200/287 cases, averaging .533 s later. The same switch schedule allows 77 to 270 returns. | Keep every switch time fixed and verify two possible recipients independently. |
 | [T-1241 Recent buzz and a brief stroke peak](buzz-pulse.md) | 37/319 vs 28/319 but Brier loss rose from .094643 to .094793. | Check actual arrivals and ongoing effort. |
 | [T-1248 Earlier stroke peak](same-buzz.md) | 10 first vs 22 second after a marked minute. Timing raised error on all three deployments. | Check B’s prior pursuit and verify arrivals. |
 | [T02 · Start order at click four](onset-order.md) | Shortening the later starter's gap and lengthening the earlier one's raised error from 37.21 to 39.01 ms in 137 forecasts. | [Opening classes](../../experiments/onset-order/shape.md) helped for ≥20% drops on S01 only. Test new localized pairs. |
