@@ -606,6 +606,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-21 in [#538](https://github.com/DenisSergeevitch/whales2human/pull/538). No discovery changed. [T02 paired tempo](theories/current/paired-pull.md) has two trials in one window, neither with a unique recipient match in the expanded search. The proposed caller rule missed 11/11. No listener check passed.*
 
+*Reviewed 2026-12-22 in [#1160](https://github.com/DenisSergeevitch/whales2human/pull/1160). No discovery changed. The [exploratory G3k and G3l audit](theories/current/tempo-distribution.md) reuses previously studied recordings. Both flexible models chose grid extremes. The comparison cannot establish real discrete tempo states or their frequency.*
+
 *Reviewed 2026-12-21 in [#540](https://github.com/DenisSergeevitch/whales2human/pull/540). No discovery changed. The [T-540](theories/current/coda-order.md) forecast uses the same caller on reused dates. Tempo remains a competing explanation and no listener was tested. The progress bar stays unchanged.*
 
 *Reviewed 2026-12-21 in [#541](https://github.com/DenisSergeevitch/whales2human/pull/541). No discovery changed. [T-541](theories/current/companion-links.md) reproduces the single-recorder association at #539 and finds seven cross-date pairings in its separate movement check. A recording-scoped check changed three contexts but preserved the paired sets. W02 concerns the caller and is unchanged.*

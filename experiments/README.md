@@ -12697,6 +12697,18 @@ credits, two scored trials with 8.5775 ms mean saving. The checker
 prints 53.2167, 44.6392 and 52.9442 ms for repetition, actual cue and
 swapped cue. The post hoc B-only comparison gives 44.5167 ms.
 
+## T-1160 Opening distributions
+
+[Report](../theories/current/tempo-distribution.md) · [Plan](tempo-distribution-plan.md) · [Date summaries](tempo-distribution.csv) · [Script](tempo-distribution.py)
+
+From the root with Python 3.11+ and the standard library, run
+
+```sh
+python3 -I experiments/tempo-distribution.py
+```
+
+On 880 next openings, switching beat Gaussian drift by 1.408 bits and heavy-tailed drift by 0.216. Copying had lower absolute log error than the switching mean. This checks date arithmetic from [Diamant et al. (2026), S82R](../SOURCES.md#s82r-recording-identifiers) and [Sharma et al. (2024), S01](../SOURCES.md#s01-dominica-dialogues). The original fits and auxiliary checks are described in the report. No external files are required for this summary check.
+
 ## T-540 Next opening order
 
 [Question and results](../theories/current/coda-order.md) · [Replay plan](coda-order-plan.md) · [Python code](coda_order.py)
