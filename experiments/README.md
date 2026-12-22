@@ -32296,3 +32296,17 @@ also print a scouting reading that screens only the latest opening: 850
 forecasts, G −0.73105% by default and −0.75071% with `--half 25`. Every
 reading fails. Each run takes under a minute. There are
 no manual steps.
+
+## Clicks heard before joining
+
+[Report](../theories/current/clicks-heard.md) · [Plan](clicks-heard/PLAN.md). Get `retag.csv` from [S19A](../SOURCES.md#s19a-retagged-deployment) and keep it outside the checkout. The scorer checks its SHA-256. Python 3.12 standard library only, plus gawk for the recount.
+
+```sh
+python3 -I experiments/clicks-heard/clicks_heard.py "$D/retag.csv" --frame
+python3 -I experiments/clicks-heard/clicks_heard.py "$D/retag.csv" --score > "$D/score.txt"
+for m in seeds rule clusters state callers far reference; do python3 -I experiments/clicks-heard/challenge.py "$D/retag.csv" $m; done
+tail -1 "$D/score.txt" > "$D/locators.txt"
+gawk -v FPAT='[^,]*|"[^"]*"' -f experiments/clicks-heard/recount.awk "$D/locators.txt" "$D/retag.csv"
+```
+
+Expect 121 blind and 131 informed cases, `PRIMARY informed-blind +0.086 [-0.041, +0.149] p 0.0130 without 2015-03-02 +0.047 -> FAILED`, and a recount of `blind 9/121 informed 17/131 difference +0.086` with no dose mismatches. `seeds` shows why the report does not adopt the printed verdict. The recount rebuilds arrivals, B's previous coda, types and the weighted difference from the raw table. It takes the case list from the scorer, so it does not check eligibility. `--power` repeats the planted outcomes in about 30 s.

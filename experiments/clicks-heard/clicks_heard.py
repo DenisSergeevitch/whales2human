@@ -76,7 +76,7 @@ def frame(recs, margin=0.1, label="type", window=2.0):
                 drop["cue equals own previous type"] += 1
                 continue
             k = sum(x <= t - margin for x in a["c"])
-            joins.append(dict(a=a, b=b, tag=b["tag"], date=b["date"], rec=key, X=a[label], P=p[label],
+            joins.append(dict(a=a, b=b, p=p, tag=b["tag"], date=b["date"], rec=key, X=a[label], P=p[label],
                               k=k, full=k == len(a["c"]), y=int(b[label] == a[label]),
                               arm=0 if k <= 1 else 1 if k >= 3 else None,
                               s=(b["tag"], a[label], p[label])))
