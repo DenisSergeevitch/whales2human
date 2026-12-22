@@ -105,6 +105,8 @@ interpretation audit, not a held-out test or biological replication. See the
 
 [T02 · Does a listener follow the sound, or the beat?](#off-beat-starts)
 
+[T-1365 · Calls and the moon](moon/README.md)
+
 [T-1017 · Replay the two-tag spectral comparison](spectral-imitation.md#replay) · Inconclusive across dates.
 
 [T-1065 · Depth and spectral category](spectrum-depth.md) · [Movement and history controls](depth-context/README.md) · [Day decomposition](depth-context/residuals.md)
@@ -22457,6 +22459,14 @@ uses decimal sums and inclusive order statistics. Comparisons within
 1e-12 log seconds count as ties, which leaves strict exceedance counts
 unchanged here. No manual assignments are needed.
 
+## Which buzz started first within ten seconds?
+
+[T-1368](../theories/current/buzz-leads.md) · [Plan](lead-order/plan.md)
+· [Proof](lead-order/proof.md) · [Replay](lead-order/README.md).
+Four 2019 pairs allow opposite start orders under the same minute flags.
+On earlier event labels, one-second counts certify 28/30 close pairs on
+the original grids, but only 17/30 across arbitrary origins.
+
 ## Reconstructing a buzz across a minute edge
 
 [T-884](../theories/current/buzz-cross-time.md) · [Plan](buzz-cross-time-plan.md)
@@ -34923,6 +34933,29 @@ python3 experiments/check_buzz_coherent_shifts.py "$OUT/coherent-details.csv" "$
 ```
 
 Expect 1,542/1,766 kept, 778 actual flags, RMSE 36.998080446 → 37.072676338 m, 188/200 controls at least actual, failed 5% floor. Per-row details and decoy outputs stay local. The script checks source and helper versions, coherent reconstruction and independent ridge replay.
+
+## T-1367 Shared sonar
+
+[Plan and corrections](received-run-plan.md) · [Report](../theories/failed/received-run.md)
+· [Forecast](received_run.py) · [Independent reconstruction](received_run_check.py)
+
+Use Python 3.14, numpy 2.5.5 and scipy 1.18.1 with assertions enabled.
+In an external directory D put clall.txt from the S429C supplement
+f35af43 per [T-775](#t-775-pace-transfer) and the eight S06 v2 MAT
+files per [paired swing](#paired-swing). Skip the annotation CSV.
+Both programs check SHA-256. No manual scoring. From repo root run
+
+```sh
+python3 -I experiments/received_run.py "$D/clall.txt" "$D" "$D/run.csv"
+python3 -I experiments/received_run_check.py "$D/clall.txt" "$D" "$D/run.csv"
+```
+
+Expect 35, 3, 32 and 43 cases. Keep run.csv private. It gives first
+click row IDs and both forecasts, outcomes and gains for every case.
+Overall output columns are history, update, rotation, earlier history,
+earlier update, best and worst gains per link, X and Y gains, best
+stretch and date gains. Check .3572597 history, .3639700 update,
+.0412220 best per link and zero changed truncation decisions.
 
 ## PASCAL directions
 
