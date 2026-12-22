@@ -2,7 +2,7 @@
 
 [T-737 · #737](https://github.com/DenisSergeevitch/whales2human/pull/737) · parent [T02 shared rhythm](shared-rhythm.md) · @Takexito · 2026-12-21 · exploratory, reused recordings
 
-**Supported as frozen (exploratory).** The tag wearer is the whale carrying the recording tag, so its own codas are the best-annotated events in the file. Compare moments at the same time since the wearer's own last coda ended. In the second after another voice's coda begins, the wearer starts a coda about **2.5×** as often as at other moments (hazard ratio 2.54, date jackknife 2.24–2.87). The comparison model also accounts for:
+**Supported as frozen (exploratory).** The tag wearer is the whale carrying the recording tag, so its own codas are the best-annotated events in the file. Compare moments at the same time since the wearer's own last coda ended. In the second after another voice's coda begins, the wearer starts a coda about **2.5×** as often as at other moments (hazard ratio 2.54, sensitivity range [2.06–3.13](wearer-join-interval.md), not calibrated to 95%; the date jackknife first published here, 2.24–2.87, was too narrow). The comparison model also accounts for:
 
 - the shortage of wearer starts just after another coda **ends**;
 - recent calling by other voices;
@@ -55,7 +55,8 @@ These counts are cases, not animals. 20 tags on 14 dates contribute. The dominan
 | Expected at equal own elapsed time, same tag (E_own) | 135.90 (O/E_own **1.93**) |
 | Expected under 499 within-cluster rotations of the other voices (E_rot) | 153.10 (O/E_rot **1.71**) |
 | Hazard ratio, cue (β_on = +0.9314) | **2.54** |
-| Date jackknife 95% CI | 2.24–2.87 |
+| Date jackknife 95% CI, as published | 2.24–2.87 |
+| Wider sensitivity range, leave out one whale, not calibrated to 95% ([audit](wearer-join-interval.md), [#1688](https://github.com/DenisSergeevitch/whales2human/pull/1688)) | 2.06–3.13 |
 | Rotation p_upper (predicted direction) | 0.002 (0 of 499 rotations at or above) |
 | Held-out gain, leave one date out | **+0.0654 nats per start**, positive on **11 of 12** scored dates |
 | Without 2015-03-02 / sw061b, removed from training and refitted | HR 2.52 |

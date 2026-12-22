@@ -1,0 +1,53 @@
+gate PASS: 959 starts, published and replacement range as recorded
+
+Real data
+  groups: date 14, wearer 15, tag 20, connected 9
+  published       2.2446 to 2.8699
+  date, t         2.2166 to 2.9062
+  wearer, t       2.0560 to 3.1332
+  connected, t    2.0425 to 3.1539
+  two-way, t      2.0529 to 3.1380
+  widest of four  2.0560 to 3.1332
+  without 2015-03-02: 581 starts, HR 2.5249, connected groups 8, largest 303 starts
+    wearer, t       1.4362 to 4.4390
+    connected, t    1.2686 to 5.0254
+    two-way, t      1.4293 to 4.4604
+
+Who is who
+  tags with more than one wearer in the starts: none
+  unnamed wearer merged with each of 14 others, widest wearer, t: 2.0365 to 3.1632 (with 5759)
+  unnamed wearer merged with each of 14 others, widest connected, t: 2.0182 to 3.1920 (with 5979)
+
+Coverage of 0.931412, 1000 studies per world
+  alike: 95% of studies miss by at most 2.417 wearer errors, all by at most 5.73
+    published       91.2% (89.3 to 92.8)
+    date, t         92.8% (91.0 to 94.2)
+    wearer, t       92.5% (90.7 to 94.0)
+    connected, t    92.5% (90.7 to 94.0)
+    two-way, t      94.7% (93.1 to 95.9)
+    widest of four  97.5% (96.3 to 98.3)
+  dates: 95% of studies miss by at most 2.813 wearer errors, all by at most 8.98
+    published       87.1% (84.9 to 89.0)
+    date, t         89.4% (87.3 to 91.2)
+    wearer, t       88.4% (86.3 to 90.2)
+    connected, t    89.6% (87.6 to 91.3)
+    two-way, t      90.7% (88.7 to 92.3)
+    widest of four  91.2% (89.3 to 92.8)
+  wearers: 95% of studies miss by at most 2.893 wearer errors, all by at most 10.60
+    published       85.4% (83.1 to 87.5)
+    date, t         88.4% (86.3 to 90.2)
+    wearer, t       89.0% (86.9 to 90.8)
+    connected, t    89.4% (87.3 to 91.2)
+    two-way, t      90.1% (88.1 to 91.8)
+    widest of four  90.6% (88.6 to 92.3)
+  both: 95% of studies miss by at most 3.231 wearer errors, all by at most 8.66
+    published       83.7% (81.3 to 85.9)
+    date, t         86.7% (84.5 to 88.7)
+    wearer, t       86.8% (84.6 to 88.8)
+    connected, t    87.1% (84.9 to 89.0)
+    two-way, t      88.6% (86.5 to 90.4)
+    widest of four  88.9% (86.8 to 90.7)
+
+LABEL of the replacement range: SENSITIVITY RANGE, NOT CALIBRATED
+range that catches the truth in 95% of the worst world: 1.8481 to 3.4858 (3.231 wearer errors)
+lowest lower end 1.8481: direction STANDS; no effect lies 9.5 wearer errors away

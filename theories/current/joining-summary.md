@@ -12,7 +12,7 @@ How often a whale starts a coda in the second after another whale's coda begins,
 
 | | Tags 2014–2016 ([S19A](../../SOURCES.md#s19a-retagged-deployment)) | Tags 2018 ([S04](../../SOURCES.md#s04-may-recordings), two days) | Remote 2022–23 ([S62R](../../SOURCES.md#s62r-remote-codas)) |
 | --- | ---: | ---: | ---: |
-| **The wearer joins others** | **2.54 (2.24–2.87)** | **2.10 (1.51–2.89)** | |
+| **The wearer joins others** | **2.54 (2.06–3.13)**, a [sensitivity range](wearer-join-interval.md) and not a calibrated 95% one; first given as 2.24–2.87 | **2.10 (1.51–2.89)** | |
 | The same, only codas measured as another whale's | 2.12 (1.54–2.93) | 1.08 (0.46–2.17), 6 starts | |
 | Everybody told apart by pulse interval alone | 1.43 (0.88–2.32) | | 1.11 (0.69–1.76) |
 | Others join the wearer | 1.92 (1.03–3.60) | 1.40 over both days (1.65 and 0.76) | |

@@ -61,6 +61,8 @@ Stays whose beginning is not on record are left out, as planned. With them there
 - Touch, sight, faint sounds and single clicks are not covered.
 - A second program sharing no code finds the same 10 and 15 stays and the same 0, 10 and 9.
 
+**Followed up in [#1710](https://github.com/DenisSergeevitch/whales2human/pull/1710).** The count of codas in whole rests, 8 of 10 together and 2 of 15 apart, was [tested over equal time](calling-together.md): +.23, p .19. Longer joint rests can explain much of it. A coda while coming up did not forecast it either, p .30.
+
 ## What would settle it
 
 Freeze two predictions for new tag pairs: no coda in the last two minutes before leaving together, and a coda within two minutes after, more often than when they leave apart.

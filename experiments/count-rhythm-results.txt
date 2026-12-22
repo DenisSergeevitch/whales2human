@@ -1,0 +1,110 @@
+PRIMARY last gap, fives against sixes: 62 encounters, link +0.616 (+0.40 to +0.77), p 0.00010
+  clans left in: +0.872
+  FP    15 encounters +0.66   spread of fives 0.373, sixes 0.240
+  PO     7 encounters +0.85   spread of fives 0.056, sixes 0.037
+  REG   19 encounters +0.20   spread of fives 0.055, sixes 0.133
+  RI     8 encounters +0.70   spread of fives 0.478, sixes 0.327
+  SH    10 encounters +0.60   spread of fives 0.387, sixes 0.228
+  SI     3 encounters +0.92   spread of fives 0.051, sixes 0.047
+
+without one encounter: lowest link +0.567 (without FP 2014-01-18), highest p 0.0008
+without FP    +0.593, p 0.0040
+without PO    +0.616, p 0.0001
+without REG   +0.658, p 0.0001
+without RI    +0.575, p 0.0004
+without SH    +0.626, p 0.0003
+without SI    +0.616, p 0.0001
+
+shuffled inside clan and place: 41 encounters, +0.656, p 0.0415
+dates up to 30 days apart joined: 45 encounters, +0.480, p 0.0053
+tempo of both counts taken off: +0.616, p 0.0001
+
+against worlds with no link and wrong click counts (4,999 each)
+  5% first click missed  mean link +0.04, p 0.0004
+  5% last click missed   mean link +0.06, p 0.0002
+  5% inner click missed  mean link +0.05, p 0.0004
+  5% extra click         mean link +0.09, p 0.0004
+  10% first click missed  mean link +0.09, p 0.0002
+  10% last click missed   mean link +0.10, p 0.0002
+  10% inner click missed  mean link +0.10, p 0.0002
+  10% extra click         mean link +0.17, p 0.0016
+  20% first click missed  mean link +0.16, p 0.0020
+  20% last click missed   mean link +0.18, p 0.0010
+  20% inner click missed  mean link +0.18, p 0.0024
+  20% extra click         mean link +0.29, p 0.0112
+
+READING: shared rhythm beyond clan
+
+SECONDARY, no part in the reading
+  first gap: +0.668, p 0.0001
+  unevenness: +0.585, p 0.0001
+  tempo, known to be shared: +0.832, p 0.0001
+  last gap of fives against first gap of sixes: -0.521, p 0.0015
+  last gap, 4 against 5: 46 encounters, +0.497, p 0.0050
+  last gap, 6 against 7: 44 encounters, +0.376, p 0.0607
+  last gap, 7 against 8: 31 encounters, +0.831, p 0.0007
+  last gap, 5 against 7: 44 encounters, +0.642, p 0.0064
+
+encounters: clan, place, first date, fives, sixes, mean last-gap ratio of each
+  FP   GAL  1989-04-20    37  173  2.36  1.58
+  FP   GAL  1991-04-13    17   29  5.45  2.90
+  FP   CHL_N1993-03-28    35   41  3.49  2.99
+  FP   PER  1993-04-13   144   83  3.19  2.33
+  FP   CHL_N2000-07-02    11   37  3.00  2.74
+  FP   CHL_N2000-07-06    14   51  2.12  2.67
+  FP   CHL_N2000-11-28    11   25  2.89  3.50
+  FP   PNG  2001-05-20    18   10  2.00  1.83
+  FP   TON  2003-07-01    86  141  2.70  2.65
+  FP   TON  2003-07-29    35   60  2.53  2.57
+  FP   TON  2003-08-23    11   13  2.90  2.46
+  FP   MNP  2007-02-09    19   12  2.20  2.08
+  FP   GAL  2013-04-10    10   15  2.38  2.90
+  FP   GAL  2014-01-18    14   13  0.92  1.54
+  FP   GAL  2014-03-21    11   10  2.49  2.01
+  PO   GAL  1985-04-19   127   88  1.71  1.80
+  PO   GAL  1987-04-16   219  190  1.60  1.70
+  PO   GAL  1987-04-28    22   31  1.52  1.68
+  PO   GAL  1987-06-03    84   57  1.69  1.82
+  PO   GAL  1987-06-17    10   10  1.75  1.78
+  PO   GAL  1989-04-17    39   16  1.80  1.84
+  PO   ECU  1993-04-26    96   56  1.70  1.72
+  REG  GAL  1985-02-23    36   16  1.01  1.14
+  REG  GAL  1985-03-08    46   30  0.98  1.10
+  REG  GAL  1985-03-21    85   27  0.98  1.11
+  REG  GAL  1985-03-29    68   46  1.01  1.01
+  REG  GAL  1985-04-12    67   33  1.07  1.07
+  REG  GAL  1987-01-06   133   53  0.96  1.04
+  REG  GAL  1987-02-07    25   11  0.99  1.01
+  REG  GAL  1987-02-11    44   29  0.98  1.04
+  REG  GAL  1987-03-22    24   14  1.11  1.04
+  REG  GAL  1987-05-12    27   21  0.97  1.02
+  REG  GAL  1989-04-27   239  102  1.01  1.07
+  REG  GAL  1991-04-05    85   38  0.99  1.01
+  REG  GAL  1995-04-27    47   37  0.97  0.99
+  REG  GAL  1995-05-28    87   80  1.01  1.00
+  REG  CHL_N2000-04-09  2385   69  0.98  1.25
+  REG  CHL_N2000-07-21   642   18  0.98  1.24
+  REG  CHL_N2000-11-07    25   21  1.19  1.08
+  REG  PNG  2001-05-04   133   18  0.96  0.65
+  REG  TON  2003-08-09    50  189  0.97  0.93
+  RI   GAL  1987-05-30    15   10  1.75  1.80
+  RI   ECU  1991-01-30    30   42  1.78  1.34
+  RI   SOC  1999-10-23    49   38  1.82  1.70
+  RI   NRU  2001-02-09    13   22  1.58  2.79
+  RI   TON  2003-09-02    32   14  1.24  1.83
+  RI   JPN_Ku2007-05-04    41   16  3.82  3.29
+  RI   JPN_Ku2007-05-07    21   10  4.94  3.17
+  RI   JPN_Ku2007-05-24    45   41  2.90  2.45
+  SH   GAL  1987-04-26    17   11  1.56  2.13
+  SH   EAS  1993-02-04    13   42  1.51  1.96
+  SH   CHL_N2000-08-24    34   18  2.13  1.41
+  SH   CHL_N2000-10-03    32   22  1.52  1.94
+  SH   TON  2003-09-03    47   28  1.31  1.29
+  SH   JPN_Og2007-10-11    37   22  1.16  1.29
+  SH   JPN_Og2008-09-20    18   16  1.45  1.82
+  SH   GAL  2013-04-09    32   17  3.23  1.90
+  SH   MID  2013-05-22    15   21  2.78  2.18
+  SH   GAL  2014-05-11   108   64  0.91  1.22
+  SI   ECU  1991-02-22    14   13  1.21  1.30
+  SI   GAL  1999-03-10    13   15  1.32  1.43
+  SI   GAL  1999-03-13    78  123  1.33  1.39
