@@ -41,7 +41,7 @@ class Train(NamedTuple):
         return self._replace(times=tuple(x-z for x,z in zip(self.times, offsets, strict=True)))
 
 
-def load(root, key):
+def load(root, key, all_tags=False):
     path = root/key
     if not __debug__ or path.is_symlink() or path.stat().st_size>5_000_000:
         raise ValueError('Check versions and flags')
@@ -51,9 +51,11 @@ def load(root, key):
     rows = DictReader(StringIO(data.decode('utf-8-sig'), newline=''), strict=True)
     for i, r in enumerate(rows, 2):
         tag = r['REC'][:6] if key==S01 else r['Tag']
-        if key==S01 and tag not in ('sw091a', 'sw091b'):
+        if key==S01 and not all_tags and tag not in ('sw091a', 'sw091b'):
             continue
-        year = r['Date'][-4:] if key==S19 else '2015'
+        year = r['Date'][-4:] if key==S19 else (
+            '2014' if tag[2:5] in {'106','114','119'} else
+            '2016' if tag[2:5] in {'115','133','134'} else '2015')
         day = datetime.strptime(year+tag[2:5], '%Y%j').date().isoformat()
         n = int(r['nClicks'])
         limit = 41 if key==S19 else 29
@@ -86,8 +88,11 @@ def links(a,b,s01=False):
                 pairs.append((x,y))
     if s01:
         offsets = Counter(round((y.times[0]-x.times[0])/1000) for x,y in pairs)
+        if not offsets:
+            return []
         (center,n), = offsets.most_common(1)
-        assert n>=5
+        if n<5:
+            return []
         pairs = [(x,y) for x,y in pairs if abs(y.times[0]-x.times[0]-center*1000)<=1500]
     deg = Counter(t.i for pair in pairs for t in pair)
     return [(x,y) for x,y in pairs if deg[x.i]==deg[y.i]==1]

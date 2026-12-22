@@ -11,7 +11,7 @@ from types import SimpleNamespace
 
 def reader():
     p = Path(__file__).with_name('braided_retiming.py')
-    pin = 'ab3ac4658707bc964e112744dc9146f3e00302c4162f0e0d9629277eac66ddd6'
+    pin = 'ab00fca7d043d205b66aa80980b2e88f59bf37bdfb0ab06d3451bacd4db033dd'
     if not __debug__ or p.is_symlink() or sha256(p.read_bytes()).hexdigest()!=pin:
         raise ValueError('Check reader')
     return SimpleNamespace(**runpy.run_path(str(p)))
