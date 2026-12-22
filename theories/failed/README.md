@@ -53,6 +53,7 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 | [T02 · Opening mismatch](mismatch-risk.md) | Third-click risk error rose from .060890 to .062086 over seven dates. | [Later dates](mismatch-risk.md#false-alarms-on-other-dates) gave 28 false alarms vs 27 expected. [Whole histories](history-warning.md) gave 15/54 vs 38/139 departures. Seek localized bouts with varied openings. |
 | [T02 · Wait until regular is impossible](regular-deadline.md) | The 200 ms wait fails only if W03’s caller assignments and direct paths hold. Both misses have unresolved callers. | The distinct pair fits. Test shorter expectations. |
 | [T-1156 · Faster endings predict earlier vertical travel](early-travel.md) | Equal travel beat the cue across three earlier dates. | Check timing on new synchronized pairs. |
+| [T-1163 · Larger calf roll after a buzz](calf-bank.md) | Error rose 1.67° on five matches, as at decoys. | Verify direct arrivals and motion clocks. |
 | [T02 · Replacing marked openings with pauses](burst-timing.md) | On May 20 four openings in one clip moved the gain outside the agreement margin. | On seven later dates the recent flag is recoverable from the same annotated clicks. |
 | [T02 · Complementary rhythms](complementary.md) | Fewer gaps filled than shifted, less regular pooled clicks and no gain forecasting a pause at click three. | Check localized pairs at matched activity. |
 | [T-1144 · Staying away from an earlier stroke count](stroke-break.md) | Buzz update lost on three of four pairs. | Verify pre-cue pace and arrivals. |
@@ -810,6 +811,7 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 | [T-784 Depth surprise](depth-surprise.md) | Faster search clicks improved depth miss forecasts slightly on three dates but raised mean error and lost when the recipient kept a steady pace. | Independently time arrivals with pressure through detection gaps. |
 | [T-792 Depth peer](depth-peer.md) | Inconclusive. Measured clocks support 28 of the required 50 blocks and no four-tag comparison. | Test independent groups with measured distances. |
 | [T-799 Marked gaps](marked-break.md) | A widening maximum gap raised Brier loss on six of eight dates for a long interval on the other tag. | Check missed detections against continuous audio. |
+| [T-825 Hidden returns](hidden-return.md) | A full-rate detector recovered just five of 197 Hawaiian reference returns. Both timing forecasts hit the same two candidates. | Validate the peak threshold and lag checks on separate reference arrivals. |
 | [T-118 · Birth coda specificity](birth-coda-specificity.md) | 0 of 40 coda rules passed the delivery specificity screen (5,727 S05 calls, 625 in delivery vs 2,746 deduplicated S01 calls). Best supported rule (W03 split five: 177/625) flagged 10.06% of routine S01 calls per date (modeled PPV 2.77% at 1% prevalence); long and slow calls flagged 55.55% (203/212 delivery hits from file 278). | Preserve the clock-sensitivity bounds and test caller-resolved support/approach cues with verified behavioral labels across independent encounters. [#118](https://github.com/DenisSergeevitch/whales2human/pull/118) · @crimeacs |
 | [T02 · Irregular clicks warn of a missed arrival](pulse-risk.md) | Opposite slope and higher error on 919 forecasts in one encounter. | Count empty windows and check independent source coverage. |
 | [T-312 Zero pauses](zero-pause.md) | A peak rate changes raised Brier loss on both dates. | Verify search onset from pulses independently of pause labels. |
@@ -820,5 +822,7 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 | [T-566 · Two-way turns](gap-sweep.md) | The gap adjustment raised error on all four dates. | Verify reception on new tags. |
 | [T-568 · Uneven search clicks](search-jitter.md) | Error increased on three of four dates | Verify separate sources and record through pauses |
 | [T-687 · Faster search clicks predict more activity in another whale](search-effort.md) | The March 2 loss outweighed three small gains on both clock readings. B’s own history scored best overall. | Check response sensitivity and clock alignment before interpreting small gains. |
+| [T02 · First-gap change magnitude](gap-size.md) | 42.53 vs 40.46 ms on seven dates | Test localized pairs and verified arrivals. |
+| [T02 · Gap-size checks](gap-size-checks.md) | Both checks missed the margin | Keep 2016 separate. |
 
 [Live questions](../current/) · [Experiment log](../../LOG.md) · [Source credits](../../SOURCES.md)
