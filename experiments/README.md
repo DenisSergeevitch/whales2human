@@ -38545,3 +38545,36 @@ and far only. Surrogate 0 and 1 use the primary and stricter screens.
 The three final summary values for exclusions are minimum, median
 and maximum across 99 draws (strict 54, 67, 77).
 
+## T-799 Marked gaps
+
+[Plan](marked-break-plan.md) · [Report](../theories/failed/marked-break.md)
+
+Save clall.txt unchanged outside the repository from the first
+clall.txt reference in the linked [S429C supplement](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales).
+Use Python 3.14 in a fresh environment. No notebook or manual labels.
+
+```sh
+python -m pip install numpy==2.5.5
+python -I experiments/marked_break.py "$D/clall.txt" --details
+```
+
+D is the external input directory. SHA-256 checked on read. Expect
+209 of 3,092 long intervals and Brier scores .060700, .060786,
+.060876 (history, recent, stale). The six-mark check gives 188 of
+2,991. The post hoc clock refit gives 142/2,288 and losses
+.059516, .059642 and .059701. Direction lines give count and events. Case lines list day,
+A/B order, block start on the alphabetical first tag clock in seconds,
+last history row IDs on A and B, target count and maximum gap, recent
+and stale changes in seconds, raw history estimate and three clipped
+predictions. Omit --details to suppress these lines.
+
+## Slow landmark
+
+[Plan](slow-landmark-plan.md) · [T-1634 · Slow departures at 30 m](../theories/current/slow-landmark.md) · Python 3.14.8, NumPy 2.5.5 and SciPy 1.18.1.
+
+```sh
+python -I experiments/slow_landmark.py ..
+python -I experiments/slow_landmark_check.py ..
+```
+
+Returns were 1/3 with a nonfocal coda by 30 m and 5/9 without, compared with 1/6 and 5/6 using the longer window. An independent connected-component extraction of excursions recovered 1/3 and 5/9 and the disjoint tag sets.

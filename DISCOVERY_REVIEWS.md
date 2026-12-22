@@ -2528,3 +2528,6 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-21 in [#792](https://github.com/DenisSergeevitch/whales2human/pull/792). No discovery changed. [T-792 Depth peer](theories/failed/depth-peer.md) is inconclusive after the March clock correction. Only 28 blocks remain, below 50.*
 
+*Reviewed 2026-12-21 in [#799](https://github.com/DenisSergeevitch/whales2human/pull/799). No discovery changed. [T-799 Marked gaps](theories/failed/marked-break.md) found no consistent warning of a long interval on the other tag.*
+
+*Reviewed 2026-12-22 by @vezmenov in [#1634](https://github.com/DenisSergeevitch/whales2human/pull/1634).* No discovery changed. [T-1634 · Slow departures at 30 m](theories/current/slow-landmark.md) · Every early mark came from one tag. No tag supplied both exposure groups at 30 m.
