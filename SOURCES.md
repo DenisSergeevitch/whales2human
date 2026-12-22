@@ -1406,6 +1406,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-20 | @TeaOwl [#175](https://github.com/DenisSergeevitch/whales2human/pull/175) | [T-175](theories/current/paired-lull.md) | Reuse [S160W](#s160w-norway-2019-paired-tags) from [#160](https://github.com/DenisSergeevitch/whales2human/pull/160) and [#170](https://github.com/DenisSergeevitch/whales2human/pull/170). Predict two-minute gaps after marked starts. Rotate flags and refit after deleting time blocks. |
 | 2026-12-20 | @TeaOwl [#181](https://github.com/DenisSergeevitch/whales2human/pull/181) | [T-181](theories/current/buzz-bin.md) | Reuse [S23](#s23-norway-sonar-states) flags and depths and [S95T](#s95t-norway-deployment-clocks) relative offsets from [#95](https://github.com/DenisSergeevitch/whales2human/pull/95). Compare [S101B](#s101b-buzz-tables) starts and durations from [#123](https://github.com/DenisSergeevitch/whales2human/pull/123). Transfer from [S160W](#s160w-norway-2019-paired-tags) histories in [#175](https://github.com/DenisSergeevitch/whales2human/pull/175). |
 | 2026-12-20 | @TeaOwl [#181](https://github.com/DenisSergeevitch/whales2human/pull/181) | [T-181 correction](theories/current/buzz-bin.md#why-can-start-records-disagree) | Reuse [S23](#s23-norway-sonar-states) minute flags and [S101B](#s101b-buzz-tables) starts, durations and rate bins across all 12 shared tags. Check internal fast runs in carry-only minutes. |
+| 2026-12-20 | @Waland2 · [#289](https://github.com/DenisSergeevitch/whales2human/pull/289) | [T-289](theories/current/calf-ascent.md) | Extend [S-T18](#s-t18-tag-wearers) from [#162](https://github.com/DenisSergeevitch/whales2human/pull/162) to pulse spacing, arrival angles, levels and calf dive plots. Reuse [S06](#s06-depth-and-posture) v2 for tag identification, pressure and pitch, and [S289C](#s289c-jonah-clock) for J's clock. |
 | 2026-12-20 | @vezmenov · [PR #220](https://github.com/DenisSergeevitch/whales2human/pull/220) | [T02](theories/current/short-echo.md) | [S220C](#s220c-ceti-example), [S120](#s120-dominica-pulse-intervals), [S62R](#s62r-remote-codas) · Match S220C against all 276 S120 CETI22/23 names and check 33 [#62](https://github.com/DenisSergeevitch/whales2human/pull/62) WAVs. Test separated delays and planted pulses. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
@@ -1606,6 +1607,14 @@ The [T-208 run](theories/current/own-tag-reply.md) checks the SHA-256 of 17 file
 [T-891](theories/current/injected-response.md) reads the seven primary W02 development files (106a, 114b, 119a, 061b, 078a, 085a, 090a) through the unchanged #13 and #18 readers and adds synthetic turns and activity changes in memory to calibrate three listener designs. No new files.
 
 [T-58](theories/current/spectral-entry.md) uses pressure and pitch at 10 Hz for seven W02 development tags and `sw16_103aprh10.mat` from the same v2 archive, SHA-256 `5a6a8e10032a2e332dacbd10a29df5ffca0023308f6287500fb1381a1717171d`. We computed levels and two-second changes, aligned by file time.
+
+[T-289](theories/current/calf-ascent.md) uses the same v2 release.
+Read pressure at 10 Hz on 115a and 115b to identify the April 2016
+calf profile and check time origins. Use 115a pressure and pitch around
+the four warnings and 12.5 Hz pressure on 133b for the May calf.
+[Original names, hashes and ZIP ranges](experiments/calf_inputs.py).
+These are the same deployments as the [S-T18](#s-t18-tag-wearers)
+profiles. Only code and derived results are included.
 
 [T-291](theories/failed/calf-sonar.md) reuses the same v2 archive.
 Check `p` and `fs` for the two presumed calf profiles on 24 April and
@@ -2672,6 +2681,15 @@ Original terms above apply. No figure, annotations or sensor samples
 included. Credit @antonakulov for the 133a warning and 133b rate check
 in [#295](https://github.com/DenisSergeevitch/whales2human/pull/295).
 
+[T-289](theories/current/calf-ascent.md) uses the same [author-hosted article](https://marinebioacoustics.wordpress.com/wp-content/uploads/2018/09/tonnesen-et-al-2018.pdf),
+SHA-256 `01387e071c0ba05f8888f8b0b9d69d581d850291fb56a184e8ef9ebfa49ea0cf`.
+Credit the field team and Dominica Sperm Whale Project for the tags and
+life stages, Tønnesen and colleagues for detection, review and source
+assessment. Read Table 1, methods and results, digitize the depth traces
+and acoustic overlays in Fig. 1a–c and measure pulse intervals, angles,
+levels and depths in Fig. 3. Calves R, A and J on 22 March 2015,
+24 April 2016 and 12 May 2016. No article, figures or series redistributed.
+
 ## S-Schulz-2008
 
 Tyler M. Schulz, Hal Whitehead, Shane Gero and Luke Rendell.
@@ -2694,6 +2712,14 @@ sensor for the [clock audit](experiments/young_clock.py) is also in
 [#79](https://github.com/DenisSergeevitch/whales2human/pull/79).
 [Download pins](experiments/young_inputs.py). No figures, curves or
 source tables redistributed.
+
+## S289C Jonah clock
+
+@Waland2 with OpenAI Codex, [T-238, young recipients](https://github.com/Waland2/whales2human/blob/ffa44e9386b1e2fa47da3e263b9d9baeb25caec7/theories/failed/young-depth.md)
+(2026), [#238](https://github.com/DenisSergeevitch/whales2human/pull/238).
+Reuse the reported 2342.5 s origin on sw16_133b for the Fig. 1a check
+only. Original project work under MIT. External data retain their own
+terms. No PR code or coda marks used.
 
 ## S-B25 Dialogue locators
 
