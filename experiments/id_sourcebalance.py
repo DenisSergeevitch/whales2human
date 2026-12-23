@@ -135,4 +135,3 @@ for cutoff in [128,16]:
                         z[prefix+k] = sum(r[k] for r in part)
                 stats.append(z)
 write('summary',stats)
-

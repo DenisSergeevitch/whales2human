@@ -2,7 +2,7 @@
 
 [Plan](id-sourcebalance-plan.md) · [Sessions](id-sourcebalance-sessions.csv) · [Paired totals](id-sourcebalance-summary.csv)
 
-Reproduce sourceverify beca70c56 with exactly the same earlier-day references, fixed 0.10 ms radius and optional day-end photo intersection. Keep both 12 original 128+ sessions and the broader 19 with at least 16 IPIs. No parameter was adjusted. Unlike #1057 this changes the contribution of individual codas under actual historical rosters.
+Reproduce [the historical comparison](id-sourceverify.md) with exactly the same earlier-day references, fixed 0.10 ms radius and optional day-end photo intersection. Keep both 12 original 128+ sessions and the broader 19 with at least 16 IPIs. No parameter was adjusted. Unlike #1057 this changes the contribution of individual codas under actual historical rosters.
 
 The original 16 measurements come from two to six codas, up to nine values from one coda. Taking a median of within-coda medians on those same samples changes 15 of 19 query medians. Taking at most four IPIs from each successive nonoverlapping coda changes ten of 19. It uses four to six codas. The largest movements are 0.0160 and 0.0167 ms respectively. **Neither changes any list** on either gallery. No coda needed skipping for temporal overlap among complete batches. Nonoverlap is defined by annotated bounds and does not guarantee independent sources.
 
@@ -27,9 +27,9 @@ Repeated measurements on the same deployments are dependent. Changes identify se
 
 ## Replay
 
-As in sourceverify, Python 3.11 and openpyxl 3.1.5 with #1441 data and S1663B photos in D. The two derived session tables are hash checked. The CSV shift is in milliseconds relative to the original first 16. The summary compares supported batches to original decisions on the same deployments.
+As in sourceverify, Python 3.11 and openpyxl 3.1.5 with #1441 data and S1663B photos in ../inputs. The two derived session tables are hash checked. The CSV shift is in milliseconds relative to the original first 16. The summary compares supported batches to original decisions on the same deployments.
 
 ```
-python -IB experiments/id_sourcebalance.py D ../research-id-sourceledger/experiments/id-sourceledger-sessions.csv ../research-id-sourceverify/experiments/id-sourceverify-sessions.csv
+python -IB experiments/id_sourcebalance.py ../inputs experiments/id-sourceledger-sessions.csv experiments/id-sourceverify-sessions.csv
 git diff --exit-code -- 'experiments/id-sourcebalance-*.csv'
 ```

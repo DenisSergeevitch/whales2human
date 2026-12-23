@@ -29,9 +29,9 @@ A singleton is a review suggestion. Deployment labels and photographs are not in
 
 ## Replay
 
-Python 3.11 and openpyxl 3.1.5. Use #1441 input paths under D plus S1663B photos at D/independentset/photo.xlsx and sourceledger 8bdc76125. Checks reproduce the retrospective support and inclusion counts before the historical replay.
+Python 3.11 and openpyxl 3.1.5. Use #1441 input paths under ../inputs plus S1663B photos at ../inputs/independentset/photo.xlsx and [the deployment ledger](id-sourceledger.md). Checks reproduce the retrospective support and inclusion counts before the historical replay.
 
 ```
-python -IB experiments/id_sourceverify.py D ../research-id-sourceledger/experiments/id-sourceledger-sessions.csv | cmp - experiments/id-sourceverify-results.txt
+python -IB experiments/id_sourceverify.py ../inputs experiments/id-sourceledger-sessions.csv | cmp - experiments/id-sourceverify-results.txt
 git diff --exit-code -- experiments/id-sourceverify-sessions.csv
 ```

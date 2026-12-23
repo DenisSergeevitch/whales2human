@@ -28,6 +28,10 @@ The repeated labels cover 576 events on 12 deployments over ten dates. Seven lat
 
 [Strictly earlier reference names](id-sourcechoice.md) yield seven returns in 20 aligned sessions. Intersecting with same-day photographs leaves competitors for six returns. Accepting a unique photographed candidate gives one correct answer and two false names on first appearances. Same-day photos are available retrospectively.
 
+[Applying the published pulse interval rule](id-sourceverify.md) gives four supported returns across three names under its 128-measurement screen. With photos all four have a unique correct suggestion. At 16 measurements two newcomers receive incorrect singleton suggestions even with photographs. Keep the unknown option.
+
+[Balancing codas](id-sourcebalance.md) preserved every first-batch list, including mistakes. A second disjoint batch lost one of four supported labels on the original screen.
+
 ## Replay
 
 Python 3.11 and openpyxl 3.1.5. Under ../inputs supply S19A/retagged.csv, both S58B tables, S01/DominicaCodas.csv and independentset/photo.xlsx as in #2129. All hashes checked. Only derived counts and session indices are saved.
