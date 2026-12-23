@@ -83,11 +83,12 @@ def estimate_tag(gaps: np.ndarray) -> dict | None:
                      "identity_error": abs(var_e - implied) /
                                       max(abs(var_e), abs(implied), 1e-15),
                      "n": len(idx), "n_e": len(e), "pairs": pair_counts})
+    bad_count = sum("bad" in x for x in rows)
     rows = [x for x in rows if "cov" in x]
     if len(rows) < 4 or np.ptp(np.log([x["m"] for x in rows])) < np.log(1.6):
-        return {"bins": rows, "windows": len(windows), "good": int(good.sum()), "bad_bins": sum("bad" in x for x in rows)}
+        return {"bins": rows, "windows": len(windows), "good": int(good.sum()), "bad_bins": bad_count}
     x = np.log([x["m"] for x in rows])
-    return {"bins": rows, "windows": len(windows), "good": int(good.sum()),
+    return {"bins": rows, "windows": len(windows), "good": int(good.sum()), "bad_bins": bad_count,
             "beta_cov": float(np.polyfit(x, np.log([z["cov"] for z in rows]), 1)[0]),
             "beta_plain": float(np.polyfit(x, np.log([z["plain"] for z in rows]), 1)[0])}
 
