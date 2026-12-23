@@ -193,7 +193,9 @@ credit.
   ICIs.
 - 2026-12-23: some rows have an empty `Focal`. A matched coda with an
   empty `Focal` in either view is "unknown". It is matched and enters
-  the clock fit, but it is not scored for agreement.
+  the clock fit, but it is not scored for agreement. (Added after review: found when the
+  first run stopped with an error before printing anything. These two notes
+  were committed together with the results.)
 
 ## Commands
 

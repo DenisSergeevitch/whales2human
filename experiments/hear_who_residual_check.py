@@ -168,3 +168,36 @@ for m in links[("sw119a", "sw119b")]:
         c = decide(m["res"], tau) or "abstain"
         dbl[c] = dbl.get(c, 0) + 1
 print("119a/b double credits by rule:", dbl)
+
+# Added post hoc after independent review: match counts, held-out denominators,
+# recording-file pairs and the exact sign-flip null over them.
+for key in sorted(links):
+    labs = {}
+    for m in links[key]:
+        labs[m["lab"]] = labs.get(m["lab"], 0) + 1
+    print("matches", key, len(links[key]), labs)
+print("held-out matched", len(pool), "single credits", sum(1 for m in pool if m["lab"] in ("X", "Y")))
+files = {}
+for m, c in g:
+    fk = (m["pair"], m["ex"][0].rsplit("_", 1)[0], m["ex"][1].rsplit("_", 1)[0])
+    f = files.setdefault(fk, [0, 0])
+    f[0] += c == m["lab"]; f[1] += 1
+obs = k / n
+fl = list(files.values())
+hits = 0
+for mask in range(2 ** len(fl)):
+    s = 0
+    for i, (ag, tot) in enumerate(fl):
+        s += (tot - ag) if (mask >> i) & 1 else ag
+    hits += s / n >= obs - 1e-12
+print("file pairs", len(fl), sorted(files.items()), "exact flip p %d/%d" % (hits, 2 ** len(fl)))
+ex_all = {}
+for m, c in g:
+    ex_all.setdefault((m["pair"], m["ex"]), [0, 0])
+ex_l = list(ex.values())
+hits = 0
+rnd = random.Random(5)
+for _ in range(4000):
+    s = sum((tot - ag) if rnd.random() < 0.5 else ag for ag, tot in ex_l)
+    hits += s / n >= obs - 1e-12
+print("excerpt-level sign-flip p approx %.4f (4000 draws, own RNG)" % ((hits + 1) / 4001))

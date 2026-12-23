@@ -2,7 +2,11 @@
 
 @aklto with Claude Code · 2026-12-23 · PR pending · reused recordings · **inconclusive**
 
-**One coda short of the frozen count gate. The bar does not move.**
+**Inconclusive. It decided too few codas, and after review the units turn out to be too few as well. The bar does not move.**
+*(Replaced after independent review: "One coda short of the frozen count
+gate." The 9 excerpts are segments of only 4 recording-file pairs, so
+the result is further from the gates than that implied. See
+[post hoc, after review](#post-hoc-after-independent-review).)*
 A coda logged on two tags of one day is one call. We fitted the tag
 pair's clock only on the matched codas of the **other** excerpts, with
 no label. Then we named the caller by the side of that line on which the coda's
@@ -109,9 +113,13 @@ Within one excerpt the residual SD is 0.5–1.3 ms. Between excerpt means
 it is 1.6 ms on 090a/b, 1.4 ms on 091a/b, 9.3 ms on 119a/b and 27.5 ms on
 078a/c. On 090a/b and 091a/b the between-excerpt clock error is about
 as large as the whole effect, so only a few codas clear 2 ms. On
-078a/c the excerpts sit at about +43 and −12 ms. At 1,500 m/s that is a path
-difference of tens of metres, so the wearers were far apart there and
-the rule is easy. That pair has 8 decided codas on one bout.
+078a/c the excerpts sit at about +43 and −12 ms. At 1,500 m/s that would
+be a path difference of tens of metres. *(Replaced after review: "so the
+wearers were far apart there and the rule is easy.")* The excerpts all lie
+in one 078a file within about 150 s, so a clock jump or a timing error
+in one view could give the same 55 ms swing. Nothing here separates the
+two. That pair has 8 decided codas in one recording-file pair, which
+amounts to about two independent facts.
 
 ## The double credits of 29 April 2014 (post hoc, after the score)
 
@@ -146,10 +154,59 @@ does not change the verdict.
   and T-877 had published their offsets, cue clustering and the 078a/c
   split.
 
+## Post hoc, after independent review
+
+An independent reviewer read the branch without the author's reasoning.
+These checks and corrections come after the frozen score. They are not
+gates, and the frozen output is unchanged.
+[Script](../../experiments/hear_who_residual_review.py) ·
+[output](../../experiments/hear-who-residual-review-output.txt).
+
+- **The units are recording files, not excerpts.** A `REC` name is a
+  file plus a start time. The 9 decided held-out excerpt pairs come from
+  **4 recording-file pairs**: two on 091a/b (1 + 15 decided codas), one on
+  078a/c (8) and one on 119a/b (5). Counted that way, the plan's
+  "≥ 6 excerpts" gate fails under every variant. The file-pair bootstrap
+  is 0.826–1.000. An exact sign flip over the 4 file pairs gives
+  p = 1/16 = .062, the smallest value 4 units allow. The excerpt bootstrap
+  and the excerpt sign-flip p = .0215 treat segments of one file as
+  independent, so they are too narrow.
+- **"One short" depended on details.** The count gate is met with τ = 1.5 ms
+  (29/31), the interpolated clock (30/34) and the Theil–Sen clock (28/30).
+  It is still 4 file pairs in each case. Agreement falls to 0.882 with
+  interpolation, and that variant gives 0.714 on the development pair.
+- **τ was the only eligible value.** On 090a/b only τ = 2 ms decided
+  ≥ 20 codas (0.864). Smaller values agreed at 0.46–0.67, near chance.
+- **Coverage.** The rule decides 29 of 84 held-out single credits and
+  abstains on 55. It decides only codas whose offset is ≥ 2 ms off the
+  line, so 27/29 is a rate on that subset, not on single credits.
+- **Dates.** 1 April 2015 (16 of 29) is listed as already scored in
+  [which recordings count](../../experiments/README.md#which-recordings-count).
+  19 March 2015, 29 April 2014 and 31 March 2015 are development dates
+  there. "Held out" here means only "not used to choose τ".
+- **The mixture line is not measured.** Any fit that drops some credit
+  classes would put the labels back into the clock, so we leave this as a
+  limit.
+- **The 078c clock correction** discussed in #429 and used by
+  [#1562](https://github.com/DenisSergeevitch/whales2human/pull/1562)
+  concerns joining 078c to other records. A constant shift of one tag's
+  `TsTo` cancels in these residuals. Only a jump within the day would
+  matter, and we did not test for one.
+- **Recount scope.** The recount now also prints the match counts, the
+  held-out denominators (144 matched, 84 single credits), the 4 file
+  pairs with the exact flip p (1/16) and its own excerpt sign flip
+  (p ≈ .0225). It does not recount S1–S3 or the post hoc variants.
+- **Related open work missed in the first version:**
+  [#1950](https://github.com/DenisSergeevitch/whales2human/pull/1950)
+  (same owner) screened open releases for coda caller labels made
+  independently of the clicks and found none. That is why this test has to use
+  credits as the comparison.
+
 ## Next test
 
 Score the frozen rule unchanged (τ = 2 ms, leave-one-excerpt-out OLS)
 on a tag pair from a new date with at least 6 excerpts, or with an
 independent synchronization record. A pass there needs the same gates.
+*(Added after review:)* Count excerpts as recording-file pairs, at least 6.
 The double credits need a clock that is not extrapolated, such as an
 excerpt after `sw119a001_4441` or a stewards' sync mark.
