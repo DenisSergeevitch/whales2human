@@ -40944,6 +40944,33 @@ at 0, −30, −20, −10, +10, +20 and +30 s. The separate movie
 is unnecessary for scoring. To check its exclusion, inspect
 the first frame date and absence of an audio stream.
 
+## The whale ahead or behind
+
+[Page](../theories/failed/ahead-or-behind.md). [Plan](leaders/plan.md). About a minute with Python 3.11, numpy and matplotlib, without the audio:
+
+```sh
+cd experiments/leaders
+python3 lead.py labels
+python3 lead.py design
+python3 lead.py score development
+python3 lead.py score test
+python3 after.py
+```
+
+Expect **-0.002 (-0.058 to +0.059)** for front and rear at 1 to 3 minutes ([output](leaders/test.txt), [labels](leaders/labels.txt), [design](leaders/design.txt), [development](leaders/development.txt), [checks after the score](leaders/after.txt)).
+
+The dives need the program of [#2295](https://github.com/DenisSergeevitch/whales2human/pull/2295), `experiments/front-rear/front_rear.py`, SHA-256 `d0e5e501848bb12cee363ea8b590c4f347a03d28913e316b6a00bc7bd22f7af2`:
+
+```sh
+python3 third.py path/to/front_rear.py design
+python3 third.py path/to/front_rear.py score
+python3 figure.py leaders.png
+```
+
+Expect **+0.061 (-0.12 to +0.37)** and "not shown, copying of half is excluded" for three seasons ([output](leaders/third.txt), [design](leaders/third-design.txt)).
+
+**From the audio.** `lead.py measure` makes the two tables of a set from the clicks of `scan.py` and the tracks of `far.py`, as for [the shared pace](../discoveries/shared-pace.md). `third-windows`, `third-pairs` and `third-minutes` come from `heading_tables.py write` and `vertical_tables.py write` on the 2018-2019 tracks of BLE, SAV and WIL, with the programs of [#2272](https://github.com/DenisSergeevitch/whales2human/pull/2272).
+
 ## T-785 Returning callers
 
 [Result](../theories/failed/duet.md) · [Decision record](duet-plan.md) ·

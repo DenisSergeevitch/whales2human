@@ -1,0 +1,67 @@
+# NEW · A hunting whale follows neither the whale ahead of it nor the one behind
+
+**Not shown, and strong following is ruled out.** Of two whales that swim one ahead of the other, neither takes up the click pace of its companion within three minutes: index **0.00 (-0.06 to +0.06)**, where +1 means that the whale behind takes over the whole pace of the one ahead, and -1 the reverse. Taking over 15% would give 0.11 and is excluded for both, in 745 pairs on 123 days.
+
+They do not repeat each other's dives either. On three seasons the index is **+0.06 (-0.12 to +0.37)**, and copying of half would give 0.45.
+
+Owner @abarsegov, with a Claude Code agent. [NEW, @abarsegov](https://github.com/abarsegov/whales2human/tree/claude/who-leads). The comparison is the idea of @Anarh2404 in [#2295](https://github.com/DenisSergeevitch/whales2human/pull/2295). Scored once under this [plan](../../experiments/leaders/plan.md).
+
+![The pace index is 0.00, its interval stays well inside the marks for 15%. The dive index is +0.06, its interval stays inside the marks for half.](../../experiments/leaders/leaders.png)
+
+## Why sort whales by who is ahead
+
+Whales that hunt together [share a pace](../../discoveries/shared-pace.md), a [course](../../discoveries/shared-course.md) and a [depth](../../discoveries/shared-depth.md). So one whale's clicks foretell another even if nobody listens, and every earlier test had to subtract that shared part. Here it drops out by itself. We ask whether A repeats B more than B repeats A, at the same two moments. What both share enters both directions alike.
+
+Sound gives a reason to expect a difference. A sperm whale sends its clicks forward in a narrow beam ([Møhl and others 2003](https://doi.org/10.1121/1.1586258)). In a group that swims one way the whale behind points at the one ahead. So the whale **ahead** hears its companion best.
+
+| If | then | Found |
+| --- | --- | --- |
+| whales take up the pace they hear | the whale ahead follows, index below 0 | no |
+| the place sets the pace and the whale ahead gets there first | the whale behind follows, index above 0 | no |
+| both only share the hour | 0 | **yes** |
+
+## Pace
+
+| | Index (95%) | Pairs | Days |
+| --- | ---: | ---: | ---: |
+| **Planned test, 1 to 3 minutes** | **0.00 (-0.06 to +0.06)** | 745 | 123 |
+| Blake Escarpment 2017-2018 | +0.02 (-0.05 to +0.14) | 448 | 19 |
+| Five other ADEON sites | -0.08 (-0.18 to +0.04) | 89 | 28 |
+| Northeast Channel 2023 | -0.01 (-0.15 to +0.12) | 96 | 38 |
+| Northeast Channel 2024 to 2025 | -0.01 (-0.20 to +0.17) | 54 | 22 |
+| Inside the Gulf of Maine | +0.03 (-0.15 to +0.24) | 58 | 16 |
+| Without the heaviest day, 20% of the weight | +0.01 (-0.06 to +0.07) | 492 | 122 |
+| Every day alike | -0.03 | | |
+| 4 to 6 minutes, decides nothing | -0.07 (-0.21 to +0.07) | 325 | 53 |
+
+**Could it have been seen?** We let the whale "ahead" take over a part of its companion's pace, with front labels drawn at random and one in seven of them wrong. 15% was found in 95% of tries, 10% in 66%, 5% in 24%.
+
+**How sure is "ahead"?** Two random halves of the whales near in time give the same front whale in 95% of pairs at Blake Escarpment and in 73 to 84% in the Gulf of Maine ([output](../../experiments/leaders/labels.txt)). No pace is used for it.
+
+**Trying to break it**, [all after the score](../../experiments/leaders/after.txt). Whales farther ahead, a clearer course, other limits, single lags from half a minute to four, the pace less the whale's own mean, ranks: 21 variants between -0.11 and +0.05, and every interval holds 0. The largest is four minutes, -0.11 (-0.25 to +0.01). With the development tables, 1,883 pairs on 228 days, the index is +0.01 (-0.03 to +0.05).
+
+**A trap on the way.** Our first version compared the first half of a recording with the second and gave -0.11 (-0.17 to -0.04): the whale ahead seemed to follow. But the whale ahead swims away and fades, so its second half ends sooner. With all four values taken at the same moments nothing was left. Anyone who compares halves of tracks should check this.
+
+## Dives
+
+[#2295](https://github.com/DenisSergeevitch/whales2human/pull/2295) asked whether the whale behind copies the last move up or down of the whale ahead. Two seasons gave +0.08 (-0.12 to +0.50), undetermined, because copying of half stayed possible. 2018-2019 was missing, as we had never published its bearings.
+
+We ran their program unchanged with that season added.
+
+| | Index (95%) | Pair-minutes | Station-days |
+| --- | ---: | ---: | ---: |
+| 2018-2019 alone | -0.07 (-0.59 to +0.61) | 41 | 7 |
+| **Three seasons, their rule** | **+0.06 (-0.12 to +0.37)** | 296 | 20 |
+
+By their rule this now reads **not shown, copying of half is excluded**. Three days hold two thirds of the weight, all at Blake Escarpment.
+
+## What it does not show
+
+- **That whales ignore each other.** Two whales that follow each other equally give 0. If they followed what they hear, the beam would make it unequal, but we did not measure the beam. For the past of the whale itself against that of another see [#2150](https://github.com/DenisSergeevitch/whales2human/pull/2150).
+- **Anything about codas**, turns, or answers later than a few minutes.
+- "Ahead" is meant along the course of the group. A single whale can point elsewhere, and dives are steep.
+- All recordings were used before for other questions about pace or depth. Who is ahead was new.
+
+## What would settle more
+
+Tags on two whales of one group: they give the heading of each and the level at which one hears the other. The question is then whether pace follows level.
