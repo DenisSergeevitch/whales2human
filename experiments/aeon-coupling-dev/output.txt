@@ -216,14 +216,17 @@ whales 10 to 30 km away would turn by a median of 0.50 at 0.5 m/s, 0.61 at 1.0 m
   within 3 km 0.41 (tracks redrawn, 95% 0.37 to 0.47)
   within 10 km 0.95 (tracks redrawn, 95% 0.87 to 1.00)
   beyond 20 km 0.05 (tracks redrawn, 95% 0.00 to 0.12)
+  within 10 km if each of 16 encounters weighs the same: 1.00; distance from the measured curve 0.204, by track 0.112
 1.0 m/s: 0.3 to 3 km 0.10, 3 to 6 km 0.57, 6 to 10 km 0.00, 10 to 15 km 0.00, 15 to 20 km 0.32, 20 to 30 km 0.01, 30 to 60 km 0.00
   within 3 km 0.10 (tracks redrawn, 95% 0.07 to 0.12)
   within 10 km 0.67 (tracks redrawn, 95% 0.60 to 0.73)
   beyond 20 km 0.01 (tracks redrawn, 95% 0.00 to 0.32)
+  within 10 km if each of 16 encounters weighs the same: 1.00; distance from the measured curve 0.194, by track 0.077
 1.5 m/s: 0.3 to 3 km 0.03, 3 to 6 km 0.35, 6 to 10 km 0.08, 10 to 15 km 0.38, 15 to 20 km 0.00, 20 to 30 km 0.00, 30 to 60 km 0.16
   within 3 km 0.03 (tracks redrawn, 95% 0.02 to 0.04)
   within 10 km 0.46 (tracks redrawn, 95% 0.37 to 0.66)
   beyond 20 km 0.16 (tracks redrawn, 95% 0.05 to 0.33)
+  within 10 km if each of 16 encounters weighs the same: 0.41; distance from the measured curve 0.206, by track 0.051
 
 ## Sound control
 

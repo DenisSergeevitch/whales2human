@@ -147,7 +147,8 @@ def fit(path):
     for low, high in ((0.3, 3), (1, 10), (5, 20), (10, 30)):
         print(f"whales {low} to {high} km away would turn by a median of", ", ".join(f"{np.median(turned(low, high, v, time, error, rng, 50)):.2f} at {v} m/s" for v in SPEEDS))
     for speed in SPEEDS:
-        by = [(turned(a, b, speed, time, error, rng, 40)[:, None] <= grid).mean(0) for a, b in zip(EDGES, EDGES[1:], strict=False)]
+        drawn = [turned(a, b, speed, time, error, rng, 40) for a, b in zip(EDGES, EDGES[1:], strict=False)]
+        by = [(t[:, None] <= grid).mean(0) for t in drawn]
         A = np.vstack([np.array(by).T, np.full(len(by), 100.0)])  # the last row makes the shares sum to 1
         solve = lambda v: nnls(A, np.append((v[:, None] <= grid).mean(0), 100))[0]  # noqa: E731
         got = solve(angle)
@@ -155,6 +156,14 @@ def fit(path):
         print(f"{speed} m/s:", ", ".join(f"{a} to {b} km {s:.2f}" for a, b, s in zip(EDGES, EDGES[1:], got, strict=False)))
         for name, w, g in (("within 3 km", again[:, 0], got[0]), ("within 10 km", again[:, :3].sum(1), got[:3].sum()), ("beyond 20 km", again[:, 5:].sum(1), got[5:].sum())):
             print(f"  {name} {g:.2f} (tracks redrawn, 95% {np.quantile(w, 0.025):.2f} to {np.quantile(w, 0.975):.2f})")
+        # post hoc, asked in review of #1863: every encounter weighs the same, in the drawn and in the measured curve
+        _, which, size = np.unique(x[:, 1], return_inverse=True, return_counts=True)
+        w = 1 / size[which] / len(size)
+        B = np.vstack([np.array([w @ (t.reshape(40, -1)[:, :, None] <= grid).mean(0) for t in drawn]).T, np.full(len(by), 100.0)])
+        seen = w @ (angle[:, None] <= grid)
+        even, off = nnls(B, np.append(seen, 100))[0], lambda M, v, y: np.linalg.norm(M[:-1] @ v - y)  # noqa: E731
+        print(f"  within 10 km if each of {len(size)} encounters weighs the same: {even[:3].sum():.2f}; "
+              f"distance from the measured curve {off(B, even, seen):.3f}, by track {off(A, got, (angle[:, None] <= grid).mean(0)):.3f}")
 
 
 # ---------------------------------------------------------------- tables that can be committed
