@@ -192,6 +192,26 @@ def write_cases(path, calls, y, pa, pb):
                 w.writerow([split,c[0],c[2],c[3],len(ix),int(yy.sum()),f"{l0:.12f}",f"{l1:.12f}",int(np.sum((probs1[ix]>=.5)&(yy==0))),int(np.sum((probs1[ix]<.5)&(yy==1)))])
 
 
+def print_calibration(split, model, target, probabilities, weights):
+    """Reliability on the test predictions with the same nested weights as log loss."""
+    observed = float(weights @ target)
+    forecast = float(weights @ probabilities)
+    brier = float(weights @ ((probabilities - target) ** 2))
+    positives = probabilities >= .5
+    print("CAL", split, model, "observed", observed, "forecast", forecast, "brier", brier,
+          "probability_range", float(probabilities.min()), float(probabilities.max()),
+          "called_positive", int(positives.sum()), "false_positive", int((positives & (target == 0)).sum()),
+          "missed_positive", int((~positives & (target == 1)).sum()))
+    edges = np.linspace(0, 1, 11)
+    bins = np.searchsorted(edges[1:-1], probabilities, side="right")
+    for i in np.unique(bins):
+        mask = bins == i
+        mass = weights[mask].sum()
+        print("RELIABILITY", split, model, f"{edges[i]:.1f}-{edges[i+1]:.1f}", int(mask.sum()),
+              float(mass), float(weights[mask] @ probabilities[mask] / mass),
+              float(weights[mask] @ target[mask] / mass))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--s01", type=Path, required=True); ap.add_argument("--s02", type=Path, required=True)
@@ -226,7 +246,11 @@ def main():
         f0=fit(x2[ti],y2[ti],ww); f1=fit(np.column_stack([x2[ti],z2[ti]]),y2[ti],ww)
         pb0[vi]=predict(*f0,x2[vi]); pbi[vi]=predict(*f1,np.column_stack([x2[vi],z2[vi]]))
     rb, gb=score_calls(c2,ci2,y2,pb0,pbi)
-    write_cases(Path(__file__).with_name("tempo-innovation-cases.csv"),c2,y2,(pa,pb0),(pai,pbi))
+    write_cases(Path(__file__).with_name("tempo-innovation-cases.csv"), c2, y2, (pa, pai), (pb0, pbi))
+    test_weights = weights(d2, ci2)
+    for split, fitted in (("A", (pa, pai)), ("B", (pb0, pbi))):
+        for model, probabilities in zip(("H", "H+I"), fitted):
+            print_calibration(split, model, y2, probabilities, test_weights)
     print("years", years)
     for label, rr, gg in (("A",ra,ga),("B",rb,gb)):
         print(label,"date-equal loss H / H+I / gain",np.mean([r[2] for r in rr]),np.mean([r[3] for r in rr]),np.mean(list(gg.values())))

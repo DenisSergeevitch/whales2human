@@ -8,6 +8,7 @@
 
 | ID | Take this on | Evidence that would move it forward | Owner and PR |
 | --- | --- | --- | --- |
+| T-1997 | [Local tempo innovation and W01](theories/failed/tempo-innovation.md) · Inconclusive: +0.00808 and +0.00251 bits/coda, below 0.01 and year-block intervals cross zero | Continuous blind boundaries on new encounters with enough follow-up after candidate ends | @SeiOkami · [#1997](https://github.com/DenisSergeevitch/whales2human/pull/1997) |
 | T-1896 | [Delaware braking](theories/failed/delaware-braking.md) · Retired | Test verified arrivals against continuous pressure over multiple dives. | @loglapa · [#1896](https://github.com/DenisSergeevitch/whales2human/pull/1896) |
 | T-1894 | [An even step from click to click](theories/current/scan-step.md) · A tie holds, the even step sideways is a strong lead | Distance from echoes on tags with sound: a scan or a gaze? New whales off other coasts, slope sideways below −0.5 | @boris-timofeenko · [#1894](https://github.com/DenisSergeevitch/whales2human/pull/1894) |
 | T-1850 | [The side of rolling killer whales](theories/current/orca-side.md) · Main vote undecided, a side of its own exploratory | Killer whales tagged twice, with names: does the side belong to the whale or to the day? | @boris-timofeenko · [#1850](https://github.com/DenisSergeevitch/whales2human/pull/1850) |
@@ -1549,7 +1550,6 @@ The [W01 advance-warning sensitivity](theories/failed/advance-warning.md) by @Gr
 
 **T02 gap-size follow-up** ([gap size](theories/failed/gap-size-checks.md)) — @aaomelchenko, [#1270](https://github.com/DenisSergeevitch/whales2human/pull/1270). Retired. Seek new localized pairs with continuous coverage.
 
-| T-1997 | [Local tempo innovation and W01](theories/failed/tempo-innovation.md) · Inconclusive: +0.00808 and +0.00251 bits/coda, below 0.01 and year-block intervals cross zero | Continuous blind boundaries on new encounters with enough follow-up after candidate ends | @SeiOkami · [#1997](https://github.com/DenisSergeevitch/whales2human/pull/1997) |
 **Stage 3 `CALLER` · W02 fast opening at every deep coda (exploratory)** · [failed](theories/failed/w02-every-coda.md) · @aklto · [#1937](https://github.com/DenisSergeevitch/whales2human/pull/1937). Exploratory: #876 had already printed return times that fix most outcomes on these reused later dates. The opening gave no gain over a movement model (−0.026 nats, interval includes zero; −0.025 with the corrected double-credit clock). Stage 3 "held" not passed. Next: a frozen test on unreleased tags with movement as the baseline (#1576).
 
 ## Launch

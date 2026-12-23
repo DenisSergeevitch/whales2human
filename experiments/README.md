@@ -36349,7 +36349,7 @@ python -I experiments/tempo_innovation.py --s01 "$D/S01/sperm-whale-dialogues.cs
 python -I experiments/tempo_innovation_check.py --s01 "$D/S01/sperm-whale-dialogues.csv" --s02 "$D/S02/pacific_coda_data.csv"
 ```
 
-Expect 115 S01 training codas on five dates and 354 S02 codas on 56 dates (1,119 S02 opportunities). Date-equal H vs H+I log losses are 0.68354 vs 0.67546 bits/coda in S01→S02 (gain +0.00808; year-block 95% interval −0.00001 to +0.01475) and 0.60832 vs 0.60581 in S02 leave-one-year-out (+0.00251; −0.00038 to +0.00399). Both are inconclusive under the frozen 0.01-bit floor and zero-bound rule. The main script also writes the per-coda row-locator/error table above; it contains no source intervals.
+Expect 115 S01 training codas on five dates and 354 S02 codas on 56 dates (1,119 S02 opportunities). Date-equal H vs H+I log losses are 0.68354 vs 0.67546 bits/coda in S01→S02 (gain +0.00808; year-block 95% interval −0.00001 to +0.01475) and 0.60832 vs 0.60581 in S02 leave-one-year-out (+0.00251; −0.00038 to +0.00399). Both are inconclusive under the frozen 0.01-bit floor and zero-bound rule. The scorer writes the per-coda row-locator/error table above and prints reliability bins and Brier loss for each model and split. The checker compares those exported case losses, date means and threshold counts against its own predictions. The case table contains no source intervals.
 
 ## W01 threshold against a continuous gap
 [Result](../theories/failed/w01-count-clock.md) (T-1177) · [Plan](w01-count-hazard-plan.md).

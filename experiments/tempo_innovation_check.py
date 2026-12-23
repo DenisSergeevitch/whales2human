@@ -84,45 +84,81 @@ def fit_predict(x,y,w,xt):
     return 1/(1+np.exp(-np.clip(at@res.x,-35,35)))
 
 
-def day_loss(calls,cis,days,y,p):
-    by=defaultdict(list)
-    for k,c in enumerate(cis): by[days[k]].append(k)
-    result={}
-    for d,ks in by.items():
-        cc=defaultdict(list)
-        for k in ks: cc[cis[k]].append(k)
-        vals=[]
-        for ix in cc.values(): vals.append(float(np.mean(-(y[ix]*np.log2(np.clip(p[ix],1e-15,1-1e-15))+(1-y[ix])*np.log2(np.clip(1-p[ix],1e-15,1-1e-15))))))
-        result[d]=float(np.mean(vals))
-    return result
+def held_predictions(train, test, training):
+    x, z, y, days, cis = train
+    xt, zt = test
+    if training is None:
+        training = np.ones(len(y), dtype=bool)
+    x, z, y = x[training], z[training], y[training]
+    w = weights([d for d, keep in zip(days, training) if keep],
+                [c for c, keep in zip(cis, training) if keep])
+    return (fit_predict(x, y, w, xt),
+            fit_predict(np.column_stack((x, z)), y, w, np.column_stack((xt, zt))))
 
 
 def run_a(training, testing):
-    _,x,z,y,days,cis=design(training); calls,xt,zt,yt,dt,ct=design(testing)
-    w=weights(days,cis)
-    p=fit_predict(x,y,w,xt); q=fit_predict(np.column_stack([x,z]),y,w,np.column_stack([xt,zt]))
-    l0=day_loss(calls,ct,dt,yt,p); l1=day_loss(calls,ct,dt,yt,q)
-    gains={d:l0[d]-l1[d] for d in l0}
-    return float(np.mean(list(gains.values()))),gains
+    return held_predictions(training[1:], testing[1:3], None)
 
 
-def run_b(rows):
-    calls,x,z,y,days,cis=design(rows); years=sorted({d[:4] for d in days})
-    gb={}
-    for year in years:
-        tr=np.array([d[:4]!=year for d in days]); te=~tr
-        w=weights([d for d,t in zip(days,tr) if t],[c for c,t in zip(cis,tr) if t])
-        p=fit_predict(x[tr],y[tr],w,x[te]); q=fit_predict(np.column_stack([x[tr],z[tr]]),y[tr],w,np.column_stack([x[te],z[te]]))
-        dt=[d for d,t in zip(days,te) if t]; ci=[c for c,t in zip(cis,te) if t]; yy=y[te]
-        ctest=[c for c in calls if c[0][:4]==year]
-        l0=day_loss(ctest,ci,dt,yy,p); l1=day_loss(ctest,ci,dt,yy,q)
-        for d in l0: gb[d]=l0[d]-l1[d]
-    return float(np.mean(list(gb.values()))),len(calls),len(set(days)),len(y),gb
+def run_b(testing):
+    _, x, z, y, days, _ = testing
+    result = np.empty((2, len(y)))
+    years = np.asarray([day[:4] for day in days])
+    for year in sorted(set(years)):
+        held = years == year
+        result[:, held] = held_predictions(testing[1:], (x[held], z[held]), ~held)
+    return result
 
 
-if __name__=="__main__":
-    ap=argparse.ArgumentParser(); ap.add_argument("--s01",type=Path,required=True); ap.add_argument("--s02",type=Path,required=True); args=ap.parse_args()
-    a=rows1(args.s01); b=rows2(args.s02)
-    print("independent selection",len(a),len({r[0] for r in a}),len(b),len({r[0] for r in b}))
-    print("S01 to S02",run_a(a,b)[0])
-    print("S02 LOYO",run_b(b)[:4])
+def check_case_table(path, testing, predictions):
+    with path.open(encoding="utf-8", newline="") as handle:
+        rows = list(csv.DictReader(handle))
+    calls, _, _, y, _, cis = testing
+    assert len(rows) == 2 * len(calls)
+    reported = {(r["split"], r["date"], int(r["source_row"])): r for r in rows}
+    assert len(reported) == len(rows), "duplicate export key"
+    indices = defaultdict(list)
+    for opportunity, call in enumerate(cis):
+        indices[call].append(opportunity)
+
+    for split, (baseline, candidate) in predictions.items():
+        losses = defaultdict(list)
+        exported_losses = defaultdict(list)
+        positives = candidate >= .5
+        false_positive = positives & (y == 0)
+        missed_positive = ~positives & (y == 1)
+        for ci, (date, _, loc, clicks) in enumerate(calls):
+            take = indices[ci]
+            r = reported[split, date, loc]
+            labels = y[take]
+            independently_scored = [float(np.mean(-np.log2(np.where(labels == 1, p[take], 1 - p[take]))))
+                                    for p in (baseline, candidate)]
+            from_table = [float(r[k]) for k in ("H_bits_per_coda", "HplusI_bits_per_coda")]
+            actual_counts = [clicks, len(take), int(labels.sum()), int(false_positive[take].sum()),
+                             int(missed_positive[take].sum())]
+            table_columns = ("clicks", "opportunities", "positive_labels", "HplusI_false_positive_opportunities",
+                             "HplusI_missed_positive_opportunities")
+            assert actual_counts == [int(r[key]) for key in table_columns], (split, loc, actual_counts)
+            assert np.allclose(independently_scored, from_table, rtol=0, atol=1e-6), (split, loc, from_table)
+            losses[date].append(independently_scored)
+            exported_losses[date].append(from_table)
+        for date in losses:
+            assert np.allclose(np.mean(losses[date], axis=0), np.mean(exported_losses[date], axis=0),
+                               rtol=0, atol=1e-7), (split, date)
+        means = np.mean([np.mean(loss, axis=0) for loss in losses.values()], axis=0)
+        print(split, "date-equal loss H / H+I / gain", *means, means[0] - means[1],
+              "false positives", int(false_positive.sum()), "missed positives", int(missed_positive.sum()),
+              "called positive", int(positives.sum()))
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--s01", type=Path, required=True)
+    ap.add_argument("--s02", type=Path, required=True)
+    args = ap.parse_args()
+    a, b = rows1(args.s01), rows2(args.s02)
+    print("independent selection", len(a), len({r[0] for r in a}), len(b), len({r[0] for r in b}))
+    training, testing = design(a), design(b)
+    print("held-out opportunities", len(testing[3]))
+    check_case_table(Path(__file__).with_name("tempo-innovation-cases.csv"), testing,
+                     {"A": run_a(training, testing), "B": run_b(testing)})
