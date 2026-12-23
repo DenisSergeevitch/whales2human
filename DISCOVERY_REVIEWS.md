@@ -2,8 +2,6 @@
 
 Each entry records how a pull request affected the [published discoveries](README.md#discoveries-so-far). See the [experiment log](LOG.md) for the comparisons, contributors and next steps.
 
-*Reviewed 2026-12-23 by @SeiOkami in [#2042](https://github.com/DenisSergeevitch/whales2human/pull/2042). No discovery changed and the progress bar is unchanged. [Short angular jumps near calls and record edges](theories/failed/angular-jump-pressure.md): the call comparison is inconclusive under its date-consistency gate; joint angular/pressure outliers cluster within five seconds of record edges. No calibrated reference exists, so this does not establish sensor error or precision drift.*
-
 *Reviewed 2026-12-23 in [#1894](https://github.com/DenisSergeevitch/whales2human/pull/1894). No discovery changed and the progress bar is unchanged. [An even step from click to click](theories/current/scan-step.md): turning and clicking of searching whales are tied, sideways by an even step as a lead. Echolocation and no call between whales, so the discovery table is left as it is.*
 
 *Reviewed 2026-12-23 in [#1850](https://github.com/DenisSergeevitch/whales2human/pull/1850). No discovery changed and the progress bar is unchanged. [The side of rolling killer whales](theories/current/orca-side.md): no common side shown, vote undecided. Tags differ more than chance, an exploratory lead. A difference between two populations did not last. No call between whales involved.*
@@ -155,6 +153,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-22 in [#1771](https://github.com/DenisSergeevitch/whales2human/pull/1771) by @maxtre16. No discovery changed. The [fixed opening update](theories/failed/role-delta.md) lost to repetition even with cue intervals from another annotation of the same encounters. The progress bar is unchanged.*
 
 *Reviewed 2026-12-22 in [#1487](https://github.com/DenisSergeevitch/whales2human/pull/1487). No discovery changed and the progress bar is unchanged. [At the surface, whole exchanges are missing from the tag tables](theories/current/deaf-surface.md), most likely because they were not annotated. A silence there is not evidence of silence, and comparisons of calls with random moments need to leave the surface out.*
+
+*Reviewed 2026-12-23 by @SeiOkami in [#2042](https://github.com/DenisSergeevitch/whales2human/pull/2042). No discovery changed and the progress bar is unchanged. [Short angular jumps near calls and record edges](theories/failed/angular-jump-pressure.md): the call comparison is inconclusive under its date-consistency gate; joint angular/pressure outliers cluster within five seconds of record edges. No calibrated reference exists, so this does not establish sensor error or precision drift.*
 
 2026-12-23 · @weals-theater · [#1889](https://github.com/DenisSergeevitch/whales2human/pull/1889) · No discovery changed. [Movement peaked in 22 of 54 double click intervals against 16 matched controls](theories/current/double-jolt.md). This comparison reuses previously examined recordings and does not establish a new encounter or an identified response.
 
