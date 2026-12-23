@@ -47,7 +47,35 @@ def rebuild(duration, intervals, text):
                          " ".join(str((s-20)//5) for s in times))
 
 
-def audit(root, season):
+def original(duration, calls, text, totals):
+    """Recount the original comparison by enumerating uniform half-second cells."""
+    binary = "".join("0" if ch in "01" else "1" for ch in text)
+    starts = sorted(left for left, _ in calls.values())
+    selected = [round(t/5) for i, t in enumerate(starts)
+                if 60 <= t <= duration-60 and (not i or t-starts[i-1] > 90)]
+    if not selected:
+        return
+    groups = defaultdict(list)
+    cells = 2*(duration-120)
+    for cell in range(120, 120+cells):
+        j = (cell+5)//10  # nearest boundary at the cell midpoint
+        history = binary[j-3:j]
+        if history in ACTIVE:
+            groups[history].append(int(binary[j:j+3] != "000"))
+    hits = sum(map(sum, groups.values()))
+    n = sum(map(len, groups.values()))
+    for j in selected:
+        totals["random_y"] += Fraction(hits, cells)
+        totals["random_n"] += Fraction(n, cells)
+        h = binary[j-3:j]
+        if h in ACTIVE:
+            totals["n"] += 1
+            totals["y"] += int(binary[j:j+3] != "000")
+            totals["direction"] += Fraction(hits, n)
+            totals["history"] += Fraction(sum(groups[h]), len(groups[h]))
+
+
+def audit(root, season, totals):
     def rows(suffix):
         with (root / f"{season}-{suffix}.csv").open() as stream:
             sheet = csv.reader(stream)
@@ -60,6 +88,8 @@ def audit(root, season):
         calls[name][idx] = Decimal(begin), Decimal(end)
     for b, (name, who, _, text, _) in rows("listeners"):
         if who == "listener":
+            if season != "2023":
+                original(durations[name], calls[name], text, totals)
             for a, result in rebuild(durations[name], calls[name], text):
                 yield (season, name, a, b), result
 
@@ -82,12 +112,16 @@ def main():
         with (args.data / filename).open("rb") as f:
             if hashlib.file_digest(f, "sha256").hexdigest() != expected:
                 raise ValueError(f"changed input {filename}")
-    cases = {}
+    cases, ref = {}, defaultdict(Fraction)
     for label in ["2022", "2023", "2024"]:
-        for key, row in audit(args.data, label):
+        for key, row in audit(args.data, label, ref):
             if key in cases:
                 raise ValueError("duplicate case")
             cases[key] = row
+    print(f"parent {ref['y']}/{ref['n']} random, direction, history, observed",
+          *(f"{float(v)*100:.6f}%" for v in (ref["random_y"]/ref["random_n"],
+                                             ref["direction"]/ref["n"],
+                                             ref["history"]/ref["n"], ref["y"]/ref["n"])))
     for label in ["2022", "2024", "main", "2023"]:
         subset = [v for k, v in cases.items()
                   if (k[0] != "2023" if label == "main" else k[0] == label)]

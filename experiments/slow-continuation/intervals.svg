@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="366" viewBox="0 0 920 366"
+ role="img" aria-labelledby="title desc">
+<title id="title">Continuation after the first slow click</title>
+<desc id="desc">Compared to earlier windows in the same direction, the two deployments
+give opposite signs. The combined 95% interval contains both zero and minus five points.</desc>
+<rect width="920" height="366" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#142e41" font-size="16">
+<text x="24" y="34" font-size="23" font-weight="bold">Did clicks continue after the slow bout began?</text>
+<text x="24" y="61" fill="#41596b">Observed minus matched earlier windows, in percentage points. The 95% intervals resample whole weeks.</text>
+<rect x="12" y="191" width="896" height="44" rx="5" fill="#e8f5f4"/>
+<path d="M12 246H908" stroke="#c5d2d8"/>
+<text x="24" y="102" font-weight="bold">Deployment</text>
+<text x="216" y="102" text-anchor="end" font-weight="bold">Cases</text>
+<text x="896" y="102" text-anchor="end" font-weight="bold">Difference [95% interval]</text>
+<path d="M270 112V295" stroke="#d6e0e4"/>
+<text x="270" y="317" font-size="14" text-anchor="middle">-20</text>
+<path d="M315 112V295" stroke="#d6e0e4"/>
+<text x="315" y="317" font-size="14" text-anchor="middle">-15</text>
+<path d="M360 112V295" stroke="#d6e0e4"/>
+<text x="360" y="317" font-size="14" text-anchor="middle">-10</text>
+<path d="M405 112V295" stroke="#ac511a" stroke-dasharray="5,4"/>
+<text x="405" y="317" font-size="14" text-anchor="middle">-5</text>
+<path d="M450 112V295" stroke="#546b79"/>
+<text x="450" y="317" font-size="14" text-anchor="middle">0</text>
+<path d="M495 112V295" stroke="#d6e0e4"/>
+<text x="495" y="317" font-size="14" text-anchor="middle">5</text>
+<path d="M540 112V295" stroke="#d6e0e4"/>
+<text x="540" y="317" font-size="14" text-anchor="middle">10</text>
+<path d="M585 112V295" stroke="#d6e0e4"/>
+<text x="585" y="317" font-size="14" text-anchor="middle">15</text>
+<path d="M630 112V295" stroke="#d6e0e4"/>
+<text x="630" y="317" font-size="14" text-anchor="middle">20</text>
+<path d="M675 112V295" stroke="#d6e0e4"/>
+<text x="675" y="317" font-size="14" text-anchor="middle">25</text>
+<g font-weight="normal"><text x="24" y="136">AMAR511</text>
+<text x="216" y="136" text-anchor="end">99</text>
+<path d="M345.80 131H491.59" stroke="#366184" stroke-width="4" stroke-linecap="round"/>
+<circle cx="422.71" cy="131" r="7" fill="#366184" stroke="white" stroke-width="1.5"/>
+<text x="896" y="136" text-anchor="end">-3.0 [-11.6, +4.6]</text></g>
+<g font-weight="normal"><text x="24" y="176">AMAR370</text>
+<text x="216" y="176" text-anchor="end">97</text>
+<path d="M412.28 171H645.06" stroke="#366184" stroke-width="4" stroke-linecap="round"/>
+<circle cx="527.95" cy="171" r="7" fill="#366184" stroke="white" stroke-width="1.5"/>
+<text x="896" y="176" text-anchor="end">+8.7 [-4.2, +21.7]</text></g>
+<g font-weight="bold"><text x="24" y="218">Combined</text>
+<text x="216" y="218" text-anchor="end">196</text>
+<path d="M401.41 213H544.25" stroke="#006864" stroke-width="4" stroke-linecap="round"/>
+<circle cx="474.79" cy="213" r="7" fill="#006864" stroke="white" stroke-width="1.5"/>
+<text x="896" y="218" text-anchor="end">+2.8 [-5.4, +10.5]</text></g>
+<g font-weight="normal"><text x="24" y="277">AMAR700 check</text>
+<text x="216" y="277" text-anchor="end">95</text>
+<path d="M318.30 272H538.48" stroke="#366184" stroke-width="4" stroke-linecap="round"/>
+<circle cx="464.83" cy="272" r="7" fill="#366184" stroke="white" stroke-width="1.5"/>
+<text x="896" y="277" text-anchor="end">+1.6 [-14.6, +9.8]</text></g>
+<text x="24" y="348" fill="#8e4419">The dashed line marks the predicted five-point drop.</text>
+<text x="896" y="348" fill="#41596b" text-anchor="end">Zero means no difference.</text>
+</g></svg>

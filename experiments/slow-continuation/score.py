@@ -331,6 +331,13 @@ def main():
         subset, _ = cases(primary, variant)
         report(subset, variant)
     placebo(rows)
+    # Descriptive only, inspected after the score. Print every history.
+    print("history eligible matched continued expected")
+    for key in ("011", "101", "110", "111"):
+        eligible = [r for r in rows if r.b.active[r.k-3:r.k] == key]
+        used = [r for r in eligible if r.past]
+        print(key, len(eligible), len(used), sum(r.y for r in used),
+              f"{math.fsum(r.y-r.delta for r in used):.5f}")
     if args.rows:
         save(rows + other, args.rows)
     if args.dates:
