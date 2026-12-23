@@ -68,7 +68,7 @@ Data: [Sharma et al. dialogue table](../../SOURCES.md#s01-dominica-dialogues). D
 - **Shuffled cue** (1,000 permutations within date and stratum): median −0.00082, 95th percentile +0.00323. p = 0.6054.
 - **Rotated cue** (1,000 rotations within recording and caller): median −0.00071, 95th percentile +0.00137. p = 0.6993.
 - **Pooled coefficient** +0.0660 (expected positive).
-- **Later dates** (reuse check): +0.00049, positive on 5/6.
+- **Later dates** (reuse check): +0.00049, positive on 5/6. *Post hoc sensitivity checks, added 2026-12-22 in [#1654](https://github.com/DenisSergeevitch/whales2human/pull/1654):* +0.00058, 4/5 without 1 April 2015, and +0.00085, 3/3 with those dates also joined when at most three days apart. Both use calendar gaps only and do not show that 31 March and 1 April are one encounter: the first has codas of units F and U, the second of unit S, with no identified whale in common. Six dates joined by recorded unit (S, J, A): +0.00065, 3/3. Joined by an identified whale in common: +0.00065, 4/4. All three units were also recorded on development dates ([units and whales by date](../../experiments/README.md#1654-s01-later-dates)). The verdict comes from the development dates and stays.
 
 **Reading.** Knowing that the caller changed click count did not improve the forecast of a change by the recipient. This is a statement about the forecast, not about cause. The cue and outcome are the exact complements of #266 (`steady-caller`), which was closed for that reason. It repeats the negative answer of [T-135](type-switch.md) on the same recordings and adds no independent evidence.
 
@@ -92,6 +92,8 @@ Held-out cases where adding the cue changed the loss most, at most one per date.
 ## What this cannot settle
 
 Roles are local labels, not identified animals. The partial annotation cannot prove silence, so a missing start may be an unmarked one. Click count stands in for rhythm type. The seven development dates have been reused by many studies, and the six later dates are spent. The outcome is conditional on a reply within 10 s, so it describes replies that happened, not whether one happens. This is one of 21 tests by one owner on the same data. Treat any nominal success as a lead for new recordings, not as a finding.
+
+**Power under missing codas** (added 2026-12-22, [#1761](https://github.com/DenisSergeevitch/whales2human/pull/1761)). S01 may lack codas. How many is not known. In 100 made tables where every change of click count was followed by a change in the reply, this rule found the effect in 85. With 17% or 31% of the other roles' codas dropped at random it found it in 63 and 53. These are strong planted effects, so this null result says little about weak ones. [Script](../../experiments/series_missing_codas.py).
 
 ## Next decisive test
 

@@ -1,0 +1,4 @@
+starts 29, effort times 1: -2.1 rank points, found 0.02
+starts 29, effort times 1.1: +2.1 rank points, found 0.08
+starts 29, effort times 1.2: +6.5 rank points, found 0.20
+starts 29, effort times 1.4: +13.3 rank points, found 0.74
