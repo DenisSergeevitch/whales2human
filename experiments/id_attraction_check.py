@@ -75,6 +75,7 @@ for panel in ("all", "clean"):
     print(f"[{panel}] input={len(source)} queries={len(records)} pair_dates={len(blocks)} "
           f"pairs={len({q[0] for q in blocks})} query_dates={len({q[2] for q in blocks})}")
     d_bal, d_old = [], []
+    by_label = defaultdict(list)
     for q in sorted(blocks):
         z = blocks[q]
         ar = z["Ain"] / z["Aden"] if z["Aden"] else float("nan")
@@ -83,11 +84,20 @@ for panel in ("all", "clean"):
         od_b = z["oldBin"] / z["Bden"] if z["Bden"] else float("nan")
         d_bal.append(ar - br)
         d_old.append(od_a - od_b)
+        if z["Aden"] and z["Bden"]:
+            a, b = q[0].split("/")
+            by_label[a].append((ar - br, od_a - od_b))
+            by_label[b].append((br - ar, od_b - od_a))
         print(" ", q[0], q[1], q[2],
               f"A<-B {z['Ain']}/{z['Aden']}={ar:.6f}",
               f"B<-A {z['Bin']}/{z['Bden']}={br:.6f}",
               f"delta_bal={ar-br:.6f}",
               f"delta_hist={od_a-od_b:.6f}")
+    print("  Per label: mean incoming minus outgoing wrong-only rate")
+    for label, folds in sorted(by_label.items()):
+        balanced, historical = zip(*folds)
+        print(f"    {label} folds={len(folds)} balanced={sum(balanced)/len(folds):+.6f} "
+              f"historical={sum(historical)/len(folds):+.6f}")
     if d_bal:
         keep_bal = [r for r in records
                     if ((r["true"] == r["ids"].split("/")[0]

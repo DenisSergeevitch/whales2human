@@ -25,6 +25,19 @@ The clean-only sensitivity has five wrong-only decisions, all in the 5560/5561 p
 
 The plan required at least three candidate pairs and five distinct query dates to describe repeated label-directed asymmetry. The observed data provide four pairs but only four query dates. Thus the frozen broader decision is **inconclusive** because only four query dates are available. In the full reused set, matching gallery size changed neither the total nor the direction of wrong-only decisions. The clean-only sensitivity changes the count but remains confined to one pair; it cannot establish a repeated label sink or biological misidentification.
 
+## Incoming minus outgoing wrong-only rates
+
+The [plan](../../experiments/id-attraction-plan.md) also calls for a per-label summary. Average the incoming rate minus the outgoing rate equally over the supported folds containing that label, using all eligible queries for each direction's denominator. Historical full-gallery rates on the full set equal the matched-gallery rates below.
+
+| Label | Full-set folds | Full set, matched galleries | Clean-only folds | Clean-only refit, matched galleries |
+| --- | ---: | ---: | ---: | ---: |
+| 5560 | 6 | −0.013834 | 4 | −0.113636 |
+| 5561 | 4 | +0.020751 | 3 | +0.151515 |
+| 5703 | 2 | 0 | 2 | 0 |
+| 5727 | 6 | 0 | 3 | 0 |
+
+Full-set asymmetry comes entirely from the 23 January enrollment and 3 February query fold for pair 5560/5561. In that fold, 5561's incoming minus outgoing rate is 4/23 − 2/22 = +0.083004. Averaging over its four folds gives +0.020751. The reciprocal −0.083004 averaged over 5560's six folds gives −0.013834. The clean-only asymmetry also comes from that same candidate pairing, across two enrollment folds querying 17 February. The planned requirement for a positive direction in two distinct candidate pairings is unmet, and four query dates are available against the minimum of five. [Review request](https://github.com/DenisSergeevitch/whales2human/pull/1932#pullrequestreview-6488396798)
+
 ## Verification and limits
 
 `python -I experiments/id_attraction.py` rebuilds the equal-gallery candidate means and saves per-query scores, exposure counts and historical comparisons in `experiments/id-attraction-decisions.csv`. `python -I experiments/id_attraction_check.py` independently reconstructs eligibility, balanced gallery sizes and directional counts. `python -I experiments/id_attraction_refit.py` independently refits the T-1754 logistic model with Newton iterations: it reproduced all 206 historical full-gallery query scores and threshold decisions (maximum score difference 7.39e-06), matched corrected equal-gallery scores within 4.18e-09, and gave 2/101 for full-data training with clean-only galleries and clean queries. It confirmed 231 inputs, 206 full-set query rows across nine folds, 101 clean-only query rows across six folds, and the totals above. Pair/date folds reuse queries and are not independent; no p-values are used.
