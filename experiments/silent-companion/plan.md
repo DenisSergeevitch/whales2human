@@ -61,6 +61,8 @@ Left out, with the reason:
 
 S19A `Tag` values are matched after stripping a leading `sw` if needed so that `sw14_119a` and `119a` both map to the deployment. `Date` is not used for eligibility.
 
+**Note of 2026-12-23, before scoring.** The downloaded S19A header uses `Tag` values `sw119a`, `sw119b`, `sw078a`, `sw078c`, `sw090a`, `sw090b`, `sw091a` and `sw091b`. Each of those eight names occurs on only one date in the table, so `sw119a` maps to deployment `sw14_119a`, and likewise for the other seven. No departure or depth outcome was read for this note.
+
 ## Attachment and depth
 
 On-whale intervals, in file seconds, from [`experiments/behaviour-labels/deployments.csv`](../behaviour-labels/deployments.csv):
