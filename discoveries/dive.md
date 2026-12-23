@@ -20,7 +20,7 @@ A second forecast asks only whether the tag was already descending at least 0.9 
 | 2 March 2015 | 1 | 2 | 232, 514, 1197 |
 | 31 March 2015 | 1 | 1 | 2472, 2552 |
 
-These are the trips a critic should examine first. A large raw association leaves little information about whether the sound adds anything once the animal's motion is known.
+These are the trips a critic should examine first. A large raw association leaves little information about whether the sound adds anything once the animal's motion is known. A [later recount](dive-redundancy.md) (T-224, [PR #224](https://github.com/DenisSergeevitch/whales2human/pull/224)) adds the joint table of these same decisions.
 
 A [measurement check](dive-measurement.md) found likely second views of
 both March 31 calls from neighboring start times. The opening closer to
