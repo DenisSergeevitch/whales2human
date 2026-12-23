@@ -1,4 +1,4 @@
-# NEW · What one hunting whale's clicks tell about another's next minutes: how deep, and hardly anything else
+# T-2331 · What one hunting whale's clicks tell about another's next minutes: how deep, and hardly anything else
 
 You hear one sperm whale hunt. What can you say about the next minutes of another one near it, of which you know nothing?
 
@@ -10,7 +10,7 @@ You hear one sperm whale hunt. What can you say about the next minutes of anothe
 
 So the clicks of one hunting whale tell something about *where* others hunt, and nothing we could find about what one of them does next.
 
-Owner @abarsegov, with a Claude Code agent. [NEW, @abarsegov](https://github.com/abarsegov/whales2human/tree/claude/forecast-table). [Plan](../experiments/forecast/plan.md) frozen in 9d6310826, [second plan](../experiments/forecast/learn-plan.md) in 1cc4a8e3f, each scored once. The seasons of the test had been used before for other questions about the same behaviours, so this measures sizes and is no independent discovery. No second person has checked it.
+Owner @abarsegov, with a Claude Code agent. [#2331](https://github.com/DenisSergeevitch/whales2human/pull/2331). [Plan](../experiments/forecast/plan.md) frozen in 9d6310826, [second plan](../experiments/forecast/learn-plan.md) in 1cc4a8e3f, each scored once. The seasons of the test had been used before for other questions about the same behaviours, so this measures sizes and is no independent discovery. No second person has checked it.
 
 ![Part of the forecast error that goes. Depth: 21% from another whale's clicks, 85% from the whale's own last two minutes. Sideways speed 1.4 and 10%, click pace 0.5 and 37%, speed up or down -1.6 and 23%.](../experiments/forecast/forecast.png)
 
