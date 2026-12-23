@@ -114,6 +114,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 in [#1762](https://github.com/DenisSergeevitch/whales2human/pull/1762). No discovery changed and the progress bar is unchanged. [Rhythms of three oceans](theories/current/rhythm-universals.md) often end with a long last gap in the Pacific and the Mediterranean, not in the usual calls of the Caribbean clan EC1 (corrected after review). Separate shared rhythms are not shown, though the frozen rule passed. Hunting clicks also end with a late last click, by about 6%.*
 
+*Reviewed 2026-12-23 in [#1960](https://github.com/DenisSergeevitch/whales2human/pull/1960) by @SeiOkami. No discovery changed. The [S01/S19A boundary audit](experiments/within-rhythm-boundary-s25/checks.md) found no split/fused first-five window among 1,386 and 1,382 uniquely mapped anchors. Sixty-four shared eligible triads had identical losses; 32 further triads per side were ambiguous and no changed-boundary opportunities were available. T-338 remains exploratory.*
+
 2026-12-23 · @weals-theater · [#1885](https://github.com/DenisSergeevitch/whales2human/pull/1885) · No discovery changed. [Only five of 2,381 reversed calls fit another type as closely as the original](theories/failed/reversed-forms.md). The prediction failed on reused data.
 
 *Reviewed 2026-12-22 in [#1773](https://github.com/DenisSergeevitch/whales2human/pull/1773). No discovery changed and the progress bar is unchanged. [The heart of a sleeping sperm whale](theories/current/sleeping-heart.md) seems to be visible in tag records, by a plan tested on held-out tags, and is not found when the tag has come off the whale. The planned form of that control was blind and is corrected. Physiology, no call involved.*
@@ -787,8 +789,6 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-20 in [#337](https://github.com/DenisSergeevitch/whales2human/pull/337). No discovery changed. [T-337](theories/failed/stage-lull.md) failed to predict extra quieting in young recipients. [W04](discoveries/fourth-click.md) concerns how long the caller continues.*
 
 *Reviewed 2026-12-20 in [#338](https://github.com/DenisSergeevitch/whales2human/pull/338). No discovery changed. [Predicting the interior clicks](theories/current/within-rhythm.md) missed the early rotation criterion. W03 concerns when the second voice starts.*
-
-*Reviewed 2026-12-23 in [#1960](https://github.com/DenisSergeevitch/whales2human/pull/1960) by @SeiOkami. No discovery changed. The [S01/S19A boundary audit](experiments/within-rhythm-boundary-s25/checks.md) found no split/fused first-five window among 1,386 and 1,382 uniquely mapped anchors. Sixty-four shared eligible triads had identical losses; 32 further triads per side were ambiguous and no changed-boundary opportunities were available. T-338 remains exploratory.*
 
 *Reviewed 2026-12-20 in [#341](https://github.com/DenisSergeevitch/whales2human/pull/341) by @ildarshidullin-png. No discovery changed. [T-341](theories/current/paired-turn-cue.md) · The matched turns lack an accelerated comparison and leave the timing evidence in W03 unchanged.*
 
