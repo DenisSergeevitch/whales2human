@@ -174,7 +174,7 @@ def main():
     else:
         result["metrics"] = None
         result["verdict"] = "not_estimable_under_frozen_support"
-    args.out_json.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    args.out_json.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps(result, indent=2, sort_keys=True))
 
 
