@@ -115,7 +115,10 @@ def main(table, folder):
     counts = Counter()
     matches = {}
     post = defaultdict(list)
-    for path in sorted(Path(folder).glob("*.mat")):
+    manifest = Path(__file__).resolve().parent.parent / "translator" / "sensors.sha256"
+    names = sorted(line.split()[1] for line in manifest.read_text(encoding="utf-8").splitlines())
+    for name in names:
+        path = Path(folder) / name
         tag = "sw" + path.name[5:9]
         day = datetime.strptime(path.name[2:4] + path.name[5:8], "%y%j").date().isoformat()
         sensor = Native(path)
@@ -154,6 +157,8 @@ def main(table, folder):
         print(f"Equal-date effort contrast {mean:+.9f} on {len(means)} dates.")
     if post:
         expected_post = dict(field.split("=") for field in next(row for row in output if row.startswith("post ")).split()[1:])
+        if int(expected_post["dates"]) != len(post) or int(expected_post["complete"]) != sum(map(len, post.values())):
+            raise AssertionError("Later complete-pair counts disagree")
         for field, column in (("all", 0), ("no_reply", 1)):
             means = [math.fsum(row[column] for row in rows) / len(rows) for rows in post.values()]
             observed = math.fsum(means) / len(means)

@@ -126,17 +126,24 @@ def issue(cue, visible, sensor):
     return Opportunity(cue.line, time, (time, depth, speed, earlier, math.log(gap))), "issued"
 
 
-def match(yes, no):
+def match(yes, no, funnel):
     candidates = []
     for reply in yes:
         for silent in no:
             differences = tuple(abs(a - b) for a, b in zip(reply.features, silent.features))
-            if differences[0] < 51 or any(d > limit for d, limit in zip(differences, LIMITS)):
+            funnel["opposite_status"] += 1
+            if differences[0] < 51:
                 continue
-            cost = sum(d / limit for d, limit in zip(differences, LIMITS))
-            first, second = sorted((reply, silent), key=lambda op: (op.time, op.line))
-            candidates.append(((cost, first.time, second.time, first.line, second.line),
-                               reply, silent, differences))
+            stages = ("elapsed", "depth", "speed", "earlier_effort", "gap")
+            for stage, distance, limit in zip(stages, differences, LIMITS):
+                if distance > limit:
+                    break
+                funnel[stage] += 1
+            else:
+                cost = sum(d / limit for d, limit in zip(differences, LIMITS))
+                first, second = sorted((reply, silent), key=lambda op: (op.time, op.line))
+                candidates.append(((cost, first.time, second.time, first.line, second.line),
+                                   reply, silent, differences))
     used = set()
     pairs = []
     for _, reply, silent, differences in sorted(candidates, key=lambda item: item[0]):
@@ -202,7 +209,7 @@ def run(table, folder):
         raise ValueError("Input digest mismatch")
     tags, invalid = read_marks(table)
     print(f"inputs tags={len(files)} invalid_marks={invalid}")
-    totals = Counter()
+    totals, funnel = Counter(), Counter()
     by_date, post = defaultdict(list), defaultdict(list)
     for path in files:
         tag = "sw" + path.name[5:9]
@@ -223,7 +230,7 @@ def run(table, folder):
                 continue
             reply = any(mark.role == "1.0" and cue.time + 1 < mark.time <= cue.time + 34 for mark in marks)
             buckets[reply].append(opportunity)
-        pairs = match(buckets[True], buckets[False])
+        pairs = match(buckets[True], buckets[False], funnel)
         reasons.update(reply=len(buckets[True]), no_reply=len(buckets[False]), matched=len(pairs))
         used = {op.line for reply, no_reply, _ in pairs for op in (reply, no_reply)}
         for reply_class, opportunities in buckets.items():
@@ -250,6 +257,7 @@ def run(table, folder):
         print(f"tag {day} {tag} " + " ".join(f"{key}={value}" for key, value in sorted(reasons.items())))
         totals.update(reasons)
     print("totals " + " ".join(f"{key}={value}" for key, value in sorted(totals.items())))
+    print("candidate_pairs " + " ".join(f"{key}={value}" for key, value in funnel.items()))
     summarize(by_date, post)
 
 
