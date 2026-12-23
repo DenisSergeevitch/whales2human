@@ -1,0 +1,7 @@
+adeon-2018-2020    1016 pairs with four other whales near, halves agree 95%, so one half is right in about 97%
+northeast-2022     97 pairs with four other whales near, halves agree 80%, so one half is right in about 89%
+escarpment-2017    447 pairs with four other whales near, halves agree 96%, so one half is right in about 98%
+adeon-other        82 pairs with four other whales near, halves agree 93%, so one half is right in about 96%
+northeast-2023     82 pairs with four other whales near, halves agree 73%, so one half is right in about 84%
+northeast-2024     46 pairs with four other whales near, halves agree 74%, so one half is right in about 85%
+gulf               56 pairs with four other whales near, halves agree 84%, so one half is right in about 91%
