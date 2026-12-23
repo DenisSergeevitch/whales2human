@@ -946,6 +946,8 @@ The [three-role order replay](three-order/README.md) measures sensitivity to mis
 
 [T-1754 · One-day enrollment for unseen labels](id-pooledlag.md)
 
+[T-1932 · Directed catalogue assignment errors after matching gallery size](id-attraction.md)
+
 [T-1407 · Rejecting omitted catalogue IDs](id-unknown.md)
 
 [T-1510 · Sensitivity to passband changes](id-response.md)
