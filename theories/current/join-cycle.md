@@ -6,8 +6,10 @@ not control each voice's own clock (code review). With one baseline per voice, t
 ratio is 1.92 (1.03–3.60), a narrow survival. The excess sits mainly in other-voice codas
 whose pulse interval matches the wearer's. Without them the effect is not distinguishable
 from none: HR 1.49 (0.89–2.50) per tag and 1.38 (0.82–2.30) per voice. This is an open
-question, not a discovery. (Earlier versions of this status line: "supported on reused
-recordings (exploratory)", then the same status without the per-voice numbers.)
+question, not a discovery. *Added 23 December 2026:* by [a stricter rule](one-whale-ranges.md)
+the per-voice range is 0.97–3.83 and includes 1. One day makes it that wide: 2 March 2015 gives
+1.52 and the other days 2.65 (1.81–3.88). (Earlier versions of this status line: "supported on
+reused recordings (exploratory)", then the same status without the per-voice numbers.)
 
 **Matched to each voice's own silences (post hoc), other voices (annotated non-wearer roles)
 start a coda in the first second after a tag wearer's coda onset about 1.5 times as often as
