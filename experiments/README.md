@@ -44397,6 +44397,20 @@ The [review checks](w01-missed-click-review-output.txt) print: 12 of 73 forecast
 
 Expect, for S02, 285 forecasts with 56 missed-click consistent (54 of the 195 ending at the trigger click, 0 of 73 with one or two clicks left), full matched 123/129 vs 105.17, kept 113/119 vs 95.83, advantage per case 0.1382 then 0.1443, date bootstrap of kept `sum(O-E)` [4.00, 36.33] on 25 dates, and `RIVAL DOES NOT ACCOUNT FOR THE ADVANTAGE`. The recount prints the same counts with its own bootstrap, [3.33, 37.67].
 
+## Own coda and own tail strokes
+
+[Result](../theories/failed/caller-own-stroke.md) · [Plan](caller-own-stroke-plan.md) · [Scorer](caller_own_stroke.py) · [Output](caller-own-stroke-results.md)
+
+Reads the pinned S19A `retag.csv` and the S06 v2 prh files through the checksum-checked loaders of `caller_own_turn.py`.
+
+```sh
+D="$HOME/whales-data"
+python3 -I experiments/caller_own_stroke.py --retag "$D/S01/retag.csv" --tags "$D/S06" --dev
+python3 -I experiments/caller_own_stroke.py --retag "$D/S01/retag.csv" --tags "$D/S06" --held
+```
+
+Expect 3,189 development points (955 own-coda cue), selection C1 −0.00040 and C2 −0.00034 with the default C1 frozen, then 1,042 held points (274 cue) on 7 dates: equal-date gain −0.00009, 3/7 positive, rotation p 0.269, placebo −0.00049, verdict NOT HELD. The later dates are reused ([Which recordings count](#which-recordings-count)).
+
 ## Turning after one's own coda
 
 [Turning after one's own coda](../theories/current/caller-own-turn.md) asks
