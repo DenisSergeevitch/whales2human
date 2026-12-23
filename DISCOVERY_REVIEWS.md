@@ -2,7 +2,7 @@
 
 Each entry records how a pull request affected the [published discoveries](README.md#discoveries-so-far). See the [experiment log](LOG.md) for the comparisons, contributors and next steps.
 
-*Reviewed 2026-12-23 by @SeiOkami in [#2282](https://github.com/DenisSergeevitch/whales2human/pull/2282). No discovery changed and the progress bar is unchanged. [The adjacent-click audit of the even-step claim](theories/current/scan-step.md#adjacent-click-audit) used the same spent Dominica records: the original sideways slope remains, while direct-step dispersion and shift-alignment criteria split. It cannot establish an unsmoothed per-click movement or independent confirmation; the README discovery table is unchanged.*
+*Reviewed 2026-12-23 by @SeiOkami in [#2282](https://github.com/DenisSergeevitch/whales2human/pull/2282). No discovery changed and the progress bar is unchanged. [The adjacent-click audit of the even-step claim](theories/current/scan-step.md#adjacent-click-audit) used the same spent Dominica records: the original sideways slope remains, while direct-step dispersion and shift-alignment criteria split. Post hoc aggregation controls make both endpoints non-diagnostic at 0.08-Hz smoothing; the check does not weigh against an even step. It cannot establish unsmoothed per-click movement or independent confirmation; the README discovery table is unchanged.*
 
 *Reviewed 2026-12-23 in [#1894](https://github.com/DenisSergeevitch/whales2human/pull/1894). No discovery changed and the progress bar is unchanged. [An even step from click to click](theories/current/scan-step.md): turning and clicking of searching whales are tied, sideways by an even step as a lead. Echolocation and no call between whales, so the discovery table is left as it is.*
 

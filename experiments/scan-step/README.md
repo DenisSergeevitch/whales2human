@@ -30,3 +30,13 @@ python3 -I experiments/scan-step/adjacent_step_check.py "$D/clall.txt" "$D/S06"
 ```
 
 The expected summaries are **16 tags, 12 deployment groups, 2,223 paired windows, 84,285 adjacent intervals**, `D = +0.065573` (date-bootstrap 95% `+0.055927` to `+0.075120`), residual correlation `+0.917004`, shifted-control `p = .0010`, and exact original sideways slope `−1.048530` (negative on 16/16). The independent check prints the same decisive values; see the [full aggregate result](results/adjacent-step.md).
+
+After independent review, `posthoc_diagnostics.py` checks alternate aggregations and explicitly defined clock/roster sensitivities. It uses the same filter, sample rules and nuisance adjustment; the original plan, scorer and checker remain unchanged.
+
+```sh
+python3 -X utf8 -I experiments/scan-step/posthoc_diagnostics.py "$D/clall.txt" "$D/S06"
+python3 -X utf8 -I experiments/scan-step/posthoc_diagnostics.py "$D/clall.txt" "$D/S06" --expanded "$D/S06-extra"
+python3 -X utf8 -I experiments/scan-step/posthoc_diagnostics.py "$D/clall.txt" "$D/S06" --clock-091a
+```
+
+The first command reproduces the primary D/r/slope and gives mean-increment D `+0.002105` (95% `−0.002906` to `+0.006552`, r `.987586`), mean-pair-rate D `+0.001663` (95% `−0.004913` to `+0.006712`, r `.991797`), and left-edge median-grid D `+0.064354`, r `.923453`. The optional expanded roster verifies three added files against `called-off-dives.sha256`; this is still an incomplete 19-tag subset, not the archived 20-tag vote (including `sw16_134a` would mismatch the Dominica S06 animal, and `sw16_133b` is absent). The clock flag applies −11.23 s after 6,432 s to `sw15_091a` and sorts its click times. These are post hoc checks, not a change to the frozen decision.
