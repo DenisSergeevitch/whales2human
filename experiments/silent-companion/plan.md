@@ -63,6 +63,8 @@ S19A `Tag` values are matched after stripping a leading `sw` if needed so that `
 
 **Note of 2026-12-23, before scoring.** The downloaded S19A header uses `Tag` values `sw119a`, `sw119b`, `sw078a`, `sw078c`, `sw090a`, `sw090b`, `sw091a` and `sw091b`. Each of those eight names occurs on only one date in the table, so `sw119a` maps to deployment `sw14_119a`, and likewise for the other seven. No departure or depth outcome was read for this note.
 
+**Note of 2026-12-23, before scoring.** The own-coda check cannot treat the cue itself as breaking silence, or no own-coda moment would qualify. For that check only, silence means no Focal or blank-Focal coda of the listener with end in `(t − 300, t)`. The future-cue check uses the same silent state rules at time `t`, with the cue defined as a non-disputed companion Focal coda ending in `(t, t + 60]`, and with controls that also have no companion Focal coda ending in `(t − 60, t + 60]`.
+
 ## Attachment and depth
 
 On-whale intervals, in file seconds, from [`experiments/behaviour-labels/deployments.csv`](../behaviour-labels/deployments.csv):
