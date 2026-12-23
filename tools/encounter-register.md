@@ -38,6 +38,8 @@ stay spent, including when a different annotation is selected.
 - The draft PR remains the ownership record. For an optional local check,
   --confirm --owner @handle compares a proposed test against reserved rows
   in a private --inventory file. It cannot reserve data or verify ownership.
+  See the [blinded pilot](blinded-pilot.md) for two requests made from
+  the same snapshot. Only the steward can confirm a reservation.
 - Run with --train S01:119a --test S19A:119b to see a split rejection.
   Adding --confirm to the example below rejects the previously used 103a.
   Use --inventory for a separate local draft. Unlisted archives fail closed.

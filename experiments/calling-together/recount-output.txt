@@ -1,0 +1,9 @@
+known dates, together: 8 of 10 with a coda
+known dates, apart: 2 of 15 with a coda
+new dates, together: 0 of 0 with a coda
+new dates, apart: 1 of 9 with a coda
+equal time, first minutes: +0.233 over 10 joint stays with an apart stay on their date
+window, known dates, together: 6 of 10 with a coda
+window, known dates, apart: 2 of 15 with a coda
+window, new dates, together: 0 of 0 with a coda
+window, new dates, apart: 5 of 9 with a coda

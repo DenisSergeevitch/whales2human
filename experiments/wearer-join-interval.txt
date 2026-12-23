@@ -1,0 +1,35 @@
+gate: starts 959, cue 0.931412, jackknife SE 0.062694, range 2.2446 to 2.8699
+gate PASS
+
+Part A
+dates 14 (t 2.1604), wearers 15 (t 2.1448)
+  published (date jackknife, 1.96)   SE 0.0627  HR 2.2446 to 2.8699
+  model                              SE 0.0797  HR 2.1712 to 2.9670
+  profile                            SE 0.0797  HR 2.1686 to 2.9635
+  date sandwich, t                   SE 0.0585  HR 2.2370 to 2.8797
+  date jackknife, t                  SE 0.0627  HR 2.2166 to 2.9062
+  wearer jackknife, t                SE 0.0982  HR 2.0560 to 3.1332
+  date bootstrap                     SE 0.0824  HR 2.2287 to 3.1350
+  starts per date: 2014-04-16 73, 2014-04-24 23, 2014-04-29 2, 2015-03-02 378, 2015-03-19 60, 2015-03-26 184, 2015-03-31 59, 2015-04-01 21, 2015-04-07 13, 2015-04-10 67, 2016-04-12 40, 2016-04-24 6, 2016-05-12 18, 2016-05-13 15
+  starts per wearer: 5586 378, 5151 237, 5560 47, 5979 47, 5720 44, 5987 41, 9999 40, 5981 35, 5759 30, 5719 29, 6070 12, 5133 7, 5712 6, 5726 4, 6052 2
+  cue without each date: 2014-04-16 0.9141, 2014-04-24 0.9451, 2014-04-29 0.9314, 2015-03-02 0.9262, 2015-03-19 0.9455, 2015-03-26 0.9787, 2015-03-31 0.9467, 2015-04-01 0.9157, 2015-04-07 0.9201, 2015-04-10 0.9091, 2016-04-12 0.9213, 2016-04-24 0.9305, 2016-05-12 0.9257, 2016-05-13 0.9251
+  cue without each wearer: 5133 0.9316, 5151 1.0198, 5560 0.9369, 5586 0.9262, 5712 0.9305, 5719 0.9067, 5720 0.9395, 5726 0.9364, 5759 0.8985, 5979 0.9136, 5981 0.9206, 5987 0.9396, 6052 0.9314, 6070 0.9231, 9999 0.9213
+published SE / model SE = 0.7871: TOO NARROW HERE
+replacement range: wearer jackknife, t, 2.0560 to 3.1332
+lowest lower end 2.0560: direction STANDS
+
+Part B, 2000 studies per world
+world 0, tau 0.0: mean 0.9232, true spread 0.0772, mean SE jackknife 0.0861, model 0.0798, sandwich 0.0652
+  published method     covers 91.85% (90.57 to 92.97)
+  date jackknife, t    covers 93.90% (92.76 to 94.87)
+  model                covers 95.35% (94.34 to 96.19)
+  date sandwich, t     covers 89.75% (88.34 to 91.00)
+  method FAILS; a ratio of jackknife to model SE of 0.7871 or lower: 30.60% of studies
+world 1, tau 0.3: mean 0.9340, true spread 0.1785, mean SE jackknife 0.1696, model 0.0799, sandwich 0.1145
+  published method     covers 85.75% (84.15 to 87.21)
+  date jackknife, t    covers 88.75% (87.29 to 90.06)
+  model                covers 61.85% (59.70 to 63.95)
+  date sandwich, t     covers 79.40% (77.57 to 81.12)
+  method FAILS; a ratio of jackknife to model SE of 0.7871 or lower: 6.65% of studies
+
+VERDICT: too narrow here; method in world 0 fails, world 1 fails

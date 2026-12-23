@@ -1,0 +1,22 @@
+You judge sound pictures from underwater recordings with sperm whales. Each sheet sNN.png holds up to 10 items, each with a number (#).
+For each item, the orange band marks a stretch of time. Question: **do clicks of ONE whale fill this stretch as a coda?**
+
+A coda is a short patterned group of clicks (4 to 10 or so) from one whale. The first click sits at the left edge of the band, the last at the right edge.
+
+Each item has three panels:
+- top: level in dB over the background, close-up. Small blue triangles: peaks a simple detector found. It may miss some or add echoes.
+- middle: spectrogram of the same stretch, 1.5 to 24 kHz.
+- bottom: level over a longer stretch (4 s to each side), to see whether the clicks run on.
+
+Say coda only if:
+1. at least 4 clicks stand clear of the background, as narrow broadband lines in both the level and the spectrogram;
+2. the first and the last lie at the edges of the band (within about 50 ms);
+3. neighbours are alike in level (under about 8 dB apart, or smoothly rising or falling) and in colour;
+4. the pattern has an end: the same clicks do not run on at the same pace before and after (that would be a click train);
+5. it is not picked from a crowd of many similar clicks in which almost any rhythm could be found;
+6. it is not an echo: no louder group with the same gaps just before it.
+Other whales' clicks at clearly different level or colour may lie in between; that alone is no reason to say no.
+
+Answers: y = coda; p = probably a coda (one point is weak); n = not a coda. Judge each item on its own. Some stretches hold nothing; do not aim at any share.
+Look at every sheet yourself by opening the picture. Do not write or run any program to judge, and do not open any other file.
+Write answers as you go, one line per item: `number answer`, for example `17 p`.

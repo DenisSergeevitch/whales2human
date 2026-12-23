@@ -1,0 +1,113 @@
+$ supply.py count S06 retag.csv ../../tools/encounters.csv
+tag   date        register     codas  dives  leaving  whole dive in coda hours  date scored in
+106a  2014-04-16  development    105      6        6      6 (1 with the surface part before the first 20 m)  T-1442
+106b  2014-04-16  development     68      8        1      0  T-1442
+114a  2014-04-24  development      1      6        0      0  T-1442
+114b  2014-04-24  development     50      7        6      5  T-1442
+119a  2014-04-29  development     95      9        1      0  T-1405
+119b  2014-04-29  development     94      8        1      0  T-1405
+061a  -           no codas         0      4        0      0  T-1405 T-1502
+061b  2015-03-02  development   1270      7        7      6 (1 with the surface part before the first 20 m)  T-1405 T-1502
+061c  -           no codas         0      6        0      0  T-1405 T-1502
+078a  2015-03-19  development    182      8        1      0  T-1405 T-1502
+078b  2015-03-19  development     14      2        2      1  T-1405 T-1502
+078c  2015-03-19  development     58      9        5      4  T-1405 T-1502
+085a  2015-03-26  development    427      7        4      3  T-1442
+090a  2015-03-31  development    333      7        7      6  T-1405 T-1502
+090b  2015-03-31  development    295      7        6      5  T-1405 T-1502
+090c  -           no codas         0      6        0      0  T-1405 T-1502
+091a  2015-04-01  spent          119      9        3      2  T-1405 T-1502
+091b  2015-04-01  spent          128      7        7      6 (1 with the surface part before the first 20 m)  T-1405 T-1502
+097a  2015-04-07  spent           44      7        1      0  -
+100a  2015-04-10  spent           47      3        1      0  T-1442
+100b  2015-04-10  spent          173      8        4      3 (1 with the surface part before the first 20 m)  T-1442
+103a  2016-04-12  spent          134      6        5      5  T-1442
+115a  -           no codas         0      5        0      0  -
+115b  2016-04-24  spent           45      1        1      0  -
+133a  2016-05-12  spent           52      7        7      6 (1 with the surface part before the first 20 m)  T-1452 T-1502
+133b  2016-05-12  spent          157      2        2      2  T-1452 T-1502
+134a  2016-05-13  spent           42      4        1      0  -
+  development, date already scored for this question: 36 whole dives, 47 by the moment of leaving alone
+  spent, date not yet scored for this question: 0 whole dives, 3 by the moment of leaving alone
+  spent, date already scored for this question: 24 whole dives, 29 by the moment of leaving alone
+
+$ cover.py S06 retag.csv
+tag above 5 m for two minutes, the companion's table lists a coda: 20 windows, the tag's own table shows any coda in 6 (30%, 95% 12% to 54% if independent)
+  078c beside 078a: 0 of 4, 090a beside 090b: 2 of 4, 090b beside 090a: 2 of 2, 091a beside 091b: 0 of 2, 091b beside 091a: 0 of 1, 119a beside 119b: 1 of 1, 119b beside 119a: 1 of 1, 133b beside 133a: 0 of 5
+tag above 2 m for two minutes, the companion's table lists a coda: 15 windows, the tag's own table shows any coda in 2 (13%, 95% 2% to 40% if independent)
+  078c beside 078a: 0 of 3, 090a beside 090b: 1 of 3, 091a beside 091b: 0 of 2, 091b beside 091a: 0 of 1, 119b beside 119a: 1 of 1, 133b beside 133a: 0 of 5
+
+$ supply.py plant
+1. The test as asked: one tag, two minutes before leaving against two minutes after. Share of worlds that pass.
+   hears = chance that a calling whale's window at the surface has any listed coda; under water .97
+   dives (dates)   truth                       hears   dives as units   dates as units
+    20 ( 5)        calls as often before      0.97       1%               0%
+    20 ( 5)        calls as often before      0.50      27%               3%
+    20 ( 5)        calls as often before      0.25      57%               6%
+    20 ( 5)        calls as often before      0.10      72%               7%
+    20 ( 5)        half as often before       0.97      28%               3%
+    20 ( 5)        half as often before       0.50      56%               6%
+    20 ( 5)        half as often before       0.25      71%               7%
+    20 ( 5)        half as often before       0.10      79%               9%
+    20 ( 5)        never calls before         0.25      84%               9%
+    32 ( 8)        calls as often before      0.97       2%               1%
+    32 ( 8)        calls as often before      0.50      47%              23%
+    32 ( 8)        calls as often before      0.25      80%              46%
+    32 ( 8)        calls as often before      0.10      93%              56%
+    32 ( 8)        half as often before       0.97      50%              26%
+    32 ( 8)        half as often before       0.50      82%              49%
+    32 ( 8)        half as often before       0.25      91%              55%
+    32 ( 8)        half as often before       0.10      96%              61%
+    32 ( 8)        never calls before         0.25      97%              65%
+    52 (13)        calls as often before      0.97       3%               2%
+    52 (13)        calls as often before      0.50      72%              59%
+    52 (13)        calls as often before      0.25      96%              88%
+    52 (13)        calls as often before      0.10     100%              96%
+    52 (13)        half as often before       0.97      75%              60%
+    52 (13)        half as often before       0.50      96%              89%
+    52 (13)        half as often before       0.25      99%              95%
+    52 (13)        half as often before       0.10     100%              97%
+    52 (13)        never calls before         0.25     100%              98%
+2. An ideal test: a second tag, under water in both windows, is the ear and lists equally much (.97 in both). Dates needed for 80%, dates as units.
+   1 dive(s) a date, never before      : 16 dates, 16 dives
+   1 dive(s) a date, a quarter as often: 28 dates, 28 dives
+   1 dive(s) a date, half as often     : 60 dates, 60 dives
+   2 dive(s) a date, never before      : 12 dates, 24 dives
+   2 dive(s) a date, a quarter as often: 17 dates, 34 dives
+   2 dive(s) a date, half as often     : 31 dates, 62 dives
+   4 dive(s) a date, never before      : 10 dates, 40 dives
+   4 dive(s) a date, a quarter as often: 12 dates, 48 dives
+   4 dive(s) a date, half as often     : 19 dates, 76 dives
+   false alarms, equal calling, 13 dates of 4: dives as units 2.8%, dates as units 2.3%
+   false alarms, equal calling, 30 dates of 1: dives as units 2.1%, dates as units 2.1%
+3. The ear itself is shallow before leaving and deep after. Equal calling: share of worlds that pass, dates as units.
+   dates of dives                          8 of 4   13 of 4   19 of 4   30 of 1   30 of 4
+   2 to 5 m, then 50 to 200 m   (0.73, 0.96)    7.8%     20.0%     33.8%     14.0%     51.7%
+   5 to 50 m, then 50 to 200 m  (0.89, 0.96)    2.4%      5.5%      7.6%      4.4%     11.2%
+4. The rule: ear at 5 to 200 m, each coda listed with the ear deeper than 50 m kept with chance 0.862 / 0.978 = 0.881
+   equal calling, rates as counted                0.5%      1.3%      1.3%      1.4%      1.2%
+   equal calling, rates at their worst limits     1.1%      2.5%      2.9%      2.1%      3.5%
+   1 dive(s) a date, never before      : 19 dates
+   1 dive(s) a date, a quarter as often: 35 dates
+   1 dive(s) a date, half as often     : 80 dates
+   2 dive(s) a date, never before      : 13 dates
+   2 dive(s) a date, a quarter as often: 20 dates
+   2 dive(s) a date, half as often     : 50 dates
+   4 dive(s) a date, never before      : 10 dates
+   4 dive(s) a date, a quarter as often: 13 dates
+   4 dive(s) a date, half as often     : 24 dates
+   equal calling, 8 dates of 4: the upper 95% limit of the difference is below 10% of dives in 23%
+   equal calling, 13 dates of 4: the upper 95% limit of the difference is below 10% of dives in 36%
+   equal calling, 19 dates of 4: the upper 95% limit of the difference is below 10% of dives in 47%
+   equal calling, 30 dates of 1: the upper 95% limit of the difference is below 10% of dives in 22%
+   equal calling, 30 dates of 4: the upper 95% limit of the difference is below 10% of dives in 67%
+   for comparison, an ear that lists 97% in both windows 0.8%  2.1%  3.1%  2.0%  3.1%
+
+$ recount.py
+deaf .25, calls as often before  20 dives, 5 dates: dives as units 57%, dates as units 6%
+deaf .25, never before           20 dives, 5 dates: dives as units 82%, dates as units 9%
+deaf .25, calls as often before  32 dives, 8 dates: dives as units 81%, dates as units 44%
+deaf .25, never before           32 dives, 8 dates: dives as units 98%, dates as units 67%
+fair ear, equal calling          32 dives, 8 dates: dives as units 2%, dates as units 1%
+ear at 2 to 5 m, then 50 to 200 m, equal calling, 8 dates of 4: dates as units 7.4%
+5 to 50 m, then 50 to 200 m thinned, equal calling, 8 dates of 4: dates as units 0.5%

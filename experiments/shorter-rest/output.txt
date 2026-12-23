@@ -1,0 +1,72 @@
+$ shorter_rest.py DIR --plan 200
+whale      stays  middle   companions: all hunt / some / none / unclear
+4400837    72    7.0 min    21 /  33 /  17 /   1
+4405841    75    7.9 min    19 /  34 /  22 /   0
+4405843    21    6.3 min     2 /  13 /   6 /   0
+4405963    54    8.7 min    10 /  22 /  19 /   3
+weight 79.2 (T-1326: 24.6)
+own stays in a random order, 200 trials each: share, chance, found shorter in both comparisons
+  +0.0 min beside hunting companions: 0.49  0.50  3%
+  -0.6 min beside hunting companions: 0.45  0.49  36%
+  -1.2 min beside hunting companions: 0.41  0.50  85%
+  -2.0 min beside hunting companions: 0.34  0.50  100%
+
+$ shorter_rest.py DIR
+SCORE share 0.52, chance 0.50, p own stays turned 0.5794, p clock moved 0.5754
+hunting companions add +0.2 min, 95% interval -0.5 to +0.9
+verdict: the lead was not repeated
+checks: share, chance, p own stays turned, p clock moved
+  only whale 4400837                                         0.49   0.50   0.7983   0.8913
+  only whale 4405841                                         0.53   0.50   0.6778   0.7001
+  only whale 4405843                                         0.31   0.48   0.1392   0.0572
+  only whale 4405963                                         0.64   0.53   0.0777   0.0590
+  without whale 4400837                                      0.53   0.50   0.4559   0.5276
+  without whale 4405841                                      0.52   0.51   0.8003   0.6533
+  without whale 4405843                                      0.54   0.50   0.2259   0.2289
+  without whale 4405963                                      0.48   0.50   0.7593   0.6678
+  companion hunting against climbing                         0.52   0.50   0.7033   0.7713
+  companion climbing against up for longer                   0.50   0.51   0.7913   0.9935
+  only stays after hunts of like length, within 5 min        0.51   0.50   0.7431   0.8230
+  the hunt before the stay                                   0.48   0.50   0.4686   0.2564
+  the stay before, which no later state can change           0.53   0.50   0.4274   0.3094
+  any companion hunting against none                         0.48   0.50   0.5491   0.8390
+  only stays up to 18.2 min                                  0.52   0.50   0.4159   0.5016
+  from hour 6 after the last tagging                         0.52   0.51   0.6758   0.5949
+  hunting ends at 50% of the greatest depth                  0.52   0.50   0.6281   0.5484
+  hunting ends at 80%                                        0.53   0.50   0.3257   0.3969
+  hunting begins at 100 m                                    0.52   0.50   0.4721   0.4141
+  surface at 25 m                                            0.51   0.50   0.8795   0.8193
+
+$ old_dates.py clall.txt
+rests whose cue is clear both ways 114, the same cue in 108
+  companion read from its clicks, as T-1326    share 0.35, chance 0.52, p 0.0085 / 0.0195, minutes -1.2 (-2.0 to -0.4)
+  companion read by the depth rule used here   share 0.37, chance 0.53, p 0.0164 / 0.0420, minutes -1.1 (-1.8 to -0.1)
+
+$ checks.py DIR
+share, chance, p own stays turned / clock moved
+  4400837 listens, 4405841 alone counts              0.45 0.50  p 0.437 / 0.581  minutes -0.3 (-1.3 to +0.6)
+  4400837 listens, 4405843 alone counts              0.55 0.51  p 0.855 / 0.765  minutes +0.1 (-1.5 to +1.3)
+  4400837 listens, 4405963 alone counts              0.54 0.52  p 0.745 / 0.537  minutes +0.2 (-1.0 to +1.4)
+  4405841 listens, 4400837 alone counts              0.54 0.50  p 0.577 / 0.600  minutes +0.3 (-0.7 to +1.2)
+  4405841 listens, 4405843 alone counts              0.38 0.51  p 0.361 / 0.433  minutes -0.3 (-1.8 to +0.7)
+  4405841 listens, 4405963 alone counts              0.52 0.50  p 0.775 / 0.775  minutes +0.2 (-0.8 to +1.2)
+  4405843 listens, 4400837 alone counts              0.23 0.51  p 0.138 / 0.129  minutes -1.7 (-14.5 to +2.0)
+  4405843 listens, 4405841 alone counts              0.36 0.50  p 0.429 / 0.254  minutes -0.9 (-3.0 to +0.7)
+  4405843 listens, 4405963 alone counts              0.32 0.50  p 0.104 / 0.107  minutes -1.0 (-3.1 to +0.4)
+  4405963 listens, 4400837 alone counts              0.59 0.54  p 0.580 / 0.441  minutes +0.3 (-0.7 to +2.3)
+  4405963 listens, 4405841 alone counts              0.66 0.49  p 0.131 / 0.067  minutes +0.9 (-0.2 to +2.5)
+  4405963 listens, 4405843 alone counts              0.86 0.50  p 0.039 / 0.014  minutes +1.2 (-0.0 to +3.4)
+  the real rests, -0.6 min added beside hunters      0.47 0.50  p 0.260 / 0.289  minutes -0.4 (-1.2 to +0.3)
+  the real rests, -1.2 min added beside hunters      0.42 0.50  p 0.008 / 0.008  minutes -1.0 (-1.8 to -0.3)
+  no other whale came up within 1 min                0.51 0.50  p 0.714 / 0.769  minutes +0.2 (-0.8 to +1.0)
+  no other whale came up within 2 min                0.52 0.49  p 0.341 / 0.668  minutes +0.4 (-0.8 to +1.2)
+  no other whale came up within 5 min                0.46 0.49  p 0.560 / 0.403  minutes -0.4 (-2.0 to +1.0)
+
+$ recount.py DIR
+rests {'4400837': 72, '4405841': 75, '4405843': 21, '4405963': 54} weight 79.2
+share 0.519, clock moved 0.500, p 0.526; with 1.2 min taken from rests beside hunters the share would be 0.42
+
+$ calibrate.py clall.txt
+632 hunts; 10, 25, 50, 75, 90%
+  depth of the first clicks, m            64.0 106.0 181.0 309.0 371.0
+  depth of the last clicks / the deepest  0.43 0.57 0.66 0.74 0.81

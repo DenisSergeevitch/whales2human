@@ -1,0 +1,15 @@
+193 days with 10 codas of one clan, 7 clans | 84 cases, 70 different days, 36 after, in 14 place-years
+    {'GAL 1991': 2, 'GAL 1985': 21, 'GAL 1987': 10, 'GAL 2014': 2, 'GAL 1995': 4, 'GAL 2013': 15, 'GAL 1989': 9, 'ECU 1991': 4, 'KIR 1992': 3, 'ECU 1993': 3, 'PER 1993': 3, 'TON 2003': 2, 'MNP 2007': 2, 'PNG 2001': 4}
+AFTER a neighbour against BEFORE              84 days (36 after) in 14 place-years | share borrowed +3.8% (-5% to +27%, each limit one-sided 95%), p 0.237
+   without one place-year: {'GAL 1985': '+15%', 'GAL 1987': '+4%', 'GAL 1989': '+6%', 'ECU 1991': '+4%', 'GAL 1991': '+6%', 'KIR 1992': '+1%', 'ECU 1993': '+4%', 'PER 1993': '+4%', 'GAL 1995': '+3%', 'PNG 2001': '+2%', 'TON 2003': '+4%', 'MNP 2007': '+1%', 'GAL 2013': '+4%', 'GAL 2014': '+3%'}
+   lean +0.190, towards clans absent that year +0.137
+READING: UNDETERMINED
+
+Reported, never in a reading
+within 3 days                                 50 days (21 after) in 12 place-years | share borrowed +10.1% (-14% to +41%, each limit one-sided 95%), p 0.162
+within 14 days                               117 days (55 after) in 14 place-years | share borrowed +5.9% (-2% to +21%, each limit one-sided 95%), p 0.130
+within 100 km                                 55 days (24 after) in  8 place-years | share borrowed -7.4% (-300% to +100%, each limit one-sided 95%), p 0.789
+listener FP                                   14 days (6 after) in  8 place-years | share borrowed +8.9% (-81% to +66%, each limit one-sided 95%), p 0.359
+listener REG                                  23 days (9 after) in  6 place-years | share borrowed -2.5% (-12% to +38%, each limit one-sided 95%), p 0.547
+listener RI                                    8 days (4 after) in  6 place-years | share borrowed +259.4% (-300% to +100%, each limit one-sided 95%), p 0.375
+listener SH                                   17 days (8 after) in 11 place-years | share borrowed +6.4% (-55% to +60%, each limit one-sided 95%), p 0.369
