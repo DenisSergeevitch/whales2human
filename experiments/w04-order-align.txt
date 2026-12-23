@@ -1,0 +1,53 @@
+81031: 53 ordinary codas | scale 1.000 | chain score 245.5 (scale 1: 245.5) | shuffled median 68.7, max 87.3 | p 0.005 | ORDERED | anchors 38
+  19810258 peer, 6 clicks: window 18.7 s, decoys with a fit 0.0 %, PLACED
+  19810259 peer, 6 clicks: window 18.7 s, decoys with a fit 0.0 %, PLACED
+  19810260 non-hit, 6 clicks: window 18.7 s, decoys with a fit 0.0 %, PLACED
+  19810265 peer, 6 clicks: window 14.4 s, decoys with a fit 0.0 %, PLACED
+  other ordinary codas, 5 clicks: own with a fit in the window 4/13, decoys 2 %
+  other ordinary codas, 7 clicks: own with a fit in the window 2/2, decoys 0 %
+81032: 67 ordinary codas | scale 1.000 | chain score 343.1 (scale 1: 343.1) | shuffled median 90.5, max 121.5 | p 0.005 | ORDERED | anchors 50
+  19810308 peer, 5 clicks: window 935.2 s, decoys with a fit 84.0 %, NOT PLACED (one fit, decoy gate)
+  19810334 peer, 5 clicks: window 6.4 s, decoys with a fit 0.0 %, PLACED
+  19810335 non-hit, 6 clicks: window 6.4 s, decoys with a fit 0.0 %, NOT PLACED (no fit in window)
+  19810338 peer, 5 clicks: window 6.4 s, decoys with a fit 0.0 %, NOT PLACED (no fit in window)
+  19810343 non-hit, 6 clicks: window 8.7 s, decoys with a fit 0.0 %, PLACED
+  19810347 hit, 7 clicks: window 16.5 s, decoys with a fit 0.0 %, PLACED
+  other ordinary codas, 5 clicks: own with a fit in the window 0/16, decoys 0 %
+  other ordinary codas, 8 clicks: own with a fit in the window 0/1, decoys 0 %
+84015: 108 ordinary codas | scale 1.000 | chain score 482.3 (scale 1: 482.3) | shuffled median 104.1, max 141.1 | p 0.005 | ORDERED | anchors 70
+  19840161 non-hit, 5 clicks: window 61.9 s, decoys with a fit 0.0 %, PLACED
+  19840170 peer, 5 clicks: window 59.9 s, decoys with a fit 80.0 %, NOT PLACED (4 fits in window)
+  other ordinary codas, 5 clicks: own with a fit in the window 10/37, decoys 6 %
+  other ordinary codas, 6 clicks: own with a fit in the window 1/1, decoys 0 %
+90007: 78 ordinary codas | scale 1.110 | chain score 29.8 (scale 1: 26.7) | shuffled median 30.1, max 39.2 | p 0.555 | not ordered | anchors 5
+  19900284 peer, 5 clicks: NOT PLACED (tape not ordered)
+  19900296 non-hit, 5 clicks: NOT PLACED (tape not ordered)
+90008: 81 ordinary codas | scale 1.075 | chain score 34.1 (scale 1: 15.6) | shuffled median 28.2, max 38.7 | p 0.020 | not ordered | anchors 5
+  19900036 peer, 5 clicks: NOT PLACED (tape not ordered)
+  19900041 peer, 5 clicks: NOT PLACED (tape not ordered)
+  19900074 peer, 5 clicks: NOT PLACED (tape not ordered)
+90009: 46 ordinary codas | scale 1.050 | chain score 20.4 (scale 1: 11.7) | shuffled median 19.5, max 26.1 | p 0.275 | not ordered | anchors 2
+  19900339 hit, 7 clicks: NOT PLACED (tape not ordered)
+  19900356 peer, 5 clicks: NOT PLACED (tape not ordered)
+90011: 82 ordinary codas | scale 0.945 | chain score 24.0 (scale 1: 13.6) | shuffled median 25.9, max 33.0 | p 0.830 | not ordered | anchors 2
+  19900531 peer, 5 clicks: NOT PLACED (tape not ordered)
+90033: 77 ordinary codas | scale 1.115 | chain score 34.7 (scale 1: 17.9) | shuffled median 29.1, max 41.2 | p 0.050 | not ordered | anchors 5
+  19900103 peer, 7 clicks: NOT PLACED (tape not ordered)
+  19900153 non-hit, 6 clicks: NOT PLACED (tape not ordered)
+  19900686 hit, 10 clicks: NOT PLACED (tape not ordered)
+90036: 23 ordinary codas | scale 1.000 | chain score 70.6 (scale 1: 70.6) | shuffled median 34.9, max 57.1 | p 0.005 | ORDERED | anchors 12
+  19900431 peer, 5 clicks: window 26.4 s, decoys with a fit 8.0 %, NOT PLACED (one fit, decoy gate)
+  other ordinary codas, 5 clicks: own with a fit in the window 7/10, decoys 35 %
+  other ordinary codas, 7 clicks: own with a fit in the window 0/1, decoys 0 %
+90039: 30 ordinary codas | scale 1.000 | chain score 78.3 (scale 1: 78.3) | shuffled median 37.0, max 52.9 | p 0.005 | ORDERED | anchors 9
+  19900467 peer, 5 clicks: window 13.2 s, decoys with a fit 0.0 %, NOT PLACED (no fit in window)
+  19900472 peer, 5 clicks: window 13.2 s, decoys with a fit 0.0 %, PLACED
+  19900482 peer, 5 clicks: window 1308.4 s, decoys with a fit 75.3 %, NOT PLACED (2 fits in window)
+  other ordinary codas, 5 clicks: own with a fit in the window 13/21, decoys 33 %
+90040: 112 ordinary codas | scale 1.000 | chain score 449.2 (scale 1: 449.2) | shuffled median 101.1, max 132.4 | p 0.005 | ORDERED | anchors 68
+  19900594 peer, 5 clicks: window 6.1 s, decoys with a fit 0.3 %, NOT PLACED (2 fits in window)
+  19900657 peer, 5 clicks: window 118.2 s, decoys with a fit 57.7 %, NOT PLACED (6 fits in window)
+  19900660 unmatched sharp, 5 clicks: window 118.2 s, decoys with a fit 52.7 %, NOT PLACED (2 fits in window)
+  19900668 hit, 7 clicks: window 94.6 s, decoys with a fit 4.0 %, NOT PLACED (2 fits in window)
+  other ordinary codas, 5 clicks: own with a fit in the window 14/43, decoys 10 %
+  other ordinary codas, 7 clicks: own with a fit in the window 0/1, decoys 0 %

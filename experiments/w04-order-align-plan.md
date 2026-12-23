@@ -51,3 +51,13 @@ Random draws use `random.Random(1)` for the order test and `random.Random(2)` fo
 - Everything in #63 and #1818, including the located, ambiguous and no-fit status of every case and peer. No event time was printed or read there.
 - The sequence of click counts by coda number on all 11 tapes. On 81031 the seven-click codas are consecutive, which suggested this test.
 - Fits at scale 1 on the four tapes with hits, own codas against 300 foreign codas with at least 7 clicks: on 81032 all 7 own codas of at least 7 clicks fit, against 1–10 % of foreign ones. On 90033 the last three codas by number (19900684, 19900685 and hit 19900686) have no fit.
+
+## Dated note 1, 2026-12-23, after the order test and before any clip was cut
+
+**Outcome of the order test** ([output](w04-order-align.txt), commit `300cbc6`). Six of the 11 tapes are ordered: 81031, 81032, 84015, 90036, 90039 and 90040. Each has p = 0.005, the smallest value 199 shuffles allow, and a best scale of exactly 1.000. Five are not: 90007, 90008, 90009, 90011 and 90033, with best scales from 0.945 to 1.115. One hit is placed, 19810347 on 81032. Hit 19900668 on 90040 has two fits in its window and is not placed. Hits 19900339 (90009) and 19900686 (90033) are on tapes that are not ordered.
+
+**Other digitisations, exploratory, fixed here before any of them is searched.** All five tapes that are not ordered were searched in files at 192 kHz, because #1818 took the digitisation with the highest sample rate. Five of the six ordered tapes are at 60.6 kHz. S28V may have been annotated from another digitisation than ours. Three set-aside files were already downloaded: `90033CH4.wav` (60.6 kHz) and `90007ch1 44kHz.wav` and `90007ch3 44kHz.wav`. Each tape is run again on those files alone, with every rule above unchanged. A tape that is ordered there uses that digitisation from then on. The first results stay in the output.
+
+**Clip set.** It follows rules 3 and 4 of [#1818's plan](w04-master-recount-plan.md), with "located" now meaning placed (cases and peers) or anchored (ordinary codas): all placed cases and peers, then for each tape with a placed case the frozen draw of 2 long and 2 short ordinary codas and the extension of up to 8 more of each, from `random.Random(63)` per tape. Draws that are not anchored get no clip and are listed. `--clip-plan` prints the set, without clip IDs.
+
+**Controls.** Accuracy is the share of ordinary short codas (5–6 clicks) in the set whose agreed N equals the annotated count. Below 80 %, or with no such coda, the count is flagged unreliable. The base rate of SPLIT, ECHO and AMBIGUOUS comes from the ordinary long codas.

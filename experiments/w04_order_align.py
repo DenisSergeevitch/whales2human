@@ -10,21 +10,28 @@ start later on the tape. The constraint is tested against shuffled coda numbers 
              the <channel>.npz cache of w04_master_recount.py
   --tapes    tapes to run (one process per tape can run side by side)
   --selftest check the method on simulated tapes with a known answer, and stop
+  --clip-plan      also draw the clip set of #1818's plan from the placed and anchored codas
+  --masters, --clips, --key   with --clip-plan: cut the blind clips from the audio, seal the key
+(the last two lines were added after the order test and before any clip was cut)
 
-Prints no event time of a case or peer. Needs numpy and scipy. Run with python3 -I.
+Prints no event time of a case or peer and no clip ID. Needs numpy and scipy. Run with python3 -I.
 """
 import argparse
 import csv
+import hashlib
+import json
 import math
 import random
+import secrets
 import sys
-from collections import defaultdict
+import wave
+from collections import Counter, defaultdict
 from pathlib import Path
 
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from w04_master_recount import events, read_peaks, xlsx_rows  # noqa: E402
+from w04_master_recount import EXTRA, LEN, PRE, events, opening, pcm, read_peaks, xlsx_rows  # noqa: E402
 
 SCALES = [round(0.900 + 0.005 * i, 3) for i in range(45)]    # 0.900 .. 1.120
 TOL_MS, FLOOR_MS = 3.0, 0.3    # frozen tolerance; smallest error used in a weight
@@ -180,6 +187,10 @@ def main():
     ap.add_argument("--peaks", type=Path)
     ap.add_argument("--tapes", nargs="+")
     ap.add_argument("--selftest", action="store_true")
+    ap.add_argument("--clip-plan", action="store_true")
+    ap.add_argument("--masters", type=Path)
+    ap.add_argument("--clips", type=Path)
+    ap.add_argument("--key", type=Path)
     args = ap.parse_args()
     if args.selftest:
         sys.exit(not selftest())
@@ -198,6 +209,7 @@ def main():
         for p in c["peer_codas"].split():
             role.setdefault(p, "peer")
 
+    where = {}            # coda -> (tape, scale, start) of placed cases, placed peers and anchors
     for tape in args.tapes:
         chans, end = load(args.peaks, tape)
         own = sorted((r for r in rows if r["rec"] == tape), key=lambda r: int(r["coda"]))
@@ -208,6 +220,8 @@ def main():
         ordered = p <= P_MAX
         _, path = chain(cands, True)
         anchors = [(int(ordinary[ci]["coda"]), s) for ci, s, w in path if w >= ANCHOR]
+        if ordered:
+            where.update({str(c): (tape, best, s) for c, s in anchors})
         print(f"{tape}: {len(ordinary)} ordinary codas | scale {best:.3f} | chain score {scores[best]:.1f} "
               f"(scale 1: {scores[1.0]:.1f}) | shuffled median {np.median(null):.1f}, max {max(null):.1f} | "
               f"p {p:.3f} | {'ORDERED' if ordered else 'not ordered'} | anchors {len(anchors)}")
@@ -242,11 +256,75 @@ def main():
                 verdict = f"NOT PLACED ({len(ev)} fits in window)"
             else:
                 verdict = "PLACED" if anyfit < GATE else "NOT PLACED (one fit, decoy gate)"
+                if verdict == "PLACED":
+                    where[r["coda"]] = (tape, best, ev[0][1])
             print(f"  {r['coda']} {role[r['coda']]}, {r['n']} clicks: window {hi - lo:.1f} s, "
                   f"decoys with a fit {100 * anyfit:.1f} %, {verdict}")
         for n, (a, b, c) in sorted(tally.items()):
             print(f"  other ordinary codas, {n}{'+' if n == 9 else ''} clicks: own with a fit in the window "
                   f"{a}/{b}, decoys {100 * c / b:.0f} %")
+
+    if args.clip_plan:
+        clip_set(args, rows, role, where)
+
+
+def clip_set(args, rows, role, where):
+    """The clip set of #1818's plan (rules 3 and 4), with "located" meaning placed or anchored."""
+    by_id = {r["coda"]: r for r in rows}
+    plan = [(c, role[c]) for c in where if c in role]
+    recs = sorted({where[c][0] for c, rl in plan if rl in ("hit", "non-hit")})
+    for rec in recs:
+        rng = random.Random(63)
+        pool = [r for r in rows if r["rec"] == rec and r["coda"] not in role and opening(r["gaps"]) is None]
+        long_ = [r["coda"] for r in pool if r["n"] >= 7]
+        short = [r["coda"] for r in pool if r["n"] in (5, 6)]
+        l2, s2 = rng.sample(long_, min(2, len(long_))), rng.sample(short, min(2, len(short)))
+        rest_l, rest_s = [c for c in long_ if c not in l2], [c for c in short if c not in s2]
+        plan += [(c, "ordinary long") for c in l2] + [(c, "ordinary short") for c in s2]
+        plan += [(c, "ordinary long (extension)") for c in rng.sample(rest_l, min(EXTRA, len(rest_l)))]
+        plan += [(c, "ordinary short (extension)") for c in rng.sample(rest_s, min(EXTRA, len(rest_s)))]
+    print(f"\nClip set from tapes {', '.join(recs) or '-'}: drawn, and located (placed or anchored)")
+    for rl in dict.fromkeys(rl for _, rl in plan):
+        got = [c for c, x in plan if x == rl]
+        print(f"  {rl}: {sum(c in where for c in got)}/{len(got)} located: "
+              + " ".join(c if c in where else f"({c})" for c in got))
+    starts = [where[c][2] for c in sorted((c for c, _ in plan if c in where), key=int)]
+    print(f"  start times rise with coda number across the whole set: {starts == sorted(starts)}")
+    if not args.clips:
+        return
+    assert args.key and args.masters, "--clips needs --masters and --key"
+    args.clips.mkdir(parents=True, exist_ok=True)
+    assert not any(args.clips.iterdir()), "clip directory must be empty"
+    todo = [(c, rl) for c, rl in plan if c in where]
+    random.SystemRandom().shuffle(todo)
+    key = []
+    for c, rl in todo:
+        tape, scale, start = where[c]
+        chans, _ = load(args.peaks, tape)
+        files = sorted((args.masters / tape).glob("*.wav"))
+        assert len(files) == len(chans)
+        ci, start, err = min((e for e in events(chans, [g * scale for g in by_id[c]["gaps"]])
+                              if abs(e[1] - start) < 1e-6), key=lambda e: e[2])
+        sr, x = pcm(files[ci])
+        a, n = int(round((start - PRE) * sr)), int(round(LEN * sr))
+        y = np.zeros(n)
+        lo, hi = max(a, 0), min(a + n, len(x))
+        y[lo - a:hi - a] = x[lo:hi]
+        y = np.round(y / (np.abs(y).max() or 1) * 32767).astype(np.int16)
+        cid = secrets.token_hex(4)
+        out = args.clips / f"{cid}.wav"
+        with wave.open(str(out), "wb") as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(sr)
+            w.writeframes(y.tobytes())
+        key.append(dict(clip=cid, coda=c, role=rl, rec=tape, file=files[ci].name, scale=scale,
+                        first_click_s=round(start, 4), max_gap_error_ms=round(err * 1000, 2),
+                        padded=bool(a < 0 or a + n > len(x)), annotated_clicks=by_id[c]["n"],
+                        sha256=hashlib.sha256(out.read_bytes()).hexdigest()))
+    args.key.write_text(json.dumps(dict(plan="experiments/w04-order-align-plan.md",
+                                        clips=sorted(key, key=lambda k: k["clip"])), indent=1))
+    print(f"\nWrote {len(key)} clips ({dict(Counter(k['role'] for k in key))}) and a sealed key.")
 
 
 if __name__ == "__main__":
