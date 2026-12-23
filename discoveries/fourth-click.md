@@ -27,7 +27,14 @@ The Caribbean result uses many calls from one birth encounter. It is an explorat
 
 **Is it the same call in both oceans?** [Apparently not](fourth-click-tail-opening.md). The 29 Caribbean sevens with this opening continue in one shared rhythm: 19 from outside the launch set and 10 from the older Dominica row above. Other calls with a closely matched third gap come near it too. The 18 Pacific ones do not, and their late gaps are uneven. This may be why the Pacific score is weak.
 
-The development sample excludes disputed duplicate assignments. Row 110 uses a nine-click reconstruction from [WhAM clip 1301](../SOURCES.md#s07-wham-clips). We left out the May file that inspired this comparison, `sw143a_Coda_8`. The May row also leaves out sheets with a blank `Focal` column. With them it is 7/16 sharp, 4/70 mild and 4/13 matched vs 1.67, and the Caribbean matched result is 48/104 vs 12 ([recount](../experiments/claims-multiplicity/README.md), first reported in [#1449](../experiments/from-words/README.md)). Later checks suggested at least one apparent seven could combine two shorter calls. We retain the original score and flag the ambiguity.
+**Which calls are left out, spelled out later.** This page used to say only that the development sample "excludes disputed duplicate assignments". The two rules below return the published Dominica and May counts ([rebuild from the text](../experiments/from-words/README.md) and its [reviews](https://github.com/DenisSergeevitch/whales2human/pull/1449)):
+
+- **Dominica development:** when a call appears on two tags of one date, the first view in file order stays and the other is left out. Views match if they have the same number of clicks and every gap agrees within 2 ms. This is not the W02 rule, which drops both.
+- **May 2018:** the eight worksheets with a blank `Focal` column, so without caller roles, are left out: `sw140b` 7, 8, 28, 30, 31, 33, 36 and 38. This was worked out afterwards from the counts. With them the May row is 7/16 sharp, 4/70 mild and 4/13 matched vs 1.67, and the Caribbean matched result is 48/104 vs 12 ([recount](../experiments/claims-multiplicity/README.md), first reported in [#1449](../experiments/from-words/README.md)).
+
+In the birth encounter the same rebuild finds 609 mild calls instead of 607. The two extra calls have a third gap of exactly 160.0 ms ([recount](../experiments/claims-multiplicity/README.md)).
+
+Row 110 uses a nine-click reconstruction from [WhAM clip 1301](../SOURCES.md#s07-wham-clips). We left out the May file that inspired this comparison, `sw143a_Coda_8`. Later checks suggested at least one apparent seven could combine two shorter calls. We retain the original score and flag the ambiguity.
 
 **Are the sevens merged calls?** On the Dominica development dates, gaps 4–6 of the 30 sharp sevens [repeat across bouts](fourth-click-tails.md) more closely than merges of real neighboring calls. That makes accidental merging an unlikely main source. It does not exclude selective merging or a longer coda type.
 
