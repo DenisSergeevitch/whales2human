@@ -1,7 +1,5 @@
 # Discovery review history
 
-*2026-12-23 · @SeiOkami · [#2024](https://github.com/DenisSergeevitch/whales2human/pull/2024). No discovery changed. A frozen within-hour check of T-1765's already judged loud calls found 19/45 confirmations near hourly file edges and 71/393 in the interior; the equal-hour difference was +0.055 (95% encounter bootstrap −0.060 to +0.157), so an edge deficit was not shown. The first 50 seconds were excluded, but selection still limits the claim to detected, loud/clear calls. [Plan and replay](experiments/gulf-boundary-plan.md).*
-
 Each entry records how a pull request affected the [published discoveries](README.md#discoveries-so-far). See the [experiment log](LOG.md) for the comparisons, contributors and next steps.
 
 *Reviewed 2026-12-23 in [#1894](https://github.com/DenisSergeevitch/whales2human/pull/1894). No discovery changed and the progress bar is unchanged. [An even step from click to click](theories/current/scan-step.md): turning and clicking of searching whales are tied, sideways by an even step as a lead. Echolocation and no call between whales, so the discovery table is left as it is.*
@@ -63,6 +61,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-23 in [#1793](https://github.com/DenisSergeevitch/whales2human/pull/1793). No discovery changed and the progress bar is unchanged. [Hunting click gaps and the phase of the stroke](theories/current/click-stroke.md): the tie exists, its cause is open. No calls between whales are involved.*
 2026-12-23 · @weals-theater · [#1876](https://github.com/DenisSergeevitch/whales2human/pull/1876) · No discovery changed. [Louder May pulses showed no 50 μs lead against either waveform landmark](theories/failed/mark-walk.md). The prediction failed on reused data.
+
+*2026-12-23 · @SeiOkami · [#2024](https://github.com/DenisSergeevitch/whales2human/pull/2024). No discovery changed. A frozen within-hour check of T-1765's already judged loud calls found 19/45 confirmations near hourly file edges and 71/393 in the interior; the equal-hour difference was +0.055 (95% encounter bootstrap −0.060 to +0.157), so an edge deficit was not shown. The first 50 seconds were excluded, but selection still limits the claim to detected, loud/clear calls. [Plan and replay](experiments/gulf-boundary-plan.md).*
 
 *Reviewed 2026-12-23 in [#1790](https://github.com/DenisSergeevitch/whales2human/pull/1790). No discovery changed. The [midpoint forecast](theories/failed/sparring-midpoint.md) lost to own rhythm on one reused day. No listener check passed.*
 
