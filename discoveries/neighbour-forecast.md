@@ -10,7 +10,7 @@ You hear one sperm whale hunt. What can you say about the next minutes of anothe
 
 So the clicks of one hunting whale tell something about *where* others hunt, and nothing we could find about what one of them does next.
 
-Owner @abarsegov, with a Claude Code agent. [#2331](https://github.com/DenisSergeevitch/whales2human/pull/2331). [Plan](../experiments/forecast/plan.md) frozen in 9d6310826, [second plan](../experiments/forecast/learn-plan.md) in 1cc4a8e3f, each scored once. The seasons of the test had been used before for other questions about the same behaviours, so this measures sizes and is no independent discovery. No second person has checked it.
+Owner @abarsegov, with a Claude Code agent. [#2331](https://github.com/DenisSergeevitch/whales2human/pull/2331). [Plan](../experiments/forecast/plan.md) frozen in 9d6310826, [second plan](../experiments/forecast/learn-plan.md) in 1cc4a8e3f, each scored once. The seasons of the test had been used before for other questions about the same behaviours, so this measures sizes and is no independent discovery. @siriusfreak [recounted](https://github.com/DenisSergeevitch/whales2human/pull/2331#issuecomment-8005851974) the first plan with a second program, got the same numbers, and found that the program had looked ahead in one place. That is repaired [below](#recounted-with-nothing-from-the-future), and the first result stands. The learner has not been checked by a second person.
 
 ![Part of the forecast error that goes. Depth: 21% from another whale's clicks, 85% from the whale's own last two minutes. Sideways speed 1.4 and 10%, click pace 0.5 and 37%, speed up or down -1.6 and 23%.](../experiments/forecast/forecast.png)
 
@@ -54,7 +54,7 @@ To be fair, a second learner got whales of another day in the place of the compa
 | | True companions against strangers | Planted, lowest of three kinds | Verdict |
 | --- | ---: | ---: | --- |
 | Depth | -0.1% (-0.3 to +0.1) | 2.5% | **such reactions excluded** |
-| Sideways speed | -0.1% (-7.2 to +5.6) | 12.0% | **such reactions excluded** |
+| Sideways speed | -0.1% (-7.2 to +5.6) | 12.0% | excluded by the plan, **open** after the recount below |
 | Speed up or down | -0.9% (-7.5 to +5.4) | 4.1% | open |
 | Click pace | 0.0% (-0.9 to +1.0) | 9.2% | **such reactions excluded** |
 
@@ -72,6 +72,29 @@ The planted whales closed 20% of the gap to the nearest companion always, or 40%
 | surely another whale | **+0.5% (-0.3 to 1.5)** |
 
 The last two rows are from the entrance of the Gulf of Maine only. In the table at the top the earlier whale stands at least 15 degrees away, which makes this rarer and does not rule it out.
+
+## Recounted with nothing from the future
+
+@siriusfreak read the program against the plan. Three things were not as a reader would think. We repaired them after the score, one after the other ([`strict.py`](../experiments/forecast/strict.py), [straight lines](../experiments/forecast/strict.txt), [learner](../experiments/forecast/strict-learn.txt)). The frozen numbers above stay as they were.
+
+1. **Bearings from the future.** Whether two whales were 15 degrees apart was decided by the whole track, and the speed of the other whale was turned to the bearing of the *foretold* minutes. Now only the last two minutes are used.
+2. **3.5 km.** The limit was applied to a whale's middle distance over the whole track, for the sideways speed over three minutes. So 3 to 7% of the minutes in the tables lie farther away. Now the distance in the last two minutes counts, for both whales.
+3. **One minute was enough.** "From minutes m-2 and m-1, of m+1 and m+2" was meant as the mean of what there is. In six of ten forecasts at least one of these minutes is missing, for one of the two whales. The last column asks for all four.
+
+What is usual at the place came from recordings that had ended before, as it should. Taking only ended tracks changes nothing.
+
+| One other whale tells | Frozen | Past bearings | And 3.5 km | And all four minutes |
+| --- | ---: | ---: | ---: | ---: |
+| **Depth** | +21.1% | +20.9% (7.5 to 34.5) | **+23.6% (10.5 to 37.2)** | +30.0% (14.1 to 42.0) |
+| Sideways speed | +1.4% | +0.4% (-3.7 to 4.3) | -0.2% (-4.7 to 4.0) | +3.4% (0.7 to 5.4) |
+| Speed up or down | -1.6% | -1.5% (-5.2 to 1.4) | -1.8% (-6.1 to 1.6) | +0.7% (-0.4 to 1.8) |
+| Click pace | +0.5% | +0.5% (-3.4 to 4.2) | | +4.3% (-0.4 to 8.8) |
+
+- **The verdicts of the first plan stand.** Beside its own past another whale adds +2.1% (1.3 to 2.7) at most, for the depth and before its own speed is known.
+- **With all four minutes** a third of the forecasts is left, and the sideways speed reaches +3.4%. That is one of eleven new numbers, seen after the score. It hints that the steadiest tracks share a little more than the table says.
+- **The learner:** depth +0.1% (-0.1 to 0.4) and pace -0.3% (-1.1 to 0.6), excluded as before. **Sideways speed +3.7% (-3.2 to 11.3)** against 12.0% for a planted reaction. A number that moves by four points when details change cannot carry a verdict that hangs on less than one. We take this exclusion back. Speed up or down +3.0% (-1.2 to 8.5), open as before.
+
+**On the days:** a day here is a day of one recorder, 239 of them for the pace. The two parts share no recording. But 14 of the 225 dates of the pace test are also dates of other recorders that gave the strengths. Without them one other whale tells -0.2% (-4.4 to 3.6) of the pace.
 
 ## Tried to break the depth
 

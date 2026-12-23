@@ -28,3 +28,14 @@ Written on 2026-12-23, 18:44 UTC, before the score. Owner @abarsegov, with a Cla
 3. *It is the moment and not the hour:* only described. A whale of the hour beside one of the recording.
 
 **What it cannot show.** Listening. If something is added it may be food, water or a badly measured own past. And only straight-line forecasts from two minutes are tried. A better rule may find more.
+
+## Added on 2026-12-23, after the score and the review
+
+@siriusfreak [found](https://github.com/DenisSergeevitch/whales2human/pull/2331#issuecomment-8005851974) that this text and the program differ, or that the text is silent. What the frozen program does:
+
+- **15 degrees apart** is decided by the middle bearing of the whole track, and the sideways speed of another whale is turned to the bearing of the *foretold* minutes. A forecaster would not know either.
+- **3.5 km** is applied when the tables are made ([`minutes.py`](minutes.py)): for the depth to the middle distance over the whole track, for the sideways speed to the middle distance over three minutes. Single minutes can lie farther away.
+- **Two minutes** means the mean of those there are. One is enough.
+- **A day** is a day of one recorder. 14 dates are shared between the two parts of the pace, by different recorders.
+
+[`strict.py`](strict.py) repeats the score without the first three ([output](strict.txt)). It is no new frozen test.

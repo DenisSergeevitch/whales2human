@@ -19070,6 +19070,7 @@ python3 forecast.py plant
 python3 forecast.py test
 python3 after.py
 python3 depth.py
+python3 strict.py line
 python3 figure.py forecast.png
 ```
 
@@ -19078,10 +19079,11 @@ The learner needs scikit-learn 1.10 too and takes ten minutes. The last command 
 ```sh
 python3 learn.py development
 python3 learn.py test
+python3 strict.py learn
 python3 learn_after.py path/to/who
 ```
 
-Expect companions against strangers at -0.1, -0.1, -0.9 and 0.0% ([plan](forecast/learn-plan.md), [output](forecast/learn-test.txt), [development](forecast/learn-development.txt), [after the score](forecast/learn-after.txt)).
+Expect companions against strangers at -0.1, -0.1, -0.9 and 0.0% ([plan](forecast/learn-plan.md), [output](forecast/learn-test.txt), [development](forecast/learn-development.txt), [after the score](forecast/learn-after.txt)). `strict.py` repeats both without anything from the future, after review: depth +23.6% (10.5 to 37.2) ([lines](forecast/strict.txt), [learner](forecast/strict-learn.txt)).
 
 `forecast.py test` is the first planned score. Expect for one other whale **+21.1% (7.4 to 34.9)** for the depth, +1.4% (-2.6 to 5.9) for the sideways speed, +0.5% (-3.4 to 4.2) for the click pace and -1.6% (-5.7 to 1.6) for the speed up or down ([output](forecast/test.txt), [development](forecast/development.txt), [planted reactions](forecast/plant.txt), [checks after the score](forecast/after.txt), [more on the depth](forecast/depth.txt)).
 

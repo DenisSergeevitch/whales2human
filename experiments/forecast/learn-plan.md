@@ -44,3 +44,7 @@ The planted whales close 20% of the gap to the nearest companion always, or 40% 
 **We expect** 2 for depth and pace, and cannot say for the two speeds. If 1 holds anywhere, we expect it for the sideways speed, and by the hour.
 
 **Without a vote:** each set alone, companions against nobody.
+
+## Added on 2026-12-23, after the score
+
+This program takes one bearing for each whale from its whole track, as [`forecast.py`](forecast.py) did. With the bearings and distances of the last two minutes only ([`strict.py learn`](strict.py), [output](strict-learn.txt)) the sideways speed comes to +3.7% (-3.2 to 11.3) against 12.0% for a planted reaction, too close for a verdict. **That exclusion is taken back.** Those for depth and pace stand.
