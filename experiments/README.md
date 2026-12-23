@@ -1252,6 +1252,8 @@ The [three-role order replay](three-order/README.md) measures sensitivity to mis
 
 [T-1544 · Two adult labels within one coda type](id-cepstrum.md)
 
+[T-2280 · The largest height gap recovered 87 of 139 counts on one stereo tag](id-taggrid.md)
+
 [T-1411 · Predicting catalogue labels on later dates](id-block.md)
 
 [T-1072 · Posture at the last click](head-hold.md)

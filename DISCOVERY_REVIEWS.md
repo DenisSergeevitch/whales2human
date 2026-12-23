@@ -1822,6 +1822,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 in [#1544](https://github.com/DenisSergeevitch/whales2human/pull/1544). No discovery changed. [T-1544](theories/current/id-cepstrum.md) After excluding shared audio, 76.67% trailed rhythm alone at 77.22%.*
 
+*Reviewed 2026-12-23 in [#2280](https://github.com/DenisSergeevitch/whales2human/pull/2280). No discovery changed. [T-2280](theories/current/id-taggrid.md) Both channels observed one deployment. The channels agreed on 49 incorrect counts.*
+
 *Reviewed 2026-12-22 in [#1411](https://github.com/DenisSergeevitch/whales2human/pull/1411). No discovery changed. [T-1411](theories/current/id-block.md) Logistic gain over timing was positive on three of four dates. A descriptive 95% interval includes zero.*
 
 *Reviewed 2026-12-22 in [#1072](https://github.com/DenisSergeevitch/whales2human/pull/1072). No discovery changed. [T-1072](theories/current/head-hold.md) found no matched posture comparison and cannot establish a timing effect.*
