@@ -246,4 +246,5 @@ def run(clpath, directory):
 
 if __name__ == "__main__":
     if len(sys.argv)!=3: raise SystemExit("usage: adjacent_step.py clall.txt S06_DIR")
+    sys.stdout.reconfigure(encoding="utf-8")
     print(run(sys.argv[1],sys.argv[2]),end="")
