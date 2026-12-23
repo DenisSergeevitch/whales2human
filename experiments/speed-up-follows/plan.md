@@ -73,6 +73,19 @@ Score
 - The same count for 63 to 90 s after the cue.
 - Power: the check adds a speed-up of the other whale 3 to 30 s after 5%, 10% and 20% of the cues, 100 trials each with 300 draws.
 
+## Note of December 23, 2026, before the test recordings had tables
+
+A second program, written from this plan alone, reached every development count. Its author listed what the plan leaves unsaid. The code already worked this way, and no rule changes.
+
+- The array fit uses the recordings with 30 to 40,000 clicks of 11.8 dB or more, in the order of their names. It runs `fit_array`, `fit_up` and then `refine_up` twice, as the `track` stage of [`scan.py`](../adeon/scan.py) does.
+- All limits include their end values.
+- The three short gaps come straight after the six even gaps. A speed-up within 15 s of the last accepted speed-up of that whale does not count.
+- The median gap of a train is the median over the whole train.
+- The check of the separation takes the directions at the start of the common span and every second after it. Azimuth and elevation come from the clicks on both sides by a straight line.
+- A cue for the window of 63 to 90 s needs 90 s of common span after it.
+- A cue counts once for each pair. A speed-up of a whale that is in three pairs gives three cues.
+- A cue counts as followed once, however many speed-ups fall in its window.
+
 ## Prediction and verdict
 
 The expected result is no difference. The verdict follows these rules.
