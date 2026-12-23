@@ -22,11 +22,15 @@ All 1,423 positive focal rows have local role 1 and nonzero IDN, including 47 UN
 
 The repeated labels cover 576 events on 12 deployments over ten dates. Seven later deployments have 400 rows. Even the five-label retrospective photo roster contains just one candidate for six sessions and three for the other six. Shared field effort, day, unit and tag placement can therefore strongly constrain matching. No named nonwearer controls are established. To test physical callers independently, require a stable photo-linked animal key, raw recording and deployment clocks, synchronized independent localization and a per-event assignment with uncertainty separate from the features being evaluated.
 
+## Can ambiguous names be recovered?
+
+[Timing-only reconstruction](id-sourceconflict.md) gives a unique candidate for 791 of 1,263 named controls, but 23 disagree with the withheld recording or onset. Even conditioning on deployment identity leaves 31 discrepancies in 1,247 unique matches. Neither lookup establishes the producer independently.
+
 ## Replay
 
-Python 3.11 and openpyxl 3.1.5. Under D supply S19A/retagged.csv, both S58B tables, S01/DominicaCodas.csv and independentset/photo.xlsx as in #2129. All hashes checked. Only derived counts and session indices are saved.
+Python 3.11 and openpyxl 3.1.5. Under ../inputs supply S19A/retagged.csv, both S58B tables, S01/DominicaCodas.csv and independentset/photo.xlsx as in #2129. All hashes checked. Only derived counts and session indices are saved.
 
 ```
-python -IB experiments/id_sourceledger.py D | cmp - experiments/id-sourceledger-results.txt
+python -IB experiments/id_sourceledger.py ../inputs | cmp - experiments/id-sourceledger-results.txt
 git diff --exit-code -- 'experiments/id-sourceledger-*.csv'
 ```

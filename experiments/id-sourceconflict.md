@@ -21,9 +21,9 @@ Even the generous ceiling accepting all positive named S01 lookups adds only one
 
 ## Replay
 
-Python standard library with pinned S01 catalogue and dialogues, S19A/retagged.csv and both S58B CSVs under D, as listed in [sources](../SOURCES.md).
+Python standard library with pinned S01 catalogue and dialogues, S19A/retagged.csv and both S58B CSVs under ../inputs, as listed in [sources](../SOURCES.md).
 
 ```
-python3 -IB experiments/id_sourceconflict.py D | cmp - experiments/id-sourceconflict-results.txt
+python3 -IB experiments/id_sourceconflict.py ../inputs | cmp - experiments/id-sourceconflict-results.txt
 git diff --exit-code -- 'experiments/id-sourceconflict-*.csv'
 ```
