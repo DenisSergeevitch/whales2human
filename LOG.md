@@ -1505,7 +1505,7 @@ The [W01 advance-warning sensitivity](theories/failed/advance-warning.md) by @Gr
 
 | ID | Question and record | Observation and comparison | Decision | Sources |
 | --- | --- | --- | --- | --- |
-| T-2039 | [ADEON cross-label detector-error co-occurrence](theories/failed/adeon-detector-error-cooccurrence.md) · Not estimable under frozen support | Previously used ADEON development hours with validated sperm- and fin-whale labels, enough repeated paired errors across deployments and date groups | @SeiOkami · [#2039](https://github.com/DenisSergeevitch/whales2human/pull/2039) |
+| T-2039 | [ADEON cross-label detector-error co-occurrence](theories/failed/adeon-detector-error-cooccurrence.md) · Not estimable under frozen support | A permissioned sample with repeated paired sperm- and fin-whale detector errors across dates and deployments | @SeiOkami · [#2039](https://github.com/DenisSergeevitch/whales2human/pull/2039) |
 | W01 | [Can we hear the ending coming?](discoveries/closing.md) | Pacific matched sample 123/129 vs 105.17 expected | Transferred as a timing forecast. [Birth count qualification](theories/failed/overlap-audit.md#where-the-same-ending-counted-twice) | S01–S05 |
 | W02 | [Does the caller stay down?](discoveries/dive.md) | 42/45 vs 26.24 within-tag expectation, prior motion 43/45 | Caller association only | S01, S06 |
 | W03 | [Can both voices wait for click two?](discoveries/paired-starts.md) | 3/4 joint changes within 250 ms vs 0.98 expected | Temporal constraint, association exploratory | S01, S04 |
