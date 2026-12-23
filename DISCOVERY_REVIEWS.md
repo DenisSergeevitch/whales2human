@@ -783,6 +783,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-20 in [#329](https://github.com/DenisSergeevitch/whales2human/pull/329). No discovery changed. [Regional gap order](theories/failed/dialect-turn.md) raised error for a second whale's turning. W03 concerns arrival order and W04 concerns call length.*
 
+*2026-12-23 · @Nafarion · [#2053](https://github.com/DenisSergeevitch/whales2human/pull/2053). No discovery changed. [Two competing directions](theories/failed/two-directions.md) finds no stable gain from the difference between two recent changes in search-click timing. Four previously used Hawaiian dates, no new demonstration of a response.*
+
 *Reviewed 2026-12-20 in [#330](https://github.com/DenisSergeevitch/whales2human/pull/330). No discovery changed. [T-330](theories/failed/end-decoys.md) finds three disjoint wins and leaves the T-246 question open.*
 *Reviewed 2026-12-20 in [#345](https://github.com/DenisSergeevitch/whales2human/pull/345), author @antonakulov. No discovery changed. The [S58B vowel depth and S82R URN audit](theories/current/ship-noise-vowel-audit.md) documents a depth transition of a/i vowels strictly within 1+1+3 across both development dates (169/446 shallow to 164/171 deep, p = 5.52e-45), already-scored later dates (0/30 to 24/26, p = 7.46e-14), and excluding sw061b (166/352 to 65/71, p = 3.70e-13; 78.4% pooled / 83.4% equal-date 12-date LODO CV accuracy), severe depth/speed confounding of S82R URN labels (82.7 vs 15.9 m; 1.077 vs 0.253 m/s), 51 BOTH_1 vs 50 distinct cross-tag URN splits, and 1-hour TagOnTime offsets on sw078a/c and sw090a/b.*
 

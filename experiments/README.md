@@ -11044,6 +11044,10 @@ groups, and mean control error minus actual error. Expect 465027 and
 strict Gulf repeat. The three differences in metres give source-only
 minus observed, source-only minus grouped, and grouped minus observed.
 
+## T-2053 · Two competing directions
+
+[Plan](two-directions/plan.md) · [Replay and results](../theories/failed/two-directions.md#replay). Change in regular click interval across two array geometries, blocked forecasts, mixture controls and exact sensitivity to encounter weights.
+
 ## Calf sonar
 
 [T-291 results and limits](../theories/failed/calf-sonar.md) ·
