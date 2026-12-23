@@ -1,0 +1,115 @@
+rows 1639263 | with clicks 311227 | no label 23110 | flags not known 8 | two or more classes 413
+
+1. Bins with clicks but no label inside a visit, by class of the visit: mean over visits (all bins pooled)
+2010-2013 small  1201 visits    3% (  2%)  mostly unlabelled 20  | by site DT 1% of 170 GC 2% of 468 MC 5% of 563
+   of the clicks, in bins without a label: mean over visits 2%, pooled 0%
+2010-2013 middle  125 visits   19% ( 18%)  mostly unlabelled 23  | by site DT 7% of 35 GC 17% of 47 MC 30% of 43
+   of the clicks, in bins without a label: mean over visits 10%, pooled 6%
+2010-2013 large    40 visits   63% ( 58%)  mostly unlabelled 33  | by site DT 62% of 20 GC 46% of 4 MC 68% of 16
+   of the clicks, in bins without a label: mean over visits 39%, pooled 24%
+   2010 small 3% of 159   middle 24% of 23   large 63% of 4  
+   2011 small 2% of 373   middle 16% of 30   large 53% of 10  
+   2012 small 4% of 399   middle 17% of 33   large 62% of 16  
+   2013 small 4% of 270   middle 20% of 39   large 73% of 10  
+2014-2017 small  1088 visits    3% (  2%)  mostly unlabelled 23  | by site DT 3% of 154 GC 4% of 356 MC 2% of 578
+   of the clicks, in bins without a label: mean over visits 2%, pooled 0%
+2014-2017 middle  133 visits   14% ( 12%)  mostly unlabelled 18  | by site DT 9% of 49 GC 13% of 51 MC 21% of 33
+   of the clicks, in bins without a label: mean over visits 7%, pooled 3%
+2014-2017 large    85 visits   64% ( 62%)  mostly unlabelled 62  | by site DT 58% of 21 GC 65% of 53 MC 66% of 11
+   of the clicks, in bins without a label: mean over visits 47%, pooled 33%
+   2014 small 2% of 260   middle 10% of 32   large 66% of 17  
+   2015 small 3% of 402   middle 15% of 45   large 60% of 11  
+   2016 small 5% of 287   middle 16% of 38   large 64% of 48  
+   2017 small 2% of 139   middle 11% of 18   large 63% of 9  
+
+2. The same without visits: bins with clicks by the nearest single label within 3 h, share with no label
+   2010 small 4% of 27671   middle 28% of 1553   large 54% of 512   no label within 3 h: 489 bins
+   2011 small 2% of 52637   middle 26% of 2630   large 49% of 412   no label within 3 h: 539 bins
+   2012 small 6% of 51564   middle 26% of 3548   large 53% of 1566   no label within 3 h: 701 bins
+   2013 small 6% of 32864   middle 24% of 2570   large 57% of 939   no label within 3 h: 825 bins
+   2014 small 2%   middle 11%   large 37%   
+   2015 small 2%   middle 17%   large 55%   
+   2016 small 5%   middle 14%   large 57%   
+   2017 small 3%   middle 21%   large 58%   
+
+3. Clicks per bin, labelled and not, by nearest label
+2010-2013 small  median clicks labelled 32, not 4 | no label at 1-9: 12% of 48593; 10-49: 3% of 50953; 50-149: 1% of 31916; 150-299: 1% of 14976; 300+: 0% of 18298
+2010-2013 middle median clicks labelled 22, not 5 | no label at 1-9: 44% of 4093; 10-49: 17% of 3565; 50-149: 11% of 1797; 150-299: 9% of 644; 300+: 3% of 202
+2010-2013 large  median clicks labelled 31, not 5 | no label at 1-9: 85% of 1375; 10-49: 36% of 1255; 50-149: 26% of 601; 150-299: 29% of 173; 300+: 36% of 25
+2014-2017 small  median clicks labelled 36, not 4 | no label at 1-9: 8%; 10-49: 2%; 50-149: 0%; 150-299: 0%; 300+: 0%
+2014-2017 middle median clicks labelled 19, not 4 | no label at 1-9: 27%; 10-49: 9%; 50-149: 3%; 150-299: 2%; 300+: 4%
+2014-2017 large  median clicks labelled 26, not 5 | no label at 1-9: 80%; 10-49: 33%; 50-149: 16%; 150-299: 11%; 300+: 4%
+
+4. T-397 scored again with its own code
+2010-2013 | as published
+   order forward zero outcomes False
+   warned 22 dates 18 breaks 10 errors [0.4024052, 0.3306585, 0.4413232]
+   all 122940 breaks 1239 dates 1076 errors [0.0168271, 0.0168073, 0.0256137, 0.0168349]
+   saved, month bootstrap 0.07174672580470634 [0.03068797 0.11161877]
+   order forward zero outcomes True
+   warned 22 dates 18 breaks 10 errors [0.3331755, 0.2840025, 0.3912536]
+   order backward zero outcomes False
+   warned 28 dates 24 breaks 15 errors [0.561788, 0.4571061, 0.5976734]
+2010-2013 | no label -> class of the visit
+   order forward zero outcomes False
+   warned 22 dates 18 breaks 10 errors [0.4075174, 0.3347444, 0.4442307]
+   all 124268 breaks 1030 dates 1080 errors [0.0137695, 0.0137501, 0.0227669, 0.0137762]
+   saved, month bootstrap 0.07277302687754642 [0.03180294 0.11245692]
+   order forward zero outcomes True
+   warned 22 dates 18 breaks 10 errors [0.3347403, 0.2852403, 0.3930549]
+   order backward zero outcomes False
+   warned 28 dates 24 breaks 15 errors [0.5653013, 0.4599256, 0.5974841]
+2010-2013 | no label -> nearest label
+   order forward zero outcomes False
+   warned 25 dates 19 breaks 10 errors [0.3101333, 0.2584404, 0.3157895]
+   all 128148 breaks 313 dates 1079 errors [0.0030393, 0.0030243, 0.0128807, 0.0030412]
+   saved, month bootstrap 0.051692936295556866 [0.0138067  0.08451448]
+   order forward zero outcomes True
+   warned 26 dates 19 breaks 11 errors [0.2895919, 0.2556996, 0.3217167]
+   order backward zero outcomes False
+   warned 29 dates 26 breaks 14 errors [0.5154064, 0.4224778, 0.5192308]
+2010-2013 | no label -> not usable
+   order forward zero outcomes False
+   warned 18 dates 15 breaks 6 errors [0.2904517, 0.2418361, 0.3]
+   all 121853 breaks 152 dates 1075 errors [0.0029369, 0.0029286, 0.0125643, 0.0029393]
+   saved, month bootstrap 0.04861563494511864 [0.00390356 0.09396386]
+   order forward zero outcomes True
+   warned 18 dates 15 breaks 6 errors [0.2659727, 0.2380237, 0.2951151]
+   order backward zero outcomes False
+   warned 26 dates 22 breaks 13 errors [0.5654214, 0.4622523, 0.5681818]
+2014-2017 | as published
+   order forward zero outcomes False
+   warned 5 dates 5 breaks 1 errors [0.1951618, 0.1673473, 0.2]
+   all 89119 breaks 484 dates 940 errors [0.0113476, 0.0113349, 0.0211106, 0.0113494]
+   saved, month bootstrap 0.027814454745083966 [-0.01275955  0.10782348]
+   order forward zero outcomes True
+   warned 5 dates 5 breaks 1 errors [0.1447675, 0.1601051, 0.14943]
+   order backward zero outcomes False
+   warned 6 dates 6 breaks 2 errors [0.328941, 0.2735219, 0.3333333]
+2014-2017 | no label -> class of the visit
+   order forward zero outcomes False
+   warned 5 dates 5 breaks 1 errors [0.1970513, 0.1685927, 0.2]
+   all 89791 breaks 364 dates 943 errors [0.0087917, 0.0087787, 0.0186599, 0.0087927]
+   saved, month bootstrap 0.028458595013026954 [-0.01198407  0.10856641]
+   order forward zero outcomes True
+   warned 5 dates 5 breaks 1 errors [0.1445805, 0.1603919, 0.1487691]
+   order backward zero outcomes False
+   warned 6 dates 6 breaks 2 errors [0.330231, 0.2744726, 0.3333333]
+2014-2017 | no label -> nearest label
+   order forward zero outcomes False
+   warned 7 dates 6 breaks 1 errors [0.1663556, 0.1432333, 0.1666667]
+   all 91034 breaks 101 dates 944 errors [0.0020394, 0.0020264, 0.0120413, 0.0020395]
+   saved, month bootstrap 0.023122274050003444 [-0.01034142  0.10973583]
+   order forward zero outcomes True
+   warned 7 dates 6 breaks 1 errors [0.126593, 0.1476719, 0.125514]
+   order backward zero outcomes False
+   warned 7 dates 6 breaks 1 errors [0.1663422, 0.1431926, 0.1666667]
+2014-2017 | no label -> not usable
+   order forward zero outcomes False
+   warned 5 dates 5 breaks 1 errors [0.1996096, 0.1697241, 0.2]
+   all 88691 breaks 56 dates 938 errors [0.0021138, 0.0020998, 0.0118892, 0.002114]
+   saved, month bootstrap 0.029885460633473894 [-0.01015322  0.10984678]
+   order forward zero outcomes True
+   warned 5 dates 5 breaks 1 errors [0.1443451, 0.1584846, 0.1502056]
+   order backward zero outcomes False
+   warned 5 dates 5 breaks 1 errors [0.1992033, 0.1693476, 0.2]

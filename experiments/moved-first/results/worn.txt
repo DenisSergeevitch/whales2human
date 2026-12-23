@@ -1,0 +1,50 @@
+sw134a: worn from 0 to 25094 s of 26174
+sw115b: worn from 25 to 3268 s of 9494
+sw085a: worn from 809 to 34649 s of 37911
+sw100b: worn from 0 to 36301 s of 38223
+sw119b: worn from 0 to 33473 s of 40809
+sw061b: worn from 493 to 28508 s of 35069
+sw133a: worn from 0 to 23709 s of 29965
+sw078a: worn from 4454 to 38146 s of 43615
+sw097a: worn from 446 to 25127 s of 26573
+sw090a: worn from 992 to 36562 s of 39795
+sw078c: worn from 3289 to 36181 s of 43806
+sw078b: worn from 1919 to 18929 s of 18930
+sw119a: worn from 759 to 35162 s of 41379
+sw103a: worn from 0 to 21957 s of 44695
+sw090b: worn from 0 to 34181 s of 36121
+sw114b: worn from 0 to 25435 s of 41072
+sw091b: worn from 5819 to 31653 s of 35655
+sw091a: worn from 6 to 33460 s of 40304
+sw100a: worn from 475 to 17192 s of 21049
+sw106a: worn from 9963 to 31438 s of 32923
+sw114a: worn from 3076 to 27770 s of 40875
+sw106b: worn from 262 to 34182 s of 39407
+sw078a sw078b no copies
+sw078a hears sw078c: copies   9, offset   +2466.8 s, same gaps             surface   0/  0  below   0/  0
+sw078a hears sw078c: copies   9, offset   +2466.8 s, same number of clicks surface   0/  0  below   0/  0
+sw078b sw078a no copies
+sw078b sw078c copies on one clock 4 - left out
+sw078c hears sw078a: copies   9, offset   -2466.8 s, same gaps             surface   0/ 55  below   0/  0
+sw078c hears sw078a: copies   9, offset   -2466.8 s, same number of clicks surface   0/ 55  below   0/  0
+sw078c sw078b copies on one clock 4 - left out
+sw090a hears sw090b: copies 176, offset   +1449.7 s, same gaps             surface   1/ 42  below 104/141
+sw090a hears sw090b: copies 176, offset   +1449.7 s, same number of clicks surface   4/ 42  below 133/141
+sw090b hears sw090a: copies 176, offset   -1449.7 s, same gaps             surface  11/ 21  below  93/123
+sw090b hears sw090a: copies 176, offset   -1449.7 s, same number of clicks surface  18/ 21  below 119/123
+sw091a hears sw091b: copies  60, offset   +2000.2 s, same gaps             surface   0/ 18  below   1/  1
+sw091a hears sw091b: copies  60, offset   +2000.2 s, same number of clicks surface   0/ 18  below   1/  1
+sw091b hears sw091a: copies  60, offset   -2000.2 s, same gaps             surface   0/ 21  below   1/  1
+sw091b hears sw091a: copies  60, offset   -2000.2 s, same number of clicks surface   0/ 21  below   1/  1
+sw100a sw100b copies on one clock 1 - left out
+sw100b sw100a copies on one clock 1 - left out
+sw106a sw106b no copies
+sw106b sw106a no copies
+sw114a sw114b no copies
+sw114b sw114a no copies
+sw119a hears sw119b: copies  74, offset   +1870.2 s, same gaps             surface   0/  0  below  53/ 73
+sw119a hears sw119b: copies  74, offset   +1870.2 s, same number of clicks surface   0/  0  below  73/ 73
+sw119b hears sw119a: copies  74, offset   -1870.2 s, same gaps             surface   1/  2  below  51/ 71
+sw119b hears sw119a: copies  74, offset   -1870.2 s, same number of clicks surface   1/  2  below  71/ 71
+same gaps: pairs 2, loss at the surface +47 points, shifted +6, excess +42 (+11 to +71), one-sided p 0.0018
+same number of clicks: pairs 2, loss at the surface +48 points, shifted +1, excess +47 (+21 to +75), one-sided p 0.0002

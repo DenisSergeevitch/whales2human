@@ -50,6 +50,8 @@ The [review index](dive-windows.md) compares 10 m and 30 m crossings on the same
 
 [T01 pitch cycles](../failed/pitch-cycles.md) tested ongoing movement. A fast opening failed to predict more regular pitch in a ten-second window. The separate date had no eligible fast opening.
 
+[Pitch rhythm on paired tags](../failed/paired-pitch-rhythm.md) also lost on all four dates. After an evenly spaced opening, adding the caller's earlier movement made the timing of the other tag’s next rises and falls harder to predict.
+
 [Switches over four codas](../failed/turns-motion.md) raised single-wearer
 speed error. Three paired dates left joint motion unresolved. In 41 of
 49 windows with both wearers moving down later, both already had positive
@@ -61,6 +63,8 @@ The [vertical braking forecast](../failed/vertical-braking.md) fixed direction
 before the opening and tested slower travel during the ongoing rise or descent.
 Opening speed increased forecast error on both reused date panels. Compare the
 next rule with the recipient's speed and the sender's own motion on synchronized tags.
+
+The [search pace audit](pace-before-tilt.md) found 25 decisions with late movement inputs on revised clocks. At the first eligible warning before detectable tilt, only one date supplied departures, one after each pace.
 
 ## Proposed test
 

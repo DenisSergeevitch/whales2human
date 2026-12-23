@@ -55,7 +55,7 @@ This check was added after scoring. The 24 mild sevens in the three groups have 
 ## What this cannot exclude
 
 - **Selective merging.** Random merges chosen to slow smoothly also lie near the library: 157 of 2,000 sets were as close as the primary group, and 7 of 2,000 as close as the birth group. The plan set this comparison aside because intact calls would rarely clear it. An annotator who merged only pairs that sound like one call remains possible.
-- **A rhythm that follows any quick third gap.** This page has no control for it. [#1323](https://github.com/DenisSergeevitch/whales2human/pull/1323), still open, adds one. There the Caribbean difference becomes much weaker once the third gap is matched, and Pacific calls with the same opening do not share the rhythm.
+- **A rhythm that follows any quick third gap.** This page has no control for it. [#1323](https://github.com/DenisSergeevitch/whales2human/pull/1323) adds one. There the Caribbean difference becomes much weaker once the third gap is matched, and Pacific calls with the same opening do not share the rhythm.
 - **A minority of merges.** With a quarter of rows merged the test would still pass about every second time.
 - **The same whales.** All recordings are Caribbean. Units and individuals may repeat, and one laboratory's conventions may run through the manual tables. This is transfer across dates, not across populations.
 - **Few calls.** There are 22, and the birth is one encounter. Four dates supply eight of the twelve primary calls.

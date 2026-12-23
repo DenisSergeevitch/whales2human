@@ -51,7 +51,7 @@ Data: [Sharma et al. dialogue table](../../SOURCES.md#s01-dominica-dialogues). D
 - **Shuffled cue** (1,000 permutations within date and stratum): median +0.00306, 95th percentile +0.00783. p = 0.8262.
 - **Rotated cue** (1,000 rotations within recording and caller): median +0.00308, 95th percentile +0.00532. p = 0.9481.
 - **Pooled coefficient** +0.1582 (expected positive).
-- **Later dates** (reuse check): −0.00730, positive on 3/6.
+- **Later dates** (reuse check): −0.00730, positive on 3/6. *Post hoc sensitivity checks, added 2026-12-22 in [#1654](https://github.com/DenisSergeevitch/whales2human/pull/1654):* −0.00960, 2/5 without 1 April 2015, and −0.00645, 1/3 with those dates also joined when at most three days apart. Both use calendar gaps only and do not show that 31 March and 1 April are one encounter: the first has codas of units F and U, the second of unit S, with no identified whale in common. Six dates joined by recorded unit (S, J, A): +0.00246, 2/3. Joined by an identified whale in common: −0.00656, 2/4. All three units were also recorded on development dates ([units and whales by date](../../experiments/README.md#1654-s01-later-dates)). The sign depends on the grouping. The verdict comes from the development dates and stays.
 
 **Reading.** The gain is smaller than the median gain from a shuffled cue (+0.00306) or a rotated one (+0.00308). Whatever the model picks up belongs to the date or recording, not to the paired coda. Later dates lost.
 

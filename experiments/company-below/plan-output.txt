@@ -1,0 +1,13 @@
+  sw02_254: complete hunts a5 b1 c3 | companion starts, at least 5 min after the listener's own: 14
+  sw14_119: complete hunts a7 b3 | companion starts, at least 5 min after the listener's own: 11
+  sw15_061: complete hunts b4 c4 | companion starts, at least 5 min after the listener's own: 6
+  sw15_078: complete hunts a7 b2 c6 d23 | companion starts, at least 5 min after the listener's own: 44
+  sw15_090: complete hunts a2 b2 | companion starts, at least 5 min after the listener's own: 4
+  sw15_091: complete hunts a5 b3 | companion starts, at least 5 min after the listener's own: 8
+  sw18_140: complete hunts a5 b7 | companion starts, at least 5 min after the listener's own: 12
+  sw21_215: complete hunts a8 b6 | companion starts, at least 5 min after the listener's own: 12
+  sw03_253: complete hunts a5 b11 c5 | companion starts, at least 5 min after the listener's own: 38
+  pm10_222: complete hunts a6 b9 | companion starts, at least 5 min after the listener's own: 14
+  pm10_228: complete hunts a19 b12 | companion starts, at least 5 min after the listener's own: 29
+measured clocks: about 55 cases still hunting. Found if a hunt is prolonged by 0 min 3%, 2 min 45%, 4 min 96%, 6 min 100%, 8 min 100%
+with the two Azores dates: about 74 cases still hunting. Found if a hunt is prolonged by 0 min 5%, 2 min 66%, 4 min 100%, 6 min 100%, 8 min 100%

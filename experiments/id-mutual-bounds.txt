@@ -1,0 +1,8 @@
+transfer 14 pairs
+common 54 2 2 0
+separate 54 7 7 2
+replay 20 16 11
+interior 46 pairs
+common 20 0 0 0
+separate 20 0 0 0
+replay 4 1 4

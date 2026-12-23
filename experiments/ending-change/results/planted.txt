@@ -1,0 +1,5 @@
+pull of 0.0 found in 0.02 of sets
+pull of 0.1 found in 0.15 of sets
+pull of 0.2 found in 0.45 of sets
+pull of 0.3 found in 0.73 of sets
+pull of 0.5 found in 0.90 of sets

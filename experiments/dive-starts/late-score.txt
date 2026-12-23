@@ -1,0 +1,18 @@
+all: 297 held-out starts, clicks beyond by over 10, 30, 60, 100 s: 60%, 42%, 23%, 14%
+ble: 176 held-out starts, clicks beyond by over 10, 30, 60, 100 s: 50%, 36%, 19%, 12%
+wil: 92 held-out starts, clicks beyond by over 10, 30, 60, 100 s: 80%, 59%, 34%, 18%
+sav: 12 held-out starts, clicks beyond by over 10, 30, 60, 100 s: 83%, 50%, 25%, 25%
+chb: 17 held-out starts, clicks beyond by over 10, 30, 60, 100 s: 35%, 12%, 6%, 6%
+all: 273 held-out ends, clicks beyond by over 10, 30, 60, 100 s: 63%, 46%, 29%, 22%
+ble: 199 held-out ends, clicks beyond by over 10, 30, 60, 100 s: 61%, 47%, 30%, 22%
+wil: 36 held-out ends, clicks beyond by over 10, 30, 60, 100 s: 67%, 42%, 28%, 22%
+sav: 21 held-out ends, clicks beyond by over 10, 30, 60, 100 s: 67%, 48%, 33%, 29%
+chb: 17 held-out ends, clicks beyond by over 10, 30, 60, 100 s: 76%, 41%, 18%, 6%
+as planned {'start': 297, 'end': 273}
+  start then start   36 pairs on  25 station-days,  14 within 2 min,   14.0 by chance, ratio 1.00 (0.69 to 1.35), p up 0.559, down 0.584
+  end then end     25 pairs on  18 station-days,  11 within 2 min,   13.3 by chance, ratio 0.83 (0.56 to 1.07), p up 0.904, down 0.198
+  end then start   64 pairs on  32 station-days,   9 within 2 min,   13.8 by chance, ratio 0.65 (0.30 to 1.04), p up 0.950, down 0.093
+moved {'start': 258, 'end': 214}
+  start then start   33 pairs on  24 station-days,  12 within 2 min,   12.9 by chance, ratio 0.93 (0.58 to 1.30), p up 0.693, down 0.442
+  end then end     14 pairs on  11 station-days,   6 within 2 min,    7.6 by chance, ratio 0.79 (0.44 to 1.10), p up 0.893, down 0.262
+  end then start   49 pairs on  25 station-days,   8 within 2 min,    8.2 by chance, ratio 0.97 (0.44 to 1.61), p up 0.587, down 0.563
