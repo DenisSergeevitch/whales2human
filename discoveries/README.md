@@ -26,9 +26,9 @@ A **coda** is a short pattern of clicks. A **gap** is the interval from one clic
 | [Shared depth](shared-depth.md) | At which depth a whale's neighbours hunt in the same minute | Held in a later season, nearly all from one site, but there range may explain it. In two other seasons it does not. The next movement is not settled | One failed prediction, a leak found in review, strangers at the same range, same-day neighbours as a control, every recording |
 | [Neighbours and the older course](group-keeps-course.md) | What a neighbour's movement adds to the past of the group | Shared course and depth held in a third season under a frozen plan. The rest is post hoc. Nearly all from one site | One failed test, one that passed but says less than hoped, simulated whales, every whale and minute |
 | [Other whales, old tapes and detectors](other-whales.md) | None. Reproducible background and archive cautions | Exploratory (T-1574) | Blue whale pitch & spacing replay (`daily.csv`, `sample_calls.csv`, `score.py`) plus cited archive cautions |
-
 | [W01 length split](closing-ceiling.md) | How the W01 matched rows split by final length and by trigger click | Qualification (T-184), reanalysis | Outcome-based length split, trigger-click table, restricted long-coda test, independent recount |
 | [T01 60 s crossing](t01-deeper-endpoint.md) | Whether a shallow listener crosses 30 m within 60 s of a non-focal coda | Evidence gap (T-239), reanalysis | 37 windows, 0 crossings within 60 s, overlap with #2 |
+
 Some findings predict recorded structure. Others describe the caller's own behavior. The [recipient question](../theories/current/dive-intention.md) remains open. See [unsuccessful tests](../theories/failed/) before proposing a new experiment.
 
 For results from other teams, with how firmly each is supported and which have an open rival explanation, see [What published research already supports](published.md). Nothing on that page counts as a check here.

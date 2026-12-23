@@ -355,11 +355,61 @@ def test_audit_subcommand() -> None:
         assert det.returncode == 1, det.stdout
         assert "LOG.md: PR #501 row is detached from the table" in det.stderr, det.stderr
         assert "SOURCES.md: PR #501 row is detached from the table" in det.stderr, det.stderr
-        assert "theories/failed/README.md: PR #501 row is detached from the table" in det.stderr, det.stderr
+        assert "theories/failed/README.md: line " in det.stderr and "row is detached from the table" in det.stderr, det.stderr
         det_nobase = run([sys.executable, "-I", str(TOOL), "--root", str(repo), "audit", "--pr", "501"])
         assert det_nobase.returncode == 1, det_nobase.stdout
         assert "LOG.md: PR #501 row is detached from the table" in det_nobase.stderr, det_nobase.stderr
         assert "SOURCES.md: PR #501 row is detached from the table" in det_nobase.stderr, det_nobase.stderr
+
+        # 4. Verify audit catches detached/malformed rows in LOG.md Open tracks (including 5-col shifted PR),
+        #    theories/current/README.md, and discoveries/README.md (including diff-changed rows with older IDs)
+        run(["git", "checkout", "-b", "pr-502", "main"], cwd=repo)
+        (repo / "theories" / "current").mkdir(parents=True, exist_ok=True)
+        (repo / "theories" / "current" / "README.md").write_text(
+            "# Current\n\n| Track | Status |\n| --- | --- |\n| [T-1](a.md) | ok |\n",
+            encoding="utf-8",
+        )
+        (repo / "discoveries").mkdir(parents=True, exist_ok=True)
+        (repo / "discoveries" / "README.md").write_text(
+            "# Discoveries\n\n| Record | Prediction | Status | Inspect |\n| --- | --- | --- | --- |\n| [W01](a.md) | p | s | i |\n",
+            encoding="utf-8",
+        )
+        (repo / "theories" / "current" / "a.md").write_text("# A\n", encoding="utf-8")
+        (repo / "discoveries" / "a.md").write_text("# A\n", encoding="utf-8")
+        log_orig = (repo / "LOG.md").read_text(encoding="utf-8")
+        (repo / "LOG.md").write_text(
+            "## Open tracks\n\n| ID | Take this on | Evidence | Owner and PR |\n| --- | --- | --- | --- |\n| T-1 | A | E | @a |\n\n"
+            + log_orig,
+            encoding="utf-8",
+        )
+        run(["git", "add", "."], cwd=repo)
+        run(["git", "commit", "-m", "Add index tables on base"], cwd=repo)
+        base_502 = run(["git", "rev-parse", "HEAD"], cwd=repo).stdout.strip()
+
+        with (repo / "DISCOVERY_REVIEWS.md").open("a", encoding="utf-8") as f:
+            f.write("\n2026-12-23 · [#502](https://example.com/pull/502) · No discovery changed.\n")
+        log_502 = (repo / "LOG.md").read_text(encoding="utf-8").replace(
+            "| T-1 | A | E | @a |\n\n",
+            "| T-1 | A | E | @a |\n| T-99 | Extra | pipe | breaks | @a · [#502](https://example.com/pull/502) |\n\n| T-502 | Detached | E | @a · [#502](https://example.com/pull/502) |\n\n",
+        ) + "| 2026-12-23 | T-502 | @a | [#502](https://example.com/pull/502) | Q | R | V | S01 |\n"
+        (repo / "LOG.md").write_text(log_502, encoding="utf-8")
+        st502 = (repo / "SOURCES.md").read_text(encoding="utf-8").replace(
+            "\n\nFor a new entry use the date,",
+            "\n| 2026-12-23 | @a · [#502](https://example.com/pull/502) | T-502 | S01 |\n\nFor a new entry use the date,",
+        )
+        (repo / "SOURCES.md").write_text(st502, encoding="utf-8")
+        with (repo / "theories" / "current" / "README.md").open("a", encoding="utf-8") as f:
+            f.write("\n| [T-99](a.md) | detached older ID | extra col |\n")
+        with (repo / "discoveries" / "README.md").open("a", encoding="utf-8") as f:
+            f.write("\n| [W99](a.md) | p | Qualification (T-99) | i |\n")
+        run(["git", "add", "."], cwd=repo)
+        run(["git", "commit", "-m", "PR 502 with detached/malformed index tables"], cwd=repo)
+        det502 = run([sys.executable, "-I", str(TOOL), "--root", str(repo), "audit", "--pr", "502", "--base", base_502])
+        assert det502.returncode == 1, det502.stdout
+        assert "LOG.md: Open tracks row for PR #502 has 5 columns (expected 4)" in det502.stderr, det502.stderr
+        assert "LOG.md: Open tracks row for PR #502 is detached from the table" in det502.stderr, det502.stderr
+        assert "theories/current/README.md: line " in det502.stderr and "has 3 columns (expected 2)" in det502.stderr, det502.stderr
+        assert "discoveries/README.md: line " in det502.stderr and "row is detached from the table" in det502.stderr, det502.stderr
     print("PASS: audit verifies real PR #1290 and catches misplaced/detached rows and broken links")
 
 
