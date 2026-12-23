@@ -1,6 +1,6 @@
-# T-1817 · Do sleeping sperm whales jolt as dreamers do?
+# T-1817 · Do resting sperm whales jolt late, as dreamers do?
 
-**No. They jolt at the start of a rest and not at its end.** If jolts belonged to a late stage of sleep like our dreams, they should pile up late. Of 74 jolts in 31 rests 52 fall in the first half (mean place .37, .50 by chance). Most of this excess comes while the whale still hangs head down, 24 jolts an hour against 6 to 9 once it is head up. Whether falling asleep or the pose makes it, these records cannot say.
+**No.** If jolts belonged to a late stage of sleep like our dreams, they should pile up late in a rest. Of 74 jolts in 31 upright rests 52 fall in the first half (mean place .37, .50 by chance). That early excess was not planned, and it sits in the time while the whale still hangs head down: 24 jolts an hour there, against 6 to 9 once it is head up. With the pose held no early excess is shown (p = .18).
 
 2026-12-23 · planned prediction failed, the reverse found after the score · @boris-timofeenko · [#1817](https://github.com/DenisSergeevitch/whales2human/pull/1817) · follows [T-1621](../current/asleep.md) and [#1773](https://github.com/DenisSergeevitch/whales2human/pull/1773) · [Plan](../../experiments/dreams/plan.md) in [8e613ee](https://github.com/boris-timofeenko/whales2human/commit/8e613ee3bf4b317b3cd1a104158f92c43d57986c), before the time of any jolt was looked at · [Output](../../experiments/dreams/results/)
 
@@ -21,12 +21,12 @@ By the plan this is "in series only". Series alone say little: jolts crowded int
 
 ## The reverse
 
-Found after the score, so exploratory. For a place that far from the middle on either side p = .002.
+Found after the score, so exploratory. For a place that far from the middle on either side p = .002, counted over jolts. Over rests it is 18 of 25 with jolts (p = .04), over whales 5 of 5 (p = .06).
 
 - **It is not the first moments.** With four minutes cut off at each end the place is .378 (p = .01).
-- **It is not one whale.** Without any one of the five it stays at .33 to .39 (p ≤ .015). SOPH alone shows nothing (.49, 20 jolts).
+- **It is not one whale.** Without any one of the five it stays at .33 to .39 (p ≤ .015). One tag, 090b, holds 27 of the 74 jolts. Without it the place is .415 (p = .03). SOPH alone shows nothing (.49, 20 jolts).
 - **It does not depend on the threshold,** 4, 6 or 9 times the usual push.
-- **It is not a body that still rocks.** With the slow turning of the body held equal the first half has 2.4 times as many (p = .002).
+- **It is not a body that still rocks.** With the slow turning of the body held equal the first half has 2.4 times as many (chance .67 to 1.65, p = .005, jolts turned only within the steady or the rocking seconds).
 
 ## Time or pose?
 
@@ -37,18 +37,19 @@ FORK and PINCHY hang head down first and turn head up once, 3 to 10 minutes into
 | Head down | 24 an hour (30 jolts) | no such time |
 | Head up | 9 an hour (19) | 6 an hour (22) |
 
-- With the pose held, early beats late 1.6 times (p = .009).
+- With the pose held, early beats late 1.6 times, and chance gives .62 to 1.85 (p = .18).
 - With the half held, head down beats head up 2.3 times (p = .18).
+- In the time head up alone the place is .465 (p = .43).
 - In the 14 rests without a turn the place is .415 (p = .09).
 
-So a part belongs to the start of the rest whatever the pose, and a part may belong to hanging head down. People jolt as they fall asleep. That would fit, and so would a whale that corrects its balance head down. **We claim neither.**
+**So an early excess is not shown outside the head-down phase.** A first version of this page said it was, with p = .009. That test turned the jolts in a circle over the whole rest and so moved them from one pose into the other. @siriusfreak found the fault in an independent recount. A whale that corrects its balance head down would make such jolts, and so would one that falls asleep. We claim neither.
 
 **Next decisive test.** New whales that rest head up from the start. Frozen: more than half of their jolts fall in the first 40% of the rest, one-sided p < .05 against turned rests. If not, it is the pose.
 
 ## What to preserve
 
 - A jolt is a push on the tag. It can be a muscle, a neighbour or a sound. PINCHY had three jolts, and two came within 5 s of one of FORK beside it, 0.1 expected.
-- Look for a change of pose before reading a trend in a rest as a stage of sleep.
+- Look for a change of pose before reading a trend in a rest as a stage of sleep. And when a class is held, turn the events only within it.
 
 ## Limits
 
