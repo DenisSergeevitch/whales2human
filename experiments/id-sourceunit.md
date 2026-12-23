@@ -1,6 +1,6 @@
 # Prior photographic links fall short of a supplied social unit
 
-[Plan afc0ab860](id-sourceunit-plan.md) · [Sessions](id-sourceunit-sessions.csv) · [Status counts and date omissions](id-sourceunit-summary.csv)
+[Plan 7183050c7](id-sourceunit-plan.md) · [Sessions](id-sourceunit-sessions.csv) · [Status counts and date omissions](id-sourceunit-summary.csv)
 
 No independently timed query unit is available here. S19A Unit stays
 constant within deployment, S120 records field days and the retrospective
@@ -50,10 +50,10 @@ measures dependence between days. [#1093](../theories/failed/unit-arrival.md)
 predicts unit visits. The new comparison here uses only earlier
 photographic clusters to restrict the acoustic reference list.
 
-Replay with the checked S19A and S1663B inputs, sourcefrontier 06b48be80
-and sourcebalance 2e664ce56. The script rechecks association sets by
+Replay with the checked S19A and S1663B inputs, the included sourcefrontier
+and sourcebalance tables. The script rechecks association sets by
 incrementally building a strictly earlier graph.
 
 ```sh
-../inputs/env/bin/python -IB experiments/id_sourceunit.py ../inputs ../research-id-sourcefrontier/experiments/id-sourcefrontier-distances.csv ../research-id-sourcebalance/experiments/id-sourcebalance-sessions.csv
+python3 -IB experiments/id_sourceunit.py ../inputs experiments/id-sourcefrontier-distances.csv experiments/id-sourcebalance-sessions.csv
 ```

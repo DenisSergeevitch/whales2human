@@ -1,6 +1,6 @@
 # A camera clock cannot certify a pre-query cue here
 
-[Plan 597de262a](id-sourcetime-plan.md) · [Session bounds](id-sourcetime-sessions.csv)
+[Plan 4ffd45e81](id-sourcetime-plan.md) · [Session bounds](id-sourcetime-sessions.csv)
 
 No photo ID in these inputs can be certified as available before the first
 coda used by a query. A strict same-day gate would abstain on all 19
@@ -53,5 +53,5 @@ times when IDs became available. A missing photo cannot exclude a whale.
 Replay with the sourcephotos inputs plus S19A and S58B from shortlist.py.
 
 ```sh
-../inputs/env/bin/python -IB experiments/id_sourcetime.py ../inputs ../research-id-sourcefrontier/experiments/id-sourcefrontier-distances.csv ../research-id-sourcebalance/experiments/id-sourcebalance-sessions.csv
+python3 -IB experiments/id_sourcetime.py ../inputs experiments/id-sourcefrontier-distances.csv experiments/id-sourcebalance-sessions.csv
 ```

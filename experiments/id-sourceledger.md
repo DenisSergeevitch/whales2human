@@ -36,6 +36,8 @@ The repeated labels cover 576 events on 12 deployments over ten dates. Seven lat
 
 [Photo-date reassignment](id-sourcephotos.md) gives four correct singletons whenever all four returning labels remain visible. Using the most recent earlier photo day instead gives no hits and two incorrect singleton suggestions.
 
+[Clock audit](id-sourcetime.md) finds no same-day photo ID certified available before the query. [Earlier social links](id-sourceunit.md) give two correct and three wrong singleton suggestions on the 128+ panel. [Time to eligibility](id-sourcewait.md) exceeds one hour after the first 16 measurements for three of four supported returns.
+
 ## Replay
 
 Python 3.11 and openpyxl 3.1.5. Under ../inputs supply S19A/retagged.csv, both S58B tables, S01/DominicaCodas.csv and independentset/photo.xlsx as in #2129. All hashes checked. Only derived counts and session indices are saved.
