@@ -40325,6 +40325,34 @@ python3 -I experiments/w04_recount_scout.py --vachon "$D/S28V/rsos211737_si_002.
 
 The frozen lines print unchanged. Then come `SENSITIVITY (post-freeze, not the frozen rule; after @egbred, #1011)`, the kept rows (`--s07-keep`, default `44.1k mono,120k`) at **43/69** found (`120k: 19/20`, `44.1k mono: 24/49`), and the other rows at 101/1131 (`44.1k stereo: 0/2`, `48k: 9/92`, `96k: 1/2`, `no S07 clip: 91/1035`). Without `--s07-classes`, the output is byte-identical to the previous version (checked with `cmp`).
 
+## W04 on the museum master tapes
+
+[#1818](https://github.com/DenisSergeevitch/whales2human/pull/1818) ran [T-63](../theories/current/w04-recount.md#on-the-museums-master-tapes)'s frozen rule on whole-tape Watkins masters ([plan](w04-master-recount-plan.md)). Nothing was located, so no clip was cut. The locate step can be repeated. It needs numpy and scipy and was run with Python 3.14.10, numpy 2.5.5 and scipy 1.18.1.
+
+**Without the audio.** The detected peaks of the four tapes that hold hits (81032, 90009, 90033, 90040) are in [`w04-master-recount-peaks/`](w04-master-recount-peaks/), one text file per channel, as whole sample positions. They repeat those tapes' calibration, decoy gates and searches exactly. From the clone's root, with the [S28V](../SOURCES.md#s28v-caribbean-repertoires) workbook in `$D/S28V/`:
+
+```bash
+for t in 81032 90009 90033 90040; do
+  python3 -I experiments/w04_master_recount.py --vachon "$D/S28V/rsos211737_si_002.xlsx" \
+    --cases experiments/w04-transfer-cases.csv --peaks experiments/w04-master-recount-peaks \
+    --tapes $t > "$D/w04-$t.txt" &
+done; wait
+```
+
+Each tape takes 4 to 10 minutes with the four side by side. Every line about a tape equals its line in [`w04-master-recount-locate.txt`](w04-master-recount-locate.txt). Cases on other tapes read `NOT IN THIS RUN`. This checks everything after the detector. Checking the detector needs the audio.
+
+**With the audio.** [`w04-master-recount-files.csv`](w04-master-recount-files.csv) gives the museum's file name, media identifier and link for each of the 39 channel files, and the catalogue page of the seven tapes for which we have one. We found no catalogue page for 90033, 90036, 90039 and 90040, only their media identifiers. Open the links by hand in a browser: the site ([S1818M](../SOURCES.md#s1818m-watkins-master-tapes)) does not admit automated downloads. Put each tape's files in `$D/S63M/<tape>/` under the names in [`w04-master-recount.sha256`](w04-master-recount.sha256), outside the clone, and do not repost them. Put the [S28V](../SOURCES.md#s28v-caribbean-repertoires) workbook in `$D/S28V/`. From the clone's root:
+
+```bash
+echo "71aa89c761d3f69995dafb7bbffcacdb37212b0186289ee23790bb9ee556ac60  experiments/w04-transfer-cases.csv" | sha256sum -c -
+python3 -I experiments/w04_master_recount.py --vachon "$D/S28V/rsos211737_si_002.xlsx" \
+  --cases experiments/w04-transfer-cases.csv --masters "$D/S63M" \
+  --manifest experiments/w04-master-recount.sha256 --cache "$D/recount-masters/peaks" \
+  --clips "$D/recount-masters/clips" --key "$D/recount-masters/SEALED_KEY.json"
+```
+
+It took 77 minutes on one laptop core: about 20 for peak detection, which `--cache` keeps for reruns, and the rest for the fits. With `--manifest` the output starts with one line reporting the check, then matches [`w04-master-recount-locate.txt`](w04-master-recount-locate.txt) line for line. Expect `Reading A: hits located 0/7`, `Reading B: hits located 0/7`, `Clip plan: 0 codas from 0 recordings` and an empty key. No step needs a manual choice. The counting protocol the blind counters would receive is [`w04-master-recount-protocol.md`](w04-master-recount-protocol.md).
+
 ## Moving whole call sequences
 
 [T-1268 result](../theories/failed/pause-phase.md) · [Plan](pause-phase-plan.md).
@@ -44666,6 +44694,32 @@ python3 -I -B experiments/rhythm_evidence.py "$D" --power --detail
 ```
 
 The [historical check](rhythm-evidence-history.md) gives 4,109 donors and a Brier advantage of .001655 over the 50 ms timing control. Expect 1,471 earlier and 269 later episodes, plus 87 on the EC2 date. The earlier concentration limit fails. Without flags the last script prints exposure, divergence and classification diagnostics. Add `--power` for the [optimal power calculation](rhythm-evidence-power.md). Primary intervals in hundred-millionths are 21075502 to 21119275 and 15041956 to 15074319. Add `--detail` for concentration, sign and mark-free windows examined after the gate failed.
+
+## Listener plan
+
+[T-1816 · Does a heard coda help to forecast the next movement?](listener-plan/plan.md) · [Result](../theories/failed/heard-codas-next-move.md) · @yesetsissenov with Claude. Python 3.13, `numpy==2.5.5 scipy==1.18.1 scikit-learn==1.10.0`. The scripts import neighbours, so use `-s -E`, not `-I`. `$D` holds [S19A](../SOURCES.md#s19a-retagged-deployment) as `s19a.csv`, the [S06](../SOURCES.md#s06-depth-and-posture) v2 archive as `v2.zip` and `accessory.csv.zip` of [S1514G](../SOURCES.md#s1514g-gulf-of-california-depths).
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+L=experiments/listener-plan
+python3 -s -E $L/movement.py s06 "$D/v2.zip" "$D/move"
+python3 -s -E $L/movement.py movebank "$D/accessory.csv.zip" "$D/move"
+python3 -s -E $L/forecast.py "$D/move" "$D/models"               # about 10 minutes
+python3 -s -E $L/listener.py counts "$D/s19a.csv" "$D/move"
+python3 -s -E $L/listener.py copies "$D/s19a.csv" "$D/move"
+python3 -s -E $L/power.py test "$D/s19a.csv" "$D/move" "$D/models"   # half a minute
+python3 -s -E $L/power.py past "$D/s19a.csv" "$D/move" "$D/models"
+python3 -s -E $L/power.py table $L/power.csv
+python3 -s -E $L/power.py trials "$D/s19a.csv" "$D/move" "$D/models" "1 in 5" 1 3 199
+```
+
+Expect 1,923 moments on 13 dates, 999 copies on every date, and [test.txt](listener-plan/test.txt) from `test`. `past` replaces the sensor rows after t − 5 by noise and must report 0 changed inputs 39 times. `table` prints [power.txt](listener-plan/power.txt). The last command repeats the first three lines of that world in [power.csv](listener-plan/power.csv), about 5 s a trial. All codas in these commands are displaced by at least 60 s or come from another date. `movement.py` also writes about 550 MB of sensor rows to `$D/move/raw`. The real pairing was run once, on 23 December 2026, in half a minute:
+
+```sh
+python3 -s -E $L/listener.py real "$D/s19a.csv" "$D/move" "$D/models" --plan-commit 01040dacd5abd343a8c0baf0f147d841617c1fd9
+```
+
+It prints [result.json](listener-plan/result.json): "Not shown", main places 618 (all dates) and 723 (without 2 March 2015), control 425. The command refuses while `result.json` exists, or if the plan commit is on no remote branch of your clone. To repeat it, fetch that commit from the fork and move `result.json` away. The frozen plan still says "Nothing has been scored". That was true until this run. The programs read the S06 headings as published, [known errors](../theories/failed/heard-codas-next-move.md#limits) included.
 
 ## T-1747 Vowel length
 
