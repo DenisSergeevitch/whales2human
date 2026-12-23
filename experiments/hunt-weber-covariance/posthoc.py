@@ -4,6 +4,7 @@ It does not alter or rescue the frozen primary decision.
 from __future__ import annotations
 
 import importlib.util
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -60,7 +61,7 @@ def tag_sensitivity(g: np.ndarray) -> tuple[float, float] | None:
 
 
 def main() -> None:
-    raw = score.load(Path("../private/clall.txt"))
+    raw = score.load(Path(sys.argv[1]))
     counts = {"gamma_or_lag": 0, "q": 0, "e_empty": 0,
               "e_variance": 0, "implied_variance": 0}
     tags_all, tags_same, tags_plain = [], [], []
@@ -146,4 +147,6 @@ def main() -> None:
 
 
 if __name__ == "__main__":
+    if len(sys.argv) != 2:
+        raise SystemExit("usage: posthoc.py <clall.txt>")
     main()
