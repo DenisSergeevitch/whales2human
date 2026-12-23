@@ -1301,6 +1301,8 @@ interpretation audit, not a held-out test or biological replication. See the
 
 [T-1900 · The turn of sleeping sperm whales](sleep-spin/README.md)
 
+[T-1908 · Searching clicks belly up](belly-up/README.md)
+
 [T-1017 · Replay the two-tag spectral comparison](spectral-imitation.md#replay) · Inconclusive across dates.
 
 [T-1359 · Do our plans determine our results? Twelve recalculated without their code](plan-only/README.md)
@@ -19775,6 +19777,19 @@ Expect 337 primary cases, 54 sharp and 37 sevens across six scored dates. Equal-
 
 The third command reuses the frozen cohort and scorer for the post hoc review checks. Expect 51/337 calls with a prior same-role proxy with seven or more visible marks, 31 on 2 March, and 18/37 sevens without one. Equal-date Brier loss is .068978305 with log gap 3 added to the frozen baseline and .067555160 with log gap 3 and sharpness, a gain of +.001423144 beyond log gap 3. The frozen contrast gains +.002877102 after deleting 31 March and refitting.
 
+## W04 stepwise continuation contrast
+
+[Plan](w04-step-hazard-plan.md) · [Result](../theories/failed/w04-seventh-spike.md) · [S01](../SOURCES.md#s01-dominica-dialogues).
+
+Use the pinned S01 dialogue CSV from the [Zenodo mirror](https://doi.org/10.5281/zenodo.10817697), whose listing carries CC BY 4.0, and verify SHA-256 `1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2`. The pinned GitHub table has no separate dataset license identified. Do not redistribute source rows or audio. Python 3 standard library; the two implementations use independent Decimal/index and Fraction/all-pairs reconstructions.
+
+```sh
+python -I experiments/w04_step_hazard.py "$D/S01/sperm-whale-dialogues.csv"
+python -I experiments/w04_step_hazard_check.py "$D/S01/sperm-whale-dialogues.csv"
+```
+
+Expect 2,490 source rows, 362 eligible prefixes after the as-of-click-four competitor screen, 56 sharp and 306 mild calls. Five dates have both classes at risk through every transition. Equal-date sharp-minus-mild differences for 4→5, 5→6, 6→7 and 7→8 are +0.000980392, +0.574285425, +0.117130435 and +0.244047619; date-equal `L=−0.155974044` (leave-one-date-out range −0.302110 to −0.025144). The pooled transition differences are +0.003268, +0.531382, +0.251634 and +0.115385, giving pooled `L=+0.034955880`. A post-score owner-review diagnostic prints all per-date differences and denominators; March 2 has 41/56 sharp calls and `L=+0.150675842`, while Apr29 has one sharp five-click call and no 6→7 sharp risk set. The independent recount must match screening, transition counts, dates and contrasts to nine decimals. A first implementation screened with marks after click four; it had 55 competitors and 352 eligible rows. That implementation error is disclosed in the result page; the corrected frozen rule retains only competitor marks through the fourth click.
+
 ## W04 equal alarm counts
 
 [Plan](fourth-budget-plan.md) · [Result](../theories/failed/fourth-budget.md).
@@ -37705,6 +37720,16 @@ recorder order and propagation on the same cue, using two candidate groups.
 
 [Plan](far-groups-plan.md) · [instrument](array_codas.py) · [analysis](far_groups.py) · [independent recount](far_groups_check.py) · [post hoc checks](far_groups_posthoc.py) · [recorded outputs](far-groups-checks.md) · [result](../theories/failed/distant-groups.md).
 
+**T-1090 one-to-one event audit (#1913).** The [frozen plan](far-groups-one-to-one-plan.md), [scorer](far_groups_one_to_one.py) and [independent check](far_groups_one_to_one_check.py) reuse only the existing derived coda, click and ship tables. From the repository root run:
+
+```sh
+python -I experiments/far_groups_one_to_one.py
+python -I experiments/far_groups_one_to_one_check.py
+python -I experiments/far_groups_review_diagnostics.py
+```
+
+The first two commands verify hashes, print all 240 counts under the frozen 10,000-shift null, and report components and unmatched edges. The third independently reuses those pinned tables and shifts for post-score own-average and deletion diagnostics. C after D at 8–10 s has 12/12 one-to-one pairs, across five matched components on legs 1, 2 and 4; selected-cell p = 0.02660 against maximum one-to-one score over 240 cells. This is a second look on the same encounter. Original all-pairs negative stands (p = 0.08099): selected lag is too short for plausible C-after-D sound travel (earliest median 40.4 s; lower bound 13.7 s, 8.6 s under wider errors). Across all lags C follows D about 1.5×; shifts break that shared activity. Against each pair's own lag average, max-240 p = 0.68503 for all-pairs and 0.37186 for one-to-one. Leave-leg-out all-pairs / matched p-values are 0.27867 / 0.08689 without leg 1, 0.99990 / 0.99350 without leg 2, and 0.04990 / 0.04460 without leg 4. Removing legs 1–4 leaves 0 selected pairs; removing legs 5a–5c retains 12 (all-pairs p = 0.06189; matched p = 0.02420). These are diagnostics after scoring, not a new test.
+
 The [opening comparison](far-groups-opening.md) asks whether first gaps already resemble each other before a response could arrive. Run `python -IB experiments/far_groups_opening.py` with the [planned settings](far-groups-opening-plan.md). The apparent cue beat its predecessor in 12 of 24 comparisons. Its mean advantage reversed without the largest leg.
 
 The two small tables here, [codas with directions](far-groups-codas.csv) and [the ship's minutes](far-groups-ship.csv), are enough for every number except the gate's audio checks. The [S19A](../SOURCES.md#s19a-retagged-deployment) table gives the comparison. From the repository root, with `D` an absolute path outside it:
@@ -37745,6 +37770,7 @@ cmp "$D/far-groups-codas.csv" experiments/far-groups-codas.csv
 - **Question 2.** 61 far pairs within a second and 529 at 3–10 s, J 1.0124 (0.7996 to 1.2818), tags 1.4247 (1.2610 to 1.6098). "READING 2: joining needs whales near enough to react". The recount leaves out real dates and gets 1.2364 to 1.6417 for the tags.
 - **Recount.** The same pairs and J, p 0.0699, the same readings.
 - **Post hoc.** 1.089 and 0.067 for groups that call at random, and p 0.6179 against each pair's own average. The control between the three located groups gives J 1.0405 (0.7842 to 1.3808), and without A after D 1.0313 (0.8140 to 1.3066). Without any order that allows an answer within a second, 34 and 294 pairs give 1.0153 (0.7998 to 1.2889).
+- **One-to-one follow-up (#1913).** The selected C-after-D 8–10 s cell keeps all 12 event matches (12 all-pairs versus 12 unique pairs); they span five cross-call components on three legs. Selected-cell p = 0.02660 against maximum of 240 cells. Second look on seen data; original no-answer result stands because the lag is too short for plausible sound travel. Own-average max-240 p = 0.68503 (all-pairs) and 0.37186 (matched). Leave-leg-out all-pairs / matched p-values: 0.27867 / 0.08689, 0.99990 / 0.99350 and 0.04990 / 0.04460 without legs 1, 2 and 4. Leave-period counts: zero after omitting legs 1–4, 12 after omitting legs 5a–5c. Post-score diagnostics replay with `python -I experiments/far_groups_review_diagnostics.py`; separate direct recount and dynamic-programming matching check agree on all original counts.
 
 ## Five-click tempo slope bridge (#1181)
 
@@ -45284,6 +45310,28 @@ The checker reprints the same counts, date MAEs, matched sign and
 Brier scores.
 A post-score case audit is in the [failed-theory page](../theories/failed/w01-listener-start.md#case-audit-after-the-score).
 It does not change the frozen verdict.
+
+### W01 pre-confirmation selection audit (#1915)
+
+[Plan](w01-preconfirmation-plan.md) · [result](w01-preconfirmation.md) · [T-463](../theories/failed/w01-listener-start.md#pre-confirmation-selection-audit).
+This uses only the prefix rule through click nine, then scans gap deadlines
+from click ten to the first warning or right-censored row end. Two click-nine
+triggers are a separate boundary stratum and do not create a second warning.
+The same-day view filter is retrospective de-duplication, not a listener cue.
+
+```sh
+python3 -I experiments/w01_preconfirmation.py "$D/S01/sperm-whale-dialogues.csv" --cases "$D/w01-preconfirmation-cases.json"
+python3 -I experiments/w01_preconfirmation_check.py "$D/S01/sperm-whale-dialogues.csv" "$D/w01-preconfirmation-cases.json"
+```
+
+Expect 101 prefix-eligible codas, 2 click-nine boundary triggers, 68 later
+warnings, and 0 listed other-role starts between the 100 ms deadline and the
+completing click. 55 of 68 warnings have at least one other-role start listed
+within ten seconds. The no-de-duplication sensitivity is 110 codas / 69 later
+warnings; the exact T-463 whole-coda minimum is 100 / 67. The independent
+check prints `Independent check passed`. No missing start is treated as
+silence.
+
 ## T-1377 · Raw final-gap scaling within Pacific coda types
 
 [Plan](raw-final-gap-within-type/plan.md) · [Results](../theories/failed/raw-final-gap-within-type.md) · [#1377](https://github.com/DenisSergeevitch/whales2human/pull/1377). Standard library only (Python 3.11+). Keep [S02](../SOURCES.md#s02-pacific-codas) outside the checkout.
