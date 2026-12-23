@@ -203,6 +203,7 @@ def run(clpath, directory):
         rp = residual(np.log(d["P"]), d["w"], d["tilt"], d["abstilt"])
         rows.append((d, ar, pr, ra, rp))
     dates = sorted({r[0]["tag"][:-1] for r in rows})
+    short_dive_count = sum(sum(np.sum(d["w"][:, 0] == dive) < 5 for dive in np.unique(d["w"][:, 0])) for d in data)
     bydate = {date:[r for r in rows if r[0]["tag"][:-1] == date] for date in dates}
     D = np.mean([r[1]-r[2] for r in rows])
     rng = np.random.default_rng(8)
@@ -236,6 +237,7 @@ def run(clpath, directory):
     out.append(f"Retained-roster tags below the frozen 40-window gate: {', '.join(f'{t} ({n})' for t,n in ineligible) if ineligible else 'none'}; zero direct estimates: {sum(d['zeroA'] for d in data)}; nonfinite/zero paired exclusions: {sum(d['excluded'] for d in data)}.")
     out.append(f"Primary D = mean tag RMS(log A) − RMS(log P): {D:+.6f} (whole-deployment bootstrap 95% {lo:+.6f} to {hi:+.6f}; 10,000 draws).")
     out.append(f"Residual correlation A/P observed {obs:+.6f}; within-dive rotations p={p:.4f}; shifted 2.5–97.5% {np.quantile(null,.025):+.6f} to {np.quantile(null,.975):+.6f} (999 shifts).")
+    out.append(f"Eligible dives with fewer than 5 paired windows left unshifted: {short_dive_count}.")
     out.append(f"Exact T-1894 sideways.fit comparator on the same eligible paired windows: mean slope {slopes.mean():+.6f}, negative on {(slopes<0).sum()}/{len(slopes)} tags.")
     out.append("Per tag: tag, date/deployment, windows, paired, excluded, RMS_A, RMS_P, original_slope")
     for d,ar,pr,ra,rp in rows:

@@ -149,6 +149,7 @@ def calc(clpath, folder):
         slope=float(np.linalg.lstsq(np.column_stack((xr,tr,atr)),yr,rcond=None)[0][0])
         data.append((tag,w,a,rmsA,rmsP,ra,rp,slope))
     dates=sorted(set(x[0][:-1] for x in data)); by={d:[x for x in data if x[0][:-1]==d] for d in dates}
+    short_dive_count=sum(sum(np.sum(x[1][:,0]==d)<5 for d in np.unique(x[1][:,0])) for x in data)
     D=float(np.mean([x[3]-x[4] for x in data])); rng=np.random.default_rng(8); boot=[]
     for _ in range(10000):
         vals=[]
@@ -171,6 +172,7 @@ def calc(clpath, folder):
     print(f"CHECK: {len(data)} tags; {len(dates)} deployment groups; {sum(x[1].shape[0] for x in data)} paired windows; {sum(int(x[2][:,4].sum()) for x in data)} adjacent intervals")
     print("CHECK: below 40-window gate: "+(", ".join(f"{t} ({n})" for t,n in ineligible) if ineligible else "none"))
     print(f"CHECK: D {D:+.6f}; date bootstrap {np.quantile(boot,.025):+.6f} to {np.quantile(boot,.975):+.6f}; r {obs:+.6f}; shifted p {pv:.4f}")
+    print(f"CHECK: eligible dives with fewer than 5 paired windows left unshifted: {short_dive_count}")
     print(f"CHECK: exact T-1894 sideways.fit mean slope {np.mean([x[7] for x in data]):+.6f}; negative on {sum(x[7]<0 for x in data)}/{len(data)}")
 
 if __name__=='__main__':
