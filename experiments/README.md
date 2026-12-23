@@ -44411,6 +44411,13 @@ python3 -I experiments/caller_own_stroke.py --retag "$D/S01/retag.csv" --tags "$
 
 Expect 3,189 development points (955 own-coda cue), selection C1 −0.00040 and C2 −0.00034 with the default C1 frozen, then 1,042 held points (274 cue) on 7 dates: equal-date gain −0.00009, 3/7 positive, rotation p 0.269, placebo −0.00049, verdict NOT HELD. The later dates are reused ([Which recordings count](#which-recordings-count)).
 
+```sh
+python3 -I experiments/caller_own_stroke_check.py "$D/S01/retag.csv" "$D/S06"
+python3 -I experiments/caller_own_stroke_posthoc.py --retag "$D/S01/retag.csv" --tags "$D/S06"
+```
+
+The recount reproduces all counts and per-date gains. The post hoc script (written after review) gives the plan-reading edge rule (3,190 development points, held gain unchanged), the free held effect −0.0556 (−0.1641 to +0.0528), the ceiling 0.000025 and a per-tag proxy table.
+
 ## Turning after one's own coda
 
 [Turning after one's own coda](../theories/current/caller-own-turn.md) asks

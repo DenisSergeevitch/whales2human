@@ -114,3 +114,75 @@ verdict without rotation: NOT HELD (G <= 0)
 ```
 
 (Date keys: 0401 = 2015-04-01, 1604 = 2016-04-12, 1612 = 2016-05-12, 1613 = 2016-05-13, 1624 = 2016-04-24.)
+
+The recount copies the date split, the release cutoffs and the edge rule from the plan and scorer, and hard-codes the frozen cue C1. It does not redo the development selection, placebo or sensitivities.
+
+## Post hoc after independent review
+
+These were written and run after the held result and after review. They do not change the planned verdict.
+
+```sh
+python3 -I experiments/caller_own_stroke_posthoc.py --retag "$D/S01/retag.csv" --tags "$D/S06"
+```
+
+Output (per-tag load lines omitted; they match the main run except sw106a, which has 56 development points and 93 edge skips under A):
+
+```
+## A. Plan reading of the edge rule: finite samples in (t-21, t+12]
+total points 3190; C1+ 955; C2+ 228; mean Y 0.898
+  selection: C1 -0.00039, C2 -0.00034
+total points 1042; C1+ 274; C2+ 128; mean Y 0.947
+  2015-04-01: n=331 cue+=96 rival=0.18832 cue=0.18817 gain=+0.00015 scored
+  2015-04-07: n=52 cue+=13 rival=0.24505 cue=0.24484 gain=+0.00021 scored
+  2015-04-10: n=223 cue+=70 rival=0.16470 cue=0.16483 gain=-0.00012 scored
+  2016-04-12: n=218 cue+=45 rival=0.18187 cue=0.18167 gain=+0.00020 scored
+  2016-04-24: n=50 cue+=7 rival=0.23355 cue=0.23415 gain=-0.00060 scored
+  2016-05-12: n=108 cue+=30 rival=0.12241 cue=0.12241 gain=-0.00000 scored
+  2016-05-13: n=60 cue+=13 rival=0.16951 cue=0.17000 gain=-0.00049 scored
+  held (plan reading, cue C1): equal-date mean gain -0.00009; positive on 3/7 scored dates
+
+## B. Free cue effect on held dates (residual of the frozen rival regressed on C1, per date)
+  2015-04-01: cue+=96 residual difference -0.0732  raw difference +0.0014
+  2015-04-07: cue+=13 residual difference -0.1497  raw difference -0.2911
+  2015-04-10: cue+=70 residual difference +0.0215  raw difference +0.0682
+  2016-04-12: cue+=45 residual difference -0.0472  raw difference +0.0426
+  2016-04-24: cue+=7 residual difference -0.1910  raw difference -0.1027
+  2016-05-12: cue+=30 residual difference -0.1091  raw difference -0.1804
+  2016-05-13: cue+=13 residual difference +0.1593  raw difference +0.2699
+  equal-date mean residual difference -0.0556 log units, 95% t-interval -0.1641 to +0.0528 (7 dates)
+
+## D. Ceiling of the planned score
+  frozen cue coefficient b = -0.0098; held cue share p = 0.263; largest possible gain p*b^2 = 0.000025 (reached only if the true effect equals b)
+
+## C. Proxy check: detrended pitch RMS (deg) in 10 s windows over whole records
+  tag: surface (depth < 10 m) | steep descent or ascent (|v| > 0.8 m/s, depth > 50 m) | deep level (|v| < 0.2, depth > 300 m)
+  sw061b:  5.96 (n=1330) |  2.18 (n=860) |  2.43 (n=301)
+  sw078a:  1.56 (n=926) |  2.16 (n=860) |  1.92 (n=408)
+  sw078b:  1.32 (n=711) |  2.55 (n=241) |  2.16 (n=193)
+  sw078c:  5.23 (n=1803) |  2.98 (n=979) |  2.98 (n=339)
+  sw085a:  2.36 (n=1523) |  2.26 (n=731) |  1.89 (n=326)
+  sw090a:  2.01 (n=1205) |  2.79 (n=985) |  2.66 (n=305)
+  sw090b:  1.96 (n=1059) |  3.70 (n=909) |  3.17 (n=293)
+  sw091a:  4.53 (n=1477) |  2.54 (n=1112) |  3.13 (n=280)
+  sw091b:  2.12 (n=1353) |  2.66 (n=950) |  2.38 (n=216)
+  sw097a:  1.99 (n=525) |  2.48 (n=888) |  2.23 (n=254)
+  sw100a:  1.19 (n=855) |  1.75 (n=332) |  1.90 (n=134)
+  sw100b:  2.00 (n=1311) |  2.89 (n=894) |  2.46 (n=261)
+  sw103a:  9.61 (n=2686) |  2.38 (n=732) |  2.18 (n=303)
+  sw106a:  0.80 (n=1241) |  2.77 (n=799) |  2.21 (n=284)
+  sw106b:  3.16 (n=1268) |  2.75 (n=686) |  2.64 (n=408)
+  sw114a:  7.26 (n=2365) |  1.88 (n=648) |  1.98 (n=308)
+  sw114b:  9.10 (n=1849) |  3.02 (n=933) |  2.43 (n=281)
+  sw115b:  7.75 (n=616) |  1.85 (n=98) |  3.70 (n=57)
+  sw119a:  2.31 (n=725) |  1.90 (n=1232) |  2.12 (n=300)
+  sw119b:  2.75 (n=499) |  3.18 (n=973) |  3.15 (n=390)
+  sw133a:  1.67 (n=970) |  2.52 (n=641) |  2.05 (n=498)
+  sw133b:  5.40 (n=2902) | 11.04 (n=125) |   nan (n=0)
+  sw134a:  1.16 (n=1433) |  2.12 (n=453) |  1.99 (n=195)
+```
+
+Reading:
+- A: the plan's own edge rule gives the same held counts and gain.
+- D: the most the frozen model could ever gain (0.000025) is below the 95th percentile of the rotation null (0.00006). The HELD branch of the plan rule was out of reach once the development fit gave a near-zero coefficient. This was not foreseen in the plan.
+- B: estimated freely, pitch variability after an own coda is 0.056 log units lower than the frozen rival expects (about 5%). The across-date 95% interval runs from −0.164 to +0.053, with 5 of 7 dates negative. Effects of up to about ±15% are neither shown nor excluded.
+- C: the proxy is about 2–3° in steep descents and at deep level alike. At the surface it ranges from 0.8° to 9.6° by tag. It does not separate active descent from level swimming, and it is dominated by surface motion on some tags. It is pitch variability, not a validated stroke measure.
