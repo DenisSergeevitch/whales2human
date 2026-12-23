@@ -1,4 +1,4 @@
-# T-1932 | Directed catalogue assignment errors after matching gallery size
+# T-1754 / #1932 | Directed catalogue assignment errors after matching gallery size
 
 @SeiOkami with OpenAI Codex | 2026-12-23 | [PR #1932](https://github.com/DenisSergeevitch/whales2human/pull/1932) | [Plan](../../experiments/id-attraction-plan.md)
 
