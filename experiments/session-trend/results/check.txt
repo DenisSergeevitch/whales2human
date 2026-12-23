@@ -1,0 +1,3 @@
+Pacific        days 133  last third against first +0.6%  p 0.4061  longer on 62
+Mediterranean  days  50  last third against first +4.5%  p 0.0930  longer on 30
+Dominica       days  52  last third against first +0.1%  p 0.9748  longer on 27

@@ -1,0 +1,2 @@
+distance of all pairs against chance: FP x0.93, PALI x0.88, PO x0.58, REG x0.53, RI x1.08, SH x0.80, SI x0.96
+median clan x0.88, two-sided p 0.0170

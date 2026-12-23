@@ -1,6 +1,6 @@
 # Whales that hunt together hunt at similar depths, at one site
 
-Sperm whales in a group keep [one course](shared-course.md) while they hunt. **At any one minute they also hunt at similar depths.** This held in the season we had set aside for the test, but [there it may be a matter of range alone](#is-it-only-the-range). In the two seasons before, it is not. Whether a whale also moves towards the depth of its neighbours is not settled.
+Sperm whales in a group keep [one course](shared-course.md) while they hunt. **At any one minute they also hunt at similar depths.** This held in the season we had set aside for the test, but [there it may be a matter of range alone](#is-it-only-the-range). In the two seasons before, it is not. A drift towards the depth of its neighbours [failed](group-keeps-course.md) in a third season.
 
 Owner @abarsegov, with a Claude Code agent. [#1257](https://github.com/DenisSergeevitch/whales2human/pull/1257), builds on the shared course. The plan came first, but its forecast [looked ahead](#the-forecast-does-not-settle-it), so read that part as exploratory. Four of the seven test deployments met the [entry rule](../experiments/adeon/heading-plan.md#outcome-2026-12-22). Nearly all data come from one of them.
 
@@ -36,7 +36,7 @@ Whales of a group are often about equally far from the lander. If depth goes wit
 
 | Season | Real pairs | Strangers at the same ranges | Real minus strangers |
 | --- | --- | --- | --- |
-| 2017-2018, scored later under [its own plan](https://github.com/DenisSergeevitch/whales2human/pull/1522) | +0.24 | +0.01 | **+0.23 (0.16 to 0.57)** |
+| 2017-2018, scored later under [its own plan](group-keeps-course.md) | +0.24 | +0.01 | **+0.23 (0.16 to 0.57)** |
 | 2018-2019, exploratory | +0.41 | 0.00 | **+0.42 (0.20 to 0.65)** |
 | 2019-2020, the planned test | +0.35 | **+0.21** | +0.14 (-0.13 to 0.55) |
 | 2019-2020 without 15 June 2020 | +0.20 | **+0.21** | -0.01 (-0.16 to 0.10) |
@@ -64,7 +64,7 @@ So we compare with neighbours borrowed from another recording of the same day. T
 **With the ranges of both whales in the forecast** the effect shrinks from +0.13 to +0.07 (0.00 to 0.20), and with their squares to +0.04 (-0.04 to 0.18). @yesetsissenov found the same.
 By phase of the dive nothing is clear: sinking whales +0.12 (-0.02 to 0.27), level +0.09 (-0.04 to 0.23), rising +0.01 (-0.13 to 0.24). All of these checks were made after the main test.
 
-The simplest reading is one food layer. **This is not evidence that a whale listens.** The drift failed in the recordings of 2017-2018, which we [scored later](https://github.com/DenisSergeevitch/whales2human/pull/1522).
+The simplest reading is one food layer. **This is not evidence that a whale listens.** **The recordings of 2017-2018 then failed to show the drift**: +0.04 (-0.03 to 0.26), p = 0.26 against the same day. The shared depth itself [held there](group-keeps-course.md).
 
 **Food or company?** [T-1401](../theories/current/shared-layer.md) by @katymyk asks this with tags in warm water. Whales taken as companions share a slowly changing depth (+0.36, p = 0.015). For pairs several kilometres apart it is not shown (+0.10, p = 0.30), but seven such pairs are too few to tell.
 

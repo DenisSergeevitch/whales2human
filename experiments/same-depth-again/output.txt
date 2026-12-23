@@ -1,0 +1,59 @@
+$ same_depth_again.py D --plan
+dives {'4400837': 75, '4405841': 76, '4405843': 21, '4405963': 54} cases 201
+  if one closes 0% of the distance: found in 5%
+  if one closes 15% of the distance: found in 69%
+  if one closes 25% of the distance: found in 99%
+  if one closes 50% of the distance: found in 100%
+
+$ same_depth_again.py D
+dives {'4400837': 75, '4405841': 76, '4405843': 21, '4405963': 54} cases 201
+score -0.048 log units, chance -0.000 (-0.023 to +0.023), one-sided p 0.0001 -> they hunt at one depth
+
+$ checks.py D
+  as planned                         201 cases,   -0.048, chance +0.000 (-0.023 to +0.022), p nearer 0.0005, p further 1.0000
+  greatest depth                     201 cases,   -0.049, chance -0.000 (-0.023 to +0.022), p nearer 0.0005, p further 1.0000
+  metres                             201 cases,  -19.023, chance +0.030 (-9.848 to +9.415), p nearer 0.0005, p further 1.0000
+  overlap of 30%                     212 cases,   -0.045, chance -0.000 (-0.022 to +0.021), p nearer 0.0005, p further 1.0000
+  overlap of 70%                     176 cases,   -0.052, chance +0.000 (-0.024 to +0.024), p nearer 0.0005, p further 1.0000
+  dives from 100 m                   217 cases,   -0.060, chance +0.000 (-0.025 to +0.024), p nearer 0.0005, p further 1.0000
+  only 4400837 and 4405841            56 cases,   -0.056, chance +0.000 (-0.041 to +0.044), p nearer 0.0050, p further 0.9955
+  only 4400837 and 4405843            17 cases,   -0.089, chance -0.001 (-0.065 to +0.059), p nearer 0.0030, p further 0.9975
+  only 4400837 and 4405963            47 cases,   -0.035, chance +0.000 (-0.046 to +0.047), p nearer 0.0850, p further 0.9155
+  only 4405841 and 4405843            16 cases,   -0.082, chance +0.000 (-0.071 to +0.064), p nearer 0.0100, p further 0.9905
+  only 4405841 and 4405963            51 cases,   -0.021, chance +0.001 (-0.048 to +0.052), p nearer 0.1910, p further 0.8095
+  only 4405843 and 4405963            14 cases,   -0.073, chance +0.000 (-0.065 to +0.072), p nearer 0.0140, p further 0.9865
+  without 4400837                     81 cases,   -0.042, chance +0.001 (-0.036 to +0.036), p nearer 0.0100, p further 0.9905
+  without 4405841                     78 cases,   -0.054, chance -0.001 (-0.037 to +0.034), p nearer 0.0005, p further 1.0000
+  without 4405843                    154 cases,   -0.038, chance -0.000 (-0.027 to +0.026), p nearer 0.0050, p further 0.9955
+  without 4405963                     89 cases,   -0.067, chance +0.000 (-0.033 to +0.031), p nearer 0.0005, p further 1.0000
+  from hour 6                        170 cases,   -0.032, chance -0.000 (-0.027 to +0.025), p nearer 0.0135, p further 0.9870
+  begun within 2 minutes              53 cases,   -0.029, chance -0.000 (-0.053 to +0.052), p nearer 0.1415, p further 0.8590
+depths of two whales in one dive differ by a median of 73 m; hunting depths, median by whale: {'4400837': 333, '4405841': 340, '4405843': 319, '4405963': 473}
+
+$ after.py D
+steady drift taken out, link of the leftovers in one dive: +0.270, chance -0.001 (-0.161 to +0.171), one-sided p 0.0004
+  the same with the companion's dive -2: -0.010
+  the same with the companion's dive -1: -0.168
+  the same with the companion's dive +1: -0.201
+  the same with the companion's dive +2: +0.105
+score by six hours:
+   03-27T21:50 52 cases -0.097
+   03-28T03:50 42 cases -0.008
+   03-28T09:50 18 cases +0.013
+   03-28T15:50 23 cases -0.122
+   03-28T21:50 13 cases +0.002
+   03-29T03:50 23 cases -0.039
+   03-29T09:50 23 cases -0.044
+   03-29T15:50 3 cases -0.011
+   03-29T21:50 4 cases +0.043
+nearer now than beside in 118 of 201 cases; without the 10 strongest cases -0.025
+  later whale against the earlier whale's dive before: this dive nearer by +0.040
+  earlier whale against the later whale's dive before: this dive nearer by +0.046
+
+$ recount.py D
+dives {'4400837': 75, '4405841': 76, '4405843': 21, '4405963': 54} cases 201
+score -0.048, chance +0.000, p 0.0003
+
+$ lead.py GOC   (after the review)
+lead: difference -0.006, chance -0.055 to +0.055, two-sided p 0.82
+metres: same dive 115, beside 134

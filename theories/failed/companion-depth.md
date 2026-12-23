@@ -64,6 +64,8 @@ All of this was chosen after the score.
 The next hunt wins without any one date (+0.44 to +0.52, against −0.12 to +0.19 for the latest). Among hunts begun more than 15 minutes later the lead is smaller and could be chance.
 The rows overlap, because a listener can have several companions.
 
+**What "not started" means here** (added 23 December 2026, [blind readers](../../experiments/plan-gaps/readers.md)). The companion had not left the surface for that hunt, and with several companions one is enough. If the hunt starts at its first click there are 103 dives, +0.13 for the latest and +0.49 for the next. If every companion must also qualify there are 86, +0.18 and +0.48. The next hunt tells more each time.
+
 <a id="the-other-47-dives"></a>**The other 47 dives point the other way.** @yesetsissenov noticed this [in review](https://github.com/DenisSergeevitch/whales2human/pull/1369), and we get the same. All of the planned slope sits where the companion had no later hunt that we could use.
 
 | Dives | Latest hunt | Its other hunts of that day | p | p with a drift for each date |

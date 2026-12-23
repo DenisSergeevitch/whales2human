@@ -1,0 +1,116 @@
+kind,day,loudness_db,score,screened_out,on_listed_coda,on_accepted_coda,second_judge,first_judge,items
+empty,20 May,,,0,0,0,n,,25
+empty,23 May,,,0,0,0,n,,20
+find,20 May,25-40,0-1,0,0,0,n,,14
+find,20 May,25-40,0-1,0,0,0,n,n,3
+find,20 May,25-40,0-1,0,0,0,p,,1
+find,20 May,25-40,0-1,0,0,0,y,,8
+find,20 May,25-40,0-1,0,0,0,y,y,3
+find,20 May,25-40,0-1,1,0,0,n,,3
+find,20 May,25-40,0-1,1,1,0,n,,1
+find,20 May,25-40,1-2,0,0,0,n,,9
+find,20 May,25-40,1-2,0,0,0,n,n,1
+find,20 May,25-40,1-2,0,0,0,p,,3
+find,20 May,25-40,1-2,0,0,0,p,n,2
+find,20 May,25-40,1-2,0,0,0,y,,3
+find,20 May,25-40,1-2,0,0,0,y,y,3
+find,20 May,25-40,1-2,1,0,0,n,,2
+find,20 May,25-40,2-4,0,0,0,n,,3
+find,20 May,25-40,2-4,0,0,0,n,n,1
+find,20 May,25-40,2-4,0,0,0,p,,1
+find,20 May,25-40,2-4,0,0,0,p,n,1
+find,20 May,25-40,2-4,0,0,0,y,,11
+find,20 May,25-40,2-4,0,0,0,y,y,3
+find,20 May,25-40,2-4,1,0,0,n,,1
+find,20 May,25-40,2-4,1,1,0,n,,1
+find,20 May,25-40,over 4,0,0,0,y,,3
+find,20 May,25-40,over 4,0,0,0,y,y,1
+find,20 May,40-55,0-1,0,0,0,n,,1
+find,20 May,40-55,0-1,0,0,0,n,n,1
+find,20 May,40-55,0-1,0,0,0,p,,4
+find,20 May,40-55,0-1,0,0,0,p,y,2
+find,20 May,40-55,0-1,0,0,0,y,,2
+find,20 May,40-55,1-2,0,0,0,n,,2
+find,20 May,40-55,1-2,0,0,0,p,,1
+find,20 May,40-55,1-2,0,0,0,p,y,1
+find,20 May,40-55,1-2,0,0,0,y,,1
+find,20 May,40-55,1-2,1,1,0,n,,1
+find,20 May,40-55,2-4,0,0,0,n,,3
+find,20 May,40-55,2-4,0,0,0,n,y,1
+find,20 May,40-55,2-4,0,0,0,p,,1
+find,20 May,40-55,2-4,0,0,0,y,,7
+find,20 May,40-55,2-4,0,0,0,y,y,4
+find,20 May,40-55,2-4,1,1,0,n,,1
+find,20 May,40-55,2-4,1,1,0,y,,1
+find,20 May,40-55,over 4,0,0,0,y,,14
+find,20 May,40-55,over 4,0,0,0,y,y,7
+find,20 May,over 55,2-4,0,0,0,y,,1
+find,20 May,over 55,2-4,0,1,0,p,,1
+find,20 May,over 55,over 4,0,0,0,y,,3
+find,20 May,over 55,over 4,0,0,0,y,y,1
+find,20 May,under 25,0-1,0,0,0,n,,5
+find,20 May,under 25,0-1,0,0,0,y,,1
+find,20 May,under 25,0-1,0,0,0,y,y,1
+find,20 May,under 25,1-2,0,0,0,n,,2
+find,20 May,under 25,1-2,0,0,0,n,n,2
+find,20 May,under 25,1-2,0,0,0,y,y,1
+find,20 May,under 25,2-4,0,0,0,n,,2
+find,20 May,under 25,over 4,0,0,0,y,,1
+find,20 May,under 25,over 4,0,0,0,y,y,1
+find,23 May,25-40,0-1,1,0,0,n,,2
+find,23 May,25-40,1-2,1,0,0,n,,1
+find,23 May,40-55,0-1,0,0,0,y,n,1
+find,23 May,over 55,2-4,0,0,0,y,y,2
+find,23 May,over 55,over 4,0,0,0,y,y,1
+find,23 May,under 25,0-1,0,0,0,n,n,1
+listed,20 May,25-40,,0,0,0,y,,1
+listed,20 May,40-55,,0,0,0,p,,1
+listed,20 May,40-55,,0,0,0,y,,11
+listed,20 May,over 55,,0,0,0,p,,2
+listed,20 May,over 55,,0,0,0,y,,35
+listed,23 May,25-40,,0,0,0,p,,1
+listed,23 May,40-55,,0,0,0,y,,4
+listed,23 May,over 55,,0,0,0,y,,24
+listed,23 May,over 55,,0,0,0,y,y,1
+near miss,20 May,25-40,under 0,0,0,0,n,,14
+near miss,20 May,25-40,under 0,0,0,0,p,,6
+near miss,20 May,40-55,under 0,0,0,0,n,,3
+near miss,20 May,40-55,under 0,0,0,0,p,,1
+near miss,20 May,over 55,under 0,0,0,0,p,,1
+near miss,20 May,under 25,under 0,0,0,0,n,,11
+near miss,20 May,under 25,under 0,0,0,0,p,,2
+near miss,20 May,under 25,under 0,0,0,0,y,,2
+near miss,23 May,25-40,under 0,0,0,0,n,,11
+near miss,23 May,under 25,under 0,0,0,0,n,,26
+near miss,23 May,under 25,under 0,0,0,0,p,,2
+near miss,23 May,under 25,under 0,0,0,0,y,,1
+reversed find,20 May,25-40,0-1,0,0,0,n,,5
+reversed find,20 May,25-40,0-1,0,0,0,n,n,4
+reversed find,20 May,25-40,1-2,0,0,0,n,,5
+reversed find,20 May,25-40,1-2,0,0,1,p,n,1
+reversed find,20 May,25-40,1-2,0,0,1,y,,1
+reversed find,20 May,25-40,2-4,0,0,0,n,n,1
+reversed find,20 May,25-40,2-4,0,0,1,p,n,1
+reversed find,20 May,25-40,2-4,0,0,1,y,n,1
+reversed find,20 May,40-55,0-1,0,0,0,n,,2
+reversed find,20 May,40-55,0-1,0,0,1,p,,4
+reversed find,20 May,40-55,0-1,0,0,1,y,,1
+reversed find,20 May,40-55,1-2,0,0,0,n,n,1
+reversed find,20 May,40-55,1-2,0,0,1,n,,1
+reversed find,20 May,40-55,1-2,0,0,1,y,,3
+reversed find,20 May,40-55,2-4,0,0,0,n,,1
+reversed find,20 May,40-55,2-4,0,0,0,n,n,2
+reversed find,20 May,40-55,2-4,0,0,0,p,y,1
+reversed find,20 May,40-55,over 4,0,0,1,y,n,1
+reversed find,20 May,over 55,0-1,1,0,0,y,,1
+reversed find,20 May,over 55,2-4,1,0,0,y,,1
+reversed find,20 May,over 55,over 4,0,0,1,p,n,1
+reversed find,20 May,under 25,0-1,0,0,0,n,,1
+reversed find,20 May,under 25,0-1,0,0,0,n,n,2
+reversed find,20 May,under 25,0-1,0,0,1,y,,1
+reversed find,20 May,under 25,1-2,0,0,0,n,,2
+reversed find,20 May,under 25,2-4,0,0,0,n,n,1
+reversed find,23 May,25-40,0-1,0,0,0,n,,1
+reversed find,23 May,25-40,under 0,0,0,0,n,,5
+reversed find,23 May,under 25,under 0,0,0,0,n,,5
+reversed find,23 May,under 25,under 0,1,0,0,n,,1

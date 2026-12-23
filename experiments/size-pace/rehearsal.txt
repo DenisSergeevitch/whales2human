@@ -1,0 +1,19 @@
+systematic, within date: 439 trains, 38 groups with two sizes, 193 cells in them, units A, F&U, J, R, S, V, Z
+  slope +0.016 log gap per ms, one-sided p 0.3281 (slower), 0.6797 (faster), 0.0391 (below +0.10)
+  without A +0.011, F&U +0.025, J +0.047, R +0.007, S +0.015, V -0.006, Z +0.016
+systematic, within date, 2.7 ms and up: 344 trains, 34 groups with two sizes, 138 cells in them, units A, F&U, J, R, S, V, Z
+  slope -0.087 log gap per ms, one-sided p 0.9766 (slower), 0.0312 (faster), 0.0078 (below +0.10)
+  without A -0.090, F&U -0.094, J -0.112, R -0.060, S -0.089, V -0.077, Z -0.087
+systematic, within recording: 439 trains, 90 groups with two sizes, 253 cells in them, units A, F&U, J, R, S, V, Z
+  slope +0.039 log gap per ms, one-sided p 0.1953 (slower), 0.8125 (faster), 0.0312 (below +0.10)
+  without A +0.061, F&U +0.034, J +0.036, R +0.010, S +0.045, V +0.040, Z +0.038
+  row 4 of the reading table
+first clicks, within date: 277 trains, 36 groups with two sizes, 123 cells in them, units A, F&U, J, R, V
+  slope +0.004 log gap per ms, one-sided p 0.5000 (slower), 0.5312 (faster), 0.1562 (below +0.10)
+  without A +0.006, F&U +0.049, J +0.014, R -0.053, V +0.021
+first clicks, within date, 2.7 ms and up: 217 trains, 32 groups with two sizes, 98 cells in them, units A, F&U, J, R, V
+  slope -0.037 log gap per ms, one-sided p 0.6875 (slower), 0.3438 (faster), 0.0625 (below +0.10)
+  without A +0.020, F&U -0.066, J -0.013, R -0.105, V -0.035
+first clicks, within recording: 277 trains, 42 groups with two sizes, 95 cells in them, units A, F&U, J, R, V
+  slope -0.068 log gap per ms, one-sided p 0.7812 (slower), 0.2500 (faster), 0.0938 (below +0.10)
+  without A -0.168, F&U -0.093, J -0.029, R -0.051, V -0.019
