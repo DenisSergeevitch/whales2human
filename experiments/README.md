@@ -39603,6 +39603,52 @@ python3 -I experiments/w04_recount_scout.py --vachon "$D/S28V/rsos211737_si_002.
 
 The frozen lines print unchanged. Then come `SENSITIVITY (post-freeze, not the frozen rule; after @egbred, #1011)`, the kept rows (`--s07-keep`, default `44.1k mono,120k`) at **43/69** found (`120k: 19/20`, `44.1k mono: 24/49`), and the other rows at 101/1131 (`44.1k stereo: 0/2`, `48k: 9/92`, `96k: 1/2`, `no S07 clip: 91/1035`). Without `--s07-classes`, the output is byte-identical to the previous version (checked with `cmp`).
 
+## W04 on the museum master tapes
+
+[#1818](https://github.com/DenisSergeevitch/whales2human/pull/1818) ran [T-63](../theories/current/w04-recount.md#on-the-museums-master-tapes)'s frozen rule on whole-tape Watkins masters ([plan](w04-master-recount-plan.md)). Nothing was located, so no clip was cut. The locate step can be repeated. It needs numpy and scipy and was run with Python 3.14.10, numpy 2.5.5 and scipy 1.18.1.
+
+**Without the audio.** The detected peaks of the four tapes that hold hits (81032, 90009, 90033, 90040) are in [`w04-master-recount-peaks/`](w04-master-recount-peaks/), one text file per channel, as whole sample positions. They repeat those tapes' calibration, decoy gates and searches exactly. From the clone's root, with the [S28V](../SOURCES.md#s28v-caribbean-repertoires) workbook in `$D/S28V/`:
+
+```bash
+for t in 81032 90009 90033 90040; do
+  python3 -I experiments/w04_master_recount.py --vachon "$D/S28V/rsos211737_si_002.xlsx" \
+    --cases experiments/w04-transfer-cases.csv --peaks experiments/w04-master-recount-peaks \
+    --tapes $t > "$D/w04-$t.txt" &
+done; wait
+```
+
+Each tape takes 4 to 10 minutes with the four side by side. Every line about a tape equals its line in [`w04-master-recount-locate.txt`](w04-master-recount-locate.txt). Cases on other tapes read `NOT IN THIS RUN`. This checks everything after the detector. Checking the detector needs the audio.
+
+**With the audio.** [`w04-master-recount-files.csv`](w04-master-recount-files.csv) gives the museum's file name, media identifier and link for each of the 39 channel files, and the catalogue page of the seven tapes for which we have one. We found no catalogue page for 90033, 90036, 90039 and 90040, only their media identifiers. Open the links by hand in a browser: the site ([S1818M](../SOURCES.md#s1818m-watkins-master-tapes)) does not admit automated downloads. Put each tape's files in `$D/S63M/<tape>/` under the names in [`w04-master-recount.sha256`](w04-master-recount.sha256), outside the clone, and do not repost them. Put the [S28V](../SOURCES.md#s28v-caribbean-repertoires) workbook in `$D/S28V/`. From the clone's root:
+
+```bash
+echo "71aa89c761d3f69995dafb7bbffcacdb37212b0186289ee23790bb9ee556ac60  experiments/w04-transfer-cases.csv" | sha256sum -c -
+python3 -I experiments/w04_master_recount.py --vachon "$D/S28V/rsos211737_si_002.xlsx" \
+  --cases experiments/w04-transfer-cases.csv --masters "$D/S63M" \
+  --manifest experiments/w04-master-recount.sha256 --cache "$D/recount-masters/peaks" \
+  --clips "$D/recount-masters/clips" --key "$D/recount-masters/SEALED_KEY.json"
+```
+
+It took 77 minutes on one laptop core: about 20 for peak detection, which `--cache` keeps for reruns, and the rest for the fits. With `--manifest` the output starts with one line reporting the check, then matches [`w04-master-recount-locate.txt`](w04-master-recount-locate.txt) line for line. Expect `Reading A: hits located 0/7`, `Reading B: hits located 0/7`, `Clip plan: 0 codas from 0 recordings` and an empty key. No step needs a manual choice. The counting protocol the blind counters would receive is [`w04-master-recount-protocol.md`](w04-master-recount-protocol.md).
+
+## W04 cases placed by coda order
+
+[#2095](https://github.com/DenisSergeevitch/whales2human/pull/2095) asks whether S28V coda numbers follow tape time, and uses the order to place #28's cases ([result](../theories/current/w04-recount.md#placed-by-order-on-the-tape-and-counted-blind), [plan](w04-order-align-plan.md)). It needs numpy, scipy and the [S28V](../SOURCES.md#s28v-caribbean-repertoires) workbook, but no audio. From the clone's root:
+
+```bash
+python3 -I experiments/w04_order_align.py --selftest
+for t in 81031 81032 84015 90009 90033 90036 90039 90040; do
+  python3 -I experiments/w04_order_align.py --vachon "$D/S28V/rsos211737_si_002.xlsx" \
+    --cases experiments/w04-transfer-cases.csv --tapes $t --anchors "$D/anchors-$t.csv" \
+    --peaks experiments/w04-order-align-peaks-c experiments/w04-order-align-peaks \
+    experiments/w04-master-recount-peaks > "$D/order-$t.txt" &
+done; wait
+```
+
+The self-test takes half a minute and ends in `Self-test passed`. Each tape takes 15 to 90 seconds. The lines equal those in [`w04-order-align.txt`](w04-order-align.txt). A tape is read from the first folder that has it, so 90009 and 90033 come from their 60.6 kHz files, whose lines are the last block of the output. Without `w04-order-align-peaks-c`, 90033 gives the earlier run on channel 4. With only `w04-master-recount-peaks`, both tapes give the failed 192 kHz result. The `C12` and `C34` files were split with [`w04_split_stereo.py`](w04_split_stereo.py). The anchors together are [`w04-order-align-anchors.csv`](w04-order-align-anchors.csv). The peaks of 90007, 90008 and 90011, which did not pass, need the audio ([above](#w04-on-the-museum-master-tapes)).
+
+Cutting the clips needs the audio (`--tapes 81031 81032 84015 90039 --clip-plan --masters "$D/S63M" --clips … --key …`) and gives new random clip names each time. [`w04_order_score.py`](w04_order_score.py) scored the counts. [`w04-order-align-scores.csv`](w04-order-align-scores.csv) lists every clip's coda, file, start time, both counts and verdict. The counts themselves (SHA-256 `20f74779…65e5` and `78222c4e…382d`) and the key stay outside the repository with the clips.
+
 ## Moving whole call sequences
 
 [T-1268 result](../theories/failed/pause-phase.md) · [Plan](pause-phase-plan.md).

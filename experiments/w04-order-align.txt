@@ -1,0 +1,140 @@
+81031: 53 ordinary codas | scale 1.000 | chain score 245.5 (scale 1: 245.5) | shuffled median 68.7, max 87.3 | p 0.005 | ORDERED | anchors 38
+  19810258 peer, 6 clicks: window 18.7 s, decoys with a fit 0.0 %, PLACED
+  19810259 peer, 6 clicks: window 18.7 s, decoys with a fit 0.0 %, PLACED
+  19810260 non-hit, 6 clicks: window 18.7 s, decoys with a fit 0.0 %, PLACED
+  19810265 peer, 6 clicks: window 14.4 s, decoys with a fit 0.0 %, PLACED
+  other ordinary codas, 5 clicks: own with a fit in the window 4/13, decoys 2 %
+  other ordinary codas, 7 clicks: own with a fit in the window 2/2, decoys 0 %
+81032: 67 ordinary codas | scale 1.000 | chain score 343.1 (scale 1: 343.1) | shuffled median 90.5, max 121.5 | p 0.005 | ORDERED | anchors 50
+  19810308 peer, 5 clicks: window 935.2 s, decoys with a fit 84.0 %, NOT PLACED (one fit, decoy gate)
+  19810334 peer, 5 clicks: window 6.4 s, decoys with a fit 0.0 %, PLACED
+  19810335 non-hit, 6 clicks: window 6.4 s, decoys with a fit 0.0 %, NOT PLACED (no fit in window)
+  19810338 peer, 5 clicks: window 6.4 s, decoys with a fit 0.0 %, NOT PLACED (no fit in window)
+  19810343 non-hit, 6 clicks: window 8.7 s, decoys with a fit 0.0 %, PLACED
+  19810347 hit, 7 clicks: window 16.5 s, decoys with a fit 0.0 %, PLACED
+  other ordinary codas, 5 clicks: own with a fit in the window 0/16, decoys 0 %
+  other ordinary codas, 8 clicks: own with a fit in the window 0/1, decoys 0 %
+84015: 108 ordinary codas | scale 1.000 | chain score 482.3 (scale 1: 482.3) | shuffled median 104.1, max 141.1 | p 0.005 | ORDERED | anchors 70
+  19840161 non-hit, 5 clicks: window 61.9 s, decoys with a fit 0.0 %, PLACED
+  19840170 peer, 5 clicks: window 59.9 s, decoys with a fit 80.0 %, NOT PLACED (4 fits in window)
+  other ordinary codas, 5 clicks: own with a fit in the window 10/37, decoys 6 %
+  other ordinary codas, 6 clicks: own with a fit in the window 1/1, decoys 0 %
+90007: 78 ordinary codas | scale 1.110 | chain score 29.8 (scale 1: 26.7) | shuffled median 30.1, max 39.2 | p 0.555 | not ordered | anchors 5
+  19900284 peer, 5 clicks: NOT PLACED (tape not ordered)
+  19900296 non-hit, 5 clicks: NOT PLACED (tape not ordered)
+90008: 81 ordinary codas | scale 1.075 | chain score 34.1 (scale 1: 15.6) | shuffled median 28.2, max 38.7 | p 0.020 | not ordered | anchors 5
+  19900036 peer, 5 clicks: NOT PLACED (tape not ordered)
+  19900041 peer, 5 clicks: NOT PLACED (tape not ordered)
+  19900074 peer, 5 clicks: NOT PLACED (tape not ordered)
+90009: 46 ordinary codas | scale 1.050 | chain score 20.4 (scale 1: 11.7) | shuffled median 19.5, max 26.1 | p 0.275 | not ordered | anchors 2
+  19900339 hit, 7 clicks: NOT PLACED (tape not ordered)
+  19900356 peer, 5 clicks: NOT PLACED (tape not ordered)
+90011: 82 ordinary codas | scale 0.945 | chain score 24.0 (scale 1: 13.6) | shuffled median 25.9, max 33.0 | p 0.830 | not ordered | anchors 2
+  19900531 peer, 5 clicks: NOT PLACED (tape not ordered)
+90033: 77 ordinary codas | scale 1.115 | chain score 34.7 (scale 1: 17.9) | shuffled median 29.1, max 41.2 | p 0.050 | not ordered | anchors 5
+  19900103 peer, 7 clicks: NOT PLACED (tape not ordered)
+  19900153 non-hit, 6 clicks: NOT PLACED (tape not ordered)
+  19900686 hit, 10 clicks: NOT PLACED (tape not ordered)
+90036: 23 ordinary codas | scale 1.000 | chain score 70.6 (scale 1: 70.6) | shuffled median 34.9, max 57.1 | p 0.005 | ORDERED | anchors 12
+  19900431 peer, 5 clicks: window 26.4 s, decoys with a fit 8.0 %, NOT PLACED (one fit, decoy gate)
+  other ordinary codas, 5 clicks: own with a fit in the window 7/10, decoys 35 %
+  other ordinary codas, 7 clicks: own with a fit in the window 0/1, decoys 0 %
+90039: 30 ordinary codas | scale 1.000 | chain score 78.3 (scale 1: 78.3) | shuffled median 37.0, max 52.9 | p 0.005 | ORDERED | anchors 9
+  19900467 peer, 5 clicks: window 13.2 s, decoys with a fit 0.0 %, NOT PLACED (no fit in window)
+  19900472 peer, 5 clicks: window 13.2 s, decoys with a fit 0.0 %, PLACED
+  19900482 peer, 5 clicks: window 1308.4 s, decoys with a fit 75.3 %, NOT PLACED (2 fits in window)
+  other ordinary codas, 5 clicks: own with a fit in the window 13/21, decoys 33 %
+90040: 112 ordinary codas | scale 1.000 | chain score 449.2 (scale 1: 449.2) | shuffled median 101.1, max 132.4 | p 0.005 | ORDERED | anchors 68
+  19900594 peer, 5 clicks: window 6.1 s, decoys with a fit 0.3 %, NOT PLACED (2 fits in window)
+  19900657 peer, 5 clicks: window 118.2 s, decoys with a fit 57.7 %, NOT PLACED (6 fits in window)
+  19900660 unmatched sharp, 5 clicks: window 118.2 s, decoys with a fit 52.7 %, NOT PLACED (2 fits in window)
+  19900668 hit, 7 clicks: window 94.6 s, decoys with a fit 4.0 %, NOT PLACED (2 fits in window)
+  other ordinary codas, 5 clicks: own with a fit in the window 14/43, decoys 10 %
+  other ordinary codas, 7 clicks: own with a fit in the window 0/1, decoys 0 %
+
+Other digitisations (dated note 1): 90033CH4.wav at 60.6 kHz; 90007ch1 and ch3 at 44.1 kHz
+90033: 77 ordinary codas | scale 1.000 | chain score 228.2 (scale 1: 228.2) | shuffled median 84.8, max 111.4 | p 0.005 | ORDERED | anchors 35
+  19900103 peer, 7 clicks: window 1.9 s, decoys with a fit 0.0 %, NOT PLACED (no fit in window)
+  19900153 non-hit, 6 clicks: window 203.8 s, decoys with a fit 5.7 %, NOT PLACED (no fit in window)
+  19900686 hit, 10 clicks: window 203.8 s, decoys with a fit 0.0 %, NOT PLACED (no fit in window)
+  other ordinary codas, 5 clicks: own with a fit in the window 9/38, decoys 6 %
+  other ordinary codas, 7 clicks: own with a fit in the window 0/1, decoys 0 %
+  other ordinary codas, 8 clicks: own with a fit in the window 0/1, decoys 0 %
+  other ordinary codas, 9+ clicks: own with a fit in the window 0/2, decoys 0 %
+90007: 78 ordinary codas | scale 1.110 | chain score 29.1 (scale 1: 20.7) | shuffled median 28.0, max 36.6 | p 0.330 | not ordered | anchors 4
+  19900284 peer, 5 clicks: NOT PLACED (tape not ordered)
+  19900296 non-hit, 5 clicks: NOT PLACED (tape not ordered)
+
+Clip set from tapes 81031, 81032, 84015: drawn, and located (placed or anchored)
+  peer: 5/5 located: 19810258 19810259 19810265 19810334 19900472
+  non-hit: 3/3 located: 19810260 19810343 19840161
+  hit: 1/1 located: 19810347
+  ordinary long: 5/5 located: 19810236 19810243 19810339 19810340 19840072
+  ordinary short: 4/6 located: 19810247 19810245 (19810297) 19810295 (19840132) 19840113
+  ordinary long (extension): 6/9 located: (19810237) (19810241) 19810229 19810235 19810240 19810228 19810234 19810242 (19810336)
+  ordinary short (extension): 18/24 located: (19810223) 19810215 19810264 (19810251) 19810269 19810257 19810250 19810214 19810283 19810310 19810346 (19810282) 19810291 (19810299) (19810337) 19810300 19840108 19840139 19840166 19840085 19840126 19840178 19840084 (19840083)
+  81031: start times rise with coda number across its clips: True
+  81032: start times rise with coda number across its clips: True
+  84015: start times rise with coda number across its clips: True
+  90039: start times rise with coda number across its clips: True
+
+Blind count, opened after both counters had filed (w04_order_score.py)
+  19810347 81032 hit: annotated 7 | A SPLIT 7 | B AMBIGUOUS 7 | seven or more: AMBIGUOUS
+  19810260 81031 non-hit: annotated 6 | A AMBIGUOUS 6 | B AMBIGUOUS 6 | seven or more: AMBIGUOUS
+  19810343 81032 non-hit: annotated 6 | A SPLIT 6 | B CLEAN 6 | seven or more: AMBIGUOUS
+  19840161 84015 non-hit: annotated 5 | A CLEAN 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19810258 81031 peer: annotated 6 | A SPLIT 6 | B AMBIGUOUS 6 | seven or more: AMBIGUOUS
+  19810259 81031 peer: annotated 6 | A AMBIGUOUS 6 | B AMBIGUOUS 6 | seven or more: AMBIGUOUS
+  19810265 81031 peer: annotated 6 | A AMBIGUOUS 6 | B AMBIGUOUS 6 | seven or more: AMBIGUOUS
+  19810334 81032 peer: annotated 5 | A CLEAN 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19900472 90039 peer: annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19810236 81031 ordinary long: annotated 7 | A SPLIT 7 | B SPLIT 7 | seven or more: CONFIRMED
+  19810243 81031 ordinary long: annotated 7 | A AMBIGUOUS 7 | B AMBIGUOUS 7 | seven or more: AMBIGUOUS
+  19810339 81032 ordinary long: annotated 8 | A CLEAN 8 | B CLEAN 8 | seven or more: CONFIRMED
+  19810340 81032 ordinary long: annotated 8 | A CLEAN 8 | B CLEAN 8 | seven or more: CONFIRMED
+  19840072 84015 ordinary long: annotated 7 | A AMBIGUOUS 7 | B AMBIGUOUS 7 | seven or more: AMBIGUOUS
+  19810228 81031 ordinary long (extension): annotated 7 | A SPLIT 7 | B AMBIGUOUS 7 | seven or more: AMBIGUOUS
+  19810229 81031 ordinary long (extension): annotated 7 | A SPLIT 7 | B AMBIGUOUS 7 | seven or more: AMBIGUOUS
+  19810234 81031 ordinary long (extension): annotated 7 | A SPLIT 7 | B SPLIT 7 | seven or more: CONFIRMED
+  19810235 81031 ordinary long (extension): annotated 7 | A SPLIT 7 | B AMBIGUOUS 7 | seven or more: AMBIGUOUS
+  19810240 81031 ordinary long (extension): annotated 7 | A SPLIT 7 | B AMBIGUOUS 7 | seven or more: AMBIGUOUS
+  19810242 81031 ordinary long (extension): annotated 7 | A SPLIT 7 | B AMBIGUOUS 7 | seven or more: AMBIGUOUS
+  19810245 81031 ordinary short: annotated 5 | A SPLIT 5 | B SPLIT 5 | seven or more: NOT CONFIRMED
+  19810247 81031 ordinary short: annotated 5 | A SPLIT 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19810295 81032 ordinary short: annotated 5 | A CLEAN 5 | B CLEAN 5 | seven or more: AMBIGUOUS
+  19840113 84015 ordinary short: annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19810214 81031 ordinary short (extension): annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19810215 81031 ordinary short (extension): annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19810250 81031 ordinary short (extension): annotated 5 | A CLEAN 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19810257 81031 ordinary short (extension): annotated 5 | A SPLIT 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19810264 81031 ordinary short (extension): annotated 6 | A SPLIT 6 | B AMBIGUOUS 6 | seven or more: AMBIGUOUS
+  19810269 81031 ordinary short (extension): annotated 5 | A SPLIT 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19810283 81032 ordinary short (extension): annotated 6 | A SPLIT 6 | B SPLIT 6 | seven or more: NOT CONFIRMED
+  19810291 81032 ordinary short (extension): annotated 5 | A SPLIT 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19810300 81032 ordinary short (extension): annotated 5 | A SPLIT 5 | B SPLIT 5 | seven or more: NOT CONFIRMED
+  19810310 81032 ordinary short (extension): annotated 6 | A CLEAN 6 | B CLEAN 6 | seven or more: AMBIGUOUS
+  19810346 81032 ordinary short (extension): annotated 5 | A SPLIT 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19840084 84015 ordinary short (extension): annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19840085 84015 ordinary short (extension): annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19840108 84015 ordinary short (extension): annotated 5 | A SPLIT 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19840126 84015 ordinary short (extension): annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19840139 84015 ordinary short (extension): annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19840166 84015 ordinary short (extension): annotated 5 | A SPLIT 5 | B SPLIT 5 | seven or more: NOT CONFIRMED
+  19840178 84015 ordinary short (extension): annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+Accuracy on ordinary short codas, frozen draw: both counters give the annotated count in 4/4 (A 4, B 4): reliable
+Accuracy on ordinary short codas, with extension: both counters give the annotated count in 22/22 (A 22, B 22): reliable
+Ordinary long codas: {'CONFIRMED': 4, 'AMBIGUOUS': 7}; status A {'SPLIT': 7, 'AMBIGUOUS': 2, 'CLEAN': 2}, B {'SPLIT': 2, 'AMBIGUOUS': 7, 'CLEAN': 2}; both give the annotated count in 11/11
+All clips: counters agree on N in 42/42, on status in 24/42
+
+Stereo master files C12 and C34 at 60.6 kHz (dated note 5)
+90009: 46 ordinary codas | scale 1.000 | chain score 216.0 (scale 1: 216.0) | shuffled median 75.7, max 101.9 | p 0.005 | ORDERED | anchors 32
+  19900339 hit, 7 clicks: window 741.7 s, decoys with a fit 9.3 %, NOT PLACED (2 fits in window)
+  19900356 peer, 5 clicks: window 8.0 s, decoys with a fit 0.0 %, PLACED
+  other ordinary codas, 5 clicks: own with a fit in the window 1/14, decoys 6 %
+90033: 77 ordinary codas | scale 1.000 | chain score 215.3 (scale 1: 215.3) | shuffled median 83.0, max 110.7 | p 0.005 | ORDERED | anchors 32
+  19900103 peer, 7 clicks: window 13.5 s, decoys with a fit 0.0 %, NOT PLACED (2 fits in window)
+  19900153 non-hit, 6 clicks: window 203.8 s, decoys with a fit 61.0 %, NOT PLACED (one fit, decoy gate)
+  19900686 hit, 10 clicks: window 203.8 s, decoys with a fit 1.0 %, NOT PLACED (no fit in window)
+  other ordinary codas, 5 clicks: own with a fit in the window 17/42, decoys 17 %
+  other ordinary codas, 8 clicks: own with a fit in the window 0/1, decoys 12 %
+  other ordinary codas, 9+ clicks: own with a fit in the window 0/2, decoys 2 %
