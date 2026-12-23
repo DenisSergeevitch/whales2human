@@ -69,3 +69,7 @@ Random draws use `random.Random(1)` for the order test and `random.Random(2)` fo
 Hit 19900686 is still not placed. On `90033CH4.wav` its window (203.8 s) holds no fit, and the other three channels of that digitisation are not in our set. Nothing else on 90033 is placed.
 
 The clip set therefore comes from 81031, 81032, 84015 and 90039, as dated note 1 fixed it. **One of the seven hits is in it.** The two counters are fresh agent sessions that receive only the protocol, the clips and a neutral task text. The agent that wrote this plan does not count.
+
+## Dated note 3, 2026-12-23, after cutting and before counting
+
+42 clips were cut: hit 19810347, non-hits 19810260, 19810343 and 19840161, five peers (19810258, 19810259, 19810265, 19810334 and 19900472), 11 ordinary long codas and 22 ordinary short ones. The sealed key's SHA-256 is `7a07c1214366cbc5e5f943298e32a74fb35193e923e6a282543a1405122d9b98`. The clips and the key stay outside the repository.

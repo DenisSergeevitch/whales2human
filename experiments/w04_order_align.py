@@ -288,8 +288,9 @@ def clip_set(args, rows, role, where):
         got = [c for c, x in plan if x == rl]
         print(f"  {rl}: {sum(c in where for c in got)}/{len(got)} located: "
               + " ".join(c if c in where else f"({c})" for c in got))
-    starts = [where[c][2] for c in sorted((c for c, _ in plan if c in where), key=int)]
-    print(f"  start times rise with coda number across the whole set: {starts == sorted(starts)}")
+    for tape in sorted({where[c][0] for c, _ in plan if c in where}):
+        starts = [where[c][2] for c in sorted((c for c, _ in plan if c in where and where[c][0] == tape), key=int)]
+        print(f"  {tape}: start times rise with coda number across its clips: {starts == sorted(starts)}")
     if not args.clips:
         return
     assert args.key and args.masters, "--clips needs --masters and --key"
