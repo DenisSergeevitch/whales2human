@@ -81,13 +81,13 @@ def main() -> None:
         assert d3["unclassified_type_rows"] == 1
         assert d3["near_dup_rows_within_rec_nclicks"] == 1
 
-        # 4. S01 DominicaCodas synthetic test: realistic 5-NOISE / 10-NOISE suffix labels + short ICI
+        # 4. S01 DominicaCodas synthetic test: realistic 5-NOISE / 10-NOISE labels, mixed dd/mm/yyyy & dd-mm-yyyy dates, impossible date, short ICI
         s01c = root / "DominicaCodas.csv"
         s01c.write_text(
             "codaNUM2018,Date,nClicks,ICI1,ICI2,CodaType\n"
             "1,04/03/2005,3,0.200,0.210,3R\n"
-            "2,04/03/2005,3,0.200,0.210,5-NOISE\n"
-            "3,04/03/2005,3,0.005,0.210,10-NOISE\n"
+            "2,02-03-2015,3,0.200,0.210,5-NOISE\n"
+            "3,31/02/2015,3,0.005,0.210,10-NOISE\n"
             "4,,3,0.200,0.210,i\n",
             encoding="utf-8",
         )
@@ -96,6 +96,9 @@ def main() -> None:
         d4 = json.loads(r4.stdout)
         assert d4["rows"] == 4
         assert d4["missing_date_rows"] == 1
+        assert d4["bad_date_rows"] == 1
+        assert d4["date_formats"] == {"dd-mm-yyyy": 1, "dd/mm/yyyy": 1}
+        assert d4["mixed_date_formats"] is True
         assert d4["noise_suffix_rows"] == 2
         assert d4["unclassified_type_rows"] == 3
         assert d4["bad_or_short_ici_rows"] == 1
