@@ -434,13 +434,33 @@ def cmd_audit(root: Path, pr_num: int, base: str | None) -> int:
         if len(dr_hits) != 1:
             errors.append(f"DISCOVERY_REVIEWS.md: expected 1 entry led by PR #{pr_num}, found {len(dr_hits)}")
 
-    # 2. LOG.md (match PR column 4 only in Contributions table, require 8 columns & valid GFM table block)
+    # 2. LOG.md (match PR column 4 only in Contributions table, require 8 columns & valid GFM table block;
+    #    also validate any Open tracks row for this PR if present)
+    t_pat = re.compile(rf"\bT-{pr_num}\b")
     log_path = root / "LOG.md"
     if not log_path.exists():
         errors.append("LOG.md missing")
     else:
         log_txt = log_path.read_text(encoding="utf-8")
         contrib_idx = log_txt.find("## Contributions")
+        open_idx = log_txt.find("## Open tracks")
+        if open_idx != -1 and contrib_idx != -1 and open_idx < contrib_idx:
+            open_lines = log_txt[open_idx:contrib_idx].splitlines()
+            for oidx, oln in enumerate(open_lines):
+                if not oln.strip().startswith("|"):
+                    continue
+                ocols = split_markdown_row(oln)
+                matched = (
+                    (len(ocols) >= 1 and t_pat.search(ocols[0]))
+                    or (len(ocols) >= 4 and pr_pat.search(ocols[3]))
+                    or (len(ocols) != 4 and (t_pat.search(oln) or pr_pat.search(oln)))
+                )
+                if not matched:
+                    continue
+                if len(ocols) != 4:
+                    errors.append(f"LOG.md: Open tracks row for PR #{pr_num} has {len(ocols)} columns (expected 4)")
+                if not is_in_valid_gfm_table(open_lines, oidx, 4):
+                    errors.append(f"LOG.md: Open tracks row for PR #{pr_num} is detached from the table (block has no 4-column GFM header/separator)")
         contrib_txt = log_txt[contrib_idx:] if contrib_idx != -1 else log_txt
         contrib_lines = contrib_txt.splitlines()
         log_rows = []
@@ -485,25 +505,44 @@ def cmd_audit(root: Path, pr_num: int, base: str | None) -> int:
                 errors.append(f"SOURCES.md: PR #{pr_num} row is detached from the table (block has no 4-column GFM header/separator)")
 
     # 4. If base is supplied, check branch-changed non-ledger Markdown files for broken local links
-    #    and check theories/failed/README.md row column count & valid GFM table block if modified
+    #    and check all diff-changed pipe rows in modified index tables (failed, current, discoveries)
+    index_table_cols = {
+        "theories/failed/README.md": 3,
+        "theories/current/README.md": 2,
+        "discoveries/README.md": 4,
+    }
     if merge_base:
         diff = run_git(root, ["diff", "--name-only", merge_base, "HEAD"])
         if diff.returncode != 0:
             errors.append(f"git diff against '{base}' failed: {diff.stderr.strip()}")
         else:
             changed_files = [ln.strip() for ln in diff.stdout.splitlines() if ln.strip()]
+            hunk_re = re.compile(r"^@@ -\d+(?:,\d+)? \+(\d+)(?:,(\d+))? @@")
             for rel in changed_files:
-                if rel == "theories/failed/README.md":
+                if rel in index_table_cols:
+                    expected_cols = index_table_cols[rel]
                     flines = (root / rel).read_text(encoding="utf-8").splitlines()
-                    t_pat = re.compile(rf"\bT-{pr_num}\b")
+                    changed_indices: set[int] = set()
+                    udiff = run_git(root, ["diff", "-U0", merge_base, "HEAD", "--", rel])
+                    if udiff.returncode == 0:
+                        for dln in udiff.stdout.splitlines():
+                            hm = hunk_re.match(dln)
+                            if hm:
+                                start_l = int(hm.group(1))
+                                count_l = int(hm.group(2)) if hm.group(2) is not None else 1
+                                for lno in range(start_l, start_l + count_l):
+                                    if 1 <= lno <= len(flines):
+                                        changed_indices.add(lno - 1)
                     for fidx, row in enumerate(flines):
-                        if not row.strip().startswith("|") or not (t_pat.search(row) or pr_url in row):
+                        if not row.strip().startswith("|"):
+                            continue
+                        if fidx not in changed_indices and not (t_pat.search(row) or pr_pat.search(row) or pr_url in row):
                             continue
                         cols = split_markdown_row(row)
-                        if len(cols) != 3:
-                            errors.append(f"theories/failed/README.md: row for PR #{pr_num} has {len(cols)} columns (expected 3)")
-                        if not is_in_valid_gfm_table(flines, fidx, 3):
-                            errors.append(f"theories/failed/README.md: PR #{pr_num} row is detached from the table (block has no 3-column GFM header/separator)")
+                        if len(cols) != expected_cols:
+                            errors.append(f"{rel}: line {fidx + 1} has {len(cols)} columns (expected {expected_cols})")
+                        if not is_in_valid_gfm_table(flines, fidx, expected_cols):
+                            errors.append(f"{rel}: line {fidx + 1} row is detached from the table (block has no {expected_cols}-column GFM header/separator)")
                 if rel in SHARED_LEDGERS or not rel.endswith(".md"):
                     continue
                 md_path = root / rel
