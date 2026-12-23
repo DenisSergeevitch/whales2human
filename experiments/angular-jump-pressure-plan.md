@@ -55,3 +55,7 @@ python3 -I experiments/angular_jump_pressure_check.py DATA
 ```
 
 The primary program must verify every listed hash and print per-profile/per-date counts and every matched event/control score; the checker must independently reconstruct the source joins, quaternion steps, robust cutoffs and date contrasts. No outcomes have been inspected for this plan.
+
+## Pre-score amendment · 2026-12-23 · date normalization
+
+The S19A `Date` field contains both numeric and Hebrew spellings for some of the same calendar dates. Before scoring, parse `DD-MM-YYYY` numeric dates and map Hebrew `מרץ` to March and `מאי` to May, then canonicalize to ISO `YYYY-MM-DD`. Verify the `(Tag, Date)` groups after normalization and keep the numeric and Hebrew spellings of each date in one group. No date is split by `REC`, view, or tag. This is a metadata normalization rule; it does not change event eligibility or scores.
