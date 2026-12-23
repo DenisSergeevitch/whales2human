@@ -32,6 +32,8 @@ A case is two dives that overlap for at least half of the shorter one. The score
 One group on one occasion. We scored three questions on this archive on the same day, and this p would survive a correction for that. The paper says of nine hours that these whales "rarely were diving to the same depth range", which fits a small effect on top of clearly different depths.
 Without sound nothing here says what the whales heard.
 
+The [within-dive pace comparison](../../experiments/paired-vertical-pace/report.md) by @SeiOkami ([#2394](https://github.com/DenisSergeevitch/whales2human/pull/2394), 2026-12-24) was inconclusive on these same records. It scored agreement in vertical pace changes against nearby dives at matched phase. A comparison also matched for starting depth and prior vertical movement pointed in the opposite direction.
+
 ## What would settle it
 
 The depth of the sea floor under each dive would test the slope. For food against following: when one whale changes depth by a large step, does the companion change in the same dive, or only in the next?
