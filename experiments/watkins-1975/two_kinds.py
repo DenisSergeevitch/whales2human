@@ -4,6 +4,9 @@ two_kinds.py AUDIO_DIR search    series of low clicks on 238 cuts of tape 75011,
                                  checked against the entries of the second pass in reviewed.csv
 two_kinds.py AUDIO_DIR measure   click lengths, order, background and added noise for the eight codas
 two_kinds.py AUDIO_DIR staff     where the archive's staff list more than we counted (written after the review of #1652)
+
+AUDIO_DIR holds the FLAC files pinned in cuts.sha1, or the publisher's WAV files. `measure` and `staff` need only the
+12 cuts of samples.csv, which pins the sound itself (16-bit samples), whatever the file format.
 """
 import csv
 import hashlib
@@ -18,6 +21,8 @@ from scipy.signal import butter, hilbert, sosfiltfilt, welch
 AUDIO = Path(sys.argv[1])
 REVIEWED = Path(__file__).with_name("reviewed.csv")
 MANIFEST = dict(line.split()[::-1] for line in Path(__file__).with_name("cuts.sha1").read_text().splitlines())
+with open(Path(__file__).with_name("samples.csv")) as f:
+    SAMPLES = {r["cut"]: (int(r["rate_hz"]), r["sha256_of_samples"]) for r in csv.DictReader(f)}
 # Cut, its start after the first cut (s), clicks read by eye (s into the cut)
 CODAS = [
     ("75011042", 0.000, [.197, .27, .354, .441, .534, .633, .744, .903]),
@@ -33,8 +38,14 @@ CODAS = [
 
 def read(name):
     path = AUDIO / name
-    if hashlib.sha1(path.read_bytes()).hexdigest() != MANIFEST[name]:
-        raise SystemExit(f"{name} differs from cuts.sha1")
+    if path.exists():
+        if hashlib.sha1(path.read_bytes()).hexdigest() != MANIFEST[name]:
+            raise SystemExit(f"{name} differs from cuts.sha1")
+    else:  # The publisher's own file is measured either way; a difference from the sound we measured is reported.
+        path = path.with_suffix(".wav")
+        x, rate = sf.read(path, dtype="int16")
+        if (rate, hashlib.sha256(x.astype("<i2").tobytes()).hexdigest()) != SAMPLES.get(path.stem):
+            print(f"{path.name}: not the samples pinned in samples.csv", file=sys.stderr)
     x, rate = sf.read(path)
     return (x if x.ndim == 1 else x[:, 0]), rate
 

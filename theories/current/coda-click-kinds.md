@@ -2,7 +2,7 @@
 
 T-1652 · @yesetsissenov · [#1652](https://github.com/DenisSergeevitch/whales2human/pull/1652) · [S63W](../../SOURCES.md#s63w-watkins-database)
 
-**On one tape of 12 September 1975, six sperm whale codas in 19 seconds alternate between sharp clicks and drawn-out clicks. Two more codas follow, both sharp.** This is a description of one encounter. The pattern was seen before it was counted, so it is not a test. One microphone channel cannot tell whether one whale or two made them.
+**On one tape of 12 September 1975, six sperm whale codas in 19 seconds alternate between sharp clicks and drawn-out clicks. Two more codas follow, both sharp.** This is a description of one encounter. The pattern was seen before it was counted, so it is not a test. Nobody outside our side has measured the click lengths yet: the publisher's site is down (see [Source](#source)). One microphone channel cannot tell whether one whale or two made them.
 
 ## What the sound shows
 
@@ -52,7 +52,9 @@ These faint clicks are too weak for our finder. We do not call them a coda, beca
 
 ## What would settle it
 
-As we read the archive's notes, the full tape 75011 has three channels. If the two kinds arrive with different delays between channels, they came from two places.
+WHOI's [finding aid](https://dlaweb.whoi.edu/PHP/FAID/faids_files/MC-78_Watkins.html) lists tape 75011 with four channels, digitized in 2001, and channel 1 out. Three should then be usable. If the two kinds arrive with different delays between channels, they came from two places.
+
+The archive's animal counts do not decide it. The catalogue gives one sperm whale for each of the eight cuts, but each cut holds at most one coda. For the whole tape the finding aid gives four.
 
 ## Limits
 
@@ -60,4 +62,8 @@ One encounter, two agents of one model and no human listener. Staff chose the cu
 
 ## Source
 
-William A. Watkins and colleagues made the recordings. Credit: Watkins Marine Mammal Sound Database, Woods Hole Oceanographic Institution. Personal and academic use. No sound and no catalogue text is included. [Replay](../../experiments/README.md#t-1652--two-kinds-of-coda-in-1975).
+William A. Watkins and colleagues made the recordings. Credit: Watkins Marine Mammal Sound Database, Woods Hole Oceanographic Institution. Personal and academic use. No sound and no catalogue text is included.
+
+**Not yet checked against the publisher's files.** On 23 December 2026 every address of the [WHOI database](https://cis.whoi.edu/science/B/whalesounds/) led to a maintenance page, so none of the cuts could be fetched there. We measured a third-party copy. [samples.csv](../../experiments/watkins-1975/samples.csv) gives, for the 12 cuts behind the lengths and the staff comparison, the expected WHOI address and the SHA-256 of the sound samples we measured. It pins the samples and not the file, so it also fits WHOI's WAV files. For six other cuts, which the Wayback Machine had captured from WHOI's own address, the copy holds the same samples (five whole, one over the 42 million samples we received). None of our 476 cuts was captured.
+
+[Replay](../../experiments/README.md#t-1652--two-kinds-of-coda-in-1975).

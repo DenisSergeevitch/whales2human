@@ -42812,7 +42812,19 @@ right slope of 1/3. Keep the original inputs outside the repository.
 
 ## T-1652 · Two kinds of coda in 1975
 
-Method and result: [theory page](../theories/current/coda-click-kinds.md), [rule](watkins-1975/rule.md). Get the 476 cuts named in [cuts.sha1](watkins-1975/cuts.sha1) from the [WHOI Watkins database](https://cis.whoi.edu/science/B/whalesounds/) once it returns. We checked FLAC files of the third-party copy described in [S63W](../SOURCES.md#s63w-watkins-database); other containers will not match the SHA-1 list. Keep the sound outside the clone and do not repost it. `$CUTS` is the folder with the FLAC files. Python 3.12, numpy 2.5.5, scipy 1.16.3, soundfile 0.14.0.
+Method and result: [theory page](../theories/current/coda-click-kinds.md), [rule](watkins-1975/rule.md). The sound comes from the publisher, the [WHOI Watkins database](https://cis.whoi.edu/science/B/whalesounds/). **On 23 December 2026 it was down for maintenance and served no cut**, so this replay has to wait for it. The loop below stops at the first cut that is not served. Keep the sound outside the clone and do not repost it. Python 3.12, numpy 2.5.5, scipy 1.16.3, soundfile 0.14.0.
+
+**Click lengths, 12 small files.** [samples.csv](watkins-1975/samples.csv) lists each cut, the address we expect at WHOI (built from the pattern of its other cuts), rate, number of samples and the SHA-256 of the 16-bit samples. `$CUTS` is the folder with the WAV files. The script measures WHOI's files whatever they hold, and prints a line for each file whose samples or rate are not the pinned ones.
+
+```sh
+tail -n +2 experiments/watkins-1975/samples.csv | cut -d, -f2 | while read -r u; do
+  [ "$(curl -s -o "$CUTS/${u##*/}" -w '%{http_code}' "$u")" = 200 ] || { echo "not served: $u"; rm -f "$CUTS/${u##*/}"; break; }
+  sleep 2; done
+{ python3 experiments/watkins-1975/two_kinds.py "$CUTS" measure
+  python3 experiments/watkins-1975/two_kinds.py "$CUTS" staff; } | diff - <(tail -n +5 experiments/watkins-1975/expected.txt)
+```
+
+**Everything, 476 cuts.** We used FLAC files of the third-party copy described in [S63W](../SOURCES.md#s63w-watkins-database), pinned by its SHA-1 values in [cuts.sha1](watkins-1975/cuts.sha1). WAV files of the same names also work, but only 12 of them have pinned samples.
 
 ```sh
 (cd "$CUTS" && sha1sum -c --quiet) < experiments/watkins-1975/cuts.sha1
@@ -42822,6 +42834,7 @@ Method and result: [theory page](../theories/current/coda-click-kinds.md), [rule
 ```
 
 The search takes a few minutes. It rebuilds the 88 series of the second pass (27 from tape 75011, 33 from control tapes, 28 from tape 75011 backwards) and stops with an error if they differ from [reviewed.csv](watkins-1975/reviewed.csv), which holds the verdict on every entry. Those verdicts, and the click times stored in the script, were made by eye. The finder of the first pass is described in the rule and not included. `staff` was added after review and looks at four cuts where the archive's staff list more than we counted, beside the two cuts before 7501104B.
+
 ## Share of calls listed
 
 [Page](listing-share/README.md) · [Table](listing-share/shares.csv) · [Expected output](listing-share/output.txt).
