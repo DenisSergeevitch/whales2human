@@ -70,3 +70,11 @@ By the rule of the plan the floor of 0.2 s would read "Weber's law". The plan di
 ## Credit
 
 Clicks: Marques and colleagues, [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales). An AI coding agent wrote the programs and the page under the direction of @boris-timofeenko.
+
+## Exploratory covariance reanalysis · #2281
+
+The all-tag S429C reanalysis used within-tag intervals only. Of 150 tags, 144 met the frozen support rule. The covariance-aware estimate was beta 0.488 (tag-bootstrap 95% 0.377–0.605), versus 0.407 (0.246–0.574) for the no-covariance neighbor-innovation estimate; their paired difference was +0.082 (−0.018 to +0.179). **Ten eligible scale bins had q ≤ 0, so the frozen gate failed and this comparison is held/inconclusive.** These numbers do not replace the original T-1842 result.
+
+The two scales use different centers: the SD of `u` uses all valid centers in a scale bin, while `e` needs both immediate neighbors to be valid and in that bin. Therefore the primary difference cannot be attributed to covariance alone. A post-score same-center diagnostic gave beta 0.462 for `u` (0.334–0.590) and 0.407 for `e` (0.246–0.574), a paired difference of +0.056 (−0.035 to +0.140); it does not change the failed gate. Omitting the 32 sonar-exposed tags left beta 0.487 (0.351–0.627) across 112 tags. The tags can share whales or recordings, and click source identity is unknown. This same-source analysis is exploratory and makes no whale-level or causal claim.
+
+Replays and aggregate outputs: [covariance experiment](../../experiments/hunt-weber-covariance/README.md). The #1953 sonar exposure list is linked in its pre-score clarification.

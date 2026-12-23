@@ -1,0 +1,4 @@
+POST-SCORE DIAGNOSTIC ONLY; it does not alter the frozen decision.
+Unusable candidate bins: 10, all from q <= 0 (none from gamma/lag nonfinite, empty neighbor intersection, or nonpositive e/implied variance).
+Across all 150 input tags, 1,456 usable same-center bins and 3,007,399 centers; 144 tags met same-center slope support. beta_u 0.4622348993 (95% 0.3341840123–0.5895061561); beta_e 0.4065387295 (0.2460799335–0.5743949224); paired difference +0.0556961697 (−0.0348693771–+0.1397984246).
+The primary all-u versus e comparison uses different center sets; the difference is not attributable to covariance alone. Gate remains failed; hold/inconclusive.
