@@ -1,6 +1,6 @@
 # T-2042 · Short angular jumps near calls and record edges
 
-**The call association is inconclusive; angular and pressure outliers cluster at S06 record edges.** In the primary within-tag comparison, the date-balanced excess of one-second windows containing a joint angular and pressure outlier was **+0.01074** at annotated S19A starts versus four matched non-call moments. It remained positive when any one date was left out and at all four fixed timing shifts. But only **7 of 11 dates** had a positive contrast, below the planned two-thirds consistency gate. The frozen positive-screen rule therefore did not pass.
+**Angular jumps cluster near annotated calls. The planned joint angular and pressure screen remains inconclusive.** In the primary within-tag comparison, the date-balanced excess of one-second windows containing a joint angular and pressure outlier was **+0.01074** at annotated S19A starts versus four matched non-call moments. It remained positive when any one date was left out and at all four fixed timing shifts. The joint contrast was **positive on seven dates, negative on none and zero on four**. On those four dates neither calls nor controls had any joint outlier. The plan requires positive contrasts on at least eight of all 11 dates. It does not discard empty dates.
 
 The record-edge diagnostic was clearer: among 20 primary 10 Hz profiles, the first or last five seconds had **607 angular outliers in 2,040 bins (29.75%)** and **55 joint angular/pressure outliers (2.70%)**. From 5 to 60 seconds inside the record, the angular rate was **5,298/22,000 (24.08%)** and there were no joint outliers. More than 60 seconds from either edge, angular outliers were **649,676/7,053,004 (9.21%)**, with **1,368 joint outliers (0.0194%)**. The edge angular rate exceeded the far-interior rate in 17 of 20 profiles; joint edge outliers occurred in 13 profiles across 10 of 12 calendar dates represented by the profiles. These dependent sample bins are descriptive, not independent trials.
 
@@ -22,13 +22,27 @@ Each event is one S19A call start mapped to its own S06 tag clock. The response 
 | 2015-04-10 | 165 | 8/165 | 4/660 | +.04886 |
 | 2016-04-12 | 122 | 0/122 | 0/488 | .00000 |
 
-Overall, joint windows occurred **25/2,702 (0.925%)** at calls and **5/10,808 (0.046%)** at controls. Angular-only windows were **379/2,702 (14.0%)** versus **293/10,808 (2.71%)**; pressure-only windows were **88/2,702 (3.26%)** versus **176/10,808 (1.63%)**. The date-balanced joint difference was +0.01074; leave-one-date values ranged from +0.00693 to +0.01182. Shifting the same pairs by −0.5, −0.1, +0.1 and +0.5 seconds gave +0.01291, +0.01076, +0.01066 and +0.00590. Removing the three tags with a known first-axis sign error gave +0.00928. The positive mean does not override the planned 7/11 date consistency result.
+Overall, joint windows occurred **25/2,702 (0.925%)** at calls and **5/10,808 (0.046%)** at controls. Windows with an angular outlier were **379/2,702 (14.0%)** versus **293/10,808 (2.71%)**; windows with a pressure outlier were **88/2,702 (3.26%)** versus **176/10,808 (1.63%)**. The date-balanced joint difference was +0.01074; leave-one-date values ranged from +0.00693 to +0.01182. Shifting the same pairs by −0.5, −0.1, +0.1 and +0.5 seconds gave +0.01291, +0.01076, +0.01066 and +0.00590. Removing the three tags with a known first-axis sign error gave +0.00928. Angular and pressure counts include joint windows. For the angular indicator alone, ten dates had a positive contrast, none had a negative contrast and one had no angular outlier in either arm.
 
 The main comparison scored 2,702 starts on 19 tags and 11 dates. `sw16_133aprh10.mat` was excluded for its known clock issue; the only 12.5 Hz file, `sw16_134aprh13.mat`, was descriptive-only. On 115b, 2 of 45 rows were too close to a file edge and the other 43 lacked four eligible controls. No scored start was dropped for nonfinite target or history samples. S19A's numeric and Hebrew date spellings were normalized before grouping.
 
+## How close to the call? Post-review check, 23 December 2026
+
+Following the [independent timing check](https://github.com/DenisSergeevitch/whales2human/pull/2042#issuecomment-7994520510), we kept the original 2,702 starts and moved just the one-second event window. We averaged the angular indicator within tag, then within date, then over dates. The percentages differ from the pooled event rate above because the weights differ.
+
+| Window start relative to the call (s) | −3 | −2 | −1 | 0 | +1 | +2 | +3 | +4 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Angular outlier | 4.62% | 2.48% | 9.85% | 12.91% | 3.78% | 2.69% | 7.63% | 9.29% |
+
+On 10 of 11 dates the rate at zero exceeded the mean at −3, −2, +2 and +3 s. This local peak ties the angular signal to the annotated start within about one second. The rise farther away could reflect neighboring calls. We did not test that explanation.
+
+Overlapping windows can count the same disturbance more than once. The 25 joint-positive call windows include 79 distinct tag-by-time bins. Joining windows that share a joint-positive bin, including transitive links, leaves 20 groups. The external check reports 21 separate outliers. A group of linked windows and a physical disturbance need not coincide. Neither count establishes independent events. The scorer reports these diagnostics under `post_review`.
+
 ## What this can and cannot establish
 
-The concentration of paired outliers near file edges is consistent with a record-boundary measurement or processing signature. It does not show whether an angular step came from the tag, a real rapid body movement, filtering/interpolation, or another cause. In the interior, pressure outliers alone were less frequent at calls than controls; the joint excess is driven chiefly by the angular channel and is not date-consistent enough to meet the frozen screen. Neither result establishes a call effect.
+Click-induced vibration of the tag is a leading alternative to a rapid body movement, as discussed in [#1493](https://github.com/DenisSergeevitch/whales2human/pull/1493) and [#1671](https://github.com/DenisSergeevitch/whales2human/pull/1671). The timing pattern cannot identify the caller, resolve a sensor artifact or rule out real movement. Near file edges, boundary processing may also contribute. The pooled pressure rate was higher at calls than at controls (3.26% versus 1.63%).
+
+**Practical check.** At 10 Hz, heading, pitch and roll within a second of a call may be disturbed. For a turn test immediately after a call, exclude that second or report how the result changes when it is excluded.
 
 There is no independent calibrated orientation or pressure reference and no raw sensor diagnostic stream. These processed S06 traces cannot establish absolute accuracy, calibration drift, or altered measurement precision. The 22 S06 profiles are reused, the S19A table's separate terms are unclear, and no raw rows or traces are included. S06 v2 is Jacobs et al. (2024), CC BY 4.0; S19A is Assayag et al.'s retagged Dominica table.
 

@@ -207,6 +207,11 @@ def run(root: Path):
     for r in ann:
         by_tag[r["tag"]].append(r)
     events, prof_meta, edge = [], {}, {}
+    # Post-review diagnostic. Keep all original event/control matches.
+    probe_offsets = tuple(range(-3, 5))
+    angular_by_tag = defaultdict(list)
+    joint_bins = set()
+    positive_windows = defaultdict(list)
     for name in sorted(S06_HASHES):
         m = re.match(r"sw\d+_(\w+)prh\d+\.mat$", name)
         tag = "sw" + m.group(1)
@@ -249,6 +254,13 @@ def run(root: Path):
                 prof_meta[tag]["insufficient_controls"] += 1
                 continue
             control_i = [c[2] for c in controls]
+            starts_by_shift = [i + int(fs * sec) for sec in probe_offsets]
+            angular_by_tag[r["date"], tag].append(
+                [bool(x["ao"][a:a + 10].any()) for a in starts_by_shift])
+            hits = np.flatnonzero(x["joint"][i:i + 10]) + i
+            if len(hits):
+                positive_windows[tag].append((int(hits[0]), int(hits[-1])))
+                joint_bins.update((tag, int(j)) for j in hits)
             offsets = (0.0, -0.5, -0.1, 0.1, 0.5)
             outcomes = {}
             for shift in offsets:
@@ -281,7 +293,37 @@ def run(root: Path):
         rows_detail.append({"date": e["date"], "tag": e["tag"], "s19a_line": e["line"],
                             "sample": e["i"], "event": ey, "control_lags": e["control_lags"],
                             "control_distances": e["control_distances"], "controls": cy})
+    # A hit can fall in two call windows. Count linked windows once,
+    # using the first and last joint hit in each window on a given tag.
+    clusters = 0
+    for spans in positive_windows.values():
+        last = -1
+        for first, end in sorted(spans):
+            clusters += int(first > last)
+            last = max(end, last)
+
+    # Average within tag, within date, then equally across dates.
+    date_angular = {}
+    for date in dates:
+        tag_rates = [np.mean(rows, axis=0) for (d, _), rows in angular_by_tag.items() if d == date]
+        date_angular[date] = np.mean(tag_rates, axis=0)
+    angular_diff = {}
+    for date in dates:
+        by_tag = [np.mean([r[2] - r[3] for r in rows])
+                  for (d, _), rows in by_tag_score.items() if d == date]
+        angular_diff[date] = float(np.mean(by_tag))
+    angular_rates = np.mean(list(date_angular.values()), axis=0)
+    local_positive = sum(int(v[3] > np.mean(v[[0, 1, 5, 6]])) for v in date_angular.values())
     output = {
+        "post_review": {
+            "angular_rates_by_window_start_s": dict(zip(map(str, probe_offsets), angular_rates.tolist())),
+            "angular_call_minus_control_by_date": angular_diff,
+            "dates_above_mean_of_minus3_minus2_plus2_plus3": local_positive,
+            "unique_joint_tag_bins_in_call_windows": len(joint_bins),
+            "unique_first_joint_tag_bins": sum(
+                len({first for first, _ in spans}) for spans in positive_windows.values()),
+            "call_window_groups_sharing_joint_hits": clusters,
+        },
         "plan_commit": "b323c7929d1d991a3ebfe3ffbb79dc84ac2e021c",
         "date_normalization_commit": "17b6260585a2ec6d0b1aa2d3025366aeae88007b",
         "profile_inventory": prof_meta,
