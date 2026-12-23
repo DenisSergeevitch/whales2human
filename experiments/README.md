@@ -1204,6 +1204,8 @@ The [three-role order replay](three-order/README.md) measures sensitivity to mis
 
 [T-1622 · Peak filtering across recording stations](id-peakquality.md)
 
+[T-2247 · Incomplete peak sets accompanied every lost correct grouping](id-detecttransfer.md)
+
 [T-1802 · Calibrating rejection with known nonmembers](id-tailgate.md)
 
 [T-1814 · Pooling calls in reconstructed recording order](id-sequence.md)
