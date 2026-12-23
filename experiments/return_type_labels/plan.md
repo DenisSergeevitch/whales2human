@@ -23,4 +23,3 @@ Within each `(Tag, Date, REC, Whale)` valid run, jointly permute the observed `(
 ## Replay and checks
 
 Input provenance: source ledger S19A entry, pinned upstream revision above and the expected SHA-256 above. Main replay, once implemented: `python -I experiments/return_type_labels/analyze.py "$S19A_CSV"`. Independent direct recount: `python -I experiments/return_type_labels/check.py "$S19A_CSV"`; the checker will separately parse fields and enumerate windows, then reproduce the decisive observed and permutation counts using the same seed and definitions. Expected output is the input hash, exclusion/run/window counts, labeler/stratum ABA counts, all 9,999 null summaries, date-level table and leave-one-date-out values. No outcomes have been viewed or computed for this question. Stop without a claim if paired labels or chronology cannot support the stated strata, or if terms prohibit derived summaries.
-
