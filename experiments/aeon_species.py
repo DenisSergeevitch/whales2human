@@ -8,6 +8,8 @@ clear:  in a neighbouring minute at least 12 evenly spaced clicks (0.3 to 1.5 s)
         over the noise there and lose 15 dB or more towards 24-40 kHz, where dolphins, pilot and beaked whales are strongest
 likely: such clicks are too faint for the last two limits, or the file itself holds 100 clicks in whale tracks
 thin:   neither. Thin files are not used
+
+It stops unless every listed file has its click table. OUT.csv is written only if no neighbouring minute failed to download.
 """
 
 import argparse
@@ -149,9 +151,12 @@ def main():
     if a.test:
         return self_test()
     with a.files.open(newline="") as f:
-        jobs = [(a.folder, r) for r in csv.DictReader(f) if (a.folder / f"{Path(r['path']).stem}.npz").exists()]
+        rows = list(csv.DictReader(f))
+    ac.scanned(a.folder, [r for r in rows if r.get("species") != "thin"])  # --scan leaves out files already graded thin
+    jobs = [(a.folder, r) for r in rows if ac.intact(a.folder, r)]
+    part = a.out.with_suffix(".part")
     count, failed = {}, 0
-    with multiprocessing.get_context("fork").Pool(a.procs, maxtasksperchild=20) as pool, a.out.open("w", newline="") as f:
+    with multiprocessing.get_context("fork").Pool(a.procs, maxtasksperchild=20) as pool, part.open("w", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(["file", "grade", "dolphins", "tracked_clicks", *NAMES, *NAMES])
         for row, tracked, m, bad in pool.imap(one, jobs):
@@ -162,7 +167,10 @@ def main():
             flat = [round(v, 1) if isinstance(v, float) else v for q in m for v in q]
             w.writerow([Path(row["path"]).stem, g, int(sum(q[6] for q in m) >= DOLPHINS), tracked, *flat])
             f.flush()
-    print(len(jobs), "files", count, "failed", failed)
+    print(len(jobs), "files", count, "failed", failed, flush=True)
+    if failed:
+        raise SystemExit(f"{failed} of {len(jobs)} files lack a neighbouring minute, so {a.out} was not written; run again")
+    part.replace(a.out)
 
 
 if __name__ == "__main__":

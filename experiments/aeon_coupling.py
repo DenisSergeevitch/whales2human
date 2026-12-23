@@ -9,6 +9,9 @@ aeon-coupling-plan.md; the score is in aeon_coupling_lag.py. This is adeon_coupl
 nearly equal or double pace left out, because they look coupled without any push.
 Clicks and directions: adeon-onsets/acoustic.py (T-1152). Beat: the unchanged beat_pace.py of T-1171.
 
+A failed file ends --scan with an error; scan again to fill the gap. The other steps stop unless every listed file has a click
+table made from the recording with its MD5.
+
 No score leaves this script. --supply sets every whale's own changes to zero before it forms a pair. On held-out files only
 --count runs before --public.
 """
@@ -21,14 +24,17 @@ import io
 import multiprocessing
 import pickle
 import sys
+import tempfile
 import time
 import urllib.parse
 import urllib.request
+import zipfile
 from bisect import bisect_right
 from collections import defaultdict
 from datetime import date as Day
 from datetime import timedelta
 from pathlib import Path
+from unittest import mock
 
 import numpy as np
 
@@ -251,18 +257,47 @@ def audio(row):
     return x
 
 
+def table(folder, row):
+    return folder / f"{Path(row['path']).stem}.npz"
+
+
+def intact(folder, row):
+    """Whether the click table of a file is there and was made from the recording in our list."""
+    try:
+        with np.load(table(folder, row)) as z:
+            return str(z["md5"]) == row["md5"]
+    except (OSError, EOFError, KeyError, ValueError, zipfile.BadZipFile):
+        return False
+
+
+def scanned(folder, rows):
+    """[(table, row)], only if every listed file has its table: a number from some of them is not the result."""
+    bad = [r["path"] for r in rows if not intact(folder, r)]
+    if bad or not rows:
+        raise SystemExit(f"{len(bad)} of {len(rows)} files are not scanned (first: {Path((bad or ['none listed'])[0]).name}); run --scan again")
+    return [(table(folder, r), r) for r in rows]
+
+
 def scan(job):
     """Stream one file, check its MD5 and keep only its clicks."""
     folder, row = job
-    out = folder / f"{Path(row['path']).stem}.npz"
-    if out.exists():
+    if intact(folder, row):
         return ""
     try:
-        x = audio(row)
-        np.savez_compressed(out, c=clicks(x).astype("f8"), seconds=len(x) / FS)
+        x, part = audio(row), table(folder, row).with_suffix(".part.npz")  # a scan cut off while writing leaves no table
+        np.savez_compressed(part, c=clicks(x).astype("f8"), seconds=len(x) / FS, md5=row["md5"])
+        part.replace(table(folder, row))
     except Exception as e:
         return f"{e!r} {row['path']}"
     return ""
+
+
+def scan_all(folder, rows, procs):
+    folder.mkdir(parents=True, exist_ok=True)
+    with multiprocessing.get_context("fork").Pool(procs) as pool:
+        bad = [b for b in pool.imap_unordered(scan, [(folder, r) for r in rows]) if b]
+    print(f"{len(rows)} files, {len(bad)} failed", *bad, sep="\n", flush=True)
+    scanned(folder, rows)
 
 
 # ---------------------------------------------------------------- a push made at the whale
@@ -336,6 +371,32 @@ def report(done):
         print(",".join([k, *(f"{x:.4f}" if n == 5 else f"{x:.0f}" for n, x in enumerate(v))]))
 
 
+def refusal(step, *args):
+    try:
+        step(*args)
+    except SystemExit as e:
+        return str(e.code)
+    raise AssertionError(f"{step.__name__} accepted a partial scan")
+
+
+def broken_download_test():
+    """One of two listed recordings is missing at the source, a local folder: neither the scan nor any later step may go on."""
+    import soundfile as sf
+
+    with tempfile.TemporaryDirectory() as folder:
+        source, out = Path(folder), Path(folder) / "clicks"
+        sf.write(source / "there.flac", np.random.default_rng(2).normal(0, 1e-3, (10 * FS, 4)), FS)
+        md5 = base64.b64encode(hashlib.md5((source / "there.flac").read_bytes()).digest()).decode()
+        rows = [{"path": p, "md5": md5} for p in ("there.flac", "gone.flac")]
+        with mock.patch.dict(globals(), BUCKET=source.as_uri() + "/"), mock.patch.object(time, "sleep"):
+            assert refusal(scan_all, out, rows, 1).startswith("1 of 2 files are not scanned (first: gone.flac)")
+            assert refusal(scanned, out, rows).startswith("1 of 2")
+            scan_all(out, rows[:1], 1)  # with every file there it ends without an error
+        assert refusal(scanned, out, [{"path": "there.flac", "md5": "another recording"}]).startswith("1 of 1")
+        (out / "there.npz").write_bytes((out / "there.npz").read_bytes()[:-100])
+        assert refusal(scanned, out, rows[:1]).startswith("1 of 1") and refusal(scanned, out, [])
+
+
 def self_test():
     rng = np.random.default_rng(0)
     a = np.cumsum(0.8 * np.exp(0.03 * rng.normal(size=300)))
@@ -368,6 +429,7 @@ def self_test():
     assert {str(d): p for d, p in parts(first, last).items()} == {d: "held" if p == "spent" else p for d, p in split.items()}
     assert nearest_sides(split) > GAP and nearest_sides({d: "held" if p == "spent" else p for d, p in split.items()}) > GAP
     assert nearest_sides({"2022-01-01": "dev", "2022-01-02": "gap", "2022-01-03": "held"}) == 2
+    broken_download_test()
     print("self-tests passed")
 
 
@@ -393,11 +455,8 @@ def main():
     with files.open(newline="") as f:
         rows = [r for r in csv.DictReader(f) if r["split"] == a.split and r.get("species") != "thin"]
     if a.scan:
-        folder.mkdir(parents=True, exist_ok=True)
-        with multiprocessing.get_context("fork").Pool(a.procs) as pool:
-            bad = [b for b in pool.imap_unordered(scan, [(folder, r) for r in rows]) if b]
-        return print(f"{len(rows)} files, {len(bad)} failed", *bad, sep="\n")
-    jobs = [(p, r) for r in rows if (p := folder / f"{Path(r['path']).stem}.npz").exists()]
+        return scan_all(folder, rows, a.procs)
+    jobs = scanned(folder, rows)
     print(f"{len(jobs)} of {len(rows)} files of the split {a.split}")
     with multiprocessing.get_context("fork").Pool(a.procs) as pool:
         done = pool.map(count if a.count else supply, jobs, chunksize=4)

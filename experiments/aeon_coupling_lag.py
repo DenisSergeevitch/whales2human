@@ -35,13 +35,13 @@ READ = {}  # path: whales of the files read so far
 COLUMNS = ("score", "beat x information", "information", "pair-minutes", "square of the excess", "its information")
 
 
-def staying(places=21):
+def staying(places=71):
     """Chances of the lag's place 0 to 8 minutes later: in one minute it stays (0.7) or moves to a neighbour (0.15 each)."""
     p = np.eye(places) * 0.7 + np.eye(places, k=1) * 0.15 + np.eye(places, k=-1) * 0.15
     return np.array([np.linalg.matrix_power(p / p.sum(1, keepdims=True), i) for i in range(9)])
 
 
-POWERS = staying()  # from 0 to 4 s
+POWERS = staying()  # from 0 to 14 s
 
 
 @njit(cache=True)
@@ -384,10 +384,10 @@ def never(job):
 
 def push(job):
     """One file. For i before j in the list of whales, i is turned by +by for j, and j by -by for i: one alignment."""
-    path, mem, worlds, sizes, km, var, seed, whole = job
+    path, mem, some, sizes, km, var, seed, whole = job
     x, bins = whales(path)
     able, out, plain = np.arange(AWAY, bins - AWAY + 1), [], [seconds(A) for A in x]
-    for v in range(worlds):
+    for v in some:
         by = int(np.random.default_rng([*seed, v]).choice(able))
         late = ac.detour(plain, km, np.random.default_rng([*seed, v, 999]))
         there = {(i, sign): turned(A, by if sign > 0 else bins - by, bins) for i, A in enumerate(x) for sign in (1, -1)}
@@ -485,12 +485,13 @@ def main():
     ap.add_argument("--split", default="dev")
     ap.add_argument("--public", action="store_true", help="the plan is frozen and public and its gate is passed")
     ap.add_argument("--worlds", type=int, default=20)
+    ap.add_argument("--first", type=int, default=0, help="number of the first world, to split a long run")
     ap.add_argument("--sizes", type=float, nargs="+", default=[0.0, PUSH])
     ap.add_argument("--pauses", type=float, default=0, help="with never: common pauses of 1 to 3 s a minute")
     ap.add_argument("--half", choices="AB")
     ap.add_argument("--var", type=float, default=VAR)
     ap.add_argument("--only-heard", action="store_true", help="with push: B does not hear the clicks of A that the recorder missed")
-    ap.add_argument("--reach", type=int, default=4, help="s, the greatest lag searched; only 4 is in the plan")
+    ap.add_argument("--reach", type=int, default=14, help="s, the greatest lag searched; only 14 is in the plan")
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--procs", type=int, default=1)
     ap.add_argument("--out", type=Path)
@@ -505,9 +506,7 @@ def main():
         raise SystemExit("no pair at the same moment, development included, before the plan is public")
     with a.files.open(newline="") as f:
         rows = [r for r in csv.DictReader(f) if r["split"] == a.split and r["species"] != "thin"]
-    paths = [a.folder / f"{Path(r['path']).stem}.npz" for r in rows]
-    if lost := [p.name for p in paths if not p.exists()]:
-        raise SystemExit(f"STOP: {len(lost)} of {len(rows)} files missing")
+    paths = [p for p, _ in ac.scanned(a.folder, rows)]
     names = sorted({ac.date(r) for r in rows})
     day = np.array([names.index(ac.date(r)) for r in rows])
     met, side = halves(rows) if a.split == "dev" else (encounters(names)[day].tolist(), ["-"] * len(rows))
@@ -522,7 +521,7 @@ def main():
         if a.what == "never":
             bins = [READ[p][1] for p in paths]
             jobs, unit = [], []
-            for v in range(a.worlds):  # every world has partners and turns of its own
+            for v in range(a.first, a.first + a.worlds):  # every world has partners and turns of its own
                 rng = np.random.default_rng([bp.SEED, a.seed, v])
                 for i, j in partners(met, side, bins, rng):
                     if side[i] in (a.half or "AB"):
@@ -546,7 +545,7 @@ def main():
             km = [float(k) for k in a.what.split(":")[1:]]
             use = [i for i in use if READ[paths[i]][1] >= 2 * AWAY]
             unit = [(0, i, i) for i in use]
-            done = pool.map(push, [(paths[i], mem[day[i]], a.worlds, a.sizes, km, a.var, (bp.SEED, a.seed, i), not a.only_heard) for i in use], 1)
+            done = pool.map(push, [(paths[i], mem[day[i]], range(a.first, a.first + a.worlds), a.sizes, km, a.var, (bp.SEED, a.seed, i), not a.only_heard) for i in use], 1)
     np.savez_compressed(a.out, sums=np.array(done), unit=np.array(unit), met=np.array(met), side=np.array(side), date=np.array(names)[day], many=np.array([int(r["ordered_pairs"]) for r in rows]), sizes=np.array(a.sizes), what=a.what, var=a.var)
     print(a.what, np.array(done).shape, "pair-minutes at slide 0, all worlds:", np.array(done)[..., 0, 3].sum((0,)).tolist() if len(done) < 3000 else np.array(done)[..., 0, 3].sum())
 

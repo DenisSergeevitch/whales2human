@@ -136,6 +136,7 @@ def main():
 
     with a.files.open(newline="") as f:
         rows = [r for r in csv.DictReader(f) if r["split"] == "dev"]
+    ac.scanned(a.folder, rows)
     names = sorted({ac.date(r) for r in rows})
     met = dict(zip(names, encounters(names), strict=True))
     total = defaultdict(lambda: np.zeros((2, 7)))
@@ -161,6 +162,8 @@ def main():
             if n % 20 == 0 or n == len(jobs):  # what is there so far; only the last one counts
                 np.savez_compressed(a.out, rows=np.array(done), facts=np.array(facts), used=n - bad)
                 print(n, bad, flush=True)
+    if bad:
+        raise SystemExit(f"{bad} of {len(jobs)} pairs of files failed, so {a.out} is not the result; run again")
 
 
 if __name__ == "__main__":
