@@ -1268,6 +1268,8 @@ The [three-role order replay](three-order/README.md) measures sensitivity to mis
 
 [T-1194 · Change toward the home unit](unit-convergence.md)
 
+[T-2288 · Most missing Focal 0 marks still had a peak in the first 13](id-roleloss.md)
+
 [T-1438 · Pulse delay after resampling](id-grid.md)
 
 [T-1074 · Repeating after three seconds](silent-repeat.md)
