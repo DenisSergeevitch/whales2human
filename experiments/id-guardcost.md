@@ -73,3 +73,10 @@ done
 python3 -IB experiments/id_guardcost.py ../inputs "$tmp/anchors.csv" "$tmp/nameguard.csv" "$tmp/rowguard.csv"
 git diff --exit-code -- experiments/id-guardcost-*.csv
 ```
+
+## Holding the first 13 fixed
+
+[One extra peak](id-guardreview.md) from the shorter exclusion recovered
+more clean marks than rank 14 on each panel. Under a [10% review quota](id-guardquota.md)
+only Remote retained a clear advantage. These comparisons concern
+mark recovery on the same recordings. They do not measure identity accuracy.
