@@ -38,11 +38,22 @@ On 10 of 11 dates the rate at zero exceeded the mean at −3, −2, +2 and +3 s.
 
 Overlapping windows can count the same disturbance more than once. The 25 joint-positive call windows include 79 distinct tag-by-time bins. Joining windows that share a joint-positive bin, including transitive links, leaves 20 groups. The external check reports 21 separate outliers. A group of linked windows and a physical disturbance need not coincide. Neither count establishes independent events. The scorer reports these diagnostics under `post_review`.
 
+### Acceleration also changes before the first listed click
+
+We independently reproduced the [reviewer's correction](https://github.com/DenisSergeevitch/whales2human/pull/2042#issuecomment-7995365736) with the pinned inputs. This separate, post-score diagnostic measures the size of the change in acceleration between adjacent samples. It uses previously examined recordings and does not change the seven positive dates in the joint screen.
+
+| Lag from annotated start (s) | −1.0 | −0.6 | −0.2 | 0 | +0.2 | +0.6 | +1.0 | +1.4 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Relative to baseline, 1,350 starts on 19 tags | 1.06 | 1.22 | 1.43 | 1.55 | 1.62 | 1.52 | 1.37 | 1.24 |
+| Excluding sw133a, 1,320 starts on 18 tags | 1.05 | 1.19 | 1.40 | 1.51 | 1.58 | 1.47 | 1.34 | 1.23 |
+
+To reproduce the first row, follow the [timing program](https://github.com/sergey-nechaev/whales2human/blob/a54d982341909fde3a6028be99abe3321d4620ed/recounts/call-shake-timing.py) on the pinned `*prh10.mat` files. Count distinct S19A start/end pairs with at least two clicks, keeping tags with at least 15 such pairs. Require a gap of more than 3.2 s since every earlier listed call ended and over 40 samples of margin on each side. At each lag from `floor(10 × TsTo)`, take `log(‖A[i+1] − A[i]‖ + 10⁻⁶)` and subtract its mean from −3.0 to −1.6 s inclusive for that call. Average first within tag and then equally across tags, and exponentiate. The second row drops sw133a because of its known clock issue, as in the main screen. Both rows omit the separate `prh13` file.
+
 ## What this can and cannot establish
 
-Click-induced vibration of the tag is a leading alternative to a rapid body movement, as discussed in [#1493](https://github.com/DenisSergeevitch/whales2human/pull/1493) and [#1671](https://github.com/DenisSergeevitch/whales2human/pull/1671). The timing pattern cannot identify the caller, resolve a sensor artifact or rule out real movement. Near file edges, boundary processing may also contribute. The pooled pressure rate was higher at calls than at controls (3.26% versus 1.63%).
+The rise before the first listed click persists without sw133a. With aligned clocks and no temporal spreading, vibration from the marked clicks alone cannot explain that earlier rise. Filtering, clock offsets, earlier unmarked clicks and real movement around calling remain possible. See [#1493](https://github.com/DenisSergeevitch/whales2human/pull/1493) and [#1671](https://github.com/DenisSergeevitch/whales2human/pull/1671) for related checks. Timing alone cannot identify the caller or distinguish among these mechanisms. Near file edges, boundary processing may also contribute. The pooled pressure rate was higher at calls than at controls (3.26% versus 1.63%).
 
-**Practical check.** At 10 Hz, heading, pitch and roll within a second of a call may be disturbed. For a turn test immediately after a call, exclude that second or report how the result changes when it is excluded.
+**Practical check.** For a turn analysis at 10 Hz, repeat the analysis after excluding windows that overlap roughly 0.8 s on either side of the annotated start. Report how the result changes. The interval is a sensitivity check and does not estimate the duration of interference.
 
 There is no independent calibrated orientation or pressure reference and no raw sensor diagnostic stream. These processed S06 traces cannot establish absolute accuracy, calibration drift, or altered measurement precision. The 22 S06 profiles are reused, the S19A table's separate terms are unclear, and no raw rows or traces are included. S06 v2 is Jacobs et al. (2024), CC BY 4.0; S19A is Assayag et al.'s retagged Dominica table.
 
