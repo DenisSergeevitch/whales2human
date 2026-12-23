@@ -143,31 +143,30 @@ assert max_new < 1e-5, max_new
 print(f"Independent Newton refit reproduced {n}/{n} historical full-gallery query scores and threshold decisions; max abs difference {max_old:.3g}.")
 print(f"Independent Newton refit agrees with corrected scorer's balanced-gallery scores; max abs difference {max_new:.3g}.")
 
-# Independently refit the full T-1754 training data while using only clean
-# candidate-gallery rows and clean query rows. This separates the historical
-# full-model/full-gallery clean-query comparator from the clean equal-gallery
-# refit in id_attraction.py.
-clean_gallery_wrong = clean_gallery_n = 0
-for a, b in combinations(sorted(set(label.tolist())), 2):
-    candidates = (label == a) | (label == b)
-    dates = sorted(set(day[clean & (label == a)]) & set(day[clean & (label == b)]))
-    for enroll, test_date in combinations(dates, 2):
-        train = ~candidates & (day < test_date) & (day != enroll) & (day != test_date)
-        model = fit_newton(train)
-        if model is None:
-            continue
-        gallery = np.flatnonzero(clean & candidates & (day == enroll))
-        test = np.flatnonzero(clean & candidates & (day == test_date))
-        if len(gallery) == 0 or len(test) == 0:
-            continue
-        ga, gb = gallery[label[gallery] == a], gallery[label[gallery] == b]
-        gallery = np.r_[ga, gb]
-        probs = predict(model, test, gallery)
-        pa, pb = probs[:, :len(ga)].mean(axis=1), probs[:, len(ga):].mean(axis=1)
-        for pos, i in enumerate(test):
-            own, other = (pa[pos], pb[pos]) if label[i] == a else (pb[pos], pa[pos])
-            clean_gallery_wrong += int(other >= .80 and own < .80)
-            clean_gallery_n += 1
-assert clean_gallery_n == 101, clean_gallery_n
-assert clean_gallery_wrong == 2, clean_gallery_wrong
-print(f"Independent full-data Newton refit with clean-only galleries and clean queries: {clean_gallery_wrong}/{clean_gallery_n} wrong-only.")
+# Keep all available clean references, with and without overlap rows in training.
+# The historical comparator also had overlap rows in its reference galleries.
+for training_label, training_mask in (("full-data", np.ones_like(clean)), ("clean-only", clean)):
+    clean_gallery_wrong = clean_gallery_n = 0
+    for a, b in combinations(sorted(set(label.tolist())), 2):
+        candidates = (label == a) | (label == b)
+        dates = sorted(set(day[clean & (label == a)]) & set(day[clean & (label == b)]))
+        for enroll, test_date in combinations(dates, 2):
+            train = training_mask & ~candidates & (day < test_date) & (day != enroll) & (day != test_date)
+            model = fit_newton(train)
+            if model is None:
+                continue
+            gallery = np.flatnonzero(clean & candidates & (day == enroll))
+            test = np.flatnonzero(clean & candidates & (day == test_date))
+            if len(gallery) == 0 or len(test) == 0:
+                continue
+            ga, gb = gallery[label[gallery] == a], gallery[label[gallery] == b]
+            gallery = np.r_[ga, gb]
+            probs = predict(model, test, gallery)
+            pa, pb = probs[:, :len(ga)].mean(axis=1), probs[:, len(ga):].mean(axis=1)
+            for pos, i in enumerate(test):
+                own, other = (pa[pos], pb[pos]) if label[i] == a else (pb[pos], pa[pos])
+                clean_gallery_wrong += int(other >= .80 and own < .80)
+                clean_gallery_n += 1
+    assert clean_gallery_n == 101, clean_gallery_n
+    assert clean_gallery_wrong == 2, clean_gallery_wrong
+    print(f"Independent {training_label} Newton refit with clean-only galleries and clean queries: {clean_gallery_wrong}/{clean_gallery_n} wrong-only.")
