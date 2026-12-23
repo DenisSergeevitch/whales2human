@@ -156,9 +156,9 @@ Three things can bound it: how fast the bearing turns, the level, and the paths 
 | Lags searched | shares fitted for 1 m/s | shares fitted for 1.5 m/s | 1 to 10 km | 5 to 20 km | never met |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | **0 to 4 s, this plan** | 0.93 / 0.74 | 0.68 / 0.38 | 0.98 / 0.91 | 0.16 / 0.03 | 0.013, 0.000 |
-| 0 to 14 s, tried later | 0.93 / 0.77 | 0.88 / 0.65 | 0.96 / 0.85 | 0.74 / 0.44 | 0.017 (half A, 60 sets) |
+| 0 to 14 s, tried later | 0.93 / 0.77 | 0.88 / 0.65 | 0.96 / 0.85 | 0.74 / 0.44 | 0.020, 0.010 |
 
-The longer search has 6 layouts a file. It was tried after the numbers of the short one were known, and changing to it would have to be decided and checked before the freeze. *What is still missing after that* is encounters: one of them holds 38% of the held-out pairs. New years of this recorder, or a second recorder, would add them. A range for each whale would show whether the fitted shares are right.
+The longer search has 6 layouts a file, and 150 and 100 never-met data sets on the two halves. It was tried after the numbers of the short one were known, and changing to it would have to be decided and checked before the freeze. *What is still missing after that* is encounters: one of them holds 38% of the held-out pairs. New years of this recorder, or a second recorder, would add them. A range for each whale would show whether the fitted shares are right.
 
 ## Is the recorder good enough? (development)
 
