@@ -28,6 +28,10 @@ Resample calendar-date clusters, keeping all rows on a sampled date together, fo
 
 ## Replay and limits
 
-The planned standard-library-only command is `python3 -I experiments/adeon_presence_concordance.py --inputs "$ADEON_META" --dates experiments/adeon-trains/dates.csv`. The script must verify all five input hashes, emit the selected/duplicate/retained row counts, per-cell confusion tables and bootstrap contrasts, and fail if date selection or duplicate handling changes. An independent check will recompute row keys, exclusions and the final confusion counts directly from the four worksheets and date file.
+The planned standard-library-only command is `python3 -I experiments/adeon_presence_concordance.py --inputs "$D" --dates "$D/dates.csv"`. The script must verify all five input hashes, emit the selected/duplicate/retained row counts, per-cell confusion tables and bootstrap contrasts, and fail if date selection or duplicate handling changes. An independent check will recompute row keys, exclusions and the final confusion counts directly from the four worksheets and date file.
 
 A diel or seasonal difference could identify a detection-agreement bias within these already used groups; it would not show that any apparent multi-site co-occurrence is caused by that bias. Stable agreement would not rule out shared whale activity, unequal recorder exposure, false negatives against both labels, or regional synchrony. No raw sound or source table will be redistributed.
+
+### Dated clarification before scoring · 23 December 2026
+
+The #1857 `dates.csv` remains an external input at its pinned revision: [c40e0cf23139af78eca6f34fe0b5c036086f491b](https://github.com/DenisSergeevitch/whales2human/blob/c40e0cf23139af78eca6f34fe0b5c036086f491b/experiments/adeon-trains/dates.csv). Save it outside the checkout as `$D/dates.csv`, verify SHA-256 `ccdeff6202496391d4bf63a02b21dca0a54322ca935405f9e9f64faebf9cbeb6`, and replay with `python3 -I experiments/adeon_presence_concordance.py --inputs "$D" --dates "$D/dates.csv"`. This path clarification does not change the date rule or any scoring constant.
