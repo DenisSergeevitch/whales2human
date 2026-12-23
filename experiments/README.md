@@ -16709,6 +16709,21 @@ gain means lower error. The order breakdown uses observed leads of
 at least 100 ms. Omission ranges in that breakdown keep fits fixed.
 The separate `omit` lines refit. No manual exclusions after loading.
 
+## Earlier pace agreement and wearer persistence
+
+[Result](../theories/current/wearer-pace-persistence.md) · [Frozen plan](wearer-pace-persistence-plan.md).
+Use the pinned [S19A](../SOURCES.md#s19a-retagged-deployment) CSV and Python 3.11
+or later, with no external packages.
+
+```sh
+python3 -I experiments/wearer-pace-persistence.py RETAG_CSV
+```
+
+Expect 35 primary targets on 9 dates, 6 distinguishing cases, and date-mean
+squared error .139940 ordered, .137878 base and .138418 crossed. Add
+`--details` for row locators, forecasts and errors. Keep detailed output
+local.
+
 ## Paired tempo correction
 
 [T02 #538](../theories/current/paired-pull.md) · [plan](paired-pull-plan.md)
