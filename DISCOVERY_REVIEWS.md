@@ -1,7 +1,5 @@
 # Discovery review history
 
-*Reviewed 2026-12-23 in [#2009](https://github.com/DenisSergeevitch/whales2human/pull/2009). No discovery changed. [The 1+1+3 rate below the surface](theories/current/depth-rate-effort.md) remains inconclusive about true production: the listed rate ratio is 15.96, but the encounter-level interval crosses zero and the #1992 depth-listing sensitivity envelope includes 1. @SeiOkami.*
-
 Each entry records how a pull request affected the [published discoveries](README.md#discoveries-so-far). See the [experiment log](LOG.md) for the comparisons, contributors and next steps.
 
 *Reviewed 2026-12-23 in [#1894](https://github.com/DenisSergeevitch/whales2human/pull/1894). No discovery changed and the progress bar is unchanged. [An even step from click to click](theories/current/scan-step.md): turning and clicking of searching whales are tied, sideways by an even step as a lead. Echolocation and no call between whales, so the discovery table is left as it is.*
@@ -159,6 +157,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 2026-12-23 · @weals-theater · [#1889](https://github.com/DenisSergeevitch/whales2human/pull/1889) · No discovery changed. [Movement peaked in 22 of 54 double click intervals against 16 matched controls](theories/current/double-jolt.md). This comparison reuses previously examined recordings and does not establish a new encounter or an identified response.
 
 *Reviewed 2026-12-22 in [#1493](https://github.com/DenisSergeevitch/whales2human/pull/1493). No discovery changed and the progress bar is unchanged. [A silent listener after a silence is broken](theories/current/woken.md) gave no decision on 34 starts.*
+
+*Reviewed 2026-12-23 in [#2009](https://github.com/DenisSergeevitch/whales2human/pull/2009). No discovery changed. [The 1+1+3 rate below the surface](theories/current/depth-rate-effort.md) remains inconclusive about true production: the listed rate ratio is 15.96, but the encounter-level interval crosses zero and the #1992 depth-listing sensitivity envelope includes 1. @SeiOkami.*
 
 *Reviewed 2026-12-23 in [#1821](https://github.com/DenisSergeevitch/whales2human/pull/1821). No discovery changed. [Pressure before a marked reply](theories/current/before-answer.md) gave 11 crossings against 13 controls on five reused dates. No listener check passed.*
 
