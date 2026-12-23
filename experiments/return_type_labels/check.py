@@ -60,7 +60,7 @@ def main(path):
     for (lab,stratum),(n,k) in sorted(obs.items()):
         print('AB'[lab],('unanimous','discordant')[stratum],n,k,f'{k/n:.8f}')
     for (date,lab,stratum),(n,k) in sorted(bydate.items()):
-        print('DATE',date,'AB'[lab],('unanimous','discordant')[stratum],n,k,f'{k/n:.8f}')
+        print('DATE',ascii(date),'AB'[lab],('unanimous','discordant')[stratum],n,k,f'{k/n:.8f}')
     # Independent null implementation: explicit Fisher-Yates over each paired-label run.
     rng=random.Random(SEED); dist={key:[] for key in obs}
     for _ in range(REPS):

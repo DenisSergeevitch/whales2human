@@ -76,7 +76,7 @@ def main(path):
         print('POOL','A' if j==2 else 'B',s,n,q,f'{rate:.8f}',f'{statistics.fmean(v):.8f}',f'{quant(v,.025):.8f}',f'{quant(v,.975):.8f}',f'{p:.5f}')
     for (date,j,s),(n,q) in sorted(dates.items()):
         v=dn[(date,j,s)]; e=n*statistics.fmean(v) if v else 0
-        print('DATE',date,'A' if j==2 else 'B',s,n,q,f'{q/n:.8f}',f'{e:.6f}',f'{q-e:.6f}')
+        print('DATE',ascii(date),'A' if j==2 else 'B',s,n,q,f'{q/n:.8f}',f'{e:.6f}',f'{q-e:.6f}')
     for j in (2,3):
         ds=[(d,n,q,n*statistics.fmean(dn[(d,j,'unanimous')]) if dn[(d,j,'unanimous')] else 0) for (d,jj,s),(n,q) in dates.items() if jj==j and s=='unanimous']
         elig=[x for x in ds if x[1]>=5];pos=sum(x[2]>x[3] for x in elig);exc=sum(x[2]-x[3] for x in ds)
