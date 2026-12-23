@@ -17,3 +17,5 @@ Primary contrast is the median, across dates, of each date's median paired `Δ_r
 ## Replay
 
 After the plan commit and Draft clearance, implement the readable scorer and separate recount. From repository root with Python ≥3.11, run `python3 -I experiments/dominica_rare_morphology.py --input "$D/S01/DominicaCodas.csv"`; the script must verify the SHA-256 above and print the pair table, date summaries, exclusions and bootstrap contrast. Preserve only derived aggregates and source row locators; do not copy table rows into the repository. No source CSV rows or audio may be redistributed: the cited article is CC BY 4.0, while standalone table terms at the pinned repository revision are unspecified. Link to S01 and record the rights limitation.
+
+Plan formatting note (2026-12-23): normalized the final line ending after the plan commit; no scientific choices changed.
