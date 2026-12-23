@@ -31,7 +31,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-SAME = ("unit", "met", "side", "date", "many", "sizes")
+SAME = ("unit", "met", "date", "many", "sizes")
 SCORE, INFO, MANY = 0, 2, 3
 SLIDES = 25
 UNIT = 100  # a packed score or information is a whole number of hundredths
@@ -222,12 +222,14 @@ def recount(path):
 
 def files_of(files):
     """What aeon_coupling_lag.py knows of the development files, from the list alone."""
-    import aeon_coupling_lag as lag
+    import aeon_coupling as ac
+    from aeon_coupling_score import encounters
 
     with files.open(newline="") as f:
         rows = [r for r in csv.DictReader(f) if r["split"] == "dev" and r["species"] != "thin"]
-    met, side = lag.halves(rows)
-    return {"met": np.array(met), "side": np.array(side), "date": np.array([lag.ac.date(r) for r in rows]), "many": np.array([int(r["ordered_pairs"]) for r in rows])}
+    day = np.array([ac.date(r) for r in rows])
+    names, at = np.unique(day, return_inverse=True)
+    return {"met": encounters(names)[at], "date": day, "many": np.array([int(r["ordered_pairs"]) for r in rows])}
 
 
 def unpack(path):
