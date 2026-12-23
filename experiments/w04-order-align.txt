@@ -125,3 +125,16 @@ Accuracy on ordinary short codas, frozen draw: both counters give the annotated 
 Accuracy on ordinary short codas, with extension: both counters give the annotated count in 22/22 (A 22, B 22): reliable
 Ordinary long codas: {'CONFIRMED': 4, 'AMBIGUOUS': 7}; status A {'SPLIT': 7, 'AMBIGUOUS': 2, 'CLEAN': 2}, B {'SPLIT': 2, 'AMBIGUOUS': 7, 'CLEAN': 2}; both give the annotated count in 11/11
 All clips: counters agree on N in 42/42, on status in 24/42
+
+Stereo master files C12 and C34 at 60.6 kHz (dated note 5)
+90009: 46 ordinary codas | scale 1.000 | chain score 216.0 (scale 1: 216.0) | shuffled median 75.7, max 101.9 | p 0.005 | ORDERED | anchors 32
+  19900339 hit, 7 clicks: window 741.7 s, decoys with a fit 9.3 %, NOT PLACED (2 fits in window)
+  19900356 peer, 5 clicks: window 8.0 s, decoys with a fit 0.0 %, PLACED
+  other ordinary codas, 5 clicks: own with a fit in the window 1/14, decoys 6 %
+90033: 77 ordinary codas | scale 1.000 | chain score 215.3 (scale 1: 215.3) | shuffled median 83.0, max 110.7 | p 0.005 | ORDERED | anchors 32
+  19900103 peer, 7 clicks: window 13.5 s, decoys with a fit 0.0 %, NOT PLACED (2 fits in window)
+  19900153 non-hit, 6 clicks: window 203.8 s, decoys with a fit 61.0 %, NOT PLACED (one fit, decoy gate)
+  19900686 hit, 10 clicks: window 203.8 s, decoys with a fit 1.0 %, NOT PLACED (no fit in window)
+  other ordinary codas, 5 clicks: own with a fit in the window 17/42, decoys 17 %
+  other ordinary codas, 8 clicks: own with a fit in the window 0/1, decoys 12 %
+  other ordinary codas, 9+ clicks: own with a fit in the window 0/2, decoys 2 %

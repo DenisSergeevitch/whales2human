@@ -89,3 +89,9 @@ The museum also holds each of these tapes as two stereo files: `C12` (channels 1
 **If none is placed,** that is reported and nothing is cut. The masters can place at most four of the seven hits, so #63's guard of five cannot be met either way.
 
 **Header fact, noted before the search.** All these files declare one channel at 121,200 Hz. They hold two interleaved channels at 60,600 Hz: the correlation between neighbouring samples is 0.10–0.18, and between every second sample 0.98–1.00. [`w04_split_stereo.py`](w04_split_stereo.py) checks this and splits them.
+
+## Dated note 6, 2026-12-23, after the search of note 5
+
+Both tapes are ordered on their 60.6 kHz files, at scale 1.000 and p = 0.005 (90009: chain 216.0 against at most 101.9; 90033: 215.3 against at most 110.7). **No hit is placed.** 19900339 has two fits in a window of 741.7 s, where 9.3 % of foreign codas fit as well. 19900686 has none. One peer, 19900356, is placed. As note 5 fixed, no clip was cut and nothing was counted.
+
+Five of the 26 codas of 90033 that are anchored both on channel 4 alone and on all four channels start 0.70–0.78 s earlier in the second run. They may be a coda and its echo. A rule that treats two fits at such a distance as one coda was considered and not applied here, because it would be written after seeing which hits have two fits.

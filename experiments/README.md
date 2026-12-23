@@ -39640,11 +39640,12 @@ python3 -I experiments/w04_order_align.py --selftest
 for t in 81031 81032 84015 90009 90033 90036 90039 90040; do
   python3 -I experiments/w04_order_align.py --vachon "$D/S28V/rsos211737_si_002.xlsx" \
     --cases experiments/w04-transfer-cases.csv --tapes $t --anchors "$D/anchors-$t.csv" \
-    --peaks experiments/w04-order-align-peaks experiments/w04-master-recount-peaks > "$D/order-$t.txt" &
+    --peaks experiments/w04-order-align-peaks-c experiments/w04-order-align-peaks \
+    experiments/w04-master-recount-peaks > "$D/order-$t.txt" &
 done; wait
 ```
 
-The self-test takes half a minute and ends in `Self-test passed`. Each tape takes 15 to 90 seconds. The lines equal those in [`w04-order-align.txt`](w04-order-align.txt). Because `w04-order-align-peaks/` comes first, 90033 is read from its 60.6 kHz file. With only `w04-master-recount-peaks`, it gives the failed 192 kHz result. The anchors together are [`w04-order-align-anchors.csv`](w04-order-align-anchors.csv). The peaks of 90007, 90008 and 90011, which did not pass, need the audio ([above](#w04-on-the-museum-master-tapes)).
+The self-test takes half a minute and ends in `Self-test passed`. Each tape takes 15 to 90 seconds. The lines equal those in [`w04-order-align.txt`](w04-order-align.txt). A tape is read from the first folder that has it, so 90009 and 90033 come from their 60.6 kHz files, whose lines are the last block of the output. Without `w04-order-align-peaks-c`, 90033 gives the earlier run on channel 4. With only `w04-master-recount-peaks`, both tapes give the failed 192 kHz result. The `C12` and `C34` files were split with [`w04_split_stereo.py`](w04_split_stereo.py). The anchors together are [`w04-order-align-anchors.csv`](w04-order-align-anchors.csv). The peaks of 90007, 90008 and 90011, which did not pass, need the audio ([above](#w04-on-the-museum-master-tapes)).
 
 Cutting the clips needs the audio (`--tapes 81031 81032 84015 90039 --clip-plan --masters "$D/S63M" --clips … --key …`) and gives new random clip names each time. [`w04_order_score.py`](w04_order_score.py) scored the counts. [`w04-order-align-scores.csv`](w04-order-align-scores.csv) lists every clip's coda, file, start time, both counts and verdict. The counts themselves (SHA-256 `20f74779…65e5` and `78222c4e…382d`) and the key stay outside the repository with the clips.
 

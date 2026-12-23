@@ -38,21 +38,22 @@ On 22 December @ponikarovskii [found](https://github.com/DenisSergeevitch/whales
 
 *[#2095](https://github.com/DenisSergeevitch/whales2human/pull/2095), 2026-12-23, exploratory. [Plan](../../experiments/w04-order-align-plan.md) committed at `300cbc6` before the method was run on a real tape, with dated notes before each later step. [Output](../../experiments/w04-order-align.txt), [scores](../../experiments/w04-order-align-scores.csv).*
 
-**S28V coda numbers follow tape time on 7 of the 11 Watkins tapes.** S28V gives no times, but codas with higher numbers start later on the tape. For each tape we took the heaviest chain of pattern fits whose start times rise with coda number, and compared it with 199 shuffles of the numbers. Each shuffle could pick its own best time scale. The cases and peers of #28 were left out of the chains.
+**S28V coda numbers follow tape time on 8 of the 11 Watkins tapes.** S28V gives no times, but codas with higher numbers start later on the tape. For each tape we took the heaviest chain of pattern fits whose start times rise with coda number, and compared it with 199 shuffles of the numbers. Each shuffle could pick its own best time scale. The cases and peers of #28 were left out of the chains.
 
 | Tape | File searched | Chain score | Best of 199 shuffles | Best scale | Anchored codas |
 | --- | --- | ---: | ---: | ---: | ---: |
 | 81031 | 60.6 kHz | 245.5 | 87.3 | 1.000 | 38 |
 | 81032 | 60.6 kHz | 343.1 | 121.5 | 1.000 | 50 |
 | 84015 | 192 kHz | 482.3 | 141.1 | 1.000 | 70 |
-| 90033 | 60.6 kHz, channel 4 only | 228.2 | 111.4 | 1.000 | 35 |
+| 90009 | 60.6 kHz | 216.0 | 101.9 | 1.000 | 32 |
+| 90033 | 60.6 kHz | 215.3 | 110.7 | 1.000 | 32 |
 | 90036 | 60.6 kHz | 70.6 | 57.1 | 1.000 | 12 |
 | 90039 | 60.6 kHz | 78.3 | 52.9 | 1.000 | 9 |
 | 90040 | 60.6 kHz | 449.2 | 132.4 | 1.000 | 68 |
 
-Each has p = 0.005, the smallest value 199 shuffles allow. The scale was free to take any of 45 values from 0.900 to 1.120. Tapes 90007, 90008, 90009 and 90011 did not pass in the files we have (p = 0.02 to 0.83).
+Each has p = 0.005, the smallest value 199 shuffles allow. The scale was free to take any of 45 values from 0.900 to 1.120. Tapes 90007, 90008 and 90011 did not pass in the files we have (p = 0.02 to 0.83).
 
-**The digitisation decides.** Tape 90033 failed on the 192 kHz files (p = 0.05) and passed on the museum's 60.6 kHz file. The rule for trying it was committed before that file was searched. S28V was therefore probably measured on the 60.6 kHz digitisation of that tape. 90007 also failed on its 44.1 kHz files.
+**The digitisation decides.** Tapes 90009 and 90033 failed on the museum's 192 kHz files (p = 0.28 and 0.05) and passed on its 60.6 kHz files. The rule for each new set of files was committed before it was searched. S28V was therefore probably measured on the 60.6 kHz digitisation of these tapes. 90007 also failed on two of its 44.1 kHz files. Files at 60.6 kHz may exist for 90007, 90008 and 90011 too; none of these tapes holds a hit, and we did not search them.
 
 **One hit is placed.** A case is placed if exactly one fit lies between its anchored neighbours and fewer than 5 % of codas from other years fit there.
 
@@ -60,12 +61,12 @@ Each has p = 0.005, the smallest value 199 shuffles allow. The scale was free to
 | --- | --- | ---: | ---: | --- |
 | 19810347 | 81032 | 16.5 s | 0 % | **Placed.** Largest gap error 0.09 ms |
 | 19900668 | 90040 | 94.6 s | 4.0 % | Two fits |
-| 19900686 | 90033, channel 4 | 203.8 s | 0 % | No fit |
-| 19900339 | 90009 | – | – | Tape not ordered |
+| 19900339 | 90009 | 741.7 s | 9.3 % | Two fits |
+| 19900686 | 90033 | 203.8 s | 1.0 % | No fit on any of the four channels |
 
-Three matched non-hits (19810260, 19810343, 19840161) and five peers were placed too.
+Three matched non-hits (19810260, 19810343, 19840161) and six peers were placed too. The search of 90009 and 90033 at 60.6 kHz came after the count below. It placed no hit, so no second set of clips was cut.
 
-**Blind count.** We cut 42 clips: these nine codas, 11 ordinary long codas and 22 ordinary short ones. Two separate agent sessions counted them with only the [protocol](../../experiments/w04-master-recount-protocol.md) and the clips. The key's hash and the scoring script were committed before the counts were read.
+**Blind count.** We cut 42 clips: the hit, the three non-hits, five of the peers, 11 ordinary long codas and 22 ordinary short ones. Two separate agent sessions counted them with only the [protocol](../../experiments/w04-master-recount-protocol.md) and the clips. The key's hash and the scoring script were committed before the counts were read.
 
 - **Both counters gave the annotated number of clicks in all 42 clips,** including 22 of 22 ordinary short codas (the accuracy check, which needed 80 %) and 11 of 11 ordinary long ones.
 - **Hit 19810347: both counted seven clicks from one caller. The frozen verdict is AMBIGUOUS.** One counter filed SPLIT with seven clicks kept, the other AMBIGUOUS. Both reacted to one weak click at 2.980 s in the clip, just before the seventh coda click. Both left it out, because its waveform differs. The rule asks for the same status from both.
@@ -75,9 +76,9 @@ Three matched non-hits (19810260, 19810343, 19840161) and five peers were placed
 
 **Limits.** A coda is placed only if the detector found every annotated click, so a count below the annotation was unlikely from the start. A count above it was possible and did not occur. Some clips overlap, since neighbouring codas are seconds apart, so the 42 are not independent. Both counters are sessions of one AI model, set their thresholds on these clips, and had this repository's instructions and memory notes loaded, which they report not using. No person has counted the clips.
 
-**New: start times.** [`w04-order-align-anchors.csv`](../../experiments/w04-order-align-anchors.csv) gives the start time of 282 S28V codas on the museum's files of the seven tapes. S28V itself has none.
+**New: start times.** [`w04-order-align-anchors.csv`](../../experiments/w04-order-align-anchors.csv) gives the start time of 311 S28V codas on the museum's files of the eight tapes. S28V itself has none. They are not all exact. On 90033 we could compare a run on channel 4 alone with a run on all four channels: 21 of the 26 codas anchored in both start at the same time, and five start 0.70–0.78 s earlier in the second. A constant shift suggests a coda and its echo rather than two codas, but we have not checked that by ear.
 
-**Next.** The museum also holds stereo files `90009C12`, `90009C34`, `90033C12` and `90033C34`. Those of 90033 have the size of two 60.6 kHz channels. They may place hits 19900339 and 19900686, which would bring the hits placed to at most three of seven.
+**Next.** The masters are used up for the hits: one of the four is placed, and this rule cannot place the other three. Two of them have two fits. If those were a coda and its echo, a rule written for that beforehand could place 19900668. A verdict needs the annotators' tape times for 19900339, 19900668 and 19900686, and the audio of the three `DSWP18_` hits.
 
 ## Which audio we could not obtain or align
 
