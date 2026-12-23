@@ -14161,6 +14161,23 @@ Expect context losses 7.928624, 16.836862 and 9.112893, one audio pass
 (sw140a_Coda_15 rows 16/17/18) and 15 of 15 b19 windows with peaks
 at zero shift. The two offset controls give five and four.
 
+## T-338 · S01/S19A boundary audit
+
+[Result and independent recount](within-rhythm-boundary-s25/checks.md) ·
+[frozen plan](within-rhythm-boundary-s25/plan.md) ·
+[scorer](within_rhythm_boundary_s25.py) ·
+[independent Decimal check](within_rhythm_boundary_s25_check.py) ·
+[Draft #1960](https://github.com/DenisSergeevitch/whales2human/pull/1960).
+
+Use the three pinned files listed in the result under an external `$D`
+directory. It reproduces the S01 historical split-five center and compares
+native disjoint T-338 forecasts on the seven shared Dominica development
+tags. Expect 97 S01 and 99 S19A cases, 64 matched triads, no split/fused
+first-five windows among mapped events, and identical Repeat/Local/Copy
+losses on the matched cases. This is not biological replication; the
+boundary-specific effect remains unresolved because no changed-boundary
+opportunity was observed.
+
 ## Identified floor
 
 [T-343](../theories/failed/identified-floor.md) · [Plan](identified-floor-plan.md) · [Counts and power before scoring](identified-floor-checks.md) · [#343](https://github.com/DenisSergeevitch/whales2human/pull/343).

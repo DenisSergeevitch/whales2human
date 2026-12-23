@@ -241,3 +241,17 @@ Repeat and the blend using the 25 nearest P spans. Keep the same
 0.25 saving and 5% rotation limits against both in each clan, with
 positive gains after dropping each date. Include cases where forecasts
 disagree and retain every unexpected change.
+
+## Same-event annotation-boundary audit
+
+The [T-338 S01/S19A reanalysis](../../experiments/within-rhythm-boundary-s25/checks.md)
+found no split/fused first-five window among 1,386 and 1,382 uniquely mapped
+click anchors. Of the seven-date T-338 development rows, 64 disjoint eligible
+triples matched uniquely in both tables. Repeat/Local/Copy losses were
+identical on them: 9.543187/12.674921/8.794503, averaged within date then
+dates equally. The wider S01 and S19A native samples were 97 and 99 cases;
+32 per side had ambiguous event mappings, and one further S01 and three
+S19A cases lacked an eligible counterpart. With no changed-boundary paired
+opportunities, the contribution of split/fused annotations to the original
+138-case result is unresolved. This reanalysis does not change the
+exploratory status or establish an acoustic response.

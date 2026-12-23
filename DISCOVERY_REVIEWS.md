@@ -728,6 +728,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-20 in [#338](https://github.com/DenisSergeevitch/whales2human/pull/338). No discovery changed. [Predicting the interior clicks](theories/current/within-rhythm.md) missed the early rotation criterion. W03 concerns when the second voice starts.*
 
+*Reviewed 2026-12-23 in [#1960](https://github.com/DenisSergeevitch/whales2human/pull/1960) by @SeiOkami. No discovery changed. The [S01/S19A boundary audit](experiments/within-rhythm-boundary-s25/checks.md) found no split/fused first-five window among 1,386 and 1,382 uniquely mapped anchors. Sixty-four shared eligible triads had identical losses; 32 further triads per side were ambiguous and no changed-boundary opportunities were available. T-338 remains exploratory.*
+
 *Reviewed 2026-12-20 in [#341](https://github.com/DenisSergeevitch/whales2human/pull/341) by @ildarshidullin-png. No discovery changed. [T-341](theories/current/paired-turn-cue.md) · The matched turns lack an accelerated comparison and leave the timing evidence in W03 unchanged.*
 
 *Reviewed 2026-12-20 in [#343](https://github.com/DenisSergeevitch/whales2human/pull/343). No discovery changed. In [T-343](theories/failed/identified-floor.md) both directions failed development and passed confirmation. A post-hoc audit traces the later-date gains, and T-255's, to a baseline that treated unseen listener history as 60 s of silence.*

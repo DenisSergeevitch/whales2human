@@ -103,3 +103,21 @@ same-source historical reference, not an additional test group. This input
 requirement was identified after the initial plan commit but before scoring;
 no scoring had occurred when this clarification was added. No forecast or
 eligibility rule changes.
+
+## 23 December 2026 · post-score implementation audit
+
+The first implementation pass mistakenly included regular-history trials;
+it returned 102/105 disjoint S01/S19A cases and 68 pairs. The frozen T-338
+sample uses split-five histories only, so regular-history rows were removed.
+A second pass restricted retrospective credit checks to the seven primary
+tags; this returned 98/100/65. The source audit showed T-338 checks credits
+against all annotations on the seven shared dates, while selecting trials
+only from the seven primary tags. After aligning those scopes, the final
+counts were 97/99/64 and the independent recount matched. No thresholds,
+forecasts or outcome-based exclusions changed. A temporary check that pooled
+other-table marks into each view's clash list was discarded; the final
+screen uses marks from the table being scored, as T-338 does for development.
+Within a recording, onset ties use the original source row order as in the
+T-338 scorer. A row that contains all five matched marks but starts before
+the shared first-click anchor counts as fused; the final check found zero
+such cases in either direction.
