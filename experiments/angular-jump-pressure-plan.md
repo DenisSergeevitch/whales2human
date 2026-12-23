@@ -1,4 +1,4 @@
-# [NEW] Do annotated calls coincide with short angular jumps?
+# [T-2042] Do annotated calls coincide with short angular jumps?
 
 **Plan frozen before scoring.** This exploratory audit tests short-bin instrument signatures in reused Dominica S06 profiles. It does not test a whale response or establish a biological replication. The closest work is [#1613](../discoveries/compass-repair.md): it found three axis-sign errors with gravity and magnetic-field geometry, but did not test short-bin angular discontinuities against pressure jumps or recording edges. [#1353](../theories/failed/turn-allocation.md) and [#1307](../theories/failed/turn-excess.md) measured angular outcomes after calls, not an instrument signature. The observation that would distinguish this test is an excess of angular outlier bins at actual S19A call starts over matched same-tag non-call moments, specifically when paired with a pressure outlier or close to a record edge. All dates are previously studied.
 
