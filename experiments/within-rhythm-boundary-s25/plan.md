@@ -85,3 +85,11 @@ unambiguous matched opportunities remain, or only stable-boundary cases
 support paired scoring, the test is unresolved for boundary dependence.
 Even a resolved result concerns table conventions on reused annotations,
 not biological replication, caller identity, or what whales hear.
+
+## 23 December 2026 · pre-score clarification
+
+The event-anchor wording above means **five total click marks**: the
+shared first click plus the next four matched clicks. It does not mean the
+first click plus five following clicks. The five marks define the boundary
+membership classification and the T-338 opening; all other tolerances and
+eligibility rules remain as frozen above.
