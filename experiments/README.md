@@ -19059,6 +19059,24 @@ The script checks all hashes. Expect 11, 10 and 10 groups, delay score
 sums +1, −4 and −1 vs previous GPS trend +3, +6 and +6. Verdict fail.
 No manual choices, simulated data, GPS coordinates or cached models.
 
+## One table of forecasts
+
+[Page](../discoveries/neighbour-forecast.md), [plan](forecast/plan.md). Half a minute with Python 3.11, numpy and matplotlib, without the audio:
+
+```sh
+cd experiments/forecast
+python3 forecast.py development
+python3 forecast.py plant
+python3 forecast.py test
+python3 after.py
+python3 depth.py
+python3 figure.py forecast.png
+```
+
+The third command is the planned score. Expect for one other whale **+21.1% (7.4 to 34.9)** for the depth, +1.4% (-2.6 to 5.9) for the sideways speed, +0.5% (-3.4 to 4.2) for the click pace and -1.6% (-5.7 to 1.6) for the speed up or down ([output](forecast/test.txt), [development](forecast/development.txt), [planted reactions](forecast/plant.txt), [checks after the score](forecast/after.txt), [more on the depth](forecast/depth.txt)).
+
+**From the audio.** `minutes.py` makes the three tables of minutes from the tracks of `scan.py`, with `heading.py` and `vertical.py` of [#2272](https://github.com/DenisSergeevitch/whales2human/pull/2272). The click intervals come from [the whale ahead or behind](#the-whale-ahead-or-behind). No step needs a manual decision.
+
 ## Surface echo clock
 
 [T-503](../theories/failed/echo-clock.md) · [Plan](echo-clock-plan.md) ·
