@@ -8,7 +8,7 @@ This is an exploratory comparison on spent observations.
 
 @SeiOkami with OpenAI Codex · [PR #1733](https://github.com/DenisSergeevitch/whales2human/pull/1733)
 · [Frozen plan](../../experiments/first-pulse-departure/plan.md) at
-`64b8b1e5dbda9078b652db40d022e57f933b4cc8) · [Replay](../../experiments/README.md#first-pulse-departure-and-wearer-return)
+`64b8b1e5dbda9078b652db40d022e57f933b4cc8` · [Replay](../../experiments/README.md#first-pulse-departure-and-wearer-return)
 
 ## What the pulse added
 
