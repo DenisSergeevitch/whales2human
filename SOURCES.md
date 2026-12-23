@@ -8,6 +8,7 @@ This is the ledger for the work published here. The original researchers collect
 
 | Date | Owner and PR | Work | Sources and use |
 | --- | --- | --- | --- |
+| 2026-12-23 | @karasunokami · [#2105](https://github.com/DenisSergeevitch/whales2human/pull/2105) | [T-2105 · Brief breaks](theories/current/slow-continuation.md) | [S2105C](#s2105c-aeon-continuation) reuses [#2038](https://github.com/DenisSergeevitch/whales2human/pull/2038) S-AEONL. Reweight the 15 s check and match ordered activity within direction and recording across three deployments. Re-extract marks on two deployments for four examples and every missed case and control window. |
 | 2026-12-23 | @loglapa · [#1896](https://github.com/DenisSergeevitch/whales2human/pull/1896) | T-1896 · [Delaware braking](theories/failed/delaware-braking.md) | Reuse Tiago A. Marques and R/V Delaware DTAG field and annotation teams [S429C](#s429c-click-times-of-tagged-sperm-whales) f35af43 clall.txt, hash checked, local analysis only. Compare gap spreads and depth changes on sw03_197a/b and sw03_206a/c. Rechecked Palka and Johnson (eds.) [S300C](#s300c-which-tags-overlapped) report hash, Table 2 and §4.1 for clocks, attachment and sensor specifications. Stress Ward start discrepancy and consult [S300D](#s300d-atlantic-archives-and-azores-tags) for coverage. [Archive checks](experiments/delaware-braking/archives.md) include the NEFSC index, [DataCite](#s1230d-dataset-search) and Engelhaupt et al. [S300E](#s300e-virginia-pair) via the [VACAPES catalogue](https://doi.org/10.82144/a2e917eb). Public metadata only. |
 | 2026-12-23 | @boris-timofeenko · [#1894](https://github.com/DenisSergeevitch/whales2human/pull/1894) | [T-1894 An even step from click to click](theories/current/scan-step.md) | Click times of [S429C](#s429c-click-times-of-tagged-sperm-whales) and posture of the same 23 tags in [S06](#s06-depth-and-posture). No new source and no source rows published. |
 | 2026-12-23 | @boris-timofeenko · [#1850](https://github.com/DenisSergeevitch/whales2human/pull/1850) | [T-1850 The side of rolling killer whales](theories/current/orca-side.md) | Depth, body angles and raw axes of 25 killer whale tags of Tennessen, Holt, Wright and colleagues, [S1850K](#s1850k-killer-whale-tags). New source. No source rows published. |
@@ -8161,3 +8162,33 @@ Abstracts read, results cited, no data used.
 
 - [T-1856](theories/failed/orca-heart.md) uses acceleration, depth and pitch of 12 files, checksums in [inputs.sha256](experiments/orca-heart/inputs.sha256) and [inputs.md5](experiments/orca-heart/inputs.md5).
 - [T-1850](theories/current/orca-side.md) uses depth, pitch, roll and the raw axes of all 25 files, cut to 5 samples a second, checksums in [inputs.sha256](experiments/orca-side/inputs.sha256) and [inputs.md5](experiments/orca-side/inputs.md5).
+
+## S2105C AEON continuation
+
+**University of New Hampshire, Marine Sciences and Ocean Engineering, and
+JASCO Applied Sciences** (2025). [Acoustic and Environmental Observation
+Network in the Northwest Atlantic (AEON, 2021–2026)](https://doi.org/10.25921/3xxc-dy12).
+NOAA National Centers for Environmental Information, public
+`noaa-passive-bioacoustic/aeon/audio/` archive, accessed 23 December
+2026. No licence listed in the DOI metadata. Credit the field and archive
+teams. No recordings or input rows redistributed.
+
+**Derived annotations.** @abarsegov, 2026, [T-2038, S-AEONL](https://github.com/abarsegov/whales2human/blob/c440555ba207f693c512ffba5528ecfb594922f4/SOURCES.md#s-aeonl-aeon-slow-clicks),
+[slow bouts, listener directions, recording lists, calibration and audio
+manifest](https://github.com/abarsegov/whales2human/tree/c440555ba207f693c512ffba5528ecfb594922f4/experiments/slow-listeners).
+Credit @yesetsissenov for the Northeast Channel lead ([#1675](https://github.com/DenisSergeevitch/whales2human/pull/1675),
+[#1681](https://github.com/DenisSergeevitch/whales2human/pull/1681)) and
+@abarsegov for [the array detector](experiments/adeon/lander.py).
+Use the [11 verified files](experiments/slow-continuation/inputs.sha256)
+as research inputs with their original terms.
+
+[T-2105](theories/current/slow-continuation.md) reuses the same AMAR511,
+AMAR370 and AMAR700 files, including overlaps with [#1863](https://github.com/DenisSergeevitch/whales2human/pull/1863),
+[#2022](https://github.com/DenisSergeevitch/whales2human/pull/2022) and
+[#2069](https://github.com/DenisSergeevitch/whales2human/pull/2069).
+The [split and uses](experiments/slow-continuation/plan.md) are retrospective.
+For the acoustic checks, use four-channel 16 kHz originals matching the
+sizes and SHA-256 values in the above manifest. The [replay](experiments/slow-continuation/README.md)
+lists the files for four examples and all windows that failed to
+continue on either side of the comparison. Only derived checks and
+summary counts are published.
