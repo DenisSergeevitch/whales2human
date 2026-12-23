@@ -2,6 +2,8 @@
 
 Sperm whales that hunt at the same time [tend to swim the same way](shared-course.md) at Blake Escarpment, off Florida. If the water carries them all, no whale need know of another.
 
+**Later test: not confirmed.** Three more recorders gave [+0.24 (-0.08 to +0.41)](https://github.com/abarsegov/whales2human/blob/claude/gulf-again/discoveries/gulf-second-look.md). All inside the Gulf together give +0.30 (0.14 to 0.43). So read the numbers here as somewhat too high.
+
 **Inside the Gulf of Maine whales of one recording tend to swim the same way too: +0.37** (0.24 to 0.56), where +1 means always the same way, 0 no relation and -1 opposite ways. It held in one planned test that we had expected to fail. A second test on other seasons found whales together on two days only and gives **no verdict**. Of the five recorders in the first test, three gave nearly all pairs. A fourth gave four pairs, all in opposite directions (-1.00).
 
 **About half of it belongs to the day and not to the recording.** If one whale of a pair is replaced by a whale of the same day from another recording, +0.21 is left on average, and the +0.37 of whales heard together is seldom reached (p .02). @siriusfreak [found this](https://github.com/DenisSergeevitch/whales2human/pull/2233#pullrequestreview-6483641163) in review. So either a situation lasts for hours, or the same whales are heard again. This test cannot tell the two apart.
