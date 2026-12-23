@@ -44564,4 +44564,9 @@ Each run takes about a minute. Expected results:
   to +0.00804, 2 of 5 dates positive. The verdict is `FAILED`.
 - With `--corrected-clock`: 210 development codas, gain −0.01210,
   interval −0.03971 to +0.00808.
+- Post hoc after review, `--held` also prints the gain without each
+  held-out date (without 2016-04-12: +0.00380, 2 of 4 dates). It prints
+  the gain without the tags of whales also tagged in development
+  (−0.02201, 11 excursions).
+- The recount checks the planned run only.
 

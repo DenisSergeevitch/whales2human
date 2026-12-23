@@ -193,6 +193,16 @@ def main():
     ks = [k for k in excs if meta[k[0]][0] != "2015-04-01"]
     if ks:
         print(f"  without 2015-04-01: gain {np.mean([er[k] - ef[k] for k in ks]):+.5f} ({len(ks)} excursions)")
+    # Post hoc after independent review: leave each held-out date out, and drop
+    # the held-out tags of whales also tagged on a development date (S19A Name:
+    # TBB = sw119b/sw091a/sw097a, JOCASTA = sw114b/sw133a).
+    for d in dates:
+        ks = [k for k in excs if meta[k[0]][0] != d]
+        print(f"  post hoc, without {d}: gain {np.mean([er[k] - ef[k] for k in ks]):+.5f} "
+              f"({len(ks)} excursions, dates positive {sum(per[x] > 0 for x in per if x != d)}/{len(per) - 1})")
+    ks = [k for k in excs if k[0] not in ("sw091a", "sw097a", "sw133a")]
+    print(f"  post hoc, whales not tagged on a development date: gain "
+          f"{np.mean([er[k] - ef[k] for k in ks]):+.5f} ({len(ks)} excursions)")
     na = [e for e in held if e["vz"] >= -0.5]
     if na:
         a, b = exc_gain(rival, full, na)

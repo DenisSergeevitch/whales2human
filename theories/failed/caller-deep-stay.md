@@ -12,9 +12,11 @@ measured as the log time until it next reaches 10 m or shallower? It
 has to add to what its depth, vertical speed, pitch, horizontal-speed
 proxy, time since the surface and maximum depth already say.
 
-**Answer: no.** The cue chosen on development dates was the coda's
-length (ln of its duration). It made the forecast on the held-out dates
-worse, not better.
+**Answer: no detectable gain.** The cue chosen on development dates was
+the coda's length (ln of its duration). On the held-out dates its point
+estimate made the forecast worse. The interval includes zero, and one
+descent on sw103a carries most of the loss (see the post hoc checks
+below).
 
 ## Design
 
@@ -72,11 +74,16 @@ worse, not better.
   - Without 2015-04-01 the gain is −0.02748 (12 excursions).
   - On codas not ascending (vz ≥ −0.5 m/s): 100 codas, 13 excursions,
     gain −0.01900.
-- **Counterexample.** The largest costs are five short codas on sw103a
-  (2016-04-12, lines 3133–3145, 114–143 m). The whale was still
-  descending at about +1 m/s and stayed down another ~46 min (2,772–2,801
-  s). There the cue's "short coda, long stay" pull overshot. The largest
-  gains are long codas on sw091b and sw133a, also made while descending.
+- **Counterexample.** The largest costs are five long codas on sw103a
+  (2016-04-12, lines 3133–3145, 114–143 m), with ln duration +0.15 to
+  +0.47, about 1.2–1.6 s. The whale was still descending at about
+  +1 m/s and stayed down another ~46 min (2,772–2,801 s). The cue's
+  "long coda, short stay" rule wrongly shortened the forecast. The
+  largest gains are short codas (ln duration about −1.16, about 0.31 s)
+  on sw091b and sw133a. They were also made while descending and were
+  followed by long stays (3,014–3,563 s). (Corrected post hoc after
+  review: the first version called the sw103a codas short and the
+  others long.)
 
 **Post hoc (added after the held-out result).** #1937's review found
 that the S19A `TagOnTime` clock is about an hour off on 090a/b and 078a.
@@ -85,6 +92,57 @@ offsets for the double-credit rule, development falls to 210 codas.
 ln duration is still chosen (+0.0102), and the held-out gain is
 −0.01210 (−0.03971 to +0.00808, 2 of 5 dates). The verdict is
 unchanged.
+
+## Post hoc after independent review
+
+The checks below were added after the review. Earlier output is
+unchanged.
+
+**Leave each held-out date out:**
+
+| Date left out | Gain | Excursions | Dates positive |
+|---|---:|---:|---:|
+| 2015-04-01 | −0.02748 | 12 | 1/4 |
+| 2015-04-07 | −0.01437 | 17 | 2/4 |
+| 2015-04-10 | −0.01338 | 14 | 2/4 |
+| 2016-04-12 | **+0.00380** | 14 | 2/4 |
+| 2016-05-12 | −0.02009 | 15 | 1/4 |
+
+- **Dominant date.** The negative headline depends on 2016-04-12 (sw103a,
+  4 excursions). Without that date the gain is +0.0038, but only 2 of 4
+  dates are positive, so the pass rule would still not be met.
+  **"Worse" is a point estimate. The fair reading is no detectable
+  gain.**
+- **Same whale.** S19A `Name` shows two whales tagged in both splits:
+  TBB (sw119b in development; sw091a and sw097a held out) and JOCASTA
+  (sw114b in development; sw133a held out). sw119b contributes no
+  development codas. Without the held-out tags of these whales, the gain
+  is −0.02201 over 11 excursions. FORK is on development tags only. The
+  earlier text claiming FORK spans both splits was wrong.
+- **Effective sample.** The codas within an excursion share one outcome,
+  so the effective sample is 18 excursions (16 clusters), not 128
+  codas. Consecutive excursions of one tag are dives of the same whale
+  and are treated as separate.
+- **Recount scope.** The recount (written separately, added in the
+  result commit after the held-out numbers were known) recomputes:
+  - the cue choice;
+  - the 214/24 and 128/18 counts;
+  - the per-date gains;
+  - the bootstrap 2.5th percentile;
+  - the verdict of the planned run.
+
+  It does not recount the `--corrected-clock` run, the subsets, the
+  leave-one-date-out lines above or the funnel totals. It shares the
+  scorer's tag lists and release constants, which come from the plan.
+- **Clocks.** The planned run used the `TagOnTime` clock, which was
+  already known to be off on 078 and 090. The plan should have used
+  T-1229's offsets from the start. With them, `log_dur` is still chosen
+  and the verdict is the same. The held-out pairs 091a/b and 100a/b
+  were not rechecked. #1937's review found 091a/b agree within 60 s and
+  could not check 100a/b. If 100a/b is off, the clusters may be too
+  fine.
+- **Dates in the plan.** The plan's "seven development dates" became
+  six once 2014-04-29 dropped out.
 
 ## What this does and does not show
 
@@ -103,15 +161,19 @@ unchanged.
   excursion how many of my 18 are covered. #1937 drew the same
   conclusion for its test on these dates. Stage 3 "held" was the target. It is not passed, and it
   could not have been on these recordings.
-- **Few units.** There are only 18 held-out excursions, and the 2 that
-  overlap on 2015-04-01 form one cluster. Caller identity is not
-  modelled. One whale (FORK) is tagged on development and held-out
-  dates alike.
+- **Few units.** There are only 18 held-out excursions in 16 clusters.
+  Caller identity is not modelled. Two whales (TBB, JOCASTA) are tagged
+  in both splits (see above).
+- **Room to gain.** With a rival error of 0.034, the test cannot tell
+  "the coda carries nothing" apart from "there was almost nothing left
+  to forecast".
 - **Coverage.** The outcome comes from depth, but annotation decides
   which deep codas exist. Dropping both copies of a double-credited coda
   removed a whole development date.
 
 **Next decisive test.** Record a coda + depth rule in advance and run it
-on unreleased tags (the #1576 route), with movement as the baseline.
+on unreleased tags, with movement as the baseline. #1576 (@egbred)
+packages only W02's frozen test for a data holder. A deep-coda rule
+would need its own package, or an addition to that one.
 A coda cue for the time left at depth needs a rival that is weaker than
 dive phase, or more excursions than S19A holds.
