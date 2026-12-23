@@ -215,7 +215,7 @@ def main():
     for dep in est:
         for key, expected in est[dep].items():
             observed = scored["ble_contrasts"][dep][key]
-            if isinstance(expected, dict):
+            if isinstance(expected, (dict, list)):
                 assert expected == observed, (dep, key)
             elif expected is not None:
                 differences.append(abs(expected - observed))
