@@ -316,3 +316,5 @@ The [delayed reply forecast](../failed/reply-window.md) lost on three dates. Pen
 [Avoiding a projected overlap](../failed/hawaii-phase.md) raised error on all three October minutes of [Hawaii pace](hawaii-pace.md). Nine more dates yielded no eligible pairs.
 
 On the public S01 table ([#1258](https://github.com/DenisSergeevitch/whales2human/pull/1258), exploratory), joint split-five switches cluster in close two-voice starts on development dates (24/232 vs 17/463 after removing two-tag copies; 31 of the 50 joint switches from 2015-03-02) but not on the already scored dates (5/80 vs 4/92). The earlier call's split-five shape does not rank the later switch beyond a within-recording shuffle (AUC 0.577, p≈0.25) and is mostly not complete before the later start, so it is a co-occurrence check, not a forecast. New paired tags with independently assigned voices remain needed. [Notes](../../experiments/w03-public-labels-funnels-part1.md).
+
+[T02 · Cross-call pace change](../failed/third-pull.md) lost to shifted cues without the busiest date.
