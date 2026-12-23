@@ -48,3 +48,7 @@ The placebo, which the wearer could not have heard, scored higher than the real 
 ## Next decisive test
 
 New encounters with a documented identity for the heard caller and several times more than these 155 wearer pairs with a heard coda (the planting study finds a 30% copy rate 88% of the time and a 10% one 7%). Score the same frozen table and abstain when the heard caller is uncertain.
+
+## Two-form order extension
+
+[#1698](https://github.com/DenisSergeevitch/whales2human/pull/1698) tested whether cue order matters when both distinct types are available. The [replay](../../experiments/relative-coda-order/README.md) found zero eligible contrasts among 1,019 marked wearer starts. An order effect remains unestimated.
