@@ -30,7 +30,7 @@ We looked at 2018-2019 recordings first, froze the [plan](../experiments/adeon/h
 | Planned version, neighbours from another day | 0.2% | -3.6% on average, worse in all of 20 random choices |
 
 Intervals are 95% and resample station-days. A shared velocity of 0.173 means a common speed of about 0.6 m/s. The baseline forecast uses the whale's own last 30 s and its own mean over up to four minutes.
-**Two days carry 53% of the weight.** Without them the shared velocity halves and stays above zero.
+**Two days carry 53% of the common-velocity weight.** Without them the pooled shared velocity halves and its interval stays above zero. A [station-day audit](shared-course-leverage.md) found all opposite-side pairs at BLE. Their negative product survives both removing the two days and giving each contributing day equal weight. The equal-day common-velocity interval includes zero.
 
 Tables: [every whale and 30 s](../experiments/adeon/heading-windows.csv), [every pair](../experiments/adeon/heading-pairs.csv), [every forecast](../experiments/adeon/heading-forecasts.csv), [recordings](../experiments/adeon/heading-recordings.csv), [station-days](../experiments/adeon/heading-days.csv), [checksums of the audio](../experiments/adeon/test-files.csv). [One command](../experiments/README.md#shared-course) scores them again without the audio.
 
@@ -60,14 +60,14 @@ This is one encounter, and the rule that joins the pieces of a track was written
 
 ## What could explain it without whales attending to each other
 
-- **A current.** It would carry all whales alike. In the Atlantic data it is not excluded by speed alone, because the landers carried no current meter. Two facts speak against it. The effect was stronger below
-  300 m (+0.236) than above (-0.038). It faded within hours, while a current of this region should last for days. The interval at 24 to 48 hours (-0.051 to 0.163) stops just below
-  the main value (0.173), so the planned test rules this out only barely.
-  **A current that turns with the day** would escape that argument, as @yesetsissenov pointed out. It would also give the negative value at 4 to 12 hours. It would have to carry whales at 0.6 m/s, hundreds of metres down.
-  We compare the whales with an ocean model in [#1522](https://github.com/DenisSergeevitch/whales2human/pull/1522). The model has winds but no tides. In the Bahamas the whales moved at 1 m/s. A 1964 survey reports near-bottom peaks of about 0.26 m/s ([source](../SOURCES.md#sautec-tongue-of-the-ocean-currents)).
+- **A current.** It would carry all whales alike, and the landers carried no current meter. We compared with an [ocean model](group-keeps-course.md#could-the-water-carry-them): currents alone give a shared velocity of about +0.02 here, against +0.173 for the whales.
+  That rules a current out under the plan of that test. A stricter version leaves it unlikely, not impossible, in this season. In 2017-2018 it is far too weak. We first argued from depth: the effect was stronger below 300 m (+0.236) than above (-0.038).
+  The later season does not show that difference, so we withdraw that argument. The effect also faded within hours, while a current of this region should last for days. That test passed only barely: the interval at 24 to 48 hours (-0.051 to 0.163) stops just below the main value.
+  In the Bahamas the whales moved at 1 m/s. A 1964 survey reports near-bottom peaks of about 0.26 m/s ([source](../SOURCES.md#sautec-tongue-of-the-ocean-currents)).
+  **A current that turns with the day** would escape the argument from fading, as @yesetsissenov pointed out, and would also give the negative value at 4 to 12 hours. The model has the turning currents that wind makes, but no tides. A tide would have to carry whales at 0.6 m/s, hundreds of metres down.
 - **A plan made earlier.** The whales may have set off together and simply keep going. We added the course of the group in the previous hour and a half to the forecast ([`earlier.py`](../experiments/adeon/earlier.py)).
   It is a strong predictor, even for a whale with no neighbour in the recording (partial r = +0.39). The present neighbours still add to it: +0.14 (0.00 to 0.25) in 2019-2020, +0.13 (0.05 to 0.22) in 2018-2019, with nothing from the future.
-  With the leak it was +0.18 and +0.15. **We did this after the main test, so it is exploratory.** We froze the same comparison for the four deployments that had no tracks yet. They gave no forecast at all, so **it still waits for an independent test**.
+  With the leak it was +0.18 and +0.15. **We did this after the main test, so it is exploratory.** We froze the same comparison for the four deployments that had no tracks yet. They gave no forecast at all. A third season [repeated it as a planned test](group-keeps-course.md#why-passing-was-not-enough), and it passed there: +0.11 (0.04 to 0.29). But we detect nothing beyond a course pooled from those earlier whales and the neighbours themselves.
 - **Something they all meet now**, such as prey, a slope or a sound. The data cannot separate this from attention to neighbours. It is the rival that remains. The whales also [hunt at similar depths](shared-depth.md), as one food layer would suggest.
 
 So this is a fact about what whales share, and **not evidence that they listen**. It does set a trap for listener studies. A neighbour's sounds carry its position, its position carries the group's
@@ -79,7 +79,7 @@ The gains in this list belong to the planned forecast, with the leak.
 
 - **Whales close together in direction.** Keep only pairs at least 15 degrees apart (without CHB) and the test value drops to +0.101 (-0.034 to 0.188), the gain of the planned forecast to 3.6% (-2.1 to 6.8). The Bahamas and opposite-side
   results do not depend on such pairs. Without the two heaviest days as well, nothing is left: +0.001 (-0.090 to 0.143), computed by @yesetsissenov. So **in this season the shared course of well separated whales rests on two days.**
-  In the season of 2017-2018, scored later, such pairs give +0.391 (0.269 to 0.486) ([#1522](https://github.com/DenisSergeevitch/whales2human/pull/1522)). We found no sign that they are echoes. Close pairs share click times no more often than distant ones.
+  In a [third season](group-keeps-course.md#tried-to-break-it) such pairs give +0.391 (0.269 to 0.486), so this doubt is smaller now. We found no sign that they are echoes. Close pairs share click times no more often than distant ones.
 - **One site dominates.** BLE gives 24 of the 31 station-days and 98% of the pair-windows. This is one site in another season, not another population. SAV agrees on three days (+0.107). WIL has three pair-windows and shows nothing. Without the heaviest day the value is +0.167 (0.036 to 0.282).
 - **Three deployments did not enter.** VAC and HAT failed the calibration (83% and 72% of loud clicks on the ellipsoid, 90% needed). JAX had no whale with enough surface echoes to find the vertical. CHB entered by the letter of the rule with 13 pair-windows from one recording.
   Its vertical is not trustworthy, because two ways of finding it disagree by 90 degrees, and the rule did not check this. Without CHB the value is +0.165 (0.045 to 0.250) and the gain 7.0% (2.9 to 9.4).

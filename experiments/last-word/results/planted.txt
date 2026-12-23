@@ -1,0 +1,4 @@
+exchanges 94, dates 14, median calls 17
+opener    exchanges 83, dates 9: 0% found 0.02, 10% found 0.06, 20% found 0.18, 30% found 0.53
+switch    exchanges 83, dates 9: 0% found 0.01, 10% found 0.22, 20% found 0.53, 30% found 0.90
+slowness  exchanges 68, dates 6: 0% found 0.01, 5% found 0.68, 10% found 1.00, 20% found 1.00

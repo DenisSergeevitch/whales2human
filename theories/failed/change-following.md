@@ -51,7 +51,7 @@ Data: [Sharma et al. dialogue table](../../SOURCES.md#s01-dominica-dialogues). D
 - **Shuffled cue** (1,000 permutations within date and stratum): median −0.00056, 95th percentile +0.00560. p = 0.2268.
 - **Rotated cue** (1,000 rotations within recording and caller): median −0.00012, 95th percentile +0.00095. p = 0.3746.
 - **Pooled coefficient** +0.0168 (expected positive).
-- **Later dates** (reuse check): −0.00006, positive on 2/6.
+- **Later dates** (reuse check): −0.00006, positive on 2/6. *Post hoc sensitivity checks, added 2026-12-22 in [#1654](https://github.com/DenisSergeevitch/whales2human/pull/1654):* −0.00005, 2/5 without 1 April 2015, and −0.00007, 1/3 with those dates also joined when at most three days apart. Both use calendar gaps only and do not show that 31 March and 1 April are one encounter: the first has codas of units F and U, the second of unit S, with no identified whale in common. Six dates joined by recorded unit (S, J, A): −0.00005, 0/3. Joined by an identified whale in common: −0.00014, 1/4. All three units were also recorded on development dates ([units and whales by date](../../experiments/README.md#1654-s01-later-dates)). The verdict comes from the development dates and stays.
 
 **Reading.** The caller's change in length did not improve the forecast of the recipient's change. This is a failed forecast, not evidence that lengthening or shortening is never passed on.
 

@@ -1,0 +1,8 @@
+rhythm and speed, all            pairs 188  distance to the nearest rival x0.88 of chance (shuffle band 0.85 to 0.92, no confidence interval)  p 0.0002
+rhythm and speed, 3 to 5 clicks  pairs 100  distance to the nearest rival x0.95 of chance (shuffle band 0.91 to 0.98, no confidence interval)  p 0.0056
+rhythm and speed, 6 to 10 clicks pairs  88  distance to the nearest rival x0.81 of chance (shuffle band 0.75 to 0.87, no confidence interval)  p 0.0002
+   by clan: FP x1.12, PALI x0.94, PO x0.63, REG x0.53, RI x1.10, SH x0.84, SI x0.98
+rhythm alone, all            pairs 188  distance to the nearest rival x0.86 of chance (shuffle band 0.81 to 0.92, no confidence interval)  p 0.0002
+rhythm alone, 3 to 5 clicks  pairs 100  distance to the nearest rival x0.93 of chance (shuffle band 0.85 to 1.01, no confidence interval)  p 0.0730
+rhythm alone, 6 to 10 clicks pairs  88  distance to the nearest rival x0.80 of chance (shuffle band 0.72 to 0.88, no confidence interval)  p 0.0002
+   by clan: FP x1.38, PALI x0.82, PO x0.75, REG x0.25, RI x1.17, SH x0.86, SI x1.13

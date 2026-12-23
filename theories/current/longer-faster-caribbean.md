@@ -59,7 +59,7 @@ A second program that shares no code gives the same three slopes, −.373, −.5
 - **The group is the island, not the clan.** The catalogue has no clan label. An island can mix clans, and the parent result is for one clan, EC1. A weaker slope here may come from other clans, and this test cannot tell.
 - **Dominica in 2018–2020 shares social units with S01.** It tests other years, not other whales. Dates of one unit are not independent on any island.
 - Codas come in fixed forms, so the slope compares forms. Callers are unknown. Nothing here concerns meaning or listeners.
-- S28V has served many other questions in this project.
+- S28V has served many other questions in this project. Of its 1,973 codas of 1981–1995, 1,485 are the ones [Watkins pace](../../discoveries/watkins-pace.md) had scored from S19 ([overlap of tables](../../experiments/table-overlap.md)).
 
 **What to keep.** Do not use "a coda lasts equally long" as a Caribbean rule. Whether the linguistic law is general stays unresolved, as in T-1298.
 
