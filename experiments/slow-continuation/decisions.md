@@ -99,3 +99,26 @@ No new prediction or independent data.
 - This explains which kinds of observed gaps enter the count. Even the
   remaining failures cannot identify an animal's response. Stop here.
   A new prediction needs unseen encounters and defensible source timing.
+
+## 23 December 2026 · Accounting result and stop
+
+[Plan for this step](https://github.com/karasunokami/whales2human/commit/cd4cf7a72e5c8429058e6458a0f7b1c230a53b7e)
+before additional control extraction. With the unchanged detector,
+[all 312 missed uses](partition.txt) passed their timing inputs. Of
+258 earlier misses, 170 were already overdue. The per-case comparison
+gives 39 vs 45.54 already overdue, 15 vs 13.86 other breaks. The latter
+difference is +0.58 points (−4.06 to +5.36). The deployment signs
+disagree. No change to the main decision.
+
+I separately rebuilt the directions from the same detector marks,
+using circular remainders, floor bins and last-arrival comparisons
+in hundredths, and added the control fractions exactly. All 312
+classifications under each of the three screens, the counts and the
+week intervals agreed. I also checked the sensitivity and placebo
+calculations and the original 200 draws. These were arithmetic and
+measurement checks by one agent. No independent biological replication.
+
+The history breakdown, timing audit and accounting are post-score.
+The [next test](../../theories/current/slow-continuation.md#what-would-settle-the-question)
+requires a verified arrival at an independently tracked recipient
+still clicking. No encounter is reserved and no data request was sent.

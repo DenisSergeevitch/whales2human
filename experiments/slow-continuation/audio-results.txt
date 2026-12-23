@@ -14,6 +14,11 @@ main misses, files, dates 54 50 40
 {'a_ok': 54, 'b_ok': 54, 'usable': 54, 'clipped': 0, 'lost': 3, 'target_flip': 0, 'overdue': 39, 'wide': 37, 'double': 33, 'pair': 5, 'tried': 71, 'controls': 71, 'control_overdue': 49}
 omit one date, overdue % +69.3878 +76.4706
 paired n, weeks, overdue, expected 40 24 28 27.86667 D and 95% (pp) +0.3333 -14.7475 +16.3725
+prior-activity overdue usable
+011 3 5
+101 3 3
+110 18 20
+111 15 26
 date overdue usable overdue-without-date(%)
 2022-05-13 1 1 +71.6981
 2022-05-16 2 2 +71.1538

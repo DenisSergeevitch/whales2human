@@ -143,6 +143,10 @@ def report(audits):
                   sum(y for _, y, _ in pairs), f"{sum(p for _, _, p in pairs):.5f}",
                   "D and 95% (pp)", score.points([fmean(v for _, v in diff), *score.interval(diff)]))
         if label == "main" and leave:
+            print("prior-activity overdue usable")
+            for history in ("011", "101", "110", "111"):
+                values = [a["overdue"] for r, a in good if flags(r, r.k)[:3] == history]
+                print(history, sum(values), len(values))
             print("date overdue usable overdue-without-date(%)")
             for day, excluded in zip(sorted(dates), leave):
                 on_day = [a["overdue"] for r, a in good if r.day == day]

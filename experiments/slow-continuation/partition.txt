@@ -1,0 +1,39 @@
+2022 cases, controls, real misses, earlier misses 99 801 30 122
+narrow overdue 21 vs 21.00827 D,95%(pp) -0.0084 -8.1103 +7.8086
+narrow other 9 vs 5.98976 D,95%(pp) +3.0406 -1.8690 +8.6894
+narrow unknown 0 vs 0.00000 D,95%(pp) +0.0000 +0.0000 +0.0000
+other bounds (pp) +3.0406 +3.0406
+wide overdue 20 vs 19.21660 D,95%(pp) +0.7913 -6.7711 +7.7558
+wide other 10 vs 7.78143 D,95%(pp) +2.2410 -2.5924 +8.0549
+wide unknown 0 vs 0.00000 D,95%(pp) +0.0000 +0.0000 +0.0000
+other bounds (pp) +2.2410 +2.2410
+double overdue 17 vs 17.31598 D,95%(pp) -0.3192 -9.0688 +8.3738
+double other 13 vs 9.68205 D,95%(pp) +3.3515 -2.1905 +9.3695
+double unknown 0 vs 0.00000 D,95%(pp) +0.0000 +0.0000 +0.0000
+other bounds (pp) +3.3515 +3.3515
+2024 cases, controls, real misses, earlier misses 97 758 24 136
+narrow overdue 18 vs 24.52914 D,95%(pp) -6.7311 -14.9202 +1.9330
+narrow other 6 vs 7.87218 D,95%(pp) -1.9301 -9.4487 +5.8480
+narrow unknown 0 vs 0.00000 D,95%(pp) +0.0000 +0.0000 +0.0000
+other bounds (pp) -1.9301 -1.9301
+wide overdue 17 vs 24.36248 D,95%(pp) -7.5902 -15.0433 -0.0388
+wide other 7 vs 8.03885 D,95%(pp) -1.0710 -8.9413 +6.4507
+wide unknown 0 vs 0.00000 D,95%(pp) +0.0000 +0.0000 +0.0000
+other bounds (pp) -1.0710 -1.0710
+double overdue 16 vs 21.08682 D,95%(pp) -5.2441 -13.0629 +2.3188
+double other 8 vs 11.31451 D,95%(pp) -3.4170 -11.6268 +5.4524
+double unknown 0 vs 0.00000 D,95%(pp) +0.0000 +0.0000 +0.0000
+other bounds (pp) -3.4170 -3.4170
+main cases, controls, real misses, earlier misses 196 1559 54 258
+narrow overdue 39 vs 45.53741 D,95%(pp) -3.3354 -8.9219 +2.7390
+narrow other 15 vs 13.86195 D,95%(pp) +0.5806 -4.0645 +5.3597
+narrow unknown 0 vs 0.00000 D,95%(pp) +0.0000 +0.0000 +0.0000
+other bounds (pp) +0.5806 +0.5806
+wide overdue 37 vs 43.57908 D,95%(pp) -3.3567 -8.5047 +2.1351
+wide other 17 vs 15.82028 D,95%(pp) +0.6019 -4.0741 +5.3375
+wide unknown 0 vs 0.00000 D,95%(pp) +0.0000 +0.0000 +0.0000
+other bounds (pp) +0.6019 +0.6019
+double overdue 33 vs 38.40280 D,95%(pp) -2.7565 -8.4243 +3.1499
+double other 21 vs 20.99656 D,95%(pp) +0.0018 -5.2063 +5.4126
+double unknown 0 vs 0.00000 D,95%(pp) +0.0000 +0.0000 +0.0000
+other bounds (pp) +0.0018 +0.0018

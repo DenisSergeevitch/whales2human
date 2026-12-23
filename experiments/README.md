@@ -14,6 +14,21 @@ See the [skipped turn replay](../theories/current/skipped-turn.md#coverage-and-r
 See the [joint acceleration replay](../theories/current/conductor.md#coverage-and-replay) for S01 trio forecasts.
 
 See the [full-turn replay](../theories/current/tempo-loop.md#coverage-and-replay) for S01 acceleration sequences.
+
+## T-2105 · Brief breaks after slow clicks
+
+[Question and limits](../theories/current/slow-continuation.md) ·
+[replay, inputs and acoustic checks](slow-continuation/README.md) ·
+[date breakdown](slow-continuation/results.txt).
+With the pinned tables in a fresh external directory `$D`, expect
+142/196 continuations vs 136.60 and an unresolved five-point drop.
+
+```sh
+python3 -IB experiments/slow-continuation/test_synthetic.py
+python3 -IB experiments/slow-continuation/score.py "$D" --rows "$D/cases.csv" --dates
+python3 -IB experiments/slow-continuation/check.py "$D" --compare "$D/cases.csv"
+```
+
 ## Mirror-rhythm reply
 
 [T-1775 failed prediction](../theories/failed/mirror-rhythm.md) ·
