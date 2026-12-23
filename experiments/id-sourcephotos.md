@@ -1,6 +1,6 @@
 # The latest earlier photo day loses every singleton hit
 
-[Plan a213dca92](id-sourcephotos-plan.md) · [Sessions](id-sourcephotos-decisions.csv) · [Summary](id-sourcephotos-summary.csv) · [Permutations](id-sourcephotos-permutations.csv) · [Deletions](id-sourcephotos-censor.csv)
+[Plan 84df9d4de](id-sourcephotos-plan.md) · [Sessions](id-sourcephotos-decisions.csv) · [Summary](id-sourcephotos-summary.csv) · [Permutations](id-sourcephotos-permutations.csv) · [Deletions](id-sourcephotos-censor.csv)
 
 The 128+ panel's four correct singleton cues rely on retaining all four returning labels in the daily photo rosters. Replacing the list with the most recent earlier photographed day retains **none** of those four. Despite a similar total gallery size, this yields two false singleton cues, one for an excluded return and one for a return missing an eligible earlier reference. This gate cannot be carried forward as a reliable predictor.
 
@@ -30,8 +30,8 @@ Of 62 day-ID deletions at 128+, four remove a correct cue (5151 twice, 5759 and 
 
 ## Replay
 
-Use the S1663B Pix workbook in inputs/independentset, sourcefrontier 06b48be80 and sourcebalance 2e664ce56. Script checks all input hashes and replays gate membership counts before evaluating controls. Python with NumPy and openpyxl.
+Use the S1663B Pix workbook in ../inputs/independentset and the included sourcefrontier and sourcebalance tables. Script checks all input hashes and replays gate membership counts before evaluating controls. Python with NumPy and openpyxl.
 
 ```sh
-../inputs/env/bin/python -IB experiments/id_sourcephotos.py ../inputs ../research-id-sourcefrontier/experiments/id-sourcefrontier-distances.csv ../research-id-sourcebalance/experiments/id-sourcebalance-sessions.csv
+python3 -IB experiments/id_sourcephotos.py ../inputs experiments/id-sourcefrontier-distances.csv experiments/id-sourcebalance-sessions.csv
 ```
