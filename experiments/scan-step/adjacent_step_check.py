@@ -71,7 +71,7 @@ def calc(clpath, folder):
     extras={"sw14_106bprh10.mat","sw14_114bprh10.mat","sw14_119bprh10.mat","sw16_134aprh13.mat"}
     if set(files)!=(set(PIN)|extras): raise SystemExit('bad roster')
     if any(digest(files[n])!=h for n,h in PIN.items()): raise SystemExit('bad S06 hash')
-    data=[]
+    data=[]; ineligible=[]
     for name in sorted(PIN):
         tag=name.split('prh')[0]
         tt=np.sort(np.asarray(tags[tag],float))
@@ -132,7 +132,9 @@ def calc(clpath, folder):
                             windows.append((dn,(s-bottom[0])/(bottom[-1]-bottom[0]),float(np.mean(depth[s:s+20])),float(np.log(mg)),float(np.log(P/mg))))
                             aux.append((A,P,float(np.mean(til)),float(np.mean(np.abs(til))),len(inc)))
                 s+=20
-        if len(windows)<40: continue
+        if len(windows)<40:
+            ineligible.append((tag,len(windows)))
+            continue
         w=np.asarray(windows,float); a=np.asarray(aux,float)
         # New audit residual dispersion
         ra=ctrl_resid(np.log(a[:,0]),w,a[:,2],a[:,3]); rp=ctrl_resid(np.log(a[:,1]),w,a[:,2],a[:,3])
@@ -167,6 +169,7 @@ def calc(clpath, folder):
         null.append(float(np.corrcoef(shifted,pl)[0,1]))
     pv=(1+sum(x>=obs for x in null))/1000
     print(f"CHECK: {len(data)} tags; {len(dates)} deployment groups; {sum(x[1].shape[0] for x in data)} paired windows; {sum(int(x[2][:,4].sum()) for x in data)} adjacent intervals")
+    print("CHECK: below 40-window gate: "+(", ".join(f"{t} ({n})" for t,n in ineligible) if ineligible else "none"))
     print(f"CHECK: D {D:+.6f}; date bootstrap {np.quantile(boot,.025):+.6f} to {np.quantile(boot,.975):+.6f}; r {obs:+.6f}; shifted p {pv:.4f}")
     print(f"CHECK: exact T-1894 sideways.fit mean slope {np.mean([x[7] for x in data]):+.6f}; negative on {sum(x[7]<0 for x in data)}/{len(data)}")
 

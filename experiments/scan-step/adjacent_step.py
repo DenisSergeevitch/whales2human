@@ -136,7 +136,7 @@ def load_one(tag, path, clicks):
     p, one, raw, fs = frame(path)
     w, starts = original_windows(p, one, clicks)
     if len(w) < 40:
-        return None
+        return {"tag":tag,"all_windows":len(w),"ineligible":True}
     secstep = side_steps(one)
     raw_time = np.arange(len(raw), dtype=float) / fs
     direct, product, side_rate, tilt, abstilt, interval_n, used_w = [], [], [], [], [], [], []
@@ -183,13 +183,15 @@ def run(clpath, directory):
     for name, expected in PINS.items():
         if sha(files[name]) != expected:
             raise SystemExit(f"S06 hash mismatch: {name}")
-    data = []
+    data = []; ineligible = []
     for name in sorted(PINS):
         tag = name.split("prh")[0]
         if tag not in clicks:
             raise SystemExit(f"click tag missing: {tag}")
         d = load_one(tag, files[name], clicks[tag])
-        if d is not None:
+        if d["all_windows"] < 40:
+            ineligible.append((tag, d["all_windows"]))
+        elif d is not None:
             data.append(d)
     if not data:
         raise SystemExit("no tag met the frozen 40-window eligibility")
@@ -231,6 +233,7 @@ def run(clpath, directory):
     out.append("T-1894 adjacent-click sideways-step audit — same-recording exploratory result")
     out.append(f"Inputs: S429C SHA-256 {CLALL_SHA}; 18 exact S06 v2 roster files, all hash-verified; Python {sys.version.split()[0]}, NumPy {np.__version__}, SciPy {scipy.__version__}.")
     out.append(f"Eligible: {len(data)} tags, {len(dates)} deployment/date groups, {sum(d['all_windows'] for d in data)} original-eligible windows, {sum(d['paired'] for d in data)} paired-positive windows, {sum(d['excluded'] for d in data)} paired exclusions, {sum(int(d['interval_n'].sum()) for d in data)} direct adjacent-click intervals.")
+    out.append(f"Retained-roster tags below the frozen 40-window gate: {', '.join(f'{t} ({n})' for t,n in ineligible) if ineligible else 'none'}; zero direct estimates: {sum(d['zeroA'] for d in data)}; nonfinite/zero paired exclusions: {sum(d['excluded'] for d in data)}.")
     out.append(f"Primary D = mean tag RMS(log A) − RMS(log P): {D:+.6f} (whole-deployment bootstrap 95% {lo:+.6f} to {hi:+.6f}; 10,000 draws).")
     out.append(f"Residual correlation A/P observed {obs:+.6f}; within-dive rotations p={p:.4f}; shifted 2.5–97.5% {np.quantile(null,.025):+.6f} to {np.quantile(null,.975):+.6f} (999 shifts).")
     out.append(f"Exact T-1894 sideways.fit comparator on the same eligible paired windows: mean slope {slopes.mean():+.6f}, negative on {(slopes<0).sum()}/{len(slopes)} tags.")
