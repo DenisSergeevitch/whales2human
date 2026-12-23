@@ -1127,7 +1127,7 @@ interpretation audit, not a held-out test or biological replication. See the
 [T-1845 · The corkscrew of diving sperm whales](corkscrew/README.md)
 
 [T-1842 · Weber's law in hunting clicks](hunt-weber/README.md)
-[T-1842 follow-up · Covariance-aware scaling](hunt-weber-covariance/README.md) · Held: 10 bins fail the q>0 gate
+[T-1842 follow-up · Covariance-aware scaling](hunt-weber-covariance/README.md) · Inconclusive. Ten bins fail the q>0 gate
 
 [T-1862 · Resting before a longer hunt](breath-ahead/README.md)
 

@@ -59,7 +59,7 @@ for tag, group in data.groupby("tag", sort=True):
 
         implied = 1.5 * x.var() - 2 * ac(1) + 0.5 * ac(2)
         parent = g[j] - (g[j - 1] + g[j + 1]) / 2
-        model["T1842-raw-gap-MAD-vs-SD"][tag].append(
+        model["T1842-raw-gap-median-absolute-error-vs-SD"][tag].append(
             (med, np.median(abs(parent)), parent.std(), len(j))
         )
         for samebin in (True, False):
@@ -112,7 +112,7 @@ print(
     valid,
     "nonpositive q",
     len(fail),
-    "omit32 q failures",
+    "q failures among 32 listed tags",
     sum(t in omit for t, *_ in fail),
     "positive direct Var(e) among q failures",
     sum(v > 0 for *_, v in fail),
@@ -185,8 +185,9 @@ for name, bytag in model.items():
             "dates",
             interval(np.bincount(ix, weights=d), np.bincount(ix)),
         )
-    print(
-        "All #2281 models use locally centered u. Direct models use raw-gap e. "
-        "The separate T-1842 comparator reports median absolute raw-gap e first, SD second. "
-        "Date blocks use YY_DDD tag[2:8]."
-    )
+
+print(
+    "All #2281 models use locally centered u. Direct models retain bins even when q fails. "
+    "The separate T-1842 comparator reports median absolute raw-gap error first, SD second. "
+    "Bin and center counts precede tag support filtering. Date blocks use YY_DDD tag[2:8]."
+)
