@@ -1,4 +1,4 @@
-# NEW · A hunting whale follows neither the whale ahead, nor the one behind, nor the one that was there first
+# T-2325 · A hunting whale follows neither the whale ahead, nor the one behind, nor the one that was there first
 
 **Not shown, and strong following is ruled out.** Of two whales that swim one ahead of the other, neither takes up the click pace of its companion within three minutes: index **0.00 (-0.06 to +0.06)**, where +1 means that the whale behind takes over the whole pace of the one ahead, and -1 the reverse. Taking over 15% would give 0.11 and is excluded for both, in 745 pairs on 123 days.
 
