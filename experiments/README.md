@@ -43559,3 +43559,12 @@ Brier scores.
 A post-score case audit is in the [failed-theory page](../theories/failed/w01-listener-start.md#case-audit-after-the-score).
 It does not change the frozen verdict.
 
+
+## Within-coda adjacent vs lag-2 gap coupling (`[NEW]`)
+
+Tests whether adjacent inter-click intervals (`lag-1`) co-vary more or less strongly than non-adjacent (`lag-2`) intervals within `(clan, coda_type)` panels in [S02](../SOURCES.md#s02-pacific-codas) and `(Unit, CodaType)` panels in [S01](../SOURCES.md#s01-dominica-dialogues) `DominicaCodas.csv`.
+
+- Plan (frozen before scoring): [experiments/within-coda-gap-coupling/plan.md](within-coda-gap-coupling/plan.md)
+- Scoring script: [experiments/within-coda-gap-coupling/score.py](within-coda-gap-coupling/score.py)
+- Independent verifier: [experiments/within-coda-gap-coupling/check.py](within-coda-gap-coupling/check.py)
+- Report: [theories/current/within-coda-gap-coupling.md](../theories/current/within-coda-gap-coupling.md)
