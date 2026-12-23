@@ -1,6 +1,6 @@
 # No earlier-gallery second can support two disjoint reference quartets
 
-Local [plan](id-guardpairbudget-plan.md) · [Support](id-guardpairbudget-support.csv) · [Code](id_guardpairbudget.py)
+[Plan](id-guardpairbudget-plan.md) · [Support](id-guardpairbudget-support.csv) · [Code](id_guardpairbudget.py)
 
 Stop before predicting. Of 257 complete S07 seconds, 63 contain
 exactly two catalogue labels. Both labels have earlier enrolment
@@ -41,9 +41,18 @@ direct evidence for disjoint confirmation would require new
 annotated paired recordings with four isolated marks per label
 and enrolment on earlier dates.
 
-From this local worktree run
-`python3 -IB experiments/id_guardpairbudget.py ..` with sibling
-research-id-sharedmarks, research-id-nameguard, research-id-namedaypool
-and research-id-guardreview worktrees. A separate recount using
-the original component offsets, globally unique windows and
-strict >441-frame isolation confirmed all two-label mark counts.
+## Replay
+
+Run after [guardreview](id-guardreview.md) using Python 3.11.
+The earlier tables come from #2144, #2303 and #2296.
+
+```bash
+set -eo pipefail
+tmp=$(mktemp -d)
+base=https://raw.githubusercontent.com/alitsvin/whales2human
+curl -fsSL "$base/5147a3601437b1c708afe6a9a44d919919b4a486/experiments/id-sharedmarks-anchors.csv" -o "$tmp/id-sharedmarks-anchors.csv"
+curl -fsSL "$base/17c2129dd2a442cdb48f44c38c1df6c7f828df88/experiments/id-nameguard-marks.csv" -o "$tmp/id-nameguard-marks.csv"
+curl -fsSL "$base/7eec8b9a7271ecbbabbf53e8c1600e4131c33bc6/experiments/id-namedaypool-decisions.csv" -o "$tmp/id-namedaypool-decisions.csv"
+python3 -IB experiments/id_guardpairbudget.py "$tmp"
+git diff --exit-code -- experiments/id-guardpairbudget-support.csv
+```

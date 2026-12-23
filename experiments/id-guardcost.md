@@ -80,3 +80,7 @@ git diff --exit-code -- experiments/id-guardcost-*.csv
 more clean marks than rank 14 on each panel. Under a [10% review quota](id-guardquota.md)
 only Remote retained a clear advantage. These comparisons concern
 mark recovery on the same recordings. They do not measure identity accuracy.
+
+[Disjoint confirmation](id-guardpairbudget.md) is not testable here.
+Even before peak selection, none of 32 two-label seconds with both
+labels previously enrolled has four clean marks of each label.

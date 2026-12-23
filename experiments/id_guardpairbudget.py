@@ -9,7 +9,7 @@ root = Path(sys.argv[1])
 
 
 def load(study,part):
-    f = root/('research-id-'+study)/'experiments'/('id-'+study+'-'+part+'.csv')
+    f = (here if study=='guardreview' else root)/('id-'+study+'-'+part+'.csv')
     with f.open() as stream:
         return list(csv.DictReader(stream))
 
