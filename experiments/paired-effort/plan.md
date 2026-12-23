@@ -98,6 +98,8 @@ Disputed credit, copied from [#2437](https://github.com/DenisSergeevitch/whales2
 
 Prediction time is the companion coda’s start, mapped onto the listener clock. Integer seconds for effort windows use `int(start)` and `ceil(end)`, as T-1493 does, after the clock map on the listener and on the companion’s own clock for the companion.
 
+**Note of 2026-12-23, before scoring.** T-1493’s 10 s silence excludes the cue row itself. On this paired test the cue lives on the companion tag, and the listener table often lists the same coda. A listener listed coda with the same `nClicks` ≥ 3, every ICI within 2 ms, and a start within 1.0 s of the mapped companion start is treated as a copy of the cue and does not break the listener’s 10 s silence. It still does not count as a listener Focal call unless its Focal flag is 1. This inspection used S19A only. No effort outcome was scored. ICI copies within 1 s of a companion Focal coda, both directions: 29 April 45/59 and 53/54, 19 March 5/70 and 3/22, 31 March 72/142 and 22/40, 1 April 33/56 and 31/54.
+
 ## Who qualifies
 
 A **start** on listener L with companion C requires all of the following.

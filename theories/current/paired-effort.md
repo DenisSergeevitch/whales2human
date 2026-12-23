@@ -1,4 +1,4 @@
-# T-1493 · Does a silent listener swim harder after its tagged companion’s coda, even when the companion does not?
+# T-2440 · Does a silent listener swim harder after its tagged companion’s coda, even when the companion does not?
 
 **Open. Plan committed, not scored.** [T-1493](woken.md) left this next step: put a tag on the caller and see whether both whales start to move together.
 
