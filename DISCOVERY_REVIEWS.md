@@ -2,8 +2,6 @@
 
 Each entry records how a pull request affected the [published discoveries](README.md#discoveries-so-far). See the [experiment log](LOG.md) for the comparisons, contributors and next steps.
 
-*Reviewed 2026-12-23 in [#2008](https://github.com/DenisSergeevitch/whales2human/pull/2008) by @SeiOkami. No discovery changed and the progress bar is unchanged. The [ADEON diel and seasonal agreement audit](theories/current/adeon-presence-concordance.md) cannot estimate its planned contrast: all 16 BLE day/night-by-quarter cells have fewer than 10 validated-positive hours. This does not test regional synchrony.*
-
 *Reviewed 2026-12-23 in [#1894](https://github.com/DenisSergeevitch/whales2human/pull/1894). No discovery changed and the progress bar is unchanged. [An even step from click to click](theories/current/scan-step.md): turning and clicking of searching whales are tied, sideways by an even step as a lead. Echolocation and no call between whales, so the discovery table is left as it is.*
 
 *Reviewed 2026-12-23 in [#1850](https://github.com/DenisSergeevitch/whales2human/pull/1850). No discovery changed and the progress bar is unchanged. [The side of rolling killer whales](theories/current/orca-side.md): no common side shown, vote undecided. Tags differ more than chance, an exploratory lead. A difference between two populations did not last. No call between whales involved.*
@@ -54,6 +52,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-23 in [#1829](https://github.com/DenisSergeevitch/whales2human/pull/1829). No discovery changed and the progress bar is unchanged. [The beat of resting whales after they turn head up](theories/current/heart-turn.md): planned test passed on two whales. Physiology, no call involved.*
 
 2026-12-23 · @weals-theater · [#1880](https://github.com/DenisSergeevitch/whales2human/pull/1880) · No discovery changed. [Only eight May comparisons placed the longer interval second](theories/current/gap-budget.md). This comparison reuses previously examined recordings and does not establish a new encounter or an identified response.
+
+*Reviewed 2026-12-23 in [#2008](https://github.com/DenisSergeevitch/whales2human/pull/2008) by @SeiOkami. No discovery changed and the progress bar is unchanged. The [ADEON diel and seasonal agreement audit](theories/current/adeon-presence-concordance.md) cannot estimate its planned contrast: all 16 BLE day/night-by-quarter cells have fewer than 10 validated-positive hours. This does not test regional synchrony.*
 
 *Reviewed 2026-12-23 in [#1842](https://github.com/DenisSergeevitch/whales2human/pull/1842). No discovery changed and the progress bar is unchanged. [Weber's law in hunting clicks](theories/current/hunt-weber.md): by the plan between Weber and a counter, and which is nearer hangs on the gaps let in. No call between whales involved.*
 
