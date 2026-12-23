@@ -44616,3 +44616,28 @@ python -I experiments/identity_near_check.py "$D/pacific_coda_data.csv" "$D/Figu
 ```
 
 Expect **r −0.499, one-sided 0.0409, two-sided 0.0720**, **1.41% near and 1.95% far, one-sided p 0.2167** and **difference −0.422, one-sided 0.0911**. The second program also prints 1.68% and 1.45% with every repertoire counted once, and 26 of 32 types that meet the rule. `--power` finds a halving in 67% of worlds. It takes about three minutes, the rest up to a minute each.
+
+## Speed-up after speed-up
+
+[Result](../theories/failed/speed-up-follows.md) · [Plan](speed-up-follows/plan.md) · [Score](speed-up-follows/score.py) · [Second program](speed-up-follows/recount.py)
+
+The score reads the published pairs and needs no audio.
+
+```sh
+python3 experiments/speed-up-follows/score.py experiments/speed-up-follows/test-pairs.csv --plant
+python3 experiments/speed-up-follows/score.py experiments/speed-up-follows/development-pairs.csv --plant
+```
+
+Expect 443 cues, 19 followed and 21.5 expected with p = 0.619 on the test, and 449, 18 and 23.7 with p = 0.190 on the development season. [Test output](speed-up-follows/test-score.txt), [the three side runs](speed-up-follows/test-other-runs.txt).
+
+To rebuild the pairs, stream the 208 test recordings, about 6 GB. Keep the click tables in a folder `$T` outside the checkout. This step needs `numpy`, `scipy`, `numba` and `soundfile`.
+
+```sh
+python3 experiments/speed-up-follows/fetch.py experiments/speed-up-follows/test.csv "$T"
+python3 experiments/speed-up-follows/trains.py "$T"/ble_amar705 ble.csv
+python3 experiments/speed-up-follows/trains.py "$T"/sav_amar509 sav.csv
+python3 experiments/speed-up-follows/recount.py "$T"/ble_amar705 ble
+python3 experiments/speed-up-follows/recount.py "$T"/sav_amar509 sav
+```
+
+Expect [1,165 trains and 412 speed-ups, then 310 and 58](speed-up-follows/test-trains.txt). The second program prints 427 cues with 19 followed, then 16 with 0.
