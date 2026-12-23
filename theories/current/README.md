@@ -275,6 +275,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-547 · Within-dive buzz timing](buzz-within.md) | The planned forecast lost to B alone on four pairs. Test the alternative update with measured arrivals on new pairs hunting in the same layer. |
 | [T-1180 · Order of feeding buzzes](buzz-order.md) | The gain over count reversed with a 15 s shift. Test on synchronized tags with measured arrivals and independent prey observations. |
 | [T-1208 · Which minutes contain buzz starts?](buzz-placement.md) | Test the small within-dive timing gain on new pairs with measured arrivals and clock drift. |
+| [T-1991 · Can we link two whales to one continuous recording?](array-recovery.md) | Verify independent observation of a second animal in the Japanese array or Brazilian survey logs. |
 | [T-1230 · Running feeding history](buzz-history.md) | Can the [Gulf trio](../../experiments/buzz-history/availability.md#the-strongest-leads) supply synchronized histories to test whether an earlier feeding buzz improves the forecast? |
 | [T-1233 · A buzz from an earlier dive](buzz-dive-swap.md) | Compare actual and substituted starts on new nearby pairs with measured arrivals. Check B's activity before the cue and test all supported clock alignments. |
 | [T-549 · Search time and pitch](search-pitch.md) | Test sustained level posture on new paired tags with measured arrivals. B’s history beat the click adjustment on all three deployments. |

@@ -17993,6 +17993,10 @@ the adverse setting. The last pipeline separately refits T-547 by
 least squares and checks 6,582 and 6,571 forecasts at 30 and 90 s.
 
 
+## Array and observer archives
+
+[T-1991](../theories/current/array-recovery.md) checks five leads against earlier campaigns. See the [plan](array-recovery/plan.md), [inventory](array-recovery/inventory.csv), [search and replay](array-recovery/search.md), [counts](array-recovery/counts.json) and [unsent requests](array-recovery/requests.md). Run `python3 -I experiments/array-recovery/verify.py` from the root to recount eight OBIS projections and one ship manifest. No behavioral scoring.
+
 ## Placing buzzes within a dive
 
 [T-1208](../theories/current/buzz-placement.md) · [plan](buzz-placement/plan.md)
