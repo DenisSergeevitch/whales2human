@@ -38,6 +38,8 @@ The repeated labels cover 576 events on 12 deployments over ten dates. Seven lat
 
 [Clock audit](id-sourcetime.md) finds no same-day photo ID certified available before the query. [Earlier social links](id-sourceunit.md) give two correct and three wrong singleton suggestions on the 128+ panel. [Time to eligibility](id-sourcewait.md) exceeds one hour after the first 16 measurements for three of four supported returns.
 
+[First-coda rhythm and a separate pulse batch](id-sourceunitcue.md) gave two correct names, ten abstentions and no wrong names on 12 deployments. [Length-matched draws](id-sourceunitnull.md) show sensitivity to how historical recordings are weighted. Both successful rhythm matches used earlier recordings with the same catalogue ID. Transfer between members of a social unit remains unverified.
+
 ## Replay
 
 Python 3.11 and openpyxl 3.1.5. Under ../inputs supply S19A/retagged.csv, both S58B tables, S01/DominicaCodas.csv and independentset/photo.xlsx as in #2129. All hashes checked. Only derived counts and session indices are saved.

@@ -1,8 +1,8 @@
 # Both name hits use a rhythm donor with the same tag ID
 
-[Plan 8e979c9fc](id-sourceunitnull-plan.md) · [Donors](id-sourceunitnull-donors.csv) · [Exact distributions](id-sourceunitnull-distribution.csv) · [Daily totals and omissions](id-sourceunitnull-summary.csv)
+[Plan 6741fe112](id-sourceunitnull-plan.md) · [Donors](id-sourceunitnull-donors.csv) · [Exact distributions](id-sourceunitnull-distribution.csv) · [Daily totals and omissions](id-sourceunitnull-summary.csv)
 
-The two singleton hits in sourceunitcue 5526c0b6f are sw085a via
+The two singleton hits in [the first-coda analysis](id-sourceunitcue.md) are sw085a via
 sw078a and sw133a via sw114b. Both nearest rows come from historical
 deployments of the same catalogue ID. The other correct unit on
 128+ (sw091b via sw119b) uses a different ID but returns no name.
@@ -42,8 +42,8 @@ two ambiguous lists. Seven unseen units give five wrong units and
 two abstentions. Retrospective tag membership need not identify the
 source of a particular coda. This is a local post hoc audit.
 
-Run with S19A, S58B, sourceledger 8bdc76125 and sourceunitcue 5526c0b6f.
+Run with S19A, S58B, [the session ledger](id-sourceledger.md) and [the first-coda analysis](id-sourceunitcue.md).
 
 ```sh
-../inputs/env/bin/python -IB experiments/id_sourceunitnull.py ../inputs ../research-id-sourceledger/experiments/id-sourceledger-sessions.csv ../research-id-sourceunitcue/experiments/id-sourceunitcue-sessions.csv
+python3 -IB experiments/id_sourceunitnull.py ../inputs experiments/id-sourceledger-sessions.csv experiments/id-sourceunitcue-sessions.csv
 ```

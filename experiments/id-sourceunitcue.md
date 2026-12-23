@@ -1,6 +1,6 @@
 # A first-coda gate clears three false singleton cues but swaps one hit
 
-[Plan 741350d4e](id-sourceunitcue-plan.md) · [Sessions](id-sourceunitcue-sessions.csv) · [Date omissions and support](id-sourceunitcue-summary.csv)
+[Plan 7ca1324d1](id-sourceunitcue-plan.md) · [Sessions](id-sourceunitcue-sessions.csv) · [Date omissions and support](id-sourceunitcue-summary.csv)
 
 All 19 sessions supply a separate later batch, including all 12 with
 128+ IPIs. No query was removed. On 128+ the nearest rhythm assigns
@@ -55,10 +55,10 @@ agreement checks of shortlist.select. The 128+ cutoff also depends on
 eventual session length. The two successes cannot validate real-time
 identity or distinguish timing information from uneven library support.
 
-Use S19A, S58B and sourceledger 8bdc76125. Script checks input hashes.
+Use S19A, S58B and the included [session table](id-sourceledger-sessions.csv). Script checks input hashes.
 CSV unit fields for full and supplied-unit modes are placeholders,
 not measured classification performance.
 
 ```sh
-../inputs/env/bin/python -IB experiments/id_sourceunitcue.py ../inputs ../research-id-sourceledger/experiments/id-sourceledger-sessions.csv
+python3 -IB experiments/id_sourceunitcue.py ../inputs experiments/id-sourceledger-sessions.csv
 ```
