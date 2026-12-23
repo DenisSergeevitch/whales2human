@@ -39607,7 +39607,19 @@ The frozen lines print unchanged. Then come `SENSITIVITY (post-freeze, not the f
 
 [#1818](https://github.com/DenisSergeevitch/whales2human/pull/1818) ran [T-63](../theories/current/w04-recount.md#on-the-museums-master-tapes)'s frozen rule on whole-tape Watkins masters ([plan](w04-master-recount-plan.md)). Nothing was located, so no clip was cut. The locate step can be repeated. It needs numpy and scipy and was run with Python 3.14.10, numpy 2.5.5 and scipy 1.18.1.
 
-Download the 39 channel files listed in [`w04-master-recount.sha256`](w04-master-recount.sha256) by hand from the [museum catalogue](https://newbedford.emuseum.com/) ([S1818M](../SOURCES.md#s1818m-watkins-master-tapes)). Search the catalogue by recording date (for example `20-Nov-1981` or `2-Apr-1990`); the tape numbers are not indexed. Put each tape's files in `$D/S63M/<tape>/` under the names in the manifest, outside the clone, and do not repost them. Put the [S28V](../SOURCES.md#s28v-caribbean-repertoires) workbook in `$D/S28V/`. From the clone's root:
+**Without the audio.** The detected peaks of the four tapes that hold hits (81032, 90009, 90033, 90040) are in [`w04-master-recount-peaks/`](w04-master-recount-peaks/), one text file per channel, as whole sample positions. They repeat those tapes' calibration, decoy gates and searches exactly. From the clone's root, with the [S28V](../SOURCES.md#s28v-caribbean-repertoires) workbook in `$D/S28V/`:
+
+```bash
+for t in 81032 90009 90033 90040; do
+  python3 -I experiments/w04_master_recount.py --vachon "$D/S28V/rsos211737_si_002.xlsx" \
+    --cases experiments/w04-transfer-cases.csv --peaks experiments/w04-master-recount-peaks \
+    --tapes $t > "$D/w04-$t.txt" &
+done; wait
+```
+
+Each tape takes 4 to 10 minutes with the four side by side. Every line about a tape equals its line in [`w04-master-recount-locate.txt`](w04-master-recount-locate.txt). Cases on other tapes read `NOT IN THIS RUN`. This checks everything after the detector. Checking the detector needs the audio.
+
+**With the audio.** [`w04-master-recount-files.csv`](w04-master-recount-files.csv) gives the museum's file name, media identifier and link for each of the 39 channel files, and the catalogue page of the seven tapes for which we have one. We found no catalogue page for 90033, 90036, 90039 and 90040, only their media identifiers. Open the links by hand in a browser: the site ([S1818M](../SOURCES.md#s1818m-watkins-master-tapes)) does not admit automated downloads. Put each tape's files in `$D/S63M/<tape>/` under the names in [`w04-master-recount.sha256`](w04-master-recount.sha256), outside the clone, and do not repost them. Put the [S28V](../SOURCES.md#s28v-caribbean-repertoires) workbook in `$D/S28V/`. From the clone's root:
 
 ```bash
 echo "71aa89c761d3f69995dafb7bbffcacdb37212b0186289ee23790bb9ee556ac60  experiments/w04-transfer-cases.csv" | sha256sum -c -

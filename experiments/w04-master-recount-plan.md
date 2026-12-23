@@ -133,6 +133,16 @@ The locate run started at 00:04 UTC on 23 December with the script and plan of c
 4. **Counting protocol and decoy pool.** The exact text the counters would receive is now committed as [`w04-master-recount-protocol.md`](w04-master-recount-protocol.md). It is #63's `PROTOCOL.md` (2,606 bytes, SHA-256 `24269e13…5105`) with only the status line changed. The decoy pool also changed from #63's: here it is every S28V coda from a year other than the tape's, where #63 used 1981, 1984 and 2019–2020 for its 1990 tapes.
 5. **Hash check in the script.** `--manifest w04-master-recount.sha256` now stops the script unless each tape folder holds exactly the listed files with the listed SHA-256 values. `--check-only` runs only that check. This was added after the run. The run itself read the same 39 files, checked beforehand with `sha256sum -c`.
 
+### Second dated note, 2026-12-23, after the maintainer's second review
+
+Written after the outcome was known. The rule, the output and the result are unchanged. It answers the [second review](https://github.com/DenisSergeevitch/whales2human/pull/1818#pullrequestreview-6471910506).
+
+1. **Files.** [`w04-master-recount-files.csv`](w04-master-recount-files.csv) lists the media identifier of all 39 files, and the catalogue page where one is known. The detected peaks of 81032, 90009, 90033 and 90040 are in [`w04-master-recount-peaks/`](w04-master-recount-peaks/) as text. The script reads them with `--peaks`, so the four hit searches and their decoys can be rerun without the audio.
+2. **Wording on the result page.** The false-location rate also falls below 5 % at 8 clicks on three tapes, and at 5 clicks on four tapes where most searches are ambiguous. The page now says so.
+3. **Two failures.** The page now separates lack of specificity from the missing fits of 19900339 and 19900686 under reading A, whose cause is unknown.
+4. **How the files were downloaded.** *Inputs* below says "by hand through a browser". More exactly, the owner's agent drove the owner's browser and fetched the files one at a time, on the owner's instruction ([S1818M](../SOURCES.md#s1818m-watkins-master-tapes)).
+5. **One digitisation per tape.** The first dated note chose the highest sample rate. A later test ([#2095](https://github.com/DenisSergeevitch/whales2human/pull/2095)) suggests that S28V was annotated on the 60.6 kHz digitisation, at least for 90033. This run is not repeated with other files.
+
 ## Inputs
 
 Museum master files, downloaded by hand through a browser from the [New Bedford Whaling Museum catalogue](https://newbedford.emuseum.com/) (William A. Watkins Collection of Marine Mammal Sound Recordings and Data, gift of WHOI). Non-commercial use only. They are kept outside the repository. SHA-256 values are in [`w04-master-recount.sha256`](w04-master-recount.sha256).
