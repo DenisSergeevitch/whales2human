@@ -90,3 +90,37 @@ with (here/'id-sourceconflict-links.csv').open('w',newline='') as f:
     w = csv.DictWriter(f, fieldnames=out[0],lineterminator='\n')
     w.writeheader()
     w.writerows(out)
+# Post hoc diagnostic. Never use wearer ID as independent evidence.
+prefix_day = defaultdict(set)
+index = defaultdict(set)
+for i,r in tag.items():
+    prefix_day[r['Tag']].add(day(r))
+    if named(r):
+        index[r['Tag'],r['IDN']].add(i)
+assert all(len(v)==1 for v in prefix_day.values())
+assert all(r['REC'][:6] in prefix_day for r in dialogues)
+for r in out:
+    i = r['codanum']
+    n,u = feat(s[i])
+    matched = [(k,role) for v,k,role in pool[n] if r['day'] in prefix_day[k[0][:6]]
+               and all(abs(a-b)<=.001 for a,b in zip(u,v))]
+    linked = {k for k,role in matched if index[k[0][:6],r['idn']]-{i}}
+    agree = ''
+    if i in tag and len(linked)==1:
+        rec,ts = next(iter(linked))
+        same = abs(ts-float(tag[i]['TsTo']))<=.001
+        agree = 'exact' if same and rec==tag[i]['REC'] else 'prefix' if same and rec[:6]==tag[i]['Tag'] else 'other'
+    r.update(prefix=len({k for k,role in matched}),conditioned=len(linked),check=agree,
+             conditional_role='|'.join(sorted({role for k,role in matched if k in linked})),
+             conditional_rec=next(iter(linked))[0] if len(linked)==1 else '')
+for g in ['control','blank','unlinked']:
+    a = [r for r in out if r['group']==g]
+    print('post',g,'prefix',Counter(min(2,r['prefix']) for r in a),
+          'with ID',Counter(min(2,r['conditioned']) for r in a),
+          'unique',Counter((r['check'],r['conditional_role']) for r in a if r['conditioned']==1))
+print('missing',[(r['codanum'],r['conditional_rec'],r['conditional_role']) for r in out if r['group']=='unlinked'])
+with (here/'id-sourceconflict-tag.csv').open('w',newline='') as f:
+    fields = ['codanum','group','prefix','conditioned','check','conditional_role','conditional_rec']
+    w = csv.DictWriter(f, fieldnames=fields,lineterminator='\n',extrasaction='ignore')
+    w.writeheader()
+    w.writerows(out)

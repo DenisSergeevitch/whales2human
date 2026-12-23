@@ -8,3 +8,7 @@ unlinked 6 any date Counter({1: 4, 2: 2}) same day Counter({1: 5, 2: 1}) agreeme
 missing keys [('6393', '5133', 2, 0, 1), ('6394', '5133', 1, 0, 1), ('6396', '5133', 2, 0, 1), ('6400', '5133', 2, 0, 1), ('6402', '5133', 2, 1, 1), ('7486', '5151', 1, 1, 2)]
 expanded False 13 [('5151', 3), ('5759', 3), ('5979', 2), ('5981', 2), ('5987', 2)]
 expanded True 14 [('5151', 3), ('5759', 3), ('5979', 2), ('5981', 2), ('5987', 2)]
+post control prefix Counter({1: 1029, 2: 228, 0: 6}) with ID Counter({1: 1247, 2: 8, 0: 8}) unique Counter({('exact', '1'): 978, ('prefix', '1'): 238, ('other', '1'): 31})
+post blank prefix Counter({0: 47, 2: 44, 1: 15}) with ID Counter({1: 59, 0: 47}) unique Counter({('exact', '1'): 59})
+post unlinked prefix Counter({1: 5, 2: 1}) with ID Counter({1: 6}) unique Counter({('', '1'): 6})
+missing [('6393', 'sw078b002_12471', '1'), ('6394', 'sw078b002_12471', '1'), ('6396', 'sw078b002_12471', '1'), ('6400', 'sw078b002_13206', '1'), ('6402', 'sw078b002_13206', '1'), ('7486', 'sw090b005_31618', '1')]
