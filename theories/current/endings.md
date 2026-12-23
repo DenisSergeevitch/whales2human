@@ -148,4 +148,29 @@ Check that a decoy points to different peaks: on one four-click series,
 [reversing the intervals](../../experiments/closing-audio-results.md#when-reversal-tests-the-same-peaks)
 picked exactly the same four peaks on each channel.
 
+## Is the slowdown a click nobody marked?
+
+If a faint click goes unmarked, its two gaps fuse into one about twice
+the pace, close to the 100 ms trigger, and the trigger should equal the
+gap before plus the gap after. On the
+[Pacific collection](../../SOURCES.md#s02-pacific-codas), 12 of the 73
+forecasts with one or two clicks left snap back to the earlier pace, but
+none of them has a trigger near that sum (median `T/(B+N)` 0.49 over
+all 90 real forecasts with a click after, 0.95 for omissions planted
+ahead of a real trigger). Removing
+the 56 forecasts whose gaps fit one missed click within the frozen
+tolerance left 113/119 matched against 95.83 expected, 104% of the full
+advantage per case, date bootstrap above zero. That frozen test had
+little room to fail: it removes none of the 53 matched forecasts from
+PALI Galápagos 2013 and SH Ogasawara 2007–08, which carry 17.17 of the
+17.83 excess, and in triggered calls it
+catches 36 of 121 and 1 of 50 planted omissions. Post hoc, dropping
+every trigger at least 1.6 times the gap before removes 264 of 266
+planted single omissions and keeps 1.02 of the advantage. See the
+[result](../../experiments/w01-missed-click-results.md) and
+[plan](../../experiments/w01-missed-click-plan.md). This reads only
+the marked intervals: several missed clicks that also stretch the gap
+before the trigger, clicks that faded after the last mark, and the
+cutting-rule rival remain untested.
+
 [Inputs and credit](../../SOURCES.md) · [Log](../../LOG.md) · [Participation rules](../../AGENTS.md)
