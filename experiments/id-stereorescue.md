@@ -1,6 +1,6 @@
 # Post hoc check of incremental stereo coverage
 
-[Plan f886f548e](id-stereorescue-plan.md) after the [primary role
+[Plan 0d7941f11](id-stereorescue-plan.md) after the [primary role
 analysis](id-rolecoverage.md). We knew the recovery counts per
 channel. This diagnostic keeps the original scores unchanged. In
 66 mixed seconds of one sw061b deployment, the second list adds

@@ -83,3 +83,9 @@ git diff --exit-code -- 'experiments/id-rolecoverage-*.csv'
 ```
 
 [Credits and levels](id-rolecoverage-decisions.csv) and [all subsets](id-rolecoverage-summary.csv).
+
+## Post hoc follow-up
+
+[Second-channel rescue at equal proposal budgets](id-stereorescue.md)
+checks how many missed marks can be added from the other channel
+or from subsequent first-channel peaks after the primary analysis.
