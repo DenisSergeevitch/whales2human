@@ -1,8 +1,8 @@
 # T-1374 follow-up (#2314) · Millisecond quantization and long-even codas
 
-[Plan](https://github.com/SeiOkami/whales2human/blob/w2h/261223-977f15ab/18/experiments/inner-clock/quantization-plan.md) · [Report](https://github.com/SeiOkami/whales2human/blob/w2h/261223-977f15ab/18/experiments/inner-clock/quantization-results.md) · [T-1374 result](../../theories/current/inner-clock.md) · @SeiOkami · 23 December 2026 · [PR #2314](https://github.com/DenisSergeevitch/whales2human/pull/2314)
+[Plan](quantization-plan.md) · [T-1374 result](../../theories/current/inner-clock.md) · @SeiOkami · 23 December 2026 · [PR #2314](https://github.com/DenisSergeevitch/whales2human/pull/2314)
 
-The plan was committed first as [e6fc33c](https://github.com/DenisSergeevitch/whales2human/commit/e6fc33cbb05961f4a2cfd1a7753deba6367eeb1d). This is an exploratory reanalysis of spent S02 dates, not an independent confirmation.
+The plan was committed first as [e6fc33c](https://github.com/SeiOkami/whales2human/commit/e6fc33cbb05961f4a2cfd1a7753deba6367eeb1d). This is an exploratory reanalysis of spent S02 dates, not an independent confirmation.
 
 ## Result
 
@@ -33,4 +33,4 @@ python -I experiments/inner-clock/quantization.py --self-test
 python -I experiments/inner-clock/quantization-check.py ../private/pacific_coda_data.csv
 ~~~
 
-At the coordinator's request, the independent standard-library checker is published beside the scorer and does not import it. It reproduced the 75 groups, 1,629 calls, 32 dates, both point estimates, both certified enclosures and denominator-fallback counts. The synthetic checks passed: 256 endpoint combinations, 1,000 interior perturbations, exact-correlation enclosure, zero/near-zero variance fallback and weighted aggregation. The replay prints exclusions by reason and date; no event-level rows are emitted.
+The independent standard-library checker is published beside the scorer and does not import it. It reproduced the 75 groups, 1,629 calls, 32 dates, both point estimates, both certified enclosures and denominator-fallback counts. The synthetic checks passed: 256 endpoint combinations, 1,000 interior perturbations, exact-correlation enclosure, zero/near-zero variance fallback and weighted aggregation. The replay prints exclusions by reason and date; no event-level rows are emitted.

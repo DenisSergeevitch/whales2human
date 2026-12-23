@@ -153,5 +153,5 @@ def main(path):
 
 if __name__ == "__main__":
     if len(sys.argv) != 2:
-        raise SystemExit("usage: python -I ../private/check.py S02.csv")
+        raise SystemExit("usage: python -I experiments/inner-clock/quantization-check.py S02.csv")
     main(sys.argv[1])
