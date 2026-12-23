@@ -27,15 +27,18 @@ def read_table(path: Path) -> dict[str, np.ndarray]:
         raise ValueError("S429C hash mismatch")
     groups: dict[str, array] = {}
     with path.open("r", encoding="utf-8") as f:
-        header = f.readline().split()
+        header = [part.strip('"') for part in f.readline().split()]
         if not {"sss", "tag"}.issubset(header):
             raise ValueError(f"unexpected header: {header}")
         ti, si = header.index("tag"), header.index("sss")
+        offset = None
         for line_no, line in enumerate(f, 2):
-            part = line.split()
-            if len(part) != len(header):
-                raise ValueError(f"bad row {line_no}")
-            groups.setdefault(part[ti], array("d")).append(float(part[si]))
+            part = [item.strip('"') for item in line.split()]
+            current = len(part) - len(header)
+            if current not in (0, 1) or (offset is not None and current != offset):
+                raise ValueError(f"bad row shape {line_no}")
+            offset = current
+            groups.setdefault(part[ti + current], array("d")).append(float(part[si + current]))
     return {tag: np.sort(np.frombuffer(vals, dtype=np.float64).copy())
             for tag, vals in groups.items()}
 
