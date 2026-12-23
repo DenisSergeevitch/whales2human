@@ -184,3 +184,30 @@ uses it.
 Shared encounters with all of these are the S19A dates above. The
 observation that separates the explanations is a cue gain on held-out
 excursions beyond the movement rival.
+
+## Dated notes before held-out scoring (2026-12-23)
+
+The scorer is `experiments/caller_deep_stay.py`. The development run
+(`--dev`, which reads no held-out outcome) printed the following.
+
+- **2014-04-29 drops out.** All 14 deep wearer codas on sw119a/sw119b
+  are double-credited across the two tags. #1937's rule drops both
+  copies, so 6 development dates remain. I kept the imported rule
+  unchanged. The development set has 214 codas in 24 excursions. The
+  held-out set has 128 codas: the funnel prints 407 eligible and 65
+  excluded (conflict or double credit), and none were censored.
+- **Leave-one-date-out gains** (6 dates):
+
+  | Cue | Mean gain | Dates positive |
+  | --- | ---: | ---: |
+  | fast | +0.00123 | 3/6 |
+  | log_dur | +0.01171 | 4/6 |
+  | nclicks | +0.00566 | 5/6 |
+
+- **Chosen cue: B, ln coda duration.** Frozen standardized
+  coefficients:
+  - rival: intercept +7.194, depth +0.224, vz +0.377, pitch −0.258,
+    hspeed −0.089, log_elapsed −0.500, maxdepth −0.103;
+  - rival+cue: the same columns, then log_dur −0.171.
+
+  A longer deep coda forecasts a shorter stay.
