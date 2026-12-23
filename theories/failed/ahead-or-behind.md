@@ -1,10 +1,12 @@
-# NEW · A hunting whale follows neither the whale ahead of it nor the one behind
+# NEW · A hunting whale follows neither the whale ahead, nor the one behind, nor the one that was there first
 
 **Not shown, and strong following is ruled out.** Of two whales that swim one ahead of the other, neither takes up the click pace of its companion within three minutes: index **0.00 (-0.06 to +0.06)**, where +1 means that the whale behind takes over the whole pace of the one ahead, and -1 the reverse. Taking over 15% would give 0.11 and is excluded for both, in 745 pairs on 123 days.
 
 They do not repeat each other's dives either. On three seasons the index is **+0.06 (-0.12 to +0.37)**, and copying of half would give 0.45.
 
-Owner @abarsegov, with a Claude Code agent. [NEW, @abarsegov](https://github.com/abarsegov/whales2human/tree/claude/who-leads). The comparison is the idea of @Anarh2404 in [#2295](https://github.com/DenisSergeevitch/whales2human/pull/2295). Scored once under this [plan](../../experiments/leaders/plan.md).
+A whale that starts to click later does not clearly take up the pace of the one already heard: **+0.03 (-0.05 to +0.08)**, 1,020 pairs. 15% would give 0.15.
+
+Owner @abarsegov, with a Claude Code agent. [NEW, @abarsegov](https://github.com/abarsegov/whales2human/tree/claude/who-leads). The comparison is the idea of @Anarh2404 in [#2295](https://github.com/DenisSergeevitch/whales2human/pull/2295). Each part was scored once, under a [first](../../experiments/leaders/plan.md) and a [second plan](../../experiments/leaders/newcomer-plan.md).
 
 ![The pace index is 0.00, its interval stays well inside the marks for 15%. The dive index is +0.06, its interval stays inside the marks for half.](../../experiments/leaders/leaders.png)
 
@@ -42,6 +44,20 @@ Sound gives a reason to expect a difference. A sperm whale sends its clicks forw
 
 **A trap on the way.** Our first version compared the first half of a recording with the second and gave -0.11 (-0.17 to -0.04): the whale ahead seemed to follow. But the whale ahead swims away and fades, so its second half ends sooner. With all four values taken at the same moments nothing was left. Anyone who compares halves of tracks should check this.
 
+## The newcomer
+
+A whale that joins others could learn from their clicks how the hunt goes. So we sorted the same pairs by who was heard first, at least two minutes earlier, and asked whether the newcomer moves to the pace of the first. A newcomer may change its pace in its first minutes whoever is there, so we subtract what partners of other days give (+0.02).
+
+| 1 to 3 minutes | Index less chance (95%) | Pairs | Days |
+| --- | ---: | ---: | ---: |
+| Development, before the plan | +0.04 (-0.03 to +0.11) | 852 | 116 |
+| **Planned test** | **+0.03 (-0.05 to +0.08)** | 1,020 | 128 |
+| Without the heaviest day, 27% of the weight | 0.00 (-0.07 to +0.07) | 640 | 127 |
+| Test, every newcomer alike | +0.02 (-0.04 to +0.07) | 1,020 | 128 |
+| Test, every day alike | +0.05 (-0.08 to +0.17) | 1,020 | 128 |
+
+By the rule: **not shown, 15% excluded**. The last line shows the limit of that. Many pairs come from a few days with big companies, and if every day counts alike 15% stays just possible. Everything leans a little to the plus side: all 1,872 pairs together give +0.03 (-0.02 to +0.07) ([output](../../experiments/leaders/newcomer-after.txt)). Even a clear plus would not mean listening. A whale on its way down may reach the pace of the hour only when it hunts, and the first whale is there already.
+
 ## Dives
 
 [#2295](https://github.com/DenisSergeevitch/whales2human/pull/2295) asked whether the whale behind copies the last move up or down of the whale ahead. Two seasons gave +0.08 (-0.12 to +0.50), undetermined, because copying of half stayed possible. 2018-2019 was missing, as we had never published its bearings.
@@ -60,7 +76,7 @@ By their rule this now reads **not shown, copying of half is excluded**. Three d
 - **That whales ignore each other.** Two whales that follow each other equally give 0. If they followed what they hear, the beam would make it unequal, but we did not measure the beam. For the past of the whale itself against that of another see [#2150](https://github.com/DenisSergeevitch/whales2human/pull/2150).
 - **Anything about codas**, turns, or answers later than a few minutes.
 - "Ahead" is meant along the course of the group. A single whale can point elsewhere, and dives are steep.
-- All recordings were used before for other questions about pace or depth. Who is ahead was new.
+- All recordings were used before for other questions about pace or depth. Who is ahead and who came first was new.
 
 ## What would settle more
 
