@@ -26814,6 +26814,7 @@ python3 inner.py inner-tracks.csv.gz inner-pace.csv
 python3 inner.py course-tracks.csv.gz course-pace.csv
 python3 inner_after.py course-tracks.csv.gz course-pace.csv
 python3 inner_tide.py inner-tracks.csv.gz
+python3 inner_days.py inner-tracks.csv.gz
 cd ../tide
 E="../aeon/sides-tracks.csv.gz ../aeon/tracks.csv.gz ../aeon/last-tracks.csv.gz"
 G="../aeon/inner-tracks.csv.gz ../aeon/course-tracks.csv.gz"
@@ -26826,7 +26827,7 @@ python3 inside.py $G $E
 python3 phases.py phases.png $E --gulf $G
 ```
 
-The first two commands are the planned tests of the course. Expect **+0.37 (0.24 to 0.56)** ([output](aeon/inner.txt)), then +0.16 from 22 pairs on two days, **no verdict** ([output](aeon/course.txt)). `carried.py score tides.json` is the planned test of the tide. Expect whales **0.8 hours before the model (0.1 to 1.4)** and p 0.0000 for the smaller tides ([output](tide/score.txt), [planted](tide/plant.txt)). For all eight recorders inside the Gulf give `inner.py` both pairs of tables ([output](aeon/course-all.txt)). Other outputs: [checks](aeon/course-after.txt), [planted tides inside](aeon/inner-tide.txt), second model [in the middle](tide/score-necofs.txt) and [near the floor](tide/score-necofs-bottom.txt), [strength and likeness without the tide](tide/reads.txt), [each recorder](tide/inside.txt), [days apart](tide/phases.txt).
+The first two commands are the planned tests of the course. Expect **+0.37 (0.24 to 0.56)** ([output](aeon/inner.txt)), then +0.16 from 22 pairs on two days, **no verdict** ([output](aeon/course.txt)). `inner_days.py` compares with whales of the same day in other recordings, expect a mean of +0.206 and p .023 ([output](aeon/inner-days.txt)). The whales of other days in the planned test are drawn from all five recorders together. Drawn within each recorder, none of 2,000 draws comes as high either, as @siriusfreak found. `carried.py score tides.json` is the planned test of the tide. Expect whales **0.8 hours before the model (0.1 to 1.4)** and p 0.0000, none of 2,000 draws or p .0005, for the smaller tides ([output](tide/score.txt), [planted](tide/plant.txt)). For all eight recorders inside the Gulf give `inner.py` both pairs of tables ([output](aeon/course-all.txt)). Other outputs: [checks](aeon/course-after.txt), [planted tides inside](aeon/inner-tide.txt), second model [in the middle](tide/score-necofs.txt) and [near the floor](tide/score-necofs-bottom.txt), [strength and likeness without the tide](tide/reads.txt), [each recorder](tide/inside.txt), [days apart](tide/phases.txt).
 
 **From the audio**: as for [click pace in the Gulf](#click-pace-in-the-gulf-of-maine), with `aeon4/aeon_aeon4_amar679`, `aeon3/aeon_aeon3_amar509` and `aeon3-geb/aeon_aeon3-geb_amar501`, the last with `flat.py track`. **The currents**, some 2 GB read and not kept, with h5py: `python3 water.py read series.npz`, `python3 water.py fit series.npz tides.json`, `python3 depths.py series.npz`, `python3 second_model.py read necofs.npz` and `python3 second_model.py fit necofs.npz tides.json`. No step needs a manual decision.
 
