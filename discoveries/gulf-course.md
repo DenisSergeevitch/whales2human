@@ -1,4 +1,4 @@
-# NEW · Whales inside the Gulf of Maine share a course, and the tide is not why
+# T-2233 · Whales inside the Gulf of Maine share a course, and the tide is not why
 
 Sperm whales that hunt at the same time [tend to swim the same way](shared-course.md) at Blake Escarpment, off Florida. If the water carries them all, no whale need know of another.
 
