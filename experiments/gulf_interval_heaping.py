@@ -1,5 +1,5 @@
 import csv, math, random, statistics
-from collections import defaultdict, Counter
+from collections import defaultdict
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 
@@ -46,6 +46,29 @@ def match():
 
 def q(r): return sum(abs(x-round(x))<1e-9 for x in r['gaps'])/len(r['gaps'])
 
+
+def review_counts(rows, pairs, used):
+    """Describe the exported gaps without changing the frozen paired comparison."""
+    for scope, records in (("all_eligible", rows),
+                           ("unmatched_only", [r for r in rows if r["card"] not in used])):
+        for vote, label in ((0, "rejected"), (2, "positive")):
+            selected = [row for row in records if row["vote"] == vote]
+            gaps = [gap for row in selected for gap in row["gaps"]]
+            whole = sum(gap.is_integer() for gap in gaps)
+            print(f"{scope} {label} calls={len(selected)} whole_ms={whole}/{len(gaps)}")
+
+    short_codas = [row for row in load("gulf-codas.csv")
+                   if row["kind"] == "coda" and int(row["clicks"]) in (4, 5)]
+    gaps = [float(gap) for row in short_codas for gap in row["gaps_ms"].split()]
+    whole = sum(gap.is_integer() for gap in gaps)
+    print(f"all_four_five_click_codas calls={len(short_codas)} whole_ms={whole}/{len(gaps)}")
+    for pair in pairs:
+        for row in pair:
+            integers = [f"{gap:.1f}" for gap in row["gaps"] if gap.is_integer()]
+            if integers:
+                print(f"matched_whole_ms card={row['card']} gaps_ms=" + ",".join(integers))
+
+
 def main():
     rows,pairs=match(); print('eligible',len(rows),'positive',sum(r['vote']==2 for r in rows),'rejected',sum(r['vote']==0 for r in rows),'pairs',len(pairs))
     if not pairs: print('under-supported'); return
@@ -61,12 +84,15 @@ def main():
     boot.sort(); ci=(boot[249],boot[9749])
     print(f'Q positive={statistics.mean(q(b) for a,b in pairs):.6f} rejected={statistics.mean(q(a) for a,b in pairs):.6f} difference={mean:.6f} CI95={ci[0]:.6f},{ci[1]:.6f}')
     print('dates',len(dates),'hours',len(hrs),'encounters',len(enc),'date diffs',','.join(f'{k}:{statistics.mean(v):+.4f}/{len(v)}' for k,v in sorted(dates.items())))
+    for hour, values in sorted(hrs.items()):
+        print(f"hour {hour} pairs={len(values)} difference={statistics.mean(values):+.6f}")
     top=max(hrs,key=lambda k:len(hrs[k])); left=[d for (a,b),d in zip(pairs,dif) if a['hour']!=top]
     print('largest_hour',top,len(hrs[top]),'leaveout',statistics.mean(left) if left else float('nan'))
     used={r['card'] for p in pairs for r in p}
     print('unmatched',len(rows)-2*len(pairs),','.join(r['card'] for r in rows if r['card'] not in used))
     print('pairs (rejected positive d)')
     for (a,b),d in zip(pairs,dif): print(a['card'],b['card'],a['hour'],f'{q(a):.3f}',f'{q(b):.3f}',f'{d:+.3f}')
+    review_counts(rows, pairs, used)
     if len(pairs)<15 or len(hrs)<5 or len(dates)<3: print('VERDICT under-supported')
     elif ci[0]>0 and mean>=.10: print('VERDICT candidate coarse heaping signature supported in selected calls')
     elif ci[1]<=0: print('VERDICT predicted signature not observed')

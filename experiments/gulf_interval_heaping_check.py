@@ -1,4 +1,5 @@
 import csv, math, random, statistics
+from decimal import Decimal
 from pathlib import Path
 from collections import defaultdict
 ROOT=Path(__file__).resolve().parent
@@ -19,9 +20,10 @@ for c in cards:
     if k not in bykey: raise SystemExit('missing card key '+str(k))
     r=bykey[k]
     if r['kind']!='coda': continue
-    gaps=tuple(map(float,r['gaps_ms'].split()))
+    tokens = r['gaps_ms'].split()
+    gaps=tuple(map(float,tokens))
     motif=(len(gaps)==3 and 36<=gaps[0]<=65 and 215<=gaps[1]<=300 and 170<=gaps[2]<=290)
-    eligible.append({'id':c['card'],'v':int(c['yes']),'h':c['hour'],'e':encounter[c['hour']], 'n':int(c['clicks']), 'lev':float(r['level_db']), 'm':motif,'g':gaps})
+    eligible.append({'id':c['card'],'v':int(c['yes']),'h':c['hour'],'e':encounter[c['hour']], 'n':int(c['clicks']), 'lev':float(r['level_db']), 'm':motif,'g':gaps,'tokens':tokens})
 strata=defaultdict(lambda:{0:[],2:[]})
 for r in eligible:strata[(r['h'],r['n'],int(r['lev']//3),r['m'])][r['v']].append(r)
 pairs=[]
@@ -51,3 +53,46 @@ print('largest-hour omitted',statistics.mean(d for a,b in pairs if a['h']!=max(b
 used={r['id'] for p in pairs for r in p}
 print('unmatched',len(eligible)-2*len(pairs),','.join(r['id'] for r in eligible if r['id'] not in used))
 for a,b in pairs: print('pair',a['id'],b['id'],a['h'],f'{score(a)-score(b):+.6f}')
+
+for key, groups in (("hour", byhour), ("date", bydate)):
+    for group, differences in sorted(groups.items()):
+        print(f"{key} {group} pairs={len(differences)} difference={statistics.mean(differences):+.6f}")
+
+
+def integer_milliseconds(token):
+    value = Decimal(token)
+    return value == value.to_integral_value()
+
+
+counts = defaultdict(lambda: [0, 0, 0])
+for row in eligible:
+    integer = sum(integer_milliseconds(token) for token in row["tokens"])
+    scopes = ["all_eligible"]
+    if row["id"] not in used:
+        scopes.append("unmatched_only")
+    for scope in scopes:
+        total = counts[scope, row["v"]]
+        total[0] += 1
+        total[1] += integer
+        total[2] += len(row["tokens"])
+for scope in ("all_eligible", "unmatched_only"):
+    for vote, label in ((0, "rejected"), (2, "positive")):
+        calls, whole, gaps = counts[scope, vote]
+        print(f"{scope} {label} calls={calls} whole_ms={whole}/{gaps}")
+
+short = 0
+whole = 0
+gaps = 0
+for row in sound:
+    if row["kind"] != "coda" or row["clicks"] not in ("4", "5"):
+        continue
+    short += 1
+    for token in row["gaps_ms"].split():
+        whole += integer_milliseconds(token)
+        gaps += 1
+print(f"all_four_five_click_codas calls={short} whole_ms={whole}/{gaps}")
+for pair in pairs:
+    for row in pair:
+        matches = [token for token in row["tokens"] if integer_milliseconds(token)]
+        if matches:
+            print(f"matched_whole_ms card={row['id']} gaps_ms=" + ",".join(matches))
