@@ -87,7 +87,7 @@ Made after the score ([output](../experiments/forecast/depth.txt), [more](../exp
 
 - **That whales do not listen.** Only the last minutes were used, for four behaviours of whales that hunt. A reaction within seconds, a rare one, or one to a certain kind of sound would not show.
 - **Why they are alike in depth.** One layer of food would do it, and we saw no contact.
-- **A second place for the depth.** Nearly all of it comes from Blake Escarpment, off Florida. The pace comes from many places.
+- **A second place for the depth.** Nearly all of it comes from Blake Escarpment, off Florida. The pace comes from many places. Tags point the same way without this measure: four whales of one group in the Gulf of California [hunted nearer in depth in the same dive](../theories/current/same-depth-again.md) than in dives beside it (@Danikanik), and pairs taken as companions [drifted in depth together](../theories/current/shared-layer.md), undecided against whales apart (@katymyk).
 - **Independent proof.** The depth line uses the whole track to smooth the distance, so the own past may look a little too good.
 
 **What would refute it:** a forecast, fixed in advance, that takes away more than a twentieth of the error in a hunting whale's next minutes with the help of another whale's clicks, beside its own last two minutes with its speed.
