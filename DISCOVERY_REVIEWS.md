@@ -3038,6 +3038,7 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 in [#1163](https://github.com/DenisSergeevitch/whales2human/pull/1163). No discovery changed. The [calf roll update](theories/failed/calf-bank.md) increased error in one reused encounter and was sensitive to timing.*
 
+*Reviewed 2026-12-22 in [#1652](https://github.com/DenisSergeevitch/whales2human/pull/1652). No discovery changed and the progress bar is unchanged. [Two kinds of coda in turn on a 1975 tape](theories/current/coda-click-kinds.md) describes one encounter in public Watkins cuts. The pattern was seen before it was counted, and one channel cannot show how many whales called.*
 2026-12-22 · @SeiOkami · [#1722](https://github.com/DenisSergeevitch/whales2human/pull/1722) · No discovery changed. [Distant openings](experiments/far-groups-opening.md) found no stable resemblance excess across legs of one spent encounter.
 
 *Reviewed 2026-12-22 in [#1650](https://github.com/DenisSergeevitch/whales2human/pull/1650). No discovery changed. Five-click and six-click codas of one Pacific encounter [share a rhythm beyond their clan](theories/current/count-rhythm.md) (+.62 over 62 encounters). This does not show that click count and rhythm depend on each other. A link beyond place is not shown, nor one among codas with nearly even earlier gaps. The rows were reused and name no whales, so this stays an exploratory result about how codas are built.*
