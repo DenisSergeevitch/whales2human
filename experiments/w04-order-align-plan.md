@@ -1,0 +1,53 @@
+# Plan · Can coda order place the W04 hits on the master tapes?
+
+Owner @vsem-azamat · agent: Claude (Opus 5.6) in Claude Code · written 2026-12-23, committed before any event time was read and before the method was run on a real tape · branch `w04-order-align` · **exploratory**
+
+## Why
+
+[#1818](https://github.com/DenisSergeevitch/whales2human/pull/1818) could not place any of #28's seven W04 hits on the museum's Watkins masters ([result](../theories/current/w04-recount.md#on-the-museums-master-tapes)). On a half-hour tape a click pattern fits by chance too often. S28V has no time column, but its coda numbers may follow tape time. If they do, the neighbours of a coda narrow the search from half an hour to the gap between them.
+
+**Question.** On each tape, do codas with higher S28V numbers start later? If so, does the window between located neighbours hold exactly one fit of a case, where foreign codas rarely fit?
+
+**What this cannot do.** The masters hold 4 of the 7 hits, and [#63](https://github.com/DenisSergeevitch/whales2human/pull/63)'s guard needs 5. No outcome here gives a verdict on [#28](https://github.com/DenisSergeevitch/whales2human/pull/28) or moves W04. These are recordings already used.
+
+## Data
+
+- [S28V](../SOURCES.md#s28v-caribbean-repertoires) workbook, sheet `FULL`: coda number, tape, year, click count, intervals.
+- Detected peaks of the 39 [S1818M](../SOURCES.md#s1818m-watkins-master-tapes) channel files of 11 tapes, from #1818's detector, unchanged. Those of 81032, 90009, 90033 and 90040 are in [`w04-master-recount-peaks/`](w04-master-recount-peaks/).
+- #28's case table, SHA-256 `71aa89c7…ac60`.
+
+## Rules
+
+**Event.** As in #1818: a chain of detected peaks that reproduces every annotated gap within 3 ms. Fits on several channels within 0.1 s are one event, and the view with the smallest maximum error `e` counts.
+
+**Ordinary codas.** S28V codas of the tape with at least 4 clicks that are not a case, an unmatched sharp case or a peer of #28. Only these build the chain and choose the scale. Cases and peers play no part in either.
+
+**Weight of an event.** A coda with `n` clicks has `w = −ln(λ × (max(e, 0.3 ms) / 3 ms)^(n−1))`, capped at ln 1000. `λ` is the larger of two numbers: the mean number of events per foreign coda with the same click count on this tape (100 random codas from other years, 9–12 clicks pooled, at scale 1, at least 0.01), and the coda's own number of events minus one. Events with `w ≤ 0` are dropped.
+
+**Chain.** The heaviest set of events, at most one per coda, in which start times strictly increase with coda number.
+
+**Scale.** One factor per tape multiplies all annotated gaps: 0.900 to 1.120 in steps of 0.005. The scale with the heaviest chain is used. Ties go to the scale nearest 1.
+
+**Order test.** The coda numbers of the tape's ordinary codas are shuffled 199 times. Each shuffle takes its own best scale. `p = (1 + shuffles that reach the observed score) / 200`. **A tape is ordered if p ≤ 0.01.** On a tape that is not ordered, nothing is placed.
+
+**Window.** Anchors are chain events with `w ≥ 3`. The window of a case runs from the latest anchor with a lower number to the earliest anchor with a higher number. The tape's start or end replaces a missing anchor.
+
+**Placed.** A case or peer is placed if exactly one event at the tape's scale starts inside its window, and fewer than 5 % of 300 foreign codas with the same click count have **any** event there. #63's gate counts foreign codas with exactly one event. This gate is stricter, because a crowded window gives several events and would pass the old one ([review of #1818](https://github.com/DenisSergeevitch/whales2human/pull/1818)).
+
+**Check on ordinary codas.** On each ordered tape, ordinary codas with at least 5 clicks that are not anchors are searched in their own windows. The output gives the share with a fit beside the share of 40 foreign codas per window. If the two are close, the windows are not informative.
+
+Random draws use `random.Random(1)` for the order test and `random.Random(2)` for the windows. The method is [`w04_order_align.py`](w04_order_align.py). `--selftest` runs it on simulated tapes: codas in order at scale 1.05, the same with shuffled numbers, and codas that are not on the tape.
+
+## Outcomes, fixed now
+
+- **No tape is ordered:** order cannot place the hits. The route is closed, and only times from the annotators can help.
+- **Tapes are ordered but no hit is placed:** reported per hit with its window and the reason.
+- **At least one hit is placed:** #1818's blind count runs on the placed codas with its [protocol](w04-master-recount-protocol.md), clip rule and two independent counters. A dated note first lists which ordinary codas serve as controls. The result is per hit and descriptive.
+
+**Strongest rival.** Codas come in bouts, and a regular pattern fits many places inside a click train. A chain could then grow through dense stretches without a single true match. The shuffles keep every pattern and every event and break only the order, so that chain is as heavy under shuffling.
+
+## Already examined
+
+- Everything in #63 and #1818, including the located, ambiguous and no-fit status of every case and peer. No event time was printed or read there.
+- The sequence of click counts by coda number on all 11 tapes. On 81031 the seven-click codas are consecutive, which suggested this test.
+- Fits at scale 1 on the four tapes with hits, own codas against 300 foreign codas with at least 7 clicks: on 81032 all 7 own codas of at least 7 clicks fit, against 1–10 % of foreign ones. On 90033 the last three codas by number (19900684, 19900685 and hit 19900686) have no fit.
