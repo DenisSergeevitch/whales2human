@@ -19,9 +19,9 @@ Every research PR currently appends to `DISCOVERY_REVIEWS.md`, `LOG.md`, `SOURCE
    - Classifies conflicts into `shared_ledgers` vs `research_files`.
    - With `--prior-head <sha>`, compares only the **branch's own non-ledger files** since each commit's merge-base with `<base>` (`git merge-base <base> <prior_head>` vs `git merge-base <base> <head>`), so unrelated files merged into `main` never trigger false alarms while any edit to the branch's own analysis files is caught as `RECONCILIATION DRIFT`.
 3. **Read-only PR hygiene audit (`audit --pr <N> [--base main]`):**
-   - Usable immediately on the current workflow. Verifies that PR `#<N>` has exactly one entry in `DISCOVERY_REVIEWS.md`, one 8-column row in `LOG.md` `## Contributions`, and one 4-column row in `SOURCES.md` `## Use log` (before `## Which recordings overlap`).
-   - Also walks up each matched row's contiguous pipe block in `LOG.md`, `SOURCES.md`, and (with `--base`) `theories/failed/README.md` to confirm it belongs to a valid GFM table starting with an expected-width header and `---` separator row (catching blank-line-detached rows).
-   - With `--base <ref>`, also checks `theories/failed/README.md` (3 columns if modified) and verifies every relative local Markdown link in non-ledger `.md` files changed by the branch.
+   - Usable immediately on the current workflow. Verifies that PR `#<N>` has exactly one entry in `DISCOVERY_REVIEWS.md`, one 8-column row in `LOG.md` `## Contributions`, and one 4-column row in `SOURCES.md` `## Use log` (before `## Which recordings overlap`), plus 4-column validity for any `LOG.md` `## Open tracks` row matching the PR.
+   - Also walks up each matched row's contiguous pipe block in `LOG.md`, `SOURCES.md`, and (with `--base`) `theories/failed/README.md` (3 columns), `theories/current/README.md` (2 columns), and `discoveries/README.md` (4 columns) to confirm it belongs to a valid GFM table starting with an expected-width header and `---` separator row (catching blank-line-detached rows).
+   - With `--base <ref>`, also verifies every relative local Markdown link in non-ledger `.md` files changed by the branch.
 
 ## Who runs `build` and when (and current status)
 

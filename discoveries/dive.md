@@ -68,9 +68,17 @@ The two trips the sound won against the 0.9 m/s movement rule had descent speeds
 
 The [record-end check](dive-right-edge.md) found no additional annotated wearer forecasts after dropping the fixed 1,205-second follow-up gate on the development tags.
 
+An exploratory check [at every deep coda](../theories/failed/w02-every-coda.md), not just the first per excursion, found no gain from the opening, fitted on the development dates, over a movement model on the later dates (200 codas, 20 excursions, −0.026 nats, interval −0.077 to +0.014). It is exploratory because #876's return times had already fixed most of those outcomes. The sign of earlier vertical speed separated all of them: every away coda was made while sinking and every return while rising (counted post hoc).
+
 ## How we read the tag
 
 - Use the development dates and usable tag-wearer assignments with at least five clicks. Exclude ambiguous duplicate assignments and conflicting click times. An excursion runs between sustained visits to the shallow band. Require at least 20 minutes plus five seconds of future coverage.
+- **Which calls are left out, spelled out later.** The line above does not say how. The [plan of #876](../experiments/w02-later-plan.md#amendments-before-scoring-the-later-dates-fixed-on-development-tags-only) worked the rules out from the published list:
+  - A call credited to the tag wearer on two tags of one date is left out on both. If the other tag credits its copy to another whale, the call stays. The copies have the same number of clicks, their first four gaps agree within 3 ms, and their times agree within 2 s once the offset between the two tag clocks is removed.
+  - A call is left out if one of its clicks lies within 1 ms of a click in another row of the same tag.
+  - The next eligible call of the same excursion then takes its place.
+
+  These rules return 45 excursions with 19 of 20 and 2 of 25 away, sound right on 42 and movement on 43. One excursion, at the start of sw085a, begins at row 1550 instead of the published 1553, with the same opening and outcome. The reason is not known. Without the rules, a [rebuild from the text](../experiments/from-words/README.md) found 51 excursions.
 - Use the trailing median of five 10 Hz pressure samples. Estimate descent speed from the change between six seconds and one second before the first click. Pressure increases with depth.
 - The [event manifest](../experiments/dive-events.csv) fixes the 45 selected calls. Row numbers include the header as row one. The [replay](../experiments/README.md#dive-forecasts) reconstructs all three decisions on these rows. It leaves the original call selection fixed.
 
