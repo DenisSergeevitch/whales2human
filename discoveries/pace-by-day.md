@@ -1,4 +1,4 @@
-# NEW · Hunting whales click faster by day in two regions, and that is not why whales of one hour click alike
+# T-2273 · Hunting whales click faster by day in two regions, and that is not why whales of one hour click alike
 
 **At the entrance of the Gulf of Maine sperm whales leave 9% less time between clicks by day than in the evening** (4 to 13%). This held in a frozen test on two years, 1,876 whales. Off Virginia to Florida it is 4% (2 to 6%), 5,003 whales, also a frozen test. Inside the Gulf of Maine and in the Pacific it is not confirmed.
 
@@ -55,7 +55,7 @@ Made after the score, 95% intervals ([output](../experiments/daylight/after.txt)
 
 At Blake Escarpment, yes, by **106 m** (62 to 148), 874 whales. That was explored, not tested. Deeper whales click faster, 2.5% for 100 m. With the depth taken out the pace still differs by 4% (0 to 8) in place of 6.5%.
 
-A [second frozen test](../experiments/daylight/depth-plan.md) at the two other places with depths, Savannah Deep and Wilmington, gave +2 m (-93 to +50) and is **not confirmed**. Only 29 whales were heard there by day. With the [range corrected](https://github.com/abarsegov/whales2human/tree/claude/range-fix) it is +8 m (-80 to +50) ([output](../experiments/daylight/range-fix/depth-test.txt)).
+A [second frozen test](../experiments/daylight/depth-plan.md) at the two other places with depths, Savannah Deep and Wilmington, gave +2 m (-93 to +50) and is **not confirmed**. Only 29 whales were heard there by day. With the [range corrected](https://github.com/DenisSergeevitch/whales2human/pull/2272) it is +8 m (-80 to +50) ([output](../experiments/daylight/range-fix/depth-test.txt)).
 
 ## What it does not show
 
