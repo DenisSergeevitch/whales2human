@@ -1,4 +1,4 @@
-# Without photos no radius yields even one safe singleton in the 128+ sample
+# Without photos no radius yields a correct singleton without an error in the 128+ sample
 
 [Plan](id-sourcefrontier-plan.md) · [Bounds and date omissions](id-sourcefrontier-summary.csv) · [Distances](id-sourcefrontier-distances.csv) · [Blocking rivals](id-sourcefrontier-blockers.csv)
 
@@ -29,10 +29,10 @@ The photo intersection is offline, censored by field effort. These bounds descri
 
 ## Replay
 
-Python 3.11 and openpyxl 3.1.5. Use sourceverify inputs D and the two cited frozen tables. The analysis reconstructs first, capped and second medians from stored decimal shifts, checks the fixed-radius counts and writes bounds. A second implementation independently sweeps the sorted distances to check all three ceilings on 192 rows.
+Python 3.11 and openpyxl 3.1.5. Use [sourceverify](id-sourceverify.md) inputs in ../inputs and the two cited frozen tables. The analysis reconstructs first, capped and second medians from stored decimal shifts, checks the fixed-radius counts and writes bounds. A second implementation independently sweeps the sorted distances to check all three ceilings on 192 rows.
 
 ```
-python -IB experiments/id_sourcefrontier.py D ../research-id-sourceledger/experiments/id-sourceledger-sessions.csv ../research-id-sourcebalance/experiments/id-sourcebalance-sessions.csv
+python -IB experiments/id_sourcefrontier.py ../inputs experiments/id-sourceledger-sessions.csv experiments/id-sourcebalance-sessions.csv
 python3 -IB experiments/id_sourcefrontier_check.py
 git diff --exit-code -- 'experiments/id-sourcefrontier-*.csv'
 ```

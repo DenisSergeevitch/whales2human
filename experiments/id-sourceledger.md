@@ -32,6 +32,8 @@ The repeated labels cover 576 events on 12 deployments over ten dates. Seven lat
 
 [Balancing codas](id-sourcebalance.md) preserved every first-batch list, including mistakes. A second disjoint batch lost one of four supported labels on the original screen.
 
+[All common radii](id-sourcefrontier.md) fail to give even one correct singleton without at least one wrong singleton on the 128+ acoustic-only panel. This holds for both disjoint batches and survives [small perturbations](id-sourceprecision.md) to all distances. These are sample bounds on four returns involving three IDs.
+
 ## Replay
 
 Python 3.11 and openpyxl 3.1.5. Under ../inputs supply S19A/retagged.csv, both S58B tables, S01/DominicaCodas.csv and independentset/photo.xlsx as in #2129. All hashes checked. Only derived counts and session indices are saved.

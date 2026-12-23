@@ -135,4 +135,3 @@ for cutoff in [128,16]:
                             blocks_single=int(rival['first']==k and rival['hi']>=r['hi'] and true<r['hi'])))
 write('summary',stats)
 write('blockers',blocks)
-
