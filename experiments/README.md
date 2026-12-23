@@ -42227,6 +42227,17 @@ git diff --exit-code $E/shares.csv
 
 Expect 23 of 305 calls listed above 2 m and 777 of 840 at 2 to 200 m, then 45 dives. Each program takes seconds. Both compare every input with [inputs.sha256](listing-share/inputs.sha256) first and stop, writing nothing, if a file is missing or differs.
 
+## T-2009 · Type-specific coda rate by depth
+
+[Result](s46-depth-rate.md) · [Frozen plan](s46-depth-rate-plan.md). The exploratory S19A/S06 comparison reports listed focal `1+1+3` codas per supported tag-on second at 0–2 m and 2–200 m. It needs the pinned S19A retag table and the 22 S06 v2 files named in the plan, outside the checkout; T-1632 `deployments.csv` and local manifests are checked in place. No source rows or traces are published.
+
+```sh
+python -I experiments/s46_depth_rate.py --s19a "$DATA/retag.csv" --s06-dir "$DATA/S06" --details
+python -I ../private/check.py
+```
+
+Expected: 21 tag-dates / 13 dates / 10 encounters; `52/121277 s` at 0–2 m and `713/104162 s` at 2–200 m; pooled listed rate ratio `15.9645`; equal-encounter difference `+30.7491 codas/hour`, 95% interval `[-8.2399, +69.7381]`. Listing sensitivity is inconclusive because the #1992 surface exchange-share lower bound is zero and exchange shares are not per-coda detection probabilities.
+
 ## Last minute
 
 [Result](../theories/failed/last-minute.md) · [Plan](last-minute/plan.md) · [Expected output](last-minute/output.txt).
