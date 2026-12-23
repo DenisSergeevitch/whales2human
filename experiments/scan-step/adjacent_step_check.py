@@ -63,7 +63,10 @@ def calc(clpath, folder):
         ti=names.index('sss'); ki=names.index('tag')
         for line in f:
             z=line.split()
-            if len(z)>max(ti,ki): tags.setdefault(z[ki].strip('"'),[]).append(float(z[ti].strip('"')))
+            # Data lines have an unlabelled leading ordinal not present in header.
+            offset=len(z)-len(names)
+            if offset in (0,1) and len(z)>max(ti+offset,ki+offset):
+                tags.setdefault(z[ki+offset].strip('"'),[]).append(float(z[ti+offset].strip('"')))
     files={p.name:p for p in Path(folder).glob('*.mat')}
     extras={"sw14_106bprh10.mat","sw14_114bprh10.mat","sw14_119bprh10.mat","sw16_134aprh13.mat"}
     if set(files)!=(set(PIN)|extras): raise SystemExit('bad roster')

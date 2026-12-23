@@ -44,10 +44,12 @@ def read_clicks(path):
         ti, ki = header.index("sss"), header.index("tag")
         for line in f:
             cells = line.split()
-            if len(cells) <= max(ti, ki):
+            # clall.txt data rows carry a leading ordinal absent from its header.
+            offset = len(cells) - len(header)
+            if offset not in (0, 1) or len(cells) <= max(ti + offset, ki + offset):
                 continue
-            tag = cells[ki].strip('"')
-            result.setdefault(tag, []).append(float(cells[ti].strip('"')))
+            tag = cells[ki + offset].strip('"')
+            result.setdefault(tag, []).append(float(cells[ti + offset].strip('"')))
     return {k: np.sort(np.asarray(v, float)) for k, v in result.items()}
 
 
