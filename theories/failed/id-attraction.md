@@ -34,3 +34,5 @@ A decisive follow-up needs same-call candidate comparisons with independently ad
 ## Correction after first score (2026-12-23)
 
 The first scorer counted individual training comparisons as class cells when computing the class-balance weights. T-1754 instead counts distinct unordered label-pair cells per same/different class. The plan had specified equal class and equal label-pair-cell weights; the implementation did not follow it. The initial 0/206 equal-gallery result and its derived wording are superseded. The corrected scorer uses the T-1754 cell-count rule; the independent Newton refit verifies full-gallery historical scores and corrected balanced scores. The revised result above is the one to review.
+
+The committed scores use one numerical thread (set OPENBLAS_NUM_THREADS, MKL_NUM_THREADS and OMP_NUM_THREADS to 1 before replay). A different reduction order changed the last digits for 28 of 307 rows on replay, with all threshold decisions unchanged. The independent fit compares scores with a numerical tolerance.
