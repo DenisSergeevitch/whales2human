@@ -1,0 +1,11 @@
+channel 1 omit 0 recovered 48 residual 19
+channel 1 omit 1 recovered 65 residual 16
+channel 1 omit 2 recovered 57 residual 9
+channel 1 omit 3 recovered 76 residual 19
+channel 1 omit 5 recovered 66 residual 17
+channel 2 omit 0 recovered 54 residual 18
+channel 2 omit 1 recovered 70 residual 16
+channel 2 omit 2 recovered 61 residual 9
+channel 2 omit 3 recovered 82 residual 18
+channel 2 omit 5 recovered 69 residual 15
+Checked 132 lists and 396 prefixes.
