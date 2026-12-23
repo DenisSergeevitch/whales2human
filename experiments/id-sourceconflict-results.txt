@@ -1,0 +1,10 @@
+tables and keys 3933 8719 1375 1375 6 0
+spectral tables disagreement 0 {'whale': 0, 'focal': 0, 'codatype': 0, 'handv': 0}
+dialogue 3840 without REC day 967
+control 1263 any date Counter({1: 1025, 2: 232, 0: 6}) same day Counter({1: 791, 0: 244, 2: 228}) agreement Counter({(1, '1'): 768, (0, '1'): 22, (0, '2'): 1})
+blank 106 any date Counter({0: 47, 2: 44, 1: 15}) same day Counter({0: 47, 2: 44, 1: 15}) agreement Counter({(1, '1'): 15})
+Counter({('9999', 0, ''): 47, ('6052', 2, ''): 44, ('6052', 1, 1): 15})
+unlinked 6 any date Counter({1: 4, 2: 2}) same day Counter({1: 5, 2: 1}) agreement Counter({('', '1'): 5})
+missing keys [('6393', '5133', 2, 0, 1), ('6394', '5133', 1, 0, 1), ('6396', '5133', 2, 0, 1), ('6400', '5133', 2, 0, 1), ('6402', '5133', 2, 1, 1), ('7486', '5151', 1, 1, 2)]
+expanded False 13 [('5151', 3), ('5759', 3), ('5979', 2), ('5981', 2), ('5987', 2)]
+expanded True 14 [('5151', 3), ('5759', 3), ('5979', 2), ('5981', 2), ('5987', 2)]
