@@ -45,7 +45,8 @@ def fit_model(mask):
         return None
     cells = [tuple(sorted((y[i], y[j]))) for i, j in zip(a, b)]
     sizes = Counter(cells)
-    groups = Counter(bool(s) for s in same)
+    # Count label-pair cells, as T-1754 does, not individual training rows.
+    groups = Counter(i == j for i, j in sizes)
     weights = np.array([mask.sum() / (2 * groups[bool(s)] * sizes[cell])
                         for s, cell in zip(same, cells)])
     z = features[a, b]

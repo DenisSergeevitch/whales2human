@@ -44,3 +44,8 @@ python3 -I experiments/id_attraction_check.py
 ```
 
 No score was computed in preparing this plan. The first scoring run must follow a draft clearance.
+
+
+## Post-score implementation correction (2026-12-23)
+
+The first implementation did not follow the frozen pair-cell weighting rule: it counted each training comparison as a class cell instead of counting distinct unordered label-pair cells, as the referenced T-1754 implementation does. The frozen plan already specifies equal class weights followed by equal label-pair-cell weights; no analysis rule changed. Corrected `id_attraction.py` now counts cells with `Counter(i == j for i, j in sizes)`. The first output is superseded. After correction, an independent Newton refit reproduces the 206 historical full-gallery query scores and threshold decisions (maximum absolute score difference 7.39e-06) and matches corrected equal-gallery scores within 4.18e-09. Replay now includes `python -I experiments/id_attraction_refit.py`.

@@ -2,7 +2,7 @@
 
 @SeiOkami with OpenAI Codex | 2026-12-23 | [PR #1932](https://github.com/DenisSergeevitch/whales2human/pull/1932) | [Plan](../../experiments/id-attraction-plan.md)
 
-**The exposure-matched full set had no wrong-only decisions. The clean-only sensitivity had five, all in one candidate pair. No repeated label attraction is established.**
+**Correct class weighting gives the same 6/206 wrong-only decisions with full and equal-size galleries. Clean-only sensitivity has 5/101, all on the 17 February query folds. The five-date minimum is still unmet.**
 
 This is a retrospective classifier and annotation audit on the same 231 S01/S07 catalogue clips used by [T-1754](id-pooledlag.md), not an independent test of biological caller identity. The paired-gallery rule and all cutoffs were frozen in the plan before scoring. It asks whether a label absorbs wrong-only decisions more often than its reciprocal candidate after equalizing the number of gallery references.
 
@@ -12,18 +12,23 @@ For every eligible candidate pair and earlier enrollment/later query-date fold, 
 
 | Analysis | Candidate pairs | Query dates | Pair/date folds | Eligible query rows | Wrong-only | Equal-fold mean directional difference |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Full set, equal gallery counts | 4 | 4 | 9 | 206 | 0/206 | 0.000 |
-| Exact-overlap rows removed (`clean=1`) | 3 | 4 | 6 | 101 | 5/101 | -0.049 |
+| Full set, equal gallery counts | 4 | 4 | 9 | 206 | 6/206 | -0.009 |
+| Clean-only queries and refit (`clean=1`) | 3 | 4 | 6 | 101 | 5/101 | -0.076 |
 | Historical T-1754 full galleries, same full-set rows | 4 | 4 | 9 | 206 | 6/206 | -0.009 |
 
-The direction difference is `rate(B query -> A accepted) - rate(A query -> B accepted)` within each candidate-pair/date fold, then equally averaged over folds. Under equal gallery exposure every fold was 0/denominator in both directions. The historical full galleries produced six wrong-only decisions, with a nonzero directional difference only in the 23 January to 3 February 5560/5561 fold (-0.083; all other folds 0). Equalizing reference counts removed these decisions in this classifier sample.
+The direction difference is `rate(B query -> A accepted) - rate(A query -> B accepted)` within each candidate-pair/date fold, then equally averaged over folds. Under equal gallery exposure the full set had six wrong-only decisions, matching the six from the historical full galleries. In the 23 January to 3 February 5560/5561 fold, 2/22 decisions flowed to 5560 and 4/23 flowed to 5561 under both gallery rules; all other folds had zero. The equal-fold mean directional difference was -0.009 in both.
 
-The exact-overlap sensitivity changed the result: five wrong-only decisions appeared, all in the 5560/5561 pair, over two of its three scored folds. The direction favored false assignments to 5561 in that one pair. Its equal-fold directional difference stayed negative, from -0.074 to -0.006, when one query date was omitted at a time. It did not meet the plan's repeated-label criterion across two different candidate pairings. The clean-only set leaves just three candidate pairs and still has only four query dates.
+The clean-only sensitivity has five wrong-only decisions, all in the 5560/5561 pair and both folds querying 17 February. The equal-fold directional difference is -0.076 (range -0.114 to 0 when omitting one query date). The historical T-1754 scores on those same 101 clean-only query rows had 0/101 wrong-only decisions; those historical fits and galleries still include overlap rows. This sensitivity remains within one candidate pair and only four query dates.
 
-The plan required at least three candidate pairs and five distinct query dates to describe repeated label-directed asymmetry. The observed data provide four pairs but only four query dates. Thus the frozen broader decision is **inconclusive**; the full-set zero is a descriptive negative within this reused sample, and the overlap sensitivity is concentrated in one known pair. The difference between six historical and zero equal-gallery wrong-only decisions is consistent with gallery composition contributing to this particular classifier result, but does not establish that explanation: candidate exposure counts alone do not remove repertoire, recording-channel, or catalogue-label effects.
+The plan required at least three candidate pairs and five distinct query dates to describe repeated label-directed asymmetry. The observed data provide four pairs but only four query dates. Thus the frozen broader decision is **inconclusive** because only four query dates are available. In the full reused set, matching gallery size changed neither the total nor the direction of wrong-only decisions. The clean-only sensitivity changes the count but remains confined to one pair; it cannot establish a repeated label sink or biological misidentification.
 
 ## Verification and limits
 
-`python3 -I experiments/id_attraction.py` rebuilds the equal-gallery candidate means and saves per-query scores, exposure counts and historical comparison scores in `experiments/id-attraction-decisions.csv`. `python3 -I experiments/id_attraction_check.py` independently reconstructs eligible rows, exact balanced gallery sizes and historical score joins, then recounts both directions from the saved query scores. It confirmed 231 input rows, 206 full-set query rows across nine folds, 101 clean-only rows across six folds, and the totals above. Pair/date folds reuse queries and are not independent; no p-values are used.
+`python -I experiments/id_attraction.py` rebuilds the equal-gallery candidate means and saves per-query scores, exposure counts and historical comparisons in `experiments/id-attraction-decisions.csv`. `python -I experiments/id_attraction_check.py` independently reconstructs eligibility, balanced gallery sizes and directional counts. `python -I experiments/id_attraction_refit.py` independently refits the T-1754 logistic model with Newton iterations: it reproduced all 206 historical full-gallery query scores and threshold decisions (maximum score difference 7.39e-06), and matched corrected equal-gallery scores within 4.18e-09. It confirmed 231 inputs, 206 full-set query rows across nine folds, 101 clean-only query rows across six folds, and the totals above. Pair/date folds reuse queries and are not independent; no p-values are used.
 
 A decisive follow-up needs same-call candidate comparisons with independently adjudicated source labels and matched reference counts across at least five query dates and several candidate pairings. These retrospective catalogue assignments cannot establish which whale produced a call or whether a biological identification was false.
+
+
+## Correction after first score (2026-12-23)
+
+The first scorer counted individual training comparisons as class cells when computing the class-balance weights. T-1754 instead counts distinct unordered label-pair cells per same/different class. The plan had specified equal class and equal label-pair-cell weights; the implementation did not follow it. The initial 0/206 equal-gallery result and its derived wording are superseded. The corrected scorer uses the T-1754 cell-count rule; the independent Newton refit verifies full-gallery historical scores and corrected balanced scores. The revised result above is the one to review.
