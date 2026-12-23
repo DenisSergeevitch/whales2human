@@ -44538,7 +44538,7 @@ About five minutes for each line of the loop. Expect 52.3%, 30.4% and 4.9% for t
 
 [Result](../theories/current/clock-residual-caller.md) · [Plan](hear-who-residual-plan.md) ·
 [Expected output](hear-who-residual-output.txt) · [Post hoc output](hear-who-residual-posthoc-output.txt) ·
-[Excerpt table](hear-who-residual-excerpts.tsv).
+[Second-review output](hear-who-residual-side-output.txt) · [Excerpt table](hear-who-residual-excerpts.tsv).
 Needs S19A `retag.csv` ([S19A](../SOURCES.md#s19a-retagged-deployment), SHA-256 in
 [inputs.sha256](inputs.sha256); the scripts check it). Python 3.13.14, numpy 2.5.5; the recount
 uses the standard library only. No manual steps.
@@ -44560,4 +44560,15 @@ python3 -I experiments/hear_who_residual_review.py "$D/retag.csv" experiments/he
 
 Expect 4 file pairs held out, file-pair bootstrap 0.826–1.000 and exact flip p 1/16 for the frozen rule.
 The recount also prints 144 matched, 84 single credits and the same 1/16.
+
+Post hoc, after a second review (what the rule names: motion allowance of #81, excerpt or coda,
+neither credits, line zero, slopes and file steps, agreements by cue):
+
+```sh
+python3 -I experiments/hear_who_residual_side.py "$D/retag.csv" experiments/hear-who-residual-side-output.txt
+```
+
+Expect 0 of 29 held-out decisions (0 of 22 development) clearing the allowance, nearest line coda
+3.9–298.2 s; 28 of 29 in excerpts with |median| ≥ 2 ms; within-excerpt rule 6/7; neither credits
+named 15 of 17 held out; 078a/c slopes 101–658 ppm; 119a/b agreements 4/4 in `sw119a001_3844`.
 
