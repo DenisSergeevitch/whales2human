@@ -2,6 +2,8 @@
 
 [Result](../../theories/current/scan-step.md) · [Plan](plan.md) · [Second plan](plan-2.md) · [Saved output](results/)
 
+The [slot-05 adjacent-click audit](results/adjacent-step.md) is an exploratory follow-up under [plan 3](plan-3.md), not a new sample. It checks exact S429C/S06 pins, uses the 18-tag roster defined there, reproduces the original sideways slope comparator, and independently recounts adjacent-click dispersion.
+
 Python 3.11 or newer with NumPy, pandas and SciPy, Matplotlib for the figure. Inputs: `clall.txt` of [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) and the files `sw*prh*.mat` of [S06](../../SOURCES.md#s06-depth-and-posture) in two folders. Each program takes one to two minutes.
 
 ```sh
@@ -19,3 +21,12 @@ python3 -I $E/figure.py clall.txt S06 S06_NEW step.png
 ```
 
 Expect −0.45 in the first plan (p .002), −0.94 sideways, and −0.57 on the three tags of the second plan (p .0033).
+
+For the T-2282 follow-up, place the pinned `clall.txt` and all 22 staged v2 `.mat` inputs in the indicated paths. The scripts verify the click-table digest and each of the 18 retained S06 files; the plan records four pre-excluded records and two tags below the unchanged 40-window threshold.
+
+```sh
+python3 -I experiments/scan-step/adjacent_step.py "$D/clall.txt" "$D/S06"
+python3 -I experiments/scan-step/adjacent_step_check.py "$D/clall.txt" "$D/S06"
+```
+
+The expected summaries are **16 tags, 12 deployment groups, 2,223 paired windows, 84,285 adjacent intervals**, `D = +0.065573` (date-bootstrap 95% `+0.055927` to `+0.075120`), residual correlation `+0.917004`, shifted-control `p = .0010`, and exact original sideways slope `−1.048530` (negative on 16/16). The independent check prints the same decisive values; see the [full aggregate result](results/adjacent-step.md).

@@ -60,6 +60,12 @@ Either way the turning and the clicking of a searching whale are one act.
 - The size of a turn does not care whether left and right are swapped, so tags with a mirrored axis can still serve here.
 - Part a movement into sideways, up and down and roll before calling it effort.
 
+## Adjacent-click audit
+
+The [T-2282 follow-up](https://github.com/DenisSergeevitch/whales2human/pull/2282) compared the median sideways angle change between adjacent click times with T-1894’s 20-second turn-rate × median-gap product on the same reused Dominica tags. It used 16 tags, 12 deployment groups, 2,223 paired windows and 84,285 click intervals. The exact T-1894 `sideways.fit` comparator remained near an even-step slope (−1.048530; negative on 16/16 tags), but the direct-step estimate had higher residual RMS on the log scale: `D = +0.065573` (date-bootstrap 95% +0.055927 to +0.075120). The two measures aligned within windows (`r = +0.917004`, within-dive shift `p = .0010`); three short dives had fewer than five paired windows and were left unshifted. The frozen decision is **inconclusive**: the product is more stable, while actual-window alignment beats the phase-shift control. See the [plan and dated corrections](../../experiments/scan-step/plan-3.md) and [full aggregate result](../../experiments/scan-step/results/adjacent-step.md).
+
+This only tests the smoothed tag-frame nose: the 0.08 Hz zero-phase filter uses observations on both sides of each click and removes faster turns. It cannot establish an equal unsmoothed body movement per click, a head movement, gaze, target range, or intent. These are the same encounters, not independent confirmation. The roster excludes `sw16_134a`, which [T-1953](https://github.com/DenisSergeevitch/whales2human/pull/1953) identifies as a Norwegian male, not the Dominica S06 whale.
+
 ## Credit
 
 Click times: **Tiago A. Marques and colleagues**, [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales). Posture: [S06](../../SOURCES.md#s06-depth-and-posture), with the Dominica Sperm Whale Project. Repair of the compass: [compass repair](../../discoveries/compass-repair.md) by @abarsegov. An AI coding agent wrote the programs and the page under the direction of @boris-timofeenko.

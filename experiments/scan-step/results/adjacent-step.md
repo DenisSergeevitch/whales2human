@@ -1,0 +1,49 @@
+# T-1894 adjacent-click audit: result
+
+**PR #2282 follow-up · exploratory same-recording audit · 2026-12-23**
+
+## Result
+
+The T-1894 relation between sideways turn rate and median click gap remains in the original-code comparator: mean `sideways.fit` slope **−1.048530**, negative on **16/16** eligible tags. But the direct adjacent-click step estimate had higher residual RMS of log step than the original 20-second turn-rate × median-gap product. The equal-tag difference, `D = RMS(log A) − RMS(log P)`, was **+0.065573 RMS(log) units** (95% whole-deployment bootstrap **+0.055927 to +0.075120**, 10,000 draws). At the same time, same-window residuals aligned strongly (`r = +0.917004`); a within-dive circular phase shift did not reproduce that alignment (**p = .0010**, 999 shifts; shifted 2.5–97.5% **−0.096438 to −0.009423**).
+
+The frozen decision rule is **inconclusive**: dispersion favors the window product, while actual-window alignment beats the shifted control. The result qualifies how “even step” is measured; it does not show that window aggregation created the original association. It provides no held-out confirmation and does not establish an unsmoothed movement per click.
+
+## Sample and exclusions
+
+The source roster was fixed to 18 exact S06 v2 files whose tags also appear in S429C `clall.txt`; SHA-256 checks passed for each S06 file and the click table. The 3 faulty-axis tags `sw14_106b`, `sw14_114b`, `sw14_119b` were excluded, and `sw16_134a` was excluded because T-1953/#1953 identifies it as a Norwegian male rather than the Dominica S06 whale. `sw16_133b` was absent. Of the 18 retained tags, `sw15_100a` supplied 39 and `sw16_115b` 25 original-eligible windows, below the frozen 40-window tag threshold. Thus 16 tags in 12 deployment/date groups contributed 2,223 paired windows and 84,285 adjacent click intervals across **111 contributing dives**. No paired window was excluded for a zero or nonfinite direct/product estimate. Three eligible dives with fewer than five paired windows were left unshifted. Leave-one-deployment D stayed positive, **+0.062664 to +0.067757**.
+
+| Tag | Windows | RMS(log A) | RMS(log P) | Original slope |
+| --- | ---: | ---: | ---: | ---: |
+| sw14_106a | 108 | 0.526521 | 0.455305 | −1.029443 |
+| sw14_114a | 150 | 0.399298 | 0.355423 | −0.673062 |
+| sw14_119a | 210 | 0.469857 | 0.400513 | −1.478262 |
+| sw15_061b | 113 | 0.503061 | 0.456524 | −0.291183 |
+| sw15_078a | 179 | 0.508951 | 0.485521 | −0.301214 |
+| sw15_078b | 117 | 0.605441 | 0.510815 | −1.305359 |
+| sw15_078c | 122 | 0.571625 | 0.491690 | −1.118731 |
+| sw15_085a | 103 | 0.511624 | 0.455781 | −1.067691 |
+| sw15_090a | 179 | 0.531924 | 0.451811 | −2.131642 |
+| sw15_090b | 109 | 0.462900 | 0.377431 | −1.398290 |
+| sw15_091a | 142 | 0.497085 | 0.436918 | −0.751855 |
+| sw15_091b | 93 | 0.560388 | 0.497146 | −1.083753 |
+| sw15_097a | 172 | 0.545204 | 0.435994 | −1.231492 |
+| sw15_100b | 136 | 0.365763 | 0.332948 | −0.759569 |
+| sw16_103a | 91 | 0.521290 | 0.439829 | −0.939608 |
+| sw16_133a | 199 | 0.455280 | 0.403389 | −1.215323 |
+
+## Reproduction and checks
+
+From the repository root with Python 3.11.9, NumPy 1.26.4 and SciPy 1.16.2, with pinned source inputs outside the checkout:
+
+```sh
+python -I experiments/scan-step/adjacent_step.py ../private/clall.txt ../private/S06
+python -I experiments/scan-step/adjacent_step_check.py ../private/clall.txt ../private/S06
+```
+
+The independent direct-loop check, which imports no scorer code, matched **16 tags, 12 groups, 2,223 paired windows, 84,285 intervals, D +0.065573, interval +0.055927 to +0.075120, r +0.917004, shifted p .0010, three short dives left unshifted, and original mean slope −1.048530 (16/16 negative)**. The coordinator’s separate dive count found **111 contributing dives**, including the same 3 unshifted short dives.
+
+Failures retained in the development history: the first scorer attempt selected the wrong `clall.txt` fields and stopped before computing outcomes; a dated pre-score plan correction records that the data lines carry an unlabelled leading ordinal. After that fix, a first run computed but failed to print because the Windows console encoding lacked U+2212; UTF-8 output was committed and the same frozen rule rerun. The first independent check recomputed the result but stopped at an unpacking error before printing; that checker bug was committed and the independent recount then passed. No failed attempt produced a published score. Earlier malformed-plan commit `f42b969f29ccccdd20ecaf2ea7fd554c64ccdd3d` was also preserved and disclosed; the complete frozen plan is the following corrective commit `b3473b69f6d1a332dc60e1531d888f55eca37868`, amended before scoring for roster, windows, comparator and parser details.
+
+## Limits
+
+S06 body orientation was low-pass filtered at 0.08 Hz with zero-phase `sosfiltfilt`, and the direct arm linearly interpolates that already-smoothed vector at click times. Filtering uses samples on both sides of each click. The audit therefore cannot reveal faster turns removed by smoothing, actual head motion, gaze, a target, prey range, or intention. S429C has no separate license identified; only code, source credits, and these aggregate summaries are published. All dates were used by T-1894 and other analyses, so this is a calculation/measurement audit on reused Dominica records, not biological replication.
