@@ -87,3 +87,5 @@ The museum also holds each of these tapes as two stereo files: `C12` (channels 1
 **If a hit is placed,** a second blind set is cut: every case and peer newly placed on these two tapes, then for each tape with a newly placed case the draw of ordinary codas fixed in dated note 1. Two fresh counter sessions get the same protocol and task text. The verdict rule and `w04_order_score.py` stay as they are, so the second set has its own accuracy check. The hit already counted is not counted again.
 
 **If none is placed,** that is reported and nothing is cut. The masters can place at most four of the seven hits, so #63's guard of five cannot be met either way.
+
+**Header fact, noted before the search.** All these files declare one channel at 121,200 Hz. They hold two interleaved channels at 60,600 Hz: the correlation between neighbouring samples is 0.10–0.18, and between every second sample 0.98–1.00. [`w04_split_stereo.py`](w04_split_stereo.py) checks this and splits them.
