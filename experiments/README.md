@@ -1260,6 +1260,8 @@ The [three-role order replay](three-order/README.md) measures sensitivity to mis
 
 [T-1538 · Verification against a missing caller](id-verifier.md)
 
+[T-2192 · Looking outside a seven-mark window for supporting clicks](id-outsidemark.md)
+
 [T-1414 · Two adult labels on shared dates](id-pair.md)
 
 [T-1073 · Spectrum before a longer gap](click-accent.md)
