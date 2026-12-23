@@ -2,6 +2,8 @@
 
 Each entry records how a pull request affected the [published discoveries](README.md#discoveries-so-far). See the [experiment log](LOG.md) for the comparisons, contributors and next steps.
 
+*Reviewed 2026-12-23 in [#1956](https://github.com/DenisSergeevitch/whales2human/pull/1956). No discovery changed and the progress bar is unchanged. The [S19A return-to-type audit](theories/failed/return-type-labels.md) finds 80/2,654 unanimous returns vs a joint-pair permutation mean of 10.87%, below its 9.75–12.05% interval. Discordant windows also show no excess. This extends, but does not independently replicate, T02's seven-date return-after-switch check; its transition-preserving null differs. The raw-date pass was superseded after normalizing Hebrew March/May month labels; corrected counts were independently reproduced.*
+
 *Reviewed 2026-12-23 in [#1850](https://github.com/DenisSergeevitch/whales2human/pull/1850). No discovery changed and the progress bar is unchanged. [The side of rolling killer whales](theories/current/orca-side.md): no common side shown, vote undecided. Tags differ more than chance, an exploratory lead. A difference between two populations did not last. No call between whales involved.*
 *Reviewed 2026-12-23 in [#1862](https://github.com/DenisSergeevitch/whales2human/pull/1862). No discovery changed and the progress bar is unchanged. [Resting before a longer hunt](theories/failed/breath-ahead.md): not supported under the planned definition, and the answer hangs on the silence that ends a hunt. The rest follows the depth of the last hunt. No call between whales involved.*
 
