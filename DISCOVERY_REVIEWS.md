@@ -2,6 +2,8 @@
 
 Each entry records how a pull request affected the [published discoveries](README.md#discoveries-so-far). See the [experiment log](LOG.md) for the comparisons, contributors and next steps.
 
+2026-12-23 · @a-sido · [#2440](https://github.com/DenisSergeevitch/whales2human/pull/2440) · No discovery changed and the progress bar is unchanged. [T-2440](theories/current/paired-effort.md) asked whether a silent listener’s effort still rises after a tagged companion’s coda when the companion’s own effort does not. Two starts survived on four reused dates, both companions also rose, and the planned restricted set was empty. A missed support floor is not a finding.
+
 *Reviewed 2026-12-23 in [#1908](https://github.com/DenisSergeevitch/whales2human/pull/1908). No discovery changed and the progress bar is unchanged. [Searching clicks belly up](theories/failed/belly-up.md): a planned vote passed, but the effect belongs to being rolled over and not to belly up. Echolocation, no call between whales.*
 
 *Reviewed 2026-12-23 in [#1900](https://github.com/DenisSergeevitch/whales2human/pull/1900). No discovery changed and the progress bar is unchanged. [The turn of sleeping sperm whales](theories/failed/sleep-spin.md): no common side shown, exploratory. No call between whales involved.*

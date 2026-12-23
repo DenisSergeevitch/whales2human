@@ -1171,7 +1171,7 @@ interpretation audit, not a held-out test or biological replication. See the
 
 [T-1493 · A silent listener after a silence is broken](woken/README.md)
 
-[T-2440 · Paired effort after a companion coda](paired-effort/plan.md)
+[T-2440 · Paired effort after a companion coda](paired-effort/README.md)
 
 [T-1493 · Pressure before a marked reply](before-answer/README.md)
 
