@@ -54,12 +54,12 @@ def by_tag(g: np.ndarray) -> dict | None:
         v = g[i - 6:i + 7]
         if np.any(v < 0.1) or np.any(v > 4.0):
             continue
+        passed += 1
         m = float(np.median(np.r_[v[:5], v[8:]]))
         b = int(np.searchsorted(EDGES, m, side="right"))
         if not (0 < b < len(EDGES)):
             continue
         values.setdefault(b, []).append((i, float(g[i] - m), m))
-        passed += 1
     all_centers = {i: (b, u) for b, vals in values.items() for i, u, _ in vals}
     bins = []
     for b, vals in sorted(values.items()):
