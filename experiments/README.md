@@ -19073,7 +19073,17 @@ python3 depth.py
 python3 figure.py forecast.png
 ```
 
-The third command is the planned score. Expect for one other whale **+21.1% (7.4 to 34.9)** for the depth, +1.4% (-2.6 to 5.9) for the sideways speed, +0.5% (-3.4 to 4.2) for the click pace and -1.6% (-5.7 to 1.6) for the speed up or down ([output](forecast/test.txt), [development](forecast/development.txt), [planted reactions](forecast/plant.txt), [checks after the score](forecast/after.txt), [more on the depth](forecast/depth.txt)).
+The learner needs scikit-learn 1.10 too and takes ten minutes. The last command needs [`experiments/who`](https://github.com/abarsegov/whales2human/tree/claude/own-pace/experiments/who) of [#2310](https://github.com/DenisSergeevitch/whales2human/pull/2310), without it only the bearings are compared:
+
+```sh
+python3 learn.py development
+python3 learn.py test
+python3 learn_after.py path/to/who
+```
+
+Expect companions against strangers at -0.1, -0.1, -0.9 and 0.0% ([plan](forecast/learn-plan.md), [output](forecast/learn-test.txt), [development](forecast/learn-development.txt), [after the score](forecast/learn-after.txt)).
+
+`forecast.py test` is the first planned score. Expect for one other whale **+21.1% (7.4 to 34.9)** for the depth, +1.4% (-2.6 to 5.9) for the sideways speed, +0.5% (-3.4 to 4.2) for the click pace and -1.6% (-5.7 to 1.6) for the speed up or down ([output](forecast/test.txt), [development](forecast/development.txt), [planted reactions](forecast/plant.txt), [checks after the score](forecast/after.txt), [more on the depth](forecast/depth.txt)).
 
 **From the audio.** `minutes.py` makes the three tables of minutes from the tracks of `scan.py`, with `heading.py` and `vertical.py` of [#2272](https://github.com/DenisSergeevitch/whales2human/pull/2272). The click intervals come from [the whale ahead or behind](#the-whale-ahead-or-behind). No step needs a manual decision.
 

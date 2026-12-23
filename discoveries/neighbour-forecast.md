@@ -10,7 +10,7 @@ You hear one sperm whale hunt. What can you say about the next minutes of anothe
 
 So the clicks of one hunting whale tell something about *where* others hunt, and nothing we could find about what one of them does next.
 
-Owner @abarsegov, with a Claude Code agent. [NEW, @abarsegov](https://github.com/abarsegov/whales2human/tree/claude/forecast-table). [Plan](../experiments/forecast/plan.md) frozen in 9d6310826, scored once. The seasons of the test had been used before for other questions about the same behaviours, so this measures sizes and is no independent discovery. No second person has checked it.
+Owner @abarsegov, with a Claude Code agent. [NEW, @abarsegov](https://github.com/abarsegov/whales2human/tree/claude/forecast-table). [Plan](../experiments/forecast/plan.md) frozen in 9d6310826, [second plan](../experiments/forecast/learn-plan.md) in 1cc4a8e3f, each scored once. The seasons of the test had been used before for other questions about the same behaviours, so this measures sizes and is no independent discovery. No second person has checked it.
 
 ![Part of the forecast error that goes. Depth: 21% from another whale's clicks, 85% from the whale's own last two minutes. Sideways speed 1.4 and 10%, click pace 0.5 and 37%, speed up or down -1.6 and 23%.](../experiments/forecast/forecast.png)
 
@@ -45,6 +45,34 @@ Rule 2 asked about a whale that moves a fifth of the way to what its companion j
 
 **Excluded for all four.** For a tenth of the way the planted numbers are 4.9, 3.5, 0.9 and 4.6%, also above the upper ends. That comparison was not planned.
 
+## A learner finds no more than a straight line
+
+A whale could react only to a close companion, or only to a faster one, and a straight line would miss it. So the second plan let a learner of small decision trees look for anything. It saw depth, vertical and sideways speed of the whale and of its companions together (for the pace the pace alone), their differences, the angle between them and their number. Every season or place was foretold by a learner of all the others ([output](../experiments/forecast/learn-test.txt)).
+
+To be fair, a second learner got whales of another day in the place of the companions. What the true companions are worth is the difference.
+
+| | True companions against strangers | Planted, lowest of three kinds | Verdict |
+| --- | ---: | ---: | --- |
+| Depth | -0.1% (-0.3 to +0.1) | 2.5% | **such reactions excluded** |
+| Sideways speed | -0.1% (-7.2 to +5.6) | 12.0% | **such reactions excluded** |
+| Speed up or down | -0.9% (-7.5 to +5.4) | 4.1% | open |
+| Click pace | 0.0% (-0.9 to +1.0) | 9.2% | **such reactions excluded** |
+
+The planted whales closed 20% of the gap to the nearest companion always, or 40% of it only when the companion was within 40 degrees, or 40% only when it was the deeper or faster one. The two seasons disagree about the speed up or down, +7.0% (2.0 to 17.9) and -7.7% (-16.5 to 0.0), so chance is large there.
+
+**A trap worth knowing.** Whales heard 20 to 90 minutes *earlier* did help with the pace, +2.5% (1.2 to 3.8), while companions in the same minutes did not. That looks as if whales of the hour knew more than companions. It is the whale itself, heard before ([output](../experiments/forecast/learn-after.txt), after the score):
+
+| Whale heard 20 to 90 minutes earlier | Adds to the own last minutes |
+| --- | ---: |
+| within 15 degrees | +3.9% (2.6 to 5.3) |
+| 15 to 45 degrees | +1.6% (0.2 to 2.9) |
+| 45 to 90 degrees | +1.0% (-1.7 to 3.5) |
+| 90 to 180 degrees | -0.3% (-0.9 to 0.2) |
+| the same whale by [the spacing of its pulses](https://github.com/DenisSergeevitch/whales2human/pull/2310) | **+2.4% (0.4 to 4.4)** |
+| surely another whale | **+0.5% (-0.3 to 1.5)** |
+
+The last two rows are from the entrance of the Gulf of Maine only. In the table at the top the earlier whale stands at least 15 degrees away, which makes this rarer and does not rule it out.
+
 ## Tried to break the depth
 
 Made after the score ([output](../experiments/forecast/depth.txt), [more](../experiments/forecast/after.txt)).
@@ -57,7 +85,7 @@ Made after the score ([output](../experiments/forecast/depth.txt), [more](../exp
 
 ## What it does not show
 
-- **That whales do not listen.** Only straight-line forecasts from two minutes were tried, at four behaviours, for whales that hunt. A reaction within seconds, a rare one, or one to a certain kind of sound would not show.
+- **That whales do not listen.** Only the last minutes were used, for four behaviours of whales that hunt. A reaction within seconds, a rare one, or one to a certain kind of sound would not show.
 - **Why they are alike in depth.** One layer of food would do it, and we saw no contact.
 - **A second place for the depth.** Nearly all of it comes from Blake Escarpment, off Florida. The pace comes from many places.
 - **Independent proof.** The depth line uses the whole track to smooth the distance, so the own past may look a little too good.
