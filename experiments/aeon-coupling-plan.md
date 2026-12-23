@@ -10,6 +10,17 @@
 > - **So a positive result will count, and a miss will say nothing about whales beyond 10 km.**
 > - **The search over 14 s of travel time was chosen on development, after the power of a search over 4 s was known.** Then everything was run once more with new random numbers. [Both tables](#what-the-test-can-detect-development) are below.
 
+## Amendment of 23 December 2026, after review and before any score
+
+*Written before its new numbers were computed. Held-out files stay unscored. No rule of the method, the comparison or the reading changes.*
+
+The bands of the two mixed columns overlap ([@abarsegov's check](https://github.com/abarsegov/whales2human/blob/7d1926201481bc35f35765eb3b0e058c80cf5e33/experiments/aeon-range-review.md)), so they do not hold the shares of whales that the bearings suggest. Planned now, on development files only:
+
+- **Two new runs of pushes, 3 to 10 km and 20 to 60 km,** with the 12 layouts, sizes and seed 24 of the last run.
+- **New mixtures from bands that do not overlap.** 1 m/s: 0.3 to 3, 3 to 10 and 10 to 20 km in 10, 57 and 33% of files. 1.5 m/s: 3, 43 and 54%. Reported beside it for 1.5 m/s, because the fit puts 16% beyond 30 km: 3, 43, 38 and 16%, the last at 20 to 60 km.
+- **The range is drawn 20 times for every layout,** not once. All mixtures, old and new, are given this way. 1,000 data sets a cell, as before.
+- The new mixtures replace the old ones as the likely case, whatever they show.
+
 ## Question
 
 Off Hawaii, the moment of one foraging sperm whale's click seemed to shift another's next click by about 2.2 ms ([T-1171](../theories/current/side-by-side.md), p = 0.010, or 0.083 in a stricter recount). #1545 prepared the same test off the south-eastern United States and ended as a result about methods: its old score could not see a push made at the whale. **Does the push appear at a third place, with a score that can?**

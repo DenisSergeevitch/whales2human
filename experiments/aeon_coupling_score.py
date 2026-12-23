@@ -1,5 +1,5 @@
-"""Usage: python3 -I experiments/aeon_coupling_score.py --gate NEVER.npz ... [--limit P]
-       python3 -I experiments/aeon_coupling_score.py --power PUSH.npz ... --files FILES.csv [--limit P] [--sets N]
+"""Usage: python3 -I experiments/aeon_coupling_score.py --gate NEVER.npz ... [--limit P] [--each CSV]
+       python3 -I experiments/aeon_coupling_score.py --power PUSH.npz ... --files FILES.csv [--limit P] [--sets N] [--each CSV]
        python3 -I experiments/aeon_coupling_score.py --score REAL.npz PLANTED.npz ... [--limit P]
        python3 -I experiments/aeon_coupling_score.py --test
 
@@ -75,7 +75,7 @@ def gate(paths, limit):
             i = q["unit"][:, 0] == v
             worlds.setdefault(int(v), []).append((q["sums"][i, 0, 0], q["unit"][i, 1]))
     worlds = [tuple(np.concatenate(x) for x in zip(*w, strict=True)) for w in worlds.values()]
-    seen = {str(s) for _, f in worlds for s in side[f]}
+    seen, each = {str(s) for _, f in worlds for s in side[f]}, []
     for h in ("A", "B", "AB"):
         ps, sets, info = [], [], []
         for s, f in worlds:
@@ -86,6 +86,7 @@ def gate(paths, limit):
                 info.append(s[k, 0].sum(0))
         if not set(h) <= seen:
             continue
+        each += [(f"half {h}", "", p, left.max()) for p, left in ps]
         rate = []
         for _ in range(200):  # the same weights of dates in all sets
             w = np.bincount(rng.integers(0, day.max() + 1, day.max() + 1), minlength=day.max() + 1)
@@ -101,6 +102,7 @@ def gate(paths, limit):
         info = np.mean(info, 0)
         print(f"half {h}: {len(ps)} sets, {info[MANY]:.0f} pair-minutes, information {info[INFO]:.1f}; p <= {limit}: {a:.3f} ({lo:.3f} to {hi:.3f}, dates redrawn; {np.sqrt(a * (1 - a) / len(ps)):.3f} from the number of sets)")
         print(f"  p up to each limit / also without any one encounter: {table(ps)}", flush=True)
+    return each
 
 
 def design(files, rng, pool, many, day):
@@ -130,6 +132,7 @@ def design(files, rng, pool, many, day):
 
 
 def power(paths, files, limit, sets):
+    each = []
     for path in paths:
         z = np.load(path)
         row, s = z["unit"][:, 1], z["sums"]  # files by worlds by sizes by slides by columns
@@ -145,9 +148,19 @@ def power(paths, files, limit, sets):
                 ps.append(judge(x[..., SCORE], e, FEW, rng))
                 i = np.bincount(e, x[:, 0, INFO])
                 info.append((x[:, 0, MANY].sum(), i.sum(), i.max() / i.sum(), i.sum() ** 2 / (i**2).sum()))
+            each += [(path.stem, size, p, left.max()) for p, left in ps]
             i = np.mean(info, 0)
             print(f"  {size:.2f} ms: p <= {limit}: {share(ps, limit)[0]:.3f}, also without any one encounter {share(ps, limit)[1]:.3f}; {i[0]:.0f} pair-minutes, information {i[1]:.0f}, largest encounter {100 * i[2]:.0f}%, worth {i[3]:.1f} equal ones")
             print(f"    all limits: {table(ps)}", flush=True)
+    return each
+
+
+def keep(path, each):
+    """p of every simulated data set, and the largest p without one encounter: what the shares are counted from."""
+    with path.open("w", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(("run", "size", "p", "largest_p_without_an_encounter"))
+        w.writerows((run, size, f"{p:.3f}", f"{left:.3f}") for run, size, p, left in each)
 
 
 def reading(p, left, limit):
@@ -219,14 +232,14 @@ def main():
     ap.add_argument("--files", type=Path)
     ap.add_argument("--limit", type=float, default=LIMIT)
     ap.add_argument("--sets", type=int, default=600)
+    ap.add_argument("--each", type=Path, metavar="CSV", help="with --gate or --power: p of every data set")
     ap.add_argument("--test", action="store_true")
     a = ap.parse_args()
     if a.test:
         return self_test()
-    if a.gate:
-        return gate(a.gate, a.limit)
-    if a.power:
-        return power(a.power, a.files, a.limit, a.sets)
+    if a.gate or a.power:
+        each = gate(a.gate, a.limit) if a.gate else power(a.power, a.files, a.limit, a.sets)
+        return keep(a.each, each) if a.each else None
     score(a.score[0], a.score[1:], a.limit)
 
 
