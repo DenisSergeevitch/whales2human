@@ -1007,6 +1007,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-21 in [#534](https://github.com/DenisSergeevitch/whales2human/pull/534). No discovery changed. [T-534](theories/current/switch-transfer.md) found no eligible switches on the paired May date after searching all timing competitors. Neither the smaller search nor the two single-tag dates validate the callers.*
 
+*Reviewed 2026-12-21 in [#535](https://github.com/DenisSergeevitch/whales2human/pull/535). No discovery changed. The [same-sex timing rule](theories/failed/sex-turn.md) lost to repeating B’s pace in 2005. The 2010 decisions and pooled scores are sensitivity only after [#1011](https://github.com/DenisSergeevitch/whales2human/pull/1011).*
+
 *Reviewed 2026-12-21 in [#537](https://github.com/DenisSergeevitch/whales2human/pull/537). No discovery changed. [T-537](theories/failed/short-return.md) missed the required B-time gain and worsened the return margin on every scored development date. The workbook check leaves click counts unresolved.*
 
 *Reviewed 2026-12-21 in [#538](https://github.com/DenisSergeevitch/whales2human/pull/538). No discovery changed. [T02 paired tempo](theories/current/paired-pull.md) has two trials in one window, neither with a unique recipient match in the expanded search. The proposed caller rule missed 11/11. No listener check passed.*
@@ -1458,6 +1460,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-21 in [#774](https://github.com/DenisSergeevitch/whales2human/pull/774). No discovery changed. [T-606 One-sided range](theories/current/one-sided-range.md) found that either wearer remains compatible with the 15 candidate returns under the primary timing and depth assumptions. Adding 49 other links did not narrow the distance limits. No recipient behavior was forecast.*
 
 *Reviewed 2026-12-21 in [#777](https://github.com/DenisSergeevitch/whales2human/pull/777). No discovery changed. [Signed pitch lead](theories/failed/sweep-lag.md) used overlapping data. On ten dates signed error rose from .036663 to .036783. Zero gave .021192.*
+
+*Reviewed 2026-12-21 in [#776](https://github.com/DenisSergeevitch/whales2human/pull/776). No discovery changed. The [four-click sex marker](theories/failed/rhythm-sex.md) failed across families and raised timing error on all five tag dates. Historical timing is sensitivity only after [#1011](https://github.com/DenisSergeevitch/whales2human/pull/1011). The listener stage remains open.*
 
 *Reviewed 2026-12-21 in [#779](https://github.com/DenisSergeevitch/whales2human/pull/779). No discovery changed. [Depth neighbour retention](theories/failed/triad-rank.md) improved more with a blanket adjustment on both reused dates. There is no verified listener.*
 
