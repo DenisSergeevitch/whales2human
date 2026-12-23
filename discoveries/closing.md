@@ -65,6 +65,8 @@ A [voice check](../theories/current/closing-voice.md) compared the pulse spacing
 
 A [learned stopping model](../theories/failed/w01-count-clock.md) that already sees the current gap's length, through elapsed time before and after it, gained nothing stable from the 100 ms threshold on held-out Pacific dates (−0.050 and +0.026 bits per coda; both intervals include zero). That tests the threshold as a feature, not the matched-peer comparison above.
 
+The [previous coda in the same recording](../theories/current/w01-previous-template.md) gave no stable gain over that same stopping model either. The average was positive (+0.114 and +0.143 bits per coda), but both year intervals include zero, more dates lost than won, and three codas carry the whole average (by year, mostly 1989). The trigger added nothing stable beyond it. Inconclusive; the counting rival is not ruled out.
+
 [Rejoining rows](../theories/current/moved-boundary.md) less than 600 ms apart left the Dominica gain over peers at +18.33, from +19.33. The planned check on that test could not pass as written, so it gives no verdict. The birth labels count overlapping calls, so they cannot show one caller continuing.
 
 A [per-clan length split](closing-clan-ceiling.md) (T-193, [PR #193](https://github.com/DenisSergeevitch/whales2human/pull/193)) of the 129 matched cases gives PALI 9/9 vs 9.00 and SH 5/9 vs 1.00 on ≥12-click forecasts. The SH excess includes +2 on 2007-10-11 and 2008-09-23 and −1 on 2013-05-22. That split describes these samples and does not establish the cause of the clan difference. See also the [ceiling algebra](https://github.com/DenisSergeevitch/whales2human/pull/93).
