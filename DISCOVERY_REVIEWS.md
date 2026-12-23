@@ -3268,3 +3268,4 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 2026-12-23 · [#1935](https://github.com/DenisSergeevitch/whales2human/pull/1935) · No discovery changed and the progress bar is unchanged. [Two ranges close to 1](theories/current/one-whale-ranges.md): by a stricter rule the ranges of [T-548](theories/current/join-cycle.md) and [T-465](theories/current/own-cycle.md) include 1. T-548's does so because of one day. Both are open questions and not in the discovery table.
 
+2026-12-23 · @SeiOkami · [#2306](https://github.com/DenisSergeevitch/whales2human/pull/2306) · **No discovery changed.** The [workload-matched follow-up](theories/current/after-tagging.md#workload-matched-recovery-follow-up) retained nine of 15 paired arrivals against a minimum of 12. The test stopped at coverage before scoring departures.
