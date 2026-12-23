@@ -43665,3 +43665,12 @@ null `med +0.8334` (`p = 0.010`); per-partner extraction (`84` runs, `413`
 beats) Role 1 lead `47.9%`, `R^2 = 5.90%` (`n = 329`), tempo `r = +0.9286` vs
 null `med +0.8435` (`p = 0.002`); and `4` mutually two-tag-confirmed
 `mixed_SG` beats. No manual labeling needed.
+
+[T-1765 short-call ICI heaping] · [Plan](gulf-interval-heaping-plan.md) · [#2046](https://github.com/DenisSergeevitch/whales2human/pull/2046). Reuses the published Gulf S6 derived coda and judge-card tables; no audio. Python standard library only.
+
+```sh
+python -I experiments/gulf_interval_heaping.py
+python -I experiments/gulf_interval_heaping_check.py
+```
+
+Expect 181 eligible calls (52 judged positive, 129 rejected), but only 7 matched pairs from four hours and four dates, below the frozen minimum of 15 pairs, five hours and three dates. Matched integer-ms gap fractions are 0.0000 for positives and 0.0357 for rejected calls (difference +0.0357; encounter-bootstrap 95% 0.0000–0.0577), under the +0.10 effect gate. The largest-hour omission is 0.0000. Independent check matches the pairs and estimate. Verdict: under-supported; no detector-quantization claim. Need pre-rounded timestamps/recordings and more judge-positive matches to test a detector-specific mechanism.
