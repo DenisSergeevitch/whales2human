@@ -1,0 +1,218 @@
+{
+  "eligibility": {
+    "date_groups": 63,
+    "duplicate_keys_removed": 192,
+    "missing": {
+      "fin_missing": 0,
+      "sw_missing": 0
+    },
+    "paired_ble_rows": 1224,
+    "retained_rows": 1320,
+    "selected_rows_before_duplicate_removal": 1704,
+    "source_rows": 36746
+  },
+  "metrics": null,
+  "support": {
+    "cells": [
+      {
+        "dates": 7,
+        "deployment": "ADEON3",
+        "fin_agreements": 84,
+        "fin_errors": 0,
+        "n": 84,
+        "period": "day",
+        "quarter": 1,
+        "supported": false,
+        "sw_agreements": 84,
+        "sw_errors": 0
+      },
+      {
+        "dates": 7,
+        "deployment": "ADEON3",
+        "fin_agreements": 84,
+        "fin_errors": 0,
+        "n": 84,
+        "period": "night",
+        "quarter": 1,
+        "supported": false,
+        "sw_agreements": 75,
+        "sw_errors": 9
+      },
+      {
+        "dates": 7,
+        "deployment": "ADEON3",
+        "fin_agreements": 84,
+        "fin_errors": 0,
+        "n": 84,
+        "period": "day",
+        "quarter": 2,
+        "supported": false,
+        "sw_agreements": 81,
+        "sw_errors": 3
+      },
+      {
+        "dates": 7,
+        "deployment": "ADEON3",
+        "fin_agreements": 84,
+        "fin_errors": 0,
+        "n": 84,
+        "period": "night",
+        "quarter": 2,
+        "supported": false,
+        "sw_agreements": 75,
+        "sw_errors": 9
+      },
+      {
+        "dates": 1,
+        "deployment": "ADEON3",
+        "fin_agreements": 12,
+        "fin_errors": 0,
+        "n": 12,
+        "period": "day",
+        "quarter": 3,
+        "supported": false,
+        "sw_agreements": 12,
+        "sw_errors": 0
+      },
+      {
+        "dates": 1,
+        "deployment": "ADEON3",
+        "fin_agreements": 12,
+        "fin_errors": 0,
+        "n": 12,
+        "period": "night",
+        "quarter": 3,
+        "supported": false,
+        "sw_agreements": 11,
+        "sw_errors": 1
+      },
+      {
+        "dates": 5,
+        "deployment": "ADEON3",
+        "fin_agreements": 60,
+        "fin_errors": 0,
+        "n": 60,
+        "period": "day",
+        "quarter": 4,
+        "supported": false,
+        "sw_agreements": 42,
+        "sw_errors": 18
+      },
+      {
+        "dates": 5,
+        "deployment": "ADEON3",
+        "fin_agreements": 60,
+        "fin_errors": 0,
+        "n": 60,
+        "period": "night",
+        "quarter": 4,
+        "supported": false,
+        "sw_agreements": 42,
+        "sw_errors": 18
+      },
+      {
+        "dates": 5,
+        "deployment": "ADEON4",
+        "fin_agreements": 35,
+        "fin_errors": 25,
+        "n": 60,
+        "period": "day",
+        "quarter": 1,
+        "supported": false,
+        "sw_agreements": 57,
+        "sw_errors": 3
+      },
+      {
+        "dates": 5,
+        "deployment": "ADEON4",
+        "fin_agreements": 37,
+        "fin_errors": 23,
+        "n": 60,
+        "period": "night",
+        "quarter": 1,
+        "supported": false,
+        "sw_agreements": 54,
+        "sw_errors": 6
+      },
+      {
+        "dates": 9,
+        "deployment": "ADEON4",
+        "fin_agreements": 108,
+        "fin_errors": 0,
+        "n": 108,
+        "period": "day",
+        "quarter": 2,
+        "supported": false,
+        "sw_agreements": 94,
+        "sw_errors": 14
+      },
+      {
+        "dates": 9,
+        "deployment": "ADEON4",
+        "fin_agreements": 108,
+        "fin_errors": 0,
+        "n": 108,
+        "period": "night",
+        "quarter": 2,
+        "supported": false,
+        "sw_agreements": 87,
+        "sw_errors": 21
+      },
+      {
+        "dates": 11,
+        "deployment": "ADEON4",
+        "fin_agreements": 132,
+        "fin_errors": 0,
+        "n": 132,
+        "period": "day",
+        "quarter": 3,
+        "supported": false,
+        "sw_agreements": 127,
+        "sw_errors": 5
+      },
+      {
+        "dates": 11,
+        "deployment": "ADEON4",
+        "fin_agreements": 132,
+        "fin_errors": 0,
+        "n": 132,
+        "period": "night",
+        "quarter": 3,
+        "supported": false,
+        "sw_agreements": 126,
+        "sw_errors": 6
+      },
+      {
+        "dates": 6,
+        "deployment": "ADEON4",
+        "fin_agreements": 72,
+        "fin_errors": 0,
+        "n": 72,
+        "period": "day",
+        "quarter": 4,
+        "supported": false,
+        "sw_agreements": 66,
+        "sw_errors": 6
+      },
+      {
+        "dates": 6,
+        "deployment": "ADEON4",
+        "fin_agreements": 72,
+        "fin_errors": 0,
+        "n": 72,
+        "period": "night",
+        "quarter": 4,
+        "supported": false,
+        "sw_agreements": 69,
+        "sw_errors": 3
+      }
+    ],
+    "estimable": false,
+    "paired_quarters": {
+      "ADEON3": 0,
+      "ADEON4": 0
+    },
+    "supported_cells": 0
+  },
+  "verdict": "not_estimable_under_frozen_support"
+}
