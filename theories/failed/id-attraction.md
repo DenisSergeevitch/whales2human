@@ -1,6 +1,6 @@
 # T-1932 | Directed catalogue assignment errors after matching gallery size
 
-@SeiOkami with OpenAI Codex В· 2026-12-23 В· [PR #1932](https://github.com/DenisSergeevitch/whales2human/pull/1932) В· [Plan](../../experiments/id-attraction-plan.md)
+@SeiOkami with OpenAI Codex | 2026-12-23 | [PR #1932](https://github.com/DenisSergeevitch/whales2human/pull/1932) | [Plan](../../experiments/id-attraction-plan.md)
 
 **The exposure-matched full set had no wrong-only decisions. The clean-only sensitivity had five, all in one candidate pair. No repeated label attraction is established.**
 
