@@ -32,3 +32,4 @@ A **coda** is a short pattern of clicks. A **gap** is the interval from one clic
 Some findings predict recorded structure. Others describe the caller's own behavior. The [recipient question](../theories/current/dive-intention.md) remains open. See [unsuccessful tests](../theories/failed/) before proposing a new experiment.
 
 For results from other teams, with how firmly each is supported and which have an open rival explanation, see [What published research already supports](published.md). Nothing on that page counts as a check here.
+| [T-1944 rare S01 eligibility](../theories/failed/rare-dominica.md) | Whether rare Dominica coda labels fit terminal truncations of common forms | No labels met the fixed rarity rule; no matched morphology score | Full-file label frequency, older target row count, independent recount |

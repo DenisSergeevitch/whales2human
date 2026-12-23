@@ -43665,3 +43665,6 @@ null `med +0.8334` (`p = 0.010`); per-partner extraction (`84` runs, `413`
 beats) Role 1 lead `47.9%`, `R^2 = 5.90%` (`n = 329`), tempo `r = +0.9286` vs
 null `med +0.8435` (`p = 0.002`); and `4` mutually two-tag-confirmed
 `mixed_SG` beats. No manual labeling needed.
+### T-1944 · S01 rare-form eligibility
+
+[Plan](dominica-rare-morphology-plan.md) · [eligibility replay](dominica_rare_morphology.py) · [independent recount](dominica_rare_morphology_check.py) · [result](../theories/failed/rare-dominica.md). Full-file S01 CodaType prevalence is fixed by the plan; only coda numbers 1–4,930 are target opportunities. The exact fixed rarity rule admits no labels, so the morphology comparison and bootstrap are undefined.
