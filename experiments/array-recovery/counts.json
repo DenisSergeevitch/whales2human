@@ -1,0 +1,245 @@
+{
+  "1116/1078": {
+    "dates_with_equal_stamps": [
+      "1996-09-15"
+    ],
+    "equal_row_pairs": 2,
+    "equal_stamps": 2,
+    "shared_dates": 6
+  },
+  "1116_field_delta_minutes_mod_day": {
+    "120": 27
+  },
+  "2002-09-11": {
+    "904": 0,
+    "910": 0,
+    "912": 0,
+    "equal_stamps": 0,
+    "photo_labels": 0
+  },
+  "2003-06-14": {
+    "904": 0,
+    "910": 4,
+    "912": 0,
+    "equal_stamps": 0,
+    "photo_labels": 2
+  },
+  "2003-07-16": {
+    "904": 0,
+    "910": 0,
+    "912": 0,
+    "equal_stamps": 0,
+    "photo_labels": 0
+  },
+  "2003-07-25": {
+    "904": 0,
+    "910": 0,
+    "912": 0,
+    "equal_stamps": 0,
+    "photo_labels": 0
+  },
+  "2004-06-16": {
+    "904": 21,
+    "910": 0,
+    "912": 0,
+    "equal_stamps": 0,
+    "photo_labels": 0
+  },
+  "2004-06-17": {
+    "904": 60,
+    "910": 3,
+    "912": 0,
+    "equal_stamps": 0,
+    "photo_labels": 3
+  },
+  "904/910": {
+    "dates_with_equal_stamps": [],
+    "equal_row_pairs": 0,
+    "equal_stamps": 0,
+    "shared_dates": 27
+  },
+  "912/910": {
+    "dates_with_equal_stamps": [
+      "2004-07-05",
+      "2004-07-21"
+    ],
+    "equal_row_pairs": 3,
+    "equal_stamps": 2,
+    "shared_dates": 45
+  },
+  "EN523": {
+    "echo_directory": [
+      "EN523_Makris/echo/echo_readme_EN523.txt"
+    ],
+    "named_audio": 0,
+    "paths": 6123,
+    "sorted_paths_sha256": "1fe623339745fdb1c055cb23dfdc1c1030ac941c4cb65c6f410130bb2164d384"
+  },
+  "JPN_Og": [
+    1994,
+    1995,
+    1996,
+    2006,
+    2007,
+    2008
+  ],
+  "obis": {
+    "1078": {
+      "basis": [
+        "HumanObservation"
+      ],
+      "bounds": [
+        "1994-06-24",
+        "1997-06-12"
+      ],
+      "catalog_numbers": 9,
+      "dates": 6,
+      "distinct_stamps": 9,
+      "organism_labels": 0,
+      "projection_sha256": "dcbdfad33ddd0bfe4ddf627add6a07aaaed2fee93c277533eaa8406d3f3efeff",
+      "rows": 9,
+      "terms": [
+        "http://creativecommons.org/licenses/by/4.0/"
+      ],
+      "z_times": 0
+    },
+    "1116": {
+      "basis": [
+        "MachineObservation"
+      ],
+      "bounds": [
+        "1994-06-24",
+        "2001-07-11"
+      ],
+      "catalog_numbers": 27,
+      "dates": 16,
+      "distinct_stamps": 27,
+      "organism_labels": 0,
+      "projection_sha256": "8a56cd56fb5ab256f6ea80bdc5d7307d7112ae93718bb51ad3e867f0aa48998a",
+      "rows": 27,
+      "terms": [
+        "http://creativecommons.org/licenses/by/4.0/"
+      ],
+      "z_times": 27
+    },
+    "904": {
+      "basis": [
+        "HumanObservation"
+      ],
+      "bounds": [
+        "2002-06-23",
+        "2004-06-18"
+      ],
+      "catalog_numbers": 2068,
+      "dates": 41,
+      "distinct_stamps": 2051,
+      "organism_labels": 0,
+      "projection_sha256": "faa91559a23de583383c0b7e488a2de19ddc4e7679f50ddb99d43c6f7db7ef65",
+      "rows": 2068,
+      "terms": [
+        "http://creativecommons.org/licenses/by/4.0/"
+      ],
+      "z_times": 0
+    },
+    "910": {
+      "basis": [
+        "HumanObservation"
+      ],
+      "bounds": [
+        "2002-06-24",
+        "2005-08-01"
+      ],
+      "catalog_numbers": 749,
+      "dates": 103,
+      "distinct_stamps": 690,
+      "organism_labels": 275,
+      "projection_sha256": "22ff2c9ffd7be72c467dda2011d3c10a585fedf5422bc81b6a506dd17d34669c",
+      "rows": 749,
+      "terms": [
+        "http://creativecommons.org/licenses/by/4.0/"
+      ],
+      "z_times": 0
+    },
+    "912": {
+      "basis": [
+        "HumanObservation"
+      ],
+      "bounds": [
+        "2004-06-26",
+        "2005-08-02"
+      ],
+      "catalog_numbers": 1121,
+      "dates": 47,
+      "distinct_stamps": 1120,
+      "organism_labels": 0,
+      "projection_sha256": "09808353d26b8f8c27c7a941799f7a635b277117d6ab51e7c8bc33aa373a2674",
+      "rows": 1121,
+      "terms": [
+        "http://creativecommons.org/licenses/by/4.0/"
+      ],
+      "z_times": 0
+    },
+    "GoMex": {
+      "basis": [
+        "HumanObservation"
+      ],
+      "bounds": [
+        "2000-06-29",
+        "2000-07-26"
+      ],
+      "catalog_numbers": 30,
+      "dates": 18,
+      "distinct_stamps": 30,
+      "organism_labels": 0,
+      "projection_sha256": "bb1b2bd8210f644511cb7aff5a2a209bf626b4a932571483c92aaed6592781fc",
+      "rows": 30,
+      "terms": [
+        "http://creativecommons.org/licenses/by-nc/4.0/"
+      ],
+      "z_times": 0
+    },
+    "NEFSC": {
+      "basis": [
+        "MachineObservation"
+      ],
+      "bounds": [
+        "2004-06-24",
+        "2004-08-02"
+      ],
+      "catalog_numbers": 379,
+      "dates": 25,
+      "distinct_stamps": 368,
+      "organism_labels": 0,
+      "projection_sha256": "24a9afe5ea03c61f28192c2ed6e53eebfa43319ac2df409a67feff14f9fe28b0",
+      "rows": 379,
+      "terms": [
+        "http://creativecommons.org/licenses/by-nc/4.0/"
+      ],
+      "z_times": 379
+    },
+    "Webber": {
+      "basis": [
+        "MachineObservation"
+      ],
+      "bounds": [
+        "2021-03-08",
+        "2021-03-29"
+      ],
+      "catalog_numbers": 134,
+      "dates": 8,
+      "distinct_stamps": 118,
+      "organism_labels": 0,
+      "projection_sha256": "6931ea3e50f0df91a2bfba16d9808ed2bd25e24b4489bcc85a222b26bca211e4",
+      "rows": 134,
+      "terms": [
+        "http://creativecommons.org/licenses/by-nc/4.0/"
+      ],
+      "z_times": 0
+    }
+  },
+  "paper_sha256": {
+    "j04.pdf": "aaab6db98f309495fda3f759ef7ed1cb74d95df2a8fd1abec6b79059a8f6ce0e",
+    "jasj.pdf": "d173526ce9681f7f7e905b52cce75a557ed7988c4d1546a14114fce6aa9e2a79",
+    "tran.pdf": "1111d1e5d888bf3832950ab393ed7d057264f1721fb4b886eb3bfe626346ca45"
+  }
+}
