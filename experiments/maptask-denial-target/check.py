@@ -128,20 +128,27 @@ def read_choices(giver, follower, types, available, shift):
     _, gclock, greferences, _, _ = giver
     counts = Counter(k for ids, *_ in moves for k in ids)
     starts = Counter(start for _, start, *_ in moves)
+    words_at = defaultdict(list)
+    for key, (lo, hi) in fspeech.items():
+        words_at[lo].append((key, hi))
+    ongoing = set()
+    last_end = None
+    for lo, starting in sorted(words_at.items()):
+        if last_end is not None and lo < last_end:
+            ongoing.add(lo)
+        last_end = max([hi for _, hi in starting] + ([last_end] if last_end is not None else []))
     for words, start, label, abandoned, meta in moves:
         if label not in available or label == "uncodable" or abandoned == "true_aban" or meta == "true_meta":
             continue
-        onset_words = [key for key, (lo, _) in fspeech.items() if lo == start]
-        if starts[start] != 1 or len(onset_words) != 1 or counts[onset_words[0]] != 1:
-            continue
-        if any(lo < start < hi for lo, hi in fspeech.values()):
+        onset_words = words_at[start]
+        if starts[start] != 1 or len(onset_words) != 1 or counts[onset_words[0][0]] != 1 or start in ongoing:
             continue
         t = start + shift
-        if not covered(gclock, t-10, t+HORIZON) or not covered(fclock, start-10, start+HORIZON):
-            continue
-        candidates = sorted(((end, key) for end, key in greferences if t-10 <= end < t and key in types),
+        just_before = t - HORIZON
+        history = t - 10
+        candidates = sorted(((end, key) for end, key in greferences if history <= end < t and key in types),
                             reverse=True)
-        if not candidates or candidates[0][0] < t-HORIZON:
+        if not candidates or candidates[0][0] < just_before:
             continue
         absent = [(end, key) for end, key in candidates if types[key] == "absent"]
         if not absent:
@@ -149,6 +156,8 @@ def read_choices(giver, follower, types, available, shift):
         recent_ids = {key for end, key in candidates if end == candidates[0][0]}
         absent_ids = {key for end, key in absent if end == absent[0][0]}
         if len(recent_ids) != 1 or len(absent_ids) != 1 or recent_ids == absent_ids:
+            continue
+        if not covered(gclock, history, t + HORIZON) or not covered(fclock, start - 10, start + HORIZON):
             continue
         established = set()
         invalid = False
@@ -174,7 +183,7 @@ def collect(path):
             raise ValueError("Expected CC BY-SA 4.0 notice")
 
         def xml(name):
-            return minidom.parseString(archive.read(base + "Data/" + name))
+            return minidom.parseString(archive.read(base + "Data/" + name)).documentElement
 
         people = {n.getAttribute("id") for n in xml("corpus-resources/maptask-participants.xml").getElementsByTagName("speaker")}
         atlas = {n.getAttribute("id"): {e.getAttribute("id"): e for e in elements(n)
@@ -246,19 +255,20 @@ def evaluate(rows):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("zip", type=Path)
-    parser.add_argument("--compare-audit", type=Path, help="Confirm every supported row against a private scorer audit")
+    parser.add_argument("--compare-audit", type=Path, help="Confirm every eligible row against a private scorer audit")
     args = parser.parse_args()
     rows = collect(args.zip)
     audit = {F(key): sorted((g, d, F(t), a, b, c, p) for g, d, t, a, b, c, p in values)
              for key, values in json.loads(args.compare_audit.read_text(encoding="utf-8")).items()} if args.compare_audit else None
     for shift, target_rows in rows.items():
         support, score = evaluate(target_rows)
-        if audit is not None and ((shift in audit) != (score is not None) or
-                                  score is not None and sorted(target_rows) != audit[shift]):
-            raise AssertionError("Independent records differ from scorer")
+        if audit is not None:
+            comparable = target_rows if score is not None else [row[:5] + (None, row[-1]) for row in target_rows]
+            if sorted(comparable) != audit.get(shift):
+                raise AssertionError(f"Independent records differ from scorer for shift {shift}")
         print(json.dumps({"clock": str(shift), "support_moves_dialogues": support, **(score or {})}, sort_keys=True))
     if audit is not None:
-        print("Independent audit matched all supported rows.")
+        print("Independent audit matched all eligible rows.")
 
 
 if __name__ == "__main__":

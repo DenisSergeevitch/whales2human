@@ -78,6 +78,8 @@ We tried 21 statistics and 7 kinds of symbol on the building half, all listed in
 
 ## Checking the human half
 
+A [follow-up on Map Task denial targets](../../experiments/maptask-denial-target/report.md) found ten usable denials in 320 moves where the latest shared and earlier missing landmark gave different choices. The comparison stopped at its minimum support requirement.
+
 @DenisSergeevitch recomputed both whale scores with separate code. The human half is still to be checked. To make that easier, without any words or source rows:
 
 - [Counts for each group of people](../../experiments/content-test-intake.csv): conversations, speakers, runs and possible pairs, to compare a reader before any score.

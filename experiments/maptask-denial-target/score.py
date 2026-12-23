@@ -40,7 +40,7 @@ class Stream:
     moves: list
 
 
-def read_stream(xml, dialog, role, map_ids, counts):
+def read_stream(xml, dialog, role, landmarks, counts):
     stem = f"{dialog}.{role}"
     timed = f"{stem}.timed-units.xml"
     items = list(xml(f"timed-units/{timed}"))
@@ -96,14 +96,18 @@ def read_stream(xml, dialog, role, map_ids, counts):
         if node.tag != "landmark_reference" and not (node.tag == "landmark_denial" and role == "f"):
             continue
         units, broken = members(node)
-        target = lookup_pointer(node, "maptask-landmarks.xml", map_ids)
+        target = lookup_pointer(node, "maptask-landmarks.xml", landmarks)
+        endpoint = target is not None and landmarks[target]["name"] in {"start", "finish"}
         if node.tag == "landmark_denial":
             counts["invalid_denial_span"] += broken
             counts["invalid_denial_target"] += target is None
+            counts["endpoint_denial_target"] += endpoint
             if units:
-                annotations.append((units, min(words[i][0] for i in units), broken, target))
+                annotations.append((units, min(words[i][0] for i in units), broken, None if endpoint else target))
         elif broken or target is None:
             counts["invalid_reference"] += 1
+        elif endpoint:
+            counts["endpoint_reference"] += 1
         else:
             references.append((max(words[i][1] for i in units), target))
     if role == "f":
@@ -226,9 +230,11 @@ def reconstruct(path):
                 raise ValueError("Unresolved participant role")
             components[component].update(p[2] for p in participants.values())
             maps[component].add(map_id)
-            landmarks = {key: attr for key, attr in designs[map_id].items() if attr["name"] not in {"start", "finish"}}
+            landmarks = designs[map_id]
             absent, shared = set(), set()
             for key, attr in landmarks.items():
+                if attr["name"] in {"start", "finish"}:
+                    continue
                 design = tuple(attr[f] for f in ("sim", "giver_map_appears", "follower_map_appears"))
                 if design == ("same", "1", "1"):
                     shared.add(key)
@@ -277,7 +283,7 @@ def summarize(rows):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("zip", type=Path)
-    parser.add_argument("--audit", type=Path, help="Private diagnostic output for supported clocks")
+    parser.add_argument("--audit", type=Path, help="Private row audit, with targets masked at unsupported clocks")
     args = parser.parse_args()
     rows, screens, diagnostics = reconstruct(args.zip)
     print("Input diagnostics", json.dumps(diagnostics, sort_keys=True))
@@ -298,7 +304,10 @@ def main():
         verdict = "inconclusive"
     print("Verdict:", verdict)
     if args.audit:
-        audit = {str(shift): rows[shift] for shift in SHIFTS if "gain" in outputs[shift]}
+        audit = {
+            str(shift): values if "gain" in outputs[shift] else [row[:5] + (None, row[-1]) for row in values]
+            for shift, values in rows.items()
+        }
         args.audit.write_text(json.dumps(audit), encoding="utf-8")
 
 
