@@ -13,8 +13,10 @@ DATA_DIR/13308835/foraging_data.csv, and builds a conservative recording interva
 where D is the longest mean per-file span seen in any multi-file deployment
 ((last start - first start) / (files - 1)), so a short last file is never cut off.
 Every pair of deployments with different tags is checked for overlap, by population,
-under three clock assumptions for tag 244 in 2010, whose header date reads one day
-after its file names: as read, shifted -24 h, and both. Same-tag pairs cannot overlap.
+under three clock readings: (1) as read; (2) every header whose date differs from its
+file-name day shifted -24 h (oo09_245b, oo10_261m, oo10_264m, oo10_265m, oo11_224b);
+(3) only tag 244 in 2010 shifted -24 h, an inconsistent reading kept for transparency.
+Same-tag pairs cannot overlap and are skipped.
 Header layout is inferred (see check.py). Standard library only (plus heads.py).
 """
 import csv

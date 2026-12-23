@@ -1,4 +1,4 @@
-"""Killer-whale DTag records (Tennessen et al. 2024; SOURCES.md S-KWDTAG): loader, sanity check and pair audit.
+"""Killer-whale DTag records (Tennessen et al. 2024; SOURCES.md S1850K for the table, S-KW-DTAG for the audio headers): loader, sanity check and pair audit.
 
 Usage:
     python3 -I experiments/kw_dtag/check.py DATA_DIR

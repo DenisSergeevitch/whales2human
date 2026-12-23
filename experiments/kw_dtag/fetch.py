@@ -6,8 +6,10 @@ Usage:
 Each file is downloaded to a unique temporary name, checked against the MD5
 that Zenodo publishes for it, and only then renamed into DATA_DIR/RECORD_ID/.
 A file already present with the right MD5 is reused. The SHA-256 of every
-verified file is printed, so it can be compared with experiments/inputs.sha256.
-Standard library only. Source credit: SOURCES.md, entry S-KWDTAG.
+verified file is printed, so it can be compared with experiments/orca-side/inputs.sha256
+(the S1850K hashes recorded by #1850 for record 13308835).
+Standard library only. Source credit: SOURCES.md, entry S1850K for record 13308835
+and S-KW-DTAG for the audio records 13333019 and 13328931.
 """
 import hashlib
 import json
