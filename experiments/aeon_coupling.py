@@ -2,16 +2,15 @@
        python3 -s -E experiments/aeon_coupling.py --scan CLICKS_DIR FILES.csv [--split held]
        python3 -s -E experiments/aeon_coupling.py --supply CLICKS_DIR FILES.csv [--split dev] [--procs N] [--out TABLE.pkl]
        python3 -s -E experiments/aeon_coupling.py --count CLICKS_DIR FILES.csv [--split held] [--out COUNTS.csv]
-       python3 -s -E experiments/aeon_coupling.py --moved CLICKS_DIR FILES.csv [--moves N] [--sizes MS ... [--km LO HI]] [--real | --never-met N] --out ROWS.npz
        python3 -s -E experiments/aeon_coupling.py --test
 
-The 2 ms push of T-1171 at AEON's Northeast Channel recorder. Implements aeon-coupling-plan.md. This is adeon_coupling.py
-(#1545) with a new split, its repaired turns (every file fills every place of the null), and pairs of nearly equal or double
-pace left out, because they look coupled without any push.
+The 2 ms push of T-1171 at AEON's Northeast Channel recorder: split, click tables, tracks, counts and planted pushes. Implements
+aeon-coupling-plan.md; the score is in aeon_coupling_lag.py. This is adeon_coupling.py (#1545) with a new split, and pairs of
+nearly equal or double pace left out, because they look coupled without any push.
 Clicks and directions: adeon-onsets/acoustic.py (T-1152). Beat: the unchanged beat_pace.py of T-1171.
 
-Without --real no score of two whales at the same time leaves this script: for them only the information is kept, and
---supply sets every whale's own changes to zero before it forms a pair. On held-out files only --count runs before --public.
+No score leaves this script. --supply sets every whale's own changes to zero before it forms a pair. On held-out files only
+--count runs before --public.
 """
 
 import argparse
@@ -102,8 +101,9 @@ def follow(time, u):
     """Chain clicks by direction alone."""
     alive, done = [], []
     for i, t in enumerate(time):
-        done += [k for k in alive if t - k[0] > bp.FORGET]
-        alive = [k for k in alive if t - k[0] <= bp.FORGET]
+        old = [round((t - k[0]) * FS) > bp.FORGET * FS for k in alive]  # in samples, so that rounding decides nothing
+        done += [k for k, o in zip(alive, old, strict=True) if o]
+        alive = [k for k, o in zip(alive, old, strict=True) if not o]
         off = angle(np.array([k[1] for k in alive]), u[i]) if alive else np.array([np.inf])
         j = int(np.argmin(off))
         if off[j] < GATE:
@@ -121,6 +121,7 @@ def train(name, c, start=0.0):
     x = bp.Train(name, c[:, 0] + start, np.zeros(len(c)))
     bins = ((c[:, 0] + start) // bp.BIN).astype(int)
     x.way = {int(b): (m := np.median(c[bins == b, 4:], 0)) / np.linalg.norm(m) for b in np.unique(bins)}
+    x.raw = c
     x.up, x.level, x.ratio = float(np.median(c[:, 6])), float(np.median(c[:, 1])), float(np.median(c[:, 2]))
     return x
 
@@ -264,29 +265,7 @@ def scan(job):
     return ""
 
 
-# ---------------------------------------------------------------- pairs that are minutes apart, with and without a push
-
-
-def turned(A, by, bins):
-    """A's clicks moved by some bins inside the file, those past its end put at its start."""
-    long = bins * bp.BIN
-    t = A.t[A.t < long]
-    t = np.sort((t + by * bp.BIN) % long)
-    if len(t) < bp.LEAST:
-        return None
-    new = bp.Train(A.name, t, np.zeros(len(t)))
-    seam = np.searchsorted(t, by * bp.BIN) - 1  # the interval across the seam never happened
-    if 0 <= seam < len(new.ok):
-        new.ok[seam] = False
-    new.way = {(b + by) % bins: v for b, v in A.way.items() if b < bins}
-    return new
-
-
-def moves(seconds, short=3):
-    """Turns of at least two minutes either way, or 30 s in a file under six minutes, where two minutes leave only six (#1545)."""
-    bins = int(seconds // bp.BIN)
-    least = bp.MOVES[0] if bins >= 36 else short
-    return bins, range(least, bins - least + 1)
+# ---------------------------------------------------------------- a push made at the whale
 
 
 def detour(x, km, rng):
@@ -327,86 +306,6 @@ def push(B, heard, size, rng, late=None):
     new.name, new.way = B.name, B.way
     new.set(np.array(t))
     return new
-
-
-def apart(job):
-    """Rows of (file, turn, size, day, excess, information, spread, window, B, pace ratio) with every A turned (moves).
-    Only with real, turn -1 holds the pairs at the same moment. With donor, A comes from that file instead: whales that never
-    met, so that turn -1 is a data set in which no push is possible."""
-    n, path, day, mem, count, sizes, real, donor, km = job
-    z, out = np.load(path), []
-    x = tracks(z["c"])
-    from_ = tracks(np.load(donor)["c"]) if donor else x
-    bins, able = moves(float(z["seconds"]))
-    rng = np.random.default_rng([bp.SEED, n])
-    turns = [(k, int(by)) for k, by in enumerate(np.resize(rng.permutation(able), count))]
-    for k, by in [(-1, 0)] * real + turns:
-        others = [a for t in from_ if (a := turned(t, by, bins)) is not None] if by else from_
-        for size in sizes:  # each push has its own seed, so that the list of sizes changes nothing
-            for B in x:
-                heard = [A for A in others if (donor or A.name != B.name) and A.t[0] < B.t[-1] and A.t[-1] > B.t[0]]
-                if not heard:
-                    continue
-                own = [bp.SEED, n, k + 1, round(1000 * size), B.name]
-                late = detour(x, km, np.random.default_rng([*own[:-1], 999])) if size and km else None
-                C = push(B, heard, size, np.random.default_rng(own), late) if size else B
-                units = {w[0]: w[3] for w in C.windows}
-                for A in heard:
-                    for r in bp.beat_terms(A, C, mem, 0):
-                        if usable(A, C, r[6]):
-                            out.append((n, k, size, day, r[0] - r[1], r[2], units[r[6]], r[6], B.name, pace(A, C, r[6])))
-    return out
-
-
-def alone(job):
-    """Sums behind bp.memory for one file."""
-    path, day = job
-    total = np.zeros((2, bp.LAGS + 1))
-    for t in tracks(np.load(path)["c"]):
-        for _, k, e, _ in t.windows:
-            full = np.full(k[-1] - k[0] + 1, np.nan)
-            full[k - k[0]] = e
-            for g in range(bp.LAGS + 1):
-                two = full[: len(full) - g] * full[g:]
-                total[:, g] += np.nansum(two), (~np.isnan(two)).sum()
-    return day, total
-
-
-def strangers(jobs, later):
-    """{file: partner} for files that start so many times 20 minutes apart on one date, each file in one pair. Lengths repeat
-    every three files."""
-    at = {(date(r), Path(r["path"]).stem.split(".")[0], round(second(r) / 1200)): p for p, r in jobs}
-    out = {}
-    for (d, rec, k), p in sorted(at.items()):
-        q = at.get((d, rec, k + later))
-        if q and p not in out and q not in out:
-            out[p], out[q] = q, p
-    return out
-
-
-def second(row):
-    t = row["path"].split(".")[-2][9:]
-    return int(t[:2]) * 3600 + int(t[2:4]) * 60 + int(t[4:6])
-
-
-def moved(jobs, args):
-    """All whales of a date share one memory of their own changes."""
-    days = sorted({date(r) for _, r in jobs})
-    number = {d: i for i, d in enumerate(days)}
-    todo = [(p, number[date(r)]) for p, r in jobs]
-    total = defaultdict(lambda: np.zeros((2, bp.LAGS + 1)))
-    with multiprocessing.get_context("fork").Pool(args.procs) as pool:
-        for day, x in pool.imap_unordered(alone, todo, chunksize=4):
-            total[day] += x
-        donor = strangers(jobs, args.never_met) if args.never_met else {p: None for p, _ in todo}
-        todo = [
-            (n, p, d, total[d][0] / np.maximum(total[d][1], 1), args.moves, args.sizes, args.real or bool(donor[p]), donor[p], args.km)
-            for n, (p, d) in enumerate(todo)
-            if p in donor
-        ]
-        rows = [r for part in pool.imap_unordered(apart, todo, chunksize=2) for r in part]
-    np.savez_compressed(args.out, rows=np.array(rows), days=np.array(days), real=args.real)
-    print(f"{len(rows)} rows of {len(days)} dates")
 
 
 def report_counts(done, out):
@@ -452,8 +351,6 @@ def self_test():
     assert sorted(len(x.t) for x in got) == [280, 300]  # the echo is gone
     one, two = (next(x for x in got if abs(x.t[0] - s[0]) < 1e-9) for s in (a, b))
     assert not echoes(one, two, 1) and abs(gap(one, two, 1, 6, 0) - 90) < 2
-    far = turned(one, 13, 25)
-    assert len(far.t) == (one.t < 250).sum() and not far.ok[np.searchsorted(far.t, 130) - 1] and 11 in far.way
     # a pair of equal or double pace is left out, others stay
     for ratio, good in ((1, False), (1.03, False), (0.97, False), (2.02, False), (1.2, True), (0.6, True), (1.5, True)):
         a, b = (bp.Train(n, t, np.zeros(len(t))) for n, t in enumerate((np.arange(0, 60, 0.7), np.arange(0.31, 60, 0.7 * ratio))))
@@ -464,9 +361,6 @@ def self_test():
     shift = lambda A, B, t: np.full(len(t), 0.4)  # noqa: E731
     same = push(two, [bp.Train(one.name, one.t + 0.4, np.zeros(len(one.t)))], 2.2, rng, lambda A, B, t: np.zeros(len(t)))
     assert np.allclose(push(two, [one], 2.2, rng, shift).t, same.t, atol=1e-6)
-    # every file fills all places of the null
-    for able, n in ((moves(299.0)[1], 24), (moves(539.0)[1], 30)):
-        assert len(able) == n and len(np.resize(rng.permutation(able), 30)) == 30
     # no encounter can lie on both sides: the committed split keeps its distance, and is the one the rule gives
     with Path(__file__).with_name("aeon-coupling-dates.csv").open(newline="") as f:
         split = {r["date"]: r["part"] for r in csv.DictReader(f)}
@@ -482,13 +376,7 @@ def main():
     ap.add_argument("--frame", nargs=2, type=Path, metavar=("LISTING", "DATES"))
     ap.add_argument("--supply", nargs=2, type=Path, metavar=("CLICKS_DIR", "FILES"))
     ap.add_argument("--count", nargs=2, type=Path, metavar=("CLICKS_DIR", "FILES"), help="tracks one by one; the only count allowed on held-out files")
-    ap.add_argument("--moved", nargs=2, type=Path, metavar=("CLICKS_DIR", "FILES"))
     ap.add_argument("--scan", nargs=2, type=Path, metavar=("CLICKS_DIR", "FILES"))
-    ap.add_argument("--moves", type=int, default=12)
-    ap.add_argument("--sizes", type=float, nargs="+", default=[0.0])
-    ap.add_argument("--real", action="store_true", help="with --moved, also pairs at the same moment")
-    ap.add_argument("--never-met", type=int, default=0, metavar="N", help="development only: A from the file N x 20 minutes away")
-    ap.add_argument("--km", type=float, nargs=2, help="planted pushes travel: limits of the drawn distances to the recorder")
     ap.add_argument("--split", default="dev")
     ap.add_argument("--public", action="store_true", help="the plan is frozen and public and its gate is passed")
     ap.add_argument("--procs", type=int, default=1)
@@ -497,13 +385,11 @@ def main():
     a = ap.parse_args()
     if a.test:
         return self_test()
-    if a.never_met and a.split != "dev":
-        raise SystemExit("never-met pairs are a check on development files")
-    if a.split != "dev" and (a.moved or a.supply) and not a.public:
+    if a.split != "dev" and a.supply and not a.public:
         raise SystemExit("held-out files: nothing that pairs two whales, real, turned or planted, before the plan is public")
     if a.frame:
         return frame(*a.frame)
-    folder, files = a.supply or a.moved or a.scan or a.count
+    folder, files = a.supply or a.scan or a.count
     with files.open(newline="") as f:
         rows = [r for r in csv.DictReader(f) if r["split"] == a.split and r.get("species") != "thin"]
     if a.scan:
@@ -513,8 +399,6 @@ def main():
         return print(f"{len(rows)} files, {len(bad)} failed", *bad, sep="\n")
     jobs = [(p, r) for r in rows if (p := folder / f"{Path(r['path']).stem}.npz").exists()]
     print(f"{len(jobs)} of {len(rows)} files of the split {a.split}")
-    if a.moved:
-        return moved(jobs, a)
     with multiprocessing.get_context("fork").Pool(a.procs) as pool:
         done = pool.map(count if a.count else supply, jobs, chunksize=4)
     if a.count:

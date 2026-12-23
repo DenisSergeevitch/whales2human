@@ -1,165 +1,118 @@
-"""Usage: python3 -s -E experiments/aeon_coupling_control.py CLICKS_DIR FILES.csv --out ROWS.npz [--files-used N] [--procs N] | --report ROWS.npz
+"""Usage: python3 -s -E experiments/aeon_coupling_control.py CLICKS_DIR FILES.csv --out ROWS.npz [--files-used N] [--part K/N] [--procs N]
+       python3 -I experiments/aeon_coupling_control.py --report ROWS.npz ...
 
-Does the detector make or lose a 2 ms push at AEON's recorder? This is adeon_coupling_control.py (#1545) with the pair rules
-of aeon_coupling.py. Development files only; audio is streamed and only numbers stay.
-
-added:   a file added to the one an hour later goes through the unchanged detector. Whales of the two halves never heard
-         each other, so a beat between them is made by the method (the control of T-1171).
-planted: the loud clicks of a file's whales are cut out and laid into the file an hour later, at times pushed by the
-         clicks of the whales there. The detector must return the push. The same clicks give the error of a click's time.
+How much of a push does the sound keep at AEON's recorder, and does the detector make one? A whale of one development file is
+cut out click by click and laid into another file of its encounter, an hour or more away, at times pushed by the whales there.
+The unchanged detector and tracker run on the sum. The same whale, callers and push are also compared in click tables. Whales
+of two files never heard each other. The design is that of #1545's overlay. Audio is streamed and only numbers stay.
 """
 
 import argparse
 import csv
 import multiprocessing
-import sys
 from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-import aeon_coupling as ac
-import beat_pace as bp
-
-LATER = 3  # files, one hour
-EACH = (0.001, 4.0)  # s and degrees within which a click of a sum is a known one
-MATCH, ALIEN = 0.7, 0.1  # least share of a track's clicks from one half, largest from the other (T-1171)
-LOUD = 20.0  # dB over the noise, median level of a whale whose clicks are planted
-CUT = (0.006, 0.020)  # s kept before and after a click, with 2 ms of fade
-SIZES = (0.0, 2.2, 4.0)  # ms
+SIZES = (0.0, 5.0)  # ms
+CUT, FADE = (0.006, 0.020), 0.002  # s kept before and after a click, and faded at both ends
+HIT = 32  # samples (2 ms) within which a found click is a laid one
 
 
-def start(row, later=0):
-    """Recorder and start of a file, to the nearest 20 minutes, because starts wander by a second or two."""
-    name, at = Path(row["path"]).name.split(".")[:2]
-    return name, round((datetime.strptime(at, "%Y%m%dT%H%M%SZ") - datetime(2022, 1, 1)).total_seconds() / 1200 + later / 1200)
+def start(row):
+    at = Path(row["path"]).name.split(".")[1]
+    return round((datetime.strptime(at, "%Y%m%dT%H%M%SZ") - datetime(2022, 1, 1)).total_seconds() / 1200)
 
 
-def known(c, c0):
-    """Which rows of c are also in c0, and by how much their times differ (s)."""
-    out, off = np.zeros(len(c), bool), np.full(len(c), np.nan)
-    for i, r in enumerate(c):
-        lo, hi = np.searchsorted(c0[:, 0], [r[0] - 0.010, r[0] + 0.010])
-        near = [j for j in range(lo, hi) if ac.angle(c0[j, 4:], r[4:]) < EACH[1]]
-        if near:
-            d = min((r[0] - c0[j, 0] for j in near), key=abs)
-            off[i], out[i] = d, abs(d) <= EACH[0]
-    return out, off
+def floors(x):
+    """The detector's own noise, one value a quarter of a second."""
+    from scipy.signal import butter, sosfilt
+
+    h = np.abs(sosfilt(butter(3, [1900, 7400], fs=16000, btype="bandpass", output="sos"), x[:, 0]))
+    return np.median(h[: len(h) // 4000 * 4000 : 8].reshape(-1, 500), 1) / 0.67449 + 1e-10
 
 
-def rows(tag, x, mem, seconds, half=None):
-    """Pairs at the same moment (turn 0) and turned, as (tag, turn, excess, information, spread)."""
-    out = []
-    bins, able = ac.moves(seconds)
-    turns = [0, *np.random.default_rng(len(x)).permutation(able)[:8]]
-    for by in turns:
-        for A in x:
-            T = ac.turned(A, int(by), bins) if by else A
-            for B in x:
-                if T is None or A is B or (half and not (half[A.name] and half[B.name] and half[A.name] != half[B.name])):
-                    continue
-                units = {w[0]: w[3] for w in B.windows}
-                for r in bp.beat_terms(T, B, mem, 0):
-                    if ac.usable(T, B, r[6]):
-                        out.append((tag, by, r[0] - r[1], r[2], units[r[6]]))
-    return out
-
-
-def lay(x, y, t, new):
-    """y with the clicks of x at times t laid at times new."""
-    y, a, b, fade = y.copy(), int(CUT[0] * ac.FS), int(CUT[1] * ac.FS), int(0.002 * ac.FS)
-    w = np.ones(a + b)
-    w[:fade], w[-fade:] = np.linspace(0, 1, fade), np.linspace(1, 0, fade)
-    for p, q in zip(np.rint(t * ac.FS).astype(int), np.rint(new * ac.FS).astype(int), strict=True):
+def lay(x, y, t, new, every, gain):
+    """y with the clicks of x at samples t laid at samples new. A piece ends 3 ms before the next click of any whale in x."""
+    y, a, f = y.copy(), int(CUT[0] * 16000), int(FADE * 16000)
+    after = every[np.minimum(np.searchsorted(every, t + 1), len(every) - 1)]
+    for p, q, n in zip(t, new, np.where(after > t, after - t, 10**6), strict=True):
+        b = int(min(CUT[1] * 16000, max(80, n - 48)))
+        w = np.ones(a + b)
+        w[:f], w[-f:] = np.linspace(0, 1, f), np.linspace(1, 0, f)
         if a <= p < len(x) - b and a <= q < len(y) - b:
-            y[q - a : q + b] += (x[p - a : p + b] * w[:, None]).astype("f4")
+            y[q - a : q + b] += (gain * x[p - a : p + b] * w[:, None]).astype("f4")
     return y
 
 
+def hits(t, of):
+    j = np.clip(np.searchsorted(of, t), 1, len(of) - 1)
+    return np.minimum(abs(t - of[j - 1]), abs(of[j] - t)) <= HIT
+
+
 def one(job):
-    folder, row, later, mem = job
+    import aeon_coupling as ac
+    import aeon_coupling_lag as lag
+
+    n, folder, two, mem, day = job
+    out, facts = [], []
     try:
-        x, y = ac.audio(row), ac.audio(later)
+        sound = [ac.audio(r) for r in two]
     except Exception as e:
-        return repr(e), [], []
-    n = min(len(x), len(y))
-    x, y = x[:n], y[:n]
-    cx, cy = (np.load(folder / f"{Path(r['path']).stem}.npz")["c"] for r in (row, later))
-    out, off = [], []
-    # added
-    c = ac.clicks(x + y)
-    (one_, d1), (two, d2) = known(c, cx), known(c, cy)
-    off += [("added", v, lev) for v, lev in zip(np.r_[d1, d2], np.r_[c[:, 1], c[:, 1]]) if v == v]
-    half, got = {}, ac.tracks(c)
-    for t in got:
-        i = np.searchsorted(c[:, 0], t.t - 1e-9)
-        a, b = (one_[i] & ~two[i]).mean(), (two[i] & ~one_[i]).mean()
-        half[t.name] = 1 if a >= MATCH and b <= ALIEN else 2 if b >= MATCH and a <= ALIEN else 0
-    out += rows("added", got, mem, n / ac.FS, half)
-    # planted
-    there = ac.tracks(cy)
-    rng = np.random.default_rng(len(cx))
-    for B in [t for t in ac.tracks(cx) if t.level >= LOUD][:3]:
-        heard = [A for A in there if A.t[0] < B.t[-1] and A.t[-1] > B.t[0]]
-        if not heard:
-            continue
-        for size in SIZES:
-            C = bp.couple("beat", B, heard, 0, size, rng) if size else B
-            c = ac.clicks(lay(x, y, B.t, C.t))
-            want = np.median(np.array(list(B.way.values())), 0)
-            i = np.searchsorted(c[:, 0], C.t)
-            for t in C.t:
-                lo, hi = np.searchsorted(c[:, 0], [t - 0.010, t + 0.010])
-                near = [c[j, 0] - t for j in range(lo, hi) if ac.angle(c[j, 4:], want / np.linalg.norm(want)) < 12]
-                off.append((f"planted {size}", min(near, key=abs) if near else np.nan, B.level))
-            for D in ac.tracks(c):
-                if (np.abs(C.t[np.clip(np.searchsorted(C.t, D.t), 1, len(C.t) - 1)] - D.t) < 0.002).mean() + (
-                    np.abs(C.t[np.clip(np.searchsorted(C.t, D.t), 1, len(C.t) - 1) - 1] - D.t) < 0.002
-                ).mean() < MATCH:
-                    continue
-                for label, who in ((f"ideal {size}", C), (f"planted {size}", D)):
-                    units = {w[0]: w[3] for w in who.windows}
-                    for A in heard:
-                        if ac.gap(A, D, int(D.t[0] // bp.BIN), 54, 0) < bp.APART:
-                            continue
-                        for r in bp.beat_terms(A, who, mem, 0):
-                            if ac.usable(A, who, r[6]):
-                                out.append((label, 0, r[0] - r[1], r[2], units[r[6]]))
-    return "", out, off
+        return repr(e), out, facts
+    paths = [folder / f"{Path(r['path']).stem}.npz" for r in two]
+    m = min(map(len, sound))
+    for i in (0, 1):
+        x, y = sound[i][:m], sound[1 - i][:m]
+        X, Y = lag.whales(paths[i])[0], lag.whales(paths[1 - i])[0]
+        every, fx, fy = np.rint(np.load(paths[i])["c"][:, 0] * ac.FS).astype(int), floors(x), floors(y)
+        for B in X:
+            heard = [A for A in Y if A.t[0] < B.t[-1] and A.t[-1] > B.t[0]]
+            if not heard:
+                continue
+            k = slice(int(B.t[0] // 4000), int(B.t[-1] // 4000) + 1)
+            gain = np.median(fy[k]) / np.median(fx[k])  # as far over the noise as at home
+            for size in SIZES:
+                C = lag.pushed(B, [lag.seconds(A) for A in heard], size, lambda A, b, t: np.zeros(len(t)))
+                c = ac.clicks(lay(x, y, B.t, C.t, every, gain))
+                T = lag.whales(c)[0]
+                laid = {q.name: hits(q.t, C.t).mean() for q in T}
+                found = hits(C.t, np.rint(c[:, 0] * ac.FS).astype(int)).sum() if len(c) > 1 else 0
+                for tag, As, Bs in ((0, Y, [C]), (1, [q for q in T if laid[q.name] <= 0.5], [q for q in T if laid[q.name] > 0.5])):
+                    s = np.zeros(6)
+                    for A in As:
+                        for D in Bs:
+                            lag.pair(A.t, A.level, -1, A.way, 0, D.t, D.level, D.way, mem, lag.VAR, lag.POWERS, s)
+                    out.append((n, day, i, B.name, size, tag, *s))
+                facts.append((n, size, len(C.t), found))
+    return "", out, facts
 
 
-def amplitude(r, floor=8.0, cap=6.0):
-    """The scorer's beat of rows (any, excess, information, spread)."""
-    w = np.minimum(1, (r[:, 3] / floor) ** 4)
-    return 2 * (w * np.minimum(r[:, 1], cap * np.sqrt(r[:, 2]))).sum() / (w * r[:, 2]).sum()
+def report(paths):
+    z = [np.load(p) for p in paths]
+    r, f = (np.concatenate([q[k] for q in z]) for k in ("rows", "facts"))
+    rng, days = np.random.default_rng(0), np.unique(r[:, 1])
 
+    def beat(w, size, tag):
+        q = r[(r[:, 4] == size) & (r[:, 5] == tag)]
+        u = w[np.searchsorted(days, q[:, 1])]
+        return (u * q[:, 7]).sum() / (u * q[:, 8]).sum()
 
-def report(path):
-    z, rng = np.load(path), np.random.default_rng(0)
-    tag, rows_, kind, off = z["tag"], z["rows"], z["otag"], z["off"]
-    a = rows_[tag == "added"]
-    real, by = a[a[:, 1] == 0], {}
-    for f in np.unique(a[:, 0]):
-        m = a[(a[:, 0] == f) & (a[:, 1] > 0)]
-        if len(m):
-            by[f] = [m[m[:, 1] == k] for k in np.unique(m[:, 1])]  # only turns that exist
-    base = np.array([amplitude(np.concatenate([d[rng.integers(len(d))] for d in by.values()])[:, 1:]) for _ in range(999)])
-    seen = amplitude(real[:, 1:])
-    print(f"added files: {len(real)} pair-minutes of whales from two files in {len(np.unique(real[:, 0]))} sums; beat {seen:+.2f}, turned {base.mean():+.2f} ({base.std():.2f}) ms2, p {(1 + (base >= seen).sum()) / 1000:.3f}")
-    for size in SIZES[1:]:
-        for name in ("ideal", "planted"):
-            x, y = rows_[tag == f"{name} {size}"], rows_[tag == f"{name} 0.0"]
-            some, gain = np.unique(np.r_[x[:, 0], y[:, 0]]), []
-            fx, fy = ({f: q[q[:, 0] == f] for f in some} for q in (x, y))
-            for _ in range(400):
-                g = rng.choice(some, len(some))
-                gain.append(amplitude(np.concatenate([fx[f] for f in g])[:, 1:]) - amplitude(np.concatenate([fy[f] for f in g])[:, 1:]))
-            print(f"push of {size} ms laid into the sound, {'exact click times' if name == 'ideal' else 'times from the detector'}: beat above the unpushed copy {amplitude(x[:, 1:]) - amplitude(y[:, 1:]):+.1f} ({np.std(gain):.1f}) ms2")
-    d = 1000 * off[np.char.startswith(kind, "planted"), 0]
-    g = np.abs(d[~np.isnan(d)])
-    print(f"laid clicks: {len(d)}, found {len(g) / len(d):.3f}; within 0.3 ms {(g <= 0.3).mean():.3f}, off by more than 1 ms {(g > 1).mean():.3f}")
+    def line(w):
+        a = [[beat(w, s, tag) for s in SIZES] for tag in (0, 1)]
+        return a[0][0], a[1][0], a[0][1] - a[0][0], a[1][1] - a[1][0], (a[1][1] - a[1][0]) / (a[0][1] - a[0][0])
+
+    seen = line(np.ones(len(days)))
+    many = np.array([line(np.bincount(rng.integers(0, len(days), len(days)), minlength=len(days))) for _ in range(2000)])
+    print(f"{sum(int(q['used']) for q in z)} pairs of files, {len(days)} dates, {len(r) // (2 * len(SIZES))} whales laid at each size")
+    for name, v, q in zip(("beat without a push, tables", "the same in sound", f"added by {SIZES[1]} ms, tables", "the same in sound", "sound over tables"), seen, many.T, strict=True):
+        print(f"  {name}: {v:+.2f} (95% {np.quantile(q, 0.025):+.2f} to {np.quantile(q, 0.975):+.2f}, dates redrawn)")
+    print(f"  sound less tables without a push: {seen[1] - seen[0]:+.2f} (SE {(many[:, 1] - many[:, 0]).std():.2f}) ms2; laid clicks found {f[:, 3].sum() / f[:, 2].sum():.3f} of {f[:, 2].sum():.0f}")
+    for tag in (0, 1):
+        q = r[(r[:, 5] == tag) & (r[:, 4] == 0)]
+        print(f"  {'sound' if tag else 'tables'}: {q[:, 9].sum():.0f} pair-minutes, information {q[:, 8].sum():.1f}")
 
 
 def main():
@@ -167,42 +120,47 @@ def main():
     ap.add_argument("folder", type=Path, nargs="?")
     ap.add_argument("files", type=Path, nargs="?")
     ap.add_argument("--out", type=Path)
-    ap.add_argument("--report", type=Path, metavar="ROWS")
-    ap.add_argument("--files-used", type=int, default=150)
+    ap.add_argument("--report", type=Path, nargs="+", metavar="ROWS")
+    ap.add_argument("--files-used", type=int, default=300, help="pairs of files")
+    ap.add_argument("--part", default="0/1")
     ap.add_argument("--procs", type=int, default=1)
     a = ap.parse_args()
     if a.report:
         return report(a.report)
+    import sys
+
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import aeon_coupling as ac
+    import aeon_coupling_lag as lag
+    from aeon_coupling_score import encounters
+
     with a.files.open(newline="") as f:
-        table = [r for r in csv.DictReader(f) if r["split"] == "dev"]
-    at = {start(r): r for r in table}
-    pairs = [(r, at[k]) for r in table if (k := start(r, 3600)) in at]
+        rows = [r for r in csv.DictReader(f) if r["split"] == "dev"]
+    names = sorted({ac.date(r) for r in rows})
+    met = dict(zip(names, encounters(names), strict=True))
+    total = defaultdict(lambda: np.zeros((2, 7)))
     with multiprocessing.get_context("fork").Pool(a.procs) as pool:
-        count = pool.map(whales, [(a.folder, r) for r, _ in pairs], chunksize=4)
-        many = dict(zip((r["path"] for r, _ in pairs), count, strict=True))
-        good = [(r, s) for r, s in pairs if many[r["path"]] and many.get(s["path"], 1)]
-        good = [good[i] for i in np.random.default_rng(bp.SEED).permutation(len(good))[: a.files_used]]
-        days = sorted({ac.date(r) for r, _ in good})
-        total = defaultdict(lambda: np.zeros((2, bp.LAGS + 1)))
-        todo = [(a.folder / f"{Path(r['path']).stem}.npz", days.index(ac.date(r))) for r, _ in good]
-        for d, x in pool.imap_unordered(ac.alone, todo):
-            total[d] += x
-        jobs = [(a.folder, r, s, total[d][0] / np.maximum(total[d][1], 1)) for (r, s), (_, d) in zip(good, todo, strict=True)]
-        print(f"{len(good)} of {len(pairs)} pairs of files", flush=True)
-        rows_, offs, failed = [], [], 0
-        for n, (bad, o, f) in enumerate(pool.imap(one, jobs)):
-            failed += bool(bad)
-            rows_ += [(n, *r) for r in o]
-            offs += f
-    tag = np.array([r[1] for r in rows_])
-    np.savez_compressed(a.out, tag=tag, rows=np.array([(r[0], *r[2:]) for r in rows_], float),
-                        otag=np.array([o[0] for o in offs]), off=np.array([o[1:] for o in offs], float))
-    print(f"failed {failed}; {len(rows_)} rows")
-
-
-def whales(job):
-    folder, r = job
-    return len(ac.tracks(np.load(folder / f"{Path(r['path']).stem}.npz")["c"]))
+        for r, (t, _) in zip(rows, pool.imap(lag.memory, [a.folder / f"{Path(r['path']).stem}.npz" for r in rows], 8), strict=True):
+            total[ac.date(r)] += t
+    rng = np.random.default_rng(20261226)
+    good, pairs, used = [r for r in rows if int(r["ordered_pairs"]) >= 2], [], set()
+    for i in rng.permutation(len(good)):
+        r = good[i]
+        near = [j for j, q in enumerate(good) if j not in used and j != i and met[ac.date(q)] == met[ac.date(r)] and abs(start(q) - start(r)) >= 3 and abs(int(q["size"]) / int(r["size"]) - 1) < 0.35]
+        if i not in used and near:
+            j = int(rng.choice(near))
+            used |= {i, j}
+            pairs.append((r, good[j]))
+    k, m = map(int, a.part.split("/"))
+    jobs = [(n, a.folder, p, total[ac.date(p[0])][0] / np.maximum(total[ac.date(p[0])][1], 1), names.index(ac.date(p[0]))) for n, p in enumerate(pairs[: a.files_used])][k::m]
+    print(f"{len(jobs)} of {len(pairs)} pairs of files", flush=True)
+    done, facts, bad = [], [], 0
+    with multiprocessing.get_context("fork").Pool(a.procs) as pool:
+        for n, (e, o, f) in enumerate(pool.imap_unordered(one, jobs), 1):
+            bad, done, facts = bad + bool(e), done + o, facts + f
+            if n % 20 == 0 or n == len(jobs):  # what is there so far; only the last one counts
+                np.savez_compressed(a.out, rows=np.array(done), facts=np.array(facts), used=n - bad)
+                print(n, bad, flush=True)
 
 
 if __name__ == "__main__":

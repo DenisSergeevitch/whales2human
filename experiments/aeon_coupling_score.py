@@ -1,47 +1,24 @@
-"""Usage: python3 -I experiments/aeon_coupling_score.py ROWS.npz PLANTED.npz [--power SIMS [--encounters M]] | --gate MET.npz ... | --test
+"""Usage: python3 -I experiments/aeon_coupling_score.py --gate NEVER.npz ... [--limit P]
+       python3 -I experiments/aeon_coupling_score.py --power PUSH.npz ... --files FILES.csv [--limit P] [--sets N]
+       python3 -I experiments/aeon_coupling_score.py --score REAL.npz PLANTED.npz [--limit P]
+       python3 -I experiments/aeon_coupling_score.py --test
 
-The beat of T-1171 at AEON's Northeast Channel, from the rows of aeon_coupling.py --moved. Implements aeon-coupling-plan.md.
-Without --power, ROWS must hold the pairs at the same moment (--real); they are compared with the turned ones and the
-reading is printed. The weights are those of adeon_coupling_score.py (#1545). New: whole encounters are left out and
-redrawn, the richest files are left out together, and pairs near in pace are left out with a wider limit.
+From the sums of aeon_coupling_lag.py to p. Implements aeon-coupling-plan.md. A data set is a list of files, or of two files laid
+over each other. Its score is the sum over them at slide 0. A comparison set takes one of the 25 slides of every file at random.
 """
 
 import argparse
+import csv
+from collections import Counter
 from datetime import date
 from pathlib import Path
 
 import numpy as np
 
-FLOOR, CAP = 8.0, 6.0  # ms, and roots of the information: no pair-minute may count for more
-ALPHA, LEFT, CLAIM, DRAWS, SEED = 0.05, 0.05, 2.2, 9999, 20261224
-SHARP = 1.95  # ms2, the largest SD of the turned data sets that finds CLAIM four times in five (CLAIM ** 2 / 2.49)
-TOP, WIDE, JOIN = 5, 0.10, 2  # richest files left out together; wider limit on pace; days that still join an encounter
-
-
-def sums(rows, files, floor=FLOOR, cap=CAP):
-    """Files by turns by (twice the weighted excess, weighted information)."""
-    n, k = np.searchsorted(files, rows[:, 0].astype(int)), rows[:, 1].astype(int)
-    k -= k.min(initial=0)
-    w = np.minimum(1, (rows[:, 6] / floor) ** 4)
-    out = np.zeros((len(files), k.max(initial=0) + 1, 2))
-    np.add.at(out, (n, k, 0), 2 * w * np.minimum(rows[:, 4], cap * np.sqrt(rows[:, 5])))
-    np.add.at(out, (n, k, 1), w * rows[:, 5])
-    return out
-
-
-def draw(table, count, rng):
-    """Data sets by files by sums: every file takes one of its turns at random."""
-    return table[np.arange(len(table)), rng.integers(0, table.shape[1], (count, len(table)))]
-
-
-def beat(x):
-    """x: ... by files by sums."""
-    s = x.sum(-2)
-    return s[..., 0] / np.maximum(s[..., 1], 1e-30)
-
-
-def p_value(seen, base):
-    return float((1 + (base >= seen).sum()) / (1 + len(base)))
+LIMIT, CUTS = 0.05, (0.05, 0.04, 0.03, 0.02, 0.01)
+DRAWS, FEW, SEED = 9999, 999, 20261224  # comparison sets for the score, and for each simulated data set
+JOIN = 2  # days that still join an encounter
+SCORE, BEAT, INFO, MANY = range(4)
 
 
 def encounters(names):
@@ -53,168 +30,180 @@ def encounters(names):
     return out
 
 
-def verdict(real, null, push, met, wide=None):
-    """real: files by sums; null, push: data sets by files by sums; met: encounter of each file; wide: real and null of
-    the pairs with the wider limit on pace."""
-    base = beat(null)
-    v = {"beat": beat(real), "mean": base.mean(), "sd": base.std(), "left": {}}
-    v["p"], v["smaller"] = p_value(v["beat"], base), float((beat(push) <= v["beat"]).mean())
-    all_, each = null.sum(1), real[:, 1] / real[:, 1].sum()
-    for e in np.unique(met):
-        i = met == e
-        if each[i].sum() > 0:
-            v["left"][int(e)] = p_value(beat(real[~i]), ratio(all_ - null[:, i].sum(1)))
-    top = np.argsort(-real[:, 1])[:TOP]
-    v["top"] = p_value(beat(np.delete(real, top, 0)), ratio(all_ - null[:, top].sum(1)))
-    v["wide"] = p_value(beat(wide[0]), beat(wide[1])) if wide else v["p"]
-    v["share"] = float(each.max()), float(max(each[met == e].sum() for e in np.unique(met)))
-    return v
+def judge(x, met, draws, rng):
+    """x: files by slides, slide 0 the alignment in question; met: encounter of each. p, and p without each encounter."""
+    some = np.abs(x).sum(1) > 0
+    x, met = x[some], np.unique(met[some], return_inverse=True)[1]
+    if not len(x):
+        return 1.0, np.ones(1)
+    base = np.zeros((met.max() + 1, draws))
+    for e in range(len(base)):
+        y = x[met == e]
+        for i in range(0, len(y), 200):
+            z = y[i : i + 200]
+            base[e] += z[np.arange(len(z)), rng.integers(0, x.shape[1], (draws, len(z)))].sum(1)
+    real = np.bincount(met, x[:, 0])
+    p = lambda a, b: (1 + (b >= a - 1e-9).sum(-1)) / (1 + draws)  # noqa: E731
+    if len(base) == 1:
+        return float(p(real.sum(), base[0])), np.ones(1)
+    return float(p(real.sum(), base.sum(0))), p((real.sum() - real)[:, None], base.sum(0) - base)
 
 
-def ratio(s):
-    return s[..., 0] / np.maximum(s[..., 1], 1e-30)
+def share(ps, limit):
+    a = np.array([p <= limit for p, _ in ps])
+    b = np.array([p <= limit and left.max() <= limit for p, left in ps])
+    return a.mean(), b.mean()
 
 
-def reading(v):
-    if v["sd"] > SHARP:
-        return "undetermined, too few cases"
-    if v["p"] <= ALPHA:
-        return "found" if max(*v["left"].values(), v["top"], v["wide"]) <= LEFT else "undetermined"
-    return "not found" if v["smaller"] <= 0.05 else "undetermined"
+def table(ps):
+    return "; ".join(f"{c:.2f}: {a:.3f} / {b:.3f}" for c in CUTS for a, b in [share(ps, c)])
 
 
-def load(path):
-    z = np.load(path)
-    return z["rows"], [str(d) for d in z["days"]], bool(z["real"])
+def gate(paths, limit):
+    """Share of never-met data sets with p <= limit. The interval redraws the dates of the files."""
+    z = [np.load(p) for p in paths]
+    rng = np.random.default_rng(SEED)
+    met, side, day = z[0]["met"], z[0]["side"], np.unique(z[0]["date"], return_inverse=True)[1]
+    worlds = {}
+    for q in z:  # a file for each half, or one for both
+        assert str(q["what"]) == "never"
+        for v in np.unique(q["unit"][:, 0]):
+            i = q["unit"][:, 0] == v
+            worlds.setdefault(int(v), []).append((q["sums"][i, 0, 0], q["unit"][i, 1]))
+    worlds = [tuple(np.concatenate(x) for x in zip(*w, strict=True)) for w in worlds.values()]
+    seen = {str(s) for _, f in worlds for s in side[f]}
+    for h in ("A", "B", "AB"):
+        ps, sets, info = [], [], []
+        for s, f in worlds:
+            k = np.isin(side[f], list(h))
+            if k.any():
+                ps.append(judge(s[k][..., SCORE], met[f[k]], FEW, rng))
+                sets.append((s[k][..., SCORE], day[f[k]]))
+                info.append(s[k, 0].sum(0))
+        if not set(h) <= seen:
+            continue
+        rate = []
+        for _ in range(200):  # the same weights of dates in all sets
+            w = np.bincount(rng.integers(0, day.max() + 1, day.max() + 1), minlength=day.max() + 1)
+            hit = []
+            for x, d in sets:
+                y = np.repeat(x, w[d], 0)
+                b = np.zeros(199)
+                np.add.at(b, np.tile(np.arange(199), len(x)), (w[d][:, None] * x[np.arange(len(x))[:, None], rng.integers(0, 25, (len(x), 199))]).ravel())
+                hit.append((1 + (b >= y[:, 0].sum() - 1e-9).sum()) / 200 <= limit)
+            rate.append(np.mean(hit))
+        lo, hi = np.quantile(rate, (0.025, 0.975))
+        a = share(ps, limit)[0]
+        info = np.mean(info, 0)
+        print(f"half {h}: {len(ps)} sets, {info[MANY]:.0f} pair-minutes, information {info[INFO]:.1f}; p <= {limit}: {a:.3f} ({lo:.3f} to {hi:.3f}, dates redrawn; {np.sqrt(a * (1 - a) / len(ps)):.3f} from the number of sets)")
+        print(f"  p up to each limit / also without any one encounter: {table(ps)}", flush=True)
 
 
-class Data:
-    def __init__(self, rows, planted, names):
-        both = np.concatenate([rows, planted])
-        self.files, at = np.unique(both[:, 0].astype(int), return_index=True)
-        self.names = names
-        self.met = encounters(names)[both[at, 3].astype(int)]
-        turned = rows[rows[:, 1] >= 0]
-        self.null, self.wide = (sums(turned[far(turned, d)], self.files) for d in (0, WIDE))
-        self.push = {s: planted[planted[:, 2] == s] for s in np.unique(planted[:, 2])}
+def design(files, rng, pool, many, day):
+    """For every held-out date as many ordered pairs of tracks as were counted there: a development date is drawn in proportion
+    to its pairs, then files of it with replacement. Returns files and encounters."""
+    with files.open(newline="") as f:
+        held = [r for r in csv.DictReader(f) if r["split"] == "held" and r["species"] != "thin"]
+    want = Counter()
+    for r in held:
+        d = r["path"].split(".")[-2]
+        want[f"{d[:4]}-{d[4:6]}-{d[6:8]}"] += int(r["ordered_pairs"])
+    names, sets = sorted(want), []
+    met = dict(zip(names, encounters(names), strict=True))
+    by = {d: pool[day[pool] == d] for d in np.unique(day[pool])}
+    size = np.array([many[i].sum() for i in by.values()], float)
+    pick, unit = [], []
+    for n in names:
+        i = by[list(by)[rng.choice(len(size), p=size / size.sum())]]
+        i = i[many[i] > 0]
+        got = np.cumsum(many[s := rng.choice(i, want[n])])
+        k = int(np.searchsorted(got, want[n]))
+        k += int(k == 0 or got[k] - want[n] <= want[n] - got[k - 1])  # the file that reaches the count stays if that is nearer
+        pick += s[:k].tolist()
+        unit += [met[n]] * k
+        sets.append(k)
+    return np.array(pick), np.array(unit)
 
 
-def far(rows, limit):
-    return np.abs(rows[:, 9] - 1) >= limit
-
-
-def power(rows, planted, names, sims, many=0):
-    """Encounters are drawn with replacement, so that a run of poor or rich ones shows; many of them, or as many as there are."""
-    rng, d = np.random.default_rng(SEED), Data(rows, planted, names)
-    state = rng.bit_generator.state
-    base = draw(d.null, 999, rng)
-    rng.bit_generator.state = state  # the same turns for the wider limit
-    base_w = draw(d.wide, 999, rng)
-    near = draw(sums(d.push[CLAIM], d.files), 999, rng)
-    met = np.unique(d.met)
-    where = [np.flatnonzero(d.met == e) for e in met]
-    print(f"{len(met)} encounters, {len(d.files)} files; turned beat {beat(base).mean():+.2f} ({beat(base).std():.2f}) ms2")
-    for size in (None, *d.push):
-        t = [d.null, d.wide] if size is None else [sums(d.push[size][far(d.push[size], x)], d.files) for x in (0, WIDE)]
-        readings, p, sd, share = [], [], [], []
-        for _ in range(sims):
-            e = rng.integers(0, len(met), many or len(met))
-            i = np.concatenate([where[k] for k in e])
-            who = np.concatenate([np.full(len(where[k]), n) for n, k in enumerate(e)])
-            turn = rng.integers(0, t[0].shape[1], len(d.files))
-            x, y = (q[np.arange(len(q)), np.minimum(turn, q.shape[1] - 1)][i] for q in t)
-            v = verdict(x, base[:, i], near[:, i], who, (y, base_w[:, i]))
-            readings.append(reading(v))
-            p.append(v["p"])
-            sd.append(v["sd"])
-            share.append(v["share"])
-        parts = ", ".join(f"{r} {readings.count(r) / sims:.3f}" for r in sorted(set(readings)))
-        name = "no push, all turns" if size is None else f"push {size} ms"
-        print(f"  {name}: p <= {ALPHA} in {np.mean(np.array(p) <= ALPHA):.3f}; {parts}; SD {np.median(sd):.2f}", flush=True)
-
-
-def score(rows, planted, names):
-    rng, d = np.random.default_rng(SEED), Data(rows, planted, names)
-    now = rows[rows[:, 1] < 0]
-    base, base_w = (draw(t, DRAWS, np.random.default_rng(SEED)) for t in (d.null, d.wide))
-    near = draw(sums(d.push[CLAIM], d.files), 999, rng)
-    v = verdict(sums(now, d.files)[:, 0], base, near, d.met, (sums(now[far(now, WIDE)], d.files)[:, 0], base_w))
-    print(f"{len(now)} pair-minutes, {len(np.unique(now[:, 0]))} files, {len(np.unique(d.met))} encounters")
-    print(f"BEAT {v['beat']:+.3f} ms2; turned {v['mean']:+.3f} ({v['sd']:.3f}); p {v['p']:.4f}; {100 * v['smaller']:.1f}% of planted sets give no more")
-    print(f"  largest file {100 * v['share'][0]:.0f}% of the information, largest encounter {100 * v['share'][1]:.0f}%")
-    print(f"  without the {TOP} richest files p {v['top']:.4f}; paces at least {100 * WIDE:.0f}% apart p {v['wide']:.4f}")
-    for e, p in v["left"].items():
-        days = sorted(n for n, k in zip(d.names, encounters(d.names), strict=True) if k == e)
-        print(f"  without {days[0]} to {days[-1]}: p {p:.4f}")
-    print(f"READING: {reading(v)}")
-
-
-def gate(paths):
-    """Whales that never met (aeon_coupling.py --never-met): how often does a data set without any push have a small p?"""
-    p, z = [], []
+def power(paths, files, limit, sets):
     for path in paths:
-        rows, names, _ = load(path)
-        d = Data(rows, rows[:0], names)
-        base = beat(draw(d.null, DRAWS, np.random.default_rng(SEED)))
-        seen = beat(sums(rows[rows[:, 1] < 0], d.files)[:, 0])
-        p.append(p_value(seen, base))
-        z.append((seen - base.mean()) / base.std())
-        print(f"  {path.stem}: {len(d.files)} files, beat {seen:+.2f}, turned {base.mean():+.2f} ({base.std():.2f}), p {p[-1]:.3f}")
-    small = int((np.array(p) <= ALPHA).sum())
-    print(f"{small} of {len(p)} data sets have p <= {ALPHA}; standardised beat {np.mean(z):+.2f} (SD {np.std(z):.2f}); gate {'passed' if len(p) >= 20 and small <= 0.08 * len(p) else 'NOT passed'}")
+        z = np.load(path)
+        row, s = z["unit"][:, 1], z["sums"]  # files by worlds by sizes by slides by columns
+        day = np.unique(z["date"], return_inverse=True)[1]
+        at = np.full(len(day), -1)
+        at[row] = np.arange(len(row))
+        print(f"{path.stem}: {z['what']}, {s.shape[1]} layouts a file")
+        for n, size in enumerate(z["sizes"]):
+            rng, ps, info, big = np.random.default_rng(SEED), [], [], []
+            for _ in range(sets):
+                f, e = design(files, rng, row, z["many"], day)
+                x = s[at[f], rng.integers(0, s.shape[1], len(f)), n]
+                ps.append(judge(x[..., SCORE], e, FEW, rng))
+                i = np.bincount(e, x[:, 0, INFO])
+                info.append((x[:, 0, MANY].sum(), i.sum(), i.max() / i.sum(), i.sum() ** 2 / (i**2).sum()))
+            i = np.mean(info, 0)
+            print(f"  {size:.2f} ms: p <= {limit}: {share(ps, limit)[0]:.3f}, also without any one encounter {share(ps, limit)[1]:.3f}; {i[0]:.0f} pair-minutes, information {i[1]:.0f}, largest encounter {100 * i[2]:.0f}%, worth {i[3]:.1f} equal ones")
+            print(f"    all limits: {table(ps)}", flush=True)
+
+
+def reading(p, left, smaller, limit):
+    if p <= limit:
+        return "found" if max(left) <= limit else "undetermined: one encounter carries it"
+    return "not found" if smaller <= 0.05 else "undetermined: no pass, not excluded"
+
+
+def score(real, planted, limit):
+    z, y, rng = np.load(real), np.load(planted), np.random.default_rng(SEED)
+    assert str(z["what"]) == "real" and (z["date"] == y["date"]).all()
+    x, met = z["sums"][:, 0, 0], z["met"][z["unit"][:, 1]]
+    p, left = judge(x[..., SCORE], met, DRAWS, rng)
+    s = y["sums"][:, :, -1, 0, SCORE]
+    sets = s[np.arange(len(s))[:, None], rng.integers(0, s.shape[1], (len(s), FEW))].sum(0)
+    smaller = float((sets <= x[:, 0, SCORE].sum()).mean())
+    some = np.unique(met[np.abs(x[..., SCORE]).sum(1) > 0])
+    print(f"{x[:, 0, MANY].sum():.0f} pair-minutes, information {x[:, 0, INFO].sum():.1f}, {len(some)} encounters")
+    print(f"SCORE {x[:, 0, SCORE].sum():+.3f}; slides {x[:, 1:, SCORE].sum(0).mean():+.3f}; p {p:.4f}; {100 * smaller:.1f}% of planted sets give no more")
+    print(f"beat at lag 0 {x[:, 0, BEAT].sum() / x[:, 0, INFO].sum():+.3f} ms2, slides {x[:, 1:, BEAT].sum() / x[:, 1:, INFO].sum():+.3f}")
+    for e, q in zip(some, left, strict=True):
+        print(f"  without {z['date'][z['met'] == e].min()} to {z['date'][z['met'] == e].max()}: p {q:.4f}")
+    print(f"READING: {reading(p, left, smaller, limit)}")
 
 
 def self_test():
     rng = np.random.default_rng(0)
-    names = [f"2022-0{m}-0{k}" for m in (1, 3, 5, 7) for k in (1, 3)] + ["2022-09-09"]
-    assert encounters(names).tolist() == [0, 0, 1, 1, 2, 2, 3, 3, 4]
-
-    def fake(push, only=None):
-        return np.array(
-            [
-                (f, k, 2.2, f // 5, rng.normal() * 0.03 + 0.5e-3 * push * (k < 0 and only in (None, f // 10)), 1e-3, 20.0, 0, 0, 1.3)
-                for f in range(45)
-                for k in range(-1, 12)
-                for _ in range(30)
-            ]
-        )  # fmt: skip
-
-    def judge(rows, wide=0.0):
-        d = Data(rows, rows[rows[:, 1] >= 0], names)
-        base, now = draw(d.null, 999, rng), rows[rows[:, 1] < 0]
-        return verdict(sums(now, d.files)[:, 0], base, base, d.met)
-
-    assert judge(fake(0))["p"] > 0.01 and reading(judge(fake(12))) == "found"
-    one = judge(fake(25, only=1))  # a push in one encounter only is not "found"
-    assert one["p"] <= 0.05 and max(one["left"].values()) > LEFT and reading(one) == "undetermined"
-    ok = {"sd": 1, "p": 0.04, "left": {0: 0.05}, "top": 0.05, "wide": 0.05, "smaller": 0.5}
-    assert reading(ok) == "found" and reading({**ok, "wide": 0.2}) == reading({**ok, "top": 0.2}) == "undetermined"
-    assert reading({**ok, "p": 0.3, "smaller": 0.01}) == "not found" and reading({**ok, "sd": 2}).endswith("cases")
+    x, met = rng.normal(size=(60, 25)), np.repeat(np.arange(6), 10)
+    ps = [judge(rng.normal(size=(60, 25)), met, 199, rng)[0] for _ in range(400)]
+    assert 0.02 < np.mean(np.array(ps) <= 0.05) < 0.09
+    x[:, 0] += 1
+    p, left = judge(x, met, 999, rng)
+    assert p <= 0.01 and len(left) == 6 and left.max() <= 0.02
+    x[10:, 0] -= 1
+    x[:10, 0] += 4
+    p, left = judge(x, met, 999, rng)
+    assert p <= 0.01 and left[0] > 0.05 and reading(p, left, 0, 0.05).endswith("carries it")
+    assert reading(0.04, [0.05], 1, 0.05) == "found" and reading(0.2, [1], 0.04, 0.05) == "not found"
+    assert reading(0.2, [1], 0.06, 0.05).startswith("undetermined")
+    assert encounters(["2022-01-05", "2022-01-01", "2022-01-03", "2022-01-09"]).tolist() == [0, 0, 0, 1]
     print("self-tests passed")
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("rows", type=Path, nargs="?")
-    ap.add_argument("planted", type=Path, nargs="?")
-    ap.add_argument("--gate", type=Path, nargs="+", metavar="MET.npz")
-    ap.add_argument("--power", type=int, metavar="SIMS")
-    ap.add_argument("--encounters", type=int, default=0, metavar="M", help="with --power: draw M encounters, not as many as in ROWS")
+    ap.add_argument("--gate", type=Path, nargs="+", metavar="NEVER.npz")
+    ap.add_argument("--power", type=Path, nargs="+", metavar="PUSH.npz")
+    ap.add_argument("--score", type=Path, nargs=2, metavar=("REAL.npz", "PLANTED.npz"))
+    ap.add_argument("--files", type=Path)
+    ap.add_argument("--limit", type=float, default=LIMIT)
+    ap.add_argument("--sets", type=int, default=600)
     ap.add_argument("--test", action="store_true")
     a = ap.parse_args()
     if a.test:
         return self_test()
     if a.gate:
-        return gate(a.gate)
-    rows, names, real = load(a.rows)
-    planted, same, _ = load(a.planted)
-    if names != same:
-        raise SystemExit("the two tables hold different days")
+        return gate(a.gate, a.limit)
     if a.power:
-        return power(rows, planted, names, a.power, a.encounters)
-    if not real:
-        raise SystemExit("no pairs at the same moment in these rows")
-    score(rows, planted, names)
+        return power(a.power, a.files, a.limit, a.sets)
+    score(*a.score, a.limit)
 
 
 if __name__ == "__main__":

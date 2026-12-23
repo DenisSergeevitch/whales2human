@@ -1,40 +1,45 @@
 # Plan · Does the 2 ms push between foraging whales repeat in the Gulf of Maine?
 
-@yesetsissenov with Claude Code (Opus 5.6) · parents: [T-1171](../theories/current/side-by-side.md), [#1545](https://github.com/DenisSergeevitch/whales2human/pull/1545) · 22 December 2026 · **no push between two whales at the same moment was measured in any file of this recorder, development included**
+@yesetsissenov with Claude Code (Opus 5.6) · parents: [T-1171](../theories/current/side-by-side.md), [#1545](https://github.com/DenisSergeevitch/whales2human/pull/1545) · 23 December 2026 · **no push between two whales at the same moment was measured in any file of this recorder, development included**
 
-> **Draft, not ready to score.** It waits for the final comparison of [#1545](https://github.com/DenisSergeevitch/whales2human/pull/1545) and for the [gate](#gate-whales-that-never-met).
+> **Not scored, and our bar is not fully reached.** All numbers here are from development.
+>
+> - **Whales that never met pass in 0 to 1% of data sets, not in 5% ± 2.** The test is stricter than its nominal level.
+> - **A push of 2.2 ms is found in 1.00 of data sets if the whales are within 3 km, and in 0.98 at 1 to 10 km.** Without any one encounter: 1.00 and 0.91. The bar was 0.80.
+> - **With the distances that the bearings suggest it is 0.93 or 0.68, and only 0.74 or 0.38 without any one encounter.** Many whales seem to be beyond 10 km.
+> - **A longer search over the sound's travel time helps, but not enough:** 0.93 or 0.88, and 0.77 or 0.65 without any one encounter ([tried below](#how-far-are-the-whales), not part of this plan). The rest needs more encounters, or proof that the whales are near.
 
 ## Question
 
-Off Hawaii, the moment of one foraging sperm whale's click seemed to shift another's next click by about 2.2 ms ([T-1171](../theories/current/side-by-side.md), p = 0.010, or 0.083 in a stricter recount). #1545 repeats the test off the south-eastern United States. **Does the same push appear at a third place, with other whales, in later years?**
+Off Hawaii, the moment of one foraging sperm whale's click seemed to shift another's next click by about 2.2 ms ([T-1171](../theories/current/side-by-side.md), p = 0.010, or 0.083 in a stricter recount). #1545 prepared the same test off the south-eastern United States and ended as a result about methods: its old score could not see a push made at the whale. **Does the push appear at a third place, with a score that can?**
 
 - **Caller and recipient:** A and B, two direction tracks at least 15° apart. Every pair counts in both directions.
 - **Prediction:** where A's click cycle stands when B clicks changes the length of B's next interval, against its last one.
-- **Strongest rivals:** echoes, two whales of nearly the same pace, the detector, and a comparison that is too narrow (see the gate).
+- **Strongest rivals:** echoes, two whales of nearly the same pace, pauses that both share, and a comparison that is too narrow.
 
 ## Data
 
 [AEON](../SOURCES.md#saeon-aeon-4-channel-bottom-recorders-gulf-of-maine), Northeast Channel, 244 m deep, January 2022 to April 2025: 82,503 four-channel files (5.2 TB) from NOAA's public bucket. No page or open pull request here had used AEON when this was written.
 
 - **Split, from dates alone:** blocks of 28 dates; of every three in a row, one drawn at random is for development. At each change of side 7 dates are dropped and not opened again (37 of their files had been opened before). It was committed before we opened anything new (`f111989dd`, [every date](aeon-coupling-dates.csv)). Encounters join dates up to 2 days apart, so none can lie on both sides. The self-test checks this.
-- **Main test: 545 dates of which none of our studies had opened a file, before or after the split.** On 148 further held-out dates other studies of ours had opened a file (second-site look, species check, search for codas, slow clicks), never to compare two whales at the same moment. Rule: such a date leaves the main test, whatever was looked at. They are not in the [list of files](aeon-coupling-files.csv). Their unopened files may be scored later and apart; they share encounters with the main test, so they would not be a separate confirmation.
+- **Main test: 545 dates of which none of our studies had opened a file, before or after the split.** On 148 further held-out dates other studies of ours had opened a file (second-site look, species check, search for codas, slow clicks), never to compare two whales at the same moment. Rule: such a date leaves the main test, whatever was looked at. They are not in the [list of files](aeon-coupling-files.csv). They share encounters with the main test, so they would not be a separate confirmation.
 - **Register of opened dates.** Its check of this split ends: "RESULT: clear by the register; lists it does not hold are named in report.md".
 - **What went wrong.** We began to scan held-out files before we had run that check. It then said STOP, because another study had reserved the same dates, and the scan ran on for about ten minutes. By then about 280 of the first 560 dates of its queue were scanned. That study has since ended with no test planned, and its reservation was withdrawn. The scan of the never-opened dates was then finished. It keeps click times, levels and directions only.
-- **Development so far:** real pairs were counted and their information summed, with B's own changes set to zero. No beat was computed.
-- **Held-out files so far:** click tables, counts of single tracks, and the species check. No pair of whales was formed, real, turned or planted.
+- **Held-out files so far:** click tables, counts of single tracks, and the species check. No pair of whales was formed, real, turned or planted. The tables stay sealed.
+- **Development so far:** real pairs were counted and their information summed, with B's own changes set to zero. No beat or score of a real pair was computed.
 
 | | Development | Held out, main test |
 | --- | ---: | ---: |
 | Dates, files | 323, 21,485 | 545, 38,266 |
+| Files with two tracks 15° apart (these are used) | 2,278 | 4,951 |
 | Minutes with two or more tracks | 7,821 | 17,722 |
 | Ordered pairs of tracks, 15° or more apart, by minute | 21,416 | 52,128 |
-| **Usable pair-minutes** | **4,378** | **about 10,600 expected** (9,700 to 14,300) |
+| **Usable pair-minutes** | **about 5,600** (whales of a file turned against each other) | **about 13,700 expected** by the score below |
 | Encounters with pairs | 20 | 54 |
-| Largest file | 1.4% of the information | 0.3% of the ordered pairs |
-| **Largest encounter** | **45%** (25 July to 14 August 2024) | **38%** (9 August to 14 September 2023) |
+| **Largest encounter** | **45%** of the information (25 July to 14 August 2024) | **38%** of the ordered pairs (9 August to 14 September 2023) |
 | As many as so many equal encounters | 3.4 | 5.1 |
 
-Tracks in the upper rows still include echoes ([by month](aeon-coupling-supply.csv)). Usable means: no echo, pace rule passed, at least 15 clicks of B with a known place in A's cycle. For held-out files this would need pairs, so it is only estimated, from the share in development (limits: encounters redrawn).
+Tracks still include echoes here ([by month](aeon-coupling-supply.csv)).
 
 ## Are these sperm whales?
 
@@ -43,97 +48,157 @@ Tracks in the upper rows still include echoes ([by month](aeon-coupling-supply.c
 - **Published:** usual clicks were densest "at the mouth of the Northeast Channel into the Gulf of Maine" in a survey of 2016 ([Westell et al. 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9546825/)). A sperm whale in 160 m of water in the Gulf clicked every 0.7 s ([Tran et al. 2014](https://doi.org/10.1121/1.4874601)).
 - **Sound:** the recorder also saves one minute at 512 kHz beside each file. The clicks peak at 4 to 8 kHz and hold nearly nothing above 16 kHz. That excludes dolphins and beaked whales as the source of these trains.
 - **Pace:** median interval 0.49 s (middle half 0.43 to 0.58), drifting smoothly. No train is clockwork, so no sounder or pinger.
-- **Not settled: pulses.** Clicks of one date share a pulse spacing (p = 0.0001 against shuffled dates), as in one whale's head. Our second, separate check found that the minutes before and after a file rarely agree, and could not tell pulses from echoes. We do not count pulses as support.
+- **Not settled: pulses.** Clicks of one date share a pulse spacing (p = 0.0001 against shuffled dates), as in one whale's head. A second, separate check could not tell pulses from echoes. We do not count pulses as support.
 - **Remaining rival:** pilot whales, for faint trains at 0.35 to 0.45 s.
 
-**Rule per file** ([aeon_species.py](aeon_species.py)), from the 512 kHz minutes beside it: *clear*, *likely* or *thin*. Thin files are not used. The two checks graded 78 files with the same criteria and differ on keeping six; only files that both call clear or likely would be kept (all six lie outside the main test). In development, of the 1,214 files with usable pairs 831 are clear, 383 likely, none thin. Held out, of the 4,951 files with two tracks 3,408 are clear, 1,530 likely and 13 thin. Dolphins click beside 28% and 27% of them.
+**Rule per file** ([aeon_species.py](aeon_species.py)), from the 512 kHz minutes beside it: *clear*, *likely* or *thin*. Held out, of the 4,951 files 3,408 are clear, 1,530 likely and 13 thin. The thin ones are not used. In development 831 are clear, 383 likely and none thin; 1,064 files whose pairs gave nothing usable were not graded and are kept, so that both sides follow one rule.
 
-## Method
+## Method, step by step
 
-Detector, tracks, echo rule, weights and beat are those of #1545. Changes:
+Written so that a stranger's program gives the same numbers. The check table at the end of this section holds answers to compare with. All limits are compared in whole numbers.
 
-- **Echo rule and planted pushes, as revised in #1545.** The lag of an echo may drift by up to 6 ms/s. Pushes are set click by click.
-- **Turns, as repaired in #1545.** Every file fills all 30 places of the comparison. Files under 6 minutes turn by 30 s or more, which gives them 24 different turns. With 2 minutes they had six, too few for a comparison.
-- **Pace.** Independent whales look coupled if B's interval is close to A's, or to twice A's: B's own return to its pace then passes for an answer. In simulated independent whales the beat rose by up to 19.5 ms² at equal pace and up to 167 ms² at double pace; a push of 2.2 ms gives 4.8. So a pair-minute is left out if B's interval over A's is within 5% of 1, or is 1.75 or more. This limit was fixed on made-up whales.
+**1. Clicks.** The detector of T-1152 ([acoustic.py](adeon-onsets/acoustic.py)), called by `clicks()` in [aeon_coupling.py](aeon_coupling.py), gives a table per file. A row holds: time in s (a whole number of samples at 16,000 a second; from here on, time means this whole number), level in dB over the noise, ratio of the 1 to 4.5 kHz band over the 6.5 to 7.8 kHz band in dB, one unused column, and the direction as three numbers. The detector keeps the loudest peak within ±128 samples (8 ms).
 
-**Comparison.** A is turned in time inside the same file by at least 2 minutes (30 s in files under 6 minutes), one random turn per file. p is the share of 9,999 such data sets with a beat at least as large, one-sided, with 1 added to both counts.
+**2. Tracks.** Take the clicks in order of time. A track is alive if its last click is at most 192,000 samples (12 s) old. A click joins the alive track whose running direction is nearest, if nearer than 6.5°; otherwise it starts a new track. A joining click changes the running direction to 0.85 × old + 0.15 × new, scaled to length 1. Tracks are numbered in this order: first those that ended (in the order in which they are found dead, checked at every click), then those alive at the end. Keep tracks with 18 clicks or more whose median ratio is 6 dB or more.
 
-## Gate: whales that never met
+- *Direction by 10 s:* for each stretch of 160,000 samples from the start of the file, the median of each of the three numbers over the track's clicks there, scaled to length 1.
+- *Repeats:* then drop each click that comes at most 480 samples (30 ms) after the click before it in the track, whether or not that one is dropped itself.
 
-In #1545's development data, whales taken from different files of one day passed p ≤ 0.05 in 17 to 28% of some data sets, not 5%. The six turns of short files explain most of it. A remainder, at the same time in the file, is unexplained. We ran the check here, on development files: A from a file 20 minutes to 10 hours away on the same date, laid at the same time in the file. **None of 20 data sets had p ≤ 0.05.** The lowest was 0.059. The excess that #1545 sees 20 to 40 minutes apart is absent (p = 0.49 and 0.77). But the sets share whales, and with encounters redrawn p ≤ 0.05 came up in about 8%, p ≤ 0.03 in 5%. So the present comparison may still be a little too kind.
+**3. Regular intervals.** Interval k runs from click k to click k + 1. It is compared with m, the median of intervals k − 5 to k + 5 (fewer at the ends of the track; the median of an even count is the mean of the middle two). It is regular if it differs from m by less than a quarter of m, and m is more than 4,800 and less than 32,000 samples (0.3 to 2 s).
 
-**Nothing is scored until this holds:** #1545's comparison is final, it is copied here unchanged, and never-met pairs from our development blocks pass p ≤ 0.05 in at most 8% of data sets (partners 20 minutes to 10 hours apart; at least 20 sets, so at most one of 20). The final program, this check and a new power table are published first. If the gate cannot be met, the held-out pairs stay unscored.
+**4. Changes.** Click k has a change if intervals k − 1 and k are both regular: c = ln(interval k / interval k − 1). Minutes are stretches of 960,000 samples from the start of the file. In each minute with at least 15 changes of a whale, by the time of click k: subtract the median change; the spread is 1.4826 × the median of the absolute values; if it is over 0.004 the minute is *measurable*, e = that difference divided by the spread, cut at ±4, and the unit is u = 1000 × spread × the median of the intervals k of these clicks in s (so u is in ms).
 
-**The limit of p.** In #1545's development data p ≤ 0.05 also came up in 8% of data sets without a push, and a limit of 0.03 is discussed there. If #1545 adopts it, 0.03 replaces 0.05 everywhere in this plan.
+**5. Echoes.** Two trains a and b repeat each other in a minute if one lag fits at least a fifth of the clicks of the sparser one. Take all pairs of clicks of that minute with |b − a| ≤ 48,000 samples (3 s). For each drift of −6 to +6 ms/s in steps of 0.1, subtract drift × (time of b) from b − a. They are echoes if for some drift a window of 80 samples (5 ms, both ends included) holds a number of such pairs that is at least a fifth of the clicks of the sparser train. Under five clicks in either train there is no echo. Tracks are taken from the most clicks to the fewest (after step 2, ties by number). A track is dropped if it repeats a kept track (that one as a) in at least half of the minutes in which both are measurable. Tracks without a measurable minute are dropped too. The rest are the whales of the file, numbered as in step 2.
+
+**6. Memory.** For each date, over all whales of its listed files of the same split: M(g), for g = 0 to 6, is the mean of e(k) × e(k + g) over all clicks k where both have a change in the same measurable minute.
+
+**7. One ordered pair, A acting on B.** Done for a given place of the two trains against each other.
+
+1. For each click of B find the nearest click of A (the later one if two are equally near). If they are at most 128 samples apart, the one with the lower level is deleted, or A's if the levels are equal. All these decisions are taken before anything is deleted. This is what the detector does to real pairs. If either train has fewer than 18 clicks left, the pair gives nothing.
+2. Steps 3 and 4 are repeated on what is left. A minute of B counts if it is measurable, passes the rules 3, 4 and 6, and has at least 15 changes left (rules 5 and 7) at one lag or more. All other minutes are skipped and only add to m in rule 11. "Clicks" below are the clicks that rule 1 has left.
+3. *Angle:* over the six stretches of 10 s of the minute, take the angle between B's direction there and A's direction in the stretch that holds the middle of B's stretch on A's own clock. The mean over stretches where both exist must be at least 15°.
+4. *Pace:* a and b are the medians of the regular intervals of A and of B that start in the minute. Left out if either has none, if 20 × |b − a| < a, or if 4 × b ≥ 7 × a. (Pairs of nearly equal pace, or twice the pace, look coupled without any push.)
+5. *Together:* a change of B at click k is left out if a click of A lies at most 240 samples (15 ms) from B's click k − 1, k or k + 1.
+6. *Echo:* the two trains must not repeat each other in the minute (step 5, A as a).
+7. *Place in A's cycle,* for each lag L = 0, 0.2, … 4 s (3,200 samples a step): q = time of B's click k − L. Let j be the last click of A with time ≤ q. If A's interval j exists and is regular, the phase is φ = 2π (q − time of j) / interval j. Otherwise this change is not used at this lag.
+8. At each lag with at least 15 changes left (n of them; with fewer, D = I = 0): x = cos φ and y = sin φ, each less its mean over these n. With e and u of the minute (not recomputed),
+   - S = (Σ e x)² + (Σ e y)²
+   - E = Σ over all ordered pairs (i, j), i = j included, whose clicks are at most 6 places apart in B's train as rule 1 left it, of M(|k_i − k_j|) × (x_i x_j + y_i y_j)
+   - D = (S − E) / u² and I = ((Σ x²)² + (Σ y²)² + 2 (Σ x y)²) / u⁴
+9. Weight w = min(1, (u / 8)⁴). Then D ← w × min(D, 6 √I) and I ← w × I, with the old I under the root.
+10. Log likelihood of a push of 2.2 ms against none at each lag: ℓ = 2.2² / (2 V) × D − 2.2⁴ / (8 V) × I, with **V = 6.0**, the variance of D in units of I (measured on half A of development in pairs that never met: 5.97).
+11. *Search over the lag.* p is a list of 21 chances, all 1/21 at first. From one counted minute of the pair to the next, m minutes later, p is multiplied min(m, 8) times by the table in which a lag stays with 0.7 and moves to each neighbour with 0.15 (first and last row scaled to sum 1). In every counted minute: s = Σ p × exp(ℓ); add ln s to the score of the pair; p ← p × exp(ℓ) / s.
+
+**8. Score of a file:** the sum of step 7 over all ordered pairs of its whales. The score of a data set is the sum over files.
+
+**9. Comparison: slides.** Each file has 25 scores: for a slide of 0 and of ±5, ±10, … ±60 s. For whales i and j with i numbered before j: when i acts on j, i's clicks are moved s later; when j acts on i, j's clicks are moved s earlier. So both keep one alignment. Nothing is wrapped round; clicks moved out of the file stay in their train and find no partner. All of step 7 is done anew for every slide. A comparison set takes one of the 25 at random for every file, the slide 0 included. **p = (1 + the number of 9,999 sets that score at least as much as slide 0) / 10,000.** "Without an encounter" means that its files are left out on both sides.
+
+**Check table.** [aeon-coupling-check.csv](aeon-coupling-check.csv) holds ten pairs of development files X and Y from different encounters. T is the number of whole 10 s in the shorter of the two files. Only the moved train A loses its clicks at T × 160,000 samples or later, before it is moved; B keeps all of its own. For A in Y and B in X, A's clicks are moved `turn` × 160,000 samples later, and those past T start again at 0. For A in X and B in Y they are moved T − `turn` stretches in the same way. The directions by 10 s move along. The interval of the moved train that runs across the seam (the old start of the file) is not regular, but its length still counts in the medians of its neighbours. A train with fewer than 18 clicks gives nothing. The slide s then moves A by +s in the first case and by −s in the second, the seam with it. Echoes among the whales of one file are dropped before the move, on the whole file. B's M belongs to B's date. Columns: `score` (step 8), `beat_x_information` = 2 Σ D and `information` = Σ I, both at lag 0 after step 7.9, and `pair_minutes` (minutes counted).
 
 ## Reading, fixed before any score
 
 | Reading | Condition |
 | --- | --- |
-| **found** | p ≤ 0.05, **and** p ≤ 0.05 in each of these: without any one encounter; without the five richest files together; with paces at least 10% apart |
-| **not found** | p > 0.05, **and** at most 5% of data sets with a push of 2.2 ms made at the whale, within 3 km, give a beat as small |
-| **undetermined** | anything else, or an SD of the turned data sets above 1.95 ms² |
+| **found** | p ≤ 0.05, **and** p ≤ 0.05 without any one encounter |
+| **undetermined: one encounter carries it** | p ≤ 0.05, but over 0.05 without some encounter |
+| **not found** | p > 0.05, **and** at most 5% of data sets with a push of 2.2 ms made at the whale (planted as 2.1 ms in click tables, whales 1 to 10 km away, held-out files) score as low |
+| **undetermined: no pass, not excluded** | anything else |
 
-"Found" would show a trace of one whale's timing in another's next click at a second or third site. It would not show that B hears A, and it says nothing about language. "Not found" would speak against a push of 2.2 ms from every whale heard, if the whales are within 3 km. A weaker push, one from close neighbours only, or one between distant whales could remain, and Hawaii's observation would stand. This p, #1545's and T-1171's belong to one family and are not corrected for each other.
+"Not found" would speak against a push of 2.2 ms from every whale heard, if the whales are within about 10 km. A weaker push, one from close neighbours only, or one between whales farther away could remain, and Hawaii's observation would stand.
 
-## What the test can detect
+"Found" would show a trace of one whale's timing in another's next click at another site. It would not show that B hears A, and it says nothing about language. This p, T-1171's and #1545's belong to one family and are not corrected for each other.
 
-On development files only. B answers the click of A that B hears, and the recorder sees another one beside it. So pushes were planted in two ways: locked to A's cycle at the recorder, and made at the whale, with the detour of the sound for whales at random distances that swim at 1.5 m/s. Pairs are minutes apart, and every whale heard acts on B. **Whole encounters are drawn with replacement**, 30 a data set. The expected held-out set equals about 49 of them by information and 30 by how evenly it is spread; we take the lower. 1,000 data sets a cell: **p ≤ 0.05 / "found"**.
+## Gate: whales that never met (development)
 
-| Push | at the recorder | at the whale, within 1 km | within 3 km | 1 to 10 km |
+Files of two different encounters are laid over each other after a random turn. None of these whales can have heard another. The 20 development encounters were split into halves before any number was seen (ranked by ordered pairs, two by two, a coin for each two). 150 data sets a half, each with new partners and turns, all from the same few encounters. Share with p ≤ 0.05; brackets: dates redrawn, 95% (redrawn sets repeat dates, which makes them pass a little more often):
+
+| | half A | half B | both together | "found" |
 | --- | ---: | ---: | ---: | ---: |
-| none | 0.04 / 0.02 | 0.04 / 0.02 | 0.04 / 0.02 | 0.04 / 0.02 |
-| 1.5 ms | 0.90 / 0.77 | | | |
-| **2.2 ms** | **1.00 / 0.97** | **0.98 / 0.94** | **0.69 / 0.51** | **0.32 / 0.20** |
-| 4 ms | | 1.00 / 1.00 | 1.00 / 0.98 | 0.74 / 0.59 |
+| **This score** | **0.013** (0.000 to 0.040) | **0.000** (0.007 to 0.053) | 0.000 (0.000 to 0.033) | 0.000 |
+| Tried and dropped: levelled score | 0.027 (0.013 to 0.067) | 0.073 (0.027 to 0.100) | 0.060 (0.027 to 0.093) | 0.000 |
+| This score, with pauses of 1 to 3 s that all whales share, twice a minute | 0.017 | 0.000 | 0.000 | 0.000 |
+| Levelled score, with the same pauses | 0.133 | 0.150 | **0.283** | 0.100 |
 
-- **Distance decides, and we do not know it.** Within 3 km about 30% of the planted beat is left, beyond that less. In #1545 it was 15 to 22%. The whales here keep a steadier pace (their intervals change by 15 ms, not 41), so an earlier click of A tells more about the next one.
-- With only as many encounters as development has (20), 2.2 ms at the recorder gives 0.98 / 0.91.
-- The SD of the beat is 0.69 ms². If only close neighbours answer, the power is lower.
-- If #1545 changes its comparison again, this table is redone.
+- **The test is too strict, not too kind.** **We wanted 5% ± 2 and did not reach it:** 1.3% and 0%. The cause is known: a slide loses the ends of a train and with them 8% of the information, and without a push each unit of information lowers the score by about 0.6.
+- **We tried to level this out and dropped it.** Each unit of information was given 0.59 back, measured on half A. Rule set beforehand: 0.03 to 0.07 on half B, read once. Half B gave 0.073, just outside. The levelled score also takes common pauses for a push. So the score of #1545 stays as it was. Its share on half B was read after that, and nothing was chosen from it.
+- **Common pauses made no false alarms with this score** (60 data sets a cell), so it has no guard. The strictness helps here. #1545 saw 23% with its first comparison. Two pauses a minute is an assumed rate. We did not count real common pauses at this recorder, because that would compare two whales at one moment.
+- *Not tested:* two whales whose pace drifts together.
 
-## Is the recorder good enough?
+## What the test can detect (development)
 
-Development files only, 300 sums of two files an hour apart.
+Pushes are made at the whale: B answers the click that B hears, also those the recorder missed, from every whale heard. Distances to the recorder are drawn between two limits for each whale, on its measured bearing, and it swims straight at 1.5 m/s. A is turned by 90 s or more first, so no slide comes nearer than 30 s to the real moment. 12 layouts a file. For every held-out date, files of a random development date are drawn until the ordered pairs counted there are reached: about 13,700 pair-minutes in 54 encounters. 1,000 data sets a cell, **p ≤ 0.05 / also without any one encounter**:
 
-- **The detector makes no beat.** Whales of the two halves never met: −2.2 against −3.1 ± 1.5 ms² for turned pairs (365 pair-minutes, p = 0.28). This check is small.
-- **It weakens a push.** Loud clicks were cut out and laid into another file with a push of 2.2 ms. The beat rose by 4.9 ± 1.4 ms² at the exact times and by 3.6 ± 2.9 at the times the detector gave; with 4 ms, by 13.4 ± 2.6 and 10.5 ± 2.7. So about a quarter may be lost, within wide errors, and the table above leaves this out: 2.2 ms would count there as about 1.9.
-- **Click times:** 83% of the 247,233 laid clicks were found, 89% of them within 0.3 ms.
-- **Echoes make a large beat.** Planted echoes with 35 to 90% of a whale's clicks gave 8 to 30 ms². The rule flagged all 5,566 such pair-minutes, also with its first limit of 2 ms/s on the drift.
+| Push | within 3 km (0.3 to 3) | 1 to 10 km | 5 to 20 km |
+| ---: | ---: | ---: | ---: |
+| none | 0.00 / 0.00 | 0.00 / 0.00 | 0.00 / 0.00 |
+| 1.5 ms | 0.94 / 0.78 | 0.46 / 0.20 | 0.02 / 0.00 |
+| **2.2 ms** | **1.00 / 1.00** | **0.98 / 0.91** | **0.16 / 0.03** |
+| 4 ms | 1.00 / 1.00 | 1.00 / 1.00 | 0.94 / 0.79 |
+
+- **Our bar was 0.80 at 2.2 ms within 3 km, also without any one encounter.** It is passed there and at 1 to 10 km, but not at 5 to 20 km.
+- **Shrunk for the sound.** Whales cut out click by click and laid into other files of their encounter, pushed by 5 ms by the whales there and detected again, keep **0.91** of the beat (0.80 to 1.02; 1,125 pairs of files, all there are, 13,980 whales). So the pushes were planted as 1.43, 2.10 and 3.82 ms.
+- **Why more than at #1545's site?** The whales here are steadier: their intervals change by 15 ms, not about 40. An earlier click of A then tells more about the next.
+- Without the richest development encounter it is the same: 1.00 / 1.00 within 3 km and 1.00 / 0.98 at 1 to 10 km for 2.2 ms (300 data sets).
+- *Weak point:* every whale is assumed to answer every other. If only close neighbours or a third of the whales answer, the power is lower.
+
+## How far are the whales?
+
+Three things can bound it: how fast the bearing turns, the level, and the paths by the surface and the floor. **We tested the first on development,** on single tracks (844 tracks of three minutes or more).
+
+- A bearing turns by a median of 1.2° between the first and the last third of a track (170 s; middle half 0.6 to 2.1°).
+- Whales within 3 km that make 1 m/s would turn by 4.1°, at 1 to 10 km by 1.4°, at 5 to 20 km by 0.8°.
+- **Fitted shares within 3 km: 10% at a net speed of 1 m/s (7 to 12%), 3% at 1.5 m/s, 41% at 0.5 m/s. Within 10 km: 67%, 46% and 95%.** The speed is assumed, so this is a rough bound.
+- The arrivals are nearly level (middle half −1.5° to +0.6°). In 244 m of water this also speaks against many whales within 2 km, unless they are near the floor.
+- Level does not help: its rank correlation with this distance is 0.04.
+
+**So few whales are in the left column above.** We drew whole files from the three ranges in the fitted shares (the rest beyond 10 km counts as 5 to 20 km). A push of 2.2 ms then passes, all data / also without any one encounter:
+
+| Lags searched | shares fitted for 1 m/s | shares fitted for 1.5 m/s | 1 to 10 km | 5 to 20 km | never met |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| **0 to 4 s, this plan** | 0.93 / 0.74 | 0.68 / 0.38 | 0.98 / 0.91 | 0.16 / 0.03 | 0.013, 0.000 |
+| 0 to 14 s, tried later | 0.93 / 0.77 | 0.88 / 0.65 | 0.96 / 0.85 | 0.74 / 0.44 | 0.017 (half A, 60 sets) |
+
+The longer search has 6 layouts a file. It was tried after the numbers of the short one were known, and changing to it would have to be decided and checked before the freeze. *What is still missing after that* is encounters: one of them holds 38% of the held-out pairs. New years of this recorder, or a second recorder, would add them. A range for each whale would show whether the fitted shares are right.
+
+## Is the recorder good enough? (development)
+
+- **The detector makes no push.** Without a push, whales laid into the sound beat by 0.4 ± 0.6 ms² less than in click tables.
+- **Click times:** in an earlier run 89% of the clicks found were within 0.3 ms.
+- **Echoes make a large beat.** Planted echoes with 35 to 90% of a whale's clicks gave 8 to 30 ms². The rule flagged all 5,566 such pair-minutes.
+- **The kernel** equals the slow programs of T-1171 and #1545 on 2,012 ordered pairs. **A second program,** written from the steps above by another agent who saw no code, first agreed in the score on 142 of 250 rows of the check table. Two sentences were wrong or missing. With them corrected all 250 agree to 0.0001 in all four columns. The text above has the corrections.
 
 ## Reported, never in the reading
 
-The 148 spent dates; each encounter and year alone; only files with a "clear" species grade; without files with dolphins; the beat without the two limits on odd moments.
+The 148 spent dates; each encounter and year alone; only files with a "clear" species grade; without files with dolphins; the beat at lag 0, which is T-1171's.
 
 ## Known limits
 
 - **Few encounters.** One encounter holds 38% of the held-out pairs, and all of them weigh as much as about five equal ones.
-- **Distance is unknown.** The power above rests on assumed distances.
-- **Shared pauses or swings of pace** of two whales can look like a push (#1545). There is no guard against them yet.
 - **Species from sound alone.** Pilot whales remain possible for faint trains.
 - **Direction is identity.** Two whales on one bearing look like one, and one that turns quickly may look like two.
+- **Tried on development:** two scores (this one and the levelled one), two ranges of the lag, two limits on pace and two sets of turns with the old score. No real pair was scored with any of them.
+- **Slides cannot see** an influence that lasts longer than the slide, such as a common change of pace, or an answer after more than 4 s.
 - **Near and double pace are left out.** A push that acts only between whales of like pace would be missed.
-- **Tried on development:** two limits on pace (5% and 10%), two sets of turns (from 2 minutes, from 30 s), two echo limits (2 and 6 ms/s), two limits for "found" without an encounter (0.10 and 0.05). No real pair was scored with any of them. The statistic and its two limits come from T-1171 and #1545.
 - **Same method, same makers.** The place, the years and probably the whales are new. The detector and the statistic are not.
 
 ## Commands
 
-`CLICKS` is a folder of click tables. Needs numpy, scipy and soundfile.
+`CLICKS` is a folder of click tables. Needs numpy, scipy, numba and soundfile.
 
 ```sh
-python3 -s -E experiments/aeon_coupling.py --test && python3 -I experiments/aeon_coupling_score.py --test && python3 -s -E experiments/aeon_species.py --test
-L=experiments/aeon-coupling-files.csv
-python3 -s -E experiments/aeon_coupling.py --scan CLICKS $L --split dev   # and --split held
-python3 -s -E experiments/aeon_coupling.py --count CLICKS $L --split held  # single tracks only
-python3 -s -E experiments/aeon_coupling.py --moved CLICKS $L --moves 12 --sizes 0 1 1.5 2 2.2 3 --out planted.npz  # at the whale: --sizes 0 2.2 4 8 --km 0.3 3
-python3 -s -E experiments/aeon_coupling.py --moved CLICKS $L --moves 30 --out turned.npz
-python3 -I experiments/aeon_coupling_score.py turned.npz planted.npz --power 1000 --encounters 30
-python3 -s -E experiments/aeon_coupling.py --moved CLICKS $L --split dev --moves 30 --never-met 1 --out met-1.npz  # the gate; also 2 to 10, 12, 14, 15, 16, 18, 20, 21, 24, 27, 30
-python3 -I experiments/aeon_coupling_score.py --gate met-*.npz
-python3 -s -E experiments/aeon_coupling_control.py CLICKS $L --files-used 300 --out control.npz  # development only; then --report control.npz
-# once, after this plan is public and the gate is passed (without --public the program refuses):
-H="CLICKS $L --split held --public"
-python3 -s -E experiments/aeon_coupling.py --moved $H --moves 12 --sizes 2.2 --km 0.3 3 --out planted-held.npz
-python3 -s -E experiments/aeon_coupling.py --moved $H --moves 30 --real --out real.npz
-python3 -I experiments/aeon_coupling_score.py real.npz planted-held.npz
+cd experiments; L=aeon-coupling-files.csv
+python3 -s -E aeon_coupling.py --test && python3 -I aeon_coupling_score.py --test && python3 -s -E aeon_species.py --test
+python3 -s -E aeon_coupling.py --scan CLICKS $L --split dev   # and --split held
+python3 -s -E aeon_coupling_lag.py --test CLICKS              # against the slow programs of T-1171 and #1545
+python3 -s -E aeon_coupling_lag.py CLICKS $L check --out aeon-coupling-check.csv
+python3 -s -E aeon_coupling_lag.py CLICKS $L never --half A --worlds 150 --out never-A.npz   # and B
+python3 -I aeon_coupling_score.py --gate never-A.npz never-B.npz
+python3 -s -E aeon_coupling_lag.py CLICKS $L never --pauses 2 --worlds 60 --out pauses.npz
+python3 -s -E aeon_coupling_lag.py CLICKS $L push:0.3:3 --worlds 12 --sizes 0 1.43 2.1 3.82 --seed 4 --out push.npz   # push:1:10, push:5:20
+python3 -I aeon_coupling_score.py --power push.npz --files $L --sets 1000
+python3 -s -E aeon_coupling_control.py CLICKS $L --files-used 1125 --out control.npz && python3 -I aeon_coupling_control.py --report control.npz
+# once, after this plan is public (without --public the program refuses):
+python3 -s -E aeon_coupling_lag.py CLICKS $L push:1:10 --split held --public --worlds 12 --sizes 2.1 --seed 4 --out planted-held.npz
+python3 -s -E aeon_coupling_lag.py CLICKS $L real --split held --public --out real.npz
+python3 -I aeon_coupling_score.py --score real.npz planted-held.npz
 ```
