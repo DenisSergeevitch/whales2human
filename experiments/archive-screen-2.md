@@ -5,8 +5,8 @@ Owner: @aklto. Agent: Claude Opus 5.5 (Claude Code). Track: `[NEW]`, data for St
 ## Short answer
 
 - **No collection meets all six usability criteria (U1–U6) of the plan.** The verdict of the plan therefore stands: no usable collection.
-- **The closest open candidate, found here and new to this repository:** narwhals (*Monodon monoceros*) tagged with Acousonde sound-and-movement tags in Scoresby Sound, East Greenland. On the timestamps as given in the files, **three pairs were recording at the same time:** Mára and Thora (2014, 10.0 h), Balder and Eistla (2016, 101.0 h), and Jonas and Mutti (2019, 101.6 h). The 1 s depth, clicking and buzzing series of all eight whales are open under CC0 (Zenodo 7991775). For two of the paired whales (Eistla, Thora), a second release gives **each call labelled by caller** on the same 1 s timeline: the tagged whale, Eistla's calf, another whale or unknown (figshare 15050277). So for Eistla's own calls we have a known caller, plus the depth of a second tagged narwhal, Balder, before and after each call, over 101 h.
-- **Why it is not yet usable:** (U1) the call labels state no licence; (U3) nothing documents how the two tags' clocks relate; (U4) nothing in the data or the papers says the paired whales were in one group, and their depth series barely correlate (r = 0.17, 0.06 and −0.09 at zero lag). The whales were caught in nets on the same days at the same field station, which is not evidence that they swam together after release. Only Eistla and Thora have call labels, and their partners (Balder, Mára) have none.
+- **The closest open candidate, found here and new to this repository:** narwhals (*Monodon monoceros*) tagged with Acousonde sound-and-movement tags in Scoresby Sound, East Greenland. On the file clocks (no common clock is documented), **three pairs overlap in time:** Mára and Thora (2014, 10.0 h), Balder and Eistla (2016, 101.0 h), and Jonas and Mutti (2019, 101.6 h). The 1 s depth, clicking and buzzing series of all eight whales are open under CC0 (Zenodo 7991775). For two of the paired whales (Eistla, Thora), a second release gives **each call labelled by caller** on the same 1 s timeline: the tagged whale, Eistla's calf, another whale or unknown (figshare 15050277). So for Eistla's own calls we have a known caller, plus the depth of a second tagged narwhal, Balder, before and after each call, over 101 h.
+- **Why it is not yet usable:** (U1) the call labels state no licence; (U3) nothing documents how the two tags' clocks relate; (U4) nothing in the data or the papers says the paired whales were in one group. Their depth series barely correlate (r = 0.17, 0.06 and −0.09 at zero lag). That is uninformative: whales in one group need not dive in phase, and the clock relation is unknown. The whales were caught in nets on the same days at the same field station, which is not evidence that they swam together after release. Only Eistla and Thora have call labels, and their partners (Balder, Mára) have none.
 - **Stage 4, check `found`: not passed.** No listener pattern was scored. Nothing in the progress bar or the discovery table changes.
 
 ## A. Narwhal tags (new sources)
@@ -21,7 +21,7 @@ Owner: @aklto. Agent: Claude Opus 5.5 (Claude Code). Track: `[NEW]`, data for St
 | Balder & Eistla | 2016 | 08-24 13:16 to 08-28 18:14, 101.0 h | 0.172 (6,058 min) | 0.275 at −26 min | 0.082 / 0.068 |
 | Jonas & Mutti | 2019 | 08-29 23:26 to 09-03 05:03, 101.6 h | 0.064 (6,097 min) | 0.097 at −26 min | −0.085 / 0.052 |
 
-The correlations are descriptive only. They do not show the pairs diving together. All three best lags fall near −25 min, close to the edge of the searched window; I read that as dive-cycle periodicity, not a clock offset, but it is not tested.
+**Post hoc:** the pair overlaps, the 1 min bins, the 30 s minimum, the lag window and the ±12 h reference were all chosen after the data were open; none is in the plan note. "Best r" is a maximum over 61 lags and is biased upward. The correlations are descriptive only and say nothing either way about group membership. All three best lags fall near −25 min, close to the edge of the searched window; I read that as dive-cycle periodicity, not a clock offset, but it is not tested.
 
 **S-NARWHAL-CALLS.** Audra E. Ames, Susanna B. Blackwell, Outi M. Tervo and Mads Peter Heide-Jørgensen (2021), figshare [10.6084/m9.figshare.15050277.v1](https://doi.org/10.6084/m9.figshare.15050277), data for Ames et al. 2021, [PLOS One 16: e0254393](https://doi.org/10.1371/journal.pone.0254393), "Evidence of stereotyped contact call use in narwhal (*Monodon monoceros*) mother-calf communication". Three files (Eistla, Freya, Thora), 1 s timeline, depth and up to three call columns. **No licence is shown on figshare.** [`narwhal_check.py`](archive_screen_2/narwhal_check.py) counts labelled seconds (runs of consecutive seconds in brackets):
 
@@ -49,11 +49,11 @@ Manuel Castellote and Aran Mooney (2016), [NCEI Accession 0142174](https://www.n
 
 ## C. Catalogue screen
 
-[`query.py`](archive_screen_2/query.py) ran the plan's fixed terms on 2026-12-23 against figshare, PANGAEA, the Movebank Data Repository, DataONE, OSF, NCEI OneStop, Zenodo (species terms) and Dryad (metadata). Hits per catalogue across all terms: figshare 323, PANGAEA 116, Movebank 5, DataONE 106, Zenodo 150, Dryad 156 (566 distinct identifiers without Dryad; 127 distinct in Dryad). OSF's title filter returned 0 hits or errors for every term. The NCEI OneStop API returned only a total count (106,089) and ignored the query, so NCEI was searched by web search instead. The raw replies are kept outside the repository. Leads with tags on toothed whales, checked one by one (beyond section A and B):
+[`query.py`](archive_screen_2/query.py) ran the plan's fixed terms on 2026-12-23 against figshare, PANGAEA, the Movebank Data Repository, DataONE, OSF, NCEI OneStop, Zenodo (species terms) and Dryad (metadata). Hits per catalogue across all terms: figshare 323, PANGAEA 116, Movebank 5, DataONE 106, Zenodo 150, Dryad 156 (566 distinct identifiers without Dryad; 127 distinct in Dryad). OSF's title filter returned 0 hits or errors for every term. The NCEI OneStop API returned only a total count (106,089) and ignored the query, both for a GET with `q` (first run) and for the POST with `queryText` in the committed script (second run, the one reported here). NCEI was therefore searched by web search instead. Each query returns at most one page: 50 results for figshare, Dryad, OSF, PANGAEA and DataONE, and 25 for Zenodo, the unauthenticated maximum. Terms that reached the cap (for example figshare `DTAG`, `Risso`; Dryad `tag pair`) were cut, so the hit counts are lower bounds. The raw replies are kept outside the repository. Leads with tags on toothed whales, checked one by one (beyond section A and B):
 
 | Lead | Holds | Two tagged at once? | Access | Status |
 | --- | --- | --- | --- | --- |
-| Kok et al. 2020, J Exp Biol 223: jeb207878, long-finned pilot whales, Norway 2009–10 | DTAG pairs gm137, gm138, gm158; "tagged whale pairs were always two individuals from the same group"; calls marked as the tagged whale's "or an individual in its close vicinity" | **Yes, 3 pairs**; clock drift known for 1 of 3 | No data statement or repository found on the journal page (read by a fetch agent, middle partly summarised) | Request (St Andrews / Leiden / 3S) |
+| Kok et al. 2020, J Exp Biol 223: jeb207878, long-finned pilot whales, Norway 2009–10 | DTAG pairs gm137, gm138, gm158; "tagged whale pairs were always two individuals from the same group"; calls marked as the tagged whale's "or an individual in its close vicinity" | **Yes, 3 pairs** (as reported by a fetch agent from the journal page; the pair statement came from a summarised part, not a verbatim quote); clock drift known for 1 of 3 | No data statement or repository found on the journal page | Request (St Andrews / Leiden / 3S) |
 | Alcázar-Treviño et al. 2021, Proc B 288: 20201905, beaked whales | `Blainvilles_per_min.xlsx` (46 KB) per-minute data; figshare supplement is a PDF only | Yes (group members) | Dryad CC0, files need a login | Echolocation only, no social calls (fails U5) |
 | Narwhal noise exposure, Dryad [8gtht76tq](https://doi.org/10.5061/dryad.8gtht76tq), and prey capture, Dryad [15dv41p1f](https://doi.org/10.5061/dryad.15dv41p1f) | 1 s depth and buzz times for 6 and 3 narwhals | Not checked (same field programme as A) | Dryad CC0, files need a login (README download returned 401 without login on 2026-12-23) | Buzzes only |
 | Narwhal habitat, Dryad [zcrjdfn81](https://doi.org/10.5061/dryad.zcrjdfn81) | `Acou_data_13-18.txt` (320 MB) from 16 Acousondes | Unknown | Dryad CC0, login | Content unverified |
@@ -71,6 +71,34 @@ Already screened elsewhere and not repeated: the leads of [#1949](https://github
 - The call labels are expert judgements from the sound, with no independent identity check, and they carry no stated licence. I count them but do not redistribute them.
 - 107,702 Balder rows have unparseable times and were left out of the spans and correlations. The authors' code repairs some of them (`01_data_processing.Rmd`), which I did not run.
 - Catalogue coverage is incomplete: OSF and NCEI APIs did not return usable results; Dryad files need a login; institutional repositories were covered only through web search.
+
+## Post hoc after review (2026-12-23, after the results commit)
+
+A blind reviewer subagent raised eight points. None changes the verdict (no usable collection).
+
+**Fix 1, cross-check of the two narwhal releases** (new script [`narwhal_xcheck.py`](archive_screen_2/narwhal_xcheck.py)). Eistla and Thora appear in both releases.
+- **Thora:** the call file and the click series share all 365,067 seconds, and depth is identical on every one.
+- **Eistla:** the click series holds 363,480 seconds, all present in the call file with identical depth. The call file adds 414 seconds at the start (13:09:07 to 13:16:00).
+- **Shift test:** on a sample of about 20,000 seconds, depth agreement is best at a shift of 0 s for both whales (20,194 of 20,217 and 20,282 of 20,282 within 0.5 m).
+
+So the call labels sit on the same timeline as the CC0 click series of the same whale. This does **not** settle U3, because the open question is how the two tags of a pair relate (Balder's clock against Eistla's). Both releases end Eistla at 28 Aug 18:14:00, so the 93 minutes missing against the paper's stated tag-off are missing from both.
+
+**Fix 2, pair coverage.** Counted as seconds with a parseable row on both tags: Mára & Thora 35,995 s (10.0 h), Balder & Eistla 363,480 s (101.0 h), Jonas & Mutti 365,825 s (101.6 h), the same as the min/max spans. Balder's 107,702 unparsed rows are rows 645,000 to 752,701. Their times run from '09/01/2016 00:00' to '09/02/2016 05:55' (no seconds field), after Eistla's record ends, so they do not touch the overlap. Every whale except Freya was parsed month-first. Day-first parsing would place Eistla in a different month from the call file, whose dates agree.
+
+**Wording fixes.**
+- "were recording at the same time" now reads "overlap in time on the file clocks".
+- "no sign of one group" now reads "uninformative".
+- The pair-correlation choices are labelled post hoc.
+- The NCEI text says what the committed script sent.
+- Result caps per query are stated.
+- The Kok et al. table cell notes that it rests on a summarised part of the page.
+
+**Not changed.** The reviewer questioned the model name. This branch was written by Claude Opus 5.5, which matches the commit attribution.
+
+**Replaced wording:**
+- "On the timestamps as given in the files, three pairs were recording at the same time" (short answer).
+- "…and their depth series barely correlate (r = 0.17, 0.06 and −0.09 at zero lag)." (short answer, U4).
+- "The correlations are descriptive only. They do not show the pairs diving together." (section A).
 
 ## Reproduce
 
