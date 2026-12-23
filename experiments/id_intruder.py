@@ -232,16 +232,17 @@ predictors = models()
 grouped = defaultdict(list)
 for row in read(Path(sys.argv[2]),'b0d8bbde39c0e98d58d412550f45586ab0ccf979ae8b1d7b567ab6b4db7aaf53'):
     grouped[row['panel'],row['stem']].append(row)
-panels = [verify(True),verify(False)]
-results,all_original = [],[]
-for training,files,windows,hashes in panels:
-    data = list(replacements(windows,files,training,hashes))
-    original = [row for row,*_ in windows]
-    report(original[0]['panel'],original,data)
-    results.extend(data)
-    all_original.extend(original)
-save('decisions',results)
-for r in all_original:
-    r.setdefault('eligible','')
-    r.setdefault('options','')
-save('original',all_original)
+if __name__=='__main__':
+    panels = [verify(True),verify(False)]
+    results,all_original = [],[]
+    for training,files,windows,hashes in panels:
+        data = list(replacements(windows,files,training,hashes))
+        original = [row for row,*_ in windows]
+        report(original[0]['panel'],original,data)
+        results.extend(data)
+        all_original.extend(original)
+    save('decisions',results)
+    for r in all_original:
+        r.setdefault('eligible','')
+        r.setdefault('options','')
+    save('original',all_original)
