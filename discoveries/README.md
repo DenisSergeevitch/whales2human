@@ -28,6 +28,8 @@ A **coda** is a short pattern of clicks. A **gap** is the interval from one clic
 | [Other whales, old tapes and detectors](other-whales.md) | None. Reproducible background and archive cautions | Exploratory (T-1574) | Blue whale pitch & spacing replay (`daily.csv`, `sample_calls.csv`, `score.py`) plus cited archive cautions |
 | [W01 length split](closing-ceiling.md) | How the W01 matched rows split by final length and by trigger click | Qualification (T-184), reanalysis | Outcome-based length split, trigger-click table, restricted long-coda test, independent recount |
 | [T01 60 s crossing](t01-deeper-endpoint.md) | Whether a shallow listener crosses 30 m within 60 s of a non-focal coda | Evidence gap (T-239), reanalysis | 37 windows, 0 crossings within 60 s, overlap with #2 |
+| [Galápagos length summaries](galapagos-cross-era.md) | How S02 GAL and S03 coda lengths compare | Exploratory (T-201), reanalysis | Length summaries, unlabeled-clan count, W01 ≤11-click pools |
+| [W02 agreement](dive-redundancy.md) | Recount of the published W02 agreement | Recount (T-224), reanalysis | Joint table added to the published 40/45 agreement and two date contrasts |
 
 Some findings predict recorded structure. Others describe the caller's own behavior. The [recipient question](../theories/current/dive-intention.md) remains open. See [unsuccessful tests](../theories/failed/) before proposing a new experiment.
 
