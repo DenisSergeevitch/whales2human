@@ -93,3 +93,13 @@ shared first click plus the next four matched clicks. It does not mean the
 first click plus five following clicks. The five marks define the boundary
 membership classification and the T-338 opening; all other tolerances and
 eligibility rules remain as frozen above.
+
+## 23 December 2026 · inherited template input
+
+The T-338 local-template forecast also requires S01 `DominicaCodas.csv`
+(SHA-256 `53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45`)
+to reconstruct its historical date-balanced split-five center. It is a
+same-source historical reference, not an additional test group. This input
+requirement was identified after the initial plan commit but before scoring;
+no scoring had occurred when this clarification was added. No forecast or
+eligibility rule changes.
