@@ -1720,7 +1720,7 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 in [#1660](https://github.com/DenisSergeevitch/whales2human/pull/1660). No discovery changed. [T-1660](theories/failed/id-pulseshape.md) Four of 13 outsiders were named on a later date.*
 
-*Reviewed 2026-12-23 on [#2273](https://github.com/DenisSergeevitch/whales2human/pull/2273). **One finding added**: [hunting whales click faster by day in two regions](discoveries/pace-by-day.md). A frozen test at the entrance of the Gulf of Maine held (-9%, -13 to -4), another off Virginia to Florida too (-4%, -6 to -2), two others are not confirmed. It qualifies [shared pace](discoveries/shared-pace.md): the hour of the day explains little of it. It shows no listener, so the progress bar is unchanged.*
+*Reviewed 2026-12-23 on [#2273](https://github.com/DenisSergeevitch/whales2human/pull/2273). **One finding added**: [hunting whales click faster by day in two regions](discoveries/pace-by-day.md). A frozen test at the entrance of the Gulf of Maine held (-9%, -13 to -4), another off Virginia to Florida too (-4%, -6 to -2), two others are not confirmed. It qualifies [shared pace](discoveries/shared-pace.md): a daily curve, fitted after the score, explains little of it. Corrected after [review](https://github.com/DenisSergeevitch/whales2human/pull/2273#pullrequestreview-6484205674): the planned curve stands beside it, and the change has an interval. It shows no listener, so the progress bar is unchanged.*
 
 *Reviewed 2026-12-22 in [#1683](https://github.com/DenisSergeevitch/whales2human/pull/1683). No discovery changed. [T-1683](theories/failed/id-rolecontrol.md) The gate did not separate the two labels. Only one date contained both orders.*
 
