@@ -8,6 +8,7 @@
 
 | ID | Take this on | Evidence that would move it forward | Owner and PR |
 | --- | --- | --- | --- |
+| T-2039 | [ADEON cross-label detector-error co-occurrence](theories/failed/adeon-detector-error-cooccurrence.md) · Not estimable under frozen support | A permissioned sample with repeated paired sperm- and fin-whale detector errors across dates and deployments | @SeiOkami · [#2039](https://github.com/DenisSergeevitch/whales2human/pull/2039) |
 | T-1850 | [The side of rolling killer whales](theories/current/orca-side.md) · Main vote undecided, a side of its own exploratory | Killer whales tagged twice, with names: does the side belong to the whale or to the day? | @boris-timofeenko · [#1850](https://github.com/DenisSergeevitch/whales2human/pull/1850) |
 | T-1862 | [Resting before a longer hunt](theories/failed/breath-ahead.md) · Not supported | Count breaths and not minutes, on tags with sound or a clear blow in the depth record | @boris-timofeenko · [#1862](https://github.com/DenisSergeevitch/whales2human/pull/1862) |
 | T-1856 | [A heartbeat in the tags of killer whales](theories/failed/orca-heart.md) · Passed as planned, withdrawn | Killer whales at rest for five minutes or more, or the full record at hundreds of samples a second | @boris-timofeenko · [#1856](https://github.com/DenisSergeevitch/whales2human/pull/1856) |
@@ -1505,7 +1506,6 @@ The [W01 advance-warning sensitivity](theories/failed/advance-warning.md) by @Gr
 
 | ID | Question and record | Observation and comparison | Decision | Sources |
 | --- | --- | --- | --- | --- |
-| T-2039 | [ADEON cross-label detector-error co-occurrence](theories/failed/adeon-detector-error-cooccurrence.md) · Not estimable under frozen support | A permissioned sample with repeated paired sperm- and fin-whale detector errors across dates and deployments | @SeiOkami · [#2039](https://github.com/DenisSergeevitch/whales2human/pull/2039) |
 | W01 | [Can we hear the ending coming?](discoveries/closing.md) | Pacific matched sample 123/129 vs 105.17 expected | Transferred as a timing forecast. [Birth count qualification](theories/failed/overlap-audit.md#where-the-same-ending-counted-twice) | S01–S05 |
 | W02 | [Does the caller stay down?](discoveries/dive.md) | 42/45 vs 26.24 within-tag expectation, prior motion 43/45 | Caller association only | S01, S06 |
 | W03 | [Can both voices wait for click two?](discoveries/paired-starts.md) | 3/4 joint changes within 250 ms vs 0.98 expected | Temporal constraint, association exploratory | S01, S04 |
