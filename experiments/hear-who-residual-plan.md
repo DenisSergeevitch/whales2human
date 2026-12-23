@@ -186,6 +186,15 @@ label-free check: whether matched views have identical ICI or IPI
 values (they do not, on any pair). I have not computed any residual by
 credit.
 
+## Notes settled while coding (before any score)
+
+- 2026-12-23: some rows have more than 41 clicks, but the table holds
+  only `ICI1..ICI40`. For those rows the match compares the 40 listed
+  ICIs.
+- 2026-12-23: some rows have an empty `Focal`. A matched coda with an
+  empty `Focal` in either view is "unknown". It is matched and enters
+  the clock fit, but it is not scored for agreement.
+
 ## Commands
 
 ```sh
