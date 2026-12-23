@@ -41,6 +41,21 @@ Planned runs that do not vote, [output](../../experiments/speed-up-follows/test-
 
 The development season hinted at fewer followers than chance. The test season does not repeat that.
 
+## Found in review: the shifted times also moved some cues
+
+@siriusfreak [checked the score](https://github.com/DenisSergeevitch/whales2human/pull/2410#pullrequestreview-6487785802) with a separate program and found one flaw in the comparison. The plan shifts the speed-ups of the second whale of a pair. Those speed-ups are outcomes in one direction and cues in the other. A shifted cue can land in the last 30 s of the span and drop out, so the shifted worlds count a slightly different set of cues from the real 443. The plan and the program stay as they were scored. The count under the other reading keeps the cues of both whales at their real times and shifts only the speed-ups of the other whale, [program](../../experiments/speed-up-follows/fixed_cues.py), [output](../../experiments/speed-up-follows/test-other-runs.txt).
+
+| | As planned | Cues kept, found in review |
+| --- | --- | --- |
+| Test, 3 to 30 s | 19 of 443, 21.5 expected, p = .62 | 19 of 443, 21.7 expected, p = .50 |
+| Test, 63 to 90 s | 15 of 326, 16.2 expected, p = .76 | 15 of 326, 15.9 expected, p = .89 |
+| Development, 3 to 30 s | 18 of 449, 23.7 expected, p = .19 | 18 of 449, 23.3 expected, p = .23 |
+| Development, 63 to 90 s | 17 of 350, 19.1 expected, p = .59 | 17 of 350, 19.5 expected, p = .55 |
+
+The reviewer's own program gives 21.9 expected and p = .55 for the test. The three counts differ by the draws of the shifts. No verdict changes.
+
+The 443 cues are 225 different speed-ups. A speed-up of a whale that is in several pairs counts once for each pair, as the plan says. The interval draws whole recorder-days, so it does not treat the repeats as separate trials.
+
 ## Counts and what fell out
 
 - All 208 listed recordings gave a click table. Both array fits passed: 99.2% and 98.4% of the fit clicks lie on the ellipsoid.

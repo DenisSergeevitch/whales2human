@@ -2,7 +2,7 @@
 
 Each entry records how a pull request affected the [published discoveries](README.md#discoveries-so-far). See the [experiment log](LOG.md) for the comparisons, contributors and next steps.
 
-2026-12-23 · @maxim-k · [#2410](https://github.com/DenisSergeevitch/whales2human/pull/2410) · No discovery changed and the progress bar is unchanged. [A whale does not speed up its clicks after a whale in another direction does](theories/failed/speed-up-follows.md). 19 of 443 held-out speed-ups had a follower against 21.5 at shifted times, so the page goes to the failed theories.
+2026-12-23 · @maxim-k · [#2410](https://github.com/DenisSergeevitch/whales2human/pull/2410) · No discovery changed and the progress bar is unchanged. [A whale does not speed up its clicks after a whale in another direction does](theories/failed/speed-up-follows.md). 19 of 443 held-out speed-ups had a follower against 21.5 at shifted times, so the page goes to the failed theories. A review by @siriusfreak found that the shifted times also moved some cues. With the cues kept the count is 19 against 21.7, p = .50, and no verdict changes.
 
 *Reviewed 2026-12-23 in [#201](https://github.com/DenisSergeevitch/whales2human/pull/201). No discovery changed. The [Galápagos length summaries](discoveries/galapagos-cross-era.md) report 5,008/10,959 S02 GAL and 480/687 S03 codas with ≤5 clicks, plus W01 ≤11-click pools 122/164 and 13/18. 306 S02 GAL codas have no clan label. Gate 1 is a screen fixed after those summaries were seen. The exploratory comparison stays out of the discovery list.*
 

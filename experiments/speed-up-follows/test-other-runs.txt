@@ -18,3 +18,11 @@ without that day: 247 cues, 10 followed, 12.9 expected, -1.2 points, p = 0.421
 95% interval over recorder-days: -3.5 to +0.8 points. 11 days have cues. ble_amar705,20200609 holds 62% of them.
 without that day: 60 cues, 0 followed, 1.3 expected, -2.2 points, p = 0.354
 63 to 90 s: 104 cues, 4 followed, 3.9 expected, +0.1 points, p = 1.000
+
+# after review, not planned: both real cue sets kept, only the outcomes shifted (fixed_cues.py)
+# test
+3 to 30 s: 443 cues, 19 followed, 21.7 expected, -0.6 points, p = 0.502
+63 to 90 s: 326 cues, 15 followed, 15.9 expected, -0.3 points, p = 0.892
+# development
+3 to 30 s: 449 cues, 18 followed, 23.3 expected, -1.2 points, p = 0.227
+63 to 90 s: 350 cues, 17 followed, 19.5 expected, -0.7 points, p = 0.551

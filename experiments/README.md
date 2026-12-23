@@ -44630,6 +44630,8 @@ python3 experiments/speed-up-follows/score.py experiments/speed-up-follows/devel
 
 Expect 443 cues, 19 followed and 21.5 expected with p = 0.619 on the test, and 449, 18 and 23.7 with p = 0.190 on the development season. [Test output](speed-up-follows/test-score.txt), [the three side runs](speed-up-follows/test-other-runs.txt).
 
+A review found that the shifted times also move some cues. `python3 experiments/speed-up-follows/fixed_cues.py experiments/speed-up-follows/test-pairs.csv` keeps the cues and prints 19 followed and 21.7 expected with p = 0.502.
+
 To rebuild the pairs, stream the 208 test recordings, about 6 GB. Keep the click tables in a folder `$T` outside the checkout. This step needs `numpy`, `scipy`, `numba` and `soundfile`.
 
 ```sh
