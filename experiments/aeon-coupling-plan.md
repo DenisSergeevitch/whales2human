@@ -4,6 +4,8 @@
 
 > **Frozen, not scored.** All numbers here are from development. The rules below do not change any more.
 >
+> **Corrected on 23 December, after review and before any score:** at the distances that the bearings suggest, a push of 2.2 ms is seen in **0.94 / 0.79** or **0.87 / 0.62** of data sets, not in 0.96 / 0.81 or 0.90 / 0.70 as the fourth line below says. The first is no longer over our bar. [What changed](#amendment-of-23-december-2026-after-review-and-before-any-score). The rules and the reading are as they were.
+>
 > - **The test is strict.** Whales that never met pass in 2.0% and 0.7% of data sets on the two halves, not in 5%.
 > - **A push of 2.2 ms is seen in 0.97 of data sets if the whales are within 3 km, and in 1.00 at 1 to 10 km.** Without any one encounter: 0.86 and 0.93. Our bar was 0.80.
 > - **Beyond 10 km it is not:** 0.54 and 0.27 at 10 to 20 km. Many whales seem to be that far. With the distances that the bearings suggest, the share is 0.96 / 0.81 or 0.90 / 0.70, by the speed assumed.
@@ -20,6 +22,31 @@ The bands of the two mixed columns overlap ([@abarsegov's check](https://github.
 - **New mixtures from bands that do not overlap.** 1 m/s: 0.3 to 3, 3 to 10 and 10 to 20 km in 10, 57 and 33% of files. 1.5 m/s: 3, 43 and 54%. Reported beside it for 1.5 m/s, because the fit puts 16% beyond 30 km: 3, 43, 38 and 16%, the last at 20 to 60 km.
 - **The range is drawn 20 times for every layout,** not once. All mixtures, old and new, are given this way. 1,000 data sets a cell, as before.
 - The new mixtures replace the old ones as the likely case, whatever they show.
+
+*Everything from here to the next heading was written after the runs.*
+
+| 2.2 ms, p ≤ 0.05 / also without any one encounter | 1 m/s | 1.5 m/s | 1.5 m/s, 16% at 20 to 60 km |
+| --- | ---: | ---: | ---: |
+| First published: overlapping bands, range drawn once | 0.96 / 0.81 | 0.90 / 0.70 | |
+| The same bands and shares, range drawn 20 times | 0.95 / 0.83 | 0.90 / 0.68 | |
+| The same, 10 to 20 km in place of 5 to 20 km, drawn 20 times | 0.97 / 0.83 | 0.90 / 0.67 | |
+| **Bands that do not overlap: the likely case from now on** | **0.94 / 0.79** | **0.87 / 0.62** | **0.78 / 0.46** |
+| The same for a push of 1.5 ms | 0.18 / 0.05 | 0.15 / 0.03 | 0.10 / 0.02 |
+
+| New bands alone | 1.5 ms | 2.2 ms | 4 ms |
+| --- | ---: | ---: | ---: |
+| 3 to 10 km | 0.39 / 0.16 | 0.99 / 0.93 | 1.00 / 1.00 |
+| 20 to 60 km | 0.00 / 0.00 | 0.00 / 0.00 | 0.03 / 0.00 |
+
+A share from 1,000 data sets is uncertain by about 0.03 either way (95%).
+
+- **The likely case is weaker than we wrote.** 0.79 is at our bar of 0.80 and no longer over it. At 1.5 m/s the test falls short.
+- **The shares are weights of files, not of whales.** In the old mixtures 78% and 64% of the simulated whales were within 10 km, not 67% and 46%, and 23% and 13% within 3 km, not 10% and 3%. In the new ones the shares are those of the fit at 3 and at 10 km. All whales of a file still share one band, and real files may mix them.
+- **Beyond 20 km the test sees nothing,** not even most pushes of 4 ms. The fit puts 1% (1 m/s) or 16% (1.5 m/s) of tracks there, with wide limits (0 to 32% and 5 to 33%). The first version of this plan did not say so.
+- **Why 10 to 20 km once looked better than 5 to 20 km in the mixture (0.86 against 0.81):** chance. The range of every layout had been drawn once for all 1,000 data sets. That draw gave the 5 to 20 km layouts less of the push than their share and the 10 to 20 km layouts more. In 400 other draws the difference is on average the other way, and 6% of them favour 10 to 20 km as much. With 20 draws both give 0.83.
+- **The reading does not change.** It rests on the bands within 3 km (0.86) and 1 to 10 km (0.93), which are no mixtures. Both were counted again with the same result, and one of the 12 layouts was computed again from the click tables on another machine and equals the stored one exactly.
+- **What is now here:** [output of every step](aeon-coupling-dev/output.txt), [p of each simulated data set](aeon-coupling-dev/each.csv.gz), the sums per file for 2.2 ms (`push-*.csv.gz`), [never-met sets](aeon-coupling-dev/never.csv) and [those with pauses](aeon-coupling-dev/pauses.csv) by encounter, the [sound control](aeon-coupling-dev/sound.csv.gz) by whale, the [844 tracks](aeon-coupling-dev/turns.csv), and a [SHA-256 for each of the 7,229 click tables](aeon-coupling-tables.csv). Six development recordings scanned anew gave the listed sums.
+- **Not here:** output of the levelled score, of the first look at 14 s, and of the run without the richest encounter. Nothing in the reading uses them.
 
 ## Question
 
@@ -118,7 +145,7 @@ Written so that a stranger's program gives the same numbers. The check table at 
 - **A positive result counts as it is.** Whales that never met pass in at most 2% of data sets, so the test is strict and p is, if anything, too large.
 - **"Not shown" is not "refuted".** It may be called evidence against a push of 2.2 ms only for whales at distances where such a push is seen in 0.80 or more of data sets, also without any one encounter. By the table below these are **within 3 km (0.86) and 1 to 10 km (0.93)**. For each of the two, also at most 5% of data sets with such a push planted in the held-out files (as 2.1 ms in click tables) may score as low.
 - **For whales beyond 10 km a "not shown" decides nothing.** That is said here in advance. The share is 0.27 at 10 to 20 km and 0.32 at 5 to 20 km.
-- **How many held-out pairs lie in each class is not known,** and cannot be known before pairs are formed: this recorder gives no range, and we do not open the held-out tables for it. About 19,000 usable pair-minutes are expected in all. *A projection, not a count:* with the shares fitted to single development tracks that would be about 1,900 within 3 km, 10,800 from 3 to 10 km and 6,300 beyond (whales that make 1 m/s), or 600, 8,200 and 10,300 (1.5 m/s).
+- **How many held-out pairs lie in each class is not known,** and cannot be known before pairs are formed: this recorder gives no range, and we do not open the held-out tables for it. About 19,000 usable pair-minutes are expected in all. *A projection, not a count:* with the shares fitted to single development tracks that would be about 1,900 within 3 km, 10,800 from 3 to 10 km and 6,300 beyond (whales that make 1 m/s), or 600, 8,200 and 10,300 (1.5 m/s). *(23 December: this takes every pair to lie in one class and every track to bring equally many pair-minutes. Neither is known.)*
 - So a "not shown" will always be written with these words: *if the whales were within about 10 km, and if every whale heard is answered.* A weaker push, one from close neighbours only, or one between whales farther away could remain, and Hawaii's observation would stand.
 
 "Found" would show a trace of one whale's timing in another's next click at another site. It would not show that B hears A, and it says nothing about language. This p, T-1171's and #1545's belong to one family and are not corrected for each other.
@@ -148,6 +175,8 @@ Pushes are made at the whale: B answers the click that B hears, also those the r
 
 **This plan: lags of 0 to 14 s** (last run, new random numbers, nothing changed after it)
 
+*The two mixed columns are replaced, see the [amendment](#amendment-of-23-december-2026-after-review-and-before-any-score). They stay as first published.*
+
 | Push | within 3 km (0.3 to 3) | 1 to 10 km | 5 to 20 km | 10 to 20 km | mixed, 1 m/s | mixed, 1.5 m/s |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | none | 0.00 / 0.00 | 0.00 / 0.00 | 0.00 / 0.00 | 0.00 / 0.00 | 0.00 / 0.00 | 0.00 / 0.00 |
@@ -164,10 +193,10 @@ Pushes are made at the whale: B answers the click that B hears, also those the r
 | 2.2 ms | 1.00 / 1.00 | 0.98 / 0.91 | 0.16 / 0.03 | 0.93 / 0.74 | 0.68 / 0.38 |
 | 4 ms | 1.00 / 1.00 | 1.00 / 1.00 | 0.94 / 0.79 | 1.00 / 1.00 | 1.00 / 1.00 |
 
-- *Mixed:* whole files drawn from the ranges in the shares that fit the bearings ([next section](#how-far-are-the-whales)): within 3 km, 1 to 10 km and 5 to 20 km in 10, 57 and 33% of files for a net speed of 1 m/s, or 3, 43 and 54% for 1.5 m/s. With 10 to 20 km in place of 5 to 20 km it is 0.97 / 0.86 and 0.92 / 0.70.
+- *Mixed:* whole files drawn from the ranges in the shares that fit the bearings ([next section](#how-far-are-the-whales)): within 3 km, 1 to 10 km and 5 to 20 km in 10, 57 and 33% of files for a net speed of 1 m/s, or 3, 43 and 54% for 1.5 m/s. With 10 to 20 km in place of 5 to 20 km it is 0.97 / 0.86 and 0.92 / 0.70. *(23 December: these are shares of files. The bands overlap, so they are not the shares of whales. Replaced in the [amendment](#amendment-of-23-december-2026-after-review-and-before-any-score).)*
 - **How the 14 s were chosen.** The 4 s came from #1545. After the second table was known, 14 s were tried with fewer layouts: 0.96 / 0.85 at 1 to 10 km, 0.74 / 0.44 at 5 to 20 km, 0.93 / 0.77 and 0.88 / 0.65 mixed. They were then adopted, and the first table is the one new run after that. No other reach was tried.
 - **The longer search has a price.** Near whales are seen less often, and a push of 1.5 ms is mostly missed at every distance.
-- **Our bar was 0.80 at 2.2 ms, also without any one encounter.** It is passed within 3 km, at 1 to 10 km and in the first mixture. It is not passed beyond that, nor in the second mixture.
+- **Our bar was 0.80 at 2.2 ms, also without any one encounter.** It is passed within 3 km, at 1 to 10 km and in the first mixture. It is not passed beyond that, nor in the second mixture. *(23 December: with bands that do not overlap the first mixture gives 0.79 and does not pass either.)*
 - **Shrunk for the sound.** Whales cut out click by click and laid into other files of their encounter, pushed by 5 ms by the whales there and detected again, keep **0.91** of the beat (0.80 to 1.02; 1,125 pairs of files, all there are, 13,980 whales). So the pushes were planted as 1.43, 2.10 and 3.82 ms.
 - **Why more than at #1545's site?** The whales here are steadier: their intervals change by 15 ms, not about 40. An earlier click of A then tells more about the next.
 - Without the richest development encounter the search over 4 s gave the same: 1.00 / 1.00 within 3 km and 1.00 / 0.98 at 1 to 10 km for 2.2 ms (300 data sets).
@@ -179,7 +208,7 @@ Three things can bound it: how fast the bearing turns, the level, and the paths 
 
 - A bearing turns by a median of 1.2° between the first and the last third of a track (170 s; middle half 0.6 to 2.1°).
 - Whales within 3 km that make 1 m/s would turn by 4.1°, at 1 to 10 km by 1.4°, at 5 to 20 km by 0.8°.
-- **Fitted shares within 3 km: 10% at a net speed of 1 m/s (7 to 12%), 3% at 1.5 m/s, 41% at 0.5 m/s. Within 10 km: 67%, 46% and 95%.** The speed is assumed, so this is a rough bound.
+- **Fitted shares within 3 km: 10% at a net speed of 1 m/s (7 to 12%), 3% at 1.5 m/s, 41% at 0.5 m/s. Within 10 km: 67%, 46% and 95%.** The speed is assumed, so this is a rough bound. *(23 December: [program and output](#commands) added. The limits come from redrawing tracks. Tracks of one encounter are alike, so the true limits are wider.)*
 - The arrivals are nearly level (middle half −1.5° to +0.6°). In 244 m of water this also speaks against many whales within 2 km, unless they are near the floor.
 - Level does not help: its rank correlation with this distance is 0.04.
 
@@ -188,7 +217,7 @@ Three things can bound it: how fast the bearing turns, the level, and the paths 
 ## Is the recorder good enough? (development)
 
 - **The detector makes no push.** Without a push, whales laid into the sound beat by 0.4 ± 0.6 ms² less than in click tables.
-- **Click times:** in an earlier run 89% of the clicks found were within 0.3 ms.
+- **Click times:** in an earlier run 89% of the clicks found were within 0.3 ms. *(23 December: in the last run the detector found 69% of the clicks laid into the sound. A miss lowers the information, not the factor of 0.91. The table of power uses trains as the detector found them, misses included.)*
 - **Echoes make a large beat.** Planted echoes with 35 to 90% of a whale's clicks gave 8 to 30 ms². The rule flagged all 5,566 such pair-minutes.
 - **The kernel** equals the slow programs of T-1171 and #1545 on 2,022 ordered pairs. **Two more programs** were written from the steps above by agents who saw no code. The first found two sentences wrong or missing (142 of 250 rows of the check table agreed, then all). After the change to 14 s a second one, new to all of this, agreed in **all 250 rows and four columns at the first try**. It also named a sentence in step 5 and some gaps, which are now filled in. No rule or number changed by that.
 - **No partial data.** A click table counts only if it carries the MD5 of its recording, and every step stops if one of the listed files lacks its table. The tables of the first scan had been checked against the MD5 without keeping it. They were read whole and given it afterwards, and six recordings scanned again gave the same clicks to 3 × 10⁻¹⁶.
@@ -221,11 +250,36 @@ python3 -s -E aeon_coupling_lag.py CLICKS $L never --half A --worlds 150 --seed 
 python3 -I aeon_coupling_score.py --gate never-A.npz never-B.npz
 python3 -s -E aeon_coupling_lag.py CLICKS $L never --pauses 2 --worlds 60 --seed 21 --out pauses.npz
 python3 -s -E aeon_coupling_lag.py CLICKS $L push:0.3:3 --worlds 12 --sizes 0 1.43 2.1 3.82 --seed 24 --out push.npz   # push:1:10, push:5:20, push:10:20
-python3 -I aeon_coupling_score.py --power push.npz --files $L --sets 1000
+python3 -I aeon_coupling_score.py --power push.npz --files $L --sets 1000   # push.npz: one band; the mixtures are below
 python3 -s -E aeon_coupling_control.py CLICKS $L --files-used 1125 --out control.npz && python3 -I aeon_coupling_control.py --report control.npz
 # once, after this plan is public (without --public the program refuses):
 python3 -s -E aeon_coupling_lag.py CLICKS $L push:0.3:3 --split held --public --worlds 12 --sizes 2.1 --seed 24 --out planted-near.npz
 python3 -s -E aeon_coupling_lag.py CLICKS $L push:1:10 --split held --public --worlds 12 --sizes 2.1 --seed 24 --out planted-mid.npz
 python3 -s -E aeon_coupling_lag.py CLICKS $L real --split held --public --out real.npz
 python3 -I aeon_coupling_score.py --score real.npz planted-near.npz planted-mid.npz
+```
+
+**Added on 23 December, after review: the mixtures, the bearings and the tables** ([aeon_coupling_dev.py](aeon_coupling_dev.py), development only):
+
+```sh
+D=aeon-coupling-dev
+python3 -s -E aeon_coupling_dev.py --test
+for r in 0.3:3 1:10 3:10 5:20 10:20 20:60; do      # about 25 CPU-hours in all
+  python3 -s -E aeon_coupling_lag.py CLICKS $L push:$r --worlds 12 --sizes 0 1.43 2.1 3.82 --seed 24 --out push-${r/:/-}.npz
+done                                               # in parts: --first 0 --worlds 6, --first 6 --worlds 6, then aeon_coupling_dev.py --join
+# the two mixed columns as first published: the range drawn once (--copies 1). 1.5 m/s: --shares .03 .43 .54
+python3 -s -E aeon_coupling_dev.py --mix once.npz push-0.3-3.npz push-1-10.npz push-5-20.npz --shares .10 .57 .33 --copies 1
+python3 -I aeon_coupling_score.py --power once.npz --files $L --sets 1000 --each once.csv
+# the mixtures that replace them, from bands that do not overlap
+python3 -s -E aeon_coupling_dev.py --mix apart.npz push-0.3-3.npz push-3-10.npz push-10-20.npz --shares .10 .57 .33 --copies 20
+python3 -I aeon_coupling_score.py --power apart.npz --files $L --sets 1000 --each apart.csv
+python3 -s -E aeon_coupling_dev.py --mix apart-to-60.npz push-0.3-3.npz push-3-10.npz push-10-20.npz push-20-60.npz --shares .03 .43 .38 .16 --copies 20
+# the shares, from how fast the bearings turn
+python3 -s -E aeon_coupling_dev.py --turns CLICKS $L $D/turns.csv && python3 -s -E aeon_coupling_dev.py --fit $D/turns.csv
+# without any click table, from the committed tables alone
+python3 -s -E aeon_coupling_dev.py --unpack $D/push-0.3-3.csv.gz near.npz --files $L && python3 -I aeon_coupling_score.py --power near.npz --files $L --sets 1000
+python3 -s -E aeon_coupling_dev.py --recount $D/never.csv
+python3 -s -E aeon_coupling_dev.py --rows-back $D/sound.csv.gz control.npz && python3 -I aeon_coupling_control.py --report control.npz
+# are your click tables ours?
+python3 -s -E aeon_coupling_dev.py --sums CLICKS $L aeon-coupling-tables.csv --check
 ```

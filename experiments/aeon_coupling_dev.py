@@ -2,8 +2,10 @@
        python3 -s -E experiments/aeon_coupling_dev.py --mix OUT.npz PUSH.npz ... --shares S ... [--copies N]
        python3 -s -E experiments/aeon_coupling_dev.py --turns CLICKS_DIR FILES.csv TURNS.csv         # needs numba
        python3 -s -E experiments/aeon_coupling_dev.py --fit TURNS.csv
-       python3 -s -E experiments/aeon_coupling_dev.py --pack SUMS.npz TABLE.csv.gz [--sizes MS ...]
-       python3 -s -E experiments/aeon_coupling_dev.py --unpack TABLE.csv.gz SUMS.npz --files FILES.csv
+       python3 -s -E experiments/aeon_coupling_dev.py --pack PUSH.npz TABLE.csv.gz [--sizes MS ...]
+       python3 -s -E experiments/aeon_coupling_dev.py --unpack TABLE.csv.gz PUSH.npz --files FILES.csv
+       python3 -s -E experiments/aeon_coupling_dev.py --never TABLE.csv NEVER.npz ...                # never-met sets by encounter
+       python3 -s -E experiments/aeon_coupling_dev.py --recount TABLE.csv
        python3 -s -E experiments/aeon_coupling_dev.py --rows SOUND.csv.gz CONTROL.npz ...            # the sound control as a table
        python3 -s -E experiments/aeon_coupling_dev.py --rows-back SOUND.csv.gz CONTROL.npz
        python3 -s -E experiments/aeon_coupling_dev.py --sums CLICKS_DIR FILES.csv TABLES.csv [--check]
@@ -142,7 +144,7 @@ def fit(path):
     near = 1.5 * time / np.radians(np.maximum(angle, 1e-3))
     print(f"rank correlation of the level with the distance at 1.5 m/s: {spearmanr(near, level)[0]:+.2f}")
     rng, grid = np.random.default_rng(0), np.linspace(0, 12, 60)
-    for low, high in ((0.3, 3), (1, 10), (5, 20)):
+    for low, high in ((0.3, 3), (1, 10), (5, 20), (10, 30)):
         print(f"whales {low} to {high} km away would turn by a median of", ", ".join(f"{np.median(turned(low, high, v, time, error, rng, 50)):.2f} at {v} m/s" for v in SPEEDS))
     for speed in SPEEDS:
         by = [(turned(a, b, speed, time, error, rng, 40)[:, None] <= grid).mean(0) for a, b in zip(EDGES, EDGES[1:], strict=False)]
@@ -174,18 +176,48 @@ def write(path, head, rows):
 
 
 def pack(z, path, sizes):
-    """One row for a file (or two laid over each other), a layout and a size: the score at the 25 slides, in hundredths."""
-    never = str(z["what"]) == "never"  # then no push is planted, and there is one column of sums
-    use = [0] if never else [n for n, s in enumerate(z["sizes"]) if sizes is None or s in sizes]
-    if not never and len(use) != len(sizes or z["sizes"]):
-        raise SystemExit("a size is not in this run")
-    head = [f"what={z['what']}", "x", "y", "layout", "size", "minutes", "information", *(f"s{n}" for n in range(SLIDES))]
+    """One row for a file, a layout and a size: the score at the 25 slides, in hundredths."""
+    use = [n for n, s in enumerate(z["sizes"]) if sizes is None or s in sizes]
+    if len(use) != len(sizes or z["sizes"]) or not str(z["what"]).startswith("push:"):
+        raise SystemExit("not a run of pushes, or a size is not in it")
+    head = [f"what={z['what']}", "layout", "size", "minutes", "information", *(f"s{n}" for n in range(SLIDES))]
     x = np.rint(z["sums"][..., SCORE] * UNIT).astype(int)
-    facts = np.rint(z["sums"][..., 0, INFO] * UNIT).astype(int), np.rint(z["sums"][..., 0, MANY]).astype(int)
+    info, many = np.rint(z["sums"][..., 0, INFO] * UNIT).astype(int), np.rint(z["sums"][..., 0, MANY]).astype(int)
     write(path, head, (
-        [int(v), int(i), int(j), layout, "" if never else z["sizes"][n], int(facts[1][row, layout, n]), int(facts[0][row, layout, n]), *x[row, layout, n].tolist()]
-        for n in use for row, (v, i, j) in enumerate(z["unit"]) for layout in range(x.shape[1])
+        [int(i), layout, z["sizes"][n], int(many[row, layout, n]), int(info[row, layout, n]), *x[row, layout, n].tolist()]
+        for n in use for row, i in enumerate(z["unit"][:, 1]) for layout in range(x.shape[1])
     ))
+
+
+def never(path, runs):
+    """One row for a data set of never-met whales and an encounter: its score, and the mean and variance of what a comparison
+    set gives it, exactly, since that set takes one of the 25 slides of each file at random."""
+    out = []
+    for z in runs:
+        assert str(z["what"]) == "never"
+        x, v, f = z["sums"][:, 0, 0], z["unit"][:, 0], z["unit"][:, 1]
+        for w in np.unique(v):
+            for e in np.unique(z["met"][f[v == w]]):
+                i = (v == w) & (z["met"][f] == e)
+                s = x[i][..., SCORE]
+                out.append([int(w), str(z["side"][f[i][0]]), int(e), int(i.sum()), int(x[i, 0, MANY].sum()), *(f"{q:.5f}" for q in (x[i, 0, INFO].sum(), s[:, 0].sum(), s.mean(1).sum(), s.var(1).sum()))])
+    with path.open("w", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(("set", "half", "encounter", "files", "minutes", "information", "score", "mean", "variance"))
+        w.writerows(out)
+
+
+def recount(path):
+    """The gate once more from the table alone, with a normal curve in place of drawn comparison sets."""
+    from scipy.stats import norm
+
+    with path.open(newline="") as f:
+        x = np.array([[ord(r["half"]), *(float(r[k]) for k in ("set", "score", "mean", "variance"))] for r in csv.DictReader(f)])
+    for half in ("A", "B", "AB"):
+        y = x[np.isin(x[:, 0], [ord(h) for h in half])]
+        by = np.array([y[y[:, 1] == v, 2:].sum(0) for v in np.unique(y[:, 1])])
+        p = norm.sf((by[:, 0] - by[:, 1]) / np.sqrt(by[:, 2]))
+        print(f"half {half}: {(p <= 0.05).sum()} of {len(p)} sets with p <= 0.05, smallest p {p.min():.4f}")
 
 
 def files_of(files):
@@ -201,18 +233,17 @@ def files_of(files):
 def unpack(path):
     with text(path, "r") as f:
         r = csv.reader(f)
-        head = next(r)
-        never = head[0] == "what=never"
-        x = np.array([[float(v or 0) for v in row] for row in r])
-    sizes, layouts = np.unique(x[:, 4]), int(x[:, 3].max()) + 1
-    units = x[: len(x) // len(sizes) : layouts, :3].astype(int)
-    x = x.reshape(len(sizes), len(units), layouts, -1)
-    if not ((x[..., :3] == units[:, None]).all() and (x[..., 3] == np.arange(layouts)).all() and (x[..., 4] == sizes[:, None, None]).all()):
+        what = next(r)[0][5:]
+        x = np.array([[float(v) for v in row] for row in r])
+    sizes, layouts = np.unique(x[:, 2]), int(x[:, 1].max()) + 1
+    at = x[: len(x) // len(sizes) : layouts, 0].astype(int)
+    x = x.reshape(len(sizes), len(at), layouts, -1)
+    if not ((x[..., 0] == at[:, None]).all() and (x[..., 1] == np.arange(layouts)).all() and (x[..., 2] == sizes[:, None, None]).all()):
         raise SystemExit(f"{path.name} is not in order")
-    sums = np.zeros((len(units), layouts, len(sizes), SLIDES, 4))
-    sums[..., SCORE] = np.moveaxis(x[..., 7:], 0, 2) / UNIT
-    sums[..., 0, INFO], sums[..., 0, MANY] = np.moveaxis(x[..., 6], 0, 2) / UNIT, np.moveaxis(x[..., 5], 0, 2)
-    return {"sums": sums, "unit": units, "sizes": np.array([0.0, 2.2]) if never else sizes, "what": head[0][5:]}
+    sums = np.zeros((len(at), layouts, len(sizes), SLIDES, 4))
+    sums[..., SCORE] = np.moveaxis(x[..., 5:], 0, 2) / UNIT
+    sums[..., 0, INFO], sums[..., 0, MANY] = np.moveaxis(x[..., 4], 0, 2) / UNIT, np.moveaxis(x[..., 3], 0, 2)
+    return {"sums": sums, "unit": np.column_stack([at * 0, at, at]), "sizes": sizes, "what": what}
 
 
 SOUND = ("pair", "date", "side", "whale", "size", "in_sound", "score", "excess", "information", "minutes", "square", "its_information")
@@ -234,16 +265,15 @@ def rows_back(path):
 
 
 def digests(job):
-    """SHA-256 of a click table: of the file as it is, and of its numbers. The second is the same on another machine, where
-    the last bits of a level or a direction may differ: times in whole samples, all else in millionths."""
+    """SHA-256 of the numbers of a click table, times in whole samples and all else in millionths: on another machine the last
+    bits and the compression of the file may differ, and this does not."""
     path, md5 = job
-    raw = path.read_bytes()
-    with np.load(io.BytesIO(raw)) as z:
+    with np.load(path) as z:
         c, own = z["c"], str(z["md5"])
     if own != md5:
         raise SystemExit(f"{path.name} was not made from the listed recording")
     whole = np.rint(np.column_stack([c[:, 0] * 16000, c[:, 1:] * 1e6])).astype("<i8")
-    return path.stem, len(c), hashlib.sha256(whole.tobytes()).hexdigest(), hashlib.sha256(raw).hexdigest()
+    return path.stem, len(c), hashlib.sha256(whole.tobytes()).hexdigest()
 
 
 def sums(folder, files, out, check):
@@ -252,15 +282,15 @@ def sums(folder, files, out, check):
     here = [(folder / f"{Path(r['path']).stem}.npz", r["md5"]) for r in rows]
     if check:  # only the tables that are there
         with out.open(newline="") as f:
-            want = {r["table"]: r["sha256_numbers"] for r in csv.DictReader(f)}
+            want = {r["table"]: r["sha256"] for r in csv.DictReader(f)}
         some = [digests(j) for j in here if j[0].exists()]
-        bad = [n for n, _, h, _ in some if want[n] != h]
+        bad = [n for n, _, h in some if want[n] != h]
         if bad or not some:
             raise SystemExit(f"{len(bad)} of {len(some)} tables differ from the list {bad[:3]}")
         return print(f"{len(some)} of {len(want)} listed tables are here and all equal the list")
     with out.open("w", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
-        w.writerow(("table", "clicks", "sha256_numbers", "sha256_file"))
+        w.writerow(("table", "clicks", "sha256"))
         w.writerows(map(digests, here))
 
 
@@ -276,11 +306,16 @@ def self_test():
     except SystemExit:
         pass
     with tempfile.TemporaryDirectory() as folder:
-        for z in ({**runs[0], "sums": rng.normal(size=(400, 12, 2, SLIDES, 6))}, {**runs[0], "what": "never", "sums": rng.normal(size=(400, 1, 1, SLIDES, 6))}):
-            pack(z, Path(folder) / "t.csv.gz", None)
-            back = unpack(Path(folder) / "t.csv.gz")
-            assert np.abs(back["sums"][..., SCORE] - z["sums"][..., SCORE]).max() <= 0.5 / UNIT + 1e-9
-            assert (back["unit"] == z["unit"]).all() and back["what"] == z["what"]
+        z = {**runs[0], "sums": rng.normal(size=(400, 12, 2, SLIDES, 6))}
+        pack(z, Path(folder) / "t.csv.gz", None)
+        back = unpack(Path(folder) / "t.csv.gz")
+        assert np.abs(back["sums"][..., SCORE] - z["sums"][..., SCORE]).max() <= 0.5 / UNIT + 1e-9
+        assert (back["unit"] == z["unit"]).all() and back["what"] == z["what"]
+        z = {**runs[0], "what": "never", "met": np.arange(400) // 100, "sums": rng.normal(size=(400, 1, 1, SLIDES, 6))}
+        never(Path(folder) / "n.csv", [z])
+        with (Path(folder) / "n.csv").open() as f:
+            r = list(csv.DictReader(f))
+        assert len(r) == 4 and abs(float(r[1]["score"]) - z["sums"][100:200, 0, 0, 0, SCORE].sum()) < 1e-5
         a = {"rows": rng.integers(0, 9, (5, 12)).astype(float), "facts": rng.integers(0, 9, (3, 4)).astype(float), "used": 4}
         np.savez(Path(folder) / "c.npz", **a)
         rows(Path(folder) / "s.csv.gz", [Path(folder) / "c.npz"])
@@ -292,7 +327,7 @@ def self_test():
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    for step, many in (("join", "+"), ("mix", "+"), ("turns", 3), ("fit", 1), ("pack", 2), ("unpack", 2), ("rows", "+"), ("rows-back", 2), ("sums", 3)):
+    for step, many in (("join", "+"), ("mix", "+"), ("turns", 3), ("fit", 1), ("pack", 2), ("unpack", 2), ("never", "+"), ("recount", 1), ("rows", "+"), ("rows-back", 2), ("sums", 3)):
         ap.add_argument(f"--{step}", nargs=many, type=Path)
     ap.add_argument("--files", type=Path, help="with --unpack: the list of files")
     ap.add_argument("--shares", type=float, nargs="+", help="with --mix: share of files for each run")
@@ -316,6 +351,10 @@ def main():
         pack(load(a.pack[0]), a.pack[1], a.sizes)
     elif a.unpack:
         np.savez(a.unpack[1], **unpack(a.unpack[0]), **files_of(a.files), var=6.0)
+    elif a.never:
+        never(a.never[0], [load(p) for p in a.never[1:]])
+    elif a.recount:
+        recount(a.recount[0])
     elif a.rows:
         rows(a.rows[0], a.rows[1:])
     elif a.rows_back:
