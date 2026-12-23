@@ -1,0 +1,144 @@
+idx,id,owner,pr,class,alpha,uncertain,basis,second_pass,verdict_quote
+0,W01 sensitivity,@YuryFilipovich,306,reproduction,,yes,"sensitivity replay of W01, no new question",reproduction,No change to W01; test blind labels on unused continuous audio
+1,Agent workflow,@DenisSergeevitch,none,unscorable,,,"documentation, tooling or ledger",unscorable,No finding changed. The three research tracks remain open.
+2,T03,@zom-2018,167,abstained,,yes,coverage rule not met,reproduction,No launch finding changed. Next: blind independent annotation on new encounters with continuous post-ending coverage.
+3,T01 / F05,@vezmenov,1,negative,,,prediction failed with no stated shortfall,negative,Forecast failed here. Repeat with synchronized pairs and departures on multiple new dates.
+4,T-11,@vezmenov,11,abstained,,,opportunities below the stated pair floor,abstained,"Failed here, below the 30-pair floor. Check continuations blind on new tracks."
+5,T-13,@KarimovDev,13,abstained,,yes,row says inconclusive,negative,"Exploratory failure, separate comparison inconclusive. Check ongoing turns as in F02 and test direction on new pairs."
+6,T02,@storozhukkk,16,abstained,,,row says inconclusive,abstained,Inconclusive. Roles and direct paths remain uncertain. Seek new paired tags with verified roles and coverage.
+7,T-15,@nickspopov,15,negative,,,prediction failed with no stated shortfall,negative,Failed on these dates. Test incremental value on new paired tags.
+8,T-88,@GusevV1987,88,negative,,,prediction failed with no stated shortfall,negative,Retire this rule. See #159 for the corrected transfer interpretation. Check localized voices against nearby decoys on new dates.
+9,T-38,@vicistomin,38,negative,,,prediction failed with no stated shortfall,negative,Retire this rule. Verify tag attachment and have a second annotator check continuation blind on new dates.
+10,T02,@vezmenov,29,abstained,,,row says inconclusive,abstained,Inconclusive. Only one date reached 20. Seek three-receiver locations on fresh dates.
+11,T-109,@GusevV1987,109,unscorable,,,"documentation, tooling or ledger",unscorable,Check citations and row selection before combining results. No discovery changed.
+12,T-21,@nickspopov,21,negative,,,prediction failed with no stated shortfall,negative,"Reject unconditional shortcut; verify deployment mapping. No score change to W02, W03 or T-15."
+13,T-37,@vezmenov,37,abstained,,,row says inconclusive,abstained,Inconclusive. Only three informative development dates. Repeat with noise and clock checks.
+14,T-132,@ildarshidullin-png,132,negative,,,prediction failed with no stated shortfall,negative,Failed. Check slower rhythms and independent arrival times on new tags.
+15,W03,@vezmenov,43,negative,,yes,assignment failure refutes the pairing,abstained,Assignment failure. Require independent path and timing checks before pairing.
+16,T02,@vezmenov,55,abstained,,,row says inconclusive,abstained,Inconclusive. Seek synchronized locations or tags on new dates.
+17,T-310,@eugeneasib,310,abstained,,,row says inconclusive,abstained,Inconclusive. Test direction on new identified pairs with known arrival times.
+18,T-49,@weals-theater,49,abstained,,,row says inconclusive,abstained,Inconclusive. Removing one date reverses the saving. Test independently assigned recipients on new pairs.
+19,T-90,@KarimovDev,90,negative,,,prediction failed with no stated shortfall,negative,Retire this adjustment. Test the listener's own turn on new synchronized tags.
+20,T-114,@weals-theater with OpenAI Codex,114,negative,,,prediction failed with no stated shortfall,negative,Failed. Compare with repeating a completed call on new localized tracks.
+21,T-284,@eugeneasib,284,negative,,,prediction failed with no stated shortfall,negative,Failed. Retain the one-step baseline and seek varied streams from new encounters.
+22,T-152,@ildarshidullin-png,152,negative,,,prediction failed with no stated shortfall,negative,"Failed. Omitting one sheet reverses the sign. Seek repeated, independently assigned pairs."
+23,T-58,@vezmenov,58,abstained,,,row says inconclusive,abstained,Inconclusive. Seek independent paired assignments and new labeled days.
+24,T-215,@ildarshidullin-png,215,negative,,,prediction failed with no stated shortfall,negative,Failed. Check unclipped links before assigning calls across days.
+25,T-18,@DenisSamilton,18,negative,,,prediction failed with no stated shortfall,negative,Retire the fixed rule. Check movement onset on new paired tags.
+26,T02,@vezmenov,62,abstained,,,row says inconclusive,abstained,Inconclusive. Four development dates met the count floor. Seek paired tags with both classes.
+27,T02,@vezmenov,70,abstained,,,row says inconclusive,abstained,Inconclusive. Seek independent paths and pulse labels.
+28,T02 · Next opening,@aumkara,6,abstained,,yes,row says underpowered,negative,Retire this forecast. Follow-up underpowered. Test entry and change separately on new synchronized tags.
+29,T02 · May 12 correction,@aumkara,6,correction,,,row corrects an earlier record,correction,"Still inconclusive, 24 returns. Verify clock alignment before scoring new tags."
+30,T-133,@GusevV1987,133,negative,,,prediction failed with no stated shortfall,negative,Broad rule failed. Test a different crop before attributing a forecast to the clicks.
+31,T-186,@Waland2,186,negative,,yes,effect missed a stated 10 ms bar,negative,Missed 10 ms in both. Seek paired clocks and independently marked turns.
+32,T-202,@ildarshidullin-png,202,negative,,,prediction failed with no stated shortfall,negative,Failed on tags. Check recording geometry on simultaneous array and tag views.
+33,T-82,@vezmenov,82,negative,,,prediction failed with no stated shortfall,negative,Failed transfer. Seek timed paired observations.
+34,T-85,@khakhulin,85,abstained,,yes,row says inconclusive,negative,Retire the turn forecast. Path test inconclusive. Locate direct arrivals in the original calls.
+35,T02,@vezmenov,87,abstained,,,row says inconclusive,abstained,Inconclusive. Seek independently localized pairs.
+36,T02,@Bzunami,162,negative,,,prediction failed with no stated shortfall,negative,Forecast failed. Seek synchronized source tracks and held-out departures from own pace.
+37,T-158,@ildarshidullin-png,158,abstained,,,row says inconclusive,abstained,Inconclusive. Require localized trios and independent reference answers.
+38,T-176,@Doma-Sapiens,176,positive,,yes,verdict keeps the result as supported,positive,The grouping has support. Caller identities remain open. Check on localized sources.
+39,T-95,@vezmenov,95,negative,,,prediction failed with no stated shortfall,negative,Failed on this day. Seek new synchronized tags.
+40,T-88 correction,@GusevV1987,159,correction,,,row corrects an earlier record,correction,Withdraw birth as recipient evidence. Three other dates fall below four required. Seek independent tracks.
+41,T02 / #5,@vezmenov,5,negative,,,prediction failed with no stated shortfall,negative,Failed transfer. Test the latest opening against persistence on independent pairs.
+42,T02 source correction,@vezmenov,5,correction,,,row corrects an earlier record,correction,Same failure. Seek independently assigned speakers.
+43,T-271,@eugeneasib,271,negative,,,prediction failed with no stated shortfall,negative,Failed on S01. Seek new assigned pairs and complete histories.
+44,T02,@TeaOwl,61,negative,,,prediction failed with no stated shortfall,negative,Failed here. Test independently localized pairs on new dates.
+45,T02 Hawaii pace,@TeaOwl,74,abstained,,,row says inconclusive,abstained,Inconclusive across dates. Calibrate on new arrays.
+46,T01 buzz depth,@TeaOwl,100,negative,,,prediction failed with no stated shortfall,negative,Failed here. Test other days with range and prey data.
+47,T01 hour check,@TeaOwl,100,unscorable,,yes,"documentation, tooling or ledger",correction,Labels clarified. Check elapsed time before joining archives.
+48,T01,@yes-i-like-pina-coladas,14,abstained,,,row says inconclusive,abstained,Inconclusive. All 28 positive windows came from four excursions on one date. Seek pre-turn pairs on new dates.
+49,T-108,@vezmenov,108,negative,,,prediction failed with no stated shortfall,negative,Development failed. Seek more occasions with confirmed sources.
+50,T-204,@Waland2,204,negative,,,prediction failed with no stated shortfall,negative,Failed. Test new pairs where copying and repeating disagree.
+51,T-210,@Waland2,210,abstained,,,row says inconclusive,abstained,Inconclusive. One juvenile male. Seek age-matched pairs with different surface trajectories.
+52,T-117,@vezmenov,117,negative,,,prediction failed with no stated shortfall,negative,Retire the fixed switch rule. Seek individually localized series.
+53,T-166,@ildarshidullin-png,166,abstained,,yes,row says inconclusive,negative,Rejection failed. Recovery inconclusive. Require independent labels and unfamiliar animals.
+54,T-192,@Doma-Sapiens,192,negative,,,prediction failed with no stated shortfall,negative,Retire the majority prediction. Keep the caller labels unchanged. Test independent caller assignments on new dates.
+55,T-126,@vezmenov,126,abstained,,,row says inconclusive,abstained,Inconclusive. Seek extraction logs and independent microphones.
+56,T-129,@vezmenov,129,negative,,yes,timing alone judged insufficient,unscorable,Timing alone is insufficient. Verify roles by location.
+57,T01 · One minute · Audio audit,@astandrik,2,abstained,,,sample rule not met,abstained,Zero gain missed the sample rule. Population open. Check 56 clips blind on continuous recordings.
+58,T-151,@vezmenov,151,negative,,,prediction failed with no stated shortfall,negative,Retire the update. Verify actual arrival times.
+59,T-179,@Waland2,179,negative,,,prediction failed with no stated shortfall,negative,Retire this update. Check arrivals and turn onset on new tags.
+60,T-119,@ildarshidullin-png,119,negative,,,prediction failed with no stated shortfall,negative,Failed. Measure reception and prior pitch on new tag pairs.
+61,T03 / #7,@vezmenov,7,abstained,,,row says inconclusive,abstained,Inconclusive. Require independent source tracks and more recovery controls.
+62,Positive control,@siriusfreak,89,abstained,,,row says inconclusive,abstained,"Did not pass; inconclusive about sensitivity (one scored exposure, calibration not reached). Attrition is the finding: prior-state eligibility and local baselines removed 30 of 31. The post hoc design is exploratory (5 exposures on 4 whales, two from sw09_160a). Correction: sw10_149a and sw10_150a h"
+63,T02,@raphaelorlev,270,negative,,,prediction failed with no stated shortfall,negative,Retire excess. Repeat on localized pairs.
+64,T-101,@vezmenov,101,negative,,,prediction failed with no stated shortfall,negative,Failed. The July 5 gain reversed with recent activity. Seek continuous motion baselines.
+65,T-101,@vezmenov,101,negative,,yes,both candidates lose,correction,Both lose with recent activity. Check each tag origin before pairing.
+66,T-101,@vezmenov,101,correction,,yes,prefers a revised sequence; a record fix,correction,Prefer the revised sequence. Obtain synchronized acoustic arrivals.
+67,T-123,@TeaOwl,123,negative,,,prediction failed with no stated shortfall,negative,Rule failed. Test proximity on independent dates.
+68,T-123 transfer,@TeaOwl,123,negative,,,prediction failed with no stated shortfall,negative,Failed. Seek measured arrivals and ranges.
+69,T-123 motion,@TeaOwl,123,negative,,,prediction failed with no stated shortfall,negative,Failed across dates. Seek continuous motion at arrival.
+70,T-123 correction,@TeaOwl,123,correction,,,row corrects an earlier record,correction,Failed. Seek new localized pairs.
+71,T-135,@Takexito,135,negative,,,prediction failed with no stated shortfall,negative,"Refuted on development. Use new days with a control B cannot cause. After review: history rates require finished codas (no case changed), all 2,453 development codas are accounted for, and the placebo is no longer read as proof of shared state. Second review: one 2015-03-31 case whose `P_B`/`X_B` ar"
+72,W03 / W02,@ormeilu,139,reproduction,,,row says reproduction only,reproduction,Reproduction only. Verify paths and assignment from synchronized audio.
+73,T-137,@vezmenov,137,negative,,,prediction failed with no stated shortfall,negative,Retire the figure rule. Reconcile all four clocks.
+74,F05,@ormeilu,140,unscorable,,yes,"diagnostic only, no test scored",unscorable,Diagnostic only. Simulate the intended analysis before reserving days.
+75,T-156,@TeaOwl,156,negative,,,prediction failed with no stated shortfall,negative,Failed. Seek new localized pairs.
+76,T02,@ormeilu,141,reproduction,,yes,keeps the published analysis unchanged,reproduction,Keep the published conditional analysis. Check future marks separately.
+77,T-95 source check,@vezmenov,164,correction,,yes,source check invalidates the pairings,unscorable,Same animals per pair. Require distinct wearers.
+78,T-39,@ormeilu,39,negative,,,effect missed a stated numeric bar,negative,Inconclusive. Both gains below 0.5°. Seek paired tags with comparable openings.
+79,T-174,@vezmenov,174,negative,,,prediction failed with no stated shortfall,negative,Transfer failed. Seek verified marks and ranges.
+80,T-127,@ormeilu,127,negative,,,prediction failed with no stated shortfall,negative,Failed on both test dates. Check arrivals and prior movement on new pairs.
+81,T-127 correction,@ormeilu,127,correction,,,row corrects an earlier record,correction,Failed on both days. One hour deletion reverses the second loss. Seek verified arrivals.
+82,T02,@vezmenov,185,abstained,,,no paired forecast could be formed,abstained,No paired forecasts. Seek independent channels.
+83,T02,@vezmenov,188,abstained,,,no paired forecast could be formed,abstained,No paired forecasts. Check disjoint histories on an array.
+84,T-195,@vezmenov,195,negative,,,prediction failed with no stated shortfall,negative,Retire the plot rule. Use raw per-click levels next.
+85,T-199 Trio choice,@TeaOwl,199,negative,,,prediction failed with no stated shortfall,negative,Failed on both dates. Measure range.
+86,T-213 Next marked turn,@TeaOwl,213,negative,,,prediction failed with no stated shortfall,negative,Failed by onset. Check intervening marks on new dates.
+87,T-216,@vezmenov,216,negative,,,prediction failed with no stated shortfall,negative,Retire the update. Check against own history on new paired tags.
+88,T-71,@siriusfreak,71,abstained,,,row says inconclusive,abstained,"Inconclusive as planned, with counterexamples to the label. Flag off-voice calls before listener tests; apply the frozen rule to new deployments. Qualifies W02 and extends #21"
+89,T-227,@weals-theater,227,abstained,,yes,one informative date,negative,Failed. Only one date separated cue and continuation. Test fresh pairs with divergent prior movement.
+90,T-236 Mid-buzz travel,@TeaOwl,236,negative,,,prediction failed with no stated shortfall,negative,Failed. Check depth after buzz endings on new tags.
+91,T-237,@vezmenov,237,negative,,,prediction failed with no stated shortfall,negative,Retire the group update. Seek synchronized individual tracks.
+92,T02,@weals-theater with OpenAI Codex,242,negative,,,prediction failed with no stated shortfall,negative,Retire both. Seek new dates with blind boundary checks.
+93,T-246 Buzz endings,@TeaOwl,246,abstained,,,row says inconclusive,abstained,Inconclusive. No date met coverage. Seek independent pairs and measured arrivals.
+94,T-336 Pitch motion,@PureTuber,336,negative,,,prediction failed with no stated shortfall,negative,Failed. Seek new synchronized pairs with both movement histories and independently located callers.
+95,T02,@vezmenov,19,abstained,,yes,below the development floor,negative,Corrected below. Missed the development floor and consistent direction. Check direct arrivals on new paired tags.
+96,T02 correction,@vezmenov,19,correction,,,row corrects an earlier record,correction,Inconclusive. Seek independent source checks.
+97,T02 · Delayed starts,@khakhulin,359,abstained,,yes,coverage rule not met,negative,Retire the ending update. Test changing pace with independent assignments and coverage.
+98,T-26,@vsem-azamat,26,abstained,,,a pass was unreachable,abstained,Failed here. A pass was unreachable even with a perfect prior. Seek a repeat listener on new encounters.
+99,T-368,@9yocat-rgb,368,negative,,,prediction failed with no stated shortfall,negative,Retire. Measure arrivals at B and test the first eligible minute of each gap on new pairs.
+100,T-352 · How many separate comparisons fit the two descents?,@ZabelinK,352,negative,,,prediction failed with no stated shortfall,negative,Retire the equal-response rule. Test isolated calls on new tracks
+101,T-358,@Waland2,358,negative,,,prediction failed with no stated shortfall,negative,Failed. Test within each clan on multiple independent days.
+102,T-366,@Waland2,366,negative,,,prediction failed with no stated shortfall,negative,Failed. Test within bouts on new paired tags in both clans.
+103,T-372 Trio activity,@TeaOwl,372,negative,,,prediction failed with no stated shortfall,negative,Retired. Seek measured arrivals on both tags.
+104,T-384 Third gap,@TeaOwl,384,negative,,,prediction failed with no stated shortfall,negative,Retired. Verify sources on independent dates.
+105,T02,@khakhulin with OpenAI Codex,389,abstained,,,row says inconclusive,abstained,Inconclusive. Retire this design at the assumed precision. Seek calibrated rates and direct paths.
+106,T-387 Third gap transfer,@TeaOwl,387,abstained,,,row says inconclusive,abstained,Inconclusive. Seek multiple senders with comparable cues per segment.
+107,T03,@pafs,149,abstained,,yes,below the stated label floor,abstained,"The tight-cut explanation gains no support, but the window was below the table's same-label floor. Still needs an independently annotated recording."
+108,T03,@pafs,149,correction,,yes,withdrawn by the correction row below,correction,"Withdrawn in the correction row below: a repeated S05 label is no evidence of the same caller, so S05 cannot test the S01 floor."
+109,"W01, T03",@pafs,149,reproduction,,yes,end-only sensitivity of W01; it held,positive,W01 holds on S05 under this end-only sensitivity: eight as-annotated successes become misses when merged. Dropping the eight leaves the advantage at 0.40; the rise to 0.47 comes from changed peer sets. T03 still needs an independently annotated recording.
+110,T03 correction,@pafs,149,correction,,,row corrects an earlier record,correction,"Second check withdrawn; the S01 floor's cause is open. Third check kept as an end-only sensitivity on calls whose next same-layer call starts within 0.3 s, 12 of the 20 eligible calls followed that soon by any call: W01 still holds there. Follow-up resumptions now exclude overlaps; S01 counts unchan"
+111,T02 and T-58 correction,@vezmenov,136,unscorable,,yes,instructions fixed,correction,Instructions fixed. Keep the existing research questions open.
+112,T03,@sgordeychuk,107,abstained,,,row says no verdict,abstained,"No verdict. The planned planted-cut check cannot pass as written. The score rule alone says survives, and only Dominica is interpretable. Same recordings. Mark audio past new endings blind."
+113,T-52,@weals-theater,52,negative,,,prediction failed with no stated shortfall,negative,Retire this forecast. Check independent pairs with measured delays.
+114,T01 pitch,@weals-theater,30,negative,,,prediction failed with no stated shortfall,negative,Retire this forecast. Seek sustained crossings on independent paired tags.
+115,T-50,@weals-theater,50,negative,,yes,effect missed a stated 5 ms target,negative,Inconclusive. Missed the 5 ms target. Test against the simpler own-opening estimate (43.92 ms post hoc) on new pairs.
+116,T-51,@weals-theater,51,negative,,,prediction failed with no stated shortfall,negative,Failed overall across five dates. Test a preselected third source on new recordings.
+117,T-53,@weals-theater,53,negative,,,prediction failed with no stated shortfall,negative,Retire this update. Test independent paired tags with comparable prior movement.
+118,T-207,@neurogen-dev,207,reproduction,,yes,row says reproduction only,correction,Reproduction only. Test new animals and encounters. No change to W02.
+119,T-84,@weals-theater,84,negative,,,prediction failed with no stated shortfall,negative,"Lost to the opening beat in all 21 years tested. Position, early order and relative timing also missed their criteria. Recheck with independent annotations."
+120,T-83,[@weals-theater](https://github.com/weals-theater),83,correction,,yes,"data-handling correction, no launch result changes",unscorable,Keep each connected group together. Verify recording dates before testing transfer. No launch result changes.
+121,T-92,@weals-theater with OpenAI Codex,92,abstained,,yes,coverage rule not met,negative,Failed. Test longer exchanges with independently identified callers and continuous coverage.
+122,T-244,@Takexito,244,negative,,,prediction failed with no stated shortfall,negative,"Not supported, exploratory. Retire. Pitch-change lead reversed with automated labels."
+123,"T02 · Two tags, one start",@gulldan,81,abstained,,,row says inconclusive,abstained,Inconclusive. Check the first marks on independent waveforms and repeat with identified callers.
+124,T02 · Check click one,@gulldan,81,abstained,,,row says inconclusive,abstained,Inconclusive. Check direct arrivals on assigned recordings. Keep the extra leading mark unresolved.
+125,T02,@weals-theater with OpenAI Codex,230,negative,,,prediction failed with no stated shortfall,negative,Retire both rules. Test on independently localized exchanges.
+126,T01,@vezmenov,332,abstained,,yes,gain not established,negative,No added gain established. Match depth and confirm receipt on new tags.
+127,T02,@weals-theater with OpenAI Codex,381,negative,,,prediction failed with no stated shortfall,negative,Retire the half-gap prediction. Fix a common target window.
+128,T02,@weals-theater with OpenAI Codex,420,negative,,,prediction failed with no stated shortfall,negative,Retired. Compare independently localized calls.
+129,T-161,@Takexito,161,abstained,,yes,coverage rule not met,negative,Failed here. Seek independently assigned callers with multi-coda runs and documented bout coverage.
+130,T-131,@Takexito,131,abstained,,yes,row says inconclusive,negative,Failed here (corrected below: inconclusive). Score continuation against each caller's own rhythm on localised recordings.
+131,T-131 correction,@Takexito,131,correction,,,row corrects an earlier record,correction,"Inconclusive, replacing the earlier failure. Not support for the hypothesis."
+132,T02,@weals-theater with OpenAI Codex,217,negative,,yes,effect missed a stated .005 target,negative,Missed .005 target. Verify both roles independently on new dates.
+133,T-294,@weals-theater,294,negative,,,prediction failed with no stated shortfall,negative,Retired. Compare fixed widths on new dates.
+134,T-386,@vezmenov,388,negative,,,prediction failed with no stated shortfall,negative,Retire the reversal. Compare within recordings on new dates.
+135,T-189,@Takexito,189,negative,,,prediction failed with no stated shortfall,negative,"Retire the forecast. Next, compare within-bout codas from the same caller on paired tags."
+136,T-189 wearer split,@Takexito,189,negative,,yes,prediction failed with no stated shortfall,correction,Verdict unchanged: forecast retired. The earlier split is relabelled as local-role only.
+137,T-189 exclusion rule,@Takexito,189,negative,,yes,fails under both rules,correction,Verdict unchanged: fails under both rules ((b) passes only under the planned rule).
+138,T-189 time precision and S05 scope,@Takexito,189,negative,,yes,prediction failed with no stated shortfall,correction,Verdict unchanged: forecast retired. The 2023 encounter no longer supports or opposes it.
+139,W03,@vezmenov,361,correction,,yes,corrected attribution,correction,Corrected attribution. Obtain water profile and array calibration before interpreting counts.
+140,T-95,@vezmenov,157,correction,,yes,clock precision correction; keeps the relative result,correction,Median first-depth misses .14–.18 m vs 68–388 m. Keep the relative result. Distinguish the clocks.
+141,T-403 Size and reply,@Takexito,403,negative,,,prediction failed with no stated shortfall,negative,Retired: no support for the prediction. The earlier reversed association is not reliable. Test both directions on new paired tags that measure caller size and distance separately.
+142,T-297,@Takexito,297,abstained,,,row says inconclusive,abstained,"Inconclusive, not supported. Verify the credits independently of timing before reusing caller and listener roles on these pairs."

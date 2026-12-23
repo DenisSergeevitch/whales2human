@@ -24,15 +24,19 @@ TEST = "103a"
 # W02 flags in file seconds, with a 30 s safety margin before suspected release.
 RELEASE = {"106a": 30655, "114b": 23390, "119a": 33470, "061b": 26830,
            "078a": 35600, "085a": 34260}
-HASHES = {name: digest for digest, name in
-          (line.split(maxsplit=1) for line in (HERE / "inputs.sha256").read_text().splitlines())}
+HASHES = {}
+for manifest in ("inputs.sha256", "motion-transfer.sha256"):
+    for line in (HERE / manifest).read_text().splitlines():
+        digest, key = line.split(maxsplit=1)
+        if HASHES.setdefault(key, digest) != digest:
+            raise ValueError(f"Conflicting hashes for {key}")
 
 
 def checked(folder, name):
     path = folder / name
     with path.open("rb") as stream:
         if hashlib.file_digest(stream, "sha256").hexdigest() != HASHES[name]:
-            raise ValueError(f"{name} differs from the release in inputs.sha256")
+            raise ValueError(f"{name} differs from the recorded SHA-256")
     return path
 
 

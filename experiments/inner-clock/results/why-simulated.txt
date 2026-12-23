@@ -1,0 +1,11 @@
+EVEN {'Tempo': [], 'Drift': [-0.01, 1.77], 'Tilt': [-2.19], 'Clock': [-10.55]} training groups 99, held-out groups 82 on 33 dates
+  true Tempo     winners {'Clock': 14, 'Tempo': 26}
+  true Drift     winners {'Drift': 38, 'Tilt': 2}
+  true Tilt      winners {'Tilt': 40}
+  true Clock     winners {'Tempo': 23, 'Clock': 17}
+UNEVEN {'Tempo': [], 'Drift': [0.55, -0.35], 'Tilt': [-2.08], 'Sections': [-1.74], 'Clock': [-10.55]} training groups 109, held-out groups 91 on 40 dates
+  true Tempo     winners {'Clock': 30, 'Tempo': 10}
+  true Drift     winners {'Drift': 30, 'Tilt': 10}
+  true Tilt      winners {'Tilt': 40}
+  true Sections  winners {'Sections': 36, 'Tempo': 3, 'Clock': 1}
+  true Clock     winners {'Clock': 33, 'Tempo': 7}

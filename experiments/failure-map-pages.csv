@@ -1,0 +1,650 @@
+page,title,first_pr,sources,indexed
+acceleration.md,T-18 · Should five fast clicks raise the forecast for another whale's movement?,18,S01 S06 S18,1
+acoustic-id.md,T-182 · Adding spectral shape did not give reliable names,158,S19A S58B S182C,1
+activity-switch.md,T02 · A recent switch on one tag gave little warning on the other,1225,S01 S04 S07 S19A S62R S81A S148M S160W S164F,1
+adeon-3d-listener.md,A neighbor's foraging transition did not reliably predict a 3D angular-rate bend in deep-foraging sperm whales,1060,,1
+adjacent-distortion.md,T-827 · Does one displaced click explain unusually shaped calls?,827,S01,1
+adrift-hours.md,T-397 · Three apparent successes came after the regular marks ended,441,S441A,1
+advance-warning.md,Does a long gap warn before the end?,7,S01 S02 S03,1
+age-distance.md,Did younger whales draw closer to the newborn after faster clicks?,320,S05 S237M,1
+alert-limits.md,Why changing the opening forecast cannot pass its date check,999,S01 S06,1
+alignment.md,"When two whales point the same way, which one turned?",90,S01 S06 S19A S90M,1
+alternation-runs.md,T-872 · Do brief turns cluster into six alternating calls?,872,S01,1
+answer-rows.md,A held-out answer can return as a training input,561,S19A,1
+approach-three.md,"When A moved closer to B's opening rhythm, did B start next?",230,S01 S04 S19A,1
+april-training.md,What did seven April calls add to the pitch forecast?,588,S01 S06 S19A S58B,1
+array-chord.md,"W03 · Four matching times need about 2.55 ms of slack at 1,400 m/s",361,S06,1
+arrival-order.md,T-902 · Does the tag wearer start after another voice's onset reaches it?,902,S19A,1
+ascent-start.md,A drop in regular clicking worsened forecasts of sustained ascent,,S95T S101T S148M,0
+audible-start.md,Can we pick out the first click in time?,864,S04,1
+audio-caller-check.md,T-1059 · Does the 2018 own-cycle shortage survive a caller check with pulse intervals measured from the audio?,1059,,1
+audio-index.md,T-766 · Can spectral shape restore three click positions on another receiver?,766,S04,1
+axis-order.md,T-670 · Order of two angular paths,670,S06 S19A,1
+azores-buzz-order.md,Does a later feeding buzz predict more variable motion next minute?,621,S340A,1
+azores-order.md,T-630 Close groups on the Azores plots do not establish who led,365,S365O,1
+azores-strokes.md,A feeding buzz missed the two-date test for predicting tail strokes,958,,1
+azores-turn.md,T-117 · Did the other voice come in next?,117,S01 S04 S19A S117A,1
+background-tempo.md,The older voices did not improve the next tempo forecast,277,S01 S04 S19A,1
+backtrack.md,Does a second minute of feeding clicks predict a change of course in depth?,508,S160W S164F,1
+band-step.md,T-633 · A shift toward higher frequencies failed to predict a shorter next gap,633,S01 S182C,1
+bearing-to-sighting.md,T-987 · The tracking receiver beat a bearing projection,987,S987A,1
+before-joining.md,T-552 · Was the other voice already similar before joining?,552,S01 S07 S19A,1
+bend-minute.md,T-701 · The straight path beat the forecast adjusted after a buzz,701,S101T S148M,1
+bleik-clangs.md,T02 · A missed slow click can look like a pause,378,S382B,1
+both-return.md,"T-668 · If both other roles return, which one returns first?",668,S19A,1
+bout-exit.md,T02 · A stretched opening lost to history for predicting two skipped turns,,S01,0
+bridge.md,Does the wearer take up the intervening voice's rhythm?,393,S19A,1
+burst-timing.md,A pause rule missed the May agreement target,794,,1
+buzz-arrival.md,T-385 · Could a feeding buzz reach the other whale in time?,350,S101B S101T S243C S299R S385P,1
+buzz-bend.md,A feeding start on another tag did not reliably mark a change in vertical speed,379,S95T S101B S101C S101T,1
+buzz-blocks.md,T-300 · Fifteen gains came from one calf turn,300,S300D S300R S300V,0
+buzz-braking.md,T-300 · A better score in May hid two worse choices,300,S300B S300L S300R,0
+buzz-cap.md,T-742 · One start per positive minute cannot fit both clocks,742,S101B S148M S160W S164F S744A,1
+buzz-choice.md,T-300 · Which of two moments on the same whale ended in a turn?,300,S300C,0
+buzz-clustering.md,Does another whale's buzz predict two matching minutes?,581,S160W S164F,1
+buzz-concentration.md,Does one whale's burst of clicks predict how hard another moves?,646,S95T S101B S101T S148M,1
+buzz-copy.md,"T-339 · Two whales' feeding buzzes were linked minute to minute, and nothing here shows which one led",339,S148M S160W,1
+buzz-depth-pull.md,T-1088 · Does a fast feeding buzz predict movement toward its depth?,1088,S95T S101B S101T S148M,1
+buzz-depth.md,T01 | A feeding buzz did not improve a two-minute depth forecast,148,S23 S95T,1
+buzz-direction.md,T-368 · Does one whale's next feeding buzz predict another whale starting?,368,S95T S101T S148M S160W S164F S368P,1
+buzz-ffi.md,T-300 · Most buzz starts followed earlier activity,300,S101B S148M S160W S300A S300F S300T,0
+buzz-grid.md,T-300 · Did the mark pick out the turns?,300,S300G,0
+buzz-history.md,T-471 · Should we raise the chance of one feeding buzz ending when another ends?,330,S95T S101B S101T S148M,1
+buzz-interval.md,"A feeding buzz caught more depth changes, but the wider range cost too much",1166,S95T S101T S148M S160W S164F,1
+buzz-layer-depth.md,T-326 · Does a second whale’s buzz layer predict first pursuit depth?,326,S148M S160W,1
+buzz-layer.md,T-442 · Does a feeding buzz help more at similar depths?,442,S95T S101T S148M S160W S164F,1
+buzz-level.md,T-300 · A feeding buzz did not reliably predict another whale levelling off,300,S06 S19A S95T S101B S101T S148M S160W S164F S174G S300A S300E S300L S300N S300R S300T,1
+buzz-locality.md,Did feeding clicks mark a depth where another whale would hunt?,273,S148M S160W,1
+buzz-maneuver.md,A repeat did not improve the forecast of more strokes with less vertical movement,1154,S95T S101B S101T S148M S160W S164F S299R,1
+buzz-mean.md,T-300 · Two retreats during the whale's own feeding buzzes,300,S101C S148M S300D S300M S300T S300Z,0
+buzz-opening.md,T-280 · An older buzz beat the latest opening on average,280,S101B S101T S148M,1
+buzz-order.md,Does a more recent feeding buzz predict another whale starting?,613,S95T S101T S148M S160W S164F,1
+buzz-origins.md,"T-300 · One calf turn, two possible buzzes",300,S300L S300P S300R,0
+buzz-pause.md,Does one whale's faster clicking predict a short pause in another?,153,S95T S101B S101T S148M,1
+buzz-peaks.md,T-119 · Can one whale's feeding clicks predict another whale's tilt?,234,S95T S101B S101T S148M,1
+buzz-pulse.md,Does a more recent feeding buzz predict a brief peak in tail strokes?,1241,S160W S164F,1
+buzz-rebound.md,T-440 · Does one whale's click rate recover like another's?,440,S95T S101B S101T S148M S299R,1
+buzz-recency.md,T-95 · More weight on recent buzzes helped one pair and hurt three,374,S160W S164F,1
+buzz-recount.md,T-119 · Two reported peaks in a buzz that never sped up,234,S95T S101B S101T S148M,1
+buzz-second.md,T-878 · Does the second of a feeding buzz help predict another whale's depth?,119,S95T S101B S101T S148M,1
+buzz-seconds.md,Does extra time buzzing predict another whale's next minute?,1259,S148M,1
+buzz-slowdown.md,Does a feeding buzz predict when another whale buzzes and slows down?,1197,S95T S101T S148M S160W S164F,1
+buzz-step.md,T-522 · Would the next feeding minute end deeper?,326,S160W,1
+buzz-stroke-coincidence.md,Does one whale's feeding buzz predict when another buzzes and adds tail strokes?,1263,S148M S160W,1
+buzz-strokes.md,Using a feeding buzz to predict another whale's tail strokes increased error,148,S95T S101B S101T S148M,1
+buzz-surprise.md,T-523 · Does an unusually long buzz predict a longer pursuit on the other tag?,,S95T S101B S101T S148M,1
+buzz-switch.md,"T-578 · Two sources, one missing comparison",578,S95T S148M S160W S164F S174G,1
+buzz-time-direction.md,A feeding buzz did not improve another whale's next-minute directional depth forecast,1038,S160W,1
+buzz-timing.md,T-1006 · Can a feeding buzz predict which minute another whale starts buzzing?,1006,S95T S101T S148M S160W S164F S1006P,1
+buzz-travel-order.md,T-1173 · Does a later feeding buzz predict a later slowdown?,1173,S95T S101T S148M S160W S164F,1
+buzz-turnback.md,T01 | A feeding buzz did not help forecast a turn back toward the caller's depth,164,S160W S164F,1
+buzz-velocity.md,T-518 · Does a second minute of feeding buzzes predict matching vertical speed?,518,S160W S164F,1
+buzz-weights.md,T-1226 · How much does a recent feeding buzz tell us about the next whale?,1226,S148M S160W,1
+calf-contact.md,Did an adult's clicks predict contact with a calf?,288,S06,1
+calf-gap.md,T-371 · Did a calf delay her next click?,371,,1
+calf-sonar.md,Loud adult clicks did not improve a calf’s depth forecast,291,S06,1
+caller-transfer.md,T02 · A five-series profile cannot safely name an unfamiliar caller,182,S01 S07 S19A S24G S58B S82R S182C,1
+calling-listener.md,T-631 · No reliable slowdown forecast when another voice entered,631,S06 S19A,1
+change-code.md,Does a second past tempo change improve the forecast of the next?,720,S01 S02 S03,1
+channel-abx.md,T02 · Matching one pulse across stereo channels,,S07,1
+choice-pairs.md,Which clock will place the next two clicks closer?,938,S01 S02 S03 S782M,1
+clan-depth.md,T-358 · Does a Caribbean dialect predict the next change in depth?,358,S01 S06 S19A S28V S358G,1
+clan-pause.md,Does a familiar fourth click predict quieter movement?,1026,S01 S06 S18 S19A S24G S28V S82R S358G,1
+clan-shared-ending.md,T-46 · Does the ending slowdown beat its peers inside every vocal clan?,46,S01 S02,1
+click-accent.md,Spectrum before a longer gap,1073,,1
+click-brake.md,T-1153 · Do uneven search clicks warn of a bend in another whale's depth trace?,1153,S429C,1
+click-order.md,T02 · Two tags can rule out late cues but cannot identify the caller,383,S01 S04,1
+click-permutation.md,T-603 · Can pulse delays match four clicks across two tags?,517,S04,1
+click-separation.md,T-22 · Do overlapping voices leave room for the next click?,22,S01 S04 S05 S06,1
+click-vowel.md,T-565 · Does another whale's click change the vowel of the tag wearer's next click?,565,S01 S2B S19A S58B,1
+clicks-so-far.md,Can earlier clicks tell us the other series is still going?,925,S19A,1
+clock-choice.md,The sixth mark decides which forecast wins,928,S01 S02 S03 S782M,1
+closing-clock.md,T-826 · The ending score can hide a different trigger click,826,S01,1
+closing-range.md,T01 · Horizontal closing did not give advance warning of ascent,344,S344J S344L,1
+coda-1094.md,A two-thirds ratio between separated gaps,1094,S01 S02,1
+coda-1096.md,T-1096 · Adjacent digital copies,1096,S04,1
+coda-1097.md,Does a fixed delay account for the two long breaks in 1+1+3?,1097,S01,1
+coda-1100.md,Locating a slowdown across coda lengths,1100,S02 S28V,1
+coda-1101.md,Can earlier local four-click forms reconstruct a newly catalogued seven?,1101,S02,1
+coda-1107.md,Nesting of recorded unit repertoires,1107,S01,1
+coda-1108.md,T-1108 · Transformed clip search,1108,S04 S07,1
+coda-1109.md,T-1109 · Early crossings after filtering,1109,S04,1
+coda-1110.md,T-1110 · When two feeding depths disagree,1110,S101T S148M S160W S164F,1
+coda-1117.md,T-1117 · Pulse detection near boundaries,1117,S04,1
+coda-1119.md,T-1119 · Pulse measurement controls,1119,S04,1
+coda-1122.md,Tempo rank across named types,1122,S01,1
+coda-1123.md,T-1123 · Stereo representation controls,1123,S07,1
+coda-1124.md,Elapsed time and within-type rhythm distance,1124,S02,1
+coda-1126.md,T-1126 · Tag-on depth cannot identify gains in clearance over a slope,1126,S101T S148M S160W S164F,1
+coda-1127.md,T-1127 · Channel permutations and phase ambiguity,1127,S08 S09,1
+coda-1131.md,Early variety and later timing spread,1131,S01 S27G S27K,1
+coda-1134.md,T-1134 · Does B register a gap or a turn first?,1134,S06 S19A S429C,1
+coda-1139.md,Distinctive intervals and timing precision,1139,S01 S02 S782M,1
+coda-1140.md,T-1140 · Stereo measurement uncertainty,1140,S07,1
+coda-1146.md,T-1146 · Does a detection gap on A predict a fall in B's acceleration magnitude error scaled by bank?,1146,S06 S19A S429C,1
+coda-1147.md,T-1147 · Does a break on A forecast one prolonged break on B?,1147,S429C,1
+coda-1148.md,T-1148 · False peaks and processing,1148,S04,1
+coda-1149.md,No transfer of clan timing differences detected at matched tempo,1149,S02,1
+coda-1151.md,Known mixtures of two catalogue groups,1151,S01 S782M,1
+coda-1169.md,Do later joint first records predict earlier file overlap?,1169,S782M,1
+coda-1189.md,T-1189 · Where does an ongoing manoeuvre lead?,1189,S06 S19A S429C,1
+coda-1190.md,T-1190 · Predicting a third waveform fragment,1190,S04,1
+coda-1191.md,T-1191 · Return to B’s earlier pace after an irregular interval,1191,S429C,1
+coda-1192.md,T-1192 · Can short codas recover a hidden long repertoire?,1192,S02,1
+coda-1198.md,T-1198 · Does the first day's tempo correction carry across forms?,1198,S02,1
+coda-1202.md,T-1202 · Does the depth at a detection gap change the forecast for another tag?,1202,S429C,1
+coda-1219.md,T-1219 · Where in a turn do detections fall?,1219,S06 S19A S429C,1
+coda-1220.md,T-1220 · A moving reflection defeated a fixed delay,1220,S04,1
+coda-1221.md,T-1221 · Which gap deserves an extra bit?,1221,S02 S782M,1
+coda-1222.md,T-1222 · How many switches fit one delay path?,1222,S299R,1
+coda-1223.md,T-1223 · When could an observer call the end of a train?,1223,S299R S429C,1
+coda-1231.md,T-1231 · Which ages of B can a grid sample see?,1231,S101T S299R,1
+coda-1235.md,T-1235 · Does B turn back towards A's recent heading?,1235,S06 S19A S429C,1
+coda-1236.md,T-1236 · A steeper early decline predicted opposite outcomes on two dates,1236,S04,1
+coda-1252.md,T-1252 · Which train-end alerts should be withdrawn?,1252,S101C S101T S299R S429C,1
+coda-807.md,What moves in the second before a wearer mark?,807,S06 S19A,1
+coda-809.md,Can tag acceleration locate individual marked clicks?,809,S06 S19A,1
+coda-812.md,T-812 · Doubled pulse estimates,812,S120,1
+coda-813.md,Choosing a local role at an observed start,813,S19A,1
+coda-814.md,Can tag movement distinguish two opposing source labels?,814,S06 S19A,1
+coda-816.md,Roles at the edges of recorded excerpts,816,S19A,1
+coda-818.md,What follows a large fourth interval change?,818,S01 S02 S03,1
+coda-819.md,Do two roles share a running click budget?,819,S19A,1
+coda-821.md,T-821 · Odd and even pulse steps,821,S120,1
+coda-822.md,T-822 · Two pulse bands,822,S120,1
+coda-824.md,Can two outer gaps retrieve a hidden interior from another call?,824,S01 S02 S03,1
+coda-end.md,T-1085 · Does it matter whether the other whale's coda has ended?,1085,,1
+coda-ensemble.md,Matching the order of opening gaps helps in one archive and fails in another,985,S01 S02 S03 S28V S782M,1
+code-spread.md,T-846 · How much will one code vary within a rhythm?,846,S01,1
+company-signals.md,T-1115 · Do calls change with the company a unit keeps?,1115,S01 S28V S120,1
+complementary.md,T02 · Do the two rhythms fill each other's gaps?,1253,S01 S04 S19A,1
+confirmed.md,T02 · Waiting for a second click,425,S01 S04 S19A,1
+contact-clock.md,T-322 How accurate must the clock be to identify a fast opening?,322,S05 S237M,1
+context.md,Remembering the order of two openings hurt the joint forecast,92,S01 S04 S06 S19A,1
+contrary-openings.md,"T-583 · When two roles change in opposite directions, which returns?",583,S19A,1
+copied-mark.md,T-847 · Which side of a shared click moved?,847,S01,1
+count-convergence.md,T-1242 · Do two voices gradually draw closer in click count?,1242,,1
+count-copy.md,"T-15 · When the counts differ, which voice predicts the next call?",15,S01,1
+count-dispersion.md,T-744 · Click count dispersion,744,S744A S744C,1
+count-order.md,T-284 · Does a second past click count help predict the next coda?,284,S01 S19A,1
+coupled-levels.md,T-757 · Levels across tracks,757,S04,1
+credit-check.md,"T-650 · Two recorders agree, yet neither tag credits its wearer",479,S19A,1
+crest-limit.md,T-796 · Can the second click warn of a near-full-scale third click?,796,S04,1
+crest.md,T-683 · Pitch before an onset,683,S06 S19A,1
+crossed-fives.md,T-871 · Swapping five-click references reverses the regional contrast,871,S01 S782M,1
+crossings.md,Five timing cues did not transfer consistently to click six,893,S01 S02 S03 S782M,1
+cue-timing.md,T-804 · How far into the future would a 2 ms saving reach?,804,S01 S04 S19A,1
+cumulative-turn.md,T-59 · Does a change inside a click predict a turn?,59,S01 S06 S19A S59B S59C,1
+date-transfer.md,Can longer calls reconstruct a day’s five-click group?,761,S01 S02 S03,1
+deep-cadence.md,T01 · Two apparent warnings came before the same upward turn,362,S01 S06 S19A,1
+delayed-buzz.md,T-95 · A delayed feeding signal failed on four new pairs,101,S160W,1
+delayed-motion.md,T-391 · Does another whale's coda predict a movement spike four to six seconds later?,391,S01 S06 S18 S19A S391P,1
+depth-retrace.md,T-693 · Does an accelerating opening predict less vertical backtracking by a second whale?,693,S01 S06 S19A,1
+depth-shrink.md,Training-only shrinkage and spectrum,1184,,1
+depth-side.md,T-673 · A 10 m adjustment never changed the predicted order,673,S174G,1
+depth-spread.md,T-318 Does a feeding buzz warn of larger depth forecast errors on another tag?,318,S160W S164F,1
+depth-trail.md,T-798 · Do three evenly spaced clicks predict following an earlier depth?,798,S01 S06 S19A S196T,1
+depthband.md,T-734 · Can a brief rise in pressure fluctuations locate a marked nonwearer start among three times?,734,S06 S19A,1
+depthcurve.md,T-728 · Does a switch from wearer to nonwearer predict more metres of travel against body tilt?,728,S06 S19A,1
+depthflow.md,T-725 · Does a long gap before a nonwearer start concentrate vertical travel in the first three seconds?,725,S06 S19A,1
+depthreach.md,T-732 · Does wider within-click pulse variation predict an earlier one-metre depth projection miss?,732,S06 S19A,1
+depthsign.md,T-733 · Does a longer second gap predict a halfway return toward the wearer’s earlier depth?,733,S06 S19A,1
+descent-command.md,F02 · Did the new rhythm start a descent?,59,S01 S06,1
+dialect-clock.md,Can the first three clicks tell us when the other whale will call again?,611,S01 S02 S06 S19A,1
+dialect-turn.md,T-329 · Does a regional click rhythm predict a turn?,329,S01 S02 S03 S06 S19A S28V,1
+dialogue-history.md,Do three earlier codas help predict the next voice's opening?,152,S01 S04 S05 S19A,1
+dialogue-unit.md,Does a pair of openings predict who takes the next turn?,47,S01 S2L S06 S19A,1
+distant-groups.md,T-1090 · Do groups of whales kilometres apart answer each other's codas?,1090,,1
+dive-layer.md,T-331 · Do feeding clicks tell us how deep another whale will go?,331,S95T S101T S148M S160W S164F,1
+dive-state.md,F04 · The dive-state test missed its target,,S01 S06,1
+dominica-order-gap.md,T02 · A’s opening gave an uncertain gain over B’s history in forecasting a seventh click,412,S01,1
+donor-switch.md,T-739 Changing the lag changed which minutes counted,339,S160W,1
+double-buzz.md,Two feeding buzz marks and the third whale's next minute,,S23 S95T,1
+double-order.md,"T-718 · After two starts by A, does B follow their opening order?",718,S19A,1
+duet-history.md,T02 · Does a split five predict a second whale's rhythm three to five seconds later?,272,S04 S19A S272S,1
+duet-shape.md,Can the five spectra predict where another role begins?,951,S19A S58B S182C,1
+duration-before-entry.md,T-151 · How much of the next duration is available at onset?,117,S01 S04 S19A,1
+duration-cycle.md,T-831 · Do five-click calls stretch gradually and reset abruptly?,831,S01,1
+duration-tail.md,A type-specific duration threshold lost its advantage at click three,883,S01 S02,1
+duration.md,Does a longer buzz predict a longer pursuit on the other tag?,121,S95T S101B S101T S148M,1
+early-bend.md,T-601 · Ordering the first ten gaps barely helped,601,S601Z,1
+early-clocks.md,Earlier calls gave no clock for 28 of 206 forecasts and kept the other 178 within 90 ms,596,S01 S06 S19A S58B,1
+early-count.md,Did the other tag's earlier change improve a two-second forecast?,969,S148M S299R S429C,1
+early-entry.md,T-108 · A recent entry did not reliably predict an early return,104,S01 S04 S05 S19A,1
+early-travel.md,T-1156 · Does a quickening coda predict earlier vertical travel?,1156,S06 S19A,1
+echo-clock.md,A surface echo can fit the same click on three different clocks,503,,1
+echo-pace.md,Does a longer prey echo delay predict a longer next click interval?,624,,1
+echo-shape.md,When a perfect fifth-click forecast carries no timing information,991,S04 S62R S120,1
+edge-tolerance.md,T-869 · How small a timing change can move the match?,869,S01 S782M,1
+edge-types.md,Which coda labels survive losing an endpoint?,1014,S01,1
+effort-shift.md,More strokes with less vertical movement after repeated feeding buzzes?,515,S160W S164F,1
+end-decoys.md,T-330 How much evidence is left without reusing a buzz?,330,S95T S101B S101T S148M,1
+endpoint-pulse.md,T-657 · Which pulse began the series?,607,S04,1
+entry-deferral.md,Entry near the expected start,1070,,1
+entry-density.md,T02-10 · Do dense clicks predict an earlier entry?,10,S01 S04 S06 S19A,1
+escape-window.md,Does a record third pause predict another record?,942,S01 S02 S03 S782M,1
+even-opening.md,An even reference matched the apparent partner gain,781,S01 S04 S06 S19A,1
+extra-gap.md,Do seven and eight clicks align better at the end?,703,S01 S02 S03,1
+extra-peaks.md,A detector matched 814 of 820 annotated clicks but added peaks in all 149 windows,594,S04,1
+faint-groups.md,T-997 · Do unmarked faint codas from other whales explain the 2018 shortage?,997,S04,1
+far-edge.md,T-906 · Does a feeding buzz predict leaving a depth band?,906,S160W S164F,1
+fast-listener.md,F05 · Do five fast clicks predict another whale moving deeper?,1,S01 S06,1
+fifth-owner.md,Matching two fifth peaks to their four-click histories,1009,S04,1
+fifth-rank.md,T-1044 · Did an unusually timed fifth click predict a larger roll?,1044,S01 S06 S19A,1
+fifth-spectrum.md,Can the change in a click's spectrum identify its recording on another tag?,517,S04,1
+file-vote.md,Synthetic files reproduced the gain from weighting recording files equally,882,S782M,1
+final-buzz.md,Was that the last feeding buzz minute?,571,S160W,1
+finish-lead.md,T-706 · Does the earlier finisher take the next lead?,706,S19A,1
+finish-order.md,Which overlapping call ends first?,651,S19A,1
+first-click-clock.md,T02 · A late first click did not reliably predict a late return,69,S01 S19A,1
+first-down.md,T-577 · Which whale reaches 30 m first after two returns?,577,S06 S19A S95T S101T S148M S160W S164F S174G S577A,1
+first-gap.md,T-299 | Can one whale's opening search interval predict another's?,,S101C S101T S299R,1
+first-handoff.md,T-589 · Can one click reveal a change of role?,587,S04,1
+first-voice.md,T-386 · A different voice on the first opportunity,386,S01 S19A,1
+five-click-scaling.md,T-1213 · Five-click scaling,1213,S01 S82R,1
+fixed-roles.md,T-218 | The delayed peak changes sign when starts stay fixed,138,S01 S04 S19A,1
+fixed-starts.md,Does the gap after a coda depend on its particular ending?,294,S01,1
+focal-band.md,T-787 · Can one click tell us whose rhythm to follow?,787,S04 S07 S19A S787M,1
+forage-start.md,Did a second whale start buzzing after joint search?,360,S101T S148M,0
+forecast-limits.md,T-346 · Can better pairing rescue the third-click forecast?,346,S01 S04 S05 S19A,1
+four-channel-pace.md,T02 · Should the next interval move toward a second train?,456,S63W,1
+fourth-budget.md,W04 · Does scaling the third gap buy more correct alarms?,557,S01,1
+fourth-click-universal.md,A faster fourth click can go with a shorter call,,S01 S02 S03 S05 S07,1
+fourth-return.md,T-209 · Does a sharp fourth click make the other voice wait?,209,S01 S04 S19A,1
+fractional-crops.md,T-126 · A finer clock did not recover the other eleven clips,598,S62R S120,1
+full-train-window.md,T-727 · Even the best delay inside the previous range can add only 1.56 points,727,S19A,1
+fusion-across-years.md,T-1054 · Can five-click rhythm recover two units that joined?,1054,S01 S28V S358G S1054K,1
+galapagos-sst.md,GAL-SST · Adding recent sea temperature worsened predictions of coda length distributions,686,S02,1
+gap-activity.md,A long interval gave little warning of increased activity on the other tag,801,S01 S06 S19A S429C,1
+gap-change.md,T02 | Following the other opening increased error,34,S01,1
+gap-covariance.md,Six fitted gap correlations missed the simpler shared-correlation benchmark,852,S02,1
+gap-domains.md,Do longer gaps in another call predict longer gaps in the return?,967,S04 S19A,1
+gap-position.md,T-524 · Where will the longest pause fall?,524,S01 S06,1
+gap-shrink.md,T-617 A buzz on one tag did not predict a smaller vertical rate gap,612,S160W S164F,1
+gudbk.md,Rapid impulses do not distinguish the approach to first contact in this recording,,,1
+gulf-ascent.md,T-174 · Another whale's feeding clicks did not reliably predict staying deep,174,S160W S174G,1
+gulf-click-clock.md,T-180 · An early stop was a poor cue to another stop,180,S174G S180C,1
+gulf-dive-order.md,T-1012 · The five dives rank in order but a flat estimate beats their depth changes,1012,S174G S429C,1
+gulf-second-clock.md,T-1020 · A zero count can cover 25 seconds with 99 marks in another table,1020,S429C S1020D,1
+gulf-tag-depth-clock.md,T-996 · Which clock joins the Gulf click and depth records?,996,S174G S180C S344L S429C,1
+gulf-turn.md,"Three warnings, two dives, one recipient",400,S174G S180C S344L S400M,1
+gulf-wear-limits.md,T-1001 · No shift fits the June records if the chart’s first black period bounds the same marks,1001,S180C S400M S429C,1
+hawaii-witness.md,T02 · Two angle bands in one minute,311,S08,1
+heading-audit.md,T-662 · When does compass scoring change the better forecast?,662,S06 S19A,1
+heard-coda-surfacing.md,T-1174 · A heard coda and the wearer reaching the surface,1174,S01 S06 S19A,1
+heard-count.md,T-896 · Does the coda a wearer just heard predict what it clicks next?,896,S19A,1
+hellenic-substitute.md,T-856 · Does the older Hellenic sample have to come from the same unit?,856,S782M,1
+hidden-beats.md,Does the balance left by hiding one click recur later in the call?,968,S01 S02,1
+hidden-fourth.md,T-586 · Can two beats give away a missing click?,586,S02 S03,1
+hidden-starter.md,A reply and a common event can give identical start times,737,,1
+hidden-time.md,T-654 · Can four intervals locate a hidden click better than two?,635,S01 S02 S03,1
+hidden-turns.md,T-248 · Can repeated roles hide a change of caller?,248,S01 S04 S19A,1
+hydroaxis.md,T-758 · Do repeated nonwearer starts predict a simpler rotation on the possible listener’s tag?,758,S06 S19A,1
+hydrocue.md,T-756 · Does the width of a next-gap forecast predict movement on a second whale’s tag?,756,S06 S19A,1
+hydrotime.md,T-760 · Does a recent nonwearer start still locate a wearer return after controlling for movement?,760,S06 S19A,1
+id-verification.md,Two known names across days,1201,,1
+identified-floor.md,Does an identified listener go quiet while another whale keeps calling?,343,S01 S04 S19A,1
+identity-reply.md,T-189 · Does an identity coda bring the other whale's next coda sooner?,159,S01 S02 S05 S19A S24G,1
+incoming-rotation.md,T-688 · Does another whale's call predict a smaller turn?,688,S06 S19A S688R,1
+individual-sound.md,A call can sound unusual without telling us who starts next,293,S06 S19A S58B S182C,1
+inner-order.md,Two local joins beat every full pattern in the Pacific,1025,S01 S02,1
+inside-opening.md,W03 · Could the second voice still change its next click?,233,S01 S04 S19A,1
+interior-delay.md,"T-713 · Interpolating delay saved 3.76% on hidden clicks, short of 10%",713,S19A,1
+interleaved-start.md,A second click while the wearer waits,448,S01 S04 S05 S19A S62R,1
+interrupted-opening.md,T-559 · Does the next coda open with the gap another voice entered?,559,S04 S19A,1
+intervening.md,Does a rhythm change predict a larger turn after the wearer joins in?,800,S06 S19A S800K,1
+ipi-clarity.md,T-685 · Does a coda with steady pulse spacing draw the tag wearer's next coda sooner?,685,S01 S19A S24G,1
+irish-pass.md,A second bearing during a tow,431,S431G S431I,1
+island.md,T-623 · Local Galápagos templates missed the distribution test,623,S02 S03,1
+join-pulse.md,"A second voice joined more often than expected, but the forecast depended on the date",1000,S04 S07 S19A,1
+juvenile-voice.md,T-249 · Can growth help us recognize a young caller a year later?,249,S249M,1
+label-dispute.md,T-674 · Does another start flag disagreement between two coda classifiers?,674,S01 S06 S19A S58B,1
+label-motion.md,T-696 · Does recent rotation predict a mixed automated label?,696,S01 S06 S19A S58B,1
+lag-switch.md,Can one extra click move a four-click pulse estimate twice?,665,S04,1
+lag-window.md,T-660 · Does extrapolating two earlier offsets give a better arrival window?,660,S19A,1
+last-buzz.md,T-1176 · A buzz's own sound did not reliably mark the caller's last buzz of the dive,1176,S590Z,1
+last-round.md,T-1099 · Whales start codas together. Does the last round of calling set that?,1099,,1
+last-voice.md,T-689 A stretched ending did not help predict the last other role's return,663,S19A,1
+late-dive-marks.md,Feeding marks and the later whale's next descent,577,S903F,1
+late-replica.md,T-753 · Late waveform replicas,753,S04,1
+late-surprise.md,Which end has the unusual gap?,1069,,1
+later-motion.md,T-276 | Fast openings and later movement,18,S01 S06 S18 S19A,1
+later-repertoire.md,A companion's opening rhythm helped in 2005 and hurt later,82,S01 S82R,1
+latest-gap.md,T02 · Does a fresher cue make a better forecast?,5,S01 S04,1
+layer-gap.md,T-682 · Depth steps after a ramp,682,S682D,1
+layer-pass.md,Will an approaching whale pass the other whale's earlier depth?,629,S101T S148M S160W S164F,1
+level-delay.md,T02 · Can relative loudness tell us which tag gained time?,389,S04,1
+level-duration.md,T-542 · Received level and the length of a coda,542,S04,1
+level-pitch.md,T-618 · Do shrinking click gaps predict a more horizontal posture?,618,S01 S06 S19A S196T,1
+listener-clock.md,F05 · When a fourth click becomes five,169,S01 S06 S19A,1
+listener-follow.md,T01 · The paired-start summaries do not forecast a listener's move,937,S01 S04 S06,1
+listener-tempo.md,T-26 · A listener's own reply tempo on other days did not help,26,S01 S27G,1
+local-motion.md,T-620 Does the spectral category predict a change specific to B?,467,S01 S06 S19A S58B,1
+local-turn.md,Can the local dialect predict which whale calls next?,366,S01 S06 S19A S28V,1
+lone-arrival.md,T-435 · Did a single incoming click buy time?,439,S04 S19A,1
+long-partner.md,T-1133 · Does the end of a long coda identify the next other source?,1133,S1133G,1
+long-return.md,W02 follow-up · Will another whale stay down for 20 more minutes?,53,S01 S06 S19A,1
+longest-run.md,The timing of click ten did not reliably predict sustained regularity,793,,1
+lull-timing.md,Does a later coda shift a lull in turning later?,931,S06 S19A S90M,1
+mark-spacing.md,T-924 · The latest gap did not reliably flag disagreement,632,S120,1
+mark-visibility.md,T-655 · Does a receiver's last noise class predict a second annotation?,655,S82R,1
+marked-grid.md,Does it help to know which click started a series?,794,S04 S06 S19A,1
+marker-crossing.md,T-628 · A nearby click did not pull pulse spacing closer on average,628,S01 S19A,1
+martinique.md,The companion pace adjustment failed off Martinique,424,S424M,1
+masked.md,The other voice made a missing coda harder to reconstruct on all three test dates,114,S04 S05 S19A,1
+matched-reply.md,T-131 · Does a matched reply keep the other whale calling?,131,S01 S05 S131S,1
+matched-returns.md,Does a recent second click help rank two possible returns?,464,S01 S04 S19A,1
+matched-turn.md,T-232 · Does a matching rhythm predict a bigger turn?,232,S01 S06 S19A,1
+matched-wearer.md,T-959 · Does a coda that copies the tag wearer's last coda bring its next coda sooner?,959,S04 S19A,1
+may-deadline.md,T-558 · Can we locate the early May start on the recording?,491,S04,1
+may-opening.md,T02 · Did a faulty history hide a better forecast?,198,S04,0
+measured-companion.md,T01 · Which companion was closer in the water?,174,S23 S174G S344J S344L,1
+mid-buzz.md,T-236 | A rise in click rate during another whale's pursuit,190,S95T S101B S101T S148M,1
+middle-order.md,T-607 · Which way round is a seven-click coda?,412,S01 S02 S03,1
+midpoint.md,T-91 · Does another voice mark the halfway point?,91,S01 S06 S07 S19A S91B,1
+minute-count.md,One buzz start per marked minute fails on two tags worn together,645,S160W S164F,1
+missed-beat.md,T-604 · Does one role missing its beat warn of another miss?,604,S19A,1
+missed-search-beat.md,"When a search click is overdue, what predicts the next one?",832,S101B S164F S429C,1
+motion-links.md,Did a change of rhythm predict when the tag moved?,966,S06 S19A,1
+name-or-abstain.md,Agreement and absent caller names,1200,,1
+nearby-search-runs.md,No matching stretch in the hour before the disputed dive,892,S06 S429C,1
+nearby-units.md,T-862 · Does a nearby recording stand in for a missing unit?,862,S782M,1
+newborn-contact.md,T-237 · Did a fast opening predict more whales touching a newborn?,64,S05 S237M,1
+next-click-mark.md,Does B have one more click?,242,S01 S04 S19A,1
+next-click.md,Does one whale's click change when the other clicks next?,429,S06 S19A S160W S429C,1
+next-role-agreement.md,What two recorders agree on when the marked voice changes,217,S01 S19A,0
+next-role.md,T02 · Did the split opening predict who started next?,33,S01 S04 S19A,1
+next-turn.md,T-213 | How many delayed starts were the next marked turn?,138,S04 S19A,1
+noise-brackets.md,Can we copy one tag's ship-noise label to the other?,556,S82R,1
+noise-carry.md,T-971 · Timing given the previous noise class,971,S01 S82R,1
+noise-gaps.md,Four-gap timing worsened ship-noise forecasts on all four dates,591,S01 S82R,1
+noise-wearer-join.md,Prior ship-noise label did not reliably stratify the guarded wearer-start excess,1046,S82R,1
+noise-weight.md,When should B borrow the other voice's opening?,585,S82R,1
+norway-pair-separation.md,T-401 - Simultaneous Norwegian sperm whale tags do not establish proximate companions,401,S95T S101T S148M S160W S164F S299R,1
+obs403.md,How much of the three-second wait was observed?,403,S01 S04 S06 S07 S19A S890M,1
+offbeat.md,T-186 · Does an offbeat click predict the timing of another whale's tilt?,186,S06 S19A,1
+offset-site.md,Can a local pace correction tell which interior click moved?,702,S01 S02 S03,1
+older-call.md,Does the intervening rhythm point back to an older call?,984,S04 S19A,1
+older-rhythm.md,T02 · Does an earlier rhythm help after the other voice moves on?,1240,S01 S04 S19A,1
+omnibus-voices.md,T-866 · Do the other voices' clicks tell us when the tag wearer calls next?,866,S19A,1
+one-click-left.md,F03 · Exactly one more click?,,S01 S02 S03 S04 S05,1
+online-pace.md,Does another call's change of pace carry over to the return?,977,S04 S19A,1
+onset-and-form.md,T-1244 · Can another start add timing information while own history predicts form?,1244,S06 S19A,1
+onset-order.md,T02 · Does the later series catch up at click four?,,S01 S19A,1
+onset.md,T02 · Timing the wearer's next coda in 100 ms steps,543,S01 S04 S05 S19A S81A,1
+opening-contour.md,A caller's opening contour did not reliably predict the tagged whale's next opening,364,S01 S19A,1
+opening-instability.md,"T-73 · Does a change of pace predict another, in either direction?",73,S01,1
+opening-memory.md,T-684 · Which of two lengths comes back?,,S01 S04,1
+opening-updates.md,Rapid tempo updates left little forecast value in the earlier opening error,1158,S01 S82R,1
+opening-vertical-speed.md,T-1217 · Opening change and vertical speed,1217,S01 S06 S82R,1
+opening-voice.md,T-684 · Two tags claim the same two calls,,S04,0
+opening-width.md,T-664 · Should a changed opening widen the next forecast?,664,S19A,1
+other-count.md,T-298 · Does the other voice's last click count help predict the next coda?,298,S01 S19A,1
+overdue-beat.md,T02 · Does one voice keep the beat when another click is overdue?,519,S01 S19A,1
+overdue-return.md,Dropping the boost for a late return helped on seven dates but failed on 20 May,394,S01 S04 S19A,1
+overdue-travel.md,Could a click near the missed beat reach the other whale in time?,953,S148M S299R S429C,1
+overhang.md,"T-533 · After two codas overlap, whose clock predicts the next call?",533,S04 S06 S19A,1
+overlap-audit.md,Did shared clicks hide an interruption?,183,S01 S04 S05,1
+overlap-gap-repair.md,T-328 · Does overlap lengthen the same gap in the next coda?,328,S04 S19A,1
+overlap-phase-reset.md,T-643 · Does an overlapping call shift the interrupted whale's next return interval?,643,S01 S19A,1
+overlap-pulse.md,When the other train also matches the pulse,283,S04,1
+overlap-tempo.md,T-435 · No 5% slowdown when the wearer starts into another whale's clicks; smaller effects inconclusive,435,S01 S19A S131S,1
+overlap.md,T-11 · Does another voice interrupt a regular train?,3,S01 S04 S05,1
+own-return-clock.md,A head start can outlast a slower return to 30 m,577,S892R,1
+pace-adjustment.md,Matching the caller's speed after fast clicks did no better than shuffled labels,599,S01 S06,1
+pace-choice.md,T-308 | Can one voice choose between two rhythms for another?,,S01,1
+pace-following.md,T-214 · Another role's calling pace did not improve a forecast of role 1's next coda,214,S01 S05,1
+pace-stability.md,Six decisions in one excerpt keep the pace gain positive,349,S01,1
+pace-transfer.md,T-775 A change in one whale's click pace did not travel forward,429,S429C,1
+pacific-edges.md,T-868 · The beginning of a Pacific six did not match earlier fives more often,868,S02,1
+pacific-shift.md,T-875 · Which click changes the choice of end?,875,S02,1
+pair-ratio.md,Similar openings beat a cue for a repeated interval ratio,898,S01 S02 S03 S782M,1
+pair-tests.md,Can four opening cues beat endings from 25 different dates?,913,S01 S02 S03 S782M,1
+paired-span.md,T02 · Is a late return made up in the last coda?,580,S01 S19A,1
+paired-stay.md,T-325 · Does the other tagged whale stay down after a fast opening?,325,,1
+paired-swing.md,Did the second whale swing farther after a shared coda?,436,S06 S19A,1
+partner-bearing.md,T-1103 · Is the other caller ahead?,1103,S272S,1
+partner-bits.md,T-281 · Does one voice's opening help predict when the next voice will stop?,281,S01 S19A,1
+partner-gap.md,T02 / 24 · Moving halfway toward the other caller,24,S01,1
+partner-shape.md,T-271 · Did the previous voice's change of rhythm improve the forecast?,271,S01 S19A,1
+partner-step.md,T-1215 · Partner timing,1215,S01 S82R,1
+path-buzz.md,Do one whale’s feeding buzzes predict where another slows down?,375,S95T S101T S148M S160W S164F,1
+path-rivals.md,Can a second opening predict how the wearer moves away from its previous path?,976,S06 S19A,1
+pause-after-repeats.md,T-1211 · Pause after a run,1211,S01 S82R,1
+pause-anchor.md,T-721 · Does the next handoff preserve the pause from the last click?,721,S19A,1
+pause-direction.md,T-545 · Does a slower ending predict a longer pause?,545,S04 S19A,1
+pause-lead.md,T03 · A 100 ms silence timer lost to counting on Pacific dates,511,S01 S02 S04 S05,1
+peak-arrow.md,Earlier click peaks lost to later ones on one of two dates,555,S95T S101B S101T S148M,1
+peak-carry.md,T-622 · Peak rate cut log error by 0.30% but missed the predicted direction,622,S622Z,1
+peak-choice.md,Which peak train did the sheet mark?,982,S04,1
+peak-order.md,Did stroke count peak first?,570,S160W,1
+peak-runner.md,The Pacific excess of neighboring long gaps did not transfer to Dominica,880,S01 S02,1
+phase-entry.md,T02 · An early return during a predicted pause lost to a shifted cue,500,S01 S04,1
+phase-forecast.md,T02 · Does rounding to a quarter cycle help time the next start?,409,S04 S19A,1
+phase-geometry.md,Can the other voice predict a return to the wearer's old timing pattern?,927,S19A,1
+phase-landing.md,Does closing a phase gap predict the timing of the next caller?,990,S04 S19A,1
+phase-witness.md,The same B interval can carry a different cue on another tag,303,S01,1
+pitch-continuity.md,T-653 · Did an uneven opening predict a break in pitch continuity?,653,S06 S19A,1
+pitch-cycles.md,T01 · Five quick clicks did not predict more rhythmic pitch,96,S06 S19A,1
+pitch-delay.md,T-132 · Does a whale's next pitch cycle run late after a coda?,96,S06 S19A,1
+pitch-labels.md,Can a coda's sound predict how far another whale tilts?,467,S01 S06 S19A S58B,1
+pitch-phase.md,T-408 · Does another whale's first click set the timing of the next tilt?,186,S06 S19A,1
+positive-control.md,T-89 · Would our listener test detect a response we know happened?,76,S23,1
+pre-entry-cues.md,In 15 of 21 paired entries the third click was still missing at the cutoff,917,S19A,1
+prefix-mix.md,T-560 · When did the two letters first appear?,560,S03,1
+projected-beat.md,T-1243 · Does the last interval of another role predict a focal start before any fresh cue?,1243,S06 S19A,1
+pulse-check.md,Three simple controls beat forecasts of a returning whale's fourth pulse spacing,911,S19A,1
+pulse-order.md,T-120 · A longer pulse spacing did not justify delaying the next click forecast,120,S120,1
+pulse-pairs.md,T-957 · Two pulse measurements barely distinguished adjacent marks,632,S120,1
+pulse-passport.md,T-609 · Can ten codas identify a returning tag wearer?,609,S06 S19A,1
+pulse-range.md,The fifth pulse measurement and a built-in bound,839,S19A,1
+pulse-recovery.md,T02 · When the same pulse is easier to find before a call,908,S04,1
+pulse-repeat.md,T-192 - Does a change in pulse spacing last through a call?,176,S01 S19A,1
+pulse-reset.md,T02 · A pause before two transients failed to predict the next wearer mark,829,S04,1
+pulse-rival.md,T-634 · When even the runner-up cannot rule out a stranger,592,S19A,1
+pulse-slip.md,The wearer's previous pulse changes beat the intervening cue,897,S19A,1
+pulse-trim.md,A typical value beat trimming large changes in measured pulse spacing,839,S19A S120,1
+pulse-turn-5s.md,Does a change inside incoming clicks predict a turn?,13,S01 S06 S19A,1
+pursuit-rate.md,T-101 · Fast pursuits did not reliably predict another whale's effort,95,S95T S101B S101C S101T,1
+quarter-step.md,T02 · Should the next opening move toward the incoming one?,6,S01,1
+quiet-overlap.md,T-579 · Does overlap explain missing quiet trains?,579,S62R,1
+quieter.md,Does a second whale make faster clicks quieter too?,243,S101B S101T S148M S243C,1
+rapid-invitation.md,F01 · Does a rapid repeat invite an immediate reply?,,S08 S09 S10,1
+rare-turn.md,T-369 · A rare coda did not predict that the listener turns,369,S01 S2D S06 S19A,1
+rate-direction.md,More clicks late in a pursuit did not predict more variation in another whale's heading,377,S95T S101B S101C S101T,1
+raw-ipi.md,T-615 · A repeatable lag can miss the worksheet interval,534,S04,1
+rear-transfer.md,Predicting no change beat a shift in last-quarter timing,954,S04 S19A,1
+receiver-bound.md,How far apart must the receivers have been?,489,S01,1
+recent-source.md,Who started before the return?,548,,1
+recipient-clock.md,T02 · Does the last click predict the other voice's next start?,359,S01 S04 S19A,1
+recipient-latency.md,T-80 · Fast opening as a recipient next-start forecast,80,S01,1
+recipient-pace.md,T02 · Does another voice forecast the wearer's next five-click pace?,14,S01 S06 S19A,1
+recipient-pitch.md,T01 · Does a fast opening predict a lower pitch five seconds later?,1,S01 S06 S19A,1
+recipient-roll.md,T-31 · Can a slower opening predict a change in roll?,31,S01 S06,1
+recipient-side.md,T-612 The recipient contrast tracks shared motion and is ordinary under rotation,612,S01 S06 S19A,1
+recipient-turn.md,T-13 · Does a slower opening predict a bigger turn?,1,S01 S06 S19A,1
+reciprocal-clocks.md,Six seconds can reverse the apparent repeat gain,1092,S95T S101T S148M S160W S164F,1
+reciprocal.md,T-569 · Does overlap reverse at the next start?,569,S01,1
+recording-mix.md,T-857 · Holding the recorded mix of codes fixed,857,S01 S82R,1
+regional-rhythm.md,A regional rhythm was easy to recognize but hard to use as a cue,204,S01 S02 S04 S06 S19A S82R,1
+regular-deadline.md,T02 · Can the second voice wait until a regular opening is impossible?,77,S01 S04,1
+regular-time.md,T-216 · How long will a second whale keep clicking?,216,S95T S101T S148M,1
+regularity.md,T-52 · Does uneven click spacing carry over to the next voice?,52,S01 S06 S19A,1
+rejected-rhythm.md,T-723 · Do rejected rhythms recur beyond date and duration?,723,S82R,1
+remote-voice.md,Can three clicks recover a name on another whale's recorder?,166,S19A S58B S82R S166I,1
+repair-turn.md,Timing at an overlapped gap,1186,,1
+repay-phase.md,Can the next click move away and the one after stay on schedule?,450,S424M,1
+repeat-emphasis.md,Stretching the end of a repeat did not predict a return,512,S01 S19A,1
+repeat-grid.md,One later match becomes 446 after millisecond rounding,948,S01 S02 S28V,1
+repeat-transfer.md,T-770 · Which features carry into a wearer reply?,770,S19A,1
+repeated-buzz.md,Do repeated feeding buzzes predict another whale doubling back?,179,S95T S101T S148M S160W,1
+reply-gap-marks.md,Are the 2018 wearer's quick replies missing from the annotation?,404,S04 S19A,1
+reply-length.md,Does a shorter second gap predict a longer return?,298,S01,0
+reply-onset.md,T02 · Does A follow B’s latest change of pace?,47,S19A,0
+reply-profile.md,"T-1168 · When one train changes, does another follow?",1168,S62R S120,1
+reply-shortening.md,T-1055 · Does a reply shorten the caller's next coda?,1055,S01,1
+restart-repeat.md,A previous feeding buzz helped predict a repeat on two of four pairs,810,S95T S101T S148M S160W S164F,1
+restart.md,Replaying the opening after a pause raised timing error by 54.5% and 54.8%,671,S02 S03,1
+resurfacing.md,T-53 · Does a slower opening predict a return to shallow water?,21,S01 S06 S19A,1
+retained-pauses.md,An onset advantage did not transfer to complete May windows,933,S04 S19A S933C,1
+return-at-two.md,A slower second click did not help predict which role came in next,217,S01 S19A,1
+return-competition.md,The same role never came next in 115 short openings,420,S01 S19A,1
+return-deadline.md,A later decision excludes many early returns by B,381,S01 S19A,1
+return-history.md,T02 · What helps predict the next start?,413,S01 S04 S19A,1
+return-shape.md,"At the first returning click, copying the previous shape wins on three dates",399,S04 S19A,1
+returning-partner.md,Can a change of opening predict a change of follower?,1086,S19A,1
+reused-gap.md,How much does a reused first gap help?,584,S19A,1
+reversal.md,T02 · Can the other voice forecast a reversal before the next call?,1089,S01 S06 S19A,1
+reverse-pace.md,T-219 · Another voice did not follow the tag wearer's calling pace,219,S01,1
+rhythm-bend.md,T-697 · Does another start predict a reversal in opening rhythm?,697,S01 S19A,1
+rhythm-choice.md,T02 · Did the wearer switch to a rhythm neither voice just used?,317,S01,0
+rhythm-disruption.md,T-874 · Does a break in the incoming rhythm raise the wearer's activity?,874,S01 S06,1
+rhythm-peak-change.md,T-327 · Does a tempo mismatch predict a larger spectral change?,327,S06 S19A S58B S182C,1
+righting.md,T-666 · Does a changed opening predict a return toward upright?,525,S01 S06 S19A,1
+ring.md,T-635 · Find the first gap of a seven-click coda,635,S01 S02 S03,1
+risk-bound.md,T-932 · Changing the weight cannot rescue the 156 warning,346,S01 S82R,1
+role-one.md,T-21 · Does “1” always mean the whale wearing this tag?,14,S01,1
+role-permutation.md,T-714 · Even the best local renaming leaves 30 of 279 paired role labels in conflict,714,S19A,1
+roll-return.md,Did a shift inside the clicks predict a roll and return?,536,S01 S06 S19A,1
+row-splice.md,T-658 · Does one coda become two rows on another tag?,658,S04 S19A,1
+rubato-following.md,T-34 · No advantage detected for the coda a whale just heard over the other voice's later coda,12,S01 S05,1
+rubato-pull.md,T-473 · Does a partner's coda duration pull the listener's next coda?,473,S01 S19A,1
+s09-arrival-order.md,"F01 · If these are the first arrivals, neither pulse could be a reply",29,S09,1
+same-buzz.md,Did the other whale's stroke peak come sooner after a feeding buzz?,1248,S95T S101T S148M,1
+same-call.md,T-1079 · Does a listener move alike after alike codas?,1079,S06 S19A,1
+scale-overlap.md,T-885 · Can a repeated interval forecast a repeated change?,885,S01 S02,1
+sea-range.md,Does a shorter acoustic delay mean the source moved away?,492,S492G,1
+search-gap.md,Do shorter search-click gaps predict a buzz on another tag?,292,S101T S148M S292R,1
+search-level.md,T-316 · Does a quieter opening on A predict one on B?,316,S101C S101T S299R,1
+search-stroke-change.md,Did a change in search clicking predict a change in another whale's swimming?,1104,S95T S101T S148M,1
+search-time.md,Does one whale's quick return predict another's?,127,S95T S101B S101T S148M,1
+second-attempt.md,T-637 · Does the first voice repeat more closely without another marked start?,637,S01,1
+second-call.md,T-574 · Will the respondent start a second coda promptly?,574,S01 S06,1
+second-sensor.md,T-426 · Did pitch and its magnetic projection miss the same cycle?,427,S06 S19A S427J,1
+section-support.md,T02 · Turn and call,849,S06 S19A,1
+sensor-bias.md,First-click receiver calibration,1043,,1
+sensor-shape.md,T-202 · When the same click looks less alike across tags,182,S04 S09,1
+sequence-heldout.md,T-314 | A partner's preceding coda sequence did not improve the next-coda forecast,4,S19A,1
+shape-return.md,T-681 · Does a start between two codas predict more spectral drift in the second?,681,S01 S06 S19A S182C,1
+shared-drift.md,T-708 · Does one opening predict the common tempo change of two returning roles?,708,S19A,1
+shared-error.md,Does one voice miss its expected pace in the same direction as another?,460,S01 S04 S19A,1
+shared-foraging.md,Do recent feeding buzzes predict another whale's next minute?,95,S23 S95T S148M,1
+shared-overlap.md,T-457 · Shared clicks do not explain other voices starting inside the tag wearer's codas,457,S01 S19A,1
+shared-span.md,One sliding hour changes the Norwegian range conclusion,507,S164F S429C,1
+shoreline.md,The nearest recording site lost its advantage on 52 matched dates,788,S02,1
+short-return.md,"T-537 · After a short ending, who comes back sooner?",537,S01 S04 S19A S81A,1
+shortlist.md,A close rival erased the apparent advantage of a two-name list,609,S01 S19A S58B,1
+six-edges.md,T-859 · Which five clicks resemble another call?,859,S01 S782M,1
+sixth-abroad.md,"T03 · Pooling Pacific clans beat restricting to the same clan on 10,348 sixth-click forecasts",1048,S02,1
+sixth-click.md,T-38 · Does a sixth click predict a sixth in the next voice?,38,S01 S04 S05 S06,1
+size-reply.md,Does a coda from a larger whale bring a faster reply from the tag wearer?,403,S01 S19A S91G,1
+size-wait.md,Does the size of a coda predict when another voice starts next?,1105,S01 S19A,1
+skew-sign.md,A direct vote beat an inferred type when click two was hidden,881,S02 S782M,1
+slower-restatement.md,Does a short interjection predict a slower restatement?,302,S01 S19A,1
+sonar-prefix.md,Three sonar clicks can resemble the start of a clan-associated coda,,,1
+sonar-rate.md,Does the past-only buzz-rate design detect the 2019 sonar response?,478,S160W S164F,1
+sound-at-the-tag.md,The last depth change beat the forecast using sonar exposure,941,S148M,1
+sound-travel.md,T02 · Can sound travel time identify a reply?,385,S101C S101T S148M S299R,1
+spanish-bearing.md,A choice between two corrections on a Spanish tow,432,S432C,1
+sparring-level.md,T-195 · Following the other whale's received level missed in both directions,195,S130,1
+sparring-tempo.md,T-137 · Sparring tempo forecasts depend on the clock,137,S130,1
+sparring.md,T-130 · A rise in Daren’s click level did not predict more clicks from Ali,130,S130,1
+spectral-change.md,T-215 · Changes between clicks did not reliably identify a caller,215,S04 S19A S58B S182C,1
+spectral-glide.md,Does a change across clicks predict the other whale's turn?,644,S06 S19A S58B S182C,1
+spectrum-phase.md,Vertical motion and spectral category,1067,,1
+spectrum-posture.md,Body pitch and spectral category,1066,,1
+splice-slot.md,T-780 · Can a rhythm library tell a missing click from a marked five-click call?,780,S01 S19A,1
+stage-lull.md,Did young whales move less after a fourth-click speed-up?,337,S01 S06 S18 S19A,1
+stale-gap.md,After five seconds should a returning role use its median opening?,722,S01 S06,1
+steady-strokes.md,A new feeding buzz did not reliably predict steadier swimming,1203,S148M S160W,1
+steady-target.md,One small pair carried the stroke forecast,520,S160W,1
+steering.md,Does stretching the middle of a call predict a matching turn?,103,S01 S06 S19A,0
+stroke-break.md,T-1144 · Will the second whale return to its earlier stroke rate?,1144,S160W,1
+stroke-clock.md,T-700 · Two tags cannot share all the reported stroke counts,700,S160W S164F,1
+stroke-dip.md,T-228 · Does a feeding buzz predict a brief dip in another whale's strokes?,160,S160W,1
+stroke-effort.md,Do repeated feeding buzzes predict more strokes on another tag?,483,S101T S148M S160W,0
+stroke-range.md,T-483 · Renewed buzzing and variation in tail strokes,483,S160W,1
+stroke-reversal.md,Did another whale’s feeding buzz predict a reversal in tail strokes?,414,S09 S160W S164F,1
+stroke-share.md,T-695 · Raising the early stroke share lost on all four pairs,695,S160W,1
+stroke-stop.md,T-521 · Did a drop in regular clicks predict a minute without detected strokes?,521,S95T S101T S148M S160W,1
+stroke-transfer.md,A new feeding buzz failed to predict a stroke high on three other deployments,495,S95T S101T S148M S160W,1
+sudden-move.md,T-286 · Does a listener make a sudden movement just after another whale's coda?,286,S01 S06,1
+surface-budget.md,T-553 · A feeding buzz and the next whale's time near the surface,553,S101T S148M S160W S164F,1
+sustained-lead.md,T02 · Does a change of first voice predict an unusually long run?,,S07 S19A,1
+sustained-strokes.md,T01 · Does a fresh feeding buzz predict two minutes of faster stroking?,1114,S160W S164F,1
+sweep-lag.md,A one-way pitch advantage disappears when both directions count,777,S06 S19A,1
+sync-buildup.md,T-1002 · Does synchrony between voices build up during an exchange?,902,S01,1
+syntax.md,Correcting a quarter of a timing deviation worsened forecasts in all 21 Pacific years tested,84,S01 S02 S03 S05,1
+tag-order.md,T-751 · Does the relatively louder tag receive the click relatively earlier?,751,S04,1
+taiwan-pulses.md,T02 · An intervening train did not justify adding 10% to the next gap,459,S468T,1
+target-clock.md,T02 · The same number of missed starts can hide different calls,40,S01 S04 S19A,1
+tempo-forecast.md,T02 · Another voice's current tempo did not improve the next-opening forecast,9,S01,1
+tempo-midpoint.md,Do steady calls favour a compromise between two tempos?,1007,S04 S19A,1
+tempo-return.md,T-956 | Can another whale's feeding clicks predict a quicker return to search clicks?,956,S101B S101C S101T S299R,1
+tempo-scale.md,Does a longer opening imply a proportionally longer last gap?,719,S01 S02 S03,1
+tempo-sign-bridge.md,"T02 — Event selection can reverse tempo slopes, but neither slope beats persistence",1181,S01,1
+tempo-step.md,T-600 · A change of tempo barely changed the forecast,600,S600Z,1
+tempo-support.md,Insufficient support for a test linking arrival and rhythm,,,1
+tempo-turn.md,"T-707 · When A reverses tempo, which side does B follow?",707,S19A,1
+third-across.md,T-803 · Changing receivers can erase the advantage of click two,836,S2B S04 S07 S19A S182C,1
+third-click.md,T-88 · Can a late third click predict a late third click in another voice?,88,S01 S04 S05 S19A,1
+third-depth.md,Does a buzz on one whale predict the other two closing their depth gap?,641,S95T S148M S160W S164F,1
+third-gap.md,Can the third gap on another voice predict the wearer's third gap?,384,S19A,1
+third-shape.md,No monotone timing correction reaches two milliseconds on the original pairs,88,,1
+thirdvoice.md,T-51 · Do two close starts predict a third role next?,51,S01,1
+thirty-checks.md,Thirty checks: what one whale's sound predicts about another's next move,429,S06 S19A S429C,1
+three-click-pitch.md,T-336 · Does a quick opening predict stronger pitch motion in another whale?,336,S01 S06,1
+tick-lock.md,The third click varied more than the second in two archives,851,S02 S782M,1
+ticks.md,Allowing skipped beats lost to the latest gap on sixth-click forecasts in two archives,698,S02 S03,1
+tilt-side.md,Do matching rhythms forecast agreement between tilt and pressure?,940,S06 S19A,1
+time-budget.md,Where do two extra clicks fit in a coda’s time budget?,755,S01 S02 S03,1
+timely.md,Does matching the actual preceding rhythm help?,390,S19A,1
+timing-collisions.md,T-710 · Must timing uncertainty alone break five-click labels?,710,S19A,1
+timing-links.md,Five-click timing accepted all three unfamiliar callers in a seven-pair test,592,S82R,1
+timing-risk.md,T-156 · Can an unusual click warn of a big timing error?,156,S01,1
+track-drift.md,T-652 · Does one wrong click assignment cost another?,587,S04,1
+triad-rank.md,T-779 · Keeping the nearest depth neighbour,779,S148M S174G,1
+trio-choice.md,T-199 | Which companion closed more of the depth gap?,174,S23 S95T S174G,1
+trio-effort.md,Which of two companions shows the larger relative rise in activity?,372,S23 S95T,1
+trio-majority.md,Counting gaps or borrowing a triple beat the majority rule,915,S01 S02 S03 S782M,1
+trio-replies.md,Can a five-click rhythm pick the next of two recent voices?,47,S01 S06 S07 S19A,1
+trio-shape.md,Do early timing patterns predict three later gaps across regions?,923,S01 S02 S03 S782M,1
+triplet.md,Do long codas have reusable three-click units at both edges?,754,S01 S02 S03,1
+turn-displacement.md,Does a returning whale make up time within its call?,1024,S04 S19A,1
+turn-length.md,T-161 · Does a long run of codas invite a long run in reply?,161,S01 S05 S19A,1
+turn-memory.md,T-669 Continuing the previous turn pattern lost to always switching,663,S01 S19A,1
+turn-reversal.md,T-103 · Would the whale turn back?,103,S06 S19A,1
+turn-sign.md,Can the opening tell us when to borrow another whale's turn?,309,S01 S06 S19A,1
+turn-timing.md,T-551 · Whose clicks came before the slower turn?,551,S01 S06 S19A S90M,1
+turn-window.md,T-429 · Which whale turned less?,454,S06 S19A,1
+two-depth.md,T-554 · Two tags agree on the ascent and disagree on one exit,554,S160W S164F,1
+two-opening-changes.md,Does the intervening coda predict which gap changes on return?,506,S04 S19A,1
+two-recordings.md,T-848 · Two recordings on one day or on different days?,848,S01 S82R,1
+two-tags.md,T-95 · A perfect match between tags can come from one whale,160,S160W S164F,1
+two-view-pulses.md,When do both tags support the credited caller?,479,S01 S19A,1
+type-switch.md,T-135 · Does one whale's change of coda type spread to the next caller?,135,S01 S05,1
+unit-arrival.md,T-1093 · Do one unit's identity codas forecast another unit the next day?,1093,S01 S02 S24G S28V S120,1
+unit-order.md,T-1047 · Sorting the four gaps preserved all 12 Caribbean unit classifications,1047,S01,1
+unit-transfer.md,T-656 · Can another member of the same unit help time click five?,165,S01 S358G,1
+unseen.md,Entropy barely helped predict unfamiliar openings and raised error outside the Galápagos,676,S02,1
+upper-smooth.md,T-675 · A smaller movement forecast helped even without feeding marks,675,S174G,1
+variety-sex.md,One female crossed the coda variety cutoff in twelve days,605,S01 S07 S19A S27G S27K S82R S196F S196T S535L S605F S605H,1
+vertical-order.md,W03 · When matching waveforms give an impossible direct path,43,S06,1
+vertical-pace.md,"T-227 · After five fast clicks, does the other whale follow the caller's vertical pace?",227,S01 S06 S19A,1
+veto.md,T02 · Does disagreement tell a voice when to hold its pace?,1089,S01,1
+voice-context.md,Partner switches and spectrum,1042,,1
+voice-reply.md,T-386 · A coda whose IPI matches the answered coda did not bring a faster reply,386,,1
+voice-stability.md,Previous dates and spectral category,1041,,1
+vowel-move.md,A caller's coda vowel did not predict the other tagged whale's next vertical move,244,S01 S06 S19A S58B,1
+w01-count-clock.md,T-1177 · Does the W01 threshold add to a model that already sees the gap?,1177,S01 S02 S03 S28V S782M,1
+w01-missed-tenth.md,T03 · Missing one click can create a false ending alarm,786,S02,1
+waveforms.md,T-83 · Different files can contain the same sound,83,S07,1
+wearer-transfer.md,Does knowing the first gap help on different wearers?,945,S01 S06 S19A S81A S945W,1
+who-adjusts.md,T-901 · Can codas that began before the wearer finished show who adjusts?,901,S04 S19A,1
+window-timing.md,T-133 · When a file tells us how long a call will last,133,S01 S07,1
+within-gap-phase.md,Does a late click by A predict a longer next gap in B?,231,S01 S04 S19A,1
+within-pursuit.md,T-900 · Could a change of pace reach the other whale in time?,900,S95T S101B S101T S148M S299R,1
+within-station-depth.md,T-989 · Can a depth plot distinguish movement from a station average?,989,S989P,1
+year-decay.md,Giving recent years more weight missed the sixth-click forecast,830,S01,1
+yield-diversity.md,T-858 · Does the larger recording offer more variety?,858,S01 S82R S782M,1
+young-depth.md,Did a faster opening predict a deeper move in young whales?,238,S01 S06 S19A,1

@@ -1,0 +1,48 @@
+fit n 976 prop, sqrt, constant, endpoint (seconds) (0.4795348660117824, 0.28911340063458, 0.17085, 0.9971126814863596)
+S02 24237 bad dates 37 other length 17195 invalid 0 usable fives 7005
+S01 other
+five / kept / slow / early 1494 1456 925 925
+n dates years 925 10 3 order: prop sqrt constant repeat endpoint, ms
+date MAE 15.4628 15.0411 27.9878 19.0235 41.3847 pooled 14.7889 15.2493 27.9333 16.7842 39.3546
+drop 2015-03-26 294 15.3373 15.1196 28.6729 19.3350 41.0107
+sqrt gain, CI, omit-year range -0.4217 -3.9071 3.2916 -1.7560 1.4130 wins/losses/ties 440 485 0 min gain row 3795 2016-05-12 -41.9882
+constant gain, CI, omit-year range 12.5250 5.7339 18.8541 9.7995 16.2961 wins/losses/ties 612 313 0 min gain row 3795 2016-05-12 -77.2979
+repeat gain, CI, omit-year range 3.5608 -0.6690 7.8694 1.2939 7.4889 wins/losses/ties 510 415 0 min gain row 2067 2015-03-31 -51.5458
+endpoint gain, CI, omit-year range 25.9219 19.5660 31.9148 24.8576 26.6541 wins/losses/ties 813 112 0 min gain row 3223 2014-04-16 -25.4414
+S28V late
+five / kept / slow / early 3942 3929 1612 878
+n dates years 878 33 2 order: prop sqrt constant repeat endpoint, ms
+date MAE 24.4614 21.0746 27.9172 24.7170 47.1118 pooled 15.3026 12.4844 21.8909 19.9385 35.5315
+drop 2020-02-21 122 24.7715 21.3879 28.1532 25.0000 47.5070
+sqrt gain, CI, omit-year range -3.3868 -5.2793 -1.5316 -4.9314 -2.2486 wins/losses/ties 336 542 0 min gain row 14128 2019-04-16 -41.6531
+constant gain, CI, omit-year range 3.4559 -0.8391 7.4764 1.4842 4.9087 wins/losses/ties 538 340 0 min gain row 14228 2019-04-19 -59.9588
+repeat gain, CI, omit-year range 0.2556 -5.9000 5.2591 -1.6934 2.9007 wins/losses/ties 522 356 0 min gain row 12559 2019-02-26 -65.6534
+endpoint gain, CI, omit-year range 22.6504 18.8447 26.9670 22.5455 22.7277 wins/losses/ties 766 112 0 min gain row 14354 2019-04-25 -42.0911
+S02 raw
+five / kept / slow / early 7005 7005 550 12
+n dates years 12 9 7 order: prop sqrt constant repeat endpoint, ms
+date MAE 206.7379 200.5353 200.3403 173.7885 249.0264 pooled 178.1464 172.6509 173.8588 142.0230 219.2211
+drop 2014-05-16 3 224.9351 218.4241 218.2520 195.3446 266.5957
+sqrt gain, CI, omit-year range -6.2026 -12.4765 2.5341 -10.1364 -3.4299 wins/losses/ties 2 10 0 min gain row 14086 1993-03-28 -25.8347
+constant gain, CI, omit-year range -6.3976 -20.7778 11.0839 -13.5868 0.4106 wins/losses/ties 3 9 0 min gain row 9691 1987-04-16 -35.8609
+repeat gain, CI, omit-year range -32.9494 -61.5411 -0.3629 -43.2554 -23.6845 wins/losses/ties 1 11 0 min gain row 6732 1995-05-30 -94.2409
+endpoint gain, CI, omit-year range 42.2885 24.8029 57.7203 37.9956 49.0556 wins/losses/ties 10 2 0 min gain row 14023 1993-03-28 -15.3221
+S02 primary
+five / kept / slow / early 7005 6911 545 12
+n dates years 12 9 7 order: prop sqrt constant repeat endpoint, ms
+date MAE 206.7379 200.5353 200.3403 173.7885 249.0264 pooled 178.1464 172.6509 173.8588 142.0230 219.2211
+drop 2014-05-16 3 224.9351 218.4241 218.2520 195.3446 266.5957
+sqrt gain, CI, omit-year range -6.2026 -12.4765 2.5341 -10.1364 -3.4299 wins/losses/ties 2 10 0 min gain row 14086 1993-03-28 -25.8347
+constant gain, CI, omit-year range -6.3976 -20.7778 11.0839 -13.5868 0.4106 wins/losses/ties 3 9 0 min gain row 9691 1987-04-16 -35.8609
+repeat gain, CI, omit-year range -32.9494 -61.5411 -0.3629 -43.2554 -23.6845 wins/losses/ties 1 11 0 min gain row 6732 1995-05-30 -94.2409
+endpoint gain, CI, omit-year range 42.2885 24.8029 57.7203 37.9956 49.0556 wins/losses/ties 10 2 0 min gain row 14023 1993-03-28 -15.3221
+support / superiority / endpoint False False False
+1987-04-16 1 645.0109 626.6063 609.1500 596.0000 683.3128
+1987-04-18 1 337.7419 324.3319 313.1500 256.0000 407.8806
+1991-01-30 1 30.1454 18.3807 9.1500 25.0000 73.4023
+1993-03-28 2 154.7953 152.1432 169.1500 137.5000 172.4711
+1995-05-30 1 179.6880 204.9555 230.8042 85.4471 256.3197
+2000-11-07 1 39.2681 28.8365 21.1500 39.0000 27.4196
+2003-08-23 1 401.9185 390.8556 382.4417 346.8333 444.9948
+2014-01-18 1 10.9128 1.2830 11.0200 76.9760 66.9644
+2014-05-16 3 61.1600 57.4248 57.0467 1.3400 108.4723

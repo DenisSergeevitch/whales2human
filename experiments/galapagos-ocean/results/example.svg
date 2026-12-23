@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="638" viewBox="0 0 960 638" role="img" aria-labelledby="title description">
+<title id="title">Similar temperature anomalies, different click counts</title>
+<desc id="description">Three-click codas accounted for 72 of 79 on 13 March and none of 59 on 6 April.</desc>
+<rect width="960" height="638" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="38" text-anchor="start" font-size="15" fill="#00766c" font-weight="700">GALÁPAGOS   /   SLOW-INCREASING CLAN   /   1999</text>
+<text x="32" y="82" text-anchor="start" font-size="30" fill="#102f42" font-weight="700">Similar temperature anomalies, different click counts</text>
+<text x="32" y="117" text-anchor="start" font-size="18" fill="#425f70" font-weight="400">The three-day temperature anomalies differed by 0.08 °C. Recording sites were 3.5 km apart.</text>
+<rect x="32.000" y="147.000" width="19.000" height="19.000" fill="#102f42"/>
+<text x="61" y="163" text-anchor="start" font-size="18" fill="#102f42" font-weight="700">13 March   ·   79 codas</text>
+<rect x="345.000" y="147.000" width="19.000" height="19.000" fill="#00766c"/>
+<text x="374" y="163" text-anchor="start" font-size="18" fill="#00766c" font-weight="700">6 April   ·   59 codas</text>
+<text x="80" y="481.0" text-anchor="end" font-size="16" fill="#425f70" font-weight="400">0%</text>
+<rect x="92.000" y="475.000" width="833.000" height="1.000" fill="#d9e3e7"/>
+<text x="80" y="416.0" text-anchor="end" font-size="16" fill="#425f70" font-weight="400">25%</text>
+<rect x="92.000" y="410.000" width="833.000" height="1.000" fill="#d9e3e7"/>
+<text x="80" y="351.0" text-anchor="end" font-size="16" fill="#425f70" font-weight="400">50%</text>
+<rect x="92.000" y="345.000" width="833.000" height="1.000" fill="#d9e3e7"/>
+<text x="80" y="286.0" text-anchor="end" font-size="16" fill="#425f70" font-weight="400">75%</text>
+<rect x="92.000" y="280.000" width="833.000" height="1.000" fill="#d9e3e7"/>
+<text x="80" y="221.0" text-anchor="end" font-size="16" fill="#425f70" font-weight="400">100%</text>
+<rect x="92.000" y="215.000" width="833.000" height="1.000" fill="#d9e3e7"/>
+<text x="138" y="503" text-anchor="middle" font-size="17" fill="#102f42" font-weight="700">2</text>
+<rect x="201.000" y="238.038" width="27.000" height="236.962" fill="#102f42"/>
+<text x="214.5" y="228.0379746835443" text-anchor="middle" font-size="16" fill="#102f42" font-weight="700">91%</text>
+<text x="245.5" y="465.0" text-anchor="middle" font-size="16" fill="#00766c" font-weight="700">0%</text>
+<text x="230" y="503" text-anchor="middle" font-size="17" fill="#102f42" font-weight="700">3</text>
+<rect x="324.000" y="338.390" width="27.000" height="136.610" fill="#00766c"/>
+<text x="337.5" y="328.3898305084746" text-anchor="middle" font-size="16" fill="#00766c" font-weight="700">53%</text>
+<text x="322" y="503" text-anchor="middle" font-size="17" fill="#102f42" font-weight="700">4</text>
+<rect x="385.000" y="471.709" width="27.000" height="3.291" fill="#102f42"/>
+<rect x="416.000" y="452.966" width="27.000" height="22.034" fill="#00766c"/>
+<text x="414" y="503" text-anchor="middle" font-size="17" fill="#102f42" font-weight="700">5</text>
+<rect x="477.000" y="471.709" width="27.000" height="3.291" fill="#102f42"/>
+<rect x="508.000" y="430.932" width="27.000" height="44.068" fill="#00766c"/>
+<text x="506" y="503" text-anchor="middle" font-size="17" fill="#102f42" font-weight="700">6</text>
+<rect x="569.000" y="468.418" width="27.000" height="6.582" fill="#102f42"/>
+<rect x="600.000" y="457.373" width="27.000" height="17.627" fill="#00766c"/>
+<text x="598" y="503" text-anchor="middle" font-size="17" fill="#102f42" font-weight="700">7</text>
+<rect x="661.000" y="471.709" width="27.000" height="3.291" fill="#102f42"/>
+<rect x="692.000" y="470.593" width="27.000" height="4.407" fill="#00766c"/>
+<text x="690" y="503" text-anchor="middle" font-size="17" fill="#102f42" font-weight="700">8</text>
+<rect x="753.000" y="471.709" width="27.000" height="3.291" fill="#102f42"/>
+<rect x="784.000" y="466.186" width="27.000" height="8.814" fill="#00766c"/>
+<text x="782" y="503" text-anchor="middle" font-size="17" fill="#102f42" font-weight="700">9</text>
+<rect x="845.000" y="471.709" width="27.000" height="3.291" fill="#102f42"/>
+<rect x="876.000" y="448.559" width="27.000" height="26.441" fill="#00766c"/>
+<text x="874" y="503" text-anchor="middle" font-size="17" fill="#102f42" font-weight="700">10+</text>
+<text x="508" y="537" text-anchor="middle" font-size="18" fill="#102f42" font-weight="700">Clicks per coda</text>
+<text x="32" y="582" text-anchor="start" font-size="17" fill="#425f70" font-weight="400">Each bar shows the share of that day’s recorded codas. The caller identities are unknown.</text>
+<text x="32" y="616" text-anchor="start" font-size="15" fill="#425f70" font-weight="400">Hersh et al. (2022)  /  NOAA OISST v2.1  /  Largest prediction error in the sample</text>
+</g>
+</svg>

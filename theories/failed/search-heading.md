@@ -1,6 +1,7 @@
 # T-480 · Do similar search clicks predict a turn to the same heading?
 
-**The prediction failed.** When two sperm whales spaced their search
+**The prediction failed, including after a compass correction.**
+On the original headings, when two sperm whales spaced their search
 clicks within 10% of each other, the second whale ended up pointing
 closer to the first whale's earlier heading **633 times in 1,241**
 (51%). With different spacing it did so **642 times in 1,184** (54%).
@@ -69,6 +70,32 @@ We trained on the other three dates each time, then on all four for
 On April 1 more forecasts improved than worsened, but the mistakes
 cost more than the successes saved. None tied. These five dates
 include returning animals and repeated observations within dives.
+
+## Does the compass error explain the loss?
+
+**No.** [A later audit](../../discoveries/compass-repair.md) found
+a sensor sign error on 119b. It affects April 29, the only development
+date with a small gain, and therefore the training data for every
+other date. Which sensor has the wrong sign remains uncertain.
+On 23 December we [repeated the analysis](../../experiments/search-heading/README.md#retest-with-the-compass-correction)
+under both repairs and without that date. These are post hoc checks.
+The table above and the original diagnostics below use the published
+headings.
+
+| Treatment of 119b | Development forecasts | History → with cue | April 1, same 506 forecasts |
+| --- | ---: | ---: | ---: |
+| Published | 2,425 | .250948 → .252443 | .246254 → .249063 |
+| Reverse first magnetometer axis | 2,476 | .244804 → .245695 | .243340 → .246464 |
+| Reverse first accelerometer axis | 2,428 | .241488 → .243657 | .241997 → .245362 |
+| Omit April 29 and refit | 1,985 | .243310 → .245526 | .243324 → .246375 |
+
+The original angle screen admitted 440 April 29 decisions. The
+magnetometer repair admitted 491. Of 339 shared decisions, 131 switched
+between turning closer and turning away or tying. The other repair
+admitted 443 and switched 217 of 308 shared outcomes. Compare losses
+within rows because the samples change. All three March dates still
+lose under both repairs and on their own. The three dates alone clear
+the planned minimum. The original April 29 bearings are unreliable.
 
 ## Could the comparison have hidden an advantage?
 

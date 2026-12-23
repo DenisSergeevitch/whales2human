@@ -1,0 +1,74 @@
+stays that begin or end on clicks two lists share: 15, with all companions clicking 0, silent 13, unclear 2
+  of the silent ones 13 began within 5 min of a companion's and 11 ended within 5 min of one; middle +1.7 min against the whale's own
+  they are 7 rests, if those that begin within 5 min of each other on one date count once
+the stay of 54 min, sw21_215a: 19 of the last 20 clicks before it are also in the list of b, within 10 ms, and there the two whales' own depths differ by 0.5 m at most.
+  Meanwhile b hunted for 36 min, and a clicked again 10 min later
+silences of an hour or more beside clicking companions: 6, on tags with pressure 0
+stay from clicks minus the same stay from pressure, middle: -0.7 min beside clicking companions (20), -0.0 min beside silent companions (19)
+a clicking companion hunts on for 14.4 min (middle of 79), or 16.0 without the 8 that had just stopped
+still up when a clicking companion stopped clicking: 23 of 56 stays, 41%, by chance 41% (33% to 49%)
+  without stays begun just after one had stopped: 16 of 49 stays, 33%, by chance 38% (30% to 46%)
+still up when a clicking companion came up: 11 of 56 stays, 20%, by chance 21% (14% to 28%)
+  without stays begun just after one had stopped: 4 of 49 stays, 8%, by chance 17% (9% to 25%)
+
+the score                                                  0.35   0.52   0.009   0.017
+without the stay of 54 min                                 0.36   0.52   0.015   0.032
+sw15_078c after its skip, and d, -20 s: 0 cues change      0.35   0.52   0.009   0.016
+sw15_078c after its skip, and d, +20 s: 0 cues change      0.35   0.52   0.008   0.016
+
+CLICK LISTS, as scored: 165 stays, 119 with a clear cue
+its companions were                stays   nearest coming up of one   against own middle, min (quarters)   over 15 min
+all clicking                          56             14.8 min away             -0.4 (-1.3 to +0.5)                  2
+all silent, none in step              23              7.2 min away             -0.3 (-0.8 to +0.3)                  0
+all silent, one in step               30              2.3 min away              0.8 (+0.0 to +2.6)                  6
+which stay is the longer?                                  pairs whales weight share  chance p, turned / clock  minutes added
+more companions clicking, as in the plan                     164     18   24.6   0.35   0.52   0.009   0.016        -1.2 (-2.0 to -0.4)
+  the same, no stay in step                                   73     12   13.2   0.42   0.56   0.085   0.582        -0.6 (-1.3 to +0.4)
+  the same, timing alike                                      28      8    4.4   0.53   0.50   0.859   0.793        +0.2 (-2.0 to +1.5)
+    2015-03-19 alone                                          21      3    2.9   0.38   0.51   0.337   0.402        -1.5 (-4.2 to +1.2)
+    the other dates                                            7      5    1.4   0.83   0.50   0.122   0.082        +1.4 (-1.1 to +3.8)
+  the same, only stays 5 to 15 min from one, either side      39     10    8.9   0.52   0.54   0.803   0.843        -0.3 (-1.8 to +0.8)
+one in step                                                  122     18   19.1   0.77   0.54   0.003   0.000        +1.3 (+0.6 to +2.7)
+one within 3 min, all stays beside silent companions          29     10    7.3   0.76   0.61   0.167   0.024        +0.8 (-1.3 to +2.9)
+one within 5 min, all stays beside silent companions          35     11    8.7   0.82   0.58   0.016   0.001        +1.0 (+0.4 to +3.5)
+one within 10 min, all stays beside silent companions          9      4    2.7   0.47   0.48   0.988   0.866        -0.5 (-4.4 to +2.9)
+5 to 15 min from one, it came up after the whale: 23 of 27 clicking, 3 of 23 silent
+
+LISTS FILLED IN with pressure on 10 tags: 175 stays, 132 with a clear cue
+its companions were                stays   nearest coming up of one   against own middle, min (quarters)   over 15 min
+all clicking                          58             16.0 min away             -0.3 (-0.9 to +0.8)                  2
+all silent, none in step              23              7.7 min away             -0.1 (-0.6 to +0.4)                  0
+all silent, one in step               38              2.1 min away              0.3 (-0.8 to +3.1)                  8
+which stay is the longer?                                  pairs whales weight share  chance p, turned / clock  minutes added
+more companions clicking, as in the plan                     199     18   28.1   0.40   0.53   0.038   0.187        -0.8 (-1.5 to +0.3)
+  the same, no stay in step                                   84     13   15.0   0.41   0.53   0.123   0.657        -0.4 (-0.9 to +0.5)
+  the same, timing alike                                      30      8    4.4   0.51   0.51   0.954   0.826        -0.0 (-2.0 to +2.7)
+    2015-03-19 alone                                          23      3    3.0   0.36   0.51   0.323   0.247        -1.5 (-8.1 to +5.1)
+    the other dates                                            7      5    1.4   0.83   0.50   0.129   0.041        +1.4 (-1.1 to +4.0)
+  the same, only stays 5 to 15 min from one, either side      38     11    8.9   0.50   0.52   0.825   0.928        -0.3 (-0.8 to +0.7)
+one in step                                                  150     16   21.2   0.61   0.49   0.119   0.089        +0.9 (-0.2 to +1.7)
+one within 3 min, all stays beside silent companions          40     11    9.3   0.71   0.53   0.050   0.034        +1.0 (+0.1 to +4.8)
+one within 5 min, all stays beside silent companions          40     10    9.1   0.66   0.52   0.192   0.103        +0.8 (-0.2 to +3.3)
+one within 10 min, all stays beside silent companions         15      6    4.2   0.39   0.43   0.871   0.880        -0.0 (-1.9 to +2.2)
+5 to 15 min from one, it came up after the whale: 23 of 27 clicking, 2 of 22 silent
+
+PRESSURE ALONE, whales with a companion that has it too: 58 stays, 42 with a clear cue
+its companions were                stays   nearest coming up of one   against own middle, min (quarters)   over 15 min
+all clicking                          19             19.9 min away             -0.1 (-0.5 to +0.1)                  0
+all silent, none in step               8              7.8 min away             -0.8 (-1.2 to +0.1)                  0
+all silent, one in step               12              2.1 min away              0.1 (-1.2 to +3.5)                  4
+which stay is the longer?                                  pairs whales weight share  chance p, turned / clock  minutes added
+more companions clicking, as in the plan                      43      6    7.4   0.57   0.53   0.762   0.308        +0.3 (-1.5 to +1.6)
+  the same, no stay in step                                   18      4    4.1   0.58   0.55   0.829   0.261        +0.2 (-2.5 to +2.7)
+  the same, timing alike                                       8      1    1.1   0.62   0.53   0.785   0.301        +2.6 (-15.0 to +15.0)
+    2015-03-19 alone                                           8      1    1.1   0.62   0.53   0.785   0.436        +2.6 (-15.0 to +6.3)
+  the same, only stays 5 to 15 min from one, either side       7      4    2.5   1.00   0.58   0.019   0.001        +0.8 (+0.1 to +6.0)
+one in step                                                   40      5    6.6   0.50   0.53   0.866   0.909        -0.3 (-1.4 to +2.0)
+one within 3 min, all stays beside silent companions           8      1    1.3   0.50   0.55   0.912   0.838        -3.5 (-15.0 to +15.0)
+one within 5 min, all stays beside silent companions          12      3    2.7   0.62   0.58   0.900   0.236        +3.8 (-1.4 to +15.0)
+one within 10 min, all stays beside silent companions          1      1    0.5   0.00   0.41   0.484   0.875        +6.2 (-15.0 to +15.0)
+5 to 15 min from one, it came up after the whale: 6 of 8 clicking, 0 of 7 silent
+
+Lists filled in: 15 stays over 15 min. In step by date: pm10_228 1, sw14_119 1, sw15_061 2, sw15_090 6, sw21_215 1
+  11 stays in step, by chance 5.3, p 0.001
+  7 occasions in step, by chance 4.7, p 0.306

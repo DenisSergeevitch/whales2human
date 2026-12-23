@@ -139,3 +139,12 @@ After [T-95](../../theories/failed/two-tags.md), count large simultaneous
 depth differences as a check on the separate deployments. This does
 not assign individual clicks. After scoring, only a comment and the
 formatting of per-date output changed in the primary script.
+
+## 2026-12-23 · Post hoc compass check
+
+After seeing both scores we learned that one of the ten tags, 119b,
+has a [sensor sign error](../../discoveries/compass-repair.md).
+Use both proposed sign repairs and omit that entire pair as a third
+check. Rebuild every affected angle, sample and fit with the original
+thresholds. Keep all original scores. These reuse all five dates.
+[Results](../../theories/failed/search-heading.md#does-the-compass-error-explain-the-loss).

@@ -1,0 +1,57 @@
+
+MAIN, slope within the date: 2 faster, 0 slower, 3 groups -> unresolved
+  DOM     27 dates  -0.373  p 0.08010  adjusted 0.08010  dates that agree 74%
+  MAR     13 dates  -0.501  p 0.00010  adjusted 0.00030  dates that agree 100%
+  SLU     12 dates  -0.331  p 0.00565  adjusted 0.01130  dates that agree 83%
+   DOM 95% interval over dates -0.793 to +0.046
+   MAR 95% interval over dates -0.621 to -0.380
+   SLU 95% interval over dates -0.538 to -0.123
+
+READING: unresolved
+
+rank correlation within the date: 2 faster, 0 slower, 3 groups -> unresolved
+  DOM     27 dates  -0.117  p 0.14684  adjusted 0.14684  dates that agree 70%
+  MAR     13 dates  -0.438  p 0.00035  adjusted 0.00105  dates that agree 100%
+  SLU     12 dates  -0.324  p 0.01040  adjusted 0.02080  dates that agree 83%
+
+without five-click codas: 1 faster, 0 slower, 2 groups -> unresolved
+  DOM      9 dates  -0.242  p 0.07375  adjusted 0.07375  dates that agree 89%
+  SLU     10 dates  -0.264  p 0.00445  adjusted 0.00890  dates that agree 90%
+   DOM 95% interval over dates -0.511 to +0.026
+   SLU 95% interval over dates -0.430 to -0.097
+
+without the last gap: 2 faster, 0 slower, 3 groups -> unresolved
+  DOM     27 dates  -0.386  p 0.14489  adjusted 0.14489  dates that agree 67%
+  MAR     13 dates  -0.474  p 0.00055  adjusted 0.00165  dates that agree 92%
+  SLU     12 dates  -0.297  p 0.02255  adjusted 0.04510  dates that agree 83%
+   DOM 95% interval over dates -0.914 to +0.142
+   MAR 95% interval over dates -0.622 to -0.325
+   SLU 95% interval over dates -0.533 to -0.061
+
+screen leaves 8627 of 8913 codas
+
+without codas that look like another one with a missed click: 2 faster, 0 slower, 3 groups -> unresolved
+  DOM     27 dates  -0.347  p 0.10109  adjusted 0.10109  dates that agree 70%
+  MAR     13 dates  -0.497  p 0.00035  adjusted 0.00105  dates that agree 100%
+  SLU     12 dates  -0.338  p 0.00735  adjusted 0.01470  dates that agree 83%
+   DOM 95% interval over dates -0.768 to +0.073
+   MAR 95% interval over dates -0.617 to -0.377
+   SLU 95% interval over dates -0.552 to -0.123
+
+from 2018 on: 3 faster, 0 slower, 3 groups -> general rule
+  DOM     19 dates  -0.466  p 0.02710  adjusted 0.02710  dates that agree 79%
+  MAR     13 dates  -0.501  p 0.00020  adjusted 0.00060  dates that agree 100%
+  SLU     11 dates  -0.288  p 0.01190  adjusted 0.02380  dates that agree 82%
+   DOM 95% interval over dates -0.876 to -0.056
+   MAR 95% interval over dates -0.621 to -0.380
+   SLU 95% interval over dates -0.494 to -0.082
+
+2018 files without a place counted as Dominica: 2 faster, 0 slower, 3 groups -> unresolved
+  DOM     30 dates  -0.367  p 0.06015  adjusted 0.06015  dates that agree 73%
+  MAR     13 dates  -0.501  p 0.00035  adjusted 0.00105  dates that agree 100%
+  SLU     12 dates  -0.331  p 0.00585  adjusted 0.01170  dates that agree 83%
+   DOM 95% interval over dates -0.749 to +0.014
+   MAR 95% interval over dates -0.621 to -0.380
+   SLU 95% interval over dates -0.538 to -0.123
+
+units weighted equally: 36 units, -0.342, below zero 28

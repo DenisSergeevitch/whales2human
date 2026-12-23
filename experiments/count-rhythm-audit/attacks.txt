@@ -1,0 +1,75 @@
+rows 22068
+as on the page: n 62, link +0.616, p2 0.0003, p1 0.0002
+inside clan and place: n 41, link +0.656, p2 0.0428, p1 0.0169
+
+(a) RECORDING
+min 5, given (4,): n 49; raw +0.630 p 0.0004; partial +0.533 p 0.0032; minus it +0.655 p 0.0007 (shared subtrahend adds a false link); 4~5 +0.47 4~6 +0.45
+min 5, given (7,): n 50; raw +0.682 p 0.0002; partial +0.503 p 0.0029; minus it +0.481 p 0.0026 (shared subtrahend adds a false link); 7~5 +0.66 7~6 +0.56
+min 5, given (4, 7): n 39; raw +0.718 p 0.0003; partial +0.419 p 0.0439; 4~5 +0.57 4~6 +0.65 7~5 +0.69 7~6 +0.61
+min 5, given (3,): n 30; raw +0.667 p 0.0024; partial +0.607 p 0.0053; minus it +0.632 p 0.0020 (shared subtrahend adds a false link); 3~5 +0.38 3~6 +0.40
+min 5, given (8,): n 35; raw +0.658 p 0.0101; partial +0.550 p 0.0422; minus it +0.645 p 0.0051 (shared subtrahend adds a false link); 8~5 +0.50 8~6 +0.48
+min 10, given (4,): n 38; raw +0.655 p 0.0005; partial +0.543 p 0.0067; minus it +0.619 p 0.0040 (shared subtrahend adds a false link); 4~5 +0.50 4~6 +0.49
+min 10, given (7,): n 40; raw +0.511 p 0.0144; partial +0.414 p 0.0276; minus it +0.538 p 0.0018 (shared subtrahend adds a false link); 7~5 +0.54 7~6 +0.34
+min 10, given (4, 7): n 23; raw +0.564 p 0.0346; partial +0.340 p 0.2093; 4~5 +0.55 4~6 +0.54 7~5 +0.57 7~6 +0.42
+min 10, given (3,): n 17; raw +0.703 p 0.0066; partial +0.699 p 0.0049; minus it +0.668 p 0.0061 (shared subtrahend adds a false link); 3~5 +0.32 3~6 +0.15
+min 10, given (8,): n 22; raw +0.817 p 0.0405; partial +0.731 p 0.0122; minus it +0.456 p 0.2205 (shared subtrahend adds a false link); 8~5 +0.71 8~6 +0.54
+other clan, same place and year: 172 ordered pairs from 45 encounters in 10 place-years, standardised product +0.130, p1 0.0438
+    ('CHL_N', 2000) [('FP', 0.16, 0.14), ('FP', -0.18, 0.11), ('FP', 0.12, 0.38), ('REG', -0.02, 0.19), ('REG', -0.03, 0.18), ('REG', 0.17, 0.04), ('SH', 0.27, -0.17), ('SH', -0.07, 0.15)]
+    ('ECU', 1991) [('RI', -0.22, -0.49), ('SI', -0.06, -0.05)]
+    ('GAL', 1985) [('PO', 0.02, 0.02), ('REG', 0.01, 0.1), ('REG', -0.02, 0.07), ('REG', -0.02, 0.07), ('REG', 0.01, -0.02), ('REG', 0.07, 0.03)]
+    ('GAL', 1987) [('PO', -0.05, -0.04), ('PO', -0.1, -0.05), ('PO', 0.01, 0.03), ('PO', 0.04, 0.01), ('REG', -0.04, 0.01), ('REG', -0.01, -0.03), ('REG', -0.03, 0.01), ('REG', 0.1, 0.01), ('REG', -0.04, -0.01), ('RI', -0.24, -0.2), ('SH', -0.05, 0.24)]
+    ('GAL', 1989) [('FP', -0.08, -0.41), ('PO', 0.07, 0.05), ('REG', 0.01, 0.03)]
+    ('GAL', 1991) [('FP', 0.76, 0.2), ('REG', -0.02, -0.03)]
+    ('GAL', 2013) [('FP', -0.07, 0.2), ('SH', 0.68, 0.13)]
+    ('GAL', 2014) [('FP', -1.02, -0.44), ('FP', -0.02, -0.17), ('SH', -0.58, -0.32)]
+    ('PNG', 2001) [('FP', -0.24, -0.27), ('REG', -0.05, -0.46)]
+    ('TON', 2003) [('FP', 0.06, 0.1), ('FP', -0.01, 0.07), ('FP', 0.13, 0.03), ('REG', -0.04, -0.11), ('RI', -0.58, -0.18), ('SH', -0.22, -0.26)]
+by date, 3+ of each count on both sides: 23 encounters; all codas +0.478 p 0.2952; same side of the cut +0.404, other side +0.370, median p across 0.536
+by date, 5+ of each count on both sides: 22 encounters; all codas +0.478 p 0.3035; same side of the cut +0.407, other side +0.368, median p across 0.590
+share of gaps that are whole 10 ms by year: {'1978': 0.0, '1985': 0.12, '1987': 0.1, '1989': 0.01, '1991': 0.04, '1992': 0.46, '1993': 0.34, '1995': 0.1, '1999': 0.07, '2000': 0.09, '2001': 0.0, '2003': 0.0, '2006': 0.1, '2007': 0.09, '2008': 0.1, '2010': 0.0, '2011': 0.0, '2012': 0.0, '2013': 0.0, '2014': 0.0, '2017': 0.0}
+without years of coarse gaps: n 58, link +0.621, p2 0.0001, p1 0.0001
+
+(b) DUPLICATES
+exact gap rows in more than one encounter: 149 Counter({3: 131, 4: 16, 5: 2})
+codas with a twin within 0 ms in every gap in another encounter: fives 4, sixes 0
+codas with a twin within 1 ms in every gap in another encounter: fives 117, sixes 0
+codas with a twin within 2 ms in every gap in another encounter: fives 667, sixes 2
+sixes that are a five of the same encounter plus one click, within 1 ms: 1 of 2618; fives of another encounter of the clan: mean share 0.0001 against 0.0004
+sixes that are a five of the same encounter plus one click, within 3 ms: 71 of 2618; fives of another encounter of the clan: mean share 0.0075 against 0.0271
+without those sixes (3 ms): n 62, link +0.599, p2 0.0003, p1 0.0002
+
+(c) WRONG COUNTS
+encounters where 5% of the fives is over a fifth of the sixes: [('REG', 2000, 2385, 69), ('REG', 2000, 642, 18), ('REG', 2001, 133, 18)]
+kept 5405 fives 1596 sixes; only codas whose earlier gaps lie within 0.7-1.5 of their median: n 33, link +0.415, p2 0.1771, p1 0.1003
+kept 5004 fives 1347 sixes; only codas whose earlier gaps lie within 0.8-1.25 of their median: n 27, link -0.116, p2 0.7051, p1 0.6769
+
+(d) PLACE NULL
+groups of at least 2: n 47, link +0.592, p2 over 100 seeds of 10,000: 0.0471 to 0.0607, mean 0.0540, at or under .05 in 5; p1 mean 0.0230
+groups of at least 3: n 41, link +0.656, p2 over 100 seeds of 10,000: 0.0374 to 0.0470, mean 0.0423, at or under .05 in 100; p1 mean 0.0169
+groups of at least 4: n 29, link +0.671, p2 over 100 seeds of 10,000: 0.0518 to 0.0647, mean 0.0589, at or under .05 in 0; p1 mean 0.0225
+groups of at least 5: n 25, link +0.696, p2 over 100 seeds of 10,000: 0.0386 to 0.0476, mean 0.0432, at or under .05 in 100; p1 mean 0.0201
+groups of 3+, 2,000,000 draws, small groups drawn from a full list of orders: p2 0.0421, p1 0.0168; group sizes [(('FP', 'CHL_N'), 4), (('FP', 'GAL'), 5), (('FP', 'TON'), 3), (('PO', 'GAL'), 6), (('REG', 'CHL_N'), 3), (('REG', 'GAL'), 14), (('RI', 'JPN_Ku'), 3), (('SH', 'GAL'), 3)]
+groups of at least 2, the two PALI encounters let in: n 49, link +0.590, p2 0.0469, p1 0.0205
+share of the cross-product by group: [(0.625, ('FP', 'GAL'), 5), (0.288, ('SH', 'GAL'), 3), (0.078, ('RI', 'JPN_Ku'), 3), (0.043, ('SH', 'JPN_Og'), 2), (0.034, ('FP', 'CHL_N'), 4), (0.012, ('PO', 'GAL'), 6), (0.004, ('REG', 'GAL'), 14), (-0.0, ('SI', 'GAL'), 2)]
+ranks inside clan and place, 3+: n 41, link +0.231, p2 0.3421, p1 0.1694
+ranks inside clan and place, 2+: n 47, link +0.228, p2 0.3488, p1 0.1731
+clan-place-year as the unit, inside clan: n 37, link +0.597, p2 0.0009, p1 0.0001
+same, inside clan and place, 2+: n 19, link +0.651, p2 0.1502, p1 0.0625
+encounters inside clan, place and year, 2+: n 34, link +0.378, p2 0.3737, p1 0.1926
+
+(e) FEW ENCOUNTERS
+without one year: 14 left out in turn, lowest link +0.478 (without 2007, 5 enc), highest p 0.0047; three lowest [(2007, 0.478, 0.0047), (2014, 0.534, 0.0023), (2003, 0.605, 0.0002)]
+   inside clan and place: p over .05 in 4 of 14 ; worst (0.35926407359264073, 0.470367562144986, 2014)
+   95% when whole ones are redrawn [0.18 0.82]
+without one place-year (stand-in for a vessel season): 23 left out in turn, lowest link +0.503 (without ('JPN_Ku', 2007), 3 enc), highest p 0.0023; three lowest [(('JPN_Ku', 2007), 0.503, 0.0018), (('GAL', 2014), 0.534, 0.0023), (('MID', 2013), 0.6, 0.0005)]
+   inside clan and place: p over .05 in 4 of 23 ; worst (0.35926407359264073, 0.470367562144986, ('GAL', 2014))
+   95% when whole ones are redrawn [0.24 0.8 ]
+without one place: 13 left out in turn, lowest link +0.503 (without JPN_Ku, 3 enc), highest p 0.0056; three lowest [('JPN_Ku', 0.503, 0.0018), ('GAL', 0.582, 0.0056), ('MID', 0.6, 0.0005)]
+   inside clan and place: p over .05 in 2 of 13 ; worst (0.32896710328967105, 0.4249566519726962, 'GAL')
+   95% when whole ones are redrawn [0.22 0.8 ]
+share of the cross-product: [('FP', 'GAL', 2014, 0.211), ('RI', 'JPN_Ku', 2007, 0.139), ('RI', 'JPN_Ku', 2007, 0.103), ('SH', 'GAL', 2014, 0.088), ('FP', 'GAL', 1991, 0.07), ('SH', 'MID', 2013, 0.066), ('RI', 'ECU', 1991, 0.052), ('RI', 'TON', 2003, 0.05)] top 5 0.61 top 10 0.86
+worst-case removal of 2: link +0.519, p 0.0023
+worst-case removal of 3: link +0.442, p 0.0077
+worst-case removal of 5: link +0.339, p 0.0450
+worst-case removal of 8: link +0.169, p 0.3145
+worst-case removal of 12: link -0.040, p 0.8215

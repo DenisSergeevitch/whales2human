@@ -1,0 +1,3 @@
+Pacific       clicks at the weekend, difference of medians -1.3%  p 0.1645  dates 206
+Mediterranean clicks at the weekend, difference of medians -1.2%  p 0.0372  dates 87
+Dominica      clicks at the weekend, difference of medians -2.5%  p 0.0760  dates 90

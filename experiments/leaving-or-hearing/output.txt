@@ -1,0 +1,69 @@
+$ leaving.py S06 retag.csv --plan
+38 dives on 9 tags, 5 dates: 14_119a 0, 14_119b 0, 15_061b 6, 15_078a 0, 15_078b 1, 15_078c 4, 15_090a 6, 15_090b 5, 15_091a 2, 15_091b 6, 16_133a 6, 16_133b 2
+greatest depth within the two minutes, median: down 165 m, up 164 m
+  a coda on the way down in 60% and on the way up in 60% of dives: 'tied to leaving' in 1%
+  a coda on the way down in 60% and on the way up in 30% of dives: 'tied to leaving' in 67%
+  a coda on the way down in 60% and on the way up in 20% of dives: 'tied to leaving' in 92%
+  a coda on the way down in 60% and on the way up in 10% of dives: 'tied to leaving' in 100%
+
+$ leaving.py S06 retag.csv
+38 dives: a coda in the first two minutes under water 15, in the last two 11; only first 9, only last 5, two-sided p 0.4240  -> no difference shown
+  by date, only first / only last / dives: sw15_061 2/0/6, sw15_078 0/0/5, sw15_090 4/2/11, sw15_091 3/1/8, sw16_133 0/2/8
+
+$ checks.py S06 retag.csv
+  as planned                 38 dives, down 15, up 11; only down 9, only up 5, p 0.4240
+  codas of the wearer        38 dives, down 12, up  6; only down 8, only up 2, p 0.1094
+  codas of others            38 dives, down 14, up 10; only down 8, only up 4, p 0.3877
+  windows of 60 s            38 dives, down  8, up 11; only down 5, only up 8, p 0.5811
+  windows of 180 s           38 dives, down 16, up 13; only down 10, only up 7, p 0.6291
+  line at 2 m                38 dives, down 15, up 11; only down 9, only up 5, p 0.4240
+  line at 10 m               37 dives, down 15, up 10; only down 9, only up 4, p 0.2668
+  without sw15_061           32 dives, down  9, up  7; only down 7, only up 5, p 0.7744
+  without sw15_078           33 dives, down 15, up 11; only down 9, only up 5, p 0.4240
+  without sw15_090           27 dives, down  9, up  7; only down 5, only up 3, p 0.7266
+  without sw15_091           30 dives, down 12, up 10; only down 6, only up 4, p 0.7539
+  without sw16_133           30 dives, down 15, up  9; only down 9, only up 3, p 0.1460
+  dates as units: mean difference +0.10, two-sided p 0.500 (lowest possible 0.062)
+
+$ recount.py S06 retag.csv
+38 dives, down 15, up 11, only down 9, only up 5
+
+$ after.py S06 retag.csv
+departures of one whale while the second tag stays 2 to 200 m under water for the whole two minutes
+  two minutes before: 3 cases, a coda on the second tag in 0, on the tag of the whale that leaves in 0
+  two minutes after: 12 cases, a coda on the second tag in 10, on the tag of the whale that leaves in 11
+the same tag, dives within the hours with listed codas: a coda in two minutes
+  last at the surface before leaving: 0 of 38
+  first under water: 15 of 38
+  last under water: 11 of 38
+  first at the surface after coming up: 5 of 38
+power at the share seen on the way down: 40% against 20% on the way up: 38%
+power at the share seen on the way down: 40% against 10% on the way up: 81%
+power at the share seen on the way down: 40% against 5% on the way up: 95%
+way down less way up: +11% of dives, rough 95% range -8% to +30%, dives taken as independent
+at the surface: only after coming up 5, only before leaving 0, two-sided p 0.0625
+
+$ deaf.py S06 retag.csv
+codas on the second tag that the first tag lists too, by the shallowest depth of the first during the coda
+  0 to 0.5 m: 12 of 258, 5%
+  0.5 to 1 m: 15 of 63, 24%
+  1 to 2 m: 7 of 16, 44%
+  2 to 5 m: 54 of 74, 73%
+  5 to 50 m: 381 of 426, 89%
+  50 to 200 m: 371 of 385, 96%
+  200 to 9999 m: 37 of 193, 19%
+by ordered pair, listed at the surface (under 0.5 m) and at 2 to 200 m
+  14_119a hears 14_119b: 0 of 0, 94 of 94
+  14_119b hears 14_119a: 0 of 0, 91 of 91
+  15_078a hears 15_078b: 0 of 0, 3 of 5
+  15_078a hears 15_078c: 0 of 17, 16 of 23
+  15_078b hears 15_078a: 0 of 74, 3 of 24
+  15_078b hears 15_078c: 0 of 6, 5 of 26
+  15_078c hears 15_078a: 0 of 89, 6 of 8
+  15_078c hears 15_078b: 0 of 0, 4 of 4
+  15_090a hears 15_090b: 1 of 39, 231 of 246
+  15_090b hears 15_090a: 11 of 12, 222 of 229
+  15_091a hears 15_091b: 0 of 0, 60 of 63
+  15_091b hears 15_091a: 0 of 21, 63 of 64
+  16_133a hears 16_133b: 0 of 0, 1 of 1
+  16_133b hears 16_133a: 0 of 0, 7 of 7

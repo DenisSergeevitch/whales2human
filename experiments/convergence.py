@@ -8,6 +8,7 @@ from dataclasses import dataclass
 from decimal import Decimal
 from itertools import accumulate, combinations, product
 from pathlib import Path
+from runpy import run_path
 
 import numpy as np
 from scipy.io import loadmat
@@ -54,8 +55,8 @@ class Call:
 
 def read(root):
     sensors, calls, labels = {}, defaultdict(list), defaultdict(list)
-    for entry in Path(__file__).with_name("inputs.sha256").read_text().splitlines():
-        digest, name = entry.split()
+    study_manifest = run_path(str(Path(__file__).with_name("check_inputs.py")))["study_manifest"]
+    for name, digest in study_manifest().items():
         if name.startswith("S06/"):
             sensors[Path(name).name[5:9]] = root / name
         elif name == "S01/sperm-whale-dialogues.csv":

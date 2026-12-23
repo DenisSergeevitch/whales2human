@@ -1,0 +1,55 @@
+Metadata: 1749 rows, 17 days, 9 years, 14 repertoire labels, 14 components
+  under five annotated clicks: 1613
+  invalid opening: 0
+Scored: 136 openings on 13 days, 7 years, 10 components
+Exact first-four ICI overlap with development archive: 0
+Forecasts clipped: original 6, new 0
+Expected absolute error in ms: last gap | early mean | source median | original shape | new intercept
+  day 2004-07-31: 78 codas/1 days; 50.5833 | 40.2628 | 51.9606 | 86.4679 | 73.8445
+  day 2004-08-01: 2 codas/1 days; 31.0000 | 39.7500 | 73.5000 | 15.5000 | 94.1262
+  day 2004-08-02: 4 codas/1 days; 58.6250 | 78.5000 | 94.1437 | 74.1250 | 126.0114
+  day 2005-07-19: 6 codas/1 days; 72.9167 | 99.2500 | 134.4417 | 148.0833 | 158.3335
+  day 2005-07-20: 5 codas/1 days; 85.4000 | 87.0000 | 20.5775 | 82.2000 | 86.8530
+  day 2005-07-22: 1 codas/1 days; 200.0000 | 121.5000 | 64.0375 | 236.0000 | 189.0143
+  day 2006-07-23: 15 codas/1 days; 68.6667 | 74.0000 | 61.8025 | 62.0000 | 107.8235
+  day 2013-07-15: 9 codas/1 days; 11.9459 | 14.0576 | 96.3586 | 15.3959 | 16.1860
+  day 2013-08-01: 3 codas/1 days; 40.5047 | 21.8399 | 96.1559 | 85.8307 | 59.4821
+  day 2014-07-27: 4 codas/1 days; 80.4952 | 73.9975 | 87.7522 | 90.7471 | 122.5395
+  day 2014-08-05: 1 codas/1 days; 67.4961 | 98.5008 | 170.5372 | 5.4867 | 194.1519
+  day 2017-08-04: 3 codas/1 days; 58.9419 | 57.2375 | 64.8006 | 62.3509 | 72.1094
+  day 2018-07-24: 5 codas/1 days; 32.6024 | 35.6032 | 83.9315 | 29.4973 | 28.2032
+  component 2004-07-31: 78 codas/1 days; 50.5833 | 40.2628 | 51.9606 | 86.4679 | 73.8445
+  component 2004-08-01: 6 codas/2 days; 44.8125 | 59.1250 | 83.8219 | 44.8125 | 110.0688
+  component 2005-07-19: 11 codas/2 days; 79.1583 | 93.1250 | 77.5096 | 115.1417 | 122.5932
+  component 2005-07-22: 1 codas/1 days; 200.0000 | 121.5000 | 64.0375 | 236.0000 | 189.0143
+  component 2006-07-23: 15 codas/1 days; 68.6667 | 74.0000 | 61.8025 | 62.0000 | 107.8235
+  component 2013-07-15: 9 codas/1 days; 11.9459 | 14.0576 | 96.3586 | 15.3959 | 16.1860
+  component 2013-08-01: 3 codas/1 days; 40.5047 | 21.8399 | 96.1559 | 85.8307 | 59.4821
+  component 2014-07-27: 5 codas/2 days; 73.9956 | 86.2492 | 129.1447 | 48.1169 | 158.3457
+  component 2017-08-04: 3 codas/1 days; 58.9419 | 57.2375 | 64.8006 | 62.3509 | 72.1094
+  component 2018-07-24: 5 codas/1 days; 32.6024 | 35.6032 | 83.9315 | 29.4973 | 28.2032
+  year 2004: 84 codas/3 days; 46.7361 | 52.8376 | 73.2014 | 58.6976 | 97.9940
+  year 2005: 12 codas/3 days; 119.4389 | 102.5833 | 73.0189 | 155.4278 | 144.7336
+  year 2006: 15 codas/1 days; 68.6667 | 74.0000 | 61.8025 | 62.0000 | 107.8235
+  year 2013: 12 codas/2 days; 26.2253 | 17.9487 | 96.2572 | 50.6133 | 37.8341
+  year 2014: 5 codas/2 days; 73.9956 | 86.2492 | 129.1447 | 48.1169 | 158.3457
+  year 2017: 3 codas/1 days; 58.9419 | 57.2375 | 64.8006 | 62.3509 | 72.1094
+  year 2018: 5 codas/1 days; 32.6024 | 35.6032 | 83.9315 | 29.4973 | 28.2032
+Equal-component mean: 66.1211 | 60.3000 | 80.9523 | 78.5614 | 93.7671
+Equal-day mean: 66.0906 | 64.7307 | 84.6154 | 76.4373 | 102.2060
+Equal-year mean: 60.9438 | 60.9228 | 83.1653 | 66.6720 | 92.4348
+New intercept vs last gap: gain -27.6459 ms (-41.81%), paired component interval [-46.6672, -10.7677] ms; 2 wins, 0 ties, 8 losses
+New intercept vs early mean: gain -33.4671 ms (-55.50%), paired component interval [-48.9571, -18.3520] ms; 1 wins, 0 ties, 9 losses
+New intercept vs source median: gain -12.8147 ms (-15.83%), paired component interval [-47.6263, +21.6032] ms; 3 wins, 0 ties, 7 losses
+New intercept vs original shape: gain -15.2057 ms (-19.36%), paired component interval [-44.0408, +9.9028] ms; 4 wins, 0 ties, 6 losses
+2004-2008 component mean (5 blocks): 88.6442 | 77.6026 | 67.8264 | 108.8844 | 120.6689
+2013-2018 component mean (5 blocks): 43.5981 | 42.9975 | 94.0783 | 48.2383 | 66.8653
+Omit largest component 2004-07-31 (9 blocks): 67.8476 | 62.5264 | 84.1736 | 77.6829 | 95.9807
+New intercept verdict: failed intercept forecast against source-only median
+Unchanged Watkins rule: equal-year weighting vs original timing comparators
+  Gain over last gap: -5.7281 ms (-9.40%), paired year interval [-20.1512, +8.2595] ms
+  Gain over early mean: -5.7492 ms (-9.44%), paired year interval [-26.9455, +13.9361] ms
+  2004-2008 equal-year (3 blocks): 78.2806 | 76.4736 | 69.3409 | 92.0418 | 116.8504
+  2013-2018 equal-year (4 blocks): 47.9413 | 49.2596 | 93.5335 | 47.6446 | 74.1231
+  Omit largest year 2004 (6 blocks): 63.3118 | 62.2703 | 84.8259 | 68.0010 | 91.5082
+Unchanged Watkins rule verdict: failed historical-shape transfer; at least one simple timing comparator does better

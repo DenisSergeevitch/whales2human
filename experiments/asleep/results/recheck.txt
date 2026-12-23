@@ -1,0 +1,16 @@
+sw090a, sw090b: both tags ran from 1450 to 37571 s on the clock of sw090a; the edge rule keeps rests that start from 2650 to 36371 s
+   sw090a starts and ends: [(100, 364), (13494, 14624), (15104, 16091), (16542, 17506), (18086, 19213), (19728, 20537)]
+   sw090b starts and ends: [(13503, 14607), (15102, 15986), (16549, 17508), (18086, 19212), (19722, 20518)]
+   5 common rests: time under differs by 20 s, other matchings 132 s, as small in 0.033 of 120; correlation of time under +0.97, as high in 0.025; back at the surface, second minus first [15, -74, 21, 3, -4] s
+sw100a, sw100b: both tags ran from 2751 to 21049 s on the clock of sw100a; the edge rule keeps rests that start from 3951 to 19849 s
+   sw100a starts and ends: [(4065, 5241), (5741, 6523), (13440, 14899), (15487, 16601), (17188, 18354), (19070, 20172)]
+   sw100b starts and ends: [(13434, 14906), (15499, 16669), (17180, 18311), (19075, 20159), (20790, 20981)]
+   4 common rests: time under differs by 40 s, other matchings 138 s, as small in 0.250 of 24; correlation of time under +0.95, as high in 0.250; back at the surface, second minus first [19, 64, -34, -22] s
+named in plan-2.md, correlation of time under inside the pairs, nine rests: +0.96, as high in 0.0080 of 2880 matchings
+clock of 10 April -3600 s: rests of 100a in the shared time 6, nearest start of 100b [5769, 4093, 140, -12, 2, -1880] s, within 30 s 2
+clock of 10 April    +0 s: rests of 100a in the shared time 6, nearest start of 100b [9369, 7693, -6, 12, -8, 5] s, within 30 s 4
+clock of 10 April +3600 s: rests of 100a in the shared time 4, nearest start of 100b [3594, 1547, -154, 29] s, within 30 s 1
+sw100a: listed codas inside each rest [0, 0, 0, 0, 0, 0] | listed codas from 9494 to 10283 | first after each rest [9494, 9494, None, None, None, None]
+sw100b: listed codas inside each rest [0, 0, 0, 0, 0] | listed codas from 2848 to 21865 | first after each rest [21089, 21089, 21089, 21089, 21089]
+sw090a: listed codas inside each rest [0, 0, 0, 0, 0, 0] | listed codas from 607 to 33734 | first after each rest [607, 14648, 21344, 21344, 21344, 21344]
+sw090b: listed codas inside each rest [0, 0, 0, 0, 0] | listed codas from 4723 to 33734 | first after each rest [14640, 21344, 21344, 21344, 21344]

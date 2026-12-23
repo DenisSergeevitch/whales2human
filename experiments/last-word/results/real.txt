@@ -1,0 +1,10 @@
+exchanges 94, dates 14, median calls 17
+opener    last call         exchanges  83  dates  9  -8.7 points (-23.4 points to +6.0 points)  p 0.2432  dates above zero 5, t interval over dates -24.0 points to +6.6 points
+opener    1 before the last exchanges  83  dates  9  -3.7 points (-19.9 points to +12.5 points)  p 0.6554  dates above zero 5, t interval over dates -20.8 points to +13.3 points
+opener    2 before the last exchanges  77  dates  8  -3.1 points (-20.0 points to +13.7 points)  p 0.7298  dates above zero 4, t interval over dates -25.2 points to +18.9 points
+switch    last call         exchanges  83  dates  9  -0.2 points (-11.2 points to +10.9 points)  p 0.9722  dates above zero 3, t interval over dates -20.8 points to +20.4 points
+switch    1 before the last exchanges  81  dates  9  -2.9 points (-14.1 points to +8.2 points)  p 0.6255  dates above zero 2, t interval over dates -18.0 points to +12.1 points
+switch    2 before the last exchanges  75  dates  8  +7.3 points (-2.9 points to +17.5 points)  p 0.1694  dates above zero 4, t interval over dates -4.4 points to +19.0 points
+slowness  last call         exchanges  68  dates  6  +0.1% (-3.1% to +3.4%)  p 0.9637  dates above zero 4, t interval over dates -1.5% to +1.8%
+slowness  1 before the last exchanges  70  dates  7  +2.5% (-4.6% to +10.2%)  p 0.6843  dates above zero 4, t interval over dates -4.9% to +10.5%
+slowness  2 before the last exchanges  67  dates  7  -0.9% (-5.4% to +3.9%)  p 0.7669  dates above zero 3, t interval over dates -8.3% to +7.2%

@@ -1,0 +1,56 @@
+$ first_click_cue.py clall.txt --plan
+  38 joint starts on 9 dates, 13 of them beside clicks on both lists
+  sw14_119 1, sw15_061 3, sw15_078 4, sw15_090 4, sw15_091 4, sw18_140 5, sw21_215 1, sw02_254 10, sw19_241 6
+
+$ first_click_cue.py clall.txt
+  all               at 2 m/s: already gone in 14 of 38 (37%, dates resampled at least 21%)  -> it may be
+  all               at 3 m/s: already gone in 12 of 38 (32%, dates resampled at least 17%)
+  on both lists     at 2 m/s: already gone in 9 of 13 (69%, dates resampled at least 43%)
+  on both lists     at 3 m/s: already gone in 8 of 13 (62%, dates resampled at least 38%)
+  on one list only  at 2 m/s: already gone in 5 of 25 (20%, dates resampled at least 12%)
+  on one list only  at 3 m/s: already gone in 4 of 25 (16%, dates resampled at least 6%)
+  one whale's day moved by 20 to 90 min: 19 joint starts instead of 38 (as many in 0 of 199), already gone in 18% (as often in 9 of 199)
+  second whale's depth at its first click: median 216 m; delay: median 172 s
+  the 24 that could have heard it first left at the earliest within 1 min 5, 1 to 3 min 7, later 12
+
+$ checks.py clall.txt, then 600, then 300 strangers
+silence of 300 s, companions
+  joint starts                  38, by luck  18.6, as many in 0.001
+  left before the first click   14, by luck   3.4, as many in 0.001
+  could have left after it      24, by luck  15.2, as many in 0.036
+    within 1 min                 5, by luck   2.2, as many in 0.088
+    1 to 3 min                   7, by luck   4.4, as many in 0.168
+    later                       12, by luck   8.5, as many in 0.167
+  could have left after it, without one date: p 14_119 0.035, 15_061 0.042, 15_078 0.025, 15_090 0.023, 15_091 0.046, 18_140 0.066, 21_215 0.028, 02_254 0.406, 19_241 0.043
+silence of 600 s, companions
+  joint starts                  31, by luck  12.9, as many in 0.002
+  left before the first click   14, by luck   3.2, as many in 0.001
+  could have left after it      17, by luck   9.6, as many in 0.026
+    within 1 min                 5, by luck   1.6, as many in 0.031
+    1 to 3 min                   5, by luck   3.0, as many in 0.180
+    later                        7, by luck   5.0, as many in 0.249
+  could have left after it, without one date: p 14_119 0.012, 15_061 0.025, 15_078 0.020, 15_090 0.012, 15_091 0.030, 18_140 0.031, 21_215 0.031, 02_254 0.357, 19_241 0.080
+silence of 300 s, whales 5 to 54 km apart
+  joint starts                   3, by luck   5.6, as many in 0.921
+  left before the first click    0, by luck   0.4, as many in 1.000
+  could have left after it       3, by luck   5.2, as many in 0.909
+    within 1 min                 1, by luck   1.3, as many in 0.731
+    1 to 3 min                   2, by luck   1.9, as many in 0.594
+    later                        0, by luck   2.0, as many in 1.000
+
+$ recount.py clall.txt
+38 joint starts, second whale already gone in 14
+
+$ review.py clall.txt
+38 joint starts, second whale gone before the first click of the pair in 14
+  a tag without a clock lists clicks on that date: sw15_061, sw15_061a (17618)
+  a tag without a clock lists clicks on that date: sw15_061, sw15_061a (17618)
+  a third tag lists clicks before the latest departure: sw15_078, pair c/d
+  a third tag lists clicks before the latest departure: sw15_078, pair c/d
+  a tag without a clock lists clicks on that date: sw15_090, sw15_090c (20387)
+  a tag without a clock lists clicks on that date: sw15_090, sw15_090c (20387)
+  a tag without a clock lists clicks on that date: sw15_090, sw15_090c (20387)
+  a tag without a clock lists clicks on that date: sw15_090, sw15_090c (20387)
+  a third tag lists clicks before the latest departure: sw02_254, pair a/b
+  a third tag clicked before in 3, not to be checked in 6, no earlier click on any tag of the date in 5 of 14
+sw19_241: 6 joint starts, 4 after the first sonar run. Without those: 13 of 34 gone before the first click

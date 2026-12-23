@@ -1,0 +1,32 @@
+rebuilt: matched 111, aligned 92, disjoint 51
+(l) recount of (k) with wearer rows (<= 2 ms on every interval, any coda on another tag of the same date)
+  Test 2 candidates 475; with a match on another tag 164 (partners external only 3, wearer only 157, both 4); with a match within 0.1 s of the pair's median clock offset 159
+  Test 2 taken (8 s spacing over all candidates) 245; with a match 80
+  matched rows 219 of 694 on the eight tags all have an external match: True
+  median clock offset per tag pair over all cross-tag matches (s, n): {'078a-078c': (2466.84, 9), '078b-078c': (1242.61, 4), '090a-090b': (1449.71, 179), '091a-091b': (2000.2, 88), '100a-100b': (10076.25, 2), '119a-119b': (1870.16, 75)}
+  closest-partner deviation from that median: <= 0.01 s 68, <= 0.05 s 125, <= 0.1 s 159, > 0.1 s 5; largest within 0.1 s: 0.090 s
+  matches off the median offset (row, tag, intervals, deviation s): [(2228, '090a', 4, 3836.6), (2696, '091a', 4, 4.6), (2788, '091b', 4, 14887.5), (2812, '091b', 4, 22228.5), (2820, '091b', 4, 22355.8)]
+  example: row 2315 (090b, wearer False) vs row 2030 (090a, wearer True): same pattern True, largest interval difference 0.073 ms, time on 090b minus time on 090a -1449.805 s
+(m) (d) rerun
+  original (d): exclude only matches to external codas
+   counts {'all': 694, 'excluded': 226, 'taken': 240, 'scored': 237, 'abstain': 3}
+   per date (n, cue rate, matched control) {'2014119': (21, 0.429, 0.385), '2015078': (17, 0.294, 0.296), '2015090': (133, 0.421, 0.373), '2015091': (66, 0.394, 0.302)}
+   equal-date 0.3844 vs 0.3392, gain +0.0452; per-date gains {'2014119': 0.04344, '2015078': -0.00176, '2015090': 0.04757, '2015091': 0.09149}
+  of the 237 codas scored in (d), 75 match a wearer row on another tag
+   of them on 2015-03-31: 36 of 133 scored there
+  corrected pool: 311 candidates after removing all codas with a match
+  corrected (d): also exclude matches to wearer rows
+   counts {'all': 694, 'excluded': 383, 'taken': 175, 'scored': 171, 'abstain': 4}
+   per date (n, cue rate, matched control) {'2014119': (12, 0.417, 0.369), '2015078': (17, 0.294, 0.307), '2015090': (102, 0.431, 0.379), '2015091': (40, 0.375, 0.282)}
+   equal-date 0.3793 vs 0.3341, gain +0.0452; per-date gains {'2014119': 0.04738, '2015078': -0.01248, '2015090': 0.05254, '2015091': 0.09318}
+  sensitivity: exclude only matches within 0.1 s of the pair's median offset
+   counts {'all': 694, 'excluded': 378, 'taken': 177, 'scored': 173, 'abstain': 4}
+   per date (n, cue rate, matched control) {'2014119': (12, 0.417, 0.369), '2015078': (17, 0.294, 0.307), '2015090': (103, 0.437, 0.378), '2015091': (41, 0.39, 0.29)}
+   equal-date 0.3845 vs 0.3359, gain +0.0485; per-date gains {'2014119': 0.04738, '2015078': -0.01248, '2015090': 0.0588, '2015091': 0.10047}
+(n) descriptive only
+  the 164 Test 2 candidates that do match a coda on another tag (same scoring)
+   counts {'all': 164, 'taken': 95, 'scored': 94, 'abstain': 1}
+   per date (n, cue rate, matched control) {'2014119': (12, 0.417, 0.372), '2015078': (3, 0.0, 0.276), '2015090': (46, 0.543, 0.365), '2015091': (33, 0.394, 0.338)}
+   equal-date 0.3385 vs 0.3375, gain +0.0010; per-date gains {'2014119': 0.04503, '2015078': -0.27555, '2015090': 0.17816, '2015091': 0.05637}
+  2015-03-31: corrected (d) 0.431 vs 0.379, gain +0.0525 (n 102); quoted from check (c) of joint_quiet_posthoc.py, not recomputed here: at the joint cues 0.488 vs 0.406, +0.082 (80 tag-cues)
+  equal-date gain: original (d) +0.0452, corrected (d) +0.0452

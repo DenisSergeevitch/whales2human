@@ -1,0 +1,14 @@
+Rule for "coda", fixed before any picture was drawn or seen. Judge 2, 22 Dec 2026.
+Known to the judge beforehand: the claim under test (18%, 8 to 25%), that faint codas are said to be missed more often,
+and that two dates differed in false finds. Not known: any verdict of judge 1 (column `judged` dropped on loading), report, key.
+Each item shows a bracket in time. Question: do clicks of ONE whale fill this bracket as a coda?
+ 1. At least 4 clicks (3 are not enough) standing clear of the background as narrow broadband lines, seen in envelope AND spectrogram.
+ 2. The first and last lie at the bracket edges (within about 60 ms). A coda that sits elsewhere, or only partly inside, does not count.
+ 3. Alike: neighbours differ by under about 8 dB, level runs smoothly, similar colour in the spectrogram.
+ 4. A pattern with an end: gaps 0.04 to 0.8 s, evenly spaced or a clear grouping, and the same source does not carry on
+    at the same pace before and after (that is a click train).
+ 5. Not picked out of a crowd: if many other clicks of the same level lie inside the bracket so that almost any rhythm could be
+    chosen, answer n.
+ 6. Not an echo: if a louder set with the same gaps comes just before it, answer n.
+Answers: y = coda, p = probably a coda (one of 1-5 is weak), n = not a coda.
+Main reading: y+p = coda. Strict reading: y only. Both are reported.

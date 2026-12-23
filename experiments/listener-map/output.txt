@@ -1,0 +1,349 @@
+$ listener_map.py --plan: see plan-output.txt
+
+$ listener_map.py   (planned score)
+listener rows and events: {'leaves the surface': (5393, 65), 'turns up from depth': (15308, 82), 'next minute: deeper': (19294, '')}
+leaves the surface
+   clicking now                events beyond forecast  -1.9  z -1.04  p 0.309  threefold rise found in 80% -> could answer
+   began to click, 1 min       events beyond forecast  -2.2  z -1.58  p 0.094  threefold rise found in 24% -> blind
+   began to click, 5 min       events beyond forecast  -7.3  z -3.53  p 0.001  threefold rise found in 50% -> blind
+   stopped clicking, 1 min     events beyond forecast  +0.7  z +0.75  p 0.428  threefold rise found in 37% -> blind
+   stopped clicking, 5 min     events beyond forecast  +2.4  z +1.26  p 0.213  threefold rise found in 56% -> blind
+   a pause in the clicks       events beyond forecast  -0.7  z -0.75  p 0.458  threefold rise found in 80% -> could answer
+   clicks faster than before   events beyond forecast  -3.5  z -1.76  p 0.079  threefold rise found in 69% -> blind
+   its own coda, 1 min         events beyond forecast  -1.7  z -0.98  p 0.265  threefold rise found in 25% -> blind
+   another whale's coda, 1 min events beyond forecast  -2.7  z -1.30  p 0.172  threefold rise found in 54% -> blind
+turns up from depth
+   clicking now                events beyond forecast  -3.4  z -1.74  p 0.072  threefold rise found in 97% -> could answer
+   began to click, 1 min       events beyond forecast  +0.3  z +0.35  p 0.750  threefold rise found in 48% -> blind
+   began to click, 5 min       events beyond forecast  +0.7  z +0.35  p 0.718  threefold rise found in 92% -> could answer
+   stopped clicking, 1 min     events beyond forecast  -0.1  z -0.11  p 0.935  threefold rise found in 49% -> blind
+   stopped clicking, 5 min     events beyond forecast  +2.0  z +1.15  p 0.246  threefold rise found in 85% -> could answer
+   a pause in the clicks       events beyond forecast  +1.7  z +1.08  p 0.298  threefold rise found in 70% -> blind
+   clicks faster than before   events beyond forecast  +0.6  z +0.27  p 0.780  threefold rise found in 82% -> could answer
+   its own coda, 1 min         events beyond forecast  +1.4  z +2.04  p 0.037  threefold rise found in 64% -> blind
+   another whale's coda, 1 min events beyond forecast  +1.1  z +1.97  p 0.048  threefold rise found in 78% -> blind
+next minute: deeper
+   clicking now                  -0.9 m (  -2.9 to   +1.1)  z -0.91  p 0.361  10 m either way excluded
+   began to click, 1 min         -2.7 m (  -9.8 to   +4.5)  z -0.73  p 0.480  10 m either way excluded
+   began to click, 5 min         -2.2 m (  -5.9 to   +1.6)  z -1.14  p 0.252  10 m either way excluded
+   stopped clicking, 1 min       +1.0 m (  -4.7 to   +6.7)  z +0.34  p 0.735  10 m either way excluded
+   stopped clicking, 5 min       -2.4 m (  -6.3 to   +1.5)  z -1.20  p 0.219  10 m either way excluded
+   a pause in the clicks         -0.1 m (  -2.1 to   +2.0)  z -0.06  p 0.955  10 m either way excluded
+   clicks faster than before     -3.4 m (  -6.8 to   -0.1)  z -2.01  p 0.041  10 m either way excluded
+   its own coda, 1 min           -2.0 m ( -10.0 to   +5.9)  z -0.50  p 0.627  open
+   another whale's coda, 1 min   -1.1 m (  -8.4 to   +6.2)  z -0.30  p 0.772  10 m either way excluded
+next minute: moves more
+   clicking now                  +1.1 m (  -0.4 to   +2.7)  z +1.41  p 0.150  10 m either way excluded
+   began to click, 1 min         -3.0 m (  -8.2 to   +2.1)  z -1.16  p 0.255  10 m either way excluded
+   began to click, 5 min         -1.1 m (  -3.9 to   +1.8)  z -0.73  p 0.465  10 m either way excluded
+   stopped clicking, 1 min       +2.6 m (  -1.6 to   +6.8)  z +1.22  p 0.216  10 m either way excluded
+   stopped clicking, 5 min       +0.9 m (  -1.6 to   +3.4)  z +0.72  p 0.467  10 m either way excluded
+   a pause in the clicks         -0.7 m (  -2.3 to   +1.0)  z -0.79  p 0.462  10 m either way excluded
+   clicks faster than before     +0.9 m (  -1.6 to   +3.4)  z +0.70  p 0.495  10 m either way excluded
+   its own coda, 1 min           -1.7 m (  -7.5 to   +4.2)  z -0.55  p 0.598  10 m either way excluded
+   another whale's coda, 1 min   -4.4 m (  -9.4 to   +0.7)  z -1.70  p 0.094  10 m either way excluded
+next minute: towards the caller's depth
+   clicking now                  -1.0 m (  -3.9 to   +2.0)  z -0.63  p 0.530  10 m either way excluded
+   began to click, 1 min         -0.7 m (  -7.6 to   +6.2)  z -0.20  p 0.848  10 m either way excluded
+   began to click, 5 min         -0.9 m (  -4.3 to   +2.5)  z -0.51  p 0.621  10 m either way excluded
+   stopped clicking, 1 min       +1.4 m (  -4.2 to   +6.9)  z +0.48  p 0.625  10 m either way excluded
+   stopped clicking, 5 min       +4.7 m (  +0.7 to   +8.6)  z +2.29  p 0.019  10 m either way excluded
+   a pause in the clicks         +2.6 m (  +0.4 to   +4.7)  z +2.37  p 0.018  10 m either way excluded
+   clicks faster than before     +0.6 m (  -2.6 to   +3.7)  z +0.36  p 0.729  10 m either way excluded
+   its own coda, 1 min           -9.6 m ( -26.3 to   +7.0)  z -1.13  p 0.264  open
+   another whale's coda, 1 min   +5.2 m ( -13.4 to  +23.8)  z +0.55  p 0.573  open
+largest of 45: began to click, 5 min / leaves the surface, |z| 3.53, needed 3.45, p of the whole map 0.0390 -> something is heard
+
+$ checks.py   (after the score)
+as planned                                               left 3 times, forecast 16.4, 14 rests of a pair   z -3.34   p 0.001
+slides of 10 to 60 min                                   left 3 times, forecast 16.4, 14 rests of a pair   z -3.16   p 0.002
+slides of 20 to 60 min                                   left 3 times, forecast 16.4, 14 rests of a pair   z -3.12   p 0.001
+slides of 5 to 20 min                                    left 3 times, forecast 16.4, 14 rests of a pair   z -3.27   p 0.005
+nothing of the companion's movement taken out            left 3 times, forecast 16.4, 14 rests of a pair   z -2.87   p 0.002
+also taken out: minutes since the companion went under   left 3 times, forecast 16.4, 14 rests of a pair   z -2.95   p 0.002
+no sound: companion went under 2 to 7 min ago            left 6 times, forecast 19.1, 23 rests of a pair   z -2.17   p 0.027
+without sw14_119                                         left 3 times, forecast 16.0, 11 rests of a pair   z -3.31   p 0.002
+without sw15_061                                         left 3 times, forecast  2.4, 12 rests of a pair   z -1.65   p 0.111
+without sw15_078                                         left 2 times, forecast 16.1, 13 rests of a pair   z -3.15   p 0.002
+without sw15_090                                         left 3 times, forecast 16.0, 12 rests of a pair   z -2.85   p 0.002
+without sw15_091                                         left 1 times, forecast 15.2, 11 rests of a pair   z -3.04   p 0.001
+without sw16_133                                         left 3 times, forecast 16.2, 11 rests of a pair   z -3.96   p 0.001
+only sw14_119                                            left 0 times, forecast  0.4, 3 rests of a pair   z -1.17   p 0.248
+only sw15_061                                            left 0 times, forecast 14.0, 2 rests of a pair   z -2.48   p 0.041
+only sw15_078                                            left 1 times, forecast  0.3, 1 rests of a pair   z +0.63   p 0.472
+only sw15_090                                            left 0 times, forecast  0.3, 2 rests of a pair   z -4.61   p 0.007
+only sw15_091                                            left 2 times, forecast  1.2, 3 rests of a pair   z -1.10   p 0.242
+only sw16_133                                            left 0 times, forecast  0.2, 3 rests of a pair   z -0.69   p 0.167
+whole map: a fresh slid sea reaches |z| 3.53 somewhere in 0.040
+
+$ own_forecasts.py   (after the score)
+leaves the surface - bits per event against a constant rate, held-out dates (dates better), largest forecast sum of one rest or dive
+   planned: Gulf forecast, new level, depth and speed   +1.053  (5 of 6)   21.8
+   Gulf forecast, new level                             +0.941  (5 of 6)   17.0
+   Gulf forecast, new level and slope                   -0.336  (5 of 6)   38.6
+   Dominica only: time in the state and earlier ones    +0.587  (4 of 6)   10.9
+   Dominica only: a constant rate                       +0.000  (0 of 6)   3.1
+turns up from depth - bits per event against a constant rate, held-out dates (dates better), largest forecast sum of one rest or dive
+   planned: Gulf forecast, new level, depth and speed   +2.742  (6 of 6)   6.2
+   Gulf forecast, new level                             +2.590  (6 of 6)   8.7
+   Gulf forecast, new level and slope                   +2.574  (6 of 6)   9.3
+   Dominica only: time in the state and earlier ones    +1.290  (5 of 6)   7.1
+   Dominica only: a constant rate                       +0.000  (0 of 6)   1.5
+
+$ trimmed.py   (after the score)
+as planned: largest began to click, 5 min / leaves the surface, |z| 3.53, needed 3.45, p of the whole map 0.0390
+   cell: z, p; share of threefold rises found; dates needed for a twofold / a threefold rise
+   leaves the surface clicking now                -1.04 0.309    80%    48 /  12
+   leaves the surface began to click, 1 min       -1.58 0.094    24%   384 /  96
+   leaves the surface began to click, 5 min       -3.53 0.001    52%    48 /  24
+   leaves the surface stopped clicking, 1 min     +0.75 0.428    37%    96 /  24
+   leaves the surface stopped clicking, 5 min     +1.26 0.213    58%    48 /  12
+   leaves the surface a pause in the clicks       -0.75 0.458    82%    24 /   6
+   leaves the surface clicks faster than before   -1.76 0.079    71%    48 /  12
+   leaves the surface its own coda, 1 min         -0.98 0.265    24%    96 /  48
+   leaves the surface another whale's coda, 1 min -1.30 0.172    50%    48 /  24
+   turns up from dept clicking now                -1.74 0.072    98%    12 /   6
+   turns up from dept began to click, 1 min       +0.35 0.750    47%    96 /  24
+   turns up from dept began to click, 5 min       +0.35 0.718    90%    24 /   6
+   turns up from dept stopped clicking, 1 min     -0.11 0.935    46%    96 /  24
+   turns up from dept stopped clicking, 5 min     +1.15 0.246    86%    24 /   6
+   turns up from dept a pause in the clicks       +1.08 0.298    69%    48 /  12
+   turns up from dept clicks faster than before   +0.27 0.780    84%    24 /   6
+   turns up from dept its own coda, 1 min         +2.04 0.037    63%    48 /  12
+   turns up from dept another whale's coda, 1 min +1.97 0.048    80%    24 /  12
+
+WITHOUT rests and dives that the own forecast cannot describe: sw15_061b leaves the surface: 1 of 6, forecast 22, happened 0; sw15_091a leaves the surface: 1 of 8, forecast 14, happened 1; sw15_091a turns up from depth: 1 of 9, forecast 6, happened 1
+trimmed: largest a pause in the clicks / next minute: towards the caller's depth, |z| 2.37, needed 3.45, p of the whole map 0.5330
+   cell: z, p; share of threefold rises found; dates needed for a twofold / a threefold rise
+   leaves the surface clicking now                -0.05 0.961    80%    48 /  12
+   leaves the surface began to click, 1 min       -1.41 0.119    18%   384 /  96
+   leaves the surface began to click, 5 min       -1.92 0.057    37%    96 /  24
+   leaves the surface stopped clicking, 1 min     +0.48 0.688    26%   192 /  48
+   leaves the surface stopped clicking, 5 min     +1.29 0.200    40%    48 /  24
+   leaves the surface a pause in the clicks       -0.98 0.320    60%    48 /  12
+   leaves the surface clicks faster than before   -1.04 0.287    50%    96 /  24
+   leaves the surface its own coda, 1 min         -1.33 0.147    23%   192 /  48
+   leaves the surface another whale's coda, 1 min -1.94 0.065    41%    96 /  24
+   turns up from dept clicking now                -2.01 0.045    98%    12 /   6
+   turns up from dept began to click, 1 min       +0.32 0.777    44%    96 /  24
+   turns up from dept began to click, 5 min       +0.19 0.836    85%    24 /   6
+   turns up from dept stopped clicking, 1 min     -0.08 0.960    42%    96 /  24
+   turns up from dept stopped clicking, 5 min     +1.32 0.179    84%    24 /   6
+   turns up from dept a pause in the clicks       +1.14 0.268    64%    48 /  12
+   turns up from dept clicks faster than before   +0.14 0.891    78%    24 /  12
+   turns up from dept its own coda, 1 min         +1.98 0.036    56%    48 /  12
+   turns up from dept another whale's coda, 1 min +1.91 0.052    76%    24 /  12
+
+10 m bounds, widest edge of the 95% interval when any one date is left out
+   next minute: deeper: clicking now 4 m, began to click, 1 min 14 m, began to click, 5 min 7 m, stopped clicking, 1 min 11 m, stopped clicking, 5 min 8 m, a pause in the clicks 4 m, clicks faster than before 8 m, its own coda, 1 min 15 m, another whale's coda, 1 min 26 m
+   next minute: moves more: clicking now 4 m, began to click, 1 min 10 m, began to click, 5 min 7 m, stopped clicking, 1 min 9 m, stopped clicking, 5 min 6 m, a pause in the clicks 3 m, clicks faster than before 4 m, its own coda, 1 min 15 m, another whale's coda, 1 min 17 m
+   next minute: towards the caller's depth: clicking now 7 m, began to click, 1 min 10 m, began to click, 5 min 6 m, stopped clicking, 1 min 11 m, stopped clicking, 5 min 11 m, a pause in the clicks 6 m, clicks faster than before 6 m, its own coda, 1 min 36 m, another whale's coda, 1 min 37 m
+
+$ recount.py
+codas read 2622
+deeper: clicking -2.5 m (z -1.4, 95% within 6); began 1 +0.8 m (z +0.2, 95% within 8); began 5 +0.6 m (z +0.3, 95% within 5); stopped 1 +2.0 m (z +0.6, 95% within 9); stopped 5 -1.6 m (z -0.7, 95% within 6); pause +1.0 m (z +0.8, 95% within 3); faster -4.7 m (z -2.3, 95% within 9); own coda +3.4 m (z +1.2, 95% within 9); other coda +4.0 m (z +1.5, 95% within 9)
+moves more: clicking +0.6 m (z +0.4, 95% within 4); began 1 -1.4 m (z -0.5, 95% within 7); began 5 -0.9 m (z -0.6, 95% within 4); stopped 1 +2.3 m (z +0.9, 95% within 7); stopped 5 +2.9 m (z +1.8, 95% within 6); pause -0.3 m (z -0.3, 95% within 2); faster -0.6 m (z -0.4, 95% within 3); own coda -1.9 m (z -0.9, 95% within 6); other coda -3.9 m (z -2.0, 95% within 8)
+towards the caller: clicking +3.2 m (z +1.5, 95% within 7); began 1 -0.2 m (z -0.0, 95% within 8); began 5 +0.0 m (z +0.0, 95% within 5); stopped 1 -1.6 m (z -0.4, 95% within 9); stopped 5 +0.8 m (z +0.3, 95% within 6); pause +0.7 m (z +0.5, 95% within 3); faster +0.2 m (z +0.1, 95% within 4); own coda -10.5 m (z -1.3, 95% within 27); other coda -3.8 m (z -0.5, 95% within 18)
+largest |z| of 27: 2.32, needed 3.11, p 0.384
+
+=== Correction after the score: the last depth held through the 11 s gap of sw15_091a, and a fit with safe steps ===
+
+$ gap.py listener_map S06 clall.txt retag.csv
+listener rows and events: {'leaves the surface': (5393, 65), 'turns up from depth': (15313, 82), 'next minute: deeper': (19331, '')}
+leaves the surface
+   clicking now                events beyond forecast  -1.2  z -0.79  p 0.434  threefold rise found in 80% -> could answer
+   began to click, 1 min       events beyond forecast  -2.3  z -1.71  p 0.079  threefold rise found in 24% -> blind
+   began to click, 5 min       events beyond forecast  -6.9  z -3.55  p 0.001  threefold rise found in 50% -> blind
+   stopped clicking, 1 min     events beyond forecast  +0.7  z +0.75  p 0.441  threefold rise found in 37% -> blind
+   stopped clicking, 5 min     events beyond forecast  +1.9  z +1.25  p 0.207  threefold rise found in 56% -> blind
+   a pause in the clicks       events beyond forecast  -0.7  z -0.73  p 0.472  threefold rise found in 80% -> could answer
+   clicks faster than before   events beyond forecast  -3.4  z -1.77  p 0.073  threefold rise found in 69% -> blind
+   its own coda, 1 min         events beyond forecast  -2.6  z -1.37  p 0.130  threefold rise found in 25% -> blind
+   another whale's coda, 1 min events beyond forecast  -4.1  z -1.81  p 0.073  threefold rise found in 54% -> blind
+turns up from depth
+   clicking now                events beyond forecast  -4.0  z -2.08  p 0.031  threefold rise found in 97% -> could answer
+   began to click, 1 min       events beyond forecast  +0.4  z +0.37  p 0.731  threefold rise found in 48% -> blind
+   began to click, 5 min       events beyond forecast  +0.3  z +0.11  p 0.907  threefold rise found in 92% -> could answer
+   stopped clicking, 1 min     events beyond forecast  +0.0  z +0.01  p 0.997  threefold rise found in 49% -> blind
+   stopped clicking, 5 min     events beyond forecast  +2.3  z +1.38  p 0.152  threefold rise found in 85% -> could answer
+   a pause in the clicks       events beyond forecast  +1.6  z +1.07  p 0.298  threefold rise found in 70% -> blind
+   clicks faster than before   events beyond forecast  +0.2  z +0.06  p 0.957  threefold rise found in 82% -> could answer
+   its own coda, 1 min         events beyond forecast  +1.4  z +1.96  p 0.048  threefold rise found in 64% -> blind
+   another whale's coda, 1 min events beyond forecast  +1.0  z +1.80  p 0.065  threefold rise found in 78% -> blind
+next minute: deeper
+   clicking now                  -0.9 m (  -2.9 to   +1.1)  z -0.89  p 0.366  10 m either way excluded
+   began to click, 1 min         -2.6 m (  -9.7 to   +4.6)  z -0.71  p 0.499  10 m either way excluded
+   began to click, 5 min         -2.2 m (  -5.9 to   +1.6)  z -1.14  p 0.255  10 m either way excluded
+   stopped clicking, 1 min       +1.0 m (  -4.7 to   +6.7)  z +0.35  p 0.730  10 m either way excluded
+   stopped clicking, 5 min       -2.4 m (  -6.3 to   +1.5)  z -1.19  p 0.224  10 m either way excluded
+   a pause in the clicks         -0.1 m (  -2.1 to   +2.0)  z -0.06  p 0.953  10 m either way excluded
+   clicks faster than before     -3.4 m (  -6.8 to   -0.1)  z -2.02  p 0.041  10 m either way excluded
+   its own coda, 1 min           -2.0 m ( -10.0 to   +6.0)  z -0.50  p 0.628  open
+   another whale's coda, 1 min   -1.1 m (  -8.5 to   +6.2)  z -0.30  p 0.783  10 m either way excluded
+next minute: moves more
+   clicking now                  +1.1 m (  -0.5 to   +2.6)  z +1.37  p 0.160  10 m either way excluded
+   began to click, 1 min         -3.0 m (  -8.2 to   +2.1)  z -1.16  p 0.253  10 m either way excluded
+   began to click, 5 min         -1.1 m (  -3.9 to   +1.7)  z -0.75  p 0.452  10 m either way excluded
+   stopped clicking, 1 min       +2.6 m (  -1.6 to   +6.8)  z +1.22  p 0.219  10 m either way excluded
+   stopped clicking, 5 min       +0.9 m (  -1.6 to   +3.4)  z +0.71  p 0.469  10 m either way excluded
+   a pause in the clicks         -0.7 m (  -2.3 to   +1.0)  z -0.79  p 0.459  10 m either way excluded
+   clicks faster than before     +0.9 m (  -1.6 to   +3.4)  z +0.67  p 0.509  10 m either way excluded
+   its own coda, 1 min           -1.7 m (  -7.6 to   +4.3)  z -0.56  p 0.584  10 m either way excluded
+   another whale's coda, 1 min   -4.4 m (  -9.5 to   +0.7)  z -1.68  p 0.095  10 m either way excluded
+next minute: towards the caller's depth
+   clicking now                  -1.0 m (  -4.0 to   +2.0)  z -0.67  p 0.502  10 m either way excluded
+   began to click, 1 min         -0.7 m (  -7.7 to   +6.2)  z -0.21  p 0.846  10 m either way excluded
+   began to click, 5 min         -1.0 m (  -4.4 to   +2.4)  z -0.57  p 0.575  10 m either way excluded
+   stopped clicking, 1 min       +1.3 m (  -4.2 to   +6.9)  z +0.47  p 0.638  10 m either way excluded
+   stopped clicking, 5 min       +4.6 m (  +0.6 to   +8.6)  z +2.28  p 0.020  10 m either way excluded
+   a pause in the clicks         +2.6 m (  +0.4 to   +4.7)  z +2.36  p 0.019  10 m either way excluded
+   clicks faster than before     +0.5 m (  -2.6 to   +3.6)  z +0.33  p 0.757  10 m either way excluded
+   its own coda, 1 min           -9.8 m ( -26.6 to   +6.9)  z -1.15  p 0.248  open
+   another whale's coda, 1 min   +4.6 m ( -14.5 to  +23.6)  z +0.47  p 0.625  open
+largest of 45: began to click, 5 min / leaves the surface, |z| 3.55, needed 3.42, p of the whole map 0.0360 -> something is heard
+
+$ gap.py checks S06 clall.txt retag.csv
+as planned                                               left 3 times, forecast 15.8, 14 rests of a pair   z -3.30   p 0.001
+slides of 10 to 60 min                                   left 3 times, forecast 15.8, 14 rests of a pair   z -3.18   p 0.001
+slides of 20 to 60 min                                   left 3 times, forecast 15.8, 14 rests of a pair   z -3.16   p 0.003
+slides of 5 to 20 min                                    left 3 times, forecast 15.8, 14 rests of a pair   z -3.25   p 0.002
+nothing of the companion's movement taken out            left 3 times, forecast 15.8, 14 rests of a pair   z -3.39   p 0.001
+also taken out: minutes since the companion went under   left 3 times, forecast 15.8, 14 rests of a pair   z -2.81   p 0.004
+no sound: companion went under 2 to 7 min ago            left 6 times, forecast 18.8, 23 rests of a pair   z -2.13   p 0.034
+without sw14_119                                         left 3 times, forecast 15.3, 11 rests of a pair   z -3.23   p 0.001
+without sw15_061                                         left 3 times, forecast  2.7, 12 rests of a pair   z -1.50   p 0.131
+without sw15_078                                         left 2 times, forecast 15.4, 13 rests of a pair   z -3.11   p 0.003
+without sw15_090                                         left 3 times, forecast 15.3, 12 rests of a pair   z -2.73   p 0.004
+without sw15_091                                         left 1 times, forecast 14.8, 11 rests of a pair   z -3.15   p 0.001
+without sw16_133                                         left 3 times, forecast 15.5, 11 rests of a pair   z -4.09   p 0.001
+only sw14_119                                            left 0 times, forecast  0.5, 3 rests of a pair   z -1.23   p 0.226
+only sw15_061                                            left 0 times, forecast 13.1, 2 rests of a pair   z -2.67   p 0.036
+only sw15_078                                            left 1 times, forecast  0.4, 1 rests of a pair   z +0.64   p 0.467
+only sw15_090                                            left 0 times, forecast  0.5, 2 rests of a pair   z -4.68   p 0.006
+only sw15_091                                            left 2 times, forecast  1.0, 3 rests of a pair   z -1.09   p 0.272
+only sw16_133                                            left 0 times, forecast  0.3, 3 rests of a pair   z -0.65   p 0.196
+whole map: a fresh slid sea reaches |z| 3.53 somewhere in 0.035
+
+$ gap.py own_forecasts S06 clall.txt retag.csv
+leaves the surface - bits per event against a constant rate, held-out dates (dates better), largest forecast sum of one rest or dive
+   planned: Gulf forecast, new level, depth and speed   +1.420  (5 of 6)   20.9
+   Gulf forecast, new level                             +1.370  (6 of 6)   3.6
+   Gulf forecast, new level and slope                   +1.394  (5 of 6)   3.9
+   Dominica only: time in the state and earlier ones    +0.906  (5 of 6)   5.0
+   Dominica only: a constant rate                       +0.000  (0 of 6)   3.1
+turns up from depth - bits per event against a constant rate, held-out dates (dates better), largest forecast sum of one rest or dive
+   planned: Gulf forecast, new level, depth and speed   +2.745  (6 of 6)   5.8
+   Gulf forecast, new level                             +2.717  (6 of 6)   3.2
+   Gulf forecast, new level and slope                   +2.715  (6 of 6)   3.3
+   Dominica only: time in the state and earlier ones    +1.324  (5 of 6)   4.4
+   Dominica only: a constant rate                       +0.000  (0 of 6)   1.5
+
+$ gap.py trimmed S06 clall.txt retag.csv
+as planned: largest began to click, 5 min / leaves the surface, |z| 3.55, needed 3.42, p of the whole map 0.0360
+   cell: z, p; share of threefold rises found; dates needed for a twofold / a threefold rise
+   leaves the surface clicking now                -0.79 0.434    94%    24 /   6
+   leaves the surface began to click, 1 min       -1.71 0.079    25%   192 /  96
+   leaves the surface began to click, 5 min       -3.55 0.001    58%    48 /  12
+   leaves the surface stopped clicking, 1 min     +0.75 0.441    44%    96 /  24
+   leaves the surface stopped clicking, 5 min     +1.25 0.207    70%    48 /  12
+   leaves the surface a pause in the clicks       -0.73 0.472    76%    24 /  12
+   leaves the surface clicks faster than before   -1.77 0.073    70%    48 /  12
+   leaves the surface its own coda, 1 min         -1.37 0.130    37%    96 /  24
+   leaves the surface another whale's coda, 1 min -1.81 0.073    60%    48 /  12
+   turns up from dept clicking now                -2.08 0.031    98%    12 /   6
+   turns up from dept began to click, 1 min       +0.37 0.731    44%    96 /  24
+   turns up from dept began to click, 5 min       +0.11 0.907    88%    24 /   6
+   turns up from dept stopped clicking, 1 min     +0.01 0.997    44%    96 /  24
+   turns up from dept stopped clicking, 5 min     +1.38 0.152    88%    24 /   6
+   turns up from dept a pause in the clicks       +1.07 0.298    64%    48 /  12
+   turns up from dept clicks faster than before   +0.06 0.957    82%    24 /  12
+   turns up from dept its own coda, 1 min         +1.96 0.048    55%    48 /  24
+   turns up from dept another whale's coda, 1 min +1.80 0.065    80%    24 /  12
+
+WITHOUT rests and dives that the own forecast cannot describe: sw15_061b leaves the surface: 1 of 6, forecast 21, happened 0; sw14_119b turns up from depth: 1 of 8, forecast 6, happened 1
+trimmed: largest a pause in the clicks / next minute: towards the caller's depth, |z| 2.36, needed 3.44, p of the whole map 0.5510
+   cell: z, p; share of threefold rises found; dates needed for a twofold / a threefold rise
+   leaves the surface clicking now                +0.18 0.839    92%    24 /   6
+   leaves the surface began to click, 1 min       -1.44 0.119    20%   384 /  96
+   leaves the surface began to click, 5 min       -1.89 0.065    47%    96 /  24
+   leaves the surface stopped clicking, 1 min     +0.49 0.679    30%   192 /  48
+   leaves the surface stopped clicking, 5 min     +1.33 0.186    55%    48 /  12
+   leaves the surface a pause in the clicks       -0.93 0.338    67%    48 /  12
+   leaves the surface clicks faster than before   -1.02 0.297    62%    48 /  12
+   leaves the surface its own coda, 1 min         -1.45 0.124    34%    96 /  24
+   leaves the surface another whale's coda, 1 min -2.12 0.049    58%    48 /  12
+   turns up from dept clicking now                -1.98 0.042    99%    12 /   6
+   turns up from dept began to click, 1 min       +0.43 0.696    45%    96 /  24
+   turns up from dept began to click, 5 min       +0.16 0.872    84%    24 /   6
+   turns up from dept stopped clicking, 1 min     -0.05 0.976    46%    96 /  24
+   turns up from dept stopped clicking, 5 min     +2.02 0.040    86%    24 /   6
+   turns up from dept a pause in the clicks       +1.08 0.301    68%    48 /  12
+   turns up from dept clicks faster than before   +0.02 0.982    76%    24 /  12
+   turns up from dept its own coda, 1 min         +1.80 0.062    54%    48 /  24
+   turns up from dept another whale's coda, 1 min +1.59 0.095    76%    24 /  12
+
+10 m bounds, widest edge of the 95% interval when any one date is left out
+   next minute: deeper: clicking now 4 m, began to click, 1 min 14 m, began to click, 5 min 7 m, stopped clicking, 1 min 11 m, stopped clicking, 5 min 8 m, a pause in the clicks 4 m, clicks faster than before 8 m, its own coda, 1 min 15 m, another whale's coda, 1 min 26 m
+   next minute: moves more: clicking now 4 m, began to click, 1 min 10 m, began to click, 5 min 7 m, stopped clicking, 1 min 9 m, stopped clicking, 5 min 6 m, a pause in the clicks 3 m, clicks faster than before 4 m, its own coda, 1 min 16 m, another whale's coda, 1 min 17 m
+   next minute: towards the caller's depth: clicking now 7 m, began to click, 1 min 10 m, began to click, 5 min 6 m, stopped clicking, 1 min 11 m, stopped clicking, 5 min 11 m, a pause in the clicks 6 m, clicks faster than before 6 m, its own coda, 1 min 37 m, another whale's coda, 1 min 37 m
+
+$ gap.py listener_map S06 clall.txt retag.csv --plan
+listener rows and events: {'leaves the surface': (5393, 65), 'turns up from depth': (15313, 82), 'next minute: deeper': (19331, '')}
+largest |z| of 45 cells by chance, 95%: 3.42; on 999 fresh slid seas the map gives a false alarm in 6.0%, a single cell in 5.1%
+share of made-up effects found: by the cell alone / by the whole map
+leaves the surface | threefold, a third, twofold
+   clicking now                 96% / 66%    13% /  4%    48% / 16%
+   began to click, 1 min        26% /  9%     2% /  4%    14% /  6%
+   began to click, 5 min        57% / 26%    14% /  4%    20% /  6%
+   stopped clicking, 1 min      44% / 16%     2% /  3%    19% /  7%
+   stopped clicking, 5 min      70% / 25%     5% /  3%    21% /  8%
+   a pause in the clicks        70% / 44%     2% /  4%    35% / 12%
+   clicks faster than before    68% / 38%     6% /  4%    32% / 10%
+   its own coda, 1 min          38% / 17%     1% /  4%    16% /  8%
+   another whale's coda, 1 min  62% / 34%     4% /  4%    30% /  9%
+turns up from depth | threefold, a third, twofold
+   clicking now                 98% / 88%    45% /  8%    72% / 34%
+   began to click, 1 min        48% / 20%     0% /  4%    23% / 10%
+   began to click, 5 min        92% / 61%    20% /  5%    48% / 20%
+   stopped clicking, 1 min      42% / 23%     1% /  4%    22% / 12%
+   stopped clicking, 5 min      88% / 58%    12% /  4%    45% / 24%
+   a pause in the clicks        66% / 42%     0% /  4%    36% / 17%
+   clicks faster than before    78% / 50%    11% /  5%    38% / 12%
+   its own coda, 1 min          53% / 28%     1% /  4%    24% / 11%
+   another whale's coda, 1 min  76% / 43%     4% /  4%    38% / 18%
+next minute: deeper | 10 m, 5 m, 2 m
+   clicking now                100% /100%   100% / 90%    46% /  9%
+   began to click, 1 min        81% / 38%    32% /  7%     8% /  4%
+   began to click, 5 min       100% / 96%    71% / 28%    20% /  6%
+   stopped clicking, 1 min      94% / 50%    38% / 10%    10% /  6%
+   stopped clicking, 5 min     100% / 96%    76% / 22%    16% /  6%
+   a pause in the clicks       100% /100%    98% / 81%    41% /  8%
+   clicks faster than before   100% / 96%    76% / 22%    16% /  6%
+   its own coda, 1 min          98% / 76%    59% / 14%    14% /  4%
+   another whale's coda, 1 min 100% / 90%    66% / 17%    12% /  4%
+next minute: moves more | 10 m, 5 m, 2 m
+   clicking now                100% /100%   100% /100%    68% / 23%
+   began to click, 1 min       100% / 81%    60% / 18%    18% /  4%
+   began to click, 5 min       100% /100%    96% / 56%    26% /  6%
+   stopped clicking, 1 min      99% / 87%    62% / 17%    15% /  4%
+   stopped clicking, 5 min     100% /100%    95% / 70%    40% /  8%
+   a pause in the clicks       100% /100%   100% / 97%    55% / 10%
+   clicks faster than before   100% /100%    96% / 64%    26% /  5%
+   its own coda, 1 min         100% / 98%    76% / 37%    24% /  6%
+   another whale's coda, 1 min 100% /100%    90% / 49%    28% /  7%
+next minute: towards the caller's depth | 10 m, 5 m, 2 m
+   clicking now                100% /100%    90% / 36%    24% /  8%
+   began to click, 1 min        88% / 42%    38% /  6%    11% /  4%
+   began to click, 5 min       100% / 98%    76% / 34%    24% /  6%
+   stopped clicking, 1 min      92% / 45%    38% /  6%     7% /  5%
+   stopped clicking, 5 min     100% / 88%    62% / 14%    12% /  6%
+   a pause in the clicks       100% /100%    98% / 72%    38% / 12%
+   clicks faster than before   100% /100%    84% / 32%    21% /  6%
+   its own coda, 1 min          34% /  5%    10% /  4%     3% /  4%
+   another whale's coda, 1 min  48% / 10%    16% /  4%     5% /  4%
+control: each whale's own sounds against its own next move, own sounds left out of the forecast
+   leaves the surface: another whale's coda, 1 min z -3.1; its own coda, 1 min z -3.0; began to click, 5 min z +1.1
+   turns up from depth: stopped clicking, 5 min z +9.0; clicking now z -4.9; stopped clicking, 1 min z +3.8
+   next minute: deeper: stopped clicking, 1 min z -5.2 (-13 m); stopped clicking, 5 min z -4.7 (-8 m); clicking now z +2.6 (+4 m)
+   next minute: moves more: stopped clicking, 1 min z +5.6 (+10 m); stopped clicking, 5 min z +5.2 (+5 m); a pause in the clicks z +3.9 (+3 m)
+   largest |z| 9.0, needed 3.65, p 0.0010

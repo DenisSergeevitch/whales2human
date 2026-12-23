@@ -176,6 +176,11 @@ wearers and a measured separation. Freeze the forecast at the coda's last
 click, as here. Test the pitch-change lead only where both labelling methods
 agree, and require that the pre-t0 movement already be in the baseline.
 
+The [same-call check in #467](pitch-labels.md) revisited this lead on
+the existing recordings. Both readings increased pitch error on the
+172 common calls. On the 155 calls with agreement, error rose by
+9.88 deg². The test on new pairs remains open.
+
 ## Changes after the plan
 
 - One sensor file (133b) is sampled at 12.5 Hz. Sample indexes use each

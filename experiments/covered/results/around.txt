@@ -1,0 +1,95 @@
+sw078a hears sw078b, LEFT OUT of the test, clock from written times, offset 4883.0 s, calls of the second wearer
+  below 400 m  listed   0/  9, inside the annotated span of the first tag   0, nearest listed call: 7881 to 8630 s, median 7897, within 300 s for 0
+sw078a hears sw078b, LEFT OUT of the test, clock from written times, offset 4883.0 s, all calls
+  below 400 m  listed   0/  9, inside the annotated span of the first tag   0, nearest listed call: 7881 to 8630 s, median 7897, within 300 s for 0
+sw078a hears sw078c, clock from shared calls, offset 2466.8 s, calls of the second wearer
+  2 to 200 m   listed   3/  3, inside the annotated span of the first tag   3, nearest listed call: 0 to 0 s, median 0, within 300 s for 3
+  below 400 m  listed   0/ 14, inside the annotated span of the first tag   0, nearest listed call: 14200 to 14317 s, median 14223, within 300 s for 0
+sw078a hears sw078c, clock from shared calls, offset 2466.8 s, all calls
+  2 to 200 m   listed  16/ 23, inside the annotated span of the first tag  23, nearest listed call: 0 to 6 s, median 0, within 300 s for 23
+  below 400 m  listed   0/ 18, inside the annotated span of the first tag   0, nearest listed call: 14200 to 14317 s, median 14235, within 300 s for 0
+sw078b hears sw078a, LEFT OUT of the test, clock from written times, offset -4883.0 s, calls of the second wearer
+  2 to 200 m   listed   0/  4, inside the annotated span of the first tag   4, nearest listed call: 2618 to 2633 s, median 2626, within 300 s for 0
+sw078b hears sw078a, LEFT OUT of the test, clock from written times, offset -4883.0 s, all calls
+  2 to 200 m   listed   0/  4, inside the annotated span of the first tag   4, nearest listed call: 2618 to 2633 s, median 2626, within 300 s for 0
+sw078b hears sw078c, LEFT OUT of the test, clock from written times, offset 1183.0 s, calls of the second wearer
+  2 to 200 m   listed   0/  3, inside the annotated span of the first tag   0, nearest listed call: 31 to 35 s, median 33, within 300 s for 3
+sw078b hears sw078c, LEFT OUT of the test, clock from written times, offset 1183.0 s, all calls
+  2 to 200 m   listed   0/ 19, inside the annotated span of the first tag   9, nearest listed call: 12 to 120 s, median 36, within 300 s for 19
+sw078c hears sw078a, clock from shared calls, offset -2466.8 s, calls of the second wearer
+sw078c hears sw078a, clock from shared calls, offset -2466.8 s, all calls
+  2 to 200 m   listed   6/  8, inside the annotated span of the first tag   8, nearest listed call: 0 to 1 s, median 0, within 300 s for 8
+sw078c hears sw078b, LEFT OUT of the test, clock from written times, offset -1183.0 s, calls of the second wearer
+  below 400 m  listed   0/  9, inside the annotated span of the first tag   9, nearest listed call: 9169 to 9918 s, median 9901, within 300 s for 0
+sw078c hears sw078b, LEFT OUT of the test, clock from written times, offset -1183.0 s, all calls
+  below 400 m  listed   0/  9, inside the annotated span of the first tag   9, nearest listed call: 9169 to 9918 s, median 9901, within 300 s for 0
+sw090a hears sw090b, clock from shared calls, offset 1449.7 s, calls of the second wearer
+  2 to 200 m   listed  26/ 26, inside the annotated span of the first tag  26, nearest listed call: 0 to 0 s, median 0, within 300 s for 26
+  200 to 400 m listed   1/  1, inside the annotated span of the first tag   1, nearest listed call: 0 to 0 s, median 0, within 300 s for 1
+sw090a hears sw090b, clock from shared calls, offset 1449.7 s, all calls
+  2 to 200 m   listed 231/246, inside the annotated span of the first tag 246, nearest listed call: 0 to 396 s, median 0, within 300 s for 245
+  200 to 400 m listed   7/  7, inside the annotated span of the first tag   6, nearest listed call: 0 to 0 s, median 0, within 300 s for 7
+sw090b hears sw090a, clock from shared calls, offset -1449.7 s, calls of the second wearer
+  2 to 200 m   listed  78/ 82, inside the annotated span of the first tag  82, nearest listed call: 0 to 0 s, median 0, within 300 s for 82
+  200 to 400 m listed   5/  5, inside the annotated span of the first tag   5, nearest listed call: 0 to 0 s, median 0, within 300 s for 5
+  below 400 m  listed   0/  1, inside the annotated span of the first tag   0, nearest listed call: 2380 to 2380 s, median 2380, within 300 s for 0
+sw090b hears sw090a, clock from shared calls, offset -1449.7 s, all calls
+  2 to 200 m   listed 222/229, inside the annotated span of the first tag 229, nearest listed call: 0 to 0 s, median 0, within 300 s for 229
+  200 to 400 m listed   7/  7, inside the annotated span of the first tag   7, nearest listed call: 0 to 0 s, median 0, within 300 s for 7
+  below 400 m  listed   0/  1, inside the annotated span of the first tag   0, nearest listed call: 2380 to 2380 s, median 2380, within 300 s for 0
+sw091a hears sw091b, clock from shared calls, offset 2000.2 s, calls of the second wearer
+  2 to 200 m   listed  35/ 37, inside the annotated span of the first tag  37, nearest listed call: 0 to 0 s, median 0, within 300 s for 37
+  200 to 400 m listed   1/  5, inside the annotated span of the first tag   1, nearest listed call: 0 to 14905 s, median 14893, within 300 s for 1
+  below 400 m  listed   0/  7, inside the annotated span of the first tag   0, nearest listed call: 14910 to 14941 s, median 14925, within 300 s for 0
+sw091a hears sw091b, clock from shared calls, offset 2000.2 s, all calls
+  2 to 200 m   listed  61/ 64, inside the annotated span of the first tag  63, nearest listed call: 0 to 0 s, median 0, within 300 s for 64
+  200 to 400 m listed   6/ 12, inside the annotated span of the first tag   6, nearest listed call: 0 to 14905 s, median 7444, within 300 s for 6
+  below 400 m  listed   0/ 34, inside the annotated span of the first tag   0, nearest listed call: 14906 to 15072 s, median 14968, within 300 s for 0
+sw091b hears sw091a, clock from shared calls, offset -2000.2 s, calls of the second wearer
+  2 to 200 m   listed  33/ 33, inside the annotated span of the first tag  33, nearest listed call: 0 to 0 s, median 0, within 300 s for 33
+  200 to 400 m listed   3/  3, inside the annotated span of the first tag   3, nearest listed call: 0 to 0 s, median 0, within 300 s for 3
+sw091b hears sw091a, clock from shared calls, offset -2000.2 s, all calls
+  2 to 200 m   listed  63/ 64, inside the annotated span of the first tag  64, nearest listed call: 0 to 0 s, median 0, within 300 s for 64
+  200 to 400 m listed   6/  6, inside the annotated span of the first tag   6, nearest listed call: 0 to 0 s, median 0, within 300 s for 6
+sw100a hears sw100b, LEFT OUT of the test, clock from written times, offset 2751.0 s, calls of the second wearer
+  below 400 m  listed   0/ 18, inside the annotated span of the first tag   0, nearest listed call: 6507 to 6607 s, median 6569, within 300 s for 0
+sw100a hears sw100b, LEFT OUT of the test, clock from written times, offset 2751.0 s, all calls
+  below 400 m  listed   0/ 52, inside the annotated span of the first tag   0, nearest listed call: 6485 to 6646 s, median 6570, within 300 s for 0
+sw100b hears sw100a, LEFT OUT of the test, clock from written times, offset -2751.0 s, calls of the second wearer
+  2 to 200 m   listed   0/ 10, inside the annotated span of the first tag  10, nearest listed call: 3254 to 3290 s, median 3272, within 300 s for 0
+  200 to 400 m listed   0/  2, inside the annotated span of the first tag   2, nearest listed call: 3111 to 3119 s, median 3115, within 300 s for 0
+  below 400 m  listed   0/ 13, inside the annotated span of the first tag  13, nearest listed call: 2532 to 2598 s, median 2558, within 300 s for 0
+sw100b hears sw100a, LEFT OUT of the test, clock from written times, offset -2751.0 s, all calls
+  2 to 200 m   listed   0/ 19, inside the annotated span of the first tag  19, nearest listed call: 3250 to 3290 s, median 3270, within 300 s for 0
+  200 to 400 m listed   0/  8, inside the annotated span of the first tag   8, nearest listed call: 3111 to 3140 s, median 3130, within 300 s for 0
+  below 400 m  listed   0/ 20, inside the annotated span of the first tag  20, nearest listed call: 2500 to 2598 s, median 2545, within 300 s for 0
+sw106a hears sw106b, LEFT OUT of the test, clock from written times, offset 12898.0 s, calls of the second wearer
+sw106a hears sw106b, LEFT OUT of the test, clock from written times, offset 12898.0 s, all calls
+sw106b hears sw106a, LEFT OUT of the test, clock from written times, offset -12898.0 s, calls of the second wearer
+  2 to 200 m   listed   0/  1, inside the annotated span of the first tag   0, nearest listed call: 23444 to 23444 s, median 23444, within 300 s for 0
+  200 to 400 m listed   0/ 16, inside the annotated span of the first tag   0, nearest listed call: 8924 to 9231 s, median 8976, within 300 s for 0
+  below 400 m  listed   0/ 11, inside the annotated span of the first tag   0, nearest listed call: 8435 to 8920 s, median 8475, within 300 s for 0
+sw106b hears sw106a, LEFT OUT of the test, clock from written times, offset -12898.0 s, all calls
+  2 to 200 m   listed   0/  1, inside the annotated span of the first tag   0, nearest listed call: 23444 to 23444 s, median 23444, within 300 s for 0
+  200 to 400 m listed   0/ 36, inside the annotated span of the first tag   0, nearest listed call: 8924 to 9231 s, median 9038, within 300 s for 0
+  below 400 m  listed   0/ 25, inside the annotated span of the first tag   0, nearest listed call: 8435 to 8920 s, median 8475, within 300 s for 0
+sw114a hears sw114b, LEFT OUT of the test, clock from written times, offset 4286.0 s, calls of the second wearer
+  2 to 200 m   listed   0/  2, inside the annotated span of the first tag   0, nearest listed call: 16173 to 16177 s, median 16175, within 300 s for 0
+  200 to 400 m listed   0/  5, inside the annotated span of the first tag   0, nearest listed call: 15973 to 15996 s, median 15982, within 300 s for 0
+  below 400 m  listed   0/ 10, inside the annotated span of the first tag   0, nearest listed call: 2083 to 15323 s, median 15302, within 300 s for 0
+sw114a hears sw114b, LEFT OUT of the test, clock from written times, offset 4286.0 s, all calls
+  2 to 200 m   listed   0/  7, inside the annotated span of the first tag   0, nearest listed call: 16159 to 16177 s, median 16172, within 300 s for 0
+  200 to 400 m listed   0/  7, inside the annotated span of the first tag   0, nearest listed call: 15973 to 15996 s, median 15991, within 300 s for 0
+  below 400 m  listed   0/ 15, inside the annotated span of the first tag   0, nearest listed call: 2083 to 15423 s, median 15314, within 300 s for 0
+sw114b hears sw114a, LEFT OUT of the test, clock from written times, offset -4286.0 s, calls of the second wearer
+  below 400 m  listed   0/  1, inside the annotated span of the first tag   1, nearest listed call: 2083 to 2083 s, median 2083, within 300 s for 0
+sw114b hears sw114a, LEFT OUT of the test, clock from written times, offset -4286.0 s, all calls
+  below 400 m  listed   0/  1, inside the annotated span of the first tag   1, nearest listed call: 2083 to 2083 s, median 2083, within 300 s for 0
+sw119a hears sw119b, clock from shared calls, offset 1870.2 s, calls of the second wearer
+  2 to 200 m   listed  54/ 54, inside the annotated span of the first tag  54, nearest listed call: 0 to 0 s, median 0, within 300 s for 54
+sw119a hears sw119b, clock from shared calls, offset 1870.2 s, all calls
+  2 to 200 m   listed  94/ 94, inside the annotated span of the first tag  94, nearest listed call: 0 to 0 s, median 0, within 300 s for 94
+sw119b hears sw119a, clock from shared calls, offset -1870.2 s, calls of the second wearer
+  2 to 200 m   listed  58/ 58, inside the annotated span of the first tag  56, nearest listed call: 0 to 0 s, median 0, within 300 s for 58
+sw119b hears sw119a, clock from shared calls, offset -1870.2 s, all calls
+  2 to 200 m   listed  93/ 93, inside the annotated span of the first tag  91, nearest listed call: 0 to 0 s, median 0, within 300 s for 93

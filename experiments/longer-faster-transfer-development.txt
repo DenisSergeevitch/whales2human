@@ -1,0 +1,28 @@
+rows 8913, without a place 409, usable dates by place {'SLU': 12, 'CAN': 1, 'DOM': 27, 'GOM': 1, 'AtPAN': 1, 'GRN': 2, 'MAR': 13, 'STV': 4, 'ANT': 1, 'STK': 1, 'MNT': 1, 'GUA': 1}
+tested: {'DOM': (27, 3116), 'MAR': (13, 1520), 'SLU': (12, 1567)} dates, codas
+  DOM: years {1984: 2, 1990: 4, 1994: 1, 1995: 1, 2018: 5, 2019: 11, 2020: 3}  units {'UNK': 10, 'R': 1, 'R-S': 1, 'H': 1, 'A': 3, 'DD': 1, '2': 1, 'N': 1, 'A-J-N-Z': 1, 'F-U': 4, '19-L': 1, '23': 1, 'N-Z': 1}
+  MAR: years {2019: 3, 2020: 10}  units {'3': 1, 'K': 4, '4': 1, '12': 4, '12-Y': 1, '20-Y': 1, '21': 1}
+  SLU: years {1981: 1, 2019: 5, 2020: 6}  units {'UNK': 1, '4': 2, '6': 1, 'X': 1, '5': 1, '12': 1, '15': 2, '16': 2, '22': 1}
+
+S01, EC1, as published: 1 faster, 0 slower, 1 groups -> general rule
+  EC1     58 dates  -1.034  p 0.00005  adjusted 0.00005  dates that agree 88%
+   EC1 95% interval over dates -1.226 to -0.842
+
+screen leaves 6846 of 7753 codas
+
+S01, EC1, without codas that look like another one with a missed click: 1 faster, 0 slower, 1 groups -> general rule
+  EC1     57 dates  -1.004  p 0.00005  adjusted 0.00005  dates that agree 88%
+   EC1 95% interval over dates -1.199 to -0.809
+planted +0.00: not repeated in Dominica 0.912, unresolved 0.060, reversed somewhere 0.018, Dominica only 0.010
+planted -0.20: not repeated in Dominica 0.495, unresolved 0.405, Dominica only 0.098, transfers 0.003
+planted -0.40: unresolved 0.542, Dominica only 0.242, transfers 0.135, not repeated in Dominica 0.080
+planted -0.60: transfers 0.458, unresolved 0.378, Dominica only 0.158, not repeated in Dominica 0.007
+planted -0.80: transfers 0.797, unresolved 0.177, Dominica only 0.025
+planted -0.90: transfers 0.950, unresolved 0.048, Dominica only 0.003
+planted -1.03: transfers 0.973, unresolved 0.028
+inner click unmarked in 0% of codas, tempo shuffled: mean slope DOM -0.00, MAR +0.01, SLU +0.01
+inner click unmarked in 2% of codas, tempo shuffled: mean slope DOM -0.08, MAR -0.05, SLU -0.04
+inner click unmarked in 5% of codas, tempo shuffled: mean slope DOM -0.16, MAR -0.10, SLU -0.07
+inner click unmarked in 10% of codas, tempo shuffled: mean slope DOM -0.25, MAR -0.16, SLU -0.12
+inner click unmarked in 20% of codas, tempo shuffled: mean slope DOM -0.34, MAR -0.24, SLU -0.20
+inner click unmarked in 40% of codas, tempo shuffled: mean slope DOM -0.44, MAR -0.32, SLU -0.28

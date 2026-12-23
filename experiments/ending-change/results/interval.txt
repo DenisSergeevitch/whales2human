@@ -1,0 +1,4 @@
+raw change of speed                        r +0.239 (+0.067 to +0.410)  p 0.0015  tags 12
+M1 controls                                r +0.092 (-0.080 to +0.265)  p 0.1227  tags 12
+only the speed before the call removed     r +0.177 (-0.001 to +0.355)  p 0.0145  tags 12
+Ending against the speed before the call   r -0.135 (-0.360 to +0.091)  p 0.0580  tags 12

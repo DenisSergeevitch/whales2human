@@ -1,0 +1,5 @@
+# Which timing contrast should face the later tags?
+
+The four normalized single-interval comparisons in the historical data scored 70.9%, 87.0%, 63.2% and 79.6%. The second interval was selected after seeing those results. Compare that one interval with the planned four-interval relative profile and duration on later S19A calls. Inspect every competing label and the number of animals represented. A fixed guess of one caller is no evidence for a name, especially if only one caller in that unit has later calls.
+
+As a second transport check independent of old catalog templates, compare known wearer pairs on the same tag day, training on the first half of each wearer's eligible 5R1s and scoring the later half. Require at least six per wearer and both carriers, on tags aligned in the companion study (119a/b, 078a/c, 090a/b, 091a/b). To guard against temporal leakage, start scoring both only after the later of their two last training starts according to the pre-existing paired offsets. Separate tags can themselves explain a difference. A single day cannot replicate the historical result. No more gap selection.

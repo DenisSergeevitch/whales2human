@@ -1,0 +1,40 @@
+rows=663 dates=13 skipped={'short history': 1173, 'order or delay': 1089, 'third role': 142, 'tied starts': 17, 'one click': 4}
+copy  error=0.1673
+
+[squared loss] base=0.2526 partner=0.2549 gain=-0.002283
+  dates improved=2/13 leave-one-date-out=[-0.002722, -0.001657]
+  shift null mean=-0.002775 q95=-0.001416 upper p=0.493
+  base minus copy=+0.0853
+  2014-04-16 n=  43 base=0.4513 partner=0.4611 copy=0.3975
+  2014-04-24 n=  14 base=0.1605 partner=0.1615 copy=0.0143
+  2014-04-29 n=  15 base=0.3695 partner=0.3709 copy=0.2636
+  2015-03-02 n= 218 base=0.2024 partner=0.2027 copy=0.1508
+  2015-03-19 n=  28 base=0.1931 partner=0.1981 copy=0.0637
+  2015-03-26 n= 101 base=0.4281 partner=0.4283 copy=0.3815
+  2015-03-31 n=  78 base=0.2048 partner=0.2084 copy=0.0997
+  2015-04-01 n=  81 base=0.2606 partner=0.2619 copy=0.1756
+  2015-04-07 n=  11 base=0.2014 partner=0.2021 copy=0.0409
+  2015-04-10 n=  48 base=0.2088 partner=0.2118 copy=0.1935
+  2016-04-24 n=   5 base=0.1516 partner=0.1514 copy=0.0689
+  2016-05-12 n=  11 base=0.1083 partner=0.1053 copy=0.0750
+  2016-05-13 n=  10 base=0.3436 partner=0.3504 copy=0.2500
+
+[absolute loss] base=0.1698 partner=0.1705 gain=-0.000697
+  dates improved=5/13 leave-one-date-out=[-0.000857, -0.000508]
+  shift null mean=-0.000463 q95=+0.000127 upper p=0.792
+  base minus copy=+0.0025
+  2014-04-16 n=  43 base=0.3977 partner=0.3997 copy=0.3975
+  2014-04-24 n=  14 base=0.0180 partner=0.0186 copy=0.0143
+  2014-04-29 n=  15 base=0.2738 partner=0.2738 copy=0.2636
+  2015-03-02 n= 218 base=0.1509 partner=0.1509 copy=0.1508
+  2015-03-19 n=  28 base=0.0737 partner=0.0729 copy=0.0637
+  2015-03-26 n= 101 base=0.3824 partner=0.3854 copy=0.3815
+  2015-03-31 n=  78 base=0.1002 partner=0.1001 copy=0.0997
+  2015-04-01 n=  81 base=0.1751 partner=0.1773 copy=0.1756
+  2015-04-07 n=  11 base=0.0486 partner=0.0503 copy=0.0409
+  2015-04-10 n=  48 base=0.1932 partner=0.1949 copy=0.1935
+  2016-04-24 n=   5 base=0.0689 partner=0.0690 copy=0.0689
+  2016-05-12 n=  11 base=0.0749 partner=0.0747 copy=0.0750
+  2016-05-13 n=  10 base=0.2499 partner=0.2487 copy=0.2500
+
+PRIMARY: T-1215 failure stands

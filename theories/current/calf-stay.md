@@ -160,3 +160,9 @@ over the shared movement comparison on the original dates.
 A new test needs independently synchronized pairs with both tempos
 while the recipient is still in the same narrow depth and motion
 range, and direct evidence of arrival on its tag.
+
+**File correction, 2026-12-22.** The [field check in #1364](../../experiments/stay-witness.md#what-the-pressure-files-contain)
+found `pitch` on both 100b and 133b at the hashes used here.
+The [input exception](../../experiments/calf-stay-plan.md#input-exception-before-scoring)
+and the description of the calf file above were mistaken about
+that field. The depth and coverage exclusions still apply.

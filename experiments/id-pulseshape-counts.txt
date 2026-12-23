@@ -1,0 +1,81 @@
+group method [key] missing false known correct wrong
+all original 190 20 393 143 2
+date original 2005-01-23 78 8 234 92 0
+drop original 2005-01-23 112 12 159 51 2
+date original 2005-01-26 9 2 9 3 0
+drop original 2005-01-26 181 18 384 140 2
+date original 2005-02-03 47 7 94 15 0
+drop original 2005-02-03 143 13 299 128 2
+date original 2005-02-07 12 0 12 3 0
+drop original 2005-02-07 178 20 381 140 2
+date original 2005-02-17 16 3 16 3 2
+drop original 2005-02-17 174 17 377 140 0
+date original 2005-02-18 28 0 28 27 0
+drop original 2005-02-18 162 20 365 116 2
+label original 5560 66 7 133 5 2
+label original 5561 45 9 105 18 0
+label original 5703 49 2 91 81 0
+label original 5727 30 2 64 39 0
+prior original 12 8 132 32 2
+year original 1 3 [(802, '5727'), (807, '5130'), (808, '5727')]
+year original 2 3 [(802, '5727'), (807, '5130'), (808, '5727')]
+all wave 190 18 393 139 3
+date wave 2005-01-23 78 7 234 89 0
+drop wave 2005-01-23 112 11 159 50 3
+date wave 2005-01-26 9 1 9 3 0
+drop wave 2005-01-26 181 17 384 136 3
+date wave 2005-02-03 47 7 94 15 1
+drop wave 2005-02-03 143 11 299 124 2
+date wave 2005-02-07 12 0 12 3 0
+drop wave 2005-02-07 178 18 381 136 3
+date wave 2005-02-17 16 3 16 3 2
+drop wave 2005-02-17 174 15 377 136 1
+date wave 2005-02-18 28 0 28 26 0
+drop wave 2005-02-18 162 18 365 113 3
+label wave 5560 66 7 133 4 2
+label wave 5561 45 8 105 16 1
+label wave 5703 49 2 91 81 0
+label wave 5727 30 1 64 38 0
+prior wave 12 2 132 33 1
+year wave 1 4 [(802, '5727'), (807, '5130'), (808, '5727'), (809, '5727')]
+year wave 2 4 [(802, '5727'), (807, '5130'), (808, '5727'), (809, '5727')]
+all magnitude 190 17 393 136 2
+date magnitude 2005-01-23 78 7 234 88 0
+drop magnitude 2005-01-23 112 10 159 48 2
+date magnitude 2005-01-26 9 1 9 3 0
+drop magnitude 2005-01-26 181 16 384 133 2
+date magnitude 2005-02-03 47 5 94 13 0
+drop magnitude 2005-02-03 143 12 299 123 2
+date magnitude 2005-02-07 12 1 12 3 1
+drop magnitude 2005-02-07 178 16 381 133 1
+date magnitude 2005-02-17 16 3 16 3 1
+drop magnitude 2005-02-17 174 14 377 133 1
+date magnitude 2005-02-18 28 0 28 26 0
+drop magnitude 2005-02-18 162 17 365 110 2
+label magnitude 5560 66 7 133 4 2
+label magnitude 5561 45 7 105 15 0
+label magnitude 5703 49 2 91 81 0
+label magnitude 5727 30 1 64 36 0
+prior magnitude 12 2 132 29 2
+year magnitude 1 5 [(798, '5727'), (802, '5727'), (807, '5130'), (808, '5727'), (809, '5130')]
+year magnitude 2 5 [(798, '5727'), (802, '5727'), (807, '5130'), (808, '5727'), (809, '5130')]
+all early 190 17 393 120 3
+date early 2005-01-23 78 5 234 70 0
+drop early 2005-01-23 112 12 159 50 3
+date early 2005-01-26 9 2 9 3 0
+drop early 2005-01-26 181 15 384 117 3
+date early 2005-02-03 47 7 94 14 0
+drop early 2005-02-03 143 10 299 106 3
+date early 2005-02-07 12 0 12 3 0
+drop early 2005-02-07 178 17 381 117 3
+date early 2005-02-17 16 3 16 3 3
+drop early 2005-02-17 174 14 377 117 0
+date early 2005-02-18 28 0 28 27 0
+drop early 2005-02-18 162 17 365 93 3
+label early 5560 66 6 133 4 3
+label early 5561 45 8 105 17 0
+label early 5703 49 1 91 70 0
+label early 5727 30 2 64 29 0
+prior early 12 8 132 31 4
+year early 1 4 [(802, '5727'), (807, '5130'), (808, '5727'), (809, '5727')]
+year early 2 4 [(802, '5727'), (807, '5130'), (808, '5727'), (809, '5727')]

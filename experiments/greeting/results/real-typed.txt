@@ -1,0 +1,9 @@
+days left out for order 8
+Pacific        G1 first typicality  days 194  -0.057 (-0.191 to +0.081)  p 0.4107  one-sided 0.2070
+Pacific        G2 last typicality   days 194  -0.137 (-0.270 to -0.001)  p 0.0452  one-sided 0.0240
+Pacific        G3 first repeats     days 194  +0.024 (-0.015 to +0.061)  p 0.2058  one-sided 0.1036
+Pacific        G4 last repeats      days 194  +0.073 (+0.035 to +0.109)  p 0.0006  one-sided 0.0006
+Mediterranean  G1 first typicality  days  65  -0.009 (-0.223 to +0.214)  p 0.9262  one-sided 0.4639
+Mediterranean  G2 last typicality   days  65  -0.218 (-0.433 to +0.008)  p 0.0536  one-sided 0.0304
+Mediterranean  G3 first repeats     days  65  +0.037 (-0.034 to +0.106)  p 0.3089  one-sided 0.1562
+Mediterranean  G4 last repeats      days  65  +0.025 (-0.045 to +0.093)  p 0.4701  one-sided 0.2328

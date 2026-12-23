@@ -1,0 +1,13 @@
+same excursion, another first call
+  row 1306 sw078a opening 992 ms, copies on another tag [], published row 1309 fast 0 away 0
+  row 1550 sw085a opening 1301 ms, copies on another tag [], published row 1553 fast 0 away 0
+  row 2259 sw090a opening 333 ms, copies on another tag [(2547, 'wearer')], published row 2266 fast 1 away 1
+  row 2392 sw090b opening 459 ms, copies on another tag [], published row 2398 fast 1 away 1
+  row 2547 sw090b opening 333 ms, copies on another tag [(2259, 'wearer')], published row 2552 fast 0 away 1
+excursions not in the published 45
+  row 2378 sw090b opening 1204 ms, copies on another tag [(2092, 'wearer')]
+  row 3401 sw119a opening 1427 ms, copies on another tag [(3496, 'wearer')]
+  row 3434 sw119a opening 1413 ms, copies on another tag [(3529, 'wearer')]
+  row 3479 sw119a opening 226 ms, copies on another tag [(3573, 'wearer')]
+  row 3496 sw119b opening 1427 ms, copies on another tag [(3401, 'wearer')]
+  row 3573 sw119b opening 226 ms, copies on another tag [(3479, 'wearer')]

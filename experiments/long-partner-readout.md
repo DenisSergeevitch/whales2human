@@ -1,0 +1,9 @@
+# T-1133 · Measurement decisions after reading the panels
+
+[Original plan](long-partner-plan.md) stays primary. I have seen the plotted order and labels. The only D mark, 409, appears to overlap 410. The strict analysis requires separated references and focal trains. Verify 409 using both the final ICI and the sum of its intervals. Its end in the energy display may be obscured. With no second D mark, recency looks unbeatable even if 409 were usable. I have not computed any rhythm predictions yet.
+
+## Diagnostic if that bottleneck holds
+
+Report the planned ceiling from label order alone, without inferring source identity from a question mark. Separately **relax only 409 as a historical template**. Use its complete printed interval trace despite the overlap. Do not allow it as a test cue or as a positive answer. Keep 410 and all other overlapping or boundary-ambiguous calls ineligible as history and as cues. Keep typed onsets available as possible outcomes, since an onset may be unambiguous even when the coda overlaps later. This is an exploratory stress test on the same day. It cannot rescue a failure of the primary test.
+
+Use the native 2000 by 500 panels on slides 13 and 14. Read author codes under the middle strips. Treat 416–417 as a joint start with uncertain internal order. Read time from x in the common panel frame. If isolated energy endpoints are not distinguishable, check the lower strip's first point and reconstruct the final click by adding the last ICI to its plotted time. Reject borderline separations under the 50 ms endpoint check. Touching predictions have uncertain order. Read ICI heights above zero. Bound each height by ±2 pixels and report stability via worst-case bounds on absolute log ratios. Opposing bounds can be conservative since one target interval enters both distances. Give only aggregate results and group locators. No waveforms or original click tables redistributed.

@@ -1,0 +1,4 @@
+event,outcome,frozen_B,alternative_B,matched_3ms,alternative_patterns,longest_gap_s
+20190328T134139Z-1,gap,25,44,20,0,0.8564
+20200322T043958Z-52,observed,17,30,17,0,0.9969
+20200929T224101Z-64,observed,27,27,27,0,0.5436

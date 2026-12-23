@@ -1,0 +1,7 @@
+dates and blocks {'Dominica': {'dates': 90, 'blocks': 7}, 'Mediterranean': {'dates': 87, 'blocks': 16}, 'Pacific': {'dates': 206, 'blocks': 24}}
+planted change 0%  found in {'tempo': 0.028, 'count': 0.03}
+planted change 2%  found in {'tempo': 0.037, 'count': 0.035}
+planted change 5%  found in {'tempo': 0.083, 'count': 0.085}
+planted change 10%  found in {'tempo': 0.383, 'count': 0.393}
+planted change 15%  found in {'tempo': 0.76, 'count': 0.735}
+planted change 20%  found in {'tempo': 0.955, 'count': 0.925}

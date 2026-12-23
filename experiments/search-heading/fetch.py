@@ -22,7 +22,8 @@ def main(folder):
     if folder.is_relative_to(Path(__file__).resolve().parents[2]):
         raise ValueError('Keep data outside the repository')
     (folder/'S06').mkdir(exist_ok=True, parents=True)
-    api = 'https://data.mendeley.com/public-api/datasets/msvscjgtfp/files'
+    host = 'https://elsevier.digitalcommonsdata.com'
+    api = host + '/public-api/datasets/msvscjgtfp/files'
     source = ('https://raw.githubusercontent.com/TiagoAMarques/SpermWhaleCueRates/'
               'f35af43d1978877a95bf832dc5c2b2725512b377/SpermWhaleCueRatesSuppPub1.Rmd')
     with tempfile.TemporaryDirectory(dir=folder) as tmp:
@@ -33,15 +34,18 @@ def main(folder):
         link, = re.findall(r'https://www\.dropbox\.com/scl/fi/\w+/clall\.txt\?rlkey=\w+&dl=0',
                            meta.read_text(encoding='utf8'))
         fetch(api+'?folder_id=root&version=2', meta)
-        ids = {f['filename']: f['id'] for f in json.loads(meta.read_bytes())}
+        records = {f['filename']: f for f in json.loads(meta.read_bytes())}
         for line in Path(__file__).with_name('files.sha256').read_text().splitlines():
             pin, name = line.split()
             file = folder/name
             if not file.exists():
                 url = link[:-1]+'1'
                 if name != 'clall.txt':
-                    fetch(f'{api}/{ids[file.name]}/file_downloaded?version=2', meta)
-                    url = json.loads(meta.read_bytes())['url']
+                    record = records[file.name]
+                    if record['content_details']['sha256_hash'] != pin:
+                        raise ValueError(f'Unexpected v2 catalogue hash for {name}')
+                    url = (host + '/public-files/datasets/msvscjgtfp/files/'
+                           + record['id'] + '/file_downloaded')
                 part = Path(tmp)/'part'
                 fetch(url, part)
                 if digest(part) != pin:

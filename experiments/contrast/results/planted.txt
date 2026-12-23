@@ -1,0 +1,2 @@
+spread out: best of 1 found 0.01, best of 2 found 0.25, best of 5 found 0.95, best of 20 found 1.00
+crowded: best of 1 found 0.02, best of 2 found 0.31, best of 5 found 0.96, best of 20 found 1.00

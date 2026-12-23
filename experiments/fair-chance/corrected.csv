@@ -1,0 +1,2 @@
+page,gate,quote,kind,direction,base,unit,units,cases,informative,effect,low,high,interval,route,mde,ceiling,planted,ground,bound,wording,note
+trio-effort.md,whale,minutes without a marked buzz got 53 right (55.2%). The difference,points,,,encounter,1,96,43,-0.0938,,,no,counts,0.192,no,none,result,no,not_shown,"corrected after scoring: controls reused up to nine times and trials overlap, so an interval from separate counts cannot exclude a size; the size found stays a lower bound"

@@ -1,0 +1,2 @@
+Pacific         clans and types 148  closeness 0.224, other factors 0.248, as high at 21 of 41; best factor 1.19
+Other two seas  clans and types  49  closeness 0.237, other factors 0.248, as high at 21 of 41; best factor 1.19

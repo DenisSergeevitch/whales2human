@@ -5,7 +5,6 @@ closing.py's, on the Dominica development dates. All times are in seconds.
 """
 import argparse
 import csv
-import hashlib
 import importlib.util
 from collections import defaultdict
 from itertools import accumulate, pairwise
@@ -20,8 +19,7 @@ WINDOWS = (.3, .5)
 
 
 def rows(path):
-    if hashlib.sha256(path.read_bytes()).hexdigest() != closing.HASHES["dominica"]:
-        raise ValueError(f"{path.name} differs from the release in SOURCES.md")
+    closing.verify(closing.CSV_FILES["dominica"], path)
     with path.open(encoding="utf-8-sig", newline="") as stream:
         return list(csv.DictReader(stream))
 

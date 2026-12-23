@@ -1,0 +1,6 @@
+clicks moved by 0 ms  found in 0.050 of sets  mean D +0.0003
+clicks moved by 1 ms  found in 0.095 of sets  mean D -0.0080
+clicks moved by 2 ms  found in 0.460 of sets  mean D -0.0231
+clicks moved by 3 ms  found in 0.980 of sets  mean D -0.0479
+clicks moved by 5 ms  found in 1.000 of sets  mean D -0.0975
+clicks moved by 8 ms  found in 1.000 of sets  mean D -0.1667

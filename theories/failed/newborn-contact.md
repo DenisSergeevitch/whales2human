@@ -2,8 +2,11 @@
 
 **Eight better forecasts and eight worse.** Adding a quarter of a
 contact after five fast clicks left mean absolute error unchanged
-at 0.773 contacts over 105 forecasts. Even the best common clock
-shift fell short of the planned 0.02 improvement over history.
+at 0.773 contacts over 105 forecasts. The best common shift on the
+one-second grid fell short of the planned 0.02 improvement over
+history. [T-322](contact-clock.md) finds two narrow intervals
+between grid points that clear 0.02 against history alone.
+No common shift reaches that margin against all three alternatives.
 
 [Plan](../../experiments/newborn-contact-plan.md) ·
 [Replay](../../experiments/README.md#newborn-contact) ·

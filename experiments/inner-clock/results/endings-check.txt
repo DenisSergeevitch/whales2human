@@ -1,0 +1,2 @@
+Pacific: slow last gap, dates 40  opening 0.476  last 0.217  lower on 32
+Pacific: long even calls, dates 32  D by ranks -0.006

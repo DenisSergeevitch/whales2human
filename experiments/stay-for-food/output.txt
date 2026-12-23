@@ -1,0 +1,86 @@
+$ stay_for_food.py D --plan
+hunts that count
+  sw03_253: 21 whole hunts, 15 cases of 3 listeners, 15 with a sure start, 10 for the unheard check
+  sw18_140: 14 whole hunts, 11 cases of 2 listeners, 7 with a sure start, 10 for the unheard check
+  sw19_241: 19 whole hunts, 16 cases of 2 listeners, 10 with a sure start, 18 for the unheard check
+  sw21_215: 14 whole hunts, 4 cases of 1 listeners, 4 with a sure start, 9 for the unheard check
+  far pair 7 cases; pauses on 8 other dates 63 cases
+power, near dates
+  spread of the news: 1.54 extra buzzes per ten minutes; of the minutes left: 3.29
+  0.0 min longer per spread of news (0.00 per buzz): found in 5%
+  1.0 min longer per spread of news (0.65 per buzz): found in 52%
+  1.5 min longer per spread of news (0.97 per buzz): found in 84%
+  2.0 min longer per spread of news (1.30 per buzz): found in 98%
+  3.0 min longer per spread of news (1.95 per buzz): found in 100%
+  4.0 min longer per spread of news (2.60 per buzz): found in 100%
+power, pauses on the other dates (per pause)
+  spread of the news: 1.07 extra buzzes per ten minutes; of the minutes left: 3.98
+  0.0 min longer per spread of news (0.00 per buzz): found in 5%
+  1.0 min longer per spread of news (0.94 per buzz): found in 50%
+  1.5 min longer per spread of news (1.41 per buzz): found in 75%
+  2.0 min longer per spread of news (1.88 per buzz): found in 96%
+  3.0 min longer per spread of news (2.81 per buzz): found in 100%
+  4.0 min longer per spread of news (3.75 per buzz): found in 100%
+
+$ stay_for_food.py D
+hunts that count
+  sw03_253: 21 whole hunts, 15 cases of 3 listeners, 15 with a sure start, 10 for the unheard check
+  sw18_140: 14 whole hunts, 11 cases of 2 listeners, 7 with a sure start, 10 for the unheard check
+  sw19_241: 19 whole hunts, 16 cases of 2 listeners, 10 with a sure start, 18 for the unheard check
+  sw21_215: 14 whole hunts, 4 cases of 1 listeners, 4 with a sure start, 9 for the unheard check
+  far pair 7 cases; pauses on 8 other dates 63 cases
+minutes stayed after minute 20, per extra companion buzz in ten minutes
+  near dates (decides)                          46 hunts   +0.33  chance -0.59 to +0.63  p 0.1944
+  sw03_253                                      15 hunts   +1.02  chance -1.05 to +1.38  p 0.1026
+  sw18_140                                      11 hunts   -1.73  chance -2.25 to +2.98  p 0.8791
+  sw19_241                                      16 hunts   +0.39  chance -0.80 to +0.95  p 0.2454
+  sw21_215                                       4 hunts, too few
+  without sw03_253                              31 hunts   +0.07  chance -0.70 to +0.74  p 0.4415
+  without sw18_140                              35 hunts   +0.56  chance -0.60 to +0.64  p 0.0775
+  without sw19_241                              30 hunts   +0.15  chance -0.81 to +0.90  p 0.3693
+  without sw21_215                              42 hunts   +0.36  chance -0.66 to +0.69  p 0.1960
+  companion's next 20 min, not yet heard        47 hunts   +0.39  chance -0.61 to +0.67  p 0.1920
+  the listener's own buzzes instead             46 hunts   +0.48  chance -0.43 to +0.43  p 0.0327
+  far pair, 40 to 54 km                          7 hunts   -0.54  chance -0.54 to +0.53  p 0.9481
+  pauses, the other dates                       63 hunts   -0.00  chance -0.94 to +0.89  p 0.5016
+  ranks                                         46 hunts   -0.00  chance -0.28 to +0.27  p 0.5084
+  sure starts only                              36 hunts   +0.12  chance -0.73 to +0.80  p 0.3854
+  decision at minute 15                         40 hunts   +0.24  chance -0.70 to +0.71  p 0.2894
+  decision at minute 25                         51 hunts   +0.07  chance -0.64 to +0.64  p 0.4350
+  decision at minute 30                         49 hunts   +0.18  chance -0.66 to +0.68  p 0.3342
+rule: p at most .05 False | above zero without any one date True | above the unheard buzzes False
+verdict: not supported
+
+$ checks.py D
+  slopes above 0.95 min per extra buzz are excluded, 1.5 min per spread of the news
+  near dates, as scored                         46 hunts   +0.33  chance -0.60 to +0.64  p 0.1972
+  without listener 0                            41 hunts   +0.08  chance -0.60 to +0.63  p 0.4238
+  without listener 1                            41 hunts   +0.43  chance -0.65 to +0.68  p 0.1527
+  without listener 2                            41 hunts   +0.29  chance -0.61 to +0.64  p 0.2322
+  without listener 10                           43 hunts   +0.36  chance -0.59 to +0.63  p 0.1678
+  without listener 11                           38 hunts   +0.52  chance -0.60 to +0.64  p 0.0936
+  without listener 20                           36 hunts   +0.37  chance -0.74 to +0.76  p 0.2121
+  without listener 21                           40 hunts   +0.15  chance -0.59 to +0.65  p 0.3351
+  without listener 31                           42 hunts   +0.36  chance -0.65 to +0.67  p 0.1903
+  own buzzes left out of the model              46 hunts   +0.27  chance -0.63 to +0.64  p 0.2462
+  more news than usual: stayed longer than usual in 10 of 22 hunts; less news: in 11 of 24
+  without the 3 hunts that weigh most           43 hunts   -0.22  chance -0.52 to +0.51  p 0.7606
+  plain buzz rate, phase not taken out          46 hunts   +0.56  chance -0.64 to +0.67  p 0.0885
+  gaps under 0.05 s, joined                     46 hunts   +0.11  chance -0.77 to +0.77  p 0.4084
+  gaps under 0.2 s, joined                      46 hunts   +0.08  chance -0.44 to +0.44  p 0.3772
+  gaps under 0.1 s, not joined                  46 hunts   +0.34  chance -0.47 to +0.49  p 0.1329
+  gaps under 0.05 s, not joined                 46 hunts   -0.01  chance -0.41 to +0.41  p 0.5102
+  gaps under 0.2 s, not joined                  46 hunts   +0.22  chance -0.35 to +0.36  p 0.1644
+  usual buzzes up to the last usual click       46 hunts   +0.32  chance -0.60 to +0.62  p 0.1976
+  clocks moved 1 to 4 h, 53 worlds with 30 cases: slope -0.02, 11% at or above the true clock's +0.33
+
+$ recount.py D
+46 hunts of 8 listeners, slope +0.3305 min per extra buzz in ten minutes, p 0.204
+
+$ pauses.py D
+  pauses of 2 to 60 s, 20 whales: median rank correlation 0.46, share holding a buzz 0.17
+  pauses of 3 to 60 s, 20 whales: median rank correlation 0.38, share holding a buzz 0.21
+  pauses of 5 to 60 s, 20 whales: median rank correlation 0.50, share holding a buzz 0.26
+  pauses of 5 to 30 s, 20 whales: median rank correlation 0.54, share holding a buzz 0.26
+  pauses of 8 to 60 s, 20 whales: median rank correlation 0.50, share holding a buzz 0.34
+

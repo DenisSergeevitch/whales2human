@@ -1,0 +1,78 @@
+rank,quantity,blind
+1,comparable marks,3919
+1,role disputes,0
+1,matched returns,3185
+1,changed returns,0
+1,verdict,inconclusive
+2,retained cases,498
+2,cases with heard = 1,248
+2,vowel switches,30
+2,held-out log loss without the cue,.232783
+2,held-out log loss with the cue,.233706
+2,standardised cue coefficient on all dates,-.287953
+2,verdict,inconclusive
+4,scored decisions,40
+4,increases,5
+4,Motion Brier on 061b,.1974490
+4,Motion plus cue,.1949043
+4,Context Brier on 061b,.1947704
+4,Context plus cue,.1927615
+4,verdict,fails
+6,starts at X,970
+6,loss at X before interactions,.1341564
+6,loss at X with interactions,.1305124
+6,starts at 250 ms,714
+6,loss at 250 ms before interactions,.1770490
+6,loss at 250 ms with interactions,.1753440
+6,verdict,inconclusive
+8,scored minutes,964
+8,final minutes,52
+8,lulls,84
+8,shared Brier over equal pairs,.0364517
+8,shared plus lull Brier,.0366183
+8,verdict,fails
+13,cases 248a to b,558
+13,own nearest completed and guarded errors 248a to b,154 0 154 142
+13,cases 250a to b,1144
+13,own nearest completed and guarded errors 250a to b,252 133 251 271
+13,median depth gaps 248 and 250 in metres,3.329 18.045
+13,verdict,holds
+14,forecasts on 1 July,58
+14,forecasts on 5 July,84
+14,context C on 1 July,2.549217
+14,pace F on 1 July,2.753792
+14,context C on 5 July,1.951559
+14,pace F on 5 July,1.965367
+14,verdict,fails
+18,qualifying codas,631
+18,codas in strata with both classes,480
+18,forward difference in seconds,-.126669
+18,backward difference in seconds,.006973
+18,D in seconds,-.151414
+18,verdict,fails
+20,matched candidates,0
+20,unmatched candidates,31
+20,verdict,inconclusive
+23,eligible cases,137
+23,pooled skill,-.003700
+23,verdict,inconclusive
+24,starts with a sustained rise,20
+24,starts,95
+24,zeros with a sustained rise,181
+24,zeros,1048
+24,H log loss,.432792
+24,C log loss,.436452
+24,F log loss,.433883
+24,verdict,fails
+26,qualifying quadruples,125
+26,rotatable quadruples,112
+26,equal-date concordance in percent,48.7059
+26,rotation reference in percent,45.6201
+26,verdict,inconclusive
+53,retained intervals,1002
+53,events,959
+53,events with the cue,262
+53,expected events with the cue,135.9031
+53,cue coefficient,.931412
+53,held-out gain,.065432
+53,verdict,supported

@@ -1,0 +1,4 @@
+from 0 min before the companion's start: 76 cases, +1.25 min, p 0.004
+from 10 min before the companion's start: 61 cases, +0.68 min, p 0.043
+-10 to +0 min: 17 hunts ended against 16.2
++0 to +10 min: 20 hunts ended against 28.7

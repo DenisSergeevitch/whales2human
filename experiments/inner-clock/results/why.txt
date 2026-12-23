@@ -1,0 +1,13 @@
+EVEN {'Tempo': [], 'Drift': [-0.01, 1.77], 'Tilt': [-2.19], 'Clock': [-10.55]} training groups 99, held-out groups 82 on 33 dates
+  Pacific held out: dates 33  gain per call over Tempo {'Tilt': '+0.0153 (p 0.2367)', 'Clock': '-0.0001 (p 0.0010)', 'Drift': '-0.0067 (p 0.8550)'}
+    best Tilt over second Tempo: +0.0153  p 0.2399
+  Dominica: dates 24  gain per call over Tempo {'Tilt': '+0.0107 (p 0.4705)', 'Clock': '-0.0000 (p 0.2193)', 'Drift': '-0.1063 (p 0.0084)'}
+    best Tilt over second Tempo: +0.0107  p 0.4777
+  Mediterranean: too few dates
+UNEVEN {'Tempo': [], 'Drift': [0.55, -0.35], 'Tilt': [-2.08], 'Sections': [-1.74], 'Clock': [-10.55]} training groups 109, held-out groups 91 on 40 dates
+  Pacific held out: dates 40  gain per call over Tempo {'Tilt': '+0.0653 (p 0.0020)', 'Drift': '+0.0508 (p 0.1661)', 'Clock': '-0.0002 (p 0.0005)', 'Sections': '-0.0072 (p 0.6763)'}
+    best Tilt over second Drift: +0.0145  p 0.5324
+  Dominica: dates 70  gain per call over Tempo {'Clock': '-0.0000 (p 0.6865)', 'Sections': '-0.0041 (p 0.5647)', 'Tilt': '-0.0079 (p 0.2718)', 'Drift': '-0.0589 (p 0.0000)'}
+    best Tempo over second Clock: +0.0000  p 0.6882
+  Mediterranean: dates 12  gain per call over Tempo {'Drift': '+0.1463 (p 0.0032)', 'Tilt': '+0.1061 (p 0.0179)', 'Sections': '+0.0350 (p 0.0976)', 'Clock': '-0.0003 (p 0.0012)'}
+    best Drift over second Tilt: +0.0402  p 0.0011

@@ -1,0 +1,9 @@
+Pacific, all days 194  +0.069  p 0.0003
+  days first left out for numbers such as TON0001 days  32  +0.015  p 0.7754
+  one clan in the day days 194  +0.070  p 0.0003
+  Galapagos days 109  +0.096  p 0.0003 | elsewhere days  85  +0.035  p 0.2526
+  before 1996 days  95  +0.113  p 0.0003 | from 1996 days  99  +0.028  p 0.3086
+  six calls ending 0 before the last days 157  +0.068  p 0.0017
+  six calls ending 6 before the last days 157  +0.024  p 0.2666
+  six calls ending 12 before the last days 157  -0.010  p 0.6288
+  number of different types in the last six calls against six in the middle 3.62 3.81

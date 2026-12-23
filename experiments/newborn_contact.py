@@ -9,9 +9,7 @@ from pathlib import Path
 from statistics import mean
 from typing import NamedTuple
 
-import pymupdf
-
-from .closing import HASHES
+from .check_inputs import verify
 
 PAPER = "8362ef3aa5ee34d59798df95f318f57b873a36b1113f38ebe309c3f3eccd8df0"
 # Seconds relative to delivery. The readings are approximate, see plan.
@@ -25,8 +23,7 @@ NS = 10**9
 
 
 def audio(path):
-    if hashlib.sha256(path.read_bytes()).hexdigest() != HASHES["birth"]:
-        raise ValueError("Unexpected Haifa CSV")
+    verify("S05/Haifa_annotations.csv", path)
     times, marks = defaultdict(list), defaultdict(list)
     with path.open(newline="") as f:
         for i, row in enumerate(csv.DictReader(f), 2):
@@ -44,6 +41,8 @@ def audio(path):
 def video(path):
     if hashlib.sha256(path.read_bytes()).hexdigest() != PAPER:
         raise ValueError("Unexpected accepted manuscript")
+    import pymupdf
+
     with pymupdf.open(path) as doc:
         ink = doc[29].get_drawings()
     for lo, hi, minute, x0 in PANELS:

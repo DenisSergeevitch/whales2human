@@ -2,6 +2,8 @@
 
 **In 17 of 75 comparable sequences the pulse intervals supported A-B-A-B. Neither other pairing passed in any of the 75.** In 36 sequences a repeated role had widely different pulse intervals. In 22 more the pattern was unresolved. The comparison favors the recorded grouping, but individual identities remain open.
 
+**Table errors (added by [#748](https://github.com/DenisSergeevitch/whales2human/pull/748), corrected 2026-12-22 after review).** A blind check against tag audio found about 22.5 % of S19A pulse intervals of other whales' codas wrong on sw061b, almost all too low and at 2.72 ms or below ([audit](audio-ipi.md#what-depends-on-non-wearer-table-ipis)). With errors tied to the table value as measured, about 17 of these 75 windows would contain at least one wrong value even if every role were consistent, 11 of them among the 36 that disagreed within a role. Table errors therefore explain only part of the 36. With values perturbed by that profile, A-B-A-B keeps a median of 14 of 75, and another pairing passes in 22 of 500 draws, never in more than one window. The first version of this note used a uniform error model, an unrealistic worst case, and said that most of the 36 could come from table errors; that is withdrawn.
+
 ## What the microphone can tell us
 
 A coda is a short series of clicks. [PR #24](https://github.com/DenisSergeevitch/whales2human/pull/24) compared the time **between clicks** across four consecutive codas labelled A, B, A, B. Here we check the labels using pulse spacing **within a click** (IPI). A similar spacing can recur across an animal's calls. Different animals can have similar values, and two receivers can measure the same call differently.

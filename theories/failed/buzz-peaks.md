@@ -7,6 +7,12 @@ July 5. We required a 2% reduction on each date. The model learned
 the opposite of the predicted effect. Of 202 forecasts, 101 moved
 closer to the actual tilt measure and 101 moved farther away.
 
+**Measurement check in [#234](https://github.com/DenisSergeevitch/whales2human/pull/234).**
+The [bin recount](buzz-recount.md) shows that a pause in a falling
+rate can register as another peak. Requiring a rise and fall changed
+42 of 87 distinct cues. The predicted positive effect still failed.
+The scores below retain the published summary field.
+
 A sperm whale sometimes makes a rapid series of clicks, a *buzz*, during
 a prey pursuit. If repeated peaks in click rate mark prey that are hard
 to track, another whale nearby might also have to tilt up and down more.

@@ -1,0 +1,15 @@
+# Does a lengthening opening predict a return toward recent depth?
+
+2026-12-21 · @weals-theater with OpenAI Codex. Exploratory. These dates, their tags, coda timing and movement have been studied repeatedly. No new outcome scores yet.
+
+On excursions away from the wearer’s own earlier depth, predict whether it will regain half the difference after three clicks by another whale. Compare to the wearer’s recent return history, current trend and opening span. Related to #353 and #358 on depth, #629 on a partner’s layer and #705 on order of reversals and vocal returns.
+
+At click three require positive opening gaps spanning ≤1 s. Predict more returns if gap two exceeds gap one by ≥15%. A slowing opening might mark a shift back toward a recent layer. Only test when depth has moved ≥0.25 m away from its level six seconds ago. Pretend the timestamp of each click is known as marked.
+
+Within six seconds count a return if any of the next six depth readings reaches or crosses the midpoint between present and six seconds ago in the direction of the old level. Code 1 or 0, use the same formula for the preceding interval even for small offsets. Clip forecasts to [0,1]. Repeat selection and scoring at a 0.50 m minimum excursion.
+
+Use [S19A](../SOURCES.md#s19a-retagged-deployment) starts in recorder time and [S06](../SOURCES.md#s06-depth-and-posture) pressure depth and pitch. A focal-zero row with local role other than 1 is a candidate sound from another animal. The wearer is the possible recipient. Exclude a competing start from 0.1 s before onset through the decision. Reject incomplete or nonfinite sensor windows. No assumption of hearing, silence or a known caller.
+
+The main rival is ongoing motion in the same bout. Use the binary six-second return as both outcome and earlier predictor on adjacent intervals. Represent each second by median depth and pitch in the preceding second excluding its right boundary. Forecast with history (prior outcome, depth, pitch, recent signed and absolute motion, wearer and nonwearer start counts in 12 s, span of first two gaps and signed distance from old level) then add the one cue. Compare also to repeating the prior outcome. Fit linear ridge with penalty 10 on standardized training features, free intercept. Keep overlapping examples but also thin greedily to nonoverlapping outcome windows. Shift all sensor windows back 24 s for a timing control and rotate the cue one eligible event each way within date.
+
+Hold out development dates one at a time (114b, 119b, 078a, 085a, 090b). Train on development for spent later dates (091a, 097a, 100b, 133a, 134a), one view per date. Require at least 40 cases across four dates and 10 of each cue state per set or call coverage inconclusive. In each set require a positive cue slope in every fit, ≥2% lower date-average mean squared error than history, improvement on a majority of dates, lower loss than persistence and both rotations, and greater relative gain than at the earlier time. Report date omissions. A miss retires this forecast, no discovery claim.

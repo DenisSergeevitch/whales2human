@@ -1,0 +1,36 @@
+$ same_depth.py S06 --plan
+85 dives, 35 cases, 7 pairs of tags, 6 dates
+  dives per tag: 14_119a 9, 14_119b 8, 15_061b 7, 15_061c 6, 15_078a 8, 15_078b 3, 15_078c 2, 15_090a 7, 15_090b 7, 15_091a 9, 15_091b 7, 16_133a 7, 16_133b 5
+  if the second closes 0% of the distance: found in 3%
+  if the second closes 25% of the distance: found in 28%
+  if the second closes 50% of the distance: found in 89%
+  if the second closes 75% of the distance: found in 100%
+
+$ same_depth.py S06
+35 cases: now nearer than beside in 23; mean over 7 pairs -0.030 log units (-2.9%), one-sided p 0.1562  -> not shown
+
+$ checks.py S06
+  as planned                   35 cases, 7 pairs: -0.030, p 0.156; every case alike -0.029
+  overlap of 30%               37 cases, 8 pairs: -0.045, p 0.078; every case alike -0.036
+  overlap of 70%               31 cases, 6 pairs: -0.013, p 0.297; every case alike -0.022
+  metres                       35 cases, 7 pairs: -10.473 m, p 0.250; every case alike -13.880
+  without sw14_119             27 cases, 6 pairs: -0.032, p 0.203; every case alike -0.033
+  without sw15_061             30 cases, 6 pairs: -0.045, p 0.094; every case alike -0.044
+  without sw15_078             31 cases, 5 pairs: -0.016, p 0.281; every case alike -0.025
+  without sw15_090             28 cases, 6 pairs: -0.022, p 0.281; every case alike -0.018
+  without sw15_091             28 cases, 6 pairs: -0.023, p 0.250; every case alike -0.019
+  without sw16_133             31 cases, 6 pairs: -0.038, p 0.109; every case alike -0.036
+  begun within two minutes     12 cases, 4 pairs: -0.040, p 0.188; every case alike -0.030
+  greatest depth               35 cases, 7 pairs: -0.037, p 0.109; every case alike -0.034
+after the score
+  14_119a 119b: 8 cases, apart now 7%, against neighbours -0.017
+  15_061b 061c: 5 cases, apart now 34%, against neighbours +0.060
+  15_078a 078c: 2 cases, apart now 13%, against neighbours +0.011
+  15_078b 078c: 2 cases, apart now 25%, against neighbours -0.139
+  15_090a 090b: 7 cases, apart now 10%, against neighbours -0.075
+  15_091a 091b: 7 cases, apart now 4%, against neighbours -0.070
+  16_133a 133b: 4 cases, apart now 139%, against neighbours +0.021
+  against any dive of the day: apart now 23%, by chance 31%, p 0.0030
+
+$ recount.py S06
+35 cases, 7 pairs: -0.030, p 0.1562

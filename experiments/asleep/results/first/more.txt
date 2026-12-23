@@ -1,0 +1,21 @@
+sw090a and sw090b
+  rest  dives of sw090a  5: partner leaves within 30 s  5 (moved 0.0), median distance 6 s; partner is back within 30 s  4, median 15 s
+  other dives of sw090a  4: partner leaves within 30 s  2 (moved 0.1), median distance 28 s; partner is back within 30 s  3, median 6 s
+  deep  dives of sw090a  6: partner leaves within 30 s  4 (moved 0.1), median distance 3 s; partner is back within 30 s  2, median 318 s
+  calls listed on sw090a: 30 min before the first rest 58, during its rest dives 0, between them 8, 30 min after the last 13
+      last call before 5 min, first call after 13 min, the series lasts 118 min
+  calls listed on sw090b: 30 min before the first rest 58, during its rest dives 1, between them 10, 30 min after the last 13
+      last call before 5 min, first call after 13 min, the series lasts 118 min
+sw100a and sw100b
+  rest  dives of sw100a  5: partner leaves within 30 s  3 (moved 0.1), median distance 21 s; partner is back within 30 s  2, median 34 s
+  deep  dives of sw100a  2: partner leaves within 30 s  0 (moved 0.1), median distance 678 s; partner is back within 30 s  0, median 505 s
+  calls listed on sw100a: 30 min before the first rest 0, during its rest dives 0, between them 47, 30 min after the last 0
+  calls listed on sw100b: 30 min before the first rest 0, during its rest dives 0, between them 48, 30 min after the last 73
+      last call before 43 min, first call after 15 min, the series lasts 244 min
+sw078a and sw078b
+  rest  dives of sw078a  3: partner leaves within 30 s  1 (moved 0.1), median distance 70 s; partner is back within 30 s  0, median 501 s
+  other dives of sw078a  3: partner leaves within 30 s  0 (moved 0.2), median distance 102 s; partner is back within 30 s  0, median 89 s
+  deep  dives of sw078a  3: partner leaves within 30 s  1 (moved 0.0), median distance 1575 s; partner is back within 30 s  0, median 1594 s
+  calls listed on sw078a: 30 min before the first rest 71, during its rest dives 0, between them 55, 30 min after the last 0
+  calls listed on sw078b: 30 min before the first rest 5, during its rest dives 0, between them 0, 30 min after the last 0
+      last call before 13 min, first call after 55 min, the series lasts 107 min

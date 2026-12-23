@@ -1,0 +1,44 @@
+sw134a: worn from 0 to 25094 s of 26174
+sw115b: worn from 25 to 3268 s of 9494
+sw085a: worn from 809 to 34649 s of 37911
+sw100b: worn from 0 to 36301 s of 38223
+sw119b: worn from 0 to 33473 s of 40809
+sw061b: worn from 493 to 28508 s of 35069
+sw133a: worn from 0 to 23709 s of 29965
+sw078a: worn from 4454 to 38146 s of 43615
+sw097a: worn from 446 to 25127 s of 26573
+sw090a: worn from 992 to 36562 s of 39795
+sw078c: worn from 3289 to 36181 s of 43806
+sw078b: worn from 1919 to 18929 s of 18930
+sw119a: worn from 759 to 35162 s of 41379
+sw103a: worn from 0 to 21957 s of 44695
+sw090b: worn from 0 to 34181 s of 36121
+sw114b: worn from 0 to 25435 s of 41072
+sw091b: worn from 5819 to 31653 s of 35655
+sw091a: worn from 6 to 33460 s of 40304
+sw100a: worn from 475 to 17192 s of 21049
+sw106a: worn from 9963 to 31438 s of 32923
+sw114a: worn from 3076 to 27770 s of 40875
+sw106b: worn from 262 to 34182 s of 39407
+Share of calls listed on the other tag, by the shallowest depth of this tag during the call
+  0 to 0.5 m                                     14/ 147    9.5%   dates 3
+  0.5 to 1 m                                      4/   6   66.7%   dates 1
+  1 to 2 m                                        5/   6   83.3%   dates 2
+  2 to 3 m                                       16/  17   94.1%   dates 2
+  3 to 5 m                                       36/  38   94.7%   dates 2
+  5 to 10 m                                      93/  96   96.9%   dates 2
+  10 to 50 m                                    257/ 263   97.7%   dates 3
+  50 to 200 m                                   362/ 376   96.3%   dates 3
+  200 to 2000 m                                  26/  85   30.6%   dates 3
+The other whale shallower than 50 m as well, so the two are not far apart in depth
+  surface                                        23/ 150   15.3%   dates 4
+  below                                         398/ 410   97.1%   dates 3
+Calls of the second wearer, credited on its own tag, so a strong call nearby
+  surface                                         5/  61    8.2%   dates 4
+  below                                         125/ 128   97.7%   dates 3
+Only calls with one of the other kind within 2 minutes
+  surface                                        23/  65   35.4%   dates 2
+  below                                         126/ 133   94.7%   dates 2
+    sw090a hears sw090b: surface 4/42  below 49/53
+    sw090b hears sw090a: surface 18/21  below 54/57
+    sw119b hears sw119a: surface 1/2  below 23/23

@@ -1,0 +1,47 @@
+$ hush.py clall.txt retag.csv --old S06
+departure from clicks against pressure, 52 dives: median -3 s, within 30 s 85%, within 60 s 100%
+27 dives, a coda in the 2 min before 1, in the 2 min after 17; only after 16, only before 0, one-sided p 0.0000
+
+$ hush.py clall.txt retag.csv --plan
+22 dives on 7 tags and 5 dates: 14_106a 4, 14_106b 1, 14_114b 6, 15_085a 3, 15_097a 0, 15_100a 1, 15_100b 3, 16_103a 4, 16_115b 0
+  if a coda comes before 10% and after 50% of dives: found in 85%
+  if a coda comes before 10% and after 40% of dives: found in 64%
+  if a coda comes before 10% and after 30% of dives: found in 33%
+  if a coda comes before 20% and after 40% of dives: found in 27%
+
+$ hush.py clall.txt retag.csv
+22 dives, a coda in the 2 min before 1, in the 2 min after 7; only after 7, only before 1, one-sided p 0.0352
+  by date, only after / only before / dives: sw14_106 1/0/5, sw14_114 1/0/6, sw15_085 2/0/3, sw15_100 1/1/4, sw16_103 2/0/4
+  dates leaning to after 4, to before 0  -> held
+
+$ checks.py clall.txt retag.csv
+  as planned                  22 dives, a coda in the 2 min before 1, in the 2 min after 7; only after 7, only before 1, one-sided p 0.0352
+  codas of the wearer         22 dives, a coda in the 2 min before 1, in the 2 min after 7; only after 7, only before 1, one-sided p 0.0352
+  codas of others             22 dives, a coda in the 2 min before 1, in the 2 min after 6; only after 6, only before 1, one-sided p 0.0625
+  estimate moved by -60 s     22 dives, a coda in the 2 min before 0, in the 2 min after 8; only after 8, only before 0, one-sided p 0.0039
+  estimate moved by -30 s     22 dives, a coda in the 2 min before 1, in the 2 min after 7; only after 7, only before 1, one-sided p 0.0352
+  estimate moved by +30 s     22 dives, a coda in the 2 min before 3, in the 2 min after 7; only after 5, only before 1, one-sided p 0.1094
+  estimate moved by +60 s     22 dives, a coda in the 2 min before 6, in the 2 min after 7; only after 2, only before 1, one-sided p 0.5000
+  windows of one minute       22 dives, a coda in the 2 min before 1, in the 2 min after 7; only after 7, only before 1, one-sided p 0.0352
+  windows of three minutes    22 dives, a coda in the 2 min before 1, in the 2 min after 8; only after 8, only before 1, one-sided p 0.0195
+  without sw14_106            17 dives, a coda in the 2 min before 1, in the 2 min after 6; only after 6, only before 1, one-sided p 0.0625
+  without sw14_114            16 dives, a coda in the 2 min before 1, in the 2 min after 6; only after 6, only before 1, one-sided p 0.0625
+  without sw15_085            19 dives, a coda in the 2 min before 1, in the 2 min after 5; only after 5, only before 1, one-sided p 0.1094
+  without sw15_100            18 dives, a coda in the 2 min before 0, in the 2 min after 6; only after 6, only before 0, one-sided p 0.0156
+  without sw16_103            18 dives, a coda in the 2 min before 1, in the 2 min after 5; only after 5, only before 1, one-sided p 0.1094
+  dates as units: mean difference +0.31, one-sided p 0.062 (lowest possible 0.031)
+  at random times within the same hours: before 1.7, after 1.8 of 22
+
+$ after.py clall.txt retag.csv
+after: 7 of 22, at random times 1.8, as many p 0.0008
+before: 1 of 22, at random times 1.8, as few p 0.4517
+first coda after the dive: by the wearer in 4 of 7; codas in these windows, median 15
+
+$ recount.py clall.txt retag.csv
+22 dives, only after 7, only before 1
+
+$ review.py clall.txt retag.csv
+without 085a: 19 dives, a coda in the 2 min before 1, in the 2 min after 5; only after 5, only before 1, one-sided p 0.1094
+no listed coda in either window: 14 of 22
+first click at any depth: 23 dives, a coda in the 2 min before 1, in the 2 min after 7; only after 7, only before 1, one-sided p 0.0352
+without the spent dates 100 and 103: 14 dives, a coda in the 2 min before 0, in the 2 min after 4; only after 4, only before 0, one-sided p 0.0625

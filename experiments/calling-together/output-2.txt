@@ -1,0 +1,21 @@
+C. known dates, coda from 10 min before both are up to 1 min after: together 6 of 10 with a coda, apart 2 of 15; joint with a coda by chance 5.0, p as many 0.3000, as few 0.9312
+   sw14_119: together 1 of 1, apart 0 of 3
+   sw15_061: together 2 of 3, apart 1 of 1
+   sw15_078: together 0 of 0, apart 0 of 7
+   sw15_090: together 3 of 4, apart 0 of 2
+   sw15_091: together 0 of 2, apart 1 of 2
+   without sw14_119: together 5 of 9 with a coda, apart 2 of 12; joint with a coda by chance 4.8, p as many 0.6000, as few 0.8000
+   without sw15_061: together 4 of 7 with a coda, apart 1 of 14; joint with a coda by chance 2.8, p as many 0.2000, as few 0.9750
+   without sw15_090: together 3 of 6 with a coda, apart 2 of 13; joint with a coda by chance 3.0, p as many 0.7188, as few 0.7500
+   without sw15_091: together 6 of 8 with a coda, apart 1 of 13; joint with a coda by chance 4.5, p as many 0.1250, as few 0.9875
+D. new dates: 5 of 9 stays with a coda in the window, none of the 9 ended together
+   known share of joint endings after a cue 6 of 8; chance of none in 5: 0.0091
+   by date: sw14_106 1 of 3, sw14_114 0 of 1, sw15_100 0 of 1, sw16_133 4 of 4
+no decision
+   window 300 s before to 60 s after: together 6 of 10 with a coda, apart 2 of 15; joint with a coda by chance 5.0, p as many 0.3000, as few 0.9312
+   window 900 s before to 60 s after: together 6 of 10 with a coda, apart 2 of 15; joint with a coda by chance 5.0, p as many 0.3000, as few 0.9312
+   window 600 s before to 0 s after: together 4 of 10 with a coda, apart 2 of 15; joint with a coda by chance 3.6, p as many 0.5292, as few 0.8167
+   rival, came up within 60 s of each other, in place of a coda: together 5 of 10 with a coda, apart 0 of 15; joint with a coda by chance 3.1, p as many 0.0500, as few 1.0000
+   rival, came up within 120 s of each other, in place of a coda: together 5 of 10 with a coda, apart 2 of 15; joint with a coda by chance 3.3, p as many 0.1000, as few 1.0000
+   rival, came up within 300 s of each other, in place of a coda: together 9 of 10 with a coda, apart 6 of 15; joint with a coda by chance 6.7, p as many 0.0340, as few 0.9979
+   coda among those that came up within 120 s: together 5 of 5, apart 0 of 2

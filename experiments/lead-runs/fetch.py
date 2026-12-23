@@ -41,7 +41,7 @@ def download(url, cap, extra=()):
     return subprocess.run(cmd, stdout=subprocess.PIPE, check=True).stdout
 
 
-def obtain(job):
+def obtain(job, *, download=download):
     dest, digest, url, specific = job
     if dest.is_file():
         if sha256(dest.read_bytes()).hexdigest() == digest:

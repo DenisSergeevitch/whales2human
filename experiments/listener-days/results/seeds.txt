@@ -1,0 +1,17 @@
+Days needed (N80) at one call in 10, 5 and 3, by random seed. Every date reacts.
+power.py all calls    seed 1: Turn 17 7 5  Effort 52 17 9
+power.py all calls    seed 2: Turn 16 7 5  Effort 55 17 9
+power.py all calls    seed 3: Turn 17 7 5  Effort 44 16 9
+check.py all calls seed 1: all calls: dates 14 false alarms {'Voice': 0.111, 'Dive': 0.094, 'Turn': 0.064, 'Effort': 0.063} Turn 18 7 6 Effort 64 17 8
+check.py all calls seed 2: all calls: dates 14 false alarms {'Voice': 0.153, 'Dive': 0.083, 'Turn': 0.064, 'Effort': 0.053} Turn 14 7 6 Effort 33 12 7
+check.py all calls seed 3: all calls: dates 14 false alarms {'Voice': 0.187, 'Dive': 0.087, 'Turn': 0.049, 'Effort': 0.053} Turn 14 7 6 Effort 32 12 7
+power.py after silence, all calls seed 1: Effort 37 10 6
+power.py after silence, all calls seed 2: Effort 33 10 5
+power.py after silence, 5 per date seed 1: Effort 54 16 8
+power.py after silence, 5 per date seed 2: Effort 51 17 8
+power.py after silence, 10 per date seed 1: Effort 35 11 6
+power.py after silence, 10 per date seed 2: Effort 37 12 6
+check.py all calls seed 1, revised program: Effort 37 13 8
+check.py all calls after 21 silent seconds seed 1, revised program: Effort 35 10 6
+check.py 5 random calls after silence per date seed 1, revised program: Effort 60 19 9
+check.py 10 random calls after silence per date seed 1, revised program: Effort 35 11 7

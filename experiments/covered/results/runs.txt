@@ -1,0 +1,11 @@
+overlapping calls 30; the two calls start apart by at most 0.40 s
+  sw090a hears sw090b: 3 calls from 5879 to 5888 s, starts apart [0.01, 0.05, 0.11]
+  sw090b hears sw090a: 3 calls from 4429 to 4438 s, starts apart [0.01, 0.05, 0.11]
+  sw091a hears sw091b: 9 calls from 7882 to 15167 s, starts apart [0.03, 0.07, 0.09, 0.11, 0.12, 0.13, 0.21, 0.21, 0.22]
+  sw091b hears sw091a: 9 calls from 5882 to 13167 s, starts apart [0.03, 0.07, 0.09, 0.11, 0.12, 0.13, 0.21, 0.21, 0.22]
+  sw119a hears sw119b: 3 calls from 2895 to 2913 s, starts apart [0.04, 0.09, 0.4]
+  sw119b hears sw119a: 3 calls from 1026 to 1043 s, starts apart [0.04, 0.09, 0.4]
+seen from the first tag 15, from the second 15: the same overlaps
+runs of calls less than 5 s apart: 65 runs, -4 points (-16 to +5)
+runs of calls less than 60 s apart: 21 runs, -4 points (-14 to +4)
+post hoc, calls of other whales on the second tag that overlap and start more than 0.5 s apart: listed 16 of 16

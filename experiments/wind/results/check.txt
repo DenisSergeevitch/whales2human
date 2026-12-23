@@ -1,0 +1,6 @@
+Pacific                    count    expeditions 24 dates 206  rank link +0.064, turned -0.002  p 0.4591
+Mediterranean + Dominica   count    expeditions 23 dates 173  rank link +0.023, turned -0.001  p 0.8003
+Pacific                    tempo    expeditions 24 dates 206  rank link +0.051, turned -0.001  p 0.6218
+Mediterranean + Dominica   tempo    expeditions 23 dates 173  rank link -0.096, turned +0.003  p 0.4094
+Pacific                    repeats  expeditions 21 dates 178  rank link -0.076, turned +0.002  p 0.3379
+Mediterranean + Dominica   repeats  expeditions 12 dates  56  rank link -0.175, turned +0.002  p 0.2954

@@ -1,0 +1,4 @@
+Pacific, even calls of 7 or more clicks: dates 32 calls 1629  likeness at distance 1 to 5 [0.88, 0.878, 0.873, 0.863, 0.846]
+    D +0.002 (-0.022 to +0.027), p 0.9417 ; distance 1 minus 5 +0.034 (+0.011 to +0.057), p 0.0040
+Pacific, even opening and slow last gap: dates 40 calls 1678  opening gaps with each other 0.493, last gap with them 0.183
+    difference +0.310 (+0.220 to +0.400), p 0.0000 ; lower on 35 of 40 dates

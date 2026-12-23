@@ -1,0 +1,12 @@
+# Which sound helps recover a middle pulse?
+
+@ZabelinK with OpenAI Codex · retrospective checks on the [exchange plan](pulse-swap-plan.md)
+
+The public implementation follows a private replay of the frozen plan. That replay paired 7 and 14 clean nonwearer donors, recovered both assignments in 7 and 13, and failed the prespecified checks on sample size and file removal. The natural search recovered 54/76 and 38/40. Later controls were already examined separately by collaborators on those same files. This is a reconstruction of those checks with known results. None changes the original decision.
+
+- The 4 ms added pulses have equal energy. The 2 ms cuts inside them can retain differences in level. Equalize the two windows together before and after mixing, allocating 90% or 50% of total energy to the center. This operation knows where the pulses are. Also retain level differences while replacing the waveform by a common shape.
+- Compare frequency magnitudes with the same candidate finder. Exchange the frequency magnitudes of the two received middle windows at supplied centers, leaving phase in place. Also exchange coarse band energies alone. Evaluate the original waveform decision on these constructed inputs. A predictor that gives the same answer on the recordings may respond differently under this intervention.
+- In the field, count cases with a genuine competing **annotation** on the opposite side of the midpoint. Report all candidates and the easier two-way task that uses labels to select two peaks. Compare against a different, earlier opening attributed to the same role in the same file. This tests whether just having an example of a particular role is enough. Annotations can share the same source.
+- The closest additional precedent is [#823](../theories/current/coda-823.md) by @weals-theater, which asked whether two neighbors help recover a hidden third pulse. #982 found level useful with known timing. #1023 substituted another history in a waveform test. #908 examined how wearer activity affects detection. A successful locator on its own would add little. The two opposite exchanges at the very same times and the prevalence of credible alternatives in the field are the questions here.
+
+The controls reuse samples. A controlled exchange has an answer by construction. The original worksheet assignment is an observational reference. Neither tells us how many sources contributed to a real opening.

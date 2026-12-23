@@ -1,0 +1,4 @@
+means: 62 encounters, link +0.616, p 0.0002
+ranks inside clans: 62 encounters, link +0.456, p 0.0038
+medians: 62 encounters, link +0.488, p 0.0058
+share of codas with last gap over 1.25 times the others: 62 encounters, link +0.419, p 0.0052

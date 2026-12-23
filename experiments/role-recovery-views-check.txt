@@ -1,0 +1,7 @@
+first_arrival 369/874 losses 0.13274499 0.12924761 gain +0.00349738 wins 11/14 min_omit +0.0018097 shifts_ge 46/199
+first_advance 275/646 losses 0.17831585 0.17756302 gain +0.00075283 wins 7/13 min_omit -0.0001897 shifts_ge 153/199
+first_advance_only 278/651 losses 0.17882453 0.17755160 gain +0.00127293 wins 8/13 min_omit +0.0000771 shifts_ge 140/199
+last_arrival 373/873 losses 0.13506245 0.13163553 gain +0.00342693 wins 12/14 min_omit +0.0013601 shifts_ge 32/199
+last_advance 279/644 losses 0.17993936 0.17828835 gain +0.00165101 wins 8/13 min_omit +0.0004717 shifts_ge 142/199
+last_advance_only 280/650 losses 0.17958757 0.17816361 gain +0.00142396 wins 8/13 min_omit +0.0002361 shifts_ge 140/199
+Matched 6 comparisons and shift summaries, 6 duplicate timing controls, 80 daily scores and omission refits, and 1194 individual shift gains.

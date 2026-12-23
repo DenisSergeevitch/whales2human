@@ -1,0 +1,6 @@
+whale A: seconds of pause tell marked from unmarked deep minutes until 15:30, AUC 0.90; evening runs of pauses while deep 51
+whale B: seconds of pause tell marked from unmarked deep minutes until 15:30, AUC 0.89; evening runs of pauses while deep 13
+whale C: seconds of pause tell marked from unmarked deep minutes until 15:30, AUC 0.84; evening runs of pauses while deep 26
+evening rows 679, 97 after a first pause; whale A feeding 214, 41
+all whales, found at p .025 if planted: 0.00 m/s 3%, 0.05 m/s 20%, 0.10 m/s 62%, 0.15 m/s 93%, 0.20 m/s 100%, 0.28 m/s 100%
+whale A, found at p .025 if planted: 0.00 m/s 2%, 0.05 m/s 8%, 0.10 m/s 27%, 0.15 m/s 59%, 0.20 m/s 82%, 0.28 m/s 98%

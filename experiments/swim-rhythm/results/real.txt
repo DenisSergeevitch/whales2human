@@ -1,0 +1,35 @@
+P1 own codas: mean u 0.6611  p 0.0150  dates 9
+  calls scored 279  tags without a comparison {'sw061b': 154, 'sw078a': 26, 'sw085a': 61, 'sw090a': 71}
+  without 2015-04-01: mean u 0.7013  p 0.0040
+  2014-04-16 u 0.836  sw106a n 19 R 0.325 phase -124 sw106b n 28 R 0.137 phase 48
+  2014-04-24 u 0.865  sw114b n 22 R 0.379 phase -144
+  2014-04-29 u 0.456  sw119b n 13 R 0.146 phase 125
+  2015-03-19 u 0.446  sw078c n 10 R 0.160 phase 108
+  2015-03-31 u 0.333  sw090b n 28 R 0.143 phase 166
+  2015-04-01 u 0.339  sw091a n 22 R 0.166 phase -71 sw091b n 40 R 0.084 phase 148
+  2015-04-10 u 1.000  sw100a n 13 R 0.461 phase -140 sw100b n 34 R 0.787 phase 158
+  2016-04-12 u 0.737  sw103a n 34 R 0.267 phase 68
+  2016-05-12 u 0.939  sw133a n 16 R 0.688 phase 3
+P2 own codas, phase from before: mean u 0.5844  p 0.2627  dates 7
+  calls scored 140  tags without a comparison {'sw061b': 76, 'sw078a': 18, 'sw085a': 37, 'sw090a': 44}
+  without 2014-04-16: mean u 0.6333  p 0.1802
+  2014-04-16 u 0.290  sw106a n 10 R 0.202 phase 106 sw106b n 18 R 0.130 phase -51
+  2014-04-24 u 0.761  sw114b n 10 R 0.380 phase -163
+  2014-04-29 u 0.627  sw119b n 11 R 0.295 phase 96
+  2015-03-31 u 0.268  sw090b n 22 R 0.097 phase -113
+  2015-04-01 u 0.689  sw091b n 24 R 0.366 phase 53
+  2015-04-10 u 0.960  sw100b n 24 R 0.646 phase 166
+  2016-04-12 u 0.495  sw103a n 21 R 0.340 phase 22
+P3 other voices: mean u 0.7089  p 0.0010  dates 10
+  calls scored 611  tags without a comparison {'sw061b': 252, 'sw078a': 42, 'sw085a': 73}
+  without 2015-03-31: mean u 0.6795  p 0.0080
+  2014-04-16 u 0.865  sw106a n 13 R 0.370 phase 174 sw106b n 27 R 0.365 phase 48
+  2014-04-24 u 1.000  sw114b n 18 R 0.931 phase -79
+  2014-04-29 u 0.579  sw119b n 24 R 0.251 phase 70
+  2015-03-19 u 0.353  sw078c n 17 R 0.268 phase -4
+  2015-03-31 u 0.974  sw090a n 101 R 0.244 phase -72 sw090b n 187 R 0.236 phase 117
+  2015-04-01 u 0.641  sw091a n 19 R 0.486 phase -120 sw091b n 54 R 0.054 phase 133
+  2015-04-07 u 0.505  sw097a n 16 R 0.233 phase 160
+  2015-04-10 u 0.814  sw100b n 70 R 0.206 phase -170
+  2016-04-12 u 0.834  sw103a n 51 R 0.254 phase 14
+  2016-04-24 u 0.524  sw115b n 14 R 0.290 phase -2

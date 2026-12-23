@@ -9,7 +9,13 @@ use an external folder for roughly 905 MB of inputs and all row outputs.
 The download helper reads the link from Marques's pinned supplement as
 text. It never runs R. Alternatively put the author's `clall.txt` at the
 top of D and the ten listed Mendeley v2 files under `D/S06/`.
-No manual labelling or selection.
+The helper uses the [Elsevier v2 catalogue](https://elsevier.digitalcommonsdata.com/public-api/datasets/msvscjgtfp/files?folder_id=root&version=2)
+from [#1515](https://github.com/DenisSergeevitch/whales2human/pull/1515).
+For the missing half of March 2 an [original download of sw15_061cprh10.mat](https://elsevier.digitalcommonsdata.com/public-files/datasets/msvscjgtfp/files/3c1456de-323f-4367-a277-e6e1c3156c4d/file_downloaded)
+on 23 December 2026 gave 31,003,776 bytes, SHA-256
+`be609b63d2a8ba9a4d7e23b41a7eacd070009fd6d3e4eaf0a24536f62df9caa2`.
+This matches the [original pin](files.sha256). Place it under `D/S06/`
+if you have the other files. No manual labelling or selection.
 
 ```sh
 D=../heading-data
@@ -40,6 +46,18 @@ qualifying gaps in `clall.txt` (header 1). Medians are in seconds and
 angles in degrees. Positive `prior` means closing over the preceding
 5 s. Positive `change` means closing over the next 10 s. Filter
 `cue_loss > base_loss` for all 1,250 and 245 worse forecasts.
+
+## Retest with the compass correction
+
+Run `"$P" -I "$E/compass.py" "$D"` in the same shell.
+[This check](compass.py) reuses [@abarsegov’s repair](../compass-repair/repair.py)
+on a fresh copy of the verified April 29 tag in memory for each sign
+choice. It leaves the source files and the original scorer untouched.
+Only 119b of the ten tags here is flagged. Rebuild membership, history,
+outcomes and both logistic fits each time. The last run drops April 29
+from training and evaluation. Compare the counts and scores with the
+[retest table](../../theories/failed/search-heading.md#does-the-compass-error-explain-the-loss).
+The four rows give 440, 491, 443 and zero April 29 decisions.
 
 ## Coverage and source checks
 

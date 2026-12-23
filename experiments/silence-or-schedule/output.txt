@@ -1,0 +1,191 @@
+$ silence_or_schedule.py D --plan
+date, complete dives by whale, dives begun 3-15 min after / before a companion's, under 3 min apart
+  sw02_254 {'sw02_254a': 5, 'sw02_254b': 2, 'sw02_254c': 3} 5 5 2
+  sw14_119 {'sw14_119a': 8, 'sw14_119b': 4} 1 1 1
+  sw15_061 {'sw15_061b': 6, 'sw15_061c': 5} 2 2 2
+  sw15_078 {'sw15_078a': 7, 'sw15_078b': 2, 'sw15_078c': 7, 'sw15_078d': 24} 3 3 2
+  sw15_090 {'sw15_090a': 5, 'sw15_090b': 4} 1 1 3
+  sw15_091 {'sw15_091a': 8, 'sw15_091b': 6} 2 2 3
+  sw18_140 {'sw18_140a': 6, 'sw18_140b': 8} 1 1 2
+  sw21_215 {'sw21_215a': 8, 'sw21_215b': 6} 2 2 0
+  sw19_241 {'sw19_241a': 11, 'sw19_241b': 10} 7 7 1
+  sw17_186 {'sw17_186a': 10, 'sw17_186b': 4} 2 2 0
+window 5 min, verdicts in 400 shuffled worlds
+  near pairs (decides)  nothing  0.0  extra before  +0.1 after  -0.2   {'no early quitting': '94%', 'schedule': '2%', 'silence': '0%', 'unclear': '4%'}
+  near pairs (decides)  silence  0.4  extra before  +0.1 after  +2.3   {'no early quitting': '60%', 'schedule': '6%', 'silence': '19%', 'unclear': '16%'}
+  near pairs (decides)  silence  0.7  extra before  +0.1 after  +4.5   {'no early quitting': '26%', 'schedule': '8%', 'silence': '57%', 'unclear': '10%'}
+  near pairs (decides)  schedule 0.4  extra before  +2.1 after  +1.7   {'no early quitting': '35%', 'schedule': '48%', 'silence': '5%', 'unclear': '12%'}
+  near pairs (decides)  schedule 0.7  extra before  +3.6 after  +2.9   {'no early quitting': '6%', 'schedule': '83%', 'silence': '6%', 'unclear': '5%'}
+  new near pair         nothing  0.0  extra before  -0.0 after  -0.0   {'no early quitting': '96%', 'silence': '3%', 'unclear': '0%'}
+  new near pair         silence  0.4  extra before  -0.0 after  +0.6   {'no early quitting': '86%', 'silence': '11%', 'unclear': '3%'}
+  new near pair         silence  0.7  extra before  -0.1 after  +1.2   {'no early quitting': '76%', 'silence': '20%', 'unclear': '4%'}
+  new near pair         schedule 0.4  extra before  +0.6 after  +0.4   {'no early quitting': '76%', 'schedule': '11%', 'silence': '4%', 'unclear': '9%'}
+  new near pair         schedule 0.7  extra before  +1.0 after  +0.8   {'no early quitting': '50%', 'schedule': '33%', 'silence': '5%', 'unclear': '12%'}
+window 10 min, verdicts in 400 shuffled worlds
+  near pairs (decides)  nothing  0.0  extra before  +0.1 after  -0.1   {'no early quitting': '96%', 'schedule': '1%', 'silence': '0%', 'unclear': '2%'}
+  near pairs (decides)  silence  0.4  extra before  +0.1 after  +3.9   {'no early quitting': '59%', 'schedule': '5%', 'silence': '20%', 'unclear': '16%'}
+  near pairs (decides)  silence  0.7  extra before  +0.0 after  +7.0   {'no early quitting': '20%', 'schedule': '5%', 'silence': '62%', 'unclear': '12%'}
+  near pairs (decides)  schedule 0.4  extra before  +3.0 after  +2.3   {'no early quitting': '41%', 'schedule': '47%', 'silence': '2%', 'unclear': '10%'}
+  near pairs (decides)  schedule 0.7  extra before  +5.3 after  +3.6   {'no early quitting': '7%', 'schedule': '86%', 'silence': '2%', 'unclear': '4%'}
+  new near pair         nothing  0.0  extra before  -0.0 after  -0.0   {'no early quitting': '95%', 'silence': '4%', 'unclear': '1%'}
+  new near pair         silence  0.4  extra before  -0.0 after  +1.1   {'no early quitting': '79%', 'silence': '18%', 'unclear': '3%'}
+  new near pair         silence  0.7  extra before  -0.1 after  +1.8   {'no early quitting': '60%', 'silence': '35%', 'unclear': '5%'}
+  new near pair         schedule 0.4  extra before  +0.7 after  +0.7   {'no early quitting': '71%', 'schedule': '12%', 'silence': '8%', 'unclear': '10%'}
+  new near pair         schedule 0.7  extra before  +1.3 after  +1.0   {'no early quitting': '44%', 'schedule': '36%', 'silence': '6%', 'unclear': '13%'}
+window 15 min, verdicts in 400 shuffled worlds
+  near pairs (decides)  nothing  0.0  extra before  -0.0 after  -0.0   {'no early quitting': '96%', 'silence': '2%', 'unclear': '2%'}
+  near pairs (decides)  silence  0.4  extra before  -0.1 after  +4.2   {'no early quitting': '62%', 'schedule': '2%', 'silence': '22%', 'unclear': '14%'}
+  near pairs (decides)  silence  0.7  extra before  -0.0 after  +7.2   {'no early quitting': '24%', 'schedule': '6%', 'silence': '56%', 'unclear': '15%'}
+  near pairs (decides)  schedule 0.4  extra before  +3.0 after  +2.5   {'no early quitting': '44%', 'schedule': '40%', 'silence': '4%', 'unclear': '13%'}
+  near pairs (decides)  schedule 0.7  extra before  +5.4 after  +3.8   {'no early quitting': '8%', 'schedule': '83%', 'silence': '2%', 'unclear': '8%'}
+  new near pair         nothing  0.0  extra before  -0.0 after  -0.0   {'no early quitting': '96%', 'silence': '3%', 'unclear': '0%'}
+  new near pair         silence  0.4  extra before  -0.1 after  +1.1   {'no early quitting': '84%', 'silence': '15%', 'unclear': '1%'}
+  new near pair         silence  0.7  extra before  -0.1 after  +1.9   {'no early quitting': '69%', 'silence': '26%', 'unclear': '5%'}
+  new near pair         schedule 0.4  extra before  +0.7 after  +0.6   {'no early quitting': '80%', 'schedule': '10%', 'silence': '4%', 'unclear': '6%'}
+  new near pair         schedule 0.7  extra before  +1.3 after  +1.2   {'no early quitting': '42%', 'schedule': '40%', 'silence': '5%', 'unclear': '12%'}
+
+$ silence_or_schedule.py D
+date, complete dives by whale, dives begun 3-15 min after / before a companion's, under 3 min apart
+  sw02_254 {'sw02_254a': 5, 'sw02_254b': 2, 'sw02_254c': 3} 5 5 2
+  sw14_119 {'sw14_119a': 8, 'sw14_119b': 4} 1 1 1
+  sw15_061 {'sw15_061b': 6, 'sw15_061c': 5} 2 2 2
+  sw15_078 {'sw15_078a': 7, 'sw15_078b': 2, 'sw15_078c': 7, 'sw15_078d': 24} 3 3 2
+  sw15_090 {'sw15_090a': 5, 'sw15_090b': 4} 1 1 3
+  sw15_091 {'sw15_091a': 8, 'sw15_091b': 6} 2 2 3
+  sw18_140 {'sw18_140a': 6, 'sw18_140b': 8} 1 1 2
+  sw21_215 {'sw21_215a': 8, 'sw21_215b': 6} 2 2 0
+  sw19_241 {'sw19_241a': 11, 'sw19_241b': 10} 7 7 1
+  sw17_186 {'sw17_186a': 10, 'sw17_186b': 4} 2 2 0
+dives that ended in the 10 min before / after the companion's last click, against the whale's own other dives
+  near pairs (decides)               before   3 vs  2.45 (p 0.386)  after  13 vs  8.82 (p 0.036)  both p 0.041  after-before p 0.109  -> unclear
+  reused dates                       before   3 vs  2.36 (p 0.367)  after  10 vs  4.78 (p 0.001)  both p 0.003  after-before p 0.036  -> silence
+  new near pair                      before   0 vs  0.09 (p 1.000)  after   3 vs  4.04 (p 0.761)  both p 0.778  after-before p 0.734  -> no early quitting
+  far pair                           before   0 vs  0.00 (p 1.000)  after   1 vs  0.25 (p 0.249)  both p 0.249  after-before p 0.249  -> no early quitting
+each near date, and without it
+  sw02_254                           before   1 vs  0.78 (p 0.607)  after   3 vs  1.53 (p 0.056)  both p 0.045  after-before p 0.177  -> unclear
+  sw14_119                           before   0 vs  0.00 (p 1.000)  after   1 vs  0.25 (p 0.247)  both p 0.247  after-before p 0.247  -> no early quitting
+  sw15_061                           before   0 vs  0.17 (p 1.000)  after   2 vs  0.37 (p 0.036)  both p 0.070  after-before p 0.036  -> no early quitting
+  sw15_078                           before   0 vs  0.14 (p 1.000)  after   2 vs  1.68 (p 0.434)  both p 0.484  after-before p 0.390  -> no early quitting
+  sw15_090                           before   0 vs  0.20 (p 1.000)  after   1 vs  0.58 (p 0.394)  both p 0.605  after-before p 0.394  -> no early quitting
+  sw15_091                           before   1 vs  0.43 (p 0.380)  after   0 vs  0.00 (p 1.000)  both p 0.380  after-before p 0.741  -> no early quitting
+  sw18_140                           before   0 vs  0.27 (p 1.000)  after   1 vs  0.37 (p 0.239)  both p 0.496  after-before p 0.239  -> no early quitting
+  sw21_215                           before   1 vs  0.37 (p 0.344)  after   0 vs  0.00 (p 1.000)  both p 0.344  after-before p 0.830  -> no early quitting
+  sw19_241                           before   0 vs  0.09 (p 1.000)  after   3 vs  4.04 (p 0.776)  both p 0.793  after-before p 0.755  -> no early quitting
+  without sw02_254                   before   2 vs  1.67 (p 0.429)  after  10 vs  7.29 (p 0.109)  both p 0.131  after-before p 0.182  -> no early quitting
+  without sw14_119                   before   3 vs  2.45 (p 0.376)  after  12 vs  8.57 (p 0.061)  both p 0.061  after-before p 0.153  -> no early quitting
+  without sw15_061                   before   3 vs  2.29 (p 0.346)  after  11 vs  8.45 (p 0.125)  both p 0.101  after-before p 0.244  -> no early quitting
+  without sw15_078                   before   3 vs  2.31 (p 0.351)  after  11 vs  7.14 (p 0.029)  both p 0.037  after-before p 0.114  -> unclear
+  without sw15_090                   before   3 vs  2.25 (p 0.317)  after  12 vs  8.24 (p 0.049)  both p 0.039  after-before p 0.158  -> unclear
+  without sw15_091                   before   2 vs  2.02 (p 0.517)  after  13 vs  8.82 (p 0.033)  both p 0.052  after-before p 0.069  -> no early quitting
+  without sw18_140                   before   3 vs  2.18 (p 0.332)  after  12 vs  8.45 (p 0.061)  both p 0.052  after-before p 0.171  -> no early quitting
+  without sw21_215                   before   2 vs  2.09 (p 0.563)  after  13 vs  8.82 (p 0.035)  both p 0.067  after-before p 0.066  -> no early quitting
+  without sw19_241                   before   3 vs  2.36 (p 0.358)  after  10 vs  4.78 (p 0.002)  both p 0.003  after-before p 0.043  -> silence
+near pairs, other choices
+  window 5 min                       before   1 vs  1.00 (p 0.549)  after   6 vs  4.53 (p 0.192)  both p 0.235  after-before p 0.234  -> no early quitting
+  window 15 min                      before   3 vs  2.95 (p 0.523)  after  17 vs  9.95 (p 0.005)  both p 0.009  after-before p 0.019  -> silence
+  window 20 min                      before   3 vs  2.95 (p 0.501)  after  17 vs  9.95 (p 0.006)  both p 0.015  after-before p 0.026  -> silence
+  own dives rotated, not shuffled    before   3 vs  2.45 (p 0.394)  after  13 vs  8.82 (p 0.030)  both p 0.044  after-before p 0.090  -> unclear
+  begun under 3 min after            before   6 vs  9.28 (p 0.969)  after   9 vs 10.37 (p 0.761)  both p 0.955  after-before p 0.250  -> no early quitting
+  begun 3-15 min BEFORE companion    before  13 vs 11.76 (p 0.304)  after   3 vs  2.63 (p 0.421)  both p 0.272  after-before p 0.610  -> no early quitting
+each later start: date, listener, min after companion began, own dive, companion's stop at, own other dives
+  sw02_254 sw02_254a   9.3   35.9   24.7   37 43 43 47
+  sw02_254 sw02_254a   4.7   35.9   29.7   37 43 43 47
+  sw02_254 sw02_254a   5.8   42.6   44.2   36 37 43 47
+  sw02_254 sw02_254b   5.2   45.6   44.7   34
+  sw02_254 sw02_254c   4.7   34.4   29.4   36 50
+  sw14_119 sw14_119b  13.9   27.5   20.8   35 45 48
+  sw15_061 sw15_061b  10.4   32.6   28.7   35 36 38 41 42
+  sw15_061 sw15_061b   4.2   34.9   34.4   33 36 38 41 42
+  sw15_078 sw15_078c   8.6   30.7   28.0   34 34 35 38 39 39
+  sw15_078 sw15_078c   7.6   38.6   31.8   31 34 34 35 38 39
+  sw15_078 sw15_078d   9.3   38.7   25.9   35 36 36 37 37 38 38 38 39 39 39 40 40 40 40 40 41 41 43 44 45 45 47
+  sw15_090 sw15_090a  12.9   43.2   38.1   33 42 46 47
+  sw15_091 sw15_091a   7.5   28.6   33.6   27 28 30 30 30 32 32
+  sw15_091 sw15_091b  14.9   41.5   15.2   36 41 41 42 43
+  sw18_140 sw18_140b   5.6   36.9   36.5   32 36 37 38 40 42 45
+  sw21_215 sw21_215a  12.4   40.6   17.5   31 38 38 40 41 43 43
+  sw21_215 sw21_215b   3.2   29.7   37.0   29 30 30 31 33
+  sw19_241 sw19_241a  10.1   38.2   32.3   32 33 34 35 36 38 39 40 41 44
+  sw19_241 sw19_241a  14.6   39.5   33.1   32 33 34 35 36 38 38 39 41 44
+  sw19_241 sw19_241a   7.3   38.8   28.9   32 33 34 35 36 38 38 40 41 44
+  sw19_241 sw19_241a  13.3   33.4   74.5   32 34 35 36 38 38 39 40 41 44
+  sw19_241 sw19_241a   7.8   35.1  116.9   32 33 34 36 38 38 39 40 41 44
+  sw19_241 sw19_241b  13.3   41.5   30.4   31 32 36 39 42 43 48 88 125
+  sw19_241 sw19_241b  10.2   38.9   25.3   31 32 36 42 42 43 48 88 125
+  sw17_186 sw17_186a   7.6   43.8   32.6   43 44 45 45 48 48 112 189 212
+  sw17_186 sw17_186b  13.2   35.5   29.7   37 39 40
+
+$ checks.py D
+complete runs of clicks with a visit above 20 m in the middle, so more than one dive
+  sw19_241a: 1 of 23, minutes 43
+  sw19_241b: 2 of 18, minutes 88 125
+  sw17_186a: 3 of 13, minutes 189 212 112
+reused dates: does the excess after the stop belong to listeners in general?
+    began 3-15 min later      10 vs  4.78  p 0.002
+    began 0-3 min later        8 vs 10.28  p 0.879
+    began 0-3 min earlier      6 vs  5.75  p 0.458
+    began 3-15 min earlier     3 vs  1.96  p 0.202
+    every listener together   27 vs 22.76  p 0.081
+    best of the four gaps, against the best by chance: p 0.003
+nine near dates: does the excess after the stop belong to listeners in general?
+    began 3-15 min later      13 vs  8.82  p 0.037
+    began 0-3 min later        9 vs 10.37  p 0.748
+    began 0-3 min earlier      6 vs  5.75  p 0.457
+    began 3-15 min earlier     3 vs  2.63  p 0.429
+    every listener together   31 vs 27.56  p 0.165
+    best of the four gaps, against the best by chance: p 0.117
+reused dates: could a schedule look like this?
+  a schedule that aims at the companion's stop plus some minutes, give or take 5: extra ends before and after,
+  and worlds with no more before and no fewer after than observed
+    nothing  0.0 +0 min   -0.0  +0.0   0.0%
+    aim      0.4 +0 min   +2.3  +1.6   0.5%
+    aim      0.4 +3 min   +1.3  +2.1   2.1%
+    aim      0.4 +5 min   +0.8  +2.1   2.9%
+    aim      0.7 +0 min   +3.9  +2.6   0.9%
+    aim      0.7 +3 min   +2.2  +3.6   5.5%
+    aim      0.7 +5 min   +1.3  +3.5   7.6%
+merged runs removed
+  near pairs (decides)               before   3 vs  2.45 (p 0.389)  after  13 vs  9.03 (p 0.039)  both p 0.046  after-before p 0.118  -> unclear
+  reused dates                       before   3 vs  2.36 (p 0.372)  after  10 vs  4.78 (p 0.002)  both p 0.004  after-before p 0.036  -> silence
+  new near pair                      before   0 vs  0.09 (p 1.000)  after   3 vs  4.25 (p 0.797)  both p 0.811  after-before p 0.773  -> no early quitting
+  far pair                           before   0 vs  0.00 (p 1.000)  after   1 vs  0.25 (p 0.249)  both p 0.249  after-before p 0.249  -> no early quitting
+  nine near dates, every gap
+    began 3-15 min later      13 vs  9.03  p 0.042
+    began 0-3 min later        9 vs 10.37  p 0.742
+    began 0-3 min earlier      6 vs  5.75  p 0.453
+    began 3-15 min earlier     3 vs  1.96  p 0.201
+    every listener together   31 vs 27.11  p 0.134
+    best of the four gaps, against the best by chance: p 0.143
+complete dives that begin beside a shared click
+  sw14_119a 1, sw14_119b 1, sw15_061b 2, sw15_061c 1, sw15_078c 1, sw15_078d 1, sw15_090a 3, sw15_090b 2, sw15_091a 3, sw15_091b 3, sw18_140a 1, sw18_140b 1, sw19_241a 10, sw19_241b 4
+those dives removed. Later starts left: sw02_254 5, sw14_119 1, sw15_061 2, sw15_078 3, sw15_090 1, sw15_091 2, sw18_140 1, sw21_215 2, sw19_241 2, sw17_186 2
+  near pairs (decides)               before   3 vs  3.16 (p 0.562)  after  10 vs  6.56 (p 0.022)  both p 0.069  after-before p 0.076  -> no early quitting
+  reused dates                       before   3 vs  3.16 (p 0.571)  after  10 vs  6.44 (p 0.017)  both p 0.060  after-before p 0.060  -> no early quitting
+  new near pair                      before   0 vs  0.00 (p 1.000)  after   0 vs  0.12 (p 1.000)  both p 1.000  after-before p 1.000  -> no early quitting
+  far pair                           before   0 vs  0.00 (p 1.000)  after   1 vs  0.25 (p 0.244)  both p 0.244  after-before p 0.244  -> no early quitting
+  reused dates, every gap
+    began 3-15 min later      10 vs  6.44  p 0.017
+    began 0-3 min later        4 vs  3.16  p 0.305
+    began 0-3 min earlier      1 vs  1.00  p 0.835
+    began 3-15 min earlier     3 vs  1.84  p 0.173
+    every listener together   18 vs 12.44  p 0.005
+    best of the four gaps, against the best by chance: p 0.019
+  nine near dates, every gap
+    began 3-15 min later      10 vs  6.56  p 0.023
+    began 0-3 min later        4 vs  3.16  p 0.309
+    began 0-3 min earlier      1 vs  1.00  p 0.835
+    began 3-15 min earlier     3 vs  1.84  p 0.161
+    every listener together   18 vs 12.56  p 0.012
+    best of the four gaps, against the best by chance: p 0.034
+
+$ recount.py D
+near pairs     before 3 vs 2.45  after 13 vs 8.82  p before, after, both, after-before: 0.380 0.035 0.041 0.108
+reused dates   before 3 vs 2.36  after 10 vs 4.78  p before, after, both, after-before: 0.379 0.002 0.004 0.033
+new near pair  before 0 vs 0.09  after 3 vs 4.04  p before, after, both, after-before: 1.000 0.744 0.763 0.720
+far pair       before 0 vs 0.00  after 1 vs 0.25  p before, after, both, after-before: 1.000 0.240 0.240 0.240
+reused dates, began 0-3 min later: before 6 vs 9.28, after 8 vs 10.28
+without dives that begin beside a shared click
+  near pairs: before 3 vs 3.16, after 10 vs 6.56
+  reused dates: before 3 vs 3.16, after 10 vs 6.44
+  new near pair: before 0 vs 0.00, after 0 vs 0.12
+  reused dates, began 0-3 min later: before 1 vs 1.18, after 4 vs 3.16

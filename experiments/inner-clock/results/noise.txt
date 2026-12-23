@@ -1,0 +1,14 @@
+EVEN {'Tempo': [], 'Noise': [3.68], 'Drift+': [3.7, -0.07, 1.95], 'Tilt+': [3.3, -2.34]}
+  Pacific held out: Noise over Tempo +0.0086 (p 0.4955); over Noise {'Drift+': '-0.0135 (p 0.7409)', 'Tilt+': '+0.0137 (p 0.2435)'}
+  Pacific held out: observed D +0.0202 {'Tempo': '+0.0004 (-0.0357 to +0.0368)', 'Noise': '-0.0001 (-0.0418 to +0.0367)'}
+  Pacific all: observed D +0.0271 {'Tempo': '-0.0008 (-0.0237 to +0.0230)', 'Noise': '-0.0001 (-0.0249 to +0.0230)'}
+  Dominica: Noise over Tempo +0.0069 (p 0.2420); over Noise {'Drift+': '-0.1235 (p 0.0022)', 'Tilt+': '+0.0113 (p 0.3781)'}
+  Dominica: observed D +0.0813 {'Tempo': '+0.0010 (-0.0539 to +0.0645)', 'Noise': '+0.0037 (-0.0655 to +0.0595)'}
+UNEVEN {'Tempo': [], 'Noise': [2.11], 'Drift+': [18.61, 0.35, -1.12], 'Tilt+': [1.77, -2.71], 'Sections+': [2.11, -8.31]}
+  Pacific held out: Noise over Tempo +0.0512 (p 0.0980); over Noise {'Drift+': '+0.0271 (p 0.5595)', 'Tilt+': '+0.0201 (p 0.3236)', 'Sections+': '-0.0001 (p 0.2003)'}
+  Pacific held out: observed D +0.0873 {'Tempo': '+0.0014 (-0.0579 to +0.0591)', 'Noise': '+0.0172 (-0.0316 to +0.0733)'}
+  Pacific all: observed D +0.0893 {'Tempo': '-0.0006 (-0.0328 to +0.0308)', 'Noise': '+0.0182 (-0.0156 to +0.0505)'}
+  Dominica: Noise over Tempo -0.1495 (p 0.0000); over Noise {'Drift+': '+0.0068 (p 0.5878)', 'Tilt+': '+0.0371 (p 0.0000)', 'Sections+': '-0.0001 (p 0.0001)'}
+  Dominica: observed D +0.0603 {'Tempo': '-0.0005 (-0.0408 to +0.0355)', 'Noise': '+0.0077 (-0.0321 to +0.0474)'}
+  Mediterranean: Noise over Tempo +0.1477 (p 0.0189); over Noise {'Drift+': '+0.1067 (p 0.0432)', 'Tilt+': '+0.0438 (p 0.1163)', 'Sections+': '+0.0002 (p 0.0780)'}
+  Mediterranean: observed D +0.1869 {'Tempo': '-0.0003 (-0.0892 to +0.0821)', 'Noise': '+0.0255 (-0.0543 to +0.0968)'}

@@ -1,0 +1,216 @@
+{
+ "primary": {
+  "dominica": {
+   "sharp": 62,
+   "sharp_seven": 30,
+   "mild": 362,
+   "mild_seven": 18,
+   "matched_sharp": 61,
+   "matched_seven": 29,
+   "matched_expected": 7.67
+  },
+  "older": {
+   "sharp": 11,
+   "sharp_seven": 4,
+   "mild": 271,
+   "mild_seven": 6,
+   "matched_sharp": 7,
+   "matched_seven": 4,
+   "matched_expected": 1.0
+  },
+  "may": {
+   "sharp": 16,
+   "sharp_seven": 7,
+   "mild": 70,
+   "mild_seven": 4,
+   "matched_sharp": 13,
+   "matched_seven": 4,
+   "matched_expected": 1.67
+  },
+  "birth": {
+   "sharp": 22,
+   "sharp_seven": 10,
+   "mild": 609,
+   "mild_seven": 7,
+   "matched_sharp": 21,
+   "matched_seven": 10,
+   "matched_expected": 1.67
+  },
+  "pacific": {
+   "sharp": 24,
+   "sharp_seven": 9,
+   "mild": 87,
+   "mild_seven": 9,
+   "matched_sharp": 19,
+   "matched_seven": 5,
+   "matched_expected": 4.0
+  },
+  "galapagos": {
+   "sharp": 2,
+   "sharp_seven": 0,
+   "mild": 5,
+   "mild_seven": 0,
+   "matched_sharp": 0,
+   "matched_seven": 0,
+   "matched_expected": 0.0
+  }
+ },
+ "other": {
+  "dominica_raw": {
+   "note": "every tag copy kept, no de-duplication",
+   "sharp": 68,
+   "sharp_seven": 35,
+   "mild": 380,
+   "mild_seven": 19,
+   "matched_sharp": 67,
+   "matched_seven": 34,
+   "matched_expected": 9.0
+  },
+  "dominica_first_tag": {
+   "note": "only one tag kept where tags overlap (078a, 090a, 119a; both 106 and 114 tags)",
+   "sharp": 62,
+   "sharp_seven": 30,
+   "mild": 349,
+   "mild_seven": 16,
+   "matched_sharp": 61,
+   "matched_seven": 29,
+   "matched_expected": 7.67
+  },
+  "dominica_collapse_all": {
+   "note": "duplicates collapsed, disputed groups kept as one call",
+   "sharp": 62,
+   "sharp_seven": 30,
+   "mild": 363,
+   "mild_seven": 18,
+   "matched_sharp": 61,
+   "matched_seven": 29,
+   "matched_expected": 7.67
+  },
+  "dominica_drop_all_dups": {
+   "note": "every call with any cross-tag copy removed",
+   "sharp": 57,
+   "sharp_seven": 25,
+   "mild": 345,
+   "mild_seven": 17,
+   "matched_sharp": 56,
+   "matched_seven": 24,
+   "matched_expected": 7.0
+  },
+  "dominica_10ms": {
+   "note": "copies must agree within 10 ms per gap",
+   "sharp": 62,
+   "sharp_seven": 30,
+   "mild": 359,
+   "mild_seven": 18,
+   "matched_sharp": 61,
+   "matched_seven": 29,
+   "matched_expected": 7.67
+  },
+  "pacific_no_exact_repeats": {
+   "note": "exact repeated gap rows within a date removed",
+   "sharp": 24,
+   "sharp_seven": 9,
+   "mild": 87,
+   "mild_seven": 9,
+   "matched_sharp": 19,
+   "matched_seven": 5,
+   "matched_expected": 4.0
+  },
+  "birth_no_exact_repeats": {
+   "note": "exact repeated gap rows removed",
+   "sharp": 22,
+   "sharp_seven": 10,
+   "mild": 604,
+   "mild_seven": 7,
+   "matched_sharp": 21,
+   "matched_seven": 10,
+   "matched_expected": 1.67
+  },
+  "may_all_views": {
+   "note": "140b 19, 21, 26 put back, 143a 8 still out",
+   "sharp": 16,
+   "sharp_seven": 7,
+   "mild": 76,
+   "mild_seven": 5,
+   "matched_sharp": 13,
+   "matched_seven": 4,
+   "matched_expected": 1.67
+  },
+  "dominica_exactly_seven": {
+   "note": "outcome read as exactly seven clicks",
+   "sharp": 62,
+   "sharp_seven": 12,
+   "mild": 362,
+   "mild_seven": 9,
+   "matched_sharp": 61,
+   "matched_seven": 12,
+   "matched_expected": 2.67
+  },
+  "older_exactly_seven": {
+   "note": "outcome read as exactly seven clicks",
+   "sharp": 11,
+   "sharp_seven": 2,
+   "mild": 271,
+   "mild_seven": 5,
+   "matched_sharp": 7,
+   "matched_seven": 2,
+   "matched_expected": 0.0
+  },
+  "may_exactly_seven": {
+   "note": "outcome read as exactly seven clicks",
+   "sharp": 16,
+   "sharp_seven": 1,
+   "mild": 70,
+   "mild_seven": 2,
+   "matched_sharp": 13,
+   "matched_seven": 1,
+   "matched_expected": 0.0
+  },
+  "birth_exactly_seven": {
+   "note": "outcome read as exactly seven clicks",
+   "sharp": 22,
+   "sharp_seven": 7,
+   "mild": 609,
+   "mild_seven": 1,
+   "matched_sharp": 21,
+   "matched_seven": 7,
+   "matched_expected": 0.0
+  },
+  "pacific_exactly_seven": {
+   "note": "outcome read as exactly seven clicks",
+   "sharp": 24,
+   "sharp_seven": 4,
+   "mild": 87,
+   "mild_seven": 3,
+   "matched_sharp": 19,
+   "matched_seven": 2,
+   "matched_expected": 1.0
+  },
+  "galapagos_exactly_seven": {
+   "note": "outcome read as exactly seven clicks",
+   "sharp": 2,
+   "sharp_seven": 0,
+   "mild": 5,
+   "mild_seven": 0,
+   "matched_sharp": 0,
+   "matched_seven": 0,
+   "matched_expected": 0.0
+  }
+ },
+ "dominica_duplicates": {
+  "offsets": {
+   "sw078a/sw078b": 1224.22355,
+   "sw078a/sw078c": 2466.83795,
+   "sw078b/sw078c": 1242.6144000000002,
+   "sw090a/sw090b": 1449.714,
+   "sw106a/sw106b": null,
+   "sw114a/sw114b": null,
+   "sw119a/sw119b": 1870.1607999999999
+  },
+  "collapsed_groups": 353,
+  "ambiguous_groups": 1,
+  "mismatched_pairs": 8,
+  "calls_kept": 2654,
+  "calls_all": 3030
+ }
+}

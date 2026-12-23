@@ -1,0 +1,2 @@
+silent listener  starts 34  +6.3 rank points (-3.3 to +15.9)  p 0.2037  effort x1.25  dates above zero 4/10  without sw061b +10.6 one-sided p 0.0348 (n 24)
+wearer replies   starts 25  +29.3 rank points (+18.0 to +40.5)  p 0.0001  effort x2.10  dates above zero 8/8  without sw061b +31.0 one-sided p 0.0001 (n 19)

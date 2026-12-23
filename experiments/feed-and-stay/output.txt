@@ -1,0 +1,49 @@
+== feed_and_stay.py D --plan
+clocks by depth: 21 tags, median miss at most 8.3 m, at least 47 m elsewhere; known starts within 2 s
+27 tags with buzz marks outside #1445; 185 hunts of 22 whales on 20 dates count, 114 hunts off Norway
+  spread within a whale: 2.74 buzzes, 5.07 minutes left
+  0.00 min longer per spread (0.00 per buzz): found in 6%
+  0.50 min longer per spread (0.18 per buzz): found in 26%
+  0.75 min longer per spread (0.27 per buzz): found in 44%
+  1.00 min longer per spread (0.36 per buzz): found in 62%
+  1.50 min longer per spread (0.55 per buzz): found in 92%
+  2.00 min longer per spread (0.73 per buzz): found in 99%
+
+== feed_and_stay.py D
+clocks by depth: 21 tags, median miss at most 8.3 m, at least 47 m elsewhere; known starts within 2 s
+27 tags with buzz marks outside #1445; 185 hunts of 22 whales on 20 dates count, 114 hunts off Norway
+minutes left at minute 20, per buzz made by then
+  fresh dates (decides)                          185 hunts 22 whales  +0.24  p 0.0852  two-sided 0.1782
+  95% over dates -0.14 to +0.68
+  without any one date +0.08 to +0.30
+  first buzz, depth and first depth held         185 hunts 22 whales  +0.03  p 0.4319  two-sided 0.8467
+  off Norway                                     114 hunts 14 whales  +0.36  p 0.0629  two-sided 0.1261
+  warm water                                      71 hunts  8 whales  -0.09  p 0.6549  two-sided 0.6619
+  buzzes of the hunt before instead              159 hunts 21 whales  +0.00  p 0.4930  two-sided 0.9865
+    this hunt's, same hunts                      159 hunts 21 whales  +0.09  p 0.3228  two-sided 0.6423
+  buzzes of the hunt after instead               170 hunts 21 whales  +0.41  p 0.0133  two-sided 0.0261
+    this hunt's, same hunts                      170 hunts 21 whales  +0.24  p 0.1278  two-sided 0.2503
+  decision at minute 15                          195 hunts 23 whales  +0.31  p 0.1318  two-sided 0.2665
+  decision at minute 25                          178 hunts 22 whales  +0.01  p 0.4825  two-sided 0.9608
+  decision at minute 30                          169 hunts 21 whales  +0.16  p 0.0289  two-sided 0.0580
+  all hunts, sonar or not                        267 hunts 27 whales  +0.13  p 0.1847  two-sided 0.3758
+  the four dates of #1445                         70 hunts  8 whales  +0.22  p 0.0509  two-sided 0.1052
+  mean error of the minutes left: 3.85 from the whale's other hunts, 3.89 with its buzzes
+rule: p at most .05 False | above zero without any one date True | half remains with depth and first buzz held False | above both neighbouring hunts False
+verdict: not supported
+
+== checks.py D
+clocks by depth: 21 tags, median miss at most 8.3 m, at least 47 m elsewhere; known starts within 2 s
+one thing held at a time
+  first buzz                                     185 hunts 22 whales  +0.20  p 0.1523  two-sided 0.2989
+  median depth so far                            185 hunts 22 whales  +0.15  p 0.1824  two-sided 0.3664
+  depth of the first click                       185 hunts 22 whales  +0.22  p 0.1169  two-sided 0.2302
+  minute of the first buzz instead of the count  185 hunts 22 whales  -0.16  p 0.8893  two-sided 0.2168
+other ways to score
+  with the four dates of #1445 added             255 hunts 30 whales  +0.24  p 0.0378  two-sided 0.0718
+  ranks within a whale (slope of ranks)          185 hunts 22 whales  +0.01  p 0.4379  two-sided 0.8722
+  whales with a longer stay after more buzzes: 11 of 22
+total length of the hunt: spread within a whale 5.1 min, around a mean of 39.7
+
+== recount.py D
+185 hunts of 22 whales, slope +0.2434 min per buzz, p 0.085

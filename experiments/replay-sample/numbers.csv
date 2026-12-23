@@ -1,0 +1,537 @@
+rank,stated,guide,output,how
+1,4/7,4/7 and 2/2 correct,"A {'n': 7, 'tempo': 4, 'cue': 4} changed at ms [] excluded {'pooled order': 13",printed
+1,2/2,4/7 and 2/2 correct,"A {'n': 2, 'tempo': 2, 'cue': 2} changed at ms []",printed
+1,23/6,Near/far counts 23/6 and 0/2,"B {'near': 23, 'near long': 1, 'far': 6, 'far long': 0} Brier [0.044537 0.063575]",printed
+1,0/2,Near/far counts 23/6 and 0/2,"B near/far, long near/far 0 2 0 0 Brier [0.01117284 0.01117284]",printed
+1,.044537,.044537 → .063575 in scene 3,"B {'near': 23, 'near long': 1, 'far': 6, 'far long': 0} Brier [0.044537 0.063575]",printed
+1,.063575,.044537 → .063575 in scene 3,"B {'near': 23, 'near long': 1, 'far': 6, 'far long': 0} Brier [0.044537 0.063575]",printed
+2,199,Expect 199 triples,199 162 509,printed
+2,162,162 from the original tags,199 162 509,printed
+2,509,and 509 distinct,199 162 509,printed
+2,20,Compare 20 rows of losses,20,printed
+2,.021367266,"all tags to give .021367266, .021826596, .017235083 and .021357010.",main 4 32 8 0.021367266 0.021826596 0.017235083 0.02135701,printed
+2,.021826596,"all tags to give .021367266, .021826596, .017235083 and .021357010.",main 4 32 8 0.021367266 0.021826596 0.017235083 0.02135701,printed
+2,.017235083,"all tags to give .021367266, .021826596, .017235083 and .021357010.",main 4 32 8 0.021367266 0.021826596 0.017235083 0.02135701,printed
+2,.021357010,"all tags to give .021367266, .021826596, .017235083 and .021357010.",main 4 32 8 0.021367266 0.021826596 0.017235083 0.02135701,printed
+3,268/285,268/285,"pacific: 354 eligible, 69 no forecast, 268/285 within two",printed
+3,123/129,123/129 vs 105.17,matched 123/129 vs 105.17 expected,printed
+3,105.17,123/129 vs 105.17,matched 123/129 vs 105.17 expected,printed
+3,10/13,10/13,"galapagos: 18 eligible, 5 no forecast, 10/13 within two",printed
+3,No matches,No matches,no within-date matches,printed
+3,4/4,4/4,"may: 12 eligible, 8 no forecast, 4/4 within two",printed
+3,2/2,2/2 vs 0,matched 2/2 vs 0.00 expected,printed
+3,0,2/2 vs 0,matched 2/2 vs 0.00 expected,printed
+3,79/84,79/84,"birth: 96 eligible, 12 no forecast, 79/84 within two",printed
+3,72/76,72/76 vs 42.17,matched 72/76 vs 42.17 expected,printed
+3,42.17,72/76 vs 42.17,matched 72/76 vs 42.17 expected,printed
+3,27,cover all 27 spreadsheets,worksheet checksums OK: 27,counted
+4,102,Expect 102 test calls,"train/test n, positives, dates 1267 804 10 102 59 4",printed
+4,59,59 contractions,"train/test n, positives, dates 1267 804 10 102 59 4",printed
+4,.236063,Brier .236063 to .237476,"base equal dates, pooled 0.23606276207110458",printed
+4,.237476,Brier .236063 to .237476,"step equal dates, pooled 0.23747590917580452",printed
+4,.4586,rotation tail .4586,rotation upper tail 0.4586,printed
+5,"4,306","Expect 4,306 scored Pacific codas in Q15, with 60.30 ms error for the correction versus 56.61 ms for the openi",calls 4306 dates 220 years 21 loss 60.296693391 56.612583236 53.348290047 47.594197381 48.009764150 gain -3.684110155 dateGain -3.077321148,printed
+5,60.30,"Expect 4,306 scored Pacific codas in Q15, with 60.30 ms error for the correction versus 56.61 ms for the openi",calls 4306 dates 220 years 21 loss 60.296693391 56.612583236 53.348290047 47.594197381 48.009764150 gain -3.684110155 dateGain -3.077321148,printed
+5,56.61,"Q15, with 60.30 ms error for the correction versus 56.61 ms for the opening beat.",calls 4306 dates 220 years 21 loss 60.296693391 56.612583236 53.348290047 47.594197381 48.009764150 gain -3.684110155 dateGain -3.077321148,printed
+5,−3.684110155,The checker should report a gain of −3.684110155 ms.,S02 15 1733 4306 4306 220 21 -3.684110155 dates W/T/L 20 0 200,printed
+6,71,Expect 71 training,training paired total 71,counted
+6,67,and 67 test cases,ascents.tsv lines including header: 68,counted
+6,10.865236,expect 10.865236 joint versus 11.047310,test 241 35 with buzz 16 returns 0 [ 7.4271406 10.7108135 10.8652357 11.0473105,printed
+6,11.047310,expect 10.865236 joint versus 11.047310,test 241 35 with buzz 16 returns 0 [ 7.4271406 10.7108135 10.8652357 11.0473105,printed
+6,47/304,rotation tail 47/304,primary rotations 47 304,printed
+7,131,Expect 131 Pacific dates,S02 H1 131 131 0.29908182 0.32595058 0.36127478 0.35136903,printed
+7,.29908182,"H1–H4 losses for the proposed rule are .29908182, .08123869, .18780457 and .04161449",S02 H1 131 131 0.29908182 0.32595058 0.36127478 0.35136903,printed
+7,.08123869,"H1–H4 losses for the proposed rule are .29908182, .08123869, .18780457 and .04161449",S02 H2 131 131 0.08123869 0.13682948 0.17632158 0.13895473,printed
+7,.18780457,"H1–H4 losses for the proposed rule are .29908182, .08123869, .18780457 and .04161449",S02 H3 131 131 0.18780457 0.21945226 0.23584110 0.22399100,printed
+7,.04161449,"H1–H4 losses for the proposed rule are .29908182, .08123869, .18780457 and .04161449",S02 H4 131 131 0.04161449 0.03951482 0.05123140 0.04374032,printed
+8,100,Expect 100 development and 26 later pairs,"pairs, excerpts, distinct rows, clicks 100 19 200 980",printed
+8,26,Expect 100 development and 26 later pairs,"pairs, excerpts, distinct rows, clicks 26 16 52 263",printed
+8,.50604,.50604 / .45348 / .37096 and .44980 / .38558 /,all N dates 100 5 B/tie/A 14 10 76 history first second fifth shifted* tie fourth simple boosted local* 0.5060374 0.5362209 0.4534759 0.3709645,printed
+8,.45348,.50604 / .45348 / .37096 and .44980 / .38558 /,all N dates 100 5 B/tie/A 14 10 76 history first second fifth shifted* tie fourth simple boosted local* 0.5060374 0.5362209 0.4534759 0.3709645,printed
+8,.37096,.50604 / .45348 / .37096 and .44980 / .38558 /,all N dates 100 5 B/tie/A 14 10 76 history first second fifth shifted* tie fourth simple boosted local* 0.5060374 0.5362209 0.4534759 0.3709645,printed
+8,.44980,.50604 / .45348 / .37096 and .44980 / .38558 /,all N dates 26 7 B/tie/A 7 2 17 history first second fifth shifted* tie fourth simple boosted local* 0.4497996 0.4787728 0.3855797 0.4143168,printed
+8,.38558,.50604 / .45348 / .37096 and .44980 / .38558 /,all N dates 26 7 B/tie/A 7 2 17 history first second fifth shifted* tie fourth simple boosted local* 0.4497996 0.4787728 0.3855797 0.4143168,printed
+8,.41432,.41432. Omit `--later`,all N dates 26 7 B/tie/A 7 2 17 history first second fifth shifted* tie fourth simple boosted local* 0.4497996 0.4787728 0.3855797 0.4143168,printed
+9,"4,693","4,693 external pairs",Azores 17089 4904 4693 1115,printed
+9,"2,161","2,161 forecasts",trial lines (forecasts): 2161,counted
+9,.17345440,"start .17345440, .17310377, .17384222",equal 0.1734544 0.17310377 0.17384222,printed
+9,.17310377,"start .17345440, .17310377, .17384222",equal 0.1734544 0.17310377 0.17384222,printed
+9,.17384222,"start .17345440, .17310377, .17384222",equal 0.1734544 0.17310377 0.17384222,printed
+10,11,"Expect 11 pairs, 9 robust orders, 7 strict oppositions and one later J pair appearing in both views",tests all 11 11 9.0 9 7,printed
+10,9,"Expect 11 pairs, 9 robust orders, 7 strict oppositions and one later J pair appearing in both views",tests all 11 11 9.0 9 7,printed
+10,7,"Expect 11 pairs, 9 robust orders, 7 strict oppositions and one later J pair appearing in both views",tests all 11 11 9.0 9 7,printed
+10,22,Use the fraction rows (22 and 17 of 999),permuted pilot fraction 999 0.49518620351953685 22,printed
+10,999,Use the fraction rows (22 and 17 of 999),permuted pilot fraction 999 0.49518620351953685 22,printed
+10,17,Use the fraction rows (22 and 17 of 999),permuted file fraction 999 0.5009280842614175 17,printed
+10,21,reproduce the first submission (21 and 16),permuted pilot float 999 0.49432111932111933 21,printed
+10,16,reproduce the first submission (21 and 16),permuted file float 999 0.5012171678838345 16,printed
+11,75/75,"Expect 75/75 line swaps, six abstentions per tetrahedron without direction and six correct with direction.",line False [75 0 0 75 0 0],printed
+11,six abstentions,"Expect 75/75 line swaps, six abstentions per tetrahedron without direction and six correct with direction.",wire 0.5 False [0 0 6 0 0 1] min gain -,printed
+11,six correct,"Expect 75/75 line swaps, six abstentions per tetrahedron without direction and six correct with direction.",wire 0.5 True [6 0 0 6 0 0] min gain 183.67589,printed
+11,"105, 0, 0","Held angular errors in 10, 10+17 and 10+10.5 kHz order are 105, 0, 0 and 126, 0, 0.",phase 0.5 0.35 False 0 wrong 105 [13 18 33 41] tied 132,printed
+11,"105, 0, 0","Held angular errors in 10, 10+17 and 10+10.5 kHz order are 105, 0, 0 and 126, 0, 0.",phase 0.5 0.35 False 1 wrong 0 [0 0 0 0] tied 0,printed
+11,"105, 0, 0","Held angular errors in 10, 10+17 and 10+10.5 kHz order are 105, 0, 0 and 126, 0, 0.",phase 0.5 0.35 False 2 wrong 0 [0 0 0 0] tied 0,printed
+11,"126, 0, 0","Held angular errors in 10, 10+17 and 10+10.5 kHz order are 105, 0, 0 and 126, 0, 0.",phase 0.4 0.35 False 0 wrong 126 [22 32 37 35] tied 84,printed
+11,"126, 0, 0","Held angular errors in 10, 10+17 and 10+10.5 kHz order are 105, 0, 0 and 126, 0, 0.",phase 0.4 0.35 False 1 wrong 0 [0 0 0 0] tied 0,printed
+11,"126, 0, 0","Held angular errors in 10, 10+17 and 10+10.5 kHz order are 105, 0, 0 and 126, 0, 0.",phase 0.4 0.35 False 2 wrong 0 [0 0 0 0] tied 0,printed
+12,74,Expect 74/153 third-click and 72/143 fourth-click forecasts,"band 140 n, clips 74 4",printed
+12,153,Expect 74/153 third-click and 72/143 fourth-click forecasts,"band 143 n, clips 153 9",printed
+12,72,Expect 74/153 third-click and 72/143 fourth-click forecasts,"gain 140 n, clips 72 4",printed
+12,143,Expect 74/153 third-click and 72/143 fourth-click forecasts,"gain 143 n, clips 143 9",printed
+12,six,Compare the six,score rows in check: 6,counted
+13,seven,Expect seven synthetic tests,Ran 7 tests in,printed
+13,.00005334,saves .00005334,gain 0.00005334 wins 3,printed
+13,.00033128,reports .00033128 elsewhere,gain 0.00033128 wins 3,printed
+13,−.00004183,−.00004183 with the improved history,gain -0.00004183 wins 3,printed
+13,zero,zero retained forecasts,"'prior_shared': 147, 'kept': 0}",printed
+13,13,Look for 13 flanking links,"paired before screen, after, flank links, max discrepancy 3846 3484 13",printed
+13,two,two reciprocal pairs,"flanks sw14_119 0 {'empty': 2, 'unlinked': 33} -120 {'unlinked': 35} 120 {'unlinked': 35} targets 2 all_center 0 unique 1",printed
+13,34,34-date forecast,"single dates, decisions, doubles 34 4242 421",printed
+13,.25666451,scores .25666451,global all 0.24435155 0.25400836 0.25565440 0.21463161 0.20415496 0.25666451 0.21406401,printed
+13,.21406401,.21406401 after,global all 0.24435155 0.25400836 0.25565440 0.21463161 0.20415496 0.25666451 0.21406401,printed
+13,.20415496,against .20415496,global all 0.24435155 0.25400836 0.25565440 0.21463161 0.20415496 0.25666451 0.21406401,printed
+13,"4,242","all 4,242 single-tag decisions","single dates, decisions, doubles 34 4242 421",printed
+14,213,"Expect 213 early calls, 172 later calls and 36 later switches","2023-02-15 2023-04-08 {'total': 354, 'issued': 299, 'scored': 213",printed
+14,172,"Expect 213 early calls, 172 later calls and 36 later switches","2023-04-09 2023-05-04 {'total': 333, 'issued': 264, 'scored': 172, 'switch': 36",printed
+14,36,"Expect 213 early calls, 172 later calls and 36 later switches","2023-04-09 2023-05-04 {'total': 333, 'issued': 264, 'scored': 172, 'switch': 36",printed
+14,.168175,".168175, .168601 and .164838",172 11 pooled pair run 0.16817527179944006 0.16860054196593477 0.16483778440700944,printed
+14,.168601,".168175, .168601 and .164838",172 11 pooled pair run 0.16817527179944006 0.16860054196593477 0.16483778440700944,printed
+14,.164838,".168175, .168601 and .164838",172 11 pooled pair run 0.16817527179944006 0.16860054196593477 0.16483778440700944,printed
+14,149,149 repeated pairs,149 11 pooled pair run 0.1369810050789394,printed
+14,.122,The shuffle gives a .122 upper tail,"shuffle movable, mean, at least as good, tail 127 0.1666508599114093 121 0.122",printed
+15,308,"Expect 308 unique links, 183 early",count unique links total 308,counted
+15,183,"Expect 308 unique links, 183 early",count targets by period dual-omitted=False early 183,counted
+15,36,and 36 later targets,count targets by period dual-omitted=False later 36,counted
+15,8.723918,8.723918 for trend,later trend radius coverage score 1.929360 0.818182 8.723918,printed
+15,7.496970,and 7.496970 for hold,later hold radius coverage score 2.400000 0.909091 7.496970,printed
+15,151,Removing dual focal links gives 151 and 33,count targets by period dual-omitted=True early 151,counted
+15,33,Removing dual focal links gives 151 and 33,count targets by period dual-omitted=True later 33,counted
+15,8.522500,with scores 8.522500 and 7.766667,later trend radius coverage score 3.044621 0.933333 8.522500,printed
+15,7.766667,with scores 8.522500 and 7.766667,later hold radius coverage score 2.400000 0.900000 7.766667,printed
+16,928,"Expect 928 and 6,485 calls.","selection S01 8719 {'short': 7747, 'invalid': 2, 'submillisecond': 3, 'singleton': 9, 'overlap': 30} kept 928 61",printed
+16,"6,485","Expect 928 and 6,485 calls.","selection S02 24237 {'short': 17704, 'invalid': 36, 'singleton': 12} kept 6485 206",printed
+16,668,"noninteger millisecond gap in the first six, giving 668 and 2,624 calls and 11 supported descriptions.",summary S01-fractional longest 668 35 0.03867138599698587 0.050420474257522295 0.01670248898919644 0.03190453437101385 0.06598095584342194 0.07194456543909228 0.03000485813415213 0.04406029212784158 0.03980877970277957 0.05190342938274354 supported,printed
+16,"2,624","noninteger millisecond gap in the first six, giving 668 and 2,624 calls and 11 supported descriptions.",summary S02-fractional longest 2624 97 0.024023550972705632 0.027177451123248014 0.014828516459587457 0.017872534302506505 0.0348801580214634 0.03806842342900732 0.02080157407311576 0.024379101159750102 0.02427379629533798 0.027460549572448516 supported,printed
+16,11 supported,"noninteger millisecond gap in the first six, giving 668 and 2,624 calls and 11 supported descriptions.",derived: fractional supported count 11,counted
+16,903,"the original Pacific panel. Expect 903 and 6,485 calls and nine passes.",summary S01-first longest 903 61 0.024033590955854306 0.027263323724996288 0.008921916080165685 0.015586602628729924 0.042940725651592904 0.041478763057610536 0.01887859524956299 0.023273268009301785 0.024434150805118546 0.027717712453746227 open,printed
+16,"6,485","the original Pacific panel. Expect 903 and 6,485 calls and nine passes.",summary S02 longest 6485 206 0.011119365275546175 0.012580233375741467 0.006621351407246328 0.007978470006604668 0.01646219075125945 0.01803215122816855 0.00954758982160575 0.011198580623335095 0.011173606081768352 0.012641600367818254 open,printed
+16,nine passes,"the original Pacific panel. Expect 903 and 6,485 calls and nine passes.",derived: first supported count 9,counted
+16,nine supported,"On mixed-precision data expect nine supported sensitivities, two open and six below the planned criteria.",derived: decision supported count 9,counted
+16,two open,"On mixed-precision data expect nine supported sensitivities, two open and six below the planned criteria.",derived: decision open count 2,counted
+16,six below,"On mixed-precision data expect nine supported sensitivities, two open and six below the planned criteria.",derived: decision fail count 6,counted
+16,"126,021","126,021 comparisons",derived: comparisons total 126021,counted
+17,14,Expect 14 tags,"tags, one per date: sw106a sw114b sw119b sw061b sw078a sw085a sw090b sw091b sw097a sw100b sw103a sw115b sw133b sw134a",printed
+17,one,one hash note (134a),note: sw16_134aprh13.mat is not in inputs.sha256,printed
+17,89,89 bouts,"bout accounting: {'bouts': 89, 'bouts with an empty type': 0, 'outside record': 3,",printed
+17,3,3 outside the record,"bout accounting: {'bouts': 89, 'bouts with an empty type': 0, 'outside record': 3,",printed
+17,1,1 without follow-up,'no follow-up': 1},printed
+17,6/15,"6/15, other 19/70","all bouts: 85 on 14 dates; dive within 900 s after all-1+1+3 6/15 = 0.4000, other 19/70 = 0.2714, difference +0.1286, within-tag shuffle tail 0.1834",printed
+17,19/70,"6/15, other 19/70","all bouts: 85 on 14 dates; dive within 900 s after all-1+1+3 6/15 = 0.4000, other 19/70 = 0.2714, difference +0.1286, within-tag shuffle tail 0.1834",printed
+17,+0.1286,difference +0.1286,"all bouts: 85 on 14 dates; dive within 900 s after all-1+1+3 6/15 = 0.4000, other 19/70 = 0.2714, difference +0.1286, within-tag shuffle tail 0.1834",printed
+17,0.1834,tail 0.1834,"all bouts: 85 on 14 dates; dive within 900 s after all-1+1+3 6/15 = 0.4000, other 19/70 = 0.2714, difference +0.1286, within-tag shuffle tail 0.1834",printed
+17,5/7,Shallow bouts: 5/7 and 16/35,"shallow bouts: 42; all-1+1+3 5/7 = 0.7143, other 16/35 = 0.4571, difference +0.2571, tail 0.2440",printed
+17,16/35,Shallow bouts: 5/7 and 16/35,"shallow bouts: 42; all-1+1+3 5/7 = 0.7143, other 16/35 = 0.4571, difference +0.2571, tail 0.2440",printed
+17,+0.2571,"+0.2571, tail 0.2440","shallow bouts: 42; all-1+1+3 5/7 = 0.7143, other 16/35 = 0.4571, difference +0.2571, tail 0.2440",printed
+17,0.2440,"+0.2571, tail 0.2440","shallow bouts: 42; all-1+1+3 5/7 = 0.7143, other 16/35 = 0.4571, difference +0.2571, tail 0.2440",printed
+17,+0.0410,+0.0410 to +0.3121,"leave one date out, all bouts: difference +0.0410 to +0.3121",printed
+17,+0.3121,+0.0410 to +0.3121,"leave one date out, all bouts: difference +0.0410 to +0.3121",printed
+17,0.7974,baseline log loss 0.7974,baseline log loss 0.7974; pooled gain from the chorus label -0.03038; shuffle 95th percentile +0.07041; tail 0.6120,printed
+17,0.03038,pooled gain −0.03038,baseline log loss 0.7974; pooled gain from the chorus label -0.03038; shuffle 95th percentile +0.07041; tail 0.6120,printed
+17,+0.07041,"+0.07041, tail 0.6120",baseline log loss 0.7974; pooled gain from the chorus label -0.03038; shuffle 95th percentile +0.07041; tail 0.6120,printed
+17,0.6120,"+0.07041, tail 0.6120",baseline log loss 0.7974; pooled gain from the chorus label -0.03038; shuffle 95th percentile +0.07041; tail 0.6120,printed
+17,4,4 dates with both kinds,dates with both kinds of shallow bout: 4,printed
+17,inconclusive,Verdict inconclusive,VERDICT (plan reading): inconclusive,printed
+17,13/23,13/23 and 29/101,"all tags, all bouts: bouts 124, all-1+1+3 13/23, other 29/101",printed
+17,29/101,13/23 and 29/101,"all tags, all bouts: bouts 124, all-1+1+3 13/23, other 29/101",printed
+17,6/15,6/15 and 21/70,"all-1+1+3 6/15, other 21/70, difference +0.1000, within-tag shuffle tail 0.2200",printed
+17,21/70,6/15 and 21/70,"all-1+1+3 6/15, other 21/70, difference +0.1000, within-tag shuffle tail 0.2200",printed
+17,+0.1000,"+0.1000, tail 0.2200","all-1+1+3 6/15, other 21/70, difference +0.1000, within-tag shuffle tail 0.2200",printed
+17,0.2200,"+0.1000, tail 0.2200","all-1+1+3 6/15, other 21/70, difference +0.1000, within-tag shuffle tail 0.2200",printed
+17,0.0953,−0.0953 to +0.5692,date bootstrap of the all-bouts difference: 95% -0.0953 to +0.5692,printed
+17,+0.5692,−0.0953 to +0.5692,date bootstrap of the all-bouts difference: 95% -0.0953 to +0.5692,printed
+17,287,(max 287 m),sw133b (max 287 m),printed
+17,6/10,6/10 and 19/66,"without those tags, all bouts: bouts 76, all-1+1+3 6/10, other 19/66",printed
+17,19/66,6/10 and 19/66,"without those tags, all bouts: bouts 76, all-1+1+3 6/10, other 19/66",printed
+17,two,two bouts without real follow-up,"sw103a at 21828 s (other), sw133b at 16283 s (all-1+1+3)",printed
+17,6/14,6/14 and 19/69,"those bouts treated as no follow-up, all bouts: bouts 83, all-1+1+3 6/14, other 19/69",printed
+17,19/69,6/14 and 19/69,"those bouts treated as no follow-up, all bouts: bouts 83, all-1+1+3 6/14, other 19/69",printed
+17,0.18,"Fisher power 0.18, 0.69 and 0.85","0.18 at a true rate of 0.4, 0.69 at a true rate of 0.6, 0.85 at a true rate of 0.6735",printed
+17,0.69,"Fisher power 0.18, 0.69 and 0.85","0.18 at a true rate of 0.4, 0.69 at a true rate of 0.6, 0.85 at a true rate of 0.6735",printed
+17,0.85,"Fisher power 0.18, 0.69 and 0.85","0.18 at a true rate of 0.4, 0.69 at a true rate of 0.6, 0.85 at a true rate of 0.6735",printed
+17,384,384 choices,"384 choices, 384 with both kinds of bout, difference +0.0664 to +0.4697, median +0.2510",printed
+17,+0.0664,+0.0664 to +0.4697,"384 choices, 384 with both kinds of bout, difference +0.0664 to +0.4697, median +0.2510",printed
+17,+0.4697,+0.0664 to +0.4697,"384 choices, 384 with both kinds of bout, difference +0.0664 to +0.4697, median +0.2510",printed
+17,+0.2510,median +0.2510,"384 choices, 384 with both kinds of bout, difference +0.0664 to +0.4697, median +0.2510",printed
+17,6/13,6/13 and 19/72,"all-long-1+1+3 6/13, other 19/72, difference +0.1976, within-tag shuffle tail 0.0859",printed
+17,19/72,6/13 and 19/72,"all-long-1+1+3 6/13, other 19/72, difference +0.1976, within-tag shuffle tail 0.0859",printed
+17,+0.1976,"+0.1976, tail 0.0859","all-long-1+1+3 6/13, other 19/72, difference +0.1976, within-tag shuffle tail 0.0859",printed
+17,0.0859,"+0.1976, tail 0.0859","all-long-1+1+3 6/13, other 19/72, difference +0.1976, within-tag shuffle tail 0.0859",printed
+17,two,with the two moved bouts named,all-1+1+3 bouts moved to other: sw114b at 4358 s,printed
+18,8,"Expect 8, 12, 9 and 11 cases","182a Counter({(0, 0): 8}) 0 0 0",printed
+18,12,"Expect 8, 12, 9 and 11 cases",'used': 12}) positive,printed
+18,9,"Expect 8, 12, 9 and 11 cases","'used': 9, 'missing': 4}) positive",printed
+18,11,"Expect 8, 12, 9 and 11 cases","'used': 11, 'missing': 3}) positive",printed
+18,zero,Both dates have zero,186 0 False 20 0 -0.0004512 -0.0004512,printed
+18,-0.000451,gain about -0.000451,182 0 False 20 0 -0.0004512 -0.0004512,printed
+19,0 to,"Expect later counts 0 to 20, 2 to 25 and 1 to 26 with gap rounding.",counts S03 later 0.0 20.0 21.0 17.375387 added 20,printed
+19,to 20,"Expect later counts 0 to 20, 2 to 25 and 1 to 26 with gap rounding.",counts S03 later 0.0 20.0 21.0 17.375387 added 20,printed
+19,2 to,"Expect later counts 0 to 20, 2 to 25 and 1 to 26 with gap rounding.",counts S782M later 2.0 25.0 21.0 25.53116 added 23,printed
+19,to 25,"Expect later counts 0 to 20, 2 to 25 and 1 to 26 with gap rounding.",counts S782M later 2.0 25.0 21.0 25.53116 added 23,printed
+19,1 to,"Expect later counts 0 to 20, 2 to 25 and 1 to 26 with gap rounding.",counts S04 later 1.0 26.0 28.0 24.70887097 added 25,printed
+19,to 26,"Expect later counts 0 to 20, 2 to 25 and 1 to 26 with gap rounding.",counts S04 later 1.0 26.0 28.0 24.70887097 added 25,printed
+19,"2,327","The independent check compares all four readings on each of 2,327 calls.",derived: total calls checked 2327,counted
+20,"2,267","Expect 2,267 matching lines and an empty diff.",2267,counted
+20,empty diff,"Expect 2,267 matching lines and an empty diff.",diff-exit 0,counted
+20,.564557178,".564557178 vs .569690954 on 7,407 Pacific calls",summary S02 True all 0.564557178 0.569690954 0.565604958 0.565909501 0.574843947,printed
+20,.569690954,".564557178 vs .569690954 on 7,407 Pacific calls",summary S02 True all 0.564557178 0.569690954 0.565604958 0.565909501 0.574843947,printed
+20,"7,407",".564557178 vs .569690954 on 7,407 Pacific calls",counts S02 True 5438 7684 7407 38 88 153,printed
+20,.601445043,".601445043 vs .612985892 on 1,441 Mediterranean calls",summary S782M True all 0.601445043 0.612985892 0.626247355 0.620255371 0.619877103,printed
+20,.612985892,".601445043 vs .612985892 on 1,441 Mediterranean calls",summary S782M True all 0.601445043 0.612985892 0.626247355 0.620255371 0.619877103,printed
+20,"1,441",".601445043 vs .612985892 on 1,441 Mediterranean calls",counts S782M True 2814 1484 1441 14 65 3,printed
+21,484,Expect 484 stereo pairs,stereo 484 240,printed
+21,68,68 sw061b and zero sw090a and sw090b leads at both tolerances,"summary 150 sw061b {'start': 90, 'both': 68, 'swapped': 0, 'lead': 68}",printed
+21,68,68 sw061b and zero sw090a and sw090b leads at both tolerances,"summary 1000 sw061b {'start': 176, 'both': 68, 'swapped': 0, 'lead': 68}",printed
+21,zero,68 sw061b and zero sw090a and sw090b leads at both tolerances,"summary 150 sw090a {'start': 16, 'both': 0, 'swapped': 0, 'lead': 0}",printed
+21,zero,68 sw061b and zero sw090a and sw090b leads at both tolerances,"summary 150 sw090b {'start': 16, 'both': 0, 'swapped': 0, 'lead': 0}",printed
+21,zero,68 sw061b and zero sw090a and sw090b leads at both tolerances,"summary 1000 sw090a {'start': 72, 'both': 0, 'swapped': 1, 'lead': 0}",printed
+21,zero,68 sw061b and zero sw090a and sw090b leads at both tolerances,"summary 1000 sw090b {'start': 58, 'both': 0, 'swapped': 0, 'lead': 0}",printed
+22,25,"Expect 25 candidate links and 19 accepted, split 9 and 10","rows, >=4, candidate pairs 675 671 25",printed
+22,19,"Expect 25 candidate links and 19 accepted, split 9 and 10",pooled 19 exact 2 1 3 3 positions 20 25 26 30 min lead after deletion 0 -2 -2,printed
+22,9,"Expect 25 candidate links and 19 accepted, split 9 and 10",timing sw140a_Coda_15 sw140b_Coda_19 candidates unique kept 9 9 9,printed
+22,10,"Expect 25 candidate links and 19 accepted, split 9 and 10",timing sw140a_Coda_16 sw140b_Coda_21 candidates unique kept 13 10 10,printed
+22,2,"The pooled exact counts are 2, 1, 3 and 3",pooled 19 exact 2 1 3 3 positions 20 25 26 30 min lead after deletion 0 -2 -2,printed
+22,1,"The pooled exact counts are 2, 1, 3 and 3",pooled 19 exact 2 1 3 3 positions 20 25 26 30 min lead after deletion 0 -2 -2,printed
+22,3,"The pooled exact counts are 2, 1, 3 and 3",pooled 19 exact 2 1 3 3 positions 20 25 26 30 min lead after deletion 0 -2 -2,printed
+22,3,"The pooled exact counts are 2, 1, 3 and 3",pooled 19 exact 2 1 3 3 positions 20 25 26 30 min lead after deletion 0 -2 -2,printed
+22,3,"sensitivity they are 3, 1, 4 and 3",pooled 22 exact 3 1 4 3 positions 26 26 32 33 min lead after deletion 1 -2 -1,printed
+22,1,"sensitivity they are 3, 1, 4 and 3",pooled 22 exact 3 1 4 3 positions 26 26 32 33 min lead after deletion 1 -2 -1,printed
+22,4,"sensitivity they are 3, 1, 4 and 3",pooled 22 exact 3 1 4 3 positions 26 26 32 33 min lead after deletion 1 -2 -1,printed
+22,3,"sensitivity they are 3, 1, 4 and 3",pooled 22 exact 3 1 4 3 positions 26 26 32 33 min lead after deletion 1 -2 -1,printed
+22,0,"Expect 0 and 0 exact for short snippets, 4 and 0 for long",path result direct all n exact positions 9 0 10,printed
+22,0,"Expect 0 and 0 exact for short snippets, 4 and 0 for long",path result direct all n exact positions 10 0 13,printed
+22,4,"Expect 0 and 0 exact for short snippets, 4 and 0 for long",path result long all n exact positions 9 4 22,printed
+22,0,"Expect 0 and 0 exact for short snippets, 4 and 0 for long",path result long all n exact positions 10 0 12,printed
+22,9/9,Synthetic controls give 9/9 and 10/10,"synthetic direct full, cropped, max absolute deviation of full sum from six 9 9",printed
+22,10/10,Synthetic controls give 9/9 and 10/10,"synthetic direct full, cropped, max absolute deviation of full sum from six 10 10",printed
+22,.18654,Expect independent uniform-order tails .18654 and .43926 for exact,uniform exact mean and tail 0.7916666666666666 0.18653898140017802,printed
+22,.43926,Expect independent uniform-order tails .18654 and .43926 for exact,"uniform positions mean, SD and tail 19 4.358898943540674 0.4392601118070774",printed
+22,.18944,with probability .18944 under independence,both count gates alone 0.25 0.1894414721755311,printed
+22,38,Delay gives 38/72 for exact hits and 55/72 for positions,"rotations exact delay first 1 0 0 2 0 0 1 0 0 second 1 0 3 0 1 3 2 2 0 0 pooled mean, >=, rank fraction 1.5972222222222223 38",printed
+22,55,Delay gives 38/72 for exact hits and 55/72 for positions,"rotations positions delay first 9 8 11 18 8 6 13 9 7 second 11 10 16 15 10 20 16 14 8 13 pooled mean, >=, rank fraction 23.555555555555557 55",printed
+22,3,convolution gives 3/72 for exact hits,"rotations long exact first 4 0 0 2 0 1 1 0 0 second 0 1 0 1 0 1 1 1 0 3 pooled mean, >=, rank fraction 1.3888888888888888 3",printed
+22,"287,000","The two delay hits survive 287,000 and 167,375 of 390,625",independent offsets 2 2 wins losses 287000 103625,printed
+22,"167,375","The two delay hits survive 287,000 and 167,375 of 390,625",independent offsets 13 10 wins losses 167375 223250,printed
+23,68,Expect 68 and 22 decisions,Norway 68 rows agree,printed
+23,22,Expect 68 and 22 decisions,Gulf 22 rows agree,printed
+23,.105629,.105629 and .221001 against,Brier history / cue / opposite / blanket / matched [0.11120309 0.10562862 0.10636399 0.10078952,printed
+23,.221001,.105629 and .221001 against,Brier history / cue / opposite / blanket / matched [0.22413111 0.2210006 0.22405612 0.22092561,printed
+23,.100790,against .100790 and .220926,Brier history / cue / opposite / blanket / matched [0.11120309 0.10562862 0.10636399 0.10078952,printed
+23,.220926,against .100790 and .220926,Brier history / cue / opposite / blanket / matched [0.22413111 0.2210006 0.22405612 0.22092561,printed
+23,0,in 0 and 2 cases,"single omissions, min and count <=0 [ 0.00486142 -0.00046088 -0.00611855 0.00143932] [ 0 5 68 0]",printed
+23,2,in 0 and 2 cases,"single omissions, min and count <=0 [-4.427000e-05 -3.609200e-04 -3.640502e-03 -6.747520e-04] [ 2 4 15 5]",printed
+24,single open,"Expect single open, the other three retired and the Caribbean extension retired.",decision single passes passes passes open open,printed
+24,other three retired,"Expect single open, the other three retired and the Caribbean extension retired.",decision middle passes open open retire retire,printed
+24,other three retired,"Expect single open, the other three retired and the Caribbean extension retired.",decision direct retire retire retire retire retire,printed
+24,other three retired,"Expect single open, the other three retired and the Caribbean extension retired.",decision right retire retire retire retire retire,printed
+24,extension retired,"Expect single open, the other three retired and the Caribbean extension retired.",extension single retire retire retire retire retire,printed
+24,.218960,"In the Pacific fit, Caribbean loss .218960 exceeds .212774 using all training endings.",mean single S02 S28V 1610 56 904 supported 0.231232993 0.246558782 0.2222495317 0.2531262486 0.2354611252 0.2189603231 0.2460983587 0.2521493908 0.2058547577 0.2127742019,printed
+24,.212774,"In the Pacific fit, Caribbean loss .218960 exceeds .212774 using all training endings.",mean single S02 S28V 1610 56 904 supported 0.231232993 0.246558782 0.2222495317 0.2531262486 0.2354611252 0.2189603231 0.2460983587 0.2521493908 0.2058547577 0.2127742019,printed
+24,24 original,The second command checks 24 original transfers and four additional ones,template pairs 766845 case comparisons 34552 transfers 24 max error 3.6229907962592733e-12,printed
+24,four additional,The second command checks 24 original transfers and four additional ones,S28V S01 late False 1610 pairs 1547210 max errors 2.220446049250313e-16 4.574118861455645e-14,printed
+24,four additional,The second command checks 24 original transfers and four additional ones,S28V S01 late True 1096 pairs 1053256 max errors 2.220446049250313e-16 2.930988785010413e-14,printed
+24,four additional,The second command checks 24 original transfers and four additional ones,S28V S02 late False 1610 pairs 10440850 max errors 2.220446049250313e-16 6.176170685989746e-13,printed
+24,four additional,The second command checks 24 original transfers and four additional ones,S28V S02 late True 1096 pairs 7107560 max errors 2.220446049250313e-16 2.777222896099829e-13,printed
+25,114,Expect `all 114 38 82 104 -22`,all 114 38 82 104 -22,printed
+25,38,Expect `all 114 38 82 104 -22`,all 114 38 82 104 -22,printed
+25,82,Expect `all 114 38 82 104 -22`,all 114 38 82 104 -22,printed
+25,104,Expect `all 114 38 82 104 -22`,all 114 38 82 104 -22,printed
+25,-22,Expect `all 114 38 82 104 -22`,all 114 38 82 104 -22,printed
+25,61.0,rotated mean hits: 61.0,rotated mean hits: 61.0,printed
+26,20,summary main dev conflict 20 5 0.09922501 0.07853711 0.06688785 0.07997055,summary main dev conflict 20 5 0.09922501 0.07853711 0.06688785 0.07997055,printed
+26,5,summary main dev conflict 20 5 0.09922501 0.07853711 0.06688785 0.07997055,summary main dev conflict 20 5 0.09922501 0.07853711 0.06688785 0.07997055,printed
+26,0.09922501,summary main dev conflict 20 5 0.09922501 0.07853711 0.06688785 0.07997055,summary main dev conflict 20 5 0.09922501 0.07853711 0.06688785 0.07997055,printed
+26,0.07853711,summary main dev conflict 20 5 0.09922501 0.07853711 0.06688785 0.07997055,summary main dev conflict 20 5 0.09922501 0.07853711 0.06688785 0.07997055,printed
+26,0.06688785,summary main dev conflict 20 5 0.09922501 0.07853711 0.06688785 0.07997055,summary main dev conflict 20 5 0.09922501 0.07853711 0.06688785 0.07997055,printed
+26,0.07997055,summary main dev conflict 20 5 0.09922501 0.07853711 0.06688785 0.07997055,summary main dev conflict 20 5 0.09922501 0.07853711 0.06688785 0.07997055,printed
+26,1,summary main later conflict 1 1 0.04751152 0.26644829 0.01343129 0.10946839,summary main later conflict 1 1 0.04751152 0.26644829 0.01343129 0.10946839,printed
+26,1,summary main later conflict 1 1 0.04751152 0.26644829 0.01343129 0.10946839,summary main later conflict 1 1 0.04751152 0.26644829 0.01343129 0.10946839,printed
+26,0.04751152,summary main later conflict 1 1 0.04751152 0.26644829 0.01343129 0.10946839,summary main later conflict 1 1 0.04751152 0.26644829 0.01343129 0.10946839,printed
+26,0.26644829,summary main later conflict 1 1 0.04751152 0.26644829 0.01343129 0.10946839,summary main later conflict 1 1 0.04751152 0.26644829 0.01343129 0.10946839,printed
+26,0.01343129,summary main later conflict 1 1 0.04751152 0.26644829 0.01343129 0.10946839,summary main later conflict 1 1 0.04751152 0.26644829 0.01343129 0.10946839,printed
+26,0.10946839,summary main later conflict 1 1 0.04751152 0.26644829 0.01343129 0.10946839,summary main later conflict 1 1 0.04751152 0.26644829 0.01343129 0.10946839,printed
+27,58,"Expect 58, 46 and 25 scored dates for H1 through H3.",omit H1 None 58 0.3218883 0.5474415 0.4201254,printed
+27,46,"Expect 58, 46 and 25 scored dates for H1 through H3.",omit H2 None 46 18.4260473 62.4983397 17.8523088,printed
+27,25,"Expect 58, 46 and 25 scored dates for H1 through H3.",omit H3 None 25 0.7266721 0.6372002,printed
+28,345,Expect 345 unique placements under the two-sample allowance,"summary ('reported', 0) edges, pooled, clean, unique 2211 347 345 345",printed
+28,none,none for 31 March,March 52 [] [],printed
+28,ten,The sequence check prints ten matches,"central matches 1 1317 10 10 [488, 489",printed
+28,.1602,The shared origin .1602 s gives pooled ranks 386 and 105 of 720.,omit None origin 0.1602,printed
+28,386,The shared origin .1602 s gives pooled ranks 386 and 105 of 720.,"493 0.1602 (720, 386,",printed
+28,105,The shared origin .1602 s gives pooled ranks 386 and 105 of 720.,"494 0.1602 (720, 105,",printed
+28,720,The shared origin .1602 s gives pooled ranks 386 and 105 of 720.,"494 0.1602 (720, 105,",printed
+29,815,Expect 815 S02 continuations on 101 dates and 60 S03 on 15 dates,S02 0 815 101 0.3072328149154213 0.39674099326782497 0.47467381078090803,printed
+29,101,Expect 815 S02 continuations on 101 dates and 60 S03 on 15 dates,S02 0 815 101 0.3072328149154213 0.39674099326782497 0.47467381078090803,printed
+29,60,Expect 815 S02 continuations on 101 dates and 60 S03 on 15 dates,S03 0 60 15 0.25513046893907604 0.5012078210962568 0.394943948516887,printed
+29,15,Expect 815 S02 continuations on 101 dates and 60 S03 on 15 dates,S03 0 60 15 0.25513046893907604 0.5012078210962568 0.394943948516887,printed
+29,.307233,".307233, .396741, .474674 and .255130, .501208, .394944",S02 0 815 101 0.3072328149154213 0.39674099326782497 0.47467381078090803,printed
+29,.396741,".307233, .396741, .474674 and .255130, .501208, .394944",S02 0 815 101 0.3072328149154213 0.39674099326782497 0.47467381078090803,printed
+29,.474674,".307233, .396741, .474674 and .255130, .501208, .394944",S02 0 815 101 0.3072328149154213 0.39674099326782497 0.47467381078090803,printed
+29,.255130,".307233, .396741, .474674 and .255130, .501208, .394944",S03 0 60 15 0.25513046893907604 0.5012078210962568 0.394943948516887,printed
+29,.501208,".307233, .396741, .474674 and .255130, .501208, .394944",S03 0 60 15 0.25513046893907604 0.5012078210962568 0.394943948516887,printed
+29,.394944,".307233, .396741, .474674 and .255130, .501208, .394944",S03 0 60 15 0.25513046893907604 0.5012078210962568 0.394943948516887,printed
+29,"1,744","rebuilds all 1,744 original and millisecond rows",1744 rows agree,printed
+30,171,Expect 171 training and 241 test cases,train/test 171 241 Brier,printed
+30,241,Expect 171 training and 241 test cases,train/test 171 241 Brier,printed
+30,.15734393,Brier .15734393 to .15750427,"all 241 tags 8 positive/total by flag [(87, 131), (39, 110)] prevalence projection base update 0.24446470532895154 0.180026522637952 0.1573439277856139 0.1575042695445854",printed
+30,.15750427,Brier .15734393 to .15750427,train/test 171 241 Brier 0.15734392778561415 0.15750426954458702,printed
+31,8/74,Expect 8/74 development banks,development all 74 8 59 0.18126901241912718 0.18834829126449626,printed
+31,.181269,Brier .181269 to .188348,development all 74 8 59 0.18126901241912718 0.18834829126449626,printed
+31,.188348,Brier .181269 to .188348,development all 74 8 59 0.18126901241912718 0.18834829126449626,printed
+31,791/999,791/999 rotations,rotation mean and >= observed -0.004910174368520081 791,printed
+31,1/2,then 1/2 with no updates,103a all 2 1 0 0.28449615454690785 0.28449615454690785,printed
+32,first,Expect both controls to rank first before and after resampling,1258 120000 59997 4985 aaaaa 0.99770920 1/1316 1/742,printed
+32,first,Expect both controls to rank first before and after resampling,1258 48000 23999 4985 aaaaa 0.99774198 1/1316 1/742,printed
+32,first,Expect both controls to rank first before and after resampling,1260 120000 59996 4987 aaaaa 0.99813461 1/1316 1/742,printed
+32,first,Expect both controls to rank first before and after resampling,1260 48000 23998 4987 aaaaa 0.99814904 1/1316 1/742,printed
+32,.78034413,493 to score .78034413 and rank 94/1316 overall and 79/299 within,493 48000 24017 7107 iiiii 0.78034413 94/1316 79/299,printed
+32,94/1316,493 to score .78034413 and rank 94/1316 overall and 79/299 within,493 48000 24017 7107 iiiii 0.78034413 94/1316 79/299,printed
+32,79/299,493 to score .78034413 and rank 94/1316 overall and 79/299 within,493 48000 24017 7107 iiiii 0.78034413 94/1316 79/299,printed
+33,137,"137, 46 and 12 windows",mean nearest all original 137 9 106,printed
+33,46,"137, 46 and 12 windows",mean nearest all alternate 46 6 40,printed
+33,12,"137, 46 and 12 windows",mean nearest all omitted 12 2 8,printed
+33,106,"106, 40 and 8 after",mean nearest first original 106 9 106,printed
+33,40,"106, 40 and 8 after",mean nearest first alternate 40 6 40,printed
+33,8,"106, 40 and 8 after",mean nearest first omitted 8 2 8,printed
+33,38,Check 38 date rows by QR,38,printed
+34,319,"Expect 319 training rows and 2,359 + 48 test rows","S01 {'rows': 8719, 'other length': 4609, 'short': 2, 'other year': 3789} kept 319 dates 43",printed
+34,"2,359","Expect 319 training rows and 2,359 + 48 test rows",test rows listed S02 2359,counted
+34,48,"Expect 319 training rows and 2,359 + 48 test rows",test rows listed S03 48,counted
+34,0.667728,"longest and ratio scores on S02 are 0.667728, 0.649321, 0.646295 and",S02 rows 2359 dates 195 score 0.667728 0.649321 0.646295 0.694524,printed
+34,0.649321,"longest and ratio scores on S02 are 0.667728, 0.649321, 0.646295 and",S02 rows 2359 dates 195 score 0.667728 0.649321 0.646295 0.694524,printed
+34,0.646295,"longest and ratio scores on S02 are 0.667728, 0.649321, 0.646295 and",S02 rows 2359 dates 195 score 0.667728 0.649321 0.646295 0.694524,printed
+34,0.694524,0.694524. The second command,S02 rows 2359 dates 195 score 0.667728 0.649321 0.646295 0.694524,printed
+35,293,Expect 293 forecasts and 212,primary 293 212 7 26.571776595589093 27.147942247487666 27.13967153448697 164.222656005031,printed
+35,212,Expect 293 forecasts and 212,primary 293 212 7 26.571776595589093 27.147942247487666 27.13967153448697 164.222656005031,printed
+35,26.572,"updates over seven dates with errors 26.572, 27.148, 27.140 and",primary 293 212 7 26.571776595589093 27.147942247487666 27.13967153448697 164.222656005031,printed
+35,27.148,"updates over seven dates with errors 26.572, 27.148, 27.140 and",primary 293 212 7 26.571776595589093 27.147942247487666 27.13967153448697 164.222656005031,printed
+35,27.140,"updates over seven dates with errors 26.572, 27.148, 27.140 and",primary 293 212 7 26.571776595589093 27.147942247487666 27.13967153448697 164.222656005031,printed
+35,164.223,164.223 ms for baseline,primary 293 212 7 26.571776595589093 27.147942247487666 27.13967153448697 164.222656005031,printed
+35,.786623,Expect joint bounds .786623 and,ceiling 293 218 71 0.786622729758854 0.7324922925963528 1236.5137 0.11652016149348828 0.06438726089439414,printed
+35,.008048,.008048 ms with and without,ceiling 292 217 70 0.008048182276479063 0.01748404513805953 2469.7917 0.0 0.0,printed
+36,457,"Then expect 457 flagged rows and 1,423 candidates",Rows 3933; duplicate-flagged rows 457,printed
+36,"1,423","457 flagged rows and 1,423 candidates (2 + 0 + 281 + 17 + 219 + 48 + 30 + 826 = 1,423)",all 2 0 281 17 219 48 30 826 1423 (wearer rows 1423; reconciled True),printed
+36,2,"457 flagged rows and 1,423 candidates (2 + 0 + 281 + 17 + 219 + 48 + 30 + 826 = 1,423)",all 2 0 281 17 219 48 30 826 1423 (wearer rows 1423; reconciled True),printed
+36,0,"457 flagged rows and 1,423 candidates (2 + 0 + 281 + 17 + 219 + 48 + 30 + 826 = 1,423)",all 2 0 281 17 219 48 30 826 1423 (wearer rows 1423; reconciled True),printed
+36,281,"457 flagged rows and 1,423 candidates (2 + 0 + 281 + 17 + 219 + 48 + 30 + 826 = 1,423)",all 2 0 281 17 219 48 30 826 1423 (wearer rows 1423; reconciled True),printed
+36,17,"457 flagged rows and 1,423 candidates (2 + 0 + 281 + 17 + 219 + 48 + 30 + 826 = 1,423)",all 2 0 281 17 219 48 30 826 1423 (wearer rows 1423; reconciled True),printed
+36,219,"457 flagged rows and 1,423 candidates (2 + 0 + 281 + 17 + 219 + 48 + 30 + 826 = 1,423)",all 2 0 281 17 219 48 30 826 1423 (wearer rows 1423; reconciled True),printed
+36,48,"457 flagged rows and 1,423 candidates (2 + 0 + 281 + 17 + 219 + 48 + 30 + 826 = 1,423)",all 2 0 281 17 219 48 30 826 1423 (wearer rows 1423; reconciled True),printed
+36,30,"457 flagged rows and 1,423 candidates (2 + 0 + 281 + 17 + 219 + 48 + 30 + 826 = 1,423)",all 2 0 281 17 219 48 30 826 1423 (wearer rows 1423; reconciled True),printed
+36,826,"457 flagged rows and 1,423 candidates (2 + 0 + 281 + 17 + 219 + 48 + 30 + 826 = 1,423)",all 2 0 281 17 219 48 30 826 1423 (wearer rows 1423; reconciled True),printed
+36,271,with 271 cases removed by the duplicate rule,Duplicate rule removed 271 cases that would otherwise be retained (55 cue cases),printed
+36,826,"There are 826 retained cases, 253 of them cue cases","Retained cases 826: cue 253, no annotated other-voice click in the 0.5 s 573; placebo 281",printed
+36,253,"There are 826 retained cases, 253 of them cue cases","Retained cases 826: cue 253, no annotated other-voice click in the 0.5 s 573; placebo 281",printed
+36,124,and 124 of those come from sw061b,Dominant tag sw061b (2015-03-02): 124 of 253 cue cases,printed
+36,18,"The cue cases span 18 tags, 13 dates, 56 files and 69 tag bouts","cue cases 253: tags 18, dates 13, files 56, bouts 69; largest file sw061b00 85",printed
+36,13,"The cue cases span 18 tags, 13 dates, 56 files and 69 tag bouts","cue cases 253: tags 18, dates 13, files 56, bouts 69; largest file sw061b00 85",printed
+36,56,"The cue cases span 18 tags, 13 dates, 56 files and 69 tag bouts","cue cases 253: tags 18, dates 13, files 56, bouts 69; largest file sw061b00 85",printed
+36,69,"The cue cases span 18 tags, 13 dates, 56 files and 69 tag bouts","cue cases 253: tags 18, dates 13, files 56, bouts 69; largest file sw061b00 85",printed
+36,106,all retained cases span 106 files and 126 bouts,"all retained 826: tags 20, dates 14, files 106, bouts 126; largest file sw061b00 166",printed
+36,126,all retained cases span 106 files and 126 bouts,"all retained 826: tags 20, dates 14, files 106, bouts 126; largest file sw061b00 166",printed
+36,124,"sw061b's 124 cue cases fall in 11 files and 24 bouts, with 85 in `sw061b00`","sw061b: cue 124, files 11, bouts 24, largest file sw061b00 85",printed
+36,11,"sw061b's 124 cue cases fall in 11 files and 24 bouts, with 85 in `sw061b00`","sw061b: cue 124, files 11, bouts 24, largest file sw061b00 85",printed
+36,24,"sw061b's 124 cue cases fall in 11 files and 24 bouts, with 85 in `sw061b00`","sw061b: cue 124, files 11, bouts 24, largest file sw061b00 85",printed
+36,85,"sw061b's 124 cue cases fall in 11 files and 24 bouts, with 85 in `sw061b00`","sw061b: cue 124, files 11, bouts 24, largest file sw061b00 85",printed
+36,+0.008986,"**+0.008986** (+0.90%, date bootstrap −0.87% to +3.83%)",Delta = mean y(cue) - mean y(no cue) = +0.008986 (+0.90% tempo; date bootstrap 95% -0.87% to +3.83%),printed
+36,+0.90%,"**+0.008986** (+0.90%, date bootstrap −0.87% to +3.83%)",Delta = mean y(cue) - mean y(no cue) = +0.008986 (+0.90% tempo; date bootstrap 95% -0.87% to +3.83%),printed
+36,−0.87%,"**+0.008986** (+0.90%, date bootstrap −0.87% to +3.83%)",Delta = mean y(cue) - mean y(no cue) = +0.008986 (+0.90% tempo; date bootstrap 95% -0.87% to +3.83%),printed
+36,+3.83%,"**+0.008986** (+0.90%, date bootstrap −0.87% to +3.83%)",Delta = mean y(cue) - mean y(no cue) = +0.008986 (+0.90% tempo; date bootstrap 95% -0.87% to +3.83%),printed
+36,0.01654027,Held-out MSE should be **0.01654027** for M0 and **0.01657887** for M1,"Held-out MSE: M0 0.01654027, M1 0.01657887, Mp 0.01657470, M2 0.01662394",printed
+36,0.01657887,Held-out MSE should be **0.01654027** for M0 and **0.01657887** for M1,"Held-out MSE: M0 0.01654027, M1 0.01657887, Mp 0.01657470, M2 0.01662394",printed
+36,0.1306,with permutation p **0.1306**,"Permutation p (one-sided, 10000 within-tag shuffles) = 0.1306",printed
+36,90%,Power should be 90%,"Power (+5% injected on shuffled y): G1-G3,G5 pass in 90% of 20",printed
+36,0,reverse effect supported 0 of 20 times,"Reverse (-5% injected): G1-G3,G5 pass in 0%; supported in 0 of 20",printed
+36,20,reverse effect supported 0 of 20 times,"Reverse (-5% injected): G1-G3,G5 pass in 0%; supported in 0 of 20",printed
+36,200,"Over 200 bootstrap seeds × 2,000 resamples","date bootstrap 95% over 200 seeds x 2000 resamples: lower median -0.88% (range -1.10% to -0.66%), upper median +4.13% (range +3.79% to +4.53%)",printed
+36,"2,000","Over 200 bootstrap seeds × 2,000 resamples","date bootstrap 95% over 200 seeds x 2000 resamples: lower median -0.88% (range -1.10% to -0.66%), upper median +4.13% (range +3.79% to +4.53%)",printed
+36,−0.88%,medians −0.88% and **+4.13%** (upper range +3.79% to +4.53%),"date bootstrap 95% over 200 seeds x 2000 resamples: lower median -0.88% (range -1.10% to -0.66%), upper median +4.13% (range +3.79% to +4.53%)",printed
+36,+4.13%,medians −0.88% and **+4.13%** (upper range +3.79% to +4.53%),"date bootstrap 95% over 200 seeds x 2000 resamples: lower median -0.88% (range -1.10% to -0.66%), upper median +4.13% (range +3.79% to +4.53%)",printed
+36,+3.79%,medians −0.88% and **+4.13%** (upper range +3.79% to +4.53%),"date bootstrap 95% over 200 seeds x 2000 resamples: lower median -0.88% (range -1.10% to -0.66%), upper median +4.13% (range +3.79% to +4.53%)",printed
+36,+4.53%,medians −0.88% and **+4.13%** (upper range +3.79% to +4.53%),"date bootstrap 95% over 200 seeds x 2000 resamples: lower median -0.88% (range -1.10% to -0.66%), upper median +4.13% (range +3.79% to +4.53%)",printed
+36,"200,000","One run of 200,000 resamples gives −0.89% to +4.15% (bootstrap SD 0.012104)",one run of 200000 resamples: -0.89% to +4.15%; bootstrap SD of Delta 0.012104,printed
+36,−0.89%,"One run of 200,000 resamples gives −0.89% to +4.15% (bootstrap SD 0.012104)",one run of 200000 resamples: -0.89% to +4.15%; bootstrap SD of Delta 0.012104,printed
+36,+4.15%,"One run of 200,000 resamples gives −0.89% to +4.15% (bootstrap SD 0.012104)",one run of 200000 resamples: -0.89% to +4.15%; bootstrap SD of Delta 0.012104,printed
+36,0.012104,"One run of 200,000 resamples gives −0.89% to +4.15% (bootstrap SD 0.012104)",one run of 200000 resamples: -0.89% to +4.15%; bootstrap SD of Delta 0.012104,printed
+36,"100,000","100,000 within-tag shuffles give p **0.1309**",within-tag permutation p with 100000 shuffles: 0.1309,printed
+36,0.1309,"100,000 within-tag shuffles give p **0.1309**",within-tag permutation p with 100000 shuffles: 0.1309,printed
+36,13,The per-date Δ over 13 dates has SD 0.057731 and SE 0.016012,"per-date Delta over 13 dates with both groups: SD 0.057731, SE 0.016012",printed
+36,0.057731,The per-date Δ over 13 dates has SD 0.057731 and SE 0.016012,"per-date Delta over 13 dates with both groups: SD 0.057731, SE 0.016012",printed
+36,0.016012,The per-date Δ over 13 dates has SD 0.057731 and SE 0.016012,"per-date Delta over 13 dates with both groups: SD 0.057731, SE 0.016012",printed
+36,+4.06%,80% power needs +4.06% one-sided or +4.59% two-sided (+3.06% / +3.45% with the bootstrap SE),"80% power, date SE: one-sided +4.06%, two-sided +4.59%; bootstrap SE 0.012104: one-sided +3.06%, two-sided +3.45%",printed
+36,+4.59%,80% power needs +4.06% one-sided or +4.59% two-sided (+3.06% / +3.45% with the bootstrap SE),"80% power, date SE: one-sided +4.06%, two-sided +4.59%; bootstrap SE 0.012104: one-sided +3.06%, two-sided +3.45%",printed
+36,+3.06%,80% power needs +4.06% one-sided or +4.59% two-sided (+3.06% / +3.45% with the bootstrap SE),"80% power, date SE: one-sided +4.06%, two-sided +4.59%; bootstrap SE 0.012104: one-sided +3.06%, two-sided +3.45%",printed
+36,+3.45%,80% power needs +4.06% one-sided or +4.59% two-sided (+3.06% / +3.45% with the bootstrap SE),"80% power, date SE: one-sided +4.06%, two-sided +4.59%; bootstrap SE 0.012104: one-sided +3.06%, two-sided +3.45%",printed
+36,0.11,in 0.11 / 0.36 / 0.70 / 0.99 and the permutation alone in 0.34 / 0.69 / 0.91 / 1.00,"planted +1% on within-tag shuffled y, 100 replicates: G1-G3,G5 pass 0.11; permutation p <= 0.05 0.34",printed
+36,0.34,in 0.11 / 0.36 / 0.70 / 0.99 and the permutation alone in 0.34 / 0.69 / 0.91 / 1.00,"planted +1% on within-tag shuffled y, 100 replicates: G1-G3,G5 pass 0.11; permutation p <= 0.05 0.34",printed
+36,0.36,in 0.11 / 0.36 / 0.70 / 0.99 and the permutation alone in 0.34 / 0.69 / 0.91 / 1.00,"planted +2% on within-tag shuffled y, 100 replicates: G1-G3,G5 pass 0.36; permutation p <= 0.05 0.69",printed
+36,0.69,in 0.11 / 0.36 / 0.70 / 0.99 and the permutation alone in 0.34 / 0.69 / 0.91 / 1.00,"planted +2% on within-tag shuffled y, 100 replicates: G1-G3,G5 pass 0.36; permutation p <= 0.05 0.69",printed
+36,0.70,in 0.11 / 0.36 / 0.70 / 0.99 and the permutation alone in 0.34 / 0.69 / 0.91 / 1.00,"planted +3% on within-tag shuffled y, 100 replicates: G1-G3,G5 pass 0.70; permutation p <= 0.05 0.91",printed
+36,0.91,in 0.11 / 0.36 / 0.70 / 0.99 and the permutation alone in 0.34 / 0.69 / 0.91 / 1.00,"planted +3% on within-tag shuffled y, 100 replicates: G1-G3,G5 pass 0.70; permutation p <= 0.05 0.91",printed
+36,0.99,in 0.11 / 0.36 / 0.70 / 0.99 and the permutation alone in 0.34 / 0.69 / 0.91 / 1.00,"planted +5% on within-tag shuffled y, 100 replicates: G1-G3,G5 pass 0.99; permutation p <= 0.05 1.00",printed
+36,1.00,in 0.11 / 0.36 / 0.70 / 0.99 and the permutation alone in 0.34 / 0.69 / 0.91 / 1.00,"planted +5% on within-tag shuffled y, 100 replicates: G1-G3,G5 pass 0.99; permutation p <= 0.05 1.00",printed
+36,220,gives 220 / 33 / 212 / 361 cases with mean y +0.019853 / −0.008306 / −0.000120 / +0.011489,1 | 1 | 220 | +0.019853 | +2.01%,printed
+36,+0.019853,gives 220 / 33 / 212 / 361 cases with mean y +0.019853 / −0.008306 / −0.000120 / +0.011489,1 | 1 | 220 | +0.019853 | +2.01%,printed
+36,33,gives 220 / 33 / 212 / 361 cases with mean y +0.019853 / −0.008306 / −0.000120 / +0.011489,1 | 0 | 33 | -0.008306 | -0.83%,printed
+36,−0.008306,gives 220 / 33 / 212 / 361 cases with mean y +0.019853 / −0.008306 / −0.000120 / +0.011489,1 | 0 | 33 | -0.008306 | -0.83%,printed
+36,212,gives 220 / 33 / 212 / 361 cases with mean y +0.019853 / −0.008306 / −0.000120 / +0.011489,0 | 1 | 212 | -0.000120 | -0.01%,printed
+36,−0.000120,gives 220 / 33 / 212 / 361 cases with mean y +0.019853 / −0.008306 / −0.000120 / +0.011489,0 | 1 | 212 | -0.000120 | -0.01%,printed
+36,361,gives 220 / 33 / 212 / 361 cases with mean y +0.019853 / −0.008306 / −0.000120 / +0.011489,0 | 0 | 361 | +0.011489 | +1.16%,printed
+36,+0.011489,gives 220 / 33 / 212 / 361 cases with mean y +0.019853 / −0.008306 / −0.000120 / +0.011489,0 | 0 | 361 | +0.011489 | +1.16%,printed
+36,190,"There are 190 cue cases with a click in (t0, t0 + 0.3 s], mean +0.025648","cue 1, other voice clicks in (t0, t0 + 0.3 s]: 190 cases, mean y +0.025648 (+2.60%)",printed
+36,+0.025648,"There are 190 cue cases with a click in (t0, t0 + 0.3 s], mean +0.025648","cue 1, other voice clicks in (t0, t0 + 0.3 s]: 190 cases, mean y +0.025648 (+2.60%)",printed
+36,128,Baselines are cue-overlapped in 128 of 253 cue cases and 118 of 573 others,baseline itself cue-overlapped: cue 1: 128 of 253 (50.6%); baseline cue unknown 4,printed
+36,253,Baselines are cue-overlapped in 128 of 253 cue cases and 118 of 573 others,baseline itself cue-overlapped: cue 1: 128 of 253 (50.6%); baseline cue unknown 4,printed
+36,118,Baselines are cue-overlapped in 128 of 253 cue cases and 118 of 573 others,baseline itself cue-overlapped: cue 0: 118 of 573 (20.6%); baseline cue unknown 1,printed
+36,573,Baselines are cue-overlapped in 128 of 253 cue cases and 118 of 573 others,baseline itself cue-overlapped: cue 0: 118 of 573 (20.6%); baseline cue unknown 1,printed
+36,+0.015147,Δ is +0.015147 with a clean baseline (575),"clean baseline: 575 cases (121 cue), Delta +0.015147 (+1.53%)",printed
+36,575,Δ is +0.015147 with a clean baseline (575),"clean baseline: 575 cases (121 cue), Delta +0.015147 (+1.53%)",printed
+36,−0.007638,−0.007638 with an overlapped one (246),"overlapped baseline: 246 cases (128 cue), Delta -0.007638 (-0.76%)",printed
+36,246,−0.007638 with an overlapped one (246),"overlapped baseline: 246 cases (128 cue), Delta -0.007638 (-0.76%)",printed
+36,+0.011974,+0.011974 counting unknown baselines as clean (580),"clean or unknown baseline: 580 cases, Delta +0.011974",printed
+36,580,+0.011974 counting unknown baselines as clean (580),"clean or unknown baseline: 580 cases, Delta +0.011974",printed
+36,17.27,"Cochran Q is 17.27 on 13 df (P 0.253, 5 negative of 14, 7.2 expected)","per-tag heterogeneity, tags with >= 3 cases per group: Cochran Q 17.27 on 13 df; within-tag permutation P(Q >= obs) 0.253 (10000 shuffles); negative tags 5 of 14, expected under shuffling 7.2",printed
+36,13,"Cochran Q is 17.27 on 13 df (P 0.253, 5 negative of 14, 7.2 expected)","per-tag heterogeneity, tags with >= 3 cases per group: Cochran Q 17.27 on 13 df; within-tag permutation P(Q >= obs) 0.253 (10000 shuffles); negative tags 5 of 14, expected under shuffling 7.2",printed
+36,0.253,"Cochran Q is 17.27 on 13 df (P 0.253, 5 negative of 14, 7.2 expected)","per-tag heterogeneity, tags with >= 3 cases per group: Cochran Q 17.27 on 13 df; within-tag permutation P(Q >= obs) 0.253 (10000 shuffles); negative tags 5 of 14, expected under shuffling 7.2",printed
+36,5,"Cochran Q is 17.27 on 13 df (P 0.253, 5 negative of 14, 7.2 expected)","per-tag heterogeneity, tags with >= 3 cases per group: Cochran Q 17.27 on 13 df; within-tag permutation P(Q >= obs) 0.253 (10000 shuffles); negative tags 5 of 14, expected under shuffling 7.2",printed
+36,14,"Cochran Q is 17.27 on 13 df (P 0.253, 5 negative of 14, 7.2 expected)","per-tag heterogeneity, tags with >= 3 cases per group: Cochran Q 17.27 on 13 df; within-tag permutation P(Q >= obs) 0.253 (10000 shuffles); negative tags 5 of 14, expected under shuffling 7.2",printed
+36,7.2,"Cochran Q is 17.27 on 13 df (P 0.253, 5 negative of 14, 7.2 expected)","per-tag heterogeneity, tags with >= 3 cases per group: Cochran Q 17.27 on 13 df; within-tag permutation P(Q >= obs) 0.253 (10000 shuffles); negative tags 5 of 14, expected under shuffling 7.2",printed
+36,17.49,and 17.49 on 16 df (P 0.473),"per-tag heterogeneity, tags with >= 2 cases per group: Cochran Q 17.49 on 16 df; within-tag permutation P(Q >= obs) 0.473 (10000 shuffles); negative tags 5 of 17, expected under shuffling 9.0",printed
+36,16,and 17.49 on 16 df (P 0.473),"per-tag heterogeneity, tags with >= 2 cases per group: Cochran Q 17.49 on 16 df; within-tag permutation P(Q >= obs) 0.473 (10000 shuffles); negative tags 5 of 17, expected under shuffling 9.0",printed
+36,0.473,and 17.49 on 16 df (P 0.473),"per-tag heterogeneity, tags with >= 2 cases per group: Cochran Q 17.49 on 16 df; within-tag permutation P(Q >= obs) 0.473 (10000 shuffles); negative tags 5 of 17, expected under shuffling 9.0",printed
+36,314,"Literal step 4 gives 314 ""wearer already calling"" exclusions, all on sw061b, and 598 retained (154 cue)","literal step 4: target end unknown 2, too few clicks 0, duplicate in target 281, wearer already calling 314, no recent own baseline 167, cue unknown 31, duplicate in history 30, retained 598",printed
+36,598,"Literal step 4 gives 314 ""wearer already calling"" exclusions, all on sw061b, and 598 retained (154 cue)","literal step 4: target end unknown 2, too few clicks 0, duplicate in target 281, wearer already calling 314, no recent own baseline 167, cue unknown 31, duplicate in history 30, retained 598",printed
+36,154,"and 598 retained (154 cue), Δ **+0.012987** (+1.31%, −1.29% to +4.49%), M0/M1 0.01657999 / 0.01663284, p 0.100","cue 154; Delta +0.012987 (+1.31%, date bootstrap -1.29% to +4.49%); M0 0.01657999, M1 0.01663284, gain -5.284e-05; folds b>0 14/14; p 0.1000; gain(M2 over Mp) -5.467e-05; without 2015-03-26 gain -1.231e-04; G1 pass G2 fail G3 fail G4 fail G5 fail",printed
+36,+0.012987,"and 598 retained (154 cue), Δ **+0.012987** (+1.31%, −1.29% to +4.49%), M0/M1 0.01657999 / 0.01663284, p 0.100","cue 154; Delta +0.012987 (+1.31%, date bootstrap -1.29% to +4.49%); M0 0.01657999, M1 0.01663284, gain -5.284e-05; folds b>0 14/14; p 0.1000; gain(M2 over Mp) -5.467e-05; without 2015-03-26 gain -1.231e-04; G1 pass G2 fail G3 fail G4 fail G5 fail",printed
+36,+1.31%,"and 598 retained (154 cue), Δ **+0.012987** (+1.31%, −1.29% to +4.49%), M0/M1 0.01657999 / 0.01663284, p 0.100","cue 154; Delta +0.012987 (+1.31%, date bootstrap -1.29% to +4.49%); M0 0.01657999, M1 0.01663284, gain -5.284e-05; folds b>0 14/14; p 0.1000; gain(M2 over Mp) -5.467e-05; without 2015-03-26 gain -1.231e-04; G1 pass G2 fail G3 fail G4 fail G5 fail",printed
+36,−1.29%,"nd 598 retained (154 cue), Δ **+0.012987** (+1.31%, −1.29% to +4.49%), M0/M1 0.01657999 / 0.01663284, p 0.1000","cue 154; Delta +0.012987 (+1.31%, date bootstrap -1.29% to +4.49%); M0 0.01657999, M1 0.01663284, gain -5.284e-05; folds b>0 14/14; p 0.1000; gain(M2 over Mp) -5.467e-05; without 2015-03-26 gain -1.231e-04; G1 pass G2 fail G3 fail G4 fail G5 fail",printed
+36,+4.49%,"ained (154 cue), Δ **+0.012987** (+1.31%, −1.29% to +4.49%), M0/M1 0.01657999 / 0.01663284, p 0.1000","cue 154; Delta +0.012987 (+1.31%, date bootstrap -1.29% to +4.49%); M0 0.01657999, M1 0.01663284, gain -5.284e-05; folds b>0 14/14; p 0.1000; gain(M2 over Mp) -5.467e-05; without 2015-03-26 gain -1.231e-04; G1 pass G2 fail G3 fail G4 fail G5 fail",printed
+36,0.01657999,"Δ **+0.012987** (+1.31%, −1.29% to +4.49%), M0/M1 0.01657999 / 0.01663284, p 0.1000","cue 154; Delta +0.012987 (+1.31%, date bootstrap -1.29% to +4.49%); M0 0.01657999, M1 0.01663284, gain -5.284e-05; folds b>0 14/14; p 0.1000; gain(M2 over Mp) -5.467e-05; without 2015-03-26 gain -1.231e-04; G1 pass G2 fail G3 fail G4 fail G5 fail",printed
+36,0.01663284,"** (+1.31%, −1.29% to +4.49%), M0/M1 0.01657999 / 0.01663284, p 0.1000","cue 154; Delta +0.012987 (+1.31%, date bootstrap -1.29% to +4.49%); M0 0.01657999, M1 0.01663284, gain -5.284e-05; folds b>0 14/14; p 0.1000; gain(M2 over Mp) -5.467e-05; without 2015-03-26 gain -1.231e-04; G1 pass G2 fail G3 fail G4 fail G5 fail",printed
+36,0.1000,"−1.29% to +4.49%), M0/M1 0.01657999 / 0.01663284, p 0.1000","cue 154; Delta +0.012987 (+1.31%, date bootstrap -1.29% to +4.49%); M0 0.01657999, M1 0.01663284, gain -5.284e-05; folds b>0 14/14; p 0.1000; gain(M2 over Mp) -5.467e-05; without 2015-03-26 gain -1.231e-04; G1 pass G2 fail G3 fail G4 fail G5 fail",printed
+36,58,"Literal step 6 gives 58 ""cue unknown"" and 816 retained (243 cue)","literal step 6: target end unknown 2, too few clicks 0, duplicate in target 281, wearer already calling 17, no recent own baseline 219, cue unknown 58, duplicate in history 30, retained 816",printed
+36,816,"Literal step 6 gives 58 ""cue unknown"" and 816 retained (243 cue)","literal step 6: target end unknown 2, too few clicks 0, duplicate in target 281, wearer already calling 17, no recent own baseline 219, cue unknown 58, duplicate in history 30, retained 816",printed
+36,243,"816 retained (243 cue), Δ **+0.010828**, M0/M1 0.01664302 / 0.01666571, p 0.1036","cue 243; Delta +0.010828 (+1.09%, date bootstrap -0.77% to +4.17%); M0 0.01664302, M1 0.01666571, gain -2.269e-05; folds b>0 14/14; p 0.1036; gain(M2 over Mp) -3.296e-05; without 2015-03-02 gain -6.743e-05; G1 pass G2 fail G3 fail G4 fail G5 fail",printed
+36,+0.010828,"816 retained (243 cue), Δ **+0.010828**, M0/M1 0.01664302 / 0.01666571, p 0.1036","cue 243; Delta +0.010828 (+1.09%, date bootstrap -0.77% to +4.17%); M0 0.01664302, M1 0.01666571, gain -2.269e-05; folds b>0 14/14; p 0.1036; gain(M2 over Mp) -3.296e-05; without 2015-03-02 gain -6.743e-05; G1 pass G2 fail G3 fail G4 fail G5 fail",printed
+36,0.01664302,"816 retained (243 cue), Δ **+0.010828**, M0/M1 0.01664302 / 0.01666571, p 0.1036","cue 243; Delta +0.010828 (+1.09%, date bootstrap -0.77% to +4.17%); M0 0.01664302, M1 0.01666571, gain -2.269e-05; folds b>0 14/14; p 0.1036; gain(M2 over Mp) -3.296e-05; without 2015-03-02 gain -6.743e-05; G1 pass G2 fail G3 fail G4 fail G5 fail",printed
+36,0.01666571,"816 retained (243 cue), Δ **+0.010828**, M0/M1 0.01664302 / 0.01666571, p 0.1036","cue 243; Delta +0.010828 (+1.09%, date bootstrap -0.77% to +4.17%); M0 0.01664302, M1 0.01666571, gain -2.269e-05; folds b>0 14/14; p 0.1036; gain(M2 over Mp) -3.296e-05; without 2015-03-02 gain -6.743e-05; G1 pass G2 fail G3 fail G4 fail G5 fail",printed
+36,0.1036,"816 retained (243 cue), Δ **+0.010828**, M0/M1 0.01664302 / 0.01666571, p 0.1036","cue 243; Delta +0.010828 (+1.09%, date bootstrap -0.77% to +4.17%); M0 0.01664302, M1 0.01666571, gain -2.269e-05; folds b>0 14/14; p 0.1036; gain(M2 over Mp) -3.296e-05; without 2015-03-02 gain -6.743e-05; G1 pass G2 fail G3 fail G4 fail G5 fail",printed
+36,596,Both together give 596 (152 cue),"literal steps 4 and 6: target end unknown 2, too few clicks 0, duplicate in target 281, wearer already calling 314, no recent own baseline 167, cue unknown 33, duplicate in history 30, retained 596",printed
+36,152,"596 (152 cue), Δ **+0.013890**, p 0.0896","cue 152; Delta +0.013890 (+1.40%, date bootstrap -1.21% to +4.54%); M0 0.01658871, M1 0.01663623, gain -4.753e-05; folds b>0 14/14; p 0.0896; gain(M2 over Mp) -4.843e-05; without 2015-03-26 gain -1.145e-04; G1 pass G2 fail G3 fail G4 fail G5 fail",printed
+36,+0.013890,"596 (152 cue), Δ **+0.013890**, p 0.0896","cue 152; Delta +0.013890 (+1.40%, date bootstrap -1.21% to +4.54%); M0 0.01658871, M1 0.01663623, gain -4.753e-05; folds b>0 14/14; p 0.0896; gain(M2 over Mp) -4.843e-05; without 2015-03-26 gain -1.145e-04; G1 pass G2 fail G3 fail G4 fail G5 fail",printed
+36,0.0896,"596 (152 cue), Δ **+0.013890**, p 0.0896","cue 152; Delta +0.013890 (+1.40%, date bootstrap -1.21% to +4.54%); M0 0.01658871, M1 0.01663623, gain -4.753e-05; folds b>0 14/14; p 0.0896; gain(M2 over Mp) -4.843e-05; without 2015-03-26 gain -1.145e-04; G1 pass G2 fail G3 fail G4 fail G5 fail",printed
+36,60,flags 60 of 253 cue cases and 73 of 573 others,median screen flags 60 of 253 cue cases and 73 of 573 others,printed
+36,253,flags 60 of 253 cue cases and 73 of 573 others,median screen flags 60 of 253 cue cases and 73 of 573 others,printed
+36,73,flags 60 of 253 cue cases and 73 of 573 others,median screen flags 60 of 253 cue cases and 73 of 573 others,printed
+36,573,flags 60 of 253 cue cases and 73 of 573 others,median screen flags 60 of 253 cue cases and 73 of 573 others,printed
+36,693,"Without them, 693 cases remain (193 cue), with Δ **−0.009094** (−0.91%, bootstrap −2.96% to +0.19%), M0/M1 0.0","drop median-screen cases: cases 693, cue 193; Delta -0.009094 (-0.91%, date bootstrap -2.96% to +0.19%); M0 0.00622523, M1 0.00623291, gain -7.677e-06; b -0.009094, folds b>0 0/14; p 0.8782; without 2015-03-02 gain +3.425e-05",printed
+36,193,"Without them, 693 cases remain (193 cue), with Δ **−0.009094** (−0.91%, bootstrap −2.96% to +0.19%), M0/M1 0.0","drop median-screen cases: cases 693, cue 193; Delta -0.009094 (-0.91%, date bootstrap -2.96% to +0.19%); M0 0.00622523, M1 0.00623291, gain -7.677e-06; b -0.009094, folds b>0 0/14; p 0.8782; without 2015-03-02 gain +3.425e-05",printed
+36,−0.009094,"ithout them, 693 cases remain (193 cue), with Δ **−0.009094** (−0.91%, bootstrap −2.96% to +0.19%), M0/M1 0.00","drop median-screen cases: cases 693, cue 193; Delta -0.009094 (-0.91%, date bootstrap -2.96% to +0.19%); M0 0.00622523, M1 0.00623291, gain -7.677e-06; b -0.009094, folds b>0 0/14; p 0.8782; without 2015-03-02 gain +3.425e-05",printed
+36,−0.91%,", 693 cases remain (193 cue), with Δ **−0.009094** (−0.91%, bootstrap −2.96% to +0.19%), M0/M1 0.00622523 / 0.","drop median-screen cases: cases 693, cue 193; Delta -0.009094 (-0.91%, date bootstrap -2.96% to +0.19%); M0 0.00622523, M1 0.00623291, gain -7.677e-06; b -0.009094, folds b>0 0/14; p 0.8782; without 2015-03-02 gain +3.425e-05",printed
+36,−2.96%,"(193 cue), with Δ **−0.009094** (−0.91%, bootstrap −2.96% to +0.19%), M0/M1 0.00622523 / 0.00623291 and p 0.8","drop median-screen cases: cases 693, cue 193; Delta -0.009094 (-0.91%, date bootstrap -2.96% to +0.19%); M0 0.00622523, M1 0.00623291, gain -7.677e-06; b -0.009094, folds b>0 0/14; p 0.8782; without 2015-03-02 gain +3.425e-05",printed
+36,+0.19%,", with Δ **−0.009094** (−0.91%, bootstrap −2.96% to +0.19%), M0/M1 0.00622523 / 0.00623291 and p 0.8782","drop median-screen cases: cases 693, cue 193; Delta -0.009094 (-0.91%, date bootstrap -2.96% to +0.19%); M0 0.00622523, M1 0.00623291, gain -7.677e-06; b -0.009094, folds b>0 0/14; p 0.8782; without 2015-03-02 gain +3.425e-05",printed
+36,0.00622523,"094** (−0.91%, bootstrap −2.96% to +0.19%), M0/M1 0.00622523 / 0.00623291 and p 0.8782","drop median-screen cases: cases 693, cue 193; Delta -0.009094 (-0.91%, date bootstrap -2.96% to +0.19%); M0 0.00622523, M1 0.00623291, gain -7.677e-06; b -0.009094, folds b>0 0/14; p 0.8782; without 2015-03-02 gain +3.425e-05",printed
+36,0.00623291,", bootstrap −2.96% to +0.19%), M0/M1 0.00622523 / 0.00623291 and p 0.8782","drop median-screen cases: cases 693, cue 193; Delta -0.009094 (-0.91%, date bootstrap -2.96% to +0.19%); M0 0.00622523, M1 0.00623291, gain -7.677e-06; b -0.009094, folds b>0 0/14; p 0.8782; without 2015-03-02 gain +3.425e-05",printed
+36,0.8782,"96% to +0.19%), M0/M1 0.00622523 / 0.00623291 and p 0.8782","drop median-screen cases: cases 693, cue 193; Delta -0.009094 (-0.91%, date bootstrap -2.96% to +0.19%); M0 0.00622523, M1 0.00623291, gain -7.677e-06; b -0.009094, folds b>0 0/14; p 0.8782; without 2015-03-02 gain +3.425e-05",printed
+36,21,flags 21 and 34,pairwise screen flags 21 of 253 cue cases and 34 of 573 others,printed
+36,34,flags 21 and 34,pairwise screen flags 21 of 253 cue cases and 34 of 573 others,printed
+36,771,"Without them, 771 cases remain (232 cue), with Δ **−0.007076** (−0.71%, −1.81% to −0.10%), M0/M1 0.00302000 /","drop pairwise-screen cases: cases 771, cue 232; Delta -0.007076 (-0.71%, date bootstrap -1.81% to -0.10%); M0 0.00302000, M1 0.00302637, gain -6.369e-06; b -0.007076, folds b>0 0/14; p 0.9355; without 2015-03-02 gain +2.732e-05",printed
+36,232,"Without them, 771 cases remain (232 cue), with Δ **−0.007076** (−0.71%, −1.81% to −0.10%), M0/M1 0.00302000 /","drop pairwise-screen cases: cases 771, cue 232; Delta -0.007076 (-0.71%, date bootstrap -1.81% to -0.10%); M0 0.00302000, M1 0.00302637, gain -6.369e-06; b -0.007076, folds b>0 0/14; p 0.9355; without 2015-03-02 gain +2.732e-05",printed
+36,−0.007076,"ithout them, 771 cases remain (232 cue), with Δ **−0.007076** (−0.71%, −1.81% to −0.10%), M0/M1 0.00302000 / 0","drop pairwise-screen cases: cases 771, cue 232; Delta -0.007076 (-0.71%, date bootstrap -1.81% to -0.10%); M0 0.00302000, M1 0.00302637, gain -6.369e-06; b -0.007076, folds b>0 0/14; p 0.9355; without 2015-03-02 gain +2.732e-05",printed
+36,−0.71%,", 771 cases remain (232 cue), with Δ **−0.007076** (−0.71%, −1.81% to −0.10%), M0/M1 0.00302000 / 0.00302637 a","drop pairwise-screen cases: cases 771, cue 232; Delta -0.007076 (-0.71%, date bootstrap -1.81% to -0.10%); M0 0.00302000, M1 0.00302637, gain -6.369e-06; b -0.007076, folds b>0 0/14; p 0.9355; without 2015-03-02 gain +2.732e-05",printed
+36,−1.81%,"ses remain (232 cue), with Δ **−0.007076** (−0.71%, −1.81% to −0.10%), M0/M1 0.00302000 / 0.00302637 and p 0.9","drop pairwise-screen cases: cases 771, cue 232; Delta -0.007076 (-0.71%, date bootstrap -1.81% to -0.10%); M0 0.00302000, M1 0.00302637, gain -6.369e-06; b -0.007076, folds b>0 0/14; p 0.9355; without 2015-03-02 gain +2.732e-05",printed
+36,−0.10%,"(232 cue), with Δ **−0.007076** (−0.71%, −1.81% to −0.10%), M0/M1 0.00302000 / 0.00302637 and p 0.9355","drop pairwise-screen cases: cases 771, cue 232; Delta -0.007076 (-0.71%, date bootstrap -1.81% to -0.10%); M0 0.00302000, M1 0.00302637, gain -6.369e-06; b -0.007076, folds b>0 0/14; p 0.9355; without 2015-03-02 gain +2.732e-05",printed
+36,0.00302000,"Δ **−0.007076** (−0.71%, −1.81% to −0.10%), M0/M1 0.00302000 / 0.00302637 and p 0.9355","drop pairwise-screen cases: cases 771, cue 232; Delta -0.007076 (-0.71%, date bootstrap -1.81% to -0.10%); M0 0.00302000, M1 0.00302637, gain -6.369e-06; b -0.007076, folds b>0 0/14; p 0.9355; without 2015-03-02 gain +2.732e-05",printed
+36,0.00302637,"** (−0.71%, −1.81% to −0.10%), M0/M1 0.00302000 / 0.00302637 and p 0.9355","drop pairwise-screen cases: cases 771, cue 232; Delta -0.007076 (-0.71%, date bootstrap -1.81% to -0.10%); M0 0.00302000, M1 0.00302637, gain -6.369e-06; b -0.007076, folds b>0 0/14; p 0.9355; without 2015-03-02 gain +2.732e-05",printed
+36,0.9355,"81% to −0.10%), M0/M1 0.00302000 / 0.00302637 and p 0.9355","drop pairwise-screen cases: cases 771, cue 232; Delta -0.007076 (-0.71%, date bootstrap -1.81% to -0.10%); M0 0.00302000, M1 0.00302637, gain -6.369e-06; b -0.007076, folds b>0 0/14; p 0.9355; without 2015-03-02 gain +2.732e-05",printed
+36,168,gives groups of 168 / 85 / 573 with mean y +0.006722 / +0.034874 / +0.007194,"cue, second click by t0: 168 cases, mean y +0.006722",printed
+36,+0.006722,gives groups of 168 / 85 / 573 with mean y +0.006722 / +0.034874 / +0.007194,"cue, second click by t0: 168 cases, mean y +0.006722",printed
+36,85,gives groups of 168 / 85 / 573 with mean y +0.006722 / +0.034874 / +0.007194,"cue, first click only: 85 cases, mean y +0.034874",printed
+36,+0.034874,gives groups of 168 / 85 / 573 with mean y +0.006722 / +0.034874 / +0.007194,"cue, first click only: 85 cases, mean y +0.034874",printed
+36,573,gives groups of 168 / 85 / 573 with mean y +0.006722 / +0.034874 / +0.007194,"no cue: 573 cases, mean y +0.007194",printed
+36,+0.007194,gives groups of 168 / 85 / 573 with mean y +0.006722 / +0.034874 / +0.007194,"no cue: 573 cases, mean y +0.007194",printed
+36,−0.004048,Against all other targets Δ is **−0.004048** and M0/M1 0.01654027 / 0.01657547 (p 0.6464),"cue2 vs all other targets: cases 826, cue 168; Delta -0.004048 (-0.40%, date bootstrap -1.84% to +2.72%); M0 0.01654027, M1 0.01657547, gain -3.520e-05; b -0.004048, folds b>0 2/14; p 0.6464; without 2015-03-02 gain -6.313e-05",printed
+36,0.01654027,Against all other targets Δ is **−0.004048** and M0/M1 0.01654027 / 0.01657547 (p 0.6464),"cue2 vs all other targets: cases 826, cue 168; Delta -0.004048 (-0.40%, date bootstrap -1.84% to +2.72%); M0 0.01654027, M1 0.01657547, gain -3.520e-05; b -0.004048, folds b>0 2/14; p 0.6464; without 2015-03-02 gain -6.313e-05",printed
+36,0.01657547,Against all other targets Δ is **−0.004048** and M0/M1 0.01654027 / 0.01657547 (p 0.6464),"cue2 vs all other targets: cases 826, cue 168; Delta -0.004048 (-0.40%, date bootstrap -1.84% to +2.72%); M0 0.01654027, M1 0.01657547, gain -3.520e-05; b -0.004048, folds b>0 2/14; p 0.6464; without 2015-03-02 gain -6.313e-05",printed
+36,0.6464,Against all other targets Δ is **−0.004048** and M0/M1 0.01654027 / 0.01657547 (p 0.6464),"cue2 vs all other targets: cases 826, cue 168; Delta -0.004048 (-0.40%, date bootstrap -1.84% to +2.72%); M0 0.01654027, M1 0.01657547, gain -3.520e-05; b -0.004048, folds b>0 2/14; p 0.6464; without 2015-03-02 gain -6.313e-05",printed
+36,11,recovers 11 rows and keeps the 457 flags,rows with recovered gaps: 11,printed
+36,457,recovers 11 rows and keeps the 457 flags,"duplicate-flagged rows 457; target end unknown 1, too few clicks 0, duplicate in target 281, wearer already calling 9, no recent own baseline 221, cue unknown 9, duplicate in history 30, retained 872",printed
+36,1,It gives reasons 1 / 0 / 281 / 9 / 221 / 9 / 30 / 872,"duplicate-flagged rows 457; target end unknown 1, too few clicks 0, duplicate in target 281, wearer already calling 9, no recent own baseline 221, cue unknown 9, duplicate in history 30, retained 872",printed
+36,0,It gives reasons 1 / 0 / 281 / 9 / 221 / 9 / 30 / 872,"duplicate-flagged rows 457; target end unknown 1, too few clicks 0, duplicate in target 281, wearer already calling 9, no recent own baseline 221, cue unknown 9, duplicate in history 30, retained 872",printed
+36,281,It gives reasons 1 / 0 / 281 / 9 / 221 / 9 / 30 / 872,"duplicate-flagged rows 457; target end unknown 1, too few clicks 0, duplicate in target 281, wearer already calling 9, no recent own baseline 221, cue unknown 9, duplicate in history 30, retained 872",printed
+36,9,It gives reasons 1 / 0 / 281 / 9 / 221 / 9 / 30 / 872,"duplicate-flagged rows 457; target end unknown 1, too few clicks 0, duplicate in target 281, wearer already calling 9, no recent own baseline 221, cue unknown 9, duplicate in history 30, retained 872",printed
+36,221,It gives reasons 1 / 0 / 281 / 9 / 221 / 9 / 30 / 872,"duplicate-flagged rows 457; target end unknown 1, too few clicks 0, duplicate in target 281, wearer already calling 9, no recent own baseline 221, cue unknown 9, duplicate in history 30, retained 872",printed
+36,9,It gives reasons 1 / 0 / 281 / 9 / 221 / 9 / 30 / 872,"duplicate-flagged rows 457; target end unknown 1, too few clicks 0, duplicate in target 281, wearer already calling 9, no recent own baseline 221, cue unknown 9, duplicate in history 30, retained 872",printed
+36,30,It gives reasons 1 / 0 / 281 / 9 / 221 / 9 / 30 / 872,"duplicate-flagged rows 457; target end unknown 1, too few clicks 0, duplicate in target 281, wearer already calling 9, no recent own baseline 221, cue unknown 9, duplicate in history 30, retained 872",printed
+36,872,It gives reasons 1 / 0 / 281 / 9 / 221 / 9 / 30 / 872,"duplicate-flagged rows 457; target end unknown 1, too few clicks 0, duplicate in target 281, wearer already calling 9, no recent own baseline 221, cue unknown 9, duplicate in history 30, retained 872",printed
+36,0,"with 0 original cases lost or changed and 46 added (11 cue, 33 on sw061b)","original cases lost 0, changed 0; added 46 (11 cue; by tag sw061b 33, sw085a 9, sw106a 1, sw106b 3)",printed
+36,46,"with 0 original cases lost or changed and 46 added (11 cue, 33 on sw061b)","original cases lost 0, changed 0; added 46 (11 cue; by tag sw061b 33, sw085a 9, sw106a 1, sw106b 3)",printed
+36,11,"with 0 original cases lost or changed and 46 added (11 cue, 33 on sw061b)","original cases lost 0, changed 0; added 46 (11 cue; by tag sw061b 33, sw085a 9, sw106a 1, sw106b 3)",printed
+36,33,"with 0 original cases lost or changed and 46 added (11 cue, 33 on sw061b)","original cases lost 0, changed 0; added 46 (11 cue; by tag sw061b 33, sw085a 9, sw106a 1, sw106b 3)",printed
+36,264,"There are 264 cue cases, Δ **+0.009154** and M0/M1 0.01642181 / 0.01645384 (p 0.1094)","recovered gaps: cases 872, cue 264; Delta +0.009154 (+0.92%, date bootstrap -0.98% to +3.96%); M0 0.01642181, M1 0.01645384, gain -3.203e-05; b +0.009154, folds b>0 14/14; p 0.1094; without 2015-03-02 gain -7.089e-05",printed
+36,+0.009154,"There are 264 cue cases, Δ **+0.009154** and M0/M1 0.01642181 / 0.01645384 (p 0.1094)","recovered gaps: cases 872, cue 264; Delta +0.009154 (+0.92%, date bootstrap -0.98% to +3.96%); M0 0.01642181, M1 0.01645384, gain -3.203e-05; b +0.009154, folds b>0 14/14; p 0.1094; without 2015-03-02 gain -7.089e-05",printed
+36,0.01642181,"There are 264 cue cases, Δ **+0.009154** and M0/M1 0.01642181 / 0.01645384 (p 0.1094)","recovered gaps: cases 872, cue 264; Delta +0.009154 (+0.92%, date bootstrap -0.98% to +3.96%); M0 0.01642181, M1 0.01645384, gain -3.203e-05; b +0.009154, folds b>0 14/14; p 0.1094; without 2015-03-02 gain -7.089e-05",printed
+36,0.01645384,"There are 264 cue cases, Δ **+0.009154** and M0/M1 0.01642181 / 0.01645384 (p 0.1094)","recovered gaps: cases 872, cue 264; Delta +0.009154 (+0.92%, date bootstrap -0.98% to +3.96%); M0 0.01642181, M1 0.01645384, gain -3.203e-05; b +0.009154, folds b>0 14/14; p 0.1094; without 2015-03-02 gain -7.089e-05",printed
+36,0.1094,"There are 264 cue cases, Δ **+0.009154** and M0/M1 0.01642181 / 0.01645384 (p 0.1094)","recovered gaps: cases 872, cue 264; Delta +0.009154 (+0.92%, date bootstrap -0.98% to +3.96%); M0 0.01642181, M1 0.01645384, gain -3.203e-05; b +0.009154, folds b>0 14/14; p 0.1094; without 2015-03-02 gain -7.089e-05",printed
+37,324,"Expect 324 pairs and 126 interior starts per table, then 128 and 129",Primary S01 324 126 99.817973,printed
+37,126,"Expect 324 pairs and 126 interior starts per table, then 128 and 129",Primary S01 324 126 99.817973,printed
+37,128,"Expect 324 pairs and 126 interior starts per table, then 128 and 129",none 336 128 105.327205 1.215261 0.85254,printed
+37,129,"Expect 324 pairs and 126 interior starts per table, then 128 and 129",none 329 129 104.733861 1.231693 0.864384,printed
+37,324,The `--labels` CSV compares the 324 pairs,"paired,S01,total,,324,16848,126,99.81797315185334,126,142.33245284215462,1.262297720755318,0.8852513779112121,5,7056,0,42.514479690301286",printed
+37,44.81,Expect zero added overlaps and 44.81 / 44.51,"joint,S01,total,,336,17792,128,105.3272050036262,128,150.139583053426,1.2152605776977867,0.8525399990917265,5,7546,0,44.812378049799804",printed
+37,44.51,Expect zero added overlaps and 44.81 / 44.51,"joint,S19A,total,,329,17252,129,104.73386086924094,129,149.23923763931913,1.2316933504538237,0.8643839384369327,5,7242,0,44.505376770078186",printed
+37,81,"Each table supplies 81 rows, also in",derived groups rows S01 81,counted
+37,80,Expect 80 / 77.918 with all absent and 82 / 83.892 with all joined,"S01,sw061b002_14375,absent,absent,absent,absent,217,8454,80,52.293206417901274,80,77.9177509975266,1.529835431407281,1.0267236794673336,4",printed
+37,77.918,Expect 80 / 77.918 with all absent and 82 / 83.892 with all joined,"S01,sw061b002_14375,absent,absent,absent,absent,217,8454,80,52.293206417901274,80,77.9177509975266,1.529835431407281,1.0267236794673336,4",printed
+37,82,Expect 80 / 77.918 with all absent and 82 / 83.892 with all joined,"S01,sw061b002_14375,joined,joined,joined,joined,221,8814,82,56.621095322661915,82,83.89203494140695,1.4482234851288807,0.9774467869002295,4",printed
+37,83.892,Expect 80 / 77.918 with all absent and 82 / 83.892 with all joined,"S01,sw061b002_14375,joined,joined,joined,joined,221,8814,82,56.621095322661915,82,83.89203494140695,1.4482234851288807,0.9774467869002295,4",printed
+37,81,All four combinations give `all_O` = 81,"derived 1.00007 case S01 [('split', 'split', '81', '81.4264848483479', False), ('split', 'joined', '81', '81.13809846008044', False), ('joined', 'split', '81', '81.2824872851114', False), ('joined', 'joined', '81', '80.99410089684395', True)]",counted
+37,81,Only the row with both groups joined has `all_E` below 81,"derived 1.00007 case S19A [('split', 'split', '81', '81.42648934633249', False), ('split', 'joined', '81', '81.13810307034554', False), ('joined', 'split', '81', '81.28251729716543', False), ('joined', 'joined', '81', '80.99413102117848', True)]",counted
+37,1.00007,To [check the 1.00007 case],"264848483479,81.2824872851114,81.13809846008044,80.99410089684395,0.0,0.9947623325611783,0.9965246230209401,0.9982979825420929,1.0000602730018548,1.0000728337383924,1.0000728337383924,1.2560736537547967e-05,0.0,1.2560736537547967e-05,True,False",printed
+37,61.7829327,four pieces give summed durations of 61.7829327 s on S01 times and,derived matched rows 60 summed s S01 61.7829327 S19A 61.7829385999996 gaps ms 481.6746000 683.1202000 481.6750000 683.1780000,counted
+37,61.7829386,61.7829386 s on S19A times,derived matched rows 60 summed s S01 61.7829327 S19A 61.7829385999996 gaps ms 481.6746000 683.1202000 481.6750000 683.1780000,counted
+37,60,In sw078a the 60 paired rows plus,derived matched rows 60 summed s S01 61.7829327 S19A 61.7829385999996 gaps ms 481.6746000 683.1202000 481.6750000 683.1780000,counted
+37,0.00001026,and R_AB. Expect successive increases of about 0.00001026 and 0.00010645,derived join order S01 I_E -0.00858400 increases 0.00001026 0.00010645,counted
+37,0.00010645,and R_AB. Expect successive increases of about 0.00001026 and 0.00010645,derived join order S01 I_E -0.00858400 increases 0.00001026 0.00010645,counted
+37,48,"Expect 48, 0 and 0 per table",derived higher S01 layouts 48 0 0,counted
+37,0,"Expect 48, 0 and 0 per table",derived higher S01 layouts 48 0 0,counted
+37,0,"Expect 48, 0 and 0 per table",derived higher S01 layouts 48 0 0,counted
+37,12,for the [12 additions per table],derived third S01 additions 12 crosses_down 10 O unchanged 6 O up one 4 positive start 4 positive interval 10,counted
+38,"1,391","Expect 1,391, 9,643, 753 and 206 retained calls",'missing or invalid gaps': 3} singletons 5 kept 1391 71 dates,printed
+38,"9,643","Expect 1,391, 9,643, 753 and 206 retained calls",singletons 7 kept 9643 220 dates,printed
+38,753,"Expect 1,391, 9,643, 753 and 206 retained calls",singletons 9 kept 753 47 dates,printed
+38,206,"Expect 1,391, 9,643, 753 and 206 retained calls",singletons 1 kept 206 21 dates,printed
+38,"323,800","compares 323,800 donor positions",sum donor positions 323800,counted
+39,225,Expect 225 development cases,199 225 A 102 repeat history,printed
+39,71,expect 71 and 114 forecasts,182 71 A 34 repeat history context update gain 76.086538 45.581266 45.757420 79.724483,printed
+39,114,expect 71 and 114 forecasts,186 114 A 46 repeat history context update gain 13.942857 13.731976 13.669274 30.007041,printed
+39,45.757420,45.757420 to 79.724483,182 71 A 34 repeat history context update gain 76.086538 45.581266 45.757420 79.724483,printed
+39,79.724483,45.757420 to 79.724483,182 71 A 34 repeat history context update gain 76.086538 45.581266 45.757420 79.724483,printed
+39,13.669274,13.669274 to 30.007041,186 114 A 46 repeat history context update gain 13.942857 13.731976 13.669274 30.007041,printed
+39,30.007041,13.669274 to 30.007041,186 114 A 46 repeat history context update gain 13.942857 13.731976 13.669274 30.007041,printed
+39,44.754604,44.754604 and 14.574592,toward A 44.75460436698716 toward zero,printed
+39,14.574592,44.754604 and 14.574592,toward A 14.574591517857144 toward zero,printed
+39,71,Expect 71 and 114 position pairs,182 matched pairs 71,printed
+39,114,Expect 71 and 114 position pairs,186 matched pairs 114,printed
+39,4.01,ends 4.01–4.41 s,186 matched pairs 114 B eighth bin ends ms 4010 4410,printed
+39,4.41,ends 4.01–4.41 s,182 matched pairs 71 B eighth bin ends ms 4010 4410,printed
+39,0,omits 0 and 2 cases,182 eighth 1.5 omitted 0,printed
+39,2,omits 0 and 2 cases,186 eighth 1.5 omitted 2,printed
+39,14.572143,July 5 context and planned errors are 14.572143 and 31.850780,arrival sensitivity 112 A 46 repeat history context update gain 14.785714 14.615417 14.572143 31.850780,printed
+39,31.850780,July 5 context and planned errors are 14.572143 and 31.850780,arrival sensitivity 112 A 46 repeat history context update gain 14.785714 14.615417 14.572143 31.850780,printed
+39,1,omits 1 and 6,182 whole 1.5 omitted 1,printed
+39,6,omits 1 and 6,186 whole 1.5 omitted 6,printed
+40,931,"Expect 931 and 6,485 calls, then 2,214 without GAL or unknown locations, 179,537 checked timing trials and 112","panel S01 {'total': 8719, 'short': 7747, 'bad': 2, 'excluded': 30, 'singleton': 9} 931 61",printed
+40,"6,485","Expect 931 and 6,485 calls, then 2,214 without GAL or unknown locations, 179,537 checked timing trials and 112","panel S02 {'total': 24237, 'short': 17704, 'invalid': 36, 'singleton': 12} 6485 206",printed
+40,"2,214","Expect 931 and 6,485 calls, then 2,214 without GAL or unknown locations, 179,537 checked timing trials and 112","panel noGAL {'total': 24237, 'short': 17704, 'invalid': 36, 'excluded': 4276, 'singleton': 7} 2214 93",printed
+40,"179,537","alls, then 2,214 without GAL or unknown locations, 179,537 checked timing trials and 112,455 more on the exter",timing trials 179537,printed
+40,"112,455","known locations, 179,537 checked timing trials and 112,455 more on the external panels.",checked 112455,printed
