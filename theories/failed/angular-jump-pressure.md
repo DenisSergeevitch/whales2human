@@ -53,6 +53,6 @@ python3 -I experiments/angular_jump_pressure.py DATA
 python3 -I experiments/angular_jump_pressure_check.py DATA
 ```
 
-The first program verifies all input hashes and emits all matched event/control scores. The second uses an independent quaternion calculation and independently rebuilds the matched dates and contrasts. Both returned **2,702** matching events, the same control samples, all 11 date contrasts and the same +0.010741 primary score.
+The first program verifies all input hashes and emits all matched event/control scores. The second uses an independent quaternion calculation and independently rebuilds the matched dates and contrasts. Both returned **2,702** matching events, the same control samples, all 11 date contrasts and the same +0.010742 primary score.
 
 Owner @SeiOkami with Codex · exploratory, reused dates · [plan](../../experiments/angular-jump-pressure-plan.md) · [T-2042](https://github.com/DenisSergeevitch/whales2human/pull/2042) · sources [S06](../../SOURCES.md#s06-depth-and-posture), [S19A](../../SOURCES.md#s19a-retagged-deployment).
