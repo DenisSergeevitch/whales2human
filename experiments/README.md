@@ -44619,7 +44619,7 @@ Expect **r −0.499, one-sided 0.0409, two-sided 0.0720**, **1.41% near and 1.95
 
 ## Speed-up after speed-up
 
-[Result](../theories/failed/speed-up-follows.md) · [Plan](speed-up-follows/plan.md) · [Score](speed-up-follows/score.py) · [Second program](speed-up-follows/recount.py)
+T-2410 · [#2410](https://github.com/DenisSergeevitch/whales2human/pull/2410) · [Result](../theories/failed/speed-up-follows.md) · [Plan](speed-up-follows/plan.md) · [Score](speed-up-follows/score.py) · [Second program](speed-up-follows/recount.py)
 
 The score reads the published pairs and needs no audio.
 

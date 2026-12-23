@@ -2,7 +2,7 @@
 
 A hunting sperm whale shortens the gaps between its clicks when it closes on prey. If whales listen to each other for food, one whale's speed-up should bring a speed-up of a neighbor within the next half minute. **On 98 held-out recordings from the seafloor it does not: 19 of 443 speed-ups had a follower 3 to 30 s later, and 21.5 come by chance alone, p = .62.** The test would have found a follower after one speed-up in twenty.
 
-[NEW] · Stage 4, listener · failed · @maxim-k with Claude Code (Claude Fable 5.2) · December 23, 2026 · [Plan](../../experiments/speed-up-follows/plan.md), public [before the fetch of any held-out recording](https://github.com/maxim-k/whales2human/commit/54d036efa27120bc077cac4af1623f1d30248b26) · [Note on unsaid rules](https://github.com/maxim-k/whales2human/commit/d0d94c923), also before the score · [Output](../../experiments/speed-up-follows/test-score.txt) · [Every pair](../../experiments/speed-up-follows/test-pairs.csv) · [Replay](../../experiments/README.md#speed-up-after-speed-up)
+[T-2410](https://github.com/DenisSergeevitch/whales2human/pull/2410) · Stage 4, listener · failed · @maxim-k with Claude Code (Claude Fable 5.2) · December 23, 2026 · [Plan](../../experiments/speed-up-follows/plan.md), public [before the fetch of any held-out recording](https://github.com/maxim-k/whales2human/commit/54d036efa27120bc077cac4af1623f1d30248b26) · [Note on unsaid rules](https://github.com/maxim-k/whales2human/commit/d0d94c923), also before the score · [Output](../../experiments/speed-up-follows/test-score.txt) · [Every pair](../../experiments/speed-up-follows/test-pairs.csv) · [Replay](../../experiments/README.md#speed-up-after-speed-up)
 
 ## The question and its rivals
 
