@@ -73,3 +73,7 @@ The clip set therefore comes from 81031, 81032, 84015 and 90039, as dated note 1
 ## Dated note 3, 2026-12-23, after cutting and before counting
 
 42 clips were cut: hit 19810347, non-hits 19810260, 19810343 and 19840161, five peers (19810258, 19810259, 19810265, 19810334 and 19900472), 11 ordinary long codas and 22 ordinary short ones. The sealed key's SHA-256 is `7a07c1214366cbc5e5f943298e32a74fb35193e923e6a282543a1405122d9b98`. The clips and the key stay outside the repository.
+
+## Dated note 4, 2026-12-23, after unblinding
+
+The result is on the [T-63 page](../theories/current/w04-recount.md#placed-by-order-on-the-tape-and-counted-blind). Both counts were filed before the key was opened (SHA-256 `20f74779…65e5` and `78222c4e…382d`), and the scoring script is the one committed at `870affa`. The verdict rule was not changed, although both counters gave the hit seven clicks and it returns AMBIGUOUS. After the count, `--anchors` was added to write the anchors' start times, and `--peaks` now accepts several folders. Neither changes a result.

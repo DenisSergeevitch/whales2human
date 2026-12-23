@@ -64,3 +64,64 @@ Other digitisations (dated note 1): 90033CH4.wav at 60.6 kHz; 90007ch1 and ch3 a
 90007: 78 ordinary codas | scale 1.110 | chain score 29.1 (scale 1: 20.7) | shuffled median 28.0, max 36.6 | p 0.330 | not ordered | anchors 4
   19900284 peer, 5 clicks: NOT PLACED (tape not ordered)
   19900296 non-hit, 5 clicks: NOT PLACED (tape not ordered)
+
+Clip set from tapes 81031, 81032, 84015: drawn, and located (placed or anchored)
+  peer: 5/5 located: 19810258 19810259 19810265 19810334 19900472
+  non-hit: 3/3 located: 19810260 19810343 19840161
+  hit: 1/1 located: 19810347
+  ordinary long: 5/5 located: 19810236 19810243 19810339 19810340 19840072
+  ordinary short: 4/6 located: 19810247 19810245 (19810297) 19810295 (19840132) 19840113
+  ordinary long (extension): 6/9 located: (19810237) (19810241) 19810229 19810235 19810240 19810228 19810234 19810242 (19810336)
+  ordinary short (extension): 18/24 located: (19810223) 19810215 19810264 (19810251) 19810269 19810257 19810250 19810214 19810283 19810310 19810346 (19810282) 19810291 (19810299) (19810337) 19810300 19840108 19840139 19840166 19840085 19840126 19840178 19840084 (19840083)
+  81031: start times rise with coda number across its clips: True
+  81032: start times rise with coda number across its clips: True
+  84015: start times rise with coda number across its clips: True
+  90039: start times rise with coda number across its clips: True
+
+Blind count, opened after both counters had filed (w04_order_score.py)
+  19810347 81032 hit: annotated 7 | A SPLIT 7 | B AMBIGUOUS 7 | seven or more: AMBIGUOUS
+  19810260 81031 non-hit: annotated 6 | A AMBIGUOUS 6 | B AMBIGUOUS 6 | seven or more: AMBIGUOUS
+  19810343 81032 non-hit: annotated 6 | A SPLIT 6 | B CLEAN 6 | seven or more: AMBIGUOUS
+  19840161 84015 non-hit: annotated 5 | A CLEAN 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19810258 81031 peer: annotated 6 | A SPLIT 6 | B AMBIGUOUS 6 | seven or more: AMBIGUOUS
+  19810259 81031 peer: annotated 6 | A AMBIGUOUS 6 | B AMBIGUOUS 6 | seven or more: AMBIGUOUS
+  19810265 81031 peer: annotated 6 | A AMBIGUOUS 6 | B AMBIGUOUS 6 | seven or more: AMBIGUOUS
+  19810334 81032 peer: annotated 5 | A CLEAN 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19900472 90039 peer: annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19810236 81031 ordinary long: annotated 7 | A SPLIT 7 | B SPLIT 7 | seven or more: CONFIRMED
+  19810243 81031 ordinary long: annotated 7 | A AMBIGUOUS 7 | B AMBIGUOUS 7 | seven or more: AMBIGUOUS
+  19810339 81032 ordinary long: annotated 8 | A CLEAN 8 | B CLEAN 8 | seven or more: CONFIRMED
+  19810340 81032 ordinary long: annotated 8 | A CLEAN 8 | B CLEAN 8 | seven or more: CONFIRMED
+  19840072 84015 ordinary long: annotated 7 | A AMBIGUOUS 7 | B AMBIGUOUS 7 | seven or more: AMBIGUOUS
+  19810228 81031 ordinary long (extension): annotated 7 | A SPLIT 7 | B AMBIGUOUS 7 | seven or more: AMBIGUOUS
+  19810229 81031 ordinary long (extension): annotated 7 | A SPLIT 7 | B AMBIGUOUS 7 | seven or more: AMBIGUOUS
+  19810234 81031 ordinary long (extension): annotated 7 | A SPLIT 7 | B SPLIT 7 | seven or more: CONFIRMED
+  19810235 81031 ordinary long (extension): annotated 7 | A SPLIT 7 | B AMBIGUOUS 7 | seven or more: AMBIGUOUS
+  19810240 81031 ordinary long (extension): annotated 7 | A SPLIT 7 | B AMBIGUOUS 7 | seven or more: AMBIGUOUS
+  19810242 81031 ordinary long (extension): annotated 7 | A SPLIT 7 | B AMBIGUOUS 7 | seven or more: AMBIGUOUS
+  19810245 81031 ordinary short: annotated 5 | A SPLIT 5 | B SPLIT 5 | seven or more: NOT CONFIRMED
+  19810247 81031 ordinary short: annotated 5 | A SPLIT 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19810295 81032 ordinary short: annotated 5 | A CLEAN 5 | B CLEAN 5 | seven or more: AMBIGUOUS
+  19840113 84015 ordinary short: annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19810214 81031 ordinary short (extension): annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19810215 81031 ordinary short (extension): annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19810250 81031 ordinary short (extension): annotated 5 | A CLEAN 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19810257 81031 ordinary short (extension): annotated 5 | A SPLIT 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19810264 81031 ordinary short (extension): annotated 6 | A SPLIT 6 | B AMBIGUOUS 6 | seven or more: AMBIGUOUS
+  19810269 81031 ordinary short (extension): annotated 5 | A SPLIT 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19810283 81032 ordinary short (extension): annotated 6 | A SPLIT 6 | B SPLIT 6 | seven or more: NOT CONFIRMED
+  19810291 81032 ordinary short (extension): annotated 5 | A SPLIT 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19810300 81032 ordinary short (extension): annotated 5 | A SPLIT 5 | B SPLIT 5 | seven or more: NOT CONFIRMED
+  19810310 81032 ordinary short (extension): annotated 6 | A CLEAN 6 | B CLEAN 6 | seven or more: AMBIGUOUS
+  19810346 81032 ordinary short (extension): annotated 5 | A SPLIT 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19840084 84015 ordinary short (extension): annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19840085 84015 ordinary short (extension): annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19840108 84015 ordinary short (extension): annotated 5 | A SPLIT 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19840126 84015 ordinary short (extension): annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19840139 84015 ordinary short (extension): annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19840166 84015 ordinary short (extension): annotated 5 | A SPLIT 5 | B SPLIT 5 | seven or more: NOT CONFIRMED
+  19840178 84015 ordinary short (extension): annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+Accuracy on ordinary short codas, frozen draw: both counters give the annotated count in 4/4 (A 4, B 4): reliable
+Accuracy on ordinary short codas, with extension: both counters give the annotated count in 22/22 (A 22, B 22): reliable
+Ordinary long codas: {'CONFIRMED': 4, 'AMBIGUOUS': 7}; status A {'SPLIT': 7, 'AMBIGUOUS': 2, 'CLEAN': 2}, B {'SPLIT': 2, 'AMBIGUOUS': 7, 'CLEAN': 2}; both give the annotated count in 11/11
+All clips: counters agree on N in 42/42, on status in 24/42

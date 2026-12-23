@@ -6,13 +6,15 @@ start later on the tape. The constraint is tested against shuffled coda numbers 
 
   --vachon   S28V rsos211737_si_002.xlsx (sheet FULL)
   --cases    experiments/w04-transfer-cases.csv (#28)
-  --peaks    folder of peak files: <channel>.txt as in experiments/w04-master-recount-peaks/, or
-             the <channel>.npz cache of w04_master_recount.py
+  --peaks    folders of peak files: <channel>.txt as in experiments/w04-master-recount-peaks/, or
+             the <channel>.npz cache of w04_master_recount.py. A tape is read from the first folder
+             that has it, so 90033 is its 60.6 kHz file if w04-order-align-peaks/ comes first
   --tapes    tapes to run (one process per tape can run side by side)
   --selftest check the method on simulated tapes with a known answer, and stop
+  --anchors  write the start times of the anchored ordinary codas to this CSV (added after the count)
   --clip-plan      also draw the clip set of #1818's plan from the placed and anchored codas
   --masters, --clips, --key   with --clip-plan: cut the blind clips from the audio, seal the key
-(the last two lines were added after the order test and before any clip was cut)
+(the --clip-plan and --masters lines were added after the order test and before any clip was cut)
 
 Prints no event time of a case or peer and no clip ID. Needs numpy and scipy. Run with python3 -I.
 """
@@ -136,7 +138,9 @@ def in_window(chans, gaps, lo, hi):
     return [e for e in events(chans, gaps) if lo < e[1] < hi]
 
 
-def load(folder, tape):
+def load(folders, tape):
+    """Peaks of one tape from the first folder that has any."""
+    folder = next(f for f in folders if any(f.glob(f"{tape}*.txt")) or any(f.glob(f"{tape}*.npz")))
     txt = sorted(folder.glob(f"{tape}*.txt"))
     if txt:
         got = [read_peaks(p) for p in txt]
@@ -184,10 +188,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--vachon", type=Path)
     ap.add_argument("--cases", type=Path)
-    ap.add_argument("--peaks", type=Path)
+    ap.add_argument("--peaks", type=Path, nargs="+")
     ap.add_argument("--tapes", nargs="+")
     ap.add_argument("--selftest", action="store_true")
     ap.add_argument("--clip-plan", action="store_true")
+    ap.add_argument("--anchors", type=Path)
     ap.add_argument("--masters", type=Path)
     ap.add_argument("--clips", type=Path)
     ap.add_argument("--key", type=Path)
@@ -209,6 +214,7 @@ def main():
         for p in c["peer_codas"].split():
             role.setdefault(p, "peer")
 
+    found = []            # anchors, for --anchors
     where = {}            # coda -> (tape, scale, start) of placed cases, placed peers and anchors
     for tape in args.tapes:
         chans, end = load(args.peaks, tape)
@@ -222,6 +228,8 @@ def main():
         anchors = [(int(ordinary[ci]["coda"]), s) for ci, s, w in path if w >= ANCHOR]
         if ordered:
             where.update({str(c): (tape, best, s) for c, s in anchors})
+            found += [(tape, ordinary[ci]["coda"], ordinary[ci]["n"], f"{s:.4f}", f"{w:.2f}")
+                      for ci, s, w in path if w >= ANCHOR]
         print(f"{tape}: {len(ordinary)} ordinary codas | scale {best:.3f} | chain score {scores[best]:.1f} "
               f"(scale 1: {scores[1.0]:.1f}) | shuffled median {np.median(null):.1f}, max {max(null):.1f} | "
               f"p {p:.3f} | {'ORDERED' if ordered else 'not ordered'} | anchors {len(anchors)}")
@@ -264,6 +272,10 @@ def main():
             print(f"  other ordinary codas, {n}{'+' if n == 9 else ''} clicks: own with a fit in the window "
                   f"{a}/{b}, decoys {100 * c / b:.0f} %")
 
+    if args.anchors:
+        with args.anchors.open("w", newline="") as f:
+            w = csv.writer(f, lineterminator="\n")
+            w.writerows([("tape", "coda", "clicks", "start_s", "weight"), *found])
     if args.clip_plan:
         clip_set(args, rows, role, where)
 
