@@ -255,8 +255,6 @@ def main():
         k=next((j for j in range(9,n+1) if g[j-2]>=.1),None)
         w01["none" if k is None else str(min(3,n-k))]+=1
     print("W01 first crossing remaining [0,1,2,3+,none]",*[w01[str(k)] for k in range(3)],w01["3"],w01["none"])
-    # Full case table is generated only to stderr when requested in later reviews.
-    if args.s01.name == "__none__": print("never")
 
 
 if __name__ == "__main__":
