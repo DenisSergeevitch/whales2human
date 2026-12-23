@@ -4,22 +4,26 @@ successive changes (pp) -0.7210 -2.0720 -1.9988
 primary {'edge': 190, 'starts': 512, 'pairs': 1047, 'inactive': 754, 'spacing': 35, 'overlap': 11}
 main continued=142/196 controls=1559 expected=136.60064 D,95%(pp)=+2.7548 -5.3990 +10.4721 dates=94 weeks=39
 files,starts,file-sector 161 166 191
+distinct file-sector-control bins 1514 largest date, cases 2024-06-12 9
 unmatched continued=45/86 all eligible bounds (pp) -12.6243 +17.8721
 omit day 2024-08-17 2022-10-08 +1.2365 +3.9634
 omit week 2850 2753 +0.0453 +4.1647
 2022 continued=69/99 controls=801 expected=72.00197 D,95%(pp)=-3.0323 -11.5782 +4.6216 dates=55 weeks=24
 files,starts,file-sector 85 87 97
+distinct file-sector-control bins 785 largest date, cases 2022-05-26 8
 unmatched continued=25/51 all eligible bounds (pp) -19.3346 +14.6654
 omit day 2022-09-15 2022-10-08 -4.7443 -0.7833
 omit week 2750 2753 -4.9281 -0.5762
 2024 continued=73/97 controls=758 expected=64.59867 D,95%(pp)=+8.6612 -4.1907 +21.6730 dates=39 weeks=15
 files,starts,file-sector 76 79 94
+distinct file-sector-control bins 729 largest date, cases 2024-06-12 9
 unmatched continued=20/35 all eligible bounds (pp) -4.9990 +21.5162
 omit day 2024-08-17 2024-06-12 +5.8806 +11.4409
 omit week 2850 2849 +3.8537 +12.1156
 separate {'starts': 229, 'edge': 86, 'pairs': 559, 'inactive': 411, 'spacing': 17, 'overlap': 2}
 2023 continued=72/95 controls=816 expected=70.43486 D,95%(pp)=+1.6475 -14.6338 +9.8307 dates=39 weeks=19
 files,starts,file-sector 77 78 95
+distinct file-sector-control bins 816 largest date, cases 2023-09-02 10
 unmatched continued=39/51 all eligible bounds (pp) -7.1472 +27.7843
 omit day 2023-08-12 2023-09-02 -0.5526 +4.5059
 omit week 2797 2800 -2.4032 +4.5059

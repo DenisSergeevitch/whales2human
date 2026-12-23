@@ -142,6 +142,11 @@ def report(audits):
             print("paired n, weeks, overdue, expected", len(pairs), len({w for w, _, _ in pairs}),
                   sum(y for _, y, _ in pairs), f"{sum(p for _, _, p in pairs):.5f}",
                   "D and 95% (pp)", score.points([fmean(v for _, v in diff), *score.interval(diff)]))
+        if label == "main" and leave:
+            print("date overdue usable overdue-without-date(%)")
+            for day, excluded in zip(sorted(dates), leave):
+                on_day = [a["overdue"] for r, a in good if r.day == day]
+                print(day, sum(on_day), len(on_day), score.points([excluded]))
 
 
 def main():

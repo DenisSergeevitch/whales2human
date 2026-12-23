@@ -254,6 +254,10 @@ def report(rows, label, detail=False):
     if detail:
         print("files,starts,file-sector", len({r.name for r in chosen}),
               len({(r.season, r.a.row) for r in chosen}), len({(r.season, r.b.row) for r in chosen}))
+        uses = {(r.season, r.b.row, j) for r in chosen for j, _ in r.past}
+        daily = Counter(r.day for r in chosen)
+        print("distinct file-sector-control bins", len(uses),
+              "largest date, cases", *daily.most_common(1)[0])
         extra = sum(r.y for r in other)
         upper = (effect*len(chosen) + extra) / len(rows)
         print(f"unmatched continued={extra}/{len(other)}",
