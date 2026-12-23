@@ -1,0 +1,32 @@
+# Five repeated deployment labels, no independently certified emitter series
+
+[Plan](id-sourceledger-plan.md) · [Sessions](id-sourceledger-sessions.csv) · [Repeated labels](id-sourceledger-repeats.csv) · [Checks](id-sourceledger-results.txt)
+
+The photo archive in the plan is **S1663B**, [Konrad et al.](https://zenodo.org/records/4937636), not S24G. S24G is the separate [attribution study](https://doi.org/10.1098/rsos.150372). The photo check uses #2129's positive integer IDN and non-M filter with calendar and DateTime dates. Previous [#1441](id-candidates.md) and [caller transfer](caller-transfer-plan.md) evaluated tag-label matching. [#1424](id-retag.md) tested event links. Here the missing link is whether those repeated IDs have independent evidence of who emitted each call.
+
+## From sessions to names
+
+[S19A](../SOURCES.md#s19a-retagged-deployment) has 3,933 unique coda numbers, 23 tags on 14 normalized dates and 233 REC values. No REC crosses a tag. Eight dates have multiple tags. Each tag has one date, name and start value, including a missing start for sw133a. Normalize Hebrew month spellings. Tag names repeat across sessions while REC denotes local recording material. Neither is a physical animal identifier.
+
+All 1,423 positive focal rows have local role 1 and nonzero IDN, including 47 UNID entries with sentinel 9999. The 2,353 negative and 157 missing focal rows have zero IDN despite carrying the deployment name. Among 1,376 named focal rows, 14 IDs map bijectively to names. All 21 named deployment days have a corresponding photo ID using either date convention. This corroborates daily presence only. No shared crosswalk from photo encounter to REC, clock or independently localized coda was found.
+
+[S58B](../SOURCES.md#s58b-spectral-labels) has 1,375 distinct coda numbers in each table. Both carry identical names and focal fields. All are True, with 108 blank names. Six coda numbers occur only in S01 and S58B, all one- or two-click noise labels. Of 1,369 linked to S19A, 59 have blank S58B names on SALLY and 47 on UNID. Require both spectral names equal the non-placeholder focal role-1 name and duration agreement within 1 ms. This leaves 1,263 events. Requiring [S01](../SOURCES.md#s01-dominica-dialogues) date, IDN, duration and count agreement removes four on count. These 1,259 rows are a metadata ceiling before dispute, signal-quality or session filters.
+
+| Label | Sessions | Aligned catalogue rows in date order |
+|---|---:|---|
+| 5151 FORK | 3 | 69, 196, 40 |
+| 5759 TBB | 3 | 54, 49, 15 |
+| 5979 SOPH | 2 | 1, 52 |
+| 5981 LAIUS | 2 | 25, 17 |
+| 5987 JOCASTA | 2 | 27, 31 |
+
+The repeated labels cover 576 events on 12 deployments over ten dates. Seven later deployments have 400 rows. Even the five-label retrospective photo roster contains just one candidate for six sessions and three for the other six. Shared field effort, day, unit and tag placement can therefore strongly constrain matching. No named nonwearer controls are established. To test physical callers independently, require a stable photo-linked animal key, raw recording and deployment clocks, synchronized independent localization and a per-event assignment with uncertainty separate from the features being evaluated.
+
+## Replay
+
+Python 3.11 and openpyxl 3.1.5. Under D supply S19A/retagged.csv, both S58B tables, S01/DominicaCodas.csv and independentset/photo.xlsx as in #2129. All hashes checked. Only derived counts and session indices are saved.
+
+```
+python -IB experiments/id_sourceledger.py D | cmp - experiments/id-sourceledger-results.txt
+git diff --exit-code -- 'experiments/id-sourceledger-*.csv'
+```
