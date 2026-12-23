@@ -6,6 +6,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 
 | Track | What a new contributor could bring |
 | --- | --- |
+| [T-1425 · DCLDE 2015 click-pace coupling](dclde15-pace-coupling.md) · @meowfield [#1425](https://github.com/DenisSergeevitch/whales2human/pull/1425) | Inconclusive on a new 2009–2013 Pacific HARP archive (`SDCLDE15`): 3 qualifying dates at 1 site (`DCPP-C`, 184 rows), `ΔMSE = −0.004131` (`−8.58%`), `p_shift = 0.7381`, future placebo `+0.003251` beat forward `−0.014127`, `conc >= 0.40` `−0.005386` (`−7.54%`), true refit without `2012-12-12` `+0.000355` (`+4.21%`, `β_A < 0`), post-hoc line-32 corrected intervals `178` rows `−0.005000` (`−9.74%`). Scan all `Pm`-overlapping files on `SDCLDE15` with caller/encounter controls, or bring multi-whale datasets with both caller localization and listener movement. |
 | [T-1894 · An even step from click to click](scan-step.md) | Sideways, a searching sperm whale turns by about 0.4 degrees from click to click, however fast it clicks. Fails if the tie goes once the distance of the echoes is taken out, or if whales elsewhere show a slope above −0.5. |
 | [T-1850 · The side of rolling killer whales](orca-side.md) | No common side shown, vote undecided. Tags differ more than chance. Fails as a trait of the whale if two tags of one whale differ as much as tags of two whales. |
 | [T-1905 · Can an intervening direction help predict the rhythm of a returning direction off Hawaii?](island-returns.md) | Only six returns on three dates qualified against 30 required on four. One survived both delay shifts, while leaving echoes in gave seven returns. Seek verified click-by-click directions on independently localized recordings before testing the rhythm forecast. |
@@ -333,6 +334,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-805 · Holding out recording files](file-split.md) | Test whole sessions with animal IDs and type labels fitted on other dates. |
 | [T-828 · Ten reference codas](type-budget.md) | Compare pooling and splitting on new dates at equal recording effort. |
 | [T-833 · Recorder choice](blind-view.md) | Pair simultaneous views without comparing rhythms and annotate endings blind. |
+| [T-834 · Pulse shape across receivers](path-profile.md) | Only one reserved date had ten pairs. Verify missed returns and compare with local loudness on independently tracked whales. |
 | [T-1614 · Do tagged whales share a course?](tagged-course.md) | Inconclusive. Pairs point +0.19 the same way on four dates, +0.28 needed. One tag has a broken compass, and its two possible repairs give +0.25 and +0.49. Settle which sensor is wrong or add three dates with two good compasses. |
 | [T-835 · Current or previous cue](previous-cue.md) | Recordings where the other whale's tempo switches between consecutive calls at least 20 times on several dates, with the wearer's movement and verified callers. |
 | [T-841 · Five-click reference distances](five-distances.md) | Test duration-normalized matching on equally sampled days with known callers. |
