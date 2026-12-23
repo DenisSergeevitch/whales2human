@@ -187,6 +187,12 @@ whether an identified whale favours one neighbour.
 
 ## Replay
 
+After review, a [short replay](../../experiments/two-directions/portable.md)
+lets readers refit from Atlantic group summaries and the Hawaiian
+tables. @siriusfreak independently recovered the Hawaiian windows
+but could not reproduce the Atlantic detection hashes. Cause unknown.
+The short replay checks the fits conditional on our Atlantic inputs.
+
 Use a clean worktree containing this PR. The existing parent helpers
 are as on main `4ba6d7d26373a09fb2c4e3b13b1d32fcdcd00009`.
 Linux, Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, SoundFile 0.14.0,
