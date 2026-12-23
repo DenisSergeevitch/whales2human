@@ -44,9 +44,9 @@ The independent checker must recalculate counts from source locators and indepen
 
 ```sh
 python -I experiments/s46_depth_rate.py --s19a "$DATA/retag.csv" --s06-dir "$DATA/S06" --details
-python -I ../private/check.py
+python -I experiments/s46_depth_rate_check.py --s19a "$DATA/retag.csv" --s06-dir "$DATA/S06"
 ```
 
-The commands above replace the original unimplemented self-check/checker names. The private checker is local to this research slot and will be delivered to the coordinator, not included as source data in the PR.
+The independent checker is a separate implementation that reads the source locators directly and checks the input hashes. The commands above replace the original unimplemented self-check/checker names.
 
 Stop with a negative or unresolved verdict if exposure coverage removes a date, clock/censor decisions change the direction, the observed contrast fails its fixed threshold, or the listing-bound interval includes the null. Never call this result independent of prior S19A/S06 studies or identify true call production from table listings alone.

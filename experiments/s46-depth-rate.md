@@ -2,7 +2,7 @@
 
 **Inconclusive about a depth-specific production rate.** In the listed S19A rows, the pooled 1+1+3 rate was 15.96 times higher at 2–200 m than at 0–2 m (713/104,162 s vs 52/121,277 s). The equal-encounter mean difference was +30.75 codas/hour across 10 encounter groups, but its 95% t interval was −8.24 to +69.74. All 13 calendar-date means were positive; the apparent rate was not stable enough across encounters to pass the frozen interval rule.
 
-2026-12-23 · exploratory, all dates spent · @SeiOkami with Codex · [#2009](https://github.com/DenisSergeevitch/whales2human/pull/2009) · [Plan](s46-depth-rate-plan.md) frozen in `7fdba4d0e395f0bd7249b9f15bab870a61e27996` · [scorer](s46_depth_rate.py) · independent recount in the PR worktree's private check
+2026-12-23 · exploratory, all dates spent · @SeiOkami with Codex · [#2009](https://github.com/DenisSergeevitch/whales2human/pull/2009) · [Plan](s46-depth-rate-plan.md) frozen in `7fdba4d0e395f0bd7249b9f15bab870a61e27996` · [scorer](s46_depth_rate.py) · [independent checker](s46_depth_rate_check.py)
 
 ## What was compared
 
@@ -22,7 +22,7 @@ From repository root, with the pinned S19A table and 22 S06 v2 files outside the
 
 ```sh
 python -I experiments/s46_depth_rate.py --s19a "$DATA/retag.csv" --s06-dir "$DATA/S06" --details
-python -I ../private/check.py
+python -I experiments/s46_depth_rate_check.py --s19a "$DATA/retag.csv" --s06-dir "$DATA/S06"
 ```
 
-The scorer checks S19A and every present S06 file against pinned SHA-256 values. It prints tag-date summaries for inspection; public interpretation is date/encounter aggregated. No raw audio, sensor traces, or source rows are included.
+Both programs check S19A, all 22 S06 files, and T-1632 deployment intervals against pinned SHA-256 values. They print aggregate counts and rates only; no raw audio, sensor traces, or source rows are included.

@@ -42233,7 +42233,7 @@ Expect 23 of 305 calls listed above 2 m and 777 of 840 at 2 to 200 m, then 45 di
 
 ```sh
 python -I experiments/s46_depth_rate.py --s19a "$DATA/retag.csv" --s06-dir "$DATA/S06" --details
-python -I ../private/check.py
+python -I experiments/s46_depth_rate_check.py --s19a "$DATA/retag.csv" --s06-dir "$DATA/S06"
 ```
 
 Expected: 21 tag-dates / 13 dates / 10 encounters; `52/121277 s` at 0–2 m and `713/104162 s` at 2–200 m; pooled listed rate ratio `15.9645`; equal-encounter difference `+30.7491 codas/hour`, 95% interval `[-8.2399, +69.7381]`. Listing sensitivity is inconclusive because the #1992 surface exchange-share lower bound is zero and exchange shares are not per-coda detection probabilities.

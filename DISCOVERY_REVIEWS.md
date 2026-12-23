@@ -1,6 +1,6 @@
 # Discovery review history
 
-*Reviewed 2026-12-23 in [#2009](https://github.com/DenisSergeevitch/whales2human/pull/2009). No discovery changed. [The 1+1+3 rate below the surface](theories/failed/depth-rate-effort.md) is inconclusive about true production: the listed rate ratio is 15.96, but the encounter-level interval crosses zero and the #1992 depth-listing sensitivity envelope includes 1. @SeiOkami.*
+*Reviewed 2026-12-23 in [#2009](https://github.com/DenisSergeevitch/whales2human/pull/2009). No discovery changed. [The 1+1+3 rate below the surface](theories/current/depth-rate-effort.md) remains inconclusive about true production: the listed rate ratio is 15.96, but the encounter-level interval crosses zero and the #1992 depth-listing sensitivity envelope includes 1. @SeiOkami.*
 
 Each entry records how a pull request affected the [published discoveries](README.md#discoveries-so-far). See the [experiment log](LOG.md) for the comparisons, contributors and next steps.
 
