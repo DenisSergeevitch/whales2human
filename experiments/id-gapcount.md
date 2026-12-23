@@ -68,8 +68,8 @@ times by proximity reproduced every gap decision. Repeated maximum
 selection independently reproduced all 13 peaks on the first
 eligible second of every file.
 
-Use Gubnitsky et al. [Remote](../SOURCES.md#s62r-remote-codas) and
-[S04](../SOURCES.md#s04-may-recordings) files in the repository
+Use Project CETI, DSWP and University of Haifa [Remote](../SOURCES.md#s62r-remote-codas) and
+Gubnitsky et al. [S04](../SOURCES.md#s04-may-recordings) files in the repository
 manifests, Python 3.11+, NumPy 2.3.5, SoundFile 0.13.1, SciPy 1.17.1
 and xlrd 2.0.2. The script verifies worksheet hashes and audio format.
 It reads only eligible seconds with context and does not hash entire
