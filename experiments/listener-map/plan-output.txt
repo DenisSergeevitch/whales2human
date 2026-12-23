@@ -1,0 +1,59 @@
+listener rows and events: {'leaves the surface': (5393, 65), 'turns up from depth': (15308, 82), 'next minute: deeper': (19294, '')}
+largest |z| of 45 cells by chance, 95%: 3.45; on 999 fresh slid seas the map gives a false alarm in 6.0%, a single cell in 5.1%
+share of made-up effects found: by the cell alone / by the whole map
+leaves the surface | threefold, a third, twofold
+   clicking now                 80% / 41%    11% /  3%    34% / 10%
+   began to click, 1 min        24% /  8%     2% /  2%    12% /  4%
+   began to click, 5 min        50% / 20%    14% /  2%    16% /  4%
+   stopped clicking, 1 min      37% / 12%     3% /  2%    13% /  5%
+   stopped clicking, 5 min      56% / 15%     6% /  2%    14% /  4%
+   a pause in the clicks        80% / 43%     2% /  4%    39% / 15%
+   clicks faster than before    69% / 30%     6% /  4%    28% /  6%
+   its own coda, 1 min          25% /  8%     0% /  4%    10% /  5%
+   another whale's coda, 1 min  54% / 20%     4% /  4%    22% /  6%
+turns up from depth | threefold, a third, twofold
+   clicking now                 97% / 84%    44% /  6%    62% / 26%
+   began to click, 1 min        48% / 15%     0% /  4%    23% /  8%
+   began to click, 5 min        92% / 64%    18% /  4%    43% / 18%
+   stopped clicking, 1 min      49% / 25%     2% /  3%    24% / 10%
+   stopped clicking, 5 min      85% / 60%    10% /  4%    44% / 18%
+   a pause in the clicks        70% / 35%     3% /  4%    33% / 14%
+   clicks faster than before    82% / 50%    10% /  4%    38% /  8%
+   its own coda, 1 min          64% / 25%     6% /  3%    30% /  7%
+   another whale's coda, 1 min  78% / 47%     6% /  3%    40% / 14%
+next minute: deeper | 10 m, 5 m, 2 m
+   clicking now                100% /100%   100% / 90%    45% /  8%
+   began to click, 1 min        81% / 36%    32% /  6%     8% /  4%
+   began to click, 5 min       100% / 96%    72% / 26%    20% /  4%
+   stopped clicking, 1 min      94% / 49%    38% / 10%    10% /  4%
+   stopped clicking, 5 min     100% / 94%    76% / 20%    16% /  5%
+   a pause in the clicks       100% /100%    98% / 80%    42% /  7%
+   clicks faster than before   100% / 96%    76% / 22%    16% /  4%
+   its own coda, 1 min          98% / 75%    57% / 12%    15% /  4%
+   another whale's coda, 1 min 100% / 92%    66% / 15%    13% /  4%
+next minute: moves more | 10 m, 5 m, 2 m
+   clicking now                100% /100%   100% /100%    67% / 22%
+   began to click, 1 min       100% / 80%    60% / 16%    18% /  4%
+   began to click, 5 min       100% /100%    96% / 55%    24% /  5%
+   stopped clicking, 1 min      99% / 87%    62% / 16%    15% /  4%
+   stopped clicking, 5 min     100% /100%    95% / 70%    40% /  8%
+   a pause in the clicks       100% /100%   100% / 98%    55% /  8%
+   clicks faster than before   100% /100%    96% / 62%    27% /  4%
+   its own coda, 1 min         100% / 98%    76% / 36%    26% /  4%
+   another whale's coda, 1 min 100% /100%    91% / 49%    29% /  4%
+next minute: towards the caller's depth | 10 m, 5 m, 2 m
+   clicking now                100% /100%    90% / 34%    24% /  6%
+   began to click, 1 min        87% / 40%    38% /  4%    10% /  4%
+   began to click, 5 min       100% / 98%    76% / 30%    24% /  4%
+   stopped clicking, 1 min      92% / 45%    38% /  6%     8% /  4%
+   stopped clicking, 5 min     100% / 88%    62% / 13%    14% /  4%
+   a pause in the clicks       100% /100%    98% / 72%    38% / 10%
+   clicks faster than before   100% /100%    82% / 29%    20% /  4%
+   its own coda, 1 min          32% /  4%     8% /  4%     4% /  4%
+   another whale's coda, 1 min  48% /  8%    14% /  4%     5% /  4%
+control: each whale's own sounds against its own next move, own sounds left out of the forecast
+   leaves the surface: its own coda, 1 min z -3.2; another whale's coda, 1 min z -2.6; began to click, 5 min z +0.8
+   turns up from depth: stopped clicking, 5 min z +7.1; clicking now z -4.6; stopped clicking, 1 min z +3.8
+   next minute: deeper: stopped clicking, 1 min z -5.2 (-13 m); stopped clicking, 5 min z -4.8 (-8 m); clicking now z +2.7 (+4 m)
+   next minute: moves more: stopped clicking, 1 min z +5.6 (+10 m); stopped clicking, 5 min z +5.2 (+5 m); a pause in the clicks z +3.8 (+3 m)
+   largest |z| 7.1, needed 3.71, p 0.0040

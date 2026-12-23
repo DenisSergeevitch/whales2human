@@ -1,0 +1,10 @@
+rows 744 pairs [258, 250, 236] minutes with a row 180
+whale A: deep minutes 183, marks 64, marks while deep 64
+whale B: deep minutes 187, marks 53, marks while deep 53
+whale C: deep minutes 182, marks 49, marks while deep 49
+planted 0.00 m/s: found in 4%
+planted 0.05 m/s: found in 39%
+planted 0.10 m/s: found in 88%
+planted 0.15 m/s: found in 100%
+planted 0.20 m/s: found in 100%
+planted 0.30 m/s: found in 100%

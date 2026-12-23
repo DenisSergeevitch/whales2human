@@ -17,18 +17,18 @@ Each expedition is compared with itself. The comparison turns the week of every 
 | **Dominica, first test** | 21 of 90 | −4.7% (−8.5 to −0.7) | **.019** |
 | Pacific, where nothing was expected | 70 of 206 | −4.6% (−9.3 to +0.3) | .069 |
 | Mediterranean | 19 of 87 | −1.5% (−5.0 to +2.1) | .42 |
-| **Caribbean 1981–1995 and 2018–2020, repeat** | 17 of 57 | +1.2% (−7.2 to +10.3) | **.59**, one-sided for fewer |
+| **Caribbean 1981–1995 and 2018–2020, repeat** | 17 of 57 | +1.2% (−7.1 to +10.3) | **.59**, one-sided for fewer |
 
 By the letter of the first plan the human rhythm was *seen*: Dominica passed and the Pacific missed p < .05. We did not accept that, because the Pacific difference was the same size and a second program with medians gave p = .08 off Dominica. So we froze a repeat on other dates.
 
 - **R1 failed.** No drop on the new dates.
-- **R2 failed.** Dominica and the new dates together give −2.2%, less than the Pacific (one-sided p = .77 for a larger drop).
+- **R2 failed.** Dominica and the new dates together give −2.2%, less than the Pacific (one-sided p = .78 for a larger drop).
 
 The length of calls did not differ at the weekend in any sea (p = .61, .79 and .66).
 
 ## What this excludes
 
-The first test finds a 10% change in the number of clicks in 99% of shuffled sets. The interval off Dominica allows a drop of up to 8.5%. The repeat alone is weak: it finds a drop of 5% in 30% of sets and 10% in 73%. So a small weekly effect stays open, and nothing here speaks about noise itself.
+The first test finds a 10% change in the number of clicks in 99% of shuffled sets. The interval off Dominica allows a drop of up to 8.5%. The repeat alone is weak: it finds a drop of 5% in 30% of sets and 10% in 74%. So a small weekly effect stays open, and nothing here speaks about noise itself.
 
 ## What to preserve
 
@@ -37,6 +37,8 @@ The first test finds a 10% change in the number of clicks in 99% of shuffled set
 - One p of .02 among a dozen ideas is expected by chance. We have tried many on these catalogues today.
 
 **Next decisive test.** A recorder that runs for months off one island, with ship positions for the same hours. It has a weekend every week and no field team that chooses its days.
+
+**Corrected after the merge.** The table leaves the place blank for 409 calls of five dates in 2018. The first run dropped them all without saying so. On three of these dates (21 March, 11 and 16 May) the same unit also has calls marked `DOM`, so 223 blank calls belong to Dominica and are now counted there. The other two dates (30 March, 10 April, 186 calls) have no place in the table and are left out. So there are still 57 dates and only the means of three have changed: +1.2%, p = .59 as before. The first draft of this correction put all blank calls into a block of their own, which counted three days twice and gave 62.
 
 ## Limits
 

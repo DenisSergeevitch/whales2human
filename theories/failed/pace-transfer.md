@@ -1,6 +1,103 @@
-# T-775 A change in one whale's click pace did not travel forward
+# T-775 Following a change in click pace raised forecast error on eight dates
 
-**Retire the 10% update.** Across eight recording dates the mean
+## March clock correction
+
+**Retire the 10% update.** After excluding 719 forecasts with
+unsupported March timing, squared log error rises from .011020
+to .011161 (1.28%). All eight dates still lose. The original
+sample and fitted scores below are superseded.
+
+@TeaOwl with Codex · 2026-12-22 · [#1559](https://github.com/DenisSergeevitch/whales2human/pull/1559) ·
+[Correction plan](../../experiments/pace-transfer-clock-plan.md) ·
+[Replay](../../experiments/README.md#t-775-clock-correction)
+
+The [#429 correction](https://github.com/DenisSergeevitch/whales2human/pull/429#issuecomment-7924180692) reports a 9–17 s skip
+at second 16,346 on 078c. A change assigned to the preceding ten
+seconds could come from the target bin. We reselected complete
+40 s blocks on measured segments. We applied the same restriction
+to training and scoring. This is a post hoc correction on the same
+[S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)
+recordings as [#775](https://github.com/DenisSergeevitch/whales2human/pull/775).
+[#799](https://github.com/DenisSergeevitch/whales2human/pull/799)
+checks long gaps and [#792](https://github.com/DenisSergeevitch/whales2human/pull/792)
+checks alternative tags. Neither supplies new encounters.
+
+| March 19 pair | Seconds added to second tag | Usable interval on c | Original | Kept |
+| --- | ---: | --- | ---: | ---: |
+| ab | 1224.22 | c unused | 103 | 103 |
+| ac | 2466.84 | through 16,346 | 304 | 131 |
+| ad | — | none | 291 | 0 |
+| bc | 1242.62 | through 16,346 | 89 | 84 |
+| bd | — | none | 94 | 0 |
+| cd | 586.55 | after 16,346 | 347 | 191 |
+
+The c/d offset was checked at just one time. Without c/d the update
+still raises error from .011264 to .011403 on 1,843 forecasts.
+Omitting April 1 and refitting gives .011535 to .011684 on 1,773.
+
+### Corrected comparison
+
+Keep all views on each recording date in one fold, including partial
+records and any continuation across midnight. No date is fresh.
+The replay lists each tag's first and last observed mark. These
+bounds cannot establish continuous recording or tag attachment.
+
+| Date group | Tags | Forecasts | B history | Following A |
+| --- | --- | ---: | ---: | ---: |
+| sw14_119 | ab | 227 | 0.012353 | 0.012570 |
+| sw15_061 | bc | 257 | 0.011978 | 0.012264 |
+| sw15_078 | abcd | 509 | 0.011540 | 0.011565 |
+| sw15_090 | ab | 297 | 0.005960 | 0.006061 |
+| sw15_091 | ab | 261 | 0.007415 | 0.007500 |
+| sw18_140 | ab | 194 | 0.010470 | 0.010522 |
+| sw19_241 | ab | 138 | 0.011599 | 0.011665 |
+| sw21_215 | ab | 151 | 0.016844 | 0.017144 |
+
+There are 2,010 distinct B history anchors in 2,034 forecasts.
+Equal-date losses are .011272 for repeating B's latest pace and
+.011047 for the older A change. Refitted ridge rises from .010104
+to .010114 with the latest A change. Mean absolute log error for
+the fixed rule rises from .06483 to .06580. Dropping one test date
+gives excess squared error .000119–.000158, including .000121
+without 061 and .000152 without 241. The stricter collision screen
+leaves 1,937 forecasts (.010827 to .010980). The update also loses
+within 50 m vertically (.011652 to .011898, 723 cases), when A slows
+(.009684 to .009974, 905) and when A speeds up (.012136 to .012147,
+1,129).
+
+On March 19 c to a at block 17,680 s the observed log change was
++.466. Moving −.0148 to +.0068 helped. For b to c at 13,360 s,
+moving −.0094 to +.0503 worsened a miss against −.0839.
+For the same history forecast and a common weight w on A's change,
+the added squared loss is **.00043327w + .00979847w²**. Every
+positive weight loses overall. On 078 alone the linear term is now
+negative (−.00056061), as on 140 and 241. Smaller positive weights
+can help on those individual dates.
+
+### What was available at second 30?
+
+The primary duplicate screen still looks into the target bin.
+Screening only the first 30 s instead excludes 3,098 directed
+blocks for clocks, 11,720 for history and 72 for collisions.
+Of 2,332 issued forecasts, 138/1,041 with A slowing and 166/1,291
+otherwise lack regular follow-up. Rebuilding from truncated streams
+gives identical fixed forecasts for all 2,028 scored cases (.011044
+to .011187). Post hoc shifts of −2 and +2 s on the second tag with
+the c boundary reapplied retain 2,013 and 2,024 cases and increase
+loss by .000119 in both. These stress tests cannot bound drift.
+
+The listed times identify streams. We cannot verify filtering delays,
+which animal made a click, a direct arrival or the order of hearing
+and movement. Shared dive state, lost detections and echoes remain
+possible. Codex separately rebuilt the primary sample with decimal
+block assignment and bisection and refit by augmented least squares.
+All 2,034 cases and six forecasts per case agreed within 1e−9.
+Next require direct-path timing and independent source assignments
+on new encounters.
+
+## Original analysis before the March correction
+
+Across eight recording dates the mean
 squared error of the next log gap rose from .011095 to .011245,
 a 1.35% increase. All eight dates lost, including 061, where
 [#429](https://github.com/DenisSergeevitch/whales2human/pull/429)

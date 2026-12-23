@@ -1,0 +1,24 @@
+sw14_106b with steep swimming: heading wrong by a median 49 degrees, turn over 10 s on the same side in 61%
+sw14_106b mag: heading wrong by a median 52 degrees (quartiles 14 to 108), over 90 in 32%
+sw14_106b acc: heading wrong by a median 99 degrees (quartiles 63 to 134), over 90 in 57%
+    turn over  5 s: median size  13.9 published,   7.3 repaired (accelerometer   7.3), correlation +0.75, same side in 63% of turns over 10 degrees
+    turn over 10 s: median size  24.0 published,  11.5 repaired (accelerometer  11.5), correlation +0.51, same side in 58% of turns over 10 degrees
+    turn over 60 s: median size  68.5 published,  35.3 repaired (accelerometer  35.3), correlation +0.23, same side in 57% of turns over 10 degrees
+sw14_114b with steep swimming: heading wrong by a median 51 degrees, turn over 10 s on the same side in 51%
+sw14_114b mag: heading wrong by a median 73 degrees (quartiles 28 to 123), over 90 in 41%
+sw14_114b acc: heading wrong by a median 128 degrees (quartiles 97 to 150), over 90 in 79%
+    turn over  5 s: median size  11.9 published,   6.0 repaired (accelerometer   6.0), correlation -0.10, same side in 38% of turns over 10 degrees
+    turn over 10 s: median size  20.1 published,   9.3 repaired (accelerometer   9.3), correlation -0.09, same side in 34% of turns over 10 degrees
+    turn over 60 s: median size  64.6 published,  29.6 repaired (accelerometer  29.6), correlation -0.18, same side in 39% of turns over 10 degrees
+sw14_119a with steep swimming: heading wrong by a median 0 degrees, turn over 10 s on the same side in 100%
+sw14_119a mag: heading wrong by a median 0 degrees (quartiles 0 to 0), over 90 in 0%
+sw14_119a acc: heading wrong by a median 0 degrees (quartiles 0 to 0), over 90 in 0%
+    turn over  5 s: median size   5.9 published,   5.9 repaired (accelerometer   5.9), correlation +1.00, same side in 100% of turns over 10 degrees
+    turn over 10 s: median size  10.3 published,  10.3 repaired (accelerometer  10.3), correlation +1.00, same side in 100% of turns over 10 degrees
+    turn over 60 s: median size  30.7 published,  30.7 repaired (accelerometer  30.7), correlation +1.00, same side in 100% of turns over 10 degrees
+sw14_119b with steep swimming: heading wrong by a median 34 degrees, turn over 10 s on the same side in 59%
+sw14_119b mag: heading wrong by a median 46 degrees (quartiles 16 to 84), over 90 in 22%
+sw14_119b acc: heading wrong by a median 152 degrees (quartiles 128 to 167), over 90 in 87%
+    turn over  5 s: median size   6.9 published,   4.5 repaired (accelerometer   4.5), correlation -0.11, same side in 34% of turns over 10 degrees
+    turn over 10 s: median size  10.7 published,   7.1 repaired (accelerometer   7.1), correlation -0.11, same side in 42% of turns over 10 degrees
+    turn over 60 s: median size  35.1 published,  21.6 repaired (accelerometer  21.6), correlation -0.15, same side in 45% of turns over 10 degrees

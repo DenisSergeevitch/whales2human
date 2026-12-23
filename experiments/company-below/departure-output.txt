@@ -1,0 +1,5 @@
+53 starts of a companion with pressure; from 10 m to its first click 3.2 min in the middle case (2.2 to 4.8)
+   10 min before it left the surface    3 hunts ended against   2.2, p fewer 0.737
+   from leaving to its first click      1 hunts ended against   0.6, p fewer 0.778
+   10 min from its first click          6 hunts ended against   9.8, p fewer 0.041
+   10 min from leaving                  6 hunts ended against   8.0, p fewer 0.157

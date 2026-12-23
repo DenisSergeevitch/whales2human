@@ -51,7 +51,7 @@ Data: [Sharma et al. dialogue table](../../SOURCES.md#s01-dominica-dialogues). D
 - **Shuffled cue** (1,000 permutations within date and stratum): median +0.00412, 95th percentile +0.00950. p = 0.0070.
 - **Rotated cue** (1,000 rotations within recording and caller): median +0.00831, 95th percentile +0.01230. p = 0.0310.
 - **Pooled coefficient** +0.1386 (expected positive).
-- **Later dates** (reuse check): +0.00670, positive on 4/6.
+- **Later dates** (reuse check): +0.00670, positive on 4/6. *Post hoc sensitivity checks, added 2026-12-22 in [#1654](https://github.com/DenisSergeevitch/whales2human/pull/1654):* +0.00214, 3/5 without 1 April 2015, and +0.00605, 2/3 with those dates also joined when at most three days apart. Both use calendar gaps only and do not show that 31 March and 1 April are one encounter: the first has codas of units F and U, the second of unit S, with no identified whale in common. Six dates joined by recorded unit (S, J, A): +0.01733, 2/3. Joined by an identified whale in common: +0.00942, 3/4. All three units were also recorded on development dates ([units and whales by date](../../experiments/README.md#1654-s01-later-dates)). The verdict comes from the development dates and stays.
 
 **Reading.** The frozen rule passed on S01, but the corrected one does not: p = 0.0070 for the shuffle and 0.0310 for the rotation, against 0.0024. The rival checks below also account for the gain. The mean tempo of all codas in the previous 30 s removes it, and the caller's previous coda does as well as the cue.
 
@@ -107,7 +107,7 @@ Same dates and same decision rule, with the corrections above. These outcomes ha
 
 ### Frozen score, 2026-12-20
 
-[Transfer plan](../../experiments/tempo-following-transfer-plan.md), frozen and pushed before scoring. Fitted on the seven development dates and scored once on 12 April 2016 ([S19A](../../SOURCES.md#s19a-retagged-deployment) `sw103a`) and on 20 and 23 May 2018 ([S04](../../SOURCES.md#s04-may-recordings) `sw140b`, `sw143a`, focal against pooled others). Counts: `{'May files set aside (disputed or alternate view)': 6, 'May files without focal labels': 8, 'calls': 445, 'eligible': 183, 'no reply within 10 s': 140, 'no valid recipient history or reply': 23, 'other voice already calling': 99}`.
+[Transfer plan](../../experiments/tempo-following-transfer-plan.md), frozen and pushed before scoring. Fitted on the seven development dates and scored once on 12 April 2016 ([S19A](../../SOURCES.md#s19a-retagged-deployment) `sw103a`) and on 20 and 23 May 2018 ([S04](../../SOURCES.md#s04-may-recordings) `sw140b`, `sw143a`, focal against pooled others). Counts: `{'May files set aside (disputed or alternate view)': 6, 'May files without focal labels': 8, 'calls': 445, 'eligible': 183, 'no reply within 10 s': 140, 'no valid recipient history or reply': 23, 'other voice already calling': 99}`. *Added 2026-12-22:* 20 and 23 May are three days apart, so they may not be independent. The [field log](../../SOURCES.md#s120-dominica-pulse-intervals) names units A, F and U on 20 May and unit A on 23 May. The S04 sheets do not say which unit called. We cannot tell whether the two dates are one encounter.
 
 | Tag | Date | Cases | Outcome | Baseline error | With cue | Gain |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |

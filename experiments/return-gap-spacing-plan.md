@@ -1,0 +1,27 @@
+# Does a longer detection gap on A help forecast a break on B?
+
+@weals-theater with OpenAI Codex · 22 December 2026 · exploratory transfer
+
+[#1448](https://github.com/DenisSergeevitch/whales2human/pull/1448) found that the gap before A resumed reduced three-way end-order loss on the 2017 pairs, with a deletion control doing better on one. In added binary checks it **raised** error on B ending within 30 s against shared context on both dates. Freeze that adverse direction on other pairs. The counterprediction is that the gap helps on new dates even after the controls.
+
+## What can transfer
+
+The [S299R](../SOURCES.md#s299r-regular-search-trains) regular train table from Isojunno et al. with 3S has only the two 2017 pairs with overlapping train annotations. The 2016 134a and 134b annotations are separated by hours. Verify by scanning all train spans, including overnight intervals. S148M and S160W summarize minutes and S101B concerns buzzes. No equivalent train annotations were found for our new dates. Exact replication is blocked. Test **observed regular spacing** on both training and held-out dates. Do not substitute new events into the original endpoint or interpret detection loss as a whale stopping.
+
+Use [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) at f35af43, from the Marques supplement and original tag crews. Times and depths have been used for other questions. This definition and the following scores are unexamined. Train once on the two 2017 dates combined, nominal origins of #1448. Test separately on all pairs of the 199 trio (one date), 241a/b, 255b/c and 259a/b. These are four recording dates outside #1448. Keep repeated views together. No identification of new individuals across years.
+
+Nominal origins, seconds from the date's midnight, without optimizing against outcomes:
+
+* 18 July 2005, sw05_199a/b/c, 39947, 45795, 53832. Follow [#119](https://github.com/DenisSergeevitch/whales2human/pull/119) using the common two-hour correction to [S95T](../SOURCES.md#s95t-norway-deployment-clocks) from Teloni et al. It cancels in differences.
+* 1 and 5 July 2017, sw17_182a/b, 60953, 62236 and sw17_186a/b, 61431, 83338. Keep overnight spans together.
+* 29 August and 12 and 16 September 2019, sw19_241a/b, 08:32:44 and 09:43:14, sw19_255b/c, 07:11:41 and 08:03:13, sw19_259a/b, 09:25:21 and 10:28:45. Follow [S164F](../SOURCES.md#s164f-double-deployments) from Kvadsheim et al. and the 3S teams. [#401](https://github.com/DenisSergeevitch/whales2human/pull/401) supports proximity only for 241. Exclude same-whale tags 248 and 250 and pairs missing a separate timed click list. A common date does not establish proximity or hearing.
+
+## Detection rule and fixed forecast
+
+Sort distinct detections within tag at nearest nanosecond. Use both directions, within the intersection of first to last detection, without claiming uniform coverage. On A wait for a gap over 1.5 s and then four consecutive intervals each 0.2 to 1.5 s inclusive. Decide at the fifth detection. Require the preceding A detection inside the common span and 30 s of later span on both. On B require five consecutive recent detections by A's first return, the first inside common span. Their four intervals and all later observed intervals through decision must be regular. The age since B's latest detection at decision may not exceed 1.5 s. Require finite depth on the latest five B detections at decision.
+
+On each tag find the first observed irregular interval **after** decision. Its break time is the early detection for intervals under 0.2 s (time of the second mark), or expiry 1.5 s after the last detection for a long gap. If a regular interval is exactly 1.5 s it continues. Primary target is B breaking in the next 30 s including the deadline, count immediate expiry as a break. Also report A breaking and the first tag to break, ties and neither pooled. Never require the next break for selection.
+
+* Fit on pooled 2017 rows only. Training population standardization, one-hot ridge penalty 10 with unpenalized mean, project onto probability simplex. Report summed squared probability loss averaged over decisions per date, and constant training proportions. B inputs are elapsed fraction of common span, age of B's current regular run (back to last irregular interval or stream start), latest depth, depth slope between first and last of its latest five, median interval of those five and time since latest mark. Context adds A span of the four return intervals and their median. Add log preceding gap in seconds last. The original annotated ages and pauses are unavailable. Absolute times are used to pair streams, no future depth or train summaries.
+* Independently evaluate B cases and scores. Require 20 cases and both outcomes on each test date. Equal weight across supported dates. Report B loss difference vs context by pair, omit one date and shift B by ±1 and ±5 s, rebuilding both training and test rows. Also rotate the gap feature by half the rows within each ordered tag pair in decision order, repeat model fitting and scoring as a retrospective specificity control.
+* The prediction of higher B loss than context on every supported date fails with any tie or improvement. A positive predictive claim would require lower loss than B, context, constant and rotation on all four supported dates, maintained for ±1 s. Keep failures. No inference from numbers of dependent detections. Order, additional endpoints and larger shifts are diagnostics only.

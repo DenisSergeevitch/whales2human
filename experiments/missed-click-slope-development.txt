@@ -1,0 +1,167 @@
+one call marked on two tags, 3 to 10 clicks on either: click count differs in 11 of 402 = 2.7%, 95% upper limit 4.8%
+  by day of year: {'078': '2 of 12', '090': '6 of 227', '091': '2 of 66', '119': '1 of 90', '133': '0 of 7'}
+later release of 2014-2016 against DominicaCodas, same coda number: change of click count {0: 3747, 1: 18, 2: 7, 3: 1, 7: 1}, 0.7% of 3774
+
+codas, dates used by T-1298 {'BAL': (2752, 23), 'EC1': (7753, 58), 'FP': (2564, 26), 'HEL': (2538, 37), 'PALI': (2059, 15), 'PO': (1986, 15), 'REG': (8108, 50), 'RI': (1750, 19), 'SH': (5117, 47), 'SI': (1209, 16)}
+missed  removed {'BAL': 222, 'EC1': 907, 'FP': 278, 'HEL': 73, 'PALI': 132, 'PO': 197, 'REG': 621, 'RI': 164, 'SH': 906, 'SI': 42} dates left {'BAL': 22, 'EC1': 57, 'FP': 26, 'HEL': 37, 'PALI': 15, 'PO': 15, 'REG': 50, 'RI': 19, 'SH': 47, 'SI': 16}
+extra   removed {'BAL': 348, 'EC1': 1062, 'FP': 188, 'HEL': 139, 'PALI': 213, 'PO': 120, 'REG': 1340, 'RI': 281, 'SH': 476, 'SI': 77} dates left {'BAL': 23, 'EC1': 56, 'FP': 25, 'HEL': 37, 'PALI': 15, 'PO': 15, 'REG': 50, 'RI': 19, 'SH': 47, 'SI': 16}
+joined  removed {'BAL': 0, 'EC1': 3, 'FP': 0, 'HEL': 0, 'PALI': 0, 'PO': 0, 'REG': 2, 'RI': 0, 'SH': 1, 'SI': 0} dates left {'BAL': 23, 'EC1': 58, 'FP': 26, 'HEL': 37, 'PALI': 15, 'PO': 15, 'REG': 50, 'RI': 19, 'SH': 47, 'SI': 16}
+
+slope made by marking errors in a share of codas when tempo is shuffled (100 worlds)
+    1% miss_inner       BAL -0.03  EC1 -0.04  FP +0.00  HEL -0.01  PALI -0.00  PO -0.00  REG -0.01  RI -0.00  SH -0.00  SI -0.01
+    1% miss_end         BAL +0.01  EC1 -0.00  FP +0.01  HEL +0.01  PALI +0.00  PO +0.01  REG +0.00  RI +0.01  SH +0.00  SI -0.00
+    1% extra_inner      BAL -0.02  EC1 -0.02  FP +0.00  HEL +0.01  PALI +0.00  PO +0.01  REG -0.00  RI -0.01  SH -0.00  SI -0.01
+    1% extra_end        BAL +0.01  EC1 -0.01  FP +0.01  HEL +0.00  PALI +0.00  PO +0.01  REG +0.00  RI +0.00  SH +0.00  SI -0.01
+    1% joined           BAL +0.05  EC1 +0.03  FP +0.02  HEL +0.02  PALI +0.00  PO +0.01  REG +0.01  RI +0.01  SH +0.02  SI +0.01
+    1% overlapped       BAL -0.07  EC1 -0.04  FP -0.01  HEL -0.01  PALI -0.00  PO +0.00  REG -0.01  RI +0.00  SH -0.02  SI -0.01
+    1% miss_inner_long  BAL -0.04  EC1 -0.02  FP +0.01  HEL -0.00  PALI -0.01  PO +0.00  REG -0.01  RI +0.00  SH +0.00  SI -0.01
+    1% most negative    BAL -0.065  EC1 -0.044  FP -0.008  HEL -0.014  PALI -0.008  PO -0.004  REG -0.013  RI -0.009  SH -0.017  SI -0.014
+    5% miss_inner       BAL -0.17  EC1 -0.11  FP -0.05  HEL -0.07  PALI -0.03  PO -0.06  REG -0.06  RI -0.02  SH -0.01  SI -0.02
+    5% miss_end         BAL +0.04  EC1 +0.00  FP +0.00  HEL +0.04  PALI -0.00  PO +0.01  REG -0.00  RI +0.01  SH +0.00  SI +0.00
+    5% extra_inner      BAL -0.13  EC1 -0.07  FP -0.03  HEL -0.03  PALI -0.00  PO -0.02  REG -0.03  RI -0.01  SH -0.03  SI -0.03
+    5% extra_end        BAL -0.01  EC1 +0.01  FP -0.01  HEL -0.00  PALI +0.01  PO -0.00  REG +0.00  RI +0.00  SH +0.00  SI -0.00
+    5% joined           BAL +0.17  EC1 +0.11  FP +0.06  HEL +0.08  PALI +0.02  PO +0.02  REG +0.02  RI +0.06  SH +0.05  SI +0.04
+    5% overlapped       BAL -0.25  EC1 -0.14  FP -0.08  HEL -0.08  PALI -0.02  PO -0.04  REG -0.05  RI -0.05  SH -0.07  SI -0.07
+    5% miss_inner_long  BAL -0.17  EC1 -0.09  FP -0.04  HEL -0.04  PALI -0.02  PO -0.04  REG -0.04  RI -0.03  SH +0.00  SI -0.01
+    5% most negative    BAL -0.245  EC1 -0.135  FP -0.084  HEL -0.079  PALI -0.029  PO -0.055  REG -0.058  RI -0.052  SH -0.075  SI -0.071
+   10% miss_inner       BAL -0.31  EC1 -0.20  FP -0.09  HEL -0.11  PALI -0.06  PO -0.09  REG -0.10  RI -0.07  SH -0.01  SI -0.03
+   10% miss_end         BAL +0.06  EC1 +0.01  FP +0.02  HEL +0.07  PALI -0.01  PO +0.01  REG +0.00  RI +0.00  SH +0.00  SI -0.00
+   10% extra_inner      BAL -0.24  EC1 -0.12  FP -0.05  HEL -0.05  PALI -0.02  PO -0.03  REG -0.04  RI -0.04  SH -0.05  SI -0.04
+   10% extra_end        BAL +0.00  EC1 +0.03  FP +0.00  HEL +0.01  PALI +0.00  PO -0.00  REG -0.00  RI -0.00  SH +0.01  SI +0.00
+   10% joined           BAL +0.25  EC1 +0.17  FP +0.12  HEL +0.14  PALI +0.04  PO +0.06  REG +0.03  RI +0.11  SH +0.09  SI +0.07
+   10% overlapped       BAL -0.34  EC1 -0.20  FP -0.13  HEL -0.13  PALI -0.05  PO -0.07  REG -0.08  RI -0.09  SH -0.12  SI -0.12
+   10% miss_inner_long  BAL -0.32  EC1 -0.17  FP -0.06  HEL -0.08  PALI -0.02  PO -0.05  REG -0.07  RI -0.03  SH +0.01  SI -0.00
+   10% most negative    BAL -0.336  EC1 -0.199  FP -0.129  HEL -0.131  PALI -0.056  PO -0.090  REG -0.101  RI -0.093  SH -0.120  SI -0.121
+   20% miss_inner       BAL -0.51  EC1 -0.32  FP -0.15  HEL -0.19  PALI -0.11  PO -0.16  REG -0.16  RI -0.11  SH -0.02  SI -0.05
+   20% miss_end         BAL +0.10  EC1 +0.00  FP +0.03  HEL +0.13  PALI -0.01  PO +0.03  REG -0.00  RI +0.01  SH -0.00  SI -0.00
+   20% extra_inner      BAL -0.40  EC1 -0.21  FP -0.09  HEL -0.09  PALI -0.01  PO -0.06  REG -0.07  RI -0.06  SH -0.08  SI -0.06
+   20% extra_end        BAL +0.01  EC1 +0.03  FP +0.00  HEL +0.01  PALI +0.00  PO +0.01  REG +0.00  RI -0.00  SH +0.01  SI +0.01
+   20% joined           BAL +0.30  EC1 +0.22  FP +0.18  HEL +0.24  PALI +0.08  PO +0.09  REG +0.05  RI +0.16  SH +0.13  SI +0.12
+   20% overlapped       BAL -0.40  EC1 -0.28  FP -0.21  HEL -0.20  PALI -0.08  PO -0.14  REG -0.12  RI -0.16  SH -0.19  SI -0.19
+   20% miss_inner_long  BAL -0.49  EC1 -0.28  FP -0.11  HEL -0.14  PALI -0.04  PO -0.11  REG -0.12  RI -0.07  SH +0.02  SI -0.00
+   20% most negative    BAL -0.507  EC1 -0.319  FP -0.206  HEL -0.200  PALI -0.106  PO -0.161  REG -0.164  RI -0.159  SH -0.185  SI -0.193
+   30% miss_inner       BAL -0.62  EC1 -0.37  FP -0.21  HEL -0.26  PALI -0.15  PO -0.21  REG -0.21  RI -0.16  SH -0.03  SI -0.08
+   30% miss_end         BAL +0.11  EC1 -0.00  FP +0.03  HEL +0.16  PALI -0.02  PO +0.03  REG -0.00  RI +0.03  SH +0.01  SI -0.01
+   30% extra_inner      BAL -0.49  EC1 -0.25  FP -0.10  HEL -0.12  PALI -0.02  PO -0.08  REG -0.09  RI -0.06  SH -0.09  SI -0.08
+   30% extra_end        BAL +0.01  EC1 +0.02  FP +0.00  HEL +0.02  PALI -0.00  PO +0.01  REG -0.00  RI +0.00  SH +0.01  SI +0.00
+   30% joined           BAL +0.31  EC1 +0.25  FP +0.23  HEL +0.29  PALI +0.11  PO +0.14  REG +0.06  RI +0.22  SH +0.17  SI +0.15
+   30% overlapped       BAL -0.43  EC1 -0.32  FP -0.26  HEL -0.26  PALI -0.13  PO -0.20  REG -0.16  RI -0.19  SH -0.22  SI -0.24
+   30% miss_inner_long  BAL -0.60  EC1 -0.33  FP -0.14  HEL -0.18  PALI -0.06  PO -0.14  REG -0.15  RI -0.08  SH +0.05  SI +0.00
+   30% most negative    BAL -0.616  EC1 -0.374  FP -0.264  HEL -0.259  PALI -0.145  PO -0.208  REG -0.209  RI -0.186  SH -0.223  SI -0.240
+
+screens on shuffled tempo without errors: share removed, slope before, after, after random removal of as many
+  missed  BAL   6.2%  +0.002  +0.124  +0.016  (100 worlds)
+  missed  EC1   5.1%  +0.002  +0.028  +0.004  (100 worlds)
+  missed  FP    5.4%  -0.001  +0.029  +0.000  (100 worlds)
+  missed  HEL   2.6%  -0.000  +0.014  +0.003  (100 worlds)
+  missed  PALI  3.3%  +0.001  +0.020  +0.003  (100 worlds)
+  missed  PO    3.4%  +0.004  +0.014  +0.006  (100 worlds)
+  missed  REG   5.2%  +0.001  +0.003  +0.002  (100 worlds)
+  missed  RI    6.3%  +0.005  +0.042  +0.007  (100 worlds)
+  missed  SH    13.6%  +0.000  +0.038  +0.001  (100 worlds)
+  missed  SI    3.4%  -0.001  +0.012  -0.000  (100 worlds)
+  extra   BAL   9.6%  -0.001  +0.038  +0.004  (100 worlds)
+  extra   EC1   9.3%  +0.000  +0.001  -0.000  (100 worlds)
+  extra   FP    4.2%  +0.000  +0.003  +0.000  (100 worlds)
+  extra   HEL   3.4%  +0.001  -0.000  +0.001  (100 worlds)
+  extra   PALI  4.9%  -0.005  -0.016  -0.005  (100 worlds)
+  extra   PO    2.4%  -0.001  -0.002  -0.001  (100 worlds)
+  extra   REG   7.4%  -0.000  +0.000  -0.000  (100 worlds)
+  extra   RI    7.5%  -0.006  -0.014  -0.007  (100 worlds)
+  extra   SH    5.9%  -0.002  +0.004  -0.002  (100 worlds)
+  extra   SI    3.0%  +0.002  +0.001  +0.002  (100 worlds)
+  joined  BAL   0.0%  -0.001  -0.001  -0.001  (100 worlds)
+  joined  EC1   0.0%  -0.001  -0.001  -0.001  (100 worlds)
+  joined  FP    0.0%  -0.002  -0.002  -0.002  (100 worlds)
+  joined  HEL   0.0%  -0.005  -0.005  -0.005  (100 worlds)
+  joined  PALI  0.0%  +0.004  +0.004  +0.004  (100 worlds)
+  joined  PO    0.0%  +0.002  +0.002  +0.002  (100 worlds)
+  joined  REG   0.0%  -0.000  -0.000  -0.000  (100 worlds)
+  joined  RI    0.0%  -0.004  -0.004  -0.004  (100 worlds)
+  joined  SH    0.0%  +0.001  +0.001  +0.001  (100 worlds)
+  joined  SI    0.0%  +0.002  +0.002  +0.002  (100 worlds)
+
+share of errors planted in 5% of real codas that a screen finds (counts, no slope)
+  miss_inner   EC1 83%  PALI 56%  PO 71%  RI 41%  SH 35%  SI 63%
+  extra_inner  EC1 76%  PALI 56%  PO 63%  RI 35%  SH 68%  SI 76%
+  joined       EC1 82%  PALI 61%  PO 79%  RI 41%  SH 72%  SI 80%
+
+share of 100 worlds in which each group passes. Dates vary as in T-1298
+  planted +0.0, no error 0%
+    survives EC1 0.00  PALI 0.00  PO 0.00  RI 0.00  SH 0.00  SI 0.00
+    T-1298   EC1 0.01  PALI 0.01  PO 0.00  RI 0.00  SH 0.02  SI 0.00
+    screen   EC1 0.01  PALI 0.01  PO 0.00  RI 0.00  SH 0.01  SI 0.00
+    offset   EC1 0.00  PALI 0.00  PO 0.00  RI 0.00  SH 0.00  SI 0.00
+    by enc.  EC1 0.00  PALI 0.00  PO 0.00  RI 0.00  SH 0.01  SI 0.00
+  planted +0.0, miss_inner 5%
+    survives EC1 0.01  PALI 0.00  PO 0.00  RI 0.01  SH 0.00  SI 0.00
+    T-1298   EC1 0.08  PALI 0.00  PO 0.00  RI 0.03  SH 0.01  SI 0.01
+    screen   EC1 0.01  PALI 0.00  PO 0.00  RI 0.01  SH 0.00  SI 0.01
+    offset   EC1 0.01  PALI 0.00  PO 0.00  RI 0.02  SH 0.00  SI 0.00
+    by enc.  EC1 0.00  PALI 0.00  PO 0.00  RI 0.02  SH 0.00  SI 0.00
+  planted +0.0, miss_inner_long 5%
+    survives EC1 0.00  PALI 0.00  PO 0.00  RI 0.00  SH 0.00  SI 0.00
+    T-1298   EC1 0.05  PALI 0.00  PO 0.00  RI 0.03  SH 0.00  SI 0.00
+    screen   EC1 0.00  PALI 0.00  PO 0.00  RI 0.00  SH 0.00  SI 0.00
+    offset   EC1 0.00  PALI 0.00  PO 0.00  RI 0.00  SH 0.00  SI 0.00
+    by enc.  EC1 0.01  PALI 0.00  PO 0.00  RI 0.00  SH 0.00  SI 0.00
+  planted +0.0, extra_inner 5%
+    survives EC1 0.00  PALI 0.00  PO 0.00  RI 0.00  SH 0.00  SI 0.00
+    T-1298   EC1 0.02  PALI 0.00  PO 0.00  RI 0.00  SH 0.04  SI 0.00
+    screen   EC1 0.01  PALI 0.00  PO 0.00  RI 0.00  SH 0.00  SI 0.00
+    offset   EC1 0.00  PALI 0.00  PO 0.00  RI 0.00  SH 0.00  SI 0.00
+    by enc.  EC1 0.00  PALI 0.00  PO 0.00  RI 0.00  SH 0.00  SI 0.00
+  planted +0.0, overlapped 5%
+    survives EC1 0.01  PALI 0.00  PO 0.00  RI 0.03  SH 0.00  SI 0.01
+    T-1298   EC1 0.09  PALI 0.01  PO 0.00  RI 0.03  SH 0.11  SI 0.04
+    screen   EC1 0.06  PALI 0.00  PO 0.00  RI 0.03  SH 0.05  SI 0.03
+    offset   EC1 0.01  PALI 0.00  PO 0.00  RI 0.03  SH 0.00  SI 0.01
+    by enc.  EC1 0.01  PALI 0.00  PO 0.00  RI 0.01  SH 0.00  SI 0.00
+  planted +0.0, miss_inner 10%
+    survives EC1 0.00  PALI 0.00  PO 0.00  RI 0.03  SH 0.00  SI 0.00
+    T-1298   EC1 0.31  PALI 0.00  PO 0.01  RI 0.04  SH 0.00  SI 0.00
+    screen   EC1 0.00  PALI 0.00  PO 0.00  RI 0.03  SH 0.00  SI 0.00
+    offset   EC1 0.01  PALI 0.00  PO 0.00  RI 0.03  SH 0.00  SI 0.00
+    by enc.  EC1 0.00  PALI 0.00  PO 0.00  RI 0.01  SH 0.00  SI 0.00
+  planted +0.0, miss_inner 30%
+    survives EC1 0.01  PALI 0.02  PO 0.01  RI 0.04  SH 0.00  SI 0.01
+    T-1298   EC1 0.97  PALI 0.32  PO 0.63  RI 0.12  SH 0.05  SI 0.10
+    screen   EC1 0.01  PALI 0.02  PO 0.01  RI 0.05  SH 0.00  SI 0.01
+    offset   EC1 0.62  PALI 0.16  PO 0.29  RI 0.09  SH 0.00  SI 0.01
+    by enc.  EC1 0.00  PALI 0.00  PO 0.00  RI 0.04  SH 0.00  SI 0.00
+  planted -0.1, miss_inner 5%
+    survives EC1 0.01  PALI 0.03  PO 0.01  RI 0.07  SH 0.01  SI 0.02
+    T-1298   EC1 0.18  PALI 0.12  PO 0.12  RI 0.10  SH 0.33  SI 0.22
+    screen   EC1 0.05  PALI 0.04  PO 0.02  RI 0.07  SH 0.13  SI 0.09
+    offset   EC1 0.01  PALI 0.06  PO 0.02  RI 0.07  SH 0.01  SI 0.02
+    by enc.  EC1 0.00  PALI 0.00  PO 0.00  RI 0.06  SH 0.02  SI 0.00
+  planted -0.2, miss_inner 5%
+    survives EC1 0.17  PALI 0.48  PO 0.28  RI 0.12  SH 0.36  SI 0.34
+    T-1298   EC1 0.72  PALI 0.80  PO 0.71  RI 0.32  SH 0.89  SI 0.85
+    screen   EC1 0.22  PALI 0.50  PO 0.29  RI 0.14  SH 0.62  SI 0.60
+    offset   EC1 0.18  PALI 0.54  PO 0.35  RI 0.14  SH 0.36  SI 0.34
+    by enc.  EC1 0.12  PALI 0.00  PO 0.02  RI 0.09  SH 0.33  SI 0.00
+  planted -0.3, miss_inner 5%
+    survives EC1 0.51  PALI 0.94  PO 0.89  RI 0.43  SH 0.98  SI 0.89
+    T-1298   EC1 0.96  PALI 1.00  PO 0.99  RI 0.62  SH 1.00  SI 1.00
+    screen   EC1 0.62  PALI 0.94  PO 0.91  RI 0.47  SH 0.99  SI 0.98
+    offset   EC1 0.51  PALI 0.94  PO 0.90  RI 0.43  SH 0.98  SI 0.89
+    by enc.  EC1 0.29  PALI 0.00  PO 0.09  RI 0.25  SH 0.92  SI 0.07
+  planted -0.4, miss_inner 5%
+    survives EC1 0.83  PALI 1.00  PO 1.00  RI 0.64  SH 1.00  SI 1.00
+    T-1298   EC1 1.00  PALI 1.00  PO 1.00  RI 0.82  SH 1.00  SI 1.00
+    screen   EC1 0.87  PALI 1.00  PO 1.00  RI 0.71  SH 1.00  SI 1.00
+    offset   EC1 0.84  PALI 1.00  PO 1.00  RI 0.65  SH 1.00  SI 1.00
+    by enc.  EC1 0.70  PALI 0.00  PO 0.52  RI 0.50  SH 1.00  SI 0.42
+  planted -0.6, miss_inner 5%
+    survives EC1 1.00  PALI 1.00  PO 1.00  RI 0.98  SH 1.00  SI 1.00
+    T-1298   EC1 1.00  PALI 1.00  PO 1.00  RI 0.99  SH 1.00  SI 1.00
+    screen   EC1 1.00  PALI 1.00  PO 1.00  RI 0.98  SH 1.00  SI 1.00
+    offset   EC1 1.00  PALI 1.00  PO 1.00  RI 0.98  SH 1.00  SI 1.00
+    by enc.  EC1 1.00  PALI 0.00  PO 0.94  RI 0.89  SH 1.00  SI 0.94
+  planted -1.0, miss_inner 5%
+    survives EC1 1.00  PALI 1.00  PO 1.00  RI 1.00  SH 1.00  SI 1.00
+    T-1298   EC1 1.00  PALI 1.00  PO 1.00  RI 1.00  SH 1.00  SI 1.00
+    screen   EC1 1.00  PALI 1.00  PO 1.00  RI 1.00  SH 1.00  SI 1.00
+    offset   EC1 1.00  PALI 1.00  PO 1.00  RI 1.00  SH 1.00  SI 1.00
+    by enc.  EC1 1.00  PALI 0.00  PO 1.00  RI 0.99  SH 1.00  SI 1.00

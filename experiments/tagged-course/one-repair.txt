@@ -1,0 +1,19 @@
+as released          partner -0.572  strangers of 119b -0.146 (12 pairs)  all strangers +0.052 (93)  mean course of 119b  +98 degrees, strength 0.42
+119b, magnetometer   partner -0.310  strangers of 119b -0.094 (12 pairs)  all strangers +0.059 (93)  mean course of 119b  +57 degrees, strength 0.51
+119b, accelerometer  partner +0.631  strangers of 119b +0.169 (12 pairs)  all strangers +0.093 (93)  mean course of 119b  -57 degrees, strength 0.51
+mean course below 100 m, as released
+  sw14_106a FRUIT      -9 degrees, strength 0.46
+  sw14_106b SOURSOP   -74 degrees, strength 0.10
+  sw14_114a SOPH      +96 degrees, strength 0.24
+  sw14_114b JOCASTA  -109 degrees, strength 0.18
+  sw14_119a SALLY     -75 degrees, strength 0.45
+  sw14_119b TBB       +98 degrees, strength 0.42
+  sw15_078a FORK     -134 degrees, strength 0.27
+  sw15_078b NALGENE    -8 degrees, strength 0.46
+  sw15_078c TWEAK    -111 degrees, strength 0.29
+  sw15_090a PINCHY    -44 degrees, strength 0.61
+  sw15_090b FORK      -48 degrees, strength 0.50
+  sw15_091a TBB       -46 degrees, strength 0.40
+  sw15_091b SAM       -65 degrees, strength 0.40
+  sw15_100a LAIUS    -175 degrees, strength 0.25
+  sw15_100b SOPH     -148 degrees, strength 0.44

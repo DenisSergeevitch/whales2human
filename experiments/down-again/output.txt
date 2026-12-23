@@ -1,0 +1,116 @@
+$ down_again.py D --plan
+  sw03_253: 14 hunts of 3 listeners, 0 pauses cut at an hour
+  sw18_140: 14 hunts of 2 listeners, 1 pauses cut at an hour
+  sw19_241: 19 hunts of 2 listeners, 0 pauses cut at an hour
+  sw21_215: 10 hunts of 2 listeners, 1 pauses cut at an hour
+  with sonar 67, unheard check 56, far 8, other dates 83
+  usual pause 14.2 min
+power, near dates
+  57 hunts, spread of the news 1.40 buzzes per ten minutes, of the pause 0.28 log units
+    pause 0% shorter per usual spread of news: found in 4%
+    pause 10% shorter per usual spread of news: found in 84%
+    pause 15% shorter per usual spread of news: found in 100%
+    pause 20% shorter per usual spread of news: found in 100%
+    pause 30% shorter per usual spread of news: found in 100%
+    pause 40% shorter per usual spread of news: found in 100%
+power, near dates with sonar hunts
+  67 hunts, spread of the news 1.47 buzzes per ten minutes, of the pause 0.26 log units
+    pause 0% shorter per usual spread of news: found in 5%
+    pause 10% shorter per usual spread of news: found in 93%
+    pause 15% shorter per usual spread of news: found in 100%
+    pause 20% shorter per usual spread of news: found in 100%
+    pause 30% shorter per usual spread of news: found in 100%
+    pause 40% shorter per usual spread of news: found in 100%
+power, pauses on the other dates
+  83 hunts, spread of the news 1.05 buzzes per ten minutes, of the pause 0.33 log units
+    pause 0% shorter per usual spread of news: found in 4%
+    pause 10% shorter per usual spread of news: found in 84%
+    pause 15% shorter per usual spread of news: found in 100%
+    pause 20% shorter per usual spread of news: found in 100%
+    pause 30% shorter per usual spread of news: found in 100%
+    pause 40% shorter per usual spread of news: found in 100%
+
+$ down_again.py D
+  sw03_253: 14 hunts of 3 listeners, 0 pauses cut at an hour
+  sw18_140: 14 hunts of 2 listeners, 1 pauses cut at an hour
+  sw19_241: 19 hunts of 2 listeners, 0 pauses cut at an hour
+  sw21_215: 10 hunts of 2 listeners, 1 pauses cut at an hour
+  with sonar 67, unheard check 56, far 8, other dates 83
+  usual pause 14.2 min
+  near dates (decides)                        57 hunts, pause   -0% per usual spread of news, chance -6% to +6%, p shorter 0.4674
+  only sw03_253                               14 hunts, pause   +2% per usual spread of news, chance -5% to +5%, p shorter 0.7565
+  only sw18_140                               14 hunts, pause  -12% per usual spread of news, chance -18% to +19%, p shorter 0.1806
+  only sw19_241                               19 hunts, pause   -2% per usual spread of news, chance -6% to +7%, p shorter 0.3488
+  only sw21_215                               10 hunts, pause  -15% per usual spread of news, chance -22% to +28%, p shorter 0.2564
+  without sw03_253                            43 hunts, pause   -1% per usual spread of news, chance -7% to +8%, p shorter 0.4062
+  without sw18_140                            43 hunts, pause   +1% per usual spread of news, chance -7% to +7%, p shorter 0.5994
+  without sw19_241                            38 hunts, pause   -2% per usual spread of news, chance -9% to +10%, p shorter 0.3904
+  without sw21_215                            47 hunts, pause   -1% per usual spread of news, chance -5% to +5%, p shorter 0.3335
+  companion's news after the next start       56 hunts, pause   -3% per usual spread of news, chance -7% to +8%, p shorter 0.2435
+  the listener's own buzzes instead           57 hunts, pause   +9% per usual spread of news, chance -7% to +7%, p shorter 0.9784
+  next start not beside shared clicks         48 hunts, pause   +2% per usual spread of news, chance -7% to +8%, p shorter 0.6599
+  last 20 minutes of the hunt                 41 hunts, pause   +0% per usual spread of news, chance -5% to +5%, p shorter 0.4880
+  with sonar hunts                            67 hunts, pause   -2% per usual spread of news, chance -5% to +5%, p shorter 0.2980
+  far pair, 40 to 54 km                        8 hunts, too few
+  other dates, pauses for buzzes              83 hunts, pause   -0% per usual spread of news, chance -6% to +7%, p shorter 0.5023
+  error for a hunt left out, log units: own history 0.219, with the news 0.225
+rule: p at most .05 False | shorter without any one date False | more than the unheard buzzes False
+verdict: not supported
+
+$ checks.py D
+  excluded at 5% one-sided: pauses changed by -7.2% or more, and by +7.3% or more, per usual spread of news
+the score with other choices
+  as planned                                  57 hunts, pause   -0% per usual spread of news, chance -6% to +6%, p shorter 0.4606
+  without the pauses cut at an hour           55 hunts, pause   -1% per usual spread of news, chance -4% to +4%, p shorter 0.3896
+  hunt length not in the model                57 hunts, pause   -1% per usual spread of news, chance -6% to +6%, p shorter 0.4169
+  nor the listener's own buzzes               57 hunts, pause   +1% per usual spread of news, chance -6% to +6%, p shorter 0.5999
+  ranks within each listener                  57 hunts, pause   -4% per usual spread of news, chance -9% to +10%, p shorter 0.2340
+  whole hunt, no limit of 40 min              57 hunts, pause   -1% per usual spread of news, chance -6% to +6%, p shorter 0.4513
+  buzz rate, phase not taken out              57 hunts, pause   -2% per usual spread of news, chance -6% to +7%, p shorter 0.3255
+without one listener
+  without sw03_253a (5 hunts)                 52 hunts, pause   -1% per usual spread of news, chance -6% to +7%, p shorter 0.4438
+  without sw03_253b (5 hunts)                 52 hunts, pause   -1% per usual spread of news, chance -6% to +7%, p shorter 0.4270
+  without sw03_253c (4 hunts)                 53 hunts, pause   -1% per usual spread of news, chance -6% to +7%, p shorter 0.4344
+  without sw18_140a (6 hunts)                 51 hunts, pause   -0% per usual spread of news, chance -6% to +7%, p shorter 0.4831
+  without sw18_140b (8 hunts)                 49 hunts, pause   +1% per usual spread of news, chance -6% to +7%, p shorter 0.5520
+  without sw19_241a (11 hunts)                46 hunts, pause   -1% per usual spread of news, chance -7% to +7%, p shorter 0.4531
+  without sw19_241b (8 hunts)                 49 hunts, pause   -2% per usual spread of news, chance -8% to +8%, p shorter 0.3647
+  without sw21_215a (5 hunts)                 52 hunts, pause   -0% per usual spread of news, chance -5% to +5%, p shorter 0.4671
+  without sw21_215b (5 hunts)                 52 hunts, pause   -1% per usual spread of news, chance -6% to +7%, p shorter 0.3793
+listeners one by one: slope of the log pause per usual spread, two numbers of the model held
+  sw18_140a: -1%
+  sw18_140b: -33%
+  sw19_241a: -2%
+  sw19_241b: -3%
+companion's clock moved by 1 to 4 hours: 26 worlds, mean +0.003, middle 90% -0.048 to +0.072, true -0.005 log units per usual spread
+the listener's own buzzes: a longer pause?
+  all, two-sided       pause +9% per usual spread, p 0.043
+  without sw03_253     pause +11% per usual spread, one-sided p 0.040
+  without sw18_140     pause +12% per usual spread, one-sided p 0.012
+  without sw19_241     pause +6% per usual spread, one-sided p 0.161
+  without sw21_215     pause +6% per usual spread, one-sided p 0.057
+
+$ recount.py D
+57 hunts of 9 listeners, slope -0.0034 log units per buzz in ten minutes, pause -0.5% per usual spread, p shorter 0.456
+
+$ depth_first_try.py D --plan
+  sw03_253: 28 cases, 16 next hunts of 3 listeners, 28 with sonar hunts, 25 for the unheard check
+  sw18_140: 13 cases, 13 next hunts of 2 listeners, 13 with sonar hunts, 12 for the unheard check
+  sw19_241: 12 cases, 12 next hunts of 2 listeners, 27 with sonar hunts, 10 for the unheard check
+  sw21_215: 6 cases, 6 next hunts of 1 listeners, 6 with sonar hunts, 6 for the unheard check
+  sw17_186: 5 cases, 5 next hunts of 1 listeners, 14 with sonar hunts, 5 for the unheard check
+  distance to the companion's last depth: median 8%, middle 80% 2% 29%
+power, near dates
+  0.0: richest minus poorest hunt closes 0% more of the distance: found in 4%
+  0.1: richest minus poorest hunt closes 20% more of the distance: found in 7%
+  0.2: richest minus poorest hunt closes 40% more of the distance: found in 12%
+  0.3: richest minus poorest hunt closes 60% more of the distance: found in 12%
+  0.4: richest minus poorest hunt closes 80% more of the distance: found in 15%
+  0.5: richest minus poorest hunt closes 100% more of the distance: found in 19%
+power, near dates with sonar hunts
+  0.0: richest minus poorest hunt closes 0% more of the distance: found in 5%
+  0.1: richest minus poorest hunt closes 20% more of the distance: found in 9%
+  0.2: richest minus poorest hunt closes 40% more of the distance: found in 11%
+  0.3: richest minus poorest hunt closes 60% more of the distance: found in 20%
+  0.4: richest minus poorest hunt closes 80% more of the distance: found in 24%
+  0.5: richest minus poorest hunt closes 100% more of the distance: found in 35%

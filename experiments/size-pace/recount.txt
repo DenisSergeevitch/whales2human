@@ -1,0 +1,21 @@
+sample sys: label 'systematic recordings', rows 101409, recordings 208
+sys, within date: 439 trains, 38 groups, 193 cells
+  slope -0.012 slower 0.5938 faster 0.4141 below 0.0156
+  without A -0.014, F&U -0.030, J +0.016, R -0.016, S -0.010, V -0.016, Z -0.012
+sys, within date, 2.7 ms and up: 344 trains, 34 groups, 138 cells
+  slope -0.051 slower 0.7891 faster 0.2188 below 0.0312
+  without A -0.054, F&U -0.061, J -0.017, R -0.036, S -0.057, V -0.071, Z -0.052
+sys, within recording: 439 trains, 90 groups, 253 cells
+  slope -0.012 slower 0.7188 faster 0.2891 below 0.0078
+  without A -0.002, F&U -0.038, J -0.012, R -0.002, S -0.007, V -0.013, Z -0.012
+  row 4
+sample 1st: label '1st clicks', rows 25190, recordings 253
+1st, within date: 277 trains, 36 groups, 123 cells
+  slope +0.137 slower 0.1250 faster 0.9062 below 0.7188
+  without A +0.118, F&U +0.086, J +0.151, R +0.175, V +0.132
+1st, within date, 2.7 ms and up: 217 trains, 32 groups, 98 cells
+  slope +0.073 slower 0.2812 faster 0.7500 below 0.4062
+  without A +0.073, F&U -0.007, J +0.045, R +0.182, V +0.082
+1st, within recording: 277 trains, 42 groups, 95 cells
+  slope +0.423 slower 0.0312 faster 1.0000 below 0.9688
+  without A +0.482, F&U +0.243, J +0.401, R +0.495, V +0.442

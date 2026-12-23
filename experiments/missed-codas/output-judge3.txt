@@ -1,0 +1,24 @@
+$ judge3.py
+third judge: items, yes or probable, yes; accepted by the numerical rule
+  listed               153  150  136; 121
+  find                 153  105   82; 132
+  clean reversed find   66    5    0; 50
+  empty                153    2    0; 14
+finds counted as missing (not on a listed coda) and share
+  second judge             101 11.0%
+  second judge, only yes    84 9.3%
+  third judge              104 11.3%
+  third judge, only yes     82 9.1%
+  second and third         100 10.9%
+agreement on the finds
+  third_judge and first_judge: 45 items, 39 the same, kappa 0.64
+  third_judge and second_judge: 153 items, 148 the same, kappa 0.93
+  numerical_rule and second_judge: 153 items, 95 the same, kappa 0.00
+by rhythm: items, accepted by the second judge (finds only), by the third
+  find                1+1+3    75   74   74
+  find                others   78   28   31
+  listed              1+1+3    75    -   75
+  listed              others   78    -   75
+  clean reversed find 1+1+3    10    -    0
+  clean reversed find others   56    -    5
+finds at 40 dB or louder for a person: 38 with 1+1+3, 15 others

@@ -1,0 +1,12 @@
+1. agreement with the marks in deep minutes until 15:30
+   whale A: first pause (scored) finds 27% of marks, 29% of unmarked minutes; at least 8 s of pause finds 83% of marks, 11% of unmarked minutes
+   whale B: first pause (scored) finds 21% of marks, 19% of unmarked minutes; at least 9 s of pause finds 77% of marks, 14% of unmarked minutes
+   whale C: first pause (scored) finds 18% of marks, 21% of unmarked minutes; at least 8 s of pause finds 82% of marks, 18% of unmarked minutes
+2. seconds of pause as the cue, where the lead was found
+   until 13:34, whale A: 123 rows, 40 after a mark; extra closing +0.205 m/s, turned marks -0.001 (sd 0.107); p closer 0.0001, p either way 0.0230
+   until 15:30, all whales: 744 rows, 282 after a mark; extra closing -0.003 m/s, turned marks +0.004 (sd 0.034); p closer 0.5904, p either way 0.9237
+3. the same cue in the evening
+   all whales: 679 rows, 344 after a mark; extra closing -0.054 m/s, turned marks +0.005 (sd 0.045); p closer 0.8942, p either way 0.2453
+   whale A: 214 rows, 113 after a mark; extra closing -0.084 m/s, turned marks +0.003 (sd 0.084); p closer 0.8512, p either way 0.3230
+   first minute of each run, all whales: 679 rows, 163 after a mark; extra closing -0.014 m/s, turned marks +0.002 (sd 0.036); p closer 0.6702, p either way 0.7070
+   whale A, not rejected at 5% two-sided: -0.24 to +0.08 m/s

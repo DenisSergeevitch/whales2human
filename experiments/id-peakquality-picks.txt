@@ -1,0 +1,10 @@
+sample method queries issued picks hits other total recovered
+forward raw 64 47 380 319 2 1113 31
+forward level 64 46 367 314 2 1113 31
+forward full 64 45 358 308 2 1113 30
+reverse raw 64 51 432 364 0 1183 40
+reverse level 64 49 396 352 0 1183 42
+reverse full 64 50 394 349 0 1183 41
+screen raw 8 4 29 19 0 130 2
+screen level 8 4 27 19 0 130 2
+screen full 8 4 25 19 0 130 2

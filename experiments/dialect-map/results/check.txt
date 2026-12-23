@@ -1,0 +1,2 @@
+form    pairs  91: far half minus near half +7.7 rank points, p 0.2245
+choice  pairs 216: far half minus near half -2.3 rank points, p 0.5730

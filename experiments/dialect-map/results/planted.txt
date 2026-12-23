@@ -1,0 +1,2 @@
+form: pairs 94 | 0% found 0.06, 5% found 0.05, 10% found 0.03, 20% found 0.10, 40% found 0.38
+choice: pairs 219 | 0% found 0.04, 5% found 0.20, 10% found 0.44, 20% found 0.98, 40% found 1.00

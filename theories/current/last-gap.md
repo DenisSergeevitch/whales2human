@@ -16,13 +16,15 @@ This describes how calls are built. It does not show that the ending carries a m
 
 | Question | Result | Answer |
 | --- | --- | --- |
-| L1. Does the loose ending repeat on fresh 4-click calls? | Mediterranean, 60 dates, 2,294 calls: opening gaps alike at .60, last gap with them .28, p < .0001. Pacific, 17 dates, 307 calls: .56 and .27, p = .004 | **Yes, in both seas** |
-| L2. Is it careless marking? | A last gap marked on two tags differs by 5 to 10 ms. That is 2 to 12% of the variance of Ending inside a date | **No.** The limit was 25% |
-| L3. Does it belong to the group met that day? | Dates hold 37% of the variance in the Mediterranean and 5% in the Pacific | **Differs between seas** |
-| L4. Does it carry over to the next call? | Pacific: excess correlation +.20, p = .002, 28 dates. Mediterranean: +.07, p = .15, 57 dates | **Pacific only.** The plan asked for both |
+| L1. Does the loose ending repeat on fresh 4-click calls? | Mediterranean, 60 dates, 2,294 calls: opening gaps alike at .60, last gap with them .28, p < .0001. Pacific, 19 dates, 334 calls: .57 and .29, p = .001 | **Yes, in both seas** |
+| L2. Is it careless marking? | A last gap marked on two tags differs by 5 to 10 ms. That is 2 to 13% of the variance of Ending inside a date | **No.** The limit was 25% |
+| L3. Does it belong to the group met that day? | Dates hold 37% of the variance in the Mediterranean and 4% in the Pacific | **Differs between seas** |
+| L4. Does it carry over to the next call? | Pacific: excess correlation +.22, p = .0003, 31 dates. Mediterranean: +.07, p = .15, 57 dates | **Pacific only.** The plan asked for both |
 | L5. Is the last gap alike within one caller? Dominica, other call types, no slow endings | Next call within 10 s by the same caller +.31, by another caller −.09. Difference +.41 (+.12 to +.69), p = .008, 14 dates | **Yes** |
 
 A second program with ranks and medians gives the same answers to L1, L3 and L4. A third reading gives +.32 and −.02 for L5. Leaving out the commonest call type in each sea changes no answer.
+
+**Corrected after the merge.** The programs had lost 3,077 Pacific calls on 55 days, because their catalogue numbers start with letters (`TON0001`). They are back, and the Pacific figures above include them. Before, L1 had 17 dates and p = .004, and L4 had 28 dates, +.20 and p = .002 ([first output](../../experiments/last-gap/results/first/)). No answer changes. The loss was found by the readers of [#1479](https://github.com/DenisSergeevitch/whales2human/pull/1479).
 
 ## A habit or a passing state?
 
@@ -43,10 +45,10 @@ The opening behaves differently. Calls of *different* whales in one recording sh
 
 | Share of the variance of Ending | Mediterranean | Pacific |
 | --- | ---: | ---: |
-| Between dates: the group, its whales or the place | 37% | 5% |
-| Between calls of one date | 63% | 95% |
+| Between dates: the group, its whales or the place | 37% | 4% |
+| Between calls of one date | 63% | 96% |
 
-Inside a date the last gap varies by 11% in the Mediterranean and 7% in the Pacific beyond what the opening predicts. Marking accounts for at most an eighth of that. Most of the rest changes from call to call for reasons we have not found.
+Inside a date the last gap varies by 11% in the Mediterranean and 7% in the Pacific beyond what the opening predicts. Marking accounts for at most 13% of that. Most of the rest changes from call to call for reasons we have not found.
 
 ## What to do with it
 

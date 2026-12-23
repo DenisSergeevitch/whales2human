@@ -1,0 +1,2 @@
+Pacific: cells 169, unequal neighbors 227 in 121 cells | 0% found 0.02, 20% found 0.40, 40% found 0.67, 60% found 0.87
+Mediterranean and Dominica: cells 57, unequal neighbors 64 in 41 cells | 0% found 0.07, 20% found 0.24, 40% found 0.43, 60% found 0.55

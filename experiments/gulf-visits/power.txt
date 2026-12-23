@@ -1,0 +1,12 @@
+DT 2014-2017: large visits 21 in 15 months, most in one month 3
+GC 2014-2017: large visits 53 in 13 months, most in one month 16
+MC 2014-2017: large visits 11 in 9 months, most in one month 2
+shortened 1: median ratio 0.97, lower limit over 1.10 in 1%, upper limit under 1 in 5%, ends seen 35
+shortened 1.25: median ratio 1.18, lower limit over 1.10 in 10%, upper limit under 1 in 1%, ends seen 39
+shortened 1.5: median ratio 1.47, lower limit over 1.10 in 45%, upper limit under 1 in 0%, ends seen 43
+shortened 1.75: median ratio 1.67, lower limit over 1.10 in 73%, upper limit under 1 in 0%, ends seen 46
+shortened 2: median ratio 1.90, lower limit over 1.10 in 90%, upper limit under 1 in 0%, ends seen 47
+shortened 2.5: median ratio 2.35, lower limit over 1.10 in 100%, upper limit under 1 in 0%, ends seen 51
+equal true stay (5, 5, 5) h: merging alone gives ratio 1.08
+equal true stay (6, 7, 9) h: merging alone gives ratio 1.08
+equal true stay (7, 8, 12) h: merging alone gives ratio 1.04

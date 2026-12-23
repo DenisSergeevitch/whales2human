@@ -1,0 +1,27 @@
+raw calls, candidates, issued, complete, different-bin fit 2491 2388 738 513 441
+ match False complete, same-bin, exact return ties 195 23 0
+ match True complete, same-bin, exact return ties 318 49 0
+raw calls, candidates, issued, complete, different-bin later 592 552 154 120 91
+ match False complete, same-bin, exact return ties 61 9 0
+ match True complete, same-bin, exact return ties 59 20 0
+raw calls, candidates, issued, complete, different-bin retag 589 547 152 118 90
+ match False complete, same-bin, exact return ties 61 9 0
+ match True complete, same-bin, exact return ties 57 19 0
+raw calls, candidates, issued, complete, different-bin extra 134 120 27 17 14
+ match False complete, same-bin, exact return ties 6 0 0
+ match True complete, same-bin, exact return ties 11 3 0
+raw calls, candidates, issued, complete, different-bin may 228 216 47 33 33
+ match False complete, same-bin, exact return ties 8 0 0
+ match True complete, same-bin, exact return ties 25 0 0
+Full and cropped eligibility and features agree for 3823 candidates.
+All locators, outcomes, spaced and offset joins agree.
+fit mixture derivative at zero, pooled gain 0.2544236 0.0764745
+fit 513 all cells within 1e-10; gain/product-gain/extra/first/remainder 0.1705371 0.3514397 0.0153500 0.0264509 0.1440861
+later mixture derivative at zero, pooled gain 0.2568840 0.1725431
+later 120 all cells within 1e-10; gain/product-gain/extra/first/remainder 0.1700360 0.4082055 0.0921490 0.1162953 0.0537407
+retag mixture derivative at zero, pooled gain 0.2451248 0.1626546
+retag 118 all cells within 1e-10; gain/product-gain/extra/first/remainder 0.1604989 0.3885363 0.0859775 0.1110642 0.0494347
+extra mixture derivative at zero, pooled gain 0.3390877 0.2506852
+extra 17 all cells within 1e-10; gain/product-gain/extra/first/remainder 0.2506852 0.5500529 0.1132825 0.0772552 0.1734300
+may mixture derivative at zero, pooled gain 0.0330433 -0.0361509
+may 33 all cells within 1e-10; gain/product-gain/extra/first/remainder -0.0312578 0.1447758 -0.1438116 -0.0285078 -0.0027500

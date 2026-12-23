@@ -1,0 +1,5 @@
+known dates: 8 of 25 stays hold a coda in the window
+  a coda before 32% of joint and 32% of other stays: shown in 2%
+  a coda before 60% of joint and 15% of other stays: shown in 40%
+  a coda before 80% of joint and 10% of other stays: shown in 84%
+  a coda before 90% of joint and 5% of other stays: shown in 98%

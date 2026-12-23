@@ -182,7 +182,7 @@ def rotated(repeat, groups):
 
 
 def score(rows, name, model="both", *, advance=False, return_b=False, full=False,
-          rotate=False, details=False):
+          rotate=False, details=False, show_shifts=False):
     dates, day, n = np.unique([w.day for w in rows], return_inverse=True, return_counts=True)
     y = np.array([w.x.role == w.b.role if advance or return_b else w.switch for w in rows], float)
     repeat = np.array([w.repeat for w in rows], float)
@@ -225,6 +225,8 @@ def score(rows, name, model="both", *, advance=False, return_b=False, full=False
     movable = [g for g in groups.values() if np.ptp(repeat[g])]
     shifts = [daily(err0 - (expanded(other) - y) ** 2).mean()
               for other in rotated(repeat, movable)]
+    if show_shifts:
+        print("shift_gains", name, *(f"{s:+.8f}" for s in shifts))
     print("rotate", name, "groups movable_groups movable_rows",
           len(groups), len(movable), sum(map(len, movable)),
           "mean gain", f"{np.mean(shifts):+.8f}", "tail",

@@ -1,0 +1,6 @@
+own calls: 57, tags 17
+   M1 tilt       +2.5 rank points (-4.9 to +10.0)  p 0.5041  dates above zero 7/13  without sw061b +3.2 one-sided p 0.2292
+   M2 slow push  +4.9 rank points (-2.5 to +12.4)  p 0.1950  dates above zero 8/13  without sw061b +6.1 one-sided p 0.0742
+calls of others, guard: 586, tags 17
+   M1 tilt       +0.8 rank points (-1.5 to +3.2)  p 0.4943  dates above zero 4/12  without sw061b +3.0 one-sided p 0.0246
+   M2 slow push  +1.5 rank points (-0.9 to +3.8)  p 0.2291  dates above zero 6/12  without sw061b +3.5 one-sided p 0.0103

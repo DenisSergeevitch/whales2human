@@ -1,0 +1,83 @@
+$ same_whale.py DIR
+clocks: 248a minute depths fit its click list to 0.00 m, 248b minute depths fit its click list to 0.01 m, 250a minute depths fit its click list to 0.00 m
+  the UTC stamps put 248b +0.83 s off the clock of the shared clicks; corrected below. 250b has no click list, so 250 keeps its stamps
+leaving the surface (10 m)
+  248ab, as the depth rule reads it               6  median  -2.50 s, from  -6.47 to  -2.37, median size  2.50, 95% of resamples -4.93 to -2.38
+  248ab, each tag from its own zero               6  median  -2.43 s, from  -6.39 to  -2.30, median size  2.43, 95% of resamples -4.85 to -2.30
+  250ab, as the depth rule reads it              23  median  +5.17 s, from -12.21 to +20.10, median size  5.79, 95% of resamples +2.81 to +7.94
+  250ab, each tag from its own zero              23  median  +5.21 s, from -12.12 to +20.18, median size  5.84, 95% of resamples +2.86 to +8.01
+coming up (10 m)
+  248ab, as the depth rule reads it               6  median  -2.29 s, from  -2.90 to  -1.83, median size  2.29, 95% of resamples -2.76 to -1.93
+  248ab, each tag from its own zero               6  median  -2.40 s, from  -3.01 to  -1.94, median size  2.40, 95% of resamples -2.87 to -2.03
+  250ab, as the depth rule reads it              22  median  -0.66 s, from -15.46 to +11.64, median size  6.25, 95% of resamples -4.12 to +5.56
+  250ab, each tag from its own zero              22  median  -0.71 s, from -15.54 to +11.55, median size  6.15, 95% of resamples -4.19 to +5.46
+248 inside the dive, on the clock of the shared clicks
+  down through 300 m                              7  median  -5.73 s, from  -6.13 to  -5.44, median size  5.73, 95% of resamples -6.05 to -5.46
+  down through 900 m                              7  median  -3.14 s, from  -3.68 to  -3.01, median size  3.14, 95% of resamples -3.45 to -3.03
+  up through 900 m                                4  median  +0.01 s, from  -0.05 to  +0.05, median size  0.04
+Dominica clocks from codas on both lists, credited to each wearer
+  sw119ab: 6 and 15 codas, clock differs from the one in use by -16 ms, travel time +6.6 ms
+  sw090ab: 61 and 13 codas, clock differs from the one in use by -28 ms, travel time +22.2 ms
+  sw091ab: 25 and 24 codas, clock differs from the one in use by -40 ms, travel time +1.0 ms
+Dominica, two whales, departures within a minute of each other
+  last above 10 m: 12 pairs, median 3.6 s, within 3 s 4, within 10 s 10; by pair {'14_119ab': 1, '15_061bc': 4, '15_090ab': 4, '15_091ab': 3}
+  last above 2 m: 12 pairs, median 4.1 s, within 3 s 4, within 10 s 9; by pair {'14_119ab': 1, '15_061bc': 4, '15_090ab': 4, '15_091ab': 3}
+error for the rerun: a constant of up to 5.17 s for each pair of tags, 1.61 s from dive to dive
+  T-1428, second below 2 m after the first     4.0 s  below the error of 8.4 s
+  T-1428, 'at once' limit                      3.0 s  below the error of 8.4 s
+  T-1384, 'within 10 s'                       10.0 s  near the error of 8.4 s
+  T-1384, 'within 60 s'                       60.0 s  above the error of 8.4 s
+  T-1405, last minute                         60.0 s  above the error of 8.4 s
+  T-1442, two minutes                        120.0 s  above the error of 8.4 s
+  T-1229 (#1274), silence                    180.0 s  above the error of 8.4 s
+  above 10 m, Norway's size: with the error added median 2.8 to 7.5 s, within 10 s 7 to 10 of 12, 'at once' in 15%; from the error alone a median this large in 18.61%
+  above 10 m, 5 m between the tags: with the error added median 2.9 to 6.7 s, within 10 s 8 to 10 of 12, 'at once' in 16%; from the error alone a median this large in 1.56%
+  spread inside one pair of tags, free of any constant: 15_061bc 16.4 s (4), 15_090ab 3.7 s (4), 15_091ab 21.5 s (3)
+  above 2 m, Norway's size: with the error added median 2.8 to 7.6 s, within 10 s 8 to 10 of 12, 'at once' in 13%; from the error alone a median this large in 8.64%
+  above 2 m, 5 m between the tags: with the error added median 2.9 to 6.9 s, within 10 s 8 to 10 of 12, 'at once' in 15%; from the error alone a median this large in 0.24%
+  spread inside one pair of tags, free of any constant: 15_061bc 16.2 s (4), 15_090ab 5.1 s (4), 15_091ab 21.2 s (3)
+
+$ recount.py DIR   (second program)
+stamps of 248b off by +0.83 s
+248, without its first three departures: 6, median -2.51 s
+250: 23, median +5.17 s, 17 with b later
+
+$ after.py DIR   (chosen after the score)
+250 at 10 m, drawn back: first half +9.9 s, second half +3.5 s, b later in 17 of 23
+  a sampled first after leaving: 15, median +5.8 s
+  b sampled first: 8, median +1.0 s
+250b minutes on 250a depths by the second
+  0 to 200 m: down -0.3 s (12 minutes), up +3.2 s (5 minutes)
+  200 to 400 m: down -1.8 s (22 minutes), up +5.7 s (17 minutes)
+  400 to 800 m: down -2.8 s (34 minutes), up +5.3 s (19 minutes)
+  800 to 2000 m: down +0.1 s (15 minutes), up +1.7 s (14 minutes)
+248b minutes on 248a depths by the second
+  0 to 200 m: down too few (0), up too few (0)
+  200 to 400 m: down -5.7 s (15 minutes), up too few (0)
+  400 to 800 m: down -6.8 s (25 minutes), up too few (2)
+  800 to 2000 m: down -2.1 s (10 minutes), up -1.2 s (14 minutes)
+248 without its one outlying departure: 5, median -2.48 s, spread 0.43 s instead of 1.61
+250, the same 21 descents both ways: drawn back to 10 m +4.9 s, by the second above 400 m -1.3 s (middle half -1.7 to -0.5)
+  one tag alone, 248a: drawn back from one minute deeper the moment moves by -9.6 s (middle half -14.0 to -0.3, 9 descents)
+  one tag alone, 248b: drawn back from one minute deeper the moment moves by -13.4 s (middle half -19.3 to -6.7, 26 descents)
+  one tag alone, 250a: drawn back from one minute deeper the moment moves by -9.2 s (middle half -13.6 to +0.6, 19 descents)
+  one tag alone, 250b: drawn back from one minute deeper the moment moves by -15.7 s (middle half -30.9 to -10.2, 23 descents)
+limit without the outlying departure: 6.0 s instead of 8.4
+limit from 248 alone: 5.7 s, without the outlying departure 3.4 s
+Dominica, last above 10 m, standard deviation inside one pair of tags: 15_061bc 7.0 s, 15_090ab 1.7 s, 15_091ab 12.3 s
+Dominica, last above 2 m, standard deviation inside one pair of tags: 15_061bc 6.8 s, 15_090ab 2.3 s, 15_091ab 12.0 s
+
+$ review.py DIR   (chosen in review, after the score)
+the error alone, 1.61 s from dive to dive, 1,000,000 draws
+  last above 10 m, constant up to 2.50 s (248 alone): a median of 3.6 s or more in 0.033%
+  last above 10 m, constant up to 3.65 s (5 m between the tags): a median of 3.6 s or more in 1.657%
+  last above 10 m, constant up to 5.17 s (250): a median of 3.6 s or more in 18.459%
+  last above 2 m, constant up to 2.50 s (248 alone): a median of 4.1 s or more in 0.002%
+  last above 2 m, constant up to 3.65 s (5 m between the tags): a median of 4.1 s or more in 0.251%
+  last above 2 m, constant up to 5.17 s (250): a median of 4.1 s or more in 8.151%
+a fixed place on the body, up to 2.5 m each way on each tag, last above 10 m
+  14_119ab: 1 departures, same whale first at every offset in 1
+  15_061bc: 4 departures, same whale first at every offset in 2; standard deviation 6.97 s, from 6.65 to 7.57; one pair of offsets (-2.2, +2.5 m) moves its lags by +2.9 to +4.5 s
+  15_090ab: 4 departures, same whale first at every offset in 1; standard deviation 1.73 s, from 1.30 to 2.26; one pair of offsets (-2.5, -2.5 m) moves its lags by +0.1 to +1.3 s
+  15_091ab: 3 departures, same whale first at every offset in 3; standard deviation 12.33 s, from 11.80 to 12.85; one pair of offsets (+2.5, -2.5 m) moves its lags by -5.7 to -4.0 s
+  the same whale first at every offset in 7 of 12

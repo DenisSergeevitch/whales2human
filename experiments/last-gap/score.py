@@ -32,7 +32,7 @@ def read(paths):
         if hashlib.sha256(pathlib.Path(path).read_bytes()).hexdigest() != digest:
             sys.exit(f"unexpected version of {path}")
     a, b = (pd.read_csv(p, low_memory=False) for p in paths[:2])
-    a = a[a.date.str.len() == 10].assign(clan=a.clan_name, kind=a.coda_type, number=pd.to_numeric(a.coda_number, errors="coerce"))
+    a = a[a.date.str.len() == 10].assign(clan=a.clan_name, kind=a.coda_type, number=a.coda_number.astype(str).str.extract(r"(\d+)$")[0].astype(float))
     b = b[b.codacontam == "clean"].assign(clan=b.dialectname, kind=b.codatype, number=b.codanum)
     out = []
     for sea, d in (("Pacific", a), ("Mediterranean", b)):

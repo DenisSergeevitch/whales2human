@@ -1,0 +1,2 @@
+Ending  excess +0.037  p 0.2056  tags 11  median distance of the replacement from this A1 29 min
+Opening excess -0.081  p 0.0020  tags 11  median distance of the replacement from this A1 29 min

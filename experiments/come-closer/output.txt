@@ -1,0 +1,16 @@
+planned: 744 rows, 254 after a mark; extra closing +0.019 m/s, turned marks +0.003 (sd 0.036); p closer 0.3327, p either way 0.6067
+no decision
+  only marks of A: 247 rows, 96 after a mark; extra closing +0.151 m/s, turned marks -0.004 (sd 0.080); p closer 0.0379, p either way 0.0652
+  without whale A: 250 rows, 82 after a mark; extra closing -0.004 m/s, turned marks +0.002 (sd 0.052); p closer 0.5453, p either way 0.9324
+  only marks of B: 246 rows, 84 after a mark; extra closing -0.057 m/s, turned marks +0.006 (sd 0.043); p closer 0.9430, p either way 0.1951
+  without whale B: 236 rows, 81 after a mark; extra closing +0.083 m/s, turned marks -0.001 (sd 0.065); p closer 0.1000, p either way 0.1943
+  only marks of C: 251 rows, 74 after a mark; extra closing -0.033 m/s, turned marks +0.003 (sd 0.053); p closer 0.7094, p either way 0.6253
+  without whale C: 258 rows, 91 after a mark; extra closing +0.028 m/s, turned marks +0.002 (sd 0.063); p closer 0.3473, p either way 0.6606
+  first half: 376 rows, 99 after a mark; extra closing +0.126 m/s, turned marks +0.000 (sd 0.048); p closer 0.0052, p either way 0.0068
+  second half: 368 rows, 155 after a mark; extra closing -0.057 m/s, turned marks +0.006 (sd 0.058); p closer 0.8587, p either way 0.3323
+  companion deep: 702 rows, 240 after a mark; extra closing +0.015 m/s, turned marks +0.002 (sd 0.038); p closer 0.3635, p either way 0.6898
+  companion not deep: 42 rows, 14 after a mark; extra closing -0.009 m/s, turned marks +0.002 (sd 0.056); p closer 0.5951, p either way 0.8740
+  minutes since the feeding whale went deep held: 744 rows, 254 after a mark; extra closing +0.019 m/s, turned marks +0.003 (sd 0.036); p closer 0.3236, p either way 0.5900
+  next 3 min: 810 rows, 281 after a mark; extra closing +0.016 m/s, turned marks +0.004 (sd 0.040); p closer 0.3908, p either way 0.7016
+  next 10 min: 619 rows, 189 after a mark; extra closing +0.006 m/s, turned marks +0.001 (sd 0.030); p closer 0.4334, p either way 0.8396
+  placebo: the five minutes that end before the mark: 763 rows, 263 after a mark; extra closing -0.025 m/s, turned marks +0.001 (sd 0.035); p closer 0.7767, p either way 0.4577

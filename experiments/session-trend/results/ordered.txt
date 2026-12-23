@@ -1,0 +1,13 @@
+Pacific: days left out for order 4
+Mediterranean: days left out for order 6
+Dominica: days left out for order 3
+Tempo Pacific                      days 151  first to last call -0.8% (-2.8 to +1.2)  p 0.4099  one-sided 0.2091  up on 74
+Tempo Mediterranean                days  50  first to last call +4.5% (-1.2 to +10.6)  p 0.1234  one-sided 0.0618  up on 32
+Tempo Dominica                     days  14  first to last call -2.9% (-8.5 to +3.0)  p 0.3009  one-sided 0.1488  up on 5
+Tempo Mediterranean + Dominica     days  64  first to last call +2.9% (-1.8 to +7.7)  p 0.2332  one-sided 0.1170  up on 37
+Tempo all three                    days 215  first to last call +0.2% (-1.7 to +2.2)  p 0.8083  one-sided 0.4069  up on 111
+Count Pacific                      days 197  first to last call -1.0% (-4.9 to +2.9)  p 0.6027  one-sided 0.3003  up on 91
+Count Mediterranean                days  63  first to last call -0.0% (-5.2 to +5.4)  p 0.9954  one-sided 0.5007  up on 27
+Count Dominica                     days  14  first to last call -1.1% (-7.9 to +6.2)  p 0.7451  one-sided 0.3749  up on 8
+Count Mediterranean + Dominica     days  77  first to last call -0.2% (-4.6 to +4.4)  p 0.9248  one-sided 0.4539  up on 35
+Count all three                    days 274  first to last call -0.8% (-3.8 to +2.3)  p 0.6044  one-sided 0.3040  up on 126

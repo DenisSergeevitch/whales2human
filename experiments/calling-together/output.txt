@@ -1,0 +1,19 @@
+A. new dates: 1 of 9 shared stays hold a listed coda; of these left together 0; without a coda 0 of 8
+   chance of that few under the known share: 0.2273
+   sw14_106: stays 3, with a coda 0, together 0, smallest gap between departures 3 min
+   sw14_114: stays 1, with a coda 0, together 0, smallest gap between departures 40 min
+   sw15_100: stays 1, with a coda 0, together 0, smallest gap between departures 10 min
+   sw16_133: stays 4, with a coda 1, together 0, smallest gap between departures 6 min
+B. known dates, whole stay: together 8 of 10, apart 2 of 15
+   equal time, first minutes of both: difference +0.233, by chance -0.000, one-sided p 0.1861 (1440 deals)
+      without sw14_119: +0.222, chance +0.000, p 0.2417
+      without sw15_061: +0.476, chance +0.000, p 0.0389
+      without sw15_090: -0.111, chance +0.000, p 0.5000
+      without sw15_091: +0.292, chance +0.000, p 0.1750
+   equal time, last minutes of both: difference -0.367, by chance +0.000, one-sided p 0.9250 (1440 deals)
+      without sw14_119: -0.444, chance +0.000, p 0.9500
+      without sw15_061: -0.095, chance +0.000, p 0.7000
+      without sw15_090: -0.611, chance -0.000, p 0.9375
+      without sw15_091: -0.333, chance -0.000, p 0.8375
+   the joint stay was the longer one in 100% of 18 same-date comparisons
+   stays of 8 min or more: known dates together 10 of 11, new dates 0 of 8

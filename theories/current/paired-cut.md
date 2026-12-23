@@ -142,3 +142,5 @@ decisions from the stored link maps. For a decisive test, use
 longer, synchronized recordings with measured array geometry and
 separate tracks. Match on B's starting interval and verify direct
 arrivals and missed clicks before interpreting any change in pace.
+
+*Source note, 2026-12-22 ([#1680](https://github.com/DenisSergeevitch/whales2human/pull/1680)): all 18 paired files are Kay-rate cuts whose catalogue length exceeds the file: by 4/3 on 84014 and 87011, and on 83019 by a rounded catalogue length, 1.41 times the file. The script reads the header rate. Our replay measured the mains-hum comb of 87011001 and 87011002 at 60.05 Hz at that rate, where the 4/3 lengths would put it at 80 Hz: `humcheck.py` prints `best=60.05Hz` for both in `humcheck.txt` ([time base](../../experiments/w01-watkins-gap/README.md#time-base), [replay](../../experiments/README.md#w01-on-watkins-audio)). So the results above stand (as for every Watkins cut, field speed is not measured).*
