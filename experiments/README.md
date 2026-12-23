@@ -46261,6 +46261,12 @@ python -I experiments/identity_near_check.py "$D/pacific_coda_data.csv" "$D/Figu
 
 Expect **r −0.499, one-sided 0.0409, two-sided 0.0720**, **1.41% near and 1.95% far, one-sided p 0.2167** and **difference −0.422, one-sided 0.0911**. The second program also prints 1.68% and 1.45% with every repertoire counted once, and 26 of 32 types that meet the rule. `--power` finds a halving in 67% of worlds. It takes about three minutes, the rest up to a minute each.
 
+## T-2437 Silent companion coda
+
+[Result](../theories/current/silent-companion.md) · [Plan](silent-companion/plan.md) · [Replay](silent-companion/README.md) · [Output](silent-companion/output.txt) · [Recount](silent-companion/recount-output.txt) · [Checks](silent-companion/checks-output.txt)
+
+Needs the pinned S19A CSV and eight S06 v2 pressure files outside the checkout. Expect 1 matched cue, 0 departures, 2 control uses, `D 0.000000`, verdict `inconclusive`.
+
 ## T-1827 Descent beat
 
 [Result](../theories/failed/descent-beat.md) · [Plan](descent-beat/plan.md) · [Replay, scorer, checks and second program](descent-beat/README.md) · [Errors by date](descent-beat/dates.csv)
