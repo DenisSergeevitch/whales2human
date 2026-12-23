@@ -2,7 +2,7 @@
 import argparse
 import csv
 import random
-from collections import defaultdict
+from collections import Counter, defaultdict
 
 
 def inputs(cards, hours):
@@ -65,11 +65,18 @@ def main():
         print(f"encounter {g}: edge {sum(r[3] for r in e)}/{len(e)}; interior {sum(r[3] for r in i)}/{len(i)}")
     rng = random.Random(20261223)
     boot = []
+    owner = {hour: group for hour, group, _, _ in rows}
+    deltas_by_group = defaultdict(list)
+    for hour, delta in zip(paired, ds):
+        deltas_by_group[owner[hour]].append(delta)
+    totals = {group: (sum(values), len(values)) for group, values in deltas_by_group.items()}
     for _ in range(10000):
-        sample = [r for g in [rng.choice(allgroups) for _ in allgroups] for r in groups[g]]
-        _, _, vals = summarize(sample)
-        if vals:
-            boot.append(sum(vals)/len(vals))
+        draws = Counter(rng.choice(allgroups) for _ in allgroups)
+        weighted = [(draws[group] * total, draws[group] * count)
+                    for group, (total, count) in totals.items()]
+        n = sum(count for _, count in weighted)
+        if n:
+            boot.append(sum(total for total, _ in weighted) / n)
     boot.sort()
     point = sum(ds)/len(ds) if ds else float("nan")
     lo, hi = boot[int(.025*len(boot))], boot[int(.975*len(boot))]

@@ -60,8 +60,8 @@ def main():
     rows, all_encounters = read_rows(a.cards, a.hours)
     by, diffs, starts, ends = estimate(rows)
     encs = defaultdict(list)
-    for h, enc, band, side, y in rows:
-        encs[enc].append((h, band, side, y))
+    for row in rows:
+        encs[row[1]].append(row)
     e = [r for r in rows if r[2] == "edge"]
     i = [r for r in rows if r[2] == "interior"]
     print(f"eligible cards={len(rows)}; edge={len(e)}; interior={len(i)}; excluded first50 and other={496-len(rows)}")
@@ -72,16 +72,17 @@ def main():
         if d["edge"] and d["interior"]:
             print(f"hour {h}: edge {sum(d['edge'])}/{len(d['edge'])}; interior {sum(d['interior'])}/{len(d['interior'])}")
     for enc in sorted(encs):
-        rr = [r for r in rows if r[1] == enc]
+        rr = encs[enc]
         print(f"encounter {enc}: edge {sum(r[4] for r in rr if r[2]=='edge')}/{sum(r[2]=='edge' for r in rr)}; interior {sum(r[4] for r in rr if r[2]=='interior')}/{sum(r[2]=='interior' for r in rr)}")
     point = sum(diffs) / len(diffs) if diffs else float("nan")
     rng = random.Random(20261223)
     groups = all_encounters
     draws = []
-    byenc = {g: [r for r in rows if r[1] == g] for g in groups}
+    # Keep one set of paired-hour differences for every encounter draw.
+    byenc = {group: estimate(encs.get(group, ()))[1] for group in groups}
     for _ in range(10000):
-        sample = [r for g in (rng.choice(groups) for _ in groups) for r in byenc[g]]
-        _, ds, _, _ = estimate(sample)
+        sampled = [rng.choice(groups) for _ in groups]
+        ds = [difference for group in sampled for difference in byenc[group]]
         if ds:
             draws.append(sum(ds) / len(ds))
     draws.sort()

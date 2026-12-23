@@ -45,15 +45,6 @@ prints every source row and decoy set.
 
 ## Codas in the Gulf of Mexico
 
-### T-1765 hourly file-edge confirmation · [#2024](https://github.com/DenisSergeevitch/whales2human/pull/2024)
-
-Exploratory reanalysis of the already judged second-look cards in [T-1765](../theories/current/gulf-codas.md). Inputs are `gulf-codas-second.csv` and `gulf-codas-hours.csv` from [SRHGOM](../SOURCES.md#srhgom-gulf-rockhopper-recordings); hashes and the frozen cutoffs are in [the plan](gulf-boundary-plan.md). No audio is needed. The score compares two-judge acceptance of calls starting 50–120 s or 3480–3600 s from the file edge against starts 120–3480 s, within the same hour; the first 50 s are excluded. Expect 438 cards, 45 near edge, 393 interior, 14 paired hours; 19/45 vs 71/393 confirmed, equal-hour difference +0.055, encounter-bootstrap 95% −0.060 to +0.157, `INCONCLUSIVE`.
-
-```sh
-python -I experiments/gulf_boundary.py --cards experiments/gulf-codas-second.csv --hours experiments/gulf-codas-hours.csv
-python -I experiments/gulf_boundary_check.py --cards experiments/gulf-codas-second.csv --hours experiments/gulf-codas-hours.csv
-```
-
 [#1765](https://github.com/DenisSergeevitch/whales2human/pull/1765) · [Page](../theories/current/gulf-codas.md) · [Plan](gulf-codas-plan.md) · [Second look](gulf-codas-second.md) · Programs: [detector, tests and scorer](gulf_codas.py), [cards](gulf_codas_cards.py), [W01 rule](gulf_codas_closing.py), [second look](gulf_codas_second.py), [second analyst](gulf_codas_recount.py)
 
 **The scores need no sound**, only the tables here and Python 3.13 with NumPy 2.4.6 (Matplotlib 3.11.2 for the figure).
@@ -89,6 +80,15 @@ Expect [the season counts](gulf-codas-minutes.csv), [the hours](gulf-codas-hours
 | [gulf-codas.csv](gulf-codas.csv) | every group of clicks in the 40 hours, trains included | hour (UTC), start in seconds, clicks, kind, level over the median of the minute, likeness of the clicks, pulse spacing in ms, its lead over the next best, gaps in ms |
 | [gulf-codas-second.csv](gulf-codas-second.csv) | the 740 cards of the second look | what it shows, call, and how many of its two judges said yes |
 | [gulf-codas-7july.csv](gulf-codas-7july.csv) | the development day | as the table |
+
+### T-1765 hourly file-edge confirmation · [#2024](https://github.com/DenisSergeevitch/whales2human/pull/2024)
+
+Exploratory reanalysis of the already judged second-look cards in [T-1765](../theories/current/gulf-codas.md). Inputs are `gulf-codas-second.csv` and `gulf-codas-hours.csv` from [SRHGOM](../SOURCES.md#srhgom-gulf-rockhopper-recordings); hashes and the frozen cutoffs are in [the plan](gulf-boundary-plan.md). No audio is needed. The score compares two-judge acceptance of calls starting 50–120 s or 3480–3600 s from file start against starts 120–3480 s, within the same hour; the first 50 s are excluded. Expect 438 cards, 45 near edge, 393 interior, 14 paired hours; 19/45 vs 71/393 confirmed, equal-hour difference +0.055, encounter-bootstrap 95% −0.062 to +0.201, `INCONCLUSIVE`. The corrected bootstrap keeps every repeated draw of an encounter. The report gives the post-score check without the 28 June 10:49 UTC file.
+
+```sh
+python -I experiments/gulf_boundary.py --cards experiments/gulf-codas-second.csv --hours experiments/gulf-codas-hours.csv
+python -I experiments/gulf_boundary_check.py --cards experiments/gulf-codas-second.csv --hours experiments/gulf-codas-hours.csv
+```
 
 ## T-1905 · Can an intervening direction help predict the rhythm of a returning direction off Hawaii?
 
