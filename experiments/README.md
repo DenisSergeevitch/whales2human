@@ -14,6 +14,37 @@ See the [skipped turn replay](../theories/current/skipped-turn.md#coverage-and-r
 See the [joint acceleration replay](../theories/current/conductor.md#coverage-and-replay) for S01 trio forecasts.
 
 See the [full-turn replay](../theories/current/tempo-loop.md#coverage-and-replay) for S01 acceleration sequences.
+## T-2369 · Time-reversal symmetry of Hawkes and bipolar PRC
+
+[T-2369 report](../theories/failed/hawkes-prc-timereversal.md) ·
+[Exploratory plan (`7f58c71`)](hawkes-prc-timereversal/plan.md) ·
+[Primary script](hawkes-prc-timereversal/run.py) ·
+[Independent recount](hawkes-prc-timereversal/check.py).
+Save the pinned [S01](../SOURCES.md#s01-dominica-dialogues) dialogue CSV and
+[S19A](../SOURCES.md#s19a-retagged-deployment) retagged CSV outside the
+checkout; pass the tracked `experiments/near-join-calls.csv` for Hawaii
+[S08](../SOURCES.md#s08-hawaiian-array). Both scripts verify SHA-256 digests
+before reading (requires NumPy, Pandas, SciPy for `run.py`; NumPy and SciPy for
+`check.py`).
+
+```sh
+python3 -I experiments/hawkes-prc-timereversal/run.py \
+  --s01 "$D/S01/sperm-whale-dialogues.csv" \
+  --s19a "$D/S19A/retag.csv" \
+  --hawaii experiments/near-join-calls.csv
+python3 -I experiments/hawkes-prc-timereversal/check.py \
+  --s01 "$D/S01/sperm-whale-dialogues.csv" \
+  --s19a "$D/S19A/retag.csv"
+```
+
+Expect the synthetic control to show spurious naive `PAST − FUT = +0.39721`
+(`p = 0.0020`) vs. valid full time-reversal `F − R = +0.01532` (`p = 0.0625`),
+`S01` (`3,472` calls) `M1` `Fwd +0.04645` / `Rev +0.03374`, `M2` `+0.01118` /
+`+0.00982`, `S19A` (`3,571` calls) `M1` `+0.06877` / `+0.05113`, `M2`
+`+0.01308` / `+0.00608`, and Hawaii `S08` (`1,052` calls, `4` encounters) `<= 0`
+across `M1`, `M2`, and `M3`. `check.py` matches `S01`/`S19A` `M1`/`M2` within
+`<= 0.00013 bits/ev` and matches all survival-conditioned PRC cells exactly.
+
 ## Mirror-rhythm reply
 
 [T-1775 failed prediction](../theories/failed/mirror-rhythm.md) ·
