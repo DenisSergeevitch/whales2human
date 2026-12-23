@@ -41747,6 +41747,7 @@ Expect 171 of 663 likely rows without `endfire` during another species, and 16 o
 **Clock variation in detector yield** · [Plan](within-place-clock-yield-plan.md) · [Result](within-place-clock-yield.md). This reused-table question is unresolved because the frozen place/date/clock model is rank deficient. The independent checker verifies the design from metadata only.
 
 ```sh
+python3 -I experiments/within_place_clock_yield.py --self-test
 python3 -I experiments/within_place_clock_yield.py
 python3 -I experiments/within_place_clock_yield_check.py
 ```
