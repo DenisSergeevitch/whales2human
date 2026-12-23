@@ -26,6 +26,8 @@ The repeated labels cover 576 events on 12 deployments over ten dates. Seven lat
 
 [Timing-only reconstruction](id-sourceconflict.md) gives a unique candidate for 791 of 1,263 named controls, but 23 disagree with the withheld recording or onset. Even conditioning on deployment identity leaves 31 discrepancies in 1,247 unique matches. Neither lookup establishes the producer independently.
 
+[Strictly earlier reference names](id-sourcechoice.md) yield seven returns in 20 aligned sessions. Intersecting with same-day photographs leaves competitors for six returns. Accepting a unique photographed candidate gives one correct answer and two false names on first appearances. Same-day photos are available retrospectively.
+
 ## Replay
 
 Python 3.11 and openpyxl 3.1.5. Under ../inputs supply S19A/retagged.csv, both S58B tables, S01/DominicaCodas.csv and independentset/photo.xlsx as in #2129. All hashes checked. Only derived counts and session indices are saved.

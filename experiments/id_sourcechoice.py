@@ -89,4 +89,3 @@ for k,a in sorted(groups.items()):
         if not drop and k[0]=='catalogue':
             print(*z.values())
 write('summary',stats)
-

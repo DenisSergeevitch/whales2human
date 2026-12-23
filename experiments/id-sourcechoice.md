@@ -2,7 +2,7 @@
 
 [Plan](id-sourcechoice-plan.md) · [Session decisions](id-sourcechoice-decisions.csv) · [Counts and date omissions](id-sourcechoice-summary.csv) · [Photo censoring](id-sourcechoice-stress.csv)
 
-The S19A/S58B/S01 agreement screen from sourceledger 8bdc76125 supplies 20 named deployments. No sound feature or true unit enters the choice rule. Hold all deployments of a date together. Thirteen targets are absent from earlier history, including two at cold start. Seven are returning catalogue names. The same-day photographs are available only retrospectively at day end. This is a label-availability audit on common field data, not a test of per-event identity.
+The S19A/S58B/S01 agreement screen from [the deployment ledger](id-sourceledger.md) supplies 20 named deployments. No sound feature or true unit enters the choice rule. Hold all deployments of a date together. Thirteen targets are absent from earlier history, including two at cold start. Seven are returning catalogue names. The same-day photographs are available only retrospectively at day end. This is a label-availability audit on common field data, not a test of per-event identity.
 
 ## Strictly earlier gallery
 
@@ -37,9 +37,9 @@ Unlike #2129 and #2131, no historical unit is supplied. The remaining limitation
 
 ## Replay
 
-Python 3.11 and openpyxl 3.1.5. Use [S1663B](https://zenodo.org/records/4937636) under D/independentset/photo.xlsx as in #2129 and the frozen sourceledger session table. Both digests are checked. The mode column applies only to the past schedule on roster and photo subsets.
+Python 3.11 and openpyxl 3.1.5. Use [S1663B](https://zenodo.org/records/4937636) under ../inputs/independentset/photo.xlsx as in #2129 and the frozen sourceledger session table. Both digests are checked. The mode column applies only to the past schedule on roster and photo subsets.
 
 ```
-python -IB experiments/id_sourcechoice.py D ../research-id-sourceledger/experiments/id-sourceledger-sessions.csv
+python -IB experiments/id_sourcechoice.py ../inputs experiments/id-sourceledger-sessions.csv
 git diff --exit-code -- 'experiments/id-sourcechoice-*.csv'
 ```
