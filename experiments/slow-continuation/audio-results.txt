@@ -1,0 +1,16 @@
+2022 lines 35 57 residual=-4.692ms clipped=0 table/replayed/thinned 110000 110000 110000 bins disagreeing 0
+2022 lines 11 18 residual=-3.138ms clipped=0 table/replayed/thinned 111001 111001 111001 bins disagreeing 0
+2024 lines 4 5 residual=-2.687ms clipped=0 table/replayed/thinned 110000 110000 010000 bins disagreeing 0
+2024 lines 16 28 residual=-3.119ms clipped=0 table/replayed/thinned 110010 110010 110010 bins disagreeing 0
+2022 misses, files, dates 30 28 25
+{'a_ok': 30, 'b_ok': 30, 'usable': 30, 'clipped': 0, 'lost': 1, 'target_flip': 0, 'overdue': 21, 'wide': 20, 'double': 17, 'pair': 3, 'tried': 37, 'controls': 37, 'control_overdue': 26}
+omit one date, overdue % +67.8571 +72.4138
+paired n, weeks, overdue, expected 22 15 15 15.46667 D and 95% (pp) -2.1212 -24.8611 +23.0556
+2024 misses, files, dates 24 22 15
+{'a_ok': 24, 'b_ok': 24, 'usable': 24, 'clipped': 0, 'lost': 2, 'target_flip': 0, 'overdue': 18, 'wide': 17, 'double': 16, 'pair': 2, 'tried': 34, 'controls': 34, 'control_overdue': 23}
+omit one date, overdue % +68.4211 +85.7143
+paired n, weeks, overdue, expected 18 9 13 12.40000 D and 95% (pp) +3.3333 -12.3810 +23.0769
+main misses, files, dates 54 50 40
+{'a_ok': 54, 'b_ok': 54, 'usable': 54, 'clipped': 0, 'lost': 3, 'target_flip': 0, 'overdue': 39, 'wide': 37, 'double': 33, 'pair': 5, 'tried': 71, 'controls': 71, 'control_overdue': 49}
+omit one date, overdue % +69.3878 +76.4706
+paired n, weeks, overdue, expected 40 24 28 27.86667 D and 95% (pp) +0.3333 -14.7475 +16.3725

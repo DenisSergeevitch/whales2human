@@ -60,3 +60,42 @@ unseen earlier A pulse, or an animal changing direction.
 - Report counts by recorder, number of dates and influence of each day.
   No p-value, new forecast, selection of preferred cutoffs or new vote.
   Independently recheck the timing classifications from the detections.
+
+## 23 December 2026 · Audit outcome and one remaining selection problem
+
+The [replay](audio-results.txt) found 39/54 already overdue. The wider
+sector gave 37, the double gap 33. A second calculation from the same
+detector output using circular remainders, explicit bin counts and the
+last mark before the guard agreed on all 54 cases and 71 control uses.
+Among the 40 with earlier misses the paired count was 28 versus 27.87
+expected. This comparison ignores 86 further cases where **only the
+controls** missed. It cannot apportion the original difference.
+
+### Before examining the remaining control waveforms
+
+Complete the accounting on all 196 matched cases without conditioning
+on both sides missing. This is exploratory, after seeing the scores, all
+case labels and the above 71 control uses. The 258 missed control uses
+and the 54 real misses together require 118 files, 67 more than already
+inspected. Keep the same source, cases, clocks, thresholds and comparison.
+No new prediction or independent data.
+
+- Split each original **failure indicator** into three flags. A continuation
+  scores zero on all three and needs no sound. For a failure, use the
+  same six-bit agreement and, at real onsets only, the same A check as
+  above. Failed verification goes to unknown. A verified failure goes
+  to either already overdue or the remaining failures. The latter include
+  ambiguous timing. A missing or corrupt source halts the replay.
+- Repeat the split with the already defined wider sector and double gap,
+  separately. Keep the original six-bit test in both. A control uses
+  the same fractional position within its bin as the paired onset.
+- For each component use every matched case, including zeros. Compare
+  observed failures with the mean count expected from **all** its
+  earlier controls. Report actual minus expected per case in points with
+  the original week bootstrap, overall and by recorder. The three
+  differences must sum to **minus** the frozen continuation difference.
+  Give the range of the remaining component assigning unknowns either way.
+  Recheck the arithmetic and every classification from the marks.
+- This explains which kinds of observed gaps enter the count. Even the
+  remaining failures cannot identify an animal's response. Stop here.
+  A new prediction needs unseen encounters and defensible source timing.
