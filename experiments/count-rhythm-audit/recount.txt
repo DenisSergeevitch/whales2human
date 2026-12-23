@@ -1,0 +1,12 @@
+copies=none      rows 23555 enc 64 clans 7 fives 6340 sixes 2737 | clan r +0.617 n 64 p1 0.0002 p2 0.0002 | clan+place r +0.590 n 49 p1 0.0204 p2 0.0467
+copies=full      rows 22828 enc 64 clans 7 fives 6325 sixes 2737 | clan r +0.617 n 64 p1 0.0002 p2 0.0002 | clan+place r +0.590 n 49 p1 0.0205 p2 0.0469
+copies=date+gaps rows 22828 enc 64 clans 7 fives 6325 sixes 2737 | clan r +0.617 n 64 p1 0.0002 p2 0.0002 | clan+place r +0.590 n 49 p1 0.0205 p2 0.0469
+copies=gaps      rows 22556 enc 64 clans 7 fives 6322 sixes 2737 | clan r +0.616 n 64 p1 0.0002 p2 0.0002 | clan+place r +0.590 n 49 p1 0.0206 p2 0.0470
+FP 15 0.659
+PALI 2 
+PO 7 0.846
+REG 19 0.202
+RI 8 0.704
+SH 10 0.595
+SI 3 0.922
+leave one encounter out: lowest 0.568

@@ -17,6 +17,7 @@ The exact [rule](../experiments/closing.py) uses the following steps.
 | Source | Eligible | No forecast | Correct / forecasts | Dates with forecasts |
 | --- | ---: | ---: | ---: | ---: |
 | [Dominica development](../SOURCES.md#s01-dominica-dialogues) | 115 | 41 | 71 / 74 | 5 |
+| [Retagged Dominica annotations](../SOURCES.md#s19a-retagged-deployment) | 109 | 39 | 65 / 70 | 5 |
 | [May 2018](../SOURCES.md#s04-may-recordings) | 12 | 8 | 4 / 4 | 2 |
 | [July 2023 birth encounter](../SOURCES.md#s05-birth-encounter) | 96 | 12 | 79 / 84 | 1 |
 | [Main Pacific collection](../SOURCES.md#s02-pacific-codas) | 354 | 69 | 268 / 285 | 47 |
@@ -39,6 +40,7 @@ At the same click number, take up to three similar calls from the same date and 
 | Matched subset | Ended within two | Expected from peers |
 | --- | ---: | ---: |
 | Dominica development | 52 / 54 | 32.67 |
+| [Retagged Dominica](closing-retagged.md) | 49 / 51 | 31.17 |
 | May 2018 | 2 / 2 | 0.00 |
 | July birth encounter | 72 / 76 | 42.17 |
 | Main Pacific | 123 / 129 | 105.17 |
@@ -46,6 +48,8 @@ At the same click number, take up to three similar calls from the same date and 
 The Pacific comparison shrinks to **86.3% versus 70.8%** when all 28 matched dates count equally. Nine dates favored the forecast, eighteen tied and one favored the peers. No separate Galápagos call met the matching conditions. The raw fraction includes many calls that were short enough to succeed at click nine regardless of their gaps.
 
 Split by vocal clan, the Pacific advantage over peers comes from two field efforts: Palindrome calls from Galápagos in 2013 (42/42 against 32.00) and Short calls from Ogasawara in 2007–2008 (8/11 against 0.83). Everything else scores 64/66 against 64.00, and Rapid-Increasing ties its peers at 17/18 against 17.00. This re-splits the same rows ([T-46](../theories/failed/clan-shared-ending.md), [#46](https://github.com/DenisSergeevitch/whales2human/pull/46)).
+
+The [retagged Dominica reproduction](closing-retagged.md) preserved the frozen rule on the same encounters and passed its preregistered date-robustness criteria. It supports annotation reproducibility, not independent biological replication.
 
 We can forecast how the annotation ends. Consistent rules for cutting a recording into calls could help generate the result. A tenth of a second is a useful threshold to test. We have no evidence for a strict biological boundary or a word meaning “finished.”
 
@@ -56,6 +60,8 @@ A [learned stopping model](../theories/failed/w01-count-clock.md) that already s
 [Rejoining rows](../theories/current/moved-boundary.md) less than 600 ms apart left the Dominica gain over peers at +18.33, from +19.33. The planned check on that test could not pass as written, so it gives no verdict. The birth labels count overlapping calls, so they cannot show one caller continuing.
 
 A [per-clan length split](closing-clan-ceiling.md) (T-193, [PR #193](https://github.com/DenisSergeevitch/whales2human/pull/193)) of the 129 matched cases gives PALI 9/9 vs 9.00 and SH 5/9 vs 1.00 on ≥12-click forecasts. The SH excess includes +2 on 2007-10-11 and 2008-09-23 and −1 on 2013-05-22. That split describes these samples and does not establish the cause of the clan difference. See also the [ceiling algebra](https://github.com/DenisSergeevitch/whales2human/pull/93).
+
+A [length split](closing-ceiling.md) (T-184, [PR #184](https://github.com/DenisSergeevitch/whales2human/pull/184)) of the matched rows uses the final annotated length, which is unknown at forecast time: Pacific ≤11-click forecasts give 105/105 vs 89.83 and ≥12-click forecasts 18/24 vs 15.33. Grouped by trigger click, Pacific forecasts at clicks 9–11 give 109/112 vs 95.83 and at click 12 or later 14/17 vs 9.33. The restricted Pacific estimate is inconclusive. Annotation effects and a regional difference remain open.
 
 A [timing stress test](../theories/current/pivot-stress.md) moved at most one interior click by 1 ms on each of the 28 matched Pacific dates. Rebuilding the matches left 11.29 percentage points of the 15.53-point advantage, counting any lost date as zero. A single change to a reused comparison call could affect six forecasts. This checks the same table under simulated errors.
 

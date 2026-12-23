@@ -1,0 +1,24 @@
+dates up to 2 days apart joined
+  inside clan: n 62, link +0.616, p2 0.0001, p1 0.0000
+  inside clan and place, groups of 3 or more: n 41, link +0.656, p2 0.0428, p1 0.0172
+  inside clan and place, groups of 2 or more: n 47, link +0.592, p2 0.0536, p1 0.0228
+dates up to 3 days apart joined
+  inside clan: n 58, link +0.580, p2 0.0003, p1 0.0002
+  inside clan and place, groups of 3 or more: n 38, link +0.639, p2 0.0888, p1 0.0367
+  inside clan and place, groups of 2 or more: n 44, link +0.578, p2 0.0714, p1 0.0308
+dates up to 5 days apart joined
+  inside clan: n 55, link +0.559, p2 0.0003, p1 0.0002
+  inside clan and place, groups of 3 or more: n 35, link +0.595, p2 0.1280, p1 0.0630
+  inside clan and place, groups of 2 or more: n 41, link +0.535, p2 0.1219, p1 0.0597
+dates up to 7 days apart joined
+  inside clan: n 55, link +0.563, p2 0.0003, p1 0.0002
+  inside clan and place, groups of 3 or more: n 35, link +0.590, p2 0.1350, p1 0.0669
+  inside clan and place, groups of 2 or more: n 41, link +0.532, p2 0.1275, p1 0.0624
+dates up to 14 days apart joined
+  inside clan: n 48, link +0.529, p2 0.0011, p1 0.0005
+  inside clan and place, groups of 3 or more: n 29, link +0.595, p2 0.1421, p1 0.0708
+  inside clan and place, groups of 2 or more: n 33, link +0.526, p2 0.1553, p1 0.0767
+dates up to 30 days apart joined
+  inside clan: n 45, link +0.480, p2 0.0049, p1 0.0028
+  inside clan and place, groups of 3 or more: n 22, link +0.617, p2 0.1508, p1 0.0793
+  inside clan and place, groups of 2 or more: n 28, link +0.538, p2 0.1521, p1 0.0752

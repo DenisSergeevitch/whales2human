@@ -92,63 +92,76 @@ share of 100 worlds in which each group passes. Dates vary as in T-1298
     T-1298   EC1 0.01  PALI 0.01  PO 0.00  RI 0.00  SH 0.02  SI 0.00
     screen   EC1 0.01  PALI 0.01  PO 0.00  RI 0.00  SH 0.01  SI 0.00
     offset   EC1 0.00  PALI 0.00  PO 0.00  RI 0.00  SH 0.00  SI 0.00
+    by enc.  EC1 0.00  PALI 0.00  PO 0.00  RI 0.00  SH 0.01  SI 0.00
   planted +0.0, miss_inner 5%
     survives EC1 0.01  PALI 0.00  PO 0.00  RI 0.01  SH 0.00  SI 0.00
     T-1298   EC1 0.08  PALI 0.00  PO 0.00  RI 0.03  SH 0.01  SI 0.01
     screen   EC1 0.01  PALI 0.00  PO 0.00  RI 0.01  SH 0.00  SI 0.01
     offset   EC1 0.01  PALI 0.00  PO 0.00  RI 0.02  SH 0.00  SI 0.00
+    by enc.  EC1 0.00  PALI 0.00  PO 0.00  RI 0.02  SH 0.00  SI 0.00
   planted +0.0, miss_inner_long 5%
     survives EC1 0.00  PALI 0.00  PO 0.00  RI 0.00  SH 0.00  SI 0.00
     T-1298   EC1 0.05  PALI 0.00  PO 0.00  RI 0.03  SH 0.00  SI 0.00
     screen   EC1 0.00  PALI 0.00  PO 0.00  RI 0.00  SH 0.00  SI 0.00
     offset   EC1 0.00  PALI 0.00  PO 0.00  RI 0.00  SH 0.00  SI 0.00
+    by enc.  EC1 0.01  PALI 0.00  PO 0.00  RI 0.00  SH 0.00  SI 0.00
   planted +0.0, extra_inner 5%
     survives EC1 0.00  PALI 0.00  PO 0.00  RI 0.00  SH 0.00  SI 0.00
     T-1298   EC1 0.02  PALI 0.00  PO 0.00  RI 0.00  SH 0.04  SI 0.00
     screen   EC1 0.01  PALI 0.00  PO 0.00  RI 0.00  SH 0.00  SI 0.00
     offset   EC1 0.00  PALI 0.00  PO 0.00  RI 0.00  SH 0.00  SI 0.00
+    by enc.  EC1 0.00  PALI 0.00  PO 0.00  RI 0.00  SH 0.00  SI 0.00
   planted +0.0, overlapped 5%
     survives EC1 0.01  PALI 0.00  PO 0.00  RI 0.03  SH 0.00  SI 0.01
     T-1298   EC1 0.09  PALI 0.01  PO 0.00  RI 0.03  SH 0.11  SI 0.04
     screen   EC1 0.06  PALI 0.00  PO 0.00  RI 0.03  SH 0.05  SI 0.03
     offset   EC1 0.01  PALI 0.00  PO 0.00  RI 0.03  SH 0.00  SI 0.01
+    by enc.  EC1 0.01  PALI 0.00  PO 0.00  RI 0.01  SH 0.00  SI 0.00
   planted +0.0, miss_inner 10%
     survives EC1 0.00  PALI 0.00  PO 0.00  RI 0.03  SH 0.00  SI 0.00
     T-1298   EC1 0.31  PALI 0.00  PO 0.01  RI 0.04  SH 0.00  SI 0.00
     screen   EC1 0.00  PALI 0.00  PO 0.00  RI 0.03  SH 0.00  SI 0.00
     offset   EC1 0.01  PALI 0.00  PO 0.00  RI 0.03  SH 0.00  SI 0.00
+    by enc.  EC1 0.00  PALI 0.00  PO 0.00  RI 0.01  SH 0.00  SI 0.00
   planted +0.0, miss_inner 30%
     survives EC1 0.01  PALI 0.02  PO 0.01  RI 0.04  SH 0.00  SI 0.01
     T-1298   EC1 0.97  PALI 0.32  PO 0.63  RI 0.12  SH 0.05  SI 0.10
     screen   EC1 0.01  PALI 0.02  PO 0.01  RI 0.05  SH 0.00  SI 0.01
     offset   EC1 0.62  PALI 0.16  PO 0.29  RI 0.09  SH 0.00  SI 0.01
+    by enc.  EC1 0.00  PALI 0.00  PO 0.00  RI 0.04  SH 0.00  SI 0.00
   planted -0.1, miss_inner 5%
     survives EC1 0.01  PALI 0.03  PO 0.01  RI 0.07  SH 0.01  SI 0.02
     T-1298   EC1 0.18  PALI 0.12  PO 0.12  RI 0.10  SH 0.33  SI 0.22
     screen   EC1 0.05  PALI 0.04  PO 0.02  RI 0.07  SH 0.13  SI 0.09
     offset   EC1 0.01  PALI 0.06  PO 0.02  RI 0.07  SH 0.01  SI 0.02
+    by enc.  EC1 0.00  PALI 0.00  PO 0.00  RI 0.06  SH 0.02  SI 0.00
   planted -0.2, miss_inner 5%
     survives EC1 0.17  PALI 0.48  PO 0.28  RI 0.12  SH 0.36  SI 0.34
     T-1298   EC1 0.72  PALI 0.80  PO 0.71  RI 0.32  SH 0.89  SI 0.85
     screen   EC1 0.22  PALI 0.50  PO 0.29  RI 0.14  SH 0.62  SI 0.60
     offset   EC1 0.18  PALI 0.54  PO 0.35  RI 0.14  SH 0.36  SI 0.34
+    by enc.  EC1 0.12  PALI 0.00  PO 0.02  RI 0.09  SH 0.33  SI 0.00
   planted -0.3, miss_inner 5%
     survives EC1 0.51  PALI 0.94  PO 0.89  RI 0.43  SH 0.98  SI 0.89
     T-1298   EC1 0.96  PALI 1.00  PO 0.99  RI 0.62  SH 1.00  SI 1.00
     screen   EC1 0.62  PALI 0.94  PO 0.91  RI 0.47  SH 0.99  SI 0.98
     offset   EC1 0.51  PALI 0.94  PO 0.90  RI 0.43  SH 0.98  SI 0.89
+    by enc.  EC1 0.29  PALI 0.00  PO 0.09  RI 0.25  SH 0.92  SI 0.07
   planted -0.4, miss_inner 5%
     survives EC1 0.83  PALI 1.00  PO 1.00  RI 0.64  SH 1.00  SI 1.00
     T-1298   EC1 1.00  PALI 1.00  PO 1.00  RI 0.82  SH 1.00  SI 1.00
     screen   EC1 0.87  PALI 1.00  PO 1.00  RI 0.71  SH 1.00  SI 1.00
     offset   EC1 0.84  PALI 1.00  PO 1.00  RI 0.65  SH 1.00  SI 1.00
+    by enc.  EC1 0.70  PALI 0.00  PO 0.52  RI 0.50  SH 1.00  SI 0.42
   planted -0.6, miss_inner 5%
     survives EC1 1.00  PALI 1.00  PO 1.00  RI 0.98  SH 1.00  SI 1.00
     T-1298   EC1 1.00  PALI 1.00  PO 1.00  RI 0.99  SH 1.00  SI 1.00
     screen   EC1 1.00  PALI 1.00  PO 1.00  RI 0.98  SH 1.00  SI 1.00
     offset   EC1 1.00  PALI 1.00  PO 1.00  RI 0.98  SH 1.00  SI 1.00
+    by enc.  EC1 1.00  PALI 0.00  PO 0.94  RI 0.89  SH 1.00  SI 0.94
   planted -1.0, miss_inner 5%
     survives EC1 1.00  PALI 1.00  PO 1.00  RI 1.00  SH 1.00  SI 1.00
     T-1298   EC1 1.00  PALI 1.00  PO 1.00  RI 1.00  SH 1.00  SI 1.00
     screen   EC1 1.00  PALI 1.00  PO 1.00  RI 1.00  SH 1.00  SI 1.00
     offset   EC1 1.00  PALI 1.00  PO 1.00  RI 1.00  SH 1.00  SI 1.00
+    by enc.  EC1 1.00  PALI 0.00  PO 1.00  RI 0.99  SH 1.00  SI 1.00

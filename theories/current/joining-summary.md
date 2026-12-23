@@ -12,7 +12,7 @@ How often a whale starts a coda in the second after another whale's coda begins,
 
 | | Tags 2014–2016 ([S19A](../../SOURCES.md#s19a-retagged-deployment)) | Tags 2018 ([S04](../../SOURCES.md#s04-may-recordings), two days) | Remote 2022–23 ([S62R](../../SOURCES.md#s62r-remote-codas)) |
 | --- | ---: | ---: | ---: |
-| **The wearer joins others** | **2.54 (2.24–2.87)** | **2.10 (1.51–2.89)** | |
+| **The wearer joins others** | **2.54 (2.06–3.13)**, a [sensitivity range](wearer-join-interval.md) and not a calibrated 95% one; first given as 2.24–2.87 | **2.10 (1.51–2.89)** | |
 | The same, only codas measured as another whale's | 2.12 (1.54–2.93) | 1.08 (0.46–2.17), 6 starts | |
 | Everybody told apart by pulse interval alone | 1.43 (0.88–2.32) | | 1.11 (0.69–1.76) |
 | Others join the wearer | 1.92 (1.03–3.60) | 1.40 over both days (1.65 and 0.76) | |
@@ -41,7 +41,7 @@ The gain is a log score: +0.065 makes the forecast about 7% better per start. In
 
 ## What did not hold up
 
-- **"It answers what it has just heard."** Not shown. A coda that begins just after the wearer's own start cannot have been heard before it, and still goes with it: 1.91, against 2.99 for a coda already heard (2014–2016). The heard one is ahead by 1.57 (1.12–2.19), and undecided in 2018 ([T-865](lead-placebo.md)). That lead depends on the comparison. For codas off the caller's beat it is 1.79 (1.38–2.31), but 1.28 (0.58–2.85) when only moments at least 2 s before the wearer's next start are compared ([T-1336](off-beat-join.md)). And on the same 812 starts, other comparison moments turn the advantage of the earlier coda from +0.043 to −0.012 per start ([T-740](onset-direction.md)). A second test found no more starts just after a heard coda than just before an unheard one ([T-902](../failed/arrival-order.md)). Both kinds are far above chance, so a reaction is not excluded.
+- **"It answers what it has just heard."** Not shown. A coda that begins just after the wearer's own start cannot have been heard before it, and still goes with it: 1.91, against 2.99 for a coda already heard (2014–2016). The heard one is ahead by 1.57 (1.02–2.39, a [sensitivity range](lead-placebo-interval.md) and not a calibrated 95% one; first given as 1.12–2.19; fragile), and undecided in 2018 ([T-865](lead-placebo.md)). That lead depends on the comparison. For codas off the caller's beat it is 1.79 (1.38–2.31), but 1.28 (0.58–2.85) when only moments at least 2 s before the wearer's next start are compared ([T-1336](off-beat-join.md)). And on the same 812 starts, other comparison moments turn the advantage of the earlier coda from +0.043 to −0.012 per start ([T-740](onset-direction.md)). A second test found no more starts just after a heard coda than just before an unheard one ([T-902](../failed/arrival-order.md)). Both kinds are far above chance, so a reaction is not excluded.
 - **"It joins when the opening matches its own coda."** Not established: 1.40 (0.96–2.03). The forecast gains 0.00002 per start in 2014–2016 and loses 0.0027 in 2018 ([T-1297](../failed/join-opening-match.md)).
 - **"It slows down to fit in."** In 2014–2016 a slowdown of 5% is ruled out, smaller ones are not ([T-435](../failed/overlap-tempo.md)).
 - **"It matters whether the other coda is still running."** Not seen. An early effect stays open, and a dip just after the end comes close to the limit (p = 0.057) ([T-1085](../failed/coda-end.md)).
