@@ -51,3 +51,16 @@
   19900668 hit, 7 clicks: window 94.6 s, decoys with a fit 4.0 %, NOT PLACED (2 fits in window)
   other ordinary codas, 5 clicks: own with a fit in the window 14/43, decoys 10 %
   other ordinary codas, 7 clicks: own with a fit in the window 0/1, decoys 0 %
+
+Other digitisations (dated note 1): 90033CH4.wav at 60.6 kHz; 90007ch1 and ch3 at 44.1 kHz
+90033: 77 ordinary codas | scale 1.000 | chain score 228.2 (scale 1: 228.2) | shuffled median 84.8, max 111.4 | p 0.005 | ORDERED | anchors 35
+  19900103 peer, 7 clicks: window 1.9 s, decoys with a fit 0.0 %, NOT PLACED (no fit in window)
+  19900153 non-hit, 6 clicks: window 203.8 s, decoys with a fit 5.7 %, NOT PLACED (no fit in window)
+  19900686 hit, 10 clicks: window 203.8 s, decoys with a fit 0.0 %, NOT PLACED (no fit in window)
+  other ordinary codas, 5 clicks: own with a fit in the window 9/38, decoys 6 %
+  other ordinary codas, 7 clicks: own with a fit in the window 0/1, decoys 0 %
+  other ordinary codas, 8 clicks: own with a fit in the window 0/1, decoys 0 %
+  other ordinary codas, 9+ clicks: own with a fit in the window 0/2, decoys 0 %
+90007: 78 ordinary codas | scale 1.110 | chain score 29.1 (scale 1: 20.7) | shuffled median 28.0, max 36.6 | p 0.330 | not ordered | anchors 4
+  19900284 peer, 5 clicks: NOT PLACED (tape not ordered)
+  19900296 non-hit, 5 clicks: NOT PLACED (tape not ordered)

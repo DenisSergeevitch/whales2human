@@ -61,3 +61,11 @@ Random draws use `random.Random(1)` for the order test and `random.Random(2)` fo
 **Clip set.** It follows rules 3 and 4 of [#1818's plan](w04-master-recount-plan.md), with "located" now meaning placed (cases and peers) or anchored (ordinary codas): all placed cases and peers, then for each tape with a placed case the frozen draw of 2 long and 2 short ordinary codas and the extension of up to 8 more of each, from `random.Random(63)` per tape. Draws that are not anchored get no clip and are listed. `--clip-plan` prints the set, without clip IDs.
 
 **Controls.** Accuracy is the share of ordinary short codas (5–6 clicks) in the set whose agreed N equals the annotated count. Below 80 %, or with no such coda, the count is flagged unreliable. The base rate of SPLIT, ECHO and AMBIGUOUS comes from the ordinary long codas.
+
+## Dated note 2, 2026-12-23, after the other digitisations and before any clip was cut
+
+90033 is ordered on `90033CH4.wav` (p = 0.005, scale 1.000, chain 228 against at most 111 after shuffling). On our 192 kHz files of the same tape it was not. 90007 is not ordered on its 44.1 kHz files either. **The digitisation decides.** Seven tapes are now ordered, all at exactly 1.000, and six of those seven files are at 60.6 kHz.
+
+Hit 19900686 is still not placed. On `90033CH4.wav` its window (203.8 s) holds no fit, and the other three channels of that digitisation are not in our set. Nothing else on 90033 is placed.
+
+The clip set therefore comes from 81031, 81032, 84015 and 90039, as dated note 1 fixed it. **One of the seven hits is in it.** The two counters are fresh agent sessions that receive only the protocol, the clips and a neutral task text. The agent that wrote this plan does not count.
