@@ -4393,6 +4393,59 @@ for the difference between log turns are 0.86592338, 0.86232811 and
 independent calculation also reproduced the 29 selections, all three
 residual differences before and after onset and the 14 angle comparisons.
 
+## Pulse spacing and adult depth
+
+[T-353 result and exclusions](../theories/failed/short-pulses.md) ·
+[Plan and revisions](short-pulses-plan.md) · [Scorer](short_pulses.py) ·
+[Age checks on both outputs](short_pulse_age_check.py) · [Independent recount](short_pulse_recount.py)
+
+From the repository root with curl and CPython 3.14.6. Keep about
+360 MB for original files outside the checkout, plus the environment.
+The first command after installation uses the [#162 downloader](lead-runs/fetch.py)
+with [these inputs](pulse_inputs.py) only. It checks SHA-256 before use.
+
+```sh
+D="$(mktemp -d)"
+python3 -m venv "$D/env"
+PY="$D/env/bin/python"
+"$PY" -m pip install numpy==2.5.5 scipy==1.18.1
+"$PY" -IB experiments/pulse_inputs.py "$D"
+"$PY" -IB experiments/short_pulses.py "$D" > "$D/dev.txt"
+"$PY" -IB experiments/short_pulses.py "$D" --replay > "$D/replay.txt"
+"$PY" -IB experiments/short_pulse_recount.py "$D" "$D/dev.txt" "$D/replay.txt"
+"$PY" -IB experiments/short_pulse_age_check.py "$D" "$D/dev.txt" "$D/replay.txt"
+```
+
+Expect 632 and 37 decisions, 39 and 10 flags. History, Cue and Repeat
+mean absolute errors are .5774320, .5542212, .2703678 m and .8468323,
+1.6000989, .2284566 m. Each `case` gives tag, S19A row (header 1),
+decision in tenths of a second, flag, other-mark indicator, forecasts
+from History and Repeat, preceding signed change (positive down),
+observed maximum departure and metres saved by reducing History by
+25% here and ten seconds earlier. Savings on controls are hypothetical.
+Each forecast is also recomputed with no later sensor or start data.
+The separate decimal recount checks every case. The view check links
+rows 3554/3648 with a maximum gap discrepancy of 0.0084 ms.
+
+For the stricter collision screen, add `--strict` to both scorer
+commands and the recount. Expect 630 + 37 decisions and 38 + 10
+flags. For timing sensitivity run both scorer commands again using
+`--shift -1` and `--shift 1` separately, without `--strict`. The
+April loss stays above 0.74 m. The recount uses the unshifted clock.
+
+If the archive layout changes, put the original CSVs in `$D` as
+`dialogues.csv` ([S01](../SOURCES.md#s01-dominica-dialogues)) and
+`roles.csv` ([S19A](../SOURCES.md#s19a-retagged-deployment)).
+Use [S06 v2](../SOURCES.md#s06-depth-and-posture) files named
+`swYY_DDDxprh10.mat` for 14_114b, 14_119b, 15_061b, 15_078a,
+15_085a, 15_090b and 16_103a. Digests in [launch](inputs.sha256)
+and [#162](lead-runs/motion.tsv). Two additional ZIP ranges follow
+[#287](https://github.com/Waland2/whales2human/blob/b154a4e47d0fc99faf97d50e7e9072edeb0c245b/experiments/young-tilt-files.txt).
+Manually check tag dates, identities, ages and duration limits against
+[S-T18 Table 1](../SOURCES.md#s-t18-tag-wearers). The field table
+lists an unnamed adult on 12 April 2016. The replay assumes this
+is 103a. No manual choice of individual calls or movement outcomes.
+
 ## One surviving match on the Hawaiian array
 
 [T02 · #1840](https://github.com/DenisSergeevitch/whales2human/pull/1840) · @ERuban · [Failed prediction](../theories/failed/third-hydrophone.md) · [Setup and replay](wave-witness/README.md#reproduce). Reuse the 20 [S08](../SOURCES.md#s08-hawaiian-array) minutes from [#1831](https://github.com/DenisSergeevitch/whales2human/pull/1831). The combined score correctly kept at most 32.23% by weight at ≤10% false acceptance. In a separate [matched comparison](wave-witness/scores.txt), one replacement passed more often than two (18.96% vs 10.43%); [balancing both sides](wave-witness/balance.txt) kept the difference.
@@ -44706,6 +44759,52 @@ Each takes under a minute. Expect agreement +0.699, p .0001, `they change togeth
 
 - Plan (`3cc6d386d`): [plan.md](tempo-agreement-scale/plan.md) · Score: [score.py](tempo-agreement-scale/score.py) · Independent check: [check.py](tempo-agreement-scale/check.py) · Post-hoc falsification: [posthoc_falsify.py](tempo-agreement-scale/posthoc_falsify.py) · Report: [tempo-agreement-scale.md](../theories/current/tempo-agreement-scale.md)
 - Run: `python3 -I experiments/tempo-agreement-scale/score.py "$D/S01/sperm-whale-dialogues.csv" "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv"` and `python3 -I experiments/tempo-agreement-scale/check.py "$D/S01/sperm-whale-dialogues.csv" "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv"`
+
+## W02 agreement
+
+[Plan](w02-redundancy-plan.md) · [analysis](w02_redundancy.py) · [independent check](w02_redundancy_check.py) · [result](../discoveries/dive-redundancy.md).
+[T-224](https://github.com/DenisSergeevitch/whales2human/pull/224) compares the
+published [W02](../discoveries/dive.md) decisions in
+[dive-events.csv](dive-events.csv). Standard library only.
+
+```sh
+python3 -I experiments/w02_redundancy.py --csv experiments/w02-redundancy-joint.csv
+python3 -I experiments/w02_redundancy_check.py
+```
+
+Expect sound 42, movement 43, agreement 40/45, fast-only 2, descending-only 3.
+Discordant rows: 232, 514, 1197 on 2015-03-02 and 2472, 2552 on 2015-03-31.
+The event-level McNemar p=1.0 assumes independent pairs. The script label
+`largely redundant` was chosen after the outcomes were seen, so it tests
+nothing. The check prints `OK: independent recount agrees on every decisive
+count.`
+
+## Galapagos cross-era
+
+[Plan](galapagos-cross-era-plan.md) · [analysis](galapagos_cross_era.py) · [independent check](galapagos_cross_era_check.py) · [result](../discoveries/galapagos-cross-era.md).
+[T-201](https://github.com/DenisSergeevitch/whales2human/pull/201) compares
+[S02](../SOURCES.md#s02-pacific-codas) Galápagos (`GAL`, 1978–2014) with
+[S03](../SOURCES.md#s03-galapagos-codas) Galápagos (2023). The W01 rule is unchanged.
+Both CSVs under the external `D`; SHA-256 checked. Standard library only, Python 3.11+.
+
+```sh
+python3 -I experiments/galapagos_cross_era.py --pacific "$D/S02/pacific_coda_data.csv" \
+    --galapagos "$D/S03/codasp.galapagos.20260423.csv" \
+    --csv experiments/galapagos-cross-era-by-group.csv --boot 10000 --seed 201
+python3 -I experiments/galapagos_cross_era_check.py --pacific "$D/S02/pacific_coda_data.csv" \
+    --galapagos "$D/S03/codasp.galapagos.20260423.csv"
+```
+
+Expect S02 GAL n=10959 (≤5 clicks 5008/10959, median 6, ≥9 fraction 0.136) and
+S03 n=687 (≤5 clicks 480/687, median 5, ≥9 0.083). The seven clan rows sum to
+10,653; 306 S02 GAL codas have clan label `#N/A`, and 126 of them have at most
+five clicks. Gate 1 is a screen fixed after those summaries were seen. Gate 3
+date-bootstrap intervals are median clicks [-1.00, +0.00] and ≥9 fraction
+[-0.088, -0.018]; only the second excludes 0. The frozen script label
+`consistent with clan mix` records only that three S03 marginals fall inside the
+seven-clan ranges. W01: S02 GAL eligible 164, ≤11 pool 122/164 (74.4%); S03
+eligible 18, ≤11 pool 13/18 (72.2%). The check prints `OK: independent recount
+agrees on every decisive count.` No manual steps; no source rows republished.
 
 ## Strangers
 
