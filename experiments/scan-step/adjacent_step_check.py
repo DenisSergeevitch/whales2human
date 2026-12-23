@@ -156,7 +156,8 @@ def calc(clpath, folder):
     rng=np.random.default_rng(9); null=[]
     for _ in range(999):
         shifted=[]
-        for tag,w,a,ra,rp,slope in data:
+        for item in data:
+            tag,w,a,ra,rp,slope=item[0],item[1],item[2],item[5],item[6],item[7]
             x=ra.copy()
             for d in np.unique(w[:,0]):
                 ids=np.flatnonzero(w[:,0]==d)
