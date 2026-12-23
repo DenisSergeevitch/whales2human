@@ -1,0 +1,3 @@
+# Secondary deployment-aware check
+
+The exact-REC lookup left 967 rows undated on two recognizable tag prefixes. Coda 7486 has two candidates that day. Post hoc, use the unique S19A tag-date for each dialogue REC prefix, then require the independently tabulated S01 IDN to agree with the historical tag IDN from other keyed focal rows in that deployment. Exclude the queried row when constructing each mapping. This is circular as emitter evidence, only a conditional locator check. Show remaining multiplicity, role and agreement with known keyed links on REC plus start, and separately on tag prefix plus start. For single-click entries explicitly state the absence of interval evidence. No tuning.
