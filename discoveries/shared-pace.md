@@ -62,7 +62,7 @@ Each click is a series of pulses, and their spacing grows with the body ([Gordon
 | Click interval when the spacing is 10% longer | +2.2% (1.6 to 2.9) | +0.3% (-1.8 to 3.0), **not confirmed** |
 
 - At Blake Escarpment whales of one company are of similar length, and longer whales click more slowly. Neither was confirmed at the other sites, where most whales are longer (middle spacing 4.05 against 3.07 ms).
-- The spacing there does not go with a whale's angle, distance or depth, so it is no reflection from the sea floor.
+- The spacing there does not go with the angle at which a whale is heard (r +0.05), as a reflection from the sea floor would. **Corrected on 2026-12-23:** we had written the same of distance and depth. Among 1,003 whales measured since, r is +0.15 with distance and -0.25 with depth, and +0.10 and -0.09 within one recording ([size and depth](https://github.com/abarsegov/whales2human/blob/claude/depth-elsewhere/discoveries/shared-depth-elsewhere.md)).
 - **What an imperfect measure leaves open.** Errors in length make size look weaker than it is. Size could carry the whole likeness if no more than 45% of the spread in our measured length were true at Blake Escarpment, or 20% at the other sites. Two halves of a whale's clicks agree within 0.08 ms, but a wrong peak would repeat in both.
 - At the other sites measured length told almost nothing about pace. Taking it out could change little there, so that test alone is a weak trial of size.
 - The spacing is clear for 38% of the whales at Blake Escarpment. The others may differ.
