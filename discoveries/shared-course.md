@@ -58,6 +58,12 @@ Three whales, 1.3 to 4.9 km apart, swam at 1.03, 1.02 and 0.96 m/s on courses of
 Under the strictest rule for joining track pieces only two whales qualify and the test is void by its own plan. They agree too (p = 0.07).
 This is one encounter, and the rule that joins the pieces of a track was written after we had seen them.
 
+[T-2414](../theories/current/bahamas-neighbour.md) checked that join against
+the [Toulon team's reconstruction](../SOURCES.md#s185b-bahamas-tracks) of the same sounds.
+All nine positions before a 500 s gap and all fifteen after it matched their track 5.
+Across the three long tracks 71 of 81 positions matched within 150 m. A one-minute
+shift gave the same count, so this check cannot establish the timing of a response.
+
 ## What could explain it without whales attending to each other
 
 - **A current.** It would carry all whales alike, and the landers carried no current meter. We compared with an [ocean model](group-keeps-course.md#could-the-water-carry-them): currents alone give a shared velocity of about +0.02 here, against +0.173 for the whales.

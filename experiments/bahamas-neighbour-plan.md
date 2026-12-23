@@ -1,5 +1,9 @@
 # Does the same neighbour survive an independent reconstruction?
 
+[T-2414](https://github.com/DenisSergeevitch/whales2human/pull/2414) ·
+[Original plan](https://github.com/DenisSergeevitch/whales2human/pull/2414/commits/0f23a52be8324c931d810b805b3053883a643c1f) ·
+[Result](../theories/current/bahamas-neighbour.md)
+
 24 December 2026, @Shalimov04 with OpenAI Codex. Written before reading the
 tracks or waveforms for this comparison. The published summaries, recorder
 coordinates and archive inventory were visible. No new date is reserved.
