@@ -325,3 +325,8 @@ shared-click count and solver, and its numbers match to six decimals.
 The P7 prefix-only rerun of rule 5 was added after the automated review.
 The scorer prints it as P7 under `--posthoc`, and the checker prints it
 as three `prefix rule 5` lines.
+
+The [paired interruption audit](paired-interruption.md) uses two views
+to check whether an apparent missing click could be an annotation gap.
+Its 64 paired prefixes on five spent dates include no qualifying
+near-beat entry, so it leaves this result unchanged.

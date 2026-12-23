@@ -200,3 +200,9 @@ The unchanged model was frozen again and scored on the S04 May 2018 tags (differ
 
 - Freeze this model and the #548 model together on recordings not used before, with complete annotation of non-wearer codas checked from audio.
 - On localized pairs, separate onsets the wearer could already have heard from those it could not. A reaction predicts an excess only for heard onsets. Shared anticipation predicts both.
+
+## Boundary and assignment audit
+
+On the same spent S19A tags, symmetric cluster and annotation-span guards leave a lag/lead hazard ratio of 1.56 (date jackknife 1.14–2.12; 1.37 without 2015-03-02), close to #865's 1.57. Removing shared clicks and wearer-like pulse intervals lowers it to 1.34. A post hoc fit on the same 930 starts that excludes only comparison moments within one second of a wearer start gives 1.09 (0.58–2.05), or 0.81 without 2015-03-02. This retrospective restriction uses future information and shows sensitivity to the choice of comparison moments. Future other-voice onsets are associated with wearer starts (HR 1.95 in the primary fit and 3.35 with the isolated comparison moments). [Audit, ablations and replay](../../experiments/wearer-onset-direction/README.md) · [#1715](https://github.com/DenisSergeevitch/whales2human/pull/1715).
+
+After review, eight of nine disputed sw106a marks contributed guarded starts. Omitting their outcomes, censoring at disputed marks, reassigning all nine or removing sw106a gave ratios from 1.52 to 1.59. [Review sensitivity and replay](../../experiments/wearer-onset-direction/README.md#post-hoc-review-of-nine-disputed-wearer-assignments).
