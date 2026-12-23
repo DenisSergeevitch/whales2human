@@ -1,2 +1,52 @@
-\n
-\n
+# Plan 3 — Does the even step survive adjacent-click measurement?
+
+**Parent:** T-1894, [“A hunting sperm whale turns its beam sideways by an even step from click to click”](../../theories/current/scan-step.md). Owner: @SeiOkami. Analysis agent: Codex, slot 05. **Correction dated 2026-12-23:** the preceding plan commit `f42b969f29ccccdd20ecaf2ea7fd554c64ccdd3d` was malformed by a line-ending conversion and contains two literal escape lines instead of this plan. That commit is preserved as instructed. This corrective commit is the complete frozen plan; it does not contain any scored result. This is an exploratory, same-recording audit and reserves no new encounters.
+
+## Question and competing explanations
+
+T-1894 found a near −1 relation between 20-second sideways turning rate and median click gap. Its second program sampled nose directions at clicks but summarized 25-click runs with a rank correlation. This audit asks whether the near-even step remains in the **individual adjacent-click sideways angular increments**, or is a feature of multiplying a smoothed window rate by a median window gap. A fixed scan-step account predicts low within-dive dispersion of the directly measured increment and agreement between direct increments and their same-window rate×gap estimate. Aggregation can manufacture a regular-looking product even when the increments at actual click times are variable or no more aligned with their windows than shifted controls.
+
+Closest work: T-1894’s `score.py`, `sideways.py`, and `check.py` use the same Dominica encounters; `check.py` uses 25-click runs and ranks, not a dispersion comparison of adjacent-click sideways increments against the 20-second product. T-1990 tested speed/range (reported slope −0.23); T-2002 tested transfer to Norway. None is independent confirmation of this same-sample audit. The observation that separates the readings here is per-window direct adjacent-click increment dispersion and its alignment with the same-window product versus within-dive phase shifts.
+
+## Inputs, prior exposure, and rights
+
+Use only `../private/clall.txt` and the 22 `.mat` files in `../private/S06`. The analysis environment at plan time is Python 3.11.9, NumPy 1.26.4, and SciPy 1.16.2. The click table is S429C `clall.txt`, SHA-256 `266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2`. The 22 S06 v2 files were individually verified against the repository’s existing `experiments/called-off-dives.sha256`; no source rows or sensor traces will be committed. S06 v2 is credited in the ledger as CC BY 4.0. S429C has no separate license identified and is restricted to local analysis. Publish only analysis code and permitted aggregate results.
+
+All T-1894 results and diagnostics, including the 20-tag first result and its three-tag follow-up, are already exposed. The 22 staged files intersect those same 2014–2016 Dominica encounters; all are exploratory. Do not describe tags, files, windows, or the shifted control as a held-out sample or independent replication. Dates are the bootstrap/resampling groups. Keep simultaneous or same-date tags together.
+
+## Eligibility and clocks
+
+Use tag IDs shared by the click table and a staged S06 file. Exclude `sw14_106b`, `sw14_114b`, `sw14_119b`, and `sw16_133b` because T-1894 identified their acceleration/compass axis as faulty; do not repair them in this audit. Retain only tags with at least 40 eligible T-1894 windows. Report tag, dive, window, click-interval, and exclusion counts, including zero/censored angular increments.
+
+Read S06 `Aw`, `Mw`, `p`, and `fs`. Apply the same second-order Butterworth low-pass at 0.08 Hz to `Aw` and `Mw` with zero-phase forward/backward filtering (`sosfiltfilt`), as in T-1894 `score.py`; build normalized earth-frame nose vectors using its gravity and magnetic projection. This is a retrospective description, not a causal online forecast. Keep the full filtered S06 sample time `index/fs`; linearly interpolate each vector component at the exact S429C click time and renormalize the interpolated vector. Do not floor click times to a whole second. For the window-product arm only, reproduce T-1894’s one-second samples at indices `floor(k*fs)`, `k=0,1,...`, and its 20-second window boundaries. This makes the interpolation difference explicit.
+
+S429C `sss` and S06 sample time are both seconds on the tag recording clock. Sort each tag’s click times. For T-1894 window eligibility, use contiguous intervals where `p > 200 m` as dives; within each dive find samples above 70% of that dive’s maximum depth. Retain a bottom interval only when its first-to-last qualifying sample span is at least 300 s. Starting at its first qualifying sample, make non-overlapping windows `[s,s+20)` every 20 s up to its last qualifying sample. Require at least 8 click onsets in a window. As in `score.windows`, reject the window if the onset of any inter-click gap shorter than 0.25 s or longer than 4.0 s lies in `[s−20,s+40)`. Keep only windows having valid source-time bounds and orientation at every included click. These rules intentionally carry the original search-phase filter; the audit does not redefine hunting/search phase.
+
+For a retained window, adjacent intervals are pairs of consecutive sorted click onsets `t[i], t[i+1]` with both onsets in `[s,s+20)` and gap in `[0.25,4.0]` seconds. Do not include a pair crossing a window boundary. Let `N,E,U` be the interpolated normalized nose-vector components. The direct sideways increment for a pair is
+
+`a[i] = degrees(abs(wrap(atan2(E[i+1],N[i+1]) − atan2(E[i],N[i])))) × cos((asin(U[i+1]) + asin(U[i]))/2)`
+
+where `wrap(x) = (x+π) mod 2π − π`. The direct window estimate `A` is the median of its `a[i]`. A window with no valid pair or a numerically zero/nonfinite median is excluded from both paired estimates and counted. No minimum count beyond one valid pair is imposed; report the interval count so sparse windows remain visible.
+
+Reproduce the T-1894 window estimate `P`: for each of the 20 one-second steps beginning at integer seconds `s` through `s+19`, compute the same absolute wrapped azimuth increment times cosine of mean endpoint tilt from the 1 Hz nose vectors. Take the arithmetic mean of these 20 increments and multiply it by the median of the consecutive click gaps whose first click is in `[s,s+20)`. `A` and `P` are in degrees per click. Use only windows where both are positive and finite; report zero/nonfinite exclusions separately.
+
+## Score, uncertainty, and shifted control
+
+Within each tag separately, fit ordinary least squares to `log(A)` and `log(P)` using the same within-dive-centered design as T-1894 `sideways.fit`: dive indicators plus within-dive-centered depth, bottom-phase fraction and its square, mean tilt, and mean absolute tilt for the 20-second window (in radians). Bottom-phase fraction is `(s − first_bottom_second)/(last_bottom_second − first_bottom_second)`. Compute each estimate’s residual root-mean-square (RMS) per tag. Primary contrast is the equal-tag mean `D = RMS(log A) − RMS(log P)`; negative D means direct increments have lower residual dispersion, positive D means the window product is tighter. Give a two-sided 95% interval from 10,000 bootstrap draws of whole dates, resampling the observed dates with replacement and including every available eligible tag from each sampled date. Seed NumPy’s `default_rng(8)`. A fixed-step reading is supported by this audit only if the upper interval endpoint for D is below zero **and** the direct/product residual correlation beats its shifted control; it is weakened if the lower endpoint is above zero and the direct/product correlation does not beat control. Otherwise report inconclusive. This does not revisit T-1894’s original slope vote.
+
+For the phase control, within each tag and dive with at least five paired eligible windows, circularly rotate the direct `log(A)` window sequence relative to `log(P)` by a uniformly drawn integer offset from 2 through `n−2` windows. Leave dives with fewer than five windows unshifted and state their count. Compute the Pearson correlation of date-preserving pooled OLS residual pairs across all eligible windows for the observed alignment and for 999 independent sets of these per-dive rotations, seed `default_rng(9)`. One-sided empirical p is `(1 + number of shifted correlations >= observed)/(1000)`. `p < .05` is the planned criterion that actual alignment exceeds the shifted control. Rotations preserve the within-dive order and marginal values while breaking the particular click/angle window alignment; they are not new observations. If residual variance is zero, correlation is undefined and this criterion is inconclusive.
+
+## Failures, limits, and replay
+
+A failed parser/hash check, unexpected tag-clock mismatch, insufficient eligible intervals, or a nonfinite orientation join is a data/implementation failure, not evidence. Correct implementation errors before scoring; stop without a scientific verdict if the staged inputs cannot reproduce the documented clock and vector variables. Report all exclusion counts, zero increments, per-tag RMS values, date bootstrap interval, the full shifted-control summary, and tag/date influence (repeat D after omitting each date, without retuning the rule). An independent checker must recompute angle interpolation and the direct increment from source pointers using separate loops and verify each window’s interval count, A, P and final counts/contrast within `1e−10` degrees/log units where deterministic floating-point arithmetic permits.
+
+Limits: all encounters were used by T-1894 and many other analyses; S429C is not licensed separately for redistribution; orientation was smoothed at 0.08 Hz, so this tests the smoothed tag-frame nose and not faster turns, head motion, gaze, an echo target, prey range, or intent. Interpolation addresses clock quantization but cannot restore motion removed by smoothing. This audit can show whether the claimed fixed step survives its original aggregation; it cannot confirm a species-wide law or independently establish biological replication.
+
+Reproducible commands from the worktree (Python 3.11.9, NumPy 1.26.4, SciPy 1.16.2; no additional dependency):
+
+```sh
+python -I experiments/scan-step/adjacent_step.py ../private/clall.txt ../private/S06
+python -I experiments/scan-step/adjacent_step_check.py ../private/clall.txt ../private/S06
+```
+
+The first command prints the eligible/excluded counts, per-tag residual RMS and date-bootstrap result, plus observed/shifted alignment result. The independent second command recomputes the eligibility and decisive summaries without importing the first implementation. Neither command writes or redistributes source data. No new source-derived result was examined while writing this plan; previously published T-1894 results are enumerated above.
