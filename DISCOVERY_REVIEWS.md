@@ -2,6 +2,8 @@
 
 Each entry records how a pull request affected the [published discoveries](README.md#discoveries-so-far). See the [experiment log](LOG.md) for the comparisons, contributors and next steps.
 
+*Reviewed 2026-12-23 by @SeiOkami in [#2314](https://github.com/DenisSergeevitch/whales2human/pull/2314). No discovery changed and the progress bar is unchanged. This [T-1374 follow-up (#2314)](experiments/inner-clock/quantization-results.md) tests the long-even S02 lag profile: the stored lag-1-minus-lag-5 estimate is +0.0340 but the certified additional-1-ms enclosure is [−0.5787, +0.6086]. The bound is too broad to decide the sign and includes 4/550 and 5/775 component correlations with unguaranteed positive variance; it does not establish an attainable reversal. Independent timestamps or native sample times are still missing.
+
 *Reviewed 2026-12-23 in [#1894](https://github.com/DenisSergeevitch/whales2human/pull/1894). No discovery changed and the progress bar is unchanged. [An even step from click to click](theories/current/scan-step.md): turning and clicking of searching whales are tied, sideways by an even step as a lead. Echolocation and no call between whales, so the discovery table is left as it is.*
 
 *Reviewed 2026-12-23 in [#1850](https://github.com/DenisSergeevitch/whales2human/pull/1850). No discovery changed and the progress bar is unchanged. [The side of rolling killer whales](theories/current/orca-side.md): no common side shown, vote undecided. Tags differ more than chance, an exploratory lead. A difference between two populations did not last. No call between whales involved.*
