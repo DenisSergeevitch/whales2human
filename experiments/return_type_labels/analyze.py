@@ -83,6 +83,13 @@ def main(path):
     for (date,j,s),(n,q) in sorted(dates.items()):
         v=dn[(date,j,s)]; e=n*statistics.fmean(v) if v else 0
         print('DATE',ascii(date),'A' if j==2 else 'B',s,n,q,f'{q/n:.8f}',f'{e:.6f}',f'{q-e:.6f}')
+    for j,s in sorted(obs):
+        rates=[(q/n,statistics.fmean(dn[(d,j,s)])) for (d,jj,ss),(n,q) in dates.items()
+               if jj==j and ss==s and n and dn[(d,j,s)]]
+        print('EQUAL_DATE','A' if j==2 else 'B',s,'dates',len(rates),
+              'observed',f'{statistics.fmean(a for a,b in rates):.8f}',
+              'null',f'{statistics.fmean(b for a,b in rates):.8f}',
+              'excess',f'{statistics.fmean(a-b for a,b in rates):.8f}')
     for s,(n,q) in sorted(disagreements.items()): print('ABA_OUTCOME_DISAGREEMENT',s,n,q,f'{q/n:.8f}')
     for j in (2,3):
         ds=[(d,n,q,n*statistics.fmean(dn[(d,j,'unanimous')]) if dn[(d,j,'unanimous')] else 0) for (d,jj,s),(n,q) in dates.items() if jj==j and s=='unanimous']
