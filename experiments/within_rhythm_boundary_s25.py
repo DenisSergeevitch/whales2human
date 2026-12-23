@@ -4,7 +4,7 @@ import csv
 import hashlib
 import math
 from collections import Counter, defaultdict
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from itertools import combinations, pairwise
 from pathlib import Path
 
@@ -62,7 +62,7 @@ def read_calls(path, source):
             else:
                 tag = r["Tag"][2:]
                 rec = r["REC"]
-                n = min(int(float(r["nClicks"])), 5)
+                n = int(float(r["nClicks"]))
                 onset = r["TsTo"]
                 focal = float(r["Focal"] or 0) == 1
             if tag[:3] not in DAYS:
@@ -316,6 +316,74 @@ def matched_trials(left_trials, right_trials, lmap, rmap):
                           other_unpaired=unmatched_other, ambiguous=ambiguous)
 
 
+def start_candidates(left, right):
+    by_role = defaultdict(list)
+    for call in right:
+        if len(call.times) >= 5:
+            by_role[call.tag, call.focal].append(call)
+    candidates = {}
+    for call in left:
+        if len(call.times) < 5:
+            continue
+        matches = [other.row for other in by_role[call.tag, call.focal]
+                   if abs(call.times[0]-other.times[0]) <= MS
+                   and close(call.gaps[:4], other.gaps[:4], MS)]
+        if len(matches) == 1:
+            candidates[call.row] = matches[0]
+    return candidates
+
+
+def trial_rows(trial):
+    return tuple(call.row for call in (trial.p, trial.a, trial.b))
+
+
+def start_pairs(trials01, trials19, mutual):
+    index = defaultdict(list)
+    for trial in trials19:
+        index[trial_rows(trial)].append(trial)
+    result = []
+    for trial in trials01:
+        candidates = index.get(tuple(mutual.get(row) for row in trial_rows(trial)), [])
+        if len(candidates) == 1:
+            result.append((trial, candidates[0]))
+    return result
+
+
+def review_counts(s01, s19, s19_raw, trials01, trials19, mapping, center, details):
+    # Reproduce the reviewer's pairing on the originally selected S19A cohort.
+    # Only this historical replay restores the old truncation before selection.
+    legacy_input = [replace(call, times=call.times[:5]) for call in s19_raw]
+    _, legacy_trials, _ = select(block_duplicate_credits(legacy_input))
+    forward = start_candidates(s01, s19)
+    backward = start_candidates(s19, s01)
+    mutual = {row: other for row, other in forward.items() if backward.get(other) == row}
+    fused = {(tag, rec, row): owner[1] for (tag, rec, _, row), owner in mapping.items()
+             if isinstance(owner, tuple) and owner[0] == "fused"}
+    scored01 = {row for trial in trials01 for row in trial_rows(trial)}
+    scored19 = {row for trial in trials19 for row in trial_rows(trial)}
+    windows = {row for _, _, row in fused}
+    owners = set(fused.values())
+    print("fused-S01-rows/S19A-owners-scored", len(windows & scored01), len(owners & scored19))
+    native_rows = {trial_rows(trial) for trial in trials19}
+    legacy_rows = {trial_rows(trial) for trial in legacy_trials}
+    for rows in sorted(legacy_rows - native_rows):
+        print("S19A-triad-removed-with-full-marks", *rows)
+    for rows in sorted(native_rows - legacy_rows):
+        print("S19A-triad-added-with-full-marks", *rows)
+    for label, sample in (("historical-prefix", legacy_trials), ("full-marks", trials19)):
+        pairs = start_pairs(trials01, sample, mutual)
+        print("onset-gap-pairing", label, "S01 S19A paired", len(trials01), len(sample), len(pairs))
+        for side, items in (("S01", [a for a, _ in pairs]), ("S19A", [b for _, b in pairs])):
+            report(f"onset-gap-{label}-{side}", items, center)
+        if details:
+            for left, right in pairs:
+                if left.rec != right.rec:
+                    print("rec-label-difference", label, left.rec, right.rec, *trial_rows(left), *trial_rows(right))
+    if details:
+        for (tag, rec, row), other in sorted(fused.items()):
+            print("S01-fused-window", tag, rec, row, other)
+
+
 def report(label, trials, center):
     mean, days, _ = errors(trials, center)
     wins_copy_repeat = sum(c[0] > c[2] for _, c in errors(trials, center)[2])
@@ -344,6 +412,7 @@ def main():
     center, hist_days = historical_center(hist_path)
     print("historical-center", hist_days, "dates", " ".join(f"{x:.6f}" for x in center))
     s01_all, s19_all = read_calls(s01_path, "s01"), read_calls(s19_path, "s19")
+    s19_raw = s19_all
     s01_all = block_duplicate_credits(filter_credits(s01_all, s19_all))
     s19_all = block_duplicate_credits(s19_all)
     s01 = [c for c in s01_all if c.tag in TAGS]
@@ -368,6 +437,7 @@ def main():
     p01, p19 = [t for t, _ in pairs], [t for _, t in pairs]
     report("paired-S01", p01, center)
     report("paired-S19A", p19, center)
+    review_counts(s01, s19, s19_raw, trials01, trials19, map01, center, args.details)
     if args.details:
         for label, sample in (("all-S01", all01), ("disjoint-S01", trials01),
                               ("all-S19A", all19), ("disjoint-S19A", trials19)):

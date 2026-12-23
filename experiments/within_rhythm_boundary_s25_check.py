@@ -2,7 +2,7 @@
 import argparse
 import csv
 import hashlib
-from collections import defaultdict
+from collections import Counter, defaultdict
 from decimal import Decimal, ROUND_HALF_EVEN
 from itertools import combinations
 from pathlib import Path
@@ -33,7 +33,7 @@ def load(path, source):
                 n = int(r["nClicks"])
             else:
                 rec, tag, focal = r["REC"], r["Tag"][2:], float(r["Focal"] or 0) == 1
-                n = min(int(float(r["nClicks"])), 5)
+                n = int(float(r["nClicks"]))
             if tag[:3] not in DAYS:
                 continue
             t = [rounded_ns(r["TsTo"])]
@@ -168,6 +168,29 @@ def five_marks_map(source, target):
     return result, (mapped, split, fused, missing)
 
 
+def compare_by_start(first, second, trials_a, trials_b):
+    by_tag = defaultdict(list)
+    for row in second:
+        if len(row["g"]) >= 4:
+            by_tag[row["tag"], row["focal"]].append(row)
+    edges = [(left["id"], right["id"]) for left in first if len(left["g"]) >= 4
+             for right in by_tag[left["tag"], left["focal"]]
+             if abs(left["t"][0] - right["t"][0]) <= 1_000_000
+             and same(left["g"][:4], right["g"][:4], 1_000_000)]
+    left_degree = Counter(x for x, _ in edges)
+    right_degree = Counter(y for _, y in edges)
+    match = {x: y for x, y in edges if left_degree[x] == right_degree[y] == 1}
+    destinations = defaultdict(list)
+    for trial in trials_b:
+        destinations[tuple(c["id"] for c in trial[2:])].append(trial)
+    paired = []
+    for trial in trials_a:
+        right = destinations.get(tuple(match.get(c["id"]) for c in trial[2:]), [])
+        if len(right) == 1:
+            paired.append((trial, right[0]))
+    return paired
+
+
 def score(trials, center):
     groups = defaultdict(list)
     for day, rec, p, a, b in trials:
@@ -196,6 +219,8 @@ def main():
         if got != WANT[label]:
             raise SystemExit(f"{label} hash mismatch {got}")
     a_all, b_all = load(files["s01"], "s01"), load(files["s19"], "s19")
+    legacy_b = [dict(row, t=row["t"][:5], g=row["g"][:4]) for row in b_all]
+    prepare([], legacy_b)
     a, b = a_all, b_all
     prepare(a, b)
     a = [x for x in a_all if x["tag"] in TAGS]
@@ -239,8 +264,23 @@ def main():
         values, dates = score(trials, center)
         print("independent-paired-score", label, *(f"{x:.6f}" for x in values),
               "days", len(dates))
-    if len(t1) != 97 or len(t2) != 99 or len(pairs) != 64 or s1[1] or s2[1] or s1[2] or s2[2]:
-        raise SystemExit("independent recount did not match the primary frozen result")
+    legacy_trials = forecast_trials(legacy_b)
+    legacy_pairs = compare_by_start(a, b, t1, legacy_trials)
+    full_pairs = compare_by_start(a, b, t1, t2)
+    for label, sample in (("historical-prefix", legacy_pairs), ("full-marks", full_pairs)):
+        for side, trials in zip(("S01", "S19A"), zip(*sample)):
+            values, _ = score(trials, center)
+            print("independent-onset-gap", label, side, len(trials), *(f"{x:.6f}" for x in values))
+    fused = {row for (_, _, _, row), value in m1.items() if value[0] == "fused"}
+    owners = {value[1] for value in m1.values() if value[0] == "fused"}
+    scored_a = {c["id"] for trial in t1 for c in trial[2:]}
+    scored_b = {c["id"] for trial in t2 for c in trial[2:]}
+    print("independent-fused-S01-rows/S19A-owners-scored", len(fused & scored_a), len(owners & scored_b))
+    if (len(t1), len(t2), len(pairs), len(legacy_trials), len(legacy_pairs), len(full_pairs)) != (97, 98, 65, 99, 96, 97):
+        raise SystemExit("independent recount did not match corrected trial counts")
+    if s1 != (1394, 0, 13, 766) or s2 != (1382, 0, 0, 758) or fused & scored_a or owners & scored_b:
+        raise SystemExit("independent recount did not match corrected boundary counts")
+
 
 
 if __name__ == "__main__":

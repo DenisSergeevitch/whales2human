@@ -1,6 +1,6 @@
 # T-338 · S01/S19A segmentation check
 
-23 December 2026 · [Draft #1960](https://github.com/DenisSergeevitch/whales2human/pull/1960) · @SeiOkami with OpenAI Codex
+23 December 2026, corrected 24 December 2026 · [#1960](https://github.com/DenisSergeevitch/whales2human/pull/1960) · @SeiOkami with OpenAI Codex
 
 The [frozen plan](plan.md) tests whether coda-row boundaries change the
 T-338 within-rhythm shape forecast on shared Dominica annotations. This is
@@ -31,57 +31,88 @@ python3 -I experiments/within_rhythm_boundary_s25_check.py "$D"
 `$D/dswp-2014-2016-retagged-maor-2025.csv` are required. The first script
 uses nanosecond-rounded decimal gaps; the independent checker parses the
 decimal strings separately and rounds with decimal half-even. Both fail on
-any source hash mismatch.
+any source hash mismatch. Row locators count the CSV header as row 1.
 
-## Result
+## Result and correction
 
-The original T-338 S01 development sample had 138 split-history cases.
-Applying its greedy non-overlap rule leaves 97 S01 opportunities on six
-dates, reproducing the earlier no-reuse counts and losses. Under the same
-rule, S19A has 99 opportunities. Lower loss is better; the losses average
-the three normalized click positions, then calls within date, then dates
-equally.
+The original 23 December implementation selected 97 S01 and 99 S19A disjoint
+triads. The 64 exact-REC pairs gave identical Repeat, Local and Copy losses
+of **9.543187, 12.674921 and 8.794503**. Two issues raised in
+[review](https://github.com/DenisSergeevitch/whales2human/pull/1960#pullrequestreview-6488402458)
+qualify that result. The correction is dated 24 December 2026.
 
-| View | Cases / dates | Repeat | Local | Copy | Copy wins vs repeat / local |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| S01 | 97 / 6 | 5.684847 | 8.833541 | 5.667738 | 29 / 62 |
-| S19A | 99 / 6 | 5.973833 | 8.816259 | 5.740786 | 32 / 63 |
-| Same mapped eligible triads | 64 / 6 | 9.543187 | 12.674921 | 8.794503 | 20 / 45 |
+**The five-click cap hid 13 fused openings.** Both readers stopped at click
+five of each S19A row, although the opening of an S01 row can align to a
+later click in an earlier-starting S19A row. The corrected event map still
+compares the first five source clicks and now searches every positive click
+mark in the target row, retaining the planned 1 ms tolerance and exact
+REC. Of 1,394 mapped S01 openings, 1,381 begin at the matched S19A onset
+and 13 are inside earlier-starting S19A rows. All 1,382 mapped openings in
+the reverse direction begin at the matched S01 onset. No uniquely mapped
+first-five window spans multiple target rows in either direction.
 
-Across 1,386 uniquely aligned S01 first-five windows and 1,382 S19A
-windows, every mapped window assigned the five matched clicks to one row
-in both tables, whose start matched the shared first-click anchor within
-1 ms. Rows starting before that anchor were separately counted as fused.
-**No mapped first-five window split across rows in one view or fused in the
-other.** Of the native eligible triads, 64 map
-uniquely in both directions. Their repeat, local, and copy scores are
-identical, including each date. There are 32 ambiguous or missing triads
-on each side; one additional S01 and three S19A triads have no eligible
-counterpart despite mapped calls. No paired triad is known to have changed
-boundary membership.
+| Tag | S01 opening row → S19A owner row |
+| --- | --- |
+| 061b | 177 → 175, 178 → 176, 297 → 293, 401 → 396, 402 → 396 |
+| 078a | 1355 → 1340, 1363 → 1347 |
+| 085a | 1678 → 1650, 1782 → 1753, 1783 → 1753, 1915 → 1882, 1916 → 1883 |
+| 090b | 2487 → 2452 |
 
-| Date | Paired cases | Repeat | Local | Copy |
+S01 openings 401 and 402 start at clicks 18 and 36 of S19A row 396. None
+of the 13 S01 openings or their S19A owner rows appears in a scored triad.
+The S01 credit screen requires a unique same-role S19A row on the same tag
+with matching onset and first four intervals, each within 1 ms. All 13
+fused openings fail this screen. The screen excludes these changed-boundary
+cases by design, so stable paired losses cannot estimate the effect of
+changing a boundary.
+
+**Recording labels hid 32 same-event pairs on 2 March 2015.** The S01 clip
+labels `sw061b003` and `sw061b004` correspond to `sw061b00` in S19A for 28
+and four recovered triads, respectively. The review comparison pairs rows
+by tag, role, onset and first four intervals, with a unique match in both
+directions and a 1 ms limit on each timing difference. All three calls in
+an eligible triad must match in order. Native selection still uses each
+view's own recording groups. Re-pairing the original 97/99 selected triads
+recovers **96 of 97** S01 trials. Repeat beats Copy by **0.119550** on that
+sample. The lone unpaired S01 trial has P/A/B rows 2341/2342/2343 and a
+corresponding S19A row triple 2307/2308/2309 absent from the historical
+non-overlap selection.
+
+Retaining all S19A marks also changes native eligibility. In
+`sw090b001_3269`, click two of row 2304 is within 2 ms of click seven of
+row 2305. The existing clash screen now rejects the P/A/B triad
+2304/2306/2307. Greedy non-overlap then keeps 2307/2308/2309 and drops
+2309/2310/2311 because it shares row 2309. These are the two removed
+triads and the one added triad. The S19A native count becomes 98. The S01
+count remains 97. Onset-and-interval pairing of the full-mark cohorts
+recovers 97 paired triads. Copy's loss is 0.017109 below Repeat's on this
+sample. Restoring the 31 March pair changes that date’s mean enough to reverse
+the sign.
+
+| Cohort | Cases / dates | Repeat | Local | Copy |
 | --- | ---: | ---: | ---: | ---: |
-| 2015-03-02 | 15 | 45.356789 | 47.266713 | 34.267805 |
-| 2015-03-19 | 10 | 7.929872 | 14.714544 | 5.262792 |
-| 2015-03-26 | 30 | 2.156083 | 6.620925 | 5.369561 |
-| 2015-03-31 | 1 | 0.592239 | 0.361487 | 3.130828 |
-| 2014-04-24 | 7 | 0.494616 | 4.595194 | 0.972286 |
-| 2014-04-29 | 1 | 0.729524 | 2.490659 | 3.763748 |
+| Original exact-REC pairs, prefix-limited S19A | 64 / 6 | 9.543187 | 12.674921 | 8.794503 |
+| Same original cohorts, paired by onset and intervals | 96 / 6 | 5.620372 | 8.534311 | 5.739922 |
+| Full marks, exact-REC pairs | 65 / 6 | 9.607662 | 12.974150 | 8.722319 |
+| Full marks, paired by onset and intervals | 97 / 6 | 5.684847 | 8.833541 | 5.667738 |
+| Full marks, native S01 | 97 / 6 | 5.684847 | 8.833541 | 5.667738 |
+| Full marks, native S19A | 98 / 6 | 5.621127 | 8.773833 | 5.623286 |
 
-This does not show that the original 138-case result is independent of all
-annotation choices. It shows no boundary-driven score change among the 64
-shared, uniquely mapped triads, and no observed split/fuse event among the
-mapped five-click windows. The boundary effect on the remaining ambiguous
-and unmatched opportunities is unresolved. The original overall T-338
-sample remains exploratory and sensitive to individual cases and dates.
+Loss is averaged across three normalized positions, then across triads
+within each date and equally across dates. Each paired summary agrees
+between S01 and S19A. The wider pairing and full-mark results concern the
+same reused data. The contribution of split or fused annotation boundaries
+to T-338's wider 138-case result remains unresolved.
 
 ## Independent recount and audit trail
 
-The separate Decimal implementation recovered the 71-date center, 97/99
-native disjoint cases, 64 paired triads, zero split-across-row event maps,
-and the same six-date paired losses to six decimals. The original T-338
-replay also gives 97 no-reuse cases on S01, matching this denominator.
+The independent Decimal reader reproduced the 71-date center, 13 fused S01
+windows and zero fused windows represented by scored rows on either side.
+It recovered 97/98 full-mark native trials, 65 full-mark exact-REC pairs,
+96 cross-REC-capable pairs among the historical cohorts and 97 among the
+full-mark cohorts. The paired losses agree to six decimals. The dated
+correction supersedes the zero-fuse statement in the original
+[implementation audit](plan.md#23-december-2026--post-score-implementation-audit).
 
 Two preliminary implementation mistakes were corrected before the final
 recount: the first pass included regular-history trials; another pass

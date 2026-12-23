@@ -14561,11 +14561,12 @@ at zero shift. The two offset controls give five and four.
 Use the three pinned files listed in the result under an external `$D`
 directory. It reproduces the S01 historical split-five center and compares
 native disjoint T-338 forecasts on the seven shared Dominica development
-tags. Expect 97 S01 and 99 S19A cases, 64 matched triads, no split/fused
-first-five windows among mapped events, and identical Repeat/Local/Copy
-losses on the matched cases. This is not biological replication; the
-boundary-specific effect remains unresolved because no changed-boundary
-opportunity was observed.
+tags. With full marks, expect 97 S01 and 98 S19A cases, 65 exact-REC
+pairs and 13 fused S01 openings among 1,394 mapped windows. No fused
+opening enters a scored triad. Pairing by tag, role, onset and intervals
+recovers 96 of 97 S01 trials in the original cohorts and 97 after correcting
+the full-mark selection. The report gives both loss contrasts and replay
+commands. Boundary dependence remains unresolved.
 
 ## Identified floor
 

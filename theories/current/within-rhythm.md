@@ -245,13 +245,12 @@ disagree and retain every unexpected change.
 ## Same-event annotation-boundary audit
 
 The [T-338 S01/S19A reanalysis](../../experiments/within-rhythm-boundary-s25/checks.md)
-found no split/fused first-five window among 1,386 and 1,382 uniquely mapped
-click anchors. Of the seven-date T-338 development rows, 64 disjoint eligible
-triples matched uniquely in both tables. Repeat/Local/Copy losses were
-identical on them: 9.543187/12.674921/8.794503, averaged within date then
-dates equally. The wider S01 and S19A native samples were 97 and 99 cases;
-32 per side had ambiguous event mappings, and one further S01 and three
-S19A cases lacked an eligible counterpart. With no changed-boundary paired
-opportunities, the contribution of split/fused annotations to the original
-138-case result is unresolved. This reanalysis does not change the
-exploratory status or establish an acoustic response.
+originally matched 64 triads with identical recording labels. A 24 December
+correction found 13 fused S01 openings after restoring full S19A marks.
+None entered a scored triad. The unique onset-and-interval credit screen
+excludes these changed boundaries by design. Pairing the original cohorts
+by tag, role, onset and intervals recovered 96 of 97 S01 trials. Copy lost
+to Repeat (5.739922 vs 5.620372). With full marks the native cohorts had
+97 and 98 trials, and 97 pairs yielded 5.667738 vs 5.684847. The sign
+changes with the eligibility of one 31 March trial. The effect of changed
+boundaries remains unresolved, and the T-338 result remains exploratory.
