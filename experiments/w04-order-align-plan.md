@@ -77,3 +77,13 @@ The clip set therefore comes from 81031, 81032, 84015 and 90039, as dated note 1
 ## Dated note 4, 2026-12-23, after unblinding
 
 The result is on the [T-63 page](../theories/current/w04-recount.md#placed-by-order-on-the-tape-and-counted-blind). Both counts were filed before the key was opened (SHA-256 `20f74779…65e5` and `78222c4e…382d`), and the scoring script is the one committed at `870affa`. The verdict rule was not changed, although both counters gave the hit seven clicks and it returns AMBIGUOUS. After the count, `--anchors` was added to write the anchors' start times, and `--peaks` now accepts several folders. Neither changes a result.
+
+## Dated note 5, 2026-12-23, before the stereo files of 90009 and 90033 are searched
+
+The museum also holds each of these tapes as two stereo files: `C12` (channels 1 and 2) and `C34` (channels 3 and 4). By their size, those of 90033 are at 60.6 kHz. They were set aside until now. This step was chosen after the first count was opened, because hits 19900339 (90009) and 19900686 (90033) are on these two tapes.
+
+**Rule.** Each stereo file is split into its two channels, sample for sample. For each tape, the four channels of `C12` and `C34` are searched together and no other file of that tape is used. The detector, the event rule, the weights, the scales, the order test, the window and the 5 % gate are unchanged. This replaces the earlier runs of the two tapes only for placing cases. The earlier outputs stay.
+
+**If a hit is placed,** a second blind set is cut: every case and peer newly placed on these two tapes, then for each tape with a newly placed case the draw of ordinary codas fixed in dated note 1. Two fresh counter sessions get the same protocol and task text. The verdict rule and `w04_order_score.py` stay as they are, so the second set has its own accuracy check. The hit already counted is not counted again.
+
+**If none is placed,** that is reported and nothing is cut. The masters can place at most four of the seven hits, so #63's guard of five cannot be met either way.
