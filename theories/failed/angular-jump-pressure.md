@@ -1,8 +1,10 @@
 # T-2042 · Short angular jumps near calls and record edges
 
-**Angular jumps cluster near annotated calls. The planned joint angular and pressure screen remains inconclusive.** In the primary within-tag comparison, the date-balanced excess of one-second windows containing a joint angular and pressure outlier was **+0.01074** at annotated S19A starts versus four matched non-call moments. It remained positive when any one date was left out and at all four fixed timing shifts. The joint contrast was **positive on seven dates, negative on none and zero on four**. On those four dates neither calls nor controls had any joint outlier. The plan requires positive contrasts on at least eight of all 11 dates. It does not discard empty dates.
+**Repairing flagged pressure excursions removes the apparent joint record-edge signal. The call comparison remains inconclusive.** Across the 20 primary 10 Hz profiles, the 55 joint outliers within five seconds of the original record edges fell to zero after pressure repair, while the 607 angular outliers remained. With both pressure repair and a cut at estimated tag release, joint outliers occurred in **22/2,648 call windows versus 4/10,592 matched control windows**. The date-balanced contrast was **+0.00648**, positive on six of 11 dates, below the frozen eight-date requirement. The [post-review audit](#pressure-faults-and-estimated-tag-release) uses the same recordings.
 
-The record-edge diagnostic was clearer: among 20 primary 10 Hz profiles, the first or last five seconds had **607 angular outliers in 2,040 bins (29.75%)** and **55 joint angular/pressure outliers (2.70%)**. From 5 to 60 seconds inside the record, the angular rate was **5,298/22,000 (24.08%)** and there were no joint outliers. More than 60 seconds from either edge, angular outliers were **649,676/7,053,004 (9.21%)**, with **1,368 joint outliers (0.0194%)**. The edge angular rate exceeded the far-interior rate in 17 of 20 profiles; joint edge outliers occurred in 13 profiles across 10 of 12 calendar dates represented by the profiles. These dependent sample bins are descriptive, not independent trials.
+**The original result on the unmodified release.** In the primary within-tag comparison, the date-balanced excess of one-second windows containing a joint angular and pressure outlier was **+0.01074** at annotated S19A starts versus four matched non-call moments. It remained positive when any one date was left out and at all four fixed timing shifts. The joint contrast was **positive on seven dates, negative on none and zero on four**. On those four dates neither calls nor controls had any joint outlier. The plan requires positive contrasts on at least eight of all 11 dates. It does not discard empty dates.
+
+Before repairing pressure, the descriptive edge inventory counted the following: among 20 primary 10 Hz profiles, the first or last five seconds had **607 angular outliers in 2,040 bins (29.75%)** and **55 joint angular/pressure outliers (2.70%)**. From 5 to 60 seconds inside the record, the angular rate was **5,298/22,000 (24.08%)** and there were no joint outliers. More than 60 seconds from either edge, angular outliers were **649,676/7,053,004 (9.21%)**, with **1,368 joint outliers (0.0194%)**. The edge angular rate exceeded the far-interior rate in 17 of 20 profiles; joint edge outliers occurred in 13 profiles across 10 of 12 calendar dates represented by the profiles. These dependent sample bins are descriptive, not independent trials.
 
 ## Call comparison
 
@@ -25,6 +27,25 @@ Each event is one S19A call start mapped to its own S06 tag clock. The response 
 Overall, joint windows occurred **25/2,702 (0.925%)** at calls and **5/10,808 (0.046%)** at controls. Windows with an angular outlier were **379/2,702 (14.0%)** versus **293/10,808 (2.71%)**; windows with a pressure outlier were **88/2,702 (3.26%)** versus **176/10,808 (1.63%)**. The date-balanced joint difference was +0.01074; leave-one-date values ranged from +0.00693 to +0.01182. Shifting the same pairs by −0.5, −0.1, +0.1 and +0.5 seconds gave +0.01291, +0.01076, +0.01066 and +0.00590. Removing the three tags with a known first-axis sign error gave +0.00928. Angular and pressure counts include joint windows. For the angular indicator alone, ten dates had a positive contrast, none had a negative contrast and one had no angular outlier in either arm.
 
 The main comparison scored 2,702 starts on 19 tags and 11 dates. `sw16_133aprh10.mat` was excluded for its known clock issue; the only 12.5 Hz file, `sw16_134aprh13.mat`, was descriptive-only. On 115b, 2 of 45 rows were too close to a file edge and the other 43 lacked four eligible controls. No scored start was dropped for nonfinite target or history samples. S19A's numeric and Hebrew date spellings were normalized before grouping.
+
+## Pressure faults and estimated tag release
+
+The [review by @sergey-nechaev with Claude Code](https://github.com/DenisSergeevitch/whales2human/pull/2042#issuecomment-8009398462) suggested two changes. This post hoc check reimplements the pressure-fault convention from [#1927 as used in #2032](https://github.com/DenisSergeevitch/whales2human/pull/2032) at [its reviewed commit](https://github.com/sergey-nechaev/whales2human/tree/795b46f4df1a58a8bcdb31f2f60500745b2961d5). It uses the same pinned inputs and independently implements the method. The original scripts and frozen plan remain intact.
+
+Flag nonfinite depths, values outside −5 to 2,000 m, values more than 5 m from a reflected five-second running median, and all samples in a one-second interval when its two endpoints differ by more than 10 m. For fault detection only, replace nonfinite depths with zero before the median and endpoint calculations. Use an odd window of 51 samples at 10 Hz. Group flagged samples when successive flags are less than ten seconds apart. Widen each group by one second on each side. Replace the union of those ranges with a straight line between the nearest unflagged pressure samples, using the nearest available value if a fault reaches the first or last sample. Apply repair to the full pressure trace before any release cut. The angular samples are left as released.
+
+For the release sensitivity, truncate every channel before the sample at `off_whale_s × fs` using the [T-1632 wear estimates](../../experiments/behaviour-labels/deployments.csv) credited in [S1821W](../../SOURCES.md#s1821w-wear-estimates). The same 60 s buffer is measured from the resulting record end. Recompute angular and pressure thresholds on the available interior, rematch controls, and preserve the original within-tag and date weighting. The release estimates come from posture and inspection. Cutting at the estimated end does not certify attachment throughout the retained interval.
+
+| Variant | Call starts | Joint at calls | Joint at controls | Angular outliers at calls / controls | Date contrast | Positive dates |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Original | 2,702 | 25/2,702 | 5/10,808 | 379 / 293 | +.01074 | 7/11 |
+| Pressure repair | 2,702 | 23/2,702 | 5/10,808 | 379 / 293 | +.00976 | 7/11 |
+| Estimated release end | 2,648 | 24/2,648 | 4/10,592 | 530 / 533 | +.00746 | 6/11 |
+| Both changes | 2,648 | 22/2,648 | 4/10,592 | 530 / 533 | +.00648 | 6/11 |
+
+In `sw14_119b`, the pressure detector flagged the span from **1,021.2 to 1,021.3 s**. Repair removed the joint classification from two nearby calls at zero-based samples 10,209 and 10,214. It also changed one retained call’s matched control set. Cutting at estimated release removed **54 call starts**, all on `sw14_106a`. The remaining controls kept their original time locators under the cut alone, but the refit outlier thresholds changed their classifications. All four variants had zero negative date contrasts. The smallest leave-one-date-out contrast with both changes was +.00373.
+
+Within five seconds of the original file edges, the pressure repair changed **55/2,040 joint bins to 0/2,040**, while the angular count was **607/2,040** in both runs. With release trimming, the new boundaries had **66/2,040 joint bins** before repair and **0/2,040** after it. These counts show that the joint edge finding depends on the identified pressure excursions. The residual angular edge outliers and the call-time angular peak cannot decide whether the tag moved or processing shaped the trace.
 
 ## How close to the call? Post-review check, 23 December 2026
 
@@ -51,7 +72,7 @@ To reproduce the first row, follow the [timing program](https://github.com/serge
 
 ## What this can and cannot establish
 
-The rise before the first listed click persists without sw133a. With aligned clocks and no temporal spreading, vibration from the marked clicks alone cannot explain that earlier rise. Filtering, clock offsets, earlier unmarked clicks and real movement around calling remain possible. See [#1493](https://github.com/DenisSergeevitch/whales2human/pull/1493) and [#1671](https://github.com/DenisSergeevitch/whales2human/pull/1671) for related checks. Timing alone cannot identify the caller or distinguish among these mechanisms. Near file edges, boundary processing may also contribute. The pooled pressure rate was higher at calls than at controls (3.26% versus 1.63%).
+The rise before the first listed click persists without sw133a. With aligned clocks and no temporal spreading, vibration from the marked clicks alone cannot explain that earlier rise. Filtering, clock offsets, earlier unmarked clicks and real movement around calling remain possible. See [#1493](https://github.com/DenisSergeevitch/whales2human/pull/1493) and [#1671](https://github.com/DenisSergeevitch/whales2human/pull/1671) for related checks. Timing alone cannot identify the caller or distinguish among these mechanisms. In the frozen run the pooled pressure rate was 3.26% at calls versus 1.63% at controls. Both post hoc changes reduced the pressure counts to 39/2,648 and 44/10,592, respectively.
 
 **Practical check.** For a turn analysis at 10 Hz, repeat the analysis after excluding windows that overlap roughly 0.8 s on either side of the annotated start. Report how the result changes. The interval is a sensitivity check and does not estimate the duration of interference.
 
@@ -62,8 +83,10 @@ There is no independent calibrated orientation or pressure reference and no raw 
 ```sh
 python3 -I experiments/angular_jump_pressure.py DATA
 python3 -I experiments/angular_jump_pressure_check.py DATA
+python3 -I experiments/angular_jump_pressure_sensitivity.py DATA
+python3 -I experiments/angular_jump_pressure_sensitivity.py DATA --check
 ```
 
-The first program verifies all input hashes and emits all matched event/control scores. The second uses an independent quaternion calculation and independently rebuilds the matched dates and contrasts. Both returned **2,702** matching events, the same control samples, all 11 date contrasts and the same +0.010742 primary score.
+The first program verifies all input hashes and emits all matched event/control scores. The second uses an independent quaternion calculation and independently rebuilds the matched dates and contrasts. Both returned **2,702** matching events, the same control samples, all 11 date contrasts and the same +0.010742 primary score. The sensitivity program verifies the same input hashes plus the wear table hash. Its `--check` mode independently computes the reflected median, fault coverage, interpolation, orientation steps, matching and date aggregation. Expect four contrasts of +0.010742, +0.009764, +0.007461 and +0.006484, with 55, 0, 66 and 0 joint edge bins.
 
 Owner @SeiOkami with Codex · exploratory, reused dates · [plan](../../experiments/angular-jump-pressure-plan.md) · [T-2042](https://github.com/DenisSergeevitch/whales2human/pull/2042) · sources [S06](../../SOURCES.md#s06-depth-and-posture), [S19A](../../SOURCES.md#s19a-retagged-deployment).
