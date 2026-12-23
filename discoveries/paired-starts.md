@@ -43,6 +43,16 @@ Within 250 ms, **3 of 4** pairs both changed to split fives. Farther apart, **0 
 
 The close exception was rows 1796/1797. Widen the boundary to 300 ms and the result becomes **3 of 8**. An unchanged pair starts just 250.6 ms apart. This is an exploratory association after hearing both starts. It does not predict whether the other whale will enter. A [robustness quantification](paired-starts-robustness.md) (T-221, [PR #221](https://github.com/DenisSergeevitch/whales2human/pull/221)) finds the largest joint lag is 235.8 ms. The exact 3/4 vs 0/15 split holds at 240 ms and 250 ms. Wider cutoffs keep all three joint events near and dilute the near fraction. The association rests on two dates and three events (dropping 2015-03-26 leaves 1/1), and five pair-pairs share a call.
 
+[A retagged history audit](../experiments/w03-history-audit/README.md) retained
+both March 26 changes and margins despite different prior boundaries.
+S19A rows 1753, 1882 and 1883 contain 15, 11 and 10 clicks, with internal
+pauses of about 0.5–0.7 s. Neither pair follows two five-click calls there.
+The gate tests the first four gaps, so it samples earlier clicks in these
+histories than in S01. Passing both gates does not confirm the same prior
+rhythm twice. In the
+tagged sample, both native tables give 2/3 near versus 0/10 farther, with one
+farther non-joint pair replaced by another. The tables share recordings.
+
 ## What does the second start add at 250 ms?
 
 A pause in the earlier voice alone correctly classifies **18 of the 19 selected pairs**.
