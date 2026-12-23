@@ -7,6 +7,7 @@ import sys
 from collections import Counter, defaultdict
 from fractions import Fraction as Q
 from itertools import combinations, product
+from math import isclose
 from pathlib import Path
 from statistics import mean
 
@@ -26,7 +27,9 @@ def q(value):
 
 
 def read(path):
-    assert hashlib.file_digest(path.open("rb"), "sha256").hexdigest() == (
+    with path.open("rb") as handle:
+        digest = hashlib.file_digest(handle, "sha256").hexdigest()
+    assert digest == (
         "17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856"
     )
     data = {}
@@ -195,12 +198,16 @@ def verify_pairs(got, support, opportunities, stricter):
     assert ordered == got["details"] and counts == got["categories"]
     assert early == got["paired_early"] and discordant == got["discordant"]
     assert sum(map(len, means.values())) == got["focal_pairs"]
-    assert {day: (len(values), mean(values)) for day, values in means.items()} == {
-        day: (item["n"], item["effect"]) for day, item in got["daily"].items()
-    }
+    assert means.keys() == got["daily"].keys()
+    for day, values in means.items():
+        assert len(values) == got["daily"][day]["n"]
+        assert isclose(mean(values), got["daily"][day]["effect"], abs_tol=1e-12)
     limits = [mean(mean(pair[i] for pair in values) for values in bounds.values())
               for i in (0, 1)] if pairs else None
-    assert limits == got["all_pair_bounds"]
+    if limits is None:
+        assert got["all_pair_bounds"] is None
+    else:
+        assert all(isclose(a, b, abs_tol=1e-12) for a, b in zip(limits, got["all_pair_bounds"]))
     return {"matched": len(pairs), "focal_pairs": got["focal_pairs"], "categories": counts}
 
 
@@ -215,6 +222,9 @@ def main(path):
         results[value[0]][value[4]] += 1
     assert dict(results) == original["risk_outcomes"]
     assert len(opportunities) == original["prefix_checks"]
+    details = [{"cue": row[6], "pattern": row[0], "day": DAY[row[1][0]],
+                "successor": [row[4], row[5]]} for row in opportunities.values()]
+    assert details == original["risk_details"]
     primary = verify_pairs(original["primary"], original["match_support"], opportunities, False)
     sensitivity = verify_pairs(original["sensitivity"], original["sensitivity_support"], opportunities, True)
     print(json.dumps({"verified": True, "selection": original["selection"],

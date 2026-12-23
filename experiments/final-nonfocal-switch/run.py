@@ -316,14 +316,23 @@ def main(path):
     primary_score, tighter_score = summarize(primary, results), summarize(tighter, results)
     full_outcomes = defaultdict(Counter)
     dated_outcomes = defaultdict(Counter)
+    risk_details = []
+    exact_support = [defaultdict(set) for _ in (1, 2, 4, 5)]
     for cue in opportunities:
         label = "ABA" if cue.switch else "BAA"
         full_outcomes[label][results[cue.line][0]] += 1
         dated_outcomes[DATES[cue.key[0]]][label] += 1
+        risk_details.append({"cue": cue.cue, "pattern": label, "day": DATES[cue.key[0]],
+                             "successor": results[cue.line][:2]})
+        for groups, size in zip(exact_support, (1, 2, 4, 5)):
+            groups[cue.key[:size]].add(label)
     return {"rows": row_counts,
             "selection": {label: {state: count for (cue, state), count in stats.items() if cue == label}
                           for label in ("ABA", "BAA")},
-            "risk_outcomes": full_outcomes, "risk_dates": dated_outcomes, "prefix_checks": invariance,
+            "risk_outcomes": full_outcomes, "risk_dates": dated_outcomes, "risk_details": risk_details,
+            "prefix_checks": invariance, "mixed_support": {
+                name: sum(len(states) == 2 for states in groups.values())
+                for name, groups in zip(("tag", "tag_rec", "roles", "missingness"), exact_support)},
             "match_support": support, "sensitivity_support": sensitivity_support,
             "primary": primary_score, "sensitivity": tighter_score,
             "verdict": verdict(primary_score, tighter_score)}
