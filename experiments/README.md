@@ -44534,3 +44534,34 @@ python $E/replay_1546.py "$D/S06"   # numpy and scipy, 13 files of S06, SHA-256 
 
 About five minutes for each line of the loop. Expect 52.3%, 30.4% and 4.9% for the same minutes.
 
+## A deep coda and the time left at depth
+
+[Failed theory](../theories/failed/caller-deep-stay.md) · [plan](caller-deep-stay-plan.md) · @aklto.
+
+At every wearer coda deeper than 100 m, does one property of the coda
+add to a movement rival for the log time until the wearer next reaches
+10 m? The property is picked on the development dates from fast
+opening, ln duration and click count.
+
+The study uses [S19A](../SOURCES.md#s19a-retagged-deployment) and
+[S06](../SOURCES.md#s06-depth-and-posture), with the depth, window and
+exclusion rules of `caller_dive.py` (#1937). The recount is written
+separately and imports neither scorer. It needs NumPy, SciPy and pandas.
+
+```sh
+D=~/whales-data   # holds S01/retag.csv and S06/*.mat
+python3 -I experiments/caller_deep_stay.py "$D/S01/retag.csv" "$D/S06" experiments/w02-later.sha256 --dev
+python3 -I experiments/caller_deep_stay.py "$D/S01/retag.csv" "$D/S06" experiments/w02-later.sha256 --held
+python3 -I experiments/caller_deep_stay.py "$D/S01/retag.csv" "$D/S06" experiments/w02-later.sha256 --held --corrected-clock   # post hoc
+python3 -I experiments/caller_deep_stay_recount.py "$D/S01/retag.csv" "$D/S06" experiments/w02-later.sha256
+```
+
+Each run takes about a minute. Expected results:
+
+- The chosen cue is `log_dur`, with a development mean of +0.01171.
+- Held out: 128 codas in 18 excursions. Squared error is 0.03430 for
+  the rival and 0.04832 with the cue, gain −0.01402, interval −0.04440
+  to +0.00804, 2 of 5 dates positive. The verdict is `FAILED`.
+- With `--corrected-clock`: 210 development codas, gain −0.01210,
+  interval −0.03971 to +0.00808.
+

@@ -114,6 +114,14 @@ def main():
     mode = [a for a in sys.argv[1:] if a.startswith("--")]
     known = cd.known_hashes(args[2] if len(args) > 2 else None)
     rows, meta = cd.load_rows(args[0])
+    if "--corrected-clock" in mode:
+        # Post hoc (added after the held-out result): same-date offsets from shared
+        # clicks (T-1229), copied from caller_dive_review.py SHARED, replace TagOnTime
+        # for the double-credit rule and the clusters.
+        for tag, (ref, off) in {"sw078b": ("sw078a", 1224.22), "sw078c": ("sw078a", 2466.84),
+                                "sw090b": ("sw090a", 1449.72)}.items():
+            meta[tag] = [meta[tag][0], meta[ref][1] + off]
+        print("post hoc: corrected same-date clock for 078a/b/c and 090a/b")
     tags = cd.DEV_TAGS + cd.HELD_TAGS
     excluded = cd.cross_duplicates(rows, meta, tags)
     log = defaultdict(int)
