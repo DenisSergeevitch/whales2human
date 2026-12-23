@@ -170,7 +170,7 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 in [#1493](https://github.com/DenisSergeevitch/whales2human/pull/1493). No discovery changed and the progress bar is unchanged. [A silent listener after a silence is broken](theories/current/woken.md) gave no decision on 34 starts.*
 
-*Reviewed 2026-12-23 in [#2009](https://github.com/DenisSergeevitch/whales2human/pull/2009). No discovery changed. [The 1+1+3 rate below the surface](theories/current/depth-rate-effort.md) remains inconclusive about true production: the listed rate ratio is 15.96, but the encounter-level interval crosses zero and the #1992 depth-listing sensitivity envelope includes 1. @SeiOkami.*
+*Reviewed 2026-12-23 and corrected 2026-12-24 in [#2009](https://github.com/DenisSergeevitch/whales2human/pull/2009) by @SeiOkami. No discovery changed. [Listed 1+1+3 rates](theories/current/depth-rate-effort.md) rise by a factor of 15.96 below the surface and all focal codas by 18.43. The original equal-date point estimate is +25.84/h and the planned encounter interval includes zero. The merged #1653 and proposed #1992 listing sensitivities both include a rate ratio of 1.*
 
 *Reviewed 2026-12-23 in [#1821](https://github.com/DenisSergeevitch/whales2human/pull/1821). No discovery changed. [Pressure before a marked reply](theories/current/before-answer.md) gave 11 crossings against 13 controls on five reused dates. No listener check passed.*
 

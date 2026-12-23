@@ -43699,7 +43699,7 @@ python -I experiments/s46_depth_rate.py --s19a "$DATA/retag.csv" --s06-dir "$DAT
 python -I experiments/s46_depth_rate_check.py --s19a "$DATA/retag.csv" --s06-dir "$DATA/S06"
 ```
 
-Expected: 21 tag-dates / 13 dates / 10 encounters; `52/121277 s` at 0–2 m and `713/104162 s` at 2–200 m; pooled listed rate ratio `15.9645`; equal-encounter difference `+30.7491 codas/hour`, 95% interval `[-8.2399, +69.7381]`. Listing sensitivity is inconclusive because the #1992 surface exchange-share lower bound is zero and exchange shares are not per-coda detection probabilities.
+Expect 21 tag-dates / 13 dates / 10 encounters. The target counts are `52/121277 s` at 0–2 m and `713/104162 s` at 2–200 m, pooled ratio 15.9645. For all focal codas the same exposure gives `76` versus `1203`, ratio 18.429823. The first plan's equal-date difference is +25.843373 codas/hour. The equal-encounter mean is +30.749112 and the planned interval across encounter means is [−8.239900, +69.738123]. Both programs print all 13 date contrasts and verify that the end trim removes 2,640 s and nine 1+1+3 codas. In the 200–400 m band there are 39 target and 95 total focal codas in 45,072 s. The replay uses the original 090b deployment bound and omits the additional planned last-deep-dive cutoff. Listing-share envelopes are 0–14.46 for merged #1653 and 0–15.06 for proposed #1992.
 
 ## Last minute
 

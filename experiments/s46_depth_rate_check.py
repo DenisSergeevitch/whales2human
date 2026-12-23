@@ -58,7 +58,7 @@ def main() -> None:
     mats_by_tag = {tag_key(p.name.split("prh", 1)[0]): p for p in mats}
 
     opportunities = set()
-    target = defaultdict(list)
+    focal_calls = defaultdict(list)
     seen = set()
     with args.s19a.open(encoding="utf-8-sig", newline="") as f:
         for r in csv.DictReader(f):
@@ -71,8 +71,6 @@ def main() -> None:
             day = day_key(raw_day)
             key = (tag, day)
             opportunities.add(key)
-            if r["decision_tree_coda_type"].strip() != "1+1+3":
-                continue
             if r["overlap_pair"].strip() in {"1", "1.0", "True", "TRUE"}:
                 continue
             try:
@@ -81,10 +79,11 @@ def main() -> None:
                 continue
             signature = (tag, day, onset, r["nClicks"], tuple(r[f"ICI{i}"] for i in range(1, 41)))
             if signature not in seen:
-                target[key].append(onset)
+                focal_calls[key].append((onset, r["decision_tree_coda_type"].strip() == "1+1+3"))
                 seen.add(signature)
 
     per_tag_date = []
+    trim_seconds = trim_target = trim_all = 0
     for tag, day in sorted(opportunities):
         if tag.endswith("115a") or tag not in mats_by_tag or tag not in deployments:
             continue
@@ -106,6 +105,7 @@ def main() -> None:
             if len(finite) >= math.ceil(.8 * samples_per_second):
                 depths[sec] = float(np.median(finite))
         usable = [on <= sec < off and depths[sec] is not None for sec in range(n_seconds)]
+        initially_usable = usable.copy()
         run_start = None
         for sec in range(n_seconds + 1):
             state = sec < n_seconds and usable[sec]
@@ -119,23 +119,42 @@ def main() -> None:
                     usable[edge] = False
                 run_start = None
 
-        shallow_seconds = sum(usable[i] and depths[i] < 2 for i in range(n_seconds))
-        sub_seconds = sum(usable[i] and 2 <= depths[i] < 200 for i in range(n_seconds))
-        if shallow_seconds < 60 or sub_seconds < 60:
-            continue
-        n_shallow = n_sub = 0
-        for onset in target.get((tag, day), []):
-            sec = math.floor(onset)
-            if not (0 <= sec < n_seconds and usable[sec]):
+        trimmed = {sec for sec in range(n_seconds) if initially_usable[sec] and not usable[sec]}
+        trim_seconds += len(trimmed)
+        counts, all_counts, seconds = [0]*3, [0]*3, [0]*3
+        bands = {}
+        for sec, is_usable in enumerate(usable):
+            if not is_usable:
                 continue
-            if depths[sec] < 2:
-                n_shallow += 1
-            elif depths[sec] < 200:
-                n_sub += 1
-        per_tag_date.append((tag, day, shallow_seconds, sub_seconds, n_shallow, n_sub))
+            depth = depths[sec]
+            if depth < 2:
+                band = 0
+            elif depth < 200:
+                band = 1
+            elif depth < 400:
+                band = 2
+            else:
+                continue
+            bands[sec] = band
+            seconds[band] += 1
+        for onset, is_target in focal_calls.get((tag, day), []):
+            if not math.isfinite(onset):
+                continue
+            sec = math.floor(onset)
+            if sec in trimmed:
+                trim_all += 1
+                trim_target += is_target
+            if sec in bands:
+                band = bands[sec]
+                all_counts[band] += 1
+                counts[band] += is_target
+        if min(seconds[:2]) < 60:
+            continue
+        per_tag_date.append((tag, day, *seconds[:2], *counts[:2],
+                             seconds[2], counts[2], *all_counts))
 
     by_date = defaultdict(list)
-    for tag, day, ns, nd, a, b in per_tag_date:
+    for tag, day, ns, nd, a, b, *_ in per_tag_date:
         by_date[day].append((3600 * a / ns, 3600 * b / nd, ns, nd, a, b))
     date_rows = []
     for day, rows in sorted(by_date.items()):
@@ -158,6 +177,15 @@ def main() -> None:
     rr = (n_sub / s_sub) / (n_shallow / s_shallow) if n_shallow else math.inf
     print(f"independent tag_dates={len(per_tag_date)} dates={len(date_rows)} encounters={len(encounters)}")
     print(f"shallow={n_shallow}/{s_shallow}s submerged={n_sub}/{s_sub}s pooled_RR={rr:.6f}")
+    print(f"equal_date_delta_per_h {np.mean([ds - ss for _, ss, ds in date_rows]):.6f}")
+    print(f"trim_seconds={trim_seconds} trim_target_calls={trim_target} trim_all_focal_calls={trim_all}")
+    all_shallow, all_sub, all_deep = (sum(x[i] for x in per_tag_date) for i in (8, 9, 10))
+    all_ratio = (all_sub / s_sub) / (all_shallow / s_shallow)
+    print(f"all_focal_shallow={all_shallow}/{s_shallow}s all_focal_submerged={all_sub}/{s_sub}s "
+          f"all_focal_RR={all_ratio:.6f}")
+    deep_s, deep_n = (sum(x[i] for x in per_tag_date) for i in (6, 7))
+    print(f"descriptive_200_400m_target={deep_n}/{deep_s}s all_focal={all_deep}/{deep_s}s")
+    print(f"listing_upper_1653={rr * .48 / .53:.6f} listing_upper_1992_proposed={rr * .50 / .53:.6f}")
     print(f"equal_encounter_delta_per_hour={mean:.6f} CI95=[{mean-half:.6f},{mean+half:.6f}]")
     print(f"tag_dates_submerged_higher={sum(x[5]/x[3]>x[4]/x[2] for x in per_tag_date)}/{len(per_tag_date)} dates_submerged_higher={sum(x[2]>x[1] for x in date_rows)}/{len(date_rows)}")
     loo = []
@@ -167,6 +195,9 @@ def main() -> None:
         h = float(student_t.ppf(.975, len(rest) - 1) * np.std(rest, ddof=1) / math.sqrt(len(rest)))
         loo.append(f"{m:.3f}[{m-h:.3f},{m+h:.3f}]")
     print("leave_one_encounter_mean_CI=" + ";".join(loo))
+    print("date,diff_per_h,shallow_per_h,submerged_per_h,tags")
+    for day, sh, su in date_rows:
+        print(f"{day.isoformat()},{su-sh:.6g},{sh:.6g},{su:.6g},{len(by_date[day.isoformat()])}")
 
 
 if __name__ == "__main__":

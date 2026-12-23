@@ -93,15 +93,14 @@ def read_calls(path: Path) -> dict[str, dict[str, dict[str, int]]]:
             if not tag or not day:
                 continue
             bucket = out[tag][day]
-            if r.get("decision_tree_coda_type", "").strip() != "1+1+3":
-                continue
+            target = r.get("decision_tree_coda_type", "").strip() == "1+1+3"
             try:
                 sec = float(r["TsTo"])
             except (ValueError, KeyError):
-                out[tag][day]["excluded"] += 1
+                bucket["excluded"] += int(target)
                 continue
             if r.get("overlap_pair", "").strip() in ("1", "1.0", "True", "TRUE"):
-                out[tag][day]["excluded"] += 1
+                bucket["excluded"] += int(target)
                 continue
             clicks = r.get("nClicks", "")
             intervals = tuple(r.get(f"ICI{i}", "") for i in range(1, 41))
@@ -109,8 +108,7 @@ def read_calls(path: Path) -> dict[str, dict[str, dict[str, int]]]:
             if key in seen:
                 continue
             seen.add(key)
-            out[tag][day]["_events"] = out[tag][day].get("_events", 0) + 1
-            out[tag][day]["_times"] = out[tag][day].get("_times", []) + [sec]
+            bucket.setdefault("_calls", []).append((sec, target))
     return out
 
 
@@ -120,6 +118,7 @@ def score(s19a: Path, s06_dir: Path, details: bool = True) -> list[dict]:
     load_pins(s06_dir)
     deps, calls = load_deployments(), read_calls(s19a)
     rows = []
+    trim_seconds = trim_target = trim_all = 0
     for tag, days in calls.items():
         mat = file_for(tag, s06_dir)
         if mat is None or tag not in deps or tag.endswith("115a"):
@@ -139,33 +138,48 @@ def score(s19a: Path, s06_dir: Path, details: bool = True) -> list[dict]:
         eligible = np.zeros(nsec, dtype=bool)
         eligible[lo:hi] = True
         eligible &= np.isfinite(sec_depth)
+        before_trim = eligible.copy()
         edges = np.diff(np.r_[False, eligible, False].astype(np.int8))
         for start, stop in zip(np.flatnonzero(edges == 1), np.flatnonzero(edges == -1)):
             eligible[start:min(stop, start + 60)] = False
             eligible[max(start, stop - 60):stop] = False
+        trimmed = before_trim & ~eligible
+        trim_seconds += int(trimmed.sum())
         shallow = eligible & (sec_depth < 2.0)
         sub = eligible & (sec_depth >= 2.0) & (sec_depth < 200.0)
+        deeper = eligible & (sec_depth >= 200.0) & (sec_depth < 400.0)
+        ss, ds, deeper_s = map(lambda mask: int(mask.sum()), (shallow, sub, deeper))
         for day, c in days.items():
-            times = c.get("_times", [])
-            evs = {"shallow": 0, "submerged": 0, "excluded": c.get("excluded", 0)}
-            for t in times:
-                ix = int(math.floor(t))
-                if ix < 0 or ix >= nsec or not eligible[ix]:
-                    evs["excluded"] += 1
-                elif shallow[ix]:
-                    evs["shallow"] += 1
-                elif sub[ix]:
-                    evs["submerged"] += 1
+            evs = {"shallow": 0, "submerged": 0, "deeper": 0, "excluded": c["excluded"]}
+            all_evs = dict.fromkeys(("shallow", "submerged", "deeper"), 0)
+            for t, target in c.get("_calls", []):
+                if not math.isfinite(t):
+                    evs["excluded"] += int(target)
+                    continue
+                ix = math.floor(t)
+                if 0 <= ix < nsec and trimmed[ix]:
+                    trim_all += 1
+                    trim_target += int(target)
+                if 0 <= ix < nsec and shallow[ix]:
+                    band = "shallow"
+                elif 0 <= ix < nsec and sub[ix]:
+                    band = "submerged"
+                elif 0 <= ix < nsec and deeper[ix]:
+                    band = "deeper"
                 else:
-                    evs["excluded"] += 1
-            ss, ds = int(shallow.sum()), int(sub.sum())
+                    evs["excluded"] += int(target)
+                    continue
+                evs[band] += int(target)
+                all_evs[band] += 1
             if ss < 60 or ds < 60:
                 continue
-            rows.append({"tag": tag, "date": day, "shallow_s": ss, "submerged_s": ds,
-                         "shallow_n": evs["shallow"], "submerged_n": evs["submerged"],
-                         "excluded_n": evs["excluded"],
+            rows.append({"tag": tag, "date": day, "shallow_s": ss, "submerged_s": ds, "deeper_s": deeper_s,
+                         "shallow_n": evs["shallow"], "submerged_n": evs["submerged"], "deeper_n": evs["deeper"],
+                         "excluded_n": evs["excluded"] + evs["deeper"], "all_shallow_n": all_evs["shallow"],
+                         "all_submerged_n": all_evs["submerged"], "all_deeper_n": all_evs["deeper"],
                          "shallow_hr": evs["shallow"] * 3600 / ss,
                          "submerged_hr": evs["submerged"] * 3600 / ds})
+    print(f"trim_seconds={trim_seconds} trim_target_calls={trim_target} trim_all_focal_calls={trim_all}")
     return rows
 
 
@@ -190,6 +204,7 @@ def main() -> None:
         shallow = sum(x["shallow_hr"] for x in rs) / len(rs)
         submerged = sum(x["submerged_hr"] for x in rs) / len(rs)
         date_rows.append((date.fromisoformat(d), shallow, submerged, submerged - shallow))
+    print(f"equal_date_delta_per_h {np.mean([row[3] for row in date_rows]):.6f}")
     encounters, cur = [], []
     for item in date_rows:
         if cur and (item[0] - cur[-1][0]).days > 3:
@@ -211,6 +226,13 @@ def main() -> None:
     sub_s = sum(r["submerged_s"] for r in rows)
     rr = (sub_n / sub_s) / (shallow_n / shallow_s) if shallow_n else float("inf")
     print(f"pooled_rate_ratio {rr:.6g} pooled_shallow {shallow_n}/{shallow_s}s pooled_submerged {sub_n}/{sub_s}s")
+    all_shallow, all_sub = (sum(r[k] for r in rows) for k in ("all_shallow_n", "all_submerged_n"))
+    all_ratio = (all_sub / sub_s) / (all_shallow / shallow_s)
+    print(f"all_focal_shallow={all_shallow}/{shallow_s}s all_focal_submerged={all_sub}/{sub_s}s "
+          f"all_focal_RR={all_ratio:.6f}")
+    deep_s, deep_n, all_deep = (sum(r[k] for r in rows) for k in ("deeper_s", "deeper_n", "all_deeper_n"))
+    print(f"descriptive_200_400m_target={deep_n}/{deep_s}s all_focal={all_deep}/{deep_s}s")
+    print(f"listing_upper_1653={rr * .48 / .53:.6f} listing_upper_1992_proposed={rr * .50 / .53:.6f}")
     print("date,diff_per_h,shallow_per_h,submerged_per_h,tags")
     for d, sh, su, de in date_rows:
         print(f"{d.isoformat()},{de:.6g},{sh:.6g},{su:.6g},{len(by_date[d.isoformat()])}")
