@@ -37,6 +37,14 @@ across the Caribbean. The matched birth comparison becomes 69/73 vs
 
 At the same click number, take up to three similar calls from the same date and collection. Their elapsed time must be within 100 ms and starting pace within 10 ms. They must not yet have crossed 100 ms from click nine onward. Rank them by the difference in elapsed time plus four times the pace difference. Use their fraction ending within two clicks as the expectation for each matched forecast.
 
+Three details of the [program](../experiments/closing.py), spelled out later:
+
+- **A peer passes steps 1 to 3 itself,** including the median from 30 through 60 ms. Without that the Pacific row below would read 137/144 against 117.17.
+- **The gap that ends at the forecast click counts.** A peer whose own gap there is already 100 ms does not qualify. If it did, the Pacific row would read 208/218 against 197.5.
+- **A Dominica or May call seen on two tags of one date counts once.** The first view in file order stays. Views match if they have the same number of clicks and every gap agrees within 2 ms.
+
+Both Pacific figures come from a [rebuild from the text](../experiments/from-words/README.md).
+
 | Matched subset | Ended within two | Expected from peers |
 | --- | ---: | ---: |
 | Dominica development | 52 / 54 | 32.67 |

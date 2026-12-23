@@ -306,6 +306,34 @@ def audit_s01(path: Path) -> dict:
     }
 
 
+SLASH_DMY_RE = re.compile(r"^(\d{1,2})/(\d{1,2})/(\d{4})$")
+DASH_DMY_RE = re.compile(r"^(\d{1,2})-(\d{1,2})-(\d{4})$")
+
+
+def classify_s01_codas_date(val: str) -> tuple[str | None, bool]:
+    """Return (format_label, is_valid_calendar_date) for S01 DominicaCodas Date strings."""
+    s = val.strip()
+    if not s:
+        return None, False
+    if ISO_DATE_RE.match(s):
+        return "yyyy-mm-dd", is_valid_iso_date(s)
+    m = SLASH_DMY_RE.match(s)
+    if m:
+        try:
+            datetime.date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+            return "dd/mm/yyyy", True
+        except ValueError:
+            return "dd/mm/yyyy", False
+    m = DASH_DMY_RE.match(s)
+    if m:
+        try:
+            datetime.date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+            return "dd-mm-yyyy", True
+        except ValueError:
+            return "dd-mm-yyyy", False
+    return "other", False
+
+
 def audit_s01_codas(path: Path) -> dict:
     """Audit S01 DominicaCodas.csv (codaNUM2018, Date, nClicks, ICI1.., CodaType)."""
     with path.open(newline="", encoding="utf-8-sig") as f:
@@ -318,14 +346,23 @@ def audit_s01_codas(path: Path) -> dict:
 
         total = 0
         missing_date = 0
+        bad_date = 0
+        date_formats: dict[str, int] = defaultdict(int)
         noise_suffix = 0
         unclassified_type = 0
         bad_ici = 0
 
         for r in reader:
             total += 1
-            if not (r.get("Date") or "").strip():
+            raw_date = (r.get("Date") or "").strip()
+            if not raw_date:
                 missing_date += 1
+            else:
+                fmt, ok = classify_s01_codas_date(raw_date)
+                if ok and fmt is not None:
+                    date_formats[fmt] += 1
+                else:
+                    bad_date += 1
             ct = (r.get("CodaType") or "").strip().lower()
             if ct.endswith("-noise"):
                 noise_suffix += 1
@@ -342,6 +379,9 @@ def audit_s01_codas(path: Path) -> dict:
         "corpus": "s01-codas",
         "rows": total,
         "missing_date_rows": missing_date,
+        "bad_date_rows": bad_date,
+        "date_formats": dict(sorted(date_formats.items())),
+        "mixed_date_formats": len(date_formats) > 1,
         "noise_suffix_rows": noise_suffix,
         "unclassified_type_rows": unclassified_type,
         "bad_or_short_ici_rows": bad_ici,
