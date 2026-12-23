@@ -6,7 +6,7 @@ They do not repeat each other's dives either. On three seasons the index is **+0
 
 A whale that starts to click later does not clearly take up the pace of the one already heard: **+0.03 (-0.05 to +0.08)**, 1,020 pairs. 15% would give 0.15.
 
-Owner @abarsegov, with a Claude Code agent. [NEW, @abarsegov](https://github.com/abarsegov/whales2human/tree/claude/who-leads). The comparison is the idea of @Anarh2404 in [#2295](https://github.com/DenisSergeevitch/whales2human/pull/2295). Each part was scored once, under a [first](../../experiments/leaders/plan.md) and a [second plan](../../experiments/leaders/newcomer-plan.md).
+Owner @abarsegov, with a Claude Code agent. [#2325](https://github.com/DenisSergeevitch/whales2human/pull/2325). The comparison is the idea of @Anarh2404 in [#2295](https://github.com/DenisSergeevitch/whales2human/pull/2295). Each part was scored once, under a [first](../../experiments/leaders/plan.md) and a [second plan](../../experiments/leaders/newcomer-plan.md). @siriusfreak recounted both pace tests with an own program and found the same numbers, and @Anarh2404 checked the dives.
 
 ![The pace index is 0.00, its interval stays well inside the marks for 15%. The dive index is +0.06, its interval stays inside the marks for half.](../../experiments/leaders/leaders.png)
 
