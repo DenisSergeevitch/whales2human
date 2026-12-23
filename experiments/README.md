@@ -14,6 +14,39 @@ See the [skipped turn replay](../theories/current/skipped-turn.md#coverage-and-r
 See the [joint acceleration replay](../theories/current/conductor.md#coverage-and-replay) for S01 trio forecasts.
 
 See the [full-turn replay](../theories/current/tempo-loop.md#coverage-and-replay) for S01 acceleration sequences.
+## T-2334 · Episode-opener leadership vs shared setting
+
+[T-2334 failed prediction](../theories/failed/episode-opener.md) ·
+[Frozen plan (`d4c438a`)](episode-opener/plan.md) ·
+[Primary script](episode-opener/run.py) ·
+[Independent recount](episode-opener/check.py).
+Save the pinned [S01](../SOURCES.md#s01-dominica-dialogues) dialogue CSV and
+[S19A](../SOURCES.md#s19a-retagged-deployment) retagged CSV (plus optionally the
+27 [S04](../SOURCES.md#s04-may-recordings) `.xls` files pinned in
+[s04.sha256](episode-opener/s04.sha256)) outside the checkout. Standard library
+only for S01 and S19A (`xlrd` only when `--s04` is passed). Both scripts verify
+SHA-256 checksums before reading.
+
+```sh
+python3 -I experiments/episode-opener/run.py \
+  --s01 "$D/S01/sperm-whale-dialogues.csv" \
+  --s19a "$D/S19A/retag.csv" \
+  --s04 "$D/S04" --calibrate --details
+python3 -I experiments/episode-opener/check.py \
+  --s01 "$D/S01/sperm-whale-dialogues.csv" \
+  --s19a "$D/S19A/retag.csv"
+```
+
+Expect `3,472` surviving S01 calls (`205` episodes, `13` dates), Test 1 switch
+`−0.0730 [−0.2826, +0.1040]` (`p = 0.5703`, `41` ep, `9` d), Test 2a first-last
+`−0.0330 [−0.1076, +0.0396]` (`p = 0.4346`, `112` ep, `13` d), Test 2b
+forward-backward mirror `−0.0368 [−0.1284, +0.0456]` (`p = 0.4453`, `104` ep,
+`13` d); and `3,571` surviving S19A calls (`219` episodes, `14` dates), Test 1
+`−0.1749` (`p = 0.1484`, `44` ep, `10` d), Test 2a `−0.0617` (`p = 0.1460`,
+`122` ep, `14` d), Test 2b `−0.0732` (`p = 0.1758`, `113` ep, `14` d). The
+independent recount (`check.py`) matches all primary counts, equal-date means,
+exact `p_flip` values, and LODO bounds to `6` decimal places.
+
 ## Mirror-rhythm reply
 
 [T-1775 failed prediction](../theories/failed/mirror-rhythm.md) ·
