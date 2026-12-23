@@ -1,0 +1,5 @@
+recount scored 2 restricted 0
+recount 2014-04-29 sw119b sw119a 3845.879 +0.500 +0.049
+recount 2015-03-31 sw090b sw090a 5838.698 +0.500 +0.500
+recount R_L +0.500  R_C +0.275  R_quiet +nan
+recount p_L 9.999000099990002e-05

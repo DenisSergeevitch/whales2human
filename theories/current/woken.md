@@ -60,7 +60,7 @@ We froze [a second plan](../../experiments/before-speaking/plan.md) in [2b768f3]
 ## What to test next
 
 1. The sound of one tag in the seconds before a call, to see whether unlisted clicks fill them.
-2. A tag on the caller too, to see whether both whales start to move together.
+2. A tag on the caller too, to see whether both whales start to move together. [T-2440](paired-effort.md) ran that paired test on four reused dates and found too few starts to decide.
 
 ## Limits
 

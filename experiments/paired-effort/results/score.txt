@@ -1,0 +1,22 @@
+exclusions cues 483 disputed 102 companion_silence 358 listener_silence 4 listener_call 5 cover 2 under 6 effort 0 quiet 4 held 0
+scored starts 2  dates 2
+start 2014-04-29 L sw119b C sw119a tC 3845.879 rL +0.500 rC +0.049 dL -0.39 dC -1.70
+start 2015-03-31 L sw090b C sw090a tC 5838.698 rL +0.500 rC +0.500 dL +11.83 dC +11.15
+R_L +0.500 p 0.0001  R_C +0.275  restricted 0  R_quiet +nan p nan
+date 2014-04-29 n 1 R_L +0.500 restricted 0 R_quiet +nan
+date 2015-03-31 n 1 R_L +0.500 restricted 0 R_quiet +nan
+before-window n 2 R -0.376
+own-coda starts 5 R_L +0.282 R_C +0.421
+future-cue starts 3 R_L +0.237 restricted 0 R_quiet +nan
+depth L mean +5.72  C mean +4.73
+shifts 100/999
+shifts 200/999
+shifts 300/999
+shifts 400/999
+shifts 500/999
+shifts 600/999
+shifts 700/999
+shifts 800/999
+shifts 900/999
+p_shift nan
+verdict inconclusive
