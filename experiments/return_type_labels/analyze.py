@@ -40,14 +40,18 @@ def read(path):
     return runs,bad,h
 
 def summarize(runs):
-    obs=defaultdict(lambda:[0,0]); date=defaultdict(lambda:[0,0])
+    obs=defaultdict(lambda:[0,0]); date=defaultdict(lambda:[0,0]); disagreements=defaultdict(lambda:[0,0])
     for key,run in runs:
         for i in range(len(run)-2):
             tri=run[i:i+3]; st='unanimous' if all(r[2]==r[3] for r in tri) else 'discordant'
+            results=[]
             for j in (2,3):
                 z=[r[j] for r in tri]; k=(j,st);obs[k][0]+=1;date[(key[1],j,st)][0]+=1
-                if z[0]==z[2] and z[0]!=z[1]:obs[k][1]+=1;date[(key[1],j,st)][1]+=1
-    return obs,date
+                ret=z[0]==z[2] and z[0]!=z[1]; results.append(ret)
+                if ret:obs[k][1]+=1;date[(key[1],j,st)][1]+=1
+            disagreements[st][0]+=1
+            if results[0]!=results[1]:disagreements[st][1]+=1
+    return obs,date,disagreements
 
 def permute(runs,rng):
     glob=defaultdict(lambda:[0,0]); dates=defaultdict(lambda:[0,0])
@@ -64,7 +68,7 @@ def quant(v,p):
     v=sorted(v); x=(len(v)-1)*p; lo=int(x); hi=min(lo+1,len(v)-1); return v[lo]+(v[hi]-v[lo])*(x-lo)
 
 def main(path):
-    runs,bad,h=read(path);obs,dates=summarize(runs);rng=random.Random(SEED)
+    runs,bad,h=read(path);obs,dates,disagreements=summarize(runs);rng=random.Random(SEED)
     null={k:[] for k in obs};dn=defaultdict(list)
     for _ in range(N):
         g,d=permute(runs,rng)
@@ -79,6 +83,7 @@ def main(path):
     for (date,j,s),(n,q) in sorted(dates.items()):
         v=dn[(date,j,s)]; e=n*statistics.fmean(v) if v else 0
         print('DATE',ascii(date),'A' if j==2 else 'B',s,n,q,f'{q/n:.8f}',f'{e:.6f}',f'{q-e:.6f}')
+    for s,(n,q) in sorted(disagreements.items()): print('ABA_OUTCOME_DISAGREEMENT',s,n,q,f'{q/n:.8f}')
     for j in (2,3):
         ds=[(d,n,q,n*statistics.fmean(dn[(d,j,'unanimous')]) if dn[(d,j,'unanimous')] else 0) for (d,jj,s),(n,q) in dates.items() if jj==j and s=='unanimous']
         elig=[x for x in ds if x[1]>=5];pos=sum(x[2]>x[3] for x in elig);exc=sum(x[2]-x[3] for x in ds)

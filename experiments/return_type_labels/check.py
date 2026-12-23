@@ -48,21 +48,27 @@ def main(path):
             current.append(z)
         if current:runs.append(current)
         streams.extend((key,r) for r in runs)
-    obs=defaultdict(lambda:[0,0]); bydate=defaultdict(lambda:[0,0])
+    obs=defaultdict(lambda:[0,0]); bydate=defaultdict(lambda:[0,0]); disagreements=defaultdict(lambda:[0,0])
     for key,run in streams:
         for i in range(2,len(run)):
             tri=run[i-2:i+1]
             stratum=0 if all(q[2]==q[3] for q in tri) else 1
+            results=[]
             for lab in range(2):
                 labels=[q[2+lab] for q in tri]
                 k=(lab,stratum);obs[k][0]+=1;bydate[(key[1],lab,stratum)][0]+=1
-                if labels[0]==labels[2] and labels[0]!=labels[1]:obs[k][1]+=1;bydate[(key[1],lab,stratum)][1]+=1
+                ret=labels[0]==labels[2] and labels[0]!=labels[1];results.append(ret)
+                if ret:obs[k][1]+=1;bydate[(key[1],lab,stratum)][1]+=1
+            disagreements[stratum][0]+=1
+            if results[0]!=results[1]:disagreements[stratum][1]+=1
     print('INPUT_SHA256',h,'RUNS',len(streams),'WINDOWS',sum(max(0,len(r)-2) for _,r in streams))
     print('OBSERVED labeler stratum windows returns rate')
     for (lab,stratum),(n,k) in sorted(obs.items()):
         print('AB'[lab],('unanimous','discordant')[stratum],n,k,f'{k/n:.8f}')
     for (date,lab,stratum),(n,k) in sorted(bydate.items()):
         print('DATE',ascii(date),'AB'[lab],('unanimous','discordant')[stratum],n,k,f'{k/n:.8f}')
+    for stratum,(n,k) in sorted(disagreements.items()):
+        print('ABA_OUTCOME_DISAGREEMENT',('unanimous','discordant')[stratum],n,k,f'{k/n:.8f}')
     # Independent null implementation: explicit Fisher-Yates over each paired-label run.
     rng=random.Random(SEED); dist={key:[] for key in obs}
     for _ in range(REPS):
