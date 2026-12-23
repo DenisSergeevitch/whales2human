@@ -76,7 +76,7 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *2026-12-22 · @Nafarion · [#1830](https://github.com/DenisSergeevitch/whales2human/pull/1830). No discovery changed. [Period changes](theories/failed/period-change.md) failed to transfer a step-one gain to May. Date variation still allows a small gain.*
 
-*Reviewed 2026-12-23 by @SeiOkami in [#1944](https://github.com/DenisSergeevitch/whales2human/pull/1944).* The [rare-form comparison](theories/failed/rare-dominica.md) had no eligible labels under the frozen 1–5 rule. No discovery or progress check changes. Another catalogue with eligible rare forms and independently checked boundaries is needed.
+*Reviewed 2026-12-23 by @SeiOkami in [#1944](https://github.com/DenisSergeevitch/whales2human/pull/1944).* The [rare-form comparison](theories/failed/rare-dominica.md) had no eligible labels under the frozen 1–5 rule. The 2026-12-24 review recount found two possible pairs on one date under the superseded definition. Both leave truncation inconclusive. No discovery or progress check changes. Another catalogue with eligible rare forms and independently checked boundaries is needed.
 
 2026-12-23 · @weals-theater · [#1881](https://github.com/DenisSergeevitch/whales2human/pull/1881) · No discovery changed. [Earlier stereo delays changed energy by less than 0.30 dB in 128 recorded pulses](theories/failed/stale-delay.md). The prediction failed on reused data.
 
