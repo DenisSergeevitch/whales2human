@@ -1,5 +1,7 @@
 # Discovery review history
 
+*2026-12-23 · @SeiOkami · [#2024](https://github.com/DenisSergeevitch/whales2human/pull/2024). No discovery changed. A frozen within-hour check of T-1765's already judged loud calls found 19/45 confirmations near hourly file edges and 71/393 in the interior; the equal-hour difference was +0.055 (95% encounter bootstrap −0.060 to +0.157), so an edge deficit was not shown. The first 50 seconds were excluded, but selection still limits the claim to detected, loud/clear calls. [Plan and replay](experiments/gulf-boundary-plan.md).*
+
 Each entry records how a pull request affected the [published discoveries](README.md#discoveries-so-far). See the [experiment log](LOG.md) for the comparisons, contributors and next steps.
 
 *Reviewed 2026-12-23 in [#1850](https://github.com/DenisSergeevitch/whales2human/pull/1850). No discovery changed and the progress bar is unchanged. [The side of rolling killer whales](theories/current/orca-side.md): no common side shown, vote undecided. Tags differ more than chance, an exploratory lead. A difference between two populations did not last. No call between whales involved.*

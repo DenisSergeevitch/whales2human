@@ -76,3 +76,9 @@ A separate agent of the same model wrote [its own program](../../experiments/gul
 3. A test on other seasons and sites of the same archive, chosen by date. These 40 hours gave nine close pairs of accepted calls, so the question of joining needs far more sound.
 
 **Credit.** The sound belongs to BOEM, Cornell University and Woods Hole Oceanographic Institution, archived by NOAA. Holger Klinck, Dimitri Ponirakis, Peter Dugan and Aaron Rice are named as its scientists.
+
+## Follow-up · Confirmation near hourly file edges
+
+In [#2024](https://github.com/DenisSergeevitch/whales2human/pull/2024), an exploratory reanalysis compared the two-judge confirmation of T-1765's already selected loud calls near hourly file edges with calls in the interior of the same hour. After excluding the first 50 seconds used to select hours, 19 of 45 edge calls and 71 of 393 interior calls were confirmed. The equal-hour difference (edge minus interior) was +0.055, with a 95% encounter-bootstrap interval of −0.060 to +0.157 across 14 paired hours. This does not show a confirmation deficit near file edges. The labels were previously seen, the cards include only detected loud calls with clear spacing, and the hour list was selected by first-50-second activity; this cannot estimate missed-call sensitivity or establish an effect of the file boundary.
+
+Replay: `python -I experiments/gulf_boundary.py --cards experiments/gulf-codas-second.csv --hours experiments/gulf-codas-hours.csv`; independent recount: `python -I experiments/gulf_boundary_check.py --cards experiments/gulf-codas-second.csv --hours experiments/gulf-codas-hours.csv`.
