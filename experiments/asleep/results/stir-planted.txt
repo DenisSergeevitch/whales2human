@@ -1,0 +1,5 @@
+common rest: ['984 s, stirs 1 and 6', '761 s, stirs 3 and 7', '838 s, stirs 3 and 5', '1005 s, stirs 2 and 12', '669 s, stirs 1 and 5']
+shared stirs 0%: found 0.01
+shared stirs 10%: found 0.18
+shared stirs 20%: found 0.52
+shared stirs 40%: found 0.90

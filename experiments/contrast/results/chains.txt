@@ -1,0 +1,8 @@
+seed   1, start   60, moves between draws  7, draws 5000: null mean -1.1011 (halves -1.1013, -1.1010), sd 0.0204, neighbors r +0.344, lowest -1.1763, observed -1.2290, as far or farther 0
+seed 101, start 1000, moves between draws 50, draws 1500: null mean -1.1019 (halves -1.1024, -1.1015), sd 0.0208, neighbors r +0.033, lowest -1.1633, observed -1.2290, as far or farther 0
+seed 102, start 1000, moves between draws 50, draws 1500: null mean -1.1018 (halves -1.1014, -1.1021), sd 0.0205, neighbors r +0.036, lowest -1.1737, observed -1.2290, as far or farther 0
+seed 103, start 1000, moves between draws 50, draws 1500: null mean -1.1017 (halves -1.1024, -1.1010), sd 0.0212, neighbors r -0.001, lowest -1.1794, observed -1.2290, as far or farther 0
+seed 104, start 1000, moves between draws 50, draws 1500: null mean -1.1015 (halves -1.1016, -1.1013), sd 0.0206, neighbors r +0.031, lowest -1.1650, observed -1.2290, as far or farther 0
+four long chains: potential scale reduction 0.9997, x0.880 of chance, p 0.00017, observed lies -6.1 sd from chance
+jackknife over 7 clans, other clans kept in the shuffle: x0.88, approximate 95% confidence interval, t on 6 df, x0.70 to x1.10; without one clan x0.84 to x0.93
+jackknife over 7 clans, whole test repeated without the clan: x0.88, approximate 95% confidence interval, t on 6 df, x0.82 to x0.95; without one clan x0.87 to x0.90

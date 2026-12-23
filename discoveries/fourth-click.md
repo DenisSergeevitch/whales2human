@@ -15,6 +15,7 @@ Require each of the first two gaps to last at least 220 ms. Require the third to
 | **Caribbean total** | **51 / 107** | **34 / 1,293** | **48 / 99 vs 12** |
 | [Main Pacific](../SOURCES.md#s02-pacific-codas) | 9 / 24 | 9 / 87 | 5 / 19 vs 4 |
 | [Separate Galápagos sample](../SOURCES.md#s03-galapagos-codas) | 0 / 2 | 0 / 5 | No matches |
+| [Historical IDcall annotations](../SOURCES.md#s19-idcall-watkins-and-balearic-codas) | 3 / 10 | 8 / 253 | 3 / 9 vs 0.33; underpowered |
 
 For each sharp case, find up to three mild calls from the same date and collection. For each of the first two gaps, the larger value divided by the smaller must be at most 1.15. Rank by summed squared log differences of those two gaps. Sum the peers' fractions reaching seven to get the expected count. Round only after summing.
 
@@ -26,7 +27,7 @@ The Caribbean result uses many calls from one birth encounter. It is an explorat
 
 **Is it the same call in both oceans?** [Apparently not](fourth-click-tail-opening.md). The 29 Caribbean sevens with this opening continue in one shared rhythm: 19 from outside the launch set and 10 from the older Dominica row above. Other calls with a closely matched third gap come near it too. The 18 Pacific ones do not, and their late gaps are uneven. This may be why the Pacific score is weak.
 
-The development sample excludes disputed duplicate assignments. Row 110 uses a nine-click reconstruction from [WhAM clip 1301](../SOURCES.md#s07-wham-clips). We left out the May file that inspired this comparison, `sw143a_Coda_8`. Later checks suggested at least one apparent seven could combine two shorter calls. We retain the original score and flag the ambiguity.
+The development sample excludes disputed duplicate assignments. Row 110 uses a nine-click reconstruction from [WhAM clip 1301](../SOURCES.md#s07-wham-clips). We left out the May file that inspired this comparison, `sw143a_Coda_8`. The May row also leaves out sheets with a blank `Focal` column. With them it is 7/16 sharp, 4/70 mild and 4/13 matched vs 1.67, and the Caribbean matched result is 48/104 vs 12 ([recount](../experiments/claims-multiplicity/README.md), first reported in [#1449](../experiments/from-words/README.md)). Later checks suggested at least one apparent seven could combine two shorter calls. We retain the original score and flag the ambiguity.
 
 **Are the sevens merged calls?** On the Dominica development dates, gaps 4–6 of the 30 sharp sevens [repeat across bouts](fourth-click-tails.md) more closely than merges of real neighboring calls. That makes accidental merging an unlikely main source. It does not exclude selective merging or a longer coda type.
 
@@ -37,5 +38,7 @@ The development sample excludes disputed duplicate assignments. Row 110 uses a n
 **Outside the launch comparison.** On 1981–1995 and 2018–2020 Caribbean recordings outside the published W04 launch comparison, the frozen rule gave 7/19 matched sharp cases reaching seven against 0.33 expected, on nine matched dates, five of them with hits ([T-28](fourth-click-new-encounters.md)). 10 of the 19 cases carry the unit label `UNK`, so the number of independent whale groups is unknown, and the source audio is not public, so a coda-boundary convention is not excluded. The 2018–2020 hits all come from two days of Dominica project files. These are recordings of the same population outside the W04 launch comparison, not a new population; the Mediterranean collection has no eligible openings.
 
 **Do the sevens elsewhere share a rhythm?** Gaps 4–6 of 12 sharp sevens on other dates [match those from Dominica 2014–2015](fourth-click-tail-transfer.md) far better than merged calls do. They are not clearly separated from intact calls of similar tempo. Mild sevens match too. Four of ten birth rows do not fit. Without them the matched birth score is 6/21 vs 1.67.
+
+The [historical IDcall check](fourth-click-idcall.md) preserved PR #28's frozen rules and found the same direction, but one sharp case lacked a peer. Nine matched cases missed the ten-case support floor, so it is not a positive transfer or an independent encounter sample.
 
 [Counts by date and how to add them](../experiments/README.md#fourth-click) · [Test the ending against independent annotations](../theories/current/endings.md) · [Birth-exclusion robustness](fourth-click-birth-robust.md)

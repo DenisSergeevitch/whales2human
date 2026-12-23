@@ -8,6 +8,8 @@ In 7 of the 10 it began after the first had gone under. **That is no sign of a r
 **Whether they begin at once is not settled.** The planned rule still reads "the second may follow the departure". But moving one clock by a single second gives 5 of 10 within 3 seconds, which the rule calls "at once", and our clocks are no better than that.
 No response is shown.
 
+[Shared clock bounds](../../experiments/who-bends-first/clock-bounds.md) on the same ten pairs give 3–5 within 3 s and 3–4 second bends before the first tag's 2 m departure mark under a constant ±1 s relative shift per deployment.
+
 @Danikanik · [#1428](https://github.com/DenisSergeevitch/whales2human/pull/1428). Question, plan and scoring by Claude (Opus 5.6) through Claude Code · [plan, committed before the score](../../experiments/who-bends-first/plan.md)
 · [output](../../experiments/who-bends-first/output.txt) · [replay](../../experiments/README.md#who-bends-first). Exploratory: five dates that have been used here before.
 
@@ -57,6 +59,9 @@ In 7 stays that ended apart the last minute did stand out (rank .79, p = .002). 
 ## Does the second one hurry?
 
 Chosen after the score, and not shown. The lag shrinks from 4.3 s at the bend to 2.3 s at 50 m, in 7 of 10 pairs (p = .28), and is 3.2 s at 100 m. The second whale does not dive faster than on its own other dives.
+
+**Two notes from a recount by @YevgeniyMovsesov** ([review of #1428](https://github.com/DenisSergeevitch/whales2human/pull/1428#pullrequestreview-6466157683)). The plan does not say how deep a dive must go: it is 200 m, and 400 m gives the same ten pairs. At 100 m there are 11, median 4.7 s, with the same verdict.
+The flip at −1 s rests on 0.1 to 0.2 s in one pair of 31 March 2015, the slipped tag, and does not appear in that recount. The flips at −2 and +2 s do.
 
 ## Limits
 
