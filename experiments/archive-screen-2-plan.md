@@ -59,6 +59,16 @@ Only metadata and file lists, unless a collection passes U1–U6; then only the 
 - **#1916** and **#1991** (open): array recordings and routes from arrays to identifiable whales (sperm whale arrays).
 - A concurrent claim (`caller-truth-catalogues`, Stage 1) screens figshare, PANGAEA and OSF for caller labels. Same catalogues, different criterion (caller truth versus a simultaneously recorded listener).
 
+## Dated note, 2026-12-23, after the searches and before downloading any data file
+
+The search found an openly downloadable narwhal table: figshare [10.6084/m9.figshare.15050277](https://doi.org/10.6084/m9.figshare.15050277), the data behind Ames et al. 2021 (PLOS One), "Evidence of stereotyped contact call use in narwhal mother-calf communication". It holds three Acousonde deployments (Freya, Thora, Eistla) on a 1 s timeline: the tagged whale's depth plus call labels for the tagged whale, its calf (Eistla only), another whale or an unknown whale. **It fails U1** (figshare shows no licence) **and U3** (one tag per whale; the calf was not tagged). So it is not usable under the rules above, and the verdict stays "no usable collection" unless something else passes.
+
+It is still the only open toothed-whale record I found that gives a call attributed to a known other animal (the calf) together with the movement of the animal that heard it (the tagged mother) before and after. I therefore add a decision made now, before opening the files:
+
+- Download the three files (about 31 MB) to `~/whales-data`, verify them against figshare's MD5, and record them as a source with the licence marked **not stated**.
+- Write a loader and one sanity check. The check is fixed now: the loader must reproduce the paper's published Eistla figures, the deployment span (24 Aug 13:07 to 28 Aug 19:47, from the paper's text) and the count of contact calls by the tagged whale. The paper reports 33 type E and 7 type C calls (Table 1). Which figshare label matches which type is not documented, so I compare the contact-call count with 33 + 7 = 40 and with each type alone, and report all three. Counting rule: a call is a run of consecutive seconds with the same label in one column. I also report the alternative of one call per labelled second.
+- Count, for the record only, how many calf calls fall while the mother has at least 60 s of depth before and after. **No listener pattern is scored.** That stays for a separate PR with its own plan.
+
 ## Already seen
 
 The #1949 page, the #1476 and #1575 bodies, the issue #1062 thread. No search below has been run.
