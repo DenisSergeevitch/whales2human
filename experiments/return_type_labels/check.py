@@ -22,7 +22,9 @@ def main(path):
         if any(n not in ix for n in needed): raise SystemExit('required column absent')
         recs=[]
         for line,row in enumerate(reader,2):
-            key=tuple(val(row,ix[k]) for k in needed[:4])
+            parts=[val(row,ix[k]) for k in needed[:4]]
+            parts[1]=parts[1].replace('מרץ','03').replace('מאי','05')
+            key=tuple(parts)
             t,d=num(val(row,ix['TsTo'])),num(val(row,ix['Duration']))
             if not all(key) or t is None or d is None or d<=0: continue
             recs.append((key,t,d,val(row,ix['guy_coda_type']),val(row,ix['decision_tree_coda_type']),line))

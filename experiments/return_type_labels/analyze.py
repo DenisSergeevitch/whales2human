@@ -14,7 +14,9 @@ def read(path):
     groups=defaultdict(list); bad=defaultdict(int)
     with open(path,encoding='utf-8-sig',newline='') as f:
         for line,r in enumerate(csv.DictReader(f),2):
-            key=tuple((r.get(k) or '').strip() for k in KEYS); t=fnum((r.get('TsTo') or '').strip()); d=fnum((r.get('Duration') or '').strip())
+            parts=[(r.get(k) or '').strip() for k in KEYS]
+            parts[1]=parts[1].replace('מרץ','03').replace('מאי','05')
+            key=tuple(parts); t=fnum((r.get('TsTo') or '').strip()); d=fnum((r.get('Duration') or '').strip())
             if not all(key) or t is None or d is None or d<=0:bad['invalid_key_time_duration']+=1;continue
             groups[key].append((t,d,(r.get(A) or '').strip(),(r.get(B) or '').strip(),line))
     runs=[]
