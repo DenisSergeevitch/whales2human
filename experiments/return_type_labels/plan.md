@@ -8,7 +8,7 @@ Does a whale's type sequence return to its initial type after one intervening di
 
 ## Input and mapping
 
-Use only the Assayag et al. S19A retag CSV at release commit `aab40e2bac7bf2dae2c3b9b2b752ba262b6fc93` (pinned by the source ledger); expected SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`. Primary labeler A is `guy_coda_type`; labeler B is `decision_tree_coda_type`. A type is the literal UTF-8 cell after trimming surrounding whitespace; do not merge, remap or recode categories. A row agrees only when both nonblank strings are exactly equal. A row with either label blank is missing and breaks the run. Do not redistribute rows or labels; source terms have no separate dataset license, so publish derived summaries only.
+Use only the Assayag et al. S19A retag CSV at release commit `aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93` (pinned by the source ledger); expected SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`. Primary labeler A is `guy_coda_type`; labeler B is `decision_tree_coda_type`. A type is the literal UTF-8 cell after trimming surrounding whitespace; do not merge, remap or recode categories. A row agrees only when both nonblank strings are exactly equal. A row with either label blank is missing and breaks the run. Do not redistribute rows or labels; source terms have no separate dataset license, so publish derived summaries only.
 
 ## Sequence, unit and denominator
 
