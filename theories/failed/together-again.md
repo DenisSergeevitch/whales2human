@@ -28,7 +28,7 @@
 
 - From hour 6: 14 against 11.9 (p = .30). From hour 12: 11 against 8.7 (p = .26). Slides of 20 or 60 minutes: p = .15 and .12.
 - Dives from 100 m p = .07, surface at 5 m p = .08, at 20 m p = .04. No single pair is beyond chance.
-- **Arrivals** at the surface within a minute: 27 against 14.4 (p = .006). Coming up together shows more clearly than leaving together.
+- **Arrivals** at the surface within a minute: 27 against 14.4 (p = .006). Coming up together shows more clearly than leaving together. [T-2405](../current/up-together.md) asked whether these joint returns are only left over from going down together. Unclear: after dives begun more than five minutes apart there are 30, against 19 by its planned chance and 24 by a stricter one.
 - Control: 4405963 against four whales over 20 km away, 0 to 4 cases, none beyond chance.
 - A second program sharing no code gives 19 against 14.2, p = .13.
 

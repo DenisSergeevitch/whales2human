@@ -48,6 +48,8 @@ The two studies share [one fast opening on 19 March 2015](one-minute-departure.m
 
 The [review index](dive-windows.md) compares 10 m and 30 m crossings on the same dives. The [available clips](annotation-coverage.md) cover none of the 70 ascents without a marked fifth click. Checking for missed calls requires continuous audio for the [blind review](../../experiments/recipient/README.md#blind-audit).
 
+[Remote rhythm change](../failed/remote-rhythm-vertical.md) raised pressure-speed forecast error on nine reused Dominica dates. Verify source and arrival on new paired recordings.
+
 [T01 pitch cycles](../failed/pitch-cycles.md) tested ongoing movement. A fast opening failed to predict more regular pitch in a ten-second window. The separate date had no eligible fast opening.
 
 [Pitch rhythm on paired tags](../failed/paired-pitch-rhythm.md) also lost on all four dates. After an evenly spaced opening, adding the caller's earlier movement made the timing of the other tag’s next rises and falls harder to predict.
@@ -65,6 +67,10 @@ Opening speed increased forecast error on both reused date panels. Compare the
 next rule with the recipient's speed and the sender's own motion on synchronized tags.
 
 The [search pace audit](pace-before-tilt.md) found 25 decisions with late movement inputs on revised clocks. At the first eligible warning before detectable tilt, only one date supplied departures, one after each pace.
+
+The signal-aligned [phase availability audit](../../experiments/recipient-phase-plan.md) found 468 differences among 2,133 S19A non-wearer onsets in the original 17-file run. Restoring four matching S06 files gave 582 differences among 2,313 onsets (25.16%) on 14 dates and 11 encounters, with 49.78% when each date counts equally. Full-record phase rules use the eventual excursion maximum and the last downward pitch. This comparison measures how often those future samples change phase by the coda onset. The [transition table and replay](../../experiments/README.md#recipient-phase-at-a-coda-onset) give both panels and the tag-position sensitivity. Testing response still requires a real-time phase definition, verified arrival and continuous movement.
+
+The [paired-tag baseline-mask audit](../failed/buzz-target-coverage.md) excluded eight next-minute targets among 1,760 eligible windows. Seven had finite depth with `fitBool_baseline = 0`, and one had no consecutive next row after a buzz on 241b. The matched difference disappeared without 241a/b and was under one percentage point in the depth-only sensitivity. Future paired tests should track prior eligibility, target-mask exclusions and measured-depth gaps.
 
 ## Proposed test
 
