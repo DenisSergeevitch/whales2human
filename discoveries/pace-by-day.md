@@ -1,6 +1,6 @@
-# T-2273 · Hunting whales click faster by day in two regions, and a daily curve explains little of why whales of one hour click alike
+# T-2273 · Hunting whales click faster by day at the entrance of the Gulf of Maine and at Blake Escarpment, and a daily curve explains little of why whales of one hour click alike
 
-**At the entrance of the Gulf of Maine sperm whales leave 9% less time between clicks by day than in the evening** (4 to 13%). This held in a frozen test on two years, 1,876 whales. Off Virginia to Florida it is 4% (2 to 6%), 5,003 whales, also a frozen test. Inside the Gulf of Maine and in the Pacific it is not confirmed.
+**At the entrance of the Gulf of Maine sperm whales leave 9% less time between clicks by day than in the evening** (4 to 13%). This held in a frozen test on two years, 1,876 whales. Off Virginia to Florida it is 4% (2 to 6%), 5,003 whales, also a frozen test. **That comes mainly from Blake Escarpment**, which has 3,534 of these whales. [Without it](../experiments/daylight/coast.txt) 1% is left (-2 to 5%), and Hatteras, Jacksonville, Savannah Deep and the Virginia Canyons show nothing. If every day counts once the coast gives 3% (0 to 6%). Inside the Gulf of Maine and in the Pacific it is not confirmed.
 
 **Why we asked.** Two whales heard within an hour or two [click at a similar pace](shared-pace.md), and nobody has shown a contact between them. If the clock set the pace of all, one whale would foretell another without either knowing.
 
@@ -71,4 +71,4 @@ A [second frozen test](../experiments/daylight/depth-plan.md) at the two other p
 
 **What would refute it:** two more years at the entrance of the Gulf without a difference, or tagged whales that keep their pace through day and night.
 
-[Commands](../experiments/README.md#click-pace-by-day) · [Sources](../SOURCES.md#s-aeonp-aeon-pairs-of-whales)
+[Commands](../experiments/README.md#click-pace-by-day) · [Sources](../SOURCES.md#s-aeon-aeon-recordings)

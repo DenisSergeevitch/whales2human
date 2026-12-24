@@ -12709,6 +12709,7 @@ cd experiments/daylight
 python3 daylight.py 2022
 python3 daylight.py test
 python3 daylight.py after
+python3 coast.py
 python3 own.py
 python3 depth.py score depth.csv ble
 python3 depth.py score depth.csv sav wil
