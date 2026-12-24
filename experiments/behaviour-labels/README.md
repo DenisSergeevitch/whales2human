@@ -23,7 +23,7 @@ A second is a sample number divided by the rate. The records of 091a and 078c [s
 
 ## Two versions of the off times
 
-*24 December 2026, [#NNNN](https://github.com/DenisSergeevitch/whales2human/pull/NNNN).* **In the first version six whales lose their last seconds, 687 in all.** Their tags came off later than it says. **New work should read the second version.**
+*24 December 2026, [#2572](https://github.com/DenisSergeevitch/whales2human/pull/2572).* **In the first version six whales lose their last seconds, 687 in all.** Their tags came off later than it says. **New work should read the second version.**
 
 | Version | Times on the whale | Labels |
 | --- | --- | --- |

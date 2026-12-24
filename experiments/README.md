@@ -45238,7 +45238,7 @@ mkdir -p "$D/seconds" && "$P" $E/labels.py "$D/S06" --seconds "$D/seconds"
 awk -F, 'NR>1{n[$1]++; a[$1]+=($5==$6)} END{for(d in n) print d, a[d], n[d]}' $E/blind.csv
 ```
 
-**There are [two versions](behaviour-labels/README.md#two-versions-of-the-off-times) of the times and the table** ([#NNNN](https://github.com/DenisSergeevitch/whales2human/pull/NNNN)). New work reads `deployments-2.csv` and `bouts-2.csv`. The first files are unchanged, so programs that check their hash run as before. To make the first ones again:
+**There are [two versions](behaviour-labels/README.md#two-versions-of-the-off-times) of the times and the table** ([#2572](https://github.com/DenisSergeevitch/whales2human/pull/2572)). New work reads `deployments-2.csv` and `bouts-2.csv`. The first files are unchanged, so programs that check their hash run as before. To make the first ones again:
 
 ```sh
 mkdir -p "$D/first" && "$P" $E/build.py "$D/S06" "$D/first/bouts.csv" --first-rule
