@@ -34,7 +34,7 @@ def detect(raw, counts):
     peaks = np.flatnonzero((power == ndimage.maximum_filter1d(power, 5121))
                            & (power >= 16*np.median(power[:FS])) & (power > 0))
     witness = ndimage.uniform_filter1d(x[3]**2, 101)
-    events = []
+    events, readings = [], []
     for i in map(int, peaks):
         if not (FS <= i < 598*FS//100 or 6*FS <= i < 798*FS//100):
             continue
@@ -47,7 +47,10 @@ def detect(raw, counts):
         counts['main'] += 1
         j = i - 256 + int(witness[i-256:i+257].argmax())
         events.append((i, d, lag(raw, x, j, 3, 4)))
-    return events
+        z = lag(raw, x, i, 0, 3)
+        if z is not None:
+            readings.append((i, (*d, z), lag(raw, x, i, 0, 4)))
+    return events, readings
 
 
 def distance(a, b):
@@ -253,7 +256,75 @@ def check(events, counts, label):
         counts[key+'pair_'+votes[0]] += 1
 
 
+def first_pair(rows):
+    for j, b in enumerate(rows):
+        for a in reversed(rows[:j]):
+            if b[0]-a[0] >= FS//4 and any(abs(a[1][k]-b[1][k]) >= 40 for k in (0, 1)):
+                return a, b
+
+
+def calibration(blocks, omit=None):
+    out = Counter()
+    for day in sorted({label[:8] for label in blocks} - {omit}):
+        train = [(*xyz, 1, w) for label, rows in blocks.items() if label[:8] not in (omit, day)
+                 for _, xyz, w in rows if w is not None]
+        data = np.asarray(train, float).reshape(-1, 5)
+        beta, _, rank, _ = np.linalg.lstsq(data[:, :4], data[:, 4], rcond=1e-10)
+
+        def predict(row):
+            return float(beta @ (*row[1], 1))
+
+        c = Counter()
+        for label, rows in blocks.items():
+            if label[:8] != day:
+                continue
+            complete = [r for r in rows if r[2] is not None]
+            c['four'] += len(rows)
+            c['five'] += len(complete)
+            if rank == 4:
+                for a, b in zip(complete, complete[1:]):
+                    c['n'] += 1
+                    c['model'] += abs(predict(b)-b[2])
+                    c['copy'] += abs(a[2]-b[2])
+            pair = first_pair(rows)
+            if pair is None:
+                continue
+            a, b = pair
+            c['pair'] += 1
+            if a[2] is None or b[2] is None:
+                continue
+            c['measured'] += 1
+            if rank < 4:
+                continue
+            p, q = map(predict, pair)
+            if omit is None:
+                print(label, 'peak pair', a, b, 'predicted', round(p, 2), round(q, 2))
+            if abs(p-q) >= 32:
+                c['apart'] += 1
+                va, vb = vote(a, p, q), vote(b, q, p)
+                if va == vb and va in ('own', 'swapped'):
+                    c[va] += 1
+        assert c['own']+c['swapped'] <= c['apart'] <= c['measured'] <= c['pair']
+        out.update(c)
+        out['better'] += c['model'] < c['copy']
+        out['won_dates'] += c['own'] > 0
+        if omit is None:
+            print(day, 'rank', rank, dict(c), 'errors', errors(c))
+    if omit is not None:
+        return out['own']-out['swapped']
+    deletions = {d: calibration(blocks, d) for d in sorted({s[:8] for s in blocks})}
+    print('calibration', dict(out), 'errors', errors(out))
+    print('refits', deletions, 'pass', out['better'] >= 3 and out['own'] >= 6
+          and out['won_dates'] >= 3 and min(deletions.values()) > 0)
+
+
+def errors(c):
+    if c['n']:
+        return [round(c[key]/c['n'], 3) for key in ('model', 'copy')]
+
+
 def run(folder):
+    readings = {}
     by_date = defaultdict(Counter)
     manifest = Path(__file__).with_name('bombyx-witness.sha256')
     for line in manifest.read_text().splitlines():
@@ -265,8 +336,9 @@ def run(folder):
         blocks = np.frombuffer(data, '<i2').reshape(5, 8*FS, 5)
         for k, raw in enumerate(blocks):
             c = by_date[stem[:8]]
-            events = detect(raw, c)
-            check(events, c, f'{stem}+{int(start)+8*k}')
+            label = f'{stem}+{int(start)+8*k}'
+            events, readings[label] = detect(raw, c)
+            check(events, c, label)
             skipped(events, c)
     total = Counter()
     for date, c in sorted(by_date.items()):
@@ -281,6 +353,7 @@ def run(folder):
     days = sum(c['pair_own'] > 0 for c in by_date.values())
     print('own swapped days', wins, losses, days, 'deletions', sorted(deletions),
           'pass', wins >= 6 and days >= 3 and min(deletions) > 0)
+    calibration(readings)
 
 
 if __name__ == '__main__':
