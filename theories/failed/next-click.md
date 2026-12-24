@@ -6,6 +6,8 @@
 
 2026-12-21 · retired · @lazarevtill with Claude Code (Claude Opus 5.5) · [T-429](https://github.com/DenisSergeevitch/whales2human/pull/429) · [plan](../../experiments/next-click-plan.md) · [replay](../../experiments/README.md#next-click) · source [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)
 
+**Checked on animals that do answer, 24 December 2026:** this program [notices tree frogs](../current/frog-control.md) that time their calls on each other ([#2688](https://github.com/DenisSergeevitch/whales2human/pull/2688)). The whale verdict for the next gap is the same under a second comparison. *Position* can say yes without an answer.
+
 ## The test
 
 Click times of the tag wearers come from a published table. Two tags of one day give a pair, and each whale is listener and partner in turn. At each listener click we know where it falls in the partner's rhythm and how long the listener's last gap was. We ask if that position says anything about the **next** gap. The comparison is the same pair with the partner's clock wrong by 2 to 20 minutes. That keeps both rhythms and the dive and breaks only the moment.
