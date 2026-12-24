@@ -1396,11 +1396,17 @@ Expected: 23,429 typed 3–10-click calls and 672 untyped 11–29-click calls, i
 
 [T-1065 · Depth and spectral category](spectrum-depth.md) · [Movement and history controls](depth-context/README.md) · [Day decomposition](depth-context/residuals.md)
 
+[T-2142 · Withholding names with short histories](id-historyveto.md)
+
 [T-1641 · Single-receiver verification after a gap](id-longgap.md)
+
+[T-2141 · Shared audio in the multi-date verifier](id-pcmfolds.md)
 
 [T-1480 · Filtering peaks before track recovery](id-clutter.md)
 
 [T-1186 · Timing at an overlapped gap](repair-turn.md)
+
+[T-2143 · Adding a day to the reference gallery](id-forwardaudit.md)
 
 [T-1687 · Reciprocal matching with a missing path](id-mutual.md)
 
@@ -1534,6 +1540,8 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 [T-1453 · Assigning two overlapping endings](id-stereo.md)
 
 [T-1069 · Which end has the unusual gap?](late-surprise.md)
+
+[T-2144 · Identical click windows under different names](id-sharedmarks.md)
 
 [T-1465 · Overlapping endings on May recordings](id-overlap.md)
 
