@@ -17264,6 +17264,21 @@ For each year there are three tables: recordings ([2022](slow-listeners/2022-rec
 
 **From the audio**, 600 GB streamed and not kept: `python3 slow.py clicks 2022-recordings.csv "$D/2022"`, then `python3 slow.py table "$D/2022" 2022 2022`. A quick check needs only the recordings with a bout: `python3 slow.py clicks sha256.csv "$D/bouts"`. [`array.json`](slow-listeners/array.json) holds the shape of the three arrays, found from the loud clicks of each year. No step needs a manual decision.
 
+## T-2570 · Drift at slow-click onset
+
+[Result](../theories/failed/slow-bearing.md) · [Frozen plan](slow-bearing/plan.md) · [Input hashes](slow-bearing/inputs.sha256) · [S-AEONL](../SOURCES.md#s-aeonl-aeon-slow-clicks) · [S-AEON](../SOURCES.md#s-aeon-aeon-recordings)
+
+From the repository root with Python 3.9+ and NumPy (tested with Python 3.12 and NumPy 2.3.5). Use an empty data directory outside this repository. Only the first Python command needs network access. It checks three compressed tables from [#2022](https://github.com/DenisSergeevitch/whales2human/pull/2022) at commit `4d50028c`. Both calculations verify those tables and nine from [#2038](https://github.com/DenisSergeevitch/whales2human/pull/2038). No audio, pickles or manual labels are needed.
+
+```sh
+D=$(mktemp -d)
+python3 -I experiments/slow-bearing/fetch.py "$D"
+python3 -I experiments/slow-bearing/run.py "$D" "$D/cases.csv"
+python3 -I experiments/slow-bearing/check.py "$D"
+```
+
+Expect the earlier 356 pairs (+0.000096), 75 entirely before onset, and the new 73 pairs in 35 weeks (−0.023405°/min). Actual minus displaced is +0.204217 on 44 pairs. The separate side window gives 37 pairs, +0.138951. The standard-library check uses fractions and a separate grid search. Both primary key digests start with `f2f6912d`. The [full output](slow-bearing/result.txt) includes each date. In the local ledger, `separate=False` selects the primary analysis. Use recording, bout line (header 1) and track number to find each row. Empty fields indicate unavailable measurements. Supply a new ledger filename for another run.
+
 ## T-393 Rhythm at re-entry
 
 [Plan](bridge-plan.md) · [Results](../theories/failed/bridge.md)
