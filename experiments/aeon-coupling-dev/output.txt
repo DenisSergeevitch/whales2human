@@ -135,6 +135,12 @@ redrawn-1.5-to-5-20: mix 0.03 push:0.3:3, 0.43 push:1:10, 0.54 push:5:20, 240 la
   3.82 ms: p <= 0.05: 1.000, also without any one encounter 1.000; 19047 pair-minutes, information 110, largest encounter 38%, worth 5.2 equal ones
     all limits: 0.05: 1.000 / 1.000; 0.04: 1.000 / 1.000; 0.03: 1.000 / 1.000; 0.02: 1.000 / 1.000; 0.01: 1.000 / 1.000
 
+## The luck of the range drawn once: 2.2 ms, shares for 1 m/s, from the committed tables (added 24 December 2026)
+
+last band push:5:20: 8.61 by the draw of --copies 1 (seed 6); 400 other draws (seeds 1000 to 1399) 8.68, sd 0.46
+last band push:10:20: 9.04 by the draw of --copies 1 (seed 6); 400 other draws (seeds 1000 to 1399) 8.50, sd 0.47
+push:10:20 minus push:5:20: +0.43 by seed 6; other draws -0.17, sd 0.40; as high as seed 6 in 25 of 400 (6.2%)
+
 ## New bands, and mixtures from bands that do not overlap
 
 push-3-10: push:3:10, 12 layouts a file

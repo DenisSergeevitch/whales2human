@@ -44,6 +44,13 @@ A share from 1,000 data sets is uncertain by about 0.03 either way (95%).
 - **The shares are weights of files, not of whales.** In the old mixtures 78% and 64% of the simulated whales were within 10 km, not 67% and 46%, and 23% and 13% within 3 km, not 10% and 3%. In the new ones the shares are those of the fit at 3 and at 10 km. All whales of a file still share one band, and real files may mix them.
 - **Beyond 20 km the test sees nothing,** not even most pushes of 4 ms. The fit puts 1% (1 m/s) or 16% (1.5 m/s) of tracks there, with wide limits (0 to 32% and 5 to 33%). The first version of this plan did not say so.
 - **Why 10 to 20 km once looked better than 5 to 20 km in the mixture (0.86 against 0.81):** chance. The range of every layout had been drawn once for all 1,000 data sets. That draw gave the 5 to 20 km layouts less of the push than their share and the 10 to 20 km layouts more. In 400 other draws the difference is on average the other way, and 6% of them favour 10 to 20 km as much. With 20 draws both give 0.83.
+  *(24 December, after review: the 6% came from a side calculation that was not saved here. Now [a command](#commands) gives it from the committed tables. It compares how much of the planted push the score receives, not the share of data sets that pass.)*
+
+  ```
+  last band push:5:20: 8.61 by the draw of --copies 1 (seed 6); 400 other draws (seeds 1000 to 1399) 8.68, sd 0.46
+  last band push:10:20: 9.04 by the draw of --copies 1 (seed 6); 400 other draws (seeds 1000 to 1399) 8.50, sd 0.47
+  push:10:20 minus push:5:20: +0.43 by seed 6; other draws -0.17, sd 0.40; as high as seed 6 in 25 of 400 (6.2%)
+  ```
 - **The reading does not change.** It rests on the bands within 3 km (0.86) and 1 to 10 km (0.93), which are no mixtures. Both were counted again with the same result, and one of the 12 layouts was computed again from the click tables on another machine and equals the stored one exactly.
 - **What is now here:** [output of every step](aeon-coupling-dev/output.txt), [p of each simulated data set](aeon-coupling-dev/each.csv.gz), the sums per file for 2.2 ms (`push-*.csv.gz`), [never-met sets](aeon-coupling-dev/never.csv) and [those with pauses](aeon-coupling-dev/pauses.csv) by encounter, the [sound control](aeon-coupling-dev/sound.csv.gz) by whale, the [844 tracks](aeon-coupling-dev/turns.csv), and a [SHA-256 for each of the 7,229 click tables](aeon-coupling-tables.csv). Six development recordings scanned anew gave the listed sums.
 - **Not here:** output of the levelled score, of the first look at 14 s, and of the run without the richest encounter. Nothing in the reading uses them.
@@ -146,7 +153,7 @@ Written so that a stranger's program gives the same numbers. The check table at 
 - **"Not shown" is not "refuted".** It may be called evidence against a push of 2.2 ms only for whales at distances where such a push is seen in 0.80 or more of data sets, also without any one encounter. By the table below these are **within 3 km (0.86) and 1 to 10 km (0.93)**. For each of the two, also at most 5% of data sets with such a push planted in the held-out files (as 2.1 ms in click tables) may score as low.
 - **For whales beyond 10 km a "not shown" decides nothing.** That is said here in advance. The share is 0.27 at 10 to 20 km and 0.32 at 5 to 20 km.
 - **How many held-out pairs lie in each class is not known,** and cannot be known before pairs are formed: this recorder gives no range, and we do not open the held-out tables for it. About 19,000 usable pair-minutes are expected in all. *A projection, not a count:* with the shares fitted to single development tracks that would be about 1,900 within 3 km, 10,800 from 3 to 10 km and 6,300 beyond (whales that make 1 m/s), or 600, 8,200 and 10,300 (1.5 m/s). *(23 December: this takes every pair to lie in one class and every track to bring equally many pair-minutes. Neither is known.)*
-- So a "not shown" will always be written with these words: *if the whales were within about 10 km, and if every whale heard is answered.* A weaker push, one from close neighbours only, or one between whales farther away could remain, and Hawaii's observation would stand.
+- So a "not shown" will always be written with these words: *if the whales were within about 10 km, and if every whale heard is answered.* A weaker push, one from close neighbours only, or one between whales farther away could remain, and Hawaii's observation would stand. *(24 December, the same said once more, as the review asks to keep it: a miss speaks only for whales within about 10 km, and only if every whale heard is answered.)*
 
 "Found" would show a trace of one whale's timing in another's next click at another site. It would not show that B hears A, and it says nothing about language. This p, T-1171's and #1545's belong to one family and are not corrected for each other.
 
@@ -271,6 +278,8 @@ done                                               # in parts: --first 0 --world
 # the two mixed columns as first published: the range drawn once (--copies 1). 1.5 m/s: --shares .03 .43 .54
 python3 -s -E aeon_coupling_dev.py --mix once.npz push-0.3-3.npz push-1-10.npz push-5-20.npz --shares .10 .57 .33 --copies 1
 python3 -I aeon_coupling_score.py --power once.npz --files $L --sets 1000 --each once.csv
+# 24 December: was 10 to 20 km in place of 5 to 20 km luck? Seed 6, that of --mix, against 400 other draws; seconds, from the committed tables
+python3 -s -E aeon_coupling_dev.py --luck $D/push-0.3-3.csv.gz $D/push-1-10.csv.gz $D/push-5-20.csv.gz $D/push-10-20.csv.gz --shares .10 .57 .33
 # the mixtures that replace them, from bands that do not overlap
 python3 -s -E aeon_coupling_dev.py --mix apart.npz push-0.3-3.npz push-3-10.npz push-10-20.npz --shares .10 .57 .33 --copies 20
 python3 -I aeon_coupling_score.py --power apart.npz --files $L --sets 1000 --each apart.csv

@@ -1,5 +1,6 @@
 """Usage: python3 -s -E experiments/aeon_coupling_dev.py --join OUT.npz PART.npz ...                       # parts of one run (--first)
        python3 -s -E experiments/aeon_coupling_dev.py --mix OUT.npz PUSH.npz ... --shares S ... [--copies N]
+       python3 -s -E experiments/aeon_coupling_dev.py --luck TABLE.csv.gz ... --shares S ...           # one more table than shares
        python3 -s -E experiments/aeon_coupling_dev.py --turns CLICKS_DIR FILES.csv TURNS.csv         # needs numba
        python3 -s -E experiments/aeon_coupling_dev.py --fit TURNS.csv
        python3 -s -E experiments/aeon_coupling_dev.py --pack PUSH.npz TABLE.csv.gz [--sizes MS ...]
@@ -18,6 +19,7 @@ SHA-256 of click tables. No step here pairs two whales. Only --sums opens held-o
 """
 
 import argparse
+import contextlib
 import csv
 import gzip
 import hashlib
@@ -81,6 +83,27 @@ def mix(runs, shares, copies, seed=6):
     out["sums"] = np.concatenate(blocks, 1)
     out["what"] = "mix " + ", ".join(f"{s:.2f} {z['what']}" for s, z in zip(shares, runs, strict=True))
     return out
+
+
+def luck(runs, shares, seeds=range(1000, 1400)):
+    """How much of the push one draw of the ranges gives a layout: the score at slide 0 over the mean of all slides, summed over
+    the files, mean of the layouts. Two mixtures that differ in the last band only, the last two runs; the draw is that of mix."""
+    same(runs, ("unit", "sizes"))
+    more = [z["sums"][:, :, 0, 0, SCORE] - z["sums"][:, :, 0, :, SCORE].mean(-1) for z in runs]
+    ends, base = (len(runs) - 2, len(runs) - 1), range(len(runs) - 2)
+
+    def both(seed):
+        of = np.random.default_rng(seed).choice(len(shares), size=more[0].shape, p=shares)
+        return [sum(more[k][of == n].sum() for n, k in enumerate((*base, end))) / of.shape[1] for end in ends]
+
+    first, x = np.array(both(6)), np.array([both(s) for s in seeds])
+    a, b = (runs[k]["what"] for k in ends)
+    for n, what in enumerate((a, b)):
+        print(f"last band {what}: {first[n]:.2f} by the draw of --copies 1 (seed 6); {len(x)} other draws (seeds {seeds[0]} to {seeds[-1]}) {x[:, n].mean():.2f}, sd {x[:, n].std():.2f}")
+    d, d6 = x[:, 1] - x[:, 0], first[1] - first[0]
+    many = int((d >= d6).sum())
+    print(f"{b} minus {a}: {d6:+.2f} by seed 6; other draws {d.mean():+.2f}, sd {d.std():.2f}; as high as seed 6 in {many} of {len(d)} ({100 * many / len(d):.1f}%)")
+    return first, x
 
 
 # ---------------------------------------------------------------- how fast the bearings turn
@@ -316,6 +339,11 @@ def self_test():
         raise AssertionError("runs of different files were mixed")
     except SystemExit:
         pass
+    tops = [{**r, "sums": r["sums"] * (np.arange(SLIDES) == 0)[:, None], "what": n} for n, r in enumerate(runs)]  # a push of 0, 1 or 2 a file
+    with contextlib.redirect_stdout(io.StringIO()):
+        first, x = luck([*tops, tops[1]], (0.1, 0.57, 0.33), range(5))
+    of = mix(runs, (0.1, 0.57, 0.33), 1)["sums"][:, :, 0, 0, 0]  # the same draw as --mix --copies 1
+    assert np.allclose(first, [of.sum() / 12 * 0.96, np.minimum(of, 1).sum() / 12 * 0.96]) and (x[:, 0] > x[:, 1]).all()
     with tempfile.TemporaryDirectory() as folder:
         z = {**runs[0], "sums": rng.normal(size=(400, 12, 2, SLIDES, 6))}
         pack(z, Path(folder) / "t.csv.gz", None)
@@ -338,10 +366,10 @@ def self_test():
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    for step, many in (("join", "+"), ("mix", "+"), ("turns", 3), ("fit", 1), ("pack", 2), ("unpack", 2), ("never", "+"), ("recount", 1), ("rows", "+"), ("rows-back", 2), ("sums", 3)):
+    for step, many in (("join", "+"), ("mix", "+"), ("luck", "+"), ("turns", 3), ("fit", 1), ("pack", 2), ("unpack", 2), ("never", "+"), ("recount", 1), ("rows", "+"), ("rows-back", 2), ("sums", 3)):
         ap.add_argument(f"--{step}", nargs=many, type=Path)
     ap.add_argument("--files", type=Path, help="with --unpack: the list of files")
-    ap.add_argument("--shares", type=float, nargs="+", help="with --mix: share of files for each run")
+    ap.add_argument("--shares", type=float, nargs="+", help="with --mix: share of files for each run; with --luck: the last share is that of each of the last two tables")
     ap.add_argument("--copies", type=int, default=20, help="with --mix: draws of the range for every layout; 1 is the first version")
     ap.add_argument("--sizes", type=float, nargs="+")
     ap.add_argument("--procs", type=int, default=1)
@@ -354,6 +382,10 @@ def main():
         np.savez_compressed(a.join[0], **join(a.join[1:]))
     elif a.mix:
         np.savez(a.mix[0], **mix([load(p) for p in a.mix[1:]], a.shares, a.copies))
+    elif a.luck:
+        if not a.shares or len(a.luck) != len(a.shares) + 1:
+            ap.error("--luck needs one table more than shares")
+        luck([unpack(p) for p in a.luck], a.shares)
     elif a.turns:
         turns(*a.turns, a.procs)
     elif a.fit:

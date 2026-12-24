@@ -48034,6 +48034,7 @@ python3 -s -E aeon_coupling_dev.py --recount $D/never.csv        # 3, 1 and 2 of
 python3 -s -E aeon_coupling_dev.py --recount $D/pauses.csv       # 0, 0 and 0 of 60
 python3 -s -E aeon_coupling_dev.py --rows-back $D/sound.csv.gz $O/c.npz && python3 -I aeon_coupling_control.py --report $O/c.npz   # sound over tables +0.91
 python3 -s -E aeon_coupling_dev.py --fit $D/turns.csv            # as in output.txt
+python3 -s -E aeon_coupling_dev.py --luck $D/push-0.3-3.csv.gz $D/push-1-10.csv.gz $D/push-5-20.csv.gz $D/push-10-20.csv.gz --shares .10 .57 .33   # 25 of 400 (6.2%)
 for r in 0.3-3 1-10; do                                          # about a minute each
   python3 -s -E aeon_coupling_dev.py --unpack $D/push-$r.csv.gz $O/$r.npz --files $L
   python3 -I aeon_coupling_score.py --power $O/$r.npz --files $L --sets 1000   # 0.966 / 0.837 and 0.993 / 0.943, by other draws than in the plan
@@ -48041,6 +48042,7 @@ done
 ```
 
 The commands that start from the recordings are at the end of the plan. `--sums CLICKS … --check` tells whether your click tables equal [ours](aeon-coupling-tables.csv).
+
 ## W02 agreement
 
 [Plan](w02-redundancy-plan.md) · [analysis](w02_redundancy.py) · [independent check](w02_redundancy_check.py) · [result](../discoveries/dive-redundancy.md).
