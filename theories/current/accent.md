@@ -106,6 +106,8 @@ Clans were named by the types of calls that groups share. That could put groups 
 
 Both passed. The last gap, without a vote, gives +.40 (p = .011) inside shared types and +.50 (p = .08) between the eras. The first gap gives +.16 (p = .047) and +.40 (p = .07). The plan warned that a full accent in speed would be found in only 25% and 9% of tries, so again there was luck in finding it, and the bands are wide.
 
+A follow-up kept the year-only S02 `1992` block as one indivisible early-era unit. The #1709 pooled-cosine speed statistic changed from +.71870 to +.71742; the plan-literal mean of 42 pairwise Pearson correlations changed from +.68406 to +.68296. Both speed shifts are smaller than their largest matched exact-day omission controls. See the [Pacific speed sensitivity](../failed/s02-date-resolution.md).
+
 Checked afterwards: without any one clan speed stays between +.51 and +.70 inside shared types (p at most .006) and between +.55 and +.79 between the eras (p at most .025). Learned off Galápagos early, it is found elsewhere later (+.79, p = .03, 5 clans). For both eras off Galápagos alone only four clans remain, and nothing is shown (+.24, p = .33). Palindrome has a single early date.
 
 Types were found by grouping calls with like gaps, so a call at the edge of a type may belong to the neighbor. A clan that loves the neighbor would then pull the shared type its way. This check does not exclude that remainder.

@@ -66,7 +66,7 @@ By phase of the dive nothing is clear: sinking whales +0.12 (-0.02 to 0.27), lev
 
 The simplest reading is one food layer. **This is not evidence that a whale listens.** **The recordings of 2017-2018 then failed to show the drift**: +0.04 (-0.03 to 0.26), p = 0.26 against the same day. The shared depth itself [held there](group-keeps-course.md).
 
-**Food or company?** [T-1401](../theories/current/shared-layer.md) by @katymyk asks this with tags in warm water. Whales taken as companions share a slowly changing depth (+0.36, p = 0.015). For pairs several kilometres apart it is not shown (+0.10, p = 0.30), but seven such pairs are too few to tell.
+**Food or company?** [T-1401](../theories/current/shared-layer.md) by @katymyk asks this with tags in warm water. Whales taken as companions share a slowly changing depth (+0.36, p = 0.015). For seven pairs taken as apart it is not shown (+0.10, p = 0.30). They are too few to tell, and the four at a measured distance were exposed to sonar.
 
 **Tags have shown one such pair before.** In Norway two whales, sw19_241a and b, dived in step: their depths correlate at +0.50 over 994 minutes ([T-339](../theories/failed/buzz-copy.md#after-scoring-two-whales-diving-in-step)). They are the only Norwegian tag pair with [evidence of being close together](../theories/failed/norway-pair-separation.md). Our whales are not tagged, but there are many pairs.
 

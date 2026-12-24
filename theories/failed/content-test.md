@@ -108,4 +108,22 @@ A [follow-up on Map Task denial targets](../../experiments/maptask-denial-target
 
 **What would settle more:** about three times as many pairs from new encounters, or callers confirmed on two tags so that copying can be tested as well.
 
+## Role-direction check (#2010)
+
+@SeiOkami with Codex · [#2010](https://github.com/DenisSergeevitch/whales2human/pull/2010) · 23 December 2026 · [Frozen plan](../../experiments/task-role-control-plan.md) · [Replay](../../experiments/README.md#t-2010-map-task-role-direction-control)
+
+The implemented test had different sensitivity by Map Task speaker direction. The window sampler requested 897 pair opportunities per sample. In 200 matched samples, each direction had at least 404 pairs and all 200 passed the six-group coverage gate. The test hit in `g→f` in 115/200 samples (57.5%), compared with 175/200 (87.5%) in `f→g`. All eight leave-one-group-out gaps stayed negative (−29.5 to −44.0 points, median absolute gap 39.0). The 30-point full-sample gap reaches the prespecified cutoff exactly under the implemented choices.
+
+This is a qualification of the T-1533 human positive control: it is sensitive to role-conditioned interaction in these task dialogues, but its hit rate is not direction-neutral. A shared task may create this asymmetry; the annotations do not independently measure route progress, so task progression is not identified as its cause. This reuses the same eight held-out groups from T-1533, with no independent human groups and no whale outcomes. It does not change the T-1533 whale result or support a claim about whale communication. A new Map Task group set or a human control without imposed asymmetric roles would distinguish the remaining explanations.
+
+An independent reader using the same archive reported 200/200 samples passing coverage, a minimum match of 403, hit rates of 42.0% in `g→f` and 86.5% in `f→g`, and the same sign in all eight group omissions. This corroborates the direction of the gap. The rates and minimum match differ across the two implementations. The review and [dated implementation note](../../experiments/task-role-control-plan.md#23-december-2026--implementation-details-added-after-review) specify the residual scaling, the previous-to-next habit adjustment, the older-cue boundary and the order of draws. [Independent review by @YevgeniyMovsesov](https://github.com/DenisSergeevitch/whales2human/pull/2010#pullrequestreview-6480549633)
+
+In a post-score sensitivity check changing only the heard-count scale from `√((n_heard+1) q)` to `√(n_heard q)`, the sample minimum stayed at 404 and all 200 passed coverage. The rates were 113/200 (56.5%) and 168/200 (84.0%), a 27.5-point gap below the prespecified cutoff. This variant kept the target pseudocount and used zero for rows with zero heard count. The prespecified classification is sensitive to that scaling choice.
+
+Sorting the two candidate arrays before the matched draw, as stated in the original plan, produced 116/200 (58.0%) hits in `g→f` and 175/200 (87.5%) in `f→g`, a 29.5-point gap and an inconclusive verdict under the prespecified criterion. All 200 samples still passed coverage with a minimum of 404. All eight group-omission gaps kept the same sign, with a median absolute gap of 39.5 points. This replay changed only the candidate array order. It used a stable sort by group, conversation, target start, source filename and the target's run index within the sampled window.
+
+Allowing the cue to end exactly at the new B start, as stated in the original plan, produced identical counts, p-values and hits in all 200 full samples when changed in both window sampling and scoring.
+
+The scorer replayed both published exports byte-for-byte from the pinned archive. The exports contain sample counts, p-values and hit flags. The checker independently verifies the source digest, licence and role-file manifest and recomputes summary arithmetic from the exports. Extraction of run times, directional matching and the ridge fits are performed by the scorer. [200 matched samples](../../experiments/task-role-control-samples.csv) · [Eight group omissions](../../experiments/task-role-control-loo.csv)
+
 [Test](../../experiments/content_test.py) · [Whale output](../../experiments/content-test-whales.txt) · [Building half](../../experiments/content-test-build.csv) · [Confirmation](../../experiments/content-test-confirm.csv) · [Review checks](../../experiments/content-test-review.txt) · [Credit](../../SOURCES.md#s1533m-map-task-dialogues) · [Log](../../LOG.md)
