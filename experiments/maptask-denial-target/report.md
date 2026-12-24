@@ -18,7 +18,7 @@ All 128 dialogues were reused. Grouping followed the four components with distin
 
 ## Replay
 
-Use Python 3.11 and Anderson et al.'s [S1533M Map Task dialogues](../../SOURCES.md#s1533m-map-task-dialogues), NXT v2.2 prepared by Jean Carletta, Amy Isard and Colin Matheson. Both programs check the ZIP digest and the included CC BY-SA 4.0 notice. Expect nominal component supports of 3/2/4/1 and an inconclusive verdict. The independent DOM and rational-clock replay rebuilds the eligible moves. Pass a private output path to the scorer's \`--audit\`, then the same path to the checker's \`--compare-audit\`, to verify every eligible row. The audit masks targets on clocks below the support floor.
+Use Python 3.11 and Anderson et al.'s [S1533M Map Task dialogues](../../SOURCES.md#s1533m-map-task-dialogues), NXT v2.2 prepared by Jean Carletta, Amy Isard and Colin Matheson. Both programs check the ZIP digest and the included CC BY-SA 4.0 notice. Expect nominal component supports of 3/2/4/1 and an inconclusive verdict. The independent DOM and rational-clock replay rebuilds the eligible moves. Pass a private output path to the scorer's `--audit`, then the same path to the checker's `--compare-audit`, to verify every eligible row. The audit masks targets on clocks below the support floor.
 
 ~~~sh
 python -I -X utf8 experiments/maptask-denial-target/score.py MAP_TASK_ZIP
