@@ -26,9 +26,21 @@ sh rescore.sh PLAIN CHECKED scores/after
 
 `PLAIN` and `CHECKED` hold the tracks of all landers before and after `echo_check.py`. No step needs a manual decision. `others.txt` holds `step` for the eleven other landers, made the same way.
 
+## Tables
+
 | Table | What is in it |
 | --- | --- |
 | `windows.csv.gz` | 18,809 half minutes of one whale on AMAR384: direction of the direct sound and of the echo in the frame of the array, delay in s. First row: the published vertical |
 | `horizon.csv` | for each recording, sounds and those more than 3 degrees below the horizon by each vertical |
 | `both.csv.gz` | 885 half minutes of 264 whales heard on both landers |
 | `verticals.json` | the vertical of each period |
+
+Tables of other pages that rest on this lander, corrected here for range (#2272) and vertical. `rescore.sh` writes them. `later-forecasts.csv` comes from `season_tables.py later`.
+
+| In `tables/` | In place of |
+| --- | --- |
+| `first-minutes.csv`, `first-pairs.csv` | the same names in [`../adeon`](../adeon), depths and pairs of 2018 to 2019 |
+| `later-forecasts.csv` | the same name in `../adeon` |
+| `tide-depth-development.csv` | the same name in `../adeon` |
+| `development-whales.csv` | the same name in [`../moves-together`](../moves-together) |
+| `whales.csv` | the same name in [`../depth-ahead`](../depth-ahead) and [`../depth-by-distance`](../depth-by-distance) |

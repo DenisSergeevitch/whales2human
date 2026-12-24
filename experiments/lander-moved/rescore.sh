@@ -14,9 +14,13 @@ python3 formation.py "$P/ble384.pkl" > "$O/side-by-side.txt"
 python3 ../moves-together/moves.py "$P/ble384.pkl" > "$O/up-and-down.txt"
 python3 tide_depth.py table tide.csv ble384="$P/ble384.pkl" > /dev/null
 python3 tide_depth.py development tide.csv > "$O/tide.txt"
+python3 same_range.py write-first "$P/ble384.pkl" "$P/sav509.pkl" "$P/wil504.pkl"
+python3 same_range.py first > "$O/depth-less-strangers.txt"
+mkdir -p "$O/tables"; cp first-minutes.csv first-pairs.csv "$O/tables/"; cp tide.csv "$O/tables/tide-depth-development.csv"
 cd ../moves-together
 python3 hour.py make whales.csv "$P/ble384.pkl" "$P/sav509.pkl" "$P/wil504.pkl" > /dev/null
 python3 hour.py score whales.csv > "$O/hour.txt"
+cp whales.csv "$O/tables/development-whales.csv"
 A=""; for n in ble384 ble705 ble508 ble501 sav505 sav509 sav510 sav679 wil379 wil504 wil511 wil532; do A="$A $n=$C/$n.pkl"; done
 cd ../depth-ahead
 python3 whales.py whales.csv $A > /dev/null
@@ -24,7 +28,7 @@ python3 ahead.py score development > "$O/ahead-development.txt"
 python3 ahead.py score test > "$O/ahead-test.txt"
 python3 own_past.py table own_past.csv ble384="$C/ble384.pkl" ble705="$C/ble705.pkl" ble508="$C/ble508.pkl" > /dev/null
 python3 own_past.py score own_past.csv > "$O/own-past.txt"
-cp whales.csv ../depth-by-distance/
+cp whales.csv ../depth-by-distance/; cp whales.csv "$O/tables/"
 cd ../depth-by-distance
 python3 distance.py score development > "$O/distance-development.txt"
 python3 distance.py score test > "$O/distance-test.txt"
