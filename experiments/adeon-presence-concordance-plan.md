@@ -38,4 +38,6 @@ The #1857 `dates.csv` remains an external input at its pinned revision: [c40e0cf
 
 ### Dated review correction · 24 December 2026
 
+The registered experiment became T-2008 in [PR #2008](https://github.com/DenisSergeevitch/whales2human/pull/2008).
+
 This frozen plan records the original interpretation. The [#2008 review](https://github.com/DenisSergeevitch/whales2human/pull/2008#pullrequestreview-6488980391) identified an unsupported assumption. A literal `ValidatedSpermWhale=0` establishes only that the worksheet contains no validated sperm-whale mark. Review coverage for those hours is unknown. Withdraw the detector-error estimates, the planned contrasts and their intervals. The revised replay and independent check report four literal label combinations, including blanks as missing, with the original cohort and duplicate rules. The archive-wide BLE audit separately counts marks by deployment, quarter and day/night and compares worksheet header values with the raw counts. It uses the two BLE worksheets for aggregate coverage checks without joining new dates to the inference cohort. The largest cell contains nine sperm-whale marks, below the frozen minimum of ten even before restricting to used dates. Obtain a manual-review file or interval list with explicit checked absences, or conduct new manual review with documented coverage.
