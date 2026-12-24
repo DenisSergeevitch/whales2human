@@ -45,6 +45,7 @@ Rows with "AMAR384" rest on this lander alone, the others mix it with those that
 | | The same, planned test | +0.29 (0.22 to 0.43) | +0.29 (0.22 to 0.43), held |
 | | Beside the own past, 5 min ahead, part of the error | 7% (3 to 12) | **6% (3 to 9)** |
 | | Up and down together, AMAR384 | +0.12 (0.00 to 0.29) | **+0.16 (0.07 to 0.28)**, now as in the planned test on other landers, +0.17 (0.07 to 0.32) |
+| | The same less whales of other recordings within 1.5 hours | +0.02 (-0.05 to 0.08) | **+0.09 (0.02 to 0.18)**, but see below |
 | [Depth by distance](../../theories/failed/depth-by-distance.md) | Near pairs less far pairs, first seasons | +0.52 (0.36 to 0.67) | +0.40 (0.24 to 0.56), held |
 | | The same, planned test | +0.08 (-0.10 to 0.52) | the same, not confirmed |
 | [Newcomers](../../theories/failed/newcomer-depth.md) | Slope on the depth of the hunters, first seasons | +0.50 (0.21 to 0.69) | +0.54 (0.27 to 0.70), held |
@@ -61,6 +62,8 @@ Rows with "AMAR384" rest on this lander alone, the others mix it with those that
 The planned tests of course, side by side and same minute used later seasons without this lander. They do not change. The pace of clicks needs no vertical. The [forecast table](https://github.com/DenisSergeevitch/whales2human/pull/2331) learns from this lander: with the new tracks another whale takes 20% (4 to 36) off the error of the depth in the test, before 21% (7 to 35). Beside the own past it adds 1.5% (0.0 to 3.0), before 1.4% (0.5 to 2.4).
 
 **Other choices of the vertical.** With two periods, or with verticals from the horizon alone, two whales of one recording of AMAR384 give +0.52 and +0.46. Published +0.42, here +0.51.
+
+**One new difference is not a finding.** In 2018 to 2019 whales of one recording now go up and down more alike than whales of the same hour. The other seasons do not agree: +0.09 (0.00 to 0.30) in 2017 to 2018 and **-0.14 (-0.35 to -0.02)** in 2019 to 2020. All three together give +0.04 (-0.02 to 0.10), and the likeness is as high three minutes apart as in the same minute ([output](../lander-moved/moment.txt)). So it still belongs to the [hour and not to the moment](../../discoveries/shared-hour.md). Looked at after the correction, on seasons we had all seen.
 
 ## Other landers
 

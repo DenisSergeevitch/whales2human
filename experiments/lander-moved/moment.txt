@@ -1,0 +1,87 @@
+# after.py, all three seasons, corrected tracks
+all
+as planned                                   +0.173 (+0.101 to +0.270)  1816 pairs, 79 station-days
+same recording, days with both               +0.142 (+0.080 to +0.225)  70 station-days
+other recordings of the hour                 +0.103 (+0.030 to +0.192)  70 station-days
+difference                                   +0.039 (-0.017 to +0.102)  70 station-days
+without ble20200706                          +0.178 (+0.104 to +0.276)  1674 pairs, 78 station-days
+without ble20180911                          +0.180 (+0.103 to +0.279)  1666 pairs, 78 station-days
+without ble20180910                          +0.185 (+0.108 to +0.284)  1532 pairs, 78 station-days
+flat range                                   +0.191 (+0.113 to +0.290)  1814 pairs, 77 station-days
+
+# after.py, 2018-2019
+development
+as planned                                   +0.187 (+0.089 to +0.325)  869 pairs, 33 station-days
+same recording, days with both               +0.149 (+0.060 to +0.261)  29 station-days
+other recordings of the hour                 +0.057 (+0.004 to +0.120)  29 station-days
+difference                                   +0.091 (+0.021 to +0.179)  29 station-days
+without ble20191030                          +0.210 (+0.107 to +0.354)  780 pairs, 32 station-days
+without ble20191031                          +0.205 (+0.096 to +0.354)  706 pairs, 32 station-days
+without ble20181218                          +0.188 (+0.079 to +0.338)  745 pairs, 32 station-days
+flat range                                   +0.188 (+0.081 to +0.320)  875 pairs, 32 station-days
+
+# after.py, 2019-2020
+test
+as planned                                   +0.182 (-0.016 to +0.521)  393 pairs, 24 station-days
+same recording, days with both               +0.188 (-0.008 to +0.535)  22 station-days
+other recordings of the hour                 +0.326 (+0.099 to +0.782)  22 station-days
+difference                                   -0.138 (-0.349 to -0.016)  22 station-days
+without ble20200609                          +0.197 (-0.023 to +0.588)  353 pairs, 23 station-days
+without ble20200626                          +0.205 (-0.031 to +0.602)  321 pairs, 23 station-days
+without ble20200706                          +0.223 (-0.021 to +0.613)  251 pairs, 23 station-days
+flat range                                   +0.153 (-0.022 to +0.420)  393 pairs, 24 station-days
+
+# after.py, 2017-2018
+test
+as planned                                   +0.121 (-0.006 to +0.390)  554 pairs, 22 station-days
+same recording, days with both               +0.063 (-0.026 to +0.213)  19 station-days
+other recordings of the hour                 -0.029 (-0.246 to +0.103)  19 station-days
+difference                                   +0.093 (+0.001 to +0.297)  19 station-days
+without ble20181004                          +0.127 (-0.012 to +0.466)  520 pairs, 21 station-days
+without ble20180911                          +0.147 (-0.013 to +0.505)  404 pairs, 21 station-days
+without ble20180910                          +0.174 (-0.004 to +0.518)  270 pairs, 21 station-days
+flat range                                   +0.186 (+0.027 to +0.544)  546 pairs, 21 station-days
+
+# hour.py score, all three seasons
+course          same recording                         +0.463 (+0.306 to +0.643)  1070 whales, 61 station-days
+course          0.2 to 1.5 hours                       +0.265 (+0.180 to +0.351)  1612 whales, 91 station-days
+course          1.5 to 6 hours                         +0.091 (+0.011 to +0.176)  1482 whales, 66 station-days
+course          three days or more                     +0.002 (-0.011 to +0.016)  1802 whales, 163 station-days
+course          same recording less 0.2 to 1.5 hours   +0.086 (-0.015 to +0.199)   56 station-days
+depth           same recording                         +0.419 (+0.272 to +0.579)  1003 whales, 57 station-days
+depth           0.2 to 1.5 hours                       +0.300 (+0.202 to +0.406)  1503 whales, 84 station-days
+depth           1.5 to 6 hours                         +0.088 (-0.014 to +0.203)  1363 whales, 62 station-days
+depth           three days or more                     -0.015 (-0.021 to -0.010)  1673 whales, 159 station-days
+depth           same recording less 0.2 to 1.5 hours   +0.052 (-0.066 to +0.156)   53 station-days
+vertical speed  same recording                         +0.195 (+0.083 to +0.331)  1003 whales, 57 station-days
+vertical speed  0.2 to 1.5 hours                       +0.111 (+0.023 to +0.209)  1503 whales, 84 station-days
+vertical speed  1.5 to 6 hours                         +0.096 (+0.024 to +0.185)  1363 whales, 62 station-days
+vertical speed  three days or more                     -0.005 (-0.007 to -0.003)  1673 whales, 159 station-days
+vertical speed  same recording less 0.2 to 1.5 hours   +0.150 (+0.016 to +0.333)   53 station-days
+pace            same recording                         +0.367 (+0.243 to +0.518)  2022 whales, 88 station-days
+pace            0.2 to 1.5 hours                       +0.357 (+0.260 to +0.472)  3052 whales, 115 station-days
+pace            1.5 to 6 hours                         +0.229 (+0.133 to +0.354)  2930 whales, 93 station-days
+pace            three days or more                     -0.015 (-0.022 to -0.009)  3369 whales, 192 station-days
+pace            same recording less 0.2 to 1.5 hours   +0.051 (-0.014 to +0.121)   78 station-days
+
+# moves.py, all three seasons
+1807 recordings with a whale, 1110 with two or more
+vertical  within 3 min  +0.173 (+0.101 to +0.270)  1816 pairs, 24769 products, 79 station-days
+turn      0 min apart  -0.019 (-0.102 to +0.064)  584 pairs, 2864 minutes, 37 station-days
+turn      1 min apart  -0.014 (-0.059 to +0.027)  599 pairs, 5131 minutes, 37 station-days
+turn      2 min apart  +0.022 (-0.037 to +0.080)  601 pairs, 4456 minutes, 37 station-days
+turn      3 min apart  -0.001 (-0.067 to +0.066)  601 pairs, 3671 minutes, 37 station-days
+turn      4 min apart  +0.032 (-0.055 to +0.117)  502 pairs, 2791 minutes, 32 station-days
+turn      5 min apart  -0.016 (-0.115 to +0.076)  471 pairs, 2121 minutes, 32 station-days
+vertical  0 min apart  +0.157 (+0.076 to +0.260)  1663 pairs, 4693 minutes, 77 station-days
+vertical  1 min apart  +0.177 (+0.093 to +0.281)  1722 pairs, 8069 minutes, 75 station-days
+vertical  2 min apart  +0.151 (+0.064 to +0.253)  1663 pairs, 6698 minutes, 69 station-days
+vertical  3 min apart  +0.169 (+0.095 to +0.266)  1512 pairs, 5309 minutes, 58 station-days
+vertical  4 min apart  +0.114 (+0.049 to +0.198)  1098 pairs, 3950 minutes, 42 station-days
+vertical  5 min apart  +0.096 (+0.028 to +0.184)  959 pairs, 3037 minutes, 39 station-days
+turn      same minute, 15 to 40 degrees apart  -0.024 (-0.120 to +0.084)  225 pairs, 34 station-days
+vertical  same minute, 15 to 40 degrees apart  +0.161 (+0.063 to +0.292)  616 pairs, 60 station-days
+turn      same minute, 40 to 90 degrees apart  +0.033 (-0.127 to +0.187)  216 pairs, 27 station-days
+vertical  same minute, 40 to 90 degrees apart  +0.099 (-0.003 to +0.211)  653 pairs, 49 station-days
+turn      same minute, 90 to 180 degrees apart  -0.122 (-0.281 to -0.018)  143 pairs, 21 station-days
+vertical  same minute, 90 to 180 degrees apart  +0.099 (-0.014 to +0.240)  394 pairs, 36 station-days
