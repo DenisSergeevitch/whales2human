@@ -26,10 +26,13 @@ Expect a scatter of 3 ms found in .980 of planted sets and 0 ms in .050. The rea
 
 ## T-1374 follow-up (#2314): millisecond quantization
 
-The deterministic bound and its limits are in [the result](quantization-results.md). Run it with a pinned S02 v2 table:
+The deterministic bound and its limits are in [the result](quantization-results.md). The [post hoc review plan](quantization-review-plan.md) covers the phase draws and tighter enclosure. Run these checks with `$S02_CSV` set to the pinned S02 v2 table and the numerical libraries configured for one thread:
 
 ~~~sh
-python -I experiments/inner-clock/quantization.py ../private/pacific_coda_data.csv
-python -I experiments/inner-clock/quantization.py --self-test
-python -I experiments/inner-clock/quantization-check.py ../private/pacific_coda_data.csv
+python -I -X utf8 experiments/inner-clock/quantization.py "$S02_CSV"
+python -I -X utf8 experiments/inner-clock/quantization.py --self-test
+python -I -X utf8 experiments/inner-clock/quantization-check.py "$S02_CSV"
+python -I -X utf8 experiments/inner-clock/quantization-review.py "$S02_CSV"
+python -I -X utf8 experiments/inner-clock/quantization-review.py "$S02_CSV" --check
+python -I -X utf8 experiments/inner-clock/quantization-median-audit.py "$S02_CSV"
 ~~~

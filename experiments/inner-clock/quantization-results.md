@@ -15,7 +15,7 @@ For an additional nearest-millisecond rounding of click times, each ICI can move
 | Lag 1 minus lag 5 | +0.03400264 | [−0.57867794, +0.60859464] |
 | Lag 1 minus lag 2 | +0.00231736 | [−0.57878258, +0.57458141] |
 
-Sequential exclusions were 36 rows with a date string of the wrong length, 8,218 outside the 5–10-click range, 1,097 gap-median outliers, 4,779 retained calls in groups below the eight-call floor, and 8,478 remaining calls outside the long-even stratum. The replay prints those exclusion reasons by date. The enclosure crosses zero for both contrasts. It is therefore **inconclusive about sign**. It does not show that rounding can attain zero or reverse either contrast: the allowed box includes combinations that a shared timestamp grid cannot produce. In 4 of 550 pair-correlation terms for lag 1 minus lag 5 and 5 of 775 terms for lag 1 minus lag 2, the box also fails to certify a strictly positive variance denominator; those terms were conservatively assigned [−1, 1]. They are not evidence that an observed column is constant or that an attainable rounding phase makes it constant. Every leave-one-date-out aggregate enclosure also crosses zero.
+The original binary replay excluded 36 rows with a date string of the wrong length, 8,218 outside the 5–10-click range, 1,097 gap-median outliers, 4,779 retained calls in groups below the eight-call floor, and 8,478 remaining calls outside the long-even stratum. The replay prints those exclusion reasons by date. The enclosure crosses zero for both contrasts. It is therefore **inconclusive about sign**. It does not show that rounding can attain zero or reverse either contrast: the allowed box includes combinations that a shared timestamp grid cannot produce. In 4 of 550 pair-correlation terms for lag 1 minus lag 5 and 5 of 775 terms for lag 1 minus lag 2, the box also fails to certify a strictly positive variance denominator; those terms were conservatively assigned [−1, 1]. They are not evidence that an observed column is constant or that an attainable rounding phase makes it constant. Every leave-one-date-out aggregate enclosure also crosses zero.
 
 ## Post hoc review checks
 
@@ -30,6 +30,17 @@ The tighter bound uses the same ±1 ms per-gap box. Centering is an orthogonal p
 
 In the 150 phase trials, we reconstructed click times from the stored gaps and applied one randomly drawn millisecond-grid phase to the entire call before rounding times and differencing. Lag 1 minus lag 5 ranged from **+0.03044662 to +0.03764328**, with zero nonpositive trials. The review's particular draws gave +0.0308 to +0.0377. Exact phase-grid rounding and direct Pearson calculations reproduced our trial summary. An independent parser and raw-moment calculations reproduced the tightened enclosures and fallback counts.
 
+### Post hoc audit of the 50% cutoff
+
+The [follow-up owner review](https://github.com/DenisSergeevitch/whales2human/pull/2314#pullrequestreview-6489729953) identified four rows counted among the 1,097 median outliers whose largest exact deviation was exactly 50%. Evaluating `abs(gap / median - 1)` in binary floating point gave `0.5000000000000002` for all four. The written rule excludes deviations strictly greater than 50%, so an exact comparison using the stored decimal gaps retains them at that step.
+
+| Median comparison | Median outliers | Calls below eight-call group floor | Calls outside long-even stratum |
+| --- | ---: | ---: | ---: |
+| Original binary replay | 1,097 | 4,779 | 8,478 |
+| Exact decimal audit | 1,093 | 4,781 | 8,480 |
+
+Two recovered rows fall below the group floor and two are outside the long-even stratum. The [independent cutoff audit](quantization-median-audit.py) compares source-row membership for all 75 eligible groups, comprising 1,629 calls on 32 dates. Both screens select identical members. The original score and both uncertainty enclosures therefore still apply. To reproduce the audit, run `python -I -X utf8 experiments/inner-clock/quantization-median-audit.py "$S02_CSV"` with the pinned input.
+
 ## Scope
 
 The verdict about the sign under all phases remains **inconclusive**. The phase trials describe one random sampling of counterfactual extra rounding on the stored values. They cannot certify a sign for all phase choices. The tighter certificate still covers independent gap changes that cannot arise from any common grid. It supplies no attainable reversal. The CSV has mixed stored precision and does not identify the original sample clock. A next test could search the feasible shared-phase choices for an attainable reversal, or compare with independently marked or native sample timestamps. This reanalysis gives no evidence about a listener or the biological timing mechanism. T-1374's random click perturbation and T-975's 17 rounded order descriptors remain separate earlier analyses.
@@ -38,17 +49,17 @@ Original researchers: Taylor A. Hersh, Shane Gero, Luke Rendell, Maurício Canto
 
 ## Replay
 
-From the worktree, with the pinned file at ../private/pacific_coda_data.csv:
+From the worktree, set `$S02_CSV` to the pinned input.
 
 ~~~sh
-python -I experiments/inner-clock/quantization.py ../private/pacific_coda_data.csv
-python -I experiments/inner-clock/quantization.py --self-test
-python -I experiments/inner-clock/quantization-check.py ../private/pacific_coda_data.csv
+python -I -X utf8 experiments/inner-clock/quantization.py "$S02_CSV"
+python -I -X utf8 experiments/inner-clock/quantization.py --self-test
+python -I -X utf8 experiments/inner-clock/quantization-check.py "$S02_CSV"
 ~~~
 
 The independent standard-library checker is published beside the scorer and does not import it. It reproduced the 75 groups, 1,629 calls, 32 dates, both point estimates, both certified enclosures and denominator-fallback counts. The synthetic checks passed: 256 endpoint combinations, 1,000 interior perturbations, exact-correlation enclosure, zero/near-zero variance fallback and weighted aggregation. The replay prints exclusions by reason and date; no event-level rows are emitted.
 
-Set $S02_CSV to the pinned CSV and replay both review checks with one thread.
+Replay both review modes with one thread.
 
 ~~~sh
 python -I -X utf8 experiments/inner-clock/quantization-review.py "$S02_CSV"
