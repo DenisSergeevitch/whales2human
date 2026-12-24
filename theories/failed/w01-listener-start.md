@@ -231,6 +231,12 @@ W01 remains a forecast of how soon an annotated rapid sequence ends.
 This test asked a different question: whether that slowdown predicts
 another voice's next start.
 
+## Pre-confirmation selection audit
+
+[@SeiOkami](https://github.com/SeiOkami) with OpenAI Codex · [#1915](https://github.com/DenisSergeevitch/whales2human/pull/1915) · [plan](../../experiments/w01-preconfirmation-plan.md) · [report and replay](../../experiments/w01-preconfirmation.md).
+
+The T-463 clock began at the click that completed a 100 ms gap, although a listener could first hear the gap reach 100 ms before that click. On the prefix-only rule, 101 screened S01 codas yielded two click-nine boundary cases and 68 later warnings. No other-role start was listed in the open interval from the 100 ms deadline to the completing click. An other-role start was listed within ten seconds for 55 of 68 warning windows, but this partial table does not say whether an unlisted start was absent. The T-463 recipient-history filter retained 33 later starts, all after the completing click; 29 opportunities failed its recipient eligibility rule and six had no listed start. The exact T-463 whole-coda minimum gives 67 later warnings; the difference is one coda with a <15 ms gap after the first eight gaps and before its warning. The same-day duplicate screen is retrospective, not a cue available to a listener. This is a selector audit on spent S01 annotations; it does not establish hearing, response, identity or silence, and does not change the T-463 failure or W01.
+
 ## Replay
 
 ```sh
