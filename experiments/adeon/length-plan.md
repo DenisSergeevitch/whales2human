@@ -22,7 +22,7 @@ The recorders of 2017-2018 were sampled at 8 kHz, too low for this measure. Whil
 
 **Development** ([output](length-development.txt)): whales with company have a clear spacing in 38% of cases, middle 3.07 ms. Likeness of length +0.46 (0.28 to 0.63) on 48 station-days, whales of other days -0.04. Longer whales click more slowly. With length taken out, the likeness of pace falls from +0.44 to +0.31 (0.13 to 0.47).
 
-**Tried to break it in development.** The spacing does not go with the angle above the horizon (r +0.06), the distance (-0.06) or the depth (-0.05), so it is no reflection from the sea floor. It goes with noise (r -0.42 and -0.26 in the two seasons). With noise and loudness taken out the likeness of length is +0.44 (0.24 to 0.63). Whales on opposite sides of the recorder are as alike as neighbours (+0.63 and +0.30), so clicks of one whale in the beam of the other do not make it.
+**Tried to break it in development.** The spacing does not go with the angle above the horizon (r +0.06), the distance (-0.06) or the depth (-0.05), so it is no reflection from the sea floor. *(Note of 24 December 2026: the figure for depth was wrong. Among these whales log spacing and depth go together by r -0.24, -0.36 to -0.09, [output](length-depth.txt). Within one recording it is +0.04. The rules below are unchanged.)* It goes with noise (r -0.42 and -0.26 in the two seasons). With noise and loudness taken out the likeness of length is +0.44 (0.24 to 0.63). Whales on opposite sides of the recorder are as alike as neighbours (+0.63 and +0.30), so clicks of one whale in the beam of the other do not make it.
 
 ## Rules
 
