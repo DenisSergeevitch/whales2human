@@ -51,6 +51,14 @@ The first row would read "does not transfer" if the calls were real. False calls
 
   *Corrected on 23 December after review. The first version said that a four-click coda of one caller followed a five-click coda of another all three times.*
 
+## Within-hour timing check
+
+In [#2012](https://github.com/DenisSergeevitch/whales2human/pull/2012), @SeiOkami tested the same 82 accepted coda detections in the same 40 selected hours. Four events in the first 50 s, which selected those hours, were excluded. The remaining 78 had 174 within-hour pairs more than 8 and less than 60 s apart, against a conditional-uniform mean of 20.79 (95% simulated range 13–30; one-sided p = 0.00001). All 36 encounter omissions retained an observed/expected ratio above 6.09, and an independent direct-pair recount agreed.
+
+This is clustering in accepted detections on one S6 recorder, not independent confirmation of whale behavior. Conditioning on each hour's count removes between-hour/night composition only; local activity, presence, mixing, masking, false detections and missed calls remain. It does not identify callers or a listener, and changes no discovery or progress check. See the [frozen plan](../../experiments/gulf-coda-bursts-plan.md), [replay and recount](../../experiments/README.md#codas-in-the-gulf-of-mexico), and [summary](../../experiments/gulf-coda-bursts.txt).
+
+**Post-hoc checks after scoring.** Two hours contain 49 of the 78 retained events and 169 of 174 primary pairs: 34 starts and 103 pairs in the 9 July 10:55 hour, and 15 starts and 66 pairs in the 28 June 10:49:44 hour. Removing every start before 200 s still leaves 59 events and 108 pairs (conditional-uniform mean 16.44, simulated mean 16.45, 95% range 9–25, p = 0.00001). Greedily merging starts less than 1 s apart, retaining the earlier start, leaves 72 events and 132 pairs. Wider post-hoc bands also show excess at 60–120 s (72 vs 23.59 expected) and 300–600 s (241 vs 105.67), while 200–300 s is below expectation (9 vs 37.50). The signal is concentrated in two hours and extends beyond the planned 8–60 s band; it does not show specificity to that interval. These checks remain vulnerable to within-hour bouts and changing occupancy or acoustic conditions. Full counts and rules are in the [post-hoc replay](../../experiments/gulf-coda-bursts-posthoc.txt).
+
 ## Second count
 
 A separate agent of the same model wrote [its own program](../../experiments/gulf_codas_recount.py) from the plan and the tables, without our code or results. [It finds](../../experiments/gulf-codas-recount.txt) 1.17 (0.95 to 1.46) for joining and 0.56 (0.47 to 0.64) for the order, both undetermined, and the same 82 codas. **For the W01 rule it gets a gain of 0.21 (−0.01 to 0.42), undetermined.** How the echo rule is read decides on which side of zero that interval ends, one more reason not to claim it. It started from the same calls, so it cannot catch a fault of the program that found them.
