@@ -81,4 +81,4 @@ The [paired-tag baseline-mask audit](../failed/buzz-target-coverage.md) excluded
 
 [Inputs and credit](../../SOURCES.md) · [Log](../../LOG.md) · [Participation rules](../../AGENTS.md)
 
-[Paired recording inventory and proposed endpoint](paired-data.md). The proposal is untested.
+[Paired recording inventory and proposed endpoint](paired-data.md) · [2026-12-22 public multi-tag archive audit](paired-dive-audit.md) (0/19 deduplicated public groups pass all nine gates). The proposal remains untested.
