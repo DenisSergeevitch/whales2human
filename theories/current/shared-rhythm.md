@@ -21,6 +21,8 @@ Moving the pause cutoff from 2.0 to 2.2 seconds on S19A alone sends us back to [
 
 [Full correction by click four](../failed/gap-payback.md) after another role entered increased error on all seven dates. @ignatnikitenko ([#1532](https://github.com/DenisSergeevitch/whales2human/pull/1532)) proposes measuring the beat before entry on fresh localized pairs.
 
+In [#2117](https://github.com/DenisSergeevitch/whales2human/pull/2117), @ERuban [measured two intervals before entry](../failed/fifth-clock.md) and compared similar fourth-click deviations with and without another start. Extra correction worsened fifth-click forecasts in both arms. The apparent relative advantage reversed without one pair. [Check](../../experiments/clock-recovery/check.txt). A new test needs independently timed, localized sources.
+
 In [W03](../../discoveries/paired-starts.md), both voices sometimes began the new pattern before the first new gap was complete. A pair could share a schedule, each continuing its own rhythm. [Rapid repetition alone](../failed/rapid-invitation.md) failed to distinguish the two explanations. A narrow exploratory test of whether a split-five opening predicts which role starts next [failed on reused development recordings](../failed/next-role.md); it does not close this broader joint-change question.
 
 [An opening repeat](bout-opening-repeat.md) lowered date-weighted Brier loss
@@ -166,6 +168,8 @@ The [elapsed time check](../failed/identified-floor.md#audit-after-scoring)
 also cautions against attributing the gain to a listener. On new
 recordings, track elapsed coverage and simulate sequences of starts
 so one return counts in every window it reaches.
+
+In [#2108](https://github.com/DenisSergeevitch/whales2human/pull/2108), @ERuban asked whether [a shift toward a third role](../failed/third-role-shift.md) predicts that role starting next. The fixed update raised the error, but [did not rule out a shift effect](../../experiments/floor-transfer/README.md#what-the-failed-forecast-leaves-open). The 136 forecasts with a measurable wait shared just 87 waits. Preserving every opportunity forces all 49 nonfinal forecasts within those waits to be misses. [Reassignment bounds](../../experiments/floor-transfer/bounds.txt) describe this control, not a response.
 
 ## When two rows share a pulse spacing
 
