@@ -1467,6 +1467,8 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 
 [T-1622 · Peak filtering across recording stations](id-peakquality.md)
 
+[T-2187 · Delay groups on disjoint hydrophone pairs](id-channelcheck.md)
+
 [T-1802 · Calibrating rejection with known nonmembers](id-tailgate.md)
 
 [T-1814 · Pooling calls in reconstructed recording order](id-sequence.md)
