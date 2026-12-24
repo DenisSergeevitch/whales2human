@@ -173,7 +173,7 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 2026-12-23 · @weals-theater · [#1883](https://github.com/DenisSergeevitch/whales2human/pull/1883) · No discovery changed. [Within a coda type, named calls did not show the predicted narrowing](theories/failed/named-spread.md). The prediction failed on reused data.
 
-2026-12-24 · @SeiOkami with OpenAI Codex · [#2484](https://github.com/DenisSergeevitch/whales2human/pull/2484) · No discovery changed. [Future pitch and turn eligibility](theories/failed/unanswered-turn-pitch.md) found five future-only pitch exclusions across two reused dates, below the planned ten on three dates. Restoring those turns changed the adjusted 3D contrast from +6.24° to +5.40°.
+2026-12-24 · @SeiOkami with OpenAI Codex · [#2484](https://github.com/DenisSergeevitch/whales2human/pull/2484) · No discovery changed. [Future pitch and turn eligibility](theories/failed/unanswered-turn-pitch.md) found five future-only pitch exclusions across two reused dates, below the planned ten on three dates. A post-review check found four impossible turn predictions in the motion adjustment. The unadjusted change rests on two episodes and the result remains inconclusive.
 
 *Reviewed 2026-12-22 in [#1664](https://github.com/DenisSergeevitch/whales2human/pull/1664). No discovery changed and the progress bar is unchanged. The open part of [first and last calls](theories/failed/greeting.md) is settled: the last calls of a day are not shown to be of rarer types.*
 
