@@ -67,6 +67,22 @@ See the [joint acceleration replay](../theories/current/conductor.md#coverage-an
 
 See the [full-turn replay](../theories/current/tempo-loop.md#coverage-and-replay) for S01 acceleration sequences.
 
+## T-2004 Depth retracing
+
+[Plan](next-dives-plan.md) · [Report](../theories/failed/next-dives.md) · [Archive search](next-dives-archive.md)
+
+Run `python3 -I experiments/next_dives.py /path/to/Supplementary_data.Rdata`
+with Python 3.12, rdata 0.11.2, pandas 2.2.3 and NumPy 2.2.6.
+Use [S160W](../SOURCES.md#s160w-norway-2019-paired-tags) at 0a36e4c7.
+The script checks the digest and reads numeric UTC seconds despite R
+class warnings. Expect 723 forecasts, 260 misses and gain 0.017451 m².
+Append `--misses` for local nominal errors with UTC epoch milliseconds.
+Run `python3 -I experiments/next_dives_check.py /path/to/Supplementary_data.Rdata`
+to check the largest loss and separate stroke from depth disagreements.
+Expect 123 depth disagreements among 123 total disagreements on 250.
+No manual scoring.
+
+
 ## T-1954 · Rank spacing in hunting sperm whales
 
 [T-1954 failed prediction](../theories/failed/rank-spacing.md) · [Frozen plan](rank-spacing/plan.md) (`fb475780d`) · [Scorer](rank-spacing/score.py) · [Second program by the same agent](rank-spacing/check.py) · [Recount by another agent](rank-spacing/recount.py) · [What the interval excludes](rank-spacing/power.py) · [Plot script](rank-spacing/plot.py) · [Figure](rank-spacing/spacing.png) · [ADEON3 dev file hashes](rank-spacing/dev-files.csv).
@@ -1514,6 +1530,8 @@ Expected: 23,429 typed 3–10-click calls and 672 untyped 11–29-click calls, i
 [T-1971 · Clicks in a hunt and the size of the whale](equal-clicks/README.md)
 
 [T-1985 · A long call to begin with](long-hello/README.md)
+
+[T-1993 · Lying on a side to look sideways](roll-to-look/README.md)
 
 [T-1017 · Replay the two-tag spectral comparison](spectral-imitation.md#replay) · Inconclusive across dates.
 
@@ -16301,6 +16319,8 @@ Counting actual bins corrected the inventory without changing scores.
 ## Neighbour clicks
 
 [T-1755 · One sonar for two](one-sonar/README.md)
+
+[T-2003 · Hunting pace of two tagged whales](day-pace/README.md)
 
 [T-1760 · A newcomer among hunting whales](newcomer/README.md)
 
@@ -47103,6 +47123,17 @@ python -I experiments/gulf_interval_heaping_check.py
 
 Expect 181 eligible calls (52 judged positive, 129 rejected) and seven matched pairs. Four dates meet the three-date minimum. Seven pairs from four hours fall short of 15 pairs and five hours. The paired difference is +0.0357 (encounter-bootstrap 95% 0.0000–0.0577), below the +0.10 effect gate. One 79.0 ms gap produces the entire difference. The independent check agrees. The [report](gulf-interval-heaping.md#review-checks-and-export-precision) gives the breakdown and the 9.7% whole-millisecond baseline across exported four- and five-click codas. Verdict: under-supported.
 
+## T-2010 Map Task role-direction control
+
+[T-1533 follow-up](../theories/failed/content-test.md#role-direction-check-2010) · [Frozen plan](task-role-control-plan.md) · Reuses the HCRC Map Task v2.2 annotations in [S1533M](../SOURCES.md#s1533m-map-task-dialogues), CC BY-SA 4.0. Keep the archive outside the repository; no transcript rows or words are published. Python 3.11+, NumPy. Set `MAPTASK_ZIP` to the pinned archive.
+
+```sh
+python3 -I experiments/task_role_control.py --archive "$MAPTASK_ZIP" --samples 200 --turns 99
+python3 -I experiments/task_role_control_check.py --archive "$MAPTASK_ZIP" --turns 99 --samples experiments/task-role-control-samples.csv --loo experiments/task-role-control-loo.csv
+```
+
+Expect 200/200 samples passing coverage (minimum matched direction count 404), `g→f` hits 0.575, `f→g` 0.875, and leave-one-group-out gaps −0.295 to −0.440 (all eight in the same direction; median absolute gap 0.390). The checker independently validates archive SHA, licence and group manifest, then recomputes coverage, hit-share and threshold summaries from the derived score rows. This reuses the eight Map Task groups already used by T-1533 and is not an independent replication.
+
 ## Hawaii false-alarm place-cap audit
 
 [T-1764 audit](hawaii-false-alarm-design-audit.md) replays the S08 false-alarm frame and judges from [#1764](https://github.com/DenisSergeevitch/whales2human/pull/1764). It needs only the committed derived CSVs, no audio or third-party packages.
@@ -47893,3 +47924,15 @@ Full audio streaming from ETH WebDAV (or `--local-dir`) uses frozen `experiments
 python3 -I experiments/s09_3of4_pace.py "$WORKDIR" --wave calib --no-score
 python3 -I experiments/s09_3of4_pace_check.py "$WORKDIR" --wave calib --no-score
 ```
+
+## Paired response
+
+[T-2014 result](../theories/failed/paired-response.md) · [Plan](paired-response-plan.md) · [Archive screen](paired-response-archive.md). Put the [S19A CSV](../SOURCES.md#s19a-retagged-deployment) and eight [S06 v2](../SOURCES.md#s06-depth-and-posture) files named in the first four plan rows together in ROOT, flat, using names like `sw14_119aprh10.mat`. The script checks SHA-256 via [paired swing](paired_swing.py). Tested with Python 3.12.15, NumPy 2.5.5 and SciPy 1.18.1.
+
+```sh
+python3 -I experiments/paired_response.py --test
+python3 -I experiments/paired_response.py ROOT
+```
+
+Expect ok, 24/8/78/48/0 nominal links, 25 matches, 9 controls and +0.19245° contrast. Each nominal line gives B CSV lines (header 1), current and future means, contrast and signed differences in A then B depth, pitch and their rates, gap and decision time. Shift reports list changed matches and reversals. No manual scoring.
+
