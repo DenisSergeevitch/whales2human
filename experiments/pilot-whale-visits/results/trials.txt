@@ -1,0 +1,19 @@
+nothing                                                fewer 0.03 more 0.02 no 0.95 undecided 0.00 | missing +0.002 sd 0.060 mirror -0.006 range off 0 0.07 visits 138
+visitors hide all clicks while they click              fewer 0.01 more 0.02 no 0.97 undecided 0.00 | missing -0.001 sd 0.058 mirror -0.003 range off 0 0.08 visits 137
+visitors come where sperm whales are few               fewer 0.00 more 0.00 no 0.67 undecided 0.33 | missing +0.081 sd 0.071 mirror +0.178 range off 0 0.25 visits 105
+visitors come where sperm whales are many              fewer 0.00 more 0.01 no 0.98 undecided 0.01 | missing -0.058 sd 0.046 mirror -0.143 range off 0 0.28 visits 183
+sperm whale clicks taken for pilot whales              fewer 0.00 more 0.00 no 0.96 undecided 0.04 | missing -0.101 sd 0.039 mirror -0.238 range off 0 0.65 visits 172
+30% of visits: clicks hidden before and after alike    fewer 0.01 more 0.03 no 0.93 undecided 0.03 | missing -0.005 sd 0.065 mirror -0.011 range off 0 0.06 visits 97
+15% of visits silence all                              fewer 0.47 more 0.00 no 0.37 undecided 0.16 | missing +0.144 sd 0.061 mirror -0.004 range off 0 0.68 visits 138
+25% of visits silence all                              fewer 0.88 more 0.00 no 0.02 undecided 0.10 | missing +0.241 sd 0.059 mirror -0.007 range off 0 0.97 visits 138
+35% of visits silence all                              fewer 0.99 more 0.00 no 0.00 undecided 0.01 | missing +0.346 sd 0.059 mirror +0.000 range off 0 1.00 visits 137
+50% of visits silence all, back after 1 h              fewer 0.97 more 0.00 no 0.03 undecided 0.00 | missing +0.192 sd 0.050 mirror -0.366 range off 0 0.98 visits 137
+25% of visits bring sperm whales that click on         fewer 0.00 more 0.92 no 0.07 undecided 0.01 | missing -0.189 sd 0.053 mirror +0.158 range off 0 0.92 visits 138
+--- Risso's dolphins, 100 sets a row
+nothing                                                fewer 0.01 more 0.01 no 0.98 undecided 0.00 | missing -0.006 sd 0.050 mirror +0.009 range off 0 0.07 visits 241
+15% of visits silence all                              fewer 0.62 more 0.00 no 0.33 undecided 0.05 | missing +0.151 sd 0.051 mirror +0.007 range off 0 0.86 visits 238
+25% of visits silence all                              fewer 0.99 more 0.00 no 0.00 undecided 0.01 | missing +0.254 sd 0.049 mirror +0.005 range off 0 1.00 visits 240
+--- small dolphins, 100 sets a row
+nothing                                                fewer 0.00 more 0.00 no 1.00 undecided 0.00 | missing -0.001 sd 0.037 mirror -0.003 range off 0 0.05 visits 348
+15% of visits silence all                              fewer 0.82 more 0.00 no 0.18 undecided 0.00 | missing +0.154 sd 0.040 mirror -0.002 range off 0 0.97 visits 348
+25% of visits silence all                              fewer 0.97 more 0.00 no 0.02 undecided 0.01 | missing +0.248 sd 0.038 mirror +0.015 range off 0 1.00 visits 345
