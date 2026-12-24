@@ -13709,6 +13709,46 @@ Expect no scorable dates under the two-wearer requirement. Excluding
 all cross-tag matches leaves 24 triples (20 with the buffer). Equal-date
 errors for repeat and halfway are 13.745 and 18.344 ms before the buffer.
 
+## Two spare hydrophones
+
+[T-2504](../theories/failed/bombyx-witness.md) · [plan](bombyx-witness-plan.md) · [BOMBYX2](../SOURCES.md#sbx2-bombyx2) · [manifest](bombyx-witness.sha256). Python 3.12.10, NumPy 2.5.1 and SciPy 1.18.1. From the repository root in a POSIX shell, use an empty directory outside the checkout for six 40 s ranges, 614.4 MB total. Keep it for repeat runs. The manifest gives the digest of just the interleaved PCM, first second and archive path. No manual labels.
+
+```sh
+set -eu
+D=$(mktemp -d)
+python3 -I - "$D" <<'PY'
+from hashlib import sha256
+from pathlib import Path
+from urllib.request import Request, urlopen
+import sys
+
+root = "https://cian.lis-lab.fr/pub/BOMBYX2/"
+for line in Path("experiments/bombyx-witness.sha256").read_text().splitlines():
+    digest, start, name = line.split()
+    path = Path(sys.argv[1]) / (Path(name).name[:15] + ".pcm")
+    first = 44 + int(start)*2560000
+    if not path.exists():
+        parts = []
+        for pos in range(first, first+102400000, 10240000):
+            span = f"{pos}-{pos+10239999}"
+            req = Request(root+name, headers={"Range": "bytes="+span})
+            with urlopen(req, timeout=90) as r:
+                if r.status != 206 or not r.headers["Content-Range"].startswith("bytes "+span+"/"):
+                    raise ValueError(name)
+                parts.append(r.read(10240001))
+        data = b"".join(parts)
+        if sha256(data).hexdigest() != digest:
+            raise ValueError(name)
+        path.write_bytes(data)
+    print(name, start, path.stat().st_size)
+PY
+python3 -I experiments/bombyx_witness.py "$D"
+```
+
+Expect 1,339 peaks, 763 main matches, no eligible histories in 30 blocks. The return result reads `own swapped days 0 0 0 deletions [0, 0, 0, 0] pass False`. Diagnostics give `any_four` 5, `possible_pair` 0, `missed_bound` 9 and `with_lag_limit` 1. A count absent in a date row is zero. Counterexamples and endpoint times use samples from each block start. Use the [project scores](../SOURCES.md#sbx2-bombyx2) only to check selection as described in the plan. No table needed for replay.
+
+The later calibration uses the same command. Expect 652 peaks on four channels, 419 on five, and 392 comparable errors. Mean absolute errors in samples are `[43.317, 69.635]` for fit and copy. Of 23 blocks with a candidate pair, 10 have both measurements and eight have separated predictions. There are no paired wins. The last line gives 0, 1, 0, 0 net wins on refitting without each date in order and `pass False`.
+
 ## BOMBYX two gaps
 
 [Result](../theories/failed/bombyx.md) · [plan and hashes](bombyx-plan.md)
