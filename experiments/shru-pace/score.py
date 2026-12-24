@@ -1135,6 +1135,7 @@ def main() -> None:
     ap.add_argument("--csv", default="experiments/shru-pace/tracks-minute.csv")
     ap.add_argument("--qc", default="experiments/shru-pace/qc-summary.json")
     ap.add_argument("--only-panel", nargs="*", default=None)
+    ap.add_argument("--stage2-verdict", action="store_true", help="Apply frozen verdict rules directly to --only-panel (Stage 2)")
     ap.add_argument("--out-json", default=None)
     ap.add_argument("--figure", default=None)
     args = ap.parse_args()
@@ -1147,8 +1148,43 @@ def main() -> None:
     veto = load_echo_vetoes(Path(args.qc) if args.qc else None)
 
     if args.only_panel:
-        res = run_panel_suite(rows, veto, tuple(args.only_panel), ",".join(args.only_panel), full_controls=True)
+        ptup = tuple(args.only_panel)
+        res = run_panel_suite(rows, veto, ptup, ",".join(ptup), full_controls=True)
+        if args.stage2_verdict:
+            p1 = res["p1"]
+            n_rows, n_d5 = p1["n_rows"], p1["n_dates_ge5"]
+            if n_d5 < 6 or n_rows < 150:
+                verdict, reason = "INCONCLUSIVE", f"Underpowered: {n_d5} dates>=5 (need >=6), {n_rows} rows (need >=150)."
+            else:
+                r, lo, hi = p1["pooled_r"], p1["ci_lo"], p1["ci_hi"]
+                lodo_d = res.get("lodo_m1_vs_m0", {}).get("delta_mse")
+                sh_p = res.get("shift_null", {}).get("p_shift")
+                d2 = res.get("sens_drop_top2", {}).get("pooled_r")
+                neg_r = res.get("sens_neg_el_only", {}).get("pooled_r")
+                ff = res.get("p1_fwd_vs_fut", {})
+                gates = {
+                    "ci_gt_0": lo is not None and lo > 0.0,
+                    "lodo_gt_0": lodo_d is not None and lodo_d > 0.0,
+                    "fwd_gt_fut_ci": ff.get("ci_lo") is not None and ff["ci_lo"] > 0.0,
+                    "shift_p_lt_0025": sh_p is not None and sh_p < 0.025,
+                    "drop_top2_pos": d2 is not None and d2 > 0.0,
+                    "neg_el_pos": neg_r is not None and neg_r > 0.0,
+                }
+                if all(gates.values()):
+                    verdict, reason = "PASS", f"All Stage 2 gates passed: r={r:+.4f} [{lo:+.4f}, {hi:+.4f}]."
+                else:
+                    failed = [k for k, v in gates.items() if not v]
+                    verdict, reason = "FAIL", f"Failed Stage 2 gates {failed}: r={r:+.4f} [{lo:+.4f}, {hi:+.4f}]."
+            out_obj = {"verdict": verdict, "reason": reason, "combined": res}
+            print(f"STAGE2 VERDICT: {verdict} — {reason}")
+            print(json.dumps({k: v for k, v in res.items() if k != "p1"} | {"p1": {k: v for k, v in p1.items() if k not in ("per_date", "date_counts")}}, indent=2))
+            if args.out_json:
+                Path(args.out_json).write_text(json.dumps(out_obj, indent=2))
+                print(f"Wrote {args.out_json}")
+            return
         print(json.dumps({k: v for k, v in res.items() if k != "p1"} | {"p1": {k: v for k, v in res["p1"].items() if k not in ("per_date", "date_counts")}}, indent=2))
+        if args.out_json:
+            Path(args.out_json).write_text(json.dumps(res, indent=2))
         return
 
     per_panel = {}

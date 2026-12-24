@@ -1,0 +1,249 @@
+{
+  "verdict": "INCONCLUSIVE",
+  "reason": "Underpowered: 0 dates>=5 (need >=8), 4 rows (need >=200).",
+  "combined": {
+    "label": "combined_primary",
+    "panels": [
+      "panel1_canyon2018",
+      "panel2_canyon2019",
+      "panel3_slope2019"
+    ],
+    "p1": {
+      "n_rows": 4,
+      "n_dates": 1,
+      "n_dates_ge5": 0,
+      "n_dates_eq_r": 0,
+      "pooled_r": null,
+      "ci_lo": null,
+      "ci_hi": null,
+      "eq_date_r": null,
+      "per_date": {},
+      "date_counts": {
+        "canyon_2018:2018-09-19": 4
+      }
+    },
+    "lodo_m1_vs_m0": {
+      "mse0": null,
+      "mse1": null,
+      "delta_mse": null,
+      "eq_date_delta_mse": null
+    },
+    "lodo_m2_vs_m0": {
+      "mse0": null,
+      "mse1": null,
+      "delta_mse": null,
+      "eq_date_delta_mse": null
+    },
+    "p1_level_a": NaN,
+    "p1_fwd_vs_fut": {
+      "n_rows": 2,
+      "r_fwd": null,
+      "r_fut": null,
+      "diff": null,
+      "ci_lo": null,
+      "ci_hi": null
+    },
+    "p1_time_reversal": {
+      "n_fwd": 4,
+      "n_rev": 2,
+      "r_fwd": null,
+      "r_rev": null,
+      "diff": null,
+      "ci_lo": null,
+      "ci_hi": null
+    },
+    "p2_steering": {
+      "n_rows": 4,
+      "r_d_ici_a": null,
+      "r_tilt_d_el": null
+    },
+    "p3_discrete": {
+      "n_pause_exposed": 2,
+      "n_ordinary": 4,
+      "b_pause_rate_after_a_pause": 0.0,
+      "b_pause_rate_ordinary": 0.0,
+      "b_dici_after_a_pause": 0.12113,
+      "b_dici_ordinary": 0.04518,
+      "n_accel_exposed": 0,
+      "b_dici_after_a_accel": null,
+      "b_dici_after_a_nonaccel": 0.04518
+    },
+    "p4_baseline": {
+      "n_rows": 4,
+      "ici_r": null,
+      "el_r": null
+    },
+    "shift_null": {
+      "p_shift": null,
+      "null_mean": null,
+      "null_sd": null,
+      "null_q95": null
+    },
+    "other_date_decoy": {
+      "n_rows": 11,
+      "p1_pooled_r": null
+    },
+    "sens_neg_el_only": {
+      "n_rows": 0,
+      "n_dates": 0,
+      "n_dates_ge5": 0,
+      "pooled_r": null,
+      "ci_lo": null,
+      "ci_hi": null,
+      "eq_date_r": null
+    },
+    "sens_low_airgun": {
+      "n_rows": 0,
+      "n_dates": 0,
+      "n_dates_ge5": 0,
+      "pooled_r": null,
+      "ci_lo": null,
+      "ci_hi": null,
+      "eq_date_r": null
+    },
+    "sens_sep_010": {
+      "n_rows": 4,
+      "n_dates": 1,
+      "n_dates_ge5": 0,
+      "n_dates_eq_r": 0,
+      "pooled_r": null,
+      "ci_lo": null,
+      "ci_hi": null,
+      "eq_date_r": null
+    },
+    "sens_sep_015": {
+      "n_rows": 4,
+      "n_dates": 1,
+      "n_dates_ge5": 0,
+      "n_dates_eq_r": 0,
+      "pooled_r": null,
+      "ci_lo": null,
+      "ci_hi": null,
+      "eq_date_r": null
+    }
+  },
+  "panels": {
+    "panel1_canyon2018": {
+      "label": "panel1_canyon2018",
+      "panels": [
+        "panel1_canyon2018"
+      ],
+      "p1": {
+        "n_rows": 4,
+        "n_dates": 1,
+        "n_dates_ge5": 0,
+        "n_dates_eq_r": 0,
+        "pooled_r": null,
+        "ci_lo": null,
+        "ci_hi": null,
+        "eq_date_r": null,
+        "per_date": {},
+        "date_counts": {
+          "canyon_2018:2018-09-19": 4
+        }
+      },
+      "lodo_m1_vs_m0": {
+        "mse0": null,
+        "mse1": null,
+        "delta_mse": null,
+        "eq_date_delta_mse": null
+      },
+      "lodo_m2_vs_m0": {
+        "mse0": null,
+        "mse1": null,
+        "delta_mse": null,
+        "eq_date_delta_mse": null
+      },
+      "p1_level_a": NaN,
+      "p1_fwd_vs_fut": {
+        "n_rows": 2,
+        "r_fwd": null,
+        "r_fut": null,
+        "diff": null,
+        "ci_lo": null,
+        "ci_hi": null
+      },
+      "p1_time_reversal": {
+        "n_fwd": 4,
+        "n_rev": 2,
+        "r_fwd": null,
+        "r_rev": null,
+        "diff": null,
+        "ci_lo": null,
+        "ci_hi": null
+      },
+      "p2_steering": {
+        "n_rows": 4,
+        "r_d_ici_a": null,
+        "r_tilt_d_el": null
+      },
+      "p3_discrete": {
+        "n_pause_exposed": 2,
+        "n_ordinary": 4,
+        "b_pause_rate_after_a_pause": 0.0,
+        "b_pause_rate_ordinary": 0.0,
+        "b_dici_after_a_pause": 0.12113,
+        "b_dici_ordinary": 0.04518,
+        "n_accel_exposed": 0,
+        "b_dici_after_a_accel": null,
+        "b_dici_after_a_nonaccel": 0.04518
+      },
+      "p4_baseline": {
+        "n_rows": 4,
+        "ici_r": null,
+        "el_r": null
+      }
+    },
+    "panel2_canyon2019": {
+      "label": "panel2_canyon2019",
+      "panels": [
+        "panel2_canyon2019"
+      ],
+      "p1": {
+        "n_rows": 0,
+        "n_dates": 0,
+        "n_dates_ge5": 0,
+        "pooled_r": null,
+        "ci_lo": null,
+        "ci_hi": null,
+        "eq_date_r": null
+      }
+    },
+    "panel3_slope2019": {
+      "label": "panel3_slope2019",
+      "panels": [
+        "panel3_slope2019"
+      ],
+      "p1": {
+        "n_rows": 0,
+        "n_dates": 0,
+        "n_dates_ge5": 0,
+        "pooled_r": null,
+        "ci_lo": null,
+        "ci_hi": null,
+        "eq_date_r": null
+      }
+    },
+    "panel4_slope2018": {
+      "label": "panel4_slope2018",
+      "panels": [
+        "panel4_slope2018"
+      ],
+      "p1": {
+        "n_rows": 0,
+        "n_dates": 0,
+        "n_dates_ge5": 0,
+        "pooled_r": null,
+        "ci_lo": null,
+        "ci_hi": null,
+        "eq_date_r": null
+      }
+    }
+  },
+  "cross_mooring": {
+    "n_rows": 0,
+    "p1_pooled_r": null,
+    "p4_ici_r": null,
+    "p4_el_r": null
+  }
+}

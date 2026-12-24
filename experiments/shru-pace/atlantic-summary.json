@@ -1,0 +1,112 @@
+{
+  "n_files": 12,
+  "n_rows": 447,
+  "n_dates": 3,
+  "files": [
+    {
+      "site": "BLE",
+      "date": "2018-12-08",
+      "file": "AMAR384.20181208T210618Z.flac",
+      "tracks": 0,
+      "p1_rows": 0,
+      "elapsed_s": 18.0
+    },
+    {
+      "site": "BLE",
+      "date": "2019-02-27",
+      "file": "AMAR384.20190227T230618Z.flac",
+      "tracks": 0,
+      "p1_rows": 0,
+      "elapsed_s": 13.3
+    },
+    {
+      "site": "BLE",
+      "date": "2019-07-06",
+      "file": "AMAR384.20190706T010618Z.flac",
+      "tracks": 7,
+      "p1_rows": 0,
+      "elapsed_s": 18.0
+    },
+    {
+      "site": "BLE",
+      "date": "2019-10-28",
+      "file": "AMAR384.20191028T180618Z.flac",
+      "tracks": 11,
+      "p1_rows": 33,
+      "elapsed_s": 9.0
+    },
+    {
+      "site": "BLE",
+      "date": "2020-03-22",
+      "file": "AMAR705.20200322T035956Z.flac",
+      "tracks": 0,
+      "p1_rows": 0,
+      "elapsed_s": 10.0
+    },
+    {
+      "site": "BLE",
+      "date": "2020-07-06",
+      "file": "AMAR705.20200706T055956Z.flac",
+      "tracks": 22,
+      "p1_rows": 358,
+      "elapsed_s": 8.7
+    },
+    {
+      "site": "WIL",
+      "date": "2019-11-19",
+      "file": "AMAR532.20191119T145729Z.flac",
+      "tracks": 0,
+      "p1_rows": 0,
+      "elapsed_s": 8.5
+    },
+    {
+      "site": "WIL",
+      "date": "2020-05-11",
+      "file": "AMAR532.20200511T015731Z.flac",
+      "tracks": 0,
+      "p1_rows": 0,
+      "elapsed_s": 7.8
+    },
+    {
+      "site": "WIL",
+      "date": "2020-09-24",
+      "file": "AMAR532.20200924T225729Z.flac",
+      "tracks": 0,
+      "p1_rows": 0,
+      "elapsed_s": 5.6
+    },
+    {
+      "site": "JAX",
+      "date": "2020-01-13",
+      "file": "AMAR495.20200113T044101Z.flac",
+      "tracks": 0,
+      "p1_rows": 0,
+      "elapsed_s": 5.6
+    },
+    {
+      "site": "JAX",
+      "date": "2020-09-29",
+      "file": "AMAR495.20200929T224101Z.flac",
+      "tracks": 1,
+      "p1_rows": 0,
+      "elapsed_s": 5.8
+    },
+    {
+      "site": "JAX",
+      "date": "2020-12-11",
+      "file": "AMAR495.20201211T044101Z.flac",
+      "tracks": 6,
+      "p1_rows": 56,
+      "elapsed_s": 4.9
+    }
+  ],
+  "p1_pooled_r": 0.0569,
+  "p1_ci_lo": -0.1695,
+  "p1_ci_hi": 0.08496,
+  "p4_ici_r": -0.07498,
+  "date_counts": {
+    "BLE:2019-10-28": 33,
+    "BLE:2020-07-06": 358,
+    "JAX:2020-12-11": 56
+  }
+}

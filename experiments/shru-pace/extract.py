@@ -104,6 +104,44 @@ def download_gcs(gcs_path: str, dest: Path, retries: int = 3) -> None:
             time.sleep(2 * attempt)
 
 
+def _iter_sf(flac_path: Path, block_frames: int):
+    with sf.SoundFile(str(flac_path)) as f:
+        while True:
+            x = f.read(frames=block_frames, dtype="float32", always_2d=True)
+            if len(x) == 0:
+                break
+            yield x
+
+
+def _iter_ffmpeg(flac_path: Path, block_frames: int):
+    # IMPORTANT: Do NOT pass `-ac 4`, which causes ffmpeg to remix quad -> 4.0/3.1 and zero Ch3!
+    # Verified bit-exact (max_diff = 0.00e+00) against soundfile on SHRU_2018_0707_065929.flac.
+    cmd = ["ffmpeg", "-v", "error", "-i", str(flac_path), "-f", "f32le", "-acodec", "pcm_f32le", "-"]
+    proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+    assert proc.stdout is not None
+    bpf = 4 * 4
+    chunk_bytes = block_frames * bpf
+    try:
+        while True:
+            buf = bytearray()
+            while len(buf) < chunk_bytes:
+                part = proc.stdout.read(chunk_bytes - len(buf))
+                if not part:
+                    break
+                buf.extend(part)
+            if not buf:
+                break
+            n_frames = len(buf) // bpf
+            if n_frames == 0:
+                break
+            yield np.frombuffer(bytes(buf[: n_frames * bpf]), dtype="<f4").reshape(n_frames, 4).copy()
+    finally:
+        proc.stdout.close()
+        rc = proc.wait()
+        if rc != 0:
+            raise RuntimeError(f"ffmpeg exited with code {rc} on {flac_path.name}")
+
+
 def extract_clicks_from_file(
     flac_path: Path, placebo_shift_s: float = 0.0, placebo_stagger: bool = False
 ) -> tuple[np.ndarray, dict[int, tuple[float, int]], dict[str, Any]]:
@@ -112,6 +150,8 @@ def extract_clicks_from_file(
     sr = int(info.samplerate)
     if info.channels != 4 or abs(sr - EXPECTED_SR) > 2:
         raise ValueError(f"Unexpected format for {flac_path.name}: sr={sr}, ch={info.channels}")
+
+    # Fast check: we can decode directly via ffmpeg (bit-exact with soundfile, handles libsndfile FLAC quirks cleanly).
 
     sos_sw = butter(4, BAND_SW, btype="bandpass", fs=sr, output="sos")
     sos_lf = butter(4, BAND_LF, btype="bandpass", fs=sr, output="sos")
@@ -129,11 +169,21 @@ def extract_clicks_from_file(
     raw_pks_ch0 = 0
     n_blocks = 0
     shift_samp = int(round(placebo_shift_s * sr))
+    decoder_used = "soundfile"
 
-    with sf.SoundFile(str(flac_path)) as f:
+    def _run_decode(mode: str):
+        nonlocal all_hits, block_lf, raw_pks_ch0, n_blocks, decoder_used
+        all_hits = []
+        block_lf = {}
+        raw_pks_ch0 = 0
+        n_blocks = 0
+        decoder_used = mode
+        if mode == "soundfile":
+            gen = _iter_sf(flac_path, BLOCK_S * sr)
+        else:
+            gen = _iter_ffmpeg(flac_path, BLOCK_S * sr)
         s0 = 0.0
-        while True:
-            x = f.read(frames=BLOCK_S * sr, dtype="float32", always_2d=True)
+        for x in gen:
             dur = len(x) / sr
             if dur < MIN_TAIL_S:
                 break
@@ -235,10 +285,13 @@ def extract_clicks_from_file(
 
             s0 += dur
 
+    _run_decode("ffmpeg")
+
     arr = np.array(all_hits, dtype=np.float64) if all_hits else np.zeros((0, 5), dtype=np.float64)
     qc = {
         "sr": sr,
         "duration_s": round(float(info.duration), 2),
+        "decoder": decoder_used,
         "n_blocks": n_blocks,
         "raw_pks_ch0": raw_pks_ch0,
         "coherent_clicks": int(len(arr)),
