@@ -33,6 +33,7 @@ def read(path):
         # Read only fixed-width numbers and text. Do not reconstruct pandas objects.
         table = src["df/table"]
         assert not table.dtype.hasobject and not table.is_virtual and not table.external
+        print(path.name, len(table), "rows")
         for r in table[:]:
             words = r["values_block_0"]
             file = words[1].decode("latin1").lower().split("/")[-1]
@@ -190,6 +191,6 @@ if __name__ == "__main__":
     duplicate_check(new)
     for offset in (0, -10, 10):
         score(main, offset, details=args.details)
-    score(main, strict=True)
+    score(main, strict=True, details=args.details)
     print("multi-export only")
     score(extra, details=args.details)
