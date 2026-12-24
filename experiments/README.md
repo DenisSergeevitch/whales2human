@@ -41810,6 +41810,24 @@ For the descriptive support check, group the scored rows returned by
 containing both dense values. An unseen cell has no equal keys on any
 other tag. No outside data or fitted quantities enter this check.
 
+## Held pulses on S70
+
+[T-2581](../theories/failed/monaco-listen.md) · [Plan](monaco-listen-plan.md) · [S2581P](../SOURCES.md#s2581p-sphyrna-odyssey-audio) · [Pins](monaco-listen.sha256). Tested with Python 3.12.10, NumPy 2.5.1 and SciPy 1.18.1. Set P to that interpreter and D to a new external directory with 2.5 GB free. From the repository root in a POSIX shell with curl, run
+
+```sh
+"$P" -I experiments/monaco_listen.py --ranges > "$D/ranges.txt" || exit 1
+while read -r name span; do
+  case "$name" in
+    *.wav) dest="$D/$name.part" ;;
+    *) dest="$D/$name" ;;
+  esac
+  curl --fail --location --proto '=https' --retry 2 --range "$span" --max-filesize 245760000 "https://cian.lis-lab.fr/pub/$name" -o "$dest" || exit 1
+done < "$D/ranges.txt"
+"$P" -I experiments/monaco_listen.py "$D"
+```
+
+Each audio digest covers the indicated byte range, inclusive, without the WAV header. The text digest covers the full museum export. Verification is automatic. No manual choices after download. Expect four scored minutes and 194 marks. Mean hit fractions are 1.00000 on ONECAT, 0.05544 on S70, 0.08968 swapped, 0.07134 pooled and `failed`. For all misses add `--details`. Each mark gives label, observed millisecond from the start of the minute, predicted S70 millisecond and binary scores in the order of the test summary keys. Fitted lines print intercept in ms and slope in units of 0.5 ms/s.
+
 ## MBARC_FLIP 4-HARP archive feasibility audit (SMBARC)
 
 [#1207](https://github.com/DenisSergeevitch/whales2human/pull/1207) · [exploratory plan](mbarc-flip-audit-plan.md) · [report](../theories/failed/mbarc-flip-array.md) · [core checksums](mbarc-flip-audit.sha256) (53 unmodified GCS files/slices, 165.53 MB) · [optional FLIP07-1N LTSA checksums](mbarc-flip-ltsa.sha256) (7 unmodified files, 401.40 MB). Requires Python 3.11+ with `numpy` and `scipy`, plus `flac` (or `ffmpeg`) on `PATH` to decode mid-file FLAC byte-range slices bit-for-bit without modifying files on disk.
