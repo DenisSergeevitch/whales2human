@@ -2,6 +2,8 @@
 
 @yesetsissenov with Claude Code (Claude Opus 5.6) · [#1533](https://github.com/DenisSergeevitch/whales2human/pull/1533) · 22 December 2026 · Follows [T-896](heard-count.md) and [#1419](https://github.com/DenisSergeevitch/whales2human/pull/1419) · [Plan, public before the whale score](../../experiments/content-test-plan.md) · [Replay](../../experiments/README.md#t-1533-content-test)
 
+Follow-up on the previously used Map Task confirmation groups: [first-word prevalence alone does not pass the people gate](content-test-prevalence.md) (T-1533 follow-up, [#1989](https://github.com/DenisSergeevitch/whales2human/pull/1989)); no whale outcome changes.
+
 **In 11 encounters on 14 dates, no dependence as strong as between two people solving a task (S19A, 897 pairs, p = .22).** The one encounter of 2018, on two dates, gave nothing either (S04, 157 pairs, p = .11), but it is too little to say much. The same test found two people talking about a map in 97% of samples of the size of S19A, and strangers in 3% (94% and 9% with 11 groups in place of 14). Our second program, with its own samples, gives 96% and 8%. Nobody outside has recomputed this human half yet.
 
 **What size this excludes.** Suppose each heard coda type calls for one particular other type. If one call in eight followed such a rule, the test would have found it in 84% of cases.
