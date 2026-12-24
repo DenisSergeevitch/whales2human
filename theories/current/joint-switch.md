@@ -10,7 +10,7 @@ One date, 2 March 2015, supplies three quarters of the pairs. **On the twelve ot
 
 [T-1560](agreement-scale.md) found that whales in one episode favor the same kinds, heard or not. If something keeps them in step, they should leave a kind together, **whatever they change to**.
 
-A step runs from one call of a voice to its next. Two steps of two voices are paired if they overlap in time by more than half of the shorter one. The length of the step, the start of an episode and each voice's own rate of change are taken out. For chance, the other voices keep their times but start their row of kinds at another place.
+A step runs from one call of a voice to its next. Two steps of two voices are paired if they overlap in time by more than half of the shorter one. The length of the step, the start of an episode and each voice's own rate of change are taken out. For chance, inside each episode every voice but one keeps its times but starts its row of kinds at another place.
 
 | | Pairs | Correlation | After rotation | p, one-sided |
 | --- | ---: | ---: | ---: | ---: |
@@ -19,6 +19,8 @@ A step runs from one call of a voice to its next. Two steps of two voices are pa
 | The twelve other dates | 774 | +.089 | −.003 | .003 |
 
 With dates counted equally the value is +.108 [+.031, +.189], 6 of 8 dates. This counts only dates with 20 pairs or more. The plan listed this and the other dates alone as checks, and the verdict as all pairs.
+
+By date, 20 pairs or more: `sw061` (2 March) −.06, `sw078` +.12, `sw085` +.11, `sw090` +.04, `sw091` +.21, `sw100` −.02, `sw106` +.32, `sw133` +.15. The plan promised these values and the page left them out until 24 December.
 
 **Seven of the twelve dates carry the lead.** `sw078`, `sw085`, `sw090`, `sw091`, `sw100`, `sw106` and `sw133` hold 715 of the 774 pairs and give +.107. `sw097`, `sw114`, `sw115`, `sw119` and `sw134` hold 59 and point the other way, −.12, too few to say much. An earlier version of this page called all twelve "the seven other dates". The maintainer found the error in [review](https://github.com/DenisSergeevitch/whales2human/pull/1752).
 

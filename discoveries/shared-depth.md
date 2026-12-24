@@ -66,7 +66,7 @@ By phase of the dive nothing is clear: sinking whales +0.12 (-0.02 to 0.27), lev
 
 The simplest reading is one food layer. **This is not evidence that a whale listens.** **The recordings of 2017-2018 then failed to show the drift**: +0.04 (-0.03 to 0.26), p = 0.26 against the same day. The shared depth itself [held there](group-keeps-course.md).
 
-**Food or company?** [T-1401](../theories/current/shared-layer.md) by @katymyk asks this with tags in warm water. Whales taken as companions share a slowly changing depth (+0.36, p = 0.015). For pairs several kilometres apart it is not shown (+0.10, p = 0.30), but seven such pairs are too few to tell.
+**Food or company?** [T-1401](../theories/current/shared-layer.md) by @katymyk asks this with tags in warm water. Whales taken as companions share a slowly changing depth (+0.36, p = 0.015). For seven pairs taken as apart it is not shown (+0.10, p = 0.30). They are too few to tell, and the four at a measured distance were exposed to sonar.
 
 **Tags have shown one such pair before.** In Norway two whales, sw19_241a and b, dived in step: their depths correlate at +0.50 over 994 minutes ([T-339](../theories/failed/buzz-copy.md#after-scoring-two-whales-diving-in-step)). They are the only Norwegian tag pair with [evidence of being close together](../theories/failed/norway-pair-separation.md). Our whales are not tagged, but there are many pairs.
 
@@ -76,6 +76,7 @@ We first asked whether the group's depth *around* the time explains the effect, 
 
 ## Weak points
 
+- **Since then it [held at two more sites](shared-depth-elsewhere.md)** with a measure for whole tracks.
 - One site gives most of the data: 1,776 of 1,818 pair-minutes come from BLE, one site in another season. SAV agrees in sign on four days, WIL has too few. CHB has five, from one recording, and its vertical is doubtful. Without CHB the planned forecast gives +0.12 (0.05 to 0.24).
 - Four of the 17 station-days of the planned forecast go the other way. The heaviest is 9 June 2020 with 67 forecasts.
 - **A wrong range makes false movement.** We first wrote that it only stretches depth. That holds for a constant error. If the range is thought to grow by 1 m/s too much, a level whale 500 m deep and 1,500 m away seems to move at about 0.3 m/s. The forecast effect is about half of that.
