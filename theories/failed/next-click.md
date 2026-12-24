@@ -33,6 +33,8 @@ The score averages dates equally, in standard deviations of each pair's own wron
 
 **This rests on the clocks.** The plants assume that each remaining clock is right. An error of 2 s costs under a tenth of the signal. One of 9 to 17 s leaves less than a fifth. We could check it at one time of day only for the pairs of 2018 (7.4 hours), the Azores (8.4) and 078c with 078d (5.3). If 2018 and the Azores were 11 s off all day, 3 ms would still pass in 37 of 40, and in 35 if all of 19 March were off too. The Azores pair does not react to 3 ms even on a right clock (0.05, the other dates 0.9 to 2.6). So for a shift that small the evidence comes from seven dates. An earlier version gave 37 of 40 for all 13 pairs. That assumed right clocks on 19 March too, and they were not.
 
+The [3 ms calibration audit](../../experiments/next-click-mask-audit/README.md) reapplied the listener veto to the same planted data and recovered 36 of 40 trials against the original 38 of 40. Both selection rules passed the all-date gate in every trial.
+
 ## The false discovery
 
 The first run scored only predictions 1 to 3, on four dates. All failed. We then looked for coordination it could have missed and asked if the listener's clicks gather at one position in the partner's rhythm. They did, by about ten standard deviations of the wrong clocks (score 4.44, wrong clocks at most 0.90).
