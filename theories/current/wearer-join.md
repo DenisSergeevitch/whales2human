@@ -185,6 +185,13 @@ The unchanged model was frozen again and scored on the S04 May 2018 tags (differ
 - **Measured-unlike cues only** ([@abarsegov](https://github.com/DenisSergeevitch/whales2human/pull/737), post hoc; [plan](https://github.com/abarsegov/whales2human/blob/af21e1b36480abd4a46fd7878698b8c74699756e/experiments/known-intervals-plan.md), [counts and replay](https://github.com/abarsegov/whales2human/blob/f7b3f2ff34390885c582c3c86cdd1cd16c917b46/experiments/known-intervals.md)). On S19A, 159 of the 160 exposed starts behind the 2.14 "unlike or unknown" figure already have a measured mismatch. Splitting out unknowns: measured unlike (> 0.10 ms) 159 vs 90.49 expected, HR 2.119 (delete-date 1.535–2.925) with both other onset indicators, 2.027 alone; held-out gain +0.0283 / +0.0247 nats per start, positive on 13 of 14 dates. On May 2018 with the #1056 audio screen, 15 of 21 pooled exposures lack a reliable interval; only 6 measured mismatches remain vs 5.04 expected (HR 1.078 alone), which gives little precision there.
 - **Clicks marked for both whales** ([T-2538](double-marks.md), [#2538](https://github.com/DenisSergeevitch/whales2human/pull/2538), 24 December 2026). With every shared click deleted from *both* codas the ratio is 2.41 (2.00 to 2.89). The 1.99 of the shared-click screen is probably too strict: leaving out as many overlapping codas without a shared click gives 2.06. Whether 2.54 is somewhat inflated stayed undecided. Same recordings, no person has checked it.
 
+- **When the pulse measurements were available** ([T-2616](../failed/join-pulse-clock.md),
+  @Serouce). Of the 159 starts above, 48 had a third click of the
+  dissimilar cue before the wearer started. With a prior reference
+  and estimated attachment, 40 retained the pulse difference using
+  three timely readings, 80 using two and 120 using one. This limits
+  the interpretation of the pulse split. The onset result reproduces.
+
 ## What this does and does not show
 
 - **Consistent with** the wearer starting into a coda that has just begun more often than its own rhythm and the surrounding activity predict. Two-way overlap is a conditional reading: it holds only if #548's reverse excess, now HR 1.38 (0.82–2.30) with per-voice baselines and without codas near the wearer's pulse interval, is confirmed (*corrected after review*; the earlier version said each whale does this). It does **not** identify a reaction, a cause or a meaning. Much of the excess comes within 0.2 s of the onset's arrival on the tag. That alone does not separate a reaction from shared anticipation.
