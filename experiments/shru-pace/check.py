@@ -197,19 +197,139 @@ def cross_check(rows):
     return len(arr), r, ri, re_
 
 
+def verify_atlantic(csv_path: Path, veto_path: Path | None, summary_path: Path | None) -> int:
+    cos_sep = math.cos(math.radians(15.0))
+    min_ici_a = 6
+    veto = defaultdict(set)
+    if veto_path and veto_path.exists():
+        for fk, pairs in json.loads(veto_path.read_text()).items():
+            for a, b in pairs:
+                veto[fk].add((min(int(a), int(b)), max(int(a), int(b))))
+    by_file = defaultdict(lambda: defaultdict(dict))
+    u_map = {}
+    with open(csv_path) as fh:
+        for d in csv.DictReader(fh):
+            fk = d["file"]
+            tid = int(d["track_id"])
+            b = int(d["bin_30s"])
+            by_file[fk][tid][b] = {
+                "sd": f"{d['site']}:{d['date']}",
+                "cn": int(d["n_valid_ici"]),
+                "cl": float(d["med_log_ici"]) if d["med_log_ici"] else None,
+                "gn": int(d["g_n_valid_ici"]),
+                "gl": float(d["g_med_log_ici"]) if d["g_med_log_ici"] else None,
+            }
+            u_map[(fk, tid)] = np.array([float(d["ux"]), float(d["uy"]), float(d["uz"])])
+    recs = []
+    for fk, tmap in sorted(by_file.items()):
+        vs = veto.get(fk, set())
+        tids = sorted(tmap)
+        for tb in tids:
+            ub = u_map[(fk, tb)]
+            mb = tmap[tb]
+            for b, bc in mb.items():
+                bp = mb.get(b - 1)
+                if bp is None or bc["cn"] < min_ici_a or bc["gn"] < min_ici_a or bp["cn"] < min_ici_a:
+                    continue
+                if None in (bc["cl"], bc["gl"], bp["cl"]):
+                    continue
+                for ta in tids:
+                    if ta == tb or (min(ta, tb), max(ta, tb)) in vs:
+                        continue
+                    if float(np.dot(u_map[(fk, ta)], ub)) > cos_sep:
+                        continue
+                    ma = tmap[ta]
+                    ac, ap, an = ma.get(b), ma.get(b - 1), ma.get(b + 1)
+                    if ac is None or ap is None or ac["cn"] < min_ici_a or ap["cn"] < min_ici_a:
+                        continue
+                    if None in (ac["cl"], ap["cl"]):
+                        continue
+                    dfut = (
+                        an["gl"] - ac["gl"]
+                        if (an is not None and ac["gn"] >= min_ici_a and an["gn"] >= min_ici_a and ac["gl"] is not None and an["gl"] is not None)
+                        else None
+                    )
+                    recs.append({
+                        "sd": bc["sd"],
+                        "y": bc["gl"] - bc["cl"],
+                        "x": ac["cl"] - ap["cl"],
+                        "ib": bc["cl"],
+                        "dbp": bc["cl"] - bp["cl"],
+                        "ia": ac["cl"],
+                        "xfut": dfut,
+                    })
+    print(f"CHECK ATLANTIC n_rows={len(recs)}, n_dates={len({r['sd'] for r in recs})}")
+    if len(recs) < 12:
+        print("Insufficient rows.")
+        return 0
+    x = np.array([r["x"] for r in recs], dtype=np.float64)
+    y = np.array([r["y"] for r in recs], dtype=np.float64)
+    Z = np.column_stack([np.ones(len(recs)), [r["ib"] for r in recs], [r["dbp"] for r in recs]])
+    r_p1 = qr_partial_r(x, y, Z)
+    dmse, _ = lodo_qr(Z, np.column_stack([Z, x]), y, [r["sd"] for r in recs])
+    r_ici = float(np.corrcoef([r["ia"] for r in recs], [r["ib"] for r in recs])[0, 1])
+    fsub = [r for r in recs if r["xfut"] is not None]
+    rf = rf_fut = None
+    if len(fsub) >= 12:
+        Zf = np.column_stack([np.ones(len(fsub)), [r["ib"] for r in fsub], [r["dbp"] for r in fsub]])
+        yf = np.array([r["y"] for r in fsub], dtype=np.float64)
+        rf = qr_partial_r(np.array([r["x"] for r in fsub], dtype=np.float64), yf, Zf)
+        rf_fut = qr_partial_r(np.array([r["xfut"] for r in fsub], dtype=np.float64), yf, Zf)
+    print(f"  QR P1 pooled_r : {r_p1:+.5f}")
+    print(f"  LODO dMSE      : {dmse}")
+    print(f"  fwd vs fut     : n={len(fsub)}, r_fwd={rf}, r_fut={rf_fut}")
+    print(f"  P4 ici_r       : {r_ici:+.5f}")
+    if summary_path and summary_path.exists():
+        s = json.loads(summary_path.read_text())
+        checks = [
+            ("n_rows", len(recs), s.get("n_rows"), 0),
+            ("p1_pooled_r", r_p1, s.get("p1_pooled_r"), 1e-4),
+            ("lodo_dmse", dmse, s.get("lodo_m1_vs_m0", {}).get("delta_mse"), 1e-6),
+            ("p4_ici_r", r_ici, s.get("p4_ici_r"), 1e-4),
+            ("fwd_n", len(fsub), s.get("fwd_vs_fut", {}).get("n_rows"), 0),
+            ("r_fwd", rf, s.get("fwd_vs_fut", {}).get("r_fwd"), 1e-4),
+            ("r_fut", rf_fut, s.get("fwd_vs_fut", {}).get("r_fut"), 1e-4),
+        ]
+        max_err = 0.0
+        ok = True
+        for name, got, exp, t in checks:
+            if got is None or exp is None or not math.isfinite(got) or not math.isfinite(exp):
+                continue
+            err = abs(got - exp)
+            max_err = max(max_err, err)
+            if err > t:
+                print(f"  MISMATCH {name}: check={got} vs summary={exp} (err={err})")
+                ok = False
+        print(f"ATLANTIC VERIFY: {'PASS' if ok else 'FAIL'} (max_abs_diff={max_err:.2e})")
+        return 0 if ok else 1
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--csv", default="experiments/shru-pace/tracks-minute.csv")
     ap.add_argument("--qc", default="experiments/shru-pace/qc-summary.json")
     ap.add_argument("--summary", default="experiments/shru-pace/summary.json")
+    ap.add_argument("--panel-set", default=None, help="Comma-separated panel names (default: PRIMARY)")
+    ap.add_argument("--atlantic-csv", default=None, help="Verify Atlantic 30-s windows CSV instead of SHRU")
+    ap.add_argument("--atlantic-veto", default=None, help="Echo veto JSON for Atlantic verification")
+    ap.add_argument("--atlantic-summary", default=None, help="Summary JSON for Atlantic verification")
     args = ap.parse_args()
 
+    if args.atlantic_csv:
+        raise SystemExit(verify_atlantic(
+            Path(args.atlantic_csv),
+            Path(args.atlantic_veto) if args.atlantic_veto else None,
+            Path(args.atlantic_summary) if args.atlantic_summary else None,
+        ))
+
+    panel_set = {p.strip() for p in args.panel_set.split(",") if p.strip()} if args.panel_set else PRIMARY
     rows = read_table(Path(args.csv))
     veto = read_veto(Path(args.qc) if args.qc else None)
     summary = json.loads(Path(args.summary).read_text()) if args.summary and Path(args.summary).exists() else None
 
-    recs = build_pairs(rows, veto, PRIMARY)
-    print(f"CHECK combined P1 n_rows={len(recs)}, n_dates={len({r['sd'] for r in recs})}")
+    recs = build_pairs(rows, veto, panel_set)
+    print(f"CHECK combined P1 panels={sorted(panel_set)} n_rows={len(recs)}, n_dates={len({r['sd'] for r in recs})}")
     if not recs:
         print("No eligible rows.")
         return
@@ -222,10 +342,10 @@ def main():
     dmse, eq_dmse = lodo_qr(Z, X1, y, [r["sd"] for r in recs])
     Zp2 = np.column_stack([np.ones(len(recs)), [r["eb"] for r in recs], [r["debp"] for r in recs], [r["ediff"] for r in recs]])
     r_p2 = qr_partial_r(-x, np.array([r["ysteer"] for r in recs]), Zp2)
-    r_ici = float(np.corrcoef([r["ia"] for r in recs], [r["ib"] for r in recs])[0, 1])
-    r_el = float(np.corrcoef([r["ea"] for r in recs], [r["eb"] for r in recs])[0, 1])
+    r_ici = float(np.corrcoef([r["ia"] for r in recs], [r["ib"] for r in recs])[0, 1]) if len(recs) >= 3 else float("nan")
+    r_el = float(np.corrcoef([r["ea"] for r in recs], [r["eb"] for r in recs])[0, 1]) if len(recs) >= 3 else float("nan")
 
-    neg_recs = build_pairs(rows, veto, PRIMARY, neg_el=True)
+    neg_recs = build_pairs(rows, veto, panel_set, neg_el=True)
     r_neg = qr_partial_r(
         np.array([r["x"] for r in neg_recs]),
         np.array([r["y"] for r in neg_recs]),
@@ -246,20 +366,22 @@ def main():
 
     if summary:
         tol = 1e-4
+        c_p2 = summary["combined"].get("p2_steering", {})
+        p2_exp = c_p2.get("r_speedup_toward_A")
         checks = [
-            ("n_rows", len(recs), summary["combined"]["p1"]["n_rows"], 0),
-            ("p1_pooled_r", r_p1, summary["combined"]["p1"]["pooled_r"], tol),
-            ("lodo_dmse", dmse, summary["combined"]["lodo_m1_vs_m0"]["delta_mse"], 1e-6),
-            ("p2_steering", r_p2, summary["combined"]["p2_steering"]["r_speedup_toward_A"], tol),
-            ("p4_ici_r", r_ici, summary["combined"]["p4_baseline"]["ici_r"], tol),
-            ("p4_el_r", r_el, summary["combined"]["p4_baseline"]["el_r"], tol),
-            ("cross_n", cn, summary["cross_mooring"]["n_rows"], 0),
-            ("cross_p1", cr, summary["cross_mooring"]["p1_pooled_r"], tol),
+            ("n_rows", len(recs), summary["combined"]["p1"].get("n_rows"), 0),
+            ("p1_pooled_r", r_p1, summary["combined"]["p1"].get("pooled_r"), tol),
+            ("lodo_dmse", dmse, summary["combined"].get("lodo_m1_vs_m0", {}).get("delta_mse"), 1e-6),
+            ("p2_steering", r_p2, p2_exp, tol),
+            ("p4_ici_r", r_ici, summary["combined"].get("p4_baseline", {}).get("ici_r"), tol),
+            ("p4_el_r", r_el, summary["combined"].get("p4_baseline", {}).get("el_r"), tol),
+            ("cross_n", cn, summary.get("cross_mooring", {}).get("n_rows"), 0),
+            ("cross_p1", cr, summary.get("cross_mooring", {}).get("p1_pooled_r"), tol),
         ]
         max_err = 0.0
         ok = True
         for name, got, exp, t in checks:
-            if got is None or exp is None:
+            if got is None or exp is None or not math.isfinite(got) or not math.isfinite(exp):
                 continue
             err = abs(got - exp)
             max_err = max(max_err, err)

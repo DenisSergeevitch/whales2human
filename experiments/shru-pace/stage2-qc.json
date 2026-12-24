@@ -1,0 +1,500 @@
+[
+  {
+    "panel": "stage2_canyon2018",
+    "deployment": "canyon_2018",
+    "date": "2018-06-26",
+    "file": "SHRU_2018_0626_073400.flac",
+    "size_bytes": 527276050,
+    "sha256": "932e3aa629f4e3b6287aa1257a678d09455e1c3d0fa55d2631b524075a4c4d7d",
+    "md5_ok": true,
+    "qc": {
+      "sr": 9766,
+      "duration_s": 13743.9,
+      "decoder": "ffmpeg",
+      "n_blocks": 46,
+      "raw_pks_ch0": 67354,
+      "coherent_clicks": 19856,
+      "rms_ms_med": 0.3843,
+      "hilo_db_med": -3.42,
+      "lf_high_blocks": 10
+    },
+    "track_stats": {
+      "total_tracks": 1228,
+      "passing_tracks": 16,
+      "echo_vetoed_pairs": 0,
+      "echo_pairs_list": []
+    },
+    "placebo": null,
+    "n_minute_rows": 93
+  },
+  {
+    "panel": "stage2_canyon2018",
+    "deployment": "canyon_2018",
+    "date": "2018-06-28",
+    "file": "SHRU_2018_0628_013343.flac",
+    "size_bytes": 674804427,
+    "sha256": "6400e79f10e7da483ffa4ecbb2c84ee0aa95d24061d7fbfc77d90fe7c166c1fc",
+    "md5_ok": true,
+    "qc": {
+      "sr": 9766,
+      "duration_s": 13743.9,
+      "decoder": "ffmpeg",
+      "n_blocks": 46,
+      "raw_pks_ch0": 14003,
+      "coherent_clicks": 1756,
+      "rms_ms_med": 0.4647,
+      "hilo_db_med": -2.98,
+      "lf_high_blocks": 5
+    },
+    "track_stats": {
+      "total_tracks": 424,
+      "passing_tracks": 0,
+      "echo_vetoed_pairs": 0,
+      "echo_pairs_list": []
+    },
+    "placebo": null,
+    "n_minute_rows": 0
+  },
+  {
+    "panel": "stage2_canyon2018",
+    "deployment": "canyon_2018",
+    "date": "2018-07-01",
+    "file": "SHRU_2018_0701_211116.flac",
+    "size_bytes": 496289569,
+    "sha256": "c8f6dbdfbe65f012c0efd703ec6544eff802305be92b6a2c54de01cf8e84d7ba",
+    "md5_ok": true,
+    "qc": {
+      "sr": 9766,
+      "duration_s": 13743.9,
+      "decoder": "ffmpeg",
+      "n_blocks": 46,
+      "raw_pks_ch0": 25204,
+      "coherent_clicks": 5269,
+      "rms_ms_med": 0.2562,
+      "hilo_db_med": -2.56,
+      "lf_high_blocks": 20
+    },
+    "track_stats": {
+      "total_tracks": 390,
+      "passing_tracks": 4,
+      "echo_vetoed_pairs": 0,
+      "echo_pairs_list": []
+    },
+    "placebo": null,
+    "n_minute_rows": 25
+  },
+  {
+    "panel": "stage2_canyon2018",
+    "deployment": "canyon_2018",
+    "date": "2018-07-03",
+    "file": "SHRU_2018_0703_224907.flac",
+    "size_bytes": 542501650,
+    "sha256": "937b464c1aafebf560b602b7833a58dd60b3be0fe11e074b9426d1fa8f0eccba",
+    "md5_ok": true,
+    "qc": {
+      "sr": 9766,
+      "duration_s": 13743.9,
+      "decoder": "ffmpeg",
+      "n_blocks": 46,
+      "raw_pks_ch0": 43410,
+      "coherent_clicks": 12192,
+      "rms_ms_med": 0.4242,
+      "hilo_db_med": -5.97,
+      "lf_high_blocks": 0
+    },
+    "track_stats": {
+      "total_tracks": 743,
+      "passing_tracks": 32,
+      "echo_vetoed_pairs": 0,
+      "echo_pairs_list": []
+    },
+    "placebo": null,
+    "n_minute_rows": 162
+  },
+  {
+    "panel": "stage2_canyon2018",
+    "deployment": "canyon_2018",
+    "date": "2018-07-05",
+    "file": "SHRU_2018_0705_013234.flac",
+    "size_bytes": 663451741,
+    "sha256": "1ceb7ee387b0b0e54f2558f9376a278e0ae10085cea8a28c9da1b0de9a588027",
+    "md5_ok": true,
+    "qc": {
+      "sr": 9766,
+      "duration_s": 13743.9,
+      "decoder": "ffmpeg",
+      "n_blocks": 46,
+      "raw_pks_ch0": 36912,
+      "coherent_clicks": 5550,
+      "rms_ms_med": 0.4445,
+      "hilo_db_med": -3.0,
+      "lf_high_blocks": 0
+    },
+    "track_stats": {
+      "total_tracks": 857,
+      "passing_tracks": 1,
+      "echo_vetoed_pairs": 0,
+      "echo_pairs_list": []
+    },
+    "placebo": null,
+    "n_minute_rows": 4
+  },
+  {
+    "panel": "stage2_canyon2018",
+    "deployment": "canyon_2018",
+    "date": "2018-07-11",
+    "file": "SHRU_2018_0711_023702.flac",
+    "size_bytes": 629361470,
+    "sha256": "2fa882c769ef9c2daaf8c875f0d83f6907a34e39013206fd591f0cf8a07adcb0",
+    "md5_ok": true,
+    "qc": {
+      "sr": 9766,
+      "duration_s": 13743.9,
+      "decoder": "ffmpeg",
+      "n_blocks": 46,
+      "raw_pks_ch0": 79386,
+      "coherent_clicks": 23721,
+      "rms_ms_med": 0.3615,
+      "hilo_db_med": -3.76,
+      "lf_high_blocks": 0
+    },
+    "track_stats": {
+      "total_tracks": 1222,
+      "passing_tracks": 17,
+      "echo_vetoed_pairs": 0,
+      "echo_pairs_list": []
+    },
+    "placebo": null,
+    "n_minute_rows": 75
+  },
+  {
+    "panel": "stage2_canyon2018",
+    "deployment": "canyon_2018",
+    "date": "2018-07-15",
+    "file": "SHRU_2018_0715_020339.flac",
+    "size_bytes": 408181931,
+    "sha256": "381a04743c24b431229a415dbc06ef255c2776322bf170a0cf983f30bd1bde3c",
+    "md5_ok": true,
+    "qc": {
+      "sr": 9766,
+      "duration_s": 13743.9,
+      "decoder": "ffmpeg",
+      "n_blocks": 46,
+      "raw_pks_ch0": 31683,
+      "coherent_clicks": 10647,
+      "rms_ms_med": 0.4448,
+      "hilo_db_med": -5.69,
+      "lf_high_blocks": 20
+    },
+    "track_stats": {
+      "total_tracks": 722,
+      "passing_tracks": 9,
+      "echo_vetoed_pairs": 0,
+      "echo_pairs_list": []
+    },
+    "placebo": null,
+    "n_minute_rows": 46
+  },
+  {
+    "panel": "stage2_canyon2018",
+    "deployment": "canyon_2018",
+    "date": "2018-07-27",
+    "file": "SHRU_2018_0727_231755.flac",
+    "size_bytes": 594937614,
+    "sha256": "60ae3a46f429351a812aa56b071c7960c95d81848f43702e0fab83a1ae1cf718",
+    "md5_ok": true,
+    "qc": {
+      "sr": 9766,
+      "duration_s": 13743.9,
+      "decoder": "ffmpeg",
+      "n_blocks": 46,
+      "raw_pks_ch0": 27663,
+      "coherent_clicks": 2610,
+      "rms_ms_med": 0.4848,
+      "hilo_db_med": -3.69,
+      "lf_high_blocks": 5
+    },
+    "track_stats": {
+      "total_tracks": 502,
+      "passing_tracks": 1,
+      "echo_vetoed_pairs": 0,
+      "echo_pairs_list": []
+    },
+    "placebo": null,
+    "n_minute_rows": 4
+  },
+  {
+    "panel": "stage2_canyon2018",
+    "deployment": "canyon_2018",
+    "date": "2018-07-30",
+    "file": "SHRU_2018_0730_235009.flac",
+    "size_bytes": 596625360,
+    "sha256": "d63dcf93ed54d6209c0532d266a86f3b525d52f2ef0b5f7d99078fcf44456594",
+    "md5_ok": true,
+    "qc": {
+      "sr": 9766,
+      "duration_s": 13743.9,
+      "decoder": "ffmpeg",
+      "n_blocks": 46,
+      "raw_pks_ch0": 62537,
+      "coherent_clicks": 5745,
+      "rms_ms_med": 0.4597,
+      "hilo_db_med": -4.6,
+      "lf_high_blocks": 30
+    },
+    "track_stats": {
+      "total_tracks": 1023,
+      "passing_tracks": 4,
+      "echo_vetoed_pairs": 0,
+      "echo_pairs_list": []
+    },
+    "placebo": null,
+    "n_minute_rows": 21
+  },
+  {
+    "panel": "stage2_canyon2018",
+    "deployment": "canyon_2018",
+    "date": "2018-08-02",
+    "file": "SHRU_2018_0802_012800.flac",
+    "size_bytes": 708408378,
+    "sha256": "b4f61078eadd69d504a2216490934f7c7a81c748016216f41b63be2ef6d4125a",
+    "md5_ok": true,
+    "qc": {
+      "sr": 9766,
+      "duration_s": 13743.9,
+      "decoder": "ffmpeg",
+      "n_blocks": 46,
+      "raw_pks_ch0": 14136,
+      "coherent_clicks": 1624,
+      "rms_ms_med": 0.3667,
+      "hilo_db_med": -4.84,
+      "lf_high_blocks": 0
+    },
+    "track_stats": {
+      "total_tracks": 271,
+      "passing_tracks": 4,
+      "echo_vetoed_pairs": 0,
+      "echo_pairs_list": []
+    },
+    "placebo": null,
+    "n_minute_rows": 16
+  },
+  {
+    "panel": "stage2_canyon2018",
+    "deployment": "canyon_2018",
+    "date": "2018-08-23",
+    "file": "SHRU_2018_0823_042831.flac",
+    "size_bytes": 407171134,
+    "sha256": "f0ca60a031c7e90e8d493e7d466342ba62c5260536e267f432280ebe42baf445",
+    "md5_ok": true,
+    "qc": {
+      "sr": 9766,
+      "duration_s": 13743.9,
+      "decoder": "ffmpeg",
+      "n_blocks": 46,
+      "raw_pks_ch0": 43056,
+      "coherent_clicks": 10495,
+      "rms_ms_med": 0.2449,
+      "hilo_db_med": -4.1,
+      "lf_high_blocks": 190
+    },
+    "track_stats": {
+      "total_tracks": 627,
+      "passing_tracks": 5,
+      "echo_vetoed_pairs": 0,
+      "echo_pairs_list": []
+    },
+    "placebo": null,
+    "n_minute_rows": 51
+  },
+  {
+    "panel": "stage2_canyon2018",
+    "deployment": "canyon_2018",
+    "date": "2018-09-10",
+    "file": "SHRU_2018_0910_225810.flac",
+    "size_bytes": 438854282,
+    "sha256": "e28d2ce0b381aab9dfe21d4e0dd540399502b09ee59beda3211342c7ca2134aa",
+    "md5_ok": true,
+    "qc": {
+      "sr": 9766,
+      "duration_s": 13743.9,
+      "decoder": "ffmpeg",
+      "n_blocks": 46,
+      "raw_pks_ch0": 20467,
+      "coherent_clicks": 5147,
+      "rms_ms_med": 0.3585,
+      "hilo_db_med": -3.09,
+      "lf_high_blocks": 175
+    },
+    "track_stats": {
+      "total_tracks": 553,
+      "passing_tracks": 0,
+      "echo_vetoed_pairs": 0,
+      "echo_pairs_list": []
+    },
+    "placebo": null,
+    "n_minute_rows": 0
+  },
+  {
+    "panel": "stage2_canyon2018",
+    "deployment": "canyon_2018",
+    "date": "2018-09-15",
+    "file": "SHRU_2018_0915_211911.flac",
+    "size_bytes": 565564348,
+    "sha256": "3ee9b52da25afd6f67d3879dcc1d864d66248808cd3e3bcaab971faba1d382c7",
+    "md5_ok": true,
+    "qc": {
+      "sr": 9766,
+      "duration_s": 13743.9,
+      "decoder": "ffmpeg",
+      "n_blocks": 46,
+      "raw_pks_ch0": 14520,
+      "coherent_clicks": 2474,
+      "rms_ms_med": 0.4419,
+      "hilo_db_med": -1.62,
+      "lf_high_blocks": 195
+    },
+    "track_stats": {
+      "total_tracks": 296,
+      "passing_tracks": 0,
+      "echo_vetoed_pairs": 0,
+      "echo_pairs_list": []
+    },
+    "placebo": null,
+    "n_minute_rows": 0
+  },
+  {
+    "panel": "stage2_canyon2018",
+    "deployment": "canyon_2018",
+    "date": "2018-09-17",
+    "file": "SHRU_2018_0917_190758.flac",
+    "size_bytes": 546728871,
+    "sha256": "f92320af7a5073e430370c20f36b572ed50e47e43bfbf182f0965c2703b7baae",
+    "md5_ok": true,
+    "qc": {
+      "sr": 9766,
+      "duration_s": 13743.9,
+      "decoder": "ffmpeg",
+      "n_blocks": 46,
+      "raw_pks_ch0": 130808,
+      "coherent_clicks": 33548,
+      "rms_ms_med": 0.2711,
+      "hilo_db_med": -6.45,
+      "lf_high_blocks": 200
+    },
+    "track_stats": {
+      "total_tracks": 1349,
+      "passing_tracks": 58,
+      "echo_vetoed_pairs": 9,
+      "echo_pairs_list": [
+        [
+          51,
+          54
+        ],
+        [
+          51,
+          86
+        ],
+        [
+          86,
+          115
+        ],
+        [
+          86,
+          156
+        ],
+        [
+          115,
+          161
+        ],
+        [
+          156,
+          161
+        ],
+        [
+          161,
+          198
+        ],
+        [
+          563,
+          565
+        ],
+        [
+          565,
+          572
+        ]
+      ]
+    },
+    "placebo": {
+      "ch3_shift_s": 1.037,
+      "ch3_coherent_clicks": 3791,
+      "ch3_collapse_frac": 0.887,
+      "ch3_passing_tracks": 2,
+      "stagger_shifts_s": [
+        0.413,
+        1.197,
+        2.731
+      ],
+      "stagger_coherent_clicks": 534,
+      "stagger_collapse_frac": 0.98408,
+      "stagger_passing_tracks": 0
+    },
+    "n_minute_rows": 388
+  },
+  {
+    "panel": "stage2_canyon2018",
+    "deployment": "canyon_2018",
+    "date": "2018-09-21",
+    "file": "SHRU_2018_0921_183435.flac",
+    "size_bytes": 518985123,
+    "sha256": "ee04d4edafba4a9f27b1ee0840f1af0ac441b30605df1252473e14fb155db1df",
+    "md5_ok": true,
+    "qc": {
+      "sr": 9766,
+      "duration_s": 13743.9,
+      "decoder": "ffmpeg",
+      "n_blocks": 46,
+      "raw_pks_ch0": 13684,
+      "coherent_clicks": 3097,
+      "rms_ms_med": 0.212,
+      "hilo_db_med": -3.84,
+      "lf_high_blocks": 175
+    },
+    "track_stats": {
+      "total_tracks": 238,
+      "passing_tracks": 1,
+      "echo_vetoed_pairs": 0,
+      "echo_pairs_list": []
+    },
+    "placebo": null,
+    "n_minute_rows": 3
+  },
+  {
+    "panel": "stage2_canyon2018",
+    "deployment": "canyon_2018",
+    "date": "2018-09-24",
+    "file": "SHRU_2018_0924_225553.flac",
+    "size_bytes": 442726173,
+    "sha256": "b68852fb65eb1394d773377f09103addabc50d6822b2776d66ca7a4ef38b10c1",
+    "md5_ok": true,
+    "qc": {
+      "sr": 9766,
+      "duration_s": 13743.9,
+      "decoder": "ffmpeg",
+      "n_blocks": 46,
+      "raw_pks_ch0": 23516,
+      "coherent_clicks": 5457,
+      "rms_ms_med": 0.3304,
+      "hilo_db_med": -3.59,
+      "lf_high_blocks": 45
+    },
+    "track_stats": {
+      "total_tracks": 435,
+      "passing_tracks": 2,
+      "echo_vetoed_pairs": 0,
+      "echo_pairs_list": []
+    },
+    "placebo": null,
+    "n_minute_rows": 13
+  }
+]

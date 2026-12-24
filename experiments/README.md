@@ -1,5 +1,58 @@
 # Reproduce the findings
 
+## T-2634 · Foraging click-pace change on Gulf of Mexico SHRU vertical arrays & Atlantic dense BLE
+
+[Results](../theories/current/shru-pace-vertical.md) · [Plan](shru-pace/plan.md) · [Manifests](shru-pace/files.csv), [stage2_files.csv](shru-pace/stage2_files.csv), [atlantic_files.csv](shru-pace/atlantic_files.csv), [atlantic_dense_files.csv](shru-pace/atlantic_dense_files.csv).
+Python 3.11+ with `numpy`, `scipy`, `soundfile`, and `matplotlib` (plus `ffmpeg` for raw SHRU extraction — note: do **not** pass `-ac 4`). No raw audio committed; small derived minute/window tables and echo-veto lists allow instant offline replay:
+
+```sh
+# 1. Self-test (planted one-way copy + null shared AR(1) drift)
+python3 -I experiments/shru-pace/score.py --self-test
+
+# 2. Offline replay & independent QR/SVD check: Stage 1 Gulf SHRU (59 files)
+python3 -I experiments/shru-pace/score.py \
+  --csv experiments/shru-pace/tracks-minute.csv \
+  --qc experiments/shru-pace/qc-summary.json \
+  --out-json /tmp/shru-s1-replay.json
+python3 -I experiments/shru-pace/check.py \
+  --csv experiments/shru-pace/tracks-minute.csv \
+  --qc experiments/shru-pace/qc-summary.json \
+  --summary experiments/shru-pace/summary.json
+
+# 3. Offline replay & independent QR/SVD check: Stage 2 Gulf SHRU (16 SRHGOM-screened files)
+python3 -I experiments/shru-pace/score.py \
+  --csv experiments/shru-pace/stage2-tracks-minute.csv \
+  --qc experiments/shru-pace/stage2-qc.json \
+  --only-panel stage2_canyon2018 --stage2-verdict \
+  --out-json /tmp/shru-s2-replay.json
+python3 -I experiments/shru-pace/check.py \
+  --csv experiments/shru-pace/stage2-tracks-minute.csv \
+  --qc experiments/shru-pace/stage2-qc.json \
+  --panel-set stage2_canyon2018 \
+  --summary experiments/shru-pace/stage2-summary.json
+
+# 4. Offline replay & independent check: Atlantic ADEON dense BLE (16 reused dates) & Panel A
+python3 -I experiments/shru-pace/atlantic_check.py \
+  --replay-csv experiments/shru-pace/atlantic-dense-windows.csv \
+  --out-veto experiments/shru-pace/atlantic-dense-veto.json \
+  --out-json /tmp/atl-dense-replay.json
+python3 -I experiments/shru-pace/check.py \
+  --atlantic-csv experiments/shru-pace/atlantic-dense-windows.csv \
+  --atlantic-veto experiments/shru-pace/atlantic-dense-veto.json \
+  --atlantic-summary experiments/shru-pace/atlantic-dense-summary.json
+python3 -I experiments/shru-pace/check.py \
+  --atlantic-csv experiments/shru-pace/atlantic-windows.csv \
+  --atlantic-summary experiments/shru-pace/atlantic-summary.json
+
+# 5. Re-extract from public NOAA GCS audio (streams & deletes FLACs; keep work-dir outside repo)
+python3 -I experiments/shru-pace/extract.py \
+  --manifest experiments/shru-pace/stage2_files.csv \
+  --work-dir "$WORK/shru_stage2_audio" --out-dir "$WORK/shru_stage2_out" \
+  --workers 4 --delete-raw --placebo-files SHRU_2018_0917_190758.flac
+```
+
+Expect: Stage 1 `INCONCLUSIVE` (`4` rows, `1` date, `check.py` `max_abs_diff=0.00e+00`); Stage 2 `INCONCLUSIVE` (`134` rows, `3` dates, `2 ≥ 5`, `pooled_r=+0.02529 [-0.02193, +0.05969]`, `LODO ΔMSE=-0.000136`, `p_shift=0.353`, `check.py` `max_abs_diff=3.56e-06`); Atlantic dense `BLE` `FAIL` (`2,507` rows, `16` dates, `pooled_r=+0.00962 [-0.02229, +0.04118]`, `LODO ΔMSE=-1.04e-05`, `p_shift=0.475`, `fwd=-0.00499` vs `fut=+0.03362`, `check.py` `max_abs_diff=3.20e-06`).
+
 [Replay the four-second phase forecast](../theories/current/phase-history.md#replay) on 18 SADEON files.
 
 [Faster calling and the next 20 seconds](../theories/failed/eight-onsets.md#replay) · [Plan](eight-onsets/plan.md) and [checks](eight-onsets/notes.md).
