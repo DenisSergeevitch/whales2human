@@ -34,6 +34,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--s19a", type=Path, required=True)
     parser.add_argument("--s06-dir", type=Path, required=True)
+    parser.add_argument("--without-090b-cut", action="store_true", help="replay the deployment-end sensitivity")
     args = parser.parse_args()
     if hashlib.sha256(args.s19a.read_bytes()).hexdigest() != S19A_SHA:
         raise SystemExit("S19A checksum mismatch")
@@ -93,17 +94,32 @@ def main() -> None:
         loaded = loadmat(mats_by_tag[tag], variable_names=["p", "fs"])
         pressure = np.asarray(loaded["p"], dtype=float).reshape(-1)
         fs = float(np.asarray(loaded["fs"]).reshape(-1)[0])
-        samples_per_second = int(round(fs))
-        n_seconds = min(len(pressure) // samples_per_second, off)
+        n_seconds = min(math.floor(len(pressure) / fs), off)
 
-        # Rebuild one-second depth bins independently, then trim every continuous
-        # run that is both on-whale and supported by the pressure samples.
+        # Use recorded sample times to find the bin boundaries independently.
+        sample_seconds = np.floor(np.arange(len(pressure)) / fs).astype(int)
+        edges = np.searchsorted(sample_seconds, np.arange(n_seconds + 1))
         depths = [None] * n_seconds
         for sec in range(n_seconds):
-            chunk = pressure[sec * samples_per_second:(sec + 1) * samples_per_second]
+            chunk = pressure[edges[sec]:edges[sec + 1]]
             finite = chunk[np.isfinite(chunk)]
-            if len(finite) >= math.ceil(.8 * samples_per_second):
+            if 5 * len(finite) >= 4 * len(chunk):
                 depths[sec] = float(np.median(finite))
+        if tag == "sw090b" and not args.without_090b_cut:
+            # Locate the published descent containing the final 300 m crossing.
+            # The trace is still deeper than 300 m at the original deployment end.
+            last_shallow = max(i for i, depth in enumerate(depths) if depth is not None and depth < 300)
+            crossing = last_shallow + 1
+            if crossing >= n_seconds or depths[crossing] is None or depths[crossing] < 300:
+                raise SystemExit("Could not verify sw090b's final crossing")
+            bouts_file = deployment_file.with_name("bouts.csv")
+            with bouts_file.open(encoding="utf-8-sig", newline="") as stream:
+                matching = [
+                    int(row["start_s"]) for row in csv.DictReader(stream)
+                    if row["tag"] == "sw15_090b" and row["phase"] == "descent"
+                    and int(row["start_s"]) <= crossing < int(row["end_s"])
+                ]
+            off, = matching
         usable = [on <= sec < off and depths[sec] is not None for sec in range(n_seconds)]
         initially_usable = usable.copy()
         run_start = None
@@ -175,6 +191,9 @@ def main() -> None:
     s_shallow = sum(x[2] for x in per_tag_date)
     s_sub = sum(x[3] for x in per_tag_date)
     rr = (n_sub / s_sub) / (n_shallow / s_shallow) if n_shallow else math.inf
+    print("tag,date,shallow_s,submerged_s,shallow_n,submerged_n,deeper_s,deeper_n,all_shallow_n,all_submerged_n,all_deeper_n")
+    for row in per_tag_date:
+        print(",".join(map(str, row)))
     print(f"independent tag_dates={len(per_tag_date)} dates={len(date_rows)} encounters={len(encounters)}")
     print(f"shallow={n_shallow}/{s_shallow}s submerged={n_sub}/{s_sub}s pooled_RR={rr:.6f}")
     print(f"equal_date_delta_per_h {np.mean([ds - ss for _, ss, ds in date_rows]):.6f}")

@@ -18,6 +18,8 @@ ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "experiments" / "behaviour-labels" / "inputs.sha256"
 DEPLOYMENTS = ROOT / "experiments" / "behaviour-labels" / "deployments.csv"
 S19A_SHA = "17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856"
+# T-1632 bouts.csv: start of the final deep descent in sw15_090b.
+LAST_DEEP_DIVE_090B = 32141
 DEPLOYMENT_SHA = "a0b497060102af95b64392ffe0b38e2e4267d6804df58b6800853fcb45f6a4ee"
 
 
@@ -112,7 +114,7 @@ def read_calls(path: Path) -> dict[str, dict[str, dict[str, int]]]:
     return out
 
 
-def score(s19a: Path, s06_dir: Path, details: bool = True) -> list[dict]:
+def score(s19a: Path, s06_dir: Path, *, cut_090b: bool = True) -> list[dict]:
     if hashlib.sha256(s19a.read_bytes()).hexdigest() != S19A_SHA:
         raise SystemExit("S19A hash mismatch")
     load_pins(s06_dir)
@@ -123,17 +125,20 @@ def score(s19a: Path, s06_dir: Path, details: bool = True) -> list[dict]:
         mat = file_for(tag, s06_dir)
         if mat is None or tag not in deps or tag.endswith("115a"):
             continue
-        p = np.asarray(loadmat(mat, variable_names=["p", "fs"])["p"], dtype=float).reshape(-1)
-        fs = float(np.asarray(loadmat(mat, variable_names=["fs"])["fs"]).reshape(-1)[0])
-        per_sec = int(round(fs))
-        nsec = len(p) // per_sec
+        loaded = loadmat(mat, variable_names=["p", "fs"])
+        p = np.asarray(loaded["p"], dtype=float).reshape(-1)
+        fs = float(np.asarray(loaded["fs"]).reshape(-1)[0])
+        nsec = math.floor(len(p) / fs)
         sec_depth = np.full(nsec, np.nan)
         for i in range(nsec):
-            v = p[i * per_sec:(i + 1) * per_sec]
+            # Sample j belongs to second i when i <= j / fs < i + 1.
+            v = p[math.ceil(i * fs):math.ceil((i + 1) * fs)]
             finite = v[np.isfinite(v)]
-            if len(finite) >= math.ceil(0.8 * per_sec):
+            if len(finite) >= math.ceil(0.8 * len(v)):
                 sec_depth[i] = float(np.median(finite))
         on, off = deps[tag]
+        if tag == "sw090b" and cut_090b:
+            off = min(off, LAST_DEEP_DIVE_090B)
         lo, hi = max(0, on), min(nsec, off)
         eligible = np.zeros(nsec, dtype=bool)
         eligible[lo:hi] = True
@@ -189,8 +194,9 @@ def main() -> None:
     ap.add_argument("--s06-dir", type=Path, required=True)
     ap.add_argument("--self-check", action="store_true")
     ap.add_argument("--details", action="store_true")
+    ap.add_argument("--without-090b-cut", action="store_true", help="replay the deployment-end sensitivity")
     a = ap.parse_args()
-    rows = score(a.s19a, a.s06_dir, a.details)
+    rows = score(a.s19a, a.s06_dir, cut_090b=not a.without_090b_cut)
     print("tag,date,shallow_s,submerged_s,shallow_n,submerged_n,excluded_n,shallow_per_h,submerged_per_h")
     for r in rows:
         print(f"{r['tag']},{r['date']},{r['shallow_s']},{r['submerged_s']},{r['shallow_n']},{r['submerged_n']},{r['excluded_n']},{r['shallow_hr']:.6g},{r['submerged_hr']:.6g}")
@@ -217,7 +223,7 @@ def main() -> None:
     if len(diffs) > 1:
         half = float(student_t.ppf(0.975, len(diffs) - 1) * np.std(diffs, ddof=1) / math.sqrt(len(diffs)))
         mean = float(np.mean(diffs))
-        print(f"encounters {len(encounters)} equal_encounter_delta_per_h {mean:.6g} ci95 [{mean-half:.6g},{mean+half:.6g}]")
+        print(f"encounters {len(encounters)} equal_encounter_delta_per_h {mean:.6f} ci95 [{mean-half:.6f},{mean+half:.6f}]")
     else:
         print("encounters", len(encounters), "equal_date_delta_per_h unavailable")
     shallow_n = sum(r["shallow_n"] for r in rows)
@@ -225,7 +231,7 @@ def main() -> None:
     shallow_s = sum(r["shallow_s"] for r in rows)
     sub_s = sum(r["submerged_s"] for r in rows)
     rr = (sub_n / sub_s) / (shallow_n / shallow_s) if shallow_n else float("inf")
-    print(f"pooled_rate_ratio {rr:.6g} pooled_shallow {shallow_n}/{shallow_s}s pooled_submerged {sub_n}/{sub_s}s")
+    print(f"pooled_rate_ratio {rr:.6f} pooled_shallow {shallow_n}/{shallow_s}s pooled_submerged {sub_n}/{sub_s}s")
     all_shallow, all_sub = (sum(r[k] for r in rows) for k in ("all_shallow_n", "all_submerged_n"))
     all_ratio = (all_sub / sub_s) / (all_shallow / shallow_s)
     print(f"all_focal_shallow={all_shallow}/{shallow_s}s all_focal_submerged={all_sub}/{sub_s}s "
