@@ -187,3 +187,44 @@ b +0.5739 [+0.269, +0.800], 1,500 draws
 raw log ratio +0.4820; whole voyages moved between the arms: p 0.0000 one-sided, 0.0002 two-sided
 rates of early voyages with 10 days or more: 10456 0.55 (11), 12639 0.83 (29), 1488 1.67 (12), 15481 1.05 (64), 455 1.46 (24), 9399 0.77 (26)
 late voyages with 10 days or more: 43, rates 0.36 to 0.84 (10 to 90%), median 0.57
+
+# limits, added after publication
+1 one opening
+   four largest early voyages: 15481 64 days, grounds first sighted in [1822, 1823], 12639 29 days, grounds first sighted in [1822, 1823], 9399 26 days, grounds first sighted in [1822], 455 24 days, grounds first sighted in [1822, 1823]
+   planned table: b +0.574 [+0.276, +0.814] early 178 days, late 1446
+   without those four voyages: b +0.538 [-0.210, +0.848] early 35 days, late 1446
+   without those four and voyage 1488: b +0.240 [-0.460, +0.894] early 23 days, late 1446
+   without grounds first sighted in 1822: b +0.374 [-0.225, +0.677] early 40 days, late 305
+   early days by year of the first sighting: {1819: 11, 1820: 1, 1822: 138, 1823: 5, 1826: 1, 1829: 1, 1830: 2, 1831: 1, 1832: 1, 1837: 1, 1839: 1, 1844: 1, 1847: 3, 1848: 11}
+   early days, grounds first sighted before 1822: 12 days, 1 voyages, 1.67 struck a day [1.67, 1.67]
+   early days, grounds in 1822 and 1823: 143 days, 4 voyages, 1.02 struck a day [0.80, 1.28]
+   early days, grounds after 1823: 23 days, 9 voyages, 0.52 struck a day [0.29, 0.80]
+   late days of the same calendar years as the early days after 1823: 571 days, 38 voyages, 0.67 struck a day [0.59, 0.75]
+   late days, grounds first sighted after 1823: 202 days, 21 voyages, 0.72 struck a day [0.61, 0.81]
+   grounds first sighted after 1823 only: b -0.121 [-1.436, +1.032] early 23 days, late 202
+   of those late days, on grounds first sighted after 1823: 69
+   the same without them: 502 days, 33 voyages, 0.65 struck a day [0.57, 0.74]
+   correlation of calendar year and lag inside the late arm: 0.90
+2 the paper's curve and models without the grounds first sighted in 1822
+   all voyages, all grounds: days in years 0 to 3 [140, 37, 13, 44], struck a day [0.97, 1.14, 0.54, 0.8]
+      exponential fall 59%, scale 2.4 years; AIC flat line -1.9, exponential -14.4, H3 within a unit -9.7, HX between units -14.4, H2 vulnerable, f1 = 1 -9.5 | meeting rate of the full data: H3 -9.7, HX -14.4, H2 -9.5
+   all voyages, without 1822: days in years 0 to 3 [39, 0, 13, 30], struck a day [1.0, None, 0.54, 1.17]
+      exponential fall 44%, scale 2.7 years; AIC flat line 10.8, exponential 10.6, H3 within a unit 10.5, HX between units 10.3, H2 vulnerable, f1 = 1 10.6 | meeting rate of the full data: H3 9.7, HX 8.8, H2 9.7
+   without the 70, all grounds: days in years 0 to 3 [137, 37, 12, 26], struck a day [0.99, 1.14, 0.58, 1.35]
+      exponential fall 54%, scale 8.9 years; AIC flat line -5.5, exponential -23.4, H3 within a unit -25.2, HX between units -24.5, H2 vulnerable, f1 = 1 -25.1 | meeting rate of the full data: H3 -25.4, HX -22.5, H2 -25.4
+   without the 70, without 1822: days in years 0 to 3 [36, 0, 12, 24], struck a day [1.08, None, 0.58, 1.46]
+      exponential without a limit to its scale, so no curve is found; AIC flat line 16.9, exponential 17.7, H3 within a unit 15.8, HX between units 15.8, H2 vulnerable, f1 = 1 15.8 | meeting rate of the full data: H3 16.1, HX 16.5, H2 16.1
+3 only part of the 70 left out
+   those with 30 or more encounters, 59 voyages: b +0.653 [+0.326, +0.895] early 179 days, late 1504
+   those with 50 or more encounters, 43 voyages: b +0.780 [+0.419, +1.059] early 180 days, late 1742
+   those with 100 or more encounters, 16 voyages: b +0.949 [+0.526, +1.277] early 180 days, late 2034
+   of the 70, 40 have sperm whale days; no sperm oil landed: ['1314', '546', '6899']
+   those that landed sperm oil: b +0.583 [+0.280, +0.801] early 178 days, late 1448
+   those from Sag Harbor, Mystic, Cold Spring Harbor and New London, 11 voyages with 2 early and 32 late days: b +0.938 [+0.510, +1.273] early 180 days, late 2011
+   those from other ports, 29 voyages with 2 early and 565 late days: b +0.622 [+0.323, +0.838] early 180 days, late 1478
+   days of the 70 from Sag Harbor in both arms: 5 of 601
+   late days of the 70 by port: [('New Bedford, MA', 316), ('Nantucket, MA', 125), ('Fairhaven, MA', 79), ('Hudson, NY', 36), ('New London, CT', 25), ('Warren, RI', 7)]
+   a random half of them, 500 draws: b median 0.795, 95% 0.691 to 0.894
+4 plan rule 1 read as strikes over all rows of a sperm whale day
+   days that differ: [('11281', 1833, 1.0, 2.0)]
+   with all rows: b +0.573 [+0.276, +0.812] early 178 days, late 1446
