@@ -10,6 +10,8 @@ A [follow-up in relative gaps](../failed/file-shape-transfer.md) tested whether 
 
 The [within-recording follow-up](../failed/local-file-span.md) compared nearby and crossed catalogue positions at fixed file and form. It found 46.53% date-weighted agreement versus 50%.
 
+*Later, 24 December 2026:* [T-2617](../failed/day-style.md#speed) compared days inside one group in three seas. Speed of calls two clicks apart or more leaned the same way on a day (+.14, p .0008), but not clearly without one run of days (p .11) nor in Greece alone (19 days, p .18).
+
 ## A comparison within types
 
 Compute span by adding the intervals of each completed coda. Compare the medians in two files for each type, keeping its click count fixed. Matching ranks get one point, opposite ranks zero and either tie half. Independent random directions by type give an expectation of 50%. Average over type pairs per file pair, file pairs per date, then dates equally. No catalogue order or inferred time between files enters.
