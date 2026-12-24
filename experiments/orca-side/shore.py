@@ -24,7 +24,7 @@ for f in sorted(pathlib.Path(sys.argv[1]).glob("oo*.npz")):
     a, b, fs = m["Aw"].astype(float), m["Mw"].astype(float), float(m["fs"])
     u = a / np.maximum(np.linalg.norm(a, axis=1, keepdims=True), 1e-9)
     n = b - (b * u).sum(1, keepdims=True) * u
-    h = np.exp(1j * np.arctan2(-n[:, 1], n[:, 0]))
+    h = np.exp(1j * np.arctan2(n[:, 2] * u[:, 1] - n[:, 1] * u[:, 2], n[:, 0]))
     ok = (np.abs(m["roll"]) < .8) & (np.abs(m["pitch"]) < .8)
     v = []
     for d, s, side in e:
