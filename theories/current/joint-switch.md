@@ -10,7 +10,7 @@ One date, 2 March 2015, supplies three quarters of the pairs. **On the twelve ot
 
 [T-1560](agreement-scale.md) found that whales in one episode favor the same kinds, heard or not. If something keeps them in step, they should leave a kind together, **whatever they change to**.
 
-A step runs from one call of a voice to its next. Two steps of two voices are paired if they overlap in time by more than half of the shorter one. The length of the step, the start of an episode and each voice's own rate of change are taken out. For chance, the other voices keep their times but start their row of kinds at another place.
+A step runs from one call of a voice to its next. Two steps of two voices are paired if they overlap in time by more than half of the shorter one. The length of the step, the start of an episode and each voice's own rate of change are taken out. For chance, inside each episode every voice but one keeps its times but starts its row of kinds at another place.
 
 | | Pairs | Correlation | After rotation | p, one-sided |
 | --- | ---: | ---: | ---: | ---: |
