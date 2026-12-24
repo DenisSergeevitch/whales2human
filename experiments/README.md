@@ -2,6 +2,10 @@
 
 Run from the root of a clone with **Python 3.11 or newer**. We used Python 3.12.4. Keep source material outside the checkout. The commands below use the original researchers' files or small summaries of our own decisions. The [source ledger](../SOURCES.md) identifies which is which.
 
+## T-1416 · Overlap and dive timing
+
+[Replay instructions and result](../theories/failed/overlap-packing.md#scope-and-replay) · [Plan](overlap-packing/plan.md) · [Forecasts](overlap-packing/output.txt). Python and NumPy with the pinned S19A CSV and bundled #1416 table. Expect .825565 → .840256 on 92 shallow anchors.
+
 
 [T-1975 · Shrinking delay](../theories/failed/dive-coupling.md#replay-and-overlap) · [Plan](dive-coupling-plan.md) · [Scorer](dive_coupling.py) · [Input hashes](pressure-time.sha256)
 
@@ -31,6 +35,17 @@ python3 -I experiments/pacific-occupancy/check.py DATA/pacific_coda_data.csv
 
 Expect 23,518 pre-gate rows across 73 strata; the five-date gate retains 8,965 codas in 11 strata across 91 dates, including 376 codas of 11+ clicks. The between-stratum statistic is `4.24814841911` and the residual date-clustering statistic is `308.706212461`; both have 0/99,999 exceedances (`p = .00001`, plus-one). The independent recount matches. `REG × GAL × 1989` supplies 37.8% of the date statistic; omitting it leaves `T_D = 191.921`, still at `p = .00001`. Ten strata have date-level variation; dates remain confounded with season and encounter. Add `--details` after `score.py` to print date-level counts for private review; they are not part of the public result.
 
+## S02 campaign measurement audit
+
+[T-2077](../theories/current/pacific-campaign-measurement.md) · [Plan](pacific-campaign-measurement-plan.md) · [#2077](https://github.com/DenisSergeevitch/whales2human/pull/2077) · S02 v2 SHA-256 checked; standard library only. Keep the source CSV outside the checkout at `$D/S02/pacific_coda_data.csv`.
+
+```sh
+python3 -I experiments/pacific_campaign_measurement.py --input "$D/S02/pacific_coda_data.csv"
+python3 -I experiments/pacific_campaign_measurement_check.py "$D/S02/pacific_coda_data.csv"
+```
+
+Expect 24,237 rows, 22,829 eligible calls and 177 matched cells across 26 blocks and 574 cell-blocks. Duration sums match exactly. At 1, 0.1 and 0.01 ms, the planned median cell ratios are `5.40`, `4.20` and `2.30` over `103`, `125` and `126` nonzero denominators. The original ratios of aggregate medians were `28.53`, `6.32` and `3.95`. The independent rational recount reproduces the block counts and shares, both ratio summaries and all location omissions. The 0.01 ms grid has 103 larger, 43 tied and 31 smaller cells. The checker also prints the three corrected exact ties. See the [result](../theories/current/pacific-campaign-measurement.md) for omission ranges and the arithmetic correction.
+
 
 See the [brief reply replay](../theories/current/backchannel.md#coverage-and-replay) for S01 prefix and complete-series checks.
 
@@ -43,6 +58,19 @@ See the [skipped turn replay](../theories/current/skipped-turn.md#coverage-and-r
 See the [joint acceleration replay](../theories/current/conductor.md#coverage-and-replay) for S01 trio forecasts.
 
 See the [full-turn replay](../theories/current/tempo-loop.md#coverage-and-replay) for S01 acceleration sequences.
+
+## Even runs on two California tracks
+
+[T-2092 results](../theories/failed/regular-neighbour.md) · [plan and table hashes](regular-neighbour/plan.md).
+Python 3.12, bundled derived tables. Expect 638 training and 796 test windows.
+Mean date errors are .105691 for history, .107561 after an even run adjustment
+and .107280 for the rotation. The second command checks every test case.
+
+```sh
+python3 -I experiments/regular-neighbour/score.py
+python3 -I experiments/regular-neighbour/score.py --cases | python3 -I experiments/regular-neighbour/check.py
+```
+
 ## Mirror-rhythm reply
 
 [T-1775 failed prediction](../theories/failed/mirror-rhythm.md) ·
@@ -6251,6 +6279,11 @@ draws each. See `removed` for the CSV lines behind each exclusion.
 
 [T02 · #1753](https://github.com/DenisSergeevitch/whales2human/pull/1753) · @ERuban · [Plan](reunion/plan.md) · [Post-score audit](reunion/destination-note.md) · [Report and commands](reunion/README.md#reproduce).
 Use the [two pinned CSVs](reunion/inputs.tsv) outside the checkout. Run `test_reunion.py`, `reunion.py`, `check.py` and `destinations.py` as shown in the report. Expect eight meetings, a Brier gain of −0.0013732, and a minimum of eight matches holding local transitions and initial types fixed.
+
+## Two voices across whole rounds
+
+[T02 · #2093](https://github.com/DenisSergeevitch/whales2human/pull/2093) · @ERuban · [Timing plan](whole-turns/plan.md) · [Results and replay](whole-turns/README.md#reproduce) · [Crossed control](../theories/failed/whole-turns.md#why-the-sign-moved).
+Run the tests and the three scripts with the two pinned CSVs. Every maximum matching retained all 86 later S01 steps. Exchanging section boundaries changed the sign of the small score, not the failed verdict.
 
 ## Pulse spacing at a shared mark
 
@@ -46699,6 +46732,8 @@ About five minutes for each line of the loop. Expect 52.3%, 30.4% and 4.9% for t
 
 [T02 · Cross-call pace change](../theories/failed/third-pull.md) lost to shifted cues without the busiest date.
 
+[T-1943 episode weighting audit](unanswered-turn/balance.md) · Recompute from the published nine episode summaries.
+
 ### Cross-view callers
 
 [T-1940 page](../theories/current/cross-view-callers.md) · [plan](hear-who-cross-view-plan.md). Uses [S19A](../SOURCES.md#s19a-retagged-deployment) `retag.csv` (SHA-256 `17b37605…069856`, printed by the matcher). `$D` is a local copy of the source files listed in SOURCES.md. pandas and NumPy for the matcher, scorer and the first two post hoc scripts, standard library for the check and the R1 arrival script. Keep `OUT` outside the checkout.
@@ -46713,6 +46748,46 @@ python3 -I experiments/hear_who_r1_arrival.py "$D/retag.csv" "$OUT/matches.csv" 
 ```
 
 Expect 176, 75, 60, 9, 4, 9 and 1 one-to-one matches (090a/b, 119a/b, 091a/b, 078a/c, 078b/c, 133a/b, 100a/b). The scorer prints R1 dev 86 decided and 8 contradictions (excerpt bootstrap 0–.253), held-out 127 and 43 (Wilson .262–.425, excerpt bootstrap .105–.638; 119a/b 61 and 37, bootstrap .189–.976). The δ grid on 090a/b ends `FROZEN delta = 0.025 ms`. R2 held-out gives 57 decided and 0 contradictions (Wilson upper .063), arrival 73 concordant and 4 discordant over 4 excerpts, and `verdict: PASS`. It rewrites the 50-row clock table byte for byte. The first post hoc script (not a gate) prints the signature gaps, the δ sensitivity, the leave-one-date-out counts (without 01-04-2015: 7 decided on 1 date), per-excerpt offset gaps, shuffle p .0005 (held-out) and .2054 (dev), and R2 against R1 48 of 49. The review script (post hoc, after independent review, not a gate) must match [hear-who-review-output.txt](hear-who-review-output.txt) line for line: the swap test gives held-out 57 decided, 0 contradictions and arrival 4 concordant to 73 discordant (`FAIL`), random signatures on 091a/b 4 contradictions in 21,021 decisions, the arrival gate 38 codas in 4 excerpts and 2 bouts with 1 of 73 concordant comparisons beyond the motion allowance of #81 (71 to 6 after a per-excerpt trend), and 10 of 39 excerpt pairs spanning more than 2 ms. The check recomputes the δ grid (`chosen delta 0.025`) and prints the same matches, the same R1 and R2 counts, and `recount verdict: PASS`. The R1 arrival script (post hoc, after the maintainer's review, not a gate) must match [hear-who-r1-arrival-output.txt](hear-who-r1-arrival-output.txt) line for line: single `Focal` credits give 149 concordant, 4 discordant and 2 tied relative-order comparisons from 62 matched codas (46 on 091a/b, 16 on 119a/b), and 1 of the 149 clears the motion allowance of #81 (rows 2684/2754 against 2685/2755). No manual steps.
+
+## T-2084 · After a fast start the caller goes or stays steeply under the boat
+
+[#2084](https://github.com/DenisSergeevitch/whales2human/pull/2084) · [Page](../theories/failed/fast-call-below.md) · [Plan](fast-call-below/plan.md) · Programs: [reading of echoes](fast-call-below/below.py), [score](fast-call-below/score.py), [second program](fast-call-below/second.py), [opened recordings](fast-call-below/rehearse.py)
+
+`$S62R` holds the sound and worksheets named in [paired-opening.sha256](paired-opening.sha256), all in one folder without `Remote/`: `CETI23-037.WAV`, `CETI23-037.xls` and so on. Python 3.13 with NumPy, SciPy, SoundFile and xlrd. `score.py` imports `below.py` from its own folder, so it runs without `-I`.
+
+```sh
+python3 experiments/fast-call-below/score.py $S62R files.csv
+python3 -I experiments/fast-call-below/second.py $S62R test
+```
+
+Expect [6 of 11 against 4 of 8, p .6050](fast-call-below/score.txt), twice, and [the state by recording](fast-call-below/files.csv). **`score.txt` and `second.txt` are not the raw output:** we cut out the times of the calls and shortened the first line to match, so a rerun prints more.
+
+Two small things found by the outside recount, neither changes an outcome. At 96 kHz `below.py` puts some echoes 0.1 ms later than the text of the plan (`109`, `116`, `192`), `second.py` follows the text. The plan lists `190` and `192` under 10 March, the programs under 9 to 10 March, which rule 7 of the plan joins anyway.
+
+## T-2082 · Clicks before a buzz
+
+[Result](../theories/failed/before-buzz.md) · [Plan](before-buzz/plan.md) · [Post hoc checks](before-buzz/check-plan.md) · @Waland2 · [#2082](https://github.com/DenisSergeevitch/whales2human/pull/2082)
+
+Put two original files directly in one folder outside the checkout, called
+`DATA` below. Obtain `clall.txt` from Related Files in [Marques's supplement](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)
+and `Supplementary_data.Rdata` from [Wensveen et al.](../SOURCES.md#s160w-norway-2019-paired-tags).
+Both programs check the [SHA-256 digests](pressure-time.sha256). No manual selection or R execution.
+Tested on Python 3.12.16 with NumPy 2.2.6, pandas 2.2.3 and rdata 0.11.2.
+The parser warns about POSIXct and POSIXt and returns the underlying numeric UTC seconds.
+
+```sh
+python -I experiments/before-buzz/audit.py DATA --details
+python -I experiments/before-buzz/check.py DATA
+```
+
+Expect 187 included buzzes and 83 with earlier matches (−5.813054 m against
+the original rotations). The forecast is a separate selection. Context and
+away mean absolute errors are 24.676581 and 23.799650 m on 10 forecasts,
+54.368586 and 53.963476 m on 68. The nominal results come first, then b
+clock shifts of −1 and +1 s. In the detail table, ordinal counts eligible
+opportunities by sender from one, error is signed toward the target and
+negative gain marks a miss. Omit `--details` for summaries. The second
+program rebuilds the nominal cases and checks the simple movement forecasts.
 
 ## Caller ground-truth screen
 
@@ -46911,4 +46986,24 @@ Follow-up to [T-1866](../theories/current/tempo-agreement-scale.md) scoring lag 
 - Scoring script: [experiments/tempo-agreement-windows/score.py](tempo-agreement-windows/score.py)
 - Independent verifier: [experiments/tempo-agreement-windows/check.py](tempo-agreement-windows/check.py)
 - Report: [theories/current/tempo-agreement-windows.md](../theories/current/tempo-agreement-windows.md)
+
+## T-2086 · Size of a rate change
+
+[Finding](../theories/failed/pace-instability.md) · [Plan](pace-instability/plan.md) · [Output](pace-instability/output.txt)
+
+Python 3.10+ and NumPy (tested with 2.3.5). No downloads or manual steps.
+Run from the root with the three T-1429 tables already in experiments.
+The first command verifies their SHA-256 after LF normalization, then
+rebuilds histories, scores both surveys and repeats with prior track
+support. The second uses the published TSV counts, the JSONL noise bins
+and date-averaged normal equations in a separate implementation.
+
+```sh
+python -I experiments/pace-instability/score.py
+python -I experiments/pace-instability/check.py
+```
+
+Expect 4,008 active windows, 1,895 recipient times and mean squared
+error 0.63796732 to 0.64667970. Prior track support leaves 2,006
+windows at 1,012 recipient times.
 
