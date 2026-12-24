@@ -32,9 +32,9 @@ def elements(z, name):
     return [node for node in root.childNodes if node.nodeType == node.ELEMENT_NODE]
 
 
-def span(node):
+def span(node, gaze=False):
     start, end = [tick(node.getAttribute(attribute)) for attribute in ("start", "end")]
-    assert 0 <= start <= end
+    assert 0 <= min(start, end) and (gaze or start <= end)
     return start, end
 
 
@@ -57,7 +57,11 @@ def get_gaze(z, session, role, offset):
     for node in elements(z, f"gaze/{session}.{role}.gaze.xml"):
         if node.tagName != "look":
             continue
-        start, end = span(node)
+        start, end = span(node, gaze=True)
+        if start > end:
+            if start + offset > 0:
+                result.append((max(0, end + offset), start + offset, None))
+            continue
         if start == end or end + offset <= 0:
             continue
         links = [

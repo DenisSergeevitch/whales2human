@@ -27,9 +27,9 @@ def read(archive, name):
     return ET.fromstring(archive.read(ROOT + "Data/" + name))
 
 
-def source_span(node):
+def source_span(node, allow_reversed=False):
     start, end = Decimal(node.attrib["start"]), Decimal(node.attrib["end"])
-    if not all(time.is_finite() for time in (start, end)) or not 0 <= start <= end:
+    if not all(time.is_finite() for time in (start, end)) or min(start, end) < 0 or (start > end and not allow_reversed):
         raise ValueError(f"Invalid source interval in {node.attrib['id']}")
     return start, end
 
@@ -120,7 +120,11 @@ def load_gaze(archive, dialogue, role, types, counts):
     for node in read(archive, f"gaze/{dialogue}.{role}.gaze.xml"):
         if node.tag != "look":
             continue
-        start, end = source_span(node)
+        start, end = source_span(node, allow_reversed=True)
+        if start > end:
+            counts["reversed gaze"] += 1
+            records.append((end, start, None))
+            continue
         if start == end:
             counts["zero gaze"] += 1
             continue
