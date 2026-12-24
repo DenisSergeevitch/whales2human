@@ -17,9 +17,22 @@ For an additional nearest-millisecond rounding of click times, each ICI can move
 
 Sequential exclusions were 36 rows with a date string of the wrong length, 8,218 outside the 5–10-click range, 1,097 gap-median outliers, 4,779 retained calls in groups below the eight-call floor, and 8,478 remaining calls outside the long-even stratum. The replay prints those exclusion reasons by date. The enclosure crosses zero for both contrasts. It is therefore **inconclusive about sign**. It does not show that rounding can attain zero or reverse either contrast: the allowed box includes combinations that a shared timestamp grid cannot produce. In 4 of 550 pair-correlation terms for lag 1 minus lag 5 and 5 of 775 terms for lag 1 minus lag 2, the box also fails to certify a strictly positive variance denominator; those terms were conservatively assigned [−1, 1]. They are not evidence that an observed column is constant or that an attainable rounding phase makes it constant. Every leave-one-date-out aggregate enclosure also crosses zero.
 
+## Post hoc review checks
+
+The [owner review](https://github.com/DenisSergeevitch/whales2human/pull/2314#pullrequestreview-6489267619) proposed two checks on the same 75 groups. We recorded the [post hoc plan](quantization-review-plan.md) in [26c42f24](https://github.com/SeiOkami/whales2human/commit/26c42f24be37d0598aa8a6e2a54937ac8bfeb510) before running them.
+
+| Contrast | Tighter certified enclosure | Terms using [−1, 1] fallback |
+| --- | ---: | ---: |
+| Lag 1 minus lag 5 | [−0.24232856, +0.28383298] | 0/550 |
+| Lag 1 minus lag 2 | [−0.25929088, +0.26412649] | 0/775 |
+
+The tighter bound uses the same ±1 ms per-gap box. Centering is an orthogonal projection, so a centered error vector has norm at most the original error norm, which is at most √n in millisecond units. For centered columns u and v, the linear terms are bounded by the sums of their absolute entries because they can be dotted with uncentered errors. Cauchy–Schwarz bounds the centered two-error product by n. The resulting covariance-sum radius is Σ|u| + Σ|v| + n and the variance-sum radius for u is 2Σ|u| + n. The calculation certifies positive variance for every term, but both contrast intervals still span zero.
+
+In the 150 phase trials, we reconstructed click times from the stored gaps and applied one randomly drawn millisecond-grid phase to the entire call before rounding times and differencing. Lag 1 minus lag 5 ranged from **+0.03044662 to +0.03764328**, with zero nonpositive trials. The review's particular draws gave +0.0308 to +0.0377. Exact phase-grid rounding and direct Pearson calculations reproduced our trial summary. An independent parser and raw-moment calculations reproduced the tightened enclosures and fallback counts.
+
 ## Scope
 
-The result only says that this conservative 1 ms sensitivity bound cannot settle the small descriptive lag profile in the previously studied catalogue. No claim follows about an inner clock, drift, correction, a listener, or whale communication. T-1374's random click perturbation and T-975's 17 rounded order descriptors remain separate earlier analyses. The current S02 CSV has mixed stored precision, and no independent click-time annotation or native sample timestamps were available to test an attainable shared-phase model.
+The verdict about the sign under all phases remains **inconclusive**. The phase trials describe one random sampling of counterfactual extra rounding on the stored values. They cannot certify a sign for all phase choices. The tighter certificate still covers independent gap changes that cannot arise from any common grid. It supplies no attainable reversal. The CSV has mixed stored precision and does not identify the original sample clock. A next test could search the feasible shared-phase choices for an attainable reversal, or compare with independently marked or native sample timestamps. This reanalysis gives no evidence about a listener or the biological timing mechanism. T-1374's random click perturbation and T-975's 17 rounded order descriptors remain separate earlier analyses.
 
 Original researchers: Taylor A. Hersh, Shane Gero, Luke Rendell, Maurício Cantor, Lindy Weilgart and colleagues, with Pacific field and archive teams ([S02 source record](../../SOURCES.md#s02-pacific-codas)). The OSF project metadata did not identify a separate dataset license. No source rows, coordinates or audio are published.
 
@@ -34,3 +47,12 @@ python -I experiments/inner-clock/quantization-check.py ../private/pacific_coda_
 ~~~
 
 The independent standard-library checker is published beside the scorer and does not import it. It reproduced the 75 groups, 1,629 calls, 32 dates, both point estimates, both certified enclosures and denominator-fallback counts. The synthetic checks passed: 256 endpoint combinations, 1,000 interior perturbations, exact-correlation enclosure, zero/near-zero variance fallback and weighted aggregation. The replay prints exclusions by reason and date; no event-level rows are emitted.
+
+Set $S02_CSV to the pinned CSV and replay both review checks with one thread.
+
+~~~sh
+python -I -X utf8 experiments/inner-clock/quantization-review.py "$S02_CSV"
+python -I -X utf8 experiments/inner-clock/quantization-review.py "$S02_CSV" --check
+~~~
+
+Both modes should print the same 75 groups, 1,629 calls and 32 dates, the tightened enclosures, zero fallbacks and the 150-trial range above. The check mode uses a separate panel reader, rational phase thresholds, raw moments and direct Pearson correlations.
