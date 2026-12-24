@@ -35,7 +35,9 @@ Intervals are 95% and resample station-days. A shared velocity of 0.173 means a 
 Tables: [every whale and 30 s](../experiments/adeon/heading-windows.csv), [every pair](../experiments/adeon/heading-pairs.csv), [every forecast](../experiments/adeon/heading-forecasts.csv), [recordings](../experiments/adeon/heading-recordings.csv), [station-days](../experiments/adeon/heading-days.csv), [checksums of the audio](../experiments/adeon/test-files.csv). [One command](../experiments/README.md#shared-course) scores them again without the audio.
 
 The signal lasts from one recording to the next for about four hours. At 4 to 12 hours it has turned slightly against the first course, -0.085 (-0.127 to -0.021), where we had predicted nothing. In different recordings it can be the same whale heard again, so this shows how long a course lasts, not how long two whales share it. Changes of course within a recording were
-not shared (+0.001, -0.007 to 0.013). Whales did not copy each other's turns within two minutes.
+not seen to be shared (+0.001, -0.007 to 0.013).
+
+**Corrected on 23 December 2026 ([#2229](https://github.com/DenisSergeevitch/whales2human/pull/2229)).** This page went on: "Whales did not copy each other's turns within two minutes." The test behind that sentence would hardly have seen it: with copied turns hidden in made-up whales, lasting minutes and as large as single whales suggest, it noticed 80% copying in 11% of 400 runs. A test that can see was then run on three seasons. Exploratory: it found no common turning, +0.026 (−0.093 to +0.182) of a whale's turning, where whales that copy half of it would give +0.290. What can be said now: **we see no sign that whales copy half or more of their neighbour's turning.** [Weaker copying is not excluded](../theories/current/unseen-turns.md). The shared course itself is not affected.
 
 ## A leak we found later
 
