@@ -48068,6 +48068,28 @@ Each takes under a minute. Expect agreement +0.699, p .0001, `they change togeth
 - Plan (`3cc6d386d`): [plan.md](tempo-agreement-scale/plan.md) · Score: [score.py](tempo-agreement-scale/score.py) · Independent check: [check.py](tempo-agreement-scale/check.py) · Post-hoc falsification: [posthoc_falsify.py](tempo-agreement-scale/posthoc_falsify.py) · Report: [tempo-agreement-scale.md](../theories/current/tempo-agreement-scale.md)
 - Run: `python3 -I experiments/tempo-agreement-scale/score.py "$D/S01/sperm-whale-dialogues.csv" "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv"` and `python3 -I experiments/tempo-agreement-scale/check.py "$D/S01/sperm-whale-dialogues.csv" "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv"`
 
+## Click push at AEON, plan only
+
+[#1863](https://github.com/DenisSergeevitch/whales2human/pull/1863) · [Plan, frozen, not scored](aeon-coupling-plan.md) · Development tables: [aeon-coupling-dev](aeon-coupling-dev/) · Programs: [detector and split](aeon_coupling.py), [score of a pair](aeon_coupling_lag.py), [p and power](aeon_coupling_score.py), [mixtures, bearings and tables](aeon_coupling_dev.py), [sound control](aeon_coupling_control.py), [species](aeon_species.py)
+
+**No held-out pair of whales is scored, and nothing here opens one.** The block needs no sound and no click table. CPython 3.12 or newer, NumPy 2.5.5 and SciPy 1.18.1. The commands of the plan that read click tables also need Numba 0.68.1, those that read sound also soundfile.
+
+```sh
+cd experiments; L=aeon-coupling-files.csv; D=aeon-coupling-dev; O=$(mktemp -d)
+python3 -s -E aeon_coupling_dev.py --test && python3 -I aeon_coupling_score.py --test
+python3 -s -E aeon_coupling_dev.py --recount $D/never.csv        # 3, 1 and 2 of 150 sets
+python3 -s -E aeon_coupling_dev.py --recount $D/pauses.csv       # 0, 0 and 0 of 60
+python3 -s -E aeon_coupling_dev.py --rows-back $D/sound.csv.gz $O/c.npz && python3 -I aeon_coupling_control.py --report $O/c.npz   # sound over tables +0.91
+python3 -s -E aeon_coupling_dev.py --fit $D/turns.csv            # as in output.txt
+python3 -s -E aeon_coupling_dev.py --luck $D/push-0.3-3.csv.gz $D/push-1-10.csv.gz $D/push-5-20.csv.gz $D/push-10-20.csv.gz --shares .10 .57 .33   # 25 of 400 (6.2%)
+for r in 0.3-3 1-10; do                                          # about a minute each
+  python3 -s -E aeon_coupling_dev.py --unpack $D/push-$r.csv.gz $O/$r.npz --files $L
+  python3 -I aeon_coupling_score.py --power $O/$r.npz --files $L --sets 1000   # 0.966 / 0.837 and 0.993 / 0.943, by other draws than in the plan
+done
+```
+
+The commands that start from the recordings are at the end of the plan. `--sums CLICKS … --check` tells whether your click tables equal [ours](aeon-coupling-tables.csv).
+
 ## W02 agreement
 
 [Plan](w02-redundancy-plan.md) · [analysis](w02_redundancy.py) · [independent check](w02_redundancy_check.py) · [result](../discoveries/dive-redundancy.md).
