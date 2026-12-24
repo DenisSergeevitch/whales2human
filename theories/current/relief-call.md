@@ -27,7 +27,7 @@ Their model did not hold the hour or the last changes of duty. So the call might
 | 2. More than a passing mood? Her departures within 20 min of the call | +0.4 points (−4.4 to 5.1), against +18.8 at the call itself | **yes** |
 | 3. Nest still empty after 3 min: does the call still tell? | +4.5 points (1.2 to 7.7) | **undecided** |
 
-By the rule, questions 1 and 2 decide: **held**. Leaving out any one pair gives 16 to 18 points. Air temperature changes nothing (+17.2). The raw shares match the paper.
+By the rule, questions 1 and 2 decide: **held**. Leaving out any one pair gives 16 to 18 points. Air temperature changes nothing (+17.2). Our counts match the paper: 719 changes after females, 478 of them after a call, 421 after a calling flight.
 
 **The call does not fit the past or the future equally well.** Against her departure before it, the call shows +1.1 points (−3.3 to 5.5), against the next one +3.8 (−1.0 to 8.6), against this one +17.2.
 
@@ -48,7 +48,7 @@ Checked after the score. The authors had already seen that she stays away longer
 
 **Both.** The call foretells that he comes soon and that she does not come straight back. After about 5 minutes it tells nothing more. A male who stands beside the nest, seen by her, would give the first rows of this table too.
 
-Other checks after the score: comparing only departures of the same pair, in the same 3 hours of the day, with the same way of leaving, and without any model gives +17.9 points (12.8 to 23.2). Question 2 stays yes with 30 or 45 minutes in place of 20. With 10 minutes there are too few cases, and two of three settings are undecided.
+Other checks after the score: comparing only departures of the same pair, in the same 3 hours of the day, with the same way of leaving, and without any model gives +17.9 points (12.8 to 23.2). Question 2 asks that the call fit its own departure three times better than the close ones. It stays yes with 30 or 45 minutes in place of 20, also at four times. At 20 minutes and four times it is undecided, and so it is at 10 minutes with three or four times.
 
 ## Sandpipers: how long is the next time away?
 
