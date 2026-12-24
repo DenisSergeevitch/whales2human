@@ -1,0 +1,2 @@
+his last turn known   n=2116 of 3367: +20.3 points (+14.8 to +25.8)
+his last turn unknown n=1251 of 3367: +11.7 points (+6.5 to +16.8)
