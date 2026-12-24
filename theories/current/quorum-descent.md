@@ -106,6 +106,8 @@ Models use date-equal ridge logistic regression (`λ = 5.0`), training-only stan
 
 ## Limits and next decisive test
 
+**Later audit** · [#2089](https://github.com/DenisSergeevitch/whales2human/pull/2089) · [Does actual overlap add information?](../failed/overlap-packing.md) Only 12 of these 92 shallow windows could switch overlap status when durations and pulse measurements cycled across fixed end times. The planned incremental forecast failed.
+
 - **Pulse-interval clusters do not establish caller count:** As shown in the post-hoc one-caller check (`45/189` wearer windows split into `>= 2` clusters, `33/77` at `>= 11` codas), `V_ipi` can grow from measurement spread within a single whale. In addition, [T-748](audio-ipi.md) showed ~22.5% of non-wearer table IPIs at `<= 2.72 ms` on `sw061b` contain errors. Therefore a null result for `V_ipi` does **not** test the number of distinct callers, and departure quorum remains open rather than failed or retired.
 - **Reused dates, pre-descent contamination, and low power:** Only `8` dates contributed shallow coda-active windows, `21/92` shallow anchors already failed the not-descending rule (`71` strictly not-descending), and the primary cohort had `80%` power (on gates 1, 2, 3, 5) only at `OR ≈ 5.0` per doubling of `V_ipi`.
 - **Strongest competing explanation for the opposite sign:** Extended multi-whale socializing at the surface (keeping whales shallow longer rather than triggering departure). That opposite hypothesis was *not* pre-registered here and cannot be promoted from reused dates.
