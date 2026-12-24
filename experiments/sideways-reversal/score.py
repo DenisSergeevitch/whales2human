@@ -239,7 +239,18 @@ def run(data, original=False, misses=False, post=False):
         compare(label, y, u, v, season, block)
     control, _ = predict(x[:, [0, 1, 2, 4, 6]], y, season, block)
     rotated, _ = compare("rotated", y, p, control, season, block)
-    compare("speed calibration", y, *calibrated(x, speed, y, season, block), season, block)
+    calibration = calibrated(x, speed, y, season, block)
+    compare("speed calibration", y, *calibration, season, block)
+    if post:
+        # If a held-out response entered either stage, changing it could alter that forecast.
+        for k in SEASONS:
+            test = season == k
+            changed = np.where(test, -speed, speed)
+            labels = (changed < 0).astype(int)
+            a, b, _ = primary(x, labels, season, block)
+            other = calibrated(x, changed, labels, season, block)
+            for u, v in zip((p, q, *calibration), (a, b, *other)):
+                np.testing.assert_array_equal(u[test], v[test])
     stable = x[:, 1] > 0
     strong = stable & (x[:, 0] >= .25) & (x[:, 1] >= .25)
     for name, keep in (("stable", stable), ("strong past", strong),
