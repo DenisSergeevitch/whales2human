@@ -169,6 +169,8 @@ An arriving click that was late by its own clock barely helped predict the other
 
 In a [selected comparison](../../experiments/click-bend/README.md#a-checkable-counterexample) by @ERuban ([#1766](https://github.com/DenisSergeevitch/whales2human/pull/1766)), both rows give 1.067 ms on one tag and 3.467 ms on the other. The eight other corresponding positions differ by at most 0.075 ms. The calls appear to match even when those two positions are hidden. This does not tell us which animal produced which peak. Before using agreement as evidence of identity, test whether blinded analysts can separate known mixtures from isolated clicks and then resolve the actual pair on synchronized recordings.
 
+A [stereo contact audit](../../experiments/shared-contact-paths/README.md) ([#2514](https://github.com/DenisSergeevitch/whales2human/pull/2514)) found four close contacts on one reused tag. All failed anchor eligibility before mixture calibration. The source assignments at these contacts remain open.
+
 ## Could one displaced click explain the disagreement between tags?
 
 In [#303](../failed/phase-witness.md), two receivers agreed on the
