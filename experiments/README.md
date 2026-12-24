@@ -43987,6 +43987,7 @@ python3 newcomer.py design
 python3 newcomer.py score development
 python3 newcomer.py score test
 python3 newcomer_after.py
+python3 alike.py
 ```
 
 Expect **+0.025 (-0.047 to +0.076)** at 1 to 3 minutes ([output](leaders/newcomer-test.txt), [plan](leaders/newcomer-plan.md), [design](leaders/newcomer-design.txt), [development](leaders/newcomer-development.txt), [checks](leaders/newcomer-after.txt)).

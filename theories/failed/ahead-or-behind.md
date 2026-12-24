@@ -1,10 +1,10 @@
 # T-2325 · A hunting whale is not shown to follow the whale ahead, the one behind or the one that was there first
 
-**Not shown. For the whale ahead and the one behind, taking over 15% of the pace is ruled out.** Of two whales that swim one ahead of the other, neither takes up the click pace of its companion within three minutes: index **0.00 (-0.06 to +0.06)**, where +1 means that the whale behind takes over the whole pace of the one ahead, and -1 the reverse. Taking over 15% would give 0.11 and is excluded for both, in 745 pairs on 123 days. Two whales that follow each other equally would give 0 too.
+**Not shown.** Of two whales that swim one ahead of the other, neither takes up the click pace of its companion within three minutes: index **0.00 (-0.06 to +0.06)**, where +1 means that the whale behind takes over the whole pace of the one ahead, and -1 the reverse. Taking over 15% would give 0.11. **The planned weighting excludes that, equal weight for every day does not** ([both ways](#every-day-alike)). 745 pairs on 123 days. Two whales that follow each other equally would give 0 too.
 
 They do not repeat each other's dives either. On three seasons the index is **+0.06 (-0.12 to +0.37)**, and copying of half would give 0.45.
 
-A whale that starts to click later does not clearly take up the pace of the one already heard: **+0.03 (-0.05 to +0.08)**, 1,020 pairs. 15% would give 0.15, and if every day counts alike it stays just possible.
+A whale that starts to click later does not clearly take up the pace of the one already heard: **+0.03 (-0.05 to +0.08)**, 1,020 pairs. 15% would give 0.15. That too is excluded under the planned weighting only.
 
 Owner @abarsegov, with a Claude Code agent. [#2325](https://github.com/DenisSergeevitch/whales2human/pull/2325). The comparison is the idea of @Anarh2404 in [#2295](https://github.com/DenisSergeevitch/whales2human/pull/2295). Both pace tests were scored once. Of the 296 pair-minutes of the dives 255 had already been scored in #2295. Plans: a [first](../../experiments/leaders/plan.md) and a [second one](../../experiments/leaders/newcomer-plan.md). @siriusfreak recounted both pace tests with an own program and found the same numbers, and @Anarh2404 checked the dives.
 
@@ -33,7 +33,8 @@ Sound gives a reason to expect a difference. A sperm whale sends its clicks forw
 | Northeast Channel 2024 to 2025 | -0.01 (-0.20 to +0.17) | 54 | 22 |
 | Inside the Gulf of Maine | +0.03 (-0.15 to +0.24) | 58 | 16 |
 | Without the heaviest day, 20% of the weight | +0.01 (-0.06 to +0.07) | 492 | 122 |
-| Every day alike | -0.03 | | |
+| Every day alike, days added up | 0.00 (-0.12 to +0.12) | 745 | 123 |
+| Every day alike, mean of the daily indices | -0.03 (-0.13 to +0.06) | 745 | 123 |
 | 4 to 6 minutes, decides nothing | -0.07 (-0.21 to +0.07) | 325 | 53 |
 
 **Could it have been seen?** We let the whale "ahead" take over a part of its companion's pace, with front labels drawn at random and one in seven of them wrong. 15% was found in 95% of tries, 10% in 66%, 5% in 24%.
@@ -54,13 +55,25 @@ A whale that joins others could learn from their clicks how the hunt goes. So we
 | **Planned test** | **+0.03 (-0.05 to +0.08)** | 1,020 | 128 |
 | Without the heaviest day, 27% of the weight | 0.00 (-0.07 to +0.07) | 640 | 127 |
 | Test, every newcomer alike | +0.02 (-0.04 to +0.07) | 1,020 | 128 |
-| Test, every day alike | +0.05 (-0.08 to +0.17) | 1,020 | 128 |
+| Test, every day alike, days added up | +0.05 (-0.08 to +0.17) | 1,020 | 128 |
+| Test, every day alike, mean of the daily indices | +0.11 (0.02 to 0.19) | 1,020 | 128 |
 
-By the rule: **not shown, 15% excluded**. The last line shows the limit of that. Many pairs come from a few days with big companies, and if every day counts alike 15% stays just possible. Everything leans a little to the plus side: all 1,872 pairs together give +0.03 (-0.02 to +0.07) ([output](../../experiments/leaders/newcomer-after.txt)).
+By the rule: **not shown, 15% excluded** under the planned weighting. Many pairs come from a few days with big companies, and if every day counts alike 15% stays possible ([below](#every-day-alike)). Everything leans a little to the plus side: all 1,872 pairs together give +0.03 (-0.02 to +0.07) ([output](../../experiments/leaders/newcomer-after.txt)).
 
 **Two subsets point the other way.** At the other ADEON sites it is +0.11 (0.02 to 0.25), p .008, from 60 pairs ([output](../../experiments/leaders/newcomer-test.txt)), and in recordings with five whales or more +0.07 (0.02 to 0.15), p .010, if every recording counts alike. They are two of several subsets and decide nothing. In the development data the second one was +0.02 (-0.09 to +0.14).
 
 Even a clear plus would not mean listening. A whale on its way down may reach the pace of the hour only when it hunts, and the first whale is there already.
+
+## Every day alike
+
+Added in review, after the score, for both tests ([program](../../experiments/leaders/alike.py), [output](../../experiments/leaders/alike.txt)). There are two ways to let every day count the same. Either each day's two sums are averaged and then added over the days, or each day gets an index of its own and these are averaged. The second way lets a day with one pair speak as loudly as a day with a hundred. We had given one way for each test under the same name, without saying so and without an interval for the first.
+
+| | Days added up | Mean of the daily indices | 15% would give |
+| --- | ---: | ---: | ---: |
+| Whale ahead and whale behind | 0.00 (-0.12 to +0.12) | -0.03 (-0.13 to +0.06) | 0.10 |
+| Newcomer, less chance | +0.05 (-0.08 to +0.17) | **+0.11 (0.02 to 0.19)** | about 0.15 |
+
+So with equal days taking over 15% stays possible in both tests. One of the four values is above 0, and it leans to following. It is a reading found after the score, one of many, and not a finding. A new test of newcomers should fix the weight of a day in its plan.
 
 ## Dives
 
