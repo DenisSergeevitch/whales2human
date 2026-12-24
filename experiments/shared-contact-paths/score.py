@@ -343,7 +343,7 @@ def main():
         print('dual-share, equal component; deletion range', full, (min(deleted), max(deleted)))
     else:
         print('verdict inconclusive')
-    
+
 
 if __name__ == '__main__':
     main()
