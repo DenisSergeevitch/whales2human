@@ -173,6 +173,14 @@ def challenge(directory, locations, x, y, season, block, p, q):
         pair = pick(gains, key=gains.get)
         print("omitted", pair, "gain", gains[pair])
 
+    # Outcome-selected stress identified in review. This is not a test of significance.
+    keep = ~np.isin(block, [20180410, 20200126, 20200317])
+    gains_by_block = means((p - y)**2 - (q - y)**2, block)
+    print("share from three largest gains", np.sort(gains_by_block)[-3:].sum() / gains_by_block.sum())
+    compare("omit three", y[keep], p[keep], q[keep], season[keep], block[keep])
+    a, b, _ = primary(x[keep], y[keep], season[keep], block[keep])
+    compare("refit", y[keep], a, b, season[keep], block[keep])
+
     path = directory / "echo-tracks.csv"
     if hashlib.sha256(path.read_bytes()).hexdigest() != ECHO_SHA:
         raise ValueError("Unexpected echo table SHA-256")
