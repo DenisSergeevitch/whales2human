@@ -17195,6 +17195,24 @@ python3 experiments/unseen-turns/rebuild.py tables "$D"      # writes fine-*.csv
 python3 experiments/unseen-turns/season.py write "$D"        # writes course-*.csv beside the program
 ```
 
+## Sideways reversal
+
+[T-2575 report](../theories/current/sideways-reversal.md) · [Plan and four forecast hashes](sideways-reversal/plan.md) · [Later checks and echo hash](sideways-reversal/challenge.md) · [Block errors](sideways-reversal/blocks.csv)
+
+From the repository root use Python 3.11+ with NumPy (tested on 3.12.14 and 2.3.5). Fetch only @abarsegov's derived tables from [#2272](https://github.com/DenisSergeevitch/whales2human/pull/2272), [SADEON terms and credit](../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive). Keep D outside the checkout.
+
+```sh
+D=$(mktemp -d)
+base=https://raw.githubusercontent.com/abarsegov/whales2human/cb4ce4431e8755e7f22bc4cd5d7ac398598470fa/experiments/adeon/corrected
+for table in season-forecasts later-forecasts echo-tracks
+do
+    curl -fsSL "$base/$table.csv" -o "$D/$table.csv"
+done
+python3 -I experiments/sideways-reversal/score.py "$D" --challenge
+```
+
+Expect 376 reversals in 1,305 rows across 32 blocks. Brier 0.1998660 to 0.1958824. The planned verdict is `candidate`. Removing the three most favourable blocks and refitting gives −0.0001410 improvement. Screening current and earlier recordings for echo fit leaves 71/211 and −0.0027231 on refit. The original tables in [adeon](adeon/) give 377/1,296 and +0.0025493. Add `--misses` to list all 371 rows misclassified by either primary model. Omit `--challenge` for the pre-score tests alone. The [script](sideways-reversal/score.py) verifies the input hashes and reads the published estimates directly. No audio extraction or manual matching.
+
 ## Neighbours and the course of the group
 
 **Without the audio**, half a minute. [`season_tables.py`](adeon/season_tables.py) reads [every whale and minute](adeon/season-windows.csv), the [pairs](adeon/season-pairs.csv), the [depths](adeon/season-minutes.csv) and the forecasts ([course](adeon/season-forecasts.csv), [depth](adeon/season-dives.csv), [course in 2018-2020](adeon/later-forecasts.csv)).
