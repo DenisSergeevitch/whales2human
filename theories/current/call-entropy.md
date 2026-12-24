@@ -43,6 +43,8 @@ A rule "after A comes B" makes a record that differs from itself read backward. 
 
 **Dominica is undecided, corrected after review.** The first version gave p = .035 and read it as no direction. It had two faults. The letters come from k-means, and the result hangs on its random start: over 40 starts p lies below .025 in 18, as @DenisSergeevitch found. And S19A spells some dates twice, which made 17 days of 14 and let two tags of one day in, as @abarsegov found. With the dates parsed, and with all callers of a day turned round together, p lies below .025 in 15 of 40 starts. These are the only sequences with known callers. So a direction there is neither shown nor excluded, and slow drift within a day could make one. In the Pacific all 40 starts give p between .20 and .91.
 
+*Added 24 December 2026 ([T-2618](number-two.md)):* on 2 March 2015 the caller numbers of S19A start again in each conversation, and "one caller at a time" here joins a number over the whole day. With each number read inside one conversation, 1,690 of 2,930 calls are left. Order still takes 0.271 bits beyond repeats (0.222 above, p .005 both times), and forward against backward gives p .30 in place of .024 at seed 1. The Pacific rows have no caller numbers and do not change.
+
 ## What the order is made of
 
 Looked at after the score.
@@ -72,3 +74,9 @@ Looked at after the score.
 ## Credit
 
 Pacific calls: Hersh and colleagues, [S02](../../SOURCES.md#s02-pacific-codas). Dominica: Assayag, Gero and colleagues, [S19A](../../SOURCES.md#s19a-retagged-deployment). The question owes to @crimeacs and @kolascoco, whose pages are linked above. An AI coding agent wrote the programs and the page under the direction of @boris-timofeenko.
+
+## Follow-up: supplied type order versus local repertoire
+
+The [#2315 follow-up](../../experiments/call-entropy-local/README.md) asks whether the previous distinct supplied type improves prediction after the recent local type mix is known. The first plan was fixed in [`11af767`](https://github.com/SeiOkami/whales2human/commit/11af76757fac551b5fe2e19bc7ee99582f1f9a8f), with the support-removed comparison added before scoring in [`41124ac`](https://github.com/SeiOkami/whales2human/commit/41124ac7205373d1f111af9760a304478ce4b719). On the same reused S02 table, `P1` beat the trailing local-frequency `P0` by `+0.25043` bits per transition (date-bootstrap 95% interval `+0.19378` to `+0.30692`) over 9,651 transitions on 184 dates. This primary comparison alone is not predecessor evidence: the scored target is guaranteed to differ from its predecessor, and `P1` also has a clan training prior unavailable to `P0`.
+
+After removing the predecessor from both class supports and renormalizing, the predecessor-conditioned transition mix lost to the otherwise identical mix with predecessor-independent clan frequencies by `−0.28591` bits per transition (95% interval `−0.32494` to `−0.24802`). Omitting the largest date, 2000-04-09, left `−0.28949`. The registered gate failed for that estimator. A [post-score smoothing diagnosis](../../experiments/call-entropy-local/README.md#post-score-smoothing-diagnosis) found that shrinking transition counts toward the clan frequencies instead yielded `+0.15841` bits (95% interval `+0.11996` to `+0.19798`). The same diagnostic on five within-clan predecessor permutations gave `−0.00115` to `+0.02069` bits. This is evidence of smoothing sensitivity and a catalogue-order association on the reused labels. The original T-1805 entropy result remains descriptive. The follow-up assumes `coda_number` order, with independent recording identity, acoustic chronology and caller labels still unavailable.

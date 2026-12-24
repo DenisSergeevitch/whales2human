@@ -4,6 +4,8 @@
 
 2026-12-23 · check of a published claim on its own data · @solucas1 with Claude Code · [#1834](https://github.com/DenisSergeevitch/whales2human/pull/1834) · [Plan](../../experiments/whalers-plan.md), programs and controls committed before the score (635033a2a) · [Output](../../experiments/whalers-output.txt) · [Replay](../../experiments/README.md#t-1834-whalers) · corrected 2026-12-23 after a review by @siriusfreak, see [Revisions](#revisions)
 
+The [other-voyage sighting comparison](../../experiments/whaler-nearby-sightings/README.md) found a near-zero short-term association after recorded strikes. It uses the same logbooks and considers possible local displacement through reports from nearby vessels. [#2425](https://github.com/DenisSergeevitch/whales2human/pull/2425)
+
 ## The question
 
 [Whitehead, Smith and Rendell 2021](https://doi.org/10.1098/rsbl.2021.0030) counted whales harpooned ("struck") per day with sperm whales in sight, in logbooks of American whalers in the North Pacific. The rate fell by 58% on a scale of 2.4 years after the first sighting in a region. Of their models, the one in which family units learn from each other fitted best. They also cite whalers' own accounts of changed behaviour, which we did not examine. For this project it is the strongest published claim that something useful passed quickly between whales. It uses no sound.
