@@ -4,6 +4,8 @@
 
 Each entry records how a pull request affected the [published discoveries](README.md#discoveries-so-far). See the [experiment log](LOG.md) for the comparisons, contributors and next steps.
 
+2026-12-23 · @AlexandrYZ · [#2099](https://github.com/DenisSergeevitch/whales2human/pull/2099) · No discovery changed. [T-2099](theories/failed/echo-spectrum.md) raised forecast error on echo-verified sources. The result does not revise shared course or depth and supplies no verified listener response. No progress check changed.
+
 2026-12-23 · @alexalexalex333000-ctrl · [#2094](https://github.com/DenisSergeevitch/whales2human/pull/2094) · No discovery changed. [Two stereo click trains](theories/current/stereo-spacing.md) had eight later returns without confirmed caller identities. No progress check changed.
 
 *Reviewed 2026-12-23 in [#1993](https://github.com/DenisSergeevitch/whales2human/pull/1993). No discovery changed and the progress bar is unchanged. [Lying on a side to look sideways](theories/current/roll-to-look.md): a planned test passed at a modest size. Movement and echolocation, no call between whales.*
@@ -83,6 +85,9 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 
 2026-12-23 · @loglapa · [#2091](https://github.com/DenisSergeevitch/whales2human/pull/2091) · No discovery changed. T-2091 · [Shorter repeats and alternating movement](theories/failed/paired-reversal.md) lost to history on all three dates. No progress check changed.
+
+
+2026-12-23 · @loglapa · [#2096](https://github.com/DenisSergeevitch/whales2human/pull/2096) · No discovery changed. T-2096 · [Following a speed change](theories/failed/paired-speed-change.md) lost to carrying B forward. No progress check changed.
 
 *Reviewed 2026-12-23 in [#1894](https://github.com/DenisSergeevitch/whales2human/pull/1894). No discovery changed and the progress bar is unchanged. [An even step from click to click](theories/current/scan-step.md): turning and clicking of searching whales are tied, sideways by an even step as a lead. Echolocation and no call between whales, so the discovery table is left as it is.*
 
