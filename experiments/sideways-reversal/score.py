@@ -1,18 +1,20 @@
 """T-2575. Predict changes in projected drift from the two released forecast tables.
 
-python3 -I experiments/sideways-reversal/score.py CORRECTED_DIRECTORY [--misses]
+python3 -I experiments/sideways-reversal/score.py CORRECTED_DIRECTORY [--misses] [--challenge]
 See plan.md for the protocol. Only NumPy is required.
 """
 import argparse
 import csv
 import hashlib
-from datetime import date
+from datetime import date, datetime
+from itertools import combinations
 from pathlib import Path
 
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
 SEASONS = (1, 2, 3)
+ECHO_SHA = "b0cff817e1028bb2ba504386e93e1adad5fc7a368b7c3ad1af2d8f151830877a"
 HASHES = {
     "season": ("9a90e3dc78a134748a40a9ef3e5cd25016cc86c50685350acfd10a9b9d0f5b80",
                "b8cc08df85748d4d7f321e853e5e6deb503dbd78728ed661d8c9d690397bfbaa"),
@@ -120,7 +122,7 @@ def compare(label, y, p, q, season, block):
     delta = errors[:, 0] - errors[:, 1]
     by_season = [means(delta[season == k], block[season == k]) for k in SEASONS]
     print(f"{label:18} {len(y):4d} {len(set(block)):2d} {y.sum():3d}  {base:.7f} {extra:.7f} "
-          f"{base-extra:+.7f}", *(f"{d.mean():+.7f}" for d in by_season))
+          f"{base-extra:+.7f}", *(f"{d.mean():+.7f}" if len(d) else "NA" for d in by_season))
     return delta, by_season
 
 
@@ -151,7 +153,53 @@ def counts(y, p):
     return np.bincount(2 * y + positive, minlength=4).tolist()  # TN FP FN TP
 
 
-def run(data, original=False, misses=False):
+def challenge(directory, locations, x, y, season, block, p, q):
+    """Post-score diagnostics only. See challenge.md for their timing."""
+    print("Post-score controls")
+    for label, extra in (("duplicate pooled", 4), ("older with pooled", 3)):
+        control, _ = predict(x[:, [0, 1, 2, 4, extra]], y, season, block)
+        compare(label, y, p, control, season, block)
+
+    gains = {}
+    for pair in combinations(np.unique(block).tolist(), 2):
+        keep = ~np.isin(block, pair)
+        a, b, _ = primary(x[keep], y[keep], season[keep], block[keep])
+        gains[pair] = means((y[keep] - a)**2 - (y[keep] - b)**2, block[keep]).mean()
+    print("nonpositive pair deletions", sum(v <= 0 for v in gains.values()), "of", len(gains))
+    for pick in (min, max):
+        pair = pick(gains, key=gains.get)
+        print("omitted", pair, "gain", gains[pair])
+
+    path = directory / "echo-tracks.csv"
+    if hashlib.sha256(path.read_bytes()).hexdigest() != ECHO_SHA:
+        raise ValueError("Unexpected echo table SHA-256")
+    files, poor = {}, set()
+    with path.open(newline="") as f:
+        for row in csv.DictReader(f):
+            name = row["recording"]
+            start = datetime.strptime(name.split(".")[1], "%Y%m%dT%H%M%SZ")
+            files[name] = (row["deployment"][:3], start)
+            if int(row["fitting"]) < 15:
+                poor.add(name)
+    names = [file.removesuffix(".flac") for _, _, file, _ in locations]
+    if not set(names) <= files.keys():
+        raise ValueError("Unmatched recording")
+    current = np.array([name not in poor for name in names])
+    clean = {name for name in set(names) if all(
+        site != files[name][0] or not 0 < (files[name][1] - start).total_seconds() <= 5400
+        for site, start in (files[bad] for bad in poor))}
+    both = current & np.isin(names, list(clean))
+    for label, keep in (("file", current), ("file and history", both)):
+        subsets = [keep & (season == k) for k in SEASONS]
+        print(label, "recordings", len(set(np.array(names)[keep])), "rows/events/blocks by season",
+              [(int(m.sum()), int(y[m].sum()), len(set(block[m]))) for m in subsets])
+        compare(label, y[keep], p[keep], q[keep], season[keep], block[keep])
+        if all(len(set(block[m])) >= 2 and len(set(y[m])) == 2 for m in subsets):
+            a, b, _ = primary(x[keep], y[keep], season[keep], block[keep])
+            compare("refit", y[keep], a, b, season[keep], block[keep])
+
+
+def run(data, original=False, misses=False, post=False):
     raw, season, block, locations = load(data, original)
     x = features(raw)
     flipped = raw.copy()
@@ -207,12 +255,15 @@ def run(data, original=False, misses=False):
     passes = (gain >= .002 and min(d.mean() for d in parts) > 0 and min(slopes) > 0
               and min(dropped.values()) > 0 and gain > means(rotated, block).mean())
     print("inconclusive" if not support else "candidate" if passes else "retire")
+    if post:
+        challenge(data, locations, x, y, season, block, p, q)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("corrected", type=Path)
     parser.add_argument("--misses", action="store_true")
+    parser.add_argument("--challenge", action="store_true")
     args = parser.parse_args()
-    run(args.corrected, misses=args.misses)
+    run(args.corrected, misses=args.misses, post=args.challenge)
     run(HERE.parent / "adeon", original=True)
