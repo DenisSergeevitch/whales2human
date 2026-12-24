@@ -1,0 +1,11 @@
+1. evening, all whales: 679 rows, 97 after a mark; extra closing +0.006 m/s, turned marks -0.000 (sd 0.043); p closer 0.4461, p either way 0.8949
+2. evening, only whale A feeding: 214 rows, 41 after a mark; extra closing +0.007 m/s, turned marks -0.003 (sd 0.064); p closer 0.4434, p either way 0.8960
+no decision
+  evening, only whale B feeding: 218 rows, 21 after a mark; extra closing -0.087 m/s, turned marks +0.015 (sd 0.080); p closer 0.9118, p either way 0.2666
+  evening, only whale C feeding: 247 rows, 35 after a mark; extra closing +0.051 m/s, turned marks -0.002 (sd 0.079); p closer 0.2716, p either way 0.5901
+  evening, placebo before the pause: 692 rows, 80 after a mark; extra closing +0.046 m/s, turned marks +0.001 (sd 0.043); p closer 0.1464, p either way 0.2863
+  evening, next 3 min: 729 rows, 99 after a mark; extra closing -0.012 m/s, turned marks -0.000 (sd 0.053); p closer 0.5794, p either way 0.8269
+  evening, next 10 min: 554 rows, 80 after a mark; extra closing +0.013 m/s, turned marks +0.000 (sd 0.033); p closer 0.3558, p either way 0.7030
+  evening, every minute with a pause: 679 rows, 549 after a mark; extra closing -0.084 m/s, turned marks +0.007 (sd 0.051); p closer 0.9648, p either way 0.0976
+  until 15:30, pauses in place of marks: 744 rows, 166 after a mark; extra closing +0.040 m/s, turned marks +0.001 (sd 0.029); p closer 0.0862, p either way 0.1584
+  until 13:34, whale A, pauses in place of marks: 123 rows, 38 after a mark; extra closing -0.037 m/s, turned marks -0.000 (sd 0.065); p closer 0.7708, p either way 0.4676

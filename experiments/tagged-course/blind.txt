@@ -1,0 +1,24 @@
+  sw14_106a FRUIT     295 minutes below 100 m, mean length 0.72
+  sw14_106b SOURSOP   310 minutes below 100 m, mean length 0.54
+  sw14_114a SOPH      256 minutes below 100 m, mean length 0.78
+  sw14_114b JOCASTA   347 minutes below 100 m, mean length 0.56
+  sw14_119a SALLY     394 minutes below 100 m, mean length 0.70
+  sw14_119b TBB       409 minutes below 100 m, mean length 0.68
+  sw15_078a FORK      382 minutes below 100 m, mean length 0.66
+  sw15_078b NALGENE   132 minutes below 100 m, mean length 0.77
+  sw15_078c TWEAK     364 minutes below 100 m, mean length 0.74
+  sw15_090a PINCHY    335 minutes below 100 m, mean length 0.76
+  sw15_090b FORK      319 minutes below 100 m, mean length 0.66
+  sw15_091a TBB       351 minutes below 100 m, mean length 0.62
+  sw15_091b SAM       339 minutes below 100 m, mean length 0.66
+  sw15_100a LAIUS     126 minutes below 100 m, mean length 0.73
+  sw15_100b SOPH      341 minutes below 100 m, mean length 0.66
+93 pairs of strangers, 75927 pair-shifts: score +0.055, sd 0.305
+average of 4 dates by chance +0.050, 95% below +0.278. Needed to hold: +0.278
+  planted common course: score +0.09 on average, held in 6% of 400 runs
+  planted common course: score +0.17 on average, held in 14% of 400 runs
+  planted common course: score +0.24 on average, held in 37% of 400 runs
+  planted common course: score +0.29 on average, held in 58% of 400 runs
+  planted common course: score +0.37 on average, held in 82% of 400 runs
+  planted common course: score +0.43 on average, held in 96% of 400 runs
+  planted common course: score +0.48 on average, held in 98% of 400 runs

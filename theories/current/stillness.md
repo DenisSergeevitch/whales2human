@@ -18,6 +18,8 @@ For each call we took moments on the same tag when the wearer was at a similar d
 | 2. Less after a *new* voice than after the same voice | 212, 13 | 54.9% | .77 | .57 | .83 | Failed |
 | 3. As 1, on calls that 1 left out | 297, 14 | **42.5%** | .004 | .007 | .033 | Repeated |
 
+**Added 2026-12-22 by @abarsegov:** three of the 22 tags have [a sign error in one sensor](../../discoveries/compass-repair.md). On the repaired files prediction 1 gives 45.5%, *p* = .016, and .030 without the largest date, so by the rule it is **inconclusive**. Prediction 3 gives 42.4%, *p* = .005 and .009, and still holds.
+
 We added prediction 3 after seeing 1, because two of our own checks had raised doubts, and froze it [in public](https://github.com/lazarevtill/whales2human/commit/8e105a90) before scoring. Its calls are separate, but the tags and whales are the same, and 40% of its comparison moments lie within a second of one that prediction 1 used. So 1 and 3 support each other less than two separate samples would. Neither is an independent replication.
 
 - **Size.** The scores match an artificial slowing of about 20% in half of the listeners. Of all 599 calls, 304 fell below their matched moments, 230 above and 65 level. No single call can be read this way.

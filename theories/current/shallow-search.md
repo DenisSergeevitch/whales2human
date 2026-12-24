@@ -12,6 +12,8 @@ dive reversed the gain.
 · [Replay and coverage](../../experiments/shallow-search/)
 · [Parent question](dive-intention.md)
 
+**Later timing check** · [#1798](https://github.com/DenisSergeevitch/whales2human/pull/1798). The [clock and wear audit](pace-before-tilt.md) reproduces these scores. On revised clocks, 25 of the original 134 decisions used later movement samples and five also used later clicks. Two departures followed nine first decisions in development. Both were on 078c.
+
 ## A forecast before descent
 
 [Earlier coda forecasts](one-minute-departure.md) sometimes arrived

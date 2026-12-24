@@ -1,0 +1,11 @@
+planned: 1422 rows, 620 beside feeding; feeding of the other +0.008 (turned -0.001, sd 0.016), p more 0.2745, either way 0.6190; each halving of distance -0.036 (sd 0.017), p more 0.9896, either way 0.0302
+no decision
+  placebo, the three minutes before: 1515 rows, 654 beside feeding; feeding of the other -0.004 (turned -0.001, sd 0.015), p more 0.5652, either way 0.8131; each halving of distance -0.029 (sd 0.015), p more 0.9819, either way 0.0481
+  distance against the pair's own usual: 1422 rows, 620 beside feeding; feeding of the other +0.008 (turned -0.001, sd 0.016), p more 0.2745, either way 0.6190; each halving of distance -0.060 (sd 0.021), p more 0.9985, either way 0.0038
+  next minute: 1491 rows, 644 beside feeding; feeding of the other +0.020 (turned -0.001, sd 0.028), p more 0.2319, either way 0.4877; each halving of distance -0.060 (sd 0.027), p more 0.9886, either way 0.0247
+  next 6 min: 1292 rows, 566 beside feeding; feeding of the other +0.026 (turned -0.001, sd 0.014), p more 0.0285, either way 0.0572; each halving of distance -0.028 (sd 0.015), p more 0.9798, either way 0.0631
+  guns, until 14:20: 492 rows, 162 beside feeding; feeding of the other -0.026 (turned +0.001, sd 0.025), p more 0.8569, either way 0.3023; each halving of distance -0.011 (sd 0.034), p more 0.6157, either way 0.7518
+  after 15:20: 716 rows, 371 beside feeding; feeding of the other +0.012 (turned -0.002, sd 0.025), p more 0.3014, either way 0.6492; each halving of distance -0.048 (sd 0.037), p more 0.9125, either way 0.1978
+  without whale A: 496 rows, 215 beside feeding; feeding of the other +0.028 (turned -0.002, sd 0.028), p more 0.1416, either way 0.3230; each halving of distance -0.071 (sd 0.031), p more 0.9949, either way 0.0188
+  without whale B: 459 rows, 207 beside feeding; feeding of the other -0.006 (turned -0.001, sd 0.027), p more 0.5721, either way 0.8191; each halving of distance -0.096 (sd 0.042), p more 0.9892, either way 0.0238
+  without whale C: 467 rows, 198 beside feeding; feeding of the other -0.004 (turned -0.001, sd 0.027), p more 0.5390, either way 0.8916; each halving of distance -0.017 (sd 0.040), p more 0.6605, either way 0.6739

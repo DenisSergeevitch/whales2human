@@ -5,7 +5,8 @@ would wait. On ten dates such stays were 1.2 minutes *shorter* than stays begun 
 A usual one lasts about nine minutes. Both comparisons fixed in advance agree (p = .009 and .018), so the bet is lost.
 
 **"Shorter" is a lead, not a finding.** It fails our own rule without 2015-03-19, without stays over 18 minutes, and once depth records
-fill the holes in the click lists.
+fill the holes in the click lists. *Added 2026-12-22:* four other whales with depth records did not repeat it, +0.2 minutes (−0.5 to +0.9), see
+[T-1656](shorter-rest.md) in [#1656](https://github.com/DenisSergeevitch/whales2human/pull/1656).
 
 **It need not be the clicks, and these dates cannot tell.** A companion that still clicks hunts on for another 16 minutes (median). A silent one is mostly up
 already or comes up within minutes of the whale. So the timing changes along with the sound. Stays with like timing are too few to separate the two:

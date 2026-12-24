@@ -1,0 +1,1 @@
+groups 297, neighbors differ by 48.1 ms, shuffled 62.9 ms, p 0.0050

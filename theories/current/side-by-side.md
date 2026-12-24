@@ -62,6 +62,26 @@ So we count it as a lead, not a finding.
 
 **The control also showed a trap.** In the added recordings, whales that never heard each other seem to follow each other by +0.022 (p = 0.022), with the same sign at all four offsets. The same moments with each half processed alone show nothing (−0.004). So it is enough that two whales share one recording. We did not test which step does it. The real pairs' +0.014 and the stricter recount's +0.027 are of that size, so neither is evidence of listening.
 
+## Does the comparison find a push where none is possible?
+
+Added by @yesetsissenov in [#1728](https://github.com/DenisSergeevitch/whales2human/pull/1728), after the result was known. At another site the same beat, with a different comparison, gave p ≤ 0.05 far too often for whales that never met. So we asked this of the comparison used here. No new recording was opened.
+
+Whales that could not hear each other take the place of the real pairs. Everything after that is as in the test above: moves of 2 to 10 minutes, one per encounter.
+
+| Pairs that cannot affect each other | Sets | p ≤ 0.05 | p ≤ 0.10 | p ≤ 0.010, as low as the real pairs |
+| --- | ---: | ---: | ---: | ---: |
+| Same encounter, at least 20 minutes apart | 5,000 | 5.9% (3.9 to 8.1) | 10.5% (8.5 to 12.8) | 1.3% (0.5 to 2.5) |
+| Different encounters, at least 40 days apart | 5,000 | 5.5% (3.9 to 7.2) | 10.6% (8.6 to 12.8) | 1.0% (0.6 to 1.7) |
+| The two halves of the added recordings | 64 | none | none | none |
+
+**The p of 0.010 stays about 0.01.** The false alarms are close to the 5% and 10% they should be. The limits come from 31 and 66 stretches of 20 minutes, because the sets share whales. The p of the count without the track ends (0.09 here) stays about 0.1 too.
+
+- **The added recordings say little about the rate.** They are only twelve, so their 64 sets overlap heavily. None of the twelve alone is below p = 0.10. They matter because their whales share one recording, detector and tracker.
+- **What this cannot test:** anything that touches several whales in the same minute, such as a turn of the ship. Pairs from different minutes do not share it.
+- **It adds no evidence for the push.** It rests on few moments, as before.
+
+[Program](../../experiments/beat_never_met.py) · [second scorer](../../experiments/beat_never_met_check.py) · [sums for every move](../../experiments/beat-never-met.csv) · [replay](../../experiments/README.md#side-by-side-never-met)
+
 ## What this does and does not show
 
 - **It is about search clicks, not codas.** Whales that call in codas do start together more often than chance ([#548](https://github.com/DenisSergeevitch/whales2human/pull/548), [#737](https://github.com/DenisSergeevitch/whales2human/pull/737)).

@@ -1,0 +1,13 @@
+day group windows known outside delay_calls delay_hits delay_false delay_popular calls hits false popular
+20191101 multi 5 78 20 59 56 2 29 34 34 0 25
+20191101 none 90 0 0 0 0 0 0 0 0 0 0
+20191101 single 31 183 314 177 158 19 158 114 105 9 105
+20191104 multi 1 6 0 5 5 0 0 2 2 0 0
+20191104 none 107 0 0 0 0 0 0 0 0 0 0
+20191104 single 18 122 11 105 105 0 105 82 82 0 82
+20191106 none 59 0 0 0 0 0 0 0 0 0 0
+20191106 single 13 101 110 74 68 6 68 59 55 4 55
+20191111 multi 2 15 5 14 14 0 10 3 3 0 0
+20191111 none 72 0 0 0 0 0 0 0 0 0 0
+20191111 single 16 95 25 91 91 0 91 69 69 0 69
+multi files 5 correct file-tracks 8 masked known delay veto 99 6 4

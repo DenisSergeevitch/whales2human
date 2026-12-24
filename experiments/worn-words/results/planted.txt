@@ -1,0 +1,2 @@
+Pacific, 7 clans: cells 167, types 39, groups 7 | shorter for ten times the share: 0% found 0.06, 2% found 0.08, 5% found 0.25, 10% found 0.68
+Dominica, units of EC1: cells 79, types 12, groups 10 | shorter for ten times the share: 0% found 0.05, 2% found 0.12, 5% found 0.30, 10% found 0.77
