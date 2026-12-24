@@ -1,0 +1,34 @@
+# Can a spare pair of hydrophones tell the two returns apart?
+
+24 December 2026 · @Shalimov04 with OpenAI Codex · T02 measurement test. In the [WhaleSonic test](../theories/current/array-pace.md), no reserved forecast survived both strong assignment checks. [#421](../theories/failed/bombyx.md) used a stereo example and [#2497](https://github.com/DenisSergeevitch/whales2human/pull/2497) used other recordings and synthetic copies. Here I use different dates and equipment from WhaleSonic, a five-channel Mediterranean buoy instead of the older stereo BOMBYX examples, and no AEON audio. The stereo dates are uncertain. There are no individual identifiers to link across sets.
+
+**Prediction** · When channels 1–3 show A and B in the same six seconds, the lag from 4 to 5 will identify the next detected pulse of each path better than swapping the two names. A and B are local sound paths. If they are not separable the timing of B's next click cannot safely be counted as a reply. Even a successful assignment could track two reflections of one animal. This test measures return assignment, with no reaction or species claim.
+
+## Input fixed before inspection of sample values
+
+SBX2 · [BOMBYX2 archive](https://cian.lis-lab.fr/pub/BOMBYX2/) of LIS, Université de Toulon, CNRS and collaborators. See the [project description](https://cian.lis-lab.fr/pub/BOMBY2_Pelagos_PSSA_202202pm.pdf#page=28) for scale. Approximate separations up to 1.3 m motivate a ±1 ms search. Use the headers for the actual rates. No channel coordinates or validated heading assumed. No separate file licence found. Keep audio and annotation tables private.
+
+Used the directory listings, PCM headers, detection table layout and counts only. Take all six distinct long file names through 3 August 2022 in the root, fichiers_positifs and Pm_positifs_apres_retrain1_20220920, in that order of precedence. Use these UTC stems followed by `UTC_V12.wav`.
+
+- 20220728_000918
+- 20220729_010919 and 20220729_120919
+- 20220801_140926
+- 20220803_110928 and 20220803_120928
+
+Take the earliest offset with maximum prediction for that name in [the project's Physeter table](https://cian.lis-lab.fr/pub/BOMBYX2/detections/physeter/MONACO_072022_physeter.csv), SHA-256 `7939e15b4993a31003da60b9ea8ef4ac6adc63abcc030c383038fda203c79035`. Begin 15 seconds before that offset, clipped to [0,259] s. Use 40 s of PCM16, five interleaved channels at 256 kHz after 44 header bytes. Pin the byte ranges before analysis. This whole-file selection could use later clicks. It permits a measurement challenge only. No inferred silence. Keep all views, short extracts, duplicates and adjacent dates 26 July through 4 August together as one development group. Other dates excluded. No training, confirmation or inferential test.
+
+## Separation using channels 1–3
+
+Within each excerpt take five consecutive 8 s blocks. Restart the following causal filter at each block. As in [the stereo comparison](bombyx-plan.md) use SciPy Butterworth order 4 bandpass 2.5–18 kHz in second-order sections, zero initial state. Use integer samples throughout. On channel 1 take centred 101-sample mean square, locally maximal within ±2560 samples and ≥16 times the median of that power over the first second. Require strictly positive power. Work on seconds [1,5.98) for history and [6,7.98) for returns. This protects a common decision at second 6 from filter or peak lookahead. Use the earliest of equal peaks within that radius.
+
+At each peak i compare channel 1 samples [i−128,i+128) with channels 2 and 3 separately at shifts −256 to +256. Use dot product divided by product of norms, zero for a zero norm. Take the earliest maximum. Require ≥.60 and a lead ≥.05 over all shifts more than 16 samples away. Reject a saturated raw sample (−32768 or 32767) in the reference or either chosen snippet. A peak qualifying on both yields a pair of lags. Do not use channels 4 or 5 for this.
+
+Track in time order per block. Append to the sole existing track whose last event is at most 1.5 s old and differs by ≤12 samples on each lag. If none, start a track. If several, ignore the peak and retire all those tracks. At second 6 require the last four events, last age ≤1.3 s, all three gaps in [.35,1.30] s and within 20% of their median, adapting [array pace](array_pace.py). Count all such tracks. Continue only with exactly two. Require their last lag vectors to differ by ≥40 samples on at least one axis and the last four events of each train to overlap in time span by ≥.5 s. Reject if any three cross-train time differences (all 16 signed B minus A combinations) lie within an 8 ms span, a common-copy warning from the same study. Order by last peak time, earliest as A. The alternative without the copy exclusion is a diagnostic only.
+
+## Test using channels 4 and 5
+
+Use the same lag rule and saturation test comparing **4 to 5** at i with no channel 1 waveform. To allow for geometry centre the reference at the earliest maximum of channel 4's 101-sample mean square in [i−256,i+256]. Take the last four history events each. Require at least three valid spare lags per track, each within 12 samples of its track median, and the two medians at least 32 samples apart. Freeze both medians at second 6. Report losses at each step.
+
+For each track use the first qualifying main peak after the boundary within 1.5 s of its own last event and within 12 samples of that last lag vector on both axes. If compatible with both count as ambiguous for both. No later substitution. Missing or invalid spare lags stay unknown. A valid spare lag votes for its own path if within 12 samples of its own median, for swapped if within 12 of the other, otherwise neither. Count a paired win only if both returns vote own, a paired loss if both vote swapped. Every other block contributes zero to the difference.
+
+**Decision** · Expect at least one paired win on three of four dates, ≥6 wins in 30 fixed blocks and more wins than losses leaving out any one date. Otherwise retire this method for obtaining paired return labels on this sample. Report the raw win fraction versus swapped by date, deletion range, competing assignments, missing returns and the earliest failure. If the pair screen has no wins, also show the number of individual eligible main histories with stable spare histories and how many have a first main return with a spare lag within 12 samples. This diagnostic uses each eligible track alone, without a two-path or echo test. It cannot rescue the forecast. Recount critical measurements independently, including primary peaks and lags. The two views share the buoy, clock, detection times and noise. Neither absolute source time, clock accuracy, path length, species, pulse identity, direct arrival nor an opportunity for one animal to hear the other follows from a match.
