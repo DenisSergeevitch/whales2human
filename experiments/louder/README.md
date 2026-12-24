@@ -2,6 +2,19 @@
 
 [Result](../../theories/current/louder.md) · [Plan](plan.md) · [Second plan](plan-2.md) · [Third plan](plan-3.md) · [Saved output](results/)
 
+The [stereo sensitivity audit](stereo-sensitivity-plan.md) reuses the 218 mapped sw061b stereo codas from S07/S19A. It reports channel-only levels and an imposed ±10 ms channel-2 timing sensitivity. The [aggregate JSON](results/stereo-sensitivity.json) contains only derived summaries. From the repository root, verify the 218 WAVs against the existing [S07 manifest](../stereo-caller-label.sha256), then run the scorer and checker.
+
+```sh
+awk '$2 ~ /^S07\/[0-9]+\.wav$/ && $2 != "S07/1390.wav" { sub(/^S07\//, "", $2); print $1 "  " $2 }' \
+    experiments/stereo-caller-label.sha256 | (cd "$S07_DIR" && sha256sum --strict -c -)
+python3 -I experiments/louder/stereo_level_sensitivity.py "$S19A_CSV" "$S07_DIR" "$PRIVATE_OUT_DIR"
+python3 -I experiments/louder/stereo_level_sensitivity_check.py "$PRIVATE_OUT_DIR"
+```
+
+The scorer requires NumPy, SciPy and pandas and checks the S19A SHA-256 before loading the table. It computes the 10,000-rotation interval and two-sided p-value for tail and peak contrasts for the three fixed variants and all 81 offsets. Each variant includes eligibility, exclusion and company/alone counts. The checker uses the private derived per-coda table to recount the tail contrasts and coverage. It also independently computes the primary pooled interval and p-value with the same `numpy.default_rng(1)` draw stream, then checks Monte Carlo sensitivity with a different seed (tolerances 0.20 dB and .03). S19A terms remain unclear, so the public output is limited to aggregate JSON.
+
+The dated post-review note in the plan specifies the peak window, per-click dB median, audio clock origin, shift direction and coda eligibility used by the scorer. The [result page](../../theories/current/louder.md#stereo-measurement-sensitivity) records how the original estimates and the independent plan replay compare.
+
 Python 3.11 or newer with NumPy, SciPy, pandas, xlrd and soundfile. `check.py` needs only the standard library. Inputs, all outside the checkout:
 
 - the table of [S19A](../../SOURCES.md#s19a-retagged-deployment) and a folder with clips 1204 to 1422 of [S07](../../SOURCES.md#s07-wham-clips),
