@@ -1551,6 +1551,8 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 
 [T-1194 · Change toward the home unit](unit-convergence.md)
 
+[T-2190 · Isolating a substituted peak](id-intruder.md)
+
 [T-1438 · Pulse delay after resampling](id-grid.md)
 
 [T-1074 · Repeating after three seconds](silent-repeat.md)

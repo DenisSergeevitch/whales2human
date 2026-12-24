@@ -1,0 +1,6 @@
+S04 verified 391 original probabilities and decisions
+Remote verified 146 original probabilities and decisions
+Remote 97 unsupported 0 signed db quartiles [-6.4555 -1.9056 -0.1283]
+isolated original fixed zero 40 34 25 25
+S04 57 unsupported 3 signed db quartiles [-20.7171 -16.422  -13.1702]
+isolated original fixed zero 42 40 8 8
