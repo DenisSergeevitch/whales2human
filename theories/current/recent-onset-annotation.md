@@ -51,6 +51,30 @@ These changes use the S19A cue channel. Negative clock offsets can change the ap
 
 The equal-date score across the middle 95% of 200 deletion trials ranged from 0.02645 to 0.05274 for 5% deletion, and from 0.01837 to 0.05374 for 10%. That spread comes from synthetic deletions. The date intervals in the table instead use the mean over trial scores in each date. Neither supports a claim about how often annotators miss real codas.
 
+## Post hoc sensitivity to conflicting wearer credits
+
+2026-12-24 · @SeiOkami with OpenAI Codex · [Review on #2344](https://github.com/DenisSergeevitch/whales2human/pull/2344#pullrequestreview-6489730458).
+
+The review identified gaps bounded by calls credited to the wearer on two same-date tags. To check the scope of that concern independently, compare S19A rows on different tags from the same date. Use complete codas of at least four clicks with the same count and all first `nClicks − 1` intervals within 2 ms, following the [cross-view rhythm screen in #446](audience-identity.md#cases-and-exclusions). Use the same-day cluster as an additional clock guard. For each tag pair, compare candidate onset differences in every 200 ms window starting at one of the differences. In each window discard any match with more than one partner in either direction. Select the window with the most remaining pairs, taking the lower offset in a tie. Center on their median difference and repeat the one-to-one screen within ±100 ms. Require four pairs before and after centering. The clock fit uses all roles. Mark both endpoints only when a matched call has `Focal=1` in both views. The tolerance allows tag-clock and arrival differences and does not identify a source or establish that either credit is wrong.
+
+Starting from the original scored risk set, omit a whole gap if its preceding or target wearer mark has a disputed credit. Keep the original cue streams, eligibility calibration, risk times and covariates for retained gaps. Refit both models on the remaining training gaps in each leave-date-out fold and compare the two cue streams as before. The [independent Newton checker](../../experiments/check_recent_onset_focal_credit.py) reproduces the review's exclusions and gains at the reported precision.
+
+| Date | Scored gaps | Excluded | Retained | S19A gain after refit | S01 gain after refit |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 2014-04-29 | 84 | 54 | 30 | +0.04602 | +0.04602 |
+| 2015-03-31 | 130 | 8 | 122 | +0.06815 | +0.06809 |
+| 2015-04-01 | 78 | 8 | 70 | +0.10796 | +0.10796 |
+| Other nine dates | 522 | 0 | 522 | | |
+| **Equal dates** | **814** | **70** | **744** | **+0.05144** | **+0.05066** |
+
+The original gains were +0.04845 and +0.04768 bits per gap. The new gains reflect both the exclusions and the refit. Most excluded gaps were on 29 April 2014, where the date's gain rose from +0.01295 to +0.04602 in both streams. The same six gaps on five dates still change, below the frozen threshold of 12. Halving the ICI tolerance to 1 ms gives the same exclusion totals and gains. Using ±50 ms for the clock window omits 62 gaps, retaining all eight 31 March gaps excluded by the wider window, and gives +0.05188 and +0.05108 on 752 gaps. Refitting the primary screen without the largest retained date (2 March 2015) gives +0.05381 and +0.05283. This diagnostic leaves the natural replacement inconclusive. Retained endpoints can still be misassigned, and disputed marks may still affect the training histories and role calibration. The receiver clocks and source assignments need independent acoustic confirmation.
+
+With the same pinned tables and dependencies as below, run:
+
+```sh
+python -I -X utf8 experiments/check_recent_onset_focal_credit.py --s01 "$D/sperm-whale-dialogues.csv" --s19a "$D/retag.csv"
+```
+
 ## Replay and limits
 
 Use the dialogue CSV credited to Sharma, Gero, Payne, Gruber, Rus, Torralba and Andreas and the retagged CSV credited to Assayag, Gero, Paradise and Diamant. The Dominica Sperm Whale Project collected the shared recordings. See [S01](../../SOURCES.md#s01-dominica-dialogues) and [S19A](../../SOURCES.md#s19a-retagged-deployment) for version and terms. Both hashes are checked. The pinned S01 repository has no separate dataset terms, while the same-byte Zenodo release lists CC BY 4.0. Separate terms for S19A are unclear. No inputs or case-level results are bundled.
