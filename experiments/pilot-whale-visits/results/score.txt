@@ -1,0 +1,29 @@
+PLANNED pilot whales, 15 to 135 min after the last click: no. visits 122 (mirror 118), weeks 89. missing +0.124 (+0.030 to +0.220); mirror +0.030; forward minus mirror, 5 and 95% points -0.036 +0.218; without one deployment +0.095 to +0.162
+  left out {'MC forward': {'not recorded': 73, 'no sperm whale in the 2 h before': 101, 'too few comparison days': 2}, 'MC mirror': {'no sperm whale in the 2 h before': 103, 'not recorded': 72, 'too few comparison days': 5}}
+  deployment 1: visits 7, missing +0.349, mirror -0.090
+  deployment 2: visits 20, missing -0.039, mirror +0.069
+  deployment 3: visits 5, missing +0.184, mirror +0.550
+  deployment 4: visits 9, missing -0.293, mirror +0.289
+  deployment 5: visits 16, missing +0.240, mirror -0.036
+  deployment 6: visits 17, missing +0.015, mirror -0.253
+  deployment 7: visits 14, missing +0.202, mirror +0.043
+  deployment 9: visits 7, missing +0.121, mirror +0.438
+  deployment 10: visits 11, missing +0.193, mirror -0.093
+  deployment 11: visits 16, missing +0.285, mirror -0.247
+Reported only; the word is what the same rule would print
+  number of clicks instead of bins: fewer. visits 122 (mirror 118), weeks 89. missing +0.322 (+0.038 to +0.537); mirror -0.121; forward minus mirror, 5 and 95% points +0.049 +0.899; without one deployment +0.224 to +0.402
+  0 to 60 min after: no. visits 117 (mirror 116), weeks 87. missing +0.128 (+0.033 to +0.227); mirror +0.050; forward minus mirror, 5 and 95% points -0.040 +0.191; without one deployment +0.108 to +0.151
+  60 to 120 min after: no. visits 114 (mirror 111), weeks 86. missing +0.115 (-0.005 to +0.237); mirror +0.020; forward minus mirror, 5 and 95% points -0.048 +0.238; without one deployment +0.083 to +0.164
+  120 to 180 min after: fewer. visits 124 (mirror 118), weeks 93. missing +0.145 (+0.028 to +0.263); mirror -0.005; forward minus mirror, 5 and 95% points +0.011 +0.284; without one deployment +0.114 to +0.198
+  180 to 240 min after: undecided. visits 124 (mirror 115), weeks 90. missing +0.148 (+0.028 to +0.271); mirror +0.046; forward minus mirror, 5 and 95% points -0.043 +0.248; without one deployment +0.112 to +0.205
+  240 to 300 min after: fewer. visits 111 (mirror 118), weeks 88. missing +0.167 (+0.033 to +0.297); mirror -0.047; forward minus mirror, 5 and 95% points +0.078 +0.356; without one deployment +0.140 to +0.213
+  300 to 360 min after: fewer. visits 121 (mirror 112), weeks 92. missing +0.160 (+0.035 to +0.283); mirror -0.031; forward minus mirror, 5 and 95% points +0.039 +0.340; without one deployment +0.127 to +0.205
+  no sperm whale in the 2 h before: do fewer arrive?: undecided. visits 99 (mirror 103), weeks 78. missing -0.685 (-1.355 to -0.100); mirror -0.387; forward minus mirror, 5 and 95% points -0.895 +0.287; without one deployment -0.762 to -0.561
+Risso's dolphins, all sites: no. visits 288 (mirror 268), weeks 125. missing +0.014 (-0.070 to +0.102); mirror +0.011; forward minus mirror, 5 and 95% points -0.119 +0.126; without one deployment +0.004 to +0.042
+  MC: no. visits 231 (mirror 219), weeks 103. missing +0.020 (-0.075 to +0.121); mirror -0.029; forward minus mirror, 5 and 95% points -0.081 +0.190; without one deployment +0.010 to +0.052
+  GC: undecided. visits 20 (mirror 17), weeks 18. missing +0.105 (-0.473 to +0.544); mirror +0.273; forward minus mirror, 5 and 95% points -0.741 +0.298; without one deployment +0.045 to +0.232
+  DT: undecided. visits 37 (mirror 32), weeks 31. missing -0.161 (-0.764 to +0.332); mirror +0.357; forward minus mirror, 5 and 95% points -1.053 -0.009; without one deployment -0.300 to +0.022
+small dolphins, all sites: no. visits 797 (mirror 821), weeks 230. missing -0.003 (-0.052 to +0.045); mirror +0.016; forward minus mirror, 5 and 95% points -0.075 +0.036; without one deployment -0.018 to +0.003
+  MC: no. visits 598 (mirror 602), weeks 205. missing +0.011 (-0.042 to +0.065); mirror +0.027; forward minus mirror, 5 and 95% points -0.075 +0.045; without one deployment -0.006 to +0.022
+  GC: no. visits 164 (mirror 173), weeks 94. missing -0.075 (-0.205 to +0.039); mirror +0.007; forward minus mirror, 5 and 95% points -0.231 +0.066; without one deployment -0.104 to -0.051
+  DT: undecided. visits 35 (mirror 46), weeks 24. missing -0.000 (-0.272 to +0.286); mirror -0.204; forward minus mirror, 5 and 95% points -0.188 +0.552; without one deployment -0.081 to +0.154

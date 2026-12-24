@@ -53658,3 +53658,32 @@ python3 -I $E/missed.py "$D"
 
 Expect `sperm near 19, chance 15.3, p 0.1780` and `VERDICT NO`. Fetching takes about 7 minutes and `missed.py` about 8, the others from seconds to two minutes. Fixed seeds. Only `strand.py plan` does not repeat to the last digit.
 
+## T-2752 Pilot whale visits
+
+[Result](../theories/failed/pilot-whale-visits.md) · [plan](pilot-whale-visits/plan.md) · [program](pilot-whale-visits/arrivals.py), its [counts](pilot-whale-visits/results/count.txt), [made-up visits](pilot-whale-visits/results/trials.txt) and [score](pilot-whale-visits/results/score.txt) · [after the score](pilot-whale-visits/after.py), [output](pilot-whale-visits/results/after.txt) · [second program](pilot-whale-visits/check.py), [output](pilot-whale-visits/results/check.txt) · [reviewer's recount](pilot-whale-visits/review_check.py), [output](pilot-whale-visits/results/review_check.txt) · [reviewer's made-up visits](pilot-whale-visits/review_trials.py), [output](pilot-whale-visits/results/review_trials.txt)
+
+Python with NumPy. The inputs are the ZIP files of [S2752P](../SOURCES.md#s2752p-gulf-toothed-whale-clicks) and [S397G](../SOURCES.md#s397g-gulf-click-classes), kept outside the repository. The programs do not check the hashes, so compare them with [inputs.sha256](pilot-whale-visits/inputs.sha256) first. No manual step.
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+E=experiments/pilot-whale-visits
+V=R6.x805.000.0016.zip; S=R4.x267.180.0012.zip   # paths to the two downloads
+python3 -I $E/arrivals.py $V $S count
+python3 -I $E/arrivals.py $V $S score
+python3 -I $E/check.py $V $S
+python3 -I $E/review_check.py $V $S
+python3 -I $E/arrivals.py $V $S trials 300 31
+python3 -I $E/review_trials.py $V $S
+python3 -I $E/after.py $V $S
+```
+
+Expect `visits 122 (mirror 118), weeks 89. missing +0.124 (+0.030 to +0.220); mirror +0.030` and the answer `no`. The first four take seconds, the others several minutes each. Fixed seeds. The dolphin rows of `trials.txt` come from the same program:
+
+```sh
+for K in "Risso's dolphins" "small dolphins"; do
+  for ROW in "nothing" "15%" "25% of visits silence"; do
+    python3 -I $E/arrivals.py $V $S trials 100 32 "$K" "$ROW"
+  done
+done
+```
+

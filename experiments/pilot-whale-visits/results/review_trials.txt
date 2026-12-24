@@ -1,0 +1,4 @@
+nothing: fewer 0.01, more 0.01, no 0.97, undecided 0.00; missing -0.003, sd 0.053; at or below the real +0.124 in 0.99
+25% of visits: silent only from 46 min after the last click: fewer 0.72, more 0.00, no 0.16, undecided 0.13; missing +0.180, sd 0.055; at or below the real +0.124 in 0.13
+25% of visits: silent for the first hour only: fewer 0.46, more 0.00, no 0.53, undecided 0.00; missing +0.100, sd 0.055; at or below the real +0.124 in 0.64
+25% of visits: half of the pieces fall silent for the two hours: fewer 0.56, more 0.00, no 0.43, undecided 0.01; missing +0.121, sd 0.053; at or below the real +0.124 in 0.49
