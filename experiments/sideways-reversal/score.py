@@ -155,6 +155,9 @@ def counts(y, p):
 
 def challenge(directory, locations, x, y, season, block, p, q):
     """Post-score diagnostics only. See challenge.md for their timing."""
+    print("Unadjusted reversals/rows by season then overall")
+    for label, m in (("opposed", x[:, 5] > 0), ("aligned", x[:, 5] < 0), ("zero", x[:, 5] == 0)):
+        print(label, *(f"{y[g].sum()}/{g.sum()}" for g in [m & (season == k) for k in SEASONS] + [m]))
     print("Post-score controls")
     for label, extra in (("duplicate pooled", 4), ("older with pooled", 3)):
         control, _ = predict(x[:, [0, 1, 2, 4, extra]], y, season, block)

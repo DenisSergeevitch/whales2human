@@ -12,3 +12,7 @@ For each echo subset report coverage, reversals, and the primary gain overall an
 ### Reader's count, after the echo checks on 24 December
 
 To describe the direction in event counts, tabulate unadjusted reversals / rows for opposition > 0, < 0 and = 0 on the corrected tables by season and in total. This is an illustration only. No change to any forecast, exclusions or score.
+
+### Joint leverage, after reviewing the block table on 24 December
+
+Astra 6.3 Max identified the three largest positive block differences in the primary run (20180410, 20200126, 20200317). Together those six rows supply about 88% of net gain. Check the arithmetic and omit these three jointly, first from evaluation alone and then with refitting, before interpreting the result. Selection used outcomes, so this is an adversarial example, with no associated significance or revised decision rule. A suggested sham-neighbour test needs the separate tracks and contributions to the pool which the tables lack.
