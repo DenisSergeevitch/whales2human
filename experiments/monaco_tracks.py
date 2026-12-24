@@ -164,8 +164,8 @@ def summary(errors):
             rest = [v for key, v in gains.items() if unit(*key) != u]
             print(what, u, len(kept), "gain", round(mean(kept), 4),
                   "without", round(mean(rest), 4) if rest else None)
-    print("cue worse/tie/better", *(sum(f(v) for v in gains.values()) for f in
-          (lambda v: v < 0, lambda v: v == 0, lambda v: v > 0)))
+    print("cue worse/tie/better", sum(v < 0 for v in gains.values()),
+          sum(v == 0 for v in gains.values()), sum(v > 0 for v in gains.values()))
     print("worst cue error", max(errors, key=lambda key: errors[key]["cue"]),
           "worst loss", min(gains, key=gains.get))
 
@@ -195,6 +195,14 @@ if __name__ == "__main__":
         if guard == 5:
             reference = selected
             check(rows, selected)
+            # Extra diagnostics after seeing the two largest misses at t=4360.
+            for label, kept in [
+                ("omit 4360", [e for (t, _), e in errors.items() if t != 4360]),
+                ("omit Cesar pairs", [e for k, e in errors.items()
+                                      if "Cesar" not in (k[1], selected[k][0])]),
+            ]:
+                print(label, len(kept), "both/cue",
+                      *(round(mean(e[m] for e in kept), 4) for m in ("both", "cue")))
         else:
             common = selected.keys() & reference.keys()
             print("common", len(common), "changed pair or class",
