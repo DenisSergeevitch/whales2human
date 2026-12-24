@@ -41604,6 +41604,8 @@ Expect 9 and 13 links. Joint phase gives 2 and 5 exact orders. Grid method 0 com
 
 ## T-1533 content test
 
+[Map Task follower gaze follow-up](maptask-look-up/report.md) compares support for a silent follower look-up and continued down gaze before the original giver speaks again. No dialogue met the paired gaze-strata requirement. The report links the registered plan and both replays.
+
 [Result](../theories/failed/content-test.md) · [Plan](content-test-plan.md) · Inputs: [S19A](../SOURCES.md#s19a-retagged-deployment), [S04](../SOURCES.md#s04-may-recordings), [Map Task](../SOURCES.md#s1533m-map-task-dialogues), [ICSI](../SOURCES.md#s1533i-icsi-meetings), [AMI](../SOURCES.md#s1533a-ami-meetings).
 
 Needs numpy and xlrd. `$D` holds `S19A/s19a.csv`, all 30 May sheets as `S04/*.xls` (both programs stop if any is missing) and the unpacked AMI annotations as `SAMI/ami`. `$P` holds the unpacked `maptask/maptaskv2-2` and `icsi/ICSI`. The program writes a cache, `people.pkl`, and its tables to `$P`. Open only a cache you made yourself.

@@ -175,6 +175,7 @@ def response(t, word):
 
 def recount(z, offset, expected):
     all_pairs = []
+    inventory = {(eye, group): Counter() for eye in ("yes", "no") for group in GROUPS}
     groups = {(eye, group): {} for eye in ("yes", "no") for group in GROUPS}
     files = set(z.namelist())
     for dialog in elements(z, "corpus-resources/maptask-corpus.xml"):
@@ -186,6 +187,8 @@ def recount(z, offset, expected):
         speech = [get_speech(z, key, role) for role in "gf"]
         gaze = [get_gaze(z, key, role, shift) for role, shift in (("g", 0), ("f", offset))]
         rows, word = opportunities(speech, gaze)
+        inventory[eye, group]["dialogues"] += 1
+        inventory[eye, group].update(f"{state} {'cue' if cue else 'control'}" for _, state, cue, *_ in rows)
         pairs = pair(rows)
         all_pairs.extend((offset, key, *row) for row in pairs)
         if {row[0] for row in pairs} == set(STATES):
@@ -201,10 +204,12 @@ def recount(z, offset, expected):
             ) for gaze in STATES)]
         str_groups = {f"{group[0]}/{group[1]}": row for group, row in support.items()}
         enough = all(all(actual >= bound for actual, bound in zip(row, minimum)) for row in support.values())
-        result = {"support": str_groups, "structural_gate": enough}
+        totals = {f"{group[0]}/{group[1]}": dict(inventory[eye, group]) for group in GROUPS}
+        result = {"support": str_groups, "structural_gate": enough, "eligible": totals}
         summary[eye] = result
         if expected:
             assert expected[eye]["support"] == str_groups and expected[eye]["structural_gate"] == enough
+            assert expected[eye]["eligible"] == totals
         if not enough:
             continue
         labels = {}
