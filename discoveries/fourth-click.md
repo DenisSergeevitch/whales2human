@@ -16,8 +16,19 @@ Require each of the first two gaps to last at least 220 ms. Require the third to
 | [Main Pacific](../SOURCES.md#s02-pacific-codas) | 9 / 24 | 9 / 87 | 5 / 19 vs 4 |
 | [Separate Galápagos sample](../SOURCES.md#s03-galapagos-codas) | 0 / 2 | 0 / 5 | No matches |
 | [Historical IDcall annotations](../SOURCES.md#s19-idcall-watkins-and-balearic-codas) | 3 / 10 | 8 / 253 | 3 / 9 vs 0.33; underpowered |
+| [Retagged S01 development encounters](../SOURCES.md#s19a-retagged-deployment) | 29 / 62 | 20 / 364 | 29 / 62 vs 7.67; descriptive full-call-label subsets |
 
 For each sharp case, find up to three mild calls from the same date and collection. For each of the first two gaps, the larger value divided by the smaller must be at most 1.15. Rank by summed squared log differences of those two gaps. Sum the peers' fractions reaching seven to get the expected count. Round only after summing.
+
+The [retagged Dominica reanalysis](fourth-click-dominica.md) passed its numeric cross-annotation criteria on the **same S01 development encounters**, not new biological encounters. Its same-repertoire subset gave 13 observed versus 13 expected on 45 cases, but `guy_coda_type` and `decision_tree_coda_type` are assigned from complete codas. These are answer-conditioned descriptive breakdowns, not fair forecasting controls or proof that repertoire explains the advantage.
+
+An [exploratory S28V broad-group check](fourth-click-caribbean-repertoire.md) left the Caribbean transfer unchanged at **7/19 versus 1/3** under both `FVgrp` and `FVgvOLD`, with no changed peer list. Because the restrictions change nothing, they cannot distinguish explanations. S28V lacks per-coda type labels; 6/24 sharp and 23 mild location keys are blank and explicitly flagged.
+
+The [Pacific type breakdown](fourth-click-pacific-repertoire.md) changed the weak remainder from **5/19 versus 4** to **2/14 versus 2**; the broader clan subset remained **4/18 versus 3**. On the same 14 type-matched cases the ordinary reference is **2 versus 1.5**, and only one peer list changes. Types 48/412 always have four clicks and 83/87 always eight, so exact type conditions on the answer and cannot establish a repertoire explanation.
+
+The [birth-encounter context check](fourth-click-birth-context.md) did not attenuate its result: same-`SegmentWhale` controls gave **10/21 versus 1/3**, and same-recording controls **8/18 versus 1/2**. Exact coda type is unlabelled in that source.
+
+A [May 20 subset reanalysis](fourth-click-may20.md) gives **3/9 versus 1/3** under both ordinary and same-tag matching. May 20 is already one of the original two May encounters, so this is not new biological encounter evidence.
 
 ## How the conclusion could change
 
@@ -38,7 +49,7 @@ Row 110 uses a nine-click reconstruction from [WhAM clip 1301](../SOURCES.md#s07
 
 **Are the sevens merged calls?** On the Dominica development dates, gaps 4–6 of the 30 sharp sevens [repeat across bouts](fourth-click-tails.md) more closely than merges of real neighboring calls. That makes accidental merging an unlikely main source. It does not exclude selective merging or a longer coda type.
 
-**What does the next click add?** On other Caribbean dates, sharp openings with a [fifth click within 130 ms](fourth-click-fifth.md) reached seven in 10 of 15 calls. After a slower fifth click it was 2 of 20. Most of this comes from S28V (7/11 against 1/13). The older Dominica row above gives 3/4 against 1/7. The Pacific is unresolved.
+**What does the next click add?** On other Caribbean dates, sharp openings with a [fifth click within 130 ms](fourth-click-fifth.md) reached seven in 10 of 15 calls. After a slower fifth click it was 2 of 20. Most of this comes from S28V (7/11 against 1/13). The older Dominica row above gives 3/4 against 1/7. On another team's sheets from 2022–2023 the slow half did not repeat (2/2 against 7/9). The Pacific is unresolved.
 
 **Does the other voice leave room?** In a [follow-up on reused recordings](../theories/failed/fourth-return.md), sharp openings predicted the caller reaching seven on the early dates. Delaying the predicted start of the other voice failed the comparison with shifted cues. On the May dates only one group allowed the labels to move.
 

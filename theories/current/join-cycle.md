@@ -318,29 +318,46 @@ responds to anything. The frozen model returns **supported**: HR 14.29, jackknif
 13.47–15.15, gain +0.0135 on 6 of 6 dates, p 0.05 with 19 rotations. One baseline per tag ×
 activity cluster gives the same HR, 14.29. One baseline per voice gives HR **1.00**. Adding
 the voice's own onset count in the last 60 s as a covariate (r) on the per-tag baseline does
-**not** remove the artefact (HR 6.31). Only the per-voice baseline does. A planted joining
-effect (`synth_tag`, one voice per tag) keeps HR 3.15–3.28 under every variant.
+**not** remove the artefact (HR 7.80, first published as 6.31). Only the per-voice baseline
+does. A planted joining effect (`synth_tag`, one voice per tag) keeps HR 3.28–3.29 under every
+variant (first published as 3.15–3.28).
 
 **Fits.** The per-voice baseline compares each start only with the same voice's other
 silences at equal elapsed time. 77 of the 1,617 starts are alone in their voice's risk set
 and carry no information. The covariate r = log(1 + the voice's own unflagged onsets in
-(t − 60, t]) is a history-derived calling rate, available at t.
+(t − 60, t)) is a history-derived calling rate, available just before t.
+
+**Corrected 23 December 2026 ([#1961](https://github.com/DenisSergeevitch/whales2human/pull/1961)).** Until then r also counted a start at t itself. That is
+the start the model predicts: it was counted in 1,617 of 1,617 real starts and in none of the 102,099
+silences compared with them. This made the four rows with r look better than they are. Both scripts
+had the same slip, so their agreement did not show it. The rows without r, the frozen model and the
+frozen verdict do not use r and are unchanged.
+
+| Row with r | As first published: HR, held-out gain | Corrected |
+| --- | --- | --- |
+| Per tag | 2.23 (1.38–3.61), +0.0225, 9 of 13 | 2.10 (1.26–3.49), +0.0144, 8 of 13 |
+| Per voice | 2.05 (1.22–3.45), +0.0262, 10 of 13 | 1.92 (1.02–3.59), +0.0088, 9 of 13 |
+| Per tag, IPI-near rows removed | 1.67 (1.11–2.50), +0.0076, 9 of 12 | 1.57 (0.99–2.49), −0.0001, 9 of 12 |
+| **Per voice, IPI-near rows removed** | 1.57 (1.08–2.27), +0.0189, 10 of 12 | 1.40 (0.87–2.24), +0.0005, 9 of 12 |
+
+All rows, with the corrected values:
 
 | Baseline | O | E_own | O/E_own | HR (date jackknife 95%) | Held-out gain, dates > 0 | Rotation p (499) |
 | --- | ---: | ---: | ---: | --- | --- | --- |
 | Per tag (frozen, for reference) | 275 | 156.35 | 1.76 | 2.04 (1.18–3.50) | +0.0115, 7 of 13 | 0.002 |
 | **Per voice** | 275 | 183.54 | 1.50 | **1.92 (1.03–3.60)** | +0.0126, 9 of 13 | 0.002 |
-| Per tag + r (fails the counterexample) | 275 | 156.35 | 1.76 | 2.23 (1.38–3.61) | +0.0225, 9 of 13 | — |
-| Per voice + r | 275 | 183.54 | 1.50 | 2.05 (1.22–3.45) | +0.0262, 10 of 13 | 0.002 |
+| Per tag + r (fails the counterexample) | 275 | 156.35 | 1.76 | 2.10 (1.26–3.49) | +0.0144, 8 of 13 | — |
+| Per voice + r | 275 | 183.54 | 1.50 | 1.92 (1.02–3.59) | +0.0088, 9 of 13 | 0.002 |
 | **Per voice, IPI-near rows removed** | 139 | 113.54 | 1.22 | **1.38 (0.82–2.30)** | +0.0019, 9 of 12 | — |
-| Per tag + r, IPI-near rows removed | 139 | 103.07 | 1.35 | 1.67 (1.11–2.50) | +0.0076, 9 of 12 | — |
-| Per voice + r, IPI-near rows removed | 139 | 113.54 | 1.22 | 1.57 (1.08–2.27) | +0.0189, 10 of 12 | — |
+| Per tag + r, IPI-near rows removed | 139 | 103.07 | 1.35 | 1.57 (0.99–2.49) | −0.0001, 9 of 12 | — |
+| Per voice + r, IPI-near rows removed | 139 | 113.54 | 1.22 | 1.40 (0.87–2.24) | +0.0005, 9 of 12 | — |
 
 Without the dominant date 2015-03-02 (refit), the per-voice HR is 2.65. Its rotation null
 gives E_rot 154.13 and a median rotated β of 0.011, and no rotation reached the observed β.
 Applied post hoc to the per-voice fit, the frozen gates give **supported**. The coefficient
-of r is positive in every fit (0.64–0.99). A voice that has called more in the last minute
-starts again sooner.
+of r is −0.03 to 0.43, and −0.03 in the per-voice fit. So these data do not show that a voice
+that has called more in the last minute starts again sooner. The earlier version said so, from
+coefficients of 0.64–0.99 that came from counting the start itself.
 
 **Reading.** The per-voice baseline is the control the counterexample calls for, so it is
 the main line here. On the full cohort the cue effect survives it, but narrowly. The
@@ -349,9 +366,10 @@ accounts for about a quarter of the excess over rotation ((183.5 − 154.1) / (2
 The earlier sentence "the voices' own pauses explain almost none of the excess" was wrong
 and has been replaced. Combined with the IPI-near removal, the per-voice fit gives 1.38
 (0.82–2.30), which is not distinguishable from no effect. That agrees with the earlier
-per-tag (1.49) and per-cluster (1.38) results. Adding r to the per-voice fit gives 1.57
-(1.08–2.27) after IPI removal. That is one of seven post hoc fits, chosen after the frozen
-score, so we do not read it as rescuing the effect. The own-cycle rival is therefore
+per-tag (1.49) and per-cluster (1.38) results. Adding r to the per-voice fit gives 1.40
+(0.87–2.24) after IPI removal, so it does not separate the effect from none either.
+(First published as 1.57, 1.08–2.27, one of seven post hoc fits, and already not read as
+rescuing the effect.) The own-cycle rival is therefore
 excluded only on the full cohort, and only narrowly. The mislabelled-own-coda rival remains
 open. Commands and expected lines are in
 [experiments/README.md](../../experiments/README.md#joining-beyond-the-own-cycle). The
