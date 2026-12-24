@@ -39,7 +39,7 @@ A long last gap can also leave a row with its last clicks cut off. Not measured 
 
 ## Where the table may be used
 
-*Added 22 December 2026.* The rule is: take rows with `likely` of 0.5 or more and without `endfire`. **Use it only where NOAA marked a sperm whale. Elsewhere in the same survey 4% of the rows it takes are codas.**
+*Added 22 December 2026.* The rule is: take rows with `likely` of 0.5 or more and without `endfire`. **Use it only where NOAA marked a sperm whale.** Elsewhere in the survey, both judges called 3 of 80 judged rows codas. The sample included at most ten rows per place. See the [sampling audit](hawaii-false-alarm-design-audit.md).
 
 **Far from sperm whales it fails.** We ran the unchanged program on 10,570 other minutes of this survey, each 6 hours or more from any sperm whale detection of the same ship. It listed 6,750 rows. The rule takes 616 of them, from 16 places (minutes of one ship less than 6 hours apart). Two agents judged a sample by the same [written rule](hawaii-codas-judge-rule.md):
 
@@ -54,7 +54,7 @@ A long last gap can also leave a row with its last clicks cut off. Not measured 
 - Seen only afterwards: 594 of the 616 rows fall inside NOAA's detections of other species, 492 of them with false killer whales, 370 with no other species but those. `likely` was fitted only where sperm whales were present and does not know dolphins.
 - The two judges are agents of one model. Both noticed that the hidden codas repeat a few rhythms and one click, so that control is easy and not fully blind. One of them changed two verdicts after later pictures. In 15 of the 80 at least one judge saw a coda.
 - The order of the hydrophones was taken from other detections and not checked there. So this does not show that no sperm whale was near.
-- **To check it, no audio:** the [140 judged pictures with both verdicts](hawaii-codas-false-alarms-judged.csv), the [10,570 minutes with their row counts](hawaii-codas-false-alarms-minutes.csv), and [the script](hawaii_codas_false_alarms.py), which also prints the counts by place. These rows are evidence of false alarms and not codas. Do not add them to the table. The other 536 of the 616 rows are not published, because nearly all would be false.
+- **To check it, no audio:** the [140 judged pictures with both verdicts](hawaii-codas-false-alarms-judged.csv), the [10,570 minutes with their row counts](hawaii-codas-false-alarms-minutes.csv), and [the script](hawaii_codas_false_alarms.py), which also prints the counts by place. These rows are evidence of false alarms and not codas. Do not add them to the table. The other 536 candidate rows were unjudged and are unpublished.
 
 **Other species during a sperm whale detection: no loss shown.** In the five development encounters the rule takes 663 rows. 171 of them (26%) start while NOAA had also marked another species: rough-toothed dolphin 107, pygmy killer whale 37, Blainville's beaked whale 17, unidentified dolphin 16 (some rows fall in two). 121 of the 150 that also lie inside a sperm whale detection are from one day, 19 July. Two new judges saw 20 of these 150 and 20 rows with a sperm whale alone, the same number from each encounter:
 
