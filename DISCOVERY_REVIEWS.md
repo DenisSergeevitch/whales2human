@@ -59,7 +59,7 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 2026-12-23 · @weals-theater · [#1880](https://github.com/DenisSergeevitch/whales2human/pull/1880) · No discovery changed. [Only eight May comparisons placed the longer interval second](theories/current/gap-budget.md). This comparison reuses previously examined recordings and does not establish a new encounter or an identified response.
 
-*Reviewed 2026-12-23 in [#2008](https://github.com/DenisSergeevitch/whales2human/pull/2008) by @SeiOkami. No discovery changed and the progress bar is unchanged. The [ADEON diel and seasonal agreement audit](theories/current/adeon-presence-concordance.md) cannot estimate its planned contrast: all 16 BLE day/night-by-quarter cells have fewer than 10 validated-positive hours. This does not test regional synchrony.*
+*Reviewed 2026-12-23 in [#2008](https://github.com/DenisSergeevitch/whales2human/pull/2008) by @SeiOkami, corrected 2026-12-24 after [review](https://github.com/DenisSergeevitch/whales2human/pull/2008#pullrequestreview-6488980391). No discovery changed. [T-2008 ADEON worksheet-mark audit](theories/current/adeon-presence-concordance.md) verified the worksheet counts and withdrew detector-error contrasts because zero flags have unknown manual-review coverage. No full-sheet BLE cell reaches ten validated marks.*
 
 *Reviewed 2026-12-23 in [#1842](https://github.com/DenisSergeevitch/whales2human/pull/1842). No discovery changed and the progress bar is unchanged. [Weber's law in hunting clicks](theories/current/hunt-weber.md): by the plan between Weber and a counter, and which is nearer hangs on the gaps let in. No call between whales involved.*
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent table-level check of the ADEON concordance calculation."""
+"""Independently recount ADEON worksheet marks from the pinned CSVs."""
 
 import argparse
 import collections
@@ -8,7 +8,6 @@ import datetime as dt
 import hashlib
 import json
 import pathlib
-import random
 import sys
 
 
@@ -19,10 +18,6 @@ FILE_HASHES = {
     "ADEON4_2019-10_SAV.csv": "716fd2f324ddbe43481a3026cd37177801e7cda9cace84f4db3664a7148b544b",
 }
 DATE_HASH = "ccdeff6202496391d4bf63a02b21dca0a54322ca935405f9e9f64faebf9cbeb6"
-SEED = 20261223
-N_BOOT = 10_000
-MIN_CASES = 10
-MIN_DATES = 5
 
 
 def digest(file):
@@ -45,202 +40,126 @@ def checked_binary(text):
     return int(v)
 
 
-def read_table(in_dir, date_file):
-    expected_dates = DATE_HASH
-    if digest(date_file) != expected_dates:
+def read_table(folder, dates_path):
+    if digest(dates_path) != DATE_HASH:
         raise ValueError("date manifest digest mismatch")
-    with open(date_file, encoding="utf-8-sig", newline="") as f:
-        manifest = list(csv.DictReader(f))
-    dev_pairs = set()
-    held_dates = set()
-    for row in manifest:
-        d = dt.date.fromisoformat(row["date"])
-        if row["part"] == "dev":
-            dev_pairs.add((row["site"], d))
-        elif row["part"] == "held":
-            held_dates.add(d)
-    excluded_pairs = {(s, d) for s, d in dev_pairs if min((abs((d - h).days) for h in held_dates), default=999) <= 2}
-
-    combined = []
-    selected_by_origin = collections.Counter()
+    with dates_path.open(encoding="utf-8-sig", newline="") as source:
+        manifest = list(csv.DictReader(source))
+    dev = {(row["site"], row["date"]) for row in manifest if row["part"] == "dev"}
+    held = [dt.date.fromisoformat(row["date"]) for row in manifest if row["part"] == "held"]
+    excluded = {key for key in dev if any(abs((dt.date.fromisoformat(key[1]) - day).days) <= 2 for day in held)}
+    selected = dev - excluded
+    source_rows = []
+    worksheet_cells = collections.Counter()
+    headers = {}
+    origins = collections.Counter()
     for filename, expected in FILE_HASHES.items():
-        fn = pathlib.Path(in_dir) / filename
-        if digest(fn) != expected:
-            raise ValueError("input digest mismatch: " + filename)
-        site = filename.split("_")[-1].split(".")[0]
-        deployment = filename[:6]
-        with open(fn, encoding="utf-8-sig", newline="") as f:
-            for row in csv.DictReader(f):
-                t = dt.datetime.strptime(row["Time(UTC)"].strip(), "%Y-%m-%d %H:%M")
-                if (site, t.date()) not in dev_pairs or (site, t.date()) in excluded_pairs:
+        path = folder / filename
+        if digest(path) != expected:
+            raise ValueError(f"wrong digest: {filename}")
+        dep, _, site = path.stem.split("_")
+        with path.open(encoding="utf-8-sig", newline="") as source:
+            reader = csv.reader(source)
+            columns = next(reader)
+            utc_idx = columns.index("Time(UTC)")
+            local_idx = columns.index("Time(local centered on noon)")
+            sperm = columns.index("ValidatedSpermWhale")
+            auto, = [i for i, text in enumerate(columns) if text.startswith("AutomatedSpermWhale")]
+            if site == "BLE":
+                porpoise = columns.index("ValidatedPorpoiseKogia")
+                por_auto, = [i for i, text in enumerate(columns) if text.startswith("AutomatedPorpoiseKogia")]
+                entire_sperm = collections.Counter()
+                entire_porpoise = collections.Counter()
+            for row in reader:
+                day, clock = row[utc_idx].strip().split()
+                included = (site, day) in selected
+                if site == "SAV" and not included:
                     continue
-                local_hour = dt.datetime.strptime(row["Time(local centered on noon)"].strip(), "%Y-%m-%d %H:%M").hour
-                auto_column = [name for name in row if name.startswith("AutomatedSpermWhale")][0]
-                combined.append({
-                    "site": site, "deployment": deployment, "date": t.date(),
-                    "hour": t.replace(minute=0, second=0, microsecond=0),
-                    "quarter": (t.month - 1) // 3 + 1,
-                    "daypart": "day" if 6 <= local_hour < 18 else "night",
-                    "v": checked_binary(row["ValidatedSpermWhale"]),
-                    "a": checked_binary(row[auto_column]),
-                })
-                selected_by_origin[(deployment, site)] += 1
-    by_hour = collections.defaultdict(list)
-    for row in combined:
-        by_hour[(row["site"], row["hour"])].append(row)
-    bad = {key for key, values in by_hour.items() if len(values) > 1}
-    retained = [x for x in combined if (x["site"], x["hour"]) not in bad]
-    report = {
-        "dev_site_dates": len(dev_pairs),
-        "dev_dates_excluded_near_held": len(excluded_pairs),
-        "selected_source_rows": len(combined),
-        "duplicate_site_hour_keys_excluded": len(bad),
-        "source_rows_removed_for_duplicate_keys": sum(len(by_hour[x]) for x in bad),
-        "retained_unique_site_hours": len(retained),
-        "retained_site_dates": len({(x["site"], x["date"]) for x in retained}),
-        "retained_calendar_date_clusters": len({x["date"] for x in retained}),
+                local_hour = int(row[local_idx].split()[1].split(":")[0])
+                part = "day" if local_hour in range(6, 18) else "night"
+                quarter = (int(day[5:7]) + 2) // 3
+                pair = checked_binary(row[sperm]), checked_binary(row[auto])
+                if site == "BLE":
+                    worksheet_cells[dep, quarter, part] += int(pair[0] == 1)
+                    entire_sperm[pair] += 1
+                    entire_porpoise[checked_binary(row[porpoise]), checked_binary(row[por_auto])] += 1
+                if included:
+                    hour = (site, day, int(clock.split(":")[0]))
+                    source_rows.append((hour, dep, quarter, part, pair))
+                    origins[dep + "_" + site] += 1
+            if site == "BLE":
+                for taxon, label, counts in (("SpermWhale", columns[auto], entire_sperm),
+                                             ("PorpoiseKogia", columns[por_auto], entire_porpoise)):
+                    headers[dep + "_" + taxon] = {
+                        "worksheet_header": label,
+                        "both_marked": counts[1, 1],
+                        "automated_positive": sum(n for (_, a), n in counts.items() if a == 1),
+                        "validated_marked": sum(n for (v, _), n in counts.items() if v == 1),
+                    }
+    copies = collections.Counter(row[0] for row in source_rows)
+    unique_rows = [row for row in source_rows if copies[row[0]] == 1]
+    inventory = {
+        "dev_site_dates": len(dev),
+        "dev_dates_excluded_near_held": len(excluded),
+        "selected_source_rows": len(source_rows),
+        "selected_rows_by_deployment_site": dict(origins),
+        "duplicate_site_hour_keys_excluded": sum(count > 1 for count in copies.values()),
+        "source_rows_removed_for_duplicate_keys": len(source_rows) - len(unique_rows),
+        "retained_unique_site_hours": len(unique_rows),
+        "retained_site_dates": len({hour[:2] for hour, *_ in unique_rows}),
+        "retained_calendar_date_clusters": len({hour[1] for hour, *_ in unique_rows}),
     }
-    return retained, report
+    blanks = sum(None in row[-1] for row in source_rows)
+    if blanks:
+        inventory["blank_paired_label_rows"] = blanks
+    archive = {
+        "validated_marks_by_cell": [{"deployment": dep, "quarter": q, "local_daypart": part,
+                                     "validated_marked": count}
+                                    for (dep, q, part), count in sorted(worksheet_cells.items())],
+        "worksheet_header_check": headers,
+    }
+    return unique_rows, inventory, archive
 
 
-def tally(observations, weights=None):
-    count = [0, 0, 0, 0]  # tp, fp, tn, fn
-    dates = set()
-    for x in observations:
-        w = 1 if weights is None else weights.get(x["date"], 0)
-        if w == 0 or x["v"] is None or x["a"] is None:
-            continue
-        dates.add(x["date"])
-        if x["v"] and x["a"]:
-            count[0] += w
-        elif not x["v"] and x["a"]:
-            count[1] += w
-        elif not x["v"] and not x["a"]:
-            count[2] += w
-        else:
-            count[3] += w
-    return count, dates
-
-
-def ber(c):
-    pos = c[0] + c[3]
-    neg = c[1] + c[2]
-    if not pos or not neg:
-        return None
-    return (c[3] / pos + c[1] / neg) / 2
-
-
-def make_cells(rows, weights=None):
-    result = {}
-    deps = ("ADEON3", "ADEON4")
-    present = {(r["deployment"], r["quarter"], r["daypart"]) for r in rows if r["site"] == "BLE"}
-    for dep in deps:
-        for q in range(1, 5):
-            for part in ("day", "night"):
-                if (dep, q, part) not in present:
-                    continue
-                subset = [r for r in rows if r["site"] == "BLE" and r["deployment"] == dep and r["quarter"] == q and r["daypart"] == part]
-                c, ds = tally(subset, weights)
-                rate = ber(c)
-                support = c[0] + c[3] >= MIN_CASES and c[1] + c[2] >= MIN_CASES and len(ds) >= MIN_DATES
-                result[(dep, q, part)] = {"c": c, "dates": ds, "ber": rate, "supported": support}
-    return result
-
-
-def estimate(cell_table, dep):
-    shared_q = [q for q in range(1, 5) if cell_table.get((dep, q, "day"), {}).get("supported", False) and cell_table.get((dep, q, "night"), {}).get("supported", False)]
-    daytime = None
-    if len(shared_q) >= 2:
-        daytime = sum(cell_table[(dep, q, "day")]["ber"] - cell_table[(dep, q, "night")]["ber"] for q in shared_q) / len(shared_q)
-    season = {}
-    for q in range(1, 5):
-        bins = [cell_table[(dep, q, p)]["ber"] for p in ("day", "night") if cell_table.get((dep, q, p), {}).get("supported", False)]
-        if bins:
-            season[q] = sum(bins) / len(bins)
-    span = max(season.values()) - min(season.values()) if len(season) >= 2 else None
-    return {"common_daynight_quarters": shared_q, "daynight_delta_ber": daytime, "season_quarter_ber": season, "seasonal_range_ber": span}
-
-
-def independent_bootstrap(rows):
-    dates = sorted({r["date"] for r in rows if r["site"] == "BLE"})
-    rng = random.Random(SEED)
-    storage = {dep: {"daynight_delta_ber": [], "seasonal_range_ber": []} for dep in ("ADEON3", "ADEON4")}
-    base_cells = make_cells(rows)
-    base_est = {dep: estimate(base_cells, dep) for dep in storage}
-    for _ in range(N_BOOT):
-        draws = rng.choices(dates, k=len(dates))
-        wt = collections.Counter(draws)
-        ctab = make_cells(rows, wt)
-        for dep in storage:
-            e = estimate(ctab, dep)
-            for name in storage[dep]:
-                if e[name] is not None:
-                    storage[dep][name].append(e[name])
-    intervals = {}
-    for dep, stats in storage.items():
-        intervals[dep] = {}
-        for key, values in stats.items():
-            values.sort()
-            intervals[dep][key] = {
-                "valid_draws": len(values),
-                "low95": values[int(.025 * (len(values)-1))] if values else None,
-                "high95": values[int(.975 * (len(values)-1))] if values else None,
-            }
-    return base_cells, base_est, intervals
+def recount(rows):
+    counts = collections.Counter(row[-1] for row in rows)
+    return {
+        "automated_positive_validated_mark": counts[1, 1],
+        "automated_positive_no_validated_mark": counts[0, 1],
+        "automated_zero_no_validated_mark": counts[0, 0],
+        "automated_zero_validated_mark": counts[1, 0],
+    }
 
 
 def main():
-    p = argparse.ArgumentParser()
-    p.add_argument("--inputs", required=True, type=pathlib.Path)
-    p.add_argument("--dates", required=True, type=pathlib.Path)
-    p.add_argument("--score", required=True, type=pathlib.Path)
-    a = p.parse_args()
-    rows, inventory = read_table(a.inputs, a.dates)
-    cells, est, ci = independent_bootstrap(rows)
-    with a.score.open(encoding="utf-8") as f:
-        scored = json.load(f)
-    differences = []
-    assert inventory["selected_source_rows"] == scored["inventory"]["selected_source_rows"]
-    for key in ("dev_site_dates", "dev_dates_excluded_near_held", "duplicate_site_hour_keys_excluded", "source_rows_removed_for_duplicate_keys", "retained_unique_site_hours", "retained_site_dates", "retained_calendar_date_clusters"):
-        assert inventory[key] == scored["inventory"][key], key
-    scored_cells = {(x["deployment"], x["quarter"], x["local_daypart"]): x for x in scored["ble_cells"]}
-    for key, value in cells.items():
-        out = scored_cells[key]
-        expected_counts = {"tp": value["c"][0], "fp": value["c"][1], "tn": value["c"][2], "fn": value["c"][3]}
-        assert expected_counts == out["counts"], (key, expected_counts, out["counts"])
-        assert value["supported"] == out["supported"], key
-        assert len(value["dates"]) == out["dates"], key
-        if value["ber"] is not None:
-            differences.append(abs(value["ber"] - out["ber"]))
-    for dep in est:
-        for key, expected in est[dep].items():
-            observed = scored["ble_contrasts"][dep][key]
-            if isinstance(expected, (dict, list)):
-                assert expected == observed, (dep, key)
-            elif expected is not None:
-                differences.append(abs(expected - observed))
-        for key, expected in ci[dep].items():
-            got = scored["ble_bootstrap_intervals"][dep][key]
-            assert expected["valid_draws"] == got["valid_draws"], (dep, key)
-            if expected["low95"] is not None:
-                differences.extend((abs(expected["low95"] - got["low95"]), abs(expected["high95"] - got["high95"])))
-    sav = [r for r in rows if r["site"] == "SAV" and r["v"] is not None and r["a"] is not None]
-    sav_count, sav_dates = tally(sav)
-    expected_sav = {"tp": sav_count[0], "fp": sav_count[1], "tn": sav_count[2], "fn": sav_count[3]}
-    assert expected_sav == scored["sav_descriptive_only"]["counts"]
-    assert len(sav_dates) == scored["sav_descriptive_only"]["dates"]
-    sav_ber = ber(sav_count)
-    if sav_ber is not None:
-        differences.append(abs(sav_ber - scored["sav_descriptive_only"]["metrics"]["ber"]))
-    max_diff = max(differences, default=0.0)
-    if max_diff > 1e-12:
-        raise AssertionError(f"independent parity delta {max_diff}")
-    print(json.dumps({"checked": "independent worksheet recount and date-cluster bootstrap", "cells": len(cells), "bootstrap_draws": N_BOOT, "max_abs_difference": max_diff}, sort_keys=True))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--inputs", required=True, type=pathlib.Path)
+    parser.add_argument("--dates", required=True, type=pathlib.Path)
+    parser.add_argument("--score", required=True, type=pathlib.Path)
+    args = parser.parse_args()
+    rows, inventory, archive = read_table(args.inputs, args.dates)
+    scored = json.loads(args.score.read_text(encoding="utf-8-sig"))
+    assert inventory == scored["inventory"]
+    assert archive == scored["full_ble_worksheet_audit"]
+    assert scored["planned_marked_hour_minimum_per_cell"] == 10
+    paired = [row for row in rows if None not in row[-1]]
+    ble = [row for row in paired if row[0][0] == "BLE"]
+    sav = [row for row in paired if row[0][0] == "SAV"]
+    assert len(paired) == scored["paired_rows"]
+    assert len({row[0][1] for row in ble}) == scored["ble_primary_site_dates"]
+    assert {"counts": recount(sav), "dates": len({row[0][1] for row in sav})} == scored["sav_descriptive_only"]
+    cells = []
+    for dep, quarter, part in sorted({row[1:4] for row in ble}):
+        members = [row for row in ble if row[1:4] == (dep, quarter, part)]
+        marked = sum(row[-1][0] == 1 for row in members)
+        cells.append({"deployment": dep, "quarter": quarter, "local_daypart": part,
+                      "counts": recount(members), "dates": len({row[0][1] for row in members}),
+                      "validated_marked": marked, "meets_marked_hour_minimum": marked >= 10})
+    assert cells == scored["ble_cells"]
+    largest = max(cell["validated_marked"] for cell in archive["validated_marks_by_cell"])
+    print(json.dumps({"checked": "independent worksheet mark counts, full BLE support and header counts",
+                      "cells": len(cells), "largest_full_ble_marked_cell": largest}, sort_keys=True))
 
 
 if __name__ == "__main__":
-    try:
-        main()
-    except (OSError, ValueError, KeyError) as error:
-        print("ERROR: " + str(error), file=sys.stderr)
-        sys.exit(2)
+    main()

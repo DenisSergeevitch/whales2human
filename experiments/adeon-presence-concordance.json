@@ -1,312 +1,356 @@
 {
-  "ble_bootstrap_intervals": {
-    "ADEON3": {
-      "daynight_delta_ber": {
-        "high95": null,
-        "low95": null,
-        "valid_draws": 0
-      },
-      "seasonal_range_ber": {
-        "high95": null,
-        "low95": null,
-        "valid_draws": 0
-      }
-    },
-    "ADEON4": {
-      "daynight_delta_ber": {
-        "high95": null,
-        "low95": null,
-        "valid_draws": 0
-      },
-      "seasonal_range_ber": {
-        "high95": null,
-        "low95": null,
-        "valid_draws": 0
-      }
-    }
-  },
   "ble_cells": [
     {
-      "ber": null,
       "counts": {
-        "fn": 0,
-        "fp": 0,
-        "tn": 84,
-        "tp": 0
+        "automated_positive_no_validated_mark": 0,
+        "automated_positive_validated_mark": 0,
+        "automated_zero_no_validated_mark": 84,
+        "automated_zero_validated_mark": 0
       },
       "dates": 7,
       "deployment": "ADEON3",
-      "fnr": null,
-      "fpr": null,
       "local_daypart": "day",
+      "meets_marked_hour_minimum": false,
       "quarter": 1,
-      "supported": false
+      "validated_marked": 0
     },
     {
-      "ber": 0.05421686746987952,
       "counts": {
-        "fn": 0,
-        "fp": 9,
-        "tn": 74,
-        "tp": 1
+        "automated_positive_no_validated_mark": 9,
+        "automated_positive_validated_mark": 1,
+        "automated_zero_no_validated_mark": 74,
+        "automated_zero_validated_mark": 0
       },
       "dates": 7,
       "deployment": "ADEON3",
-      "fnr": 0.0,
-      "fpr": 0.10843373493975904,
       "local_daypart": "night",
+      "meets_marked_hour_minimum": false,
       "quarter": 1,
-      "supported": false
+      "validated_marked": 1
     },
     {
-      "ber": 0.018072289156626505,
       "counts": {
-        "fn": 0,
-        "fp": 3,
-        "tn": 80,
-        "tp": 1
+        "automated_positive_no_validated_mark": 3,
+        "automated_positive_validated_mark": 1,
+        "automated_zero_no_validated_mark": 80,
+        "automated_zero_validated_mark": 0
       },
       "dates": 7,
       "deployment": "ADEON3",
-      "fnr": 0.0,
-      "fpr": 0.03614457831325301,
       "local_daypart": "day",
+      "meets_marked_hour_minimum": false,
       "quarter": 2,
-      "supported": false
+      "validated_marked": 1
     },
     {
-      "ber": 0.05421686746987952,
       "counts": {
-        "fn": 0,
-        "fp": 9,
-        "tn": 74,
-        "tp": 1
+        "automated_positive_no_validated_mark": 9,
+        "automated_positive_validated_mark": 1,
+        "automated_zero_no_validated_mark": 74,
+        "automated_zero_validated_mark": 0
       },
       "dates": 7,
       "deployment": "ADEON3",
-      "fnr": 0.0,
-      "fpr": 0.10843373493975904,
       "local_daypart": "night",
+      "meets_marked_hour_minimum": false,
       "quarter": 2,
-      "supported": false
+      "validated_marked": 1
     },
     {
-      "ber": null,
       "counts": {
-        "fn": 0,
-        "fp": 0,
-        "tn": 12,
-        "tp": 0
+        "automated_positive_no_validated_mark": 0,
+        "automated_positive_validated_mark": 0,
+        "automated_zero_no_validated_mark": 12,
+        "automated_zero_validated_mark": 0
       },
       "dates": 1,
       "deployment": "ADEON3",
-      "fnr": null,
-      "fpr": null,
       "local_daypart": "day",
+      "meets_marked_hour_minimum": false,
       "quarter": 3,
-      "supported": false
+      "validated_marked": 0
     },
     {
-      "ber": 0.5,
       "counts": {
-        "fn": 1,
-        "fp": 0,
-        "tn": 11,
-        "tp": 0
+        "automated_positive_no_validated_mark": 0,
+        "automated_positive_validated_mark": 0,
+        "automated_zero_no_validated_mark": 11,
+        "automated_zero_validated_mark": 1
       },
       "dates": 1,
       "deployment": "ADEON3",
-      "fnr": 1.0,
-      "fpr": 0.0,
       "local_daypart": "night",
+      "meets_marked_hour_minimum": false,
       "quarter": 3,
-      "supported": false
+      "validated_marked": 1
     },
     {
-      "ber": 0.6440677966101696,
       "counts": {
-        "fn": 1,
-        "fp": 17,
-        "tn": 42,
-        "tp": 0
+        "automated_positive_no_validated_mark": 17,
+        "automated_positive_validated_mark": 0,
+        "automated_zero_no_validated_mark": 42,
+        "automated_zero_validated_mark": 1
       },
       "dates": 5,
       "deployment": "ADEON3",
-      "fnr": 1.0,
-      "fpr": 0.288135593220339,
       "local_daypart": "day",
+      "meets_marked_hour_minimum": false,
       "quarter": 4,
-      "supported": false
+      "validated_marked": 1
     },
     {
-      "ber": 0.15517241379310345,
       "counts": {
-        "fn": 0,
-        "fp": 18,
-        "tn": 40,
-        "tp": 2
+        "automated_positive_no_validated_mark": 18,
+        "automated_positive_validated_mark": 2,
+        "automated_zero_no_validated_mark": 40,
+        "automated_zero_validated_mark": 0
       },
       "dates": 5,
       "deployment": "ADEON3",
-      "fnr": 0.0,
-      "fpr": 0.3103448275862069,
       "local_daypart": "night",
+      "meets_marked_hour_minimum": false,
       "quarter": 4,
-      "supported": false
+      "validated_marked": 2
     },
     {
-      "ber": null,
       "counts": {
-        "fn": 0,
-        "fp": 3,
-        "tn": 57,
-        "tp": 0
+        "automated_positive_no_validated_mark": 3,
+        "automated_positive_validated_mark": 0,
+        "automated_zero_no_validated_mark": 57,
+        "automated_zero_validated_mark": 0
       },
       "dates": 5,
       "deployment": "ADEON4",
-      "fnr": null,
-      "fpr": null,
       "local_daypart": "day",
+      "meets_marked_hour_minimum": false,
       "quarter": 1,
-      "supported": false
+      "validated_marked": 0
     },
     {
-      "ber": 0.05084745762711865,
       "counts": {
-        "fn": 0,
-        "fp": 6,
-        "tn": 53,
-        "tp": 1
+        "automated_positive_no_validated_mark": 6,
+        "automated_positive_validated_mark": 1,
+        "automated_zero_no_validated_mark": 53,
+        "automated_zero_validated_mark": 0
       },
       "dates": 5,
       "deployment": "ADEON4",
-      "fnr": 0.0,
-      "fpr": 0.1016949152542373,
       "local_daypart": "night",
+      "meets_marked_hour_minimum": false,
       "quarter": 1,
-      "supported": false
+      "validated_marked": 1
     },
     {
-      "ber": null,
       "counts": {
-        "fn": 0,
-        "fp": 14,
-        "tn": 94,
-        "tp": 0
+        "automated_positive_no_validated_mark": 14,
+        "automated_positive_validated_mark": 0,
+        "automated_zero_no_validated_mark": 94,
+        "automated_zero_validated_mark": 0
       },
       "dates": 9,
       "deployment": "ADEON4",
-      "fnr": null,
-      "fpr": null,
       "local_daypart": "day",
+      "meets_marked_hour_minimum": false,
       "quarter": 2,
-      "supported": false
+      "validated_marked": 0
     },
     {
-      "ber": null,
       "counts": {
-        "fn": 0,
-        "fp": 21,
-        "tn": 87,
-        "tp": 0
+        "automated_positive_no_validated_mark": 21,
+        "automated_positive_validated_mark": 0,
+        "automated_zero_no_validated_mark": 87,
+        "automated_zero_validated_mark": 0
       },
       "dates": 9,
       "deployment": "ADEON4",
-      "fnr": null,
-      "fpr": null,
       "local_daypart": "night",
+      "meets_marked_hour_minimum": false,
       "quarter": 2,
-      "supported": false
+      "validated_marked": 0
     },
     {
-      "ber": 0.019083969465648856,
       "counts": {
-        "fn": 0,
-        "fp": 5,
-        "tn": 126,
-        "tp": 1
+        "automated_positive_no_validated_mark": 5,
+        "automated_positive_validated_mark": 1,
+        "automated_zero_no_validated_mark": 126,
+        "automated_zero_validated_mark": 0
       },
       "dates": 11,
       "deployment": "ADEON4",
-      "fnr": 0.0,
-      "fpr": 0.03816793893129771,
       "local_daypart": "day",
+      "meets_marked_hour_minimum": false,
       "quarter": 3,
-      "supported": false
+      "validated_marked": 1
     },
     {
-      "ber": null,
       "counts": {
-        "fn": 0,
-        "fp": 6,
-        "tn": 126,
-        "tp": 0
+        "automated_positive_no_validated_mark": 6,
+        "automated_positive_validated_mark": 0,
+        "automated_zero_no_validated_mark": 126,
+        "automated_zero_validated_mark": 0
       },
       "dates": 11,
       "deployment": "ADEON4",
-      "fnr": null,
-      "fpr": null,
       "local_daypart": "night",
+      "meets_marked_hour_minimum": false,
       "quarter": 3,
-      "supported": false
+      "validated_marked": 0
     },
     {
-      "ber": 0.04225352112676056,
       "counts": {
-        "fn": 0,
-        "fp": 6,
-        "tn": 65,
-        "tp": 1
+        "automated_positive_no_validated_mark": 6,
+        "automated_positive_validated_mark": 1,
+        "automated_zero_no_validated_mark": 65,
+        "automated_zero_validated_mark": 0
       },
       "dates": 6,
       "deployment": "ADEON4",
-      "fnr": 0.0,
-      "fpr": 0.08450704225352113,
       "local_daypart": "day",
+      "meets_marked_hour_minimum": false,
       "quarter": 4,
-      "supported": false
+      "validated_marked": 1
     },
     {
-      "ber": 0.02112676056338028,
       "counts": {
-        "fn": 0,
-        "fp": 3,
-        "tn": 68,
-        "tp": 1
+        "automated_positive_no_validated_mark": 3,
+        "automated_positive_validated_mark": 1,
+        "automated_zero_no_validated_mark": 68,
+        "automated_zero_validated_mark": 0
       },
       "dates": 6,
       "deployment": "ADEON4",
-      "fnr": 0.0,
-      "fpr": 0.04225352112676056,
       "local_daypart": "night",
+      "meets_marked_hour_minimum": false,
       "quarter": 4,
-      "supported": false
+      "validated_marked": 1
     }
   ],
-  "ble_contrasts": {
-    "ADEON3": {
-      "common_daynight_quarters": [],
-      "daynight_delta_ber": null,
-      "season_quarter_ber": {},
-      "seasonal_range_ber": null
-    },
-    "ADEON4": {
-      "common_daynight_quarters": [],
-      "daynight_delta_ber": null,
-      "season_quarter_ber": {},
-      "seasonal_range_ber": null
-    }
-  },
   "ble_primary_site_dates": 51,
-  "bootstrap": {
-    "cluster": "calendar date",
-    "draws": 10000,
-    "seed": 20261223
-  },
-  "cell_minimum": {
-    "calendar_dates": 5,
-    "validated_negative": 10,
-    "validated_positive": 10
+  "full_ble_worksheet_audit": {
+    "validated_marks_by_cell": [
+      {
+        "deployment": "ADEON3",
+        "local_daypart": "day",
+        "quarter": 1,
+        "validated_marked": 1
+      },
+      {
+        "deployment": "ADEON3",
+        "local_daypart": "night",
+        "quarter": 1,
+        "validated_marked": 4
+      },
+      {
+        "deployment": "ADEON3",
+        "local_daypart": "day",
+        "quarter": 2,
+        "validated_marked": 4
+      },
+      {
+        "deployment": "ADEON3",
+        "local_daypart": "night",
+        "quarter": 2,
+        "validated_marked": 2
+      },
+      {
+        "deployment": "ADEON3",
+        "local_daypart": "day",
+        "quarter": 3,
+        "validated_marked": 0
+      },
+      {
+        "deployment": "ADEON3",
+        "local_daypart": "night",
+        "quarter": 3,
+        "validated_marked": 4
+      },
+      {
+        "deployment": "ADEON3",
+        "local_daypart": "day",
+        "quarter": 4,
+        "validated_marked": 9
+      },
+      {
+        "deployment": "ADEON3",
+        "local_daypart": "night",
+        "quarter": 4,
+        "validated_marked": 6
+      },
+      {
+        "deployment": "ADEON4",
+        "local_daypart": "day",
+        "quarter": 1,
+        "validated_marked": 2
+      },
+      {
+        "deployment": "ADEON4",
+        "local_daypart": "night",
+        "quarter": 1,
+        "validated_marked": 1
+      },
+      {
+        "deployment": "ADEON4",
+        "local_daypart": "day",
+        "quarter": 2,
+        "validated_marked": 2
+      },
+      {
+        "deployment": "ADEON4",
+        "local_daypart": "night",
+        "quarter": 2,
+        "validated_marked": 7
+      },
+      {
+        "deployment": "ADEON4",
+        "local_daypart": "day",
+        "quarter": 3,
+        "validated_marked": 2
+      },
+      {
+        "deployment": "ADEON4",
+        "local_daypart": "night",
+        "quarter": 3,
+        "validated_marked": 2
+      },
+      {
+        "deployment": "ADEON4",
+        "local_daypart": "day",
+        "quarter": 4,
+        "validated_marked": 2
+      },
+      {
+        "deployment": "ADEON4",
+        "local_daypart": "night",
+        "quarter": 4,
+        "validated_marked": 5
+      }
+    ],
+    "worksheet_header_check": {
+      "ADEON3_PorpoiseKogia": {
+        "automated_positive": 768,
+        "both_marked": 43,
+        "validated_marked": 43,
+        "worksheet_header": "AutomatedPorpoiseKogia(P:1.00_R:1.00)"
+      },
+      "ADEON3_SpermWhale": {
+        "automated_positive": 245,
+        "both_marked": 23,
+        "validated_marked": 30,
+        "worksheet_header": "AutomatedSpermWhale(P:0.94_R:0.81)"
+      },
+      "ADEON4_PorpoiseKogia": {
+        "automated_positive": 622,
+        "both_marked": 43,
+        "validated_marked": 44,
+        "worksheet_header": "AutomatedPorpoiseKogia(P:0.98_R:0.98)"
+      },
+      "ADEON4_SpermWhale": {
+        "automated_positive": 376,
+        "both_marked": 21,
+        "validated_marked": 23,
+        "worksheet_header": "AutomatedSpermWhale(P:0.63_R:0.85)"
+      }
+    }
   },
   "grouping": "#1857 dev only; \u00b12 days from any held date excluded; duplicate site/UTC-hour keys all excluded",
   "inputs_verified": true,
@@ -327,19 +371,16 @@
     "source_rows_removed_for_duplicate_keys": 384
   },
   "paired_rows": 1320,
+  "planned_marked_hour_minimum_per_cell": 10,
   "sav_descriptive_only": {
     "counts": {
-      "fn": 0,
-      "fp": 9,
-      "tn": 81,
-      "tp": 6
+      "automated_positive_no_validated_mark": 9,
+      "automated_positive_validated_mark": 6,
+      "automated_zero_no_validated_mark": 81,
+      "automated_zero_validated_mark": 0
     },
-    "dates": 4,
-    "metrics": {
-      "ber": 0.05,
-      "fnr": 0.0,
-      "fpr": 0.1
-    }
+    "dates": 4
   },
-  "status": "exploratory same-site agreement; no regional synchrony inference"
+  "status": "worksheet mark counts; manual-review coverage unavailable; detector contrasts not estimable",
+  "validated_zero": "no validated mark in the worksheet; review status unknown"
 }

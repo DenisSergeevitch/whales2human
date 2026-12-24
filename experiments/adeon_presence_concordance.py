@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Audit ADEON automated presence agreement on already used date groups."""
+"""Count ADEON worksheet marks and audit manual-review coverage limits."""
 
 import argparse
 import collections
@@ -8,7 +8,6 @@ import datetime as dt
 import hashlib
 import json
 import pathlib
-import random
 import sys
 
 
@@ -19,10 +18,7 @@ EXPECTED = {
     "ADEON4_2019-10_SAV.csv": "716fd2f324ddbe43481a3026cd37177801e7cda9cace84f4db3664a7148b544b",
 }
 DATES_SHA256 = "ccdeff6202496391d4bf63a02b21dca0a54322ca935405f9e9f64faebf9cbeb6"
-MIN_CLASS = 10
-MIN_DATES = 5
-BOOTSTRAPS = 10_000
-SEED = 20261223
+MIN_MARKED_HOURS = 10
 
 
 def sha256(path):
@@ -58,6 +54,8 @@ def load_rows(input_dir, dates_path):
     rows = []
     source_count = collections.Counter()
     missing = collections.Counter()
+    archive_cells = collections.Counter()
+    header_totals = {}
     for filename, expected_hash in EXPECTED.items():
         path = input_dir / filename
         if sha256(path) != expected_hash:
@@ -70,18 +68,39 @@ def load_rows(input_dir, dates_path):
             automated = next((x for x in fields if x.startswith("AutomatedSpermWhale")), None)
             if "Time(UTC)" not in fields or "Time(local centered on noon)" not in fields or "ValidatedSpermWhale" not in fields or automated is None:
                 raise ValueError(f"required fields missing: {filename}")
+            audit_columns = {}
+            if site == "BLE":
+                for species in ("SpermWhale", "PorpoiseKogia"):
+                    validation_column = "Validated" + species
+                    automated_column, = (field for field in fields if field.startswith("Automated" + species))
+                    audit_columns[species] = (validation_column, automated_column)
+                    header_totals[deployment + "_" + species] = {
+                        "worksheet_header": automated_column,
+                        "both_marked": 0,
+                        "automated_positive": 0,
+                        "validated_marked": 0,
+                    }
             for line, raw in enumerate(reader, 2):
                 when = dt.datetime.strptime(raw["Time(UTC)"].strip(), "%Y-%m-%d %H:%M")
                 site_date = (site, when.date())
-                if site_date not in dev:
+                if site != "BLE" and site_date not in selected:
                     continue
-                if site_date in near_held:
-                    continue
+                row_id = f"{filename}:{line}"
+                local = dt.datetime.strptime(raw["Time(local centered on noon)"].strip(), "%Y-%m-%d %H:%M")
+                quarter = (when.month - 1) // 3 + 1
+                part = "day" if 6 <= local.hour < 18 else "night"
+                if site == "BLE":
+                    archive_cells[deployment, quarter, part] += int(raw["ValidatedSpermWhale"].strip() == "1")
+                    for species, (validation_column, automated_column) in audit_columns.items():
+                        tally = header_totals[deployment + "_" + species]
+                        v = binary(raw[validation_column], validation_column, row_id)
+                        a = binary(raw[automated_column], automated_column, row_id)
+                        tally["both_marked"] += int(v == 1 and a == 1)
+                        tally["automated_positive"] += int(a == 1)
+                        tally["validated_marked"] += int(v == 1)
                 if site_date not in selected:
                     continue
-                local = dt.datetime.strptime(raw["Time(local centered on noon)"].strip(), "%Y-%m-%d %H:%M")
                 key = (site, when.replace(minute=0, second=0, microsecond=0))
-                row_id = f"{filename}:{line}"
                 validation = binary(raw["ValidatedSpermWhale"], "ValidatedSpermWhale", row_id)
                 auto = binary(raw[automated], automated, row_id)
                 if validation is None or auto is None:
@@ -91,8 +110,8 @@ def load_rows(input_dir, dates_path):
                     "deployment": deployment,
                     "date": when.date(),
                     "hour": key[1],
-                    "quarter": (when.month - 1) // 3 + 1,
-                    "part": "day" if 6 <= local.hour < 18 else "night",
+                    "quarter": quarter,
+                    "part": part,
                     "validated": validation,
                     "automated": auto,
                 }
@@ -120,150 +139,61 @@ def load_rows(input_dir, dates_path):
         "retained_site_dates": len({(x["site"], x["date"]) for x in retained}),
         "retained_calendar_date_clusters": len({x["date"] for x in retained}),
         **missing,
+    }, {
+        "validated_marks_by_cell": [
+            {"deployment": dep, "quarter": q, "local_daypart": part, "validated_marked": count}
+            for (dep, q, part), count in sorted(archive_cells.items())
+        ],
+        "worksheet_header_check": header_totals,
     }
 
 
-def confusion(records, weights=None):
-    counts = collections.Counter()
-    dates = set()
-    for row in records:
-        weight = 1 if weights is None else weights.get(row["date"], 0)
-        if not weight or row["validated"] is None or row["automated"] is None:
-            continue
-        dates.add(row["date"])
-        if row["validated"] == 1 and row["automated"] == 1:
-            counts["tp"] += weight
-        elif row["validated"] == 1:
-            counts["fn"] += weight
-        elif row["automated"] == 1:
-            counts["fp"] += weight
-        else:
-            counts["tn"] += weight
-    return counts, dates
+LABELS = {
+    (1, 1): "automated_positive_validated_mark",
+    (0, 1): "automated_positive_no_validated_mark",
+    (0, 0): "automated_zero_no_validated_mark",
+    (1, 0): "automated_zero_validated_mark",
+}
 
 
-def metrics(counts):
-    pos = counts["tp"] + counts["fn"]
-    neg = counts["tn"] + counts["fp"]
-    if pos == 0 or neg == 0:
-        return None
-    fnr = counts["fn"] / pos
-    fpr = counts["fp"] / neg
-    return {"fnr": fnr, "fpr": fpr, "ber": (fnr + fpr) / 2}
-
-
-def build_cells(records, weights=None):
-    groups = collections.defaultdict(list)
-    for row in records:
-        groups[(row["deployment"], row["quarter"], row["part"])].append(row)
-    cells = {}
-    for key, members in groups.items():
-        counts, dates = confusion(members, weights)
-        metric = metrics(counts)
-        supported = (
-            counts["tp"] + counts["fn"] >= MIN_CLASS
-            and counts["tn"] + counts["fp"] >= MIN_CLASS
-            and len(dates) >= MIN_DATES
-        )
-        cells[key] = {"counts": counts, "dates": dates, "metrics": metric, "supported": supported}
-    return cells
-
-
-def contrasts(cells, deployment):
-    supported_quarters = {}
-    for q in range(1, 5):
-        supported_quarters[q] = {
-            part: cells.get((deployment, q, part), {}).get("supported", False)
-            for part in ("day", "night")
-        }
-    common = [q for q in range(1, 5) if all(supported_quarters[q].values())]
-    daynight = None
-    if len(common) >= 2:
-        diffs = [
-            cells[(deployment, q, "day")]["metrics"]["ber"]
-            - cells[(deployment, q, "night")]["metrics"]["ber"]
-            for q in common
-        ]
-        daynight = sum(diffs) / len(diffs)
-    season_values = {}
-    for q in range(1, 5):
-        vals = [
-            cells[(deployment, q, part)]["metrics"]["ber"]
-            for part in ("day", "night")
-            if (deployment, q, part) in cells and cells[(deployment, q, part)]["supported"]
-        ]
-        if vals:
-            season_values[q] = sum(vals) / len(vals)
-    seasonal = max(season_values.values()) - min(season_values.values()) if len(season_values) >= 2 else None
-    return {"common_daynight_quarters": common, "daynight_delta_ber": daynight,
-            "season_quarter_ber": season_values, "seasonal_range_ber": seasonal}
-
-
-def bootstrap(records, deployments):
-    dates = sorted({x["date"] for x in records})
-    rng = random.Random(SEED)
-    samples = {dep: {"daynight_delta_ber": [], "seasonal_range_ber": []} for dep in deployments}
-    for _ in range(BOOTSTRAPS):
-        chosen = rng.choices(dates, k=len(dates))
-        weights = collections.Counter(chosen)
-        cells = build_cells(records, weights)
-        for dep in deployments:
-            c = contrasts(cells, dep)
-            for name in samples[dep]:
-                if c[name] is not None:
-                    samples[dep][name].append(c[name])
-    out = {}
-    for dep, outcomes in samples.items():
-        out[dep] = {}
-        for name, values in outcomes.items():
-            values.sort()
-            if values:
-                lo = values[int(0.025 * (len(values) - 1))]
-                hi = values[int(0.975 * (len(values) - 1))]
-                out[dep][name] = {"valid_draws": len(values), "low95": lo, "high95": hi}
-            else:
-                out[dep][name] = {"valid_draws": 0, "low95": None, "high95": None}
-    return out
-
-
-def public_counts(counts):
-    return {key: counts[key] for key in ("tp", "fp", "tn", "fn")}
+def count_labels(records):
+    tallies = collections.Counter(LABELS[row["validated"], row["automated"]] for row in records)
+    return {label: tallies[label] for label in LABELS.values()}
 
 
 def main():
-    parser = argparse.ArgumentParser()
+    parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--inputs", type=pathlib.Path, required=True)
     parser.add_argument("--dates", type=pathlib.Path, required=True)
     args = parser.parse_args()
-    rows, inventory = load_rows(args.inputs, args.dates)
-    paired = [r for r in rows if r["validated"] is not None and r["automated"] is not None]
-    ble = [r for r in paired if r["site"] == "BLE"]
-    sav = [r for r in paired if r["site"] == "SAV"]
-    cells = build_cells(ble)
-    deployments = ("ADEON3", "ADEON4")
-    point = {dep: contrasts(cells, dep) for dep in deployments}
-    intervals = bootstrap(ble, deployments)
-    cell_report = []
-    for (dep, q, part), value in sorted(cells.items()):
-        metric = value["metrics"]
-        cell_report.append({"deployment": dep, "quarter": q, "local_daypart": part,
-                            "counts": public_counts(value["counts"]), "dates": len(value["dates"]),
-                            "supported": value["supported"], "fnr": metric and metric["fnr"],
-                            "fpr": metric and metric["fpr"], "ber": metric and metric["ber"]})
-    sav_counts, sav_dates = confusion(sav)
+    rows, inventory, archive = load_rows(args.inputs, args.dates)
+    paired = [row for row in rows if row["validated"] is not None and row["automated"] is not None]
+    groups = collections.defaultdict(list)
+    sav = []
+    for row in paired:
+        if row["site"] == "BLE":
+            groups[row["deployment"], row["quarter"], row["part"]].append(row)
+        else:
+            sav.append(row)
+    cells = []
+    for (dep, q, part), members in sorted(groups.items()):
+        counts = count_labels(members)
+        marked = counts["automated_positive_validated_mark"] + counts["automated_zero_validated_mark"]
+        cells.append({"deployment": dep, "quarter": q, "local_daypart": part,
+                      "counts": counts, "dates": len({row["date"] for row in members}),
+                      "validated_marked": marked, "meets_marked_hour_minimum": marked >= MIN_MARKED_HOURS})
     result = {
-        "status": "exploratory same-site agreement; no regional synchrony inference",
+        "status": "worksheet mark counts; manual-review coverage unavailable; detector contrasts not estimable",
+        "validated_zero": "no validated mark in the worksheet; review status unknown",
         "inputs_verified": True,
         "grouping": "#1857 dev only; ±2 days from any held date excluded; duplicate site/UTC-hour keys all excluded",
         "inventory": inventory,
         "paired_rows": len(paired),
-        "ble_primary_site_dates": len({r["date"] for r in ble}),
-        "sav_descriptive_only": {"dates": len(sav_dates), "counts": public_counts(sav_counts), "metrics": metrics(sav_counts)},
-        "cell_minimum": {"validated_positive": MIN_CLASS, "validated_negative": MIN_CLASS, "calendar_dates": MIN_DATES},
-        "bootstrap": {"draws": BOOTSTRAPS, "seed": SEED, "cluster": "calendar date"},
-        "ble_cells": cell_report,
-        "ble_contrasts": point,
-        "ble_bootstrap_intervals": intervals,
+        "ble_primary_site_dates": len({row["date"] for rows in groups.values() for row in rows}),
+        "sav_descriptive_only": {"dates": len({row["date"] for row in sav}), "counts": count_labels(sav)},
+        "planned_marked_hour_minimum_per_cell": MIN_MARKED_HOURS,
+        "ble_cells": cells,
+        "full_ble_worksheet_audit": archive,
     }
     print(json.dumps(result, indent=2, sort_keys=True))
 
