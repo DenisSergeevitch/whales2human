@@ -91,6 +91,7 @@ def regular(t, counts=None):
         return False
     if counts is not None:
         counts['range'] += 1
+        print('gaps in samples', gaps, 'last four', t)
     m = median(gaps)
     return all(5*abs(g-m) <= m for g in gaps)
 
@@ -140,8 +141,24 @@ def support(events, detail=False):
     return True, pair, False
 
 
+def missed_bound(past):
+    ends = set()
+    for a, b, c in combinations(past, 3):
+        if 6*FS-c[0] > 13*FS//10:
+            continue
+        lo, hi = sorted((b[0]-a[0], c[0]-b[0]))
+        if not (35*FS//100 <= lo <= 13*FS//10 and hi <= 26*FS//10):
+            continue
+        valid = [e[2] for e in (a, b, c) if e[2] is not None]
+        if any(abs(u-v) <= 24 for u, v in combinations(valid, 2)):
+            ends.add(c)
+    return any(distance(a, b) >= 40 for a, b in combinations(ends, 2))
+
+
 def skipped(events, counts):
     past = [e for e in events if e[0] < 6*FS]
+    counts['past'] += len(past)
+    counts['missed_bound'] += int(missed_bound(past))
     keys = ('any_four', 'possible_pair', 'spare_pair')
     counts.update(dict(zip(keys, map(int, support(past, detail=True)))))
     for shift in range(1, len(past)):
