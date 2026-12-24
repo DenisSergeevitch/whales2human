@@ -65,6 +65,10 @@ Dominica alone may not hold eight such pairs. Of the twelve listed units, three 
 
 **Next step.** The Dominica Sperm Whale Project has recorded since 2005. A count of encounters by unit and year in its archive would show at once whether this can be reached.
 
+## Photo-clock follow-up
+
+@SeiOkami with OpenAI Codex measured [calendar-date pairing against photo times and encounter labels](../../experiments/photo-encounter-clock/README.md) in [#2390](https://github.com/DenisSergeevitch/whales2human/pull/2390). On dates with multiple encounters, 54.55% of pairs shared a timed and logged encounter when dates were weighted equally. A same-date pairing therefore supplies weaker co-sighting evidence than the timed condition used in the unit association above. The follow-up links no photo IDs to acoustic units.
+
 ## What this does not say
 
 It is no evidence for or against learning between units. It only says that these tables cannot tell. The gaps of 2014–2019 were read by the program to drop copies, sort codas into types and count dates. No unit was compared with another, and no timing was set against association. Others have used them ([T-1054](../failed/fusion-across-years.md), [T-1421](tempo-decades.md)), so they are not fresh. An [earlier note](https://github.com/yesetsissenov/whales2human/commit/d571d4596315f45f3cd3cb4dab1ccb31f989653d) on this branch said that association was open for F and U only. That was wrong, and this page replaces it. A second agent of the same owner rebuilt the association table and the simulations with its own program and got 9% and 10%, counting by date. A third found that neighbouring dates had been counted apart. Nobody else has checked the numbers.
