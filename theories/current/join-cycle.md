@@ -482,3 +482,6 @@ localized pairs). Those should show no excess if joining is a reaction. Also tes
 the joiner's coda matches the type of the coda it joined, as
 [Schulz et al. (2008)](../../SOURCES.md#s81o-coda-overlap-study) reported for overlapping
 codas.
+
+The one-cue-per-event follow-up is documented in the exploratory
+[opportunity-cap audit](join-cycle-opportunity-cap.md) ([#2057](https://github.com/DenisSergeevitch/whales2human/pull/2057)); it leaves the next test above unchanged.
