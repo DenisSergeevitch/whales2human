@@ -2,6 +2,8 @@
 
 Run from the root of a clone with **Python 3.11 or newer**. We used Python 3.12.4. Keep source material outside the checkout. The commands below use the original researchers' files or small summaries of our own decisions. The [source ledger](../SOURCES.md) identifies which is which.
 
+
+[T-1975 · Shrinking delay](../theories/failed/dive-coupling.md#replay-and-overlap) · [Plan](dive-coupling-plan.md) · [Scorer](dive_coupling.py) · [Input hashes](pressure-time.sha256)
 ## Common scale drift and relative tempo convergence
 
 [T02 · S01 exploratory test](../theories/failed/tempo-drift-convergence.md) ·
@@ -1215,6 +1217,16 @@ interpretation audit, not a held-out test or biological replication. See the
 [T-1427 · Weber's law in call timing](weber/README.md)
 
 [T-1709 · The accent of a clan across numbers of clicks](accent/README.md)
+[T-1980 · Typed tempo in longer untyped codas](typed-long-tempo-transfer/README.md)
+
+Replay the frozen T-1980 analysis and its independent direct-sum check against the pinned S02 v2 table (see [full result and limits](typed-long-tempo-transfer/README.md)):
+
+```sh
+python -I experiments/typed-long-tempo-transfer/score.py ../inputs/pacific_coda_data.csv ../inputs/typed-long-cells.csv
+python -I experiments/typed-long-tempo-transfer/check.py ../inputs/pacific_coda_data.csv ../inputs/typed-long-cells.csv
+```
+
+Expected: 23,429 typed 3–10-click calls and 672 untyped 11–29-click calls, including 58 long calls without clan labels; 65 supported target cells / 356 long codas; date-averaged MAE gain +0.120125284 against the frequency-weighted pooled rate line, 95% date-bootstrap interval [+0.059688518, +0.179901920]. The most-frequent earlier typed clan in the same area (lexical tie break) is correct on 25/65 cells.
 
 [T-1671 · The pulse interval of one whale, depth and the last dive](cold-head/README.md)
 
