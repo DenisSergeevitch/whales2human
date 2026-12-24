@@ -79,4 +79,8 @@ One paragraph in [AGENTS.md](../../AGENTS.md#before-looking-at-the-answer), unde
 
 The [plan](plan.md) is left as first committed. Its sentence "Five recounts needed a rule from the program" counts #1401.
 
+## Added 23 December 2026
+
+[Three blind readers of #1452](readers-1452.md) found that two of its four stays rest on a sensor fault in 133b, which the program reads as a dive. My own code repeated the four and did not notice it. The counts of #1452 on this page (4, 6 and 2) are for the pressure as recorded. Without the fault they are 2, 3 and 2. The verdict stays.
+
 Data behind the recounts: [S01](../../SOURCES.md#s01-dominica-dialogues) · [S06](../../SOURCES.md#s06-depth-and-posture) · [S19A](../../SOURCES.md#s19a-retagged-deployment) · [S160W](../../SOURCES.md#s160w-norway-2019-paired-tags) · [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales). No source rows are published.
