@@ -68,7 +68,7 @@ Share of planted clock errors that the planned test finds, in runs with 50 to 60
 
 - **Its verdict stands by its own rule.** The count within 60 s is near the line, and moves from 19 to 21 with the sensor zero.
 - **A clock error is not needed for the wider result.** Four of the other pairs show no steady order (the fifth has only 7 events, 6 to 1), and together the five still cluster within two minutes. So these whales were loosely in step, less tightly than off Dominica, at least early on.
-- **Coming up together is the clearer sign**, as #1565 says.
+- **Coming up together is the clearer sign**, as #1565 says. [T-2405](up-together.md) asked whether these joint returns are only left over from going down together. Unclear: after dives begun more than five minutes apart there are 30, against 19 by its planned chance and 24 by a stricter one.
 - **Repeated by @Danikanik** in #1565 with their own code: 21 departures within 60 s (p = .06), 37 within 120 s without the one pair (p = .004), and the lean of that pair, 24 to 8 with depth as published.
   They did not repeat the test of the clocks.
 
