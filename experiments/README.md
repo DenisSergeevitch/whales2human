@@ -4,6 +4,45 @@
 
 Run from the root of a clone with **Python 3.11 or newer**. We used Python 3.12.4. Keep source material outside the checkout. The commands below use the original researchers' files or small summaries of our own decisions. The [source ledger](../SOURCES.md) identifies which is which.
 
+## Repeat versus single
+
+[T-2606](../theories/current/repeat-pace.md) · [Plan](repeat-pace/plan.md)
+· [Additional check](repeat-pace/diagnostic.md)
+
+Use clall.txt linked in Related Files in the [Marques supplement](https://github.com/TiagoAMarques/SpermWhaleCueRates/blob/f35af43d1978877a95bf832dc5c2b2725512b377/SpermWhaleCueRatesSuppPub1.Rmd).
+Keep it outside the clone. Both scripts check [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)
+before scoring. From the repository root substitute an absolute path
+to that file. Tested on Python 3.12.16 with NumPy 2.3.5 for verify.py.
+The scorer uses Python 3.11+ standard library.
+
+```sh
+cd experiments/repeat-pace
+python -I run.py PATH_TO_CLALL
+python -I verify.py PATH_TO_CLALL
+git diff --exit-code -- gates.csv matches.csv results.csv
+```
+
+The scorer rewrites these CSVs in the working directory. gates.csv
+counts each start per directed pair at its first exclusion or assignment.
+matches.csv identifies nominal trials by A then B suffix and A's
+one-based raw run numbers before thinning. R and S identify unavailable
+outcomes. rapid flags subsequent B rapid gaps. lead_pp and post_pp
+are differences in percentage points of shortening. win and rival
+are the two forecast scores. results.csv aggregates by deployment
+date, seconds added to the second clock, and clean (1 excludes later
+rapid B gaps). No outcomes or labels need manual entry.
+
+Expect 9/14, 22/49, 14/21, 0/0 and 3/4 wins in chronological order.
+The three qualifying dates give 0.58617 versus 0.50340, falling to
+0.48739 at +1 s. The scorer checks history with future marks removed
+and prior intervals with a mark at decision. The veto includes that
+instant. verify.py separately parses source times with Decimal,
+rebuilds runs by boundaries, selects nearest remaining edges and
+checks the nominal matches and errors. It reports exact shared cases
+at +1 s (11, 42 and 19 on qualifying dates) and descriptive counts.
+For the extra Mediterranean check, average win within repeat ordinal
+over complete 253 rows, then average the ten means.
+
 ## Axis memory
 
 [T-2088 result](../theories/failed/axis-memory.md) · [Frozen plan](axis-memory-plan.md) · [DataCite and Dryad replay](axis-memory-archive.md)
