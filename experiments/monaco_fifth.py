@@ -60,18 +60,26 @@ def peak_lags(frame):
     return lag, near
 
 
-def measurements(data, files):
+def measurements(data, files, later=False):
     records = []
-    for num, path in enumerate(files, 1):
+    for num, path in enumerate(files, 6 if later else 1):
         _, _, hms, ms = path.name.split("_")
-        offset = int(hms[2:4]) * 60 + int(hms[4:]) + int(ms[:3]) / 1000 + 10
+        offset = (int(hms[:2]) - 15) * 3600 + int(hms[2:4]) * 60 + int(hms[4:]) + int(ms[:3]) / 1000 + 10
         raw = np.memmap(path, mode="r", dtype="<i2", shape=(64 * 384000, 5))
         for t, name, v in data:
             if 0 <= t - offset < 60:
                 i = round((t - offset + 2) * 384000)
                 frame = sosfilt(BAND, raw[i - 6144:i + 3072], axis=0)[3072:]
                 lag, near = peak_lags(frame)
-                records.append((num, name, t, v, lag, near))
+                if later:
+                    peaks = [lag[4, :4]]
+                    for ms_shift in (-400, -200, -100, 100, 200, 400):
+                        k = i + 384 * ms_shift
+                        frame[:, 4] = sosfilt(BAND, raw[k - 6144:k + 3072, 4])[3072:]
+                        peaks.append(peak_lags(frame)[0][4, :4])
+                    records.append((num, name, t, v, peaks))
+                else:
+                    records.append((num, name, t, v, lag, near))
     return map(np.array, zip(*records))
 
 
@@ -95,6 +103,20 @@ def choose(v, lag):
     return order, scale, left, gap
 
 
+def neighbours(num, label, time, eligible):
+    for i in np.flatnonzero(eligible):
+        same = (num == num[i]) & (label != label[i]) & (abs(time - time[i]) <= 1)
+        if same.any():
+            yield i, min(np.flatnonzero(same), key=lambda j: (abs(time[i] - time[j]), time[j], label[j]))
+
+
+def consistent(peaks, offsets):
+    aligned = peaks.copy()
+    aligned[..., 1:] += offsets.astype(int)
+    aligned.sort(axis=-1)
+    return ((aligned[..., 2:] - aligned[..., :2]) <= 8).any(axis=-1)
+
+
 def compare(num, label, time, v, lag, near, details):
     train = num < 3
     order, scale, left, gap = choose(v[train], lag[train])
@@ -113,15 +135,12 @@ def compare(num, label, time, v, lag, near, details):
     print("rank", rank, "beta", weights.round(5), "median", baseline)
     print("ambiguous train/test", ambiguous[train].sum(), ambiguous[~train].sum())
     test, other = [], []
-    for i in np.flatnonzero(~train):
-        possible = (num == num[i]) & (label != label[i]) & (abs(time - time[i]) <= 1)
-        if possible.any():
-            j = min(np.flatnonzero(possible), key=lambda j: (abs(time[i]-time[j]), time[j], label[j]))
-            test.append(i)
-            other.append(j)
-            if details:
-                print("mark", num[i], label[i], round(time[i], 6), label[j], round(time[j], 6),
-                      target[i], round(predicted[i], 5), round(predicted[j], 5), int(ambiguous[i]))
+    for i, j in neighbours(num, label, time, ~train):
+        test.append(i)
+        other.append(j)
+        if details:
+            print("mark", num[i], label[i], round(time[i], 6), label[j], round(time[j], 6),
+                  target[i], round(predicted[i], 5), round(predicted[j], 5), int(ambiguous[i]))
     i = np.array(test, int)
     print("opportunities", len(test), "abstentions", (~train).sum() - len(test))
     if len(test) < 60 or len(set(num[i])) < 2 or len(set(label[i])) < 3:
@@ -148,19 +167,44 @@ def compare(num, label, time, v, lag, near, details):
     print("passed" if passed else "failed")
 
     # Post-score diagnostic. Put four peaks on the reference of the first channel.
-    def consistent(offsets):
-        aligned = lag[i, left][:, order].copy()
-        aligned[:, 1:] += offsets.astype(int)
-        aligned.sort(axis=1)
-        return ((aligned[:, 2:] - aligned[:, :2]) <= 8).any(axis=1)
-
+    peaks = lag[i, left][:, order]
     offsets = scale * v[:, :3]
-    hits = np.column_stack([consistent(offsets[i]), consistent(offsets[other]),
-                            consistent(np.zeros_like(offsets[i]))])
+    hits = np.column_stack([consistent(peaks, corr) for corr in
+                            (offsets[i], offsets[other], np.zeros_like(offsets[i]))])
     for label_set in (np.ones(len(i), bool), good[i]):
         for f in [None, *np.unique(num[i])]:
             keep = label_set if f is None else label_set & (num[i] == f)
             print("coherence", f or "all", keep.sum(), hits[keep].sum(axis=0))
+
+
+def displaced(num, label, time, v, peaks, details):
+    pairs = list(neighbours(num, label, time, num >= 6))
+    print("later linked", len(num), "comparisons", len(pairs))
+    if not pairs:
+        print("inconclusive")
+        return
+    i, j = np.array(pairs).T
+    aligned = consistent(peaks, v[:, None, :3] * 4)
+    wrong = consistent(peaks[i, 0], v[j, :3] * 4)
+    zero = consistent(peaks[i, 0], np.zeros((len(i), 3)))
+    hits = np.column_stack((aligned[i], wrong, zero))
+    if details:
+        for k, row in zip(i, hits):
+            print("mark later", num[k], label[k], round(time[k], 6), *row.astype(int))
+    print("native, shifts (-400,-200,-100,100,200,400), wrong, zero", hits.sum(axis=0))
+    print("both marks", (aligned[i, 0] & aligned[j, 0]).sum())
+    if len(i) < 100 or len(np.unique(num[i])) < 3:
+        print("inconclusive")
+        return
+    rates = hits.mean(axis=0)
+    passed = rates[0] >= .05 and rates[0] - max(rates[1:]) >= .03
+    for f in np.unique(num[i]):
+        included = num[i] == f
+        omitted = hits[~included]
+        excess = omitted[:, 0].mean() - omitted[:, 1:7].mean()
+        print(f, included.sum(), hits[included].sum(axis=0), "excess without", round(excess, 5))
+        passed &= excess > 0
+    print("later passed" if passed else "later failed")
 
 
 if __name__ == "__main__":
@@ -175,6 +219,7 @@ if __name__ == "__main__":
     points, events, *audio = inputs(args.directory)
     linked = links(points, events)
     print("linked", len(linked))
-    rows = tuple(measurements(linked, audio))
+    rows = tuple(measurements(linked, audio[:5]))
     print("by file", Counter(rows[0].tolist()))
     compare(*rows, args.details)
+    displaced(*measurements(linked, audio[5:], later=True), args.details)
