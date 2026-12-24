@@ -2065,6 +2065,8 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 
 [T-1041 · Previous dates and spectral category](voice-stability.md)
 
+[T-2207 · Deleting whole recording components from the verifier](id-blockinfluence.md)
+
 [T-2235 · Closer program agreement left false train links after transfer](id-spacingtransfer.md)
 
 [T-2194 · Timing did not improve seven-mark selection](id-partitiontempo.md)
@@ -2080,6 +2082,8 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 [T-2151 · Matching individual pulses across two recorders](id-hydroblind.md)
 
 [T-1622 · Peak filtering across recording stations](id-peakquality.md)
+
+[T-2206 · Recentring on a local peak changed 12 catalogue decisions](id-localpeak.md)
 
 [T-2195 · Dropping each pulse versus confidence alone](id-pulseguard.md)
 
@@ -2102,6 +2106,8 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 [T-2245 · A half-millisecond shift suppressed some correct groupings](id-boundarysplit.md)
 
 [T-1814 · Pooling calls in reconstructed recording order](id-sequence.md)
+
+[T-2205 · Tapering raised false assignments for absent names](id-taper.md)
 
 [T-2243 · Agreement between frequency bands admitted more false splits](id-bandagreement.md)
 
@@ -2240,6 +2246,8 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 [T-2179 · Stability of ordered names under single deletions](id-sevenambiguity.md)
 
 [T-2224 · Winning every comparison still named 117 of 132 hidden queries](id-tournament.md)
+
+[T-2203 · Sensitivity to half a millisecond of query alignment](id-markoffset.md)
 
 [T-1414 · Two adult labels on shared dates](id-pair.md)
 

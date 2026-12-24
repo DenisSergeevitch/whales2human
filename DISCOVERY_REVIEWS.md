@@ -2045,6 +2045,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-23 in [#2235](https://github.com/DenisSergeevitch/whales2human/pull/2235). No discovery changed. [T-2235](theories/failed/id-spacingtransfer.md) When the partner measurement was unavailable, 11 of 34 retained queries linked another row, matching the click-count control.*
 
+*Reviewed 2026-12-23 in [#2207](https://github.com/DenisSergeevitch/whales2human/pull/2207). No discovery changed. [T-2207](theories/failed/id-blockinfluence.md) Positive-pair ablation was post hoc and also changed scaling and weights.*
+
 *Reviewed 2026-12-22 in [#1729](https://github.com/DenisSergeevitch/whales2human/pull/1729). No discovery changed. [T-1729](theories/failed/id-coloration.md) Earlier-only recovery fell to 28/132, below 25%.*
 
 *Reviewed 2026-12-23 in [#2165](https://github.com/DenisSergeevitch/whales2human/pull/2165). No discovery changed. [T-2165](theories/failed/id-partialstream.md) False continuations exceeded the 10% limit.*
@@ -2052,6 +2054,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-23 in [#2180](https://github.com/DenisSergeevitch/whales2human/pull/2180). No discovery changed. [T-2180](theories/failed/id-clickrank.md) The fit lost louder marks and missed the quieter-row target.*
 
 *Reviewed 2026-12-23 in [#2195](https://github.com/DenisSergeevitch/whales2human/pull/2195). No discovery changed. [T-2195](theories/failed/id-pulseguard.md) The difference disappeared without January 23 and the ranking used retrospective budgets.*
+
+*Reviewed 2026-12-23 in [#2206](https://github.com/DenisSergeevitch/whales2human/pull/2206). No discovery changed. [T-2206](theories/failed/id-localpeak.md) 46 of 99 within-clip permutations gave at most 19 errors. All twelve changes involved abstention.*
 
 *Reviewed 2026-12-23 in [#1802](https://github.com/DenisSergeevitch/whales2human/pull/1802). No discovery changed. [T-1802](theories/failed/id-tailgate.md) Rejection changed with the calibration animals and failed on later absences.*
 
@@ -2086,6 +2090,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-23 in [#2232](https://github.com/DenisSergeevitch/whales2human/pull/2232). No discovery changed. [T-2232](theories/failed/id-edgecost.md) Reciprocal choices linked fewer missing queries on both panels.*
 
 *Reviewed 2026-12-23 in [#2243](https://github.com/DenisSergeevitch/whales2human/pull/2243). No discovery changed. [T-2243](theories/failed/id-bandagreement.md) The two bands share the same audio and recording conditions.*
+
+*Reviewed 2026-12-23 in [#2205](https://github.com/DenisSergeevitch/whales2human/pull/2205). No discovery changed. [T-2205](theories/failed/id-taper.md) The small reduction in changed decisions disappeared without February 17.*
 
 *Reviewed 2026-12-22 in [#1446](https://github.com/DenisSergeevitch/whales2human/pull/1446). No discovery changed. [T-1446](theories/failed/id-margin.md) The measurement screen did not improve label selection.*
 
@@ -2244,6 +2250,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-23 in [#2179](https://github.com/DenisSergeevitch/whales2human/pull/2179). No discovery changed. [T-2179](theories/failed/id-sevenambiguity.md) The stability rule missed the recall target and tied margin ranking at matched volume.*
 
 *Reviewed 2026-12-23 in [#2224](https://github.com/DenisSergeevitch/whales2human/pull/2224). No discovery changed. [T-2224](theories/failed/id-tournament.md) The small enrolled advantage over multinomial fitting failed a date omission.*
+
+*Reviewed 2026-12-23 in [#2203](https://github.com/DenisSergeevitch/whales2human/pull/2203). No discovery changed. [T-2203](theories/failed/id-markoffset.md) Artificial shifts cannot establish actual marking errors or caller identity.*
 
 *Reviewed 2026-12-22 in [#1414](https://github.com/DenisSergeevitch/whales2human/pull/1414). No discovery changed. [T-1414](theories/failed/id-pair.md) The stable gain criterion failed.*
 
