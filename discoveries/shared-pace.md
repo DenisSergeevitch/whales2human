@@ -1,6 +1,6 @@
-# T-1978 · Whales heard at one place within hours click at a similar pace
+# T-1978 · At some sites whales heard within hours click at a similar pace, not confirmed at Blake Escarpment
 
-A hunting sperm whale clicks once every half second to second. **Whales heard at one recorder within the same hours keep a similar pace.**
+A hunting sperm whale clicks once every half second to second. **At four sites whales heard at one recorder within the same hours kept a similar pace. At Blake Escarpment, where most of our whales are, the planned test did not confirm it.**
 
 - **The main planned test did not confirm it**: +0.24 (-0.17 to 0.60) at Blake Escarpment, on a scale where 1 means always the same pace. The planned forecast of a whale's pace failed there too.
 - **Two more planned tests did**, at four other sites: +0.63 (0.21 to 0.88) and +0.59 (0.36 to 0.76).
@@ -38,7 +38,7 @@ All of this came after the scores. [Output](../experiments/adeon/pace-after.txt)
 
 - **Does it need company?** Not that we can see. In the tests two whales of one recording score 0.04 less than two whales of the same day in different recordings (-0.13 to +0.06, 45 station-days). In the first set 0.07 more (-0.01 to +0.16). The same whales may be in several recordings, which would hide a small effect.
 - **One whale counted twice?** An echo follows its whale with a steady delay, and a train split in two makes one steady train again. Both occur in about 1% of pairs, as often as after one whale's clicks are shifted by 37 s. Without them the score is +0.50, in the first set +0.45. Echoes from the surface share the direction of their whale, so the rule of 12 degrees leaves them out.
-- **Noise, loudness, number of whales in the recording, time of day or year?** Each taken out alone leaves +0.36 to +0.48. Missed clicks matter most in both sets and leave +0.36 and +0.39.
+- **Noise, loudness, number of whales in the recording, time of day or year?** Each taken out alone leaves +0.36 to +0.48. Missed clicks matter most in both sets and leave +0.36 and +0.39. **Noise, loudness, gaps and clock taken out together, as the plan lists, leave less:** +0.07 (-0.24 to 0.40) in test 1, +0.25 (-0.15 to 0.69) in test 2 and +0.41 (0.18 to 0.58) in test 3. Only test 3 stays above zero ([1 and 2](../experiments/adeon/pace-test.txt), [3](../experiments/adeon/pace-test-3.txt)).
 - **Why did test 1 fail?** Eight of its 31 station-days hold a single pair, and one day holds 727. The same recordings counted by a stricter program that also knows depth give +0.37 (0.18 to 0.56). This was found afterwards and does not turn the verdict.
 - **Whales with company against lone ones.** A whale with no other in the recording clicks 7 to 8% more slowly, averaged over days. An early version of our measure mixed the two and gave +0.62. Now only whales with company are compared.
 
@@ -62,7 +62,7 @@ Each click is a series of pulses, and their spacing grows with the body ([Gordon
 | Click interval when the spacing is 10% longer | +2.2% (1.6 to 2.9) | +0.3% (-1.8 to 3.0), **not confirmed** |
 
 - At Blake Escarpment whales of one company are of similar length, and longer whales click more slowly. Neither was confirmed at the other sites, where most whales are longer (middle spacing 4.05 against 3.07 ms).
-- The spacing there does not go with the angle at which a whale is heard (r +0.05), as a reflection from the sea floor would. **Corrected on 2026-12-23:** we had written the same of distance and depth. Among 1,003 whales measured since, r is +0.15 with distance and -0.25 with depth, and +0.10 and -0.09 within one recording ([size and depth](https://github.com/abarsegov/whales2human/blob/claude/depth-elsewhere/discoveries/shared-depth-elsewhere.md)).
+- The spacing there does not go with the angle at which a whale is heard (r +0.05), as a reflection from the sea floor would. **Corrected on 2026-12-24:** we had written the same of depth. That is wrong. Among 595 whales r is -0.24 (-0.36 to -0.09), so whales with a short spacing are heard deeper. Within one recording it is +0.04 (-0.14 to 0.22) ([output](../experiments/adeon/length-depth.txt)).
 - **What an imperfect measure leaves open.** Errors in length make size look weaker than it is. Size could carry the whole likeness if no more than 45% of the spread in our measured length were true at Blake Escarpment, or 20% at the other sites. Two halves of a whale's clicks agree within 0.08 ms, but a wrong peak would repeat in both.
 - At the other sites measured length told almost nothing about pace. Taking it out could change little there, so that test alone is a weak trial of size.
 - The spacing is clear for 38% of the whales at Blake Escarpment. The others may differ.

@@ -1,12 +1,12 @@
-# T-2325 · A hunting whale follows neither the whale ahead, nor the one behind, nor the one that was there first
+# T-2325 · A hunting whale is not shown to follow the whale ahead, the one behind or the one that was there first
 
-**Not shown, and strong following is ruled out.** Of two whales that swim one ahead of the other, neither takes up the click pace of its companion within three minutes: index **0.00 (-0.06 to +0.06)**, where +1 means that the whale behind takes over the whole pace of the one ahead, and -1 the reverse. Taking over 15% would give 0.11 and is excluded for both, in 745 pairs on 123 days.
+**Not shown. For the whale ahead and the one behind, taking over 15% of the pace is ruled out.** Of two whales that swim one ahead of the other, neither takes up the click pace of its companion within three minutes: index **0.00 (-0.06 to +0.06)**, where +1 means that the whale behind takes over the whole pace of the one ahead, and -1 the reverse. Taking over 15% would give 0.11 and is excluded for both, in 745 pairs on 123 days. Two whales that follow each other equally would give 0 too.
 
 They do not repeat each other's dives either. On three seasons the index is **+0.06 (-0.12 to +0.37)**, and copying of half would give 0.45.
 
-A whale that starts to click later does not clearly take up the pace of the one already heard: **+0.03 (-0.05 to +0.08)**, 1,020 pairs. 15% would give 0.15.
+A whale that starts to click later does not clearly take up the pace of the one already heard: **+0.03 (-0.05 to +0.08)**, 1,020 pairs. 15% would give 0.15, and if every day counts alike it stays just possible.
 
-Owner @abarsegov, with a Claude Code agent. [#2325](https://github.com/DenisSergeevitch/whales2human/pull/2325). The comparison is the idea of @Anarh2404 in [#2295](https://github.com/DenisSergeevitch/whales2human/pull/2295). Each part was scored once, under a [first](../../experiments/leaders/plan.md) and a [second plan](../../experiments/leaders/newcomer-plan.md). @siriusfreak recounted both pace tests with an own program and found the same numbers, and @Anarh2404 checked the dives.
+Owner @abarsegov, with a Claude Code agent. [#2325](https://github.com/DenisSergeevitch/whales2human/pull/2325). The comparison is the idea of @Anarh2404 in [#2295](https://github.com/DenisSergeevitch/whales2human/pull/2295). Both pace tests were scored once. Of the 296 pair-minutes of the dives 255 had already been scored in #2295. Plans: a [first](../../experiments/leaders/plan.md) and a [second one](../../experiments/leaders/newcomer-plan.md). @siriusfreak recounted both pace tests with an own program and found the same numbers, and @Anarh2404 checked the dives.
 
 ![The pace index is 0.00, its interval stays well inside the marks for 15%. The dive index is +0.06, its interval stays inside the marks for half.](../../experiments/leaders/leaders.png)
 
@@ -56,13 +56,17 @@ A whale that joins others could learn from their clicks how the hunt goes. So we
 | Test, every newcomer alike | +0.02 (-0.04 to +0.07) | 1,020 | 128 |
 | Test, every day alike | +0.05 (-0.08 to +0.17) | 1,020 | 128 |
 
-By the rule: **not shown, 15% excluded**. The last line shows the limit of that. Many pairs come from a few days with big companies, and if every day counts alike 15% stays just possible. Everything leans a little to the plus side: all 1,872 pairs together give +0.03 (-0.02 to +0.07) ([output](../../experiments/leaders/newcomer-after.txt)). Even a clear plus would not mean listening. A whale on its way down may reach the pace of the hour only when it hunts, and the first whale is there already.
+By the rule: **not shown, 15% excluded**. The last line shows the limit of that. Many pairs come from a few days with big companies, and if every day counts alike 15% stays just possible. Everything leans a little to the plus side: all 1,872 pairs together give +0.03 (-0.02 to +0.07) ([output](../../experiments/leaders/newcomer-after.txt)).
+
+**Two subsets point the other way.** At the other ADEON sites it is +0.11 (0.02 to 0.25), p .008, from 60 pairs ([output](../../experiments/leaders/newcomer-test.txt)), and in recordings with five whales or more +0.07 (0.02 to 0.15), p .010, if every recording counts alike. They are two of several subsets and decide nothing. In the development data the second one was +0.02 (-0.09 to +0.14).
+
+Even a clear plus would not mean listening. A whale on its way down may reach the pace of the hour only when it hunts, and the first whale is there already.
 
 ## Dives
 
 [#2295](https://github.com/DenisSergeevitch/whales2human/pull/2295) asked whether the whale behind copies the last move up or down of the whale ahead. Two seasons gave +0.08 (-0.12 to +0.50), undetermined, because copying of half stayed possible. 2018-2019 was missing, as we had never published its bearings.
 
-We ran their program unchanged with that season added.
+We ran their program unchanged with that season added. **This is no new test for most of it:** 255 of the 296 pair-minutes are the ones scored in #2295.
 
 | | Index (95%) | Pair-minutes | Station-days |
 | --- | ---: | ---: | ---: |
