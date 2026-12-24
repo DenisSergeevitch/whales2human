@@ -45,7 +45,7 @@ python3 -I experiments/paired-dive-audit/check.py "$D" "$D/audit_summary.json" "
 - `audit.py --selftest`: `SELFTEST OK: synthetic RDX2 parser, NPZ trajectory parser, overlap logic, and 9-gate inventory passed.`
 - `tools/check_pair_inventory.py "$D/inventory.csv"`:
   ```text
-  groups 19 candidates 0 overlapping reasons {'fresh': 9, 'source_verified': 19, 'clock_bounded': 18, 'both_tempos': 19, 'prior_coverage': 19, 'motion_a': 16, 'motion_b': 16, 'followup_coverage': 16, 'split_checked': 2}
+  groups 19 candidates 0 overlapping reasons {'fresh': 15, 'source_verified': 19, 'clock_bounded': 18, 'both_tempos': 19, 'prior_coverage': 19, 'motion_a': 16, 'motion_b': 16, 'followup_coverage': 16, 'split_checked': 2}
   ```
 - `check.py`: `INDEPENDENT CHECK PASSED: all pinned file hashes, 228 DSWP trajectories, Dominica links, Norway overlaps, S300A/S429C/S340A/Burslem recounts, and tools/check_pair_inventory.py arithmetic agree 100%.`
 

@@ -669,44 +669,47 @@ def build_blinded_inventory() -> list[dict[str, str]]:
     analyst judgments grounded in the machine-audited counts and repository ledger.
     """
     rows = [
-        # grp_01: Dominica 2014-2016 DTAGs (S01 + S19A + S06 v2 + 8 overlapping S429C groups; spent)
+        # Repository-wide freshness rule (applied uniformly to all 19 groups as of 2026-12-22):
+        # fresh = "no" if any encounter or release in the group was scored in any repository PR;
+        # fresh = "yes" only when zero encounters in the group were scored in any repository PR.
+        # grp_01: Dominica 2014-2016 DTAGs (S01 + S19A + S06 v2 + 8 overlapping S429C groups; spent in #1/#14/#30/#502/#1227/#1272)
         ("grp_01_dom1416", "no", "yes", "unknown", "unknown", "no", "yes", "yes", "no", "yes"),
-        # grp_02: Dominica 2018-04-13 vertical cable array (S06 v2 30 WAVs; spent in #43/#1218)
+        # grp_02: Dominica 2018-04-13 vertical cable array (S06 v2 30 WAVs; spent in #43/#361/#750/#1218)
         ("grp_02_dom18arr", "no", "yes", "unknown", "yes", "unknown", "no", "no", "no", "no"),
         # grp_03: Dominica 2018-05-20 sw18_140a/b (S429C + S04; spent in #493/#516/#749/#1229; no public continuous pressure/pitch)
         ("grp_03_dom18_140", "no", "yes", "unknown", "unknown", "unknown", "no", "no", "no", "no"),
-        # grp_04: DSWP 2014-2018 foraging release (S590Z/S600Z/S601Z: 3,686 deep buzzes >=323.5m + 228 25 Hz 3D paths with 73.29 min <=10m; pseudonymous, no crosswalk/UTC/codas/pitch)
-        ("grp_04_dswp_s600z", "unknown", "no", "no", "no", "no", "unknown", "no", "unknown", "unknown"),
-        # grp_05: Project CETI 2024 foraging table (S590Z/S704C: 336 buzz rows, 231 finite depths >=414.72m + 105 missing; 0 trajectories/codas/UTC)
-        ("grp_05_ceti2024", "yes", "no", "no", "no", "no", "no", "no", "no", "no"),
-        # grp_06: Norway 2005 & 2017 (S148M + S300A; spent in T-373; 1-min grid; 0 codas; no cross-tag arrival)
+        # grp_04: DSWP 2014-2018 foraging release (S590Z/S600Z/S601Z: 3,686 deep buzzes >=323.5m + 228 25 Hz 3D paths with 73.29 min <=10m; spent in #590/#600/#601/#1176)
+        ("grp_04_dswp_s600z", "no", "no", "no", "no", "no", "unknown", "no", "unknown", "unknown"),
+        # grp_05: Project CETI 2024 foraging table (S590Z/S704C: 336 buzz rows, 231 finite depths >=414.72m + 105 missing; spent in #704/#1176)
+        ("grp_05_ceti2024", "no", "no", "no", "no", "no", "no", "no", "no", "no"),
+        # grp_06: Norway 2005 & 2017 (S148M + S300A; spent in #100/#102/#121/#300/#373; 1-min grid; 0 codas; no cross-tag arrival)
         ("grp_06_nor0517", "no", "yes", "no", "no", "no", "yes", "yes", "no", "yes"),
-        # grp_07: Norway 2019 (S160W; spent in T-373; 1-min grid; 0 codas/RC; 0 shallow buzzes)
+        # grp_07: Norway 2019 (S160W; spent in #373/#1582; 1-min grid; 0 codas/RC; 0 shallow buzzes)
         ("grp_07_nor2019", "no", "yes", "no", "no", "no", "yes", "yes", "no", "yes"),
         # grp_08: Azores 2010 pm10_222a/b & pm10_228a/b (S300Z + S365O + 2 overlapping S429C groups; spent in #365/#630/#958/#1229)
         ("grp_08_az2010", "no", "yes", "unknown", "no", "unknown", "no", "no", "unknown", "unknown"),
-        # grp_09: Azores 2017-2020 PANGAEA (S340A: 0 overlapping pairs across 66/55 pairs; binned dive metrics; 0 codas)
-        ("grp_09_azpang", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
-        # grp_10: Azores 2021-08-03 sw21_215a/b (S429C non-overlapping group; spent in #300/#429/#1229; click-at-depth only)
+        # grp_09: Azores 2017-2020 PANGAEA (S340A: 0 overlapping pairs across 66/55 pairs; spent in #340/#621; binned dive metrics; 0 codas)
+        ("grp_09_azpang", "no", "yes", "no", "no", "no", "no", "no", "no", "no"),
+        # grp_10: Azores 2021-08-03 sw21_215a/b (S429C non-overlapping group; spent in #300/#429/#1229/#1420; click-at-depth only)
         ("grp_10_az21_215", "no", "yes", "no", "no", "no", "no", "no", "no", "no"),
-        # grp_11: Azores 2021-2022 OSF body-condition & glide (S-PAIR-RECORDS Burslem 2025 BUH2X; 4 same-day label pairs, summaries only)
+        # grp_11: Azores 2021-2022 OSF body-condition & glide (S-PAIR-RECORDS Burslem 2025 BUH2X; 4 same-day label pairs, inventory-only in #1018, 0 encounters scored)
         ("grp_11_azburs", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
-        # grp_12: Mediterranean 2003 sw03_249a/b/c & sw03_253a/b/c (S429C non-overlapping groups; click-at-depth only; 0 codas/pitch)
-        ("grp_12_med03", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
-        # grp_13: Gulf of Mexico SWSS 2002-2003 (S174G/S344L/S344J/S1020D + 5 overlapping S429C groups; spent; airgun exposures; no public paired coda/pitch streams)
+        # grp_12: Mediterranean 2003 sw03_249a/b/c & sw03_253a/b/c (S429C non-overlapping groups; spent in #1420/#1445; click-at-depth only; 0 codas/pitch)
+        ("grp_12_med03", "no", "yes", "no", "no", "no", "no", "no", "no", "no"),
+        # grp_13: Gulf of Mexico SWSS 2002-2003 (S174G/S344L/S344J/S1020D + 5 overlapping S429C groups; spent in #351/#400/#996/#1362/#1420)
         ("grp_13_gom0203", "no", "yes", "no", "no", "no", "no", "no", "no", "no"),
-        # grp_14: North Atlantic R/V Delaware 2003 (S300C/S300D + 2 overlapping S429C groups; report PDFs; WHOAS depth handles gated; no public coda/pitch)
-        ("grp_14_del2003", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
-        # grp_15: Kaikoura 2013 pm13_061a/b (S-PAIR-RECORDS Guerra 2017 + 1 overlapping S429C group; foraging males; click-at-depth only)
-        ("grp_15_nz2013", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
-        # grp_16: Alaska SEASWAP 2007 (S1230A; dissertation PDF plots only; depredating males; no public tag files/codas)
+        # grp_14: North Atlantic R/V Delaware 2003 (S300C/S300D + 2 overlapping S429C groups 197a/b & 206a/c; spent in #1420/#1552/#1585)
+        ("grp_14_del2003", "no", "yes", "no", "no", "no", "no", "no", "no", "no"),
+        # grp_15: Kaikoura 2013 pm13_061a/b (S-PAIR-RECORDS Guerra 2017 + 1 overlapping S429C group; spent in #1420; foraging males; click-at-depth only)
+        ("grp_15_nz2013", "no", "yes", "no", "no", "no", "no", "no", "no", "no"),
+        # grp_16: Alaska SEASWAP 2007 (S1230A; availability audit only in #1230, 0 encounters scored; dissertation PDF plots only; no public tag files/codas)
         ("grp_16_ak2007", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
-        # grp_17: Nemuro Strait 2013-2014 (S1230J; 3 single tags on separate dates; 0 overlapping pairs)
+        # grp_17: Nemuro Strait 2013-2014 (S1230J; availability audit only in #1230, 0 encounters scored; 3 single tags on separate dates; 0 overlapping pairs)
         ("grp_17_jp1314", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
-        # grp_18: Virginia VACAPES 2025 (S300E; report PDF only; no public tag files, missing depth calibration)
+        # grp_18: Virginia VACAPES 2025 (S300E; candidate note only in #300, 0 encounters scored; report PDF only; no public tag files, missing depth calibration)
         ("grp_18_va2025", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
-        # grp_19: Video & passive/towed arrays (Mauritius S147M/S130/S-MAU-APP, Bahamas S185B, ADEON SAON, Avatars S987A: no listener depth/pitch tag)
-        ("grp_19_vidarr", "yes", "yes", "unknown", "unknown", "unknown", "no", "no", "no", "no"),
+        # grp_19: Video & passive/towed arrays (Mauritius S147M/S130/S-MAU-APP, Bahamas S185B, ADEON SAON, Avatars S987A; spent in #130/#137/#185/#195/#678/#987/#1060/#1254/#1255/#1256/#1570)
+        ("grp_19_vidarr", "no", "yes", "unknown", "unknown", "unknown", "no", "no", "no", "no"),
     ]
     return [dict(zip(INVENTORY_FIELDS, row)) for row in rows]
 
