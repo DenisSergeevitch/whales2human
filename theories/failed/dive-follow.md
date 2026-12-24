@@ -41,6 +41,8 @@ With the events moved the counts are again what chance gives: 12 pairs against 1
 
 **Two corrections on 2026-12-22.** The first version said that a habit of 20% was excluded, from 40 runs. After review by @DenisSergeevitch it said 25%, from 1,000 runs. Both had planted followers who are noticed at once. [All limits](../../experiments/dive-starts/late-limits.txt), [the delays](../../experiments/dive-starts/onsets.csv).
 
+**Since then:** [a second try](dive-in-step.md) with ten times the pairs excludes a habit of 15 whales in 100 to leave the surface with another. 10 in 100 lies at the limit, 5 is open. It also turned out that a recorder of the plan and one of the test stood at Blake Escarpment together from 28 October to 12 November 2019, which our plan did not say. Without the second one's starts and ends of those days nothing changes here: 11 pairs of starts within two minutes, 11.2 by chance, instead of 14 and 14.0.
+
 ## All recordings together
 
 Not a separate test. It adds the season used to write the rules and the weeks we had set aside for exploration.
