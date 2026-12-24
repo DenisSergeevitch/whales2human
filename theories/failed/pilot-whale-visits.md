@@ -98,7 +98,7 @@ Made-up visits with a planted silence, 300 sets a row. The first three rows are 
 | 25% of visits: all silent, but only for the first hour | 10% | 46% | 53% |
 | 25% of visits: a random half of the pieces silent for two hours | 12% | 56% | 43% |
 
-The last two rows give about the loss we saw. So a milder or shorter reaction after one visit in four fits our result as well as no reaction does.
+The last two rows give about the loss we saw. So a milder or shorter reaction after one visit in four is not ruled out.
 
 ## What it does not show
 
