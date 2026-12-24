@@ -27,6 +27,7 @@ def inputs(directory):
 
 def links(points, delays):
     times, values = [], []
+    checked = 0
     with gzip.open(delays, "rt") as stream:
         for line in stream:
             row = line.split(",")
@@ -34,6 +35,11 @@ def links(points, delays):
                 h, m, s = row[1][11:].split(":")
                 times.append((int(h) - 15) * 3600 + int(m) * 60 + float(s))
                 values.append(tuple(map(float, row[3:9])))
+                if 0 <= times[-1] < 7200 and row[-1].strip() == "True":
+                    a, b, c, *rest = values[-1]
+                    assert rest == [b - a, c - a, c - b]
+                    checked += 1
+    print("closed delay rows", checked)
     assert times == sorted(times)
     joined = []
     for line in points.read_text().splitlines():
