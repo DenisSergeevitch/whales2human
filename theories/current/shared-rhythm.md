@@ -143,6 +143,8 @@ This cannot tell us whether a whale will answer. Compare the two clocks on fresh
 
 Do they return on the same type? In [a follow-up](https://github.com/DenisSergeevitch/whales2human/pull/1753) by @ERuban, the voices began on different types in 69 of 83 scored cases and met on the next type eight times. A recent opening like the other role’s current one flagged two meetings, gave 17 false alarms and missed six meetings. [Giving that cue extra weight](../failed/remembered-openings.md) hurt the forecast. After scoring, [re-pairing the recorded transitions](../../experiments/reunion/README.md#how-much-can-a-pairing-change-the-total) showed that keeping the excerpt, role order by opening speed and both initial types forces at least eight matches. This constrains the count, not which calls match. Seek new, localized pairs with several plausible destinations before testing the specific pairings.
 
+What if we keep the whole sequence in order? In [this follow-up](https://github.com/DenisSergeevitch/whales2human/pull/2093) by @ERuban, all 86 eligible later steps survived every maximum alignment but only one had two large pace changes in the same direction. [Splitting an excerpt](../failed/whole-turns.md#why-the-sign-moved) changed the two most frequent roles and the sign of the weak score. Fix the tracks independently of section boundaries before interpreting agreement.
+
 ## Can one return settle several forecasts?
 
 Yes. In [#255](https://github.com/DenisSergeevitch/whales2human/pull/255)
