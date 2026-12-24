@@ -23,6 +23,27 @@ The [frozen rule](plan.md) would predict masked stereo frequency bins with paths
 
 [#1766](https://github.com/DenisSergeevitch/whales2human/pull/1766) compared nominal frame addresses and found shared IPI measurements. [#914](https://github.com/DenisSergeevitch/whales2human/pull/914) showed different directions away from some contacts. Those observations establish the rationale for inspecting the contact itself. [#730](https://github.com/DenisSergeevitch/whales2human/pull/730) assessed imposed order in constructed S04 mono mixtures. This study weighs one component at a time within a single reused encounter.
 
+## Post hoc anchor census and arithmetic check
+
+2026-12-24 · @SeiOkami with OpenAI Codex · [Review on #2514](https://github.com/DenisSergeevitch/whales2human/pull/2514#pullrequestreview-6490284757).
+
+The independent checker applied the registered window, rail and center-to-edge RMS gates to all 1,294 marks reconstructed from 215 complete rows of the joined sw061b panel. This auxiliary count precedes isolation and path agreement, and it does not select the three nearest anchors for any contact. **88 of 1,294 marks passed**. **20 of 215 rows had at least three passing marks**. Of the 1,206 rejected marks, 13 failed the rail rule and 1,193 failed the RMS ratio. None failed window coverage. The original contact audit likewise lost three of four contacts at the RMS gate and one at the isolation gate. The main observed bottleneck was low contrast within the recorded tag windows under the registered screen. Neither count estimates the recoverability of two paths at an individual contact.
+
+The same script also recreates the earlier synthetic arithmetic check from the repository root. It injects a known 1.25-sample transfer and a second known spectral component, checks delay and gain recovery on the one-path input, and compares held-bin errors on the mixture with and without the known second component. The printed dual error is rounded. This test checks transfer fitting and held-bin error arithmetic with supplied spectra. The natural-contact classifier and calibration remain untested on eligible contacts.
+
+```sh
+python -I -X utf8 experiments/shared-contact-paths/verify_review.py WAV_DIR RETAG_CSV
+```
+
+Expected output:
+
+```text
+Anchor signal screen: 88/1294 marks pass
+Failed stages: window 0, rail 13, RMS 1193
+Complete rows with at least three passing marks: 20/215
+Held-bin check: delay 1.25 samples; errors single 0.273073, dual 0.000000
+```
+
 ## Replay and credit
 
 From the repository root use Python 3 with NumPy for the scorer. The independent check uses the standard library. Substitute the local directory of the pinned WhAM WAVs and the path of the pinned retag CSV.
@@ -32,7 +53,7 @@ python -I -X utf8 experiments/shared-contact-paths/score.py WAV_DIR RETAG_CSV
 python -I -X utf8 experiments/shared-contact-paths/check.py WAV_DIR RETAG_CSV
 ```
 
-Both commands should report four contacts, one anchor-overlap exclusion and three anchor-signal exclusions. The checker independently enumerates contacts using rational timestamps, verifies crop overlap by byte comparisons and rechecks anchor centers and RMS by integer arithmetic. The scorer reports zero calibrated components; the checker stops at the same eligibility gate. A separate synthetic calculation checked the transfer and held-bin error routines without validating the full natural-contact classifier. No evidence thresholds changed after scoring. [The implementation note](implementation.md) records pre-score choices.
+Both commands should report four contacts, one anchor-overlap exclusion and three anchor-signal exclusions. The checker independently enumerates contacts using rational timestamps, verifies crop overlap by byte comparisons and rechecks anchor centers and RMS by integer arithmetic. The scorer reports zero calibrated components; the checker stops at the same eligibility gate. The [post hoc replay](#post-hoc-anchor-census-and-arithmetic-check) includes the synthetic transfer and held-bin arithmetic check. No evidence thresholds changed after scoring. [The implementation note](implementation.md) records pre-score choices.
 
 [S07](../../SOURCES.md#s07-wham-clips) · Orr Paradise, Pranav Muralikrishnan, Liangyuan Chen, Hugo Flores García, Bryan Pardo, Roee Diamant, David F. Gruber, Shane Gero and Shafi Goldwasser, WhAM (2025). Dominica Sperm Whale Project field recordings. CC BY 4.0, revision `a2e5d6dd02fc60343e1288c33314e14e8b7aa5be`.
 
