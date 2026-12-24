@@ -25,6 +25,15 @@
 | **P3. Other calls wear it away** | +.005 [.000, .011], 7/13, p .09 | fitted gain .002, below the rotated mean of .005, p .98 | **Not shown** |
 | P4. Other calls pull it | +.009 [.003, .016], 10/13, p .017 | fitted gain .007, rotated 95th percentile .011, p .31 | Not shown |
 
+**Without the best date, and in halves.** The plan promised both and the page left them out until 24 December. No outcome changes.
+
+| Held-out gain | Without the best date | Seven development dates | Six later dates |
+| --- | ---: | ---: | ---: |
+| P1 | +.111 | +.126, 6/7 | +.121, 6/6 |
+| P2 | +.078 | +.075, 6/7 | +.122, 5/6 |
+| P3 | +.004 | +.003, 4/7 | +.008, 3/6 |
+| P4 | +.007 | +.013, 6/7 | +.005, 4/6 |
+
 **Rotation** moves the other voices' calls in time inside a recording. It keeps who was there and what they said, and breaks only the timing. P4 shows why it is needed. Its held-out gain looks real across dates, yet moved calls do about as well.
 
 Two other definitions of kind, click count only and a finer limit for a long gap, also gave no support for P3 or P4.

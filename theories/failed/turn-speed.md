@@ -61,3 +61,5 @@ unrelated rhythms, so it leaves no trace in the ratio.
 **To test turn-taking,** compare each whale with its own rhythm and score overlaps separately from codas that start after the other has ended.
 
 Data: [S01](../../SOURCES.md#s01-dominica-dialogues), Sharma, Gero and colleagues with the Dominica Sperm Whale Project. No rows included.
+
+**Personal-clock follow-up.** At the next marked onset, the preceding coda’s end-relative profile tied the personal-clock model on 83 contested starts. Two dates met the planned support rule, with five required. [Report](../../experiments/turn-clock-race/README.md) · [#2379](https://github.com/DenisSergeevitch/whales2human/pull/2379) · @SeiOkami.

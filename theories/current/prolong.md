@@ -160,6 +160,8 @@ over ≥ 10 wearer rows on the tag; same voice if within 2δ, δ = 0.05 ms here)
 **115 of 259** scorable first entries (44%) have the wearer's own pulse interval. They may be
 echoes, double annotations or a whale of similar size. Timing does not tell which.
 
+**Later, 2026-12-24.** [T-2524](second-voice.md) ([#2524](https://github.com/DenisSergeevitch/whales2human/pull/2524)) looked at the direction of the sound in two stereo hours of 2 March 2015, after its own planned test was undecided. Of 28 overlapping pairs in which the other voice has the wearer's interval, 24 come from two directions. There most of them are another whale. The 115 entries were not checked one by one.
+
 **Early and late entries fitted separately** (post hoc split at 0.5 s after c_1; cue
 replaced by two indicators; same model, jackknife and rotations):
 
