@@ -37,7 +37,7 @@ In review @DenisSergeevitch pointed out that this skips the weak link, the whale
 
 @lwroo noticed that our planted pause removes every click of B. If B really stops, a click from a third whale at the same bearing can stay and break the gap. We counted this with `--strays`.
 
-- A gap that would be a pause but for one click without a surface echo follows A's pause 199 times, and 192 times with the records slid. Real pauses: 418 and 433. So such clicks hide about a third of the gaps, equally with and without a pause of A. **They do not hide a reaction in these data.** With both kinds counted the ratio is 0.99.
+- A gap that would be a pause but for one click without a surface echo follows A's pause 199 times, and 192 times with the records slid. Real pauses: 418 and 433. So such clicks may hide about a third of the gaps. **Whether they hide a reaction stays open.** @lwroo took out each such click and found that in most cases, 127 of 208, a pause already counted only moves, so the two kinds must not be added up ([recount](https://github.com/DenisSergeevitch/whales2human/pull/1255#issuecomment-7966873626)).
 - They do lower the sensitivity. Of all clicks, 23% have no surface echo. If every one of them came from another whale, copying 5% of A's pauses would give 1.08 (0.98 to 1.14) and be missed. Copying 10% would give 1.20 (1.09 to 1.27) and be found.
 
 ## Each deployment alone
