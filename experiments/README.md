@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-2695 quiet listener coda restart](quiet-listener-restart/plan.md) · Plan only; new identity-linked sound/movement records are not yet available. The exact endpoint requires its own power simulation before held-out scoring.
+
 [Replay the four-second phase forecast](../theories/current/phase-history.md#replay) on 18 SADEON files.
 
 [Faster calling and the next 20 seconds](../theories/failed/eight-onsets.md#replay) · [Plan](eight-onsets/plan.md) and [checks](eight-onsets/notes.md).
