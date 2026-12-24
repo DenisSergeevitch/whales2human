@@ -1,7 +1,7 @@
 """Independent reconstruction from source, without importing score.py."""
+import argparse
 import csv
 import math
-import sys
 from bisect import bisect_left, bisect_right
 from collections import Counter
 from decimal import Decimal
@@ -21,7 +21,7 @@ STOP = {'119a': 33440, '119b': 31590, '061b': 26800, '078a': 35570, '090b': 3245
 NS = 10**9
 
 
-def read(d):
+def read(d, march_cs):
     records = {('sw' + ('14' if k.startswith('119') else '15') + '_' + k): {}
                for k in OFFSETS}
     with (d/'clall.txt').open() as stream:
@@ -30,7 +30,11 @@ def read(d):
             _, stamp, tag, _ = row.split()
             tag = tag.strip('"')
             if tag in records:
-                key = round(Decimal(stamp)*NS) + OFFSETS[tag[-4:]]*10**7
+                local = Decimal(stamp)
+                lag = OFFSETS[tag[-4:]]
+                if tag.endswith('078c') and local >= Decimal('16346.25'):
+                    lag += march_cs
+                key = round(local*NS) + lag*10**7
                 records[tag].setdefault(key, line)
     return {tag[-4:]: marks for tag, marks in records.items()}
 
@@ -58,22 +62,34 @@ def turn(a, b):
     return math.remainder(a-b, 360)
 
 
-def rebuild(d, a, b, marks):
+def rebuild(d, a, b, marks, holes, early):
     x, y = sorted(marks[a]), sorted(marks[b])
     veto = shared(x, y)
     year = '14' if a[:3] == '119' else '15'
     data = {k: loadmat(d/'S06'/f'sw{year}_{k}prh10.mat', squeeze_me=True,
                        variable_names=['p','head','pitch']) for k in [a, b]}
 
+    def local(k, t):
+        cs = 100*t-OFFSETS[k]
+        if k in holes and cs >= holes[k][0]:
+            cs -= holes[k][1]
+        return cs
+
+    def covered(k, t):
+        if k not in holes:
+            return True
+        split, _ = holes[k]
+        return 100*t-OFFSETS[k] < split or local(k, t-15)//10 - 9 >= (split+9)//10
+
     def state(k, t):
-        j = (100*t-OFFSETS[k])//10
+        j = local(k, t)//10
         assert 9 <= j < len(data[k]['p'])
         z, h, p = (data[k][field][j-9:j+1] for field in ['p', 'head', 'pitch'])
         return (math.fsum(z)/10, math.degrees(math.atan2(math.fsum(map(math.sin, h)),
                                                         math.fsum(map(math.cos, h)))),
                 math.degrees(math.fsum(p)/10))
 
-    if a < b:
+    if a < b and not holes:
         # Same time on both tags. Check distinct dives independently of clicks.
         start = (OFFSETS[b]+99)//100 + 1
         end = min((OFFSETS[k]+min(len(data[k]['p']), 10*STOP.get(k, 99999))*10)//100
@@ -83,9 +99,14 @@ def rebuild(d, a, b, marks):
         print(a, b, 'aligned depth gaps >100 m', (abs(depth[1]-depth[0]) > 100).sum(),
               'of', len(times))
 
-    for t in range(0, min((OFFSETS[k]+min(len(data[k]['p']), 10*STOP.get(k, 99999))*10+99)//100
-                          for k in [a,b]), 10):
-        if t in veto:
+    def stop(k):
+        n = min(len(data[k]['p']), 10*STOP.get(k, 99999))
+        return OFFSETS[k] + n*10 + holes.get(k, (0, 0))[1]
+
+    for t in range(0, (min(stop(a), stop(b))+99)//100, 10):
+        if early and '078c' in (a, b) and (t+10)*100 >= 246684+1634625:
+            break
+        if t in veto or not (covered(a, t-5) and covered(b, t) and covered(b, t+10)):
             continue
         history = [block(seq, (t-lag)*NS) for seq in (x, y) for lag in (15, 5)]
         if not all(history):
@@ -126,10 +147,14 @@ def fit(x, target, day, train, test):
     return expit(design[test] @ result.x)
 
 
-def main(d, files):
-    marks = read(d)
+def main(d, files, clock):
+    march_cs = {'9': 900, 'both': 1123, '17': 1700}.get(clock, 0)
+    holes = {'091a': (643240, 1123)} if clock else {}
+    if march_cs:
+        holes['078c'] = (1634625, march_cs)
+    marks = read(d, march_cs)
     rows = [r for a in OFFSETS for b in OFFSETS if a != b and a[:3] == b[:3]
-            for r in rebuild(d, a, b, marks)]
+            for r in rebuild(d, a, b, marks, holes, clock == 'early')]
     keys, features, flags, change = zip(*rows)
     recorded = {}
     for path in files:
@@ -163,4 +188,9 @@ def main(d, files):
 
 
 if __name__ == '__main__':
-    main(Path(sys.argv[1]), sys.argv[2:])
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('root', type=Path)
+    parser.add_argument('files', nargs='+')
+    parser.add_argument('--clock', choices=('april', 'early', '9', 'both', '17'))
+    args = parser.parse_args()
+    main(args.root, args.files, args.clock)
