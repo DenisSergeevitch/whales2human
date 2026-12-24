@@ -1,6 +1,6 @@
 # T02 · A drop in predictability across openings did not improve the next-role forecast
 
-> Part of [T-1832](../../theories/failed/type-change-turn.md) · [#1832](https://github.com/DenisSergeevitch/whales2human/pull/1832). A second way of measuring the same idea, with tempo bins in place of type labels and the fourth click in place of the last. The owner ran it with another agent the same day. Its plan was written before its score according to its notes, but was not committed first, so read it as a sensitivity check.
+> Part of [T-1832](../../theories/failed/type-change-turn.md) · [#1832](https://github.com/DenisSergeevitch/whales2human/pull/1832). A second way of measuring the same idea, with tempo bins in place of type labels and the fourth click in place of the last. The owner ran it with another agent the same day. Its plan was written before its score according to its notes, but was not committed first, so read it as a sensitivity check. It shares the owner, the dates and the table with the main test, so it is a second way of measuring and not corroboration ([#2502](https://github.com/DenisSergeevitch/whales2human/pull/2502)).
 
 23 December 2026 · @danissimov with OpenAI Codex · Exploratory
 [Plan](plan.md) · [Shared rhythm](https://github.com/DenisSergeevitch/whales2human/blob/747c6fda05e9fd034a701fa10942273c5bd84e1b/theories/current/shared-rhythm.md) · [Replay](#replay)
