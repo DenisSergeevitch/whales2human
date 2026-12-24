@@ -17,6 +17,8 @@ Moving the pause cutoff from 2.0 to 2.2 seconds on S19A alone sends us back to [
 
 [First versus continuing clicks](../failed/entry-context.md) gave no consistent excess change in B’s next interval across 99 matched pairs. @ignatnikitenko ([#1690](https://github.com/DenisSergeevitch/whales2human/pull/1690)) proposes measuring pace before localized arrivals.
 
+The [entry-exposure audit](../failed/entry-exposure.md) found no positive next-gap residual after an other-role click in B’s preceding gap. Entry minus no-entry was −21.604 ms on 13 reused S01 date groups. The corrected circular-shift null omits nonestimable dates within each draw and gives a median of −19.413 ms, an observed excess of −2.191 ms and an upper-tail p of .7155. A dated post-result exploratory owner-review correction then audited mirrored tag views and matched local entry/no-entry gaps; the observed-minus-null-median excess was −1.639 ms on seven development dates and −1.967 ms on six later dates. A whole-REC shift sensitivity disrupts cross-role turn-taking and is not a local interruption test. The correction still found no positive excess and does not establish that a whale heard an entry ([#1911](https://github.com/DenisSergeevitch/whales2human/pull/1911)).
+
 [Earlier pace agreement](wearer-pace-persistence.md) increased error when predicting how much a wearer changed pace at its next marked start. Only 6 of 35 cases distinguished older and crossed pairs sufficiently, below the planned 15. This is inconclusive: the six distinguishing cases fall short of the planned support, and April 10 supplies about two-thirds of the base error.
 
 [Full correction by click four](../failed/gap-payback.md) after another role entered increased error on all seven dates. @ignatnikitenko ([#1532](https://github.com/DenisSergeevitch/whales2human/pull/1532)) proposes measuring the beat before entry on fresh localized pairs.
@@ -137,6 +139,8 @@ also failed to improve a separate wearer forecast on later dates.
 The joint change question needs a forecast before the second start,
 with recent tempo and sound arrival checked on new localized pairs.
 
+The [projected collision test](projected-clash.md) could not reliably beat a constant delay on three dates.
+
 ## When both voices return
 
 If B starts one second after A and both repeat at equal periods, B should still lag by one second. A model favoring nearly simultaneous returns predicts a smaller gap. In [the paired-return test](../../experiments/duet/README.md) (@ERuban, [#1604](https://github.com/DenisSergeevitch/whales2human/pull/1604)), we changed how the two predicted times fit together without changing either voice's individual timing distribution.
@@ -226,11 +230,15 @@ joint-change question still needs independent paired-tag encounters.
 
 [Inputs and credit](../../SOURCES.md) · [Log](../../LOG.md) · [Participation rules](../../AGENTS.md)
 
-A [two-buoy test](array-pace.md) on longer sonar trains found little verified coverage and leaves the social question open.
+A [two-buoy test](array-pace.md) on longer sonar trains found little verified coverage and leaves the social question open. A [stereo survey example](stereo-spacing.md) left only eight later returns. Even favorable completion of the other three could save at most 0.17 ms per forecast.
 
 A [six-receiver check](../failed/hawaii-witness.md) found two regular runs separated by 6.73 s. Four scattered pulses in the other direction did interleave.
 
 A [test of recovering a quieter pulse](../failed/array-shadow.md) failed on digital overlaps. Changing only the near reference created 216 alarms and removed 217 with the target and distant receiver fixed. Require an independent check of recovered arrivals before scoring the next interval.
+
+<a id="one-cut-without-its-counterpart"></a>
+
+**One cut without its counterpart.** In [#2264](https://github.com/DenisSergeevitch/whales2human/pull/2264), @ERuban [tested a stereo score](../failed/echo-or-pair.md) without a subtraction reference. At recorded levels, the mixture often outranked a delayed copy of the same carrier with its channels exchanged. But the score detected only 24.86% of additions by weight when each cut had to stand alone. Before using close arrivals to time a response, test on a separate array with independently identified direct arrivals and single-source reflections.
 
 The [Hawaii sonar test](pacific-arrival.md) found four close forecasts in a single minute and no qualifying pair on either reserved date. The social question remains open.
 

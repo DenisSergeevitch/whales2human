@@ -18,4 +18,10 @@ python3 -I $E/scan_or_gaze.py clall.txt S06 S06_NEW         # one way or to and 
 python3 -I $E/figure.py clall.txt S06 S06_NEW step.png
 ```
 
-Expect −0.45 in the first plan (p .002), −0.94 sideways, and −0.57 on the three tags of the second plan (p .0033).
+**Which clicks for `sw16_134a`.** In `clall.txt` this name is a male off Norway. The whale of Dominica is `sw16_134ad`. Since 2026-12-23 the results are made from a list with the right one:
+
+```sh
+grep -v '"sw16_134a"' clall.txt | sed 's/"sw16_134ad"/"sw16_134a"/' > clall_dominica.txt
+```
+
+With `clall_dominica.txt` in place of `clall.txt` expect −0.51 in the first plan (p .002), −0.99 sideways (with the old list −0.45 and −0.94), and −0.57 on the three tags of the second plan (p .0033).

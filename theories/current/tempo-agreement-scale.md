@@ -33,3 +33,12 @@
 - **Shared underlying Dominica deployments:** `S01` and `S19A` overlap heavily on 2014–2016 Dominica recordings, so `S19A` is a cross-check of table/bout/duplicate handling, not an independent ocean.
 - **Retrospective caller labels:** As in [T-1560](agreement-scale.md), one whale split across two `Whale` labels would create `< 5 s` tempo closeness without interaction between two animals.
 - **Next decisive test:** Repeat the `< 5 s` vs `> 15 s` tempo test (plus a directional test controlling for each caller's own previous tempo, as in [T-34](../failed/rubato-following.md)) on **independently localized callers** (e.g. stereo or multi-tag deployments where caller identity is separated acoustically) on untouched encounters.
+
+## Which marks were in before the next start?
+
+[T-2263](../failed/tempo-before-onset.md) reproduced both S01 contrasts.
+After screening tag copies, 802 of 2,924 near pairs had an unfinished
+earlier call. The contribution from completed calls with a same-role
+comparison was +.024255 of +.052283. In a separate first-gap forecast
+on the same dates, a quarter step toward the other role's latest
+opening lost to repeating the returning role's previous gap on all 13.
