@@ -36,6 +36,10 @@ Done after the score, when @DenisSergeevitch had found it (`cutoff.py`):
 
 With 8 minutes a short trip to the surface may be taken for a pause, and two hunts run together as one long one. So the shorter limits may be the better ones. We saw them after the vote, so they are a lead. **Whether a sperm whale plans ahead is open.**
 
+### Without the sonar tags
+
+Added on 2026-12-23 in [#1953](https://github.com/DenisSergeevitch/whales2human/pull/1953). The table holds [32 tags whose whales were exposed to sonar](../../experiments/unlisted-tags/README.md), 24 of them in this test. The authors drop them, and we did not know it. On the 63 other tags the frozen slope is **+0.11 (−0.19 to +0.53), p = .16**, and with 4 to 6 minutes +0.10 to +0.11 (p from .13 to .14). So the answer no longer hangs on the end of a hunt, short of 9 minutes (−0.04), and the lead at 4 to 6 minutes is gone as well. The interval now goes above 0.2, so by the plan "little planning" cannot be said either. **Undecided, with too few tags to tell.**
+
 ### The last hunt
 
 The rest is longer after a deeper hunt, +0.171 log units for each kilometer (+0.11 to +0.22 in the recount by @DenisSergeevitch). It may be payment, or only the way up, though the depth of the last click is taken out. **With the length of the last hunt, at a given depth, it does not grow:**
@@ -62,7 +66,7 @@ Hunts of one whale vary by about 48%, its rests by 18%.
 - Of the rests on these tags 75 were longer than 30 minutes and are left out.
 - A slope as large as the limit of the plan, 0.2, would have been found only in every second set.
 - The second program differs in its rules: ranks with the last hunt taken out, stays above 10 m between dives below 200 m. @siriusfreak gets other correlations with other rules (+.03 and +.15 for raw ranks), so the failure of the lead on depth is only partly checked.
-- Tags with a named sea lean one way (+0.40 Azores, +0.30 Gulf of Mexico, +0.15 Dominica) and those without a name the other (−0.38). None was planned, and we do not read the seas apart.
+- Tags with a named sea lean one way (+0.40 Azores, +0.30 Gulf of Mexico, +0.15 Dominica) and those without a name, which are the sonar tags, the other (−0.38). None was planned, and we do not read the seas apart.
 - The table served other questions here, none about rests. The depth records are of tags that are in the table too, so they are no new sample.
 
 ## What to preserve
