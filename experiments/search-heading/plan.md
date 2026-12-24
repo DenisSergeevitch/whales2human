@@ -148,3 +148,32 @@ Use both proposed sign repairs and omit that entire pair as a third
 check. Rebuild every affected angle, sample and fit with the original
 thresholds. Keep all original scores. These reuse all five dates.
 [Results](../../theories/failed/search-heading.md#does-the-compass-error-explain-the-loss).
+
+## 2026-12-24 · Post hoc clock check
+
+The [review](https://github.com/DenisSergeevitch/whales2human/pull/480#pullrequestreview-6487207889)
+already gave approximate scores. On the same March 19 and April 1
+pairs as [T-429](../../theories/failed/next-click.md#a-clock-that-is-11-seconds-off),
+check whether the April loss survives aligning movement to the clicks
+and whether the March clock changes the development decision. Keep
+the original scores and rule. No new encounters or choices on April 1.
+
+- Keep the grid and 091b click offset (+2011.47 s). From 6432.4 s on
+  091a (largest pressure step), leave clicks alone and subtract 11.23 s
+  for sensor reads after the hole. Test this change alone first.
+- On 078c both clocks skip. Use [T-429's split](../next_click.py)
+  at 16346.25 s local. First retain only forecasts with t+10 before
+  the split on the common clock (+2466.84 s). Separately assume 9,
+  11.23 (review example) or 17 s missing. Add that duration to later
+  078c clicks and subtract it for later sensor reads relative to the
+  original offset. These guesses span the reported range.
+- In either gap abstain until a full sensor state (15 s history plus
+  the trailing ten samples) fits after the gap. Rebuild the shared-run
+  veto, both directions and both fits. Compare April alone and both
+  changes under all four 119b treatments. Check the changed rows and
+  the effect of dropping the largest development date. Use the original
+  equal-date Brier loss and retirement rule. Recount the corrected
+  forecasts independently from the pinned files.
+
+Run `python -I experiments/search-heading/clocks.py D`. The existing
+rotation and timing controls describe the original clocks.
