@@ -9,6 +9,7 @@ COLS = ("phase", "behaviour", "phase_b", "behaviour_b", "tag_position")
 NAMES = (PHASE, BEHAVIOUR, PHASE, BEHAVIOUR, POSITION)
 DATES = sorted({date(t) for t in TAGS})
 MET = encounters()
+FREE_RISE = .5          # m/s. Loose tags rise at 0.21 to 0.29, whales here swim up or down at 0.98 or more
 
 
 def expand(path):
@@ -22,7 +23,8 @@ def expand(path):
 
 def released(whole, tag):
     """Second at which the tag leaves the whale: back from the time it surely floats while gravity keeps the floating
-    posture (20 deg), then through the free rise. 30 s margin."""
+    posture (20 deg), then through the free rise. 30 s margin. A loose tag rises at 0.2 to 0.3 m/s. Where the second step
+    crossed a faster change of depth, the whale was still swimming with the tag, and that stretch is not taken off."""
     P, g = whole["p"], whole["A"]
     g = np.c_[tuple(np.convolve(g[:, i], np.ones(10) / 10, "same") for i in range(3))]
     g /= np.linalg.norm(g, axis=1)[:, None]
@@ -35,7 +37,10 @@ def released(whole, tag):
         return j
     j = back(int(TAGS[tag]["floating_by_s"]))
     if P[max(0, j - 20):j + 1].mean() > 3 or P[max(0, j - 120)] > 5:
-        j = back(max(0, j - 15))
+        top = max(0, j - 15)
+        j = back(top)
+        if abs(P[j] - P[top]) > FREE_RISE * (top - j):
+            j = top
     return max(0, j - 30)
 
 

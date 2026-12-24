@@ -3,7 +3,7 @@ P6b codas in descent < 150 m: 306 listed, 39 expected by time
 P6c codas in bottom: 0 listed, 562 expected by time
 codas in drift_rest, 10 tags: wearer 0 listed, 70 expected by time (tags with 5 or more), others 0
 deep dives 161, with fewer than 100 listed clicks 6
-P8 clicks and codas listed before attachment: 0. Codas after release (all, wearer): {'sw14_106a': (61, 27), 'sw16_133b': (6, 0)}
+P8 clicks and codas listed before attachment: 0. Codas after release (all, wearer): {'sw14_106a': (61, 27), 'sw16_133b': (4, 0)}
 
 median tag, chance = sound moved by 5 to 20 min, tags and dates on the predicted side, sign test over dates, then over encounters (codas: log2 of the rate ratio)
 P1 clicking in surface           tags 24 median    0.00 chance    0.35 side 24/24 dates 13/13 p 0.0002 PASS | encounters 10/10 p 0.0020
@@ -11,12 +11,12 @@ P2 clicking in drift_rest        tags 10 median    0.00 chance    0.00 side 6/10
 P2b rest minus same depth        tags 10 median    0.00 chance   -0.04 side 2/10 dates 2/6 p 0.6875 FAIL | encounters 2/6 p 0.6875
 P3a first run in descent         tags 25 median    1.00 chance    0.64 side 25/25 dates 14/14 p 0.0001 PASS | encounters 11/11 p 0.0010
 P3b depth of first run, m        tags 25 median  286.57 chance  275.91 limit NOT met
-P4a ascent minus bottom          tags 24 median   -0.63 chance   -0.11 side 24/24 dates 13/13 p 0.0002 PASS | encounters 10/10 p 0.0020
+P4a ascent minus bottom          tags 25 median   -0.64 chance   -0.11 side 25/25 dates 14/14 p 0.0001 PASS | encounters 11/11 p 0.0010
 P4b last click to ascent, s      tags 24 median  104.00 chance  475.02 side 24/24 dates 13/13 p 0.0002 PASS | encounters 10/10 p 0.0020
 P6a codas at surface             tags 20 median   -1.17 chance   -0.57 side 7/20 dates 3/13 p 0.0923 FAIL | encounters 3/10 p 0.3438
-P6b codas in descent < 150 m     tags 21 median    3.97 chance   -2.40 side 19/21 dates 13/14 p 0.0018 PASS | encounters 10/11 p 0.0117
+P6b codas in descent < 150 m     tags 21 median    4.00 chance   -2.40 side 19/21 dates 13/14 p 0.0018 PASS | encounters 10/11 p 0.0117
 P6c codas in bottom              tags 21 median   -4.49 chance   -0.86 side 21/21 dates 14/14 p 0.0001 PASS | encounters 11/11 p 0.0010
--- clicking in ascent            tags 24 median    0.22 chance    0.49
+-- clicking in ascent            tags 25 median    0.21 chance    0.49
 -- clicking in bottom            tags 25 median    0.87 chance    0.64
 -- clicking in descent           tags 25 median    0.59 chance    0.47
 -- clicking in level_at_surface  tags 24 median    0.00 chance    0.36
