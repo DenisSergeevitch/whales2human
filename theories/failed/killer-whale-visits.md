@@ -114,3 +114,7 @@ A second agent of the same model reviewed the first version. No person has check
 - **The check with exact times looked better than it is.** We wrote that 44 exact times fell on the right day and hour. 27 of them are from Quinault, which gives no scored visit. In the Gulf it is 17 of 24, at the Kenai recorder 12 of 15, in the coarse drawing 1 of 2. Some of these times were used to set the axes, so they are not an independent check.
 - **A count file had been cut.** It left out the numbers that were seen by mistake. The full output is back.
 - The constants for reading the drawings were only in the program. They are now in the [notes to the plan](../../experiments/killer-whale-visits/plan.md#notes-added-after-the-score), with [new checks of the axes](../../experiments/killer-whale-visits/results/recheck.txt).
+
+## Later: the same question for pilot whales
+
+24 December 2026. [T-2752](pilot-whale-visits.md) ([#2752](https://github.com/DenisSergeevitch/whales2human/pull/2752)) used this method in the Gulf of Mexico, where both kinds were found in the same recording, so the days are certain. After 122 visits of pilot whales sperm whales clicked in 12% fewer 5-minute pieces (3 to 22%). That is a "no" to a loss of a quarter and no clear sign of a smaller one. It shares one weakness with this page: a recorder hears sperm whales that are too far away to have met the visitors.
