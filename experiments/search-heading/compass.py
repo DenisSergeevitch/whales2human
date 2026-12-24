@@ -1,6 +1,7 @@
 """T-480. Rebuild the sample and both fits after the published 119b sign check."""
 import runpy
 import sys
+from copy import copy
 from pathlib import Path
 
 from scipy.io import loadmat
@@ -11,13 +12,15 @@ score = runpy.run_path(str(HERE / 'score.py'))
 repair = runpy.run_path(str(HERE.parent / 'compass-repair' / 'repair.py'))['repair']
 
 
-def main(root):
+def collect(root):
+    """Keep the published tag records available for the clock replay."""
     pairs = score['PAIRS']
     clicks = score['clicks'](root, pairs)
-    samples = {}
+    samples, records = {}, {}
     for year, day, names, lag in pairs:
         tags = [score['Tag'](root, year, day+k, clicks[day+k], shift)
                 for k, shift in zip(names, [0, lag*10**7])]
+        records[day] = tags
         samples[day] = score['sample'](tags)
         if day == '119':
             first, second = tags
@@ -29,9 +32,14 @@ def main(root):
                 _, miss, angle = repair(data, axis)
                 print(axis, 'frame residual and original angle error (rad)', miss, angle)
                 # Keep the same release buffer. Both signs give the same pitch.
-                second.head = data['head'].ravel()[:len(second.z)]
-                samples[axis] = score['sample']([first, second])
+                repaired = copy(second)
+                repaired.head = data['head'].ravel()[:len(second.z)]
+                samples[axis] = score['sample']([first, repaired])
+    return samples, records
 
+
+def main(root):
+    samples, _ = collect(root)
     original = {(r.a, r.b, r.t): r.change > 0 for r in samples['119']}
     march = [r for day in ('061', '078', '090') for r in samples[day]]
     for key in ('119', 'mag', 'acc', 'omit'):
