@@ -71,4 +71,4 @@ A [second frozen test](../experiments/daylight/depth-plan.md) at the two other p
 
 **What would refute it:** two more years at the entrance of the Gulf without a difference, or tagged whales that keep their pace through day and night.
 
-[Commands](../experiments/README.md#click-pace-by-day) · [Sources](../SOURCES.md#s-aeonp-aeon-pairs-of-whales)
+[Commands](../experiments/README.md#click-pace-by-day) · [Sources](../SOURCES.md#s-aeon-aeon-recordings)
