@@ -1,6 +1,7 @@
 """Check return labels against a spare channel pair. See bombyx-witness-plan.md."""
 from collections import Counter, defaultdict
 from hashlib import sha256
+from itertools import combinations
 from pathlib import Path
 from statistics import median
 import sys
@@ -72,13 +73,81 @@ def eligible(events, counts):
         else:
             tracks.append([e])
     for t in tracks:
-        if len(t) < 4 or 6*FS-t[-1][0] > 13*FS//10:
+        if regular(t[-4:], counts):
+            yield t[-4:]
+
+
+def regular(t, counts=None):
+    if len(t) < 4:
+        return False
+    if counts is not None:
+        counts['four'] += 1
+    if 6*FS-t[-1][0] > 13*FS//10:
+        return False
+    if counts is not None:
+        counts['recent'] += 1
+    gaps = [y[0]-x[0] for x, y in zip(t, t[1:])]
+    if not all(35*FS//100 <= g <= 13*FS//10 for g in gaps):
+        return False
+    if counts is not None:
+        counts['range'] += 1
+    m = median(gaps)
+    return all(5*abs(g-m) <= m for g in gaps)
+
+
+def separated(a, b):
+    return (distance(a[-1], b[-1]) >= 40 and
+            min(a[-1][0], b[-1][0])-max(a[0][0], b[0][0]) >= FS//2)
+
+
+def possible_copy(a, b):
+    delays = sorted(y[0]-x[0] for x in a for y in b)
+    return any(v-u <= 8*FS//1000 for u, v in zip(delays, delays[2:]))
+
+
+def all_fours(events):
+    links = {e: [p for p in events if 35*FS//100 <= e[0]-p[0] <= 13*FS//10
+                 and distance(p, e) <= 12] for e in events}
+    for d in events:
+        if 6*FS-d[0] > 13*FS//10:
             continue
-        last = t[-4:]
-        gaps = [y[0]-x[0] for x, y in zip(last, last[1:])]
-        m = median(gaps)
-        if all(35*FS//100 <= g <= 13*FS//10 and 5*abs(g-m) <= m for g in gaps):
-            yield last
+        for c in links[d]:
+            for b in links[c]:
+                for a in links[b]:
+                    if regular((a, b, c, d)):
+                        yield (a, b, c, d)
+
+
+def support(events, detail=False):
+    tracks = list(all_fours(events))
+    if not tracks:
+        return False, False, False
+    ends = {t[-1] for t in tracks}
+    span = [max(v)-min(v) for v in zip(*(e[1] for e in ends))]
+    if detail:
+        print('fours', len(tracks), 'ends', len(ends), 'spans', span)
+    # Even the widest pair of endpoints must pass the same separation test.
+    if max(span) < 40:
+        return True, False, False
+    pair = False
+    for a, b in combinations(tracks, 2):
+        if not separated(a, b) or not set(a).isdisjoint(b) or possible_copy(a, b):
+            continue
+        pair = True
+        u, v = stable(a), stable(b)
+        if u is not None and v is not None and abs(u-v) >= 32:
+            return True, True, True
+    return True, pair, False
+
+
+def skipped(events, counts):
+    past = [e for e in events if e[0] < 6*FS]
+    keys = ('any_four', 'possible_pair', 'spare_pair')
+    counts.update(dict(zip(keys, map(int, support(past, detail=True)))))
+    for shift in range(1, len(past)):
+        decoy = [(e[0], *past[j-shift][1:]) for j, e in enumerate(past)]
+        for key, ok in zip(keys, support(decoy)):
+            counts['shift_'+key] += ok/(len(past)-1)
 
 
 def stable(t):
@@ -129,11 +198,10 @@ def check(events, counts, label):
     if distance(a[-1], b[-1]) < 40:
         return
     counts['apart'] += 1
-    if a[-1][0]-max(a[0][0], b[0][0]) < FS//2:
+    if not separated(a, b):
         return
     counts['overlap'] += 1
-    delays = sorted(y[0]-x[0] for x in a for y in b)
-    copy = any(v-u <= 8*FS//1000 for u, v in zip(delays, delays[2:]))
+    copy = possible_copy(a, b)
     if copy:
         counts['copy'] += 1
     # Keep the no-veto reading separately.
@@ -168,7 +236,9 @@ def run(folder):
         blocks = np.frombuffer(data, '<i2').reshape(5, 8*FS, 5)
         for k, raw in enumerate(blocks):
             c = by_date[stem[:8]]
-            check(detect(raw, c), c, f'{stem}+{int(start)+8*k}')
+            events = detect(raw, c)
+            check(events, c, f'{stem}+{int(start)+8*k}')
+            skipped(events, c)
     total = Counter()
     for date, c in sorted(by_date.items()):
         print(date, dict(c))
