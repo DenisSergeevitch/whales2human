@@ -45515,6 +45515,21 @@ with S101B Data Sheet 1 and S299R Supplement_data.csv. Expect 67 late
 regular trains after zero pauses and higher Brier loss with A on 26
 and 70 resolved trials. No extra packages or manual joins.
 
+## Mauritius array projections
+
+[T02 · #2596](../theories/failed/mauritius-pull.md) · [Plan](mauritius-pull-plan.md) · [S2596J](../SOURCES.md#s2596j-mauritius-jason-audio) · [Pins](mauritius-pull.sha256). Tested with Python 3.12.10, NumPy 2.5.1 and SciPy 1.18.1. Set P to that interpreter and D to a new directory outside the repo with room for 2.1 GB. From the repo root in a POSIX shell run
+
+```sh
+tr -d '\r' < experiments/mauritius-pull.sha256 | while read -r digest path; do
+  curl --fail --location --proto '=https' --retry 2 --max-filesize 349962284 "https://cian.lis-lab.fr/pub/$path" -o "$D/${path##*/}" || exit 1
+done || exit 1
+"$P" -I experiments/mauritius_pull.py "$D" --details
+```
+
+Checks hashes before processing. No manual selection. Expect `main 11 5 6 164.73932 165.19386` on 10 April, `main 51 26 25 194.49997 194.35255` on 14 April and `failed`. Each summary gives measured count, earlier and later moves, then absolute errors in ms for toward, own mean, repeat, shared, away, always later, always earlier and displaced.
+
+Each `row` gives UTC file token, A shift, B frame t, lag, shifted A frame, A gap, projected difference from M, joint history support, support including return, status, observed gap or None, eight forecasts in the same order and separate support flags for A history, B history and return. All row times in samples at 600 per ms. Use zero shift for primary. Stats omit zero-count exclusions. Drop `--details` for summaries only.
+
 ## Hawaii phase
 
 [Report](../theories/failed/hawaii-phase.md) · [Plan](hawaii-phase-plan.md).
