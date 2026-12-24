@@ -20825,7 +20825,7 @@ python3 strict.py line
 python3 figure.py forecast.png
 ```
 
-The learner needs scikit-learn 1.10 too and takes ten minutes. The last command needs [`experiments/who`](https://github.com/abarsegov/whales2human/tree/claude/own-pace/experiments/who) of [#2310](https://github.com/DenisSergeevitch/whales2human/pull/2310), without it only the bearings are compared:
+The learner needs scikit-learn 1.10 too and takes ten minutes. The last command needs `experiments/who` of [#2310](https://github.com/DenisSergeevitch/whales2human/pull/2310), without it only the bearings are compared:
 
 ```sh
 python3 learn.py development

@@ -43,7 +43,7 @@ Rule 2 asked about a whale that moves a fifth of the way to what its companion j
 | Speed up or down | 5.1% | 0.1% |
 | Click pace | 10.5% | 0.7% |
 
-**Excluded for all four.** For a tenth of the way the planted numbers are 4.9, 3.5, 0.9 and 4.6%, also above the upper ends. That comparison was not planned.
+**Excluded for all four, but only by this straight-line test.** The learner below was tried on the same reaction and leaves it open for both speeds: up or down reaches +5.4% against a planted 4.1%, and for the sideways speed we took the exclusion back. For a tenth of the way the planted numbers are 4.9, 3.5, 0.9 and 4.6%, also above the upper ends. That comparison was not planned.
 
 ## A learner finds no more than a straight line
 
@@ -110,7 +110,7 @@ Made after the score ([output](../experiments/forecast/depth.txt), [more](../exp
 
 - **That whales do not listen.** Only the last minutes were used, for four behaviours of whales that hunt. A reaction within seconds, a rare one, or one to a certain kind of sound would not show.
 - **Why they are alike in depth.** One layer of food would do it, and we saw no contact.
-- **A second place for the depth.** Nearly all of it comes from Blake Escarpment, off Florida. The pace comes from many places. Tags point the same way without this measure: four whales of one group in the Gulf of California [hunted nearer in depth in the same dive](../theories/current/same-depth-again.md) than in dives beside it (@Danikanik), and pairs taken as companions [drifted in depth together](../theories/current/shared-layer.md), undecided against whales apart (@katymyk).
+- **A second place for the depth.** 3,445 of the 3,447 forecasts come from Blake Escarpment, off Florida. The pace comes from many places. Tags point the same way without this measure: four whales of one group in the Gulf of California [hunted nearer in depth in the same dive](../theories/current/same-depth-again.md) than in dives beside it (@Danikanik), and pairs taken as companions [drifted in depth together](../theories/current/shared-layer.md), undecided against whales apart (@katymyk).
 - **Independent proof.** The depth line uses the whole track to smooth the distance, so the own past may look a little too good.
 
 **What would refute it:** a forecast, fixed in advance, that takes away more than a twentieth of the error in a hunting whale's next minutes with the help of another whale's clicks, beside its own last two minutes with its speed.
