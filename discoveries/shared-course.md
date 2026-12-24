@@ -35,7 +35,9 @@ Intervals are 95% and resample station-days. A shared velocity of 0.173 means a 
 Tables: [every whale and 30 s](../experiments/adeon/heading-windows.csv), [every pair](../experiments/adeon/heading-pairs.csv), [every forecast](../experiments/adeon/heading-forecasts.csv), [recordings](../experiments/adeon/heading-recordings.csv), [station-days](../experiments/adeon/heading-days.csv), [checksums of the audio](../experiments/adeon/test-files.csv). [One command](../experiments/README.md#shared-course) scores them again without the audio.
 
 The signal lasts from one recording to the next for about four hours. At 4 to 12 hours it has turned slightly against the first course, -0.085 (-0.127 to -0.021), where we had predicted nothing. In different recordings it can be the same whale heard again, so this shows how long a course lasts, not how long two whales share it. Changes of course within a recording were
-not shared (+0.001, -0.007 to 0.013). Whales did not copy each other's turns within two minutes.
+not seen to be shared (+0.001, -0.007 to 0.013).
+
+**Corrected on 23 December 2026 ([#2229](https://github.com/DenisSergeevitch/whales2human/pull/2229)).** This page went on: "Whales did not copy each other's turns within two minutes." The test behind that sentence would hardly have seen it: with copied turns hidden in made-up whales, lasting minutes and as large as single whales suggest, it noticed 80% copying in 11% of 400 runs. A test that can see was then run on three seasons. Exploratory: it found no common turning, +0.026 (−0.093 to +0.182) of a whale's turning, where whales that copy half of it would give +0.290. What can be said now: **we see no sign that whales copy half or more of their neighbour's turning.** [Weaker copying is not excluded](../theories/current/unseen-turns.md). The shared course itself is not affected.
 
 ## A leak we found later
 
@@ -69,6 +71,7 @@ This is one encounter, and the rule that joins the pieces of a track was written
   It is a strong predictor, even for a whale with no neighbour in the recording (partial r = +0.39). The present neighbours still add to it: +0.14 (0.00 to 0.25) in 2019-2020, +0.13 (0.05 to 0.22) in 2018-2019, with nothing from the future.
   With the leak it was +0.18 and +0.15. **We did this after the main test, so it is exploratory.** We froze the same comparison for the four deployments that had no tracks yet. They gave no forecast at all. A third season [repeated it as a planned test](group-keeps-course.md#why-passing-was-not-enough), and it passed there: +0.11 (0.04 to 0.29). But we detect nothing beyond a course pooled from those earlier whales and the neighbours themselves.
 - **Something they all meet now**, such as prey, a slope or a sound. The data cannot separate this from attention to neighbours. It is the rival that remains. The whales also [hunt at similar depths](shared-depth.md), as one food layer would suggest.
+- **A tide.** The main tide of 12.42 hours [is ruled out](../theories/failed/tide-carries-whales.md) as the main cause: at most about a quarter of the shared velocity, or half of the common speed. Daily tides are not ruled out in 2017-2018, nor tides that lose their phase within days.
 
 So this is a fact about what whales share, and **not evidence that they listen**. It does set a trap for listener studies. A neighbour's sounds carry its position, its position carries the group's
 course, and the recipient swims that course too. Any test of a response in movement has to beat this first.
