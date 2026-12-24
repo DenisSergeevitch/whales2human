@@ -120,6 +120,9 @@ def cross_tag_matches(path):
     offsets = {
         "29-04-2014": ("sw119a", "sw119b", Decimal("1870.2")),
         "31-03-2015": ("sw090a", "sw090b", Decimal("1449.8")),
+        "01-04-2015": ("sw091a", "sw091b", Decimal("2000.2")),
+        "12-05-2016": ("sw133a", "sw133b", Decimal("109.2")),
+        "19-03-2015": ("sw078a", "sw078c", Decimal("2466.8")),
     }
     views = defaultdict(list)
     with path.open(encoding="utf-8-sig", newline="") as source:
