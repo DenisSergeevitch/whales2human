@@ -66,6 +66,8 @@ next rule with the recipient's speed and the sender's own motion on synchronized
 
 The [search pace audit](pace-before-tilt.md) found 25 decisions with late movement inputs on revised clocks. At the first eligible warning before detectable tilt, only one date supplied departures, one after each pace.
 
+The [paired-tag baseline-mask audit](../failed/buzz-target-coverage.md) excluded eight next-minute targets among 1,760 eligible windows. Seven had finite depth with `fitBool_baseline = 0`, and one had no consecutive next row after a buzz on 241b. The matched difference disappeared without 241a/b and was under one percentage point in the depth-only sensitivity. Future paired tests should track prior eligibility, target-mask exclusions and measured-depth gaps.
+
 ## Proposed test
 
 - Find independently identifiable callers and listeners with synchronized clocks and movement records. Document the uncertainty in role and propagation time. Use an existing observational recording.

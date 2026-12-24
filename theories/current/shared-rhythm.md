@@ -141,7 +141,11 @@ Both labels returned within eight seconds in 120 of 154 later windows. Their sta
 
 This cannot tell us whether a whale will answer. Compare the two clocks on fresh staggered openings with both animals localized, their earlier motion measured and continuous coverage of possible nonreturns.
 
+Which voice starts next? In [#2102](https://github.com/DenisSergeevitch/whales2human/pull/2102), @ERuban tested [the order of the first two gaps](../failed/next-gap-order.md) against the history of two recent alternatives. A match picked the next role 40/87 times versus 57/87 for recency. If both consecutive choices were unambiguous, the first was correct 22/22 times [by construction](../../experiments/who-next/README.md#the-selection-identity). Keep the last choices and verify all three sources independently.
+
 Do they return on the same type? In [a follow-up](https://github.com/DenisSergeevitch/whales2human/pull/1753) by @ERuban, the voices began on different types in 69 of 83 scored cases and met on the next type eight times. A recent opening like the other role’s current one flagged two meetings, gave 17 false alarms and missed six meetings. [Giving that cue extra weight](../failed/remembered-openings.md) hurt the forecast. After scoring, [re-pairing the recorded transitions](../../experiments/reunion/README.md#how-much-can-a-pairing-change-the-total) showed that keeping the excerpt, role order by opening speed and both initial types forces at least eight matches. This constrains the count, not which calls match. Seek new, localized pairs with several plausible destinations before testing the specific pairings.
+
+What if we keep the whole sequence in order? In [this follow-up](https://github.com/DenisSergeevitch/whales2human/pull/2093) by @ERuban, all 86 eligible later steps survived every maximum alignment but only one had two large pace changes in the same direction. [Splitting an excerpt](../failed/whole-turns.md#why-the-sign-moved) changed the two most frequent roles and the sign of the weak score. Fix the tracks independently of section boundaries before interpreting agreement.
 
 ## Can one return settle several forecasts?
 
@@ -316,3 +320,5 @@ The [delayed reply forecast](../failed/reply-window.md) lost on three dates. Pen
 [Avoiding a projected overlap](../failed/hawaii-phase.md) raised error on all three October minutes of [Hawaii pace](hawaii-pace.md). Nine more dates yielded no eligible pairs.
 
 On the public S01 table ([#1258](https://github.com/DenisSergeevitch/whales2human/pull/1258), exploratory), joint split-five switches cluster in close two-voice starts on development dates (24/232 vs 17/463 after removing two-tag copies; 31 of the 50 joint switches from 2015-03-02) but not on the already scored dates (5/80 vs 4/92). The earlier call's split-five shape does not rank the later switch beyond a within-recording shuffle (AUC 0.577, p≈0.25) and is mostly not complete before the later start, so it is a co-occurrence check, not a forecast. New paired tags with independently assigned voices remain needed. [Notes](../../experiments/w03-public-labels-funnels-part1.md).
+
+[T02 · Cross-call pace change](../failed/third-pull.md) lost to shifted cues without the busiest date.
