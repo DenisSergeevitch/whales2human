@@ -1,0 +1,38 @@
+REPLAY of the published raw shares: mate takes over after her
+   call, flies     421 of 1173 = 35.9%
+   silent, flies   130 of 1144 = 11.4%
+   call, walks      57 of  212 = 26.9%
+   silent, walks   111 of  838 = 13.2%
+   call            478 of 1385 = 34.5%
+   silent          241 of 1982 = 12.2%
+1. call beyond the past, within pairs: +17.3 points (+12.8 to +21.8) | forecast for unseen pairs: +0.0260 bits a departure (+0.0131 to +0.0389) -> yes
+2. her call against her departures before, now, after (n=2940): -1: +1.1 points (-3.3 to +5.5); +0: +17.2 points (+12.1 to +22.4); +1: +3.8 points (-1.0 to +8.6)
+   her call and her departures within 20 min of it (n=1742): +0.4 points (-4.4 to +5.1) | now +18.8 points (+13.9 to +23.8)
+   now minus three times the close ones: +17.6 points (+2.4 to +32.9) -> yes
+3. nest still empty after 3 min (n=1889): +4.5 points (+1.2 to +7.7) -> undecided
+VERDICT held
+pairs in which he comes more often after a call: {'up': 54, 'down': 6, 'equal': 3}
+1. leaving out one pair at a time: 16.4 to 18.0 points
+1. with air temperature added: +17.2 (+12.8 to +21.6)
+HIS calls, she takes over: -11.1 (-16.5 to -5.6)
+HOW MANY DEPARTURES are needed
+     25 departures: seen at p<.05 in 26% of draws
+     50 departures: seen at p<.05 in 45% of draws
+    100 departures: seen at p<.05 in 73% of draws
+    200 departures: seen at p<.05 in 96% of draws
+    400 departures: seen at p<.05 in 100% of draws
+    800 departures: seen at p<.05 in 100% of draws
+
+next sitting, as measured                          n=28, replies 10: +163 min after a reply, chance spread 59, p=0.0022
+next sitting, beyond the bird's own habit          n=28, replies 10: +153 min after a reply, chance spread 59, p=0.0047
+   leaving out one row at a time: +126 to +171
+MIRROR: the sitting just finished, beyond habit    n=30, replies 12: -21 min after a reply, chance spread 41, p=0.6185
+all seven kinds of calling, t and p allowing for seven looks:
+   with_calling  n=104 t=+1.48 p=0.645
+   reply         n= 28 t=+2.94 p=0.030
+   call_c_int    n= 85 t=+0.38 p=1.000
+   call_o_int    n= 79 t=+1.75 p=0.446
+   call_left     n=101 t=-0.74 p=0.985
+   call_int_c2   n=105 t=+1.68 p=0.494
+   call_int_c3   n=104 t=+1.45 p=0.667
+SANDPIPER holds
