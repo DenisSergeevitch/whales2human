@@ -8,6 +8,8 @@ A second agent supplied the picker without seeing audio, file names, reference t
 
 One clip (1032) had fewer than two usable picks. The joint count was 7 at 2 ms, 9 at 5 ms and 11 at 10 ms. Leaving out each sampling rate gave 7/16, 3/5 and 8/19 at 5 ms. In 912 the first edge differed by 0.188 ms but the last by about 752 ms. The reference is another algorithm, so the direction of the error is unresolved. The reflection comparison preserves both duration and proposed span, but disrupts asymmetry in crop padding. An overlapping train, noise or an echo can move an extreme. There is no test of silence after the cut.
 
+Below the planned 16 joint agreements.
+
 ## Reproduce
 
 Paradise et al., DSWP [S07](../../SOURCES.md#s07-wham-clips) (CC BY 4.0). Teagan Smith's [20 audio and Raven pairs](https://github.com/teaganksmith/sperm-whale-codas/tree/eea375246e03cf7600a56a844d79ef5371f15281/raven_annotation/wavs), [S2584R](../../SOURCES.md#s2584r-raven-selections), pinned in the plan. No separate license assumed for the marks.
