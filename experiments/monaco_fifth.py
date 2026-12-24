@@ -147,6 +147,21 @@ def compare(num, label, time, v, lag, near, details):
     print("worst row (1-based)", diff.argmax() + 1, "loss", round(diff.max(), 4))
     print("passed" if passed else "failed")
 
+    # Post-score diagnostic. Put four peaks on the reference of the first channel.
+    def consistent(offsets):
+        aligned = lag[i, left][:, order].copy()
+        aligned[:, 1:] += offsets.astype(int)
+        aligned.sort(axis=1)
+        return ((aligned[:, 2:] - aligned[:, :2]) <= 8).any(axis=1)
+
+    offsets = scale * v[:, :3]
+    hits = np.column_stack([consistent(offsets[i]), consistent(offsets[other]),
+                            consistent(np.zeros_like(offsets[i]))])
+    for label_set in (np.ones(len(i), bool), good[i]):
+        for f in [None, *np.unique(num[i])]:
+            keep = label_set if f is None else label_set & (num[i] == f)
+            print("coherence", f or "all", keep.sum(), hits[keep].sum(axis=0))
+
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
