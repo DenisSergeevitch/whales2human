@@ -51,6 +51,10 @@ The plan asked for .025 on the smaller p. On a day of nothing but socialising a 
 - Groups are known on 10 of the dates only. A change of group inside a block would add noise.
 - One season, five blocks, 21 days. Both programs were written by the same agent.
 
+## Note of 24 December 2026
+
+[T-2543](../current/afternoon-gathering.md) splits the same behaviour notes by hour of the day. In 2023 the whales were noted as socialising or resting in 48 to 55% of the steps before 15 h and in 37% after it, though this difference is not shown beyond chance. So a comparison within a day should hold the hour still. The result here compares whole days and does not change.
+
 ## What would settle it
 
 **The clock times of the 687 codas.** The behaviour table has 1,183 five-minute steps on 28 dates, with the number of adults and the animals that raised their flukes to dive. With times, one can ask whether a coda in one step tells who goes down in the next, beyond the state already seen. That is the listener test this project lacks, on whales without tags, and it needs no new field work.

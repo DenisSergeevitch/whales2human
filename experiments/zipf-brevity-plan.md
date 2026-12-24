@@ -48,3 +48,7 @@ A tau near −.15 would usually be found, −.09 usually not.
 - Each click count alone. A second script without shared code.
 
 Limits: types were made by clustering intervals, clans were defined by their types, clans share types, and recordings are what people happened to collect. Duration is not proven to be a cost for the whale.
+
+## Added 24 December, after the result
+
+A rule of the program that this plan left open ([#2602](https://github.com/DenisSergeevitch/whales2human/pull/2602)): the two-sided p counts the shuffles that lie at least as far from the **mean of the shuffles** as the real value, not from zero. No result changes.
