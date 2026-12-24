@@ -68,6 +68,3 @@ The strongest competing explanation is a shared group state or the listener's ow
 
 No candidate encounter, arrival, or listener outcome has been accessed or scored. The S08 material used by #2256, S19A/S06 records used by #465/#1493/#1667/#2642, and May 2018 S04 records used by #737/#929 are excluded. The leads in [#1062](https://github.com/DenisSergeevitch/whales2human/issues/1062) remain pending; no data partner, permitted access, delivery, or eligible new encounter is confirmed. A future test first needs a partner to supply independently identified callers/listeners, synchronized direct-arrival evidence, and continuous sound/movement records.
 
-
-
-No candidate encounter, arrival, or listener outcome has been accessed or scored. The S08 material used by #2256 and the S19A/S06 Dominica material used by #1667 and #2642 are excluded. The pending leads in #1062 are only leads until a steward confirms permitted access, synchronized recordings, identities, and continuous coverage.
