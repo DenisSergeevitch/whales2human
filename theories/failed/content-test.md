@@ -10,7 +10,9 @@ Follow-up on the previously used Map Task confirmation groups: [first-word preva
 
 These shares are on the low side. In our simulation a call sometimes answered a coda that was itself replaced afterwards. With every call answering the coda as it finally stands (*added in review*), one in eight is found in 98% of cases.
 
-**If the tables miss codas, the power is lower** (*added in review*). The 98% assumes that every coda is listed. If 11% are missing at random, one in eight is found in 96% of cases, and if 20% are missing, in 84% (95% and 87% in 400 other draws). We [counted at least 11% missing](https://github.com/DenisSergeevitch/whales2human/pull/1647) in 71 minutes of the May 2018 recordings (S04). Nobody has counted it for S19A. Real misses are not random: faint codas are missed far more often.
+**If the tables miss codas, the power is lower** (*added in review*). The 98% assumes that every coda is listed. If 11% are missing at random, one in eight is found in 96% of cases, and if 20% are missing, in 84% (95% and 87% in 400 other draws). [T-1647](../current/missing-codas.md) estimates about 10% missing in 71 minutes of May 2018 recordings (S04) and withdrew the earlier lower bound of 11%. Nobody has counted it for S19A. Faint codas were missed far more often in S04.
+
+**[Selective loss audit](content-loss.md)** (*23 December 2026*). On 1,000 fresh simulations of the same reused data, random omissions gave 93.2% detection and the same number concentrated on the nonwearer side in a subset of recordings gave 91.0%. Deliberately dropping eligible targets with the shortest lags gave 61.0%. How often the sheets miss eligible targets remains unknown.
 
 **What it does not exclude.** Rarer answers: one call in ten would be found in 64% of cases, one in twenty in 16% (88% and 33% by the corrected simulation, and for one in ten 82% with 11% of codas missing and 68% with 20%). Copying, which the test cannot see on purpose. Answers in timing or movement. Looser exchange: the same test finds people in four-person meetings in only 49 to 72% of samples.
 
