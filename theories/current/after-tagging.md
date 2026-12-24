@@ -59,9 +59,12 @@ Two whales may leave together because they surfaced close in time and needed sim
 
 **Inconclusive at the coverage check.** Eight tag files yielded 48 eligible arrivals and 19 within-tag control swaps. Nine of the 15 paired arrivals met the matching rules, below the frozen minimum of 12 pairs on at least three dates. The largest date supplied four of the nine comparisons. An independent script located prior-dive boundaries by working outward from deep samples and reproduced all four paired and matched counts. The joint-departure labels stayed unscored. More synchronized pressure records with complete recoveries are needed to test the same rule. The matched clock would still leave shared cues and unmeasured recovery open.
 
-Use Python 3.11 with NumPy 1.26.4 and SciPy 1.16.2. Put the eight named [S06 v2](../../SOURCES.md#s06-depth-and-posture) files in the input folder. Both commands check the [T-1546 pins](../../experiments/after-tagging/inputs.sha256). Run from the repository root and substitute your own folder for `path/to/S06`.
+**Coverage diagnostic after review, 2026-12-24.** In 12 of the 15 arrival pairs, both wearers had another eligible rest within all three matching limits (3 h deployment age, 10 min prior dive duration, and workload ratio at most 1.5). The counts were 4, 2, 2 and 4 in date order above. Requiring the registered greedy swaps to have disjoint endpoints reduced support to 9 of 15 (4, 1, 1 and 3). Thus three pairs lost coverage during swap allocation, and three already lacked a candidate for at least one wearer. The diagnostic uses only candidate availability. The original departure test remains inconclusive. [Review](https://github.com/DenisSergeevitch/whales2human/pull/2306#pullrequestreview-6489729041)
+
+Use Python 3.11 with NumPy 1.26.4 and SciPy 1.16.2. Put the eight named [S06 v2](../../SOURCES.md#s06-depth-and-posture) files in the input folder. All three commands check the [T-1546 pins](../../experiments/after-tagging/inputs.sha256). Run from the repository root and substitute your own folder for `path/to/S06`.
 
 ```text
 python -I -X utf8 experiments/surface_recovery_clock.py path/to/S06
 python -I -X utf8 experiments/surface_recovery_clock_check.py path/to/S06
+python -I -X utf8 experiments/surface_recovery_candidates.py path/to/S06
 ```
