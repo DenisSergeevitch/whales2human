@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Score ADEON sperm/fin whale detector-error co-occurrence on #2008 hours."""
+"""Audit ADEON sperm/fin worksheet-label disagreement on #2008 hours."""
 import argparse
 import csv
 import datetime as dt
@@ -90,11 +90,49 @@ def load_rows(root, dates_path):
                             "period": period, "sw": None if v_sw is None or a_sw is None else int(v_sw != a_sw),
                             "fin": None if v_fin is None or a_fin is None else int(v_fin != a_fin),
                             "sw_missing": v_sw is None or a_sw is None,
-                            "fin_missing": v_fin is None or a_fin is None})
+                            "fin_missing": v_fin is None or a_fin is None,
+                            "fin_automation": a_fin, "fin_mark": v_fin})
     counts = Counter(r["key"] for r in raw)
     dups = {k for k, n in counts.items() if n > 1}
     kept = [r for r in raw if r["key"] not in dups]
     return raw, kept, len(allowed), source_rows, len(dups)
+
+
+def full_ble_fin_inventory(root):
+    """Count printed labels only. Full-sheet rows do not enter the score."""
+    inventory = {}
+    for name in SHEETS:
+        if not name.endswith("_BLE.csv"):
+            continue
+        deployment = name.split("_", 1)[0]
+        quarters = defaultdict(Counter)
+        counts = Counter()
+        with (root / name).open(encoding="utf-8-sig", newline="") as stream:
+            rows = csv.DictReader(stream)
+            field = next(k for k in rows.fieldnames if k.startswith("AutomatedFinWhale"))
+            for row in rows:
+                automated = label(row, field)
+                mark = label(row, "ValidatedFinWhale")
+                if automated is None or mark is None:
+                    continue
+                counts["automated_positive"] += automated
+                counts["automated_positive_with_mark"] += automated == 1 and mark == 1
+                if automated != mark:
+                    month = dt.datetime.strptime(row["Time(UTC)"], "%Y-%m-%d %H:%M").month
+                    local_hour = dt.datetime.strptime(
+                        row["Time(local centered on noon)"], "%Y-%m-%d %H:%M"
+                    ).hour
+                    quarter = str((month - 1) // 3 + 1)
+                    period = "day" if 6 <= local_hour <= 17 else "night"
+                    quarters[quarter][period] += 1
+        inventory[deployment] = {
+            **counts, "automation_header": field,
+            "mismatches_by_quarter": {
+                str(q): {p: quarters[str(q)][p] for p in ("day", "night")}
+                for q in range(1, 5)
+            },
+        }
+    return inventory
 
 
 def stats(rows):
@@ -137,8 +175,8 @@ def main():
                 dates = len({r["date"] for r in g})
                 ok = len(g) >= 10 and sw_e >= 10 and len(g)-sw_e >= 10 and fin_e >= 10 and len(g)-fin_e >= 10 and dates >= 5
                 cells.append({"deployment": dep, "quarter": q, "period": period, "n": len(g),
-                              "sw_errors": sw_e, "sw_agreements": len(g)-sw_e,
-                              "fin_errors": fin_e, "fin_agreements": len(g)-fin_e,
+                              "sw_mismatches": sw_e, "sw_agreements": len(g)-sw_e,
+                              "fin_mismatches": fin_e, "fin_agreements": len(g)-fin_e,
                               "dates": dates, "supported": ok})
                 if ok:
                     supported.append((dep, q, period))
@@ -151,6 +189,20 @@ def main():
                               "missing": dict(missing)},
               "support": {"cells": cells, "supported_cells": len(supported), "paired_quarters": quarter_pairs,
                           "estimable": feasible}}
+    result["label_interpretation"] = (
+        "Validated zero means no validated mark. Manual review coverage is unknown."
+    )
+    result["post_review_inventory"] = {
+        "retained_ble_fin_no_mark": sum(r["fin_mark"] == 0 for r in paired),
+        "retained_ble_fin_automated_positive_no_mark": sum(
+            r["fin_automation"] == 1 and r["fin_mark"] == 0 for r in paired
+        ),
+        "retained_ble_fin_automated_zero_with_mark": sum(
+            r["fin_automation"] == 0 and r["fin_mark"] == 1 for r in paired
+        ),
+        "sperm_mismatch_floor_cells": sum(cell["sw_mismatches"] >= 10 for cell in cells),
+        "full_ble_fin": full_ble_fin_inventory(args.inputs),
+    }
     if feasible:
         observed = stats(paired)
         by_date = defaultdict(list)
