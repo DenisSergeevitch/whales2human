@@ -125,7 +125,7 @@ def close(x, y):
     return None not in (x, y) and abs(x - y) <= 6
 
 
-def run(rows, original=False, details=False):
+def run(rows, details=False):
     totals, errors = Counter(), []
     last = [previous(rows, i, r) for i, r in enumerate(rows)]
     for i, (t, _, _, b) in enumerate(rows):
@@ -153,8 +153,6 @@ def run(rows, original=False, details=False):
         totals["checked"] += checked
         totals["success"] += ok
         totals["swap"] += swapped
-        if not original:
-            continue
         p = previous(rows, v, rows[i])[1] or g
         context = []
         for k in range(i, -1, -1):
@@ -211,6 +209,23 @@ def summarize(label, parts):
     return n, good, gains, len(errors), *scores
 
 
+def diagnostic(orders):
+    for label, col in (("success/ready", 1), ("success/checked", 2),
+                       ("repeat gain", 3), ("shared gain", 4)):
+        values = []
+        for files in orders:
+            good, ready, checked, repeat, shared, n = np.sum(files, axis=0)
+            numerator = (good, good, repeat, shared)[col-1]
+            denominator = (ready, checked, n, n)[col-1]
+            values.append(numerator / denominator if denominator else None)
+        valid = [x for x in values[1:] if x is not None]
+        if valid and values[0] is not None:
+            print(label, f"{values[0]:.7f}", f"{median(valid):.7f}",
+                  sum(x >= values[0] for x in valid), "of", len(valid))
+        else:
+            print(label, "NA")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("folder", type=Path)
@@ -218,15 +233,22 @@ def main():
     args = parser.parse_args()
     check()
     parts = {}
+    orders = [[] for _ in range(40)]
     pins = Path(__file__).with_name("rayol-order.sha256").read_text("ascii")
     for line in pins.splitlines():
         digest, name = line.split()
         rows = read(args.folder / name, digest)
-        counts, errors = run(rows, True, args.details)
-        print(name, dict(counts))
-        attempts = [counts]
-        for seed in range(1, 40):
-            attempts.append(run(list(permute(rows, seed)))[0])
+        attempts = []
+        for seed in range(40):
+            counts, sample = run(list(permute(rows, seed)) if seed else rows,
+                                 args.details and seed == 0)
+            if not seed:
+                print(name, dict(counts))
+                errors = sample
+            attempts.append(counts)
+            repeat, shared = (sum(e[k]-e[0] for _, e in sample) for k in (1, 4))
+            orders[seed].append((counts["success"], counts["ready"], counts["checked"],
+                                 repeat, shared, len(sample)))
         table = np.array([[a["issued"], a["success"], a["swap"]] for a in attempts])
         if args.details:
             for seed, trial in enumerate(table):
@@ -249,6 +271,7 @@ def main():
         print("timing thresholds met, descriptive without order evidence")
     else:
         print("timing failed")
+    diagnostic(orders)
 
 
 if __name__ == "__main__":
