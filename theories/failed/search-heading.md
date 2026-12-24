@@ -1,13 +1,15 @@
 # T-480 · Do similar search clicks predict a turn to the same heading?
 
-**The prediction failed, including after a compass correction.**
-On the original headings, when two sperm whales spaced their search
-clicks within 10% of each other, the second whale ended up pointing
+**Retire the prediction.** With the original clocks and headings,
+when two sperm whales spaced their search clicks within 10% of
+each other, the second whale ended up pointing
 closer to the first whale's earlier heading **633 times in 1,241**
 (51%). With different spacing it did so **642 times in 1,184** (54%).
 Giving a match extra weight made forecasts worse on three of four
-dates. It also hurt on a separate date where the raw rates went the
-other way.
+development dates. That verdict survives the clock and compass checks.
+On the separate date, April 1, the original loss of 1.14% [nearly
+vanishes after a clock correction](#what-changes-when-the-clocks-skip).
+Whether the match helps even slightly depends on the compass repair.
 
 @Waland2 with OpenAI Codex · [PR #480](https://github.com/DenisSergeevitch/whales2human/pull/480)
 · [First plan](https://github.com/Waland2/whales2human/blob/4ad2678b33251999f37067c2af26b7779889bc9e/experiments/search-heading/plan.md)
@@ -53,36 +55,37 @@ forecast ten percentage points higher than a mismatch at the same
 history. The [plan](../../experiments/search-heading/plan.md) specifies
 how we allow for matches that were predictable already.
 
-| Date | B closer with match | B closer without | History loss | With cue | Helped / scored |
+| Original clocks and headings | B closer with match | B closer without | History loss | With cue | Helped / scored |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 2014-04-29 | 70/180 | 125/260 | .269796 | .269770 | 205/440 |
 | 2015-03-02 | 116/221 | 214/381 | .243720 | .246135 | 283/602 |
 | 2015-03-19 | 242/466 | 161/288 | .241612 | .244188 | 369/754 |
 | 2015-03-31 | 205/374 | 142/255 | .248666 | .249679 | 318/629 |
 | **Four dates** | **633/1241** | **642/1184** | **.250948** | **.252443** | **1175/2425** |
-| Separate 2015-04-01 | 149/285 | 109/221 | .246254 | .249063 | 261/506 |
+| Separate 2015-04-01, uncorrected | 149/285 | 109/221 | .246254 | .249063 | 261/506 |
 
 Loss is mean squared probability error (Brier score), lower is better.
 The summary pools counts but weights dates equally for loss. Each of
 the four dates had both cue values and cleared the support floor.
 We trained on the other three dates each time, then on all four for
 [April 1](../../experiments/README.md#which-recordings-count).
-On April 1 more forecasts improved than worsened, but the mistakes
-cost more than the successes saved. None tied. These five dates
+On the original April 1 clock, more forecasts improved than worsened,
+but the mistakes cost more than the successes saved. None tied.
+The later 091a headings were read 11.23 s late. These five dates
 include returning animals and repeated observations within dives.
 
 ## Does the compass error explain the loss?
 
-**No.** [A later audit](../../discoveries/compass-repair.md) found
+**The development loss persists.** [A later audit](../../discoveries/compass-repair.md) found
 a sensor sign error on 119b. It affects April 29, the only development
 date with a small gain, and therefore the training data for every
 other date. Which sensor has the wrong sign remains uncertain.
 On 23 December we [repeated the analysis](../../experiments/search-heading/README.md#retest-with-the-compass-correction)
 under both repairs and without that date. These are post hoc checks.
-The table above and the original diagnostics below use the published
-headings.
+We kept the original clocks for this first check, including the
+misaligned April 1 readings.
 
-| Treatment of 119b | Development forecasts | History → with cue | April 1, same 506 forecasts |
+| Treatment of 119b | Development forecasts | History → with cue | April 1, 506 uncorrected forecasts |
 | --- | ---: | ---: | ---: |
 | Published | 2,425 | .250948 → .252443 | .246254 → .249063 |
 | Reverse first magnetometer axis | 2,476 | .244804 → .245695 | .243340 → .246464 |
@@ -97,7 +100,50 @@ within rows because the samples change. All three March dates still
 lose under both repairs and on their own. The three dates alone clear
 the planned minimum. The original April 29 bearings are unreliable.
 
+## What changes when the clocks skip?
+
+**April 1 is close to a tie.** After [review](https://github.com/DenisSergeevitch/whales2human/pull/480#pullrequestreview-6487207889)
+we [rebuilt the forecasts](../../experiments/search-heading/README.md#post-hoc-clock-replay)
+on 24 December. This was a post hoc check on the same recordings.
+[T-429](next-click.md#a-clock-that-is-11-seconds-off) found that 091a's
+movement record skips 11.23 s near 6,432 s. The click list counts
+those seconds. We left the clicks in place and read each later 091a
+movement sample 11.23 s earlier in the file.
+
+Keeping the original training data, that change alone gives
+**521 forecasts** at 300 times. B turned closer after 171/310 matches
+and 101/211 mismatches. Of 506 original forecasts, 58 dropped out
+and 73 new ones qualified. In 90 of the 448 shared forecasts the
+outcome reversed. For example, at 8,480 s on April 1 the same match
+(091b to 091a, lines 2586471 and 2563622) preceded a 3.2° widening
+on the old clock and a 3.3° narrowing on the aligned clock.
+
+| 119b in training | April 1 history → with cue, 091a aligned | Saving |
+| --- | ---: | ---: |
+| Published | .242152 → .241902 | +0.10% |
+| Reverse first magnetometer axis | .240688 → .240833 | −0.06% |
+| Reverse first accelerometer axis | .239393 → .239968 | −0.24% |
+| Omit April 29 and refit | .240625 → .241026 | −0.17% |
+
+**March 19 also changes the training data.** On 078c both the clicks
+and the sensors skip time near 16,346 s. The offset to 078a was
+measured before the skip. Keeping only forecasts that finish before
+it leaves 338 that day and 2,009 across development. Loss still rises
+from .252301 to .253203, worse on three dates. Dropping March 31,
+now the largest date, leaves a 0.11% loss from adding the match.
+
+The [estimated gap](next-click.md#078c-skips-too-and-that-touched-this-test)
+is 9–17 s. **Assuming** 11.23 s there too gives 2,457 forecasts and
+raises development loss on all four dates (.250274 → .252334, 0.82%
+worse). Leaving March 19 out entirely gives a small 0.08% saving.
+With both shifts and published headings, the April 1 comparison is
+.242583 → .242264 (+0.13%). Both compass repairs again give small
+losses. None of these checks establishes a benefit on new pairs.
+
 ## Could the comparison have hidden an advantage?
+
+These diagnostics use the original clocks and published headings
+unless indicated.
 
 - **The baseline was weak.** A 50–50 guess scores .250000. On April 29
   the model assigned 60.8% on average and only 44.3% turned closer.
@@ -111,7 +157,8 @@ the planned minimum. The original April 29 bearings are unreliable.
   the last five seconds, loss rose 0.77%. Requiring no closing in
   three successive five-second steps left 466 and a 1.76% increase
   (post hoc). Both longer travel allowance and stricter screening
-  for shared clicks also lost on development and April 1.
+  for shared clicks also lost on development and the uncorrected April 1
+  sample.
 - **Uncertainty.** Refitting after dropping one date gave savings
   from −0.91% to +0.08%. Dropping March 19, the largest sample, flipped
   the sign. Holding March 19 and 31 out together because a [wearer
@@ -122,8 +169,9 @@ the planned minimum. The original April 29 bearings are unreliable.
   The offsets illustrate sensitivity. We have no measured error bounds.
 - **Size of the update.** Even choosing a common nonnegative strength
   with the answers visible saved at most **0.0163%** against the fixed
-  history model, below the planned 1%. On April 1 the best strength
-  was zero. [Arithmetic and more flexible fits](../../experiments/search-heading/README.md#how-much-could-rescaling-save)
+  history model, below the planned 1%. The best April 1 strength was
+  zero on the old clock. Aligning 091a alone gives 0.22 in hindsight,
+  saving 0.31%. [Arithmetic and more flexible fits](../../experiments/search-heading/README.md#how-much-could-rescaling-save)
   show why fitting the strength separately can be misleading.
   In a planted comparison, replacing 20% of outcomes with the match flag
   in expectation gave a 2.76% saving. That is a large artificial effect.

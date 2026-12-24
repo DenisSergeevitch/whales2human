@@ -1270,7 +1270,7 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-21 in [#479](https://github.com/DenisSergeevitch/whales2human/pull/479). No discovery changed. [Two-tag pulse thresholds](theories/failed/two-view-pulses.md) met the direction target in only one of three bouts. Caller identities remain open.*
 
-*Reviewed 2026-12-21 in [#480](https://github.com/DenisSergeevitch/whales2human/pull/480). No discovery changed. Adding a [search-click tempo match](theories/failed/search-heading.md) worsened the other whale’s turn forecast on three of four dates and the separate date. The [119b sign checks](theories/failed/search-heading.md#does-the-compass-error-explain-the-loss) preserve this negative verdict.*
+*Reviewed 2026-12-21, updated 2026-12-24 in [#480](https://github.com/DenisSergeevitch/whales2human/pull/480). No discovery changed. The search-click match still worsened development forecasts across [clock and compass checks](theories/failed/search-heading.md#what-changes-when-the-clocks-skip). Aligning 091a reduced the apparent April 1 loss to near zero, with the sign depending on the 119b repair.*
 
 *Reviewed 2026-12-21 in [#481](https://github.com/DenisSergeevitch/whales2human/pull/481). No discovery changed. [Staying near a feeding depth](theories/current/layer-stay.md) was harder to predict on average after the buzz adjustment in both tests. Only two groups in each met the minimum coverage. The two extra pairs on one reused date gave opposite gains per forecast. Three overlapping forecasts covered [one ascent](theories/current/layer-stay.md#one-ascent-three-forecasts). Both pairs lost with [equal weight per episode](theories/current/layer-stay.md#equal-weight-per-episode).*
 

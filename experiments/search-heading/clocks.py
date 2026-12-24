@@ -52,6 +52,10 @@ def compare(before, after):
 
 
 def main(root, out):
+    if out:
+        if out.resolve().is_relative_to(Path(__file__).resolve().parents[2]):
+            raise ValueError('Keep forecast rows outside the repository')
+        out.mkdir(exist_ok=True, parents=True)
     samples, records = compass['collect'](root)
     a, b = records['091']
     april = score['sample']([shifted(a, 1123), b], report=True)
@@ -59,9 +63,6 @@ def main(root, out):
     a, c = records['078']
     cut = c.offset + STEP[c.name] * (S//100)
     early = [r for r in samples['078'] if (r.t+10)*S < cut]
-    if out:
-        out.mkdir(exist_ok=True, parents=True)
-
     for label, jump in [('april', None), ('early', None), ('9', 900),
                         ('both', 1123), ('17', 1700)]:
         print('clock check', label)

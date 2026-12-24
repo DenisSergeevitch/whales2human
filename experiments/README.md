@@ -22275,10 +22275,13 @@ squared error saved. Negative savings mark all misses.
 [Plan](search-heading/plan.md) · [Download, commands and checks](search-heading/README.md)
 · [Hashes](search-heading/files.sha256). With [Marques's click table](../SOURCES.md#s480c-dominica-search-clicks)
 and [Jacobs et al.'s paired tags](../SOURCES.md#s06-depth-and-posture),
-predict whether B turns toward A's fixed earlier heading. Expect
-2,425 forecasts on four dates and 506 on a separate date. Adding the
-tempo match raised Brier loss in both comparisons. It also lost after
-[both compass repairs](search-heading/README.md#retest-with-the-compass-correction).
+predict whether B turns toward A's fixed earlier heading. The match
+raised Brier loss on 2,425 development forecasts and 506 April 1
+forecasts on the original clocks. In the [post hoc clock replay](search-heading/README.md#post-hoc-clock-replay),
+development still loses with every March clock tested. On April 1,
+aligning 091a alone gives 521 forecasts and a 0.10% saving. The two
+[119b repairs](search-heading/README.md#retest-with-the-compass-correction)
+give small losses instead.
 
 ## First to 30 m
 
