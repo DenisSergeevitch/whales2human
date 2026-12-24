@@ -39,6 +39,10 @@ Done after the score, when @DenisSergeevitch had found it (`floor.py`):
 
 By the rule of the plan the floor of 0.2 s would read "Weber's law". The plan did not name any limit. So "nearer to Weber" is a matter of the floor and no finding.
 
+## Without the sonar tags
+
+Added on 2026-12-23 in [#1953](https://github.com/DenisSergeevitch/whales2human/pull/1953). The table holds [32 tags whose whales were exposed to sonar](../../experiments/unlisted-tags/README.md). The authors drop them, and we did not know it. Without them the slope as scored is **0.90 (0.79 to 1.01)** on 112 tags. The interval now reaches 1, but by the plan the whole of it would have to lie within 0.8 to 1.2 to read "Weber's law", and it begins at 0.79. So by the letter it is still **between the two**. With other limits on the gaps the slope of these tags goes from 0.82 to 1.00 (recount by @siriusfreak), a narrower range than before and far from a counter at 0.5.
+
 ## After the score
 
 - **With a fixed error beside it Weber's law fits best** in 100 of 135 tags, the counter in 30, a fixed error alone in 5. The median tag has 4 ms fixed, about what marking gives, and 1.8% of the gap.

@@ -47,6 +47,8 @@ So a pass rules out a course that is fixed for the day. **It does not show that 
 
 All three seasons together are 1,297 forecasts on 54 station-days, [432](../experiments/adeon/season-forecasts.csv) of 2017-2018 and [865](../experiments/adeon/later-forecasts.csv) of 2018-2020. `season_tables.py replay` scores them without the audio. The middle row was missing here until @DenisSergeevitch asked for it in review. In the simulation the last row of 2017-2018 averages +0.02 for a course fixed for the day, +0.04 for one that drifts within 3 hours and +0.12 within 20 minutes. That points to a course kept for hours, not minutes.
 
+**Could this comparison have seen attention at all?** The pool contains the neighbours, so @Anarh2404 planted attention of known size in these 1,297 forecasts ([T-2289](../experiments/pooled-course-power.md), [#2289](https://github.com/DenisSergeevitch/whales2human/pull/2289)). If half of the neighbours' link were direct attention, the last row would have shown it in 94% of draws. So the zero is not built in. It leaves room for attention that carries up to about 0.3 of the link, or nearly half if half of the neighbours' measured movement is noise. Exploratory, same recordings.
+
 ## Could the water carry them?
 
 A current moves all whales alike, and the recorders had no current meter. So we asked an ocean model how strong the currents get there: HYCOM, 1,607 moments from 1994 to 2015. It ends before our recordings, so it tells what is usual there, not what happened on the day.
@@ -70,6 +72,7 @@ The model cannot see eddies smaller than about 9 km. We also withdraw one [earli
 - A test of a response in movement must beat the group's own past, not only the listener's. In our data that leaves room for an extra correlation of at most about 0.06 on average.
 - We cannot say whose past it is. A whale heard an hour ago may be the same one again, so part of "the group's course" can be the whale's own.
 - A single reaction, a rare one, or one to a certain sound is not excluded. We used where the clicks came from, not what they were.
+- Added in [#2229](https://github.com/DenisSergeevitch/whales2human/pull/2229): [a follow-up](../theories/current/unseen-turns.md), exploratory, sets a scale for these gains. By a simple fit less than half of the variance of a two-minute mean belongs to the course that lasts, so no forecast of that course could reach a correlation above about 0.67. A minute of a neighbour tells about three quarters as much about that course as a minute of the whale itself: 0.74 (0.51 to 1.00) in 2017–2018 and 2019–2020, and 0.74 (0.62 to 1.04) in 2018–2019. The turns themselves were not seen to be shared: copying of half or more is excluded.
 
 ## Tried to break it
 
