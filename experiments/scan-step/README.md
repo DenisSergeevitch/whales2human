@@ -39,4 +39,10 @@ python3 -X utf8 -I experiments/scan-step/posthoc_diagnostics.py "$D/clall.txt" "
 python3 -X utf8 -I experiments/scan-step/posthoc_diagnostics.py "$D/clall.txt" "$D/S06" --clock-091a
 ```
 
-The first command reproduces the primary D/r/slope and gives mean-increment D `+0.002105` (95% `−0.002906` to `+0.006552`, r `.987586`), mean-pair-rate D `+0.001663` (95% `−0.004913` to `+0.006712`, r `.991797`), and left-edge median-grid D `+0.064354`, r `.923453`. The optional expanded roster verifies three added files against `called-off-dives.sha256`; this is still an incomplete 19-tag subset, not the archived 20-tag vote (including `sw16_134a` would mismatch the Dominica S06 animal, and `sw16_133b` is absent). The clock flag applies −11.23 s after 6,432 s to `sw15_091a` and sorts its click times. These are post hoc checks, not a change to the frozen decision.
+The first command reproduces the primary D/r/slope and gives mean-increment D `+0.002105` (95% `−0.002906` to `+0.006552`, r `.987586`), mean-pair-rate D `+0.001663` (95% `−0.004913` to `+0.006712`, r `.991797`), and left-edge median-grid D `+0.064354`, r `.923453`. The optional expanded roster verifies three added files against `called-off-dives.sha256` and gives 19 tags (2,583 windows, D +0.062516, r +0.916681). The clock flag applies −11.23 s after 6,432 s to `sw15_091a` and sorts its click times. These are post hoc checks, not a change to the frozen decision.
+
+An optional [Dominica alias check](results/adjacent-step.md#dominica-134ad-alias-sensitivity) joins S429C `sw16_134ad` to the pinned S06 `sw16_134aprh13.mat` after verifying pressure fit and attachment coverage. Expect 20 tags, 2,652 windows, slope −0.987459 (19/20 negative), D +0.061416 and r +0.916484.
+
+```sh
+python3 -I -X utf8 experiments/scan-step/posthoc_134ad.py "$D/clall.txt" "$D/S06" "$D/S06-extra"
+```
