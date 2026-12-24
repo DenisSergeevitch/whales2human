@@ -55,6 +55,18 @@ def read(path, digest):
     return raw
 
 
+def paired_seconds(hits):
+    bins = {}
+    for t, x, _ in hits:
+        bins.setdefault(t // FS, []).append(x)
+    count = 0
+    for lags in bins.values():
+        repeated = [d for d in lags if sum(abs(d - u) <= WIDTH for u in lags) >= 2]
+        if repeated and max(repeated) - min(repeated) >= 70:
+            count += 1
+    return count
+
+
 def detect(raw):
     left, right, third = (sosfilt(SOS, np.asarray(raw[:, i], float)) for i in (0, 2, 3))
     count, hits = Counter(), []
@@ -86,6 +98,8 @@ def detect(raw):
             count["early"] += witness(-72000)
             count["late"] += witness(72000)
     count["hits"] = len(hits)
+    count["paired_bins"] = paired_seconds(hits)
+    count["paired_witnessed"] = paired_seconds(m for m in hits if m[2])
     return hits, dict(count)
 
 def regular(gap):
@@ -130,13 +144,13 @@ def forecast(past, anchor, shift=0):
     other = approaching(past, t, x, g, shift)
     if not other:
         return "no_A"
-    a, h, supported = other
+    a, h, a_ok = other
     older = next(linked, None)
-    supported = supported and ok and last[2]
+    b_ok = ok and last[2]
     m = g
     if older and regular(p := last[0] - older[0]):
         m = (p + g) / 2
-        supported = supported and older[2]
+        b_ok = b_ok and older[2]
     aim = a + h - t
     if abs(aim - m) > 60000:
         return "far"
@@ -145,7 +159,7 @@ def forecast(past, anchor, shift=0):
     while half <= 15000 or half + h / 2 < m:
         half += h
     guesses = (m + step, m, g, (m + h) / 2, m - step, m + 3000, m - 3000, m + adjust(m, half))
-    return a, h, aim - m, supported, guesses
+    return a, h, aim - m, a_ok, b_ok, guesses
 
 
 def score(hits, name, shift, details):
@@ -159,7 +173,8 @@ def score(hits, name, shift, details):
         if isinstance(pred, str):
             stats[pred] += 1
             continue
-        a, h, offset, verified, guesses = pred
+        a, h, offset, a_ok, b_ok, guesses = pred
+        verified = a_ok and b_ok
         found = next((m for m in hits[i + 1:] if abs(m[1] - x) <= WIDTH), None)
         gap = found[0] - t if found and found[0] - t <= 900000 else None
         status = "missing" if gap is None else "underway" if gap <= 15000 else "measured"
@@ -167,7 +182,7 @@ def score(hits, name, shift, details):
         witnessed = bool(verified and gap and found[2])
         if details:
             print("row", name, shift, t, x, a, h, offset, int(verified), int(witnessed),
-                  status, gap, *guesses)
+                  status, gap, *guesses, int(a_ok), int(b_ok), int(bool(gap and found[2])))
         if status == "measured":
             rows.append((name, offset, witnessed, abs(np.asarray(guesses) - gap) / 600))
     assert sum(stats.values()) == len(hits)
@@ -229,6 +244,8 @@ def check():
     assert list(peaks(raw)) == [800000]
     raw[815000:] = 42
     assert next(peaks(raw)) == 800000
+    assert paired_seconds(hits) == 1
+    assert paired_seconds(hits[1:]) == 0
 
 
 def main():
