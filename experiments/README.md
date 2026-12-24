@@ -12007,7 +12007,9 @@ PY
 python3 -I experiments/bombyx_witness.py "$D"
 ```
 
-Expect 1,339 peaks, 763 main matches, no eligible histories in 30 blocks. The last line reads `own swapped days 0 0 0 deletions [0, 0, 0, 0] pass False`. Diagnostics give `any_four` 5, `possible_pair` 0, `missed_bound` 9 and `with_lag_limit` 1. A count absent in a date row is zero. Counterexamples and endpoint times use samples from each block start. Use the [project scores](../SOURCES.md#sbx2-bombyx2) only to check selection as described in the plan. No table needed for replay.
+Expect 1,339 peaks, 763 main matches, no eligible histories in 30 blocks. The return result reads `own swapped days 0 0 0 deletions [0, 0, 0, 0] pass False`. Diagnostics give `any_four` 5, `possible_pair` 0, `missed_bound` 9 and `with_lag_limit` 1. A count absent in a date row is zero. Counterexamples and endpoint times use samples from each block start. Use the [project scores](../SOURCES.md#sbx2-bombyx2) only to check selection as described in the plan. No table needed for replay.
+
+The later calibration uses the same command. Expect 652 peaks on four channels, 419 on five, and 392 comparable errors. Mean absolute errors in samples are `[43.317, 69.635]` for fit and copy. Of 23 blocks with a candidate pair, 10 have both measurements and eight have separated predictions. There are no paired wins. The last line gives 0, 1, 0, 0 net wins on refitting without each date in order and `pass False`.
 
 ## BOMBYX two gaps
 

@@ -43,6 +43,22 @@ Both tracks in range come from the 12:09:28 UTC file on 3 August. At file second
 
 [Final bound](https://github.com/Shalimov04/whales2human/blob/09acb689556bff2b22ce7a09d3c32da838f7edc0/experiments/bombyx-witness-plan.md) · Restoring the original limit of 12 samples per step, hence at most 24 over two, leaves **at most one block**, starting 188 s into 28 July. Its two possible endpoints differ by 43 and 40 samples. Even there we granted a hidden click without requiring distinct histories, overlap, regularity, a copy check or separate spare delays. No return was scored in either diagnostic. Neither covers a missed last click or several misses.
 
+## Does the fifth channel even distinguish individual peaks?
+
+In a [later calibration on the same material](https://github.com/Shalimov04/whales2human/blob/507481d6494860f20a5ecf9eac7a072288127b1a/experiments/bombyx-witness-plan.md#can-the-array-distinguish-even-two-isolated-peaks), we dropped the need for a train. Use three delays measured from channel 1 to predict the fourth for the **same peak**. Fit on other dates only. Across 392 peaks with an earlier complete peak in that block, the mean absolute error fell from 69.64 samples copying the previous delay to 43.32 with the fit. It fell on all four dates. This still left large errors compared to the 12 samples allowed for a match.
+
+| Date | Four channels | All five | Compared | Fit error | Copy error | Blocks with a pair | Both measured | Predictions apart | Own / swapped |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 28 July | 200 | 147 | 142 | 35.45 | 66.44 | 5 | 3 | 1 | 0 / 0 |
+| 29 July | 74 | 49 | 40 | 75.52 | 181.00 | 8 | 3 | 3 | 0 / 0 |
+| 1 August | 283 | 158 | 153 | 39.31 | 48.24 | 4 | 3 | 3 | 0 / 0 |
+| 3 August | 95 | 65 | 57 | 51.06 | 56.89 | 6 | 1 | 1 | 0 / 0 |
+| Total | 652 | 419 | 392 | 43.32 | 69.64 | 23 | 10 | 8 | 0 / 0 |
+
+Take the first separated pair per block without seeing channel 5. Of 23 pairs, 13 lacked a fifth-channel reading on at least one peak. Two more had predictions less than 32 samples apart. **None of the eight remaining pairs matched both predictions**, even when swapped. In the 01:09:19 UTC file on 29 July, eight seconds in, peaks at samples 524813 and 621303 from that boundary gave predictions −40.07 and −112.16. Channel 5 measured −47 and **+174**. The first match alone would mislead.
+
+Removing each date and refitting gave zero net wins except when removing 29 July, which gave one. We needed at least six wins on three dates in the full test and a lead in every deletion. This check fails. An independent calculation from PCM matched all four-channel candidates and fifth-channel readings including missing values. Solving the centred normal equations reproduced the scores and deletions. This measures agreement between sensors on selected sounds, with no independent encounter.
+
 ## Limits and next test
 
 The six excerpts were chosen around file-wide detection maxima. One maximum was only .097. All adjacent dates, annotations and clips belong to one development group. These are detector scores, with no verification of species, individuals, independent encounters, reception or direct arrivals. Echoes, a moving buoy, a noisy sensor or another species could all change the apparent paths. The spare channels share peak times and hardware. Selection can use future sound. Do not use these windows to estimate a response.
