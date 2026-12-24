@@ -1,0 +1,33 @@
+read: sperm bins listed twice 0, below 299 s 11048; pilot whale bins with clicks 3410, two rows in one bin 0, rows outside the stated effort 0
+A. visits 333, one bin 31, over 6 h 4, left 298
+  forward 122 visits, 89 weeks, left out {'gap': 73, 'none': 101, 'few': 2}: missing +0.1236, 95% +0.031 to +0.220
+  mirror 118 visits, left out {'gap': 72, 'none': 103, 'few': 5}: missing +0.0300, 95% -0.093 to +0.157
+  forward minus mirror +0.0935, 90% -0.030 to +0.218; share of draws at or below 0: 0.108
+  without one deployment {1: 0.111, 2: 0.162, 3: 0.121, 4: 0.147, 5: 0.104, 6: 0.14, 7: 0.115, 9: 0.124, 10: 0.118, 11: 0.095}
+  clicks: missing +0.3215, 95% +0.043 to +0.544; mirror -0.1213
+B1. Did the comparison times really start alike? Two hours before, real against comparison
+  forward: missing before in bins -0.028 (-0.056 to -0.003), in clicks -0.011 (-0.401 to +0.297); fallback used in 6 visits; comparison times a visit, median 138, least 9
+  mirror: missing before in bins +0.006 (-0.028 to +0.039), in clicks +0.165 (-0.070 to +0.362); fallback used in 10 visits; comparison times a visit, median 117, least 12
+B2. Blocks longer than a week (comparison times reach 30 days, so weeks share them)
+  2 weeks: 72 blocks, 95% +0.027 to +0.226, forward minus mirror 90% -0.035 to +0.229
+  4 weeks: 48 blocks, 95% +0.030 to +0.234, forward minus mirror 90% -0.048 to +0.243
+  8 weeks: 31 blocks, 95% +0.018 to +0.240, forward minus mirror 90% -0.062 to +0.259
+B3. Distances between scored visits
+  scored visits starting within 6 h of the one before 1, within 24 h 13
+  next pilot whale click 3 to 6 h after the last one of a scored visit: 5; within 24 h: 34
+B4. Clicks: how much of the expected and seen sum lies in the ten largest visits
+  expected 0.24, seen 0.54; without the ten with most expected +0.294
+B5. Visits, seen share against expected
+  seen: no bin with clicks 0.213 of visits, all bins 0.156; mean seen 0.533, expected 0.608; below expected 0.525
+B6. Other pilot whales 24 h either side: visits that have one, and that have none
+  another within 24 h: 51 visits, missing +0.131 (-0.010 to +0.293)
+  alone: 71 visits, missing +0.118 (-0.008 to +0.244)
+B7. All visits together, with and without sperm whales before. A start class that says less about what follows would give a loss in one group and a gain in the other
+  forward, sperm whales before: 122 visits, seen 65.0 and expected 74.1 visits full of clicks, change -9.2, missing +0.124
+  forward, none before: 99 visits, seen 19.9 and expected 11.8 visits full of clicks, change +8.1, missing -0.685
+  forward, all: 221 visits, seen 84.9 and expected 86.0 visits full of clicks, change -1.1, missing +0.012
+  forward, all: 95% -0.111 to +0.132
+  mirror, sperm whales before: 118 visits, seen 67.4 and expected 69.5 visits full of clicks, change -2.1, missing +0.030
+  mirror, none before: 103 visits, seen 15.7 and expected 11.3 visits full of clicks, change +4.4, missing -0.387
+  mirror, all: 221 visits, seen 83.1 and expected 80.8 visits full of clicks, change +2.3, missing -0.028
+  mirror, all: 95% -0.166 to +0.101
