@@ -5375,6 +5375,10 @@ to check direct travel under explicit error allowances, following
 [@9yocat-rgb's #385](https://github.com/9yocat-rgb/whales2human/blob/865dd196a9e7988838f724badaa30f42023c1da3/theories/failed/buzz-arrival.md)
 and #953. The three tables describe the same deployments.
 
+[T-312](theories/failed/zero-pause.md) checks elapsed starts, durations, labels and detection counts across all 15 tags.
+
+[T-360](theories/failed/joint-search.md) uses elapsed starts, durations, labels, initial depths and detection counts on sw17_182a/b and sw17_186a/b.
+
 ## S480C Dominica search clicks
 
 **Tiago A. Marques and the field and annotation teams**, [Estimating
@@ -5416,10 +5420,6 @@ JASA 154 (2023), §II.B. Credit Mark Johnson for the detector tools
 and the team for manual review in that study. Citation only, © ASA.
 This related study cannot verify the attribution of specific marks
 in the later table.
-
-[T-312](theories/failed/zero-pause.md) checks elapsed starts, durations, labels and detection counts across all 15 tags.
-
-[T-360](theories/failed/joint-search.md) uses elapsed starts, durations, labels, initial depths and detection counts on sw17_182a/b and sw17_186a/b.
 
 ## S441A ADRIFT encounters
 
