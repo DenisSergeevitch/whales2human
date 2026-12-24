@@ -17,6 +17,8 @@ Moving the pause cutoff from 2.0 to 2.2 seconds on S19A alone sends us back to [
 
 [First versus continuing clicks](../failed/entry-context.md) gave no consistent excess change in B’s next interval across 99 matched pairs. @ignatnikitenko ([#1690](https://github.com/DenisSergeevitch/whales2human/pull/1690)) proposes measuring pace before localized arrivals.
 
+The [entry-exposure audit](../failed/entry-exposure.md) found no positive next-gap residual after an other-role click in B’s preceding gap. Entry minus no-entry was −21.604 ms on 13 reused S01 date groups. The corrected circular-shift null omits nonestimable dates within each draw and gives a median of −19.413 ms, an observed excess of −2.191 ms and an upper-tail p of .7155. A dated post-result exploratory owner-review correction then audited mirrored tag views and matched local entry/no-entry gaps; the observed-minus-null-median excess was −1.639 ms on seven development dates and −1.967 ms on six later dates. A whole-REC shift sensitivity disrupts cross-role turn-taking and is not a local interruption test. The correction still found no positive excess and does not establish that a whale heard an entry ([#1911](https://github.com/DenisSergeevitch/whales2human/pull/1911)).
+
 [Earlier pace agreement](wearer-pace-persistence.md) increased error when predicting how much a wearer changed pace at its next marked start. Only 6 of 35 cases distinguished older and crossed pairs sufficiently, below the planned 15. This is inconclusive: the six distinguishing cases fall short of the planned support, and April 10 supplies about two-thirds of the base error.
 
 [Full correction by click four](../failed/gap-payback.md) after another role entered increased error on all seven dates. @ignatnikitenko ([#1532](https://github.com/DenisSergeevitch/whales2human/pull/1532)) proposes measuring the beat before entry on fresh localized pairs.
@@ -137,6 +139,8 @@ also failed to improve a separate wearer forecast on later dates.
 The joint change question needs a forecast before the second start,
 with recent tempo and sound arrival checked on new localized pairs.
 
+The [projected collision test](projected-clash.md) could not reliably beat a constant delay on three dates.
+
 ## When both voices return
 
 If B starts one second after A and both repeat at equal periods, B should still lag by one second. A model favoring nearly simultaneous returns predicts a smaller gap. In [the paired-return test](../../experiments/duet/README.md) (@ERuban, [#1604](https://github.com/DenisSergeevitch/whales2human/pull/1604)), we changed how the two predicted times fit together without changing either voice's individual timing distribution.
@@ -178,6 +182,8 @@ In [#2108](https://github.com/DenisSergeevitch/whales2human/pull/2108), @ERuban 
 An arriving click that was late by its own clock barely helped predict the other role’s next mark. The [timing update](../../experiments/click-bend/README.md#what-failed-before-that-observation) missed its target and hurt on both May dates. But the marks themselves raise a question. When two click times nearly coincide, are we measuring one peak twice?
 
 In a [selected comparison](../../experiments/click-bend/README.md#a-checkable-counterexample) by @ERuban ([#1766](https://github.com/DenisSergeevitch/whales2human/pull/1766)), both rows give 1.067 ms on one tag and 3.467 ms on the other. The eight other corresponding positions differ by at most 0.075 ms. The calls appear to match even when those two positions are hidden. This does not tell us which animal produced which peak. Before using agreement as evidence of identity, test whether blinded analysts can separate known mixtures from isolated clicks and then resolve the actual pair on synchronized recordings.
+
+[Gap order](../failed/phase-echo.md) did not beat the later voice alone (@ERuban · [#2204](https://github.com/DenisSergeevitch/whales2human/pull/2204)). Moving one of two marks 35 µs apart across the other changed which comparisons preserved the order, not the forecast. The [same printed starts](../../experiments/phase-echo/README.md#what-if-only-the-displayed-starts-are-rounded) also allow either order under a rounding model. Can synchronized receivers distinguish two direct arrivals from a single peak marked twice at those positions?
 
 ## Could one displaced click explain the disagreement between tags?
 
