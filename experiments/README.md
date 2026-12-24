@@ -5339,6 +5339,22 @@ No manual labels or downloaded code required.
 
 [Plan](ordered-motion/plan.md) · [Replay and results](../theories/failed/ordered-motion.md#replay). Expect 579 and 189 windows. O vs U .07709 vs .07707 then .07635 vs .07629 m/s. Rebuild forecasts independently and check alternative tag views. [Design sensitivity](ordered-motion/resolution.py) is post-score.
 
+## Rayol returns
+
+[T02 · #2604](../theories/failed/rayol-order.md) · [Plan and follow-ups](rayol-order-plan.md) · [S2604R](../SOURCES.md#s2604r-rayol-directions) · tested under Python 3.12.10 with NumPy 2.5.1 and SciPy 1.18.1. Set D to an empty directory outside the repo (about 1.85 GB of downloads) and P to the interpreter. From the repo root in a POSIX shell run
+
+```sh
+cat experiments/rayol-order.sha256 experiments/rayol-order-more.sha256 | tr -d '\r' |
+while read -r digest path; do
+  curl --fail --location --proto '=https' --retry 2 --max-filesize 230169644 "https://cian.lis-lab.fr/pub/$path" -o "$D/$path" || exit 1
+done || exit 1
+"$P" -I experiments/rayol_order.py "$D" --details
+"$P" -I experiments/rayol_order.py "$D" --more --details
+```
+
+Each run checks hashes and synthetic tests. No manual labels. Expect `all 2463 34 0`, `timing 2173 346.40106`, `order failed` and `timing failed`. With `--more` expect 15/92, `timing 2008 358.20704` and `conditional failed`. Omit `--details` for summaries only.
+
+Rows give B frame, A frame, previous witness values at A and B, readiness, first return gaps for A and B, return witnesses, success and swap flags, then five B forecasts. Times and lags in samples at 128 per ms, None for missing. Errors in ms in order toward, repeat, reverse, own, shared. Order rows give file, seed (zero for real), issued, successes and swaps. Control rows on the additional set give file, bin width in seconds, seed, ready and successes. Omit 0 is pooled, 1–4 omit the respective file in manifest order. Counters omit absent categories.
 ## Predicting another spectrum
 
 [Forecast plan](prefix-spectrum-plan.md) · [Reverse plan](reverse-spectrum-plan.md) ·
