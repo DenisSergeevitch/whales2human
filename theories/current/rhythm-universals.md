@@ -70,6 +70,15 @@ The last column weights lengths by their number of calls. The first version of t
 
 **A known exception.** [Amorim and colleagues 2020](https://doi.org/10.1016/j.dsr.2020.103254) describe a clan off southern Brazil whose long calls of 10 to 13 clicks have *descending* gaps. We read the abstract only and have no gaps from there. We found it after the first version of this page.
 
+[Caribbean follow-up](../../experiments/caribbean-terminal-transport/README.md) · Accounting for the first three gaps reduced terminal-rate error in Martinique and Saint Lucia but left residuals of +44 and +51 percentage points. The flagged opening occurred on one date per island, below the planned support floor.
+
+A [post hoc EC2 refit](../../experiments/caribbean-terminal-transport/README.md#post-hoc-ec2-comparison)
+predicted 59.9% and 60.3% longest last gaps for Martinique and Saint
+Lucia, against 53.2% and 59.8% observed. Clan composition is the leading
+rival to an island effect. The historical EC2 fit spans three unit labels
+and six dates. Assign survey clan labels independently of coda rhythm
+before comparing clans across islands.
+
 ## Do hunting clicks end late as well?
 
 Clicks are driven by air inside the head. If a series slows because air runs short, hunting clicks should slow before a pause too, though no answer is expected. A second plan was frozen for the click times of 148 tagged whales off the Azores, Norway, New Zealand, Delaware and Dominica, in the Gulf of Mexico and the Mediterranean ([S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)). 31,612 series of 20 clicks or more end in a pause of 3 s or more.
