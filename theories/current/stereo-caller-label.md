@@ -81,6 +81,8 @@ on overlapping pairs that *sound* like one whale: 19 of 22 have two directions.
   expected, p 0.21).
 - **#465 (6 key starts) and #516/#738 (S04 is mono) cannot be tested.**
 
+[Follow-up on waveform-linked late arrivals](../../experiments/stereo-path-veto/README.md) could not calibrate the registered waveform links on this same encounter. A [post hoc sensitivity](../../experiments/stereo-path-veto/README.md#wrong-donor-margin-sensitivity) showed higher recovery after removing the gate that attributes a late pulse to its own early click.
+
 ## Why this question
 
 Several listener-like timing results rest on the tables' caller roles.

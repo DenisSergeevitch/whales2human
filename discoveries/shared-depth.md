@@ -78,6 +78,7 @@ We first asked whether the group's depth *around* the time explains the effect, 
 
 ## Weak points
 
+- **Since then it [held at two more sites](shared-depth-elsewhere.md)** with a measure for whole tracks.
 - One site gives most of the data: 1,776 of 1,818 pair-minutes come from BLE, one site in another season. SAV agrees in sign on four days, WIL has too few. CHB has five, from one recording, and its vertical is doubtful. Without CHB the planned forecast gives +0.12 (0.05 to 0.24).
 - Four of the 17 station-days of the planned forecast go the other way. The heaviest is 9 June 2020 with 67 forecasts.
 - **A wrong range makes false movement.** We first wrote that it only stretches depth. That holds for a constant error. If the range is thought to grow by 1 m/s too much, a level whale 500 m deep and 1,500 m away seems to move at about 0.3 m/s. The forecast effect is about half of that.

@@ -191,6 +191,10 @@ Each run was the same single scoring.
   of these may be distant or echoes. A response limited to close callers would
   be diluted.
 
+## Cross-sensor follow-up
+
+The [cross-sensor jerk audit](../../experiments/coda-jerk-corroboration/README.md) compared the same tag’s acceleration and magnetometer around wearer and non-wearer marks. Recovery of known implanted events fell below its planned calibration gate. The original forecast result remains in force.
+
 ## Next test
 
 Use tags with synchronized audio at a higher accelerometer rate (≥ 50 Hz) so

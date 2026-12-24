@@ -48,6 +48,7 @@ The checks on tagging, turning, single pairs, size and currents were chosen afte
 
 ## Limits
 
+- By the day instead of the hour, whales near each other also move alike in six new seasons off the Bahamas, the Azores and in this gulf (+0.55 to +0.97). A seventh, Azores 2023, is too short to judge and may lie below 0. What the next season will show is undecided ([T-2551](next-collection.md)).
 - One sea, March to June of 2007 and 2008, four independent sets of tagged whales. Straight lines between GPS fixes 15 to 90 minutes apart.
 - Both programs were written by the same agent. A second agent of the same kind recounted the main number from this text alone (+0.699) and found the errors corrected above. That is no outside check. Other questions were scored on these tracks the same day.
 - Pairs were tagged near each other, so nearly all are companions. Whether strangers that meet would turn together is not known.

@@ -80,6 +80,8 @@ Half. Gap 4 of the 12 primary sharp sevens and of the 10 birth sharp sevens was 
 - **Merged voices.** A second voice in the row would add clicks and shorten gaps. But only 27 of 66 merges of neighboring calls that pass as sharp sevens have a quick fifth click, against 10 of 12 real ones on the other Caribbean dates and 23 of 30 in the development set. Merging alone does not give this pattern. A selective annotator still could.
 - **No doubled fifth clicks.** After the [10 ms gap on S62R](#another-teams-sheets) we looked for the same fault here. No call in the first table, in any of its rows, has a fourth gap below 30 ms, and leaving out calls with any gap below 15 ms does not change the result on the other Caribbean dates.
 
+**Going past five at all.** The plan promised this count too, and the page left it out until 24 December. Calls with six clicks or more, in the order of the columns of the first table: other Caribbean dates 13 / 15, 7 / 20, 29 / 154 and 25 / 825. Birth 10 / 11, 3 / 11, 3 / 65 and 13 / 520. Pacific 3 / 3, 7 / 8, 4 / 5 and 10 / 12.
+
 ## What this does not say
 
 - **A forecast for mild openings is weak.** A quick fifth click raises the chance from 4 in 825 to 13 in 154, so more than nine in ten such calls still stop before seven.
