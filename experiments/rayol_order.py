@@ -63,11 +63,11 @@ def read(p, digest):
     return hits
 
 
-def permute(hits, seed):
+def permute(hits, seed, width=10):
     def key(row):
         return hashlib.sha256(f"{seed}:{row[0]}".encode("ascii")).digest()
 
-    for _, group in groupby(hits, key=lambda r: r[0] // (10 * FS)):
+    for _, group in groupby(hits, key=lambda r: r[0] // (width * FS)):
         rows = list(group)
         for slot, donor in zip(rows, sorted(rows, key=key)):
             yield (slot[0], *donor[1:])
@@ -125,7 +125,7 @@ def close(x, y):
     return None not in (x, y) and abs(x - y) <= 6
 
 
-def run(rows, details=False):
+def run(rows, details=False, audit=None):
     totals, errors = Counter(), []
     last = [previous(rows, i, r) for i, r in enumerate(rows)]
     for i, (t, _, _, b) in enumerate(rows):
@@ -163,6 +163,8 @@ def run(rows, details=False):
         guesses = ((3*g+h)/4, g, (5*g-h)/4, (3*g+p)/4, (3*g+median(context))/4)
         if (db or 0) > 2560:
             errors.append((ok, abs(np.array(guesses) - db) / 128))
+            if audit is not None:
+                audit.append((ready, errors[-1][1], (t + da, t + db) if ok else None))
         if details:
             print("row", t, rows[j][0], a, b, int(ready), da, db, wa, wb, int(ok),
                   int(swapped), *guesses)
@@ -180,6 +182,9 @@ def check():
     assert sorted(r[1:] for r in permute(rows, 2)) == sorted(r[1:] for r in rows)
     full = rows + [(240000, 40, 0, 13), (275000, 0, 0, -12)]
     assert run(full)[0]["success"] == 1
+    audit = []
+    run(full, audit=audit)
+    assert audit[0][0] and audit[0][2] == (240000, 275000)
     changed = rows + [(217560, 0, 0, -15)] + full[4:]
     assert run(changed)[0]["success"] == 0
     for data in (rows, full, changed):
@@ -226,12 +231,61 @@ def diagnostic(orders):
             print(label, "NA")
 
 
+def challenge(args):
+    tables, marked, all_errors, history_errors = [], [], [], []
+    pins = Path(__file__).with_name("rayol-order-more.sha256").read_text("ascii")
+    for line in pins.splitlines():
+        digest, name = line.split()
+        hits = read(args.folder / name, digest)
+        audit = []
+        real, errors = run(hits, args.details, audit)
+        print(name, dict(real))
+        all_errors.extend(e for _, e in errors)
+        history_errors.extend(err for ready, err, _ in audit if ready)
+        marked.extend([(name, pair[0]), (name, pair[1])] for _, _, pair in audit if pair)
+        tab = [[real["ready"], real["success"]]]
+        for width in (10, 2):
+            for seed in range(1, 40):
+                permuted = list(permute(hits, seed, width))
+                totals, _ = run(permuted)
+                tab.append([totals["ready"], totals["success"]])
+                if args.details:
+                    print("control", name[:15], width, seed, *tab[-1])
+        tables.append(tab)
+    for name, errors in (("timing", all_errors), ("at_issue", history_errors)):
+        if errors:
+            print(name, len(errors), *(f"{e:.5f}" for e in np.mean(errors, axis=0)))
+    used = Counter(r for pair in marked for r in pair)
+    print("return frames", len(used), "decisions sharing one",
+          sum(any(used[r] > 1 for r in pair) for pair in marked))
+    totals = np.sum(tables, axis=0)
+    covered = totals[0, 0] >= 60 and all(f[0][0] for f in tables)
+    passed = True
+    for i, check_tab in enumerate([totals] + [totals - f for f in tables]):
+        if not check_tab[:, 0].min():
+            covered = False
+            continue
+        rate = check_tab[:, 1] / check_tab[:, 0]
+        for width, subset in ((10, rate[1:40]), (2, rate[40:])):
+            med, upper = sorted(subset)[19], sorted(subset)[37]
+            print("omit", i, "bin", width, "ready success", *check_tab[0],
+                  "observed median 38th", *(f"{r:.6f}" for r in (rate[0], med, upper)))
+            if i:
+                passed &= rate[0] > med
+            else:
+                passed &= rate[0] > upper and rate[0] - med >= .05
+    print("conditional", "inconclusive" if not covered else "candidate" if passed else "failed")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("folder", type=Path)
     parser.add_argument("--details", action="store_true")
+    parser.add_argument("--more", action="store_true", help="test the four additional files")
     args = parser.parse_args()
     check()
+    if args.more:
+        return challenge(args)
     parts = {}
     orders = [[] for _ in range(40)]
     pins = Path(__file__).with_name("rayol-order.sha256").read_text("ascii")
