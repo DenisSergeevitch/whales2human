@@ -295,8 +295,8 @@ where the contrast in depth comes from:
       cell on both sides of 30 m: ('sw14_114b', '1+1+3'), [(8373, 19.8), (8375, 8.5)] against 17 deeper, share of the summed x times y 0.75, of the codas above 30 m alone 0.56
       slopes inside bouts: TBB +0.178, FRUIT -0.114, JOCASTA +0.177, SAM +0.149, LAIUS -0.162, SOPH -0.004
    with the three: 215 codas, 17 above 30 m, share of the sum of squares of x between bouts 0.94
-      cell on both sides of 30 m: ('sw15_078c', '1+1+3'), [(6406, 8.8)] against 2 deeper, share of the summed x times y 0.16, of the codas above 30 m alone 0.11
       cell on both sides of 30 m: ('sw14_114b', '1+1+3'), [(8373, 19.8), (8375, 8.5)] against 17 deeper, share of the summed x times y 0.66, of the codas above 30 m alone 0.49
+      cell on both sides of 30 m: ('sw15_078c', '1+1+3'), [(6406, 8.8)] against 2 deeper, share of the summed x times y 0.16, of the codas above 30 m alone 0.11
       slopes inside bouts: TBB +0.178, FRUIT -0.114, JOCASTA +0.177, SAM +0.149, LAIUS -0.162, SOPH -0.004, TWEAK -0.302, SOURSOP -0.180
 sounds rotated and flipped inside cells, all: two-sided p 0.00035
 sounds rotated and flipped inside cells, without JOCASTA 1+1+3 of 24 April 2014: two-sided p 0.03055
@@ -306,3 +306,16 @@ surface echo inside a window of 1 / 234.375 Hz, for whales less than 3.2 m down:
    first test, i codas at the surface end 113, of them less than 3.2 m down 56
    follow-up, six whales, codas above 5 m 3
    without them: T +0.0528 [+0.0165, +0.0892]; TBB +0.021 (S 4.0, n 47), FRUIT +0.069 (S 1.9, n 26), JOCASTA +0.072 (S 19.9, n 47), SAM +0.078 (S 3.3, n 38), LAIUS +0.023 (S 1.0, n 17), SOPH +0.007 (S 1.5, n 14)
+inside bouts with other limits for the pause that ends a bout (added after publication, from a note by @DenisSergeevitch):
+   10 s: 0.93 of the contrast in depth in the six whales lies between bouts; inside bouts T +0.073 [-0.093, +0.239], with the three +0.067 [-0.091, +0.226]; TBB +0.178 (S 0.18), FRUIT -0.114 (S 0.10), JOCASTA +0.177 (S 0.88), SAM +0.149 (S 0.39), LAIUS -0.162 (S 0.30), SOPH -0.004 (S 0.38), TWEAK -0.302 (S 0.01), SOURSOP -0.180 (S 0.04)
+      of the six, enough depth range inside bouts by the planned limit (S 0.5): 1
+   20 s: 0.88 of the contrast in depth in the six whales lies between bouts; inside bouts T +0.090 [-0.017, +0.196], with the three +0.081 [-0.017, +0.179]; TBB +0.030 (S 0.41), FRUIT -0.114 (S 0.10), JOCASTA +0.155 (S 1.07), SAM +0.171 (S 0.93), LAIUS +0.023 (S 0.98), SOPH -0.004 (S 0.38), TWEAK -0.073 (S 0.14), SOURSOP -0.180 (S 0.04)
+      of the six, enough depth range inside bouts by the planned limit (S 0.5): 3, with those only T +0.116 [-0.085, +0.317]
+   30 s: 0.83 of the contrast in depth in the six whales lies between bouts; inside bouts T +0.079 [-0.003, +0.161], with the three +0.073 [-0.005, +0.150]; TBB +0.030 (S 0.41), FRUIT -0.109 (S 0.10), JOCASTA +0.155 (S 1.07), SAM +0.103 (S 2.06), LAIUS +0.023 (S 0.98), SOPH +0.035 (S 0.63), TWEAK -0.073 (S 0.14), SOURSOP -0.180 (S 0.04)
+      of the six, enough depth range inside bouts by the planned limit (S 0.5): 4, with those only T +0.087 [-0.011, +0.185]
+   60 s: 0.74 of the contrast in depth in the six whales lies between bouts; inside bouts T +0.046 [-0.044, +0.135], with the three +0.033 [-0.059, +0.125]; TBB -0.041 (S 2.00), FRUIT -0.109 (S 0.10), JOCASTA +0.103 (S 1.66), SAM +0.091 (S 2.70), LAIUS +0.023 (S 0.98), SOPH +0.035 (S 0.63), TWEAK -0.239 (S 0.35), SOURSOP -0.180 (S 0.04)
+      of the six, enough depth range inside bouts by the planned limit (S 0.5): 5, with those only T +0.047 [-0.047, +0.142]
+   120 s: 0.68 of the contrast in depth in the six whales lies between bouts; inside bouts T +0.056 [+0.003, +0.109], with the three +0.036 [-0.017, +0.090]; TBB +0.020 (S 3.95), FRUIT -0.109 (S 0.10), JOCASTA +0.103 (S 1.66), SAM +0.091 (S 2.70), LAIUS +0.023 (S 0.98), SOPH +0.035 (S 0.63), TWEAK -0.239 (S 0.35), SOURSOP -0.012 (S 1.43)
+      of the six, enough depth range inside bouts by the planned limit (S 0.5): 5, with those only T +0.058 [+0.002, +0.114]
+   300 s: 0.20 of the contrast in depth in the six whales lies between bouts; inside bouts T +0.057 [+0.007, +0.108], with the three +0.046 [-0.011, +0.103]; TBB +0.020 (S 3.95), FRUIT -0.109 (S 0.10), JOCASTA +0.086 (S 16.93), SAM +0.091 (S 2.70), LAIUS +0.023 (S 0.98), SOPH +0.035 (S 0.63), TWEAK -0.239 (S 0.35), SOURSOP -0.012 (S 1.43)
+      of the six, enough depth range inside bouts by the planned limit (S 0.5): 5, with those only T +0.058 [+0.007, +0.110]
