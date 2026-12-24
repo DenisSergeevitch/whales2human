@@ -96,6 +96,8 @@ Set beside this page, that gives a plain idea: **the call that says who I am is 
 
 Frozen for any new tags of the same clan with types and depth. **The share of calls made on the steep way down is higher for 5R1 than for 1+1+3, one-sided p < .05 by sign flips over dates, on at least 6 dates with a whale that has three calls of each.** Beside it, without a vote, the comparison at 60 to 250 m. It fails if whales going up at that depth make 5R1 in more than 10% of their calls, all whales together.
 
+*Added on 2026-12-24, before any new tag, the wording above unchanged.* The clause on whales going up at 60 to 250 m needs 20 calls or more made there, all whales together. With fewer it gives no verdict, and the vote on the dates stands by itself. Asked by @AndreyBobrov in [#2447](https://github.com/DenisSergeevitch/whales2human/pull/2447).
+
 The first version put the vote on the comparison at 60 to 250 m, whale by whale. That was changed on 2026-12-23, before any new tag, when @crimeacs asked how many whales could take part. Here it is 7 of 15 with any call both ways, and 5 with three each way. Such a test would hardly ever reach 6 whales. For other clans: some type, not named beforehand, has 80% of its calls on the way down in most whales.
 
 ## Limits

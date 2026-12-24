@@ -2,7 +2,9 @@
 
 1. Earlier whales at least 60 degrees away and at most 45 minutes before.
 2. Two whales of one recording, surely two: the pace of the others in the first half foretells the pace of a whale in the second half.
-3. Added after the score: likeness of two whales by the angle between them. 0 no relation, about 1 the same."""
+3. Added after the score: likeness of two whales by the angle between them. 0 no relation, about 1 the same.
+
+Corrected on 2026-12-24: two rows of one recording are not surely two whales, one that pauses gives two. together.py has whales heard at the same time."""
 import sys
 
 import numpy as np
