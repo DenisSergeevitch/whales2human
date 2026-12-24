@@ -44,7 +44,7 @@ So the primary group is unlike ordinary merges and not clearly separated from in
 
 ## Four birth calls do not fit
 
-The ten birth calls split. Six lie within .06 of the library. Rows 1535, 1853, 3570 and 3649 are .37 to .87 away. They may be merged, mis-marked or another type. These rows were annotated automatically.
+The ten birth calls split. Six lie within .06 of the library. Rows 1535, 1853, 3570 and 3649 are .37 to .87 away. They may be merged, mis-marked or another type. These rows were annotated automatically. All ten are [listed here](../experiments/plan-kept/found.txt), as the plan promised.
 
 If those four do not count as sevens, W04's matched birth score falls from 10/21 to **6/21 vs 1.67** expected. Applying the same rule to mild sevens gives 6/21 vs 1.00. Scores in the other two groups do not change: 7/19 vs .33 and 4/7 vs 1.00. This count was made after scoring.
 

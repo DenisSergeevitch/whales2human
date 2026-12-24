@@ -37,6 +37,7 @@ The gain is a log score: +0.065 makes the forecast about 7% better per start. In
   - 2014–2016, the caller's beat: when the other whale starts off its own beat, the link is as strong, 2.46 (1.75–3.45) ([T-1336](off-beat-join.md));
   - 2014–2015, a build-up during an exchange: the link is there in the first half too ([T-1002](../failed/sync-buildup.md)).
 
+- **Added 24 December 2026: clicks entered for both whales do not carry it either.** 2014–2016: 2.41 (2.00 to 2.89) with all of them deleted, by a rule changed once before the score ([T-2538](double-marks.md), [#2538](https://github.com/DenisSergeevitch/whales2human/pull/2538)).
 - **A sixth one carries a good part of it: shared busy moments.** @abarsegov moved everybody else's codas about within blocks of two seconds. That keeps the busy moments and loses the exact timing. It alone gives 5.5 to 6.0 of the 8.7 points of excess in 2014–2016, and 3.1 to 4.2 of 10.0 in 2018 (codas 0.2 to 1 s old). The rest is above chance when pooled, but not on 23 May 2018 alone and not without sw061b, the tag with most codas ([T-737](wearer-join.md)).
 
 ## What did not hold up
@@ -49,7 +50,7 @@ The gain is a log score: +0.065 makes the forecast about 7% better per start. In
 
 ## What is open
 
-- **Reaction, or the same moment?** Both would look like this on one tag.
+- **Reaction, or the same moment?** Both would look like this on one tag. (*Later:* [T-2507](push-from-outside.md) tried calling that people started, in dolphins. It could not decide either.)
 - **Does it exist outside the tags?** The remote result allows anything from 0.69 to 1.76 ([T-1068](remote-join.md)). Telling whales apart by pulse interval may hide part of the link: in the same bouts on the tags it goes from 2.02 to 1.43, by its frozen rule undetermined ([T-1081](listener-rule.md)). And people who mark remote recordings may miss codas that overlap.
 - **Do others join the wearer?** In 2014–2016, without the codas that look like the wearer's own, 1.38 (0.82–2.30) is left ([T-548](join-cycle.md)). On the 2018 tags it was undecided ([T-493](may-join.md)).
 - **The fastest starts,** within 0.15 s, stand out in 2014–2016, mainly on one date. In 2018 there are 4 against 4.8 expected, too few to tell ([T-1099](../failed/last-round.md)).

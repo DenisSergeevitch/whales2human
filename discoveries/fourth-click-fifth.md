@@ -25,7 +25,7 @@ Calls reaching seven clicks:
 
 Calls without a fifth click are left out, because the forecast is issued there.
 
-**Frozen verdict, other Caribbean dates: HOLDS.** With sharpness and the third gap held similar (20 ms bins), a quick fifth click multiplies the odds of reaching seven by 11.9. The 95% interval from resampled dates starts near 3 (2.9 to 3.1 over six random seeds). Its upper end is not usable, infinite with four seeds and 165 and 210 with two, because misses are so few. Without the most helpful date the ratio is 9.3. The birth gives 4.0 and is descriptive. The Pacific gives 2.9 with an interval from 0.6: UNRESOLVED.
+**Frozen verdict, other Caribbean dates: HOLDS.** With sharpness and the third gap held similar (20 ms bins), a quick fifth click multiplies the odds of reaching seven by 11.9. The 95% interval from resampled dates starts near 3 (2.7 to 3.2 over twenty random starts). Its upper end is not usable, infinite with 13 starts and 114 to 328 with the others, because misses are so few. (Corrected in [#2602](https://github.com/DenisSergeevitch/whales2human/pull/2602): 2.9 to 3.1 came from six starts that no committed command repeats.) Without the most helpful date the ratio is 9.3. The birth gives 4.0 and is descriptive. The Pacific gives 2.9 with an interval from 0.6: UNRESOLVED.
 
 | Other Caribbean dates by source | Sharp, quick fifth | Sharp, slow fifth | Mild, quick fifth | Mild, slow fifth | Odds ratio |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -42,7 +42,7 @@ The split was made after scoring. Resampling dates gives an interval from 12.6 f
 | S28V, 2018–2020 | 3 / 6 | 1 / 7 | 8 | .22 |
 | `DominicaCodas.csv`, 2005–2012 | 3 / 4 | 1 / 7 | 8 | .09 |
 
-Within S28V, the oldest dates carry most of the sharp support. How many whale groups they hold is unknown. Taken together, the recordings from 2005 on give 6/10 against 2/14, and with mild openings an odds ratio of 5.8 with an interval from 1.3. This split was suggested, after our result was public, by @sergey-nechaev in [#1473](https://github.com/DenisSergeevitch/whales2human/pull/1473), who also recounted the page with separate code. We checked it with ours. It is a description and not a new verdict.
+Within S28V, the oldest dates carry most of the sharp support. How many whale groups they hold is unknown. Taken together, the recordings from 2005 on give 6/10 against 2/14, and with mild openings an odds ratio of 5.8 with an interval from 1.3 (1.1 to 1.3 over other random starts, by the maintainer's recount). This split was suggested, after our result was public, by @sergey-nechaev in [#1473](https://github.com/DenisSergeevitch/whales2human/pull/1473), who also recounted the page with separate code. We checked it with ours. It is a description and not a new verdict.
 
 ## Another team's sheets
 
@@ -78,7 +78,9 @@ Half. Gap 4 of the 12 primary sharp sevens and of the 10 birth sharp sevens was 
 - **Other cuts.** The odds ratio on the other Caribbean dates runs from 73.9 at 110 ms to 3.5 at 150 ms. With 10 ms bins for the third gap it is 10.6.
 - **Not only faster calls.** Calls that go on also have a somewhat shorter third gap (upper median 116 ms against 126 ms after sharp openings, 130 against 150 after mild ones), which is why the planned ratio holds it similar. Also holding gaps 1 + 2 similar (100 ms bins) gives 36.6, and comparing only within a date gives 17.7. These strata are thin, so read the direction and not the size.
 - **Merged voices.** A second voice in the row would add clicks and shorten gaps. But only 27 of 66 merges of neighboring calls that pass as sharp sevens have a quick fifth click, against 10 of 12 real ones on the other Caribbean dates and 23 of 30 in the development set. Merging alone does not give this pattern. A selective annotator still could.
-- **No doubled fifth clicks.** After the [10 ms gap on S62R](#another-teams-sheets) we looked for the same fault here. No call in the first table, in any of its rows, has a fourth gap below 30 ms, and leaving out calls with any gap below 15 ms does not change the result on the other Caribbean dates.
+- **No doubled fifth clicks.** After the [10 ms gap on S62R](#another-teams-sheets) we looked for the same fault here. No call in the first table, in any of its rows, has a fourth gap below 29 ms (one Pacific call has 29.8), and leaving out calls with any gap below 15 ms does not change the result on the other Caribbean dates.
+
+**Going past five at all.** The plan promised this count too, and the page left it out until 24 December. Calls with six clicks or more, in the order of the columns of the first table: other Caribbean dates 13 / 15, 7 / 20, 29 / 154 and 25 / 825. Birth 10 / 11, 3 / 11, 3 / 65 and 13 / 520. Pacific 3 / 3, 7 / 8, 4 / 5 and 10 / 12.
 
 ## What this does not say
 
