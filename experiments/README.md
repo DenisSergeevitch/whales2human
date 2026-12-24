@@ -43960,7 +43960,7 @@ All samples: `people` and `strangers` with `--draws 100`, then `people` with `--
 
 ## T02 AMI addressee pace control
 
-[Results and replay](ami-addressed-opening/README.md) · [Frozen plan](ami-addressed-opening/plan.md). Python 3.11+ and the verified [S1533A](../SOURCES.md#s1533a-ami-meetings) ZIP. Expected 294 issues and 12 complete addressee–bystander pairs.
+[Results and replay](ami-addressed-opening/README.md) · [Frozen plan](ami-addressed-opening/plan.md). Python 3.11+ and the verified [S1533A](../SOURCES.md#s1533a-ami-meetings) ZIP. After the [punctuation correction](ami-addressed-opening/README.md#post-scoring-punctuation-correction), expect 366 issues, 30 complete pairs on eight teams, 19 earlier-cue pairs on seven teams and interaction +.035935 (14/256 whole-team sign flips). The report preserves the original 294 issues and 12 pairs.
 
 ## T-472 Search clicks and vertical travel
 

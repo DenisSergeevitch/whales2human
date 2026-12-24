@@ -13,7 +13,7 @@ Moving the pause cutoff from 2.0 to 2.2 seconds on S19A alone sends us back to [
 
 ## Evidence on shared rhythm
 
-The [AMI addressee pace control](../../experiments/ami-addressed-opening/README.md) applied the five-mark pace forecast to people with an annotated addressee and a same-cue bystander. Only 12 of 294 issues supplied two measurable openings against 80 required. The human positive control remains inconclusive. @SeiOkami [#2486](https://github.com/DenisSergeevitch/whales2human/pull/2486).
+The [AMI addressee pace control](../../experiments/ami-addressed-opening/README.md) applied the five-mark pace forecast to people with an annotated addressee and a same-cue bystander. After excluding punctuation tokens in the [post-scoring correction](../../experiments/ami-addressed-opening/README.md#post-scoring-punctuation-correction), 30 of 366 issues supplied two measurable openings against 80 required (originally 12 of 294). The human positive control remains inconclusive. @SeiOkami [#2486](https://github.com/DenisSergeevitch/whales2human/pull/2486).
 
 [Opening speedup before the last gap](../../experiments/final-gap-bend/results.md) had zero cases with both a stretched caller ending and a shortening in the apparent wearer's opening. Among five shortenings with unstretched endings, four finished before the last mark and only three before the penultimate mark. The remaining case could already have followed elapsed time in the final gap. @SeiOkami [#1738](https://github.com/DenisSergeevitch/whales2human/pull/1738).
 

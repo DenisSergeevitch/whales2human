@@ -12,7 +12,7 @@ from xml.dom.minidom import parseString
 from zipfile import ZipFile
 
 PIN = "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d"
-EXPECTED = "2cc77e0a4cc9b42192525c04e5438f2ba61b7ec17c7893b0e280ddbcf0eff5c3"
+EXPECTED = "e5e2f4b95daeee83b3f4ec57d09edc58f04c649aa01c953f67bc65f87b5af7d9"
 TEAMS = {
     "ES2008": "ab", "ES2009": "cd", "IS1000": "a", "IS1001": "abc",
     "IS1003": "bd", "IS1006": "bd", "IS1008": "abcd", "TS3005": "ab",
@@ -56,7 +56,7 @@ def onsets_and_ends(archive, session, role):
     timed = {}
     latest = 0
     for i, node in enumerate(words):
-        if node.tagName == "w":
+        if node.tagName == "w" and node.getAttribute("punc") != "true":
             start = node.getAttribute("starttime")
             try:
                 ticks = micros(start), micros(node.getAttribute("endtime"))
@@ -242,6 +242,9 @@ def main(path):
         for signs in product([-1, 1], repeat=len(values))
     )
     print(f"Matched {len(rows)} issues, {len(pairs)} complete pairs, {len(team_effects)} teams")
+    decoys = [row for row in pairs if row[5] is not None]
+    print(f"Older-cue comparison: {len(decoys)} complete pairs, "
+          f"{len({row[0][:-1] for row in decoys})} teams")
     print(f"Timing exclusions {dropped}; interaction {total / len(values):+.6f}; flips {extreme}/{2**len(values)}")
     print(f"Case SHA-256: {signature}")
 

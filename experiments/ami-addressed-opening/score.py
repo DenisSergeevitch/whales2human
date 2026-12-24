@@ -73,7 +73,7 @@ def read_session(archive, session):
         times = {}
         last = Decimal(0)
         for i, word in enumerate(word_root):
-            if word.tag != "w":
+            if word.tag != "w" or word.get("punc") == "true":
                 continue
             left = Decimal(word.get("starttime", "NaN"))
             right = Decimal(word.get("endtime", "NaN"))
