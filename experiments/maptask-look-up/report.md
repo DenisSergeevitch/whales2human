@@ -2,7 +2,7 @@
 
 T-1533 human methods follow-up · @SeiOkami with OpenAI Codex · 2026-12-24 · [#2515](https://github.com/DenisSergeevitch/whales2human/pull/2515) · [Parent content test](../../theories/failed/content-test.md) · [Registered plan](https://github.com/SeiOkami/whales2human/blob/982a8e5de1a1556d8f86c0e012dade82a83a15a2/experiments/maptask-look-up/plan.md)
 
-**Inconclusive.** In the 31 dialogues where eye contact was allowed, the nominal annotation clock supplied 3,101 eligible continued-down control issues and zero eligible look-up issues. The 15 blocked-eye-contact dialogues supplied 805 controls and zero look-ups. No dialogue yielded the matched comparison in both giver gaze states at any clock. We stopped before comparing later speech outcomes.
+**Inconclusive.** In the 31 dialogues where eye contact was allowed, the nominal annotation clock supplied 3,101 eligible continued-down control issues and zero eligible look-up issues. The 15 blocked-eye-contact dialogues supplied 805 controls and zero look-ups. No dialogue yielded the matched comparison in both giver gaze states at any registered clock. We stopped before comparing later speech outcomes. A post hoc check found that the released annotations cluster look-up times at word, silence and noise boundaries, leaving the timing needed for this forecast unresolved.
 
 ## Coverage and comparison
 
@@ -14,13 +14,27 @@ The forecast was whether the giver spoke first in the next 1.50 s. Each issue fe
 | 0 | 0 / 3,101 | 0 / 0 | 0 / 805 | 0 / 0 |
 | +0.10 | 7 / 3,071 | 1 / 6 | 1 / 801 | 0 / 1 |
 
-The pairs in the table precede the rule requiring both gaze strata within a dialogue. The 12 allowed pairs at −0.10 s split 6/6 across route-and-participant components (q3, q7) and (q4, q8), all with the giver initially down. At +0.10 s the one allowed pair with the giver up belonged to (q3, q7), which also supplied three down-gaze pairs. The other component supplied three down-gaze pairs. The registered minimum was five allowed dialogues with both strata and ten pairs per stratum in each component. Neither component had a dialogue with both strata at any clock. Both components also missed the blocked-eye-contact floor. The comparison and its planned uncertainty estimates could therefore not be calculated.
+The pairs in the table precede the rule requiring both gaze strata within a dialogue. The 12 allowed pairs at −0.10 s split 6/6 across route-and-participant components (q3, q7) and (q4, q8), all with the giver initially down. At +0.10 s the one allowed pair with the giver up belonged to (q3, q7), which also supplied three down-gaze pairs. The other component supplied three down-gaze pairs. The registered minimum was five allowed dialogues with both strata and ten pairs per stratum in each component. Neither component had a dialogue with both strata at any registered clock. Both components also missed the blocked-eye-contact floor. The comparison and its planned uncertainty estimates could therefore not be calculated.
 
-Paired gaze tracks covered 46 reused dialogues. At the nominal clock the speech checks rejected 56,496 grid times on speaker identity or pause age and 20,200 on activity in the pause. Among later exclusions, 321 had unusable giver gaze, 775 had unusable follower starting gaze, 36 failed the follower transition screen, and ten otherwise eligible issues had missing follow-up. An additional 66 lacked speech history. The structural scan before registration counted 1,122 adjacent follower map-down to up transitions in eye-contact dialogues before any speech or gaze-window screens. Availability in the archive did not imply availability at the registered forecast time.
+Paired gaze tracks covered 46 reused dialogues. At the nominal clock the speech checks rejected 56,496 grid times on speaker identity or pause age and 20,200 on activity in the pause. Among later exclusions, 321 had unusable giver gaze, 775 had unusable follower starting gaze, 36 failed the follower transition screen, and ten otherwise eligible issues had missing follow-up. An additional 66 lacked speech history. The structural scan before registration counted 1,122 adjacent follower map-down to up transitions in eye-contact dialogues before any speech or gaze-window screens. The timing check below examines why these transitions do not produce eligible issues.
 
 The [first implementation](https://github.com/SeiOkami/whales2human/commit/b723ec73b56319268c6787bf947842f5d98eba8a) stopped at a reversed gaze interval before constructing issues. Two readers then rejected all 85 such gaze records and masked the span between their bounds as unknown. The [fix](https://github.com/SeiOkami/whales2human/commit/2ffab07aa5f29553796837239533252599dbc4a4) preceded scoring and left the forecast, matching, and support rules intact. The readers also ignored zero-duration records. No uncertain interval supplied evidence of a look up.
 
-The result leaves human visual feedback unresolved. A deciding test needs independently synchronized gaze and speech with more silent look-ups immediately after the original giver speaks, observed under both giver gaze states within the same dialogues. Raw audio, video and an independent arrival or visibility check are unavailable in this release. The dialogues already informed T-1533 and related human comparisons. No whale finding changes.
+## Post hoc boundary timing check
+
+2026-12-24 · [Owner review](https://github.com/DenisSergeevitch/whales2human/pull/2515#pullrequestreview-6490285192)
+
+The owner found 1,103 of 1,109 contiguous follower look-ups in the eye-contact dialogues within 0.1 ms of a word, silence or noise boundary on either speaker's track. Our independent check sorts the released gaze marks by start and end time, then finds adjacent positive-duration down and up intervals that share an endpoint. It finds **1,094 of 1,100** within 0.1 ms of a boundary. The scorer's normalization of the gaze intervals gives **1,107 of 1,113**. The counts depend on how adjacent gaze marks are represented, with six look-ups outside the boundary band in each count. For comparison, drawing one random signed offset of 0.05–0.30 s per dialogue in each of 1,000 draws gave a mean of **0.913** aligned look-ups out of 1,100, with a range of 0–5. The draw preserves within-dialogue gaze timing. The clustering concerns the released timestamps, and its origin cannot be established from this archive.
+
+Across all 46 dialogues, both speakers had no word or noise in progress at the timestamp of **286** such look-ups. Of those, **264** lay within 0.1 ms of a word or noise ending, including **87** exactly at the giver's word end. A look-up timed exactly at that word end cannot meet both registered rules. The first eligible issue is at least 0.25 s after the word end, and the look-up must be strictly inside its preceding 0.25 s. The released times consequently cannot establish when those movements occurred within the forecast window. As a stress test, shifting the follower gaze alone by −2 s and +2 s produced 75 and 72 eligible cue issues in eye-contact dialogues, respectively, before matching. Those shifts demonstrate sensitivity to the time convention. They supply no evidence about the true shift or the giver's later speech.
+
+The zero eligible count in the original replay describes the intersection of the registered windows with these annotations. The prevalence of genuinely silent look-ups remains unknown, and the released timing does not support this forecast. A follow-up needs gaze timed independently from the original video, with its clock aligned to speech, or another corpus with independently timed gaze and speech. It also needs eligible observations under both giver gaze states. The reused dialogues and lack of a verified visibility check limit the human interpretation. No whale finding changes.
+
+Reproduce the diagnostic using the same pinned ZIP. The script checks boundary alignment directly from the annotations and reuses the frozen eligibility code for the ±2 s perturbation. It computes no match or speech outcome.
+
+~~~sh
+python -I -X utf8 experiments/maptask-look-up/boundary.py --input MAP_TASK_ZIP
+~~~
 
 ## Replay
 
@@ -31,4 +45,4 @@ python -I -X utf8 experiments/maptask-look-up/score.py --input MAP_TASK_ZIP
 python -I -X utf8 experiments/maptask-look-up/check.py --input MAP_TASK_ZIP
 ~~~
 
-Expect zero nominal look-up issues in both eye-contact conditions and zero dialogues supporting both giver gaze strata on every clock. For a row-by-row comparison, use the scorer's `--audit` and the checker's `--compare-audit` with the same private filename.
+Expect zero nominal look-up issues in both eye-contact conditions and zero dialogues supporting both giver gaze strata on every registered clock. For a row-by-row comparison, use the scorer's `--audit` and the checker's `--compare-audit` with the same private filename.

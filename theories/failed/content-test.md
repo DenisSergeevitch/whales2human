@@ -106,6 +106,6 @@ We tried 21 statistics and 7 kinds of symbol on the building half, all listed in
 
 **What would settle more:** about three times as many pairs from new encounters, or callers confirmed on two tags so that copying can be tested as well.
 
-Human methods follow-up: [Map Task follower gaze](../../experiments/maptask-look-up/report.md) asks whether the giver yields the floor after the follower looks up. The registered comparison lacked matched gaze opportunities.
+Human methods follow-up: [Map Task follower gaze](../../experiments/maptask-look-up/report.md) asks whether the giver yields the floor after the follower looks up. The released gaze times cluster at speech-annotation boundaries and cannot support the registered comparison. That forecast needs independently timed gaze from the source video or another corpus.
 
 [Test](../../experiments/content_test.py) · [Whale output](../../experiments/content-test-whales.txt) · [Building half](../../experiments/content-test-build.csv) · [Confirmation](../../experiments/content-test-confirm.csv) · [Review checks](../../experiments/content-test-review.txt) · [Credit](../../SOURCES.md#s1533m-map-task-dialogues) · [Log](../../LOG.md)
