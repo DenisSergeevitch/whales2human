@@ -1,4 +1,5 @@
 # Reproduce the findings
+[T-2695 quiet listener coda restart](quiet-listener-restart/plan.md) · Plan only; new identity-linked sound/movement records and a data partner remain pending. Require 18 independent encounter/whale components (6 development, 12 held out), >=80% exact-rule power at RR=2, and a component-bootstrap interval above 1 before support. All prior-test recordings are excluded.
 
 [Replay the four-second phase forecast](../theories/current/phase-history.md#replay) on 18 SADEON files.
 
