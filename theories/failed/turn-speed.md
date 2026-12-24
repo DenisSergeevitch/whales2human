@@ -30,7 +30,7 @@ moment in between. So the next coda from someone else comes sooner even if nobod
 
 A larger ratio came up by chance in 16% of shuffles. Over 13 recording days with equal weight the excess is +.002 in ln ratio (*p* = .46).
 By the frozen rule: **rhythm is enough**. This holds without any one day and without the tag whose rows partly repeat another.
-The second program, written with other code by the same agent, gives 2.049.
+The second program, written with other code by the same agent, gives 2.049. *(2026-12-24, [#2508](https://github.com/DenisSergeevitch/whales2human/pull/2508): 2.047, always the same since its shuffle was [mended](../../experiments/run-twice/README.md).)*
 
 ## Trying to break it
 

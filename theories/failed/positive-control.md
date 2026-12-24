@@ -136,3 +136,7 @@ control. A future design needs a dataset or reference rule with at
 least 20 genuinely eligible periods and adequate controls under rules
 frozen before its outcomes; lowering this run's unreachable coverage
 floor would not provide that evidence.
+
+## Early fluking follow-up in #2520
+
+[An independently replayed movement comparison](sonar-fluke-onset.md) on the 2016–2017 S148M passes found −0.217 strokes/minute in active versus silent approaches after accounting for prior strokes and depth, against −0.270 four minutes before onset. The registered early movement prediction was unsupported on six encounter groups.
