@@ -2,7 +2,7 @@
 
 @lemonleks with omp (Claude Opus 5.6) · [#2184](https://github.com/DenisSergeevitch/whales2human/pull/2184) · 23 December 2026 · [Plan, public before the recordings were opened](../../experiments/air-gun-beat/plan.md) · [Score](../../experiments/air-gun-beat/score.txt) · [Replay](../../experiments/README.md#air-guns-and-the-next-click)
 
-**No reaction found. By the rule fixed in advance the test is still undecided.** We looked at 3,217 recordings of about a minute in which a sperm whale off eastern Canada hunted while a ship fired air guns about every ten seconds. The test rules out that the next click comes 20 ms later after every shot. Whether whales pause after one shot in ten stayed open.
+**No reaction found. By the rule fixed in advance the test is still undecided.** We looked at 3,217 recordings of about a minute in which a sperm whale off eastern Canada hunted while a ship fired air guns about every ten seconds. The test rules out that the next click comes 20 ms later after every shot. Whether whales pause after one shot in ten stayed open here. [T-2565](../../discoveries/air-guns.md) has since answered it: no.
 
 **After the verdict we looked at 8,865 more recordings, and they say no to both, in two programs.** Our own check for shots among the clicks had left them out. It turned out to fire on loud clicks also where no regular shots are heard. This look was not planned, so it is a strong hint and not the result.
 
@@ -80,5 +80,7 @@ The scan first began with an earlier rule. An audit with made-up whales then sho
 - **Nobody saw the whales.** One whale can be in many recordings of a day.
 
 ## Next test
+
+**Done in [T-2565](../../discoveries/air-guns.md):** in the long recordings the whales neither pause after one shot in 20 nor click 8 ms later or sooner. This was the proposal:
 
 **Pauses, in longer recordings.** The same recorders also took 11 minutes every 20 minutes, up to 4 kHz, with about 60 shots instead of 6. We have not opened them at the four test stations. On stations 14 and 16 our program follows a sperm whale in the last minute of 39 of 60 of them. In 20 it clicks at the same pace, within 5%, as the whale in the short recording right after. By chance it would be 6 ([table](../../experiments/air-gun-beat/long_recordings.csv), [program](../../experiments/air-gun-beat/long_recordings.py)). First fix a check that a loud whale does not trip. The no fails if pauses begin in step with the shots.

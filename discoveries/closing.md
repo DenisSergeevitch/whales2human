@@ -55,6 +55,12 @@ Both Pacific figures come from a [rebuild from the text](../experiments/from-wor
 
 The Pacific comparison shrinks to **86.3% versus 70.8%** when all 28 matched dates count equally. Nine dates favored the forecast, eighteen tied and one favored the peers. No separate Galápagos call met the matching conditions. The raw fraction includes many calls that were short enough to succeed at click nine regardless of their gaps.
 
+One Pacific comparison call appeared 15 times. With each row allowed
+[one use across both roles](closing-disjoint.md), at most 71 pairs fit.
+In every such set the side that slowed has 6 to 10 more endings within
+two clicks. Without both field efforts below, one pair carries the
+minimum of +1 in 41 pairs.
+
 Split by vocal clan, the Pacific advantage over peers comes from two field efforts: Palindrome calls from Galápagos in 2013 (42/42 against 32.00) and Short calls from Ogasawara in 2007–2008 (8/11 against 0.83). Everything else scores 64/66 against 64.00, and Rapid-Increasing ties its peers at 17/18 against 17.00. This re-splits the same rows ([T-46](../theories/failed/clan-shared-ending.md), [#46](https://github.com/DenisSergeevitch/whales2human/pull/46)).
 
 The [retagged Dominica reproduction](closing-retagged.md) preserved the frozen rule on the same encounters and passed its preregistered date-robustness criteria. It supports annotation reproducibility, not independent biological replication.

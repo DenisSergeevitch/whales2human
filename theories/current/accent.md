@@ -6,6 +6,8 @@
 
 *Later, 24 December 2026:* the Pacific part is questioned by [T-2419](clan-name-leak.md). Most Pacific days got their clan name from their own calls, and speed counted there. With days named by rhythm alone the link is weaker and undecided. The eight Caribbean families (+.48) are not touched.
 
+*Also later, 24 December 2026:* the clans of families 4, 5, 12, 15, 16 and X are given in the supplement of the paper. Seven of the nine Caribbean groups are families of one clan, EC2, and speed carries over among them too (+.51, p .029). So the second test holds for groups of whales and does not speak for clans. See [T-2657](accent-one-clan.md).
+
 ## Why ask
 
 [T-1685](https://github.com/DenisSergeevitch/whales2human/pull/1685) found that the calls of one clan with the same number of clicks resemble each other. That could be a list of like calls, learned one by one. Or it could be a manner of clicking that shapes every call. A manner must carry over to lengths that were not used to learn it. Then a whale could place a stranger by a call it has never heard before.

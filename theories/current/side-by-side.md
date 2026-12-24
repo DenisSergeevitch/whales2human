@@ -133,7 +133,7 @@ At a bottom recorder, [#1545](https://github.com/DenisSergeevitch/whales2human/p
 ## What this does and does not show
 
 - **It is about search clicks, not codas.** Whales that call in codas do start together more often than chance ([#548](https://github.com/DenisSergeevitch/whales2human/pull/548), [#737](https://github.com/DenisSergeevitch/whales2human/pull/737)).
-- **A loud sound from outside** did not delay the next click by 20 ms either: [T-2184](air-gun-beat.md) tested that with air-gun shots.
+- **A loud sound from outside** did not delay the next click either, not by 20 ms ([T-2184](air-gun-beat.md)) and not by 8 ms ([T-2565](../../discoveries/air-guns.md)). Both tested it with air-gun shots.
 - **It does not show that they ignore each other.** They may respond in other ways, by turning or diving.
 - **Distances between the whales are unknown,** so a stronger effect of the nearest neighbour may be diluted. With only the whale closest in direction, the beat gives p = 0.06.
 - **Three encounters, one season, one archive.**

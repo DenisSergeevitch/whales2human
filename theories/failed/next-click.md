@@ -100,6 +100,7 @@ Some clocks stay unchecked. We have no sensor file for 078d and the tags of 2018
 
 - **Not that they do not hear each other.** If the clicks were marked from each tag's own audio, the shared ones show that the sound arrived at the other tag in those minutes. Whales may listen without shifting a click.
 - **Not every kind of response.** The test mostly misses a change of 1 or 2 ms. It cannot see a skipped click, a response in a few minutes only, or an effect with two preferred positions. The plants showed that.
+- **A dodge at near-collisions only.** The score fits one smooth wave and finds a planted 30 ms dodge after near-collisions in 4 of 40 tries. [T-2655](near-collision.md) looked for it on these tags with a narrower score and saw none.
 - **Nothing about most of 19 March 2015 at the level of single clicks.** Of 30 hours in six pairs, 12 have a measured clock.
 - **Not a perfect lock.** Leaving out shared clicks also removes a listener who matches the partner's arrivals almost exactly. In a simulation with a scatter of 2 ms all such clicks were left out, with 4 ms about half, with 10 ms 6%. The minutes left out are probably also those when the whales were closest.
 - **Not free of every shared click.** On the Norway pair ten half minutes still have 20 to 24% of their clicks at one delay. Such a rest favours a false pass, and there was none.
