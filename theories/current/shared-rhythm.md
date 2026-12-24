@@ -242,6 +242,10 @@ A [test of recovering a quieter pulse](../failed/array-shadow.md) failed on digi
 
 The [Hawaii sonar test](pacific-arrival.md) found four close forecasts in a single minute and no qualifying pair on either reserved date. The social question remains open.
 
+<a id="mirror-angle"></a>
+
+One monitored speaker gave [two candidate arrivals](../failed/mirror-angle.md). The other three sensors recovered the gap at a fourth 64/64 times on one playback but only 16/40 on the next. Before counting a second caller, test the rate of false alarms on single broadcasts and recovery on two independently timed sources in a different deployment.
+
 A [relative level and delay check](../failed/level-delay.md) found no joint passes among 114 May comparisons at the primary settings. Removing clipped positions alone gave one vote on one date. Caller assignment still needs independently measured paths.
 
 A [quick second click test](paired-opening.md) at the next start missed the development support floor. Even an apparent gain at that time would leave the earlier decision to enter unresolved.
