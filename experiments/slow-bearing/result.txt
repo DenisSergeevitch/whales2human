@@ -1,0 +1,112 @@
+Bouts, files, dates 1069 890 290
+Bouts without tracks 591
+Tracks in bout files 575
+Unmatched drifts and tracks in bout files 0 0
+Parent 2022+2024 pairs/files/weeks 356 225 47 score 9.6e-05 Counter({'partial': 98, 'both': 95, 'after': 88, 'before': 75})
+Parent 2023 pairs/files/weeks 169 117 22 score 0.146523 Counter({'both': 64, 'partial': 39, 'before': 37, 'after': 29})
+Separate side window False
+Pair funnel Counter({'no_pre': 455, 'no_post': 99, 'scored': 73, 'angle': 42})
+Bouts, tracks, files, dates 69 68 64 53
+Key SHA256 f2f6912d4f73053bcba01b2353fdbf32124664413a97e9300e4cd47ccd7c15f8
+Increase, tie, decrease 42 0 31
+No follow-up by caller side Counter({-1: 50, 1: 49})
+Follow-up by caller side Counter({1: 41, -1: 32})
+pre                       73 pairs 35 weeks +0.030857 [-0.238595,+0.321244]
+post                      73 pairs 35 weeks +0.007452 [-0.279099,+0.282075]
+change                    73 pairs 35 weeks -0.023405 [-0.433860,+0.379790]
+Shift count 115
+paired real               44 pairs 25 weeks +0.102867 [-0.600155,+0.728677]
+paired displaced          44 pairs 25 weeks -0.101350 [-0.390855,+0.187952]
+paired difference         44 pairs 25 weeks +0.204217 [-0.668792,+0.989128]
+Drop one week -0.108799 to +0.072230
+AMAR511                   25 pairs 16 weeks +0.116667 [-0.557714,+0.811677]
+omit AMAR511              48 pairs 19 weeks -0.141360 [-0.646257,+0.305719]
+AMAR700                   24 pairs  9 weeks -0.019352 [-0.393896,+0.372502]
+omit AMAR700              49 pairs 26 weeks -0.024808 [-0.543546,+0.503910]
+AMAR370                   24 pairs 10 weeks -0.251167 [-1.099167,+0.505383]
+omit AMAR370              49 pairs 25 weeks +0.067700 [-0.383743,+0.544000]
+single                    55 pairs 31 weeks -0.250188 [-0.903254,+0.316709]
+clear                     19 pairs 15 weeks -0.581000 [-1.417375,+0.068017]
+early original            69 pairs 35 weeks +0.033952 [-0.375624,+0.438099]
+early shifted             69 pairs 35 weeks +0.189095 [-0.273910,+0.608905]
+Lost, sign reversals, changed values 4 6 9
+late original             68 pairs 33 weeks -0.045934 [-0.480838,+0.394962]
+late shifted              68 pairs 33 weeks -0.054672 [-0.479852,+0.378816]
+Lost, sign reversals, changed values 5 2 9
+end original              43 pairs 25 weeks +0.105467 [-0.592420,+0.706873]
+end shifted               43 pairs 25 weeks -0.267200 [-0.867737,+0.233630]
+Lost, sign reversals, changed values 30 15 40
+2022-05-07 1 +0.18000
+2022-05-26 3 -0.26000
+2022-06-05 1 +1.06000
+2022-06-12 1 -1.26000
+2022-06-13 1 +0.22000
+2022-06-19 1 -0.50000
+2022-07-07 1 +0.56000
+2022-07-17 1 +2.88000
+2022-07-24 1 +0.32000
+2022-07-31 1 -0.50000
+2022-08-03 1 -0.12000
+2022-08-09 1 -0.62000
+2022-08-21 1 -0.84000
+2022-09-01 1 -4.02000
+2022-09-04 2 +0.54000
+2022-09-08 1 +0.74000
+2022-09-17 1 +1.08000
+2022-09-19 1 +0.22000
+2022-09-20 1 +1.48000
+2022-10-11 1 +2.74000
+2022-11-29 1 -0.18000
+2022-11-30 1 -5.32000
+2023-05-31 1 -0.54000
+2023-06-08 1 +0.56000
+2023-07-25 1 -0.62000
+2023-08-03 3 -1.10000
+2023-08-05 1 +0.32000
+2023-08-07 2 +0.27000
+2023-08-08 1 -0.64000
+2023-08-13 5 -0.81000
+2023-08-17 3 +1.14000
+2023-08-25 1 -0.52000
+2023-08-29 3 +0.20667
+2023-09-02 1 +0.36000
+2023-09-12 1 +0.18000
+2024-06-11 1 -6.34000
+2024-06-12 2 -0.21000
+2024-06-13 1 -0.40000
+2024-06-15 1 -1.14000
+2024-06-17 1 +0.70000
+2024-06-21 1 +0.14000
+2024-07-19 3 +0.47000
+2024-07-23 1 -0.74000
+2024-08-03 1 +1.74000
+2024-08-11 1 -4.32000
+2024-08-14 2 +2.15000
+2024-08-15 2 -0.02000
+2024-08-17 1 -0.50000
+2024-08-18 1 -0.16000
+2024-09-01 1 -0.26000
+2024-09-04 2 +0.76000
+2024-11-05 1 -0.90000
+2024-11-21 1 +1.26000
+Separate side window True
+Pair funnel Counter({'no_pre': 530, 'no_post': 72, 'scored': 37, 'angle': 30})
+Bouts, tracks, files, dates 36 35 34 32
+Key SHA256 a0894065694242128bf3bc7c27c2d078834aa88e9be4123e29868782b7859a82
+Increase, tie, decrease 21 0 16
+No follow-up by caller side Counter({1: 37, -1: 35})
+Follow-up by caller side Counter({1: 24, -1: 13})
+pre                       37 pairs 27 weeks +0.046049 [-0.252846,+0.386793]
+post                      37 pairs 27 weeks +0.185000 [-0.080005,+0.464083]
+change                    37 pairs 27 weeks +0.138951 [-0.383894,+0.651728]
+Shift count 52
+paired real               17 pairs 17 weeks +0.383529 [-0.676471,+1.238824]
+paired displaced          17 pairs 17 weeks -0.307431 [-0.765806,+0.163330]
+paired difference         17 pairs 17 weeks +0.690961 [-0.640341,+1.772558]
+Common pairs, changed sides, changed scores 37 0 0
+Original on common pairs  37 pairs 27 weeks +0.138951 [-0.383894,+0.651728]
+Post-score: only complete windows
+primary                   71 pairs 34 weeks -0.008113 [-0.418271,+0.400983]
+paired difference         42 pairs 24 weeks +0.265476 [-0.606348,+1.072148]
+separate                  35 pairs 26 weeks +0.165192 [-0.387702,+0.691370]
+paired difference         17 pairs 17 weeks +0.690961 [-0.640341,+1.772558]

@@ -4,7 +4,7 @@ Male sperm whales make *slow clicks*, one every 5 to 8 seconds. They are thought
 
 **Nor do they answer in kind.** Another whale slow-clicks in 13.2% of the recordings with a bout, and in 14.3% of the recordings 15 to 45 minutes away.
 
-**Nor do they swim towards him or away.** 356 whales followed by direction: 0.00 (-0.13 to +0.13), where +1 would mean that all head his way.
+**No strong net drift toward him or away across whole tracks.** Across 356 bout–track pairs the score was 0.00 (−0.13 to +0.13), where +1 would mean that all measured drifts point toward the caller’s side.
 
 The first two came out as predicted, on two years kept aside for the test. So the first slow click of a whale tells nothing we could detect about what the whales around it do in the next minute. It may still mean something: we tested hunting whales, a few minutes and one place.
 
@@ -38,6 +38,8 @@ The recorder follows a whale only by direction. That is enough: a whale that swi
 | Whales of other days instead | -0.01 | |
 
 If a fifth of the listeners swam towards him, the test would find it in 84% of trials, a tenth in only 31%. So a few may do it. A turn that comes later than the 5 or 9 minutes of a recording is not seen either.
+
+**Which movement came after the call?** [T-2570](../theories/failed/slow-bearing.md) reproduced this score. In 75 of the 356 pairs the last bearing window ended by the first slow click. The planted movements above cover whole tracks. On the same three deployments, 73 pairs allowed a separate comparison of earlier and later drift. The average change toward the caller was −0.023°/min (−0.434 to +0.380). Only 44 allowed a comparison with other times on the same track, which stayed inconclusive.
 
 ## Tried to break it
 
