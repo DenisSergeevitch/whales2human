@@ -1,4 +1,4 @@
-tag, hours marked here, hours moved in bouts.csv, both, hours 7.5 to 15 degrees off | steps: last second before, first second after, degrees
+tag, hours marked here, hours moved in bouts-2.csv, both, hours 7.5 to 15 degrees off | steps: last second before, first second after, degrees
 sw14_114a 0.00 0.00 0.00 6.93 | 
 sw14_119a 0.00 0.00 0.00 9.09 | 
 sw14_119b 1.85 1.85 1.85 2.42 | 9644 13093 20; 21793 24995 15

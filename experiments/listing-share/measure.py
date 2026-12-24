@@ -201,7 +201,7 @@ if __name__ == "__main__":
         print(f"  dives of {least:2d} s or more:                ", line(once(rows(codas, depth, four, least=least))))
     smooth = {a: (median_filter(p, int(5 * f) | 1, mode="nearest"), f) for a, (p, f) in depth.items()}
     print("  depth smoothed over 5 s on every tag:", line(once(rows(codas, smooth, four))))
-    with open(HERE.parent / "behaviour-labels" / "deployments.csv", newline="") as f:
+    with open(HERE.parent / "behaviour-labels" / "deployments-2.csv", newline="") as f:
         on = {r["tag"][5:]: (float(r["on_whale_s"]), float(r["off_whale_s"])) for r in csv.DictReader(f)}
     print("  only while T-1632 has it on a whale: ", line(once([r for r in pairs if on[r[0]][0] <= r[2] <= on[r[0]][1]])))
 

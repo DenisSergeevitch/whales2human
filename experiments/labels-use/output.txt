@@ -35,7 +35,7 @@ same, dates as the unit: {'rest': '4.4% (1.0 to 8.9), whales 0.0 to 26.4, SD 7.7
 named whales only: rest 5.0% (1.4 to 9.1), whales 0.0 to 22.8, SD 7.9, n=15 | deep dives 62.9% (52.3 to 71.7), whales 9.3 to 84.0, SD 19.9, n=15
 without the young whale: rest 4.4% (1.2 to 8.2), whales 0.0 to 22.8, SD 7.5, n=17 | level 22.3% (19.0 to 26.4), whales 13.9 to 45.6, SD 8.1, n=17 | deep dives 63.9% (53.1 to 72.5), whales 0.0 to 84.0, SD 20.9, n=17
 without the first hour on the whale: rest 4.9% (1.2 to 9.3), whales 0.0 to 29.5, SD 9.2, n=18 | deep dives 61.9% (50.2 to 72.1), whales 0.0 to 85.9, SD 24.7, n=18
-by the second method: {'upright rest': 3.9, 'level at surface': 21.3, 'surface, no label': 6.8, 'shallow, no label': 7.3, 'descent': 13.7, 'bottom': 35.8, 'ascent': 11.2}
+by the second method: {'upright rest': 4.1, 'level at surface': 21.8, 'surface, no label': 6.3, 'shallow, no label': 7.0, 'descent': 13.7, 'bottom': 35.8, 'ascent': 11.2}
 all seconds pooled: {'upright rest': 4.9, 'level at surface': 22.4, 'surface, no label': 3.4, 'shallow, no label': 4.9, 'descent': 14.0, 'bottom': 39.2, 'ascent': 11.2}
 
 2. WHAT THE FLAGS CHANGE, mean over the same 18 whales in %

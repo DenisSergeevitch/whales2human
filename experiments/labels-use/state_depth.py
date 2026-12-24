@@ -18,7 +18,7 @@ def make(folder, code):
     sys.path.insert(0, code)
     import labels as L
     bouts = defaultdict(list)
-    for r in csv.DictReader(open(pathlib.Path(code) / "bouts.csv")):
+    for r in csv.DictReader(open(pathlib.Path(code) / "bouts-2.csv")):
         if r["tag_position"] == "ok":
             bouts[r["tag"]].append(r)
     with open(HERE / "state_depth.csv", "w") as f:

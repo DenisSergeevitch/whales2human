@@ -1,8 +1,12 @@
-"""Make bouts.csv from the S06 v2 tag files and measure how well the two methods agree.
-python3 build.py S06_FOLDER OUT.csv"""
-import csv, sys
+"""Make the table of labels from the S06 v2 tag files and measure how well the two methods agree.
+python3 build.py S06_FOLDER OUT.csv [--first-rule]
+
+OUT.csv is the table bouts-2.csv. The times on the whale go beside it, to deployments-2.csv. With --first-rule it makes the
+first version of both, bouts.csv and deployments.csv, by the rule that took some seconds of six whales away. Every run checks
+that the first rule still gives deployments.csv byte for byte."""
+import csv, pathlib, sys
 import numpy as np
-from labels import BEHAVIOUR, PHASE, POSITION, TAGS, clean, date, encounters, method_a, persec, read, runs, tag_position
+from labels import BEHAVIOUR, HERE, PHASE, POSITION, TAGS, clean, date, encounters, method_a, persec, read, runs, tag_position
 from second import behaviours, method_b
 
 COLS = ("phase", "behaviour", "phase_b", "behaviour_b", "tag_position")
@@ -13,7 +17,7 @@ FREE_RISE = .5          # m/s. Loose tags rise at 0.21 to 0.29, whales here swim
 
 
 def expand(path):
-    """bouts.csv back to one row per second: {tag: (first second, array of the labels)}"""
+    """The table back to one row per second: {tag: (first second, array of the labels)}"""
     rows = {}
     for r in csv.DictReader(open(path)):
         rows.setdefault(r["tag"], []).append(r)
@@ -21,10 +25,10 @@ def expand(path):
             for t, q in rows.items()}
 
 
-def released(whole, tag):
+def released(whole, tag, first_rule=False):
     """Second at which the tag leaves the whale: back from the time it surely floats while gravity keeps the floating
     posture (20 deg), then through the free rise. 30 s margin. A loose tag rises at 0.2 to 0.3 m/s. Where the second step
-    crossed a faster change of depth, the whale was still swimming with the tag, and that stretch is not taken off."""
+    crossed a faster change of depth, the whale was still swimming with the tag, and that stretch is not taken off. The first rule took it off."""
     P, g = whole["p"], whole["A"]
     g = np.c_[tuple(np.convolve(g[:, i], np.ones(10) / 10, "same") for i in range(3))]
     g /= np.linalg.norm(g, axis=1)[:, None]
@@ -39,7 +43,7 @@ def released(whole, tag):
     if P[max(0, j - 20):j + 1].mean() > 3 or P[max(0, j - 120)] > 5:
         top = max(0, j - 15)
         j = back(top)
-        if abs(P[j] - P[top]) > FREE_RISE * (top - j):
+        if not first_rule and abs(P[j] - P[top]) > FREE_RISE * (top - j):
             j = top
     return max(0, j - 30)
 
@@ -130,25 +134,46 @@ def report(A, B):
     print("largest burst in 10 s, rank correlation", over_dates({t: rank(top(A[t]["jerk"]), top(B[t]["spin"])) for t in A}))
 
 
-def main(folder, out):
-    A, B, roll = {}, {}, []
-    for t in TAGS:
-        raw, fs = read(folder, t)
-        d = clean(t, raw, fs)
-        A[t], B[t] = method_a(d), method_b(d)
-        A[t]["position"] = tag_position(d, A[t])
-        side = persec(np.cos(d["roll"]), d)[A[t]["phase"] == 3]
-        if len(side) > 300:
-            roll.append(((np.abs(side) < .5).mean(), (side <= -.5).mean()))
+def times(raws):
+    """Text of deployments.csv by the first rule and of deployments-2.csv by the rule now. Only off times read from posture differ."""
+    lines, texts, off = (HERE / "deployments.csv").read_text().splitlines(), [], {}
+    for t, (raw, fs) in raws.items():
         if TAGS[t]["floating_by_s"]:
             keep = TAGS[t]
             TAGS[t] = dict(keep, on_whale_s=0, off_whale_s=10 ** 6)
             d = clean(t, raw, fs)
             whole = {"p": persec(d["p"], d), "A": persec(d["A"], d)}
             TAGS[t] = keep
-            if released(whole, t) != int(keep["off_whale_s"]):
-                print("RELEASE TIME DIFFERS", t, released(whole, t), keep["off_whale_s"])
-    for t, b in zip(TAGS, behaviours(list(B.values()))):
+            off[t] = released(whole, t, True), released(whole, t)
+    for k in (0, 1):
+        rows = [line.split(",") for line in lines]
+        texts.append("".join(",".join(r[:2] + [str(off[r[0]][k])] + r[3:] if r[0] in off else r) + "\n" for r in rows))
+    assert texts[0].encode() == (HERE / "deployments.csv").read_bytes(), "the first rule no longer gives deployments.csv"
+    return texts
+
+
+def main(folder, out, *first_rule):
+    assert first_rule in ((), ("--first-rule",)), first_rule
+    raws = {t: read(folder, t) for t in TAGS}
+    first, now = times(raws)
+    old = {r["tag"]: r for r in csv.DictReader(first.splitlines())}
+    text = first if first_rule else now
+    (pathlib.Path(out).parent / ("deployments.csv" if first_rule else "deployments-2.csv")).write_text(text)
+    TAGS.update({r["tag"]: r for r in csv.DictReader(text.splitlines())})
+    A, B, F, roll = {}, {}, {}, []
+    for t, (raw, fs) in raws.items():
+        d = clean(t, raw, fs)
+        A[t], B[t] = method_a(d), method_b(d)
+        A[t]["position"] = tag_position(d, A[t])
+        side = persec(np.cos(d["roll"]), d)[A[t]["phase"] == 3]
+        if len(side) > 300:
+            roll.append(((np.abs(side) < .5).mean(), (side <= -.5).mean()))
+        F[t] = B[t]                 # method B stays fitted to the seconds of the first version
+        if TAGS[t] != old[t]:
+            keep, TAGS[t] = TAGS[t], old[t]
+            F[t] = method_b(clean(t, raw, fs))
+            TAGS[t] = keep
+    for t, b in zip(TAGS, behaviours(list(B.values()), list(F.values()))):
         B[t]["behaviour"] = b
     n = 0
     with open(out, "w") as f:

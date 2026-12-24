@@ -1,24 +1,22 @@
 """Time budget and dive cycle of the tagged Dominica whales. Runs with no arguments and prints output.txt.
 
-It reads bouts.csv of #1632, from the folder beside this one or else from the pinned commit. dives.csv, off_whale.csv
+It reads bouts-2.csv of #1632 from the folder beside this one and checks its SHA-256. dives.csv, off_whale.csv
 and clock.csv are here. The whale is the unit: a whale's tags are pooled, each whale weighs the same, limits come from
-drawing whales again. Give a path to use another version of bouts.csv."""
-import csv, hashlib, pathlib, sys, urllib.request
+drawing whales again. Give a path to use another version of the table."""
+import csv, hashlib, pathlib, sys
 import numpy as np
 
 HERE = pathlib.Path(__file__).parent
-PIN = "be3e7774bd6e4783788f3c74b42f17b502feb86ae55a629155cafde2a1963d1c"
-URL = "https://raw.githubusercontent.com/yesetsissenov/whales2human/09a6d1da243a63fac4b304b4f06894b697c91206/experiments/behaviour-labels/bouts.csv"
+PIN = "bc48367c9112f8312e9b5c640dd7abf6a6a31a5ed23ddcd4af2d24d1951acc0d"
 STATES = ["upright rest", "level at surface", "surface, no label", "shallow, no label", "descent", "bottom", "ascent"]
 LEAST = 2 * 3600            # a whale needs two valid hours for its shares to count
 
 
 def table():
-    near = HERE.parent / "behaviour-labels" / "bouts.csv"
-    raw = pathlib.Path(sys.argv[1]).read_bytes() if len(sys.argv) > 1 else near.read_bytes() if near.exists() else b""
-    if len(sys.argv) < 2 and hashlib.sha256(raw).hexdigest() != PIN:
-        raw = urllib.request.urlopen(URL).read()
-        assert hashlib.sha256(raw).hexdigest() == PIN, "not the pinned table"
+    if len(sys.argv) > 1:
+        return list(csv.DictReader(open(sys.argv[1])))
+    raw = (HERE.parent / "behaviour-labels" / "bouts-2.csv").read_bytes()
+    assert hashlib.sha256(raw).hexdigest() == PIN, "not the pinned table"
     return list(csv.DictReader(raw.decode().splitlines()))
 
 

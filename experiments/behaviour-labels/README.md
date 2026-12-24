@@ -4,11 +4,11 @@
 
 This is data, not a finding. No sound or coda table was used to make it, and it says nothing about calls. The labels come from depth, gravity and compass. There was no video, so the names are candidates. We [compared them with sound](#checked-against-sound-22-december-2026) afterwards.
 
-[Table](bouts.csv) · [times on the whale](deployments.csv) · [expected output](output.txt) · [blind answers](blind.csv) · [replay](../README.md#behaviour-labels)
+[Table](bouts-2.csv) · [times on the whale](deployments-2.csv) · [first version of both](#two-versions-of-the-off-times) · [expected output](output.txt) · [blind answers](blind.csv) · [replay](../README.md#behaviour-labels)
 
 ## The files
 
-[bouts.csv](bouts.csv) has one row for each stretch in which no label changes, 4,148 rows. Written out again it equals the labels of each of the 675,548 seconds. [Checksum](bouts.sha256).
+[bouts-2.csv](bouts-2.csv) has one row for each stretch in which no label changes, 4,103 rows. Written out again it equals the labels of each of the 675,548 seconds.
 
 | Column | Meaning |
 | --- | --- |
@@ -21,12 +21,29 @@ A second is a sample number divided by the rate. The records of 091a and 078c [s
 
 **Corrected in review, 22 December 2026.** The first version applied the 30 s minimum of `level_at_surface` before it took out seconds in which the whale rolled or tipped over. That left 60 pieces shorter than 30 s, 727 seconds in all. They are now `unlabelled`. No other label and no blind window of this label changed, and the build stops if a stretch is shorter than its minimum.
 
-**Corrected on 24 December 2026 ([#NNNN](https://github.com/DenisSergeevitch/whales2human/pull/NNNN)).** Six of the 24 off times that come from posture were too early, and those whales lost their last seconds: sw16_115b 288 s, sw16_134a 274 s, sw15_061c 61 s, sw14_119a 56 s, sw16_133b 5 s and sw15_078c 3 s, 687 s together. @sergey-nechaev [found the two large ones](https://github.com/DenisSergeevitch/whales2human/pull/1632#issuecomment-8010019721). The fault was there from the first version. [Cause and rule](#when-the-tag-came-off).
+## Two versions of the off times
 
-- **The error only cut records short.** It let in nothing from a loose tag. The regained seconds are the ends of dives, on 078c 3 s at the surface.
-- **Method A keeps its labels** on every second it had before, except 80. On 134a the last 77 s of `bottom` are now `ascent`, because the record no longer stops in the middle of the dive. On 078c 3 s of `level_at_surface` are now `unlabelled`.
-- **Method B changed more:** `behaviour_b` on 5,040 s (0.7%) of 23 tags. It fits all tags together from three random starts, and with the regained seconds another start wins. Its overlap with `drift_rest` is now .91 and not .97, on the lowest date .66 and not .93. So the first number was partly luck of the fit. The labels of method A do not depend on it.
-- Numbers on this page are from the corrected table unless they say otherwise. The [first table of times](https://github.com/DenisSergeevitch/whales2human/blob/4f54292cac882b65e4b5e09c0a71e0ad428e4b98/experiments/behaviour-labels/deployments.csv) stays available for programs that [check its hash](../README.md#behaviour-labels).
+*24 December 2026, [#NNNN](https://github.com/DenisSergeevitch/whales2human/pull/NNNN).* **In the first version six whales lose their last seconds, 687 in all.** Their tags came off later than it says. **New work should read the second version.**
+
+| Version | Times on the whale | Labels |
+| --- | --- | --- |
+| **Second, use this** | [deployments-2.csv](deployments-2.csv) | [bouts-2.csv](bouts-2.csv), 4,103 rows |
+| First, never changed | [deployments.csv](deployments.csv) | [bouts.csv](bouts.csv), 4,099 rows |
+
+| Tag | Off, first | Off, second | Later by |
+| --- | ---: | ---: | ---: |
+| sw16_115b | 2,908 | 3,196 | 288 s |
+| sw16_134a | 13,194 | 13,469 | 275 s |
+| sw15_061c | 21,743 | 21,804 | 61 s |
+| sw14_119a | 33,363 | 33,419 | 56 s |
+| sw16_133b | 16,260 | 16,265 | 5 s |
+| sw15_078c | 36,143 | 36,146 | 3 s |
+
+- **Why the first files stay.** 29 files on main name the hash of `deployments.csv`, among them 22 programs that stop on any other file and 5 plans. `bouts.csv` stays too: [exchange-state](../exchange-state/README.md) fits a model to it without checking a hash, and one 10 s window would change. `build.py --first-rule` still makes both first files byte for byte.
+- **The error only cut records short.** It let in nothing from a loose tag. The regained seconds are the ends of dives, on 078c 3 s at the surface. The last second of 134a is not whole, so the table gains 274 s there.
+- **Labels on older seconds.** Method A changes on 80: on 134a the last 77 s of `bottom` are now `ascent`, because the record no longer stops in the middle of the dive, and on 078c 3 s of `level_at_surface` are now `unlabelled`. Of method B only `phase_b` changes, on 9 s of 134a.
+- **@sergey-nechaev [found the two large ones](https://github.com/DenisSergeevitch/whales2human/pull/1632#issuecomment-8010019721)** and gives 13,510 s for 134a and 3,220 s for 115b. Ours are 41 and 24 s earlier, because we keep the 15 s step and the 30 s margin that every other tag has. The other four fall under the [same rule](#when-the-tag-came-off).
+- **Which file follows which version.** The programs here, [output.txt](output.txt), [sound.txt](sound.txt), [moved_again.txt](moved_again.txt), the numbers on this page and the pages of [T-1666](../labels-use/README.md) and [T-1653](../listing-share/README.md) follow the second. SHA-256 of `bouts-2.csv`: `bc48367c9112f8312e9b5c640dd7abf6a6a31a5ed23ddcd4af2d24d1951acc0d`.
 
 ## What each label is good for
 
@@ -39,8 +56,8 @@ Agreement is the overlap of the two methods (Dice), averaged over dates. Chance 
 | `descent` | Dive of 200 m or more, until the first upward pitch | .85, .72 | .06 | Splitting deep dives, in minutes | The exact second of change |
 | `bottom` | Between descent and ascent | .88, .47 | .50 | Splitting deep dives, in minutes | **Feeding**, which is not shown here |
 | `ascent` | From the last downward pitch | .87, .79 | .05 | Splitting deep dives, in minutes | The exact second of change |
-| `drift_rest` | At least 60 s nearly vertical, slow, at most 2 strokes in 30 s, outside deep dives | .91, .66 (7 dates, 6 encounters) | .26 | Bouts of vertical rest, their times and length | Total rest. Proof of sleep |
-| `level_at_surface` | At least 30 s level on a steady heading | .87, .03 | .11 | Quiet time at the surface | Telling rest from slow travel. 115a and 133b, presumed young |
+| `drift_rest` | At least 60 s nearly vertical, slow, at most 2 strokes in 30 s, outside deep dives | .97, .93 (7 dates, 6 encounters) | .28 | Bouts of vertical rest, their times and length | Total rest. Proof of sleep |
+| `level_at_surface` | At least 30 s level on a steady heading | .88, .06 | .11 | Quiet time at the surface | Telling rest from slow travel. 115a and 133b, presumed young |
 | `unlabelled` | Everything else, and all deep dives | | | **Nothing. Treat as unknown** | "Active" or "not resting" |
 
 All phases together agree at kappa .88 (dates .78 to .93, by encounter .87). **About 3.5 hours of `unlabelled` below the surface are as still as vertical rest**, by strokes and vertical speed, against 9.1 hours of `drift_rest`. So the absence of a rest label is not activity.
@@ -150,7 +167,7 @@ Read by eye from posture, pressure and the start of the breathing rhythm. Earlie
 | sw15_091b | 5,373 |
 | sw16_133b | 2,343 |
 
-The other 20 start on the whale as far as we can see. The end comes from the floating posture for 24 tags and by eye for 100a. 061a and 078b end on the whale. [All times](deployments.csv).
+The other 20 start on the whale as far as we can see. The end comes from the floating posture for 24 tags and by eye for 100a. 061a and 078b end on the whale. [All times](deployments-2.csv).
 
 ## When the tag came off
 
@@ -174,16 +191,7 @@ The off time is 30 s before that.
 
 The seventh tag on which the second step ran on is 061b: 18 s at 0.31 m/s, kept. On the other 17 it did not run on or was not taken. The lower group ends 0.19 below the limit and the upper group starts 0.48 above it.
 
-| Tag | Off, first version | Off now |
-| --- | ---: | ---: |
-| sw14_119a | 33,363 | 33,419 |
-| sw15_061c | 21,743 | 21,804 |
-| sw15_078c | 36,143 | 36,146 |
-| sw16_115b | 2,908 | 3,196 |
-| sw16_133b | 16,260 | 16,265 |
-| sw16_134a | 13,194 | 13,469 |
-
-On 134a and 115b the slow rise starts at about 13,515 and 3,240 s, 45 s after the new times. [selftest.py](selftest.py) has three made-up records: a whale that swims up steadily, one that swims down, and a tag that rises in another posture. The first program fails the first two.
+On 134a and 115b the slow rise starts at about 13,515 and 3,240 s, 45 s after the new times. [selftest.py](selftest.py) has three made-up records: a whale that swims up steadily, one that swims down, and a tag that rises in another posture. By the first rule the first two come out 330 s early.
 
 ## Where the tag moved on the whale
 
@@ -213,6 +221,8 @@ The rule compares the resting posture before and after each dive. A step is a ch
 
 ## Limits
 
+- **The second opinion on vertical rest hangs on its fit.** `behaviour_b` comes from a model fitted to all tags together, from three random starts. We keep it fitted to the seconds of the first version and only apply it to the regained ones, so no older label of it moves. Fitted again with the 687 seconds, another start wins, and since one set of states serves every tag, labels move everywhere: 5,040 s (0.7%) on 23 tags. The overlap with `drift_rest` would then be .91 and not .97, on the lowest date .66 and not .93. Read the .97 with that in mind. Method A does not depend on it.
+- **Open: 061b seems to be off the whale for its first 110 s or so.** Its depth does not change and it reads upside down. The table starts at second 0 there. Not corrected here.
 - **One author wrote both methods**, and both use the same pressure.
 - **27 files are not 27 whales.** Some were tagged [more than once](https://github.com/DenisSergeevitch/whales2human/pull/907). Count encounters or whales. No date is new: most of these deployments are also in S01 or S19A.
 - **Waves and breathing rock a whale at the surface**, so strokes there are partly not strokes.

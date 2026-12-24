@@ -1,4 +1,4 @@
-4148 bouts, expanded they equal the labels of every second
+4103 bouts, expanded they equal the labels of every second
 hours on the whale 187.7, 27 deployments, 14 dates, 11 encounters (dates up to 3 days apart joined)
 share of time by phase {'surface': 0.239, 'shallow': 0.083, 'descent': 0.142, 'bottom': 0.431, 'ascent': 0.105}
 share by behaviour {'unlabelled': 0.761, 'level_at_surface': 0.195, 'drift_rest': 0.044}
@@ -11,8 +11,8 @@ shallow, overlap 0.88 (dates 0.63 to 1.00, n=11) | shifted 0.28 (dates 0.07 to 0
 descent, overlap 0.85 (dates 0.72 to 0.93, n=14) | shifted 0.06 (dates 0.01 to 0.10, n=14)
 bottom, overlap 0.88 (dates 0.47 to 0.95, n=14) | shifted 0.50 (dates 0.31 to 0.66, n=14)
 ascent, overlap 0.87 (dates 0.79 to 0.92, n=14) | shifted 0.05 (dates 0.00 to 0.14, n=14)
-level_at_surface, overlap 0.87 (dates 0.03 to 0.99, n=14) | shifted 0.11 (dates 0.00 to 0.27, n=14)
-drift_rest, overlap 0.91 (dates 0.66 to 0.97, n=7) | shifted 0.26 (dates 0.00 to 0.51, n=7) | 0.94 (encounters 0.85 to 0.97, n=6)
+level_at_surface, overlap 0.88 (dates 0.06 to 0.99, n=14) | shifted 0.11 (dates 0.00 to 0.27, n=14)
+drift_rest, overlap 0.97 (dates 0.93 to 1.00, n=7) | shifted 0.28 (dates 0.00 to 0.53, n=7) | 0.97 (encounters 0.93 to 0.99, n=6)
 strokes in deep dives, both sensors see them 0.83 (dates 0.58 to 0.94, n=14) | shifted 0.23 (dates 0.18 to 0.39, n=14)
 strokes in deep dives, one sensor nearly blind 0.60 (dates 0.36 to 0.76, n=14) | shifted 0.23 (dates 0.21 to 0.30, n=14)
 strokes in 30 s below the surface, within one 0.82 (dates 0.68 to 0.91, n=14) | shifted 0.52 (dates 0.41 to 0.60, n=14)
