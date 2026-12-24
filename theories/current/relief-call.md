@@ -43,7 +43,7 @@ If a lively hour made both calls and changes, her call would also fit her depart
 | her next departure, at most 12 h later | 2,940 | | +3.8 (−1.0 to 8.6) |
 | this departure, same 2,940 | 2,940 | | +17.2 (12.1 to 22.4) |
 
-When he takes over, his whole sitting lies between two of her departures. Two of hers less than 20 min apart therefore almost never have a change between them, so the first row could hardly show a link. The second could, but its range is wide. The rows with 12 h do not have this fault.
+When he takes over, his whole sitting lies between two of her departures. Two of hers less than 20 min apart therefore almost never have a change between them, so the first row could hardly show a link. The second could, but its range is wide. The rows with 12 h hardly have this fault.
 
 **The verdict survives it.** The reviewer repeated the trials on made-up pairs with the real sitting times. A shared mood without any link then passes as "held" this often:
 
