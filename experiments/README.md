@@ -46903,3 +46903,12 @@ predicts exit. For example, to list all primary misses:
 python3 -I -c 'import json,sys; print(*(k for k,v in json.load(open(sys.argv[1]))["events"].items() if (v[-1][1]>=35)!=v[4]))' "$DATA/forecast.json"
 ```
 
+## Multi-window tempo agreement (`0–5 s`, `5–10 s`, `10–15 s`, `> 15 s`, `T-2068` · [#2068](https://github.com/DenisSergeevitch/whales2human/pull/2068))
+
+Follow-up to [T-1866](../theories/current/tempo-agreement-scale.md) scoring lag windows side by side under keep-one-copy cross-tag deduplication on [S01](../SOURCES.md#s01-dominica-dialogues) and [S19A](../SOURCES.md#s19a-retagged-deployment), with explicit within-`(episode, caller)` permutation null means and matched `0–5 s` vs `5–15 s` contrasts.
+
+- Plan (frozen before scoring): [experiments/tempo-agreement-windows/plan.md](tempo-agreement-windows/plan.md)
+- Scoring script: [experiments/tempo-agreement-windows/score.py](tempo-agreement-windows/score.py)
+- Independent verifier: [experiments/tempo-agreement-windows/check.py](tempo-agreement-windows/check.py)
+- Report: [theories/current/tempo-agreement-windows.md](../theories/current/tempo-agreement-windows.md)
+
