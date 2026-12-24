@@ -17,6 +17,8 @@ Owner @Takexito · [#532](https://github.com/DenisSergeevitch/whales2human/pull/
 [frozen plan](../../experiments/prolong-plan.md) · [scorer](../../experiments/prolong.py) ·
 [independent checker](../../experiments/prolong_check.py)
 
+**Later, 2026-12-24.** [T-2506](../failed/called-over.md) ([#2506](https://github.com/DenisSergeevitch/whales2human/pull/2506)) asked this again on partly the same tags, with codas matched on their whole rhythm and all callers. Of 485 codas in which the whale clicked on after the entry, 6 ran on (9.2 expected) and 4 stopped early (6.8 expected). That narrows the question for such codas. A stop at once and a change of rhythm stay untested, and nothing on this page changes.
+
 ## What was asked
 
 Many animals lengthen a signal when another signal overlaps it. A sperm whale coda is a

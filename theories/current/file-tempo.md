@@ -6,6 +6,8 @@
 
 Within a visit, take two files that share at least two forms of coda. If one file has the shorter median span for one form, does it also have the shorter median for the second? **Agreement reached 64.35%** when each date had one vote. Restricting to forms with different click counts gave 59.17%. The result suggests checking for file-level timing changes in addition to the [documented mix of forms](../current/file-split.md).
 
+A [follow-up in relative gaps](../failed/file-shape-transfer.md) tested whether the change in rhythmic shape transfers across types within the same file pair. Predicting zero shape change gave lower error.
+
 The [within-recording follow-up](../failed/local-file-span.md) compared nearby and crossed catalogue positions at fixed file and form. It found 46.53% date-weighted agreement versus 50%.
 
 ## A comparison within types
