@@ -1,7 +1,9 @@
 """Is it the same whale heard again? Added after the score.    python3 again.py HOURS.csv PACE.csv COURSE.csv
 
 A whale that swims on is later found ahead. So one that is behind an earlier one, on the side the earlier one came from, is another, unless the
-first turned back. Here only such earlier whales foretell. Then the others alone, among which the whale itself may be. 95% intervals."""
+first turned back. Here only such earlier whales foretell. Then the others alone, among which the whale itself may be. 95% intervals.
+
+Corrected on 2026-12-24: "one recording, surely two" is not sure, one whale that pauses gives two rows. together.py has whales heard at the same time."""
 import sys
 
 import numpy as np

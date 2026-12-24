@@ -103,6 +103,7 @@ Two things were found after the score and are not part of the verdict.
 ## What to preserve
 
 - **Call type order has now twice not helped as a cue for the other whale**: for the type of the reply ([T-252](cross-transition.md)) and for who calls next (here). Neither test could exclude a moderate effect.
+- The same question in dolphins, whether some variants of a name whistle hand over the turn, shows no sign either once variants of one name in one recording are compared ([T-2653](handover-whistle.md), 24 December 2026).
 - **A table of types learned on other dates does not measure surprise.** It flags what is rare elsewhere. Learn expectations inside the recording, from the past only.
 - On these tags there are 19 and 6 changes of type among the eligible cases. No analysis of them can find a rise of 0.2.
 - Only 200 of 1,888 calls by other voices pass a fair selection. The rule that B is silent during A's call removes 493, the need for a recent start of B 594. A test of turn-taking on these tags works on a small and unusual part of the exchange.

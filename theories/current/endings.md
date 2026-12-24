@@ -10,7 +10,7 @@ The [W01 advance-warning sensitivity](w01-tail-omission.md) finds that at least 
 
 The [closing-gap voice check](closing-voice.md) asked whether the clicks that follow a W01 closing gap, from one to fourteen per valid event here (twenty in one excluded event), carry the caller's own pulse spacing or a companion's. None of 30 valid focal events and 1 of 17 non-focal events showed a tail more than 0.10 ms from the caller. That is inconclusive: at least one companion lies within 0.10 ms of the caller's pulse spacing in 26 of the 30 focal events, and none is separable in 20, so a companion's click could pass unnoticed. The question needs a cue that separates same-sized companions, such as per-click level or angle of arrival.
 
-[Moving the boundary](moved-boundary.md) in [PR #107](https://github.com/DenisSergeevitch/whales2human/pull/107) rejoined rows less than 600 ms apart on the old recordings. W01 kept most of its Dominica advantage, but the test gives no verdict. Clicks that nobody marked remain untested. [Listening past the end](post-ending-audio.md) in [PR #619](https://github.com/DenisSergeevitch/whales2human/pull/619) found no peak passing the similarity rule after any of 18 matched W01 forecasts in WhAM audio (0.00 expected). On those clips the rule recovered known clicks in only 13 of 18. That is two short of the frozen minimum, so again no verdict.
+[Moving the boundary](moved-boundary.md) in [PR #107](https://github.com/DenisSergeevitch/whales2human/pull/107) rejoined rows less than 600 ms apart on the old recordings. W01 kept most of its Dominica advantage, but the test gives no verdict. Clicks that nobody marked remain untested there. [The sound of 16 endings](ending-sound.md) holds two. [Listening past the end](post-ending-audio.md) in [PR #619](https://github.com/DenisSergeevitch/whales2human/pull/619) found no peak passing the similarity rule after any of 18 matched W01 forecasts in WhAM audio (0.00 expected). On those clips the rule recovered known clicks in only 13 of 18. That is two short of the frozen minimum, so again no verdict.
 
 In [T-38](../failed/sixth-click.md), a sixth mark in the preceding voice did not reliably improve forecasts of a sixth in the next one. Both outcomes depended on where the annotations stopped. That leaves the independent check below open.
 
@@ -148,6 +148,15 @@ Check that a decoy points to different peaks: on one four-click series,
 [reversing the intervals](../../experiments/closing-audio-results.md#when-reversal-tests-the-same-peaks)
 picked exactly the same four peaks on each channel.
 
+@egbred then measured the direction in all 16 forecasts of that day
+which have a stereo clip ([#348](https://github.com/DenisSergeevitch/whales2human/pull/348#issuecomment-7958131829)): the clicks after the gap keep the
+direction of the earlier ones. [#2698](https://github.com/DenisSergeevitch/whales2human/pull/2698)
+compared [their sound](ending-sound.md). The shape agrees, and the marks
+pass the control with the 25 ms. In two calls of other whales one click
+was never marked, once after the last mark and once inside the long gap.
+Both lie close to a click of the louder, tagged whale. The forecast is
+right in all 16.
+
 ## Is the slowdown a click nobody marked?
 
 If a faint click goes unmarked, its two gaps fuse into one about twice
@@ -171,6 +180,8 @@ planted single omissions and keeps 1.02 of the advantage. See the
 [plan](../../experiments/w01-missed-click-plan.md). This reads only
 the marked intervals: several missed clicks that also stretch the gap
 before the trigger, clicks that faded after the last mark, and the
-cutting-rule rival remain untested.
+cutting-rule rival remain untested there. In [the sound of 16 endings](ending-sound.md)
+off Dominica one long gap held such a click, 205 ms were 93 and 112, and
+one call went on for one more click.
 
 [Inputs and credit](../../SOURCES.md) · [Log](../../LOG.md) · [Participation rules](../../AGENTS.md)

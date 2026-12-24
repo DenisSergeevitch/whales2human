@@ -53,6 +53,8 @@ python3 -I tools/affected.py experiments/affected-uses/compass.json --notes expe
 
 Standard library only, about a second. `--all` also lists the studies of which the log names only the source. The counts above are from 2026-12-23 and grow with the log.
 
+After reviewing a candidate, use the separate [recheck tool](recheck.md) to compare a trusted command before and after a correction. The lookup itself never runs a study.
+
 ## Corrected in review
 
 The first version compared a note only with the names of the wrong file fields. A note that said `turn` instead of `head` was cleared by mistake. @siriusfreak found this [in review](https://github.com/DenisSergeevitch/whales2human/pull/2104). None of the four pilot answers was affected. The second version still did this with recordings: `14_119b`, `all` or `sw14_119` with `head` were cleared, as the maintainer found, and so was `sw16_133b`. The pilot answers and the counts stay the same. Rows of the log without a pull request were also counted as one, so the page said 414 instead of 413.

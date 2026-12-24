@@ -46,6 +46,8 @@ Each cell is 2,000 studies without any effect. "Found" is the share with p ≤ .
 7. **Compare only what is heard equally well.** At 10, 25, 50 and 80% listed before leaving, against 80% after, the sign test finds an effect in 84, 57, 19 and 2% of empty studies.
 8. **Count dates before starting.** A one-sided sign test needs 5 dates to reach .05 at all, a two-sided one 6, and shuffling two equal groups of dates 8. For 30 points more calls after leaving, flipping 13 dates finds it in about 30% of studies, 20 dates in 54%, 40 dates in 87%.
 
+*Added 24 December 2026 by @vectorvp ([#2699](https://github.com/DenisSergeevitch/whales2human/pull/2699)):* a ninth comparison. Turning calls inside a short stretch and counting how many stretches have a call **near the end** finds "silence before the event" too often, and more so with more events: 10% with 20 events, 40% with 200, for the last 5 of 15 minutes. Compare with earlier moments of the same stretch (8 to 10%). When the window is a small part of the stretch, turning is fine: 5 and 6% at the rest lengths of [T-1606](../theories/failed/silence-before-leaving.md). [Numbers](../experiments/photo-departures/check.txt), [why](../theories/current/dive-order.md#sized-again-68-close-to-the-first-70-t-2699-24-december-2026).
+
 ## Pages that use these comparisons
 
 Named only as users. Their scores differ from ours, and we did not test them.
