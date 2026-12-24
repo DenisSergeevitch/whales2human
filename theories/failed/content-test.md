@@ -127,3 +127,7 @@ Allowing the cue to end exactly at the new B start, as stated in the original pl
 The scorer replayed both published exports byte-for-byte from the pinned archive. The exports contain sample counts, p-values and hit flags. The checker independently verifies the source digest, licence and role-file manifest and recomputes summary arithmetic from the exports. Extraction of run times, directional matching and the ridge fits are performed by the scorer. [200 matched samples](../../experiments/task-role-control-samples.csv) · [Eight group omissions](../../experiments/task-role-control-loo.csv)
 
 [Test](../../experiments/content_test.py) · [Whale output](../../experiments/content-test-whales.txt) · [Building half](../../experiments/content-test-build.csv) · [Confirmation](../../experiments/content-test-confirm.csv) · [Review checks](../../experiments/content-test-review.txt) · [Credit](../../SOURCES.md#s1533m-map-task-dialogues) · [Log](../../LOG.md)
+
+### Map Task drawing follow-up
+
+[Directional words and drawing starts](maptask-pen-starts.md) uses the same human corpus with a separately timed drawing endpoint. The fixed word list did not improve forecasts beyond activity history in any of four quads ([#2346](https://github.com/DenisSergeevitch/whales2human/pull/2346)).

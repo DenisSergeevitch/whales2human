@@ -4,6 +4,8 @@
 
 2026-12-22 · first test exploratory, second frozen · @boris-timofeenko · [#1709](https://github.com/DenisSergeevitch/whales2human/pull/1709) · follows [T-1685](https://github.com/DenisSergeevitch/whales2human/pull/1685) · [Plan](../../experiments/accent/plan.md) in [61abe6f](https://github.com/boris-timofeenko/whales2human/commit/61abe6fb5c6bda1d0e6de5dceee86bb6cf5ae625) · [Second plan](../../experiments/accent/plan-2.md) in [ad1eeb7](https://github.com/boris-timofeenko/whales2human/commit/ad1eeb7f8ad954a907bce7687b115a9d815145a8), [third plan](../../experiments/accent/plan-3.md) in [5820c7e](https://github.com/boris-timofeenko/whales2human/commit/5820c7e5eaaf381fe6a7070d174711a6daf6c82f), each before any gap of its groups was read for this question, [fourth plan](../../experiments/accent/plan-4.md) in [73b8309](https://github.com/boris-timofeenko/whales2human/commit/73b830963bc632f6335c1dd21edd974198d779da), on data already used · [Output](../../experiments/accent/results/)
 
+*Later, 24 December 2026:* the Pacific part is questioned by [T-2419](clan-name-leak.md). Most Pacific days got their clan name from their own calls, and speed counted there. With days named by rhythm alone the link is weaker and undecided. The eight Caribbean families (+.48) are not touched.
+
 ## Why ask
 
 [T-1685](https://github.com/DenisSergeevitch/whales2human/pull/1685) found that the calls of one clan with the same number of clicks resemble each other. That could be a list of like calls, learned one by one. Or it could be a manner of clicking that shapes every call. A manner must carry over to lengths that were not used to learn it. Then a whale could place a stranger by a call it has never heard before.

@@ -4,7 +4,7 @@
 
 **Hardly, if at all.** When one foraging whale speeds up or slows down, the others follow by less than about 5% of the change. They close at most about 2% of the gap to its pace in 10 seconds. One whale's click moves another's next click by less than about 4 ms, under 1% of the interval.
 
-**One lead remains.** A push of about 2 ms passed our frozen test (p = 0.010). But a single one of 2,189 pair-minutes holds more than a third of the excess, and a stricter recount gives p = 0.083. A push that small would not help a forecast anyway: a whale's interval changes by 22 to 36 ms on its own.
+**One lead remains.** A push of about 2 ms passed our frozen test (p = 0.010). But a single one of 2,189 pair-minutes holds more than a third of the excess, and a stricter recount gives p = 0.083. A push that small would not help a forecast anyway: a whale's interval typically changes by 22 to 36 ms on its own.
 
 ## Why this was open
 
@@ -18,13 +18,15 @@ NOAA towed its hydrophones past three large groups off Hawaii in 2017. The array
 
 One line per track. A whale that falls silent, turns away or is lost gets a new line when it comes back. The short spikes at some ends are the tracker straying onto another whale's clicks. That matters below.
 
-| Encounter | Whale-minutes | Whales at once, median and most | Typical interval | Change from one interval to the next (SD) |
+| Encounter | Whale-minutes | Whales at once, median and most | Typical interval | Typical change from one interval to the next |
 | --- | ---: | ---: | ---: | ---: |
 | 16 July 2017 | 560 | 6, 11 | 0.61 s | 22 ms |
 | 18 September 2017 | 523 | 4, 10 | 0.55 s | 30 ms |
 | 28 October 2017 | 1,167 | 5, 16 | 0.53 s | 36 ms |
 
 A whale-minute is a minute in which one whale clicks evenly enough to be measured. A fourth encounter, 31 July, served only to build the method.
+
+**The typical change is not an SD.** It is the spread in the middle one of all whale-minutes, measured so that jumps hardly count: 1.4826 times the median distance of the changes from their median. The plain SD of all changes is 55, 68 and 73 ms, because 3 to 7% of them exceed 100 ms. The table first said SD. @YevgeniyMovsesov [noticed it](https://github.com/DenisSergeevitch/whales2human/pull/1171#issuecomment-7952268712) in his recount.
 
 ## Results
 
