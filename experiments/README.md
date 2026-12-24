@@ -15338,6 +15338,19 @@ Both print 561 retained (prev_open 1, one_click 1; 103 on 2015-03-26) and a gain
 
 Earlier version: append `--as-scored` to both commands. Both then print 562 retained and +0.001657 on 3/7 dates, −0.005613 without 2015-03-02, placebo +0.005315 vs +0.000351 on 496, power +0.026561. The scorer reports 854/1,000 and the checker 87% of 200.
 
+## Paired Mauritius camera marks
+
+[T02 · #2594](../theories/current/mauritius-phase.md) · [Plan](mauritius-phase-plan.md) · [S2594M](../SOURCES.md#s2594m-mauritius-click-marks) · [SHA-256 pins](mauritius-phase.sha256). Use Python 3.12.10 with h5py 3.16.0 (tested with NumPy 2.5.1). Set P to that interpreter, D to a new external directory. From the repo root in a POSIX shell run
+
+```sh
+tr -d '\r' < experiments/mauritius-phase.sha256 | while read -r digest file; do
+  curl --fail --location --proto '=https' --retry 2 --max-filesize 210000000 "https://cian.lis-lab.fr/pub/Sarano_2018/$file" -o "$D/$file" || exit 1
+done || exit 1
+"$P" -I experiments/mauritius_phase.py "$D"
+```
+
+The script verifies both files and reads fixed-width fields directly. No film, unpickling, external annotation tool or manual assignment needed. Expect 139 marks on 8 primary dates, 11 measured forecasts on 3 dates, 33.5527 ms versus 30.8912 for own mean and 22.0208 for repeat, `inconclusive`. Add `--details` for all decisions including missing outcomes. Each row gives date, B, issue, move, observed next gap or None, then adjusted, own mean, repeat, shared, reverse and old forecasts. Row values are 48 kHz ticks. Summary errors are milliseconds.
+
 ## One click inside a completed gap
 
 [T02 results](../theories/failed/within-gap-phase.md) · [Plan](within-gap-phase-plan.md).

@@ -137,11 +137,12 @@ def score(series, shift=0, strict=False, details=False):
 
 
 def reconstruct(data, older):
-    normal, extra = {}, {}
+    normal, extra, explicit = {}, {}, {}
     copied, overlap, aligned, count, negative = Counter(), 0, 0, 0, 0
     for key, group in dyads(data).items():
         primary = all(len(v) == 1 for v in group.values())
         pair = {}
+        fields = {name: set() for name in group}
         for name, entries in group.items():
             k, = [r for r in entries if not re.search(r"-[0-9]+\.pred\.h5$", r[-1])]
             events = data[k]
@@ -156,6 +157,9 @@ def reconstruct(data, older):
                 aligned += sum(abs(z - round(z)) <= .01 for z in ticks)
                 negative += sum(z < 0 for z in ticks)
             else:
+                for t, who in events:
+                    if who in fields:
+                        fields[who].add(round(t * RATE))
                 print("extra", name, "files", len(entries), "labels",
                       dict(Counter(w for t, w in events)), "ticks", len(ticks),
                       "unique", len(pair[name]), "older", common.total())
@@ -165,10 +169,14 @@ def reconstruct(data, older):
         overlap += primary and overlaps
         print(*key, *pair.keys(), len(a), len(b), "overlap", overlaps, "near", across)
         (normal if primary else extra)[key] = pair
+        if not primary:
+            both = set.intersection(*fields.values())
+            explicit[key] = {k: sorted(v - both) for k, v in fields.items()}
+            print("explicit counts", {k: len(v) for k, v in explicit[key].items()}, "ties", len(both))
     print("primary", len(normal), "overlap", overlap, "grid", aligned, "/", count,
           "negative", negative, dict(copied))
     assert negative == 0 and aligned >= .9 * count
-    return normal, extra
+    return normal, extra, explicit
 
 
 def duplicate_check(records):
@@ -187,10 +195,12 @@ if __name__ == "__main__":
     assert cue([96], 0, 2400) is None and cue([97], 0, 2400) == (-240, 0)
     assert cue([2200, 2300], 0, 2400) is None and cue([1200], 0, 2400) == (0, 0)
     old, new = map(read, files(args.directory))
-    main, extra = reconstruct(new, old)
+    main, extra, explicit = reconstruct(new, old)
     duplicate_check(new)
     for offset in (0, -10, 10):
         score(main, offset, details=args.details)
     score(main, strict=True, details=args.details)
     print("multi-export only")
     score(extra, details=args.details)
+    print("extra with explicit names")
+    score(explicit, details=args.details)
