@@ -14,6 +14,8 @@ The test would have found 1.5 extra minutes per usual spread of the cue in 84% o
 [Plan, pushed before the score](../../experiments/stay-for-food/plan.md) (`0e847be5`) · [full output](../../experiments/stay-for-food/output.txt) · [replay](../../experiments/README.md#stay-for-food).
 Exploratory: every date was used in this project before. Parent: [T01](../current/dive-intention.md).
 
+*Added 2026-12-24 ([#2481](https://github.com/DenisSergeevitch/whales2human/pull/2481)):* The Norwegian pair 241a/b, 16 of the 46 hunts, was in a sonar experiment ([S164F](../../SOURCES.md#s164f-double-deployments)). Its hunts here all lie in minutes without sonar, as planned. Without the pair the second program gives +0.15 on 30 hunts, p = .38 ([sonar audit](../../experiments/sonar-audit/README.md)).
+
 ## The score
 
 46 hunts of 8 listeners on four dates, from click times ([S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)).

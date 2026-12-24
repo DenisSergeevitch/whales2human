@@ -71,11 +71,14 @@ Random courses have a gap that @yesetsissenov found. They keep where whales are,
 - BLE gives almost all of the weight. SAV gives -0.593 on four days, but with an interval from -0.851 to 0.285, and only **-0.189 (-0.694 to 0.856)** with the course taken from other recordings. **It does not support the finding as a second site.** WIL has five pair-minutes. CHB has three, from one recording, and scores the other way (+0.44). Its vertical is doubtful. Without CHB the score is -0.504 (-0.614 to -0.272).
 - **[Bahamas, 2002](../experiments/adeon/bahamas-plan.md): unresolved.** Three whales on one course scored -0.185, which random courses reach 43% of the time. The two nearest, 1.3 km apart, were side by side (-0.95). The others, 4 to 5 km apart, were not.
   One way of joining the tracks gave -0.63. We rejected it because it glued two whales together.
+- **Two other seas, GPS tags** (24 December 2026, [T-2593](../theories/failed/rank-elsewhere.md)). Tagged whales 0.5 to 5 km apart score -0.02 (-0.13 to +0.15) with a course over two hours and no sound. No clear rank by the planned rule. With a course over one hour, tried after the score, they lean to the side: -0.20 (-0.41 to -0.01), on 22 days. So a difference from this site is not shown. On a rebuild from the ranges of open [#2272](https://github.com/DenisSergeevitch/whales2human/pull/2272), without weights and with each day counted once, this site and season give -0.297 (-0.542 to -0.029) on 17 days.
 
 ## Why it matters for listeners
 
 A whale in a rank hears its neighbours from the side. The strong beam of a usual click points forward ([Møhl et al. 2003](https://doi.org/10.1121/1.1586258)), so neighbours in a rank hear the weaker sound beside it. A whale can keep its place by ear, but the rank alone does not show that it does. It may be the simplest
 way for a group to search fresh water without crossing each other's path. The next test is what happens when a gap between neighbours grows or shrinks.
+[That test](../theories/failed/gap-keeping.md) asked for one gap shared by all pairs and found no steering to it: per km of gap a whale's approach changed by -0.016 m/s (-0.053 to +0.035) with the distances [corrected](../theories/failed/gap-keeping.md#the-distances-were-wrong), -0.024 (-0.064 to +0.026) as first scored, where keeping a place for 1.5 hours needs +0.185 (T-1999, [#1999](https://github.com/DenisSergeevitch/whales2human/pull/1999)).
+Whether a pair keeps a gap of its own is untested.
 
 Surface ranks: H. Whitehead (1989), *Canadian Journal of Zoology* 67. We know this paper from later citations and have not read it. In a short search we found no earlier measurement of ranks at depth.
 
