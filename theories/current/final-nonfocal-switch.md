@@ -20,6 +20,8 @@ Of 3,041 rows on the 14 canonical views, 23 were invalid including ten tied rows
 | Required focal history unavailable | 42 | 21 |
 | Eligible | 2 | 5 |
 
+The [review recount](https://github.com/DenisSergeevitch/whales2human/pull/2276#pullrequestreview-6489264438) split the combined gap and span row. Overlap between cue marks or a gap under 100 ms excluded 212 of 325 A–B–A patterns and 53 of 121 B–A–A patterns. The remaining 20 and 27 exclusions in that row came from a gap over 5 s or a prefix span over 15 s. The short-gap screen alone removed more opportunities than the later wearer-history gate, which excluded 42 and 21, respectively.
+
 The five opportunities on 2015-03-02 gave both forms, two A–B–A and three B–A–A. 2015-03-19 and 2014-04-16 each gave one B–A–A. Deleting 2015-03-02 would leave two opportunities of the repeat form and no switch. No pair passed the exact role requirement before numerical calipers or the disjointness screen. The tighter elapsed-clock comparison also had zero pairs. There is no timing contrast, interval, date swap statistic or bound on a matched contrast when there are no matched opportunities.
 
 All eligible cases are listed below. The row locators count the header as line 1. The last column refers to the immediate next marked start in the same excerpt.

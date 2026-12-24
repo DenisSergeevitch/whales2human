@@ -45043,13 +45043,13 @@ python $E/replay_1546.py "$D/S06"   # numpy and scipy, 13 files of S06, SHA-256 
 
 About five minutes for each line of the loop. Expect 52.3%, 30.4% and 4.9% for the same minutes.
 
+[T02 · Cross-call pace change](../theories/failed/third-pull.md) lost to shifted cues without the busiest date.
+
 ## T-2276 · Timing after the latest switch
 
 [Plan](final-nonfocal-switch/plan.md) · [Results and replay](../theories/current/final-nonfocal-switch.md#coverage-and-replay)
 
 Two A–B–A and five B–A–A sequences met the landmark rules. No role pair had both forms within the same tag excerpt. The independent recount found zero matched timing comparisons.
-
-[T02 · Cross-call pace change](../theories/failed/third-pull.md) lost to shifted cues without the busiest date.
 
 ## Neighbour style
 [Finding](../theories/current/neighbour-style.md) · [plan](neighbour-style-plan.md). Needs Python 3.10 or later with NumPy and SciPy, `pacific_coda_data.csv` from
