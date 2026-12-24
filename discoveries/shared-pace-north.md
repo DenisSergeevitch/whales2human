@@ -43,7 +43,6 @@ AEON is a network of seafloor recorders with four hydrophones, which tell the di
 | Course | **+0.37 (+0.24 to +0.56)**, 238 pairs | 0.05% | not to hold. **Held** |
 
 - **Pace.** Jordan Basin gives two thirds of the pairs and shows none, +0.01 (-0.45 to +0.48), on 11 station-days. The recorder nearest to the entrance gives +0.46 and +0.34 in its two years.
-- **Course.** So a common course is seen in the Gulf after all, away from the entrance. A second test on other seasons found too few pairs, 22 on two days, and gives no verdict. A tide that keeps its phase does not explain it. Both are in [#2233](https://github.com/DenisSergeevitch/whales2human/pull/2233), which is not reviewed yet.
 - **Course.** So a common course is seen in the Gulf after all, away from the entrance. A second test on other seasons found too few pairs, 22 on two days, and gives no verdict. A tide that keeps its phase does not explain it. Both are on [a page of its own](gulf-course.md).
 
 ## A lead that fell
