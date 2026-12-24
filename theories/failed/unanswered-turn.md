@@ -178,3 +178,5 @@ its next coda), [T-688 incoming rotation](incoming-rotation.md), #138 (delayed r
 #1512 (overlapping calls are listed), open #1493, #79, #1272, #1474, #208, and the turn forecasts on S19A
 tags in #1537 (steady coda beat) and #60 (pulse spacing), whose cues are rhythm properties of a heard
 coda, not a missing reply.
+
+[Follow-up audit of the future pitch screen](unanswered-turn-pitch.md) in [#2484](https://github.com/DenisSergeevitch/whales2human/pull/2484).

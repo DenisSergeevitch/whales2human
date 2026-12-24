@@ -1,3 +1,4 @@
+"""Audit how the T-1943 future pitch screen changes its comparison roster."""
 import argparse
 import csv
 import hashlib
@@ -42,7 +43,7 @@ def inputs(retag, folder):
     codas, tagon = parent.load_codas(retag, {f'sw{tag.split("_")[1]}': tag for tag in TAGS})
     for rows in codas.values():
         rows[:] = [row for row in rows if np.isfinite([row['start'], *row['ici']]).all()]
-    assert tags_present(codas) == TAGS
+    assert {tag for tag, rows in codas.items() if rows} == TAGS
     legacy = {tag: parent.load_prh(folder, tag) for tag in sorted(TAGS)}
     motion = {tag: {key: legacy[tag][key] for key in ('p', 'pitch', 'head')} for tag in TAGS}
     broken = loadmat(paths['sw14_119b'], variable_names=['Aw', 'Mw', 'A', 'M', 'pitch', 'roll', 'head'],
@@ -64,10 +65,6 @@ def inputs(retag, folder):
             raise ValueError(f'Offset disagrees with parent for {a}/{b}')
         offsets[a, b] = offset
     return codas, tagon, legacy, motion, wear, moved, offsets
-
-
-def tags_present(codas):
-    return {tag for tag, rows in codas.items() if rows}
 
 
 def overlap(lo, hi, left, right):
@@ -109,7 +106,7 @@ def motion_features(windows, points):
     return np.r_[turn(*windows[:2]), points[0], points[0] - points[1], points[0] - points[2]]
 
 
-def roster(codas, motion, wear, moved, offsets, sensor_shifts=None, omitted=None, local=False):
+def roster(codas, motion, wear, moved, offsets, sensor_shifts=None, omitted=None, local=False, skip_pressure_fault=True):
     shifts = sensor_shifts or defaultdict(float)
     counts = Counter()
     eligible = []
@@ -160,7 +157,7 @@ def roster(codas, motion, wear, moved, offsets, sensor_shifts=None, omitted=None
                        for tag, delta in lookups):
                     counts['wear margin'] += 1
                     continue
-                if any((tag == 'sw14_119b' and overlap(s - 60 + delta, t + 30 + delta, 1020.2, 1022.2))
+                if any((skip_pressure_fault and tag == 'sw14_119b' and overlap(s - 60 + delta, t + 30 + delta, 1020.2, 1022.2))
                        or (tag == 'sw15_078c' and t + 30 + delta >= 16346) for tag, delta in lookups):
                     counts['sensor fault interval'] += 1
                     continue
@@ -307,6 +304,7 @@ def main():
     for tag in ('sw14_119b', 'sw15_090b'):
         render(f'Omit pair containing {tag}', *roster(*base, omitted=tag))
     render('Local offset', *roster(*base, local=True))
+    render('Post hoc: retain windows touching 119b pressure fault', *roster(*base, skip_pressure_fault=False))
 
 
 if __name__ == '__main__':
