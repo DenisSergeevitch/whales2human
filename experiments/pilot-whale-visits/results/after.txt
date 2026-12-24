@@ -1,0 +1,50 @@
+1. How rare is this among visits moved to other days? 2,000 sets, seed 71
+  bins, forward: real +0.124, moved -0.001 sd 0.053, share at least as far from their mean, both sides 0.023
+  bins, forward minus mirror: real +0.094, moved +0.001 sd 0.082, share at least as far from their mean, both sides 0.260
+  clicks, forward: real +0.322, moved +0.004 sd 0.177, share at least as far from their mean, both sides 0.072
+  clicks, forward minus mirror: real +0.443, moved -0.004 sd 0.243, share at least as far from their mean, both sides 0.069
+2. Clicks with very busy bins cut at the 95% point 568
+  clicks, cut: fewer. visits 122 (mirror 118), weeks 89. missing +0.309 (+0.107 to +0.486); mirror -0.110; forward minus mirror, 5 and 95% points +0.089 +0.782; without one deployment +0.209 to +0.371
+3. The same visits pretended earlier or later. A loss at -24, +24 or +48 h would point to the days, not the visit
+  -48 h: no. visits 134 (mirror 137), weeks 100. missing +0.095 (-0.008 to +0.200); mirror -0.006; forward minus mirror, 5 and 95% points -0.047 +0.255; without one deployment +0.069 to +0.116
+  -24 h: no. visits 144 (mirror 141), weeks 97. missing +0.033 (-0.061 to +0.128); mirror +0.036; forward minus mirror, 5 and 95% points -0.121 +0.116; without one deployment +0.002 to +0.059
+  -6 h: no. visits 130 (mirror 132), weeks 91. missing +0.007 (-0.115 to +0.124); mirror +0.035; forward minus mirror, 5 and 95% points -0.174 +0.114; without one deployment -0.010 to +0.037
+  -3 h: no. visits 124 (mirror 129), weeks 92. missing -0.022 (-0.120 to +0.076); mirror +0.050; forward minus mirror, 5 and 95% points -0.189 +0.054; without one deployment -0.061 to +0.009
+  +24 h: no. visits 135 (mirror 141), weeks 100. missing +0.001 (-0.105 to +0.117); mirror +0.058; forward minus mirror, 5 and 95% points -0.187 +0.078; without one deployment -0.028 to +0.040
+  +48 h: no. visits 138 (mirror 142), weeks 98. missing +0.033 (-0.072 to +0.138); mirror +0.023; forward minus mirror, 5 and 95% points -0.106 +0.127; without one deployment +0.008 to +0.077
+4. Pilot whales against small dolphins, Mississippi Canyon, whole weeks drawn again
+  extra loss after pilot whales +0.112 (+0.001 to +0.223)
+5. Kinds of visits
+  visitor clicks up to the median: no. visits 56 (mirror 58), weeks 45. missing +0.022 (-0.104 to +0.162); mirror -0.005; forward minus mirror, 5 and 95% points -0.128 +0.174; without one deployment -0.033 to +0.078
+  visitor clicks above the median: undecided. visits 66 (mirror 60), weeks 55. missing +0.211 (+0.083 to +0.341); mirror +0.062; forward minus mirror, 5 and 95% points -0.032 +0.331; without one deployment +0.192 to +0.241
+  up to the median length: no. visits 55 (mirror 67), weeks 45. missing +0.018 (-0.112 to +0.161); mirror +0.077; forward minus mirror, 5 and 95% points -0.257 +0.133; without one deployment -0.030 to +0.071
+  longer: fewer. visits 67 (mirror 51), weeks 58. missing +0.211 (+0.082 to +0.348); mirror -0.028; forward minus mirror, 5 and 95% points +0.062 +0.425; without one deployment +0.181 to +0.240
+  small dolphins within the visit or 1 h of it: undecided. visits 34 (mirror 38), weeks 34. missing +0.174 (+0.001 to +0.368); mirror +0.213; forward minus mirror, 5 and 95% points -0.249 +0.184; without one deployment +0.112 to +0.235
+  no small dolphins: no. visits 88 (mirror 80), weeks 67. missing +0.106 (-0.008 to +0.220); mirror -0.056; forward minus mirror, 5 and 95% points +0.007 +0.319; without one deployment +0.062 to +0.154
+  Risso's within the visit or 1 h of it: undecided. visits 8 (mirror 7), weeks 7. missing +0.110 (-0.196 to +0.576); mirror -0.085; forward minus mirror, 5 and 95% points -0.531 +1.030; without one deployment +0.001 to +0.205
+  no Risso's: no. visits 114 (mirror 111), weeks 85. missing +0.125 (+0.029 to +0.227); mirror +0.035; forward minus mirror, 5 and 95% points -0.034 +0.212; without one deployment +0.092 to +0.167
+  first bin 12 to 24 h UTC (local 6 to 18 h): undecided. visits 51 (mirror 42), weeks 43. missing +0.124 (-0.027 to +0.289); mirror -0.044; forward minus mirror, 5 and 95% points -0.018 +0.363; without one deployment +0.080 to +0.172
+  first bin 0 to 12 h UTC: undecided. visits 71 (mirror 76), weeks 61. missing +0.123 (-0.013 to +0.257); mirror +0.070; forward minus mirror, 5 and 95% points -0.115 +0.221; without one deployment +0.104 to +0.156
+  2010 to 2012: no. visits 74 (mirror 66), weeks 52. missing +0.062 (-0.056 to +0.189); mirror +0.051; forward minus mirror, 5 and 95% points -0.135 +0.162; without one deployment +0.009 to +0.108
+  2013 to 2016: fewer. visits 48 (mirror 52), weeks 37. missing +0.222 (+0.088 to +0.360); mirror +0.001; forward minus mirror, 5 and 95% points +0.018 +0.426; without one deployment +0.181 to +0.238
+6. Other choices of the rule
+  visits end after 2 h: no. visits 127 (mirror 123), weeks 91. missing +0.130 (+0.038 to +0.225); mirror +0.030; forward minus mirror, 5 and 95% points -0.022 +0.222; without one deployment +0.104 to +0.162
+  visits end after 6 h: no. visits 115 (mirror 109), weeks 86. missing +0.103 (+0.007 to +0.206); mirror +0.038; forward minus mirror, 5 and 95% points -0.068 +0.202; without one deployment +0.079 to +0.141
+  single bins too: no. visits 139 (mirror 135), weeks 95. missing +0.100 (+0.003 to +0.200); mirror +0.039; forward minus mirror, 5 and 95% points -0.052 +0.182; without one deployment +0.072 to +0.147
+  at least 3 bins: no. visits 119 (mirror 115), weeks 87. missing +0.131 (+0.037 to +0.227); mirror +0.008; forward minus mirror, 5 and 95% points -0.002 +0.252; without one deployment +0.102 to +0.166
+  on at least 10 comparison days: no. visits 114 (mirror 109), weeks 83. missing +0.124 (+0.030 to +0.222); mirror +0.046; forward minus mirror, 5 and 95% points -0.050 +0.210; without one deployment +0.097 to +0.171
+  comparison 2 to 14 days away: no. visits 118 (mirror 108), weeks 86. missing +0.132 (+0.036 to +0.230); mirror +0.037; forward minus mirror, 5 and 95% points -0.032 +0.223; without one deployment +0.111 to +0.177
+  comparison 2 to 60 days away: no. visits 124 (mirror 123), weeks 91. missing +0.117 (+0.022 to +0.213); mirror +0.039; forward minus mirror, 5 and 95% points -0.048 +0.200; without one deployment +0.087 to +0.151
+7. Would the rule see a loss of 12%? 300 made-up sets, seed 72
+  fewer 0.37, more 0.00, no 0.53, undecided 0.10
+8. How long, in steps of 3 h, and without any one calendar year
+  0 to 3 h after: no. visits 125 (mirror 120), weeks 91. missing +0.134 (+0.044 to +0.226); mirror +0.022; forward minus mirror, 5 and 95% points -0.007 +0.225; without one deployment +0.107 to +0.173
+  3 to 6 h after: fewer. visits 125 (mirror 120), weeks 93. missing +0.153 (+0.038 to +0.261); mirror +0.005; forward minus mirror, 5 and 95% points +0.018 +0.283; without one deployment +0.125 to +0.198
+  6 to 9 h after: undecided. visits 126 (mirror 122), weeks 93. missing +0.130 (-0.007 to +0.264); mirror +0.074; forward minus mirror, 5 and 95% points -0.098 +0.208; without one deployment +0.095 to +0.159
+  9 to 12 h after: no. visits 128 (mirror 120), weeks 95. missing +0.038 (-0.104 to +0.176); mirror +0.186; forward minus mirror, 5 and 95% points -0.309 +0.011; without one deployment +0.003 to +0.075
+  12 to 15 h after: no. visits 127 (mirror 117), weeks 93. missing +0.062 (-0.071 to +0.198); mirror +0.094; forward minus mirror, 5 and 95% points -0.205 +0.139; without one deployment +0.023 to +0.101
+  15 to 18 h after: no. visits 127 (mirror 120), weeks 93. missing +0.070 (-0.080 to +0.222); mirror -0.022; forward minus mirror, 5 and 95% points -0.068 +0.259; without one deployment +0.034 to +0.105
+  18 to 21 h after: no. visits 123 (mirror 121), weeks 92. missing +0.059 (-0.092 to +0.206); mirror -0.026; forward minus mirror, 5 and 95% points -0.092 +0.267; without one deployment +0.039 to +0.108
+  21 to 24 h after: no. visits 126 (mirror 120), weeks 93. missing +0.060 (-0.087 to +0.211); mirror -0.045; forward minus mirror, 5 and 95% points -0.066 +0.290; without one deployment +0.025 to +0.092
+  without 2010: +0.148, without 2011: +0.125, without 2012: +0.145, without 2013: +0.115, without 2014: +0.138, without 2015: +0.069, without 2016: +0.125
+  many visitor clicks minus few: extra loss +0.191 (+0.003 to +0.374); median of clicks 390

@@ -1,0 +1,2 @@
+forward: visits 122, weeks 89, left out {'not recorded': 73, 'no sperm whale': 101, 'too few comparison days': 2}, missing +0.1236 (+0.029 to +0.221)
+mirror: visits 118, weeks 84, left out {'no sperm whale': 103, 'not recorded': 72, 'too few comparison days': 5}, missing +0.0300 (-0.089 to +0.160)
