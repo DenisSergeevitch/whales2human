@@ -49,7 +49,7 @@ Row 110 uses a nine-click reconstruction from [WhAM clip 1301](../SOURCES.md#s07
 
 **Are the sevens merged calls?** On the Dominica development dates, gaps 4–6 of the 30 sharp sevens [repeat across bouts](fourth-click-tails.md) more closely than merges of real neighboring calls. That makes accidental merging an unlikely main source. It does not exclude selective merging or a longer coda type.
 
-**What does the next click add?** On other Caribbean dates, sharp openings with a [fifth click within 130 ms](fourth-click-fifth.md) reached seven in 10 of 15 calls. After a slower fifth click it was 2 of 20. Most of this comes from S28V (7/11 against 1/13). The older Dominica row above gives 3/4 against 1/7. The Pacific is unresolved.
+**What does the next click add?** On other Caribbean dates, sharp openings with a [fifth click within 130 ms](fourth-click-fifth.md) reached seven in 10 of 15 calls. After a slower fifth click it was 2 of 20. Most of this comes from S28V (7/11 against 1/13). The older Dominica row above gives 3/4 against 1/7. On another team's sheets from 2022–2023 the slow half did not repeat (2/2 against 7/9). The Pacific is unresolved.
 
 **Does the other voice leave room?** In a [follow-up on reused recordings](../theories/failed/fourth-return.md), sharp openings predicted the caller reaching seven on the early dates. Delaying the predicted start of the other voice failed the comparison with shifted cues. On the May dates only one group allowed the labels to move.
 
