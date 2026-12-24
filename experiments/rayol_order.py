@@ -1,0 +1,255 @@
+"""T02 #2604. Test two apparent returns while preserving sensor agreement."""
+import argparse
+from collections import Counter
+import hashlib
+from itertools import groupby
+from pathlib import Path
+from statistics import median
+import struct
+
+import numpy as np
+from scipy.signal import butter, sosfilt
+
+FS, N = 128000, 23016960
+BAND = butter(4, [2500, 18000], btype="bandpass", fs=FS, output="sos")
+
+
+def lag(left, right, t, sign):
+    a, b = left[t-64:t+64], right[t-192:t+192]
+    energy = np.r_[0., (b * b).cumsum()]
+    r = np.correlate(b, a, "valid")
+    r /= np.sqrt(np.maximum(1e-18, (a @ a) * (energy[128:] - energy[:-128])))
+    k = int(abs(r).argmax())
+    if sign * r[k] >= .60 and abs(r[k]) >= abs(r)[abs(np.arange(257) - k) > 8].max() + .05:
+        return k - 128
+
+
+def clipped(w):
+    return w.min() <= -32767 or w.max() >= 32767
+
+
+def read(p, digest):
+    with p.open("rb") as f:
+        if hashlib.file_digest(f, "sha256").hexdigest() != digest:
+            raise ValueError(p.name)
+        f.seek(0)
+        if struct.unpack("<4sI4s4sIHHIIHH4sI", f.read(44)) != (
+            b"RIFF", 10*N + 36, b"WAVE", b"fmt ", 16, 1, 5, FS, 10*FS, 10, 16, b"data", 10*N
+        ):
+            raise ValueError("unexpected PCM")
+    raw = np.memmap(p, mode="r", offset=44, dtype="<i2", shape=(N, 5))
+    a, b, c, d, e = (sosfilt(BAND, x.astype(float)) for x in raw.T)
+    h = abs(a)
+    hits = []
+    counts = Counter()
+    for i in range(FS, N-2560, 1280):
+        t = i + int(h[i:i+1280].argmax())
+        if h[t] < h[t-1280:t+1281].max() or h[t] < 10 * max(.1, np.median(h[i-FS:i:16])):
+            continue
+        counts["peaks"] += 1
+        segment = raw[t-384:t+384]
+        if clipped(segment[:, :3]):
+            counts["clipped"] += 1
+            continue
+        x, y = lag(a, b, t, -1), lag(a, c, t, 1)
+        if x is None or y is None:
+            counts["rejected"] += 1
+            continue
+        center = t - 128 + int(abs(d[t-128:t+129]).argmax())
+        w = None if clipped(segment[:, 3:]) else lag(d, e, center, 1)
+        counts["witness"] += w is not None
+        hits.append((t, x, y, w))
+    print(p.name[:15], dict(counts), "hits", len(hits), flush=True)
+    return hits
+
+
+def permute(hits, seed):
+    def key(row):
+        return hashlib.sha256(f"{seed}:{row[0]}".encode("ascii")).digest()
+
+    for _, group in groupby(hits, key=lambda r: r[0] // (10 * FS)):
+        rows = list(group)
+        for slot, donor in zip(rows, sorted(rows, key=key)):
+            yield (slot[0], *donor[1:])
+
+
+def distance(a, b):
+    return max(abs(a[1] - b[1]), abs(a[2] - b[2]))
+
+
+def previous(rows, i, target):
+    for k in range(i - 1, -1, -1):
+        gap = rows[i][0] - rows[k][0]
+        if gap > 166400:
+            break
+        if distance(rows[k], target) <= 6:
+            return (k, gap) if gap >= 25600 else (None, None)
+    return None, None
+
+
+def decision(rows, i, last):
+    b = rows[i]
+    t = b[0]
+    if t + 194560 >= N:
+        return "edge"
+    old_b, g = last[i]
+    if g is None:
+        return "no_B"
+    for j in range(i - 1, -1, -1):
+        age = t - rows[j][0]
+        if age > FS:
+            return "no_A"
+        if distance(b, rows[j]) >= 24:
+            break
+    else:
+        return "no_A"
+    old_a, h = last[j]
+    if h is None:
+        return "no_A_gap"
+    if age <= 6400 and abs(g - h) <= 256:
+        return "copy"
+    return old_a, j, old_b, g, h
+
+
+def first_return(rows, i, target):
+    for k in range(i + 1, len(rows)):
+        delay = rows[k][0] - rows[i][0]
+        if delay > 192000:
+            break
+        if distance(rows[k], target) <= 6:
+            return delay, rows[k][3]
+    return None, None
+
+
+def close(x, y):
+    return None not in (x, y) and abs(x - y) <= 6
+
+
+def run(rows, original=False, details=False):
+    totals, errors = Counter(), []
+    last = [previous(rows, i, r) for i, r in enumerate(rows)]
+    for i, (t, _, _, b) in enumerate(rows):
+        chosen = decision(rows, i, last)
+        if isinstance(chosen, str):
+            totals[chosen] += 1
+            continue
+        u, j, v, g, h = chosen
+        totals["issued"] += 1
+        a = rows[j][3]
+        ready = close(a, rows[u][3]) and close(b, rows[v][3]) and abs(a - b) >= 16
+        totals["ready"] += ready
+        da, wa = first_return(rows, i, rows[j])
+        db, wb = first_return(rows, i, rows[i])
+        for role, delay in (("A", da), ("B", db)):
+            if delay is None:
+                totals["missing_" + role] += 1
+            elif delay <= 2560:
+                totals["early_" + role] += 1
+        both = (da or 0) > 2560 and (db or 0) > 2560
+        checked = ready and both and None not in (wa, wb)
+        ok = checked and close(wa, a) and close(wb, b)
+        swapped = checked and close(wa, b) and close(wb, a)
+        totals["both"] += both
+        totals["checked"] += checked
+        totals["success"] += ok
+        totals["swap"] += swapped
+        if not original:
+            continue
+        p = previous(rows, v, rows[i])[1] or g
+        context = []
+        for k in range(i, -1, -1):
+            if t - rows[k][0] > FS:
+                break
+            if last[k][1] is not None:
+                context.append(last[k][1])
+        guesses = ((3*g+h)/4, g, (5*g-h)/4, (3*g+p)/4, (3*g+median(context))/4)
+        if (db or 0) > 2560:
+            errors.append((ok, abs(np.array(guesses) - db) / 128))
+        if details:
+            print("row", t, rows[j][0], a, b, int(ready), da, db, wa, wb, int(ok),
+                  int(swapped), *guesses)
+    return totals, errors
+
+
+def check():
+    x = np.zeros(1024)
+    x[500:510] = np.arange(10)
+    assert lag(x, -np.roll(x, 32), 512, -1) == 32
+    assert lag(x, np.roll(x, 32), 512, -1) is None
+    rows = [(140000, 40, 0, 15), (155000, 0, 0, -15),
+            (190000, 40, 0, 14), (215000, 0, 0, -12)]
+    assert run(rows)[0]["success"] == 0
+    assert sorted(r[1:] for r in permute(rows, 2)) == sorted(r[1:] for r in rows)
+    full = rows + [(240000, 40, 0, 13), (275000, 0, 0, -12)]
+    assert run(full)[0]["success"] == 1
+    changed = rows + [(217560, 0, 0, -15)] + full[4:]
+    assert run(changed)[0]["success"] == 0
+    for data in (rows, full, changed):
+        assert decision(data, 3, [previous(data, k, r) for k, r in enumerate(data)]) == (
+            0, 2, 1, 60000, 50000)
+
+
+def summarize(label, parts):
+    totals = np.sum([x[0] for x in parts], axis=0)
+    errors = sum((x[1] for x in parts), [])
+    n, good, swap = totals[0].tolist()
+    print(label, n, good, swap)
+    if totals[:, 0].min():
+        rates = sorted((totals[1:, 1] / totals[1:, 0]).tolist())
+        print("real swap shuffle_min median 38th max",
+              *(f"{r:.6f}" for r in (good/n, swap/n, rates[0], rates[19], rates[37], rates[-1])))
+        gains = good/n - max(swap/n, rates[37]), good/n - rates[19]
+    else:
+        gains = None, None
+    scores = []
+    for flag in (False, True):
+        sample = [err for ok, err in errors if ok or not flag]
+        score = np.mean(sample, axis=0) if sample else None
+        print("verified" if flag else "timing", len(sample),
+              *([] if score is None else [f"{v:.5f}" for v in score]))
+        scores.append(score)
+    return n, good, gains, len(errors), *scores
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("folder", type=Path)
+    parser.add_argument("--details", action="store_true")
+    args = parser.parse_args()
+    check()
+    parts = {}
+    pins = Path(__file__).with_name("rayol-order.sha256").read_text("ascii")
+    for line in pins.splitlines():
+        digest, name = line.split()
+        rows = read(args.folder / name, digest)
+        counts, errors = run(rows, True, args.details)
+        print(name, dict(counts))
+        attempts = [counts]
+        for seed in range(1, 40):
+            attempts.append(run(list(permute(rows, seed)))[0])
+        table = np.array([[a["issued"], a["success"], a["swap"]] for a in attempts])
+        if args.details:
+            for seed, trial in enumerate(table):
+                print("order", name[:15], seed, *trial)
+        parts[name[:15]] = table, errors
+        summarize(name[:15], [parts[name[:15]]])
+    omit = [summarize("drop_" + f, [v for k, v in parts.items() if k != f]) for f in parts]
+    n, good, (margin, _), m, mae, strict = summarize("all", list(parts.values()))
+    if (n < 40 or any(v[0][0, 0] == 0 for v in parts.values())
+            or margin is None or any(o[2][1] is None for o in omit)):
+        print("order inconclusive")
+    elif margin >= .10 and all(o[2][1] > 0 for o in omit):
+        print("order candidate")
+    else:
+        print("order failed")
+    if m < 30:
+        print("timing inconclusive")
+    elif (mae[0]+1 <= min(mae[1:]) and good >= 10 and strict[0] < strict[1]
+          and all(o[4] is not None and o[4][0] < o[4][1] for o in omit)):
+        print("timing thresholds met, descriptive without order evidence")
+    else:
+        print("timing failed")
+
+
+if __name__ == "__main__":
+    main()
