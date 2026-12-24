@@ -48,6 +48,8 @@ The two studies share [one fast opening on 19 March 2015](one-minute-departure.m
 
 The [review index](dive-windows.md) compares 10 m and 30 m crossings on the same dives. The [available clips](annotation-coverage.md) cover none of the 70 ascents without a marked fifth click. Checking for missed calls requires continuous audio for the [blind review](../../experiments/recipient/README.md#blind-audit).
 
+[Remote rhythm change](../failed/remote-rhythm-vertical.md) raised pressure-speed forecast error on nine reused Dominica dates. Verify source and arrival on new paired recordings.
+
 [T01 pitch cycles](../failed/pitch-cycles.md) tested ongoing movement. A fast opening failed to predict more regular pitch in a ten-second window. The separate date had no eligible fast opening.
 
 [Pitch rhythm on paired tags](../failed/paired-pitch-rhythm.md) also lost on all four dates. After an evenly spaced opening, adding the caller's earlier movement made the timing of the other tag’s next rises and falls harder to predict.
@@ -63,6 +65,8 @@ The [vertical braking forecast](../failed/vertical-braking.md) fixed direction
 before the opening and tested slower travel during the ongoing rise or descent.
 Opening speed increased forecast error on both reused date panels. Compare the
 next rule with the recipient's speed and the sender's own motion on synchronized tags.
+
+The [turn-pause calibration](../../experiments/turn-pause-resolution/README.md) used planted motion in the S06 sensor windows. At two seconds the trailing readout recovered 43.0% of yaw interruptions, compared with 0.0% for causal low-pass and 43.5% after allowing for its delay. Both the long-interruption and continuation requirements failed. A listener test still needs motion and arrival evidence that can place the pause relative to the cue.
 
 The [search pace audit](pace-before-tilt.md) found 25 decisions with late movement inputs on revised clocks. At the first eligible warning before detectable tilt, only one date supplied departures, one after each pace.
 
