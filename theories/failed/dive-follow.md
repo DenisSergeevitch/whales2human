@@ -72,3 +72,5 @@ Windows of 30 s, 1, 3 and 4 minutes give ratios between 0.78 and 1.07. The three
 **Noise can look like a chorus.** On the development data several whales at BLE seemed to begin at once near 420 s of a recording. The instrument is noisy from about 340 to 416 s of many files, and the whales had only become audible again. The rules now drop a start or an end when the silent minute is noisier than the clicking one.
 
 [Commands](../../experiments/README.md#following-into-a-dive) · [1,272 events](../../experiments/dive-starts/events.csv) · [All recordings searched](../../experiments/dive-starts/recordings.csv) · [Source](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive)
+
+A [pair-order audit](dive-follow-order.md) shows that only four of the nine original silence-to-start pairs survive the faint-click correction, while four previously longer pairs enter the window.

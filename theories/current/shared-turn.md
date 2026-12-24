@@ -43,6 +43,7 @@ The checks on tagging, turning, single pairs, size and currents were chosen afte
 - A forecast that uses only what the companion did an hour ago comes too late. That is why [its course](https://github.com/Danikanik/whales2human/blob/research/companion-course/theories/failed/companion-course.md) and [the way to it](https://github.com/Danikanik/whales2human/blob/research/towards-companion/theories/failed/towards-companion.md) did not help.
 - [Shared course](../../discoveries/shared-course.md) found a common course at depth, and no common changes within minutes. Here the changes are common within an hour.
 - *Later:* [T-2418](lost-and-found.md) asked if whales that drifted more than 40 km apart find each other again. In the Gulf of Mexico this is undecided (38 meetings, 27 by accident, p .15).
+- *Later:* [T-2496](passing-strangers.md) compared strangers with companions in the Gulf of Mexico, by the day and not by the hour. Whales mostly apart before agree too (+0.59, companions +0.86), though the longest of those meetings joined groups that had been near before. Company or place stays undecided there.
 - **A target for sound:** on tags with sound and position, look at the hour in which both whales turn, not at the next one.
 
 ## Limits

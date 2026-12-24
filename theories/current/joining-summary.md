@@ -49,7 +49,7 @@ The gain is a log score: +0.065 makes the forecast about 7% better per start. In
 
 ## What is open
 
-- **Reaction, or the same moment?** Both would look like this on one tag.
+- **Reaction, or the same moment?** Both would look like this on one tag. (*Later:* [T-2507](push-from-outside.md) tried calling that people started, in dolphins. It could not decide either.)
 - **Does it exist outside the tags?** The remote result allows anything from 0.69 to 1.76 ([T-1068](remote-join.md)). Telling whales apart by pulse interval may hide part of the link: in the same bouts on the tags it goes from 2.02 to 1.43, by its frozen rule undetermined ([T-1081](listener-rule.md)). And people who mark remote recordings may miss codas that overlap.
 - **Do others join the wearer?** In 2014–2016, without the codas that look like the wearer's own, 1.38 (0.82–2.30) is left ([T-548](join-cycle.md)). On the 2018 tags it was undecided ([T-493](may-join.md)).
 - **The fastest starts,** within 0.15 s, stand out in 2014–2016, mainly on one date. In 2018 there are 4 against 4.8 expected, too few to tell ([T-1099](../failed/last-round.md)).

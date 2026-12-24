@@ -23,7 +23,21 @@ Sites: Virginia canyons (VAC), Hatteras (HAT), Jacksonville (JAX) and Charleston
 | Score against strangers, whales of other days heard in the same directions | above +0.19, the level of 95% of them | +0.06, p .31 | missed |
 
 112 pairs of whales on 29 station-days, 24 of them at VAC. The season of 2019-2020, which we had seen before we wrote the plan, gives +0.61 (0.46 to 0.74) from 132 pairs on 44 station-days.
-No planned variation changes the verdict: without the two heaviest days +0.09, days in a row as one +0.06, six wrong verticals +0.03 to +0.25, without the days of [#1524](https://github.com/DenisSergeevitch/whales2human/pull/1524) 0.00. [All output](../../experiments/adeon/far-test.txt).
+Three planned variations leave the verdict as it is: without the two heaviest days +0.09, days in a row as one +0.06, without the days of [#1524](https://github.com/DenisSergeevitch/whales2human/pull/1524) 0.00. [All output](../../experiments/adeon/far-test.txt).
+
+**The fourth does not: with one of six wrong verticals the test would have passed.** The vertical of each recorder is fitted, not measured, so the plan asked for the score with all of them 10 degrees off, in six directions. The fifth meets both conditions.
+
+| Vertical | Score (95%) | 95% of strangers below | Both conditions |
+| --- | --- | --- | --- |
+| **As fitted, the planned score** | **+0.06 (-0.12 to 0.32)** | +0.19 | missed |
+| Wrong 1 | +0.15 (-0.05 to 0.41) | +0.26 | missed |
+| Wrong 2 | +0.06 (-0.14 to 0.26) | +0.14 | missed |
+| Wrong 3 | +0.03 (-0.18 to 0.35) | +0.18 | missed |
+| Wrong 4 | +0.09 (-0.17 to 0.45) | +0.23 | missed |
+| **Wrong 5** | **+0.25 (0.06 to 0.54)** | **+0.24, p .04** | **met** |
+| Wrong 6 | +0.11 (-0.03 to 0.34) | +0.18 | missed |
+
+So "not confirmed" holds for the vertical that fits the clicks best, and it is not proof against an error of 10 degrees. @DenisSergeevitch [found this](https://github.com/DenisSergeevitch/whales2human/pull/1782#pullrequestreview-6496104644). An earlier version of this page said that no variation changes the verdict. [Output](../../experiments/adeon/far-tilts.txt).
 
 ## Could the test have seen it?
 
