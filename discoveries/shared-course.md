@@ -60,6 +60,12 @@ Three whales, 1.3 to 4.9 km apart, swam at 1.03, 1.02 and 0.96 m/s on courses of
 Under the strictest rule for joining track pieces only two whales qualify and the test is void by its own plan. They agree too (p = 0.07).
 This is one encounter, and the rule that joins the pieces of a track was written after we had seen them.
 
+[T-2414](../theories/current/bahamas-neighbour.md) checked that join against
+the [Toulon team's reconstruction](../SOURCES.md#s185b-bahamas-tracks) of the same sounds.
+All nine positions before a 500 s gap and all fifteen after it matched their track 5.
+Across the three long tracks 71 of 81 positions matched within 150 m. A one-minute
+shift gave the same count, so this check cannot establish the timing of a response.
+
 ## What could explain it without whales attending to each other
 
 - **A current.** It would carry all whales alike, and the landers carried no current meter. We compared with an [ocean model](group-keeps-course.md#could-the-water-carry-them): currents alone give a shared velocity of about +0.02 here, against +0.173 for the whales.
@@ -87,7 +93,7 @@ The gains in this list belong to the planned forecast, with the leak.
 - **Three deployments did not enter.** VAC and HAT failed the calibration (83% and 72% of loud clicks on the ellipsoid, 90% needed). JAX had no whale with enough surface echoes to find the vertical. CHB entered by the letter of the rule with 13 pair-windows from one recording.
   Its vertical is not trustworthy, because two ways of finding it disagree by 90 degrees, and the rule did not check this. Without CHB the value is +0.165 (0.045 to 0.250) and the gain 7.0% (2.9 to 9.4).
 - **A change after the first look.** The old and new landers recorded side by side for some days. We noticed after scoring the first test site and removed those dates. Before that, this site alone gave +0.218 (0.137 to 0.311) and a gain of 6.6%.
-- **The Bahamas tracks have no outside check yet.** Another team published five tracks of the same encounter ([S185B](../SOURCES.md#s185b-bahamas-tracks)). We could not reach them from here and have not compared.
+- **The Bahamas join still lacks independent confirmation.** The [Toulon team](../SOURCES.md#s185b-bahamas-tracks) reconstructed the same sounds and assigned track 5 on both sides of the gap. The [planned timing check](../theories/current/bahamas-neighbour.md) failed. The original alignment and a +60 s shift each matched 71 of 81 positions.
 - **Overlap with earlier work.** [#1060](https://github.com/DenisSergeevitch/whales2human/pull/1060) by @rskvazh was the first recipient test on these landers. It asked whether a whale's direction bends after a neighbour speeds up or pauses, and found no bend.
   Three of its recordings are in this test ([T-1060](../theories/failed/adeon-3d-listener.md)). Of its 26 files 15 come from our test landers, but the other 12 are not among our recordings. Without the three, and without CHB, the value is +0.162 (0.031 to 0.244) and the gain 7.2% (2.9 to 9.6).
   [T-1152](../theories/current/adeon-onsets.md) by @weals-theater read other clips from the same recorders. It asked whether a speed-up on one track is followed by one on another, and had too few cases.

@@ -415,6 +415,45 @@ See the [full-turn replay](../theories/current/tempo-loop.md#coverage-and-replay
 
 [T-354 follow-up and replay](../theories/failed/concurrent-stroke-change.md#sources-and-replay) · [frozen plan](concurrent-stroke-change/plan.md). The checker reconstructs the 77 matched windows on the pinned S148M and S160W minute tables.
 
+## T-2414 Bahamas neighbours
+
+@Shalimov04 · [#2414](https://github.com/DenisSergeevitch/whales2human/pull/2414)
+· [plan](bahamas-neighbour-plan.md) · [result](../theories/current/bahamas-neighbour.md).
+Use an empty folder `D` outside the checkout, curl and Python 3.12.10.
+From the repository root, retrieve 24 [SMONACO](../SOURCES.md#smonaco-bahamas-workshop-recordings)
+WAVs and six [S185B](../SOURCES.md#s185b-bahamas-tracks) text files
+(692 MB altogether). Both scripts check all SHA-256 values against
+[the audio list](adeon/bahamas.sha256) and [the earlier text pins](bahamas_echo.py)
+before reconstructing positions. No movie or other software from the archive is needed.
+
+```sh
+set -e
+D=$(mktemp -d)
+u=https://storage.googleapis.com/noaa-passive-bioacoustic/dclde/2005/dclde_2005/data
+awk '{print $2}' experiments/adeon/bahamas.sha256 | tr -d '\r' | while read -r f; do
+  curl -fsSL --retry 3 "$u/$f" -o "$D/$f"
+done
+u=https://glotin.univ-tln.fr/PIMC/DEMO/demo_3d/data
+curl -fsSL --retry 3 "$u/coordonnees_hydros.txt" -o "$D/hydgeom.txt"
+for k in 1 2 3 4 5; do
+  curl -fsSL --retry 3 "$u/position_baleine_$k.txt" -o "$D/autec$k.txt"
+done
+python3 -m venv "$D/env"
+P="$D/env/bin/python"
+"$P" -m pip install numpy==2.5.1 scipy==1.18.1
+export OPENBLAS_NUM_THREADS=1
+"$P" -I experiments/bahamas_neighbour.py "$D"
+"$P" -I experiments/bahamas_neighbour_check.py "$D"
+```
+
+Expect 103 positions on eight parts. Joining part 4 to 1 gives three
+long tracks with 81 positions, 71 matched both at zero and +60 s.
+At 75 and 300 m expect 64 and 67 matches. The separate minute
+reconstruction yields 198 positions, 14 forecasts, four with follow-up
+and zero corroborated trios. Mean errors for B alone, B with the
+nearest and B with the farthest are **150.387, 147.824 and 128.919 m**.
+The second script reuses localization and independently recomputes
+the joins, all 20 clock counts, follow-up and errors.
 ## Paired coincidence
 
 [T-2043 result](../theories/failed/paired-coincidence.md) · [Plan](paired-coincidence-plan.md) · [Repository screen](paired-coincidence-archive.md)

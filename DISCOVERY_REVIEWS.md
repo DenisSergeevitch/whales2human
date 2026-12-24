@@ -37,6 +37,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-23 in [#1908](https://github.com/DenisSergeevitch/whales2human/pull/1908). No discovery changed and the progress bar is unchanged. [Searching clicks belly up](theories/failed/belly-up.md): a planned vote passed, but the effect belongs to being rolled over and not to belly up. Echolocation, no call between whales.*
 
+2026-12-24 · @Shalimov04 · [#2414](https://github.com/DenisSergeevitch/whales2human/pull/2414) · Qualified the Bahamas example in [shared course](discoveries/shared-course.md). [T-2414](theories/current/bahamas-neighbour.md) found the same Toulon label on both sides of the join. A 60 s shift tied the overall 71/81 match count. No corroborated next-step forecasts or new encounter.
+
 *Reviewed 2026-12-23 in [#1900](https://github.com/DenisSergeevitch/whales2human/pull/1900). No discovery changed and the progress bar is unchanged. [The turn of sleeping sperm whales](theories/failed/sleep-spin.md): no common side shown, exploratory. No call between whales involved.*
 
 *Reviewed 2026-12-23 in [#1869](https://github.com/DenisSergeevitch/whales2human/pull/1869). No discovery changed and the progress bar is unchanged. [The right side of killer whales at depth](theories/current/orca-right.md): a prediction frozen on older tags held on tags of 2020, narrowly. Another species and no call involved, so the discovery table is left as it is.*
