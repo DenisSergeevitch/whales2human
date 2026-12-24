@@ -40,6 +40,8 @@ The repeated labels cover 576 events on 12 deployments over ten dates. Seven lat
 
 [First-coda rhythm and a separate pulse batch](id-sourceunitcue.md) gave two correct names, ten abstentions and no wrong names on 12 deployments. [Length-matched draws](id-sourceunitnull.md) show sensitivity to how historical recordings are weighted. Both successful rhythm matches used earlier recordings with the same catalogue ID. Transfer between members of a social unit remains unverified.
 
+[Removing same-ID rhythm donors](id-sourcecross.md) eliminates both correct suggestions on the 12-session panel. Three of the four returns then have no same-length example of their unit. On the only supported return the cue selects the wrong unit. This diagnostic uses retrospective IDs.
+
 ## Replay
 
 Python 3.11 and openpyxl 3.1.5. Under ../inputs supply S19A/retagged.csv, both S58B tables, S01/DominicaCodas.csv and independentset/photo.xlsx as in #2129. All hashes checked. Only derived counts and session indices are saved.
