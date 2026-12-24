@@ -66,6 +66,10 @@ next rule with the recipient's speed and the sender's own motion on synchronized
 
 The [search pace audit](pace-before-tilt.md) found 25 decisions with late movement inputs on revised clocks. At the first eligible warning before detectable tilt, only one date supplied departures, one after each pace.
 
+The signal-aligned [phase availability audit](../../experiments/recipient-phase-plan.md) found 468 differences among 2,133 S19A non-wearer onsets in the original 17-file run. Restoring four matching S06 files gave 582 differences among 2,313 onsets (25.16%) on 14 dates and 11 encounters, with 49.78% when each date counts equally. Full-record phase rules use the eventual excursion maximum and the last downward pitch. This comparison measures how often those future samples change phase by the coda onset. The [transition table and replay](../../experiments/README.md#recipient-phase-at-a-coda-onset) give both panels and the tag-position sensitivity. Testing response still requires a real-time phase definition, verified arrival and continuous movement.
+
+The [paired-tag baseline-mask audit](../failed/buzz-target-coverage.md) excluded eight next-minute targets among 1,760 eligible windows. Seven had finite depth with `fitBool_baseline = 0`, and one had no consecutive next row after a buzz on 241b. The matched difference disappeared without 241a/b and was under one percentage point in the depth-only sensitivity. Future paired tests should track prior eligibility, target-mask exclusions and measured-depth gaps.
+
 ## Proposed test
 
 - Find independently identifiable callers and listeners with synchronized clocks and movement records. Document the uncertainty in role and propagation time. Use an existing observational recording.
