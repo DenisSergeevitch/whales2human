@@ -238,7 +238,7 @@ def main() -> None:
           f"all_focal_RR={all_ratio:.6f}")
     deep_s, deep_n, all_deep = (sum(r[k] for r in rows) for k in ("deeper_s", "deeper_n", "all_deeper_n"))
     print(f"descriptive_200_400m_target={deep_n}/{deep_s}s all_focal={all_deep}/{deep_s}s")
-    print(f"listing_upper_1653={rr * .48 / .53:.6f} listing_upper_1992_proposed={rr * .50 / .53:.6f}")
+    print(f"listing_upper_1653={rr * .48 / .53:.6f} listing_upper_1992_corrected={rr * .50 / .53:.6f}")
     print("date,diff_per_h,shallow_per_h,submerged_per_h,tags")
     for d, sh, su, de in date_rows:
         print(f"{d.isoformat()},{de:.6g},{sh:.6g},{su:.6g},{len(by_date[d.isoformat()])}")

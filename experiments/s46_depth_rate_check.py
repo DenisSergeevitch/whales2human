@@ -204,7 +204,7 @@ def main() -> None:
           f"all_focal_RR={all_ratio:.6f}")
     deep_s, deep_n = (sum(x[i] for x in per_tag_date) for i in (6, 7))
     print(f"descriptive_200_400m_target={deep_n}/{deep_s}s all_focal={all_deep}/{deep_s}s")
-    print(f"listing_upper_1653={rr * .48 / .53:.6f} listing_upper_1992_proposed={rr * .50 / .53:.6f}")
+    print(f"listing_upper_1653={rr * .48 / .53:.6f} listing_upper_1992_corrected={rr * .50 / .53:.6f}")
     print(f"equal_encounter_delta_per_hour={mean:.6f} CI95=[{mean-half:.6f},{mean+half:.6f}]")
     print(f"tag_dates_submerged_higher={sum(x[5]/x[3]>x[4]/x[2] for x in per_tag_date)}/{len(per_tag_date)} dates_submerged_higher={sum(x[2]>x[1] for x in date_rows)}/{len(date_rows)}")
     loo = []
