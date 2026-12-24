@@ -35,6 +35,23 @@ The median tied or beat the early mean on 28 of the 76 separated codas. Both sep
 
 The exploratory extension compares a different mix of years, recordings and codas. It cannot attribute the smaller gain to reuse alone. No receiver, caller identity or listening behavior was measured. A useful next test would freeze these predictions for a new Balearic survey with documented click coverage, recording provenance and more years with several dates each.
 
+## Post hoc sensitivity to the S782M contamination flag
+
+The [review](https://github.com/DenisSergeevitch/whales2human/pull/2378#pullrequestreview-6489444440) asked whether catalogue contamination affected the comparison. On 2026-12-24, we kept the first representative of each date and exact interval vector as in the main analysis, then retained only S782M rows with codacontam marked “clean”. The lineage split, forecasts, year weights and paired-year resampling rule are the same as in the locked analysis.
+
+| Clean-only panel | Codas / dates / years | Early mean (ms) | Dominica median (ms) | Gain (ms) | 95% paired-year interval (ms) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| S782M legacy | 106 / 12 / 7 | 60.78 | 83.79 | +23.01 | +3.29 to +43.81 |
+| S782M separated | 70 / 14 / 6 | 64.08 | 49.28 | −14.80 | −70.80 to +33.77 |
+
+All six flagged separated codas favored the early mean. They span five dates, and excluding them removes one date while retaining all six years. The separated point estimate changes from +0.23 to −14.80 ms while the legacy gain stays near +23 ms. The separated interval still spans both signs. Omitting 2016 alone puts the clean separated point estimate at +8.69 ms. The planned comparison on all 76 separated codas remains unresolved.
+
+The sensitivity and its independent exact-rational recalculation use the same pinned inputs and print only aggregates.
+
+~~~sh
+python -I -X utf8 experiments/balearic-extension/contamination.py PATH_TO_IDCALL_CSV PATH_TO_S782M_CSV
+~~~
+
 ## Replay and credit
 
 [Replay commands and expected output](../README.md#balearic-coda-pace-across-releases). The verifier rebuilds linkage and shifted controls using a separate flow-network matcher, then independently scores all eleven panels using exact rational arithmetic. The plan and cutoff rules were preserved. Both releases are previously used. Source rows, join keys and individual missed cases are kept out of the repository.
