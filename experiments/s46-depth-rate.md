@@ -12,7 +12,7 @@ The 60 s trims at each end of every valid run removed 2,640 seconds and nine 1+1
 
 ## The last deep dive on 090b
 
-The planned cutoff uses 32,141 s, the start of the final descent in [T-1632’s phase table](behaviour-labels/bouts.csv). The tag was marked as moved. This is a reproducible phase-table boundary. The measured second-median depth crosses 300 m at 32,356 s. The usual 60 s valid-run trim is applied after either boundary. Compared with the 32,423 s deployment end, the cutoff removes 57 seconds at 0–2 m, 144 at 2–200 m and 81 at 200–400 m. The removed interval contains zero focal call onsets. The review reported 45 shallow seconds. Using T-1632’s descent start and the same trim places the effective edge at 32,081 s, which accounts for 57 shallow seconds when recounted against the pressure trace.
+The planned cutoff uses 32,141 s, the start of the final descent in [T-1632’s phase table](behaviour-labels/bouts.csv). The tag was marked as moved. This is a reproducible phase-table boundary. The measured second-median depth crosses 300 m at 32,356 s. The usual 60 s valid-run trim is applied after either boundary. Compared with the 32,423 s deployment end, the cutoff removes 57 seconds at 0–2 m, 144 at 2–200 m and 81 at 200–400 m. The removed interval contains zero focal call onsets. Using T-1632’s descent start and the same trim places the effective edge at 32,081 s. The pressure trace recount and [follow-up review](https://github.com/DenisSergeevitch/whales2human/pull/2009#pullrequestreview-6489633047) confirm the 57 shallow seconds.
 
 | Corrected clock and end choice | 0–2 m | 2–200 m | Pooled target ratio |
 | --- | ---: | ---: | ---: |
@@ -43,7 +43,7 @@ The submerged rate was higher on 17/21 tag-dates and 13/13 calendar dates. Leavi
 
 ## Listing sensitivity
 
-The merged [#1653](https://github.com/DenisSergeevitch/whales2human/pull/1653) lists 23 of 305 surface calls and gives a surface per-exchange range of 0–.48. [#1992](https://github.com/DenisSergeevitch/whales2human/pull/1992) proposes 23 of 263 and a range of 0–.50. With .53–1.00 in the 2–200 m band and the stipulated type-independent calculation `RR_true = RR_listed × q_surface / q_submerged`, these give 0–14.47 and 0–15.07, respectively. Both include 1. A zero surface share leaves the individual corrected surface rate unbounded. Exchange listing shares cannot identify per-coda or type-specific detection, and calls missed by both tables are invisible.
+The [current listing table](listing-share/README.md#correction-of-23-december) incorporates the merged [#1992](https://github.com/DenisSergeevitch/whales2human/pull/1992) correction and lists 23 of 263 surface calls, with a per-exchange range of 0–.50. With .53–1.00 at 2–200 m, the stipulated type-independent calculation `RR_true = RR_listed × q_surface / q_submerged` gives a sensitivity envelope of **0–15.07**. The original [#1653](https://github.com/DenisSergeevitch/whales2human/pull/1653) values of 23 of 305 surface calls and 0–.48 gave the historical envelope of 0–14.47. Both envelopes include 1. A zero surface share leaves the individual corrected surface rate unbounded. Exchange listing shares cannot identify per-coda or type-specific detection, and calls missed by both tables are invisible.
 
 Continuous sound or an independently complete event list, with detection estimated by coda type in both depth bands, could separate a production difference from a listing difference. These Dominica recordings were examined before.
 
