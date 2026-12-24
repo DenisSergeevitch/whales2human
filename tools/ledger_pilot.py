@@ -394,6 +394,12 @@ def leading_review_pr(line: str) -> int | None:
     return None
 
 
+def is_gfm_separator(line: str, expected_cols: int) -> bool:
+    """Return True if line is a GFM table separator row with expected_cols columns."""
+    sep_cols = split_markdown_row(line)
+    return len(sep_cols) == expected_cols and all(re.fullmatch(r":?-{3,}:?", c) for c in sep_cols)
+
+
 def is_in_valid_gfm_table(lines: list[str], row_idx: int, expected_cols: int) -> bool:
     """Walk up contiguous pipe lines from row_idx and require a GFM header + separator with expected_cols."""
     top = row_idx
@@ -402,10 +408,9 @@ def is_in_valid_gfm_table(lines: list[str], row_idx: int, expected_cols: int) ->
     if row_idx < top + 2:
         return False
     hdr_cols = split_markdown_row(lines[top])
-    sep_cols = split_markdown_row(lines[top + 1])
-    if len(hdr_cols) != expected_cols or len(sep_cols) != expected_cols:
+    if len(hdr_cols) != expected_cols:
         return False
-    return all(re.fullmatch(r":?-{3,}:?", c) for c in sep_cols)
+    return is_gfm_separator(lines[top + 1], expected_cols)
 
 
 def cmd_audit(root: Path, pr_num: int, base: str | None) -> int:
@@ -505,7 +510,7 @@ def cmd_audit(root: Path, pr_num: int, base: str | None) -> int:
                 errors.append(f"SOURCES.md: PR #{pr_num} row is detached from the table (block has no 4-column GFM header/separator)")
 
     # 4. If base is supplied, check branch-changed non-ledger Markdown files for broken local links
-    #    and check all diff-changed pipe rows in modified index tables (failed, current, discoveries)
+    #    and validate every pipe row in any modified index table (failed, current, discoveries)
     index_table_cols = {
         "theories/failed/README.md": 3,
         "theories/current/README.md": 2,
@@ -517,32 +522,35 @@ def cmd_audit(root: Path, pr_num: int, base: str | None) -> int:
             errors.append(f"git diff against '{base}' failed: {diff.stderr.strip()}")
         else:
             changed_files = [ln.strip() for ln in diff.stdout.splitlines() if ln.strip()]
-            hunk_re = re.compile(r"^@@ -\d+(?:,\d+)? \+(\d+)(?:,(\d+))? @@")
             for rel in changed_files:
                 if rel in index_table_cols:
                     expected_cols = index_table_cols[rel]
                     flines = (root / rel).read_text(encoding="utf-8").splitlines()
-                    changed_indices: set[int] = set()
-                    udiff = run_git(root, ["diff", "-U0", merge_base, "HEAD", "--", rel])
-                    if udiff.returncode == 0:
-                        for dln in udiff.stdout.splitlines():
-                            hm = hunk_re.match(dln)
-                            if hm:
-                                start_l = int(hm.group(1))
-                                count_l = int(hm.group(2)) if hm.group(2) is not None else 1
-                                for lno in range(start_l, start_l + count_l):
-                                    if 1 <= lno <= len(flines):
-                                        changed_indices.add(lno - 1)
-                    for fidx, row in enumerate(flines):
-                        if not row.strip().startswith("|"):
+                    fidx = 0
+                    while fidx < len(flines):
+                        if not flines[fidx].strip().startswith("|"):
+                            fidx += 1
                             continue
-                        if fidx not in changed_indices and not (t_pat.search(row) or pr_pat.search(row) or pr_url in row):
-                            continue
-                        cols = split_markdown_row(row)
-                        if len(cols) != expected_cols:
-                            errors.append(f"{rel}: line {fidx + 1} has {len(cols)} columns (expected {expected_cols})")
-                        if not is_in_valid_gfm_table(flines, fidx, expected_cols):
-                            errors.append(f"{rel}: line {fidx + 1} row is detached from the table (block has no {expected_cols}-column GFM header/separator)")
+                        b_start = fidx
+                        while fidx < len(flines) and flines[fidx].strip().startswith("|"):
+                            fidx += 1
+                        b_end = fidx
+                        has_valid_header = (
+                            b_end - b_start >= 2
+                            and len(split_markdown_row(flines[b_start])) == expected_cols
+                            and is_gfm_separator(flines[b_start + 1], expected_cols)
+                        )
+                        if not has_valid_header:
+                            for ridx in range(b_start, b_end):
+                                cols = split_markdown_row(flines[ridx])
+                                if len(cols) != expected_cols:
+                                    errors.append(f"{rel}: line {ridx + 1} has {len(cols)} columns (expected {expected_cols})")
+                                errors.append(f"{rel}: line {ridx + 1} row is detached from the table (block has no {expected_cols}-column GFM header/separator)")
+                        else:
+                            for ridx in range(b_start + 2, b_end):
+                                cols = split_markdown_row(flines[ridx])
+                                if len(cols) != expected_cols:
+                                    errors.append(f"{rel}: line {ridx + 1} has {len(cols)} columns (expected {expected_cols})")
                 if rel in SHARED_LEDGERS or not rel.endswith(".md"):
                     continue
                 md_path = root / rel
