@@ -1477,6 +1477,8 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 
 [T-1395 · Spectral shape and catalogue ID](id-waveform.md)
 
+[T-2155 · Matching pulse waveforms without clock inputs](id-phasebank.md)
+
 [T-1648 · A second receiver at equal workload](id-delayfusion.md)
 
 [T-1486 · Training on detected windows](id-window.md)
@@ -1485,15 +1487,29 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 
 [T-1041 · Previous dates and spectral category](voice-stability.md)
 
+[T-2191 · Matching late waveforms to an earlier impulse](id-delaytail.md)
+
+[T-2183 · Joint selection of seven peaks](id-peakset.md)
+
+[T-2166 · Counting worksheet tracks from seven marks](id-trackcount.md)
+
 [T-1729 · Channel changes and adult assignments](id-coloration.md)
 
 [T-2151 · Matching individual pulses across two recorders](id-hydroblind.md)
 
 [T-1622 · Peak filtering across recording stations](id-peakquality.md)
 
+[T-2180 · Ranking acoustic peaks before suppression](id-clickrank.md)
+
+[T-2165 · Assigning later marks when one track stops](id-partialstream.md)
+
 [T-1802 · Calibrating rejection with known nonmembers](id-tailgate.md)
 
+[T-2167 · Predicting which seven-mark partitions to trust](id-partitionrisk.md)
+
 [T-1814 · Pooling calls in reconstructed recording order](id-sequence.md)
+
+[T-2186 · Selecting peaks by partition confidence](id-setconsistency.md)
 
 [T-1968 · Stereo-guided pooling of coda openings](id-bearingpool.md)
 
@@ -1503,13 +1519,23 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 
 [T-2115 · Comparing pulse spacing across individual clicks](id-microtime.md)
 
+[T-2171 · Daily catalogue alerts from separate recording components](id-presencealert.md)
+
 [T-1446 · Selecting by competing pulse peaks](id-margin.md)
+
+[T-2172 · Seven-click grouping on 2005 mono recordings](id-riskmono.md)
 
 [T-1201 · Two known names across days](id-verification.md)
 
+[T-2173 · Assigning two catalogue names after seven-click grouping](id-sevennames.md)
+
 [T-1392 · Rival days and false names](id-veto.md)
 
+[T-2175 · Replacing seven supplied times with waveform peaks](id-sevensearch.md)
+
 [T-1638 · Early grouping on one array only](id-oneanchor.md)
+
+[T-2159 · Matching two grouped continuations by spectrum](id-trackcontrast.md)
 
 [T-1477 · Interleavings without supplied marks](id-detector.md)
 
@@ -1543,7 +1569,11 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 
 [T-1067 · Vertical motion and spectral category](spectrum-phase.md)
 
+[T-2154 · Matching all detected peaks across recorders](id-hydrohold.md)
+
 [T-1631 · A frozen delay for one later mark](id-lagtag.md)
+
+[T-2153 · Background correction across hydrophones](id-hydroclock.md)
 
 [T-2116 · Stereo lag and pulse shape under receiver motion](id-axisview.md)
 
@@ -1561,11 +1591,17 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 
 [T-1668 · One channel following two California paths](id-driftvoice.md)
 
+[T-2161 · Following two grouped tracks after an order reversal](id-reversaltest.md)
+
 [T-1544 · Two adult labels within one coda type](id-cepstrum.md)
+
+[T-2169 · Shared errors on a stereo tag](id-partitiontag.md)
 
 [T-1411 · Predicting catalogue labels on later dates](id-block.md)
 
 [T-1072 · Posture at the last click](head-hold.md)
+
+[T-2156 · Matching the next distinct transient in a run](id-hydroseries.md)
 
 [T-1677 · Finding the next click on one channel](id-driftsearch.md)
 
@@ -1575,9 +1611,13 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 
 [T-2119 · Spectral movement between opening and ending clicks](id-spectralpath.md)
 
+[T-2179 · Stability of ordered names under single deletions](id-sevenambiguity.md)
+
 [T-1414 · Two adult labels on shared dates](id-pair.md)
 
 [T-1073 · Spectrum before a longer gap](click-accent.md)
+
+[T-2189 · Hydrophone delay groups at and beside a peak](id-arraycontrol.md)
 
 [T-1430 · Interpolating exact pulse ties](id-refine.md)
 
@@ -1607,6 +1647,8 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 
 [T-1188 · Rhythm change within young callers](rhythm-maturation.md)
 
+[T-2163 · Separating eight shuffled clicks without prefixes](id-blindpartition.md)
+
 [T-1399 · Within-click delays and catalogue ID](id-pulse.md)
 
 [T-1205 · Linking events across receivers](id-tracks.md)
@@ -1616,6 +1658,8 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 [T-1508 · Transferring waveform search to one stereo tag](id-transfer.md)
 
 [T-1155 · Spectrum at matched depths](matched-phase.md)
+
+[T-2162 · Assigning four ungrouped marks to two prefixes](id-interleaveaudit.md)
 
 [T-1561 · Joining six annotated marks](id-stitch.md)
 
@@ -20722,6 +20766,29 @@ python3 -I experiments/w04_fifth_click_check.py "$D/S01/sperm-whale-dialogues.cs
 ```
 
 The first prints an adjusted odds ratio of 11.9 and `HOLDS` for the other Caribbean dates. The check repeats the counts and prints the post hoc comparisons. Add `--calibrate` to the first, with only `--dialogues`, to see how the rule was set.
+
+## W04 fifth click on the remote sheets
+
+[Plan](w04-fifth-remote-plan.md) · [analysis](w04_fifth_remote.py) · [separate check](w04_fifth_remote_check.py) · [result](../discoveries/fourth-click-fifth.md#another-teams-sheets).
+Put the 33 Haifa `.xls` sheets of [S62R](../SOURCES.md#s62r-remote-codas) in `$D/Remote`, as for [W04 on the 2022-2023 remote sheets](#w04-on-the-2022-2023-remote-sheets). Both scripts check them against [paired-opening.sha256](paired-opening.sha256). Needs xlrd. Tested with xlrd 2.0.2.
+
+~~~sh
+python3 -I experiments/w04_fifth_remote.py "$D/Remote" --power
+python3 -I experiments/w04_fifth_remote.py "$D/Remote"
+python3 -I experiments/w04_fifth_remote.py "$D/Remote" --starts
+python3 -I experiments/w04_fifth_remote_check.py "$D/Remote" "$D/S04"
+~~~
+
+Expect 11 sharp and 154 mild calls with a fifth click, 9 and 4 reach seven. The first command never reads gap 4: HOLDS in 99 of 200 worlds with a rule as strong as in #1342 and in 2 of 200 with no effect. The score is sharp 2/2 quick and 7/9 slow, mild 3/24 and 1/130, odds ratio 14.7 from 1.5, 7.8 without CETI23-222, HOLDS. That verdict hangs on the random start: the third command finds the interval above 1 with 76 of 200 starts, and 2.57% of 200,000 resamples at 0. So the page says UNRESOLVED. The check repeats the counts and the ratio, starts its interval at 1.2 and finds it above 1 with 6 of 20 starts. Its second part was written after the score: without the 10 ms gap in CETI23-225:40 the ratio is 8.4 and the interval starts at 0. An optional second folder with the May 2018 sheets of [S04](../SOURCES.md#s04-may-recordings), pinned in [inputs.sha256](inputs.sha256), adds their counts: sharp 5/6 quick and 2/5 slow, mild 1/22 and 2/25 on the 18 sheets with caller roles, and 5/8, 2/8, 2/38 and 2/32 with the eight others. `sw143a_Coda_8`, which inspired W04, stays out.
+
+Are long calls just common there? [Plan](w04-long-days-plan.md) · [analysis](w04_long_days.py) · [separate check](w04_long_days_check.py). Also needs both [S01](../SOURCES.md#s01-dominica-dialogues) tables in `$D/S01` and the [S28V](../SOURCES.md#s28v-caribbean-repertoires) workbook.
+
+~~~sh
+python3 -I experiments/w04_long_days.py "$D/S01" "$D/S28V.xlsx" "$D/Remote"
+python3 -I experiments/w04_long_days_check.py "$D/S01" "$D/S28V.xlsx" "$D/Remote"
+~~~
+
+Expect 55 usable calls with a slow fifth click, 5 of 7 on S62R against 0.80 expected, and .898 of 98 pairs within sources with p near .02 in both.
 
 ## W04 recent coda lengths
 
@@ -42732,6 +42799,11 @@ fast run length, break and history risk. Three errors compare history,
 always add and opposite warning. Switch rows give class, returns
 and denominators at one and three bins.
 
+## Before and after a large whale in the Gulf
+
+[T-2164 result](../theories/failed/gulf-males.md) · [Plan, programs and commands](gulf-males/README.md) · [S397G](../SOURCES.md#s397g-gulf-click-classes).
+Same ZIP as [Gulf presence](#gulf-presence), checked by hash.
+
 ## Gulf visits
 
 [Result](gulf-visits/README.md) · [S397G](../SOURCES.md#s397g-gulf-click-classes).
@@ -45655,11 +45727,17 @@ python3 tools/null_bench.py                  # 8 minutes; --quick for a tenth
 python3 experiments/null-bench/sweep.py      # 5 minutes
 export D=/path/to/data
 python3 experiments/null-bench/measure.py    # 10 minutes
-python3 experiments/null-bench/recount.py    # 5 minutes
+python3 experiments/null-bench/recount.py    # 10 minutes
 ~~~
 
 Expect [this output](null-bench/output.txt). Seeds are fixed. Another NumPy
 version may move a cell by a few tenths of a point. No manual steps.
+`recount.py` carries its own SHA-256 of the S01 file, prints it and stops
+on any other file: with one byte added it ends with `nothing counted`.
+It prints its five cells under two rules for voices with equal counts of
+codas, 10 minutes in all. Since #2182 its output no longer depends on
+`PYTHONHASHSEED`: `recount.py --table` prints a hash of the exchanges it
+built, and the [output](null-bench/output.txt) has it for four values.
 
 ## Which clicks could have arrived?
 
@@ -47075,6 +47153,21 @@ python3 -I experiments/hear_who_r1_arrival.py "$D/retag.csv" "$OUT/matches.csv" 
 ```
 
 Expect 176, 75, 60, 9, 4, 9 and 1 one-to-one matches (090a/b, 119a/b, 091a/b, 078a/c, 078b/c, 133a/b, 100a/b). The scorer prints R1 dev 86 decided and 8 contradictions (excerpt bootstrap 0–.253), held-out 127 and 43 (Wilson .262–.425, excerpt bootstrap .105–.638; 119a/b 61 and 37, bootstrap .189–.976). The δ grid on 090a/b ends `FROZEN delta = 0.025 ms`. R2 held-out gives 57 decided and 0 contradictions (Wilson upper .063), arrival 73 concordant and 4 discordant over 4 excerpts, and `verdict: PASS`. It rewrites the 50-row clock table byte for byte. The first post hoc script (not a gate) prints the signature gaps, the δ sensitivity, the leave-one-date-out counts (without 01-04-2015: 7 decided on 1 date), per-excerpt offset gaps, shuffle p .0005 (held-out) and .2054 (dev), and R2 against R1 48 of 49. The review script (post hoc, after independent review, not a gate) must match [hear-who-review-output.txt](hear-who-review-output.txt) line for line: the swap test gives held-out 57 decided, 0 contradictions and arrival 4 concordant to 73 discordant (`FAIL`), random signatures on 091a/b 4 contradictions in 21,021 decisions, the arrival gate 38 codas in 4 excerpts and 2 bouts with 1 of 73 concordant comparisons beyond the motion allowance of #81 (71 to 6 after a per-excerpt trend), and 10 of 39 excerpt pairs spanning more than 2 ms. The check recomputes the δ grid (`chosen delta 0.025`) and prints the same matches, the same R1 and R2 counts, and `recount verdict: PASS`. The R1 arrival script (post hoc, after the maintainer's review, not a gate) must match [hear-who-r1-arrival-output.txt](hear-who-r1-arrival-output.txt) line for line: single `Focal` credits give 149 concordant, 4 discordant and 2 tied relative-order comparisons from 62 matched codas (46 on 091a/b, 16 on 119a/b), and 1 of the 149 clears the motion allowance of #81 (rows 2684/2754 against 2685/2755). No manual steps.
+
+## T-2177 · A whale that calls on the way down goes down more slowly afterwards
+
+[#2177](https://github.com/DenisSergeevitch/whales2human/pull/2177) · [Page](../theories/failed/coda-then-slower.md) · [Plan](coda-then-slower/plan.md) · Programs: [descents, speed and score](coda-then-slower/rule.py), [drawing](coda-then-slower/drawing.py), [the one score](coda-then-slower/score.py), [second program](coda-then-slower/second.py), [counts and power before the score](coda-then-slower/blind.py), [Dominica](coda-then-slower/dominica.py)
+
+The thesis of [S300Z](../SOURCES.md#s300z-azores-overlap-and-short-depth-bins) and `clall.txt` of [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales), with checksums in [inputs.sha256](coda-then-slower/inputs.sha256). Python 3.13 with NumPy, poppler 26.04.0.
+
+```sh
+E=$PWD/experiments/coda-then-slower
+pdftocairo -svg -f 68 -l 68 thesis.pdf page68.svg
+python3 -I $E/score.py $E page68.svg clall.txt
+python3 -I $E/second.py page68.svg clall.txt
+```
+
+Expect [9 of 17 slower, mean change −0.5%, p .44](coda-then-slower/score.txt) from [both](coda-then-slower/second.txt). We took the list of single descents out of what the second program prints.
 
 ## T-2152 · A whale that calls on the way down starts hunting right after the call
 
