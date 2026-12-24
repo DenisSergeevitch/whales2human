@@ -10,13 +10,17 @@ At one second after the first listed click of an outside-role coda, the tag view
 
 There were 2,353 outside-role rows. The gap rule removed 2,245, competing starts removed 13 and pressure or extent removed six. Among the 89 remaining, 56 lacked a later marked wearer start. The two groups offered 293 possible same-tag pairings before calipers. The cumulative counts after elapsed time, depth, speed, earlier effort and gap were **41, 17, 15, 11 and 5**. Matching without reuse yielded the three pairs below. With five candidate edges the planned minimum of ten pairs was unreachable under any one-to-one assignment.
 
-| Date | Tag | Catalogue lines, later reply / no reply | Pre-cue effort change contrast, log units |
-| --- | --- | --- | ---: |
-| 2015-03-02 | sw061b | 681 / 630 | −1.008 |
-| 2015-03-19 | sw078a | 1314 / 1287 | +0.095 |
-| 2015-03-26 | sw085a | 1564 / 1582 | −0.542 |
+The five feature differences are absolute differences before weighting by the matching calipers. The effort and gap differences are on the natural-log scale. An [owner review](https://github.com/DenisSergeevitch/whales2human/pull/2305#pullrequestreview-6489266279) prompted the additional reporting. An independent native-sample recount confirmed each difference.
 
-The equal-date contrast was **−0.485 log units**, or a ratio of **0.616**, with a descriptive 95% date-bootstrap interval of **−1.008 to +0.0954 log units**. The estimate excluding March 2 was −0.223. The trailing one-second acceleration mean gave −0.497. Shifting the sensor clock ±0.5 s gave −0.595 and −0.283. Moving both pre-cue windows two seconds earlier gave −0.135. Each comparison rests on the same three dates. The direction and interval are descriptive at this support.
+| Date | Tag | Catalogue lines, later reply / no reply | Elapsed (s) | Depth (m) | Vertical speed (m/s) | Earlier log effort | Log gap | Pre-cue effort change contrast (log units) |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2015-03-02 | sw061b | 681 / 630 | 137.126 | 0.2262 | 0.01766 | 0.3518 | 0.2568 | −1.008 |
+| 2015-03-19 | sw078a | 1314 / 1287 | 183.093 | 4.4093 | 0.20828 | 0.3645 | 0.6791 | +0.095 |
+| 2015-03-26 | sw085a | 1564 / 1582 | 91.966 | 4.1789 | 0.01378 | 0.4803 | 0.2154 | −0.542 |
+
+The equal-date contrast was **−0.485 log units**, or a ratio of **0.616**. Omitting March 2, March 19 or March 26 gave **−0.223, −0.775 and −0.456**, respectively. The descriptive 95% date-bootstrap interval spans the smallest and largest observed date contrasts, **−1.008 to +0.0954 log units**. With three dates, each extreme occurs when all three draws select that date, with probability 1/27 (3.70%). Both extreme probabilities exceed the 2.5% percentile tails. The interval gives limited information about new dates.
+
+The trailing one-second acceleration mean gave −0.497. Shifting the sensor timestamps by −0.5 s or +0.5 s gave overall contrasts of −0.595 and −0.283. On March 19, the only positive pair changed from **+0.095** to **−0.326** or **+0.750** under those respective shifts. Moving both pre-cue windows two seconds earlier gave −0.135. These checks keep the original three matched pairs.
 
 For those three complete pairs, later effort changed by +0.061 log units when both views counted and +0.186 when only the views without a marked reply counted. This is the observed effect of selecting rows in this small set. Preparation, shared activity, undetected calls and sensor transients remain plausible influences on both comparisons. S19A records a catalogue assignment, with no independent identity or continuous detection check for the wearer or outside source. Missing catalogue marks do not establish silence. New recordings would need continuous annotated audio and enough matched same-tag opportunities across independent dates.
 
