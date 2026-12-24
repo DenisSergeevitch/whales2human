@@ -2047,6 +2047,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-23 in [#2207](https://github.com/DenisSergeevitch/whales2human/pull/2207). No discovery changed. [T-2207](theories/failed/id-blockinfluence.md) Positive-pair ablation was post hoc and also changed scaling and weights.*
 
+*Reviewed 2026-12-23 in [#2214](https://github.com/DenisSergeevitch/whales2human/pull/2214). No discovery changed. [T-2214](theories/failed/id-dualanchor.md) A tighter timing gate and normalized pairs reversed the ranking.*
+
 *Reviewed 2026-12-22 in [#1729](https://github.com/DenisSergeevitch/whales2human/pull/1729). No discovery changed. [T-1729](theories/failed/id-coloration.md) Earlier-only recovery fell to 28/132, below 25%.*
 
 *Reviewed 2026-12-23 in [#2165](https://github.com/DenisSergeevitch/whales2human/pull/2165). No discovery changed. [T-2165](theories/failed/id-partialstream.md) False continuations exceeded the 10% limit.*
@@ -2071,6 +2073,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-23 in [#2245](https://github.com/DenisSergeevitch/whales2human/pull/2245). No discovery changed. [T-2245](theories/failed/id-boundarysplit.md) The shifts are constructed perturbations on reused recordings. They do not measure detector error rates.*
 
+*Reviewed 2026-12-23 in [#2254](https://github.com/DenisSergeevitch/whales2human/pull/2254). No discovery changed. [T-2254](theories/failed/id-detectionreview.md) Unmatched peaks can represent real clicks. Edge audio is reused across windows.*
+
 *Reviewed 2026-12-23 in [#1814](https://github.com/DenisSergeevitch/whales2human/pull/1814). No discovery changed. [T-1814](theories/failed/id-sequence.md) Nearest acoustic triples also left total known hits unchanged at 105/132.*
 
 *Reviewed 2026-12-23 in [#1968](https://github.com/DenisSergeevitch/whales2human/pull/1968). No discovery changed. [T-1968](theories/failed/id-bearingpool.md) Delay missed the 5% goal and lost to level on both channels.*
@@ -2092,6 +2096,10 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-23 in [#2243](https://github.com/DenisSergeevitch/whales2human/pull/2243). No discovery changed. [T-2243](theories/failed/id-bandagreement.md) The two bands share the same audio and recording conditions.*
 
 *Reviewed 2026-12-23 in [#2205](https://github.com/DenisSergeevitch/whales2human/pull/2205). No discovery changed. [T-2205](theories/failed/id-taper.md) The small reduction in changed decisions disappeared without February 17.*
+
+*Reviewed 2026-12-23 in [#2213](https://github.com/DenisSergeevitch/whales2human/pull/2213). No discovery changed. [T-2213](theories/failed/id-cohortnorm.md) False issues on excluded labels rose from 27 to 31 with separate margins.*
+
+*Reviewed 2026-12-23 in [#2253](https://github.com/DenisSergeevitch/whales2human/pull/2253). No discovery changed. [T-2253](theories/failed/id-controlgate.md) Unmarked controls may contain real clicks. Only one S04 day supported a direct comparison.*
 
 *Reviewed 2026-12-22 in [#1446](https://github.com/DenisSergeevitch/whales2human/pull/1446). No discovery changed. [T-1446](theories/failed/id-margin.md) The measurement screen did not improve label selection.*
 
@@ -2128,6 +2136,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-23 in [#2241](https://github.com/DenisSergeevitch/whales2human/pull/2241). No discovery changed. [T-2241](theories/failed/id-angularcollision.md) Across 67 matched comparisons the nearby advantage reversed under equal encounter weights.*
 
 *Reviewed 2026-12-23 in [#2200](https://github.com/DenisSergeevitch/whales2human/pull/2200). No discovery changed. [T-2200](theories/failed/id-typehold.md) Only eight clips contributed successful trials and 17 of 18 hits involved one label on one date.*
+
+*Reviewed 2026-12-23 in [#2250](https://github.com/DenisSergeevitch/whales2human/pull/2250). No discovery changed. [T-2250](theories/failed/id-emptysearch.md) Unmarked intervals can contain clicks. These rates cannot estimate false caller assignments.*
 
 *Reviewed 2026-12-22 in [#1638](https://github.com/DenisSergeevitch/whales2human/pull/1638). No discovery changed. [T-1638](theories/failed/id-oneanchor.md) Recall missed 30% despite just four calls on 146 outsiders.*
 
@@ -2253,6 +2263,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-23 in [#2203](https://github.com/DenisSergeevitch/whales2human/pull/2203). No discovery changed. [T-2203](theories/failed/id-markoffset.md) Artificial shifts cannot establish actual marking errors or caller identity.*
 
+*Reviewed 2026-12-23 in [#2252](https://github.com/DenisSergeevitch/whales2human/pull/2252). No discovery changed. [T-2252](theories/failed/id-poolrank.md) Only the order of surviving peaks can change. Recordings were reused.*
+
 *Reviewed 2026-12-22 in [#1414](https://github.com/DenisSergeevitch/whales2human/pull/1414). No discovery changed. [T-1414](theories/failed/id-pair.md) The stable gain criterion failed.*
 
 *Reviewed 2026-12-22 in [#1073](https://github.com/DenisSergeevitch/whales2human/pull/1073). No discovery changed. [T-1073](theories/failed/click-accent.md) found a fragile within-coda association and no reliable timing cue.*
@@ -2268,6 +2280,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-22 in [#1194](https://github.com/DenisSergeevitch/whales2human/pull/1194). No discovery changed. [T-1194](theories/current/unit-convergence.md) One date at each end is inconclusive.*
 
 *Reviewed 2026-12-23 in [#2231](https://github.com/DenisSergeevitch/whales2human/pull/2231). No discovery changed. [T-2231](theories/current/id-plantedrisk.md) All three avoided errors came from quiet hosts. Matching retention by recorder and background weakened the advantage.*
+
+*Reviewed 2026-12-23 in [#2210](https://github.com/DenisSergeevitch/whales2human/pull/2210). No discovery changed. [T-2210](theories/current/id-positivehold.md) Removing both positive and negative pairs instead produced 66 hits and 83 errors. This diagnostic uses known query labels.*
 
 *Reviewed 2026-12-22 in [#1438](https://github.com/DenisSergeevitch/whales2human/pull/1438). No discovery changed. [T-1438](theories/current/id-grid.md) This is a numerical improvement on the same sound.*
 
@@ -2313,6 +2327,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-23 in [#2242](https://github.com/DenisSergeevitch/whales2human/pull/2242). No discovery changed. [T-2242](theories/current/id-competitionload.md) Of 16 new errors after abstention on natural trials, 11 retained the same leading name. Repeated trials share queries.*
 
+*Reviewed 2026-12-23 in [#2208](https://github.com/DenisSergeevitch/whales2human/pull/2208). No discovery changed. [T-2208](theories/current/id-labelswap.md) Most changes involved abstention. The swaps are artificial and cannot establish actual mislabelling.*
+
 *Reviewed 2026-12-22 in [#1508](https://github.com/DenisSergeevitch/whales2human/pull/1508). No discovery changed. [T-1508](theories/current/id-transfer.md) Inconclusive on one cropped day with fewer than 20 intact windows.*
 
 *Reviewed 2026-12-22 in [#1155](https://github.com/DenisSergeevitch/whales2human/pull/1155). No discovery changed. [T-1155](theories/current/matched-phase.md) is inconclusive. Only two disjoint pairs from a single ATWOOD dive proxy on 2 March 2015 qualified. All four calls were a under both label sets. The plan required 20 pairs across four dates and ten discordances.*
@@ -2322,6 +2338,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-22 in [#1561](https://github.com/DenisSergeevitch/whales2human/pull/1561). No discovery changed. [T-1561](theories/current/id-stitch.md) Disjoint precision fell to 18/22. Level alone tied hits at the same global proposal count.*
 
 *Reviewed 2026-12-23 in [#2236](https://github.com/DenisSergeevitch/whales2human/pull/2236). No discovery changed. [T-2236](theories/current/id-donortransfer.md) The same waveform was reused. No new animal recording was identified.*
+
+*Reviewed 2026-12-23 in [#2209](https://github.com/DenisSergeevitch/whales2human/pull/2209). No discovery changed. [T-2209](theories/current/id-pairaudit.md) Perfect restoration also undid accidental improvements. Expected total errors were slightly higher than with random review.*
 
 *Reviewed 2026-12-22 in [#1412](https://github.com/DenisSergeevitch/whales2human/pull/1412). No discovery changed. [T-1412](theories/current/id-negative.md) The profile gain shrank to 7.63–11.15 points with forests. Acoustic label agreement cannot verify the caller.*
 
@@ -3816,6 +3834,7 @@ Each entry records how a pull request affected the [published discoveries](READM
 Reviewed 2026-12-23 in [#2177](https://github.com/DenisSergeevitch/whales2human/pull/2177). No discovery changed. [A whale that calls on the way down goes down more slowly afterwards](theories/failed/coda-then-slower.md) was planned as a test for the caller stage, check "held", on seven Azores tags. It failed: 9 of 17 descents slower, by 0.5% on average, p .44. It rules out a slowing of about 7% or more, not one of a few per cent. No progress check moves.
 *Reviewed 2026-12-23 in [#2212](https://github.com/DenisSergeevitch/whales2human/pull/2212). No discovery changed. [After a slow click on the way up, a male sperm whale goes straight to the surface](theories/failed/slow-click-climb.md) was planned as a test for the caller stage, check "held", on 13 Norwegian tags of 2019. It failed: 1.23 against 1.22 m/s, p .42. No progress check moves.*
 2026-12-23 · [#2229](https://github.com/DenisSergeevitch/whales2human/pull/2229) · **One sentence on a discovery page narrowed, no row of the README table changed.** [Shared course](discoveries/shared-course.md) said that whales did not copy each other's turns within two minutes. [T-2229](theories/current/unseen-turns.md) hid copied turns in made-up whales at the same places: the same test noticed 80% copying in 11% of 400 runs. A test that can see, on three seasons, found no common turning, +0.026 (−0.093 to +0.182) against +0.290 for whales that copy half. The sentence now says "half or more". The README row never carried it, and the shared course itself stands. A neighbour's minute tells 0.74 times as much about a whale's next minutes as its own (0.51 to 1.00), and 0.74 again (0.62 to 1.04) in 2018–2019. Exploratory, 98% from one site. No progress check moves, because no listening is shown.
+2026-12-23 · [#2251](https://github.com/DenisSergeevitch/whales2human/pull/2251) · No discovery and no verdict changed, and the progress bar is unchanged. [Two broad listener tests](theories/current/date-weights.md) were counted again with each date weighted by what it can tell. On all 14 reused dates what other whales just did helps to forecast when the wearer calls (+0.072 bits, 95% +0.021 to +0.123; with equal votes +0.065, −0.009 to +0.139). On the seven dates of [T-866](theories/failed/omnibus-voices.md) the interval includes zero, and its verdict stays. The clearest part is that whales start together, which shows no reply. Which coda was heard does not measurably matter. The one lead on movement was already named by [T-1079](theories/failed/same-call.md) and is inconclusive.
 
 *2026-12-23 · @Nafarion · [#2044](https://github.com/DenisSergeevitch/whales2human/pull/2044). No discovery changed. [What follows a five-second pause?](theories/failed/pause-coverage.md) shows how a lone listing record can mislead at a pause. No identity or hearing proof, new encounter, or stage change. Overlap still misses the threshold when windows count equally.*
 2026-12-23 · [#2178](https://github.com/DenisSergeevitch/whales2human/pull/2178) · No discovery changed. [T02 · A gap before the first mark](theories/failed/opening-gap.md) missed the planned lead. The ordering on older tags depends on date weighting. The next-start prediction failed on both May dates. No progress change.
@@ -3828,6 +3847,8 @@ Reviewed 2026-12-23 in [#2177](https://github.com/DenisSergeevitch/whales2human/
 
 Reviewed 2026-12-23 in [#1951](https://github.com/DenisSergeevitch/whales2human/pull/1951). No discovery changed. [Gulf layer](theories/current/gulf-layer.md) had no strict matches and unstable sparse contrasts without verified arrivals. No progress check passed.
 *Reviewed 2026-12-23 in [#1984](https://github.com/DenisSergeevitch/whales2human/pull/1984). No discovery changed. [Broken click matches](theories/current/paired-dive.md) yielded no comparable pairs and no verified listener arrivals. No progress check moves.*
+
+2026-12-23 · [#2230](https://github.com/DenisSergeevitch/whales2human/pull/2230) · No discovery changed. [Pace after a detection gap](theories/failed/restart-pace.md) improved on shared history on one of six reused dates at the planned 10% weight. The [B-only comparison](theories/failed/restart-pace.md#what-changed-after-review) gained 0.15%, below the 1% target. No listener check passed.
 
 2026-12-23 · [#1827](https://github.com/DenisSergeevitch/whales2human/pull/1827) · No discovery changed and the progress bar is unchanged. [T-1827](theories/failed/descent-beat.md) asked if the beat of a whale's own hunting clicks three minutes into a descent forecasts how deep the dive will go. On two unseen sets it made the forecast worse (squared error +8.5% on 27 dates, +16.0% on 23 dates of the Azores). The slope inside one whale has the expected sign in both (p .006 and .029, limit .025), so the rule failed as planned. These are sonar clicks and not calls. At review the slope for Delaware was removed from the page: seven dives on three tags cannot give one.
 
