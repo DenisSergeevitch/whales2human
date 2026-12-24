@@ -9,7 +9,8 @@ from none: HR 1.49 (0.89–2.50) per tag and 1.38 (0.82–2.30) per voice. This 
 question, not a discovery. *Added 23 December 2026:* by [a stricter rule](one-whale-ranges.md)
 the per-voice range is 0.97–3.83 and includes 1. One day makes it that wide: 2 March 2015 gives
 1.52 and the other days 2.65 (1.81–3.88). Whether joining weakens when other whales are already
-calling is [not shown](joining-when-busy.md), for lack of data. (Earlier versions of this status
+calling is [not shown](joining-when-busy.md), for lack of data. *Added 24 December 2026:* with each
+caller number read [inside one conversation](number-two.md) the per-voice ratio is 2.01 (1.15–3.51). (Earlier versions of this status
 line: "supported on reused recordings (exploratory)", then the same status without the per-voice
 numbers.)
 

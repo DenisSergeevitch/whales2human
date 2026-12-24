@@ -35,10 +35,12 @@ Tau runs from −1 (the more used type is always shorter) to +1 (always longer).
 | Clicks | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Types | 15 | 14 | 15 | 14 | 13 | 9 | 6 | 9 |
-| Mean tau | −0.09 | +0.24 | +0.04 | −0.05 | −0.06 | −0.06 | −0.14 | +0.04 |
-| Clans with a negative tau, of 7 | 5 | 2 | 4 | 4 | 3 | 4 | 3 | 3 |
+| Mean tau | −0.09 | +0.24 | +0.05 | −0.05 | −0.06 | −0.06 | −0.14 | +0.04 |
+| Clans with a negative tau, of 7 | 4 | 2 | 4 | 4 | 3 | 4 | 3 | 3 |
 
 No click count carries the result. There are few types in each, so single values swing widely.
+
+*Corrected on 24 December after the [approval of #2460](https://github.com/DenisSergeevitch/whales2human/pull/2460) by @DenisSergeevitch:* the first version gave +0.04 for five clicks (it is +0.046) and five negative clans for three clicks. In one clan, SH, two types last 0.29 s each, and a rounding error in the program breaks the tie. Taken as a tie its tau is 0. The program still prints −0.01 there. With the tie the main result stays (+.02, p .65).
 
 ## How sure is this?
 
@@ -50,7 +52,7 @@ No click count carries the result. There are few types in each, so single values
 ## What to preserve
 
 - **Hold the click count** when asking if whales economize. Otherwise the number of possible rhythms can answer for them.
-- [Youngblood 2025](https://masonyoungblood.github.io/whale_efficiency) reports the law in two of five whale species with named elements. We do not know if coda types were among them. This page speaks only of types in the Pacific table.
+- [Youngblood 2025](https://masonyoungblood.github.io/whale_efficiency) reports the law in two of five whale species with named elements. Coda types were not among them: in its Table 1 sperm whale codas, those of Hersh et al. 2022 that we use here included, enter only the test of another law, that longer sequences have shorter elements. So it neither supports nor contradicts this page. (Until 24 December this line said that we do not know.)
 
 **Next test.** RI and PALI against FP and PO on another table with the same clans: does the lean of a clan repeat?
 

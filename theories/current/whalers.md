@@ -6,6 +6,8 @@
 
 The [other-voyage sighting comparison](../../experiments/whaler-nearby-sightings/README.md) found a near-zero short-term association after recorded strikes. It uses the same logbooks and considers possible local displacement through reports from nearby vessels. [#2425](https://github.com/DenisSergeevitch/whales2human/pull/2425)
 
+A second published hint of learning from map and dates alone, sperm whales robbing fishing lines off Alaska, was tested on 13 later years in [T-2624](line-robbing-spread.md). The shift lasts, only just, and learning is not shown there either.
+
 ## The question
 
 [Whitehead, Smith and Rendell 2021](https://doi.org/10.1098/rsbl.2021.0030) counted whales harpooned ("struck") per day with sperm whales in sight, in logbooks of American whalers in the North Pacific. The rate fell by 58% on a scale of 2.4 years after the first sighting in a region. Of their models, the one in which family units learn from each other fitted best. They also cite whalers' own accounts of changed behaviour, which we did not examine. For this project it is the strongest published claim that something useful passed quickly between whales. It uses no sound.
