@@ -8,6 +8,7 @@
 
 | ID | Take this on | Evidence that would move it forward | Owner and PR |
 | --- | --- | --- | --- |
+| T-1533 | [Map Task follower gaze](experiments/maptask-look-up/report.md) · Inconclusive at the coverage check | Test new dialogues with synchronized gaze and speech and enough silent follower look-ups after the giver speaks to match both giver gaze states. | @SeiOkami · [#2515](https://github.com/DenisSergeevitch/whales2human/pull/2515) |
 | T-1896 | [Delaware braking](theories/failed/delaware-braking.md) · Retired | Test verified arrivals against continuous pressure over multiple dives. | @loglapa · [#1896](https://github.com/DenisSergeevitch/whales2human/pull/1896) |
 | T-1894 | [An even step from click to click](theories/current/scan-step.md) · A tie holds, the even step sideways is a strong lead | Distance from echoes on tags with sound: a scan or a gaze? New whales off other coasts, slope sideways below −0.5 | @boris-timofeenko · [#1894](https://github.com/DenisSergeevitch/whales2human/pull/1894) |
 | T-1850 | [The side of rolling killer whales](theories/current/orca-side.md) · Main vote undecided, a side of its own exploratory | Killer whales tagged twice, with names: does the side belong to the whale or to the day? | @boris-timofeenko · [#1850](https://github.com/DenisSergeevitch/whales2human/pull/1850) |
