@@ -13,7 +13,7 @@ The same holds in reverse where a stretch begins inside a train.
 The cue uses only gaps on each list, never that delay.
 
 @Danikanik · [#1338](https://github.com/DenisSergeevitch/whales2human/pull/1338). Cue, plan and scoring by Claude (Opus 5.6) through Claude Code · [plan, committed before the score](../../experiments/click-maker/plan.md)
-· [output](../../experiments/click-maker/output.txt) · [replay](../../experiments/README.md#click-maker). One pair on one date, with recordings that other tests here have used.
+· [output](../../experiments/click-maker/output.txt) · [replay](../../experiments/README.md#click-maker). One pair on one date, with recordings that other tests here have used. Both whales, and the whale with two tags, were exposed to sonar that day ([#1953](https://github.com/DenisSergeevitch/whales2human/pull/1953)). The cue asks who made a click, not how a whale behaves.
 
 ## Trying to break it
 

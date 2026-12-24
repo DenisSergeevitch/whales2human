@@ -2,6 +2,8 @@
 
 @yesetsissenov with Claude Code (Opus 5.6) · [#1645](https://github.com/DenisSergeevitch/whales2human/pull/1645) · 22 December 2026 · Related: [T-1054](../failed/fusion-across-years.md), [T-1016](unit-pairs.md) · [Replay](../../experiments/README.md#do-associated-units-grow-alike)
 
+[Annual individual co-photography follow-up](../../experiments/annual-photo-dyads/README.md) tests persistence of documented association in the same sighting workbook.
+
 **The open tables cannot answer this.** Who spent time with whom can be read from open sighting records of 2005–2016. The codas are the thin part. If associated units had moved all the way to a common rhythm, the test would notice in 13% (type 1+1+3) or 18% (5R1) of simulations, and chance alone gives 5%. Here dates of one unit up to 3 days apart are one encounter. Counted by date, as first published, it was 9% and 10%. **We compared no coda timing after 2010.** About eight associating pairs with 20 encounters per unit, before and after, would do.
 
 ## Question
@@ -64,6 +66,10 @@ If units move only half the way, eight pairs with 20 encounters find 82% and 100
 Dominica alone may not hold eight such pairs. Of the twelve listed units, three pairs reach an index of .3 over all years: F–U .74, A–D .49 and R–S .32. The recordings must begin before the pair becomes close, and known callers are needed, so that a change in who was recorded is not taken for a change in style.
 
 **Next step.** The Dominica Sperm Whale Project has recorded since 2005. A count of encounters by unit and year in its archive would show at once whether this can be reached.
+
+## Photo-clock follow-up
+
+@SeiOkami with OpenAI Codex measured [calendar-date pairing against photo times and encounter labels](../../experiments/photo-encounter-clock/README.md) in [#2390](https://github.com/DenisSergeevitch/whales2human/pull/2390). On dates with multiple encounters, 54.55% of pairs shared a timed and logged encounter when dates were weighted equally. A same-date pairing therefore supplies weaker co-sighting evidence than the timed condition used in the unit association above. The follow-up links no photo IDs to acoustic units.
 
 ## What this does not say
 
