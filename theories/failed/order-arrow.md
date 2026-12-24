@@ -17,7 +17,7 @@ We took two codas in a row of different types from one clan on one day. Each gue
 | **Pacific**, 185 clan days | 11,593 | **49.5%** | 51.3% | .73 |
 | Dominica, one voice at a time, 205 episodes | 654 | 54.2% | 54.5% | .066 |
 
-The plan gave Dominica no verdict, because even strong rules were seldom found there. Its value is no support and no refutation.
+The plan gave Dominica no verdict, because even strong rules were seldom found there. Its value is no support and no refutation. *Added on 24 December 2026 in [#2605](https://github.com/DenisSergeevitch/whales2human/pull/2605):* that row follows caller numbers through whole files. [By conversation](../../experiments/by-conversation/README.md) it gives 53.5% (621 neighbors, p .12).
 
 By clan (after the result): FP 48, PALI 46, PO 49, REG 49, RI 48, SH 51, SI 56. Codas 2 and 5 places apart: 50.2% and 49.0%.
 
