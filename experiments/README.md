@@ -45165,7 +45165,7 @@ Expect 6 joint departures from hour 3 on, p .0009.
 ## Behaviour labels
 
 [Data card](behaviour-labels/README.md) · [Table](behaviour-labels/bouts.csv) · [Expected output](behaviour-labels/output.txt).
-To use the table you need nothing but [bouts.csv](behaviour-labels/bouts.csv). To make it again, put the 27 files named in [inputs.sha256](behaviour-labels/inputs.sha256) from the [S06 v2 release](https://data.mendeley.com/datasets/msvscjgtfp/2) in `$D/S06`. Each is checked by hash. Python 3.12.3 with numpy 2.3.5 and scipy 1.16.3. The first version of the table also came out the same with numpy 2.5.5 and scipy 1.18.1.
+To use the table you need nothing but [bouts.csv](behaviour-labels/bouts.csv). To make it again, put the 27 files named in [inputs.sha256](behaviour-labels/inputs.sha256) from the [S06 v2 release](https://data.mendeley.com/datasets/msvscjgtfp/2) in `$D/S06`. Each is checked by hash. Python 3.12.3 with numpy 2.3.5 and scipy 1.16.3. The table also comes out the same, to the byte, with numpy 2.5.5 and scipy 1.18.1.
 
 ```sh
 P="$D/env/bin/python"; E=experiments/behaviour-labels
@@ -45176,10 +45176,17 @@ mkdir -p "$D/seconds" && "$P" $E/labels.py "$D/S06" --seconds "$D/seconds"
 "$P" $E/labels.py "$D/S06" --at sw15_091a 9000
 ```
 
-Expect 4,099 bouts on 14 dates (11 encounters), phase kappa 0.87 and 1,097 cuts. The build takes about two minutes. The last line prints the labels as they were known at second 9,000: bottom, 845.3 m. The times on the whale and the blind answers in [blind.csv](behaviour-labels/blind.csv) were read by hand and cannot be recomputed. Count them with
+`python3 $E/selftest.py` needs no data and checks the [rule for the off time](behaviour-labels/README.md#when-the-tag-came-off) on three made-up records. Expect 4,148 bouts on 14 dates (11 encounters), phase kappa 0.88 and 1,098 cuts. The build takes about two minutes. The last line prints the labels as they were known at second 9,000: bottom, 845.3 m. The times on the whale and the blind answers in [blind.csv](behaviour-labels/blind.csv) were read by hand and cannot be recomputed. Count them with
 
 ```sh
 awk -F, 'NR>1{n[$1]++; a[$1]+=($5==$6)} END{for(d in n) print d, a[d], n[d]}' $E/blind.csv
+```
+
+**The table of times changed on 24 December 2026** ([#NNNN](https://github.com/DenisSergeevitch/whales2human/pull/NNNN)). `deployments.csv` had SHA-256 `a0b49706…a4ee` and is now `cd577cc5…bb18`, `bouts.csv` had `faf61709…6ae7` and is now `be3e7774…3d1c`. A program that checks the first hash stops on the new file. To run it as published, put the first file in place, run it, and take the new one back:
+
+```sh
+git show 4f54292cac882b65e4b5e09c0a71e0ad428e4b98:experiments/behaviour-labels/deployments.csv > experiments/behaviour-labels/deployments.csv
+git restore experiments/behaviour-labels/deployments.csv      # afterwards
 ```
 
 The [second rule for moved tags](behaviour-labels/README.md#second-rule-for-moved-tags-22-december-2026) needs the same 27 files. Expect the last line `all 31.4 31.6 30.0 37.7`: hours marked, hours `moved` in the table, both, and hours 7.5 to 15° off.
@@ -46162,7 +46169,7 @@ P="$D/env/bin/python"; E=experiments/labels-use
 "$P" $E/recount.py experiments/behaviour-labels/bouts.csv
 ```
 
-Expect 65.6% in deep dives over all hours, 60.9% over valid hours, and 150 deep dives. `budget.py` takes a few seconds. `python3 $E/state_depth.py` prints [the depth of each state](labels-use/state_depth.txt). To make the four small tables again, use the behaviour-labels folder of #1632 as `$B`, the 27 S06 v2 files in `$D/S06` and the S19A table as `$D/s19a.csv`. This needs scipy too.
+Expect 65.6% in deep dives over all hours, 60.8% over valid hours, and 150 deep dives. `budget.py` takes a few seconds. `python3 $E/state_depth.py` prints [the depth of each state](labels-use/state_depth.txt). To make the four small tables again, use the behaviour-labels folder of #1632 as `$B`, the 27 S06 v2 files in `$D/S06` and the S19A table as `$D/s19a.csv`. This needs scipy too.
 
 ```sh
 "$P" $E/depths.py "$D/S06" "$B" "$D/out"        # dives.csv, off_whale.csv

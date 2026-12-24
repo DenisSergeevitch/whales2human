@@ -26,7 +26,7 @@ The whale is the unit. A whale's tags are pooled and every whale weighs the same
 | Level at the surface | 24.4% | 20 to 30 | 14 to 60 |
 | Surface or shallow, no label | 10.6% | | |
 
-"Valid" means on the whale and `tag_position` = `ok`. A whale needs two such hours. The second method of the table gives 4.1% rest and 60.8% deep dives, against 4.2% and 60.9%. Upright rest is the least a whale rests: the card counts 3.5 more hours of equal stillness without a label.
+"Valid" means on the whale and `tag_position` = `ok`. A whale needs two such hours. The second method of the table gives 3.9% rest and 60.7% deep dives, against 4.2% and 60.8%. Upright rest is the least a whale rests: the card counts 3.5 more hours of equal stillness without a label.
 
 ## The dive cycle
 
@@ -91,14 +91,14 @@ Share of time, mean over the same 18 whales, if hours the card warns about are l
 
 | | Hours | Rest | Level at surface | Surface, no label | Deep dives |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Valid hours | 143.6 | 4.2% | 24.4% | 4.0% | 60.9% |
-| + position unknown | 155.1 | 3.9% | 22.9% | 3.8% | 63.2% |
-| + tag moved | 182.0 | 4.0% | 21.3% | 4.0% | 66.3% |
-| + before attachment | 188.6 | 5.1% | 22.3% | 5.2% | 63.2% |
+| Valid hours | 143.6 | 4.2% | 24.4% | 4.0% | 60.8% |
+| + position unknown | 155.2 | 3.8% | 22.9% | 3.8% | 63.2% |
+| + tag moved | 182.1 | 4.0% | 21.2% | 4.0% | 66.2% |
+| + before attachment | 188.7 | 5.1% | 22.2% | 5.2% | 63.2% |
 | + after release (whole files) | 240.1 | 4.5% | 21.0% | **17.3%** | **53.5%** |
 
 - **A mean hides it, a single whale does not.** Before 106a was on a whale, the rules see 1.6 hours of "upright rest" in a recorder standing upright on the boat or pole. FRUIT would go from no rest to 19%.
-- **After release** the files hold 59 hours of tags off the whale. The rules label 50.5 of them as time at the surface (41.5 without a label, 8.2 level, 0.8 upright rest), 0.4 as shallow and **8.1 as deep dives** (0.5 descent, 6.3 bottom, 1.3 ascent). The table of #1632 already leaves out these and the hours before attachment. Files from the archive hold both.
+- **After release** the files hold 59 hours of tags off the whale. The rules label 50.5 of them as time at the surface (41.5 without a label, 8.2 level, 0.8 upright rest), 0.4 as shallow and **8.0 as deep dives** (0.5 descent, 6.2 bottom, 1.3 ascent). The table of #1632 already leaves out these and the hours before attachment. Files from the archive hold both.
 - **The mark for moved tags can also hurt.** 090c keeps 2.1 valid hours without one deep dive. Over all its hours it is 64% in deep dives. So take depth-only shares from all hours on the whale, as in the first half of the budget table. Use valid hours only where posture matters: rest, level, and the parts of a dive.
 
 ## Do not relate this to calls
@@ -134,7 +134,7 @@ So it matters how deep the tag is in each state. Share of valid time by raw dept
 - **Tags go on at the surface by day**, and records end when they fall off. The first hour changes little: without it 4.9% rest, 61.9% deep.
 - **Clock.** Sunset uses the tag-on time of S19A as local time. On two dates these times contradict the calls that two tags share, by one hour. On 31 March 2015 they put 090b 2,150 s before 090a, 169 shared calls put it 1,450 s after. On 19 March 2015 they put 078c 6,066 s after 078a, nine shared calls 2,467 s (first found by the [T-208 run](../own-tag-reply-run.md), counted again here from S19A). 078b goes with 078c to a minute. Nothing here shows which tag is wrong, so [day and night](#day-and-night) are given both ways. The written times fit the shared calls to 10 s on 091a/b and 119a/b. The other tags could not be checked this way, among them 106b with 4.6 of the hours after sunset. The budget and the dive cycle use no clock. *Corrected 23 December 2026: the first version said 12 minutes.*
 - **Labels are candidates.** They were made without video or sound. The label card has since [compared them with sound](../behaviour-labels/README.md#checked-against-sound-22-december-2026): it supports the dive phases, and does not confirm upright rest or lying level. For rest the comparison had no power, so it does not speak against the label either. Read "rest" as a posture. `bottom` is not feeding.
-- **Table version.** Labels as corrected in the review of #1632 (4,099 rows), made again from the 27 tag files after their hashes matched. With the first version lying level was 24.5% instead of 24.4%, its bouts 6.5 instead of 6.7 minutes.
+- **Table version.** Labels as corrected in the review of #1632 (4,099 rows), made again from the 27 tag files after their hashes matched. With the first version lying level was 24.5% instead of 24.4%, its bouts 6.5 instead of 6.7 minutes. *Corrected 24 December 2026 ([#NNNN](https://github.com/DenisSergeevitch/whales2human/pull/NNNN)):* the table now has 4,148 rows, because six whales [lost their last seconds](../behaviour-labels/README.md#when-the-tag-came-off), 687 in all. Everything here was counted again. Over all hours nothing moves: 65.6% deep, 26.3% surface, 8.1% shallow. Upright rest stays 4.2% and whole deep dives stay 150. Deep dives in valid hours go from 60.9 to 60.8%, the second method from 4.1 to 3.9% rest and from 60.8 to 60.7% deep, and some steps in the [table of flags](#what-the-flags-are-worth) by 0.1.
 - One agent wrote the budget and a [second count](recount.py) with other code. The main shares, 150 dives, 44.9 min and 754 m agree.
 
 ## Credit
