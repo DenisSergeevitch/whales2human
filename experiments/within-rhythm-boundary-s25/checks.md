@@ -66,6 +66,30 @@ fused openings fail this screen. The screen excludes these changed-boundary
 cases by design, so stable paired losses cannot estimate the effect of
 changing a boundary.
 
+### S01 triads excluded by the credit screen
+
+The S01 split-history credit screen removed these nine P/A/B triads before
+the clash and copy-risk checks. Eight failed to match an S19A prefix. Each
+has a nearby same-tag, same-role S19A row with a gap below 0.01 ms among its
+first four intervals. For example, S01 row 1723 fails the prefix comparison
+with S19A row 1695. The remaining triad fails the two-tag duplicate check.
+None of the nine triads contains a fused opening.
+
+| S01 P/A/B rows | S01 rows failing credit | Reason |
+| --- | --- | --- |
+| 182/183/184 | 184 | No matching prefix at S19A row 182. That row has two sub-0.01 ms gaps. |
+| 785/786/787 | 786 | No matching prefix at S19A row 779. |
+| 1389/1396/1397 | 1396 | No matching prefix at S19A row 1379. |
+| 1721/1722/1723 | 1723 | No matching prefix at S19A row 1695. |
+| 1726/1725/1727 | 1727 | No matching prefix at S19A row 1699. |
+| 1727/1728/1729 | 1727 | No matching prefix at S19A row 1699. |
+| 2384/2383/2385 | 2384, 2385 | Two-tag duplicates of S01 rows 2098 and 2099, respectively. |
+| 3319/3320/3321 | 3321 | No matching prefix at S19A row 3415. |
+| 3321/3322/3323 | 3321 | No matching prefix at S19A row 3415. |
+
+The [follow-up review](https://github.com/DenisSergeevitch/whales2human/pull/1960#pullrequestreview-6488978649)
+asked for these exclusions to be listed separately.
+
 **Recording labels hid 32 same-event pairs on 2 March 2015.** The S01 clip
 labels `sw061b003` and `sw061b004` correspond to `sw061b00` in S19A for 28
 and four recovered triads, respectively. The review comparison pairs rows

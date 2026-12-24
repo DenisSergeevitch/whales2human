@@ -121,3 +121,8 @@ Within a recording, onset ties use the original source row order as in the
 T-338 scorer. A row that contains all five matched marks but starts before
 the shared first-click anchor counts as fused; the final check found zero
 such cases in either direction.
+
+## 24 December 2026 · correction to the fused-opening check
+
+The full-mark recount found 13 fused openings from S01 to S19A and zero
+in the reverse direction. See the [dated correction and row locators](checks.md#result-and-correction).
