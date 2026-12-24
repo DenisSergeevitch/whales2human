@@ -3,6 +3,7 @@
     python3 after.py                       reads pace.csv, sides-pace.csv and last-pace.csv, and the three tables of tracks
     python3 after.py figure years.png      the scores of every year
     python3 after.py plant                 what the score of course would be if companies did hold a common course"""
+import gzip
 import sys
 from pathlib import Path
 
@@ -17,12 +18,12 @@ YEARS = {"2023": "", "2022": "sides-", "2024": "last-"}
 
 
 def tables(stem, years=YEARS):
-    """Rows of the Northeast Channel only, one file for each year, written beside nothing: P.read and F.read take paths"""
+    """Rows of the Northeast Channel only, one temporary file for each year, because P.read and F.read take paths"""
     import tempfile
     out = []
     for y in years:
         f = tempfile.NamedTemporaryFile("w", suffix=".csv", delete=False)
-        with open(HERE / f"{YEARS[y]}{stem}.csv") as g:
+        with gzip.open(HERE / f"{YEARS[y]}{stem}.csv.gz", "rt") if stem == "tracks" else open(HERE / f"{YEARS[y]}{stem}.csv") as g:
             f.write(next(g))
             f.writelines(x for x in g if x.split(",")[1].startswith("aeon1"))
         f.close()

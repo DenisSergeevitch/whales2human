@@ -30,6 +30,16 @@ Tau runs from −1 (the more used type is always shorter) to +1 (always longer).
 
 **Clans lean both ways.** In RI common types are short (all pairs, p .001 for this clan alone). In FP they are long (p .018). We looked at single clans after the result, 14 numbers in all, so these are leads. If length were a cost that every whale saves on, all seven should lean one way.
 
+**Each click count alone.** The plan promised this and the page left it out until 24 December. Mean tau of the seven clans, common types short being negative:
+
+| Clicks | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Types | 15 | 14 | 15 | 14 | 13 | 9 | 6 | 9 |
+| Mean tau | −0.09 | +0.24 | +0.04 | −0.05 | −0.06 | −0.06 | −0.14 | +0.04 |
+| Clans with a negative tau, of 7 | 5 | 2 | 4 | 4 | 3 | 4 | 3 | 3 |
+
+No click count carries the result. There are few types in each, so single values swing widely.
+
 ## How sure is this?
 
 - **Sensitivity.** Planted before scoring, a tau near −.15 among equal click counts was found in 79 of 100 worlds, one near −.22 in 98, one near −.09 in 23.

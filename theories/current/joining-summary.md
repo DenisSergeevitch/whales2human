@@ -37,6 +37,7 @@ The gain is a log score: +0.065 makes the forecast about 7% better per start. In
   - 2014–2016, the caller's beat: when the other whale starts off its own beat, the link is as strong, 2.46 (1.75–3.45) ([T-1336](off-beat-join.md));
   - 2014–2015, a build-up during an exchange: the link is there in the first half too ([T-1002](../failed/sync-buildup.md)).
 
+- **Added 24 December 2026: clicks entered for both whales do not carry it either.** 2014–2016: 2.41 (2.00 to 2.89) with all of them deleted, by a rule changed once before the score ([T-2538](double-marks.md), [#2538](https://github.com/DenisSergeevitch/whales2human/pull/2538)).
 - **A sixth one carries a good part of it: shared busy moments.** @abarsegov moved everybody else's codas about within blocks of two seconds. That keeps the busy moments and loses the exact timing. It alone gives 5.5 to 6.0 of the 8.7 points of excess in 2014–2016, and 3.1 to 4.2 of 10.0 in 2018 (codas 0.2 to 1 s old). The rest is above chance when pooled, but not on 23 May 2018 alone and not without sw061b, the tag with most codas ([T-737](wearer-join.md)).
 
 ## What did not hold up

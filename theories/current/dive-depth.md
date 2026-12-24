@@ -17,6 +17,8 @@ A tagged sperm whale is at the surface between foraging dives. Other whales' cod
 
 The plan was committed before the scorer existed. It is **exploratory**. All recordings have been analysed before, and a feasibility listing (described in the plan) showed every dive's maximum depth beside its surface coda counts before the plan was frozen.
 
+**Note of 24 December 2026, [#2417](https://github.com/DenisSergeevitch/whales2human/pull/2417), by @Danikanik.** Eight of the 67 development dives, none after a coda, are cut short: the tag came off the whale during them ([#1953](https://github.com/DenisSergeevitch/whales2human/pull/1953)). Without them the frozen rule reads "refuted" (gain −338 m², cue coefficient above zero in 1 of 7 folds). **One dive decides this.** The last dive of 061b was recorded only down to 480 m when its tag came off after 18 minutes, so its depth here is a lower limit. Taking out that dive alone gives "refuted", keeping only it "inconclusive" (recount by @siriusfreak and [ours](../../experiments/floating-audit/one-dive.txt)). So the direction in the status line rested on one unfinished dive, and the cue is not identified, as this page says. The paired dive of 090b, put back in the check above, is unfinished too. The status is left to the owner.
+
 ## Who qualified
 
 All 23 tags had an S06 sensor file, giving 165 candidate descents past 100 m. Two files were added to the pinned set after review. Both additions are post hoc, and both apply the frozen rules unchanged.

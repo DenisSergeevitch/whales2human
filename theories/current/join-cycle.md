@@ -453,6 +453,9 @@ same per-voice counts.
   [T-124](reply-gap.md#addendum--near-coincident-codas-no-copied-sequences-the-overlap-excess-is-fragile)
   found no complete copies, which weighs against whole-coda echoes but not partial or
   mislabelled copies.
+  *Later (2026-12-24):* [T-2524](second-voice.md) ([#2524](https://github.com/DenisSergeevitch/whales2human/pull/2524)) finds two directions in 24 of 28 overlapping
+  pairs whose second voice has the wearer's interval, on two stereo hours of 2 March 2015. There the
+  IPI check removes mostly real other whales. This was chosen after its score.
 - **Annotation and assignment.** Other voices are annotated local roles, not identified
   whales. Annotators might mark faint other-voice codas more readily when they overlap a
   wearer coda, or the wearer's loud clicks might hide them. Either would bias the cue
