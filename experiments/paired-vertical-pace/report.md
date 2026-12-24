@@ -23,6 +23,25 @@ The actual-versus-earlier contrast was +0.093 and actual-versus-later was +0.024
 
 Deleting one block at a time left −0.036 to +0.103. Deleting one dyad left −0.021 to +0.069, and deleting one tag left −0.034 to +0.086. The logged tag times have no independent relative calibration in this archive, and no offset was selected from the table. The 95% block-resampling interval describes variation within this deployment. It cannot establish precision across whale groups. Even a consistent excess could be due to a short-lived shared environmental change.
 
+## Post hoc comparison of block and overlap weights
+
+The [owner review](https://github.com/DenisSergeevitch/whales2human/pull/2394#pullrequestreview-6489447106) asked how overlaps were distributed across blocks. Each overlap contributes an average over its anchors and the same nine clock offsets. The block excess is the mean of those overlap averages. Blocks are assigned by the midpoint of the nominal overlap. Anchor counts are minute-by-overlap counts.
+
+| Six-hour block start (UTC) | Anchors | Overlaps | Agreement excess |
+| --- | ---: | ---: | ---: |
+| 2007-03-27 18:00 | 3 | 1 | +0.203704 |
+| 2007-03-28 00:00 | 99 | 15 | −0.010000 |
+| 2007-03-28 06:00 | 27 | 9 | −0.035332 |
+| 2007-03-28 12:00 | 20 | 4 | −0.172619 |
+| 2007-03-28 18:00 | 38 | 8 | +0.056961 |
+| 2007-03-29 00:00 | 7 | 4 | −0.253472 |
+| 2007-03-29 06:00 | 1 | 1 | +0.722222 |
+| 2007-03-29 12:00 | 9 | 1 | −0.043210 |
+
+Under the planned weighting, the two most positive blocks each get one eighth of the weight despite contributing only one overlap apiece. One has one anchor and the other has three. Giving all 43 overlaps equal weight reduces these two blocks' combined weight from 25% to 4.7%. The mean changes from the planned **+0.058532** to **−0.019394**. Blocks with many overlaps contribute more to the latter estimate. Both estimates are below the planned +0.10 target. Shared whales, repeated dives and contemporaneous conditions can link the overlaps, so the post hoc mean is a sensitivity within the same deployment.
+
+To reproduce the table and both means from the pinned archive, run `python -I -X utf8 experiments/paired-vertical-pace/block_weights.py PATH_TO_ACCESSORY_ZIP`. The diagnostic uses the independent verifier to reconstruct each overlap and calculates both weightings with exact rational arithmetic.
+
 ## Inputs, exclusions and replay
 
 Use the pressure archive [S-GOC](../../SOURCES.md#s-goc-gulf-of-california-depth-tags), also catalogued as [S1514G](../../SOURCES.md#s1514g-gulf-of-california-depths), released by Ladd M. Irvine, Bruce R. Mate, Daniel M. Palacios and Tomas M. Follett (2019), [Movebank](https://doi.org/10.5441/001/1.rj857167), CC0 1.0. The code verifies the archive digest in the frozen plan. No GPS positions or pressure rows are included.
