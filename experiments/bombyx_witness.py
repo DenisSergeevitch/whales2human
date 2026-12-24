@@ -141,24 +141,36 @@ def support(events, detail=False):
     return True, pair, False
 
 
-def missed_bound(past):
-    ends = set()
+def missed_bound(past, counts):
+    def feasible(a, b, steps):
+        return (35*FS*steps//100 <= b[0]-a[0] <= 13*FS*steps//10
+                and distance(a, b) <= 12*steps)
+
+    ends, bounded = set(), set()
     for a, b, c in combinations(past, 3):
         if 6*FS-c[0] > 13*FS//10:
             continue
+        # Single and doubled gap ranges overlap. At most one gap exceeds 1.3 s.
         lo, hi = sorted((b[0]-a[0], c[0]-b[0]))
         if not (35*FS//100 <= lo <= 13*FS//10 and hi <= 26*FS//10):
             continue
         valid = [e[2] for e in (a, b, c) if e[2] is not None]
         if any(abs(u-v) <= 24 for u, v in combinations(valid, 2)):
             ends.add(c)
-    return any(distance(a, b) >= 40 for a, b in combinations(ends, 2))
+            if any(feasible(a, b, n) and feasible(b, c, m)
+                   for n, m in ((1, 1), (1, 2), (2, 1))):
+                bounded.add(c)
+    for key, endpoints in [('missed_bound', ends), ('with_lag_limit', bounded)]:
+        possible = any(distance(a, b) >= 40 for a, b in combinations(endpoints, 2))
+        counts[key] += int(possible)
+        if possible and key == 'with_lag_limit':
+            print('possible ends', sorted(endpoints))
 
 
 def skipped(events, counts):
     past = [e for e in events if e[0] < 6*FS]
     counts['past'] += len(past)
-    counts['missed_bound'] += int(missed_bound(past))
+    missed_bound(past, counts)
     keys = ('any_four', 'possible_pair', 'spare_pair')
     counts.update(dict(zip(keys, map(int, support(past, detail=True)))))
     for shift in range(1, len(past)):
@@ -261,6 +273,8 @@ def run(folder):
         print(date, dict(c))
         total.update(c)
     assert len(by_date) == 4 and total['blocks'] == 30
+    assert total['with_lag_limit'] <= total['missed_bound'] <= total['blocks']
+    assert total['spare_pair'] <= total['possible_pair'] <= total['any_four']
     print('total', dict(total))
     wins, losses = total['pair_own'], total['pair_swapped']
     deletions = [wins-losses-c['pair_own']+c['pair_swapped'] for c in by_date.values()]
