@@ -8,6 +8,8 @@
 
 **It is a habit and no signal.** Nothing here shows that the second whale dives because the first did.
 
+*Later (24 December 2026, [T-2531](dive-lead.md)):* on joint dives left out here, a weak lasting order shows up beyond Knife too. The record of a *whale* on other days is right in 62% of 303 joint dives that this page did not read (not the 303 above, which this page's own vote was scored on). It rests on a few whales: without two of them it is 58% of 179 (p .11), and the best photographs do not show it. Two cameras with different clocks were also in use on some days of February 2010 and on 18 March 2009. Without those days the results of this page stand: Knife first in 29 of 33 joint dives (26 of 30 in pairs seen on two days or more), and 50.7% of 146 without her and without 2015.
+
 ## Why ask
 
 This project asks if one whale's behaviour tells another's next move. The order of dives is the simplest case, without any sound. Among killer whales off Norway an adult female began [82% of 45 filmed dives](https://www.hi.no/en/hi/news/2026/october/see-video-female-killer-whales-take-the-lead). In long-finned pilot whales females began dives [more often than expected](https://doi.org/10.1016/j.anbehav.2023.09.007). For sperm whales the literature expects no leader: [Whitehead (2016)](https://doi.org/10.1111/mms.12338) found slow and messy, "likely democratic" turns of course, and [Schulz and colleagues (2011)](https://doi.org/10.1111/j.1748-7692.2010.00399.x) cite "little evidence for much leadership in diving" from Whitehead (2003). We found no test of whether named sperm whales keep an order from day to day.
