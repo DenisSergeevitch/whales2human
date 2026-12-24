@@ -18,6 +18,14 @@ We paired consecutive numbered dives of the same fish-eating resident killer wha
 
 Selecting the deeper dive or the longer dive was correct in one pair each. Selecting the quieter dive was correct in both. Both buzz comparisons tied twice and scored half credit each time. Each deployment contributed one pair, and removing either week or either deployment leaves a tie. The support rule stopped the analysis before group-level uncertainty testing.
 
+## What the matching filters removed
+
+A post hoc recount found that every dive in the 285 matched pairs had a buzz flag of 0. Both catch-discordant pairs were therefore 0/0 ties. The deepest dive in the matched sample reached 7.3 m, while the median depth of the 116 catch-marked dives in the table was 119 m. [Owner review](https://github.com/DenisSergeevitch/whales2human/pull/2450#pullrequestreview-6489452507)
+
+Before applying the matching filters, the table had 32 consecutive catch-discordant pairs across 11 tags with valid measurements and flags. The buzz flag picked the marked dive in six pairs and the unmarked dive in zero. Both flags were 0 in the other 26. The depth ratio alone excludes 29 of those 32 pairs. The six unadjusted wins may reflect dive depth or a related difference in foraging state.
+
+To reproduce the diagnostic, count buzz flag pairs before and after applying the plan's depth, duration, noise and slow-click filters to consecutive, valid dives within deployment. Keep catch-discordant pairs for the before-filter comparison and apply the depth ratio alone to that set for the 29/32 count. Take the maximum depth across the 285 matched pairs and the median of maximum depth across all table rows with a catch mark.
+
 ## Replay
 
 Use Python 3.11 or newer with the original CSV outside the checkout. The [plan](../../experiments/orca-buzz-catch/plan.md) gives the SHA-256 pin and the full eligibility rules. Both commands should report two pairs and zero buzz wins, two ties and zero losses. The main replay reports that support is insufficient. It can write row locators for the losses and ties via `--misses` to a new local file.
@@ -31,6 +39,6 @@ OpenAI Codex wrote the scorer and a separate recount that finds neighbors by int
 
 ## Scope
 
-[T-1869](https://github.com/DenisSergeevitch/whales2human/pull/1869) compared posture at depth and included a secondary posture comparison by catch marks. This analysis reuses only its older table and tests acoustic and kinematic mark alignment on neighboring dives. The kinematic mark reflects jerk, roll and heading variance. Event timing and verification of prey capture are unavailable in this table. The two ties give no estimate of how well buzzes identify capture attempts elsewhere, including in sperm whales. Testing dive-specific alignment would require a denser, independently annotated sequence with comparable consecutive dives, variation in their catch marks and sufficient coverage across weeks.
+[T-1869](https://github.com/DenisSergeevitch/whales2human/pull/1869) compared posture at depth and included a secondary posture comparison by catch marks. This analysis reuses only its older table and tests acoustic and kinematic mark alignment on neighboring dives. The kinematic mark reflects jerk, roll and heading variance. Event timing and verification of prey capture are unavailable in this table. The two ties give no estimate of how well buzzes identify capture attempts elsewhere, including in sperm whales. A follow-up should retain deep dives with buzzes and use a within-tag depth model for the kinematic catch mark. Compare its forecasts with and without the buzz flag, with enough independently annotated dives and catch-mark variation across weeks.
 
 Data from Jennifer Beissinger Tennessen, Marla Holt, Brianna Wright and colleagues (2024), [S1850K](../../SOURCES.md#s1850k-killer-whale-tags), [Zenodo 13308835](https://doi.org/10.5281/zenodo.13308835), CC BY 4.0. Only derived counts and scores are reported.
