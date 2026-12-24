@@ -1,0 +1,73 @@
+# One lander leaned another way in autumn, and we had not noticed
+
+**AMAR384 at Blake Escarpment tilted by about nine degrees between late August and late October 2019. We used one vertical for its whole season, so every depth of these whales was off. With the right vertical no planned verdict changes. And for the first time a second lander confirms our depths: half of the whales lie within 12 m of each other.**
+
+Correction of our own work by @abarsegov, with a Claude Code agent, on 2026-12-24. The change came out of a search after the fact, not out of a plan. No person has checked it yet.
+
+![Two plots of whale depth by one lander against depth by the other. With one vertical for the season the points scatter around the diagonal, with the vertical of its own weeks they lie on it.](../lander-moved/depth-by-two.png)
+
+## How it came up
+
+AMAR384 and AMAR705 stood about 280 m apart from 28 October to 16 November 2019. We looked for the same whales on both, by the pattern of their clicks. Whales within 4 km of both landers:
+
+| Vertical of AMAR384 | Whales | Half of them within | More than 100 m apart | Correlation |
+| --- | ---: | ---: | ---: | ---: |
+| One for the season, as published | 122 | 50 m | 18% | 0.94 |
+| **That of these weeks, from its own echoes** | 142 | **12 m** | **6%** | **0.98** |
+
+The new vertical knows nothing of AMAR705, so the second lander is a fair judge ([output](../lander-moved/both.txt)). With whales at any distance 43% were more than 100 m apart, now 24%. **Beyond 4 km a depth remains rough.**
+
+## Three clues agree
+
+- **Echoes.** The direct sound of a click and its echo from the surface lie in one upright plane, and the delay foretells the height of the echo. The best date for one step lies between 26 August and 3 October 2019: 9.0 degrees, gain 204. With the days in random order the largest of 40 gains is 86 ([output](../lander-moved/step.txt)). Plane and delay, each alone, show the change too.
+- **The horizon.** No whale is below the sea floor. With the vertical of the first months 24% to 30% of the sounds from 28 October on would come from there, with that of the last weeks 4% to 5%. From November 2018 to September 2019 it is the other way round ([output](../lander-moved/horizon.txt)).
+- **The second lander**, see above.
+
+| Period | Days | From the published vertical |
+| --- | ---: | ---: |
+| To 25 September 2019 | 78 | 4.9 degrees |
+| 3 to 23 October 2019 | 6 | 1.2 degrees |
+| From 28 October 2019 | 14 | 4.9 degrees, 9.8 from the first |
+
+**One step or several, we cannot say.** In October the clues differ from day to day ([blocks](../lander-moved/blocks.txt)), and there the first vertical still puts fewer sounds below the horizon than the last one. We do not know the cause either. The array kept its shape, so the whole lander tilted. **A turn about the upright axis would not show in any of these clues.** It matters for a comparison of courses across the season, not for whales heard together.
+
+## Every number again
+
+[Programs of the repository](../lander-moved/rescore.sh), run on the tracks before and after ([outputs](../lander-moved/scores)). Only AMAR384 changes, so results of other landers stay as they are.
+
+Rows with "AMAR384" rest on this lander alone, the others mix it with those that stood still.
+
+| Page | Measure | One vertical | Three verticals |
+| --- | --- | --- | --- |
+| [Shared depth elsewhere](../../discoveries/shared-depth-elsewhere.md) | Two whales of one recording, Blake Escarpment | +0.44 (0.38 to 0.52) | **+0.47 (0.40 to 0.56)** |
+| [Shared hour](../../discoveries/shared-hour.md) | Depth of a later whale, first seasons | +0.30 (0.17 to 0.42) | **+0.36 (0.25 to 0.46)**, held |
+| | The same, less day and strangers | +0.21 (0.11 to 0.32) | +0.28 (0.20 to 0.37), held |
+| | The same, planned test | +0.29 (0.22 to 0.43) | +0.29 (0.22 to 0.43), held |
+| | Beside the own past, 5 min ahead, part of the error | 7% (3 to 12) | **6% (3 to 9)** |
+| | Up and down together, AMAR384 | +0.12 (0.00 to 0.29) | **+0.16 (0.07 to 0.28)**, now as in the planned test on other landers, +0.17 (0.07 to 0.32) |
+| [Depth by distance](../../theories/failed/depth-by-distance.md) | Near pairs less far pairs, first seasons | +0.52 (0.36 to 0.67) | +0.40 (0.24 to 0.56), held |
+| | The same, planned test | +0.08 (-0.10 to 0.52) | the same, not confirmed |
+| [Newcomers](../../theories/failed/newcomer-depth.md) | Slope on the depth of the hunters, first seasons | +0.50 (0.21 to 0.69) | +0.54 (0.27 to 0.70), held |
+| [Shared depth](../../discoveries/shared-depth.md) | Same minute, AMAR384 | +0.41 (0.20 to 0.65) | **+0.34 (0.14 to 0.58)** |
+| [Shared course](../../discoveries/shared-course.md) | Common velocity, AMAR384 | +0.159 (0.075 to 0.277) | +0.197 (0.120 to 0.285) |
+| | Forecast of the next two minutes, AMAR384 | +5% (1 to 9) | +5% (0 to 8) |
+| [Side by side](../../discoveries/side-by-side.md) | Everyone in the recording, AMAR384 | -0.23 (-0.43 to -0.04) | -0.21 (-0.38 to -0.04) |
+| [Tide and depth](../../theories/current/tide-depth.md) | Swing with the main tide, AMAR384 | +54 m (14 to 95) | +49 m (11 to 88) |
+| [Dives in step](../../theories/failed/dive-in-step.md) | Extra descents for 100 whales, AMAR384 | +0.1 (-3.2 to 3.6) | -4.0 (-8.0 to 0.6), still none |
+
+The planned tests of course, side by side and same minute used later seasons without this lander. They do not change. Rows that pool all seasons in [group course](../../discoveries/group-keeps-course.md) were not run again. The pace of clicks needs no vertical. The [forecast table](https://github.com/DenisSergeevitch/whales2human/pull/2331) learns from this lander: with the new tracks another whale takes 20% (4 to 36) off the error of the depth in the test, before 21% (7 to 35). Beside the own past it adds 1.5% (0.0 to 3.0), before 1.4% (0.5 to 2.4).
+
+**Other choices of the vertical.** With two periods, or with verticals from the horizon alone, two whales of one recording of AMAR384 give +0.52 and +0.46. Published +0.42, here +0.51.
+
+## Other landers
+
+The same search on the eleven others finds no step beyond chance ([output](../lander-moved/others.txt)). AMAR705 stands best, its best step is 1.9 degrees. AMAR532 at Wilmington comes close to chance's limit: 8.8 degrees between January and April 2020, gain 43 against 45. Four landers have so few days that a tilt could hide. So their depths are less sure than those of AMAR384 now.
+
+## What it does not mend
+
+- [One echo in five does not fit](echo-check.md). The misfits hardly change: 14% to September, 26% in October, 11% after. So the tilt was not their cause.
+- Ranges of the first season, 2017 to 2018, and of other sites have no second lander to check them.
+
+**For others who use these recordings:** take the three verticals from [`verticals.json`](../lander-moved/verticals.json), in the frame of `scan.py`. A calibration for a season needs a check by date.
+
+[Commands](../lander-moved/README.md)

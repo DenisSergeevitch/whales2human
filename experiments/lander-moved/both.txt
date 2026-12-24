@@ -1,0 +1,10 @@
+885 windows of 264 whales on 12 days. Depth by AMAR384 less depth by AMAR705, one value for each whale
+  published vertical        all             235 whales   more than 100 m apart  43%   half of them within  82 m   middle  +43 m   correlation 0.63
+  published vertical        within 4 km     122 whales   more than 100 m apart  18%   half of them within  50 m   middle  -13 m   correlation 0.94
+  published vertical        within 2.5 km    64 whales   more than 100 m apart  12%   half of them within  50 m   middle  -30 m   correlation 0.96
+  its own, by echoes        all             236 whales   more than 100 m apart  24%   half of them within  26 m   middle   +6 m   correlation 0.84
+  its own, by echoes        within 4 km     142 whales   more than 100 m apart   6%   half of them within  12 m   middle   -2 m   correlation 0.98
+  its own, by echoes        within 2.5 km    65 whales   more than 100 m apart   0%   half of them within   8 m   middle   -4 m   correlation 0.99
+  that of the first period  all             189 whales   more than 100 m apart  63%   half of them within 131 m   middle  +70 m   correlation 0.56
+  that of the first period  within 4 km     101 whales   more than 100 m apart  49%   half of them within  96 m   middle  -35 m   correlation 0.89
+  that of the first period  within 2.5 km    52 whales   more than 100 m apart  54%   half of them within 111 m   middle  -86 m   correlation 0.87
