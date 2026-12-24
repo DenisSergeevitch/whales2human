@@ -103,11 +103,11 @@ def profile(p, angles, angular):
             "ok": finite, "ad": angular, "ao": out_angle, "po": out_pressure, "joint": joint}
 
 
-def pair_events(x, rows, check):
-    starts = sorted({math.floor(r["time"] * 10) for r in rows})
+def pair_events(x, rows, check, origin=0):
+    starts = sorted({math.floor(r["time"] * 10) - origin for r in rows})
     records = []
     for row in rows:
-        i = math.floor(row["time"] * 10)
+        i = math.floor(row["time"] * 10) - origin
         if i < 600 or i + 10 >= x["n"] - 600:
             continue
         outcome = independent.outcome if check else original.window_y
@@ -122,8 +122,9 @@ def pair_events(x, rows, check):
             indexes = [r[2] for r in matches or []]
         if indexes:
             controls = [outcome(x, j) for j in indexes]
-            records.append({"tag": row["tag"], "date": row["date"], "line": row["line"], "i": i,
-                            "ctrl": indexes, "outcomes": {"0.0": (event, controls)}})
+            records.append({"tag": row["tag"], "date": row["date"], "line": row["line"],
+                            "i": i + origin, "ctrl": [j + origin for j in indexes],
+                            "outcomes": {"0.0": (event, controls)}})
     return records
 
 
@@ -154,17 +155,19 @@ def summarize(records, edge_rates, check):
             "edges_total_angle_joint": {name: value.tolist() for name, value in edge_rates.items()}}
 
 
-def run(data, check=False):
+def run(data, check=False, wear_start=False):
     s19a = data / "S19A" / "retagged.csv"
     if original.digest(s19a) != original.S19A_HASH or original.digest(RELEASES) != RELEASES_HASH:
         raise ValueError("S19A or release table hash mismatch")
     with RELEASES.open(encoding="utf-8", newline="") as stream:
-        releases = {r["tag"]: int(r["off_whale_s"]) for r in csv.DictReader(stream)}
+        wear = {r["tag"]: (int(r["on_whale_s"]), int(r["off_whale_s"]))
+                for r in csv.DictReader(stream)}
+    versions = (*VERSIONS, "both wear bounds") if wear_start else VERSIONS
     by_tag = defaultdict(list)
     for row in original.load_annotations(s19a):
         by_tag[row["tag"]].append(row)
-    records = {key: [] for key in VERSIONS}
-    edge = {key: defaultdict(lambda: np.zeros(3, dtype=int)) for key in VERSIONS}
+    records = {key: [] for key in versions}
+    edge = {key: defaultdict(lambda: np.zeros(3, dtype=int)) for key in versions}
     fault = None
     for name, pin in sorted(original.S06_HASHES.items()):
         path = data / "S06" / name
@@ -183,20 +186,24 @@ def run(data, check=False):
         steps = rotation_steps(angles, check)
         faults = pressure_faults(p, fs, check)
         mended, kept = repair(p, faults, fs, check)
-        end = min(len(p), int(releases[name[:9]] * fs))
-        for key, values, limit in (("original", p, len(p)), ("mended", mended, len(p)),
-                                   ("release end", p, end), ("both", mended, end)):
-            x = profile(values[:limit], angles[:limit], steps[:limit - 1])
-            records[key].extend(pair_events(x, by_tag[tag], check))
+        on, off = wear[name[:9]]
+        end = min(len(p), int(off * fs))
+        variants = [("original", p, 0, len(p)), ("mended", mended, 0, len(p)),
+                    ("release end", p, 0, end), ("both", mended, 0, end)]
+        if wear_start:
+            variants.append(("both wear bounds", mended, int(on * fs), end))
+        for key, values, origin, limit in variants:
+            x = profile(values[origin:limit], angles[origin:limit], steps[origin:limit - 1])
+            records[key].extend(pair_events(x, by_tag[tag], check, origin))
             for interval, counts in edges(x).items():
                 edge[key][interval] += counts
         if tag == "sw119b":
             fault = {"raw_fault_seconds": [[a / fs, b / fs] for a, b in faults if a <= 10212 <= b],
                      "replaced_sample_10212": not bool(kept[10212])}
 
-    report = {key: summarize(records[key], edge[key], check) for key in VERSIONS}
+    report = {key: summarize(records[key], edge[key], check) for key in versions}
     baseline = {row["line"]: row for row in records["original"]}
-    for key in VERSIONS[1:]:
+    for key in versions[1:]:
         changed = {r["line"]: r for r in records[key]}
         report[key]["removed_by_tag"] = dict(Counter(baseline[n]["tag"] for n in baseline.keys() - changed.keys()))
         report[key]["added_by_tag"] = dict(Counter(changed[n]["tag"] for n in changed.keys() - baseline.keys()))
@@ -214,5 +221,7 @@ if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("data", type=Path, metavar="DATA")
     parser.add_argument("--check", action="store_true", help="Independent fault, interpolation, rotation and match arithmetic")
+    parser.add_argument("--wear-start", action="store_true",
+                        help="Also test repaired pressure with both estimated wear bounds")
     args = parser.parse_args()
-    print(json.dumps(run(args.data, args.check), ensure_ascii=False, indent=2, allow_nan=False))
+    print(json.dumps(run(args.data, args.check, args.wear_start), ensure_ascii=False, indent=2, allow_nan=False))

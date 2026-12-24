@@ -1554,6 +1554,7 @@
 | T02 / #1589 | [T02 · Cross-call pace change](theories/failed/third-pull.md) retired | Test verified arrivals on new pairs. | @AlexandrYZ · [#1589](https://github.com/DenisSergeevitch/whales2human/pull/1589) |
 | T-201 | [Galápagos length summaries](discoveries/galapagos-cross-era.md) | An explicit time comparison with sampling and annotation uncertainty | @Serouce · [PR #201](https://github.com/DenisSergeevitch/whales2human/pull/201) |
 | T-224 | [W02 agreement](discoveries/dive-redundancy.md) | Date-grouped comparisons on new encounters with both histories | @Serouce · [PR #224](https://github.com/DenisSergeevitch/whales2human/pull/224) |
+| T-2042 | [Short angular jumps near calls and record edges](theories/failed/angular-jump-pressure.md) · Call contrast inconclusive; pressure repair removes joint edge signature | Synchronized S06 orientation and pressure plus an independent calibrated reference, to distinguish record-boundary/processing effects from genuine motion and estimate accuracy | @SeiOkami · [#2042](https://github.com/DenisSergeevitch/whales2human/pull/2042) |
 
 T-42 tested whether another role's entry predicted an early coda ending. [PR #42](https://github.com/DenisSergeevitch/whales2human/pull/42) retired that rule under matched controls; @siriusfreak has no live track or further threshold search on these outcomes.
 
@@ -1613,8 +1614,6 @@ The [W01 advance-warning sensitivity](theories/failed/advance-warning.md) by @Gr
 **W01 slowdown against a rhythm template** · [W01 · rhythm template](theories/current/w01-rhythm-template.md) · @aklto · [#1591](https://github.com/DenisSergeevitch/whales2human/pull/1591). Inconclusive: +7.2 points over other-year rhythm-matched peers on S02, but the year interval includes zero. Post hoc, most of the excess sits in forecasts without close rhythm neighbours (+3.4 points in the closest third, +12.8 in the farthest). Next: a pool with more years, then the frozen template on blind 13+ click annotations from new years.
 
 **T02 gap-size follow-up** ([gap size](theories/failed/gap-size-checks.md)) — @aaomelchenko, [#1270](https://github.com/DenisSergeevitch/whales2human/pull/1270). Retired. Seek new localized pairs with continuous coverage.
-
-| T-2042 | [Short angular jumps near calls and record edges](theories/failed/angular-jump-pressure.md) · Call contrast inconclusive; pressure repair removes joint edge signature | Synchronized S06 orientation and pressure plus an independent calibrated reference, to distinguish record-boundary/processing effects from genuine motion and estimate accuracy | @SeiOkami · [#2042](https://github.com/DenisSergeevitch/whales2human/pull/2042) |
 
 **Stage 3 `CALLER` · W02 fast opening at every deep coda (exploratory)** · [failed](theories/failed/w02-every-coda.md) · @aklto · [#1937](https://github.com/DenisSergeevitch/whales2human/pull/1937). Exploratory: #876 had already printed return times that fix most outcomes on these reused later dates. The opening gave no gain over a movement model (−0.026 nats, interval includes zero; −0.025 with the corrected double-credit clock). Stage 3 "held" not passed. Next: a frozen test on unreleased tags with movement as the baseline (#1576).
 
