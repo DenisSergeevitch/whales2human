@@ -16879,6 +16879,38 @@ endpoints, primary forecasts and sign rotation counts. The initial
 diagnostic subtracted ltab identifiers, which are nonconsecutive.
 Counting actual bins corrected the inventory without changing scores.
 
+## Vertical travel in Sphyrna
+
+[T-2550](../theories/failed/monaco-tracks.md) · [Plan](monaco-tracks-plan.md) · [S2550S](../SOURCES.md#s2550s-sphyrna-odyssey-tracks) · [Two SHA-256 pins](monaco-tracks.sha256). From the repository root set D to an empty directory outside the repo. POSIX shell, curl and Python 3.11+ standard library, tested on 3.12.10.
+
+```sh
+base=https://cian.lis-lab.fr/pub/
+tr -d '\r' < experiments/monaco-tracks.sha256 | while read -r digest file; do
+  curl --fail --location --proto '=https' "$base$file" -o "$D/$file" || exit 1
+done || exit 1
+python3 -I experiments/monaco_tracks.py "$D"
+```
+
+The script verifies both files, no manual scoring. Expect 3,192 and 4,380 links, 245 decisions, 216 scores and cue error 10.5944 versus 8.6717 with constant weights. Add `--details` for each decision including misses. Row order is guard seconds, seconds after 15:00, B, A, shortening flag, observed step or NA, then the eight forecasts in the MAE line's order.
+
+Separately, check the 11 WAV headers on the same date without downloading audio. Each 44-byte header should hash to `3aa27fdaa28eeb46fe916d3892322f6c42861a709d13e93ca779484c53a9a0e2`. The headers imply 120 s each (460,800,000 data bytes, 384 kHz, five channels, 16-bit PCM). Intersect the filename start times plus 120 s. Nominal joint seconds per S70 file are 113.546, 113.681, 113.791, 113.577 and 113.386. Total 567.981 s. No file clock verification.
+
+```sh
+for f in ONECAT_20200114_154819_554.wav \
+         ONECAT_20200114_155026_008.wav \
+         ONECAT_20200114_155232_327.wav \
+         ONECAT_20200114_155438_536.wav \
+         ONECAT_20200114_155644_959.wav \
+         ONECAT_20200114_155851_573.wav \
+         S70_20200114_154957_657.wav \
+         S70_20200114_155202_274.wav \
+         S70_20200114_155406_893.wav \
+         S70_20200114_155611_510.wav \
+         S70_20200114_155816_110.wav; do
+  curl --fail --silent --show-error --proto '=https' --range 0-43 --max-filesize 44 "https://cian.lis-lab.fr/pub/$f" | sha256sum
+done
+```
+
 ## Neighbour clicks
 
 [T-1755 · One sonar for two](one-sonar/README.md)
