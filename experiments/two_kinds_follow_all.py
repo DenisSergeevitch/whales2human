@@ -100,7 +100,7 @@ for title, keep in (("six whales", [r for r in new if r["whale"] in F.NEW and r[
     for k in set(key):
         m = np.array([q == k for q in key])
         inside[m] -= x[m].mean()
-    cross = [c for c in {r["cell"] for r in keep} if min(r["z"] for r in keep if r["cell"] == c) < 30 <= max(r["z"] for r in keep if r["cell"] == c)]
+    cross = [c for c in sorted({r["cell"] for r in keep}) if min(r["z"] for r in keep if r["cell"] == c) < 30 <= max(r["z"] for r in keep if r["cell"] == c)]
     print(f"   {title}: {len(keep)} codas, {sum(r['z'] < 30 for r in keep)} above 30 m, share of the sum of squares of x between bouts {1 - (inside ** 2).sum() / (x ** 2).sum():.2f}")
     for c in cross:
         m = np.array([r["cell"] == c for r in keep])
@@ -134,3 +134,26 @@ print(f"   first test, i codas at the surface end {len(ends)}, of them less than
 six = [r for r in new if r["whale"] in F.NEW]
 print("   follow-up, six whales, codas above 5 m", sum(r["z"] < 5 for r in six))
 F.report("   without them", [r for r in six if r["z"] >= 5])
+
+print("inside bouts with other limits for the pause that ends a bout (added after publication, from a note by @DenisSergeevitch):")
+keep = [r for r in new if r["whale"] in names]
+x, y = F.centred(keep, "x"), F.centred(keep, "y")
+for pause in (10, 20, 30, 60, 120, 300):
+    bout = {}
+    for tag, v in every.items():
+        n, end = 0, -1e9
+        for a, e, k in sorted(v):
+            n += a - end >= pause
+            end, bout[k] = max(e, end), (tag, n)
+    dx, dy = x.copy(), y.copy()
+    for k in {(r["cell"], bout[r["k"]]) for r in keep}:
+        m = np.array([(r["cell"], bout[r["k"]]) == k for r in keep])
+        dx[m] -= x[m].mean()
+        dy[m] -= y[m].mean()
+    planned = np.array([r["whale"] in F.NEW for r in keep])
+    b = np.array([(dx[m] @ dy[m]) / (dx[m] @ dx[m]) for w in names for m in [np.array([r["whale"] == w for r in keep])]])
+    left = np.array([sum(dx[i] ** 2 for i, r in enumerate(keep) if r["whale"] == w) for w in names])
+    six = np.array([w in F.NEW for w in names])
+    print(f"   {pause} s: {1 - left[six].sum() / (x[planned] ** 2).sum():.2f} of the contrast in depth in the six whales lies between bouts; inside bouts T %+.3f [%+.3f, %+.3f], with the three %+.3f [%+.3f, %+.3f];" % (*F.pooled(b[six], left[six]), *F.pooled(b, left)), ", ".join(f"{w} {v:+.3f} (S {q:.2f})" for w, v, q in zip(names, b, left)))
+    enough = six & (left >= F.MIN_SXX)
+    print(f"      of the six, enough depth range inside bouts by the planned limit (S {F.MIN_SXX}): {enough.sum()}" + (", with those only T %+.3f [%+.3f, %+.3f]" % F.pooled(b[enough], left[enough]) if enough.sum() > 2 else ""))
