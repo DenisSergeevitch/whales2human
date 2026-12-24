@@ -7,8 +7,8 @@ import csv, hashlib, pathlib, sys, urllib.request
 import numpy as np
 
 HERE = pathlib.Path(__file__).parent
-PIN = "faf61709c988ef26cd5a9019e7b5c36bb6b00c11999d3c6b68fd3c67c4316ae7"
-URL = "https://raw.githubusercontent.com/yesetsissenov/whales2human/d0b151db956e07c93fbdc77dd06849cb1accb1ce/experiments/behaviour-labels/bouts.csv"
+PIN = "be3e7774bd6e4783788f3c74b42f17b502feb86ae55a629155cafde2a1963d1c"
+URL = "https://raw.githubusercontent.com/yesetsissenov/whales2human/09a6d1da243a63fac4b304b4f06894b697c91206/experiments/behaviour-labels/bouts.csv"
 STATES = ["upright rest", "level at surface", "surface, no label", "shallow, no label", "descent", "bottom", "ascent"]
 LEAST = 2 * 3600            # a whale needs two valid hours for its shares to count
 

@@ -1,6 +1,6 @@
 # T-1632 · What the tagged whales were doing, second by second
 
-**A table of behaviour for all 27 tag files of [S06](../../SOURCES.md#s06-depth-and-posture): 187.5 hours, 14 dates (11 encounters if dates up to 3 days apart are joined).** Dive phases, vertical rest and lying level at the surface can be used, with the limits below. Social behaviour cannot be read from it. Two faults of the recordings matter to other pages: **seven recorders ran before they were on a whale**, and **nine tags seem to have moved on the whale**, in 31.6 hours marked here.
+**A table of behaviour for all 27 tag files of [S06](../../SOURCES.md#s06-depth-and-posture): 187.7 hours, 14 dates (11 encounters if dates up to 3 days apart are joined).** Dive phases, vertical rest and lying level at the surface can be used, with the limits below. Social behaviour cannot be read from it. Two faults of the recordings matter to other pages: **seven recorders ran before they were on a whale**, and **nine tags seem to have moved on the whale**, in 31.6 hours marked here.
 
 This is data, not a finding. No sound or coda table was used to make it, and it says nothing about calls. The labels come from depth, gravity and compass. There was no video, so the names are candidates. We [compared them with sound](#checked-against-sound-22-december-2026) afterwards.
 
@@ -8,18 +8,25 @@ This is data, not a finding. No sound or coda table was used to make it, and it 
 
 ## The files
 
-[bouts.csv](bouts.csv) has one row for each stretch in which no label changes, 4,099 rows. Written out again it equals the labels of each of the 674,861 seconds. [Checksum](bouts.sha256).
+[bouts.csv](bouts.csv) has one row for each stretch in which no label changes, 4,148 rows. Written out again it equals the labels of each of the 675,548 seconds. [Checksum](bouts.sha256).
 
 | Column | Meaning |
 | --- | --- |
 | `tag`, `start_s`, `end_s` | Seconds from the start of the sensor file. `end_s` is not included. |
 | `phase`, `behaviour` | Method A: rules on depth and posture. **Use these.** |
 | `phase_b`, `behaviour_b` | Method B: a second opinion. Where it differs, the second is uncertain. `phase_b` uses depth alone. |
-| `tag_position` | `ok` (143.6 h), `moved` (31.6 h) or `unknown` (12.3 h). See [below](#where-the-tag-moved-on-the-whale). |
+| `tag_position` | `ok` (143.6 h), `moved` (31.6 h) or `unknown` (12.5 h). See [below](#where-the-tag-moved-on-the-whale). |
 
 A second is a sample number divided by the rate. The records of 091a and 078c [skip some seconds](../../theories/failed/next-click.md#a-clock-that-is-11-seconds-off), so they drift against other clocks.
 
 **Corrected in review, 22 December 2026.** The first version applied the 30 s minimum of `level_at_surface` before it took out seconds in which the whale rolled or tipped over. That left 60 pieces shorter than 30 s, 727 seconds in all. They are now `unlabelled`. No other label and no blind window of this label changed, and the build stops if a stretch is shorter than its minimum.
+
+**Corrected on 24 December 2026 ([#NNNN](https://github.com/DenisSergeevitch/whales2human/pull/NNNN)).** Six of the 24 off times that come from posture were too early, and those whales lost their last seconds: sw16_115b 288 s, sw16_134a 274 s, sw15_061c 61 s, sw14_119a 56 s, sw16_133b 5 s and sw15_078c 3 s, 687 s together. @sergey-nechaev [found the two large ones](https://github.com/DenisSergeevitch/whales2human/pull/1632). The fault was there from the first version. [Cause and rule](#when-the-tag-came-off).
+
+- **No second off a whale was labelled as a whale.** The regained seconds are the ends of dives.
+- **Method A keeps its labels** on every second it had before, except 80. On 134a the last 77 s of `bottom` are now `ascent`, because the record no longer stops in the middle of the dive. On 078c 3 s of `level_at_surface` are now `unlabelled`.
+- **Method B changed more:** `behaviour_b` on 5,040 s (0.7%) of 23 tags. It fits all tags together from three random starts, and with the regained seconds another start wins. Its overlap with `drift_rest` is now .91 and not .97, on the lowest date .66 and not .93. So the first number was partly luck of the fit. The labels of method A do not depend on it.
+- Numbers on this page are from the corrected table unless they say otherwise. The [first table of times](https://github.com/DenisSergeevitch/whales2human/blob/4f54292cac882b65e4b5e09c0a71e0ad428e4b98/experiments/behaviour-labels/deployments.csv) stays available for programs that [check its hash](../README.md#behaviour-labels).
 
 ## What each label is good for
 
@@ -30,15 +37,15 @@ Agreement is the overlap of the two methods (Dice), averaged over dates. Chance 
 | `surface` | Shallower than 5 m, or a dip under 10 m | .98, .95 | .19 | Time at the surface | Breaths |
 | `shallow` | A dive of 10 to 200 m | .88, .63 | .28 | Separating short dives | |
 | `descent` | Dive of 200 m or more, until the first upward pitch | .85, .72 | .06 | Splitting deep dives, in minutes | The exact second of change |
-| `bottom` | Between descent and ascent | .88, .47 | .51 | Splitting deep dives, in minutes | **Feeding**, which is not shown here |
-| `ascent` | From the last downward pitch | .86, .76 | .04 | Splitting deep dives, in minutes | The exact second of change |
-| `drift_rest` | At least 60 s nearly vertical, slow, at most 2 strokes in 30 s, outside deep dives | .97, .93 (7 dates, 6 encounters) | .28 | Bouts of vertical rest, their times and length | Total rest. Proof of sleep |
-| `level_at_surface` | At least 30 s level on a steady heading | .88, .06 | .11 | Quiet time at the surface | Telling rest from slow travel. 115a and 133b, presumed young |
+| `bottom` | Between descent and ascent | .88, .47 | .50 | Splitting deep dives, in minutes | **Feeding**, which is not shown here |
+| `ascent` | From the last downward pitch | .87, .79 | .05 | Splitting deep dives, in minutes | The exact second of change |
+| `drift_rest` | At least 60 s nearly vertical, slow, at most 2 strokes in 30 s, outside deep dives | .91, .66 (7 dates, 6 encounters) | .26 | Bouts of vertical rest, their times and length | Total rest. Proof of sleep |
+| `level_at_surface` | At least 30 s level on a steady heading | .87, .03 | .11 | Quiet time at the surface | Telling rest from slow travel. 115a and 133b, presumed young |
 | `unlabelled` | Everything else, and all deep dives | | | **Nothing. Treat as unknown** | "Active" or "not resting" |
 
-All phases together agree at kappa .87 (dates .78 to .93, by encounter the same). **About 3.5 hours of `unlabelled` below the surface are as still as vertical rest**, by strokes and vertical speed, against 9.1 hours of `drift_rest`. So the absence of a rest label is not activity.
+All phases together agree at kappa .88 (dates .78 to .93, by encounter .87). **About 3.5 hours of `unlabelled` below the surface are as still as vertical rest**, by strokes and vertical speed, against 9.1 hours of `drift_rest`. So the absence of a rest label is not activity.
 
-**Strokes** are not in the table. The program writes them for every second. Use them as rates over 30 s or more, below the surface. The two methods count within one stroke in 82% of 30 s windows (chance 52%). Single strokes in deep dives match within 1 s at F1 .83 (chance .23) where both sensors see them and .60 (.24) where one is nearly blind. The program also writes turning (rank correlation .45 at the bottom to .76 in ascent) and jerk (.73 for the largest burst in 10 s).
+**Strokes** are not in the table. The program writes them for every second. Use them as rates over 30 s or more, below the surface. The two methods count within one stroke in 82% of 30 s windows (chance 52%). Single strokes in deep dives match within 1 s at F1 .83 (chance .23) where both sensors see them and .60 (.23) where one is nearly blind. The program also writes turning (rank correlation .45 at the bottom to .76 in ascent) and jerk (.73 for the largest burst in 10 s).
 
 ### A blind second judge
 
@@ -68,7 +75,7 @@ The first three are still in [blind.csv](blind.csv), so that the count of 105 an
 
 **Sound supports the dive phases. It does not confirm `drift_rest` or `level_at_surface`.** After the labels were finished we compared them with sound they were not made from: lists of the wearer's usual clicks on 25 tags, coda tables of 23 tags, buzzes of 32 Dominica deployments whose tag names the authors withheld, and 47 sound clips of 061b. 115a has no open sound. [Program](sound.py) · [output, totals only](sound.txt)
 
-The predictions and limits were written first, but the plan was only hashed on our own computer and was not public. All dates had been used before. **So this is a check, not a preregistered test.** Chance is the sound moved by 5 to 20 minutes. Values are medians over tags, p is a sign test over encounters (*corrected 2026-12-22*). We first counted dates, although some are neighbours. The p values are now larger and no result changes ([both counts](sound.txt)).
+The predictions and limits were written first, but the plan was only hashed on our own computer and was not public. All dates had been used before. **So this is a check, not a preregistered test.** Chance is the sound moved by 5 to 20 minutes. Values are medians over tags, p is a sign test over encounters (*corrected 2026-12-22*). We first counted dates, although some are neighbours. The p values are now larger and no result changes ([both counts](sound.txt)). *Run again on 24 December 2026* with the corrected off times: 115b now has an ascent to compare, so that row has 25 tags and not 24, and no result changes.
 
 | Prediction | Found | Chance | Tags on the right side, p | Result |
 | --- | --- | --- | --- | --- |
@@ -77,7 +84,7 @@ The predictions and limits were written first, but the plan was only hashed on o
 | Less in `drift_rest` than at the same depth without it | No difference | −4 points | 2 of 10, .69 | **Fail** |
 | First run of clicks in `descent`, over 90% of dives | 100% | 64% | 25 of 25, .001 | **Pass** |
 | That run starts 20 to 200 m down | 287 m | 276 m | | **Not met** |
-| Less clicking in `ascent` than in `bottom` | 22% and 87% | −11 points | 24 of 24, .002 | **Pass** |
+| Less clicking in `ascent` than in `bottom` | 21% and 87% | −11 points | 25 of 25, .001 | **Pass** |
 | Last click within 180 s of the start of `ascent` | 104 s | 475 s | 24 of 24, .002 | **Pass** |
 | Over 90% of buzzes in the bottom phase | 83% | 57% | 32 of 32 deployments | **Fail** |
 | Wearer's codas cluster at the surface | 327, by time 326 | | 7 of 20, .34 | **Fail** |
@@ -98,7 +105,7 @@ The predictions and limits were written first, but the plan was only hashed on o
 - **Treat `drift_rest` and `level_at_surface` as unconfirmed by sound.**
 - **Do not use `phase_b` for the start of ascent.** The last click comes 688 s after it, against 104 s for `phase`.
 - **Do not read the start of `ascent` as the end of clicking**, or `bottom` as all of the hunting.
-- **Leave out the 61 codas of 106a that are listed after the tag let go**, 27 of them given to the wearer. They cannot be joined to its movement. 133b has 6 more.
+- **Leave out the 61 codas of 106a that are listed after the tag let go**, 27 of them given to the wearer. They cannot be joined to its movement. 133b has 4 more.
 
 Limits: whoever marked the clicks may have seen the depth and may have skipped shallow clicks. Six of 161 deep dives have almost no listed clicks, three of them on 119b, and we do not know why. The click list named `sw16_134a` follows another depth record. The wearer here is `sw16_134ad`, which we swapped in after a first run, and no result changed sides. One author wrote the labels, the plan and the program.
 
@@ -106,7 +113,7 @@ Limits: whoever marked the clicks may have seen the depth and may have skipped s
 
 **Every label looks ahead.** "Descent" already knows that the whale will pass 200 m, "ascent" that it will not turn down again. A forecast that is given these columns up to the moment of a call has seen part of the answer.
 
-We cut the records at 1,097 moments and labelled the earlier part again, alone.
+We cut the records at 1,098 moments and labelled the earlier part again, alone.
 
 | Label in the table | Differs when only the past is known |
 | --- | --- |
@@ -144,6 +151,39 @@ Read by eye from posture, pressure and the start of the breathing rhythm. Earlie
 | sw16_133b | 2,343 |
 
 The other 20 start on the whale as far as we can see. The end comes from the floating posture for 24 tags and by eye for 100a. 061a and 078b end on the whale. [All times](deployments.csv).
+
+## When the tag came off
+
+A loose tag rises with a still posture and then floats. [build.py](build.py) starts where it surely floats and goes back in two steps.
+
+1. Back for as long as the floating posture holds (within 20°).
+2. If that ended under water, 15 s further back, and from there back for as long as the posture found there holds. This is for a tag that rises in another posture than it floats in.
+
+The off time is 30 s before that.
+
+**What was wrong:** on most tags the first step already crosses the whole rise and ends where the tag came off. The second step then starts on the whale. If the whale was swimming steadily, its own posture held too, and the step ran on through the swim.
+
+**The rule now:** the second step may cross only a loose tag's rise. If the depth changed faster than 0.5 m/s on the way, the whale was swimming, up or down, and that stretch is given back. The 15 s and the 30 s stay.
+
+| | Speed |
+| --- | ---: |
+| Loose tags in their rise, the 19 that came off 26 m down or deeper | 0.21 to 0.29 m/s |
+| **Limit** | **0.5 m/s** |
+| Second step on 119a, 134a, 133b, 115b, up | 0.98, 1.17, 1.19, 1.34 m/s |
+| Second step on 061c, 078c, down | 1.38, 1.44 m/s |
+
+The seventh tag on which the second step ran on is 061b: 18 s at 0.31 m/s, kept. On the other 17 it did not run on or was not taken. The lower group ends 0.19 below the limit and the upper group starts 0.48 above it.
+
+| Tag | Off, first version | Off now |
+| --- | ---: | ---: |
+| sw14_119a | 33,363 | 33,419 |
+| sw15_061c | 21,743 | 21,804 |
+| sw15_078c | 36,143 | 36,146 |
+| sw16_115b | 2,908 | 3,196 |
+| sw16_133b | 16,260 | 16,265 |
+| sw16_134a | 13,194 | 13,469 |
+
+On 134a and 115b the slow rise starts at about 13,515 and 3,240 s, 45 s after the new times. [selftest.py](selftest.py) has three made-up records: a whale that swims up steadily, one that swims down, and a tag that rises in another posture. The first program fails the first two.
 
 ## Where the tag moved on the whale
 
