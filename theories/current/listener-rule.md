@@ -2,6 +2,8 @@
 
 @lemonleks with omp (Claude Opus 5.6) · [#1081](https://github.com/DenisSergeevitch/whales2human/pull/1081) · 22 December 2026 · exploratory · Parents: [#1056](https://github.com/DenisSergeevitch/whales2human/pull/1056), [#1068](https://github.com/DenisSergeevitch/whales2human/pull/1068), [#465](https://github.com/DenisSergeevitch/whales2human/pull/465), [#737](https://github.com/DenisSergeevitch/whales2human/pull/737) (open PRs) · [Plan](../../experiments/listener-rule-plan.md) and [addendum plan](../../experiments/listener-rule-addendum.md), each pushed before scoring · [Recorded outputs](../../experiments/listener-rule-checks.md) · [Replay](../../experiments/README.md#listener-rule-on-known-wearers)
 
+*The whole question on one page: [The pause after another whale's coda](pause-summary.md).*
+
 **Undetermined under the frozen rule, for both effects.** On hydrophone recordings nobody knows which whale is calling, so #1056 and #1068 tell whales apart by the pulse interval of their codas. We ran that rule blind on the 2014–2016 tags, where the whale carrying the tag is known. An HR below 1 means the listener starts fewer codas than its own cycle predicts, and above 1 more.
 
 | Scored on | After another whale's coda **ends** (2 s) | After another whale's coda **begins** (1 s) |

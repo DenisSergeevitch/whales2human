@@ -8,6 +8,8 @@ Status: **matches [T-516](https://github.com/DenisSergeevitch/whales2human/pull/
 
 @lemonleks with omp (Claude Opus 5.5) · [#738](https://github.com/DenisSergeevitch/whales2human/pull/738) · 21 December 2026 · Reproduction of [T-516](https://github.com/DenisSergeevitch/whales2human/pull/516), a transfer of [T-465](https://github.com/DenisSergeevitch/whales2human/pull/465) · [Plan, frozen before scoring](../../experiments/own-cycle-2018-plan.md) · [Counts before scoring](../../experiments/own-cycle-2018-checks.md) · [Replay](../../experiments/README.md#own-cycle-2018). Related: [#124](https://github.com/DenisSergeevitch/whales2human/pull/124), [#404](https://github.com/DenisSergeevitch/whales2human/pull/404), [#208](https://github.com/DenisSergeevitch/whales2human/pull/208).
 
+*The whole question on one page: [The pause after another whale's coda](pause-summary.md).*
+
 ## Why this test
 
 A whale seldom starts a coda in the 2 s after another whale's coda ends (T-124). On the 2014–2016 [S19A](../../SOURCES.md#s19a-retagged-deployment) tags, T-465 showed that most of that shortage is the wearer's own pause after calling: 0.46× against rotations, 0.86× at the same time since the wearer's own last coda ended. Its residual of 0.78× did not survive post hoc alternatives. It asked for the same model on recordings it had not used, with the wearer's marks checked against audio.

@@ -1,0 +1,18 @@
+smallest day 12 codas
+neighbour minus absent clans, 7 days          84 days (36 after) in 14 place-years | share borrowed +9.3% (+2% to +18%, each limit one-sided 95%), p 0.030
+   without one place-year: {'GAL 1985': '+10%', 'GAL 1987': '+1%', 'GAL 1989': '+11%', 'ECU 1991': '+9%', 'GAL 1991': '+11%', 'KIR 1992': '+9%', 'ECU 1993': '+9%', 'PER 1993': '+11%', 'GAL 1995': '+9%', 'PNG 2001': '+10%', 'TON 2003': '+8%', 'MNP 2007': '+9%', 'GAL 2013': '+9%', 'GAL 2014': '+8%'}
+   nearest neighbour day 1-2 days away        36 days (16 after) in 10 place-years | share borrowed +17.6% (-5% to +61%, each limit one-sided 95%), p 0.094
+   nearest neighbour day 3-4 days away        24 days (10 after) in  8 place-years | share borrowed +8.0% (-300% to +100%, each limit one-sided 95%), p 0.375
+   nearest neighbour day 5-7 days away        24 days (10 after) in  7 place-years | share borrowed +3.0% (-300% to +100%, each limit one-sided 95%), p 0.375
+neighbour minus absent clans, 3 days          50 days (21 after) in 12 place-years | share borrowed +5.9% (-10% to +32%, each limit one-sided 95%), p 0.198
+neighbour minus absent clans, 14 days        117 days (55 after) in 14 place-years | share borrowed +7.1% (-1% to +16%, each limit one-sided 95%), p 0.077
+without the Galapagos 1985                    63 days (27 after) in 13 place-years | share borrowed +14.9% (-4% to +34%, each limit one-sided 95%), p 0.068
+form is the number of clicks alone            84 days (36 after) in 14 place-years | share borrowed +9.7% (-2% to +38%, each limit one-sided 95%), p 0.095
+days with 20 or more codas                    84 days (36 after) in 14 place-years | share borrowed +4.2% (-4% to +28%, each limit one-sided 95%), p 0.216
+largest leans, share of the way to the neighbour's own codas:
+   1987-06-03 GAL PO towards RI, after, 119 codas, lean -3.81 (neighbour -0.31)
+   1987-06-04 GAL PO towards RI, after, 133 codas, lean -3.73 (neighbour -0.31)
+   2007-02-08 MNP SH towards FP, before, 135 codas, lean -2.75 (neighbour -0.37)
+   2003-09-03 TON SH towards RI, after, 234 codas, lean -0.73 (neighbour -0.29)
+   2013-04-12 GAL RI towards SH, after, 64 codas, lean +0.68 (neighbour +0.44)
+   2013-04-09 GAL SH towards RI, before, 51 codas, lean -0.70 (neighbour -0.68)

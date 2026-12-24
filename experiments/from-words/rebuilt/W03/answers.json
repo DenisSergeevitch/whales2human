@@ -1,0 +1,309 @@
+{
+ "primary": {
+  "opportunities": 13,
+  "recordings": 4,
+  "near": 3,
+  "near_both_split": 2,
+  "far": 10,
+  "far_both_split": 0,
+  "near_300": 5,
+  "near_300_both_split": 2,
+  "rotation_mean_near": 0.8095,
+  "both_split_pairs": [
+   {
+    "recording": "sw085a002_9376",
+    "rows": [
+     1784,
+     1785
+    ],
+    "lag_ms": 235.8,
+    "margin_ms": -48.7
+   },
+   {
+    "recording": "sw085a003_20590",
+    "rows": [
+     1917,
+     1918
+    ],
+    "lag_ms": 139.0,
+    "margin_ms": -115.5
+   }
+  ],
+  "opportunity_table": [
+   {
+    "recording": "sw078a001_688",
+    "row_earlier": 1295,
+    "row_later": 1296,
+    "lag_ms": 319.7,
+    "margin_ms": 206.0,
+    "both_split": false
+   },
+   {
+    "recording": "sw078a001_688",
+    "row_earlier": 1297,
+    "row_later": 1298,
+    "lag_ms": 864.2,
+    "margin_ms": 589.1,
+    "both_split": false
+   },
+   {
+    "recording": "sw085a002_9376",
+    "row_earlier": 1779,
+    "row_later": 1780,
+    "lag_ms": 340.4,
+    "margin_ms": 229.2,
+    "both_split": false
+   },
+   {
+    "recording": "sw085a002_9376",
+    "row_earlier": 1784,
+    "row_later": 1785,
+    "lag_ms": 235.8,
+    "margin_ms": -48.7,
+    "both_split": true
+   },
+   {
+    "recording": "sw085a002_9376",
+    "row_earlier": 1796,
+    "row_later": 1797,
+    "lag_ms": 160.4,
+    "margin_ms": 28.9,
+    "both_split": false
+   },
+   {
+    "recording": "sw085a003_20590",
+    "row_earlier": 1904,
+    "row_later": 1905,
+    "lag_ms": 468.5,
+    "margin_ms": 356.2,
+    "both_split": false
+   },
+   {
+    "recording": "sw085a003_20590",
+    "row_earlier": 1906,
+    "row_later": 1907,
+    "lag_ms": 497.0,
+    "margin_ms": 384.1,
+    "both_split": false
+   },
+   {
+    "recording": "sw085a003_20590",
+    "row_earlier": 1911,
+    "row_later": 1912,
+    "lag_ms": 813.5,
+    "margin_ms": 697.2,
+    "both_split": false
+   },
+   {
+    "recording": "sw085a003_20590",
+    "row_earlier": 1912,
+    "row_later": 1913,
+    "lag_ms": 616.7,
+    "margin_ms": 511.4,
+    "both_split": false
+   },
+   {
+    "recording": "sw085a003_20590",
+    "row_earlier": 1913,
+    "row_later": 1914,
+    "lag_ms": 862.8,
+    "margin_ms": 753.9,
+    "both_split": false
+   },
+   {
+    "recording": "sw085a003_20590",
+    "row_earlier": 1914,
+    "row_later": 1915,
+    "lag_ms": 291.5,
+    "margin_ms": 183.0,
+    "both_split": false
+   },
+   {
+    "recording": "sw085a003_20590",
+    "row_earlier": 1917,
+    "row_later": 1918,
+    "lag_ms": 139.0,
+    "margin_ms": -115.5,
+    "both_split": true
+   },
+   {
+    "recording": "sw090a001_587",
+    "row_earlier": 1990,
+    "row_later": 1991,
+    "lag_ms": 250.6,
+    "margin_ms": 138.1,
+    "both_split": false
+   }
+  ]
+ },
+ "other": {
+  "no_dedup": {
+   "reading": "Pairs recorded by two tags of one date are counted twice.",
+   "opportunities": 13,
+   "recordings": 4,
+   "near": 3,
+   "near_both_split": 2,
+   "far": 10,
+   "far_both_split": 0,
+   "near_300": 5,
+   "near_300_both_split": 2,
+   "rotation_mean_near": 0.8095,
+   "both_split_pairs": [
+    {
+     "recording": "sw085a002_9376",
+     "rows": [
+      1784,
+      1785
+     ],
+     "lag_ms": 235.8,
+     "margin_ms": -48.7
+    },
+    {
+     "recording": "sw085a003_20590",
+     "rows": [
+      1917,
+      1918
+     ],
+     "lag_ms": 139.0,
+     "margin_ms": -115.5
+    }
+   ]
+  },
+  "adjacent_after_dropping_one_click_calls": {
+   "reading": "One-click calls are removed before finding neighbours.",
+   "opportunities": 13,
+   "recordings": 4,
+   "near": 3,
+   "near_both_split": 2,
+   "far": 10,
+   "far_both_split": 0,
+   "near_300": 5,
+   "near_300_both_split": 2,
+   "rotation_mean_near": 0.8095,
+   "both_split_pairs": [
+    {
+     "recording": "sw085a002_9376",
+     "rows": [
+      1784,
+      1785
+     ],
+     "lag_ms": 235.8,
+     "margin_ms": -48.7
+    },
+    {
+     "recording": "sw085a003_20590",
+     "rows": [
+      1917,
+      1918
+     ],
+     "lag_ms": 139.0,
+     "margin_ms": -115.5
+    }
+   ]
+  },
+  "previous_regular_call": {
+   "reading": "Previous call means the last call of that role with a regular opening.",
+   "opportunities": 25,
+   "recordings": 8,
+   "near": 10,
+   "near_both_split": 6,
+   "far": 15,
+   "far_both_split": 0,
+   "near_300": 13,
+   "near_300_both_split": 6,
+   "rotation_mean_near": 3.0545,
+   "both_split_pairs": [
+    {
+     "recording": "sw085a002_9376",
+     "rows": [
+      1784,
+      1785
+     ],
+     "lag_ms": 235.8,
+     "margin_ms": -48.7
+    },
+    {
+     "recording": "sw085a002_9376",
+     "rows": [
+      1787,
+      1788
+     ],
+     "lag_ms": 10.1,
+     "margin_ms": -256.1
+    },
+    {
+     "recording": "sw085a003_20590",
+     "rows": [
+      1917,
+      1918
+     ],
+     "lag_ms": 139.0,
+     "margin_ms": -115.5
+    },
+    {
+     "recording": "sw085a003_20590",
+     "rows": [
+      1919,
+      1920
+     ],
+     "lag_ms": 140.3,
+     "margin_ms": -110.6
+    },
+    {
+     "recording": "sw085a003_20590",
+     "rows": [
+      1921,
+      1922
+     ],
+     "lag_ms": 128.5,
+     "margin_ms": -100.3
+    },
+    {
+     "recording": "sw085a003_20590",
+     "rows": [
+      1923,
+      1924
+     ],
+     "lag_ms": 181.8,
+     "margin_ms": -104.6
+    }
+   ]
+  },
+  "previous_finished_before_own_start": {
+   "reading": "Each previous call need only finish before its own role's new start.",
+   "opportunities": 14,
+   "recordings": 4,
+   "near": 3,
+   "near_both_split": 2,
+   "far": 11,
+   "far_both_split": 0,
+   "near_300": 5,
+   "near_300_both_split": 2,
+   "rotation_mean_near": 0.7917,
+   "both_split_pairs": [
+    {
+     "recording": "sw085a002_9376",
+     "rows": [
+      1784,
+      1785
+     ],
+     "lag_ms": 235.8,
+     "margin_ms": -48.7
+    },
+    {
+     "recording": "sw085a003_20590",
+     "rows": [
+      1917,
+      1918
+     ],
+     "lag_ms": 139.0,
+     "margin_ms": -115.5
+    }
+   ]
+  },
+  "rotation_over_whole_tag": {
+   "reading": "Outcomes slide within the whole tag deployment instead of one REC file.",
+   "rotation_mean_near": 0.6
+  }
+ }
+}

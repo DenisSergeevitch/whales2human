@@ -129,6 +129,9 @@ This bound holds for the fixed forecasts and nominal alignment only.
   (−.002454 or +.011099). Row selection explains the sign reversal.
   These artificial offsets do not estimate clock error.
 
+[T-1092](reciprocal-clocks.md) separately varies one clock per tag
+and the minimum lead. The nominal result above is unchanged.
+
 ## Coverage and attribution
 
 Start_UTC in 2005 and 2017, datetime in 2019. A common 2005 clock

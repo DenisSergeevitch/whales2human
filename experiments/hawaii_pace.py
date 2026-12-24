@@ -94,6 +94,7 @@ def pairs(clicks, counts):
         for j in range(i-1, -1, -1):
             y = clicks[j]
             if x[0]-y[0] > 100000:
+                counts["no A"] += 1
                 break
             if not separate([y], b):
                 continue

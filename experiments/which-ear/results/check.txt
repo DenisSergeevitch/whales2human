@@ -1,0 +1,4 @@
+calls of others Roll: median -0.68 degrees  p 0.1834  dates 14  positive 5
+calls of others Turn: median -1.42 degrees  p 0.4953  dates 9  positive 5
+calls of own    Roll: median -0.48 degrees  p 0.6281  dates 13  positive 7
+calls of own    Turn: median -0.12 degrees  p 0.7474  dates 8  positive 2

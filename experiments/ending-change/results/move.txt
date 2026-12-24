@@ -1,0 +1,32 @@
+C3 again, change of speed: r +0.239  p 0.0022  shifted +0.004  tags 12  above 0 10  calls 877
+M1 own calls, Ending, 30 s: r +0.092  p 0.1382  shifted -0.003  tags 12  above 0 7  calls 877
+M1 own calls, Ending, 15 s: r +0.014  p 0.7541  shifted -0.006  tags 13  above 0 8  calls 891
+M1 own calls, Ending, 60 s: r +0.040  p 0.6013  shifted +0.006  tags 12  above 0 7  calls 877
+M1 own calls, Opening, 30 s: r -0.098  p 0.1120  shifted +0.010  tags 12  above 0 1  calls 877
+M1 own calls, Opening, 15 s: r -0.073  p 0.1805  shifted +0.007  tags 13  above 0 3  calls 891
+M1 own calls, Opening, 60 s: r -0.152  p 0.0197  shifted +0.018  tags 12  above 0 2  calls 877
+M4 calls of others, Ending, 30 s: r +0.013  p 0.9115  shifted +0.007  tags 14  above 0 7  calls 1523
+M4 calls of others, Ending, 15 s: r -0.000  p 0.8420  shifted +0.009  tags 14  above 0 7  calls 1523
+M4 calls of others, Ending, 60 s: r +0.074  p 0.1500  shifted +0.001  tags 14  above 0 10  calls 1523
+M4 calls of others, Opening, 30 s: r -0.024  p 0.8035  shifted -0.010  tags 14  above 0 5  calls 1523
+M4 calls of others, Opening, 15 s: r -0.026  p 0.7706  shifted -0.011  tags 14  above 0 6  calls 1523
+M4 calls of others, Opening, 60 s: r +0.067  p 0.1965  shifted -0.007  tags 14  above 0 9  calls 1523
+M1 by tag {'sw061b': (0.03, 315), 'sw078a': (0.18, 51), 'sw085a': (-0.26, 168), 'sw090a': (0.19, 123), 'sw091b': (-0.23, 43), 'sw097a': (0.35, 10), 'sw100b': (-0.05, 45), 'sw103a': (0.39, 32), 'sw106a': (-0.17, 38), 'sw114b': (0.52, 19), 'sw119a': (-0.19, 15), 'sw133a': (0.35, 18)}
+M3 weighted r +0.045  p 0.3142  shifted -0.008  tags 12  above 0 7  calls 877
+M3 without sw061b: r +0.098 p 0.1202
+M3 without sw078a: r +0.085 p 0.1690
+M3 without sw085a: r +0.124 p 0.0465
+M3 without sw090a: r +0.083 p 0.1675
+M3 without sw091b: r +0.121 p 0.0535
+M3 without sw097a: r +0.069 p 0.2047
+M3 without sw100b: r +0.105 p 0.0872
+M3 without sw103a: r +0.065 p 0.2469
+M3 without sw106a: r +0.116 p 0.0495
+M3 without sw114b: r +0.054 p 0.2959
+M3 without sw119a: r +0.119 p 0.0467
+M3 without sw133a: r +0.069 p 0.2087
+M3 without sw134a: r +0.092 p 0.1142
+M2 change of speed: at 0 +0.239, largest +0.239 at +0 s, smallest -0.211
+    -300:-0.01 -285:-0.06 -270:-0.10 -255:-0.05 -240:-0.05 -225:-0.00 -210:+0.02 -195:+0.01 -180:+0.03 -165:+0.11 -150:+0.06 -135:+0.00 -120:+0.04 -105:+0.08 -90:+0.04 -75:-0.01 -60:-0.04 -45:-0.12 -30:-0.06 -15:+0.12 0:+0.24 15:+0.10 30:+0.05 45:-0.03 60:+0.06 75:+0.09 90:+0.07 105:+0.05 120:+0.04 135:+0.07 150:+0.07 165:+0.00 180:+0.01 195:-0.06 210:-0.07 225:-0.08 240:-0.07 255:-0.11 270:-0.21 285:-0.12 300:+0.00
+M2 M1 rest: at 0 +0.092, largest +0.148 at -180 s, smallest -0.139
+    -300:-0.09 -285:-0.14 -270:-0.03 -255:-0.02 -240:-0.02 -225:-0.05 -210:-0.04 -195:+0.06 -180:+0.15 -165:+0.12 -150:+0.02 -135:-0.06 -120:+0.07 -105:+0.11 -90:+0.01 -75:-0.09 -60:-0.11 -45:-0.10 -30:+0.04 -15:+0.12 0:+0.09 15:+0.02 30:-0.01 45:+0.00 60:-0.03 75:+0.07 90:+0.04 105:-0.05 120:+0.07 135:+0.04 150:+0.04 165:+0.05 180:-0.02 195:+0.04 210:-0.03 225:-0.03 240:+0.08 255:-0.01 270:-0.11 285:-0.02 300:-0.01

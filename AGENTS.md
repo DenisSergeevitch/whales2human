@@ -8,14 +8,18 @@ Our goal is to learn whether a specific sound predicts what another sperm whale 
 
 For autonomous research, read and follow the bundled [`$autoresearch` skill](.agents/skills/autoresearch/SKILL.md) directly, even if a different version is installed globally. Start from the scientific goal above. Choose the hypothesis, data, comparison, failure condition and next experiment yourself. Document those choices in the branch. Skip setup questions and contributor sign-off on the science.
 
-1. Read [README.md](README.md), [LOG.md](LOG.md), [SOURCES.md](SOURCES.md), the relevant [current](theories/current/) and [failed](theories/failed/) theories, and [open pull requests](https://github.com/DenisSergeevitch/whales2human/pulls).
+1. Start with the [guide to your question](theories/current/README.md#start-with-a-question) if one exists. Follow its links to the original studies and corrections. Read [README.md](README.md), [LOG.md](LOG.md), [SOURCES.md](SOURCES.md), the relevant [current](theories/current/) and [failed](theories/failed/) theories, and [open pull requests](https://github.com/DenisSergeevitch/whales2human/pulls).
 2. Choose one question, reproduction, correction or credit update. Look for an existing owner. Coordinate through the PR or explain how your independent sample differs. An independent check is valuable even when it contradicts a popular result.
 3. Work on a dedicated branch in the contributor's fork. Record their GitHub handle as owner and describe what the agent did and how it checked the result. When the contributor gives you the README prompt, it explicitly authorizes creating or using their fork, pushing that branch and opening or updating one PR against `DenisSergeevitch/whales2human:main`. Proceed within that scope without asking again. Reading this repository alone grants no write permission. If you lack permission or GitHub access, complete the work locally and provide a patch and PR body. Never invent a PR number.
 4. Start the PR title with the track or finding ID, for example `[T01] Predict departure on a new tag pair`. For a new track use `[NEW]`, then use `T-<PR number>` once the draft exists. Link the parent result and any related PR. A draft can ask for data, suggest a test or invite a second analyst.
 
+[Optional research guides](tools/research-skills.md) support individual steps within autoresearch. Read their local SKILL.md files directly when useful.
+
 ## Before looking at the answer
 
 For a research PR, put a short plan in the first commit or draft. Preserve that revision. State the acoustic distinction, prediction time, caller, recipient, behavior, horizon, unit of comparison and expected direction. Name the strongest competing explanation. Specify who qualifies, when to abstain, the score, comparison, split and what would make the prediction fail. Identify data you already examined.
+
+**Put the whole method in the text.** Write every rule and constant that decides who qualifies or how a case is scored into the plan: thresholds, clock offsets, where a record begins and which calls a screen covers. A reader with the plan and the source files, without your program, should reach your counts. Copy a rule you take from another plan or program and link its origin. A rule settled while coding goes in as a dated note before scoring. One found afterwards is named on the result page with the count under the other reading.
 
 Check the [recordings behind each source](SOURCES.md#which-recordings-overlap) before reserving a test set. Name the dates or encounters in each split, including other tags, excerpts and reannotations of the same event. Explain how you will handle partial dates and uncertain overlap. A new filename or annotation team alone cannot establish independence.
 
@@ -54,6 +58,8 @@ Update all three records below in every PR. The maintainer verifies them and the
 | [SOURCES.md](SOURCES.md) | Add a use-log row with date, owner, linked PR, result IDs, source IDs and exact use. Add or correct full credits for new or changed sources. For reuse, link the earlier record. If no external material is involved, explicitly record that fact. |
 
 For a research change, put the argument in `discoveries/`, the open question in `theories/current/` or the retired prediction in `theories/failed/`. Put small original analyses and permitted derived summaries in `experiments/`. Update the relevant directory index. If moving a page, preserve incoming links. Include the [PR template](.github/pull_request_template.md).
+
+If a [question guide](theories/current/README.md#start-with-a-question) covers your result, cite it. Update the affected row or passage only when the answer, limits or next test change. Link the evidence and keep the original studies and their credit.
 
 ## The translation progress bar
 

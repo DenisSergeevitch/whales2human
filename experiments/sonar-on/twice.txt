@@ -1,0 +1,35 @@
+tag        shared in first minute  companion   lists start apart   own train without shared clicks begins
+sw14_119a                  100%    sw14_119b             0.00 s                 +323 s
+sw14_119b                  100%    sw14_119a             0.00 s                 +323 s
+sw15_061b                   37%    sw15_061c            38.94 s                   +0 s
+sw15_061b                   56%    sw15_061c             0.09 s                  +30 s
+sw15_061c                   98%    sw15_061b            38.94 s                 +185 s
+sw15_061c                   98%    sw15_061b             0.09 s                 +275 s
+sw15_078d                   76%    sw15_078c                  -                  +43 s
+sw15_090a                  100%    sw15_090b             0.00 s                 +182 s
+sw15_090a                   91%    sw15_090b           151.67 s                  +88 s
+sw15_090a                   99%    sw15_090b             0.14 s                 +151 s
+sw15_090b                  100%    sw15_090a             0.00 s                 +182 s
+sw15_090b                   97%    sw15_090a             0.14 s                  +82 s
+sw15_091a                   97%    sw15_091b             0.00 s                 +280 s
+sw15_091a                    6%    sw15_091b             3.05 s                   +0 s
+sw15_091a                  100%    sw15_091b             0.04 s                 +292 s
+sw15_091b                   97%    sw15_091a             0.00 s                 +285 s
+sw15_091b                    7%    sw15_091a             3.05 s                   +0 s
+sw15_091b                  100%    sw15_091a             0.04 s                 +202 s
+sw18_140a                  100%    sw18_140b             0.00 s                 +152 s
+sw18_140b                  100%    sw18_140a             0.00 s                 +153 s
+
+20 shared onsets. Median distance from the whale's own unshared median: 55 m as listed, 115 m without the shared clicks
+
+every pair of starts on two tags of a date, by how far apart they are
+    0-  1 s:  8 pairs,  7 with most of the first minute identical
+    1- 10 s:  3 pairs,  0 with most of the first minute identical
+   10- 60 s:  7 pairs,  0 with most of the first minute identical
+   60-300 s: 26 pairs,  1 with most of the first minute identical
+
+starts within 10 s that share less than half of the first minute
+  sw02_254b / c: 0.10 s apart, 0% shared
+  sw15_061b / c: 2.26 s apart, 0% shared
+  sw15_091a / b: 3.05 s apart, 6% shared
+  sw15_078c / d: 7.25 s apart, 0% shared

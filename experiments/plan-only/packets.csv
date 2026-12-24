@@ -1,0 +1,14 @@
+rank,supplied_commit,sections_added_since_first_commit,target_already_in_text
+1,0bd15fe4c,,
+2,1ec96ec2f,,
+4,973102006,Details before scoring; Input exception before selection,40 scored decisions (first commit)
+6,370228707,,970 starts at X (first commit)
+8,4c78f380c,,
+13,14396b0dc,,
+14,bcfa59fae,,
+18,4ecb0a06a,Revision 2 before any recording was scored and the reading table it changes,
+20,6040a7108,,
+23,9a93a157f,Decision log entry 1 (before scoring),
+24,0997c5b34,,
+26,bc9d06dd3,,125 qualifying quadruples (first commit)
+53,803397040,,

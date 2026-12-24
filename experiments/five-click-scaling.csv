@@ -1,0 +1,17 @@
+sample,date,n,rankable,same_rank,scaled
+original,2014-04-16,2,2,1,0
+original,2015-03-02,20,19,2,0
+original,2015-03-19,5,5,2,0
+original,2015-03-26,4,4,0,0
+original,2015-03-31,3,3,1,1
+original,2015-04-01,4,2,0,0
+original,2015-04-07,1,1,0,0
+original,2015-04-10,2,2,0,0
+screened,2014-04-16,2,2,1,0
+screened,2015-03-02,20,19,2,0
+screened,2015-03-19,5,5,2,0
+screened,2015-03-26,4,4,0,0
+screened,2015-03-31,3,3,1,1
+screened,2015-04-01,4,2,0,0
+screened,2015-04-07,1,1,0,0
+screened,2015-04-10,2,2,0,0

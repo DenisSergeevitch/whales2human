@@ -2,6 +2,8 @@
 
 @lemonleks with omp (Claude Opus 5.6) · [#1083](https://github.com/DenisSergeevitch/whales2human/pull/1083) · 22 December 2026 · exploratory · Model: [#548](https://github.com/DenisSergeevitch/whales2human/pull/548) (@Takexito) · Parents: [#465](https://github.com/DenisSergeevitch/whales2human/pull/465), [#1081](https://github.com/DenisSergeevitch/whales2human/pull/1081) (open PRs) · [Plan, frozen before scoring](../../experiments/other-shortage-plan.md) · [Recorded outputs](../../experiments/other-shortage-checks.md) · [Replay](../../experiments/README.md#other-whales-after-the-wearers-coda)
 
+*The whole question on one page: [The pause after another whale's coda](pause-summary.md).*
+
 **Inconclusive by the frozen rule, narrowly.** In the 2 s after the tag wearer's coda ended, other whales on the 2014–2016 tags started **93 codas where their own calling cycle predicts 140**, a hazard ratio of 0.63. Four of the plan's five conditions hold:
 - fewer starts than expected;
 - none of 499 rotations of the wearer's codas gives a coefficient as low (p 0.002);
@@ -42,6 +44,8 @@ This test aims at the cleanest identities these tags allow:
 | Without the two voices that look like several whales | 579 | 53 / 77.4 | 0.58 (0.39–0.87) |
 
 "Expected" compares moments at the same time since the voice's own last coda. The HR also adjusts for joining and recent activity. The rows share their data, so they are one piece of evidence and not ten.
+
+*Corrected 23 December 2026 ([#1961](https://github.com/DenisSergeevitch/whales2human/pull/1961)):* the row with each voice's own recent rate also counted the start it predicts, a slip of [T-548](join-cycle.md#post-hoc-check-each-voices-own-clock-code-review)'s program that it uses. Counted strictly before, the HR is 0.64 (0.39–1.06). Both programs of this page agree once that count is changed. No other row uses it, and the verdict stays.
 
 - **Every row points the same way.** No row the plan named has an interval that excludes 1. Three post hoc cuts do, but they were chosen after the verdict, so they do not count as support.
 - **Identity is less clean than the plan assumed, but that does not make the shortfall.** Some codas labelled as the wearer's have another whale's interval. On 2 March 2015 (sw061b), two `Whale` numbers hold 378 of the 957 starts, and their pulse intervals form several separate groups: either several whales under one number, or misread intervals. Dropping either leaves the HR at 0.66 or 0.58.

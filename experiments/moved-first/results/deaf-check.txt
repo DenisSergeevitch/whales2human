@@ -1,0 +1,12 @@
+tags without a written time ['sw133a']
+sw078a hears sw078b: clock  +1283 s  surface 0/2  below 1/3
+sw078a hears sw078c: clock  +2466 s  surface 0/17  below 15/23
+sw078b hears sw078a: clock  -1283 s  surface 0/52  below 1/74
+sw078c hears sw078a: clock  -2466 s  surface 13/118  below 7/8
+sw090a hears sw090b: clock  +1450 s  surface 5/42  below 130/142
+sw090b hears sw090a: clock  -1450 s  surface 18/21  below 117/123
+sw091b hears sw091a: clock  -2010 s  surface 0/49  below 3/3
+sw119a hears sw119b: clock  +1870 s  surface 0/0  below 72/73
+sw119b hears sw119a: clock  -1870 s  surface 1/2  below 69/71
+surface  37/303  12.2%
+below    415/520  79.8%

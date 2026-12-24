@@ -1,0 +1,16 @@
+repository rule: 32 second views removed, 631 starts
+offset within 60 s: 31 second views removed, 632 starts
+offset within 1 s: 30 second views removed, 633 starts
+conditions: gain>0, two thirds of dates, every leave-one-date-out>0, shift p<=.05
+repository rule        absolute T-1215   n=631 base=0.1790 partner=0.1787 copy=0.1758 gain=+0.00036 dates=8/13 loo=[+0.00019, +0.00053] p=0.104 conditions=YnYn
+repository rule        squared  T-1215   n=631 base=0.2668 partner=0.2694 copy=0.1758 gain=-0.00255 dates=6/13 loo=[-0.00310, -0.00185] p=0.497 conditions=nnnn
+repository rule        absolute +opening n=631 base=0.1790 partner=0.1780 copy=0.1758 gain=+0.00109 dates=8/13 loo=[+0.00062, +0.00135] p=0.003 conditions=YnYY p_partner_only=0.187
+repository rule        squared  +opening n=631 base=0.2668 partner=0.2722 copy=0.1758 gain=-0.00539 dates=9/13 loo=[-0.01145, +0.00096] p=0.180 conditions=nYnn p_partner_only=0.520
+offset within 60 s     absolute T-1215   n=632 base=0.1788 partner=0.1785 copy=0.1756 gain=+0.00023 dates=8/13 loo=[+0.00006, +0.00043] p=0.160 conditions=YnYn
+offset within 60 s     squared  T-1215   n=632 base=0.2666 partner=0.2692 copy=0.1756 gain=-0.00259 dates=6/13 loo=[-0.00313, -0.00189] p=0.518 conditions=nnnn
+offset within 60 s     absolute +opening n=632 base=0.1788 partner=0.1777 copy=0.1756 gain=+0.00108 dates=8/13 loo=[+0.00059, +0.00133] p=0.003 conditions=YnYY p_partner_only=0.219
+offset within 60 s     squared  +opening n=632 base=0.2666 partner=0.2721 copy=0.1756 gain=-0.00546 dates=9/13 loo=[-0.01153, +0.00089] p=0.189 conditions=nYnn p_partner_only=0.536
+offset within 1 s      absolute T-1215   n=633 base=0.1785 partner=0.1783 copy=0.1753 gain=+0.00017 dates=8/13 loo=[-0.00002, +0.00036] p=0.189 conditions=Ynnn
+offset within 1 s      squared  T-1215   n=633 base=0.2663 partner=0.2689 copy=0.1753 gain=-0.00258 dates=6/13 loo=[-0.00313, -0.00188] p=0.512 conditions=nnnn
+offset within 1 s      absolute +opening n=633 base=0.1785 partner=0.1774 copy=0.1753 gain=+0.00112 dates=8/13 loo=[+0.00064, +0.00137] p=0.003 conditions=YnYY p_partner_only=0.188
+offset within 1 s      squared  +opening n=633 base=0.2663 partner=0.2718 copy=0.1753 gain=-0.00549 dates=9/13 loo=[-0.01157, +0.00087] p=0.192 conditions=nYnn p_partner_only=0.534

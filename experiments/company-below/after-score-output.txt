@@ -1,0 +1,43 @@
+all dates: hunts that ended, against the whale's own hunts still going at that age
+   -20 to -10 min:  21 against  15.8, p fewer 0.955
+   -10 to +0 min:  17 against  16.2, p fewer 0.594
+   +0 to +10 min:  20 against  28.7, p fewer 0.005
+   +10 to +20 min:  27 against  26.7, p fewer 0.525
+   +20 to +40 min:  25 against  30.4, p fewer 0.083
+   10 min after less 10 min before: -9.5, p fewer after 0.022
+without 2002: hunts that ended, against the whale's own hunts still going at that age
+   -20 to -10 min:  18 against  13.6, p fewer 0.921
+   -10 to +0 min:  15 against  14.2, p fewer 0.575
+   +0 to +10 min:  20 against  28.7, p fewer 0.007
+   +10 to +20 min:  27 against  26.7, p fewer 0.514
+   +20 to +40 min:  25 against  26.2, p fewer 0.367
+   10 min after less 10 min before: -9.5, p fewer after 0.021
+each date the same: +2.77 min, longer on 8 of 11, p by turning the sign of whole dates 0.017
+hunts of listeners among the cases: 70
+companion's clock moved by 10 to 120 min: true +1.25, moved -0.10 (-0.83 to +0.63), p 0.004
+  hunt ends at the last click below 200 m  75 cases   +1.37 min  chance -0.75 to +0.82  p 0.0015
+     the same, start moved -10 min    60 cases   +0.60 min  chance -0.56 to +0.61  p 0.0585
+  hunt ends at the last click below 300 m  75 cases   +1.40 min  chance -0.75 to +0.83  p 0.0005
+     the same, start moved -10 min    58 cases   +0.64 min  chance -0.59 to +0.64  p 0.0490
+  depth of the last click, median: after a companion's start, other hunts
+   582 m (70), 511 m (100)
+hunts that ended before and after the companion's start
+   window of 5 min                      before   8 against   8.2, after  10 against  14.3, p fewer after 0.051, after less before 0.138
+   window of 10 min                     before  17 against  16.2, after  20 against  28.7, p fewer after 0.004, after less before 0.030
+   window of 15 min                     before  30 against  24.8, after  34 against  43.3, p fewer after 0.009, after less before 0.006
+   window of 20 min                     before  38 against  32.0, after  47 against  55.5, p fewer after 0.037, after less before 0.014
+   measured clocks                      before  13 against  11.7, after  13 against  21.4, p fewer after 0.005, after less before 0.003
+   Azores 2010, clocks to the minute    before   4 against   4.5, after   7 against   7.3, p fewer after 0.442, after less before 0.543
+   companion began 5 to 20 min in       before   0 against   0.0, after   0 against   0.0, p fewer after 1.000, after less before 1.000
+   companion began over 20 min in       before  17 against  16.2, after  20 against  28.7, p fewer after 0.004, after less before 0.017
+   without sw02_254                     before  15 against  14.2, after  20 against  28.7, p fewer after 0.009, after less before 0.028
+   without sw14_119                     before  16 against  15.8, after  19 against  25.1, p fewer after 0.038, after less before 0.092
+   without sw15_061                     before  17 against  16.2, after  20 against  28.7, p fewer after 0.008, after less before 0.032
+   without sw15_078                     before  16 against  15.6, after  17 against  23.5, p fewer after 0.026, after less before 0.068
+   without sw15_090                     before  17 against  16.2, after  20 against  28.7, p fewer after 0.004, after less before 0.026
+   without sw15_091                     before  17 against  16.2, after  18 against  27.7, p fewer after 0.004, after less before 0.014
+   without sw18_140                     before  17 against  15.8, after  18 against  25.0, p fewer after 0.017, after less before 0.046
+   without sw21_215                     before  16 against  15.7, after  17 against  24.2, p fewer after 0.018, after less before 0.065
+   without sw03_253                     before   9 against   8.6, after  18 against  25.4, p fewer after 0.020, after less before 0.043
+   without pm10_222                     before  16 against  14.1, after  17 against  24.4, p fewer after 0.010, after less before 0.018
+   without pm10_228                     before  14 against  13.9, after  16 against  25.7, p fewer after 0.002, after less before 0.012

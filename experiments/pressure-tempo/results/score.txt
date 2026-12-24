@@ -1,0 +1,37 @@
+P1 own calls: mean slope +0.0253  95% -0.0792 to +0.1298  p 0.6025  dates 12  negative 5
+  by date {'2014-04-16': -0.317, '2014-04-24': -0.012, '2015-03-02': 0.166, '2015-03-19': 0.092, '2015-03-26': 0.31, '2015-03-31': -0.101, '2015-04-01': 0.123, '2015-04-07': 0.069, '2015-04-10': -0.024, '2016-04-12': 0.12, '2016-05-12': 0.037, '2016-05-13': -0.16}
+  2014-04-16 sw106a 4R     n  17  slope +1.156
+  2014-04-16 sw106a 5R     n  12  slope +0.033
+  2014-04-16 sw106b 5R     n   8  slope -1.057
+  2014-04-24 sw114b 1+1+3  n  19  slope -0.012
+  2015-03-02 sw061b 1+1+3  n 275  slope +0.170
+  2015-03-02 sw061b 5R     n  43  slope +0.021
+  2015-03-19 sw078a 1+1+3  n  52  slope +0.579
+  2015-03-19 sw078c 1+1+3  n  11  slope -0.069
+  2015-03-26 sw085a 1+1+3  n 148  slope +0.960
+  2015-03-26 sw085a 5R     n  24  slope +0.016
+  2015-03-31 sw090a 1+1+3  n 100  slope +0.151
+  2015-03-31 sw090a 5R     n  23  slope -0.396
+  2015-03-31 sw090b 5R     n  13  slope -0.071
+  2015-04-01 sw091a 1+1+3  n  13  slope +0.174
+  2015-04-01 sw091a 5R     n  29  slope -0.210
+  2015-04-01 sw091b 5R     n  40  slope -0.023
+  2015-04-07 sw097a 5R     n  10  slope +0.069
+  2015-04-10 sw100a 1+1+3  n  25  slope +0.230
+  2015-04-10 sw100b 1+1+3  n  37  slope -0.102
+  2015-04-10 sw100b 5R     n   9  slope -0.001
+  2016-04-12 sw103a 5R     n  33  slope +0.120
+  2016-05-12 sw133a 5R     n  18  slope +0.037
+  2016-05-13 sw134a 1+1+3  n  14  slope -0.160
+P2 with call time: mean slope +0.0421  95% -0.2183 to +0.3025  p 0.7222  dates 12  negative 6
+P3 other voices: mean slope +0.1823  95% -0.1497 to +0.5143  p 0.3361  dates 14  negative 5
+P3 own minus other: mean slope -0.0674  95% -0.4471 to +0.3122  p 0.7744  dates 12  negative 6
+P4 squared error 0.020609 to 0.021011, change +1.95%
+without 2015-03-02: mean slope +0.0125  95% -0.0991 to +0.1242  p 0.8027  dates 11  negative 5
+calls at 5 m or deeper: mean slope +0.1509  95% -0.0497 to +0.3515  p 0.0332  dates 10  negative 2
+post hoc, 1+1+3 only: mean slope +0.1688  95% -0.1155 to +0.4531  p 0.1641  dates 8  negative 3
+post hoc, 1+1+3 with call time: mean slope +0.2072  95% -0.1440 to +0.5583  p 0.2188  dates 8  negative 3
+post hoc, 5R only: mean slope -0.0798  95% -0.2458 to +0.0862  p 0.4102  dates 9  negative 4
+post hoc, 5R with call time: mean slope -0.0209  95% -0.3494 to +0.3077  p 0.8867  dates 9  negative 4
+spread of ln length inside strata 0.144
+calls 973 strata 23

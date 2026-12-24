@@ -1,0 +1,206 @@
+matched, aligned, disjoint: 111 92 51
+onset: Decimal ceil vs float ceil (jq.onset) differ on 0 cues []
+cues 51, per date {'2014119': 8, '2015078': 2, '2015090': 40, '2015091': 1}
+
+== Item 1: reflection with C as fixed reference (all 51 cues) ==
+  later-only/earlier-only/both/neither, all                  claimed 12/4/5/30          ours 12/4/5/30          MATCH
+    date 2014119                                             claimed 2/0/1/5            ours 2/0/1/5            MATCH
+    date 2015078                                             claimed 0/0/0/2            ours 0/0/0/2            MATCH
+    date 2015090                                             claimed 9/4/4/23           ours 9/4/4/23           MATCH
+    date 2015091                                             claimed 1/0/0/0            ours 1/0/0/0            MATCH
+  equal dates w/o Apr 1: later %                             claimed 23.33              ours 23.33              MATCH
+  equal dates w/o Apr 1: earlier %                           claimed 10.83              ours 10.83              MATCH
+  equal dates w/o Apr 1: difference pp                       claimed 12.5               ours 12.5               MATCH
+  pooled w/o Apr 1: difference pp                            claimed 14.0               ours 14.0               MATCH
+  pooled all 51: difference pp                               claimed 15.69              ours 15.69              MATCH
+  equal dates with Apr 1: difference pp                      claimed 34.38              ours 34.38              MATCH
+  #1112 prior C<0.8L both tags, hits                         claimed 9                  ours 9                  MATCH
+  reflected earlier L<0.8C both tags, hits                   claimed 9                  ours 9                  MATCH
+  later hits (of 17) with R<0.8L on both                     claimed 10                 ours 10                 MATCH
+  later hits with both declining L->C (C<L on both)          claimed 3                  ours 3                  MATCH
+  threshold-free both R<L minus both L<R, eq dates w/o Apr 1 claimed 2.5                ours 2.5                MATCH
+  nine +-1 sample offsets, min (pp)                          claimed 8.33               ours 8.33               MATCH
+  nine +-1 sample offsets, max (pp)                          claimed 13.33              ours 13.33              MATCH
+  offsets below 10 pp: 3 (claimed 3); all positive: True
+  clusters w/o Apr 1 (first-tag gap > 600 s): [('2014119', 8), ('2015078', 2), ('2015090', 7), ('2015090', 14), ('2015090', 1), ('2015090', 12), ('2015090', 6)]
+  clusters favouring later (of 7)                            claimed 5                  ours 5                  MATCH
+  equal clusters within date, pp                             claimed 17.54              ours 17.54              MATCH
+  leave one cluster out (dates kept), min                    claimed 11.75              ours 11.75              MATCH
+  leave one cluster out (dates kept), max                    claimed 13.46              ours 13.46              MATCH
+  deletions keeping all dates: 5 (claimed 5)
+
+== Item 2: same subtraction against Test 1 matched controls ==
+  supported cues                                             claimed 36                 ours 36                 MATCH
+  later hits among supported                                 claimed 13                 ours 13                 MATCH
+  date 2014119 n=5 counts                                    claimed 1/0/1/3            ours 1/0/1/3            MATCH
+    later excess                                             claimed 31.43              ours 31.43              MATCH
+    earlier excess                                           claimed 15.6               ours 15.6               MATCH
+    difference                                               claimed 15.82              ours 15.82              MATCH
+  date 2015090 n=30 counts                                   claimed 8/4/2/16           ours 8/4/2/16           MATCH
+    later excess                                             claimed 17.09              ours 17.09              MATCH
+    earlier excess                                           claimed 2.56               ours 2.56               MATCH
+    difference                                               claimed 14.53              ours 14.53              MATCH
+  date 2015091 n=1 counts                                    claimed 1/0/0/0            ours 1/0/0/0            MATCH
+    later excess                                             claimed 100.0              ours 100.0              MATCH
+    earlier excess                                           claimed 0.0                ours 0.0                MATCH
+    difference                                               claimed 100.0              ours 100.0              MATCH
+  equal dates w/o Apr 1 (35 cues): later excess              claimed 24.26              ours 24.26              MATCH
+  equal dates w/o Apr 1: earlier excess                      claimed 9.08               ours 9.08               MATCH
+  equal dates w/o Apr 1: difference                          claimed 15.18              ours 15.18              MATCH
+  all dates: later excess                                    claimed 49.51              ours 49.51              MATCH
+  all dates: earlier excess                                  claimed 6.06               ours 6.06               MATCH
+  all dates: difference                                      claimed 43.45              ours 43.45              MATCH
+  Test 1 later-side quantity recomputed with jq.Trace.pre_post/jq.passes: w/o Apr 1 0.2426, all dates 0.4951 (Test 1 printed 0.2426 / 0.4951)
+  supported clusters w/o Apr 1: [('2014119', 5), ('2015090', 7), ('2015090', 11), ('2015090', 1), ('2015090', 7), ('2015090', 1), ('2015090', 3)]
+  clusters with positive difference (of 7)                   claimed 6                  ours 6                  MATCH
+  equal clusters within date, difference                     claimed 23.78              ours 23.78              MATCH
+  drop each Mar 31 cluster, min                              claimed 12.67              ours 12.67              MATCH
+  drop each Mar 31 cluster, max                              claimed 17.18              ours 17.18              MATCH
+
+== Item 3: same-event vs different-event pairing within clusters ==
+  cluster sizes (first tag, gap > 600 s): {'2014119': [8], '2015078': [2], '2015090': [7, 14, 1, 12, 6]}
+  cluster sizes (first tag, gap >= 600 s): {'2014119': [8], '2015078': [2], '2015090': [7, 14, 1, 12, 6]}
+  cluster sizes (second tag, gap > 600 s): {'2014119': [8], '2015078': [2], '2015090': [7, 14, 1, 12, 6]}
+  panel: 49 cues in 6 clusters [('2014119', 8), ('2015078', 2), ('2015090', 7), ('2015090', 14), ('2015090', 12), ('2015090', 6)]
+  date 2014119 (n=8)
+      later same                                             claimed 37.5               ours 37.5               MATCH
+      later different                                        claimed 16.07              ours 16.07              MATCH
+      E                                                      claimed 21.43              ours 21.43              MATCH
+      earlier same                                           claimed 12.5               ours 12.5               MATCH
+      earlier different                                      claimed 8.93               ours 8.93               MATCH
+      earlier excess                                         claimed 3.57               ours 3.57               MATCH
+      D                                                      claimed 17.86              ours 17.86              MATCH
+  date 2015078 (n=2)
+      later same                                             claimed 0                  ours 0.0                MATCH
+      later different                                        claimed 0                  ours 0.0                MATCH
+      E                                                      claimed 0                  ours 0.0                MATCH
+      earlier same                                           claimed 0                  ours 0.0                MATCH
+      earlier different                                      claimed 50.0               ours 50.0               MATCH
+      earlier excess                                         claimed -50.0              ours -50.0              MATCH
+      D                                                      claimed 50.0               ours 50.0               MATCH
+  date 2015090 (n=39)
+      later same                                             claimed 30.77              ours 30.77              MATCH
+      later different                                        claimed 22.85              ours 22.85              MATCH
+      E                                                      claimed 7.92               ours 7.92               MATCH
+      earlier same                                           claimed 20.51              ours 20.51              MATCH
+      earlier different                                      claimed 14.91              ours 14.91              MATCH
+      earlier excess                                         claimed 5.6                ours 5.6                MATCH
+      D                                                      claimed 2.32               ours 2.32               MATCH
+  eqdate (49 cues)
+      later same                                             claimed 22.76              ours 22.76              MATCH
+      later different                                        claimed 12.97              ours 12.97              MATCH
+      E                                                      claimed 9.78               ours 9.78               MATCH
+      earlier same                                           claimed 11.0               ours 11.0               MATCH
+      earlier different                                      claimed 24.61              ours 24.61              MATCH
+      earlier excess                                         claimed -13.61             ours -13.61             MATCH
+      D                                                      claimed 23.39              ours 23.39              MATCH
+  pooled (49 cues)
+      later same                                             claimed 30.61              ours 30.61              MATCH
+      later different                                        claimed 20.81              ours 20.81              MATCH
+      E                                                      claimed 9.8                ours 9.8                MATCH
+      earlier same                                           claimed 18.37              ours 18.37              MATCH
+      earlier different                                      claimed 15.36              ours 15.36              MATCH
+      earlier excess                                         claimed 3.0                ours 3.0                MATCH
+      D                                                      claimed 6.8                ours 6.8                MATCH
+  per cluster (claimed E, D in table order):
+      2014119 n=8 E                                          claimed 21.43              ours 21.43              MATCH
+      2014119 n=8 D                                          claimed 17.86              ours 17.86              MATCH
+      2015078 n=2 E                                          claimed 0                  ours 0.0                MATCH
+      2015078 n=2 D                                          claimed 50.0               ours 50.0               MATCH
+      2015090 n=7 E                                          claimed 19.05              ours 19.05              MATCH
+      2015090 n=7 D                                          claimed 7.14               ours 7.14               MATCH
+      2015090 n=14 E                                         claimed 3.85               ours 3.85               MATCH
+      2015090 n=14 D                                         claimed 7.69               ours 7.69               MATCH
+      2015090 n=12 E                                         claimed 6.82               ours 6.82               MATCH
+      2015090 n=12 D                                         claimed -2.27              ours -2.27              MATCH
+      2015090 n=6 E                                          claimed 6.67               ours 6.67               MATCH
+      2015090 n=6 D                                          claimed -6.67              ours -6.67              MATCH
+  leave one cluster out, E min                               claimed 3.96               ours 3.96               MATCH
+  leave one cluster out, E max                               claimed 14.68              ours 14.68              MATCH
+  leave one cluster out, D min                               claimed 10.09              ours 10.09              MATCH
+  leave one cluster out, D max                               claimed 26.16              ours 26.16              MATCH
+  nine offsets, E min                                        claimed 4.82               ours 4.82               MATCH
+  nine offsets, E max                                        claimed 10.13              ours 10.13              MATCH
+  nine offsets, D min                                        claimed 19.32              ours 19.32              MATCH
+  nine offsets, D max                                        claimed 23.86              ours 23.86              MATCH
+  equal clusters within date, E                              claimed 10.17              ours 10.17              MATCH
+  equal clusters within date, D                              claimed 23.11              ours 23.11              MATCH
+  whole-date pairing (50 cues), E                            claimed 10.13              ours 10.13              MATCH
+  whole-date pairing, D                                      claimed 23.56              ours 23.56              MATCH
+  matched subset re-clustered: cues                          claimed 33                 ours 33                 MATCH
+  matched subset, E                                          claimed 22.08              ours 22.08              MATCH
+  matched subset, D                                          claimed 12.14              ours 12.14              MATCH
+  #1112 four-date later product %                            claimed 35.625             ours 35.625             MATCH
+  eqdate raw directional same-event gap                      claimed 11.75              ours 11.75              MATCH
+  eqdate   from products                                     claimed -2.51              ours -2.51              MATCH
+  eqdate   from covariance                                   claimed 14.26              ours 14.26              MATCH
+  pooled raw directional same-event gap                      claimed 12.24              ours 12.24              MATCH
+  pooled   from products                                     claimed 6.95               ours 6.95               MATCH
+  pooled   from covariance                                   claimed 5.3                ours 5.3                MATCH
+
+== Item 4: synchronized shift of both tags and all cues ==
+  valid shifts (all 49 panel cues valid)                     claimed 436                ours 436                MATCH
+    of them negative (earlier) / positive (later)            claimed 291/145            ours 291/145            MATCH
+  variant: shifts valid on all 51 cues: 436
+  joint later rate >= observed (eq dates)                    claimed 84/436             ours 84/436             MATCH
+  E >= observed (eq dates)                                   claimed 55/436             ours 55/436             MATCH
+  D >= observed (eq dates)                                   claimed 8/436              ours 8/436              MATCH
+  shift mean sameR (eq dates)                                claimed 14.38              ours 14.38              MATCH
+    exact mean 14.37725
+    middle 90%: claimed 2.56 to 32.69; ours linear 2.56 to 32.61; order stats 2.56 to 32.59; symmetric k=22 from each end 2.56 to 32.69
+  shift mean E (eq dates)                                    claimed 2.06               ours 2.07               CLOSE
+    exact mean 2.06503
+    middle 90%: claimed -14.90 to 17.86; ours linear -14.86 to 17.79; order stats -14.90 to 17.77; symmetric k=22 from each end -14.90 to 17.86
+  shift mean D (eq dates)                                    claimed -0.64              ours -0.64              MATCH
+    exact mean -0.63535
+    middle 90%: claimed -21.42 to 19.18; ours linear -21.33 to 19.07; order stats -21.42 to 19.03; symmetric k=22 from each end -21.42 to 19.18
+  observed (eq dates): joint 22.76, E 9.78, D 23.39
+  Earlier (s<0): shifts/joint/E/D                            claimed 291/56/37/4        ours 291/56/37/4        MATCH
+  Later (s>0): shifts/joint/E/D                              claimed 145/28/18/4        ours 145/28/18/4        MATCH
+  Within 60 s: shifts/joint/E/D                              claimed 102/22/9/1         ours 102/22/9/1         MATCH
+  Ten-second grid: shifts/joint/E/D                          claimed 45/15/7/1          ours 45/15/7/1          MATCH
+  Omit March 19: shifts/joint/E/D                            claimed 436/2/1/20         ours 436/2/1/20         MATCH
+  Pooled: shifts/joint/E/D                                   claimed 436/2/14/33        ours 436/2/14/33        MATCH
+  March 31 only: shifts/joint/E/D                            claimed 436/6/46/123       ours 436/6/46/123       MATCH
+  max shifted E (pp) at shift                                claimed +25.94 @ +79       ours +25.94 @ +79       MATCH
+  min shifted E (pp) at shift                                claimed -21.26 @ +135      ours -21.26 @ +135      MATCH
+  tail fractions: E eq 12.6%, D pooled 7.6%
+  ties at observed eq E: 0
+  ties at observed pool D: 0
+  ties at observed eq D: 0
+  ties at observed eq sameR: 0
+
+== Diagnostics (own additions, not in the third-party write-up) ==
+  tail counts (>= observed) by weighting; observed value in brackets (pp):
+    equal dates (3)      sameR  84/436= 19.3% [+22.76]  E  55/436= 12.6% [+9.78]  D   8/436=  1.8% [+23.39]
+    omit March 19        sameR   2/436=  0.5% [+34.13]  E   1/436=  0.2% [+14.68]  D  20/436=  4.6% [+10.09]
+    pooled 49            sameR   2/436=  0.5% [+30.61]  E  14/436=  3.2% [+9.80]  D  33/436=  7.6% [+6.80]
+    April 29 only (8)    sameR  28/436=  6.4% [+37.50]  E   9/436=  2.1% [+21.43]  D  33/436=  7.6% [+17.86]
+    March 19 only (2)    sameR 436/436=100.0% [+0.00]  E 396/436= 90.8% [+0.00]  D  64/436= 14.7% [+50.00]
+    March 31 only (39)   sameR   6/436=  1.4% [+30.77]  E  46/436= 10.6% [+7.92]  D 123/436= 28.2% [+2.32]
+  eq-date shifted E: mean 2.07, SD 8.26; observed 9.78 = mean + 0.93 SD
+  eq-date shifted D: mean -0.64, SD 11.38; observed 23.39 = mean + 2.11 SD
+  March 19 (2 cues) sameR across shifts: {0.0: 318, 50.0: 103, 100.0: 15}; observed 0.00; its eq-date weight 1/3
+  March 19 (2 cues) E across shifts: {-50.0: 40, 0.0: 342, 50.0: 54}; observed 0.00; its eq-date weight 1/3
+  March 19 (2 cues) D across shifts: {-100.0: 6, -50.0: 70, 0.0: 296, 50.0: 58, 100.0: 6}; observed 50.00; its eq-date weight 1/3
+  observed eq-date E split: April 29 +21.43, March 19 +0.00, March 31 +7.92 -> mean +9.78
+  observed eq-date D split: April 29 +17.86, March 19 +50.00, March 31 +2.32 -> mean +23.39
+  shifts with March 19 E > 0: 54/436; among the 55 E-tail shifts: 54
+
+== Extra: cluster-unit shifts with no annotated S19A start in any shifted [-6,+4) s window ==
+  primary: valid + [-6,4) at exact onset, own tag            claimed 287/376/293/327/57/225 ours 287/376/294/326/57/225 DIFF
+    weighted control mean joint later %                      claimed 12.91              ours 12.91              MATCH
+    weighted control mean E                                  claimed 1.35               ours 1.34               CLOSE
+    weighted control mean D                                  claimed -0.6               ours -0.6               MATCH
+  no validity requirement                                    claimed 287/376/293/327/57/225 ours 287/376/294/326/57/371 DIFF
+  closed [-6,4]                                              claimed 287/376/293/327/57/225 ours 287/376/294/326/57/225 DIFF
+  window at rounded-up onset sample                          claimed 287/376/293/327/57/225 ours 287/376/293/327/57/225 MATCH
+    weighted control mean joint later %                      claimed 12.91              ours 12.91              MATCH
+    weighted control mean E                                  claimed 1.35               ours 1.35               MATCH
+    weighted control mean D                                  claimed -0.6               ours -0.6               MATCH
+
+== Coverage of synchronized-shift windows (post hoc, after review) ==
+  shifted cue windows [-6,+4) s (exact onset) holding an annotated start on either tag: 5696/21364 = 26.7%
+  shifted cue windows [-6,+4) s (rounded-up onset sample) holding an annotated start on either tag: 5699/21364 = 26.7%
+
+numerical safety: smallest relative distance |x-0.8C|/C over 1132 unshifted comparisons 5.69e-03, over all 113436 comparisons incl. synchronized shifts 1.78e-06

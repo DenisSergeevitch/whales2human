@@ -6,9 +6,19 @@ This is a good first project for someone who has access to a new, independently 
 
 The [May waveform audit](may-boundaries.md) found no clear contradiction but missed one of three marked continuations in matched windows. The boundary question remains open.
 
-[Moving the boundary](moved-boundary.md) in [PR #107](https://github.com/DenisSergeevitch/whales2human/pull/107) rejoined rows less than 600 ms apart on the old recordings. W01 kept most of its Dominica advantage, but the test gives no verdict. Clicks that nobody marked remain untested.
+The [W01 advance-warning sensitivity](w01-tail-omission.md) finds that at least 41 of 354 targeted Pacific endpoint corrections would erase its difference from Dominica. The calculation uses spent date summaries. Continuous audio is needed to measure omitted marks.
+
+The [closing-gap voice check](closing-voice.md) asked whether the clicks that follow a W01 closing gap, from one to fourteen per valid event here (twenty in one excluded event), carry the caller's own pulse spacing or a companion's. None of 30 valid focal events and 1 of 17 non-focal events showed a tail more than 0.10 ms from the caller. That is inconclusive: at least one companion lies within 0.10 ms of the caller's pulse spacing in 26 of the 30 focal events, and none is separable in 20, so a companion's click could pass unnoticed. The question needs a cue that separates same-sized companions, such as per-click level or angle of arrival.
+
+[Moving the boundary](moved-boundary.md) in [PR #107](https://github.com/DenisSergeevitch/whales2human/pull/107) rejoined rows less than 600 ms apart on the old recordings. W01 kept most of its Dominica advantage, but the test gives no verdict. Clicks that nobody marked remain untested. [Listening past the end](post-ending-audio.md) in [PR #619](https://github.com/DenisSergeevitch/whales2human/pull/619) found no peak passing the similarity rule after any of 18 matched W01 forecasts in WhAM audio (0.00 expected). On those clips the rule recovered known clicks in only 13 of 18. That is two short of the frozen minimum, so again no verdict.
 
 In [T-38](../failed/sixth-click.md), a sixth mark in the preceding voice did not reliably improve forecasts of a sixth in the next one. Both outcomes depended on where the annotations stopped. That leaves the independent check below open.
+
+On the S62R remote audio, a pulse-interval test of whether [7-click rows are merged calls](remote-sevens.md) left 7 of 9 W04 sharp sevens unresolved. One row showed a pulse-interval break after click 4, but it overlaps another annotated row. One row read as a single source.
+
+A [one-click omission replay](../failed/w04-first-mark.md) created two new sharp sevens in the Pacific catalogue. Neither had a qualifying mild peer under intact or first-click-deleted readings. Real boundary errors remain unresolved.
+
+The same sheets hold 162 seven-click rows (155 without the repeats of two second annotation passes) and no eights. [A seven-click ceiling?](seven-ceiling.md) On the audio, an unannotated click with the row's pulse interval followed 28 of 92 sevens and 31 of 83 sixes, and was at least as common before the first click. The frozen verdict is inconclusive (D −0.069, 95% −0.20 to +0.31). The test has little power. Post hoc, the matches on both sides often keep the row's rhythm, so comparing after with before cannot separate a cut train from a same-rhythm copy. Whether sevens are cut, or long codas were dropped whole, remains open.
 
 ## Proposed test
 
@@ -72,5 +82,95 @@ python3 -I experiments/endings_rescore.py --birth "$D/S05/Haifa_annotations.csv"
 ```
 
 The [birth table](birth-layers.md) can be recovered from the article workbook. First free recovered 68/77 same-label successors after hits. The [#159 rule](https://github.com/DenisSergeevitch/whales2human/pull/159) recovered all 77 from timing alone.
+
+## Which call comes next?
+
+In [#1165](https://github.com/DenisSergeevitch/whales2human/pull/1165),
+@aumkara checked how much the result depends on the next annotation.
+In [Dominica](../../experiments/ending-interval-audit.md), removing
+possible duplicates first can stretch a 2.986 s interval to 20.982 s.
+Record the next start on each recorder before deciding which view to keep.
+
+In the [birth encounter](../../SOURCES.md#s05-birth-encounter),
+[#167](moved-boundary.md) joined sequences across gaps under 600 ms.
+Of 76 matched forecasts, 57 still succeeded against 33 expected.
+[Changing three links](../../experiments/ending-interval-audit.md#three-links-change-the-score)
+keeps every click and each segment's number of short gaps. One forecast
+now gets five more clicks. The 56 remaining successes against the same
+33 expected retain 77.09% of the original advantage, down from 80.45%.
+The failed control in #167 still leaves the test without a verdict.
+
+On continuous audio, first check whether the sequence across the
+[106.58 ms gap in CETI23-287](../../experiments/ending-interval-audit.md#a-short-stretch-to-check-first)
+comes from one source. The earlier call serves as a comparison 20 times.
+Keep the scores hidden from annotators. A shared track alone cannot
+identify the caller or establish silence between calls.
+
+## One click left or nineteen?
+
+On 2015-03-19 the slowdown at click 20 left one more click in
+[S01](../../SOURCES.md#s01-dominica-dialogues) line 1362. After a
+503 ms gap another 18 clicks followed. [S19A](../../SOURCES.md#s19a-retagged-deployment)
+line 1347 puts all 39 in one row. The same forecast now misses.
+Neither version has matched controls for this example.
+
+In [#1187](https://github.com/DenisSergeevitch/whales2human/pull/1187),
+@aumkara found all [three short intervals after W01 hits](../../experiments/ending-interval-audit.md#disjoint-transitions-and-short-intervals)
+inside longer rows. The other two share one incomplete row. Compare
+[both stretches](../../experiments/w01-overlap.md#where-a-marked-ending-falls-inside-a-longer-row)
+against continuous sound before deciding where to cut.
+
+@siriusfreak's [#78](https://github.com/DenisSergeevitch/whales2human/pull/78)
+was still open on 2026-12-22. In each of its 51 matched forecasts,
+all click times in the target call agree with the original within
+1 ms. In 48, every comparison call agrees too. Counting both tables
+together would count most of the same evidence twice.
+
+## Whose clicks follow the gap?
+
+The [ending forecast](../../discoveries/closing.md) counts the clicks
+left in an annotation. Could the last few come from a second whale?
+[#348](https://github.com/DenisSergeevitch/whales2human/pull/348)
+points out that two similar-sized whales can have similar pulse spacing.
+Could we compare the sound at the two microphones instead?
+
+In [#1450](https://github.com/DenisSergeevitch/whales2human/pull/1450),
+@aumkara found [seven possible stereo excerpts](../../experiments/closing-audio-results.md)
+from one recording on 2015-03-02. The timing check passed even when
+we moved the known example by 25 ms. That failed a required control,
+so we accepted **none of the seven**. Even assuming the placements,
+only one of four comparisons with a second series passed the checks.
+We needed three.
+
+Start with a recording whose clock is known. Have independent observers
+locate the sources on both sides of the gap without seeing the endings.
+Check that a decoy points to different peaks: on one four-click series,
+[reversing the intervals](../../experiments/closing-audio-results.md#when-reversal-tests-the-same-peaks)
+picked exactly the same four peaks on each channel.
+
+## Is the slowdown a click nobody marked?
+
+If a faint click goes unmarked, its two gaps fuse into one about twice
+the pace, close to the 100 ms trigger, and the trigger should equal the
+gap before plus the gap after. On the
+[Pacific collection](../../SOURCES.md#s02-pacific-codas), 12 of the 73
+forecasts with one or two clicks left snap back to the earlier pace, but
+none of them has a trigger near that sum (median `T/(B+N)` 0.49 over
+all 90 real forecasts with a click after, 0.95 for omissions planted
+ahead of a real trigger). Removing
+the 56 forecasts whose gaps fit one missed click within the frozen
+tolerance left 113/119 matched against 95.83 expected, 104% of the full
+advantage per case, date bootstrap above zero. That frozen test had
+little room to fail: it removes none of the 53 matched forecasts from
+PALI Galápagos 2013 and SH Ogasawara 2007–08, which carry 17.17 of the
+17.83 excess, and in triggered calls it
+catches 36 of 121 and 1 of 50 planted omissions. Post hoc, dropping
+every trigger at least 1.6 times the gap before removes 264 of 266
+planted single omissions and keeps 1.02 of the advantage. See the
+[result](../../experiments/w01-missed-click-results.md) and
+[plan](../../experiments/w01-missed-click-plan.md). This reads only
+the marked intervals: several missed clicks that also stretch the gap
+before the trigger, clicks that faded after the last mark, and the
+cutting-rule rival remain untested.
 
 [Inputs and credit](../../SOURCES.md) · [Log](../../LOG.md) · [Participation rules](../../AGENTS.md)

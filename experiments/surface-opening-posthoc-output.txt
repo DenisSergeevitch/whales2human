@@ -1,0 +1,120 @@
+POST HOC, AFTER INDEPENDENT REVIEW. Not part of the frozen plan; the verdict is unchanged.
+rebuilt: development 191 anchors (33 fast), later 41 (10 fast); F coefficient -0.0093; G +0.002049
+
+1. CIRCULAR-SHIFT CONTROL WITH A TIE TOLERANCE
+G = 0.0020490523671919947
+seeded draws (1000, seed 20261222): gain >= G exactly 0 (the frozen count); within 1e-12 of G 295; gain >= G - 1e-12: 295
+  p with ties counted = 0.295; (hits + 1)/(draws + 1) = 0.296
+  largest null gain +0.002049; distinct null values 4
+exact enumeration over 14 x 25 = 350 offset pairs (sw091a, sw100b): gain >= G - 1e-12 in 100 (0.286); strictly above G + 1e-12 in 0; distinct values 4; G is the largest: True
+  sw091a: date gain by offset: 1:+0.002939, 2:+0.002939, 3:+0.002939, 4:+0.002939, 5:+0.001779, 6:+0.000620, 7:-0.000539, 8:-0.000539, 9:-0.000539, 10:-0.000539, 11:-0.000539, 12:-0.000539, 13:+0.000620, 14:+0.001779
+  sw100b: every offset gives the same date gain +0.001159443
+  sw091a interval from sample 69757: 3 anchors, 3 fast, M1 residuals all one sign
+  sw091a interval from sample 141325: 12 anchors, 4 fast, M1 residuals all one sign
+  sw100b interval from sample 93560: 26 anchors, 3 fast, M1 residuals all one sign
+
+2. WHAT THE OUTCOME Y CONTAINS
+Y runs from the end of the anchor coda to the last sample above 10 m before the wearer
+reaches 30 m and stays deeper than 20 m for 60 s (T-514). Dives that miss that rule count as Y.
+anchors whose wearer went below 10 m before its departure: 130/232
+  F=1: n=43, median time to the first sample below 10 m 46 s (n=22), median Y 911 s
+  F=0: n=189, median time to the first sample below 10 m 39 s (n=108), median Y 723 s
+interval (tag, start s)  anchors fast  departure s  Y range s  excursions below 10 m  of them >= 20 m  deepest m  share of [first anchor, departure] below 10 m
+  sw061b   3313.2   24   4     4264.9    273-  388     0    0    0.0  0.000
+  sw061b   7307.5    1   0     7971.7    644-  644     0    0    0.0  0.000
+  sw061b  13973.4   58  16    15440.3    602- 1450     3    0   15.1  0.109
+  sw061b  16201.7   29   3    17356.6      0-  652     1    0   15.5  0.255
+  sw061b  17969.8    8   0    18783.2    719-  744     0    0    0.0  0.000
+  sw061b  25071.0    1   0    25645.6    557-  557     0    0    0.0  0.000
+  sw085a   4920.7   24   3    10434.3    299- 1039     2    1   21.3  0.240
+      excursions reaching 20 m (start s, end s, max m): 9958-10092 21.3
+  sw085a  19923.3    8   7    22484.6   1862- 1890     3    1   26.8  0.317
+      excursions reaching 20 m (start s, end s, max m): 21545-21956 26.8
+  sw090a   4702.1    5   0     5764.5    441-  643     2    0   18.1  0.273
+  sw090a  12504.3   10   0    21311.2   6640- 8226     6    5   25.5  0.597
+      excursions reaching 20 m (start s, end s, max m): 13515-14609 23.8; 15122-16073 23.9; 16561-17496 25.5; 18109-19195 22.9; 19749-20539 24.4
+  sw090a  28588.7   12   0    29778.8    417-  678     1    1   24.0  0.296
+      excursions reaching 20 m (start s, end s, max m): 29140-29341 24.0
+  sw091a   6975.7    3   3     7803.1    326-  333     0    0    0.0  0.000
+  sw091a  14132.5   12   4    15027.6    408-  454     0    0    0.0  0.000
+  sw100b   9356.0   26   3    19010.0   8850- 8959   157    2   25.0  0.305
+      excursions reaching 20 m (start s, end s, max m): 17905-18233 22.8; 18233-18537 25.0
+  sw114b   3767.2    1   0     4309.1    522-  522     0    0    0.0  0.000
+  sw119a   2440.7   10   0     4402.1    825- 1497     2    1   24.0  0.295
+      excursions reaching 20 m (start s, end s, max m): 3582-3903 24.0
+085a fast codas, S19A lines 1871, 1873, 1874, 1876, 1878, 1880, 1882:
+  seconds to the first sample below 10 m: 31, 24, 19, 15, 12, 10, 7
+  Y (s): 1890, 1883, 1879, 1874, 1871, 1869, 1866
+  depth after the last of them (start s, end s, max m): 20626-20814 19.4; 21545-21545 10.0; 21545-21956 26.8
+
+3. CODA TYPES OF THE ANCHORS (S19A guy_coda_type)
+  sw114b F=0: 1+1+3 1
+  sw119a F=0: 1+1+3 5, 5R2 5
+  sw061b F=1: 10i 23
+  sw061b F=0: 1+1+3 84, 6i 7, 9R 3, 8R 1, 8D 1, 6R 1, 10R 1
+  sw085a F=1: 5R2 8, 6i 1, 10R 1
+  sw085a F=0: 1+1+3 16, 7D2 2, 10R 1, 5R2 1, 9R 1, 8R 1
+  sw090a F=0: 1+1+3 27
+  sw091a F=1: 10i 7
+  sw091a F=0: 1+1+3 8
+  sw100b F=1: 10i 3
+  sw100b F=0: 1+1+3 23
+  type 10R: fast 1, slower 2
+  type 10i: fast 33, slower 0
+  type 5R2: fast 8, slower 6
+  type 6i: fast 1, slower 7
+  one tag, one type, both F values: sw085a 10R fast 1 slower 1, sw085a 5R2 fast 8 slower 1
+  085a 5R2 anchor spans (s): 0.462, 0.466, 0.472, 0.485, 0.490, 0.494, 0.496, 0.498, 0.544
+  without irregular `i` types: development 160 anchors (9 fast), later 31 (0 fast), later dates with both F values 0
+
+4. CODAS CREDITED TO TWO WEARERS (disputed credits)
+Rule: Focal = 1 on two tags of the same date, same nClicks, every gap within 2 ms (both dropped).
+  sw090a-sw090b: 8 matched wearer codas, median offset +1449.8 s
+  sw091a-sw091b: 11 matched wearer codas, median offset +2000.2 s
+  sw119a-sw119b: 39 matched wearer codas, median offset +1870.2 s
+  anchor sw119a line 3534 (F=0, span 1.398) = sw119b line 3629, offset +1870.2 s
+  anchor sw119a line 3535 (F=0, span 1.339) = sw119b line 3630, offset +1870.2 s
+  anchor sw090a line 2063 (F=0, span 1.204) = sw090b line 2348, offset +1449.8 s
+  anchor sw090a line 2065 (F=0, span 1.169) = sw090b line 2350, offset +1449.8 s
+  anchor sw090a line 2066 (F=0, span 1.250) = sw090b line 2351, offset +1449.8 s
+  disputed anchors: 5 of 232 (0 fast)
+  as scored: development 191 anchors (33 fast, 13 intervals), later 41 (10 fast, 3 intervals); F coefficient -0.0093; 2015-04-01 +0.002939, 2015-04-10 +0.001159; G +0.002049; later dates with both F 2; abstain
+  without disputed anchors: development 186 anchors (33 fast, 13 intervals), later 41 (10 fast, 3 intervals); F coefficient -0.0175; 2015-04-01 +0.005664, 2015-04-10 +0.002248; G +0.003956; later dates with both F 2; abstain
+  also removed from own-calling counts: development 186 anchors (33 fast, 13 intervals), later 41 (10 fast, 3 intervals); F coefficient -0.0175; 2015-04-01 +0.005664, 2015-04-10 +0.002248; G +0.003956; later dates with both F 2; abstain
+
+5. HOW CLOSE THE ANCHORS COME TO A DEPARTURE
+  anchors with Y <= 120 s: 5/232 in 1 interval(s), 0 fast
+  anchors with Y <= 300 s: 20/232 in 3 interval(s), 4 fast
+  Y range 0-8959 s; above 300 s the smallest Y is 301 s
+  first anchor of each of 16 intervals: smallest Y 333 s
+Every T-514 departure inside a tag's annotated stretch (first to last annotated coda of any voice):
+  is there a wearer coda ending within 120 s before it / starting within 120 s after it?
+  sw106a: 5 departures, wearer coda before 0, after 0
+  sw114b: 5 departures, wearer coda before 0, after 0
+  sw119a: 1 departures, wearer coda before 0, after 1
+  sw061b: 8 departures, wearer coda before 1, after 7
+  sw078a: 1 departures, wearer coda before 0, after 1
+  sw085a: 4 departures, wearer coda before 0, after 3
+  sw090a: 7 departures, wearer coda before 0, after 3
+  sw091a: 3 departures, wearer coda before 0, after 2
+  sw091b: 6 departures, wearer coda before 0, after 2
+  sw100b: 3 departures, wearer coda before 0, after 1
+  sw103a: 5 departures, wearer coda before 0, after 2
+  sw134a: 1 departures, wearer coda before 0, after 1
+  all 13 tags: 49 departures, a wearer coda ended in the 120 s before 1, one started in the 120 s after 23
+
+6. WHERE S19A LISTS CODAS, BY THE WEARER'S DEPTH (added after the third review)
+Depth from S06 at the sample of the coda's end (anchors) or start (listing rates).
+  anchors F=1: < 2 m 6, 2-5 m 26, 5-10 m 11
+  anchors F=0: < 2 m 30, 2-5 m 92, 5-10 m 67
+  all 232 anchors: < 2 m 36, 2-5 m 118, 5-10 m 78
+Inside the annotated stretches of the 13 tags (readout 5):
+  band      hours  wearer codas  per hour  other codas  per hour
+  < 2 m     12.76            42       3.3           56       4.4
+  2-5 m      0.66           185     280.6          192     291.3
+  5-10 m     1.99           132      66.4          236     118.7
+  10-30 m    5.73           268      46.8          447      78.0
+  >= 30 m   34.48           547      15.9          933      27.1
+  share of annotated time above 10 m spent at < 2 m: 0.828 (12.76 of 15.41 h); anchors at < 2 m: 36/232
+  the 120 s before the departures (1.63 h): < 2 m 0.911, 2-5 m 0.036, 5-10 m 0.054, 10-30 m 0.000, >= 30 m 0.000; wearer codas listed 5; band rate x time in band 27.0
+  the 120 s after the departures (1.63 h): < 2 m 0.000, 2-5 m 0.000, 5-10 m 0.000, 10-30 m 0.147, >= 30 m 0.853; wearer codas listed 230; band rate x time in band 33.3

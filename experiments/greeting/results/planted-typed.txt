@@ -1,0 +1,5 @@
+days left out for order 8
+Pacific, days 194, first three calls replaced by the random type: 0% found 0.02, 10% found 0.03, 25% found 0.06, 50% found 0.30
+Pacific, days 194, first three calls replaced by the commonest type: 0% found 0.01, 10% found 0.52, 25% found 1.00, 50% found 1.00
+Mediterranean, days 65, first three calls replaced by the random type: 0% found 0.00, 10% found 0.04, 25% found 0.00, 50% found 0.02
+Mediterranean, days 65, first three calls replaced by the commonest type: 0% found 0.01, 10% found 0.13, 25% found 0.67, 50% found 1.00

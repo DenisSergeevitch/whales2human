@@ -1,0 +1,21 @@
+Pacific, even rhythms              D +0.0271 (-0.0046 to +0.0588)  p 0.0953  dates 63  below 0 14  groups 181  calls 6391  click scatter -3.3 ms
+Pacific, even rhythms, ranks       D +0.0096 (-0.0259 to +0.0450)  p 0.5955  dates 63  below 0 27  groups 181  calls 6391
+    gaps of five-click calls: 1-2 0.79  2-3 0.82  3-4 0.79  1-3 0.78  2-4 0.76  1-4 0.72
+Pacific, uneven rhythms            D +0.0893 (+0.0465 to +0.1322)  p 0.0001  dates 79  below 0 25  groups 200  calls 3718  click scatter -5.3 ms
+    gaps of five-click calls: 1-2 0.47  2-3 0.43  3-4 0.21  1-3 0.42  2-4 0.29  1-4 0.21
+Mediterranean, even rhythms: 1 groups on 1 dates, too few
+Mediterranean, uneven rhythms      D +0.1869 (+0.0912 to +0.2826)  p 0.0019  dates 12  below 0 1  groups 19  calls 258  click scatter -9.2 ms
+    gaps of five-click calls: 1-2 0.70  2-3 0.67  3-4 0.55  1-3 0.49  2-4 0.40  1-4 0.27
+Dominica, even rhythms             D +0.0813 (-0.0294 to +0.1920)  p 0.1412  dates 24  below 0 6  groups 30  calls 1288  click scatter -3.5 ms
+Dominica, even rhythms, ranks      D +0.0691 (-0.0226 to +0.1608)  p 0.1323  dates 24  below 0 8  groups 30  calls 1288
+    gaps of five-click calls: 1-2 0.49  2-3 0.67  3-4 0.61  1-3 0.51  2-4 0.49  1-4 0.48
+Dominica, uneven rhythms           D +0.0603 (+0.0169 to +0.1037)  p 0.0060  dates 70  below 0 22  groups 102  calls 4691  click scatter -10.6 ms
+    gaps of five-click calls: 1-2 0.67  2-3 0.41  3-4 0.48  1-3 0.37  2-4 0.51  1-4 0.54
+S01 known callers, whales mixed    D +0.0853 (+0.0263 to +0.1442)  p 0.0056  dates 38  below 0 8  groups 58  calls 1980  click scatter -8.6 ms
+S01 known callers, one whale at a time D +0.0933 (+0.0307 to +0.1559)  p 0.0027  dates 35  below 0 9  groups 79  calls 1916  click scatter -7.7 ms
+S01 known callers, one whale, even D +0.1745 (+0.0009 to +0.3482)  p 0.0566  dates 8  below 0 2  groups 9  calls 158  click scatter -3.1 ms
+S01 known callers, one whale, uneven D +0.0793 (+0.0158 to +0.1428)  p 0.0154  dates 35  below 0 10  groups 70  calls 1758  click scatter -7.3 ms
+S19A tag wearers, whales mixed     D +0.0935 (+0.0039 to +0.1832)  p 0.0313  dates 16  below 0 2  groups 26  calls 1090  click scatter -9.7 ms
+S19A tag wearers, one whale at a time D +0.0992 (+0.0102 to +0.1882)  p 0.0200  dates 16  below 0 2  groups 31  calls 1081  click scatter -9.5 ms
+S19A tag wearers, one whale, even  D +0.2396 (-0.0535 to +0.5326)  p 0.1902  dates 5  below 0 1  groups 5  calls 124  click scatter -3.1 ms
+S19A tag wearers, one whale, uneven D +0.0700 (-0.0284 to +0.1683)  p 0.1459  dates 15  below 0 3  groups 26  calls 957  click scatter -9.0 ms

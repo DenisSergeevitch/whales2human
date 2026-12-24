@@ -1,0 +1,26 @@
+Calls of the second wearer 190
+  same number of clicks: covered 28/30, free 138/143, just after 17/17
+     covered    against free: -4 points (-13 to +5), one-sided p 0.3462, dates 3
+     just after against free: +3 points (+0 to +8), one-sided p 1.0000, dates 3
+  any call not credited to the first wearer: covered 30/30, free 143/143, just after 17/17
+     covered    against free: +0 points (+0 to +0), one-sided p 1.0000, dates 3
+     just after against free: +0 points (+0 to +0), one-sided p 1.0000, dates 3
+Other calls listed on the second tag, no verdict 373
+  same number of clicks: covered 69/100, free 250/268, just after 5/5
+     covered    against free: -22 points (-31 to -13), one-sided p 0.0001, dates 3
+     just after against free: +4 points (+2 to +7), one-sided p 1.0000, dates 2
+  any call not credited to the first wearer: covered 77/100, free 263/268, just after 5/5
+     covered    against free: -20 points (-29 to -12), one-sided p 0.0001, dates 3
+     just after against free: +0 points (+0 to +1), one-sided p 1.0000, dates 2
+                  sum  count
+day   kind                  
+sw078 free          3      3
+sw090 covered       6      6
+      free         80     84
+      just after    1      1
+sw091 covered      16     18
+      free         27     28
+      just after   12     12
+sw119 covered       6      6
+      free         28     28
+      just after    4      4

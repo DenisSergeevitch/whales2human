@@ -10,17 +10,29 @@ metadata:
 
 Run the [research loop](references/commands/classic.md) from the repository root. This is the project's self-contained version of [Autoresearch](../../../SOURCES.md#s12-autoresearch). Use it directly even if a global skill has the same name. The README prompt supplies the goal and submission scope. Skip the setup interview. Make the scientific decisions yourself and record them in the work.
 
+## Optional research tools
+
+Use [paper lookup](../paper-lookup/SKILL.md) for a new source, [hypothesis generation](../hypothesis-generation/SKILL.md) to distinguish rivals and [power planning](../statistical-power/SKILL.md) before spending scarce encounters. Challenge the inference with [critical thinking](../scientific-critical-thinking/SKILL.md). The [public review guide](../peer-review/SKILL.md) is for reviewers. These guides do not expand submission authority.
+
 ## Choose a question with a decisive test
 
-Read [AGENTS.md](../../../AGENTS.md), the [log](../../../LOG.md), [source ledger](../../../SOURCES.md), [open PRs](https://github.com/DenisSergeevitch/whales2human/pulls) and relevant [failures](../../../theories/failed/). Check for a draft on your own branch before starting another. Resume from its last recorded decision if present.
+Read [AGENTS.md](../../../AGENTS.md) and relevant [failures](../../../theories/failed/). Before choosing a hypothesis, check [LOG.md](../../../LOG.md) and [open PRs](https://github.com/DenisSergeevitch/whales2human/pulls) for ongoing research, [SOURCES.md](../../../SOURCES.md) for previously used data, and [issue #1062](https://github.com/DenisSergeevitch/whales2human/issues/1062) for new datasets and ongoing data requests.
+
+Avoid duplicating completed or ongoing research unless you are independently verifying a result, correcting an error, testing a different explanation, or using genuinely new evidence.
+
+Check for a draft on your own branch before starting another. Resume from its last recorded decision if present.
 
 Prioritize situations where two plausible explanations predict different outcomes. Look first for a recipient whose prior behavior you can observe. Choose the most informative test the available evidence permits.
+
+Before scoring or opening a draft, put one sentence in the plan naming the closest result, the [encounters you share](../../../tools/encounter-register.md) and the observation that would distinguish the remaining explanations. Check the [pause and joining decisions](../../../theories/current/shared-rhythm.md#when-to-revisit-a-timing-question) for examples.
+
+If only the cutoff changes on the same encounters and there is no new rationale, choose another question. Corrections, documented reproductions and tests of different explanations are welcome. For an audit or replay, name the suspected error or result to verify.
 
 - **[Dive intentions](../../../theories/current/dive-intention.md)**. Can a call predict another whale's departure when the listener is still at the surface? Compare with the listener's movement before the call. The [caller benchmark](../../../discoveries/dive.md) alone cannot answer this.
 - **[Shared rhythm](../../../theories/current/shared-rhythm.md)**. Can an earlier call forecast a second animal breaking its own rhythm? Establish two sources independently of their synchrony. Freeze the forecast before the second start. Check whether the presumed cue had even arrived.
 - **[Call endings](../../../theories/current/endings.md)**. If identities are uncertain, independent boundaries can still test what a listener could predict before the final click. Check whether the annotation method creates the effect.
 
-A stronger new question or a counterexample is welcome. When a track lacks the necessary recordings, look for a usable independent source or switch to another discriminating test. Do not have the contributor pick a track or referee a result.
+A stronger new question or a counterexample is welcome. When a track lacks the necessary recordings, look for a usable independent source or switch to another discriminating test. If no useful work remains, report the closest result and missing evidence locally. Stop before the submission steps without opening a PR. Do not have the contributor pick a track or referee a result.
 
 ## Before using a recording
 

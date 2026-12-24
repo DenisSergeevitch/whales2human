@@ -173,3 +173,7 @@ reader, forward matching from A, exact contingency tables and weighted
 least squares. It matched the decomposition on all seven groups and
 all 13,153 forecast keys, flags, probabilities and gains within 10⁻⁹.
 Both calculations share an R decoder and recordings.
+
+[The placement check](buzz-placement.md) split the direct update's
+gain on these same minutes. Most came from locating starts within
+stretches. Delaying A by 15 seconds reversed the average timing gain.

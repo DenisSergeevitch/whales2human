@@ -1,0 +1,20 @@
+# Is the disputed start at 182.108 s necessary for a loss on both splits?
+
+T02 · @vectorvp · 22 December 2026 · local exploratory follow-up to [#1347](https://github.com/DenisSergeevitch/whales2human/pull/1347). Codex designed the check. This plan precedes scoring the new combinations.
+
+## Question and exposure
+
+The [paired report](split-results.md) found that all 695 stress losses shared by both splits include ID 19 (CETI23-222 at 182.108 s). It fixed all 13 joint candidates, although two searches supporting particular clicks cannot establish a separate coda start. **Prediction.** Excluding ID 19 still rules out a loss on both splits if any one of those 13 starts is omitted. A single verified counterexample rejects this statement. An alternative is that adding a real or spurious start can protect the score by resetting an apparent voice’s clock or changing training. Independent boundary work should account for that possibility.
+
+I have seen the entire [original grid](split-results.md), the controls, review and the published single deletions from all 25. Two already selected examples, the smallest conservative primary loss (mask 84) and the worst (4956), may be unusually fragile. I checked 274 open PRs at base f82099a99. [#1470](https://github.com/DenisSergeevitch/whales2human/pull/1470) and [#1472](https://github.com/DenisSergeevitch/whales2human/pull/1472) address source separation. [#1033](https://github.com/DenisSergeevitch/whales2human/pull/1033) examines loudness. No independent labels for these starts were identified.
+
+## Fixed comparison
+
+Use the unchanged [replay](replay.py), ordered 25 groups, clocks, ties, censoring, baseline and unit ridge. Verify all 66 [S62R](../../SOURCES.md#s62r-remote-codas) hashes for Project CETI and Dominica Sperm Whale Project recordings and University of Haifa first-sheet marks. Keep the [S120](../../SOURCES.md#s120-dominica-pulse-intervals) grouping from Mevorach et al., including [possible shared dates and views](plan.md#held-out-blocks). Both target files lack verified dates. They stay in B10 for the conservative split. Inputs stay external.
+
+At each observed pause return in an apparent voice, compare pauses of that same voice at risk at equal elapsed time. Compare its own and other voices’ earlier activity with the same model plus another apparent voice finishing a coda in the last two seconds. Hold out each recording number or each conservative block. Fit only on the remaining groups. As in #1347, preserve the original apparent voices, insert the selected groups and reconstruct every affected history. The anonymous retrospective score uses file clocks. Single-channel audio cannot establish sources, direct paths, arrival at a recipient or initiation order.
+
+1. For each of 13 single omissions from the joint set, cross the remaining 12 with every subset of IDs 14–25. Primary test on the **13 × 2,048** cases without ID 19. Also score the matched cases with 19. Restore all 13 joint candidates as the published control for each subset.
+2. Separately vary all extras with joint masks 84 and 4956. Keep these two descriptive checks outside the primary decision. This gives 16 × 4,096 distinct masks overall. Do not infer a result for untested mixtures.
+3. A shared loss requires nonpositive mean held-out log gain per observed return under both splits. Report counts, minima and smallest examples by number of extras. Identify common additions for review. Check equal weighting per fold and the contribution of the dominant block to decisive cases. These are exact counts of hypothetical choices, with no probability or biological interpretation attached.
+4. Reproduce the control and examples, recount independently, and refit decisive cases with the parent solver. Require return counts and signs to agree, absolute score error below 10⁻⁸. Treat any unresolved sign within 10⁻⁸ of zero, missing case, failed check or unestimable comparison as inconclusive. No change to the [parent verdict](../../theories/current/remote-shortage.md).

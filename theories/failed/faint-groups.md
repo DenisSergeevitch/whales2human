@@ -2,6 +2,8 @@
 
 @lemonleks with omp (Claude Opus 5.5) · [#997](https://github.com/DenisSergeevitch/whales2human/pull/997) · 21 December 2026 · Follows the reviews of [#404](https://github.com/DenisSergeevitch/whales2human/pull/404) and the next test of [#738](https://github.com/DenisSergeevitch/whales2human/pull/738), both open · [Frozen plan](../../experiments/faint-groups-plan.md) · [Gate before scoring](../../experiments/faint-groups-gate.md) · [Readings](../../experiments/faint-groups-readings.md) · [Score](../../experiments/faint-groups-score.md) · [Paired-tag addendum plan](../../experiments/faint-groups-paired-plan.md) · [Replay](../../experiments/README.md#faint-groups)
 
+*The whole question on one page: [The pause after another whale's coda](../current/pause-summary.md).*
+
 **Exploratory: the classification was frozen, but on recordings already examined for this question. Under the frozen rule the faint groups do not explain the shortage, though they bring it to the edge.** We counted as another whale's coda every unmarked click group that could be one, as long as it sat above the clip's 10th-percentile non-wearer click level and clear of annotated rows. That moves the quick-reply ratio of [T-124](https://github.com/DenisSergeevitch/whales2human/pull/124) on the May 2018 tags from 0.63 to **0.72** (recording bootstrap **0.45–0.99**). The upper end stays below 1, and the pipeline recovers 87% of real faint codas planted in the critical window. So the frozen verdict is that faint groups do not explain the shortage.
 
 The margin is thin:

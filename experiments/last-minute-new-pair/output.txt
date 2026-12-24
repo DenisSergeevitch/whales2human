@@ -1,0 +1,33 @@
+$ new_pair.py - retag.csv --clock
+9 codas on both tags, 133a minus 133b 109.28 s, spread 0.066 s
+
+$ new_pair.py S06 retag.csv --old
+left together: 10; a coda in the last 2 min 0, in the 2 min after the first departure 9
+left apart: 9; a coda in the last 2 min 0, in the 2 min after the first departure 0
+stays outside the hours with listed codas: 6
+
+$ new_pair.py S06 retag.csv
+left together: 0; a coda in the last 2 min 0, in the 2 min after the first departure 0
+left apart: 4; a coda in the last 2 min 0, in the 2 min after the first departure 1
+stays outside the hours with listed codas: 0
+  -> too few joint departures
+
+$ checks.py S06 retag.csv
+dives below 200 m that follow a stay: 133a 7, 133b 5
+stays with both up: 4; minutes between the two departures: least 6.2, median 19.7, most 58.0
+133a: 1 of 7 departures within 1 min of one by 133b, 1 within 5 min
+  together = within 2 min: 0 of 4 stays
+  together = within 5 min: 0 of 4 stays
+  together = within 10 min: 1 of 4 stays
+  surface = above 5 m: 4 stays, 0 together
+  surface = above 25 m: 4 stays, 0 together
+  133a alone, own codas list: 7 departures, a coda in the 2 min before 0, after 1
+    depth when a coda is listed: above 10 m 4%, median 124 m
+  133b alone, own codas list: 5 departures, a coda in the 2 min before 0, after 1
+    depth when a coda is listed: above 10 m 20%, median 58 m
+the departures within 1 min of each other that the rule leaves out:
+  both up for 1 s (the plan asks for 60); a coda in the 2 min before False, after False
+single departures within the hours with listed codas: 10; a coda in the 2 min after 2, at random times 0.6
+
+$ recount.py S06 retag.csv
+dives {'a': 7, 'b': 5} | stays, coda in the 2 min before, after: {'apart': [4, 0, 1]}

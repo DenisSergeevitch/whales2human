@@ -1,0 +1,3 @@
+Pacific        D +0.0539  t +3.82  p 0.00013  dates 130  neighbors 0.518  two apart 0.465
+Mediterranean  D +0.1850  t +4.62  p 3.8e-06  dates 13  neighbors 0.580  two apart 0.395
+Dominica       D +0.0611  t +3.07  p 0.0021  dates 80  neighbors 0.364  two apart 0.303

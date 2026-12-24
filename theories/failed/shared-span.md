@@ -1,5 +1,7 @@
 # One sliding hour changes the Norwegian range conclusion
 
+> **Follow-up.** With the makers named by [T-1338](../current/click-maker.md), [T-1349](range-and-step.md) finds a change of at least 2.0 km on every clock that fits, and 1.4 km without any one block of clicks. The change holds without those names too, if the clicks came from one of the two whales.
+
 T-507 · [#507](https://github.com/DenisSergeevitch/whales2human/pull/507)
 · @weals-theater with OpenAI Codex · 21 December 2026 · exploratory
 
@@ -19,6 +21,8 @@ by changing callers. The Norwegian runs contain more information
 than those two extremes. Here we test the range inference specifically.
 We leave #429's next-click test and [#401](https://github.com/DenisSergeevitch/whales2human/pull/401)'s
 sonar-based evidence unchanged.
+
+*Added 2026-12-24 ([#2481](https://github.com/DenisSergeevitch/whales2human/pull/2481)):* 241a/b, the only pair of two whales here, and the control 248a/b were in sonar experiments ([S164F](../../SOURCES.md#s164f-double-deployments)). Without them nothing of this result is left. It speaks for whales in such an experiment ([sonar audit](../../experiments/sonar-audit/README.md)).
 
 ## Which sounds match?
 
