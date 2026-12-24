@@ -42283,6 +42283,10 @@ Expect for whales **−0.0003, +0.0220, −0.0040 and −0.1403**, for sample 0 
 
 All samples: `people` and `strangers` with `--draws 100`, then `people` with `--repeats 2 --draws 40` and `--repeats 4 --draws 20` for `--tests size,act`, with `--no-near --draws 20` for `--tests when`, and with `--pause 1.0`, 20 draws for `when` and 40 for `size,act`. After the score: `human_control_after.py penalty` with `0 50`, `labels` and `strangers` with `0 20`, `credits` with `0 100`, `copy-people`, `copy-whales` and `copy-all-whales` (with the double credits) with `0 20`. `planted` with `--draws 40` as above, and with `--plant when --tests when --draws 10`. One "when" sample takes 20 to 60 s, so split the draws with `--first` over several processes.
 
+## T02 AMI addressee pace control
+
+[Results and replay](ami-addressed-opening/README.md) · [Frozen plan](ami-addressed-opening/plan.md). Python 3.11+ and the verified [S1533A](../SOURCES.md#s1533a-ami-meetings) ZIP. Expected 294 issues and 12 complete addressee–bystander pairs.
+
 ## T-472 Search clicks and vertical travel
 
 [Result](../theories/failed/search-braking.md) · [Plan and decisions](search-braking-plan.md) ·
