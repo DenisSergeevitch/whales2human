@@ -12,6 +12,7 @@ from scipy.signal import butter, sosfilt
 FS, N, HALF = 128000, 23016960, 3200
 CENTERS = (0, -32000, 32000)
 TABLE = "UTC_V12.log_voie0_IPI.txt"
+FILT = butter(4, [2500, 18000], btype="bandpass", fs=FS, output="sos")
 
 
 def files(folder):
@@ -24,7 +25,8 @@ def files(folder):
             if hashlib.file_digest(handle, "sha256").hexdigest() != digest:
                 raise ValueError(f"Unexpected hash for {p.name}")
         paths.append(p)
-    archive, march4 = paths
+    archive, *march4 = paths
+    names = {p.name[:15]: p for p in march4}
     with tarfile.open(archive, "r:") as tar:
         def get(name):
             info = tar.getmember(name)
@@ -33,10 +35,10 @@ def files(folder):
             with tar.extractfile(info) as f:
                 return f.read()
 
-        for stem in ("20220304_160017", "20220306_073737"):
+        for stem in ("20220304_160017", "20220306_073737", "20220304_160329", "20220304_165758"):
             rows = get(stem + TABLE)
-            data = march4.read_bytes() if stem.endswith("160017") else get(
-                "WAVSAMPLE/" + stem + "UTC_V12.log.wav")
+            data = (get("WAVSAMPLE/" + stem + "UTC_V12.log.wav")
+                    if stem.startswith("20220306") else names[stem].read_bytes())
             header = struct.unpack("<4sI4s4sIHHIIHH4sI", data[:44])
             if len(data) != 44 + 10 * N or header != (
                 b"RIFF", 36 + 10 * N, b"WAVE", b"fmt ", 16, 1, 5, FS, 10 * FS,
@@ -86,10 +88,9 @@ def strength(window, lag):
 
 
 def measure(raw, ticks):
-    filt = butter(4, [2500, 18000], btype="bandpass", fs=FS, output="sos")
     out = np.empty((len(ticks), 5, 2, 3))
     for j in range(5):
-        x = sosfilt(filt, raw[:, j].astype(float))
+        x = sosfilt(FILT, raw[:, j].astype(float))
         for i, (t, high, low) in enumerate(ticks):
             for k, off in enumerate(CENTERS):
                 w = x[t + off - HALF:t + off + HALF]
@@ -142,6 +143,41 @@ def analyze(stem, rows, raw, details):
     return enough, reference, contrast, stable
 
 
+def followup(stem, rows, raw):
+    print("follow-up", stem, flush=True)
+    ticks = eligible(rows, raw)
+    n = len(ticks)
+    blocks = np.array([t // (30 * FS) for t, _, _ in ticks])
+    other = {}
+    for block in range(6):
+        indices = np.flatnonzero(blocks == block)
+        if len(indices) > 1:
+            other.update(zip(indices, np.roll(indices, -(len(indices) // 2))))
+    if n < 200 or len(other) < 200:
+        print("insufficient coverage")
+        return
+
+    wins, gaps = [], []
+    for j in range(5):
+        x = sosfilt(FILT, raw[:, j].astype(float))
+        energy, diffs = [], []
+        for i, (t, h, l) in enumerate(ticks):
+            a, b, c = [np.mean(x[t + d - 384:t + d + 384] ** 2) for d in CENTERS]
+            energy.append(.5 + .5 * np.sign(a - (b + c) / 2))
+            if i in other:
+                _, u, v = ticks[other[i]]
+                w = x[t - HALF:t + HALF]
+                diffs.append((strength(w, h) + strength(w, l) -
+                              strength(w, u) - strength(w, v)) / 2)
+        wins.append(np.mean(energy))
+        gaps.append(np.mean(diffs))
+        print(f"ch{j}", n, f"{wins[j]:.8f}", len(other), f"{gaps[j]:.8f}")
+    rate = np.mean(wins[1:])
+    gap = np.mean(gaps[1:])
+    print("energy", f"{rate:.8f}", "pass" if rate >= .60 and min(wins[1:]) > .5 else "fail")
+    print("spacing", f"{gap:.8f}", "pass" if gap >= .005 and min(gaps[1:]) > 0 else "fail")
+
+
 def check():
     w = np.zeros(6400)
     w[2000] = w[2640] = 1
@@ -156,13 +192,16 @@ def main():
     parser.add_argument("--details", action="store_true")
     args = parser.parse_args()
     check()
-    dev, test = [analyze(*record, args.details) for record in files(args.folder)]
+    records = files(args.folder)
+    dev, test = [analyze(*next(records), args.details) for _ in range(2)]
     if not (dev[0] and test[0] and dev[1] > 0 and test[1] > 0):
         print("inconclusive")
     elif dev[2] > 0 and test[2] >= .01 and test[3]:
         print("candidate measurement only")
     else:
         print("failed")
+    for record in records:
+        followup(*record)
 
 
 if __name__ == "__main__":
