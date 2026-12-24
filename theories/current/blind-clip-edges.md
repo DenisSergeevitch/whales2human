@@ -10,6 +10,18 @@ One clip (1032) had fewer than two usable picks. The joint count was 7 at 2 ms, 
 
 Below the planned 16 joint agreements.
 
+## Additional continuous-audio check
+
+We also tested the unchanged energy picker against an independently specified slope picker on two continuous 30-second clips without artificial intervention. The [additional plan and both algorithms](https://github.com/eugeneasib/whales2human/blob/ee5a1f9fc0aa2ab95965f438ea11a5fa921186cf/experiments/blind-clip-edges/continuous-plan.md) were fixed after the main result and the #2586 injection results, before this comparison. Both clips are reused. The new analyst agent received no recordings, marks or earlier scores.
+
+Grouping picks at a maximum 250 ms gap yielded 4 vs 14 candidate groups in the near file and 14 vs 12 in the far file. In neither file did any group match both edges within 5 ms. There were no matches after either 50 ms shift. The near file lacks the minimum five groups per detector. At 150 ms there was one joint match in the far file and none in the near. At 400 ms both had zero. The energy method picked 44 and 90 peaks versus 225 and 294 with local slope. A separate sequential pass clustering by the last peak reproduced the 250 ms counts. The difference in detection density alone can change both edges. These are candidate groups, with no human reference or confirmation that a given group is a coda.
+
+[Code](../../experiments/blind-clip-edges/continuous.py) · [Counts](../../experiments/blind-clip-edges/continuous.txt). Use NumPy, SciPy and ffmpeg, with the near and far files linked in the additional plan. Guy Gubnitsky and Project CETI, [S506E](../../SOURCES.md#s506e-public-audio-examples) and the same release's far-field example. No audio redistributed.
+
+```sh
+python3 -I experiments/blind-clip-edges/continuous.py Near_field_audioclip.flac Far_field_audioclip.wav
+```
+
 ## Reproduce
 
 Paradise et al., DSWP [S07](../../SOURCES.md#s07-wham-clips) (CC BY 4.0). Teagan Smith's [20 audio and Raven pairs](https://github.com/teaganksmith/sperm-whale-codas/tree/eea375246e03cf7600a56a844d79ef5371f15281/raven_annotation/wavs), [S2584R](../../SOURCES.md#s2584r-raven-selections), pinned in the plan. No separate license assumed for the marks.
