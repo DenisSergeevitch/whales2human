@@ -511,6 +511,21 @@ Expect 123 depth disagreements among 123 total disagreements on 250.
 No manual scoring.
 
 
+## Rayol pulse spacings
+
+[T-2600](../theories/failed/rayol-intervals.md) · [Plan and later control](rayol-intervals-plan.md) · [S2600R](../SOURCES.md#s2600r-rayol-pulse-tables) · [SHA-256 pins](rayol-intervals.sha256). Use Python 3.12.10, NumPy 2.5.1 and SciPy 1.18.1. Set P to that interpreter, D to a new external directory with room for 1.45 GB. In a POSIX shell at the repo root run
+
+```sh
+tr -d '\r' < experiments/rayol-intervals.sha256 | while read -r digest path; do
+  curl --fail --location --proto '=https' --retry 2 --max-filesize 755691520 "https://cian.lis-lab.fr/pub/$path" -o "$D/${path##*/}" || exit 1
+done || exit 1
+"$P" -I experiments/rayol_intervals.py "$D" --details
+```
+
+Checks input hashes. Reads named members without unpacking to disk. No manual choices. The first two files give `other_four` counts 1079 and 1076, contrasts −.00069427 and +.00041929, verdict `failed`. Each summary prints count, H and L strength, H and L displaced strength, H and L excess and H minus L excess. Details give frame, H lag, L lag (samples) and contrast. Omit `--details` for summaries only. Follow-up channel lines give count, energy win fraction, comparison count and spacing gain. Expect energy .97448980 and .96793680 to pass, spacing .00065906 and .00095366 to fail.
+
+For the independent input check, [all.tar](https://cian.lis-lab.fr/pub/IPI_RAYOL2022/all.tar) has SHA-256 `56160eb344828fe898951f04e28b39c415eb5a362dca9b6c6fd2dd9771a6f3b2`. Hash each named IPI table in the two archives and match by basename. All 1,655 match. Their bytes in archive order and all.txt inside v each hash to `9f5245da776de129d40e6f8a5bd975c25d5fb7b1328c13c4f87bf28fd1c7e5e2`. The [separate 6 March WAV](https://cian.lis-lab.fr/pub/IPI_RAYOL2022/WAVSAMPLE/20220306_073737UTC_V12.log.wav) and matching member in v both hash to `1b5e57c27e75f136f7c7c8e94250347569a8a84ae11e461b0437f7065d04a014`.
+
 ## T-1954 · Rank spacing in hunting sperm whales
 
 [T-1954 failed prediction](../theories/failed/rank-spacing.md) · [Frozen plan](rank-spacing/plan.md) (`fb475780d`) · [Scorer](rank-spacing/score.py) · [Second program by the same agent](rank-spacing/check.py) · [Recount by another agent](rank-spacing/recount.py) · [What the interval excludes](rank-spacing/power.py) · [Plot script](rank-spacing/plot.py) · [Figure](rank-spacing/spacing.png) · [ADEON3 dev file hashes](rank-spacing/dev-files.csv).
