@@ -7,6 +7,7 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 | Claim we set aside | What defeated it | What to preserve |
 | --- | --- | --- |
 | [T-1967 · Gulf bend](gulf-bend.md) | +0.388 m at the tag-on difference, −0.363 m two seconds earlier. | Check file origins and continuous depth. |
+| [T-1975 · Shrinking delay](dive-coupling.md) | Averaging signed motion when delay shrank added 10.85 m error. | Check caller identity and arrivals independently on new pairs. |
 | [T-1682 · Rare coda types as marking errors](rare-types.md) | Wrong click counts in 5% of codas could make at most 33% of 3,674 rare rows, wherever they fall. If any click is equally likely to go wrong, about 9 to 10%. | That rate is from Dominica. Rare types resemble trimmed common ones, but common types do so more. Mark Pacific codas again blind. |
 | [T-1816 · Heard codas help to forecast a whale's next 10 to 60 seconds](heard-codas-next-move.md) | Not shown, not refuted: the real codas take place 618 of 1,000 among copies moved by 1 to 10 minutes. | A forecast that reads nothing from the 5 s of the codas, one score for all cues, and tries with made-up reactions. Use new dates. |
 | [T-1896 · Delaware braking](delaware-braking.md) | Reducing vertical travel after more irregular spacing on the other tag raised error on both dates. | Even best-case missing outcomes cannot erase the losses. Verify arrivals and continuous pressure. |
