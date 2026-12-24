@@ -43286,6 +43286,13 @@ Expect 171 of 663 likely rows without `endfire` during another species, and 16 o
 
 **False alarms far from sperm whales** · [Plan](hawaii-codas-false-alarms-plan.md) · [Minutes with row counts](hawaii-codas-false-alarms-minutes.csv) · [Judged pictures](hawaii-codas-false-alarms-judged.csv). No audio. These rows are not codas. The workbook is needed only for the check of times and species.
 
+```sh
+"$P" -I $E/hawaii_codas_false_alarms.py
+"$P" -I $E/hawaii_codas_false_alarms.py --workbook "$D/DetectionData.xlsx"
+```
+
+Expect 616 rows from 16 places in 10,570 minutes, 594 of them during another species, and 3 of 80 real. In the minutes, `rule` counts the rows with `likely` of 0.5 or more and without `endfire`, and `rule_during` gives the species marked when they start (`+` within one NOAA detection, `/` between two at once). `unit` is a date, ship and wiring, not a meeting with whales. `file` is NOAA's name. The script stops if a row lies within 6 h of a sperm whale detection of the same ship, or if the plan's SHA-256 is not `48d9187ef8e0edcf69f7d4958d523e05e63013dc76dd042c9696d863bb82c7ca`. The plan was first committed after its results.
+
 **Clock variation in detector yield** · [Plan](within-place-clock-yield-plan.md) · [Result](within-place-clock-yield.md). This reused-table question is unresolved because the frozen place/date/clock model is rank deficient. The independent checker verifies the design from metadata only.
 
 ```sh
@@ -43293,13 +43300,6 @@ python3 -I experiments/within_place_clock_yield.py --self-test
 python3 -I experiments/within_place_clock_yield.py
 python3 -I experiments/within_place_clock_yield_check.py
 ```
-
-```sh
-"$P" -I $E/hawaii_codas_false_alarms.py
-"$P" -I $E/hawaii_codas_false_alarms.py --workbook "$D/DetectionData.xlsx"
-```
-
-Expect 616 rows from 16 places in 10,570 minutes, 594 of them during another species, and 3 of 80 real. In the minutes, `rule` counts the rows with `likely` of 0.5 or more and without `endfire`, and `rule_during` gives the species marked when they start (`+` within one NOAA detection, `/` between two at once). `unit` is a date, ship and wiring, not a meeting with whales. `file` is NOAA's name. The script stops if a row lies within 6 h of a sperm whale detection of the same ship, or if the plan's SHA-256 is not `48d9187ef8e0edcf69f7d4958d523e05e63013dc76dd042c9696d863bb82c7ca`. The plan was first committed after its results.
 
 ## Pulse risk
 
