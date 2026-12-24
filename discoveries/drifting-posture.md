@@ -81,7 +81,7 @@ The worst: **133a** from 17,084 to 20,186 s, **106b** from 17,192 s to the end, 
 
 **Do not put the new pitch or heading beside the published roll.** The three angles then no longer describe one body. We worked out from them how far the whale turns in two seconds and compared this with the tag's own `A` and `M`. The published angles miss by 0.00 degrees. The mixture misses by 0.8 on the middle tag and by 8.6 on 133b ([all 14 tags](../experiments/nose-axis/mix.txt)). For a turn of the whole body use `A` and `M`: they do not depend on the frame. `put_right(…, whole=True)` gives five fields that belong together, though its roll is no better than the published one. We made this mistake ourselves in [the audit that follows](https://github.com/DenisSergeevitch/whales2human/pull/2669), and it looked like a changed result.
 
-**Leave out 115b.** It made one dive and never lay calm at the surface, so it has no repair, and it is off by 74°. When a tag slipped between two dives, the published values stay as they are until the next dive. On 133b only the first dive is changed.
+**Leave out 115b.** It made one dive and never lay calm at the surface, so it has no repair, and it is off by 74°. When a tag slipped between two dives, the published values stay as they are until the next dive. So the repaired posture jumps where a repaired stay begins or ends, at 45 places on 14 tags, by 26° in the middle case and 83° at most. Do not measure a change across such a place. On 133b only the first dive is changed.
 
 Changes within a minute hardly suffer. The drift is usually about 0.4 degrees a minute, at most 7 (106b) and 4 (133a) within a dive. Averages over a dive, headings of two whales side by side, and "nose up or down at the time of a call" do suffer.
 
@@ -104,6 +104,6 @@ Between two slips of the tag all dives share one nose. We call this a stay. Does
 - The first run met its three predictions, one of them only just. 144 of 150 dives could be read, and 694 of 810 planted turns were found. Pressure and tail beats agree on the side (r = 0.42 where 0.4 was asked).
 - An error of the roll alone does not show in the pressure.
 - Of 19.4 marked hours in T-1632 our nose is within 10 degrees in 5.8. So a mark there does not prove that the tag moved.
-- **Which published results change is not tested here.** [#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669) runs them again.
+- **Which published results change** is a study of its own. [T-2669](../experiments/posture-audit/README.md) ran 496 programs again, and six verdicts change ([#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669)).
 
 [Commands](../experiments/README.md#posture-that-drifts) · [Plan](../experiments/nose-axis/plan.md) · Outputs: [first run](../experiments/nose-axis/output.txt), [slides](../experiments/nose-axis/slide.txt), [second program](../experiments/nose-axis/second.txt), [repair](../experiments/nose-axis/frame.txt), [heading](../experiments/nose-axis/heading.txt), [mixed angles](../experiments/nose-axis/mix.txt) · Source: [S06](../SOURCES.md#s06-depth-and-posture)

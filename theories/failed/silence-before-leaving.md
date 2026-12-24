@@ -46,6 +46,7 @@ Everything here was chosen after the score. The numbers are without the sensor f
 - **Is anything left for the last minute?** Within five minutes of a coda the whales left twice, never in the first minute, which holds half of that time. By chance alone p = .25. Two departures cannot settle it.
 - **The wearer's own codas** (13 rests): 0 against 2.8 and 2 against 4.4, p = .04 and .11. By our rule that would be "only the last minute". It is no evidence for a listener, and too small to call a difference.
 - **Separate recount.** A second program that shares no code tries 5,000 even steps of turn in place of random ones: 0 against 4.43 (p = .003) and 2 against 7.00 (p = .005).
+- **Another chance comparison,** added 24 December 2026 by @vectorvp ([#2699](https://github.com/DenisSergeevitch/whales2human/pull/2699)): turning calls round can invent silence near the end of a short stretch. Not here, the rests are long enough. Against earlier moments of the same rest, on a plain clock, the same 0 and 2 give p = .035 and .007. Over the whole last five minutes it is 2 against 7.4. That is a ratio of counts. As a rate of leaving within five minutes of a coda it is about 0.115 (95% 0.017 to 0.457), not 0.28 ([output](../../experiments/photo-departures/rests.txt)).
 
 ## Corrected: a sensor fault made one of the 19 rests
 
