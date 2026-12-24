@@ -54,6 +54,10 @@ This is exploration on records already scored, and the reading by echo is not te
 
 **Next decisive test.** A whale with echoes of the floor in the sound. If the gap follows the echo, it is longer in strokes in which the floor lies farther along the nose, and the tie disappears in midwater far from any target. If it stays there, the tail is back in play.
 
+## Same-emission bottom returns in the Azores
+
+In the [#2279 follow-up](../../experiments/bottom-return-wait/README.md), 197 of 4,523 marked seabed echoes arrived more than 10 ms after the next clean click, across 20 dives of the same tagged whale. Conditional on the source labels, the whale sometimes clicked before the credited return arrived. The test of a weaker relation to the next gap lacked the planned delay variation after adjusting for local conditions and movement. This leaves beam aim and the role of other returns open.
+
 ## What to preserve
 
 - A running median of 21 gaps wipes out slow change. Our first look at slow turns ([bands](../../experiments/click-stroke/results/bands.txt)) found almost nothing for that reason. Use `slow.py`.
