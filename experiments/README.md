@@ -1309,6 +1309,10 @@ Expected: 23,429 typed 3–10-click calls and 672 untyped 11–29-click calls, i
 
 [T-1894 · An even step from click to click](scan-step/README.md)
 
+[T-2011 · Listening farther with the nose down](look-down/README.md)
+
+[T-2002 · The step from click to click off Norway](step-norway/README.md)
+
 [T-1990 · A scan or a gaze](scan-or-gaze/README.md)
 
 [T-1900 · The turn of sleeping sperm whales](sleep-spin/README.md)
@@ -46104,6 +46108,19 @@ python3 -I experiments/angular_jump_pressure_sensitivity.py DATA --check
 ```
 
 Expect 2,702 matched call starts on 19 tags and 11 dates; date-balanced call-minus-control joint-outlier difference `+0.010742` (25/2,702 call windows; 5/10,808 control windows), positive on seven dates, negative on none and empty in both arms on four. This misses the frozen two-thirds gate. The scorer also reports a post-review angular timing check at offsets from −3 through +4 seconds. This leaves the primary score unchanged. The check program independently reconstructs the same event/control samples and all date scores. In the [post-review sensitivity](../theories/failed/angular-jump-pressure.md#pressure-faults-and-estimated-tag-release), pressure repair removes all 55 joint outliers within five seconds of the original record boundary. Cutting at estimated release alone gives 2,648 calls and a +0.007461 contrast. Applying both leaves 22/2,648 joint-positive calls versus 4/10,592 controls, contrast +0.006484. Both sensitivity commands should agree on counts and date contrasts. The `release end` angular counts are 449/2,040 at the edges and 106,118/5,608,618 in the far interior. Add `--wear-start` to either sensitivity command to test both estimated wear bounds after pressure repair. Expect 2,615 calls with 22 joint-positive call windows, 4 among 10,460 controls, and the same +0.006484 contrast.
+
+## T-2001 · Stereo pulse shape
+
+[Plan](s07-pulse-shape-plan.md) · [Result](../theories/failed/stereo-pulse-shape.md) · [PR #2001](https://github.com/DenisSergeevitch/whales2human/pull/2001). Uses only already-spent S07 clips 1204–1422 except 1390 (one sw061b deployment) and S19A lines 2–219 at the checksums in `stereo-caller-label.sha256`. Keep `S07/*.wav` and the pinned retagged CSV under an external `D` in the paths the commands expect. Python 3.11+ with NumPy and SciPy.
+
+```sh
+python3 -I experiments/s07_pulse_shape.py "$D" --details > "$D/result.txt"
+python3 -I experiments/s07_pulse_shape_check.py "$D" "$D/result.txt"
+```
+
+Expect 289 marked/unlabeled peak pairs in 76 exact-audio overlap components, median component difference `−0.0042975943`, 30 positive and 46 nonpositive components, and one-sided exact sign tail `0.9747737949`. The independent checker evaluates the same 1-ms-Hann cross-correlation objective by explicit DFT and Fourier-series interpolation; it reproduces all event deltas within `1.7 × 10⁻¹⁵` and the component count and sign tail. It also reports the earlier non-equivalent polyphase/windowing sensitivity (`0.00635` maximum delta difference); that sensitivity is not the independent verification. Unlabeled peaks are not verified negatives, and these components come from one deployment.
+
+**Post-review correction · 2026-12-23.** The clipping screen widens PCM before checking both channels in `[center−60,center+60]` against `0.999 × 32767`. With this correction, expect 13 clipped marks and 148,247 eligible decoys, compared with the original zero and 148,251. The original ordered pair list and all scores reproduce. See the [correction and counts](../theories/failed/stereo-pulse-shape.md#what-was-compared).
 ### T-680 categorical form-profile follow-up
 
 The [frozen comparison](form-profile-area-vs-clan-plan.md) and [result](../theories/current/crossclan.md#follow-up-categorical-form-profiles-2026-12-23) compare same-clan other-area donors with same-area other-clan donors. Put the S02 v2 CSV at `$F`; use Python 3.11+ and an output directory `$D` outside the checkout. The scorer verifies the pinned SHA and writes target-cell and per-form weights, conditional log-loss differences, and weighted contributions. Form weights sum to one and weighted form contributions sum to the fixed overall delta (both are asserted by the two programs).

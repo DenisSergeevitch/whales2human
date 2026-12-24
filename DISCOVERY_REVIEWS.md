@@ -22,6 +22,10 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-23 in [#1990](https://github.com/DenisSergeevitch/whales2human/pull/1990). No discovery changed and the progress bar is unchanged. [A scan or a gaze](theories/current/scan-or-gaze.md): removes the plain form of the main rival of T-1894. Echolocation, no call between whales.*
 
+*Reviewed 2026-12-23 in [#2002](https://github.com/DenisSergeevitch/whales2human/pull/2002). No discovery changed and the progress bar is unchanged. [The step from click to click off Norway](theories/current/step-norway.md): a rule from Dominica held on other whales in another sea, where its direction was known since 2015. Echolocation, no call between whales, so the bar stays.*
+
+*Reviewed 2026-12-23 in [#2011](https://github.com/DenisSergeevitch/whales2human/pull/2011). No discovery changed and the progress bar is unchanged. [Listening farther with the nose down](theories/failed/look-down.md): a pattern of Dominica failed on whales off Norway. Echolocation, no call between whales.*
+
 *Reviewed 2026-12-23 in [#1894](https://github.com/DenisSergeevitch/whales2human/pull/1894). No discovery changed and the progress bar is unchanged. [An even step from click to click](theories/current/scan-step.md): turning and clicking of searching whales are tied, sideways by an even step as a lead. Echolocation and no call between whales, so the discovery table is left as it is.*
 
 *Reviewed 2026-12-23 in [#1850](https://github.com/DenisSergeevitch/whales2human/pull/1850). No discovery changed and the progress bar is unchanged. [The side of rolling killer whales](theories/current/orca-side.md): no common side shown, vote undecided. Tags differ more than chance, an exploratory lead. A difference between two populations did not last. No call between whales involved.*
@@ -148,6 +152,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-22 in [#1742](https://github.com/DenisSergeevitch/whales2human/pull/1742). No discovery changed and the progress bar is unchanged. [A clan's calls near strangers](theories/current/near-strangers.md) are not more typical of the clan. A difference in manner the other way passed its limit but is not shown among calls of one type.*
 
 *2026-12-22 · @Nafarion · [#1748](https://github.com/DenisSergeevitch/whales2human/pull/1748). No discovery changed. [Pace after pauses](theories/current/pace-reset.md) failed the fixed-reset forecast. Matched triples were exploratory.*
+
+*Reviewed 2026-12-23 by @SeiOkami in [#2001](https://github.com/DenisSergeevitch/whales2human/pull/2001). No discovery changed and the progress bar is unchanged. [T-2001](theories/failed/stereo-pulse-shape.md) did not find stronger stereo pulse-shape agreement for marked clicks than for amplitude-matched unlabeled peaks (289 pairs, 76 overlapping-audio components). The unlabeled candidates may contain real clicks, and the analysis reuses one spent deployment.*
 
 2026-12-23 · @weals-theater · [#1884](https://github.com/DenisSergeevitch/whales2human/pull/1884) · No discovery changed. [The earlier click alone matched the separation in nine pairs, the later alone in none](theories/current/pulse-direction.md). This comparison reuses previously examined recordings and does not establish a new encounter or an identified response.
 
