@@ -1,0 +1,36 @@
+nothing link 0.0 runs 400 seed 7 {'1 no': 88.5, '1 undecided': 11.5, '2 no': 2.0, '2 undecided': 94.5, '2 yes': 3.5, '3 no': 77.0, '3 undecided': 23.0, 'verdict failed': 88.5, 'verdict undecided': 11.5}
+   means {'D': -0.0, 'gain': -0.0, 'now': -0.0, 'close': 0.0, 'jump': -0.001, 'late': -0.0, 'A-1': -0.001, 'A+0': -0.0, 'A+1': 0.0, 'exch': 0.211, 'call': 0.42}
+pairs link 0.0 runs 400 seed 7 {'1 no': 89.8, '1 undecided': 10.2, '2 no': 3.0, '2 undecided': 95.0, '2 yes': 2.0, '3 no': 75.5, '3 undecided': 23.8, '3 yes': 0.8, 'verdict failed': 89.8, 'verdict undecided': 10.2}
+   means {'D': 0.001, 'gain': -0.0, 'now': 0.001, 'close': 0.001, 'jump': -0.002, 'late': 0.001, 'A-1': -0.0, 'A+0': 0.001, 'A+1': -0.001, 'exch': 0.215, 'call': 0.392}
+echo link 0.0 runs 400 seed 7 {'1 no': 65.0, '1 undecided': 35.0, '2 no': 1.2, '2 undecided': 88.8, '2 yes': 10.0, '3 no': 51.2, '3 undecided': 46.8, '3 yes': 2.0, 'verdict failed': 65.0, 'verdict undecided': 35.0}
+   means {'D': 0.009, 'gain': -0.0, 'now': 0.028, 'close': -0.002, 'jump': 0.035, 'late': 0.007, 'A-1': -0.018, 'A+0': 0.027, 'A+1': 0.016, 'exch': 0.283, 'call': 0.495}
+mood10 link 0.0 runs 400 seed 7 {'1 yes': 100.0, '2 undecided': 34.2, '2 yes': 65.8, '3 yes': 100.0, 'held and 3 yes': 65.8, 'verdict held': 65.8, 'verdict undecided': 34.2}
+   means {'D': 0.242, 'gain': 0.049, 'now': 0.245, 'close': 0.033, 'jump': 0.147, 'late': 0.206, 'A-1': 0.012, 'A+0': 0.237, 'A+1': 0.02, 'exch': 0.301, 'call': 0.461}
+mood20 link 0.0 runs 400 seed 7 {'1 yes': 100.0, '2 undecided': 82.8, '2 yes': 17.2, '3 yes': 100.0, 'held and 3 yes': 17.2, 'verdict held': 17.2, 'verdict undecided': 82.8}
+   means {'D': 0.238, 'gain': 0.047, 'now': 0.243, 'close': 0.061, 'jump': 0.059, 'late': 0.202, 'A-1': 0.042, 'A+0': 0.235, 'A+1': 0.048, 'exch': 0.3, 'call': 0.46}
+mood30 link 0.0 runs 400 seed 7 {'1 yes': 100.0, '2 no': 1.5, '2 undecided': 94.0, '2 yes': 4.5, '3 yes': 100.0, 'held and 3 yes': 4.5, 'verdict failed': 1.5, 'verdict held': 4.5, 'verdict undecided': 94.0}
+   means {'D': 0.232, 'gain': 0.044, 'now': 0.238, 'close': 0.076, 'jump': 0.011, 'late': 0.195, 'A-1': 0.062, 'A+0': 0.231, 'A+1': 0.067, 'exch': 0.298, 'call': 0.46}
+mood1h link 0.0 runs 400 seed 7 {'1 yes': 100.0, '2 no': 12.2, '2 undecided': 87.8, '3 yes': 100.0, 'verdict failed': 12.2, 'verdict undecided': 87.8}
+   means {'D': 0.219, 'gain': 0.039, 'now': 0.233, 'close': 0.095, 'jump': -0.053, 'late': 0.185, 'A-1': 0.101, 'A+0': 0.227, 'A+1': 0.107, 'exch': 0.296, 'call': 0.457}
+mood3h link 0.0 runs 400 seed 7 {'1 yes': 100.0, '2 no': 33.2, '2 undecided': 66.5, '2 yes': 0.2, '3 yes': 100.0, 'held and 3 yes': 0.2, 'verdict failed': 33.2, 'verdict held': 0.2, 'verdict undecided': 66.5}
+   means {'D': 0.184, 'gain': 0.027, 'now': 0.214, 'close': 0.102, 'jump': -0.092, 'late': 0.155, 'A-1': 0.142, 'A+0': 0.207, 'A+1': 0.147, 'exch': 0.293, 'call': 0.456}
+mood10h link 0.0 runs 400 seed 7 {'1 undecided': 0.2, '1 yes': 99.8, '2 no': 28.0, '2 undecided': 72.0, '3 yes': 100.0, 'verdict failed': 27.8, 'verdict undecided': 72.2}
+   means {'D': 0.139, 'gain': 0.016, 'now': 0.174, 'close': 0.087, 'jump': -0.087, 'late': 0.119, 'A-1': 0.135, 'A+0': 0.168, 'A+1': 0.144, 'exch': 0.292, 'call': 0.456}
+athand link 0.0 runs 400 seed 7 {'1 yes': 100.0, '2 undecided': 17.2, '2 yes': 82.8, '3 no': 55.5, '3 undecided': 42.2, '3 yes': 2.2, 'held and 3 no': 44.8, 'held and 3 undecided': 36.0, 'held and 3 yes': 2.0, 'verdict held': 82.8, 'verdict undecided': 17.2}
+   means {'D': 0.169, 'gain': 0.021, 'now': 0.173, 'close': -0.013, 'jump': 0.213, 'late': 0.001, 'A-1': -0.014, 'A+0': 0.168, 'A+1': -0.001, 'exch': 0.358, 'call': 0.503}
+link link 0.03 runs 200 seed 8 {'1 undecided': 10.0, '1 yes': 90.0, '2 no': 1.0, '2 undecided': 95.0, '2 yes': 4.0, '3 no': 8.0, '3 undecided': 64.5, '3 yes': 27.5, 'held and 3 undecided': 3.5, 'verdict failed': 1.0, 'verdict held': 3.5, 'verdict undecided': 95.5}
+   means {'D': 0.093, 'gain': 0.008, 'now': 0.097, 'close': 0.027, 'jump': 0.017, 'late': 0.039, 'A-1': 0.035, 'A+0': 0.093, 'A+1': 0.045, 'exch': 0.274, 'call': 0.453}
+link link 0.05 runs 200 seed 8 {'1 undecided': 1.5, '1 yes': 98.5, '2 no': 1.0, '2 undecided': 91.5, '2 yes': 7.5, '3 no': 1.0, '3 undecided': 40.0, '3 yes': 59.0, 'held and 3 undecided': 2.0, 'held and 3 yes': 5.5, 'verdict failed': 1.0, 'verdict held': 7.5, 'verdict undecided': 91.5}
+   means {'D': 0.115, 'gain': 0.011, 'now': 0.118, 'close': 0.028, 'jump': 0.035, 'late': 0.055, 'A-1': 0.035, 'A+0': 0.114, 'A+1': 0.048, 'exch': 0.282, 'call': 0.45}
+link link 0.1 runs 200 seed 8 {'1 yes': 100.0, '2 undecided': 72.0, '2 yes': 28.0, '3 undecided': 5.0, '3 yes': 95.0, 'held and 3 yes': 28.0, 'verdict held': 28.0, 'verdict undecided': 72.0}
+   means {'D': 0.162, 'gain': 0.021, 'now': 0.166, 'close': 0.027, 'jump': 0.083, 'late': 0.092, 'A-1': 0.038, 'A+0': 0.159, 'A+1': 0.048, 'exch': 0.302, 'call': 0.45}
+link link 0.15 runs 200 seed 8 {'1 yes': 100.0, '2 undecided': 55.0, '2 yes': 45.0, '3 yes': 100.0, 'held and 3 yes': 45.0, 'verdict held': 45.0, 'verdict undecided': 55.0}
+   means {'D': 0.211, 'gain': 0.035, 'now': 0.215, 'close': 0.03, 'jump': 0.124, 'late': 0.134, 'A-1': 0.04, 'A+0': 0.209, 'A+1': 0.05, 'exch': 0.324, 'call': 0.446}
+link link 0.25 runs 200 seed 8 {'1 yes': 100.0, '2 undecided': 10.5, '2 yes': 89.5, '3 yes': 100.0, 'held and 3 yes': 89.5, 'verdict held': 89.5, 'verdict undecided': 10.5}
+   means {'D': 0.31, 'gain': 0.072, 'now': 0.314, 'close': 0.024, 'jump': 0.242, 'late': 0.222, 'A-1': 0.043, 'A+0': 0.305, 'A+1': 0.051, 'exch': 0.366, 'call': 0.44}
+latelink link 0.1 runs 200 seed 9 {'1 yes': 100.0, '2 undecided': 69.5, '2 yes': 30.5, '3 yes': 100.0, 'held and 3 yes': 30.5, 'verdict held': 30.5, 'verdict undecided': 69.5}
+   means {'D': 0.163, 'gain': 0.022, 'now': 0.167, 'close': 0.026, 'jump': 0.089, 'late': 0.14, 'A-1': 0.036, 'A+0': 0.162, 'A+1': 0.045, 'exch': 0.303, 'call': 0.448}
+latelink link 0.15 runs 200 seed 9 {'1 yes': 100.0, '2 undecided': 43.0, '2 yes': 57.0, '3 yes': 100.0, 'held and 3 yes': 57.0, 'verdict held': 57.0, 'verdict undecided': 43.0}
+   means {'D': 0.211, 'gain': 0.035, 'now': 0.216, 'close': 0.026, 'jump': 0.139, 'late': 0.181, 'A-1': 0.042, 'A+0': 0.209, 'A+1': 0.048, 'exch': 0.326, 'call': 0.444}
+latelink link 0.25 runs 200 seed 9 {'1 yes': 100.0, '2 undecided': 10.0, '2 yes': 90.0, '3 yes': 100.0, 'held and 3 yes': 90.0, 'verdict held': 90.0, 'verdict undecided': 10.0}
+   means {'D': 0.312, 'gain': 0.073, 'now': 0.317, 'close': 0.022, 'jump': 0.249, 'late': 0.275, 'A-1': 0.045, 'A+0': 0.309, 'A+1': 0.05, 'exch': 0.365, 'call': 0.443}

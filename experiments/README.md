@@ -54376,3 +54376,20 @@ python3 -I $E/corrections.py $E/leaps.py $D trial 400
 
 Expect `chances  191 days 20  started 0.115  expected 0.107` and `VERDICT NO`. The score takes seconds, made-up worlds some minutes. Fixed seeds, no manual step. `after.txt` prints 7 of 8 for groups noted by two teams, which counts three events twice. Use the 4 of 5 of `corrections.txt`.
 
+## Relief call
+
+[T-2758](../theories/current/relief-call.md) · [plan](relief-call/plan.md) · [reader](relief-call/rdata.py), [counts before the score](relief-call/counts.txt), [trials on made-up pairs](relief-call/trials.txt) · [lapwing program](relief-call/relief.py), [sandpiper program](relief-call/sandpiper.py), [score](relief-call/output.txt) · [after the score](relief-call/after.py), [output](relief-call/after.txt) · [recount by a second agent](relief-call/check.py) and [its mood trials](relief-call/check_moods.py), [output](relief-call/check.txt) · after its review: [what is left after 3 minutes](relief-call/check_late.py), [output](relief-call/check_late.txt), and [his last turn known or not](relief-call/check_turns.py), [output](relief-call/check_turns.txt). Python 3 with numpy and scipy. Inputs under 1 MB, kept outside this repository: `data_lapwing.RData` ([S2758L](../SOURCES.md#s2758l-lapwing-nest-relief)), `observations.csv` and `exclusions.csv` ([S2758S](../SOURCES.md#s2758s-sandpiper-nest-relief)), `openmeteo-2016.json` ([S2758W](../SOURCES.md#s2758w-air-temperature-at-the-lapwing-nests)).
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+cd experiments/relief-call
+python3 -I relief.py score "$D/data_lapwing.RData" "$D/openmeteo-2016.json"   # with the next line = output.txt, about 1 minute
+python3 -I sandpiper.py score "$D"
+python3 -I after.py "$D/data_lapwing.RData" "$D"                              # = after.txt
+python3 -I check.py "$D/data_lapwing.RData" "$D"                              # = check.txt, first part
+python3 -I check_moods.py "$D/data_lapwing.RData" 200                         # = check.txt, last block, minutes
+python3 -I check_late.py 400                                                  # = check_late.txt, minutes
+python3 -I check_turns.py "$D/data_lapwing.RData"                             # = check_turns.txt, seconds
+```
+
+The two programs stop if a bird table differs from the version named in the plan. The weather file is not checked. Expect `beyond the past, within pairs: +17.3 points (+12.8 to +21.8)`, `VERDICT held` and `SANDPIPER holds`. Fixed seeds, no manual step. The replay block in the plan is damaged by a pasted table, so use the lines above.

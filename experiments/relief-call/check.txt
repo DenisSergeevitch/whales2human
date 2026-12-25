@@ -1,0 +1,42 @@
+LAPWINGS. time zone written in the file: {'tz datetime_start_bout': [''], 'tz datetime_start_recess': ['']}
+departures 5033, pairs 63, hers 3367, his 1666, holes 159
+REVIEW 'mate sits next' agrees with the sex of the next row: 4808 yes, 3 no
+  he takes over after call           478 of 1385 = 34.5%
+  he takes over after silent         241 of 1982 = 12.2%
+  he takes over after call, flies    421 of 1173 = 35.9%
+  he takes over after silent, flies  130 of 1144 = 11.4%
+  his last turn unknown at 1251 of her 3367 departures (37%)
+1. beyond the past +17.2 points (+12.6 to +21.8) | one pair left out 16.3 to 17.9
+   REVIEW pair terms only +24.4 points (+19.0 to +29.8)
+   gain in bits, 20 random groupings: 0.0256 to 0.0294, lowest lower bound 0.0128
+2. now              +18.7 points (+13.7 to +23.7)
+2. close (n=1742)   +0.1 points (-5.0 to +5.3)
+2. now - 3 x close  +18.3 points (+1.9 to +34.6)
+REVIEW what the close departures look like (a change of duty puts his sitting between two of hers):
+   her call, her departure before n=871: he took over at the other departure in 1.8%; change now 17.1%
+      call against the other outcome -1.5 points (-3.9 to +0.9)
+   her call, her next departure   n=871: he took over at the other departure in 17.1%; change now 1.8%
+      call against the other outcome +1.6 points (-6.8 to +10.0)
+3. nest still empty after 3 min (n=1889) +4.3 points (+0.9 to +7.6)
+his calls, she takes over -11.1 points (-16.6 to -5.5) | raw 32.6% after a call (n=193), 43.9% after silence
+REVIEW pairs up/down/equal: raw shares 54/6/3, after the past is taken out 50/13/0
+
+SANDPIPERS. changes of duty 163 pairs 31
+left after the partner set out 123 | comer called, answer scored 31 answers 12
+  next time away, as measured        n=28, answers 10: +163 min, p=0.0037 | mean after an answer +798, without +635
+  next time away, beyond habit       n=28, answers 10: +153 min, p=0.0049 | mean after an answer +138, without -15
+  duty just finished, beyond habit   n=30, answers 12: -21 min, p=0.6251 | mean after an answer +20, without +41
+
+check_moods.py, 200 made-up sets of pairs a line
+runs 200 | real table: now +18.8, close +0.4 points; he took over at the other close departure in 1.8% (before) and 17.1% (next)
+mood   power lower  | change now    close  other: -1, +1 | Q2 yes Q3 yes held   | author's table
+10min  1.5   -0.9   | 19.1   +18.7  +2.6     2.6,  17.0  | 65.0   100.0  65.0   | 65.8
+20min  1.5   -0.9   | 19.0   +18.4  +4.4     2.7,  16.2  | 22.5   100.0  22.5   | 17.2
+30min  1.5   -0.9   | 18.9   +18.3  +5.4     2.7,  15.8  | 5.5    100.0  5.5    | 4.5
+60min  1.5   -0.9   | 18.8   +17.6  +6.5     2.7,  15.0  | 0.5    100.0  0.5    | 0
+180min 1.5   -0.9   | 18.3   +16.1  +6.5     2.7,  14.4  | 0.0    100.0  0.0    | 0.2
+10min  1.2   -0.7   | 19.6   +14.7  +2.1     2.6,  17.7  | 43.5   100.0  43.5   | 65.8
+20min  1.2   -0.7   | 19.5   +14.2  +3.5     2.6,  16.9  | 12.0   99.5   12.0   | 17.2
+30min  1.2   -0.7   | 19.3   +14.2  +4.1     2.7,  16.4  | 6.5    99.5   6.5    | 4.5
+60min  1.2   -0.7   | 19.3   +13.5  +4.9     2.6,  16.1  | 2.0    99.5   2.0    | 0
+180min 1.2   -0.7   | 19.4   +12.3  +5.3     2.8,  15.9  | 0.5    94.0   0.5    | 0.2

@@ -1,0 +1,17 @@
+pairs 63 departures 5033 hers 3367 his 1666
+breaks in the record 159
+hers with a call 1385 flying 2317 nest still empty after 3 min 1889
+hers with both neighbours known 2940 in pairs 63
+her departures within 20 min of another of hers, both ways 1742
+no earlier departure of hers in the unbroken record 218 his last turn unknown 1251
+
+changes of duty 163 nests 31 | sitter left only after the partner set out for the nest 123
+comer called and reply could be scored 31 replies 12
+... and next sitting known 28 replies 10 nests 17
+... other sittings of the same bird known: none in 4 rows, median 3
+... just finished sitting known 30
+planted   0 min: p < .05 in 5% of 400
+planted  60 min: p < .05 in 18% of 400
+planted 120 min: p < .05 in 49% of 400
+planted 170 min: p < .05 in 82% of 400
+planted 250 min: p < .05 in 100% of 400

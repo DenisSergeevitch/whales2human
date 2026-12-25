@@ -66,6 +66,7 @@ So the test finds a link of the published strength in about three tries of four.
 
 - **A window that ends at the dive or the turn can make a link.** Compare with other moments at the same time on the clock, or say why the window cannot matter.
 - **An unclear forecast does not show that a call is useless.** Jackdaw calls work when played, and 30 mornings of listening still left us undecided.
+- **Later work on another bird** ([T-2758](relief-call.md), added 24 December 2026): lapwing calls before leaving the nest foretell the mate's next move, 17 points beyond the past. Even that link is seen by a plain test in only 45% of draws with 50 departures and 96% with 200.
 - **Playing sounds did more than listening.** The authors had 23 mornings at one roost, 7 of them with played calls. Against played wind noise the birds left 6.57 minutes earlier (1.30 to 11.85, p = .017). That figure does not allow for cloud. In our recount of the 15 mornings with either sound it is 5.0 minutes once cloud is allowed for (two-sided p about .055).
 
 ## Limits
