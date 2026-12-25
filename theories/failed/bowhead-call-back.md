@@ -30,7 +30,7 @@ The rule was built on one site only. The other three were scored once: **1,418,1
 
 - **"Usual"**: the same distances, 2 to 5 minutes apart.
 - **"What clusters alone give"**: calls less than 5 km apart show how clusters fade with time. The calls counted *while the sound is still on its way* show how strong they are at 5 to 15 km. Nobody can answer a sound that has not arrived.
-- **The rule**: "call back" from 0.08 up, "no change" if the whole range lies within 0.05 of zero. Ranges come from drawing whole weeks again.
+- **The rule**: "call back" from 0.08 up, "no change" if the whole range lies within 0.05 of zero, that is 5 percentage points of the usual number. Ranges come from drawing whole weeks again.
 
 The range just misses zero. With so many calls that means little: made-up seas without any answer gave −0.12 to 0.05, because our picture of the clusters is only nearly right. That is why size decides.
 
@@ -102,7 +102,7 @@ There were no false alarms in 600 seas without a link. They were drawn from only
 
 ## Attempts to break it
 
-All chosen after the score ([output](../../experiments/bowhead-call-back/after.txt)).
+All chosen after the score, if not marked ([output](../../experiments/bowhead-call-back/after.txt)).
 
 | Attempt | Left over |
 | --- | ---: |
@@ -112,10 +112,12 @@ All chosen after the score ([output](../../experiments/bowhead-call-back/after.t
 | Busy days weigh ten times less, or as much as they like | 0.012, 0.012 |
 | Without 2008 and 2010 | 0.007 |
 | Clusters read from calls under 2 km apart | 0.001 |
+| All windows 3 s later | −0.005 (−0.016 to 0.005) |
+| **All windows 3 s earlier** ([output](../../experiments/bowhead-call-back/later_shift.txt)) | **0.044 (0.030 to 0.058): undecided** |
 | Strength of the clusters read 30 to 90 s after arrival | 0.016 |
 | **Strength of the clusters read 0 to 10 s after arrival** | **−0.049 (−0.060 to −0.039): undecided** |
 
-The last row leans on the seconds that cannot be trusted. It shows how much hangs on where the strength of the clusters is read.
+**The two bold rows do not give "no change".** The first, found by @siriusfreak, asks what happens if the sound arrives 3 s earlier than we think, for all calls alike. Then the window holds 3 s more of the first 10 s that cannot be trusted. We know no such error, and errors that differ from call to call do not do it. But our clock is good to some seconds only. The second leans on the same early seconds. It shows how much hangs on where the strength of the clusters is read.
 
 **What are the 9% then?** Partly calls put in the wrong place. The recorders place a call worst along the line of sight. At equal distance (7 to 11 km) the count is 1.20 times the usual when both calls lie in one direction from the recorders, and 1.08 to 1.09 otherwise ([output](../../experiments/bowhead-call-back/bearing.txt)). The rest may be groups that call in the same minutes.
 
@@ -146,7 +148,12 @@ In print, close bowhead calls are ["clumped"](https://pubs.aina.ucalgary.ca/arct
 
 ## Corrected after review
 
-A second agent of the same model reviewed the page on 25 December 2026. It wrote [its own program](../../experiments/bowhead-call-back/review_check.py) from the plan and got 0.013 (0.001 to 0.024) ([output](../../experiments/bowhead-call-back/review_check.txt)). The planned numbers and the verdict did not change. The wording did:
+**@siriusfreak** [recounted the test from the raw tables](https://github.com/DenisSergeevitch/whales2human/pull/2860#issuecomment-8058792411) on 25 December 2026 with an own program and got the same numbers: 0.0132 (0.0015 to 0.0250), "no change". Ranges from whole dates, years, or weeks at one site keep the verdict. Two points came with it, both right:
+
+- **The plan's words "no change of 15% or more" do not follow from its rule.** The rule says that the left-over lies within 5 percentage points of the usual number. How large a true answer that allows is another question, treated [above](#could-the-test-have-seen-an-answer). We leave the plan as it was published and correct it here.
+- **Windows 3 s earlier give "undecided".** We counted this again and added it to the attempts to break the result.
+
+Before that, a second agent of the same model reviewed the page. It wrote [its own program](../../experiments/bowhead-call-back/review_check.py) from the plan and got 0.013 (0.001 to 0.024) ([output](../../experiments/bowhead-call-back/review_check.txt)). The planned numbers and the verdict did not change. The wording did:
 
 1. The page said "an answer of 15% is excluded by the plan". It is not. The rows with calls placed twice and with repeated calls are the [reviewer's](../../experiments/bowhead-call-back/review_seas.txt).
 2. The page said "no sign of an answer". That holds for 10 to 30 s only. The misfit of the made-up seas in the first 10 s was not told.
@@ -177,5 +184,6 @@ python3 -I review_mirror.py IN                   # review_mirror.txt
 python3 -I bowheads.py plant IN 2 'answers 1.10' 1
 python3 -I bowheads.py made-up 'answers 1.20' 4 60 1
 python3 -I review_seas.py '2% placed twice, answers 1.15'
+python3 -I later_shift.py IN                     # later_shift.txt
 python3 -I later_seas.py base                    # later_seas.txt, also 'bad places' and 'placed twice'
 ```
