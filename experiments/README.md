@@ -53880,8 +53880,6 @@ awk -F, -f $D/recount.awk $IN/Haifa_annotations.csv                      # recou
 
 Expect `quick even five, before the first feeding dive: BELOW`, `25 of 2326 calls`, and `quick opening, before the first feeding dive: ABOVE`, `178 of 2326 calls`. The second vote decides nothing, see the page. Fixed seeds, no manual step. Every program but `check.py` and the awk count stops if an input has another SHA-256.
 
-## Size classes that jump at midnight
-
 ## T-2620 Hunting depth and the tide, by pressure
 
 [Result](../theories/current/tide-by-pressure.md) · [plan](tide-by-pressure/plan.md) · [replay guide](tide-by-pressure/README.md). Python 3.11 or newer with NumPy and SciPy, run with 2.5.5 and 1.18.1. `$D` holds `accessory.csv.zip` and `gps.csv` of [S-GOC](../SOURCES.md#s-goc-gulf-of-california-depth-tags) and `BEHAV.csv` of [S2620B](../SOURCES.md#s2620b-bahamas-dive-records).
@@ -53894,6 +53892,8 @@ python3 -I experiments/tide-by-pressure/checks.py "$D/accessory.csv.zip" "$D/BEH
 ```
 
 Expect `VERDICT HELD` and `swing 25 m (95% 13 to 37), p 0.0050`, for the Gulf `plan's chance 0.0014`, and in the review `p by dealt stretches 0.0050`. The first three take up to a minute each, the last about four. Fixed seeds, no manual step. Trial on made-up whales and counts are in the guide.
+
+## Size classes that jump at midnight
 
 [T-2784](midnight-classes/README.md) · [counts](midnight-classes/midnight.py), [output](midnight-classes/output.txt) · [which clock](midnight-classes/clock.py), [output](midnight-classes/clock.txt) · [T-2672 at its limit](midnight-classes/limit.py), [output](midnight-classes/limit.txt). Input: the hourly table of [S2672G](../SOURCES.md#s2672g-gulf-of-alaska-recorders) as `$T`, from Dryad with a browser. The first program needs Python 3.11 or newer and nothing else, and it stops if the SHA-256 differs. `$G` (four Gulf reports) and `$W` (filled by `read_plots.py`) are those of [Killer whale visits](#killer-whale-visits), with the same packages. `$V` is an empty folder.
 
