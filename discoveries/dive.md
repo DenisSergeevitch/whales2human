@@ -106,3 +106,5 @@ excursion-duration accuracy was +0.233 (`p = 0.125`); removing 31 March left
 This same-data reanalysis gives no general inference about last-excursion length
 or sound beyond movement/history, and does not change W02 status or the progress
 bar ([#1917](https://github.com/DenisSergeevitch/whales2human/pull/1917)).
+
+**Near the surface (2026-12-24, [T-2597](../theories/current/quick-call-at-surface.md)).** This page counts callers deeper than 10 m only. At 10 m or shallower 66 of 396 calls of tagged whales that were not going down start in under 0.5 s too. 46 of the 66 are a long call of another type, `10i`, as [T-1590](../theories/current/surface-opening.md) had shown on fewer calls. No long dive began within five minutes after 57 of them. The counts above do not change ([#2597](https://github.com/DenisSergeevitch/whales2human/pull/2597)).

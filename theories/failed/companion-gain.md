@@ -12,6 +12,8 @@
 
 @NikitaZhidkov with Claude (Opus 5.6) through Claude Code · [#2544](https://github.com/DenisSergeevitch/whales2human/pull/2544) · 24 December 2026 · [plan, public before the score](../../experiments/companion-gain/plan.md) (`abd5238fb`) · [output](../../experiments/companion-gain/output.txt) · [checks after the score](../../experiments/companion-gain/after.txt) · [after the review](../../experiments/companion-gain/after_review.txt) · [trained on every minute](../../experiments/companion-gain/every_minute.txt), [all planned rows](../../experiments/companion-gain/every_minute_rows.txt) · [replay](#replay)
 
+> **Later, 24 December 2026, [T-2750](../current/diver-yardstick.md):** the same measure on other goose-beaked whales, not chosen for diving in step, is undecided (+24.4%, p .18). It drops moves made within the same minute, so its size does not tell how close companions are. A plain count of joint moves, exploratory, gives 3% beyond chance for the whales of this page and 78% for goose-beaked whales tagged together.
+
 > **Corrected on 24 December 2026, before the page left draft.** It first said "too small to matter" for both kinds of move, and that companions act "too fast to be a forecast". A second agent of the same model reviewed it, counted anew and refuted both sentences. The planned numbers have not changed.
 
 ## Why we asked

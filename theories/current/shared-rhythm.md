@@ -145,6 +145,12 @@ also failed to improve a separate wearer forecast on later dates.
 The joint change question needs a forecast before the second start,
 with recent tempo and sound arrival checked on new localized pairs.
 
+In the [one-second forecast](../../experiments/shared-tempo-audit/field-result.md)
+([#2712](https://github.com/DenisSergeevitch/whales2human/pull/2712), @nekutsy), adding the first two gaps to recent history and prior movement
+raised log RMSE 10.71% on 161 marked returns. Screening sub-ms openings
+after scoring gave a 1.36% gain. An older opening still beat the current
+one on the comparable cases. Verify very short intervals against audio.
+
 The [projected collision test](projected-clash.md) could not reliably beat a constant delay on three dates.
 
 ## When both voices return

@@ -94,6 +94,8 @@ This test was able to see something. An accent of half a unit's own mean manner 
 
 It also bears on a doubt about the Caribbean. There the days of a group are often close together, so its members and its accent cannot be told apart. The families off Greece were met in the same way. If single voices made the link, it should show here, and it does not.
 
+**Note, 24 December 2026.** [T-2603](five-six-elsewhere.md) scored only fives against sixes, on the same two tables and with all dates of a group pooled. There the last gap does go together inside clans: +.53 in 30 groups (p .003). In the Greek families alone it is +.42 (p .34), so this does not overturn the Greek result above.
+
 ## Two rivals: the naming of clans, and time
 
 Clans were named by the types of calls that groups share. That could put groups with like calls together at several lengths at once, and so make the link by itself. And a clan could sound alike only because it was recorded in the same few years. A fourth plan, frozen before the score, tested both on the Pacific calls. They had been used before, so this can break the finding and cannot confirm it anew.
