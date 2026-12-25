@@ -22,7 +22,7 @@ A call that starts fast is mostly made on the way down off Dominica ([W02](../..
 | Rhythm | .136 |
 | Rhythm and sound | .122 |
 
-Where it said 90% or more, 98.9% of 273 calls were going down. On tags of May 2018, with nothing refitted, 23 of 23. These are one clan's whales, and the known rule carries most of this.
+Where it said 90% or more, 98.9% of 273 calls were going down. On tags of May 2018, with nothing refitted, 23 of 23. (Correction, 25 December: for these tags we took the loudest caller for the wearer. The worksheets show that 4 of the 76 calls were another whale's. With the right calls 29 of 76 still went down and the 23 are the same.) These are one clan's whales, and the known rule carries most of this.
 
 ## At sea it finds decoys as well
 
