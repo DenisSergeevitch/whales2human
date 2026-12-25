@@ -1221,7 +1221,7 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-20 in [#297](https://github.com/DenisSergeevitch/whales2human/pull/297). No discovery changed. In [pair distance](theories/current/pair-range.md), no bout of codas linked between two tags was scored as closing (0 of 12). Opposite caller credits gave nearly equal delays, so timing cannot confirm which tagged whale called. If one whale made those codas, a real approach would be fitted as clock drift, so the score does not exclude closing and does not show fixed geometry. (Earlier version of this entry: "showed the whales closing in (0 of 12)".)*
 
-*Reviewed 2026-12-21 in [#447](https://github.com/DenisSergeevitch/whales2human/pull/447). No discovery changed. The [complete file and boundary check](theories/current/guadeloupe-remaining.md) found disjoint histories beyond the original 25 minutes. None qualified for the timing forecast.*
+*Reviewed 2026-12-21 in [#447](https://github.com/DenisSergeevitch/whales2human/pull/447). No discovery changed. The [complete file and boundary check](theories/current/guadeloupe-remaining.md) found disjoint histories beyond the original 25 minutes. None qualified for the timing forecast. Updated 2026-12-25 with checksums, counts per file and join and the [rows of the 14 separate pairs](experiments/guadeloupe-pairs.tsv). All totals came out the same.*
 
 *Reviewed 2026-12-23 in [#2372](https://github.com/DenisSergeevitch/whales2human/pull/2372). No discovery changed. [Roll and rhythm](theories/failed/roll-and-rhythm.md) uses earlier Dominica dates. Roll-specific timing slopes lost to both the additive model and holding direction.*
 

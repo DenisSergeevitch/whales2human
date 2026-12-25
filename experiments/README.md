@@ -8451,6 +8451,31 @@ Only the joined windows restrict the fourth pulse to [20,40) s.
 The original-file measurement and the recut windows
 reuse the same recording.
 
+**Without the archive.** [The program for the rows](guadeloupe_rows.py)
+adds up the committed tables, compares the 25 files of PR 188 with
+its own list and byte ranges, checks the 240 counter steps and works
+out the 14 pairs again from their eight marks. It needs no audio:
+
+```sh
+python3 -I experiments/guadeloupe_rows.py check
+```
+
+To measure the 14 pairs again from the sound, fetch only the six
+files that hold them (193 MB, by byte range, each checked against its
+SHA-256). The archive can take a minute or more to answer each request:
+
+```sh
+python3 -I experiments/guadeloupe_rows.py pairs | diff - experiments/guadeloupe-pairs.tsv && echo same
+```
+
+The two tables of counts come from the three outputs of the full replay
+above: `guadeloupe_rows.py counts files.jsonl joins.jsonl decoy.jsonl`.
+To check extracted WAVs against the list:
+
+```sh
+awk -F'\t' 'NR > 1 {print $2 "  " $1}' experiments/guadeloupe-members.tsv | sha256sum -c
+```
+
 ## Guadeloupe echoes
 
 [Path check](../theories/current/guadeloupe.md) · [Plan](guadeloupe-plan.md) ·

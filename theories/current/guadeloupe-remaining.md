@@ -8,7 +8,8 @@ requires 10–100 ms. All three histories ended before the join.
 We got exactly those pairs even with the wrong second half.
 
 [Original study](guadeloupe.md) · [Plan before joining](../../experiments/guadeloupe-remaining-plan.md)
-· [Replay](../../experiments/README.md#guadeloupe-file-cuts) ·
+· [Replay](../../experiments/README.md#guadeloupe-file-cuts)
+· [Rows and counts](#rows-and-counts-for-checking-without-the-archive) ·
 [Le Gall, Ponchart and Menut, IFREMER, S188G](../../SOURCES.md#s188g-guadeloupe-echoes).
 
 ## Why the file cuts matter
@@ -99,7 +100,50 @@ replacement. It cannot remove every later consequence of a filter
 transient. The other three original pairs lay outside these central
 windows. Removing any one window still leaves zero close approaches.
 
-## A second time check
+## Rows and counts, for checking without the archive
+
+[The review](https://github.com/DenisSergeevitch/whales2human/pull/447#pullrequestreview-6453443502)
+asked for these. The plan had said that no per-event rows would be
+committed. They were made on 25 December 2026 by streaming the ZIP
+([S188G](../../SOURCES.md#s188g-guadeloupe-echoes)) again and running
+the programs above unchanged. Every total on this page came out the same.
+
+- [All 241 files](../../experiments/guadeloupe-members.tsv): SHA-256,
+  byte range in the ZIP and sample counter. The 25 files of PR 188
+  have the values listed there.
+- [Counts per file](../../experiments/guadeloupe-file-counts.tsv) and
+  [per join](../../experiments/guadeloupe-join-counts.tsv), the 230
+  wrong neighbors included.
+- [The 14 separate pairs](../../experiments/guadeloupe-pairs.tsv): the
+  eight mark starts and lags, both periods, the projected gap and the
+  reason for passing or failing.
+
+| File, UTC | A4 | B4 | Lag separation, ms | Projected gap, ms | History screen |
+| --- | ---: | ---: | ---: | ---: | --- |
+| 13:53 | 3,538,464 | 3,650,656 | 2.80 | +386.75 | fails, lags too close |
+| 13:53 | 3,650,656 | 3,677,600 | 2.80 | +170.50 | fails, lags too close |
+| 13:53 | 3,677,600 | 3,778,656 | 2.80 | +349.25 | fails, lags too close |
+| 13:53 | 3,778,656 | 3,814,560 | 2.77 | +196.50 | fails, lags too close |
+| 13:53 | 3,814,560 | 3,898,016 | 2.77 | +269.75 | fails, lags too close |
+| 13:53 | 3,898,016 | 3,947,488 | 2.73 | +249.50 | fails, lags too close |
+| 13:55 | 9,550,944 | 9,638,688 | 6.31 | +797.00 | pass |
+| 13:55 | 9,638,688 | 9,680,800 | 6.31 | −273.00 | pass |
+| 14:25 | 8,731,936 | 8,734,624 | 1.35 | −138.00 | fails, lags too close |
+| 14:25 | 8,861,344 | 8,903,456 | 12.18 | +656.25 | pass |
+| 14:37 | 13,013,728 | 13,073,952 | 5.76 | +236.50 | pass |
+| 14:37 | 13,073,952 | 13,141,856 | 5.71 | +284.50 | pass |
+| 14:41 | 14,762,272 | 14,775,328 | 4.84 | +422.00 | pass |
+| 15:41 | 9,600,096 | 9,631,456 | 1.99 | +152.50 | fails, lags too close |
+
+A4 and B4 are the starts of the last marks, in samples at 256 kHz from
+zero at the start of the file. The lag separation is the distance between
+the two ranges of delays. It must be at least 4 ms. "Pass" means that the
+pair passed the history screen. It then still needed a projected gap of
+10–100 ms. No pair had one, also not among the eight that failed: the
+smallest is 138 ms. The rows are not independent: the six at 13:53 come
+from the same two series of marks.
+
+## A second time check, found after the plan
 
 After the plan, [@vezmenov pointed out a sample counter](https://github.com/DenisSergeevitch/whales2human/pull/447#issuecomment-7900007979)
 in the RIFF comments. We [parsed the chunks](../../experiments/guadeloupe_sequence.py)
