@@ -1,0 +1,45 @@
+# T-2972 · Ascent vs. Descent Transit Click-to-Click Timing Jitter Across Seven Regions (`S429C`)
+
+- **PR:** [#2972](https://github.com/DenisSergeevitch/whales2human/pull/2972) (`@kviz781`)
+- **Stage:** Stage 3 (within-dive transit click-to-click timing stability across 7 regions; zero listener claim)
+- **Frozen plan:** [`experiments/s429c-ascent-descent-click-jitter/plan.md`](../../experiments/s429c-ascent-descent-click-jitter/plan.md) (committed and pushed at `e669dc31b` before scoring)
+- **Verdict:** **`TRANSIT_JITTER_ASYMMETRIC`** — during strict transit (`0 <= z <= 0.75 * max_dive_z`) of deep foraging dives (`max_dive_z >= 200 m`), using strictly consecutive full-record `usual()` click triples so boundary crossings cannot inject artificial jumps, click-to-click relative timing jitter (`SD(diff(ln ICI)) / sqrt(2)`) is systematically **higher on ascent (`0.0650`) than on descent (`0.0557`)** across `107` listed `S429C` tags (`602` dives, `d_tag = +0.1014`, `69/107` positive, `p_tag = 0.0045`, `95% CI [+0.0294, +0.1741]`, `6/7` regions positive, equal-region `+0.1695`, `p_reg = 0.0469`). The asymmetry strengthens under depth-matched mid-water transit (`G1`, `200..0.75 z_max`: `+0.1372`, `p_tag = 0.0006`) and under robust `MAD` (`G2`: `+0.3416`, `95/107` tags positive, `p_tag = 0.0001`).
+
+## 1. Motivation and Scope
+
+Earlier `S429C` studies showed that ascending transit clicks run slightly faster ([T-2463](ascent-descent-click-pace.md)) and include more extended click pauses ([PR #2960](https://github.com/DenisSergeevitch/whales2human/pull/2960), still open). Here we test a third, orthogonal property of transit echolocation: **short-timescale click-to-click relative timing stability** (`SD(diff(ln ICI)) / sqrt(2)` across consecutive raw-record `usual()` click triples), comparing ascent vs. descent within the same dive.
+
+## 2. Dataset, Filtering, and Verification
+
+- **Sources:** Pinned `S429C` `clall.txt` (`26606776...`) and `ListOfTagsUsed.txt` (`47565640...`), SHA-256 verified at runtime (never committed).
+- **Consecutive-triple hygiene:** Uniform `usual()` applied to every tag; differences `ln(ici_2) - ln(ici_1)` computed only on three consecutive clicks in the full dive record that all lie inside the depth band with both intervals in `(0.20, 2.50] s`.
+- **Self-test & independent verification:**
+  - `score.py --self-test`: equal jitter gave `d_tag = -0.0028` (`p_tag = 0.7465`); planted `1.5x` ascent jitter gave `+0.4080` (vs `ln 1.5 = 0.4055`, `p_tag = 0.0001`); double-boundary-crossing constant-ICI dive gave `1.194e-15` jitter.
+  - Independent pure-Python stdlib `check.py` (zero `numpy`/`scipy`) verified all 4 cohorts and equal-region means to `max abs diff = 2.776e-17 < 1e-9`.
+
+## 3. Frozen Results (Seed `20261224`)
+
+| Cohort / Guard | Tags | Dives | Mean Descent Jitter | Mean Ascent Jitter | `d_tag` (`ln(asc / desc)`) | Pos / Total | `p_tag` | 95% Tag Bootstrap CI |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| **`P1` transit `SD` (listed)** | **107** | **602** | **0.0557** | **0.0650** | **`+0.1014`** | **69 / 107** | **`0.0045`** | **`[+0.0294, +0.1741]`** |
+| `G1` mid-water `200..0.75 z_max` | 106 | 606 | 0.0533 | 0.0646 | `+0.1372` | 70 / 106 | `0.0006` | `[+0.0628, +0.2096]` |
+| `G2` transit `MAD` (listed) | 107 | 602 | 0.0218 | 0.0319 | `+0.3416` | 95 / 107 | `0.0001` | `[+0.2831, +0.4022]` |
+| `G3` all `clall.txt` tags (incl. sonar-exposed unlisted tags) | 138 | 834 | 0.0612 | 0.0763 | `+0.1531` | 98 / 138 | `0.0001` | `[+0.0917, +0.2167]` |
+
+### Regional Breakdown (`P1`, 6/7 Regions Positive; Equal-Region Mean `+0.1695`, Exact `p_region = 0.0469`)
+
+| Region | Tags | Mean `d_tag` | Pos / Total Tags |
+| --- | ---: | ---: | ---: |
+| Azores | 28 | `+0.1484` | 19 / 28 |
+| Delaware | 7 | `+0.2149` | 5 / 7 |
+| Dominica | 31 | `+0.0316` | 18 / 31 |
+| GoM | 21 | `-0.0403` | 9 / 21 |
+| Kaikoura | 6 | `+0.1024` | 5 / 6 |
+| Mediterranean | 5 | `+0.5318` | 5 / 5 |
+| Norway | 9 | `+0.1980` | 8 / 9 |
+
+## 4. Interpretation and Limits
+
+1. **Less regular click-to-click timing on ascent (zero listener claim):** Across six of seven regions (`GoM` is the sole negative exception at `-0.0403`), ascending transit clicks exhibit ~`10.7%` higher `SD`-based relative jitter (`+0.1014` log-ratio) and ~`40.7%` higher `MAD`-based core jitter (`+0.3416`, `95/107` tags) than descending clicks. Because the effect strengthens under mid-water depth-matching (`200..0.75 z_max`: `+0.1372`, `p = 0.0006`), it is not a near-surface edge artifact.
+2. **Possible explanations (not separated here):** Higher ascent jitter could reflect looser echolocation tracking when returning to the surface, intermittent switching between regular clicks and slower/social/ascent clicks, or higher missed-click / off-axis SNR fluctuations on ascent.
+3. **Next evidence needed:** Replicate on raw-audio DTAG deployments with verified click detections (ruling out missed clicks or SNR-driven detection jitter) and synchronous pitch/stroke rate.
