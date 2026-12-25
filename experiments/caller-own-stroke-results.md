@@ -2,8 +2,11 @@
 
 [Plan](caller-own-stroke-plan.md) (commit `978d4fb`) · [scorer](caller_own_stroke.py) (development selection and `FROZEN_CUE = "C1"` committed in `8d23563` before the held run) · [result page](../theories/failed/caller-own-stroke.md)
 
+The four commits of the plan, scorer, held run and first post hoc round are timestamped between 11:44 and 11:53 on one day. Git shows their order, not when each step was done.
+
+`$D` is a local copy of the source files listed in SOURCES.md, holding `S01/retag.csv` (S19A) and `S06/` (the prh files).
+
 ```sh
-D="$HOME/whales-data"
 python3 -I experiments/caller_own_stroke.py --retag "$D/S01/retag.csv" --tags "$D/S06" --held
 ```
 
@@ -119,13 +122,13 @@ The recount copies the date split, the release cutoffs and the edge rule from th
 
 ## Post hoc after independent review
 
-These were written and run after the held result and after review. They do not change the planned verdict.
+These were written and run after the held result and after review. They do not change the planned verdict. *After a second review*, section D was withdrawn and the readings of B and C were corrected (notes below).
 
 ```sh
 python3 -I experiments/caller_own_stroke_posthoc.py --retag "$D/S01/retag.csv" --tags "$D/S06"
 ```
 
-Output (per-tag load lines omitted; they match the main run except sw106a, which has 56 development points and 93 edge skips under A):
+Output (per-tag load lines omitted; they match the main run except sw106a, which has 56 development points and 93 edge skips under A; sw134a keeps its 2):
 
 ```
 ## A. Plan reading of the edge rule: finite samples in (t-21, t+12]
@@ -150,9 +153,6 @@ total points 1042; C1+ 274; C2+ 128; mean Y 0.947
   2016-05-12: cue+=30 residual difference -0.1091  raw difference -0.1804
   2016-05-13: cue+=13 residual difference +0.1593  raw difference +0.2699
   equal-date mean residual difference -0.0556 log units, 95% t-interval -0.1641 to +0.0528 (7 dates)
-
-## D. Ceiling of the planned score
-  frozen cue coefficient b = -0.0098; held cue share p = 0.263; largest possible gain p*b^2 = 0.000025 (reached only if the true effect equals b)
 
 ## C. Proxy check: detrended pitch RMS (deg) in 10 s windows over whole records
   tag: surface (depth < 10 m) | steep descent or ascent (|v| > 0.8 m/s, depth > 50 m) | deep level (|v| < 0.2, depth > 300 m)
@@ -181,8 +181,31 @@ total points 1042; C1+ 274; C2+ 128; mean Y 0.947
   sw134a:  1.16 (n=1433) |  2.12 (n=453) |  1.99 (n=195)
 ```
 
+This output was rerun after section D was removed from the script and is unchanged otherwise.
+
 Reading:
-- A: the plan's own edge rule gives the same held counts and gain.
-- D: the most the frozen model could ever gain (0.000025) is below the 95th percentile of the rotation null (0.00006). The HELD branch of the plan rule was out of reach once the development fit gave a near-zero coefficient. This was not foreseen in the plan.
-- B: estimated freely, pitch variability after an own coda is 0.056 log units lower than the frozen rival expects (about 5%). The across-date 95% interval runs from −0.164 to +0.053, with 5 of 7 dates negative. Effects of up to about ±15% are neither shown nor excluded.
-- C: the proxy is about 2–3° in steep descents and at deep level alike. At the surface it ranges from 0.8° to 9.6° by tag. It does not separate active descent from level swimming, and it is dominated by surface motion on some tags. It is pitch variability, not a validated stroke measure.
+- A: the plan's own edge rule gives the same held counts and gain. The scorer's t + 15 rule removed a single sw106a point more than the plan's rule.
+- B: estimated freely, pitch variability after an own coda is 0.056 log units lower than the frozen rival expects (about 5%). The across-date 95% interval runs from −0.164 to +0.053 (about −15% to +5%), with 5 of 7 dates negative. Effects in that range are neither shown nor excluded.
+- C: the measure is about 2–3° in steep descents and at deep level alike. At the surface it ranges from 0.8° to 9.6° by tag. Whales stroke in both of the deep states ([T-1335](../theories/failed/swim-rhythm.md) measured 0.155–0.235 Hz in steady descents and ascents), so this table cannot say whether the measure tracks strokes. See R3 below.
+
+*Replaced after the second review:*
+- Section D printed "frozen cue coefficient b = -0.0098 … largest possible gain p*b^2 = 0.000025 (reached only if the true effect equals b)", and the reading said: "the most the frozen model could ever gain (0.000025) is below the 95th percentile of the rotation null (0.00006). The HELD branch of the plan rule was out of reach". p·b² is the gain when the true effect equals b, not a ceiling: the gain grows with the true effect. −0.0098 is the refit under A; the frozen coefficient is −0.0095. The form needs p(1 − p). Section D is removed from the script; R1 below replaces it.
+- B: "Effects of up to about ±15%". The interval is about −15% to +5%.
+- C: "It does not separate active descent from level swimming … It is pitch variability, not a validated stroke measure." The table could not show the first part.
+
+## Post hoc after a second independent review
+
+Written and run after the second review ([caller_own_stroke_review.py](caller_own_stroke_review.py)). R4 was added on 25 December 2026, after the other parts had been run, for two data checks merged meanwhile. None of this changes the planned verdict. Points, models and the rotation null are the scorer's, as run.
+
+```sh
+python3 -I experiments/caller_own_stroke_review.py --retag "$D/S01/retag.csv" --tags "$D/S06"
+```
+
+About 10 s. Expected output: [caller-own-stroke-review-output.txt](caller-own-stroke-review-output.txt).
+
+- **R1 Power.** The frozen cue coefficient is b = −0.00947 and the held cue share p = 0.263, so p(1 − p) = 0.194. For a true held effect β (log units), the planned gain is about p(1 − p)(2βb − b²). It is zero at β = b/2 = −0.0047 and then grows by about 2|b|p(1 − p) = 0.0037 per log unit (0.0023 exactly for the frozen models on these points). At β = b it is 0.000017. With β added to every held outcome that has the cue, and the planned score, the scorer's rotation null (999 draws, seed 20261223) and the placebo rerun: β = 0 reproduces the planned run (−0.00009, 3/7, p .269). β = −0.025 gives −0.00003 (p .134, not held). β = −0.05 gives +0.00002 on 5/7 (p .053: inconclusive). β = −0.06 gives +0.00005 on 5/7 (p .034, placebo −0.00055: HELD), and so does every larger effect tried. In free terms, a pass needed a held effect of about −0.11 log units (−0.106 missed, −0.116 passed): about twice the estimate of B and inside its interval. Weakly powered, not impossible.
+- **R2 Disputed credits.** The rule of T-1938's R5 (same click count, every ICI within 2 ms, a shared tag-to-tag offset) flags 102 own codas, 51 pairs: 37 on sw119a/b, 8 on sw090a/b and 6 on sw091a/b. T-1335 removed the same list. Without them 80 development and 10 held cue labels change. Development still picks C1 (C1 −0.00037, C2 −0.00024), the coefficient is −0.0086, and the held gain is −0.00006 on 4/7 dates. NOT HELD (G ≤ 0, so no rotation was needed).
+- **R3 What the outcome tracks.** In the outcome windows of all 4,231 points, a median 61% of the detrended pitch variance lies in a 0.12–0.30 Hz band that contains T-1335's stroke rates, 10% below and 12% above. Deeper than 10 m it is 71% in the band. At the surface (1,230 points) it is 43%, with 28% above 0.30 Hz. The outcome's Spearman correlation with stroke-band pitch RMS is +.86 (+.79 at the surface). With stroke-band dorso-ventral acceleration (Aw z) RMS it is +.49 (+.41 at the surface, +.57 deeper). Free held effects of the cue: stroke-band pitch −0.078 (−0.194 to +0.038, 5/7 negative), stroke-band Aw z −0.059 (−0.242 to +0.125, 4/7), with the two prior windows of the rival measured like the outcome. With the planned rival unchanged: −0.095 (−0.222 to +0.031) and −0.002 (−0.296 to +0.292). So the outcome is mostly stroke-band pitch motion, but it agrees only loosely with the accelerometer. Whether it tracks strokes is open.
+- **R4 Posture in doubt.** On ten S06 files the published whale frame drifts within dives ([drifting posture](../discoveries/drifting-posture.md), #2647). Nine are scored here: sw106b, sw114b, sw061b and sw090a in development, sw091a, sw100a, sw103a, sw133a and sw134a held. sw115b (held) is off by about 74° throughout (same page). sw106b, sw114b and sw119b have one wrong axis sign, which corrupts heading but not pitch ([compass repair](../discoveries/compass-repair.md), #1613). Without these 11 tags, 1,388 development points on 6 dates and 363 held points on 3 dates remain. On them the development cue helps (C1 +0.00127, C2 −0.00076; coefficient −0.0811). But the held gain is −0.00024, positive on 1 of 3 dates: NOT HELD. The free held effect is −0.035 (−0.310 to +0.240). On the remaining tags the outcome's correlation with stroke-band Aw z is +.56.
+
+Not checked: the pressure faults audited in [#2032](https://github.com/DenisSergeevitch/whales2human/pull/2032). Depth and vertical speed are rival features here, and depth splits R3.

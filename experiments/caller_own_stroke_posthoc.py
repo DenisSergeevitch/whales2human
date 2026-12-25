@@ -1,6 +1,6 @@
 """Post hoc checks for caller-own-stroke, written after independent review.
 
-None of these changes the planned verdict. They answer four review points:
+None of these changes the planned verdict. They answer three review points:
  A. the plan says samples must be finite in (t-21, t+12], while the scorer also
     required t+15 (for the secondary window). Rerun the selection and the held
     gains under the plan's reading.
@@ -9,7 +9,14 @@ None of these changes the planned verdict. They answer four review points:
     frozen rival, and give an across-date interval.
  C. proxy validity: is detrended pitch RMS larger during steep descent (active
     fluking) than at the surface? 10 s windows over every whole record.
- D. development check of the frozen-coefficient ceiling: p * b^2.
+
+Withdrawn after a second independent review: section D printed p * b^2 as "the
+largest possible gain". It is the gain when the true held effect equals b, not a
+ceiling; it used p instead of p(1-p) and the coefficient refitted under A (-0.0098)
+instead of the frozen one (-0.0095). The power check is now R1 of
+caller_own_stroke_review.py. Also after that review: whales stroke in steep descents
+and in level swimming at depth alike, so table C cannot say whether the measure
+tracks strokes (see R3 there).
 
     python3 -I experiments/caller_own_stroke_posthoc.py --retag RETAG.csv --tags S06_DIR
 """
@@ -62,11 +69,6 @@ def main():
     tq = stats.t.ppf(0.975, len(coefs) - 1)
     print(f"  equal-date mean residual difference {m:+.4f} log units, 95% t-interval "
           f"{m - tq * se:+.4f} to {m + tq * se:+.4f} ({len(coefs)} dates)")
-    b = ms[1][2][-1] / ms[1][1][-1]
-    p = np.mean([q["C1"] for q in hpts])
-    print("\n## D. Ceiling of the planned score")
-    print(f"  frozen cue coefficient b = {b:+.4f}; held cue share p = {p:.3f}; "
-          f"largest possible gain p*b^2 = {p * b * b:.6f} (reached only if the true effect equals b)")
 
     print("\n## C. Proxy check: detrended pitch RMS (deg) in 10 s windows over whole records")
     print("  tag: surface (depth < 10 m) | steep descent or ascent (|v| > 0.8 m/s, depth > 50 m) | "
