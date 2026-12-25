@@ -1,0 +1,37 @@
+observer lines 7862; rows of mammals marked present / absent 2858 496
+  Physeter: lines with an absent row beside a present one 213, lines with an absent row only 16
+  Orcinus: lines with an absent row beside a present one 176, lines with an absent row only 28
+
+== all rows (as lines.py): trips 134, watched lines 5343, sperm whale lines 1521, killer whale lines 1129
+watched arrivals after two or more lines in 48 h 278, with sperm whales in the 48 h before 128, comparison index lines 1066
+next   arrivals 107 in 47 trips, lines 405, sperm whales at 158; comparison 967, lines 4338
+    all                      arrivals  107 noted 0.398 expected 0.447 missing +0.11 (-0.01 to +0.22)
+    without killer whales    arrivals  102 noted 0.333 expected 0.438 missing +0.24 (+0.10 to +0.37)
+    with killer whales       arrivals   73 noted 0.533 expected 0.467 missing -0.14 (-0.38 to +0.07)
+    within 20 km             arrivals   67 noted 0.510 expected 0.486 missing -0.05 (-0.27 to +0.14)
+    with a bird              arrivals   87 noted 0.444 expected 0.494 missing +0.10 (-0.05 to +0.25)
+same   arrivals 128 in 48 trips, lines 128, sperm whales at 73; comparison 1066, lines 1066
+    all                      arrivals  128 noted 0.570 expected 0.463 missing -0.23 (-0.43 to -0.04)
+late   arrivals 117 in 46 trips, lines 478, sperm whales at 183; comparison 921, lines 3889
+    all                      arrivals  117 noted 0.375 expected 0.408 missing +0.08 (-0.07 to +0.22)
+mirror arrivals 86 in 42 trips, lines 133, sperm whales at 54; comparison 709, lines 1142
+    all                      arrivals   86 noted 0.397 expected 0.428 missing +0.07 (-0.17 to +0.26)
+extra: without killer whales, expected share learned from such lines only: arrivals 102 noted 0.333 expected 0.402 missing +0.17 (+0.02 to +0.32)
+extra: all next lines, comparison windows end where killer whales come: arrivals 107 noted 0.398 expected 0.419 missing +0.05 (-0.11 to +0.19)
+
+== present only: trips 134, watched lines 5340, sperm whale lines 1505, killer whale lines 1101
+watched arrivals after two or more lines in 48 h 282, with sperm whales in the 48 h before 128, comparison index lines 1063
+next   arrivals 107 in 46 trips, lines 405, sperm whales at 159; comparison 964, lines 4332
+    all                      arrivals  107 noted 0.399 expected 0.450 missing +0.11 (-0.01 to +0.23)
+    without killer whales    arrivals  102 noted 0.335 expected 0.443 missing +0.24 (+0.11 to +0.38)
+    with killer whales       arrivals   74 noted 0.530 expected 0.469 missing -0.13 (-0.39 to +0.09)
+    within 20 km             arrivals   68 noted 0.510 expected 0.483 missing -0.05 (-0.28 to +0.14)
+    with a bird              arrivals   67 noted 0.465 expected 0.534 missing +0.13 (-0.02 to +0.29)
+same   arrivals 128 in 48 trips, lines 128, sperm whales at 73; comparison 1063, lines 1063
+    all                      arrivals  128 noted 0.570 expected 0.448 missing -0.27 (-0.50 to -0.08)
+late   arrivals 117 in 46 trips, lines 482, sperm whales at 184; comparison 917, lines 3882
+    all                      arrivals  117 noted 0.377 expected 0.412 missing +0.09 (-0.07 to +0.23)
+mirror arrivals 82 in 42 trips, lines 126, sperm whales at 50; comparison 710, lines 1146
+    all                      arrivals   82 noted 0.374 expected 0.437 missing +0.14 (-0.08 to +0.32)
+extra: without killer whales, expected share learned from such lines only: arrivals 102 noted 0.335 expected 0.403 missing +0.17 (+0.02 to +0.32)
+extra: all next lines, comparison windows end where killer whales come: arrivals 107 noted 0.399 expected 0.417 missing +0.04 (-0.12 to +0.19)
