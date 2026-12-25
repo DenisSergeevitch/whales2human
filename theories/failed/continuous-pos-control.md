@@ -57,6 +57,8 @@ Random quiet-period pseudo-exposure FPR (`1,000` draws, seed `0`, Gate 2 limit `
 
 ## Power and minimum detectable effect size (`MDE80`)
 
+At 25% planted deletion, [follow-up #2383](../../experiments/continuous-pos-control-full-gate/README.md) found 498/500 passes of the four count checks and 405/500 after also requiring a positive held-out log-loss gain on the same simulated draws.
+
 Planted buzz thinning on real untouched pure `Baseline` recordings under the frozen rule (`>= 20` usable contiguous baseline minutes after 5 prior baseline minutes, capped at 41 min per tag) draws from **32 clusters** (**9** in `S23`, **14** in `S148M 16–17`, **9** in `S160W`; **40 tags**, **1,640 minutes** total — distinct from the **27-cluster** FPR pool above). These power windows average **51.25 min/cluster** (median `41`, range `41–123`; `41.00` in `S23`, `46.86` in `S148M`, `68.33` in `S160W`), compared with **122.21 min/cluster** (`3,422 / 28`, median `123`, range `16–245`) in the real active exposures. Each cell runs `500` replicates (seed `0`) in the frozen primary script, comparing **realistic lag-propagated thinning** (silenced buzzes enter `b1..b5` at subsequent minutes, lowering later `E` alongside `O`) against **non-propagated thinning** (diagnostic only).
 
 ### Expected `O/E` per retention level (32-cluster power pool, 2,000 draws)

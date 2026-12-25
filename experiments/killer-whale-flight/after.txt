@@ -1,0 +1,35 @@
+second count of the planned number                         +0.45 m/s  p 0.0023  +0.91 +0.06 +0.03 +0.82 +1.63 +1.17 -1.06 +0.04
+noise trials, same method                                  +0.35 m/s  p 0.0437  +0.95 +0.30 +0.05 +0.47 -0.04
+noise trials, one row later                                +0.21 m/s  p 0.1901  +0.68 -0.01 +0.33 +0.05 +0.02
+pilot sound, only the five whales that heard both: +0.76 p 0.0001
+median whale instead of the mean                           +0.44 m/s  p 0.0020  +0.91 +0.06 +0.03 +0.82 +1.63 +1.17 -1.06 +0.04
+each of the last three steps used for the forecast         +0.55 m/s  p 0.0003  +1.02 +0.15 +0.14 +0.77 +1.66 +1.28 -0.79 +0.13
+last step and made good                                    +0.55 m/s  p 0.0001  +1.01 +0.13 +0.17 +0.78 +1.65 +1.29 -0.78 +0.14
+own mean only                                              +0.50 m/s  p 0.0035  +0.88 +0.23 -0.21 +0.54 +1.73 +0.93 -0.24 +0.18
+ordinary windows within 2 h of a sound only                +0.52 m/s  p 0.0000  +0.84 +0.03 +0.18 +0.95 +1.66 +1.23 -0.92 +0.18
+ordinary windows within 4 h of a sound only                +0.51 m/s  p 0.0001  +0.81 -0.00 +0.17 +0.99 +1.67 +1.25 -0.86 +0.04
+one row earlier                                            +0.01 m/s  p 0.9642  -0.05 -0.08 +0.02 +0.06 +1.10 -0.16 -1.05 +0.22
+one row earlier, each step used                            +0.00 m/s  p 0.9994  -0.09 -0.22 +0.18 +0.14 +1.00 -0.06 -1.09 +0.15
+one row later                                              +0.58 m/s  p 0.0002  +1.46 +0.25 -0.38 +1.14 +1.26 +1.78 -0.39 -0.47
+single 5-minute steps, forecast from the 15 minutes before the sound, or before that step for steps ahead of it
+  step -15 to -10 min, forecast from its own 15 min before +0.26 m/s  p 0.0660  -0.14 +0.18 +0.55 +0.02 +0.23 +0.04 +0.91 +0.31
+  step -10 to -5 min, forecast from its own 15 min before  +0.11 m/s  p 0.4388  +0.10 +0.58 -0.47 -0.38 +0.43 -0.34 +0.52 +0.44
+  step -5 to 0 min, forecast from its own 15 min before    -0.29 m/s  p 0.0447  -0.54 -0.15 -0.55 +0.07 +0.04 -0.59 -0.72 +0.13
+raw path speed: under pilot sound 1.46, noise 1.38, all other steps 0.95 m/s
+direction score, pilot against noise with order in the model: -82.1 (se 35.5)
+  without oo21_184a -97.7 (se 33.5)
+  without oo21_189a -129.1 (se 22.9)
+  without oo21_199a -82.0 (se 36.1)
+  without oo21_202b -64.9 (se 39.6)
+  without oo22_228a -73.0 (se 33.0)
+  without oo23_181a -59.7 (se 48.2)
+  without oo23_181b -80.9 (se 36.1)
+  without oo23_188a -75.2 (se 33.6)
+change of the direction score from the first to the second sound
+   oo21_184a PW then Noise -62
+   oo21_189a Noise then PW -38
+   oo22_228a PW then Noise -12
+   oo23_181a Noise then PW -277
+   oo23_188a PW then Noise -30
+third step minus first under pilot sound +0.53 m/s, p 0.0047 [ 2.13  0.45 -1.33  1.17 -0.21  1.93  0.83 -0.75]
+first 5 minutes: limit 0.28 m/s; a steady gain of 0.45 (0.75) from the first second would pass it in 89% (100%)
