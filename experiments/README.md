@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-2974 · Bottom-phase search-click interval skewness (`S429C`)](s429c-bottom-click-rate-skewness/plan.md) · [`score.py`](s429c-bottom-click-rate-skewness/score.py) · [`check.py`](s429c-bottom-click-rate-skewness/check.py) · [Report](../theories/current/s429c-bottom-click-rate-skewness.md).
+
 [T-2717 · Mauritius optical-table eligibility](mauritius-optical-coverage/README.md) · [Report and independent review](../theories/current/mauritius-optical-coverage.md). Video review deferred pending specific permission; optical-only replay.
 
 [Replay the four-second phase forecast](../theories/current/phase-history.md#replay) on 18 SADEON files.
