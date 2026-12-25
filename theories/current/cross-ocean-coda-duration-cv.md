@@ -36,4 +36,16 @@ If a coda's `m` inter-click intervals varied independently around their template
 
 Relative coda duration variability does **not** shrink as `m^{-1/2}` (`b = −0.50`) with increasing click count: both Pacific `S02` (`+0.2157`, `80` dates, `p(−0.5) = 0.0001`) and Caribbean `S01` (`+0.9059`, `9` dates, `p(−0.5) = 0.0039`) strongly reject independent-gap averaging and survive both `min_ICI > 0.050 s` and `IQR` guards, with Mediterranean `S782M` (`clean`, `5` dates) showing the same positive sign (`+0.2502`).
 
-**Key caveat (multi-caller pooling):** `S02`, `S782M`, and `S01` pool unidentified callers within each `(date, group, coda_type)` cell, while single-wearer `S19A` has only `1` qualifying multi-length date (`0` at `>50 ms`). Consequently, `b > −0.50` can reflect **both** within-caller whole-coda tempo scaling (rubato) **and** between-caller or between-subtype tempo mixtures inside longer coda-type labels. Separating single-caller whole-coda tempo coherence from caller mixtures requires `>= 10` multi-length single-caller dates with independent localization.
+**Key caveat (multi-caller pooling):** `S02`, `S782M`, and `S01` pool unidentified callers within each `(date, group, coda_type)` cell, while single-wearer `S19A` has only `1` qualifying multi-length date (`0` at `>50 ms`). Consequently, `b > −0.50` in the cross-length slope can reflect **both** within-caller whole-coda tempo scaling (rubato) **and** between-caller or between-subtype tempo mixtures inside longer coda-type labels. Separating single-caller cross-length scaling from caller mixtures requires `>= 10` multi-length single-caller dates with independent localization.
+
+## Post-Hoc Diagnostics (Added 2026-12-25 After Review by `@solucas1`)
+
+*Chosen after seeing the frozen results above:*
+
+1. **Empirical independent-gap shuffle null replaces `-0.50`:** The theoretical `-0.50` slope assumes equal gap lengths and equal gap noise across coda types. Shuffling each gap independently across codas inside each cell (1,000 shuffles) gives an empirical independent-gap slope of **`-0.06`** in `S02` (observed `+0.216`, difference **`+0.28`**, 95% CI `[+0.18, +0.37]`) and **`+0.22`** in `S01` (observed `+0.906`, difference **`+0.69`**, 95% CI `[+0.40, +1.04]`), with `0/1,000` shuffles reaching the observed slope in either archive. The conclusion that gaps are not independent holds strongly against empirical gap shuffling, though comparing against `-0.50` overstates the magnitude.
+2. **Within-cell variance ratio (`Var(duration) / sum_k Var(ICI_k)`, independent gaps = `1.0`, codas with `m >= 3` gaps):** Because this requires no multi-length dates, it directly tests single named whales and `S19A` tag wearers:
+   - `S02` (146 dates): **`2.10`** (`[1.92, 2.31]`; between neighbors `1.99`)
+   - `S01` (81 dates): **`1.48`** (`[1.28, 1.69]`; between neighbors `1.32`)
+   - `S01` single named whales (38 dates): **`1.59`** (`[1.36, 1.84]`; 26 non-tag named-whale dates `1.50`)
+   - `S19A` tag wearers (13 dates, overlapping `S01`): **`2.02`** (`[1.57, 2.52]`; between neighbors `1.66`)
+   - Thus gaps co-vary positively **within individual whales** too, though in Dominica this is carried largely by `1+1+3` (`2.42`, `[2.20, 2.61]`; without `1+1+3`, `S01` drops to `1.17` `[0.99, 1.38]`, named whales `1.19` `[0.96, 1.46]`, and `5R1` is `0.90` `[0.75, 1.05]`).
