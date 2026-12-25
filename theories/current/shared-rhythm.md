@@ -231,6 +231,8 @@ alone cannot tell which mark is right. Even perfect gap agreement
 with the same B pairs, local cues, indices and halves would give at
 most 3/5 and 23/30 on the two qualifying dates, below 80% on each.
 
+In search trains, [T-2965](carried-delay.md) found 83.5% of planted quarter-period shifts at a known fourth mark by checking the following gap. One displaced mark triggered the same rule in 7.1% of cases. Two marks displaced together look identical to a lasting shift until a third mark arrives. For a listener test, verify arrival independently and retain the following clicks.
+
 ## Proposed test
 
 1. Choose a new encounter with independent evidence for two callers. Identify tracks by direction, waveform or tags, without using the timing match you want to test.

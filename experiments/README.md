@@ -18,6 +18,34 @@ python3 -I experiments/peak-spacing/report.py experiments/peak-spacing/slots.csv
 
 [Faster calling and the next 20 seconds](../theories/failed/eight-onsets.md#replay) · [Plan](eight-onsets/plan.md) and [checks](eight-onsets/notes.md).
 
+## Regular search-click level vs. click interval beyond 3D kinematics (`S299R`)
+
+[T-2963 result](../theories/current/s299r-rc-source-level-vs-pace.md) · [Frozen plan](s299r-rc-source-level-vs-pace/plan.md)
+
+Place pinned `S299R` `s299r_supplement.csv` in external directory `D` (SHA-256 verified at runtime). Seed `20261224`.
+
+```sh
+python3 -I experiments/s299r-rc-source-level-vs-pace/score.py --self-test
+python3 -I experiments/s299r-rc-source-level-vs-pace/score.py --data-dir "$D" --json-out "$D/t2963.json"
+python3 -I experiments/s299r-rc-source-level-vs-pace/check.py --data-dir "$D" --score-json "$D/t2963.json"
+```
+
+Expect `P1 | cl=11 tags=12 tr=2214 | b_bar=+3.5568 dB (10/11) p_cl=0.0059 p_sh=0.0020`, `G1 +3.1401 dB (7/10, p_cl=0.0801)`, `G2 +5.1850 dB (11/11)`, `G3 +4.5519 dB (10/12)`, `G4 +3.1007 dB`, `VERDICT: INCONCLUSIVE`, and `check.py PASSED (max abs diff = 1.479e-13 < 1e-9)`.
+
+## Feeding-buzz duration vs. capture depth (`S299R`)
+
+[T-2962 result](../theories/failed/s299r-buzz-duration-vs-depth.md) · [Frozen plan](s299r-buzz-duration-vs-depth/plan.md)
+
+Place pinned `S299R` `s299r_supplement.csv` in external directory `D` (SHA-256 verified at runtime). Seed `20261224`.
+
+```sh
+python3 -I experiments/s299r-buzz-duration-vs-depth/score.py --self-test
+python3 -I experiments/s299r-buzz-duration-vs-depth/score.py --data-dir "$D" --json-out "$D/t2962.json"
+python3 -I experiments/s299r-buzz-duration-vs-depth/check.py --data-dir "$D" --score-json "$D/t2962.json"
+```
+
+Expect `P1 | cl=12 tags=13 buzz=893 | b_bar=+0.1055 (6/12) p_cl=0.8306 p_sh=0.6567`, `G1 -1.3003 (p_cl=0.1172)`, `G2 -0.0375`, `G3 +0.1769`, `VERDICT: NOT_SUPPORTED`, and `check.py PASSED (max abs diff = 2.220e-16 < 1e-9)`.
+
 ## Dive-to-dive persistence in foraging depth and bottom-phase click pace (`S429C`)
 
 [T-2961 result](../theories/current/s429c-dive-depth-sequence-autocorr.md) · [Frozen plan](s429c-dive-depth-sequence-autocorr/plan.md)
@@ -218,6 +246,22 @@ python3 -I experiments/s429c-ascent-click-deceleration/check.py --data-dir "$D" 
 ```
 
 Expect `VERDICT: NOT_SUPPORTED`, `109` listed tags / `639` dives / `308,421` intervals, `P1` `b_tag=-0.2772` (`p_tag=0.0498`, `p_shift=0.4491`), unadjusted `G1` `-0.0668` (`p_shift=0.0020`), and `check.py PASSED` (`4` cohorts + equal-region, max abs diff `1.041e-11 < 1e-9`).
+
+## A shift in search clicking
+
+[T-2965 result](../theories/current/carried-delay.md) · [Plan](carried-delay/plan.md) · [Replay, exclusions and expected numbers](carried-delay/README.md)
+
+Use the ledger versions of [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) clall.txt and [S1767C](../SOURCES.md#s1767c-click-times-outside-s429c) sw17_196a_data.mat together in DIR outside the repository. Python 3.12, NumPy and SciPy.
+
+```sh
+python3 -I experiments/carried-delay/test.py
+python3 -I experiments/carried-delay/score.py DIR --dev
+python3 -I experiments/carried-delay/score.py DIR --transfer
+python3 -I experiments/carried-delay/score.py DIR --outside
+python3 -I experiments/carried-delay/check.py DIR
+```
+
+Expect 91,289 steady test stretches and 2,950 outside. Two gaps found 83.5% and 82.9% of quarter-period steps at a known position. See the replay for single-mark alarms and the limits when searching eight positions.
 
 ## Paired delay
 
@@ -28844,6 +28888,21 @@ give date, tag, three CSV lines (header is 1), count, G, D, rotated D
 and rotated G verdicts. Summary tables give every change, date and
 omission. The final run excludes rows with positive padding.
 
+## More than luck
+
+[T-2970](../theories/current/more-than-luck.md) · [Plan](more-than-luck/plan.md) · [How a row is read](more-than-luck/coding.md) · [Reader A](more-than-luck/a.csv) · [Reader B](more-than-luck/b.csv) · [Settled by hand](more-than-luck/decisions.csv), [why](more-than-luck/decisions.md) · [Limits from the plans](more-than-luck/limits.csv) · [Final list](more-than-luck/final.csv) · [Cues](more-than-luck/cue.csv), [how sorted](more-than-luck/cue.md) · [Output](more-than-luck/output.txt), [as first scored](more-than-luck/first-output.txt) · [Checks](more-than-luck/checks.txt) · [Second program](more-than-luck/second.txt). Python 3 with NumPy and SciPy, in a clone that holds commit `e9074216d`. Seconds
+
+```sh
+E=experiments/more-than-luck
+python3 $E/rows.py                                  # the 454 rows and their SHA-256
+python3 $E/luck.py $E/a.csv $E/b.csv --agree        # how far the readers agree
+python3 $E/final.py                                 # final.csv from reader A, the decisions and the limits
+python3 $E/luck.py $E/final.csv --count; python3 $E/luck.py $E/final.csv --power
+python3 $E/luck.py $E/final.csv --score             # the planned score
+python3 $E/checks.py                                # attempts to break it
+python3 $E/second.py                                # second program, no packages
+```
+
 ## Interior delay
 
 [T-713](../theories/failed/interior-delay.md) uses [S19A](../SOURCES.md#s19a-retagged-deployment).
@@ -36406,6 +36465,18 @@ early and late hold mean standardized neighbour depths under each bearing
 screen, and the IDs and fits show the selection and comparison. Missing
 values (nan or empty) indicate unavailable estimates or excluded fits.
 
+## Three pages measured again from the sound
+
+Reports of @GusevV1987 on [T-2122](https://github.com/DenisSergeevitch/whales2human/pull/2122#issuecomment-8062792179), [T-2233](https://github.com/DenisSergeevitch/whales2human/pull/2233#issuecomment-8062795257) and [T-2559](https://github.com/DenisSergeevitch/whales2human/pull/2559#issuecomment-8062798228). Our part is one test, [whales with an echo that cannot be one](depth-elsewhere/late-echo-plan.md). Without the audio, one minute with Python 3.11, numpy, scipy and numba:
+
+```sh
+cd experiments/depth-elsewhere
+python3 late_echo.py score late-echo.csv elsewhere.csv
+python3 late_echo.py score late-echo.csv escarpment.csv
+```
+
+Expect **no such whale** beside 667, then **one** beside 3,383 ([output](depth-elsewhere/late-echo.txt)). **From the audio**: clicks and tracks as for the [depth at other places](#the-common-depth-at-other-places), then `python3 late_echo.py find late-echo.csv sav505=sav505.pkl:WORK/clicks` and so on. `python3 late_echo.py control elsewhere.csv sav509=... wil504=...` moves real echoes by 4 s, expect 92 of 107 whales. [inner-read.csv.gz](aeon/inner-read.csv.gz) lists every recording inside the Gulf of Maine that was read for the first test of the course, with the clicks picked and the whales found, 0 included. The whales add up to 1,757, as published. `cd ../aeon && PYTHONPATH=../adeon python3 weak.py inner-tracks.csv.gz course-tracks.csv.gz` asks whether badly measured drifts agree less, expect +0.44, +0.32 and +0.13 ([output](aeon/weak.txt)).
+
 ## The common depth at other places
 
 [Page](../discoveries/shared-depth-elsewhere.md). [Plan](depth-elsewhere/plan.md). Without the audio, two minutes with Python 3.11, numpy and matplotlib:
@@ -42656,6 +42727,32 @@ The checker prints the same counts (its last two blocks give the same local
 expectations and near-start split to six decimals) and its case table is
 byte-identical. No
 manual steps.
+
+## Which whale made this call
+
+[Page](../discoveries/who-called.md) · [Plan, with its dated notes](who-called/plan.md) · Output: [the practice day](who-called/practice.txt), [what the test can see](who-called/power.txt), [rules 1 to 3](who-called/test.txt), [an ear that only knows the time](who-called/clock_time.txt), rule 4 on [the practice day](who-called/clock_practice.txt) and in [the test](who-called/clock.txt), [the second program](who-called/recount.txt), [the sound read a second time](who-called/second.txt), [what was asked after the counts](who-called/after.txt) · Tables: every case of [rules 1 to 3](who-called/every-case.csv) and of [rule 4](who-called/clock-every-case.csv), [the ship's movement in each](who-called/way.csv), [every wrong answer with its reason](who-called/wrong.csv), the sounds of 1,089 calls at the [near](who-called/near.csv) and [far](who-called/far.csv) end of the line and [read a second time](who-called/second-near.csv), [recordings with SHA-256](who-called/recordings.csv)
+
+**The counts need no sound,** only the tables here and those of T-1539 beside them, Python 3.10 or later, NumPy, SciPy and Numba, and Matplotlib for the pictures. They take about two minutes, most of it for `power.py`.
+
+```sh
+D=$(mktemp -d); cd experiments/who-called
+python3 whose.py practice near.csv far.csv > "$D/practice.txt"
+python3 power.py near.csv far.csv 200 > "$D/power.txt"
+python3 whose.py test near.csv far.csv "$D/every-case.csv" > "$D/test.txt"
+python3 recount.py near.csv > "$D/recount.txt"
+python3 recount.py second-near.csv > "$D/second.txt"
+python3 clock.py time > "$D/clock_time.txt"
+python3 clock.py practice near.csv far.csv > "$D/clock_practice.txt"
+python3 clock.py test near.csv far.csv "$D/clock-every-case.csv" > "$D/clock.txt"
+python3 after.py near.csv every-case.csv clock-every-case.csv "$D/way.csv" "$D/wrong.csv" > "$D/after.txt"
+python3 figure.py cases every-case.csv clock-every-case.csv "$D/every-case.png"
+python3 figure.py example every-case.csv near.csv "$D/example.png"
+for f in "$D"/*; do cmp "$f" "$(basename "$f")" && echo "$(basename "$f") is the same"; done
+```
+
+Expect [test.txt](who-called/test.txt): right whale 77 (73 to 82; 71 to 84) of 100, rules 1 and 2 held, rule 3 not held. And [clock.txt](who-called/clock.txt): rule 4 held, 85 of 123. The pictures can differ by the fonts of your machine.
+
+**From the sound:** [rows.py](who-called/rows.py) and, by other means, [reread.py](who-called/reread.py) read 395 minutes from [NOAA's public bucket](../SOURCES.md#s08-hawaiian-array), 71 GB. They check each file against the checksums of T-1539 and keep none of it. Each takes about a quarter of an hour with four processes and a fast line.
 
 ## Coda 1145
 
@@ -56419,6 +56516,30 @@ python3 -I $E/starts.py CLICKS gate
 
 Expect `start kept 14 of 17` and `READING: USABLE` for `83031_34`, and the files `audit.txt`, `located.csv`, `times.txt`, `crowd.txt`, `strict.txt`, and `pool.txt` again. The step `fix` leaves out two wrong places. `corrected.txt` holds its output, then `strict`, `crowd`, `times`, and `pool` on the corrected table. `DELAYS` is [watkins-pair-delays.csv](https://github.com/ponikarovskii/whales2human/tree/d7d92b5a85ad3fe344f26e91dd1a2dfa2d5baa75/experiments/watkins-pair-delays) of @ponikarovskii at `d7d92b5a`, SHA-256 `bee2885b9fbb5ab77e57475edc2231a24a6bdde1f1658a28a7d26e508e327548`. The audit takes half a minute, the rest seconds. Fixed seeds, no manual step, no sound needed. The second count also needs NumPy and SciPy. It reads a folder `in/` beside `count2.py` with the ten counted tables, the workbook as `s28v.xlsx`, and `ANCHORS` as `a.csv`.
 
+## T-2964 Buzz marks
+
+[Result](buzz-marks/README.md) · [Plan](buzz-marks/plan.md) · [All commands](buzz-marks/commands.csv) · [Deciding numbers](buzz-marks/decisions.csv) · [Recordings](buzz-marks/recordings.csv) · [Expected output](buzz-marks/output.txt).
+
+Finds the marks of feeding that [S160W](../SOURCES.md#s160w-norway-2019-paired-tags) lost and the short click lists of [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales), and writes repaired copies. `PLOTS.pdf` is Appendix B of [S300F](../SOURCES.md#s300f-norwegian-depth-plots). `$D` holds `Supplementary_data.Rdata` (S160W), `Manuscript_mtab_etab.Rd` ([S148M](../SOURCES.md#s148m-norwegian-minute-records)), `S101B.zip` ([S101B](../SOURCES.md#s101b-buzz-tables)) and `clall.txt` (S429C). All five are checked by SHA-256. Needs NumPy and rdata, for the first command PyMuPDF too. The first command takes a minute and a half, the others a minute or less.
+
+```sh
+B=experiments/buzz-marks
+python3 -I $B/plots.py read PLOTS.pdf "$D/pages.npz"      # 78 pages, 10,190 buzz starts
+python3 -I $B/plots.py compare "$D/pages.npz" "$D/Supplementary_data.Rdata" "$D/Manuscript_mtab_etab.Rd"              # 140 and 117 minutes lost, none on 30 other recordings
+python3 -I $B/plots.py repair "$D/pages.npz" "$D/Supplementary_data.Rdata" "$D/Manuscript_mtab_etab.Rd" "$D/repaired" # two copies of the 2019 table
+python3 -I $B/lists.py compare "$D/clall.txt" "$D/S101B.zip" "$D/pages.npz" "$D/Supplementary_data.Rdata" "$D/Manuscript_mtab_etab.Rd"   # 13 of 40 lists are short, 27 are confirmed
+python3 -I $B/lists.py same "$D/clall.txt"                # every list with every other: 90.7% of the clicks of sw19_243a are on the list of sw19_241a
+python3 -I $B/lists.py clean "$D/clall.txt" "$D/cleaned"  # the archive without that list, without the 13 short ones, and of the 27 confirmed ones
+python3 -I $B/reach.py BUZZ_pres $B/commands.csv          # 305 programs reach the marks, each has its row
+python3 -I $B/reach.py clall $B/commands.csv              # 547 programs reach the click archive, each has its row
+python3 -I $B/whole.py "$D"                                # T-2061 without the 13 short lists: p .075, .82 and .36
+python3 -I $B/rest.py "$D/clall.txt" "$D/S101B.zip" "$D/pages.npz" "$D/Supplementary_data.Rdata" "$D/Manuscript_mtab_etab.Rd" "$D/repaired"   # 4,666 minutes on no page, 1,371 with no confirmed list either
+```
+
+`repaired/filled` has a 1 in the 257 minutes, `repaired/dropped` takes the dives that lost five marks or more out of the baseline. No mark in `repaired/third` comes from a plot: sw19_255b is filled from its click list, and the dives of sw19_244a that lost their marks by the plots are left out. Give them to a published program under the name `Supplementary_data.Rdata`, or use [tools/rerun.py](../tools/rerun.md). Programs that check the SHA-256 of the table must be told the new one.
+
+In `commands.csv` the columns `repaired` and `check` say how the output compares with the published run: with the marks put back and with the dives left out for S160W, without sw19_243a and without the 13 short lists for S429C. In `decisions.csv` an arrow leads from the published value to the repaired one. For S429C a second arrow leads to the value without the 13 short lists, and the last column says what comes out on the 27 confirmed lists.
+
 ## T-2564 · Counting off Virginia to Florida
 [Report and commands](lost-slow-coast/README.md) · [Plan](lost-slow-coast/plan.md). Checked-in tables, no audio. Expect "UNDECIDED: below 0 in 37 of 40 seas", and from `measured.py`, with the loss measured on real clicks, "below 0 in 21 of 40" and "20 of 40".
 
@@ -57207,6 +57328,23 @@ Expect 269 pages listed, 261 by the opening and 8 by a link, at `a483215b1`. Tha
 
 In the table `scope` and `kinds` are the judgement of five agents, one per page. The lookup is `python3 -I tools/check_guide_numbers.py theories/current/chance-summary.md --all --chance`, with [the tool](../tools/guide-numbers.md) of [#2796](https://github.com/DenisSergeevitch/whales2human/pull/2796). The two attack reports are kept as written; their line numbers are those of the first draft.
 
+## Leaving along
+
+[T-2966](../theories/failed/leaving-along.md) · [plan](leaving-along/plan.md) · [program](leaving-along/along.py), [counts and power](leaving-along/power.txt), [score](leaving-along/score.txt) · [checks after the score](leaving-along/after.py), [output](leaving-along/after.txt) · [second program](leaving-along/second.py), [output](leaving-along/second.txt)
+
+Python 3 with numpy. The photographs of [S1645B](../SOURCES.md#s1645b-dominica-sighting-records) and the coda table of [S19A](../SOURCES.md#s19a-retagged-deployment) are kept outside the repository. `along.py` loads `photo-departures/sizing.py`, which checks the SHA-256 of both.
+
+```sh
+E=experiments/leaving-along
+P="$D/Konrad_Sperm_Whale_PhotoID_Dominica_2005_2016.xlsx"; C="$D/retag.csv"
+A="experiments/labels-use/dives.csv experiments/behaviour-labels/deployments.csv"
+python3 -I $E/along.py "$P" "$C" $A --score
+python3 -I $E/after.py "$P" "$C" $A
+python3 -I $E/second.py "$P" "$C" $A
+```
+
+In zsh write `${=A}` for `$A`. Under a minute in all. Expect `both  7, expected  6.2, p 0.411` and `VERDICT NOT SHOWN`. Without `--score` the first program prints counts and power only. Chances are counted exactly, without random numbers. No manual step.
+
 ## Untagged listeners
 
 [T-2892](../theories/failed/untagged-listeners.md) · [plan](untagged-listeners/plan.md) · [program](untagged-listeners/leave.py), [counts and power](untagged-listeners/power.txt), [score](untagged-listeners/score.txt) · [checks after the score](untagged-listeners/after.py), [output](untagged-listeners/after.txt) · [second program](untagged-listeners/second.py), [output](untagged-listeners/second.txt)
@@ -57567,4 +57705,21 @@ python3 -I $E/corrections.py gales $P $I
 
 All of it takes some hours. Seeds are fixed, and there is no manual step.
 
+## No catch, no stay
 
+[Page](../theories/current/no-catch-no-stay.md) · [plan](no-catch-no-stay/plan.md) · [amendment and second gate](no-catch-no-stay/amendment.md). Needs numpy, pandas, scipy and rdata. Put these files under one folder `$C`:
+
+- `s148m/mtab.Rd` is `Manuscript_mtab_etab.Rd` of [S148M](../SOURCES.md#s148m-norwegian-minute-records)
+- `s160w/s.Rdata` is `Supplementary_data.Rdata` of [S160W](../SOURCES.md#s160w-norway-2019-paired-tags)
+- `zaffina/` holds `buzz_events.csv` and `trajectory_index.csv` of [S590Z](../SOURCES.md#s590z-dominica-feeding-buzzes), and `zaffina/tr/` all 228 paths that the index names (T001 to T245 with gaps)
+
+```sh
+cd experiments/no-catch-no-stay
+python3 build.py $C                       # minute table, 10 s
+python3 score.py $C/minutes.csv           # 20 s, expected: score.txt
+python3 after.py $C/minutes.csv           # 3 min on 4 cores, expected: after.txt
+python3 lost_marks.py $C/minutes.csv $C  # 30 s, expected: lost_marks.txt
+python3 gate.py $C/minutes.csv 600 ND     # 45 min on 4 cores, expected: gate.txt
+```
+
+`score-first.txt`, `gate-first.txt` and `after-first.txt` keep the first round. Its programs are in commit `81605a2b5`.
