@@ -12,7 +12,7 @@ Several tests here asked if one whale's call helps to forecast the type of anoth
 
 ## Result
 
-2,322 calls on 14 days, one tag a day. Each has an earlier call by the same caller and one by another caller in the last 30 s. Eleven classes of type, as listed by the authors of the table. The stage (down, up, shallow, deep) is that of the whale with the tag. Each day is forecast from the other 13, and days count equally.
+2,322 calls on 14 days, one tag a day. Each has an earlier call by the same caller and one by another caller in the last 30 s. Eleven classes of type: ten types as listed by the authors of the table, and one for all rarer ones *(made clearer after review by @siriusfreak. The rare class and the choice of one tag a day were made on all days, before any day was left out)*. The stage (down, up, shallow, deep) is that of the whale with the tag. Each day is forecast from the other 13, and days count equally.
 
 | The forecast knows | Bits per call, lower is better |
 | --- | ---: |
@@ -42,7 +42,7 @@ The own calls do nearly all the work. Where the last types of the two whales dif
 
 | Variant | Bits |
 | --- | ---: |
-| Calls of the tagged whale only, 861 | +.005 (−.045 to +.057) |
+| Calls of the tagged whale only, 861 of 875, days with 10 or more | +.005 (−.045 to +.057) |
 | Calls of the others only, 1,447 | +.001 (−.037 to +.038) |
 | Without the largest day, 2 March 2015 | +.006 (−.016 to +.026) |
 | The other whale ended less than 5 s before | +.010 (−.011 to +.033) |
