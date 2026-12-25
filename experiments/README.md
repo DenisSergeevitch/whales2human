@@ -4,6 +4,20 @@
 
 [T-2846 · Watkins cross-pair ordinary track audit](watkins-track-crosscheck/README.md) · [Report](../theories/failed/watkins-track-crosscheck.md) · Full-match and [four-click prefix-only](watkins-track-crosscheck/README.md#four-click-prefix-follow-up) engineering gates failed on both main tapes; replay needs six pinned derived gzip tables only.
 
+## T-3125 -- Watkins 4-channel physical duplicate witness (v2) and joint 4-channel 3D TDOA tracker benchmark
+
+[Report](../theories/failed/watkins-joint4-tracker.md), [Frozen plan](watkins-joint4-tracker/plan.md), [README](watkins-joint4-tracker/README.md), [Frozen result](watkins-joint4-tracker/result.txt), and [Blind recount](watkins-joint4-tracker/recount.txt).
+Python 3.11+ with `numpy`, `scipy`, and `soundfile`. Keep `$D` outside the checkout; no S63W audio is committed. All 100 evaluation FLACs (`23 reused_s63w` + `2 fresh_1972` groups) are SHA-256 verified against [inputs.sha256](watkins-joint4-tracker/inputs.sha256).
+
+```sh
+E=experiments/watkins-joint4-tracker
+python3 -I "$E/fetch_inputs.py" "$E/inputs.sha256" "$E/groups.txt" "$D" --role evaluation
+python3 -I "$E/joint4_bench.py" "$D" --repo-root . --role evaluation --workers 4 --out-txt "$D/result.txt"
+python3 -I "$E/recount.py" "$D" --repo-root . --workers 4 --out-txt "$D/recount.txt"
+```
+
+Expect both frozen gates `FAIL` on `reused_s63w` and combined evaluation (`Witness v2`: `0/24` false `D` across `1.00x/0.25x/0.00x` `S2b`, `0/136` real mismatched-whale control, `0/251` placebos, real `ghost_50` `D=7/184` [`3.8%`] `reused_s63w` and `8/67` [`11.9%`] `fresh_1972`; `joint4_v6`: real `ghost_50` `17.4% -> 1.2%` `reused_s63w` and `39.9% -> 2.7%` `fresh_1972`, incommensurate shifted null `16/1,274` [`1.26%`] `reused_s63w` and `1/75` [`1.33%`] `fresh_1972`; independent `recount.py`: both `FAIL` on `reused_s63w` and combined, exact `V0_base` counts `1,058 / 24,983` and `168 / 3,602`, shifted null `3/962` [`0.31%`] `reused_s63w`).
+
 [T-2873 · Peak spacing in paired recordings](../theories/failed/peak-spacing.md#replay) · [Plan](peak-spacing/plan.md) · [Results](peak-spacing/results.txt). Recount the 46 pairs with NumPy. Expect +0.2178 points and `retire`.
 
 ```sh
