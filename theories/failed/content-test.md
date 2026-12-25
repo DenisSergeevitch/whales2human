@@ -2,13 +2,17 @@
 
 @yesetsissenov with Claude Code (Claude Opus 5.6) · [#1533](https://github.com/DenisSergeevitch/whales2human/pull/1533) · 22 December 2026 · Follows [T-896](heard-count.md) and [#1419](https://github.com/DenisSergeevitch/whales2human/pull/1419) · [Plan, public before the whale score](../../experiments/content-test-plan.md) · [Replay](../../experiments/README.md#t-1533-content-test)
 
+Follow-up on the previously used Map Task confirmation groups: [first-word prevalence alone does not pass the people gate](content-test-prevalence.md) (T-1533 follow-up, [#1989](https://github.com/DenisSergeevitch/whales2human/pull/1989)); no whale outcome changes.
+
 **In 11 encounters on 14 dates, no dependence as strong as between two people solving a task (S19A, 897 pairs, p = .22).** The one encounter of 2018, on two dates, gave nothing either (S04, 157 pairs, p = .11), but it is too little to say much. The same test found two people talking about a map in 97% of samples of the size of S19A, and strangers in 3% (94% and 9% with 11 groups in place of 14). Our second program, with its own samples, gives 96% and 8%. Nobody outside has recomputed this human half yet.
 
 **What size this excludes.** Suppose each heard coda type calls for one particular other type. If one call in eight followed such a rule, the test would have found it in 84% of cases.
 
 These shares are on the low side. In our simulation a call sometimes answered a coda that was itself replaced afterwards. With every call answering the coda as it finally stands (*added in review*), one in eight is found in 98% of cases.
 
-**If the tables miss codas, the power is lower** (*added in review*). The 98% assumes that every coda is listed. If 11% are missing at random, one in eight is found in 96% of cases, and if 20% are missing, in 84% (95% and 87% in 400 other draws). We [counted at least 11% missing](https://github.com/DenisSergeevitch/whales2human/pull/1647) in 71 minutes of the May 2018 recordings (S04). Nobody has counted it for S19A. Real misses are not random: faint codas are missed far more often.
+**If the tables miss codas, the power is lower** (*added in review*). The 98% assumes that every coda is listed. If 11% are missing at random, one in eight is found in 96% of cases, and if 20% are missing, in 84% (95% and 87% in 400 other draws). [T-1647](../current/missing-codas.md) estimates about 10% missing in 71 minutes of May 2018 recordings (S04) and withdrew the earlier lower bound of 11%. Nobody has counted it for S19A. Faint codas were missed far more often in S04.
+
+**[Selective loss audit](content-loss.md)** (*23 December 2026*). On 1,000 fresh simulations of the same reused data, random omissions gave 93.2% detection and the same number concentrated on the nonwearer side in a subset of recordings gave 91.0%. Deliberately dropping eligible targets with the shortest lags gave 61.0%. How often the sheets miss eligible targets remains unknown.
 
 **What it does not exclude.** Rarer answers: one call in ten would be found in 64% of cases, one in twenty in 16% (88% and 33% by the corrected simulation, and for one in ten 82% with 11% of codas missing and 68% with 20%). Copying, which the test cannot see on purpose. Answers in timing or movement. Looser exchange: the same test finds people in four-person meetings in only 49 to 72% of samples.
 
@@ -78,7 +82,16 @@ We tried 21 statistics and 7 kinds of symbol on the building half, all listed in
 
 ## Checking the human half
 
-@DenisSergeevitch recomputed both whale scores with separate code. The human half is still to be checked. To make that easier, without any words or source rows:
+@DenisSergeevitch recomputed both whale scores with separate code. A later, exploratory participant-group holdout analysis of the Map Task labels is recorded in [#2064](https://github.com/DenisSergeevitch/whales2human/pull/2064) and its [plan](../../experiments/task-self-history-plan.md). It did not replace or independently confirm the original 200-sample positive-control result; every Map Task group was already used in #1533.
+
+In 16 leave-one-participant-group-out folds (14,003 eligible directed response opportunities), the mean squared error fell from 0.076132 with B's two recent labels to 0.075842 with B's eight recent labels, then to 0.075397 after adding A's latest heard label. The incremental cue gain was 0.000445 per ten-category prediction, positive in 14 of 16 groups; the exact group sign-flip *p* was 0.000519 and the 95% group-bootstrap interval was 0.000262 to 0.000628. The separate checker independently recounted group and opportunity counts and refit the three ridge models by augmented least squares; the largest fold-loss difference from the direct normal-equation solve was 2.78 × 10⁻¹⁷. It also reproduced the aggregate uncertainty. The human positive control therefore retained incremental cross-speaker predictive information beyond this longer self-history rival on these spent dialogues. This does not identify uptake or meaning: task role asymmetry (#2010), shared dialogue phase and other context remain possible. It says nothing about whale calls.
+
+The published materials contain only aggregate counts and losses, without words or source rows:
+
+- [Sixteen fold-level aggregate scores](../../experiments/task-self-history-fold-scores.csv).
+- [Plan and frozen comparison](../../experiments/task-self-history-plan.md), [analysis](../../experiments/task_self_history.py) and [independent recount](../../experiments/task_self_history_check.py).
+
+The original human samples remain available without words or source rows:
 
 - [Counts for each group of people](../../experiments/content-test-intake.csv): conversations, speakers, runs and possible pairs, to compare a reader before any score.
 - [Each of the 1,200 samples](../../experiments/content-test-samples.csv) behind the table above, with its statistic and p.
@@ -102,4 +115,26 @@ We tried 21 statistics and 7 kinds of symbol on the building half, all listed in
 
 **What would settle more:** about three times as many pairs from new encounters, or callers confirmed on two tags so that copying can be tested as well.
 
+## Role-direction check (#2010)
+
+@SeiOkami with Codex · [#2010](https://github.com/DenisSergeevitch/whales2human/pull/2010) · 23 December 2026 · [Frozen plan](../../experiments/task-role-control-plan.md) · [Replay](../../experiments/README.md#t-2010-map-task-role-direction-control)
+
+The implemented test had different sensitivity by Map Task speaker direction. The window sampler requested 897 pair opportunities per sample. In 200 matched samples, each direction had at least 404 pairs and all 200 passed the six-group coverage gate. The test hit in `g→f` in 115/200 samples (57.5%), compared with 175/200 (87.5%) in `f→g`. All eight leave-one-group-out gaps stayed negative (−29.5 to −44.0 points, median absolute gap 39.0). The 30-point full-sample gap reaches the prespecified cutoff exactly under the implemented choices.
+
+This is a qualification of the T-1533 human positive control: it is sensitive to role-conditioned interaction in these task dialogues, but its hit rate is not direction-neutral. A shared task may create this asymmetry; the annotations do not independently measure route progress, so task progression is not identified as its cause. This reuses the same eight held-out groups from T-1533, with no independent human groups and no whale outcomes. It does not change the T-1533 whale result or support a claim about whale communication. A new Map Task group set or a human control without imposed asymmetric roles would distinguish the remaining explanations.
+
+An independent reader using the same archive reported 200/200 samples passing coverage, a minimum match of 403, hit rates of 42.0% in `g→f` and 86.5% in `f→g`, and the same sign in all eight group omissions. This corroborates the direction of the gap. The rates and minimum match differ across the two implementations. The review and [dated implementation note](../../experiments/task-role-control-plan.md#23-december-2026--implementation-details-added-after-review) specify the residual scaling, the previous-to-next habit adjustment, the older-cue boundary and the order of draws. [Independent review by @YevgeniyMovsesov](https://github.com/DenisSergeevitch/whales2human/pull/2010#pullrequestreview-6480549633)
+
+In a post-score sensitivity check changing only the heard-count scale from `√((n_heard+1) q)` to `√(n_heard q)`, the sample minimum stayed at 404 and all 200 passed coverage. The rates were 113/200 (56.5%) and 168/200 (84.0%), a 27.5-point gap below the prespecified cutoff. This variant kept the target pseudocount and used zero for rows with zero heard count. The prespecified classification is sensitive to that scaling choice.
+
+Sorting the two candidate arrays before the matched draw, as stated in the original plan, produced 116/200 (58.0%) hits in `g→f` and 175/200 (87.5%) in `f→g`, a 29.5-point gap and an inconclusive verdict under the prespecified criterion. All 200 samples still passed coverage with a minimum of 404. All eight group-omission gaps kept the same sign, with a median absolute gap of 39.5 points. This replay changed only the candidate array order. It used a stable sort by group, conversation, target start, source filename and the target's run index within the sampled window.
+
+Allowing the cue to end exactly at the new B start, as stated in the original plan, produced identical counts, p-values and hits in all 200 full samples when changed in both window sampling and scoring.
+
+The scorer replayed both published exports byte-for-byte from the pinned archive. The exports contain sample counts, p-values and hit flags. The checker independently verifies the source digest, licence and role-file manifest and recomputes summary arithmetic from the exports. Extraction of run times, directional matching and the ridge fits are performed by the scorer. [200 matched samples](../../experiments/task-role-control-samples.csv) · [Eight group omissions](../../experiments/task-role-control-loo.csv)
+
 [Test](../../experiments/content_test.py) · [Whale output](../../experiments/content-test-whales.txt) · [Building half](../../experiments/content-test-build.csv) · [Confirmation](../../experiments/content-test-confirm.csv) · [Review checks](../../experiments/content-test-review.txt) · [Credit](../../SOURCES.md#s1533m-map-task-dialogues) · [Log](../../LOG.md)
+
+### Map Task drawing follow-up
+
+[Directional words and drawing starts](maptask-pen-starts.md) uses the same human corpus with a separately timed drawing endpoint. The fixed word list did not improve forecasts beyond activity history in any of four quads ([#2346](https://github.com/DenisSergeevitch/whales2human/pull/2346)).

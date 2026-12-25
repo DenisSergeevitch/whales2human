@@ -4,6 +4,10 @@
 
 2026-12-22 · first test exploratory, second frozen · @boris-timofeenko · [#1709](https://github.com/DenisSergeevitch/whales2human/pull/1709) · follows [T-1685](https://github.com/DenisSergeevitch/whales2human/pull/1685) · [Plan](../../experiments/accent/plan.md) in [61abe6f](https://github.com/boris-timofeenko/whales2human/commit/61abe6fb5c6bda1d0e6de5dceee86bb6cf5ae625) · [Second plan](../../experiments/accent/plan-2.md) in [ad1eeb7](https://github.com/boris-timofeenko/whales2human/commit/ad1eeb7f8ad954a907bce7687b115a9d815145a8), [third plan](../../experiments/accent/plan-3.md) in [5820c7e](https://github.com/boris-timofeenko/whales2human/commit/5820c7e5eaaf381fe6a7070d174711a6daf6c82f), each before any gap of its groups was read for this question, [fourth plan](../../experiments/accent/plan-4.md) in [73b8309](https://github.com/boris-timofeenko/whales2human/commit/73b830963bc632f6335c1dd21edd974198d779da), on data already used · [Output](../../experiments/accent/results/)
 
+*Later, 24 December 2026:* the Pacific part is questioned by [T-2419](clan-name-leak.md). Most Pacific days got their clan name from their own calls, and speed counted there. With days named by rhythm alone the link is weaker and undecided. The eight Caribbean families (+.48) are not touched.
+
+*Also later, 24 December 2026:* the clans of families 4, 5, 12, 15, 16 and X are given in the supplement of the paper. Seven of the nine Caribbean groups are families of one clan, EC2, and speed carries over among them too (+.51, p .029). So the second test holds for groups of whales and does not speak for clans. See [T-2657](accent-one-clan.md).
+
 ## Why ask
 
 [T-1685](https://github.com/DenisSergeevitch/whales2human/pull/1685) found that the calls of one clan with the same number of clicks resemble each other. That could be a list of like calls, learned one by one. Or it could be a manner of clicking that shapes every call. A manner must carry over to lengths that were not used to learn it. Then a whale could place a stranger by a call it has never heard before.
@@ -90,6 +94,8 @@ This test was able to see something. An accent of half a unit's own mean manner 
 
 It also bears on a doubt about the Caribbean. There the days of a group are often close together, so its members and its accent cannot be told apart. The families off Greece were met in the same way. If single voices made the link, it should show here, and it does not.
 
+**Note, 24 December 2026.** [T-2603](five-six-elsewhere.md) scored only fives against sixes, on the same two tables and with all dates of a group pooled. There the last gap does go together inside clans: +.53 in 30 groups (p .003). In the Greek families alone it is +.42 (p .34), so this does not overturn the Greek result above.
+
 ## Two rivals: the naming of clans, and time
 
 Clans were named by the types of calls that groups share. That could put groups with like calls together at several lengths at once, and so make the link by itself. And a clan could sound alike only because it was recorded in the same few years. A fourth plan, frozen before the score, tested both on the Pacific calls. They had been used before, so this can break the finding and cannot confirm it anew.
@@ -105,6 +111,8 @@ Clans were named by the types of calls that groups share. That could put groups 
 | Both at once, no vote | +.47 (+.01 to +.94) | .0097 | |
 
 Both passed. The last gap, without a vote, gives +.40 (p = .011) inside shared types and +.50 (p = .08) between the eras. The first gap gives +.16 (p = .047) and +.40 (p = .07). The plan warned that a full accent in speed would be found in only 25% and 9% of tries, so again there was luck in finding it, and the bands are wide.
+
+A follow-up kept the year-only S02 `1992` block as one indivisible early-era unit. The #1709 pooled-cosine speed statistic changed from +.71870 to +.71742; the plan-literal mean of 42 pairwise Pearson correlations changed from +.68406 to +.68296. Both speed shifts are smaller than their largest matched exact-day omission controls. See the [Pacific speed sensitivity](../failed/s02-date-resolution.md).
 
 Checked afterwards: without any one clan speed stays between +.51 and +.70 inside shared types (p at most .006) and between +.55 and +.79 between the eras (p at most .025). Learned off Galápagos early, it is found elsewhere later (+.79, p = .03, 5 clans). For both eras off Galápagos alone only four clans remain, and nothing is shown (+.24, p = .33). Palindrome has a single early date.
 

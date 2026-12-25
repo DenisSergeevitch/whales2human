@@ -49,6 +49,8 @@ By the rule in the plan up to 7% is fair, 7 to 10% a little easy, above 10% too 
 | --- | --- |
 | Six pairs in a study instead of 14, within 10 min | scatter 33%, slide 19%, shuffle 7% |
 | Without Norway, 34 whales, within 10 min | scatter 56%, slide 30%, shuffle 8% |
+| **Without the 12 whales exposed to sonar**, 38 left, within 10 min *(2026-12-23, [#2373](https://github.com/DenisSergeevitch/whales2human/pull/2373))* | scatter 57%, slide 32%, short slide 33%, shuffle 7% |
+| The same, up to 3 h | scatter 12%, slide 9%, short slide 10%, shuffle 8% |
 | Whales without memory, within 10 min *(later)* | scatter 61%, slide 34%, shuffle 5% |
 | Whales without memory, up to 3 h | scatter 8%, slide 4%, shuffle 3% |
 | First hunts 10 to 20, 20 to 40, 40 to 65, 65 to 100 min apart *(later)* | slide 8, 2, 12 and 6%; shuffle 5, 8, 6 and 9% |
@@ -74,5 +76,5 @@ So T-1351 is more than cycles that begin together. **What explains it was found 
 
 - **A lower limit.** Strangers share no day. Prey, light or weather that moves both companions gives further false alarms that this cannot show.
 - We tested simple versions of five scores, not the code of other pages. A page is not wrong because it uses a slide.
-- 50 whales, many in several pairs, a few tagged one or two days apart in one place. Click times only. The table does not mark sonar or air guns.
+- 50 whales, many in several pairs, a few tagged one or two days apart in one place. Click times only. The table does not mark sonar or air guns. Its authors mark sonar in another file ([#1953](https://github.com/DenisSergeevitch/whales2human/pull/1953)). 12 of the 50 whales were exposed, and without them the large numbers stay. Up to 3 hours, scatter rises from 7 to 12%, as it did without Norway ([plan](../../experiments/sonar-recheck/plan.md), one seed).
 - All programs were written by agents of one kind.

@@ -95,3 +95,16 @@ The half-second rule and the 20-minute horizon were specified after earlier expl
 [Applying the same rule to another whale's calls](../theories/failed/long-return.md)
 gave 30/34 correct for the tag wearer against 32/34 from its own earlier
 descent. Twenty-five trips also appear in the caller sample above.
+
+An exploratory [previous excursion below 10 m check](../theories/failed/w02-cycle-memory.md)
+used the 41 W02 trips with a complete earlier excursion in the sensor record.
+Carrying forward its 20-minute duration class got 25/41 right, against 38/41
+for the opening and 39/41 for pre-coda descent. Equal-date opening-minus-
+excursion-duration accuracy was +0.233 (`p = 0.125`); removing 31 March left
+27/29, 22/29 and 28/29 respectively. The excursion never passed 50 m in
+25/41 cases or 300 m in 28/41; all 13 that passed 300 m lasted over 20 minutes.
+This same-data reanalysis gives no general inference about last-excursion length
+or sound beyond movement/history, and does not change W02 status or the progress
+bar ([#1917](https://github.com/DenisSergeevitch/whales2human/pull/1917)).
+
+**Near the surface (2026-12-24, [T-2597](../theories/current/quick-call-at-surface.md)).** This page counts callers deeper than 10 m only. At 10 m or shallower 66 of 396 calls of tagged whales that were not going down start in under 0.5 s too. 46 of the 66 are a long call of another type, `10i`, as [T-1590](../theories/current/surface-opening.md) had shown on fewer calls. No long dive began within five minutes after 57 of them. The counts above do not change ([#2597](https://github.com/DenisSergeevitch/whales2human/pull/2597)).

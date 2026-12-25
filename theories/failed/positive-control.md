@@ -47,9 +47,14 @@ These checks were added after the planned result. They are not a test.
 
 [Plan](../../experiments/positive-control-plan.md) · [Replay](../../experiments/README.md#positive-control) · [Log](../../LOG.md) · [Source](../../SOURCES.md#s23-norway-sonar-states)
 
+[T-2592](../current/killer-whale-flight.md) looks at killer whales instead, with positions every 5 minutes. All eight could be scored, because it asks for no particular behaviour beforehand. They covered more distance than usual during a playback of pilot whale sound, but noise may do the same. It is no passed positive control for sperm whales.
+
 [T-891](../current/injected-response.md) takes the synthetic route: it injects responses of known size into the development records and reruns three listener designs' rules, keeping every cue.
 
 [T-1417](continuous-pos-control.md) tests a non-eligibility-gated 1-step autoregressive and depth-kinematic model across three disjoint collections (S23, S148M 2016–2017, S160W): coverage reaches **98/99 active runs (97/97 observable starts)** and quiet-period placebo bias is removed (FPR **0/1000** pooled), yet flat-pass detection misses the frozen gate (`O/E 0.9316`, −6.8% vs `1.00`, ~12.0% propagated buzz deletion; boot95 `0.8155–1.0229`, `ΔLL −0.00195`) against `N = 28` propagated `MDE80` of **25.3% buzz deletion (`O/E 0.831`, −16.9%)** on shorter 51.25-min/cluster power windows (vs 122.21 min/cluster in real exposures). **No positive control has passed yet**; dose dilution is a post hoc hypothesis, and these three datasets cannot be fresh evidence for a dose-gated test.
+
+[T-2672](killer-whale-visits.md) looked for a natural control: sperm whale clicks at a recorder off Alaska after real killer whale calls. No clear silence was seen, and the test could not decide. It gives no known reaction to calibrate a listener test.
+
 ## Rate-model follow-up in #449
 
 The [past-only rate plan](../../experiments/positive-rate-plan.md) was
@@ -136,3 +141,7 @@ control. A future design needs a dataset or reference rule with at
 least 20 genuinely eligible periods and adequate controls under rules
 frozen before its outcomes; lowering this run's unreachable coverage
 floor would not provide that evidence.
+
+## Early fluking follow-up in #2520
+
+[An independently replayed movement comparison](sonar-fluke-onset.md) on the 2016–2017 S148M passes found −0.217 strokes/minute in active versus silent approaches after accounting for prior strokes and depth, against −0.270 four minutes before onset. The registered early movement prediction was unsupported on six encounter groups.

@@ -236,8 +236,11 @@ def fit_array(tables, per=150, seed=0):
     u = u[g] / n[g, None]
     q = np.random.default_rng(1).normal(size=(4000, 3))
     q /= np.linalg.norm(q, axis=1)[:, None]
-    p = u @ q.T
-    up = q[((p > -0.05).mean(0) + 0.05 * p.mean(0)).argmax()]
+    above = []
+    for b in np.array_split(q, 40):                                          # in parts: thousands of files need 19 GB at once
+        p = u @ b.T
+        above.append((p > -0.05).mean(0) + 0.05 * p.mean(0))
+    up = q[np.concatenate(above).argmax()]
     return dict(T=t, up=up, eig=ev, on_ellipsoid=float(g.mean()), files=len(pts), clicks=len(s))
 
 

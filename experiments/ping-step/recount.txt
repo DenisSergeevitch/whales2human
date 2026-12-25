@@ -1,0 +1,46 @@
+sessions scored: pulsed 20 | continuous 11 | silent approach 11
+PLANNED: all sonar                           n  500 whales 11 | in window  162 by chance  150.0 | p 0.237 | share +0.048 (-0.043 to +0.139) one-sided limit +0.122 (spread of coin)
+1 s pings alone                              n  326 whales 11 | in window  108 by chance   97.8 | p 0.242 | share +0.063 (-0.051 to +0.176) one-sided limit +0.155 (spread of coin)
+continuous alone                             n  174 whales 10 | in window   54 by chance   52.2 | p 0.793 | share +0.021 (-0.136 to +0.178) one-sided limit +0.148 (spread of coin)
+ship without sonar                           n  166 whales 11 | in window   41 by chance   49.8 | p 0.134 | share -0.106 (-0.265 to +0.052) one-sided limit +0.023 (spread of coin)
+before any session, ship clock run back      n 1286 whales 11 | in window  358 by chance  385.8 | p 0.193 | share -0.043 (-0.101 to +0.015) one-sided limit +0.004 (spread of whales)
+40 minutes before each sonar session         n  471 whales 11 | in window  155 by chance  141.3 | p 0.186 | share +0.058 (-0.036 to +0.152) one-sided limit +0.135 (spread of coin)
+per whale, in window / starts: 16_126a 38/100 16_130a 7/22 16_134b 11/40 16_135a 14/47 16_136a 14/43 17_180a 15/43 17_182b 9/34 17_184a 9/26 17_186b 11/43 17_188a 25/76 17_191a 9/26
+one-sided limit above the time before any session, spreads added: +0.179
+without each whale, share: 16_126a +0.020 16_130a +0.049 16_134b +0.057 16_135a +0.053 16_136a +0.048 17_180a +0.043 17_182b +0.057 17_184a +0.046 17_186b +0.061 17_188a +0.046 17_191a +0.046
+
+choices the plan leaves open
+  nearest pass    0 m, travel time taken at the ping : 162 of 500, limit +0.122
+  nearest pass    0 m, travel time taken at the start: 162 of 500, limit +0.122
+  nearest pass  300 m, travel time taken at the ping : 162 of 500, limit +0.122
+  nearest pass  300 m, travel time taken at the start: 161 of 500, limit +0.118
+  nearest pass 1000 m, travel time taken at the ping : 165 of 500, limit +0.134
+  nearest pass 1000 m, travel time taken at the start: 164 of 500, limit +0.130
+
+"before any session": no ping sounded, so where its clock starts is free. The plan does not say where
+  (after reading the program) last 60 s dropped, clock moved by 5.0 s: 390 of 1278, share +0.010, limit of the sonar share above it +0.140
+  clock moved by  0 s: 358 of 1286, share -0.043, limit of the sonar share above it +0.179
+  clock moved by  2 s: 384 of 1286, share -0.003, limit of the sonar share above it +0.152
+  clock moved by  4 s: 390 of 1286, share +0.007, limit of the sonar share above it +0.147
+  clock moved by  6 s: 384 of 1286, share -0.003, limit of the sonar share above it +0.138
+  clock moved by  8 s: 387 of 1286, share +0.002, limit of the sonar share above it +0.134
+  clock moved by 10 s: 422 of 1286, share +0.056, limit of the sonar share above it +0.087
+  clock moved by 12 s: 426 of 1286, share +0.063, limit of the sonar share above it +0.073
+  clock moved by 14 s: 400 of 1286, share +0.022, limit of the sonar share above it +0.113
+  clock moved by 16 s: 358 of 1286, share -0.043, limit of the sonar share above it +0.180
+  clock moved by 18 s: 349 of 1286, share -0.057, limit of the sonar share above it +0.201
+
+what the yardstick of 11% means
+  T-737: (262 - 153.1) / 959 = 0.114 ; another coda had begun within the last second at 0.16 of starts by chance (rotation), so its clock is full of cues
+  a ping comes once in 20 s: one second in twenty = 0.05
+  the same rise (observed / rotated 1.71, for one second) after a ping would give a share of 0.034 of starts
+  the same rise (hazard ratio of the full model 2.54, for one second) after a ping would give a share of 0.071 of starts
+  a share of 0.110 of starts at one ping in 20 s needs a rise of 3.5 times in that second
+  a share of 0.122 of starts at one ping in 20 s needs a rise of 3.8 times in that second
+  a share of 0.143 of starts at one ping in 20 s needs a rise of 4.3 times in that second
+  made-up answers within 1 s, clocks off by 1 s, share 0.034: planned test p <= .05 in 15%, first limit of the 'no' rule passed in 46% (normal approximation)
+  made-up answers within 1 s, clocks off by 1 s, share 0.071: planned test p <= .05 in 46%, first limit of the 'no' rule passed in 14% (normal approximation)
+  made-up answers within 1 s, clocks off by 1 s, share 0.110: planned test p <= .05 in 82%, first limit of the 'no' rule passed in 2% (normal approximation)
+
+sonar time without any marked click train or buzz: 0.418, in silences of 5 s or more: 0.414
+  the tag of sw17_182b came off during its last session (Cure et al. 2021): last row ends 1846 s after the session began; the rest is counted above as silence

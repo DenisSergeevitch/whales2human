@@ -1,5 +1,7 @@
 # T-1752 · Do two voices change the kind of coda together?
 
+**Added on 24 December 2026: the planned "not shown" (p .75) is superseded by a reading inside conversations.** [T-2595](one-name.md) found that on 2 March 2015 the caller numbers start again in every conversation. This test followed them through whole files, and half of its pairs contain a step from one conversation into another. That cost the test part of its sensitivity: a planted link with 13% of changes shared is found in 78% of made-up tables by file and in 92% by conversation. So p .75 is still some evidence against a link of that size, but weaker than it looked. Read by conversation the test gives +.049 (p about .045) over all dates and −.005 (p .51) for 2 March. That is no finding either. The p of .045 appears only if the calls of the tag wearer are cut between conversations too, and she is one whale throughout. With only the other whales' numbers read by conversation the test gives +.013, p .30 (1,897 pairs), still "not shown", and in that reading a planted link of 13% of changes shared is found in 91% of made-up tables ([#2618](https://github.com/DenisSergeevitch/whales2human/pull/2618)). And cuts at wrong moments give a p below .05 in 25 of 100 draws. The numbers below are unchanged.
+
 **Not shown over all recordings, but a lead remains.** When one whale off Dominica changed its kind of coda, the other voices did not change at the same time more often than chance (correlation −.02, p .75). That was the planned test.
 
 One date, 2 March 2015, supplies three quarters of the pairs. **On the twelve other dates changes did come together** (+.09, p .003), mostly when just **two** voices were calling. We saw this after the result. It is a question for new recordings and not a finding.
@@ -10,7 +12,7 @@ One date, 2 March 2015, supplies three quarters of the pairs. **On the twelve ot
 
 [T-1560](agreement-scale.md) found that whales in one episode favor the same kinds, heard or not. If something keeps them in step, they should leave a kind together, **whatever they change to**.
 
-A step runs from one call of a voice to its next. Two steps of two voices are paired if they overlap in time by more than half of the shorter one. The length of the step, the start of an episode and each voice's own rate of change are taken out. For chance, the other voices keep their times but start their row of kinds at another place.
+A step runs from one call of a voice to its next. Two steps of two voices are paired if they overlap in time by more than half of the shorter one. The length of the step, the start of an episode and each voice's own rate of change are taken out. For chance, inside each episode every voice but one keeps its times but starts its row of kinds at another place.
 
 | | Pairs | Correlation | After rotation | p, one-sided |
 | --- | ---: | ---: | ---: | ---: |
@@ -19,6 +21,8 @@ A step runs from one call of a voice to its next. Two steps of two voices are pa
 | The twelve other dates | 774 | +.089 | −.003 | .003 |
 
 With dates counted equally the value is +.108 [+.031, +.189], 6 of 8 dates. This counts only dates with 20 pairs or more. The plan listed this and the other dates alone as checks, and the verdict as all pairs.
+
+By date, 20 pairs or more: `sw061` (2 March) −.06, `sw078` +.12, `sw085` +.11, `sw090` +.04, `sw091` +.21, `sw100` −.02, `sw106` +.32, `sw133` +.15. The plan promised these values and the page left them out until 24 December.
 
 **Seven of the twelve dates carry the lead.** `sw078`, `sw085`, `sw090`, `sw091`, `sw100`, `sw106` and `sw133` hold 715 of the 774 pairs and give +.107. `sw097`, `sw114`, `sw115`, `sw119` and `sw134` hold 59 and point the other way, −.12, too few to say much. An earlier version of this page called all twelve "the seven other dates". The maintainer found the error in [review](https://github.com/DenisSergeevitch/whales2human/pull/1752).
 
@@ -42,7 +46,7 @@ All of this was looked at after the result, on the twelve other dates unless sta
 
 ## What to do next
 
-**Frozen for the next set:** episodes with exactly two voices, four calls or more each, the same steps, kinds, model and rotation, one-sided p with limit .05. It needs dates outside S01 with a caller for every call.
+**Frozen for the next set** (T-2595 advises to take one conversation, not one file, as the episode)**:** episodes with exactly two voices, four calls or more each, the same steps, kinds, model and rotation, one-sided p with limit .05. It needs dates outside S01 with a caller for every call.
 
 The table above counts voices with four calls or more, so some of its episodes hold a third voice with fewer. **Exactly two voices** is stricter. On the spent dates it gives +.185 on the twelve other dates (43 episodes, 385 pairs, p .003), +.247 on the seven named above (336 pairs), +.006 on 2 March (8 episodes, 122 pairs, p .48) and +.138 on all dates (507 pairs, p .008). These are the dates that suggested the rule, so they cannot confirm it.
 

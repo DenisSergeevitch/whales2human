@@ -1,0 +1,12 @@
+test, other sites: 140 pairs, 46 station-days, seasons of 2, 2, 4, 5, 10, 23 days. Score +0.386, length taken out +0.367 (+0.110 to +0.599)
+    bell           range as wide as the real one in at most 16.8%. s 0.0: middle -0.04, drawn range holds s in 91%; s 0.3: middle +0.24, drawn range holds s in 89%; s 0.6: middle +0.54, drawn range holds s in 86%
+    long tails     range as wide as the real one in at most 27.2%. s 0.0: middle -0.04, drawn range holds s in 91%; s 0.3: middle +0.25, drawn range holds s in 89%; s 0.6: middle +0.54, drawn range holds s in 85%
+    days in a row  range as wide as the real one in at most 16.0%. s 0.0: middle -0.04, drawn range holds s in 91%; s 0.3: middle +0.23, drawn range holds s in 87%; s 0.6: middle +0.53, drawn range holds s in 82%
+    uneven days    range as wide as the real one in at most 58.4%. s 0.0: middle -0.04, drawn range holds s in 90%; s 0.3: middle +0.24, drawn range holds s in 88%; s 0.6: middle +0.54, drawn range holds s in 87%
+    very uneven    range as wide as the real one in at most 79.2%. s 0.0: middle -0.04, drawn range holds s in 90%; s 0.3: middle +0.24, drawn range holds s in 89%; s 0.6: middle +0.54, drawn range holds s in 88%
+development, Blake Escarpment: 615 pairs, 48 station-days, seasons of 27, 29 days. Score +0.441, length taken out +0.307 (+0.131 to +0.471)
+    bell           range as wide as the real one in at most 11.3%. s 0.0: middle -0.01, drawn range holds s in 93%; s 0.3: middle +0.28, drawn range holds s in 91%; s 0.6: middle +0.58, drawn range holds s in 90%
+    long tails     range as wide as the real one in at most 27.3%. s 0.0: middle -0.01, drawn range holds s in 93%; s 0.3: middle +0.29, drawn range holds s in 90%; s 0.6: middle +0.57, drawn range holds s in 88%
+    days in a row  range as wide as the real one in at most 11.9%. s 0.0: middle -0.01, drawn range holds s in 93%; s 0.3: middle +0.28, drawn range holds s in 90%; s 0.6: middle +0.57, drawn range holds s in 87%
+    uneven days    range as wide as the real one in at most 50.2%. s 0.0: middle -0.00, drawn range holds s in 91%; s 0.3: middle +0.28, drawn range holds s in 91%; s 0.6: middle +0.58, drawn range holds s in 90%
+    very uneven    range as wide as the real one in at most 71.9%. s 0.0: middle -0.00, drawn range holds s in 90%; s 0.3: middle +0.28, drawn range holds s in 89%; s 0.6: middle +0.57, drawn range holds s in 88%

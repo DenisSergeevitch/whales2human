@@ -1,0 +1,16 @@
+1. recount: 162 of 500 starts from 1 s before to 5 s after an arrival, 150 by chance
+2. own lag for every session (tag clocks may be off by any amount): 1.08 per session, sonar-free pieces of the same whales 0.94, 95% below 1.25, p 0.22
+   it would find a share of 0.11 in 28% of made-up sets
+   it would find a share of 0.20 in 89% of made-up sets
+   it would find a share of 0.30 in 100% of made-up sets
+   it would find a share of 0.40 in 100% of made-up sets
+3. the same for other periods than 20 s: 20 s gives 1.08 - rank 16 of 37 periods from 12 to 30 s
+4. window from 1 s before to 5 s after, by length of the silence before the start
+   5 to 10 s: 45 of 168, 50.4 by chance
+   10 to 20 s: 85 of 223, 66.9 by chance
+   20 to 60 s: 15 of 63, 18.9 by chance
+   60 to more s: 17 of 46, 13.8 by chance
+5. other ways of the sound: starts in the window
+   none: 151 of 501, 150.3 by chance
+   ship always 7.4 km off: 157 of 500, 150.0 by chance
+   ship twice as far: 160 of 499, 149.7 by chance
