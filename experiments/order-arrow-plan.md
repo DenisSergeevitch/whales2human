@@ -64,3 +64,7 @@ Planted order that every neighbor obeys alike, 100 worlds each:
 So these tables can miss an order of 56 in 100 that the Pacific would show. They can answer for an order of 60 in 100 in all groups at once.
 
 **Prediction:** no direction in either.
+
+## Added 24 December, after the result
+
+A rule of the program that this plan left out ([#2602](https://github.com/DenisSergeevitch/whales2human/pull/2602)). In the second set, S01, calls of more than 10 clicks are all one kind, as in T-1560, whose plan did not name it. The main test uses the published types and is not touched. No result changes.

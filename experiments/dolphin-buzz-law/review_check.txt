@@ -1,0 +1,39 @@
+1. rows 1814, distinct 907, without a time 7 (the plan says two); timed buzzes 744, burst pulses 156
+   recipe, 12 tags: -0.420 (-0.448 to -0.392), 117641 gaps, 1433 pieces
+   recipe, 11 tags: -0.437 (-0.470 to -0.404), 90470 gaps, 1105 pieces
+2. test 1: in buzzes 0.472, in burst pulses 0.025, decoy buzzes 0.150, mostly buzz 6 of 7
+   tag  2: pieces 50, whole -0.232, first ten -0.040
+   tag  7: pieces 15, whole -0.505, first ten -0.262
+   tag 10: pieces 96, whole -0.202, first ten +0.022
+   tag 11: pieces 35, whole -0.256, first ten -0.047
+   tag 12: pieces 22, whole -0.163, first ten +0.163
+   tag 13: pieces 85, whole -0.370, first ten -0.112
+   tag 15: pieces 17, whole -0.415, first ten -0.117
+3. test 2: whole -0.306 (-0.422 to -0.190), first ten -0.056 (-0.178 to +0.065), half of whole -0.153
+4. burst pulses and regular clicks. The list has a column "time since last click", which the plan does not use
+   listed burst pulses 145, with no regular click for 10 s or more 112; of those placed 34, on a spot with 5+ regular gaps in the 10 s before 21
+5. how much of the listed fast clicking is in the pieces at all
+   listed buzzes 807 s, listed burst pulses 63 s (mean 0.43 s), pieces 313 s; mean piece 82 gaps, source study 359 clicks per buzz
+   ceiling, durations as listed: 17.1%
+   ceiling, +0.1 s each: 19.2%
+   ceiling, 0.83 s each, the mean printed in the 2016 paper: 26.2%
+   tag  2: listed buzzes 91, burst pulses 14, published recipe -0.294 (-0.407 to -0.180), 13688 gaps, 166 pieces
+   tag  7: listed buzzes 23, burst pulses 2, published recipe -0.616 (-0.806 to -0.427), 2724 gaps, 55 pieces
+   tag 10: listed buzzes 261, burst pulses 0, published recipe -0.502 (-0.550 to -0.454), 23648 gaps, 315 pieces
+   tag 11: listed buzzes 61, burst pulses 11, published recipe -0.724 (-0.836 to -0.612), 9008 gaps, 79 pieces
+   tag 12: listed buzzes 34, burst pulses 88, published recipe -0.474 (-0.612 to -0.337), 7429 gaps, 69 pieces
+   tag 13: listed buzzes 133, burst pulses 18, published recipe -0.383 (-0.436 to -0.331), 27125 gaps, 323 pieces
+   tag 15: listed buzzes 17, burst pulses 1, published recipe -0.110 (-0.262 to 0.043), 6171 gaps, 59 pieces
+6. missed clicks: a gap at least 1.6 times the median of the 10 gaps around it, inside pieces of 20+
+   pieces of 20 to 49 gaps: 77, share of such gaps 0.088
+   pieces of 50 to 99 gaps: 85, share of such gaps 0.058
+   pieces of 100 to 199 gaps: 95, share of such gaps 0.045
+   pieces of 200 to 9999 gaps: 65, share of such gaps 0.016
+   test 2 with those gaps set to the local median: whole -0.289 (-0.417 to -0.162), first ten -0.066 (-0.197 to +0.065)
+8. slopes that one course gives for the real lengths, no noise and no link: course = mean log gap at each place, fresh pieces of 200+
+   65 pieces, gap 1 10.1 ms, 10 5.0, 50 3.5, 200 2.8; expected difference first ten minus whole +0.181, seen +0.250; author's made-up course +0.32
+7. made-up buzzes with NO course and NO link, clicks missed by a detector, published recipe, 50 samples each
+   no clicks missed: slope -0.001, "law" in 1 of 50
+   5% missed on average, uneven between buzzes: slope -0.145, "law" in 50 of 50
+   10% missed on average, uneven: slope -0.198, "law" in 50 of 50
+   10% missed, the same in all: slope -0.061, "law" in 50 of 50

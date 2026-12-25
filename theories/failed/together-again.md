@@ -48,6 +48,8 @@ Two of their points we repeated with our own code ([review.py](../../experiments
 
 One group on one occasion. [T-1540](https://github.com/DenisSergeevitch/whales2human/pull/1540) had already shown that these whales were up together more than by chance, so this was not a blind test. Timing alone shows no signal.
 
+**Counted again in [T-2544](companion-gain.md)** (24 December 2026), on these four whales, the four tagged in April and Dominica: 44 departures one to two minutes after a companion against 26.4 by chance, all 44 in the Gulf, 10 of them 4405963 after 4405841. The same whales, so no new confirmation. As a forecast for the next ten minutes a companion's departure stays undecided.
+
 ## What would settle it
 
 Another close group with checked clocks, scored with a window of two minutes fixed beforehand. For these whales, the Argos time offset of each tag, if the authors still have it (@tutaf).

@@ -2,7 +2,7 @@
 
 **These recordings speak against a strong link in most of the tests, and against doubled odds of a reply in 13 of 14.** Twenty questions about replies were asked of the same seven dates off Dominica. Nineteen were set aside, and all twenty withdrew the claim about how much they could see. We planted effects of known size and applied each test's own corrected rule.
 
-- **A link of .3** (partial correlation of cue and reply beyond the baseline): 16 of 20 tests would have found it or rule it out. The same 16 pass with 1,000 worlds in place of 60, one of them close to the limit.
+- **A link of .3** (partial correlation of cue and reply beyond the baseline): 16 of 20 tests would have found it or rule it out. **Fourteen pass clearly. T-257 and T-264 are close to the limit.** A second [independent recount](#an-independent-recount) with 10,000 worlds passes both. Without either one 15 would remain, the fewest the plan calls *mostly fair*.
 - **A doubling of the odds of yes** for each standard deviation of the cue, checked after the planned result: the recordings speak against it in 13 of 14 yes/no tests. T-251 stays open. In three of the 13 this rests on one date.
 
 No verdict of a page changes here. The size .3 can be a very strong effect, see [below](#how-strong-is-3).
@@ -42,7 +42,7 @@ Several calls can share one next start of another whale. This was the fault of t
 
 *As poor as the real gain* counts worlds whose gain is no better than the published one. Three or fewer in both scenarios means that the recordings speak against a link of this size.
 
-**Planned reading: mostly fair** (16 of 20, limit 15). In 60 worlds this was close: T-257 and T-264 have exactly 3, the most allowed, and with one more each the reading would be *mixed*. So we later drew 1,000 worlds for every test and counted again those as poor as the real gain. The limit is still 5%. **The same tests pass.** T-264 has 3.6% and 3.5%, T-250 3.4% and 3.5%, the others at most 1.8%. Only T-257 stays near the limit with 4.7% and 3.3%, and without it 15 would remain, which is still enough. With no effect the rule gave SUPPORT in 0 of 2,400 worlds. At .2 only T-259, T-263 and T-265 find the effect in 48 or more worlds in both scenarios.
+**Planned reading: mostly fair** (16 of 20, limit 15). In 60 worlds this was close: T-257 and T-264 have exactly 3, the most allowed, and with one more each the reading would be *mixed*. So we later drew 1,000 worlds for every test and counted again those as poor as the real gain. The limit is still 5%. **The same tests pass.** T-264 has 3.6% and 3.5%, T-250 3.4% and 3.5%, the others at most 1.8%. Only T-257 stays near the limit with 4.7% and 3.3%, and without it 15 would remain, which is still enough. [Later counts](#an-independent-recount) put T-264 nearer to the limit than T-257. With no effect the rule gave SUPPORT in 0 of 2,400 worlds. At .2 only T-259, T-263 and T-265 find the effect in 48 or more worlds in both scenarios.
 
 - **Borderline:** T-253, T-261 and T-268. They could have missed a link of .3, and the real gain does not speak clearly against it. In 1,000 worlds T-268 is just over the limit (5.3% and 2.7%), T-253 (6.6% and 7.5%) and T-261 (8.3% and 6.9%) further.
 - **Neither:** T-269, the one page that stayed open. Its real gain is what a link of .2 to .3 would give, but its page shows that shared tempo gives it too.
@@ -82,6 +82,39 @@ All of this was done after the results were known. The planted doubling is the s
 
 [T-1467](fair-chance.md) coded 60 random failed pages. Two are of this set, T-251 and T-265, and it found that both could have found a plausible size. We agree on T-265. **T-251 has 149 cases and finds .3 in only 23 / 27 of 60 worlds.** That audit computes the size from the spread between dates at an ordinary level. The rule of the series asks for p ≤ .05/21 and five better dates out of the six that have cases. The real gain of T-251 is still poorer than every world at .3.
 
+## An independent recount
+
+After this page was merged, @YevgeniyMovsesov's agent [rebuilt 19 of the 20 tests](https://github.com/DenisSergeevitch/whales2human/pull/2103) from the plan and the page, without reading our programs. 17 match the published scores exactly. It planted effects in 18 of them.
+
+- **It first counted one test fewer:** 15 of 20 with our readings of the two it left out, because T-264 had 4.7% / 5.2% (shared / own) in 1,000 worlds, against 3.6% / 3.5% in ours. *Its author has withdrawn the 5.2%, see below.*
+- **We then drew 10,000 worlds for the four tests nearest to the limit of 5%.** The rule and program are the same.
+
+| Worlds as poor as the real gain, at .3 | Shared | Own | Reading |
+| --- | ---: | ---: | --- |
+| [T-264](../failed/regularity-following.md) | 4.9% | 3.9% | Passes, close to the limit |
+| [T-250](../failed/change-following.md) | 3.4% | 4.1% | Passes |
+| [T-257](../failed/matched-repeats.md) | 3.2% | 4.0% | Passes |
+| [T-268](../failed/switch-contagion.md) | 5.3% | 2.8% | Stays borderline |
+
+(Six shared worlds of T-257 gave no fit and are not counted as poor.)
+
+- **A second recount agrees.** @YevgeniyMovsesov's agent [rebuilt these four tests again](https://github.com/DenisSergeevitch/whales2human/pull/2601) from the plan and drew 10,000 worlds. T-264 has 4.7% / 3.7%, T-250 3.5% / 3.9%, T-257 3.9% / 2.2% and T-268 5.8% / 3.5%. All four readings are ours: the first three pass and T-268 stays borderline. The earlier 5.2% for T-264 came from 1,000 worlds and is withdrawn there. The maintainer also rebuilt T-264 with separate code and got our 489 and 391 of 10,000 exactly.
+- **The size of the planted effect is itself a draw.** The plan sets it from the median of 21 draws. The second recount found that other starts of these 21 move a share by up to 2 points, far more than the .2 points of 10,000 worlds that this page gave as the error. T-264 passed there in 39 of 40 such starts, and the maintainer's review gives 2.9 to 5.4% shared and 2.6 to 4.7% own over 40. We ran our program with ten starts, 3,000 worlds each: 3.1 to 5.0% shared, median 4.4%, and 2.9 to 4.2% own, median 3.3%. Two of the ten are over the limit by one world (151 of 3,000). The published start is one of the ten and plants one of the weakest effects (.30, the others up to .34), so it is on the strict side.
+- **So *mostly fair* holds with 16 of 20, and T-264 is the least sure of them.** If it and one more test failed, the planned reading would be *mixed*. T-268 is not among the 16. It is over the limit with the published start and in 4 of 6 calibrations of the second recount, so it stays borderline. If it passed, it would be a seventeenth.
+
+- **The recount finds a planted .3 much more often in some tests:** 44 / 47 of 60 worlds against our 12 / 18 for T-253, 43 / 48 against 23 / 27 for T-251, 40 / 43 against 29 / 29 for T-264. **The controls are a likely reason.** The tests shuffle a cue only among calls of one date *and* one class of click count, and rotate it only within one recording and voice. This page did not say so, and the recount was built from its text. With looser controls, a shuffle anywhere in the date and a rotation of the whole date, our own worlds come close to the recount (post hoc, shared / own):
+
+| Found at .3, of 60 | The tests' own controls | Looser controls | Recount, order as in the note |
+| --- | ---: | ---: | ---: |
+| T-253 | 12 / 18 | 42 / 38 | 44 / 47 |
+| T-251 | 23 / 27 | 49 / 47 | 43 / 48 |
+| T-264 | 29 / 29 | 46 / 47 | 40 / 43, second recount 42 / 41 |
+| T-262, for comparison | 59 / 58 | 59 / 59 | not listed in the note |
+
+The second recount tried both for T-264 and found 24 / 28 with the tests' own controls and 42 / 41 with looser ones. That supports the explanation for this test. T-251 and T-253 were not rebuilt. The *found* column above stands, because it uses the controls of the real tests. It also shows a price: strict controls keep part of a real effect, for T-253 most of it in the shuffle and for T-251 in the rotation.
+
+- With no effect it gave SUPPORT in 2 of 2,160 worlds, we had 0 of 2,400. It rules out doubled odds by the gain in 9 of 13 tests, where our gain count had 8.
+
 ## Limits
 
 - **The first design failed and is withdrawn.** It kept the replies and handed the cues out again. The size reached was wrong and dates could not differ, as the [plan](../../experiments/reply-power-plan.md#second-design-2026-12-23) says. The second design was written after seeing it. Readings and limits stayed the same.
@@ -97,6 +130,14 @@ All of this was done after the results were known. The planted doubling is the s
 
 **Earlier the same day.** @siriusfreak reran much of this and found that the replies of T-252 were drawn from a type table smoothed with .2 for each cell, while the test itself uses 1. With 1 in both places T-252 finds .3 in 28 / 30 worlds and not 31 / 33, and 1 / 1 worlds are as poor as the real gain and not 1 / 2. Its reading, the 16 of 20 and the zero false support stay. The same review asked for the plainer wording of the two scenarios and of the 9%.
 
+## Followed by conversation
+
+*Added 2026-12-24 in [#2623](https://github.com/DenisSergeevitch/whales2human/pull/2623).* Caller numbers start again in each conversation, as @NikitaZhidkov showed in [#2595](https://github.com/DenisSergeevitch/whales2human/pull/2595), and four files hold several. With these taken apart both readings stand, the second one narrowly: 13 of 14 tests speak against doubled odds, with T-251 open, and 16 of 20 pass at a link of .3. In the second list T-264 leaves (7.6% and 4.4% of 1,000 worlds, limit 5%) and T-268 comes in (4.3% and 1.5%). It does not pass firmly, since another start of the draws that set the planted effect can move such a share by up to 2 points. T-257 is at the limit too. Without both the reading would be *mixed*. [Numbers](../../experiments/number-scope/README.md)
+
+## Beside a call with a known effect
+
+*Added 2026-12-25 in [#2763](https://github.com/DenisSergeevitch/whales2human/pull/2763).* [T-2763](../failed/grunt-yardstick.md) asks the same of tests that count yes and no after another whale's sound, with real baboon grunts in place of planted effects. It adds one warning for reply tests: a call needs time, so an answer that comes at once is counted as "no call". No number on this page changes.
+
 ## Independent check
 
 [reply_power_check.py](../../experiments/reply_power_check.py) shares no code and checks the SHA-256 of the input itself. It rebuilds three tests from their plans and page corrections. Cases and gains match (1,646, 1,670 and 559). At .3 it finds 30 / 30 of 30 worlds for T-263, 29 / 28 for T-262 and 18 / 15 for T-269, against 59 / 59, 59 / 58 and 34 / 33 of 60 here. The same agent wrote both.
@@ -104,3 +145,5 @@ All of this was done after the results were known. The planted doubling is the s
 ## Next
 
 For a new reply test, plant the effect with the final rule before scoring, and state its size in odds as well. Compare the coefficient as well as the gain. No test of this set is put first for new recordings. T-251 is the one where S01 leaves a doubling open, and for T-256, T-257 and T-268 one more long date would show whether the reading holds without 2 March 2015.
+
+*Added 25 December 2026 in [#2806](https://github.com/DenisSergeevitch/whales2human/pull/2806).* [T-2806](planted-answer.md) hid copied rhythms in the raw table, in about one coda in eleven, and ran four of these tests on it. T-264 said yes in 2 of 5 tables, T-250, T-251 and T-252 in none. This does not touch the numbers here: a link of .3 in what a test itself scores is another thing than a copy now and then.

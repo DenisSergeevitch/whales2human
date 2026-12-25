@@ -1,0 +1,8 @@
+18 days, clicks left 1 {'fall': 0.03, 'halving excluded': 0.96, 'undecided': 0.01}
+18 days, clicks left 0.68 {'fall': 0.59, 'halving excluded': 0.36, 'undecided': 0.05}
+40 days, clicks left 1 {'fall': 0.03, 'halving excluded': 0.97, 'undecided': 0.0}
+40 days, clicks left 0.68 {'fall': 0.84, 'halving excluded': 0.16, 'undecided': 0.0}
+60 days, clicks left 1 {'fall': 0.01, 'halving excluded': 0.99, 'undecided': 0.0}
+60 days, clicks left 0.68 {'fall': 0.92, 'halving excluded': 0.08, 'undecided': 0.0}
+80 days, clicks left 1 {'fall': 0.01, 'halving excluded': 0.99, 'undecided': 0.0}
+80 days, clicks left 0.68 {'fall': 0.95, 'halving excluded': 0.05, 'undecided': 0.0}

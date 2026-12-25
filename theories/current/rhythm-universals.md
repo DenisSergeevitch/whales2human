@@ -70,6 +70,15 @@ The last column weights lengths by their number of calls. The first version of t
 
 **A known exception.** [Amorim and colleagues 2020](https://doi.org/10.1016/j.dsr.2020.103254) describe a clan off southern Brazil whose long calls of 10 to 13 clicks have *descending* gaps. We read the abstract only and have no gaps from there. We found it after the first version of this page.
 
+[Caribbean follow-up](../../experiments/caribbean-terminal-transport/README.md) · Accounting for the first three gaps reduced terminal-rate error in Martinique and Saint Lucia but left residuals of +44 and +51 percentage points. The flagged opening occurred on one date per island, below the planned support floor.
+
+A [post hoc EC2 refit](../../experiments/caribbean-terminal-transport/README.md#post-hoc-ec2-comparison)
+predicted 59.9% and 60.3% longest last gaps for Martinique and Saint
+Lucia, against 53.2% and 59.8% observed. Clan composition is the leading
+rival to an island effect. The historical EC2 fit spans three unit labels
+and six dates. Assign survey clan labels independently of coda rhythm
+before comparing clans across islands.
+
 ## Do hunting clicks end late as well?
 
 Clicks are driven by air inside the head. If a series slows because air runs short, hunting clicks should slow before a pause too, though no answer is expected. A second plan was frozen for the click times of 148 tagged whales off the Azores, Norway, New Zealand, Delaware and Dominica, in the Gulf of Mexico and the Mediterranean ([S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)). 31,612 series of 20 clicks or more end in a pause of 3 s or more.
@@ -101,6 +110,8 @@ The beat is even until two gaps before the end. That does not look like air runn
 - **Recording.** A lost click makes one gap long, but at any place and not at the end. Those calls were left out in the second row above. A stray click of another whale could be added at either end. The first gap is not long, so that is not the main cause.
 
 ## What to test next
+
+The [five-click follow-up](../../experiments/session-rhythm-trough/README.md) found two fixed bands separated by a trough in historical Watkins but not in EC1. This contrasts marked repertoires within dates. Clan membership in Watkins is unknown, and controlling for total span changed the comparison.
 
 1. Frozen for a sea that is not used here: in every clan or group with 5 dates or more, the last gap of calls of 5 to 8 clicks is the longest at least 1.5 times as often as chance. Lengths are combined by their number of calls, days equal inside a length, as in the last column above. EC1 would fail this test.
    The report from Brazil already speaks against "every". Long calls there are outside 5 to 8 clicks, so the prediction stays as it is.
