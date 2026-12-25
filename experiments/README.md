@@ -54376,3 +54376,25 @@ python3 -I $E/corrections.py $E/leaps.py $D trial 400
 
 Expect `chances  191 days 20  started 0.115  expected 0.107` and `VERDICT NO`. The score takes seconds, made-up worlds some minutes. Fixed seeds, no manual step. `after.txt` prints 7 of 8 for groups noted by two teams, which counts three events twice. Use the 4 of 5 of `corrections.txt`.
 
+## T-2816 Does a list lose the next whale's call?
+
+[Result](../theories/failed/next-call.md) · [plan](next-call/plan.md) · programs: [finder](next-call/finder.py), [training](next-call/tune.py), [planting](next-call/plant.py), [the authors' list and joining](next-call/placed.py) · outputs: [finder](next-call/tune.txt), [planted calls](next-call/planted.txt), [authors' list](next-call/missed.txt), [joining](next-call/join.txt), [made-up sound](next-call/plant-made-up.txt), [made-up lists](next-call/placed-made-up.txt) · after the count: [louder calls and a fourth background](next-call/after_planted.py), [output](next-call/after-planted.txt), [other versions of the list count](next-call/after_placed.py), [output](next-call/after-placed.txt) · [second count](next-call/check.py), [output](next-call/check.txt) · reviewer: [own program](next-call/review_check.py), [faultless lists](next-call/review_mirror.py), [output](next-call/review_check.txt).
+
+Python 3.11 or newer with NumPy and SciPy, and `ffmpeg`. Inputs: [S2816C](../SOURCES.md#s2816c-right-whales-in-cape-cod-bay-2019), about 2.2 GB in all, fetched by the programs and kept outside the repository. SHA-256 in [inputs.sha256](next-call/inputs.sha256). `TUNE`, `OUT`, `LISTS` and `SOUND` are folders outside the repository.
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+cd experiments/next-call
+python3 -I tune.py fetch TUNE
+python3 -I tune.py bank TUNE OUT
+python3 -I tune.py train TUNE OUT
+python3 -I plant.py sound OUT SOUND TRIALS           # 328 files, each deleted after use, about 25 minutes
+python3 -I plant.py table TRIALS                     # planted.txt
+python3 -I placed.py fetch LISTS
+python3 -I placed.py missed LISTS OUT/missed.npz     # missed.txt
+python3 -I placed.py join LISTS                      # join.txt
+python3 -I after_planted.py OUT TUNE                 # after-planted.txt
+python3 -I review_mirror.py 8                        # end of review_check.txt
+```
+
+The [result page](../theories/failed/next-call.md#repeat-it) lists every command. Expect `file: lone planted calls found 10004 of 11699 = 0.855` and verdicts `open`, then five times `not deaf`. Fixed seeds, no manual step. The network's numbers may differ in the last digits on another computer.

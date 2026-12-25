@@ -129,6 +129,14 @@ In these sets every whale keeps its own rhythm. Whales that call at the same tim
 
 The same gap in the calls shows in a second species, with a rule written first. It is far deeper here: 0.07, against 0.54 expected from minke whales at the same distances. But both tables come from **the same recorders, the same team and the same line of processing**, and the rule does not tell waiting from lost calls. A shared fault could make both. In minke whales one thing speaks against lost calls that we cannot check here: fast callers pass through the same finder and miss nothing. This is no repeat with minke whales, and their pattern stays exploratory.
 
+## A finder tried on real sound
+
+**Added on 25 December 2026 from [T-2816](../failed/next-call.md).** Real right whale calls were planted into real sound of another place, after another call. The gap here stays open:
+
+- Three ways to take the background away lost at most about 1% of calls from 2 s on. A running mean of *power* that fades in 11 s, as long as the memory described for the finder off Kauai, lost 59% at 10 to 20 s and 44% at 20 to 30 after a first call 30 dB over the noise. That part was tried after the count.
+- So a deaf finder can make a gap of tens of seconds if it averages power and the first calls are loud. The authors' wording points rather to a mean of size, which lost 9% and 2%. They also write that missed calls are near zero.
+- Such a finder is deafest at once. The gap here is deepest later, from 10 to 30 s.
+
 ## What follows for sperm whales
 
 - **Can follow:** a test on placed or detected calls must ask first whether a call can be lost *because another whale has just called*. Such a loss looks like a polite silence.

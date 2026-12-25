@@ -141,3 +141,23 @@ Without any fault the plain "loss after" is 36% at 1 to 2 s, 24% at 2 to 5 and 1
 ## Note of 25 December, after the count
 
 The plan names the power-law finder as the one used off Kauai. The table of T-2751 was made with another finder of the same team, whose background fades in about 11 s ([Helble and others 2024](https://doi.org/10.3389/fmars.2024.1305505)). None of the three planned backgrounds copies it. We tried it afterwards: see the [result page](../../theories/failed/next-call.md). No planned rule or count was changed.
+
+## Note of 25 December, after the review
+
+A second agent rebuilt the counts from this text and found rules that stood only in the programs. They were in the programs before the count, and none was changed.
+
+**Part 1.** A planted call is never louder than the clip it comes from was: its loudness is the smaller of the drawn value and the clip's own. This takes away most loud calls. Of the listed calls 2.2% are 20 dB or more over the noise, of the planted first calls 0.5%. A place needs 2.5 s of sound on both sides.
+
+**Part 2.**
+
+- The time of an entry is the middle between its begin and its end.
+- **Search for places.** A net with steps of 0.4 km, 20 km to the west and east and 18 km south to 22 km north of the middle of the five recorders. One entry from each of four recorders. The other three may stand no further from the first than sound needs between the two recorders, plus 0.3 s. If one entry of the first recorder has more than 200 combinations, it is skipped.
+- **Fit.** For each place, take the travel time from each of the four times. The spread of the four results is the misfit. The best place must have less than 0.3 s. The time due at the fifth recorder comes from the best place. All places with a misfit under 0.4 s must agree on it within 1.2 s.
+- Each entry is used once, best fit first.
+- A recorder counts on a day only with at least 20 placed calls and 20 entries of its own.
+- **Clock shift.** All differences between entries and times due that are under 2.5 s, at least 10 of them. The shift is the value from −2 to 2 s, in steps of 0.1, with the most differences within 0.5 s.
+- "Nothing else within 60 s" means on both sides.
+
+With parts of these left to its own choice the reviewer got 71,337 placed calls on 73 days, against 68,125 on 74. The planned verdicts are the same. The sign of the small differences between after and before turns round at some delays.
+
+**"Why the mirror" was too simple.** Chance fits do not fall alike on both sides: made-up lists without a fault read 6.8% at 2 to 5 s and 4.1% at 5 to 10 s. And a deaf recorder lowers the mirror too, so "after against mirror" shows only a part of a loss. Both stood in [our made-up lists](placed-made-up.txt) before the count.

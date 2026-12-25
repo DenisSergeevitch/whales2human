@@ -108,6 +108,8 @@ A fixed test on boings not in this table: slow with slow, 10 to 45 km, 10 to 30 
 
 **Added on 24 December 2026: another species was tried, and it does not settle this.** [T-2751](bryde-wait.md) took the same window and distances to Bryde's whales on the same recorders. There 4 calls stand where 61 were due. But calls lost for about a minute after another whale's call would give the same result, and in 32 of 150 tracks the authors of that table could not tell whether a missing call belonged to the whale or to a neighbour. The planned rule there cannot tell the two apart, and it left out the condition on the speed of sound. So the pattern in minke whales stays exploratory. What speaks against lost calls here is that fast callers miss nothing. A new test should also plant losses that last a minute or more.
 
+**Added on 25 December 2026: can a finder lose the next call?** [T-2816](../failed/next-call.md) planted right whale calls into real sound. Three finders lost at most about 1% from 2 s after another call on, far less than the third missing here. A fourth, tried after the count, averages power and lost a third or more at 10 to 30 s, but only after loud first calls. We do not know which kind made the table used here.
+
 ## Limits
 
 - Every row of the open table was used in the first look. There is no untouched part.
