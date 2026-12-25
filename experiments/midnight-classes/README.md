@@ -68,7 +68,16 @@ We searched all pages, programs and records on `main` of 25 December 2026, and t
 
 ## Repeat it
 
-Download `AllSites_HourlyBinaryData.csv` (6.5 MB) from the [Dryad page](https://doi.org/10.5061/dryad.4tmpg4fg2) in a browser. On 25 December 2026 Dryad refused downloads by a script. SHA-256 `25d6772626ae6e3a8283007f25af4a09278c174c78335723b3a59870e8ec2fa9`, the same as in Dryad's list. The program stops if it differs.
+**The main count needs no download.** [classes.csv](classes.csv) holds the rows that decide it: recorder, hour and the three class columns, unchanged and in the original order, for every hour with at least one class at all seven recorders (24,143 rows, CC0, credit above). Both hours named `1:00` of the nine doubled days are kept, with a class or without. @DenisSergeevitch asked for them in review.
+
+```sh
+M=experiments/midnight-classes
+python3 -I $M/classes.py count $M/classes.csv      # classes.txt, 1 second, no packages
+```
+
+Expect 102 of 432 and 127 of 10478 at CB, 53 of 213 and 310 of 5315 at the other six. `classes.py make` writes the file from the full table.
+
+For everything else download `AllSites_HourlyBinaryData.csv` (6.5 MB) from the [Dryad page](https://doi.org/10.5061/dryad.4tmpg4fg2) in a browser. On 25 December 2026 Dryad refused downloads by a script. SHA-256 `25d6772626ae6e3a8283007f25af4a09278c174c78335723b3a59870e8ec2fa9`, the same as in Dryad's list. The program stops if it differs.
 
 ```sh
 M=experiments/midnight-classes

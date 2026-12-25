@@ -53933,10 +53933,11 @@ Expect `VERDICT HELD` and `swing 25 m (95% 13 to 37), p 0.0050`, for the Gulf `p
 
 ## Size classes that jump at midnight
 
-[T-2784](midnight-classes/README.md) · [counts](midnight-classes/midnight.py), [output](midnight-classes/output.txt) · [which clock](midnight-classes/clock.py), [output](midnight-classes/clock.txt) · [T-2672 at its limit](midnight-classes/limit.py), [output](midnight-classes/limit.txt). Input: the hourly table of [S2672G](../SOURCES.md#s2672g-gulf-of-alaska-recorders) as `$T`, from Dryad with a browser. The first program needs Python 3.11 or newer and nothing else, and it stops if the SHA-256 differs. `$G` (four Gulf reports) and `$W` (filled by `read_plots.py`) are those of [Killer whale visits](#killer-whale-visits), with the same packages. `$V` is an empty folder.
+[T-2784](midnight-classes/README.md) · [counts](midnight-classes/midnight.py), [output](midnight-classes/output.txt) · [which clock](midnight-classes/clock.py), [output](midnight-classes/clock.txt) · [T-2672 at its limit](midnight-classes/limit.py), [output](midnight-classes/limit.txt). Input: the hourly table of [S2672G](../SOURCES.md#s2672g-gulf-of-alaska-recorders) as `$T`, from Dryad with a browser. The first program needs Python 3.11 or newer and nothing else, and it stops if the SHA-256 differs. `$G` (four Gulf reports) and `$W` (filled by `read_plots.py`) are those of [Killer whale visits](#killer-whale-visits), with the same packages. `$V` is an empty folder. The first command below needs no download: the [rows with a class](midnight-classes/classes.csv) are in the repository ([program](midnight-classes/classes.py), [output](midnight-classes/classes.txt)).
 
 ```sh
 M=experiments/midnight-classes
+python3 -I $M/classes.py count $M/classes.csv      # classes.txt, the main count from the published rows
 python3 -I $M/midnight.py $T                       # output.txt, 2 seconds
 python3 -I $M/midnight.py $T --blank $V/blank.csv  # the table without classes, for the programs of T-2672
 python3 -I $M/midnight.py $T --hours $V/hours.csv  # the table with nine hours renamed
