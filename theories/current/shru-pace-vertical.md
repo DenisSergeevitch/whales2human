@@ -28,7 +28,7 @@ Parent tracks: [T01](dive-intention.md), [T-1522](../../discoveries/group-keeps-
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | **Gulf Stage 1** (`P1+P2+P3`) | Unscreened holdout (first file/day) | 52 (+1 dev, +6 cross) | `2` (`1` d, `0 ≥ 5`) | `null` | `null` | `null` | `4`, `null` | **`INCONCLUSIVE`** (underpowered) |
 | **Gulf Stage 2** (`stage2_canyon2018`) | Disjoint `SRHGOM`-screened holdout | 16 | `102` (`3` d, `1 ≥ 5`) | **`+0.23708`** *(no valid CI: 97/102 on 1 d; single-date `r = +0.0977`)* | `+0.02071` *(5/102 rows; 2018-09-17 skipped)* | `0.001` *(77/102 `<30 min`; strict `≥15 min` `p=1.0`)* | `134`, `+0.02529` | **`INCONCLUSIVE`** (underpowered; does **not** exclude `+0.10`) |
-| **Gulf pooled** (`Stage 2 + P1`) | Post-score sensitivity | 30 | `104` (`4` d) | `+0.21652` | `+0.00676` | — | `138`, `+0.02387` | Sensitivity only |
+| **Gulf pooled** (`Stage 2 + P1`) | Post-score sensitivity | 30 | `104` (`4` d) | `+0.21652` | `+0.00676` *(7/104 rows; 2018-09-17 skipped)* | — | `138`, `+0.02387` | Sensitivity only |
 | **Atlantic Panel A** (`atlantic_files.csv`) | Reused `T-1152` pilot (no echo veto) | 12 | `346` (`3` d, `3 ≥ 5`) | `+0.05907` `[+0.03300, +0.07922]` | `+0.00063` | `0.055` *(≤8.5 min)* | `447`, `+0.05690` | Underpowered pilot |
 | **Atlantic Dense `BLE`** (`atlantic_dense_files.csv`) | Reused `AMAR705` dense check (`36` echo-vetoed pairs) | 16 | **`1,862` (`16` d, `13 ≥ 5`)** | **`−0.00199` `[−0.03900, +0.03056]`** | **`−0.000079`** | **`0.435`** *(≤8.5 min)* | `2,507`, `+0.00962` | **`FAIL`** (excludes `+0.05` & `+0.10`) |
 
