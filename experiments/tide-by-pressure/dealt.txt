@@ -1,0 +1,16 @@
+p by the plan's chance, 5,000 sets, beside the formula
+  all: plan's chance 0.0062, formula 0.0009
+  Gulf of California: plan's chance 0.0014, formula 0.0001
+  Bahamas: plan's chance 0.8526, formula 0.7960
+  4405883: plan's chance 0.0028, formula 0.0003
+  4405910: plan's chance 0.7892, formula 0.7508
+  4405963: plan's chance 0.0254, formula 0.0102
+  4700837: plan's chance 0.2995, formula 0.2599
+  4810843: plan's chance 0.0262, formula 0.0208
+  111666: plan's chance 0.9214, formula 0.9068
+  111674: plan's chance 0.3715, formula 0.3257
+  133068: plan's chance 0.7365, formula 0.7182
+how often the 95% range holds a planted tide, 400 sets each
+  0 m: all 94%, Gulf of California 95%, Bahamas 95%, 4405883 96%, 4405910 98%, 4405963 96%, 4700837 95%, 4810843 96%, 111666 94%, 111674 96%, 133068 98%
+  30 m: all 93%, Gulf of California 91%, Bahamas 96%, 4405883 93%, 4405910 94%, 4405963 93%, 4700837 93%, 4810843 92%, 111666 96%, 111674 94%, 133068 96%
+  60 m: all 95%, Gulf of California 95%, Bahamas 96%, 4405883 95%, 4405910 98%, 4405963 96%, 4700837 96%, 4810843 96%, 111666 96%, 111674 96%, 133068 96%
