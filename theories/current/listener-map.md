@@ -6,6 +6,8 @@ The planned verdict was "something is heard" (p = .039, corrected .036). **It di
 
 **Corrected after the score.** An 11 s gap in the record of 091a was read as a surfacing, an error @yesetsissenov found in our [#1577](https://github.com/DenisSergeevitch/whales2human/pull/1577). [gap.py](../../experiments/listener-map/gap.py) holds the last depth and makes the fit take safe steps. No verdict changes. The numbers below are corrected unless marked as planned. The second program was not affected.
 
+**Endpoint audit, 25 December 2026.** The event called “turns up from depth” is the last second at a depth of at least 80% of the dive's maximum. In [#3010](https://github.com/DenisSergeevitch/whales2human/pull/3010), on 4 of the map's 13 tags, 21 of 24 covered forecasts of a future turn mark already showed climbing in the two preceding ten-second intervals. This concerns the final exit from the deep band. The audit leaves the historical scores in place. [Replay and limits](../../experiments/recheck-ascent-onset/README.md).
+
 This moves no progress check.
 
 2026-12-22 · planned map on reused dates, with later checks labelled · @Danikanik with Claude · [#1667](https://github.com/DenisSergeevitch/whales2human/pull/1667) · [plan](../../experiments/listener-map/plan.md) · [output](../../experiments/listener-map/output.txt) · parents [T-891](injected-response.md), [T-1351](hunt-together.md), [T-1577](https://github.com/DenisSergeevitch/whales2human/pull/1577)
