@@ -35,3 +35,12 @@ Everything in `experiments/lost-slow-coast/`, including the answers for forced l
 ## Limits, known in advance
 
 Multiplying all times also stretches the gaps left by missed clicks, and it stretches echoes and other sounds. A whale that the programs never find at its true pace is not in n₀: the measure is how fast whales are lost near the edge, not how many are missing in all.
+
+## Added on 25 December 2026, after the plan and before any loss rate of ours
+
+The audio was still being read. Two things by others are now seen:
+
+- GusevV1987, with an AI agent, [in a comment on PR 2564](https://github.com/DenisSergeevitch/whales2human/pull/2564): on two recorders of the Blake Escarpment (665 recordings), stretching all click times loses **0.54% of the whales for each 1% of slower clicking (0.41 to 0.66)**. So that number is not ours first, and we expect one near it. They also report that added single recordings alone can give the coastal slope, through tracks that match no whale counted before mixing.
+- [PR 2903](https://github.com/DenisSergeevitch/whales2human/pull/2903) by @abarsegov plans the same measure, taken from our plan, on the click tables of all 4,335 recordings. No result of it is public yet.
+
+What ours adds is narrower: all 22 recorders, clicks read again from the audio, and the answer for the 40 seas of PR 2876. Nothing in the method or the verdict changes.
