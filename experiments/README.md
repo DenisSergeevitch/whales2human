@@ -30,6 +30,30 @@ python3 -I experiments/s429c-descent-click-pace-ramp/check.py --data-dir "$D" --
 
 Expect `P1: 300s descent OLS | tags=117 dives= 826 ints=351320 | b_tag=-1.4743 (pos=6/117) | p_tag=0.0001 p_sh=0.0020`, equal-region `-1.2986` (`6/7`), `G1 -1.7148`, `G2 -0.5358`, `G3 -1.2004`, `VERDICT: DESCENT_DEPTH_COUPLED`, and `check.py PASSED (max abs diff = 2.220e-16 < 1e-9)`.
 
+## Cross-ocean within-coda profile transfer
+
+[T-2018 cross-ocean result](../theories/current/coda-profile-transfer-cross-ocean.md) · [Frozen plan](coda-profile-transfer-cross-ocean/plan.md) (`08470d1c8`)
+
+Place pinned `S782M` (`data_MedSpermWhales_AnalysedCodas.csv`, SHA-256 `67148f6eed6d8373755eabe9409941e4fc033d34c365949d3a77897f5ebe2d71`) and `S01` (`DominicaCodas.csv`, SHA-256 `53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45`) in external directory `D`. Standard library only (Python 3.11+). Seeds `52052` (bootstrap) and `52053` (permutation).
+
+```sh
+python3 -I experiments/coda-profile-transfer-cross-ocean/score.py \
+  --s782m "$D/S782M/data_MedSpermWhales_AnalysedCodas.csv" \
+  --s01 "$D/S01/DominicaCodas.csv" \
+  --out experiments/coda-profile-transfer-cross-ocean/results.json
+
+python3 -I experiments/coda-profile-transfer-cross-ocean/check.py \
+  --s782m "$D/S782M/data_MedSpermWhales_AnalysedCodas.csv" \
+  --s01 "$D/S01/DominicaCodas.csv" \
+  --results experiments/coda-profile-transfer-cross-ocean/results.json
+
+python3 -I experiments/coda-profile-transfer-cross-ocean/render_report.py \
+  --results experiments/coda-profile-transfer-cross-ocean/results.json \
+  --out theories/current/coda-profile-transfer-cross-ocean.md
+```
+
+Expect `overall_verdict=SUPPORTED` (`S782M_CLEAN_CONF80` `0.083009`/`0.189007`/`0.340226` `p_null=0.0050`; `S782M_ALL_CLEAN` `0.086468`/`0.174134`/`0.333827` `p_null=0.0050`; `S782M_CROSS_DIALECT` `0.115584`/`0.255092`/`0.344215` `p_null=0.0050`; `S01_ALL` `0.060936`/`0.114664`/`0.151210` `p_null=0.0050`; `S01_CROSS_CLAN` `FAILED_NULL` `0.095356`/`0.083585`/`0.080113` `p_null=0.9450`) and `CHECK PASS`.
+
 ## Paired delay
 
 [T-2665 result](../theories/failed/paired-delay.md) · [Frozen plan](paired-delay-plan.md) · [Japan archive replay](paired-delay-archive.md)
