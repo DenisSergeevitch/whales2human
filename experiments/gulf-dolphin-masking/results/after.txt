@@ -1,0 +1,72 @@
+1. Loss by dolphin clicks, finer
+  1 to 25                                                    +0.000 (-0.026 to +0.027)   pieces 14267, with whale 3056, expected 3057
+  25 to 75                                                   -0.007 (-0.037 to +0.023)   pieces 10487, with whale 2302, expected 2287
+  75 to 200                                                  -0.007 (-0.043 to +0.030)   pieces 8275, with whale 1811, expected 1799
+  200 to 500                                                 +0.012 (-0.032 to +0.055)   pieces 5734, with whale 1433, expected 1450
+  500 to 1000                                                +0.067 (+0.011 to +0.125)   pieces 3178, with whale 818, expected 876
+  1000 to 2000                                               +0.105 (+0.032 to +0.176)   pieces 2078, with whale 543, expected 607
+  2000 to 4000                                               +0.175 (+0.081 to +0.271)   pieces 1014, with whale 233, expected 283
+  4000 to 1000000000                                         +0.421 (+0.293 to +0.548)   pieces 528, with whale 106, expected 183
+2. 1,000 or more dolphin clicks, by recorder and kind
+  MC                                                         +0.191 (+0.123 to +0.251)   pieces 2404, with whale 764, expected 944
+  GC                                                         +0.092 (-0.246 to +0.404)   pieces 724, with whale 101, expected 111
+  DT                                                         -0.021 (-0.932 to +0.488)   pieces 492, with whale 17, expected 17
+  mostly stenella                                            +0.185 (+0.118 to +0.254)   pieces 3568, with whale 861, expected 1057
+  mostly risso                                               +0.292 (-1.500 to +1.000)   pieces 14, with whale 1, expected 1
+  mostly pilot                                               -0.370 (-0.692 to -0.005)   pieces 38, with whale 20, expected 15
+  weeks 0 to 180                                             +0.182 (+0.102 to +0.262)   pieces 2674, with whale 654, expected 799
+  weeks 180 to 400                                           +0.165 (+0.054 to +0.279)   pieces 946, with whale 228, expected 273
+3. Is the loss in the heavy pieces, or in the whole of the visits that hold them?
+  heavy pieces                                               +0.178 (+0.110 to +0.244)   pieces 3620, with whale 882, expected 1072
+  under 1,000 clicks, in visits with a heavy piece           +0.069 (+0.025 to +0.111)   pieces 11141, with whale 2953, expected 3171
+  under 200 clicks, in visits with a heavy piece             +0.061 (+0.019 to +0.101)   pieces 6568, with whale 1762, expected 1877
+  quiet pieces inside visits with a heavy piece              +0.021 (-0.061 to +0.095)   pieces 2607, with whale 724, expected 739
+  visits without a heavy piece, all dolphin pieces           -0.027 (-0.058 to +0.005)   pieces 30800, with whale 6467, expected 6298
+  piece beside a heavy one, itself with 1 to 999 clicks      +0.103 (+0.047 to +0.158)   pieces 2757, with whale 714, expected 796
+4. Steps between neighbours in a visit: loss in the piece with more dolphin clicks
+  under 200, 1000 or more: -0.010 (-0.078 to +0.055)   steps 597, in which only one of the two holds a whale 30
+  under 100, 1000 or more: -0.023 (-0.118 to +0.061)   steps 308, in which only one of the two holds a whale 12
+  under 500, 1000 or more: -0.016 (-0.070 to +0.031)   steps 1502, in which only one of the two holds a whale 74
+  under 1000, 2000 or more: +0.037 (-0.039 to +0.108)   steps 675, in which only one of the two holds a whale 38
+  under 1000, 4000 or more: +0.108 (-0.006 to +0.225)   steps 113, in which only one of the two holds a whale 6
+  under 200, 500 or more: -0.026 (-0.066 to +0.012)   steps 2128, in which only one of the two holds a whale 121
+5. The printed 85% rule. Whale pieces by dolphin clicks per whale click: real, and expected if usual whales met these dolphins
+  0 to 0.2 dolphin clicks per whale click: missing -0.079 (-0.211 to +0.040)   seen 1691, expected 1568
+  0.2 to 1 dolphin clicks per whale click: missing -0.055 (-0.135 to +0.027)   seen 2163, expected 2051
+  1 to 5.67 dolphin clicks per whale click: missing +0.034 (-0.042 to +0.106)   seen 2543, expected 2633
+  5.67 to 30 dolphin clicks per whale click: missing +0.030 (-0.051 to +0.110)   seen 2172, expected 2240
+  30 to 1e+09 dolphin clicks per whale click: missing +0.155 (+0.064 to +0.249)   seen 1733, expected 2051
+6. Are pieces cut from the whale list more often when many dolphins click? Share not recorded there, inside the dolphin lists' recording
+  MC: no dolphins 0.076   under 200 0.075   200 to 999 0.102   1,000 or more 0.106   | share of recorded time: any dolphin 0.100, 1,000 or more 0.0130
+  GC: no dolphins 0.076   under 200 0.072   200 to 999 0.074   1,000 or more 0.066   | share of recorded time: any dolphin 0.035, 1,000 or more 0.0036
+  DT: no dolphins 0.049   under 200 0.038   200 to 999 0.056   1,000 or more 0.099   | share of recorded time: any dolphin 0.085, 1,000 or more 0.0021
+7. All visits, also over 3 h and with gaps in the record: a dolphin piece against the quiet piece next to it
+  any number of dolphin clicks: -0.010 (-0.022 to +0.003)   changes 35085
+  1,000 or more: -0.049 (-0.408 to +0.194)   changes 93
+8. Whales heard on both sides, or on one: visits of a single piece
+  neither  visits 569, with whale 6 = 0.011
+  one      visits 51, with whale 26 = 0.510
+  both     visits 131, with whale 120 = 0.916
+  usual days, neither / one / both: 0.016 0.542 0.946
+9. Clicks counted in pieces that keep the whale: middle value during and beside the visit, and on usual days during
+  any dolphins 33.0 32.0   1,000 or more 36.5  beside those visits 33.0
+10. Could misnamed whales hide a loss? If whale clicks were called dolphin, whales would be commoner beside short visits than on usual days
+  visits of 1 to 1 pieces: 751, whales beside them against usual days +0.977 (+0.871 to +1.081)
+     loss in their dolphin pieces                            -0.009 (-0.089 to +0.064)   pieces 751, with whale 152, expected 151
+  visits of 2 to 3 pieces: 827, whales beside them against usual days +0.983 (+0.882 to +1.084)
+     loss in their dolphin pieces                            -0.081 (-0.148 to -0.021)   pieces 1986, with whale 453, expected 419
+  visits of 4 to 12 pieces: 2530, whales beside them against usual days +0.966 (+0.908 to +1.021)
+     loss in their dolphin pieces                            +0.030 (-0.000 to +0.061)   pieces 16178, with whale 3731, expected 3847
+  visits of 13 to 36 pieces: 1734, whales beside them against usual days +0.934 (+0.861 to +1.014)
+     loss in their dolphin pieces                            +0.026 (-0.011 to +0.063)   pieces 26646, with whale 5966, expected 6126
+11. The same kinds of dolphin at Mississippi Canyon alone, few clicks (under 200)
+  stenella, under 200 clicks                                 +0.020 (-0.006 to +0.045)   pieces 10041, with whale 3914, expected 3994
+  risso, under 200 clicks                                    +0.015 (-0.062 to +0.087)   pieces 2642, with whale 977, expected 992
+  pilot, under 200 clicks                                    -0.070 (-0.153 to +0.014)   pieces 1301, with whale 576, expected 538
+12. Chance: 300 sets of real visits moved to days without dolphins, nothing planted. How often is 1,000 or more as low as in the score?
+  each visit alone: all pieces: mean -0.001, scatter 0.011, largest +0.027;  1,000 or more: mean -0.005, scatter 0.022, largest +0.053, sets at .178 or above 0
+  whole weeks together: all pieces: mean -0.002, scatter 0.010, largest +0.026;  1,000 or more: mean -0.003, scatter 0.022, largest +0.056, sets at .178 or above 0
+13. Share of recorded time with 1,000 or more dolphin clicks, by hour (universal time), the hour with most
+  MC: 0.031 at 5 h; any dolphin 0.198 at 6 h
+  GC: 0.011 at 8 h; any dolphin 0.083 at 8 h
+  DT: 0.006 at 2 h; any dolphin 0.181 at 1 h

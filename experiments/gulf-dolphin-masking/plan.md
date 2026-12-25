@@ -188,3 +188,9 @@ python3 -I gulf.py trials gulf-5min.csv.xz 200 11
 python3 -I gulf.py score gulf-5min.csv.xz
 python3 -I gulf.py table R4.x267.180.0012.zip R6.x805.000.0016.zip gulf-5min.csv.xz     # only to make the table again
 ```
+
+## Notes after the score, 25 December 2026
+
+- Rules and program were not changed. The score was run once with the program of commit `2516def44`. Result: [T-2833](../../theories/failed/gulf-dolphin-masking.md).
+- "Clicks grouped, each group named by a trained network" is taken from other papers of the same group. The readme of the dolphin list says only "a combination of automated methods and manual review".
+- The answer is "does not repeat", so the second step was not run.
