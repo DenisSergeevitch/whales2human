@@ -1,0 +1,16 @@
+PLANNED. Pairs of dives begun within 25 minutes of each other. How many end within 5 minutes of each other, in 100 pairs?
+   1. all: 304 pairs, 18 blocks, together 34 in 100; whales of other days 28, own other dives 24, own dives of the hours 25 | beyond other days +5.7 (+0.5 to +10.9), beyond own dives +9.5 (+4.5 to +14.5), beyond the hours +8.8 (+3.5 to +14.0)
+   VERDICT 1: more than their clocks
+   2. outside the Gulf of California: 62 pairs, 13 blocks, together 27 in 100; whales of other days 25, own other dives 22, own dives of the hours 23 | beyond other days +2.6 (-8.5 to +13.7), beyond own dives +5.4 (-4.7 to +15.5), beyond the hours +4.6 (-6.9 to +16.2)
+   VERDICT 2: not shown elsewhere
+
+BESIDE, no vote
+   Dominica, depth: 38 pairs, 8 blocks, together 34 in 100; whales of other days 27, own other dives 22, own dives of the hours 23 | beyond other days +7.3 (-8.7 to +23.2), beyond own dives +12.1 (+0.9 to +23.4), beyond the hours +11.4 (-2.2 to +25.0)
+   Gulf of California, depth: 242 pairs, 5 blocks, together 35 in 100; whales of other days 29, own other dives 25, own dives of the hours 25 | beyond other days +6.5 (-2.7 to +15.7), beyond own dives +10.6 (+1.0 to +20.1), beyond the hours +9.8 (+1.3 to +18.3)
+   other seas, clicks: 24 pairs, 5 blocks, together 17 in 100; whales of other days 22, own other dives 22, own dives of the hours 23 | beyond other days -4.8 (-25.5 to +15.8), beyond own dives -5.2 (-27.8 to +17.3), beyond the hours -6.1 (-31.9 to +19.7)
+   begun within 2 minutes: 79 pairs, 11 blocks, together 41 in 100; whales of other days 38, own other dives 30, own dives of the hours 29 | beyond other days +2.2 (-11.9 to +16.3), beyond own dives +10.8 (-4.0 to +25.6), beyond the hours +11.2 (-4.1 to +26.5)
+   begun 2 to 15 minutes apart: 190 pairs, 18 blocks, together 34 in 100; whales of other days 27, own other dives 24, own dives of the hours 25 | beyond other days +7.2 (-0.5 to +14.8), beyond own dives +9.8 (+2.3 to +17.2), beyond the hours +8.9 (+0.7 to +17.2)
+   begun 15 to 25 minutes apart: 35 pairs, 13 blocks, together 17 in 100; whales of other days 11, own other dives 12, own dives of the hours 15 | beyond other days +5.8 (-2.5 to +14.2), beyond own dives +5.3 (-3.4 to +14.1), beyond the hours +2.3 (-6.1 to +10.8)
+   ends within 2 minutes: 304 pairs, 18 blocks, together 18 in 100; whales of other days 11, own other dives 10, own dives of the hours 11 | beyond other days +6.6 (+2.9 to +10.3), beyond own dives +8.3 (+4.9 to +11.7), beyond the hours +7.4 (+4.4 to +10.4)
+   ends within 10 minutes: 304 pairs, 18 blocks, together 55 in 100; whales of other days 52, own other dives 46, own dives of the hours 47 | beyond other days +3.5 (-2.6 to +9.6), beyond own dives +8.9 (+2.9 to +14.9), beyond the hours +8.1 (+3.1 to +13.1)
+   of the 233 pairs begun over 2 minutes apart, the whale that left first also came back first in 78%

@@ -1,0 +1,34 @@
+pulse of 8000 Hz: second pulse clear 100, upright 100; none: clear 4; echo at 11 and 9.5 m: clear 0; upside-down copy: upright 0
+pulse of 3500 Hz: second pulse clear 100, upright 100; none: clear 3; echo at 11 and 9.5 m: clear 0; upside-down copy: upright 0
+runs needed 538, with three clicks 536, quality 1.2 or more 422, clear 345; codas that may give a case 208, cases 122, left out because the two earlier spacings are alike 17
+  spacing   right 100 of 122 (82%)   1706-58 100 of 122 (82%)
+  loudness  right 72 of 120 (60%)    1706-58 72 of 120 (60%)
+  tempo     right 70 of 122 (57%)    1706-58 70 of 122 (57%)
+  time      right 68 of 122 (56%)    1706-58 68 of 122 (56%)
+  spectrum  right 97 of 122 (80%)    1706-58 97 of 122 (80%)
+  95% limits, whole blocks of five minutes drawn: 73.9% to 90.6%
+  chance, own and other swapped in 15 blocks of five minutes: p = 0.0004; blocks with more right than wrong 14, less 1
+  third pulse: 92% of 334 clear runs stand higher at twice their spacing than at half of the other lags, median 1.00
+  spacing right where loudness is wrong: 38 of 48 (79%)
+  spacing right where the other whale called last: 40 of 54 (74%)
+  spacing right where all three runs are upright: 51 of 61 (84%)
+  spacing right where all three show the third pulse (.9 or more): 59 of 66 (89%)
+  spacing minus loudness: +0.22, 95% limits +0.12 to +0.32; spacing right where loudness is wrong 38 of 48 (79%)
+  spacing minus tempo: +0.25, 95% limits +0.13 to +0.37; spacing right where tempo is wrong 42 of 52 (81%)
+  spacing minus time: +0.26, 95% limits +0.08 to +0.40; spacing right where time is wrong 40 of 54 (74%)
+  spacing minus spectrum: +0.02, 95% limits -0.09 to +0.11; spacing right where spectrum is wrong 20 of 25 (80%)
+  spacing right where loudness, tempo and time are all wrong: 8 of 11 (73%)
+  spacing right where both earlier runs are codas too: 44 of 51 (86%)
+  spacing right where the own run ended up to 15 s before: 90 of 105 (86%)
+  spacing right where the own run ended more than 15 s before: 10 of 17 (59%)
+  spacing right where the coda lies within .1 ms of one of the two: 83 of 86 (97%)
+  spacing right where the coda lies within .1 ms of neither: 17 of 36 (47%)
+  spacing right where no run lies within .08 ms of the commonest spacing, 4.04 ms: 43 of 56 (77%)
+  spacing right where each pair of spacings (.1 ms) counts once in a block: 59 of 76 (78%)
+  spacing right where the largest encounter, 1706-58, is left out: 0 of 0
+  coda read at the rear three hydrophones, earlier runs at the front three: 100 of 122 (82%)
+  within .1 ms of the coda: own 68%, other 3%
+  clear runs 0 to 10 s apart with spacings within .1 ms: 75% of 242 pairs from one direction, 13% of 356 from two
+  clear runs 10 to 30 s apart with spacings within .1 ms: 62% of 286 pairs from one direction, 15% of 668 from two
+  clear runs 30 to 60 s apart with spacings within .1 ms: 41% of 172 pairs from one direction, 16% of 980 from two
+  clear runs 300 to 900 s apart with spacings within .1 ms: 26% of 61 pairs from one direction, 22% of 14276 from two
