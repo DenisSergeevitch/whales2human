@@ -42,7 +42,7 @@ With the [right range](#the-range-was-slightly-wrong) ([output](../experiments/m
 
 ## The range was slightly wrong
 
-@GusevV1987 [saw](https://github.com/DenisSergeevitch/whales2human/pull/2150#issuecomment-7996838637) that our programs turned the horizontal range into a horizontal range a second time. It makes near whales nearer, half of them by less than 2%. The [correction](https://github.com/abarsegov/whales2human/blob/5b403ccf4090797011a107de02b28685d68a4d74/experiments/adeon/range-fix.md) of the programs is [#2272](https://github.com/DenisSergeevitch/whales2human/pull/2272), not on `main` yet. The tables in `range-fix/` can be made again only with it. The table above and the figure have the right range. **As first scored:**
+@GusevV1987 [saw](https://github.com/DenisSergeevitch/whales2human/pull/2150#issuecomment-7996838637) that our programs turned the horizontal range into a horizontal range a second time. It makes near whales nearer, half of them by less than 2%. The [correction](../experiments/adeon/range-fix.md) of the programs is [#2272](https://github.com/DenisSergeevitch/whales2human/pull/2272), merged on 25 December. The tables in `range-fix/` can be made again with it. The table above and the figure have the right range. **As first scored:**
 
 | 97.5% intervals | Closer than 1.5 km | 3 km apart or more | Near less far |
 | --- | --- | --- | --- |
