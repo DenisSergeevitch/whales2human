@@ -4,6 +4,8 @@
 
 **The time of a selected click helps locate a matching transient on two more channels of the file.** Both match on 933 of 1,326 rows at a tolerance of half a millisecond. A single fixed offset per channel can explain at most 605. Yet the delay **between** the two channels is predicted worse than by a constant in all three sections. A delayed electrical copy or a common recording artifact could pass the first test.
 
+**[Follow-up on the pressure sign](polarity.md).** Reversing one sign and fitting a different model gives 581/933 close delays on selected clicks but only 55/371 on other timing hits. Just ten of the latter pass two geometric screens. The revised test also fails against a neighboring click in the last file.
+
 [Berkenbaum et al., S130](../../SOURCES.md#s130-mauritius-sparring) describe three functional hydrophones. Their five-column WAVs make it possible to inspect the other two columns. All indices below start at zero except data rows after the CSV header. The original measurements use **0, 1, 4**. Their delay field B02 refers to **0 and 4**. Here the extra columns are **2 and 3**. Nothing here changes which instruments are known to work.
 
 ## Why look for a shift?
@@ -67,4 +69,4 @@ cd "$scratch"
 bash "$method/replay.sh"
 ```
 
-Expect seven checksum confirmations and `Spare-column checks match`. [The script](replay.sh) fetches the [three original recordings](audio.sha256) and [four tables](../sparring-raw.sha256), checks the hashes and compares every printed result byte for byte. No manual decisions, video, third-party notebooks or model files. The [first commit](https://github.com/gulldan/whales2human/commit/67315bc77980cf86b8f53b0be6f29da4a01d9afd) disclosed the earlier local timing and direction results and fixed the additional constant, corner and waveform comparisons before calculating them. Codex implemented the analysis. A separate Codex worker reconstructed the main counts, delay fit and waveform comparisons from the same original inputs. This checks implementation only.
+Expect seven checksum confirmations, `Spare-column checks match` and `Polarity and additional event checks match`. The second comparison checks [the follow-up output](polarity.txt). [The script](replay.sh) fetches the [three original recordings](audio.sha256) and [four tables](../sparring-raw.sha256), checks the hashes and compares every printed result byte for byte. No manual decisions, video, third-party notebooks or model files. The [first commit](https://github.com/gulldan/whales2human/commit/67315bc77980cf86b8f53b0be6f29da4a01d9afd) disclosed the earlier local timing and direction results and fixed the additional constant, corner and waveform comparisons before calculating them. Codex implemented the analysis. A separate Codex worker reconstructed the main counts, delay fit and waveform comparisons from the same original inputs. This checks implementation only.
