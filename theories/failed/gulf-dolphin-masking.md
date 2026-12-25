@@ -33,7 +33,7 @@ A minus means more whales than expected. Ranges are 95%, whole weeks drawn again
 
 At MC a small loss is likely. At the other two none is seen.
 
-**Would we have seen it?** Yes. With the Atlantic losses planted in made-up visits, the rule said "repeats" in 200 of 200 sets. A true loss of 10% was called "does not repeat" in 7 of 200, one of 5% always ([all 17 rows](../../experiments/gulf-dolphin-masking/results/trials.txt)). So a loss of a few percent stays possible.
+**Would we have seen it?** Yes. With the Atlantic losses planted in made-up visits, the rule said "repeats" in 200 of 200 sets. A true loss of 10% was called "does not repeat" in 7 of 200, one of 5% always ([all 17 rows](../../experiments/gulf-dolphin-masking/results/trials.txt)). So a loss of a few percent stays possible. The rule can also say "loss" where the whale list has no fault: it did so in all 400 sets in which dolphins came in the whales' breaks, or often lost their own name to a whale. With neither, there was no false loss in 800 sets. The opposite case, whales and dolphins that meet on purpose and so hide a loss, was not tried here.
 
 ## What it says about the Atlantic
 
