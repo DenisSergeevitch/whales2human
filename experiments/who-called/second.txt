@@ -1,0 +1,7 @@
+2802 calls, 1089 taken, 24 copies in the whole table
+240 cases, 35 turns, 8 encounters, 6 with a turn; 6 cases without sound
+rule 1  stays told from turns: 0.86, encounters drawn 0.81 to 0.95, stretches of five minutes drawn 0.75 to 0.93
+rule 2  right whale, of 100: 79.17, encounters drawn 74.54 to 84.40, stretches of five minutes drawn 73.68 to 84.46
+rule 3  more by the check, of 100: 0.83, encounters drawn -2.59 to 4.45, stretches of five minutes drawn -3.54 to 6.20
+right in 25 of 35 turns and 165 of 205 stays
+rule 4  the clock points to the other whale: 84 of 123 right, 68.29 of 100, encounters drawn 57.41 to 77.07, stretches drawn 57.35 to 78.26; without the turns 59 of 89

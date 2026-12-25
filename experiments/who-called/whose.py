@@ -7,16 +7,15 @@
 A case: a call, the last call from its own direction (within .3 ms, not more than 120 s ago) and the last call from another one (1 ms or more away, not more than 300 s ago). Whose sound is nearer?
 A stay: the last of the two to call was the caller itself. A turn: it was the other one. "The last caller calls again" is right in every stay and in no turn.
 """
-import csv, hashlib, pathlib, sys
+import csv, sys
 import numpy as np
 from collections import defaultdict
 
-HERE = pathlib.Path(__file__).resolve().parent; sys.path[1:1] = [str(HERE.parent / "who-calls-next"), str(HERE.parent / "deep-callers")]
-import direction as d, voice
+import pieces as d
 
 PRACTICE, SAME, OTHER, OWN_S, OTHER_S, SHIFT = "2017-07-19", .3, 1., 120., 300., 2         # ms, ms, s, s, steps of .02 ms
 SCALE, MARGIN = (.28, .08), 1.5                                                            # set on 19 July: spread of the two differences, and the margin from which the voice may overrule the last caller. At 1.5 it gains most over both ends of the line where 15 of 100 calls are turns
-AT = np.zeros(128, int); AT[[ord(c) for c in voice.LETTERS]] = np.arange(64)
+AT = np.zeros(128, int); AT[[ord(c) for c in d.LETTERS]] = np.arange(64)
 
 
 def sounds(path):
@@ -34,7 +33,7 @@ def rows(a, b):
 
 
 def calls(late=False, ok=None):
-    """The calls of T-1539 that are likely or clear and whose angle can be used, as in known.py. Copies off the sea floor are left out unless late."""
+    """The calls of T-1539 that are likely or clear and whose angle can be used, as in the test of #3086. Copies off the sea floor are left out unless late."""
     R, E = d.tables(); likely, clear = d.rules(R); gone = set() if late else d.late(R); by = defaultdict(list)
     for r in R:
         if (ok or (lambda r: likely(r) or clear(r)))(r) and not {"endfire", "turning"} & set(r["flags"].split()) and (r["encounter"], r["start"]) not in gone: by[r["encounter"]].append(r)

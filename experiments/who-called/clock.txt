@@ -1,0 +1,32 @@
+128 cases, 123 with sound. The own call was 116 s ago in the middle, the other's 37 s. First range: encounters drawn by lot, second: stretches of five minutes
+
+RULE 4  the clock points to the other whale: right whale in 85 of 123 = 69 of 100 (62 to 75; 59 to 79), 7 encounters
+   the cases that were no turn of the first count: right whale in 62 of 89 = 70 of 100 (59 to 77; 60 to 79), 6 encounters
+   the turns of the first count: right whale in 23 of 34 = 68 of 100 (59 to 86; 47 to 86), 6 encounters
+   held
+
+Without a vote
+own call 0 to 60 s ago: right whale in 30 of 39 = 77 of 100 (70 to 88; 61 to 89), 6 encounters
+own call 60 to 120 s ago: right whale in 13 of 23 = 57 of 100 (36 to 68; 36 to 75), 5 encounters
+own call 120 to 300 s ago: right whale in 42 of 61 = 69 of 100 (59 to 76; 57 to 80), 6 encounters
+without the biggest encounter, 2017-10-28: right whale in 54 of 80 = 68 of 100 (60 to 78; 54 to 81), 6 encounters
+row of pulses alone: right whale in 78 of 123 = 63 of 100 (57 to 72; 56 to 73), 7 encounters
+tone alone: right whale in 77 of 123 = 63 of 100 (44 to 76; 49 to 75), 7 encounters
+all at the far end of the line: right whale in 88 of 124 = 71 of 100 (63 to 81; 61 to 81), 7 encounters
+the call at the far end, the earlier ones at the near end: right whale in 84 of 124 = 68 of 100 (59 to 75; 58 to 78), 7 encounters
+directions within .15 ms: right whale in 60 of 89 = 67 of 100 (60 to 79; 53 to 82), 7 encounters
+loudness: right whale in 65 of 123 = 53 of 100 (47 to 58; 43 to 63), 7 encounters
+length of the call: right whale in 70 of 123 = 57 of 100 (52 to 65; 46 to 67), 7 encounters
+number of clicks: right whale in 55 of 123 = 59 of 100 (54 to 69; 51 to 68), 7 encounters
+rhythm: right whale in 27 of 123 = 57 of 100 (52 to 63; 52 to 63), 7 encounters
+
+An own call and another whale's about equally old, one at most 1.5 times as old as the other: right whale in 73 of 116 = 63 of 100 (58 to 68; 52 to 73), 6 encounters
+
+Every encounter
+   2017-07-16: 16 of 22
+   2017-07-22-78: 9 of 14
+   2017-07-31: 11 of 15
+   2017-09-04-98: 1 of 1
+   2017-09-18: 14 of 25
+   2017-09-19-293: 3 of 3
+   2017-10-28: 31 of 43

@@ -6,7 +6,7 @@
 
 Two whales call at the same place. A new call comes. **Which of them made it?** One microphone has only the sound of the clicks. We ask whether that is enough.
 
-Off Hawaii we can check the answer. In 2017 a NOAA ship towed a line of hydrophones, and the time between the two ends of the line tells from where a call came. [T-1539](../../theories/current/hawaii-codas.md) lists 2,802 calls with this time. So the sound at one hydrophone is the witness, and the direction from the whole line is the judge. They share no number.
+Off Hawaii we can check the answer. In 2017 a NOAA ship towed a line of hydrophones, and the time between the two ends of the line tells from where a call came. [T-1539](../hawaii-codas-card.md) lists 2,802 calls with this time. So the sound at one hydrophone is the witness, and the direction from the whole line is the judge. They share no number.
 
 **The strongest rival is a very simple rule: the last whale that called calls again.** Whales often call several times in a row. In [T-2686](../../discoveries/who-clicks.md) the spacing of the pulses in a click named the caller of a call in 41 of 46 cases, and this simple rule in 41 of 46 too. In [#2908](https://github.com/DenisSergeevitch/whales2human/pull/2908) by @eugeneasib a vote of voices named 18 of 26 and the simple rule 21 of 26. So nobody has shown yet that the sound of a call tells more than "the same one again".
 
@@ -20,7 +20,7 @@ All calls come from the table of T-1539 (`hawaii-codas.csv`). A call is taken if
 - its angle can be used: no flag `endfire` or `turning`,
 - **it is not an echo:** it does not repeat a call of the 8 s before it click by click at one lag of more than 20 ms (all clicks but one, at least four, within 3 ms). Such copies come back from the sea floor from the same direction. They would count as "the same whale again" and flatter the simple rule.
 
-These are the rules of [#3086](https://github.com/DenisSergeevitch/whales2human/pull/3086) ([direction.py](../who-calls-next/direction.py)), unchanged. 1,089 calls of 17 encounters are left.
+These are the rules of [#3086](https://github.com/DenisSergeevitch/whales2human/pull/3086) ([direction.py](https://github.com/Tenischev/whales2human/blob/cab8dd2c99ac569abed1b08463a45cc6c43d0c2d/experiments/who-calls-next/direction.py)), unchanged. 1,089 calls of 17 encounters are left.
 
 **A case** is a call for which we also have
 
@@ -104,7 +104,7 @@ So rules 1 and 2 would tell a good ear from a half deaf one. **Rule 3 is close t
     python3 whose.py test near.csv far.csv every-case.csv > test.txt
     python3 recount.py near.csv far.csv > recount.txt   # the same count, written a second time from the words above. It agrees on the practice day
 
-The programs of [#3086](../who-calls-next/) and [the finder of #2994](../deep-callers/) stand in the folders beside this one. The recordings behind it are listed with size, MD5 and SHA-256 in [recordings.csv](recordings.csv).
+The programs of [#3086](https://github.com/Tenischev/whales2human/tree/cab8dd2c99ac569abed1b08463a45cc6c43d0c2d/experiments/who-calls-next) and [the finder of #2994](https://github.com/Tenischev/whales2human/tree/29871bb1ebee842494abeba52072b4ebddc5f59a/experiments/deep-callers) stand in the folders beside this one. The recordings behind it are listed with size, MD5 and SHA-256 in [recordings.csv](recordings.csv).
 
 ## Note of 22:18 UTC: after the first count, a fault in rule 1, and rule 4
 
@@ -129,3 +129,13 @@ So the other whale's call is always the younger one. An ear that goes by the tim
 
 Beside it, without a vote: by the age of the own call, without the biggest encounter, row and tone alone, the far end of the line, directions within .15 ms, loudness, length, clicks and rhythm, and pairs of calls that are about equally old.
 
+
+## Note of 22:45 UTC: after rule 4, and how this folder now stands by itself
+
+**Rule 4 was public at 22:19:00 UTC and counted at 22:19:14. It is held:** right in 85 of 123, 69 of 100 (62 to 75; 59 to 79), and in 62 of the 89 cases that were no turn of the first count ([clock.txt](clock.txt), [every case](clock-every-case.csv)). The second program counts the same. These 89 are not as new as the note above makes them: 60 of these calls had been in the first count, held against the same call of the other whale, but against a younger one of their own. The other 29 calls had not been in it, there it is right in 18.
+
+- **Where the first two versions are.** The plan as it was before the count is [da4760693](https://github.com/Tenischev/whales2human/blob/da476069356eff8c019293a0a8d8b3936fccac2b/experiments/who-called/plan.md), with rule 4 before its count [c3e8ec340](https://github.com/Tenischev/whales2human/blob/c3e8ec3405ea03297fc8b8cf044b1a2511988767/experiments/who-called/plan.md), both on the branch `who-called` of the fork, which stood on our other open pull requests. This branch carries the same two commits on the project's own state, so that it can be judged without them. Four links in the text above now go to the fork, because these folders are not part of the project yet. No other word of it was changed.
+- **[pieces.py](pieces.py)** holds the functions that the plan took from #3086 and #2994, word for word but for one thing: the energy is added up in 64 bits, which mends the fault named above. All 395 minutes were read again with it. `near.csv` and `far.csv` came out the same, byte for byte.
+- **The sound was read a second time by another program,** [reread.py](reread.py), written from the words above and sharing no line with the first. It filters with one Fourier transform. The rows of pulses of the same call are alike by .99 in the middle (95 of 100 above .85). Its count ([second.txt](second.txt)): stays from turns .86, the right whale in 79 of 100, the gain +.8 (−2.6 to 4.5; −3.5 to 6.2), rule 4 84 of 123 (57 to 77; 57 to 78). So all four verdicts are the same.
+- **The second count needs one table less** than the list above says: `python3 recount.py near.csv > recount.txt`. It counts rule 4, too.
+- **Asked after the counts, without a vote** ([after.py](after.py), [output](after.txt)): is the judge right while the ship moves, what if there are more than two whales, and what do the wrong answers have in common. The way to follow the ship is that of [T-2686](../who-clicks/codas_after.py).

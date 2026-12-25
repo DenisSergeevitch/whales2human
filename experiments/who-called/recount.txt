@@ -4,3 +4,4 @@ rule 1  stays told from turns: 0.83, encounters drawn 0.78 to 0.96, stretches of
 rule 2  right whale, of 100: 77.08, encounters drawn 73.16 to 82.20, stretches of five minutes drawn 71.10 to 83.33
 rule 3  more by the check, of 100: 2.08, encounters drawn 0.00 to 4.76, stretches of five minutes drawn -1.54 to 6.76
 right in 23 of 35 turns and 162 of 205 stays
+rule 4  the clock points to the other whale: 85 of 123 right, 69.11 of 100, encounters drawn 62.58 to 75.00, stretches drawn 58.54 to 79.09; without the turns 62 of 89

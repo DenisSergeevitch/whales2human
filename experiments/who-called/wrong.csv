@@ -1,0 +1,94 @@
+count,encounter,call,own_call,other_call,own_s,other_s,score,first_reason,all_that_fit
+rules1-3,2017-07-16,14942.5063,14939.8182,14930.7478,1.9,10.67,-0.07,nearly even,nearly even; beside; few clicks
+rules1-3,2017-07-16,17615.1319,17574.8551,17484.6681,39.11,127.5,-0.074,nearly even,nearly even; few clicks; faint
+rules1-3,2017-07-16,17940.7724,17936.4286,17892.6338,3.89,47.72,-0.702,alike,alike
+rules1-3,2017-07-16,17945.2380,17876.1915,17940.7724,68.54,3.89,-1.269,old,old; beside; few clicks
+rules1-3,2017-07-31,85861.5269,85853.5231,85750.5273,6.54,110.24,-0.504,nothing found,
+rules1-3,2017-07-31,89401.5067,89336.4876,89348.5938,64.47,51.92,-0.067,nearly even,nearly even; old
+rules1-3,2017-07-31,89443.1292,89401.5067,89348.5938,40.44,93.54,-0.465,nearly even,nearly even
+rules1-3,2017-07-31,89695.3465,89643.4998,89471.5940,49.48,222.77,-1.412,few clicks,few clicks
+rules1-3,2017-07-31,98414.0379,98344.6691,98293.4950,67.12,118.66,-0.773,old,old; beside; few clicks
+rules1-3,2017-07-31,98755.7218,98733.1637,98695.8812,20.37,57.89,-0.263,nearly even,nearly even; judge in doubt; alike
+rules1-3,2017-07-31,98937.1159,98934.9510,98867.8523,1.71,68.76,-0.363,nearly even,nearly even; judge in doubt; few clicks; alike
+rules1-3,2017-07-31,98939.1475,98937.1159,98867.8523,1.56,70.79,-0.009,nearly even,nearly even; judge in doubt; alike
+rules1-3,2017-07-31,99094.8167,99087.0166,98867.8523,7.14,226.46,-0.034,nearly even,nearly even; judge in doubt; beside; alike
+rules1-3,2017-09-18,70486.9358,70482.6030,70441.0231,3.33,45.0,-1.692,judge in doubt,judge in doubt; alike
+rules1-3,2017-09-18,70841.7945,70836.8346,70673.0903,3.41,167.92,-0.339,nearly even,nearly even; judge in doubt; beside; alike
+rules1-3,2017-09-18,73377.7725,73373.2725,73331.5144,2.86,44.37,-1.052,beside,beside; faint
+rules1-3,2017-09-18,73486.8536,73462.4832,73481.2052,23.22,4.46,-0.543,beside,beside; faint; alike
+rules1-3,2017-09-18,73491.0637,73486.8536,73481.2052,3.47,8.67,-0.447,nearly even,nearly even; few clicks; faint; alike
+rules1-3,2017-09-18,76791.3216,76781.9736,76761.1422,8.33,29.69,-0.434,nearly even,nearly even; faint
+rules1-3,2017-09-18,76834.0334,76733.5146,76761.1422,99.55,72.4,-2.244,judge in doubt,judge in doubt; old; faint
+rules1-3,2017-09-18,76946.2939,76945.1870,76887.5580,0.03,56.0,-1.197,judge in doubt,judge in doubt; beside
+rules1-3,2017-09-18,76948.7900,76946.2939,76887.5580,0.78,58.49,-0.405,nearly even,nearly even; judge in doubt; alike
+rules1-3,2017-09-18,76961.8963,76948.7900,76931.8581,10.71,28.94,-0.225,nearly even,nearly even; judge in doubt; beside
+rules1-3,2017-09-18,77021.3896,76984.1424,77016.6111,35.66,4.13,-0.52,few clicks,few clicks; alike
+rules1-3,2017-09-18,77038.5996,77021.3896,77029.8775,16.58,7.88,-2.001,beside,beside
+rules1-3,2017-09-18,77188.5321,77183.6527,77050.3830,3.95,137.58,-0.819,nothing found,
+rules1-3,2017-10-28,65924.0094,65914.2742,65853.5354,9.03,69.58,-0.286,nearly even,nearly even
+rules1-3,2017-10-28,65934.1306,65924.0094,65853.5354,9.6,79.7,-1.455,nothing found,
+rules1-3,2017-10-28,73393.2608,73302.5595,73355.9739,89.26,36.52,-0.057,nearly even,nearly even; old; beside; faint
+rules1-3,2017-10-28,73429.2294,73355.9739,73393.2608,72.49,34.52,-0.375,nearly even,nearly even; old; faint; alike
+rules1-3,2017-10-28,75028.6290,74947.9097,74852.3290,79.91,175.01,-0.639,old,old
+rules1-3,2017-10-28,75093.7396,75028.6290,74852.3290,63.93,240.12,-0.232,nearly even,nearly even; judge in doubt; old; beside; few clicks; faint; alike
+rules1-3,2017-10-28,75127.6395,75125.4167,75097.1776,1.54,29.56,-0.449,nearly even,nearly even; judge in doubt; beside
+rules1-3,2017-10-28,75342.0499,75334.0716,75338.2831,7.11,2.97,-1.657,judge in doubt,judge in doubt; beside; faint
+rules1-3,2017-10-28,77159.2272,77157.5207,77148.9469,0.4,9.23,-0.814,beside,beside; faint
+rules1-3,2017-10-28,77160.8887,77157.5207,77158.2505,2.07,1.28,-0.425,nearly even,nearly even; faint; alike
+rules1-3,2017-10-28,77200.1419,77148.9469,77160.8887,50.15,37.02,-0.203,nearly even,nearly even; few clicks; faint
+rules1-3,2017-10-28,77257.5668,77253.5833,77160.8887,2.73,94.45,-0.03,nearly even,nearly even; faint
+rules1-3,2017-10-28,77598.0096,77572.9604,77572.1923,24.58,24.23,-0.693,beside,beside; faint; alike
+rules1-3,2017-10-28,77621.2834,77598.0096,77519.5719,22.57,100.55,-0.51,few clicks,few clicks; faint
+rules1-3,2017-10-28,78132.2913,78125.0677,78103.8453,5.61,27.77,-0.537,beside,beside; few clicks; alike
+rules1-3,2017-10-28,78244.8063,78234.3263,78197.5415,9.42,46.23,-1.391,nothing found,
+rules1-3,2017-10-28,78246.6660,78241.6231,78154.8398,4.11,91.35,-0.528,judge in doubt,judge in doubt; faint
+rules1-3,2017-10-28,78594.6244,78548.3485,78318.4131,44.57,275.99,-1.127,few clicks,few clicks
+rules1-3,2017-10-28,78712.3933,78695.7369,78605.6824,15.32,106.3,-0.268,nearly even,nearly even; judge in doubt; beside
+rules1-3,2017-10-28,78783.0950,78772.5057,78605.6824,10.15,177.0,-2.491,judge in doubt,judge in doubt; faint
+rules1-3,2017-10-28,78831.8582,78820.5550,78653.9976,10.87,176.78,-1.988,judge in doubt,judge in doubt; beside
+rules1-3,2017-10-28,79522.9806,79512.4904,79269.6905,9.79,252.86,-0.046,nearly even,nearly even; alike
+rules1-3,2017-07-22-78,61887.4736,61882.4079,61866.9303,3.84,19.64,-0.172,nearly even,nearly even; alike
+rules1-3,2017-07-22-78,61936.3316,61931.4182,61762.5227,4.07,172.98,-0.587,judge in doubt,judge in doubt; few clicks; faint
+rules1-3,2017-07-22-78,61960.8624,61936.3316,61825.4815,23.73,134.19,-0.291,nearly even,nearly even; judge in doubt; beside; faint
+rules1-3,2017-07-22-78,61998.4526,61960.8624,61887.4736,36.07,109.79,-0.391,nearly even,nearly even; judge in doubt; beside; few clicks
+rules1-3,2017-07-22-78,62006.3385,61998.4526,61887.4736,7.16,117.68,-0.933,judge in doubt,judge in doubt; few clicks
+rules1-3,2017-07-22-78,62032.3022,62010.7665,61892.1199,21.05,138.98,-3.081,judge in doubt,judge in doubt; few clicks; faint
+rules1-3,2017-09-18-292,85790.5414,85781.8386,85764.4936,7.66,25.25,-0.049,nearly even,nearly even; faint; alike
+rule4,2017-07-16,14118.0229,13964.0410,13996.4896,152.57,120.64,-0.336,nearly even,nearly even; old; beside
+rule4,2017-07-16,14397.6967,14118.0229,14289.8031,278.56,105.34,-0.464,nearly even,nearly even; judge in doubt; old
+rule4,2017-07-16,14967.4937,14925.5682,14930.7478,41.11,35.66,-1.253,beside,beside
+rule4,2017-07-16,17435.8612,17288.2902,17386.6307,146.56,48.05,-1.596,judge in doubt,judge in doubt; old
+rule4,2017-07-16,17574.8551,17381.9445,17484.6681,192.1,87.23,-0.61,old,old
+rule4,2017-07-16,17945.2380,17876.1915,17940.7724,68.54,3.89,-1.269,old,old; beside; few clicks
+rule4,2017-07-31,85908.1064,85750.5273,85872.7804,156.82,34.58,-0.454,nearly even,nearly even; old; beside; faint; alike
+rule4,2017-07-31,89401.5067,89336.4876,89348.5938,64.47,51.92,-0.067,nearly even,nearly even; old
+rule4,2017-07-31,89544.3231,89443.1292,89471.5940,100.23,71.75,-0.097,nearly even,nearly even; old
+rule4,2017-07-31,89695.3465,89425.2164,89471.5940,268.97,222.77,-1.438,judge in doubt,judge in doubt; old; few clicks
+rule4,2017-09-18,73486.8536,73462.4832,73481.2052,23.22,4.46,-0.543,beside,beside; faint; alike
+rule4,2017-09-18,73491.0637,73462.4832,73481.2052,27.43,8.67,-1.059,few clicks,few clicks; faint; alike
+rule4,2017-09-18,73598.9961,73581.5057,73584.1845,16.34,13.93,-0.167,nearly even,nearly even; beside; faint
+rule4,2017-09-18,76834.0334,76733.5146,76761.1422,99.55,72.4,-2.244,judge in doubt,judge in doubt; old; faint
+rule4,2017-09-18,76837.5772,76733.5146,76761.1422,103.09,75.94,-1.586,judge in doubt,judge in doubt; old; faint
+rule4,2017-09-18,76887.5580,76720.9747,76844.0791,165.71,42.59,-0.536,judge in doubt,judge in doubt; old; alike
+rule4,2017-09-18,76931.8581,76761.1422,76856.8579,170.22,73.71,-1.921,judge in doubt,judge in doubt; old; faint; alike
+rule4,2017-09-18,76940.8269,76761.1422,76878.1757,179.19,61.44,-1.741,judge in doubt,judge in doubt; old; beside; faint
+rule4,2017-09-18,77021.3896,76984.1424,77016.6111,35.66,4.13,-0.52,few clicks,few clicks; alike
+rule4,2017-09-18,77038.5996,77021.3896,77029.8775,16.58,7.88,-2.001,beside,beside
+rule4,2017-09-18,77042.3429,76856.8579,77038.5996,184.19,1.52,-0.449,nearly even,nearly even; judge in doubt; old; alike
+rule4,2017-10-28,73393.2608,73302.5595,73355.9739,89.26,36.52,-0.057,nearly even,nearly even; old; beside
+rule4,2017-10-28,73429.2294,73355.9739,73393.2608,72.49,34.52,-0.375,nearly even,nearly even; old; alike
+rule4,2017-10-28,75125.4167,74842.0735,75097.1776,282.27,27.34,-0.384,nearly even,nearly even; judge in doubt; old; alike
+rule4,2017-10-28,75263.4032,75125.4167,75161.8718,137.31,100.75,-0.195,nearly even,nearly even; judge in doubt; old; beside
+rule4,2017-10-28,75342.0499,75334.0716,75338.2831,7.11,2.97,-1.657,judge in doubt,judge in doubt; beside; alike
+rule4,2017-10-28,75935.9626,75728.3648,75868.9266,206.53,65.97,-0.737,old,old; faint
+rule4,2017-10-28,77200.1419,77148.9469,77160.8887,50.15,37.02,-0.203,nearly even,nearly even; few clicks; faint
+rule4,2017-10-28,77257.5668,77148.9469,77160.8887,107.57,94.45,-0.225,nearly even,nearly even; old; faint
+rule4,2017-10-28,77268.3974,77073.3932,77257.5668,194.75,9.87,-0.578,old,old; beside; few clicks; alike
+rule4,2017-10-28,77279.9991,77073.3932,77257.5668,206.36,21.47,-0.69,old,old; beside; alike
+rule4,2017-10-28,77532.0918,77391.6023,77519.5719,139.51,11.36,-1.524,judge in doubt,judge in doubt; old; faint
+rule4,2017-10-28,77598.0096,77532.0918,77572.1923,64.86,24.23,-1.602,old,old; alike
+rule4,2017-07-22-78,61791.0109,61753.5819,61762.5227,36.2,27.66,-0.504,beside,beside
+rule4,2017-07-22-78,61887.4736,61825.4815,61866.9303,60.81,19.64,-0.443,nearly even,nearly even; old; beside; alike
+rule4,2017-07-22-78,61960.8624,61802.4306,61825.4815,157.2,134.19,-0.526,judge in doubt,judge in doubt; old; faint; alike
+rule4,2017-07-22-78,61964.3769,61753.5819,61762.5227,209.56,201.02,-1.686,judge in doubt,judge in doubt; old; beside
+rule4,2017-07-22-78,62032.3022,61866.9303,61892.1199,164.47,138.98,-0.73,judge in doubt,judge in doubt; old; few clicks; alike

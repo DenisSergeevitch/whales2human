@@ -1,0 +1,106 @@
+1. THE SHIP MOVES
+
+Rules 1 to 3: 240 cases. The direction moves by 0.4 ms a minute in the middle, in 95 of 100 cases by less than 1.4. It cannot be told in 24
+   the other whale's call lies on the way of the caller in 67, with the movement turned round in 13. The own call lies off it in 6, turned round in 4
+   the other whale's call on the way of the caller: 67 cases, 67 stays and 0 turns, 5 encounters
+   told apart nan (nan to nan; nan to nan). Right whale 72 (48 to 81; 55 to 86) of 100, in turns nan (nan to nan; nan to nan), in stays 72 (48 to 81; 55 to 86)
+   the last caller again: 100 of 100. With the voice as a check on it 94, more by -6.0 (-10.8 to -2.0; -10.8 to 0.0)
+   the own call off it: 6 cases, 3 stays and 3 turns, 3 encounters
+   told apart 0.00 (0.00 to 0.00; 0.00 to 0.00). Right whale 50 (0 to 100; 17 to 83) of 100, in turns 33 (0 to 100; 0 to 100), in stays 67 (67 to 67; 0 to 100)
+   the last caller again: 50 of 100. With the voice as a check on it 50, more by 0.0 (0.0 to 0.0; 0.0 to 0.0)
+   the movement cannot be told: 24 cases, 19 stays and 5 turns, 6 encounters
+   told apart 0.88 (0.75 to 1.00; 0.62 to 1.00). Right whale 67 (60 to 80; 48 to 86) of 100, in turns 60 (14 to 100; 0 to 100), in stays 68 (61 to 79; 50 to 88)
+   the last caller again: 79 of 100. With the voice as a check on it 88, more by 8.3 (0.0 to 20.0; 0.0 to 20.8)
+   NO DOUBT of these kinds: 143 cases, 116 stays and 27 turns, 8 encounters
+   told apart 0.88 (0.85 to 0.96; 0.78 to 0.95). Right whale 83 (78 to 89; 76 to 88) of 100, in turns 70 (67 to 82; 54 to 87), in stays 85 (81 to 91; 79 to 91)
+   the last caller again: 81 of 100. With the voice as a check on it 86, more by 4.9 (2.0 to 8.2; 1.5 to 9.5)
+   no doubt, or it cannot be told: 167 cases, 135 stays and 32 turns, 8 encounters
+   told apart 0.88 (0.84 to 0.96; 0.77 to 0.94). Right whale 80 (76 to 87; 74 to 87) of 100, in turns 69 (60 to 85; 50 to 87), in stays 83 (80 to 88; 76 to 89)
+   the last caller again: 81 of 100. With the voice as a check on it 86, more by 5.4 (2.1 to 9.6; 1.6 to 10.3)
+
+Rule 4: 123 cases. The direction moves by 0.3 ms a minute in the middle, in 95 of 100 cases by less than 1.5. It cannot be told in 11
+   the other whale's call lies on the way of the caller in 14, with the movement turned round in 5. The own call lies off it in 40, turned round in 41
+   the other whale's call on the way of the caller: right whale in 8 of 14 = 57 of 100 (0 to 100; 18 to 100), 3 encounters
+   the own call off it: right whale in 24 of 40 = 60 of 100 (38 to 72; 45 to 79), 5 encounters
+   the movement cannot be told: right whale in 8 of 11 = 73 of 100 (40 to 100; 45 to 93), 4 encounters
+   NO DOUBT of these kinds: right whale in 52 of 71 = 73 of 100 (69 to 80; 64 to 82), 7 encounters
+   no doubt, or it cannot be told: right whale in 60 of 82 = 73 of 100 (70 to 79; 64 to 82), 7 encounters
+
+19 July 2017, first count: 251 cases. The direction moves by 0.3 ms a minute in the middle, in 95 of 100 cases by less than 0.7. It cannot be told in 2
+   the other whale's call lies on the way of the caller in 0, with the movement turned round in 0. The own call lies off it in 1, turned round in 3
+   the other whale's call on the way of the caller: 0 cases
+   the own call off it: 1 cases
+   the movement cannot be told: 2 cases, 1 stays and 1 turns, 1 encounters
+   told apart 0.00 (0.00 to 0.00; 0.00 to 0.00). Right whale 0 (0 to 0; 0 to 0) of 100, in turns 0 (0 to 0; 0 to 0), in stays 0 (0 to 0; 0 to 0)
+   the last caller again: 50 of 100. With the voice as a check on it 50, more by 0.0 (0.0 to 0.0; 0.0 to 0.0)
+   NO DOUBT of these kinds: 248 cases, 115 stays and 133 turns, 1 encounters
+   told apart 0.91 (0.91 to 0.91; 0.86 to 0.95). Right whale 85 (85 to 85; 81 to 90) of 100, in turns 84 (84 to 84; 78 to 91), in stays 87 (87 to 87; 81 to 93)
+   the last caller again: 46 of 100. With the voice as a check on it 65, more by 18.5 (18.5 to 18.5; 11.8 to 22.7)
+   no doubt, or it cannot be told: 250 cases, 116 stays and 134 turns, 1 encounters
+   told apart 0.91 (0.91 to 0.91; 0.86 to 0.95). Right whale 85 (85 to 85; 79 to 90) of 100, in turns 84 (84 to 84; 77 to 91), in stays 86 (86 to 86; 79 to 92)
+   the last caller again: 46 of 100. With the voice as a check on it 65, more by 18.4 (18.4 to 18.4; 11.4 to 22.6)
+
+19 July 2017, rule 4: 204 cases. The direction moves by 0.3 ms a minute in the middle, in 95 of 100 cases by less than 0.7. It cannot be told in 3
+   the other whale's call lies on the way of the caller in 0, with the movement turned round in 0. The own call lies off it in 10, turned round in 13
+   the other whale's call on the way of the caller: 0 cases
+   the own call off it: right whale in 7 of 10 = 70 of 100 (70 to 70; 44 to 100), 1 encounters
+   the movement cannot be told: right whale in 0 of 3 = 0 of 100 (0 to 0; 0 to 0), 1 encounters
+   NO DOUBT of these kinds: right whale in 151 of 191 = 79 of 100 (79 to 79; 70 to 89), 1 encounters
+   no doubt, or it cannot be told: right whale in 151 of 194 = 78 of 100 (78 to 78; 68 to 88), 1 encounters
+
+2. MORE WHALES THAN TWO
+
+Rules 1 to 3
+   1 other direction to choose from: right in 97 of 111 = 87 of 100, by chance 50
+   2 other directions to choose from: right in 47 of 73 = 64 of 100, by chance 33
+   3 other directions to choose from: right in 15 of 32 = 47 of 100, by chance 25
+   4 or more other directions to choose from: right in 8 of 24 = 33 of 100, by chance 20 or less
+   2 or more: right in 70 of 129 = 54 of 100
+
+19 July 2017, first count
+   1 other direction to choose from: right in 14 of 20 = 70 of 100, by chance 50
+   2 other directions to choose from: right in 26 of 32 = 81 of 100, by chance 33
+   3 other directions to choose from: right in 21 of 32 = 66 of 100, by chance 25
+   4 or more other directions to choose from: right in 94 of 167 = 56 of 100, by chance 20 or less
+   2 or more: right in 141 of 231 = 61 of 100
+
+3. EVERY WRONG ANSWER
+
+Rules 1 to 3: 240 cases, 55 wrong, 23 of 100. How far from 0 in the middle: wrong 0.50, right 1.50
+   the first reason that fits                                                                wrong  right  wrong of 100
+   nearly even: the score is within .5 of 0                                                     27     21            56
+   judge in doubt: the other call lies on the caller's way, or the own one off it               10     42            19
+   old: the own call is more than 60 s old                                                       3      5            38
+   beside: the own call came from .15 to .3 ms beside, so it may be a neighbour's                6     25            19
+   few clicks: the new call has fewer than 5 clicks                                              4     21            16
+   faint: the faintest of the three calls is among the lowest third of all cases                 0     30             0
+   alike: the two earlier calls are among the third that sound most alike                        1     10             9
+   nothing found: none of these                                                                  4     31            11
+   each trait by itself                                                        cases  wrong of 100  without it
+   nearly even                                                                    48            56          15
+   judge in doubt                                                                 73            30          20
+   old                                                                            18            44          21
+   beside                                                                         72            29          20
+   few clicks                                                                     58            29          21
+   faint                                                                          90            24          22
+   alike                                                                          80            24          22
+
+Rule 4: 123 cases, 38 wrong, 31 of 100. How far from 0 in the middle: wrong 0.56, right 0.99
+   the first reason that fits                                                                wrong  right  wrong of 100
+   nearly even: the score is within .5 of 0                                                     14     22            39
+   judge in doubt: the other call lies on the caller's way, or the own one off it               12     14            46
+   old: the own call is more than 60 s old                                                       6     21            22
+   beside: the own call came from .15 to .3 ms beside, so it may be a neighbour's                4      6            40
+   few clicks: the new call has fewer than 5 clicks                                              2      4            33
+   faint: the faintest of the three calls is among the lowest third of all cases                 0      7             0
+   alike: the two earlier calls are among the third that sound most alike                        0      0
+   nothing found: none of these                                                                  0     11             0
+   each trait by itself                                                        cases  wrong of 100  without it
+   nearly even                                                                    36            39          28
+   judge in doubt                                                                 41            39          27
+   old                                                                            84            35          23
+   beside                                                                         50            32          30
+   few clicks                                                                     32            22          34
+   faint                                                                          42            31          31
+   alike                                                                          41            39          27
+
