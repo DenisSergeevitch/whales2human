@@ -165,3 +165,5 @@ Added after the third review, also described only from a reviewer's summary:
 - Open [#1494](https://github.com/DenisSergeevitch/whales2human/pull/1494) (plan only): whether a shorter three-click opening forecasts slower vertical travel, on S19A and S06 dates. Vertical speed is a baseline term here, and the coda-type confound found here (F splits `10i` from `1+1+3`) would apply to it too.
 
 Sources: [S19A](../../SOURCES.md#s19a-retagged-deployment) (Assayag, Gero, Paradise and Diamant; recordings by the Dominica Sperm Whale Project) and [S06](../../SOURCES.md#s06-depth-and-posture) (Jacobs et al. 2024).
+
+**Recount (2026-12-24, [T-2597](quick-call-at-surface.md)).** With a wider choice of calls (10 m or shallower, not going down, five clicks or more) 66 of 396 openings are fast, and 46 of the 66 are `10i`. Without `10i` it is 20 of 350. The verdict of this page does not change.

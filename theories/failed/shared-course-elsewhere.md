@@ -66,8 +66,8 @@ Chance gives a difference this large between two groups of days with p = .027, a
 
 ## What to keep
 
-The finding stays where it was: a shared course **at one site**, and even there it is [inconclusive when every day counts the same](../../discoveries/shared-course-leverage.md). Whoever uses it elsewhere has to test it there first. A common course is a shared situation in any case, and no evidence that one whale listens to another.
+This test left the finding where it was: a shared course **at one site**, and even there it is [inconclusive when every day counts the same](../../discoveries/shared-course-leverage.md). Whoever uses it elsewhere has to test it there first. A common course is a shared situation in any case, and no evidence that one whale listens to another.
 
-The first season of these sites, November 2017 to November 2018, is still unread. It can settle whether the test or the left-out days were unusual.
+**The next test held.** We repeated it on the season before, December 2017 to November 2018, under a [plan of its own](../../experiments/adeon/far-first-plan.md): [+0.56 (0.22 to 0.88)](../../discoveries/shared-course-hatteras.md) on 15 station-days, 13 of them at HAT. This failed test had only three days there and 24 at VAC. So the common course has been found at one site and in one season at a second. There 63 of 77 pairs come from two weeks, and a current is not ruled out. VAC stays unclear.
 
 [Commands and tables](../../experiments/README.md#shared-course-at-other-sites) · [Source](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) · [All failed theories](README.md)

@@ -1,0 +1,18 @@
+W02 rebuilt on 12 tags: quick 19 away 1 back, slower 2 away 23 back (published 19 and 1, 2 and 23)
+1294 wearer calls; 5R1: 196, way down 98% (published 196, 98%); 196 are quick even fives by our rule
+calls of five clicks or more: calls, quick openings, quick even fives
+  going down: 371, 275 (74.1%), 209 (56.3%)
+  not going down: 879, 72 (8.2%), 12 (1.4%)
+     of these below 10 m: 483, 6 (1.2%), 3 (0.6%)
+     of these at 10 m or shallower: 396, 66 (16.7%), 9 (2.3%)
+  a listener without the depth: the way down after 275 of 347 calls with a quick opening (79%)
+  a listener without the depth: the way down after 209 of 221 calls with a quick even five (95%)
+not going down, 10 m or shallower, record goes on 25 min: does a stay of 20 min below 10 m begin within 5 min?
+  all: after a quick opening 9 of 66, after a slower one 25 of 330
+  sw061b: after a quick opening 9 of 33, after a slower one 14 of 117
+  sw078a: after a quick opening 0 of 5, after a slower one 0 of 31
+  sw085a: after a quick opening 0 of 14, after a slower one 1 of 47
+  sw090a: after a quick opening 0 of 3, after a slower one 0 of 43
+  sw091a: after a quick opening 0 of 7, after a slower one 0 of 8
+  sw100b: after a quick opening 0 of 3, after a slower one 0 of 23
+  sw106b: after a quick opening 0 of 1, after a slower one 0 of 12
