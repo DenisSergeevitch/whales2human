@@ -78,3 +78,20 @@ Planted uses and planted artefacts (a list of files, a plan, an excluded day, a 
 - Why some dates are used more. They are also the best recorded, and studies that share dates share authors and programs.
 
 No person is named and nobody is ranked. A later program that needs the same answer should read the dates from a field in the log, not guess them.
+
+## Stopped at the gate, 25 December 2026
+
+**The program cannot tell use from mention well enough, so there is no table and no comparison.** Nothing above this line was changed. `count` and `compare` were never run on the real studies, and the pages in `discoveries/` were not read.
+
+| Sample | Rule and reading agree | Needed |
+| --- | ---: | ---: |
+| A, the fourteen dates | 45 of 50 (90%) | 80% |
+| **A, all other tag dates** | **38 of 50 (76%)** | **80%** |
+| A, both halves together | 83 of 100 | not the criterion |
+
+- **It misses real use.** Of 17 errors 14 are dates that were scored and that the rule did not find, 11 of them outside the fourteen. They stand in a sentence, in a plan, in a list of tags without a number, or as "241 · 2019-08-29" without the full tag name. Three are dates named in a table and not scored.
+- **Many studies name no date at all.** In sample B 25 of 40 studies without a date by the rule had scored tag dates all the same (14 had not, 1 is open). They say "S19A", "14 dates" or "43 tags".
+- **A gap in my rule:** it does not know the common form `sw061b`, a short tag without its year. I saw this while reading sample B. Mending the rule now and drawing again would be a second try after a miss, so I did not.
+- **The readings are one agent's.** The second reading, from programs and result files alone, could decide 30 of 40 pairs, and all 30 matched the first. For the other 10 the program alone does not show which days it scores. Files: [readings_a.csv](readings_a.csv), [readings_b.csv](readings_b.csv), [agree.txt](agree.txt).
+
+**What a log row would have to hold** for this question to be answered by counting: the days scored, each as year-month-day with its sea or source (one day can hold two collections, as 13 May 2016 does), and for each day if it was used to choose the rule, to score it, or only looked at and left out. [T-1847](../claims-multiplicity/README.md) asked for the first of these. Until then, a study that wants fresh days has to search for the tag name in all its forms, and for studies that took a whole table.

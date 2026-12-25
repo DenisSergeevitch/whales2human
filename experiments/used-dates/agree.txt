@@ -1,0 +1,5 @@
+fourteen dates: rule and reading agree on 45 of 50; read used, rule yes/no 43/3; read not used 2/2; cannot be told 0
+other dates: rule and reading agree on 38 of 50; read used, rule yes/no 31/11; read not used 1/7; cannot be told 0
+all: rule and reading agree on 83 of 100; read used, rule yes/no 74/14; read not used 3/9; cannot be told 0
+read twice: 30 of 40 alike
+studies without a date by the rule: {'used': 25, 'not': 14, 'open': 1}
