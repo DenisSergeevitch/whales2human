@@ -56999,7 +56999,7 @@ with the linked commands. Expect 386 forecasts, 165 matched outcomes
 and −0.273 points per check versus local history. Each date weighted
 equally gives +0.431. Neither interval excludes zero.
 
-## [NEW] Norwegian 3S `dc`-as-blackfish & `-7.5 min` look-ahead audit
+## T-3107 · Norwegian 3S `dc`-as-blackfish & `-7.5 min` look-ahead audit
 
 [Report](../discoveries/double-clicks-as-blackfish.md) · [Frozen plan (`aa8daf4db`)](dc-blackfish-audit/plan.md) · [Experiment README](dc-blackfish-audit/README.md) · [Pinned hashes](dc-blackfish-audit/inputs.sha256) · [Scorer](dc-blackfish-audit/score.py) · [Independent pure-stdlib verifier](dc-blackfish-audit/check.py) · [Derived results](dc-blackfish-audit/results.json).
 
