@@ -56544,3 +56544,17 @@ python3 -I $E/hunt_pairs.py "$D/clall.txt" experiments/behaviour-labels/deployme
 
 Under a minute each. Expect `tags with a wearer in S19A that the rule names: 12, as in S19A: 12` and `new: 1 of 5 bouts at the surface fall in a dive of the tag`. Fixed seeds, no manual step.
 
+## T-ascent-call-stay
+
+[Question and verdict](../theories/current/ascent-call-stay.md) · [Plan](caller-ascent-stay/plan.md) · [Scorer](caller-ascent-stay/score.py) · [Recount](caller-ascent-stay/check.py) · [Output](caller-ascent-stay/output-later.txt)
+
+Does the tag wearer's own coda on the final ascent of a deep dive forecast how long it then stays above 30 m? Inputs: [S19A](../SOURCES.md#s19a-retagged-deployment) `retag.csv` under `D/S01/` and 23 [S06](../SOURCES.md#s06-depth-and-posture) prh files under `D/S06/`, all SHA-256 checked by the scorer against the values in [inputs.sha256](inputs.sha256). The scripts read S06 through [tools/s06.py](../tools/s06.md) with `repair=faults,end`. Python 3 with NumPy, SciPy and pandas (recount). No manual step, no randomness except the bootstrap seed 20261225.
+
+```sh
+python3 -I experiments/caller-ascent-stay/score.py "$D" --dev
+python3 -I experiments/caller-ascent-stay/score.py "$D" --later
+python3 -I experiments/caller-ascent-stay/check.py "$D"
+```
+
+`--dev` prints 37 development stays (6 with an ascent coda), cue coefficient −0.0415 and leave-one-date-out gain −0.0832. `--later` adds 29 later stays (2 with the cue, 4 dates), `VERDICT: INCONCLUSIVE (support rule)`, G −0.0007 and `P1 False P2 False P3 False P4 True`. The recount prints the same counts, coefficient and gain and `RECOUNT VERDICT: INCONCLUSIVE (support rule)`.
+
