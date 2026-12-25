@@ -114,3 +114,7 @@ A second agent of the same model reviewed the first version. No person has check
 - **The check with exact times looked better than it is.** We wrote that 44 exact times fell on the right day and hour. 27 of them are from Quinault, which gives no scored visit. In the Gulf it is 17 of 24, at the Kenai recorder 12 of 15, in the coarse drawing 1 of 2. Some of these times were used to set the axes, so they are not an independent check.
 - **A count file had been cut.** It left out the numbers that were seen by mistake. The full output is back.
 - The constants for reading the drawings were only in the program. They are now in the [notes to the plan](../../experiments/killer-whale-visits/plan.md#notes-added-after-the-score), with [new checks of the axes](../../experiments/killer-whale-visits/results/recheck.txt).
+
+## Later: beaked whales and pilot whales
+
+25 December 2026. [T-2769](../current/quiet-for-pilot-whales.md) ([#2769](https://github.com/DenisSergeevitch/whales2human/pull/2769)) used a like method for goose-beaked whales off Cape Hatteras. After pilot whale visits 24% of the 5-minute pieces were missing (15 to 33%), a yes by its rule. It is not settled that this is a reaction, so it does not give the example of a sure reaction that this page was looking for either.

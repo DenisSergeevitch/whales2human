@@ -5,7 +5,15 @@ rows = lambda n: list(csv.DictReader(open(H / n)))
 print("sea, similarity .55 or more: moments won by a diving call v its decoy")
 S = rows("sea.csv"); print(" ", len({r["place"] for r in S}), "places,", sum(int(r["recordings"]) for r in S if r["similarity_from"] == "0.55"), "recordings,", round(sum(float(r["hours"]) for r in S if r["similarity_from"] == "0.55")), "hours")
 for r in S:
-    if r["similarity_from"] == "0.55" and float(r["hours"]) >= 2: print(f"  {r['place']:13s}{float(r['hours']):7.1f} h  {r['diving_call_wins']:>5s} v {r['decoy_wins']}")
+    if r["similarity_from"] == "0.55" and (float(r["hours"]) >= 2 or "dominica" in r["place"]): print(f"  {r['place']:44s}{float(r['hours']):7.1f} h  {r['diving_call_wins']:>5s} v {r['decoy_wins']}")
+print("Dominica by source, six random draws of decoys: wins, decoy wins, 1 - decoy/wins; then the same wins that start at a marked call")
+G = {}
+for r in rows("dominica.csv"): G.setdefault((r["similarity_from"], r["source"]), []).append([int(r[k]) for k in ("diving_call_wins", "decoy_wins", "wins_at_marked_call", "decoy_at_marked_call")])
+for (f, k), v in G.items():
+    if f in ("0.55", "0.65"):
+        span = lambda i: f"{min(x[i] for x in v)} to {max(x[i] for x in v)}"
+        c = [1 - x[1] / x[0] for x in v if x[0]]
+        print(f"  {f} {k:34s} {span(0)} v {span(1)}, " + (f"{min(c):.2f} to {max(c):.2f}" if c else "no wins") + f"; at marked calls {span(2)} v {span(3)}")
 random.seed(0)
 def ratio(name, days):
     b = []

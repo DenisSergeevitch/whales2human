@@ -10,6 +10,7 @@ python3 -I check.py    # Python only, a second; prints check.txt
 | File | What it holds |
 | --- | --- |
 | `sea.csv` | For each place and similarity: moments won by a diving call and by its decoy |
+| `dominica.csv` | Dominica by source, similarity and six random draws of decoys, with the wins that start within 50 ms of an expert-marked call. Draw 0 is the draw of the full scan |
 | `days.csv` | The same for the Gulf at .55 or more, by day |
 | `dolphins.csv` | The same for the dolphin recordings, by campaign, date and species. The first version took the campaign number `102006` for a day |
 | `settings.csv` | 68 settings on the first half: share of marked calls found at 10 false matches per 100 h, with and without calls that the patterns came from |
@@ -19,7 +20,7 @@ python3 -I check.py    # Python only, a second; prints check.txt
 | `reef-files.txt` | The 100 Gray's Reef files, our stand-in for "no sperm whales" |
 | `programs/` | What we ran. They need the recordings and our folder layout, so they document the method and do not run from here. The tag tests also need S19A and S06. No sound, labels or patterns are included. |
 
-`review_tables.py` made `dolphins.csv` and `halves.csv` from the saved scores. Order of the others: `tagtest.py`, `tagtest2.py`, `tagtest3.py`, `tags2018.py` (tags) · `seascan.py`, `seareadd.py`, `seadiag.py` (all recordings) · `soundtest.py` (settings) · `final.py` once, then `compare.py` (last test).
+`dom_split.py` made `dominica.csv` after the second review. `review_tables.py` made `dolphins.csv` and `halves.csv` from the saved scores. Order of the others: `tagtest.py`, `tagtest2.py`, `tagtest3.py`, `tags2018.py` (tags) · `seascan.py`, `seareadd.py`, `seadiag.py` (all recordings) · `soundtest.py` (settings) · `final.py` once, then `compare.py` (last test).
 
 ## Selection of the tag calls
 
@@ -44,7 +45,7 @@ The review counts 1,264 calls and 15 whales. We get 15 as well before the last s
 | gulf judged | 40 | SRHGOM: the 40 whole hours of [T-1765](../../theories/current/gulf-codas.md), picked there as the most promising, so not typical |
 | reef | 419 | [SANCTGR](../../SOURCES.md#sanctgr-sanctsound-at-grays-reef) |
 | dolphins | 32 | [SDCLDE11](../../SOURCES.md#sdclde11-dolphins-of-the-2011-workshop) |
-| dominica | 2.8 | [S04](../../SOURCES.md#s04-may-recordings), [S07](../../SOURCES.md#s07-wham-clips), [S62R](../../SOURCES.md#s62r-remote-codas) |
+| dominica, by source | 2.8 | May 2018 tags: [S04](../../SOURCES.md#s04-may-recordings). Clips: [S07](../../SOURCES.md#s07-wham-clips). CETI remote: [S62R](../../SOURCES.md#s62r-remote-codas), only cuts of 19 to 38 s from the 33 recordings, 0.31 of 1.03 h |
 | hawaii, hawaii pilot | 0.8 | [S08](../../SOURCES.md#s08-hawaiian-array) |
 | dev | 6.7 | [SADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) |
 | sanct | 8.6 | One-minute pieces with and without marked sonar from other stations of SanctSound (Channel Islands, Olympic Coast, Monterey Bay, Hawaii, Papahānaumokuākea), NOAA and U.S. Navy, [doi:10.25921/saca-sp25](https://doi.org/10.25921/saca-sp25) |

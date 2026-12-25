@@ -1,6 +1,6 @@
 # T-2847 · A pattern of rhythm and sound does not find diving calls at sea
 
-**The search failed. The link with direction on tags did not.** We ran 462 calls that tagged whales made while going down against 1,897 hours of recordings. Made-up calls matched too, and no place has a match with a 90% chance of being real.
+**The search failed. The link with direction on tags did not.** We ran 462 calls that tagged whales made while going down against 1,897 hours of recordings. Made-up calls matched too. The one clear excess in recordings known to hold sperm whale calls is in the CETI recordings off Dominica, nearly all of it at calls that experts had already marked.
 
 **For anyone who searches recordings for a call:** compare with decoys, and keep recordings aside for a last test. At the same rate of false matches, our best setting found 79% of marked calls on the half where we chose it and 48% on the other.
 
@@ -34,7 +34,25 @@ Every pattern had a decoy: the same clicks and spectra in a random rhythm. Each 
 | Dolphins: Palmyra towed array, October and November 2006 | 11.7 | 611 | 342 |
 | Dolphins: all other recordings | 20.5 | 22 | 8 |
 | Gray's Reef, no sperm whales expected | 419 | 1,315 | 1,197 |
-| Dominica, full of real calls | 2.8 | 348 | 387 |
+| Dominica: CETI remote recordings, our cuts | 0.31 | 55 | 30 |
+| Dominica: tags of May 2018 | 1.03 | 162 | 235 |
+| Dominica: short clips, 32 clips that patterns came from left out | 1.42 | 113 | 109 |
+
+These counts use one random draw of decoys. In our first version Dominica was one row, 348 against 387, which hid the excess in the CETI recordings. The owner found it in review.
+
+### Dominica by source, six draws of decoys
+
+| Source | Diving call | Decoy | Starting at a marked call |
+| --- | ---: | ---: | ---: |
+| CETI remote | 52 to 55 | 23 to 30 | 43 to 47 against 0 to 3 |
+| Tags of May 2018 | 158 to 168 | 195 to 322 | 94 to 100 against 3 to 15 |
+| S07 clips, without the 32 | 76 to 81 | 47 to 92 | 53 or 54 against 0 or 1 |
+
+The CETI excess is there in every draw: 1.94 to 1 on average, 1.20 to 2.97 with the 27 days redrawn. We scanned only cuts of 19 to 38 seconds, 0.31 of 1.03 hours. The owner rebuilt the scan and counts 199 to 202 against 34 to 78 in the 33 recordings. His count is larger, probably because he read them whole; we have not checked that.
+
+At marked calls the patterns beat the decoys in all three sources. Elsewhere in the same recordings the decoys win as often or more, which is why the tags of May 2018 show no excess. So a real call is recognised, but the picture alone does not tell where the calls are.
+
+**The 90% chance.** One less the ratio of decoy wins to wins gives the chance that a match is real. In our scan no place reaches 90%; outside Dominica that rests on one draw. In our CETI cuts it is 8% to 67% at .65 or more, from only 11 to 13 wins. The owner's counts there, 45 or 46 against 4 to 10, give about 78% to 91%, so whole CETI recordings may reach it in some draws. This is a chance of being a real call, not of diving: no tag shows the direction of these calls.
 
 The Gulf excess is **not evidence of sperm whale calls**. Its main rival is one set of recordings without any marked sperm whale: the 2006 towed-array campaign off Palmyra gives nearly the same ratio (1.79 against 1.98). Diving calls won on 14 of its 16 days, with bottlenose dolphins (192 against 117) and melon-headed whales (376 against 183), not with spinner dolphins (43 against 42). The 2007 campaign at the same atoll, with the same species, gives 7 against 3 in 14.8 hours. So the excess follows that campaign and not dolphins as such. We do not know what in it makes the matches. [By campaign and date](../../experiments/dive-call-search/dolphins.csv).
 
@@ -63,6 +81,7 @@ At 7 false per 100 h, this setting less the search by click times is −8 points
 
 ## What survives
 
+- **Do not pool sources.** One row for Dominica hid an excess in one source, and one draw of decoys hid how much the counts move: 195 to 322 for the tags of May 2018.
 - **No proof of absence.** The full scan would have missed most known calls.
 - **A lead, not tested.** In the short 2005 clips the setting found 1 of 21 at 7 false per 100 h, though the clicks are loud. In the one we looked at, every click is doubled and more clicks follow at once.
 - **A trap.** 16 of 73 marked calls in the first half were the very calls that the patterns came from, once as tag tables and once as public sound clips. The same setting wins without them.

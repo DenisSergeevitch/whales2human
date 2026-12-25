@@ -13,13 +13,48 @@ dolphins,393,32.2,0.55,633,350
 dolphins,393,32.2,0.6,179,114
 dolphins,393,32.2,0.65,29,28
 dolphins,393,32.2,0.7,1,6
-dominica,1561,2.8,0.4,1577,1865
-dominica,1561,2.8,0.45,1004,1116
-dominica,1561,2.8,0.5,589,640
-dominica,1561,2.8,0.55,348,387
-dominica,1561,2.8,0.6,185,197
-dominica,1561,2.8,0.65,79,108
-dominica,1561,2.8,0.7,24,43
+dominica: CETI remote,33,0.31,0.4,287,209
+dominica: CETI remote,33,0.31,0.45,167,104
+dominica: CETI remote,33,0.31,0.5,94,49
+dominica: CETI remote,33,0.31,0.55,55,30
+dominica: CETI remote,33,0.31,0.6,30,12
+dominica: CETI remote,33,0.31,0.65,12,7
+dominica: CETI remote,33,0.31,0.7,2,2
+dominica: May 2018 tags,27,1.03,0.4,774,981
+dominica: May 2018 tags,27,1.03,0.45,522,657
+dominica: May 2018 tags,27,1.03,0.5,296,392
+dominica: May 2018 tags,27,1.03,0.55,162,235
+dominica: May 2018 tags,27,1.03,0.6,75,127
+dominica: May 2018 tags,27,1.03,0.65,26,66
+dominica: May 2018 tags,27,1.03,0.7,4,29
+dominica: S07 clips,396,0.88,0.4,254,270
+dominica: S07 clips,396,0.88,0.45,180,172
+dominica: S07 clips,396,0.88,0.5,122,101
+dominica: S07 clips,396,0.88,0.55,78,66
+dominica: S07 clips,396,0.88,0.6,48,32
+dominica: S07 clips,396,0.88,0.65,23,19
+dominica: S07 clips,396,0.88,0.7,9,4
+dominica: S07 clips that patterns came from,32,0.07,0.4,23,24
+dominica: S07 clips that patterns came from,32,0.07,0.45,22,18
+dominica: S07 clips that patterns came from,32,0.07,0.5,20,14
+dominica: S07 clips that patterns came from,32,0.07,0.55,18,13
+dominica: S07 clips that patterns came from,32,0.07,0.6,12,10
+dominica: S07 clips that patterns came from,32,0.07,0.65,5,10
+dominica: S07 clips that patterns came from,32,0.07,0.7,1,6
+dominica: mono clips,133,0.06,0.4,57,69
+dominica: mono clips,133,0.06,0.45,27,25
+dominica: mono clips,133,0.06,0.5,8,13
+dominica: mono clips,133,0.06,0.55,2,2
+dominica: mono clips,133,0.06,0.6,0,0
+dominica: mono clips,133,0.06,0.65,0,0
+dominica: mono clips,133,0.06,0.7,0,0
+dominica: stereo clips,940,0.48,0.4,182,312
+dominica: stereo clips,940,0.48,0.45,86,140
+dominica: stereo clips,940,0.48,0.5,49,71
+dominica: stereo clips,940,0.48,0.55,33,41
+dominica: stereo clips,940,0.48,0.6,20,16
+dominica: stereo clips,940,0.48,0.65,13,6
+dominica: stereo clips,940,0.48,0.7,8,2
 gulf,16540,1376.1,0.4,52694,49902
 gulf,16540,1376.1,0.45,13793,10482
 gulf,16540,1376.1,0.5,3377,2024
