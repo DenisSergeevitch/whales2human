@@ -37,3 +37,5 @@ A quarter of a tide later the swing is +9 m, so the phase agrees. A swing of any
 Whales within 1.5 km at another season of this site, or recordings with the temperature of the water. It fails if near whales show less than 15 m at the phase of 9.1 hours, with 95% bounds below 30 m. That takes about eight times as many near whales as we have.
 
 [Commands](../../experiments/README.md#a-tide-instead-of-whales) · Outputs: [first look](../../experiments/adeon/tide-depth-development.txt), [test](../../experiments/adeon/tide-depth-test.txt), [checks](../../experiments/adeon/tide-depth-after.txt), [without the shared dates](../../experiments/adeon/tide-depth-dates.txt) · [Source](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive)
+
+**Tried elsewhere, 24 December 2026:** with pressure sensors in the Gulf of California and the Bahamas, where sound plays no part, a planned test held at 25 m (13 to 37, p .005). Two whales of the Gulf carry it, a third close to one of them shows none, and a half-day habit that slips is not excluded. Its rule cannot check this site ([T-2620](tide-by-pressure.md)).
