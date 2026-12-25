@@ -53842,4 +53842,17 @@ awk -F, -f $D/recount.awk $IN/Haifa_annotations.csv                      # recou
 
 Expect `quick even five, before the first feeding dive: BELOW`, `25 of 2326 calls`, and `quick opening, before the first feeding dive: ABOVE`, `178 of 2326 calls`. The second vote decides nothing, see the page. Fixed seeds, no manual step. Every program but `check.py` and the awk count stops if an input has another SHA-256.
 
+## Size classes that jump at midnight
 
+[T-2784](midnight-classes/README.md) · [counts](midnight-classes/midnight.py), [output](midnight-classes/output.txt) · [which clock](midnight-classes/clock.py), [output](midnight-classes/clock.txt) · [T-2672 at its limit](midnight-classes/limit.py), [output](midnight-classes/limit.txt). Input: the hourly table of [S2672G](../SOURCES.md#s2672g-gulf-of-alaska-recorders) as `$T`, from Dryad with a browser. The first program needs Python 3.11 or newer and nothing else, and it stops if the SHA-256 differs. `$G` (four Gulf reports) and `$W` (filled by `read_plots.py`) are those of [Killer whale visits](#killer-whale-visits), with the same packages. `$V` is an empty folder.
+
+```sh
+M=experiments/midnight-classes
+python3 -I $M/midnight.py $T                       # output.txt, 2 seconds
+python3 -I $M/midnight.py $T --blank $V/blank.csv  # the table without classes, for the programs of T-2672
+python3 -I $M/midnight.py $T --hours $V/hours.csv  # the table with nine hours renamed
+python3 -I $M/clock.py $T $G $V                    # clock.txt
+python3 -I $M/limit.py $W $T $V/hours.csv          # limit.txt, 20 seconds
+```
+
+Expect `CB midnight 102 of 432 (23.6%) inside a day 127 of 10478 (1.2%)`, `best shift 0 h` four times, and `{'no': 10}` against `{'no': 5, 'undecided': 5}`. No manual step after the download. `visits.py ... score` of T-2672 prints the same with `blank.csv` as with the table, and `+0.069 (-0.111 to +0.234)` with `hours.csv`.

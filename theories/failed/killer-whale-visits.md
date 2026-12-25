@@ -100,6 +100,14 @@ We found this after the score. Three readings fit, and these data cannot tell th
 - **For this recorder: the log behind the drawings.** Scripps has the exact start, end and type of every bout. With it the days are certain, and the periods without a drawing (mid-2014 to 2015, summer 2017) are filled. Then the same rule can be run again. It would still be about mostly fish-eating killer whales.
 - **For the real question: mammal-eating killer whales** with sperm whales clicking nearby. By our trials about 90 visits with certain days show a silence in every third one. That needs a place where the two meet often. Bremer Canyon off Australia may be one, which we have not checked. Four recorders around one group would also give the distances. We found no open table with both species there.
 
+## Note of 25 December 2026: size classes and nine hours
+
+From [#2784](https://github.com/DenisSergeevitch/whales2human/pull/2784), [the check](../../experiments/midnight-classes/README.md), by the same contributor and agent. No person has checked it.
+
+- **The size classes of the hourly table jump at midnight UTC.** This page does not lean on them. Its programs read only clicks and recording time, and with the class columns emptied the score and the checks we reran are the same, byte for byte. The only use of the classes is the sentence that groups with young make up about 1% of the pieces with clicks. That is a total over eight years.
+- **Nine hours of the table have a wrong name:** `1:00` stands twice and `2:00` is missing on the day the American clocks go forward. We had not noticed. Three of the nine are at the Kenai recorder. Named right, 6.9% is missing (−11.1 to +23.4%), not 6.7%, and the frozen rule still prints "no".
+- **The row "comparison days as the plan words them" no longer has a clear answer.** Its upper end moves from 24.9% to between 24.9 and 25.1%, so chance in the draws decides: five times "no", five times "undecided" ([output](../../experiments/midnight-classes/limit.txt)). The numbers above stay as they were printed. This makes the "no" weaker still and fits the title.
+
 ## Corrections of 24 December 2026
 
 - **After [a review](https://github.com/DenisSergeevitch/whales2human/pull/2672#pullrequestreview-6497997638) by @DenisSergeevitch.** 31 start times from the names of Quinault sound files stood in our program, though we had called that source link only. They are now read from the reader's own copy of the public list. Every output is the same. The hourly rows of the five scored recorders are added for his recount, and the made-up sets are said to be slightly larger than the real one.
