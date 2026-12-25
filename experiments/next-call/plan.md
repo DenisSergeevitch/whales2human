@@ -137,3 +137,7 @@ Without any fault the plain "loss after" is 36% at 1 to 2 s, 24% at 2 to 5 and 1
 - Whether real whales wait or answer. No real second call is scored in part 1, and part 2 looks only at calls that four recorders have listed.
 - "Listed" is the authors' network, not a person's ear. About 14% of listed calls are false by their own check.
 - A finder can also lose calls to a person who stops looking, to a limit on entries, or to grouping of tracks. None of this is tested.
+
+## Note of 25 December, after the count
+
+The plan names the power-law finder as the one used off Kauai. The table of T-2751 was made with another finder of the same team, whose background fades in about 11 s ([Helble and others 2024](https://doi.org/10.3389/fmars.2024.1305505)). None of the three planned backgrounds copies it. We tried it afterwards: see the [result page](../../theories/failed/next-call.md). No planned rule or count was changed.

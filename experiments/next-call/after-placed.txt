@@ -1,0 +1,49 @@
+entries of the fifth recorder in half-second steps from -6 to 6 s around the time due, per 100 placed calls: [3.5, 3.4, 3.4, 3.4, 3.6, 3.5, 3.4, 3.2, 3.4, 4.5, 6.6, 22.2, 25.9, 6.9, 4.7, 3.5, 3.1, 3.2, 3.1, 3.2, 3.1, 3.0, 3.0, 3.1] | placed calls 68125
+
+reach 1.0 s, places within 0.30 s
+days 74 | placed calls with a fifth recorder 68125 | nothing else there within 60 s: listed 3191 of 4944 = 0.645
+  seconds                                           1 to 2                2 to 5               5 to 10              10 to 20              20 to 30              30 to 60
+  listed after an entry                        514 of 5362         6068 of 13003         7499 of 12536         8525 of 11414          4916 of 6220          7091 of 8968
+  listed before an entry (mirror)              535 of 5554         5789 of 11792         7490 of 11878         8756 of 12069          5133 of 6754          7108 of 9416
+  loss after, %                          85.1 (83.1, 86.9)     27.7 (22.8, 31.7)       7.3 (1.7, 11.5)  -15.7 (-21.9, -10.8)  -22.5 (-29.6, -17.2)  -22.5 (-29.1, -17.1)
+  loss before (mirror), %                85.1 (83.6, 86.5)     23.9 (19.1, 27.8)       2.3 (-3.8, 6.8)   -12.4 (-18.7, -7.6)  -17.8 (-24.2, -12.9)  -17.0 (-23.2, -11.8)
+  after against mirror, %                0.5 (-15.8, 13.8)        4.9 (2.4, 7.6)        5.1 (3.4, 7.0)     -2.9 (-4.9, -0.9)     -4.0 (-6.2, -1.9)     -4.7 (-7.1, -2.8)
+  hit by chance, share                               0.121                 0.130                 0.122                 0.101                 0.082                 0.060
+  verdict                                             deaf                  open              not deaf              not deaf              not deaf              not deaf
+  listed, after / before: 0.096 / 0.096, 0.467 / 0.491, 0.598 / 0.631, 0.747 / 0.725, 0.790 / 0.760, 0.791 / 0.755
+
+reach 1.5 s, places within 0.30 s
+days 74 | placed calls with a fifth recorder 68125 | nothing else there within 60 s: listed 3355 of 5108 = 0.657
+  seconds                                           1 to 2                2 to 5               5 to 10              10 to 20              20 to 30              30 to 60
+  listed after an entry                        568 of 2306         7363 of 13499         9100 of 13531         9702 of 12091          5437 of 6515          7735 of 9314
+  listed before an entry (mirror)              546 of 2385         6985 of 12260         8983 of 12807        10018 of 12813          5735 of 7112          7806 of 9808
+  loss after, %                          62.5 (58.3, 66.3)     17.0 (11.7, 21.3)      -2.4 (-8.5, 2.1)  -22.2 (-28.9, -17.0)  -27.1 (-34.4, -21.5)  -26.4 (-33.2, -21.1)
+  loss before (mirror), %                65.1 (61.7, 68.2)      13.3 (8.1, 17.4)    -6.8 (-13.1, -2.0)  -19.0 (-25.9, -14.0)  -22.8 (-29.4, -17.5)  -21.2 (-27.4, -16.0)
+  after against mirror, %                -7.6 (-23.5, 4.3)        4.3 (2.4, 6.2)        4.1 (2.8, 5.6)     -2.6 (-4.0, -1.1)     -3.5 (-5.5, -1.7)     -4.3 (-6.0, -2.8)
+  hit by chance, share                               0.186                 0.193                 0.180                 0.151                 0.125                 0.090
+  verdict                                             deaf                  open              not deaf              not deaf              not deaf              not deaf
+  listed, after / before: 0.246 / 0.229, 0.545 / 0.570, 0.673 / 0.701, 0.802 / 0.782, 0.835 / 0.806, 0.830 / 0.796
+
+reach 2.0 s, places within 0.30 s
+days 74 | placed calls with a fifth recorder 68125 | nothing else there within 60 s: listed 3459 of 5212 = 0.664
+  seconds                                           1 to 2                2 to 5               5 to 10              10 to 20              20 to 30              30 to 60
+  listed after an entry                             0 of 0         8231 of 13770        10432 of 14403        10475 of 12617          5782 of 6735          8121 of 9559
+  listed before an entry (mirror)                   0 of 0         7766 of 12535        10174 of 13602        10882 of 13398          6108 of 7367         8267 of 10102
+  loss after, %                       100.0 (100.0, 100.0)       9.9 (4.3, 14.4)    -9.1 (-15.9, -4.1)  -25.1 (-32.0, -19.8)  -29.4 (-37.1, -23.6)  -28.0 (-35.1, -22.5)
+  loss before (mirror), %             100.0 (100.0, 100.0)       6.6 (1.2, 11.0)   -12.7 (-19.5, -7.7)  -22.4 (-29.5, -17.2)  -24.9 (-31.8, -19.5)  -23.3 (-29.7, -18.1)
+  after against mirror, %                   nan (nan, nan)        3.5 (1.7, 5.3)        3.2 (1.9, 4.5)     -2.2 (-3.4, -0.9)     -3.5 (-5.2, -2.0)     -3.8 (-5.2, -2.5)
+  hit by chance, share                               0.000                 0.252                 0.236                 0.199                 0.162                 0.118
+  verdict                                             deaf              not deaf              not deaf              not deaf              not deaf              not deaf
+  listed, after / before: none, 0.598 / 0.620, 0.724 / 0.748, 0.830 / 0.812, 0.859 / 0.829, 0.850 / 0.818
+
+reach 1.5 s, places within 0.15 s
+days 65 | placed calls with a fifth recorder 23865 | nothing else there within 60 s: listed 897 of 1407 = 0.638
+  seconds                                           1 to 2                2 to 5               5 to 10              10 to 20              20 to 30              30 to 60
+  listed after an entry                         220 of 906          3001 of 5438          3304 of 5014          3244 of 4230          1708 of 2117          2374 of 2936
+  listed before an entry (mirror)              222 of 1061          2778 of 5079          3338 of 4838          3270 of 4262          1806 of 2282          2433 of 3104
+  loss after, %                          61.9 (56.1, 67.0)      13.4 (6.1, 19.4)     -3.4 (-12.4, 4.0)  -20.3 (-30.0, -12.6)  -26.6 (-36.6, -18.5)  -26.8 (-36.8, -19.1)
+  loss before (mirror), %                67.2 (62.9, 71.3)      14.2 (7.3, 20.0)    -8.2 (-17.2, -1.4)  -20.3 (-30.0, -12.4)  -24.1 (-34.7, -16.5)  -22.9 (-32.3, -15.4)
+  after against mirror, %               -16.1 (-40.6, 2.8)      -0.9 (-3.6, 1.7)        4.5 (1.7, 7.6)       0.0 (-2.4, 2.4)      -1.9 (-5.4, 1.7)     -3.2 (-6.4, -0.3)
+  hit by chance, share                               0.202                 0.206                 0.191                 0.156                 0.129                 0.093
+  verdict                                             deaf              not deaf              not deaf              not deaf              not deaf              not deaf
+  listed, after / before: 0.243 / 0.209, 0.552 / 0.547, 0.659 / 0.690, 0.767 / 0.767, 0.807 / 0.791, 0.809 / 0.784
