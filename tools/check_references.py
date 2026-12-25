@@ -69,7 +69,7 @@ def places(text):
         for k, (s, e, label, doi, kind) in enumerate(marks):
             before = b[marks[k - 1][1] if k else 0:s]
             after = b[e:marks[k + 1][0] if k + 1 < len(marks) else len(b)]
-            found.append(dict(doi=doi.lower(), written=doi, line=line + b[:s].count("\n"), entry=sec.split()[0] if sec else "",
+            found.append(dict(doi=urllib.parse.unquote(doi).lower(), written=doi, line=line + b[:s].count("\n"), entry=sec.split()[0] if sec else "",
                               section=sec, label=" ".join(label.split()), kind=kind, block=b,
                               before=" ".join(before.split()), after=" ".join(after.split())))
     return found
@@ -165,7 +165,7 @@ def record(raw):
         out["authors"] = [p.get("familyName") or (p.get("name") or "").split(",")[0] for p in (r.get("creators") or []) + (r.get("contributors") or [])]
         out["years"] = [r.get("publicationYear")] + [int(m.group()) for d in r.get("dates") or [] if d.get("dateType") in ("Issued", "Available", "Created", "Submitted", "Updated") for m in [re.match(r"\d{4}", str(d.get("date")))] if m]
         out["type"] = (r.get("types") or {}).get("resourceTypeGeneral") or ""
-        out["licences"] = sorted({licence_name(" ".join(str(x.get(k) or "") for k in ("rights", "rightsUri", "rightsIdentifier"))) or str(x.get("rights") or x.get("rightsUri"))[:80] for x in r.get("rightsList") or []})
+        out["licences"] = sorted({licence_name(" ".join(str(x.get(k) or "") for k in ("rights", "rightsUri", "rightsIdentifier"))) or str(x.get("rights") or x.get("rightsUri"))[:80] for x in r.get("rightsList") or [] if "info:eu-repo" not in str(x)})
         out["version"] = str(r.get("version") or "")
         out["newer"] = " ".join("%s %s" % (x.get("relationType"), x.get("relatedIdentifier")) for x in r.get("relatedIdentifiers") or [] if x.get("relationType") in ("IsPreviousVersionOf", "IsObsoletedBy"))
         out["text"] = " ".join(str(d.get("description") or "") for d in r.get("descriptions") or [])
@@ -211,10 +211,11 @@ def compare(p, rec, section_text=""):
     detail = []
     if years and not year:
         detail.append("year %s, register %s" % ("/".join(map(str, sorted(years))), "/".join(map(str, rec["years"]))))
-    bold = re.findall(r"\*\*(.+?)\*\*", before)
+    bold = [b for b in re.findall(r"\*\*(.+?)\*\*", before) if re.search(r",| and | & ", b) and not re.search(r"[.:]$", b)]
     if bold and names and rec["authors"]:
-        said = [words(x)[-1] for x in re.split(r",| and | & |;", re.sub(r"\(.*?\)|et al\.?|and colleagues|and others", "", bold[-1])) if words(x)]
-        miss = [x for x in said if x not in set(words(" ".join(rec["authors"])))]
+        said = [words(x)[-1] for x in re.split(r",| and | & |;", re.sub(r"\(.*?\)|et al\.?|and colleagues|and others", "", bold[-1])) if words(x) and x.strip()[:1].isupper()]
+        known = set(words(" ".join(rec["authors"]))) | {"".join(words(a)) for a in rec["authors"]}
+        miss = [x for x in said if x not in known]
         if said and miss:
             detail.append("names not in the register: " + ", ".join(miss[:6]))
         elif said and names[0] not in said:
@@ -260,6 +261,9 @@ def show(p, rec, cls, detail):
     if rec["found"]:
         print("  register: %s (%s) %s. %s %s %s" % (", ".join(rec["authors"][:4]) + (" and others" if len(rec["authors"]) > 4 else ""), "/".join(map(str, rec["years"])), html.unescape(rec["titles"][0] if rec["titles"] else "no title"), rec["journal"], rec["volume"], rec["page"]))
         print("  licence:  %s%s" % (", ".join(rec["licences"]) or "none in the register", "; the archive says " + rec["archive_licence"] if rec.get("archive_licence") else ""))
+        said = said_licences(p["label"] + " " + p["after"])
+        if said:
+            print("  we say:   " + ", ".join(dict.fromkeys({"none": "no licence", "publisher": "publisher's terms"}.get(x, x) for x in said)))
     if rec["notices"]:
         print("  NOTICE:   " + "; ".join(rec["notices"]))
     if rec["newer"]:

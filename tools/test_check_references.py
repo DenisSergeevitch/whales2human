@@ -66,6 +66,13 @@ class T(unittest.TestCase):
         self.assertEqual(self.cls("The [table](https://doi.org/10.9999/a.1) was used.", A), "nothing-named")
         self.assertEqual(self.cls("The [table](https://doi.org/10.9999/a.1) was used.", A, GOOD), "by-entry")
 
+    def test_percent_signs_are_undone(self):
+        self.assertEqual(one("[x](https://doi.org/10.1175/1520(2003)020%3C0159:A%3E2.0.CO;2), y")["doi"], "10.1175/1520(2003)020<0159:a>2.0.co;2")
+
+    def test_a_bold_label_is_no_author(self):
+        k, d = c.compare(one("- **The study, read only.** Ann Ødegård (2011). [Clicks of the grey sea-cow at night in Lake Nowhere](https://doi.org/10.9999/a.1)"), A)
+        self.assertEqual((k, d), ("right", []))
+
     def test_doi_with_brackets(self):
         self.assertEqual(one("[x](https://doi.org/10.1016/0003-3472(89)90001-3), y")["doi"], "10.1016/0003-3472(89)90001-3")
 

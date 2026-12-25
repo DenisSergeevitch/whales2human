@@ -80,3 +80,7 @@ python3 -I experiments/reference-check/audit.py gate SOURCES.md CACHE experiment
 python3 -I experiments/reference-check/audit.py plant SOURCES.md CACHE
 python3 -I experiments/reference-check/audit.py score SOURCES.md CACHE table.csv
 ```
+
+## Notes after the score, 25 December 2026
+
+The plan above is unchanged. The scored program is the one of `bcb9fd811`. Repaired afterwards in `tools/check_references.py`: DOIs with percent signs are decoded, a bold label is no longer taken for a list of authors, and a register's line "openAccess" is no longer read as a licence. `verdicts.csv` keeps the classes of the scored program. The repaired one gives other counts for the classes and the same faults. Added after the score: the newest version number at Zenodo, and a search of the titles called right for papers mixed up with their data. The corrected SOURCES.md of this branch has five more DOIs.
