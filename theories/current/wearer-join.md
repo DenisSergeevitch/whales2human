@@ -202,6 +202,7 @@ The unchanged model was frozen again and scored on the S04 May 2018 tags (differ
   - The shared-click screen and the pulse-interval split reduce, but do not exclude, these explanations.
 - **What enters at time t:** the cue uses only the first click of the other coda, which has arrived by t. None of that coda's later clicks, its click count or its end is used. The self-tests check that changing clicks after t leaves every covariate unchanged. All other covariates use only codas that have ended by t. One exception: a flag is decided from a row's full gaps. Censoring at a flagged row's start therefore uses that row's later clicks. It affects 5 of 1,002 intervals.
 - **Shared triggers:** both whales could start in response to a third sound or event that the model does not see.
+- **Would any sudden sound do?** Still open. [T-2652](ping-step.md) asked whether tagged males off Norway begin to click in step with sonar pings. There was no clear sign (162 starts near a ping, 150 by chance), but a rise as large as the one on this page would mostly go unseen there.
 - **Reused recordings:** the same DSWP tags were used by #104, #465, #548 and many others. This is exploratory, not a replication. Several whales were tagged more than once.
 
 ## Next decisive test

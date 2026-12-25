@@ -34,6 +34,7 @@ This came out as we had predicted.
 
 ± is one standard error, from leaving out each calendar week. A no needs the last two differences above 2.24 errors ([full rule](../experiments/air-gun-pause/plan.md#rule)). They reach 9.1 and 6.6 errors for the delay, 5.2 and 3.9 for the pauses.
 
+- **How small could a reaction be?** We asked this after the verdict, so it decides nothing. By the same limits, a delay of 5 ms after every shot and a pause after one shot in 25 are ruled out too. Both also hold without any one of the 48 weeks. A delay of 4 ms and a pause after one shot in 30 are not ruled out ([all sizes](../experiments/air-gun-pause/limits.txt), [scores](../experiments/air-gun-pause/scores/planted)).
 - **Louder shots:** the half of the recordings with the louder shots also says no to both.
 - **No shots among the clicks:** in every tenth of a second up to 1.5 s after a shot, the number of peaks that do not belong to the whale is within 1% of the usual ([numbers](../experiments/air-gun-pause/after_shot.txt)). @siriusfreak asked for this count at 12:28 UTC, before we had read any answer.
 

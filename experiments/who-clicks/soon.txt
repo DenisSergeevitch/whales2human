@@ -1,0 +1,7 @@
+3651 cases if the later minute need not be readable, 1952 later trains; it is readable in 2473
+first 5 usable clicks: he gives as many in 2674 of 3651 (73%); right in 1760 of 2674 (66%, 62.0% to 67.1%); the last of them comes 11 s after his first click in the middle case, 40 s in nine of ten
+    these few clicks are clear by the same limit in 809 (22% of all): right in 619 of 809 (77%, 72.9% to 79.9%); the whole minute was readable: 1403 of 2032 (69%, 65.1% to 72.5%), not: 357 of 642 (56%, 45.8% to 59.6%)
+first 10 usable clicks: he gives as many in 2051 of 3651 (56%); right in 1501 of 2051 (73%, 71.1% to 76.2%); the last of them comes 20 s after his first click in the middle case, 47 s in nine of ten
+    these few clicks are clear by the same limit in 877 (24% of all): right in 710 of 877 (81%, 76.0% to 83.2%); the whole minute was readable: 1199 of 1610 (74%, 73.2% to 79.3%), not: 302 of 441 (68%, 56.3% to 70.2%)
+first 20 usable clicks: he gives as many in 1057 of 3651 (29%); right in 822 of 1057 (78%, 75.0% to 79.8%); the last of them comes 33 s after his first click in the middle case, 52 s in nine of ten
+    these few clicks are clear by the same limit in 635 (17% of all): right in 537 of 635 (85%, 81.3% to 87.2%); the whole minute was readable: 703 of 870 (81%, 76.2% to 82.7%), not: 119 of 187 (64%, 58.4% to 79.3%)
