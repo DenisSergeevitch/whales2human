@@ -1,0 +1,43 @@
+site 3: calls within 20 km 358777 | days 349 by year {2008: 46, 2009: 38, 2010: 50, 2011: 67, 2012: 43, 2013: 56, 2014: 49} | left out for a beat 1 with 4123 calls | couples 5 to 15 km due in 20 s 145133, after the cap 28417 on 317 days | fullest day 0.007 | middle day 469
+site 4: calls within 20 km 637715 | days 350 by year {2008: 45, 2009: 42, 2010: 50, 2011: 64, 2012: 46, 2013: 55, 2014: 48} | left out for a beat 9 with 30693 calls | couples 5 to 15 km due in 20 s 438091, after the cap 33835 on 319 days | fullest day 0.006 | middle day 720
+site 5: calls within 20 km 421648 | days 353 by year {2008: 45, 2009: 46, 2010: 55, 2011: 62, 2012: 46, 2013: 52, 2014: 47} | left out for a beat 7 with 26416 calls | couples 5 to 15 km due in 20 s 155137, after the cap 33100 on 334 days | fullest day 0.006 | middle day 685
+dates 376 weeks 59
+
+VERDICT: no change 
+X main 0.013 (0.001 to 0.025) | by site {'3': 0.015, '4': 0.002, '5': 0.023} | one year or one site left out [0.011, 0.016, 0.011, 0.017, 0.012, 0.015, 0.01, 0.012, 0.019, 0.008]
+  before sound still on its way   seen/due 1.245 (1.214 to 1.279)  same shape 1.245  X +0.000 (-0.000 to +0.000)
+  first  (0, 10)                  seen/due 1.261 (1.232 to 1.293)  same shape 1.143  X +0.117 (+0.100 to +0.135)
+  main   (10, 30)                 seen/due 1.089 (1.075 to 1.105)  same shape 1.076  X +0.013 (+0.001 to +0.025)
+  long   (30, 90)                 seen/due 1.044 (1.035 to 1.054)  same shape 1.046  X -0.002 (-0.009 to +0.005)
+  late   (90, 120)                seen/due 1.027 (1.019 to 1.034)  same shape 1.023  X +0.004 (-0.002 to +0.009)
+Main window
+  site 3                             seen/due 1.089 (1.063 to 1.118)  same shape 1.074  X +0.015 (-0.008 to +0.041)
+  site 4                             seen/due 1.090 (1.070 to 1.114)  same shape 1.088  X +0.002 (-0.015 to +0.017)
+  site 5                             seen/due 1.089 (1.071 to 1.106)  same shape 1.066  X +0.023 (+0.007 to +0.038)
+  2008                               seen/due 1.105 (1.065 to 1.155)  same shape 1.081  X +0.024 (-0.020 to +0.058)
+  2009                               seen/due 1.091 (1.020 to 1.135)  same shape 1.107  X -0.016 (-0.050 to -0.002)
+  2010                               seen/due 1.085 (1.064 to 1.122)  same shape 1.063  X +0.022 (+0.007 to +0.044)
+  2011                               seen/due 1.076 (0.994 to 1.123)  same shape 1.111  X -0.035 (-0.104 to +0.010)
+  2012                               seen/due 1.118 (1.048 to 1.172)  same shape 1.097  X +0.021 (-0.042 to +0.057)
+  2013                               seen/due 1.063 (1.037 to 1.093)  same shape 1.061  X +0.002 (-0.012 to +0.021)
+  2014                               seen/due 1.089 (1.065 to 1.118)  same shape 1.067  X +0.022 (+0.000 to +0.043)
+  5 to 10 km                         seen/due 1.124 (1.103 to 1.144)  same shape 1.125  X -0.001 (-0.018 to +0.014)
+  10 to 15 km                        seen/due 1.045 (1.031 to 1.058)  same shape 1.037  X +0.008 (-0.003 to +0.019)
+  days under 500 calls               seen/due 1.177 (1.105 to 1.259)  same shape 1.181  X -0.005 (-0.066 to +0.066)
+      calls 93059, due 5516; X as extra calls per 100 calls: -0.03 -0.39 +0.39; all of the excess +1.05
+  500 to 2000                        seen/due 1.091 (1.065 to 1.115)  same shape 1.082  X +0.008 (-0.012 to +0.027)
+      calls 266387, due 45836; X as extra calls per 100 calls: +0.14 -0.20 +0.46; all of the excess +1.56
+  2000 and more                      seen/due 1.068 (1.057 to 1.080)  same shape 1.046  X +0.023 (+0.014 to +0.032)
+      calls 98681, due 44000; X as extra calls per 100 calls: +1.00 +0.63 +1.43; all of the excess +3.05
+Which clock? seen/due, finder allowed for
+  5 to 9 km  recorders, 2 to 6 s            1.669 (1.597 to 1.749)
+  5 to 9 km  recorders, 6 to 10 s           1.452 (1.399 to 1.514)
+  5 to 9 km  whales, 4 s before arrival     1.497 (1.438 to 1.561)
+  5 to 9 km  whales, 4 s from arrival       1.496 (1.439 to 1.558)
+  9 to 15 km recorders, 2 to 6 s            1.245 (1.211 to 1.289)
+  9 to 15 km recorders, 6 to 10 s           1.164 (1.138 to 1.190)
+  9 to 15 km whales, 4 s before arrival     1.135 (1.112 to 1.162)
+  9 to 15 km whales, 4 s from arrival       1.159 (1.135 to 1.186)
+  step at the arrival at the whale, 5 to 15 km   0.021 (0.004 to 0.037)
+Calls 10 to 60 s after an opening call was heard: 50258 | mirror, 10 to 60 s before a closing call: 50240 | ratio 1.000 (0.990 to 1.011)
+Plain measure of the right whale study (no allowance, 10 to 30 s against 120 to 300 s): 1.107 (1.090 to 1.126)

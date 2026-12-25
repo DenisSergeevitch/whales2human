@@ -1,0 +1,7 @@
+windows +0 s: seen/due 1.090 (1.075 to 1.105)  shape 1.077  X 0.013 (0.001 to 0.024)  by site [0.015, 0.001, 0.022]
+windows -3 s: seen/due 1.111 (1.096 to 1.129)  shape 1.067  X 0.044 (0.030 to 0.058)  by site [0.041, 0.037, 0.054]
+windows -2 s: seen/due 1.103 (1.088 to 1.120)  shape 1.073  X 0.030 (0.018 to 0.043)  by site [0.03, 0.021, 0.041]
+windows -1 s: seen/due 1.096 (1.081 to 1.112)  shape 1.076  X 0.020 (0.008 to 0.032)  by site [0.021, 0.009, 0.032]
+windows +1 s: seen/due 1.086 (1.071 to 1.101)  shape 1.079  X 0.007 (-0.005 to 0.018)  by site [0.009, -0.005, 0.017]
+windows +2 s: seen/due 1.083 (1.069 to 1.098)  shape 1.083  X 0.001 (-0.011 to 0.011)  by site [0.004, -0.013, 0.012]
+windows +3 s: seen/due 1.081 (1.068 to 1.096)  shape 1.087  X -0.005 (-0.016 to 0.005)  by site [-0.004, -0.017, 0.005]

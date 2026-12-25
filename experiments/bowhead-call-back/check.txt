@@ -1,0 +1,4 @@
+site 3: seen 31237 due 28685  seen/due 1.089  same shape 1.074  X +0.015
+site 4: seen 37415 due 34319  seen/due 1.090  same shape 1.088  X +0.002
+site 5: seen 36776 due 33783  seen/due 1.089  same shape 1.066  X +0.022
+together: seen/due 1.089  same shape 1.076  X +0.013

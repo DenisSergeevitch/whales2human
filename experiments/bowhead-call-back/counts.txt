@@ -1,0 +1,4 @@
+site 3: calls within 20 km 358777 | days 349 by year {2008: 46, 2009: 38, 2010: 50, 2011: 67, 2012: 43, 2013: 56, 2014: 49} | left out for a beat 1 with 4123 calls | couples 5 to 15 km due in 20 s 145133, after the cap 28417 on 317 days | fullest day 0.007 | middle day 469
+site 4: calls within 20 km 637715 | days 350 by year {2008: 45, 2009: 42, 2010: 50, 2011: 64, 2012: 46, 2013: 55, 2014: 48} | left out for a beat 9 with 30693 calls | couples 5 to 15 km due in 20 s 438091, after the cap 33835 on 319 days | fullest day 0.006 | middle day 720
+site 5: calls within 20 km 421648 | days 353 by year {2008: 45, 2009: 46, 2010: 55, 2011: 62, 2012: 46, 2013: 52, 2014: 47} | left out for a beat 7 with 26416 calls | couples 5 to 15 km due in 20 s 155137, after the cap 33100 on 334 days | fullest day 0.006 | middle day 685
+dates 376 weeks 59

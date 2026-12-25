@@ -1,0 +1,53 @@
+### beat test as in the program
+site 3: used 358777 on 349 days; 1 days with a beat; left 354335
+site 4: used 637715 on 350 days; 7 days with a beat; left 604039
+site 5: used 421648 on 353 days; 9 days with a beat; left 387781
+
+AS PLANNED: strength of the clusters read while the sound is on its way
+  sites 345 on its way                      seen/due 1.249 (1.219 to 1.283)  shape 1.249  X -0.000 (-0.000 to 0.000)
+  sites 345 0-10                            seen/due 1.262 (1.233 to 1.292)  shape 1.146  X 0.116 (0.100 to 0.133)
+  sites 345 10-30                           seen/due 1.090 (1.075 to 1.105)  shape 1.077  X 0.013 (0.001 to 0.024)
+  sites 345 30-90                           seen/due 1.044 (1.035 to 1.054)  shape 1.047  X -0.003 (-0.009 to 0.004)
+  sites 345 90-120                          seen/due 1.027 (1.019 to 1.035)  shape 1.023  X 0.004 (-0.002 to 0.010)
+  sites 345 on its way, 6 s or more apart   seen/due 1.154 (1.129 to 1.182)  shape 1.155  X -0.001 (-0.013 to 0.011)
+  sites 3   10-30                           seen/due 1.089 (1.064 to 1.117)  shape 1.074  X 0.015 (-0.008 to 0.039)
+  sites 4   10-30                           seen/due 1.092 (1.072 to 1.114)  shape 1.091  X 0.001 (-0.017 to 0.017)
+  sites 5   10-30                           seen/due 1.088 (1.070 to 1.107)  shape 1.066  X 0.022 (0.006 to 0.038)
+
+NOT IN THE PLAN: the same, but only couples 6 s or more apart at the recorders
+  sites 345 on its way                      seen/due 1.249 (1.219 to 1.283)  shape 1.247  X 0.002 (-0.018 to 0.021)
+  sites 345 0-10                            seen/due 1.262 (1.233 to 1.292)  shape 1.144  X 0.117 (0.099 to 0.134)
+  sites 345 10-30                           seen/due 1.090 (1.075 to 1.105)  shape 1.077  X 0.013 (0.001 to 0.025)
+  sites 345 30-90                           seen/due 1.044 (1.035 to 1.054)  shape 1.046  X -0.002 (-0.010 to 0.006)
+  sites 345 90-120                          seen/due 1.027 (1.019 to 1.035)  shape 1.023  X 0.004 (-0.002 to 0.010)
+  sites 345 on its way, 6 s or more apart   seen/due 1.154 (1.129 to 1.182)  shape 1.154  X -0.000 (-0.000 to 0.000)
+  sites 3   10-30                           seen/due 1.089 (1.064 to 1.117)  shape 1.070  X 0.019 (-0.009 to 0.047)
+  sites 4   10-30                           seen/due 1.092 (1.072 to 1.114)  shape 1.094  X -0.003 (-0.023 to 0.014)
+  sites 5   10-30                           seen/due 1.088 (1.070 to 1.107)  shape 1.064  X 0.025 (0.006 to 0.043)
+
+### beat test as the plan's words have it (strongest / middle strength above 12)
+site 3: used 358777 on 349 days; 185 days with a beat; left 33888
+site 4: used 637715 on 350 days; 208 days with a beat; left 22494
+site 5: used 421648 on 353 days; 228 days with a beat; left 26488
+
+AS PLANNED: strength of the clusters read while the sound is on its way
+  sites 345 on its way                      seen/due 1.336 (1.226 to 1.445)  shape 1.336  X 0.000 (-0.000 to 0.000)
+  sites 345 0-10                            seen/due 1.434 (1.330 to 1.555)  shape 1.237  X 0.196 (0.125 to 0.267)
+  sites 345 10-30                           seen/due 1.185 (1.115 to 1.270)  shape 1.168  X 0.017 (-0.034 to 0.082)
+  sites 345 30-90                           seen/due 1.139 (1.087 to 1.192)  shape 1.109  X 0.030 (-0.009 to 0.074)
+  sites 345 90-120                          seen/due 1.052 (1.009 to 1.101)  shape 1.051  X 0.001 (-0.031 to 0.037)
+  sites 345 on its way, 6 s or more apart   seen/due 1.296 (1.134 to 1.484)  shape 1.222  X 0.075 (-0.043 to 0.208)
+  sites 3   10-30                           seen/due 1.194 (1.088 to 1.317)  shape 1.126  X 0.069 (-0.020 to 0.177)
+  sites 4   10-30                           seen/due 1.168 (1.056 to 1.291)  shape 1.199  X -0.031 (-0.112 to 0.084)
+  sites 5   10-30                           seen/due 1.187 (1.064 to 1.360)  shape 1.200  X -0.013 (-0.107 to 0.093)
+
+NOT IN THE PLAN: the same, but only couples 6 s or more apart at the recorders
+  sites 345 on its way                      seen/due 1.336 (1.226 to 1.445)  shape 1.447  X -0.111 (-0.298 to 0.064)
+  sites 345 0-10                            seen/due 1.434 (1.330 to 1.555)  shape 1.312  X 0.121 (-0.005 to 0.236)
+  sites 345 10-30                           seen/due 1.185 (1.115 to 1.270)  shape 1.221  X -0.036 (-0.120 to 0.059)
+  sites 345 30-90                           seen/due 1.139 (1.087 to 1.192)  shape 1.143  X -0.004 (-0.065 to 0.059)
+  sites 345 90-120                          seen/due 1.052 (1.009 to 1.101)  shape 1.066  X -0.014 (-0.049 to 0.022)
+  sites 345 on its way, 6 s or more apart   seen/due 1.296 (1.134 to 1.484)  shape 1.296  X 0.000 (-0.021 to 0.000)
+  sites 3   10-30                           seen/due 1.194 (1.088 to 1.317)  shape 1.199  X -0.005 (-0.119 to 0.136)
+  sites 4   10-30                           seen/due 1.168 (1.056 to 1.291)  shape 1.270  X -0.102 (-0.248 to 0.099)
+  sites 5   10-30                           seen/due 1.187 (1.064 to 1.360)  shape 1.204  X -0.017 (-0.215 to 0.182)

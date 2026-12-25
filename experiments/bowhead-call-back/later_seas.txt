@@ -1,0 +1,22 @@
+# later_seas.py KIND, written after the review. 98 made-up weeks at three sites, the same sea with and without answers. Ranges: whole weeks drawn again.
+# "rise": seen / due with answers less seen / due without. Real tables of sites 3 to 5: seen / due 1.089 at 10-30 s, 1.044 at 30-90 s.
+base         +  0%  seen/due 10-30 s 1.104, 30-90 s 1.061 | rise at 10-30 s 0.000 (0.000 to 0.000) | X -0.019 (-0.028 to -0.009)
+base         + 10%  seen/due 10-30 s 1.154, 30-90 s 1.060 | rise at 10-30 s 0.050 (0.039 to 0.060) | X 0.040 (0.030 to 0.051)
+base         + 15%  seen/due 10-30 s 1.172, 30-90 s 1.062 | rise at 10-30 s 0.068 (0.059 to 0.078) | X 0.067 (0.057 to 0.076)
+base         + 20%  seen/due 10-30 s 1.193, 30-90 s 1.065 | rise at 10-30 s 0.089 (0.079 to 0.098) | X 0.091 (0.080 to 0.101)
+base         + 30%  seen/due 10-30 s 1.223, 30-90 s 1.060 | rise at 10-30 s 0.119 (0.109 to 0.129) | X 0.125 (0.117 to 0.135)
+bad places   +  0%  seen/due 10-30 s 1.125, 30-90 s 1.073 | rise at 10-30 s 0.000 (0.000 to 0.000) | X 0.007 (-0.000 to 0.015)
+bad places   + 10%  seen/due 10-30 s 1.152, 30-90 s 1.065 | rise at 10-30 s 0.027 (0.016 to 0.038) | X 0.048 (0.039 to 0.057)
+bad places   + 15%  seen/due 10-30 s 1.166, 30-90 s 1.067 | rise at 10-30 s 0.041 (0.029 to 0.054) | X 0.069 (0.061 to 0.078)
+bad places   + 20%  seen/due 10-30 s 1.177, 30-90 s 1.066 | rise at 10-30 s 0.052 (0.042 to 0.061) | X 0.082 (0.074 to 0.090)
+bad places   + 30%  seen/due 10-30 s 1.195, 30-90 s 1.062 | rise at 10-30 s 0.070 (0.059 to 0.080) | X 0.112 (0.103 to 0.121)
+placed twice +  0%  seen/due 10-30 s 1.106, 30-90 s 1.061 | rise at 10-30 s 0.000 (0.000 to 0.000) | X -0.062 (-0.071 to -0.053)
+placed twice + 10%  seen/due 10-30 s 1.153, 30-90 s 1.060 | rise at 10-30 s 0.047 (0.036 to 0.056) | X -0.001 (-0.011 to 0.009)
+placed twice + 15%  seen/due 10-30 s 1.168, 30-90 s 1.062 | rise at 10-30 s 0.062 (0.052 to 0.071) | X 0.026 (0.016 to 0.035)
+placed twice + 20%  seen/due 10-30 s 1.189, 30-90 s 1.065 | rise at 10-30 s 0.083 (0.073 to 0.093) | X 0.049 (0.039 to 0.059)
+placed twice + 30%  seen/due 10-30 s 1.215, 30-90 s 1.059 | rise at 10-30 s 0.109 (0.099 to 0.119) | X 0.085 (0.076 to 0.094)
+# A first version of this check drew new seas for every share, 30 seas a kind from a pool of two (bowheads.py made-up, places twice as bad, random numbers not shared). Its rise mixes answers with chance:
+places twice as bad, +0%       2 x 49 weeks, 30 seas {'no change': 30} | X mean 0.004, seas 0.005, own range +-0.010 | Q [1.459, 1.194, 1.115, 1.068, 1.044]
+places twice as bad, +15%      2 x 49 weeks, 30 seas {'undecided': 30} | X mean 0.069, seas 0.004, own range +-0.012 | Q [1.476, 1.204, 1.174, 1.074, 1.036]
+places twice as bad, +20%      2 x 49 weeks, 30 seas {'undecided': 24, 'call back': 6} | X mean 0.078, seas 0.003, own range +-0.011 | Q [1.444, 1.192, 1.17, 1.06, 1.036]
+places twice as bad, +30%      2 x 49 weeks, 30 seas {'call back': 30} | X mean 0.104, seas 0.004, own range +-0.012 | Q [1.436, 1.19, 1.189, 1.058, 1.032]

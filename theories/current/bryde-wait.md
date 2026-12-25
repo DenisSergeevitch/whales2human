@@ -129,6 +129,8 @@ In these sets every whale keeps its own rhythm. Whales that call at the same tim
 
 The same gap in the calls shows in a second species, with a rule written first. It is far deeper here: 0.07, against 0.54 expected from minke whales at the same distances. But both tables come from **the same recorders, the same team and the same line of processing**, and the rule does not tell waiting from lost calls. A shared fault could make both. In minke whales one thing speaks against lost calls that we cannot check here: fast callers pass through the same finder and miss nothing. This is no repeat with minke whales, and their pattern stays exploratory.
 
+**Added on 25 December 2026:** bowheads off Alaska, placed by another team with another program, show no such gap 10 to 30 s after a call arrives from 5 to 15 km: 1.09 times the usual ([T-2860](../failed/bowhead-call-back.md)). That is another species, and it does not say what makes the gap here.
+
 ## What follows for sperm whales
 
 - **Can follow:** a test on placed or detected calls must ask first whether a call can be lost *because another whale has just called*. Such a loss looks like a polite silence.
