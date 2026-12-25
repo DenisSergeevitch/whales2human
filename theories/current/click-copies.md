@@ -7,19 +7,27 @@ On two Dominica tag pairs the click table
 [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) lists
 the same search clicks for both wearers: 446 clicks on 31 March 2015
 (090a/b) and 471 on 29 April 2014 (119a/b), 2.0–3.0 % of each list in the
-covered time. One of the two credits must be wrong each time. A clock taken
+covered time. At least one of the two credits must be wrong each time, and
+both are wrong if an untagged whale made the clicks. *(Replaced after review:
+"One of the two credits must be wrong each time.")* A clock taken
 from codas matched on both tags (no click list involved) puts every shared
 train within the clock's error: lags −3.4 to +0.8 ms against an allowance
-of 14.5 ms, and +10.1 to +13.2 ms against 30.6–33.8 ms. So arrival order
-cannot say which wearer made any of them. On 19 March 2015 no train is
-shared. With the two lists covering whole dives, **shared trains appear only
-when the two wearers are within about 17 m in depth** (25 of 137 covered
-blocks within 10 m, 1 of 390 at 10–50 m, 0 of 746 at 50 m or more, over the
-four pairs; 078c enters two of them). They are
+of 14.5 ms, and +10.1 to +13.2 ms against 30.6–33.8 ms. So arrival order,
+with the clock as planned, cannot say which wearer made any of them. On
+119a/b the coda offsets themselves split into clusters as far apart as the
+signal ([after review](#added-after-independent-review-post-hoc)). On 19 March
+2015 no train is shared. With the two lists covering whole dives, **on 090a/b
+and 119a/b shared trains appear only when the two wearers are within about
+17 m in depth** (25 of 71 covered blocks within 10 m, 1 of 200 at 10–50 m,
+0 of 458 at 50 m or more; consecutive blocks are not independent, and the
+frozen rule does not exclude small fragments). *(Replaced after review:
+"(25 of 137 … 0 of 746 at 50 m or more, over the four pairs …)". The 078
+blocks have no positive control.)* They are
 joint descents from 160 to 530 m. In 16 of the 26 shared 30 s blocks the two
 lists are identical.
 
-[Plan](../../experiments/hear-who-copies/plan.md) (first commit) ·
+[Plan as first committed](https://github.com/aklto/whales2human/blob/8b0efa8a0/experiments/hear-who-copies/plan.md) (`8b0efa8a0`; the [current plan](../../experiments/hear-who-copies/plan.md) adds two dated coding notes) ·
+[Review check](../../experiments/hear-who-copies/review_check.py) ([output](../../experiments/hear-who-copies/review-check-output.txt)) ·
 [Scorer](../../experiments/hear-who-copies/score.py) ([output](../../experiments/hear-who-copies/output.txt), [allowance doubled](../../experiments/hear-who-copies/output-e2.txt)) ·
 [Clock table](../../experiments/hear-who-copies/clocks.tsv) ·
 [Post hoc checks and independent recount](../../experiments/hear-who-copies/posthoc.py) ([output](../../experiments/hear-who-copies/posthoc-output.txt)) ·
@@ -135,15 +143,70 @@ list holds the wrong credit is unknown.
   a dictionary coda matcher, least squares for the clock, and lag bins at four
   phases instead of a sliding window. It gives the same clocks, the same 14
   and 12 shared blocks with 446 and 471 clicks, the same lag ranges, depth
-  gaps and zero decoys, 0 decided blocks, and **insufficient**.
+  gaps and zero decoys, 0 decided blocks, and **insufficient**. *Scope, added
+  after review:* it takes K = 6 as given and does not repeat the K choice. It
+  does not recompute the depth check, the bootstrap, the doubled allowance or
+  the covered-click denominators behind the 2.0–3.0 %. It does not require the
+  same `Date` for coda matches, but each pair is one tagging day. It
+  reimplements the plan's definitions, so it checks the calculation, not the
+  design.
+
+## Added after independent review (post hoc)
+
+- **The 119a/b clock is ambiguous by as much as the signal**
+  ([review check](../../experiments/hear-who-copies/review-check-output.txt),
+  label-free). The 75 matched codas lie at 1,976–4,506 s on 119a, ending
+  where the shared descent begins (4,500 s). Against the constant clock their
+  offsets have quartiles of −2.1, 0.0 and +2.2 ms. But 17 of the 75 sit at
+  +10.1 to +12.5 ms, and 4 at −13.8 to −12 ms. The shared trains' lags,
+  +10.1 to +13.2 ms, match that upper cluster. If the main cluster marked the
+  true clock zero, the trains would reach 119b about 12 ms (about 18 m of
+  path) before 119a, and 119a's credits would be the wrong ones. If the upper
+  cluster came from the same source position as the trains, the lag says
+  nothing. Codas carry path differences too, so nothing without labels
+  can choose between these. With the plan's allowance (10 ms path term plus
+  3σ), the 119a/b blocks stay undecided even at the 090a/b σ of 1.5 ms
+  (14.5 ms against 13.2 ms at most). Only an allowance without the path term
+  would decide them. So "the coda clock cannot say whose they are" holds for
+  the clock as planned, not for every clock that could be built from these
+  codas.
+- **Absence at large depth gaps, stated per pair.** Consecutive 30 s blocks
+  are not independent trials. The 0 of 746 counts 294 blocks on 090a/b
+  (3 shared bouts elsewhere on the day), 164 on 119a/b (1 shared bout) and
+  288 on 078. The 078 blocks have no positive control, because no train is
+  shared on 19 March at any depth gap. Their clocks rest on 9 and 4 codas
+  from single bouts, and 078c enters both 078 pairs. A clock break like the
+  11.23 s skip on 091a would hide shared trains on 078, because the scan
+  reaches only ±0.8 s. So the absence is supported on 090a/b and 119a/b only:
+  0 of 458 blocks at gaps of 50 m or more, in a day with 26 shared blocks
+  elsewhere. The 119a/b clock is fitted on 1,976–4,506 s and extrapolated
+  over the day; the scan's ±0.8 s window covers a drift of 10 ppm over about
+  22 h.
+- **The loose screen limits the claim.** P4 shows more real than decoy
+  blocks at 50–150 m on 090a/b (30 against 18.5) and 078a/c (45 against
+  33.5). Read "no shared train at gaps of 50 m or more" as "none that meets
+  the frozen rule (K ≥ 6 and 30 % of the smaller list)". Small shared
+  fragments at large gaps are not excluded.
+- **Block 119a/b at 4,620 s** has n* = 38 with 37 tag-B clicks in the
+  block: one B click just outside the block was matched. It is not counted
+  among the 16 identical blocks.
+- **What the plan knew.** Before the plan, T-1627 had used 119a/b as a
+  positive control at 1870.1711 s, so shared clicks there were expected. The
+  10 ms path term in the allowance comes from T-877's coda depth gaps on these
+  same tags. T-877 had also found no shared coda at gaps of 15 m or more. That
+  made decided blocks at large gaps less likely from the start than the plan
+  assumed.
 
 ## What this shows and what it cannot
 
 - The S429C wearer lists of the Dominica pairs credit some search clicks to
   both wearers. That happens only during joint descents, when the two whales
-  are within about 17 m in depth. At 50 m or more it does not happen once in
-  746 covered blocks. It is the T-1284 trap, now located by depth and
-  measured on a clock taken from codas.
+  are within about 17 m in depth. At 50 m or more no block meets the shared
+  rule on 090a/b or 119a/b (0 of 458 blocks, which are not independent
+  trials). The 288 blocks on 078 cannot show absence, because that date has
+  no positive control. *(Replaced after review: "At 50 m or more it does not
+  happen once in 746 covered blocks.")* It is the T-1284 trap, now located by
+  depth and measured on a clock taken from codas.
 - At those times the coda clock is not precise enough to name the maker.
   The lags are all within 13 ms of the clock, which is about 20 m of path
   difference at most. That fits two whales close together, with the clock's
@@ -154,7 +217,31 @@ list holds the wrong credit is unknown.
 - All three dates were used before. This is a measurement on reused
   recordings, not a replication.
 - The 078 clocks rest on one bout each (9 and 4 codas). That did not
-  matter, because 078 had no shared train at any lag up to ±0.8 s.
+  matter for the verdict, because no 078 block met the shared rule at any lag
+  up to ±0.8 s. It does weaken the 078 absences (see the review section).
+  *(Replaced after review: "That did not matter, because 078 had no shared
+  train at any lag up to ±0.8 s.")*
+
+## Related open pull requests (added after review)
+
+- [#1370](https://github.com/DenisSergeevitch/whales2human/pull/1370)
+  (T-1338 follow-up): the rhythm rule for shared clicks also names a third
+  whale's clicks and needs complete lists. That bears on the next test here.
+  This page does not apply the rule.
+- [#3060](https://github.com/DenisSergeevitch/whales2human/pull/3060): do two
+  tags hear the same interior coda clicks in opposite order? It uses coda
+  marks, where this page uses search-click lists and depth gaps.
+- [#3044](https://github.com/DenisSergeevitch/whales2human/pull/3044):
+  exclusive credit for doubled coda openings, an audit of onset order.
+- [#2885](https://github.com/DenisSergeevitch/whales2human/pull/2885),
+  [#2888](https://github.com/DenisSergeevitch/whales2human/pull/2888) and
+  [#2992](https://github.com/DenisSergeevitch/whales2human/pull/2992): screen
+  or use shared clicks in listener tests (strokes, speed, long returns).
+  They take T-1338's assignments as given. This page says those
+  assignments cannot yet be checked by arrival order on the Dominica pairs.
+- [#3005](https://github.com/DenisSergeevitch/whales2human/pull/3005):
+  which prior caller the next mark names across two tags. It audits
+  coverage, not physical arrival order.
 
 ## Next test
 
