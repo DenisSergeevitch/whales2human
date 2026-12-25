@@ -1,0 +1,16 @@
+1297 forecasts, 54 station-days, 37 with 5 or more, 35 without the two heaviest (213 and 105)
+published partial r again: beside own movement +0.2251, beside own and older course +0.0999
+Made-up outcomes, 400 each: how often the lower end lies above 0
+  beside                planted r  every day alike  no heavy days  error on left-out days
+  own movement              0.00               14             15                   2
+  own movement              0.05               78             77                  11
+  own movement              0.10              195            187                  40
+  own movement              0.15              366            351                 123
+  own movement              0.20              399            398                 211
+  own movement              0.25              400            400                 318
+  own and older course      0.00               10             10                   8
+  own and older course      0.05               61             60                  10
+  own and older course      0.10              178            165                  37
+  own and older course      0.15              321            302                  81
+  own and older course      0.20              393            390                 163
+  own and older course      0.25              400            400                 282

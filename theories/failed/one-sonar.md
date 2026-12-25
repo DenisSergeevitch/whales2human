@@ -81,4 +81,4 @@ Pairs with a measured distance, compared within a few hundred metres and beyond 
 
 ## Sources
 
-Click times: Marques and the tag teams ([S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)), local analysis only, no rows published. Clocks, dives and the rule for shared clicks: @Danikanik, [#1229](https://github.com/DenisSergeevitch/whales2human/pull/1229), with the list of pairs of [#1351](https://github.com/DenisSergeevitch/whales2human/pull/1351). The clock skip of sw15_091a: @lazarevtill, [#429](https://github.com/DenisSergeevitch/whales2human/pull/429).
+Click times: Marques and the tag teams ([S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)), local analysis only, no rows published. Clocks, dives and the rule for shared clicks: @gulldan, [#1229](https://github.com/DenisSergeevitch/whales2human/pull/1229), with the list of pairs of [#1351](https://github.com/DenisSergeevitch/whales2human/pull/1351). The clock skip of sw15_091a: @lazarevtill, [#429](https://github.com/DenisSergeevitch/whales2human/pull/429).

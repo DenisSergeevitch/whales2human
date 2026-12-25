@@ -1,0 +1,12 @@
+published recipe and same-place rule, 200 made-up samples of 7 dolphins each
+planted link | recipe interval below 0 | median recipe slope | verdicts of the same-place rule
+  0.0, speeds up along the buzz | 1.00 | -0.54 | {'one course is enough': 199, 'faster from the start': 1}
+  0.0, steady buzz | 0.02 | -0.00 | {'not shown inside dolphins': 199, 'faster from the start': 1}
+ -0.1, speeds up along the buzz | 1.00 | -0.55 | {'faster from the start': 80, 'one course is enough': 113, 'undecided': 7}
+ -0.2, speeds up along the buzz | 1.00 | -0.56 | {'faster from the start': 172, 'undecided': 8, 'one course is enough': 20}
+ -0.3, speeds up along the buzz | 1.00 | -0.56 | {'faster from the start': 195, 'undecided': 4, 'one course is enough': 1}
+ -0.2, steady buzz | 1.00 | -0.41 | {'faster from the start': 195, 'not shown inside dolphins': 5}
+placing the sounds: 40 samples each
+absent share in buzzes 0.94, in bursts 0.00, decoys 0.09 | placed: buzzes 0.94, bursts 0.00 | {'hunting buzzes': 40}
+present share in buzzes 0.92, in bursts 0.04, decoys 0.09 | placed: buzzes 0.96, bursts 0.97 | {'hunting buzzes': 40}
+only share in buzzes 0.00, in bursts 0.95, decoys 0.00 | placed: buzzes 0.00, bursts 0.95 | {'the label holds': 40}
