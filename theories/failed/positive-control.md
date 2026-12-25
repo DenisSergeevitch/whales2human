@@ -53,7 +53,7 @@ These checks were added after the planned result. They are not a test.
 
 [T-1417](continuous-pos-control.md) tests a non-eligibility-gated 1-step autoregressive and depth-kinematic model across three disjoint collections (S23, S148M 2016–2017, S160W): coverage reaches **98/99 active runs (97/97 observable starts)** and quiet-period placebo bias is removed (FPR **0/1000** pooled), yet flat-pass detection misses the frozen gate (`O/E 0.9316`, −6.8% vs `1.00`, ~12.0% propagated buzz deletion; boot95 `0.8155–1.0229`, `ΔLL −0.00195`) against `N = 28` propagated `MDE80` of **25.3% buzz deletion (`O/E 0.831`, −16.9%)** on shorter 51.25-min/cluster power windows (vs 122.21 min/cluster in real exposures). **No positive control has passed yet**; dose dilution is a post hoc hypothesis, and these three datasets cannot be fresh evidence for a dose-gated test.
 
-[T-2672](killer-whale-visits.md) looked for a natural control: sperm whale clicks at a recorder off Alaska after real killer whale calls. No clear silence was seen, and the test could not decide. It gives no known reaction to calibrate a listener test.
+[T-2672](killer-whale-visits.md) looked for a natural control: sperm whale clicks at a recorder off Alaska after real killer whale calls. No clear silence was seen, and the test could not decide. It gives no known reaction to calibrate a listener test. [T-2801](fishing-ship-neighbours.md) asked the same of people who watch from fishing ships off Chile. Again no clear reaction: 10% of the sperm whale notes missing over the next three days (−3 to +22%), and a line gets only one note, so a short absence cannot be seen.
 
 ## Rate-model follow-up in #449
 

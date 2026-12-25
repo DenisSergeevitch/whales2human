@@ -54376,3 +54376,25 @@ python3 -I $E/corrections.py $E/leaps.py $D trial 400
 
 Expect `chances  191 days 20  started 0.115  expected 0.107` and `VERDICT NO`. The score takes seconds, made-up worlds some minutes. Fixed seeds, no manual step. `after.txt` prints 7 of 8 for groups noted by two teams, which counts three events twice. Use the 4 of 5 of `corrections.txt`.
 
+## T-2801 Sperm whales, killer whales and a fishing ship
+
+[Result](../theories/failed/fishing-ship-neighbours.md) · [plan and later notes](fishing-ship-neighbours/plan.md) · [reads the table](fishing-ship-neighbours/lines.py) · [program](fishing-ship-neighbours/stay.py), [counts](fishing-ship-neighbours/counts_utc.txt), [score](fishing-ship-neighbours/score_named.txt), [made-up worlds](fishing-ship-neighbours/trials_utc.txt) · [without the rows marked absent](fishing-ship-neighbours/score_present.txt), [counts](fishing-ship-neighbours/counts_present.txt) · [checks after the score](fishing-ship-neighbours/after.py), [output](fishing-ship-neighbours/after_named.txt) · [reviewer's count](fishing-ship-neighbours/check.py), [output](fishing-ship-neighbours/check.txt), [probes](fishing-ship-neighbours/check_same_trip.py), [output](fishing-ship-neighbours/check_same_trip.txt)
+
+The input is version 1.5 of [S2801C](../SOURCES.md#s2801c-fishery-observers-off-chile), 94 MB, kept outside the repository. SHA-256 `251c84804d99b98b2a6f2d1b1cc9106ddc608f987abbf788a72457725d6ce3dd`. Python 3 with numpy.
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+E=experiments/fishing-ship-neighbours
+curl -L -o dwca-v1.5.zip "https://gbif-chile.mma.gob.cl/ipt/archive.do?r=asipa_demersales&v=1.5"
+python3 -I $E/lines.py dwca-v1.5.zip lines.tsv
+python3 -I $E/lines.py dwca-v1.5.zip present.tsv present
+python3 -I $E/stay.py count lines.tsv
+python3 -I $E/stay.py score lines.tsv
+python3 -I $E/stay.py score present.tsv
+python3 -I $E/stay.py trial lines.tsv 200
+python3 -I $E/after.py lines.tsv
+python3 -I $E/check.py dwca-v1.5.zip
+python3 -I $E/check_same_trip.py lines.tsv
+```
+
+`lines.tsv` has SHA-256 `dc81487503338b3efbec09d2acccad1644ab317d2051979ab2094affe93bcb43`, `present.tsv` `681e63613663164a79f13c5bf97fb5f5d3827ae531e77dc95b7394fbb1452cb3`. Expect `missing +0.10 (-0.03 to +0.22)` and `VERDICT over the next 72 h: NO | at the arrival line: MORE`. The score takes 15 seconds, trials and `after.py` about 20 minutes each. Fixed seeds, no manual step. `counts.txt`, `score.txt` and `trials.txt` are the first outputs in the local time of one computer and do not come again. `score_utc.txt` and `after.txt` were printed before the case "more" had a name: `score_utc.txt` has the same numbers and says `NOT FEWER` at the arrival line.
