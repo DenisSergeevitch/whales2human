@@ -48,6 +48,24 @@ python3 -IB experiments/pacific-sunrise/check.py \
 
 Expect: `VERDICT: FAIL` (`2,519` effort-eligible days, `before=0.03235, dawn=0.03280, after=0.03938, pct_vs_mid=-8.54% [-18.80, +2.17], p_vs_mid=0.0553, pct_vs_before=+1.38% p=0.5896, pct_vs_after=-16.70% p=0.0022`; `fixed_utc_1400=-14.98%`; `sunset=+6.59%`; `SDCLDE15` upper `n=10, +12.59%` after `DCPP-C` coordinate fix [pre-fix `+8.57%`]; `check.py`: `VERIFY: PASS`, Spencer 1971 raw cross-check `vs_mid=-8.02%`).
 
+## Paired spacing
+
+[T-2913 result](../theories/failed/paired-spacing.md) · [Frozen plan](paired-spacing-plan.md) · [Alaska archive replay](paired-spacing-archive.md)
+
+Use the [paired swing download](#paired-swing) with the S19A CSV and
+S06 v2 `sw15_<tag>prh10.mat` for 078a, 078c, 090a, 090b, 091a and 091b
+flat in external directory D. Hashes checked. Python 3.13.18, NumPy
+2.5.5 and SciPy 1.18.1. No manual matching.
+
+```sh
+python3 -I experiments/test_paired_spacing.py
+python3 -I experiments/paired_spacing.py "$D" > "$D/spacing.txt"
+grep -E '^(pooled |verdict)' "$D/spacing.txt"
+```
+
+Expect five tests and first pooled row beginning `pooled 57 35 22 22 22 13`,
+then seven reruns and `verdict retire`.
+
 ## Ascent vs. descent transit click-pause asymmetry across seven regions (`S429C`)
 
 [T-2960 result](../theories/current/s429c-ascent-descent-pause-asymmetry.md) · [Frozen plan](s429c-ascent-descent-pause-asymmetry/plan.md)
@@ -218,6 +236,67 @@ Expect nine tests and first overall row beginning
 `overall 102 29 42 13 60 29 0.360230122`, then eight reruns and
 `verdict retire`. Errors are in metres. Use the case header for the
 per-call columns and the summary header for the aggregate rows.
+
+## Paired recent
+
+[T-2915 result](../theories/failed/paired-recent.md) · [Frozen plan](paired-recent-plan.md) · [Bahamas release check](paired-recent-archive.md)
+
+Use the [paired swing download](#paired-swing) with the S19A CSV and
+S06 v2 `sw15_<tag>prh10.mat` for 078a, 078c, 090a, 090b, 091a and 091b
+flat in external directory D. Hashes checked. Python 3.13.18, NumPy
+2.5.5 and SciPy 1.18.1. No manual matching.
+
+```sh
+python3 -I experiments/test_paired_recent.py
+python3 -I experiments/paired_recent.py "$D" > "$D/recent.txt"
+grep -E '^(overall 123 |verdict)' "$D/recent.txt"
+```
+
+Expect five tests, first overall errors .28012 and .29473 m,
+seven reruns and `verdict retire`.
+
+For the extra comparison after scoring, use
+[the earlier replay](https://github.com/loglapa/whales2human/blob/2a984d90f1ea12d9f7dbd13c0734a658b43bac53/experiments/README.md#paired-spacing)
+in its own checkout with the same D. Join its main mixed cases
+by CSV lines. Expect 57 cases, eight groups and errors .43976,
+.40176, .37161, .36333 and .38357 m.
+
+```sh
+python3 -I - "$D/recent.txt" "$D/spacing.txt" <<'PY'
+from ast import literal_eval
+from collections import defaultdict
+import sys
+import numpy as np
+
+def cases(path):
+    for line in open(path):
+        if line.startswith("scenario ") and line.split()[1] != "main":
+            break
+        if line.startswith("case "):
+            yield line
+
+errors = {}
+for line in cases(sys.argv[1]):
+    pair = literal_eval(line[5:].split(" later_lines")[0])["lines"]
+    e = literal_eval(line.split(" errors ")[1].split(" gain ")[0])
+    errors[pair] = [e[k] for k in ("stale","stale_step","c","step","zero")]
+
+cells = defaultdict(lambda: defaultdict(list))
+for line in cases(sys.argv[2]):
+    r = line.split()
+    if r[1] == "A" or r[11] == "None":
+        continue
+    e = errors[int(r[2]), int(r[4])]
+    assert np.allclose(e[:2], [float(r[32]), float(r[34])])
+    cells[r[3], r[9]][r[10]].append(e)
+dates = defaultdict(list)
+for (tag, pos), groups in cells.items():
+    assert len(groups) == 2
+    dates[tag[:3]].append(np.mean([np.mean(g, axis=0) for g in groups.values()], axis=0))
+print(sum(len(g) for c in cells.values() for g in c.values()), len(cells))
+print(np.mean([np.mean(d, axis=0) for d in dates.values()], axis=0))
+PY
+```
 
 ## Paired context
 
@@ -38354,6 +38433,8 @@ Expect a corrected equal-date gain of **+0.01282** (7/7 dates), p = 0.0070 (shuf
 
 [T-2712 · Test the fitted rule on shared pace without copying](shared-tempo-audit/README.md#replay) · [Results and controls](shared-tempo-audit/README.md#results). [Pre-return forecast with prior movement](shared-tempo-audit/field-result.md) · [Replay and second calculation](shared-tempo-audit/field-result.md#replay).
 
+[T-2914 · The middle click](second-click-forecast/README.md#replay) · [Result](../theories/failed/second-click-forecast.md) · [The number and placement of starts](second-click-forecast/README.md#count-versus-placement)
+
 For the [transfer](../theories/current/tempo-following.md#transfer-to-three-new-dates), put the S19A table in `$D/S88A` and the 27 May worksheets in `$D/S04` as listed above, install `xlrd==2.0.2` and add `--transfer "$D"`. Expect `transfer equal-date gain +0.00204; positive on 3/3 dates; p against no-effect simulations = 0.0030 (threshold 0.0125); verdict: SUPPORT`. Add `--rec-start` to let the baseline know when the marks began. The p-value, verdict and power lines are not calibrated and support nothing. The independent recount is `python3 -I experiments/transfer_check.py "$D"` (needs xlrd).
 
 ## Coda 1598
@@ -55867,6 +55948,30 @@ Expect `chances  191 days 20  started 0.115  expected 0.107` and `VERDICT NO`. T
 
 ## T-2022 · The moment or the hour
 [Report and commands](together-or-hour/README.md) · [Plan](together-or-hour/plan.md). Checked-in tables only, no audio. Expect +0.033 (−0.052 to +0.118).
+
+## T-2918 Svalbard clock
+
+[Result](../theories/failed/svalbard-clock.md) · [plan](svalbard-clock/plan.md) · [program](svalbard-clock/score.py), [output](svalbard-clock/result.json) · [made-up tables](svalbard-clock/made_up.py), [error rates](svalbard-clock/error-rates.txt) · [second program](svalbard-clock/second.py), [output](svalbard-clock/second.txt) · [after the score](svalbard-clock/after.py), [output](svalbard-clock/after.txt) · [one row per day](svalbard-clock/days.csv). Python 3 with NumPy and SciPy.
+
+The input is `sperm_whale_vocal_presence_all_locations.xlsx` (5.6 MB) of [S2918S](../SOURCES.md#s2918s-svalbard-hours-with-sperm-whales), kept outside the repository. SHA-256 `b35de706a4ab89019afe37ff5c33139ce856267e5fbae0b97d6b21575196da4f`. [inputs.sha256](svalbard-clock/inputs.sha256) also lists the Alaska rows behind the made-up tables and the appendix and two figures of the paper and the metadata sheets of the two recorders, which we read after the score. The rules of the plan stand as they were. [Corrections](svalbard-clock/plan.md#corrections-after-the-score) are added below them. In the outputs "recorded" means "in the table", not that a recorder ran only then, and a "visit" is a sequence of hours with clicks, not a known stay of a whale.
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+E=experiments/svalbard-clock
+X=sperm_whale_vocal_presence_all_locations.xlsx
+python3 -I $E/score.py $X
+python3 -I $E/second.py $X
+python3 -I $E/after.py $X days.csv
+python3 -I $E/hours.py $X > hours.csv
+python3 -I $E/made_up.py hours.csv experiments/killer-whale-visits/hourly rates 101 600     # first half of error-rates.txt
+python3 -I $E/made_up.py hours.csv experiments/killer-whale-visits/hourly rates 102 600     # second half; the page gives the mean of both
+```
+
+Expect `"odds ratio": 0.5876637093367132` first and `"reading": "Reversed: heard more around midnight while day and night alternate."`. The score takes seconds, the made-up tables some minutes. Fixed seeds, no manual step. `days.csv` is enough to recompute the main number without the download.
+
+## T-2916 — First coda gap and listener movement
+
+[Failed prediction](../theories/failed/gulf-gap-listener.md), [frozen plan](gulf-gap-listener/plan.md), [code](gulf-gap-listener/test.py), [score](gulf-gap-listener/result.json), [independent recount](gulf-gap-listener/recount.py) and [output](gulf-gap-listener/recount.json), [post-score connected-week check](gulf-gap-listener/component.py) and [output](gulf-gap-listener/component_sensitivity.json). Python 3.12.16 / NumPy 2.3.5; four input CSVs from @Tenischev's #2886 pinned in plan, outside repository. `OPENBLAS_NUM_THREADS=1 python3 -I experiments/gulf-gap-listener/test.py INPUT_DIR`; expect 190 calls, 298 lines, baseline 0.1454428900, added 0.1475148310, positive false. See report for other two replay commands. This is shared-encounter derived table reuse, not raw-audio or independent biological analysis.
 
 ## T-2865 Would our rules notice whales that went quiet
 
