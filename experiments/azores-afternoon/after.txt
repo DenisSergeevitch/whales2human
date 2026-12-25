@@ -1,0 +1,87 @@
+1. THE WORDS IN THE SECOND TABLE (rule fixed in the plan's note before this was seen)
+resting or socialising named                                    2.00 (1.35 to 3.09) |  296 strata  296 dates | 58/650 8.9% before noon, 79/590 13.4% after 14:00
+fluke, mid-water dive or foraging named                         0.60 (0.38 to 0.94) |  296 strata  296 dates | 553/650 85.1% before noon, 488/590 82.7% after 14:00
+common dolphins: resting or socialising named                   1.91 (1.36 to 2.84) |  494 strata  494 dates | 105/756 13.9% before noon, 139/672 20.7% after 14:00
+
+2. How firm is the lead in the words, MONICET
+as planned                                                      1.48 (1.17 to 1.88) |  704 strata  512 dates | 309/1554 19.9% before noon, 358/1547 23.1% after 14:00
+   halves swapped by chance are as strong in 0.0030
+foraging                                                        0.81 (0.66 to 0.98) |  704 strata  512 dates | 800/1554 51.5% before noon, 748/1547 48.4% after 14:00
+travelling                                                      0.90 (0.73 to 1.13) |  704 strata  512 dates | 445/1554 28.6% before noon, 441/1547 28.5% after 14:00
+resting                                                         1.25 (0.96 to 1.68) |  704 strata  512 dates | 198/1554 12.7% before noon, 212/1547 13.7% after 14:00
+socialising                                                     1.52 (1.13 to 2.09) |  704 strata  512 dates | 111/1554 7.1% before noon, 146/1547 9.4% after 14:00
+   without one: lowest [('month 6', 1.34), ('firm no. 3', 1.37), ('Sao Miguel', 1.41), ('firm no. 6', 1.41)] highest [('year 2019', 1.58), ('month 5', 1.6)]
+days with one half only                                         1.10 (0.82 to 1.45) |  189 strata   80 dates | 355/1777 20.0% before noon, 204/922 22.1% after 14:00
+afternoon against the next morning                              1.27 (0.98 to 1.65) |  560 strata  419 dates | 226/1226 18.4% before noon, 266/1225 21.7% after 14:00
+12 to 15 h against 9 to 12 h                                    1.13 (0.83 to 1.57) |  412 strata  359 dates | 238/814 29.2% before noon, 229/645 35.5% after 14:00
+15 to 18 h against 9 to 12 h                                    1.78 (1.29 to 2.57) |  497 strata  382 dates | 179/1182 15.1% before noon, 226/1128 20.0% after 14:00
+18 to 22 h against 9 to 12 h                                    0.64 (0.14 to 2.38) |   39 strata   38 dates | 12/86 14.0% before noon, 10/71 14.1% after 14:00
+one to three whales                                             1.38 (0.99 to 2.03) |  499 strata  400 dates | 193/1204 16.0% before noon, 201/1157 17.4% after 14:00
+four or more whales                                             2.05 (1.00 to 4.19) |  103 strata  101 dates | 46/112 41.1% before noon, 66/121 54.5% after 14:00
+2009 to 2016                                                    1.48 (1.01 to 2.17) |  265 strata  227 dates | 145/610 23.8% before noon, 150/569 26.4% after 14:00
+2017 to 2020                                                    1.48 (1.12 to 2.02) |  439 strata  285 dates | 164/944 17.4% before noon, 208/978 21.3% after 14:00
+Sao Miguel                                                      1.51 (1.14 to 2.02) |  421 strata  327 dates | 240/770 31.2% before noon, 271/723 37.5% after 14:00
+Pico and Faial                                                  1.40 (0.89 to 2.49) |  279 strata  256 dates | 67/778 8.6% before noon, 85/815 10.4% after 14:00
+first meeting of each trip                                      1.41 (1.04 to 1.94) |  646 strata  476 dates | 156/650 24.0% before noon, 202/687 29.4% after 14:00
+compared only among meetings of like size (1, 2-3, 4+)          1.43 (1.02 to 2.09) |  584 strata  404 dates | 174/1038 16.8% before noon, 203/1011 20.1% after 14:00
+common dolphins: resting or socialising                         1.40 (1.09 to 1.82) |  614 strata  500 dates | 231/888 26.0% before noon, 244/822 29.7% after 14:00
+common dolphins: resting                                        1.71 (0.98 to 3.22) |  614 strata  500 dates | 41/888 4.6% before noon, 46/822 5.6% after 14:00
+risso dolphins: resting or socialising                          1.73 (0.98 to 3.41) |  150 strata  143 dates | 57/176 32.4% before noon, 75/182 41.2% after 14:00
+risso dolphins: resting                                         0.99 (0.32 to 3.47) |  150 strata  143 dates | 11/176 6.2% before noon, 12/182 6.6% after 14:00
+bottlenose dolphins: resting or socialising                     0.99 (0.67 to 1.51) |  237 strata  220 dates | 117/271 43.2% before noon, 114/264 43.2% after 14:00
+bottlenose dolphins: resting                                    0.44 (0.14 to 1.00) |  237 strata  220 dates | 21/271 7.7% before noon, 12/264 4.5% after 14:00
+spotted dolphins: resting or socialising                        1.13 (0.79 to 1.64) |  330 strata  268 dates | 126/432 29.2% before noon, 137/460 29.8% after 14:00
+spotted dolphins: resting                                       0.44 (0.13 to 1.02) |  330 strata  268 dates | 14/432 3.2% before noon, 6/460 1.3% after 14:00
+   states where there is one: 1593 of 1694 meetings before noon, 1571 of 1683 after 14:00
+
+3. Four or more ADULTS
+adults, planned row                                             1.61 (1.02 to 2.63) |  320 strata  271 dates | 45/772 5.8% before noon, 70/760 9.2% after 14:00
+   halves swapped by chance are as strong in 0.0510
+the same meetings, all whales                                   1.29 (0.92 to 1.84) |  320 strata  271 dates | 91/772 11.8% before noon, 115/760 15.1% after 14:00
+meetings where adults were not counted, all whales              1.04 (0.69 to 1.57) |  361 strata  310 dates | 97/674 14.4% before noon, 109/695 15.7% after 14:00
+are adults counted? share of all meetings                       0.91 (0.69 to 1.21) |  756 strata  537 dates | 883/1694 52.1% before noon, 864/1683 51.3% after 14:00
+are adults counted? share of big meetings                       0.85 (0.38 to 1.79) |  110 strata  108 dates | 60/120 50.0% before noon, 63/132 47.7% after 14:00
+of all meetings, 4 or more adults written down                  1.47 (0.97 to 2.27) |  756 strata  537 dates | 53/1694 3.1% before noon, 77/1683 4.6% after 14:00
+days with one half only                                         0.64 (0.34 to 1.13) |  102 strata   60 dates | 70/1111 6.3% before noon, 38/560 6.8% after 14:00
+afternoon against the next morning                              0.97 (0.58 to 1.61) |  272 strata  235 dates | 55/651 8.4% before noon, 59/640 9.2% after 14:00
+
+4. The dolphins fall. Is a rise of the sperm whales hidden by crews that count fewer?
+dolphins, planned control                                       0.72 (0.54 to 0.95) |  817 strata  610 dates | 196/1150 17.0% before noon, 151/1085 13.9% after 14:00
+sperm whales over dolphins 1.51 (1.04 to 2.20)
+Risso's 8 or more, common 20 or more                            1.09 (0.87 to 1.36) |  817 strata  610 dates | 768/1150 66.8% before noon, 752/1085 69.3% after 14:00
+Risso's 10 or more, common 30 or more                           1.04 (0.84 to 1.27) |  817 strata  610 dates | 589/1150 51.2% before noon, 575/1085 53.0% after 14:00
+Risso's 15 or more, common 40 or more                           0.97 (0.79 to 1.19) |  817 strata  610 dates | 434/1150 37.7% before noon, 408/1085 37.6% after 14:00
+Risso's 20 or more, common 50 or more                           0.86 (0.70 to 1.06) |  817 strata  610 dates | 338/1150 29.4% before noon, 298/1085 27.5% after 14:00
+Risso's 24 or more, common 70 or more                           0.72 (0.54 to 0.96) |  817 strata  610 dates | 196/1150 17.0% before noon, 151/1085 13.9% after 14:00
+Risso's 30 or more, common 100 or more                          0.70 (0.52 to 0.94) |  817 strata  610 dates | 147/1150 12.8% before noon, 113/1085 10.4% after 14:00
+Risso's 40 or more, common 150 or more                          0.56 (0.32 to 0.91) |  817 strata  610 dates | 57/1150 5.0% before noon, 40/1085 3.7% after 14:00
+risso, days with one half only                                  0.65 (0.37 to 1.16) |  110 strata   59 dates | 46/422 10.9% before noon, 19/249 7.6% after 14:00
+common, days with one half only                                 0.68 (0.48 to 0.97) |  214 strata   91 dates | 238/1577 15.1% before noon, 85/686 12.4% after 14:00
+sperm whales if afternoon crews had written down only a part f of the whales (numbers divided by f, rounded by chance, 40 tries):
+   f 0.95: sperm whales 1.23 (0.95 to 1.55), dolphins 0.72
+   f 0.93: sperm whales 1.30 (1.01 to 1.63), dolphins 0.72
+   f 0.90: sperm whales 1.41 (1.09 to 1.76), dolphins 0.72
+   f 0.85: sperm whales 1.60 (1.25 to 2.00), dolphins 1.06
+   f 0.80: sperm whales 1.86 (1.46 to 2.34), dolphins 1.32
+
+5. The main row by other ways
+halves swapped by chance are as strong in 0.5056
+main                                                            1.09 (0.85 to 1.39) |  756 strata  537 dates | 240/1694 14.2% before noon, 270/1683 16.0% after 14:00
+both tables joined                                              1.14 (0.91 to 1.42) | 1101 strata  717 dates | 317/2448 12.9% before noon, 355/2362 15.0% after 14:00
+pairs by "any big meeting": morning only 103, afternoon only 120, both 110, none 423; ratio 1.17
+conditional logistic regression, pairs as strata: 1.10
+
+6. Words: whales or crews?
+second table, halves swapped by chance are as strong in 0.0025
+MONICET, sperm whales over common dolphins                      1.05 (0.73 to 1.47)
+MONICET, sperm whales over four kinds of dolphins               1.17 (0.88 to 1.57)
+second table, sperm whales over common dolphins                 1.04 (0.61 to 1.81)
+second table, days with one half only                           1.12 (0.61 to 2.02) |   73 strata   73 dates | 47/528 8.9% before noon, 32/310 10.3% after 14:00
+second table, afternoon against the next morning                1.60 (1.01 to 2.62) |  196 strata  196 dates | 38/442 8.6% before noon, 45/372 12.1% after 14:00
+MONICET, common dolphins, days with one half only               0.97 (0.71 to 1.29) |  211 strata   91 dates | 516/1500 34.4% before noon, 194/657 29.5% after 14:00
+second table, dates that MONICET does not use there             2.67 (1.51 to 5.42) |  172 strata  172 dates | 32/380 8.4% before noon, 47/353 13.3% after 14:00
+second table, resting named                                     2.05 (0.77 to 8.14) |  296 strata  296 dates | 12/650 1.8% before noon, 14/590 2.4% after 14:00
+second table, socialising named                                 1.84 (1.20 to 2.94) |  296 strata  296 dates | 47/650 7.2% before noon, 65/590 11.0% after 14:00
+second table, logging named                                     0.70 (0.52 to 0.94) |  296 strata  296 dates | 432/650 66.5% before noon, 347/590 58.8% after 14:00
+second table, one to three whales                               1.87 (1.05 to 3.76) |  229 strata  229 dates | 32/524 6.1% before noon, 40/472 8.5% after 14:00
+meetings with words, second table: 2321 of 2616

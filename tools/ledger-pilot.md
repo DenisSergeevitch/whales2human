@@ -22,12 +22,14 @@ Every research PR currently appends to `DISCOVERY_REVIEWS.md`, `LOG.md`, `SOURCE
    - Usable immediately on the current workflow. Verifies that PR `#<N>` has exactly one entry in `DISCOVERY_REVIEWS.md`, one 8-column row in `LOG.md` `## Contributions`, and one 4-column row in `SOURCES.md` `## Use log` (before `## Which recordings overlap`), plus 4-column validity for any `LOG.md` `## Open tracks` row matching the PR.
    - Also walks up each matched row's contiguous pipe block in `LOG.md` and `SOURCES.md`, and (with `--base`) validates **every** pipe block and data row in any modified index table (`theories/failed/README.md` 3 columns, `theories/current/README.md` 2 columns, `discoveries/README.md` 4 columns) to confirm expected column counts and a valid GFM header + `---` separator (catching both malformed edits and blank lines inserted above unchanged rows).
    - With `--base <ref>`, also verifies every relative local Markdown link in non-ledger `.md` files changed by the branch.
+4. **Read-only repo-wide table check (`check-tables [--only FILTER]`):**
+   - Audits every pipe block and data row across all 5 shared ledger/index files (`discoveries/README.md` 4 cols, `theories/current/README.md` 2 cols, `theories/failed/README.md` 3 cols, `LOG.md` `## Open tracks` 4 cols and `## Contributions` 8 cols, `SOURCES.md` `## Use log` 4 cols) for detached blocks and wrong column widths.
 
 ## Who runs `build` and when (and current status)
 
 - **Contributors never run `build` or commit compiled ledger outputs on PR branches.** Committing compiled outputs on PR branches would reintroduce the exact same append-only merge conflicts. Under the pilot, a contributor would only add/update `records/{reviews,log,sources,failed,experiments}/<PR>.md` and run `validate` (plus `preflight`).
 - **The maintainer (or a post-merge workflow on `main`) runs `build` on `main` after merging a PR**, committing the regenerated combined blocks once on `main` so readers always have a single authoritative combined history.
-- **Current status:** Until the maintainer updates `AGENTS.md` to adopt this pilot, a fragment file alone does **not** meet the current three-record merge requirement in `AGENTS.md`. Meanwhile, both `preflight` and `audit` work immediately as read-only checks on the current workflow.
+- **Current status:** Until the maintainer updates `AGENTS.md` to adopt this pilot, a fragment file alone does **not** meet the current three-record merge requirement in `AGENTS.md`. Meanwhile, `preflight`, `audit`, and `check-tables` work immediately as read-only checks on the current workflow.
 
 ## Check from the repository root
 
@@ -35,4 +37,5 @@ Every research PR currently appends to `DISCOVERY_REVIEWS.md`, `LOG.md`, `SOURCE
 python3 -I tools/test_ledger_pilot.py
 python3 -I tools/ledger_pilot.py preflight --base main --head HEAD
 python3 -I tools/ledger_pilot.py audit --pr 1290
+python3 -I tools/ledger_pilot.py check-tables
 ```

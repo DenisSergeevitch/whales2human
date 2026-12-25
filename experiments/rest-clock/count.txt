@@ -1,0 +1,11 @@
+                tags  dates  rests  moments   old  old rests  old dates
+sea                                                                    
+Azores            26     23    288     5729  3090         67         19
+Delaware           6      4     13      121     0          0          0
+Dominica          31     18    191     3901  1865         89         17
+Gulf of Mexico    20     16    115     2221  1153         25          8
+Kaikoura           5      4     18      287    96         11          3
+Mediterranean      7      4     42      324    11          4          2
+Norway             9      9    121      915   409          9          5
+788 rests of 104 tags on 78 dates, 13498 moments; with 20 minutes or more: 205 rests of 70 tags on 54 dates
+rests with clicks inside that made no hunt: 18
