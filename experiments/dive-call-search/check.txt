@@ -8,8 +8,43 @@ sea, similarity .55 or more: moments won by a diving call v its decoy
   reef           418.9 h   1315 v 1197
   sanct            8.6 h      0 v 0
   train           11.3 h      3 v 1
-  ratio gulf: 1.98, days redrawn 1.54 to 2.47 (295 days or files with a match)
-  ratio dolphins: 1.81, days redrawn 1.55 to 5.50 (15 days or files with a match)
+  Gulf: 840 v 425, ratio 1.98, days redrawn 1.54 to 2.47 (295 days with a match)
+  Palmyra 2006: 11.7 h, 16 days, 611 v 342
+  Palmyra 2006: 611 v 342, ratio 1.79, days redrawn 1.49 to 2.16 (16 days with a match)
+    days on which diving calls won more often: 14
+  Palmyra 2007: 14.8 h, 11 days, 7 v 3
+  other dolphins: 5.7 h, 14 days, 15 v 5
+marked calls found, without calls that the patterns came from
+  first  half, chosen      at  1 false per 100 h, all: 38 of 57
+  first  half, chosen      at  1 false per 100 h, everything else: 36 of 46
+  first  half, chosen      at  1 false per 100 h, short clips: 2 of 11
+  first  half, chosen      at  7 false per 100 h, all: 44 of 57
+  first  half, chosen      at  7 false per 100 h, everything else: 40 of 46
+  first  half, chosen      at  7 false per 100 h, short clips: 4 of 11
+  first  half, chosen      at 10 false per 100 h, all: 45 of 57
+  first  half, chosen      at 10 false per 100 h, everything else: 40 of 46
+  first  half, chosen      at 10 false per 100 h, short clips: 5 of 11
+  first  half, full scan   at  1 false per 100 h, all: 17 of 57
+  first  half, full scan   at  7 false per 100 h, all: 24 of 57
+  first  half, full scan   at 10 false per 100 h, all: 27 of 57
+  first  half, rhythm only at  1 false per 100 h, all: 23 of 57
+  first  half, rhythm only at  7 false per 100 h, all: 30 of 57
+  first  half, rhythm only at 10 false per 100 h, all: 30 of 57
+  second half, chosen      at  1 false per 100 h, all: 26 of 64
+  second half, chosen      at  1 false per 100 h, everything else: 26 of 43
+  second half, chosen      at  1 false per 100 h, short clips: 0 of 21
+  second half, chosen      at  7 false per 100 h, all: 30 of 64
+  second half, chosen      at  7 false per 100 h, everything else: 29 of 43
+  second half, chosen      at  7 false per 100 h, short clips: 1 of 21
+  second half, chosen      at 10 false per 100 h, all: 31 of 64
+  second half, chosen      at 10 false per 100 h, everything else: 29 of 43
+  second half, chosen      at 10 false per 100 h, short clips: 2 of 21
+  second half, full scan   at  1 false per 100 h, all: 19 of 64
+  second half, full scan   at  7 false per 100 h, all: 21 of 64
+  second half, full scan   at 10 false per 100 h, all: 21 of 64
+  second half, rhythm only at  1 false per 100 h, all: 23 of 64
+  second half, rhythm only at  7 false per 100 h, all: 26 of 64
+  second half, rhythm only at 10 false per 100 h, all: 26 of 64
 last test: 64 marked quick fives, 10 recordings; print 30, rhythm search 35, both 23
   print less rhythm search -0.08, recordings redrawn -0.24 to +0.11
 best setting on the first half: {'window_s': '0.48', 'start_every': 'click', 'bits': '200', 'scaled_by_background': 'True', 'pattern': 'both', 'found': '0.836', 'found_without_copies': '0.789'}

@@ -1,5 +1,7 @@
 # Plan and method
 
+> Added 25 December 2026, after review: the rhythm-only setting that this plan promised beside the other two is now reported, in [halves.csv](halves.csv) and on the page. It had been scored with them and left out of the first version.
+
 **Exploratory.** This plan was written on our own computer on 24 December 2026 and is first public here, after the results were known. The rhythm search had failed before it was written. Two things were fixed before they were scored: the setting of the last test (B, half 2) and the decoys of the full scan (C). Changes are dated below. "User" is the owner, @crimeacs. PLAN.md is the earlier rhythm search, described in [README](README.md#the-earlier-rhythm-search).
 
 
