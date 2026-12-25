@@ -56,3 +56,9 @@ Scored once by `score.py score`. The program was tried on made-up tables only, a
 - **One whale heard again,** on its next dive. Likely in part, and this test cannot remove it. A yes then means "the pace of the hours", not "of another whale".
 - **Machines** tick for days. They raise the day pairs too, which is what B is for. Rows steadier than 1.2% are left out by rule 2.
 - **Few weeks with many pairs.** Weeks are drawn, not pairs, and every place is left out once.
+
+## Added on 25 December 2026 while the sound was being read, before any pace was compared or shown
+
+**A second pass.** With half of the files read, 36,440 looks had given 128 paces and 24 near pairs, too few for a verdict. So the program goes back: up to 3 hours 10 minutes before and after every look *with a row*, it also looks at every full ten minutes that is not a half hour, or at the next sound within 4 minutes. A second-pass look closer than 4 minutes to one already kept is dropped. All other rules stay. Whether a place is read more closely depends on whether clicks are heard and never on their pace. Counting rows, not paces, also keeps the choice free of what the first pass measured.
+
+Several pieces can now come from one dive. The weights of rule 6 and the drawing of whole weeks in rule 7 are there for that: more pieces make a visit better measured, but they do not make it two visits.

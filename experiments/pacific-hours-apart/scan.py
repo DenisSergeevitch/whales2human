@@ -2,10 +2,12 @@
 
     python3 -I scan.py list  files.json
     python3 -I scan.py read  files.json OUT PROCESSES THREADS place [place ...]     add trial=N to read N files of each deployment
+    python3 -I scan.py follow files.json OUT PROCESSES THREADS          every ten minutes around the rows that `read` met
     python3 -I scan.py join  OUT pieces.csv looks.csv
 
 The clicks, rows and paces are found by sound.py of @NikitaZhidkov (T-2636), unchanged. New here: the half-hour grid,
 the reader and the spacing of the pulses. Keeps no sound. Needs numpy, scipy and ffmpeg."""
+import bisect
 import csv
 import datetime as dt
 import http.client
@@ -29,6 +31,7 @@ spec = importlib.util.spec_from_file_location("sound", HERE.parent / "pacific-pa
 S = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(S)
 SR, GRID, LATE = 10000, 1800, 600                 # samples a second; a look every 1,800 s; or the next sound within 600 s
+STEP, AROUND, NEAR_LATE = 600, 11400, 240          # second pass: every 600 s, up to 11,400 s from a look with a row; or the next sound within 240 s
 mine = threading.local()
 
 
@@ -87,8 +90,8 @@ def spacing(x, t):
     return (k + lo) / SR / up * 1e3, float(c[k]), float(d.max())
 
 
-def one(name):
-    """all looks of one file: (looks, pieces)"""
+def one(name, times=None):
+    """all looks of one file, every half hour or at the given times: (looks, pieces)"""
     h = S.head(name)
     dep = name.split("/")[4].replace("pipan_", "")
     if h["sr"] != SR or "blocks" not in h or "seek" not in h:
@@ -101,18 +104,23 @@ def one(name):
         return dep, name, "no block", [], []
     zero = dt.datetime(2000, 1, 1)
     t, end = zero + dt.timedelta(seconds=-(-(B[0][1] - zero).total_seconds() // GRID) * GRID), B[-1][1] + dt.timedelta(seconds=B[-1][2] / SR)
-    k = 0
+    k, grid, late, apart = 0, [], LATE, 600
     while t < end:
+        grid.append(t)
+        t += dt.timedelta(seconds=GRID)
+    if times is not None:
+        grid, late, apart = [dt.datetime.fromisoformat(v) for v in times], NEAR_LATE, NEAR_LATE
+    for t in grid:
         while k < len(B) and B[k][1] + dt.timedelta(seconds=B[k][2] / SR) <= t:
             k += 1
         for pos, s, n in B[k:k + 40]:
-            if (s - t).total_seconds() > LATE:
+            if (s - t).total_seconds() > late:
                 break
             a = pos + max(0, int((t - s).total_seconds() * SR)) + int(.3 * SR)
             i = int(np.searchsorted(at, a))
             if i + 2 < len(at) and at[i + 2] <= pos + n and at[i + 2] - at[i] < 25 * SR:
                 when = s + dt.timedelta(seconds=float(int(at[i]) - pos) / SR)
-                if last is not None and (when - last).total_seconds() < 600:
+                if last is not None and (when - last).total_seconds() < apart:
                     break
                 last = when
                 b0, b2 = int(off[i]) + h["start"], int(off[i + 2]) + h["start"]
@@ -132,20 +140,20 @@ def one(name):
                         pieces.append((dep, when.isoformat(timespec="seconds"), m, f"{noise:.1f}", *((f"{q[0]:.4f}", q[1], f"{q[2]:.3f}", f"{q[3]:.1f}") if q else ("",) * 4),
                                        *((f"{v[0]:.3f}", f"{v[1]:.1f}", f"{v[2]:.1f}", int(clear)) if v else ("", "", "", 0)), name.split("/")[-1], int(at[i])))
                 break
-        t += dt.timedelta(seconds=GRID)
     return dep, name, "", looks, pieces
 
 
 def group(a):
-    names, out, threads = a
+    names, out, threads = a[:3]
+    times = a[3] if len(a) > 3 else {}
     S.decoders = threading.Semaphore(2)
 
     def safe(n):
-        f = Path(out) / (n.split("/")[-1] + ".json")
+        f = Path(out) / (n.split("/")[-1] + (".near.json" if times else ".json"))
         if f.exists():
             return
         try:
-            r = one(n)
+            r = one(n, times.get(n))
         except Exception as e:                    # noqa: BLE001  told in the table of files
             r = (n.split("/")[4].replace("pipan_", ""), n, "error " + repr(e)[:80], [], [])
         f.with_suffix(".tmp").write_text(json.dumps(r))
@@ -175,10 +183,50 @@ def read(path, out, processes, threads, *places):
             print(done, "of", len(names), "files", round(time.time() - t0), "s", flush=True)
 
 
+def follow(path, out, processes, threads):
+    """looks every ten minutes up to 3 h 10 min before and after every look with a row"""
+    files, rows = {}, {}
+    for i in json.load(open(path)):
+        n = i["name"]
+        m = re.search(r"_(\d{6})_(\d{6})", n.split("/")[-1])
+        files.setdefault(n.split("/")[4].replace("pipan_", ""), []).append((dt.datetime.strptime("".join(m.groups()), "%y%m%d%H%M%S"), n))
+    for f in Path(out).glob("*.json"):
+        if not f.name.endswith(".near.json"):
+            for d, t, go in json.loads(f.read_text())[3]:
+                if go:
+                    rows.setdefault(d, []).append(dt.datetime.fromisoformat(t))
+    want, zero = {}, dt.datetime(2000, 1, 1)
+    for d, v in rows.items():
+        F = sorted(files[d])
+        T = {k for t in v for k in range(-(-int((t - zero).total_seconds() - AROUND) // STEP), int((t - zero).total_seconds() + AROUND) // STEP + 1) if k * STEP % GRID}
+        for k in sorted(T):
+            t = zero + dt.timedelta(seconds=k * STEP)
+            j = bisect.bisect_right(F, (t + dt.timedelta(seconds=NEAR_LATE), "~")) - 1
+            if j >= 0:
+                want.setdefault(F[j][1], []).append(t.isoformat())
+    names = sorted(want, key=lambda n: n[::-1])
+    print(sum(map(len, rows.values())), "looks with a row,", sum(map(len, want.values())), "looks to add in", len(names), "files", flush=True)
+    n, t0, done = 40, time.time(), 0
+    with Pool(int(processes)) as p:
+        for c in p.imap_unordered(group, [(names[k:k + n], out, int(threads), {m: want[m] for m in names[k:k + n]}) for k in range(0, len(names), n)]):
+            done += c
+            print(done, "of", len(names), "files", round(time.time() - t0), "s", flush=True)
+
+
 def join(out, a, b):
-    P, L, F = [], {}, []
-    for f in sorted(Path(out).glob("*.json")):
+    P, L, F, kept = [], {}, [], {}
+    for f in sorted(Path(out).glob("*.json"), key=lambda f: (f.name.endswith(".near.json"), f.name)):
         dep, name, what, looks, pieces = json.loads(f.read_text())
+        near, seen = f.name.endswith(".near.json"), kept.setdefault(dep, [])
+        ok = set()                                # a look of the second pass closer than 240 s to one already kept is dropped
+        for v in looks:
+            t = dt.datetime.fromisoformat(v[1])
+            k = bisect.bisect_left(seen, t)
+            if not near or all(abs((t - u).total_seconds()) >= NEAR_LATE for u in seen[max(0, k - 1):k + 1]):
+                ok.add(v[1])
+                seen.insert(k, t)
+        looks = [v for v in looks if v[1] in ok]
+        pieces = [(*v, int(near)) for v in pieces if v[1] in ok]
         P += pieces
         F.append((dep, name.split("/")[-1], len(looks), len(pieces), what))
         for d, t, go in looks:
@@ -187,7 +235,7 @@ def join(out, a, b):
             v[1] += go
     P.sort(), F.sort()
     w = csv.writer(open(a, "w", newline=""), lineterminator="\n")
-    w.writerow("deployment utc sounds noise pace clicks unevenness level spacing peak second clear file sample".split())
+    w.writerow("deployment utc sounds noise pace clicks unevenness level spacing peak second clear file sample second_pass".split())
     w.writerows(P)
     w = csv.writer(open(b, "w", newline=""), lineterminator="\n")
     w.writerow("deployment day looks rows".split())
@@ -197,4 +245,4 @@ def join(out, a, b):
 
 
 if __name__ == "__main__":
-    {"list": S.index, "read": read, "join": join}[sys.argv[1]](*sys.argv[2:])
+    {"list": S.index, "read": read, "follow": follow, "join": join}[sys.argv[1]](*sys.argv[2:])
