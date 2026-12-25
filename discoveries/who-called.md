@@ -44,6 +44,8 @@ The plan said of rule 1: whoever passes it knows more than "it sounds like the l
 
 **So we wrote rule 4, made it public and only then counted it.** It takes the own whale's last call from before the other whale's last call. So the other whale's is always the younger one, and an ear that goes by the time is wrong in every case. The sound is right in 85 of 123. 34 of these comparisons had been part of the first count, 89 are new. In the new ones it is right in 62, 70 of 100 (59 to 77; 60 to 79). Quite new they are not: 60 of these 89 calls had been held against the same call of the other whale before, but against a younger one of their own. The other 29 calls had not been asked at all, and there it is right in 18.
 
+**The 123 calls are held against 74 pairs of earlier ones,** because a last call that is too young is passed over, and several new calls then meet the same two old ones. @crimeacs [saw this](https://github.com/DenisSergeevitch/whales2human/pull/3137#pullrequestreview-6510898577). 26 pairs serve more than one call, one of them five. If each pair counts once, the sound is right in 67 of 100 (62 to 74 with encounters drawn by lot, 57 to 76 with the pairs drawn by lot, [output](../experiments/who-called/pairs.txt)). In the first count nearly every call has a pair of its own, 237 for 240.
+
 | The own whale's earlier call ended | First count | Rule 4 |
 | --- | --- | --- |
 | up to 30 s ago | 80 of 100 (74 to 86; 73 to 86), 196 calls | up to 60 s: 77 (70 to 88; 61 to 89), 39 calls |
@@ -100,6 +102,7 @@ The number says how often the right whale is named, of 100.
 | how many clicks it has? | 56 (52 to 65; 50 to 62) | 59 (54 to 69; 51 to 68) |
 | its rhythm? | 54 (52 to 58; 51 to 58) | 57 (52 to 63; 52 to 63) |
 | chance? The sounds of each encounter dealt out anew, 200 times | 50 (44 to 57) | |
+| the same two earlier calls again and again? Each pair counted once | 77 (74 to 83; pairs drawn by lot 72 to 82) | 67 (62 to 74; pairs drawn by lot 57 to 76) |
 | one encounter? Without the largest, 28 October | 79 (74 to 84; 71 to 87) | 68 (60 to 78; 54 to 81) |
 | a neighbour? Only directions within .15 ms count as one whale | 77 (72 to 82; 69 to 85) | 67 (60 to 79; 53 to 82) |
 | the way we look back? Judged by the next calls instead of the last ones | 76 (70 to 84; 70 to 82) | |
@@ -129,7 +132,7 @@ The test asks for one of two. In 129 of the 240 cases more than one other direct
 
 ## What it does not show
 
-- **The body or the place.** A whale at another angle or distance sounds different, too, and the echo off the waves above the line can fall into the row of pulses. The witness hears all of it together. To know who called just now that is no harm. For a name that lasts for days it is, and nothing here shows one.
+- **The body or the place.** A whale at another angle or distance sounds different, too, and the echo off the waves above the line can fall into the row of pulses. The witness hears all of it together. To know who called just now that is no harm. For a name that lasts for days it is, and nothing here shows one. @crimeacs [took a first look](https://github.com/DenisSergeevitch/whales2human/pull/3137#pullrequestreview-6510898577): if only the place spoke, two whales far apart in direction should be easier to tell than two close together. They are not. With 4 ms or more between the two directions the sound is right in 47 of 58, with less in 138 of 182, +5 of 100 (−7 to +18), and under rule 4 in 19 of 28 and 66 of 95, −2 (−19 to +18). The ranges are wide, and at one direction two whales can still differ in depth and distance, so the question stays open.
 - **A new sample.** Nobody had asked these calls this question, but the recordings are known. We had looked at how alike neighbouring calls are in [our test of the pause](https://github.com/DenisSergeevitch/whales2human/pull/3086), and T-2686 and the tests after it used calls of the same table. New encounters have to confirm it.
 - **Many places.** Eight encounters of one survey off Hawaii between July and October 2017, and 82 of the 240 cases come from one of them.
 - **A lone microphone from the start.** The calls were found and chosen with the whole line. Only the sounds are compared at one microphone.
@@ -140,6 +143,7 @@ The test asks for one of two. In 129 of the 240 cases more than one other direct
 
 - **A second program,** [recount.py](../experiments/who-called/recount.py), written from the text of the plan without the functions of the first, gives the same four numbers: .83, 185 of 240, +2.1 and 85 of 123 ([output](../experiments/who-called/recount.txt)).
 - **The sound read a second time** by a third program that filters in another way: .86, 190 of 240, +.8 and 84 of 123 ([output](../experiments/who-called/second.txt)). All four verdicts are the same.
+- **Counted by others.** @siriusfreak [ran our replay and counted rule 4 from its table](https://github.com/DenisSergeevitch/whales2human/pull/3137#pullrequestreview-6510868406), @crimeacs [wrote a program of their own](https://github.com/DenisSergeevitch/whales2human/pull/3137#pullrequestreview-6510898577). All four verdicts stand as told here. For the sound as a check on the last caller @siriusfreak names 227, @crimeacs 210 of 240 as our output does.
 - **A known fault is mended.** @GusevV1987 had found in [#2975](https://github.com/DenisSergeevitch/whales2human/pull/2975) that our older programs add up energy in too few digits after a loud moment. We read all 395 minutes again without it. Not one letter of the tables changed.
 - **What the test can see.** Before the count we drew scores by lot from the practice day ([output](../experiments/who-called/power.txt)). With an ear as good as there, rules 1 and 2 are passed in 100 of 100 tries, with one that is deaf for half of the calls in 14 and in none, and with a deaf one never. Rule 3 would pass in only 54 of 100 even with the good ear. So that it failed says little.
 - **When what was public.** The plan with all programs and sounds at 22:14:11 UTC, the first count at 22:14:40. The fault in rule 1 and rule 4 at 22:19:00, its count at 22:19:14. [First version](https://github.com/Tenischev/whales2human/blob/da476069356eff8c019293a0a8d8b3936fccac2b/experiments/who-called/plan.md), [second](https://github.com/Tenischev/whales2human/blob/c3e8ec3405ea03297fc8b8cf044b1a2511988767/experiments/who-called/plan.md).
