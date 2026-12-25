@@ -2,6 +2,8 @@
 
 These are open questions. Each page proposes a test. No result has been counted from the proposed future sample.
 
+[Can two unused WAV columns supply an independent path?](spare-columns.md) · Times align at shifted offsets. A delay test fails.
+
 ## Start with a question
 
 | What do you want to predict? | Read first |
