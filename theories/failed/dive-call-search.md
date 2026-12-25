@@ -47,7 +47,7 @@ The scan used a setting taken from the tags (0.8 s). We then tried 68 settings o
 | Setting of the full scan | 21 of 64 | 7 |
 | Our earlier search by click times alone | 35 of 64 | 7.5 |
 
-The difference of the first and last rows is −8 points (−24 to +10, recordings redrawn), so which is better is open. On dolphins the chosen setting fired 16 times an hour. We did not run the search by click times on those files.
+The difference of the first and last rows is −8 points (−24 to +11, recordings redrawn), so which is better is open. On dolphins the chosen setting fired 16 times an hour. We did not run the search by click times on those files.
 
 ## What survives
 

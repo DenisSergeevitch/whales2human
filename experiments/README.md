@@ -8,7 +8,7 @@
 
 ## Search for diving calls
 
-T-TNUM · [#PRNUM](https://github.com/DenisSergeevitch/whales2human/pull/PRNUM) · [Plan](dive-call-search/plan.md) · [Replay](dive-call-search/README.md) · [Result](../theories/failed/dive-call-search.md). Run `python3 -I check.py` in `experiments/dive-call-search`. Expect `gulf 1376.1 h 840 v 425` and `print 30, rhythm search 35, both 23`.
+T-TNUM · [#PRNUM](https://github.com/DenisSergeevitch/whales2human/pull/PRNUM) · [Plan](dive-call-search/plan.md) · [Replay](dive-call-search/README.md) · [Result](../theories/failed/dive-call-search.md). Run `python3 -I check.py` in `experiments/dive-call-search`. Expect `840 v 425` for the Gulf and `print 30, rhythm search 35, both 23`.
 
 ## Paired delay
 
