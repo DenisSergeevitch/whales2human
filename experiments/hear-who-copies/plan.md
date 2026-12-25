@@ -174,3 +174,12 @@ offset, cross-tag, S429C, clall, copies, detection, both tags, wearer)
   credit error itself, with the clock from codas and depth from the click
   list, at the large depth gaps foraging dives give, where coda tests had no
   data.
+
+## Notes settled while coding (2026-12-25, before the first completed run; committed with the results)
+
+- S19A rows hold at most 40 ICIs (`ICI1..ICI40`). Codas with more than 41
+  clicks are compared on their first 40 ICIs (equal `nClicks` still
+  required). The first run stopped with an error on such a row before
+  printing any result.
+- Clock residual SD: for a fitted line, SD with 2 degrees of freedom
+  removed; for a constant offset, root mean square about the median.
