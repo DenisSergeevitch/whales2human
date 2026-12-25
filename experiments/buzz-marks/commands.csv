@@ -1,0 +1,1052 @@
+source,program,arguments,how,repaired,check,note
+S160W,experiments/before_final.py,,not run,,,"no command names the table; takes the reader of codas from activity_switch.py, no marks"
+S160W,experiments/before_final_audio.py,,not run,,,"no command names the table; takes the reader of codas from activity_switch.py, no marks"
+S160W,experiments/activity_switch.py,$D --tags-only --audit $D/tags.jsonl,by hand,other output,other output,
+S160W,experiments/activity_switch.py,$D --clips --audit $D/all.jsonl,not run,,,"the same tags as in the other command, and codas"
+S160W,experiments/activity_switch_check.py,$D $D/tags.jsonl,by hand,other output,other output,
+S160W,experiments/azores_decoys.py,$D/Supplementary_data.Rdata azores.tab,by hand,other output,other output,
+S160W,experiments/backtrack.py,$D --details,tools/rerun.py,other output,other output,
+S160W,experiments/backtrack_check.py,$D $O/out,tools/rerun.py,other output,other output,
+S160W,experiments/before-buzz/audit.py,$D --details,tools/rerun.py,same output,same output,
+S160W,experiments/before-buzz/check.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/buzz-after-buzz/after.py,$D,tools/rerun.py,same output,other output,
+S160W,experiments/buzz-after-buzz/more_dates.py,$D --calibrate,tools/rerun.py,same output,other output,
+S160W,experiments/buzz-after-buzz/more_dates.py,$D --checks,tools/rerun.py,same output,other output,
+S160W,experiments/buzz-after-buzz/more_dates.py,$D --score,tools/rerun.py,same output,other output,
+S160W,experiments/buzz-after-buzz/recount.py,$D,tools/rerun.py,same output,other output,
+S160W,experiments/buzz-after-buzz/surface.py,$D,tools/rerun.py,same output,other output,
+S160W,experiments/buzz-after-buzz/surface.py,$D --power,tools/rerun.py,same output,other output,
+S160W,experiments/buzz-after-gap/challenge.py,$D $O/forecasts.csv,not run,,,reads the recordings of 2005 to 2017 only
+S160W,experiments/buzz-after-gap/score.py,$D --rows $O/forecasts.csv,not run,,,reads the recordings of 2005 to 2017 only
+S160W,experiments/buzz-after-gap/test_synthetic.py,,tools/rerun.py,not read,not read,
+S160W,experiments/buzz-agreement/check.py,$D --compare $O/rows.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-agreement/score.py,$D --rows $O/rows.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-copy-continuation/check.py,INPUT_DIR --against PRIVATE_DIR/matches.json,not run,,,reads the recordings of 2005 to 2017 only
+S160W,experiments/buzz-copy-continuation/score.py,INPUT_DIR --details PRIVATE_DIR/matches.json,not run,,,reads the recordings of 2005 to 2017 only
+S160W,experiments/buzz-direction/check.py,$D $O/run.txt,tools/rerun.py,stops,stops,its own check of the published numbers
+S160W,experiments/buzz-direction/score.py,$D --details,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-dive-swap/check.py,$D $O/decisions.csv $O/placement.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-dive-swap/score.py,$D $O/decisions.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-feedback/check.py,$D $O/placement.csv,tools/rerun.py,stops,stops,its own check of the published numbers
+S160W,experiments/buzz-feedback/score.py,$D $O/placement.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-gap/check.py,$D $O/replay.csv $O/transfer.csv,not run,,,second program of a score that was run
+S160W,experiments/buzz-gap/score.py,$D --transfer --details $O/g2.csv,by hand,other output,other output,
+S160W,experiments/buzz-history/availability.py,$D $D,not run,,,reads names and clocks only
+S160W,experiments/buzz-history/check.py,$D --compare $O/score.txt --clocks --details,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-history/score.py,$D --details,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-layer-depth/check.py,$D/Manuscript_mtab_etab.Rd $D/Supplementary_data.Rdata,tools/rerun.py,stops,stops,its own check of the published numbers
+S160W,experiments/buzz-layer-depth/depth.py,$D/Manuscript_mtab_etab.Rd $D/Supplementary_data.Rdata --details,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-layer/check.py,$D $O/run.txt,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-layer/score.py,$D/Supplementary_data.Rdata --transfer $D/Manuscript_mtab_etab.Rd --details,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-lead-lag/check.py,$D/Supplementary_data.Rdata $O/cases.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-lead-lag/score.py,$D/Supplementary_data.Rdata --cases $O/cases.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-minute-count/check.py,$D/S148M/Manuscript_mtab_etab.Rd,not run,,,S148M only
+S160W,experiments/buzz-minute-count/check.py,PATH_TO_ARCHIVE,not run,,,S148M only
+S160W,experiments/buzz-minute-count/score.py,$D/S148M/Manuscript_mtab_etab.Rd,tools/rerun.py,not read,not read,
+S160W,experiments/buzz-minute-count/score.py,PATH_TO_ARCHIVE,not run,,,S148M only
+S160W,experiments/buzz-next-move/clock_fix.py,$D/Supplementary_data.Rdata,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-order/check.py,$D $O/order.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-order/score.py,$D --rows $O/order.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-placement/check.py,$D $O/placement.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-placement/controls.py,$O/placement.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-placement/score.py,$D $O/placement.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-recipient-gate/score.py,$D --rows $O/gate-rows.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-retrace/check.py,$D/Supplementary_data.Rdata $O/cases.csv,tools/rerun.py,stops,other output,its own check of the published numbers
+S160W,experiments/buzz-retrace/score.py,$D/Supplementary_data.Rdata $O/cases.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-side/audit.py,$D,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-side/check.py,$D $O/cases.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-side/score.py,$D --details $O/cases.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-start-credit/check.py,$D,by hand,other output,other output,
+S160W,experiments/buzz-step/check.py,$D $O/run,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-step/score.py,$D --rows,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-stroke-coincidence/check.py,$D $O/minutes.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-stroke-coincidence/score.py,$D $O/minutes.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-target-coverage/depth_only.py,$D/Supplementary_data.Rdata,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-target-coverage/score.py,$D/Supplementary_data.Rdata,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-weights/challenge.py,$D $O/weights.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-weights/check.py,$D $O/order.csv $O/weights.csv $O/bounds.json,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-weights/score.py,$D --rows $O/weights.csv --bounds $O/bounds.json,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-within/check.py,$D $O/run.txt,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-within/check.py,$D /dev/stdin,tools/rerun.py,other output,other output,
+S160W,experiments/buzz-within/score.py,$D --details,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_advance.py,$D/Supplementary_data.Rdata,by hand,other output,other output,
+S160W,experiments/buzz_band_check.py,$D,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_band_exit.py,$D,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_bin.py,minutes.csv $D/S101B.zip $D/Supplementary_data.Rdata,by hand,other output,other output,
+S160W,experiments/buzz_cap.py,$D/Supplementary_data.Rdata --details,tools/rerun.py,same output,same output,
+S160W,experiments/buzz_cap_check.py,$D/Supplementary_data.Rdata,tools/rerun.py,same output,same output,
+S160W,experiments/buzz_cap_inventory.py,$O/buzz.zip $D/Manuscript_mtab_etab.Rd $D/Supplementary_data.Rdata,not run,,,compares names of recordings
+S160W,experiments/buzz_ceiling.py,$D $O/windows.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_clustering.py,$D,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_clustering.py,$D --events,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_coherent_shifts.py,$D/Supplementary_data.Rdata --details $O/c1.csv --decoys $O/c2.csv,by hand,other output,stops,
+S160W,experiments/buzz_combinations.py,$D --details,tools/rerun.py,not read,not read,
+S160W,experiments/buzz_combinations.py,$D --transfer --details,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_combinations_check.py,$D $O/dev.txt,not run,,,second program of a score that was run
+S160W,experiments/buzz_combinations_check.py,$D $O/test.txt --transfer,not run,,,second program of a score that was run
+S160W,experiments/buzz_copy.py,$D,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_copy.py,$D --details --explore,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_copy_check.py,$D,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_copy_check.py,$D --compare $O/buzz-copy.txt,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_effort_rank.py,$D/S160W/Supplementary_data.Rdata --details,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_interval.py,$D $O/cases.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_interval_check.py,$D $O/cases.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_issue_gates.py,$D/Supplementary_data.Rdata --details $O/issue-gates.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_issue_gates_check.py,$D/Supplementary_data.Rdata --details $O/issue-gates.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_label_budget.py,$D/Supplementary_data.Rdata --details $O/b.csv,by hand,other output,stops,
+S160W,experiments/buzz_layer.py,$D/Supplementary_data.Rdata --details,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_layer_check.py,$D/Supplementary_data.Rdata $O/layer.txt,not run,,,second program of a score that was run
+S160W,experiments/buzz_level.py,$D/Manuscript_mtab_etab.Rd,tools/rerun.py,not read,not read,
+S160W,experiments/buzz_level.py,$D/Manuscript_mtab_etab.Rd $D/Supplementary_data.Rdata --cases,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_level_check.py,$D $O/results.txt,not run,,,second program of a score that was run
+S160W,experiments/buzz_level_check.py,$D $O/turns.txt --turns,not run,,,second program of a score that was run
+S160W,experiments/buzz_locality.py,$D,tools/rerun.py,not read,not read,
+S160W,experiments/buzz_locality.py,$D --transfer --details,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_maneuver.py,$D --cases --changes,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_maneuver_check.py,$D $O/cases.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_order.py,$D --details,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_order.py,$D --dev,tools/rerun.py,not read,not read,
+S160W,experiments/buzz_order_audit.py,$D,tools/rerun.py,other output,stops,
+S160W,experiments/buzz_order_check.py,$D $O/full.txt,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_package_repeat.py,$D/Supplementary_data.Rdata --details $O/pr.csv,by hand,other output,other output,
+S160W,experiments/buzz_pulse.py,$D/Supplementary_data.Rdata $O/results.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_pulse_check.py,$D/Supplementary_data.Rdata $O/results.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_recency.py,,tools/rerun.py,not read,not read,
+S160W,experiments/buzz_recency.py,$D/Supplementary_data.Rdata,by hand,other output,other output,
+S160W,experiments/buzz_recency_746.py,$D/Supplementary_data.Rdata --rows,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_retreat_coverage.py,$D $O/review.csv,not run,,,"helper of T-1010, whose score was run"
+S160W,experiments/buzz_retreat_figures.py,$D $O/proxies.csv,not run,,,"helper of T-1010, whose score was run"
+S160W,experiments/buzz_retreat_gap.py,$D,not run,,,"helper of T-1010, whose score was run"
+S160W,experiments/buzz_retreat_gap_check.py,$D,not run,,,"helper of T-1010, whose score was run"
+S160W,experiments/buzz_retreat_pressure.py,$D $O/cases.csv,not run,,,"helper of T-1010, whose score was run"
+S160W,experiments/buzz_retreat_timing.py,$D $O/cases.csv,not run,,,"helper of T-1010, whose score was run"
+S160W,experiments/buzz_slowdown.py,$D $O/slow.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_slowdown_check.py,$D $O/slow.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_spacing_motion.py,$D/Supplementary_data.Rdata,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_switch.py,$D --details $O/h.tsv,by hand,other output,other output,
+S160W,experiments/buzz_switch_review.py,$D,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_time_direction.py,$D/Supplementary_data.Rdata --events $O/events.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_time_direction.py,$D/Supplementary_data.Rdata --events $O/strict.csv --strict-coverage,tools/rerun.py,same output,other output,
+S160W,experiments/buzz_time_direction_verify.py,$D/Supplementary_data.Rdata --events $O/events.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_travel_check.py,$D $O/travel.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_travel_order.py,$D --cases $O/travel.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_turnback.py,$D/Supplementary_data.Rdata,by hand,other output,other output,
+S160W,experiments/buzz_turnback_check.py,${TMPDIR:-/tmp}/whales-turnback/Supplementary_data.Rdata,not run,,,second program of a score that was run
+S160W,experiments/buzz_velocity.py,$D --details,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_velocity_check.py,$D $O/out,tools/rerun.py,stops,stops,its own check of the published numbers
+S160W,experiments/buzz_vertical_retreat.py,$D --cases $O/cases.csv,tools/rerun.py,other output,other output,
+S160W,experiments/buzz_vertical_retreat_check.py,$D $O/cases.csv,tools/rerun.py,other output,other output,
+S160W,experiments/check_buzz_label_budget.py,$O/movement.Rdata $O/budget.csv,not run,,,second program of a score that was run
+S160W,experiments/check_buzz_package_repeat.py,$D $O/feeding-start-spacing.csv,not run,,,second program of a score that was run
+S160W,experiments/check_effort_rank.py,$D/S160W/Supplementary_data.Rdata,tools/rerun.py,other output,other output,
+S160W,experiments/check_effort_transfer.py,$D/Supplementary_data.Rdata $D/Manuscript_mtab_etab.Rd,tools/rerun.py,other output,stops,
+S160W,experiments/check_final_buzz.py,$D $O/results,tools/rerun.py,other output,other output,
+S160W,experiments/check_restart_exchange.py,$D $O/exchanges.txt,tools/rerun.py,other output,other output,
+S160W,experiments/check_stroke_matching.py,$D/Supplementary_data.Rdata $O/scores.txt,tools/rerun.py,other output,other output,
+S160W,experiments/check_stroke_range.py,$D $O/run,tools/rerun.py,stops,stops,its own check of the published numbers
+S160W,experiments/click-gaps/click_gaps.py,$D/clall.txt $D/S06,not run,,,"click list only, see the rows of S429C"
+S160W,experiments/click-gaps/fill.py,$D/clall.txt $D/S06 $O/dives,not run,,,"click list only, see the rows of S429C"
+S160W,experiments/click-gaps/norway.py,$D/clall.txt $D/Supplementary_data.Rdata,tools/rerun.py,same output,same output,
+S160W,experiments/click-gaps/norway_recount.py,$D/clall.txt $D/Supplementary_data.Rdata,tools/rerun.py,same output,same output,
+S160W,experiments/click-gaps/silent_at_depth.py,$D/clall.txt $D/Supplementary_data.Rdata,tools/rerun.py,same output,same output,
+S160W,experiments/click-gaps/silent_dives.py,$D/clall.txt $D/S06,not run,,,"click list only, see the rows of S429C"
+S160W,experiments/click-maker/apply.py,$D experiments/silence-or-schedule,tools/rerun.py,same output,same output,
+S160W,experiments/click-maker/missed.py,$D/clall.txt $a,not run,,,click list only
+S160W,experiments/coda_1110.py,$D --all,tools/rerun.py,other output,other output,
+S160W,experiments/coda_1110_check.py,$D --all,tools/rerun.py,other output,other output,
+S160W,experiments/coda_1126.py,$D --cases,tools/rerun.py,other output,other output,
+S160W,experiments/coda_1126_check.py,$D --cases,tools/rerun.py,other output,other output,
+S160W,experiments/concurrent-stroke-change/check.py,/inputs/Manuscript_mtab_etab.Rd /inputs/Supplementary_data.Rdata,not run,,,strokes only; the score gave the same output
+S160W,experiments/concurrent-stroke-change/score.py,$D/Manuscript_mtab_etab.Rd $D/Supplementary_data.Rdata,by hand,same output,other output,
+S160W,experiments/continuous-pos-control-full-gate/check.py,S23.csv S148M.Rd S160W.Rdata,not run,,,"full gate of T-1417, whose score was run"
+S160W,experiments/continuous-pos-control-full-gate/replay.py,S23.csv S148M.Rd S160W.Rdata,not run,,,"full gate of T-1417, whose score was run"
+S160W,experiments/continuous_pos_control.py,$D,by hand,other output,other output,
+S160W,experiments/continuous_pos_control.py,--selftest,tools/rerun.py,not read,not read,
+S160W,experiments/continuous_pos_control_check.py,$D --tsv-dir experiments,not run,,,second program of a score that was run
+S160W,experiments/continuous_pos_control_power_oe.py,$D,not run,,,"power of T-1417, whose score was run"
+S160W,experiments/continuous_pos_control_replay_table.py,,tools/rerun.py,not read,not read,
+S160W,experiments/delayed_buzz.py,$D/Supplementary_data.Rdata,tools/rerun.py,same output,same output,
+S160W,experiments/delayed_buzz.py,$D/Supplementary_data.Rdata --transfer --details,tools/rerun.py,other output,other output,
+S160W,experiments/depth_device.py,$D/Supplementary_data.Rdata,by hand,other output,same output,
+S160W,experiments/depth_side.py,$O/3041.pdf --details,not run,,,"reads S174G, not this table"
+S160W,experiments/depth_side_check.py,$O/3041.pdf,not run,,,"reads S174G, not this table"
+S160W,experiments/depth_spread.py,$D/Supplementary_data.Rdata,by hand,other output,other output,
+S160W,experiments/dive_coupling.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/dive_layer.py,$D --details,tools/rerun.py,not read,not read,
+S160W,experiments/dive_layer.py,$D --transfer --details,tools/rerun.py,other output,other output,
+S160W,experiments/dive_layer_check.py,$D $O/early.txt,tools/rerun.py,not read,not read,
+S160W,experiments/dive_layer_check.py,$D $O/test.txt --transfer,tools/rerun.py,other output,other output,
+S160W,experiments/dive_phase.py,$D,tools/rerun.py,same output,other output,
+S160W,experiments/dive_phase.py,$D --details --explore,tools/rerun.py,same output,other output,
+S160W,experiments/dive_phase_check.py,$D,tools/rerun.py,same output,other output,
+S160W,experiments/dive_phase_check.py,$D --compare $O/dive-phase.txt,tools/rerun.py,same output,other output,
+S160W,experiments/dive_phase_session.py,$O/mtab.Rd $D/Supplementary_data.Rdata,not run,,,"reads depths, no marks"
+S160W,experiments/dive_phase_session_check.py,$O/mtab.Rd $D/Supplementary_data.Rdata,not run,,,"reads depths, no marks"
+S160W,experiments/donor-timing-sonar/score.py,PATH_TO_S23 PATH_TO_S148M --details PRIVATE_PREDICTIONS.csv,not run,,,S23 and S148M only
+S160W,experiments/donor-timing/score.py,$D/Manuscript_mtab_etab.Rd $D/Supplementary_data.Rdata,tools/rerun.py,other output,other output,
+S160W,experiments/donor_switch.py,$D/Supplementary_data.Rdata --rows,tools/rerun.py,other output,other output,
+S160W,experiments/down-again/checks.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/down-again/depth_first_try.py,$D --plan,tools/rerun.py,same output,same output,
+S160W,experiments/down-again/down_again.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/down-again/down_again.py,$D --plan,tools/rerun.py,same output,same output,
+S160W,experiments/down-again/recount.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/effort_shift.py,$D,tools/rerun.py,other output,other output,
+S160W,experiments/effort_shift.py,$D --details,tools/rerun.py,other output,other output,
+S160W,experiments/effort_shift_check.py,$D $O/out,tools/rerun.py,other output,other output,
+S160W,experiments/effort_transfer.py,$D/Supplementary_data.Rdata $D/Manuscript_mtab_etab.Rd --details,tools/rerun.py,other output,stops,
+S160W,experiments/failure_map_check.py,,tools/rerun.py,not read,not read,
+S160W,experiments/fair-chance-replay/reach_three.py,$D/Supplementary_data.Rdata $O/swss.pdf --out $O/reach-three.csv,not run,,,stops unless the published numbers come out
+S160W,experiments/fair-chance-replay/reach_three_check.py,$D/Supplementary_data.Rdata $O/swss.pdf,not run,,,stops unless the published numbers come out
+S160W,experiments/far_edge.py,$D $O/events.csv,tools/rerun.py,other output,other output,
+S160W,experiments/far_edge_check.py,$D $O/events.csv,tools/rerun.py,other output,other output,
+S160W,experiments/fault-audit/audit.py,list,not run,,,about S06 files
+S160W,experiments/fault-audit/audit.py,run $D WORK experiments/incoming,not run,,,about S06 files
+S160W,experiments/fault-audit/audit.py,table WORK,tools/rerun.py,not read,not read,
+S160W,experiments/fault-audit/mended.py,compare experiments/dive_depth_check.py $D,not run,,,about S06 files
+S160W,experiments/fault-audit/mended.py,compare experiments/same-depth/same_depth.py $D/S06,not run,,,about S06 files
+S160W,experiments/fault-audit/mended.py,table $D dive_depth,not run,,,about S06 files
+S160W,experiments/feed-and-stay/checks.py,$D,tools/rerun.py,same output,other output,
+S160W,experiments/feed-and-stay/feed_and_stay.py,$D,tools/rerun.py,same output,other output,
+S160W,experiments/feed-and-stay/feed_and_stay.py,$D --plan,tools/rerun.py,same output,other output,
+S160W,experiments/feed-and-stay/recount.py,$D,tools/rerun.py,same output,other output,
+S160W,experiments/final_buzz.py,$D --details,tools/rerun.py,other output,other output,
+S160W,experiments/first-click-cue/review.py,$D/clall.txt,tools/rerun.py,not read,not read,
+S160W,experiments/first_down.py,$D --details $O/fd.tsv,by hand,same output,same output,
+S160W,experiments/first_down_review.py,$D $D,not run,,,first_down.py gave the same output
+S160W,experiments/forecast-peeks/layout.py,$D --s01 S01 --s06 S06 --s19a TABLE.csv --s160w $D/Supplementary_data.Rdata --s429c $D/clall.txt,not run,,,"reads programs, not whales"
+S160W,experiments/gap_shrink.py,$D/Supplementary_data.Rdata,by hand,other output,other output,
+S160W,experiments/gulf_ascent.py,$D/Supplementary_data.Rdata --gulf 3041.pdf,by hand,other output,other output,
+S160W,experiments/halving.py,$D/Supplementary_data.Rdata,by hand,other output,other output,
+S160W,experiments/hunt-together/review.py,$D/clall.txt,tools/rerun.py,not read,not read,
+S160W,experiments/known-stop/audit.py,$D,not run,,,"click list and S06, no marks of this table"
+S160W,experiments/known-stop/recount.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/landing/check.py,$D $O/landing.csv,tools/rerun.py,stops,stops,"needs the output of the score, which was run"
+S160W,experiments/landing/paths.py,$D,tools/rerun.py,stops,stops,its own check of the published numbers
+S160W,experiments/landing/run.py,$D --csv $O/landing.csv,by hand,other output,other output,
+S160W,experiments/landing/side.py,$D $O/landing.csv,not run,,,the score of T-1636 was run
+S160W,experiments/landing/test_landing.py,,tools/rerun.py,not read,not read,
+S160W,experiments/landing/test_paths.py,,tools/rerun.py,not read,not read,
+S160W,experiments/landing/test_side.py,,tools/rerun.py,not read,not read,
+S160W,experiments/layer_clocks.py,$D/S160W/Supplementary_data.Rdata --details --ties,by hand,other output,other output,
+S160W,experiments/layer_entries.py,$D/S160W/Supplementary_data.Rdata --details --approach,by hand,other output,stops,
+S160W,experiments/layer_follow/earlier.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/layer_follow/follow.py,$D/S160W/Supplementary_data.Rdata,tools/rerun.py,other output,other output,
+S160W,experiments/layer_follow/verify.py,$D,tools/rerun.py,other output,other output,
+S160W,experiments/layer_pass.py,$D,tools/rerun.py,other output,other output,
+S160W,experiments/layer_pass_check.py,$D,tools/rerun.py,other output,other output,
+S160W,experiments/layer_stay.py,$D --third-tag $partner --details,not run,,,the other two commands of this program were run
+S160W,experiments/layer_stay.py,$D/Supplementary_data.Rdata --details,tools/rerun.py,other output,other output,
+S160W,experiments/layer_stay.py,$D/Supplementary_data.Rdata --earlier $D/Manuscript_mtab_etab.Rd --details,tools/rerun.py,other output,other output,
+S160W,experiments/layer_stay_check.py,$D $O/$partner.txt --third-tag $partner,not run,,,second program of a score that was run
+S160W,experiments/layer_stay_check.py,$D/Supplementary_data.Rdata $O/main.txt,not run,,,second program of a score that was run
+S160W,experiments/layer_stay_check.py,$D/Supplementary_data.Rdata $O/transfer.txt --earlier $D/Manuscript_mtab_etab.Rd,not run,,,second program of a score that was run
+S160W,experiments/lead-order/check.py,$D/Supplementary_data.Rdata $D/Manuscript_mtab_etab.Rd $O/feed1.zip,not run,,,second program of a score that was run
+S160W,experiments/lead-order/test_audit.py,$D/Supplementary_data.Rdata $D/Manuscript_mtab_etab.Rd $O/feed1.zip,not run,,,second program of a score that was run
+S160W,experiments/listener-choice/replay.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/listener-choice/selftest.py,,tools/rerun.py,not read,not read,
+S160W,experiments/listener-summary/count.py,,tools/rerun.py,not read,not read,
+S160W,experiments/minute_count.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/minute_count_check.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/norway_bout_sync.py,--s148m S148M/Manuscript_mtab_etab.Rd --s160w S160W/Supplementary_data.Rdata,not run,,,"reads depths, no marks"
+S160W,experiments/norway_bout_sync_check.py,--s148m S148M/Manuscript_mtab_etab.Rd --s160w S160W/Supplementary_data.Rdata --result experiments/norway-bout-sync-results.json,not run,,,"reads depths, no marks"
+S160W,experiments/norway_overlap.py,$D/S160W/Supplementary_data.Rdata --details,tools/rerun.py,other output,other output,
+S160W,experiments/norway_overlap.py,$D/Supplementary_data.Rdata,tools/rerun.py,other output,other output,
+S160W,experiments/norway_pair_separation.py,--s148m $D/Manuscript_mtab_etab.Rd --s160w $D/Supplementary_data.Rdata --s101t-pdf $O/TNO-2018-R10958.pdf --s164f-pdf $O/3s2019_report.pdf --s95t-pdf $O/teloni_et_al_2008a.pdf,not run,,,distance between tags; the marks give only a correlation in a side table
+S160W,experiments/norway_pair_separation.py,--s148m $D/Manuscript_mtab_etab.Rd --s160w $D/Supplementary_data.Rdata --s101t-pdf $O/TNO-2018-R10958.pdf --s164f-pdf $O/3s2019_report.pdf --s95t-pdf $O/teloni_et_al_2008a.pdf --s299r $D/Supplement_data.csv --wensveen-pdf $O/Wensveen_2025.pdf --details,not run,,,distance between tags; the marks give only a correlation in a side table
+S160W,experiments/own_return_clock.py,$D $O/ref --details,not run,,,"built on first_down.py, which gave the same output"
+S160W,experiments/own_return_steps.py,$D $O/ref,not run,,,"built on first_down.py, which gave the same output"
+S160W,experiments/pair241/test_pair.py,,tools/rerun.py,not read,not read,
+S160W,experiments/pair241/test_timing.py,,tools/rerun.py,not read,not read,
+S160W,experiments/paired-feeding-start-alignment/check.py,$O/mtab.Rd $D/Supplementary_data.Rdata,not run,,,second program of a score that was run
+S160W,experiments/paired-feeding-start-alignment/check.py,$O/mtab.Rd $D/Supplementary_data.Rdata --score-output $O/t2029-score.txt,not run,,,second program of a score that was run
+S160W,experiments/paired-feeding-start-alignment/check.py,$O/mtab.Rd $D/Supplementary_data.Rdata --score-output $O/t2029-score.txt --case-out $O/t2029-check-cases.csv,not run,,,second program of a score that was run
+S160W,experiments/paired-feeding-start-alignment/score.py,$D/Manuscript_mtab_etab.Rd $D/Supplementary_data.Rdata,by hand,other output,other output,
+S160W,experiments/paired_dive.py,ROOT --rows,not run,,,"reads depths, no marks"
+S160W,experiments/paired_dive_check.py,ROOT,not run,,,"reads depths, no marks"
+S160W,experiments/paired_lull.py,$D/Supplementary_data.Rdata,by hand,other output,other output,
+S160W,experiments/partner_silence_clocks.py,$D/S429C/clall.txt $D/S160W/Supplementary_data.Rdata $D/S148M/Manuscript_mtab_etab.Rd,tools/rerun.py,same output,same output,
+S160W,experiments/path_buzz.py,$D --details,tools/rerun.py,not read,not read,
+S160W,experiments/path_buzz.py,$D --transfer --details,tools/rerun.py,other output,other output,
+S160W,experiments/path_buzz_check.py,$D $O/dev.txt,tools/rerun.py,not read,not read,
+S160W,experiments/path_buzz_check.py,$D $O/transfer.txt --transfer,tools/rerun.py,other output,other output,
+S160W,experiments/pause_or_rise.py,$D/clall.txt $D,not run,,,"click list and S06, no marks of this table"
+S160W,experiments/peak_order.py,$D/Supplementary_data.Rdata,tools/rerun.py,other output,other output,
+S160W,experiments/peak_placement.py,$D/Supplementary_data.Rdata $O/errors.csv,by hand,other output,other output,
+S160W,experiments/peak_placement_check.py,$O/input.Rdata $O/errors.csv,not run,,,second program of a score that was run
+S160W,experiments/peak_recount.py,$D/Supplementary_data.Rdata $O/cases.csv,tools/rerun.py,other output,other output,
+S160W,experiments/peak_transfer.py,$D/Supplementary_data.Rdata $D/Manuscript_mtab_etab.Rd $O/pt.csv,by hand,other output,other output,
+S160W,experiments/peak_transfer_check.py,$D/Supplementary_data.Rdata $D/Manuscript_mtab_etab.Rd $O/peak-transfer.csv,tools/rerun.py,stops,stops,"needs the output of the score, which was run"
+S160W,experiments/plan-gaps/blind/B-03.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/plan-gaps/readers_check.py,$D,not run,,,"reads plans, not whales"
+S160W,experiments/plan-gaps/readers_packets.py,$D,not run,,,"reads plans, not whales"
+S160W,experiments/posture-audit/check.py,--studies,tools/rerun.py,not read,not read,
+S160W,experiments/pressure_profile.py,D,not run,,,"reads depths, no marks"
+S160W,experiments/pressure_time.py,D,not run,,,"reads depths, no marks"
+S160W,experiments/prey_overlap/study.py,$D,tools/rerun.py,other output,stops,
+S160W,experiments/prey_overlap/swap.py,$D,tools/rerun.py,other output,same output,
+S160W,experiments/prey_overlap/test_study.py,,tools/rerun.py,not read,not read,
+S160W,experiments/prey_overlap/verify.py,$D,tools/rerun.py,other output,other output,
+S160W,experiments/range-and-step/checks.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/range-and-step/no_names.py,$D,tools/rerun.py,not read,not read,
+S160W,experiments/range-and-step/range_and_step.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/range-and-step/range_and_step.py,$D --plan,tools/rerun.py,same output,same output,
+S160W,experiments/range-and-step/recount.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/reciprocal_clocks.py,$D --cases,tools/rerun.py,other output,stops,
+S160W,experiments/reciprocal_clocks_check.py,$D,tools/rerun.py,other output,other output,
+S160W,experiments/repeated_buzz.py,$D --details,tools/rerun.py,not read,not read,
+S160W,experiments/repeated_buzz.py,$D --transfer --details,tools/rerun.py,other output,other output,
+S160W,experiments/repeated_buzz_check.py,$D $O/test.txt --transfer,not run,,,second program of a score that was run
+S160W,experiments/repeated_buzz_check.py,$D $O/train.txt,not run,,,second program of a score that was run
+S160W,experiments/restart_exchange.py,$D --cases,tools/rerun.py,other output,other output,
+S160W,experiments/restart_repeat.py,$D --cases,tools/rerun.py,other output,other output,
+S160W,experiments/restart_repeat.py,$D --dev --cases,tools/rerun.py,not read,not read,
+S160W,experiments/restart_repeat_check.py,$D $O/dev.txt $O/test.txt,tools/rerun.py,other output,other output,
+S160W,experiments/search_halves.py,$D/clall.txt $D,tools/rerun.py,other output,other output,
+S160W,experiments/shared-effort/run.py,PATH_TO_CLALL PATH_TO_RDATA,not run,,,"241a/b only, which lost no mark"
+S160W,experiments/shuffle-text/both_ways.py,$D/Supplementary_data.Rdata,tools/rerun.py,other output,,
+S160W,experiments/silence-or-schedule/checks.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/silence-or-schedule/recount.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/silence-or-schedule/silence_or_schedule.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/silence-or-schedule/silence_or_schedule.py,$D --plan,tools/rerun.py,same output,same output,
+S160W,experiments/sonar-fluke-onset/check.py,,not run,,,S148M only
+S160W,experiments/sonar-fluke-onset/score.py,,not run,,,S148M only
+S160W,experiments/sonar-fluke-onset/surface_check.py,,not run,,,S148M only
+S160W,experiments/sonar-rate/check.py,$D/S160W/Supplementary_data.Rdata,tools/rerun.py,other output,other output,
+S160W,experiments/sonar-rate/rate.py,$D/S160W/Supplementary_data.Rdata --episodes,tools/rerun.py,other output,other output,
+S160W,experiments/sonar-restart/check.py,$D/Manuscript_mtab_etab.Rd $D/Supplementary_data.Rdata,tools/rerun.py,other output,other output,
+S160W,experiments/sonar-restart/restart.py,$D/Manuscript_mtab_etab.Rd $D/Supplementary_data.Rdata --details,tools/rerun.py,other output,other output,
+S160W,experiments/sonar_clearance.py,$D $O/clear.csv,tools/rerun.py,same output,same output,
+S160W,experiments/sonar_clearance_check.py,$D $O/clear.csv,tools/rerun.py,same output,same output,
+S160W,experiments/speed_swing.py,$D $O/cases.csv,tools/rerun.py,other output,other output,
+S160W,experiments/speed_swing_check.py,$D $O/cases.csv,tools/rerun.py,other output,other output,
+S160W,experiments/stay-for-food/checks.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/stay-for-food/pauses.py,$D,tools/rerun.py,not read,not read,
+S160W,experiments/stay-for-food/recount.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/stay-for-food/stay_for_food.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/stay-for-food/stay_for_food.py,$D --plan,tools/rerun.py,same output,same output,
+S160W,experiments/steady_strokes.py,$D/Supplementary_data.Rdata,by hand,other output,other output,
+S160W,experiments/steady_strokes_check.py,$D --cases $O/cases.csv,not run,,,second program of a score that was run
+S160W,experiments/steady_target.py,$D/Supplementary_data.Rdata --cases,tools/rerun.py,other output,other output,
+S160W,experiments/stroke-depth-order/check.py,$D --compare $O/order.csv,not run,,,second program of a score that was run
+S160W,experiments/stroke-depth-order/score.py,$D,by hand,other output,other output,"with python -O, which skips its checks of counts"
+S160W,experiments/stroke-effort/score.py,$D --details,tools/rerun.py,other output,other output,
+S160W,experiments/stroke-spread/check.py,$D --compare $O/cases.csv,not run,,,second program of a score that was run
+S160W,experiments/stroke-spread/score.py,$D,by hand,other output,other output,"with python -O, which skips its checks of counts"
+S160W,experiments/stroke_break.py,$D $O/errors.csv,tools/rerun.py,other output,other output,
+S160W,experiments/stroke_break_check.py,$D $O/errors.csv,tools/rerun.py,other output,other output,
+S160W,experiments/stroke_clock.py,$D/Supplementary_data.Rdata --details,tools/rerun.py,same output,same output,
+S160W,experiments/stroke_clock_check.py,$D/Supplementary_data.Rdata,tools/rerun.py,same output,same output,
+S160W,experiments/stroke_dip.py,$D/Supplementary_data.Rdata,tools/rerun.py,same output,same output,
+S160W,experiments/stroke_dip.py,$D/Supplementary_data.Rdata --pairs --details,tools/rerun.py,other output,other output,
+S160W,experiments/stroke_high.py,$D/Supplementary_data.Rdata --cases,tools/rerun.py,other output,other output,
+S160W,experiments/stroke_high_check.py,$D/Supplementary_data.Rdata $O/scores.txt,tools/rerun.py,other output,other output,
+S160W,experiments/stroke_matching.py,$D/Supplementary_data.Rdata --cases,tools/rerun.py,other output,other output,
+S160W,experiments/stroke_range.py,$D,tools/rerun.py,other output,other output,
+S160W,experiments/stroke_refit.py,$D $D/Manuscript_mtab_etab.Rd $O/scores.txt $O/transfer.txt,not run,,,second program of a score that was run
+S160W,experiments/stroke_restart.py,$D/Supplementary_data.Rdata,by hand,other output,other output,
+S160W,experiments/stroke_retention.py,$D/Supplementary_data.Rdata,tools/rerun.py,same output,same output,
+S160W,experiments/stroke_retention_check.py,$D/Supplementary_data.Rdata,tools/rerun.py,same output,same output,
+S160W,experiments/stroke_reversal.py,$D $O/rev.npz,by hand,other output,stops,
+S160W,experiments/stroke_reversal_check.py,$D/S160W $O/reversal-audit.npz,not run,,,second program of a score that was run
+S160W,experiments/stroke_share.py,$D/Supplementary_data.Rdata --details,tools/rerun.py,other output,other output,
+S160W,experiments/stroke_share_check.py,$D/Supplementary_data.Rdata,tools/rerun.py,other output,other output,
+S160W,experiments/stroke_transfer.py,$D/Supplementary_data.Rdata $D/Manuscript_mtab_etab.Rd,by hand,other output,other output,"with python -O, which skips its checks of counts"
+S160W,experiments/surface_budget.py,$D --details ascents.tsv,tools/rerun.py,other output,other output,
+S160W,experiments/surface_buzz.py,$D --transfer,by hand,other output,other output,
+S160W,experiments/sustained_strokes.py,$D/Supplementary_data.Rdata --cases,tools/rerun.py,other output,other output,
+S160W,experiments/sustained_strokes_check.py,$D/Supplementary_data.Rdata --compare $O/cases.csv,tools/rerun.py,other output,other output,
+S160W,experiments/test_buzz_effort_rank.py,,tools/rerun.py,not read,not read,
+S160W,experiments/test_buzz_effort_rank.py,--audit $D/S160W/Supplementary_data.Rdata,tools/rerun.py,other output,other output,
+S160W,experiments/test_effort_transfer.py,,tools/rerun.py,not read,not read,
+S160W,experiments/test_speed_swing.py,,tools/rerun.py,not read,not read,
+S160W,experiments/third_depth.py,$D,tools/rerun.py,other output,other output,
+S160W,experiments/third_depth_check.py,$D,tools/rerun.py,other output,other output,
+S160W,experiments/towards-buzz/after.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/towards-buzz/both_lists.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/towards-buzz/heard.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/towards-buzz/heard.py,$D --plan,tools/rerun.py,same output,same output,
+S160W,experiments/towards-buzz/other_dates.py,$D,tools/rerun.py,same output,other output,
+S160W,experiments/towards-buzz/other_dates.py,$D --checks,tools/rerun.py,same output,other output,
+S160W,experiments/towards-buzz/other_dates.py,$D --plan,tools/rerun.py,same output,other output,
+S160W,experiments/towards-buzz/recount.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/towards-buzz/recount.py,$D --heard,tools/rerun.py,same output,same output,
+S160W,experiments/towards-buzz/recount.py,$D --other,tools/rerun.py,same output,other output,
+S160W,experiments/towards-buzz/surface.py,$D,tools/rerun.py,same output,other output,
+S160W,experiments/towards-buzz/towards_buzz.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/towards-buzz/towards_buzz.py,$D --checks,tools/rerun.py,same output,same output,
+S160W,experiments/towards-buzz/towards_buzz.py,$D --plan,tools/rerun.py,same output,same output,
+S160W,experiments/train_braking.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/train_braking_check.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/triad_rank.py,$D/Manuscript_mtab_etab.Rd $O/3041.pdf --details $O/triad.tsv,not run,,,"reads S174G and S148M, not this table"
+S160W,experiments/two-tags-one-whale/after.py,$D,not run,,,S19A
+S160W,experiments/two-tags-one-whale/power.py,$D,not run,,,S19A
+S160W,experiments/two-tags-one-whale/recount.py,$D,tools/rerun.py,same output,same output,
+S160W,experiments/two-tags-one-whale/review.py,$D,not run,,,S19A
+S160W,experiments/two-tags-one-whale/same_whale.py,$D,not run,,,S19A
+S160W,experiments/two-tags-one-whale/same_whale.py,$D --dev,not run,,,S19A
+S160W,experiments/two_depth.py,$D --details crossings.tsv,tools/rerun.py,same output,same output,
+S160W,experiments/two_tags.py,$D/Supplementary_data.Rdata --details,tools/rerun.py,other output,other output,
+S160W,experiments/upper_smooth.py,$O/3041.pdf --details,not run,,,"reads S174G, not this table"
+S160W,experiments/upper_smooth_check.py,$O/3041.pdf,not run,,,"reads S174G, not this table"
+S160W,experiments/next_dives.py,$D/Supplementary_data.Rdata,by hand,other output,other output,
+S160W,experiments/buzz_third.py,$D,by hand,other output,other output,
+S160W,experiments/buzz_ffi.py,PLOTS.pdf $D --cases,by hand,other output,other output,
+S160W,experiments/buzz_within.py,PLOTS.pdf $D,by hand,other output,other output,
+S160W,experiments/lead-order/audit.py,$D/Supplementary_data.Rdata $D/Manuscript_mtab_etab.Rd $D/S101B.zip,by hand,other output,other output,
+S160W,experiments/buzz_halves.py,$D $D/clall.txt,by hand,other output,other output,
+S160W,experiments/slow-click-hunt-over/development.py,$E pages Manuscript_mtab_etab.Rd 2019.Rdata,by hand,other output,same output,
+S160W,experiments/buzz-next-move/next_move.py,$D/Supplementary_data.Rdata,by hand,other output,other output,
+S160W,experiments/buzz-timing/check.py,$D $O/dev.txt --dev,by hand,same output,same output,
+S160W,experiments/buzz-timing/check.py,$D $O/transfer.txt,by hand,other output,other output,
+S160W,experiments/buzz-timing/score.py,$D --dev --details,by hand,same output,same output,
+S160W,experiments/buzz-timing/score.py,$D --details,by hand,other output,other output,
+S160W,experiments/buzz_turn.py,Norwegian part only,by hand,other output,other output,
+S160W,experiments/buzz-after-gap/check.py,,not run,,,no command names the table; reads the recordings of 2005 to 2017 only
+S160W,experiments/buzz-copy-continuation/inputs.py,,not run,,,no command names the table; reads the recordings of 2005 to 2017 only
+S160W,experiments/buzz-next-move/checks.py,,not run,,,no command names the table; second program of a score that was run
+S160W,experiments/buzz-next-move/full_fit.py,,not run,,,no command names the table; second program of a score that was run
+S160W,experiments/buzz-next-move/recount.py,,not run,,,no command names the table; second program of a score that was run
+S160W,experiments/buzz_bins.py,,not run,,,"no command names the table; reads the recordings of 2005 to 2017, of the Gulf of Mexico or of Dominica only"
+S160W,experiments/buzz_bins_check.py,,not run,,,"no command names the table; reads the recordings of 2005 to 2017, of the Gulf of Mexico or of Dominica only"
+S160W,experiments/buzz_blocks.py,,not run,,,"no command names the table; reads the recordings of 2005 to 2017, of the Gulf of Mexico or of Dominica only"
+S160W,experiments/buzz_boundary.py,,not run,,,"no command names the table; reads the recordings of 2005 to 2017, of the Gulf of Mexico or of Dominica only"
+S160W,experiments/buzz_braking.py,,not run,,,"no command names the table; reads the recordings of 2005 to 2017, of the Gulf of Mexico or of Dominica only"
+S160W,experiments/buzz_choice.py,,not run,,,"no command names the table; reads the recordings of 2005 to 2017, of the Gulf of Mexico or of Dominica only"
+S160W,experiments/buzz_grid.py,,not run,,,"no command names the table; reads the recordings of 2005 to 2017, of the Gulf of Mexico or of Dominica only"
+S160W,experiments/buzz_layer_bound.py,,not run,,,"no command names the table; reads the recordings of 2005 to 2017, of the Gulf of Mexico or of Dominica only"
+S160W,experiments/buzz_mean.py,,not run,,,"no command names the table; reads the recordings of 2005 to 2017, of the Gulf of Mexico or of Dominica only"
+S160W,experiments/buzz_mean_check.py,,not run,,,"no command names the table; reads the recordings of 2005 to 2017, of the Gulf of Mexico or of Dominica only"
+S160W,experiments/buzz_origins.py,,not run,,,"no command names the table; reads the recordings of 2005 to 2017, of the Gulf of Mexico or of Dominica only"
+S160W,experiments/buzz_profile.py,,not run,,,"no command names the table; reads the recordings of 2005 to 2017, of the Gulf of Mexico or of Dominica only"
+S160W,experiments/buzz_second.py,,not run,,,"no command names the table; reads the recordings of 2005 to 2017, of the Gulf of Mexico or of Dominica only"
+S160W,experiments/buzz_slowing.py,,not run,,,"no command names the table; reads the recordings of 2005 to 2017, of the Gulf of Mexico or of Dominica only"
+S160W,experiments/buzz_turn_check.py,,not run,,,"no command names the table; reads the recordings of 2005 to 2017, of the Gulf of Mexico or of Dominica only"
+S160W,experiments/buzz_ffi_arrival.py,,not run,,,no command names the table; second program of a score that was run
+S160W,experiments/buzz_ffi_check.py,,not run,,,no command names the table; second program of a score that was run
+S160W,experiments/buzz_ffi_overlap.py,,not run,,,no command names the table; second program of a score that was run
+S160W,experiments/buzz_third_check.py,,not run,,,no command names the table; second program of a score that was run
+S160W,experiments/buzz_range.py,,not run,,,"no command names the table; travel time between 182a and 182b, whose click lists are whole"
+S160W,experiments/buzz_rdx.py,,not run,,,no command names the table; a reader of the file format
+S160W,experiments/next_dives_check.py,,not run,,,no command names the table; second program of a score that was run
+S160W,experiments/forecast-peeks/adapters/11.py,,not run,,,no command names the table; runs a published program to see what it reads; that program was run
+S160W,experiments/forecast-peeks/adapters/171.py,,not run,,,no command names the table; runs a published program to see what it reads; that program was run
+S160W,experiments/forecast-peeks/adapters/31.py,,not run,,,no command names the table; runs a published program to see what it reads; that program was run
+S160W,experiments/forecast-peeks/adapters/45.py,,not run,,,no command names the table; runs a published program to see what it reads; that program was run
+S160W,experiments/forecast-peeks/adapters/73.py,,not run,,,no command names the table; runs a published program to see what it reads; that program was run
+S160W,experiments/layer_follow/test_earlier.py,,not run,,,no command names the table; test on made-up data
+S160W,experiments/layer_follow/test_follow.py,,not run,,,no command names the table; test on made-up data
+S160W,experiments/layer_follow/test_verify.py,,not run,,,no command names the table; test on made-up data
+S160W,experiments/pair241/pair.py,,not run,,,"no command names the table; 241a/b only, which lost no mark"
+S160W,experiments/pair241/timing.py,,not run,,,"no command names the table; 241a/b only, which lost no mark"
+S160W,experiments/pair241/verify.py,,not run,,,"no command names the table; 241a/b only, which lost no mark"
+S160W,experiments/plan-only/blind/08.py,,not run,,,no command names the table; rebuilds a published program from its plan; the program was run
+S160W,experiments/plan-only/blind/13.py,,not run,,,no command names the table; rebuilds a published program from its plan; the program was run
+S160W,experiments/plan-only/blind/24.py,,not run,,,no command names the table; rebuilds a published program from its plan; the program was run
+S160W,experiments/slow-click-hunt-over/tables.py,,not run,,,no command names the table; makes the tables that development.py read
+S160W,experiments/slow-click-hunt-over/after.py,,not run,,,no command names the table; its deciding test is on whales of 2005 and 2010
+S160W,experiments/slow-click-hunt-over/blind.py,,not run,,,no command names the table; its deciding test is on whales of 2005 and 2010
+S160W,experiments/slow-click-hunt-over/next.py,,not run,,,no command names the table; its deciding test is on whales of 2005 and 2010
+S160W,experiments/slow-click-hunt-over/test.py,,not run,,,no command names the table; its deciding test is on whales of 2005 and 2010
+S160W,experiments/slow-click-hunt-over/thesis.py,,not run,,,no command names the table; its deciding test is on whales of 2005 and 2010
+S429C,experiments/before-buzz/audit.py,$D --details,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/before-buzz/check.py,$D,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/belly-up/attack.py,$D/clall.txt $D/S06 S06_NEW,tools/rerun.py,same output,same output,
+S429C,experiments/belly-up/check.py,$D/clall.txt $D/S06 S06_NEW,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/belly-up/flex.py,$D/clall.txt $D/S06 S06_NEW,tools/rerun.py,same output,same output,
+S429C,experiments/belly-up/match.py,$D/clall.txt $D/S06 S06_NEW,tools/rerun.py,same output,same output,
+S429C,experiments/belly-up/rolled.py,$D/clall.txt $D/S06 S06_NEW,tools/rerun.py,same output,same output,
+S429C,experiments/belly-up/score.py,$D/clall.txt $D/S06 S06_NEW --real,tools/rerun.py,same output,same output,
+S429C,experiments/belly-up/through_turning.py,$D/clall.txt $D/S06 S06_NEW,tools/rerun.py,same output,same output,
+S429C,experiments/belly-up/tilt.py,$D/clall.txt $D/S06 S06_NEW,tools/rerun.py,same output,same output,
+S429C,experiments/broken_clocks.py,../clall.txt,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/broken_clocks_check.py,../clall.txt,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/buzz-after-buzz/after.py,$D,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/buzz-after-buzz/more_dates.py,$D --calibrate,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/buzz-after-buzz/more_dates.py,$D --checks,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/buzz-after-buzz/more_dates.py,$D --score,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/buzz-after-buzz/surface.py,$D,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/buzz-after-buzz/surface.py,$D --power,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/buzz-search/checks.py,PATH_TO_CLALL,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/buzz-search/describe.py,PATH_TO_CLALL,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/buzz-search/run.py,PATH_TO_CLALL,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/buzz_retreat_figures.py,$D $O/proxies.csv,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-gaps/click_gaps.py,$D/clall.txt $D/S06,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-gaps/fill.py,$D/clall.txt $D/S06 $O/dives,tools/rerun.py,same output,same output,
+S429C,experiments/click-gaps/long_pauses.py,$D/clall.txt,tools/rerun.py,other output,other output,
+S429C,experiments/click-gaps/norway.py,$D/clall.txt $D/Supplementary_data.Rdata,tools/rerun.py,other output,other output,
+S429C,experiments/click-gaps/silent_at_depth.py,$D/clall.txt $D/Supplementary_data.Rdata,tools/rerun.py,other output,other output,
+S429C,experiments/click-gaps/silent_dives.py,$D/clall.txt $D/S06,tools/rerun.py,same output,same output,
+S429C,experiments/click-gaps/six_minutes.py,360 experiments/dive-memory/dive_memory.py $D/clall.txt,tools/rerun.py,other output,other output,
+S429C,experiments/click-gaps/with_dives.py,$D experiments/companion-stop/companion_stop.py $D/clall.txt,tools/rerun.py,other output,other output,
+S429C,experiments/companion-pause-vertical-response/check.py,--data-dir $D --primary-json $O/t2579.json,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/companion-pause-vertical-response/score.py,--data-dir $D --out $O/t2579.json,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/companion-pause-vertical-response/score.py,--self-test,tools/rerun.py,not read,not read,
+S429C,experiments/companion-stop/companion_stop.py,experiments/hunt-together/hunt_together.py $D/clall.txt $O/in,not run,,,"the published command does not start here; its score takes two whales on one day, sw19_243a has no companion; only its counts cover all lists; T-2481 ran it without all 32 exposed tags: only counts changed"
+S429C,experiments/company-below/after_score.py,$D/clall.txt $part,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: the same output"
+S429C,experiments/company-below/company_below.py,$D/clall.txt,tools/rerun.py,same output,same output,
+S429C,experiments/company-below/company_below.py,$D/clall.txt --plan,tools/rerun.py,same output,same output,
+S429C,experiments/company-below/departure.py,$D/clall.txt $D/S06,tools/rerun.py,same output,same output,
+S429C,experiments/company-below/recount.py,$D/clall.txt,tools/rerun.py,same output,same output,
+S429C,experiments/day-pace/after.py,$D/clall.txt $D/ListOfTagsUsed.txt sizes.xlsx,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/day-pace/clock_shift.py,$D/clall.txt $D/ListOfTagsUsed.txt,tools/rerun.py,same output,other output,
+S429C,experiments/day-pace/confirm.py,$D/clall.txt $D/ListOfTagsUsed.txt --old,tools/rerun.py,same output,other output,
+S429C,experiments/day-pace/confirm.py,$D/clall.txt $D/ListOfTagsUsed.txt --planted,tools/rerun.py,same output,other output,
+S429C,experiments/day-pace/confirm.py,$D/clall.txt $D/ListOfTagsUsed.txt --rehearse,tools/rerun.py,same output,other output,
+S429C,experiments/day-pace/confirm.py,$D/clall.txt $D/ListOfTagsUsed.txt --score,tools/rerun.py,same output,other output,
+S429C,experiments/day-pace/confirm_after.py,$D/clall.txt $D/ListOfTagsUsed.txt,tools/rerun.py,same output,other output,
+S429C,experiments/day-pace/day_pace.py,$D/clall.txt $D/ListOfTagsUsed.txt --planted,tools/rerun.py,same output,other output,
+S429C,experiments/day-pace/day_pace.py,$D/clall.txt $D/ListOfTagsUsed.txt --score sizes.xlsx,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/day-pace/next_minutes.py,$D/clall.txt $D/ListOfTagsUsed.txt,tools/rerun.py,same output,other output,
+S429C,experiments/day-pace/same_hunt.py,$D/clall.txt $D/ListOfTagsUsed.txt --planted,tools/rerun.py,same output,same output,
+S429C,experiments/day-pace/same_hunt.py,$D/clall.txt $D/ListOfTagsUsed.txt --score,tools/rerun.py,same output,other output,
+S429C,experiments/day-pace/same_or_next.py,$D/clall.txt $D/ListOfTagsUsed.txt,tools/rerun.py,same output,other output,
+S429C,experiments/dive-memory/checks.py,$D/clall.txt,tools/rerun.py,other output,other output,
+S429C,experiments/dive-memory/dive_memory.py,$D/clall.txt,tools/rerun.py,other output,other output,
+S429C,experiments/dive-memory/dive_memory.py,$D/clall.txt --plan,tools/rerun.py,other output,other output,
+S429C,experiments/dive-memory/recount.py,$D/clall.txt,tools/rerun.py,other output,other output,
+S429C,experiments/dive-memory/strangers.py,$D/clall.txt,tools/rerun.py,other output,other output,
+S429C,experiments/down-again/checks.py,$D,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/down-again/depth_first_try.py,$D --plan,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/down-again/down_again.py,$D,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/down-again/down_again.py,$D --plan,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/early_count.py,$D,tools/rerun.py,same output,other output,
+S429C,experiments/early_count_repeats.py,$D,tools/rerun.py,same output,other output,
+S429C,experiments/equal-clicks/check.py,$D/clall.txt $D/ListOfTagsUsed.txt sizefromIPIs.xlsx,not run,,,"the published command does not start here; keeps to the authors' list of tags used, which lacks sw19_243a"
+S429C,experiments/equal-clicks/score.py,$D/clall.txt $D/ListOfTagsUsed.txt sizefromIPIs.xlsx --real,not run,,,"the published command does not start here; keeps to the authors' list of tags used, which lacks sw19_243a"
+S429C,experiments/equal-clicks/usual.py,$D/clall.txt $D/ListOfTagsUsed.txt sizefromIPIs.xlsx,not run,,,"the published command does not start here; keeps to the authors' list of tags used, which lacks sw19_243a"
+S429C,experiments/feed-and-stay/checks.py,$D,tools/rerun.py,other output,other output,
+S429C,experiments/feed-and-stay/feed_and_stay.py,$D,tools/rerun.py,other output,other output,
+S429C,experiments/feed-and-stay/feed_and_stay.py,$D --plan,tools/rerun.py,other output,other output,
+S429C,experiments/feed-and-stay/recount.py,$D,tools/rerun.py,same output,other output,
+S429C,experiments/global-train-acceleration-pause/check.py,--data-dir $D --primary-json $O/t2630.json,tools/rerun.py,same output,other output,
+S429C,experiments/global-train-acceleration-pause/score.py,--data-dir $D --out $O/t2630.json,tools/rerun.py,same output,other output,
+S429C,experiments/global-train-acceleration-pause/score.py,--self-test,tools/rerun.py,not read,not read,
+S429C,experiments/good-hunt/checks.py,$D/clall.txt,tools/rerun.py,other output,other output,
+S429C,experiments/good-hunt/good_hunt.py,$D/clall.txt,tools/rerun.py,other output,other output,
+S429C,experiments/good-hunt/good_hunt.py,$D/clall.txt --plan,tools/rerun.py,other output,other output,
+S429C,experiments/good-hunt/limits.py,$D/clall.txt .05 10,tools/rerun.py,other output,other output,
+S429C,experiments/good-hunt/limits.py,$D/clall.txt .1 30,tools/rerun.py,other output,other output,
+S429C,experiments/good-hunt/limits.py,$D/clall.txt .2 10,tools/rerun.py,other output,other output,
+S429C,experiments/good-hunt/opposite.py,$D/clall.txt,tools/rerun.py,other output,other output,
+S429C,experiments/good-hunt/recount.py,$D/clall.txt,tools/rerun.py,other output,other output,
+S429C,experiments/good-hunt/review.py,$D/clall.txt,tools/rerun.py,other output,other output,
+S429C,experiments/hunt-together/checks.py,$D/clall.txt,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/hunt-together/hunt_together.py,$D/clall.txt,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/hunt-together/hunt_together.py,$D/clall.txt --plan,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/hunt-together/pairs.py,$D/clall.txt,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/hunt-together/recount.py,$D/clall.txt,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/hunt-together/review.py,$D/clall.txt,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/late-click/air.py,$D/clall.txt $D/ListOfTagsUsed.txt --real,tools/rerun.py,other output,other output,
+S429C,experiments/late-click/air_after.py,$D/clall.txt $D/ListOfTagsUsed.txt,tools/rerun.py,other output,other output,
+S429C,experiments/late-click/air_check.py,$D/clall.txt,tools/rerun.py,other output,other output,
+S429C,experiments/late-click/kinds.py,$D/clall.txt,tools/rerun.py,other output,other output,
+S429C,experiments/late-click/move.py,$D/clall.txt $D/S06 --real,tools/rerun.py,same output,same output,
+S429C,experiments/late-click/move_check.py,$D/clall.txt $D/S06,tools/rerun.py,same output,same output,
+S429C,experiments/late-click/species.py,$O/sw17.mat $O/risso.xlsx $O/mb.zip --real $D/clall.txt,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/listener-map/checks.py,$D/S06 $D/clall.txt $O/retag.csv,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/listener-map/listener_map.py,$D/S06 $D/clall.txt $O/retag.csv,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/listener-map/listener_map.py,$D/S06 $D/clall.txt $O/retag.csv --plan,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/listener-map/own_forecasts.py,$D/S06 $D/clall.txt $O/retag.csv,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/listener-map/recount.py,$D/S06 $D/clall.txt $O/retag.csv,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/listener-map/trimmed.py,$D/S06 $D/clall.txt $O/retag.csv,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/missed_search_beat.py,$D/clall.txt --development,tools/rerun.py,same output,same output,
+S429C,experiments/missed_search_beat.py,$D/clall.txt --list $D/ListOfTagsUsed.txt --buzz $O/buzz.zip --details $O/check,not run,,,"the published command does not start here; keeps to the authors' list of tags used, which lacks sw19_243a; T-2481 ran it without all 32 exposed tags: the same output"
+S429C,experiments/missed_search_beat_check.py,$D/clall.txt $D/ListOfTagsUsed.txt $O/check,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/one-sonar/checks.py,$D/clall.txt,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/one-sonar/phase.py,$D/clall.txt,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/one-sonar/phase.py,--selftest,tools/rerun.py,not read,not read,
+S429C,experiments/one-sonar/recount.py,$D,not run,,,the published command does not start here; second program of a score that was run
+S429C,experiments/one-sonar/score.py,$D/clall.txt --power,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/one-sonar/score.py,$D/clall.txt --score,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/one-sonar/score.py,--selftest,tools/rerun.py,not read,not read,
+S429C,experiments/overdue_travel.py,$D --details,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/plan-gaps/blind/B-03.py,$D,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/plan-gaps/readers_check.py,$D,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/plan-gaps/readers_packets.py,$D,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/restart_tilt.py,$D/clall.txt $D/S06,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/right-handed/catch.py,$D/S06 S06_NEW $D/clall.txt --real,tools/rerun.py,same output,same output,
+S429C,experiments/right-handed/catch_why.py,$D/S06 S06_NEW $D/clall.txt,tools/rerun.py,same output,same output,
+S429C,experiments/s429c-paired-pause-synchrony/check.py,--data-dir $D --score-json $O/t2679.json,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/s429c-paired-pause-synchrony/score.py,--data-dir $D --json-out $O/t2679.json,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/s429c-paired-pause-synchrony/score.py,--self-test,tools/rerun.py,not read,not read,
+S429C,experiments/scan-step/attack.py,$D/clall.txt $D/S06 S06_NEW,tools/rerun.py,same output,same output,
+S429C,experiments/scan-step/check.py,$D/clall.txt $D/S06 S06_NEW,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/scan-step/check_side.py,$D/clall.txt $D/S06 S06_NEW,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/scan-step/figure.py,$D/clall.txt $D/S06 S06_NEW step.png,tools/rerun.py,same output,same output,
+S429C,experiments/scan-step/match.py,$D/clall.txt $D/S06 S06_NEW,tools/rerun.py,same output,same output,
+S429C,experiments/scan-step/robust.py,$D/clall.txt $D/S06 S06_NEW,tools/rerun.py,same output,same output,
+S429C,experiments/scan-step/scan_or_gaze.py,$D/clall.txt $D/S06 S06_NEW,tools/rerun.py,same output,same output,
+S429C,experiments/scan-step/score.py,$D/clall.txt $D/S06 S06_NEW --real,tools/rerun.py,same output,same output,
+S429C,experiments/scan-step/sideways.py,$D/clall.txt $D/S06 S06_NEW,tools/rerun.py,same output,same output,
+S429C,experiments/scan-step/sideways.py,$D/clall.txt $D/S06 S06_NEW --held,tools/rerun.py,same output,same output,
+S429C,experiments/shorter-rest/calibrate.py,$D/clall.txt,tools/rerun.py,same output,same output,
+S429C,experiments/shorter-rest/checks.py,$D,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/shorter-rest/old_dates.py,$D/clall.txt,tools/rerun.py,same output,same output,
+S429C,experiments/shorter-rest/shorter_rest.py,$D,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/shorter-rest/shorter_rest.py,$D --plan,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/stay-for-food/checks.py,$D,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/stay-for-food/pauses.py,$D,tools/rerun.py,other output,other output,
+S429C,experiments/stay-for-food/recount.py,$D,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/stay-for-food/stay_for_food.py,$D,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/stay-for-food/stay_for_food.py,$D --plan,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/step-norway/coarse.py,clall_dominica.txt $D/S06 S06_NEW,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/step-norway/coarse_tags.py,clall_dominica.txt $D/S06 S06_NEW,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/step-norway/size.py,$D/Supplement_data.csv clall_dominica.txt $D/S06 S06_NEW,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/strangers/checks.py,$D/clall.txt ${=k},not run,,,the published command does not start here; second program of a score that was run
+S429C,experiments/strangers/checks.py,$D/clall.txt six $a,not run,,,the published command does not start here; second program of a score that was run
+S429C,experiments/strangers/checks.py,$D/clall.txt warm $a,not run,,,the published command does not start here; second program of a score that was run
+S429C,experiments/strangers/recount.py,$D/clall.txt,tools/rerun.py,other output,other output,
+S429C,experiments/strangers/replay_1351.py,$D/clall.txt,tools/rerun.py,other output,stops,needs a list that was taken out
+S429C,experiments/strangers/strangers.py,$D/clall.txt --plan,tools/rerun.py,other output,other output,
+S429C,experiments/tag_profile.py,$D/clall.txt $O/latte.pdf,not run,,,"the published command does not start here; takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/test_missed_search_beat.py,,tools/rerun.py,not read,not read,
+S429C,experiments/towards-buzz/after.py,$D,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/towards-buzz/both_lists.py,$D,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/towards-buzz/heard.py,$D,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/towards-buzz/heard.py,$D --plan,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/towards-buzz/other_dates.py,$D,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/towards-buzz/other_dates.py,$D --checks,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/towards-buzz/other_dates.py,$D --plan,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/towards-buzz/surface.py,$D,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/towards-buzz/towards_buzz.py,$D,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/towards-buzz/towards_buzz.py,$D --checks,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/towards-buzz/towards_buzz.py,$D --plan,tools/rerun.py,same output,stops,needs a list that was taken out
+S429C,experiments/click-budget/score.py,$D/clall.txt $D/ListOfTagsUsed.txt --real,by hand,other output,other output,
+S429C,experiments/click-budget/check.py,$D/clall.txt,by hand,other output,other output,
+S429C,experiments/click-budget/named.py,$D/clall.txt $D/ListOfTagsUsed.txt,by hand,other output,other output,
+S429C,experiments/hunt-weber/score.py,$D/clall.txt $D/ListOfTagsUsed.txt --real,by hand,other output,other output,
+S429C,experiments/hunt-weber/check.py,$D/clall.txt,by hand,other output,other output,
+S429C,experiments/hunt-weber/attack.py,$D/clall.txt $D/ListOfTagsUsed.txt,by hand,other output,other output,
+S429C,experiments/hunt-weber/floor.py,$D/clall.txt,by hand,other output,other output,
+S429C,experiments/breath-ahead/score.py,$D/clall.txt $D/ListOfTagsUsed.txt --real,by hand,other output,other output,
+S429C,experiments/breath-ahead/more.py,$D/clall.txt $D/ListOfTagsUsed.txt,by hand,other output,other output,
+S429C,experiments/breath-ahead/payment.py,$D/clall.txt,by hand,other output,other output,
+S429C,experiments/breath-ahead/cutoff.py,$D/clall.txt,by hand,other output,other output,
+S429C,experiments/late-click/score.py,$D/clall.txt $D/ListOfTagsUsed.txt --real,by hand,other output,other output,
+S429C,experiments/late-click/check.py,$D/clall.txt,by hand,other output,other output,
+S429C,experiments/late-click/curve.py,$D/clall.txt $D/ListOfTagsUsed.txt,by hand,other output,other output,
+S429C,experiments/late-click/after.py,$D/clall.txt $D/ListOfTagsUsed.txt,by hand,other output,other output,
+S429C,experiments/late-click/bottom.py,$D/clall.txt $D/ListOfTagsUsed.txt $D/S06 --real,by hand,other output,other output,
+S429C,experiments/look-ahead/score.py,$D/clall.txt $D/ListOfTagsUsed.txt --real,by hand,same output,other output,
+S429C,experiments/look-ahead/check.py,$D/clall.txt $D/ListOfTagsUsed.txt,by hand,same output,other output,
+S429C,experiments/look-ahead/no_sonar.py,$D/clall.txt $D/ListOfTagsUsed.txt,by hand,same output,other output,
+S429C,experiments/rhythm-universals/series.py,$D/clall.txt $D/ListOfTagsUsed.txt --real,by hand,other output,other output,
+S429C,experiments/rhythm-universals/series_check.py,$D/clall.txt,by hand,other output,other output,
+S429C,experiments/rhythm-universals/series_after.py,$D/clall.txt,by hand,other output,other output,
+S429C,experiments/silent-beat/check.py,$D/clall.txt,by hand,other output,other output,
+S429C,experiments/silent-beat/grid.py,$D/clall.txt $D/ListOfTagsUsed.txt,by hand,other output,other output,
+S429C,experiments/silent-beat/shuffle.py,$D/clall.txt,by hand,other output,other output,
+S429C,experiments/silent-beat/power.py,$D/clall.txt,by hand,other output,other output,
+S429C,experiments/unlisted-tags/recount.py,$D/clall.txt $D/ListOfTagsUsed.txt --list,by hand,other output,other output,
+S429C,experiments/unlisted-tags/recount.py,$D/clall.txt $D/ListOfTagsUsed.txt --rest,by hand,other output,other output,
+S429C,experiments/unlisted-tags/recount.py,$D/clall.txt $D/ListOfTagsUsed.txt --weber,by hand,other output,other output,
+S429C,experiments/three-more-pairs/three_more_pairs.py,$D/clall.txt $D/S06,by hand,same output,same output,
+S429C,experiments/three-more-pairs/recount.py,$D/clall.txt $D/S06,by hand,same output,same output,
+S429C,experiments/towards-buzz/recount.py,$D,by hand,same output,stops,needs a list that was taken out
+S429C,experiments/towards-buzz/recount.py,$D --heard,by hand,same output,stops,needs a list that was taken out
+S429C,experiments/towards-buzz/recount.py,$D --other,by hand,same output,stops,needs a list that was taken out
+S429C,experiments/buzz-after-buzz/recount.py,$D,by hand,same output,stops,needs a list that was taken out
+S429C,experiments/down-again/recount.py,$D,by hand,same output,stops,needs a list that was taken out
+S429C,experiments/click-gaps/recount.py,$D/clall.txt $D/S06,by hand,same output,same output,
+S429C,experiments/click-gaps/norway_recount.py,$D/clall.txt $D/Supplementary_data.Rdata,by hand,other output,other output,
+S429C,experiments/three-more-pairs/review.py,$D/clall.txt $D/S06,by hand,same output,same output,
+S429C,experiments/strangers/strangers.py,$D/clall.txt $a,by hand,other output,other output,"with python -O, which skips its checks of counts"
+S429C,experiments/strangers/strangers.py,$D/clall.txt $a 7,by hand,other output,other output,"with python -O, which skips its checks of counts"
+S429C,experiments/ascent-descent-click-pace/check.py,,not run,,,"keeps to the authors' list of tags used, which lacks sw19_243a"
+S429C,experiments/ascent-descent-click-pace/score.py,,not run,,,"keeps to the authors' list of tags used, which lacks sw19_243a"
+S429C,experiments/ascent_061c.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/ascent_grid.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/ascent_steps.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/azores-beat/check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/azores-beat/extra.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/azores-beat/run.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/behaviour-labels/sound.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/breath-ahead/check.py,,not run,,,second program of a score that was run
+S429C,experiments/buzz_halves.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/caller_ascent.py,,not run,,,"keeps to the authors' list of tags used, which lacks sw19_243a"
+S429C,experiments/caller_ascent_check.py,,not run,,,"keeps to the authors' list of tags used, which lacks sw19_243a"
+S429C,experiments/check_search_braking.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-imprint/attribution.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-imprint/bands.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-imprint/illustration.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-imprint/intervals.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-imprint/lag_scan.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-imprint/locate.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-imprint/order.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-imprint/orientation.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/click-imprint/paths.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-imprint/pings.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-imprint/review.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-imprint/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-imprint/separate_votes.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/click-imprint/sorting.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/click-imprint/windows.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/click-maker/apply.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-maker/checks.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-maker/click_maker.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-maker/forward.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-maker/missed.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-maker/recount.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-stroke/aim.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-stroke/attack.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-stroke/check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-stroke/new.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-stroke/review.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-stroke/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click-stroke/slow.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click_brake.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click_clock.py,,not run,,,"keeps to the authors' list of tags used, which lacks sw19_243a; T-2481 ran it without all 32 exposed tags: it reads none of them"
+S429C,experiments/click_motion.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/click_pressure.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/coda-echolocation-pause/check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/coda-echolocation-pause/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/coda-then-hunt/blind.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/coda-then-hunt/dominica.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/coda-then-hunt/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/coda-then-hunt/second.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/coda-then-slower/blind.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/coda-then-slower/dominica.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/coda-then-slower/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/coda-then-slower/second.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/coda_1141.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/coda_1147.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/coda_1191.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/coda_1191_check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/coda_1202.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/coda_1202_check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/coda_1393.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: the same output"
+S429C,experiments/coda_1393_check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: the same output"
+S429C,experiments/coda_1555.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/coda_1598.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/coda_1601_check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: the same output"
+S429C,experiments/coda_clock.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: the same output"
+S429C,experiments/come-closer/checks_2.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: it reads none of them"
+S429C,experiments/come-closer/checks_3.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: it reads none of them"
+S429C,experiments/come-closer/feed_near.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: it reads none of them"
+S429C,experiments/come-closer/later.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: it reads none of them"
+S429C,experiments/come-closer/recount_2.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: it reads none of them"
+S429C,experiments/come-closer/recount_3.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: it reads none of them"
+S429C,experiments/companion-depth/checks.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: the same output"
+S429C,experiments/companion-depth/companion_depth.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: the same output"
+S429C,experiments/companion-depth/recount.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: the same output"
+S429C,experiments/companion-stop/checks.py,,not run,,,"its score takes two whales on one day, sw19_243a has no companion; only its counts cover all lists; T-2481 ran it without all 32 exposed tags: the same output"
+S429C,experiments/companion-stop/recount.py,,not run,,,"its score takes two whales on one day, sw19_243a has no companion; only its counts cover all lists; T-2481 ran it without all 32 exposed tags: the same output"
+S429C,experiments/companion-stop/slots.py,,not run,,,"its score takes two whales on one day, sw19_243a has no companion; only its counts cover all lists"
+S429C,experiments/companion-vertical-click-pace/check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/companion-vertical-click-pace/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/companion-wait/after_score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/companion-wait/companion_wait.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: the same output"
+S429C,experiments/companion-wait/recount.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: the same output"
+S429C,experiments/companion-wait/surface_time.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/course-again/attack.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/course-again/course_again.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/course-again/forecast.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/course-again/pairs_exact.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/course-again/turns.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/course-again/turns_check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/course-error/check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/course-error/test.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/day-pace/recount/extra.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/day-pace/recount/extra2.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/day-pace/recount/extra3.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/day-pace/recount/recount.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/day-pace/recount/shared.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/delaware-braking/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/descent-beat/checks.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/descent-beat/recount.py,,not run,,,"keeps to the authors' list of tags used, which lacks sw19_243a"
+S429C,experiments/descent-beat/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/dive-in-step/checks.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/dive_coupling.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/dive_order.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/double-jolt/check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/double-jolt/extra.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/double-jolt/run.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/far-drift/checks.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/far-drift/far_drift.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/fault-audit/audit.py,,not run,,,runs other programs
+S429C,experiments/first-click-cue/checks.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/first-click-cue/first_click_cue.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/first-click-cue/recount.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/first-click-cue/review.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/floating-audit/last_clicks.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/forecast-mask/audit.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/forecast-peeks/adapters/111.py,,not run,,,feeds other studies' programs and asks only whether they look ahead; no command on a page
+S429C,experiments/forecast-peeks/adapters/123.py,,not run,,,feeds other studies' programs and asks only whether they look ahead; no command on a page
+S429C,experiments/forecast-peeks/adapters/124.py,,not run,,,feeds other studies' programs and asks only whether they look ahead; no command on a page
+S429C,experiments/forecast-peeks/adapters/155.py,,not run,,,feeds other studies' programs and asks only whether they look ahead; no command on a page
+S429C,experiments/forecast-peeks/adapters/89.py,,not run,,,feeds other studies' programs and asks only whether they look ahead; no command on a page
+S429C,experiments/forecast-peeks/checks/clock_091a.py,,not run,,,feeds other studies' programs and asks only whether they look ahead; no command on a page
+S429C,experiments/forecast-peeks/checks/repair_111.py,,not run,,,feeds other studies' programs and asks only whether they look ahead; no command on a page
+S429C,experiments/forecast-peeks/checks/repair_124.py,,not run,,,feeds other studies' programs and asks only whether they look ahead; no command on a page
+S429C,experiments/forecast-peeks/clock-sweep/clock.py,,not run,,,feeds other studies' programs and asks only whether they look ahead
+S429C,experiments/forecast-peeks/layout.py,,not run,,,feeds other studies' programs and asks only whether they look ahead
+S429C,experiments/frog-control/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/gap-sweep/check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/gap-sweep/fetch.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/gap-sweep/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/gulf_slowing.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/head-start/after.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/head-start/amended.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/head-start/head_start.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/head-start/recount.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/head-start/recount_amended.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/heart-control/attack.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/hunt-clock/check.py,,not run,,,"its page gives both scores without all 32 exposed tags, same directions"
+S429C,experiments/hunt-clock/replay.py,,not run,,,"its page gives both scores without all 32 exposed tags, same directions"
+S429C,experiments/hunt-clock/runs.py,,not run,,,"its page gives both scores without all 32 exposed tags, same directions; no command on a page"
+S429C,experiments/hunt-clock/strangers_check.py,,not run,,,"its page gives both scores without all 32 exposed tags, same directions"
+S429C,experiments/hush-then-call/after.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/hush-then-call/checks.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/hush-then-call/hush.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/hush-then-call/recount.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/hush-then-call/review.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/known-stop/audit.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/known-stop/recount.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/known_ascent.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/late-click/bottom_check.py,,not run,,,second program of a score that was run
+S429C,experiments/left-before-click/checks.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/left-before-click/codas.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/left-before-click/left_before_click.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/left-before-click/recount.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/left-before-click/tag_errors.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/left-before-click/together.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/level_switch.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/listener-choice/forecast.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/listener-choice/replay.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/listener-choice/selftest.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/listener-map/data.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/listener-map/gap.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/listener-map/power.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/lub-dub/gaps.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/lub-dub/gaps_bare.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/lub-dub/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/lub-dub/subsets.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/marked_break.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/med_stop.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/near-collision/after.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/near-collision/check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/near-collision/review_check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/near-collision/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/near-collision/versus.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/nearby_search_runs.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: the same output"
+S429C,experiments/nearby_search_skip.py,,not run,,,"keeps to the authors' list of tags used, which lacks sw19_243a; T-2481 ran it without all 32 exposed tags: the same output"
+S429C,experiments/next-click-mask-audit/check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/next-click-mask-audit/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/next_click.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: the same output"
+S429C,experiments/next_click_after.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/next_rhythm_selection.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/number-scope/after.py,,not run,,,"loads published programs by name; its tests read codas, not this archive"
+S429C,experiments/off-whale-audit/audit.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/off-whale-audit/offtimes.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/one_body.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/overdue_clock.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: it reads only them"
+S429C,experiments/overdue_minutes.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: it reads only them"
+S429C,experiments/overdue_profile.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: it reads only them"
+S429C,experiments/pace-before-tilt/audit.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/pace-before-tilt/recount.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/pace-before-tilt/test_audit.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/pace_transfer.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/pace_transfer_clock.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/paired-arrival/arrival_check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/paired-beat/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/paired-descent-pace/check_movement.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/paired-records/coverage.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/paired_deletions.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/paired_dive.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/paired_dive_check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/partner_silence.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/partner_silence_check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/partner_silence_clocks.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/partner_silence_exposed.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/partner_silence_starts.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/pause_or_rise.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/pitch_neighbour.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/plan-gaps/blind/A-02.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/plan-gaps/blind/A-03.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/plan-gaps/blind/B-02.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/plan-gaps/blind/C-02.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/plan-gaps/blind/C-03.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/posture-audit/tables.py,,not run,,,makes tables of turned angles; no command on a page
+S429C,experiments/pressure-decimals/check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/pressure-decimals/extra.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/pressure-decimals/run.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/pressure_bend.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/pressure_profile.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/pressure_time.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/range-and-step/checks.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/range-and-step/no_names.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/range-and-step/range_and_step.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/range-and-step/recount.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/received_run.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/reply-witness/couplings.py,,not run,,,"loads published programs by name; its tests read codas, not this archive"
+S429C,experiments/reply-witness/intervals.py,,not run,,,"loads published programs by name; its tests read codas, not this archive"
+S429C,experiments/reply-witness/targets.py,,not run,,,"loads published programs by name; its tests read codas, not this archive"
+S429C,experiments/reply-witness/windows.py,,not run,,,"loads published programs by name; its tests read codas, not this archive"
+S429C,experiments/reply_power.py,,not run,,,"loads published programs by name; its tests read codas, not this archive"
+S429C,experiments/reply_power_controls.py,,not run,,,"loads published programs by name; its tests read codas, not this archive"
+S429C,experiments/restart-dose/audit.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: the same output"
+S429C,experiments/restart-dose/check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/right-handed/catch_check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/s429c-bottom-depth-click-pace/check.py,,not run,,,"keeps to the authors' list of tags used, which lacks sw19_243a"
+S429C,experiments/s429c-bottom-depth-click-pace/score.py,,not run,,,"keeps to the authors' list of tags used, which lacks sw19_243a"
+S429C,experiments/scan-or-gaze/attack.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/scan-or-gaze/check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/scan-or-gaze/lag.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/scan-or-gaze/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/scan-or-gaze/signs.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/scan_neighbour.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/sea-floor/checks.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/sea-floor/review.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/sea-floor/sea_floor.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/search-effort/check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/search-effort/fetch.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/search-effort/replay.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/search-effort/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/search-effort/test.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/search-irregularity-coupling/check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/search-irregularity-coupling/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/search-jitter/check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/search-jitter/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/search-return/check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/search-return/fetch.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/search-return/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/search-return/test.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/search-reversal/check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/search-reversal/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/search_braking.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/search_halves.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/seed-audit/audit.py,,not run,,,runs other programs with other random numbers
+S429C,experiments/seed-audit/many.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/seed-audit/votes.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/separate_depths.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/shallow-search/check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/shallow-search/fetch.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/shallow-search/influence.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/shallow-search/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/shallow-search/test.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/shared-effort/run.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/shared-effort/verify.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/shared-layer/checks.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/shared-layer/near.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/shared-layer/no_sonar.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/shared-layer/recount.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/shared-layer/shared_layer.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/shared-search/check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/shared-search/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/shared_band.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/shared_span.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/silence-course/after_review.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/silence-course/recount.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/silence-course/silence_course.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/silence-or-schedule/checks.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/silence-or-schedule/recount.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/silence-or-schedule/silence_or_schedule.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/silent-beat/score.py,,not run,,,asks for a file of S1767C that we do not have; its second program and grid.py were run
+S429C,experiments/sleeping-heart/blind.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/sleeping-heart/new.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/sleeping-heart/offwhale.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/sleeping-heart/paper/consistency.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/sleeping-heart/paper/figures.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/sleeping-heart/paper/masking.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/sleeping-heart/paper/rule.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/sleeping-heart/rising.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/sleeping-heart/rivals.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/social_brake.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/social_brake_lc02.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/sonar-audit/npz_without.py,,not run,,,leaves out the exposed tags for another program; no command on a page
+S429C,experiments/sonar-audit/pandas_without.py,,not run,,,leaves out the exposed tags for another program; no command on a page
+S429C,experiments/sonar-audit/without.py,,not run,,,leaves out the exposed tags for another program; no command on a page
+S429C,experiments/sonar-on/check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/sonar-on/clock.py,,not run,,,"its decoys are lists of 3,000 to 45,000 clicks, sw19_243a has 135,228; T-2481 ran it without all 32 exposed tags: only counts changed"
+S429C,experiments/sonar-on/sonar_on.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: the same output"
+S429C,experiments/sonar-on/twice.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: the same output"
+S429C,experiments/sonar-recheck/recheck.py,,not run,,,compares the scores with and without the exposed tags itself
+S429C,experiments/sonar-recheck/subsets.py,,not run,,,compares the scores with and without the exposed tags itself
+S429C,experiments/sonar-recheck/without.py,,not run,,,compares the scores with and without the exposed tags itself
+S429C,experiments/sonar-wait/after_review.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/sonar-wait/checks.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/sonar-wait/onset.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/sonar-wait/own_call.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/sonar-wait/recount.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/sonar-wait/second_review.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/sonar-wait/sonar_wait.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/sonar_clearance.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/stay-in-step/checks.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/stay-in-step/recount.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/stay-in-step/review.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/stay-in-step/stay_in_step.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/stop-other-sea/fits.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/test_click_clock.py,,not run,,,"keeps to the authors' list of tags used, which lacks sw19_243a"
+S429C,experiments/test_next_click.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/test_search_braking.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/text-after-rule/readers/02/make_cache.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/text-after-rule/readers/09/calc.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/text-after-rule/readers/20/cache_clicks.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/text-after-rule/readers/20/calc.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/text-after-rule/sample.py,,not run,,,"reads pages, not whales; no command on a page"
+S429C,experiments/text-after-rule/traces/t02.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/text-after-rule/traces/t09.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/text-after-rule/traces/t20.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/text-after-rule/traces/walk02.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/a1.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/a2.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/a3.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/a4.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/a5.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/a6.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/b1.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/b2.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/b3.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/b4.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/b5.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/b6.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/c1.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/c2.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/c3.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/c4.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/c4_bottom.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: the same output"
+S429C,experiments/thirty/c5.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/c6.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/common.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/d1.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/d2.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/d3.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/d4.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/d5.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/d6.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/e1.py,,not run,,,"keeps to the authors' list of tags used, which lacks sw19_243a; no command on a page"
+S429C,experiments/thirty/e2.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/e3.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/e4.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/e5.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/thirty/e6.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; T-2481 ran it without all 32 exposed tags: the same output"
+S429C,experiments/thirty/test_common.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/three-more-pairs/apart.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/three-more-pairs/attack.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/three-more-pairs/ends.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/train_braking.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/train_braking_check.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/two-tags-one-whale/after.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/two-tags-one-whale/power.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/two-tags-one-whale/recount.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/two-tags-one-whale/review.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/two-tags-one-whale/same_whale.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/unheard-control/after.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/unheard-control/after_date.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/unheard-control/after_ten.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/unheard-control/control.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/unheard-control/model.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/unheard-control/plan.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/unheard-control/profile.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/unheard-control/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/unheard-control/traps.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/unlisted-tags/sonar.py,,not run,,,"counts tags, no score; recount.py was run"
+S429C,experiments/vertical-persistence/clocks.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/vertical-retrace/score.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/vertical-retrace/verify.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/wear_limits.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,tools/rerun.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,tools/test_rerun.py,,not run,,,"takes a fixed set of recordings, sw19_243a not among them; no command on a page"
+S429C,experiments/med_stop_check.py,../clall.txt,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/one_body_check.py,../clall.txt,not run,,,"takes a fixed set of recordings, sw19_243a not among them"
+S429C,experiments/separate_depths_check.py,../clall.txt,not run,,,"takes a fixed set of recordings, sw19_243a not among them"

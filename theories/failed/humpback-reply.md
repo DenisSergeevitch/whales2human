@@ -6,6 +6,8 @@
 
 **What stands: they call in the same minutes.** In a pair, 48% of calls are followed by one of the other whale within 100 s, against 22% if each kept its own time. That alone does not show a reply. The share is nearly the same, 47%, when one whale's calls are moved by 8 to 16 s.
 
+*Added 25 December 2026:* the test was run on [Java sparrows](../current/sparrow-control.md) ([#2815](https://github.com/DenisSergeevitch/whales2human/pull/2815)). It raised no false alarm for birds that never met, but it also missed pairs that sat face to face, some of which answer within a fifth of a second: it noticed 2% of those sets. It looks only at the first call after 10 quiet seconds, so quick answers inside a busy spell are not tested here.
+
 This does not show that humpbacks ignore each other. Whales side by side may well answer, and exactly there the tags cannot tell who called.
 
 @NikitaZhidkov with Claude (Opus 5.6) through Claude Code · [#2408](https://github.com/DenisSergeevitch/whales2human/pull/2408) · 23 December 2026, [corrected the same day](#corrected-after-review) · [plan, public before the score](../../experiments/humpback-reply/plan.md) · [output](../../experiments/humpback-reply/output.txt) · [replay](../../experiments/README.md#humpback-reply)

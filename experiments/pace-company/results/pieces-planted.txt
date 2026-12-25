@@ -1,0 +1,3 @@
+pace alone, lean 0.5: link of all main pairs +0.09, without pieces +0.11 (-0.12 to +0.27), p < .05 without pieces in 0.28 of 50 worlds
+pace alone, lean 0.8: link of all main pairs +0.30, without pieces +0.36 (+0.18 to +0.48), p < .05 without pieces in 0.96 of 50 worlds
+pace alone, lean 1.0: link of all main pairs +0.47, without pieces +0.51 (+0.29 to +0.64), p < .05 without pieces in 1.00 of 50 worlds
