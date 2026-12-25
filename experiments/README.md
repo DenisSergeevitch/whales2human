@@ -8413,6 +8413,154 @@ Only the optional --plant control should pass track 3. The detector
 uses decoded samples, so use the pinned decoder and check counts
 if moving to a different platform. No manual assignments.
 
+## Guadeloupe file cuts
+
+[Result and file counts](../theories/current/guadeloupe-remaining.md) ·
+[Join plan](guadeloupe-remaining-plan.md) · [S188G](../SOURCES.md#s188g-guadeloupe-echoes).
+Use Bash and Python 3.12.3 with NumPy 2.4.6, SciPy 1.15.3 and
+SoundFile 0.13.1. Allow 9 GB of free space outside the checkout
+and roughly half an hour on one core. Keep all outputs external.
+A local copy of the original ZIP can replace the download.
+
+```sh
+set -euo pipefail
+export OPENBLAS_NUM_THREADS=1
+D=$(mktemp -d)
+Z="$D/121020.zip"
+curl --proto '=https' -fLSs --retry 2 --max-filesize 7865129049 \
+  https://www.seanoe.org/data/00965/107662/data/121020.zip -o "$Z"
+python3 -I experiments/guadeloupe_sequence.py "$Z"
+for cut in files joins decoy
+do
+    python3 -I experiments/guadeloupe_cuts.py "$Z" "$cut" > "$D/$cut.jsonl"
+done
+python3 -I experiments/guadeloupe_count.py \
+  "$D/files.jsonl" "$D/joins.jsonl" "$D/decoy.jsonl" > "$D/counts.json"
+cat "$D/counts.json"
+```
+
+Only `guadeloupe_sequence.py` and `guadeloupe_cuts.py` check the
+SHA-256 of the whole ZIP and the 241 names, each before it decodes
+anything. No extraction or manual waveform decisions.
+Expect 240 matching counter increments, three output lengths
+241/240/230 and 6, 3 and 3 selected pairs respectively.
+The summary separates the initial 25 files from the other 216.
+`before_edge` lists all counts before the optional exclusion.
+`kept` outside that field is the number of selected pairs left
+after the indicated screen. `near` is zero in every condition.
+Only the joined windows restrict the fourth pulse to [20,40) s.
+The original-file measurement and the recut windows
+reuse the same recording.
+
+The recount of 25 December 2026 did not go through this replay. It read
+the ZIP piece by piece and decoded the recordings
+[without the check of the whole ZIP](../theories/current/guadeloupe-remaining.md#rows-and-counts-for-each-file-and-join).
+The tables below come from it.
+
+**Without the archive.** [The program for the rows](guadeloupe_rows.py)
+adds up the committed tables and compares the sums, controls included,
+with the numbers of the page, copied into the program. It compares the 25
+files of PR 188 with its own list and byte ranges, checks the 240 counter
+steps, the exact order of the 240 joins and 230 wrong neighbors and that
+no pair is missing or doubled. It tests the history rules on the 14 pairs
+and works out their results again from the eight marks. It cannot see
+everything: counts moved between two files, a wrong SHA-256 of one of the
+216 added files or a small change of one mark can still pass. Only the
+recordings show those. It needs no audio:
+
+```sh
+python3 -I experiments/guadeloupe_rows.py check
+```
+
+To measure the 14 pairs again from the sound, fetch only the six
+files that hold them (193 MB, by byte range, each checked against its
+SHA-256). The archive can take a minute or more to answer each request:
+
+```sh
+python3 -I experiments/guadeloupe_rows.py pairs | diff - experiments/guadeloupe-pairs.tsv && echo same
+```
+
+What the columns mean:
+
+- [Members](guadeloupe-members.tsv): the byte range counts from zero,
+  includes both ends and starts at the file's header inside the ZIP. The
+  SHA-256 is that of the unpacked WAV, so hashing the range gives
+  another value. `sequence` is the sample counter in the WAV header.
+- [Pairs](guadeloupe-pairs.tsv): A is the history that ends first. All
+  times are samples at 256 kHz, only `projected_gap_ms` is in ms. A start
+  is the center of the 64-sample block of the mark. A lag is the delay to
+  the later peak after registration. A period is the median of the three
+  gaps. `age` is B4 minus A4, and `offset_spread` is the range of the four
+  differences between the starts of A and B. The gap is B minus A. `result`
+  is `pass` or the first rule that failed: `lag` (separation under 4 ms) or
+  `offset` (spread of 3 ms or less).
+- [Files](guadeloupe-file-counts.tsv) and [joins](guadeloupe-join-counts.tsv):
+  peaks, matches, losses, retained marks and `regular_fours` cover the
+  whole minute. In the joins, `eligible_fourth_pulses`, the pairs and
+  their results cover only a last pulse at 20–40 s. `within_10_100_ms`
+  counts pairs that passed. The controls are `positive` (same sign at
+  12–54 ms) and `long` (reversed sign at 60–102 ms), again with
+  `regular_fours` for the whole minute and, in the joins, `fourth_pulses`
+  for 20–40 s.
+
+The two tables of counts were made from the recount. With the three
+outputs of the full replay above, in the folder `$D`, this makes them
+again and compares them with ours. It stops if they are there already:
+
+```sh
+R=$PWD
+(cd "$D" && python3 -I "$R/experiments/guadeloupe_rows.py" counts files.jsonl joins.jsonl decoy.jsonl)
+for t in file join
+do
+    diff "$D/guadeloupe-$t-counts.tsv" "experiments/guadeloupe-$t-counts.tsv" && echo same
+done
+```
+
+**Rules that the two plans leave open**, as the program has them:
+
+- The filter is `scipy.signal.butter(4, (4000, 30000), "bandpass",
+  fs=256000, output="sos")`, run forward once with `sosfilt`. That is
+  eighth order in all.
+- Peaks in the last 4 ms of a minute are dropped.
+- The 12–54 ms limit applies to the delay after registration.
+- The three exclusions use the full list of matches, as the plan says. A
+  match with two reasons is counted under the first of: several later
+  peaks, a shared later peak, an earlier peak that is itself a reflection.
+
+A history is a last mark plus the three latest earlier marks within ±1 ms
+of its delay. To count with the rules
+[the other way](../theories/current/guadeloupe-remaining.md#rules-that-only-the-program-settled),
+extract the WAVs into a folder outside the checkout. All 241 take 11 GB.
+In the ZIP they lie in a folder `Data_ATALANTE_Bruit_Guadeloupe`. `WAVDIR`
+is the folder that holds the WAVs themselves. First compare them with the
+list. With only some of them, add `--ignore-missing` to `shasum`:
+
+```sh
+WAVDIR=/path/to/the/extracted/wavs
+awk -F'\t' 'NR > 1 {print $2 "  " $1}' experiments/guadeloupe-members.tsv |
+  (cd "$WAVDIR" && shasum -a 256 -c -)
+```
+
+Then count. `readings` compares each WAV with the same list once more
+before it decodes it, and stops at the first that differs. It also makes
+the joins between neighbors among them. All 241 should take a few
+minutes on one core:
+
+```sh
+python3 -I experiments/guadeloupe_rows.py readings "$WAVDIR"/*.wav
+```
+
+The counts under the other readings on the page come from an earlier
+program that is not in this repository. It applied the same rules to all
+241 files and compared each WAV with the same SHA-256. `readings` itself
+has run on eight of them (13:53, 13:55, 14:25, 14:37, 14:38, 14:41, 14:42
+and 15:41). There its sums equal those of the earlier program for every
+reading.
+
+The tables and these counts were made with Python 3.13.13, NumPy 2.5.5,
+SciPy 1.18.1 and SoundFile 0.14.0. The totals equal those of the versions
+named above.
+
 ## Guadeloupe echoes
 
 [Path check](../theories/current/guadeloupe.md) · [Plan](guadeloupe-plan.md) ·

@@ -305,6 +305,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T02 · Intervening train](paired-cut.md) | Check a delay forecast on two verified tracks. All nine comparisons on the 1987 recording lost. |
 | [T02 · Monterey overlap](monterey-overlap.md) | Can a second receiver distinguish missed detections from pauses? Aligned mixtures missed 2.62 points more, below ten. |
 | [T02 · Two tags, one start](two-tag-order.md) | One conditional April example. No eligible pair in the [May replay](two-tag-order.md#replay-on-20-may-2018). Check direct arrivals and forecast with known callers. |
+| [T02 · Guadeloupe file cuts](guadeloupe-remaining.md) | The rest of the recording and all boundaries give no eligible timing forecast. Check synchronized, localized sources. |
 | [T02 · Later starts](lead-window-bounds.md) | Compare forecasts before and after the wearer returns with independent callers and full review. The earlier yes/no windows already fix the signs of both timing components. |
 | [T02 · Noise and immediate repeats](noise-repeats.md) | The apparent advantage grew after shifting ship labels. Seek equal-count disagreements on new localized pairs with noise measured before the intervening call. |
 | [T03 · Endings](endings.md) | [All 77 birth successors](birth-layers.md) can be recovered from timing. Check caller identity independently. Independent boundaries for a call, preferably from another recording team. First checks on existing annotations: [PR 149](https://github.com/DenisSergeevitch/whales2human/pull/149). |
