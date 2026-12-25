@@ -1,0 +1,26 @@
+Rules 1 to 3: 240 cases, right 185 = 77 of 100
+
+1. ONE PAIR, MANY CASES
+   237 pairs of earlier calls. 3 serve more than one case, the most 2. 6 cases lie in such pairs
+   each pair counted once: 77 of 100, encounters drawn by lot 74 to 83, pairs drawn by lot 72 to 82
+
+2. BODY OR PLACE
+   1 to 2 ms between the two whales: right 99 of 134 = 74 of 100
+   2 to 4 ms between the two whales: right 39 of 48 = 81 of 100
+   4 to 8 ms between the two whales: right 30 of 37 = 81 of 100
+   over 8 ms between the two whales: right 17 of 21 = 81 of 100
+   4 ms or more, less the closer ones: +5 of 100, encounters drawn by lot -7 to +18
+
+Rule 4: 123 cases, right 85 = 69 of 100
+
+1. ONE PAIR, MANY CASES
+   74 pairs of earlier calls. 26 serve more than one case, the most 5. 75 cases lie in such pairs
+   each pair counted once: 67 of 100, encounters drawn by lot 62 to 74, pairs drawn by lot 57 to 76
+
+2. BODY OR PLACE
+   1 to 2 ms between the two whales: right 35 of 55 = 64 of 100
+   2 to 4 ms between the two whales: right 31 of 40 = 78 of 100
+   4 to 8 ms between the two whales: right 10 of 15 = 67 of 100
+   over 8 ms between the two whales: right 9 of 13 = 69 of 100
+   4 ms or more, less the closer ones: -2 of 100, encounters drawn by lot -19 to +18
+
