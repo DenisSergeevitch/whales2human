@@ -63,6 +63,49 @@ def challenge(data, models):
     print("pooled line, single-column ceilings", fitted, *full.max(axis=1))
 
 
+def challenge_ties(data):
+    """Evaluate every tied training fit at both timing tolerances."""
+    models = []
+    for ch in (0, 1):
+        choices = [winners(votes(k[k < 32 * R], c[ch])) for k, _, c in data[:2]]
+        models.append(np.array(list(product(*choices)), dtype=np.int64).T[:, :, None])
+
+    for source, radius in ((0, 128), (0, 64), (1, 128)):
+        passed = np.ones((models[0].shape[1], models[1].shape[1]), dtype=bool)
+        for i, (loc, valid, events) in enumerate(data):
+            k = (loc, valid)[source]
+            if i < 2:
+                k = k[k >= 32 * R]
+            targets = [k + predict(k, timing["START"][i], m) for m in models]
+
+            def hits(points):
+                columns = []
+                for target, t in zip(points, events):
+                    err, ok = timing["errors"](target, t)
+                    columns.append((ok & (abs(err) <= radius)).astype(np.float32))
+                # Exact integer counts: only 0s and 1s, at most 928 terms.
+                return (columns[0] @ columns[1].T).astype(np.int32)
+
+            observed = hits(targets)
+            best = hits([k[None, :], k[None, :]])
+            for offset in timing["DELAYS"][1:]:
+                best = np.maximum(best, hits([u + offset for u in targets]))
+            gap = observed - best
+            passed &= (2 * observed >= len(k)) & (20 * gap >= 3 * len(k))
+            print(
+                ("loc", "validated")[source],
+                radius,
+                FILES[i],
+                len(k),
+                "hits min max",
+                observed.min(),
+                observed.max(),
+                "min margin count",
+                gap.min(),
+            )
+        print("pass all three", passed.sum(), "of", passed.size)
+
+
 def normalized(x):
     y = x - x.mean(axis=-1, keepdims=True)
     norm = np.linalg.norm(y, axis=-1, keepdims=True)
@@ -173,3 +216,4 @@ if __name__ == "__main__":
         table = list(csv.DictReader(f))
     for d, origin, file in zip(series, timing["START"], FILES):
         waves(d, origin, file, models, coef, table)
+    challenge_ties(data)

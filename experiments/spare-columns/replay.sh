@@ -17,6 +17,7 @@ mkdir -p inputs
         sha256sum -c "$pins"
     done
 )
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 uv run --no-project --python 3.12 --with numpy==2.2.6 --with scipy==1.15.3 --with soundfile==0.13.1 python -IBW error "$here/audit.py" >audit.txt
 cmp audit.txt "$here/audit.txt"
 echo 'Spare-column checks match'

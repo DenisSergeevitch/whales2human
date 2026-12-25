@@ -395,3 +395,15 @@ wins, rate, median difference 123.0000 0.7885 0.0821 near and nonwins 0 0
 wins, rate, median difference 117.0000 0.7500 0.0924 near and nonwins 0 0
 beats both 100
 named lag MAE original previous next 30.6792 30.9282 31.0335
+loc 128 081356 383 hits min max 324 359 min margin count 321
+loc 128 085315 612 hits min max 400 405 min margin count 374
+loc 128 085452 331 hits min max 188 193 min margin count 170
+pass all three 2053440 of 2053440
+loc 64 081356 383 hits min max 0 342 min margin count -1
+loc 64 085315 612 hits min max 88 266 min margin count 73
+loc 64 085452 331 hits min max 124 161 min margin count 116
+pass all three 0 of 2053440
+validated 128 081356 698 hits min max 443 508 min margin count 437
+validated 128 085315 928 hits min max 572 575 min margin count 527
+validated 128 085452 458 hits min max 261 263 min margin count 234
+pass all three 2053440 of 2053440
