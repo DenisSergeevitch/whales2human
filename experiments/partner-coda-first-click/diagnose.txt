@@ -1,3 +1,11 @@
+copied dive 119b 2541 2649.798
+copied dive 119a 4402 4519.97
+copied dive 061c 427 616.61
+copied dive 061c 18274 18399.53
+copied dive 090b 4311 4472.649
+copied dive 090a 5764 5922.452
+copied dive 091b 13034 13209.824
+copied dive 091a 15027 15210.024
 held out A: total -31.014 bits; C30=1 bins -10.079; C30=0 bins -20.935
    C30 coef (std) trained on the others: 0.383  training C30 bins 83 events there 4
    rival coefs (std): {'zL': np.float64(1.98), 'vL': np.float64(0.57), 'log_elapsed': np.float64(0.38), 'own30': np.float64(0.34), 'own300': np.float64(0.42), 'zP': np.float64(-0.45), 'vP': np.float64(-0.92), 'Pclicks30': np.float64(-0.21), 'Pclick30': np.float64(-0.84), 'sin_h': np.float64(-0.43), 'cos_h': np.float64(-0.17), 'P_chat': np.float64(0.72), 'third30': np.float64(-0.17)}
@@ -17,4 +25,6 @@ held out C: total +0.133 bits; C30=1 bins +0.997; C30=0 bins -0.864
 Elapsed-band matched: observed first clicks in C30 bins 5, expected 0.92
    band start s: (C30 bins, events there, no-cue hazard) {0: (3, 0, np.float64(0.0)), 30: (11, 0, np.float64(0.0043)), 60: (19, 0, np.float64(0.0)), 90: (33, 0, np.float64(0.0)), 120: (34, 3, np.float64(0.0152)), 150: (6, 1, np.float64(0.0479)), 180: (5, 1, np.float64(0.0143))}
 Elapsed band x listener depth band (50 m) matched: expected 0.49 over 111 of 111 cue bins with a no-cue match
+Within 60 s of a partner excerpt, elapsed x depth matched: observed 5, expected 0.18 over 97 of 111 cue steps with a match; no-cue steps there 170, events 2
+Dives at risk whose first click fell in a dropped step: 9
    cue dives 7 with first click in a cue bin 5

@@ -53,5 +53,18 @@ for i in np.flatnonzero(C30 == 1):
         exp2 += y[base].mean()
         cells += 1
 print(f"Elapsed band x listener depth band (50 m) matched: expected {exp2:.2f} over {cells} of {int(C30.sum())} cue bins with a no-cue match")
+# Added after review (post hoc): the same matched count only among steps within 60 s of an annotated partner excerpt
+spans = {t: lib.coverage(C[t]) for t in C}
+near = np.array([any(s - 60 <= r["b"] - r["shift"] <= e + 60 for s, e in spans[r["P"]]) for r in info])
+exp3, cells3 = 0.0, 0
+for i in np.flatnonzero((C30 == 1) & near):
+    base = (band == band[i]) & (zb == zb[i]) & (C30 == 0) & near
+    if base.any():
+        exp3 += y[base].mean()
+        cells3 += 1
+print(f"Within 60 s of a partner excerpt, elapsed x depth matched: observed {int(y[(C30 == 1) & near].sum())}, expected {exp3:.2f} "
+      f"over {cells3} of {int(((C30 == 1) & near).sum())} cue steps with a match; no-cue steps there {int(((C30 == 0) & near).sum())}, events {int(y[(C30 == 0) & near].sum())}")
+# Added after review: first clicks lost because their step was dropped for partner coverage
+print("Dives at risk whose first click fell in a dropped step:", counts["risk"] - counts["censored"] - int(y.sum()))
 dives_cue = sorted({r["dive"] for r, c in zip(info, C30) if c})
 print("   cue dives", len(dives_cue), "with first click in a cue bin", len({info[i]["dive"] for i in range(len(info)) if C30[i] and y[i]}))
