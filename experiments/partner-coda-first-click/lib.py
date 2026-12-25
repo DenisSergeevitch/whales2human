@@ -42,6 +42,23 @@ def check(path, name):
         raise SystemExit(f"{name}: sha256 {got} differs from the pinned {SHA[name]}")
 
 
+def prh_name(tag):
+    return "%sprh%s.mat" % (full(tag), "13" if tag in ("133b", "134a") else "10")
+
+
+def check_prh(folder, tag):
+    """Compare a prh file with its pin in experiments/inputs.sha256."""
+    pins = {}
+    for line in open(HERE.parent / "inputs.sha256"):
+        parts = line.split()
+        if len(parts) == 2:
+            pins[Path(parts[1]).name] = parts[0]
+    name = prh_name(tag)
+    got = sha(Path(folder) / name)
+    if got != pins[name]:
+        raise SystemExit(f"{name}: sha256 {got} differs from the pin {pins[name]}")
+
+
 def codas(retag):
     """tag -> list of dicts: start, end, focal (1 own, 0 heard), n, icis, rec, tagon (h)."""
     check(retag, "retag.csv")
@@ -97,8 +114,7 @@ def clicks(clall, tags):
 
 def depth(folder, tag):
     """Depth once a second (repaired by tools/s06.py), NaN where unusable."""
-    m = s06.loadmat(str(Path(folder) / ("%sprh%s.mat" % (full(tag), "13" if tag in ("133b", "134a") else "10"))),
-                    variable_names=["p", "fs"])
+    m = s06.loadmat(str(Path(folder) / prh_name(tag)), variable_names=["p", "fs"])
     fs, p = float(np.ravel(m["fs"])[0]), np.ravel(m["p"]).astype(float)
     z = p[np.round(np.arange(int((len(p) - 1) / fs)) * fs).astype(int)]
     if tag in CUT:

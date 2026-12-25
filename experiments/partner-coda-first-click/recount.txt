@@ -1,0 +1,8 @@
+counts {'dives': 57, 'copied': 8, 'clicking': 0, 'missing': 0, 'risk': 49, 'censored': np.int64(2), 'dropped': 326} bins 2008 events 38
+C30 bins 111 events in them 5 cue dives 7 groups ['A', 'B', 'C']
+gain -37.6752 bits per group {'A': np.float64(-30.988157020993143), 'B': np.float64(-6.821272399349662), 'C': np.float64(0.13425674690717812)}
+placebo -30.8836 bits per group {'A': np.float64(-27.833605512584764), 'B': np.float64(-2.940959380000217), 'C': np.float64(-0.10899118906504464)}
+C30 coefficient (standardised) +0.1482
+time-shift null (199 draws, seed 7): p = 0.860
+conditions {'a': np.False_, 'b': np.False_, 'c': np.True_, 'd': np.False_, 'e': np.False_, 'f': False}
+verdict inconclusive (exposure)
