@@ -13,7 +13,7 @@
 - **Sperm whales:** an hourly table of clicks from recorders in the Gulf of Alaska, made with a program and checked by analysts, by [Posdaljian and others (2024)](../../SOURCES.md#s2672g-gulf-of-alaska-recorders).
 - **Killer whales:** we found no released table of their calls there. But reports of the Scripps Institution for the US Navy [draw every bout of calls](../../SOURCES.md#s2672g-gulf-of-alaska-recorders) by day and hour. We read the times off the drawings.
 
-Different people marked the two species, so attention to one did not cost marks of the other. Only hours without killer whale calls are compared, so the calls could not hide the clicks.
+Different people marked the two species, so attention to one did not cost marks of the other. Only hours without killer whale calls are compared, so the calls could not hide the clicks. Dolphins were not cut. (Note of 25 December 2026: on Atlantic recorders with a related program, a third of the sperm whale entries is missing [while dolphins click](../current/dolphin-masking.md). Whether dolphins matter here has not been checked.)
 
 ## Result
 
@@ -100,6 +100,8 @@ We found this after the score. Three readings fit, and these data cannot tell th
 - **For this recorder: the log behind the drawings.** Scripps has the exact start, end and type of every bout. With it the days are certain, and the periods without a drawing (mid-2014 to 2015, summer 2017) are filled. Then the same rule can be run again. It would still be about mostly fish-eating killer whales.
 - **For the real question: mammal-eating killer whales** with sperm whales clicking nearby. By our trials about 90 visits with certain days show a silence in every third one. That needs a place where the two meet often. Bremer Canyon off Australia may be one, which we have not checked. Four recorders around one group would also give the distances. We found no open table with both species there.
 
+**Related, 25 December 2026:** [T-2777](azores-visitors.md) asks the same kind of question by eye and over days: after pilot whales or false killer whales came to an Azores island group, boats met sperm whales on 8.6% fewer days than expected. The planned answer there is "no change by a fifth". It does not change the result of this page.
+
 ## Corrections of 24 December 2026
 
 - **After [a review](https://github.com/DenisSergeevitch/whales2human/pull/2672#pullrequestreview-6497997638) by @DenisSergeevitch.** 31 start times from the names of Quinault sound files stood in our program, though we had called that source link only. They are now read from the reader's own copy of the public list. Every output is the same. The hourly rows of the five scored recorders are added for his recount, and the made-up sets are said to be slightly larger than the real one.
@@ -114,3 +116,7 @@ A second agent of the same model reviewed the first version. No person has check
 - **The check with exact times looked better than it is.** We wrote that 44 exact times fell on the right day and hour. 27 of them are from Quinault, which gives no scored visit. In the Gulf it is 17 of 24, at the Kenai recorder 12 of 15, in the coarse drawing 1 of 2. Some of these times were used to set the axes, so they are not an independent check.
 - **A count file had been cut.** It left out the numbers that were seen by mistake. The full output is back.
 - The constants for reading the drawings were only in the program. They are now in the [notes to the plan](../../experiments/killer-whale-visits/plan.md#notes-added-after-the-score), with [new checks of the axes](../../experiments/killer-whale-visits/results/recheck.txt).
+
+## Later: beaked whales and pilot whales
+
+25 December 2026. [T-2769](../current/quiet-for-pilot-whales.md) ([#2769](https://github.com/DenisSergeevitch/whales2human/pull/2769)) used a like method for goose-beaked whales off Cape Hatteras. After pilot whale visits 24% of the 5-minute pieces were missing (15 to 33%), a yes by its rule. It is not settled that this is a reaction, so it does not give the example of a sure reaction that this page was looking for either.

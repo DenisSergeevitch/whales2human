@@ -37,6 +37,8 @@ Konrad and colleagues published 25,001 photographs of named whales with their ti
 
 ## Camera clocks for ten tag days
 
+*Later (25 December 2026, [T-2858](tag-names.md)):* the same photographs also give likely wearers and clocks for `sw15_061a` and `sw15_090c`.
+
 The same photographs give what tag data here lacked: a second clock. When the wearer of a tag is photographed as it dives, the camera and the depth record of the tag show the same moment. On ten days the two agree to a few seconds in at least two dives ([all fits](../../experiments/dive-order/clocks.txt)).
 
 | Day | Tags | Dives that fit, tag by tag | `TagOnTime` of S19A less camera |

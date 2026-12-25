@@ -6,6 +6,8 @@ A hunting sperm whale clicks about twice a second. **In the Gulf of Mexico it le
 
 **Corrected again on the same day.** Off Virginia to Florida the direction was not new to us. We had [reported before](shared-pace.md) that whales with no other in the recording click 7 to 8% more slowly there, and the plan did not say so. Without the recorders on which that was seen the effect stays, -2.3% (-4.6 to -0.6).
 
+**Tested again in the Gulf of Mexico.** Added on 2026-12-25 by @cheack, [#2852](https://github.com/DenisSergeevitch/whales2human/pull/2852). At five deep places, with a new plan and a coarser count of whales, [it held](../experiments/crowd-deep-gulf/README.md): -1.6% (-2.3 to -0.9) for each doubling, where these arrays give -1.4% with that count. About 40% of it is size: large whales click slowly and are more often alone. **But it does not settle the question:** made-up whales without any link to company, counted in the same way, can show as large a slope ([#2864](https://github.com/DenisSergeevitch/whales2human/pull/2864)). Whether the same happens with the arrays was not tested.
+
 **We do not think that whales speed up when company comes.** Among whales of one day little of it is left. So it is more a matter of which days and which whales: large slow males often hunt alone, and days with many whales are fast days.
 
 Owner @abarsegov, with a Claude Code agent. Continues [the pace of the hour](pace-of-the-hour.md).
@@ -52,7 +54,7 @@ Off California [the same was seen](https://github.com/DenisSergeevitch/whales2hu
 ## Tried to break it
 
 - **Noise.** A noisy hour hides whales and clicks. With the noise in six bands held fixed -3.1%, with lost clicks, loudness and noise -3.7%. Off the coast -2.6%.
-- **Fast whales are easier to count.** True, and it adds to the effect. We [slowed the clicks down](../experiments/crowd-pace/thin.txt) and lost 0.5 to 0.7% of the whales for each 1%. Put right, -2.8% (-4.0 to -1.7) is left. When clicks are left out at random the loss is up to 1.9%, and then -1.7% (-2.7 to -0.7) is left.
+- **Fast whales are easier to count.** True, and it adds to the effect. We [slowed the clicks down](../experiments/crowd-pace/thin.txt) and lost 0.5 to 0.7% of the whales for each 1%. Put right, -2.8% (-4.0 to -1.7) is left. When clicks are left out at random the loss is up to 1.9%, and then -1.7% (-2.7 to -0.7) is left. **Tested with made-up whales too.** Added on 2026-12-25 by @cheack, [#2869](https://github.com/DenisSergeevitch/whales2human/pull/2869): whales whose pace has no link with company show [almost no slope](../experiments/lost-slow-arrays/README.md) in this program. With slow whales taken out by force at that worst rate, -1.5 to -1.7% is left with even tracks, below 0. So counting does not explain the result in the Gulf of Mexico.
 - **Season and hour.** With a curve for the season -2.8%, for the hour of the day -3.0%. Off the coast, against whales of the same 30 days, -1.5% (-2.4 to -0.7).
 - **Mixed-up clicks.** Whales far from any other in angle -3.1% (-5.2 to -1.1). With only even tracks -1.2% (-3.0 to 0.7), so this check no longer helps us.
 - **One place?** The two arrays of 2019 to 2020 alone are not sure: -5.3% (-8.0 to 9.0) and -6.8% (-17.0 to 0.9). Off the coast Blake Escarpment, Hatteras and the Virginia Canyons show it. Jacksonville, Savannah Deep and Wilmington are not sure.
