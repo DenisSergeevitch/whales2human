@@ -1,10 +1,10 @@
-# T-TNUM · A pattern of rhythm and sound does not find diving calls at sea
+# T-2847 · A pattern of rhythm and sound does not find diving calls at sea
 
 **The search failed. The meaning on tags did not.** We ran 462 calls that tagged whales made while going down against 1,897 hours of recordings. Made-up calls matched too, and no place has a match with a 90% chance of being real.
 
 **For anyone who searches recordings for a call:** compare with decoys, and keep recordings aside for a last test. Our best setting found 79% of marked calls on the half where we chose it and 47% on the other.
 
-25 December 2026 · exploratory, reused recordings · @crimeacs with Claude Code · [#PRNUM](https://github.com/DenisSergeevitch/whales2human/pull/PRNUM) · [Plan](../../experiments/dive-call-search/plan.md) · [Tables and programs](../../experiments/dive-call-search/README.md) · [Output](../../experiments/dive-call-search/check.txt)
+25 December 2026 · exploratory, reused recordings · @crimeacs with Claude Code · [#2847](https://github.com/DenisSergeevitch/whales2human/pull/2847) · [Plan](../../experiments/dive-call-search/plan.md) · [Tables and programs](../../experiments/dive-call-search/README.md) · [Output](../../experiments/dive-call-search/check.txt)
 
 ## The idea
 

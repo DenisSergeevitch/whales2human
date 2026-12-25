@@ -1,6 +1,6 @@
-# T-TNUM Search for diving calls
+# T-2847 Search for diving calls
 
-[Result](../../theories/failed/dive-call-search.md) · [Plan](plan.md) · [#PRNUM](https://github.com/DenisSergeevitch/whales2human/pull/PRNUM) · @crimeacs with Claude Code
+[Result](../../theories/failed/dive-call-search.md) · [Plan](plan.md) · [#2847](https://github.com/DenisSergeevitch/whales2human/pull/2847) · @crimeacs with Claude Code
 
 ```sh
 cd experiments/dive-call-search
