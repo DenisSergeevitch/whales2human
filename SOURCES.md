@@ -2645,6 +2645,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-25 | @lari4 · [#2748](https://github.com/DenisSergeevitch/whales2human/pull/2748) | [T-2748 · A hidden change in the listeners of T-2038](theories/current/slow-two-ways.md) | Reuse of [S-AEONL](#s-aeonl-aeon-slow-clicks) through the nine tables that [#2038](https://github.com/DenisSergeevitch/whales2human/pull/2038) derived from it: recordings, bouts and listeners of 2022, 2023 and 2024, SHA-256 checked by [`ways.py`](experiments/slow-two-ways/ways.py) before it scores; the recount does not check it and follows a run of `ways.py` on the same folder. Recomputed from those tables, no audio read. No new data or external material, nothing redistributed. |
 | 2026-12-24 | @DenisKOMAROV · [#2773](https://github.com/DenisSergeevitch/whales2human/pull/2773) | [T-2038 · Slow clicks and hunting whales](discoveries/slow-click-listeners.md) | Reuse [S-AEONL](#s-aeonl-aeon-slow-clicks), University of New Hampshire and JASCO, through the tables of recordings, bouts and listeners that @abarsegov published in [#2038](https://github.com/DenisSergeevitch/whales2human/pull/2038) ([folder](experiments/slow-listeners/)), all three seasons. Silences were planted in these tables to see how often the plan's rules notice them. No sound opened, no new source. |
 | 2026-12-25 | @ponikarovskii with Claude Code · [#2762](https://github.com/DenisSergeevitch/whales2human/pull/2762) | [T-2762 · W01 on whole Watkins tapes](experiments/watkins-masters/README.md) | [S1818M](#s1818m-watkins-master-tapes): 87 channel files of 22 tapes from 12 dates, [SHA-256](experiments/watkins-masters/inputs.sha256). Clicks were detected and given to sources by arrival delay, the first nine clicks of each train were read to count openings for [W01](discoveries/closing.md), and the offset between hydrophones was measured. Published: click times, delays, source numbers, levels, counts and clock offsets. [S01](#s01-dominica-dialogues) reused with the reader of [#1680](https://github.com/DenisSergeevitch/whales2human/pull/1680) to check the scorer on W01's own table. No sound, clip or catalogue text included. |
+| 2026-12-25 | @lebedevilya · [NEW] | [Infra · S-AZORES-ECHO deduplication](#s-azores-echo-surface-returns-and-pressure) | Consolidated the duplicate `## S-AZORES-ECHO` heading into a `### Foraging clicks and potential prey traces` subsection under `## S-AZORES-ECHO Surface returns and pressure` with an explicit `<a id="s-azores-echo-foraging-clicks-and-potential-prey-traces"></a>` anchor so `tools/check_replays.py`'s `source_errors()` returns `[]` with zero words lost and all existing links preserved. No new data or external material. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
 
@@ -9634,6 +9635,11 @@ times, potential prey and bottom echo tracks and depth at 25 Hz.
 Timing joins, forecasts and controls are ours. No recordings or
 original data files redistributed.
 
+<a id="s-azores-echo-foraging-clicks-and-potential-prey-traces"></a>
+### Foraging clicks and potential prey traces
+
+**Pernille Tønnesen, Cláudia Oliveira, Mark Johnson and Peter Teglberg Madsen**. [The long-range echo scene of the sperm whale biosonar](https://doi.org/10.1098/rsbl.2020.0134); [original Dryad data](https://doi.org/10.5061/dryad.tqjq2bvwg), [archived CC0 release](https://zenodo.org/records/3981161). One echo-bearing tagged whale recorded in the Azores, 27 dives. Use the authors’ focal click times and their separate potential-prey echo traces, not alleged recipient labels; trace interiors are interpolated. The two native MAT inputs and historical workbook are [pinned by hash](experiments/sonar-prefix/inputs.sha256), not redistributed. See [early-rhythm specificity check](theories/failed/sonar-prefix.md).
+
 ## S793R Regularity inputs
 
 **Lorenzo Zaffina, Corrado Monti, Simone Poetto, Maxime Lucas,
@@ -9673,10 +9679,6 @@ for S279A NOAA SWFSC [audio](https://doi.org/10.25921/dyh7-sb91) (NCEI terms),
 S279R Simonis et al. [field methods](https://doi.org/10.25923/w5xx-jz73)
 and S285A Rankin et al. [Adrift markers](https://github.com/SAEL-SWFSC/Adrift/tree/b2a26508f8e19e3606fb503770e9b51c05ca07d9)
 (CC0 1.0). None of the underlying files were needed for this bound.
-
-## S-AZORES-ECHO Foraging clicks and potential prey traces
-
-**Pernille Tønnesen, Cláudia Oliveira, Mark Johnson and Peter Teglberg Madsen**. [The long-range echo scene of the sperm whale biosonar](https://doi.org/10.1098/rsbl.2020.0134); [original Dryad data](https://doi.org/10.5061/dryad.tqjq2bvwg), [archived CC0 release](https://zenodo.org/records/3981161). One echo-bearing tagged whale recorded in the Azores, 27 dives. Use the authors’ focal click times and their separate potential-prey echo traces, not alleged recipient labels; trace interiors are interpolated. The two native MAT inputs and historical workbook are [pinned by hash](experiments/sonar-prefix/inputs.sha256), not redistributed. See [early-rhythm specificity check](theories/failed/sonar-prefix.md).
 
 ## S1020D Second by second profile
 
