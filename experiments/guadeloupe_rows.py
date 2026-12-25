@@ -19,6 +19,7 @@ from pathlib import Path
 from struct import unpack_from
 import subprocess
 import sys
+import time
 import zlib
 
 import numpy as np
@@ -48,7 +49,7 @@ PAGE = {
     "all 241 files": (11421, 549, 549, 134, 120, 8, 0, 6, 0),
     "joins outside the original 25": (None, None, 131, 26, 23, 0, 0, 3, 0),
     "joins touching an original file": (None, None, 37, 12, 12, 0, 0, 0, 0),
-    "all 240 joins": (None, 535, 168, 38, 35, 0, 0, 3, 0),
+    "all 240 joins": (11435, 535, 168, 38, 35, 0, 0, 3, 0),
     "the 230 left halves of the control": (None, None, 168, 38, 35, 0, 0, 3, 0),
     "wrong neighbors, i+11": (None, None, 154, 36, 33, 0, 0, 3, 0),
 }  # what guadeloupe-remaining.md says, None where it gives no number
@@ -100,6 +101,9 @@ def fetch(r):
         data += subprocess.run(["curl", "--proto", "=https", "--http1.1", "-fsS", "--speed-limit", "500", "--speed-time", "400", *rest, URL], stdout=subprocess.PIPE).stdout
         if len(data) >= b - a + 1:
             break
+        time.sleep(5)
+    else:
+        raise ValueError(f"The transfer of {r['file']} did not finish")
     if len(data) != b - a + 1 or data[:4] != b"PK\x03\x04":
         raise ValueError("Wrong byte range")
     wav = zlib.decompress(data[30 + sum(unpack_from("<HH", data, 26)) :], -15)
@@ -155,7 +159,8 @@ def check():
     ):
         print(label, len(rows), {k: total(rows, k) for k in (*COUNTS, *CONTROLS)})
         assert all(n in (None, total(rows, k)) for k, n in zip(SUMS, PAGE[label], strict=True)), label
-    assert [total(files, k) for k in list(COUNTS)[:5]] == [204005, 12783, 719, 343, 300]
+    assert [total(files, k) for k in list(COUNTS)[:5]] == [204005, 12783, 719, 343, 300] and total(real, "inverted_matches") == 12797
+    assert steps == [60 * RATE] * 240 and int(members[0]["sequence"]) == 11702272000
     for r in files + joins:
         v = {k: int(r[k]) for k in COUNTS}
         assert v["inverted_matches"] - v["several_later_peaks"] - v["shared_later_peak"] - v["earlier_peak_is_reflection"] == v["retained"]

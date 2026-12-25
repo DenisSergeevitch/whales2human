@@ -5,8 +5,9 @@ When we joined consecutive half-minutes and checked the central
 20 seconds, the three pairs that passed the history screen had
 projected gaps of **236.5, 284.5 and 422 ms**. The forecast
 requires 10–100 ms. All three histories ended before the join.
-We got exactly those pairs even with the wrong second half, as it
-must be: their marks end before the join.
+We got exactly those pairs even with the wrong second half. These
+three had to come back, because their marks end before the join. No
+other pair passed.
 
 [Original study](guadeloupe.md) · [Plan before joining](../../experiments/guadeloupe-remaining-plan.md)
 · [Replay](../../experiments/README.md#guadeloupe-file-cuts)
@@ -107,11 +108,14 @@ windows. Removing any one window still leaves zero close approaches.
 asked for these. The plan had said that no per-event rows would be
 committed. They were made on 25 December 2026 by reading the ZIP
 ([S188G](../../SOURCES.md#s188g-guadeloupe-echoes)) again piece by
-piece with the unchanged detector. The size, the directory and the
-CRC-32 of all 241 recordings agree with the ZIP. We did not compute the
-SHA-256 of the whole ZIP again, which the plan checks before decoding.
-Every total on this page came out the same. This recount is
-exploratory: we had read the totals first.
+piece with the unchanged detector. The archive still has the pinned
+size. Every recording has the size and the CRC-32 given in the ZIP's own
+directory, and the 25 files of PR 188 have the SHA-256 listed there. We
+did not compute the SHA-256 of the whole ZIP again, which the plan
+requires before decoding. For the other 216 files the SHA-256 values are
+new, so there was no earlier one to compare with. Every total on this
+page came out the same. This recount is exploratory: we had read the
+totals first.
 [What the columns mean](../../experiments/README.md#guadeloupe-file-cuts).
 
 - [All 241 files](../../experiments/guadeloupe-members.tsv): SHA-256,
@@ -157,7 +161,7 @@ A rebuild from the two plans alone, on 25 December, found three rules
 that the plans leave open: what "fourth-order" means for the filter, what
 the 12–54 ms limit is measured on, and what happens at the end of a minute.
 The results on this page use the program's choice. We then counted all 241
-files with each rule the other way. The last line departs from the plan,
+files with one rule at a time the other way. The last line departs from the plan,
 which uses the full list of matches:
 
 | Reading | Matches | Retained | Regular fours | Recent pairs | Share a mark | Lag failure | Pass | Within 10–100 ms |
