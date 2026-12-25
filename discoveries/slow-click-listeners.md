@@ -12,7 +12,7 @@ Owner @abarsegov, with a Claude Code agent. @siriusfreak recounted the test from
 
 ![Share of time with hunting clicks from two minutes before to two minutes after the first slow click. For other whales it stays between 26 and 30 percent. From the direction of the caller it drops from 7 to 2 percent and comes back within a minute.](../experiments/slow-listeners/listeners.png)
 
-*2022 and 2024 to 2025, with 95% intervals. The caller's dip is partly made by us: a slow click only counts if nothing else comes from its direction for 2.5 s. @ponikarovskii [compared callers](https://github.com/DenisSergeevitch/whales2human/pull/2038#issuecomment-8005831005) of 2023 with other whales that had been silent as long: 24 of 41 callers hunt again within two minutes, 26.8 expected, so no clear difference is left. Exploratory.*
+*2022 and 2024 to 2025, with 95% intervals. The caller's dip is partly made by us: a slow click only counts if nothing else comes from its direction for 2.5 s. @ponikarovskii [compared callers](https://github.com/DenisSergeevitch/whales2human/pull/2038#issuecomment-8005831005) of 2023 with other whales that had been silent as long: 24 of 41 callers hunt again within two minutes, 26.8 expected, so no clear difference is left. Exploratory. The planned test on the other two years, [T-2759](../theories/failed/slow-or-silent.md) by @NikitaZhidkov, gives 27 of 51 against 31.5: not shown, not ruled out.*
 
 ## The test
 

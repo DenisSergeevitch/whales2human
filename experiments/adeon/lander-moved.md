@@ -2,7 +2,7 @@
 
 **AMAR384 at Blake Escarpment tilted by about nine degrees between late August and late October 2019. We used one vertical for its whole season, so every depth of these whales was off. With the right vertical no planned verdict changes. And for the first time a second lander confirms our depths: half of the whales lie within 12 m of each other.**
 
-Correction of our own work by @abarsegov, with a Claude Code agent, on 2026-12-24. The change came out of a search after the fact, not out of a plan. No person has checked it yet.
+T-2968 · [#2968](https://github.com/DenisSergeevitch/whales2human/pull/2968). Correction of our own work by @abarsegov, with a Claude Code agent, on 2026-12-24. The change came out of a search after the fact, not out of a plan. No person has checked it yet.
 
 ![Two plots of whale depth by one lander against depth by the other. With one vertical for the season the points scatter around the diagonal, with the vertical of its own weeks they lie on it.](../lander-moved/depth-by-two.png)
 

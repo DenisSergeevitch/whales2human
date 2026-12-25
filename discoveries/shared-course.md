@@ -82,6 +82,8 @@ course, and the recipient swims that course too. Any test of a response in movem
 
 ## Weak points
 
+**The interval of the planned season is too narrow.** Its 31 days weigh like 5.8 equal ones, and then drawn days hold the truth in 84 to 92% of made-up worlds and not in 95%. Widened to make up for it, +0.173 has (−0.01 to 0.32) in place of (0.06 to 0.26). The later season 2017-2018 stays clear of zero, (0.30 to 0.58) ([T-2716](../experiments/day-intervals/README.md), 24 December 2026).
+
 The gains in this list belong to the planned forecast, with the leak.
 
 - **Whales close together in direction.** Keep only pairs at least 15 degrees apart (without CHB) and the test value drops to +0.101 (-0.034 to 0.188), the gain of the planned forecast to 3.6% (-2.1 to 6.8). The Bahamas and opposite-side
