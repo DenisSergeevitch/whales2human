@@ -54,22 +54,22 @@ $ checks.py S06 retag.csv
   movement, own forecast refitted on Dominica            +0.0412 bits per event, on slid records -0.0045, p 0.121
   movement, from hour 3 of a pair                        -0.0172 bits per event, on slid records -0.0056, p 0.730
   movement, slides of 5 to 20 min                        +0.0199 bits per event, on slid records -0.0173, p 0.048
-  itself silent for 5 min, another whale's coda in the last 60 s, moved: slid             x0.41, +0.030 bits, by chance -0.004 (to +0.038), p 0.062, better on 5 dates; 0 of 64 departures in 4% of rows
+  itself silent for 5 min, another whale's coda in the last 60 s, moved: slid             x0.41, +0.030 bits, by chance -0.005 (to +0.030), p 0.054, better on 5 dates; 0 of 64 departures in 4% of rows
   itself silent for 5 min, another whale's coda in the last 60 s, moved: inside the rest  x0.41, +0.030 bits, by chance -0.007 (to +0.044), p 0.092, better on 5 dates; 0 of 64 departures in 4% of rows
-  itself silent for 5 min, another whale's coda in the last 120 s, moved: slid             x0.38, +0.039 bits, by chance -0.005 (to +0.060), p 0.080, better on 5 dates; 0 of 64 departures in 6% of rows
+  itself silent for 5 min, another whale's coda in the last 120 s, moved: slid             x0.38, +0.039 bits, by chance -0.007 (to +0.041), p 0.054, better on 5 dates; 0 of 64 departures in 6% of rows
   itself silent for 5 min, another whale's coda in the last 120 s, moved: inside the rest  x0.38, +0.039 bits, by chance -0.014 (to +0.050), p 0.090, better on 5 dates; 0 of 64 departures in 6% of rows
 In plain words, every 10 s of a rest, does the whale leave within the next two minutes?
   the companion went under in the last two minutes: 19% of 176 moments; otherwise 14% of 5148
   a coda in the last minute: 0% of 525 moments; otherwise 16% of 4799
 
 $ whose.py S06 retag.csv   (after the score)
-  any coda, 60 s, slid                                       chance x0.16, +0.211 bits per event, by chance +0.004 (to +0.158), p 0.022; better on 6 dates; 0 of 65 pair events and 10% of rows right after one
+  any coda, 60 s, slid                                       chance x0.16, +0.211 bits per event, by chance +0.000 (to +0.136), p 0.020; better on 6 dates; 0 of 65 pair events and 10% of rows right after one
   any coda, 60 s, moved inside the rest                      chance x0.16, +0.211 bits per event, by chance +0.018 (to +0.103), p 0.002; better on 6 dates; 0 of 65 pair events and 10% of rows right after one
-  the whale's own, slid                                      chance x0.22, +0.134 bits per event, by chance +0.005 (to +0.094), p 0.030; better on 6 dates; 0 of 65 pair events and 4% of rows right after one
+  the whale's own, slid                                      chance x0.22, +0.134 bits per event, by chance +0.010 (to +0.114), p 0.048; better on 6 dates; 0 of 65 pair events and 4% of rows right after one
   the whale's own, moved inside the rest                     chance x0.22, +0.134 bits per event, by chance +0.016 (to +0.085), p 0.002; better on 6 dates; 0 of 65 pair events and 4% of rows right after one
-  another whale's, slid                                      chance x0.19, +0.154 bits per event, by chance +0.011 (to +0.144), p 0.044; better on 6 dates; 0 of 65 pair events and 8% of rows right after one
+  another whale's, slid                                      chance x0.19, +0.154 bits per event, by chance +0.009 (to +0.128), p 0.036; better on 6 dates; 0 of 65 pair events and 8% of rows right after one
   another whale's, moved inside the rest                     chance x0.19, +0.154 bits per event, by chance +0.020 (to +0.095), p 0.010; better on 6 dates; 0 of 65 pair events and 8% of rows right after one
-  the tagged companion's own, slid                           chance x0.45, +0.013 bits per event, by chance -0.007 (to +0.024), p 0.074; better on 5 dates; 0 of 65 pair events and 3% of rows right after one
+  the tagged companion's own, slid                           chance x0.45, +0.013 bits per event, by chance -0.000 (to +0.041), p 0.114; better on 5 dates; 0 of 65 pair events and 3% of rows right after one
   the tagged companion's own, moved inside the rest          chance x0.45, +0.013 bits per event, by chance -0.009 (to +0.019), p 0.116; better on 5 dates; 0 of 65 pair events and 3% of rows right after one
   another whale's, 30 s, moved inside the rest               chance x0.24, +0.092 bits per event, by chance +0.008 (to +0.064), p 0.002; better on 5 dates; 0 of 65 pair events and 6% of rows right after one
   another whale's, 120 s, moved inside the rest              chance x0.15, +0.254 bits per event, by chance +0.042 (to +0.147), p 0.004; better on 6 dates; 0 of 65 pair events and 12% of rows right after one
@@ -77,10 +77,10 @@ $ whose.py S06 retag.csv   (after the score)
   any coda, 30 s, moved inside the rest                      chance x0.19, +0.154 bits per event, by chance +0.007 (to +0.075), p 0.002; better on 6 dates; 0 of 65 pair events and 8% of rows right after one
   any coda, 120 s, moved inside the rest                     chance x0.13, +0.312 bits per event, by chance +0.037 (to +0.139), p 0.002; better on 6 dates; 0 of 65 pair events and 14% of rows right after one
   any coda, 300 s, moved inside the rest                     chance x0.13, +0.426 bits per event, by chance +0.081 (to +0.208), p 0.004; better on 6 dates; 2 of 65 pair events and 26% of rows right after one
-  any coda, beyond: companion up                             chance x0.17, +0.221 bits per event, by chance +0.002 (to +0.154), p 0.012; better on 6 dates; 0 of 65 pair events and 10% of rows right after one
-  any coda, beyond: coda earlier in this rest                chance x0.20, +0.074 bits per event, by chance -0.010 (to +0.098), p 0.074; better on 5 dates; 0 of 65 pair events and 10% of rows right after one
-  another whale's, beyond: companion up                      chance x0.20, +0.159 bits per event, by chance +0.009 (to +0.149), p 0.042; better on 6 dates; 0 of 65 pair events and 8% of rows right after one
-  another whale's, beyond: coda earlier in this rest         chance x0.25, +0.030 bits per event, by chance -0.008 (to +0.081), p 0.136; better on 5 dates; 0 of 65 pair events and 8% of rows right after one
+  any coda, beyond: companion up                             chance x0.17, +0.221 bits per event, by chance -0.001 (to +0.132), p 0.018; better on 6 dates; 0 of 65 pair events and 10% of rows right after one
+  any coda, beyond: coda earlier in this rest                chance x0.20, +0.074 bits per event, by chance -0.012 (to +0.092), p 0.062; better on 5 dates; 0 of 65 pair events and 10% of rows right after one
+  another whale's, beyond: companion up                      chance x0.20, +0.159 bits per event, by chance +0.008 (to +0.126), p 0.034; better on 6 dates; 0 of 65 pair events and 8% of rows right after one
+  another whale's, beyond: coda earlier in this rest         chance x0.25, +0.030 bits per event, by chance -0.007 (to +0.079), p 0.142; better on 5 dates; 0 of 65 pair events and 8% of rows right after one
   any coda, moved inside the rest, without sw14_119          chance x0.17, +0.216 bits per event, by chance +0.001 (to +0.073), p 0.002; better on 5 dates; 0 of 50 pair events and 12% of rows right after one
   any coda, moved inside the rest, without sw15_061          chance x0.22, +0.162 bits per event, by chance +0.015 (to +0.095), p 0.002; better on 5 dates; 0 of 55 pair events and 6% of rows right after one
   any coda, moved inside the rest, without sw15_078          chance x0.17, +0.218 bits per event, by chance +0.009 (to +0.087), p 0.002; better on 5 dates; 0 of 56 pair events and 11% of rows right after one
@@ -108,30 +108,30 @@ $ posture.py S06 retag.csv   (after the score)
 what the whale's own posture adds to its own forecast, bits per event:
   last minute only: +0.019
   posture: +0.084
-  any, 60 s; known: posture; moved: slid                                                       x0.20, +0.158 bits, by chance -0.007 (to +0.133), p 0.034, better on 5 dates; 7.6 departures expected after a coda, 0 to 2 seen
+  any, 60 s; known: posture; moved: slid                                                       x0.20, +0.158 bits, by chance -0.009 (to +0.114), p 0.036, better on 5 dates; 7.6 departures expected after a coda, 0 to 2 seen
   any, 60 s; known: posture; moved: inside the rest                                            x0.20, +0.158 bits, by chance -0.004 (to +0.061), p 0.002, better on 5 dates; 7.6 departures expected after a coda, 0 to 2 seen
-  any, 120 s; known: posture; moved: slid                                                      x0.16, +0.246 bits, by chance -0.010 (to +0.131), p 0.014, better on 5 dates; 11.1 departures expected after a coda, 0 to 2 seen
+  any, 120 s; known: posture; moved: slid                                                      x0.16, +0.246 bits, by chance -0.012 (to +0.132), p 0.018, better on 5 dates; 11.1 departures expected after a coda, 0 to 2 seen
   any, 120 s; known: posture; moved: inside the rest                                           x0.16, +0.246 bits, by chance -0.003 (to +0.095), p 0.002, better on 5 dates; 11.1 departures expected after a coda, 0 to 2 seen
-  another whale's, 60 s; known: posture; moved: slid                                           x0.24, +0.107 bits, by chance +0.005 (to +0.131), p 0.072, better on 5 dates; 5.8 departures expected after a coda, 0 to 2 seen
+  another whale's, 60 s; known: posture; moved: slid                                           x0.24, +0.107 bits, by chance -0.002 (to +0.111), p 0.066, better on 5 dates; 5.8 departures expected after a coda, 0 to 2 seen
   another whale's, 60 s; known: posture; moved: inside the rest                                x0.24, +0.107 bits, by chance -0.000 (to +0.062), p 0.002, better on 5 dates; 5.8 departures expected after a coda, 0 to 2 seen
-  another whale's, 120 s; known: posture; moved: slid                                          x0.18, +0.192 bits, by chance +0.002 (to +0.165), p 0.046, better on 5 dates; 9.2 departures expected after a coda, 0 to 2 seen
+  another whale's, 120 s; known: posture; moved: slid                                          x0.18, +0.192 bits, by chance -0.004 (to +0.145), p 0.028, better on 5 dates; 9.2 departures expected after a coda, 0 to 2 seen
   another whale's, 120 s; known: posture; moved: inside the rest                               x0.18, +0.192 bits, by chance -0.001 (to +0.098), p 0.002, better on 5 dates; 9.2 departures expected after a coda, 0 to 2 seen
-  the whale's own, 60 s; known: posture; moved: slid                                           x0.27, +0.093 bits, by chance +0.006 (to +0.078), p 0.042, better on 5 dates; 5.4 departures expected after a coda, 0 to 2 seen
+  the whale's own, 60 s; known: posture; moved: slid                                           x0.27, +0.093 bits, by chance +0.003 (to +0.095), p 0.056, better on 5 dates; 5.4 departures expected after a coda, 0 to 2 seen
   the whale's own, 60 s; known: posture; moved: inside the rest                                x0.27, +0.093 bits, by chance +0.007 (to +0.075), p 0.010, better on 5 dates; 5.4 departures expected after a coda, 0 to 2 seen
-  the whale's own, 120 s; known: posture; moved: slid                                          x0.20, +0.162 bits, by chance +0.007 (to +0.129), p 0.030, better on 5 dates; 8.6 departures expected after a coda, 0 to 2 seen
+  the whale's own, 120 s; known: posture; moved: slid                                          x0.20, +0.162 bits, by chance +0.003 (to +0.149), p 0.042, better on 5 dates; 8.6 departures expected after a coda, 0 to 2 seen
   the whale's own, 120 s; known: posture; moved: inside the rest                               x0.20, +0.162 bits, by chance +0.015 (to +0.134), p 0.032, better on 5 dates; 8.6 departures expected after a coda, 0 to 2 seen
   any, 60 s; known: last minute only; moved: inside the rest                                   x0.19, +0.156 bits, by chance +0.003 (to +0.071), p 0.002, better on 6 dates; 7.8 departures expected after a coda, 0 to 2 seen
-  any, 60 s; known: posture and earlier coda; moved: slid                                      x0.24, +0.117 bits, by chance -0.008 (to +0.142), p 0.074, better on 5 dates; 6.5 departures expected after a coda, 0 to 2 seen
-  any, 120 s; known: posture and earlier coda; moved: slid                                     x0.19, +0.196 bits, by chance -0.011 (to +0.158), p 0.032, better on 5 dates; 9.6 departures expected after a coda, 0 to 2 seen
+  any, 60 s; known: posture and earlier coda; moved: slid                                      x0.24, +0.117 bits, by chance -0.009 (to +0.117), p 0.048, better on 5 dates; 6.5 departures expected after a coda, 0 to 2 seen
+  any, 120 s; known: posture and earlier coda; moved: slid                                     x0.19, +0.196 bits, by chance -0.012 (to +0.157), p 0.030, better on 5 dates; 9.6 departures expected after a coda, 0 to 2 seen
   any, 300 s; known: posture; moved: inside the rest                                           x0.16, +0.316 bits, by chance -0.019 (to +0.138), p 0.004, better on 5 dates; 21.2 departures expected after a coda, 0 to 2 seen
   another whale's, 300 s; known: posture; moved: inside the rest                               x0.14, +0.351 bits, by chance -0.020 (to +0.154), p 0.002, better on 5 dates; 19.0 departures expected after a coda, 0 to 2 seen
   the tagged companion's own, 120 s; known: posture; moved: inside the rest                    x0.54, +0.010 bits, by chance -0.008 (to +0.028), p 0.146, better on 4 dates; 1.6 departures expected after a coda, 0 to 2 seen
 
 $ false_alarms.py S06 retag.csv   (after the score)
   slid              60 s, codas do not matter: p <= .05 in 8% of 100 made-up seas
-  slid              60 s, codas matter, x0.16: p <= .05 in 69% of 100 made-up seas
-  slid             120 s, codas do not matter: p <= .05 in 6% of 100 made-up seas
-  slid             120 s, codas matter, x0.16: p <= .05 in 54% of 100 made-up seas
+  slid              60 s, codas matter, x0.16: p <= .05 in 71% of 100 made-up seas
+  slid             120 s, codas do not matter: p <= .05 in 5% of 100 made-up seas
+  slid             120 s, codas matter, x0.16: p <= .05 in 55% of 100 made-up seas
   inside the rest   60 s, codas do not matter: p <= .05 in 4% of 100 made-up seas
   inside the rest   60 s, codas matter, x0.16: p <= .05 in 54% of 100 made-up seas
   inside the rest  120 s, codas do not matter: p <= .05 in 7% of 100 made-up seas
@@ -165,13 +165,13 @@ turn: 76 events of 13 listeners, 6 dates, a coda in the last minute in 2% of row
    by date: {'sw14_119': 0.002, 'sw15_061': 0.04, 'sw15_078': -0.017, 'sw15_090': 0.001, 'sw15_091': -0.009, 'sw16_133': 0.071}
 
 $ gap.py whose S06 retag.csv
-  any coda, 60 s, slid                                       chance x0.18, +0.189 bits per event, by chance +0.002 (to +0.072), p 0.002; better on 5 dates; 0 of 65 pair events and 10% of rows right after one
+  any coda, 60 s, slid                                       chance x0.18, +0.189 bits per event, by chance +0.000 (to +0.070), p 0.002; better on 5 dates; 0 of 65 pair events and 10% of rows right after one
   any coda, 60 s, moved inside the rest                      chance x0.18, +0.189 bits per event, by chance +0.013 (to +0.096), p 0.002; better on 5 dates; 0 of 65 pair events and 10% of rows right after one
-  the whale's own, slid                                      chance x0.27, +0.090 bits per event, by chance +0.001 (to +0.036), p 0.002; better on 5 dates; 0 of 65 pair events and 4% of rows right after one
+  the whale's own, slid                                      chance x0.27, +0.090 bits per event, by chance +0.002 (to +0.035), p 0.002; better on 5 dates; 0 of 65 pair events and 4% of rows right after one
   the whale's own, moved inside the rest                     chance x0.27, +0.090 bits per event, by chance +0.007 (to +0.055), p 0.002; better on 5 dates; 0 of 65 pair events and 4% of rows right after one
-  another whale's, slid                                      chance x0.21, +0.148 bits per event, by chance +0.009 (to +0.059), p 0.002; better on 5 dates; 0 of 65 pair events and 8% of rows right after one
+  another whale's, slid                                      chance x0.21, +0.148 bits per event, by chance +0.006 (to +0.056), p 0.002; better on 5 dates; 0 of 65 pair events and 8% of rows right after one
   another whale's, moved inside the rest                     chance x0.21, +0.148 bits per event, by chance +0.012 (to +0.090), p 0.002; better on 5 dates; 0 of 65 pair events and 8% of rows right after one
-  the tagged companion's own, slid                           chance x0.40, +0.036 bits per event, by chance -0.003 (to +0.022), p 0.010; better on 5 dates; 0 of 65 pair events and 3% of rows right after one
+  the tagged companion's own, slid                           chance x0.40, +0.036 bits per event, by chance -0.002 (to +0.022), p 0.016; better on 5 dates; 0 of 65 pair events and 3% of rows right after one
   the tagged companion's own, moved inside the rest          chance x0.40, +0.036 bits per event, by chance -0.003 (to +0.032), p 0.034; better on 5 dates; 0 of 65 pair events and 3% of rows right after one
   another whale's, 30 s, moved inside the rest               chance x0.25, +0.105 bits per event, by chance +0.009 (to +0.069), p 0.002; better on 5 dates; 0 of 65 pair events and 6% of rows right after one
   another whale's, 120 s, moved inside the rest              chance x0.18, +0.191 bits per event, by chance +0.015 (to +0.093), p 0.002; better on 5 dates; 0 of 65 pair events and 12% of rows right after one
@@ -179,10 +179,10 @@ $ gap.py whose S06 retag.csv
   any coda, 30 s, moved inside the rest                      chance x0.20, +0.163 bits per event, by chance +0.011 (to +0.088), p 0.002; better on 5 dates; 0 of 65 pair events and 8% of rows right after one
   any coda, 120 s, moved inside the rest                     chance x0.16, +0.229 bits per event, by chance +0.015 (to +0.097), p 0.002; better on 5 dates; 0 of 65 pair events and 14% of rows right after one
   any coda, 300 s, moved inside the rest                     chance x0.20, +0.230 bits per event, by chance +0.017 (to +0.068), p 0.002; better on 6 dates; 2 of 65 pair events and 26% of rows right after one
-  any coda, beyond: companion up                             chance x0.18, +0.197 bits per event, by chance +0.001 (to +0.064), p 0.002; better on 6 dates; 0 of 65 pair events and 10% of rows right after one
-  any coda, beyond: coda earlier in this rest                chance x0.19, +0.149 bits per event, by chance -0.008 (to +0.045), p 0.002; better on 5 dates; 0 of 65 pair events and 10% of rows right after one
-  another whale's, beyond: companion up                      chance x0.21, +0.154 bits per event, by chance +0.007 (to +0.057), p 0.002; better on 5 dates; 0 of 65 pair events and 8% of rows right after one
-  another whale's, beyond: coda earlier in this rest         chance x0.22, +0.112 bits per event, by chance -0.005 (to +0.035), p 0.002; better on 5 dates; 0 of 65 pair events and 8% of rows right after one
+  any coda, beyond: companion up                             chance x0.18, +0.197 bits per event, by chance +0.001 (to +0.071), p 0.002; better on 6 dates; 0 of 65 pair events and 10% of rows right after one
+  any coda, beyond: coda earlier in this rest                chance x0.19, +0.149 bits per event, by chance -0.011 (to +0.043), p 0.002; better on 5 dates; 0 of 65 pair events and 10% of rows right after one
+  another whale's, beyond: companion up                      chance x0.21, +0.154 bits per event, by chance +0.006 (to +0.057), p 0.002; better on 5 dates; 0 of 65 pair events and 8% of rows right after one
+  another whale's, beyond: coda earlier in this rest         chance x0.22, +0.112 bits per event, by chance -0.005 (to +0.034), p 0.002; better on 5 dates; 0 of 65 pair events and 8% of rows right after one
   any coda, moved inside the rest, without sw14_119          chance x0.19, +0.236 bits per event, by chance +0.007 (to +0.088), p 0.002; better on 4 dates; 0 of 50 pair events and 12% of rows right after one
   any coda, moved inside the rest, without sw15_061          chance x0.30, +0.078 bits per event, by chance -0.003 (to +0.056), p 0.008; better on 5 dates; 0 of 55 pair events and 6% of rows right after one
   any coda, moved inside the rest, without sw15_078          chance x0.19, +0.209 bits per event, by chance +0.007 (to +0.082), p 0.002; better on 4 dates; 0 of 56 pair events and 11% of rows right after one
@@ -194,21 +194,21 @@ $ gap.py posture S06 retag.csv
 what the whale's own posture adds to its own forecast, bits per event:
   last minute only: +0.127
   posture: +0.214
-  any, 60 s; known: posture; moved: slid                                                       x0.28, +0.071 bits, by chance -0.009 (to +0.038), p 0.006, better on 5 dates; 4.9 departures expected after a coda, 0 to 2 seen
+  any, 60 s; known: posture; moved: slid                                                       x0.28, +0.071 bits, by chance -0.012 (to +0.036), p 0.012, better on 5 dates; 4.9 departures expected after a coda, 0 to 2 seen
   any, 60 s; known: posture; moved: inside the rest                                            x0.28, +0.071 bits, by chance -0.009 (to +0.027), p 0.002, better on 5 dates; 4.9 departures expected after a coda, 0 to 2 seen
-  any, 120 s; known: posture; moved: slid                                                      x0.24, +0.095 bits, by chance -0.011 (to +0.034), p 0.006, better on 5 dates; 6.1 departures expected after a coda, 0 to 2 seen
+  any, 120 s; known: posture; moved: slid                                                      x0.24, +0.095 bits, by chance -0.014 (to +0.039), p 0.002, better on 5 dates; 6.1 departures expected after a coda, 0 to 2 seen
   any, 120 s; known: posture; moved: inside the rest                                           x0.24, +0.095 bits, by chance -0.010 (to +0.029), p 0.002, better on 5 dates; 6.1 departures expected after a coda, 0 to 2 seen
-  another whale's, 60 s; known: posture; moved: slid                                           x0.33, +0.049 bits, by chance -0.005 (to +0.028), p 0.008, better on 5 dates; 4.0 departures expected after a coda, 0 to 2 seen
+  another whale's, 60 s; known: posture; moved: slid                                           x0.33, +0.049 bits, by chance -0.008 (to +0.032), p 0.018, better on 5 dates; 4.0 departures expected after a coda, 0 to 2 seen
   another whale's, 60 s; known: posture; moved: inside the rest                                x0.33, +0.049 bits, by chance -0.007 (to +0.032), p 0.024, better on 5 dates; 4.0 departures expected after a coda, 0 to 2 seen
-  another whale's, 120 s; known: posture; moved: slid                                          x0.28, +0.071 bits, by chance -0.009 (to +0.030), p 0.006, better on 5 dates; 5.1 departures expected after a coda, 0 to 2 seen
+  another whale's, 120 s; known: posture; moved: slid                                          x0.28, +0.071 bits, by chance -0.010 (to +0.035), p 0.002, better on 5 dates; 5.1 departures expected after a coda, 0 to 2 seen
   another whale's, 120 s; known: posture; moved: inside the rest                               x0.28, +0.071 bits, by chance -0.010 (to +0.025), p 0.004, better on 5 dates; 5.1 departures expected after a coda, 0 to 2 seen
-  the whale's own, 60 s; known: posture; moved: slid                                           x0.41, +0.030 bits, by chance -0.003 (to +0.015), p 0.008, better on 5 dates; 2.8 departures expected after a coda, 0 to 2 seen
+  the whale's own, 60 s; known: posture; moved: slid                                           x0.41, +0.030 bits, by chance -0.004 (to +0.016), p 0.006, better on 5 dates; 2.8 departures expected after a coda, 0 to 2 seen
   the whale's own, 60 s; known: posture; moved: inside the rest                                x0.41, +0.030 bits, by chance -0.002 (to +0.025), p 0.028, better on 5 dates; 2.8 departures expected after a coda, 0 to 2 seen
-  the whale's own, 120 s; known: posture; moved: slid                                          x0.35, +0.044 bits, by chance -0.005 (to +0.027), p 0.018, better on 5 dates; 3.6 departures expected after a coda, 0 to 2 seen
+  the whale's own, 120 s; known: posture; moved: slid                                          x0.35, +0.044 bits, by chance -0.008 (to +0.025), p 0.012, better on 5 dates; 3.6 departures expected after a coda, 0 to 2 seen
   the whale's own, 120 s; known: posture; moved: inside the rest                               x0.35, +0.044 bits, by chance -0.004 (to +0.039), p 0.038, better on 5 dates; 3.6 departures expected after a coda, 0 to 2 seen
   any, 60 s; known: last minute only; moved: inside the rest                                   x0.25, +0.083 bits, by chance -0.006 (to +0.033), p 0.002, better on 5 dates; 5.6 departures expected after a coda, 0 to 2 seen
-  any, 60 s; known: posture and earlier coda; moved: slid                                      x0.27, +0.070 bits, by chance -0.010 (to +0.031), p 0.008, better on 5 dates; 4.6 departures expected after a coda, 0 to 2 seen
-  any, 120 s; known: posture and earlier coda; moved: slid                                     x0.23, +0.096 bits, by chance -0.012 (to +0.033), p 0.002, better on 5 dates; 5.8 departures expected after a coda, 0 to 2 seen
+  any, 60 s; known: posture and earlier coda; moved: slid                                      x0.27, +0.070 bits, by chance -0.013 (to +0.033), p 0.008, better on 5 dates; 4.6 departures expected after a coda, 0 to 2 seen
+  any, 120 s; known: posture and earlier coda; moved: slid                                     x0.23, +0.096 bits, by chance -0.016 (to +0.038), p 0.002, better on 5 dates; 5.8 departures expected after a coda, 0 to 2 seen
   any, 300 s; known: posture; moved: inside the rest                                           x0.28, +0.090 bits, by chance -0.009 (to +0.021), p 0.004, better on 4 dates; 10.8 departures expected after a coda, 0 to 2 seen
   another whale's, 300 s; known: posture; moved: inside the rest                               x0.25, +0.112 bits, by chance -0.009 (to +0.016), p 0.002, better on 5 dates; 9.4 departures expected after a coda, 0 to 2 seen
   the tagged companion's own, 120 s; known: posture; moved: inside the rest                    x0.49, +0.019 bits, by chance -0.006 (to +0.029), p 0.090, better on 5 dates; 2.1 departures expected after a coda, 0 to 2 seen
@@ -226,9 +226,9 @@ $ gap.py checks S06 retag.csv
   movement, own forecast refitted on Dominica            +0.0080 bits per event, on slid records -0.0099, p 0.120
   movement, from hour 3 of a pair                        -0.0178 bits per event, on slid records -0.0050, p 0.760
   movement, slides of 5 to 20 min                        +0.0080 bits per event, on slid records -0.0130, p 0.084
-  itself silent for 5 min, another whale's coda in the last 60 s, moved: slid             x0.46, +0.021 bits, by chance -0.006 (to +0.025), p 0.072, better on 5 dates; 0 of 64 departures in 4% of rows
+  itself silent for 5 min, another whale's coda in the last 60 s, moved: slid             x0.46, +0.021 bits, by chance -0.005 (to +0.023), p 0.070, better on 5 dates; 0 of 64 departures in 4% of rows
   itself silent for 5 min, another whale's coda in the last 60 s, moved: inside the rest  x0.46, +0.021 bits, by chance -0.008 (to +0.026), p 0.084, better on 5 dates; 0 of 64 departures in 4% of rows
-  itself silent for 5 min, another whale's coda in the last 120 s, moved: slid             x0.41, +0.029 bits, by chance -0.007 (to +0.022), p 0.034, better on 5 dates; 0 of 64 departures in 6% of rows
+  itself silent for 5 min, another whale's coda in the last 120 s, moved: slid             x0.41, +0.029 bits, by chance -0.007 (to +0.025), p 0.042, better on 5 dates; 0 of 64 departures in 6% of rows
   itself silent for 5 min, another whale's coda in the last 120 s, moved: inside the rest  x0.41, +0.029 bits, by chance -0.010 (to +0.026), p 0.034, better on 5 dates; 0 of 64 departures in 6% of rows
 In plain words, every 10 s of a rest, does the whale leave within the next two minutes?
   the companion went under in the last two minutes: 19% of 176 moments; otherwise 14% of 5148
@@ -251,10 +251,10 @@ share of the last 60 s that a tag was below 2 m, all moments in a rest against t
   120 s, neither able to hear, any coda                               2487 rows,  34 departures; right after a coda  421 rows, 0 departures, 5.6 expected, p 0.004
 
 $ gap.py false_alarms S06 retag.csv
-  slid              60 s, codas do not matter: p <= .05 in 7% of 100 made-up seas
-  slid              60 s, codas matter, x0.16: p <= .05 in 68% of 100 made-up seas
-  slid             120 s, codas do not matter: p <= .05 in 3% of 100 made-up seas
-  slid             120 s, codas matter, x0.16: p <= .05 in 51% of 100 made-up seas
+  slid              60 s, codas do not matter: p <= .05 in 4% of 100 made-up seas
+  slid              60 s, codas matter, x0.16: p <= .05 in 70% of 100 made-up seas
+  slid             120 s, codas do not matter: p <= .05 in 4% of 100 made-up seas
+  slid             120 s, codas matter, x0.16: p <= .05 in 53% of 100 made-up seas
   inside the rest   60 s, codas do not matter: p <= .05 in 4% of 100 made-up seas
   inside the rest   60 s, codas matter, x0.16: p <= .05 in 55% of 100 made-up seas
   inside the rest  120 s, codas do not matter: p <= .05 in 4% of 100 made-up seas
@@ -275,9 +275,9 @@ rests of the same date and age: 5.6 expected, 0 seen, chance of none 0.003
   without joint departures: 3.1 expected, 0 seen, chance of none 0.045
   also alike in the time since last at 10 m or deeper: 1.8 expected, 0 seen, chance of none 0.165
 another whale's coda while the wearer is silent, without 061c, whose own codas are unknown
-  itself silent for 5 min, another whale's coda in the last 60 s, moved: slid             x0.60, +0.004 bits, by chance -0.001 (to +0.017), p 0.312, better on 4 dates; 0 of 59 departures in 3% of rows
+  itself silent for 5 min, another whale's coda in the last 60 s, moved: slid             x0.60, +0.004 bits, by chance -0.003 (to +0.016), p 0.270, better on 4 dates; 0 of 59 departures in 3% of rows
   itself silent for 5 min, another whale's coda in the last 60 s, moved: inside the rest  x0.60, +0.004 bits, by chance -0.007 (to +0.029), p 0.238, better on 4 dates; 0 of 59 departures in 3% of rows
-  itself silent for 5 min, another whale's coda in the last 120 s, moved: slid             x0.54, +0.010 bits, by chance -0.002 (to +0.029), p 0.184, better on 4 dates; 0 of 59 departures in 4% of rows
+  itself silent for 5 min, another whale's coda in the last 120 s, moved: slid             x0.54, +0.010 bits, by chance -0.004 (to +0.023), p 0.152, better on 4 dates; 0 of 59 departures in 4% of rows
   itself silent for 5 min, another whale's coda in the last 120 s, moved: inside the rest  x0.54, +0.010 bits, by chance -0.009 (to +0.030), p 0.166, better on 4 dates; 0 of 59 departures in 4% of rows
 
 $ events.py S06   (after the review, 22 December 2026)

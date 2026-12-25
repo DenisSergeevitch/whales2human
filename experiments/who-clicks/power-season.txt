@@ -1,0 +1,15 @@
+4. strangers every night, heard on 45% of nights: agreement 1 to 7 nights apart 1.0 times the usual, passes in 6%
+4. 23 males around, each for 12 days on average, heard on 45% of nights: agreement 1 to 7 nights apart 1.5 times the usual, passes in 99%
+4. 52 males around, each for 12 days on average, heard on 20% of nights: agreement 1 to 7 nights apart 1.2 times the usual, passes in 84%
+4. 104 males around, each for 12 days on average, heard on 10% of nights: agreement 1 to 7 nights apart 1.2 times the usual, passes in 52%
+4. 104 males around, each for 5 days on average, heard on 10% of nights: agreement 1 to 7 nights apart 1.1 times the usual, passes in 34%
+5. 0% of pairs leave at one moment: 69 pairs, 10% close, passes in 2 of 200. Built without the fullest night: 44 pairs, 13% close, passes in 1 of 200
+5. 5% of pairs leave at one moment: 77 pairs, 18% close, passes in 23 of 200. Built without the fullest night: 46 pairs, 17% close, passes in 5 of 200
+5. 10% of pairs leave at one moment: 77 pairs, 21% close, passes in 45 of 200. Built without the fullest night: 44 pairs, 21% close, passes in 22 of 200
+5. 15% of pairs leave at one moment: 79 pairs, 26% close, passes in 78 of 200. Built without the fullest night: 43 pairs, 25% close, passes in 52 of 200
+5. 25% of pairs leave at one moment: 75 pairs, 32% close, passes in 134 of 200. Built without the fullest night: 43 pairs, 32% close, passes in 96 of 200
+5. 0% of pairs leave one after the other, 10 to 20 minutes apart: 64 pairs, 11% close, passes in 4 of 200. Built without the fullest night: 41 pairs, 12% close, passes in 2 of 200
+5. 5% of pairs leave one after the other, 10 to 20 minutes apart: 64 pairs, 15% close, passes in 11 of 200. Built without the fullest night: 37 pairs, 16% close, passes in 12 of 200
+5. 10% of pairs leave one after the other, 10 to 20 minutes apart: 65 pairs, 17% close, passes in 29 of 200. Built without the fullest night: 37 pairs, 17% close, passes in 17 of 200
+5. 15% of pairs leave one after the other, 10 to 20 minutes apart: 64 pairs, 23% close, passes in 78 of 200. Built without the fullest night: 34 pairs, 20% close, passes in 37 of 200
+5. 25% of pairs leave one after the other, 10 to 20 minutes apart: 58 pairs, 28% close, passes in 112 of 200. Built without the fullest night: 35 pairs, 26% close, passes in 67 of 200
