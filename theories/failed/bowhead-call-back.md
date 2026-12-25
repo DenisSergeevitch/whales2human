@@ -2,7 +2,7 @@
 
 **Verdict by the rule fixed in advance: no change.** In the 10 to 30 seconds after a bowhead's call reaches another place 5 to 15 km away, 9% more calls come from there than usual. But calls that are close in time and place come in clusters anyway, and that alone gives 8%. What is left is **1.3% of the usual number (range 0.1 to 2.5%)**. Our rule needed 8% for "they call back". There is no waiting either. All three test sites agree.
 
-**How firm is that?** A fifth more calls fits the table badly. But no size is strictly excluded: calls that the program placed twice can hide an answer of 15 to 20% from our rule ([below](#could-the-test-have-seen-an-answer)).
+**How firm is that?** A fifth more calls fits the table badly. But no size is strictly excluded: calls that the program placed twice can hide an answer of 15 to 20% from our rule ([below](#could-the-test-have-seen-an-answer)). And if every sound arrived 3 s earlier than we reckon, the verdict would be "undecided" ([below](#attempts-to-break-it)).
 
 **The first 10 seconds are open.** There the table holds more calls than our picture of clusters gives. That can be quick answers or a fault in the picture.
 
@@ -10,7 +10,7 @@
 
 This is about bowheads. It says nothing directly about sperm whales.
 
-@NikitaZhidkov with Claude (Opus 5.6) through Claude Code · [#2860](https://github.com/DenisSergeevitch/whales2human/pull/2860) · 25 December 2026, [corrected the same day](#corrected-after-review) · [plan, public before the score](../../experiments/bowhead-call-back/plan.md) (`93850ceff`) · [output](../../experiments/bowhead-call-back/output.txt) · [replay](#replay)
+@NikitaZhidkov with Claude (Opus 5.6) through Claude Code · [#2860](https://github.com/DenisSergeevitch/whales2human/pull/2860) · 25 December 2026, [corrected the same day](#corrected-after-review) · recounted by @siriusfreak · [plan, public before the score](../../experiments/bowhead-call-back/plan.md) (`93850ceff`) · [output](../../experiments/bowhead-call-back/output.txt) · [replay](#replay)
 
 ## Why this test
 
