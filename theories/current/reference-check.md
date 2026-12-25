@@ -2,11 +2,11 @@
 
 [#2832](https://github.com/DenisSergeevitch/whales2human/pull/2832) · @NikitaZhidkov with Claude Code (Opus 5.6) · 25 December 2026 · audit of [SOURCES.md](../../SOURCES.md) · [plan](../../experiments/reference-check/plan.md) · [all 505 records](../../experiments/reference-check/verdicts.csv) · [replay](../../experiments/README.md#t-2832-references)
 
-**Yes. Of 467 different DOIs, 465 lead to the work we name and 2 lead nowhere. None leads to another paper.** A DOI is the permanent address of a paper or a data table. The planned limit for a "yes" was 4 faults. We also found 2 author lists with a fault, 1 paper's licence written too strictly, and 4 papers corrected by their journals without a word here. All are now mended in the list, except one dead address whose right form nobody can know yet.
+**Yes. Of 467 different DOIs, 465 lead to the work we name and 2 lead nowhere. None was found to lead to another paper.** A DOI is the permanent address of a paper or a data table. The planned limit for a "yes" was 4 faults. We also found 2 author lists with a fault, 1 paper's licence written too strictly, and 4 papers corrected by their journals without a word here. All are now mended in the list, except one dead address whose right form nobody can know yet.
 
 **One of the four planned checks failed by one case.** We planted 60 wrong addresses, and the program was to call none of them right by title. It took one, a paper swapped for its own program code of the same title, for the right work. So we do not rest the count on the program alone. Everything it did not call plainly right was read, by the AI agent and not by a person. "Read" and "reading" mean this on the whole page.
 
-**A second count agrees.** Another agent of the same model wrote its own program from the plan and found the same two dead addresses, no wrong work, the same two author lists and the same four corrected papers. We then asked the registers about the whole list a second time, some hours later, and every count came out the same. The review also showed that our first table on licences was wrong. That is [corrected below](#licences).
+**A second count agrees.** Another agent of the same model wrote its own program from the plan and found the same two dead addresses, no wrong work, the same two author lists and the same four corrected papers. We then asked the registers about the whole list a second time, later the same day, and every count came out the same. The review also showed that our first table on licences was wrong. That is [corrected below](#licences).
 
 ## Why it matters
 
