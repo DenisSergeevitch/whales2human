@@ -54376,3 +54376,40 @@ python3 -I $E/corrections.py $E/leaps.py $D trial 400
 
 Expect `chances  191 days 20  started 0.115  expected 0.107` and `VERDICT NO`. The score takes seconds, made-up worlds some minutes. Fixed seeds, no manual step. `after.txt` prints 7 of 8 for groups noted by two teams, which counts three events twice. Use the 4 of 5 of `corrections.txt`.
 
+## Speed after shared clicks
+
+[T-2888 result](../theories/current/shared-speed.md) · [Plan](shared-speed/plan.md)
+· [Post-score challenge](shared-speed/edge-plan.md)
+
+Use the original clall.txt and Supplementary_data.Rdata in
+[Strokes after double detection](#strokes-after-double-detection).
+For APPENDIX download [FFI 21/00688 separate Appendix B](https://www.ffi.no/en/documents/FFI%2021_00688%20Appendix%20B%20(1)-copy.pdf).
+Keep all three outside the checkout. Use local paths in that order.
+Python 3.12.16 with numpy 2.3.5, pandas 3.0.1, rdata 1.1.0 and
+PyMuPDF 1.26.4. The POSIXct and POSIXt warnings are expected, as
+both use numeric UTC. Both check [all three hashes](shared-speed/plan.md).
+The [report](../SOURCES.md#s300f-norwegian-depth-plots) itself is
+background for the plotted measurement, no hand digitizing required.
+
+```sh
+python -I experiments/shared-speed/run.py CLALL RDATA APPENDIX
+python -I experiments/shared-speed/verify.py CLALL RDATA APPENDIX
+```
+
+The first uses [the parent selection](shared-effort/run.py) and checks
+the 26 run and row locators. Expect 18 matched at nominal alignment,
+mean D contrast −0.109262, 16 and 18 at −5 and +5 seconds. The
+second reads all three inputs again with a scalar matcher and
+segment integration. Expect 78 rows checked, 18 boundary comparisons
+at −0.041785 and 12 closer ones at −0.031908.
+
+The programs replace [cases.csv](shared-speed/cases.csv) and
+[edge.csv](shared-speed/edge.csv). Run numbers follow #2612.
+Clock is the chart shift in seconds, path a zero-based drawing
+index, shift in minutes. B is the measured tag, first flags A
+first on the nominal clock and fall marks fewer B strokes. D, P
+and gain are speed change, prior trend and reduction in absolute
+error in m/s. Gap fields are absolute mismatches in m/s or metres.
+In the challenge near flags a boundary within 120 s, last uses
+the latest 30 s as reference and depth adds the two calipers.
+Blank fields indicate missing coverage or comparison.
