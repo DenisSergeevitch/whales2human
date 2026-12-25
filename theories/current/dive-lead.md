@@ -92,6 +92,8 @@ All rows are without the days of two clocks and were chosen after the score. [Ev
 
 **Why did T-2023 not see it?** It dropped every whale that was called a mature male even once. That removed Pinchy, Rounder and Jocasta, females with 470 to 666 rows as adults and one or two as male, most likely slips of the pen. It counted only photo codes that begin with F, which leaves out most dives beside a calf. And it asked pair by pair, where we ask whale by whale. On the joint dives it did read, our way gives 58% of 305 (p .07) and its way 52% of 206. **Its own results stand** without the days of two clocks: Knife goes first in 29 of 33 joint dives 3 to 300 s apart, or in 26 of 30 if only pairs seen on two days count, as in T-2023's own forecast. Without her and without 2015 that forecast is right in 51% of 146 ([output](../../experiments/dive-lead/t2023-again.txt)).
 
+**Added 25 December 2026, how much is 62%?** [T-2837](../failed/lemur-next.md) put the same rule to red-fronted lemurs. For two females it is right in 61.3% of 305 joint departures (p .07), and in 58.5% once the departures next in line are kept out of the record. A lasting order is not shown there. So a share near 60% need not mean a leader. The comparison is blunt, and it changes nothing about the whales.
+
 ## A lead: the young go second
 
 We saw this after the score, so it is a lead and no result. We call a whale *young* if its rows as a calf are more than 2% of its rows as an adult, over all years. When one of them dived with a whale that is not, **the other whale went first in 64% of 159 joint dives** (55 to 73%, p .005). With gaps of 5 s and more it is 62% of 99 (p .07).

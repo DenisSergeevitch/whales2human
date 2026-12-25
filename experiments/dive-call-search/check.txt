@@ -66,3 +66,11 @@ marked calls found, without calls that the patterns came from
 last test: 64 marked quick fives, 10 recordings; print 30, rhythm search 35, both 23
   print less rhythm search -0.08, recordings redrawn -0.24 to +0.11
 best setting on the first half: {'window_s': '0.48', 'start_every': 'click', 'bits': '200', 'scaled_by_background': 'True', 'pattern': 'both', 'found': '0.836', 'found_without_copies': '0.789'}
+find first, then judge: Dominica calls with a known direction
+  165 calls, found 164; said 90% or more 51, went down 51; error 0.041, expert times 0.044, fast start 0.050
+find first, then judge: calls said to be diving, by place
+  gulf       51.2 h, 355 days: 17 of 1847 calls, 0.92%
+  dolphins   32.2 h,  26 days: 119 of 5569 calls, 2.14%
+  reef       16.7 h, 100 days: 1 of 501 calls, 0.20%
+  gulf less dolphins, days redrawn: -2.69 to -0.58 points
+  gulf less reef, days redrawn: +0.02 to +1.36 points

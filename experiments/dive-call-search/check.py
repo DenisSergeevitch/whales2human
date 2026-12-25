@@ -39,3 +39,15 @@ print(f"last test: {n('marked')} marked quick fives, {len(F)} recordings; print 
 for _ in range(3000): q = random.choices(F, k=len(F)); b.append((n("print_found", q) - n("rhythm_search_found", q)) / n("marked", q))
 b.sort(); print(f"  print less rhythm search {(n('print_found') - n('rhythm_search_found')) / n('marked'):+.2f}, recordings redrawn {b[75]:+.2f} to {b[2924]:+.2f}")
 r = rows("settings.csv")[0]; print("best setting on the first half:", r)
+print("find first, then judge: Dominica calls with a known direction")
+T = rows("judged-dominica.csv"); O = [r for r in T if r["found"] == "1"]; h = [r for r in O if float(r["chance_detector_times"]) >= .9]
+err = lambda k: sum((float(r[k]) - int(r["down"])) ** 2 for r in O) / len(O)
+print(f"  {len(T)} calls, found {len(O)}; said 90% or more {len(h)}, went down {sum(int(r['down']) for r in h)}; error {err('chance_detector_times'):.3f}, expert times {err('chance_expert_times'):.3f}, fast start {err('fast_start_rule_detector_times'):.3f}")
+print("find first, then judge: calls said to be diving, by place")
+J = {}; B = {}
+for r in rows("judged-days.csv"): J.setdefault(r["place"], []).append((int(r["said_diving"]), int(r["calls"]), float(r["hours"])))
+for k in ("gulf", "dolphins", "reef"):
+    v = J[k]; a, c, t = (sum(x[i] for x in v) for i in range(3)); print(f"  {k:9s} {t:5.1f} h, {len(v):3d} days: {a} of {c} calls, {a / c:.2%}"); B[k] = []
+    for _ in range(4000): q = random.choices(v, k=len(v)); B[k].append(sum(x[0] for x in q) / max(1, sum(x[1] for x in q)))
+for k in ("dolphins", "reef"):
+    b = sorted(x - y for x, y in zip(B["gulf"], B[k])); print(f"  gulf less {k}, days redrawn: {100 * b[100]:+.2f} to {100 * b[3899]:+.2f} points")

@@ -79,6 +79,24 @@ The chosen setting stayed ahead of the full scan's on recordings it had not seen
 
 At 7 false per 100 h, this setting less the search by click times is −8 points (−24 to +11, recordings redrawn), so which is better is open. On the dolphin recordings the chosen setting fired 16 times an hour. We did not run the search by click times on those files.
 
+## Find first, then judge: works off Dominica, fails at sea
+
+Added 25 December 2026. A call detector finds calls of any kind, and the picture then gives each one a chance of going down. The rules were fixed before each score ([plan](../../experiments/dive-call-search/plan-judge.md)).
+
+**On marked Dominica calls it passed.** Of 165 calls with a known direction the detector found 164. It said 90% or more for 51, and all 51 went down. Two cautions: the rule "first five clicks in under half a second" alone is right 54 of 54 times, so the picture is not shown to add anything (error .041 against .050, difference −.030 to +.008). And the detector was trained on part of these calls, which come from 7 occasions.
+
+**At sea it failed.** A call is said to be diving if its chance is 90% or more and its first five clicks take under half a second. The Gulf had to show a higher share than both controls.
+
+| Recordings | Hours | Calls of 4 to 12 clicks | Said diving | Share |
+| --- | ---: | ---: | ---: | ---: |
+| Gulf, 616 files that already held a likely call | 51.2 | 1,847 | 17 | 0.92% |
+| Dolphins, no sperm whale marked | 32.2 | 5,569 | 119 | 2.14% |
+| Gray's Reef, no sperm whales expected | 16.7 | 501 | 1 | 0.20% |
+
+With whole days redrawn the Gulf is 0.6 to 2.7 points **below** the dolphins, and 0.0 to 1.4 above the reef. The weak step is finding: the detector takes dolphin click trains for calls, and the 90% holds only for real sperm whale calls. An even beat cannot be the filter, because the quick calls that go with diving are even too.
+
+We then looked at 54 pictures with names hidden, one per file. Claude marked 3 of 14 Gulf calls as looking like sperm whale calls and 0 of 40 control calls. This confirms nothing: Claude has accepted wrong clicks by eye before, and whistles in many pictures gave the dolphins away.
+
 ## What survives
 
 - **Do not pool sources.** One row for Dominica hid an excess in one source, and one draw of decoys hid how much the counts move: 195 to 322 for the tags of May 2018.
@@ -86,7 +104,7 @@ At 7 false per 100 h, this setting less the search by click times is −8 points
 - **A lead, not tested.** In the short 2005 clips the setting found 1 of 21 at 7 false per 100 h, though the clicks are loud. In the one we looked at, every click is doubled and more clicks follow at once.
 - **A trap.** 16 of 73 marked calls in the first half were the very calls that the patterns came from, once as tag tables and once as public sound clips. The same setting wins without them.
 - **Repeated sound.** 345 of the Gulf files (28.7 h) come from the part of S9 that holds [sound of S7 from 2018](../../SOURCES.md#srhgom-gulf-rockhopper-recordings). Their names say 2020, and 67 of them were also scanned under their true name. We noticed after the scan. Without them the Gulf gives 835 against 417.
-- **Next.** Find calls of any kind with a call detector, then use the picture only to judge them. First check it on marked Dominica calls with the detector's own click times.
+- **Next.** Teach the call detector dolphin clicks as examples of what is not a call. It should keep nearly all marked Dominica calls and lose most dolphin ones, on recordings not used here.
 
 No listener was tested.
 

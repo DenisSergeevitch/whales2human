@@ -16,11 +16,13 @@ python3 -I check.py    # Python only, a second; prints check.txt
 | `settings.csv` | 68 settings on the first half: share of marked calls found at 10 false matches per 100 h, with and without calls that the patterns came from |
 | `halves.csv` | Both halves of the marked calls: found by three settings at 1, 7 and 10 false per 100 h, by source, without calls that the patterns came from |
 | `final.csv` | Last test: marked calls found in each recording, at 7 false per 100 h |
+| `judged-dominica.csv` | Detector first, then the picture: 165 Dominica calls with a known direction, the chance with expert and with detector click times |
+| `judged-days.csv` | The same at sea: calls found and said to be diving, by place and day. [Plan](plan-judge.md) |
 | `tags.txt` | What the four tag programs print |
 | `reef-files.txt` | The 100 Gray's Reef files, our stand-in for "no sperm whales" |
 | `programs/` | What we ran. They need the recordings and our folder layout, so they document the method and do not run from here. The tag tests also need S19A and S06. No sound, labels or patterns are included. |
 
-`dom_split.py` made `dominica.csv` after the second review. `review_tables.py` made `dolphins.csv` and `halves.csv` from the saved scores. Order of the others: `tagtest.py`, `tagtest2.py`, `tagtest3.py`, `tags2018.py` (tags) · `seascan.py`, `seareadd.py`, `seadiag.py` (all recordings) · `soundtest.py` (settings) · `final.py` once, then `compare.py` (last test).
+`dom_split.py` made `dominica.csv` after the second review. `review_tables.py` made `dolphins.csv` and `halves.csv` from the saved scores. Order of the others: `tagtest.py`, `tagtest2.py`, `tagtest3.py`, `tags2018.py` (tags) · `seascan.py`, `seareadd.py`, `seadiag.py` (all recordings) · `soundtest.py` (settings) · `final.py` once, then `compare.py` (last test) · `judge.py` (detector first, Dominica), `gulf_find.py`, `gulf_judge.py` (at sea).
 
 ## Selection of the tag calls
 
