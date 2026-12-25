@@ -46,6 +46,8 @@ Whales of a group are often about equally far from the lander. If depth goes wit
 **So the planned test does not show a shared depth beyond range.** Without its heaviest day nothing is left. The two other seasons do show one, and there range explains nothing. But one of them was used for exploring, and the other belongs to a pull request that is still open. We do not know why depth goes with range in 2019-2020 only. **These comparisons were made after all three scores**, so a shared depth beyond range still waits for a planned test.
 Tables: 2018-2019 [every whale and minute](../experiments/adeon/first-minutes.csv) and [every pair](../experiments/adeon/first-pairs.csv), 2019-2020 as above, 2017-2018 in [#1522](https://github.com/DenisSergeevitch/whales2human/pull/1522).
 
+**Is it autumn?** 2019-2020 has almost no days from September to December. With one vote a day the two older seasons are as alike without these months, so [the time of year is not shown to explain it](../theories/failed/depth-by-month.md). Days with five pair-minutes or more leave it undecided ([#2715](https://github.com/DenisSergeevitch/whales2human/pull/2715), exploratory).
+
 ## Every day alike
 
 @cheack with Claude Code · 2026-12-24 · [#2713](https://github.com/DenisSergeevitch/whales2human/pull/2713) · [Plan](../experiments/depth-equal-days/plan.md), public before the score · Exploratory: all three seasons had been scored with other weights

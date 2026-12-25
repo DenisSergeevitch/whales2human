@@ -3,6 +3,7 @@
 sound.csv names 14 recordings with their address and SHA-256. The rule was fixed in the plan before the test:
 heard-*.csv.gz  at each station the two recordings whose names have the smallest SHA-256
 deaf.csv.gz     the three rows whose names have the smallest SHA-256. Each has two recordings: one with the shots, one with the whale
+planted/        the same recordings as from heard-*.csv.gz, where they are in these tables too
 """
 
 import csv
@@ -14,6 +15,7 @@ import urllib.request
 import numpy as np
 
 import air_gun_pause as g
+import limits
 import replay
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -41,6 +43,7 @@ if __name__ == "__main__":
     sound = {r["url"]: fetch(r) for r in rows}
     g.a.fetch = lambda name: next(v for k, v in sound.items() if k.endswith(name))
     table = {(len(r["weeks"]), r["file"]): r for r in replay.read()}
+    smaller = {r["file"]: r for r in limits.whales()[2]}
     found = {}
     for r in rows:
         name = r["url"].split("noaa-passive-bioacoustic/")[1]
@@ -50,6 +53,8 @@ if __name__ == "__main__":
         if r["gives"] == "both":
             clicks = sum(len(tc) for tc in g.trains(s))
             compare(f"{r['station']} {file}, {len(s['shots'])} shots, {clicks} clicks", g.heard(s), table[1, file])
+            if file in smaller:
+                compare("  the same with smaller reactions on top", limits.planted(s), smaller[file])
     for row in dict.fromkeys(r["row"] for r in rows if r["gives"] == "shots"):
         stage, whale = found[row, "shots"], found[row, "whale"]
         assert g.is_stage(stage) and g.is_donor(whale)

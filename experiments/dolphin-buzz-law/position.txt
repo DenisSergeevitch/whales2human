@@ -1,0 +1,3 @@
+all 12 tags: length -0.420 (-0.448 to -0.392), position -0.196 (-0.200 to -0.192) | gaps 117641, pieces 1433
+without tag 14: length -0.437 (-0.470 to -0.403), position -0.196 (-0.200 to -0.192) | gaps 90470, pieces 1105
+share of the 610,219 elements and intervals of the 2025 study: 19.3%

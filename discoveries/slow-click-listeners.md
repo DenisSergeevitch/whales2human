@@ -2,7 +2,7 @@
 
 Male sperm whales make *slow clicks*, one every 5 to 8 seconds. They are thought to be a signal to other whales. We listened to what the others do. **On average over 1,047 cases nothing changed.** The others clicked 27.1% of the time in the minute before the first slow click and 1.0 points less in the minute after (-2.7 to +0.5). Random moments of the same recordings vary as much. This is an average. One whale may stop while another begins, and we could not see it.
 
-**Nor do they answer in kind.** Another whale slow-clicks in 13.2% of the recordings with a bout, and in 14.3% of the recordings 15 to 45 minutes away.
+**Nor do they answer in kind.** Another whale slow-clicks in 13.2% of the recordings with a bout, and in 14.3% of the recordings 15 to 45 minutes away. *Note of 24 December 2026: this cannot tell an exchange that goes on for half an hour from no exchange. Whether a second male begins soon after the first is [not settled](../theories/current/slow-click-answers.md): in 18 of 56 recordings two callers began within a minute, against 15.4 by chance ([#2619](https://github.com/DenisSergeevitch/whales2human/pull/2619)).*
 
 **Nor do they swim towards him or away.** 356 whales followed by direction: 0.00 (-0.13 to +0.13), where +1 would mean that all head his way.
 
@@ -25,7 +25,9 @@ The Northeast Channel is the entrance to the Gulf of Maine. Recorders on its flo
 | 1. Change in time clicking, after minus before | -1.1 points (-3.1 to +1.3) | **-1.0 (-2.7 to +0.5)** | within 4 points: **they go on hunting** |
 | 2. A second slow clicker, same recording minus 15 to 45 minutes away | 0.0 points (-7.0 to +6.7) | **-1.2 (-4.9 to +2.6)** | less than half as often again: **not answered** |
 
-The intervals draw whole weeks. In made-up reactions, one listener in ten falling silent for a minute was found in every trial with the 559 cases of 2023 alone.
+The intervals draw whole weeks. In made-up reactions, one listener in ten falling silent for a minute met the rule for "they react" in 86 to 91% of trials with the cases of the test years, and in 55 to 67% with those of 2023 alone ([output](../experiments/slow-listeners/power.txt)). One in twenty met it in about a third and in 13 to 25%. So the test speaks against a net silence of about one listener in ten or more. Whales that stop while others begin would not show.
+
+*Corrected on 24 December 2026 by @DenisKOMAROV with a Claude Code agent. This page said that one in ten "was found in every trial with the 559 cases of 2023 alone". Those trials added the silence to the real cases, which already lean 1.1 points towards silence. The new ones start without a change. The verdict stays.*
 
 ## Do they swim to him?
 
