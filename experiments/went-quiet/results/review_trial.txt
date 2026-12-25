@@ -1,0 +1,17 @@
+days that can take a burst (usual share .20 or more, more than 20 days from the exercise): 159; 40 sets a row
+bursts at least 9 days apart, 15.7 a set
+  silent for   0 h after   0%: T-2706 ship loss 0.00 (scored 8, missing +0.07); T-2752 visitor loss 0.03 (scored 10, missing +0.05); T-2757 boat loss 0.03 (scored 8, missing +0.04); T-2774 gale loss 0.00 (scored 16, missing +0.01)
+  silent for   6 h after  50%: T-2706 ship loss 0.12 (scored 8, missing +0.49); T-2752 visitor loss 0.35 (scored 10, missing +0.52); T-2757 boat loss 0.47 (scored 8, missing +0.54); T-2774 gale loss 0.00 (scored 16, missing +0.06)
+  silent for   6 h after  75%: T-2706 ship loss 0.15 (scored 8, missing +0.88); T-2752 visitor loss 0.25 (scored 10, missing +0.77); T-2757 boat loss 0.38 (scored 8, missing +0.78); T-2774 gale loss 0.00 (scored 16, missing +0.08)
+  silent for   6 h after 100%: T-2706 ship loss 0.00 (scored 8, missing +1.00); T-2752 visitor loss 0.00 (scored 10, missing +1.00); T-2757 boat loss 0.00 (scored 8, missing +1.00); T-2774 gale loss 0.00 (scored 16, missing +0.10)
+  silent for 148 h after  50%: T-2706 ship loss 0.15 (scored 8, missing +0.49); T-2752 visitor loss 0.23 (scored 10, missing +0.51); T-2757 boat loss 0.33 (scored 8, missing +0.47); T-2774 gale loss 0.78 (scored 16, missing +0.40)
+  silent for 148 h after  75%: T-2706 ship loss 0.20 (scored 8, missing +0.80); T-2752 visitor loss 0.47 (scored 10, missing +0.79); T-2757 boat loss 0.55 (scored 8, missing +0.79); T-2774 gale loss 1.00 (scored 16, missing +0.73)
+  silent for 148 h after 100%: T-2706 ship loss 0.00 (scored 8, missing +1.00); T-2752 visitor loss 0.00 (scored 10, missing +1.00); T-2757 boat loss 0.00 (scored 8, missing +1.00); T-2774 gale loss 1.00 (scored 16, missing +1.00)
+bursts at least 20 days apart, 8.0 a set
+  silent for   0 h after   0%: T-2706 ship loss 0.07 (scored 4, missing +0.25); T-2752 visitor loss 0.05 (scored 5, missing +0.13); T-2757 boat loss 0.00 (scored 4, missing +0.13); T-2774 gale loss 0.00 (scored 8, missing +0.03)
+  silent for   6 h after  50%: T-2706 ship loss 0.17 (scored 4, missing +0.51); T-2752 visitor loss 0.23 (scored 5, missing +0.44); T-2757 boat loss 0.28 (scored 4, missing +0.49); T-2774 gale loss 0.00 (scored 8, missing +0.07)
+  silent for   6 h after  75%: T-2706 ship loss 0.10 (scored 4, missing +0.83); T-2752 visitor loss 0.28 (scored 5, missing +0.77); T-2757 boat loss 0.35 (scored 4, missing +0.81); T-2774 gale loss 0.00 (scored 8, missing +0.08)
+  silent for   6 h after 100%: T-2706 ship loss 0.00 (scored 4, missing +1.00); T-2752 visitor loss 0.00 (scored 5, missing +1.00); T-2757 boat loss 0.00 (scored 4, missing +1.00); T-2774 gale loss 0.00 (scored 8, missing +0.12)
+  silent for 148 h after  50%: T-2706 ship loss 0.20 (scored 4, missing +0.62); T-2752 visitor loss 0.28 (scored 5, missing +0.49); T-2757 boat loss 0.30 (scored 4, missing +0.54); T-2774 gale loss 0.53 (scored 8, missing +0.45)
+  silent for 148 h after  75%: T-2706 ship loss 0.10 (scored 4, missing +1.00); T-2752 visitor loss 0.33 (scored 5, missing +0.78); T-2757 boat loss 0.25 (scored 4, missing +0.81); T-2774 gale loss 0.88 (scored 8, missing +0.74)
+  silent for 148 h after 100%: T-2706 ship loss 0.00 (scored 4, missing +1.00); T-2752 visitor loss 0.00 (scored 5, missing +1.00); T-2757 boat loss 0.00 (scored 4, missing +1.00); T-2774 gale loss 1.00 (scored 8, missing +1.00)

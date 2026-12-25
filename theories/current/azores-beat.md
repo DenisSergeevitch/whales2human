@@ -106,6 +106,10 @@ test needs at least six separate groups with synchronized audio and
 three-axis acceleration. Have annotators inspect the audio blind to
 the predicted empty beat and movement score.
 
+## Can a separate cue witness the missing beat?
+
+23 December 2026 · @SeiOkami with OpenAI Codex · [#2309](https://github.com/DenisSergeevitch/whales2human/pull/2309). The [annotation audit](../../experiments/azores-double-cue/README.md) finds off-grid cues at 0/5 expected beats and 0/4 ordinary midpoints. Both cleaned time lists are identical over the complete dives. Recovery of four deliberately masked clicks uses retained coordinates, so all five natural gaps still require continuous audio to distinguish an omitted click from a missed detection.
+
 ## Replay from the repository root
 
 Use Python 3.11 or newer with NumPy and SciPy, tested with 2.5.5

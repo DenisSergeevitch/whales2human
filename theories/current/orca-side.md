@@ -67,7 +67,7 @@ All ten rolls of 10_264m fall into the first minute of its record. They are one 
 
 By themselves the northern tags go by the left in 38%, exact p = .048. The second program does not confirm it: 41% on 11 tags, p = .14.
 
-**A shore or a current on one hand** would tie the side to the heading. In the southern whales it is not tied (p = .71). In the northern ones it is a little (p = .04), but the most one-sided of them, 09_237d and 10_256a, go right on every heading (`shore.py`).
+**A shore or a current on one hand** would tie the side to the heading. In the southern whales it is not tied (p = .75). In the northern ones it is a little (p = .04), but the most one-sided of them, 09_237d and 10_256a, go right on every heading (`shore.py`).
 
 **The dull rival: two teams, two ways of making the files.** The heading in the southern files is corrected for the declination of the compass, in the northern ones not. So they passed through different hands. If one team had left and right the other way round in both sensors, the dip of the field would not show it. Two things speak against that. The same instruments, by their numbers in the table, were used on both populations. And two of the southern whales swim along an axis of 138 degrees by the compass, about 155 true. That is the way Haro Strait runs, their home. In a mirrored file it would be the other diagonal. But one of the two, 10_261m, has no scored roll. So this vouches for one of the four scored southern tags, 14_263m. **10_264m does swim along the other diagonal** (45 degrees), and its field is off on the back. So we do not trust it, and the table gives the numbers without it.
 
