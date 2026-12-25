@@ -19,6 +19,7 @@ sys.path.insert(0, str(HERE.parent / "adeon"))
 import lander                                                                                    # noqa: E402
 
 PERIODS = (("to 25 September 2019", "20181101", "20190930"), ("3 to 23 October 2019", "20191001", "20191027"), ("from 28 October 2019", "20191028", "20191231"))
+STANDS = (*PERIODS[:2], ("from 28 October 2019", "20191028", "20191104"), ("from 5 November 2019", "20191105", "20191231"))      # the last vertical comes from second.py
 BLOCKS = (("November 2018", "20181101", "20181130"), ("December", "20181201", "20181231"), ("January, February", "20190101", "20190228"), ("March", "20190301", "20190331"),
           ("April", "20190401", "20190430"), ("May", "20190501", "20190531"), ("June", "20190601", "20190630"), ("July", "20190701", "20190731"), ("August", "20190801", "20190831"),
           ("September", "20190901", "20190930"), ("3 to 14 October", "20191003", "20191014"), ("15 to 23 October", "20191015", "20191027"), ("28 to 31 October", "20191028", "20191031"),

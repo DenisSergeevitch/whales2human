@@ -16,7 +16,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "adeon"))
 import echo_check                                                                                # noqa: E402
 import lander                                                                                    # noqa: E402
-from moved import PERIODS                                                                        # noqa: E402
+from moved import STANDS                                                                         # noqa: E402
 
 
 def one(job):
@@ -37,7 +37,7 @@ if __name__ == "__main__":
     for name, v in x["files"].items():
         stem = name.split("/")[-1].replace(".flac", "")
         day = stem.split(".")[1][:8]
-        part[name] = next(label for label, lo, hi in PERIODS if lo <= day <= hi)
+        part[name] = next(label for label, lo, hi in STANDS if lo <= day <= hi)
         p = Path(a.clicks) / f"{stem}.npz"
         if p.exists() and x["files"][name][0]:
             jobs.append((name, p, dict(x["cal"], up=x["cal"]["up"] if a.season else ups[part[name]]), x["depth"]))
@@ -49,7 +49,7 @@ if __name__ == "__main__":
     out = Path(a.out)
     out.write_bytes(pickle.dumps(dict(x, files=raw)))
     out.with_name(out.stem + "-checked.pkl").write_bytes(pickle.dumps(dict(x, files=checked)))
-    for label, *_ in PERIODS:
+    for label, *_ in STANDS:
         q = np.array(notes[label])
         print(f"{label:22s} {len(q):5d} whales, middle misfit of the echo {np.median(q[:, 0]):+.1f} degrees, beyond {echo_check.LIMIT:.0f} degrees {np.mean(abs(q[:, 0]) > echo_check.LIMIT):.1%}, taken out {np.mean(q[:, 2] < echo_check.LEAST):.1%}")
     print(f"{sum(len(v[0]) for v in x['files'].values())} whales before, {sum(len(v[0]) for v in raw.values())} now, {sum(len(v[0]) for v in checked.values())} with an echo that fits")
