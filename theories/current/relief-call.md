@@ -136,9 +136,22 @@ A second agent of the same model wrote [its own program](../../experiments/relie
 
 No person has checked this page.
 
+## Our shares and the paper's
+
+*Added on 25 December 2026, after a question by @DenisSergeevitch.* The first lines of [output.txt](../../experiments/relief-call/output.txt) are headed "REPLAY of the published raw shares". That heading is wrong for the four percentages: the paper does not print them as raw shares. Its [Table 1](https://doi.org/10.1186/s12983-019-0306-0) gives estimates of a mixed model with the nest as a random intercept, so they stand for a typical nest. Ours are plain shares over all departures, where nests with many departures count more.
+
+| Her departure | Male took over, plain share here | Paper's model estimate (95% credible interval) |
+| --- | ---: | ---: |
+| Call, flies | 421 of 1,173 = 35.9% | 36% (31 to 42) |
+| Silent, flies | 130 of 1,144 = 11.4% | 9% (7 to 12) |
+| Call, walks | 57 of 212 = 26.9% | 26% (19 to 34) |
+| Silent, walks | 111 of 838 = 13.2% | 12% (9 to 15) |
+
+What does match the paper exactly are its counts: 5,033 departures, 3,367 of them by females, 1,385 with a call, 719 changes of duty after females, 478 of these after a call and 421 after a call and a flight. We did not fit the authors' model again. The score of this page uses neither set of percentages.
+
 ## Sources and replay
 
-Lapwings: Martin Sládeček, Eva Vozabulová, Kateřina Brynychová and Miroslav E. Šálek, table and programs on [OSF zmd8g](https://osf.io/zmd8g/), [S2758L](../../SOURCES.md#s2758l-lapwing-nest-relief). **The authors ask to be contacted before a publication that makes substantial use of their table, as they would like to comment first. This study makes such use, and they have not been contacted yet.** Sandpipers: Martin Bulla, Christina Muck, Daniela Tritscher and Bart Kempenaers, tables on [OSF e2w7y](https://osf.io/e2w7y/), [S2758S](../../SOURCES.md#s2758s-sandpiper-nest-relief). Neither archive states a licence, so nothing is copied here. Temperature: [Open-Meteo](https://open-meteo.com/), CC BY 4.0. Versions and checksums are in the [plan](../../experiments/relief-call/plan.md#data).
+Lapwings: Martin Sládeček, Eva Vozabulová, Kateřina Brynychová and Miroslav E. Šálek, table and programs on [OSF zmd8g](https://osf.io/zmd8g/), [S2758L](../../SOURCES.md#s2758l-lapwing-nest-relief). **The authors ask to be contacted before a publication that makes substantial use of their table, as they would like to comment first. This study makes such use. @NikitaZhidkov wrote to Martin Sládeček on 25 December 2026, with links to this page, the plan and the programs. No answer had come when this pull request left draft on the same day. Their comments and corrections will be added here.** Sandpipers: Martin Bulla, Christina Muck, Daniela Tritscher and Bart Kempenaers, tables on [OSF e2w7y](https://osf.io/e2w7y/), [S2758S](../../SOURCES.md#s2758s-sandpiper-nest-relief). Neither archive states a licence, so nothing is copied here. Temperature: [Open-Meteo](https://open-meteo.com/), CC BY 4.0. Versions and checksums are in the [plan](../../experiments/relief-call/plan.md#data).
 
 ```sh
 cd experiments/relief-call
