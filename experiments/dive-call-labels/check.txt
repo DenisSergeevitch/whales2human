@@ -1,0 +1,16 @@
+calls 2915
+  S04    echo depth  diving      29
+  S04    echo depth  not diving  47
+  S04    no label    not known   750
+  S04    rule        diving      66
+  S07    no label    not known   372
+  S07    rule        diving      58
+  S19A   tag         diving      462
+  S19A   tag         not diving  694
+  S62R   no label    not known   356
+  S62R   rule        diving      80
+  SADEON rhythm only diving type 1
+labelled diving 696
+tag labels that differ from sinking faster than .2 m/s in retag_context.csv: 0 of 1156
+rule labels that break the rule: 0 of 204
+tag calls with a fast start: 289 of them diving 270 | diving tag calls without one: 192
