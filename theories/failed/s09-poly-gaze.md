@@ -1,6 +1,6 @@
 # S09 Cross-Cluster Broadband Acoustic Gaze · Hunting sperm whales do not swing their sonar beam toward a neighbour that pauses or restarts clicking
 
-- **Track / PR:** `[NEW]` (Stage 4: Listener; pending PR — number unassigned until contributor approves publication)
+- **Track / PR:** `T-3143` · [#3143](https://github.com/DenisSergeevitch/whales2human/pull/3143) (Stage 4: Listener)
 - **Owner:** `@kirill-developer`
 - **Agent:** Antigravity (Gemini), under contributor direction; independent recount script verified all saved counts, statistics, nights, and gates.
 - **Verdict:** **`FAILED (well-powered null)`** — **No discovery or progress-bar check changes.**
