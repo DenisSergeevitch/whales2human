@@ -1,6 +1,6 @@
 """The programs that read our tables of 2018 to 2019 and not the tracks, run again with the vertical of each period. Most are studies of others.
 
-    python3 again.py OUT        numpy, no audio, one minute. Writes one file for each program into OUT
+    python3 again.py OUT [TABLES]        numpy, no audio, one minute. Writes one file for each program into OUT. TABLES: another folder than tables/
 
 #2713, #2714, #2715, #2716 and #2718 of @cheack, the first season of #1760, and two checks of ours. The programs are copied to a temporary folder and run there as they
 are, but for two things: the checksums name the corrected tables, and the repair of the range (#2272) leaves 2018 to 2019 alone, since the corrected tables have the right
@@ -19,7 +19,7 @@ TIDE = ["tide-depth-development.csv", "tide-depth-test.csv"]
 RUNS = [("depth-equal-days", "depth.py", ["--score"]), ("forecast-equal-days", "forecast.py", ["--score"]), ("depth-by-month", "month.py", ["--score"]),
         ("day-intervals", "cover.py", ["--score"]), ("days-in-a-row", "runs.py", ["--score"]), ("newcomer", "score.py", ["--first"]), ("moves-together", "place.py", []),
         ("adeon", "tide_depth_after.py", [*TIDE, "tide-depth-checked.csv"])]
-MINE = HERE / "tables"
+MINE = Path(sys.argv[2]).resolve() if len(sys.argv) > 2 else HERE / "tables"
 NEW = {"adeon/first-minutes.csv": MINE / "first-minutes.csv", "adeon/first-pairs.csv": MINE / "first-pairs.csv", "adeon/later-forecasts.csv": MINE / "later-forecasts.csv",
        "adeon/season-forecasts.csv": ALL / "adeon/corrected/season-forecasts.csv", "adeon/tide-depth-development.csv": MINE / "tide-depth-development.csv",
        "moves-together/development-whales.csv": MINE / "development-whales.csv"}

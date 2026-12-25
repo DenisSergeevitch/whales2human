@@ -7,7 +7,7 @@ Owner @abarsegov, with a Claude Code agent. [#1256](https://github.com/DenisSerg
 
 > **Corrected on 2026-12-23, verdict unchanged.** Our programs made whales slightly too near, as @GusevV1987 found. With the right range the main score is -0.474 (-0.576 to -0.249) and not -0.496 (-0.602 to -0.281). The numbers below are as first scored: [all numbers again](../experiments/adeon/range-fix.md).
 
-> **One lander tilted, noted on 2026-12-25.** The numbers of 2018-2019 rest nearly all on a lander that [tilted in autumn 2019](../experiments/adeon/lander-moved.md). With the right vertical everyone in the recording gives -0.21 (-0.38 to -0.04) there and not -0.23 (-0.43 to -0.04). The planned season had another lander and does not change.
+> **One lander tilted, noted on 2026-12-25.** The numbers of 2018-2019 rest nearly all on a lander that [tilted twice in autumn 2019](../experiments/adeon/lander-moved.md). With the right verticals everyone in the recording gives -0.18 (-0.35 to -0.02) there and not -0.23 (-0.43 to -0.04). With the shape and leans that @lemonleks measured it reaches 0 (-0.32 to 0.01), and we cannot tell which is right for most of that season. The planned season had another lander and does not change.
 
 ![Positions of neighbours around a whale whose group swims up the page. They form a band across the course.](../experiments/adeon/formation.png)
 

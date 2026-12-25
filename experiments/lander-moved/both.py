@@ -127,10 +127,16 @@ def compare(path, verticals):
     whale, day, a, up2 = load(path)
     ups = json.loads(Path(verticals).read_text())
     print(f"{len(a)} windows of {len(set(whale))} whales on {len(set(day))} days. Depth by AMAR384 less depth by AMAR705, one value for each whale")
-    for label, name in (("published vertical", "season"), ("its own, by echoes", "from 28 October 2019"), ("that of the first period", "to 25 September 2019")):
-        for reach, most in (("all", np.inf), ("within 4 km", 4000), ("within 2.5 km", 2500)):
-            x, y = depths(whale, a, np.array(ups[name]), up2, most)
-            print(f"  {label:26s}{reach:15s}{len(x):4d} whales   more than 100 m apart {100 * (abs(x - y) > 100).mean():3.0f}%   half of them within {np.median(abs(x - y)):3.0f} m   middle {np.median(x - y):+4.0f} m   correlation {np.corrcoef(x, y)[0, 1]:.2f}")
+    first, last = "from 28 October 2019", "from 5 November 2019"
+    for title, k, names in (("28 October to 4 November", day < "20191105", (("published vertical", "season"), ("that to 25 September", "to 25 September 2019"), ("its own, by echoes", first))),
+                            ("from 5 November", day >= "20191105", (("published vertical", "season"), ("that of 28 October", first), ("its own, by this lander", last)))):
+        print(f"{title}, {len(set(whale[k]))} whales")
+        for label, name in names:
+            for reach, most in (("all", np.inf), ("within 4 km", 4000), ("within 2.5 km", 2500)):
+                x, y = depths(whale[k], a[k], np.array(ups[name]), up2, most)
+                if len(x) > 3:
+                    print(f"  {label:26s}{reach:15s}{len(x):4d} whales   more than 100 m apart {100 * (abs(x - y) > 100).mean():3.0f}%   half of them within {np.median(abs(x - y)):3.0f} m   middle {np.median(x - y):+4.0f} m"
+                          + (f"   correlation {np.corrcoef(x, y)[0, 1]:.2f}" if len(x) > 9 else ""))
 
 
 if __name__ == "__main__":

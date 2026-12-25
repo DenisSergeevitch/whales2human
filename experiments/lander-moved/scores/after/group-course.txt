@@ -32,10 +32,10 @@ D neighbours' movement and the next two minutes, 2017-2018, partial r
   given the older course     +0.1135  95% [+0.0446, +0.2853]  432 rows, 16 station-days 
   given the pooled course    +0.0228  95% [-0.0418, +0.0912]  432 rows, 16 station-days 
 D neighbours' movement and the next two minutes, 2018-2020, partial r
-  given own movement         +0.1966  95% [+0.1229, +0.2660]  1055 rows, 40 station-days 
-  given the older course     +0.1121  95% [+0.0380, +0.1898]  1055 rows, 40 station-days 
-  given the pooled course    +0.0213  95% [-0.0462, +0.0895]  1055 rows, 40 station-days 
+  given own movement         +0.1758  95% [+0.0998, +0.2486]  1082 rows, 42 station-days 
+  given the older course     +0.0904  95% [+0.0115, +0.1660]  1082 rows, 42 station-days 
+  given the pooled course    -0.0011  95% [-0.0808, +0.0684]  1082 rows, 42 station-days 
 D neighbours' movement and the next two minutes, all three seasons, partial r
-  given own movement         +0.2301  95% [+0.1504, +0.3058]  1487 rows, 56 station-days 
-  given the older course     +0.1184  95% [+0.0643, +0.1761]  1487 rows, 56 station-days 
-  given the pooled course    +0.0253  95% [-0.0211, +0.0697]  1487 rows, 56 station-days 
+  given own movement         +0.2169  95% [+0.1396, +0.2965]  1514 rows, 58 station-days 
+  given the older course     +0.1051  95% [+0.0486, +0.1621]  1514 rows, 58 station-days 
+  given the pooled course    +0.0114  95% [-0.0450, +0.0570]  1514 rows, 58 station-days 
