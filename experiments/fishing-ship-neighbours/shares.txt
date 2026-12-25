@@ -1,0 +1,10 @@
+== all rows, as scored
+watched lines with killer whales 1093, with sperm whales 473 = 0.433
+watched lines without killer whales 4183, with sperm whales 1005 = 0.240
+lines up to 5 h after a line with sperm whales: sperm whales again at 320 of 609 = 0.525 (95% 0.424 to 0.608, whole trips drawn); at least one such line in 279 of 514 cases = 0.543
+lines up to 5 h after a line with sperm whales, without killer whales: sperm whales again at 214 of 453 = 0.472 (95% 0.352 to 0.569, whole trips drawn); at least one such line in 190 of 390 cases = 0.487
+== without "absent" rows
+watched lines with killer whales 1065, with sperm whales 465 = 0.437
+watched lines without killer whales 4208, with sperm whales 996 = 0.237
+lines up to 5 h after a line with sperm whales: sperm whales again at 314 of 599 = 0.524 (95% 0.424 to 0.607, whole trips drawn); at least one such line in 275 of 507 cases = 0.542
+lines up to 5 h after a line with sperm whales, without killer whales: sperm whales again at 213 of 451 = 0.472 (95% 0.355 to 0.569, whole trips drawn); at least one such line in 189 of 388 cases = 0.487

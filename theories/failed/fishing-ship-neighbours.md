@@ -13,14 +13,14 @@ This is about notes of observers, not about known whales, and it says nothing ab
 Recorders on the sea floor could not settle what sperm whales do when a dangerous neighbour comes ([T-2672](killer-whale-visits.md)). A recorder can lose clicks under other sounds. Here people look, at a place with food worth staying for, and lines without whales are on the list too.
 
 - [Nolan, Liddle and Elliot (2000)](https://doi.org/10.1111/j.1748-7692.2000.tb00961.x) watched one ship off the Falklands. Sperm whales did "always move off when killer whales appeared", until one day when they stayed. There was no count.
-- [Hucke-Gaete, Moreno and Arata (2004)](https://fmc.ccamlr.org/en/system/files/science_journal_papers/08huckegaete-etal.pdf) watched 180 lines in the waters studied here. They met both species together 12 times, and the sperm whales drew together in tight rows. They also asked if the two species come to the same lines. Sperm whales "tend to be present with higher frequency when killer whales are not", they write, with p = 0.099, which is weak evidence. In our larger table it is the other way round: sperm whales are noted at 43% of 1,093 watched lines with killer whales and at 24% of 4,183 without. Good watching at some lines and good places for both may explain that.
+- [Hucke-Gaete, Moreno and Arata (2004)](https://fmc.ccamlr.org/en/system/files/science_journal_papers/08huckegaete-etal.pdf) watched 180 lines in the waters studied here. They met both species together 12 times, and the sperm whales drew together in tight rows. They also asked if the two species come to the same lines. Sperm whales "tend to be present with higher frequency when killer whales are not", they write, with p = 0.099, which is weak evidence. In our larger table it is the other way round: sperm whales are noted at 43% of 1,093 watched lines with killer whales and at 24% of 4,183 without ([output](../../experiments/fishing-ship-neighbours/shares.txt)). Good watching at some lines and good places for both may explain that.
 - At the Crozet islands both species were at 23% of 4,289 lines ([Tixier and others 2010](https://fmc.ccamlr.org/en/system/files/science_journal_papers/10tixier-et-al.pdf)).
 
 We found no published test that compares the lines before and after killer whales arrive.
 
 ## What was counted
 
-Observers of the Chilean fisheries institute IFOP sail on ships that catch toothfish with long lines of hooks. For each line they write which sea mammals were there. The public table was made by [Naretto, Contreras, Munizaga, Bujes and Oyaneder (2025)](../../SOURCES.md#s2801c-fishery-observers-off-chile), [version 1.5](https://gbif-chile.mma.gob.cl/ipt/archive.do?r=asipa_demersales&v=1.5), CC BY-NC 4.0. We give counts only.
+Observers of the Chilean fisheries institute IFOP sail on ships that catch toothfish with long lines of hooks. For each line they write which sea mammals were there. The public table was made by [Naretto, Contreras, Munizaga, Bujes and Oyaneder (2025)](../../SOURCES.md#s2801c-fishery-observers-off-chile), [version 1.5](https://gbif-chile.mma.gob.cl/ipt/archive.do?r=asipa_demersales&v=1.5), CC BY-NC 4.0. The 7,862 lines behind the score are in the repository as [one small table](../../experiments/fishing-ship-neighbours/observer-lines.csv.gz), under the same licence and with letters for the ships.
 
 - An **arrival** is the first line with killer whales after 48 hours without, at a ship that had sperm whales in those 48 hours.
 - The **expected** share comes from 1,066 like lines without killer whales. It allows for how often sperm whales had been noted before, distance sailed, time, latitude, and whether the observer also wrote down a bird.
@@ -36,6 +36,7 @@ A minus means more sperm whales than expected.
 | ... with killer whales still there | 73 | 53% | 47% | −14% | −40 to +7% |
 | ... without killer whales, as planned | 102 | 33% | 44% | 23% | +9 to +37% |
 | ... without killer whales, like against like (after the score) | 102 | 33% | 40% | 16% | −1 to +31% |
+| ... the same by the [second count](../../experiments/fishing-ship-neighbours/check.txt) | 102 | 33% | 40% | 17% | +2 to +32% |
 | ... within 20 km | 67 | 51% | 48% | −6% | −27 to +14% |
 | ... at which a bird was noted | 87 | 44% | 49% | 9% | −7 to +24% |
 | Lines 72 to 144 h later | 117 | 38% | 40% | 7% | −8 to +20% |
@@ -50,7 +51,7 @@ The planned verdict stays "no" without the ship (11% missing), the year (13%) or
 
 At next lines **without** killer whales, 23% of the sperm whale notes are missing. **This is an open, borderline hint that some leave.**
 
-- As planned, the row overstates the loss. The expected share was learned from all comparison lines, also those that later got killer whales, and there sperm whales are noted more often. With like against like it is 16% (−1 to +31%).
+- As planned, the row overstates the loss. The expected share was learned from all comparison lines, also those that later got killer whales, and there sperm whales are noted more often. With like against like it is 16% (−1 to +31%), or 17% (+2 to +32%) by the second count. One range includes zero and the other does not, so this row is on the border.
 - Uneven watching makes the same pattern. A line with killer whales was surely watched. A bird was written at 63% of the arrival lines and 44% of the comparison lines, so the others were probably watched less.
 - Simple fear should make the loss larger where killer whales are still present, unless watching is uneven. Here it is the other way round. But whales that keep away for a day after the killer whales have gone would also be missing here.
 - Set against lines of the same trip, without any model, the share is 3 points lower (8 lower to 2 higher), chosen after the score. In made-up worlds nobody leaving gives 1 point, leaving after a quarter of the arrivals 7, after half 14. So this speaks against the half and does not exclude a quarter.
@@ -68,7 +69,7 @@ Chosen after the score. We made up sperm whale notes on the real ships and lines
 | a third | 16% | 20 to 30% |
 | **half** | 1% | **2 to 4%** |
 
-([Output](../../experiments/fishing-ship-neighbours/after_named.txt). In the first row another 2%, and 6 to 13% with uneven watching, come out as "more".) The plan said that a "no" excludes a loss of a third. **We withdraw that.** Only the half is unlikely, and this too rests on the made-up worlds: all sperm whales leave together, no new ones come, and at most 40% of the lines go unwatched. If lines are missed one by one, more than about 46% is unlikely, because after a line with sperm whales the lines set in the next five hours have them again in 54% of cases. For whole stretches without watching we know no such limit.
+([Output](../../experiments/fishing-ship-neighbours/after_named.txt). In the first row another 2%, and 6 to 13% with uneven watching, come out as "more".) The plan said that a "no" excludes a loss of a third. **We withdraw that.** Only the half is unlikely, and this too rests on the made-up worlds: all sperm whales leave together, no new ones come, and at most 40% of the lines go unwatched. If lines are missed one by one, no more than about half can be missed. Of the lines without killer whales set up to five hours after a line with sperm whales, 47% have them again (range 35 to 57%, [output](../../experiments/fishing-ship-neighbours/shares.txt)), so at most 53% (43 to 65%) were missed. For whole stretches without watching we know no such limit.
 
 ## Two traps in the public table
 
@@ -109,5 +110,11 @@ All on 25 December 2026. Earlier outputs are kept.
 - The first score used the clock of the computer, so summer time moved a few lines by an hour: [11% missing, −2 to +22%](../../experiments/fishing-ship-neighbours/score.txt). Counts, score and now also the [trials](../../experiments/fishing-ship-neighbours/trials_utc.txt) use universal time.
 - The rule for the mirror and the scales of distance and latitude are written out. His question about absence rows led to the table above.
 - The arrival line is marked exploratory.
+
+**[His second review](https://github.com/DenisSergeevitch/whales2human/pull/2801#pullrequestreview-6508329654)**, answered on 25 December 2026. The planned result and the verdict stay as they were:
+
+- **Rows added.** He could not get the archive. [The lines](../../experiments/fishing-ship-neighbours/observer-lines.csv.gz) are now in the repository and give the committed counts and score exactly. The [archive link](https://gbif-chile.mma.gob.cl/ipt/archive.do?r=asipa_demersales&v=1.5) also answered again on 25 December, 16:20 UTC, with the same checksum.
+- **Second count shown** beside the row "like against like".
+- **Two statements without a program** now have [one](../../experiments/fishing-ship-neighbours/shares.py). The 43 and 24% came out the same. **The other was wrong.** The page said that more than about 46% of missed lines is unlikely, because sperm whales are noted again in 54% of cases. That 54% is the share of cases with *at least one* such line, and several lines are several chances. Counted by line it is 47% where no killer whales were noted, so the limit is 53%, not 46%. Our trials went up to 40% and are not touched.
 
 **A second agent of the same model** [recounted from the archive](../../experiments/fishing-ship-neighbours/check.py) with its own program: 107 arrivals, 405 next lines, 11% missing (−1 to +22%), the same "no" ([output](../../experiments/fishing-ship-neighbours/check.txt)). It found the "absent" rows, the unfair comparison in the row without killer whales, and that our same-trip check had no scale ([its probes](../../experiments/fishing-ship-neighbours/check_same_trip.txt)). The first version of this page said that sperm whales "do not leave for days" and that they "do not always go". Both said more than the notes can show.

@@ -54378,9 +54378,23 @@ Expect `chances  191 days 20  started 0.115  expected 0.107` and `VERDICT NO`. T
 
 ## T-2801 Sperm whales, killer whales and a fishing ship
 
-[Result](../theories/failed/fishing-ship-neighbours.md) · [plan and later notes](fishing-ship-neighbours/plan.md) · [reads the table](fishing-ship-neighbours/lines.py) · [program](fishing-ship-neighbours/stay.py), [counts](fishing-ship-neighbours/counts_utc.txt), [score](fishing-ship-neighbours/score_named.txt), [made-up worlds](fishing-ship-neighbours/trials_utc.txt) · [without the rows marked absent](fishing-ship-neighbours/score_present.txt), [counts](fishing-ship-neighbours/counts_present.txt) · [checks after the score](fishing-ship-neighbours/after.py), [output](fishing-ship-neighbours/after_named.txt) · [reviewer's count](fishing-ship-neighbours/check.py), [output](fishing-ship-neighbours/check.txt), [probes](fishing-ship-neighbours/check_same_trip.py), [output](fishing-ship-neighbours/check_same_trip.txt)
+[Result](../theories/failed/fishing-ship-neighbours.md) · [plan and later notes](fishing-ship-neighbours/plan.md) · [reads the table](fishing-ship-neighbours/lines.py) · [program](fishing-ship-neighbours/stay.py), [counts](fishing-ship-neighbours/counts_utc.txt), [score](fishing-ship-neighbours/score_named.txt), [made-up worlds](fishing-ship-neighbours/trials_utc.txt) · [without the rows marked absent](fishing-ship-neighbours/score_present.txt), [counts](fishing-ship-neighbours/counts_present.txt) · [checks after the score](fishing-ship-neighbours/after.py), [output](fishing-ship-neighbours/after_named.txt) · [reviewer's count](fishing-ship-neighbours/check.py), [output](fishing-ship-neighbours/check.txt), [probes](fishing-ship-neighbours/check_same_trip.py), [output](fishing-ship-neighbours/check_same_trip.txt) · [observer lines](fishing-ship-neighbours/observer-lines.csv.gz), [how the table was made](fishing-ship-neighbours/line_table.py) · [two shares](fishing-ship-neighbours/shares.py), [output](fishing-ship-neighbours/shares.txt)
 
 The input is version 1.5 of [S2801C](../SOURCES.md#s2801c-fishery-observers-off-chile), 94 MB, kept outside the repository. SHA-256 `251c84804d99b98b2a6f2d1b1cc9106ddc608f987abbf788a72457725d6ce3dd`. Python 3 with numpy.
+
+**Without the archive.** The lines are here as a table of 85 kB, by Naretto, Contreras, Munizaga, Bujes and Oyaneder (2025), CC BY-NC 4.0, not under the MIT licence of this repository. It gives the committed `counts_utc.txt`, `counts_present.txt`, `score_named.txt` and `score_present.txt` byte for byte. Only `check.py` needs the archive itself. The two files it writes have other checksums than those below, because ships have letters and numbers of animals are left out.
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+E=experiments/fishing-ship-neighbours
+python3 -I $E/line_table.py unpack lines.tsv present.tsv
+python3 -I $E/stay.py count lines.tsv
+python3 -I $E/stay.py score lines.tsv
+python3 -I $E/stay.py score present.tsv
+python3 -I $E/shares.py lines.tsv present.tsv
+```
+
+**From the archive:**
 
 ```sh
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1

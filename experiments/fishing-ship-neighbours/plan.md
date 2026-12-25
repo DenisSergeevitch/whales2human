@@ -142,3 +142,7 @@ Python 3 with numpy.
 5. **Already seen.** The arrival line is exploratory, because we knew that sperm whales stand at about four in ten killer whale lines.
 
 The archive: [version 1.5, direct link](https://gbif-chile.mma.gob.cl/ipt/archive.do?r=asipa_demersales&v=1.5). The link to Hucke-Gaete and others above no longer opens, [this one does](https://fmc.ccamlr.org/en/system/files/science_journal_papers/08huckegaete-etal.pdf). That paper also tested if the two species come to the same hauls (chi-square 2.72, p = 0.099, sperm whales more often where killer whales were not). The plan should have said so.
+
+## Rows added, 25 December 2026
+
+"We publish counts only: no rows, no ship codes", as said under "Data", no longer holds. @DenisSergeevitch asked for the decisive rows, because he could not reach the archive. [observer-lines.csv.gz](observer-lines.csv.gz) has all 7,862 observer lines, because the rule on empty lines looks at whole trips. It carries the credit and the licence, CC BY-NC 4.0. Ships have letters instead of codes. Rules, program and score are unchanged.
