@@ -694,7 +694,7 @@ def mode_score(args):
     D_iss = d_gaze(np.array([x[0] for x in sec_iss]), np.array([x[1] for x in sec_iss])) if sec_iss else np.nan
 
     # Pre-registered gates
-    support_ok = (len(prim) >= 80) and (len(u_nights) >= 5) and (power.get("100%", {}).get("30", 0.0) >= 80.0)
+    support_ok = bool((len(prim) >= 80) and (len(u_nights) >= 5) and (power.get("100%", {}).get("30", 0.0) >= 80.0))
     g1 = bool(np.isfinite(D_obs) and D_obs > 0 and ci_lo > 0)
     g2 = bool(np.isfinite(p_shift) and p_shift < 0.05)
     g3 = bool(np.isfinite(D_obs) and np.isfinite(D_plac) and (D_obs > D_plac) and ((plac_ci[0] <= 0 <= plac_ci[1]) or D_plac < D_obs / 2.0))

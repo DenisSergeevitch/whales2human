@@ -1,5 +1,11 @@
 # Reproduce the findings
 
+[S09 cross-cluster broadband acoustic gaze](s09-poly-gaze/plan.md) · [Result](../theories/failed/s09-poly-gaze.md) · [Primary script](s09-poly-gaze/s09_poly_gaze.py) · [Recount](s09-poly-gaze/recount.py) · [Results](s09-poly-gaze/results/summary.json) · [Manifest](s09-poly-gaze/test-files.sha256). `FAILED (well-powered null)` (`D_SLHF = +0.2397 dB`, `95% CI [-0.4077, +0.8564]`, `p_shift = 0.347`, `100.0%` planted power at `10–30°`; `recount.py` passes offline with zero downloads).
+
+```sh
+python3 -I experiments/s09-poly-gaze/recount.py experiments/s09-poly-gaze/results
+```
+
 [T-2937 · Seven dialogue forecasts](dialogue-seven-forecast/README.md) · [Report](../theories/current/dialogue-seven-forecast.md) · [Selection audit](dialogue-seven-forecast/selection-audit.md) · [Opener bounds](dialogue-seven-forecast/opener-bounds.md) · [Cross-export audit](dialogue-seven-forecast/opener-crosswalk.md) · [Conditional audit budget](dialogue-seven-forecast/opener-audit-budget.md) · [Immediate-transition crosswalk](dialogue-seven-forecast/transition-crosswalk.md) · [Repair issue crosswalk](dialogue-seven-forecast/repair-crosswalk.md) · [Adaptation support](dialogue-seven-forecast/adaptation-support.md) · [Triadic order and prospective design](dialogue-seven-forecast/triad-order.md). Negative family result, differential observed selection, conditional label bounds and agreement without acoustic validation. · [Three physical tags](dialogue-seven-forecast/tag-triad.md): one conditional date, 37 focal-ID windows, no movement score. · [AEON three-track and pace audit](dialogue-seven-forecast/aeon-neighbour.md): strict zero test, acoustic-only nearest gain zero.
 
 [T-2846 · Watkins cross-pair ordinary track audit](watkins-track-crosscheck/README.md) · [Report](../theories/failed/watkins-track-crosscheck.md) · Full-match and [four-click prefix-only](watkins-track-crosscheck/README.md#four-click-prefix-follow-up) engineering gates failed on both main tapes; replay needs six pinned derived gzip tables only.

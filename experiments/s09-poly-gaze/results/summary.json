@@ -1,0 +1,68 @@
+{
+  "verdict": "FAILED (well-powered null)",
+  "files_used": 131,
+  "files_missing": 0,
+  "n_primary": 2290,
+  "n_pos": 1109,
+  "n_neg": 1181,
+  "n_nights": 5,
+  "n_listener_tracks": 617,
+  "exclusions": {
+    "no_pos": 48439,
+    "no_vel": 2469,
+    "close_nb": 1769,
+    "small_g": 172,
+    "few_clicks": 2136
+  },
+  "D_slhf": 0.2397,
+  "ci95_slhf": [
+    -0.4077,
+    0.8564
+  ],
+  "slope_slhf_per_g": 0.1413,
+  "sd_slhf": 7.0875,
+  "D_hflf": 0.515,
+  "sd_hflf": 6.7945,
+  "D_slmf": 0.1091,
+  "p_shift": 0.347,
+  "n_null_shifts": 999,
+  "null_median": 0.0731,
+  "null_p95": 0.7095,
+  "n_placebo": 2013,
+  "D_placebo": 0.1371,
+  "ci95_placebo": [
+    -0.5631,
+    0.8629
+  ],
+  "min_lono_D_slhf": 0.0588,
+  "D_pause": 0.2176,
+  "D_restart": 0.2642,
+  "D_w15": 0.4037,
+  "D_issue_zero_delay": 0.2122,
+  "D_pre_dec11_no_b3": 0.2298,
+  "D_post_dec11": null,
+  "gates": {
+    "support": true,
+    "G1": false,
+    "G2": false,
+    "G3": true,
+    "G4": true,
+    "G5": true
+  },
+  "power": {
+    "50%": {
+      "0": 5.5,
+      "10": 100.0,
+      "15": 100.0,
+      "20": 100.0,
+      "30": 100.0
+    },
+    "100%": {
+      "0": 4.3,
+      "10": 100.0,
+      "15": 100.0,
+      "20": 100.0,
+      "30": 100.0
+    }
+  }
+}
