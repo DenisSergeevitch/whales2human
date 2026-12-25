@@ -6,6 +6,8 @@
 
 **The click pace is alike on opposite ways too**, +0.31 (+0.17 to +0.45).
 
+> **One lander tilted, noted on 2026-12-25.** The numbers of 2018-2019 rest nearly all on a lander that [tilted in autumn 2019](../experiments/adeon/lander-moved.md). With the right vertical the depth on opposite ways is +0.52 (0.32 to 0.75) over all three seasons and not +0.49 (0.26 to 0.74). The planned test had other landers and does not change.
+
 **Withdrawn: "whales on the same way click more alike".** The planned test at this site passed, +0.17 (+0.02 to +0.39), but only because days with few pairs count for more. If every pair counts alike it is +0.04 (-0.05 to +0.28), and the paces of two whales on the same way lie no closer than on opposite ways. [Details below](#the-pace-withdrawn-at-this-site).
 
 **For a listener this narrows the search.** Depth is no sign of contact between whales. No contact is shown.

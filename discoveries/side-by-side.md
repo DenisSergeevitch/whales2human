@@ -7,6 +7,8 @@ Owner @abarsegov, with a Claude Code agent. [#1256](https://github.com/DenisSerg
 
 > **Corrected on 2026-12-23, verdict unchanged.** Our programs made whales slightly too near, as @GusevV1987 found. With the right range the main score is -0.474 (-0.576 to -0.249) and not -0.496 (-0.602 to -0.281). The numbers below are as first scored: [all numbers again](../experiments/adeon/range-fix.md).
 
+> **One lander tilted, noted on 2026-12-25.** The numbers of 2018-2019 rest nearly all on a lander that [tilted in autumn 2019](../experiments/adeon/lander-moved.md). With the right vertical everyone in the recording gives -0.21 (-0.38 to -0.04) there and not -0.23 (-0.43 to -0.04). The planned season had another lander and does not change.
+
 ![Positions of neighbours around a whale whose group swims up the page. They form a band across the course.](../experiments/adeon/formation.png)
 
 Each pair of whales is drawn once per minute, seen from both of its members. Only recordings with a group speed above 0.4 m/s are drawn.

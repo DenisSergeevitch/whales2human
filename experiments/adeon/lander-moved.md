@@ -62,12 +62,36 @@ Rows with "AMAR384" rest on this lander alone, the others mix it with those that
 | [Group course](../../discoveries/group-keeps-course.md) | Neighbours, given the older course, all seasons | +0.10 (0.05 to 0.16) | +0.12 (0.06 to 0.18) |
 | | The same, given the pooled course | +0.02 (-0.03 to 0.07) | +0.03 (-0.02 to 0.07), still nothing |
 | [Side by side](../../discoveries/side-by-side.md) | Everyone in the recording, AMAR384 | -0.23 (-0.43 to -0.04) | -0.21 (-0.38 to -0.04) |
+| [Whales of other days at the same place](../../discoveries/shared-reach.md#depth-for-the-record) | Depth of a pair less that of such strangers, 2018-2019 | +0.38 (0.19 to 0.57) | **+0.25 (0.05 to 0.50)** |
 | [Tide and depth](../../theories/current/tide-depth.md) | Swing with the main tide, AMAR384 | +54 m (14 to 95) | +49 m (11 to 88) |
 | [Dives in step](../../theories/failed/dive-in-step.md) | Extra descents for 100 whales, AMAR384 | +0.1 (-3.2 to 3.6) | -4.0 (-8.0 to 0.6), still none |
 
 The planned tests of course, side by side and same minute used later seasons without this lander. They do not change. The pace of clicks needs no vertical, but following the whales again gives other whales on AMAR384, 1,588 with a pace, before 1,468. So the numbers for pace move a little too. The [forecast table](https://github.com/DenisSergeevitch/whales2human/pull/2331) learns from this lander: with the new tracks another whale takes 20% (4 to 36) off the error of the depth in the test, before 21% (7 to 35). Beside the own past it adds 1.5% (0.0 to 3.0), before 1.4% (0.5 to 2.4).
 
 **The forecast of depth is no firmer for its -8%.** @solucas1 [found](https://github.com/DenisSergeevitch/whales2human/pull/2968#issuecomment-8067761641) that this table was missing here, and ran it. We get the same numbers. Its weights are learned in 2018-2019, mostly on this lander. The one for the depth of far whales goes from 0.05 to 0.19 and rests on few days: without 3 October 2019, when the clues differ from day to day, it is 0.11 and -5.4% (-8.3 to -1.3) is left. Against each deployment's own average and the hour of the day, @solucas1 finds only 2.6% (-2.1 to 9.7) taken off the error. We then looked for other programs that read the same table and found three. No verdict of theirs changes ([outputs](../lander-moved/scores/after), names with `three-seasons` and `forecast`).
+
+## Studies of others that read our tables
+
+Our first list had left them out, as @DenisSergeevitch [found](https://github.com/DenisSergeevitch/whales2human/pull/2968#pullrequestreview-6508772128). [`again.py`](../lander-moved/again.py) runs their programs on the corrected tables ([outputs](../lander-moved/scores/again)). **All keep their verdict, but the likeness of 2018-2019 by itself is weaker than it looked.**
+
+| Study | Measure | As published | Three verticals |
+| --- | --- | --- | --- |
+| [#2713](https://github.com/DenisSergeevitch/whales2human/pull/2713) by @cheack, every day alike | Depth beyond strangers, all three seasons, planned | +0.29 (0.13 to 0.44), 87 days | +0.30 (0.14 to 0.46), 90 days |
+| | 2018-2019 alone | +0.44 (0.21 to 0.68) | +0.45 (0.22 to 0.69) |
+| [#2714](https://github.com/DenisSergeevitch/whales2human/pull/2714), every day alike | Neighbours' movement, given the own, planned | +0.56 (0.34 to 0.78) | +0.58 (0.36 to 0.81) |
+| | Given the older course too | +0.31 (0.06 to 0.56) | +0.33 (0.10 to 0.57) |
+| [#2715](https://github.com/DenisSergeevitch/whales2human/pull/2715), by month | Depth, late less early months | -0.13 (-0.45 to 0.18) | -0.23 (-0.54 to 0.08), still not shown |
+| [#2716](https://github.com/DenisSergeevitch/whales2human/pull/2716), widened for heavy days | Depth beyond strangers, 2018-2019 | (0.10 to 0.75) | **(0.00 to 0.63), at the edge** |
+| | Neighbours' movement, given the older course | (0.03 to 0.18) | (0.05 to 0.19) |
+| [#2718](https://github.com/DenisSergeevitch/whales2human/pull/2718), a stay of several days has one vote | Depth beyond strangers, 2018-2019 | (-0.01 to 0.69), on the line | **(-0.05 to 0.73), reaches 0** |
+| | Neighbours' movement, given the older course, every day alike | (0.00 to 0.66), on the line | (0.04 to 0.65), clear |
+| [#1760](https://github.com/DenisSergeevitch/whales2human/pull/1760) by @AndreyBobrov, newcomers | Odds that a whale leaves after a nearer newcomer, first season | 1.52 (0.96 to 2.68) | 0.95 (0.67 to 1.28). The verdict rests on the second season and stays |
+
+The interval of #2716 for 2018-2019 and ours (0.10 to 0.51) differ because theirs is widened for days of unlike weight.
+
+**Not run again:** [#2289](https://github.com/DenisSergeevitch/whales2human/pull/2289) of @Anarh2404 stops by design if the published rows do not come back, and with these tables they do not. The [tide by pressure](../../theories/current/tide-by-pressure.md) of @NikitaZhidkov needs tide data from outside. Audits of our published tables, such as [turn-audit](../turn-audit), are about those tables and stay as they are.
+
+## Other checks
 
 **Other choices of the vertical.** With two periods, or with verticals from the horizon alone, two whales of one recording of AMAR384 give +0.52 and +0.46. Published +0.42, here +0.51.
 

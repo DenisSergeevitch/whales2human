@@ -6,6 +6,8 @@ Owner @abarsegov, with a Claude Code agent. [#1257](https://github.com/DenisSerg
 
 > **Corrected on 2026-12-23, verdict unchanged.** Our programs made whales slightly too near, as @GusevV1987 found. Depths came out a few percent too shallow. With the right range the correlation in one minute is +0.364 (0.165 to 0.796) and not +0.357 (0.152 to 0.794). Whether it is a matter of range in 2019-2020 stays open. The numbers below are as first scored: [all numbers again](../experiments/adeon/range-fix.md). The verdict also stays without the [one echo in five that does not fit](../experiments/adeon/echo-check.md).
 
+> **Corrected on 2026-12-25, planned verdict unchanged.** Nearly all of 2018-2019 comes from a lander that [tilted in autumn 2019](../experiments/adeon/lander-moved.md), and we had used one vertical for the whole season. With the right ones its likeness beyond strangers at the same range is **+0.29 (0.10 to 0.51)** and not +0.42 (0.20 to 0.65), and in the same minute +0.34 (0.14 to 0.58) and not +0.41 on this lander. [Widened for heavy days](../experiments/day-intervals/README.md) the +0.29 only just clears 0 (0.00 to 0.63), and with one vote for each stay of several days it does not (-0.05 to 0.73). That season was used for exploring. The planned one, 2019-2020, had another lander and does not change. With every day alike the three seasons give +0.30 (0.14 to 0.46).
+
 ![Depths of two whales correlate at 0.35 to 0.4 in the same minute and not at all after two hours. Whales in different recordings can be the same animal. Movement towards the neighbours' depth is weak and its intervals mostly include zero.](../experiments/adeon/depth.png)
 
 ## Result

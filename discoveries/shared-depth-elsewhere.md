@@ -4,6 +4,8 @@ At Blake Escarpment the depth of one hunting whale tells something about the dep
 
 Owner @abarsegov, with a Claude Code agent. [Plan](../experiments/depth-elsewhere/plan.md) committed as `5826cfb4e` before the two places were scored by themselves. We expected it to hold. Whales of both had been in a [pooled count](https://github.com/DenisSergeevitch/whales2human/pull/2097) of all sites with some 12 to 14% of its weight, and the plan does not say so.
 
+> **One lander tilted, noted on 2026-12-25.** One of the landers at Blake Escarpment [tilted in autumn 2019](../experiments/adeon/lander-moved.md). With the right vertical the comparison there is +0.47 (0.40 to 0.56) and not +0.44 (0.38 to 0.52). Savannah Deep and Wilmington had other landers and do not change.
+
 ![Each whale against the mean depth of the others in its recording. The dots rise together at Blake Escarpment, Savannah Deep and Wilmington.](../experiments/depth-elsewhere/depth-elsewhere.png)
 
 ## Result

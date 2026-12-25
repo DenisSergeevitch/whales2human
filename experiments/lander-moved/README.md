@@ -26,6 +26,14 @@ sh rescore.sh PLAIN CHECKED scores/after
 
 `PLAIN` and `CHECKED` hold the tracks of all landers before and after `echo_check.py`. No step needs a manual decision. The four outputs with `forecast` or `three-seasons` in their names come from [`../moves-together`](../moves-together) with the corrected table of 2018 to 2019, `scores/before` with the published one. `others.txt` holds `step` for the eleven other landers, made the same way. `moment.txt` holds `after.py`, `hour.py score` and `moves.py` of [`../moves-together`](../moves-together) on the corrected tracks of all three seasons.
 
+**Programs that read our tables and not the tracks**, most of them studies of others:
+
+```sh
+python3 again.py scores/again      # numpy, no audio, two minutes
+```
+
+Expect +0.300 (+0.144 to +0.459) on 90 days in `depth-equal-days.txt`, and +0.585 and +0.332 in `forecast-equal-days.txt`.
+
 ## Tables
 
 | Table | What is in it |
