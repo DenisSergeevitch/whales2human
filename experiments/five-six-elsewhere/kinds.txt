@@ -1,0 +1,13 @@
+30 groups, whole lean: link +0.530, p 0.0027
+ 3 kinds, start 1: which kinds are used +0.681 (p 0.0001) | same kind, ended later +0.233 (p 0.2458) | spread left inside the kinds 35%
+ 3 kinds, start 2: which kinds are used +0.680 (p 0.0001) | same kind, ended later +0.217 (p 0.2766) | spread left inside the kinds 34%
+ 4 kinds, start 1: which kinds are used +0.635 (p 0.0004) | same kind, ended later +0.490 (p 0.0282) | spread left inside the kinds 23%
+ 4 kinds, start 2: which kinds are used +0.651 (p 0.0003) | same kind, ended later +0.350 (p 0.0678) | spread left inside the kinds 32%
+ 5 kinds, start 1: which kinds are used +0.570 (p 0.0012) | same kind, ended later +0.189 (p 0.4205) | spread left inside the kinds 20%
+ 5 kinds, start 2: which kinds are used +0.580 (p 0.0010) | same kind, ended later +0.110 (p 0.4904) | spread left inside the kinds 29%
+ 6 kinds, start 1: which kinds are used +0.567 (p 0.0015) | same kind, ended later +0.095 (p 0.5853) | spread left inside the kinds 24%
+ 6 kinds, start 2: which kinds are used +0.533 (p 0.0025) | same kind, ended later +0.216 (p 0.3641) | spread left inside the kinds 18%
+ 8 kinds, start 1: which kinds are used +0.542 (p 0.0022) | same kind, ended later +0.059 (p 0.7867) | spread left inside the kinds 15%
+ 8 kinds, start 2: which kinds are used +0.562 (p 0.0015) | same kind, ended later +0.100 (p 0.7001) | spread left inside the kinds 15%
+10 kinds, start 1: which kinds are used +0.534 (p 0.0025) | same kind, ended later +0.048 (p 0.8462) | spread left inside the kinds 14%
+10 kinds, start 2: which kinds are used +0.533 (p 0.0020) | same kind, ended later +0.164 (p 0.4881) | spread left inside the kinds 15%
