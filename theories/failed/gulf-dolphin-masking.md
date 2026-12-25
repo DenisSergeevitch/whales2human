@@ -1,6 +1,6 @@
 # T-2833 · While dolphins click, a Gulf of Mexico list loses about 2% of its sperm whale entries, where an Atlantic list loses 31%
 
-**The fault of the Atlantic list does not repeat in the Gulf.** A recorder on the sea floor hears clicks, and a program writes down who clicked in each 5 minutes. In a list from the Atlantic 31% of the sperm whale entries are missing while dolphins click ([T-2760](https://github.com/DenisSergeevitch/whales2human/pull/2760)). In the list from three recorders in the Gulf of Mexico it is **2.3% (−0.5 to +4.9%)**. By the rule fixed before the score this is "does not repeat".
+**The fault of the Atlantic list does not repeat in the Gulf.** A recorder on the sea floor hears clicks, and a program writes down who clicked in each 5 minutes. In a list from the Atlantic 31% of the sperm whale entries are missing while dolphins click ([T-2760](https://github.com/DenisSergeevitch/whales2human/pull/2760), merged). In the list from three recorders in the Gulf of Mexico it is **2.3% (−0.5 to +4.9%)**. By the rule fixed before the score this is "does not repeat".
 
 **So the pages here that read the Gulf list are cleared of this fault** ([which ones](#which-pages-are-cleared)).
 
@@ -69,7 +69,7 @@ The three rows by dolphin clicks in the first table put all recorders together. 
 
 **It is no chance find.** With a usual day in place of each visit, none of 300 sets came as far out as MC does at 200 to 999 or at 1,000 and more. For 1,000 or more at all recorders together, the largest loss in 600 sets of moved visits was 6%. That loss goes on growing: 11% with 1,000 to 2,000 clicks, 18% with 2,000 to 4,000, 42% above that. It is almost all *Stenella*.
 
-**How much time is it?** At MC 1.3% of the recorded time has 1,000 or more dolphin clicks (3.1% in the hour with most), and 3.7% has 200 or more. At the other two it is less.
+**How much time is it?** At MC 1.3% of the recorded time has 1,000 or more dolphin clicks (3.1% in the hour with most), and 3.9% has 200 or more. At the other two it is 1.2 and 1.5% for 200 or more ([output](../../experiments/gulf-dolphin-masking/results/share.txt)). We first wrote 3.7% and no output printed it. That is the share where the sperm whale list was recording too, while the 1.3% counts all time of the dolphin lists.
 
 **Mostly entries of a few whale clicks go missing**, it seems. With 1,000 or more dolphin clicks 18% of all entries are missing, 13% (5 to 22) of those with 10 or more whale clicks, 8% (−3 to +19) of those with 50 or more. This too was chosen after the score, and the ranges overlap.
 
@@ -106,7 +106,7 @@ Found by a [fixed search](../../experiments/gulf-dolphin-masking/plan.md#who-rea
 
 The planned second step, running these pages again without dolphin pieces, was tied to a loss. The rule found none, so it was not done.
 
-**For the next user of the Gulf list:** for averages over hours or days, pieces with dolphins may stay in. If your question turns on short silences, leave out pieces with 200 or more dolphin clicks at MC, 3.7% of the time there. "No clicks in the list" still does not mean "no whale": distance, ships and quiet whales remain.
+**For the next user of the Gulf list:** for averages over hours or days, pieces with dolphins may stay in. If your question turns on short silences, leave out pieces with 200 or more dolphin clicks at MC, 3.7% of the time recorded in both lists. "No clicks in the list" still does not mean "no whale": distance, ships and quiet whales remain.
 
 **For the Alaskan list** behind [T-2672](killer-whale-visits.md): its makers [name the same way of finding clicks](https://doi.org/10.1371/journal.pone.0285068) as the Gulf list, not that of the Atlantic. So the Gulf number is the nearer guide there. But that list starts at 125 dB, not 130, so it holds fainter whales. This is a guess, and nobody has tested it.
 
@@ -147,6 +147,7 @@ The planned second step, running these pages again without dolphin pieces, was t
 - We had written that no loss "is seen" at the two other recorders. DT has about 10% more whales than expected, which could hide one.
 - "The same kinds of dolphin make no loss here" was wrong for *Stenella*, and common dolphins are not *Stenella*.
 - Two rows of the neighbour table that lean the other way had been left out. "About 1% of the time" was 1.3% at MC.
+- The share of time with 200 or more dolphin clicks stood on the page without an output. @DenisSergeevitch asked for it. It is [printed now](../../experiments/gulf-dolphin-masking/results/share.txt): 3.7% where both lists were recording, 3.9% of all time of the dolphin lists. T-2760 is merged since.
 - The table of clicks made from the two archives is no longer in the folder: this project keeps data sets out. The programs make it from the downloads.
 
 ## Credit

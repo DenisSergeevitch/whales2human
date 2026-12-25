@@ -54378,7 +54378,7 @@ Expect `chances  191 days 20  started 0.115  expected 0.107` and `VERDICT NO`. T
 
 ## T-2833 Gulf dolphin masking
 
-[Result](../theories/failed/gulf-dolphin-masking.md) · [plan](gulf-dolphin-masking/plan.md) · [program](gulf-dolphin-masking/gulf.py) on top of [T-2760's](gulf-dolphin-masking/masking.py), [counts](gulf-dolphin-masking/results/count.txt), [made-up visits](gulf-dolphin-masking/results/trials.txt), [score](gulf-dolphin-masking/results/score.txt) · [checks after the score](gulf-dolphin-masking/after.py), [output](gulf-dolphin-masking/results/after.txt) · [second count](gulf-dolphin-masking/check.py), [output](gulf-dolphin-masking/results/check.txt) · reviewer's [count and attacks](gulf-dolphin-masking/recheck.py), [output](gulf-dolphin-masking/results/recheck.txt). Python with NumPy.
+[Result](../theories/failed/gulf-dolphin-masking.md) · [plan](gulf-dolphin-masking/plan.md) · [program](gulf-dolphin-masking/gulf.py) on top of [T-2760's](gulf-dolphin-masking/masking.py), [counts](gulf-dolphin-masking/results/count.txt), [made-up visits](gulf-dolphin-masking/results/trials.txt), [score](gulf-dolphin-masking/results/score.txt) · [checks after the score](gulf-dolphin-masking/after.py), [output](gulf-dolphin-masking/results/after.txt), [share of time](gulf-dolphin-masking/share.py), [output](gulf-dolphin-masking/results/share.txt) · [second count](gulf-dolphin-masking/check.py), [output](gulf-dolphin-masking/results/check.txt) · reviewer's [count and attacks](gulf-dolphin-masking/recheck.py), [output](gulf-dolphin-masking/results/recheck.txt). Python with NumPy.
 
 Download two CC0 archives of GRIIDC in a browser, no login: [R4.x267.180:0012](https://doi.org/10.7266/n7-qbmn-tq98) ([S397G](../SOURCES.md#s397g-gulf-click-classes), 8 MB) and [R6.x805.000:0016](https://doi.org/10.7266/n7-r2jy-s126) ([S2833D](../SOURCES.md#s2833d-gulf-dolphin-clicks), 42 MB). Keep them and the table made from them outside the repository. Checksums: [inputs.sha256](gulf-dolphin-masking/inputs.sha256).
 
@@ -54391,6 +54391,7 @@ python3 -I $E/gulf.py table "$S" "$V" "$T"
 python3 -I $E/gulf.py count "$T"
 python3 -I $E/gulf.py score "$T"
 python3 -I $E/after.py "$T"
+python3 -I $E/share.py "$T"
 python3 -I $E/check.py "$T" "$S" "$V"
 python3 -I $E/recheck.py "$T"
 python3 -I $E/gulf.py trials "$T" 200 11
