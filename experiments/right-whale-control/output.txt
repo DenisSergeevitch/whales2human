@@ -1,0 +1,30 @@
+PLANNED TEST, 2,000 draws here                             early  1165 days  44 voyages 0.334 a day, late  2096  80 0.256, b +0.347 (+0.058 to +0.685)
+PLANNED TEST, 20,000 draws: b +0.347 (+0.057 to +0.687); without East +0.366, Kamchatka +0.460, Okhotsk and Kurils +0.289, Japan Sea +0.169
+VERDICT: undecided
+
+Planned checks
+1 calendar years not held fixed                            early  1165 days  44 voyages 0.334 a day, late  2096  80 0.256, b +0.579 (+0.282 to +0.865)
+2 the same voyage early and late                           early   780 days  29 voyages 0.322 a day, late   758  29 0.236, b +0.251 (-0.142 to +0.708)
+3 only East                                                early   148 days  14 voyages 0.480 a day, late  1557  52 0.280, b +0.536 (+0.002 to +0.928)
+3 only Kamchatka                                           early   654 days  22 voyages 0.320 a day, late   125  37 0.168, b +0.730 (+0.154 to +1.697)
+3 only Okhotsk and Kurils                                  early    48 days   6 voyages 0.333 a day, late   160  22 0.237, b +0.604 (-0.289 to +1.726)
+3 only Japan Sea                                           early   315 days  12 voyages 0.295 a day, late   254  12 0.161, b +0.598 (+0.194 to +1.479)
+4 days with any strike                                     early  1165 days  44 voyages 0.285 a day, late  2096  80 0.237, b +0.248 (-0.014 to +0.548)
+5 silent voyages kept                                      early  1449 days  56 voyages 0.268 a day, late  2537 102 0.211, b +0.378 (+0.036 to +0.734)
+6 'Whale' counted as right whale, north of 40 N            early  1183 days  41 voyages 0.357 a day, late  3514  91 0.289, b +0.124 (-0.171 to +0.446)
+6 right whales north of 40 N                               early   969 days  39 voyages 0.342 a day, late  1892  71 0.262, b +0.404 (+0.041 to +0.875)
+7 grounds of 500 km                                        early  1469 days  56 voyages 0.321 a day, late  1759  74 0.267, b +0.043 (-0.297 to +0.447)
+7 grounds of 2000 km                                       early   192 days  16 voyages 0.443 a day, late  3247  92 0.257, b -0.136 (-0.559 to +0.475)
+7 10 to 50 N as in the paper                               early   740 days  44 voyages 0.303 a day, late   440  56 0.195, b +0.282 (-0.148 to +0.672)
+8 years 0 to 1 against 5 to 26                             early   250 days  17 voyages 0.544 a day, late  2096  80 0.256, b +0.743 (+0.228 to +1.513)
+8 years 2.4 to 5 against 5 to 26                           early  1320 days  54 voyages 0.329 a day, late  2096  80 0.256, b +0.234 (-0.053 to +0.541)
+8 years 5 to 7.4 against 7.4 to 26                         early  1264 days  45 voyages 0.278 a day, late   832  51 0.221, b -0.094 (-0.421 to +0.236)
+8 raw strikes a day by years since the first sighting: {'0 to 1': (250, np.float64(0.544)), '1 to 2.4': (915, np.float64(0.277)), '2.4 to 5': (1320, np.float64(0.329)), '5 to 8': (1361, np.float64(0.273)), '8 to 11': (561, np.float64(0.232)), '11 to 26': (174, np.float64(0.195))}
+
+9 sperm whales and right whales in the model of T-1834 (place as smooth terms)
+   sperm calendar year free 1624 b +0.574 [0.281 0.813]
+   right calendar year free 3261 b +0.509 [0.192 0.797]
+   sperm minus right 0.065 [-0.349  0.463]
+   sperm calendar year held 1624 b +0.375 [0.025 0.679]
+   right calendar year held 3261 b +0.206 [-0.176  0.499]
+   sperm minus right 0.169 [-0.289  0.656]

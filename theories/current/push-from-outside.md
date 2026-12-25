@@ -88,10 +88,12 @@ We hoped for a reaction time to replace the 0.15 s that other tests here borrow 
 
 ## What would decide it
 
-**Single sounds, far apart, and more groups.** Later pings start a much smaller burst than the first, so they add mostly noise. About 20 groups that each hear one sudden sound, with calls timed to 0.1 s and the time of the sound on the same clock, would serve better than 24 pings to eight groups. For sperm whales, the tag recordings of the Norwegian sonar and killer-whale trials would do if the codas around each start, and the second it began, were published. The open tables we know of give the start by the minute.
+**Single sounds, far apart, and more groups.** Later pings start a much smaller burst than the first, so they add mostly noise. About 20 groups that each hear one sudden sound, with calls timed to 0.1 s and the time of the sound on the same clock, would serve better than 24 pings to eight groups. For sperm whales, the tag recordings of the Norwegian sonar and killer-whale trials would do if the codas around each start, and the second it began, were published. The open tables we know of give the start by the minute. *Added on 24 December 2026:* one open table does time the pings and the hunting clicks, not the codas. [T-2652](ping-step.md) used it and is undecided.
 
 ## How it was checked
 
 One agent did the study. A second agent of the same model wrote its own program from the plan, without the first program, and got every planned number (share 0.499). It also found the faults listed below. No person has checked it.
 
 *Corrected 24 December 2026, after that review and before the PR was marked ready. No planned number changed. The first version said that a train of pings "wears off" without saying that the source paper concludes the opposite. It presented the first-ping result as our own lead, called the burst "real" without its narrow margin, and did not know that the start times can be checked.*
+
+*Later (24 December 2026):* [T-2694](../failed/quake-silence.md) tried earthquakes as a sudden sound from outside for sperm whales. Clicks did not fall by half after 18 of them, but the rumble is so low that the whales may hardly have heard it. It counted hunting clicks, not codas, so the question here stays open.

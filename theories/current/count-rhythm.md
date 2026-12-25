@@ -70,6 +70,8 @@ A separate Claude Code (Opus 5.6) session recounted the link from the words of t
 - Among codas with nearly even earlier gaps the link is not shown.
 - One catalogue and one ocean. New encounters are needed to confirm it.
 
+**Repeated elsewhere, 24 December 2026.** A planned test by @NikitaZhidkov on 30 groups of the Caribbean and Greece gives +.53 (95% +.20 to +.75, p .003), see [T-2603](five-six-elsewhere.md). What makes the link stays open there too.
+
 **What it changes.** A test that treats click count and rhythm as separate signals should hold the encounter fixed, or it will find this link.
 
 **Next decisive test.** Named whales with both counts on several dates: is the link inside one whale, or between whales of a group?

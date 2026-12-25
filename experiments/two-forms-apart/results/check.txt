@@ -1,0 +1,4 @@
+SHA-256 67148f6eed6d8373755eabe9409941e4fc033d34c365949d3a77897f5ebe2d71
+382 calls, 14 days, 36 files, 9 families
+K +0.744, p 0.0005
+neighbours alike beyond a shuffle +0.181 in 9 files
