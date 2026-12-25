@@ -174,10 +174,12 @@ def check():
     for r in files:  # without a central interval every regular history counts
         assert all(r[k] == r[k.replace("regular_fours", "fourth_pulses")] for k in CONTROLS) and r["regular_fours"] == r["eligible_fourth_pulses"]
     assert len({(r["file"], r["a4_start"], r["b4_start"]) for r in pairs}) == len(pairs) == 14, "a pair is missing or doubled"
-    assert len({(r["file"], r[k]) for r in pairs for k in MARKS[::2]}) == 60, "different marks in the pairs"
+    assert len({(r["file"], r[start], r[lag]) for r in pairs for start, lag in zip(MARKS[::2], MARKS[1::2])}) == 60, "different marks in the pairs"
     passed = [r for r in pairs if r["result"] == "pass"]
     for rows, minutes, least in ((pairs, 6, 138), (passed, 4, 236.5)):
         assert (len({r["file"] for r in rows}), min(abs(float(r["projected_gap_ms"])) for r in rows)) == (minutes, least)
+    three = [filename(127), filename(127), filename(131)]  # 14:37 twice and 14:41, also with the wrong second half
+    assert all([r["first_file"] for r in rows for _ in range(int(r["passed"]))] == three for rows in (real, wrong)), "the three pairs in the joins"
     for r in pairs:
         a, b = ([(int(r[f"{w}{n}_start"]), int(r[f"{w}{n}_lag"])) for n in range(1, 5)] for w in "ab")
         mine, other = ([t for p, lag in w for t in (p, p + lag)] for w in (a, b))
@@ -253,6 +255,8 @@ def readings(paths):
 
 
 if __name__ == "__main__":
+    if not __debug__:
+        raise ValueError("Run with assertions enabled")
     mode = sys.argv[1] if len(sys.argv) > 1 else ""
     if mode == "check":
         check()

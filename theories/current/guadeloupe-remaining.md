@@ -74,8 +74,10 @@ time restriction. The detector's positive short and inverted
 long controls each had zero eligible fourth pulses in the central
 interval. Across the 216 original omitted minutes those controls
 had one and zero regular histories respectively. The original 25
-had none. Over the whole minute, one of the 240 joins and one of
-the 230 wrong neighbors also hold one positive history.
+had none. Over the whole minute, one of the 240 joins (13:38 with
+13:39) and one of the 230 wrong neighbors (13:28 with 13:39) also
+hold one positive history, outside the central interval. None of
+them holds a long one.
 
 For two qualifying four-pulse histories take the latest valid A
 available when B ends. At B4 plus 60 ms project the two next
@@ -114,8 +116,8 @@ piece with the unchanged detector. The archive still has the pinned
 size. Every recording has the size and the CRC-32 given in the ZIP's own
 directory, and the 25 files of PR 188 have the SHA-256 listed there. The
 plan requires the SHA-256 of the whole ZIP before decoding. **This recount
-decoded the recordings without that check**, and the value is still
-missing. For the other 216 files the SHA-256 values are
+decoded the recordings without that check**, and we have not computed that
+SHA-256 again. For the other 216 files the SHA-256 values are
 new, so there was no earlier one to compare with. Every total on this
 page came out the same. This recount is exploratory: we had read the
 totals first.

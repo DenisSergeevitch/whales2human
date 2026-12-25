@@ -8441,9 +8441,7 @@ cat "$D/counts.json"
 
 Only `guadeloupe_sequence.py` and `guadeloupe_cuts.py` check the
 SHA-256 of the whole ZIP and the 241 names, each before it decodes
-anything. The recount of 25 December 2026 read the recordings one by
-one and decoded them [without that check](../theories/current/guadeloupe-remaining.md#rows-and-counts-for-each-file-and-join).
-No extraction or manual waveform decisions.
+anything. No extraction or manual waveform decisions.
 Expect 240 matching counter increments, three output lengths
 241/240/230 and 6, 3 and 3 selected pairs respectively.
 The summary separates the initial 25 files from the other 216.
@@ -8454,13 +8452,21 @@ Only the joined windows restrict the fourth pulse to [20,40) s.
 The original-file measurement and the recut windows
 reuse the same recording.
 
+The recount of 25 December 2026 did not go through this replay. It read
+the ZIP piece by piece and decoded the recordings
+[without the check of the whole ZIP](../theories/current/guadeloupe-remaining.md#rows-and-counts-for-each-file-and-join).
+The tables below come from it.
+
 **Without the archive.** [The program for the rows](guadeloupe_rows.py)
 adds up the committed tables and compares the sums, controls included,
 with the numbers of the page, copied into the program. It compares the 25
 files of PR 188 with its own list and byte ranges, checks the 240 counter
 steps, the exact order of the 240 joins and 230 wrong neighbors and that
 no pair is missing or doubled. It tests the history rules on the 14 pairs
-and works out their results again from the eight marks. It needs no audio:
+and works out their results again from the eight marks. It cannot see
+everything: counts moved between two files, a wrong SHA-256 of one of the
+216 added files or a small change of one mark can still pass. Only the
+recordings show those. It needs no audio:
 
 ```sh
 python3 -I experiments/guadeloupe_rows.py check
@@ -8494,11 +8500,12 @@ What the columns mean:
   their results cover only a last pulse at 20–40 s. `within_10_100_ms`
   counts pairs that passed. The controls are `positive` (same sign at
   12–54 ms) and `long` (reversed sign at 60–102 ms), again with
-  `regular_fours` for the whole minute and `fourth_pulses` for 20–40 s.
+  `regular_fours` for the whole minute and, in the joins, `fourth_pulses`
+  for 20–40 s.
 
-The two tables of counts come from the three outputs of the full replay
-above, in the folder `$D`. This writes them there, unless they are there
-already, and compares them with ours:
+The two tables of counts were made from the recount. With the three
+outputs of the full replay above, in the folder `$D`, this makes them
+again and compares them with ours. It stops if they are there already:
 
 ```sh
 R=$PWD
@@ -8524,8 +8531,9 @@ A history is a last mark plus the three latest earlier marks within ±1 ms
 of its delay. To count with the rules
 [the other way](../theories/current/guadeloupe-remaining.md#rules-that-only-the-program-settled),
 extract the WAVs into a folder outside the checkout. All 241 take 11 GB.
-First compare them with the list. With only some of them, add
-`--ignore-missing` to `shasum`:
+In the ZIP they lie in a folder `Data_ATALANTE_Bruit_Guadeloupe`. `WAVDIR`
+is the folder that holds the WAVs themselves. First compare them with the
+list. With only some of them, add `--ignore-missing` to `shasum`:
 
 ```sh
 WAVDIR=/path/to/the/extracted/wavs
@@ -8542,11 +8550,12 @@ minutes on one core:
 python3 -I experiments/guadeloupe_rows.py readings "$WAVDIR"/*.wav
 ```
 
-The counts of all 241 files on the page come from an earlier program that
-is not in this repository. It applied the same rules and compared each
-WAV with the same SHA-256. `readings` itself has run on eight of the files
-(13:53, 13:55, 14:25, 14:37, 14:38, 14:41, 14:42 and 15:41). There its sums
-equal those of the earlier program for every reading.
+The counts under the other readings on the page come from an earlier
+program that is not in this repository. It applied the same rules to all
+241 files and compared each WAV with the same SHA-256. `readings` itself
+has run on eight of them (13:53, 13:55, 14:25, 14:37, 14:38, 14:41, 14:42
+and 15:41). There its sums equal those of the earlier program for every
+reading.
 
 The tables and these counts were made with Python 3.13.13, NumPy 2.5.5,
 SciPy 1.18.1 and SoundFile 0.14.0. The totals equal those of the versions
