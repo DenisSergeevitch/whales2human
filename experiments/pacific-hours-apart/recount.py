@@ -1,6 +1,7 @@
 """The planned numbers again from the text of plan.md, plain Python, no numpy, nothing shared with score.py.
 
-    python3 -I recount.py pieces.csv"""
+    python3 -I recount.py pieces.csv
+    python3 -I recount.py pieces.csv 0.8      after the score: only paces below 0.8 s, against their own mean"""
 import collections
 import csv
 import datetime as dt
@@ -8,9 +9,10 @@ import math
 import random
 import sys
 
+LIMIT = float(sys.argv[2]) if len(sys.argv) > 2 else 1.2
 rows = collections.defaultdict(list)
 for r in csv.DictReader(open(sys.argv[1])):
-    if r["pace"] and float(r["pace"]) < 1.2:
+    if r["pace"] and float(r["pace"]) < LIMIT:
         when, site = dt.datetime.fromisoformat(r["utc"]), r["deployment"].split("_")[0]
         if site != "crosssm" and not (site == "hawaii" and when.month in {12, 1, 2, 3, 4}):
             rows[r["deployment"]].append((when.timestamp() if when.tzinfo else (when - dt.datetime(2005, 1, 1)).total_seconds(), math.log(float(r["pace"]))))

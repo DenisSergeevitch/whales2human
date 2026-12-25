@@ -39726,6 +39726,35 @@ python3 recount.py trains.csv.gz dep02_s1 dep02_s3 dep02_s6 dep02_s7 dep02_s9_2 
 
 Expect **A +0.15 (+0.08 to +0.21)**, **B +0.12 (+0.05 to +0.19)**, **C +0.06 (+0.01 to +0.10)** and **D +0.01 (-0.02 to +0.05)**. With `first` behind `count`, `power` or `score` the program keeps the files that [repeat recordings of 2018](../SOURCES.md#srhgom-gulf-rockhopper-recordings). That gives the counts and the power published before the score, and the first score. `trains.csv.gz` has one row for each train of clicks. It comes from the public audio with `python3 scan.py DEPLOYMENT 40000000 10`, about 20 minutes and 90 GB of traffic for each deployment, and `python3 pace.py table FOLDER`. The files, their sizes and one checksum of all names and MD5 sums for each deployment are in [inputs.csv](deep-gulf/inputs.csv). `python3 rebuild.py 20 1` reads 20 files drawn at random from the archive and compares their trains with the table, about 40 MB for each. It needs scipy, numba and ffmpeg. `lone.csv` holds the trains of 63 files with one whale, read for 20 minutes in slices of two. No step needs a manual decision.
 
+## Hours apart in the Pacific
+
+[Page](../discoveries/pacific-hours-apart.md), [plan](pacific-hours-apart/plan.md). Without the audio, one minute with Python 3.11, numpy 1.26 and matplotlib. SHA-256 of `pieces.csv` is `7b15078bab13b3248d45598cacfb60fc23d1b5ca46c9c6c7f38d7ee33c31fa96`.
+
+```sh
+E=experiments/pacific-hours-apart
+python3 -I $E/score.py count $E/pieces.csv
+python3 -I $E/score.py power $E/pieces.csv
+python3 -I $E/score.py score $E/pieces.csv
+python3 -I $E/recount.py $E/pieces.csv
+python3 -I $E/recount.py $E/pieces.csv 0.8
+python3 -I $E/after.py $E/pieces.csv experiments/pacific-pace-hour/pieces.csv
+python3 -I $E/figure.py $E/pieces.csv hours-apart.png
+```
+
+Expect **A +0.52 (+0.44 to +0.59)**, **B +0.45 (+0.33 to +0.58)** and `VERDICT HELD`, and below 0.8 s **A +0.21 (+0.12 to +0.30)**. `recount.py` needs no numpy. Outputs: [counts](pacific-hours-apart/supply.txt), [power](pacific-hours-apart/power.txt), [score](pacific-hours-apart/score.txt), [second program](pacific-hours-apart/recount.txt), [after the score](pacific-hours-apart/after.txt), [planted clicks](pacific-hours-apart/planted.txt), [files read again](pacific-hours-apart/again.txt), [inputs](pacific-hours-apart/inputs.csv), [looks by day](pacific-hours-apart/looks.csv).
+
+From the sound, about an hour with ffmpeg and scipy, read in short pieces from the public bucket and not kept:
+
+```sh
+python3 -I $E/scan.py list files.json
+python3 -I $E/scan.py read files.json OUT 7 12 hawaii tinian pagan palmyra howland kingman equator laddsm_d_03
+python3 -I $E/scan.py follow files.json OUT 7 12
+python3 -I $E/scan.py join OUT pieces.csv looks.csv
+python3 -I $E/planted.py
+```
+
+No step needs a manual decision.
+
 ## A newcomer's pace in the Gulf of Mexico
 
 [Page](../theories/failed/newcomer-pace.md) · [plan](newcomers-gulf/plan.md) · [commands](newcomers-gulf/README.md). Three minutes with numpy, from the tables of the section above. Expect **-0.020 (-0.069 to +0.015)** with every newcomer alike and "NOT SHOWN, taking over 10% excluded" ([output](newcomers-gulf/test.txt)).
