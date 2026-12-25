@@ -1,5 +1,5 @@
 """Made-up works and made-up ledger lines. No network."""
-import sys, unittest
+import contextlib, io, sys, unittest
 from pathlib import Path
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -83,6 +83,15 @@ class T(unittest.TestCase):
     def test_licences(self):
         for s, w in (("CC BY 4.0", ["CC BY"]), ("[terms](https://creativecommons.org/licenses/by-nc-nd/4.0/)", ["CC BY-NC-ND"]), ("CC0 1.0", ["CC0"]), ("No licence is stated.", ["none"]), ("Publisher's terms apply", ["publisher"]), ("CC BY-NC 4.0", ["CC BY-NC"])):
             self.assertEqual(c.said_licences(s), w, s)
+
+    def test_unknown_entry_is_an_error(self):
+        old, sys.argv = sys.argv, ["check_references.py", "--section", "S-NO-SUCH-ENTRY"]
+        try:
+            with contextlib.redirect_stderr(io.StringIO()) as err, self.assertRaises(SystemExit) as stop:
+                c.main()
+        finally:
+            sys.argv = old
+        self.assertEqual(stop.exception.code, 2); self.assertIn("no entry", err.getvalue())
 
     def test_notice_is_kept(self):
         self.assertEqual(cr("x", ["y"], 2000, **{"updated-by": [{"type": "correction", "DOI": "10.9999/c"}]})["notices"], ["correction 10.9999/c"])

@@ -1,10 +1,12 @@
 # T-2832 · Do the references in our source list lead where we say?
 
-[#2832](https://github.com/DenisSergeevitch/whales2human/pull/2832) · @NikitaZhidkov with Claude Code (Opus 5.6) · 25 December 2026 · audit of [SOURCES.md](../../SOURCES.md) · [plan](../../experiments/reference-check/plan.md) · [all 505 records](../../experiments/reference-check/verdicts.csv)
+[#2832](https://github.com/DenisSergeevitch/whales2human/pull/2832) · @NikitaZhidkov with Claude Code (Opus 5.6) · 25 December 2026 · audit of [SOURCES.md](../../SOURCES.md) · [plan](../../experiments/reference-check/plan.md) · [all 505 records](../../experiments/reference-check/verdicts.csv) · [replay](../../experiments/README.md#t-2832-references)
 
-**Yes. Of 467 different DOIs, 465 lead to the work we name and 2 lead nowhere. None leads to another paper.** A DOI is the permanent address of a paper or a data table. The planned limit for a "yes" was 4 faults. We also found 2 author lists with a fault, 1 licence written too strictly, and 4 papers corrected by their journals without a word here. All of these but one are now mended in the list.
+**Yes. Of 467 different DOIs, 465 lead to the work we name and 2 lead nowhere. None leads to another paper.** A DOI is the permanent address of a paper or a data table. The planned limit for a "yes" was 4 faults. We also found 2 author lists with a fault, 1 paper's licence written too strictly, and 4 papers corrected by their journals without a word here. All are now mended in the list, except one dead address whose right form nobody can know yet.
 
-**One of the planned checks failed by one case.** The program should have caught all 60 wrong addresses that we planted. It took one, a paper swapped for its own program code of the same title, for the right work with a wrong detail. So we do not rest the count on the program alone: everything it did not call plainly right was read by hand.
+**One of the four planned checks failed by one case.** We planted 60 wrong addresses, and the program was to call none of them right by title. It took one, a paper swapped for its own program code of the same title, for the right work. So we do not rest the count on the program alone. Everything it did not call plainly right was read, by the AI agent and not by a person. "Read" and "reading" mean this on the whole page.
+
+**A second count agrees.** Another agent of the same model wrote its own program from the plan and found the same two dead addresses, no wrong work, the same two author lists and the same four corrected papers. Its review also showed that our first table on licences was wrong. That is [corrected below](#licences).
 
 ## Why it matters
 
@@ -18,12 +20,14 @@ We took the words around every DOI in the list of `b0a770703` and asked the two 
 | --- | ---: |
 | In the list | 467 |
 | Program: right by title | 254 |
-| Program: right by first author and year, all read by hand | 69 |
-| Program: the words beside it name no work ("[data](…)"), all read by hand | 40 |
-| Program: something differs, all read by hand | 104 |
+| Program: right by first author and year, all read | 69 |
+| Program: the words beside it name no work ("[data](…)"), all read | 40 |
+| Program: something differs, all read | 104 |
 | **After reading: another work** | **0** |
 | **After reading: nowhere** | **2** |
 | After reading: right work, wrong detail | 2 |
+
+One more address of an arXiv paper is written as a DOI in the list. We counted it among the links below. A strict count is 468 DOIs and 37 links.
 
 The other 100 of the 104 were harmless: a title cut short, the year of a data set's release instead of its version, or our program taking a label for a name. One of them was the program's own fault, a DOI with `%3C` for `<`. That is repaired, and the plan commit keeps the first version.
 
@@ -33,15 +37,20 @@ The other 100 of the 104 were harmless: a title cut short, the year of a data se
 
 | Check | Needed | Found |
 | --- | ---: | ---: |
-| Program agrees with a reading by hand, made before we saw its answer | 54 of 60 | 54, passed at the limit |
-| Planted wrong DOIs called right by title | 0 of 60 | **1, failed** |
-| Planted wrong DOIs called right by author and year | read by hand if any | 1, so all 69 were read |
-| Planted harmless differences accepted | 57 of 60 | 60 |
-| DOIs that could be settled | 80% | 100% |
+| 1. Program agrees with a reading made before we saw its answer | 54 of 60 | 54, passed at the limit |
+| 2. Planted wrong DOIs called right by title | 0 of 60 | **1, failed** |
+| · 30 that lead to another work | | 1 by title, 1 by author and year, 28 caught |
+| · 30 with one letter or figure changed | | 0, none of them is registered |
+| 3. Planted harmless differences accepted | 57 of 60 | 60 |
+| 4. DOIs that could be settled | 80% | 100% |
 
-After the score we looked through the 254 again for papers mixed up with their data, other volumes, other first authors and titles that only resemble. Nothing new came up. With the repairs made afterwards the program agrees with the hand in 57 of 60 and calls none of 60 planted DOIs right by title, but it was then no longer blind.
+Only the first 30 planted DOIs test the fault that matters, a DOI of another work. There the program misses 2 in 30. For that reason all 69 places that were right by author and year were read too.
 
-**Our four predictions.** At most 4 wrong targets: right. At least 10 wrong details: wrong, there are 2. At least 5 papers with a published correction: wrong, there are 4. The one on licences was right, with a caveat [below](#licences).
+**From the nearby words alone, 12 of the 60 in check 1 could not be told.** For these the rest of the entry decided, and we call 11 right and 1 a wrong detail. The [table of all records](../../experiments/reference-check/verdicts.csv) now gives a reason for each place that the program did not call plainly right.
+
+After the score we looked through the 254 again for papers mixed up with their data, other volumes, other first authors and titles that only resemble. Nothing new came up. With the repairs made afterwards the program agrees with the reading in 57 of 60. It then calls none of the planted DOIs right by title, but 3 of the 30 other works by author and year. It was no longer blind.
+
+**Our four predictions.** At most 4 wrong targets: right. At least 10 wrong details: wrong, there are 2. At least 5 papers with a published correction: wrong, there are 4. The one on licences was [right](#licences).
 
 ## The faults
 
@@ -64,7 +73,7 @@ After the score we looked through the 254 again for papers mixed up with their d
 
 No paper in the list has been withdrawn, as far as Crossref knows.
 
-**Newer versions exist** for four Zenodo deposits that we cite by an older number: the two sets of BioDCASE 2025 (S1082B, editions of 2026), the tutorial recordings of PAMGuard (S2094P) and the animal tag collection BEBE (S2474H). An older number is right where a page used that version.
+**Newer versions exist** for four Zenodo deposits that we cite by an older number: the two sets of BioDCASE 2025 (S1082B, editions of 2026), the tutorial recordings of PAMGuard (S2094P) and the animal tag collection BEBE (S2474H). DataCite also names a newer DOI for four tables read through GBIF. For three of them our entries already give it (S2418G, S2496G and S2551G share one, S2744W has two). Only S300P does not: its `10.15468/3u6f5p` is now `10.82144/a75a0355`. An older number is right where a page used that version.
 
 **Seen outside the list:** `10.5281/zenodo.4961095` in [a search note](../../experiments/paired-bank-archive.md) is not registered. The Zenodo page 4961095 exists and names `10.5061/dryad.81rp6`.
 
@@ -72,15 +81,19 @@ No paper in the list has been withdrawn, as far as Crossref knows.
 
 171 of the DOIs are data, programs or reports held by an archive.
 
-| What we write | Register gives an open licence | Register is silent |
+| What we write about the record | Register gives an open licence | Register is silent |
 | --- | ---: | ---: |
-| An open licence | 113 | 15 |
-| "None stated" or alike | 8 | 20 |
-| Nothing | 10 | 5 |
+| An open licence | 106 | 6 |
+| None, unclear, or only the archive's general terms | 14 | 32 |
+| Nothing | 11 | 2 |
 
-**We found no case where the owner allows less than we wrote.** For the 15 in the first row the register cannot confirm our note.
+**We found no case where the owner allows less than we wrote.** For 6 records our entry names an open licence and the register has none to compare: the sea floor map ETOPO 2022, the Pacific Islands recordings (S2636P), the blue and fin whale library (S1082B), two Gulf of Mexico data sets (S397G, S1619G) and the DECAF tracks (S1575D, while S300P calls their terms unclear). The entries name another place where the licence stands.
 
-**In 18 of the 43 without a licence here (42%) the register gives an open one.** We predicted at least 20%. But the number is softer than it looks. Nine of the 18 are Figshare tables, and there Figshare's own record leaves the licence empty while DataCite gives CC BY 4.0. We cannot tell which is right: Figshare's pages refuse programs, and we did not go around that. For four of them, and for one more table (SAONP), the entries now say both things. Do not treat them as free to share on DataCite's word alone. Without these nine it is 9 of 34.
+**In 25 of the 59 without a licence here (42%) the register gives an open one.** We predicted at least 20%. So "no licence stated" is worth a second look before a table is left out. [Every record with the words we took](../../experiments/reference-check/licences.csv).
+
+**Figshare shows its licence in one place and not in another.** For 16 of its records the usual programming interface leaves the licence empty. Our list called 9 of them unlicensed for that reason and 7 "CC BY 4.0". One file even stood both ways, as CC BY 4.0 in SADEONP and as "no license inferred" in SAONP. Figshare's own [harvest service](https://docs.figshare.com/), made for libraries, gives CC BY 4.0 for all 16, and so does DataCite. It is no fixed answer: other records there show CC BY-NC-ND. The entries now say this. We have not seen the pages in an ordinary browser, because they refuse programs. One look would close the matter.
+
+**Corrected on 25 December 2026.** The first version of this section gave 113 and 15, 8 and 20, 10 and 5 in the table, and 18 of 43 (42%). Those were the program's guesses: it took the first licence word of an entry, which often belonged to the paper, to another data set or to this repository. We then read all 171. The first version also said that nobody can tell which Figshare answer is right. The reviewer asked the harvest service, and we asked it again. The review's own correction came to 24 of 59: it counted the St Andrews record in S300B ("underlying terms unverified") as open, and ETOPO 2022 ("not subject to copyright") as not.
 
 **One licence in the register is probably wrong the other way.** For the bat calls of SBAT DataCite says CC BY, while the ten items of the collection that we looked at say CC0 at Figshare, as we wrote.
 
@@ -100,8 +113,8 @@ This list is not complete. We read the descriptions in DataCite and the READMEs 
 
 ## Limits
 
-- One agent did the reading. Nobody else has repeated it.
-- The 254 that are right by title were not all read one by one. A paper mixed up with its own data of the same title is the likeliest thing to be missed.
+- One AI agent did the reading. A second agent of the same model read all flagged places again and agreed. No person has.
+- The 254 that are right by title were not all read one by one, by neither agent. A paper mixed up with its own data of the same title is the likeliest thing to be missed.
 - The registers are only as good as what publishers send them. A correction that a journal did not report is not seen.
 - 29 links to university libraries, GitHub pages and other addresses without a DOI were not checked.
 - We did not ask whether a page uses its source rightly.
@@ -114,8 +127,8 @@ python3 -I tools/check_references.py --section S2531W        # one entry of the 
 python3 -I tools/check_references.py --new                   # lines your branch adds
 ```
 
-It takes about a second for each DOI and needs nothing but Python. A flag means "read this by hand". Its answer about a licence is the register's, so look at the owner's page too.
+It takes about a second for each DOI and needs nothing but Python. **A flag means "read this yourself". It is no fault.** On this branch FLAGGED of PLACES places were flagged, and all of them are right. Its answer about a licence is the register's, so look at the owner's page too. An unknown entry name is an error.
 
-**Next.** Ask for the S130 deposit again when it is public. Run `--new` on a branch before review.
+**Next.** Look at one of the 16 Figshare pages in a browser. Ask for the S130 deposit again when it is public. Run `--new` on a branch before review.
 
-Thanks to @siriusfreak and @gulldan, who looked up DOIs at Crossref for [#122](https://github.com/DenisSergeevitch/whales2human/pull/122) and [#475](https://github.com/DenisSergeevitch/whales2human/pull/475). Records: [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/) and [DataCite](https://support.datacite.org/docs/api), 25 December 2026. [Program of the audit](../../experiments/reference-check/audit.py), [classes by hand](../../experiments/reference-check/hand.csv).
+Thanks to @siriusfreak and @gulldan, who looked up DOIs at Crossref for [#122](https://github.com/DenisSergeevitch/whales2human/pull/122) and [#475](https://github.com/DenisSergeevitch/whales2human/pull/475). Records: [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/) and [DataCite](https://support.datacite.org/docs/api), 25 December 2026. [Program of the audit](../../experiments/reference-check/audit.py), [first 60 classes](../../experiments/reference-check/hand.csv), [second count](../../experiments/reference-check/check.py) and [its output](../../experiments/reference-check/check.txt). Sources: [S2832R](../../SOURCES.md#s2832r-registers-of-papers-and-data).

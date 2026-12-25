@@ -54376,3 +54376,27 @@ python3 -I $E/corrections.py $E/leaps.py $D trial 400
 
 Expect `chances  191 days 20  started 0.115  expected 0.107` and `VERDICT NO`. The score takes seconds, made-up worlds some minutes. Fixed seeds, no manual step. `after.txt` prints 7 of 8 for groups noted by two teams, which counts three events twice. Use the 4 of 5 of `corrections.txt`.
 
+## T-2832 References
+
+[Result](../theories/current/reference-check.md) · [plan](reference-check/plan.md) · [tool](../tools/check_references.py), [its tests](../tools/test_check_references.py) · [audit](reference-check/audit.py) · [first 60 classes](reference-check/hand.csv) · [all records](reference-check/verdicts.csv) · [licences as read](reference-check/licences.csv), [their check](reference-check/licences.py), [output](reference-check/licences.txt) · [second count](reference-check/check.py), [output](reference-check/check.txt)
+
+The input is `SOURCES.md` of `b0a770703`, SHA-256 `273465148f3eef88be3f803abc01053e2cdb2c58b298c7a9c31107e5380cd6af`, and the answers of the [registers](../SOURCES.md#s2832r-registers-of-papers-and-data). They are not in this repository. `ask` fetches them into the folder `$D/cache`, about 12 minutes at two requests a second. Python 3 only, no other package.
+
+```sh
+R=experiments/reference-check
+git show b0a770703:SOURCES.md > "$D/ledger.md"
+python3 -I tools/test_check_references.py
+python3 -I $R/audit.py count "$D/ledger.md"
+python3 -I $R/audit.py ask "$D/ledger.md" "$D/cache"
+python3 -I $R/licences.py "$D/ledger.md" "$D/cache"
+python3 -I $R/check.py "$D/ledger.md" "$D/cache" $R/hand.csv $R/verdicts.csv
+# the program as it was scored
+mkdir -p "$D/old/tools" "$D/old/$R"
+git show bcb9fd811:tools/check_references.py > "$D/old/tools/check_references.py"
+git show bcb9fd811:$R/audit.py > "$D/old/$R/audit.py"
+python3 -I "$D/old/$R/audit.py" gate "$D/ledger.md" "$D/cache" $R/hand.csv
+python3 -I "$D/old/$R/audit.py" plant "$D/ledger.md" "$D/cache"
+python3 -I "$D/old/$R/audit.py" score "$D/ledger.md" "$D/cache" "$D/table.csv"
+```
+
+Expect `DOI 703 places 467 distinct`, then `licences.txt` and sections 1 to 7 of `check.txt`, then `agree 54 of 60 PASS`, `called right by title: 1 by author and year: 1`, and in the last command `'nowhere': 3` among the 467. One of these 3 is a registered DOI that the first program asked for with percent signs. A register can change an answer from day to day. Run with the repaired programs of this branch, `gate` gives 57 of 60 and `plant` 0 by title and 3 by author and year. By the AI agent, not by a program: `hand.csv`, `licences.csv`, and the reading of every place that `score` prints.

@@ -6,7 +6,8 @@
   python3 -I tools/check_references.py --new [origin/main]        every DOI on lines this branch adds
 
 Standard library only. At most two requests a second, no name and no address
-in a request. A flag means "read this by hand", never "this is wrong".
+in a request. A flag means "read this yourself", never "this is wrong":
+about two in three lines of a new branch may be flagged and still be right.
 """
 import argparse, html, json, re, subprocess, sys, time, unicodedata
 import urllib.error, urllib.parse, urllib.request
@@ -286,6 +287,8 @@ def main():
     if a.section or a.new:
         text = (ROOT / "SOURCES.md").read_text(encoding="utf-8"); ps = places(text)
         if a.section:
+            if a.section.lower() not in {s.split()[0].lower() for _, s, _ in blocks(text) if s.split()}:
+                ap.error("SOURCES.md has no entry %s" % a.section)
             ps = [p for p in ps if p["entry"].lower() == a.section.lower()]
         else:
             diff = subprocess.run(["git", "diff", "-U0", a.new + "...HEAD", "--", "SOURCES.md"], cwd=ROOT, capture_output=True, text=True, check=True).stdout
