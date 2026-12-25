@@ -1,0 +1,10 @@
+19 July 2017: 259 cases. In stays the own call was 4 s (2 to 6) ago and the other's 21 s (7 to 68), in turns 8 s (4 to 20) and 2 s (1 to 4)
+   an ear that knows only the logarithm of the time: stays told from turns 0.56, right whale 45 of 100, in turns 0
+   an ear that knows only the time: stays told from turns 0.65, right whale 45 of 100, in turns 0
+   an ear that knows only a likeness that is gone after about 10 s: stays told from turns 0.56, right whale 45 of 100, in turns 0
+   an ear that knows only a likeness that is gone after about 30 s: stays told from turns 0.64, right whale 45 of 100, in turns 0
+the other encounters: 246 cases. In stays the own call was 6 s (3 to 15) ago and the other's 107 s (40 to 182), in turns 30 s (8 to 69) and 5 s (4 to 35)
+   an ear that knows only the logarithm of the time: stays told from turns 0.80, right whale 85 of 100, in turns 0
+   an ear that knows only the time: stays told from turns 0.84, right whale 85 of 100, in turns 0
+   an ear that knows only a likeness that is gone after about 10 s: stays told from turns 0.71, right whale 85 of 100, in turns 0
+   an ear that knows only a likeness that is gone after about 30 s: stays told from turns 0.81, right whale 85 of 100, in turns 0

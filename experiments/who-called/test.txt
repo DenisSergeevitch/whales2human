@@ -1,0 +1,75 @@
+744 calls of 16 encounters, 246 cases, 240 of them with sound at the near end. Told apart: how often a stay sounds more like one than a turn does, .50 by chance. The first range comes from drawing encounters, the second from drawing stretches of five minutes
+
+THE TEST. Near end, own call up to 120 s ago, another whale's up to 300 s ago: 240 cases, 205 stays and 35 turns, 8 encounters
+   told apart 0.83 (0.78 to 0.96; 0.70 to 0.93). Right whale 77 (73 to 82; 71 to 84) of 100, in turns 66 (56 to 86; 47 to 85), in stays 79 (74 to 83; 73 to 85)
+   the last caller again: 85 of 100. With the voice as a check on it 88, more by 2.1 (0.0 to 4.8; -1.6 to 6.6)
+   RULE 1  the sound tells turns from stays, .75 or more and both ranges above .5:            held
+   RULE 2  it names the right whale in 75 of 100 or more, both ranges above 60:              held
+   RULE 3  as a check on the last caller it makes more calls right, both ranges above zero:   not held
+
+What it is made of
+Row of pulses alone: 240 cases, 205 stays and 35 turns, 8 encounters
+   told apart 0.78 (0.68 to 0.91; 0.67 to 0.88). Right whale 75 (69 to 86; 68 to 82) of 100, in turns 63 (41 to 86; 45 to 81), in stays 78 (72 to 86; 70 to 84)
+Tone alone: 240 cases, 205 stays and 35 turns, 8 encounters
+   told apart 0.78 (0.69 to 0.90; 0.63 to 0.90). Right whale 71 (60 to 79; 62 to 79) of 100, in turns 74 (54 to 95; 56 to 91), in stays 71 (58 to 77; 60 to 80)
+
+The rivals on the same cases
+loudness: 240 cases, 205 stays and 35 turns, 8 encounters
+   told apart 0.62 (0.56 to 0.71; 0.48 to 0.74). Right whale 58 (52 to 66; 49 to 65) of 100, in turns 49 (35 to 62; 29 to 69), in stays 59 (52 to 69; 51 to 67)
+length of the call: 240 cases, 205 stays and 35 turns, 8 encounters
+   told apart 0.65 (0.54 to 0.80; 0.52 to 0.76). Right whale 59 (47 to 68; 51 to 67) of 100, in turns 57 (48 to 80; 37 to 77), in stays 60 (46 to 69; 51 to 67)
+number of clicks: 240 cases, 205 stays and 35 turns, 8 encounters
+   told apart 0.64 (0.57 to 0.79; 0.53 to 0.73). Right whale 56 (52 to 65; 50 to 62) of 100, in turns 64 (60 to 79; 51 to 77), in stays 55 (50 to 64; 48 to 62)
+rhythm: 240 cases, 205 stays and 35 turns, 8 encounters
+   told apart 0.64 (0.59 to 0.70; 0.55 to 0.72). Right whale 54 (52 to 58; 51 to 58) of 100, in turns 64 (60 to 73; 55 to 74), in stays 52 (50 to 57; 48 to 56)
+voices dealt out by lot, 200 times: told apart 0.51 (0.41 to 0.62), right whale 50 of 100 (44 to 57)
+
+The other end of the line, 38 m away
+The call at the far end, the earlier ones at the near end: 241 cases, 205 stays and 36 turns, 8 encounters
+   told apart 0.82 (0.76 to 0.95; 0.71 to 0.91). Right whale 77 (74 to 84; 70 to 84) of 100, in turns 56 (41 to 81; 33 to 77), in stays 81 (77 to 86; 74 to 87)
+The call at the near end, the earlier ones at the far end: 241 cases, 206 stays and 35 turns, 8 encounters
+   told apart 0.89 (0.86 to 0.95; 0.84 to 0.94). Right whale 80 (76 to 85; 76 to 84) of 100, in turns 77 (68 to 91; 62 to 91), in stays 81 (77 to 88; 75 to 86)
+All at the far end: 242 cases, 206 stays and 36 turns, 8 encounters
+   told apart 0.87 (0.76 to 0.97; 0.79 to 0.94). Right whale 82 (77 to 89; 77 to 88) of 100, in turns 75 (62 to 91; 59 to 90), in stays 83 (79 to 90; 78 to 88)
+
+Other cases
+Without the biggest encounter, 2017-10-28: 158 cases, 135 stays and 23 turns, 7 encounters
+   told apart 0.87 (0.80 to 0.97; 0.66 to 0.98). Right whale 79 (74 to 84; 71 to 87) of 100, in turns 74 (66 to 90; 47 to 95), in stays 80 (72 to 85; 73 to 87)
+   the last caller again: 85 of 100. With the voice as a check on it 89, more by 3.2 (0.0 to 5.4; -0.7 to 8.7)
+Own call up to 60 s ago, the other's up to 120 s, as in T-2686: 135 cases, 111 stays and 24 turns, 8 encounters
+   told apart 0.83 (0.75 to 0.99; 0.67 to 0.94). Right whale 74 (66 to 83; 66 to 83) of 100, in turns 71 (57 to 100; 50 to 91), in stays 75 (67 to 82; 66 to 83)
+   the last caller again: 82 of 100. With the voice as a check on it 87, more by 5.2 (2.8 to 6.4; 0.6 to 11.5)
+Directions within .15 ms are one whale: 185 cases, 155 stays and 30 turns, 8 encounters
+   told apart 0.87 (0.81 to 0.96; 0.76 to 0.94). Right whale 77 (72 to 82; 69 to 85) of 100, in turns 67 (57 to 86; 43 to 88), in stays 79 (71 to 84; 72 to 87)
+   the last caller again: 84 of 100. With the voice as a check on it 85, more by 1.6 (-1.7 to 5.1; -2.9 to 6.7)
+Judged by the next calls instead of the last ones: 247 cases, 213 stays and 34 turns, 9 encounters
+   told apart 0.83 (0.79 to 0.91; 0.74 to 0.92). Right whale 76 (70 to 84; 70 to 82) of 100, in turns 62 (55 to 69; 48 to 77), in stays 78 (71 to 88; 72 to 84)
+   the last caller again: 86 of 100. With the voice as a check on it 89, more by 2.4 (-0.7 to 4.5; -0.9 to 6.2)
+Only likely calls: 109 cases, 102 stays and 7 turns, 8 encounters
+   told apart 0.68 (0.62 to 1.00; 0.31 to 1.00). Right whale 79 (76 to 84; 73 to 86) of 100, in turns 57 (50 to 100; 20 to 100), in stays 80 (77 to 84; 74 to 88)
+   the last caller again: 94 of 100. With the voice as a check on it 89, more by -4.6 (-10.3 to 0.0; -11.0 to 1.8)
+Only clear calls: 211 cases, 183 stays and 28 turns, 8 encounters
+   told apart 0.85 (0.79 to 0.95; 0.75 to 0.93). Right whale 78 (75 to 83; 71 to 85) of 100, in turns 64 (52 to 86; 46 to 85), in stays 80 (78 to 84; 74 to 87)
+   the last caller again: 87 of 100. With the voice as a check on it 89, more by 1.9 (-0.7 to 4.8; -0.8 to 4.7)
+With the copies off the sea floor left in: 255 cases, 218 stays and 37 turns, 8 encounters
+   told apart 0.82 (0.78 to 0.91; 0.69 to 0.91). Right whale 76 (72 to 81; 70 to 81) of 100, in turns 65 (56 to 81; 46 to 83), in stays 78 (72 to 83; 72 to 83)
+   the last caller again: 85 of 100. With the voice as a check on it 87, more by 2.0 (0.0 to 4.5; -1.2 to 6.2)
+Own call 0 to 30 s ago: 196 cases, 178 stays and 18 turns, 8 encounters
+   told apart 0.85 (0.76 to 1.00; 0.68 to 0.96). Right whale 80 (74 to 86; 73 to 86) of 100, in turns 72 (50 to 100; 46 to 92), in stays 80 (76 to 85; 75 to 87)
+   the last caller again: 91 of 100. With the voice as a check on it 93, more by 2.0 (0.0 to 4.3; -2.1 to 7.3)
+Own call 30 to 60 s ago: 26 cases, 20 stays and 6 turns, 5 encounters
+   told apart 0.88 (0.81 to 1.00; 0.69 to 1.00). Right whale 73 (50 to 82; 54 to 89) of 100, in turns 67 (33 to 100; 20 to 100), in stays 75 (45 to 88; 52 to 94)
+   the last caller again: 77 of 100. With the voice as a check on it 77, more by 0.0 (0.0 to 0.0; 0.0 to 0.0)
+Own call 60 to 120 s ago: 18 cases, 7 stays and 11 turns, 4 encounters
+   told apart 0.75 (0.70 to 0.83; 0.33 to 1.00). Right whale 56 (38 to 62; 29 to 81) of 100, in turns 55 (33 to 67; 25 to 86), in stays 57 (50 to 60; 17 to 100)
+   the last caller again: 39 of 100. With the voice as a check on it 44, more by 5.6 (0.0 to 25.0; 0.0 to 20.0)
+
+Every encounter
+   2017-07-16: right whale in 26 of 30, in turns 5 of 6
+   2017-07-22-78: right whale in 12 of 18, in turns 1 of 1
+   2017-07-31: right whale in 33 of 42, in turns 3 of 4
+   2017-09-04-98: right whale in 2 of 2, in turns 1 of 1
+   2017-09-18: right whale in 48 of 61, in turns 7 of 11
+   2017-09-18-292: right whale in 1 of 2, in turns 0 of 0
+   2017-09-19-293: right whale in 3 of 3, in turns 0 of 0
+   2017-10-28: right whale in 60 of 82, in turns 6 of 12

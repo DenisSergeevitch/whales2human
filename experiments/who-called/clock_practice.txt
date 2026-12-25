@@ -1,0 +1,26 @@
+217 cases, 204 with sound. The own call was 14 s ago in the middle, the other's 4 s. First range: encounters drawn by lot, second: stretches of five minutes
+
+RULE 4  the clock points to the other whale: right whale in 158 of 204 = 77 of 100 (77 to 77; 69 to 86), 1 encounters
+   the cases that were no turn of the first count: right whale in 47 of 70 = 67 of 100 (67 to 67; 55 to 82), 1 encounters
+   the turns of the first count: right whale in 111 of 134 = 83 of 100 (83 to 83; 76 to 91), 1 encounters
+   held
+
+Without a vote
+own call 0 to 60 s ago: right whale in 140 of 176 = 80 of 100 (80 to 80; 71 to 90), 1 encounters
+own call 60 to 120 s ago: right whale in 11 of 16 = 69 of 100 (69 to 69; 43 to 82), 1 encounters
+own call 120 to 300 s ago: right whale in 7 of 12 = 58 of 100 (58 to 58; 25 to 88), 1 encounters
+without the biggest encounter, 2017-07-19: 0 cases
+row of pulses alone: right whale in 156 of 204 = 76 of 100 (76 to 76; 69 to 83), 1 encounters
+tone alone: right whale in 138 of 204 = 68 of 100 (68 to 68; 62 to 72), 1 encounters
+all at the far end of the line: right whale in 140 of 204 = 69 of 100 (69 to 69; 62 to 76), 1 encounters
+the call at the far end, the earlier ones at the near end: right whale in 150 of 204 = 74 of 100 (74 to 74; 68 to 80), 1 encounters
+directions within .15 ms: right whale in 117 of 155 = 75 of 100 (75 to 75; 68 to 86), 1 encounters
+loudness: right whale in 110 of 204 = 54 of 100 (54 to 54; 48 to 61), 1 encounters
+length of the call: right whale in 120 of 204 = 59 of 100 (59 to 59; 54 to 63), 1 encounters
+number of clicks: right whale in 89 of 204 = 54 of 100 (54 to 54; 50 to 60), 1 encounters
+rhythm: right whale in 46 of 204 = 56 of 100 (56 to 56; 48 to 62), 1 encounters
+
+An own call and another whale's about equally old, one at most 1.5 times as old as the other: right whale in 149 of 201 = 74 of 100 (74 to 74; 64 to 81), 1 encounters
+
+Every encounter
+   2017-07-19: 158 of 204

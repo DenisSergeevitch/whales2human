@@ -105,3 +105,27 @@ So rules 1 and 2 would tell a good ear from a half deaf one. **Rule 3 is close t
     python3 recount.py near.csv far.csv > recount.txt   # the same count, written a second time from the words above. It agrees on the practice day
 
 The programs of [#3086](../who-calls-next/) and [the finder of #2994](../deep-callers/) stand in the folders beside this one. The recordings behind it are listed with size, MD5 and SHA-256 in [recordings.csv](recordings.csv).
+
+## Note of 22:18 UTC: after the first count, a fault in rule 1, and rule 4
+
+The plan was public at 22:14:11 UTC, the count followed at 22:14:40 ([test.txt](test.txt)). Rules 1 and 2 are met: stays told from turns .83, the right whale in 77 of 100. Rule 3 is not: +2.1 of 100, and the ranges reach zero. The second program gives the same ([recount.txt](recount.txt)).
+
+**But rule 1 does not do what the plan says.** The plan calls it the rule that rules the rival out, because "a sound that only says 'like the last one' could not do better" than .50. That is wrong. Sound can drift with time, so that a call resembles whatever was heard last, the more so the shorter ago it was. In the test the own call of a stay was 6 s old and the other's 107 s, in a turn 30 s and 5 s. So the stays have the longer lead. **An ear without any voice, one that knows only how long ago each call was, would tell stays from turns in .80 to .84** ([clock.py](clock.py) `time`, [output](clock_time.txt)). We should have asked for this before the count.
+
+What speaks against such an ear are the turns. There it would always be wrong, and the sound named the right whale in 23 of 35. But 35 are few.
+
+**So here is rule 4, written and public before it was counted.** The clock is made to point to the wrong whale in every case:
+
+- A call, and the last call of another whale before it (1 ms or more away in delay, not more than 300 s ago), as before.
+- The last call from its own direction (within .3 ms) that had ended before that one began, not more than 300 s ago. If its own whale has called in between, that call is passed over.
+
+So the other whale's call is always the younger one. An ear that goes by the time is wrong in every case, an ear that hears nothing is right in half. The score is the one of the plan, nothing in it was changed.
+
+**Rule 4 is held** if the sound names the right whale in 60 of 100 cases or more, both ranges lie above 50, and it is right in more than half of the cases that were no turn of the first count. With fewer than 100 cases it stays undecided.
+
+- **What we know of these cases:** there are 123 with sound in 7 encounters, from times and directions. 34 of them are turns of the first count, and their answers have been seen. The other 89 have not. In the middle the own call is 116 s old, that is far longer than in the first count.
+- **What the practice day says** ([output](clock_practice.txt)): 158 of 204, 77 of 100 (69 to 86). By the age of the own call it is 80 of 100 up to 60 s, 11 of 16 up to 120 s and 7 of 12 beyond. So the test, with its older calls, should come out lower, perhaps at 65.
+- **What it can say:** if it is held, it is the caller and not the time. If not, rules 1 and 2 may still be true, but the rival stays in the game.
+
+Beside it, without a vote: by the age of the own call, without the biggest encounter, row and tone alone, the far end of the line, directions within .15 ms, loudness, length, clicks and rhythm, and pairs of calls that are about equally old.
+
