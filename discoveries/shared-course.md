@@ -1,15 +1,19 @@
-# Whales that hunt at the same time tend to share a course, at one site
+# Whales that hunt at the same time tend to share a course, at one site and in one season at a second
 
 Sperm whales search for food hundreds of metres down, often a kilometre apart, each making its own clicks. **We found that they keep a common course while they do it.**
 We also tried to forecast a whale's next two minutes from the movement of the others. **That was not confirmed.** The error fell by 4.8%, with an interval from -0.3 to 8.2.
 
 Owner @abarsegov, with a Claude Code agent. [#1254](https://github.com/DenisSergeevitch/whales2human/pull/1254). The plan was fixed before the test recordings had tracks. We changed it once after scoring the first test site ([below](#weak-points)). Four of the seven test deployments met the entry rule. Nearly all data come from one of them.
 
+> **Corrected on 2026-12-23, verdict unchanged.** Our programs made whales slightly too near, as @GusevV1987 found. With the right range the common velocity is +0.201 (0.076 to 0.308) and not +0.173 (0.062 to 0.263), and the forecast is still not confirmed, +0.056 (-0.009 to 0.102). The numbers below are as first scored: [all numbers again](../experiments/adeon/range-fix.md).
+
 ## How a single lander can see it
 
 A seafloor lander with four hydrophones hears where each click comes from. The direction changes as the whale swims, which gives its sideways speed. Two whales
-on the same side of the lander, swimming the same way, drift the same way round. Two whales on opposite sides drift opposite ways round. A tilting or turning lander would
-move all whales the same way round, so it cannot copy this pattern.
+on the same side of the lander, swimming the same way, drift the same way round. Two whales on opposite sides drift opposite ways round. A turning lander would
+move all whales the same way round, so it cannot copy this pattern. A tilting one could, but it would have to tilt by about 2 degrees a minute ([corrected in #2725](accepted-again.md#two-sentences-we-correct)).
+
+> **Checked from the sound in [#2725](https://github.com/DenisSergeevitch/whales2human/pull/2725).** New tracks by separate code give +0.29 (0.17 to 0.43, or 0.10 to 0.49 when widened for a few heavy days) on a scale where 1 is always the same way, the published ones +0.33, and +0.21 on the same 26 days. It stays undecided whether this is more than whales of other days share at the same hour. [Accepted findings, checked again](accepted-again.md).
 
 ![Whales on one side of the lander drift the same way and on opposite sides opposite ways. The effect fades within hours.](../experiments/adeon/heading.png)
 
@@ -35,7 +39,9 @@ Intervals are 95% and resample station-days. A shared velocity of 0.173 means a 
 Tables: [every whale and 30 s](../experiments/adeon/heading-windows.csv), [every pair](../experiments/adeon/heading-pairs.csv), [every forecast](../experiments/adeon/heading-forecasts.csv), [recordings](../experiments/adeon/heading-recordings.csv), [station-days](../experiments/adeon/heading-days.csv), [checksums of the audio](../experiments/adeon/test-files.csv). [One command](../experiments/README.md#shared-course) scores them again without the audio.
 
 The signal lasts from one recording to the next for about four hours. At 4 to 12 hours it has turned slightly against the first course, -0.085 (-0.127 to -0.021), where we had predicted nothing. In different recordings it can be the same whale heard again, so this shows how long a course lasts, not how long two whales share it. Changes of course within a recording were
-not shared (+0.001, -0.007 to 0.013). Whales did not copy each other's turns within two minutes.
+not seen to be shared (+0.001, -0.007 to 0.013).
+
+**Corrected on 23 December 2026 ([#2229](https://github.com/DenisSergeevitch/whales2human/pull/2229)).** This page went on: "Whales did not copy each other's turns within two minutes." The test behind that sentence would hardly have seen it: with copied turns hidden in made-up whales, lasting minutes and as large as single whales suggest, it noticed 80% copying in 11% of 400 runs. A test that can see was then run on three seasons. Exploratory: it found no common turning, +0.026 (−0.093 to +0.182) of a whale's turning, where whales that copy half of it would give +0.290. What can be said now: **we see no sign that whales copy half or more of their neighbour's turning.** [Weaker copying is not excluded](../theories/current/unseen-turns.md). The shared course itself is not affected.
 
 ## A leak we found later
 
@@ -69,18 +75,22 @@ This is one encounter, and the rule that joins the pieces of a track was written
   It is a strong predictor, even for a whale with no neighbour in the recording (partial r = +0.39). The present neighbours still add to it: +0.14 (0.00 to 0.25) in 2019-2020, +0.13 (0.05 to 0.22) in 2018-2019, with nothing from the future.
   With the leak it was +0.18 and +0.15. **We did this after the main test, so it is exploratory.** We froze the same comparison for the four deployments that had no tracks yet. They gave no forecast at all. A third season [repeated it as a planned test](group-keeps-course.md#why-passing-was-not-enough), and it passed there: +0.11 (0.04 to 0.29). But we detect nothing beyond a course pooled from those earlier whales and the neighbours themselves.
 - **Something they all meet now**, such as prey, a slope or a sound. The data cannot separate this from attention to neighbours. It is the rival that remains. The whales also [hunt at similar depths](shared-depth.md), as one food layer would suggest.
+- **A tide.** The main tide of 12.42 hours [is ruled out](../theories/failed/tide-carries-whales.md) as the main cause: at most about a quarter of the shared velocity, or half of the common speed. Daily tides are not ruled out in 2017-2018, nor tides that lose their phase within days.
 
 So this is a fact about what whales share, and **not evidence that they listen**. It does set a trap for listener studies. A neighbour's sounds carry its position, its position carries the group's
 course, and the recipient swims that course too. Any test of a response in movement has to beat this first.
 
 ## Weak points
 
+**The interval of the planned season is too narrow.** Its 31 days weigh like 5.8 equal ones, and then drawn days hold the truth in 84 to 92% of made-up worlds and not in 95%. Widened to make up for it, +0.173 has (−0.01 to 0.32) in place of (0.06 to 0.26). The later season 2017-2018 stays clear of zero, (0.30 to 0.58) ([T-2716](../experiments/day-intervals/README.md), 24 December 2026).
+
 The gains in this list belong to the planned forecast, with the leak.
 
 - **Whales close together in direction.** Keep only pairs at least 15 degrees apart (without CHB) and the test value drops to +0.101 (-0.034 to 0.188), the gain of the planned forecast to 3.6% (-2.1 to 6.8). The Bahamas and opposite-side
   results do not depend on such pairs. Without the two heaviest days as well, nothing is left: +0.001 (-0.090 to 0.143), computed by @yesetsissenov. So **in this season the shared course of well separated whales rests on two days.**
   In a [third season](group-keeps-course.md#tried-to-break-it) such pairs give +0.391 (0.269 to 0.486), so this doubt is smaller now. We found no sign that they are echoes. Close pairs share click times no more often than distant ones.
-- **One site dominates.** BLE gives 24 of the 31 station-days and 98% of the pair-windows. This is one site in another season, not another population. SAV agrees on three days (+0.107). WIL has three pair-windows and shows nothing. Without the heaviest day the value is +0.167 (0.036 to 0.282).
+- **One site dominates this page.** BLE gives 24 of the 31 station-days and 98% of the pair-windows. This is one site in another season, not another population. SAV agrees on three days (+0.107). WIL has three pair-windows and shows nothing. Without the heaviest day the value is +0.167 (0.036 to 0.282).
+- **Other sites: one planned test failed, one held.** Four other recorders were asked with a [measure that needs directions only](../theories/failed/shared-course-elsewhere.md). It gives +0.36 and +0.33 at BLE. The first planned test gave +0.06 (-0.12 to 0.32), mostly from Virginia canyons. The second, on an earlier season, gave [+0.56 (0.22 to 0.88)](shared-course-hatteras.md), nearly all of it from Cape Hatteras.
 - **Three deployments did not enter.** VAC and HAT failed the calibration (83% and 72% of loud clicks on the ellipsoid, 90% needed). JAX had no whale with enough surface echoes to find the vertical. CHB entered by the letter of the rule with 13 pair-windows from one recording.
   Its vertical is not trustworthy, because two ways of finding it disagree by 90 degrees, and the rule did not check this. Without CHB the value is +0.165 (0.045 to 0.250) and the gain 7.0% (2.9 to 9.4).
 - **A change after the first look.** The old and new landers recorded side by side for some days. We noticed after scoring the first test site and removed those dates. Before that, this site alone gave +0.218 (0.137 to 0.311) and a gain of 6.6%.

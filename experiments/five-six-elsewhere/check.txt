@@ -1,0 +1,2 @@
+groups 30, link +0.530, p 0.0020
+dates inside groups, 5 or more of each: 52 dates, 18 groups, link +0.614, p 0.0022

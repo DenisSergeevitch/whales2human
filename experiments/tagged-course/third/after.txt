@@ -1,0 +1,19 @@
+others at the same time of day, give or take half an hour, [14, 14] whales: +0.569, chance +0.165, 95% below +0.407, p 0.0000
+sw15_061a +0.548, clock moved by 30 to 300 minutes: -0.131, as high in 0% of 279 moves
+sw15_090c +0.590, clock moved by 30 to 300 minutes: +0.291, as high in 1% of 542 moves
+companion first alone: +0.518
+companion second alone: +0.620
+minutes below 50 m: [0.54, 0.58]
+minutes below 200 m: [0.56, 0.6]
+minutes below 300 m: [0.57, 0.61]
+minutes below 400 m: [0.58, 0.61]
+first half of the minutes, pair by pair: [0.32 0.52 0.64 0.66]
+second half of the minutes, pair by pair: [0.54 0.8  0.55 0.52]
+sw15_061a: mean heading 143 degrees, keeps to it 0.18
+sw15_061b: mean heading -39 degrees, keeps to it 0.31
+sw15_061c: mean heading -10 degrees, keeps to it 0.42
+sw15_090c: mean heading -27 degrees, keeps to it 0.52
+sw15_090a: mean heading -44 degrees, keeps to it 0.81
+sw15_090b: mean heading -47 degrees, keeps to it 0.76
+next two minutes of the new whale, own last five known: companion adds +0.200 (192 cases), clock moved +0.082, 95% below +0.186, as high in 2.3%
+next two minutes of the new whale, own last five and older course known: companion adds +0.197 (192 cases), clock moved +0.058, 95% below +0.156, as high in 1.3%

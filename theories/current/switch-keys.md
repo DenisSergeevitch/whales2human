@@ -34,3 +34,5 @@ python3 -I experiments/switch-keys/check.py "$D/S19A/roles.csv"
 ```
 
 Codex designed the comparison, wrote both implementations and ran them. A second implementation cut a rational timestamp sequence at large gaps, then counted switches using separate time and identifier dictionaries. All 104 blocks, both totals and the date-balanced difference agreed. Add `--cases` after the CSV path in the first command for individual comparisons. Row numbers count the header as 1. These are reused annotations. The six exploratory questions in this series share some recordings and cannot establish independent replication.
+
+Follow-up audit: [T-1886 endpoint-order review](../../experiments/onset-completion-overlap.md) (post hoc, exploratory).
