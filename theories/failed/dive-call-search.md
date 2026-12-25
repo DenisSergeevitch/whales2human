@@ -66,7 +66,7 @@ At 7 false per 100 h, this setting less the search by click times is −8 points
 - **No proof of absence.** The full scan would have missed most known calls.
 - **A lead, not tested.** In the short 2005 clips the setting found 1 of 21 at 7 false per 100 h, though the clicks are loud. In the one we looked at, every click is doubled and more clicks follow at once.
 - **A trap.** 16 of 73 marked calls in the first half were the very calls that the patterns came from, once as tag tables and once as public sound clips. The same setting wins without them.
-- **Repeated sound.** 345 of the Gulf files (28.7 h) come from the part of S9 that holds [sound of S7 from 2018](../../SOURCES.md#srhgom-gulf-rockhopper-recordings). We noticed after the scan. Without them the Gulf gives 835 against 417.
+- **Repeated sound.** 345 of the Gulf files (28.7 h) come from the part of S9 that holds [sound of S7 from 2018](../../SOURCES.md#srhgom-gulf-rockhopper-recordings). Their names say 2020, and 67 of them were also scanned under their true name. We noticed after the scan. Without them the Gulf gives 835 against 417.
 - **Next.** Find calls of any kind with a call detector, then use the picture only to judge them. First check it on marked Dominica calls with the detector's own click times.
 
 No listener was tested.
