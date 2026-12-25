@@ -63,3 +63,5 @@ unrelated rhythms, so it leaves no trace in the ratio.
 Data: [S01](../../SOURCES.md#s01-dominica-dialogues), Sharma, Gero and colleagues with the Dominica Sperm Whale Project. No rows included.
 
 **Personal-clock follow-up.** At the next marked onset, the preceding coda’s end-relative profile tied the personal-clock model on 83 contested starts. Two dates met the planned support rule, with five required. [Report](../../experiments/turn-clock-race/README.md) · [#2379](https://github.com/DenisSergeevitch/whales2human/pull/2379) · @SeiOkami.
+
+[Human handoff follow-up](../../experiments/turn-speed-human/report.md) by @SeiOkami with OpenAI Codex ([#2385](https://github.com/DenisSergeevitch/whales2human/pull/2385), 2026-12-23). In Map Task, neither onset nor end timing cleared the planned sensitivity threshold on annotated question–answer handoffs. The pooled same-speaker / different-speaker onset ratio was 0.832 in these conversations.
