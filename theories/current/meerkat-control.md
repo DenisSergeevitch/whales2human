@@ -85,6 +85,8 @@ Chosen after the score unless marked, 15 m.
 
 **Follow-up, 24 December 2026, [#2629](https://github.com/DenisSergeevitch/whales2human/pull/2629).** [Voice or mover](../failed/voice-or-mover.md) takes one caller at a time on the same dates and compares each move call with the same walk of the same animal without the call. Companions came towards the caller 1.01 times as often as expected (0.92 to 1.11). With only the walk before the call matched it is 1.14 (0.98 to 1.29), which leaves a small link open. Nothing on this page changes.
 
+**The same question asked of bonobos, 24 December 2026, [#2745](https://github.com/DenisSergeevitch/whales2human/pull/2745).** [A bonobo's call and what follows](ape-call-forecast.md): whether one kind of call foretells a change in the others better than another kind stays undecided there too, with 104 and 165 calls. Nothing on this page changes.
+
 ## Limits
 
 - A walk is not a dive, and a coda may work more strongly or not at all.

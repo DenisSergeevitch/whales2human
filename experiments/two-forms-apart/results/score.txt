@@ -1,0 +1,27 @@
+1. K +0.74 (+0.42 to +0.90), p 0.0002: kept apart
+   unlike pairs inside a file 0.148, between files of a day 0.579
+2. neighbours alike, more than by a shuffle inside the file: +0.182, 9 files with both forms and 5 calls or more, p 0.0002
+   files with both forms: 11 of 36
+  day 101 Casper    close/slow by file: 1/3  2/4   without it K +0.80
+  day 102 Bestend   close/slow by file: 5/0  6/0  0/4   without it K +0.72
+  day 103 Zakpylos  close/slow by file: 3/0  5/0  0/7   without it K +0.72
+  day 104 Zakpylos  close/slow by file: 0/4  7/0  0/13   without it K +0.72
+  day 108 Keri      close/slow by file: 4/3  8/0  49/2   without it K +0.75
+  day 113 Zante     close/slow by file: 0/22  8/0   without it K +0.71
+  day 74 Zak       close/slow by file: 6/0  24/5   without it K +0.77
+  day 77 Bestend   close/slow by file: 3/0  0/7   without it K +0.71
+  day 82 Bestend   close/slow by file: 10/0  2/4   without it K +0.74
+  day 84 Chromo    close/slow by file: 14/5  5/0  6/0  16/6   without it K +0.78
+  day 91 Kythira   close/slow by file: 0/7  4/15  9/0   without it K +0.76
+  day 94 Pylos     close/slow by file: 9/0  1/3   without it K +0.73
+  day 96 Chromo    close/slow by file: 5/0  6/0  0/4   without it K +0.72
+  day 98 Keri      close/slow by file: 14/0  24/8   without it K +0.78
+  without family Bestend: K +0.67
+  without family Casper: K +0.80
+  without family Chromo: K +0.77
+  without family Keri: K +0.78
+  without family Kythira: K +0.76
+  without family Pylos: K +0.73
+  without family Zak: K +0.77
+  without family Zakpylos: K +0.69
+  without family Zante: K +0.71
