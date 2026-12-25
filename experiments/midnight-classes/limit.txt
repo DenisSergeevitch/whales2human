@@ -1,0 +1,2 @@
+AllSites_HourlyBinaryData.csv: visits 85, missing 0.0744, upper ends 0.2488 0.2496 0.2493 0.2499 0.2485 0.2496 0.2488 0.2486 0.2493 0.2488, answers {'no': 10}
+hours.csv: visits 85, missing 0.0757, upper ends 0.2497 0.2504 0.2501 0.2507 0.2493 0.2504 0.2494 0.2494 0.2501 0.2496, answers {'no': 5, 'undecided': 5}

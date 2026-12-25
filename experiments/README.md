@@ -57795,3 +57795,19 @@ python3 gate.py $C/minutes.csv 600 ND     # 45 min on 4 cores, expected: gate.tx
 ```
 
 `score-first.txt`, `gate-first.txt` and `after-first.txt` keep the first round. Its programs are in commit `81605a2b5`.
+
+## Size classes that jump at midnight
+
+[T-2784](midnight-classes/README.md) · [counts](midnight-classes/midnight.py), [output](midnight-classes/output.txt) · [which clock](midnight-classes/clock.py), [output](midnight-classes/clock.txt) · [T-2672 at its limit](midnight-classes/limit.py), [output](midnight-classes/limit.txt). Input: the hourly table of [S2672G](../SOURCES.md#s2672g-gulf-of-alaska-recorders) as `$T`, from Dryad with a browser or from [Zenodo record 11625145](https://zenodo.org/records/11625145) with a script. The first program needs Python 3.11 or newer and nothing else, and it stops if the SHA-256 differs. `$G` (four Gulf reports) and `$W` (filled by `read_plots.py`) are those of [Killer whale visits](#killer-whale-visits), with the same packages. `$V` is an empty folder. The first command below needs no download: the [rows with a class](midnight-classes/classes.csv) are in the repository ([program](midnight-classes/classes.py), [output](midnight-classes/classes.txt)).
+
+```sh
+M=experiments/midnight-classes
+python3 -I $M/classes.py count $M/classes.csv      # classes.txt, the main count from the published rows
+python3 -I $M/midnight.py $T                       # output.txt, 2 seconds
+python3 -I $M/midnight.py $T --blank $V/blank.csv  # the table without classes, for the programs of T-2672
+python3 -I $M/midnight.py $T --hours $V/hours.csv  # the table with nine hours renamed
+python3 -I $M/clock.py $T $G $V                    # clock.txt
+python3 -I $M/limit.py $W $T $V/hours.csv          # limit.txt, 20 seconds
+```
+
+Expect `CB midnight 102 of 432 (23.6%) inside a day 127 of 10478 (1.2%)`, `best shift 0 h` four times, and `{'no': 10}` against `{'no': 5, 'undecided': 5}`. No manual step after the download. `visits.py ... score` of T-2672 prints the same with `blank.csv` as with the table, and `+0.069 (-0.111 to +0.234)` with `hours.csv`.
