@@ -44,9 +44,9 @@ def get(name, a, b):
             mine.c.request("GET", f"/{S.BUCKET}/{urllib.parse.quote(name)}", headers={"Range": f"bytes={a}-{b - 1}"})
             r = mine.c.getresponse()
             d = r.read()
-            if r.status != 206:
+            if r.status not in (200, 206):
                 raise OSError(r.status)
-            return d
+            return d if r.status == 206 else d[a:b]      # a short file comes whole
         except Exception as e:                    # noqa: BLE001  the network
             err, mine.c = e, None
             time.sleep(.3 * k)

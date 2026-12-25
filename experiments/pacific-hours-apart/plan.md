@@ -62,3 +62,14 @@ Scored once by `score.py score`. The program was tried on made-up tables only, a
 **A second pass.** With half of the files read, 36,440 looks had given 128 paces and 24 near pairs, too few for a verdict. So the program goes back: up to 3 hours 10 minutes before and after every look *with a row*, it also looks at every full ten minutes that is not a half hour, or at the next sound within 4 minutes. A second-pass look closer than 4 minutes to one already kept is dropped. All other rules stay. Whether a place is read more closely depends on whether clicks are heard and never on their pace. Counting rows, not paces, also keeps the choice free of what the first pass measured.
 
 Several pieces can now come from one dive. The weights of rule 6 and the drawing of whole weeks in rule 7 are there for that: more pieces make a visit better measured, but they do not make it two visits.
+
+## Counts and power, 25 December 2026, still before any pace was compared or shown
+
+- **Everything is read:** 366,687 looks in 30,304 files of the eight places (the title says seven, the list above is right). The 262 first files of `hawaii_01` carry no usable clock and are left out. 9,955 looks had a row and 2,709 gave a pace. The likeness is counted on **1,923 pieces in 311 weeks**, with **1,651 near pairs in 178 weeks** and 6,022 day pairs ([output](supply.txt)). The heaviest week has 5% of the near pairs, Hawaii Island more than half. There will be a verdict.
+- **S has no data.** Only 68 pieces have a clear spacing. So nothing here can tell one whale heard twice from two whales.
+- **Power** ([output](power.txt)), 200 drawings for the real times. The likeness fades in four hours. A drawn likeness of +0.16, near the lower end of the Gulf's +0.18 (0.15 to 0.22), is held in all of them, +0.10 in 82%, +0.07 in 55% and +0.04 in 19%. With nothing shared both hold in 1%. If only whole weeks have a pace, A holds in 45% but both in 8%, which is what B is for.
+- **The measure reads 0.02 low** when nothing is shared, because the mean of the deployment holds the pieces themselves. That makes a yes harder and an exclusion of +0.15 a little easier.
+- **So:** a likeness as strong as in the Gulf cannot well be missed. "Not confirmed" would leave one below about +0.10 open.
+- Repaired while reading: three short files that the archive sends whole were first taken for errors, and were read again. The second pass did not go round their looks.
+
+Table [pieces.csv](pieces.csv), SHA-256 `7b15078bab13b3248d45598cacfb60fc23d1b5ca46c9c6c7f38d7ee33c31fa96`.
