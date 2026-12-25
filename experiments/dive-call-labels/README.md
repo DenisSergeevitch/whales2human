@@ -1,8 +1,8 @@
-# NEW · Diving calls of sperm whales off Dominica, one table
+# T-3036 · Diving calls of sperm whales off Dominica, one table
 
 **696 calls are labelled as made on the way down, and each label says how it is known.** For 462 a tag on the caller measured it. The same table holds 741 calls known not to be made going down, so the two can be compared, and 1,478 calls whose direction is unknown.
 
-2026-12-25 · data table, no new finding · @crimeacs · PR to come · [calls.csv](calls.csv) · [Check](check.py)
+2026-12-25 · data table, no new finding · @crimeacs · [#3036](https://github.com/DenisSergeevitch/whales2human/pull/3036) · [calls.csv](calls.csv) · [Check](check.py)
 
 | `how` | Diving | Not diving | What it rests on |
 | --- | ---: | ---: | --- |
