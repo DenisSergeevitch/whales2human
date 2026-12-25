@@ -1,0 +1,43 @@
+1. head lifted BY THEN and answered BY THEN, together
+   answer +1.35 (error 0.54), head +1.00 (error 0.48)
+   answer alone +1.55 (error 0.53)
+   head lifted at some time: answered 42, came 14 | silent 13, came 3
+   head not lifted: answered 34, came 5 | silent 50, came 1
+2. seconds from answer to approach, groups that did both: [-9.0, 0.5, 1.1, 1.5, 1.9, 2.2, 2.8, 3.2, 3.3, 3.6, 4.1, 5.6, 6.1, 10.5, 11.6, 13.7, 14.9, 17.0, 32.3]
+   answered 1 to 5 s ago +1.78 (error 0.59), 5 s or longer ago +1.21 (error 0.66)
+   1-5 s after the answer: 9 approaches in 275 group-seconds, 3.28 per 100
+   5-10 s after the answer: 2 approaches in 317 group-seconds, 0.63 per 100
+   10-20 s after the answer: 5 approaches in 598 group-seconds, 0.84 per 100
+   20-60 s after the answer: 1 approaches in 2049 group-seconds, 0.05 per 100
+   not (yet) answered, second 0-5 of the trial: 2 approaches in 602 group-seconds, 0.33 per 100
+   not (yet) answered, second 5-10 of the trial: 3 approaches in 383 group-seconds, 0.78 per 100
+   not (yet) answered, second 10-20 of the trial: 1 approaches in 610 group-seconds, 0.16 per 100
+   not (yet) answered, second 20-60 of the trial: 0 approaches in 2360 group-seconds, 0.00 per 100
+3. the forecast: groups that had not come at t seconds
+   3 s: answered by then 36, came later 9 | silent so far 101, came later 12 | error taken off -0.3%, with nothing else in the forecast +2.2%
+   5 s: answered by then 48, came later 7 | silent so far 83, came later 8 | error taken off -2.0%, with nothing else in the forecast -0.6%
+   8 s: answered by then 58, came later 9 | silent so far 69, came later 2 | error taken off +3.5%, with nothing else in the forecast +3.6%
+   as scored for the geese (answered at any time): +2.1%, nothing else in the forecast +5.2%
+   made-up groups with a true link of 1.6: forecast better in 65%, at or below ours in 7%
+   made-up groups with a true link of 3.0: forecast better in 82%, at or below ours in 4%
+4. other ways to hold things equal
+   up to 60 m: answered 32, came 12 | silent 30, came 4
+   up to 60 m                                        had answered 11 of 16, waiting groups 5.6 | link +1.3 (+0.3 to +8.0), times 3.7 | p 0.0391
+   beyond 60 m: answered 44, came 7 | silent 33, came 0
+   beyond 60 m                                       had answered 6 of 7, waiting groups 2.9 | link +3.9 (-4.0 to +8.0), times 49.4 | p 0.0625
+   distance and size in four steps each              had answered 17 of 23, waiting groups 8.9 | link +1.5 (+0.9 to +8.0), times 4.5 | p 0.0010
+   same group reacted to the control, held equal     had answered 17 of 23, waiting groups 8.9 | link +1.5 (+0.9 to +8.0), times 4.5 | p 0.0010
+   only groups that ignored the control              had answered 13 of 17, waiting groups 6.3 | link +1.7 (+0.8 to +8.0), times 5.5 | p 0.0039
+   answers shuffled within the same activity and kind of call: p 0.0040, one-sided
+   answers shuffled within the same date and activity: p 0.0245, one-sided
+   answers shuffled within the same played track: p 0.0215, one-sided
+5. how much hidden alertness, and no link, would give what we saw (17 or more of 23, 1,000 tries)
+   alertness 0: excess as large as ours (+6.7 groups) in 0%, median +0.1
+   alertness 0.5: excess as large as ours (+6.7 groups) in 0%, median +1.3
+   alertness 1: excess as large as ours (+6.7 groups) in 13%, median +4.2
+   alertness 1.5: excess as large as ours (+6.7 groups) in 61%, median +7.2
+   alertness 2: excess as large as ours (+6.7 groups) in 92%, median +9.3
+6. dates needed: dates drawn with putting back, one-vote rule
+   6 dates: yes in 40%
+   8 dates: yes in 80%
+   12 dates: yes in 95%
