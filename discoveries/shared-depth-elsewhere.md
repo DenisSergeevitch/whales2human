@@ -48,6 +48,7 @@ Whales of one size could keep company and hunt at one depth for that reason. Siz
 - **How far it reaches is open.** At Blake Escarpment, 2018 to 2020, whales nearer than 2 km share the depth and whales more than 3 km apart hardly do. The planned test on the other seasons [did not confirm that](../theories/failed/depth-by-distance.md): on two days of September 2018 whales more than 3 km apart were as alike as near ones.
 - **Not a forecast for the next whale.** The depth of those who hunt already [did not surely foretell](../theories/failed/newcomer-depth.md) where a whale on its way down stops, +0.17 (-0.11 to 0.51) in a planned test.
 - **Not yet a forecast in time here.** The others before minute 4 say little that is certain about a whale after it: 11% of the squared error (-9 to 29%), 132 whales. For whales with a past of their own there are 24, too few. At Blake Escarpment another whale adds about [1 to 2%](https://github.com/DenisSergeevitch/whales2human/pull/2331) to a whale's own past.
+  The [four-minute replay](../theories/current/early-bearing.md#which-bearing-was-known) found that this comparison selects neighbours using the whale's later bearing. Its early bearing is missing for 108 of the 132. Using the early bearing for the other 24 leaves 20, with almost the same saving on those 20 under either rule.
 
 ## Weak points
 

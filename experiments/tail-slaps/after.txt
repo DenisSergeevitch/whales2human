@@ -1,0 +1,19 @@
+ 5 min: against quiet acts 0.31 (95% range 0.06 to 0.71); against random minutes of the day 3 left, 8.0 expected, ratio 0.38, p 0.127
+10 min: against quiet acts 0.52 (95% range 0.25 to 0.92); against random minutes of the day 11 left, 14.7 expected, ratio 0.75, p 0.512
+15 min: against quiet acts 0.75 (95% range 0.37 to 1.30); against random minutes of the day 22 left, 21.2 expected, ratio 1.04, p 0.922
+30 min: against quiet acts 0.98 (95% range 0.58 to 1.51); against random minutes of the day 48 left, 39.7 expected, ratio 1.21, p 0.227
+
+minutes after the bout began    others that left after slaps, and expected from quiet acts
+   0 to  5:   4,  10.7, p 0.051
+   5 to 10:   8,   9.2, p 0.948
+  10 to 15:  11,   8.7, p 0.593
+  15 to 20:   9,   6.9, p 0.535
+  20 to 25:  12,  10.7, p 0.805
+  25 to 30:   6,   5.8, p 1.000
+
+length of a bout of slaps: middle 19 s, over 5 min in 9 of 53
+some photograph 5 to 15 min later: slaps 0.64, quiet 0.52; photographs in the first 5 min, middle: 4, 4
+is SF a dive? 161 side-fluke bouts of one numbered whale: 48 followed by another photograph of it within 5 min, 14 of these a dive
+
+15 min, quiet acts alone would give 30.7, ratio 0.75. The 28.6 of the score has slaps and quiet acts dealt out together
+15 min, random minutes of the same day: 50 bouts on 37 days, 22 left, 21.3 expected, ratio 1.03 (95% range 0.46 to 1.98, whole days drawn again)
