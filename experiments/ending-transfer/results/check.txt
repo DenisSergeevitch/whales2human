@@ -1,0 +1,18 @@
+calls: 3043 {'S02 Pacific': 23917, 'S782M Mediterranean': 4878, 'S03 Galápagos 2023': 671} S28V 14100
+agree  first plan, S02 Pacific, no opening: 0.362224 against 0.323647 s, gain -11.92%, better on 32 of 221 dates
+agree  first plan, S02 Pacific, tempo: 0.362224 against 0.362193 s, gain -0.01%, better on 89 of 221 dates
+agree  first plan, S782M Mediterranean, no opening: 0.171130 against 0.111822 s, gain -53.04%, better on 5 of 76 dates
+agree  first plan, S782M Mediterranean, tempo: 0.171130 against 0.174946 s, gain +2.18%, better on 43 of 76 dates
+agree  first plan, S03 Galápagos 2023, no opening: 0.297410 against 0.261137 s, gain -13.89%, better on 4 of 22 dates
+agree  first plan, S03 Galápagos 2023, tempo: 0.297410 against 0.295519 s, gain -0.64%, better on 11 of 22 dates
+agree  second plan A, no opening: 0.143577 against 0.146306 s, gain +1.87%, better on 77 of 138 dates
+agree  second plan A, tempo: 0.143577 against 0.147496 s, gain +2.66%, better on 76 of 138 dates
+agree  second plan B, S02 Pacific, local no opening: 0.242646 against 0.267218 s, gain +9.20%, better on 144 of 221 dates
+agree  second plan B, S02 Pacific, local tempo: 0.242646 against 0.264556 s, gain +8.28%, better on 141 of 221 dates
+agree  second plan B, S782M Mediterranean, local no opening: 0.079096 against 0.107900 s, gain +26.70%, better on 72 of 76 dates
+agree  second plan B, S782M Mediterranean, local tempo: 0.079096 against 0.095941 s, gain +17.56%, better on 67 of 76 dates
+agree  second plan B, S03 Galápagos 2023, local no opening: 0.198815 against 0.231169 s, gain +14.00%, better on 15 of 22 dates
+agree  second plan B, S03 Galápagos 2023, local tempo: 0.198815 against 0.231902 s, gain +14.27%, better on 17 of 22 dates
+agree  second plan B, S28V Caribbean, local no opening: 0.097930 against 0.143877 s, gain +31.93%, better on 108 of 138 dates
+agree  second plan B, S28V Caribbean, local tempo: 0.097930 against 0.114361 s, gain +14.37%, better on 100 of 138 dates
+ALL AGREE

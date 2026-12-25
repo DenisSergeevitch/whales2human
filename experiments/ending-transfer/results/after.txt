@@ -1,0 +1,25 @@
+S28V: 18063 rows, 18023 eligible, 14 training dates left out, 14100 calls kept
+
+== S28V Caribbean: 14100 calls, 19 years, 15 places
+Learned from other years, against local none: 0.102236 against 0.148996 s, gain +31.38% (+25.75 to +36.93), better on 104 of 138 dates
+Learned from other years, against local tempo: 0.102236 against 0.119493 s, gain +14.44% (+10.25 to +18.67), better on 100 of 138 dates
+Learned from other places, against local none: 0.134357 against 0.190030 s, gain +29.30% (+24.18 to +34.38), better on 110 of 138 dates
+Learned from other places, against local tempo: 0.134357 against 0.153556 s, gain +12.50% (+9.08 to +15.74), better on 96 of 138 dates
+Openings moved inside the table, against local none: 0.148511 against 0.143877 s, gain -3.22% (-3.83 to -2.68), better on 11 of 138 dates
+Openings moved inside the table, against local tempo: 0.148511 against 0.114361 s, gain -29.86% (-38.26 to -22.98), better on 30 of 138 dates
+
+== S02 Pacific: 23917 calls, 27 years, 23 places
+Learned from other years, against local none: 0.251815 against 0.270718 s, gain +6.98% (+3.65 to +10.20), better on 128 of 221 dates
+Learned from other years, against local tempo: 0.251815 against 0.274188 s, gain +8.16% (+5.51 to +10.82), better on 144 of 221 dates
+Learned from other places, against local none: 0.294597 against 0.284578 s, gain -3.52% (-6.32 to -0.78), better on 80 of 221 dates
+Learned from other places, against local tempo: 0.294597 against 0.307313 s, gain +4.14% (+1.80 to +6.44), better on 136 of 221 dates
+Openings moved inside the table, against local none: 0.275385 against 0.267218 s, gain -3.06% (-3.49 to -2.64), better on 24 of 221 dates
+Openings moved inside the table, against local tempo: 0.275385 against 0.264556 s, gain -4.09% (-6.11 to -2.09), better on 89 of 221 dates
+
+== S782M Mediterranean: 4878 calls, 16 years, 2 places
+Learned from other years, against local none: 0.079995 against 0.108562 s, gain +26.31% (+21.82 to +31.28), better on 71 of 76 dates
+Learned from other years, against local tempo: 0.079995 against 0.097073 s, gain +17.59% (+13.07 to +22.54), better on 68 of 76 dates
+Learned from other places, against local none: 0.117970 against 0.117805 s, gain -0.14% (-5.49 to +5.20), better on 41 of 76 dates
+Learned from other places, against local tempo: 0.117970 against 0.126638 s, gain +6.84% (+3.97 to +10.10), better on 56 of 76 dates
+Openings moved inside the table, against local none: 0.110971 against 0.107900 s, gain -2.85% (-3.50 to -2.22), better on 11 of 76 dates
+Openings moved inside the table, against local tempo: 0.110971 against 0.095941 s, gain -15.67% (-21.43 to -10.32), better on 10 of 76 dates
