@@ -109,8 +109,9 @@ def verdict(trips, notes, idx, draws, seed=1):
     if r["all"][1] > 0:
         v = "YES" if r["clear"][3] > 0 and r["mirror"][1] <= 0 else "FEWER, CAUSE OPEN"
     else:
-        v = "NO" if r["all"][2] < LARGE else "UNDECIDED"
-    there = "FEWER" if r["same"][1] > 0 else "NOT FEWER" if r["same"][2] < LARGE else "UNDECIDED"
+        v = "MORE" if r["all"][2] < 0 else "NO" if r["all"][2] < LARGE else "UNDECIDED"
+    # MORE: the whole range is below 0. Named after the review; until then it was printed as NO and NOT FEWER
+    there = "FEWER" if r["same"][1] > 0 else "MORE" if r["same"][2] < 0 else "NOT FEWER" if r["same"][2] < LARGE else "UNDECIDED"
     return v, there, r, out
 
 
