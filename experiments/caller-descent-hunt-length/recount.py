@@ -118,3 +118,27 @@ mC = np.mean((lat.y - X(lat, "own") @ bC) ** 2)
 print(f"dev own coefficient {bC[-1]:+.4f}; later MSE R {mR:.4f} C {mC:.4f} dMSE {mR - mC:+.5f}")
 bH = ols(dev, "heard")
 print(f"later dMSE R+heard vs R {mR - np.mean((lat.y - X(lat, 'heard') @ bH) ** 2):+.5f}")
+
+# POST HOC, added after the independent review: checksums, and the verdict recomputed here (own bootstrap and
+# leave-one-date-out), with numpy's default_rng but a different resampling loop from score.py.
+import hashlib
+for rel, h in (("S01/retag.csv", "17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856"),
+               ("S429C/clall.txt", "266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2")):
+    got = hashlib.sha256(open(os.path.join(D, rel), "rb").read()).hexdigest()
+    print(rel, "checksum ok" if got == h else "CHECKSUM DIFFERS")
+dates = sorted(dev.day.unique())
+rng, bs = np.random.default_rng(11), []
+while len(bs) < 2000:
+    pick = rng.integers(0, len(dates), len(dates))
+    s = pd.concat([dev[dev.day == dates[i]] for i in pick])
+    if 0 < s.own.sum() < len(s):
+        A = np.column_stack([np.ones(len(s)), s.zF, s.vF, s.E, s.P.fillna(s.P.mean()), s.P.isna().astype(float), s.G, s.own])
+        bs.append(np.linalg.lstsq(A, s.y.to_numpy(), rcond=None)[0][-1])
+lo, hi = np.percentile(bs, [2.5, 97.5])
+print(f"dev own coefficient 95% date bootstrap {lo:+.4f} to {hi:+.4f}")
+lodo = []
+for d in sorted(lat.day.unique()):
+    s = lat[lat.day != d]
+    lodo.append(np.mean((s.y - X(s, None) @ bR) ** 2) - np.mean((s.y - X(s, "own") @ bC) ** 2))
+print("later leave-one-date-out dMSE:", " ".join(f"{v:+.5f}" for v in lodo))
+print("verdict:", "NOTHING TO HOLD" if lo <= 0 <= hi else "development interval excludes zero; see score.py for the later criteria")
