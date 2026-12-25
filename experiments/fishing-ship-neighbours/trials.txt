@@ -1,0 +1,57 @@
+made-up notes, 200 runs each
+no link 0 
+   next 72 h: FEWER, CAUSE OPEN 2%, NO 98%, YES 0%
+   arrival line: FEWER 2%, NOT FEWER 90%, UNDECIDED 8%
+   mean missing: all 0.00 clear 0.01 with 0.01 same 0.01 near 0.03 bird -0.01 mirror 0.02, half-width of the 95% range 0.17
+no link 0 {'spread': 2, 'hours': 24, 'reach': 20}
+   next 72 h: FEWER, CAUSE OPEN 1%, NO 96%, YES 4%
+   arrival line: FEWER 2%, NOT FEWER 84%, UNDECIDED 14%
+   mean missing: all 0.00 clear -0.00 with 0.01 same 0.01 near 0.02 bird -0.01 mirror 0.02, half-width of the 95% range 0.17
+no link 0 {'spread': 0.5, 'hours': 48, 'reach': 60}
+   next 72 h: FEWER, CAUSE OPEN 2%, NO 96%, YES 2%
+   arrival line: FEWER 3%, NOT FEWER 82%, UNDECIDED 14%
+   mean missing: all 0.01 clear 0.02 with 0.02 same 0.01 near 0.03 bird -0.00 mirror 0.03, half-width of the 95% range 0.16
+one species written 0.5 
+   next 72 h: FEWER, CAUSE OPEN 15%, NO 79%, UNDECIDED 6%, YES 0%
+   arrival line: FEWER 98%, NOT FEWER 0%, UNDECIDED 1%
+   mean missing: all 0.10 clear -0.08 with 0.46 same 0.50 near 0.17 bird 0.10 mirror 0.02, half-width of the 95% range 0.18
+one species written 1 
+   next 72 h: FEWER, CAUSE OPEN 56%, NO 30%, UNDECIDED 14%
+   arrival line: FEWER 100%
+   mean missing: all 0.20 clear -0.19 with 1.00 same 1.00 near 0.33 bird 0.21 mirror 0.02, half-width of the 95% range 0.19
+gaps in the notes 0.3 
+   next 72 h: NO 100%, UNDECIDED 0%
+   arrival line: NOT FEWER 95%, UNDECIDED 5%
+   mean missing: all -0.08 clear -0.04 with -0.15 same -0.11 near -0.06 bird -0.10 mirror -0.00, half-width of the 95% range 0.23
+less written without birds 0.4 
+   next 72 h: FEWER, CAUSE OPEN 0%, NO 97%, UNDECIDED 1%, YES 2%
+   arrival line: NOT FEWER 96%, UNDECIDED 4%
+   mean missing: all -0.03 clear 0.05 with -0.15 same -0.19 near -0.03 bird -0.04 mirror 0.04, half-width of the 95% range 0.21
+leave 72 h 0.5 
+   next 72 h: FEWER, CAUSE OPEN 14%, UNDECIDED 2%, YES 84%
+   arrival line: FEWER 99%, UNDECIDED 1%
+   mean missing: all 0.42 clear 0.40 with 0.48 same 0.50 near 0.45 bird 0.41 mirror 0.10, half-width of the 95% range 0.19
+leave 72 h 0.33 
+   next 72 h: FEWER, CAUSE OPEN 17%, NO 10%, UNDECIDED 14%, YES 60%
+   arrival line: FEWER 82%, NOT FEWER 5%, UNDECIDED 12%
+   mean missing: all 0.26 clear 0.25 with 0.31 same 0.32 near 0.31 bird 0.25 mirror 0.07, half-width of the 95% range 0.18
+leave 72 h 0.25 
+   next 72 h: FEWER, CAUSE OPEN 13%, NO 34%, UNDECIDED 12%, YES 41%
+   arrival line: FEWER 62%, NOT FEWER 18%, UNDECIDED 20%
+   mean missing: all 0.20 clear 0.19 with 0.24 same 0.25 near 0.24 bird 0.18 mirror 0.06, half-width of the 95% range 0.18
+leave until they go 0.5 
+   next 72 h: FEWER, CAUSE OPEN 25%, NO 56%, UNDECIDED 14%, YES 4%
+   arrival line: FEWER 100%, UNDECIDED 0%
+   mean missing: all 0.14 clear 0.04 with 0.46 same 0.50 near 0.22 bird 0.13 mirror 0.04, half-width of the 95% range 0.19
+leave until they go 1 
+   next 72 h: FEWER, CAUSE OPEN 74%, NO 2%, UNDECIDED 12%, YES 12%
+   arrival line: FEWER 100%
+   mean missing: all 0.31 clear 0.08 with 1.00 same 1.00 near 0.45 bird 0.29 mirror 0.06, half-width of the 95% range 0.19
+leave 24 h 0.5 
+   next 72 h: FEWER, CAUSE OPEN 14%, NO 73%, UNDECIDED 8%, YES 5%
+   arrival line: FEWER 99%, UNDECIDED 1%
+   mean missing: all 0.09 clear 0.04 with 0.25 same 0.49 near 0.21 bird 0.08 mirror 0.10, half-width of the 95% range 0.19
+leave 24 h 1 
+   next 72 h: FEWER, CAUSE OPEN 44%, NO 30%, UNDECIDED 13%, YES 12%
+   arrival line: FEWER 100%
+   mean missing: all 0.21 clear 0.10 with 0.54 same 0.99 near 0.42 bird 0.18 mirror 0.17, half-width of the 95% range 0.19
