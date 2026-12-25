@@ -58,7 +58,9 @@ def cuts(file, start, table, models):
     loc, validation = timing["load_times"](file)
     test = (start == 2456) | (loc >= 32 * RATE)
     eligible = validation[(start == 2456) | (validation >= 32 * RATE)]
-    more = np.sort(eligible[(abs(eligible[:, None] - loc).min(1) > 2048)])
+    distance = abs(eligible[:, None] - loc).min(1)
+    more = np.sort(eligible[distance > 2048])
+    near = np.sort(eligible[distance <= 128])
     print(
         file,
         "extra candidates, retained, close",
@@ -66,7 +68,7 @@ def cuts(file, start, table, models):
         len(more),
         sum(np.diff(more) <= 2048),
     )
-    k = np.r_[loc, more]
+    k = np.r_[loc, more, near]
     ids = np.array(
         [i for i, r in enumerate(table) if int(r["session_id"]) == int(file)]
     )
@@ -117,7 +119,7 @@ def cuts(file, start, table, models):
     measures = [lag(a, c), lag(a, -c)]
     for ctr in (loc, mid[: len(loc)] - 8192, mid[: len(loc)] + 8192):
         measures.append(
-            np.r_[lag(take(2, ctr), -take(3, ctr)), np.full(len(more), np.nan)]
+            np.r_[lag(take(2, ctr), -take(3, ctr)), np.full(len(k) - len(loc), np.nan)]
         )
     x, disk = features(rebuilt)
     return dict(
@@ -126,8 +128,11 @@ def cuts(file, start, table, models):
         y=np.column_stack(measures),
         disk=disk,
         hit=hit,
-        train=np.r_[~test, np.zeros(len(more), bool)],
+        train=np.r_[~test, np.zeros(len(k) - len(loc), bool)],
         main=main,
+        close=len(near),
+        gap=len(eligible) - len(near) - len(more),
+        quality=disk & (abs(rebuilt @ np.array([1, -1, 1])) * 154100 / RATE <= 10),
         ids=ids,
     )
 
@@ -241,10 +246,11 @@ def run():
             audit["num"]([median]),
             *[score(d["y"][d["main"], j] - median) for d in data],
         )
+    median = np.median(y[:, 1])
     for f, d in zip(FILES, data):
         base = d["main"]
         length = len(d["ids"])
-        extra = np.arange(length, len(d["k"]))
+        extra = np.arange(length, len(d["k"]) - d["close"])
         miss = np.flatnonzero(~d["train"][:length] & ~d["hit"][:length])
         print(f, "hits, outside", len(base), sum(~d["disk"][base]))
         pred = compare(d, [base], chosen, median, "joint")
@@ -261,6 +267,27 @@ def run():
         if groups:
             compare(d, groups, chosen, median, "named")
             persistence(d, groups, pred)
+
+    for f, d in zip(FILES, data):
+        end = len(d["k"]) - d["close"]
+        print(f, "near, gap", d["close"], d["gap"])
+        for label, indices in [
+            ("original", d["main"]),
+            ("near", np.arange(end, len(d["k"]))),
+            ("far", np.arange(len(d["ids"]), end)),
+        ]:
+            rows = indices[d["hit"][indices]]
+            rows = rows[np.argsort(d["k"][rows])]
+            print(
+                label,
+                "joint disk both",
+                len(rows),
+                d["disk"][rows].sum(),
+                d["quality"][rows].sum(),
+            )
+            if label == "near":
+                compare(d, [rows], chosen, median, "near joint")
+            compare(d, [rows[d["quality"][rows]]], chosen, median, label + " screened")
 
 
 if __name__ == "__main__":
