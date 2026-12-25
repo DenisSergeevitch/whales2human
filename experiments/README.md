@@ -120,6 +120,26 @@ grep -E '^(pooled |verdict)' "$D/spacing.txt"
 Expect five tests and first pooled row beginning `pooled 57 35 22 22 22 13`,
 then seven reruns and `verdict retire`.
 
+## Paired increment
+
+[T-2989 result](../theories/current/paired-increment.md) · [Frozen plan](paired-increment-plan.md) · [Irish and Scottish search](paired-increment-archive.md)
+
+Use the [paired swing download](#paired-swing) with the S19A CSV and
+S06 v2 `sw15_<tag>prh10.mat` for 078a, 078c, 090a, 090b, 091a and 091b
+flat in external directory D. Hashes checked. Python 3.13.18, NumPy
+2.5.5 and SciPy 1.18.1. No manual matching.
+
+```sh
+python3 -I experiments/test_paired_increment.py
+python3 -I experiments/paired_increment.py "$D" > "$D/increment.txt"
+awk '/^overall /{print $3,$NF} /^deletion range|^verdict/{print}' "$D/increment.txt"
+```
+
+Expect five tests, 288 main comparisons with gain .018596,
+deletion range −.008908 to .036294, ten reruns and
+`verdict inconclusive`. The two numbers per run are comparison
+count and accuracy gain, expressed as a fraction.
+
 ## Ascent vs. descent transit click-pause asymmetry across seven regions (`S429C`)
 
 [T-2960 result](../theories/current/s429c-ascent-descent-pause-asymmetry.md) · [Frozen plan](s429c-ascent-descent-pause-asymmetry/plan.md)
@@ -4072,6 +4092,8 @@ The [three-role order replay](three-order/README.md) measures sensitivity to mis
 [T-2148 · Identifying only one of two simultaneous callers](id-partialpair.md)
 
 [T-2540 · Ranking a known call above an outsider depends on shared recordings](id-audioabsent.md)
+
+[T-2540 · How many timing changes can produce a false name?](id-fineminimal.md)
 
 [T-1519 · Grouping four marks and naming both tracks](id-joint.md)
 
@@ -33535,6 +33557,19 @@ The first two commands are the planned tests of the course. Expect **+0.37 (0.24
 
 **From the audio**: as for [click pace in the Gulf](#click-pace-in-the-gulf-of-maine), with `aeon4/aeon_aeon4_amar679`, `aeon3/aeon_aeon3_amar509` and `aeon3-geb/aeon_aeon3-geb_amar501`, the last with `flat.py track`. **The currents**, some 2 GB read and not kept, with h5py: `python3 water.py read series.npz`, `python3 water.py fit series.npz tides.json`, `python3 depths.py series.npz`, `python3 second_model.py read necofs.npz` and `python3 second_model.py fit necofs.npz tides.json`. No step needs a manual decision.
 
+## Course, depth and slow clicks, measured again from the sound
+
+[Course inside the Gulf of Maine](aeon/from-sound/README.md) · [Shared depth at two more places](depth-elsewhere/from-sound/README.md) · [Slow clicks and company](slow-audience/from-sound/README.md). Rebuilds of T-2233, T-2559 and T-2122 with other programs. From the repository root, **without the audio**, under a minute each with Python 3, numpy, pandas and scipy:
+
+```sh
+python3 experiments/aeon/from-sound/check.py
+python3 experiments/depth-elsewhere/from-sound/check.py
+python3 experiments/depth-elsewhere/from-sound/two-verticals/check.py
+python3 experiments/slow-audience/from-sound/check.py
+```
+
+Each prints the numbers posted on the pull requests beside those from the committed tables. Expect **ALL AGREE** with 77 of 77, 29 of 29, 48 of 48 and 30 of 30 lines. The third holds the shared depth as corrected, the second as first posted. The READMEs say how to read the sound again.
+
 ## Risk from the previous coda
 
 [T-1383](../theories/failed/shape-risk.md) · [Plan](shape-risk/plan.md) · [Methods](shape-risk/method.md) · [Checks](shape-risk/README.md). With the [S01 table](#start-with-one-file) outside Git, run `python3 -IB experiments/shape-risk/run.py "$D/S01/sperm-whale-dialogues.csv"` from the repository root. Python 3.11+, standard library. Expect 19 misses in 133 returns, .018909 saved with the previous shape and .019921 with A. Only three probabilities change.
@@ -57366,6 +57401,43 @@ python3 -I experiments/chance-summary/count.py
 Expect 269 pages listed, 261 by the opening and 8 by a link, at `a483215b1`. That is the first commit with the script, and it has the pages of `b580d8eb2`. Pages merged or edited later change the list. At `3a12df23e`, after the merge of `main` at `8e2e750d5`, it has 273, 263 by the opening and 10 by a link: five pages were added, and `theories/failed/memory-or-dive.md` left it when a correction rewrote its opening. Then 52 yes, 162 partly, 55 no, 60 pages of the table linked on the guide and five linked pages outside it, one of them the page of the lookup tool.
 
 In the table `scope` and `kinds` are the judgement of five agents, one per page. The lookup is `python3 -I tools/check_guide_numbers.py theories/current/chance-summary.md --all --chance`, with [the tool](../tools/guide-numbers.md) of [#2796](https://github.com/DenisSergeevitch/whales2human/pull/2796). The two attack reports are kept as written; their line numbers are those of the first draft.
+
+## Pace on the way up and down
+
+[T-2991 result](../theories/failed/adeon-updown-pace.md) · [plan](adeon-updown-pace/plan.md) · [blind design run](adeon-updown-pace/design.txt) · [output](adeon-updown-pace/output.txt)
+· [every number](adeon-updown-pace/results.json) · [every station-day](adeon-updown-pace/days.csv) · [recount output](adeon-updown-pace/recount-output.txt)
+· after the score: [output](adeon-updown-pace/after.txt) · [every number](adeon-updown-pace/after.json) · [recount output](adeon-updown-pace/recount-after.txt).
+At the same depth and on the same day, does a sperm whale on its way up click at another pace than one on its way down?
+Standard library only, Python 3.11 or later, tested with 3.14. No download and no manual decisions.
+Both programs read ten tables of [`experiments/adeon`](adeon/), seven of them in [`adeon/corrected`](adeon/corrected/), check their SHA-256 and stop on any other version.
+
+```sh
+python3 -I experiments/adeon-updown-pace/updown_pace.py design
+python3 -I experiments/adeon-updown-pace/updown_pace.py score
+python3 -I experiments/adeon-updown-pace/recount.py
+```
+
+`design` takes about a minute. It fits a model without direction, shuffles what is left of each pace among the tracks of its day and shows counts and precision. It never sets a real pace against direction.
+Expect 1,622 tracks on 128 station-days (625 down, 169 up, 828 level), a half-width with a median of 0.0246 and a largest value of 0.0405, and a last line that ends with `PASS`.
+`score` takes 11 seconds and rewrites `results.json` and `days.csv`. Expect +0.0022 (−0.0315 to +0.0438) in ln pace against a limit of 0.10, decoys at +0.0012 with sd 0.0149 and p 0.8816,
+each station-day left out −0.0120 to +0.0079, +0.0032 without the two heaviest days, seasons +0.0388, −0.0455 and +0.0666, above 600 m −0.0052 (−0.0509 to +0.0508), a forecast gain of −0.33% and `verdict: REFUTED`.
+`recount.py` is a second program written from the plan, with no code from the first. It splits the tables by hand, keeps every track and cross product as an exact fraction, takes logarithms to 40 digits and rebuilds every value of `results.json` and every row of `days.csv`.
+It takes seven minutes and ends with `PASS`.
+
+**After the score, no vote.** Two corrections of these recordings were open pull requests on 2026-12-25: new depths for 2018-2019 in #2968 and days that are probably not sperm whales in #2986. Their tables are not copied here. Take them from their branches into a folder `$T` outside the repository:
+
+```sh
+git fetch https://github.com/DenisSergeevitch/whales2human.git pull/2968/head
+git archive f676341716ba5919cd3cad840435c26483449482 experiments/lander-moved/tables/first-minutes.csv | tar -x -C "$T"
+git fetch https://github.com/DenisSergeevitch/whales2human.git pull/2986/head
+git archive 244d303a8b9e1aa2b84c6a6132592f4ff09012c4 experiments/whale-minutes/days.csv | tar -x -C "$T"
+python3 -I experiments/adeon-updown-pace/after.py "$T"
+python3 -I experiments/adeon-updown-pace/recount.py --after "$T"
+```
+
+`after.py` takes half a minute, checks SHA-256 `20f55476…` and `9cc276e2…`, stops on any other version and rewrites `after.json`. Expect +0.0156 (−0.0161 to +0.0527) with the depths of #2968, +0.0083 (−0.0262 to +0.0489) without the 18 station-days that #2986 marks `other`, +0.0191 (−0.0134 to +0.0603) with both,
+`REFUTED` by the rule of the plan for each, 2018-2019 alone at −0.0132 (−0.0524 to +0.0219) with the depths of #2968, and 28.7 equal days. `recount.py --after` takes five minutes and ends with `PASS (after.json)`.
+If a pull request is merged with another table, the check fails and these numbers must be made again.
 
 ## Leaving along
 
