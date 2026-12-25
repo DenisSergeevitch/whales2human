@@ -1,0 +1,2 @@
+18 earthquakes and 71 made-up times, 88 different files, 39.2 GB in all
+seconds before and after moment 0 agree with before.csv and after.csv for 89 of 89 times

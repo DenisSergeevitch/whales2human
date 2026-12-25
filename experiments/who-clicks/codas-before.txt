@@ -1,0 +1,19 @@
+1706-41 18 codas that may give a case, 64 runs in 23 minutes
+1706-77 13 codas that may give a case, 22 runs in 5 minutes
+1706-121 12 codas that may give a case, 31 runs in 8 minutes
+1706-168 1 codas that may give a case, 5 runs in 2 minutes
+1705-97 14 codas that may give a case, 61 runs in 16 minutes
+1706-285 57 codas that may give a case, 142 runs in 40 minutes
+1705-264 27 codas that may give a case, 86 runs in 21 minutes
+  1705-264: an echo 4 ms late at the shallower array comes 1.22 ms later at the other (middle run); .1 ms or less in 0 of 86 runs
+  1705-97: an echo 4 ms late at the shallower array comes 1.61 ms later at the other (middle run); .1 ms or less in 0 of 61 runs
+  1706-121: an echo 4 ms late at the shallower array comes 1.06 ms later at the other (middle run); .1 ms or less in 0 of 31 runs
+  1706-168: an echo 4 ms late at the shallower array comes 1.14 ms later at the other (middle run); .1 ms or less in 0 of 5 runs
+  1706-285: an echo 4 ms late at the shallower array comes 0.42 ms later at the other (middle run); .1 ms or less in 2 of 142 runs
+  1706-41: an echo 4 ms late at the shallower array comes 0.38 ms later at the other (middle run); .1 ms or less in 4 of 64 runs
+  1706-77: an echo 4 ms late at the shallower array comes 1.03 ms later at the other (middle run); .1 ms or less in 0 of 22 runs
+  right in 50%: holds in 1%, fails in 45%, enough cases in 100%; cases [44, 54, 66] (5, 50, 95%)
+  right in 60%: holds in 9%, fails in 15%, enough cases in 100%; cases [44, 54, 64] (5, 50, 95%)
+  right in 70%: holds in 48%, fails in 2%, enough cases in 100%; cases [45, 55, 65] (5, 50, 95%)
+  right in 75%: holds in 72%, fails in 1%, enough cases in 100%; cases [44, 55, 66] (5, 50, 95%)
+  right in 80%: holds in 85%, fails in 0%, enough cases in 100%; cases [44, 54, 65] (5, 50, 95%)
