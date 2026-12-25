@@ -36,3 +36,12 @@
 **What a pass would not show.** There is no electrocardiogram. A steady beat at the forecast rate would be a likely heart and not a proven one. The rate under water at rest says nothing about the rate at the surface or in motion.
 
 Before publication a second program that shares no code with the first will repeat the count.
+
+---
+
+**Note, 26 December 2026, 00:48 Moscow time, after two calves and the second mother, before the other five calves.** The rule and the vote are unchanged.
+
+- mn239a passes: 4 of 11 windows beat, 20.6 a minute, p .001. mn241a passes: 6 of 19, 24.4 a minute, p .001. The mother mn239b has 0 of 21.
+- A second program ([recount.py](recount.py)) finds 3 of 11 in mn239a and only 2 of 19 in mn241a. By its count mn241a would not pass. Its result will stand beside the vote for every calf.
+- We added a reading without a threshold ([pooled.py](pooled.py)): the self-likeness averaged over all still windows of a calf. It peaks at 2.45, 2.65 and 2.55 s in the three calves, above all 200 deals, and has no such peak in either mother. It was thought of after these five tags were seen, so for them it proves nothing new. For the five closed calves we forecast a peak between 1.7 and 3.0 s above all 200 deals. It does not vote.
+- Archives over 4 GB carry wrong addresses for their files. [rz.py](rz.py) now finds each file by its own header.
