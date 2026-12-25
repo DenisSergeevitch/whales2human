@@ -118,3 +118,17 @@ Neither device is a verified listener.
 
 Run `python -I experiments/unknown-side/run.py CLALL S06_DIR` from
 root. Publish derived contrasts and locators, no original detections.
+
+## Implementation conventions, 25 December before scoring
+
+For each B use native list seconds, subtract the second-tag offset
+from common-clock issue on that side. The ±1 s shifts change sensor
+indices only. Check wear, skip and fault limits on the entire closed
+span from the start of E through the end of Y after the sensor shift.
+Evaluate control mark exclusions and counts on the unchanged acoustic
+clock. Use double seconds and nearest-sample starts for all windows,
+including Y (possible rounding by 0.05 s). The prediction only uses
+E and H, both before the first mark. In the prefix check append a
+simultaneous synthetic mark at issue after truncating both lists
+strictly before issue, then check the first twelve again. If a
+prefix cannot be confirmed drop the train and report why.
