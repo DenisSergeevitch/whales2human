@@ -2591,6 +2591,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-24 | @nekutsy · [#2712](https://github.com/DenisSergeevitch/whales2human/pull/2712) | [T-2712 · Shared pace without copying](experiments/shared-tempo-audit/README.md) and [Field test](experiments/shared-tempo-audit/field-result.md) | [S01](#s01-dominica-dialogues), Sharma et al., Project CETI and DSWP. Simulate gaps on 2,491 starts using REC, Whale, TsTo and order on seven dates. Compare S01 starts, REC and intervals to [S19A](#s19a-retagged-deployment), Assayag et al., DSWP. Rebuild openings by Tag, REC, Bout, time, count, gaps and focal role on 13 reused dates. Check other tags and wearer IDs. [S06](#s06-depth-and-posture), Jacobs et al. v2, CC BY 4.0, p, A and fs on the same tags with [T-1632](experiments/behaviour-labels/README.md) bounds and movement flags. Link only for both tables |
 | 2026-12-24 | @NikitaZhidkov · [#2592](https://github.com/DenisSergeevitch/whales2human/pull/2592) | [T-2592 · Killer whales during a playback](theories/current/killer-whale-flight.md) | New [S2592K](#s2592k-killer-whales-hearing-pilot-whales): positions every 5 minutes of eight killer whales (supplement file 6) and the published direction score (file 3), SHA-256 checked. Speeds, forecasts and tests are ours. No source rows published. [S81D](#s81d-dolphin-response-time) cited for the dolphin times, no data used. |
 | 2026-12-24 | @NikitaZhidkov · [#2603](https://github.com/DenisSergeevitch/whales2human/pull/2603) | [T-2603 · Fives and sixes elsewhere](theories/current/five-six-elsewhere.md) | Reuse Vachon et al. [S28V](#s28v-caribbean-repertoires) v1 (`0fbb7f49…`, sheet `FULL`: date, `FVUnit`, click count, intervals; `LocName` in the review only; clans read from the colours of figure 1) and Hersh et al. [S782M](#s782m-mediterranean-dialects) analyzed codas (`67148f6e…`: date, `socunit`, `dialectname`, `loc`, click count, intervals). Hashes checked. The parent [T-1650](theories/current/count-rhythm.md) used [S02](#s02-pacific-codas), which shares no codas with either. Only group means and counts are published, under the terms of the tables (CC BY 4.0 and CC BY-SA 4.0). No new source. |
+| 2026-12-24 | @NikitaZhidkov · [#2627](https://github.com/DenisSergeevitch/whales2human/pull/2627) | [T-2627 Known callers](theories/current/known-callers.md) | New: call times of marmosets [S2627M](#s2627m-marmosets-taking-turns) and [S2627C](#s2627c-marmosets-in-one-cage), bushcrickets [S2627B](#s2627b-bushcricket-choruses) and tree frogs [S2627F](#s2627f-tree-frog-trios), and one cited result on laughter [S2627L](#s2627l-laughing-together). Reuse [SAMI](#sami-human-meetings): times of words and laughs in 35 groups. Reuse Assayag et al. [S19A](#s19a-retagged-deployment) and Sharma et al. [S01](#s01-dominica-dialogues) only for the shape of made-up whales and the median coda length. Whale results are the published ones of T-737, T-2357, T-1402, T-1068 and T-1056. Published: calls of the ten caged pairs that enter the score, MIT licence, for review. No other source rows. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
 
@@ -9836,7 +9837,7 @@ pulse groups without copying recordings or publishing positions.
 
 ## SAMI Human meetings
 
-**Jean Carletta, Simone Ashby, Sebastien Bourban, Mike Flynn, Mael Guillemot, Thomas Hain and colleagues**, [The AMI Meeting Corpus: A Pre-announcement](https://doi.org/10.1007/11677482_3), *MLMI 2005*, pp. 28–39. [Corpus and licence](https://groups.inf.ed.ac.uk/ami/corpus/license.shtml): CC BY 4.0. We use the [manual annotations 1.6.2](https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip), SHA-256 `b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d`. No audio or video. The annotations are not copied here. [Human control](theories/current/human-control.md) uses them as a language whose speakers are known to answer each other.
+**Jean Carletta, Simone Ashby, Sebastien Bourban, Mike Flynn, Mael Guillemot, Thomas Hain and colleagues**, [The AMI Meeting Corpus: A Pre-announcement](https://doi.org/10.1007/11677482_3), *MLMI 2005*, pp. 28–39. [Corpus and licence](https://groups.inf.ed.ac.uk/ami/corpus/license.shtml): CC BY 4.0. We use the [manual annotations 1.6.2](https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip), SHA-256 `b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d`. No audio or video. The annotations are not copied here. [Human control](theories/current/human-control.md) uses them as a language whose speakers are known to answer each other. [T-2627](theories/current/known-callers.md) uses the times of words and of laughs as two known ways of calling.
 
 ## S1313K Kogia burst timing calibration
 
@@ -10776,6 +10777,36 @@ Cited in [T-2663](theories/current/playback-size.md) for published statements on
 - **Donald E. Kroodsma** (1989). [Suggested experimental designs for song playbacks](https://doi.org/10.1016/0003-3472(89)90039-0), *Animal Behaviour* 37, 600–609. Not read. Its point about one recording played many times is taken from [Catchpole's comment](https://doi.org/10.1016/0169-5347(89)90021-9) of the same year.
 - **Society for Marine Mammalogy**. [Guideline for Treatment of Marine Mammals](https://marinemammalscience.org/about-us/ethics/marine-mammal-treatment-guidelines/). Read through an automatic reader.
 - **Commonwealth of Dominica**. [Sperm Whale Reserve Act 2025](https://dominica.gov.dm/laws/2025/sperm_whale_reserve_act_9_of_2025.pdf), Act 9 of 2025. Sections 13, 23 and 29 in excerpts.
+
+## S2627M Marmosets taking turns
+
+**Dori M. Grijseels, Daniella A. Fairbank and Cory T. Miller** (2024), [A model of marmoset monkey vocal turn-taking](https://doi.org/10.1098/rspb.2024.0150), *Proceedings of the Royal Society B* 291: 20240150, CC BY 4.0. Data: [Dryad](https://doi.org/10.5061/dryad.9ghx3ffpx), read from the [Zenodo copy](https://zenodo.org/records/11505713) of 6 June 2024, CC0, 1.7 MB.
+
+Pairs of captive marmosets that hear but do not see each other. [T-2627](theories/current/known-callers.md) uses the start and end of each call from version 2 of the call lists, 16 pairs with no monkey twice. [SHA-256](experiments/known-callers/input.sha256). No source rows are published.
+
+## S2627C Marmosets in one cage
+
+**Rogier Landman, Jitendra Sharma, Julia B. Hyman, Adrian Fanucci-Kiss, Olivia Meisner, Shivangi Parmar, Guoping Feng and Robert Desimone** (2020), [Close-range vocal interaction in the common marmoset (Callithrix jacchus)](https://doi.org/10.1371/journal.pone.0227392), *PLOS ONE* 15: e0227392, CC BY 4.0. Data: [OSF](https://doi.org/10.17605/OSF.IO/PSWQD), MIT licence, file `annotations.zip`, 0.3 MB.
+
+A recorder on each animal, so the caller is known. [T-2627](theories/current/known-callers.md) uses call times in the condition "together", ten pairs. The authors joined the recordings end to end. [SHA-256](experiments/known-callers/input.sha256). Their code was not run. The OSF site refuses some automated downloads, so for review the calls that enter the score are copied here: [cage-calls.csv](experiments/known-callers/cage-calls.csv), 3,064 rows with pair, animal, start and end, under the authors' [MIT notice](experiments/known-callers/cage-calls-LICENSE.txt).
+
+## S2627B Bushcricket choruses
+
+**Manfred Hartbauer, Lisa Haitzinger, Manuela Kainz and Heiner Römer** (2014), [Competition and cooperation in a synchronous bushcricket chorus](https://doi.org/10.1098/rsos.140167), *Royal Society Open Science* 1: 140167. Data: [Dryad](https://doi.org/10.5061/dryad.q824f), read from the [Zenodo copy](https://zenodo.org/records/4986196), CC0.
+
+Four males of *Mecopoda elongata* singing together. [T-2627](theories/current/known-callers.md) rebuilds the start of each chirp from two tables, chirp periods and delays, in 13 of 18 choruses. A third table checks one chorus. [SHA-256](experiments/known-callers/input.sha256). No source rows are published.
+
+## S2627F Tree frog trios
+
+**Kaiichiro Ota, Ikkyu Aihara and Toshio Aoyagi** (2020), [Interaction mechanisms quantified from dynamical features of frog choruses](https://doi.org/10.1098/rsos.191693), *Royal Society Open Science* 7: 191693. Data: [figshare collection](https://doi.org/10.6084/m9.figshare.c.4886823), CC BY 4.0, datasets 1 to 4.
+
+Three males of *Hyla japonica* calling between each other. [T-2627](theories/current/known-callers.md) uses the start of each call. The call length of 0.1 s is our assumption. [SHA-256](experiments/known-callers/input.sha256). No source rows are published.
+
+## S2627L Laughing together
+
+**Khiet P. Truong and Jürgen Trouvain** (2012), [On the acoustics of overlapping laughter in conversational speech](https://www.isca-archive.org/interspeech_2012/truong12b_interspeech.html), *Interspeech 2012*. Publisher terms, linked only.
+
+[T-2627](theories/current/known-callers.md) cites how often laughs overlap and the delay before a second person joins: 0.489 s in 181 pairs and 0.532 s in 124 pairs, both from conversations of two, not from the AMI meetings.
 
 ## S2692L Longline survey ship, day by day
 

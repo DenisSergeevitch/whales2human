@@ -53679,6 +53679,44 @@ python3 -I $E/review_check.py whistles.csv
 Expect `B another name starts within 5.94 s    n 7684 effect +0.002` and `VERDICT NOT BEYOND THE NAME`. Each takes from seconds to about two minutes. Fixed seeds, no manual step. `output.txt` prints the planned ranges, which are too narrow. The result page uses the wider ones from section 7 of `after.txt`.
 
 
+## Known callers
+
+[T-2627](../theories/current/known-callers.md) · [plan](known-callers/plan.md) · [program](known-callers/score.py), [output](known-callers/output.txt), [structure](known-callers/counts.txt), [made-up whales](known-callers/worlds.txt), [with fresh seeds](known-callers/worlds-fresh.txt) · [after the score](known-callers/posthoc.py), [output](known-callers/posthoc.txt) · [second count](known-callers/check.py), [output](known-callers/check.txt) · [recount in review](known-callers/review-check.py) and [planted wrong labels](known-callers/review-planted.py), [output of both](known-callers/review-check.txt) · [after the review](known-callers/after-review.py), [output](known-callers/after-review.txt). Standard library only, run with Python 3.14.3 on macOS. `$D` holds [S19A](../SOURCES.md#s19a-retagged-deployment) and [S01](../SOURCES.md#s01-dominica-dialogues) as for [T-2357](#whales-that-only-answer), and about 27 MB of new files:
+
+```sh
+cd "$D" && mkdir -p marmoset-model-11505713 marmoset-pairs-osf-pswqd AMI bushcricket-4986196 treefrog-rsos191693
+curl -fLsS https://zenodo.org/api/records/11505713/files/vocal_turn_taking_data.zip/content -o marmoset-model-11505713/data.zip
+curl -fLsS https://osf.io/download/khcxp/ -o marmoset-pairs-osf-pswqd/annotations.zip
+curl -fLsS https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip -o AMI/ami_public_manual_1.6.2.zip
+Z=https://zenodo.org/api/records/4986196/files
+curl -fLsS "$Z/Chorus_vs_Solo%20Chirp%20period.xlsx/content" -o bushcricket-4986196/Chorus_vs_Solo_Chirp_period.xlsx
+curl -fLsS "$Z/Mean%20time%20lag%20in%20a%20chorus.xlsx/content" -o bushcricket-4986196/Mean_time_lag_in_a_chorus.xlsx
+curl -fLsS "$Z/DeltaT%20vs%20rmsAmplitude%20.xlsx/content" -o bushcricket-4986196/DeltaT_vs_rmsAmplitude_.xlsx
+for f in 21947820 21947823 21947826 21947832; do curl -fLsS https://ndownloader.figshare.com/files/$f -o treefrog-rsos191693/f$f; done
+```
+
+Then from the root of the clone:
+
+```sh
+E=experiments/known-callers
+python3 -I $E/score.py "$D" --test
+python3 -I $E/score.py "$D" --counts
+python3 -I $E/score.py "$D" --worlds together:0.1 --n 100 --first 1000   # none and busy with --n 200; quick, together and turn at 0.1 and 0.2 with --n 100
+python3 -I $E/score.py "$D" --worlds quick:0.1 --n 160 --first 5000      # fresh seeds after the review; none, busy, together:0.1, together:0.2, quick:0.2 and turn:0.2 with --n 100
+python3 -I $E/score.py "$D" --score       # the planned score, about 9 minutes
+python3 -I $E/posthoc.py "$D"             # over 10 minutes
+python3 -I $E/check.py "$D"
+python3 -I $E/review-check.py "$D" counts
+python3 -I $E/review-check.py "$D" attack
+python3 -I $E/review-planted.py "$D"
+python3 -I $E/after-review.py "$D"        # about 20 minutes
+python3 -I $E/cage_calls.py "$D" $E/cage-calls.csv --score   # the caged marmosets from the table in the folder, no download: 0.42, 9 near starts, 1.42
+```
+
+**How the AMI meetings are read** (in [readers.py](known-callers/readers.py), not all of it in the plan). A person is the `global_name` of `meetings.xml`, not the letter of the microphone. Words with letters or digits count, punctuation does not. Pieces of one person less than 0.5 s apart are joined inside each meeting. The meetings of a group are set 10,000 s apart on one time axis, in the order of their names, so no silence and no answer runs from one into the next. The person with most calls in the whole group plays the wearer, for talk and for laughs separately. The group is cut at that person's 200th call. Other readings move the numbers a little: @siriusfreak got 0.89 and 1.48 for talking where we have 0.85 and 1.56.
+
+The readers stop if a new file does not have its [SHA-256](known-callers/input.sha256). Expect `people laughing, main: starts 1289 | join 2.53 (2.06 to 3.07)` and `marmosets apart, main: starts 1427 | join 0.20 (0.13 to 0.35)`. Two processes, fixed seeds, no manual step.
+
 ## One name, one whale
 
 [T-2595](../theories/current/one-name.md) · [plan](one-name/plan.md) · [program](one-name/one_name.py), outputs [counts](one-name/counts.txt), [made-up whales](one-name/synth.txt), [score](one-name/output.txt) · [after the score](one-name/after.py), [output](one-name/after.txt) · [second count](one-name/check.py), [output](one-name/check.txt) · [reviewer's count](one-name/review_check.py), [output](one-name/review_check.txt) · [after the review](one-name/followup.py), [output](one-name/followup.txt) · [whose row is cut](one-name/wearer.py), [output](one-name/wearer.txt). Inputs: the dialogue table of [S01](../SOURCES.md#s01-dominica-dialogues) and the table of [S19A](../SOURCES.md#s19a-retagged-deployment). Python 3.14.3 and NumPy 2.5.5, the last program standard library only. It uses `agreement_scale.py`, `joint_switch.py` and `tempo-agreement-windows/score.py` unchanged.

@@ -46,6 +46,8 @@ In 2014–2016 two of the three closer comparisons shrink the pause to 0.89, and
 - **Do the others pause after the wearer?** Perhaps: 0.63 (0.39–1.02) in 2014–2016 ([T-1083](other-shortage.md)).
 - **Do the withheld starts come back?** Perhaps: 1.26 (0.97–1.64) after two to four seconds, both sets together ([T-929](catch-up.md)).
 
+- **Is it politeness?** *Added 2026-12-24 in [#2627](https://github.com/DenisSergeevitch/whales2human/pull/2627):* [callers we know](known-callers.md) give no support. Three sets of animals that take turns show no such pause in this measure, and people talking start more often just then (1.56). Giving 10 to 25% of calls to the wrong animal can make one from nothing.
+
 ## Where we stop
 
 **We will not test this pause again on S19A or S04.** 13 of our 22 merged PRs already used them for it. One more cut of the same recordings can only move the number inside its wide range.
