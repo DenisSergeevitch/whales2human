@@ -2,6 +2,8 @@
 
 **An incoming different-role coda did not make the current coda end sooner than comparable moments without an entry.** A positive unmatched contrast disappeared after matching the ordinary timing of the ending. This retires the tested floor-yielding forecast, not the possibility that whales respond to one another in other ways.
 
+**Later, 2026-12-24.** [T-2506](called-over.md) ([#2506](https://github.com/DenisSergeevitch/whales2human/pull/2506)) matched codas on their whole rhythm and also asked about running on. It finds no early end either, for codas in which the whale made at least one more click after the entry. A stop before the next click is not tested there. The counts below are unchanged.
+
 ## Observed beside the comparison
 
 At the first onset of a different local role strictly inside an ongoing focal coda, we predicted that at most two focal clicks remained after the last click before entry. The matched expectation comes from up to three gaps in the same recording and focal role, at the same click number, with similar elapsed time and previous pace, and with no different-role entry.

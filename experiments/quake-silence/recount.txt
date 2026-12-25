@@ -1,0 +1,6 @@
+main: 18 against 65 days, rate x 1.203, p 0.271
+strong: 10 against 65 days, rate x 1.229, p 0.328
+main without two doubtful starts (2014-08-15, 2016-09-01): 16 against 65 days, rate x 1.244, p 0.224
+strong, first minute: 10 against 55 days, rate x 1.627, p 0.023
+strong, first minute, false sounds taken off: 10 against 55 days, rate x 1.316, p 0.187
+strong, first minute, false sounds taken off, without 2018-08-28: 9 against 55 days, rate x 1.201, p 0.442

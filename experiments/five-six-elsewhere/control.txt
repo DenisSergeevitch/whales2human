@@ -1,0 +1,50 @@
+Caribbean {'all rows': 18063, 'group unknown, mixed or of clan EC3': 4070, 'other length': 1089, 'gaps do not fit the count': 6} 
+Greece {'all rows': 5291, 'not a named Greek family with the fast dialect': 3033, 'other length': 339, 'gaps do not fit the count': 1} 
+calls of 4 to 7 clicks 14816 after copies 14331
+30 groups {'EC1': 11, 'EC2': 12, 'GREECE': 7} {'EC1 from 2019': 3, 'EC1 to 2018': 8, 'EC2 from 2019': 8, 'EC2 to 2018': 4, 'GREECE Greece': 7}
+  EC1    14        fives    85 sixes  111
+  EC1    7-18      fives   273 sixes   16
+  EC1    8         fives    79 sixes   53
+  EC1    A         fives  1413 sixes  109
+  EC1    D         fives   174 sixes   16
+  EC1    DD        fives    72 sixes   67
+  EC1    F-U       fives  1587 sixes  140
+  EC1    J         fives   811 sixes   21
+  EC1    N         fives   268 sixes   29
+  EC1    R         fives   307 sixes   14
+  EC1    T-V       fives   580 sixes   34
+  EC2    15        fives    73 sixes   55
+  EC2    16        fives   279 sixes   45
+  EC2    20-Y      fives   238 sixes   25
+  EC2    21        fives    60 sixes   20
+  EC2    22        fives    51 sixes   10
+  EC2    4         fives   293 sixes   26
+  EC2    5         fives    73 sixes   17
+  EC2    EE        fives   173 sixes   11
+  EC2    H         fives   276 sixes   14
+  EC2    K         fives   517 sixes   44
+  EC2    P         fives   275 sixes   41
+  EC2    X         fives   332 sixes   14
+  GREECE Bestend   fives    26 sixes   12
+  GREECE Casper    fives    36 sixes   26
+  GREECE Chromo    fives    88 sixes   33
+  GREECE Keri      fives    69 sixes   47
+  GREECE Kythira   fives    44 sixes   33
+  GREECE Palaio    fives    34 sixes   13
+  GREECE Pylos     fives    58 sixes   31
+spread of group means inside clans: fives 0.095, sixes 0.131; from sampling alone 0.029, 0.074
+the Pacific +0.616 would show here as about +0.55
+no link, wrong counts: mean false link and its 97.5th percentile, 400 worlds each
+  extra click          0.0%: -0.03 +0.33  1.0%: +0.11 +0.45  2.7%: +0.18 +0.48  5.0%: +0.23 +0.52  10.0%: +0.24 +0.57
+  first click missed   0.0%: +0.02 +0.38  1.0%: +0.01 +0.34  2.7%: +0.01 +0.35  5.0%: +0.02 +0.41  10.0%: +0.00 +0.38
+  last click missed    0.0%: -0.03 +0.35  1.0%: -0.00 +0.32  2.7%: +0.01 +0.40  5.0%: +0.02 +0.35  10.0%: +0.01 +0.39
+  inner click missed   0.0%: +0.00 +0.33  1.0%: -0.00 +0.36  2.7%: -0.00 +0.34  5.0%: +0.02 +0.40  10.0%: +0.02 +0.39
+rule 4 limit at 2.7% extra clicks +0.448, at 5% +0.473
+the whole rule in 600 made-up worlds each (999 deals a test)
+  planted link 0.00                  HELD 1.0%, UNDECIDED 12.3%, NOT HELD AT THE PACIFIC SIZE 86.7% | rules 1 link 3%, 2 same team 5%, 3 no single group 18%, 4 beyond extra clicks 1%
+  planted link 0.30                  HELD 18.8%, UNDECIDED 49.0%, NOT HELD AT THE PACIFIC SIZE 32.2% | rules 1 link 37%, 2 same team 49%, 3 no single group 75%, 4 beyond extra clicks 19%
+  planted link 0.45                  HELD 49.8%, UNDECIDED 45.7%, NOT HELD AT THE PACIFIC SIZE 4.5% | rules 1 link 73%, 2 same team 80%, 3 no single group 96%, 4 beyond extra clicks 50%
+  planted link 0.55                  HELD 78.5%, UNDECIDED 20.8%, NOT HELD AT THE PACIFIC SIZE 0.7% | rules 1 link 92%, 2 same team 95%, 3 no single group 99%, 4 beyond extra clicks 78%
+  planted link 0.65                  HELD 98.5%, UNDECIDED 1.5%, NOT HELD AT THE PACIFIC SIZE 0.0% | rules 1 link 99%, 2 same team 100%, 3 no single group 100%, 4 beyond extra clicks 98%
+  no link, 2.7% extra clicks         HELD 5.3%, UNDECIDED 33.3%, NOT HELD AT THE PACIFIC SIZE 61.3% | rules 1 link 12%, 2 same team 17%, 3 no single group 50%, 4 beyond extra clicks 5%
+  no link, 5.0% extra clicks         HELD 7.8%, UNDECIDED 44.0%, NOT HELD AT THE PACIFIC SIZE 48.2% | rules 1 link 21%, 2 same team 22%, 3 no single group 55%, 4 beyond extra clicks 8%

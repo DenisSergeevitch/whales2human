@@ -1,0 +1,8 @@
+sw15_061: second whale left before the first click; sw15_061a not on a whale then, silent in the minute before; clicks of it within 10 min before 0; its nearest dive begins later
+sw15_061: second whale left before the first click; sw15_061a not on a whale then, silent in the minute before; clicks of it within 10 min before 0; its nearest dive begins later
+sw15_061: second whale left before the first click; sw15_061a not on a whale then, silent in the minute before; clicks of it within 10 min before 0; its nearest dive begins later
+sw15_090: second whale left before the first click; sw15_090c not on a whale then, silent in the minute before; clicks of it within 10 min before 0; its nearest dive begins later
+sw15_090: second whale left before the first click; sw15_090c on its whale then, silent in the minute before; clicks of it within 10 min before 343; its nearest dive begins later
+sw15_090: second whale left before the first click; sw15_090c on its whale then, silent in the minute before; clicks of it within 10 min before 0; its nearest dive begins within 10 min
+sw15_090: second whale left before the first click; sw15_090c on its whale then, silent in the minute before; clicks of it within 10 min before 0; its nearest dive begins within 60 s
+7 joint starts, second whale gone before the first click in 7; in 3 of them a third tag was on its whale, clicking in the minute before in 0

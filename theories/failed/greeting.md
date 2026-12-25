@@ -50,6 +50,14 @@ The first version had 164 Pacific days and p = .036 for G2, and said "not shown"
 
 The effect gathers at the end, as a real one would. The plain reasons are also at the end. When a group leaves, fewer whales may be left calling, and one whale repeats its own type. Recordists may stop during a run of one type. In older catalogues late calls may have been typed or numbered in another way. We cannot tell these apart without callers and sound.
 
+## Do omitted types explain the G4 lead?
+
+In [#2050](https://github.com/DenisSergeevitch/whales2human/pull/2050), an adversarial completion of the missing S02 type labels kept each possible new type within one click count. Across the same 196 dates, canonical G4 was +0.07099 with every untyped call unique. Its exact lower and upper bounds were **+0.06243 to +0.07915**. Even the assignment that most reduced G4 left a positive contrast. All-missing-as-one gives +0.06595, close to the original sampled-turn +0.066; that cross-count bucket is a reproduction check, not an admissible completion. An independent recount matched the date count, contrasts and eligible edges; exhaustive tiny partition checks agreed. This rules out these count-preserving missing labels as a full explanation of the catalogue contrast. It does not settle who repeats, why calls cluster near the archive's end, or whether whales greet or say goodbye.
+
+The result page and replay are in [the G4 missing-type bound](../../experiments/greeting/g4-label-bound/README.md). The next decisive test remains a continuous encounter recorded from the arrival of a second group through its departure, with known callers.
+
+**Order-screen sensitivity added 2026-12-23.** The frozen primary excludes dates whose observed descending-step count is less than half the seeded 100-permutation estimate. Replacing only that estimate with the exact random-permutation expectation retains 197 dates: `NRU2001-02-09` has 6 observed versus 12 expected descending steps, exactly at the half threshold, and equality is kept by the strict `<` exclusion rule. The unique-new-type G4 is +0.07251, with exact count-preserving bounds **+0.06400 to +0.08063**. The lower bound stays positive. This is a sensitivity only; the frozen 196-date primary remains the reported main analysis.
+
 ## What this excludes
 
 If a quarter of the first three calls were the clan's commonest type in place of an ordinary one, G1 would find it in every Pacific set and in 66% of Mediterranean ones. A replacement by one in ten is found in 50% of Pacific sets. Greetings made of *any* types drawn as usual cannot be seen by typicality at all.

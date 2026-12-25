@@ -70,6 +70,15 @@ The last column weights lengths by their number of calls. The first version of t
 
 **A known exception.** [Amorim and colleagues 2020](https://doi.org/10.1016/j.dsr.2020.103254) describe a clan off southern Brazil whose long calls of 10 to 13 clicks have *descending* gaps. We read the abstract only and have no gaps from there. We found it after the first version of this page.
 
+[Caribbean follow-up](../../experiments/caribbean-terminal-transport/README.md) · Accounting for the first three gaps reduced terminal-rate error in Martinique and Saint Lucia but left residuals of +44 and +51 percentage points. The flagged opening occurred on one date per island, below the planned support floor.
+
+A [post hoc EC2 refit](../../experiments/caribbean-terminal-transport/README.md#post-hoc-ec2-comparison)
+predicted 59.9% and 60.3% longest last gaps for Martinique and Saint
+Lucia, against 53.2% and 59.8% observed. Clan composition is the leading
+rival to an island effect. The historical EC2 fit spans three unit labels
+and six dates. Assign survey clan labels independently of coda rhythm
+before comparing clans across islands.
+
 ## Do hunting clicks end late as well?
 
 Clicks are driven by air inside the head. If a series slows because air runs short, hunting clicks should slow before a pause too, though no answer is expected. A second plan was frozen for the click times of 148 tagged whales off the Azores, Norway, New Zealand, Delaware and Dominica, in the Gulf of Mexico and the Mediterranean ([S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)). 31,612 series of 20 clicks or more end in a pause of 3 s or more.
@@ -102,6 +111,8 @@ The beat is even until two gaps before the end. That does not look like air runn
 
 ## What to test next
 
+The [five-click follow-up](../../experiments/session-rhythm-trough/README.md) found two fixed bands separated by a trough in historical Watkins but not in EC1. This contrasts marked repertoires within dates. Clan membership in Watkins is unknown, and controlling for total span changed the comparison.
+
 1. Frozen for a sea that is not used here: in every clan or group with 5 dates or more, the last gap of calls of 5 to 8 clicks is the longest at least 1.5 times as often as chance. Lengths are combined by their number of calls, days equal inside a length, as in the last column above. EC1 would fail this test.
    The report from Brazil already speaks against "every". Long calls there are outside 5 to 8 clicks, so the prediction stays as it is.
 2. Frozen for tags that are not in S429C: the last usual gap before a pause of 3 s is 3 to 11% longer than the five before it, and the fourth from the end is within 1%.
@@ -112,6 +123,18 @@ The beat is even until two gaps before the end. That does not look like air runn
 - Clans of one sea are not independent, and Mediterranean calls are few (533 to 114 by length).
 - Catalogues were marked by people who may stop at the first long pause. If a call *ends* where a long gap begins, a shorter long gap may be counted as its last.
 - All tables served other questions here, and we knew common types by name.
+
+## Pacific year-block sensitivity
+
+Reviewed 2026-12-23 in [#2059](https://github.com/DenisSergeevitch/whales2human/pull/2059), a planned reanalysis of the same exploratory S02 v2 table. The exact source-row audit kept 14,241 complete-date codas with 5–8 clicks and a named clan; 346 rows in that click-count range carried the missing-clan sentinel `#N/A` and were excluded, and 7 otherwise eligible rows had year-only dates. No complete-date row disagreed with its separate `year` field. The code and annual aggregates are in [the year-balance experiment](../../experiments/rhythm-universals/README.md#year-block-sensitivity).
+
+The exact date-balanced rates for 5, 6, 7 and 8 clicks were **66.5%, 71.5%, 62.3% and 70.6%**, against chance **25%, 20%, 16.7% and 14.3%**. Giving each calendar year equal weight changed them to **64.8%, 77.6%, 67.5% and 76.2%**. Each remained above chance in every leave-one-year-out calculation. Under the exact adversarial deletion bound, the 5-, 6- and 7-click contrasts could not be brought to chance while retaining any two years. The 8-click contrast reached chance only after removing 18 of its 20 years; the remaining years were 1978 and 2014, whose mean was 0.11 percentage points below chance. This bound treats a calendar year as one deletion block; it is not an uncertainty interval or evidence that years are independent animals.
+
+Exact maximum ties occurred in 180/6,869 five-click, 63/3,075 six-click, 68/2,305 seven-click and 58/1,992 eight-click complete-date codas. Giving a tied maximum fractional credit slightly increased the year-balanced rates to 65.0%, 78.2%, 68.0% and 76.9%; the deletion conclusions did not change. Including year-only rows as one date bucket per location-year also left all contrasts above chance. There were no full-date/year-field disagreements to omit in sensitivity analysis.
+
+The exact complete-row rates differ from the earlier rounded 66%, 69%, 64% and 69% display because the latter was produced from 700-call subsamples after the one-missed-click screen. This audit instead uses every eligible complete-date row and does not apply that screen; it is a broader source-table sensitivity, not a byte-for-byte reproduction of the subsampled profile. The result weakens unequal calendar-year representation as a sole explanation of the full-table endpoint excess. It does not rule out repeated events within years, annotation-boundary selection or shared histories among clans, and it is not a new collection or population transfer. No discovery changed.
+
+**Clarification, 2026-12-23:** the 18/20 deletion count is a mathematical edge case of the sign rule, not a biological breakpoint. It leaves only 1978 (one eligible eight-click coda, annual contrast −14.29 points) and 2014 (41 codas, +14.07 points), whose equal-year mean is 0.11 points below chance. The most adverse pair among two retained years is above chance for 5 clicks (+2.47 points; 1995 has 144 codas and 2010 has 5), 6 clicks (+32.28; 2003 has 445 and 2014 has 121), and 7 clicks (+5.55; 2014 has 119 and 2017 has 3). Thus only the eight-click contrast can reach chance with any two years retained. Sparse negative years include 2017 for seven clicks (3 codas) and 2010 for five clicks (5 codas); each produces an unstable annual fraction but neither alone overturns the two-year bound. By comparison, 2000 contributes 3,176 five-click codas; equal-year weighting deliberately gives it the same annual weight as every other represented year. An independent source-row calculation enumerated every retained pair and confirmed these minima.
 
 ## Credit
 
