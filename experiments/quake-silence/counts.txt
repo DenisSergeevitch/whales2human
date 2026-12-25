@@ -1,0 +1,4 @@
+hawaii quake 13 days 13 strong 8 clicks a second before (median) 1.0
+hawaii made-up 34 days 29 strong - clicks a second before (median) 0.97
+marianas quake 5 days 5 strong 2 clicks a second before (median) 1.51
+marianas made-up 37 days 36 strong - clicks a second before (median) 1.39

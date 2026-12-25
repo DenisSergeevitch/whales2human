@@ -66,4 +66,4 @@ Dates like these six (two or three tagged whales, 5–12 h) needed to see a chan
 
 ## Next
 
-Do not test departures or turns against these cues again on these six dates. Two ways forward: many more paired dates with sound and depth, or a test that needs fewer events, such as playback.
+Do not test departures or turns against these cues again on these six dates. Two ways forward: many more paired dates with sound and depth, or a test that needs fewer events, such as playback. For the size of such an answer in another species, and why to time its length, see [T-2555](who-calls.md).

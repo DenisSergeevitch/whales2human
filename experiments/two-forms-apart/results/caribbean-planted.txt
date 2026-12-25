@@ -1,0 +1,5 @@
+files lean to a pace by 0: middle K -0.01, link -0.02 (-0.37 to +0.35), held 0.04
+files lean to a pace by 0.25: middle K -0.01, link -0.00 (-0.38 to +0.32), held 0.04
+files lean to a pace by 0.5: middle K -0.00, link +0.13 (-0.25 to +0.45), held 0.20
+files lean to a pace by 1: middle K +0.05, link +0.53 (+0.22 to +0.75), held 0.92
+files lean to a pace by 2: middle K +0.18, link +0.77 (+0.63 to +0.88), held 1.00
