@@ -8,6 +8,7 @@ This is the ledger for the work published here. The original researchers collect
 
 | Date | Owner and PR | Work | Sources and use |
 | --- | --- | --- | --- |
+| 2026-12-25 | @rskvazh · PR pending (`research/dc-blackfish-audit`) | [[NEW] Double clicks coded as blackfish & `-7.5 min` look-ahead in Norwegian 3S tables](discoveries/double-clicks-as-blackfish.md) | Reuse [S160W](#s160w-norway-2019-paired-tags) `Supplementary_data.Rdata` (`aba021b7…`), [S2648R](#s2648r-norwegian-sound-intervals) `experiment_clean.RData` (`22da2fa0…`) plus companion OSF `g698z` tables `mtabs.rd` (`d400813c…`) and `dtabs.rd` (`8deb27c0…`, both `dtab` and `base`, CC BY 4.0), [S429C](#s429c-click-times-of-tagged-sperm-whales) `clall.txt` (`26606776…`), and [S148M](#s148m-norwegian-minute-records) `Manuscript_mtab_etab.Rd` (`966fe648…`, CC BY 4.0). All six SHA-256 digests pinned in [inputs.sha256](experiments/dc-blackfish-audit/inputs.sha256) and verified by both `score.py` and pure-stdlib `check.py`. Reused 7 unmodified merged `S160W` scripts (`8` CLI modes) locally on temporary binary-patched `DW_2h` variants. Published: aggregate counts, medians, permutation p-values, regression coefficients, and replay metrics only in `results.json`; zero raw source rows, click timestamps, or coordinates redistributed (short illustrative category strings from CC BY 4.0 `S2648R` appear in frozen `plan.md:17` and prose). |
 | 2026-12-25 | @vectorvp · [#2768](https://github.com/DenisSergeevitch/whales2human/pull/2768) | [T-2768 Pace on one day off Dominica](theories/current/pace-one-day.md) | Reuse Mevorach, Maalouf, Gubnitsky, Tønnesen, Gruber, Rus, Tchernov and Gero [S120](#s120-dominica-pulse-intervals), `IPI_dataset.xlsx` (`8e54f3e2…`): sheet, date, recording name, click times and three pulse intervals of all sheets, both kinds of recording. Trains by the program of [#1646](https://github.com/DenisSergeevitch/whales2human/pull/1646). Published: counts and summary numbers. No rows and no click times. |
 | 2026-12-24 | @siriusfreak · [#2641](https://github.com/DenisSergeevitch/whales2human/pull/2641) | [T-2641 · IPI mirror](theories/current/ipi-mirror.md) | Reuse Assayag, Gero, Paradise and Diamant / DSWP [S19A](#s19a-retagged-deployment) at `aab40e2`, SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`: `Tag`, `REC`, `TsTo`, `Duration`, `Date`, `nClicks`, `Focal`, `ICI1`–`ICI40` for double-credit screening, and `IPI1`–`IPI40` for B1–A–B2 mirror scores. Development and later tags remain separate; all dates reused. Aggregates and row locators only, no source rows or audio republished. |
 | 2026-12-24 | @cheack · [#2716](https://github.com/DenisSergeevitch/whales2human/pull/2716) | [T-2716 · Intervals when few days carry the weight](experiments/day-intervals/README.md) | Reuse published [SADEON](#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) tables of @abarsegov from [#1254](https://github.com/DenisSergeevitch/whales2human/pull/1254), [#1256](https://github.com/DenisSergeevitch/whales2human/pull/1256), [#1257](https://github.com/DenisSergeevitch/whales2human/pull/1257) and [#1522](https://github.com/DenisSergeevitch/whales2human/pull/1522), SHA-256 pinned in the programs, and the audit program of @SeiOkami, [#1731](https://github.com/DenisSergeevitch/whales2human/pull/1731). One corrected table of the open [#2272](https://github.com/DenisSergeevitch/whales2human/pull/2272) read for a check, not copied here. No audio, no new material. |
@@ -6041,6 +6042,18 @@ fields on earlier records. [Wensveen et al.](https://doi.org/10.1016/j.marpolbul
 §2.3 describes manual identification on the 2019 tags. We have no
 row-level record of how the OSF coding relates to that review or to the
 click extraction. Do not count the two listings as independent observations.
+
+The [Norwegian 3S `dc`-as-blackfish audit](discoveries/double-clicks-as-blackfish.md)
+(PR pending, `research/dc-blackfish-audit`) reuses `Pipeline/experiment_clean.RData`
+above together with two companion derived tables from the same OSF `g698z` deposit
+([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)): `Data/mtabs.rd`
+(`28,358 × 30` minute table, SHA-256
+`d400813cf6e4485c13ea6d9cfe15bb9f378a61cecac0a6ea0d19752641bfb0fe`) and `Data/dtabs.rd`
+(`704 × 24` `dtab` and `363 × 24` `base` dive tables, SHA-256
+`8deb27c094070102bb224ca5d22990631bbb46f07fdc3ff39b21dfd85589771f`), reading
+`ind`, `sfromtot`, `depth_mean`, `nBUZZ`, `Session`, `NF Active`, `dive`, `tt_reco_bf`,
+`Max_depth`, `dur`, `deep`, `mid_active`, `shallow_sparse`, `non_foraging`, `BD.mean`,
+`Bathy`, `ts_solno`, and `SEL_cum_prev` (zero raw source rows or positions redistributed; committed `results.json` contains derived summary statistics only, while short illustrative category strings from CC BY 4.0 `S2648R` appear in frozen `plan.md:17` and prose).
 
 ## S-FROGS Tree frog calls
 
