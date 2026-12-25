@@ -1,8 +1,8 @@
 # Reproduce the findings
 
-[T-2867 · Two unused WAV columns](spare-columns/README.md) · [Timing and waveform tests](spare-columns/plan.md) · [Calibration needed](../theories/current/spare-columns.md).
-
 [T-2717 · Mauritius optical-table eligibility](mauritius-optical-coverage/README.md) · [Report and independent review](../theories/current/mauritius-optical-coverage.md). Video review deferred pending specific permission; optical-only replay.
+
+[T-2867 · Two unused WAV columns](spare-columns/README.md) · [Timing and waveform tests](spare-columns/plan.md) · [Calibration needed](../theories/current/spare-columns.md).
 
 [Replay the four-second phase forecast](../theories/current/phase-history.md#replay) on 18 SADEON files.
 
