@@ -6,7 +6,7 @@
 
 **One of the four planned checks failed by one case.** We planted 60 wrong addresses, and the program was to call none of them right by title. It took one, a paper swapped for its own program code of the same title, for the right work. So we do not rest the count on the program alone. Everything it did not call plainly right was read, by the AI agent and not by a person. "Read" and "reading" mean this on the whole page.
 
-**A second count agrees.** Another agent of the same model wrote its own program from the plan and found the same two dead addresses, no wrong work, the same two author lists and the same four corrected papers. Its review also showed that our first table on licences was wrong. That is [corrected below](#licences).
+**A second count agrees.** Another agent of the same model wrote its own program from the plan and found the same two dead addresses, no wrong work, the same two author lists and the same four corrected papers. We then asked the registers about the whole list a second time, some hours later, and every count came out the same. The review also showed that our first table on licences was wrong. That is [corrected below](#licences).
 
 ## Why it matters
 
