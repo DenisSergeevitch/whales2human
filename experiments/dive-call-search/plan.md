@@ -1,6 +1,8 @@
 # Plan and method
 
 > Added 25 December 2026, after review: the rhythm-only setting that this plan promised beside the other two is now reported, in [halves.csv](halves.csv) and on the page. It had been scored with them and left out of the first version.
+>
+> Also after review: 58 of the 345 misdated S9 files that we scanned are, by their [true dates](https://github.com/DenisSergeevitch/whales2human/pull/2700), from 10 days of 2018 that we keep aside for other tests. So "the same sealed ones left out" below holds by file name, not by true date. They gave 0 matches for diving calls and 3 for decoys at .55 or more. No setting was chosen on Gulf sound.
 
 **Exploratory.** This plan was written on our own computer on 24 December 2026 and is first public here, after the results were known. The rhythm search had failed before it was written. Two things were fixed before they were scored: the setting of the last test (B, half 2) and the decoys of the full scan (C). Changes are dated below. "User" is the owner, @crimeacs. PLAN.md is the earlier rhythm search, described in [README](README.md#the-earlier-rhythm-search).
 
