@@ -87,6 +87,33 @@ class Tests(unittest.TestCase):
             if not linked:
                 self.assertLess(g["gain"], 1)
 
+    def test_local_forecasts_never_use_the_same_date(self):
+        import second
+        target = dict(date=np.array(["a", "a", "b", "b"]), r=np.array([0.0, 0.0, 1.0, 1.0]),
+                      x=np.zeros((4, 2)), span=np.zeros(4))
+        s = second.local(target, k=2)
+        for key in s:
+            np.testing.assert_allclose(s[key], 1.0)
+
+    def test_tempo_only_decision(self):
+        import second
+        self.assertEqual(second.decide_tempo(dict(gain=2.0, low=0.1, better=6, dates=10)), "HELD")
+        self.assertEqual(second.decide_tempo(dict(gain=2.0, low=0.0, better=6, dates=10)), "NOT HELD")
+        self.assertEqual(second.decide_tempo(dict(gain=1.9, low=0.5, better=9, dates=10)), "NOT HELD")
+
+    def test_workbook_reader(self):
+        import io, zipfile, tempfile, os, workbook
+        ns = 'xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"'
+        rel = 'xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"'
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, "t.xlsx")
+            with zipfile.ZipFile(path, "w") as z:
+                z.writestr("xl/workbook.xml", f'<workbook {ns} {rel}><sheets><sheet name="FULL" sheetId="1" r:id="rId1"/></sheets></workbook>')
+                z.writestr("xl/_rels/workbook.xml.rels", '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Target="worksheets/sheet1.xml"/></Relationships>')
+                z.writestr("xl/sharedStrings.xml", f'<sst {ns}><si><t>REC</t></si></sst>')
+                z.writestr("xl/worksheets/sheet1.xml", f'<worksheet {ns}><sheetData><row><c r="A1" t="s"><v>0</v></c><c r="C1"><v>0.25</v></c></row></sheetData></worksheet>')
+            self.assertEqual(workbook.sheets(path), {"FULL": [["REC", None, "0.25"]]})
+
 
 if __name__ == "__main__":
     unittest.main()
