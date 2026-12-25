@@ -203,3 +203,9 @@ For the date-level worst case, apply the same A/B offset configuration to all pa
 | 2015-03-31 | −0.090 to −0.083 | −0.080 to −0.070 | −1.515 to +1.178 | −1.515 to +1.191 |
 
 With the pinned S01/S06/S19A input directory, run the [replay and independent checker](../../experiments/README.md#paired-depth-boundary-audit-2062). The checker rebuilds the depth medians, all six outcomes per configuration, and the date summaries. Keep its pairwise inputs and outputs private.
+
+[Follow-up T-2571](../failed/gap-listener.md) kept both forecasts fixed
+on the 53 pairs with one corroborated focal label. Replacing only the
+possible listener's next depth with its current depth still saved
+5.26 cm against history, compared with 5.78 cm on the original outcomes.
+The single fast opening on 19 March earned full credit either way.

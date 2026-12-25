@@ -137,7 +137,7 @@ Our S19A 0.2–1 s hazard ratio (1.73, below) agrees with its first result.
 | --- | ---: |
 | Primary | 1.57 (1.12–2.19) |
 | Both windows 0.2–1 s from t | 1.73 (1.18–2.54) |
-| Shared-click screen (#737) | 1.38 (1.04–1.85) |
+| Shared-click screen (#737); *later:* 1.40 with as many codas left out that share no click, 1.51 with the shared clicks deleted ([T-2538](double-marks.md)) | 1.38 (1.04–1.85) |
 | Without the dominant tag sw061b (378 of 959 starts) | 1.38 (**0.94**–2.01) |
 | D1, both windows within 0.5 s (post hoc) | 1.04 (0.80–1.34) |
 

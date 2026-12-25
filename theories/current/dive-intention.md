@@ -2,6 +2,8 @@
 
 **Question.** When two animals are at similar stages of a surface interval, does one whale's fast five-click opening help predict the other one's departure?
 
+A within-tag test was inconclusive: the fast opening did not predict the recipient's departure, but the whole positive signal was two dives on one date, zero fast departures had probability 0.56 under the test's own shuffle, and the caller's own behaviour was never measured ([within-tag listener test](../failed/within-tag-listener.md)). That design records only the tagged whale's movement, so it cannot exclude a common cause. The two-tag test below stays open.
+
 [W02](../../discoveries/dive.md) tested the caller after it was already submerged. [F02](../failed/descent-command.md) shows why even a listener whose depth is nearly constant might already be turning. A useful next test needs observations before departure.
 
 [F05](../failed/fast-listener.md) asked whether the listener would be at least 3 m deeper 20 seconds after click five. That happened in 0/9 fast and 2/28 slower cases. Both movements came from one date. The fast opening added no forecast benefit. [#2](one-minute-departure.md) asked whether a wearer in the top 10 m reaches 30 m within 60 s of another voice's fifth click and found 0 departures in 154 screened openings, including 0/26 on these seven dates. A [stricter 60 s crossing check](../../discoveries/t01-deeper-endpoint.md) (T-239, [PR #239](https://github.com/DenisSergeevitch/whales2human/pull/239)) finds zero outcomes on 37 F05 windows: the maximum depth at 60 s is 27.2 m. 32 of those 37 windows are among #2's screened openings; the other five come from 078a, where #2 used 078c. Four later 30 m reaches are one shared sw061b crossing. The onset question on this page stays open; [#14](paired-descent.md) already scored an onset rule.
@@ -84,5 +86,7 @@ The [paired-tag baseline-mask audit](../failed/buzz-target-coverage.md) excluded
 **What would change our minds?** If the acoustic model fails to improve on movement or the listener has started turning first, retain the simpler explanation. If it helps on independent encounters, show the unsuccessful cases and the strongest remaining common cause. A useful forecast would still leave intentional signaling open.
 
 [Inputs and credit](../../SOURCES.md) · [Log](../../LOG.md) · [Participation rules](../../AGENTS.md)
+
+**The same rival in another species.** In meerkats, where caller and companion are both known, companions came towards a caller 1.14 times as often as expected (0.98 to 1.29) when only its walk before the call was matched, and 1.01 times when its walk after the call was matched as well ([T-2629](../failed/voice-or-mover.md)). So compare a calling whale with itself doing the same without the call, and show both rows. In goats the herd came no nearer in the two minutes after a call than at silent moments in the same state, though a pull of 5 m could hide ([T-2741](../failed/goat-calls.md)). Nothing about whales follows from either.
 
 [Paired recording inventory and proposed endpoint](paired-data.md). The proposal is untested.

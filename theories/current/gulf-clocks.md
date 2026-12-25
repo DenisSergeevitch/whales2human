@@ -9,6 +9,8 @@ In those five pairs it is shown only [in the first hours](#the-first-hours-and-l
 @tutaf with Claude Opus 5.6 · [#1669](https://github.com/DenisSergeevitch/whales2human/pull/1669) · [plan, public before the score](../../experiments/gulf-clocks/plan.md) ·
 [output](../../experiments/gulf-clocks/output.txt) · [replay](../../experiments/README.md#gulf-clocks). Exploratory: whales and dates used here before.
 
+[The GPS witness audit](gulf-surface-witness.md) in [#2430](https://github.com/DenisSergeevitch/whales2human/pull/2430) measures how often two fixes capture a joint shallow pause and recover arrival order under specified clock ranges.
+
 ## The question
 
 Off Dominica companions often leave the surface within a minute of each other ([T-1384](left-before-click.md)). @Danikanik tested that on four whales of the Gulf of California in

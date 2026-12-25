@@ -1,0 +1,93 @@
+Second reader's check, 24 December 2026. Written after the score was known, by a second agent of the same owner. Everything below the first block is exploratory.
+
+== list
+hawaii mine 213 theirs 213 only mine 0 only theirs 0
+saipan mine 747 theirs 747 only mine 0 only theirs 0
+tinian mine 557 theirs 557 only mine 0 only theirs 0
+
+== tables
+list {'quake': 1517, 'made-up': 1943} | first look {'made-up': 290, 'quake': 203} | enough sound {'made-up': 238, 'quake': 152} | jump of 20 dB {'quake': 59, 'made-up': 7}
+whales before {'quake': 18, 'made-up': 71} strong 10 days {'quake': 18, 'made-up': 65}
+made-up rows after the score as before it: True 71
+main, all heard, 5 minutes                                         18 against 65 days  x 1.20 (0.90 to 1.62)  p 0.268
+strong, 5 minutes                                                  10 against 65 days  x 1.23 (0.89 to 1.73)  p 0.337
+all heard, first minute                                            18 against 55 days  x 1.28 (0.83 to 1.82)  p 0.202
+
+How like the earthquakes are the made-up times?
+  made-up times belonging to one of the 18 earthquakes: 8 of 71
+  made-up times from recorders that gave no earthquake: 40 {'pipan_hawaii_28': 16, 'pipan_saipan_08': 10, 'pipan_saipan_03': 5, 'pipan_saipan_05': 4, 'pipan_saipan_07': 2, 'pipan_tinian_06': 2, 'pipan_tinian_07': 1}
+  compared inside the same deployment only                         15 against 31 days  x 1.16 (0.88 to 1.54)  p 0.508
+  region, only deployments that gave an earthquake                 18 against 31 days  x 1.19 (0.83 to 1.72)  p 0.398
+
+Noise at 2 to 4.7 kHz (pieces.csv). The finder's limit moves with it.
+  change of clicks against change of noise, correlation: earthquakes -0.82, made-up -0.61
+  noise taken out, slope -0.24 a dB from made-up times             18 against 65 days  x 1.10 (0.91 to 1.32)  p 0.448
+  only times whose noise moved by less than 1.5 dB                 14 against 57 days  x 1.09 (0.91 to 1.32)  p 0.441
+
+Short sounds that are no whale: they stay when whales fall silent.
+  hawaii: pieces of times without any row 2960, sounds a second: mean 0.17, quarter 0.00, middle 0.00, nine in ten below 0.40
+  saipan: pieces of times without any row 4003, sounds a second: mean 0.10, quarter 0.00, middle 0.00, nine in ten below 0.10
+  tinian: pieces of times without any row 3325, sounds a second: mean 0.11, quarter 0.00, middle 0.00, nine in ten below 0.10
+  all 18: whale clicks halved, 0.0 other sounds a second stay: measured x 0.54, interval below 1 in 98%, 'halving excluded' in 2%
+  all 18: whale clicks halved, 0.1 other sounds a second stay: measured x 0.61, interval below 1 in 92%, 'halving excluded' in 8%
+  all 18: whale clicks halved, 0.2 other sounds a second stay: measured x 0.65, interval below 1 in 85%, 'halving excluded' in 15%
+  strong 10: whale clicks halved, 0.0 other sounds a second stay: measured x 0.56, interval below 1 in 86%, 'halving excluded' in 9%
+  strong 10: whale clicks halved, 0.1 other sounds a second stay: measured x 0.62, interval below 1 in 74%, 'halving excluded' in 22%
+  strong 10: whale clicks halved, 0.2 other sounds a second stay: measured x 0.67, interval below 1 in 58%, 'halving excluded' in 34%
+
+== overload
+  saipan 2018-08-28T22:35 level50 66: noise before 11.0 dB, lowest after -11.7, seconds more than 6 dB under it 96 of 120, largest sample 25491
+  hawaii 2017-12-26T12:50 level50 52: noise before 6.0 dB, lowest after 4.9, seconds more than 6 dB under it 0 of 119, largest sample 11444
+  hawaii 2015-05-28T15:56 level50 52: noise before 9.1 dB, lowest after 8.0, seconds more than 6 dB under it 0 of 117, largest sample 6718
+  hawaii 2017-08-03T13:54 level50 48: noise before 3.9 dB, lowest after 3.1, seconds more than 6 dB under it 0 of 120, largest sample 11744
+  hawaii 2015-06-28T08:10 level50 47: noise before 11.1 dB, lowest after 3.3, seconds more than 6 dB under it 2 of 116, largest sample 19584
+  hawaii 2019-08-12T14:41 level50 43: noise before 11.4 dB, lowest after 10.7, seconds more than 6 dB under it 0 of 120, largest sample 25038
+  hawaii 2017-12-13T17:09 level50 41: noise before 15.9 dB, lowest after 13.8, seconds more than 6 dB under it 0 of 118, largest sample 3802
+  hawaii 2016-09-01T10:11 level50 38: noise before 3.3 dB, lowest after 2.6, seconds more than 6 dB under it 0 of 120, largest sample 3719
+  hawaii 2016-01-18T11:52 level50 38: noise before 11.7 dB, lowest after 10.5, seconds more than 6 dB under it 0 of 109, largest sample 6070
+  saipan 2016-03-15T05:58 level50 37: noise before 2.8 dB, lowest after 3.1, seconds more than 6 dB under it 0 of 78, largest sample 4842
+  hawaii 2019-08-22T14:33 level50 35: noise before 8.8 dB, lowest after 5.5, seconds more than 6 dB under it 0 of 120, largest sample 4971
+  tinian 2014-08-15T18:06 level50 33: noise before 6.1 dB, lowest after 5.8, seconds more than 6 dB under it 0 of 120, largest sample 679
+  hawaii 2017-10-06T08:41 level50 31: noise before 1.9 dB, lowest after 0.9, seconds more than 6 dB under it 0 of 112, largest sample 949
+  hawaii 2015-11-30T06:15 level50 30: noise before 20.5 dB, lowest after 18.8, seconds more than 6 dB under it 0 of 121, largest sample 1638
+  hawaii 2015-08-16T13:48 level50 26: noise before 12.2 dB, lowest after 11.6, seconds more than 6 dB under it 0 of 117, largest sample 2731
+  hawaii 2019-03-31T09:46 level50 23: noise before 6.2 dB, lowest after 5.2, seconds more than 6 dB under it 0 of 121, largest sample 2053
+  saipan 2015-09-06T02:50 level50 23: noise before 3.9 dB, lowest after 3.0, seconds more than 6 dB under it 0 of 120, largest sample 813
+  saipan 2018-09-03T00:58 level50 19: noise before 4.9 dB, lowest after 1.9, seconds more than 6 dB under it 0 of 121, largest sample 882
+without 2018-08-28: all, 5 minutes                                 17 against 65 days  x 1.18 (0.87 to 1.58)  p 0.368
+without 2018-08-28: strong, 5 minutes                               9 against 65 days  x 1.18 (0.82 to 1.70)  p 0.487
+without 2018-08-28: all, first minute                              17 against 55 days  x 1.21 (0.76 to 1.73)  p 0.334
+without 2018-08-28: strong, first minute                            9 against 55 days  x 1.51 (1.16 to 2.03)  p 0.075
+
+== fixed (one limit for all ten minutes; it is strict, half of the earthquakes keep under 0.1 sounds a second)
+fixed limit, at least 0 a second before, 5 minutes, all            18 against 65 days  x 1.07 (0.81 to 1.40)  p 0.648
+fixed limit, at least 0 a second before, 5 minutes, strong         10 against 65 days  x 1.07 (0.72 to 1.61)  p 0.706
+fixed limit, at least 0 a second before, first minute, all         18 against 54 days  x 1.30 (0.91 to 1.89)  p 0.140
+fixed limit, at least 0 a second before, first minute, strong      10 against 54 days  x 1.35 (0.79 to 2.37)  p 0.207
+fixed limit, at least 0.1 a second before, 5 minutes, all           9 against 47 days  x 1.04 (0.70 to 1.60)  p 0.846
+fixed limit, at least 0.1 a second before, 5 minutes, strong        7 against 47 days  x 1.04 (0.65 to 1.67)  p 0.871
+fixed limit, at least 0.1 a second before, first minute, all        9 against 37 days  x 1.13 (0.66 to 2.08)  p 0.663
+fixed limit, at least 0.1 a second before, first minute, strong     7 against 37 days  x 1.19 (0.62 to 2.32)  p 0.576
+fixed limit, at least 0.3 a second before, 5 minutes, all           3 against 29 days  x 0.79 (0.65 to 0.95)  p 0.426
+fixed limit, at least 0.3 a second before, 5 minutes, strong        2 against 29 days  x 0.72 (0.62 to 0.85)  p 0.337
+fixed limit, at least 0.3 a second before, first minute, all        3 against 22 days  x 0.75 (0.62 to 0.92)  p 0.365
+fixed limit, at least 0.3 a second before, first minute, strong     2 against 22 days  x 0.69 (0.57 to 0.84)  p 0.321
+moment 0, seconds after the earthquake, mine / jump, theirs; samples at the end of the scale
+  hawaii 2015-05-28T15:56 0.5/50 0.5 clipped 0  a second before 0.17 after 0.09 first minute 0.18
+  hawaii 2015-06-28T08:10 10.8/58 10.8 clipped 0  a second before 0.02 after 0.04 first minute 0.02
+  hawaii 2015-08-16T13:48 6.6/36 6.6 clipped 0  a second before 0.08 after 0.07 first minute 0.05
+  hawaii 2015-11-30T06:15 8.3/30 8.3 clipped 0  a second before 0.00 after 0.00 first minute 0.00
+  hawaii 2016-01-18T11:52 7.0/45 7.0 clipped 0  a second before 0.07 after 0.06 first minute 0.10
+  hawaii 2016-09-01T10:11 48.9/51 48.9 clipped 0  a second before 0.41 after 0.14 first minute 0.13
+  hawaii 2017-08-03T13:54 2.5/62 2.5 clipped 0  a second before 0.06 after 0.25 first minute 0.40
+  hawaii 2017-10-06T08:41 8.5/26 8.5 clipped 0  a second before 0.26 after 0.25 first minute 0.23
+  hawaii 2017-12-13T17:09 4.1/44 4.1 clipped 0  a second before 0.14 after 0.11 first minute 0.03
+  hawaii 2017-12-26T12:50 3.6/55 3.6 clipped 0  a second before 0.18 after 0.36 first minute 0.61
+  hawaii 2019-03-31T09:46 9.3/30 9.3 clipped 0  a second before 0.05 after 0.06 first minute 0.07
+  hawaii 2019-08-12T14:41 15.2/60 15.2 clipped 0  a second before 0.18 after 0.05 first minute 0.13
+  hawaii 2019-08-22T14:33 15.6/39 15.6 clipped 0  a second before 0.04 after 0.01 first minute 0.03
+  saipan 2015-09-06T02:50 29.7/23 30.7 clipped 0  a second before 2.76 after 2.49 first minute 2.60
+  saipan 2016-03-15T05:58 9.6/23 9.6 clipped 0  a second before 3.27 after 3.41 first minute 3.27
+  saipan 2018-08-28T22:35 33.6/32 33.6 clipped 0  a second before 0.13 after 0.72 first minute 1.42
+  saipan 2018-09-03T00:58 46.3/22 46.3 clipped 0  a second before 0.06 after 0.07 first minute 0.08
+  tinian 2014-08-15T18:06 20.1/25 20.1 clipped 0  a second before 0.07 after 0.17 first minute 0.42

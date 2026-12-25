@@ -6,6 +6,8 @@
 
 **That codas tell the current context is not new.** [WhaleLM](https://doi.org/10.1101/2024.10.31.621071) (Sharma et al. 2024, preprint) predicts it from sequences of codas with 72% accuracy, against 33% by chance. We missed this in the first version of the page. What is added here: open tables and programs, whole encounters held out, and one plain sign that does most of the work. Fast five-click codas before a dive are the subject of [W02](../../discoveries/dive.md). With all `5R` codas taken out, the rule is still right in 93% and 95%.
 
+*Added on 24 December 2026.* **Nor is it new that codas differ with the way down and up.** [Frantzis and Alexiadou (2008)](https://doi.org/10.1139/z07-114) followed 15 males for seven years. In feeding dives the kinds of their "Three plus" family were mainly used by whales going up or down, and other families at the surface or in company. They compare kinds of coda, and here one kind changes its tempo. We had missed the paper and have read only its abstract.
+
 **A lead, found after the score: which speed goes with which direction.** That `1+1+3` comes at several tempos is known: Sharma et al. name tempo categories, and [T-474](chorus-dive.md) saw groups near 0.8, 1.0 and 1.25 s in this table. Here a fast form of about 0.8 to 1.0 s and a slow form of about 1.1 to 1.6 s are told apart, and one whale uses both. The fast form goes with sinking and the slow one with rising, also at equal depth.
 
 **The fast form does not mean a dive.** At the birth of 2023 a group at the surface used it for hours. Whales that keep their depth are fast at the surface and slow while they hang 8 to 25 m below it.
@@ -63,7 +65,7 @@ Our own simulation had said that a medium link would be found only 72% of the ti
 
 - **Encounter by encounter** it is longer in exchanges coming up than going down in 6 of 6, by 0.32 s on average. Three of the six means for going down rest on one exchange each.
 - **Two forms, not one stretched call.** In all eight encounters with 40 or more of these codas, two humps fit the durations much better than one. The same holds inside five single whales, by their own codas. On sw100a all 13 of its own while sinking were fast and all 11 while rising were slow.
-- **In real dives the slow form is absent.** *Added on 24 December 2026.* "Going down" held two movements. On the descent of a deep dive none of the wearers' own 51 `1+1+3` lasted 0.925 s or more (six tags). While they sank gently near the surface 125 of 176 did. The slow codas of sw061b on the way down, half of its own, are all of the gentle kind. On the five tags that allow it the call lasts 0.69 to 0.78 s in real dives and 0.75 to 1.36 s elsewhere ([output](../../experiments/exchange-state/dives-output.txt)). A second agent, given the data and a description in words, pointed this out and got 51 and 123 of 174. These are the tags of the lead, looked at again.
+- **In real dives the slow form is absent.** *Added on 24 December 2026.* "Going down" held two movements. On the descent of a deep dive none of the wearers' own 51 `1+1+3` lasted 0.925 s or more (six tags). While they sank gently 125 of 176 did. The slow codas of sw061b on the way down, half of its own, are all of the gentle kind. On the five tags that allow it the call lasts 0.69 to 0.78 s in real dives and 0.75 to 1.36 s elsewhere ([output](../../experiments/exchange-state/dives-output.txt)). A second agent, given the data and a description in words, pointed this out and got 51 and 123 of 174. These are the tags of the lead, looked at again. *Corrected the same day after the maintainer's review:* we had written "gently near the surface". That is loose. 62 of the 176 were made below 30 m, 60 of them by sw061b, and 20 below 100 m, all by sw061b. Below 100 m they last 0.96 s on average, against 0.72 s in deep descents. **“Gently” is loose as well.** On sw061b 40 of these codas came while it swam down head first at 0.5 to 0.74 m/s, and 30 of the 40 were slow. The deep descents were steeper, 68° nose down or more, and faster, 0.77 m/s or more ([output](../../experiments/exchange-state/own-output.txt)). So these tags cannot tell whether the fast form goes with a deep dive or with any steep and fast way down. The 40 are two talks of one whale. Among them 3 of 7 were slow at 40 to 50° nose down and 15 of 17 at 20 to 30°.
 - **[T-1339](pressure-tempo.md) found no effect of depth on the length of a call.** It did not separate the way down from the way up. That may be why its groups went both ways.
 
 [Sharma et al. 2024](https://doi.org/10.1038/s41467-024-47221-8) describe tempo as one of the features that make up a coda. If the lead holds, tempo goes with what the whales are doing.
@@ -103,6 +105,16 @@ Does the duration of another whale's `1+1+3` help to forecast how fast the tagge
 
 With all calls and not one a minute, the duration makes the forecast slightly worse in both programs. So short codas go with a whale that is already going down. That they warn of it is not shown.
 
+**The wearer's own calls do not tell it either.** *Added on 24 December 2026 after a [check by @AnvarBakiyev](https://github.com/DenisSergeevitch/whales2human/pull/1895#issuecomment-8024822544), who asked it of the caller itself.* Each date is forecast from the others:
+
+| Forecast from the wearer's own `1+1+3` | @AnvarBakiyev, 128 decisions, 8 dates | [Our own program](../../experiments/exchange-state/own.py), 147 decisions, 7 dates |
+| --- | ---: | ---: |
+| Movement, pitch and depth | 0.099 | 0.113 |
+| The same and the duration | 0.100 | 0.112 |
+| The last 15 s of speed carried on | 0.107 | 0.120 |
+
+The duration changes the error by about 1%, and the sign hangs on four calls: with two pairs credited to two wearers left in, it makes our forecast 1% worse. A second agent got our numbers from a description in words. With links planted in rotated data @AnvarBakiyev judges a strong link unlikely, while a weak one stays open. Taken in the seconds before the call, own `1+1+3` last longer while rising on 4 of 4 dates there (+31%) and on 5 of 5 here (+28%, one of them with three codas each way). Part of that is the fast call of deep dives: without them it is +16% on 3 of 3 dates, and only +7% on sw061b and +3% on sw090a. These are the same spent dates.
+
 ## Trying to break it
 
 **A second agent recounted everything** from [a page of method in words](../../experiments/exchange-state/recount/METHOD.md), without our programs or results. It gets 95.6% and 90.5%, and it tried to break them ([output](../../experiments/exchange-state/recount/output.txt)).
@@ -139,4 +151,4 @@ After that: does the tempo change *before* the whale moves, and does a second wh
 
 ## Sources
 
-Codas: Assayag et al. and the Dominica Sperm Whale Project ([S19A](../../SOURCES.md#s19a-retagged-deployment)). Movement: Jacobs et al. ([S06](../../SOURCES.md#s06-depth-and-posture)), with the labels of @yesetsissenov ([#1632](https://github.com/DenisSergeevitch/whales2human/pull/1632)). The birth of 2023: Aluma et al., Project CETI and the Dominica Sperm Whale Project ([S05](../../SOURCES.md#s05-birth-encounter)). Published figures on context and dives, cited from the abstract and this project's notes, no data used: Sharma et al., WhaleLM ([S-WLM](../../SOURCES.md#s-wlm-whalelm-preprint)).
+Codas: Assayag et al. and the Dominica Sperm Whale Project ([S19A](../../SOURCES.md#s19a-retagged-deployment)). Movement: Jacobs et al. ([S06](../../SOURCES.md#s06-depth-and-posture)), with the labels of @yesetsissenov ([#1632](https://github.com/DenisSergeevitch/whales2human/pull/1632)). The birth of 2023: Aluma et al., Project CETI and the Dominica Sperm Whale Project ([S05](../../SOURCES.md#s05-birth-encounter)). Published figures on context and dives, cited from the abstract and this project's notes, no data used: Sharma et al., WhaleLM ([S-WLM](../../SOURCES.md#s-wlm-whalelm-preprint)). Codas of males by the phase of the dive, cited from the abstract: Frantzis and Alexiadou ([S-FA08](../../SOURCES.md#s-fa08-codas-of-males-in-context)).

@@ -58,16 +58,14 @@ def readers():
 
 
 def fenced(text):
-    """Code blocks of a page with the number of their first line."""
-    block = None
+    """Code blocks of a page with the number of their first line. A fence with a word opens a block, also inside one that was left open."""
+    block, shell = None, ("", "sh", "bash", "shell", "console", "zsh", "text")
     for n, line in enumerate(text.splitlines(), 1):
         m = re.match(r"\s*(`{3,}|~{3,})\s*(\S*)", line)
-        if m and block is None:
-            block, start, kind = [], n + 1, m[2].lower()
-        elif m:
-            if kind in ("", "sh", "bash", "shell", "console", "zsh", "text"):
+        if m:
+            if block is not None and kind in shell:
                 yield start, "\n".join(block)
-            block = None
+            block, start, kind = ([], n + 1, m[2].lower()) if block is None or m[2] else (None, 0, "")
         elif block is not None:
             block.append(line)
 

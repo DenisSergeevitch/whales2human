@@ -55,13 +55,21 @@ Both Pacific figures come from a [rebuild from the text](../experiments/from-wor
 
 The Pacific comparison shrinks to **86.3% versus 70.8%** when all 28 matched dates count equally. Nine dates favored the forecast, eighteen tied and one favored the peers. No separate Galápagos call met the matching conditions. The raw fraction includes many calls that were short enough to succeed at click nine regardless of their gaps.
 
+One Pacific comparison call appeared 15 times. With each row allowed
+[one use across both roles](closing-disjoint.md), at most 71 pairs fit.
+In every such set the side that slowed has 6 to 10 more endings within
+two clicks. Without both field efforts below, one pair carries the
+minimum of +1 in 41 pairs.
+
 Split by vocal clan, the Pacific advantage over peers comes from two field efforts: Palindrome calls from Galápagos in 2013 (42/42 against 32.00) and Short calls from Ogasawara in 2007–2008 (8/11 against 0.83). Everything else scores 64/66 against 64.00, and Rapid-Increasing ties its peers at 17/18 against 17.00. This re-splits the same rows ([T-46](../theories/failed/clan-shared-ending.md), [#46](https://github.com/DenisSergeevitch/whales2human/pull/46)).
 
 The [retagged Dominica reproduction](closing-retagged.md) preserved the frozen rule on the same encounters and passed its preregistered date-robustness criteria. It supports annotation reproducibility, not independent biological replication.
 
 We can forecast how the annotation ends. Consistent rules for cutting a recording into calls could help generate the result. A tenth of a second is a useful threshold to test. We have no evidence for a strict biological boundary or a word meaning “finished.”
 
-A [voice check](../theories/current/closing-voice.md) compared the pulse spacing of the clicks after the gap with the coda's earlier clicks. It found no focal tail beyond 0.10 ms from the caller's own spacing and none attributable to a companion alone; it could have missed one in 26 of 30 focal events because companions share the caller's spacing. Whether the forecast counts the caller's own clicks stays open.
+[Hunting buzzes](../theories/current/ending-without-listener.md) run at about 18 ms, so step 3 above passes over most of them. With any opening up to 60 ms the limit of 100 ms was right in 91% off Dominica, against 52% from the number of clicks alone, which is not the comparison with similar calls used here. But a buzz ends there by definition at the first gap of 0.2785 s, so this is mostly a forecast of the cut and not of the whale's stop. Off Norway it did not pass, and the planned main form, in units of the whale's own pace, passed in neither place. The counts on this page stand. But a slowdown before the end does not by itself show a signal to listeners.
+
+A [voice check](../theories/current/closing-voice.md) compared the pulse spacing of the clicks after the gap with the coda's earlier clicks. It found no focal tail beyond 0.10 ms from the caller's own spacing and none attributable to a companion alone; it could have missed one in 26 of 30 focal events because companions share the caller's spacing. Whether the forecast counts the caller's own clicks stays open. [The sound of 16 forecasts](../theories/current/ending-sound.md), all from one tag on one day, shows clicks after the gap that have the shape of the caller's earlier ones. It also holds two clicks of quieter whales that nobody marked, one of them after the last mark. The forecast is right in all 16, with these clicks or without them.
 
 A [learned stopping model](../theories/failed/w01-count-clock.md) that already sees the current gap's length, through elapsed time before and after it, gained nothing stable from the 100 ms threshold on held-out Pacific dates (−0.050 and +0.026 bits per coda; both intervals include zero). That tests the threshold as a feature, not the matched-peer comparison above.
 
