@@ -1,0 +1,10 @@
+all 12 tags slope -0.420, se 0.0143, gaps 117641, pieces 1433
+without tag 14 slope -0.437, se 0.0170, gaps 90470, pieces 1105
+tag 2 50 whole -0.232 first ten -0.040
+tag 7 15 whole -0.505 first ten -0.262
+tag 10 96 whole -0.202 first ten +0.022
+tag 11 35 whole -0.256 first ten -0.047
+tag 12 22 whole -0.163 first ten +0.163
+tag 13 85 whole -0.370 first ten -0.112
+tag 15 17 whole -0.415 first ten -0.117
+mean whole -0.306, first ten -0.056

@@ -1,0 +1,4 @@
+rate x 1 {'fall': 0.03, 'halving excluded': 0.97}
+rate x 0.8 {'fall': 0.545, 'halving excluded': 0.455}
+rate x 0.68 {'fall': 0.96, 'halving excluded': 0.04}
+rate x 0.5 {'fall': 1.0}
