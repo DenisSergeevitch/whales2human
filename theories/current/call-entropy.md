@@ -43,6 +43,8 @@ A rule "after A comes B" makes a record that differs from itself read backward. 
 
 **Dominica is undecided, corrected after review.** The first version gave p = .035 and read it as no direction. It had two faults. The letters come from k-means, and the result hangs on its random start: over 40 starts p lies below .025 in 18, as @DenisSergeevitch found. And S19A spells some dates twice, which made 17 days of 14 and let two tags of one day in, as @abarsegov found. With the dates parsed, and with all callers of a day turned round together, p lies below .025 in 15 of 40 starts. These are the only sequences with known callers. So a direction there is neither shown nor excluded, and slow drift within a day could make one. In the Pacific all 40 starts give p between .20 and .91.
 
+*Added 24 December 2026 ([T-2618](number-two.md)):* on 2 March 2015 the caller numbers of S19A start again in each conversation, and "one caller at a time" here joins a number over the whole day. With each number read inside one conversation, 1,690 of 2,930 calls are left. Order still takes 0.271 bits beyond repeats (0.222 above, p .005 both times), and forward against backward gives p .30 in place of .024 at seed 1. The Pacific rows have no caller numbers and do not change.
+
 ## What the order is made of
 
 Looked at after the score.

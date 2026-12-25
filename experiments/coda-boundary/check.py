@@ -93,7 +93,7 @@ def cases(recs):
             if late(a) or late(b[-1]) or late(nxt[0]):
                 continue
             out.append(dict(tag=a["tag"], line=a["line"], change=a["kind"] != p["kind"],
-                            wearer=nxt[0]["role"] == 1))
+                            wearer=nxt[0]["role"] == 1, a=a, p=p, seq=seq))
     return out
 
 

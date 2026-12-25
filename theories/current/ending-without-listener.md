@@ -61,7 +61,7 @@ We call an end steady if each of its last four gaps is longer than the one befor
 
 Dates count from one call on, whales from five buzzes on, which leaves 22 of the 27 off Norway.
 
-But people marked the calls and a program the buzzes, and a lost click breaks the steps. The one whale off the Azores is steady in 71%, like the calls of the Pacific, where five of the ten dates have a single call. 43 of the 74 long calls off Dominica come from one date. And short calls are not steady: 9 of the 41 with 9 to 15 clicks.
+But people marked the calls and a program the buzzes, and a lost click breaks the steps. The sound of 16 of the long calls is public. A search by the shape of the click [finds every marked click and two more](ending-sound.md), both close to a click of a louder whale. With them all 16 ends are steady, by the marks 15. The buzz tables cannot be checked in this way. The one whale off the Azores is steady in 71%, like the calls of the Pacific, where five of the ten dates have a single call. 43 of the 74 long calls off Dominica come from one date. And short calls are not steady: 9 of the 41 with 9 to 15 clicks.
 
 **[Next test](../../experiments/ending-without-listener/next.md), its rules fixed now:** one program marks the clicks of both, in recordings not used here. The lead holds if at least 60% of the long calls are steady and less than half of the buzzes, each with its whole interval. It fails if the buzzes reach the share of the calls.
 

@@ -110,6 +110,9 @@ Pooled `A-B-A` return is positive (`+0.0285`, `p = 0.0030`; raw-pooled `p = 0.00
 | `S04 by-role` (`COUNT` / `RHYTHM_DET`) | Insufficient | 1 / 2 | 40 / 53 | 8.40 / 20.03 | 1.0000 | Only 1–2 qualifying days |
 
 **Frozen Verdict (Primary Test 2a — `S19A` exploratory reanalysis): `No direction detected`.**
+
+*Added 24 December 2026 ([T-2618](number-two.md)):* `by-Whale` joins a number over the whole tag. Read inside one conversation, the test keeps 257 of 376 click-count steps and prints the same answer (`p = 0.36` and `0.33`), but **that says little, because the power is gone.** With the check of Diagnostic D4 on the renamed sequences, a rule at `q = 30%` in `COUNT` is found in `30%` of tables (here `83%`), and one at `q = 25%` in `RHYTHM_DET` in `66%` (here `93%`). So with numbers that are valid inside one conversation only, whether these callers have a direction **cannot be told**. The codas of whales without the tag fall from 850 to 420, and what is left is mostly the wearers. The power check was asked for by @DenisSergeevitch in his [review](https://github.com/DenisSergeevitch/whales2human/pull/2618#pullrequestreview-6494888964); before it this note called the *no* unchanged.
+
 Replacing `k-means` with deterministic alphabets eliminates the `p = 0.002..0.185` seed instability reported in `T-1805`: every single-caller variant sits in the null (`p = 0.256` to `0.443`; blind verifier `0.259` to `0.435`). **Power limits ([Diagnostic D4](#64-d4-empirical-length-directional-power-curves)):** this null rules out only strong directed rules (`93%` power at `q = 25%` in `by-Whale RHYTHM_DET` and `83%` at `q = 30%` in `by-Whale COUNT`); power is only **`20%` for a `10%` rule** in Dominica callers by rhythm and **`18%` for a `30%` rule** in `Focal == 1` click counts (`7` days, `204` transitions), so weak or moderate single-caller direction is not excluded.
 
 ### 4.2 Test 2b: Three catalogues outside `S02`
