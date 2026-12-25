@@ -140,10 +140,10 @@ def name(h):
     return np.array(out)
 
 
-def behaviours(features):
-    """One label per second and tag, from the best of three fits to all tags."""
+def behaviours(features, fit_to):
+    """One label per second and tag, from the best of three fits to all tags as they are in fit_to."""
     X = [steps(f) for f in features]
-    h = max((fit(X, seed) for seed in range(3)), key=lambda h: h["L"])
+    h = max((fit([steps(f) for f in fit_to], seed) for seed in range(3)), key=lambda h: h["L"])
     for f, x in zip(features, X):
         z = (x - h["mu0"]) / h["sd"]
         e = -.5 * (((z[:, None] - h["mu"]) ** 2 / h["va"]).sum(2) + np.log(h["va"]).sum(1))

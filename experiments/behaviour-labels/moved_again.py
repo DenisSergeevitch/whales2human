@@ -72,11 +72,11 @@ def mark(P, g):
 
 def main(folder):
     card = {t: [] for t in labels.TAGS}
-    for r in csv.DictReader(open(labels.HERE / "bouts.csv")):
+    for r in csv.DictReader(open(labels.HERE / "bouts-2.csv")):
         if r["tag_position"] == "moved":
             card[r["tag"]].append((int(r["start_s"]), int(r["end_s"])))
     total = np.zeros(4)
-    print("tag, hours marked here, hours moved in bouts.csv, both, hours 7.5 to 15 degrees off | steps: last second before, first second after, degrees")
+    print("tag, hours marked here, hours moved in bouts-2.csv, both, hours 7.5 to 15 degrees off | steps: last second before, first second after, degrees")
     for tag in sorted(labels.TAGS):
         on, P, g = load(folder, tag)
         steps, marked, tilted = mark(P, g)

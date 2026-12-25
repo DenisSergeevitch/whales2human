@@ -33,6 +33,6 @@ for s in ax.spines.values():
 fig.legend(*ax.get_legend_handles_labels(), loc="upper left", bbox_to_anchor=(.2, .925), ncol=4, frameon=False, handlelength=1, columnspacing=1.6)
 fig.text(.02, .955, "Eighteen tagged whales: most time in deep dives, rest in seven", fontsize=12, weight="bold")
 fig.text(.02, .02, "* presumed young.  † its deep dives fell in hours where the tag had moved: 64% deep over all its hours.\n"
-         "Whole files add marked hours, 6.6 h before attachment and 51.5 h after release.", fontsize=8, color=SOFT)
+         "Whole files add marked hours, 6.6 h before attachment and 51.4 h after release.", fontsize=8, color=SOFT)
 fig.subplots_adjust(left=.21, right=.93, top=.89, bottom=.11)
 fig.savefig(pathlib.Path(__file__).parent / "budget.png")

@@ -118,7 +118,7 @@ def tags(folder, click_file, coda_file):
                 clicks[name.strip('"')].append(float(t))
     for r in csv.DictReader(open(pinned(coda_file, SHA["codas"]))):
         codas[r["Tag"][2:]].append((float(r["TsTo"]), r["Focal"]))
-    for r in csv.DictReader(open(L.HERE / "bouts.csv")):
+    for r in csv.DictReader(open(L.HERE / "bouts-2.csv")):
         bouts[r["tag"]].append(r)
     count, silent, dives_all, early, late, resting = collections.Counter(), 0, 0, 0, {}, []
     for tag, where in L.TAGS.items():

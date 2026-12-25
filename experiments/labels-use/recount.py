@@ -1,4 +1,4 @@
-"""Second count of the main numbers from bouts.csv and dives.csv alone, written apart from budget.py: no arrays, exact seconds.
+"""Second count of the main numbers from bouts-2.csv and dives.csv alone, written apart from budget.py: no arrays, exact seconds.
 
     python3 recount.py BOUTS_CSV"""
 import collections, csv, pathlib, statistics as st, sys

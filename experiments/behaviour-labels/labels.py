@@ -16,7 +16,7 @@ BEHAVIOUR = ["unlabelled", "level_at_surface", "drift_rest"]
 POSITION = ["ok", "moved", "unknown"]
 STROKE_DEG = 2.5        # smallest stroke, degrees peak to peak
 TILT_DEG = 15           # a whale level at the surface reads near 0. More than this, or such a step, marks a moved tag
-TAGS = {r["tag"]: r for r in csv.DictReader(open(HERE / "deployments.csv"))}
+TAGS = {r["tag"]: r for r in csv.DictReader(open(HERE / "deployments-2.csv"))}      # deployments.csv is the first version
 date = lambda tag: tag[2:4] + "_" + tag[5:8]        # year and day of year
 
 

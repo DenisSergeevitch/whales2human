@@ -95,13 +95,13 @@ sw15_061b,bottom,raw,730.87,0,0,0,0,0,0,8562
 sw15_061b,ascent,raw,405.25,0,0,0,1,195,563,2108
 sw15_061c,level at surface,corrected,0.45,2492,1643,12,136,0,0,0
 sw15_061c,"surface, no label",corrected,0.50,316,101,83,97,37,0,0
-sw15_061c,"shallow, no label",corrected,8.87,0,0,0,0,317,14,0
+sw15_061c,"shallow, no label",corrected,9.21,0,0,0,0,317,75,0
 sw15_061c,descent,corrected,358.80,0,0,0,0,221,690,2396
 sw15_061c,bottom,corrected,597.56,0,0,0,0,0,0,10406
 sw15_061c,ascent,corrected,302.85,0,0,0,0,228,726,1828
 sw15_061c,level at surface,raw,0.04,3530,609,48,96,0,0,0
 sw15_061c,"surface, no label",raw,0.09,351,78,60,102,43,0,0
-sw15_061c,"shallow, no label",raw,8.18,0,0,0,19,299,13,0
+sw15_061c,"shallow, no label",raw,8.52,0,0,0,19,299,74,0
 sw15_061c,descent,raw,358.64,0,0,0,1,222,689,2395
 sw15_061c,bottom,raw,598.33,0,0,0,0,0,0,10406
 sw15_061c,ascent,raw,302.51,0,0,0,1,229,725,1827
@@ -129,12 +129,12 @@ sw15_078b,"shallow, no label",raw,12.84,0,0,0,4,1387,0,0
 sw15_078b,descent,raw,340.13,0,0,0,2,69,242,768
 sw15_078b,bottom,raw,621.58,0,0,0,0,0,0,3913
 sw15_078b,ascent,raw,321.31,0,0,0,2,87,207,605
-sw15_078c,level at surface,corrected,0.68,1126,2195,673,6,0,0,0
-sw15_078c,"surface, no label",corrected,0.70,380,519,110,116,39,0,0
+sw15_078c,level at surface,corrected,0.68,1126,2198,673,6,0,0,0
+sw15_078c,"surface, no label",corrected,0.70,380,517,112,116,39,0,0
 sw15_078c,descent,corrected,374.14,0,0,0,0,289,922,3399
 sw15_078c,bottom,corrected,638.00,0,0,0,0,0,0,12775
 sw15_078c,ascent,corrected,368.41,0,0,0,0,312,726,2704
-sw15_078c,level at surface,raw,0.08,3631,362,2,5,0,0,0
+sw15_078c,level at surface,raw,0.08,3634,362,2,5,0,0,0
 sw15_078c,"surface, no label",raw,0.05,892,103,36,100,33,0,0
 sw15_078c,descent,raw,373.24,0,0,0,5,287,924,3394
 sw15_078c,bottom,raw,638.43,0,0,0,0,0,0,12775
@@ -259,12 +259,12 @@ sw16_133a,bottom,raw,561.62,0,0,0,0,0,102,11781
 sw16_133a,ascent,raw,282.98,0,0,0,1,250,534,1356
 sw16_133b,level at surface,corrected,1.78,1842,998,1564,2550,976,0,0
 sw16_133b,"surface, no label",corrected,1.59,476,322,746,843,105,0,0
-sw16_133b,"shallow, no label",corrected,62.86,0,0,0,0,628,1001,0
+sw16_133b,"shallow, no label",corrected,63.09,0,0,0,0,628,1006,0
 sw16_133b,descent,corrected,124.04,0,0,0,0,164,524,120
 sw16_133b,ascent,corrected,123.97,0,0,0,0,91,244,98
 sw16_133b,level at surface,raw,1.42,2712,541,1657,2216,804,0,0
 sw16_133b,"surface, no label",raw,1.26,768,245,901,493,85,0,0
-sw16_133b,"shallow, no label",raw,62.46,0,0,0,4,630,995,0
+sw16_133b,"shallow, no label",raw,62.79,0,0,0,4,630,1000,0
 sw16_133b,descent,raw,123.73,0,0,0,1,163,525,119
 sw16_133b,ascent,raw,123.62,0,0,0,2,90,244,97
 sw16_134a,level at surface,corrected,0.06,1751,1,0,0,0,0,0

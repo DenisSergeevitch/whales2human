@@ -19,7 +19,7 @@ sw14_119a,before,surface,unlabelled,255
 sw14_119a,before,surface,level_at_surface,90
 sw14_119a,before,surface,drift_rest,352
 sw14_119a,after,surface,unlabelled,6156
-sw14_119a,after,bottom,unlabelled,1682
+sw14_119a,after,bottom,unlabelled,1626
 sw14_119a,after,ascent,unlabelled,178
 sw14_119b,after,surface,unlabelled,7274
 sw14_119b,after,ascent,unlabelled,1963
@@ -27,13 +27,13 @@ sw15_061b,after,surface,unlabelled,6496
 sw15_061b,after,bottom,unlabelled,1650
 sw15_061b,after,ascent,unlabelled,185
 sw15_061c,after,surface,unlabelled,1697
-sw15_061c,after,shallow,unlabelled,781
+sw15_061c,after,shallow,unlabelled,720
 sw15_078a,after,surface,unlabelled,5404
 sw15_078a,after,bottom,unlabelled,2487
 sw15_078a,after,ascent,unlabelled,186
 sw15_078b,before,surface,unlabelled,273
 sw15_078b,before,surface,level_at_surface,369
-sw15_078c,after,surface,unlabelled,6414
+sw15_078c,after,surface,unlabelled,6411
 sw15_078c,after,surface,level_at_surface,1228
 sw15_078c,after,shallow,unlabelled,21
 sw15_085a,after,surface,unlabelled,3155
@@ -74,8 +74,7 @@ sw16_115a,after,surface,level_at_surface,2858
 sw16_115b,after,surface,unlabelled,4269
 sw16_115b,after,surface,level_at_surface,251
 sw16_115b,after,surface,drift_rest,1651
-sw16_115b,after,bottom,unlabelled,34
-sw16_115b,after,ascent,unlabelled,381
+sw16_115b,after,ascent,unlabelled,127
 sw16_133a,after,surface,unlabelled,3015
 sw16_133a,after,surface,level_at_surface,2104
 sw16_133a,after,surface,drift_rest,1080
@@ -85,8 +84,8 @@ sw16_133b,before,surface,unlabelled,532
 sw16_133b,before,surface,level_at_surface,1811
 sw16_133b,after,surface,unlabelled,5179
 sw16_133b,after,surface,level_at_surface,10898
-sw16_133b,after,shallow,unlabelled,546
+sw16_133b,after,shallow,unlabelled,541
 sw16_134a,after,surface,unlabelled,2738
 sw16_134a,after,surface,level_at_surface,9603
-sw16_134a,after,bottom,unlabelled,467
+sw16_134a,after,bottom,unlabelled,192
 sw16_134a,after,ascent,unlabelled,172

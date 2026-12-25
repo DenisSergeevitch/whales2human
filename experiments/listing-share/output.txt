@@ -61,7 +61,7 @@ RECORD: first and last second of the dives. Listed are tags where any sample bel
   dives of  5 s or more:                 0-2 m 23/263  2-200 m 777/840  200-400 m 38/63  >400 m 0/199
   dives of 30 s or more:                 0-2 m 23/263  2-200 m 777/840  200-400 m 38/63  >400 m 0/199
   depth smoothed over 5 s on every tag: 0-2 m 23/263  2-200 m 777/840  200-400 m 38/63  >400 m 0/199
-  only while T-1632 has it on a whale:  0-2 m 23/263  2-200 m 771/834  200-400 m 38/63  >400 m 0/199
+  only while T-1632 has it on a whale:  0-2 m 23/263  2-200 m 773/836  200-400 m 38/63  >400 m 0/199
 
 BLIND SPOT: hours of the listening tag with both tags on a whale, and how many of them have the second tag above 2 m or below 400 m, where it lists little itself
   0-2 m 15.0 of 19.3 h (78%)  2-200 m 7.8 of 17.9 h (44%)  200-400 m 4.9 of 7.8 h (63%)  >400 m 40.9 of 49.3 h (83%)
