@@ -128,13 +128,13 @@ A [second program](../../experiments/next-call/check.py) without places asks som
 
 ## Checks
 
-A second agent of the same model ran the programs again and got the same outputs. It then wrote its [own program](../../experiments/next-call/review_check.py) from the plan ([output](../../experiments/next-call/review_check.txt)):
+A second agent of the same model ran the programs again and got the same outputs. The two long runs on made-up data were repeated after the review. Made-up lists: identical. Made-up sound: every number the same, but the first block of our file had been printed before two describing rows were added to the program. The [file](../../experiments/next-call/plant-made-up.txt) now has them. The reviewer then wrote its [own program](../../experiments/next-call/review_check.py) from the plan ([output](../../experiments/next-call/review_check.txt)):
 
 - From the 74,145 raw answers it gets the same losses to 0.1% and the same 18 verdicts.
 - 24 of the 328 sound files, fetched and planted again: 6,426 answers, none different.
 - Planting in the sound itself, and the count of the authors' list with its own search for places: see above. The verdicts are the same.
 
-It used our network and our clips. It did not write a finder of its own.
+The reviewer used our network and our clips and did not write a finder of its own.
 
 ## Corrected after review
 
