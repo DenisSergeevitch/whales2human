@@ -95,6 +95,8 @@ We found this after the score. Three readings fit, and these data cannot tell th
 - A silence that ends together with the calls would be missed by the planned measure. In the playbacks the sound lasted 15 minutes.
 - One count from after the visits was seen by mistake before the plan. [The plan](../../experiments/killer-whale-visits/plan.md#what-was-already-seen) says which.
 
+[T-2801](fishing-ship-neighbours.md) asked the same question where people watch, at fishing ships off Chile. There too no clear reaction is seen over days: 10% of the sperm whale notes missing (−3 to +22%), and leaving after a third of the visits stays possible. The two studies share no animal, place or method.
+
 ## What would settle it
 
 - **For this recorder: the log behind the drawings.** Scripps has the exact start, end and type of every bout. With it the days are certain, and the periods without a drawing (mid-2014 to 2015, summer 2017) are filled. Then the same rule can be run again. It would still be about mostly fish-eating killer whales.

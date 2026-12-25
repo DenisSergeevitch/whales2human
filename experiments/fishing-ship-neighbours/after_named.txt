@@ -1,0 +1,46 @@
+1. Lines with a bird note only
+bird lines: arrival line                                   arrivals   80  noted 0.53  expected 0.46  missing -0.14 (-0.43 to +0.09)
+bird lines: next lines, all                                arrivals   87  noted 0.44  expected 0.49  missing +0.09 (-0.07 to +0.24)
+bird lines: next lines, clear                              arrivals   75  noted 0.38  expected 0.48  missing +0.22 (+0.03 to +0.41)
+bird lines: next lines, with                               arrivals   51  noted 0.50  expected 0.49  missing -0.01 (-0.26 to +0.21)
+2. Roles exchanged: sperm whales come to a ship where killer whales had been; are killer whales noted less?
+roles exchanged: arrival line                              arrivals   89  noted 0.54  expected 0.45  missing -0.19 (-0.56 to +0.08)
+roles exchanged: next lines, all                           arrivals   77  noted 0.37  expected 0.33  missing -0.12 (-0.41 to +0.14)
+roles exchanged: next lines, clear                         arrivals   71  noted 0.28  expected 0.31  missing +0.09 (-0.30 to +0.41)
+roles exchanged: next lines, with                          arrivals   56  noted 0.50  expected 0.40  missing -0.26 (-0.65 to +0.02)
+3. By period
+2013 to 2017: arrival line                                 arrivals   50  noted 0.70  expected 0.58  missing -0.21 (-0.49 to +0.05)
+2013 to 2017: next lines, all                              arrivals   37  noted 0.54  expected 0.57  missing +0.04 (-0.14 to +0.22)
+2013 to 2017: next lines, clear                            arrivals   33  noted 0.54  expected 0.56  missing +0.04 (-0.16 to +0.23)
+2013 to 2017: next lines, with                             arrivals   27  noted 0.59  expected 0.57  missing -0.03 (-0.36 to +0.36)
+2018 to 2022: arrival line                                 arrivals   78  noted 0.49  expected 0.36  missing -0.34 (-0.66 to -0.03)
+2018 to 2022: next lines, all                              arrivals   70  noted 0.32  expected 0.35  missing +0.09 (-0.11 to +0.21)
+2018 to 2022: next lines, clear                            arrivals   69  noted 0.23  expected 0.34  missing +0.30 (+0.08 to +0.44)
+2018 to 2022: next lines, with                             arrivals   46  noted 0.50  expected 0.39  missing -0.27 (-0.77 to -0.01)
+4. No regression: each arrival against comparison lines of the same trip with the same note at the last line before
+   same all    arrivals 127 in 47 trips: noted 0.57, comparison 0.43, difference +0.15 (+0.06 to +0.22)
+   next all    arrivals 106 in 46 trips: noted 0.40, comparison 0.41, difference -0.01 (-0.06 to +0.04)
+   next clear  arrivals 101 in 46 trips: noted 0.33, comparison 0.36, difference -0.03 (-0.08 to +0.02)
+5. Made-up notes, 200 runs each. Part of the lines without killer whales is not watched (single lines, or stretches of three on average).
+   Whales leave for 72 h at a share of the arrivals. How often a run looks like the real notes in: all next lines at most +0.11, lines without
+   killer whales at least +0.24, arrival line at most -0.24, all three
+   not watched 0.00 by line    leave 0.00: mean missing all +0.02 clear +0.02 with +0.02 arrival line +0.01 late +0.01 mirror +0.01 | like the real ones: 86% 2% 0%, all three 0% | {'FEWER, CAUSE OPEN': '2%', 'MORE': '2%', 'NO': '91%', 'YES': '5%'}
+   not watched 0.00 by line    leave 0.25: mean missing all +0.19 clear +0.19 with +0.22 arrival line +0.24 late -0.02 mirror +0.05 | like the real ones: 18% 30% 0%, all three 0% | {'FEWER, CAUSE OPEN': '14%', 'NO': '33%', 'UNDECIDED': '8%', 'YES': '45%'}
+   not watched 0.00 by line    leave 0.33: mean missing all +0.26 clear +0.24 with +0.30 arrival line +0.31 late -0.03 mirror +0.06 | like the real ones: 6% 55% 0%, all three 0% | {'FEWER, CAUSE OPEN': '14%', 'NO': '16%', 'UNDECIDED': '11%', 'YES': '59%'}
+   not watched 0.00 by line    leave 0.50: mean missing all +0.41 clear +0.39 with +0.46 arrival line +0.47 late -0.05 mirror +0.09 | like the real ones: 0% 90% 0%, all three 0% | {'FEWER, CAUSE OPEN': '20%', 'NO': '1%', 'UNDECIDED': '2%', 'YES': '76%'}
+   not watched 0.25 by line    leave 0.00: mean missing all -0.03 clear +0.07 with -0.23 arrival line -0.33 late +0.02 mirror +0.01 | like the real ones: 90% 10% 71%, all three 2% | {'FEWER, CAUSE OPEN': '0%', 'MORE': '10%', 'NO': '86%', 'UNDECIDED': '2%', 'YES': '2%'}
+   not watched 0.25 by line    leave 0.25: mean missing all +0.15 clear +0.23 with +0.01 arrival line -0.02 late -0.02 mirror +0.06 | like the real ones: 34% 48% 6%, all three 0% | {'FEWER, CAUSE OPEN': '6%', 'NO': '40%', 'UNDECIDED': '29%', 'YES': '25%'}
+   not watched 0.25 by line    leave 0.33: mean missing all +0.22 clear +0.28 with +0.10 arrival line +0.08 late -0.03 mirror +0.08 | like the real ones: 20% 63% 0%, all three 0% | {'FEWER, CAUSE OPEN': '10%', 'NO': '23%', 'UNDECIDED': '27%', 'YES': '40%'}
+   not watched 0.25 by line    leave 0.50: mean missing all +0.37 clear +0.41 with +0.31 arrival line +0.29 late -0.06 mirror +0.10 | like the real ones: 0% 89% 0%, all three 0% | {'FEWER, CAUSE OPEN': '12%', 'NO': '3%', 'UNDECIDED': '14%', 'YES': '72%'}
+   not watched 0.40 by line    leave 0.00: mean missing all -0.07 clear +0.12 with -0.46 arrival line -0.66 late +0.02 mirror +0.01 | like the real ones: 92% 24% 98%, all three 17% | {'MORE': '13%', 'NO': '82%', 'UNDECIDED': '4%', 'YES': '2%'}
+   not watched 0.40 by line    leave 0.25: mean missing all +0.11 clear +0.26 with -0.18 arrival line -0.29 late -0.03 mirror +0.08 | like the real ones: 47% 62% 60%, all three 10% | {'FEWER, CAUSE OPEN': '3%', 'MORE': '0%', 'NO': '46%', 'UNDECIDED': '34%', 'YES': '16%'}
+   not watched 0.40 by line    leave 0.33: mean missing all +0.17 clear +0.30 with -0.08 arrival line -0.16 late -0.04 mirror +0.09 | like the real ones: 29% 72% 32%, all three 4% | {'FEWER, CAUSE OPEN': '6%', 'NO': '30%', 'UNDECIDED': '42%', 'YES': '22%'}
+   not watched 0.40 by line    leave 0.50: mean missing all +0.33 clear +0.42 with +0.17 arrival line +0.12 late -0.07 mirror +0.11 | like the real ones: 7% 90% 4%, all three 0% | {'FEWER, CAUSE OPEN': '14%', 'NO': '3%', 'UNDECIDED': '28%', 'YES': '56%'}
+   not watched 0.25 by stretch leave 0.00: mean missing all -0.02 clear +0.05 with -0.18 arrival line -0.17 late +0.01 mirror +0.01 | like the real ones: 90% 8% 28%, all three 0% | {'FEWER, CAUSE OPEN': '1%', 'MORE': '6%', 'NO': '86%', 'UNDECIDED': '3%', 'YES': '4%'}
+   not watched 0.25 by stretch leave 0.25: mean missing all +0.16 clear +0.22 with +0.05 arrival line +0.09 late -0.03 mirror +0.03 | like the real ones: 36% 46% 1%, all three 0% | {'FEWER, CAUSE OPEN': '4%', 'NO': '42%', 'UNDECIDED': '28%', 'YES': '26%'}
+   not watched 0.25 by stretch leave 0.33: mean missing all +0.22 clear +0.27 with +0.13 arrival line +0.18 late -0.04 mirror +0.05 | like the real ones: 18% 59% 0%, all three 0% | {'FEWER, CAUSE OPEN': '8%', 'NO': '20%', 'UNDECIDED': '36%', 'YES': '36%'}
+   not watched 0.25 by stretch leave 0.50: mean missing all +0.38 clear +0.40 with +0.33 arrival line +0.36 late -0.07 mirror +0.07 | like the real ones: 0% 90% 0%, all three 0% | {'FEWER, CAUSE OPEN': '12%', 'NO': '2%', 'UNDECIDED': '17%', 'YES': '70%'}
+   not watched 0.40 by stretch leave 0.00: mean missing all -0.06 clear +0.08 with -0.33 arrival line -0.31 late +0.02 mirror +0.00 | like the real ones: 89% 16% 62%, all three 5% | {'MORE': '7%', 'NO': '80%', 'UNDECIDED': '10%', 'YES': '2%'}
+   not watched 0.40 by stretch leave 0.25: mean missing all +0.13 clear +0.24 with -0.09 arrival line -0.02 late -0.04 mirror +0.04 | like the real ones: 45% 53% 10%, all three 1% | {'FEWER, CAUSE OPEN': '2%', 'NO': '37%', 'UNDECIDED': '43%', 'YES': '18%'}
+   not watched 0.40 by stretch leave 0.33: mean missing all +0.19 clear +0.29 with +0.01 arrival line +0.08 late -0.06 mirror +0.05 | like the real ones: 27% 68% 4%, all three 0% | {'FEWER, CAUSE OPEN': '4%', 'NO': '24%', 'UNDECIDED': '46%', 'YES': '26%'}
+   not watched 0.40 by stretch leave 0.50: mean missing all +0.35 clear +0.42 with +0.23 arrival line +0.28 late -0.09 mirror +0.07 | like the real ones: 6% 87% 0%, all three 0% | {'FEWER, CAUSE OPEN': '6%', 'NO': '4%', 'UNDECIDED': '32%', 'YES': '58%'}

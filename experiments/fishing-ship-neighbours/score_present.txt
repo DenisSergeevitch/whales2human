@@ -1,0 +1,12 @@
+all     arrivals  107  sperm whales noted 0.399  expected 0.448  missing +0.11 (-0.02 to +0.23), 95% above +0.00
+clear   arrivals  102  sperm whales noted 0.335  expected 0.440  missing +0.24 (+0.09 to +0.38), 95% above +0.12
+with    arrivals   74  sperm whales noted 0.530  expected 0.467  missing -0.13 (-0.39 to +0.09), 95% above -0.35
+near    arrivals   68  sperm whales noted 0.510  expected 0.482  missing -0.06 (-0.27 to +0.13), 95% above -0.23
+bird    arrivals   67  sperm whales noted 0.465  expected 0.531  missing +0.12 (-0.03 to +0.27), 95% above +0.00
+same    arrivals  128  sperm whales noted 0.570  expected 0.447  missing -0.28 (-0.51 to -0.07), 95% above -0.46
+late    arrivals  117  sperm whales noted 0.377  expected 0.409  missing +0.08 (-0.08 to +0.21), 95% above -0.05
+mirror  arrivals   81  sperm whales noted 0.374  expected 0.434  missing +0.14 (-0.09 to +0.31), 95% above -0.05
+VERDICT over the next 72 h: NO | at the arrival line: MORE
+without the ship with most arrivals (36 of 107): missing +0.11 (-0.05 to +0.26) NO; arrival line -0.28 (-0.59 to -0.04) MORE
+without the year with most arrivals (21 of 107): missing +0.13 (-0.02 to +0.27) NO; arrival line -0.27 (-0.55 to -0.05) MORE
+without the trip with most arrivals (7 of 107): missing +0.10 (-0.05 to +0.24) NO; arrival line -0.27 (-0.53 to -0.06) MORE

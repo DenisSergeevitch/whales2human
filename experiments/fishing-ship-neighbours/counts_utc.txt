@@ -1,0 +1,10 @@
+trips 134 lines 7862 watched 5276
+killer whale arrivals after two or more watched lines in 48 h 267
+next   arrivals    index lines 107 trips 47 ships 7 lines scored 405 without killer whales 282 within 20 km 106 with a bird 213
+next   comparison  index lines 967 trips 58 ships 7 lines scored 4338 without killer whales 3693 within 20 km 1551 with a bird 1924
+same   arrivals    index lines 128 trips 48 ships 7 lines scored 128 without killer whales 0 within 20 km 128 with a bird 80
+same   comparison  index lines 1066 trips 61 ships 7 lines scored 1066 without killer whales 1066 within 20 km 1066 with a bird 470
+late   arrivals    index lines 117 trips 46 ships 7 lines scored 478 without killer whales 380 within 20 km 53 with a bird 240
+late   comparison  index lines 921 trips 57 ships 7 lines scored 3889 without killer whales 3175 within 20 km 651 with a bird 1750
+mirror arrivals    index lines 86 trips 42 ships 7 lines scored 133 without killer whales 133 within 20 km 57 with a bird 55
+mirror comparison  index lines 709 trips 53 ships 7 lines scored 1142 without killer whales 1142 within 20 km 416 with a bird 510

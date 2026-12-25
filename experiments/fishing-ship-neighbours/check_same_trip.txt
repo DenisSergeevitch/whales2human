@@ -1,0 +1,14 @@
+comparison lines weight that lies within 72 h after a scored arrival: 0.236 of 967
+as is all 107 noted 0.398 exp 0.444 missing +0.10 (-0.04 to +0.22)
+as is clear 102 noted 0.333 exp 0.435 missing +0.23 (+0.08 to +0.37)
+as is with 73 noted 0.533 exp 0.466 missing -0.14 (-0.40 to +0.08)
+comparison windows end at first killer whales all 107 noted 0.398 exp 0.416 missing +0.04 (-0.13 to +0.18)
+comparison windows end at first killer whales clear 102 noted 0.333 exp 0.406 missing +0.18 (-0.02 to +0.34)
+comparison windows end at first killer whales with 73 noted 0.533 exp 0.433 missing -0.23 (-0.54 to +0.00)
+clear, model learned from clear lines only: noted 0.333 exp 0.398 missing +0.16 (-0.01 to +0.31)
+same-trip check, real: all -0.012 clear -0.028; share of its comparison windows that share next lines with the arrival's own window 0.14
+made-up, leave 72 h after 0.00 of arrivals: same-trip difference all -0.004 (sd 0.034) clear -0.010 (sd 0.041); runs with clear <= -0.03: 30%, > -0.08: 93%
+made-up, leave 72 h after 0.25 of arrivals: same-trip difference all -0.061 (sd 0.034) clear -0.070 (sd 0.041); runs with clear <= -0.03: 88%, > -0.08: 67%
+made-up, leave 72 h after 0.33 of arrivals: same-trip difference all -0.080 (sd 0.034) clear -0.092 (sd 0.043); runs with clear <= -0.03: 95%, > -0.08: 43%
+made-up, leave 72 h after 0.50 of arrivals: same-trip difference all -0.119 (sd 0.030) clear -0.138 (sd 0.037); runs with clear <= -0.03: 100%, > -0.08: 5%
+made-up, leave 72 h after 1.00 of arrivals: same-trip difference all -0.238 (sd 0.023) clear -0.274 (sd 0.027); runs with clear <= -0.03: 100%, > -0.08: 0%
