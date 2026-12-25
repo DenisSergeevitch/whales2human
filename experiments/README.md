@@ -56544,3 +56544,14 @@ python3 -I $E/hunt_pairs.py "$D/clall.txt" experiments/behaviour-labels/deployme
 
 Under a minute each. Expect `tags with a wearer in S19A that the rule names: 12, as in S19A: 12` and `new: 1 of 5 bouts at the surface fall in a dive of the tag`. Fixed seeds, no manual step.
 
+## Partner coda and the first search click
+
+[Page](../theories/current/partner-coda-first-click.md) · [plan](partner-coda-first-click/plan.md). Python 3.11 or newer with numpy, scipy and pandas. Put the S19A `retag.csv`, the S429C `clall.txt` and the S06 prh files of 119a/b, 061b/c, 078a/c, 090a/b and 091a/b outside the repository. Every file is checked by SHA-256. Expected: `score.txt` prints 57 dives, 49 at risk, 2,008 steps, 38 first clicks, 111 cue steps in 7 dives, gain -37.6877 bits, p = 0.8900, `VERDICT: inconclusive (exposure)`; `recount.txt` the same counts and -37.6752 bits (p = 0.860 with 199 draws).
+
+```sh
+E=experiments/partner-coda-first-click
+python3 -I $E/offsets.py RETAG.csv
+python3 -I $E/score.py RETAG.csv CLALL.txt S06_FOLDER --out $E/score.txt
+python3 -I $E/recount.py RETAG.csv CLALL.txt S06_FOLDER --out $E/recount.txt
+python3 -I $E/diagnose.py RETAG.csv CLALL.txt S06_FOLDER --out $E/diagnose.txt   # post hoc
+```
