@@ -110,6 +110,8 @@ A fixed test on boings not in this table: slow with slow, 10 to 45 km, 10 to 30 
 
 **Added on 24 December 2026: another species was tried, and it does not settle this.** [T-2751](bryde-wait.md) took the same window and distances to Bryde's whales on the same recorders. There 4 calls stand where 61 were due. But calls lost for about a minute after another whale's call would give the same result, and in 32 of 150 tracks the authors of that table could not tell whether a missing call belonged to the whale or to a neighbour. The planned rule there cannot tell the two apart, and it left out the condition on the speed of sound. So the pattern in minke whales stays exploratory. What speaks against lost calls here is that fast callers miss nothing. A new test should also plant losses that last a minute or more.
 
+**Added on 25 December 2026: ask the finder first.** In a list of Bryde's whale calls from the Panama Basin, made by another team with another finder, one call was usually missing when two whales called within 15 s of each other ([T-2785](panama-quiet.md)). Whether the Kauai finder does this to minke whales is not known. A new test should check it in the sound.
+
 ## Limits
 
 - Every row of the open table was used in the first look. There is no untouched part.
