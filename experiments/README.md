@@ -56556,5 +56556,5 @@ python3 -I experiments/caller-ascent-stay/score.py "$D" --later
 python3 -I experiments/caller-ascent-stay/check.py "$D"
 ```
 
-`--dev` prints 37 development stays (6 with an ascent coda), cue coefficient −0.0415 and leave-one-date-out gain −0.0832. `--later` adds 29 later stays (2 with the cue, 4 dates), `VERDICT: INCONCLUSIVE (support rule)`, G −0.0007 and `P1 False P2 False P3 False P4 True`. The recount prints the same counts, coefficient and gain and `RECOUNT VERDICT: INCONCLUSIVE (support rule)`.
+`--dev` prints 37 development stays (6 with an ascent coda), cue coefficient −0.0415 and leave-one-date-out gain −0.0832. `--later` adds 29 later stays (2 with the cue, 4 dates), `VERDICT: INCONCLUSIVE (support rule)`, G −0.0007 and `P1 False P2 False P3 False P4 True`. The recount prints the same counts, coefficient and gain and `RECOUNT VERDICT: INCONCLUSIVE (support rule)`. Post hoc after review it also prints `post hoc recount: P1 False P2 False P3 False (boot 2.5% -0.00388) P4 True (1/2 dates)`.
 

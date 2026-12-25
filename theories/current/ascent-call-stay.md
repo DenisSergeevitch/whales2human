@@ -44,6 +44,18 @@ Most returns pass the last 100 m without a listed wearer coda. On the later date
 - One stay lasted 161 min (sw100b at 9,372 s). It is kept as planned.
 - **A slip in the plan.** It says "ten tags, 8 dates" for the later set. The dates it lists are 7. The scorer uses exactly the listed tags and dates.
 
+## After review (post hoc, 25 December 2026; verdict unchanged)
+
+A separate reviewer agent read the branch. Earlier text and output are kept. Changes:
+
+- **Recount widened.** `check.py` now also recomputes P1 to P4 and the whole-date bootstrap with its own code: `P1 False P2 False P3 False (boot 2.5% -0.00388) P4 True (1/2 dates)`, the same as the scorer. It still reads S06 through the same repair tool `tools/s06.py` and does not check the SHA-256 pins (the scorer does), so on the data side it is not independent. It does not recompute the secondary checks.
+- **Shared dives.** Same-date tag pairs (091a/b, 100a/b, 133a/b) can record one group's dives twice. On the unaligned tag clocks, at most one later return looks shared: sw100a at 9,652 s and sw100b at 9,372 s. The 133a and 133b returns differ in depth (610 to 866 m against 148 to 287 m). The bootstrap resamples whole dates. The OLS fit and G still treat returns as independent, and successive dives of one tag are not.
+- **Where the returns come from.** Development returns come from 6 of 7 dates, and the 6 cue returns come from only 3 tags (sw061b 4, sw090a 1, sw114b 1). P1 therefore rests mostly on sw061b. Tags with no return at all: sw078a, sw106b, sw114a, sw119a, sw119b (development) and sw097a, sw115b, sw134a (later). Five of them (sw106b, sw114a, sw097a, sw115b, sw134a) have annotated stretches under 15 minutes, which cannot hold a whole ascent.
+- **The cue is narrow.** It requires the whole coda inside the last 100 m of the ascent. That is one reason only 8 of 66 returns qualify.
+- **Cutoffs not new.** 10 m, 30 m, 100 m, 300 s and the 5-sample median come from earlier tracks run on these same Dominica records (W02, T-1590, T-1862). The cue was chosen from the literature, but the cutoffs were first used on these recordings. The agent had not opened these depth records or coda times for this question before the plan. Earlier runs of the same contributor (not public) used the same dates for other coda-dive outcomes.
+- **Wording.** "The wrong direction, on two cases" above is a description of 2 against 27 returns with no measure of uncertainty. It is not evidence of a reversed effect. P4 "passed" on only 2 dates with both kinds of return, so it carries no weight. The bootstrap resamples 4 dates, so its limits are coarse. With one tag per date the development sign turns positive (+0.31, later +2.3%, −0.092 to +0.203). The sign of the cue is therefore not stable, which is one more reason to call the test inconclusive. The placebo (an own coda earlier in the dive) went with shorter stays on the later dates (−27%, interval below zero). This was not planned as a finding and it is not interpreted here.
+- **One long stay.** The 161-minute stay (sw100b) makes up about 12% of the later rival error. It was kept as planned and not checked for non-diving behaviour.
+
 ## Next test
 
 Tags with caller-attributed codas, the caller's depth and documented annotation coverage over whole surface stays, on dates nobody has scored. About 30 returns with an ascent coda would be needed, more than the 8 found on all 14 Dominica dates together.

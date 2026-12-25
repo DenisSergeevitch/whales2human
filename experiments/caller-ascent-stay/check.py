@@ -90,6 +90,22 @@ def main():
     print(f"dev cue coefficient {bC[-1]:+.4f}; later MSE_R {eR:.5f} MSE_RC {eC:.5f} G {1 - eC / eR:+.4f}")
     support = len(lat) >= 20 and lat.C.sum() >= 5 and (lat.C == 0).sum() >= 5
     print("RECOUNT VERDICT:", "INCONCLUSIVE (support rule)" if not support else "support met, see score.py")
+    # post hoc after review: P2-P4 and the date bootstrap, recomputed here
+    D2 = {"091": "2015-04-01", "097": "2015-04-07", "100": "2015-04-10", "103": "2016-04-12",
+          "115": "2016-04-24", "133": "2016-05-12", "134": "2016-05-13"}
+    lat["date"] = lat.tag.str[:3].map(D2)
+    lat["d"] = (lat.Y - X(lat, 0) @ bR) ** 2 - (lat.Y - X(lat, 1) @ bC) ** 2
+    g = lat.groupby("date")
+    dates = list(g.groups)
+    both = [k for k in dates if g.get_group(k).C.nunique() == 2]
+    pos = [k for k in both if g.get_group(k).d.mean() > 0]
+    rng = np.random.default_rng(20261225); bs = []
+    for _ in range(2000):
+        pick = [dates[i] for i in rng.integers(0, len(dates), len(dates))]
+        bs.append(pd.concat([g.get_group(k) for k in pick]).d.mean())
+    lo = np.percentile(bs, 2.5)
+    print(f"post hoc recount: P1 {bC[-1] > 0} P2 {1 - eC / eR >= 0.03} P3 {lo > 0} "
+          f"(boot 2.5% {lo:+.5f}) P4 {len(both) > 0 and 2 * len(pos) >= len(both)} ({len(pos)}/{len(both)} dates)")
 
 
 if __name__ == "__main__":
