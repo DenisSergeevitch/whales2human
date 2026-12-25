@@ -1,5 +1,17 @@
 # Reproduce the findings
 
+## T-2995 · Subarctic North Pacific solar diel test on 5 Gulf of Alaska HARPs (`S2672G`)
+
+[Result](../theories/current/alaska-diel-solar.md) · [Frozen plan](alaska-diel-solar/plan.md) · [Summary](alaska-diel-solar/summary.json). Reads the 6 CC0 site CSVs already in `experiments/killer-whale-visits/hourly/` (`85,576` rows, zero downloads).
+
+```sh
+python3 -I experiments/alaska-diel-solar/score.py --self-test
+python3 -I experiments/alaska-diel-solar/score.py
+python3 -I experiments/alaska-diel-solar/check.py
+```
+
+Expect: `SELF-TEST: ALL 4 PASSED`; `VERDICT: INCONCLUSIVE`, `P1 n_days=3573, n_blocks=525, rel_pct=+7.02% [+2.28, +11.81], p_block=0.00460`, `OR_sun=1.1241 [1.0404, 1.2146]`, `OR_noon=1.0652 [0.9893, 1.1468]`, `P2 combined discordant=+8.45% [+4.24, +12.67], p_block=0.00020`, `without_CB=+17.84%`; `check.py` → `VERIFY: PASS` (Spencer vs NOAA `diff=2.178e-03`, exact replay `max_abs_diff=2.776e-17`).
+
 [T-2846 · Watkins cross-pair ordinary track audit](watkins-track-crosscheck/README.md) · [Report](../theories/failed/watkins-track-crosscheck.md) · Full-match and [four-click prefix-only](watkins-track-crosscheck/README.md#four-click-prefix-follow-up) engineering gates failed on both main tapes; replay needs six pinned derived gzip tables only.
 
 [T-2873 · Peak spacing in paired recordings](../theories/failed/peak-spacing.md#replay) · [Plan](peak-spacing/plan.md) · [Results](peak-spacing/results.txt). Recount the 46 pairs with NumPy. Expect +0.2178 points and `retire`.
