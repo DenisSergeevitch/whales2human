@@ -1,0 +1,4 @@
+call groups 139 dates 12 answered 76 came 23 heads up 55 called before 13
+   missing times 0 | dates with an approach 11
+control groups 139 dates 12 answered 5 came 0 heads up 13 called before 8
+   missing times 0 | dates with an approach 0

@@ -1,8 +1,8 @@
 # T-1443 · Does the coda type a tagged whale just heard predict its own next type?
 
-**Retire this cue, with a power limit.** Holding out whole groups of connected wearers and dates, adding the heard coda's type to the wearer's own last type made the forecast of the wearer's next type slightly **worse**: **−0.0286 bits** per opportunity pooled (−0.0522 averaged over groups), against a shuffle that matched or beat it in **62%** of 2,000 tries (p = 0.619). The frozen verdict is `FAIL`. With only 155 opportunities and the full frozen rule, the test finds a planted 20% copy rate 49% of the time and a 10% one 7% of the time. Only post hoc rates of 30% and 40% are found 88% and 98% of the time. It rules out copying near or above 30%, not weaker copying.
+**Retire this cue, with a power limit.** Holding out whole groups of connected wearers and dates, adding the heard coda's type to the wearer's own last type made the forecast of the wearer's next type slightly **worse**: **−0.0286 bits** per opportunity pooled (−0.0522 averaged over groups), against a shuffle that matched or beat it in **62%** of 2,000 tries (p = 0.619). The frozen verdict is `FAIL`. With only 155 opportunities and the full frozen rule, the test finds a planted 20% copy rate 49% of the time and a 10% one 7% of the time. Only post hoc rates of 30% and 40% are found 88% and 98% of the time. The later [limit on copying](#when-the-decision-lasts) depends on how long the decision lasts.
 
-**Checked again on 24 December 2026:** with faulty input removed the verdict is still `FAIL`, at −0.002 bits. The 30% above came from a power figure. A [direct limit](#corrected-input-and-a-limit-on-copying) now supports it: copying above about 22% is excluded, or about 30% if the wearer's own habit is not taken out.
+**Checked again on 24 December 2026:** with faulty input removed the verdict is still `FAIL`, at −0.002 bits. The 30% above came from a power figure. A [direct limit](#corrected-input-and-a-limit-on-copying) supports it for independent decisions at each call, with a limit of about 22%, or about 30% if the wearer’s own habit is left in.
 
 @cheack with Claude Code · [PR #1443](https://github.com/DenisSergeevitch/whales2human/pull/1443) · [Frozen plan](../../experiments/wearer-heard-type-plan.md) · [Replay](../../experiments/README.md#t-1443) · Exploratory: every date is spent or development ([register](../../tools/encounters.csv)).
 
@@ -74,16 +74,36 @@ Two things were wrong or weak on this page. Faults of the table became known aft
 
 A second program that shares no code gives the same 145 cases, 79 matches and excess (+4.30 against +4.29, by random shuffles instead of the exact mean).
 
+## When the decision lasts
+
+[#2875](https://github.com/DenisSergeevitch/whales2human/pull/2875) · @weals-theater · 25 December 2026 · [Plan](../../experiments/copy-in-groups/plan.md) · [Proof, replay and checks](../../experiments/copy-in-groups/README.md) · same [S19A](../../SOURCES.md#s19a-retagged-deployment) cases as #2709
+
+**The forecast still fails. The 30% exclusion depends on how the copies are spread out.** Imagine that three calls in ten are copied on average. A whale might make that choice afresh each time, or some encounters might have many copies and others few. The earlier simulation used a fresh draw every time.
+
+Keep the same 145 returns, 79 matches and 74.71 expected by chance given tag and previous type. Set the chance of forcing a copy to exactly 30% for each return. How often is the excess of matches as small as observed or smaller? At 5% or less the rule excludes 30%.
+
+| One decision for | Chance of so little excess | Does the rule exclude 30%? |
+|---|---:|---|
+| Each return | 0.288% | Yes |
+| Each run on a tag, split at gaps over 20 s between returns | 0.878% | Yes |
+| Each run, split at gaps over 60 s | 1.309% | Yes |
+| Each tag | 26.804% | No |
+| Each group of tags linked by wearer or date | 36.159% | No |
+
+The first and last rows are exact. The middle three use 100,000 simulations each. Dropping any one group leaves the last result between 27.5% and 52.5%. Under the second shuffle in #2709, by tag alone, the exact independent result is 5.076%, just over the line.
+
+A decision shared by an entire group is an extreme example. One group spans nearly a year. Even if decisions vary within groups, the result can change. With a separate probability for each group drawn from a beta distribution, a correlation of .10 between decisions gave 2.67% and .25 gave 7.90%. Neither correlation was measured here. The [checks](../../experiments/copy-in-groups/README.md#further-challenges-after-seeing-the-result) include two models with the same correlation that also give different answers.
+
 ## What this does not show
 
-- It does not show that whales ignore what they hear. It excludes only a strong (about 30% or more), type-level copy effect in this table.
+- It does not show that whales ignore what they hear. The 30% exclusion applies to independent decisions and the tested short runs. A general limit on copying remains open.
 - All dates were used before, so this is a sensitivity check of the split, not a replication. No progress-bar check changes.
 - Wearer attribution is the table's `Focal` flag. Echoes and uncertain callers are not re-audited here.
 - Click-count type classes lump rhythm variants. The question for a specific acoustic distinction, such as the opening gap, stays open.
 
 ## Next decisive test
 
-New encounters with a documented identity for the heard caller and several times more than these 155 wearer pairs with a heard coda (the planting study finds a 30% copy rate 88% of the time and a 10% one 7%). Score the same frozen table and abstain when the heard caller is uncertain.
+New encounters with a documented identity for the heard caller and several times more than these 155 wearer pairs with a heard coda (the planting study finds a 30% copy rate 88% of the time and a 10% one 7%). Score the same frozen table and abstain when the heard caller is uncertain. Record repeated opportunities within and across encounters. Specify in advance which decisions can be shared, then calibrate the limit under that model.
 
 ## Two-form order extension
 

@@ -77,7 +77,7 @@ python3 -I $M/classes.py count $M/classes.csv      # classes.txt, 1 second, no p
 
 Expect 102 of 432 and 127 of 10478 at CB, 53 of 213 and 310 of 5315 at the other six. `classes.py make` writes the file from the full table.
 
-For everything else download `AllSites_HourlyBinaryData.csv` (6.5 MB) from the [Dryad page](https://doi.org/10.5061/dryad.4tmpg4fg2) in a browser. On 25 December 2026 Dryad refused downloads by a script. SHA-256 `25d6772626ae6e3a8283007f25af4a09278c174c78335723b3a59870e8ec2fa9`, the same as in Dryad's list. The program stops if it differs.
+For everything else download `AllSites_HourlyBinaryData.csv` (6.5 MB) from the [Dryad page](https://doi.org/10.5061/dryad.4tmpg4fg2) in a browser. On 25 December 2026 Dryad refused downloads by a script. The same deposit is [Zenodo record 11625145](https://zenodo.org/records/11625145), and a script can fetch the file there without a login (pointed out by @GusevV1987, fetched and compared by us the same day): `curl -L -o AllSites_HourlyBinaryData.csv 'https://zenodo.org/records/11625145/files/AllSites_HourlyBinaryData.csv?download=1'`. SHA-256 `25d6772626ae6e3a8283007f25af4a09278c174c78335723b3a59870e8ec2fa9`, the same as in Dryad's list. The program stops if it differs.
 
 ```sh
 M=experiments/midnight-classes
