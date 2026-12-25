@@ -54376,3 +54376,38 @@ python3 -I $E/corrections.py $E/leaps.py $D trial 400
 
 Expect `chances  191 days 20  started 0.115  expected 0.107` and `VERDICT NO`. The score takes seconds, made-up worlds some minutes. Fixed seeds, no manual step. `after.txt` prints 7 of 8 for groups noted by two teams, which counts three events twice. Use the 4 of 5 of `corrections.txt`.
 
+## Breaks on the second tag
+
+[T-2885 result](../theories/current/break-control.md) · [Plan](break-control/plan.md)
+· [Later challenge](break-control/challenge.md)
+
+Use the two original files and versions in [Strokes after double detection](#strokes-after-double-detection).
+Follow that download procedure, keeping inputs outside the clone. From
+the root, substitute their paths for CLALL and RDATA. Python 3.12.16,
+numpy 2.3.5, pandas 3.0.1 and rdata 1.1.0. Numeric UTC is used
+despite the expected POSIXct and POSIXt warnings.
+
+```sh
+python -I experiments/break-control/run.py CLALL RDATA
+python -I experiments/break-control/verify.py CLALL RDATA
+```
+
+Both check the two hashes. The first uses [the parent reader and train
+selection](shared-effort/run.py) and checks the published run and B
+locators. Expect 20 unclear, four outside coverage and 26 complete
+triplets. Mean D for shared, break and continuing is −2.65385,
+−0.96154 and −1.11538. The second independently rebuilds matches
+and minute changes for those run IDs and checks all control rows.
+Expect 11 shared control minutes and 12 closer comparisons, −1.66667.
+Neither program requires manual annotation.
+
+The scripts overwrite [cases.csv](break-control/cases.csv) and
+[challenge.csv](break-control/challenge.csv) beside them. Rows and
+references are one-based positions in mtab, runs follow the parent.
+In cases, unprefixed is shared, b_ is break, c_ is continuous.
+D and P are count changes after and before, gain is the reduction in
+absolute error. first marks nominal A-first, longer a positive log
+gap ratio, close the planned acoustic restriction. diff fields are
+absolute mismatches in metres, strokes, seconds or natural log units
+as in the [plan](break-control/plan.md). In the challenge, last uses
+the immediately preceding minute. Blank cells mean no eligible match.
