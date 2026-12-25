@@ -82,3 +82,26 @@ frozen W coefficient on S (standardised): +0.4255
 
 S02 dev: end rate S=1 0.516 (n 7993), S=0 0.267
 ```
+
+## Post hoc after review: `python3 -I experiments/slowdown-heldout/check_posthoc.py <data-dir>`
+
+A blind review noted that nothing separately written checked `diag.py`, and that its folds by group let one social unit sit in both training and test folds. `check_posthoc.py` builds on `check.py`'s loader, features and L-BFGS fit, not on `score.py`. It repeats the within-ocean fits with folds by group and adds folds by social unit. The block above is unchanged.
+
+```text
+S28V 2019-20 rows 6181: 1-2 clicks 0, 11-12 clicks 92, 10 clicks (ending never scored) 156
+S782M clean rows 4879: 10 clicks (ending never scored) 21
+
+== S28V 2019-20: codas 6086, groups 55, units 35
+  local fit, folds by group: R2 1.88441, gain -0.01014 (-0.54%), CI -0.02212 to -0.00141 [-1.17% to -0.07%] -> plan rule: RIVAL EXPLAINS
+  frozen slopes + local intercept, folds by group: R2 2.47828, gain +0.04627 (+1.87%), CI +0.02281 to +0.07019 [+0.92% to +2.83%] -> plan rule: PASS
+  local fit, folds by social unit: R2 1.98036, gain -0.01419 (-0.72%), CI -0.03059 to -0.00321 [-1.54% to -0.16%] -> plan rule: RIVAL EXPLAINS
+  frozen slopes + local intercept, folds by social unit: R2 2.53200, gain +0.05821 (+2.30%), CI +0.03340 to +0.08332 [+1.32% to +3.29%] -> plan rule: PASS
+
+== S782M: codas 4878, groups 114, units 87
+  local fit, folds by group: R2 0.92685, gain +0.00279 (+0.30%), CI +0.00011 to +0.00602 [+0.01% to +0.65%] -> plan rule: RIVAL EXPLAINS
+  frozen slopes + local intercept, folds by group: R2 1.92555, gain -0.12956 (-6.73%), CI -0.16949 to -0.08973 [-8.80% to -4.66%] -> plan rule: RIVAL EXPLAINS
+  local fit, folds by social unit: R2 0.92989, gain +0.00186 (+0.20%), CI -0.00096 to +0.00488 [-0.10% to +0.52%] -> plan rule: RIVAL EXPLAINS
+  frozen slopes + local intercept, folds by social unit: R2 1.92780, gain -0.12854 (-6.67%), CI -0.16864 to -0.08863 [-8.75% to -4.60%] -> plan rule: RIVAL EXPLAINS
+```
+
+**One mismatch with `diag.py`, explained.** The S28V local fit by group gives R2 1.88441 and gain −0.01014 here, against 1.85053 and −0.00482 in `diag.py`. The folds, features and fitted coefficients are identical; we checked each with scratch scripts kept outside the repository. The difference: `score.py` and `diag.py` clip probabilities to [10⁻¹², 1 − 10⁻¹²], so no single forecast can cost more than 39.9 bits. `check.py` does not clip. In fold 4 of the S28V local fit, five held-out opportunities got near-certain wrong forecasts (up to 112.7 bits under R2 and 115.9 under W\*). The clip caps them. On the frozen primary numbers both programs agree to five decimals, so there the clip makes no visible difference. Both versions of the local fit give "rival explains" by the plan's rule.

@@ -56552,6 +56552,7 @@ Under a minute each. Expect `tags with a wearer in S19A that the rule names: 12,
 python3 -I experiments/slowdown-heldout/score.py "$D"
 python3 -I experiments/slowdown-heldout/check.py "$D"
 python3 -I experiments/slowdown-heldout/diag.py "$D"   # post hoc, after the score
+python3 -I experiments/slowdown-heldout/check_posthoc.py "$D"   # post hoc, after review
 ```
 
 About a minute each. Expect `VERDICT (frozen rule): INCONCLUSIVE`, S28V 2019-20 gain `+0.03873` (CI `+0.01700` to `+0.06191`), S782M gain `-0.12389` (CI `-0.17745` to `-0.06867`), and the same numbers with `recount verdict: INCONCLUSIVE` from the recount. Fixed seed 20261225, no manual step.
