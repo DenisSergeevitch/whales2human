@@ -1,0 +1,4 @@
+ble_amar705: 168 recordings in the array fit, 0.992 of clicks on the ellipsoid
+168 recordings, 1165 trains, 412 speed-ups
+sav_amar509: 40 recordings in the array fit, 0.984 of clicks on the ellipsoid
+40 recordings, 310 trains, 58 speed-ups

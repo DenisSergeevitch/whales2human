@@ -1,0 +1,8 @@
+98 recordings, 417 pairs, 16 recorder-days, 494 speed-ups
+3 to 30 s: 443 cues, 19 followed, 21.5 expected, -0.6 points, p = 0.619
+95% interval over recorder-days: -2.6 to +0.5 points. 15 days have cues. ble_amar705,20200706 holds 31% of them.
+without that day: 304 cues, 11 followed, 14.7 expected, -1.2 points, p = 0.278
+63 to 90 s: 326 cues, 15 followed, 16.2 expected, -0.4 points, p = 0.757
+planted follower after 5% of cues: found in 98 of 100 trials
+planted follower after 10% of cues: found in 100 of 100 trials
+planted follower after 20% of cues: found in 100 of 100 trials

@@ -18215,6 +18215,33 @@ The first program uses `wearer_join.py` to build the silences and stops unless i
 
 The coverage program ends with `LABEL of the replacement range: SENSITIVITY RANGE, NOT CALIBRATED` and `1.8481 to 3.4858`. Both programs stop if an input file does not have the SHA-256 in [wearer-join.sha256](wearer-join.sha256). The second one prints what it found, and `--selftest` shows that a changed byte or a missing entry stops it.
 
+## Speed-up after speed-up
+
+T-2410 · [#2410](https://github.com/DenisSergeevitch/whales2human/pull/2410) · [Result](../theories/failed/speed-up-follows.md) · [Plan](speed-up-follows/plan.md) · [Score](speed-up-follows/score.py) · [Second program](speed-up-follows/recount.py)
+
+The score reads the published pairs and needs no audio.
+
+```sh
+python3 experiments/speed-up-follows/score.py experiments/speed-up-follows/test-pairs.csv --plant
+python3 experiments/speed-up-follows/score.py experiments/speed-up-follows/development-pairs.csv --plant
+```
+
+Expect 443 cues, 19 followed and 21.5 expected with p = 0.619 on the test, and 449, 18 and 23.7 with p = 0.190 on the development season. [Test output](speed-up-follows/test-score.txt), [the three side runs](speed-up-follows/test-other-runs.txt).
+
+A review found that the shifted times also move some cues. `python3 experiments/speed-up-follows/fixed_cues.py experiments/speed-up-follows/test-pairs.csv` keeps the cues and prints 19 followed and 21.7 expected with p = 0.502.
+
+To rebuild the pairs, stream the 208 test recordings, about 6 GB. Keep the click tables in a folder `$T` outside the checkout. This step needs `numpy`, `scipy`, `numba` and `soundfile`.
+
+```sh
+python3 experiments/speed-up-follows/fetch.py experiments/speed-up-follows/test.csv "$T"
+python3 experiments/speed-up-follows/trains.py "$T"/ble_amar705 ble.csv
+python3 experiments/speed-up-follows/trains.py "$T"/sav_amar509 sav.csv
+python3 experiments/speed-up-follows/recount.py "$T"/ble_amar705 ble
+python3 experiments/speed-up-follows/recount.py "$T"/sav_amar509 sav
+```
+
+Expect [1,165 trains and 412 speed-ups, then 310 and 58](speed-up-follows/test-trains.txt). The second program prints 427 cues with 19 followed, then 16 with 0.
+
 ## Whales that only answer
 
 [T-2357 result](../theories/failed/answering-alone.md) · [plan](answer-or-together/plan.md) · [program](answer-or-together/score.py), [output](answer-or-together/output.txt) · [checks after the score](answer-or-together/posthoc.py), [output](answer-or-together/posthoc.txt) · [second program](answer-or-together/check.py), [output](answer-or-together/check.txt). Python 3.11 or newer, standard library only. Tested with Python 3.14.3 on macOS. `$D` holds [S19A](../SOURCES.md#s19a-retagged-deployment) and [S01](../SOURCES.md#s01-dominica-dialogues) as for [T-865](#t-865-lead-placebo-for-wearer-joining), plus the S01 dialogue table:

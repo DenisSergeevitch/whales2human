@@ -1,0 +1,28 @@
+# window of 3 to 13 s
+98 recordings, 417 pairs, 16 recorder-days, 494 speed-ups
+3 to 13 s: 466 cues, 8 followed, 8.6 expected, -0.1 points, p = 0.853
+95% interval over recorder-days: -1.4 to +0.8 points. 15 days have cues. ble_amar705,20200706 holds 32% of them.
+without that day: 319 cues, 5 followed, 5.8 expected, -0.2 points, p = 0.831
+63 to 90 s: 326 cues, 15 followed, 16.2 expected, -0.4 points, p = 0.757
+
+# pairs at least 25 degrees apart
+85 recordings, 339 pairs, 14 recorder-days, 396 speed-ups
+3 to 30 s: 361 cues, 17 followed, 18.2 expected, -0.3 points, p = 0.780
+95% interval over recorder-days: -2.8 to +1.0 points. 13 days have cues. ble_amar705,20200706 holds 32% of them.
+without that day: 247 cues, 10 followed, 12.9 expected, -1.2 points, p = 0.421
+63 to 90 s: 266 cues, 13 followed, 13.9 expected, -0.3 points, p = 0.872
+
+# without the days that T-1152 and T-1060 read
+42 recordings, 170 pairs, 11 recorder-days, 167 speed-ups
+3 to 30 s: 156 cues, 4 followed, 4.5 expected, -0.3 points, p = 0.804
+95% interval over recorder-days: -3.5 to +0.8 points. 11 days have cues. ble_amar705,20200609 holds 62% of them.
+without that day: 60 cues, 0 followed, 1.3 expected, -2.2 points, p = 0.354
+63 to 90 s: 104 cues, 4 followed, 3.9 expected, +0.1 points, p = 1.000
+
+# after review, not planned: both real cue sets kept, only the outcomes shifted (fixed_cues.py)
+# test
+3 to 30 s: 443 cues, 19 followed, 21.7 expected, -0.6 points, p = 0.502
+63 to 90 s: 326 cues, 15 followed, 15.9 expected, -0.3 points, p = 0.892
+# development
+3 to 30 s: 449 cues, 18 followed, 23.3 expected, -1.2 points, p = 0.227
+63 to 90 s: 350 cues, 17 followed, 19.5 expected, -0.7 points, p = 0.551
