@@ -1,0 +1,10 @@
+listed calls 5264 | loudness over noise in dB, 5 25 50 75 95%: [-8.3 -1.4  2.8  8.3 17. ]
+clean loud calls to plant: 343
+pieces to learn from: 23429 calls 6260
+file  limit 2.6 | entries an hour and recorder that touch nothing in the list: 28 March 9.6, 30 May 4.4 | listed calls of 28 March found 0.902 of 2134
+run   limit 2.7 | entries an hour and recorder that touch nothing in the list: 28 March 10.0, 30 May 5.2 | listed calls of 28 March found 0.911 of 2134
+gpl   limit 2.4 | entries an hour and recorder that touch nothing in the list: 28 March 9.5, 30 May 4.7 | listed calls of 28 March found 0.911 of 2134
+calls in the bank 336 | lone calls planted on 20190328 2215
+file  found 0.858 | by loudness, dB: -16 to -6: 0.15 of 183, -6 to 0: 0.79 of 576, 0 to 5: 0.98 of 605, 5 to 10: 0.96 of 431, 10 to 40: 0.98 of 420
+run   found 0.870 | by loudness, dB: -16 to -6: 0.16 of 183, -6 to 0: 0.82 of 576, 0 to 5: 0.98 of 605, 5 to 10: 0.97 of 431, 10 to 40: 0.98 of 420
+gpl   found 0.869 | by loudness, dB: -16 to -6: 0.17 of 183, -6 to 0: 0.82 of 576, 0 to 5: 0.98 of 605, 5 to 10: 0.97 of 431, 10 to 40: 0.97 of 420

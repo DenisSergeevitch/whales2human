@@ -1,0 +1,98 @@
+$ review_check.py recount
+planted 74145 | days 41 | files 328 | delays: 0-2 s  2-5 s  5-10 s  10-20 s  20-30 s  30-60 s
+file lone found 10004 of 11699 = 0.855
+  both          22.7 ( 21.2,  24.2)    0.2 (  0.0,   0.4)    0.0 (  0.0,   0.0)    0.0 (  0.0,   0.0)    0.0 (  0.0,   0.0)    0.0 (  0.0,   0.0)
+  after          2.7 (  0.3,   5.0)    0.2 ( -1.3,   1.9)   -1.3 ( -2.7,   0.1)    0.2 ( -1.5,   2.0)    0.3 ( -1.5,   2.0)    0.7 ( -1.1,   2.5)
+  before         2.0 (  0.1,   3.9)   -0.5 ( -2.1,   1.0)   -0.3 ( -1.9,   1.2)   -1.3 ( -2.9,   0.5)    0.2 ( -1.5,   2.0)    0.1 ( -1.6,   1.7)
+  other after   -1.1 ( -3.2,   1.0)    0.2 ( -2.3,   2.5)   -0.5 ( -2.8,   1.9)   -0.5 ( -2.9,   1.9)   -0.8 ( -2.9,   1.3)    1.0 ( -1.4,   3.4)
+  other before  -2.5 ( -4.8,   0.1)    0.3 ( -2.6,   3.4)    0.1 ( -2.1,   2.5)   -1.6 ( -3.9,   0.7)    3.0 (  0.4,   5.8)   -0.4 ( -3.3,   2.6)
+  verdict      open, not deaf, not deaf, not deaf, not deaf, not deaf
+run lone found 10134 of 11699 = 0.866
+  both          23.0 ( 21.4,  24.6)    0.7 (  0.3,   1.1)    0.1 ( -0.1,   0.3)    0.0 (  0.0,   0.1)    0.0 (  0.0,   0.0)    0.0 (  0.0,   0.0)
+  after          3.3 (  1.1,   5.4)    1.1 ( -0.3,   2.7)   -1.1 ( -2.5,   0.4)    0.1 ( -1.5,   1.9)    0.5 ( -1.5,   2.3)    1.1 ( -0.6,   2.9)
+  before         1.9 ( -0.2,   4.1)   -0.1 ( -1.7,   1.5)    0.0 ( -1.5,   1.7)   -0.6 ( -2.4,   1.1)    0.3 ( -1.6,   2.2)   -0.1 ( -1.8,   1.6)
+  other after   -0.6 ( -2.9,   1.8)    0.4 ( -2.1,   3.0)   -0.3 ( -2.5,   2.2)   -0.5 ( -2.8,   1.7)   -0.6 ( -2.8,   1.5)    0.2 ( -2.1,   2.4)
+  other before  -1.5 ( -3.7,   0.9)    1.7 ( -1.1,   4.8)    0.2 ( -2.1,   2.7)   -1.0 ( -3.3,   1.4)    2.4 (  0.2,   4.8)   -0.2 ( -2.8,   2.5)
+  verdict      open, not deaf, not deaf, not deaf, not deaf, not deaf
+gpl lone found 10059 of 11699 = 0.860
+  both          22.7 ( 21.0,  24.4)    0.0 ( -0.4,   0.4)    0.0 ( -0.2,   0.2)   -0.1 ( -0.4,   0.1)    0.1 ( -0.0,   0.4)    0.0 ( -0.1,   0.1)
+  after          2.6 (  0.3,   4.8)    0.7 ( -0.8,   2.3)   -0.9 ( -2.3,   0.6)    0.5 ( -1.1,   2.1)    0.5 ( -1.4,   2.3)    1.1 ( -0.7,   2.9)
+  before         1.6 ( -0.2,   3.5)    0.0 ( -1.6,   1.6)    0.6 ( -0.7,   2.0)   -0.6 ( -2.3,   1.0)    1.0 ( -0.7,   2.7)    0.7 ( -1.0,   2.3)
+  other after   -1.2 ( -3.5,   1.1)   -0.4 ( -2.8,   2.0)   -0.5 ( -2.7,   2.1)   -0.5 ( -2.6,   1.7)   -0.8 ( -3.0,   1.3)    0.6 ( -1.8,   2.9)
+  other before  -2.2 ( -4.4,   0.4)    0.6 ( -2.0,   3.3)   -0.5 ( -2.8,   1.8)   -1.2 ( -3.6,   1.3)    1.7 ( -0.8,   4.4)   -0.1 ( -2.8,   2.8)
+  verdict      open, not deaf, not deaf, not deaf, not deaf, not deaf
+loudness over noise, share at or above 10, 15, 20, 25, 30 dB: listed calls (5264) 18.84%, 7.56%, 2.18%, 0.47%, 0.11% | first calls planted in "both" (17542) 18.89%, 6.15%, 0.47%, 0.02%, 0.00%
+passed over, after: 46%, 5%, 7%, 7%, 8%, 11%
+passed over, before: 46%, 5%, 5%, 6%, 7%, 9%
+
+$ review_check.py missed
+part 2: days 73, placed calls 71337, nothing within 60 s: listed 0.651 of 5058 | delays (the first is 1-2 s): 0-2 s  2-5 s  5-10 s  10-20 s  20-30 s  30-60 s
+  listed after  0.086 of 5611  0.451 of 13096  0.580 of 12810  0.699 of 11970  0.739 of 6735  0.748 of 9705
+  listed before 0.077 of 6833  0.427 of 13470  0.609 of 11989  0.724 of 11944  0.767 of 6752  0.761 of 9508
+  loss after, %           86.8 (85.2, 88.2)  30.7 (26.3, 34.4)  10.8 (5.5, 15.1)  -7.5 (-13.2, -2.7)  -13.5 (-19.7, -8.3)  -14.9 (-20.8, -10.1)
+  after against before, % -11.4 (-26.8, 2.7)  -5.7 (-9.0, -2.6)  4.7 (2.4, 6.8)  3.4 (1.6, 5.3)  3.7 (1.4, 5.8)  1.7 (-0.3, 3.8)
+
+$ review_check.py plant
+planted in the sound itself: 24 files of 20190317, 20190418, 20190508; loss of the second call in % (found when alone); delays: 0-2 s  2-5 s  5-10 s  10-20 s  20-30 s  30-60 s
+  file   first call as in the list  28.7 of 268    0.4 of 273    0.0 of 272    0.0 of 266    0.0 of 274    0.0 of 277
+  run    first call as in the list  27.3 of 271    0.0 of 277    0.4 of 284    0.0 of 271    0.0 of 276    0.0 of 277
+  gpl    first call as in the list  26.9 of 271    0.7 of 273    0.0 of 277   -0.7 of 268   -0.4 of 271    0.0 of 276
+  power  first call as in the list  31.2 of 269    4.3 of 278    3.2 of 283    2.6 of 271    1.1 of 278    0.4 of 277
+  file   first call 30 dB           90.0 of  90   17.8 of  90    0.0 of  88   -1.1 of  89    0.0 of  89    0.0 of  87
+  run    first call 30 dB           80.4 of  92   17.7 of  96    3.3 of  91    0.0 of  93    0.0 of  93    0.0 of  89
+  gpl    first call 30 dB           97.8 of  93   15.8 of  95    0.0 of  89    0.0 of  93   -1.1 of  89    0.0 of  87
+  power  first call 30 dB           89.0 of  91   80.0 of  95   77.8 of  90   57.0 of  93   41.9 of  93   12.2 of  90
+0 to 2 s in half seconds, entries at least 1.0 s apart (planned rule) / at least 0.5 s apart
+  file  0.0-0.5 s: 56 / 29 of 68  0.5-1.0 s: 42 / 21 of 66  1.0-1.5 s: 17 / 13 of 60  1.5-2.0 s: 1 / 1 of 74
+  run   0.0-0.5 s: 51 / 9 of 68  0.5-1.0 s: 40 / 13 of 67  1.0-1.5 s: 16 / 9 of 58  1.5-2.0 s: 4 / 4 of 78
+  gpl   0.0-0.5 s: 49 / 28 of 67  0.5-1.0 s: 45 / 22 of 67  1.0-1.5 s: 13 / 10 of 60  1.5-2.0 s: 3 / 3 of 77
+entries an hour that touch nothing in the list, nothing planted (30 hours): file 12.3, run 16.6, gpl 12.1, power 13.2
+
+$ review_mirror.py 8
+
+made-up lists, deaf for 15 s in a share 0.0 of cases, middle rate 60 calls an hour
+days 160 | placed calls with a fifth recorder 295754 | nothing else there within 60 s: listed 34696 of 40916 = 0.848
+  seconds                                           1 to 2                2 to 5               5 to 10              10 to 20              20 to 30              30 to 60
+  listed after an entry                      6288 of 11794        19034 of 29396        25447 of 35240        37526 of 46396        26413 of 31471        46596 of 55382
+  listed before an entry (mirror)            6212 of 10895        19138 of 27549        25633 of 34034        37717 of 47145        26484 of 32583        46321 of 56343
+  loss after, %                          37.1 (35.9, 38.3)     23.6 (22.7, 24.6)     14.8 (14.1, 15.6)        4.6 (4.0, 5.2)        1.0 (0.3, 1.7)        0.8 (0.2, 1.4)
+  loss before (mirror), %                32.8 (31.4, 34.2)     18.1 (17.0, 19.1)     11.2 (10.3, 12.2)        5.7 (5.0, 6.3)        4.1 (3.4, 4.9)        3.0 (2.5, 3.6)
+  after against mirror, %                   6.5 (4.4, 8.4)        6.8 (5.7, 7.9)        4.1 (3.3, 4.9)     -1.1 (-1.7, -0.5)     -3.3 (-4.0, -2.5)     -2.3 (-2.8, -1.8)
+  hit by chance, share                               0.110                 0.106                 0.091                 0.072                 0.059                 0.046
+  verdict                                             open                  open              not deaf              not deaf              not deaf              not deaf
+
+made-up lists, deaf for 15 s in a share 0.0 of cases, middle rate 25 calls an hour
+days 160 | placed calls with a fifth recorder 120936 | nothing else there within 60 s: listed 31825 of 37426 = 0.850
+  seconds                                           1 to 2                2 to 5               5 to 10              10 to 20              20 to 30              30 to 60
+  listed after an entry                       1139 of 2097          3800 of 5569          5812 of 7845        10456 of 12637          8542 of 9979        18524 of 21848
+  listed before an entry (mirror)             1144 of 1865          3882 of 5229          5914 of 7443        10323 of 12501         8517 of 10183        18287 of 21853
+  loss after, %                          36.1 (33.7, 38.4)     19.8 (18.1, 21.4)     12.9 (11.6, 14.1)        2.7 (1.8, 3.6)      -0.7 (-1.5, 0.3)       0.3 (-0.5, 1.0)
+  loss before (mirror), %                27.9 (25.3, 30.7)     12.7 (11.1, 14.3)        6.6 (5.5, 7.6)        2.9 (1.9, 3.9)        1.6 (0.7, 2.6)        1.6 (0.8, 2.4)
+  after against mirror, %                 11.5 (6.6, 15.7)       8.1 (5.8, 10.1)        6.8 (5.5, 8.2)      -0.2 (-1.2, 0.9)     -2.3 (-3.7, -1.1)     -1.3 (-2.2, -0.5)
+  hit by chance, share                               0.041                 0.043                 0.042                 0.037                 0.033                 0.029
+  verdict                                             open                  open              not deaf              not deaf              not deaf              not deaf
+
+made-up lists, deaf for 15 s in a share 0.1 of cases, middle rate 60 calls an hour
+days 160 | placed calls with a fifth recorder 278402 | nothing else there within 60 s: listed 34239 of 40241 = 0.851
+  seconds                                           1 to 2                2 to 5               5 to 10              10 to 20              20 to 30              30 to 60
+  listed after an entry                      5174 of 10712        14823 of 25775        20120 of 31295        32900 of 42956        25581 of 30387        45430 of 53838
+  listed before an entry (mirror)             5114 of 9583        15674 of 24251        21699 of 30513        34340 of 44630        25132 of 31665        43862 of 54253
+  loss after, %                          43.2 (42.1, 44.4)     32.4 (31.5, 33.3)     24.4 (23.6, 25.3)      10.0 (9.3, 10.8)        1.1 (0.4, 1.7)        0.8 (0.3, 1.4)
+  loss before (mirror), %                37.3 (36.0, 38.5)     24.0 (23.0, 25.1)     16.4 (15.4, 17.4)       9.6 (8.8, 10.4)        6.7 (6.0, 7.4)        5.0 (4.4, 5.6)
+  after against mirror, %                  9.5 (7.2, 11.8)      11.0 (9.8, 12.2)       9.6 (8.6, 10.6)       0.5 (-0.2, 1.2)     -6.1 (-6.8, -5.3)     -4.4 (-4.9, -3.8)
+  hit by chance, share                               0.100                 0.096                 0.087                 0.072                 0.060                 0.046
+  verdict                                             open                  open                  open              not deaf              not deaf              not deaf
+
+made-up lists, deaf for 15 s in a share 0.1 of cases, middle rate 25 calls an hour
+days 160 | placed calls with a fifth recorder 114537 | nothing else there within 60 s: listed 31225 of 36769 = 0.849
+  seconds                                           1 to 2                2 to 5               5 to 10              10 to 20              20 to 30              30 to 60
+  listed after an entry                        955 of 2000          3109 of 5200          4614 of 6986         8636 of 11080          7932 of 9370        17768 of 20947
+  listed before an entry (mirror)              961 of 1765          3236 of 4755          5002 of 6687         9352 of 11695          8033 of 9895        17016 of 20705
+  loss after, %                          43.8 (41.0, 46.6)     29.6 (27.8, 31.3)     22.2 (20.6, 23.7)        8.2 (7.1, 9.4)       0.3 (-0.8, 1.4)       0.1 (-0.7, 0.9)
+  loss before (mirror), %                35.9 (32.8, 38.6)     19.9 (17.8, 21.9)     11.9 (10.2, 13.7)        5.8 (4.7, 6.9)        4.4 (3.4, 5.4)        3.2 (2.3, 4.1)
+  after against mirror, %                 12.3 (6.4, 18.0)      12.1 (9.5, 14.7)      11.7 (9.6, 13.8)        2.5 (1.2, 3.7)     -4.3 (-5.7, -3.0)     -3.2 (-4.1, -2.3)
+  hit by chance, share                               0.054                 0.052                 0.049                 0.042                 0.035                 0.029
+  verdict                                             open                  open                  open              not deaf              not deaf              not deaf
+
+$ plant.py sound, run again on the 24 files of 17 March, 18 April and 8 May, against the stored trials
+lines 6426, different 0

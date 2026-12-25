@@ -112,6 +112,8 @@ A fixed test on boings not in this table: slow with slow, 10 to 45 km, 10 to 30 
 
 **Added on 25 December 2026: ask the finder first.** In a list of Bryde's whale calls from the Panama Basin, made by another team with another finder, one call was usually missing when two whales called within 15 s of each other ([T-2785](panama-quiet.md)). Whether the Kauai finder does this to minke whales is not known. A new test should check it in the sound.
 
+**Added on 25 December 2026: can a finder lose the next call?** [T-2816](../failed/next-call.md) planted right whale calls into real sound. Three finders lost at most about 1% from 2 s after another call on, far less than the third missing here. A fourth, tried after the count, averages power and lost a third or more at 10 to 30 s, but only after loud first calls. We do not know which kind made the table used here.
+
 ## Limits
 
 - Every row of the open table was used in the first look. There is no untouched part.

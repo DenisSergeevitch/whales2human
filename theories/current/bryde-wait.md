@@ -133,6 +133,14 @@ The same gap in the calls shows in a second species, with a rule written first. 
 
 **Added on 25 December 2026: a call of another species does not leave this gap.** [T-2804](minke-then-bryde.md) asked what Bryde's whales on the same recorders do 10 to 30 s after a *minke* whale's call arrives. They call as usual: 237 calls, 227 due (1.05 times, 0.89 to 1.11). 18 listeners that heard both kinds made 3 calls of 18.6 due after their own kind. So the recorders do not fail after just any call. Still open are waiting, and Bryde's calls lost after another Bryde's call when they are found, placed, matched to a whale or joined into tracks. In minke whales the same page finds calls missing when two calls reach the recorders within 10 s of each other, also next to fast callers. So "fast callers miss nothing" above is no full protection against lost calls.
 
+## A finder tried on real sound
+
+**Added on 25 December 2026 from [T-2816](../failed/next-call.md).** Real right whale calls were planted into real sound of another place, after another call. The gap here stays open:
+
+- Three ways to take the background away lost at most about 1% of calls from 2 s on. A running mean of *power* that fades in 11 s, as long as the memory described for the finder off Kauai, lost 59% at 10 to 20 s and 44% at 20 to 30 after a first call 30 dB over the noise. That part was tried after the count.
+- So a deaf finder can make a gap of tens of seconds if it averages power and the first calls are loud. The authors' wording points rather to a mean of size, which lost 9% and 2%. They also write that missed calls are near zero.
+- Such a finder is deafest at once. The gap here is deepest later, from 10 to 30 s.
+
 ## What follows for sperm whales
 
 - **Can follow:** a test on placed or detected calls must ask first whether a call can be lost *because another whale has just called*. Such a loss looks like a polite silence.

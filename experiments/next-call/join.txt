@@ -1,0 +1,6 @@
+lone real calls on three or more recorders that the joining step keeps whole: 1623 on 86 days
+  first entry of the second call after the first call       0 to 2 s      2 to 5 s     5 to 10 s    10 to 20 s    20 to 30 s    30 to 60 s
+  place-checked joining (Garcia 2025, rewritten)               33.6%         20.7%          7.9%          0.4%          0.0%          0.0%
+     ... second call not kept whole                            37.7%         24.3%          8.9%          0.5%          0.0%          0.0%
+  PLANTED FAULT: all within 15.3 s is one call                100.0%        100.0%        100.0%         52.2%          0.0%          0.0%
+     ... second call not kept whole                           100.0%        100.0%        100.0%         52.2%          0.0%          0.0%

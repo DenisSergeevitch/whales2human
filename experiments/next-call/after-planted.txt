@@ -1,0 +1,28 @@
+first calls in the list at 10, 15, 20, 25 dB or more over noise: 18.8%, 7.6%, 2.2%, 0.5%
+loss of the second call in %, and calls found when alone; delays 0 to 2, 2 to 5, 5 to 10, 10 to 20, 20 to 30, 30 to 60
+file        first call as in the list    22.0 of 287     0.0 of 292     0.0 of 287     0.0 of 277     0.0 of 288     0.0 of 284
+file        first call 10 dB over noise    34.9 of 284     0.0 of 302     0.0 of 288     0.0 of 293     0.0 of 283     0.0 of 281
+file        first call 20 dB over noise    61.2 of 294     1.7 of 296     0.0 of 278     0.0 of 274     0.0 of 294     0.0 of 281
+file        first call 30 dB over noise    87.0 of 299    10.6 of 293     0.0 of 287     0.0 of 286     0.0 of 271     0.0 of 294
+file        first call 40 dB over noise    99.3 of 287    16.7 of 299     0.0 of 282     0.0 of 282     0.0 of 289     0.0 of 289
+run         first call as in the list    23.2 of 289     0.3 of 293     0.3 of 293     0.0 of 275     0.0 of 294     0.0 of 291
+run         first call 10 dB over noise    37.8 of 291     0.3 of 301     0.0 of 290     0.0 of 294     0.0 of 288     0.0 of 289
+run         first call 20 dB over noise    58.4 of 296     2.0 of 294     1.4 of 283    -0.4 of 281     0.0 of 298     0.0 of 284
+run         first call 30 dB over noise    79.2 of 298    16.3 of 300     2.4 of 290     0.0 of 289    -0.4 of 270     0.0 of 294
+run         first call 40 dB over noise    97.9 of 292    35.1 of 299     3.8 of 287    -0.4 of 284     0.0 of 294     0.0 of 292
+gpl         first call as in the list    22.8 of 290     0.0 of 289     0.0 of 288     0.0 of 274     0.0 of 293     0.0 of 288
+gpl         first call 10 dB over noise    37.0 of 289     0.0 of 299     0.0 of 289     0.0 of 293     0.3 of 288     0.0 of 285
+gpl         first call 20 dB over noise    63.8 of 293     1.7 of 293     0.0 of 276     0.4 of 281     0.0 of 297     0.0 of 287
+gpl         first call 30 dB over noise    90.3 of 300     9.5 of 296    -0.3 of 290     0.0 of 288     0.7 of 271     0.0 of 298
+gpl         first call 40 dB over noise   100.0 of 286    17.2 of 302     0.0 of 285     0.0 of 287     0.3 of 296     0.0 of 291
+run, power  first call as in the list    27.4 of 288     4.8 of 293     3.8 of 291     1.8 of 277     1.0 of 294     0.0 of 290
+run, power  first call 10 dB over noise    45.7 of 293     3.0 of 301     1.1 of 285     2.0 of 294     0.3 of 289     0.0 of 289
+run, power  first call 20 dB over noise    75.5 of 298    32.5 of 295    32.2 of 283    20.1 of 279     9.3 of 302     0.3 of 287
+run, power  first call 30 dB over noise    90.6 of 298    78.2 of 298    73.2 of 291    59.3 of 290    43.9 of 269    13.4 of 298
+run, power  first call 40 dB over noise    93.5 of 291    98.3 of 300    96.5 of 288    93.0 of 285    78.5 of 293    48.6 of 290
+run, size   first call as in the list    24.2 of 289     1.7 of 293     0.7 of 292     1.1 of 276     0.0 of 294     0.0 of 290
+run, size   first call 10 dB over noise    39.0 of 292     0.0 of 300     0.7 of 288     0.3 of 294     0.0 of 288     0.0 of 288
+run, size   first call 20 dB over noise    63.9 of 296     6.4 of 295     4.6 of 281     3.2 of 281     0.3 of 300    -0.4 of 285
+run, size   first call 30 dB over noise    84.6 of 298    42.8 of 299    22.1 of 290     9.0 of 288     1.5 of 269     1.4 of 296
+run, size   first call 40 dB over noise    93.1 of 291    76.3 of 300    60.3 of 287    36.8 of 285    13.1 of 297     2.4 of 292
+planted in the sound itself against the short cut in the picture: the same answer for the second call in 334 of 336
