@@ -1,7 +1,53 @@
 {
-  "n_files": 12,
-  "n_rows": 447,
+  "n_rows": 346,
   "n_dates": 3,
+  "n_dates_ge5": 3,
+  "date_counts": {
+    "BLE:2019-10-28": 27,
+    "BLE:2020-07-06": 273,
+    "JAX:2020-12-11": 46
+  },
+  "p1_pooled_r": 0.05907,
+  "p1_ci_lo": 0.033,
+  "p1_ci_hi": 0.07922,
+  "p1_eq_date_r": 0.0484,
+  "per_date": {
+    "BLE:2019-10-28": {
+      "n": 27,
+      "r": 0.033
+    },
+    "BLE:2020-07-06": {
+      "n": 273,
+      "r": 0.0473
+    },
+    "JAX:2020-12-11": {
+      "n": 46,
+      "r": 0.0649
+    }
+  },
+  "lodo_m1_vs_m0": {
+    "mse0": 0.1026883,
+    "mse1": 0.1020628,
+    "delta_mse": 0.0006254
+  },
+  "fwd_vs_fut": {
+    "n_rows": 215,
+    "r_fwd": 0.11786,
+    "r_fut": -0.04605,
+    "diff": 0.16391
+  },
+  "shift_null": {
+    "n_shifts": 999,
+    "p_shift": 0.055,
+    "null_mean": -0.02286,
+    "null_sd": 0.04925,
+    "null_q95": 0.06095,
+    "max_track_span_min": 8.5,
+    "shift_rule": "within-track circular shift over [L//4, L-L//4] 30-s bins (9-min ADEON files cannot support 15-min shifts)"
+  },
+  "drop_top2": null,
+  "p4_ici_r": -0.13494,
+  "n_files": 12,
   "files": [
     {
       "site": "BLE",
@@ -99,14 +145,5 @@
       "p1_rows": 56,
       "elapsed_s": 4.9
     }
-  ],
-  "p1_pooled_r": 0.0569,
-  "p1_ci_lo": -0.1695,
-  "p1_ci_hi": 0.08496,
-  "p4_ici_r": -0.07498,
-  "date_counts": {
-    "BLE:2019-10-28": 33,
-    "BLE:2020-07-06": 358,
-    "JAX:2020-12-11": 56
-  }
+  ]
 }

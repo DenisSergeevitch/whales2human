@@ -280,7 +280,10 @@ def score_windows(win_rows: list[dict], veto_map: dict[str, set[tuple[int, int]]
             ub = u_map[(fk, tb)]
             mb = tmap[tb]
             for b, bc in mb.items():
-                if bc["cn"] < MIN_ICI or bc["gn"] < MIN_ICI or bc["cl"] is None or bc["gl"] is None:
+                # Target for decision at end of 30-s bin b (t0 = (b+1)*30) is row b+1's guarded
+                # window [t0+3, t0+33) — zero overlap with bin b.
+                bn = mb.get(b + 1)
+                if bn is None or bc["cn"] < MIN_ICI or bn["gn"] < MIN_ICI or bc["cl"] is None or bn["gl"] is None:
                     continue
                 bp = mb.get(b - 1)
                 if bp is None or bp["cn"] < MIN_ICI or bp["cl"] is None:
@@ -295,8 +298,9 @@ def score_windows(win_rows: list[dict], veto_map: dict[str, set[tuple[int, int]]
                     ap = ma.get(b - 1)
                     if ac is None or ap is None or ac["cn"] < MIN_ICI or ap["cn"] < MIN_ICI or ac["cl"] is None or ap["cl"] is None:
                         continue
-                    an = ma.get(b + 1)
-                    d_fut = (an["gl"] - ac["gl"]) if (ac["gn"] >= MIN_ICI and ac["gl"] is not None and an is not None and an["gn"] >= MIN_ICI and an["gl"] is not None) else None
+                    an1 = ma.get(b + 1)
+                    an2 = ma.get(b + 2)
+                    d_fut = (an2["gl"] - an1["gl"]) if (an1 is not None and an1["gn"] >= MIN_ICI and an1["gl"] is not None and an2 is not None and an2["gn"] >= MIN_ICI and an2["gl"] is not None) else None
                     recs.append({
                         "file": fk,
                         "ta": ta,
@@ -305,7 +309,7 @@ def score_windows(win_rows: list[dict], veto_map: dict[str, set[tuple[int, int]]
                         "sdate": f"{bc['site']}:{bc['date']}",
                         "ici_b_cur": bc["cl"],
                         "d_ici_b_prev": bc["cl"] - bp["cl"],
-                        "d_ici_b_next": bc["gl"] - bc["cl"],
+                        "d_ici_b_next": bn["gl"] - bc["cl"],
                         "ici_a_cur": ac["cl"],
                         "d_ici_a": ac["cl"] - ap["cl"],
                         "d_ici_a_fut": d_fut,
@@ -403,6 +407,7 @@ def score_windows(win_rows: list[dict], veto_map: dict[str, set[tuple[int, int]]
             rsh = partial_r(np.array(xs), y[idxs], X0[idxs])
             if math.isfinite(rsh):
                 null_rs.append(rsh)
+    max_span_bins = max((ks[-1] - ks[0] + 1 for ks, _, _ in a_dvals.values()), default=0)
     sh_info = {"p_shift": None, "null_mean": None, "null_sd": None, "null_q95": None}
     if null_rs:
         na = np.array(null_rs)
@@ -412,6 +417,8 @@ def score_windows(win_rows: list[dict], veto_map: dict[str, set[tuple[int, int]]
             "null_mean": round(float(na.mean()), 5),
             "null_sd": round(float(na.std()), 5),
             "null_q95": round(float(np.percentile(na, 95)), 5),
+            "max_track_span_min": round(max_span_bins * WIN_S / 60.0, 2),
+            "shift_rule": "within-track circular shift over [L//4, L-L//4] 30-s bins (9-min ADEON files cannot support 15-min shifts)",
         }
 
     # Drop top-2 dates
@@ -496,6 +503,8 @@ def main() -> None:
             for b in range(bmin, bmax + 1):
                 lo = b * WIN_S
                 c_ts = ts[(ts >= lo) & (ts < lo + WIN_S)]
+                # Row b's guarded bin covers [b*30+3, (b+1)*30+3); score_windows reads row b+1
+                # for a decision at the end of bin b.
                 g_ts = ts[(ts >= lo + GUARD_S) & (ts < lo + WIN_S + GUARD_S)]
                 def stat(a):
                     if len(a) < 2:

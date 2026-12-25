@@ -88,11 +88,12 @@ def build_pairs(rows, veto, panel_set, min_sep=MIN_SEP, neg_el=False, low_ag=Fal
             bm = tmap[tb]
             for m, bc in bm.items():
                 bp = bm.get(m - 1)
-                if bp is None:
+                bn = bm.get(m + 1)
+                if bp is None or bn is None:
                     continue
-                if bc["ni"] < MIN_ICI or bp["ni"] < MIN_ICI or bc["gni"] < MIN_ICI:
+                if bc["ni"] < MIN_ICI or bp["ni"] < MIN_ICI or bn["gni"] < MIN_ICI:
                     continue
-                if None in (bp["li"], bc["li"], bc["gli"], bp["el"], bc["el"], bc["gel"]):
+                if None in (bp["li"], bc["li"], bn["gli"], bp["el"], bc["el"], bn["gel"]):
                     continue
                 if low_ag and bc["ag"] != 0:
                     continue
@@ -116,7 +117,7 @@ def build_pairs(rows, veto, panel_set, min_sep=MIN_SEP, neg_el=False, low_ag=Fal
                         continue
                     out.append({
                         "sd": f"{bc['dep']}:{bc['date']}",
-                        "y": bc["gli"] - bc["li"],
+                        "y": bn["gli"] - bc["li"],
                         "x": ac["li"] - ap["li"],
                         "ib": bc["li"],
                         "dbp": bc["li"] - bp["li"],
@@ -125,7 +126,7 @@ def build_pairs(rows, veto, panel_set, min_sep=MIN_SEP, neg_el=False, low_ag=Fal
                         "ia": ac["li"],
                         "ea": ac["el"],
                         "ediff": ac["el"] - bc["el"],
-                        "ysteer": (1.0 if ac["el"] > bc["el"] else -1.0) * (bc["gel"] - bc["el"]),
+                        "ysteer": (1.0 if ac["el"] > bc["el"] else -1.0) * (bn["gel"] - bc["el"]),
                     })
     return out
 
@@ -174,19 +175,19 @@ def cross_check(rows):
             for m, rc in mm.items():
                 rp = mm.get(m - 1)
                 if rp is not None:
-                    by_m[m].append((rp, rc))
+                    by_m[m].append((rp, rc, mm.get(m + 1)))
         return by_m
     cm, sm = idx_panel("panel2_canyon2019"), idx_panel("cross_slope2019")
     recs, ia, ib, ea, eb = [], [], [], [], []
     for m in sorted(set(cm) & set(sm)):
         for src, dst in ((cm, sm), (sm, cm)):
-            for bp, bc in dst[m]:
-                if bc["gni"] < MIN_ICI or bc["gli"] is None:
+            for bp, bc, bn in dst[m]:
+                if bn is None or bn["gni"] < MIN_ICI or bn["gli"] is None:
                     continue
-                for ap, ac in src[m]:
+                for ap, ac, _ in src[m]:
                     ia.append(ac["li"]); ib.append(bc["li"])
                     ea.append(ac["el"]); eb.append(bc["el"])
-                    recs.append((ac["li"] - ap["li"], bc["gli"] - bc["li"], bc["li"], bc["li"] - bp["li"], bc["el"], bc["el"] - bp["el"]))
+                    recs.append((ac["li"] - ap["li"], bn["gli"] - bc["li"], bc["li"], bc["li"] - bp["li"], bc["el"], bc["el"] - bp["el"]))
     if not recs:
         return 0, None, None, None
     arr = np.array(recs, dtype=np.float64)
@@ -229,9 +230,10 @@ def verify_atlantic(csv_path: Path, veto_path: Path | None, summary_path: Path |
             mb = tmap[tb]
             for b, bc in mb.items():
                 bp = mb.get(b - 1)
-                if bp is None or bc["cn"] < min_ici_a or bc["gn"] < min_ici_a or bp["cn"] < min_ici_a:
+                bn = mb.get(b + 1)
+                if bp is None or bn is None or bc["cn"] < min_ici_a or bn["gn"] < min_ici_a or bp["cn"] < min_ici_a:
                     continue
-                if None in (bc["cl"], bc["gl"], bp["cl"]):
+                if None in (bc["cl"], bn["gl"], bp["cl"]):
                     continue
                 for ta in tids:
                     if ta == tb or (min(ta, tb), max(ta, tb)) in vs:
@@ -239,19 +241,19 @@ def verify_atlantic(csv_path: Path, veto_path: Path | None, summary_path: Path |
                     if float(np.dot(u_map[(fk, ta)], ub)) > cos_sep:
                         continue
                     ma = tmap[ta]
-                    ac, ap, an = ma.get(b), ma.get(b - 1), ma.get(b + 1)
+                    ac, ap, an1, an2 = ma.get(b), ma.get(b - 1), ma.get(b + 1), ma.get(b + 2)
                     if ac is None or ap is None or ac["cn"] < min_ici_a or ap["cn"] < min_ici_a:
                         continue
                     if None in (ac["cl"], ap["cl"]):
                         continue
                     dfut = (
-                        an["gl"] - ac["gl"]
-                        if (an is not None and ac["gn"] >= min_ici_a and an["gn"] >= min_ici_a and ac["gl"] is not None and an["gl"] is not None)
+                        an2["gl"] - an1["gl"]
+                        if (an1 is not None and an2 is not None and an1["gn"] >= min_ici_a and an2["gn"] >= min_ici_a and an1["gl"] is not None and an2["gl"] is not None)
                         else None
                     )
                     recs.append({
                         "sd": bc["sd"],
-                        "y": bc["gl"] - bc["cl"],
+                        "y": bn["gl"] - bc["cl"],
                         "x": ac["cl"] - ap["cl"],
                         "ib": bc["cl"],
                         "dbp": bc["cl"] - bp["cl"],

@@ -124,3 +124,24 @@ All scoring operates on the strictly causal `60 s` UTC minute grid (plus the `+5
 - **Stage 2 Gulf of Mexico presence-screened panel (`stage2_files.csv`):** Because unscreened `00–04 UTC` SHRU files rarely contained two simultaneous sperm-whale foraging bouts, we select **16 disjoint `SHRU_2018_Canyon` dates** using **independent presence metadata** (`experiments/gulf-codas-minutes.csv`, single-channel `SRHGOM` Rockhopper S6 ~10 km away — zero SHRU tracks or outcomes). Exclusion rule: drop all Stage 1 `canyon_2018` dates and keep `>= 2` days from `2018-05-22`, `2018-05-23`, `2018-07-07`, and `2018-07-09`. Keep files `>= 350 MB` with overlapping `SRHGOM` `train >= 3`, pick the best file/day by `tot_clicks`, and greedily pick top **16** dates with `>= 2` days spacing. **Exact same frozen `extract.py` and `score.py` constants** (zero threshold tuning).
 - **Stage 2 Atlantic cross-ocean dense panel (`atlantic_dense_files.csv`):** To avoid the low power of the 12 unscreened `T-1152` Atlantic files (3 active dates, `447` rows, `BLE:2020-07-06` = 80% weight), we deterministically pick the **top 16 distinct `BLE` dates** by `pair_windows` from `experiments/adeon/heading-recordings.csv` (`AMAR705` 2019–2020, reused explicitly for a *new* 30-s `Δ log ICI` endpoint, never claimed as unseen). Scored with upgraded `atlantic_check.py`: pairwise lag-lock echo veto (`4 ms` bins, `[-500, +500] ms`), `M0` own-history baseline, LODO ridge MSE saving, anti-causal future control, circular shift (`999` perms), cluster bootstrap (`5000` draws), and drop-top-2-dates.
 - **Stage 2 verdict rules:** Same thresholds as §5 applied separately to `stage2_canyon2018` (with `panel1` reported pooled as a sensitivity line) and to `atlantic_dense_files.csv` (requiring `>= 6` dates with `>= 5` rows and `>= 200` rows, otherwise `INCONCLUSIVE`). Stage 1's `INCONCLUSIVE` result in `summary.json` stays untouched.
+
+## 8. Post-Scoring Correction & Rule Alignment (2026-12-25)
+
+Added after PR `#2634` review by `@DenisSergeevitch` (all rescored outcomes are **corrections after scoring**, with pre-correction numbers preserved in the report and git history `876884ddf`):
+
+1. **Off-by-one target window fixed (`extract.py`, `score.py`, `atlantic_check.py`, `check.py`):**
+   - `extract.py` / `atlantic_check.py` write row `m`'s guarded bin `g_*` over `[m*W + guard, (m+1)*W + guard)` (`W = 60 s, guard = 5 s` for Gulf SHRU; `W = 30 s, guard = 3 s` for Atlantic ADEON). For a decision at the end of bin `m` (`t0 = (m+1)*W`), the planned target `[t0 + guard, t0 + W + guard)` is row **`m + 1`**'s `g_*` columns — NOT row `m`'s.
+   - Earlier code read row `m`'s `g_*`, overlapping 55/60 s (SHRU) and 27/30 s (ADEON) with the baseline. This affected `P1`, `P2`, `P3`, `cross_mooring_decoy`, `other_date_decoy`, `time_reversed_control`, and anti-causal future `A` (`m+2 - m+1`, now reading rows `m+2` and `m+1`'s `g_*`).
+   - `score.py --self-test` now includes an end-to-end click-level test through `extract.summarize_minutes`: (a) planted next-minute copy (`n=608`, `dir 0→1=+0.9053, 1→0=+0.0305`), and (b) same-minute jump leak trap (`n=608`, `partial_r=-0.0071`).
+2. **Single primary statistic:** **Pooled partial `r` with station-date cluster-bootstrap 95% CI** (`10,000` draws for SHRU, `5,000` for Atlantic). Equal-date mean partial `r` is reported as a secondary leverage check.
+3. **Explicit numeric definitions replacing earlier prose in §§4–6:**
+   - Threshold for *"substantially"* above the shared-drift ceiling (§6.3): **`pooled_r >= +0.10`** with 95% CI lower bound `> 0.0`, matched `fwd − fut` CI lower bound `> 0.0`, and `p_shift < 0.025`.
+   - Revised placebo limit (superseding §4's `Ch3 +1.037 s >= 99%`): **non-periodic staggered shift `[0.413, 1.197, 2.731] s` collapses `>= 97%` of coherent clicks with `0` passing tracks** (`Ch3 +1.037 s` retained as a periodic-ICI diagnostic).
+   - Active tracking & scoring constants (superseding initial §4–5 prose): `TRK_MAX_DT_S = 20.0 s`, `TRK_MAX_DSEL = 0.025`, `MIN_VALID_ICI = 8`.
+4. **Verdict rule alignment (`score.py`):**
+   - Stage 2 minimum rows aligned to **`200`** (`>= 6` dates `>= 5` rows and `>= 200` rows, matching §7).
+   - CI straddling both `0.0` and `+0.10` returns **`INCONCLUSIVE`** (matching §5).
+   - Missing 49-km cross-mooring decoy data (`cross_r is None`) never auto-passes `beats_cross`.
+5. **Circular-shift span limitation disclosed explicitly:**
+   - Plan §5 specifies `>= 15 min` shifts. In 9-min Atlantic `ADEON` files, tracks span at most **`8.5 min`**, so `atlantic_check.py` shifts within-track over `[L//4, L−L//4]` 30-s bins.
+   - In Gulf `SHRU` Stage 2 (`102` rows), **`77/102` rows** come from `A` tracks spanning `< 30 min` (unable to take `>= 15 min` shifts), and only `25/102` rows satisfy `span >= 30 min` and `L >= 30` (`p_shift_strict15 = 1.0`). Both diagnostics are now exported directly in `shift_null`.

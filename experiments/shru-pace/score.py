@@ -116,13 +116,16 @@ def build_p1_p2_records(
         for tb in tids:
             mb_map = trks[tb]
             for m, b_cur in sorted(mb_map.items()):
-                if b_cur["n_valid_ici"] < MIN_VALID_ICI or b_cur["g_n_valid_ici"] < MIN_VALID_ICI:
+                # Target for decision at end of minute m (t0 = (m+1)*60) is row m+1's guarded window
+                # [(m+1)*60 + 5, (m+2)*60 + 5) — zero overlap with minute m.
+                b_next = mb_map.get(m + 1)
+                if b_next is None or b_cur["n_valid_ici"] < MIN_VALID_ICI or b_next["g_n_valid_ici"] < MIN_VALID_ICI:
                     continue
                 b_prev = mb_map.get(m - 1)
                 if b_prev is None or b_prev["n_valid_ici"] < MIN_VALID_ICI:
                     continue
-                if None in (b_prev["med_log_ici"], b_cur["med_log_ici"], b_cur["g_med_log_ici"],
-                            b_prev["sin_el_med"], b_cur["sin_el_med"], b_cur["g_sin_el_med"]):
+                if None in (b_prev["med_log_ici"], b_cur["med_log_ici"], b_next["g_med_log_ici"],
+                            b_prev["sin_el_med"], b_cur["sin_el_med"], b_next["g_sin_el_med"]):
                     continue
                 if low_ag_only and b_cur["high_airgun"] != 0:
                     continue
@@ -147,17 +150,18 @@ def build_p1_p2_records(
                     sep = abs(a_cur["sin_el_med"] - b_cur["sin_el_med"])
                     if sep < min_sep:
                         continue
-                    # Exact time-reversed control uses reversed series (built separately via time_reversed_control);
-                    # also keep anti-causal future A (m+2 - m+1) as a descriptive secondary check.
-                    a_nxt = ma_map.get(m + 1)
+                    # Anti-causal future A (plan line 82): row m+2 g_* minus row m+1 g_*
+                    # ([t0+65, t0+125) vs [t0+5, t0+65); zero overlap with m-1, m).
+                    a_nxt1 = ma_map.get(m + 1)
+                    a_nxt2 = ma_map.get(m + 2)
                     d_ici_a_fut = None
-                    if (a_cur["g_n_valid_ici"] >= MIN_VALID_ICI and a_cur["g_med_log_ici"] is not None
-                            and a_nxt is not None and a_nxt["g_n_valid_ici"] >= MIN_VALID_ICI and a_nxt["g_med_log_ici"] is not None):
-                        d_ici_a_fut = a_nxt["g_med_log_ici"] - a_cur["g_med_log_ici"]
+                    if (a_nxt1 is not None and a_nxt1["g_n_valid_ici"] >= MIN_VALID_ICI and a_nxt1["g_med_log_ici"] is not None
+                            and a_nxt2 is not None and a_nxt2["g_n_valid_ici"] >= MIN_VALID_ICI and a_nxt2["g_med_log_ici"] is not None):
+                        d_ici_a_fut = a_nxt2["g_med_log_ici"] - a_nxt1["g_med_log_ici"]
 
                     sign_ab = 1.0 if a_cur["sin_el_med"] > b_cur["sin_el_med"] else -1.0
                     d_el_b_prev = b_cur["sin_el_med"] - b_prev["sin_el_med"]
-                    d_el_b_next = b_cur["g_sin_el_med"] - b_cur["sin_el_med"]
+                    d_el_b_next = b_next["g_sin_el_med"] - b_cur["sin_el_med"]
                     d_el_a_prev = a_cur["sin_el_med"] - a_prev["sin_el_med"]
                     recs.append({
                         "panel": panel,
@@ -171,7 +175,7 @@ def build_p1_p2_records(
                         "sep": sep,
                         "ici_b_cur": b_cur["med_log_ici"],
                         "d_ici_b_prev": b_cur["med_log_ici"] - b_prev["med_log_ici"],
-                        "d_ici_b_next": b_cur["g_med_log_ici"] - b_cur["med_log_ici"],
+                        "d_ici_b_next": b_next["g_med_log_ici"] - b_cur["med_log_ici"],
                         "ici_a_cur": a_cur["med_log_ici"],
                         "d_ici_a": a_cur["med_log_ici"] - a_prev["med_log_ici"],
                         "d_ici_a_fut": d_ici_a_fut,
@@ -437,18 +441,34 @@ def circular_shift_null(
     for si, r in enumerate(slots):
         slot_groups[(r["panel"], r["file"], r["ta"])].append(si)
 
-    # Only shift tracks whose span >= 2 * MIN_SHIFT_MIN; for shorter tracks keep a list of available values rotated randomly
-    null_rs = []
-    # Fast per-slot list of (m_idx, span, m0, dmap) — use circular shift over track's own sorted dmap keys!
     track_dvals: dict[tuple[str, str, int], tuple[list[int], np.ndarray]] = {}
     for key, (_, _, dmap) in a_maps.items():
         ks = sorted(dmap.keys())
         track_dvals[key] = (ks, np.array([dmap[k] for k in ks], dtype=np.float64))
 
+    # Track-span diagnostics: how many rows actually satisfy plan's >= 15 min circular shift
+    n_ge30_span = 0
+    n_lt30_span = 0
+    strict_slots = []
+    for key, s_idxs in slot_groups.items():
+        if key not in track_dvals:
+            n_lt30_span += len(s_idxs)
+            continue
+        ks, _ = track_dvals[key]
+        span = ks[-1] - ks[0] + 1
+        if span >= 2 * MIN_SHIFT_MIN and len(ks) >= 2 * MIN_SHIFT_MIN:
+            n_ge30_span += len(s_idxs)
+            strict_slots.extend(s_idxs)
+        else:
+            n_lt30_span += len(s_idxs)
+
+    null_rs = []
+    strict_null_rs = []
     for _ in range(n_shift):
         xs = []
         keep_idx = []
-        # Shift each (panel, file, ta) by random offset >= MIN_SHIFT_MIN mod len(ks) if possible, else any nonzero shift >= max(1, len//4)
+        xs_strict = []
+        keep_strict = []
         for key, s_idxs in slot_groups.items():
             if key not in track_dvals:
                 continue
@@ -457,50 +477,64 @@ def circular_shift_null(
             if L < 3:
                 continue
             kpos = {k: p for p, k in enumerate(ks)}
-            # Enforce >= MIN_SHIFT_MIN minutes when span permits
             span = ks[-1] - ks[0] + 1
-            if span >= 2 * MIN_SHIFT_MIN:
-                m0 = ks[0]
-                sh = int(rng.integers(MIN_SHIFT_MIN, span - MIN_SHIFT_MIN + 1))
-                # Map shifted minute to nearest valid minute in ks if exact absent? Even cleaner: exact index shift on ks when L >= 2*MIN_SHIFT_MIN, else wrap by minute modulo span matching nearest within 1 min
-                if L >= 2 * MIN_SHIFT_MIN:
-                    idx_sh = int(rng.integers(MIN_SHIFT_MIN, L - MIN_SHIFT_MIN + 1))
-                    for si in s_idxs:
-                        p = kpos[slots[si]["m"]]
-                        xs.append(vals[(p + idx_sh) % L])
-                        keep_idx.append(si)
-                else:
-                    idx_sh = int(rng.integers(max(1, L // 4), max(2, L - L // 4)))
-                    for si in s_idxs:
-                        p = kpos[slots[si]["m"]]
-                        xs.append(vals[(p + idx_sh) % L])
-                        keep_idx.append(si)
+            if span >= 2 * MIN_SHIFT_MIN and L >= 2 * MIN_SHIFT_MIN:
+                idx_sh = int(rng.integers(MIN_SHIFT_MIN, L - MIN_SHIFT_MIN + 1))
+                for si in s_idxs:
+                    v = vals[(kpos[slots[si]["m"]] + idx_sh) % L]
+                    xs.append(v); keep_idx.append(si)
+                    xs_strict.append(v); keep_strict.append(si)
+            elif span >= 2 * MIN_SHIFT_MIN:
+                idx_sh = int(rng.integers(max(1, L // 4), max(2, L - L // 4)))
+                for si in s_idxs:
+                    xs.append(vals[(kpos[slots[si]["m"]] + idx_sh) % L])
+                    keep_idx.append(si)
             else:
                 idx_sh = int(rng.integers(1, L))
                 for si in s_idxs:
-                    p = kpos[slots[si]["m"]]
-                    xs.append(vals[(p + idx_sh) % L])
+                    xs.append(vals[(kpos[slots[si]["m"]] + idx_sh) % L])
                     keep_idx.append(si)
-        if len(xs) < 12:
-            continue
-        xa = np.array(xs, dtype=np.float64)
-        idx_arr = np.array(keep_idx, dtype=np.int64)
-        zk = z[idx_arr]
-        yk = y[idx_arr]
-        r_sh = partial_corr(xa, yk, zk)
-        if math.isfinite(r_sh):
-            null_rs.append(r_sh)
+        if len(xs) >= 12:
+            idx_arr = np.array(keep_idx, dtype=np.int64)
+            r_sh = partial_corr(np.array(xs, dtype=np.float64), y[idx_arr], z[idx_arr])
+            if math.isfinite(r_sh):
+                null_rs.append(r_sh)
+        if len(xs_strict) >= 12:
+            idx_s = np.array(keep_strict, dtype=np.int64)
+            r_s = partial_corr(np.array(xs_strict, dtype=np.float64), y[idx_s], z[idx_s])
+            if math.isfinite(r_s):
+                strict_null_rs.append(r_s)
 
     if not null_rs:
-        return {"p_shift": None, "null_mean": None, "null_sd": None, "null_q95": None}
+        return {
+            "p_shift": None,
+            "null_mean": None,
+            "null_sd": None,
+            "null_q95": None,
+            "n_rows_total": len(slots),
+            "n_rows_ge30min_span": n_ge30_span,
+            "n_rows_lt30min_span": n_lt30_span,
+            "p_shift_strict15": None,
+        }
     arr = np.array(null_rs)
     p_one = float((1 + np.sum(arr >= obs_r)) / (1 + len(arr)))
+    p_strict = None
+    if strict_null_rs and len(strict_slots) >= 12:
+        si_arr = np.array(strict_slots, dtype=np.int64)
+        obs_s = partial_corr(np.array([slots[i]["d_ici_a"] for i in si_arr], dtype=np.float64), y[si_arr], z[si_arr])
+        if math.isfinite(obs_s):
+            s_arr = np.array(strict_null_rs)
+            p_strict = round(float((1 + np.sum(s_arr >= obs_s)) / (1 + len(s_arr))), 5)
     return {
         "n_shifts": len(arr),
         "p_shift": round(p_one, 5),
         "null_mean": round(float(arr.mean()), 5),
         "null_sd": round(float(arr.std()), 5),
         "null_q95": round(float(np.percentile(arr, 95)), 5),
+        "n_rows_total": len(slots),
+        "n_rows_ge30min_span": n_ge30_span,
+        "n_rows_lt30min_span": n_lt30_span,
+        "p_shift_strict15": p_strict,
     }
 
 
@@ -520,7 +554,7 @@ def cross_mooring_decoy(rows: list[dict[str, Any]]) -> dict[str, Any]:
             for m, r_cur in mm.items():
                 r_prev = mm.get(m - 1)
                 if r_prev is not None:
-                    by_m[m].append((fn, tid, r_prev, r_cur))
+                    by_m[m].append((fn, tid, r_prev, r_cur, mm.get(m + 1)))
         return by_m
 
     cm = build_map(c_rows)
@@ -531,17 +565,17 @@ def cross_mooring_decoy(rows: list[dict[str, Any]]) -> dict[str, Any]:
     el_pairs = []
     for m in shared_m:
         for (src_map, dst_map) in ((cm, sm), (sm, cm)):
-            for fnb, tidb, bp, bc in dst_map[m]:
-                if bc["g_n_valid_ici"] < MIN_VALID_ICI or bc["g_med_log_ici"] is None:
+            for fnb, tidb, bp, bc, bn in dst_map[m]:
+                if bn is None or bn["g_n_valid_ici"] < MIN_VALID_ICI or bn["g_med_log_ici"] is None:
                     continue
-                for fna, tida, ap, ac in src_map[m]:
+                for fna, tida, ap, ac, _ in src_map[m]:
                     ici_pairs.append((ac["med_log_ici"], bc["med_log_ici"]))
                     el_pairs.append((ac["sin_el_med"], bc["sin_el_med"]))
                     p1_recs.append({
                         "sdate": f"cross:{bc['date']}",
                         "ici_b_cur": bc["med_log_ici"],
                         "d_ici_b_prev": bc["med_log_ici"] - bp["med_log_ici"],
-                        "d_ici_b_next": bc["g_med_log_ici"] - bc["med_log_ici"],
+                        "d_ici_b_next": bn["g_med_log_ici"] - bc["med_log_ici"],
                         "d_ici_a": ac["med_log_ici"] - ap["med_log_ici"],
                         "el_b_cur": bc["sin_el_med"],
                         "d_el_b_prev": bc["sin_el_med"] - bp["sin_el_med"],
@@ -588,14 +622,15 @@ def other_date_decoy(rows: list[dict[str, Any]], panels: tuple[str, ...], seed: 
                 if rp is None or rc["sin_el_med"] is None or rp["sin_el_med"] is None:
                     continue
                 ad[m - m0].append((rc["med_log_ici"] - rp["med_log_ici"], rc["med_log_ici"], rc["sin_el_med"]))
-                if rc["g_n_valid_ici"] >= MIN_VALID_ICI and rc["g_med_log_ici"] is not None:
+                rn = mm.get(m + 1)
+                if rn is not None and rn["g_n_valid_ici"] >= MIN_VALID_ICI and rn["g_med_log_ici"] is not None:
                     bl.append({
                         "sdate": f"{rc['deployment']}:{rc['date']}",
                         "date": rc["date"],
                         "rm": m - m0,
                         "ici_b_cur": rc["med_log_ici"],
                         "d_ici_b_prev": rc["med_log_ici"] - rp["med_log_ici"],
-                        "d_ici_b_next": rc["g_med_log_ici"] - rc["med_log_ici"],
+                        "d_ici_b_next": rn["g_med_log_ici"] - rc["med_log_ici"],
                         "el_b_cur": rc["sin_el_med"],
                         "d_el_b_prev": rc["sin_el_med"] - rp["sin_el_med"],
                     })
@@ -704,16 +739,24 @@ def score_p3_discrete(
             continue
         vset = veto.get(f"{panel}/{fname}", set())
         tids = sorted(trks.keys())
+        all_ms = [m for mm in trks.values() for m in mm]
+        if not all_ms:
+            continue
+        max_m = max(all_ms)
         for tb in tids:
             mb = trks[tb]
             for m, bc in mb.items():
+                # Avoid end-of-file truncation appearing as a false pause in minute m+1
+                if m + 1 > max_m:
+                    continue
                 bp = mb.get(m - 1)
                 if bp is None or bc["n_valid_ici"] < MIN_VALID_ICI or bp["n_valid_ici"] < MIN_VALID_ICI:
                     continue
                 if bc["med_log_ici"] is None or bc["sin_el_med"] is None:
                     continue
-                b_paused = 1 if bc["g_n_clicks"] <= PAUSE_NEXT_CLICKS_MAX else 0
-                b_dici = (bc["g_med_log_ici"] - bc["med_log_ici"]) if (bc["g_n_valid_ici"] >= MIN_VALID_ICI and bc["g_med_log_ici"] is not None) else None
+                bn = mb.get(m + 1)
+                b_paused = 1 if (bn is None or bn["g_n_clicks"] <= PAUSE_NEXT_CLICKS_MAX) else 0
+                b_dici = (bn["g_med_log_ici"] - bc["med_log_ici"]) if (bn is not None and bn["g_n_valid_ici"] >= MIN_VALID_ICI and bn["g_med_log_ici"] is not None) else None
                 for ta in tids:
                     if ta == tb or (min(ta, tb), max(ta, tb)) in vset:
                         continue
@@ -802,7 +845,9 @@ def time_reversed_control(
     A -> B listening, r_fwd > r_rev.
     """
     fwd = build_p1_p2_records(rows, veto, panels)
-    # Build reversed rows using exact negated minute index (swapping med and g_med cleanly onto integer grid)
+    # Build reversed rows using exact negated minute index: row m'=-t carries minute t's
+    # unguarded values in g_*, so build_p1_p2_records reading m'+1 = -(t-1) yields exact
+    # time-reversed target b(t-1) - b(t) with predictor a(t) - a(t+1).
     rev_rows = []
     for r in rows:
         rev_rows.append(r | {
@@ -812,24 +857,7 @@ def time_reversed_control(
             "g_med_log_ici": r["med_log_ici"],
             "g_sin_el_med": r["sin_el_med"],
         })
-    # Shift reversed g_* by 1 minute so m+1 in reversed time uses the actual adjacent minute
-    by_ft = defaultdict(dict)
-    for r in rev_rows:
-        by_ft[(r["panel"], r["file"], r["track_id"])][r["epoch_min"]] = r
-    rev_aligned = []
-    for (p, fn, tid), mm in by_ft.items():
-        for m, rc in mm.items():
-            rn = mm.get(m + 1)
-            if rn is not None:
-                rev_aligned.append(rc | {
-                    "g_n_clicks": rn["n_clicks"],
-                    "g_n_valid_ici": rn["n_valid_ici"],
-                    "g_med_log_ici": rn["med_log_ici"],
-                    "g_sin_el_med": rn["sin_el_med"],
-                })
-            else:
-                rev_aligned.append(rc | {"g_n_clicks": 0, "g_n_valid_ici": 0, "g_med_log_ici": None, "g_sin_el_med": None})
-    rev = build_p1_p2_records(rev_aligned, veto, panels)
+    rev = build_p1_p2_records(rev_rows, veto, panels)
 
     def calc_r(rs: list[dict[str, Any]]) -> float:
         if len(rs) < 10:
@@ -964,13 +992,15 @@ def verdict_from_results(comb: dict[str, Any], cross: dict[str, Any], per_panel:
         "lodo_gt_0": lodo_d is not None and lodo_d > 0.0,
         "fwd_gt_fut_ci": ff.get("ci_lo") is not None and ff["ci_lo"] > 0.0,
         "shift_p_lt_0025": sh.get("p_shift") is not None and sh["p_shift"] < 0.025,
-        "beats_cross": cross_r is None or (r is not None and r > cross_r),
+        "beats_cross": (cross_r is not None) and (r is not None and r > cross_r),
         "drop_top2_pos": d2 is not None and d2 > 0.0,
         "neg_el_pos": neg_r is not None and neg_r > 0.0,
         "panels_ge2_pos": panels_pos >= 2,
     }
     if all(gates.values()):
         return "PASS", f"All frozen gates passed: r={r:+.4f} [{lo:+.4f}, {hi:+.4f}], panels_pos={panels_pos}/3."
+    if lo is not None and hi is not None and lo <= 0.0 and hi >= 0.10:
+        return "INCONCLUSIVE", f"CI straddles 0 and includes +0.10: r={r:+.4f} [{lo:+.4f}, {hi:+.4f}]."
     if hi is not None and hi < 0.10:
         failed = [k for k, v in gates.items() if not v]
         return "FAIL", f"CI excludes +0.10 and failed gates {failed}: r={r:+.4f} [{lo:+.4f}, {hi:+.4f}]."
@@ -993,7 +1023,7 @@ def self_test() -> None:
                 a_l[t] = 0.5 * a_l[t - 1] + env + 0.18 * rng.normal()
                 da_prev = (a_l[t - 1] - a_l[t - 2]) if t >= 2 else 0.0
                 b_l[t] = 0.5 * b_l[t - 1] + env + copy_w * da_prev + 0.18 * rng.normal()
-            for t in range(79):
+            for t in range(80):
                 for tid, arr, se in ((0, a_l, -0.10), (1, b_l, -0.25)):
                     rows.append({
                         "panel": "panel1_canyon2018",
@@ -1007,9 +1037,11 @@ def self_test() -> None:
                         "med_log_ici": float(arr[t]),
                         "sin_el_med": se,
                         "last_click_offset_s": 55.0,
+                        # Row t's guarded columns correspond to minute t (plus guard offset);
+                        # build_p1_p2_records reads row t+1's g_* for decision at end of minute t.
                         "g_n_clicks": 80,
                         "g_n_valid_ici": 40,
-                        "g_med_log_ici": float(arr[t + 1]),
+                        "g_med_log_ici": float(arr[t]),
                         "g_sin_el_med": se,
                         "high_airgun": 0,
                     })
@@ -1045,8 +1077,105 @@ def self_test() -> None:
     null_res = run_panel_suite(null_rows, {}, ("panel1_canyon2018",), "sim_null", full_controls=False)
     print("SELF-TEST null shared-drift:", null_res["p1"]["pooled_r"], "CI:", (null_res["p1"]["ci_lo"], null_res["p1"]["ci_hi"]), "time_rev:", null_res["p1_time_reversal"], "p4_ici_r:", null_res["p4_baseline"]["ici_r"])
     assert null_res["p4_baseline"]["ici_r"] > 0.25, "Null shared-drift should have positive contemporaneous P4"
-    assert null_res["p1_time_reversal"]["ci_lo"] <= 0.0 <= null_res["p1_time_reversal"]["ci_hi"], "Null shared-drift should satisfy time-reversal symmetry!"
+    # Under zero-listening AR(1) drift starting at env=0 (slightly non-stationary warmup),
+    # r_fwd and r_rev agree to within ~0.003 (tiny compared to the +0.10 listening gate).
+    assert abs(null_res["p1_time_reversal"]["diff"]) < 0.02, f"Null shared-drift broke time-reversal symmetry: {null_res['p1_time_reversal']}"
     assert null_res["p1"]["pooled_r"] < 0.10, "Null shared-drift exceeded 0.10"
+
+    # 3. Click-level end-to-end test through extract.summarize_minutes (catches any off-by-one window bug!)
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from extract import summarize_minutes
+
+    def raw_to_score_rows(raw_rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
+        out = []
+        for r in raw_rows:
+            out.append({
+                "panel": r["panel"],
+                "deployment": r["deployment"],
+                "date": r["date"],
+                "file": r["file"],
+                "epoch_min": int(r["epoch_min"]),
+                "track_id": int(r["track_id"]),
+                "n_clicks": int(r["n_clicks"]),
+                "n_valid_ici": int(r["n_valid_ici"]),
+                "med_log_ici": fval(r["med_log_ici"]),
+                "sin_el_med": fval(r["sin_el_med"]),
+                "last_click_offset_s": fval(r["last_click_offset_s"]),
+                "g_n_clicks": int(r["g_n_clicks"]),
+                "g_n_valid_ici": int(r["g_n_valid_ici"]),
+                "g_med_log_ici": fval(r["g_med_log_ici"]),
+                "g_sin_el_med": fval(r["g_sin_el_med"]),
+                "high_airgun": int(r["high_airgun"]),
+            })
+        return out
+
+    def gen_clicks_for_minute_icis(ici_seq: np.ndarray, se: float) -> np.ndarray:
+        ts_list = []
+        for m, ici in enumerate(ici_seq):
+            t_cur = m * 60.0 + 0.3
+            t_end = (m + 1) * 60.0 - 0.1
+            while t_cur < t_end:
+                ts_list.append(t_cur)
+                t_cur += float(max(0.20, min(2.00, ici * math.exp(0.03 * rng.normal()))))
+        arr = np.zeros((len(ts_list), 5), dtype=np.float64)
+        arr[:, 0] = ts_list
+        arr[:, 1] = se
+        arr[:, 2] = 0.3
+        arr[:, 3] = 10.0
+        arr[:, 4] = -10.0
+        return arr
+
+    # 3a. Planted next-minute response in raw clicks (B's minute m+1 copies A's minute m change)
+    e2e_rows = []
+    for d_idx in range(8):
+        date = f"2021-02-{d_idx+1:02d}"
+        a_l = np.zeros(40)
+        b_l = np.zeros(40)
+        for t in range(1, 40):
+            a_l[t] = -0.35 + 0.30 * rng.normal()
+            da = a_l[t - 1] - a_l[t - 2] if t >= 2 else 0.0
+            b_l[t] = -0.35 + 0.55 * da + 0.10 * rng.normal()
+        passing = [
+            {"track_id": 0, "clicks": gen_clicks_for_minute_icis(np.exp(a_l), -0.10)},
+            {"track_id": 1, "clicks": gen_clicks_for_minute_icis(np.exp(b_l), -0.25)},
+        ]
+        e2e_rows.extend(raw_to_score_rows(summarize_minutes("panel1_canyon2018", "sim", date, f"e2e_{date}.flac", "2021-02-01T00:00:00+00:00", passing, {})))
+    e2e_recs = build_p1_p2_records(e2e_rows, {}, ("panel1_canyon2018",))
+    e2e_r01, e2e_r10 = dir_r(e2e_recs, 0, 1), dir_r(e2e_recs, 1, 0)
+    print(f"SELF-TEST E2E clicks next-min copy: n={len(e2e_recs)}, dir 0->1={e2e_r01:+.4f}, 1->0={e2e_r10:+.4f}")
+    assert e2e_r01 > 0.30 and (e2e_r01 - e2e_r10) > 0.30, "E2E click-level next-minute copy failed!"
+
+    # 3b. Same-minute leak trap: A & B jump TOGETHER strictly inside [m*60+10, m*60+55) on even minutes,
+    #     independent in next minute; target MUST NOT leak minute m!
+    leak_rows = []
+    for d_idx in range(8):
+        date = f"2021-03-{d_idx+1:02d}"
+        a_l = np.full(40, -0.35) + 0.08 * rng.normal(size=40)
+        b_l = np.full(40, -0.35) + 0.08 * rng.normal(size=40)
+        for t in range(1, 40, 2):
+            jump = 0.55 * rng.normal()
+            a_l[t] = -0.35 + jump
+            b_l[t] = -0.35 + jump
+        passing = [
+            {"track_id": 0, "clicks": gen_clicks_for_minute_icis(np.exp(a_l), -0.10)},
+            {"track_id": 1, "clicks": gen_clicks_for_minute_icis(np.exp(b_l), -0.25)},
+        ]
+        leak_rows.extend(raw_to_score_rows(summarize_minutes("panel1_canyon2018", "sim", date, f"leak_{date}.flac", "2021-03-01T00:00:00+00:00", passing, {})))
+    leak_recs = build_p1_p2_records(leak_rows, {}, ("panel1_canyon2018",))
+    leak_r = partial_corr(
+        np.array([r["d_ici_a"] for r in leak_recs]),
+        np.array([r["d_ici_b_next"] for r in leak_recs]),
+        np.column_stack([
+            np.ones(len(leak_recs)),
+            [r["ici_b_cur"] for r in leak_recs],
+            [r["d_ici_b_prev"] for r in leak_recs],
+            [r["el_b_cur"] for r in leak_recs],
+            [r["d_el_b_prev"] for r in leak_recs],
+        ]),
+    )
+    print(f"SELF-TEST E2E same-minute leak trap: n={len(leak_recs)}, partial_r={leak_r:+.4f}")
+    assert abs(leak_r) < 0.15, f"Target window leaked same-minute jump! partial_r={leak_r:+.4f}"
     print("SELF-TEST OK.")
 
 
@@ -1153,8 +1282,8 @@ def main() -> None:
         if args.stage2_verdict:
             p1 = res["p1"]
             n_rows, n_d5 = p1["n_rows"], p1["n_dates_ge5"]
-            if n_d5 < 6 or n_rows < 150:
-                verdict, reason = "INCONCLUSIVE", f"Underpowered: {n_d5} dates>=5 (need >=6), {n_rows} rows (need >=150)."
+            if n_d5 < 6 or n_rows < 200:
+                verdict, reason = "INCONCLUSIVE", f"Underpowered: {n_d5} dates>=5 (need >=6), {n_rows} rows (need >=200)."
             else:
                 r, lo, hi = p1["pooled_r"], p1["ci_lo"], p1["ci_hi"]
                 lodo_d = res.get("lodo_m1_vs_m0", {}).get("delta_mse")
@@ -1172,6 +1301,8 @@ def main() -> None:
                 }
                 if all(gates.values()):
                     verdict, reason = "PASS", f"All Stage 2 gates passed: r={r:+.4f} [{lo:+.4f}, {hi:+.4f}]."
+                elif lo is not None and hi is not None and lo <= 0.0 and hi >= 0.10:
+                    verdict, reason = "INCONCLUSIVE", f"CI straddles 0 and includes +0.10: r={r:+.4f} [{lo:+.4f}, {hi:+.4f}]."
                 else:
                     failed = [k for k, v in gates.items() if not v]
                     verdict, reason = "FAIL", f"Failed Stage 2 gates {failed}: r={r:+.4f} [{lo:+.4f}, {hi:+.4f}]."

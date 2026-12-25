@@ -424,7 +424,13 @@ def summarize_minutes(
     passing: list[dict[str, Any]],
     block_lf: dict[int, tuple[float, int]],
 ) -> list[dict[str, Any]]:
-    """Aggregate each passing track onto UTC-aligned 60 s bins (and +5 s guarded bins)."""
+    """Aggregate each passing track onto UTC-aligned 60 s bins.
+
+    Note: row ``m`` stores unguarded stats over ``[m*60, (m+1)*60)`` and guarded
+    stats (``g_*``) over ``[m*60 + GUARD_S, (m+1)*60 + GUARD_S)``. For a decision
+    at the end of minute ``m`` (``t0 = (m+1)*60``), the planned next-minute target
+    ``[t0 + GUARD_S, t0 + 60 + GUARD_S)`` is row ``m + 1``'s ``g_*`` columns.
+    """
     t_epoch0 = dt.datetime.fromisoformat(start_utc_iso).timestamp()
     rows: list[dict[str, Any]] = []
     for tr in passing:
@@ -443,7 +449,7 @@ def summarize_minutes(
             hi_utc = lo_utc + 60.0
             i0 = int(np.searchsorted(ts_utc, lo_utc, side="left"))
             i1 = int(np.searchsorted(ts_utc, hi_utc, side="left"))
-            # Guarded target window [lo+5, hi+5)
+            # Guarded bin for row m: [m*60+5, (m+1)*60+5); decision at end of m targets row m+1's g_* ([t0+5, t0+65))
             g0 = int(np.searchsorted(ts_utc, lo_utc + GUARD_S, side="left"))
             g1 = int(np.searchsorted(ts_utc, hi_utc + GUARD_S, side="left"))
             if i1 - i0 == 0 and g1 - g0 == 0:
