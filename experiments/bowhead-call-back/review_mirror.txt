@@ -1,0 +1,4 @@
+answers +0%: X 0.013 no change | after opening 50258, before closing 50240, ratio 1.000 (0.989 to 1.010)
+answers +10%: X 0.119 call back | after opening 49396, before closing 48981, ratio 1.008 (0.996 to 1.019)
+answers +20%: X 0.200 call back | after opening 48931, before closing 48188, ratio 1.015 (1.001 to 1.028)
+answers +30%: X 0.265 call back | after opening 47340, before closing 46720, ratio 1.013 (1.001 to 1.024)
