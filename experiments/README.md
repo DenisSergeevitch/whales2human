@@ -26828,6 +26828,22 @@ one-edit widths in ns at q = 100 ns, true local index, both predictions
 and both penultimate estimates. Expect 72 cases, 70 and 71 hits. Keep
 all detailed output local.
 
+## Alone or in company
+
+[Page](../discoveries/alone-or-in-company.md). [Plan](who/company-plan.md). Without the audio, three minutes with Python 3.11, numpy, scipy and matplotlib:
+
+```sh
+cd experiments/who
+python3 company.py development
+python3 company.py power
+python3 company.py test
+python3 company_after.py
+python3 company_groups.py
+python3 company_figure.py company.png
+```
+
+Expect **+0.002 (-0.034 to +0.035)** for the logarithm of the time between clicks and **-0.079 (-1.079 to +1.092) dB** for the received level, both "NO CHANGE beyond the limit" ([output](who/company-test.txt), [development](who/company-development.txt), [power](who/company-power.txt), [checks after the score](who/company-after.txt)). The tables come from the audio as for [whose past foretells the pace](#whose-past-foretells-the-pace) and [the second look inside the Gulf](#second-look-inside-the-gulf). No step needs a manual decision.
+
 ## Competing clicks and pulse spacing
 
 [T-628](../theories/failed/marker-crossing.md) · [Plan](marker-crossing-plan.md)
