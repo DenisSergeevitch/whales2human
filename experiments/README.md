@@ -34546,6 +34546,13 @@ python3 -I experiments/sync_buildup.py --dialogues "$D/S01/sperm-whale-dialogues
 python3 -I experiments/sync_buildup_review.py --dialogues "$D/S01/sperm-whale-dialogues.csv"
 ```
 
+One conversation as one exchange, with the programs of [T-2623](number-scope/README.md), one minute. Expect 46 exchanges and `decay 16` in sections 2 and 4:
+
+```sh
+python3 -I experiments/number-scope/make.py "$D/S01/sperm-whale-dialogues.csv" "$D/S19A/retagged.csv" conversation.csv
+python3 experiments/number-scope/after.py conversation.csv sync
+```
+
 Expect the self-test to pass, then **39 recordings on 7 dates**, ratios **1.93** early and **1.66** late, mean contrast **−0.195** and sign-flip p **0.0295**. `--self-test` runs the synthetic check alone. The second command was written after review: it finds **four pairs** of recordings that are two views of one exchange and prints mean contrast **−0.175 to −0.158** and p **0.0718 to 0.0973** over the 16 ways of keeping one view each, the result without the largest exchange, and the effect of the scorer's role filter. With both corrections together (one view per exchange, every role counted as the plan is worded) it prints **35 exchanges**, **221** and **180** co-onsets, mean contrast **−0.192 to −0.181**, p **0.0249 to 0.0343** for seed 1002 and `decay 16` for each of three seeds; with the role filter the same 35 read `standing 16`. The plan as worded reads decay, the scorer as run reads standing, and the difference is unresolved. See the [frozen plan](sync-buildup-plan.md).
 
 ## Listener ceiling
@@ -54196,6 +54203,30 @@ awk -F, -f $D/recount.awk $IN/Haifa_annotations.csv                      # recou
 
 Expect `quick even five, before the first feeding dive: BELOW`, `25 of 2326 calls`, and `quick opening, before the first feeding dive: ABOVE`, `178 of 2326 calls`. The second vote decides nothing, see the page. Fixed seeds, no manual step. Every program but `check.py` and the awk count stops if an input has another SHA-256.
 
+
+## T-2763 Grunt yardstick
+
+[Result](../theories/failed/grunt-yardstick.md) · [plan](grunt-yardstick/plan.md) · [program](grunt-yardstick/grunt.py), [score](grunt-yardstick/score.txt), [olive baboons](grunt-yardstick/build.txt), [yardstick](grunt-yardstick/yardstick.txt) · [checks after the score](grunt-yardstick/after.py), [output](grunt-yardstick/after.txt) · [second count](grunt-yardstick/check.py), [output](grunt-yardstick/check.txt) · by the reviewing agent: [recount](grunt-yardstick/review_check.py), [output](grunt-yardstick/review_check.txt), [trap](grunt-yardstick/review_trap.py), [output](grunt-yardstick/review_trap.txt), [whale counts](grunt-yardstick/review_noes.py), [output](grunt-yardstick/review_noes.txt) · [after the review](grunt-yardstick/after_review.py), [whale tests](grunt-yardstick/after-review-whales.txt), [codes and ages](grunt-yardstick/after-review-tables.txt), [where the other did not give way](grunt-yardstick/after-review-stays.txt) · [search](grunt-yardstick/search.py), [output](grunt-yardstick/search.txt)
+
+Python 3 with NumPy, and SciPy for `check.py` and `review_noes.py`. Put the two files of [S2763B](../SOURCES.md#s2763b-baboon-approaches) in `$D/silk-2016-chacma-grunts/Dryad data.txt` and `$D/silk-2018-olive-grunts/Dryad.xlsx`, outside the repository. `grunt.py` checks their SHA-256. No manual step.
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+E=experiments/grunt-yardstick
+python3 -I $E/grunt.py "$D" --check
+python3 -I $E/grunt.py "$D" --build
+python3 -I $E/grunt.py "$D" --score
+python3 -I $E/grunt.py "$D" --thin $E/noes.csv
+python3 -I $E/after.py "$D"
+python3 -I $E/check.py "$D/silk-2016-chacma-grunts/Dryad data.txt"
+python3 -I $E/review_check.py "$D/silk-2016-chacma-grunts/Dryad data.txt"
+python3 -I $E/review_noes.py $E/noes.csv
+python3 -I $E/review_trap.py $E/grunt.py "$D"
+for m in whales tables made-up rate stays; do python3 -I $E/after_review.py "$D" --$m; done
+git show 1f45ec44f:LOG.md > "$D/LOG-1f45.md" && python3 -I $E/search.py "$D/LOG-1f45.md"
+```
+
+Expect `taken off +0.07% (-0.11% to +0.22%)` and `verdict: NOT SHOWN` first in the score. From seconds to about ten minutes each. Fixed seeds, all outputs repeat to the last digit but two: `grunt.py "$D" --made-up 200` ([made-up.txt](grunt-yardstick/made-up.txt)) and sections 5 and 7 of `after.py`. There a set of names has another order in every run. The mended versions are [made-up-mended.txt](grunt-yardstick/made-up-mended.txt) and [rate-mended.txt](grunt-yardstick/rate-mended.txt).
 
 ## A hidden change in the listeners of T-2038
 
