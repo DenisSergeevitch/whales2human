@@ -41,8 +41,10 @@ The other 100 of the 104 were harmless: a title cut short, the year of a data se
 | 2. Planted wrong DOIs called right by title | 0 of 60 | **1, failed** |
 | · 30 that lead to another work | | 1 by title, 1 by author and year, 28 caught |
 | · 30 with one letter or figure changed | | 0, none of them is registered |
-| 3. Planted harmless differences accepted | 57 of 60 | 60 |
+| 3. Planted harmless differences accepted | 57 of 60 | 60, but only 41 of them changed anything. Repeated with 60 real changes: 60 |
 | 4. DOIs that could be settled | 80% | 100% |
+
+**Check 3 was weaker than its number.** In 19 of its 60 cases the link stayed as it was, because it had no accent to lose or no colon to cut at. @siriusfreak found this. We ran it again after the score with 60 links that really change, and all 60 were still called right, by the scored program and by the repaired one ([every case](../../experiments/reference-check/harmless.txt)). Lost accents stay thinly tested: only 5 links in the list have one.
 
 Only the first 30 planted DOIs test the fault that matters, a DOI of another work. There the program misses 2 in 30. For that reason all 69 places that were right by author and year were read too.
 
@@ -133,7 +135,9 @@ It takes about a second for each DOI and needs nothing but Python. **A flag mean
 
 ## Changed after review
 
-An AI agent of the same model reviewed this study on 25 December 2026. Nobody has commented on the pull request so far.
+**From @siriusfreak**, who [repeated the audit](https://github.com/DenisSergeevitch/whales2human/pull/2832#issuecomment-8057619591) on 25 December 2026 with the same 465 and 2: check 3 counted links that were not changed. It is [repeated above](#what-we-did) with 60 real changes. The first number stays in the table.
+
+**From an AI agent of the same model**, the same day, before that:
 
 - The licence table was read again and corrected. 18 of 43 became 25 of 59.
 - The doubt about Figshare is largely settled by its harvest service. Entries S2624L, S2682J, S2745B and SAONP are reworded, and S300R and S363A now say it too.
