@@ -1,0 +1,113 @@
+date,sea,tags
+2001-07-19,Gulf of Mexico,sw01_200a
+2001-07-23,Gulf of Mexico,sw01_204a
+2001-07-27,Gulf of Mexico,sw01_208b
+2001-07-28,Gulf of Mexico,sw01_209c
+2001-09-22,Mediterranean,sw01_265a
+2002-08-23,Gulf of Mexico,sw02_235c
+2002-08-25,Gulf of Mexico,sw02_237a
+2002-08-26,Gulf of Mexico,sw02_238a sw02_238b
+2002-08-27,Gulf of Mexico,sw02_239a sw02_239b
+2002-08-28,Gulf of Mexico,sw02_240a sw02_240c
+2002-09-05,Gulf of Mexico,sw02_248a
+2002-09-06,Gulf of Mexico,sw02_249a
+2002-09-10,Gulf of Mexico,sw02_253a
+2002-09-11,Gulf of Mexico,sw02_254a sw02_254b sw02_254c
+2003-06-05,Gulf of Mexico,sw03_156a
+2003-06-11,Gulf of Mexico,sw03_162a
+2003-06-12,Gulf of Mexico,sw03_163a
+2003-06-13,Gulf of Mexico,sw03_164a
+2003-06-14,Gulf of Mexico,sw03_165a sw03_165b
+2003-06-16,Gulf of Mexico,sw03_167a
+2003-06-22,Gulf of Mexico,sw03_173b
+2003-07-16,Delaware,sw03_197a sw03_197b
+2003-07-20,Delaware,sw03_201b
+2003-07-21,Delaware,sw03_202a
+2003-07-25,Delaware,sw03_206a sw03_206c
+2003-07-26,Delaware,sw03_207a
+2003-09-04,Mediterranean,sw03_247a
+2003-09-06,Mediterranean,sw03_249a sw03_249b sw03_249c
+2003-09-10,Mediterranean,sw03_253a sw03_253b sw03_253c
+2005-07-15,Norway,sw05_196a
+2005-07-18,Norway,sw05_199a sw05_199b sw05_199c
+2008-05-31,Norway,sw08_152a
+2009-05-21,Norway,sw09_141a
+2009-05-22,Norway,sw09_142a
+2009-06-02,Norway,sw09_153a
+2009-06-09,Norway,sw09_160a
+2010-05-27,Norway,sw10_147a
+2010-05-29,Norway,sw10_149a
+2010-05-30,Norway,sw10_150a
+2010-07-30,Azores,pm10_211b
+2010-08-10,Azores,pm10_222a pm10_222b
+2010-08-14,Azores,pm10_226a
+2010-08-15,Azores,pm10_227b
+2010-08-16,Azores,pm10_228a pm10_228b
+2010-08-18,Azores,pm10_230a
+2013-02-19,New Zealand,pm13_050a
+2013-02-20,New Zealand,pm13_051a
+2013-02-25,New Zealand,pm13_056a
+2013-02-26,New Zealand,pm13_057a
+2013-03-02,New Zealand,pm13_061a pm13_061b
+2014-04-02,Dominica,sw14_092a
+2014-04-16,Dominica,sw14_106a sw14_106b
+2014-04-24,Dominica,sw14_114a sw14_114b
+2014-04-29,Dominica,sw14_119a sw14_119b
+2015-03-02,Dominica,sw15_061a sw15_061b sw15_061c
+2015-03-19,Dominica,sw15_078a sw15_078b sw15_078c sw15_078d
+2015-03-26,Dominica,sw15_085a
+2015-03-31,Dominica,sw15_090a sw15_090b sw15_090c
+2015-04-01,Dominica,sw15_091a sw15_091b
+2015-04-07,Dominica,sw15_097a
+2015-04-10,Dominica,sw15_100a sw15_100b
+2016-04-12,Dominica,sw16_103a
+2016-04-24,Dominica,sw16_115b
+2016-05-05,Norway,sw16_126a
+2016-05-09,Norway,sw16_130a
+2016-05-10,Norway,sw16_131a
+2016-05-12,Dominica,sw16_133a sw16_133b
+2016-05-13,Dominica,sw16_134ad
+2016-05-13,Norway,sw16_134a sw16_134b
+2016-05-14,Norway,sw16_135a
+2016-05-15,Norway,sw16_136a
+2017-04-29,not known to us,sw17_119c
+2017-06-29,Norway,sw17_180a
+2017-07-01,Norway,sw17_182a sw17_182b
+2017-07-03,Norway,sw17_184a
+2017-07-05,Norway,sw17_186a sw17_186b
+2017-07-07,Norway,sw17_188a
+2017-07-10,Norway,sw17_191a
+2018-03-24,Dominica,sw18_083a
+2018-05-20,Dominica,sw18_140a sw18_140b
+2018-05-23,Dominica,sw18_143a
+2018-09-24,Azores,sw18_267a
+2018-10-08,Azores,sw18_281a
+2018-10-19,Azores,sw18_292a
+2019-03-29,Azores,sw19_088a
+2019-05-17,Azores,sw19_137a
+2019-06-07,Azores,sw19_158a
+2019-06-09,Azores,sw19_160a
+2019-06-12,Azores,sw19_163a
+2019-08-29,Norway,sw19_241a sw19_241b
+2019-08-31,Norway,sw19_243a
+2019-09-02,Norway,sw19_245a
+2019-09-05,Norway,sw19_248a sw19_248b
+2019-09-07,Norway,sw19_250a
+2019-09-10,Norway,sw19_253b sw19_253c
+2019-09-11,Norway,sw19_254a
+2019-09-12,Norway,sw19_255b sw19_255c
+2019-09-16,Norway,sw19_259a sw19_259b
+2020-06-09,Azores,sw20_161a
+2020-07-02,Azores,sw20_184a
+2020-07-07,Azores,sw20_189a
+2020-07-09,Azores,sw20_191a
+2020-07-10,Azores,sw20_192a
+2020-08-12,Azores,sw20_225a
+2021-07-15,Azores,sw21_196a
+2021-07-28,Azores,sw21_209a
+2021-07-30,Azores,sw21_211a
+2021-08-03,Azores,sw21_215a sw21_215b
+2021-08-09,Azores,sw21_221a
+2021-08-18,Azores,sw21_230a
+2021-08-30,Azores,sw21_242a
+2023-07-08,Dominica,"no tag, a drone and a recorder at a birth"

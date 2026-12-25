@@ -1,0 +1,11 @@
+pages by group {'A': 931, 'B': 887, 'U': 424} owners 143 yes in all 61
+owners' rates as 3 pages, planted 1: {'undecided': 0.944, 'commoner': 0.04, 'alike within a factor of two': 0.008, 'rarer': 0.008}
+owners' rates as 3 pages, planted 0.5: {'undecided': 0.842, 'rarer': 0.156, 'commoner': 0.002}
+owners' rates as 3 pages, planted 0.33: {'undecided': 0.666, 'rarer': 0.332, 'commoner': 0.002}
+owners' rates as 3 pages, planted 2: {'undecided': 0.55, 'commoner': 0.448, 'alike within a factor of two': 0.002}
+owners' rates as 3 pages, planted 3: {'commoner': 0.748, 'undecided': 0.252}
+owners' rates as 20 pages, planted 1: {'undecided': 0.93, 'alike within a factor of two': 0.036, 'commoner': 0.024, 'rarer': 0.01}
+owners' rates as 20 pages, planted 0.5: {'undecided': 0.704, 'rarer': 0.296}
+owners' rates as 20 pages, planted 0.33: {'rarer': 0.602, 'undecided': 0.398}
+owners' rates as 20 pages, planted 2: {'commoner': 0.614, 'undecided': 0.382, 'alike within a factor of two': 0.004}
+owners' rates as 20 pages, planted 3: {'commoner': 0.972, 'undecided': 0.028}
