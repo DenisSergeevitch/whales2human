@@ -142,3 +142,5 @@ python3 -I experiments/listener_power_review.py --self-test
 The first command is the frozen script on the first table and still prints the first version's six tests. The second reads the corrected table and prints the dispositions, the power table, the median that is not claimed, the paired tests and the date-level tests. No external material, no network, no third-party package.
 
 [Plan](listener-power-plan.md) · [Corrected dispositions and quotations](listener-power-rows-reviewed.csv) · [First table](listener-power-rows.csv) · [#955](https://github.com/DenisSergeevitch/whales2human/pull/955) (unmerged) · [T-89](../theories/failed/positive-control.md)
+
+**Note, 24 December 2026.** [T-2642](../theories/current/largest-hidden-effect.md) went back to the coda tables and the depth records to get what the published pages could not give: an upper limit for each act of a listener, tried on planted answers first. Two of four acts can be bounded.
