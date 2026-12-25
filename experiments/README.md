@@ -56544,3 +56544,15 @@ python3 -I $E/hunt_pairs.py "$D/clall.txt" experiments/behaviour-labels/deployme
 
 Under a minute each. Expect `tags with a wearer in S19A that the rule names: 12, as in S19A: 12` and `new: 1 of 5 bouts at the surface fall in a dive of the tag`. Fixed seeds, no manual step.
 
+## Slowdown against a counting rival on held-out catalogues
+
+[Result](../theories/failed/slowdown-heldout.md) · [Plan](slowdown-heldout/plan.md) (committed before any fit) · [Recorded outputs](slowdown-heldout/outputs.md). Put [S02](../SOURCES.md#s02-pacific-codas) `pacific_coda_data.csv` at the top of a data folder `D`, [S28V](../SOURCES.md#s28v-caribbean-repertoires) `rsos211737_si_002.xlsx` in `D/S28V` and [S782M](../SOURCES.md#s782m-mediterranean-dialects) `mediterranean_codas.csv` in `D/S782M`. Each script checks the three SHA-256 digests first.
+
+```sh
+python3 -I experiments/slowdown-heldout/score.py "$D"
+python3 -I experiments/slowdown-heldout/check.py "$D"
+python3 -I experiments/slowdown-heldout/diag.py "$D"   # post hoc, after the score
+```
+
+About a minute each. Expect `VERDICT (frozen rule): INCONCLUSIVE`, S28V 2019-20 gain `+0.03873` (CI `+0.01700` to `+0.06191`), S782M gain `-0.12389` (CI `-0.17745` to `-0.06867`), and the same numbers with `recount verdict: INCONCLUSIVE` from the recount. Fixed seed 20261225, no manual step.
+
