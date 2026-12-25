@@ -73,7 +73,9 @@ The 240 windows had 535 regular histories before the central
 time restriction. The detector's positive short and inverted
 long controls each had zero eligible fourth pulses in the central
 interval. Across the 216 original omitted minutes those controls
-had one and zero regular histories respectively.
+had one and zero regular histories respectively. The original 25
+had none. Over the whole minute, one of the 240 joins and one of
+the 230 wrong neighbors also hold one positive history.
 
 For two qualifying four-pulse histories take the latest valid A
 available when B ends. At B4 plus 60 ms project the two next
@@ -110,9 +112,10 @@ committed. They were made on 25 December 2026 by reading the ZIP
 ([S188G](../../SOURCES.md#s188g-guadeloupe-echoes)) again piece by
 piece with the unchanged detector. The archive still has the pinned
 size. Every recording has the size and the CRC-32 given in the ZIP's own
-directory, and the 25 files of PR 188 have the SHA-256 listed there. We
-did not compute the SHA-256 of the whole ZIP again, which the plan
-requires before decoding. For the other 216 files the SHA-256 values are
+directory, and the 25 files of PR 188 have the SHA-256 listed there. The
+plan requires the SHA-256 of the whole ZIP before decoding. **This recount
+decoded the recordings without that check**, and the value is still
+missing. For the other 216 files the SHA-256 values are
 new, so there was no earlier one to compare with. Every total on this
 page came out the same. This recount is exploratory: we had read the
 totals first.
@@ -181,8 +184,13 @@ The filter matters most. With fourth order in all, the pass at 14:41 is
 lost and two appear, at 14:42 (+251 ms) and 14:51 (+1,238 ms). One pair
 at 13:53 is then 92 ms apart. It fails because its lags are only 2.81 ms
 apart, where 4 ms are required. Keeping the last 4 ms adds 18 candidate
-peaks (204,023) and no match. This check was added later, after the
-results were known.
+peaks (204,023) and no match.
+
+These counts were added later, after the results were known. The original
+rules and limits for a match, a history and a qualifying pair did not
+move. One of the added counts did change on the way. For the last 4 ms we
+first counted only the candidate peaks. After 71 files we widened this to
+all counts, and counted those 71 files again.
 
 ## A second time check, found after the plan
 

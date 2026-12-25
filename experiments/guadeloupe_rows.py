@@ -6,7 +6,9 @@
   guadeloupe_rows.py readings WAV...           counts under other readings of the written rules
 
 Except in readings, the detector and the history rules are those of
-guadeloupe_cuts.py, unchanged.
+guadeloupe_cuts.py, unchanged. pairs and readings compare each WAV with
+the SHA-256 in guadeloupe-members.tsv before they decode it. No mode here
+checks the ZIP as a whole: guadeloupe_sequence.py and guadeloupe_cuts.py do.
 Samples count from zero at 256 kHz, from the start of the named file.
 """
 
@@ -42,17 +44,17 @@ COUNTS = {
 }  # fmt: skip
 CONTROLS = {"positive_regular_fours": ("positive", "regular4"), "positive_fourth_pulses": ("positive", "anchors"), "long_regular_fours": ("long", "regular4"), "long_fourth_pulses": ("long", "anchors")}
 
-SUMS = ("retained", "regular_fours", "eligible_fourth_pulses", "recent_pairs", "share_a_mark", "lag_failure", "offset_failure", "passed", "within_10_100_ms")
+SUMS = ("retained", "regular_fours", "eligible_fourth_pulses", "recent_pairs", "share_a_mark", "lag_failure", "offset_failure", "passed", "within_10_100_ms", *CONTROLS)
 PAGE = {
-    "original 25 files": (1159, 74, 74, 27, 27, 0, 0, 0, 0),
-    "other 216 files": (10262, 475, 475, 107, 93, 8, 0, 6, 0),
-    "all 241 files": (11421, 549, 549, 134, 120, 8, 0, 6, 0),
-    "joins outside the original 25": (None, None, 131, 26, 23, 0, 0, 3, 0),
-    "joins touching an original file": (None, None, 37, 12, 12, 0, 0, 0, 0),
-    "all 240 joins": (11435, 535, 168, 38, 35, 0, 0, 3, 0),
-    "the 230 left halves of the control": (None, None, 168, 38, 35, 0, 0, 3, 0),
-    "wrong neighbors, i+11": (None, None, 154, 36, 33, 0, 0, 3, 0),
-}  # what guadeloupe-remaining.md says, None where it gives no number
+    "original 25 files": (1159, 74, 74, 27, 27, 0, 0, 0, 0, 0, 0, 0, 0),
+    "other 216 files": (10262, 475, 475, 107, 93, 8, 0, 6, 0, 1, 1, 0, 0),
+    "all 241 files": (11421, 549, 549, 134, 120, 8, 0, 6, 0, 1, 1, 0, 0),
+    "joins outside the original 25": (None, None, 131, 26, 23, 0, 0, 3, 0, 1, 0, 0, 0),
+    "joins touching an original file": (None, None, 37, 12, 12, 0, 0, 0, 0, 0, 0, 0, 0),
+    "all 240 joins": (11435, 535, 168, 38, 35, 0, 0, 3, 0, 1, 0, 0, 0),
+    "the 230 left halves of the control": (None, None, 168, 38, 35, 0, 0, 3, 0, 1, 0, 0, 0),
+    "wrong neighbors, i+11": (None, None, 154, 36, 33, 0, 0, 3, 0, 1, 0, 0, 0),
+}  # what guadeloupe-remaining.md says, None where it gives no number. The last four are the controls.
 
 
 def table(name):
@@ -93,6 +95,13 @@ def row(name, a, b, a_period, b_period, separation):
     return [name, *marks, a_period, b_period, separation, spread, age, gap, round(gap / MS, 3), result, near]
 
 
+def decode(r, wav):
+    """The samples of a recording, only if its bytes are those of the list."""
+    if sha256(wav).hexdigest() != r["sha256"]:
+        raise ValueError(f"SHA-256 mismatch: {r['file']}")
+    return sf.read(io.BytesIO(wav), dtype="float64")[0]
+
+
 def fetch(r):
     a, b = int(r["first_byte"]), int(r["last_byte"])
     data = b""
@@ -106,10 +115,7 @@ def fetch(r):
         raise ValueError(f"The transfer of {r['file']} did not finish")
     if len(data) != b - a + 1 or data[:4] != b"PK\x03\x04":
         raise ValueError("Wrong byte range")
-    wav = zlib.decompress(data[30 + sum(unpack_from("<HH", data, 26)) :], -15)
-    if sha256(wav).hexdigest() != r["sha256"]:
-        raise ValueError("SHA-256 mismatch")
-    return sf.read(io.BytesIO(wav), dtype="float64")[0]
+    return decode(r, zlib.decompress(data[30 + sum(unpack_from("<HH", data, 26)) :], -15))
 
 
 def counts(paths):
@@ -143,9 +149,9 @@ def check():
     assert ends[::10] == RANGES and all(r["sha256"] == pins[r["file"]] for r in members[::10])
     steps = [int(q["sequence"]) - int(p["sequence"]) for p, q in zip(members, members[1:])]
     print("members", len(members), "outside #188", len(members) - len(first), "counter steps of 15,360,000:", steps.count(60 * RATE), "of", len(steps))
-    real = [r for r in joins if names.index(r["second_file"]) - names.index(r["first_file"]) == 1]
-    wrong = [r for r in joins if names.index(r["second_file"]) - names.index(r["first_file"]) == 11]
-    assert (len(real), len(wrong), len(joins)) == (240, 230, 470)
+    schedule = [(names[i], names[i + step]) for step in (1, 11) for i in range(241 - step)]
+    assert [(r["first_file"], r["second_file"]) for r in joins] == schedule, "schedule of the joins"
+    real, wrong = joins[:240], joins[240:]
     touch = [r for r in real if {r["first_file"], r["second_file"]} & set(first)]
     for label, rows in (
         ("original 25 files", [r for r in files if r["file"] in first]),
@@ -165,6 +171,13 @@ def check():
         v = {k: int(r[k]) for k in COUNTS}
         assert v["inverted_matches"] - v["several_later_peaks"] - v["shared_later_peak"] - v["earlier_peak_is_reflection"] == v["retained"]
         assert v["share_a_mark"] + v["lag_failure"] + v["offset_failure"] + v["passed"] == v["recent_pairs"]
+    for r in files:  # without a central interval every regular history counts
+        assert all(r[k] == r[k.replace("regular_fours", "fourth_pulses")] for k in CONTROLS) and r["regular_fours"] == r["eligible_fourth_pulses"]
+    assert len({(r["file"], r["a4_start"], r["b4_start"]) for r in pairs}) == len(pairs) == 14, "a pair is missing or doubled"
+    assert len({(r["file"], r[k]) for r in pairs for k in MARKS[::2]}) == 60, "different marks in the pairs"
+    passed = [r for r in pairs if r["result"] == "pass"]
+    for rows, minutes, least in ((pairs, 6, 138), (passed, 4, 236.5)):
+        assert (len({r["file"] for r in rows}), min(abs(float(r["projected_gap_ms"])) for r in rows)) == (minutes, least)
     for r in pairs:
         a, b = ([(int(r[f"{w}{n}_start"]), int(r[f"{w}{n}_lag"])) for n in range(1, 5)] for w in "ab")
         mine, other = ([t for p, lag in w for t in (p, p + lag)] for w in (a, b))
@@ -207,8 +220,9 @@ def readings(paths):
         return echoes(y, pk)[1]["short"]
 
     before, joins, names = None, 0, [filename(i) for i in range(241)]
+    manifest = {r["file"]: r for r in table("guadeloupe-members.tsv")}
     for path in paths:
-        x = sf.read(path, dtype="float64")[0]
+        x = decode(manifest[Path(path).name], Path(path).read_bytes())
         y, z = sosfilt(FILTER, x), sosfilt(narrow, x)
         pk, wide = pulses(y), pulses(z)
         late = pulses(np.append(y, np.zeros(RATE)))
