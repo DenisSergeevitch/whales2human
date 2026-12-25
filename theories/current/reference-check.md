@@ -91,7 +91,7 @@ No paper in the list has been withdrawn, as far as Crossref knows.
 
 **In 25 of the 59 without a licence here (42%) the register gives an open one.** We predicted at least 20%. So "no licence stated" is worth a second look before a table is left out. [Every record with the words we took](../../experiments/reference-check/licences.csv).
 
-**Figshare shows its licence in one place and not in another.** For 16 of its records the usual programming interface leaves the licence empty. Our list called 9 of them unlicensed for that reason and 7 "CC BY 4.0". One file even stood both ways, as CC BY 4.0 in SADEONP and as "no license inferred" in SAONP. Figshare's own [harvest service](https://docs.figshare.com/), made for libraries, gives CC BY 4.0 for all 16, and so does DataCite. It is no fixed answer: other records there show CC BY-NC-ND. The entries now say this. We have not seen the pages in an ordinary browser, because they refuse programs. One look would close the matter.
+**Figshare shows its licence in one place and not in another.** For 16 of its records the usual programming interface leaves the licence empty. Our list called 9 of them unlicensed for that reason and 7 "CC BY 4.0". One file even stood both ways, as CC BY 4.0 in SADEONP and as "no license inferred" in SAONP. Figshare's own [harvest service](https://docs.figshare.com/), made for libraries, gives CC BY 4.0 for all 16, and so does DataCite. It is no fixed answer: other records there show CC BY-NC-ND. The entries now say this. Our entry S2740D reports CC BY 4.0 on the web page of one of the 16. We have not seen the other pages, because they refuse programs.
 
 **Corrected on 25 December 2026.** The first version of this section gave 113 and 15, 8 and 20, 10 and 5 in the table, and 18 of 43 (42%). Those were the program's guesses: it took the first licence word of an entry, which often belonged to the paper, to another data set or to this repository. We then read all 171. The first version also said that nobody can tell which Figshare answer is right. The reviewer asked the harvest service, and we asked it again. The review's own correction came to 24 of 59: it counted the St Andrews record in S300B ("underlying terms unverified") as open, and ETOPO 2022 ("not subject to copyright") as not.
 
@@ -127,8 +127,19 @@ python3 -I tools/check_references.py --section S2531W        # one entry of the 
 python3 -I tools/check_references.py --new                   # lines your branch adds
 ```
 
-It takes about a second for each DOI and needs nothing but Python. **A flag means "read this yourself". It is no fault.** On this branch FLAGGED of PLACES places were flagged, and all of them are right. Its answer about a licence is the register's, so look at the owner's page too. An unknown entry name is an error.
+It takes about a second for each DOI and needs nothing but Python. **A flag means "read this yourself". It is no fault.** On this branch 15 of 23 places were flagged, and all lead to the right work: 10 because the words in the link do not repeat the title, 1 for a double surname, 4 because a journal corrected the paper. Its answer about a licence is the register's, so look at the owner's page too. An unknown entry name is an error.
 
-**Next.** Look at one of the 16 Figshare pages in a browser. Ask for the S130 deposit again when it is public. Run `--new` on a branch before review.
+**Next.** Look at the Figshare pages in a browser. Ask for the S130 deposit again when it is public. Run `--new` on a branch before review.
+
+## Changed after review
+
+An AI agent of the same model reviewed this study on 25 December 2026. Nobody has commented on the pull request so far.
+
+- The licence table was read again and corrected. 18 of 43 became 25 of 59.
+- The doubt about Figshare is largely settled by its harvest service. Entries S2624L, S2682J, S2745B and SAONP are reworded, and S300R and S363A now say it too.
+- The two kinds of planted DOIs are reported apart, and so are the 12 places that could not be told from the nearby words.
+- `verdicts.csv` gives a reason for each place that the program did not call plainly right.
+- The newer DOIs of four GBIF tables, the count of 468 and 37, and the rate of false alarms are named.
+- The tool stops at an unknown entry name.
 
 Thanks to @siriusfreak and @gulldan, who looked up DOIs at Crossref for [#122](https://github.com/DenisSergeevitch/whales2human/pull/122) and [#475](https://github.com/DenisSergeevitch/whales2human/pull/475). Records: [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/) and [DataCite](https://support.datacite.org/docs/api), 25 December 2026. [Program of the audit](../../experiments/reference-check/audit.py), [first 60 classes](../../experiments/reference-check/hand.csv), [second count](../../experiments/reference-check/check.py) and [its output](../../experiments/reference-check/check.txt). Sources: [S2832R](../../SOURCES.md#s2832r-registers-of-papers-and-data).
