@@ -1,0 +1,16 @@
+as planned                                                     seen/due 1.089 (1.075 to 1.104)  shape 1.076  X +0.013 (+0.002 to +0.024)  by site [0.015, 0.002, 0.023] -> no change
+a day counts up to 20 couples (planned 200)                    seen/due 1.125 (1.105 to 1.145)  shape 1.113  X +0.012 (-0.005 to +0.031)  by site [0.016, -0.008, 0.028] -> no change
+a day counts up to 60 couples (planned 200)                    seen/due 1.108 (1.091 to 1.125)  shape 1.095  X +0.012 (-0.003 to +0.026)  by site [0.017, -0.005, 0.025] -> no change
+a day counts up to 600 couples (planned 200)                   seen/due 1.079 (1.067 to 1.092)  shape 1.064  X +0.015 (+0.006 to +0.025)  by site [0.015, 0.009, 0.023] -> no change
+a day counts up to 1e+09 couples (planned 200)                 seen/due 1.054 (1.043 to 1.070)  shape 1.042  X +0.012 (+0.006 to +0.020)  by site [0.012, 0.009, 0.021] -> no change
+only 2009 and 2011 to 2014                                     seen/due 1.086 (1.066 to 1.105)  shape 1.078  X +0.007 (-0.007 to +0.020)  by site [0.002, 0.008, 0.011] -> no change
+share of the shape read in the window "first"                  seen/due 1.089 (1.075 to 1.104)  shape 1.139  X -0.049 (-0.060 to -0.039)  by site [-0.056, -0.055, -0.038] -> undecided
+share of the shape read in the window "long"                   seen/due 1.089 (1.075 to 1.104)  shape 1.073  X +0.016 (+0.004 to +0.028)  by site [0.007, 0.008, 0.033] -> no change
+travel to the nearest recorder in place of the middle          seen/due 1.088 (1.074 to 1.103)  shape 1.078  X +0.010 (-0.000 to +0.022)  by site [0.01, -0.001, 0.022] -> no change
+only calls within 12 km of the middle, where places are best   seen/due 1.075 (1.053 to 1.097)  shape 1.052  X +0.023 (+0.005 to +0.040)  by site [0.013, 0.014, 0.042] -> no change
+shape taken from calls under 2 km apart (planned 5)            seen/due 1.089 (1.075 to 1.104)  shape 1.088  X +0.001 (-0.011 to +0.013)  by site [0.004, -0.015, 0.015] -> no change
+answers added to the real calls: 5% more, places and times blurred seen/due 1.133 (1.119 to 1.148)  shape 1.075  X +0.058 (+0.046 to +0.070)  by site [0.059, 0.051, 0.064] -> undecided
+answers added to the real calls: 10% more, places and times blurred seen/due 1.167 (1.153 to 1.182)  shape 1.075  X +0.092 (+0.080 to +0.103)  by site [0.093, 0.087, 0.096] -> call back
+answers added to the real calls: 15% more, places and times blurred seen/due 1.202 (1.186 to 1.218)  shape 1.076  X +0.126 (+0.113 to +0.139)  by site [0.13, 0.119, 0.13] -> call back
+answers added to the real calls: 20% more, places and times blurred seen/due 1.231 (1.216 to 1.246)  shape 1.073  X +0.158 (+0.145 to +0.171)  by site [0.165, 0.15, 0.161] -> call back
+answers added to the real calls: 10% more, no blur             seen/due 1.193 (1.179 to 1.208)  shape 1.076  X +0.117 (+0.105 to +0.129)  by site [0.12, 0.108, 0.124] -> call back
