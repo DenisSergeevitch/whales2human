@@ -1,0 +1,46 @@
+archive records 171
+we write    register open   silent
+open                  106        6
+none                   14       32
+nothing                11        2
+no licence here: 59, an open one in the register for 25 = 42%
+
+we name an open licence, the register is silent
+  10.25921/fd45-gt74                             S-ETOPO22             not subject to copyright in the United States
+  10.25921/z787-9y54                             S2636P                gives the licence CC0 1.0
+  10.26179/5e6056035c01b                         S1082B                CC BY 4.0
+  10.7266/n7-qbmn-tq98                           S397G                 CC0
+  10.7266/n7319thr                               S1619G                Archive listing marks CC0
+  10.82144/55546033                              S1575D                provider listing states CC BY
+
+we say none, the register gives one
+  10.17630/1f317430-7447-4cf5-b364-97a074b6615a  S300B      CC BY      underlying terms unverified
+  10.21227/078x-0h20                             S300V      CC BY      No inference of nonexistence or permission to redistribute files
+  10.25923/3ma1-b145                             S1916G     CC0        No additional redistribution license assumed
+  10.5061/dryad.c866t1gfj                        S1337A     CC0        dataset terms not independently checked
+  10.5281/zenodo.18016792                        S64C       CC BY      no licence file at that revision
+  10.6084/m9.figshare.19076825.v2                S2682J     CC BY      No licence is stated
+  10.6084/m9.figshare.21355338.v2                S300R      CC BY      no file licence assumed
+  10.6084/m9.figshare.22214188                   S2745B     CC BY      no licence stated
+  10.6084/m9.figshare.26217803.v1                S2745B     CC BY      No licence stated, so link only
+  10.6084/m9.figshare.28463648.v2                S363A      CC BY      License fields were blank in the Figshare API
+  10.6084/m9.figshare.28464773.v2                S363A      CC BY      License fields were blank in the Figshare API
+  10.6084/m9.figshare.28464779.v2                S363A      CC BY      License fields were blank in the Figshare API
+  10.6084/m9.figshare.28464788.v2                S363A      CC BY      License fields were blank in the Figshare API
+  10.6084/m9.figshare.28595852                   S2624L     CC BY      no licence stated
+
+we say nothing, the register gives one
+  10.5061/dryad.hmgqnk9nj                        S2675A     CC0        
+  10.5061/dryad.qb562                            S2629G     CC0        
+  10.5061/dryad.rbnzs7hb4                        S2555K     CC0        
+  10.5061/dryad.w9ghx3fw2                        S2408H     CC0        
+  10.5281/zenodo.14012302                        S2368M     CC BY      
+  10.5281/zenodo.22574816                        S2734K     Apache     
+  10.5281/zenodo.24578461                        S2675A     Apache     
+  10.5281/zenodo.24578475                        S2675A     Apache     
+  10.5281/zenodo.25462166                        S1425D     CC BY, MIT 
+  10.82144/a2e917eb                              Use        CC BY      
+  10.82144/a75a0355                              Use        CC0        
+
+our licence and the register's differ
+  10.6084/m9.figshare.c.3666502                  SBAT       CC BY      CC0

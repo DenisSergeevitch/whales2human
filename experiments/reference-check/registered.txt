@@ -1,0 +1,135 @@
+records 505, columns that differ from the register: 0 []
+DOI: 467, with a registered title 465, first author 464, year 463
+  first reading: {'right': 209, 'right, by program only': 254, 'wrong target': 2, 'wrong detail': 2} | read after the score: {'right': 254}
+archive link: 38, with a registered title 38, first author 38, year 38
+  first reading: {'right': 28, 'right, by program only': 10} | read after the score: {'right': 10}
+
+read after the score, link text and registered title differ in more than capitals, accents and small words:
+  Use        10.1098/rsbl.2026.0129             [] | Whitehead, Hal, 2026, Costs and benefits of group size for sperm whales of the open ocean
+  Use        10.1098/rsbl.2020.0134             [paper] | Tønnesen, Pernille, 2020, The long-range echo scene of the sperm whale biosonar
+  Use        10.5061/dryad.tqjq2bvwg            [data] | Tonnesen, Pernille, 2020, The long-range echo scene of the sperm whale biosonar
+  Use        10.5441/001/1.rj857167             [Movebank] | Irvine, Ladd M., 2019, Data from: Sperm whale dive behavior characteristics derived from intermediate-duration archival tag data
+  Use        10.5441/001/1.rj857167             [doi:10.5441/001/1.rj857167] | Irvine, Ladd M., 2019, Data from: Sperm whale dive behavior characteristics derived from intermediate-duration archival tag data
+  Use        10.1002/rse2.278                   [paper] | Solsona‐Berga, Alba, 2022, Echolocation repetition rate as a proxy to monitor population structure and dynamics of sperm whales
+  Use        10.1111/j.1469-7998.1991.tb04807.x [paper] | Gordon, Jonathan C. D., 1991, Evaluation of a method for determining the length of sperm whales (Physeter catodon) from their vocalizations
+  Use        10.1121/1.3578455                  [paper] | Growcott, Abraham, 2011, Measuring body length of male sperm whales from their clicks: The relationship between inter-pulse intervals and photogrammetrically measured lengths
+  Use        10.5061/dryad.tqjq2bvwg            [Dryad v1] | Tonnesen, Pernille, 2020, The long-range echo scene of the sperm whale biosonar
+  Use        10.1121/1.4949478                  [doi:10.1121/1.4949478] | Oliveira, Cláudia, 2016, Sperm whale codas may encode individuality as well as clan identity
+  Use        10.1121/1.3523431                  [doi:10.1121/1.3523431] | Ridgway, Sam H., 2011, Neural time and movement time in choice of whistle or pulse burst responses to different auditory stimuli by dolphins
+  Use        10.3389/fmars.2022.914397          [Oliveira et al. 2022] | Oliveira, Cláudia, 2022, Exposure to whale watching vessels affects dive ascents and resting behavior in sperm whales
+  Use        10.1126/sciadv.ads6014             [Science Advances 11, eads6014] | Youngblood, Mason, 2025, Language-like efficiency in whale communication
+  Use        10.1038/s41598-025-97009-z         [Scientific Reports 15 (2025)] | Gubnitsky, Guy, 2025, Automatic detection and annotation of eastern Caribbean sperm whale codas
+  Use        10.1073/pnas.2201692119            [paper] | Hersh, Taylor A., 2022, Evidence from sperm whale clans of symbolic marking in non-human cultures
+  Use        10.1038/s41467-024-47221-8         [Nature Communications 15, 3617] | Sharma, Pratyusha, 2024, Contextual and combinatorial structure in sperm whale vocalisations
+  Use        10.7554/elife.96362.3              [eLife reviewed preprint 96362v3] | Leitao, Antonio, 2025, Evidence of social learning across symbolic cultural barriers in sperm whales
+  Use        10.7554/elife.96362.3              [eLife 96362v3] | Leitao, Antonio, 2025, Evidence of social learning across symbolic cultural barriers in sperm whales
+  Use        10.1139/z89-303                    [Formations of foraging sperm whales] | Whitehead, Hal, 1989, Formations of foraging sperm whales, Physeter macrocephalus , off the Galápagos Islands
+  S06        10.1242/jeb.246442                 [The active space of sperm whale codas] | Jacobs, Ellen R., 2024, The active space of sperm whale codas: inter-click information for intra-unit communication
+  S814W      10.1890/es14-00130.1               [Sperm whale response to tag boat presence] | Isojunno, Saana, 2015, Sperm whale response to tag boat presence: biologically informed hidden state models quantify lost feeding opportunities
+  S2686P     10.1111/mms.13219                  [Seasonal changes in the feeding aggregation structure of male sperm whales in Northern Norway] | Morange, Zoë, 2024, Seasonal changes in the feeding aggregation structure of male sperm whales (Physeter macrocephalus) in Northern Norway
+  S10        10.64898/2026.04.02.715916         [preprint] | Cusimano, Maddie, 2026, Repertoire-behavior mapping reveals signal functions in cooperatively breeding crows
+  S130       10.48550/arxiv.2609.12593          [v1] | Berkenbaum, Lara, 2026, Audiovisual diarization of overlapping click trains in sperm whale (Physeter macrocephalus) vocal sparring using a three-hydrophone array
+  S130       10.48550/arxiv.2609.12593          [v1 PDF] | Berkenbaum, Lara, 2026, Audiovisual diarization of overlapping click trains in sperm whale (Physeter macrocephalus) vocal sparring using a three-hydrophone array
+  S382B      10.1111/mms.70057                  [Skittish Males in High Latitudes] | Cosentino, Mel, 2025, Skittish Males in High Latitudes: Complex Social and Acoustic Response of Adult Male Sperm Whales When Harassed by Orcas
+  S382B      10.1016/j.apacoust.2006.05.008     [Hull-mounted hydrophones for passive acoustic detection and tracking of sperm whales] | Nielsen, Bjarke Klit, 2006, Hull-mounted hydrophones for passive acoustic detection and tracking of sperm whales (Physeter macrocephalus)
+  S1984M     10.25923/8n3f-nn77                 [Gordon Gunter GU-01-04 cruise results] | Mullin, Keith, 2024, Cruise Results: NOAA Ship Gordon Gunter Cruise GU-01-04 (13) 17 July - 22 August 2001, A Study of Sperm Whales in the North-Central Gulf of Mexico
+  SP2        10.1242/jeb.00993                  [Swimming gaits, passive drag and buoyancy of diving sperm whales] | Miller, Patrick J. O., 2004, Swimming gaits, passive drag and buoyancy of diving sperm whales Physeter macrocephalus
+  S292R      10.1111/mms.12890                  [coauthors] | Isojunno, Saana, 2021, Sperm whales exhibit variation in echolocation tactics with depth and sea state but not naval sonar exposures
+  S28M       10.1098/rspb.2026.0165             [doi:10.1098/rspb.2026.0165] | Hersh, Taylor A., 2026, Dialect variation in Mediterranean sperm whales shows evidence of cultural evolution in an isolated population
+  S63W       10.1121/1.381678                   [JASA 1977] | Watkins, William A., 1977, Sperm whale codas
+  S468T      10.6084/m9.figshare.24053322.v2    [Acoustic Signature Database for Cetacean in Taiwan Eastern Maritime Waters (ASACTER) · Sperm Whale] | Wen, ChaiSheng, 2023, Acoustic Signature Database for Cetacean in Taiwan Eastern Maritime Waters (ASACTER) _ Sperm Whale (SW)
+  S91G       10.1111/j.1469-7998.1991.tb04807.x [doi:10.1111/j.1469-7998.1991.tb04807.x] | Gordon, Jonathan C. D., 1991, Evaluation of a method for determining the length of sperm whales (Physeter catodon) from their vocalizations
+  S64D       10.7910/dvn/swihan                 [doi:10.7910/DVN/SWIHAN] | DelPreto, Joseph, 2025, Project CETI Sperm Whale Birth Videos with Segmentations and Annotations
+  S296M      10.1186/s40462-024-00500-x         [10.1186/s40462-024-00500-x] | Oestreich, William K., 2024, Evidence for seasonal migration by a cryptic top predator of the deep sea
+  S2648R     10.1016/j.marpolbul.2025.117742    [Wensveen et al.] | Wensveen, Paul J., 2025, Distance matters to sperm whales: Behavioural disturbance in response to both sonar received level and source distance
+  S-FROGS    10.1098/rsos.191693                [doi:10.1098/rsos.191693] | Ota, Kaiichiro, 2020, Interaction mechanisms quantified from dynamical features of frog choruses
+  S1767C     10.1242/jeb.144295                 [paper] | Arranz, P., 2016, Discrimination of fast click series produced by tagged Risso's dolphins (Grampus griseus) for echolocation or communication
+  S1767C     zenodo.org/records/6536875         [data] | Visser, Fleur, 2022, Sowerby's beaked whale biosonar and movement strategy indicate deep-sea foraging niche differentiation in mesoplodont whales
+  S-OAX      10.1121/1.2082707                  [doi:10.1121/1.2082707] | Zimmer, Walter M. X., 2005, Off-axis effects on the multipulse structure of sperm whale usual clicks with implications for sound production
+  S300R      10.1594/pangaea.964726             [Azores dive metrics] | Pérez-Jorge, Sergi, 2024, Dive metrics of sperm whales collected between 2017 and 2019 off the Azores, Portugal
+  S300R      10.1594/pangaea.968456             [Azores foraging data] | Silva, Mariana P, 2024, Foraging data to model energy acquisition and requirements of sperm whales (Physeter macrocephalus) to understand energy-mediated responses to changes in prey structure
+  S300A      10.5281/zenodo.25462167            [How the forehead shapes echolocation and social clicks, receiver data v2.6] | Tatsis, Ermis, 2026, Acoustic receiver data and analysis code for "How the forehead shapes echolocation and social clicks in sperm whales (Physeter macrocephalus)"
+  S300A      10.5441/001/1.rj857167             [Sperm whale dive behavior from intermediate-duration archival tags] | Irvine, Ladd M., 2019, Data from: Sperm whale dive behavior characteristics derived from intermediate-duration archival tag data
+  S300P      10.5061/dryad.c2fqz619z            [Eclipse Sound and Baffin Bay] | Posdaljian, Natalie, 2022, Changes in sea ice and range expansion of sperm whales in the eclipse sound region of Baffin Bay, Canada
+  S300P      10.5061/dryad.05qfttfc9            [Whale rendezvous via autonomous sensing robots] | Bhattacharya, Sushmita, 2024, Data from: Reinforcement learning-based framework for whale rendezvous via autonomous sensing robots
+  S300P      10.5281/zenodo.13879843            [Arctic Norway and Svalbard telemetry] | Rikardsen, Audun, 2024, Telemetry data from male sperm whales (Physeter macrocephalus) instrumented in Arctic Norway and Svalbard
+  S300P      10.82144/55546033                  [DECAF AUTEC multiple sensors] | Jessica Ward, 2011, DECAF - AUTEC Sperm Whales - Multiple Sensors - Complete Dataset
+  S300G      10.5281/zenodo.20731249            [license for WP2 fieldwork] | Oliveira, Cláudia, 2026, License for fieldwork of WP2
+  S300G      10.1186/s40462-023-00393-2         [2023 paper] | Pérez-Jorge, Sergi, 2023, Predictive model of sperm whale prey capture attempts from time-depth data
+  S300C      10.3389/fmars.2022.914397          [whale watching and dive ascents] | Oliveira, Cláudia, 2022, Exposure to whale watching vessels affects dive ascents and resting behavior in sperm whales
+  S300C      10.1186/s40462-023-00393-2         [paper] | Pérez-Jorge, Sergi, 2023, Predictive model of sperm whale prey capture attempts from time-depth data
+  S300D      10.7717/peerj.19614                [Laurent et al., PeerJ (2025)] | Laurent, Séréna, 2025, Intraspecific and spatial variation in habitat use by sperm whales (Physeter macrocephalus) along the west coast of Martinique
+  S300V      10.5061/dryad.14v89                [Bahamas diving data] | Joyce, Trevor W., 2018, Data from: Physiological, morphological, and ecological tradeoffs influence vertical habitat use of deep-diving toothed-whales in the Bahamas
+  S300F      10.1578/am.51.5.2025.8             [Severity scoring of sperm whale behavioral responses] | Curé, Charlotte, 2025, Severity Scoring of Sperm Whale Behavioral Responses to an Operational Sonar Source Reveals Importance of Received Level and Source-Receiver Distance
+  S945W      10.1101/2024.10.31.621071          [bioRxiv preprint] | Sharma, Pratyusha, 2024, WhaleLM: Finding Structure and Information in Sperm Whale Vocalizations and Behavior with Machine Learning
+  S-PAIR-RECORDS 10.1016/j.dsr.2017.08.012          [Diverse foraging strategies by a marine top predator] | Guerra, M., 2017, Diverse foraging strategies by a marine top predator: Sperm whales exploit pelagic and demersal habitats in the Kaikōura submarine canyon
+  S-PAIR-RECORDS 10.1594/pangaea.964726             [Dive metrics of sperm whales collected between 2017 and 2019 off the Azores] | Pérez-Jorge, Sergi, 2024, Dive metrics of sperm whales collected between 2017 and 2019 off the Azores, Portugal
+  S-PAIR-RECORDS 10.1594/pangaea.968456             [Foraging data to model energy acquisition and requirements of sperm whales] | Silva, Mariana P, 2024, Foraging data to model energy acquisition and requirements of sperm whales (Physeter macrocephalus) to understand energy-mediated responses to changes in prey structure
+  S1054K     10.5061/dryad.63464hf              [Dryad] | Konrad, Christine M., 2018, Data from: Kinship influences sperm whale social organization within, but generally not among, social units
+  S2531W     10.1111/eth.13025                  [Synchrony, leadership, and association in male Indo-Pacific bottlenose dolphins] | McCue, Laura M., 2020, Synchrony, leadership, and association in male Indo‐pacific bottlenose dolphins (Tursiops aduncus)
+  S2543A     10.1111/j.1748-7692.1999.tb00884.x [Variation in the visually observable behavior of groups of Galápagos sperm whales] | Whitehead, Hal, 1999, VARIATION IN THE VISUALLY OBSERVABLE BEHAVIOR OF GROUPS OF GALÁPAGOS SPERM WHALES
+  SLEAD      10.1111/j.1748-7692.2010.00399.x   [Individual vocal production in a sperm whale social unit] | Schulz, Tyler M., 2010, Individual vocal production in a sperm whale (Physeter macrocephalus) social unit
+  S2184E     10.1121/1.428568                   [Sperm whales do not react to sounds from detonators] | Madsen, P. T., 2000, Sperm whales (Physeter catodon L. 1758) do not react to sounds from detonators
+  SADEONP    10.6084/m9.figshare.7406672        [doi:10.6084/m9.figshare.7406672] | Miksis-Olds, Jennifer, 2018, EN615-MicroCAT-CTD
+  S-PUB      10.1121/1.3578455                  [Measuring body length of male sperm whales from their clicks] | Growcott, Abraham, 2011, Measuring body length of male sperm whales from their clicks: The relationship between inter-pulse intervals and photogrammetrically measured lengths
+  S-PUB      10.1098/rspb.2002.2239             [Vocal clans in sperm whales] | Rendell, L. E., 2003, Vocal clans in sperm whales (Physeter macrocephalus)
+  S-PUB      10.1139/z06-035                    [Coda vocalizations recorded in breeding areas are almost entirely produced by mature female sperm whales] | Marcoux, Marianne, 2006, Coda vocalizations recorded in breeding areas are almost entirely produced by mature female sperm whales (Physeter macrocephalus)
+  S-PUB      10.1038/srep01579                  [Responses of male sperm whales to killer whale sounds] | Curé, Charlotte, 2013, Responses of male sperm whales (Physeter macrocephalus) to killer whale sounds: implications for anti-predator strategies
+  S-PUB      10.1111/j.1748-7692.2005.tb01230.x [Coda playbacks to sperm whales in Chilean waters] | Rendell, Luke, 2005, Notes: CODA PLAYBACKS TO SPERM WHALES IN CHILEAN WATERS
+  S-PUB      10.1121/1.4795798                  [The function of male sperm whale slow clicks in a high latitude habitat] | Oliveira, Cláudia, 2013, The function of male sperm whale slow clicks in a high latitude habitat: Communication, echolocation, or prey debilitation?
+  S2368M     10.5281/zenodo.14012302            [model release] | International Association of Geomagnetism and Aeronomy, 2024, IGRF-14
+  SMONACO    10.1016/j.apacoust.2006.05.013     [doi:10.1016/j.apacoust.2006.05.013] | Adam, Olivier, 2006, Overview of the 2005 workshop on detection and localization of marine mammals using passive acoustics
+  S-AZORES-ECHO 10.5061/dryad.tqjq2bvwg            [original Dryad data] | Tonnesen, Pernille, 2020, The long-range echo scene of the sperm whale biosonar
+  S2586F     10.1038/s41598-025-97009-z         [Gubnitsky, Mevorach, Gero, Gruber and Diamant (2025)] | Gubnitsky, Guy, 2025, Automatic detection and annotation of eastern Caribbean sperm whale codas
+  S2567P     10.25921/5zsb-7z22                 [northern Gulf of Mexico audio] | Cornell University, 2023, BOEM Northern Gulf of Mexico Passive Acoustic Monitoring Program Audio Data
+  S1812G     10.25921/5zsb-7z22                 [Audio data from the assessment of ocean ambient sound levels in the northern Gulf of Mexico] | Cornell University, 2023, BOEM Northern Gulf of Mexico Passive Acoustic Monitoring Program Audio Data
+  S1632L     10.1242/jeb.00993                  [Swimming gaits, passive drag and buoyancy of diving sperm whales *Physeter macrocephalus*] | Miller, Patrick J. O., 2004, Swimming gaits, passive drag and buoyancy of diving sperm whales Physeter macrocephalus
+  S1346A     10.3390/jmse13040682               [Acoustic Tracking of Sperm Whales in Central Mediterranean Using NEMO-OνDE] | Di Mauro, Letizia Stella, 2025, Acoustic Tracking of Sperm Whales (Physeter macrocephalus) in the Central Mediterranean Sea Using the NEMO-OνDE Deep-Sea Observatory
+  S1425D     10.5061/dryad.9zw3r22n4            [doi:10.5061/dryad.9zw3r22n4] | Frasier, Kaitlin, 2025, Decadal acoustic monitoring of toothed whales in the Gulf of Mexico post-oil spill
+  S1425D     10.6076/d1t59h                     [doi:10.6076/D1T59H] | Cohen, Rebecca E., 2022, Daily totals of odontocete acoustic presence at western North Atlantic acoustic monitoring sites
+  S1425D     10.1038/s41598-026-46248-9         [doi:10.1038/s41598-026-46248-9] | Eguiguren, Ana, 2026, Inferring sperm whale (Physeter macrocephalus) sex and developmental stage using aerial photogrammetry
+  S1425D     10.17882/107662                    [] | Le Gall, Yves, 2025, Acoustic dataset recorded during a technical trials campaign on the R/V L'Atalante, including numerous marine mammal sound emissions
+  S1425D     10.1111/nyas.70289                 [doi:10.1111/nyas.70289] | Videsen, Simone K. A., 2026, Extreme Rhythm Keeping in Long‐Range Slow Click Communication of Sperm Whales
+  S-OOI      10.58046/ooi-ce04osbp              [doi:10.58046/OOI-CE04OSBP] | Ocean Observatories Initiative, 2014, Oregon Offshore Cabled Benthic Experiment Package
+  S1575G     10.1038/s41598-026-46248-9         [Inferring sperm whale sex and developmental stage using aerial photogrammetry] | Eguiguren, Ana, 2026, Inferring sperm whale (Physeter macrocephalus) sex and developmental stage using aerial photogrammetry
+  S1869P     10.1186/s40317-021-00256-w         [Tools for integrating inertial sensor data with video bio-loggers] | Cade, David E., 2021, Tools for integrating inertial sensor data with video bio-loggers, including estimation of animal orientation, motion, and position
+  S1574D     10.1007/s00359-018-1309-6          [Jittered echo-delay resolution in bottlenose dolphins] | Finneran, James J., 2018, Jittered echo-delay resolution in bottlenose dolphins (Tursiops truncatus)
+  S2498E     10.1073/pnas.2613082123            [in PNAS] | Blawas, Ashley M., 2026, Sprint-like cardiac dynamics support repeated acrobatic lunges in foraging rorqual whales
+  S2573H     10.5281/zenodo.18530673            [Zenodo record 18530673] | Shearer, Jeanne Michelle, 2026, data for "Animal-borne accelerometers do not reliably identify social calls from tagged humpback whales"
+  S2732C     10.25921/qrvr-5386                 [Seasonal Movements of Gulf of Mexico Sperm Whales Following the Deepwater Horizon Oil Spill and the Limitations of Impact Assessments, Data Products] | Morano, Janelle, 2020, Seasonal Movements of Gulf of Mexico Sperm Whales Following the Deepwater Horizon Oil Spill and the Limitations of Impact Assessments, Data Products (Jun 2010 to Feb 2012)
+  S1850K     10.1111/gcb.17490                  [Males miss and females forgo] | Tennessen, Jennifer B., 2024, Males miss and females forgo: Auditory masking from vessel noise impairs foraging efficiency and success in killer whales
+  S2408H     10.1371/journal.pone.0303741       [Acoustic behavior of humpback whale calves on the feeding ground] | Zeh, Julia M., 2024, Acoustic behavior of humpback whale calves on the feeding ground: Comparisons across age and implications for vocal development
+  S2418G     10.1186/s40317-020-00207-x         [Irvine et al. 2020] | Irvine, Ladd M., 2020, An at-sea assessment of Argos location accuracy for three species of large whales, and the effect of deep-diving behavior on location error
+  S-CTS      10.5281/zenodo.25462167            [Acoustic receiver data and analysis code for "How the forehead shapes echolocation and social clicks in sperm whales"] | Tatsis, Ermis, 2026, Acoustic receiver data and analysis code for "How the forehead shapes echolocation and social clicks in sperm whales (Physeter macrocephalus)"
+  S2507D     10.5061/dryad.d2547d88r            [doi:10.5061/dryad.d2547d88r] | Casey, Caroline, 2024, Behavioral response of delphinids to sonar - supporting acoustic data
+  S1575B     10.47536/jcrm.v5i1.1119            [Satellite tracking of a solitary sperm whale in Greek waters: conservation implications] | Panigada, Simone, 2026, Short Communication: Satellite tracking of a solitary sperm whale in Greek waters: conservation implications
+  S1575D     10.82144/55546033                  [DOI 10.82144/55546033] | Jessica Ward, 2011, DECAF - AUTEC Sperm Whales - Multiple Sensors - Complete Dataset
+  S1575L     10.4038/rjs.v14i1.134              [Acoustic and visual observations of Sperm Whales, Physeter macrocephalus, off the Southeast Coast of Sri Lanka, April 2013] | Alling, Abigail, 2023, Acoustic and visual observations of Sperm Whales, Physeter macrocephalus, off the Southeast Coast of Sri Lanka, April 2013
+  S2496G     10.1186/s40317-020-00207-x         [An at-sea assessment of Argos location accuracy for three species of large whales] | Irvine, Ladd M., 2020, An at-sea assessment of Argos location accuracy for three species of large whales, and the effect of deep-diving behavior on location error
+  S2107A     10.1038/s41598-024-56287-9         [High Arctic “hotspots” for sperm whales] | Pöyhönen, Viivi, 2024, High Arctic “hotspots” for sperm whales (Physeter macrocephalus) off western and northern Svalbard, Norway, revealed by multi-year Passive Acoustic Monitoring (PAM)
+  S2628Y     10.1126/sciadv.ads6014             [paper] | Youngblood, Mason, 2025, Language-like efficiency in whale communication
+  S2628Y     10.5281/zenodo.14164900            [Zenodo] | Mason Youngblood, 2024, masonyoungblood/whale_efficiency: v2.0.0
+  S2672G     10.1371/journal.pone.0285068       [Sperm whale demographics in the Gulf of Alaska and Bering Sea/Aleutian Islands] | Posdaljian, Natalie, 2024, Sperm whale demographics in the Gulf of Alaska and Bering Sea/Aleutian Islands: An overlooked female habitat
+  S2746L     10.1111/mms.12374                  [Evidence for the functions of surface-active behaviors in humpback whales] | Kavanagh, Ailbhe S., 2016, Evidence for the functions of surface‐active behaviors in humpback whales (Megaptera novaeangliae)
+  S2694P     10.1111/mms.12890                  [doi:10.1111/mms.12890] | Isojunno, Saana, 2021, Sperm whales exhibit variation in echolocation tactics with depth and sea state but not naval sonar exposures
+places {'differ': 123, 'same': 276}
+
+the records behind the corrections of SOURCES.md
+  S1373P, new address: 10.7289/v5m32t0d
+    NOAA OAR Pacific Marine Environmental Laboratory (2017). NOAA Ocean Noise Reference Station Network (NRS) Raw Passive Acoustic Data.  . Licence in the register: none
+  S2749M, authors: 10.1007/s00265-026-03770-0
+    Wiley, Cade, Friedlaender, Goldbogen, Kendall-Bar, Parks, Thompson, Weinrich, Silva (2026). Meet me in the middle: potential collaborative benthic hunting in humpback whales (Megaptera novaeangliae). Behavioral Ecology and Sociobiology 80. Licence in the register: CC BY
+  S1575H, authors: 10.1002/rse2.70077
+    Jankauskaite, Poisson, Abascal, Menéndez‐Blázquez, Cánovas Pérez, Conti, Sagarminaga, Raga, March (2026). Multi‐Platform Deployments of Low‐Cost Devices for Cetacean Passive Acoustic Monitoring. Remote Sensing in Ecology and Conservation 12. Licence in the register: CC BY-NC, publisher's own: http://doi.wiley.com/10.1002/tdm_license_1.1
+  S2682J, licence: 10.1016/j.cub.2022.04.032
+    Dibnah, Herbert-Read, Boogert, McIvor, Jolles, Thornton (2022). Vocally mediated consensus decisions govern mass departures from jackdaw roosts. Current Biology 32. Licence in the register: CC BY, publisher's own: https://www.elsevier.com/legal/tdmrep-license, publisher's own: https://www.elsevier.com/tdm/userlicense/1.0/
+  S20, correction: 10.1038/s41598-019-53408-7
+    Bermant, Bronstein, Wood, Gero, Gruber (2019). Publisher Correction: Deep Machine Learning Techniques for the Detection and Classification of Sperm Whale Bioacoustics. Scientific Reports 9. Licence in the register: CC BY
+  S2498E, correction: 10.1073/pnas.2634303123
+    no authors (2026). Correction for Blawas et al., Sprint-like cardiac dynamics support repeated acrobatic lunges in foraging rorqual whales. Proceedings of the National Academy of Sciences 123. Licence in the register: CC BY-NC-ND
+  S2531W, correction: 10.1371/annotation/4529d94e-af8d-4ac5-b381-41323f8ece6c
+    Sakai, Wang, Wang, Li, Akamatsu (2012). Correction: Do Porpoises Choose Their Associates? A New Method for Analyzing Social Relationships among Cetaceans. PLoS ONE 7. Licence in the register: CC BY
+  S2531W, correction: 10.1371/annotation/f7affdee-30fb-49c4-aeef-2710172d557e
+    Sakai, Wang, Wang, Li, Akamatsu (2012). Correction: Do Porpoises Choose Their Associates? A New Method for Analyzing Social Relationships among Cetaceans. PLoS ONE 7. Licence in the register: CC BY
+  S2675A, correction: 10.1038/s41559-025-02823-3
+    Pardo, Fristrup, Lolchuragi, Poole, Granli, Moss, Douglas-Hamilton, Wittemyer (2025). Author Correction: African elephants address one another with individually specific name-like calls. Nature Ecology & Evolution 9. Licence in the register: publisher's own: https://www.springernature.com/gp/researchers/text-and-data-mining
