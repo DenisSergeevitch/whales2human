@@ -1,0 +1,17 @@
+a. T-2751's measure and our frozen rule on the list with found calls put back
+   the list alone: 10 to 30 s after 0 of 13.1, p = 0.0001; neither has heard 0 of 12.8; first 10 s 3 of 6.6; 30 to 45 s after 1 of 9.8; the frozen rule would say: undecided
+   strong finds only (9): 10 to 30 s after 0 of 15.1, p = 0.0001; neither has heard 15 of 14.5; first 10 s 4 of 7.6; 30 to 45 s after 1 of 11.3; the frozen rule would say: quiet
+   all finds (14): 10 to 30 s after 0 of 15.8, p = 0.0001; neither has heard 15 of 15.1; first 10 s 9 of 7.9; 30 to 45 s after 1 of 11.8; the frozen rule would say: quiet
+b. do strong finds fill holes in the whale's own rhythm?
+   strong: 9 of 9 lie in a gap longer than 1.5 usual gaps; chance that all would: 0.0001
+   weak: 5 of 5 lie in a gap longer than 1.5 usual gaps; chance that all would: 0.0046
+c. the same listening at wrong places: the listener's place turned about the caller by 50 to 180 degrees, so the caller is as far away, at least 6 km from every whale
+   on its way: 3718 s at wrong places, sounds of 17 dB 5 (1.3 in 1,000 s), of 25 dB 0 (0.0 in 1,000 s)
+   0 to 5 s after: 2020 s at wrong places, sounds of 17 dB 0 (0.0 in 1,000 s), of 25 dB 0 (0.0 in 1,000 s)
+   5 to 30 s after: 3067 s at wrong places, sounds of 17 dB 0 (0.0 in 1,000 s), of 25 dB 0 (0.0 in 1,000 s)
+d. calls planted at the listener's place, by time since the neighbour's call arrived there
+   -6 to 0 s: heard 199 of 227
+   0 to 5 s: heard 180 of 224
+   5 to 8 s: heard 174 of 195
+   8 to 12 s: heard 118 of 122
+   12 to 16 s: heard 44 of 46
