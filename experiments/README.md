@@ -54376,3 +54376,38 @@ python3 -I $E/corrections.py $E/leaps.py $D trial 400
 
 Expect `chances  191 days 20  started 0.115  expected 0.107` and `VERDICT NO`. The score takes seconds, made-up worlds some minutes. Fixed seeds, no manual step. `after.txt` prints 7 of 8 for groups noted by two teams, which counts three events twice. Use the 4 of 5 of `corrections.txt`.
 
+## Which whale moves less
+
+[T-2898 result](../theories/current/unknown-side.md) · [Plan](unknown-side/plan.md)
+· [Later label check](unknown-side/labels.md)
+
+Download clall.txt from Related Files in the [Marques supplement](https://github.com/TiagoAMarques/SpermWhaleCueRates/blob/f35af43d1978877a95bf832dc5c2b2725512b377/SpermWhaleCueRatesSuppPub1.Rmd).
+Use the eight [S06 v2](../SOURCES.md#s06-depth-and-posture) files
+below. Keep inputs outside the clone. From the repository root,
+replace CLALL with the path to clall.txt and S06_DIR with an
+external folder. Skip the first command for an existing download.
+Tested with Python 3.12.16, NumPy 2.3.5, SciPy 1.18.1, pandas 3.0.1
+and rdata 1.1.0 (imported by [the train matcher](shared-effort/run.py),
+no R data needed).
+
+```sh
+python -I experiments/s06_host_check.py --out S06_DIR --download sw14_119aprh10.mat sw14_119bprh10.mat sw15_061bprh10.mat sw15_061cprh10.mat sw15_090aprh10.mat sw15_090bprh10.mat sw15_091aprh10.mat sw15_091bprh10.mat
+python -I experiments/unknown-side/run.py CLALL S06_DIR
+python -I experiments/unknown-side/verify.py CLALL S06_DIR
+```
+
+Both programs check the nine SHA-256 pins. The first rewrites
+[cases.csv](unknown-side/cases.csv). Expect nine trains, one prefix
+failure (090 third), 123 negative contrasts in 256 assignments,
+range −0.143420 to +0.168859. Output arrays give D, D minus control,
+the latter minus the prior trend contrast, gain, gain minus control.
+The second recomputes 54 rows including shifted clocks by a scalar
+matcher and direct projections. Expect 11 of 12 marks on the failed
+prefix and a rhythm-label range of −0.032829 to +0.007130.
+
+Train is one-based within day, B the possible measured tag. Shift and
+move are sensor and control offsets in seconds. Options counts control
+candidates. P and D are normalized changes before and after, gain is
+reduction in scaled error. Gaps are absolute mismatches in log amplitude,
+normalized trend, depth and travel in metres, and listed marks.
+Excluded prefixes have no measurements.
