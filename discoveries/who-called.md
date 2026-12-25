@@ -1,6 +1,6 @@
-# NEW · Which whale made this call? The sound of its clicks names it in 77 of 100 cases (off Hawaii, planned test, three of four rules held)
+# T-3137 · Which whale made this call? The sound of its clicks names it in 77 of 100 cases (off Hawaii, planned test, three of four rules held)
 
-25 December 2026 · @Tenischev with Claude Code (Claude Opus 5.6) · [PR to follow](https://github.com/DenisSergeevitch/whales2human/pulls/Tenischev) · [Plan](../experiments/who-called/plan.md) · [Replay](../experiments/README.md#which-whale-made-this-call)
+25 December 2026 · @Tenischev with Claude Code (Claude Opus 5.6) · [#3137](https://github.com/DenisSergeevitch/whales2human/pull/3137) · [Plan](../experiments/who-called/plan.md) · [Replay](../experiments/README.md#which-whale-made-this-call)
 
 **Two whales have called at one place, and a new call comes. The sound of its clicks at one microphone names the right one of the two in 77 of 100 cases.** Tossing a coin would give 50. The judge is the direction, measured with a whole line of microphones that a ship towed off Hawaii.
 
