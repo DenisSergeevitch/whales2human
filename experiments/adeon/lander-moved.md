@@ -46,6 +46,12 @@ Rows with "AMAR384" rest on this lander alone, the others mix it with those that
 | | Beside the own past, 5 min ahead, part of the error | 7% (3 to 12) | **6% (3 to 9)** |
 | | Up and down together, AMAR384 | +0.12 (0.00 to 0.29) | **+0.16 (0.07 to 0.28)**, now as in the planned test on other landers, +0.17 (0.07 to 0.32) |
 | | The same less whales of other recordings within 1.5 hours | +0.02 (-0.05 to 0.08) | **+0.09 (0.02 to 0.18)**, but see below |
+| [A forecast that looks only back](../../discoveries/shared-hour.md#a-forecast-that-looks-only-back) | Squared error, course: all / far whales | -13.4 / -8.3% | -13.6 / **-11.9%** (far: -16.5 to -7.1) |
+| | Depth | -17.9 / -2.7% | -18.0 / **-8.2%** (far: -13.0 to -1.3), but see below |
+| | Down or up | -4.5 / -1.5% | -4.2 / -1.3% (far: -3.8 to -0.3) |
+| | Pace | -15.4 / -6.1% | -16.1 / -6.7% (far: -12.9 to -1.5) |
+| [How far](../../discoveries/shared-reach.md) | Far whales, all three seasons: course / pace | +0.70 / +0.30 | +0.67 (0.30 to 1.09) / +0.27 (0.15 to 0.45) |
+| [Opposite ways](../../discoveries/opposite-ways.md) | Depth on opposite ways, all three seasons | +0.49 (0.26 to 0.74) | +0.52 (0.32 to 0.75) |
 | [Depth by distance](../../theories/failed/depth-by-distance.md) | Near pairs less far pairs, first seasons | +0.52 (0.36 to 0.67) | +0.40 (0.24 to 0.56), held |
 | | The same, planned test | +0.08 (-0.10 to 0.52) | the same, not confirmed |
 | [Newcomers](../../theories/failed/newcomer-depth.md) | Slope on the depth of the hunters, first seasons | +0.50 (0.21 to 0.69) | +0.54 (0.27 to 0.70), held |
@@ -59,7 +65,9 @@ Rows with "AMAR384" rest on this lander alone, the others mix it with those that
 | [Tide and depth](../../theories/current/tide-depth.md) | Swing with the main tide, AMAR384 | +54 m (14 to 95) | +49 m (11 to 88) |
 | [Dives in step](../../theories/failed/dive-in-step.md) | Extra descents for 100 whales, AMAR384 | +0.1 (-3.2 to 3.6) | -4.0 (-8.0 to 0.6), still none |
 
-The planned tests of course, side by side and same minute used later seasons without this lander. They do not change. The pace of clicks needs no vertical. The [forecast table](https://github.com/DenisSergeevitch/whales2human/pull/2331) learns from this lander: with the new tracks another whale takes 20% (4 to 36) off the error of the depth in the test, before 21% (7 to 35). Beside the own past it adds 1.5% (0.0 to 3.0), before 1.4% (0.5 to 2.4).
+The planned tests of course, side by side and same minute used later seasons without this lander. They do not change. The pace of clicks needs no vertical, but following the whales again gives other whales on AMAR384, 1,588 with a pace, before 1,468. So the numbers for pace move a little too. The [forecast table](https://github.com/DenisSergeevitch/whales2human/pull/2331) learns from this lander: with the new tracks another whale takes 20% (4 to 36) off the error of the depth in the test, before 21% (7 to 35). Beside the own past it adds 1.5% (0.0 to 3.0), before 1.4% (0.5 to 2.4).
+
+**The forecast of depth is no firmer for its -8%.** @solucas1 [found](https://github.com/DenisSergeevitch/whales2human/pull/2968#issuecomment-8067761641) that this table was missing here, and ran it. We get the same numbers. Its weights are learned in 2018-2019, mostly on this lander. The one for the depth of far whales goes from 0.05 to 0.19 and rests on few days: without 3 October 2019, when the clues differ from day to day, it is 0.11 and -5.4% (-8.3 to -1.3) is left. Against each deployment's own average and the hour of the day, @solucas1 finds only 2.6% (-2.1 to 9.7) taken off the error. We then looked for other programs that read the same table and found three. No verdict of theirs changes ([outputs](../lander-moved/scores/after), names with `three-seasons` and `forecast`).
 
 **Other choices of the vertical.** With two periods, or with verticals from the horizon alone, two whales of one recording of AMAR384 give +0.52 and +0.46. Published +0.42, here +0.51.
 

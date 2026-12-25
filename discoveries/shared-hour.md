@@ -87,6 +87,8 @@ The tables above treat earlier and later whales alike, as @siriusfreak pointed o
 | Down or up | -5% (-7 to -3) | -2% (-6 to 0) |
 | Pace | **-15%** (-21 to -11) | **-6%** (-11 to -2) |
 
+**Corrected on 2026-12-25:** one lander had [tilted in autumn 2019](../experiments/adeon/lander-moved.md), and the weights are learned mostly on it. With this put right the left column hardly changes (-14, -18, -4 and -16%). The far whales give **-12%** (-16 to -7) for course, **-8%** (-13 to -1) for depth, -1% (-4 to 0) for down or up and **-7%** (-13 to -1.5) for pace ([output](../experiments/lander-moved/scores/after/forecast.txt)). The depth is no firmer for it: its weight rests on few days, and without one of them -5% is left. @solucas1 [found this](https://github.com/DenisSergeevitch/whales2human/pull/2968#issuecomment-8067761641).
+
 With the right range ([output](../experiments/moves-together/range-fix/review.txt)). As first scored the far whales gave -10%, -4%, -2% and -6%. Made after the likeness was known, so a gain was expected. The left column includes whales that came back. The right one leaves out near companions too, and its weights come from few days. No sound enters beyond where, how deep and how fast a whale clicks.
 
 **It does not tell the whales of one recording apart.** @lwroo [gave all whales of a recording the same forecast](https://github.com/DenisSergeevitch/whales2human/pull/2097#issuecomment-7992184979), the mean of theirs, and it did better. We get the same with a [program of our own](../experiments/moves-together/scene.txt).

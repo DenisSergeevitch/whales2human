@@ -21,6 +21,11 @@ cd ../moves-together
 python3 hour.py make whales.csv "$P/ble384.pkl" "$P/sav509.pkl" "$P/wil504.pkl" > /dev/null
 python3 hour.py score whales.csv > "$O/hour.txt"
 cp whales.csv "$O/tables/development-whales.csv"
+cp whales.csv development-whales.csv; cp range-fix/test-whales.csv .                       # these four mix the seasons, or learn from 2018-2019
+python3 review.py > "$O/forecast.txt"
+python3 scene.py > "$O/forecast-one-for-all.txt"
+python3 reach_after.py > "$O/reach-three-seasons.txt"
+python3 company_after.py > "$O/opposite-ways-three-seasons.txt"
 A=""; for n in ble384 ble705 ble508 ble501 sav505 sav509 sav510 sav679 wil379 wil504 wil511 wil532; do A="$A $n=$C/$n.pkl"; done
 cd ../depth-ahead
 python3 whales.py whales.csv $A > /dev/null

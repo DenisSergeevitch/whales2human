@@ -24,7 +24,7 @@ python3 follow.py "$D"/ble384.pkl "$D"/ble384/clicks verticals.json "$D"/new/ble
 sh rescore.sh PLAIN CHECKED scores/after
 ```
 
-`PLAIN` and `CHECKED` hold the tracks of all landers before and after `echo_check.py`. No step needs a manual decision. `others.txt` holds `step` for the eleven other landers, made the same way. `moment.txt` holds `after.py`, `hour.py score` and `moves.py` of [`../moves-together`](../moves-together) on the corrected tracks of all three seasons.
+`PLAIN` and `CHECKED` hold the tracks of all landers before and after `echo_check.py`. No step needs a manual decision. The four outputs with `forecast` or `three-seasons` in their names come from [`../moves-together`](../moves-together) with the corrected table of 2018 to 2019, `scores/before` with the published one. `others.txt` holds `step` for the eleven other landers, made the same way. `moment.txt` holds `after.py`, `hour.py score` and `moves.py` of [`../moves-together`](../moves-together) on the corrected tracks of all three seasons.
 
 ## Tables
 
