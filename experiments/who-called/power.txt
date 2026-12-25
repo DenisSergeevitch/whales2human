@@ -1,0 +1,4 @@
+246 cases outside 2017-07-19, 36 turns, 8 encounters, 6 with turns
+as good as on the practice day: rule 1 is met in 100% of 200 tries, rule 2 in 100%, rule 3 in 54%. Told apart 0.91, right whale 86%, more by the check +3.7 of 100
+half of the voices say nothing: rule 1 is met in 14% of 200 tries, rule 2 in 0%, rule 3 in 0%. Told apart 0.71, right whale 68%, more by the check -5.1 of 100
+no voice says anything: rule 1 is met in 0% of 200 tries, rule 2 in 0%, rule 3 in 0%. Told apart 0.50, right whale 50%, more by the check -14.6 of 100

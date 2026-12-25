@@ -1,0 +1,20 @@
+2017-07-19: 259 cases, 251 with sound. Spread of the differences: row 0.281, tone 0.078
+   margin 1.29 (50% of the cases lie beyond it): right in 91% of these
+   margin 1.56 (40% of the cases lie beyond it): right in 91% of these
+   margin 2.13 (30% of the cases lie beyond it): right in 96% of these
+   margin 2.34 (25% of the cases lie beyond it): right in 97% of these
+   margin 2.59 (20% of the cases lie beyond it): right in 98% of these
+Row and tone, scales and margin as set: 251 cases, 116 stays and 135 turns, 1 encounters
+   told apart 0.91 (0.86 to 0.95). Right whale 85 (79 to 90) of 100, in turns 84 (77 to 91), in stays 86 (79 to 92)
+   the last caller again: 46 of 100. With the voice as a check on it 65, more by 18.7 (12.1 to 22.8)
+   told apart without encounters: 0.908
+Row alone: 251 cases, 116 stays and 135 turns, 1 encounters
+   told apart 0.89 (0.84 to 0.93). Right whale 82 (76 to 88) of 100, in turns 84 (80 to 89), in stays 79 (70 to 91)
+Tone alone: 251 cases, 116 stays and 135 turns, 1 encounters
+   told apart 0.79 (0.73 to 0.85). Right whale 74 (70 to 76) of 100, in turns 72 (66 to 77), in stays 76 (67 to 85)
+The call at the far end, the earlier ones at the near end: 251 cases, 116 stays and 135 turns, 1 encounters
+   told apart 0.88 (0.84 to 0.91). Right whale 80 (74 to 86) of 100, in turns 78 (70 to 83), in stays 83 (73 to 91)
+The call at the near end, the earlier ones at the far end: 251 cases, 116 stays and 135 turns, 1 encounters
+   told apart 0.86 (0.79 to 0.93). Right whale 80 (72 to 87) of 100, in turns 79 (71 to 85), in stays 82 (71 to 91)
+All at the far end: 251 cases, 116 stays and 135 turns, 1 encounters
+   told apart 0.87 (0.82 to 0.93). Right whale 80 (76 to 86) of 100, in turns 78 (73 to 83), in stays 84 (76 to 91)
