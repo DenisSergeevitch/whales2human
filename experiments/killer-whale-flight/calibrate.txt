@@ -1,0 +1,29 @@
+weights of made-good and path speed before [0.158 0.471] spread left 0.384 m/s
+oo21_184a rows 238 {'PW': 38, 'Noise': 53} ordinary windows 210 made good 0.67 spread left 0.42
+oo21_189a rows 206 {'Noise': 18, 'PW': 30} ordinary windows 178 made good 0.62 spread left 0.30
+oo21_199a rows 204 {'PW': 33, 'Upsweep': 45} ordinary windows 175 made good 0.97 spread left 0.44
+oo21_202b rows 207 {'Upsweep': 24, 'PW': 39} ordinary windows 178 made good 0.94 spread left 0.33
+oo22_228a rows 29 {'PW': 10, 'Noise': 24} ordinary windows 8 made good 1.36 spread left 0.21
+oo23_181a rows 296 {'Noise': 36, 'PW': 52} ordinary windows 268 made good 1.35 spread left 0.48
+oo23_181b rows 61 {'PW': 13} ordinary windows 44 made good 0.63 spread left 0.47
+oo23_188a rows 247 {'PW': 224, 'Noise': 240} ordinary windows 224 made good 0.45 spread left 0.23
+share of made-up experiments: moved | pilot over noise | both | no | plain 24-step test
+nothing                                  0.007 0.011 0.001 0.989 0.131
+nothing, sounds start when slow          0.007 0.005 0.001 0.993 0.654
+pilot +0.3, noise 0, spread 0            0.142 0.088 0.051 0.830 0.345
+pilot +0.3, noise 0, spread 0.6          0.329 0.153 0.116 0.566 0.527
+pilot +0.5, noise 0, spread 0            0.426 0.208 0.148 0.500 0.647
+pilot +0.5, noise 0, spread 0.6          0.536 0.278 0.239 0.350 0.691
+pilot +0.7, noise 0, spread 0            0.757 0.463 0.404 0.132 0.892
+pilot +0.7, noise 0, spread 0.6          0.703 0.381 0.343 0.164 0.852
+pilot +1.0, noise 0, spread 0            0.933 0.755 0.728 0.006 0.993
+pilot +1.0, noise 0, spread 0.6          0.910 0.597 0.579 0.027 0.967
+pilot +1.2, noise 0, spread 0            0.971 0.878 0.862 0.000 1.000
+pilot +1.2, noise 0, spread 0.6          0.962 0.746 0.735 0.003 0.995
+any sound +0.7, spread 0                 0.745 0.019 0.019 0.150 0.884
+any sound +0.7, spread 0.6               0.730 0.053 0.049 0.142 0.878
+any sound +1.2, spread 0                 0.975 0.022 0.022 0.000 1.000
+any sound +1.2, spread 0.6               0.956 0.066 0.066 0.004 0.994
++1.0 begun 15 min before the sound       0.004 0.136 0.003 0.820 0.954
+one whale +3, others 0                   0.039 0.013 0.000 0.520 0.302
+published kind of test (stimulus + order), no effect: false yes 0.184, 0.182 without / with whale differences

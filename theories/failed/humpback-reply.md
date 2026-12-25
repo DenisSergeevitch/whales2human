@@ -82,6 +82,7 @@ Zeh et al. report 58% for their groups. By the first reading, whales that never 
 
 - **Give a chance level that keeps the shared minutes.** "Answered within so many seconds" means little without it.
 - **Ask how sure the caller is, and repeat the test on the sure ones.** Quick exchanges are what a labelling error can look like. [T-2381](https://github.com/DenisSergeevitch/whales2human/pull/2381) found the same in dwarf sperm whales, by another route.
+- **In a playback, draw the wait before each call by lot.** Added 24 December 2026: [T-2689](twain-matching.md) looks at one humpback that called back and forth with a loudspeaker. The people nearly always waited about ten seconds, so whether she matched their timing in the first phase cannot be told.
 
 ## Limits
 
@@ -106,6 +107,8 @@ The reviewer also tried to [break the result](../../experiments/humpback-reply/r
 
 **What the plan leaves out.** Its loudness rule is complete only in [calls.py](../../experiments/humpback-reply/calls.py): frames of 64 ms every 16 ms, background = the 20th percentile of each band, copies slid by up to 0.32 s, at least 20 cells above the background. It also does not say that we chose the move of 8 to 16 s after trying six on strangers and planted groups: 6 to 12, 8 to 16, 10 to 20, 15 to 45, 20 to 60 and 30 to 90 s. The rule that a call on no other tag counts as clear was also settled there. No real pair was scored in that search.
 
+**A later look at another species.** In [T-2687](../current/boing-answer.md) callers, listeners and distances of minke whales are known. The planned test for a reaction was undecided. A wait of slow callers after a distant call arrives was seen only afterwards.
+
 ## Corrected after review
 
 23 December 2026. An independent review found the counts right and the first version of this page too strong. No planned number changed. What did:
@@ -114,5 +117,7 @@ The reviewer also tried to [break the result](../../experiments/humpback-reply/r
 - It said whales that never met reach the published 58%. That is true for one reading only.
 - It said two calls in a hundred given to the wrong whale "are enough to make the effect", and showed the ratio of group E alone. Wrong labels are a possible cause.
 - It said of the shared minutes "That is not a reply". The measure cannot tell.
+
+**Added on 24 December 2026.** With leaps and slaps the group that acts is seen, so a wrong label is hardly a problem. Between separate groups 1 to 10 km apart they are not often followed by a leap or slap of the other group ([T-2746](leap-follow.md)). That says nothing about calls or about whales side by side.
 
 Data: Shearer, Parks, Gillespie, Shorter, Wiley, Smith and Jensen, [S2408H](../../SOURCES.md#s2408h-humpback-calls-on-several-tags), CC BY 4.0. Claim: Zeh, Perez-Marrufo, Adcock, Jensen, Knapp, Robbins, Tackaberry, Weinrich, Friedlaender, Wiley and Parks.
