@@ -1,0 +1,63 @@
+S28V: 18063 rows, 18023 eligible, 14 training dates left out, 14100 calls kept
+
+== A. Dominica forecast on other Caribbean dates: 14100 calls on 139 dates
+Full against no opening: 0.143577 against 0.146306 s, gain +1.87% (-2.83 to +6.86), better on 77 of 138 dates
+Full against tempo: 0.143577 against 0.147496 s, gain +2.66% (+0.41 to +4.82), better on 76 of 138 dates
+DECISION A UNDECIDED
+1. Without 2014 to 2016, 14100 calls, none: 0.143577 against 0.146306 s, gain +1.87% (-2.83 to +6.86), better on 77 of 138 dates
+1. Without 2014 to 2016, 14100 calls, tempo: 0.143577 against 0.147496 s, gain +2.66% (+0.41 to +4.82), better on 76 of 138 dates
+2. Era 1981-1995, 2040 calls, none: 0.137347 against 0.149341 s, gain +8.03% (-1.44 to +35.97), better on 11 of 16 dates
+2. Era 1981-1995, 2040 calls, tempo: 0.137347 against 0.144828 s, gain +5.17% (+1.59 to +14.93), better on 14 of 16 dates
+2. Era 2005-2012, 4674 calls, none: 0.104503 against 0.114086 s, gain +8.40% (-2.11 to +18.78), better on 35 of 57 dates
+2. Era 2005-2012, 4674 calls, tempo: 0.104503 against 0.103951 s, gain -0.53% (-4.57 to +3.55), better on 27 of 57 dates
+2. Era 2014-2018, 1215 calls, none: 0.130497 against 0.124806 s, gain -4.56% (-13.28 to +10.06), better on 4 of 9 dates
+2. Era 2014-2018, 1215 calls, tempo: 0.130497 against 0.130709 s, gain +0.16% (-3.85 to +3.68), better on 3 of 9 dates
+2. Era 2019-2020, 6171 calls, none: 0.187231 against 0.181690 s, gain -3.05% (-9.04 to +3.47), better on 27 of 56 dates
+2. Era 2019-2020, 6171 calls, tempo: 0.187231 against 0.195280 s, gain +4.12% (+0.71 to +7.07), better on 32 of 56 dates
+3. Dominica, 7936 calls, none: 0.085221 against 0.099200 s, gain +14.09% (+5.08 to +23.27), better on 58 of 90 dates
+3. Dominica, 7936 calls, tempo: 0.085221 against 0.084078 s, gain -1.36% (-5.37 to +2.65), better on 42 of 90 dates
+3. other islands, 5609 calls, none: 0.252419 against 0.234924 s, gain -7.45% (-12.38 to -3.19), better on 18 of 44 dates
+3. other islands, 5609 calls, tempo: 0.252419 against 0.267014 s, gain +5.47% (+2.95 to +8.06), better on 31 of 44 dates
+3. place unknown, 555 calls, none: 0.185005 against 0.176236 s, gain -4.98% (-18.17 to +8.74), better on 2 of 7 dates
+3. place unknown, 555 calls, tempo: 0.185005 against 0.187166 s, gain +1.15% (-1.22 to +3.93), better on 4 of 7 dates
+6. Without three clicks, 13902 calls, none: 0.141334 against 0.143413 s, gain +1.45% (-3.26 to +6.49), better on 76 of 138 dates
+6. Without three clicks, 13902 calls, tempo: 0.141334 against 0.145685 s, gain +2.99% (+0.76 to +5.14), better on 79 of 138 dates
+4. Openings moved, against no opening: 0.183088 against 0.146306 s, gain -25.14%, better on 3 of 138 dates
+5. Every call once, none: 0.164483 against 0.161812 s, gain -1.65%
+5. Every call once, tempo: 0.164483 against 0.170701 s, gain +3.64%
+
+== B. Learned on other dates of the same table, S28V Caribbean: 14100 calls on 139 dates
+Local full against local, no opening: 0.097930 against 0.143877 s, gain +31.93% (+26.15 to +37.65), better on 108 of 138 dates
+Local full against local tempo: 0.097930 against 0.114361 s, gain +14.37% (+10.16 to +18.54), better on 100 of 138 dates
+DECISION B HELD
+Without three clicks, local none: 0.093638 against 0.140697 s, gain +33.45%, better on 109 of 138 dates
+Without three clicks, local tempo: 0.093638 against 0.110059 s, gain +14.92%, better on 99 of 138 dates
+Every call once, local none: 0.114501 against 0.151514 s, gain +24.43%
+Every call once, local tempo: 0.114501 against 0.129882 s, gain +11.84%
+
+== B. Learned on other dates of the same table, S02 Pacific: 23917 calls on 256 dates
+Local full against local, no opening (seen before): 0.242646 against 0.267218 s, gain +9.20% (+5.90 to +12.33), better on 144 of 221 dates
+Local full against local tempo: 0.242646 against 0.264556 s, gain +8.28% (+5.68 to +10.95), better on 141 of 221 dates
+DECISION B HELD
+Without three clicks, local none: 0.243600 against 0.258014 s, gain +5.59%, better on 119 of 208 dates
+Without three clicks, local tempo: 0.243600 against 0.254317 s, gain +4.21%, better on 119 of 208 dates
+Every call once, local none: 0.217040 against 0.246641 s, gain +12.00%
+Every call once, local tempo: 0.217040 against 0.246933 s, gain +12.11%
+
+== B. Learned on other dates of the same table, S782M Mediterranean: 4878 calls on 110 dates
+Local full against local, no opening (seen before): 0.079096 against 0.107900 s, gain +26.70% (+22.10 to +31.69), better on 72 of 76 dates
+Local full against local tempo: 0.079096 against 0.095941 s, gain +17.56% (+12.93 to +22.56), better on 67 of 76 dates
+DECISION B HELD
+Without three clicks, local none: 0.074206 against 0.096404 s, gain +23.03%, better on 72 of 75 dates
+Without three clicks, local tempo: 0.074206 against 0.081248 s, gain +8.67%, better on 63 of 75 dates
+Every call once, local none: 0.077066 against 0.106302 s, gain +27.50%
+Every call once, local tempo: 0.077066 against 0.093436 s, gain +17.52%
+
+== B. Learned on other dates of the same table, S03 Galápagos 2023, reported only: 671 calls on 23 dates
+Local full against local, no opening (seen before): 0.198815 against 0.231169 s, gain +14.00% (+5.83 to +22.13), better on 15 of 22 dates
+Local full against local tempo: 0.198815 against 0.231902 s, gain +14.27% (+7.48 to +21.71), better on 17 of 22 dates
+DECISION B HELD
+Without three clicks, local none: 0.215045 against 0.232923 s, gain +7.68%, better on 13 of 21 dates
+Without three clicks, local tempo: 0.215045 against 0.239985 s, gain +10.39%, better on 13 of 21 dates
+Every call once, local none: 0.202043 against 0.231358 s, gain +12.67%
+Every call once, local tempo: 0.202043 against 0.232151 s, gain +12.97%
