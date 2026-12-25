@@ -1,0 +1,25 @@
+Replay all days: 2830 rows, 31 days, +0.1733 (saved day totals +0.1733)
+Replay without two days: 1261 rows, 29 days, +0.0885 (saved day totals +0.0885)
+2019-2020, as published
+  common   all                        2830 rows  31 days  pooled +0.173 (+0.054 to +0.265)  every day alike +0.064 (-0.107 to +0.222)
+  common   without the two heaviest   1261 rows  29 days  pooled +0.088 (+0.015 to +0.229)  every day alike +0.051 (-0.132 to +0.219)
+  same     all                        1850 rows  28 days  pooled +0.124 (+0.017 to +0.220)  every day alike +0.088 (-0.089 to +0.252)
+  same     without the two heaviest    865 rows  26 days  pooled +0.062 (-0.024 to +0.210)  every day alike +0.082 (-0.106 to +0.258)
+  opposite all                         334 rows   8 days  pooled -0.259 (-0.342 to -0.099)  every day alike -0.213 (-0.344 to -0.069)
+  opposite without the two heaviest    139 rows   7 days  pooled -0.162 (-0.378 to -0.065)  every day alike -0.197 (-0.346 to -0.038)
+  GATE OF T-1731, all eight intervals on the right side of 0: not passed
+2019-2020, range repaired
+  common   all                        2830 rows  31 days  pooled +0.184 (+0.062 to +0.281)  every day alike +0.060 (-0.154 to +0.237)
+  common   without the two heaviest   1261 rows  29 days  pooled +0.100 (+0.020 to +0.255)  every day alike +0.045 (-0.181 to +0.234)
+  same     all                        1850 rows  28 days  pooled +0.133 (+0.022 to +0.234)  every day alike +0.085 (-0.130 to +0.267)
+  same     without the two heaviest    865 rows  26 days  pooled +0.071 (-0.021 to +0.234)  every day alike +0.077 (-0.149 to +0.277)
+  opposite all                         334 rows   8 days  pooled -0.269 (-0.357 to -0.103)  every day alike -0.235 (-0.379 to -0.076)
+  opposite without the two heaviest    139 rows   7 days  pooled -0.169 (-0.400 to -0.070)  every day alike -0.220 (-0.383 to -0.046)
+  GATE OF T-1731, all eight intervals on the right side of 0: not passed
+2017-2018, coverage only: {'common': (1761, 26), 'same': (1080, 24), 'across': (450, 11), 'opposite': (231, 6)}
+Made-up seasons at the places of 2017-2018, how many of 200 give an interval on the right side with every day alike, and pass the gate
+  common course 0.00 m/s each way (shared velocity 0.00), own movement 0.6: {'common': 12, 'same': 11, 'opposite': 15, 'gate': 0}
+  common course 0.30 m/s each way (shared velocity 0.09), own movement 0.6: {'common': 36, 'same': 42, 'opposite': 31, 'gate': 2}
+  common course 0.42 m/s each way (shared velocity 0.18), own movement 0.6: {'common': 79, 'same': 90, 'opposite': 66, 'gate': 7}
+  common course 0.60 m/s each way (shared velocity 0.36), own movement 0.6: {'common': 150, 'same': 162, 'opposite': 88, 'gate': 24}
+  common course 0.60 m/s each way (shared velocity 0.36), own movement 0.9: {'common': 89, 'same': 86, 'opposite': 57, 'gate': 8}

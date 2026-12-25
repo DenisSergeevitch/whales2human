@@ -1,0 +1,4 @@
+C1 Ending  median change, broken minus plain +0.115  p 0.3039  dates 14  above 0 8
+C2 Ending  pull -0.031  p 0.3478  dates 11
+C1 Opening median change, broken minus plain -0.072  p 0.2697  dates 14  above 0 7
+C2 Opening pull -0.063  p 0.0010  dates 11

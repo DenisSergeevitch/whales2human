@@ -1,0 +1,16 @@
+Pacific dates more than 28 km from the middle 122 of 206, more than 100 km 42
+Pacific                              count      dates 206  3 to 10 m/s +5.6% (-3.9% to +16.0%)  p 0.2776  daily against middle wind r 0.71
+Pacific                              tempo      dates 206  3 to 10 m/s +1.9% (-6.1% to +10.5%)  p 0.6665  daily against middle wind r 0.71
+Pacific                              tempo_type dates 206  3 to 10 m/s -0.7% (-4.5% to +3.3%)  p 0.7519  daily against middle wind r 0.71
+Pacific                              repeats    dates 178  3 to 10 m/s -2.5 points (-7.2 points to +2.2 points)  p 0.3207  daily against middle wind r 0.67
+Mediterranean                        count      dates  83  3 to 10 m/s -1.8% (-8.2% to +5.1%)  p 0.6191  daily against middle wind r 0.64
+Mediterranean                        tempo      dates  83  3 to 10 m/s -13.5% (-31.1% to +8.6%)  p 0.2286  daily against middle wind r 0.64
+Mediterranean                        tempo_type dates  83  3 to 10 m/s -7.0% (-13.4% to -0.2%)  p 0.0463  daily against middle wind r 0.64
+Mediterranean                        repeats    dates  56  3 to 10 m/s -4.8 points (-15.0 points to +5.4 points)  p 0.3683  daily against middle wind r 0.61
+Dominica                             count      dates  90  3 to 10 m/s +3.8% (-1.7% to +9.6%)  p 0.1872  daily against middle wind r 1.00
+Dominica                             tempo      dates  90  3 to 10 m/s -17.0% (-37.1% to +9.7%)  p 0.1873  daily against middle wind r 1.00
+Dominica                             tempo_type dates  90  3 to 10 m/s -2.2% (-10.6% to +7.0%)  p 0.6669  daily against middle wind r 1.00
+Pacific + Mediterranean + Dominica   count      dates 379  3 to 10 m/s +4.2% (-1.9% to +10.6%)  p 0.1916  daily against middle wind r 0.78
+Pacific + Mediterranean + Dominica   tempo      dates 379  3 to 10 m/s -5.6% (-14.1% to +3.8%)  p 0.2408  daily against middle wind r 0.78
+Pacific + Mediterranean + Dominica   tempo_type dates 379  3 to 10 m/s -1.9% (-5.2% to +1.6%)  p 0.2957  daily against middle wind r 0.78
+Pacific + Mediterranean + Dominica   repeats    dates 234  3 to 10 m/s -2.8 points (-7.0 points to +1.4 points)  p 0.2049  daily against middle wind r 0.66

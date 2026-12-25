@@ -1,0 +1,39 @@
+# --ranges
+silences 1002, starts 959, with cue 262, cue 0.931412
+  published            SE 0.0627  HR 2.2446 to 2.8699
+  model                SE 0.0797  HR 2.1712 to 2.9670
+  date sandwich, t     SE 0.0585  HR 2.2370 to 2.8797
+  date jackknife, t    SE 0.0627  HR 2.2166 to 2.9062
+  wearer jackknife, t  SE 0.0982  HR 2.0560 to 3.1332
+  profile                         HR 2.1686 to 2.9635
+dates 14, wearers 15, published/model 0.7871
+stress: starts, cue HR, date jackknife SE, model SE, ratio, wearer jackknife SE
+  no penalty           959, 2.5573, 0.0613, 0.0799, 0.7670, 0.0975
+  without 2014-04-29   957, 2.5380, 0.0625, 0.0797, 0.7843, 0.0979
+  without 2015-03-02   581, 2.5249, 0.1512, 0.1129, 1.3391, 0.2612
+
+# --coverage --studies 300 --procs 5
+world 0, tau 0.0, 300 studies: published method covers 88.0% (+/- 3.7)
+world 1, tau 0.3, 300 studies: published method covers 82.7% (+/- 4.3)
+
+# wearer_join_interval.py --recheck 5000, post hoc
+gate: starts 959, cue 0.931412, jackknife SE 0.062694, range 2.2446 to 2.8699
+gate PASS
+recheck of world 0, 5000 new studies: published method covers 90.10% (89.24 to 90.90)
+
+# After review: every run now checks its inputs first. The numbers above did not change.
+# --selftest
+input 53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45  S01/DominicaCodas.csv
+input 17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856  S19A/dswp-2014-2016-retagged-maor-2025.csv
+stopped as it should, one byte changed in S01: INPUT CHECK FAILED: S01/DominicaCodas.csv is 1fc62cae5b85e76...
+stopped as it should, one byte changed in S19A: INPUT CHECK FAILED: S19A/dswp-2014-2016-retagged-maor-2025.c...
+stopped as it should, entry missing from the list: INPUT CHECK FAILED: S19A/dswp-2014-2016-retagged-maor-2025.c...
+selftest PASS
+
+# --wearers --studies 240 --procs 12
+input 53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45  S01/DominicaCodas.csv
+input 17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856  S19A/dswp-2014-2016-retagged-maor-2025.csv
+wearers differ by 0.0, 240 studies: wearer jackknife, t covers 93.8% (+/- 3.1)
+wearers differ by 0.0, 240 studies: wider of date and wearer, t covers 94.2% (+/- 3.0)
+wearers differ by 0.3, 240 studies: wearer jackknife, t covers 88.8% (+/- 4.0)
+wearers differ by 0.3, 240 studies: wider of date and wearer, t covers 90.0% (+/- 3.8)

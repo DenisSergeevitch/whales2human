@@ -1,0 +1,22 @@
+# Can the released bottom depth distinguish two ways of gaining clearance?
+
+@weals-theater with OpenAI Codex · 22 December 2026 · exploratory measurement audit before counting eligible forecasts
+
+Follow [T01](../theories/current/dive-intention.md) and [#401](https://github.com/DenisSergeevitch/whales2human/pull/401), which already documented deployment-level bathymetry for separation checks. If A marks a feeding buzz while B is descending, does B gain room above a falling seabed over the next minute even when it continues to descend? A turn upward would produce a different event. [#174](https://github.com/DenisSergeevitch/whales2human/pull/174) tested ascents, [#347](https://github.com/DenisSergeevitch/whales2human/pull/347) turns and [#1110](https://github.com/DenisSergeevitch/whales2human/pull/1110) movement between depth references. No new forecast of an ascent here.
+
+**Known before the audit.** In preliminary column checks Bathy_First was missing on the 2005 trio and constant within each selected 2017 and 2019 deployment. Let H = −Bathy_First in metres positive down, z = depth_first. Apparent clearance C = H − z gives ΔC = −Δz when H is fixed. It is impossible for this proxy to increase during continued descent. This is an input limitation. It says nothing about actual seabed relief. I have seen prior studies, including depth outcomes on these records. I have not counted eligible descents, discordant changes or physically inconsistent proxy values for this rule.
+
+## Fixed opportunities
+
+Use the same released grids, masks, group boundaries and wearer selection as [#1110](https://github.com/weals-theater/whales2human/blob/86d6af4bb2a9ec6f0324adbdedb714c9243009f9/experiments/buzz-opposite-plan.md). Use every ordered direction, keeping simultaneous and overnight records together.
+
+- [S148M](../SOURCES.md#s148m-norwegian-minute-records), Isojunno and field teams, Manuscript_mtab_etab.Rd (966fe648). Use Session Baseline, 18 July 2005 sw05_199a/b/c, 1 and 5 July 2017 sw17_182a/b and sw17_186a/b. Stop the 2017 grids before 1 July 22:18 or 6 July 04:12 UTC per [S101T](../SOURCES.md#s101t-paired-tag-times). Common 2005 clock offset cancels.
+- [S160W](../SOURCES.md#s160w-norway-2019-paired-tags), Wensveen et al. and 3S-2019-OPS, Supplementary_data.Rdata (aba021b7). Use fitBool_baseline on sw19_241a/b, 244a and 245a, 255b/c and 259a/b starting 29 August and 1–2, 12 and 16 September 2019. No double devices, repeated deployment or extra 255d view. These are reused experiments including overlaps with S23 and S101B. No data fitting.
+
+At every B boundary t take A's latest boundary u with 60 ≤ t−u < 120 seconds. Require consecutive minute grids and valid masks for A at u−60, u and B at t−60, t, t+60. Require finite depths there and both depths at u and t respectively at least 100 m. B must have descended at least 5 m in its last minute. Split by a marked buzz start in A's completed bin ending at u (nBUZZ > 0 or BUZZ_pres = 1 versus explicit zero). Abstain on missing labels. Require no future motion for selection beyond follow-up availability. Preserve distinct B decisions alongside ordered opportunities for the trio.
+
+## Test before using C as an outcome
+
+Report missing H at either B endpoint separately from fixed H and changes. At all finite eligible boundaries check for C < 0 and C < −10 m as internal contradictions, also tally distinct such rows on each complete B track before masking. A negative value does not establish where an error originated. Give the maximum residual |ΔC + Δz|. Count gains of at least 5 m under each definition, ΔC ≥ 5 and −Δz ≥ 5, their disagreements and the subset with Δz ≥ 5. Repeat with thresholds 1 and 10 m for the changes after t. Check one resolution-sensitive case by locator if any. Verify independently from both archives.
+
+If H is missing or never varies and ΔC duplicates −Δz within 0.000001 m everywhere available, retire this proxy for a moving seabed. If an exception appears, report it and withhold interpretation until an independently located bathymetric profile or altimeter validates H. In particular a gain ≥5 m while descending by ≥5 m requires H to deepen by at least 10 m on the interval, plus a margin for measurement error. No statistical model conditioned on the same histories can separate identical events. A missing measurement cannot establish zero real responses. Source assignments and clocks cannot prove signal arrival or hearing.

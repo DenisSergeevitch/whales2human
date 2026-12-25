@@ -1,0 +1,78 @@
+13837 trains that are no echoes, 5270 with a clear voice, 38 nights
+
+1. Far ears (rule 15)
+  voices .1 ms or more apart: 922 cases on 12 nights
+    voice                 851 right   92.3%   95% interval 89.5 to 94.3
+  each pair of males once, 154 pairs: voice 90.1%
+  every night, right/cases: 2023-11-25 187/210, 2023-11-27 1/1, 2023-11-28 1/1, 2023-11-29 1/1, 2023-12-01 1/1, 2023-12-02 6/6, 2023-12-06 471/505, 2023-12-08 152/164, 2023-12-10 2/3, 2023-12-15 24/25, 2024-01-05 4/4, 2024-01-10 1/1
+  without the fullest night 2023-12-06: 417 cases on 11 nights
+    voice                 380 right   91.1%   95% interval 89.1 to 96.9
+  voices closer than .1 ms: 261 cases on 9 nights
+    voice                 159 right   60.9%   95% interval 55.8 to 69.2
+  C alone: 490 cases on 12 nights
+    voice                 454 right   92.7%   95% interval 90.6 to 96.2
+  the other group: 432 cases on 6 nights
+    voice                 397 right   91.9%   95% interval 87.5 to 93.5
+  by chance 49.9%, 97.5% of draws at most 52.7%
+
+2. Found again (rule 16)
+  voices .1 ms or more apart: 2473 cases on 17 nights
+    voice                2078 right   84.0%   95% interval 82.2 to 84.7
+    pace                 1466 right   59.3%   95% interval 54.6 to 61.1
+    loudness             1429 right   57.8%   95% interval 56.2 to 59.2
+    voice minus pace                  24.7%   95% interval 22.1 to 29.1
+    voice minus loudness              26.2%   95% interval 23.7 to 27.5
+  each pair of males once, 229 pairs: voice 80.6%, pace 58.9%, loudness 58.4%
+  every night, right/cases: 2023-11-25 385/461 283/461 260/461, 2023-11-26 10/11 5/11 5/11, 2023-11-27 19/20 14/20 11/20, 2023-11-28 3/3 3/3 1/3, 2023-11-29 10/11 8/11 6/11, 2023-11-30 6/9 4/9 6/9, 2023-12-01 2/3 2/3 2/3, 2023-12-02 17/20 14/20 9/20, 2023-12-06 1191/1410 849/1410 817/1410, 2023-12-07 8/15 10/15 9/15, 2023-12-08 269/322 173/322 190/322, 2023-12-10 26/29 15/29 21/29, 2023-12-13 10/12 7/12 8/12, 2023-12-15 96/115 61/115 68/115, 2024-01-05 17/22 14/22 10/22, 2024-01-07 2/3 0/3 2/3, 2024-01-10 7/7 4/7 4/7
+  without the fullest night 2023-12-06: 1063 cases on 16 nights
+    voice                 887 right   83.4%   95% interval 81.2 to 85.4
+    pace                  617 right   58.0%   95% interval 54.0 to 61.9
+    loudness              612 right   57.6%   95% interval 55.4 to 60.1
+    voice minus pace                  25.4%   95% interval 20.9 to 29.9
+    voice minus loudness              25.9%   95% interval 22.5 to 28.5
+  voices closer than .1 ms: 706 cases on 13 nights
+    voice                 440 right   62.3%   95% interval 56.5 to 65.5
+    pace                  382 right   54.1%   95% interval 49.0 to 58.5
+    loudness              373 right   52.8%   95% interval 50.0 to 54.9
+    voice minus pace                   8.2%   95% interval -1.1 to 15.5
+    voice minus loudness               9.5%   95% interval 3.5 to 14.0
+
+3. Not an echo (rule 18): voice at the deeper over voice at the shallower hydrophone
+  A1-A2    718 trains on 24 nights, median 1.0001, within .15 ms 93%
+  A3-A2    633 trains on 26 nights, median 1.0000, within .15 ms 92%
+  A1-C     388 trains on 19 nights, median 1.0005, within .15 ms 87%
+  A3-C     372 trains on 16 nights, median 1.0000, within .15 ms 84%
+  A2-C     441 trains on 17 nights, median 0.9996, within .15 ms 86%
+  B2-C     515 trains on  8 nights, median 0.9999, within .15 ms 89%
+  B1-C     551 trains on  8 nights, median 0.9986, within .15 ms 88%
+  B3-C     522 trains on  7 nights, median 0.9994, within .15 ms 87%
+
+4. The same males stay (rules 19 and 20): 223 visits on 29 nights
+  visits every night: 2023-11-24 3, 2023-11-25 28, 2023-11-26 4, 2023-11-27 9, 2023-11-28 7, 2023-11-29 10, 2023-11-30 6, 2023-12-01 6, 2023-12-02 14, 2023-12-03 1, 2023-12-05 3, 2023-12-06 40, 2023-12-07 5, 2023-12-08 13, 2023-12-09 3, 2023-12-10 8, 2023-12-13 11, 2023-12-14 4, 2023-12-15 16, 2023-12-29 5, 2023-12-30 2, 2023-12-31 2, 2024-01-01 1, 2024-01-03 1, 2024-01-04 2, 2024-01-05 7, 2024-01-07 5, 2024-01-08 3, 2024-01-10 4
+   1 to  1 nights apart: 62 pairs alike, 240 unlike, agreement 1.29
+   2 to  3 nights apart: 131 pairs alike, 498 unlike, agreement 1.32
+   4 to  7 nights apart: 209 pairs alike, 940 unlike, agreement 1.11
+   8 to 13 nights apart: 262 pairs alike, 1046 unlike, agreement 1.25
+  14 to 20 nights apart: 126 pairs alike, 582 unlike, agreement 1.08
+  21 to 99 nights apart: 298 pairs alike, 1405 unlike, agreement 1.06
+   1 to  7 nights apart: 402 pairs alike, 1678 unlike, agreement 1.20
+  14 to 99 nights apart: 424 pairs alike, 1987 unlike, agreement 1.07
+  score +0.13, one-sided p = 0.1102
+  without the fullest night 2023-12-06: score +0.15, p = 0.1011
+
+5. They fall silent together (rule 21)
+  ends, one group:
+    one night: 14 of 84 pairs (16.7%). Different nights: 116 of 912. Mean of the draws 11.3%. p = 0.1250
+  every night, together/pairs: 2023-11-25 1/11, 2023-11-27 0/1, 2023-11-29 0/3, 2023-11-30 2/2, 2023-12-02 1/5, 2023-12-06 3/23, 2023-12-07 4/5, 2023-12-08 0/21, 2023-12-10 1/3, 2023-12-13 1/3, 2023-12-15 1/6, 2024-01-05 0/1
+  without the night that adds most, 2023-12-07:
+    one night: 10 of 79 pairs (12.7%). Different nights: 106 of 844. Mean of the draws 10.9%. p = 0.6403
+  without the night with most pairs, 2023-12-06:
+    one night: 11 of 61 pairs (18.0%). Different nights: 93 of 672. Mean of the draws 12.7%. p = 0.2486
+  beginnings, one group:
+    one night: 16 of 128 pairs (12.5%). Different nights: 120 of 1018. Mean of the draws 9.7%. p = 0.3487
+  ends, across the groups:
+    one night: 3 of 72 pairs (4.2%). Different nights: 85 of 664. Mean of the draws 12.0%. p = 0.0668
+  beginnings, across the groups:
+    one night: 8 of 119 pairs (6.7%). Different nights: 83 of 796. Mean of the draws 10.0%. p = 0.3448
+
+Passes: 1: True, 2: True, 3: True, 4: undecided, 5: undecided

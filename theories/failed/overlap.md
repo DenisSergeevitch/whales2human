@@ -107,6 +107,11 @@ Omitting rows 898, 3123 and 3546 with internal zero gaps did not change
 the totals. This single event cannot supply independent dates or rescue
 the underpowered tagged comparison.
 
+[The shared-click audit](overlap-audit.md) found 312 birth rows that
+share a click time with another row. None entered a complete pair.
+Rebuilding matches without them gave 121 breaks vs 126 in 183 pairs.
+The track numbers cannot independently establish two callers.
+
 **Next test.** Obtain independent overlapping calls from localized sources
 and blind the person marking continuations to the entering voice. Score
 whether the call ends separately from the next gap if it continues.

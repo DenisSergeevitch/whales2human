@@ -1,0 +1,112 @@
+rank,work,checked,statement_or_reason
+1,10.1080/09524622.2026.2684665,no,"credit, licence or data location only"
+2,10.1038/s41467-024-47221-8,yes,"A coda ""alphabet"" (rhythm, tempo, rubato, ornamentation). Defines a turn as a coda by another whale within 2 s after the previous one ends"
+3,10.3389/fevo.2018.00200,no,"credit, licence or data location only"
+4,arxiv:1303.6175,yes,Compression is also argued to shape animal signals generally
+5,10.1121/1.381678,yes,Codas are stereotyped click patterns that fall into types.
+6,10.1111/2041-210x.13644,no,"credit, licence or data location only"
+7,10.1126/science.ady9280,yes,describe four behavioral phases.
+8,10.17605/osf.io/a32ke,no,"dataset, credit only"
+9,10.1098/rspb.2025.2994,no,"credit, licence or data location only"
+10,10.17605/osf.io/buh2x,no,"dataset, not a paper"
+11,10.1073/pnas.2201692119,yes,"23,429 codas from 23 Pacific locations, seven clans. Use of identity codas grows *more different* between clans that overlap more in space (Mantel r = −0.490, P = 0.043)."
+12,10.1016/j.apor.2026.105075,no,"credit, licence or data location only"
+13,10.1038/s41467-024-47221-8,no,"credit, licence or data location only"
+14,10.1121/1.5047657,yes,"T-59 adapts the envelope and signal-to-noise calculations in [Methods, section II.C]"
+15,10.1038/s41598-025-97009-z,yes,describe detector-assisted annotation.
+16,10.1121/1.4776177,no,"credit, licence or data location only"
+17,10.1101/2020.11.29.402719,yes,"Pair a series with one from a *different* session that has the same slow structure | Slow drift (dive cycle) produces ""nonsense correlations"""
+18,10.1121/1.1586258,yes,"report that the older picture of a weak, non-directional click came from off-axis recordings."
+19,10.1121/1.4949478,yes,Codas carry cues to the unit and to the individual.
+20,10.1242/jeb.246442,no,"credit, licence or data location only"
+21,10.1002/rse2.278,yes,describes analysts viewing a day's interval distributions and selecting stretches of bins.
+22,arxiv:1809.03064,yes,In pulsar timing the size of a glitch in PSR J0537−6910 predicts the wait until the next glitch and says almost nothing about the wait since the last one
+23,10.1098/rspb.2004.2863,yes,"23 tagged whales, 99.8% of creaks in the deepest half of dives, 32% of bottom-phase creaks within 10 s of a depth inflection, 13 times chance, with larger changes in body orientation during creaks."
+24,10.1038/srep01579,yes,"Shorter and shallower dives and less time clicking than baseline (P = 0.043, n = 5). The control playback had n = 2, too few to test. Three of the five showed a social response. Two were joined by other whales at the next surfacing."
+25,10.1016/j.ecoinf.2026.103881,yes,uses audio before and after the coda to detect vessel noise.
+26,10.1101/2024.10.31.621071,yes,The abstract reports that coda sequences predict current context and future actions.
+27,10.1098/rspb.2010.2604,yes,Paired tags on other deep divers | Tag caller assignment (own versus other) is fragile; synchrony can arise from shared schedules
+28,10.1098/rsos.150372,yes,"studied three Dominica units recorded from 2005 to 2010. Young whales used more coda types than adults, a mean of 8.6 against 4.9. They described this as a kind of ""babbling""."
+29,10.1038/s41598-025-27438-3,yes,"31,364 marks, the count in the [paper]"
+30,10.1162/opmi.a.252,yes,"The longer Pinchy dialogue in [Beguš et al., Table 3]… The partner in the published example is untagged."
+31,10.1098/rsbl.2020.0134,yes,established the prey-echo context and published the underlying Azores measurements.
+32,arxiv:1907.09887,yes,In pulsar timing the size of a glitch in PSR J0537−6910 predicts the wait until the next glitch and says almost nothing about the wait since the last one
+33,10.1016/j.anbehav.2008.07.032,yes,"Overlap and type matching above chance under timing-preserving randomisation | Origin of ""matching as bonding""; the outcome is acoustic, not behavioural"
+34,arxiv:2609.12593,yes,Three hydrophones plus video assign click trains to individuals. Errors reach 26 % when trains overlap
+35,10.1126/science.ady9280,yes,"the long 8 July 2023 encounter, has [visual tracking]"
+36,10.48465/fa.2020.1088,no,"credit, licence or data location only"
+37,10.1126/sciadv.ads6014,yes,It reports an average over sperm whale tables.
+38,10.1162/opmi.a.252,no,"credit, licence or data location only"
+39,10.1242/jeb.247784,yes,"Codas are thought to carry about 4 km (median; the model's 5% to 95% range is 0.1 to 21 km), so talk between social groups seems unlikely… [Rendell and Whitehead](https://doi.org/10.1242/jeb.247784) disagree."
+40,10.1038/s41598-025-97009-z,no,"credit, licence or data location only"
+41,10.1121/1.3523431,no,"credit, licence or data location only"
+42,10.64898/2026.07.29.741536,yes,describes windows around onset.
+43,10.1073/pnas.2201692119,yes,compared clan repertoires and geographic distance.
+44,10.1098/rsos.150372,yes,described the complete coda's Caribbean social distribution
+45,10.1038/s41598-026-84413-2,no,"credit, licence or data location only"
+46,10.1038/s41598-024-51194-5,yes,describe the relevant attribution methods.
+47,10.1242/jeb.246442,yes,"Codas are thought to carry about 4 km (median; the model's 5% to 95% range is 0.1 to 21 km), so talk between social groups seems unlikely… Jacobs et al. ask for recordings of two units ""known to be in acoustic contact""."
+48,10.3389/fevo.2018.00200,yes,"describe 5 Hz movement data, spectrogram and listening audits, filtering and automatic click detection."
+49,10.1016/j.anbehav.2008.07.032,no,"credit, licence or data location only"
+50,10.3389/fmars.2022.914397,yes,"18.2 min, a [published limit](https://doi.org/10.3389/fmars.2022.914397) for a rest between hunts"
+51,10.1080/09524622.2026.2684665,no,"credit, licence or data location only"
+52,10.64898/2026.07.29.741536,no,repeats rank 42
+53,10.1121/1.4776177,yes,DTAG-2 used 2.5 cm
+54,10.1016/j.marpolbul.2025.117742,no,"credit, licence or data location only"
+55,10.3389/fmars.2022.873888,yes,reported good absolute agreement between acoustic estimates and a depth recorder attached to a pinger on 27 August 2021.
+56,10.17605/osf.io/a32ke,no,"dataset, credit only"
+57,10.1101/2024.10.31.621071,yes,anticipated data and code release upon publication.
+58,10.1111/mms.70153,no,"credit, licence or data location only"
+59,10.1111/2041-210x.13644,no,"credit, licence or data location only"
+60,10.1016/j.dsr.2023.104200,yes,supplies data by request
+61,10.1038/s41598-026-84413-2,yes,segments inferred-source click streams with a gap greater than 2 s and retains bursts of at least three clicks. Its burst-response pair rule selects the earliest different-track burst onset in the 3 s after the annotated last click.
+62,10.1121/1.3523431,yes,the fastest of three trained dolphins needed 175 to 213 ms on average to answer a tone with a sound.
+63,10.1016/j.marpolbul.2025.117742,no,"credit, licence or data location only"
+64,10.1038/s41598-025-27438-3,yes,"finer time windows from [Aluma et al. (2026), Fig. 6 and Table S1]"
+65,10.1111/mms.70153,yes,describe three opportunistically filmed encounters on three dates and five selected impacts in [manuscript Table 2]
+66,10.1002/qj.3803,no,"credit, licence or data location only"
+67,arxiv:2512.02206,no,"credit, licence or data location only"
+68,10.1121/1.4802645,no,"uses Table I, does not say what it holds"
+69,10.1139/z89-124,yes,compared single stays with company… counted only whales alongside and saw no significant change.
+70,10.1111/mms.12890,no,"credit, licence or data location only"
+71,10.1111/mms.12890,no,"credit, licence or data location only"
+72,10.3389/fmars.2022.914397,yes,lists one deployment on each of these dates within its sample.
+73,10.1016/j.dsr.2017.08.012,yes,"document six different mature males, with photo identification. The instruments recorded 96 kHz audio and 50 Hz depth and orientation, the latter two reduced to 5 Hz for analysis. The 061a and 061b attachments began at 16:24 and 17:09 and lasted 6.8 and 6.4 hours."
+74,10.1121/1.4949478,yes,The published sperm-whale procedure… anchors the wearer on its own echolocation clicks near the coda.
+75,10.1175/jcli-d-16-0836.1,no,"credit, licence or data location only"
+76,10.1371/journal.pone.0353342,no,"credit, licence or data location only"
+77,10.1101/2025.06.09.658556,yes,published 3.5 ms window
+78,10.1111/j.1365-2656.2004.00798.x,yes,examined clan differences in habitat use and feeding under contrasting ocean conditions.
+79,10.1371/journal.pone.0348681,no,"credit, licence or data location only"
+80,10.1175/jcli-d-20-0166.1,no,"credit, licence or data location only"
+81,arxiv:2609.12593,no,"credit, licence or data location only"
+82,10.17605/osf.io/gudbk,no,"dataset, not a paper"
+83,arxiv:1912.07199,yes,"When two people keep referring to the same thing, the description shortens, and pieces drop out right after the listener confirms"
+84,10.1073/pnas.73.1.11,yes,derived bounds for latent event times given competing first events.
+85,10.1007/s002650050238,yes,suggested that an adult puts off its dive while a calf is near and no other adult is up.
+86,arxiv:2512.02206,no,"credit, licence or data location only"
+87,10.1038/s41598-025-23733-1,yes,"describe a first-click sample targeting a diving animal, including amplitude and multipath filtering."
+88,10.1242/jeb.219741,yes,"studied behavioural states, buzzing and fluking."
+89,10.26451/abc.10.02.02.2023,yes,"independently documents nursing behavior by this pair that morning: a 09:58 record with the caregiver vertical, 427 seconds of nursing including 75 seconds of active sucking, and a 10:10 stationary record with three seconds of sucking."
+90,10.3390/s19194285,no,"credit, licence or data location only"
+91,10.1002/ece3.72472,no,"credit, licence or data location only"
+92,10.1016/j.ecoinf.2026.103881,no,"credit, licence or data location only"
+93,10.1121/2.0000358,no,"credit, licence or data location only"
+94,10.1098/rstb.2023.0188,yes,"bin reply pairs by caller–listener distance (under 100 m, 100–500 m, over 500 m) from the arrival-time offset of shared codas, as in meerkat studies"
+95,10.1371/journal.pone.0337093,yes,[CETI's multi-hydrophone tag]
+96,10.1017/s0025315407054549,yes,"even a tonal-looking sound can be a rapid pulse train, as [Weir et al. showed for Mediterranean squeals]"
+97,10.1038/s41598-019-48909-4,no,"credit, licence or data location only"
+98,10.1175/jcli-d-20-0166.1,no,"credit, licence or data location only"
+99,10.1111/j.1439-0310.2007.01349.x,yes,"If they work like contact calls, it should call again, as Japanese macaques do after an unanswered coo"
+100,10.1371/journal.pone.0353342,yes,The original supplement was uploaded incorrectly.
+101,10.1073/pnas.1304459110,no,"names the experiment, does not say what it found"
+102,10.1242/jeb.219741,no,"credit, licence or data location only"
+103,10.1098/rsbl.2020.0134,yes,identified tracks from multiple clicks.
+104,10.1121/2.0000358,no,"credit, licence or data location only"
+105,10.1371/journal.pone.0348681,no,"credit, licence or data location only"
+106,10.1098/rspb.2026.0165,no,"credit, licence or data location only"
+107,10.1121/1.4824162,yes,synchronized R/P FLIP ADCs via IRIG-B alongside separately synchronized HARPs and CTD casts
+108,10.1186/s40462-023-00393-2,yes,"assign clicks to the tag wearer by received level, arrival angle and timing."
+109,10.1163/1568539042729685,yes,"If they work like contact calls, it should call again, as Japanese macaques do after an unanswered coo"
+110,10.64898/2026.03.11.711226,yes,The preprint itself warns that these gaps are not independent and asks for a stricter test.
+111,10.17605/osf.io/gudbk,no,"dataset, not a paper"

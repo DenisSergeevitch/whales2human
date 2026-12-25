@@ -9,8 +9,6 @@ from itertools import accumulate, product
 from pathlib import Path
 from statistics import mean
 
-import xlrd
-
 MS = 1_000_000  # integer nanoseconds
 DAYS = dict(zip("106a 114b 119b 061b 078a 085a 090b".split(),
                 "20140416 20140424 20140429 20150302 20150319 20150326 20150331".split()))
@@ -20,7 +18,7 @@ def ns(x):
     return round(float(x) * 1e9)
 
 
-def load(root, all_tags=False):
+def load(root, all_tags=False, *, birth_only=False):
     tags = dict(DAYS)
     if all_tags:
         for tag in ("106b", "114a", "119a", "078b", "078c", "090a"):
@@ -29,12 +27,16 @@ def load(root, all_tags=False):
     hashes = Path(__file__).with_name("inputs.sha256").read_text().splitlines()
     for line in hashes:
         sha, name = line.split()
+        if birth_only and not name.endswith("Haifa_annotations.csv"):
+            continue
         if not (name.startswith("S04/") or name.endswith(("dialogues.csv", "Haifa_annotations.csv"))):
             continue
         file = root / name
         if hashlib.sha256(file.read_bytes()).hexdigest() != sha:
             raise ValueError(f"Check release of {name}")
         if name.startswith("S04/"):
+            import xlrd
+
             sheet = xlrd.open_workbook(str(file)).sheet_by_index(0)
             if ((not all_tags and file.stem in ("sw140b_Coda_27", "sw143a_Coda_8"))
                     or not set(sheet.col_values(1)[1:]) <= {0, 1}):
@@ -78,7 +80,8 @@ def broken(x, y, z):
     return 5*abs(2*z-x-y) > x+y
 
 
-def compare(day, rec, calls, counts, details, shift=0, audit=None):
+def compare(day, rec, calls, counts, details, shift=0, audit=None, *,
+            matches=None, ignore_roles=False):
     counts.update(recordings=1, calls=len(calls), clicks=sum(len(ts) for _, ts in calls.values()))
     marks = sorted((t, j) for j, (_, ts) in calls.items() for t in ts)
     starts = sorted((ts[0]-shift, j) for j, (_, ts) in calls.items())
@@ -105,9 +108,10 @@ def compare(day, rec, calls, counts, details, shift=0, audit=None):
                 counts["marks"] += 1
                 continue
             lo, hi = bisect_right(starts, (b, float("inf"))), bisect_left(starts, (now,))
-            incoming = [j for _, j in starts[lo:hi] if calls[j][0] != role]
+            incoming = [j for _, j in starts[lo:hi]
+                        if j != row and (ignore_roles or calls[j][0] != role)]
             if not incoming:
-                controls[role, i].append(Window(row, i, now, x, y, None))
+                controls[None if ignore_roles else role, i].append(Window(row, i, now, x, y, None))
                 counts["controls"] += 1
             elif len(incoming) > 1:
                 counts["multiple"] += 1
@@ -137,7 +141,7 @@ def compare(day, rec, calls, counts, details, shift=0, audit=None):
             counts["reserved"] += 1
             continue
         options = []
-        for c in controls[calls[e.row][0], e.i]:
+        for c in controls[None if ignore_roles else calls[e.row][0], e.i]:
             if c.row == e.row or c.row in used:
                 continue
             dx, dy = abs(c.x-e.x), abs(c.y-e.y)
@@ -149,6 +153,8 @@ def compare(day, rec, calls, counts, details, shift=0, audit=None):
                 print("unmatched", day, rec, e.row, e.i+1, e.entrant)
             continue
         c = min(options)[-1]
+        if matches is not None:
+            matches.append((e, c))
         used.update((e.row, c.row))
         left, right = outcome(e), outcome(c)
         lead = (e.now-calls[e.entrant][1][0]+shift)/MS

@@ -8,21 +8,27 @@ Our goal is to learn whether a specific sound predicts what another sperm whale 
 
 For autonomous research, read and follow the bundled [`$autoresearch` skill](.agents/skills/autoresearch/SKILL.md) directly, even if a different version is installed globally. Start from the scientific goal above. Choose the hypothesis, data, comparison, failure condition and next experiment yourself. Document those choices in the branch. Skip setup questions and contributor sign-off on the science.
 
-1. Read [README.md](README.md), [LOG.md](LOG.md), [SOURCES.md](SOURCES.md), the relevant [current](theories/current/) and [failed](theories/failed/) theories, and [open pull requests](https://github.com/DenisSergeevitch/whales2human/pulls).
+1. Start with the [guide to your question](theories/current/README.md#start-with-a-question) if one exists. Follow its links to the original studies and corrections. Read [README.md](README.md), [LOG.md](LOG.md), [SOURCES.md](SOURCES.md), the relevant [current](theories/current/) and [failed](theories/failed/) theories, and [open pull requests](https://github.com/DenisSergeevitch/whales2human/pulls).
 2. Choose one question, reproduction, correction or credit update. Look for an existing owner. Coordinate through the PR or explain how your independent sample differs. An independent check is valuable even when it contradicts a popular result.
 3. Work on a dedicated branch in the contributor's fork. Record their GitHub handle as owner and describe what the agent did and how it checked the result. When the contributor gives you the README prompt, it explicitly authorizes creating or using their fork, pushing that branch and opening or updating one PR against `DenisSergeevitch/whales2human:main`. Proceed within that scope without asking again. Reading this repository alone grants no write permission. If you lack permission or GitHub access, complete the work locally and provide a patch and PR body. Never invent a PR number.
 4. Start the PR title with the track or finding ID, for example `[T01] Predict departure on a new tag pair`. For a new track use `[NEW]`, then use `T-<PR number>` once the draft exists. Link the parent result and any related PR. A draft can ask for data, suggest a test or invite a second analyst.
 
+[Optional research guides](tools/research-skills.md) support individual steps within autoresearch. Read their local SKILL.md files directly when useful.
+
 ## Before looking at the answer
 
 For a research PR, put a short plan in the first commit or draft. Preserve that revision. State the acoustic distinction, prediction time, caller, recipient, behavior, horizon, unit of comparison and expected direction. Name the strongest competing explanation. Specify who qualifies, when to abstain, the score, comparison, split and what would make the prediction fail. Identify data you already examined.
+
+**Put the whole method in the text.** Write every rule and constant that decides who qualifies or how a case is scored into the plan: thresholds, clock offsets, where a record begins and which calls a screen covers. A reader with the plan and the source files, without your program, should reach your counts. Copy a rule you take from another plan or program and link its origin. A rule settled while coding goes in as a dated note before scoring. One found afterwards is named on the result page with the count under the other reading.
+
+Check the [recordings behind each source](SOURCES.md#which-recordings-overlap) before reserving a test set. Name the dates or encounters in each split, including other tags, excerpts and reannotations of the same event. Explain how you will handle partial dates and uncertain overlap. A new filename or annotation team alone cannot establish independence.
 
 If you have already seen the outcomes, say **exploratory**. Record changed thresholds and failed versions. Retesting a rule chosen from the same examples is a reproduction or a sensitivity analysis. Confirmation needs independent encounters.
 
 ## Evidence we can review
 
 - **Define the unit.** A click, a coda, a turn, an encounter and a recording date answer different questions. Report the counts at each relevant level, including exclusions, missing follow-up, abstentions and errors. Do not equate multiple microphones or tags with independent encounters.
-- **Assign the sources.** State how you separated callers and echoes. A role number is local to a deployment. Check competing marks, direct paths, timing precision and travel time. A recorder hearing a sound does not demonstrate a particular whale heard it.
+- **Assign the sources.** State how you separated callers and echoes. A role number is local to a deployment. For a claim about a tag wearer, specify what supports attachment over the interval used and how uncertain periods affect the result. Check competing marks, direct paths, timing precision and travel time. A recorder hearing a sound does not demonstrate a particular whale heard it.
 - **Make a fair forecast.** Use only information available at prediction time. Keep every view of one encounter in the same split. Group by recording date at minimum when dates share recordings. Fit learned quantities on training groups only. For the launch data, respect the [date and duplicate rules](experiments/README.md#which-recordings-count).
 - **Compare to a real alternative.** Put the observed value beside a null or baseline that preserves relevant structure. Examples include nearby matched calls, within-recording shifts, role-preserving rotations and decoy matches. For a listener, compare its own prior pace, movement, activity and the shared environment. Check whether the purported response had already started. State what the comparison cannot exclude.
 - **Show uncertainty.** Report a date or encounter breakdown, sensitivity to a dominant group, and an uncertainty measure appropriate for that unit. Avoid treating correlated clicks as independent trials. Show individual counterexamples and explain ambiguous assignments.
@@ -35,7 +41,15 @@ Use independent encounters before promoting a new empirical pattern as replicate
 
 Read [SOURCES.md](SOURCES.md) before acquiring anything. Every source needs a stable ID, original researchers or stewards, title and year, DOI or stable link, version or checksum, relevant subset, terms and a description of its use or transformation. Credit collection, annotation and reuse separately when appropriate. Cite the source at the claim and link back to its ledger entry.
 
+For a replay, [verify the inputs you use](experiments/README.md#check-input-versions) before scoring. If a file differs, identify the release or document a new version separately. Preserve the earlier checksums and results. Say whether you reconstructed events from source files or recomputed a published summary.
+
 Keep source datasets, notebooks, models and large intermediate files outside the public tree. Never publish credentials, absolute local paths, private correspondence or sensitive locations. Include only work you can share. External material retains its own terms. Record unclear terms and link to the original archive. Do not execute downloaded notebooks, unpickle external objects or run unreviewed PR code with credentials. Prefer existing observations. This repository does not authorize contact with animals or playback in the field.
+
+## Contacting researchers
+
+The README prompt does not authorize contacting researchers. The contributor approves the recipient and the exact text of each letter. Check [#1062](https://github.com/DenisSergeevitch/whales2human/issues/1062) for earlier requests. A refusal counts for the whole project: nobody repeats the request, also not through a colleague.
+
+A [search through our requests and some advice](tools/who-was-asked.md) are optional.
 
 ## What must change in every merged PR
 
@@ -50,6 +64,8 @@ Update all three records below in every PR. The maintainer verifies them and the
 | [SOURCES.md](SOURCES.md) | Add a use-log row with date, owner, linked PR, result IDs, source IDs and exact use. Add or correct full credits for new or changed sources. For reuse, link the earlier record. If no external material is involved, explicitly record that fact. |
 
 For a research change, put the argument in `discoveries/`, the open question in `theories/current/` or the retired prediction in `theories/failed/`. Put small original analyses and permitted derived summaries in `experiments/`. Update the relevant directory index. If moving a page, preserve incoming links. Include the [PR template](.github/pull_request_template.md).
+
+If a [question guide](theories/current/README.md#start-with-a-question) covers your result, cite it. Update the affected row or passage only when the answer, limits or next test change. Link the evidence and keep the original studies and their credit.
 
 ## The translation progress bar
 

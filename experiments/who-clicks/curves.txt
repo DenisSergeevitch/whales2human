@@ -1,0 +1,2 @@
+voices .1 ms apart or more: 860 of 922 right (93.3%), 12 nights, 91.6% to 97.1%
+closer voices: 157 of 261 right (60.2%), 9 nights, 58.1% to 62.3%

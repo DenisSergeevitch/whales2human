@@ -1,0 +1,42 @@
+# Does a whale borrow the rhythm of the whale it calls?
+
+**Open question · exploratory analysis by @yes-i-like-pina-coladas with Codex.** A five-click pattern called 5R1 carries a useful clue to who produced it. Whether a whale deliberately copies someone else's pattern to get their attention is still open.
+
+[Gero, Whitehead & Rendell (2016)](https://doi.org/10.1098/rsos.150372) already found individual variation in 5R1. Our contribution is a specific contrast you can check on two tags, comparisons across dates and an attempt to catch it changing hands. [King & Janik's dolphin experiment](https://doi.org/10.1073/pnas.1304459110) motivates the last question. The species and evidence differ. See also [#182](https://github.com/DenisSergeevitch/whales2human/pull/182) on speaker identification and [#189](https://github.com/DenisSergeevitch/whales2human/pull/189) on timing of the next voice.
+
+## Two callers, almost identical durations
+
+On **1 April 2015**, the Dominica Sperm Whale Project recorded TBB and Sam on two tags. In [Assayag et al.'s annotations (S19A)](../../SOURCES.md#s19a-retagged-deployment), 41 distinct 5R1s matched both tags with exactly one wearer credited. Measure the gaps on **the other whale's tag**. Each percentage is the mean fraction of the call taken up by one gap.
+
+| Credited caller | Median duration | Gap 1 | Gap 2 | Gap 3 | Gap 4 | Most frequent longest gap |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| TBB | 324.3 ms | 30.2% | 26.5% | 22.6% | 20.7% | First in 20/21 |
+| Sam | 322.4 ms | 25.8% | 28.0% | 23.6% | 22.6% | Second in 17/20 |
+
+We spotted that contrast **after** examining the 41 calls. We then [fixed a prediction](../../experiments/contact-longest.md) for TBB elsewhere. On **7 April**, the first gap was longest in 7/8 eligible TBB calls and 1/20 eligible nonwearer calls on sw097a. The nonwearer's identity is unknown. The 28 calls cluster in less than four minutes. Two other TBB marks and three nonwearer marks failed eligibility. On sw119b in 2014 none of 14 wearer marks qualified. On 1 April unmatched eligible wearer calls also favored gap one for TBB (2/2) and gap two for Sam (10/12).
+
+The first gap was also longest for Fruit in 7/7 eligible 5R1s. Several animals share the same preference. It could reflect vocal production or context without a deliberate signal.
+
+## How well does the timing travel?
+
+- **Between tags.** We aligned sw091b minus sw091a at −2000.202 s from 60 timing matches. We required unique reciprocal matches within half a second and each gap within 2 ms. This selects calls with good timing agreement. We had neither the original waveforms nor an independent measure of what either animal perceived. Credits and repeated annotation could affect these results.
+- **Between calling periods.** The two April 1 periods are about two hours apart. Train on the first 13 matched wearer calls, then classify the next 28 using intervals on the companion tag. The four relative gaps gave **22/28**, versus 12/28 with duration alone and 17/28 for always guessing Sam. All 17 Sam calls were correct, just 5/11 TBB calls were. Both members were correct in 5/11 opposite-caller pairs within ten seconds. Reversing the periods gave 12/13. These are checks on one day.
+- **Reference choice matters.** Allowing references at least 30 s away on either side gave 36/41 with all four relative gaps, 32/41 with the second gap alone and 16/41 with duration. Using just earlier references gave 23/28, 21/28 and 15/28 respectively. The former uses future information. The two-period test above is stricter.
+- **Between dates.** In [Sharma et al.'s historical archive (S01)](../../SOURCES.md#s01-dominica-dialogues), compare two known callers from the same social unit both recorded that day. Train only on other dates, requiring three examples per caller. Choose the closer mean of four log gap fractions. Balance callers within pairs, pairs within dates and then dates equally. For 136 distinct 5R1s from five animals, nine pair-date comparisons on five dates, the score was **80.4%**. The most frequent longest-gap position alone scored 70.6% including half credit for ties, whole duration 51.4%, and chance 50%. Four dates involve unit U. Dropping pair 5562/6058 leaves 69.6% on three dates. Excluding the entire test year gives 77.1%. With three candidates the balanced scores were 66.7% and 64.6% on two dates.
+- **Limits.** Historical labels can themselves depend on acoustic attribution. The dates share animals and training examples. The 1+1+3 comparison gave 54.0% on 497 calls across 14 dates, but only one pair-date supports a direct comparison of types. A second-gap rule selected after looking at all four gaps scored 87.0% historically. Across years it worked on 7/8 Soph and 6/7 Jocasta calls in 2015 and 2014, then just 7/16 Jocasta calls in 2016. [Beguš et al. (S58B)](../../SOURCES.md#s58b-spectral-labels) supplied a catalog cross-check. Shared labels do not independently establish identity.
+
+## Greeting and address checks
+
+**Greeting.** Within a recording we found 28 returns on eight dates after 10–60 seconds without a marked wearer call, at least two other starts, and another wearer call within ten seconds of the return's end. 5R1 occurred on **4/28 returns and 5/28 following calls**. The 1+1+3 count was **14/28 in both positions**. Only one and two pairs respectively differed in whether that type occurred. Neither passed the planned minimum of ten informative pairs. These are pauses in the annotations. A reunion requires independent evidence of separation and approach. In [Jacobs et al.'s depth series (S06)](../../SOURCES.md#s06-depth-and-posture), only six of 121 returns to 10 m after at least twenty minutes deeper had eligible wearer marks in the next minute. Unmarked time cannot establish silence.
+
+**Address by copying.** Does a call by another animal resemble the wearer's usual rhythm more when the wearer starts next? Compare immediate annotated starts more than 0.4 and at most 6.4 seconds after the call ends. Of 112 eligible 5R1 transitions, 63 had three earlier wearer examples ending at least 30 seconds before the cue. Just 40 from two dates allowed both outcomes within deployment. In wearer-next versus other-next comparisons, greater resemblance ranked the wearer-next case higher 28% of the time (30% for relative gaps). Recent wearer activity scored 97%. These are rankings averaged across tags then dates. They cannot estimate response probabilities. For 1+1+3, resemblance scored 64% versus 72% for recency across 360 cases and seven dates. Neither met the [plan](../../experiments/contact-plan.md).
+
+In the narrower paired example, all six calls closer to the partner's second-gap profile using earlier references preceded a switch. So did six of eight closer to the caller. Repeated alternation in two runs on one day could produce that result. With references from either side the counts were 4/5 and 10/14. A switch may already have been in progress.
+
+## The next test
+
+Look for the same independently identified caller A with B and C both nearby, across multiple dates and at least two different callers for each candidate listener. Learn B's and C's usual 5R1 profiles on separate earlier dates. Before scoring responses, select calls where A shifts toward one and away from the other compared with A's own profile. Test calls where this prediction disagrees with which whale called most recently.
+
+At 0.4 s after the last click, predict which candidate starts next within six seconds. Record both, neither, ongoing calls, missing coverage and ambiguous locations separately. Match on prior calling, range, heading, movement and shared activity. Compare with recency and with candidate profiles swapped within the same encounter. Hold out entire encounters. A useful lead must beat recency in new encounters and follow the same recipient across different callers. A cue that stays with the producer alone fails that test. Even a positive association would need checks against imitation and turn-taking. Separately test greetings only at independently observed reunions against matched ongoing contact.
+
+[Replay and inputs](../../experiments/README.md#contact-calls) · [Initial plan](../../experiments/contact-plan.md) · [Robustness checks](../../experiments/contact-guards.md) · [Transfer](../../experiments/contact-transfer.md) · [Tag matching](../../experiments/contact-duet.md) · [Period split](../../experiments/contact-bout.md) · [Longest gap](../../experiments/contact-longest.md)

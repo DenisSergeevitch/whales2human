@@ -186,7 +186,7 @@ def predict(day, rec, calls, counts, details, flagged):
                 print("unscored", day, rec, a.row, reason)
 
 
-def report(rows, details=False, rotations=True):
+def report(rows, details=False, rotations=True, *, checks=True):
     if not rows:
         print("No outcomes")
         return
@@ -228,6 +228,8 @@ def report(rows, details=False, rotations=True):
           "tail", (1+sum(v >= gain-1e-8 for v in null))/1000)
     print("updated beats last / context (ties excluded from wins)",
           *(sum(r.errors()[3] < r.errors()[i]-1e-8 for r in rows) for i in (0, 2)))
+    if not checks:
+        return
     print("post hoc: five gaps 15 to 500 ms")
     report([r for r in rows if r.bounded], rotations=False)
     print("post hoc: isolated, omit 143a_8")

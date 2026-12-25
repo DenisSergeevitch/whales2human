@@ -17,6 +17,12 @@ original 215 development windows have conflicting wearer assignments.
 The conclusion survives their exclusion. B means the annotated role
 throughout. Its identity remains uncertain.
 
+The [May audio audit](may-opening.md) in
+[#198](https://github.com/DenisSergeevitch/whales2human/pull/198) found
+two overlapping B histories in one forecast. Removing two windows
+with weak marks, including that one, still left Update behind Context
+by 7.95 ms on 59 returns. The original 61 remain below.
+
 ## What to compare
 
 1. **Last** repeats B's most recent first gap.

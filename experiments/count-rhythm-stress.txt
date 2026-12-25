@@ -1,0 +1,9 @@
+as scored: 62 encounters, link +0.616, p 0.0001
+without the 3 encounters farthest from their clan: 59 encounters, link +0.517, p 0.0022
+without the 6 encounters farthest from their clan: 56 encounters, link +0.389, p 0.0214
+without the 10 encounters farthest from their clan: 52 encounters, link +0.340, p 0.0912
+every clan scaled to the same spread: 62 encounters, link +0.537, p 0.0001
+only codas with a last gap over 1.25 times the others: 32 encounters, link +0.755, p 0.0001
+  same: without one encounter the link is at least +0.722, p at most 0.0006, above .05 in 0 of 32
+inside clan and place: 41 encounters, link +0.656, p 0.0427
+  same: without one encounter the link is at least +0.555, p at most 0.1306, above .05 in 7 of 41

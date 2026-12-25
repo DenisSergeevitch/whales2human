@@ -153,7 +153,7 @@ def evaluate(tags, shift=0, guard=False):
         rotation_audit(tags, groups)
 
 
-def gulf(path, threshold=31):
+def gulf(path, threshold=31, *, columns=None):
     if path.suffix.lower() == ".pdf":
         page = PdfReader(path).pages[127]
         data = page["/Resources"]["/XObject"]["/Im12"].get_data()
@@ -177,6 +177,8 @@ def gulf(path, threshold=31):
                                       ("low", 600, 278, 1082)):
         band = hits[origin+14:origin+179, left-7:right-6]
         cols = np.flatnonzero(band.max(axis=0) >= threshold)+left
+        if columns is not None:
+            columns[name] = (left, right, cols)
         minute = set(660+((cols-249)*240)//717)
         rows = {}
         for t in range(600, 960):

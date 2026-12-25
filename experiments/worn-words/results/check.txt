@@ -1,0 +1,2 @@
+Pacific   groups 7, types 39, cells 167, pairs 315: the more common one is shorter in 48% (handed over 50%)  p shorter 0.7278  p longer 0.2899
+Dominica  groups 10, types 12, cells 79, pairs 263: the more common one is shorter in 55% (handed over 50%)  p shorter 0.1766  p longer 0.8287

@@ -1,0 +1,13 @@
+1. one date at a time out of the new dates: stays with a cue, chance that none ends together
+   without sw14_106: 4, 0.018
+   without sw14_114: 5, 0.009
+   without sw15_100: 5, 0.009
+   without sw16_133: 1, 0.278
+2. new dates by window: stays with a cue of 9
+   120 s before: 1, 300 s before: 4, 600 s before: 5, 900 s before: 5
+3. codas that both tags could share are not needed: cue only from the whale that came up later, known then new
+   known: together 5 of 10, apart 2 of 15; new: 4 of 9
+4. the rival on the new dates: came up within 60, 120, 300 s of each other
+   2 of 9, 2 of 9, 3 of 9, none ended together
+   known dates: 60 s: 5 of 5 ended together, 120 s: 5 of 7 ended together, 300 s: 9 of 15 ended together
+5. all nine dates: ended together after a cue 6 of 13, without 4 of 21

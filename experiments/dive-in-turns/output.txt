@@ -1,0 +1,87 @@
+$ dive_in_turns.py D --plan   (run before the plan was public, repeated here with the same result)
+4405963 bouts 4 dives 58 hours 43.0 median rest min 8.4
+4405841 bouts 4 dives 79 hours 43.4 median rest min 7.8
+4405843 bouts 2 dives 27 hours 12.2 median rest min 6.3
+4400837 bouts 8 dives 88 hours 42.8 median rest min 6.9
+joint hunting hours by pair {'963-841': 41.9, '963-843': 11.8, '963-837': 39.7, '841-843': 12.2, '841-837': 41.0, '843-837': 12.2}
+planted none     0: called turns 3%, together 3%, mean score +0.03
+planted turns    0.3: called turns 87%, together 0%, mean score -0.67
+planted turns    0.5: called turns 99%, together 0%, mean score -1.06
+planted turns    0.8: called turns 100%, together 0%, mean score -1.55
+planted together 0.3: called turns 0%, together 10%, mean score +0.16
+planted together 0.5: called turns 0%, together 23%, mean score +0.22
+
+$ dive_in_turns.py D
+4405963 bouts 4 dives 58 hours 43.0 median rest min 8.4
+4405841 bouts 4 dives 79 hours 43.4 median rest min 7.8
+4405843 bouts 2 dives 27 hours 12.2 median rest min 6.3
+4400837 bouts 8 dives 88 hours 42.8 median rest min 6.9
+joint hunting hours by pair {'963-841': np.float64(41.9), '963-843': np.float64(11.8), '963-837': np.float64(39.7), '841-843': np.float64(12.2), '841-837': np.float64(41.0), '843-837': np.float64(12.2)}
+score +1.23 min per joint hour, chance +0.05 (-0.47 to +0.66), p 0.0008 -> together
+
+$ checks.py D
+as planned                                     +1.23  chance  +0.05 (-0.48 to +0.67)  p low 1.0000 high 0.0005
+without 09-18 UTC on 28 March                  +1.26  chance  +0.05 (-0.51 to +0.77)  p low 0.9995 high 0.0010
+without 09-18 UTC on 29 March                  +1.52  chance  +0.06 (-0.51 to +0.75)  p low 0.9995 high 0.0010
+without 4405963                                +1.49  chance  +0.09 (-0.72 to +1.10)  p low 0.9945 high 0.0060
+without 4405841                                +1.35  chance  +0.03 (-0.77 to +1.02)  p low 0.9935 high 0.0070
+without 4405843                                +1.01  chance  +0.06 (-0.53 to +0.73)  p low 0.9955 high 0.0050
+without 4400837                                +1.27  chance  +0.01 (-0.75 to +0.99)  p low 0.9950 high 0.0055
+only 4405963 and 4405841                       +1.12  chance  -0.02 (-1.01 to +1.17)  p low 0.9675 high 0.0330
+only 4405963 and 4405843                       +1.47  chance  +0.07 (-1.62 to +2.21)  p low 0.8870 high 0.1135
+only 4405963 and 4400837                       +0.84  chance  +0.05 (-0.93 to +1.05)  p low 0.9390 high 0.0615
+only 4405841 and 4405843                       +1.57  chance  +0.05 (-1.36 to +2.28)  p low 0.9075 high 0.0930
+only 4405841 and 4400837                       +1.05  chance  +0.15 (-0.90 to +1.29)  p low 0.9405 high 0.0600
+only 4405843 and 4400837                       +2.87  chance  +0.08 (-1.93 to +3.21)  p low 0.9520 high 0.0485
+without the first six hours                    +0.50  chance  +0.05 (-0.49 to +0.68)  p low 0.9155 high 0.0850
+deep from 200 m                                +1.24  chance  +0.06 (-0.47 to +0.70)  p low 1.0000 high 0.0005
+surface at 5 m                                 +1.21  chance  +0.05 (-0.46 to +0.65)  p low 1.0000 high 0.0005
+surface at 20 m                                +1.08  chance  +0.04 (-0.51 to +0.67)  p low 0.9995 high 0.0010
+rests up to 15 min                             +1.05  chance  +0.02 (-0.48 to +0.58)  p low 0.9990 high 0.0015
+rests up to 30 min                             +1.31  chance  +0.08 (-0.45 to +0.72)  p low 1.0000 high 0.0005
+shift 20 min                                   +1.23  chance  +0.08 (-0.47 to +0.70)  p low 1.0000 high 0.0005
+shift 60 min                                   +1.23  chance  +0.04 (-0.48 to +0.62)  p low 1.0000 high 0.0005
+% of time nobody up, the three whales         +51.65  chance +47.87 (+45.25 to +50.70)  p low 0.9950 high 0.0055
+% of time two or more up, the three whales    +12.90  chance +12.38 (+10.25 to +14.46)  p low 0.6855 high 0.3150
+% of time all three up, the three whales       +3.22  chance  +1.07 (+0.33 to +2.06)  p low 1.0000 high 0.0005
+control 963 with 4400829, far apart            +0.19  chance  -0.05 (-1.66 to +1.69)  p low 0.6255 high 0.3750
+control 963 with 4405883, far apart            +0.52  chance  +0.03 (-0.66 to +0.81)  p low 0.8825 high 0.1180
+control 963 with 4405910, far apart            +0.27  chance  +0.03 (-0.84 to +1.00)  p low 0.7105 high 0.2900
+control 963 with 4405922, far apart            -0.81  chance  -0.05 (-2.68 to +3.58)  p low 0.3685 high 0.6330
+
+$ after.py D   (chosen after the score)
+where the excess comes from: 6-hour parts of the planned score
+   03-27T19:00 score +3.87 joint pair hours 31.9
+   03-28T01:00 score +0.75 joint pair hours 33.7
+   03-28T07:00 score +0.20 joint pair hours 20.8
+   03-28T13:00 score +1.13 joint pair hours 14.5
+   03-28T19:00 score +2.79 joint pair hours 14.8
+   03-29T01:00 score -0.63 joint pair hours 15.9
+   03-29T07:00 score -1.08 joint pair hours 17.1
+   03-29T13:00 score +0.88 joint pair hours 9.9
+   03-29T19:00 score +nan joint pair hours 0.0
+all three up: 03-27T20:09 8.7 min, 03-27T22:15 3.8 min, 03-27T22:49 5.3 min, 03-27T23:27 4.0 min, 03-28T00:41 6.0 min, 03-28T01:21 2.2 min, 03-28T02:02 1.5 min, 03-28T07:44 4.0 min, 03-28T09:20 3.0 min, 03-28T11:12 1.3 min, 03-28T12:03 3.5 min, 03-28T17:37 7.3 min, 03-28T18:17 2.0 min, 03-28T19:45 6.0 min, 03-28T21:19 8.0 min, 03-29T03:05 2.3 min, 03-29T14:57 7.5 min
+27 March group from hour 0                      +1.23  chance +0.05 (-0.49 to +0.67)  p two-sided 0.0050
+27 March group from hour 3                      +0.95  chance +0.05 (-0.48 to +0.63)  p two-sided 0.0110
+27 March group from hour 6                      +0.50  chance +0.05 (-0.50 to +0.64)  p two-sided 0.1340
+27 March group from hour 9                      +0.43  chance +0.05 (-0.61 to +0.73)  p two-sided 0.2840
+27 March group from hour 12                     +0.51  chance +0.06 (-0.63 to +0.80)  p two-sided 0.2370
+27 March group from hour 24                     +0.40  chance +0.08 (-0.75 to +0.99)  p two-sided 0.4940
+27 March group, first 6 hours                   +3.87  chance +0.10 (-1.17 to +1.92)  p two-sided 0.0020
+27 March group, first 12 hours                  +2.46  chance +0.08 (-0.74 to +1.22)  p two-sided 0.0010
+2 April, all four, km apart, to 3 April 15:00   -0.14  chance +0.01 (-0.86 to +1.05)  p two-sided 0.8220
+2 April, 829 and 910, about 1-2 km apart        +1.34  chance +0.02 (-2.03 to +2.53)  p two-sided 0.3610
+2 April, 883 and 910, 4-15 km, first 48 hours   -0.91  chance +0.01 (-1.14 to +1.25)  p two-sided 0.1250
+963 and 841 to the end of 841, from hour 6      +0.62  chance +0.01 (-0.95 to +1.15)  p two-sided 0.2780
+from hour 6, planted turns 0.3: called turns 72%, together 0%
+from hour 6, planted turns 0.5: called turns 100%, together 0%
+from hour 6, planted together 0.5: called turns 0%, together 20%
+
+$ recount.py D
+bouts [4, 4, 2, 8] dives [58, 79, 27, 88]
+score +1.24, chance +0.06, p two-sided 0.0030
+
+$ table.py --check   (added in review)
+dives 252 {'4405963': 58, '4405841': 79, '4405843': 27, '4400837': 88}
+whole window: +1.23, chance +0.05 (-0.47 to +0.66), one-sided 0.0004, two-sided 0.0008
+without the first six hours: +0.50, chance +0.05 (-0.49 to +0.68), one-sided 0.0850, two-sided 0.1700

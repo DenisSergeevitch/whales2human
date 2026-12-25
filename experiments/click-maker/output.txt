@@ -1,0 +1,146 @@
+$ click_maker.py clall.txt --develop
+  sw14_119a b: 1 shared stretches, maker not told
+  sw15_061b c: 2 shared stretches, maker b, b
+  sw15_078c d: 1 shared stretches, maker not told
+  sw15_090a b: 3 shared stretches, maker a, b, b
+  sw15_091a b: 3 shared stretches, maker a, not told, a
+  sw18_140a b: 1 shared stretches, maker a
+  sw21_215a b: 1 shared stretches, maker not told
+
+$ click_maker.py clall.txt --plan
+  45 of 50 stretches decided
+  cue right 50% of the time: passes in 0% of 200 made-up pairs
+  cue right 80% of the time: passes in 72% of 200 made-up pairs
+  cue right 90% of the time: passes in 100% of 200 made-up pairs
+  cue right 100% of the time: passes in 100% of 200 made-up pairs
+
+$ click_maker.py clall.txt
+  45 of 50 stretches decided, in 30 blocks. Named a 27, b 18
+  best clock: the named maker heard it first in 100.0%, p 0.0001  -> the cue names the maker
+  clock from the depth tables, no drift: 66.7%
+
+$ checks.py clall.txt
+two tags on one whale: 9 shared stretches, 0 named (should be none)
+clocks that make every named maker first: 27 of 2121, add 4230.12 to 4230.40 s to tag b in mid-record, growing by 15 to 25 ppm
+stretches where the implied range is over 50 m shorter than the depth difference: 0 to 5 of 45 with those clocks, 4 with the median clock
+implied range with those clocks: median 914 m, longest 2718 m
+first edge alone: 30 named, 100% heard first by the named maker
+last edge alone: 40 named, 100% heard first by the named maker
+keeps under 0.05, breaks over 0.1: 41 named, 100%
+keeps under 0.05, breaks over 0.3: 40 named, 100%
+keeps under 0.15, breaks over 0.15: 45 named, 100%
+keeps under 0.1, breaks over 0.5: 42 named, 100%
+
+$ recount.py clall.txt
+recount: stretches 50 named 45 a 27
+best share 45 / 45 | shuffles reaching it 0 of 60
+
+$ apply.py D experiments/silence-or-schedule
+  sw14_119a  own 0  other's 0  unnamed 1
+  sw14_119b  own 0  other's 0  unnamed 1
+  sw15_061b  own 2  other's 0  unnamed 0
+  sw15_061c  own 0  other's 1  unnamed 0
+  sw15_078c  own 0  other's 0  unnamed 1
+  sw15_078d  own 0  other's 0  unnamed 1
+  sw15_090a  own 1  other's 2  unnamed 0
+  sw15_090b  own 1  other's 1  unnamed 0
+  sw15_091a  own 1  other's 0  unnamed 2
+  sw15_091b  own 0  other's 1  unnamed 2
+  sw18_140a  own 1  other's 0  unnamed 0
+  sw18_140b  own 0  other's 1  unnamed 0
+  sw19_241a  own 0  other's 5  unnamed 5
+  sw19_241b  own 2  other's 1  unnamed 1
+  close pairs: own 6, other's 6, unnamed 8
+  Norway: own 2, other's 6, unnamed 6
+every doubtful start dropped
+  later starts 19  near pairs (decides)               before   3 vs  3.16 (p 0.560)  after  10 vs  6.56 (p 0.024)  both p 0.067  after-before p 0.072  -> no early quitting
+  later starts 17  reused dates                       before   3 vs  3.16 (p 0.553)  after  10 vs  6.44 (p 0.018)  both p 0.061  after-before p 0.062  -> no early quitting
+  later starts 2  new near pair                      before   0 vs  0.00 (p 1.000)  after   0 vs  0.12 (p 1.000)  both p 1.000  after-before p 1.000  -> no early quitting
+own starts kept
+  later starts 19  near pairs (decides)               before   3 vs  2.74 (p 0.439)  after  10 vs  5.96 (p 0.016)  both p 0.033  after-before p 0.071  -> unclear
+  later starts 17  reused dates                       before   3 vs  2.74 (p 0.452)  after  10 vs  5.72 (p 0.008)  both p 0.020  after-before p 0.052  -> unclear
+  later starts 2  new near pair                      before   0 vs  0.00 (p 1.000)  after   0 vs  0.24 (p 1.000)  both p 1.000  after-before p 1.000  -> no early quitting
+
+$ forward.py clall.txt
+earlier half fits, later half tests: 17 stretches fitted, 7546 of 401401 clocks put them all right
+  the other 28: 22 to 28 right, median 28. With no correction 17
+  stretches whose answer depends on the clock chosen: 10
+  majority over those clocks: 28 right, p 0.0002
+later half fits, earlier half tests: 28 stretches fitted, 32018 of 401401 clocks put them all right
+  the other 17: 9 to 17 right, median 15. With no correction 13
+  stretches whose answer depends on the clock chosen: 14
+  majority over those clocks: 17 right, p 0.0001
+
+$ missed.py clall.txt 0
+  misses 0.0%, tagged whale made them, as planned      : 563 of 919 named (61%), right 99.3%
+  misses 0.0%, tagged whale made them, tolerant        : 567 of 919 named (62%), right 98.6%
+  misses 0.0%, tagged whale made them, tolerant, @tutaf: 561 of 919 named (61%), right 99.3%
+  misses 0.0%, third whale made them, as planned      : 545 of 872 named (62%)
+  misses 0.0%, third whale made them, tolerant        : 553 of 872 named (63%)
+  misses 0.0%, third whale made them, tolerant, @tutaf: 544 of 872 named (62%)
+
+$ missed.py clall.txt 0.005
+  misses 0.5%, tagged whale made them, as planned      : 568 of 914 named (62%), right 96.1%
+  misses 0.5%, tagged whale made them, tolerant        : 548 of 914 named (60%), right 98.2%
+  misses 0.5%, tagged whale made them, tolerant, @tutaf: 541 of 914 named (59%), right 98.9%
+  misses 0.5%, third whale made them, as planned      : 552 of 870 named (63%)
+  misses 0.5%, third whale made them, tolerant        : 538 of 870 named (62%)
+  misses 0.5%, third whale made them, tolerant, @tutaf: 526 of 870 named (60%)
+
+$ missed.py clall.txt 0.01
+  misses 1.0%, tagged whale made them, as planned      : 578 of 911 named (63%), right 91.9%
+  misses 1.0%, tagged whale made them, tolerant        : 520 of 911 named (57%), right 98.1%
+  misses 1.0%, tagged whale made them, tolerant, @tutaf: 514 of 911 named (56%), right 98.8%
+  misses 1.0%, third whale made them, as planned      : 557 of 870 named (64%)
+  misses 1.0%, third whale made them, tolerant        : 514 of 870 named (59%)
+  misses 1.0%, third whale made them, tolerant, @tutaf: 499 of 870 named (57%)
+
+$ missed.py clall.txt real
+  tolerant on sw19_241a/b: 40 of 50 named, heard first in 100.0%, p 0.0001
+  sw14_119a b: 1 shared stretches, maker not told
+  sw15_061b c: 2 shared stretches, maker b, b
+  sw15_078c d: 1 shared stretches, maker not told
+  sw15_090a b: 3 shared stretches, maker a, b, b
+  sw15_091a b: 3 shared stretches, maker a, b, a
+  sw18_140a b: 1 shared stretches, maker not told
+  sw21_215a b: 1 shared stretches, maker not told
+  sw14_119a  own 0  other's 0  unnamed 1
+  sw14_119b  own 0  other's 0  unnamed 1
+  sw15_061b  own 2  other's 0  unnamed 0
+  sw15_061c  own 0  other's 1  unnamed 0
+  sw15_078c  own 0  other's 0  unnamed 1
+  sw15_078d  own 0  other's 0  unnamed 1
+  sw15_090a  own 1  other's 2  unnamed 0
+  sw15_090b  own 1  other's 1  unnamed 0
+  sw15_091a  own 1  other's 1  unnamed 1
+  sw15_091b  own 1  other's 1  unnamed 1
+  sw18_140a  own 0  other's 0  unnamed 1
+  sw18_140b  own 0  other's 0  unnamed 1
+  sw19_241a  own 0  other's 4  unnamed 6
+  sw19_241b  own 2  other's 1  unnamed 1
+  close pairs: own 6, other's 6, unnamed 8
+  Norway: own 2, other's 5, unnamed 7
+  tolerant, @tutaf on sw19_241a/b: 40 of 50 named, heard first in 100.0%, p 0.0001
+  sw14_119a b: 1 shared stretches, maker not told
+  sw15_061b c: 2 shared stretches, maker b, b
+  sw15_078c d: 1 shared stretches, maker not told
+  sw15_090a b: 3 shared stretches, maker a, b, b
+  sw15_091a b: 3 shared stretches, maker a, not told, a
+  sw18_140a b: 1 shared stretches, maker not told
+  sw21_215a b: 1 shared stretches, maker not told
+  sw14_119a  own 0  other's 0  unnamed 1
+  sw14_119b  own 0  other's 0  unnamed 1
+  sw15_061b  own 2  other's 0  unnamed 0
+  sw15_061c  own 0  other's 1  unnamed 0
+  sw15_078c  own 0  other's 0  unnamed 1
+  sw15_078d  own 0  other's 0  unnamed 1
+  sw15_090a  own 1  other's 2  unnamed 0
+  sw15_090b  own 1  other's 1  unnamed 0
+  sw15_091a  own 1  other's 0  unnamed 2
+  sw15_091b  own 0  other's 1  unnamed 2
+  sw18_140a  own 0  other's 0  unnamed 1
+  sw18_140b  own 0  other's 0  unnamed 1
+  sw19_241a  own 0  other's 4  unnamed 6
+  sw19_241b  own 2  other's 1  unnamed 1
+  close pairs: own 5, other's 5, unnamed 10
+  Norway: own 2, other's 5, unnamed 7

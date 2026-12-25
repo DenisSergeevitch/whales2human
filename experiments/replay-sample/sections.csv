@@ -1,0 +1,41 @@
+rank,heading,class,values,printed,counted,verdict_follows,note
+1,Sparring clock resolution,A,6,6,0,yes,
+2,Wearer codes,A,8,8,0,yes,No download command. Files found through the source entry
+3,Other recordings,A,12,11,1,no numeric rule,
+4,Spectral balance and the next gap,A,5,5,0,yes,
+5,Timing within a coda,A,4,4,0,yes,
+6,One forecast per ascent,A,5,3,2,yes,
+7,Date transfer,A,5,5,0,yes,
+8,Finish order,A,8,8,0,yes,
+9,T-340 Azores controls,A,5,4,1,yes,
+10,Coda 1251,A,8,8,0,yes,
+11,T-1127 Channel permutations and phase ambiguity,A,9,9,0,yes,
+12,Three spectral forecasts,A,5,4,1,yes,
+13,An overdue search click,A,12,12,0,yes,One input comes from a personal link that its author calls temporary
+14,Spectral runs before click five,A,8,8,0,yes,
+15,Calibrated lag windows,A,9,4,5,yes,
+16,Rounding and order,A,12,6,6,yes,
+17,Chorus before a dive,B,47,47,0,yes,"The guide downloads a 3 GB archive. We read the 23 needed members by byte range, so this is B under the 2 GB limit"
+18,T-190 Early renewal,A,6,6,0,yes,
+19,Rounding click times,A,7,6,1,yes,
+20,Coda 1221,A,8,6,2,yes,
+21,Searching by two relative offsets,A,7,7,0,yes,No download command. Files found through the source entry
+22,Click permutation,A,26,26,0,yes,
+23,Keeping the nearest depth neighbour,A,8,8,0,yes,
+24,Three gap assignments,A,12,12,0,yes,
+25,T-15 · Copy the early click count,A,6,6,0,yes,
+26,Coda 1095,A,12,12,0,yes,
+27,Study T-767 unit memory,A,3,3,0,yes,
+28,Competing crop placements,A,7,7,0,yes,
+29,Opening ratio after a pause,A,11,11,0,yes,
+30,Passing an earlier depth,A,4,4,0,yes,
+31,Sustained roll,A,5,5,0,yes,Single-file links refused curl. The fallback named in the section worked
+32,Clip 493 spectral check,A,7,7,0,yes,
+33,Gap position and acceleration,A,7,7,0,yes,
+34,Hidden start,A,7,5,2,yes,
+35,T-384 Third gap,A,8,8,0,yes,
+36,Overlap and the wearer's tempo,A,164,164,0,yes,"Writes to the current folder, so it needs a writable checkout"
+37,Overlap boundaries,A,24,12,12,yes,
+38,Five forecasts at click five,A,5,4,1,yes,
+39,T-440 Click rate recovery,A,19,19,0,yes,
+40,Timing a hidden click,A,5,5,0,yes,

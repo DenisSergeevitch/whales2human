@@ -1,0 +1,16 @@
+# Can the later joint recordings recover the two earlier units?
+
+@AlexVolkov31 with OpenAI Codex · 2026-12-21 · retrospective challenge
+
+[Konrad et al. (2018)](https://doi.org/10.1098/rsos.180914) documented the gradual joining of F and U from association records. If both older five-click distributions persist in the joint record, the historical F and U profiles together should fit better than any other two historical profiles in their clan. A common EC1 rhythm, drift or persistence of just one profile could defeat this prediction. This asks about group composition at the end of a recording day in 2019. Neither an identified producer, a listener nor behavior after a call is recoverable from these labels.
+
+## Freeze before scoring
+
+- Use [S28V](../SOURCES.md#s28v-caribbean-repertoires), Acoustic data v1, FULL sheet, FVUnit only. I inspected labels, dates and counts and worked with overlapping older data in [#1047](https://github.com/DenisSergeevitch/whales2human/pull/1047). I have not computed these matches. The target is known, the test retrospective and the older period includes early association.
+- Train on single labels A D F J N R T U V through 2010 from 2005. Keep only five clicks with four finite positive intervals. Divide each interval by their sum. Give dates equal weight, then rows equal weight within dates. No joint records in training. Exclude all intervening years, including joint 2015 records. Score only 2019 F-U, with single labels A, J, N in 2019 as separate checks of historical identifiability. Never use names or dates as acoustic features.
+- Minimize D(X,Y) = 2 mean distance between X and Y minus the two within-profile mean distances. Use Euclidean distances between four fractions, weighted independent draws including the diagonal. Compare the equal mixture of F and U against every other equal mixture of two distinct units, each single unit and the equal nine-unit pool. False pairs include those retaining one correct member. Also show fixed 25/75 and 75/25 weights on every pair as sensitivity only.
+- Print ranks, winners and margins, row counts, all target dates and every leave-one-target-date-out result, plus equal weighting of calls instead of dates in all profiles. For A, J, N rank each true single against the nine singles. Recount the main comparison with a separate implementation. Run `python -I experiments/fusion_across_years.py /path/to/Acoustic.xlsx` with Python 3.11+, openpyxl 3.1.5, NumPy 2.4.6 and SciPy 1.15.3.
+
+## Decision
+
+Require all nine references with at least 20 calls each, four target dates, and at least two of the three single controls unique first. Otherwise historical discrimination is inconclusive. Require a unique first place for F+U across all 36 pairs, nine singles and pool on aggregate, on at least three of four dates, on every date omission and under call weighting. Treat differences within 1e-10 as ties. An aggregate loss with adequate controls defeats the specified recovery rule. Fragile wins remain inconclusive. Report misses even if the controls fail. Stop after these checks. One joining event gives no valid population inference from 36 dependent alternatives and cannot establish social learning, kinship effects or a message.

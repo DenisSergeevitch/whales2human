@@ -1,0 +1,37 @@
+a clear voice in 5270 of 13837 trains (38%)
+two whales 3 degrees or more apart in one minute: 7036 times. Both voices clear in 28%. Of these 21% are closer than .1 ms
+
+one direction followed while no other whale is heard: is the voice still within .12 ms?
+  1 to 3 minutes later 83% of 369, middle difference of those within .3 ms 0.041 ms
+  4 to 6 minutes later 77% of 105, middle difference of those within .3 ms 0.045 ms
+  7 to 15 minutes later 83% of 100, middle difference of those within .3 ms 0.041 ms
+  16 to 60 minutes later 45% of 11, middle difference of those within .3 ms 0.160 ms
+  any two minutes of one night and group 28%
+
+found again, by minutes later
+  1: voice 89%, pace 60%, loudness 61% of 1182
+  2: voice 83%, pace 61%, loudness 55% of 733
+  3: voice 74%, pace 55%, loudness 54% of 558
+
+how long a voice stays: pairs of single minutes with voices within .03 ms, times the usual (.1 to .25 ms)
+  1 to 1 min: 4.61 (12154 pairs)
+  2 to 5 min: 3.23 (44177 pairs)
+  6 to 20 min: 2.27 (151044 pairs)
+  21 to 80 min: 2.29 (534950 pairs)
+  81 to 480 min: 1.95 (1267105 pairs)
+  1 to 2 nights: 1.70 (1869412 pairs)
+  3 to 7 nights: 1.19 (2566964 pairs)
+  8 to 13 nights: 1.17 (4002814 pairs)
+  14 to 24 nights: 1.05 (1274877 pairs)
+  25 to 60 nights: 1.09 (2154806 pairs)
+
+noise at the group's hydrophones, dB, in the 30 minutes after the later end minus the 30 before
+  fell silent together: 14 pairs, middle +0.8 -0.9 -0.8 +0.0 +0.1 +0.5 +1.2 +1.6 +2.0 +5.7 +7.2 +7.2 +7.7
+  did not: 70 pairs, middle +0.2 +2.9 +2.9 +2.9 +2.9 +3.5 +3.5 +4.2 +4.5 +6.8 +6.8 +7.2 +7.7
+
+added after the score: is it the noise?
+  it rose by 3 dB or more at 4 of 14 pairs that fell silent together and at 8 of 70 others; without these 10 of 72 fell silent together
+  it rose by 5 dB or more at 4 of 14 pairs that fell silent together and at 4 of 70 others; without these 10 of 76 fell silent together
+  07 Dec, the night that adds most, 4 of 5 pairs. From 20:00 UTC, by quarter of an hour:
+    group A, noise in dB: -91.1 -91.1 -91.1 -90.5 -87.3 -82.4 -80.0 -80.6 -78.8 -81.8 -84.3 -81.2 | trains: 41 36 32 30 13 6 0 3 0 7 9 1
+    group B, noise in dB: -93.3 -93.1 -92.4 -92.6 -93.0 -92.9 -92.5 -91.9 -91.3 -91.7 -92.1 -91.9 | trains: 0 0 0 0 6 37 24 6 2 0 0 0

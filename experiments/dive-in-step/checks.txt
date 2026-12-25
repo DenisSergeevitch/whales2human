@@ -1,0 +1,26 @@
+1. known dates, minutes near a sound on both tags left out
+  more than 20 min away: +0.310, p 0.0030
+     119a/b +0.18, 061b/c +0.55, 078a/b -0.27, 078a/c +0.35, 078b/c -0.29, 090a/b +0.63, 091a/b +0.27
+  more than 45 min away: +0.251, p 0.0260
+     119a/b +0.12, 061b/c +0.51, 078a/b -0.27, 078a/c +0.35, 078b/c -0.29, 090a/b +0.42, 091a/b +0.27
+  more than 60 min away: +0.212, p 0.0575
+     119a/b +0.12, 061b/c +0.52, 078a/b -0.27, 078a/c +0.35, 078b/c -0.29, 090a/b +nan, 091a/b +0.28
+2. known dates without one date
+  without 2014-04-29: +0.427, p 0.0005
+  without 2015-03-02: +0.359, p 0.0005
+  without 2015-03-19: +0.530, p 0.0005
+  without 2015-03-31: +0.314, p 0.0020
+  without 2015-04-01: +0.421, p 0.0005
+3. known against unused
+  difference +0.460; 3 of 56 ways of picking three dates give as much
+4. sounds on both tags of a pair at its scored clock (clicks within 3 s, codas within 15 s), and the most within 3 s of any clock over 60 s away
+  119a/b: clicks 162 (wrong clock up to 4), codas 75 (wrong clock up to 0)
+  061b/c: clicks 230 (wrong clock up to 3), codas 0 (wrong clock up to 0)
+  078a/b: clicks 0 (wrong clock up to 3), codas 0 (wrong clock up to 0)
+  078a/c: clicks 0 (wrong clock up to 7), codas 9 (wrong clock up to 0)
+  078b/c: clicks 0 (wrong clock up to 3), codas 4 (wrong clock up to 0)
+  090a/b: clicks 164 (wrong clock up to 3), codas 177 (wrong clock up to 1)
+  091a/b: clicks 211 (wrong clock up to 4), codas 63 (wrong clock up to 1)
+  106a/b: clicks 0 (wrong clock up to 4), codas 0 (wrong clock up to 0)
+  114a/b: clicks 0 (wrong clock up to 4), codas 0 (wrong clock up to 0)
+  100a/b: clicks 0 (wrong clock up to 3), codas 0 (wrong clock up to 1)

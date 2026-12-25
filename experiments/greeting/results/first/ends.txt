@@ -1,0 +1,8 @@
+Pacific, all days 164  +0.083  p 0.0007
+  one clan in the day days 164  +0.083  p 0.0003
+  Galapagos days 109  +0.099  p 0.0003 | elsewhere days  55  +0.051  p 0.1839
+  before 1996 days  95  +0.121  p 0.0003 | from 1996 days  69  +0.031  p 0.3196
+  six calls ending 0 before the last days 139  +0.093  p 0.0007
+  six calls ending 6 before the last days 139  +0.030  p 0.1866
+  six calls ending 12 before the last days 139  -0.010  p 0.6591
+  number of different types in the last six calls against six in the middle 3.66 3.9

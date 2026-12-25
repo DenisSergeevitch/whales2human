@@ -1,0 +1,31 @@
+second set, covered, listed: 77, of these start and end both within 0.15 s of the first wearer's own call: 28
+second set, covered, missing: 23, of these start and end both within 0.15 s of the first wearer's own call: 22
+without those: listed 49/50
+Calls of the second wearer by the depth of the first tag
+  2 to 50 m: listed 90/90, dates 4, median depth of the second whale 10 m
+  50 to 200 m: listed 100/100, dates 2, median depth of the second whale 124 m
+  200 to 500 m: listed 11/22, dates 2, median depth of the second whale 163 m
+  500 to 3000 m: listed 0/15, dates 2, median depth of the second whale 162 m
+All calls listed on the second tag, first tag deeper than 200 m, by difference in depth
+  0 to 100 m apart: listed 19/22, dates 2
+  100 to 300 m apart: listed 0/18, dates 1
+  300 to 600 m apart: listed 0/41, dates 3
+  600 to 3000 m apart: listed 0/0, dates 0
+All calls by depth of the first tag and difference in depth (listed/calls, dates)
+  first tag 2 to 50 m | 0-50 m: 304/325 (4) | 50-100 m: 0/0 (0) | 100-200 m: 0/0 (0) | 200-3000 m: 0/0 (0)
+  first tag 50 to 200 m | 0-50 m: 231/238 (2) | 50-100 m: 0/0 (0) | 100-200 m: 0/0 (0) | 200-3000 m: 0/0 (0)
+  first tag 200 to 400 m | 0-50 m: 19/22 (2) | 50-100 m: 0/0 (0) | 100-200 m: 0/0 (0) | 200-3000 m: 0/5 (1)
+  first tag 400 to 3000 m | 0-50 m: 0/0 (0) | 50-100 m: 0/0 (0) | 100-200 m: 0/0 (0) | 200-3000 m: 0/54 (3)
+Pairs with the first tag deeper than 200 m
+  sw078a hears sw078c: within 100 m 0/0, farther 0/18
+  sw090a hears sw090b: within 100 m 3/5, farther 0/0
+  sw090b hears sw090a: within 100 m 7/8, farther 0/1
+  sw091a hears sw091b: within 100 m 3/3, farther 0/40
+  sw091b hears sw091a: within 100 m 6/6, farther 0/0
+Listed calls by depth of the tag, between its first and last moment deeper than 20 m (all 2014 to 2016 tags)
+  0 to 1 m: 33.6 h (20%), listed calls 75, 2.2 per hour
+  1 to 2 m: 1.0 h (1%), listed calls 118, 123.8 per hour
+  2 to 200 m: 29.9 h (18%), listed calls 3042, 101.8 per hour
+  200 to 400 m: 15.6 h (9%), listed calls 248, 15.9 per hour
+  400 to 9999 m: 86.6 h (52%), listed calls 4, 0.0 per hour
+Calls of the second wearer while the first tag was surely worn: covered 30/30, free 140/140, just after 17/17

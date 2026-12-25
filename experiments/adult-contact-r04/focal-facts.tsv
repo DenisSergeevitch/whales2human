@@ -1,0 +1,19 @@
+field	value	locator	interpretation
+clip	20230519_GX011654_5C_caroline_delphine.MP4	Viethen p24	Named focal example; source selected for an observed sociosexual interaction
+clip_duration_s	111	Viethen p24	Length of the recording, not an observed latency
+pair_recordings	24	Viethen p20	Both names identified; no per-clip pre/post windows in this count
+with_codas	18	Viethen p20	Recordings reported to contain codas, not dates or independent encounters
+selected_recordings	14	Viethen p20–21	May include younger third whales
+focal_codas	18	Viethen pp21,23–24	Total annotated sound sequences in focal recording
+ipi_named_Delphine	6	Viethen pp23–24	Source's estimated speaker, not reproduced acoustic localization
+ipi_named_Caroline	9	Viethen pp23–24	Source's estimated speaker, not reproduced acoustic localization
+ipi_unassigned	3	Viethen p23	Detection of a coda with unknown producer is not silence
+contact_type_genital_genital	6	Viethen p24	Distinct codas described during this contact
+contact_type_fluke_belly	4	Viethen p24	Distinct codas described during this contact
+first_coda_speaker	Delphine	Viethen p24	Author attribution; not independently reproduced from raw channels
+first_coda_relative_to_touch	before	Viethen p24	Reported qualitative order; does not specify movement by Caroline
+first_response_kind	unspecified_for_our_endpoint	Viethen p24	An immediate response is described; new self-propelled movement toward Delphine is not timestamped
+first_Caroline_approach_onset	NA	Viethen pp23–24, Fig18	Acoustic boxes do not give a new-turn frame; no common clock for that onset
+focal_first_touch_clock	NA	Viethen pp23–24, Fig18	Described but not assigned synchronized behavioral time in the released report
+most_frequent_nine_click_calls	7	Viethen p24	Three initially grouped clicks then six singles, counted in this clip; not necessarily its first coda
+focal_pdf_sha256	30b28e21b0a1d5304ec98ef8bddb8cfc38fc3ba1f5cfa836afff9a1eec72751c	Viethen PDF archived 2025-03-17; Fig18	The original report was recovered; no original film, raw speaker assignment or measured touch time

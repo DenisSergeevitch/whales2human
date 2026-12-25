@@ -1,0 +1,7 @@
+EVEN {'Tempo': (0, 0), 'Drift': (1, 0.5), 'Tilt': (0.12, 0)}
+  Pacific held out: dates 33  error of a gap given the others: Tempo 0.4062, Tilt 0.4084 (p 0.7078), Drift 0.4144 (p 0.2752)
+  Dominica: dates 24  error of a gap given the others: Tilt 0.6661 (p 0.9135), Tempo 0.6672, Drift 0.6767 (p 0.6349)
+UNEVEN {'Tempo': (0, 0), 'Drift': (2, 0.3), 'Tilt': (0.12, 0), 'Sections': (0.12, 0)}
+  Pacific held out: dates 40  error of a gap given the others: Tilt 0.7462 (p 0.0152), Drift 0.7545 (p 0.4180), Tempo 0.7654, Sections 0.7717 (p 0.3317)
+  Dominica: dates 70  error of a gap given the others: Tilt 0.6679 (p 0.5306), Tempo 0.6706, Sections 0.6717 (p 0.7783), Drift 0.6914 (p 0.0031)
+  Mediterranean: dates 12  error of a gap given the others: Drift 0.4884 (p 0.0029), Tilt 0.5079 (p 0.0170), Sections 0.5289 (p 0.0630), Tempo 0.5469

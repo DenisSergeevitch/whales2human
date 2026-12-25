@@ -1,0 +1,11 @@
+# Which runs could separate agreement from a response to any cue?
+
+[After the power calculation](answer-order-plan.md) · exploratory, no observed agreement test. The later panel has 13 cues on four dates. All 13 are immovable under the stated constraints. I also examined a relaxation after seeing this issue. If only the total number of positive signs is fixed per chain, six eligible B positions can vary. The score width is four. Each flexible chain has only one direction of A cue among its eligible calls. This last result also holds in the alternate later panel.
+
+## Specificity, including new checks
+
+Suppose B may become more or less likely to shorten its gaps after **any** eligible A, with a different change in each chain. Fix how many positive B signs face any eligible A in each chain. Test the design before observing that number. Compute the largest possible agreement width over all such values for fixed chain composition. Report the individual chains capable of testing direction, if any, for the four combinations of 091 and 100 tags and for earlier dates. The main and alternate have already revealed the answer for the primary later test. Check sensitivity to allowing all sizes, the timing guard and the most favorable assignment of only one cue sign error. Separate chains are more restrictive than simply fixing this generic response within a tag and REC. Check the latter by joining across size, tie and time breaks within the same recording for a deliberately permissive limit, keeping the original opportunities. Also report one tag-day per stratum as an even looser limit. Do not select or test a variant by its measured agreement.
+
+## When the reference is wrong
+
+Give synthetic counterexamples where the partner follows the wearer or both change over time, and exact arithmetic for the chance of a false interpretation under the feedback example. Verify the width on small exhaustive designs. Inspect power under a separate sequential model where each of the 13 conditional matching odds may at most double or halve given all earlier outcomes, holding the opportunity list fixed. This is a different model from the whole-path tilt. Other transition laws must agree conditional on the same recorded past. None of these are claims about actual receipt, identity or behavior.

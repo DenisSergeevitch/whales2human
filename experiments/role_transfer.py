@@ -1,0 +1,272 @@
+"""T-946. Transfer of T-935 short-window tests to other numbered roles."""
+from collections import Counter, defaultdict
+import csv
+from datetime import date
+from fractions import Fraction
+from hashlib import sha256
+from math import log
+from pathlib import Path
+import sys
+
+import numpy as np
+
+SEC = 10_000_000
+PINS = {
+    "S19A/retag.csv": "17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856",
+    "S58B/codasp.csv": "770af6f8057d6b88ccbf18b815015955795cbd7b20ae65733153d28cf117cb5b",
+    "S58B/codamd.csv": "e3fc6b402eeafa94a168ed215255255ed3d3acbeef2d65abe54312526b42a899"}
+LABEL = ("majority-delay", "isolate-slow", "front-vs-tail", "minority-double")
+PULSE = "pulse-crossing-rank"
+BINARY = {LABEL[2], LABEL[3], PULSE}
+ZERO = {LABEL[1]}
+
+
+def read(root, name):
+    path = root/name
+    if sha256(path.read_bytes()).hexdigest() != PINS[name]:
+        raise ValueError(name)
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        yield from csv.DictReader(f)
+
+
+def sessions(root):
+    auto = {r["codanum"]:r for r in read(root, "S58B/codasp.csv")}
+    hand = {r["codanum"]:r for r in read(root, "S58B/codamd.csv")}
+    records, claims = defaultdict(list), defaultdict(list)
+    for i, r in enumerate(read(root, "S19A/retag.csv"), 2):
+        d,m,y = r["Date"].replace("מרץ","03").replace("מאי","05").split("-")
+        day = date(int(y),int(m),int(d)).isoformat()
+        r["id"], r["row"] = int(r["IDN"]), i
+        r["start"] = round(float(r["TsTo"])*SEC)
+        n = int(r["nClicks"])
+        g = [round(float(r.get(f"ICI{j}") or 0)*SEC) for j in range(1,n)]
+        r["g"] = g if 3 <= n <= 41 and min(g) > 0 else []
+        r["end"] = r["start"] + sum(g)
+        r["ipi"] = [Fraction(r[f"IPI{j}"] or 0) for j in range(1,4)]
+        focal = r["Whale"] == "1" and r["Focal"] == "1.0" and r["id"] > 0
+        r["own"] = focal and r["id"] != 9999
+        r["role"] = (int(r["Whale"]) if int(r["Whale"])>=2 and r["Focal"]=="0.0"
+                     and not r["id"] else 0)
+        if focal and r["g"]:
+            claims[day,len(g)].append(r)
+        if "_" in r["REC"]:
+            records[day,r["Tag"],r["REC"]].append(r)
+        key = r["codaNUM2018"]
+        r["code"] = None
+        if key in auto and key in hand:
+            s = auto[key]["autovpkcodastr"]
+            if (len(s) == 5 and set(s) <= set("ai")
+                    and all(t["focal"] == "True" and t["whale"].strip().casefold()
+                            == r["Name"].strip().casefold() for t in (auto[key],hand[key]))
+                    and abs(round(float(hand[key]["Duration"])*SEC)-sum(g)) <= 10000):
+                r["code"] = s,hand[key]["handv"]
+    for (day,tag,rec),seq in sorted(records.items()):
+        counts = Counter(r["start"] for r in seq)
+        for r in seq:
+            r["usable"] = bool(r["g"]) and counts[r["start"]] == 1
+            r["dist"] = min((max(abs(x-y) for x,y in zip(r["g"],q["g"]))
+                             for q in claims[day,len(r["g"])] if q["Tag"] != tag), default=SEC)
+        yield day,tag,sorted(seq, key=lambda r:(r["start"],r["row"]))
+
+
+
+def triples(root):
+    for day,tag,seq in sessions(root):
+        for j,a in enumerate(seq[:-1]):
+            b = seq[j+1]
+            delay = b["start"]-a["end"]
+            if not (j and a["usable"] and b["usable"] and delay >= SEC//20):
+                continue
+            seen = {r["role"] for r in seq[:j] if r["role"] and r["start"]<a["start"]}
+            if a["role"] and b["own"]:
+                p = seq[j-1]
+                if (p["own"] and p["usable"] and p["id"]==b["id"] and p["end"]<a["start"]
+                        and max(a["start"]-p["start"],b["start"]-a["start"]) <= 30*SEC
+                        and min(p["dist"],b["dist"])>=SEC//500
+                        and min(p["g"][:2]+a["g"][:2]+b["g"][:2])>=SEC//100
+                        and all(1<=v<=10 for r in (p,a) for v in r["ipi"])):
+                    yield day,tag,p,a,b,None,a["role"],seen
+            if (a["own"] and len(a["g"])==4 and a["code"] and a["dist"]>SEC//500
+                    and b["role"] and delay <= 10*SEC):
+                prior = [r for r in seq[:j] if r["role"]==b["role"] and r["usable"]
+                         and SEC//20 <= a["start"]-r["end"] <= 60*SEC]
+                if prior:
+                    activity = sum(r["role"]==b["role"] and 0<a["start"]-r["start"]<=60*SEC
+                                   for r in seq[:j])
+                    yield day,tag,max(prior,key=lambda r:r["end"]),a,b,activity,b["role"],seen
+
+
+def history(p,a,activity):
+    s,manual = a["code"]
+    z,g = [[u/SEC for u in c["g"]] for c in (p,a)]
+    return [log(z[0]),log(z[1]),log(z[-1]),log(len(z)+1),log(sum(z)),
+            abs(log(z[1]/z[0])),log((a["start"]-p["end"])/SEC),
+            *map(log,g),log(sum(g)),s.count("a"),s.count("a") >= 3,
+            manual == "a",manual == "i",log(max(z)/min(z)),z[0]/sum(z[:2]),
+            len(z) == 2,log(1+activity),abs(log(sum(z)/sum(g)))]
+
+
+def tests(p,a,b,activity):
+    z,g,h = (c["g"] for c in (p,a,b))
+    if activity is None:
+        base = []
+        for u in (z,g):
+            base.extend(log(v/SEC) for v in (u[0],u[1],u[-1],sum(u[:2]),sum(u)))
+            base.append(log(1+len(u)))
+        m = sorted(p["ipi"])[1]
+        u,v,w = a["ipi"]
+        level = sorted(a["ipi"])[1]
+        x,y = abs(u-v),abs(v-w)
+        q = p["ipi"]
+        base += [log((a["start"]-p["start"])/SEC),*q,level,abs(m-level),
+                 abs(q[1]-q[0])+abs(q[2]-q[1]),x+y,abs(log(z[1]/z[0])),abs(log(g[1]/g[0]))]
+        count = int((u-m)*(v-m)<0) + int((v-m)*(w-m)<0)
+        yield PULSE,base,count,(h[-1]-h[0])*(z[-1]-z[0])<0
+        return
+    base = history(p,a,activity)
+    s,manual = a["code"]
+    rare = [j for j,l in enumerate(s) if s.count(l)<3]
+    if manual in ("a","i"):
+        yield LABEL[0],base,s.count(manual)<3,log((b["start"]-a["end"])/SEC)
+    yield LABEL[1],base,s[1]==s[3]!=s[2],log(h[1]/h[0])-log(z[1]/z[0])
+    switches = sum(1 if i>=2 else -1 for i in range(4) if s[i]!=s[i+1])
+    yield LABEL[2],base,switches,len(h)==2
+    if len(rare)==2:
+        yield LABEL[3],base,rare[1]==rare[0]+1,h[0]>z[0] and h[1]>z[1]
+
+
+def panels(root):
+    # Choose the prior separately for each conditioned role before scoring.
+    rows = defaultdict(list)
+    for day,tag,p,a,b,activity,role,seen in triples(root):
+        prior = [int(role>=3),log(role),log(1+len(seen-{role}))]
+        lines = (p["row"],a["row"],b["row"])
+        for name,base,cue,y in tests(p,a,b,activity):
+            for panel in ("additional" if role>=3 else "original","combined"):
+                x = base if panel=="original" else base+prior
+                rows[panel,name].append((day,tag,a["start"],lines,x,cue,y,role))
+    for pair,seq in rows.items():
+        assert len({r[3][-1] for r in seq}) == len(seq)
+        rows[pair] = sorted(seq,key=lambda r:(*r[:3],r[3][1]))
+    return rows
+
+
+def restrict(rows,disjoint):
+    kept, used = [],set()
+    for row in rows:
+        if disjoint and used.intersection(row[3]):
+            continue
+        kept.append(row)
+        used.update(row[3])
+    counts = Counter(r[0] for r in kept)
+    return [r for r in kept if counts[r[0]] >= 2]
+
+
+def ridge(X,y,tr,te):
+    sd = X[tr].std(0)
+    z = (X-X[tr].mean(0))/np.where(sd<1e-12,1.,sd)
+    mu = y[tr].mean()
+    beta = np.linalg.solve(z[tr].T@z[tr]+10*np.eye(z.shape[1]),z[tr].T@(y[tr]-mu))
+    return mu+z[te]@beta, beta[-1], z[te,-1]
+
+
+def score(key,rows,quiet=False):
+    binary = key in BINARY
+    X = np.array([r[4]+[r[5]] for r in rows],float)
+    y = np.array([r[6] for r in rows],float)
+    days = np.array([r[0] for r in rows])
+    dates = sorted(set(days))
+    losses, slopes, misses = [],[],[]
+    for d in dates:
+        te = days==d
+        tr = ~te
+        ref = ridge(X[:,:-1],y,tr,te)[0]
+        aug,beta,z = ridge(X,y,tr,te)
+        # Replace only the added scalar, keeping this row's history intact.
+        alt = aug[:,None]+beta*(z[None,:]-z[:,None])
+        const = y[tr].mean() if binary else np.median(y[tr])
+        def loss(q):
+            return (np.clip(q,0,1)-y[te])**2 if binary else abs(q-y[te])
+        donor = loss(alt.T).T
+        donor = (donor.sum(1)-np.diag(donor))/(len(z)-1)
+        columns = [loss(ref),loss(aug),loss(const),donor]
+        if key in ZERO:
+            columns.append(loss(0))
+        L = np.column_stack(columns)
+        losses.append(L.mean(0))
+        slopes.append(beta)
+        if not quiet:
+            print("day",key,d,int(te.sum()),int(y[te].sum()) if binary else "-",*np.round(losses[-1],9))
+        for i,j in enumerate(np.where(te)[0]):
+            misses.append((L[i,1]-L[i,2],d,rows[j][3],y[j],*L[i]))
+    costs = np.array(losses)
+    rivals = [0,2,3,4] if key in ZERO else [0,2,3]
+    gains = costs[:,rivals]-costs[:,[1]]
+    omit = (gains.sum(0)-gains)/(len(dates)-1)
+    boots = np.random.default_rng(43935).choice(gains,(9999,len(dates))).mean(1)
+    varying = sum(len({r[5] for r in rows if r[0]==d})>1 for d in dates)
+    nonmode = len(y)-max(Counter(r[5] for r in rows).values())
+    enough = len(y)>=30 and varying>=5 and nonmode>=8 and (not binary or 8<=y.sum()<=len(y)-8)
+    mean = costs.mean(0)
+    improve = gains.mean(0)
+    lower,upper = np.quantile(boots,[.025,.975],axis=0)
+    status = "open"
+    if enough and (min(improve)<=0 or np.mean(slopes)<=0):
+        status = "retire"
+    elif enough and (improve>=.01*mean[rivals]).all() and min(lower)>0 and omit.min()>0:
+        status = "check-disjoint"
+    print("summary",key,len(y),len(dates),varying,nonmode,int(y.sum()) if binary else "-",
+          *np.round(mean,9),round(np.mean(slopes),9),status)
+    for j,ref in enumerate(("history","constant","donor","zero")[:len(rivals)]):
+        print("gain",ref,*np.round([improve[j],lower[j],upper[j],omit[:,j].min(),omit[:,j].max()],9),
+              "wins",int((gains[:,j]>0).sum()))
+    print("miss",key,*max(misses))
+    return status,enough and min(improve)>0 and np.mean(slopes)>0,costs
+
+
+
+def describe(rows,key):
+    counts = Counter(r[0] for r in rows)
+    events = int(sum(r[6] for r in rows)) if key in BINARY else "-"
+    print("support",len(rows),len(counts),len({r[1] for r in rows}),
+          len({j for r in rows for j in r[3]}),events,dict(Counter(r[7] for r in rows)))
+
+
+def main(root):
+    data = panels(root)
+    for k in (PULSE,*LABEL):
+        full,nonreuse = [],[]
+        prior,extra = (data[p,k] for p in ("original","additional"))
+        print("added",k,"dates",sorted(set(r[0] for r in extra)-set(r[0] for r in prior)),
+              "shared lines",len({i for r in prior for i in r[3]} & {i for r in extra for i in r[3]}))
+        for r in extra:
+            print("new",k,r[0],r[7],*r[3],float(r[5]),float(r[6]))
+        for panel in ("original","additional","combined"):
+            seq = data[panel,k]
+            print("panel",panel,k)
+            describe(seq,k)
+            for disjoint in (False,True):
+                usable = restrict(seq,disjoint)
+                if disjoint:
+                    print("disjoint")
+                describe(usable,k)
+                if len({r[0] for r in usable})<2:
+                    print("too few dates for scoring")
+                    result = "open"
+                else:
+                    result,_,_ = score(k,usable,disjoint)
+                if disjoint:
+                    nonreuse.append(result!="retire")
+                else:
+                    full.append(result)
+        if "retire" in full:
+            verdict = "retire-broad"
+        elif full==["check-disjoint"]*3 and all(nonreuse):
+            verdict = "advance"
+        else:
+            verdict = "open"
+        print("decision",k,*full,verdict)
+
+
+if __name__ == "__main__":
+    main(Path(sys.argv[1]))

@@ -1,0 +1,7 @@
+pairs 1956 broken 1233 tags 14
+C1 reset Ending  +0.264 (-0.269 to +0.797)  p 0.3230  dates 14  above 0 8  pairs 1202
+C2 pull  Ending  -0.007  p 0.7726  dates 14  above 0 6  pairs 1044  by date [-0.0, 0.21, -0.04, -0.02, 0.02, -0.31, -0.07, 0.08, -0.16, -0.09, -1.05, 0.12, 0.17, 0.88]
+C3 move  Ending  mean correlation +0.222, shifted +0.002  p 0.0025  tags 13  above 0 10
+C1 reset Opening +0.173 (-0.096 to +0.441)  p 0.2164  dates 14  above 0 7  pairs 1202
+C2 pull  Opening -0.008  p 0.7111  dates 14  above 0 7  pairs 1044  by date [-0.08, -0.1, 0.02, 0.06, -0.04, -0.06, 0.13, 0.0, 0.44, -0.03, 0.35, -0.07, -0.48, 0.02]
+C3 move  Opening mean correlation -0.023, shifted +0.041  p 0.5611  tags 13  above 0 4

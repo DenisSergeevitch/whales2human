@@ -25,8 +25,12 @@ RELEASE = {"061b": 26830, "078a": 35600, "085a": 34260, "090b": 32485,
 
 def checked(root, name):
     path = root / name
-    inventory = Path(__file__).with_name("inputs.sha256")
-    hashes = {f: h for h, f in map(str.split, inventory.read_text().splitlines())}
+    hashes = {}
+    for manifest in ("inputs.sha256", "motion-transfer.sha256"):
+        for line in Path(__file__).with_name(manifest).read_text().splitlines():
+            digest, key = line.split(maxsplit=1)
+            if hashes.setdefault(key, digest) != digest:
+                raise ValueError(f"Conflicting hashes for {key}")
     with path.open("rb") as stream:
         if hashlib.file_digest(stream, "sha256").hexdigest() != hashes[name]:
             raise ValueError(f"Unexpected version of {name}")

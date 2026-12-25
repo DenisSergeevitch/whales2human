@@ -1,0 +1,103 @@
+$ --report dev
+dev: 2367 files, 0 not scanned
+recorder files hours clicks generic-runs codas copies reversed-codas pairs<10s pairs<60s reversed-pairs<60s
+  pair AMAR384.20181129T100618Z 217.6s n7 -157deg 223.6s n8 -10deg
+  pair AMAR510.20190226T042139Z 373.2s n7 -61deg 402.3s n11 -106deg
+BLE 3 369 47.0 1543423 7706 52 2 5 1 1 0
+BLE 4 393 50.0 1047494 4660 19 4 1 0 0 0
+CHB 3 27 3.4 45043 920 2 1 3 0 0 0
+HAT 3 27 3.4 46782 411 1 0 2 0 0 0
+JAX 4 111 14.1 113902 930 5 2 11 0 0 0
+SAV 3 9 1.1 29623 512 2 1 6 0 0 0
+SAV 4 33 4.2 91375 404 0 0 0 0 0 0
+VAC 3 1314 167.5 1619610 19012 55 7 64 0 1 1
+WIL 4 84 10.7 95622 1046 4 1 1 0 0 0
+day BLE 2018-11-29 4.2 h, 18 codas, 0 reversed
+day BLE 2019-04-06 0.4 h, 1 codas, 0 reversed
+day BLE 2019-06-16 1.5 h, 0 codas, 1 reversed
+day BLE 2019-10-03 5.7 h, 16 codas, 2 reversed
+day BLE 2019-10-04 0.8 h, 3 codas, 0 reversed
+day BLE 2019-10-28 3.4 h, 3 codas, 0 reversed
+day BLE 2019-10-30 8.4 h, 5 codas, 0 reversed
+day BLE 2019-10-31 7.3 h, 5 codas, 3 reversed
+day BLE 2019-11-01 7.3 h, 2 codas, 0 reversed
+day BLE 2019-11-02 13.8 h, 14 codas, 0 reversed
+day BLE 2020-01-02 0.4 h, 1 codas, 0 reversed
+day BLE 2020-06-07 3.4 h, 2 codas, 0 reversed
+day BLE 2020-08-10 0.4 h, 1 codas, 0 reversed
+day CHB 2019-03-01 1.1 h, 1 codas, 0 reversed
+day CHB 2019-09-29 1.1 h, 1 codas, 3 reversed
+day HAT 2019-03-29 1.1 h, 0 codas, 1 reversed
+day HAT 2019-04-05 0.8 h, 1 codas, 1 reversed
+day JAX 2020-08-12 4.2 h, 0 codas, 4 reversed
+day JAX 2020-10-22 1.1 h, 1 codas, 2 reversed
+day JAX 2020-12-06 1.1 h, 4 codas, 5 reversed
+day SAV 2019-06-16 1.1 h, 2 codas, 6 reversed
+day VAC 2018-12-14 0.4 h, 0 codas, 2 reversed
+day VAC 2018-12-16 0.4 h, 1 codas, 2 reversed
+day VAC 2019-02-05 1.1 h, 0 codas, 1 reversed
+day VAC 2019-02-06 3.1 h, 0 codas, 1 reversed
+day VAC 2019-02-07 1.9 h, 2 codas, 2 reversed
+day VAC 2019-02-08 1.5 h, 0 codas, 3 reversed
+day VAC 2019-02-26 8.4 h, 3 codas, 4 reversed
+day VAC 2019-02-27 1.5 h, 0 codas, 1 reversed
+day VAC 2019-03-25 4.2 h, 0 codas, 1 reversed
+day VAC 2019-03-28 6.5 h, 1 codas, 0 reversed
+day VAC 2019-04-04 8.8 h, 3 codas, 1 reversed
+day VAC 2019-04-05 5.4 h, 0 codas, 1 reversed
+day VAC 2019-04-07 6.1 h, 2 codas, 1 reversed
+day VAC 2019-04-22 0.4 h, 1 codas, 0 reversed
+day VAC 2019-04-24 0.8 h, 1 codas, 1 reversed
+day VAC 2019-04-25 2.3 h, 3 codas, 1 reversed
+day VAC 2019-04-28 3.4 h, 1 codas, 0 reversed
+day VAC 2019-06-11 0.8 h, 1 codas, 1 reversed
+day VAC 2019-06-13 2.3 h, 0 codas, 1 reversed
+day VAC 2019-06-15 3.8 h, 6 codas, 5 reversed
+day VAC 2019-06-24 2.3 h, 1 codas, 0 reversed
+day VAC 2019-06-25 2.3 h, 7 codas, 3 reversed
+day VAC 2019-06-26 4.6 h, 3 codas, 7 reversed
+day VAC 2019-06-27 2.7 h, 3 codas, 3 reversed
+day VAC 2019-06-28 3.1 h, 4 codas, 2 reversed
+day VAC 2019-07-01 2.3 h, 1 codas, 6 reversed
+day VAC 2019-07-02 3.4 h, 3 codas, 3 reversed
+day VAC 2019-07-03 1.5 h, 3 codas, 2 reversed
+day VAC 2019-07-04 2.7 h, 1 codas, 1 reversed
+day VAC 2019-07-05 0.8 h, 0 codas, 1 reversed
+day VAC 2019-07-07 2.7 h, 4 codas, 7 reversed
+day WIL 2019-11-19 1.1 h, 1 codas, 0 reversed
+day WIL 2020-01-02 1.1 h, 3 codas, 0 reversed
+day WIL 2020-01-03 1.1 h, 0 codas, 1 reversed
+encounters (first date: codas, reversed, files with a pair) {'2018-11-29': [18, 0, 1], '2019-04-06': [1, 0, 0], '2019-06-16': [0, 1, 0], '2019-10-03': [19, 2, 0], '2019-10-28': [29, 3, 0], '2020-01-02': [1, 0, 0], '2020-06-04': [2, 0, 0], '2020-08-10': [1, 0, 0]}
+BLE: 39 encounters, codas 71, reversed 6, sign-flip p = 0.0195
+files with two directions within 60 s: 1 of 762
+timing: 0 files on 0 encounters have two voices with 3 codas each
+timing: too few cases, not scored
+
+$ --plant
+60 files, 1272 codas planted, 0.628 found
+  level dB 15-20: 0.15 of 324
+  level dB 20-25: 0.64 of 320
+  level dB 25-30: 0.79 of 312
+  level dB 30-35: 0.94 of 316
+  clicks per s around 0-1: 0.50 of 12
+  clicks per s around 1-3: 0.75 of 306
+  clicks per s around 3-10: 0.65 of 596
+  clicks per s around 10-20: 0.50 of 336
+  clicks per s around 20-99: 0.32 of 22
+  both codas found when 0-1 s apart: 0.20 of 71
+  both codas found when 1-2 s apart: 0.33 of 73
+  both codas found when 2-4 s apart: 0.42 of 125
+  both codas found when 4-7 s apart: 0.45 of 203
+  both codas found when 7-10 s apart: 0.43 of 164
+
+$ --power
+presence, 30 encounters, share of the development rate 0%: 0.03 25%: 0.33 50%: 0.42 75%: 0.48 100%: 0.56
+presence, 63 encounters, share of the development rate 0%: 0.02 25%: 0.71 50%: 0.85 75%: 0.89 100%: 0.93
+timing, files 0% answered 25% answered 50% answered 75% answered 100% answered
+1 0.04 0.14 0.39 0.71 0.98
+2 0.04 0.25 0.66 0.96 1.00
+3 0.05 0.35 0.83 0.98 1.00
+5 0.04 0.48 0.97 1.00 1.00
+8 0.05 0.65 0.99 1.00 1.00
+12 0.06 0.82 1.00 1.00 1.00
+20 0.04 0.96 1.00 1.00 1.00

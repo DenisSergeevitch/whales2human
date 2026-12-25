@@ -1,0 +1,5 @@
+# Check the 13 early entries against actual signals
+
+The disjoint, same-elapsed comparison contains 13 early entries, all before click two. Three on March 2 have archived stereo in the earlier audio map, and three in sw090a001_5117 form a conspicuous repeated sequence. We already saw their timings, types, and some companion matches. This is post hoc validation of individual examples. No new sample or predictor selection.
+
+On the three archived overlaps, check both channels for exact shared samples at the recorded time shift, then use the same pulse screen as in the May test on the first two clicks of each series. Show clipping and the actual within/across correlations or failed peaks. For 6983–6985 determine whether the gaps and order also fit any partner-tag marks. Compare each observed B entry with the two-start B projection made beforehand, and the previous A–B lag. Show actual times and misses on all 13. Never upgrade timing similarity to confirmed identity. Avoid inferring who initiated the interaction.

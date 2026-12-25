@@ -1,0 +1,7 @@
+regime,shorter,longer,d_ms,feasible,best_at_crossing
+opt,1,2,11.8993,1,1
+opt,1,4,21.0148,1,0
+opt,2,4,28.1963,1,1
+con,1,2,20.7951,1,1
+con,1,4,30.853,1,0
+con,2,4,40.6657,1,1

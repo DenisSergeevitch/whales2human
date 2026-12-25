@@ -1,0 +1,86 @@
+page,disposition,cue_k,cue_n,cmp_k,cmp_n,reason,quote,first_disposition
+acceleration.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+alignment.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,no-summary
+approach-three.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+azores-turn.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+buzz-depth.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+buzz-direction.md,listener-2x2,30,258,21,153,,B started in 30 of 258 minutes after another A start (11.6%) and 21 of 153 after no new A start (13.7%),listener-no-two-group
+buzz-peaks.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+clan-depth.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+context.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,no-summary
+count-copy.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+count-order.md,out-of-scope,,,,,forecast of the same sequence from its own past counts; the page says it identifies no listener,,no-summary
+descent-command.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+dialogue-history.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,no-summary
+dive-state.md,out-of-scope,,,,,"the caller's own dive state, not a forecast about another animal",,listener-no-two-group
+duration-before-entry.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+duration.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,no-summary
+early-entry.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+fast-listener.md,listener-2x2,0,9,2,28,,the shallow tag wearer was at least 3 m deeper 20 seconds later in 0 of 9 fast cases and 2 of 28 slower ones,
+first-voice.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+fixed-starts.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,no-summary
+gap-change.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+gulf-ascent.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+identity-reply.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+later-repertoire.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,no-summary
+latest-gap.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+level-delay.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups; borderline, because the test is about which tag a possible reply reached first",,no-summary
+listener-tempo.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+local-turn.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+masked.md,out-of-scope,,,,,"reconstruction of a hidden coda from the codas before and after it, not a forecast; borderline, because the added information is other voices",,
+matched-reply.md,listener-2x2,192,243,180,223,,at least 192 of 243 after a match and at least 180 of 223 after a mismatch,listener-no-two-group
+mid-buzz.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+newborn-contact.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+next-click-mark.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,no-summary
+next-role-agreement.md,out-of-scope,,,,,"annotator agreement, not a forecast about another animal",,
+next-turn.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+offbeat.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+one-click-left.md,out-of-scope,,,,,"forecast of how the same voice's own sequence ends, not a forecast about another animal (wrongly counted as a listener test until the second review)",,listener-no-two-group
+overlap.md,listener-2x2,12,24,12,24,,The next gap broke pace in 12 of 24 overlapping cases and in the same 12 of 24 matched controls,
+partner-shape.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,no-summary
+pitch-delay.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+positive-control.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+pulse-repeat.md,out-of-scope,,,,,caller-label reliability,,
+pulse-turn-5s.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+pursuit-rate.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+rapid-invitation.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+recipient-clock.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+recipient-pace.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+recipient-pitch.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+recipient-turn.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+regional-rhythm.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,no-summary
+regular-time.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+regularity.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+remote-voice.md,out-of-scope,,,,,caller identification rule,,no-summary
+repeated-buzz.md,listener-2x2,85,560,44,272,,whale reversed in 85 of 560 cases after a repeat (15.2%) and 44 of 272 without one (16.2%),no-summary
+resurfacing.md,listener-2x2,24,42,0,9,,Submerged tag wearers returned to the top 10 m within three minutes after 24 of 42 slower openings and 0 of 9 fast openings assigned to another voice,
+return-at-two.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+return-competition.md,listener-2x2,93,115,548,1136,,"the last other role B came next in 93 of 115 cases (81%). When at least one second had passed since A began, B came next in 548 of 1,136 (48%)",no-summary
+return-deadline.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,no-summary
+role-one.md,out-of-scope,,,,,what a role number means,,
+search-time.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,no-summary
+sensor-shape.md,out-of-scope,,,,,spectral source attribution,,
+shared-foraging.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,no-summary
+sixth-click.md,listener-2x2,20,57,37,289,,"the next voice also had a sixth in 20/57 pairs (35%), compared with 37/289 (13%) otherwise",
+size-reply.md,listener-2x2,11,41,94,226,,wearer started within 3 s after 11 of 41 larger-caller codas and 94 of 226 smaller-caller codas,no-summary
+sparring-level.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+sparring-tempo.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+spectral-change.md,out-of-scope,,,,,caller identification rule,,
+sustained-lead.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,no-summary
+syntax.md,out-of-scope,,,,,"timing rule inside one coda, forecast is of the same voice",,no-summary
+target-clock.md,out-of-scope,,,,,measures how a timing screen selects cases,,
+third-click.md,listener-no-two-group,,,,,"forecast of another voice's third click from the first voice's timing; summary reports an error-metric change, not two groups (wrongly out of scope until the second review)",,out-of-scope
+third-gap.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,no-summary
+thirdvoice.md,listener-2x2,29,56,48,132,,"another role came next more often when the first two starts were close (29/56, 52%) than when they were farther apart (48/132, 36%)",
+three-click-pitch.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,no-summary
+timing-risk.md,listener-2x2,94,275,65,234,,"An unusual interval in A preceded more large errors in predicting B's next click (94/275, 34%, versus 65/234, 28%)",
+trio-choice.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+trio-effort.md,listener-2x2,44,96,53,96,,companion closer in depth gave 44 correct predictions in 96 (45.8%). An even choice expects 48. The same rule after matched minutes without a marked buzz got 53 right (55.2%),no-summary
+turn-length.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+two-tags.md,out-of-scope,,,,,source attribution: both tags on one whale,,
+type-switch.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+vertical-order.md,out-of-scope,,,,,travel-time check on an assignment,,
+vertical-pace.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,
+vowel-move.md,listener-no-two-group,,,,,"summary reports an error-metric change or a single proportion, not two groups",,no-summary
+waveforms.md,out-of-scope,,,,,"duplicate audio between files, not a forecast about another animal",,no-summary
+window-timing.md,out-of-scope,,,,,file-format artefact in the ending forecast,,

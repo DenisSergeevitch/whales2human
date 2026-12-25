@@ -1,0 +1,11 @@
+116 callers, 116 found again at the same moment
+still a row when every click is moved: 0.18 on average, under a quarter of the trials for 72% of the callers
+begins earlier with fainter clicks: 34% of the callers, by more than 30 s for 12%; middle 0.0 s
+both rows hold up (moved clicks break them): 6 of 32, 8.9 by chance, p 0.924
+some row does not: 12 of 24, 6.4 by chance, p 0.011
+with the earlier beginnings: 19 of 56, 15.3 by chance, p 0.159
+callers 15 to 40 degrees apart: 0 of 11, 2.8 by chance; the others 18 of 45, 12.5 by chance
+close pairs listed 100% as often: NOT ANSWERED, at most 22% answer
+close pairs listed 86% as often: NOT ANSWERED, at most 27% answer
+close pairs listed 75% as often: undecided, at most 32% answer
+close pairs listed 60% as often: undecided, at most 40% answer

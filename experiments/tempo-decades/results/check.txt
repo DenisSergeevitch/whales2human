@@ -1,0 +1,5 @@
+Caribbean 1+1+3  years 18  -3.3% per decade  p 0.2754
+Caribbean even   years 20  -2.3% per decade  p 0.5917
+Balearic         years 15  -3.3% per decade  p 0.5372
+Hellenic         years  7  -6.2% per decade  p 0.7206
+Pacific          years 60  -3.7% per decade  p 0.1274

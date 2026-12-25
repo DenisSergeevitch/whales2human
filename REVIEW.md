@@ -10,6 +10,12 @@ The maintainer opens [all pending PRs](https://github.com/DenisSergeevitch/whale
 4. Check [DISCOVERY_REVIEWS.md](DISCOVERY_REVIEWS.md), LOG.md and SOURCES.md against [the merge requirements](AGENTS.md#what-must-change-in-every-merged-pr). Verify the date, PR link and owner. Check that the README discovery table reflects any changed findings and that the [progress bar](AGENTS.md#the-translation-progress-bar) moved only for a check the evidence passes or withdraws. Keep dated notes in the review history, even when no finding changed. Hold submissions with missing credit or unsupported claims. A well-evidenced negative is eligible.
 5. Approve only the reviewed revision. Merge that PR alone. Confirm the change landed on `main` and re-evaluate the next PR against the new state. If the branch changed, review the new commit first. Preserve contributor credit.
 
+## When only shared records conflict
+
+Keep the three [required records](AGENTS.md#what-must-change-in-every-merged-pr) in each PR. If two branches independently add entries to the same log or index, the maintainer can combine them during review. Contributors can leave an otherwise unchanged branch alone. Check that both entries appear once under the right headings, earlier history survives and the contributor's analysis is unchanged. Review the exact combined result against current `main` before merging.
+
+If both sides change the same claim or credit, or the conflict touches research files, identify the disputed edit for the author. The [fragment pilot](tools/ledger-pilot.md) includes a read-only preflight. A fragment alone does not replace a required record.
+
 ## Optional agent handoff
 
 The maintainer may give the following instruction to an agent with repository access for a single review session.
