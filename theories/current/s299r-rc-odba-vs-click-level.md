@@ -1,6 +1,6 @@
-# T-2980 · Higher dynamic body acceleration (ODBA) predicts lower tag-recorded click levels in baseline regular click trains (`S299R`)
+# T-2980 · Apparent ODBA–click-level association in `S299R` is not supported once unreliable short/high-rate trains are removed
 
-- **Verdict:** `LOCOMOTOR_COUPLED_LEVEL` (Stage 3; zero listener claim)
+- **Verdict:** Frozen rule label `LOCOMOTOR_COUPLED_LEVEL` — **association is not supported once unreliable trains are removed** (Stage 3; zero listener claim; post hoc removal of `412` detector-unreliable trains per Isojunno et al. 2021 §2.3/§3.1 and [T-316](https://github.com/DenisSergeevitch/whales2human/pull/316) collapses `P1` from `-4.423 dB` to `-1.38 dB`, `6/11` neg, `p = 0.30`, and `G1` to `-0.77 dB`, `4/9`, `p = 0.43`)
 - **PR:** [#2980](https://github.com/DenisSergeevitch/whales2human/pull/2980)
 - **Frozen plan:** [`experiments/s299r-rc-odba-vs-click-level/plan.md`](../../experiments/s299r-rc-odba-vs-click-level/plan.md)
 - **Scorer & independent verifier:** [`score.py`](../../experiments/s299r-rc-odba-vs-click-level/score.py) · [`check.py`](../../experiments/s299r-rc-odba-vs-click-level/check.py) (pure Python stdlib, max diff `8.775e-13`)
@@ -8,7 +8,7 @@
 
 ## Plain-language summary
 
-When a sperm whale accelerates or maneuvers harder (higher dynamic body acceleration, `odba_rms`), do its regular search clicks get louder or softer on the whale-borne tag (`zpeak0`, dB)? Across `11` strictly pre-exposure baseline day-clusters (`2,214` unclipped `RC` trains) in `S299R`, after controlling for depth (`depth_km`), vertical speed (`vspeed_mean`), body pitch (`pitch_mean`), and click pace (`ln(ICI_med)`), higher `ln(odba_rms)` strongly predicts **lower** tag-recorded click levels: **`b_cluster = -4.423 dB`** per unit `ln(odba_rms)` (`9/11` clusters negative, exact `2^11` `p_cluster = 0.0215`, `500`-shift `p_shift = 0.0020`, 95% cluster-bootstrap CI `[-7.185, -1.379] dB`). The negative slope persists in deep foraging (`depth_mean >= 200 m`, `G1`: `-4.171 dB`, `p_cluster = 0.0332`), when clipped rows are included (`G3`: `-4.091 dB`, `p_cluster = 0.0181`), and across all unclipped `BP` rows (`G4`: `-4.794 dB`, `11/12` negative, `p_cluster = 0.0034`). Crucially, replacing `ln(odba_rms)` with fluke stroke rate (`fluken / duration`, `G2`) yields a non-significant **positive** trend (`+19.903 dB/(stroke/s)`, `7/11` positive, `p_cluster = 0.0811`), showing that the click-level drop is specific to high-amplitude ODBA maneuvering rather than steady fluking cadence.
+Does whole-train dynamic body acceleration (`odba_rms`) independently predict the **off-axis apparent level of the first click in each train (`zpeak0`, dB)** on pre-sonar unclipped (`zpeak0 < 187.9 dB`) regular click trains in `S299R`? Under the frozen unfiltered plan (`P1`, `11` day-clusters, `2,214` trains), higher `ln(odba_rms)` yields **`b_cluster = -4.423 dB`** (`9/11` negative, exact `p_cluster = 0.0215`, `p_shift = 0.0020`, 95% CI `[-7.185, -1.379] dB`), with similar slopes in `G1` (`>= 200 m`: `-4.171 dB`, `p = 0.0332`), `G3` (incl. clipped: `-4.091 dB`), and `G4` (all-`BP`: `-4.794 dB`), while fluke stroke rate (`G2`) is non-significant (`+19.903`, `p = 0.0811`). **However, post hoc review shows that this apparent negative association is carried by detector-unreliable trains:** Isojunno et al. (2021, §2.3, §3.1) removed regular trains with `< 5` clicks or `> 5` clicks/s, and [T-316](https://github.com/DenisSergeevitch/whales2human/pull/316) flagged the same trains (`> 5` clicks, `<= 5/s`). Those `412/2,214` unreliable trains have much lower first-click levels (median `157.4 dB` vs. `177.7 dB`) and much higher ODBA (median `2.58` vs. `1.39`). Removing them collapses `P1` to **`-1.38 dB`** (`6/11` negative, `p = 0.30`) and `G1` to **`-0.77 dB`** (`4/9`, `p = 0.43`; authors' cut gives `p = 0.33` and `0.72`). Thus, despite meeting the frozen rule label on unfiltered rows, the ODBA–click-level association is **not supported once unreliable trains are removed**.
 
 ## Observed results vs. guards
 
@@ -22,10 +22,17 @@ All rows are deduplicated on `(ind, sfromtot)` (keeping first), restricted to `F
 | **`G3` (incl. clipped)** | Partial OLS on `ln(odba_rms)`, all `zpeak0` (incl. `>= 187.9 dB`) | 12 | 2,905 | `-4.091 dB` | `0.0181` | `0.0020` | `2/12` | `[-6.676, -1.428]` |
 | **`G4` (all-`BP` unclipped)** | Partial OLS on `ln(odba_rms)`, unclipped, all `BP` rows | 12 | 3,729 | `-4.794 dB` | `0.0034` | `0.0020` | `1/12` | `[-6.829, -2.644]` |
 
+### Post-Hoc Detection-Reliability Check (Added 2026-12-25 After Review)
+
+*Chosen after seeing the frozen results above:* `score.py` applied no click-count or click-rate reliability filter. Isojunno et al. (2021, §2.3, §3.1) excluded regular trains with `< 5` clicks or `> 5` clicks/s where the detector is unreliable, and [T-316](https://github.com/DenisSergeevitch/whales2human/pull/316) applied `> 5` clicks and `<= 5` clicks/s:
+- `412` of the `2,214` `P1` trains fail the `T-316` screen. They have median `zpeak0 = 157.4 dB` (vs. `177.7 dB` for reliable trains) and median `odba_rms = 2.58` (vs. `1.39` for reliable trains).
+- Removing those `412` trains collapses `P1` to **`-1.38 dB`** (`6/11` clusters negative, `p = 0.30`) and `G1` (`>= 200 m`) to **`-0.77 dB`** (`4/9` negative, `p = 0.43`).
+- Applying the source authors' exact cut (`>= 5` clicks, `<= 5` clicks/s) gives the same null (`p = 0.33` for `P1`, `p = 0.72` for `G1`).
+
 ## Strongest limitation & next decisive test
 
-- **Strongest limitation:** `zpeak0` is a whale-borne tag received level rather than a calibrated far-field on-axis source level; high `odba_rms` during sharp body turns, prey-pursuit rolling, or tag-position shifts could attenuate the backward-propagating click path to the suction-cup hydrophone without necessarily lowering forward on-axis source level, and `G2` (`fluken / duration`) does not share the negative sign.
-- **Next decisive test:** Separate genuine source-level reduction during prey-approach maneuvering from tag-orientation attenuation by testing whether `zpeak0` drops with `odba_rms` specifically before buzz transitions (`nextLabel == 'BUZZ'`) vs. non-buzz trains, or by measuring on-axis source levels on an external multi-hydrophone array.
+- **Strongest limitation:** First, the unfiltered frozen result is driven by `412` detector-unreliable short/high-rate trains (`< 5` clicks or `> 5` clicks/s); removing them eliminates the association (`p = 0.30`). Second, `zpeak0` measures only the **off-axis apparent level of the first click** in each train, whereas `odba_rms` averages over the **entire train**; and a non-significant `G2` (`p = 0.0811`) cannot separate maneuvering from fluking.
+- **Next decisive test:** Pre-register a test on reliable trains (`>= 5` clicks, `<= 5/s`) using click-by-click calibrated far-field levels paired with synchronous instantaneous ODBA at each click's timestamp.
 
 ## Reproduction
 
