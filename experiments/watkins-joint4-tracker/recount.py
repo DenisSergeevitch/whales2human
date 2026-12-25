@@ -417,7 +417,7 @@ def run_v0_base(sep_mod: Any, x0: np.ndarray, x1: np.ndarray, fs: int) -> dict[s
 
 
 def trust_gate_2952(t: np.ndarray, tracks: list[tuple[np.ndarray, np.ndarray]]) -> dict[str, Any]:
-    """Exact #2952 pairwise trust gate (c_dom >= 10, c_dom > c_opp, R_asym >= 2.0, R_ctrl >= 2.0).
+    """Plan-only approximation to the #2952 pairwise trust gate (c_dom >= 10, c_dom > c_opp, R_asym >= 2.0, R_ctrl >= 2.0).
 
     Evaluates cross-track click pairs (i, j) with dt = t_j - t_i in [2, 60] ms:
     - dom: physical non-ref u-collision |(t_j + d_j) - (t_i + d_i)| <= 0.8 ms
@@ -1458,7 +1458,7 @@ def align_trains_2846(
 
         if len(cand_lags) < 5:
             continue
-        # Cluster candidate lags on a 0.5 ms grid
+        # Cluster candidate lags on a 0.1 ms grid (4 decimal places in seconds)
         grid = np.unique(np.round(np.asarray(cand_lags, dtype=np.float64), 4))
         best_cnt = 0
         best_lag = 0.0
