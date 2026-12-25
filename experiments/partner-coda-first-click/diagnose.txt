@@ -16,4 +16,6 @@ held out C: total +0.133 bits; C30=1 bins +0.997; C30=0 bins -0.864
 
 Elapsed-band matched: observed first clicks in C30 bins 5, expected 0.92
 Elapsed band x listener depth band (50 m) matched: expected 0.49 over 111 of 111 cue bins with a no-cue match
+Within 60 s of a partner excerpt, elapsed x depth matched: observed 5, expected 0.18 over 97 of 111 cue steps with a match; no-cue steps there 170, events 2
+Dives at risk whose first click fell in a dropped step: 9
    cue dives 7 with first click in a cue bin 5
