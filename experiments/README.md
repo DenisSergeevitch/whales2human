@@ -6,6 +6,19 @@
 
 [Faster calling and the next 20 seconds](../theories/failed/eight-onsets.md#replay) · [Plan](eight-onsets/plan.md) and [checks](eight-onsets/notes.md).
 
+## T-2931 · Scaling of relative coda duration variability with click count across 3 oceans
+
+[Results](../theories/current/cross-ocean-coda-duration-cv.md) · [Plan](cross-ocean-coda-duration-cv/plan.md) · [Scorer](cross-ocean-coda-duration-cv/score.py) · [Independent stdlib check](cross-ocean-coda-duration-cv/check.py).
+Requires Python 3.11+ with NumPy (`score.py`) and pure Python stdlib (`check.py`), plus pinned external `pacific_coda_data.csv` (`S02`), `med.csv` (`S782M`), `DominicaCodas.csv` (`S01`), and `S19A.csv` (`S19A`) in `$D` (seed `20261224`):
+
+```sh
+python3 -I experiments/cross-ocean-coda-duration-cv/score.py --self-test
+python3 -I experiments/cross-ocean-coda-duration-cv/score.py --data-dir "$D" --json-out "$D/t2931.json"
+python3 -I experiments/cross-ocean-coda-duration-cv/check.py --data-dir "$D" --score-json "$D/t2931.json"
+```
+
+Expect `VERDICT: COHERENT_TEMPO_SCALING`, `S02` `+0.2157` (`p(-0.5)=0.0001`, 80 d), `S01` `+0.9059` (`p(-0.5)=0.0039`, 9 d), `S782M` `clean` `+0.2502` (5 d), and `check.py PASSED` (`12` cohorts, max abs diff `1.221e-15 < 1e-9`).
+
 ## Paired delay
 
 [T-2665 result](../theories/failed/paired-delay.md) · [Frozen plan](paired-delay-plan.md) · [Japan archive replay](paired-delay-archive.md)
