@@ -177,7 +177,7 @@ If the answer is "does not repeat", the pages are cleared of this fault and noth
 
 ## The table in this folder
 
-[gulf-5min.csv.xz](gulf-5min.csv.xz) (679 kB) holds, for each recorder, day and kind, the 288 click counts, empty where not recorded. It was made from the two CC0 archives by `gulf.py table`. So counts, trials and score can be repeated from this folder alone, without the 50 MB of downloads. Size labels, seconds kept and all other kinds are not in it.
+*(Taken out after the review, see the [notes](#notes-after-the-score-25-december-2026).)* `gulf-5min.csv.xz` (679 kB) holds, for each recorder, day and kind, the 288 click counts, empty where not recorded. It was made from the two CC0 archives by `gulf.py table`. So counts, trials and score can be repeated from this folder alone, without the 50 MB of downloads. Size labels, seconds kept and all other kinds are not in it.
 
 ## Commands
 
@@ -194,3 +194,5 @@ python3 -I gulf.py table R4.x267.180.0012.zip R6.x805.000.0016.zip gulf-5min.csv
 - Rules and program were not changed. The score was run once with the program of commit `2516def44`. Result: [T-2833](../../theories/failed/gulf-dolphin-masking.md).
 - "Clicks grouped, each group named by a trained network" is taken from other papers of the same group. The readme of the dolphin list says only "a combination of automated methods and manual review".
 - The answer is "does not repeat", so the second step was not run.
+- **The table is no longer in this folder.** The section [above](#the-table-in-this-folder) says that `gulf-5min.csv.xz` is here. It was, up to commit `0204a537b`. This project keeps data sets out of the repository, so it was taken out after the review. The `table` command makes it again from the two open archives, with the checksum in [inputs.sha256](inputs.sha256). Nothing in the score depends on this.
+- After the review the page also gives the losses by recorder *and* dolphin clicks. That split was not planned. See [recheck.py](recheck.py) and [its output](results/recheck.txt).
