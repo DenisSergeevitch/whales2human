@@ -1,0 +1,39 @@
+row,question,planned,p,limit,sides,direction,recordings,passed,why
+23,reply,yes,.7381,none,one,opposite,moored,undecided,R1
+34,listener,yes,.49,none,two,unclear,moored,yes,foretold: no difference; so no direction
+93,reply,yes,.0001,none,unclear,predicted,dominica,no,R2
+93,method,yes,.0002,none,unclear,predicted,dominica,yes,both readers
+94,listener,yes,.20,none,two,predicted,dominica,undecided,plan: two-sided
+94,own,yes,.50,none,unclear,unclear,dominica,no,second plan of the row
+158,listener,yes,.265,none,one,opposite,norway,no,frozen plan on the page
+185,listener,yes,.207,none,one,unclear,dominica,undecided,p counts shifts that do as well
+260,listener,yes,.009,none,two,opposite,clicks,no,both directions were read
+272,reply,yes,.19,none,two,predicted,pacific,no,R1; two-sided by its own error (z 1.3)
+272,reply,yes,.15,none,two,unclear,pacific,no,R1; two-sided by its own error (z 1.5)
+272,reply,yes,.010,none,one,predicted,pacific,yes,R1; one-sided by its own error (z 2.3)
+274,reply,yes,.73,none,two,unclear,pacific,undecided,R1
+284,listener,yes,.109,none,one,predicted,clicks,undecided,R3
+355,reply,yes,.904,none,one,opposite,moored,undecided,R1
+373,listener,yes,.13,none,unclear,unclear,norway,no,three planned tests
+373,listener,yes,.22,none,one,predicted,norway,no,plan: one-sided
+373,listener,yes,.47,none,unclear,unclear,norway,no,three planned tests
+381,listener,yes,.002,none,one,predicted,dominica,no,plan: one-sided for fewer; which a hold foretells too
+391,listener,yes,1.00,none,one,opposite,dominica,no,a pause in hunting is a move
+391,reply,yes,.297,none,one,predicted,dominica,no,R1
+414,reply,yes,.37,none,two,unclear,pacific,no,R1
+420,alike,yes,.002,none,one,predicted,moored,undecided,plan: they end together; no order
+90,reply,yes,.27,none,two,predicted,dominica,no,plan: two-sided
+237,alike,yes,.030,none,two,opposite,dominica,no,starts together; no order
+238,alike,yes,.0001,none,unclear,predicted,dominica,yes,starts together; no order
+239,reply,yes,.029,none,two,predicted,dominica,yes,R4; page: two-sided
+278,reply,yes,.16,none,unclear,predicted,dominica,no,the row asks if replies are needed
+289,reply,yes,.456,none,one,opposite,dominica,no,R3
+330,reply,yes,.80,none,one,unclear,dominica,no,smallest p of several kinds counted against chance
+360,reply,yes,.937,none,one,opposite,dominica,no,frozen plan on the page
+397,reply,yes,.40,none,two,unclear,dominica,no,row: more often or less often
+408,reply,yes,.6540,none,one,opposite,moored,no,R1; one-sided by its own error
+408,reply,yes,.3700,none,two,predicted,moored,no,R1; two-sided by its own error
+408,reply,yes,.8620,none,two,opposite,moored,no,R1; two-sided by its own error
+442,method,yes,.26,none,one,predicted,norway,undecided,a ping is no whale
+177,listener,no,.053,none,one,predicted,dominica,undecided,review: the first value of T-426 which row 178 corrects; R4
+303,listener,no,.001,none,one,predicted,clicks,no,review: p counts second whales that left before the first click; the rule had no limit on p

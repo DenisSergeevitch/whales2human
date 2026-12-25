@@ -1,0 +1,35 @@
+animal,page,used,reason
+Greylag geese,T-2755 goose-answer,scale,"first question (nearest neighbour), without the five neighbours that turned out to be kin"
+Greylag geese,T-2755 goose-answer second question,no,"the common call or the loud call, no silence to compare with; undecided on its page"
+African penguins,T-2765 penguin-answer,scale,had the comers answered already? against groups still waiting
+Chacma baboons,T-2763 grunt-yardstick,scale,the caller's friendly act and the other's friendly act
+Chacma baboons,T-2763 grunt-yardstick giving way,no,its page says that the line is made by a trap: a grunt also means that she is still there
+Olive baboons,T-2763 grunt-yardstick,size only,the table does not name the first act of a silent approach; the published odds x1.59 serve as a size
+Bonobos,T-2745 ape-call-forecast,scale,yelp against peep; the table has no silence
+Meerkats,T-2406 meerkat-control,scale,"two or more others gave move calls, 15 m"
+Meerkats,T-2629 voice-or-mover,scale,planned row
+Goats,T-2741 goat-calls,scale,"its yes-or-no row (a companion comes 10 m nearer); its main measure is in metres"
+Humpback whales,T-2746 leap-follow,scale,a leap or slap is a sound that can be seen; planned row
+Humpback whales,T-2408 humpback-reply,counts only,clear callers; five groups in few days
+Humpback whales,T-2573 hump-answer,no,its page withdrew the claim because the callers were unresolved
+Humpback whales,T-2689 twain-matching,no,"one whale, the measure is a waiting time"
+Minke whales,T-2687 boing-answer,counts only,planned row; its stronger row was chosen after the score
+Bryde's whales,T-2751 bryde-wait,counts only,"planned row; its page says that lost calls would look the same"
+People,T-2499 goodbye-control,counts only,telephone calls; who listens and who speaks is known
+People,T-1419 T-1533 T-2374 T-2469 (meetings and map task),no,"scores of a whole forecast or of nods, no counts with and without a call"
+Lapwings,T-2758 relief-call,no,"a draft. The people who made the data ask to be contacted before substantial use, so the track is only named as pending"
+Jackdaws,T-2682 jackdaw-clock,no,"nobody knows which bird calls; the measure is a trend of loudness"
+Fruit bats,T-2675 bat-listener-names and T-1936,no,"asks whom a call names, or counts were not on a public plan"
+Bottlenose dolphins,T-2537 dolphin-buttons,no,"both animals act together and the table does not say who whistled"
+Bottlenose dolphins,T-2555 who-calls,no,"the measure is a time in seconds, every trial has a call"
+Bottlenose dolphins,T-2526 T-2507 T-2653,no,"tempo, whistle rate, or callers not known as animals"
+Killer whales,T-2747 orca-overlap and T-2592,no,"kinds of overlapping calls; a playback measured in speed"
+Tree frogs,T-2688,no,"timing of single calls, no counts with and without"
+Goose-beaked and sperm whales,T-2750 and T-2544,no,"the cue is a move, not a call"
+Sperm whales,T-2357 answering-alone and T-2538,no,"a rate of joint starts, not a yes or no after a call"
+Sperm whales,T-2642 largest-hidden-effect,quoted,"its own upper limits, by planted answers; the closest page"
+Sperm whales,T-2663 playback-size,quoted,"a design, no answers of whales"
+Sperm whales,T-2103 reply-power,quoted,"power of 20 retired reply tests for a cue that varies in strength"
+Sperm whales,T-128 voice-quorum,quoted,"21 moments, none followed by a dive, 0.7 expected"
+Sperm whales,T-2038 T-2122 T-2619 (slow clicks),no,"before against after, or how many callers; not with against without"
+Sperm whales,45 tests in whales.csv,supply,"cue a call of another whale, next act of the listener yes or no, counts with and without"
