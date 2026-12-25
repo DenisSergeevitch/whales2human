@@ -9,6 +9,9 @@ That later hunt told more, 47 m per 100 m. The one just heard told nothing on th
 A cue that works better before it exists is not a cue.
 The other 47 dives have no later hunt to compare. There the hunt just heard did tell more than chance (54 m against 20 m, p = .003), so [this check cannot speak for them](#the-other-47-dives).
 
+*Added 2026-12-24 ([#2678](https://github.com/DenisSergeevitch/whales2human/pull/2678)):* [that argument is weaker than it looks](../current/unheard-control.md). Made-up whales that do listen, with a pull of 0.2, still have the next hunt ahead in 56% of worlds, because both whales share a drift.
+The *size* of the gap, which is rare even without listening, does speak against listening. With the drift in the model the pull on these ten dates is −0.07, but +0.19 without 2 March 2015. The verdict stays.
+
 **What is left is a depth the two whales share.** They go shallower or deeper together over the hours. Allow each day a steady drift and the latest hunt
 no longer stands out (p = .16). Food at a common depth, or whales that keep together below, would both do this. We cannot tell which.
 

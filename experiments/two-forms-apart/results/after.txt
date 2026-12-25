@@ -1,0 +1,50 @@
+1. Do any two kinds of call keep apart like this? K for pairs of the authors' types with 30 calls or more and 5 days or more
+  east: 19 pairs, middle K +0.21
+    49 and 61 +0.74 (7 days, pace 2.1 times), 49 and 82 +0.69 (9 days, pace 1.5 times), 47 and 61 +0.69 (7 days, pace 2.4 times), 54 and 61 +0.56 (6 days, pace 1.6 times), 47 and 82 +0.54 (12 days, pace 1.6 times), 47 and 71 +0.41 (10 days, pace 1.6 times), 49 and 71 +0.35 (10 days, pace 1.5 times), 49 and 62 +0.24 (6 days, pace 1.4 times), 47 and 54 +0.24 (9 days, pace 1.5 times), 47 and 62 +0.21 (7 days, pace 1.6 times), 54 and 62 +0.21 (7 days, pace 1.0 times), 54 and 71 +0.16 (8 days, pace 1.1 times), 54 and 82 +0.13 (6 days, pace 1.1 times), 47 and 49 +0.12 (17 days, pace 1.1 times), 49 and 54 +0.10 (9 days, pace 1.4 times), 62 and 71 +0.05 (7 days, pace 1.0 times), 44 and 54 +0.02 (5 days, pace 1.5 times), 62 and 82 +0.01 (6 days, pace 1.0 times), 71 and 82 -0.01 (10 days, pace 1.0 times)
+    the more two types differ in pace, the more they keep apart: rank correlation +0.77, p 0.003
+  west: 22 pairs, middle K +0.56
+    33 and 41 +0.90 (7 days, pace 1.6 times), 41 and 46 +0.82 (7 days, pace 2.1 times), 33 and 42 +0.81 (10 days, pace 1.4 times), 41 and 43 +0.75 (8 days, pace 1.6 times), 33 and 45 +0.75 (8 days, pace 1.6 times), 42 and 46 +0.73 (12 days, pace 1.8 times), 31 and 45 +0.71 (9 days, pace 1.3 times), 45 and 46 +0.69 (11 days, pace 2.0 times), 43 and 61 +0.65 (6 days, pace 1.6 times), 31 and 42 +0.63 (11 days, pace 1.2 times), 31 and 41 +0.61 (8 days, pace 1.4 times), 33 and 46 +0.51 (8 days, pace 1.3 times), 43 and 45 +0.49 (15 days, pace 1.5 times), 31 and 43 +0.49 (13 days, pace 1.1 times), 42 and 43 +0.47 (16 days, pace 1.4 times), 41 and 42 +0.47 (9 days, pace 1.2 times), 41 and 45 +0.46 (8 days, pace 1.1 times), 31 and 46 +0.41 (9 days, pace 1.5 times), 33 and 43 +0.39 (11 days, pace 1.0 times), 31 and 33 +0.30 (8 days, pace 1.2 times), 43 and 46 +0.30 (16 days, pace 1.3 times), 42 and 45 +0.19 (13 days, pace 1.1 times)
+    the more two types differ in pace, the more they keep apart: rank correlation +0.75, p 0.001
+2. The other calls in the files of the 14 days: do they go with the form?
+  day 101 file 1: mixed 1/3, longer calls 30, first two gaps 110 ms
+  day 101 file 2: mixed 2/4, longer calls 21, first two gaps 97 ms
+  day 102 file 2: close 5/0, longer calls 0
+  day 102 file 9: close 6/0, longer calls 1
+  day 102 file 10: slow  0/4, longer calls 1
+  day 103 file 1: close 3/0, longer calls 4, first two gaps 87 ms
+  day 103 file 2: close 5/0, longer calls 20, first two gaps 149 ms
+  day 103 file 3: slow  0/7, longer calls 3, first two gaps 237 ms
+    -> first two gaps of longer calls, files of the close form 118 ms, of the slow form 237 ms
+  day 104 file 1: slow  0/4, longer calls 6, first two gaps 190 ms
+  day 104 file 2: close 7/0, longer calls 11, first two gaps 112 ms
+  day 104 file 3: slow  0/13, longer calls 2, first two gaps 445 ms
+    -> first two gaps of longer calls, files of the close form 112 ms, of the slow form 318 ms
+  day 108 file 1: mixed 4/3, longer calls 0
+  day 108 file 2: close 8/0, longer calls 7, first two gaps 74 ms
+  day 108 file 3: close 49/2, longer calls 50, first two gaps 126 ms
+  day 113 file 1: slow  0/22, longer calls 0
+  day 113 file 2: close 8/0, longer calls 1
+  day 74 file 1: close 6/0, longer calls 10, first two gaps 87 ms
+  day 74 file 2: close 24/5, longer calls 11, first two gaps 150 ms
+  day 77 file 2: close 3/0, longer calls 4, first two gaps 83 ms
+  day 77 file 5: slow  0/7, longer calls 5, first two gaps 390 ms
+    -> first two gaps of longer calls, files of the close form 83 ms, of the slow form 390 ms
+  day 82 file 1: close 10/0, longer calls 11, first two gaps 72 ms
+  day 82 file 2: mixed 2/4, longer calls 18, first two gaps 174 ms
+  day 84 file 2: mixed 14/5, longer calls 21, first two gaps 95 ms
+  day 84 file 3: close 5/0, longer calls 3, first two gaps 193 ms
+  day 84 file 4: close 6/0, longer calls 0
+  day 84 file 5: mixed 16/6, longer calls 6, first two gaps 128 ms
+  day 91 file 1: slow  0/7, longer calls 12, first two gaps 340 ms
+  day 91 file 2: mixed 4/15, longer calls 33, first two gaps 363 ms
+  day 91 file 3: close 9/0, longer calls 4, first two gaps 241 ms
+    -> first two gaps of longer calls, files of the close form 241 ms, of the slow form 340 ms
+  day 94 file 1: close 9/0, longer calls 8, first two gaps 108 ms
+  day 94 file 3: mixed 1/3, longer calls 3, first two gaps 183 ms
+  day 96 file 4: close 5/0, longer calls 0
+  day 96 file 5: close 6/0, longer calls 0
+  day 96 file 7: slow  0/4, longer calls 10, first two gaps 131 ms
+  day 98 file 1: close 14/0, longer calls 7, first two gaps 77 ms
+  day 98 file 2: mixed 24/8, longer calls 90, first two gaps 73 ms
+  files with over 80% of one form: {'mixed': 9, 'close': 19, 'slow': 8}
+  longer calls open more slowly in the files of the slow form on 4 of 4 days

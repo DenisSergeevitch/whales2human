@@ -1,0 +1,7 @@
+3472 calls of T-1752, 78 not in S19A and placed by time
+sw061b00, 37 conversations under one file name: 37 conversations; numbers of the other whales run 2, 3, ... without a gap in 37; in 22 with two or more, the lower number starts first in 45 of 51 pairs
+all other files: 232 conversations; numbers of the other whales run 2, 3, ... without a gap in 224; in 61 with two or more, the lower number starts first in 128 of 143 pairs
+files that hold several conversations: {'sw061b002': 3, 'sw061b003': 31, 'sw061b004': 3, 'sw100b003': 3}
+by file name: 245 voices, 2971 steps, 3164 pairs, 2390 on 2 March 2015 in 13 units, largest [('sw061b003', 1983), ('sw061b002_14375', 164), ('sw061b002', 91)]; by date {'sw061': 2390, 'sw078': 122, 'sw085': 193, 'sw090': 127, 'sw091': 51, 'sw100': 103, 'sw106': 58, 'sw133': 61}
+by conversation: 302 voices, 2866 steps, 1590 pairs, 826 on 2 March 2015 in 31 units, largest [('sw061b002_14375:24', 164), ('sw061b003:28', 134), ('sw061b002:27', 61)]; by date {'sw061': 826, 'sw078': 122, 'sw085': 193, 'sw090': 127, 'sw091': 51, 'sw100': 93, 'sw106': 58, 'sw133': 61}
+by file name, steps that run from one conversation into another: 81 of 2971; pairs with such a step 1554 of 3164

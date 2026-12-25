@@ -1,0 +1,24 @@
+none ground+year {'not at the published size': 44.5, 'no such fall': 49.2, 'undecided': 3.5, 'right whales fell too': 2.8} mean b 0.01 SD 0.2 interval covers planted b 94.0 interval width 0.73
+none ground {'no such fall': 73.2, 'not at the published size': 25.0, 'undecided': 0.8, 'right whales fell too': 1.0} mean b -0.02 SD 0.16 interval covers planted b 94.0 interval width 0.61
+none ground+voyage {'not at the published size': 43.2, 'no such fall': 48.8, 'undecided': 6.2, 'right whales fell too': 1.8} mean b -0.01 SD 0.19 interval covers planted b 92.2 interval width 0.78
+calm ground+year {'no such fall': 47.0, 'not at the published size': 48.5, 'right whales fell too': 1.8, 'undecided': 2.8} mean b 0.02 SD 0.18 interval covers planted b 95.8 interval width 0.71
+calm ground {'no such fall': 70.5, 'not at the published size': 27.8, 'undecided': 1.5, 'right whales fell too': 0.2} mean b -0.01 SD 0.15 interval covers planted b 94.8 interval width 0.59
+calm ground+voyage {'not at the published size': 45.5, 'no such fall': 48.8, 'right whales fell too': 1.8, 'undecided': 4.0} mean b 0.01 SD 0.18 interval covers planted b 94.0 interval width 0.75
+rough ground+year {'not at the published size': 47.5, 'no such fall': 42.2, 'undecided': 5.8, 'right whales fell too': 4.5} mean b 0.01 SD 0.26 interval covers planted b 89.5 interval width 0.79
+rough ground {'not at the published size': 34.8, 'no such fall': 59.0, 'right whales fell too': 3.8, 'undecided': 2.5} mean b 0.01 SD 0.21 interval covers planted b 90.0 interval width 0.68
+rough ground+voyage {'not at the published size': 47.8, 'no such fall': 38.0, 'right whales fell too': 3.0, 'undecided': 11.2} mean b 0.01 SD 0.22 interval covers planted b 92.5 interval width 0.87
+published ground+year {'right whales fell too': 96.2, 'undecided': 2.5, 'not at the published size': 1.2} mean b 0.75 SD 0.2 interval covers planted b 92.0 interval width 0.69
+published ground {'right whales fell too': 98.2, 'undecided': 1.5, 'not at the published size': 0.2} mean b 0.74 SD 0.17 interval covers planted b 91.2 interval width 0.59
+published ground+voyage {'right whales fell too': 98.2, 'undecided': 1.5, 'not at the published size': 0.2} mean b 0.76 SD 0.17 interval covers planted b 90.5 interval width 0.66
+half ground+year {'right whales fell too': 44.2, 'not at the published size': 39.2, 'undecided': 13.0, 'no such fall': 3.5} mean b 0.37 SD 0.21 interval covers planted b 92.5 interval width 0.7
+half ground {'right whales fell too': 52.2, 'not at the published size': 26.0, 'no such fall': 4.8, 'undecided': 17.0} mean b 0.37 SD 0.17 interval covers planted b 91.0 interval width 0.6
+half ground+voyage {'right whales fell too': 43.2, 'not at the published size': 39.0, 'undecided': 15.5, 'no such fall': 2.2} mean b 0.36 SD 0.17 interval covers planted b 93.5 interval width 0.71
+misdated ground+year {'right whales fell too': 91.0, 'not at the published size': 3.2, 'undecided': 5.8} mean b 0.65 SD 0.19 interval covers planted b 89.2 interval width 0.7
+misdated ground {'right whales fell too': 82.0, 'not at the published size': 6.8, 'undecided': 11.2} mean b 0.52 SD 0.15 interval covers planted b 64.5 interval width 0.58
+misdated ground+voyage {'right whales fell too': 88.5, 'undecided': 8.2, 'not at the published size': 3.2} mean b 0.6 SD 0.17 interval covers planted b 89.2 interval width 0.71
+fleet ground+year {'not at the published size': 39.2, 'no such fall': 57.0, 'undecided': 3.2, 'right whales fell too': 0.5} mean b -0.07 SD 0.21 interval covers planted b 93.2 interval width 0.87
+fleet ground {'undecided': 20.0, 'right whales fell too': 46.5, 'not at the published size': 29.0, 'no such fall': 4.5} mean b 0.39 SD 0.2 interval covers planted b 45.8 interval width 0.73
+fleet ground+voyage {'undecided': 9.8, 'not at the published size': 47.5, 'right whales fell too': 1.5, 'no such fall': 41.2} mean b 0.02 SD 0.2 interval covers planted b 93.8 interval width 0.82
+lost ground+year {'not at the published size': 54.2, 'right whales fell too': 5.0, 'no such fall': 34.0, 'undecided': 6.8} mean b 0.05 SD 0.22 interval covers planted b 91.0 interval width 0.79
+lost ground {'undecided': 4.8, 'no such fall': 42.8, 'not at the published size': 47.2, 'right whales fell too': 5.2} mean b 0.08 SD 0.18 interval covers planted b 92.8 interval width 0.67
+lost ground+voyage {'no such fall': 47.2, 'not at the published size': 41.5, 'right whales fell too': 3.2, 'undecided': 8.0} mean b 0.01 SD 0.2 interval covers planted b 90.8 interval width 0.77

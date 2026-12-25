@@ -1,0 +1,47 @@
+Caribbean {'all rows': 18063, 'group unknown, mixed or of clan EC3': 4070, 'other length': 1089, 'gaps do not fit the count': 6} 
+Greece {'all rows': 5291, 'not a named Greek family with the fast dialect': 3033, 'other length': 339, 'gaps do not fit the count': 1} 
+calls of 4 to 7 clicks 14816 after copies 14331
+ranks inside clans: +0.562, p 0.0025
+medians instead of means: +0.631, p 0.0006
+without the 3 groups that carry most (DD, D, 16): +0.313, p 0.1067
+without the 5 groups that carry most (DD, D, 16, Keri, 5): +0.108, p 0.6011
+  groups met on one date: 8 units, +0.807, p 0.2046, 95% +0.14 to +0.97
+  groups met on more dates: 22 units, +0.468, p 0.0308, 95% +0.03 to +0.75
+random halves of a group's dates
+  bar 3: 1000 of 1000 splits, 20.7 groups on average: same dates +0.38, other dates +0.17; fives with fives of other dates +0.38, sixes with sixes +0.05
+  bar 3: same dates minus other dates, 95% when groups are redrawn +0.06 to +0.41
+  bar 5: 1000 of 1000 splits, 16.7 groups on average: same dates +0.41, other dates +0.06; fives with fives of other dates +0.31, sixes with sixes -0.18
+  bar 5: same dates minus other dates, 95% when groups are redrawn +0.03 to +0.61
+  bar 10: 824 of 1000 splits, 8.4 groups on average: same dates +0.54, other dates +0.11; fives with fives of other dates +0.18, sixes with sixes -0.13
+dates of one group against each other
+  bar 3: 76 dates of 22 groups, link inside groups +0.495, p 0.0013
+     groups: 15 2, 16 2, 4 2, 5 2, 7-18 2, A 7, Bestend 3, Casper 2, Chromo 5, D 2, F-U 11, J 4, K 5, Keri 5, Kythira 3, N 3, P 3, Palaio 2, Pylos 4, T-V 3, X 2, Zak 2
+     no link, 2.7% extra clicks: mean +0.15, reach the observed link in 0.6%
+     no link, 5.0% extra clicks: mean +0.16, reach the observed link in 0.8%
+     no link, 10.0% extra clicks: mean +0.18, reach the observed link in 0.6%
+     without sixes that could be a five of that date plus a click: 73 dates, +0.529, p 0.0019
+  bar 5: 52 dates of 18 groups, link inside groups +0.614, p 0.0024
+     groups: 15 2, 16 2, 4 2, 5 2, 7-18 2, A 4, Casper 2, Chromo 4, D 2, F-U 8, J 2, K 4, Keri 3, Kythira 3, P 3, Palaio 2, Pylos 3, T-V 2
+     no link, 2.7% extra clicks: mean +0.17, reach the observed link in 3.0%
+     no link, 5.0% extra clicks: mean +0.21, reach the observed link in 2.8%
+     no link, 10.0% extra clicks: mean +0.22, reach the observed link in 1.4%
+     without sixes that could be a five of that date plus a click: 49 dates, +0.611, p 0.0040
+  bar 10: 14 dates of 5 groups, link inside groups +0.436, p 0.2950
+     groups: 15 2, A 3, Casper 2, F-U 5, P 2
+     no link, 2.7% extra clicks: mean +0.46, reach the observed link in 57.2%
+     no link, 5.0% extra clicks: mean +0.50, reach the observed link in 64.4%
+     no link, 10.0% extra clicks: mean +0.45, reach the observed link in 57.4%
+     without sixes that could be a five of that date plus a click: 13 dates, +0.860, p 0.0280
+other ways to read the rhythm
+  first gap over the rest: 30 units, +0.464, p 0.0022, 95% +0.11 to +0.71
+  speed (mean gap): 30 units, +0.671, p 0.0004, 95% +0.40 to +0.83
+  earlier gaps 0.7 to 1.5 of their median: 21 units, +0.191, p 0.4782, 95% -0.29 to +0.59
+  earlier gaps 0.8 to 1.25 of their median: 14 units, +0.407, p 0.1592, 95% -0.19 to +0.78
+extra clicks: share of worlds without a link that reach the observed one
+  2.7%: 1.0%
+  5.0%: 2.3%
+  10.0%: 2.6%
+  20.0%: 2.0%
+  bar of 5 codas: 39 units, +0.611, p 0.0004, 95% +0.36 to +0.78
+  bar of 15 codas: 23 units, +0.602, p 0.0011, 95% +0.23 to +0.82
+  bar of 20 codas: 20 units, +0.523, p 0.0144, 95% +0.07 to +0.80

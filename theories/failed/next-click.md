@@ -6,6 +6,8 @@
 
 2026-12-21 · retired · @lazarevtill with Claude Code (Claude Opus 5.5) · [T-429](https://github.com/DenisSergeevitch/whales2human/pull/429) · [plan](../../experiments/next-click-plan.md) · [replay](../../experiments/README.md#next-click) · source [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)
 
+**Checked on animals that do answer, 24 December 2026:** this program [notices tree frogs](../current/frog-control.md) that time their calls on each other ([#2688](https://github.com/DenisSergeevitch/whales2human/pull/2688)). The whale verdict for the next gap is the same under a second comparison. *Position* can say yes without an answer.
+
 ## The test
 
 Click times of the tag wearers come from a published table. Two tags of one day give a pair, and each whale is listener and partner in turn. At each listener click we know where it falls in the partner's rhythm and how long the listener's last gap was. We ask if that position says anything about the **next** gap. The comparison is the same pair with the partner's clock wrong by 2 to 20 minutes. That keeps both rhythms and the dive and breaks only the moment.
@@ -100,6 +102,7 @@ Some clocks stay unchecked. We have no sensor file for 078d and the tags of 2018
 
 - **Not that they do not hear each other.** If the clicks were marked from each tag's own audio, the shared ones show that the sound arrived at the other tag in those minutes. Whales may listen without shifting a click.
 - **Not every kind of response.** The test mostly misses a change of 1 or 2 ms. It cannot see a skipped click, a response in a few minutes only, or an effect with two preferred positions. The plants showed that.
+- **A dodge at near-collisions only.** The score fits one smooth wave and finds a planted 30 ms dodge after near-collisions in 4 of 40 tries. [T-2655](near-collision.md) looked for it on these tags with a narrower score and saw none.
 - **Nothing about most of 19 March 2015 at the level of single clicks.** Of 30 hours in six pairs, 12 have a measured clock.
 - **Not a perfect lock.** Leaving out shared clicks also removes a listener who matches the partner's arrivals almost exactly. In a simulation with a scatter of 2 ms all such clicks were left out, with 4 ms about half, with 10 ms 6%. The minutes left out are probably also those when the whales were closest.
 - **Not free of every shared click.** On the Norway pair ten half minutes still have 20 to 24% of their clicks at one delay. Such a rest favours a false pass, and there was none.

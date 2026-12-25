@@ -65,6 +65,38 @@ The same photographs give what tag data here lacked: a second clock. When the we
 
 On tag days other whales without a tag were photographed as they dived. Do they leave less often after calls, as [#1606](https://github.com/DenisSergeevitch/whales2human/pull/1606) saw on tagged whales? 49 departures of companions could be used. An effect as strong as in #1606 would be found in 70% of tries, and we ask for 80%. **We stopped there and never set the calls against the departures,** so the question is still open for these days. @abarsegov adds that another tag cannot stand in for the photographed whale: in 24 departures the diving whale had been at the surface for the five minutes before in all 24, another tagged whale in 7. More tag days with photographs would settle it. The programs of that sizing are not part of this PR.
 
+### Sized again: 68%, close to the first 70% (T-2699, 24 December 2026)
+
+**The 70% above holds, and the test stays unrun.** With the two cameras told apart, an effect as strong as in #1606 would be found in 68% of tries, below the 80% we ask for. How strong that effect is, is itself uncertain: over its 95% range the test finds it in 33 to 84% of tries. A miss would say little, and the departures can be used only once. @vectorvp with Claude Code, [#2699](https://github.com/DenisSergeevitch/whales2human/pull/2699) · [program](../../experiments/photo-departures/sizing.py) · [output](../../experiments/photo-departures/sizing.txt) · [second program](../../experiments/photo-departures/check.py), [output](../../experiments/photo-departures/check.txt). Neither program sets the calls against the true departures. Every departure is first moved to a random second of the same tag records.
+
+| How often a whale leaves within five minutes of a coda, against later | All 81, one camera assumed | All 79, cameras told apart | **49 new, cameras told apart** | The same by the second program |
+| --- | ---: | ---: | ---: | ---: |
+| **0.115 times, the best fit to #1606** | 91% | 88% | **68%** | 69% |
+| 0.017 times, the low end of its range | 98% | 97% | 84% | 84% |
+| 0.457 times, the high end | 46% | 46% | 33% | 35% |
+| Never in the first minute, 0.28 times up to five | 90% | 85% | 65% | |
+| 0.28 times, assumed | 70% | 67% | 49% | 51% |
+| 0.5 times, assumed | 40% | 42% | 31% | 32% |
+| No effect | 9% | 11% | 10% | 9% |
+
+"New": no tagged whale dives within two minutes. "No effect" should be 5%. It is more, so the other shares are a little too good.
+
+- **Corrected after review.** The first version of this section said "about half, not 70%". That was our mistake, found by @DenisSergeevitch. #1606 saw 2 rests with a coda in the last five minutes where 7.4 were expected. We planted that ratio of *counts*, 0.28, as a *rate* of leaving. A rate of 0.28 would leave 3.8 rests, not 2. The rate that fits best is 0.115 (95% 0.017 to 0.457, [output](../../experiments/photo-departures/rests.txt)). The range takes the 18 rests as separate events. Three are shared by two tags, so the true range is wider.
+- **30 of the 79 are not new.** A tagged whale dived within two minutes, so #1577 and #1606 have largely seen the answer.
+- **For 18 of the 49 the time is one of two,** 149 or 155 s apart, because the camera is not known. We count half of each. The camera is taken as known if a tagged whale dived 0 to 10 s before its own photograph, if both cameras took the same dive, or if one of these lies within a minute in the same cluster. With one known time for all 49 it would be 73%.
+- **What it would take:** about 60 to 65 such departures with one known time for the best fit (79% at 60, 86% at 70). To be safe against a weaker effect, more: about 100 for 0.28 times (78% at 98), about 200 for 0.457 (78% at 196).
+- **Other ways to score do not help.** The last minute alone finds 9%, the length of the silence 61%.
+
+**A fault to avoid: do not turn calls round inside a short stretch before an event.** The last call then meets the first, so a turned window can catch a bit of both ends and finds calls too often. The real one looks quiet. With made-up bouts of calls that have nothing to do with leaving, "few calls in the last 5 of 15 minutes" came out at p ≤ .05 in 10% of studies with 20 departures, 27% with 100 and 40% with 200. Asking the same question at earlier moments of the same stretch gives 8 to 10%, whatever the number. For the last minute of 15 the turned test gives 5 to 9%. The fault grows with the share of the stretch that the window fills.
+
+**[T-1606](../failed/silence-before-leaving.md) stands.** It is the only page we found that turns calls inside rests and asks about their end. Its 18 rests are long (median 18 minutes), so on made-up calls its two rows come out by mistake in 5 and 6% of studies, both together in 1%. We scored it again on a plain clock: 0 rests with another whale's coda in the last minute, 2 in the four minutes before. By turning p = .031 and .010, against earlier moments of the same rest **.035 and .007** ([program](../../experiments/photo-departures/rests.py), [output](../../experiments/photo-departures/rests.txt), exploratory, the outcome was known).
+
+**Two more clocks.**
+- **12 May 2016.** `TagOnTime` of 133a is blank. Four photographs of its wearer put the start of its record at 9:46:51 by the camera, to about a second. By nine codas heard on both tags, 133b began 109.2 s later (no other shift has more than four).
+- **19 March 2015.** 078a now has a fit of its own, 3 of 3. The flukes came up before dives to only 26 to 28 m. In all, 6 of 55 photographs that fit a dive belong to dives of less than 100 m, all on that day. So a photograph of flukes is not always the start of a hunt, and some of the nine misses above are shallow dives.
+
+**Limits.** 103a and 115b have no camera clock and are left out. The wearer of 133b is not named in the table. It is presumed young, and only adults are counted here.
+
 ## Sources
 
 Photographs and identifications: **Christine M. Konrad, Timothy R. Frasier, Hal Whitehead, Shane Gero** and the Dominica Sperm Whale Project ([S1645B](../../SOURCES.md#s1645b-dominica-sighting-records), CC0). Depth: [S06](../../SOURCES.md#s06-depth-and-posture), Jacobs and colleagues. Tag times and wearers: [S19A](../../SOURCES.md#s19a-retagged-deployment), Assayag and colleagues. Names and ages of whales: Gero 2012 ([S27G](../../SOURCES.md#s27g-gero-thesis)). Clocks between tags: @gulldan ([#1229](https://github.com/DenisSergeevitch/whales2human/pull/1229)). Who begins a dive in sperm, killer and pilot whales: [SLEAD](../../SOURCES.md#slead-who-begins-a-dive).

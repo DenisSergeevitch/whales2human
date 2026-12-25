@@ -56,6 +56,7 @@ None of them shows that one whale answers the other. A shared drift would look t
 ## Limits
 
 - Caller labels are retrospective. One whale credited with two voices would raise agreement inside an episode. *(24 December 2026: [T-2524](https://github.com/DenisSergeevitch/whales2human/pull/2524) by @NikitaZhidkov tried to measure how often that happens among overlapping calls and is undecided.)*
+- Four files hold several conversations, and in the largest the caller numbers start again in each. [T-2595](one-name.md) read this test by conversation: .515 within 5 s against .512 elsewhere, same verdict.
 - Callers are not linked across episodes, so the day comparison may include the same whale. The step from day to episode is then larger than shown.
 - The table is a partial annotation, and a call in it was not necessarily heard. Excerpts were chosen by people.
 - Only the kind was tested. Whales may still adjust tempo or timing to each other.

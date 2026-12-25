@@ -1,0 +1,40 @@
+main | marmosets apart | 1 runs | {'in turn': 1} | join 0.20, near 0.78, before 0.22, pause 1.26
+main | marmosets in one cage | 1 runs | {'in turn': 1} | join 0.42, near 0.72, before 0.47, pause 1.42
+main | people talking | 1 runs | {'no sign': 1} | join 0.85, near 1.30, before 1.12, pause 1.56
+main | people laughing | 1 runs | {'together': 1} | join 2.53, near 2.47, before 1.93, pause 1.28
+main | bushcrickets | 1 runs | {'together': 1} | join 3.33, near 8.85, before 3.45, pause 7.53
+second | marmosets apart | 1 runs | {'in turn': 1} | join 0.33, near 0.79, before 0.22, pause 0.96
+second | marmosets in one cage | 1 runs | {'in turn': 1} | join 0.50, near 0.54, before 0.67, pause 1.30
+second | people talking | 1 runs | {'no sign': 1} | join 0.93, near 1.39, before 1.12, pause 1.45
+second | people laughing | 1 runs | {'together': 1} | join 2.32, near 2.49, before 1.87, pause 1.14
+second | bushcrickets | 1 runs | {'together': 1} | join 2.89, near 9.43, before 1.92, pause 5.94
+strangers | marmosets apart | 20 runs | {'no sign': 20} | join 1.13, near 0.95, before 1.04, pause 1.13 | join: real 0.20, strangers 0.84 to 1.40, near: real 0.78, strangers 0.69 to 1.30, before: real 0.22, strangers 0.87 to 1.17, pause: real 1.26, strangers 1.00 to 1.34
+strangers | marmosets in one cage | 100 runs | {'no sign': 89, 'in turn': 9, 'too few': 2} | join 0.69, near 0.83, before 0.91, pause 0.76 | join: real 0.42, strangers 0.29 to 1.15, near: real 0.72, strangers 0.11 to 1.78, before: real 0.47, strangers 0.48 to 1.52, pause: real 1.42, strangers 0.49 to 1.05
+strangers | people talking | 20 runs | {'no sign': 20} | join 1.00, near 0.99, before 0.99, pause 1.00 | join: real 0.85, strangers 0.93 to 1.07, near: real 1.30, strangers 0.93 to 1.09, before: real 1.12, strangers 0.95 to 1.04, pause: real 1.56, strangers 0.95 to 1.07
+strangers | people laughing | 100 runs | {'no sign': 83, 'in turn': 17} | join 0.49, near 0.79, before 0.80, pause 0.62 | join: real 2.53, strangers 0.30 to 0.89, near: real 2.47, strangers 0.29 to 1.54, before: real 1.93, strangers 0.42 to 1.19, pause: real 1.28, strangers 0.41 to 0.94
+strangers | bushcrickets | 20 runs | {'no sign': 20} | join 1.00, near 1.00, before 1.00, pause 0.98 | join: real 3.33, strangers 0.83 to 1.12, near: real 8.85, strangers 0.82 to 1.23, before: real 3.45, strangers 0.88 to 1.16, pause: real 7.53, strangers 0.84 to 1.14
+miss 0.3 | marmosets apart | 20 runs | {'in turn': 20} | join 0.21, near 0.81, before 0.22, pause 1.21
+miss 0.3 | marmosets in one cage | 20 runs | {'in turn': 19, 'no sign': 1} | join 0.44, near 0.71, before 0.50, pause 1.35
+miss 0.3 | people talking | 20 runs | {'no sign': 20} | join 0.87, near 1.29, before 1.12, pause 1.45
+miss 0.3 | people laughing | 20 runs | {'together': 20} | join 2.18, near 2.37, before 1.78, pause 1.20
+miss 0.3 | bushcrickets | 20 runs | {'together': 20} | join 2.71, near 8.85, before 3.46, pause 5.92
+miss 0.6 | marmosets apart | 20 runs | {'in turn': 20} | join 0.23, near 0.77, before 0.21, pause 1.19
+miss 0.6 | marmosets in one cage | 20 runs | {'too few': 20} | join 0.39, near 0.62, before 0.47, pause 1.28
+miss 0.6 | people talking | 20 runs | {'no sign': 20} | join 0.89, near 1.30, before 1.11, pause 1.34
+miss 0.6 | people laughing | 20 runs | {'no sign': 4, 'together': 15, 'quick answers': 1} | join 1.83, near 2.38, before 1.71, pause 1.22
+miss 0.6 | bushcrickets | 20 runs | {'together': 20} | join 2.03, near 8.92, before 3.44, pause 4.60
+swap 0.1 | marmosets apart | 20 runs | {'in turn': 20} | join 0.14, near 0.60, before 0.17, pause 0.85
+swap 0.1 | marmosets in one cage | 20 runs | {'in turn': 9, 'no sign': 11} | join 0.46, near 0.42, before 0.73, pause 1.38
+swap 0.1 | people talking | 20 runs | {'no sign': 20} | join 0.72, near 1.19, before 1.04, pause 1.64
+swap 0.1 | people laughing | 20 runs | {'together': 20} | join 2.14, near 2.35, before 1.76, pause 1.23
+swap 0.1 | bushcrickets | 20 runs | {'together': 20} | join 2.75, near 8.40, before 3.20, pause 0.19
+swap 0.25 | marmosets apart | 20 runs | {'in turn': 20} | join 0.09, near 0.40, before 0.10, pause 0.61
+swap 0.25 | marmosets in one cage | 20 runs | {'no sign': 17, 'in turn': 3} | join 0.48, near 0.29, before 0.84, pause 1.38
+swap 0.25 | people talking | 20 runs | {'no sign': 14, 'in turn': 6} | join 0.63, near 1.08, before 0.94, pause 1.81
+swap 0.25 | people laughing | 20 runs | {'together': 20} | join 1.90, near 2.03, before 1.63, pause 1.21
+swap 0.25 | bushcrickets | 20 runs | {'together': 20} | join 2.31, near 7.84, before 2.86, pause 0.11
+whale size | marmosets apart | 20 runs | {'in turn': 20} | join 0.22, near 0.69, before 0.23, pause 1.14
+whale size | marmosets in one cage | 20 runs | {'too few': 15, 'no sign': 4, 'in turn': 1} | join 0.49, near 0.65, before 0.53, pause 1.50
+whale size | people talking | 20 runs | {'no sign': 20} | join 0.78, near 1.14, before 1.17, pause 1.51
+whale size | people laughing | 20 runs | {'no sign': 7, 'too few': 4, 'quick answers': 6, 'together': 3} | join 2.50, near 2.01, before 1.92, pause 1.30
+whale size | bushcrickets | 20 runs | {'together': 20} | join 3.15, near 8.76, before 3.48, pause 6.14

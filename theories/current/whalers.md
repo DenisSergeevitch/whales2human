@@ -122,6 +122,8 @@ A voyage with few encounters and no strike could also be real bad luck. The numb
 - A strike is a harpooned whale, not an attack. Larger groups, or more boats, give more strikes too.
 - Four of the 14 early voyages carry 80% of the early days. Nine have 11 days or fewer.
 
+**Added 2026-12-24.** [T-2609](right-whale-control.md) ([#2609](https://github.com/DenisSergeevitch/whales2human/pull/2609)) asked if the same fall is seen in right whales, which do not live in lasting families. It is there when the calendar year is left free (+0.51 against +0.57 here, in one model). With the year held the test is undecided. So a fall alone does not point to learning between families. It also found that `Lon` in the workbook is positive east, not west as our plan says. No result here depends on the sign.
+
 ## What would decide it
 
 Maury's abstracts are scanned at the US National Archives, with links by voyage in the archive's list, and some original logbooks survive. First check whether the scanned abstracts of the 70 voyages show the strikes. If the abstracts themselves left them out, the original logbooks are needed. Then ships that worked the same ground both in its first years and later. And other oceans or species where the first years are on record.
