@@ -1,0 +1,50 @@
+days 20 | placed calls with a fifth recorder 37244 | nothing else there within 60 s: listed 4314 of 5068 = 0.851
+  seconds                                           1 to 2                2 to 5               5 to 10              10 to 20              20 to 30              30 to 60
+  listed after an entry                        794 of 1453          2359 of 3668          3283 of 4542          4925 of 6065          3474 of 4146          5823 of 6895
+  listed before an entry (mirror)              804 of 1379          2304 of 3306          3300 of 4359          5002 of 6189          3433 of 4182          5782 of 7066
+  loss after, %                          35.8 (32.5, 39.1)     24.4 (21.9, 26.7)     15.1 (12.9, 17.1)        4.6 (3.2, 5.9)       1.6 (-0.2, 3.4)       0.8 (-0.8, 2.4)
+  loss before (mirror), %                31.5 (28.2, 34.4)     18.1 (15.3, 20.5)      11.1 (9.4, 12.9)        5.1 (3.4, 6.9)        3.6 (1.7, 6.0)        3.9 (2.6, 5.2)
+  after against mirror, %                  6.3 (0.5, 12.5)        7.7 (5.9, 9.8)        4.5 (2.1, 7.0)      -0.5 (-1.8, 0.7)      -2.1 (-4.5, 0.1)     -3.2 (-4.9, -1.5)
+  hit by chance, share                               0.094                 0.092                 0.082                 0.070                 0.060                 0.049
+  verdict                                             open                  open              not deaf              not deaf              not deaf              not deaf
+deaf for 15 s in a share 0.0 of cases: verdicts by delay [{'deaf': 0, 'not deaf': 0, 'open': 8}, {'deaf': 0, 'not deaf': 0, 'open': 8}, {'deaf': 0, 'not deaf': 8, 'open': 0}, {'deaf': 0, 'not deaf': 8, 'open': 0}, {'deaf': 0, 'not deaf': 8, 'open': 0}, {'deaf': 0, 'not deaf': 8, 'open': 0}]
+days 20 | placed calls with a fifth recorder 33581 | nothing else there within 60 s: listed 4338 of 5122 = 0.847
+  seconds                                           1 to 2                2 to 5               5 to 10              10 to 20              20 to 30              30 to 60
+  listed after an entry                        573 of 1150          1616 of 2732          2236 of 3442          3651 of 4830          3071 of 3660          5846 of 6955
+  listed before an entry (mirror)               518 of 984          1632 of 2465          2398 of 3345          4073 of 5242          3115 of 3887          5638 of 6981
+  loss after, %                          41.2 (37.7, 45.0)     30.2 (28.0, 32.5)     23.3 (21.4, 25.1)      10.7 (8.7, 12.9)       0.9 (-1.3, 3.3)       0.8 (-1.1, 2.6)
+  loss before (mirror), %                37.8 (33.9, 41.8)     21.8 (19.6, 24.0)     15.4 (12.9, 17.9)       8.3 (6.0, 10.7)        5.4 (3.1, 7.4)        4.6 (2.9, 6.3)
+  after against mirror, %                 5.3 (-3.5, 13.0)      10.7 (7.7, 13.7)       9.4 (6.8, 11.7)        2.7 (0.2, 5.7)     -4.7 (-7.2, -2.7)     -4.1 (-5.6, -2.8)
+  hit by chance, share                               0.082                 0.086                 0.072                 0.063                 0.055                 0.044
+  verdict                                             open                  open                  open              not deaf              not deaf              not deaf
+deaf for 15 s in a share 0.1 of cases: verdicts by delay [{'deaf': 0, 'not deaf': 0, 'open': 8}, {'deaf': 0, 'not deaf': 0, 'open': 8}, {'deaf': 0, 'not deaf': 0, 'open': 8}, {'deaf': 0, 'not deaf': 8, 'open': 0}, {'deaf': 0, 'not deaf': 8, 'open': 0}, {'deaf': 0, 'not deaf': 8, 'open': 0}]
+days 20 | placed calls with a fifth recorder 28446 | nothing else there within 60 s: listed 4278 of 5042 = 0.848
+  seconds                                           1 to 2                2 to 5               5 to 10              10 to 20              20 to 30              30 to 60
+  listed after an entry                         240 of 687           839 of 1886          1259 of 2486          2677 of 3899          2823 of 3342          5202 of 6214
+  listed before an entry (mirror)               287 of 665           973 of 1662          1589 of 2424          3139 of 4325          2738 of 3516          4832 of 6173
+  loss after, %                          58.8 (54.9, 62.2)     47.6 (45.2, 49.9)     40.3 (38.2, 42.4)     19.1 (17.3, 20.9)       0.4 (-1.3, 2.1)        1.3 (0.4, 2.4)
+  loss before (mirror), %                49.1 (43.6, 53.8)     31.0 (27.5, 33.8)     22.7 (19.2, 26.0)     14.5 (11.8, 16.7)       8.2 (6.1, 10.6)        7.7 (6.2, 9.3)
+  after against mirror, %                 19.1 (8.7, 30.0)     24.0 (19.8, 28.1)     22.7 (19.5, 25.9)        5.4 (3.4, 7.8)    -8.5 (-10.9, -6.1)     -6.9 (-8.8, -5.3)
+  hit by chance, share                               0.060                 0.065                 0.061                 0.061                 0.051                 0.042
+  verdict                                             deaf                  open                  open                  open              not deaf              not deaf
+deaf for 15 s in a share 0.3 of cases: verdicts by delay [{'deaf': 8, 'not deaf': 0, 'open': 0}, {'deaf': 1, 'not deaf': 0, 'open': 7}, {'deaf': 1, 'not deaf': 0, 'open': 7}, {'deaf': 0, 'not deaf': 1, 'open': 7}, {'deaf': 0, 'not deaf': 8, 'open': 0}, {'deaf': 0, 'not deaf': 8, 'open': 0}]
+days 20 | placed calls with a fifth recorder 24230 | nothing else there within 60 s: listed 4263 of 4983 = 0.856
+  seconds                                           1 to 2                2 to 5               5 to 10              10 to 20              20 to 30              30 to 60
+  listed after an entry                         137 of 484           359 of 1152           509 of 1512          1774 of 2795          2487 of 2914          4799 of 5694
+  listed before an entry (mirror)               167 of 424           512 of 1063           899 of 1524          2261 of 3307          2406 of 3050          4385 of 5505
+  loss after, %                          66.9 (63.5, 70.5)     63.6 (61.2, 66.4)     60.7 (57.9, 63.4)     25.8 (23.7, 28.1)       0.2 (-1.9, 2.5)       1.5 (-0.1, 3.2)
+  loss before (mirror), %                54.0 (49.2, 58.5)     43.7 (40.5, 46.5)     31.0 (28.1, 33.6)     20.1 (17.4, 22.7)       7.8 (5.8, 10.0)        6.9 (5.1, 8.7)
+  after against mirror, %                28.1 (18.3, 36.4)     35.3 (30.2, 40.9)     42.9 (39.2, 46.6)        7.2 (4.6, 9.6)    -8.2 (-10.0, -6.4)     -5.8 (-7.6, -4.3)
+  hit by chance, share                               0.053                 0.062                 0.053                 0.053                 0.045                 0.037
+  verdict                                             deaf                  deaf                  deaf                  open              not deaf              not deaf
+deaf for 15 s in a share 0.5 of cases: verdicts by delay [{'deaf': 8, 'not deaf': 0, 'open': 0}, {'deaf': 8, 'not deaf': 0, 'open': 0}, {'deaf': 8, 'not deaf': 0, 'open': 0}, {'deaf': 0, 'not deaf': 0, 'open': 8}, {'deaf': 0, 'not deaf': 8, 'open': 0}, {'deaf': 0, 'not deaf': 8, 'open': 0}]
+days 20 | placed calls with a fifth recorder 18135 | nothing else there within 60 s: listed 4231 of 4844 = 0.873
+  seconds                                           1 to 2                2 to 5               5 to 10              10 to 20              20 to 30              30 to 60
+  listed after an entry                           0 of 198              0 of 461              0 of 571           699 of 1438          1781 of 2071          4046 of 4850
+  listed before an entry (mirror)                 0 of 107              0 of 215              0 of 329          1221 of 1922          2009 of 2531          3804 of 4738
+  loss after, %                       100.0 (100.0, 100.0)  100.0 (100.0, 100.0)  100.0 (100.0, 100.0)     44.3 (41.8, 46.6)       1.5 (-0.6, 4.0)        4.5 (2.9, 6.4)
+  loss before (mirror), %             100.0 (100.0, 100.0)  100.0 (100.0, 100.0)  100.0 (100.0, 100.0)     27.3 (22.4, 30.8)       9.1 (7.2, 11.1)       8.1 (6.3, 10.0)
+  after against mirror, %                   nan (nan, nan)        nan (nan, nan)        nan (nan, nan)     23.5 (18.8, 28.6)    -8.3 (-10.8, -5.6)     -3.9 (-6.2, -2.1)
+  hit by chance, share                               0.038                 0.036                 0.043                 0.039                 0.036                 0.030
+  verdict                                             deaf                  deaf                  deaf                  open              not deaf              not deaf
+deaf for 15 s in a share 1.0 of cases: verdicts by delay [{'deaf': 8, 'not deaf': 0, 'open': 0}, {'deaf': 8, 'not deaf': 0, 'open': 0}, {'deaf': 8, 'not deaf': 0, 'open': 0}, {'deaf': 2, 'not deaf': 0, 'open': 6}, {'deaf': 0, 'not deaf': 8, 'open': 0}, {'deaf': 0, 'not deaf': 8, 'open': 0}]
