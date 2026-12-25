@@ -121,3 +121,8 @@ python3 -I stay.py score lines.tsv
 ```
 
 Python 3 with numpy.
+
+## Notes after the score, 25 December 2026
+
+- The program read local time, so summer time shifted some lines by an hour. `lines.py`, `stay.py` and `counts_utc.txt` now use universal time. `score.txt` and `counts.txt` are the first output, `score_utc.txt` the corrected one. The verdicts are the same: 107 arrivals, 405 next lines instead of 404, 10% missing (−3 to +22%) instead of 11% (−2 to +22%). `trials.txt` was made with local time.
+- The sentence "This excludes a loss of a third or more" under NO is withdrawn. Lines without killer whales are watched less well. With 25 to 40% of them unwatched, whales that leave after a third of the arrivals get a NO in 20 to 30% of trials, and after half in 2 to 4% (`after.txt`, chosen after the score).

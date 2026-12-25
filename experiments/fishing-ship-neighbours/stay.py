@@ -230,7 +230,7 @@ if __name__ == "__main__":
             print(f"{c:7s} arrivals {int(a[0, 2]):4d}  sperm whales noted {a[0, 0]:.3f}  expected {a[0, 1]:.3f}  missing {r[c][0]:+.2f} ({r[c][1]:+.2f} to {r[c][2]:+.2f}), 95% above {r[c][3]:+.2f}")
         print("VERDICT over the next 72 h:", v, "| at the arrival line:", there)
         import collections, datetime
-        for name, of in (("ship", lambda t: t[0].ship), ("year", lambda t: datetime.datetime.fromtimestamp(t[0].time * 3600).year), ("trip", lambda t: (t[0].ship, t[0].time))):
+        for name, of in (("ship", lambda t: t[0].ship), ("year", lambda t: datetime.datetime.fromtimestamp(t[0].time * 3600, datetime.timezone.utc).year), ("trip", lambda t: (t[0].ship, t[0].time))):
             arr = {(int(a), int(b)) for a, b in table(trips, notes, idx, "next")[:, :3][table(trips, notes, idx, "next")[:, 2] == 1][:, :2]}
             big, k = collections.Counter(of(trips[n]) for n, _ in arr).most_common(1)[0]
             v2, there2, r2, _ = verdict(trips, notes, [x for x in idx if of(trips[x[0]]) != big], DRAWS)

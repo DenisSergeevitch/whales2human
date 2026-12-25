@@ -30,7 +30,7 @@ def load(path):
     """Trips: lists of lines of one ship in order of their written time, cut where seven days pass without a line."""
     ships = collections.defaultdict(list)
     for r in csv.reader(open(path), delimiter="\t"):
-        ships[r[0]].append(Line(r[0], datetime.datetime.fromisoformat(r[1]).timestamp() / 3600, float(r[2]), float(r[3]), *map(int, r[4:])))
+        ships[r[0]].append(Line(r[0], datetime.datetime.fromisoformat(r[1] + "+00:00").timestamp() / 3600, float(r[2]), float(r[3]), *map(int, r[4:])))
     trips = []
     for s in sorted(ships):
         cur = []
