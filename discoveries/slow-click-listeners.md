@@ -2,7 +2,7 @@
 
 Male sperm whales make *slow clicks*, one every 5 to 8 seconds. They are thought to be a signal to other whales. We listened to what the others do. **On average over 1,047 cases nothing changed.** The others clicked 27.1% of the time in the minute before the first slow click and 1.0 points less in the minute after (-2.7 to +0.5). Random moments of the same recordings vary as much. This is an average. One whale may stop while another begins, and we could not see it.
 
-**Nor do they answer in kind.** Another whale slow-clicks in 13.2% of the recordings with a bout, and in 14.3% of the recordings 15 to 45 minutes away.
+**Nor do they answer in kind.** Another whale slow-clicks in 13.2% of the recordings with a bout, and in 14.3% of the recordings 15 to 45 minutes away. *Note of 24 December 2026: this cannot tell an exchange that goes on for half an hour from no exchange. Whether a second male begins soon after the first is [not settled](../theories/current/slow-click-answers.md): in 18 of 56 recordings two callers began within a minute, against 15.4 by chance ([#2619](https://github.com/DenisSergeevitch/whales2human/pull/2619)).*
 
 **Nor do they swim towards him or away.** 356 whales followed by direction: 0.00 (-0.13 to +0.13), where +1 would mean that all head his way.
 

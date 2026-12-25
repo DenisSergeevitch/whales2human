@@ -1,0 +1,9 @@
+111666: 55 dives, strength 0.20
+111674: 110 dives, strength 2.24
+133068: 109 dives, strength 0.66
+4405883: 418 dives, strength 16.12
+4405910: 213 dives, strength 0.57
+4405963: 214 dives, strength 9.18
+4700837: 234 dives, strength 2.70
+4810843: 596 dives, strength 7.75
+all 8: strength 39.42, p 0.0009; without the strongest, p 0.0557; Gulf 36.31, p 0.00007

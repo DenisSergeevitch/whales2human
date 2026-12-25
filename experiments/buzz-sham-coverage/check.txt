@@ -1,0 +1,7 @@
+pm13_061 N/M/U 7 3 4 D 3.129125 paired contrast 8.451147 zero tipping 13.943775
+sw03_253 N/M/U 100 56 44 D 1.886673 paired contrast -3.386068 zero tipping -4.073541
+sw18_140 N/M/U 185 126 59 D -0.733568 paired contrast -1.702874 zero tipping -5.291928
+sw19_241 N/M/U 230 112 118 D 0.865285 paired contrast -1.711507 zero tipping -0.461808
+sw19_255 N/M/U 112 19 93 D -4.745809 paired contrast 5.004320 zero tipping 2.546296
+sw19_259 N/M/U 86 35 51 D 1.483235 paired contrast 2.699214 zero tipping 5.857953
+PASS: all date and direction counts, statuses, gains, reasons, contrasts, and sensitivity calculations match independent SQL/Decimal arithmetic.
