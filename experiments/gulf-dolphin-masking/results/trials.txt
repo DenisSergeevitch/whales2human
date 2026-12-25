@@ -1,0 +1,19 @@
+200 made-up sets a row, seed 11. True = share of whale pieces really removed during visits
+world                                          repeats smaller not open comp. | machine small undec. |  true  found in range half-range | light heavy step  first  gaps  after | sign: whole names dose flat
+nothing happens                                      0       0 200    0     0 |       0   200      0 | +0.000 -0.001   195   0.020     | +0.000 -0.003 -0.004 -0.002 +0.001 +0.004 |           7     2    2  189
+nothing, whole weeks of visits move together         0       0 200    0     0 |       0   200      0 | +0.000 -0.003   192   0.020     | -0.002 -0.008 -0.012 -0.000 -0.000 +0.001 |           9     2    1  188
+nothing, both like the same days                     0       0 200    0     0 |       0   200      0 | +0.000 -0.008   171   0.016     | -0.009 -0.006 -0.010 -0.006 -0.003 -0.001 |           5     0    2  193
+nothing, dolphins come as whales fade                0       0 200    0     0 |       0   200      0 | +0.000 -0.006   186   0.020     | +0.001 -0.022 -0.007 -0.062 +0.005 +0.307 |           6     1    0  193
+nothing, dolphins come in whales' breaks             0     200   0    0     0 |       0     0    200 | +0.000 +0.177     0   0.022     | +0.184 +0.154 -0.001 +0.074 +0.201 -0.000 |         200     0    0    0
+whales take the dolphin name, 16%                    0       0 199    1     0 |       0   199      1 | +0.000 +0.046     1   0.021     | +0.049 +0.038 -0.005 -0.009 -0.083 +0.003 |           0   196    0    4
+whales take the dolphin name, 40%                    0     200   0    0     0 |       3     0    197 | +0.000 +0.140     0   0.024     | +0.144 +0.128 -0.015 -0.022 -0.146 +0.003 |           0   200    0    0
+losses as in the Atlantic, by dolphin clicks       200       0   0    0     0 |     132     0     68 | +0.293 +0.293   195   0.017     | +0.274 +0.405 +0.176 -0.000 +0.001 +0.002 |           0     0  200    0
+one loss for all dolphin pieces, 31%               200       0   0    0     0 |       5     0    195 | +0.310 +0.309   196   0.016     | +0.310 +0.305 -0.006 +0.002 +0.001 +0.001 |           0     0    1  199
+one loss for all dolphin pieces, 20%                 0     200   0    0     0 |       1     0    199 | +0.200 +0.199   192   0.018     | +0.200 +0.198 -0.014 +0.001 +0.002 +0.003 |           0     1    3  196
+one loss for all dolphin pieces, 15%                 0     200   0    0     0 |       3     0    197 | +0.150 +0.148   190   0.018     | +0.150 +0.143 -0.007 +0.001 +0.001 +0.002 |           0     2    0  198
+one loss for all dolphin pieces, 10%                 0      97   7   96     0 |       2     7    191 | +0.100 +0.099   190   0.019     | +0.100 +0.095 -0.010 -0.001 +0.001 +0.002 |           0     3    2  195
+one loss for all dolphin pieces, 5%                  0       0 200    0     0 |       0   200      0 | +0.050 +0.049   196   0.020     | +0.051 +0.046 -0.007 +0.000 +0.001 +0.002 |           6     0    2  192
+85% rule, all listed dolphin clicks count          200       0   0    0     0 |     200     0      0 | +0.415 +0.414   200   0.025     | +0.236 +0.907 +0.801 -0.000 +0.001 +0.002 |           0     0  200    0
+85% rule, one dolphin click in five counts           0     200   0    0     0 |     200     0      0 | +0.208 +0.207   200   0.023     | +0.068 +0.687 +0.553 +0.001 +0.002 +0.003 |           0     1  199    0
+whales silent exactly during, 31% of visits        200       0   0    0     0 |       9     0    191 | +0.309 +0.307   200   0.032     | +0.308 +0.303 -0.011 -0.000 +0.309 +0.000 |         200     0    0    0
+whales leave in 30% of visits                        0       0 200    0     0 |       0   200      0 | +0.133 -0.021     0   0.025     | -0.017 -0.034 -0.004 +0.000 +0.003 +0.302 |           6     4    1  189

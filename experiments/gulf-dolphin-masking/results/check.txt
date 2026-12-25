@@ -1,0 +1,9 @@
+pieces equal in the table and in the archives: 4938994  different: 0
+{'visits': 9056, 'cut': 2641, 'long': 536, 'few': 37, 'scored': 5842}
+all            pieces  45561  with whale  10302  loss +0.023  -0.005 to +0.050
+under 200      pieces  33029  with whale   7169  loss -0.004  -0.030 to +0.021
+MC             pieces  21304  with whale   8038  loss +0.044  +0.018 to +0.073
+200 to 999     pieces   8912  with whale   2251  loss +0.033  -0.010 to +0.073
+1,000 or more  pieces   3620  with whale    882  loss +0.178  +0.110 to +0.242
+GC             pieces   7506  with whale   1171  loss -0.027  -0.155 to +0.084
+DT             pieces  16751  with whale   1093  loss -0.100  -0.204 to -0.010

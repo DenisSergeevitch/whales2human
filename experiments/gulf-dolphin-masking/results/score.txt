@@ -1,0 +1,61 @@
+visits scored 5842
+all dolphin pieces                         +0.023  -0.005 to +0.049
+under 200 dolphin clicks                   -0.004  -0.030 to +0.022
+200 to 999                                 +0.033  -0.012 to +0.072
+1,000 or more                              +0.178  +0.108 to +0.245
+last quiet piece before                    -0.006  -0.035 to +0.021
+first quiet piece after                    -0.012  -0.041 to +0.013
+10 to 60 min after against before          -0.004  -0.037 to +0.028
+heavy piece against its light neighbour    -0.010  -0.077 to +0.054
+half the loss minus first quiet piece      +0.023  -0.004 to +0.054
+answer 1: small    answer 2: stay
+
+left out   loss without it   its own loss   whale pieces in its visits
+MC       -0.061            +0.044        8038
+GC       +0.029            -0.027        1171
+DT       +0.036            -0.100        1093
+
+share of visits' pieces with sperm whale clicks, by distance from the visit (real, usual)
+ -60 min  0.2242 0.2315
+ -55 min  0.2184 0.2297
+ -50 min  0.2239 0.2311
+ -45 min  0.2191 0.2305
+ -40 min  0.2254 0.2326
+ -35 min  0.2218 0.2330
+ -30 min  0.2246 0.2324
+ -25 min  0.2261 0.2322
+ -20 min  0.2222 0.2326
+ -15 min  0.2210 0.2329
+ -10 min  0.2184 0.2317
+  -5 min  0.2246 0.2334
+  during  0.2261 0.2466
+  +5 min  0.2224 0.2281
+ +10 min  0.2201 0.2303
+ +15 min  0.2189 0.2298
+ +20 min  0.2218 0.2308
+ +25 min  0.2225 0.2309
+ +30 min  0.2256 0.2316
+ +35 min  0.2237 0.2299
+ +40 min  0.2222 0.2316
+ +45 min  0.2210 0.2298
+ +50 min  0.2222 0.2307
+ +55 min  0.2177 0.2295
+ +60 min  0.2222 0.2287
+
+answer of this study: not
+sign (only read if there is a loss): dose
+loss with 1,000 or more minus loss with under 200    +0.181  +0.116 to +0.247
+
+planned beside it
+quiet pieces inside a visit                          -0.012  -0.051 to +0.027   seen 2489, expected 2458
+all pieces of the visits, dolphin or not             +0.016  -0.011 to +0.042   seen 12791, expected 13002
+recorder MC                                          +0.044  +0.017 to +0.071   seen 8038, expected 8410
+all but MC                                           -0.061  -0.137 to +0.011   seen 2264, expected 2133
+recorder GC                                          -0.027  -0.152 to +0.085   seen 1171, expected 1140
+all but GC                                           +0.029  +0.002 to +0.057   seen 9131, expected 9403
+recorder DT                                          -0.100  -0.207 to -0.010   seen 1093, expected 994
+all but DT                                           +0.036  +0.008 to +0.065   seen 9209, expected 9550
+pieces with stenella alone                           +0.035  +0.006 to +0.064   seen 7875, expected 8162
+pieces with risso alone                              +0.010  -0.058 to +0.077   seen 1645, expected 1662
+pieces with pilot alone                              -0.077  -0.175 to +0.018   seen 709, expected 658
+whale counts only with 50 clicks or more             -0.029  -0.075 to +0.016   seen 4364, expected 4239

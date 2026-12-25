@@ -1,0 +1,11 @@
+MC sperm whale list: full pieces 558005, cut short and not used 11048
+MC stenella: files 10, recorded pieces 513536, with clicks 40598, two entries in one piece 0, entries outside the stated recording 0
+MC risso: files 10, recorded pieces 513536, with clicks 8045, two entries in one piece 0, entries outside the stated recording 0
+MC pilot: files 10, recorded pieces 513536, with clicks 3410, two entries in one piece 0, entries outside the stated recording 0
+GC sperm whale list: full pieces 563312, cut short and not used 12924
+GC stenella: files 10, recorded pieces 471379, with clicks 15073, two entries in one piece 0, entries outside the stated recording 0
+GC risso: files 8, recorded pieces 400910, with clicks 937, two entries in one piece 0, entries outside the stated recording 0
+DT sperm whale list: full pieces 486354, cut short and not used 7620
+DT stenella: files 9, recorded pieces 459213, with clicks 16090, two entries in one piece 0, entries outside the stated recording 0
+DT risso: files 9, recorded pieces 459213, with clicks 23922, two entries in one piece 0, entries outside the stated recording 2
+bytes 678548

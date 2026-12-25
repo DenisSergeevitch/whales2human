@@ -1,0 +1,11 @@
+dolphin visits: 9056  not fully recorded: 2641  over 3 h: 536  left: 5879
+fewer than 3 comparison days: 37  scored: 5842 in 301 weeks
+recorder  joint days  scored visits  dolphin pieces  with a sperm whale in the hour before  % of all pieces with whale (whole table)  smallest whale count
+MC             1646           2549           21304         1408                                     37.9                    1
+GC             1285           1137            7506          288                                     13.2                    1
+DT             1518           2156           16751          272                                      5.2                    1
+visits with a sperm whale in the hour before: 1968
+dolphin pieces: light 33029  middle 8912  heavy 3620
+steps light to heavy 330  heavy to light 267
+dolphin pieces by kind: {'stenella': 33005, 'risso': 11387, 'pilot': 1608}
+pieces per visit, quartiles: [ 3.  7. 14.]

@@ -1,0 +1,89 @@
+equal distance: the earlier day first {'visits': 9056, 'cut': 2641, 'long': 536, 'few': 37, 'scored': 5842} weeks 301 dolphin pieces 45561
+all dolphin pieces                                        +0.023  -0.004 to +0.049   seen  10302, expected   10543
+equal distance: the later day first {'visits': 9056, 'cut': 2641, 'long': 536, 'few': 37, 'scored': 5842} weeks 301 dolphin pieces 45561
+all dolphin pieces                                        +0.023  -0.004 to +0.049   seen  10302, expected   10543
+
+under 200                                                 -0.004  -0.030 to +0.022   seen   7169, expected    7143
+200 to 999                                                +0.032  -0.010 to +0.073   seen   2251, expected    2325
+1,000 or more                                             +0.178  +0.112 to +0.243   seen    882, expected    1073
+quiet pieces inside visits                                -0.013  -0.053 to +0.027   seen   2489, expected    2457
+MC                                                        +0.044  +0.016 to +0.072   seen   8038, expected    8408
+  MC under 200                                            +0.011  -0.016 to +0.038   seen   5431, expected    5494
+  MC 200 to 999                                           +0.064  +0.022 to +0.103   seen   1843, expected    1968
+  MC 1,000 or more                                        +0.192  +0.125 to +0.258   seen    764, expected     945
+GC                                                        -0.028  -0.148 to +0.086   seen   1171, expected    1140
+  GC under 200                                            -0.037  -0.134 to +0.053   seen    798, expected     770
+  GC 200 to 999                                           -0.054  -0.274 to +0.141   seen    272, expected     258
+  GC 1,000 or more                                        +0.090  -0.244 to +0.409   seen    101, expected     111
+DT                                                        -0.097  -0.199 to -0.012   seen   1093, expected     997
+  DT under 200                                            -0.068  -0.158 to +0.013   seen    940, expected     880
+  DT 200 to 999                                           -0.371  -0.772 to -0.097   seen    136, expected      99
+  DT 1,000 or more                                        -0.007  -0.875 to +0.491   seen     17, expected      17
+without MC                                                -0.060  -0.141 to +0.016   seen   2264, expected    2136
+only stenella, MC                                         +0.062  +0.034 to +0.091   seen   6171, expected    6582
+only stenella, GC                                         -0.019  -0.143 to +0.099   seen   1123, expected    1102
+only stenella, DT                                         -0.216  -0.398 to -0.080   seen    581, expected     478
+only risso, MC                                            +0.019  -0.058 to +0.101   seen   1098, expected    1119
+only risso, GC                                            -0.279  -0.886 to +0.055   seen     45, expected      35
+only risso, DT                                            +0.011  -0.107 to +0.136   seen    502, expected     508
+only pilot, MC                                            -0.078  -0.178 to +0.015   seen    709, expected     657
+
+Attack 1: could false whale entries made by dolphins fill the holes? Raise the least number of whale clicks
+all, 2 or more whale clicks                               +0.026  -0.001 to +0.053   seen   9642, expected    9901
+all, 5 or more whale clicks                               +0.023  -0.004 to +0.051   seen   8516, expected    8720
+all, 10 or more whale clicks                              +0.015  -0.016 to +0.045   seen   7460, expected    7571
+all, 20 or more whale clicks                              -0.000  -0.034 to +0.034   seen   6185, expected    6183
+all, 50 or more whale clicks                              -0.028  -0.073 to +0.017   seen   4364, expected    4247
+all, 100 or more whale clicks                             -0.046  -0.106 to +0.012   seen   2976, expected    2844
+all, 200 or more whale clicks                             +0.032  -0.057 to +0.116   seen   1680, expected    1735
+1,000 or more dolphin clicks, 10 or more whale clicks     +0.131  +0.052 to +0.216   seen    663, expected     763
+1,000 or more dolphin clicks, 50 or more whale clicks     +0.080  -0.025 to +0.185   seen    391, expected     425
+1,000 or more dolphin clicks, 100 or more whale clicks    +0.067  -0.086 to +0.211   seen    254, expected     272
+
+Attack 2: one date or season carrying it
+2010                                                      -0.128  -0.225 to -0.054   seen    882, expected     782
+2011                                                      +0.028  -0.029 to +0.085   seen   2068, expected    2128
+2012                                                      +0.066  +0.016 to +0.114   seen   2269, expected    2429
+2013                                                      +0.042  -0.053 to +0.119   seen   1539, expected    1606
+2014                                                      +0.023  -0.038 to +0.079   seen    995, expected    1018
+2015                                                      +0.011  -0.055 to +0.077   seen   2082, expected    2106
+2016                                                      +0.008  -0.069 to +0.087   seen    467, expected     471
+leaving out one week moves the loss between +0.019 and +0.027
+
+Attack 3: recorders weighted equally; and against each other
+xMC                                                       +0.044  +0.016 to +0.072   seen   8038, expected    8408
+xGC                                                       -0.028  -0.148 to +0.086   seen   1171, expected    1140
+xDT                                                       -0.097  -0.199 to -0.012   seen   1093, expected     997
+mean of the three recorders -0.027  MC minus DT +0.141, range +0.052 to +0.246
+
+Attack 4: only visits with a whale on both sides (first and last piece beside), dolphin pieces that hold one
+MC   real 6823/8866 = 0.770   usual days 7931/9779 = 0.811   loss +0.051
+GC   real 884/1141 = 0.775   usual days 918/1274 = 0.721   loss -0.075
+DT   real 690/967 = 0.714   usual days 674/948 = 0.711   loss -0.004
+all  real 8397/10974 = 0.765   usual days 9523/12001 = 0.793   loss +0.036
+
+Attack 5: a usual day put in place of each visit, 300 sets. Real loss, scatter of the made-up losses, share of sets at least as far out
+MC all            +0.044   scatter 0.010   share 0.000
+GC all            -0.028   scatter 0.033   share 0.447
+DT all            -0.097   scatter 0.046   share 0.043
+MC under 200      +0.011   scatter 0.011   share 0.290
+GC under 200      -0.037   scatter 0.035   share 0.363
+DT under 200      -0.068   scatter 0.047   share 0.163
+MC 200 to 999     +0.064   scatter 0.016   share 0.000
+GC 200 to 999     -0.054   scatter 0.055   share 0.337
+DT 200 to 999     -0.371   scatter 0.103   share 0.003
+MC 1,000 or more  +0.192   scatter 0.023   share 0.000
+GC 1,000 or more  +0.090   scatter 0.090   share 0.297
+DT 1,000 or more  -0.007   scatter 0.243   share 0.897
+
+Attack 6: Mississippi Canyon by dolphin clicks and by least number of whale clicks
+MC, dolphin clicks under 200, whale clicks 1 or more      +0.011  -0.016 to +0.038   seen   5431, expected    5494
+MC, dolphin clicks 200 to 999, whale clicks 1 or more     +0.064  +0.022 to +0.103   seen   1843, expected    1968
+MC, dolphin clicks 1,000 or more, whale clicks 1 or more  +0.192  +0.125 to +0.258   seen    764, expected     945
+MC, dolphin clicks under 200, whale clicks 10 or more     -0.015  -0.049 to +0.018   seen   4145, expected    4085
+MC, dolphin clicks 200 to 999, whale clicks 10 or more    +0.022  -0.029 to +0.071   seen   1415, expected    1447
+MC, dolphin clicks 1,000 or more, whale clicks 10 or more +0.136  +0.048 to +0.222   seen    587, expected     680
+MC, dolphin clicks under 200, whale clicks 50 or more     -0.061  -0.107 to -0.015   seen   2526, expected    2382
+MC, dolphin clicks 200 to 999, whale clicks 50 or more    -0.011  -0.092 to +0.066   seen    842, expected     833
+MC, dolphin clicks 1,000 or more, whale clicks 50 or more +0.086  -0.034 to +0.198   seen    346, expected     378
+DT without 2010                                           -0.065  -0.162 to +0.017   seen   1034, expected     971
