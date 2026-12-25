@@ -132,9 +132,10 @@ The same search on the eleven others finds no step beyond chance ([output](../la
 
 ## How deep is the water?
 
-Our programs take one depth for each site. The archive lists one for each lander. At ten of the twelve they differ by 4 m or less, at AMAR679 by 24 m. **At AMAR705 it lists 900 m where we used 868.** AMAR508 stood 28 m from the same place and is listed at 867 m, so one of the two entries is off, and we cannot say which.
+Our programs take one depth for each site. The archive lists one for each lander. At ten of the twelve they differ by 4 m or less, at AMAR679 by 24 m. **At AMAR705 it lists 900 m where we used 868.** AMAR508 stood 28 m from the same place and is listed at 867 m, so one of the two entries is off. **The sound speaks for one depth under both landers,** as in our tracks.
 
 - **By the sound itself** the water over AMAR705 is 862 m deep (853 to 867) and over AMAR384 853 m (845 to 861), nine metres less and not 32. But the same measure gives 893 m for AMAR508, so it can be wrong by 26 m. In layered water it should also read 15 to 30 m too low, since [bent sound](../lander-moved/shallow.txt) arrives too steep. So it leaves both 868 and 900 m open ([program](../lander-moved/water.py), [output](../lander-moved/water.txt)).
+- **Measured apart by @GusevV1987** ([comment](https://github.com/DenisSergeevitch/whales2human/pull/2968#issuecomment-8075951970)), with programs of their own and in 55 pairs of recordings to 4 November, AMAR705 stands 5 m deeper than AMAR384 (-3 to 14), or -5 to 11 m with other array shapes. 32 m came up in no draw. The bend of the sound is the same for both, so it does not spoil the difference. Which depth is right for both stays open.
 - **The vertical from 5 November** does not depend on it: with 900 m it comes out the same to a tenth of a degree ([output](../lander-moved/second.txt)).
 - **All planned tests again with the listed depths** ([program](../lander-moved/planned.sh), [as listed](../lander-moved/scores/listed-depths), [as used](../lander-moved/scores/after), names with `planned`). No verdict that stands today changes.
 
