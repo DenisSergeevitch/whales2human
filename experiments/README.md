@@ -44536,7 +44536,7 @@ About five minutes for each line of the loop. Expect 52.3%, 30.4% and 4.9% for t
 
 ## Second listener-data screen
 
-[Page](archive-screen-2.md), [plan](archive-screen-2-plan.md). Python 3 standard library only. Needs network access. Downloads about 156 MB of narwhal tables plus metadata, manifests and 44 KB of range-read headers. Raw replies and data stay in `$D`, outside the repository.
+[Page](archive-screen-2.md), [plan](archive-screen-2-plan.md). Python 3 standard library only. Needs network access. Downloads about 156 MB of narwhal tables plus metadata, manifests and 44 KB of range-read headers. The plan's dated note approved only the 31 MB figshare tables; the Zenodo file and the beluga headers were read outside the plan ([deviations](archive-screen-2.md#deviations-from-the-plan)). Raw replies and data stay in `$D`, outside the repository.
 
 ```sh
 D="$HOME/whales2human-inputs"
@@ -44546,6 +44546,7 @@ python3 -I experiments/archive_screen_2/fetch_narwhal.py "$D/S-NARWHAL-CALLS"   
 python3 -I experiments/archive_screen_2/narwhal_check.py "$D/S-NARWHAL-CALLS"
 python3 -I experiments/archive_screen_2/narwhal_pairs.py "$D/S-NARWHAL-CLICKS"  # fetches Zenodo 7991775 if missing, MD5 checked
 python3 -I experiments/archive_screen_2/narwhal_xcheck.py "$D/S-NARWHAL-CLICKS" "$D/S-NARWHAL-CALLS"  # post hoc after review
+python3 -I experiments/archive_screen_2/review2_checks.py "$D/S-NARWHAL-CALLS" "$D/S-NARWHAL-CLICKS" "$D/screen2"  # post hoc after the second review, no network
 python3 -I experiments/archive_screen_2/ncei_list.py https://www.ncei.noaa.gov/data/oceans/archive/arc0086/0142174/ "$D/screen2/ncei_0142174_files.tsv"
 python3 -I experiments/archive_screen_2/beluga_heads.py "$D/screen2/beluga"
 curl -s -o "$D/screen2/beluga/0142174.1.1.xml" https://www.ncei.noaa.gov/data/oceans/archive/arc0086/0142174/0142174.1.1.xml
@@ -44555,8 +44556,9 @@ python3 -I experiments/archive_screen_2/beluga_manifest.py "$D/screen2/beluga"
 Expected output:
 
 - `narwhal_pairs` prints 3 overlapping pairs (Balder & Eistla 101.0 h, Jonas & Mutti 101.6 h, Mara & Thora 10.0 h) and 3233313 rows read.
-- `narwhal_check` prints 94 seconds (92 runs) of Eistla `contactCall`, against a Table 2 total of 94.
+- `narwhal_check` prints 94 seconds (92 runs) of Eistla `contactCall`, against a Table 2 total of 94. That Table 2 sum is not a call count (the columns overlap), so its check C is withdrawn; `review2_checks` makes the comparison with the Results text.
 - `narwhal_xcheck` prints identical depth on all shared seconds, a best shift of 0 for Eistla and Thora, and pair coverage of 35995, 363480 and 365825 s.
+- `review2_checks` prints, in about 5 s, the same lines as [review2_checks-output.txt](archive_screen_2/review2_checks-output.txt). Every count matches the Results text of Ames et al. 2021 (Eistla 500, 148, 352, 116, 98, 18, 50, 94, 210, 54, 104, 21; Thora 586, 426; Freya 26, 7). There are four NO MATCH lines, all durations: Eistla's span (101.08 h against 102.67 h), Thora's record from her first type T call (97.03 h against 101.0 h), and Freya's silent and calling times (37.16 h and 31.06 h against 36.8 h and 31.4 h). It also prints Thora's 35 labels inside the overlap with Mára (32 `contactCall`, 3 `otherWhale`), series starts 0 h 42 min 45 s, 0 h 26 min 01 s and 1 h 30 min 00 s apart, and 12 capped queries.
 - `beluga_manifest` prints 134 files, 4 deployments and 5 identical-content groups. Three of the groups are `.dtg` copies; the other two are metadata.
 
 Catalogue hit counts change as the catalogues change. Hashes of the narwhal files are in [inputs.sha256](inputs.sha256).
