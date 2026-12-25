@@ -53,7 +53,7 @@ The gain is a log score: +0.065 makes the forecast about 7% better per start. In
 
 ## What is open
 
-- **Reaction, or the same moment?** On the tags of 2014–2016 answers alone do not fit. Two whales start within 0.15 s of each other 2.40 times as often as chance, simulated whales that only answer 1.06 times (0.81–1.33). The real ratio is above 1 on 13 of 14 dates, and without the largest date it is 2.76. The 0.15 s come from trained dolphins, nobody knows how fast a sperm whale can answer ([T-2357](../failed/answering-alone.md)). One coda split between two whales would have to explain 45% of these pairs, and the marks allow at most about 22% ([T-2524](second-voice.md)). In May 2018 and in the remote recordings it is undecided, and at the birth of 2023 it failed its rule. What else links the whales is not known. (*Later:* [T-2507](push-from-outside.md) tried calling that people started, in dolphins. It could not decide either.) (*Later:* on the same tags the near starts are 4.8 times chance while the wearer goes down and 1.9 times at other stages, [T-2821](joint-starts-by-stage.md).)
+- **Reaction, or the same moment?** On the tags of 2014–2016 answers alone do not fit. Two whales start within 0.15 s of each other 2.40 times as often as chance, simulated whales that only answer 1.06 times (0.81–1.33). The real ratio is above 1 on 13 of 14 dates, and without the largest date it is 2.76. The 0.15 s come from trained dolphins, nobody knows how fast a sperm whale can answer ([T-2357](../failed/answering-alone.md)). The [direct check of these 116 pairs](second-voice.md#the-116-pairs-in-the-timing-test) supersedes the 45% versus 22% comparison. Keeping every pair with clicks 1 to under 20 ms apart, it takes at least 56 removals to reach the old 1.33 on fixed clocks. How many series were actually split remains open. In May 2018 and in the remote recordings it is undecided, and at the birth of 2023 it failed its rule. What else links the whales is not known. (*Later:* [T-2507](push-from-outside.md) tried calling that people started, in dolphins. It could not decide either.) (*Later:* on the same tags the near starts are 4.8 times chance while the wearer goes down and 1.9 times at other stages, [T-2821](joint-starts-by-stage.md).)
 - **Does it exist outside the tags?** Not shown, and not excluded:
   - four encounters off Hawaii, callers told apart by direction: 1.19 (0.63–2.25), where the same count on tags gives 3.58 (1.88–6.83). These callers did not call in shared spells, so perhaps they were not talking to each other ([T-1437](near-join.md));
   - a fifth encounter there, whales of the same group, nearly all pairs from one group: 1.08 (0.86–1.34). Over the window in which the tags give 1.42 (1.24–1.64) it is 1.02 (0.73–1.43). Picked afterwards, callers at least 4° apart give 1.46 (1.14–1.86) ([T-1475](../failed/hawaii-within-group-join.md));
@@ -63,9 +63,25 @@ The gain is a log score: +0.065 makes the forecast about 7% better per start. In
 
 ## Next test
 
+**Record the times we could actually issue forecasts.** In a separate
+[fixed-clock audit](../failed/marked-grid.md#one-second-without-voice-labels)
+(@weals-theater, [#2884](https://github.com/DenisSergeevitch/whales2human/pull/2884)), requiring a second without a wearer start
+already identified the role of every newer opening. Dropping that
+condition reversed the fitted sign for an opening of unknown source.
+Keep forecasts issued before the role is known and compare with a
+detector of the wearer's own starts alone. This leaves the conditional
+rates above unchanged.
+
 **Two tagged whales that call together, on one clock, or an encounter recorded by tags and by a hydrophone array at once.** Then the order of the two starts can be measured at both whales, if each caller is checked independently ([hear who](cross-view-callers.md)). [T-1437](near-join.md#what-to-do-next) names array recordings beside Dominican families that might do. Most of them can only be had on request. We will not cut S19A or S04 again for this question.
 
 **A smaller one, without new whales:** listen blind to the pairs within 0.15 s of 2014–2016, beside pairs 0.15 to 0.5 s apart. Are there two whales in both? If not, the fastest starts are a matter of labels ([T-2357](../failed/answering-alone.md#next-test)).
+
+**Check the individual clicks.** In [T-2895](../failed/blind-gap-tracks.md)
+even assigning alternating clicks to the two rows put the median
+delays more than 4 µs apart in ten of 13 pairs on one day. In none
+did every delay on one side clear every delay on the other by that
+much. Look for a partial echo before grouping clicks and retain
+unresolved assignments.
 
 ## The 21 pages
 
