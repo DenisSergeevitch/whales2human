@@ -692,8 +692,8 @@ def build_blinded_inventory() -> list[dict[str, str]]:
         ("grp_09_azpang", "no", "yes", "no", "no", "no", "no", "no", "no", "no"),
         # grp_10: Azores 2021-08-03 sw21_215a/b (S429C non-overlapping group; spent in #300/#429/#1229/#1420; click-at-depth only)
         ("grp_10_az21_215", "no", "yes", "no", "no", "no", "no", "no", "no", "no"),
-        # grp_11: Azores 2021-2022 OSF body-condition & glide (S-PAIR-RECORDS Burslem 2025 BUH2X; 4 same-day label pairs, inventory-only in #1018, 0 encounters scored)
-        ("grp_11_azburs", "yes", "yes", "no", "no", "no", "no", "no", "no", "no"),
+        # grp_11: Azores 2021-2022 OSF body-condition & glide (S-PAIR-RECORDS Burslem 2025 BUH2X; 4 same-day label pairs; spent in #1420 via sw21_230a [2021-08-18, 40 windows in caller-ascent-rows.tsv]; sw21_232, sw22_201, sw22_234 remain unspent)
+        ("grp_11_azburs", "no", "yes", "no", "no", "no", "no", "no", "no", "no"),
         # grp_12: Mediterranean 2003 sw03_249a/b/c & sw03_253a/b/c (S429C non-overlapping groups; spent in #1420/#1445; click-at-depth only; 0 codas/pitch)
         ("grp_12_med03", "no", "yes", "no", "no", "no", "no", "no", "no", "no"),
         # grp_13: Gulf of Mexico SWSS 2002-2003 (S174G/S344L/S344J/S1020D + 5 overlapping S429C groups; spent in #351/#400/#996/#1362/#1420)
