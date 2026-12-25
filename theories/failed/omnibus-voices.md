@@ -10,6 +10,8 @@
 
 *Later check, 2026-12-22:* the same test [finds people talking](../current/human-control.md) in 99 of 100 samples of this size. It also reports a response where there is none if a quarter of the calls are credited to the wrong voice.
 
+*Later check, 2026-12-23:* with [each date weighted by what it can tell](../current/date-weights.md) everything together gains +0.044 bits on these gaps (95% −0.057 to +0.145) and +0.072 on all 14 dates without codas credited to two whales (+0.021 to +0.123). It is all timing, and the clearest part is that whales start together. Click count and duration still add nothing. The verdict here stays: the weights were chosen after these gains were public.
+
 ## What was asked, for someone new to whales
 
 Sperm whales exchange short click patterns called codas. A tag on one whale (the "wearer") records its own codas and those of nearby whales ("other voices"). More than twenty earlier tests here each picked **one** feature of the other voice and asked whether it predicts the wearer's next call. Examples include tempo, coda type, click count and the identity coda. All failed or stayed inconclusive. This test asks the question once for **everything** at the same time, in the spirit of Granger causality. Does the other voices' past help forecast the wearer's next start, beyond what the wearer's own past already tells us? Three nested steps then ask where any help comes from: the overall calling rate, exact timing, or the click pattern.

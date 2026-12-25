@@ -1,0 +1,9 @@
+8 ms later after every shot: more than the shots did by 9.1 errors over zero, 6.6 over deaf whales, adds +0.0728 by 14.3 errors: ruled out. Without any one week at least 6.14 errors
+3 ms later after every shot: more than the shots did by 1.1 errors over zero, 0.6 over deaf whales, adds +0.0084 by 1.8 errors: NOT ruled out. Without any one week at least 0.32 errors
+4 ms later after every shot: more than the shots did by 2.8 errors over zero, 1.8 over deaf whales, adds +0.0206 by 5.2 errors: NOT ruled out. Without any one week at least 1.47 errors
+5 ms later after every shot: more than the shots did by 3.6 errors over zero, 2.7 over deaf whales, adds +0.0341 by 5.4 errors: ruled out. Without any one week at least 2.39 errors
+6 ms later after every shot: more than the shots did by 6.8 errors over zero, 4.8 over deaf whales, adds +0.0493 by 10.8 errors: ruled out. Without any one week at least 4.36 errors
+a pause after 1 shot in 20: more than the shots did by 5.2 errors over zero, 3.9 over deaf whales, adds +0.0267 by 11.4 errors: ruled out. Without any one week at least 3.45 errors
+a pause after 1 shot in 40: more than the shots did by 1.5 errors over zero, 1.3 over deaf whales, adds +0.0059 by 4.6 errors: NOT ruled out. Without any one week at least 1.00 errors
+a pause after 1 shot in 30: more than the shots did by 2.7 errors over zero, 2.1 over deaf whales, adds +0.0119 by 7.2 errors: NOT ruled out. Without any one week at least 1.72 errors
+a pause after 1 shot in 25: more than the shots did by 3.7 errors over zero, 2.8 over deaf whales, adds +0.0174 by 9.0 errors: ruled out. Without any one week at least 2.37 errors

@@ -45,7 +45,7 @@ def index(deployment):
 def index_low(deployment):
     """2017-2018: one file per hydrophone. Only moments recorded on all four, as [name, bytes, [four names], [four sizes]]."""
     found = []
-    for c in "1234":
+    for c in "1235" if deployment.endswith("amar375") else "1234":           # AMAR375 numbers its fourth hydrophone 5
         part = {}
         for folder in (f"{deployment}.{c}", f"{deployment}.{c}tr"):
             token = None

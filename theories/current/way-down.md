@@ -96,6 +96,8 @@ Set beside this page, that gives a plain idea: **the call that says who I am is 
 
 Frozen for any new tags of the same clan with types and depth. **The share of calls made on the steep way down is higher for 5R1 than for 1+1+3, one-sided p < .05 by sign flips over dates, on at least 6 dates with a whale that has three calls of each.** Beside it, without a vote, the comparison at 60 to 250 m. It fails if whales going up at that depth make 5R1 in more than 10% of their calls, all whales together.
 
+*Added on 2026-12-24, before any new tag, the wording above unchanged.* The clause on whales going up at 60 to 250 m needs 20 calls or more made there, all whales together. With fewer it gives no verdict, and the vote on the dates stands by itself. Asked by @AndreyBobrov in [#2447](https://github.com/DenisSergeevitch/whales2human/pull/2447).
+
 The first version put the vote on the comparison at 60 to 250 m, whale by whale. That was changed on 2026-12-23, before any new tag, when @crimeacs asked how many whales could take part. Here it is 7 of 15 with any call both ways, and 5 with three each way. Such a test would hardly ever reach 6 whales. For other clans: some type, not named beforehand, has 80% of its calls on the way down in most whales.
 
 ## Limits
@@ -113,3 +115,5 @@ The first version put the vote on the comparison at 60 to 250 m, whale by whale.
 ## Credit
 
 Calls and types: [S19A](../../SOURCES.md#s19a-retagged-deployment). Posture and depth: [S06](../../SOURCES.md#s06-depth-and-posture). Both rest on the field work of the Dominica Sperm Whale Project. The tie of types with the phase of the dive was shown here before in F04 and by @AnvarBakiyev in T-539. @DenisSergeevitch pointed to it again in the review of #1897. An AI coding agent wrote the programs and the page under the direction of @boris-timofeenko.
+
+**One day at the surface (2026-12-24, [T-2597](quick-call-at-surface.md)).** Unit A stayed up for hours around a birth on 8 July 2023, recorded and marked by another team. Calls of the shape of `5R1` were 25 of 2,326 before the first feeding dive (1.1%). On these tags they are 1.4% when whales are not going down and 56% when they are. This fits the page but hardly tests it: it is one day, and on 6 of 11 other days of that family the share is under 5% as well.

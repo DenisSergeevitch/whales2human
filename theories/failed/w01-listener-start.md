@@ -229,7 +229,8 @@ on these dates.
 
 W01 remains a forecast of how soon an annotated rapid sequence ends.
 This test asked a different question: whether that slowdown predicts
-another voice's next start.
+another voice's next start. [T-2553](w01-focal-listener.md) later asked
+the same clock of the S19A tag wearer and found too few scored windows.
 
 ## Pre-confirmation selection audit
 
