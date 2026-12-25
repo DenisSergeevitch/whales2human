@@ -3,11 +3,14 @@
   guadeloupe_rows.py check                     recompute the page from the committed tables, no audio
   guadeloupe_rows.py pairs                     fetch only the files with separate pairs, print their rows
   guadeloupe_rows.py counts FILES JOINS WRONG  tables from the output of guadeloupe_cuts.py
+  guadeloupe_rows.py readings WAV...           counts under other readings of the written rules
 
-The detector and the history rules are those of guadeloupe_cuts.py, unchanged.
+Except in readings, the detector and the history rules are those of
+guadeloupe_cuts.py, unchanged.
 Samples count from zero at 256 kHz, from the start of the named file.
 """
 
+from collections import Counter
 import csv
 from hashlib import sha256
 import io
@@ -18,13 +21,14 @@ import subprocess
 import sys
 import zlib
 
+import numpy as np
 import soundfile as sf
-from scipy.signal import sosfilt
+from scipy.signal import butter, sosfilt
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from guadeloupe import RANGES  # noqa:E402
-from guadeloupe_cuts import FILTER, MS, RATE, SIZE, echoes, filename, histories, lag_separation, pulses, select  # noqa:E402
+from guadeloupe_cuts import CUT, FILTER, MS, RATE, REG, SIDE, SIZE, Echo, echoes, filename, histories, lag_separation, pulses, select, similarity  # noqa:E402
 
 URL = "https://www.seanoe.org/data/00965/107662/data/121020.zip"
 MARKS = [f"{who}{n}_{what}" for who in "ab" for n in range(1, 5) for what in ("start", "lag")]
@@ -36,6 +40,18 @@ COUNTS = {
     "lag_failure": "similar_lag", "offset_failure": "parallel", "passed": "eligible_links", "within_10_100_ms": "near",
 }  # fmt: skip
 CONTROLS = {"positive_regular_fours": ("positive", "regular4"), "positive_fourth_pulses": ("positive", "anchors"), "long_regular_fours": ("long", "regular4"), "long_fourth_pulses": ("long", "anchors")}
+
+SUMS = ("retained", "regular_fours", "eligible_fourth_pulses", "recent_pairs", "share_a_mark", "lag_failure", "offset_failure", "passed", "within_10_100_ms")
+PAGE = {
+    "original 25 files": (1159, 74, 74, 27, 27, 0, 0, 0, 0),
+    "other 216 files": (10262, 475, 475, 107, 93, 8, 0, 6, 0),
+    "all 241 files": (11421, 549, 549, 134, 120, 8, 0, 6, 0),
+    "joins outside the original 25": (None, None, 131, 26, 23, 0, 0, 3, 0),
+    "joins touching an original file": (None, None, 37, 12, 12, 0, 0, 0, 0),
+    "all 240 joins": (None, 535, 168, 38, 35, 0, 0, 3, 0),
+    "the 230 left halves of the control": (None, None, 168, 38, 35, 0, 0, 3, 0),
+    "wrong neighbors, i+11": (None, None, 154, 36, 33, 0, 0, 3, 0),
+}  # what guadeloupe-remaining.md says, None where it gives no number
 
 
 def table(name):
@@ -51,7 +67,10 @@ def show(head, lines, out=sys.stdout):
 def separate(name, x):
     """Every recent pair of regular histories without a common mark, in one file."""
     y = sosfilt(FILTER, x)
-    runs, _ = histories(select(echoes(y, pulses(y))[1]["short"])[0])
+    yield from disjoint(name, histories(select(echoes(y, pulses(y))[1]["short"])[0])[0])
+
+
+def disjoint(name, runs):
     for j, b in enumerate(runs):
         for a in runs[:j][::-1]:
             age = b.end - a.end
@@ -75,7 +94,12 @@ def row(name, a, b, a_period, b_period, separation):
 
 def fetch(r):
     a, b = int(r["first_byte"]), int(r["last_byte"])
-    data = subprocess.check_output(["curl", "--proto", "=https", "-fsS", "--retry", "2", "--range", f"{a}-{b}", URL])
+    data = b""
+    for _ in range(20):  # the server often stops early, then ask for the rest
+        rest = ["--range", f"{a + len(data)}-{b}", "--max-filesize", str(b - a + 1 - len(data))]
+        data += subprocess.run(["curl", "--proto", "=https", "--http1.1", "-fsS", "--speed-limit", "500", "--speed-time", "400", *rest, URL], stdout=subprocess.PIPE).stdout
+        if len(data) >= b - a + 1:
+            break
     if len(data) != b - a + 1 or data[:4] != b"PK\x03\x04":
         raise ValueError("Wrong byte range")
     wav = zlib.decompress(data[30 + sum(unpack_from("<HH", data, 26)) :], -15)
@@ -130,13 +154,23 @@ def check():
         ("wrong neighbors, i+11", wrong),
     ):
         print(label, len(rows), {k: total(rows, k) for k in (*COUNTS, *CONTROLS)})
+        assert all(n in (None, total(rows, k)) for k, n in zip(SUMS, PAGE[label], strict=True)), label
+    assert [total(files, k) for k in list(COUNTS)[:5]] == [204005, 12783, 719, 343, 300]
     for r in files + joins:
         v = {k: int(r[k]) for k in COUNTS}
         assert v["inverted_matches"] - v["several_later_peaks"] - v["shared_later_peak"] - v["earlier_peak_is_reflection"] == v["retained"]
         assert v["share_a_mark"] + v["lag_failure"] + v["offset_failure"] + v["passed"] == v["recent_pairs"]
     for r in pairs:
         a, b = ([(int(r[f"{w}{n}_start"]), int(r[f"{w}{n}_lag"])) for n in range(1, 5)] for w in "ab")
-        assert len({p for p, _ in a + b}) == 8
+        mine, other = ([t for p, lag in w for t in (p, p + lag)] for w in (a, b))
+        assert min(abs(p - q) for p in mine for q in other) > 2 * REG  # neither starts nor returns in common
+        for w in (a, b):  # each history regular, A recent enough
+            lags = [lag for _, lag in w]
+            gaps = [q[0] - p[0] for p, q in zip(w, w[1:])]
+            mid = sorted(gaps)[1]
+            assert 12 * MS <= min(lags) and max(lags) <= min(54 * MS, min(lags) + MS)
+            assert 350 * MS <= min(gaps) and max(gaps) <= 1500 * MS and 100 * max(abs(g - mid) for g in gaps) <= 15 * mid
+        assert 0 <= b[3][0] - a[3][0] < min(1500 * MS, int(r["a_period"]))
         la, lb = [x[1] for x in a], [x[1] for x in b]
         again = row(r["file"], a, b, period([x[0] for x in a]), period([x[0] for x in b]), max(min(la) - max(lb), min(lb) - max(la)))
         assert list(map(str, again)) == [r[k] for k in PAIRS], r["file"]
@@ -144,6 +178,59 @@ def check():
         n = {f: sum(r["file"] == f and r["result"] == key for r in pairs) for f in names}
         assert all(int(r[col]) == n[r["file"]] for r in files)
         print("pairs without a common mark,", key, sum(n.values()), "within 10-100 ms", sum(r["result"] == key and r["within_10_100_ms"] == "yes" for r in pairs))
+    print("all totals are those of the page")
+
+
+def tally(edges, kept, joined=False):
+    runs, _ = histories(kept)
+    ends = [b for b in runs if not joined or 20 * RATE <= b.end < 40 * RATE]
+    recent = [(a, b) for b in ends for a in runs[: runs.index(b)] if b.end - a.end < min(a.period, 1500 * MS)]
+    apart = [v[-4:] for v in disjoint("", runs) if not joined or 20 * RATE <= v[15] < 40 * RATE]
+    out = Counter(matches=len(edges), retained=len(kept), regular_fours=len(runs), eligible_fourth_pulses=len(ends), recent_pairs=len(recent))
+    out.update(share_a_mark=len(recent) - len(apart), **{f"{k}_result": sum(v[2] == k for v in apart) for k in ("lag", "offset", "pass")})
+    out.update(passed_10_100_ms=sum(v[2:] == ["pass", "yes"] for v in apart), failed_10_100_ms=sum(v[3] == "yes" and v[2] != "pass" for v in apart))
+    return out
+
+
+def readings(paths):
+    """Rules that the plans leave open, each decided the other way with all else as in the program.
+    The exclusions one after another are not in the plan. They show what its full list changes."""
+    narrow = butter(2, (4000, 30000), "bandpass", fs=RATE, output="sos")
+    sums = {k: Counter() for k in ("as in the program", "filter of fourth order in all", "12-54 ms between block centers", "exclusions one after another", "last 4 ms kept", "joins as in the program", "joins, filter of fourth order in all")}
+
+    def short(y, pk):
+        return echoes(y, pk)[1]["short"]
+
+    before, joins, names = None, 0, [filename(i) for i in range(241)]
+    for path in paths:
+        x = sf.read(path, dtype="float64")[0]
+        y, z = sosfilt(FILTER, x), sosfilt(narrow, x)
+        pk, wide = pulses(y), pulses(z)
+        late = pulses(np.append(y, np.zeros(RATE)))
+        late = late[late < len(y)]
+        near = [(int(p), int(q)) for p in pk for q in pk if 12 * MS <= q - p <= 54 * MS]
+        near = [Echo(p, q, q - p + s, c) for p, q in near for s, c, ratio in [similarity(y, p, q)] if c <= -0.65 and 0.07**2 <= ratio <= 1]
+        edges = short(y, pk)
+        n = Counter(e.start for e in edges)
+        turns = [e for e in edges if n[e.start] == 1]
+        n = Counter(e.other for e in turns)
+        turns = [e for e in turns if n[e.other] == 1]
+        returns = {e.other for e in turns}
+        found = [(pk, edges, select(edges)[0]), (wide, short(z, wide), None), (pk, near, None), (pk, edges, [e for e in turns if e.start not in returns])]
+        found.append((late, short(y, late[late <= len(y) - SIDE - REG]), None))
+        for total_, (peaks, e, kept) in zip(sums.values(), found):
+            total_.update(candidate_peaks=len(peaks), **tally(e, select(e)[0] if kept is None else kept))
+        minute = names.index(Path(path).name)
+        if before and before[0] == minute - 1:  # real neighbors only
+            w = np.concatenate([before[1][CUT:], x[:CUT]])
+            joins += 1
+            for total_, f in zip(list(sums.values())[-2:], (FILTER, narrow)):
+                y = sosfilt(f, w)
+                pk = pulses(y)
+                total_.update(candidate_peaks=len(pk), **tally(short(y, pk), select(short(y, pk))[0], True))
+        before = minute, x
+    head = ["candidate_peaks", *tally([], [])]
+    show(["reading", "windows", *head], [[k, joins if k.startswith("joins") else len(paths), *(v[h] for h in head)] for k, v in sums.items()])
 
 
 if __name__ == "__main__":
@@ -159,5 +246,7 @@ if __name__ == "__main__":
         for kind, head in (("file", ["file"]), ("join", ["first_file", "second_file"])):
             with open(f"guadeloupe-{kind}-counts.tsv", "x") as f:
                 show([*head, *COUNTS, *CONTROLS], [r for k, r in rows if k == kind], f)
+    elif mode == "readings" and len(sys.argv) > 2:
+        readings(sorted(sys.argv[2:], key=lambda p: Path(p).name))
     else:
         raise SystemExit(__doc__)

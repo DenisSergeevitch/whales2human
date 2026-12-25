@@ -8452,9 +8452,11 @@ The original-file measurement and the recut windows
 reuse the same recording.
 
 **Without the archive.** [The program for the rows](guadeloupe_rows.py)
-adds up the committed tables, compares the 25 files of PR 188 with
-its own list and byte ranges, checks the 240 counter steps and works
-out the 14 pairs again from their eight marks. It needs no audio:
+adds up the committed tables and compares the sums with the numbers of
+the page, copied into the program. It compares the 25 files of PR 188
+with its own list and byte ranges, checks the 240 counter steps, tests
+the history rules on the 14 pairs and works out their results again from
+the eight marks. It needs no audio:
 
 ```sh
 python3 -I experiments/guadeloupe_rows.py check
@@ -8468,9 +8470,55 @@ SHA-256). The archive can take a minute or more to answer each request:
 python3 -I experiments/guadeloupe_rows.py pairs | diff - experiments/guadeloupe-pairs.tsv && echo same
 ```
 
+What the columns mean:
+
+- [Members](guadeloupe-members.tsv): the byte range counts from zero,
+  includes both ends and starts at the file's header inside the ZIP. The
+  SHA-256 is that of the unpacked WAV, so hashing the range gives
+  another value. `sequence` is the sample counter in the WAV header.
+- [Pairs](guadeloupe-pairs.tsv): A is the history that ends first. All
+  times are samples at 256 kHz, only `projected_gap_ms` is in ms. A start
+  is the center of the 64-sample block of the mark. A lag is the delay to
+  the later peak after registration. A period is the median of the three
+  gaps. `age` is B4 minus A4, and `offset_spread` is the range of the four
+  differences between the starts of A and B. The gap is B minus A. `result`
+  is `pass` or the first rule that failed: `lag` (separation under 4 ms) or
+  `offset` (spread of 3 ms or less).
+- [Files](guadeloupe-file-counts.tsv) and [joins](guadeloupe-join-counts.tsv):
+  peaks, matches, losses, retained marks and `regular_fours` cover the
+  whole minute. In the joins, `eligible_fourth_pulses`, the pairs and
+  their results cover only a last pulse at 20–40 s. `within_10_100_ms`
+  counts pairs that passed. The controls are `positive` (same sign at
+  12–54 ms) and `long` (reversed sign at 60–102 ms), again with
+  `regular_fours` for the whole minute and `fourth_pulses` for 20–40 s.
+
 The two tables of counts come from the three outputs of the full replay
-above: `guadeloupe_rows.py counts files.jsonl joins.jsonl decoy.jsonl`.
-To check extracted WAVs against the list:
+above: `guadeloupe_rows.py counts files.jsonl joins.jsonl decoy.jsonl`
+writes them into the current folder, unless they are there already.
+
+**Rules that the two plans leave open**, as the program has them:
+
+- The filter is `scipy.signal.butter(4, (4000, 30000), "bandpass")`, run
+  forward once. That is eighth order in all.
+- Peaks in the last 4 ms of a minute are dropped.
+- The 12–54 ms limit applies to the delay after registration.
+- The three exclusions use the full list of matches, as the plan says. A
+  match with two reasons is counted under the first of: several later
+  peaks, a shared later peak, an earlier peak that is itself a reflection.
+
+A history is a last mark plus the three latest earlier marks within ±1 ms
+of its delay. To count with the rules
+[the other way](../theories/current/guadeloupe-remaining.md#rules-that-only-the-program-settled),
+give the program the extracted WAVs. It also makes the joins between
+neighbors among them. All 241 take 11 GB and about five minutes on one core:
+
+```sh
+python3 -I experiments/guadeloupe_rows.py readings path/to/*.wav
+```
+
+The tables and these counts were made with Python 3.13.13, NumPy 2.5.5,
+SciPy 1.18.1 and SoundFile 0.14.0. The totals equal those of the versions
+named above. To check extracted WAVs against the list:
 
 ```sh
 awk -F'\t' 'NR > 1 {print $2 "  " $1}' experiments/guadeloupe-members.tsv | sha256sum -c

@@ -5,11 +5,12 @@ When we joined consecutive half-minutes and checked the central
 20 seconds, the three pairs that passed the history screen had
 projected gaps of **236.5, 284.5 and 422 ms**. The forecast
 requires 10–100 ms. All three histories ended before the join.
-We got exactly those pairs even with the wrong second half.
+We got exactly those pairs even with the wrong second half, as it
+must be: their marks end before the join.
 
 [Original study](guadeloupe.md) · [Plan before joining](../../experiments/guadeloupe-remaining-plan.md)
 · [Replay](../../experiments/README.md#guadeloupe-file-cuts)
-· [Rows and counts](#rows-and-counts-for-checking-without-the-archive) ·
+· [Rows and counts](#rows-and-counts-for-each-file-and-join) ·
 [Le Gall, Ponchart and Menut, IFREMER, S188G](../../SOURCES.md#s188g-guadeloupe-echoes).
 
 ## Why the file cuts matter
@@ -100,13 +101,18 @@ replacement. It cannot remove every later consequence of a filter
 transient. The other three original pairs lay outside these central
 windows. Removing any one window still leaves zero close approaches.
 
-## Rows and counts, for checking without the archive
+## Rows and counts for each file and join
 
 [The review](https://github.com/DenisSergeevitch/whales2human/pull/447#pullrequestreview-6453443502)
 asked for these. The plan had said that no per-event rows would be
-committed. They were made on 25 December 2026 by streaming the ZIP
-([S188G](../../SOURCES.md#s188g-guadeloupe-echoes)) again and running
-the programs above unchanged. Every total on this page came out the same.
+committed. They were made on 25 December 2026 by reading the ZIP
+([S188G](../../SOURCES.md#s188g-guadeloupe-echoes)) again piece by
+piece with the unchanged detector. The size, the directory and the
+CRC-32 of all 241 recordings agree with the ZIP. We did not compute the
+SHA-256 of the whole ZIP again, which the plan checks before decoding.
+Every total on this page came out the same. This recount is
+exploratory: we had read the totals first.
+[What the columns mean](../../experiments/README.md#guadeloupe-file-cuts).
 
 - [All 241 files](../../experiments/guadeloupe-members.tsv): SHA-256,
   byte range in the ZIP and sample counter. The 25 files of PR 188
@@ -115,10 +121,10 @@ the programs above unchanged. Every total on this page came out the same.
   [per join](../../experiments/guadeloupe-join-counts.tsv), the 230
   wrong neighbors included.
 - [The 14 separate pairs](../../experiments/guadeloupe-pairs.tsv): the
-  eight mark starts and lags, both periods, the projected gap and the
-  reason for passing or failing.
+  eight mark starts and lags, both median periods, the projected gap
+  and the reason for passing or failing.
 
-| File, UTC | A4 | B4 | Lag separation, ms | Projected gap, ms | History screen |
+| File, UTC | A4 | B4 | Lag separation, ms | Projected B minus A, ms | History screen |
 | --- | ---: | ---: | ---: | ---: | --- |
 | 13:53 | 3,538,464 | 3,650,656 | 2.80 | +386.75 | fails, lags too close |
 | 13:53 | 3,650,656 | 3,677,600 | 2.80 | +170.50 | fails, lags too close |
@@ -140,8 +146,39 @@ zero at the start of the file. The lag separation is the distance between
 the two ranges of delays. It must be at least 4 ms. "Pass" means that the
 pair passed the history screen. It then still needed a projected gap of
 10–100 ms. No pair had one, also not among the eight that failed: the
-smallest is 138 ms. The rows are not independent: the six at 13:53 come
-from the same two series of marks.
+smallest is 138 ms. The rows are not independent. They come from six
+stretches of sound, each in a different minute, and the 14 pairs use only
+60 different marks. The six that pass come from four minutes. That the
+other 235 files hold no separate pair still rests on the full run.
+
+## Rules that only the program settled
+
+A rebuild from the two plans alone, on 25 December, found three rules
+that the plans leave open: what "fourth-order" means for the filter, what
+the 12–54 ms limit is measured on, and what happens at the end of a minute.
+The results on this page use the program's choice. We then counted all 241
+files with each rule the other way. The last line departs from the plan,
+which uses the full list of matches:
+
+| Reading | Matches | Retained | Regular fours | Recent pairs | Share a mark | Lag failure | Pass | Within 10–100 ms |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| As in the program | 12,783 | 11,421 | 549 | 134 | 120 | 8 | 6 | 0 |
+| Filter of fourth order in all, not eighth | 12,976 | 11,872 | 660 | 172 | 152 | 13 | 7 | 0 |
+| 12–54 ms between block centers | 12,937 | 11,567 | 548 | 134 | 120 | 8 | 6 | 0 |
+| Last 4 ms kept | 12,783 | 11,421 | 549 | 134 | 120 | 8 | 6 | 0 |
+| 240 joins, as in the program | 12,797 | 11,435 | 168 | 38 | 35 | 0 | 3 | 0 |
+| 240 joins, filter of fourth order in all | 12,993 | 11,891 | 194 | 35 | 33 | 0 | 2 | 0 |
+| Not in the plan: exclusions one after another | 12,783 | 11,510 | 555 | 130 | 115 | 9 | 6 | 0 |
+
+The joins were counted the other way for the filter only. In them,
+regular fours are those that end at 20–40 s. **No reading
+gives a pair that passes at 10–100 ms, so the forecast stays untested.**
+The filter matters most. With fourth order in all, the pass at 14:41 is
+lost and two appear, at 14:42 (+251 ms) and 14:51 (+1,238 ms). One pair
+at 13:53 is then 92 ms apart. It fails because its lags are only 2.81 ms
+apart, where 4 ms are required. Keeping the last 4 ms adds 18 candidate
+peaks (204,023) and no match. This check was added later, after the
+results were known.
 
 ## A second time check, found after the plan
 
@@ -154,7 +191,10 @@ differences were 168,960,000 samples. We found no counter jump.
 This cannot exclude hidden padding, clock drift or lost packets.
 
 @GusevV1987 used Codex to design and implement the check and Grok
-to reconstruct it from the samples separately. File boundaries under
+to reconstruct it from the samples separately. Claude made the
+tables of rows and counts and counted the other readings. Another Claude
+agent found the 14 pairs again with its own detector, written from the
+plans, and ran it on 90 of the 241 files. File boundaries under
 this convention did not supply a way to test the forecast. The next
 useful observation would be two independently localized click trains
 with overlapping coverage and a verified common clock.
