@@ -25,6 +25,7 @@ python3 follow.py "$D"/ble384.pkl "$D"/ble384/clicks verticals.json "$D"/new/ble
 sh rescore.sh PLAIN CHECKED scores/after
 sh planned.sh PLAIN scores/after                                                              # the planned tests of the later seasons, names with planned
 python3 water.py verticals.json ble705="$D"/ble705.pkl,"$D"/ble705/clicks ...                 # water.txt, one such argument for each lander
+(python3 shallow.py rays; python3 shallow.py score CHECKED wil504="$D"/wil504.pkl,"$D"/wil504/clicks ...) > shallow.txt      # the eight landers off Savannah and Wilmington, two minutes
 python3 other_shape.py "$D"/ble384.pkl "$D"/ble384/clicks "$D"/ble705.pkl both.csv.gz verticals.json      # other-shape.txt
 ```
 

@@ -134,7 +134,7 @@ The same search on the eleven others finds no step beyond chance ([output](../la
 
 Our programs take one depth for each site. The archive lists one for each lander. At ten of the twelve they differ by 4 m or less, at AMAR679 by 24 m. **At AMAR705 it lists 900 m where we used 868.** AMAR508 stood 28 m from the same place and is listed at 867 m, so one of the two entries is off, and we cannot say which.
 
-- **By the sound itself** the water over AMAR705 is 862 m deep (853 to 867) and over AMAR384 853 m (845 to 861), nine metres less and not 32. But the same measure gives 893 m for AMAR508, so it can be wrong by 26 m ([program](../lander-moved/water.py), [output](../lander-moved/water.txt)).
+- **By the sound itself** the water over AMAR705 is 862 m deep (853 to 867) and over AMAR384 853 m (845 to 861), nine metres less and not 32. But the same measure gives 893 m for AMAR508, so it can be wrong by 26 m. In layered water it should also read 15 to 30 m too low, since [bent sound](../lander-moved/shallow.txt) arrives too steep. So it leaves both 868 and 900 m open ([program](../lander-moved/water.py), [output](../lander-moved/water.txt)).
 - **The vertical from 5 November** does not depend on it: with 900 m it comes out the same to a tenth of a degree ([output](../lander-moved/second.txt)).
 - **All planned tests again with the listed depths** ([program](../lander-moved/planned.sh), [as listed](../lander-moved/scores/listed-depths), [as used](../lander-moved/scores/after), names with `planned`). No verdict that stands today changes.
 
@@ -152,7 +152,8 @@ Our programs take one depth for each site. The archive lists one for each lander
 
 ## What it does not mend
 
-- **Wilmington.** There the water by sound is 339 to 421 m deep where 456 to 464 is listed. So the depths of whales at this site are less sure than we have said. It gives few pairs to any test.
+- **Wilmington.** There the water by sound is 339 to 421 m deep where 456 to 464 is listed. Bent sound explains part of it: in summer water of this depth we would measure 434 to 455 m. For AMAR379, with 339 m, the reason is open. So depths at this site are less sure than we have said, and most of them too shallow.
+  **Its shared depth still holds.** [T-2559](../../discoveries/shared-depth-elsewhere.md), planned on Savannah Deep and Wilmington together, was +0.43 (0.27 to 0.58). With the listed water depths it is +0.40 (0.23 to 0.55), with those by sound +0.41 (0.27 to 0.55), and with all heights shrunk until the echoes fit +0.33 (0.15 to 0.51). Less strangers at the spot it stays above 0 each time. Wilmington alone, which was no planned test, reaches 0 in the last version: +0.23 (-0.01 to 0.47). Made after the score ([program](../lander-moved/shallow.py), [output](../lander-moved/shallow.txt)).
 
 - [One echo in five does not fit](echo-check.md). The misfits hardly change: 14% to September, 26% in October, 11 and 12% after. So the tilt was not their cause.
 - Ranges of the first season, 2017 to 2018, and of other sites have no second lander to check them.
