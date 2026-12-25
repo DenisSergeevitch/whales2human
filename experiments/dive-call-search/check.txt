@@ -1,0 +1,15 @@
+sea, similarity .55 or more: moments won by a diving call v its decoy
+  10 places, 19755 recordings, 1897 hours
+  dev              6.7 h      8 v 6
+  dolphins        32.2 h    633 v 350
+  dominica         2.8 h    348 v 387
+  gulf          1376.1 h    840 v 425
+  gulf judged     40.0 h     48 v 32
+  reef           418.9 h   1315 v 1197
+  sanct            8.6 h      0 v 0
+  train           11.3 h      3 v 1
+  ratio gulf: 1.98, days redrawn 1.54 to 2.47 (295 days or files with a match)
+  ratio dolphins: 1.81, days redrawn 1.55 to 5.50 (15 days or files with a match)
+last test: 64 marked quick fives, 10 recordings; print 30, rhythm search 35, both 23
+  print less rhythm search -0.08, recordings redrawn -0.24 to +0.11
+best setting on the first half: {'window_s': '0.48', 'start_every': 'click', 'bits': '200', 'scaled_by_background': 'True', 'pattern': 'both', 'found': '0.836', 'found_without_copies': '0.789'}
