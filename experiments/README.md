@@ -54376,3 +54376,29 @@ python3 -I $E/corrections.py $E/leaps.py $D trial 400
 
 Expect `chances  191 days 20  started 0.115  expected 0.107` and `VERDICT NO`. The score takes seconds, made-up worlds some minutes. Fixed seeds, no manual step. `after.txt` prints 7 of 8 for groups noted by two teams, which counts three events twice. Use the 4 of 5 of `corrections.txt`.
 
+## T-2860 Bowheads 5 to 15 km from a caller
+
+[Result](../theories/failed/bowhead-call-back.md) · [first note](bowhead-call-back/first-note.md), [plan](bowhead-call-back/plan.md) · [program](bowhead-call-back/bowheads.py), [counts before the score](bowhead-call-back/counts.txt), [site 2](bowhead-call-back/tuning.txt), [effects added to site 2](bowhead-call-back/planted-site2.txt), [made-up seas](bowhead-call-back/made-up.txt), [output](bowhead-call-back/output.txt) · [second program](bowhead-call-back/check.py), [output](bowhead-call-back/check.txt) · [whose clock](bowhead-call-back/clock.py), [output](bowhead-call-back/clock.txt) · [after the score](bowhead-call-back/after.py), [output](bowhead-call-back/after.txt), and [angles](bowhead-call-back/bearing.py), [output](bowhead-call-back/bearing.txt) · reviewer's [program](bowhead-call-back/review_check.py), [output](bowhead-call-back/review_check.txt), [answers hidden by faults](bowhead-call-back/review_seas.py), [output](bowhead-call-back/review_seas.txt), [time run backwards](bowhead-call-back/review_mirror.py), [output](bowhead-call-back/review_mirror.txt) · after the review: [how much an answer lifts the count](bowhead-call-back/later_seas.py), [output](bowhead-call-back/later_seas.txt).
+
+Python 3 with NumPy, one core, up to 1.5 GB of memory. Input: `site2.csv` to `site5.csv` (91 MB) of [S2860B](../SOURCES.md#s2860b-bowhead-calls-off-alaska) in a folder `$IN` outside the repository, [SHA-256](bowhead-call-back/inputs.sha256). `$WORK` is an empty folder outside the repository. No manual decisions, fixed seeds.
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+E=experiments/bowhead-call-back
+for s in 2 3 4 5; do python3 -I $E/bowheads.py reduce "$IN" "$WORK" $s; done
+python3 -I $E/bowheads.py counts "$WORK" 3 4 5
+python3 -I $E/bowheads.py score "$WORK" 3 4 5        # output.txt
+python3 -I $E/bowheads.py score "$WORK" 2            # tuning.txt
+python3 -I $E/check.py "$IN" 3 4 5
+python3 -I $E/clock.py "$IN"
+python3 -I $E/after.py "$IN" "$WORK"
+python3 -I $E/bearing.py "$IN" "$WORK"
+python3 -I $E/review_check.py "$IN"                  # add "words" for the plan's words on the beat
+python3 -I $E/review_mirror.py "$IN"
+python3 -I $E/bowheads.py plant "$IN" 2 'answers 1.10' 1      # one line of planted-site2.txt
+python3 -I $E/bowheads.py made-up 'answers 1.20' 4 60 1       # one line of made-up.txt
+python3 -I $E/review_seas.py '2% placed twice, answers 1.15'  # one line of review_seas.txt
+python3 -I $E/later_seas.py base                              # also 'bad places' and 'placed twice'
+```
+
+Expect `VERDICT: no change` and `X main 0.013 (0.001 to 0.025)`. The score takes about three minutes, `after.py` some minutes, made-up seas three to eight minutes a kind. `inputs.sha256` also lists the two descriptions, which the programs do not read.

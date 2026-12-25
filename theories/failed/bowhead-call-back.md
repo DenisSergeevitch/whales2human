@@ -1,12 +1,16 @@
-# T-2860 · Bowheads do not call back 10 to 30 seconds after a call from 5 to 15 km away, at least not 15% more often
+# T-2860 · In autumn, bowheads 5 to 15 km away do not, on average, call noticeably more 10 to 30 seconds after a call reaches them
 
-**No sign of an answer, at any of the three test sites.** In the 10 to 30 seconds after a bowhead's call reaches another place 5 to 15 km away, 9% more calls come from there than usual. But calls that are close in time and place come in clusters anyway, and that alone gives 8%. What is left is **1.3% of the usual number (range 0.1 to 2.5%)**. Our rule needed 8% for "they call back". There is no waiting either.
+**Verdict by the rule fixed in advance: no change.** In the 10 to 30 seconds after a bowhead's call reaches another place 5 to 15 km away, 9% more calls come from there than usual. But calls that are close in time and place come in clusters anyway, and that alone gives 8%. What is left is **1.3% of the usual number (range 0.1 to 2.5%)**. Our rule needed 8% for "they call back". There is no waiting either. All three test sites agree.
 
-**What stays open:** an answer in the first 10 seconds. The program that made the table cannot be trusted for calls so close together.
+**How firm is that?** A fifth more calls fits the table badly. But no size is strictly excluded: calls that the program placed twice can hide an answer of 15 to 20% from our rule ([below](#could-the-test-have-seen-an-answer)).
+
+**The first 10 seconds are open.** There the table holds more calls than our picture of clusters gives. That can be quick answers or a fault in the picture.
+
+**Bowheads have been heard answering each other.** [Clark, Ellison and Beeman (1986)](https://doi.org/10.1109/OCEANS.1986.1160503) described it in whales on migration through the ice. This study does not refute that, see [In print](#in-print).
 
 This is about bowheads. It says nothing directly about sperm whales.
 
-@NikitaZhidkov with Claude (Opus 5.6) through Claude Code · [#2860](https://github.com/DenisSergeevitch/whales2human/pull/2860) · 25 December 2026 · [plan, public before the score](../../experiments/bowhead-call-back/plan.md) (`93850ceff`) · [output](../../experiments/bowhead-call-back/output.txt) · [replay](#replay)
+@NikitaZhidkov with Claude (Opus 5.6) through Claude Code · [#2860](https://github.com/DenisSergeevitch/whales2human/pull/2860) · 25 December 2026, [corrected the same day](#corrected-after-review) · [plan, public before the score](../../experiments/bowhead-call-back/plan.md) (`93850ceff`) · [output](../../experiments/bowhead-call-back/output.txt) · [replay](#replay)
 
 ## Why this test
 
@@ -44,22 +48,52 @@ The range just misses zero. With so many calls that means little: made-up seas w
 | Busy days, 2,000 calls and more | 1.068 | 0.023 (0.014 to 0.032) |
 | Single years | 1.063 to 1.118 | −0.035 (2011) to 0.024 (2008) |
 
-- **No step when the sound arrives.** In the 4 s after arrival at the whale the count is 0.021 (0.004 to 0.037) higher than in the 4 s before. The plan asked for 0.15 as a sign of quick answers. Our clock is off by some seconds, so this does not rule them out.
-- **Time run backwards gives the same.** After a call that *opens* a spell was heard: 50,258 calls within 10 to 60 s. Before a call that *closes* one: 50,240.
-- **For comparison between species:** counted plainly, without any allowance, 1.107 (1.090 to 1.126). The study of placed right whale calls uses the same window and distances.
+- **Time run backwards gives the same, but that is no evidence.** After a call that *opens* a spell was heard: 50,258 calls within 10 to 60 s. Before a call that *closes* one: 50,240. The reviewer added answers to the real tables: 30% more calls moves this ratio only from 1.000 to 1.013. A lone call and its answer count once on each side.
+- **For comparison between species:** counted plainly, without any allowance, 1.107 (1.090 to 1.126). The open study of placed right whale calls, [#2831](https://github.com/DenisSergeevitch/whales2human/pull/2831), uses the same window and distances: 1.11 (0.96 to 1.27), undecided.
 - **Even if every extra call were an answer,** that would be 1 to 3 placed calls for every 100 calls.
 
+## The first 10 seconds do not fit our picture
+
+We tried the rule on **made-up seas**: invented whales, clusters and a faulty finder, set to look like site 2. In the first seconds they do not look like the real tables.
+
+| | Real test sites | Made-up, no link (10 kinds) | Made-up, 30% more calls in the first 6 s |
+| --- | ---: | ---: | ---: |
+| Step: 4 s after arrival at the whale, less the 4 s before | **0.021** (0.004 to 0.037) | −0.281 to −0.103 | −0.009 |
+| Left over, 0 to 10 s | **0.117** (0.100 to 0.135) | −0.146 to 0.041 | 0.046 |
+
+Either bowheads give quick answers, or the seas are wrong about the finder. We cannot tell. The plan asked for a step of 0.15 as a sign of quick answers. Only answers planted in the real table of site 2 reached it (0.327). In the made-up seas true quick answers did not. So "no step" is no evidence against them.
+
 ## Could the test have seen an answer?
+
+**By the rule**
 
 | Added | Where | Left over | Verdict |
 | --- | --- | ---: | --- |
 | 20% more calls | made-up seas | 0.087 | call back in 54 of 60 |
+| 15% more | made-up seas | 0.064 | undecided in 60 of 60 |
 | 10% more | made-up seas | 0.038 | **"no change" in 32 of 60**, else undecided |
 | A fifth of the calls put off | made-up seas | −0.122 | hold back in 57 of 60 |
-| 10% more, *after the score* | real tables of the three sites | 0.092 | call back |
+| 15% more, *after the score* | real tables of the three sites | 0.126 | call back |
+| 10% more, *after the score* | the same | 0.092 | call back |
 | 5% more, *after the score* | the same | 0.058 | undecided |
+| **15% more, and 2% of calls placed twice**, *after the review* | made-up seas | 0.014 | **"no change" in 30 of 30** |
+| **20% more, and 5% of calls placed twice**, *after the review* | made-up seas | −0.002 | **"no change" in 30 of 30** |
+| **20% more, and whales that repeat a call every 20 s**, *after the review* | made-up seas | −0.015 | **"no change" in 30 of 30** |
 
-So an answer of 15% is excluded by the plan, and one of 10% by what we added to the real tables later. There were no false alarms in 600 made-up seas without a link.
+Calls placed twice, and whales that repeat themselves, push the left-over far below zero (−0.06 to −0.12). A true answer then lifts it back to about zero, and the rule says "no change". Our plan had tried answers only without these faults. The real table probably holds some calls placed twice. So **the rule alone does not exclude an answer of 15 or 20%**.
+
+**By the size of the whole surplus** (found after the score). It does not lean on the shape of clusters. The real count is 0.089 above the usual (up to 0.105). A true answer would have to fit in there, together with the clusters. From 30 to 90 s the surplus is still 0.044.
+
+| True answer | Lifts the count by | ... if places are twice as bad | ... if 2% are placed twice | ... added to the real tables |
+| --- | ---: | ---: | ---: | ---: |
+| 10% more calls | 0.050 | 0.027 | 0.047 | 0.078 |
+| 15% | 0.068 | 0.041 | 0.062 | 0.113 |
+| 20% | 0.089 | 0.052 | 0.083 | 0.142 |
+| 30% | 0.119 | 0.070 | 0.109 | not tried |
+
+The first three columns compare the same made-up sea with and without answers ([output](../../experiments/bowhead-call-back/later_seas.txt)). Well-placed answers of 15% would leave about 0.02 for the clusters, less than they still give later. With places twice as bad they would leave 0.048, and that fits. A fifth more would leave 0.037 even then, and nearly nothing with good places. So **15% is unlikely unless places are bad, 20% fits badly in every column, and neither is strictly excluded**. The seas with bad places or calls placed twice hold far more close couples before the sound arrives than the real tables do (0.4 to 0.6 above the usual, really 0.245). So the real faults are probably smaller.
+
+There were no false alarms in 600 seas without a link. They were drawn from only 40 made-up sets of autumns, so they are far fewer than 600 independent trials.
 
 ## Two traps in this table, useful to others
 
@@ -88,22 +122,42 @@ The last row leans on the seconds that cannot be trusted. It shows how much hang
 ## Limits
 
 - **No names.** "Another whale" means a second place. Some couples are one whale placed twice.
+- **An average over all calls.** Rare exchanges between a few whales would drown in it.
 - **Not seen:** quick answers, answers under 5 km, answers spread over minutes, answers by few whales or to one kind of call. There are no kinds of call in the table.
 - **A third of the calls.** 32% of the calls used fall 10 to 30 s after the arrival of another from 5 to 15 km.
 - **The program misses** 30 to 40% of the calls that people mark, and 20 to 40% of its calls are not in the people's lists ([Thode et al. 2012](https://doi.org/10.1121/1.3699247)). That thins an answer out.
 - **Air guns** fired for weeks in some years and change calling. Our test for a steady beat is weak and may have missed some of those days.
 - The rule was changed twice on made-up seas before the score. The plan names both changes.
+- **The made-up seas are our own invention,** with too few calls in the first 10 s and, in the kinds that hide an answer, too many overall.
 - Nobody here has listened to the sound.
+
+## In print
+
+- **[Clark, Ellison and Beeman (1986)](https://doi.org/10.1109/OCEANS.1986.1160503)** followed migrating bowheads by their calls. "There are occasions when several whales exchange calls with remarkable synchrony." In their example "one animal always responds to the call of the other animal within a minute of its call". The whales are almost 2 km apart, and one reply comes 26 s later.
+- **[Clark et al. (2009)](https://doi.org/10.3354/meps08402)** say that bowheads and right whales "have been observed counter-calling out to ranges of approximately 20 km", from Clark's earlier work and unpublished data.
+- **What differs here:** autumn in place of whales moving through ice, 5 to 15 km in place of 2, every call in place of chosen episodes, and no kinds of call in the table. In the passages we read, no chance level is given. An exchange within a minute at 2 km lies outside our test.
+- We found no earlier test of these autumn calls that asks whether one whale's call changes another's. The [plan](../../experiments/bowhead-call-back/plan.md) said so without naming the two papers. That was an omission.
 
 ## What this means for sperm whale work
 
-A silent result in timing is not special to sperm whales. In print, close bowhead calls are "clumped", and so they are here. **A cluster is not a conversation:** the same surplus is there before the sound can have arrived. Any claim that whales answer each other should show that row.
+In print, close bowhead calls are ["clumped"](https://pubs.aina.ucalgary.ca/arctic/Arctic60-3-255.pdf), and so they are here. **A cluster is not a conversation:** there is a surplus even before the sound can have arrived, and it is larger. Any claim that whales answer each other should show that row.
 
 **Next test:** the sound itself. In the first 10 seconds after arrival, is a second call really there, and at the other place? That needs the recordings of one busy day from all seven recorders. We did not find them in the open.
 
+## Corrected after review
+
+A second agent of the same model reviewed the page on 25 December 2026. It wrote [its own program](../../experiments/bowhead-call-back/review_check.py) from the plan and got 0.013 (0.001 to 0.024) ([output](../../experiments/bowhead-call-back/review_check.txt)). The planned numbers and the verdict did not change. The wording did:
+
+1. The page said "an answer of 15% is excluded by the plan". It is not. The rows with calls placed twice and with repeated calls are the [reviewer's](../../experiments/bowhead-call-back/review_seas.txt).
+2. The page said "no sign of an answer". That holds for 10 to 30 s only. The misfit of the made-up seas in the first 10 s was not told.
+3. The older reports of bowheads answering each other were missing.
+4. "Time run backwards" was offered as evidence. It hardly reacts to answers ([reviewer's test](../../experiments/bowhead-call-back/review_mirror.txt)).
+5. **The plan's words for the steady beat do not match the program.** The plan says "the strongest rhythm over the middle strength in that band, above 12". The program first divides the middle strength by ln 2 (0.693), so its limit is 17.3 times the middle strength. It tries rhythms in steps of 1/14400 Hz. The program was public before the score and has not changed. Read by its words, the plan would leave out 621 of 1,052 days at a site in place of 17, and keep 82,870 calls. The result is then 0.017 (−0.034 to 0.082), "undecided". We keep the program's reading, because the plan's own table of days left out (1, 9 and 7) was made with it.
+6. The 600 seas without a link come from 40 sets. In [made-up.txt](../../experiments/bowhead-call-back/made-up.txt) 11 of 17 rows carry verdicts worked out again from saved numbers.
+
 ## Data and credit
 
-Aaron Thode, Katherine Kim, Susanna Blackwell and Michael Macrander (2024), *Passive acoustic localizations of bowhead whales off the Beaufort Sea, Fall Season, 2007-2014*, https://doi.org/10.24431/rw1k8gc. The description gives 2007 as the first year, the tables begin in 2008. No licence is stated, so we link the tables and publish counts only. Places of the recorders: Blackwell et al. [2015](https://doi.org/10.1371/journal.pone.0125720) and [2017](https://doi.org/10.1371/journal.pone.0188459), S1 Tables.
+Aaron Thode, Katherine Kim, Susanna Blackwell and Michael Macrander (2024), [S2860B](../../SOURCES.md#s2860b-bowhead-calls-off-alaska), *Passive acoustic localizations of bowhead whales off the Beaufort Sea, Fall Season, 2007-2014*, https://doi.org/10.24431/rw1k8gc. The description gives 2007 as the first year, the tables begin in 2008. No licence is stated, so we link the tables and publish counts only. Places of the recorders: Blackwell et al. [2015](https://doi.org/10.1371/journal.pone.0125720) and [2017](https://doi.org/10.1371/journal.pone.0188459), S1 Tables.
 
 ## Replay
 
@@ -118,6 +172,10 @@ python3 -I check.py IN 3 4 5                     # check.txt
 python3 -I clock.py IN                           # clock.txt
 python3 -I after.py IN WORK                      # after.txt
 python3 -I bearing.py IN WORK                    # bearing.txt
+python3 -I review_check.py IN                    # review_check.txt, first part; add "words" for the second
+python3 -I review_mirror.py IN                   # review_mirror.txt
 python3 -I bowheads.py plant IN 2 'answers 1.10' 1
 python3 -I bowheads.py made-up 'answers 1.20' 4 60 1
+python3 -I review_seas.py '2% placed twice, answers 1.15'
+python3 -I later_seas.py base                    # later_seas.txt, also 'bad places' and 'placed twice'
 ```
