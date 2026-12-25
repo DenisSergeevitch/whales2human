@@ -1,0 +1,4 @@
+Whales lost by the programs for each 1% of slower clicking, all made-up whales slower by 10 and 20%
+   lost 1: +0.30, +0.35
+   lost 1.3: +0.78, +0.86
+   lost 0.8: +0.13, +0.13

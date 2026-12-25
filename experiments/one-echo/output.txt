@@ -1,0 +1,21 @@
+all pairs: 3268 pair-minutes, 47 days; real +0.29, strangers +0.13, E +0.16 (+0.02 to +0.36)
+0 to 5 degrees: 90 pair-minutes, 13 days; real -0.09, strangers +0.12, E -0.21 (-0.49 to +0.41)
+5 to 10 degrees: 325 pair-minutes, 24 days; real +0.37, strangers +0.14, E +0.24 (-0.03 to +0.53)
+10 to 20 degrees: 492 pair-minutes, 23 days; real +0.22, strangers +0.16, E +0.06 (-0.12 to +0.26)
+20 to 45 degrees: 862 pair-minutes, 28 days; real +0.32, strangers +0.14, E +0.18 (+0.05 to +0.32)
+45 to 180 degrees: 1499 pair-minutes, 24 days; real +0.30, strangers +0.11, E +0.19 (-0.01 to +0.50)
+PRIMARY, 20 degrees and more: 2361 pair-minutes, 35 days; real +0.30, strangers +0.12, E +0.19 (+0.03 to +0.42)
+  2019-2020: 1234 pair-minutes, 20 days; real +0.34, strangers +0.21, E +0.13 (-0.12 to +0.59)
+  2017-2018: 1127 pair-minutes, 15 days; real +0.27, strangers +0.02, E +0.25 (+0.15 to +0.49)
+  without 15 June 2020: 2258 pair-minutes, 34 days; real +0.22, strangers +0.10, E +0.12 (-0.01 to +0.21)
+  without the heaviest day here, ble20180910 (620): 1741 pair-minutes, 34 days; real +0.31, strangers +0.16, E +0.16 (-0.00 to +0.47)
+  after the score: no whale within 500 m of the lander (leaves nothing out, the nearest is at 592 m): 2361 pair-minutes, 35 days; real +0.30, strangers +0.12, E +0.19 (+0.03 to +0.42)
+  days weighted equally: +0.11, above zero on 23 of 35
+below 10 degrees minus 20 and more: -0.05 (-0.26 to +0.24)
+delays within 2% of each other, real pairs and strangers at the same ranges:
+  0 to 5 degrees: 0.0%, 2.0%
+  5 to 10 degrees: 1.8%, 2.4%
+  10 to 20 degrees: 3.3%, 2.4%
+  20 to 45 degrees: 3.2%, 2.2%
+  45 to 180 degrees: 2.5%, 1.8%
+VERDICT: not a borrowed echo or a split track
