@@ -1,0 +1,86 @@
+1. Daylight by count, by rate and by date, day and night season
+   heard with the sun up 364 of 718 hours heard (50.7%); recorded with the sun up 2530 of 5217 (48.5%)
+   heard in 14.4% of sunlit hours and 13.2% of the others
+   with the sun up 364, due if each date were even round the clock 389
+   noon half 318, due 359
+2. Autumn by half month: hours heard, noon half and midnight half, days with weight
+   2016-08-b:  29 and  40 of  96 and  96 recorded; sun up 84% of the time; 6 days
+   2016-09-a:  87 and  89 of 180 and 180 recorded; sun up 66% of the time; 15 days
+   2016-09-b:  87 and 109 of 180 and 180 recorded; sun up 49% of the time; 12 days
+   2016-10-a:  34 and  64 of 180 and 180 recorded; sun up 31% of the time; 12 days
+   2016-10-b:   1 and  11 of  72 and  72 recorded; sun up 12% of the time; 3 days
+   2018-09-a:  37 and  41 of  87 and  90 recorded; sun up 62% of the time; 8 days
+   2018-09-b:  21 and  26 of 180 and 180 recorded; sun up 50% of the time; 8 days
+   2018-10-a:  12 and   9 of 180 and 180 recorded; sun up 31% of the time; 6 days
+   2018-10-b:  10 and  11 of  72 and  72 recorded; sun up 12% of the time; 4 days
+3. How firm is the reversal?
+   day and night: noon and midnight swapped at random in each block, p = 0.017; blocks with fewer / more around noon 17 / 7
+   midnight sun: noon and midnight swapped at random in each block, p = 0.683; blocks with fewer / more around noon 15 / 11
+   polar night: noon and midnight swapped at random in each block, p = 0.406; blocks with fewer / more around noon 25 / 15
+   leaving out one visit of 19 (heard hours of the visit set to not heard):
+      without the visit from 2016-08-29T17, 247 hours: 0.52 (0.31 to 0.88), p = 0.019, 53 days, 20 blocks
+      without the visit from 2016-10-02T10, 90 hours: 0.64 (0.42 to 0.98), p = 0.041, 64 days, 22 blocks
+      highest upper end 0.999; visits with more than 24 heard hours 6
+4. All seasons and sites together, noon half against midnight half
+   Eastern_Fram_Strait, day and night: 0.59 (0.39 to 0.89), p = 0.016, 74 days, 25 blocks
+   Eastern_Fram_Strait, midnight sun: 0.89 (0.52 to 1.53), p = 0.655, 61 days, 26 blocks
+   Eastern_Fram_Strait, polar night: 0.86 (0.61 to 1.22), p = 0.384, 95 days, 42 blocks
+   Atwain, day and night: abstain, 7 blocks
+   Atwain, midnight sun: abstain, 1 blocks
+   Atwain, polar night: 0.24 (0.09 to 0.61), p = 0.010, 17 days, 12 blocks
+   Isfjorden, day and night: abstain, 3 blocks
+   Isfjorden, midnight sun: abstain, 1 blocks
+   Isfjorden, polar night: 0.81 (0.50 to 1.32), p = 0.379, 52 days, 19 blocks
+   Eastern Fram Strait, whole record: 0.77 (0.61 to 0.98), p = 0.033, 230 days, 93 blocks
+5. The class "night" of the paper, opened after the score: figure 6 shows 11% night, 39% twilight, 50% day at Eastern Fram Strait
+   and 11%, 59%, 30% at Atwain (read from the picture). The text gives -24 degrees as the limit of night.
+   Eastern_Fram_Strait, below -24: 0 of 718 heard hours (0%), 0.0% of recorded hours; due if each date were even 0; sun up 51%
+   Eastern_Fram_Strait, below -18: 11 of 718 heard hours (2%), 3.5% of recorded hours; due if each date were even 11; sun up 51%
+   Eastern_Fram_Strait, below -12: 72 of 718 heard hours (10%), 14.3% of recorded hours; due if each date were even 58; sun up 51%
+   Atwain, below -24: 0 of 70 heard hours (0%), 0.0% of recorded hours; due if each date were even 0; sun up 31%
+   Atwain, below -18: 0 of 70 heard hours (0%), 0.0% of recorded hours; due if each date were even 0; sun up 31%
+   Atwain, below -12: 11 of 70 heard hours (16%), 8.7% of recorded hours; due if each date were even 8; sun up 31%
+6. The clock at Eastern Fram Strait, solar time, three hours at a time: hours heard, and due if each date were even round the clock
+   day and night, both recorder-years: 0-3 h 106 (90) · 3-6 h 100 (90) · 6-9 h 83 (90) · 9-12 h 80 (90) · 12-15 h 79 (90) · 15-18 h 76 (90) · 18-21 h 100 (90) · 21-24 h 94 (90)
+   day and night, first: 0-3 h 82 (69) · 3-6 h 81 (69) · 6-9 h 63 (69) · 9-12 h 60 (69) · 12-15 h 57 (69) · 15-18 h 58 (69) · 18-21 h 75 (69) · 21-24 h 75 (69)
+   day and night, second: 0-3 h 24 (21) · 3-6 h 19 (21) · 6-9 h 20 (21) · 9-12 h 20 (21) · 12-15 h 22 (21) · 15-18 h 18 (21) · 18-21 h 25 (21) · 21-24 h 19 (21)
+   polar night, both recorder-years: 0-3 h 111 (111) · 3-6 h 109 (112) · 6-9 h 113 (112) · 9-12 h 100 (112) · 12-15 h 111 (112) · 15-18 h 108 (112) · 18-21 h 115 (112) · 21-24 h 127 (112)
+   midnight sun, both recorder-years: 0-3 h 65 (64) · 3-6 h 69 (64) · 6-9 h 61 (64) · 9-12 h 59 (64) · 12-15 h 67 (64) · 15-18 h 60 (64) · 18-21 h 69 (65) · 21-24 h 63 (65)
+7. Asked for by the critic
+   whole visits as units: 0.59 (0.39 to 0.88), p = 0.020, 19 visits with weight, 5.3 degrees of freedom
+   without September 2016: 0.55 (0.30 to 1.00), p = 0.051, 47 days, 18 blocks
+   September 2016 alone: 0.65 (0.31 to 1.35), p = 0.199, 27 days, 8 blocks
+   sunlit share of the recorded hours, August to October only: 45.9%; spring days without a heard hour: 115
+   the two months the authors checked in full: 372 and 30 heard hours of 720 and 744 in the table; the authors found 623 of 1,464 by hand and give 64% for the program
+   hypothetical, for the two counts only: if clicks were audible in as many hours of both halves and 64% of those hours were found in all,
+      56.7% found around noon and 71.3% around midnight would give 318 and 400
+   clock 1 hour behind UTC: 0.65 (0.43 to 0.97), p = 0.037, 74 days, 25 blocks
+8. Asked for by a review of the first version
+   counts alone, dates ignored: noon half against midnight half 0.77, sun up against sun down 1.11
+   sun up against sun down, same date: 0.67 (0.42 to 1.07), p = 0.087, 74 days, 25 blocks
+   eligible dates 218: no heard hour 141, every hour heard 3, some 74
+   sequences of heard hours if a gap of more than 12, 24 or 48 hours ends one: 35, 19, 11
+   of the 19 with 24 hours, 7 cross a block border; the longest has 247 heard hours and touches 6 blocks
+   hours of recorder-year 1 in the table: 8638
+   hours of recorder-year 2 in the table: 7855
+   longest step between hours inside a run of the test: 1 hour; hours of Atwain in the table: 31934
+   without the 24 hours (10 heard) before the good sound of the second recorder: 0.59 (0.38 to 0.90), p = 0.018, 73 days, 25 blocks
+   equinox 2016-09-22 14:21, declination should be 0: score.py -0.003, rougher formula 0.211
+   equinox 2017-03-20 10:29, declination should be 0: score.py 0.002, rougher formula -0.486
+   equinox 2018-09-23 01:54, declination should be 0: score.py -0.001, rougher formula 0.412
+   equinox 2019-03-20 21:58, declination should be 0: score.py -0.002, rougher formula -0.297
+   with the rougher formula 120 hours change season: 0.613 (0.375 to 0.99976), p = 0.0499, 74 days, 26 blocks
+   if 56.7% of the hours were found around noon and 71.3% around midnight on every date: ratio within dates 0.64
+   but then at most 15.36 hours of a full day would be found on average, and 16 dates with 331 heard hours have more
+9. Asked for by three agents that checked the repaired text
+   hours in the table on the eligible dates: 5217 of 5232; the only short date is 2018-09-08 with 9 hours (3 around noon), 2 heard
+   autumn dates alone: 318 of 1227 around noon, 400 of 1230 around midnight; spring dates: 1380 and 1380 hours, 0 heard
+   counts alone on the 74 dates that count, dates ignored: noon half against midnight half 0.67
+   sequences ended by 12 hours as units: 0.59 (0.40 to 0.85), p = 0.009, 74 days, 27 units
+      the longest, 2016-09-19 18:00:00 to 2016-09-28 04:00:00, holds 161 of 718 heard hours; without it 0.62 (0.40 to 0.96), p = 0.034, 68 days, 24 blocks
+   sequences ended by 24 hours as units: 0.59 (0.39 to 0.88), p = 0.020, 74 days, 19 units
+      the longest, 2016-08-29 17:00:00 to 2016-09-18 02:00:00, holds 247 of 718 heard hours; without it 0.52 (0.31 to 0.88), p = 0.019, 53 days, 20 blocks
+   sequences ended by 48 hours as units: 0.59 (0.32 to 1.08), p = 0.061, 74 days, 11 units
+      the longest, 2016-08-29 17:00:00 to 2016-10-11 13:00:00, holds 508 of 718 heard hours; without it 0.68 (0.35 to 1.35), p = 0.237, 33 days, 13 blocks
+   all twelve ways to cut the day into two halves at a full hour of solar time, by the hour the first half starts: 0 h 1.15, 1 h 1.00, 2 h 0.93, 3 h 0.81, 4 h 0.74, 5 h 0.65, 6 h 0.59, 7 h 0.60, 8 h 0.66, 9 h 0.73, 10 h 0.76, 11 h 0.76
+   the same rates, but the 16 dates keep all their heard hours, split as near to that proportion as twelve hours in a half allow: ratio within dates 0.60

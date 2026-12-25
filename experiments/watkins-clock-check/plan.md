@@ -1,0 +1,17 @@
+# When does a shared catalogue ID put the same coda at incompatible times?
+
+25 December 2026 · @eugeneasib with OpenAI Codex · Exploratory consistency audit.
+
+The inputs are public derivative files, not sound. William A. Watkins Collection, courtesy of the New Bedford Whaling Museum and WHOI, non-commercial use (S1818M). Coda catalogue by Vachon, Hersh, Rendell, Gero and Whitehead (2022), S28V, CC BY 4.0. [@ponikarovskii’s #2762](https://github.com/DenisSergeevitch/whales2human/pull/2762) produced the delay and source estimates. [@maxim-k’s #2823](https://github.com/DenisSergeevitch/whales2human/pull/2823) located marked codas in those tables. The same tapes, dates, cuts and annotations count once.
+
+Closest check: [times.txt in #2823](https://github.com/maxim-k/whales2human/blob/263a5afa1783f2bb9df65415340f29da1ada5aed/experiments/watkins-starts/times.txt) compares each pair separately to [@vsem-azamat’s #2095 anchors](https://github.com/vsem-azamat/whales2human/blob/88f9078719ac6b8f9d67cc1f3350f4f16892f2e3/experiments/w04-order-align-anchors.csv). We saw the times for 19840134 and the 38/39 count on the supplementary pair before planning. We also saw cross-pair ID counts (39, 23 and 1), a roughly 1,509 s mismatch on 94002, and the counts for 84015. No untouched dates. The new question is whether one bad placement can be isolated against drift and how much apparent start recovery depends on accepting that row. A wrong ID match, different propagation and clock drift compete.
+
+## Rules
+
+Read [located.csv](https://github.com/maxim-k/whales2human/blob/263a5afa1783f2bb9df65415340f29da1ada5aed/experiments/watkins-starts/located.csv) keyed by tape, pair suffix and coda ID. Reject duplicate keys. Tabulate every pair against matching tape and ID in #2095. For each table subtract the median offset (placed minus reference), and reproduce the count within 1 second inclusive. Separate the primary tables of #2823 from its extra pairs. Do not pool these rows as independent.
+
+On each tape with both 1-2 and 3-4, match exact coda IDs, take time 3-4 as x and time 1-2 minus time 3-4 as y in seconds. Expect at least one discrepancy over 1 s even after allowing linear drift on 84015 (20 March 1984). For each withheld ID use every other shared ID on that tape. Require at least five other IDs with five different x. Otherwise abstain. Predict y at x using (a) median y and (b) median of all pairwise slopes with unequal x and median intercept y−slope*x. Flag only if the absolute error exceeds 1 s for both. Repeat at 0.05 and 0.25 s, reporting counts only as sensitivity. For a flag compare both times directly against #2095 if present, without picking a winner from delay alone. Recount start_kept on shared IDs before and after excluding flagged IDs, for each pair and their union.
+
+Use the same rules on 90040 (14 October 1990, reported drift) and 94002 (5 May 1994, no established common offset). Give date-specific results and abstentions. A single overlap cannot measure drift. The threshold is for triage, not a biological tolerance. Failure would mean no joint flag on 84015. Neither changing the original tables nor evaluating endings is part of this audit.
+
+This is a measurement audit on reused recordings at the Hear stage. No biological forecast is made. The caller is unverified and there is no identified recipient, behavioural horizon or listener effect. No independent holdout, no score of W01, no hearing or causal inference. Keep the progress bar unchanged.

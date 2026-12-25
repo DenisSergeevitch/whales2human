@@ -95,6 +95,8 @@ The authors checked 26 tracks by hand and found 4.6% of the calls missing, mostl
 
 **One thing we cannot explain.** Some calls are also missing *before* either whale could hear the other: 0.84 among two slow callers at 10 to 45 km, 1.00 among two fast ones. A likely reason, not tested, is the wider pattern above: two whales that waited for each other last time are still out of step. The finder may also lose a few there, since double gaps are a little more frequent (7.6% against 7.4%, which may be chance).
 
+**Added on 25 December 2026: the finder does seem to lose calls that come close together.** [T-2804](minke-then-bryde.md) used the same table and took arrivals in which the recorders had the call at least 20 s before the listening whale. Among slow callers 30% of the listener's calls are missing when both calls reach the *recorders* within 10 s of each other (0.70 times the usual, 0.66 to 0.74), and 13% next to a fast neighbour. That is before either whale could hear the other. Lost calls are the likely cause, not tested. So this is another likely reason for the 0.84 above, and "fast callers miss nothing" does not hold for calls that close. The dip after arrival is a separate one: it follows the moment the call reaches the whale (0.77), not the recorders (0.91). That speaks against a recorder fault behind it. It is a new cut of the same table, so the pattern still needs fresh data.
+
 ## What follows for sperm whales
 
 - **Can follow:** a reaction to a call can be a *silence*, tens of seconds long, in an animal more than ten kilometres away. A test that looks only for replies in the next seconds would miss it. A test that mixes animals in different states can come out empty, as ours did.
@@ -107,6 +109,8 @@ The authors checked 26 tracks by hand and found 4.6% of the calls missing, mostl
 A fixed test on boings not in this table: slow with slow, 10 to 45 km, 10 to 30 s after arrival, at most 0.80 with the range below 1, and deepest at the true speed of sound. The recorders off Kauai have run in other years. We found no open table of those. The older open set from the same place, [DECAF](https://seamap.env.duke.edu/dataset/675/html) of 2006 and 2007, has by its description about three hours of calls joined across recorders, partly in ten-minute pieces. That is too little.
 
 **Added on 24 December 2026: another species was tried, and it does not settle this.** [T-2751](bryde-wait.md) took the same window and distances to Bryde's whales on the same recorders. There 4 calls stand where 61 were due. But calls lost for about a minute after another whale's call would give the same result, and in 32 of 150 tracks the authors of that table could not tell whether a missing call belonged to the whale or to a neighbour. The planned rule there cannot tell the two apart, and it left out the condition on the speed of sound. So the pattern in minke whales stays exploratory. What speaks against lost calls here is that fast callers miss nothing. A new test should also plant losses that last a minute or more.
+
+**Added on 25 December 2026: ask the finder first.** In a list of Bryde's whale calls from the Panama Basin, made by another team with another finder, one call was usually missing when two whales called within 15 s of each other ([T-2785](panama-quiet.md)). Whether the Kauai finder does this to minke whales is not known. A new test should check it in the sound.
 
 ## Limits
 

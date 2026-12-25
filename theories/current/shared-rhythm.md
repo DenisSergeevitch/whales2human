@@ -151,6 +151,19 @@ raised log RMSE 10.71% on 161 marked returns. Screening sub-ms openings
 after scoring gave a 1.36% gain. An older opening still beat the current
 one on the comparable cases. Verify very short intervals against audio.
 
+At those same deadlines, [the middle click](../failed/second-click-forecast.md)
+([#2914](https://github.com/DenisSergeevitch/whales2human/pull/2914), @weals-theater)
+worsened a joint forecast of start and opening. A later start-only model
+gained on both May dates. Given the number of starts per clip, it lost
+on 20 May and gained on 23 May. Test both parts separately before linking
+a particular opening to a subsequent start.
+
+[T-2623](../../experiments/number-scope/README.md) found that the
+rotation depends on conversation boundaries. In a [post hoc check](joint-cue-controls.md)
+keeping all 559 cases and forecasts fixed, rotating within conversations
+instead of the original recording groups raised the add-one tail from
+294/10,001 to 4,978/10,001.
+
 The [projected collision test](projected-clash.md) could not reliably beat a constant delay on three dates.
 
 ## When both voices return
@@ -217,6 +230,8 @@ them. Look for competing pulses and changes of sound path. Timing
 alone cannot tell which mark is right. Even perfect gap agreement
 with the same B pairs, local cues, indices and halves would give at
 most 3/5 and 23/30 on the two qualifying dates, below 80% on each.
+
+In search trains, [T-2965](carried-delay.md) found 83.5% of planted quarter-period shifts at a known fourth mark by checking the following gap. One displaced mark triggered the same rule in 7.1% of cases. Two marks displaced together look identical to a lasting shift until a third mark arrives. For a listener test, verify arrival independently and retain the following clicks.
 
 ## Proposed test
 
