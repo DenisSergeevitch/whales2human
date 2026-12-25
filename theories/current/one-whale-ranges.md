@@ -9,6 +9,8 @@
 | T-548: another voice starts within 1 s after the tag wearer starts | 1.92 | 1.03–3.60 | **0.97–3.83** |
 | T-465: the wearer starts within 2 s after another voice ends | 0.78 | 0.63–0.96 | **0.60–1.02** |
 
+*Added 24 December 2026 ([T-2618](number-two.md)):* on the tag of 2 March 2015 the caller numbers start again in each conversation ([#2595](https://github.com/DenisSergeevitch/whales2human/pull/2595)). With each number read inside one conversation, T-548 gives 2.01, and the ranges with Student t are 1.08–3.72 over dates and 1.12–3.61 over wearers. They no longer include 1. This was looked at after the score. Cuts at wrong moments do the same in 16 of 40 draws, and without an effect a result as clear as this appears in 5 to 6% of studies, where 2.5% is meant. So the caution of this page stays.
+
 **This does not show that the effects are absent.** If they were exactly as large as published, the widened ranges would still include 1 in almost half of all studies (45 to 48%). There are too few days and whales to tell.
 
 The widened ranges are **sensitivity ranges and not calibrated 95% ranges**. A **hazard ratio** of 1 means that the other whale's coda makes no difference. The **wearer** is the whale that carries the tag.
