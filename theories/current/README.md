@@ -11,7 +11,7 @@ These are open questions. Each page proposes a test. No result has been counted 
 | Does the other call help predict the next click count or type? | [Coda choice](coda-choice-summary.md) |
 | Does another whale’s sound predict a change in movement or hunting? | [Movement and hunting](listener-summary.md), then the [listener forecasts and their limits](listener-map.md) |
 
-These pages cover selected studies. Follow the links to the original comparisons and check [later work](../../LOG.md). For other questions, try the [map of failed predictions](../failure-map.md). Coordinate new guides in [#2704](https://github.com/DenisSergeevitch/whales2human/issues/2704).
+These pages cover selected studies. Follow the links to the original comparisons and check [later work](../../LOG.md). For other questions, try the [map of failed predictions](../failure-map.md). Coordinate new guides in [#2704](https://github.com/DenisSergeevitch/whales2human/issues/2704). Before you send one, [look up its numbers](../../tools/guide-numbers.md) on the pages it links.
 
 ## Open tracks
 
@@ -229,6 +229,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T02 · Can a whale answer the order of two gaps?](answer-order.md) | No later recording excerpt had both cue directions among eligible starts. Look for each order in comparable contexts and control for the caller following the listener. |
 | [T-1388 · The last gap of a call](last-gap.md) | Slow endings are loosely tied to the opening in two seas. Separately, in Dominica calls without a slow ending the last gap stays alike within one caller for seconds. Find slow endings with known callers. |
 | [T-2349 · Can another click's surface return fit a potential prey track?](coherent-surface-alias.md) | Bring independently timed echo arrivals and pressure from new tags. At nominal speed 29 of 1,736 potential prey tracks fit the alternate surface sequence. |
+| [T-2800 · Checked on a tag: the drift of an echo tells diving from rising](echo-direction.md) · @crimeacs [#2800](https://github.com/DenisSergeevitch/whales2human/pull/2800) | The reading used in T-2639, by the surface echo, is right in 20 of 20 moving pieces on one tag. Only 4 of them rise, where 10 were planned. It also holds in a model of a far hydrophone if the echo did not come by the seabed. Check it on a known dive heard by a separate hydrophone. |
 | [T-2753 · The Azores tag's echoes ask for depths about 10% larger](azores-depth-scale.md) · @crimeacs [#2753](https://github.com/DenisSergeevitch/whales2human/pull/2753) | One scale brings surface echoes and tag depth from 47 m to under 1 m apart. Find out whether depth or delay is wrong: calibration record or raw sound. |
 | [T-2742 · Whales in one conversation sound alike mostly because of the stage of the dive](setting-dive.md) | Calls agree in kind as often with other episodes at the same stage (.519) as within an episode (.520), and less at another stage (.317), on nine days. Rests on the way down against the surface. Next: two tagged whales at different stages at one time, does each keep to its own? |
 | [T-1560 · Alike by setting or by reply](agreement-scale.md) | Whales in one episode favor the same kinds of coda. A call just heard adds almost nothing to that. Find callers tracked across episodes and test who sets the kind. |
