@@ -1,0 +1,30 @@
+page,id,move,unit,goes_on_as_now,fitted_forecast,lower_error,note
+theories/failed/eight-onsets.md,#2402,depth in 20 s near the surface,squared error m2,6.43,11.11,as now,same speed; fitted on other dates
+theories/current/descent-reinforcement.md,T-352,depth in 20 s near the surface,squared error m2,7.761,8.927,as now,same speed; fitted on other dates
+theories/failed/before-buzz.md,T-2082,depth in a minute,m,25.91,50.56,as now,won off Norway and lost off Dominica on 10 cases
+theories/failed/buzz-second.md,T-878,depth in a minute,m,16.06 / 13.10,16.34 / 18.67,as now,two pairs off Norway
+theories/failed/sound-at-the-tag.md,T-941,depth in a minute,m,18.381,19.285,as now,on average; on 3 of 7 tags
+theories/failed/buzz-depth-pull.md,T-1088,depth in a minute,squared error m2,695.75,714.69,as now,on average; lost on one of two days
+theories/failed/depth-retrace.md,T-693,up and down in the next seconds,squared error,.018499,.020795,as now,always zero is better still: .014172
+theories/current/stretch.md,T-212,turn in five seconds,degrees,5.976,6.401,as now,the last turn again; the rival is similar earlier moments of the same tags
+theories/failed/steering.md,T-498,turn with its side in five seconds,degrees,5.062,5.124,as now,no turn; the last turn again gives 12.123; the rival is similar earlier moments of the same pair
+theories/failed/recipient-pitch.md,T01,pitch in five seconds near the surface,degrees,5.811,6.386,as now,no change; fitted on other dates
+theories/failed/spectral-glide.md,T-644,turn in the next seconds,squared log error,.54618,.56013,as now,on average; on two of four dates
+theories/failed/depth-trail.md,T-798,depth in the next seconds,m,.357 / .460,.351 / 1.004,mixed,same speed; three dates together and one more; the rival is the same whale's last three minutes
+theories/failed/clan-pause.md,,movement in two seconds,squared log error,.41194 / .43662 / .50104,.43009 / .34574 / .54113,mixed,three sets of dates
+theories/failed/fifth-rank.md,T-1044,roll,squared error,.542618 / 1.256745,.623607 / .917821,mixed,early and later dates
+theories/failed/depthcurve.md,T-728,travel against tilt,squared error,.173289 / .024202,.202614 / .021085,mixed,development and later dates
+theories/failed/tempo-step.md,T-600,from up to down between two buzzes,squared error of a chance,.357,.200,fitted,no change
+theories/failed/ramp-direction.md,#2395,from up to down over a buzz,squared error of a chance,.335427 / .356862,.199214 / .226465,fitted,no change; two collections
+theories/failed/early-bend.md,T-601,from up to down around a buzz,squared error of a chance,.286327,.151616,fitted,no change
+theories/failed/layer-gap.md,T-682,step in depth from one buzz to the next,m,35.884,32.893,fitted,
+theories/failed/depthreach.md,T-732,when depth leaves a straight line,squared error,1.400096 / 1.802167,.954223 / 1.397008,fitted,development and later dates
+theories/failed/depthflow.md,T-725,when the way up or down is made,squared error,.020093 / .015169,.009949 / .005793,fitted,development and later dates
+theories/failed/depthsign.md,T-733,halfway back in depth,squared error of a chance,.054448 / .026503,.017468 / .017580,fitted,always no is as good: .017392
+theories/failed/depth-direction.md,T-1581,speed up or down in ten seconds,squared error,6.2419,5.7962,fitted,on average; on five of six dates
+theories/failed/remote-rhythm-vertical.md,#2348,speed up or down after a call,squared error (m/s)2,.01206,.00607,fitted,
+theories/failed/regular-time.md,T-216,seconds of clicking in the next minute,squared error s2,188.339 / 215.944,117.274 / 165.387,fitted,two pairs off Norway
+theories/failed/dialect-turn.md,T-329,turn in the next seconds,squared log error,.23679,.22084,fitted,
+theories/current/turn-path.md,T-429,turn in two seconds,squared log error,.225218,.168436,fitted,
+theories/failed/turn-excess.md,T-1307,how direct the next turn is,squared log error,.787332 / .595639,.692646 / .552246,fitted,development and later dates
+theories/current/buzz-roll.md,T-699,roll speed in the next buzz,rad/s,.050956,.229747,no fair match,the two collections measure roll on different scales

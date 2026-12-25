@@ -1,0 +1,35 @@
+INSIDE THE GULF
+   listed directions with a beat: 0 near 23% of 12696, 1 near 27% of 6582, 2 near 11% of 4382, 3 or more near 7% of 1813, all 21%
+   whales with a beat of 0.05 or more, 9230          x0.74 (0.37 to 1.39), 51 calls, 30 weeks with a caller, worth 12, p 0.343
+   whales with a beat of 0.10 or more, 5331          x0.74 (0.30 to 1.42), 41 calls, 28 weeks with a caller, worth 10, p 0.369
+      whales of one recording                        x18.39 (1.59 to 148.41), 41 calls, 5 weeks with a caller, worth 5, p 0.063
+      0 near: 3780 whales, 0.82 calls for 100 of them
+      1 near: 1351 whales, 0.77 calls for 100 of them
+      2 or more near: 200 whales, -0.09 calls for 100 of them
+   whales with a beat of 0.15 or more, 3810          x0.79 (0.09 to 2.21), 26 calls, 24 weeks with a caller, worth 10, p 0.613
+   whales with a beat of 0.20 or more, 2711          x1.03 (0.01 to 6.57), 16 calls, 16 weeks with a caller, worth 7, p 0.974
+   listed without a beat: 20142, 0.20 calls for 100 of them
+   if others had no effect and only whales with a beat called, the planned rule would give x0.88 (95% of studies 0.52 to 1.26) and say HELD in 8%
+ENTRANCE
+   listed directions with a beat: 0 near 79% of 11256, 1 near 81% of 8989, 2 near 79% of 2327, 3 or more near 67% of 259, all 80%
+   whales with a beat of 0.05 or more, 20398         x0.54 (0.33 to 0.80), 126 calls, 69 weeks with a caller, worth 30, p 0.004
+   whales with a beat of 0.10 or more, 18197         x0.48 (0.30 to 0.70), 103 calls, 66 weeks with a caller, worth 30, p 0.000
+      whales of one recording                        x0.48 (0.17 to 0.89), 103 calls, 26 weeks with a caller, worth 18, p 0.051
+      0 near: 10054 whales, 0.76 calls for 100 of them
+      1 near: 6701 whales, 0.31 calls for 100 of them
+      2 or more near: 1442 whales, 0.40 calls for 100 of them
+   whales with a beat of 0.15 or more, 15670         x0.38 (0.13 to 0.67), 73 calls, 65 weeks with a caller, worth 23, p 0.002
+   whales with a beat of 0.20 or more, 12735         x0.55 (0.19 to 0.99), 58 calls, 61 weeks with a caller, worth 20, p 0.068
+   listed without a beat: 4634, 1.09 calls for 100 of them
+   if others had no effect and only whales with a beat called, the planned rule would give x1.01 (95% of studies 0.78 to 1.32) and say HELD in 2%
+ENTRANCE WITHOUT 2023
+   listed directions with a beat: 0 near 78% of 7429, 1 near 81% of 5667, 2 near 76% of 1364, 3 or more near 64% of 170, all 79%
+   whales with a beat of 0.05 or more, 12976         x0.78 (0.45 to 1.16), 85 calls, 48 weeks with a caller, worth 22, p 0.241
+   whales with a beat of 0.10 or more, 11490         x0.60 (0.33 to 0.91), 70 calls, 46 weeks with a caller, worth 24, p 0.022
+      whales of one recording                        x0.66 (0.18 to 1.85), 70 calls, 18 weeks with a caller, worth 14, p 0.339
+      0 near: 6527 whales, 0.77 calls for 100 of them
+      1 near: 4159 whales, 0.37 calls for 100 of them
+      2 or more near: 804 whales, 0.53 calls for 100 of them
+   whales with a beat of 0.15 or more, 9872          x0.47 (0.18 to 0.85), 50 calls, 46 weeks with a caller, worth 18, p 0.025
+   whales with a beat of 0.20 or more, 8038          x0.60 (0.14 to 1.13), 42 calls, 44 weeks with a caller, worth 17, p 0.162
+   listed without a beat: 3140, 0.96 calls for 100 of them
