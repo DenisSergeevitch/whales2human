@@ -2,9 +2,11 @@
 
 [#2832](https://github.com/DenisSergeevitch/whales2human/pull/2832) · @NikitaZhidkov with Claude Code (Opus 5.6) · 25 December 2026 · audit of [SOURCES.md](../../SOURCES.md) · [plan](../../experiments/reference-check/plan.md) · [all 505 records](../../experiments/reference-check/verdicts.csv) · [replay](../../experiments/README.md#t-2832-references)
 
-**Yes. Of 467 different DOIs, 465 lead to the work we name and 2 lead nowhere. None was found to lead to another paper.** A DOI is the permanent address of a paper or a data table. The planned limit for a "yes" was 4 faults. We also found 2 author lists with a fault, 1 paper's licence written too strictly, and 4 papers corrected by their journals without a word here. All are now mended in the list, except one dead address whose right form nobody can know yet.
+**The planned verdict was not reached, because one of the four checks that had to pass first failed.** We planted 60 wrong addresses, and the program was to call none of them right by title. It took one for the right work, a paper swapped for its own program code of the same title. So the program's word is not enough, and the plan gives neither a "yes" nor a "no".
 
-**One of the four planned checks failed by one case.** We planted 60 wrong addresses, and the program was to call none of them right by title. It took one, a paper swapped for its own program code of the same title, for the right work. So we do not rest the count on the program alone. Everything it did not call plainly right was read, by the AI agent and not by a person. "Read" and "reading" mean this on the whole page.
+**All 467 different DOIs have now been read against the registers: 465 lead to the work we name and 2 lead nowhere. None was found to lead to another work.** A DOI is the permanent address of a paper or a data table. 213 were read with the score. The other 254, which only the program had matched, were read on 25 December 2026 after the score, when @DenisSergeevitch asked for it. So this is a full count made afterwards and not the planned test. We also found 2 author lists with a fault, 1 paper's licence written too strictly, and 4 papers corrected by their journals without a word here. All are now mended in the list, except one dead address whose right form nobody can know yet.
+
+**The reading was done by the AI agent and not by a person.** "Read" and "reading" mean this on the whole page. The registered title, first author and year of every DOI now stand in [the table](../../experiments/reference-check/verdicts.csv), so that anybody can repeat it.
 
 **A second count agrees.** Another agent of the same model wrote its own program from the plan and found the same two dead addresses, no wrong work, the same two author lists and the same four corrected papers. We then asked the registers about the whole list a second time, later the same day, and every count came out the same. The review also showed that our first table on licences was wrong. That is [corrected below](#licences).
 
@@ -19,11 +21,11 @@ We took the words around every DOI in the list of `b0a770703` and asked the two 
 | | Different DOIs |
 | --- | ---: |
 | In the list | 467 |
-| Program: right by title | 254 |
+| Program: right by title, all read after the score | 254 |
 | Program: right by first author and year, all read | 69 |
 | Program: the words beside it name no work ("[data](…)"), all read | 40 |
 | Program: something differs, all read | 104 |
-| **After reading: another work** | **0** |
+| **After reading all 467: another work** | **0** |
 | **After reading: nowhere** | **2** |
 | After reading: right work, wrong detail | 2 |
 
@@ -50,9 +52,11 @@ Only the first 30 planted DOIs test the fault that matters, a DOI of another wor
 
 **From the nearby words alone, 12 of the 60 in check 1 could not be told.** For these the rest of the entry decided, and we call 11 right and 1 a wrong detail. The [table of all records](../../experiments/reference-check/verdicts.csv) now gives a reason for each place that the program did not call plainly right.
 
-After the score we looked through the 254 again for papers mixed up with their data, other volumes, other first authors and titles that only resemble. Nothing new came up. With the repairs made afterwards the program agrees with the reading in 57 of 60. It then calls none of the planted DOIs right by title, but 3 of the 30 other works by author and year. It was no longer blind.
+**The 254, read one by one.** On 25 December 2026, after the score and after the review by @DenisSergeevitch, we set each of them, at every place where it stands, beside the registered title, first author, year, journal, volume and page. All 254 lead to the work we name, and so do the 10 links without a DOI that only the program had matched. We looked above all for a paper mixed up with its own data, because that is how the planted one got through. There is no such case. One title differs for another reason: the sound archive `10.25921/5zsb-7z22` is registered as "BOEM Northern Gulf of Mexico Passive Acoustic Monitoring Program Audio Data", and [NOAA's own record](https://data.noaa.gov/waf/NOAA/NESDIS/NGDC/MGG/passive_acoustic/iso/xml/BOEM_NGoMexPAM_Raw_Audio.xml) asks to cite this DOI under the title that we use. [Every place where the link does not repeat the registered title](../../experiments/reference-check/registered.txt), with the records behind our corrections of the list.
 
-**Our four predictions.** At most 4 wrong targets: right. At least 10 wrong details: wrong, there are 2. At least 5 papers with a published correction: wrong, there are 4. The one on licences was [right](#licences).
+With the repairs made afterwards the program agrees with the reading in 57 of 60. It then calls none of the planted DOIs right by title, but 3 of the 30 other works by author and year. It was no longer blind.
+
+**Our four predictions.** At most 4 wrong targets: 2 found, but check 2 failed, so by the plan it does not count as passed. At least 10 wrong details: wrong, there are 2. At least 5 papers with a published correction: wrong, there are 4. The one on licences was [right](#licences).
 
 ## The faults
 
@@ -116,7 +120,7 @@ This list is not complete. We read the descriptions in DataCite and the READMEs 
 ## Limits
 
 - One AI agent did the reading. A second agent of the same model read all flagged places again and agreed. No person has.
-- The 254 that are right by title were not all read one by one, by neither agent. A paper mixed up with its own data of the same title is the likeliest thing to be missed.
+- The 254 that are right by title were read only after the score, by one agent that knew the count. The second agent did not read them. A paper mixed up with its own data of the same title is the likeliest thing to be missed.
 - The registers are only as good as what publishers send them. A correction that a journal did not report is not seen.
 - 29 links to university libraries, GitHub pages and other addresses without a DOI were not checked.
 - We did not ask whether a page uses its source rightly.
@@ -135,6 +139,8 @@ It takes about a second for each DOI and needs nothing but Python. **A flag mean
 
 ## Changed after review
 
+**From @DenisSergeevitch**, 25 December 2026. The first version of this page opened with "Yes" and called that the planned verdict, although check 2 had failed. That was wrong and is corrected here, in the records and in the title. The 254 DOIs matched by the program only have been read, and [the table](../../experiments/reference-check/verdicts.csv) names the registered title, first author and year of all 467. The register itself gives no author and no year for one supplement and no year for one conference paper. No count changed: 465 and 2.
+
 **From @siriusfreak**, who [repeated the audit](https://github.com/DenisSergeevitch/whales2human/pull/2832#issuecomment-8057619591) on 25 December 2026 with the same 465 and 2: check 3 counted links that were not changed. It is [repeated above](#what-we-did) with 60 real changes. The first number stays in the table.
 
 **From an AI agent of the same model**, the same day, before that:
@@ -146,4 +152,4 @@ It takes about a second for each DOI and needs nothing but Python. **A flag mean
 - The newer DOIs of four GBIF tables, the count of 468 and 37, and the rate of false alarms are named.
 - The tool stops at an unknown entry name.
 
-Thanks to @siriusfreak and @gulldan, who looked up DOIs at Crossref for [#122](https://github.com/DenisSergeevitch/whales2human/pull/122) and [#475](https://github.com/DenisSergeevitch/whales2human/pull/475). Records: [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/) and [DataCite](https://support.datacite.org/docs/api), 25 December 2026. [Program of the audit](../../experiments/reference-check/audit.py), [first 60 classes](../../experiments/reference-check/hand.csv), [second count](../../experiments/reference-check/check.py) and [its output](../../experiments/reference-check/check.txt). Sources: [S2832R](../../SOURCES.md#s2832r-registers-of-papers-and-data).
+Thanks to @siriusfreak and @gulldan, who looked up DOIs at Crossref for [#122](https://github.com/DenisSergeevitch/whales2human/pull/122) and [#475](https://github.com/DenisSergeevitch/whales2human/pull/475). Records: [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/) and [DataCite](https://support.datacite.org/docs/api), 25 December 2026. [Program of the audit](../../experiments/reference-check/audit.py), [first 60 classes](../../experiments/reference-check/hand.csv), [columns from the registers](../../experiments/reference-check/registered.py), [second count](../../experiments/reference-check/check.py) and [its output](../../experiments/reference-check/check.txt). Sources: [S2832R](../../SOURCES.md#s2832r-registers-of-papers-and-data).
