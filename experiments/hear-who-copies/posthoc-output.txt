@@ -1,0 +1,22 @@
+# R independent recount
+sw090a/sw090b: clock n=176 a=1449.8271 b=-5.65 ppm sd=1.50 ms; covered 442; shared 14; shared clicks A 446; decided 0; lags ms -3.41..+0.76; depth gaps under 20 m; decoy shared [0, 0]
+sw119a/sw119b: clock n=75 a=1870.1607 b=0.00 ppm sd=6.85 ms; covered 287; shared 12; shared clicks A 471; decided 0; lags ms +10.13..+13.15; depth gaps under 10 m; decoy shared [0, 0]
+sw078a/sw078c: clock n=9 a=2466.8383 b=0.00 ppm sd=27.78 ms; covered 423; shared 0; shared clicks A 0; decided 0; lags ms +nan..+nan; depth gaps none; decoy shared [0, 0]
+sw078b/sw078c: clock n=4 a=1242.6144 b=0.00 ppm sd=1.18 ms; covered 121; shared 0; shared clicks A 0; decided 0; lags ms +nan..+nan; depth gaps none; decoy shared [0, 0]
+recount held-out decided blocks: 0 -> insufficient
+
+# P1 co-detection by depth gap (covered blocks / shared blocks)
+sw090a/sw090b: 0-10 m: 13/33; 10-50 m: 1/115; 50-150 m: 0/200; 150-inf m: 0/94
+sw119a/sw119b: 0-10 m: 12/38; 10-50 m: 0/85; 50-150 m: 0/90; 150-inf m: 0/74
+sw078a/sw078c: 0-10 m: 0/44; 10-50 m: 0/140; 50-150 m: 0/148; 150-inf m: 0/91
+sw078b/sw078c: 0-10 m: 0/22; 10-50 m: 0/50; 50-150 m: 0/20; 150-inf m: 0/29
+
+# P2/P3 shared blocks: depth gap and clicks outside the shared train
+sw090a/sw090b: 14 blocks, depth gap under 10 m in 13; nothing outside on either list in 8; outside A 0 to 18, B 0 to 41
+sw119a/sw119b: 12 blocks, depth gap under 10 m in 12; nothing outside on either list in 8; outside A 0 to 13, B -1 to 13
+
+# P4 loose screen: blocks with >= 4 distinct A clicks in one 2 ms lag window (real | decoy mean)
+sw090a/sw090b: 0-10 m: 15 | 4.0 of 33; 10-50 m: 12 | 13.0 of 115; 50-150 m: 30 | 18.5 of 200; 150-inf m: 9 | 8.5 of 94
+sw119a/sw119b: 0-10 m: 18 | 6.5 of 38; 10-50 m: 22 | 25.0 of 85; 50-150 m: 23 | 21.0 of 90; 150-inf m: 5 | 9.5 of 74
+sw078a/sw078c: 0-10 m: 10 | 14.0 of 44; 10-50 m: 38 | 36.0 of 140; 50-150 m: 45 | 33.5 of 148; 150-inf m: 19 | 15.0 of 91
+sw078b/sw078c: 0-10 m: 1 | 2.5 of 22; 10-50 m: 6 | 8.5 of 50; 50-150 m: 3 | 2.5 of 20; 150-inf m: 6 | 4.0 of 29
