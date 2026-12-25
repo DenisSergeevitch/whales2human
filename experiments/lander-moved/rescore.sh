@@ -31,6 +31,7 @@ cd ../depth-ahead
 python3 whales.py whales.csv $A > /dev/null
 python3 ahead.py score development > "$O/ahead-development.txt"
 python3 ahead.py score test > "$O/ahead-test.txt"
+python3 waits.py > "$O/ahead-waits.txt"
 python3 own_past.py table own_past.csv ble384="$C/ble384.pkl" ble705="$C/ble705.pkl" ble508="$C/ble508.pkl" > /dev/null
 python3 own_past.py score own_past.csv > "$O/own-past.txt"
 cp whales.csv ../depth-by-distance/; cp whales.csv "$O/tables/"
@@ -46,4 +47,7 @@ python3 newcomer.py score development.csv > "$O/newcomers.txt"
 cd ../dive-step
 python3 step.py table development.csv.gz ble384="$P/ble384.pkl" > /dev/null
 python3 step.py score development.csv.gz > "$O/dive-step.txt"
+cd ../adeon
+python3 season_tables.py later "$P/ble384.pkl" "$P/sav509.pkl" "$P/wil504.pkl" "$P/ble705.pkl" "$P/sav679.pkl" "$P/wil532.pkl" > "$O/group-course.txt"
+cp later-forecasts.csv "$O/tables/"
 rm -r "$O/work"

@@ -19373,7 +19373,7 @@ The script verifies all input SHA-256 digests, parses Table 1 (`S95T`), Table 3.
 
 ## One lander at Blake Escarpment moved
 
-[Page](adeon/lander-moved.md), [commands and corrected tables](lander-moved/README.md). Without the audio, five minutes with Python 3.11, numpy, scipy and matplotlib. `python3 moved.py step windows.csv.gz` in `experiments/lander-moved` finds a step of 9.0 degrees between 26 August and 3 October 2019 ([output](lander-moved/step.txt)), `second.py` one of 7.8 degrees on 5 November. `python3 again.py scores/after/again` runs eight programs that read our tables, most of them studies of others, on the corrected ones. Expect +0.308 (+0.151 to +0.466) for the shared depth with every day alike.
+[Page](adeon/lander-moved.md), [commands and corrected tables](lander-moved/README.md). Without the audio, 20 minutes with Python 3.11, numpy, scipy and matplotlib, twelve of them for the first command. `python3 moved.py step windows.csv.gz` in `experiments/lander-moved` finds a step of 9.0 degrees between 26 August and 3 October 2019 ([output](lander-moved/step.txt)), `second.py` one of 7.8 degrees on 5 November. `python3 again.py scores/after/again` runs ten programs that read our tables, most of them studies of others, on the corrected ones. Expect +0.308 (+0.151 to +0.466) for the shared depth with every day alike.
 
 ## Shared course
 

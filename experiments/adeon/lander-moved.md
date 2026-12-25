@@ -1,30 +1,34 @@
 # One lander leaned another way in autumn, twice, and we had not noticed
 
-**AMAR384 at Blake Escarpment tilted by nine to ten degrees between late August and late October 2019, and by eight more on 5 November. We used one vertical for its whole season, so every depth of these whales was off. With the right verticals no planned verdict changes. And for the first time a second lander confirms our depths: half of the whales lie within 12 m of each other.**
+**AMAR384 at Blake Escarpment tilted by nine to ten degrees between late August and late October 2019, and by eight more on 5 November. We used one vertical for its whole season, so every depth of these whales was off. With the right verticals no planned verdict of ours changes. One of another study does: in #2725 the forecast of depth goes from "stands" to "weakened". And for the first time a second lander confirms our depths: half of the whales lie within 12 m of each other, or 15 m with the water depth that the archive lists for it.**
 
-T-2968 · [#2968](https://github.com/DenisSergeevitch/whales2human/pull/2968). Correction of our own work by @abarsegov, with a Claude Code agent, on 2026-12-24. The change came out of a search after the fact, not out of a plan. No person has checked it yet.
+T-2968 · [#2968](https://github.com/DenisSergeevitch/whales2human/pull/2968). Correction of our own work by @abarsegov, with a Claude Code agent, on 2026-12-24. The change came out of a search after the fact, not out of a plan. @lemonleks, @solucas1, @antonakulov and @DenisSergeevitch have run parts of it again with programs of their own.
 
-> **Corrected on 2026-12-25: four stands, not three.** @lemonleks [found](https://github.com/DenisSergeevitch/whales2human/pull/2986) the last one, from 5 November 2019. We had missed it, and both of our judges agree with them. It touches 44 of 862 recordings with whales. All numbers below are new, by a [plan](../lander-moved/plan-november.md) written before they were known. No verdict changed between three stands and four ([outputs with three](../lander-moved/scores/three)). We had expected that few numbers move by more than 0.02. More did: three rows of our own table by 0.03, the scores of #2714 and #2715 by 0.03 to 0.06, and cuts with few pairs by up to 0.13.
+> **Corrected on 2026-12-25: four stands, not three.** @lemonleks [found](https://github.com/DenisSergeevitch/whales2human/pull/2986) the last one, from 5 November 2019. We had missed it, and both of our judges agree with them. It touches 44 of 862 recordings with whales. All numbers below are new, by a [plan](../lander-moved/plan-november.md) written before they were known. No verdict of ours changed between three stands and four ([outputs with three](../lander-moved/scores/three)), but one of [#2725](https://github.com/DenisSergeevitch/whales2human/pull/2725) did. We had expected that few numbers move by more than 0.02. More did: three rows of our own table by 0.03, the scores of #2714 and #2715 by 0.03 to 0.06, and cuts with few pairs by up to 0.13.
 
 ![Two plots of whale depth by one lander against depth by the other, to 4 November. With one vertical for the season the points scatter around the diagonal, with the vertical of its own weeks they lie on it.](../lander-moved/depth-by-two.png)
 
+> **Corrected again on 2026-12-25, after three reviews.** @solucas1, @antonakulov and @DenisSergeevitch found that a verdict of #2725 changes and was missing here, that `waits.py` had not been run again, that both landers had the same water depth, and that one planned number was quoted as first scored. All of it is put right below.
+
 ## How it came up
 
-AMAR384 and AMAR705 stood about 280 m apart from 28 October to 16 November 2019. We looked for the same whales on both, by the pattern of their clicks. Whales within 4 km of both landers:
+AMAR384 and AMAR705 stood side by side from 28 October to 16 November 2019, 89 m apart by the positions in the archive. (We had written 280 m, without a source.) We looked for the same whales on both, by the pattern of their clicks. Whales within 4 km of both landers:
 
-| Days | Vertical of AMAR384 | Whales | Half of them within | More than 100 m apart |
-| --- | --- | ---: | ---: | ---: |
-| 28 October to 4 November | One for the season, as published | 116 | 48 m | 16% |
-| | **That of these days, from its own echoes** | 135 | **12 m** | **4%** |
-| From 5 November | One for the season | 6 | 164 m | 67% |
-| | That of 28 October | 7 | 84 m | 43% |
-| | That of these days, from AMAR705 | 17 | 13 m | 0% |
+| Days | Vertical of AMAR384 | Whales | Half of them within | More than 100 m apart | The same with 900 m of water over AMAR705 |
+| --- | --- | ---: | ---: | ---: | --- |
+| 28 October to 4 November | One for the season, as published | 116 | 48 m | 16% | 56 m, 18% |
+| | **That of these days, from its own echoes** | 135 | **12 m** | **4%** | **15 m, 5%** |
+| From 5 November | One for the season | 6 | 164 m | 67% | 155 m, 67% |
+| | That of 28 October | 7 | 84 m | 43% | 88 m, 43% |
+| | That of these days, from AMAR705 | 17 | 13 m | 0% | 30 m, 6% |
 
-To 4 November the new vertical knows nothing of AMAR705, so the second lander is a fair judge ([output](../lander-moved/both.txt)). **From 5 November it comes from AMAR705 itself**, since our own way through the echoes missed the step. There the test is to fit it on some days and judge it on the others: half of the whales within 11 and 22 m ([output](../lander-moved/second.txt)). With whales at any distance 10% are more than 100 m apart to 4 November, before 33%.
+Our tracks have 868 m of water over both landers. The archive lists 900 m for AMAR705, so both readings are here. [More on this below](#how-deep-is-the-water).
+
+To 4 November the new vertical knows nothing of AMAR705, so the second lander is a fair judge ([output](../lander-moved/both.txt)). All 75 recordings of AMAR384 compared here also served to find that vertical, and an error in the path of sound that both landers share would not show. **From 5 November it comes from AMAR705 itself**, since our own way through the echoes missed the step. There the test is to fit it on some days and judge it on the others: half of the whales within 11 and 22 m ([output](../lander-moved/second.txt)). With whales at any distance 10% are more than 100 m apart to 4 November, before 33%.
 
 ## Three clues agree
 
-- **Echoes.** The direct sound of a click and its echo from the surface lie in one upright plane, and the delay foretells the height of the echo. The best date for one step lies between 26 August and 3 October 2019: 9.0 degrees, gain 204. With the days in random order the largest of 40 gains is 86 ([output](../lander-moved/step.txt)). Plane and delay, each alone, show the change too.
+- **Echoes.** The direct sound of a click and its echo from the surface lie in one upright plane, and the delay foretells the height of the echo. The best date for one step lies between 26 August and 3 October 2019: 9.0 degrees, gain 204. With the days in random order, and every step tried each time, the largest of 40 gains is 86 ([output](../lander-moved/step.txt)). Plane and delay, each alone, show the change too.
 - **The horizon.** No whale is below the sea floor. With the vertical of the first months 18% to 48% of the sounds from 28 October on would come from there, with that of its own days 0.3% to 5%. **From 5 November the vertical of 28 October puts 8.0% there and the new one 0.3%**, better in 33 recordings and worse in none. This clue uses neither echoes nor AMAR705 ([output](../lander-moved/horizon.txt)).
 - **The second lander**, see above.
 
@@ -41,7 +45,7 @@ To 4 November the new vertical knows nothing of AMAR705, so the second lander is
 
 ## Every number again
 
-[Programs of the repository](../lander-moved/rescore.sh), run on the tracks before and after ([outputs](../lander-moved/scores)). Only AMAR384 changes, so results of other landers stay as they are. Rows with "AMAR384" rest on this lander alone, the others mix it with those that stood still.
+[Programs of the repository](../lander-moved/rescore.sh), run on the tracks before and after ([outputs](../lander-moved/scores)). Only AMAR384 changes, so results of other landers stay as they are. Followed again are the 862 recordings in which we had found a whale. Of the 999 others 17 would now have 36 whales, beside 4,270. They are left out ([output](../lander-moved/follow.txt)). Rows with "AMAR384" rest on this lander alone, the others mix it with those that stood still.
 
 | Page | Measure | One vertical, as published | **Four verticals** | Shape and leans of @lemonleks |
 | --- | --- | --- | --- | --- |
@@ -49,8 +53,9 @@ To 4 November the new vertical knows nothing of AMAR705, so the second lander is
 | [Shared hour](../../discoveries/shared-hour.md) | Depth of a later whale, first seasons | +0.30 (0.17 to 0.42) | **+0.36 (0.26 to 0.46)**, held | +0.37 (0.24 to 0.50) |
 |  | The same, less day and strangers | +0.21 (0.11 to 0.32) | +0.28 (0.20 to 0.38), held | +0.29 (0.17 to 0.40) |
 |  | The same, planned test | +0.29 (0.22 to 0.43) | the same, held | the same |
+|  | The same, part of the error taken off, all / waits of 12 minutes or more | 12% (7 to 18) / 2% (-4 to 17) | 13% (6 to 19) / **0% (-7 to 18)** | 13% (6 to 20) / 0% (-7 to 18) |
 |  | Beside the own past, 5 min ahead, part of the error | 7% (3 to 12) | 6% (3 to 9) | 6% (2 to 10) |
-|  | Up and down together, AMAR384 | +0.12 (0.00 to 0.29) | **+0.16 (0.08 to 0.27)**, now as in the planned test on other landers, +0.17 (0.07 to 0.32) | +0.13 (0.05 to 0.22) |
+|  | Up and down together, AMAR384 | +0.12 (0.00 to 0.29) | **+0.16 (0.08 to 0.27)**, now as in the planned test on other landers, +0.15 (0.06 to 0.30) | +0.13 (0.05 to 0.22) |
 |  | The same less whales of other recordings within 1.5 hours | +0.02 (-0.05 to 0.08) | +0.09 (0.02 to 0.17), but see below | +0.07 (0.01 to 0.14) |
 | [A forecast that looks only back](../../discoveries/shared-hour.md#a-forecast-that-looks-only-back) | Squared error, course: all / far whales | -13.4 / -8.3% | -13.1 / **-11.2%** (far: -15.5 to -6.8) | -13.0 / -13.0% |
 |  | Depth | -17.9 / -2.7% | -18.1 / **-8.7%** (far: -14.0 to -1.2), but see below | -18.0 / -8.4% |
@@ -60,7 +65,7 @@ To 4 November the new vertical knows nothing of AMAR705, so the second lander is
 | [Opposite ways](../../discoveries/opposite-ways.md) | Depth on opposite ways, all three seasons | +0.49 (0.26 to 0.74) | +0.54 (0.32 to 0.78) | +0.49 (0.30 to 0.71) |
 | [Depth by distance](../../theories/failed/depth-by-distance.md) | Near pairs less far pairs, first seasons | +0.52 (0.36 to 0.67) | +0.39 (0.22 to 0.55), held | +0.30 (0.13 to 0.48) |
 |  | The same, planned test | +0.08 (-0.10 to 0.52) | the same, not confirmed | the same |
-| [Newcomers](../../theories/failed/newcomer-depth.md) | Slope on the depth of the hunters, first seasons | +0.50 (0.21 to 0.69) | +0.54 (0.22 to 0.73), held | +0.46 (0.10 to 0.67) |
+| [Newcomers](../../theories/failed/newcomer-depth.md) | Slope on the depth of the hunters, first seasons only. The planned test on other landers, +0.17 (-0.11 to 0.51), did not confirm it and does not change | +0.50 (0.21 to 0.69) | +0.54 (0.22 to 0.73), held | +0.46 (0.10 to 0.67) |
 | [Shared depth](../../discoveries/shared-depth.md) | Same minute, AMAR384 | +0.41 (0.20 to 0.65) | **+0.37 (0.17 to 0.60)** | +0.40 (0.23 to 0.58) |
 |  | The same less strangers at the same range, 2018-2019 | +0.41 (0.21 to 0.64) | **+0.32 (0.12 to 0.57)** | +0.32 (0.16 to 0.50) |
 | [Shared course](../../discoveries/shared-course.md) | Common velocity, AMAR384 | +0.159 (0.075 to 0.277) | +0.201 (0.125 to 0.287) | +0.161 (0.118 to 0.212) |
@@ -89,11 +94,11 @@ The last column takes the shape of the array and the four leans that @lemonleks 
 
 ## The forecast of depth is no firmer for its -9%
 
-@solucas1 [found](https://github.com/DenisSergeevitch/whales2human/pull/2968#issuecomment-8067761641) that this table was missing here, and ran it. We got the same numbers, with three stands. Its weights are learned in 2018-2019, mostly on this lander. The one for the depth of far whales goes from 0.05 to 0.21 and rests on few days: without 3 October 2019, when the clues differ from day to day, it is 0.14 and -6.7% (-10.5 to -1.4) is left ([output](../lander-moved/scores/after/forecast-without-3-october.txt), `review.py` on the table without that day). Against each deployment's own average and the hour of the day, @solucas1 finds only 2.6% (-2.1 to 9.7) taken off the error. We then looked for other programs that read the same table and found three. No verdict of theirs changes ([outputs](../lander-moved/scores/after), names with `three-seasons` and `forecast`).
+@solucas1 [found](https://github.com/DenisSergeevitch/whales2human/pull/2968#issuecomment-8067761641) that this table was missing here, and ran it. We got the same numbers, with three stands. Its weights are learned in 2018-2019, mostly on this lander. The one for the depth of far whales goes from 0.05 to 0.21 and rests on few days: without 3 October 2019, when the clues differ from day to day, it is 0.14 and -6.7% (-10.5 to -1.4) is left ([output](../lander-moved/scores/after/forecast-without-3-october.txt), `review.py` on the table without that day). Against each deployment's own average and the hour of the day, only 2.2% (-2.1 to 9.0) is taken off the error. That is the rule of #2725, [run again by @solucas1](https://github.com/DenisSergeevitch/whales2human/pull/2968#issuecomment-8074640512), and we get the same. We then looked for other programs of ours that read the same table and found three. No verdict of theirs changes ([outputs](../lander-moved/scores/after), names with `three-seasons` and `forecast`).
 
 ## Studies of others that read our tables
 
-Our first list had left them out, as @DenisSergeevitch [found](https://github.com/DenisSergeevitch/whales2human/pull/2968#pullrequestreview-6508772128). [`again.py`](../lander-moved/again.py) runs their programs on the corrected tables ([outputs](../lander-moved/scores/after/again)). **All keep their verdict.** With three stands we had written that the likeness of 2018-2019 by itself is weaker than it looked, at the edge of 0 in #2716. With four it is +0.32 where +0.42 was published, and clear of 0 there.
+Our first list had left them out, as @DenisSergeevitch [found](https://github.com/DenisSergeevitch/whales2human/pull/2968#pullrequestreview-6508772128). [`again.py`](../lander-moved/again.py) runs their programs on the corrected tables ([outputs](../lander-moved/scores/after/again)). **One verdict changes.** @solucas1 [reported it](https://github.com/DenisSergeevitch/whales2human/pull/2968#issuecomment-8074640512), @DenisSergeevitch found the same: in #2725 the forecast of depth must keep half of its gain against each deployment's own average. It kept 53% and now keeps 48%, so "stands" becomes "weakened". The number hardly moved, it had stood on the edge. The sentence in the README stands by their plan, since course and pace do. The others keep their verdict. With three stands we had written that the likeness of 2018-2019 by itself is weaker than it looked, at the edge of 0 in #2716. With four it is +0.32 where +0.42 was published, and clear of 0 there.
 
 | Study | Measure | As published | **Four verticals** | Shape and leans of @lemonleks |
 | --- | --- | --- | --- | --- |
@@ -106,11 +111,14 @@ Our first list had left them out, as @DenisSergeevitch [found](https://github.co
 | | Neighbours' movement, given the older course | (0.03 to 0.18) | the same | (0.06 to 0.17) |
 | [#2718](https://github.com/DenisSergeevitch/whales2human/pull/2718), a stay of several days has one vote | Depth beyond strangers, 2018-2019 | (-0.01 to 0.69), on the line | (0.00 to 0.69), on the line | (0.08 to 0.60) |
 | | Neighbours' movement, given the older course, every day alike | (0.00 to 0.66), on the line | (-0.02 to 0.61), on the line | (0.04 to 0.57) |
+| [#2725](https://github.com/DenisSergeevitch/whales2human/pull/2725) by @solucas1, forecast against each deployment's own average and the hour | Depth, planned | 9.6% (1.7 to 19.7), 53% of the gain is left | **8.9% (0.9 to 19.1), 48% is left: weakened** | 8.5% (-0.8 to 19.3), 46%: undecided |
+| | Course / pace, planned | 13.2 / 16.6%, both stand | 13.0% (8.8 to 16.4) / 17.2% (9.3 to 26.7), both stand | 13.0 / 17.2%, both stand |
+| | Depth, far whales only, no vote | 1.5% (-0.2 to 4.2) | 2.2% (-2.1 to 9.0) | 2.6% (-2.4 to 10.1) |
 | [#1760](https://github.com/DenisSergeevitch/whales2human/pull/1760) by @AndreyBobrov, newcomers | Odds that a whale leaves after a nearer newcomer, first season | 1.52 (0.96 to 2.68) | 0.94 (0.69 to 1.25). The verdict rests on the second season and stays | 0.90 (0.59 to 1.27) |
 
 The interval of #2716 for 2018-2019 and ours (0.12 to 0.57) differ because theirs is widened for days of unlike weight.
 
-**Not run again:** [#2289](https://github.com/DenisSergeevitch/whales2human/pull/2289) of @Anarh2404 stops by design if the published rows do not come back, and with these tables they do not. The [tide by pressure](../../theories/current/tide-by-pressure.md) of @NikitaZhidkov needs tide data from outside. Audits of our published tables, such as [turn-audit](../turn-audit), are about those tables and stay as they are.
+The shared course of #2725 comes from other landers and does not change. **Not run again:** [#2289](https://github.com/DenisSergeevitch/whales2human/pull/2289) of @Anarh2404 stops by design if the published rows do not come back, and with these tables they do not. The [tide by pressure](../../theories/current/tide-by-pressure.md) of @NikitaZhidkov needs tide data from outside. Audits of our published tables, such as [turn-audit](../turn-audit), are about those tables and stay as they are.
 
 ## Other checks
 
@@ -122,7 +130,29 @@ The interval of #2716 for 2018-2019 and ours (0.12 to 0.57) differ because their
 
 The same search on the eleven others finds no step beyond chance ([output](../lander-moved/others.txt)). AMAR705 stands best, its best step is 1.9 degrees. AMAR532 at Wilmington comes close to chance's limit: 8.8 degrees between January and April 2020, gain 43 against 45. Four landers have so few days that a tilt could hide. So their depths are less sure than those of AMAR384 now.
 
+## How deep is the water?
+
+Our programs take one depth for each site. The archive lists one for each lander. At ten of the twelve they differ by 4 m or less, at AMAR679 by 24 m. **At AMAR705 it lists 900 m where we used 868.** AMAR508 stood 28 m from the same place and is listed at 867 m, so one of the two entries is off, and we cannot say which.
+
+- **By the sound itself** the water over AMAR705 is 862 m deep (853 to 867) and over AMAR384 853 m (845 to 861), nine metres less and not 32. But the same measure gives 893 m for AMAR508, so it can be wrong by 26 m ([program](../lander-moved/water.py), [output](../lander-moved/water.txt)).
+- **The vertical from 5 November** does not depend on it: with 900 m it comes out the same to a tenth of a degree ([output](../lander-moved/second.txt)).
+- **All planned tests again with the listed depths** ([program](../lander-moved/planned.sh), [as listed](../lander-moved/scores/listed-depths), [as used](../lander-moved/scores/after), names with `planned`). No verdict that stands today changes.
+
+| Planned test | 868 m and the like, as used | As listed |
+| --- | --- | --- |
+| Depth in the same minute, 2019-2020 | +0.36 (0.16 to 0.80) | +0.37 (0.18 to 0.78) |
+| Going up and down together | +0.15 (0.06 to 0.30) | +0.16 (0.06 to 0.32) |
+| Depth of a later whale | +0.29 (0.23 to 0.42) | +0.28 (0.22 to 0.39) |
+| The same, less day and strangers | +0.29 (0.22 to 0.43) | +0.26 (0.19 to 0.39) |
+| Depth on opposite ways | +0.59 (0.20 to 0.98) | +0.56 (0.20 to 0.94) |
+| Common velocity | +0.201 (0.076 to 0.308) | +0.244 (0.096 to 0.361) |
+| Side by side | -0.47 (-0.58 to -0.25) | -0.47 (-0.59 to -0.20) |
+
+**Four numbers do lean on it, none of them a standing verdict.** The forecast of depth that looks only back takes 13% (5 to 20) off the error and not 18%, since a wrong water depth moves a whole season. For far whales it is 6.0% (-11.4 to +1.8 as a change of the error) and reaches 0. Against each deployment's own average, where such a shift drops out, 9.9% (2.0 to 19.6) is left, 72% of the gain, so there #2725 would say "stands". The forecast of course for two minutes touches 0, which [counts as not confirmed](heading-plan.md) for another reason already, and so does the difference in pace between same and opposite ways, which was [withdrawn](../../discoveries/opposite-ways.md).
+
 ## What it does not mend
+
+- **Wilmington.** There the water by sound is 339 to 421 m deep where 456 to 464 is listed. So the depths of whales at this site are less sure than we have said. It gives few pairs to any test.
 
 - [One echo in five does not fit](echo-check.md). The misfits hardly change: 14% to September, 26% in October, 11 and 12% after. So the tilt was not their cause.
 - Ranges of the first season, 2017 to 2018, and of other sites have no second lander to check them.

@@ -1,4 +1,4 @@
-"""The same whales on two landers 280 m apart, 28 October to 16 November 2019: do both put them at one depth? See README.md.
+"""The same whales on two landers side by side, 28 October to 16 November 2019: do both put them at one depth? See README.md.
 
     python3 both.py match TRACKS_384.pkl CLICKS_384 TRACKS_705.pkl CLICKS_705 both.csv.gz
     python3 both.py compare both.csv.gz verticals.json"""
@@ -16,7 +16,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "adeon"))
 import lander                                                                                    # noqa: E402
 from moved import middle                                                                         # noqa: E402
 
-H = 868.0                                                                       # m of water at both landers
+H = 868.0                       # m of water over AMAR384, and over AMAR705 as in our tracks
+LISTED = 900.0                  # m over AMAR705 in its metadata at NOAA. AMAR508, 28 m from the same place, is listed at 867 m
 
 SAME = 0.006                                                                    # s, clicks of one whale on both clocks
 
@@ -109,35 +110,40 @@ def load(path):
     return whale, day, a, up2
 
 
-def place(d, e, g, up):
+def place(d, e, g, up, water=H):
     low, high = (np.degrees(np.arcsin(np.clip(v @ up, -1, 1))) for v in (d, e))
-    r, z = lander.locate(low, g, H)
-    return r, z, abs(high - np.degrees(np.arctan2(H + z, r))) < 5                # the check of echo_check.py
+    r, z = lander.locate(low, g, water)
+    return r, z, abs(high - np.degrees(np.arctan2(water + z, r))) < 5            # the check of echo_check.py
 
 
-def depths(whale, a, up1, up2, most=np.inf):
+def depths(whale, a, up1, up2, most=np.inf, water=H):
     """one depth for each whale by either lander, middle of its windows"""
     r1, z1, ok1 = place(a[:, :3], a[:, 3:6], a[:, 6], up1)
-    r2, z2, ok2 = place(a[:, 7:10], a[:, 10:13], a[:, 13], up2)
+    r2, z2, ok2 = place(a[:, 7:10], a[:, 10:13], a[:, 13], up2, water)
     k = ok1 & ok2 & (np.maximum(r1, r2) < most)
     return (np.array([np.median(z[k & (whale == i)]) for i in np.unique(whale[k])]) for z in (z1, z2))
 
 
-def compare(path, verticals):
+def compare(path, verticals, water=H):
     whale, day, a, up2 = load(path)
     ups = json.loads(Path(verticals).read_text())
-    print(f"{len(a)} windows of {len(set(whale))} whales on {len(set(day))} days. Depth by AMAR384 less depth by AMAR705, one value for each whale")
+    print(f"{len(a)} windows of {len(set(whale))} whales on {len(set(day))} days. Depth by AMAR384 less depth by AMAR705, one value for each whale. Water over AMAR705 {water:.0f} m")
     first, last = "from 28 October 2019", "from 5 November 2019"
     for title, k, names in (("28 October to 4 November", day < "20191105", (("published vertical", "season"), ("that to 25 September", "to 25 September 2019"), ("its own, by echoes", first))),
                             ("from 5 November", day >= "20191105", (("published vertical", "season"), ("that of 28 October", first), ("its own, by this lander", last)))):
         print(f"{title}, {len(set(whale[k]))} whales")
         for label, name in names:
             for reach, most in (("all", np.inf), ("within 4 km", 4000), ("within 2.5 km", 2500)):
-                x, y = depths(whale[k], a[k], np.array(ups[name]), up2, most)
+                x, y = depths(whale[k], a[k], np.array(ups[name]), up2, most, water)
                 if len(x) > 3:
                     print(f"  {label:26s}{reach:15s}{len(x):4d} whales   more than 100 m apart {100 * (abs(x - y) > 100).mean():3.0f}%   half of them within {np.median(abs(x - y)):3.0f} m   middle {np.median(x - y):+4.0f} m"
                           + (f"   correlation {np.corrcoef(x, y)[0, 1]:.2f}" if len(x) > 9 else ""))
 
 
 if __name__ == "__main__":
-    match(*sys.argv[2:7]) if sys.argv[1] == "match" else compare(*sys.argv[2:4])
+    if sys.argv[1] == "match":
+        match(*sys.argv[2:7])
+    else:
+        compare(*sys.argv[2:4])
+        print()
+        compare(*sys.argv[2:4], LISTED)

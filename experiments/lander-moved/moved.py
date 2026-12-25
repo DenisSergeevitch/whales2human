@@ -121,8 +121,8 @@ def step(t):
     for _ in range(40):
         rank = dict(zip(days, rng.permutation(len(days))))
         r = np.array([rank[d] for d in t.day[k]])
-        chance.append(max(gain(r < c)[0] for c in np.unique(np.linspace(3, len(days) - 3, 9).astype(int))))
-    print(f"best step between {best[3]} and {best[4]}: {angle(best[1], best[2]):.1f} degrees, gain {best[0]:.0f}. Days in random order, the best of nine steps: largest of 40 is {max(chance):.0f}")
+        chance.append(max(gain(r < c)[0] for c in range(3, len(days) - 2)))          # every step that was tried above
+    print(f"best step between {best[3]} and {best[4]}: {angle(best[1], best[2]):.1f} degrees, gain {best[0]:.0f}. Days in random order, the best of as many steps: largest of 40 is {max(chance):.0f}")
 
 
 def blocks(t):

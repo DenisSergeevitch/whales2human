@@ -19,14 +19,15 @@ NEAR, MOST, LABEL = 5000, 4000, "from 5 November 2019"            # m from AMAR7
 
 
 class Second:
-    def __init__(self, path, season):
+    def __init__(self, path, season, water=both.H):
         self.whale, self.day, self.a, self.up2 = both.load(path)
-        r, z, ok = both.place(self.a[:, 7:10], self.a[:, 10:13], self.a[:, 13], self.up2)
+        self.water = water                                          # m over AMAR705
+        r, z, ok = both.place(self.a[:, 7:10], self.a[:, 10:13], self.a[:, 13], self.up2, water)
         e1 = np.cross(self.up2, [0, 0, 1.0])
         e1 /= np.linalg.norm(e1)
         d1, d2 = (v / np.linalg.norm(v, axis=1)[:, None] for v in (self.a[:, :3], self.a[:, 7:10]))
         az = np.arctan2(d2 @ np.cross(self.up2, e1), d2 @ e1)
-        self.place, self.direct, self.good = np.c_[r * np.cos(az), r * np.sin(az), both.H - z], d1, ok & (r < NEAR)
+        self.place, self.direct, self.good = np.c_[r * np.cos(az), r * np.sin(az), water - z], d1, ok & (r < NEAR)
         self.x = np.cross(season, [0, 0, 1.0])
         self.x /= np.linalg.norm(self.x)
         self.y, self.season = np.cross(season, self.x), season
@@ -52,7 +53,7 @@ class Second:
         return np.std([np.degrees([-u @ self.x, -u @ self.y]) for u in q], 0)
 
     def judge(self, up, k):
-        x, y = both.depths(self.whale[k], self.a[k], up, self.up2, MOST)
+        x, y = both.depths(self.whale[k], self.a[k], up, self.up2, MOST, self.water)
         d = x - y
         return f"{len(d):3d} whales within 4 km, half of them within {np.median(abs(d)):4.0f} m, more than 100 m apart {100 * (abs(d) > 100).mean():3.0f}%"
 
@@ -73,6 +74,9 @@ def main(path, out):
                 w = s.fit(k[a])[0]
                 print(f"   fitted on {name}, {s.lean(w)}, judged on the others  {s.judge(w, k[~a])}")
     ups[LABEL] = np.round(up, 5)
+    t = Second(path, ups["season"], both.LISTED)
+    w, _, n = t.fit(last)
+    print(f"With {both.LISTED:.0f} m of water over AMAR705, as listed at NOAA, in place of {both.H:.0f}. A look, not used\nfrom 5 November: {t.lean(w)} from {n} whales, {angle(w, up):.1f} degrees from the vertical above\n   fitted to these whales    ", t.judge(w, last))
     Path(out).write_text(json.dumps({k: [float(q) for q in v] for k, v in ups.items()}, indent=1) + "\n")
 
 
