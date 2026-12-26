@@ -17,6 +17,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 ## Open tracks
 
+[T-3420 · An early bearing check for BLE AMAR705](ble-departure-bearing.md) · @eugeneasib · [#3420](https://github.com/DenisSergeevitch/whales2human/pull/3420). Median error was 20.41° on 100 accepted five-second blocks, above 15°. The moving track beat a constant bearing by only 0.29°. Separate a fixed angle error from a position error using independent passes.
+
 [T-3189 · Faster ongoing turns](ongoing-turn-innovation.md) had no matched comparison on eight reused dates. Check coverage and turn-phase support on synchronized paired tags before scoring heading changes.
 
 [T-2960 · Gaps within archive dives](transit-dive-boundaries.md) compares 437 Norwegian dives with 237 ten-minute segments. Continuous audio and measured strokes could distinguish silent glides from missed detections.

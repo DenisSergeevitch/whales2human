@@ -5599,3 +5599,5 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-26 · @SeiOkami with Codex · [#3189](https://github.com/DenisSergeevitch/whales2human/pull/3189) · No discovery changed. [T-3189](theories/current/ongoing-turn-innovation.md) found zero eligible earlier matches for 42 scheduled openings. Even before matching, one date could reach five pairs against four required. The heading comparison remained unscored. The progress bar is unchanged.
 
+
+2026-12-26 · [#3420](https://github.com/DenisSergeevitch/whales2human/pull/3420) · @eugeneasib with OpenAI Codex · No discovery changed. The unadjusted calibration failed this prediction. A single departure cannot separate source, location, orientation and path errors. [T-3420 evidence](theories/current/ble-departure-bearing.md).
