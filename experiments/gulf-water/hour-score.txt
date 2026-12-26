@@ -1,0 +1,9 @@
+1045 whales with a distance, 252 pairs in 22 runs of dates, 29 days; strangers for a side [ 7. 59.]
+whales go along with 0.43 (-0.10 to 1.02) of the tide, mean of 100 to 200 m
+whales go along with 0.28 (-0.07 to 0.66) of the tide, strongest level below 50 m
+common speed of pairs 0.43 m/s (0.19 to 0.56)
+    water 1 times mean of 100 to 200 m: gives 0.23 m/s, as strong as real pairs in 10.6%, without the heaviest run of dates 18.6%
+    water 1.5 times mean of 100 to 200 m: gives 0.30 m/s, as strong as real pairs in 19.7%, without the heaviest run of dates 26.7%
+    water 1 times strongest level below 50 m: gives 0.32 m/s, as strong as real pairs in 24.2%, without the heaviest run of dates 32.0%
+    water 1.5 times strongest level below 50 m: gives 0.46 m/s, as strong as real pairs in 58.7%, without the heaviest run of dates 60.3%
+    BY THE RULE: NOT SHOWN TO GO WITH THE TIDE | WATER ALONE STAYS POSSIBLE

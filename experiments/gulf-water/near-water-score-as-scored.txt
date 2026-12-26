@@ -1,0 +1,8 @@
+inside the Gulf: 3019 whales, 572 with a range; 472 pairs in 51 runs of dates, both ranges known 65, one 154
+likeness of the whales +0.352; heaviest run of dates 21% of the weight, 2022-04-24 to 2022-04-27
+  still water                                  +0.003 (-0.11 to +0.11), as much alike as the whales in 0.6%, without the heaviest run 1.9%
+  mean of 100 to 200 m, times 1                +0.036 (-0.08 to +0.15), as much alike as the whales in 0.9%, without the heaviest run 2.9%
+  mean of 100 to 200 m, times 1.5              +0.074 (-0.04 to +0.19), as much alike as the whales in 1.7%, without the heaviest run 5.8%
+  strongest level below 50 m, times 1          +0.053 (-0.06 to +0.17), as much alike as the whales in 1.2%, without the heaviest run 4.1%
+  strongest level below 50 m, times 1.5        +0.104 (-0.02 to +0.22), as much alike as the whales in 3.1%, without the heaviest run 8.9%
+BY THE RULE: WATER ALONE STAYS POSSIBLE (4 of 4 cases below 5%, 2 of 4 without the heaviest run)

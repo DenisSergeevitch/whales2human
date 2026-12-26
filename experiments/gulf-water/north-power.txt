@@ -1,0 +1,6 @@
+tide makes 2.0% of the spread, whales go with it: found with it (45 degrees) 100%, against it (135) 0%, middle miss 8 degrees
+tide makes 2.0% of the spread, whales go against it: found with it (45 degrees) 0%, against it (135) 100%, middle miss 7 degrees
+tide makes 1.0% of the spread, whales go with it: found with it (45 degrees) 98%, against it (135) 0%, middle miss 11 degrees
+tide makes 1.0% of the spread, whales go against it: found with it (45 degrees) 0%, against it (135) 97%, middle miss 10 degrees
+tide makes 0.5% of the spread, whales go with it: found with it (45 degrees) 89%, against it (135) 0%, middle miss 16 degrees
+tide makes 0.5% of the spread, whales go against it: found with it (45 degrees) 0%, against it (135) 89%, middle miss 15 degrees

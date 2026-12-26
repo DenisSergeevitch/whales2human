@@ -1,0 +1,19 @@
+model late by, hours | squared error taken away | north by ships minus that of the whales
+     0.0    70.1    -41
+     1.0    90.9    -33
+     2.0    69.0    -34
+     3.0    24.1    -27
+     4.0     2.5    +65
+     5.0    26.0   +121
+     6.0    72.8   +138
+     7.0   104.0   +146
+     8.0    89.3   +146
+     9.0    41.0   +149
+    10.0     4.6   -168
+    11.0    13.4    -62
+    12.0    58.2    -42
+most at 7.2 hours late, 105.0, against 70.1 on time
+north from the ships, model on time: whales take on +2.89 (+0.44 to +5.25) in units of drift for each m/s, above 0 in 99.4% of draws of weeks
+    the most at 1.0 hours late; draws of weeks: middle +1.0, 95% -0.0 to +2.3
+hours of every week moved at random: WITH in 41%, as much taken on in the direction of the ships in 0.2%
+without one week, apart: -35 -45 -34 -36 -43 -43 -37 -41 | whales in these weeks [33 28 26 26 23 22 18 11]
