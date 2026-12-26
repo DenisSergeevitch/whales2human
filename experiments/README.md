@@ -54507,6 +54507,22 @@ The coarse check gives +4, −26 and −34 ms.
 - Plan (`0484b25b4`): [plan.md](weber-all-clans/plan.md) · Score: [score.py](weber-all-clans/score.py) · Independent check: [check.py](weber-all-clans/check.py) · Report: [weber-all-clans.md](../theories/failed/weber-all-clans.md)
 - Run: `python3 -I experiments/weber-all-clans/score.py "$D/S02/pacific_coda_data.csv"` and `python3 -I experiments/weber-all-clans/check.py "$D/S02/pacific_coda_data.csv"`
 
+<a id="t-1857-diel-and-seasonal-detector-agreement"></a>
+
+## T-2008 diel and seasonal detector worksheet audit
+
+[#2008](https://github.com/DenisSergeevitch/whales2human/pull/2008) · [Report](../theories/current/adeon-presence-concordance.md) · [Plan](adeon-presence-concordance-plan.md) · [Scorer](adeon_presence_concordance.py) · [Independent check](adeon_presence_concordance_check.py) · [Aggregate output](adeon-presence-concordance.json).
+
+The four [SADEONP](../SOURCES.md#sadeonp-adeon-hourly-marine-mammal-presence-spreadsheets-and-ctd-metadata) Figshare v2 hourly worksheets are CC BY 4.0. Place the four pinned CSVs and the external #1857 development-date table under `$D`. Obtain the table from the [pinned #1857 revision](https://github.com/DenisSergeevitch/whales2human/blob/c40e0cf23139af78eca6f34fe0b5c036086f491b/experiments/adeon-trains/dates.csv). Both programs verify all five hashes. The cohort retains only already used development dates and excludes duplicate site/UTC-hour keys. The separate full-sheet BLE inventory reports marked counts and header overlaps. A literal validated zero indicates no mark, with review status unknown. No audio or source rows are redistributed.
+
+```sh
+git show c40e0cf23139af78eca6f34fe0b5c036086f491b:experiments/adeon-trains/dates.csv > "$D/dates.csv"
+python3 -I experiments/adeon_presence_concordance.py --inputs "$D" --dates "$D/dates.csv" > "$D/score.json"
+python3 -I experiments/adeon_presence_concordance_check.py --inputs "$D" --dates "$D/dates.csv" --score "$D/score.json"
+```
+
+Expect 1,704 selected worksheet rows, 192 duplicated site-hour keys, 1,320 retained site-hours and 16 BLE tables. Selected BLE cells have zero to two validated marks. The largest full-sheet BLE cell has nine, below the planned minimum of ten. The independent recount verifies the inventory, all cell counts and the full-sheet checks. Detector contrasts were withdrawn after review because checked absences cannot be established.
+
 ## T-1843 conditional gap-order null
 
 [Plan](conditional-gap-permutation-plan.md) · [result](conditional-gap-permutation-result.json) · [report](../theories/failed/weber-all-clans.md#t-1843-conditional-gap-order-null) · [PR #2060](https://github.com/DenisSergeevitch/whales2human/pull/2060). Python 3.11+ standard library only. Reuses the pinned S02 Pacific v2 `pacific_coda_data.csv` outside the checkout (SHA-256 `96bbf264286eadc94c3d2d68229b133fa135733f759c0bad915c66ccd7a84acf`). The test holds every coda's exact duration, click count and gap multiset fixed, then reassigns gaps to positions and repeats the uneven-group selection.
