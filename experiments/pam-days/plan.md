@@ -287,3 +287,8 @@ permutation. Preserve all memberships within each cell, route every
 child as before. Report all seven folds, class support and residual
 imbalance. No labels in the assignment. This is a post hoc partition
 check only.
+
+26 December, after the 147 exact Pm rows were scored. Four DCPP-C rows
+carry a trailing space in that field. The T-1425 description counts
+151. Keep literal matching and repeat the same limits stripping leading
+and trailing whitespace only from the species code.
