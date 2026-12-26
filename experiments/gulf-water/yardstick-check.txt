@@ -1,0 +1,5 @@
+aeon1/AMAR511 compass by hydrophones minus compass by the whales of T-2986: [-0.2 -0.2 -0.2 -0.2 -0.2 -0.2 -0.2 -0.2 -0.2 -0.2 -0.2 -0.2]
+aeon1-nec/AMAR700 compass by hydrophones minus compass by the whales of T-2986: [-0.3 -0.3 -0.3 -0.3 -0.3 -0.3 -0.3 -0.3 -0.3 -0.3 -0.3 -0.3]
+aeon1-nec/AMAR370 compass by hydrophones minus compass by the whales of T-2986: [-0. -0. -0. -0. -0. -0. -0. -0. -0. -0. -0. -0.]
+entrance, mean: mean of 1/distance per km +0.039 ± 0.008 +0.024 ± 0.008 +0.022 ± 0.010 | together +0.029 (+0.020 to +0.039)
+entrance, top: mean of 1/distance per km +0.038 ± 0.007 +0.026 ± 0.007 +0.023 ± 0.009 | together +0.030 (+0.021 to +0.038)

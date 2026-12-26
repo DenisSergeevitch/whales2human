@@ -1,0 +1,42 @@
+{
+ "aeon1/AMAR511": {
+  "two": -90.0,
+  "four": -0.0,
+  "up": 0.997
+ },
+ "aeon1-nec/AMAR700": {
+  "two": -90.0,
+  "four": -0.23,
+  "up": 0.996
+ },
+ "aeon1-nec/AMAR370": {
+  "two": -90.0,
+  "four": 0.0,
+  "up": 1.0
+ },
+ "aeon2/AMAR507": {
+  "two": -90.0,
+  "four": 0.01,
+  "up": 1.0
+ },
+ "aeon2-ecs/AMAR507": {
+  "two": -90.0,
+  "four": 0.02,
+  "up": 0.999
+ },
+ "aeon4/AMAR504": {
+  "two": -90.0,
+  "four": 0.16,
+  "up": 0.995
+ },
+ "aeon4-job/AMAR929": {
+  "two": -90.0,
+  "four": -0.08,
+  "up": 0.997
+ },
+ "aeon5-wib/AMAR696": {
+  "two": -90.0,
+  "four": -0.08,
+  "up": 0.998
+ }
+}
