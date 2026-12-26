@@ -6,6 +6,8 @@
 
 ***Corrected 26 December:* in four of the seven dives the listener's first train of clicks is on the partner's list too, so these lists cannot say whose start it was.** The planned copy rule missed them. That leaves **3 dives of one tag on one day**, and that tag (061c) has no codas listed, so its own calling is unknown. Without the four, the loss of 37.7 bits is gone as well (+0.4), so it is no evidence against an effect of codas either.
 
+*Dated note, 26 December 2026.* Values that locate single clicks of S429C, a table without a license, were withheld from this page and from the saved output. The earlier commits of this branch that held them were replaced, with the same order, messages and author dates. The plan and the frozen scorer are untouched, so `score.py` still prints those rows when it is run, and only its saved output is cut. Counts, gains, verdict and conclusions are unchanged.
+
 ## What was known
 
 **A count close to this one is already on record.** The [Dominica output](../../experiments/coda-then-hunt/dominica.txt) of [T-2152](../failed/coda-then-hunt.md) has a row for descents with a heard coda and none of the whale's own: 4 starts right below such a coda, 2.90 expected (p .33, 128 starts, 21 tags). Nine of our ten tags and all five of our dates are in it, and we had seen that row before the plan. It pools codas of any other whale and works in depth. This study is a closer look at used dates: the partner's own tag names the caller, and time is measured in seconds.
