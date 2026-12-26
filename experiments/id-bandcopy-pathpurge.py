@@ -7,11 +7,10 @@ import runpy
 import sys
 
 here = Path(__file__).resolve().parent
-fallback = here.parents[1]/'research-id-centre'/'experiments'
 
 
 def find(name,digest):
-    source = next(p/name for p in (here,fallback) if (p/name).exists())
+    source = here/name
     assert sha256(source.read_bytes()).hexdigest()==digest
     return source
 

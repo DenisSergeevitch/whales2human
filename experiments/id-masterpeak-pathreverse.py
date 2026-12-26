@@ -6,16 +6,10 @@ import runpy
 import sys
 
 
-def sibling(name,worktree):
-    local = Path(__file__).with_name(name)
-    if local.exists():
-        return local
-    return local.resolve().parents[2]/worktree/'experiments'/name
-
-
+here = Path(__file__).resolve().parent
 paths = sys.argv[2:]
-driver = Path(paths[0]) if paths else sibling('id-centre-pathboth.py','research-id-centre')
-blind = Path(paths[1]) if len(paths)>1 else sibling('id-centre-pathblind.py','research-id-pathsupport')
+driver = Path(paths[0]) if paths else here/'id-centre-pathboth.py'
+blind = Path(paths[1]) if len(paths)>1 else here/'id-centre-pathblind.py'
 m = runpy.run_path(str(driver))
 ctx = m['load'](Path(sys.argv[1]),blind)
 rows = ctx['rows']
