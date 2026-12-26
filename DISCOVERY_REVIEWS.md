@@ -5807,3 +5807,4 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-26 · [#3325](https://github.com/DenisSergeevitch/whales2human/pull/3325) · @eugeneasib with OpenAI Codex · No discovery changed. A single projection fails on reused summaries. The contradiction cannot identify a source or prove recorder movement. [T-3325 evidence](theories/current/ble-common-vector.md).
 
+2026-12-26 · [#3502](https://github.com/DenisSergeevitch/whales2human/pull/3502) · @lebedevilya · No discovery changed. Labels from random centroids pass T-2018's test on S02 in 20 of 20 runs, so a pass alone cannot separate whale-specific forms from grouping by shape. T-2018's numbers are reproduced and stand. No new encounters. [Evidence](theories/current/t2018-circularity.md).
