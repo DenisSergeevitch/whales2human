@@ -1,0 +1,86 @@
+1. Share of minutes with 3 clicks or more by quarter hours from sunrise, all recorded mornings
+  W (115 mornings): -4.00:0.30 -3.75:0.31 -3.50:0.29 -3.25:0.28 -3.00:0.29 -2.75:0.28 -2.50:0.27 -2.25:0.30 -2.00:0.28 -1.75:0.29 -1.50:0.31 -1.25:0.32 -1.00:0.31 -0.75:0.31 -0.50:0.30 -0.25:0.32 +0.00:0.31 +0.25:0.28 +0.50:0.31 +0.75:0.29 +1.00:0.31 +1.25:0.29 +1.50:0.26 +1.75:0.25 +2.00:0.29 +2.25:0.29 +2.50:0.31 +2.75:0.30 +3.00:0.32 +3.25:0.31 +3.50:0.34 +3.75:0.30
+  N (117 mornings): -4.00:0.25 -3.75:0.27 -3.50:0.25 -3.25:0.25 -3.00:0.24 -2.75:0.25 -2.50:0.24 -2.25:0.23 -2.00:0.24 -1.75:0.24 -1.50:0.24 -1.25:0.25 -1.00:0.24 -0.75:0.25 -0.50:0.24 -0.25:0.27 +0.00:0.24 +0.25:0.27 +0.50:0.25 +0.75:0.26 +1.00:0.25 +1.25:0.29 +1.50:0.28 +1.75:0.28 +2.00:0.29 +2.25:0.27 +2.50:0.27 +2.75:0.25 +3.00:0.25 +3.25:0.27 +3.50:0.28 +3.75:0.28
+  S (116 mornings): -4.00:0.19 -3.75:0.16 -3.50:0.17 -3.25:0.17 -3.00:0.20 -2.75:0.20 -2.50:0.19 -2.25:0.18 -2.00:0.16 -1.75:0.17 -1.50:0.19 -1.25:0.17 -1.00:0.17 -0.75:0.15 -0.50:0.16 -0.25:0.19 +0.00:0.22 +0.25:0.20 +0.50:0.20 +0.75:0.20 +1.00:0.22 +1.25:0.23 +1.50:0.19 +1.75:0.18 +2.00:0.20 +2.25:0.19 +2.50:0.16 +2.75:0.18 +3.00:0.17 +3.25:0.17 +3.50:0.14 +3.75:0.16
+  S16 (139 mornings): -4.00:0.31 -3.75:0.31 -3.50:0.30 -3.25:0.27 -3.00:0.27 -2.75:0.27 -2.50:0.24 -2.25:0.25 -2.00:0.23 -1.75:0.23 -1.50:0.21 -1.25:0.22 -1.00:0.21 -0.75:0.19 -0.50:0.22 -0.25:0.30 +0.00:0.33 +0.25:0.34 +0.50:0.37 +0.75:0.38 +1.00:0.39 +1.25:0.38 +1.50:0.40 +1.75:0.40 +2.00:0.38 +2.25:0.39 +2.50:0.37 +2.75:0.38 +3.00:0.40 +3.25:0.39 +3.50:0.40 +3.75:0.41
+2. The clock by the dolphins: share of 5-minute bins with 10 high clicks or more, by half hours from sunrise and from sunset
+  W recorder 5 sunrise: -4.0:0.12 -3.5:0.10 -3.0:0.08 -2.5:0.10 -2.0:0.11 -1.5:0.11 -1.0:0.07 -0.5:0.04 +0.0:0.02 +0.5:0.04 +1.0:0.04 +1.5:0.05 +2.0:0.04 +2.5:0.03 +3.0:0.05 +3.5:0.02
+  W recorder 5 sunset: -4.0:0.03 -3.5:0.03 -3.0:0.03 -2.5:0.04 -2.0:0.02 -1.5:0.02 -1.0:0.02 -0.5:0.04 +0.0:0.05 +0.5:0.08 +1.0:0.09 +1.5:0.07 +2.0:0.10 +2.5:0.09 +3.0:0.08 +3.5:0.10
+  W recorder 9 sunrise: -4.0:0.10 -3.5:0.09 -3.0:0.08 -2.5:0.09 -2.0:0.10 -1.5:0.10 -1.0:0.06 -0.5:0.04 +0.0:0.01 +0.5:0.02 +1.0:0.04 +1.5:0.03 +2.0:0.02 +2.5:0.03 +3.0:0.04 +3.5:0.02
+  W recorder 9 sunset: -4.0:0.02 -3.5:0.02 -3.0:0.02 -2.5:0.03 -2.0:0.02 -1.5:0.01 -1.0:0.02 -0.5:0.02 +0.0:0.04 +0.5:0.07 +1.0:0.08 +1.5:0.06 +2.0:0.08 +2.5:0.08 +3.0:0.07 +3.5:0.09
+  N recorder 3 sunrise: -4.0:0.16 -3.5:0.15 -3.0:0.14 -2.5:0.17 -2.0:0.18 -1.5:0.18 -1.0:0.18 -0.5:0.13 +0.0:0.10 +0.5:0.10 +1.0:0.08 +1.5:0.04 +2.0:0.05 +2.5:0.05 +3.0:0.06 +3.5:0.05
+  N recorder 3 sunset: -4.0:0.05 -3.5:0.02 -3.0:0.04 -2.5:0.03 -2.0:0.05 -1.5:0.06 -1.0:0.07 -0.5:0.07 +0.0:0.10 +0.5:0.19 +1.0:0.22 +1.5:0.18 +2.0:0.16 +2.5:0.15 +3.0:0.19 +3.5:0.19
+  N recorder 4 sunrise: -4.0:0.13 -3.5:0.14 -3.0:0.11 -2.5:0.16 -2.0:0.14 -1.5:0.15 -1.0:0.16 -0.5:0.10 +0.0:0.06 +0.5:0.07 +1.0:0.05 +1.5:0.04 +2.0:0.03 +2.5:0.03 +3.0:0.05 +3.5:0.03
+  N recorder 4 sunset: -4.0:0.04 -3.5:0.04 -3.0:0.03 -2.5:0.02 -2.0:0.03 -1.5:0.04 -1.0:0.04 -0.5:0.04 +0.0:0.07 +0.5:0.16 +1.0:0.18 +1.5:0.11 +2.0:0.13 +2.5:0.10 +3.0:0.14 +3.5:0.16
+  S recorder 2 sunrise: -4.0:0.12 -3.5:0.12 -3.0:0.15 -2.5:0.18 -2.0:0.16 -1.5:0.17 -1.0:0.11 -0.5:0.09 +0.0:0.05 +0.5:0.04 +1.0:0.03 +1.5:0.03 +2.0:0.04 +2.5:0.03 +3.0:0.05 +3.5:0.02
+  S recorder 2 sunset: -4.0:0.04 -3.5:0.03 -3.0:0.04 -2.5:0.04 -2.0:0.03 -1.5:0.04 -1.0:0.04 -0.5:0.05 +0.0:0.10 +0.5:0.12 +1.0:0.16 +1.5:0.12 +2.0:0.13 +2.5:0.14 +3.0:0.13 +3.5:0.15
+  S recorder 10 sunrise: -4.0:0.30 -3.5:0.29 -3.0:0.29 -2.5:0.32 -2.0:0.32 -1.5:0.34 -1.0:0.29 -0.5:0.26 +0.0:0.27 +0.5:0.26 +1.0:0.26 +1.5:0.26 +2.0:0.24 +2.5:0.23 +3.0:0.22 +3.5:0.20
+  S recorder 10 sunset: -4.0:0.26 -3.5:0.26 -3.0:0.26 -2.5:0.22 -2.0:0.24 -1.5:0.22 -1.0:0.20 -0.5:0.23 +0.0:0.26 +0.5:0.32 +1.0:0.32 +1.5:0.30 +2.0:0.30 +2.5:0.29 +3.0:0.32 +3.5:0.35
+3. The clock by ships at W: 5-minute bins with clicks within 15 minutes of a ship within 3 km, after an hour without clicks, if the table were some hours late
+  as written: 0.51 of 13 ships;  highest shifts (hours): +0.0:0.51(13) +8.5:0.34(14) -3.0:0.32(9) +3.5:0.29(8) +2.0:0.29(10) -10.0:0.29(14) ; median of all shifts 0.18
+4. Other limits at sunrise (clicks in the minute)
+  10 or more, W: before 0.141 dawn 0.157 after 0.147, 115 mornings | +0.089 (-0.105 to +0.312), before alone +0.110, after alone +0.070
+  10 or more, N: before 0.120 dawn 0.130 after 0.136, 117 mornings | +0.017 (-0.189 to +0.257), before alone +0.086, after alone -0.044
+  10 or more, S: before 0.080 dawn 0.080 after 0.105, 116 mornings | -0.142 (-0.368 to +0.139), before alone -0.009, after alone -0.244
+  10 or more, S16: before 0.132 dawn 0.123 after 0.220, 139 mornings | -0.300 (-0.452 to -0.143), before alone -0.066, after alone -0.441
+  20 or more, W: before 0.063 dawn 0.073 after 0.065, 115 mornings | +0.144 (-0.150 to +0.505), before alone +0.168, after alone +0.122
+  20 or more, N: before 0.059 dawn 0.064 after 0.061, 117 mornings | +0.065 (-0.221 to +0.381), before alone +0.088, after alone +0.043
+  20 or more, S: before 0.044 dawn 0.045 after 0.054, 116 mornings | -0.083 (-0.398 to +0.423), before alone +0.019, after alone -0.167
+  20 or more, S16: before 0.073 dawn 0.071 after 0.120, 139 mornings | -0.258 (-0.448 to -0.070), before alone -0.019, after alone -0.404
+  26 or more, W: before 0.041 dawn 0.048 after 0.040, 115 mornings | +0.175 (-0.147 to +0.557), before alone +0.157, after alone +0.194
+  26 or more, N: before 0.042 dawn 0.044 after 0.041, 117 mornings | +0.062 (-0.240 to +0.409), before alone +0.051, after alone +0.074
+  26 or more, S: before 0.031 dawn 0.033 after 0.039, 116 mornings | -0.063 (-0.422 to +0.526), before alone +0.054, after alone -0.157
+  26 or more, S16: before 0.049 dawn 0.055 after 0.080, 139 mornings | -0.150 (-0.394 to +0.120), before alone +0.114, after alone -0.313
+5. The second program with higher limits (clicks of low events in 5 minutes)
+  50 or more, W: before 0.395 dawn 0.382 after 0.375, 115 mornings | -0.008 (-0.121 to +0.101), before alone -0.033, after alone +0.018
+  100 or more, W: before 0.213 dawn 0.209 after 0.200, 115 mornings | +0.013 (-0.136 to +0.170), before alone -0.019, after alone +0.047
+  200 or more, W: before 0.034 dawn 0.052 after 0.029, 115 mornings | +0.645 (+0.129 to +1.343), before alone +0.542, after alone +0.761
+  50 or more, N: before 0.370 dawn 0.363 after 0.394, 117 mornings | -0.050 (-0.147 to +0.036), before alone -0.018, after alone -0.080
+  100 or more, N: before 0.210 dawn 0.199 after 0.222, 117 mornings | -0.077 (-0.183 to +0.033), before alone -0.050, after alone -0.104
+  200 or more, N: before 0.029 dawn 0.040 after 0.041, 117 mornings | +0.149 (-0.320 to +0.689), before alone +0.383, after alone -0.018
+  50 or more, S: before 0.266 dawn 0.265 after 0.288, 116 mornings | -0.043 (-0.182 to +0.099), before alone -0.004, after alone -0.078
+  100 or more, S: before 0.145 dawn 0.130 after 0.160, 116 mornings | -0.148 (-0.314 to +0.041), before alone -0.105, after alone -0.187
+  200 or more, S: before 0.028 dawn 0.042 after 0.031, 116 mornings | +0.422 (-0.117 to +1.266), before alone +0.495, after alone +0.356
+6. W by months
+  2015-06: before 0.464 dawn 0.340 after 0.318, 4 mornings | -0.129 (-0.129 to -0.129), before alone -0.266, after alone +0.071
+  2015-07: before 0.280 dawn 0.223 after 0.248, 31 mornings | -0.155 (-0.396 to +0.077), before alone -0.204, after alone -0.100
+  2015-08: before 0.315 dawn 0.279 after 0.241, 31 mornings | +0.003 (-0.117 to +0.199), before alone -0.116, after alone +0.158
+  2015-09: before 0.317 dawn 0.463 after 0.417, 30 mornings | +0.260 (+0.035 to +0.546), before alone +0.459, after alone +0.109
+  2015-10: before 0.188 dawn 0.256 after 0.266, 19 mornings | +0.127 (-0.427 to +0.682), before alone +0.365, after alone -0.040
+7. Without the mornings that weigh most at W
+  without 5: before 0.265 dawn 0.290 after 0.271, 110 mornings | +0.082 (-0.078 to +0.260), before alone +0.096, after alone +0.068
+  without 10: before 0.238 dawn 0.267 after 0.255, 105 mornings | +0.085 (-0.087 to +0.259), before alone +0.122, after alone +0.050
+  without 20: before 0.206 dawn 0.238 after 0.216, 95 mornings | +0.128 (-0.089 to +0.371), before alone +0.153, after alone +0.103
+8. The recorders of S397G, 5-minute bins with any click, windows as here: the same mornings of 2015 and the same season of each year
+  MC 2010, 27 June to 19 October: before 0.488 dawn 0.415 after 0.400, 101 mornings | -0.065 (-0.172 to +0.043), before alone -0.149, after alone +0.038
+  MC 2011, 27 June to 19 October: before 0.470 dawn 0.357 after 0.378, 74 mornings | -0.158 (-0.297 to -0.021), before alone -0.241, after alone -0.055
+  MC 2012, 27 June to 19 October: before 0.389 dawn 0.301 after 0.338, 113 mornings | -0.173 (-0.342 to -0.003), before alone -0.228, after alone -0.110
+  MC 2014, 27 June to 19 October: before 0.304 dawn 0.240 after 0.320, 115 mornings | -0.231 (-0.393 to -0.107), before alone -0.211, after alone -0.250
+  MC 2015, 27 June to 19 October: before 0.410 dawn 0.356 after 0.329, 85 mornings | -0.039 (-0.223 to +0.120), before alone -0.134, after alone +0.079
+  MC 2016, 27 June to 19 October: before 0.272 dawn 0.207 after 0.217, 91 mornings | -0.154 (-0.345 to +0.013), before alone -0.239, after alone -0.048
+  MC, all these years: before 0.383 dawn 0.308 after 0.329, 579 mornings | -0.135 (-0.198 to -0.075), before alone -0.196, after alone -0.064
+  MC, all days of all years (T-2802 has MC -20%, GC -19%, DT +11%): before 0.335 dawn 0.258 after 0.307, 2011 mornings | -0.199 (-0.234 to -0.162), before alone -0.232, after alone -0.162
+  MC on mornings of 2015 with both: before 0.410 dawn 0.356 after 0.329, 85 mornings | -0.039 (-0.215 to +0.117), before alone -0.134, after alone +0.079
+  W on the same mornings: before 0.273 dawn 0.309 after 0.298, 85 mornings | +0.083 (-0.077 to +0.253), before alone +0.132, after alone +0.038
+  GC 2010, 27 June to 19 October: before 0.104 dawn 0.050 after 0.083, 87 mornings | -0.468 (-0.776 to -0.234), before alone -0.523, after alone -0.400
+  GC 2011, 27 June to 19 October: before 0.318 dawn 0.254 after 0.315, 70 mornings | -0.198 (-0.382 to -0.031), before alone -0.202, after alone -0.195
+  GC 2012, 27 June to 19 October: before 0.147 dawn 0.086 after 0.154, 113 mornings | -0.426 (-0.652 to -0.214), before alone -0.412, after alone -0.439
+  GC 2013, 27 June to 19 October: before 0.196 dawn 0.198 after 0.189, 56 mornings | +0.032 (-0.262 to +0.325), before alone +0.013, after alone +0.051
+  GC 2014, 27 June to 19 October: before 0.147 dawn 0.139 after 0.117, 95 mornings | +0.048 (-0.312 to +0.288), before alone -0.060, after alone +0.185
+  GC 2015, 27 June to 19 October: before 0.165 dawn 0.131 after 0.157, 73 mornings | -0.188 (-0.433 to -0.024), before alone -0.207, after alone -0.168
+  GC 2016, 27 June to 19 October: before 0.197 dawn 0.140 after 0.226, 92 mornings | -0.338 (-0.538 to -0.138), before alone -0.289, after alone -0.380
+  GC, all these years: before 0.177 dawn 0.134 after 0.173, 586 mornings | -0.235 (-0.338 to -0.133), before alone -0.242, after alone -0.227
+  GC, all days of all years (T-2802 has MC -20%, GC -19%, DT +11%): before 0.140 dawn 0.116 after 0.147, 2062 mornings | -0.194 (-0.253 to -0.133), before alone -0.175, after alone -0.213
+  DT 2010, 27 June to 19 October: before 0.027 dawn 0.020 after 0.024, 72 mornings | -0.218 (-0.847 to +1.009), before alone -0.258, after alone -0.173
+  DT 2011, 27 June to 19 October: before 0.030 dawn 0.034 after 0.021, 98 mornings | +0.340 (-0.527 to +1.243), before alone +0.134, after alone +0.637
+  DT 2012, 27 June to 19 October: before 0.064 dawn 0.077 after 0.092, 114 mornings | -0.022 (-0.239 to +0.234), before alone +0.194, after alone -0.171
+  DT 2013, 27 June to 19 October: before 0.095 dawn 0.129 after 0.118, 52 mornings | +0.208 (-0.104 to +0.408), before alone +0.356, after alone +0.089
+  DT 2014, 27 June to 19 October: before 0.050 dawn 0.045 after 0.020, 71 mornings | +0.293 (-0.409 to +0.984), before alone -0.095, after alone +1.264
+  DT 2015, 27 June to 19 October: before 0.097 dawn 0.123 after 0.132, 96 mornings | +0.069 (-0.252 to +0.335), before alone +0.258, after alone -0.070
+  DT 2016, 27 June to 19 October: before 0.093 dawn 0.100 after 0.101, 115 mornings | +0.034 (-0.266 to +0.357), before alone +0.077, after alone -0.006
+  DT, all these years: before 0.066 dawn 0.076 after 0.075, 618 mornings | +0.084 (-0.048 to +0.214), before alone +0.157, after alone +0.020
+  DT, all days of all years (T-2802 has MC -20%, GC -19%, DT +11%): before 0.062 dawn 0.069 after 0.063, 1747 mornings | +0.098 (+0.004 to +0.194), before alone +0.103, after alone +0.094
+9. The pieces of T-2802 between 27 June and 19 October (3 clicks or more in 7 seconds)
+  S3 712 m: before 0.373 dawn 0.236 after 0.337, 83 mornings | -0.335 (-0.480 to -0.211), before alone -0.367, after alone -0.299
+  S6 685 m, sides 3 hours away: before 0.447 dawn 0.301 after 0.295, 187 mornings | -0.187 (-0.302 to -0.062), before alone -0.325, after alone +0.022
+  S9 and others over 1,375 m and more: before 0.286 dawn 0.287 after 0.291, 437 mornings | -0.005 (-0.074 to +0.067), before alone +0.004, after alone -0.014
