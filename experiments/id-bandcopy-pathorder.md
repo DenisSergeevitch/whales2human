@@ -1,6 +1,6 @@
 # Alternating links fit seven of eight informative timing groups
 
-[Draft #3342](https://github.com/DenisSergeevitch/whales2human/pull/3342) · [Plan](id-bandcopy-pathorder-plan.md) · [Code](id-bandcopy-pathorder.py) · [Coverage](id-bandcopy-pathorder-support.csv) · [Exact counts](id-bandcopy-pathorder.csv)
+[#3342](https://github.com/DenisSergeevitch/whales2human/pull/3342) · [Plan](id-bandcopy-pathorder-plan.md) · [Code](id-bandcopy-pathorder.py) · [Coverage](id-bandcopy-pathorder-support.csv) · [Exact counts](id-bandcopy-pathorder.csv)
 
 Of 44 eligible groups, only eight distinguish the order rule from a balanced permutation on whole-group feasibility. Alternating A and B in time order fits **7/8**, compared with **5/8** for repeating AABB and an exact expectation of **3.2304** for random assignments preserving the ABAB counts. Without March 31, 2015 the corresponding counts are **3/4**, **2/4** and **1.5665**. The planned directional comparison passes on little support. A and B are unnamed curves on the recorded clocks. A fit gives no evidence that two specific animals took turns.
 
