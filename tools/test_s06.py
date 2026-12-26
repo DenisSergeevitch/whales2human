@@ -139,10 +139,13 @@ class Repairs(unittest.TestCase):
         good = record(1200)
         turn = good["Aw"].T @ good["A"] @ np.linalg.inv(good["A"].T @ good["A"])
         m = slide(good, turn, np.radians(np.linspace(0, 60, 12000)))
-        got = s06.loadmat(self.save(m, "sw15_061b"))
+        said = io.StringIO()
+        with contextlib.redirect_stderr(said):
+            got = s06.loadmat(self.save(m, "sw15_061b"))
         for k in ("pitch", "roll", "head", "Aw", "Mw"):
             np.testing.assert_array_equal(got[k], m[k])
         self.assertIn("add posture to S06_REPAIR", " ".join(s06.notes(got)))
+        self.assertEqual(said.getvalue(), "")                          # a direct call prints nothing: only notes(m) says it
         self.assertNotIn("posture", " ".join(s06.notes(s06.loadmat(self.save(m, "sw15_061b"), variable_names=["p", "fs"]))))
 
     def test_a_drift_and_a_mirrored_sensor_in_one_record(self):

@@ -10,7 +10,7 @@
 
 Choose with S06_REPAIR=faults,end,compass (the default, any part of it, or none) and S06_COMPASS=acc (default) or mag.
 A fourth repair, posture, runs only if you name it: S06_REPAIR=faults,end,compass,posture, or s06.loadmat(file, repair=s06.ALL + ("posture",)).
-Without it a line on stderr says where pitch, roll and heading are known to be wrong.
+Without it s06.notes(m) says where pitch, roll and heading are known to be wrong. `run` and s06_path print that on stderr, s06.loadmat prints nothing.
 What each repair does, who found the error, and what stays unrepaired: tools/s06.md. Files on disk are never changed."""
 import os
 import re
