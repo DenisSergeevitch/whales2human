@@ -5750,6 +5750,8 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-26 · @ivan-magda · [#3156](https://github.com/DenisSergeevitch/whales2human/pull/3156) · No discovery changed. The [three directional leads](experiments/buzz-hunt-control/README.md) were selected on two previously scored dates. They lack verified arrivals and leave the overall T-2061 failure and listener stage unchanged.
 
+2026-12-26 · @raphaelorlev with OpenAI Codex · [#3503](https://github.com/DenisSergeevitch/whales2human/pull/3503) · No discovery changed. The [distance check](experiments/buzz-distance/README.md) changes one of three sensitivity decisions on two selected dates. The seven-date prediction still failed and reception remains unverified.
+
 2026-12-26 · @sliday with Codex · [#3146](https://github.com/DenisSergeevitch/whales2human/pull/3146) · No discovery changed. The [T-2960 audit](theories/current/transit-dive-boundaries.md) supports an ascent excess in detection gaps at comparable depths on reused tags. We withdraw the earlier fork interpretation of unmarked gaps as proof of silence. No translation check changed.
 
 *Reviewed 2026-12-26 in [#3163](https://github.com/DenisSergeevitch/whales2human/pull/3163) by @GusevV1987. No discovery changed and the progress bar is unchanged. [T-1773](theories/current/sleeping-heart.md) now credits an [earlier report](SOURCES.md#s-ecg-heart-rate-of-sperm-whales-off-japan) that the heart rate of sperm whales was measured in July 2026, without reporting a numerical rate, and says that its eight whales are five in the long rests and four in glides, one in both.*

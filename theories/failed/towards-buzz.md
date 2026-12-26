@@ -52,6 +52,8 @@ The test would have found a pull of 4 m in 78% of made-up worlds and one of 6 m 
 
 In [#3156](https://github.com/DenisSergeevitch/whales2human/pull/3156) @ivan-magda with OpenAI Codex [recounted all eight directions on the two dates above](../../experiments/buzz-hunt-control/README.md). Comparing times in the same two hunts with the same whale deeper left +6.38 m for 140b → a, +3.86 m for 253c → a and +6.99 m for 253b → a. Each stayed positive on dropping any one recipient hunt. Matching the same five minutes of the recipient's hunt reduced them to +4.83, +2.31 and +3.68 m. Shifting 253c's clock by +20 s reversed its sign. These directions were selected from the earlier scores. The overall failed prediction stands.
 
+**Did B actually finish closer?** In [#3503](https://github.com/DenisSergeevitch/whales2human/pull/3503) @raphaelorlev with OpenAI Codex [counted distance past the target against both the observation and the fit](../../experiments/buzz-distance/README.md). On the same 440 cases, the three selected directions still showed positive excess closure relative to the fit. Two kept over half of the contrast against shifted buzzes. For 253c → a, +3.501 m was just short of half of +7.189 m. One ascent ending 12.06 m past the target accounted for the change in the decision. This sensitivity to the endpoint leaves hearing unresolved.
+
 ## The lean on other dates
 
 The [second plan](../../experiments/towards-buzz/other-dates-plan.md) names three more Norwegian dates and changes nothing else. It also corrects the first plan, which said no other clocks were known.

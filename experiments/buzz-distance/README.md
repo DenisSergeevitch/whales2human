@@ -1,6 +1,6 @@
 # Did the other whale end closer to the buzzer's depth than predicted?
 
-**All three selected directions still showed an advantage. Two kept more than half of it within the same hunts.** In the third, Mediterranean 253c → a, one swim past the target tipped the comparison just below half. That whale still finished closer than predicted on that swim.
+**The comparison stayed positive in all three selected directions. Two kept more than half their advantage when we matched hunts and depth order.** In the third, Mediterranean 253c → a, one swim past the target tipped the comparison just below half. That whale still finished closer than predicted on that swim.
 
 [T-2061](../../theories/failed/towards-buzz.md) · [Movement guide](../../theories/current/listener-summary.md) · [#3503](https://github.com/DenisSergeevitch/whales2human/pull/3503) · @raphaelorlev with OpenAI Codex · 26 December 2026 · [Plan before scoring](https://github.com/raphaelorlev/whales2human/blob/b9659b0b132f04f5d8d613d694d80467ffd40515/experiments/buzz-distance/plan.md)
 
@@ -33,7 +33,7 @@ B finished closer than **at the start** in 35/51, 28/40 and 62/93 cases. Mean di
 
 Each metre past the target raises D relative to S by two metres if the **fit** overshoots and lowers it by two if the **observed swim** overshoots. For 253c → a no case fit crossed the target. One swim did. Average overshoot across all 40 cases was 0.301 m observed versus zero fitted, lowering the case mean by 0.603 m. The side controls averaged 0.228 versus 0.106 m, lowering their mean by 0.245 m. The contrast therefore fell by 0.358 m. In Dominica the controls lost more than the cases and the contrast grew.
 
-**Case 29, B hunt 5.** B rose past the target by 12.06 m. It closed 46.76 m of the starting gap. The signed score gave +27.79 m beyond the fit, the endpoint +3.68 m.
+**Case 29, B hunt 5.** B started 58.82 m deeper than the target. The fit put it 15.73 m deeper a minute later. It actually finished 12.06 m shallower. That is 27.79 m more upward travel than predicted, but only 3.68 m closer to the target than predicted. B closed 46.76 m of its original gap.
 
 [Post hoc check](https://github.com/raphaelorlev/whales2human/blob/f53635c51f3023c324cca5426bdde0908bb44296/experiments/buzz-distance/plan.md). The tick counts once among 40 cases and also enters both control means. Its contribution to the change in the half-shift margin was −0.291 m, from (3.6759 − 27.7898) × (0.025/2 − 0.0009375 + 0.0010169/2) using case, side and shift weights. All other ticks together contributed +0.059 m. The margin went from +0.1385 m to −0.0936 m. The nearest clicks were 0.051 s before A's target time, 4.597 s before B's start and 0.012 s after its end. Their listed depths also place B across the target, from 64.66 m deeper to 12.02 m shallower. This checks interpolation in one example only.
 
@@ -41,12 +41,15 @@ Each metre past the target raises D relative to S by two metres if the **fit** o
 
 Moving 253c's clock 20 s later gave **−1.42 m** at side on 42 cases. The shift changes eligibility too. In Dominica, matching phase and recent B buzz starts gave +6.70 m with a start and +1.80 m without. In 19/93 cases no such comparison lay at least a minute away. Overlap, pursuit and movement already underway remain plausible. Missing clicks cannot establish silence.
 
-These directions were selected from [#2061](../../theories/failed/towards-buzz.md) on just two recipients. The seven-date prediction remains unsupported. [#3157](../../theories/failed/buzz-depth-decoy.md) also leaves the choice of target unresolved. All views of each encounter are reused together. Hunt omissions describe sensitivity within a date. Each direction has only one date, so between-date uncertainty is unknown. The fits include the scored hunts, and interpolation uses later data. Separate tag records cannot establish continuous attachment, who clicked, echoes, travel time, clock drift or direct arrival. New pairs need synchronized sound and pressure with attributed arrivals and movement measured before arrival.
+These directions were selected from [#2061](../../theories/failed/towards-buzz.md) on just two recipients. The seven-date prediction remains unsupported. [#3157](../../theories/failed/buzz-depth-decoy.md) also leaves the choice of target unresolved. All views of each encounter are reused together, including the 20 May date shared with [S04](../../SOURCES.md#s04-may-recordings). Hunt omissions describe sensitivity within a date. Each direction has only one date, so between-date uncertainty is unknown. The fits include the scored hunts, and interpolation uses later data. Separate tag records cannot establish continuous attachment, who clicked, echoes, travel time, clock drift or direct arrival. New pairs need synchronized sound and pressure with attributed arrivals and movement measured before arrival.
 
 Use the local [S429C supplement](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) from Tiago A. Marques and the original field and annotation teams including the Dominica Sperm Whale Project, revision f35af43. No separate licence identified. Keep `clall.txt` outside the repository in `$D`. [Code](score.py) verifies SHA-256 and reuses the pinned #3156 and #2061 reconstruction. From the repository root with Python 3.13.15 and NumPy 2.3.5 run
 
 ```sh
 python3 -I experiments/buzz-distance/score.py "$D/clall.txt"
+python3 -I experiments/buzz-distance/check.py "$D/clall.txt"
 ```
 
 [Output](output.txt) covers 258,962 marks on sw03_253a/b/c (10 September 2003) and sw18_140a/b (20 May 2018). Of 1,209 buzz and potential recipient combinations, 275 fell outside the grid, 255 failed hunt or age rules, 210 lacked qualifying depths, 8 lacked past predictors and 21 lacked follow-up. Repeated ticks and overlapping minutes count. All eight signed contrasts for each comparison reproduce #3156 to four decimals.
+
+An independent Codex agent wrote the [recount](check.py) from the plans without reading the scorer. It reconstructed hunts, fitted changes and buzz eligibility directly from the original file. For each tick it counted eligible buzz ends and selected comparison times by matching their attributes. Both programs found 440 cases at 436 distinct direction–tick combinations and agreed to four decimals on all six contrasts in all eight directions and 52 hunt deletions. The clock shifts and the case 29 illustration are in the main script only.
