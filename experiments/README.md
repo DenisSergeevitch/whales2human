@@ -55402,6 +55402,12 @@ Expect [this output](weber-openwhale/output.txt): slope +0.992 for 426 calls, +0
 
 [T02 · Cross-call pace change](../theories/failed/third-pull.md) lost to shifted cues without the busiest date.
 
+## T-2276 · Timing after the latest switch
+
+[Plan](final-nonfocal-switch/plan.md) · [Results and replay](../theories/current/final-nonfocal-switch.md#coverage-and-replay)
+
+Two A–B–A and five B–A–A sequences met the landmark rules. No role pair had both forms within the same tag excerpt. The independent recount found zero matched timing comparisons.
+
 ## T-2638 · Returning spectral profiles
 
 [Plan](profile-return/plan.md) · [Code](profile-return/replay.py) · [Inputs and results](../theories/failed/profile-return.md#replay)
