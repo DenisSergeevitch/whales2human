@@ -4270,6 +4270,8 @@ interpretation audit, not a held-out test or biological replication. See the
 
 [T-2561 · Loudness of a clicking whale after another whale's coda](coda-loudness/README.md)
 
+[T-3435 · One time map for two close receivers](common-tag-clock/README.md) · [Result](../theories/current/common-tag-clock.md). Check a line fitted outside both coda windows, the constant-offset exclusion and three examples of smooth receiver motion.
+
 [T-2023 · Who dives first, and camera clocks for tag days](dive-order/README.md)
 
 [T-1427 · Weber's law in call timing](weber/README.md)

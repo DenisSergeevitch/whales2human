@@ -1,0 +1,50 @@
+deduplicated outside exclusions 27885 25287 common blocks 443
+voting blocks 11 edges 434 displaced 0 0 0 0 0 0
+delete-one ppm -5.796242454 -5.786384424
+deletions without long pairs 0
+clock exact 29786908090383526662348837183541179206057099/20545125743756161823323224537000000000 205450067768625183022964074073/205451257437561618233232245370
+long pairs 36 slope ppm -5.790516696 intercept ms 1449828.463543769
+constant full None 72182 72183 (2092, 155, 2117, 2402) (2173, 129, 2183, 2470)
+constant easiest omission 2117 70739 70740 (2092, 150, 2116, 2401) (2173, 129, 2183, 2470)
+constant excluded at 20m after single series loss 76 / 76
+constant 20m intercept bounds ms 1449748.978256697 1449682.017922326 (2092, 155, 2117, 2402) (2173, 119, 2180, 2467)
+fitted 20m intercept bounds ms 1449827.197992989 1449842.210903158 (2173, 0, 2163, 2451) (2173, 119, 2180, 2467)
+fitted intercept inside True
+reversed 20m intercept bounds ms 1449684.828837818 1449521.824941495 (2092, 155, 2117, 2402) (2173, 119, 2180, 2467)
+sample 2092 pool (173, 174) unique 160 kept 156 pressure 1385 1385
+checked 156 H_ms 500 source_m 25.0 returns_A_B 0 3
+joint pieces 553 separation upper m 7.935651
+speed_m_s 1.681600 1.657518 accel_m_s2 0.452001 0.452006
+pressure_error_m 0.203975 0.203973 local_time_error_ms 0.473485
+range_m 993.729101 1009.418660
+min_gap_ms 31.365160953 pair_indices 71 74 A_line_ordinal (2100, 2) (2101, 2)
+sample 2173 pool (282, 283) unique 238 kept 226 pressure 1149 1149
+checked 226 H_ms 500 source_m 636.0 returns_A_B 21 7
+joint pieces 459 separation upper m 19.836626
+speed_m_s 2.104200 2.104080 accel_m_s2 1.990648 1.990671
+pressure_error_m 0.945701 0.945710 local_time_error_ms 0.491868
+range_m 1183.878172 1209.501865
+min_gap_ms 11.528271479 pair_indices 37 33 A_line_ordinal (2169, 3) (2168, 13)
+post hoc sensitivity
+sample 2092
+fitted necessary bracket mm 0 0
+max registration shift at B marks ms 0.053406
+passing block deletions 11 / 11 distinct maps passing 7 / 7 max local error ms 0.499972
+sample 2173
+fitted necessary bracket mm 18066 18067
+max registration shift at B marks ms 0.122237
+passing block deletions 2 / 11 distinct maps passing 1 / 7 max local error ms 0.498703
+disjoint pairs per failed deletion, min max 14 24
+post hoc second witness
+checked 226 H_ms 500 source_m 636.0 returns_A_B 21 14
+joint pieces 459 separation upper m 19.948592
+speed_m_s 1.338600 1.338561 accel_m_s2 1.252428 1.252443
+pressure_error_m 0.828057 0.828051 local_time_error_ms 0.430378
+range_m 1185.347981 1209.593236
+min_gap_ms 11.448491400 pair_indices 37 33 A_line_ordinal (2169, 3) (2168, 13)
+max registration shift at B marks ms 0.122237
+passing block deletions 11 / 11 distinct maps passing 7 / 7 max local error ms 0.489231
+post hoc group deletions, interval counts in order 2092 2173 2173-alt
+removed blocks 6 edges 228 long pairs left 6 ppm -5.855320206 20m screen margin ms 0.903863911 disjoint 16 55 35
+removed blocks 3 edges 129 long pairs left 12 ppm -5.802604415 20m screen margin ms 1.012631662 disjoint 0 39 25
+removed blocks 2 edges 77 long pairs left 18 ppm -5.777927274 20m screen margin ms 1.556179899 disjoint 3 34 34
