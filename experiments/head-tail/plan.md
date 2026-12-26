@@ -187,3 +187,19 @@ head and tail truncation shapes between wearer and non-wearer calls.
 
 `experiments/head_tail.py --s19a PATH --may-dir DIR --out FILE`
 writes all numbers to its own output file.
+
+## Notes after the result (2026-12-26, the plan above is unchanged)
+
+* **Step 7 cannot pass at this K.** It adds K = 61 short rows to the 239
+  that are there, so E/3 rises from 0.049 to 0.070, while the K rows can
+  add at most 0.051 to Δ. A rule that recognises every one of them still
+  meets "ruled out" in 181 of 200 plants ([post hoc](second.txt)). A new
+  plan should replace short rows by cut calls, which leaves E unchanged.
+* The program made 50 plants with the first click deleted, not 200.
+* Step 1 asks to report rows of dates without a template. The output names
+  the dates and prints zeros. They hold 37 four-click rows (32 of other
+  whales, 5 of wearers).
+* Sensitivity 4 looks for a four-click row on the other tag. A call that
+  lost a click has a five-click row there. The
+  [result page](../../theories/current/head-tail.md#what-the-second-tag-shows)
+  counts those.
