@@ -1,0 +1,193 @@
+sample conflict_filter method kept hits outsiders wrong_known mask_false already_called [no_margin lower upper]
+all all original 244 216 24 4 33 4
+all all winner 120 120 0 0 0 0
+all all margin 120 119 1 0 0 0 23 0 23
+all all minus_w 120 108 9 3 14 3
+all all minus_m 120 105 12 3 15 3 23 7 30
+all all plus_w 120 104 12 4 18 4
+all all plus_m 120 104 14 2 14 2 23 6 29
+all all near 120 104 14 2 8 2
+all clear original 213 194 16 3 26 4
+all clear winner 109 109 0 0 0 0
+all clear margin 110 109 1 0 0 0 21 0 21
+all clear minus_w 106 99 5 2 9 3
+all clear minus_m 106 96 8 2 13 3 21 4 25
+all clear plus_w 104 91 10 3 14 4
+all clear plus_m 102 92 9 1 11 2 21 3 24
+all clear near 103 95 7 1 7 2
+20191030 all original 42 35 7 0 9 0
+20191030 all winner 20 20 0 0 0 0
+20191030 all margin 20 19 1 0 0 0 9 0 9
+20191030 all minus_w 20 17 3 0 4 0
+20191030 all minus_m 20 17 3 0 3 0 9 0 9
+20191030 all plus_w 20 14 6 0 4 0
+20191030 all plus_m 20 16 4 0 5 0 9 0 9
+20191030 all near 20 17 3 0 3 0
+20191030 clear original 40 34 6 0 7 0
+20191030 clear winner 19 19 0 0 0 0
+20191030 clear margin 19 18 1 0 0 0 7 0 7
+20191030 clear minus_w 20 17 3 0 2 0
+20191030 clear minus_m 20 17 3 0 2 0 7 0 7
+20191030 clear plus_w 18 13 5 0 3 0
+20191030 clear plus_m 18 15 3 0 3 0 7 0 7
+20191030 clear near 19 17 2 0 3 0
+-20191030 all original 202 181 17 4 24 4
+-20191030 all winner 100 100 0 0 0 0
+-20191030 all margin 100 100 0 0 0 0 14 0 14
+-20191030 all minus_w 100 91 6 3 10 3
+-20191030 all minus_m 100 88 9 3 12 3 14 7 21
+-20191030 all plus_w 100 90 6 4 14 4
+-20191030 all plus_m 100 88 10 2 9 2 14 6 20
+-20191030 all near 100 87 11 2 5 2
+-20191030 clear original 173 160 10 3 19 4
+-20191030 clear winner 90 90 0 0 0 0
+-20191030 clear margin 91 91 0 0 0 0 14 0 14
+-20191030 clear minus_w 86 82 2 2 7 3
+-20191030 clear minus_m 86 79 5 2 11 3 14 4 18
+-20191030 clear plus_w 86 78 5 3 11 4
+-20191030 clear plus_m 84 77 6 1 8 2 14 3 17
+-20191030 clear near 84 78 5 1 4 2
+20191031 all original 92 82 7 3 15 3
+20191031 all winner 45 45 0 0 0 0
+20191031 all margin 45 45 0 0 0 0 9 0 9
+20191031 all minus_w 45 39 4 2 6 2
+20191031 all minus_m 45 40 3 2 6 2 9 4 13
+20191031 all plus_w 45 40 2 3 10 3
+20191031 all plus_m 45 39 5 1 6 1 9 5 14
+20191031 all near 45 41 3 1 3 1
+20191031 clear original 82 75 4 3 11 3
+20191031 clear winner 43 43 0 0 0 0
+20191031 clear margin 43 43 0 0 0 0 9 0 9
+20191031 clear minus_w 38 34 2 2 4 2
+20191031 clear minus_m 39 35 2 2 5 2 9 1 10
+20191031 clear plus_w 38 34 1 3 7 3
+20191031 clear plus_m 38 35 2 1 5 1 9 2 11
+20191031 clear near 40 38 1 1 2 1
+-20191031 all original 152 134 17 1 18 1
+-20191031 all winner 75 75 0 0 0 0
+-20191031 all margin 75 74 1 0 0 0 14 0 14
+-20191031 all minus_w 75 69 5 1 8 1
+-20191031 all minus_m 75 65 9 1 9 1 14 3 17
+-20191031 all plus_w 75 64 10 1 8 1
+-20191031 all plus_m 75 65 9 1 8 1 14 1 15
+-20191031 all near 75 63 11 1 5 1
+-20191031 clear original 131 119 12 0 15 1
+-20191031 clear winner 66 66 0 0 0 0
+-20191031 clear margin 67 66 1 0 0 0 12 0 12
+-20191031 clear minus_w 68 65 3 0 5 1
+-20191031 clear minus_m 67 61 6 0 8 1 12 3 15
+-20191031 clear plus_w 66 57 9 0 7 1
+-20191031 clear plus_m 64 57 7 0 6 1 12 1 13
+-20191031 clear near 63 57 6 0 5 1
+20191105 all original 110 99 10 1 9 1
+20191105 all winner 55 55 0 0 0 0
+20191105 all margin 55 55 0 0 0 0 5 0 5
+20191105 all minus_w 55 52 2 1 4 1
+20191105 all minus_m 55 48 6 1 6 1 5 3 8
+20191105 all plus_w 55 50 4 1 4 1
+20191105 all plus_m 55 49 5 1 3 1 5 1 6
+20191105 all near 55 46 8 1 2 1
+20191105 clear original 91 85 6 0 8 1
+20191105 clear winner 47 47 0 0 0 0
+20191105 clear margin 48 48 0 0 0 0 5 0 5
+20191105 clear minus_w 48 48 0 0 3 1
+20191105 clear minus_m 47 44 3 0 6 1 5 3 8
+20191105 clear plus_w 48 44 4 0 4 1
+20191105 clear plus_m 46 42 4 0 3 1 5 1 6
+20191105 clear near 44 40 4 0 2 1
+-20191105 all original 134 117 14 3 24 3
+-20191105 all winner 65 65 0 0 0 0
+-20191105 all margin 65 64 1 0 0 0 18 0 18
+-20191105 all minus_w 65 56 7 2 10 2
+-20191105 all minus_m 65 57 6 2 9 2 18 4 22
+-20191105 all plus_w 65 54 8 3 14 3
+-20191105 all plus_m 65 55 9 1 11 1 18 5 23
+-20191105 all near 65 58 6 1 6 1
+-20191105 clear original 122 109 10 3 18 3
+-20191105 clear winner 62 62 0 0 0 0
+-20191105 clear margin 62 61 1 0 0 0 16 0 16
+-20191105 clear minus_w 58 51 5 2 6 2
+-20191105 clear minus_m 59 52 5 2 7 2 16 1 17
+-20191105 clear plus_w 56 47 6 3 10 3
+-20191105 clear plus_m 56 50 5 1 8 1 16 2 18
+-20191105 clear near 59 55 3 1 5 1
+AMAR384.20191030T100618Z.flac all original 31 24 7 0 4 0
+AMAR384.20191030T100618Z.flac all winner 15 15 0 0 0 0
+AMAR384.20191030T100618Z.flac all margin 15 14 1 0 0 0 4 0 4
+AMAR384.20191030T100618Z.flac all minus_w 15 12 3 0 1 0
+AMAR384.20191030T100618Z.flac all minus_m 15 12 3 0 1 0 4 0 4
+AMAR384.20191030T100618Z.flac all plus_w 15 9 6 0 3 0
+AMAR384.20191030T100618Z.flac all plus_m 15 11 4 0 3 0 4 0 4
+AMAR384.20191030T100618Z.flac all near 15 12 3 0 1 0
+AMAR384.20191030T100618Z.flac clear original 29 23 6 0 4 0
+AMAR384.20191030T100618Z.flac clear winner 14 14 0 0 0 0
+AMAR384.20191030T100618Z.flac clear margin 14 13 1 0 0 0 4 0 4
+AMAR384.20191030T100618Z.flac clear minus_w 15 12 3 0 1 0
+AMAR384.20191030T100618Z.flac clear minus_m 15 12 3 0 1 0 4 0 4
+AMAR384.20191030T100618Z.flac clear plus_w 13 8 5 0 3 0
+AMAR384.20191030T100618Z.flac clear plus_m 13 10 3 0 3 0 4 0 4
+AMAR384.20191030T100618Z.flac clear near 14 12 2 0 1 0
+AMAR384.20191030T104618Z.flac all original 11 11 0 0 5 0
+AMAR384.20191030T104618Z.flac all winner 5 5 0 0 0 0
+AMAR384.20191030T104618Z.flac all margin 5 5 0 0 0 0 5 0 5
+AMAR384.20191030T104618Z.flac all minus_w 5 5 0 0 3 0
+AMAR384.20191030T104618Z.flac all minus_m 5 5 0 0 2 0 5 0 5
+AMAR384.20191030T104618Z.flac all plus_w 5 5 0 0 1 0
+AMAR384.20191030T104618Z.flac all plus_m 5 5 0 0 2 0 5 0 5
+AMAR384.20191030T104618Z.flac all near 5 5 0 0 2 0
+AMAR384.20191030T104618Z.flac clear original 11 11 0 0 3 0
+AMAR384.20191030T104618Z.flac clear winner 5 5 0 0 0 0
+AMAR384.20191030T104618Z.flac clear margin 5 5 0 0 0 0 3 0 3
+AMAR384.20191030T104618Z.flac clear minus_w 5 5 0 0 1 0
+AMAR384.20191030T104618Z.flac clear minus_m 5 5 0 0 1 0 3 0 3
+AMAR384.20191030T104618Z.flac clear plus_w 5 5 0 0 0 0
+AMAR384.20191030T104618Z.flac clear plus_m 5 5 0 0 0 0 3 0 3
+AMAR384.20191030T104618Z.flac clear near 5 5 0 0 2 0
+AMAR384.20191031T094618Z.flac all original 81 71 7 3 14 3
+AMAR384.20191031T094618Z.flac all winner 40 40 0 0 0 0
+AMAR384.20191031T094618Z.flac all margin 40 40 0 0 0 0 8 0 8
+AMAR384.20191031T094618Z.flac all minus_w 40 34 4 2 6 2
+AMAR384.20191031T094618Z.flac all minus_m 40 35 3 2 5 2 8 4 12
+AMAR384.20191031T094618Z.flac all plus_w 40 35 2 3 10 3
+AMAR384.20191031T094618Z.flac all plus_m 40 34 5 1 6 1 8 5 13
+AMAR384.20191031T094618Z.flac all near 40 36 3 1 3 1
+AMAR384.20191031T094618Z.flac clear original 71 64 4 3 10 3
+AMAR384.20191031T094618Z.flac clear winner 38 38 0 0 0 0
+AMAR384.20191031T094618Z.flac clear margin 38 38 0 0 0 0 8 0 8
+AMAR384.20191031T094618Z.flac clear minus_w 33 29 2 2 4 2
+AMAR384.20191031T094618Z.flac clear minus_m 34 30 2 2 4 2 8 1 9
+AMAR384.20191031T094618Z.flac clear plus_w 33 29 1 3 7 3
+AMAR384.20191031T094618Z.flac clear plus_m 33 30 2 1 5 1 8 2 10
+AMAR384.20191031T094618Z.flac clear near 35 33 1 1 2 1
+AMAR384.20191031T100618Z.flac all original 11 11 0 0 1 0
+AMAR384.20191031T100618Z.flac all winner 5 5 0 0 0 0
+AMAR384.20191031T100618Z.flac all margin 5 5 0 0 0 0 1 0 1
+AMAR384.20191031T100618Z.flac all minus_w 5 5 0 0 0 0
+AMAR384.20191031T100618Z.flac all minus_m 5 5 0 0 1 0 1 0 1
+AMAR384.20191031T100618Z.flac all plus_w 5 5 0 0 0 0
+AMAR384.20191031T100618Z.flac all plus_m 5 5 0 0 0 0 1 0 1
+AMAR384.20191031T100618Z.flac all near 5 5 0 0 0 0
+AMAR384.20191031T100618Z.flac clear original 11 11 0 0 1 0
+AMAR384.20191031T100618Z.flac clear winner 5 5 0 0 0 0
+AMAR384.20191031T100618Z.flac clear margin 5 5 0 0 0 0 1 0 1
+AMAR384.20191031T100618Z.flac clear minus_w 5 5 0 0 0 0
+AMAR384.20191031T100618Z.flac clear minus_m 5 5 0 0 1 0 1 0 1
+AMAR384.20191031T100618Z.flac clear plus_w 5 5 0 0 0 0
+AMAR384.20191031T100618Z.flac clear plus_m 5 5 0 0 0 0 1 0 1
+AMAR384.20191031T100618Z.flac clear near 5 5 0 0 0 0
+AMAR384.20191105T174618Z.flac all original 110 99 10 1 9 1
+AMAR384.20191105T174618Z.flac all winner 55 55 0 0 0 0
+AMAR384.20191105T174618Z.flac all margin 55 55 0 0 0 0 5 0 5
+AMAR384.20191105T174618Z.flac all minus_w 55 52 2 1 4 1
+AMAR384.20191105T174618Z.flac all minus_m 55 48 6 1 6 1 5 3 8
+AMAR384.20191105T174618Z.flac all plus_w 55 50 4 1 4 1
+AMAR384.20191105T174618Z.flac all plus_m 55 49 5 1 3 1 5 1 6
+AMAR384.20191105T174618Z.flac all near 55 46 8 1 2 1
+AMAR384.20191105T174618Z.flac clear original 91 85 6 0 8 1
+AMAR384.20191105T174618Z.flac clear winner 47 47 0 0 0 0
+AMAR384.20191105T174618Z.flac clear margin 48 48 0 0 0 0 5 0 5
+AMAR384.20191105T174618Z.flac clear minus_w 48 48 0 0 3 1
+AMAR384.20191105T174618Z.flac clear minus_m 47 44 3 0 6 1 5 3 8
+AMAR384.20191105T174618Z.flac clear plus_w 48 44 4 0 4 1
+AMAR384.20191105T174618Z.flac clear plus_m 46 42 4 0 3 1 5 1 6
+AMAR384.20191105T174618Z.flac clear near 44 40 4 0 2 1
