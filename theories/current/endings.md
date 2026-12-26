@@ -20,6 +20,8 @@ A [one-click omission replay](../failed/w04-first-mark.md) created two new sharp
 
 The same sheets hold 162 seven-click rows (155 without the repeats of two second annotation passes) and no eights. [A seven-click ceiling?](seven-ceiling.md) On the audio, an unannotated click with the row's pulse interval followed 28 of 92 sevens and 31 of 83 sixes, and was at least as common before the first click. The frozen verdict is inconclusive (D −0.069, 95% −0.20 to +0.31). The test has little power. Post hoc, the matches on both sides often keep the row's rhythm, so comparing after with before cannot separate a cut train from a same-rhythm copy. Whether sevens are cut, or long codas were dropped whole, remains open.
 
+Does the view far from the credited caller lose a call's last clicks? On two reused two-tag days off Dominica, [77 calls linked across two tags](tail-views.md) differed once at the end and once at the start. In 62 calls credited to one wearer the far view ended first once. The plan required 100 calls, more than these dates hold with one clock per tag pair, so there is no verdict.
+
 ## Proposed test
 
 Use the [100 ms rule](../../discoveries/closing.md#try-it-by-ear-or-by-hand) unchanged. Find a separate recording with enough sound after the supposed ending to establish whether another click belongs to the same train. Keep a second annotator blind to the rule and existing boundary. Record uncertainty, overlap and plausible echoes. If a click cannot be assigned, show the range of scores over the plausible readings.

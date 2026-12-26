@@ -25,6 +25,7 @@
 | | head for that depth within a minute? | Not supported. +0.15 m (−1.47 to +1.76), 1,307 buzzes, some perhaps out of earshot. On the Mediterranean trio, [choosing deeper](../failed/buzz-depth-decoy.md) tied the buzzer on all five opposing choices. | [T-2061](../failed/towards-buzz.md) |
 | | come nearer? | Not shown, one day. Closing in faster by more than about 0.09 m/s is excluded | [T-1710](../failed/come-closer.md) |
 | **clicks on the hunt** | follow its pace? | Not shown. At most about 5% of the change | [T-1171](side-by-side.md) |
+| | change its pace by more, in either direction, next minute? | None of three cues cut squared error by 5% across two Atlantic sites. Later cues did better in two of three comparisons on 497 cases. | [T-3091](../failed/pace-change-warning.md) |
 | | turn with it? | No sign. Copying half of its turning or more is excluded, nearly all from one site | [T-2229](unseen-turns.md) |
 | **starts or stops clicking** | start or stop within a minute? | No sign. A habit above 3 in 100 is excluded, near companions not covered | [T-2069](../failed/start-stop.md) |
 | | change depth once a newcomer has a measured depth? | No average shift of 10 m. Whether it leaves is undetermined | [T-1760](newcomer.md) |
@@ -77,6 +78,8 @@ Of 318 pages picked by topic and title and read in full, 303 ask the question at
 - **Strangers pass as partners** when their first hunts begin together, in 52% of made-up studies by one usual way of counting chance ([T-1930](strangers.md)).
 - **Clocks and lists.** Seconds of clock error turn signs. One click may be listed for both whales. A call that is not listed is not silence. Even the published role and link decisions can use later marks. In the [T-2913 deadline audit](../failed/paired-spacing-prefix.md), five of 600 decisions changed when only completed marks were available at issue.
 - **One date carries the result.** Leave out the largest date and the strongest whale together.
+
+A [third-listener check](../failed/third-listener.md) adds an example outside the original review. In a Norwegian foraging trio an apparent contrast after two overlapping buzzes was already visible before the pair. In the separate Dominica coda test most vocal comparisons came from one date.
 
 ## What would settle it
 
