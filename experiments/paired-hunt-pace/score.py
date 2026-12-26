@@ -86,7 +86,7 @@ def depths(run, at):
 
 
 def history(run, r, b=False):
-    """None and the first exclusion, or the model columns and acceleration guard."""
+    """None and the first exclusion, or the model columns and ascent guard."""
     n = run.t.searchsorted(r)
     age = r - run.t[0]
     if n < 302 or not 600 * US <= age <= 3605 * US or r - run.t[n-1] > 15 * US:
@@ -184,6 +184,7 @@ def select(tags, shift_sign=0):
                         count["A_" + reason] += 1
                         continue
                     at_cue = depths(b, t - 110 * US)
+                    # Column 7 is d(0), the first depth after the seven age terms.
                     if at_cue is None or abs(other[7] - at_cue) < 25:
                         count["separation"] += 1
                         continue
@@ -278,7 +279,10 @@ def score(label, rows, archive=None):
     table = np.array([losses(group == g) for g in blocks])
     avg = table.mean(axis=0)
     n_runs = len({issue[:2] for issue in copies})
-    fmt = lambda v: " ".join(f"{x:.6f}" for x in v)
+
+    def fmt(v):
+        return " ".join(f"{x:.6f}" for x in v)
+
     print(label, len(blocks), n_runs, len(copies), len(rows), y.sum(), fmt(avg),
           f"{gain(avg):+.4f}", sum(s > 0 for s in slopes))
 
@@ -337,6 +341,15 @@ def diagnostics(rows, panels):
     common = sorted(set.intersection(*(set(v) for v in by_clock.values())))
     nominal = [by_clock["nominal"][k] for k in common]
     before = np.array([r.recent for r in nominal])
+    def split(name, p):
+        y = np.array([r.y for r in nominal])[:, None]
+        gulf = np.array([r.block == "sw02_254" for r in nominal])
+        w = weights(nominal)
+        for label, subset in [("Gulf", gulf), ("elsewhere", ~gulf)]:
+            v = np.average((p[subset] - y[subset])**2, weights=w[subset], axis=0)
+            print("fixed", name, label, subset.sum(), f"{v[1]:.6f} {v[2]:.6f} {gain(v):+.4f}")
+
+    split("nominal", forecasts(nominal)[0])
     for name, by_id in by_clock.items():
         aligned = [by_id[k] for k in common]
         if any(a.y != b.y for a, b in zip(aligned, nominal)):
@@ -346,7 +359,9 @@ def diagnostics(rows, panels):
             moved = np.array([r.recent for r in aligned])
             print("changed / became positive / lost positive", np.sum(moved != before),
                   np.sum((before <= 0) & (moved > 0)), np.sum((before > 0) & (moved <= 0)))
-            summarize("cue-only-" + name, nominal, forecasts(nominal, replace=moved)[0])
+            fixed = forecasts(nominal, replace=moved)[0]
+            summarize("cue-only-" + name, nominal, fixed)
+            split(name, fixed)
 
 
 def test():
@@ -361,6 +376,9 @@ def test():
         raise AssertionError("history leak")
     if not copy(train, train, r, 0, 2_500_000):
         raise AssertionError("failed to detect copied train")
+    separate = Run(t[::2], train.z[::2], train.earlier)
+    if copy(train, separate, r, 0, 65 * US):
+        raise AssertionError("unequal intervals called copies")
 
 
 def main(path, archive):
@@ -377,9 +395,12 @@ def main(path, archive):
     score("steady", [r for r in rows if r.steady])
     score("wide", [r for r in rows if not r.wide_copy])
     panels = {"nominal": rows}
+
+    def keys(seq):
+        return {(r.issue, r.tag_a) for r in seq}
+
     for sign, name in [(-1, "earlier"), (1, "later")]:
         other = select(tags, sign)
-        keys = lambda seq: {(r.issue, r.tag_a) for r in seq}
         print("lost / added / common", len(keys(rows) - keys(other)), len(keys(other) - keys(rows)),
               len(keys(rows) & keys(other)))
         score(name, other)

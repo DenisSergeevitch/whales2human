@@ -77,3 +77,5 @@ The chance that a hunt ends within ten minutes, whale still at depth, every date
 ## Next
 
 Give the forecast to a test of companions, in place of a constant or of shuffled hunts. And find what decides the end off Norway: depth, prey or company.
+
+[T-3348](../failed/paired-hunt-pace.md) refitted an own-history forecast on paired tags. Adding just the companion's speedup saved 0.86% in a follow-up. With both histories already included, the planned gain was 0.84% against a 3% target. The tags do not establish who heard a click.
