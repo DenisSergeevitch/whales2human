@@ -39,6 +39,8 @@ What was tested is: does a hunting whale react when a fast, even row of clicks c
 | **Does the listener fall silent** for 4 to 12 s, at the row or within 4 s after it? Difference in points of 100 | −0.9 (−7.0 to +5.2), 451 pairs in 6 encounters, [T-2256](coda-hush.md) | −0.7 (−4.2 to +2.8), p = .65, 61 of 445 pairs of a row and a listener, 70 encounters | no change of more than 8 points |
 | **Does it click faster or slower** in the next 15 s? Change of the time between clicks | 2 bouts of 60 needed, no answer, [T-1415](../current/hawaii-coda-effect.md) | −0.8% (−3.1 to +1.4%), p = .45, 90 bouts in 40 encounters | at most 4% |
 
+*If whales did react, some of the moved times would see that too, and the difference comes out too small. @abarsegov found this for [T-3198](https://github.com/DenisSergeevitch/whales2human/pull/3198#issuecomment-8088313428). Here it would swallow roughly 15% of a reaction ([output](../../experiments/coda-listeners/swallowed.txt)). −4.2 points would then be −4.9 and +2.8 would be +3.3, so the reading on silence stays.*
+
 **For codas these readings do not hold.** If one pair in five follows a real coda, and nobody reacts to the other rows, the interval still allows anything from 21 fewer to 14 more pauses in 100 pairs at real ones. At Blake Escarpment alone it is 9 pauses in 70 pairs, +1.3 points (−11.5 to +14.2), which says nothing ([output](../../experiments/coda-listeners/more.txt)).
 
 ## What can be used again

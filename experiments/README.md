@@ -46320,6 +46320,7 @@ python3 moves.py score | diff - score-test.txt && echo the same
 python3 after.py | diff - after.txt && echo the same
 python3 spread.py | diff - spread.txt && echo the same
 python3 callers.py read callers.csv.gz pulses.csv.gz | diff - callers.txt && echo the same
+python3 swallowed.py | diff - swallowed.txt && echo the same     # how much of an answer the comparison would swallow
 ```
 
 The three tables `moves-*.csv.gz` hold what was counted at the real time and at each of the 999 moves, for each encounter: after a coda, before it, and after a chance coda. `callers.csv.gz` has every row of clicks that the rule took for a coda (add 90 degrees to its bearings to compare them with the click tables, @sergey-nechaev noticed), `pulses.csv.gz` those whose sound was looked at again.
@@ -46343,13 +46344,6 @@ python3 hear.py run BLAKE.json BLAKE 8                                  # the wi
 python3 longer.py find CODAS.py BLAKE FOUND.csv 8 && python3 longer.py pulses FOUND.csv LIST.json,BLAKE.json PULSES.csv 8
 python3 longer.py whales BLAKE WHALES.csv 8 && python3 longer.py join known.csv PULSES.csv WHALES.csv blake-codas.csv
 python3 known.py find blake-codas.csv KNOWN.pkl 8 OTHERS BLAKE && python3 known.py moved KNOWN.pkl     # moved times only
-```
-
-**Real codas added at moved moments**, for [T-3198](https://github.com/DenisSergeevitch/whales2human/pull/3198). `ANSWER.py` is `experiments/coda-answer/answer.py` of that request at `9c82159378`, `CLICKS` the folder with the two tables of the release.
-
-```sh
-python3 chosen.py read ANSWER.py chosen.csv.gz | diff - <(tail -n +3 chosen.txt) && echo the same
-python3 chosen.py ANSWER.py CLICKS CODAS.py LIST.json,BLAKE.json CHOSEN.csv 8 40     # from the sound of 69 recordings, 17 minutes
 ```
 
 `OTHERS` is the folder that `whale-minutes/listen.py` made, with only the recorders at 16 kHz and without Blake Escarpment.

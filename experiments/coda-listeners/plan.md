@@ -119,6 +119,8 @@ Each question has its own reading. A "yes" to either is a timing link in one mor
 | 8, 813, 126 | 96% | 100% | 94% | 96% | 92% |
 | 10, 1,017, 157 | 100% | 100% | 96% | 98% | 94% |
 
+**These shares are too high** (note of 26 December 2026, after the score). [power.py](power.py) adds pauses at the tested times only and compares with moved times as they were. Some of those would see the answers too, as @abarsegov [found for T-3198](https://github.com/DenisSergeevitch/whales2human/pull/3198#issuecomment-8088313428). In the test part that is roughly 15% of them ([program](swallowed.py), [output](swallowed.txt)). In T-3198 the same mistake turned 72% into 85%. No measure and no reading of the score uses this table.
+
 T-2256 found 10 in 100 more in 69% of its trials of this kind.
 
 **The detector does not make a reaction.** We added the 40 loudest codas of the open part to its sound at moments without a coda, each with a made-up echo, and heard everything again. Of 322 hunting whales just before such a moment 55 paused without the coda and 56 with it. The change of pace of the 182 that could be measured moved by 0.0001 ([output](inject.txt), [program](inject.py)).
