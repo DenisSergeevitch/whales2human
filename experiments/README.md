@@ -4212,6 +4212,8 @@ interpretation audit, not a held-out test or biological replication. See the
 
 [T-1374 · Neighboring gaps in a call](inner-clock/README.md)
 
+[T-3387 · Unrepresented direct paths](direct-coverage/README.md) · [Result](../theories/current/direct-coverage.md). At 5 m/s, allowing mark reuse leaves bounds of 0 and 8 missing tag arrivals out of 312 and 452. With 1 ms extra and twice the speed, the second still needs two.
+
 [T-1365 · Calls and the moon](moon/README.md)
 
 [T-2646 · The results on S06 with every known error out at once](all-repairs/README.md)
