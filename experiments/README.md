@@ -1,6 +1,8 @@
 # Reproduce the findings
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
+[T-3362 · Random second review for unresolved encounter signs](listener-random-audit/README.md) · [Frozen plan](listener-random-audit/plan.md). Exact synthetic replay. At 75% sign-independent coverage, expect 83.29% power with up to ten reviews versus 10.01% without.
+
 **Inputs.** [`tools/originals.py`](../tools/originals.md) fetches the original files that a study pins, for example `python3 tools/originals.py get "$D" experiments/duet` ([#3093](https://github.com/DenisSergeevitch/whales2human/pull/3093)).
 
 
