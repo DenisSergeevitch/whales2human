@@ -1,12 +1,24 @@
-# [NEW] · A slow click at the surface did not say that a male would soon dive again
+# [NEW] · After a slow click at the surface, a male dives again sooner: not shown, on tags used before
 
-**Not held.** Six male sperm whales tagged off Andenes, Norway, in 2005 and 2010 made slow clicks at the surface on 46 surfacings. The next dive came after 533 minutes in all, against 580 expected from the same whale's other surfacings matched on time up, length of the dive before and regular clicking. That is about one minute sooner per surfacing on average, chance .14. One stay of 105 minutes pulls this sum towards later (see below). Only 3 of 5 whales went sooner, and without sw05_196a the direction turns (303 against 256). The CALLER stage stays at level 1: the check *held* is not passed.
+**Not shown.** On six male sperm whales off Andenes, Norway (2005 and 2010), 46 surfacings began with a slow click. The next dive came after 533 minutes in all, against 580 expected from the same whales' other surfacings: chance .14, 3 of 5 whales sooner. The planned rule gives NOT HELD. The CALLER stage stays at level 1.
 
-Owner [@aklto](https://github.com/aklto). Question, rules and programs by Claude Code (Opus 5.5). [Plan](../../experiments/slow-click-surface-dive/plan.md), committed in `6879ff233` before the single score.
+**This is a re-check, not a new question, and the recordings were already spent** (corrected on 26 December 2026, [below](#corrected-after-review)):
+
+- **The same owner had tried it.** Open [#3271](https://github.com/DenisSergeevitch/whales2human/pull/3271) lists two such tries on the development tags used here (28 tags of 2016, 2017 and 2019). One was the surface stay after a slow click on the climb: 10 whales longer, 10 shorter. The other was a deep dive within 5 minutes after a slow click at the surface: 7 seen, 7.3 expected, 75 cases. That second try used the same 82 marked surface minutes as our development part. #3271 dropped both and scored another question, feeding on the next dive, on the same six test whales. New here are only the longer horizon and the score on the test whales.
+- **The guide says not to use these tags.** Open [#3274](https://github.com/DenisSergeevitch/whales2human/pull/3274), also by the same owner, lists the Norwegian tags of 2005 and 2010 and the plots of 2016 to 2019 as spent for slow-click questions about the caller's next move. The list is older than our plan. Even HELD would have been a result on reused recordings, not a clean pass of the check *held*.
+
+Owner [@aklto](https://github.com/aklto). Question, rules and programs by Claude Code (Opus 5.5), corrections by Opus 5.6. The figure reader, minute tables and dive rule are by @ponikarovskii ([T-2258](../../discoveries/slow-click-hunt-over.md)). [Plan](../../experiments/slow-click-surface-dive/plan.md) in `6879ff233`, score in the next commit. Both were local, so nothing public shows the order.
 
 ## Question
 
-Slow clicks are loud single clicks of male sperm whales, thought to be a call ([S378O](../../SOURCES.md#s378o-male-slow-clicks)). Oliveira et al. (2013) put 52% of them at the surface. Earlier work here asked only about slow clicks on the climb: [T-2212](slow-click-climb.md) (speed of the climb, failed), [T-2258](../../discoveries/slow-click-hunt-over.md) (hunting again in that dive; met its own threshold thinly, not passed by review) and open [#3271](https://github.com/DenisSergeevitch/whales2human/pull/3271) (hunting on the next dive, not held). Here: **after a slow click at the surface, does the caller start its next dive sooner?** The rival is time up and the length of the dive before, which may set both the call and the departure.
+Slow clicks are loud single clicks of male sperm whales, thought to be a call ([S378O](../../SOURCES.md#s378o-male-slow-clicks)). **After a slow click at the surface, does the caller start its next dive sooner?** The rival is time up and the length of the dive before, which may set both the call and the departure.
+
+**Closest merged work.**
+
+- The guide [T-2817](../current/own-move-summary.md) collects what foretells a whale's own next move. Its rows "Leaves the surface" and "How long it rests" cover this outcome. This page changes neither.
+- Own call at the surface, then leaving or staying: [T-1577](../current/next-move.md) (off Dominica a coda says "not yet"), [T-1593](next-move-again.md) (nine more tags, could not tell) and [T-2139](coda-then-stays.md) (Azores, not held, from the same thesis as here). [T-1590](../current/surface-opening.md) (same owner) asked it of the opening of the wearer's coda and could not test it. These are codas, not slow clicks.
+- Slow clicks and the caller: [T-2258](../../discoveries/slow-click-hunt-over.md) (hunting again in the same dive, same six whales; check *held* not passed), [T-2212](slow-click-climb.md) (speed of the climb, failed), [T-1870](slow-click-surfacing.md) (hydrophone, no depth) and [T-2759](slow-or-silent.md) (not shown to say more than equal silence).
+- Rests: neighbouring ones are alike ([T-1376](../current/dive-memory.md), [T-1567](../current/dive-memory-again.md), not shown off Norway). Clicking at depth did not help to forecast the silence between dives ([T-2947](s429c-inter-dive-surface-pause.md)).
 
 ## Data and rule
 
@@ -29,41 +41,91 @@ From [test.txt](../../experiments/slow-click-surface-dive/test.txt):
 | Without sw05_196a | 23 | 4 | 303 | 255.7 | .75 | 2 : 2 |
 | Circles at their centres | 40 | 5 | 479 | 511.0 | .17 | 3 : 2 |
 
-Each whale (cases, seen, expected): sw05_196a 23, 230, 324.3; sw05_199a 5, 35, 39.4; sw05_199b 5, 135, 76.6; sw10_147a 10, 109, 116.4; sw10_149a 3, 24, 23.4. sw05_199c has no marked surface minute. Expected minus seen without any one whale: at least −47.3. Whale-level sign-flip chance .56. **NOT HELD.**
+Each whale (cases, seen, expected): sw05_196a 23, 230, 324.3; sw05_199a 5, 35, 39.4; sw05_199b 5, 135, 76.6; sw10_147a 10, 109, 116.4; sw10_149a 3, 24, 23.4. sw05_199c has no marked surface minute. Expected minus seen without any one whale: at least −47.3. Whale-level sign-flip chance .56. **NOT HELD**: all three conditions fail.
 
 A [second program](../../experiments/slow-click-surface-dive/recount.py), written from the plan text with its own reading of the minute table, gives the same cases, minutes and verdict ([recount.txt](../../experiments/slow-click-surface-dive/recount.txt); chance .13 with another random stream). It shares with the main program only T-2258's reading of the figure.
 
-## What the test really asked (found after the score)
+**All 46 cases are the first minute at the surface**, and so are 46 of the 51 marked minutes ([after.txt](../../experiments/slow-click-surface-dive/after.txt)). So the outcome is the whole surface stay, and the test asked whether stays that begin with a slow click are shorter. The development tags would have told us before the plan: 68 of their 82 marked minutes are first minutes.
 
-From [after.txt](../../experiments/slow-click-surface-dive/after.txt), post hoc:
+## A few long stays carry the difference
 
-- **All 46 cases are the first minute at the surface.** 46 of the 51 marked surface minutes are the first minute of their surfacing. These slow clicks fall in the first surface minute, not later in the stay. So the test asked whether a surfacing that **begins** with a slow click is shorter than other surfacings after a dive of similar length. That is close to the question of a parallel study of this contributor (claim `slow-click-rest`: slow click on the climb against the whole surface stay, same six whales), not yet public.
-- **Counted by surfacing, most went sooner.** 36 of 46 surfacings ended sooner than expected, 10 later (sw05_196a 22 of 23, 199a 3 of 5, 199b 4 of 5, 147a 6 of 10, 149a 1 of 3). A score of +1 for sooner and −1 for later gives chance .014 with the same rotation (.096 with the fairer null added after review, below), but the whale-level sign-flip chance is .125 (4 whales to 1). In ln minutes the effect is small (104 against 106.4, chance .10). One stay of 105 minutes on sw05_199b (expected 7.3) outweighs most of the rest in the planned minute sum. All of this was chosen after seeing the cases and decides nothing.
-- **Same-day tags do not share marks.** No placed slow click of 199a, 199b or 199c lies within 10 s of one of another of these tags (0 in all three pairs).
+Post hoc, 26 December 2026: [second_review.txt](../../experiments/slow-click-surface-dive/second_review.txt), parts 1 and 2. Nothing here decides.
 
-## After review (post hoc, 26 December 2026)
+Five stays last over 40 minutes: 45 and 74 on sw05_196a, 105 on sw05_199b, 42 and 137 on sw05_199c. Only the one of 105 minutes began with a slow click.
 
-A reviewer agent that saw only the branch raised five points that we could check. None changes the verdict. From [after_review.txt](../../experiments/slow-click-surface-dive/after_review.txt):
+| | Cases | Minutes seen | Expected | Chance | Rolled among first minutes only | Whales sooner : later | Sign-flip |
+| --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| The rule | 46 | 533 | 580.0 | .14 | .24 | 3 : 2 | .56 |
+| Without the stay of 105 minutes | 45 | 428 | 530.8 | .0475 | .007 | 3 : 2 | .19 |
+| Without all five long stays | 45 | 428 | 429.5 | .21 | .46 | 2 : 3 | .44 |
 
-- **A fairer null for the lead.** The planned roll also moves marks to late surface minutes, but every case is a first minute. We rolled the marks only among each whale's first surface minutes. Planned minutes: chance .24 instead of .14. Count by surfacing (36 of 46): chance **.096** instead of .014. The lead is weaker than the first post hoc number suggested.
-- **Surface or end of the climb?** The 46 case minutes hold 82 placed slow clicks, median 11 s after the start of the row and 53 of them in its first 20 s. The table depth at the placed second is 0 m in the median and at most 7.2 m, none deeper than 10 m. That depth is not an independent check: the placement picks the second whose table depth fits the drawn circle. The circles were drawn at the surface. A slow click made in the last metres of the climb cannot be excluded at this resolution. "At the surface" here means "in the first minute that begins at 10 m or less".
-- **The one long stay.** Without the 105-minute stay of sw05_199b: 428 against 572.7 minutes, chance .010, 4 of 5 whales sooner, sign-flip .0625. That would still be NOT HELD by the planned rule. Removing a case after the score is not allowed by the plan, so this decides nothing. It does show that the planned minute sum was driven by that one stay.
-- **Recount scope.** The second program now also gives the numbers without sw05_196a (303 against 255.7) and the count by surfacing (36 against 10). It still shares T-2258's placement of the circles with the main program. The placement is the largest source of error and is not checked again here. T-2258's second program and the maintainer's recount checked it.
-- **Shared pool.** Cases of one whale draw their expected values from the same other surfacings, now said above.
+- **Without the stay of 105 minutes** the planned rule still says NOT HELD, with two whales later. The functions of the second program give the same 428, 530.8 and 3 of 5. The plan does not allow taking a case out after the score. (Replaced: "428 against 572.7, chance .010, 4 of 5 whales, sign-flip .0625". That number left the stay in the expected values of the whale's other cases.)
+- **Without all five long stays nothing is left**: 428 minutes against 429.5.
+- **The count "36 of 46 surfacings were shorter than expected" is withdrawn as a lead.** The expected value is a mean, and a few long stays raise it. On sw05_196a, which gives 22 of the 36, stays with a slow click have a median of 10 minutes. The five without one that have sound in their first minute (6, 6, 8, 45, 74) have a median of 8. With the median as the expected value 20 are shorter, 18 longer and 8 equal. Without the five long stays it is 24 to 21. Stays of these whales *without* a slow click in the first minute are "shorter than expected" in 33 of 64 cases.
 
-## Development showed the same
+## What could this test detect?
 
-On the 28 development tags ([explore_surface.txt](../../experiments/slow-click-surface-dive/explore_surface.txt)) the rule gave 577 against 579.4 minutes (chance .36); with time up alone 590 against 654.4 (.04). The plan said beforehand that it expected NOT HELD. A first version of the question, slow clicks made deep (≥100 m) and not yet climbing, was dropped before scoring: a blind count found only 6 cases on 2 test whales ([blind.txt](../../experiments/slow-click-surface-dive/blind.txt)), and on development it showed nothing (2,314 against 2,245 minutes, .97).
+Not worked out before the score, as it should have been. Post hoc ([second_review.txt](../../experiments/slow-click-surface-dive/second_review.txt), part 3) we put the marks at random places among each whale's first surface minutes and made every marked stay shorter by a fixed amount.
+
+| Marked stays shorter by | 0 min | 1 min | 2 min | 3 min | 5 min | 8 min |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| HELD, of 500 tries | 7 | 48 | 95 | 194 | 329 | 343 |
+
+So it would have missed a true shortening by 3 minutes more often than not. With the marks where they are, HELD was out of reach: with five whales all five must go sooner, and sw05_199b goes later because of its stay of 105 minutes. Shortening every other marked stay by up to 20 minutes leaves the rule at 4 of 5 whales and NOT HELD. **The miss is weak evidence against an effect of a few minutes.**
+
+## Surface or end of the climb?
+
+"At the surface" here means "in the first minute row that begins at 10 m or less". The placement cannot tell the surface from the last seconds of the climb ([second_review.txt](../../experiments/slow-click-surface-dive/second_review.txt), part 4).
+
+- 197 of the 402 circles are drawn at 10 m or less. **87 of them are placed in the last climbing minute**, 89 in a first surface minute, 8 later, and 13 could not be placed. So nearly half of the slow clicks drawn at the surface do not count as marks here.
+- The 82 slow clicks in the case minutes lie a median 11 s after the start of the row, at a table depth of 7.2 m or less ([after_review.txt](../../experiments/slow-click-surface-dive/after_review.txt)). This describes only those that fell on the surface side, and the depth follows from how the circles are placed. It is no independent check.
+- If a surface circle within 60 s of the start of a surfacing also marks it, three cases are added (6, 6 and 7 minutes): 552 against 616.3, chance .094, 4 of 5 whales sooner, sign-flip .53. Still NOT HELD.
+- **The cue is not separate from the slow click on the climb.** In 27 of the 46 cases the dive just ended has a slow click in a climbing minute by T-2258's limits, the cue of #3271. In 40 it has some slow click.
+- No placed slow click of sw05_199a, 199b or 199c lies within 10 s of one on another of these tags ([after.txt](../../experiments/slow-click-surface-dive/after.txt)).
+
+## Development, corrected
+
+Before the score the 28 development tags gave 577 against 579.4 minutes (chance .36), and with time up alone 590 against 654.4 (.04) ([explore_surface.txt](../../experiments/slow-click-surface-dive/explore_surface.txt)). The plan expected NOT HELD from this. **These numbers count minutes in which no slow click could be seen.** 1,013 of the 6,189 surface minutes lie outside the drawn plots and were taken as unmarked. #3271 had described this gap on the morning of the same day. For the test whales the plan stops at the end of the drawn curve. Inside the drawings only (post hoc, [second_review.txt](../../experiments/slow-click-surface-dive/second_review.txt), part 5):
+
+| Development tags, inside the drawings | Cases | Minutes seen | Expected | Chance | Whales sooner : later |
+| --- | ---: | ---: | ---: | ---: | --- |
+| The rule | 73 | 572 | 647.4 | .04 | 11 : 6 |
+| Time up only | 77 | 590 | 725.9 | .01 | 13 : 4 |
+| The rule, 2016 and 2017 | 59 | 460 | 447.1 | .62 | 6 : 4 |
+| The rule, 2019 | 14 | 112 | 200.3 | .03 | 5 : 2 |
+| The rule, no stay over 40 minutes | 73 | 572 | 565.4 | .35 | 11 : 6 |
+
+This is no support for an effect either. One case of sw19_253c alone gives 1 minute against 86.0, without that whale the direction turns (−9.6), and by the planned conditions it is NOT HELD. But "development showed the same" (the earlier heading) was too strong.
+
+The 2019 table also lacks many feeding marks ([T-2964](../../experiments/buzz-marks/README.md)). On development this touches only the row matched on the time since the last buzz.
+
+A first version, slow clicks made deep (≥100 m) and not yet climbing, was dropped before scoring: a blind count found only 6 cases on 2 test whales ([blind.txt](../../experiments/slow-click-surface-dive/blind.txt)). Its development numbers (2,314 against 2,245 minutes, .97) have the same gap and were not computed again.
 
 ## Limits
 
-- Five whales with cases, four dates, half of the cases from one whale (sw05_196a). The whale-level condition needed all five to go the same way.
-- Slow-click times come from a drawing, at about one minute's resolution; many circles overlap, so 389 circles stand for 755 slow clicks in the thesis. A marked minute means at least one.
+- Five whales with cases, four dates, half of the cases from one whale (sw05_196a).
+- These whales have now been used for at least three slow-click questions about the caller (T-2258, #3271 and this one), and sw05_199a, b and c also for [T01](slow-ascent.md) on another whale's depth.
+- Slow-click times come from a drawing, at about one minute's resolution. Many circles overlap: the 402 drawn circles stand for 755 slow clicks in the thesis. A marked minute means at least one.
+- The placement of the circles is the largest source of error. The second program shares it. T-2258's own second program and the maintainer's recount checked it.
 - The minute table gives depth at the start of each minute. A surfacing that begins mid-minute may be counted from the next row.
-- Development marks include nearby whales; test marks are the wearer's own by angle. The two parts are not measured alike.
-- The figure's reading, the clock shift and the surface minutes are shared with T-2258 and #3271. These six whales have now been used for four slow-click questions.
+- Development marks include nearby whales; test marks are the wearer's own by angle. The two parts are not measured alike. Open [#3338](https://github.com/DenisSergeevitch/whales2human/pull/3338) finds repeated marks between two of the development tags, sw19_241a and b (3 cases here).
 - Nothing here bears on listeners, meaning or cause.
+
+## Corrected after review
+
+Two reviews of 26 December 2026 changed these statements. The plan, the score and the verdict are as they were.
+
+| Earlier text | Now |
+| --- | --- |
+| "Nobody has asked about the slow clicks made at the surface" (plan) | #3271 had tried it on the development tags. |
+| "A parallel study of this contributor, not yet public" (`slow-click-rest`) | That is the branch of #3271. There is no separate study. |
+| The result was aimed at the check *held* | The recordings were already listed as spent in #3274. |
+| Without the stay of 105 minutes "428 against 572.7, chance .010, 4 of 5 whales, sign-flip .0625" | 428 against 530.8, chance .0475, 3 of 5 whales, sign-flip .19. |
+| "36 of 46 surfacings shorter" as a lead for new whales (chance .014, then .096) | Withdrawn. It rests on a few long stays among the comparisons. |
+| "Development showed the same" | 1,013 of 6,189 development minutes could not show a slow click. Inside the drawings 572 against 647.4, carried by one case. |
+| Slow clicks at the surface against #3271's on the climb, as two different cues | In 27 of 46 cases both are there, and 87 of 197 circles drawn at the surface count as climb. |
+| "389 circles stand for 755 slow clicks" | The 402 drawn circles do. 389 are placed. |
 
 ## Next
 
-The case-count lead (36 of 46 surfacings shorter) and the fact that the usable surface slow clicks come on arrival suggest one specific test for new males with tags: **does a surfacing that begins with the wearer's own slow click end sooner than the same whale's other surfacings after a dive of similar length, counted by surfacing sign with each whale weighted once?** It needs other whales than these six, with slow clicks assigned to the wearer (by angle at the tag) and a depth record.
+Nothing more on these tags. There is no lead from this page to follow. A public table, [S2648R](../../SOURCES.md#s2648r-norwegian-sound-intervals) (CC BY 4.0), has slow-click times to a fraction of a second, also for sw05_196a and sw05_199a, b and c. It could help to tell which of the circles were made at the surface and which on the climb. It does not say whose clicks they are, and [T-2648](../../experiments/click-imprint/attribution.md) found that on sw05_199a and b it cannot hold every click attributed to the wearer. We have not used it. A new test needs other males with slow clicks assigned to the wearer and a depth record, a score that a single long stay cannot carry, and its chance of passing worked out before the plan is fixed.
