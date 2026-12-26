@@ -1,5 +1,31 @@
 # Which whale will start a feeding buzz?
 
+## Update · 26 December 2026
+
+**Keep this forecast as a candidate on the same four pairs.** The
+[original minute table](../../SOURCES.md#s160w-norway-2019-paired-tags)
+missed starts on two tags. [The chart audit](../../experiments/buzz-marks/README.md)
+restored 257 minutes. We rebuilt the flags from the
+[archived start times](../../SOURCES.md#s2648r-norwegian-sound-intervals)
+and reran the original test. Of 1,121 windows, 556 now have a start
+on one tag only, up from 510. The forecast improves on both baselines
+and beats the shared context on three pairs, up from two.
+
+**Can a second change the decision?** It depends on which times move.
+With a fixed offset of up to a second on each tag, the same three
+pairs win throughout. Moving just seven individual starts in different
+directions on 241a/b costs the third win. All seven lie outside the
+restored minutes. [Replay, exact examples and limits](../../experiments/buzz-side/clock.md).
+
+The same side probabilities can still be obtained by discounting each
+whale's own last mark. We cannot establish that either whale heard the
+other. The [next test](#what-would-settle-it) needs new close pairs
+and an absolute forecast for a named recipient.
+
+## Original result · 22 December 2026
+
+The rest of this page uses the flags as originally published.
+
 **Retire this prediction.** We raised each whale's predicted odds of
 starting a feeding buzz after a start on the other tag and lowered
 them after a recorded zero. When just one tag had a start in the

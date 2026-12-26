@@ -1,0 +1,40 @@
+241a starts 448 restored 0
+241b starts 388 restored 0
+244a starts 637 restored 140
+245a starts 194 restored 0
+255b starts 358 restored 117
+255c starts 296 restored 0
+259a starts 169 restored 0
+259b starts 422 restored 0
+original 1121 singles 510 H-F, C-F -0.008581698 +0.000631048 rotation tail 8 RETIRE
+C-F by pair +0.009393173 -0.028713169 -0.007543697 +0.029387884
+UTC 1121 singles 556 H-F, C-F +0.019960698 +0.009462888 rotation tail 1 CANDIDATE
+C-F by pair +0.009393173 +0.001088722 -0.002018230 +0.029387884
+241 singles 218 misses H C F 53 52 45
+245 singles 102 misses H C F 15 17 15
+255 singles 161 misses H C F 15 11 13
+259 singles 75 misses H C F 29 26 26
+C-F resample 2.5/97.5% -0.000464754 +0.022313094
+-1000 ms 1121 singles 555 H-F, C-F +0.017922490 +0.008353593 rotation tail 3 CANDIDATE
+C-F by pair +0.003098188 +0.004573324 -0.000819447 +0.026562307
++1000 ms 1121 singles 555 H-F, C-F +0.015888701 +0.008188408 rotation tail 2 CANDIDATE
+C-F by pair +0.008170090 +0.001501631 -0.000868569 +0.023950479
+241 events/components 21 17 nonpositive C-F 3190 of 2097152 singles 213 229 C-F range -0.000932490 0.012222078
+245 events/components 6 3 nonpositive C-F 0 of 64 singles 99 103 C-F range 0.000941335 0.005160316
+255 events/components 8 7 nonpositive C-F 216 of 256 singles 156 164 C-F range -0.002668413 0.001020505
+259 events/components 5 4 nonpositive C-F 0 of 32 singles 72 76 C-F range 0.020975932 0.029493196
+Minimum mean side C-F, H-F, joint C-F 0.004579091 0.010165736 0.007230277
+Minimum moves 7 minimum radius ms 992
+Event row and shift ms (26308, -1000) (27753, -1000) (28345, -1000) (28764, 1000) (29690, -1000) (29869, -1000) (30139, -1000)
+individual moves 1121 singles 558 H-F, C-F +0.016985519 +0.006990634 rotation tail 6 RETIRE
+C-F by pair -0.000495842 +0.001088722 -0.002018230 +0.029387884
+fixed options 120 15 36 12 combinations 777600
+C-F by pair +0.003098188..+0.010476035 +0.000941335..+0.004902939 -0.002655264..-0.000561451 +0.023950479..+0.029493196
+mean C-F range 0.006333684 0.011077680 min H-F, joint C-F, omission, clock 0.012631156 0.008166203 0.000461419 0.000566277
+rotations tying or beating F, upper bound 10 of 999
+CANDIDATE on reused pairs for every offset combination
+whole clock options 41 41 41 41 combinations 2825761
+C-F by pair +0.009381783..+0.009404314 +0.001071089..+0.001106204 -0.002022819..-0.002013733 +0.029348105..+0.029427345
+mean C-F range 0.009444540 0.009481032 min H-F, joint C-F, omission, clock 0.019837362 0.011314948 0.002810018 0.002385575
+rotations tying or beating F, upper bound 1 of 999
+CANDIDATE on reused pairs for every offset combination
