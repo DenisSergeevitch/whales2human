@@ -60607,3 +60607,15 @@ python3 experiments/adeon/hatteras-from-sound/check.py
 
 It makes the pairs again from our tracks, sets them beside the table of T-1976 and prints the numbers posted on [#2969](https://github.com/DenisSergeevitch/whales2human/pull/2969) beside the new ones. Expect **ALL AGREE: 36 of 36 posted lines**.
 
+## Usage frequency vs. within-type timing precision across three oceans (`S02`, `S782M`, `S01`)
+
+Pre-registered plan: [`experiments/frequency-precision-law/plan.md`](frequency-precision-law/plan.md) (frozen in `ab3f1f050`). Full report: [`experiments/frequency-precision-law/report.md`](frequency-precision-law/report.md). Summary note: [`theories/failed/frequency-precision-law.md`](../theories/failed/frequency-precision-law.md).
+
+```sh
+python3 -I experiments/frequency-precision-law/score.py --s02 "$D/S02/pacific_coda_data.csv" --s782m "$D/S782M/data_MedSpermWhales_AnalysedCodas.csv" --s01 "$D/S01/DominicaCodas.csv" --out experiments/frequency-precision-law/results.json
+python3 -I experiments/frequency-precision-law/check.py --s02 "$D/S02/pacific_coda_data.csv" --s782m "$D/S782M/data_MedSpermWhales_AnalysedCodas.csv" --s01 "$D/S01/DominicaCodas.csv" --results experiments/frequency-precision-law/results.json
+python3 -I experiments/frequency-precision-law/render_report.py
+```
+
+Expect `CHECK PASS` (independent Gram-Schmidt verifier, zero imports from `score.py`) and verdict `NULL_OR_MIXED` across 11 cohorts (34,131 kept calls, 262 eligible types).
+
