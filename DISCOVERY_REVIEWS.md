@@ -5634,3 +5634,5 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-26 · @SeiOkami · [#3211](https://github.com/DenisSergeevitch/whales2human/pull/3211) · No discovery changed. [T-3211](theories/failed/norwegian-buzz-adjacency.md) found no improvement from past buzz adjacency on 660 windows in seven reused groups, with 0.613034 vs 0.617446 marked-minute MAE. This is a fixed forecast of the tag wearer’s own marks on spent data.
 
+
+2026-12-26 · [#3434](https://github.com/DenisSergeevitch/whales2human/pull/3434) · @eugeneasib with OpenAI Codex · No discovery changed. One file pair isolates a broad arrival-lag zone only. Propagation, source location and instrument time remain confounded. [T-3434 evidence](theories/current/ble-ship-time.md).
