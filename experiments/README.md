@@ -58477,3 +58477,25 @@ python3 -I $E/comeback.py worlds null 200 7   # also residents, place, names 200
 Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT days: yes` and `near 0.222, far 0.092` with `VERDICT years: yes`. The score takes a minute or two, the made-up seas hours. No manual step.
 
 **One line changed after the score.** A loop over a set ran in another order each time, so `score.txt` cannot be repeated to the last digit. The program now sorts it and gives `score_again.txt`, which differs by at most 0.003 in some ranges and one mean. `worlds.txt` was made before that change and was not run again.
+
+## T-3329 Reversals in Dominica
+
+[Plan](reversal-transfer-plan.md) · [Report](../theories/failed/reversal-transfer.md)
+
+Use the same checksummed clall.txt and eight S06 pressure files,
+directory and Python environment as [T-784](#t-784-depth-surprise).
+No manual choices.
+
+```sh
+python -I experiments/reversal_transfer.py "$D/clall.txt" "$D" --rows
+```
+
+Expect 836 nominal ticks and 135 reversals. Dates lines show shift,
+date count, history, current and stale Brier scores (.129746, .131322,
+.129783 at zero), then history and current errors for earlier braking.
+Score lines give shift, recipient or date, total, cues, reversals,
+cued reversals, false alarms, misses and the first three scores.
+Case lines give shift, B, local second, baseline probability, current
+and stale cue flags, braking, turn underway, reversal, four prior
+depths (−60, −30, −5, 0 s) and next travel in the prior direction.
+Fixed sample suppresses the extra risk during ongoing turns.

@@ -123,7 +123,7 @@ def sample(marks, depth, shift, details):
 
 def score(rows, shift):
     means = {}
-    clean = []
+    clean, gated = [], []
     for key in [*sorted(S06), *OFFSET]:
         values = [row for (b, t), row in rows.items() if b.startswith(key)]
         if not values:
@@ -139,10 +139,15 @@ def score(rows, shift):
         if key in OFFSET:
             means[key] = np.r_[losses.mean(1), early[:2].mean(1)]
             keep = moving == 0
+            gated.append(np.mean((base+.15*cue*keep-y)**2))
+            print("underway", key, int(moving.sum()), int(moving@cue),
+                  int((moving*cue)@y), gated[-1])
             if any(keep):
                 clean.append(losses[:, keep].mean(1))
                 print("not turning", key, sum(keep), int(cue@keep), *clean[-1])
     print("dates", shift, len(means), *np.mean(list(means.values()), axis=0))
+    if gated:
+        print("fixed sample", shift, np.mean(gated))
     if clean:
         print("clean", shift, len(clean), *np.mean(clean, axis=0))
     for day in means:
