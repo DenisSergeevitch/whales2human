@@ -1,0 +1,57 @@
+# T-641 - Does swapping the clocks expose all wrong closure labels?
+
+@TeaOwl with Codex - 26 December 2026 - exploratory measurement audit of
+[#641](https://github.com/DenisSergeevitch/whales2human/pull/641).
+We know its failure, the 65/115 versus 52/117 counts and the 12 changed
+labels when swapping clocks. We used the same September 2019 records
+in #3334, #3344, #3347 and #3351. We have seen the minute origins
+and the #2964 offsets. We have not examined the new outcomes. No new
+dates, training, reserved encounters or claim of absent response.
+
+Rebuild exactly the 232 primary [T-641](third-depth-plan.md) cases
+in the 12 September trio. Use the same S160W flags even for recipient
+history (only finite status matters). S164F assignments as in #641.
+Use 255d as A only for its marked buzz start versus zero, never its
+suspect pressure. At each B (255b) minute boundary the C (255c)
+depth is 43.2 s old and A's cue minute ended another 60 s earlier.
+The label is a drop of at least 10 m in absolute vertical separation
+over 120 s. No information about direct arrival. Shared dive phase
+and prey could produce a relation without a response.
+
+Keep B fixed. Replace both C endpoints by C depths at the same
+instants as B from S429C, using #2964's origin 1568275394.4 s and
+#505's exact or linearly bracketed observations at most 3 s apart.
+Keep the first record at tied times, require finite depths and
+baseline through the C minute containing each endpoint. These values
+are for scoring only. Check interpolation against the same C tag's
+minute boundaries across the baseline. Require at least 50 supported
+boundaries and median absolute discrepancy below 1 m. Scan origins
+at -2, 0 and +2 s as sensitivity, not a drift bound. Never infer
+silence or motion in a gap. Report eligibility separately by A flag.
+
+The candidate bound is that **at most 12** of the 232 primary labels
+would change on a common clock. A clock swap also moves the reference
+instant and need not bracket this error. Reproduce the 12 by A row.
+Count changed labels missed by that swap. Report the lower and upper
+counts allowing all missing outcomes to go either way. Reject the
+bound if >12 changes on cases covered and disagreeing at all three
+offsets. Support only if even counting any missing or any observed
+change gives at most 12. Otherwise unresolved. Report directions,
+row examples, margins, and sensitivity to omitting each 30-minute
+block from the first decision.
+
+As a diagnostic keep #641's straight projection fixed using the last
+two signed lagged gaps available by forecast time. Assign .75 if it
+predicts closure and .25 otherwise. Raise by .05 after A's marked
+start. Compare Brier to unchanged motion and all nonzero cyclic
+rotations of flags among the same covered rows. Predict lower error
+than both controls on both labels. Reject this fixed update on any
+tie or loss. Report already-closing cases (lagged gap shrank at least
+10 m in the previous minute) separately, and all rows with and without
+a mark. Retain the earlier ridge verdict. This diagnostic does not
+refit it or establish biological replication. Rebuild forecasts without
+later inputs and check matches and losses separately from source rows.
+
+Run python -I experiments/third_clock.py D clall.txt --rows with
+the S160W path under D as in #641 and the pinned S429C list outside
+the repository. Only original code and aggregate evidence to be shared.
