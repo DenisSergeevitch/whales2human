@@ -2895,6 +2895,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-23 in [#2193](https://github.com/DenisSergeevitch/whales2human/pull/2193). No discovery changed. [T-2193](theories/current/id-crossedmark.md) Two dates supplied the entire contrast and the past-only difference was 0.059 percentage points.*
 
+*Reviewed 2026-12-26 in [#3441](https://github.com/DenisSergeevitch/whales2human/pull/3441). Clean replay of #2285. No discovery changed. [T-2285](theories/current/id-heldlevel.md) Only 107 Remote and 131 S04 seconds qualified. On May 23 the supplied-count difference was only 0.44 points.*
+
 *Reviewed 2026-12-23 in [#2228](https://github.com/DenisSergeevitch/whales2human/pull/2228). No discovery changed. [T-2228](theories/current/id-pulseassign.md) After deleting one partner, full assignment still linked the missing query in 82.05% and 85.71% of weighted cases.*
 
 *Reviewed 2026-12-23 in [#2260](https://github.com/DenisSergeevitch/whales2human/pull/2260). No discovery changed. [T-2260](theories/current/id-gapplacebo.md) The seven-pick count is given and only one S04 date omission retained 20 windows.*
