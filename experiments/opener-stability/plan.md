@@ -188,3 +188,35 @@ formal statements from assumptions on data, fitted predictions and
 rounding. No reserve is consumed. No assay of biological sensitivity
 or absence claim is intended. Report all assumptions, execution
 commands and limitations. No public submission is authorized here.
+
+## 26 December 2026 · implementation note before the new panels
+
+Only the two upstream programs and our earlier fixed audit have run.
+The 1 ms link supplies the extra zero at 1211. For linked folds also
+test each individual date deletion, then deleting the pair, with the
+surviving subset of each held-out group excluded from training. Repeat
+both the aggregation-only and the complete removal challenge. Count
+ties separately. Define the dominant omission for a world by its least
+absolute gain among deletions, breaking ties in chronological order.
+Compute both absolute and relative worst gains at λ=1. For r=0,.02
+optimize the minimum **absolute threshold margin** over λ, including
+the full panel. A sign decision means whether one completion passes
+the entire challenge, as distinct from predicting each fold's sign.
+
+One additional secondary question addresses a practical gap. A missing
+end-of-bout label cannot ordinarily be used to train a model. Fit on the
+retained cases plus just the subset of the eight for which a review
+would supply labels, using the same refitting, deletion and support
+rules. Test every one of the 256 subsets on all 45 evaluation cases
+before omissions. Allow either no disagreements or up to one with
+the eight recorded values among the reviewed cases, training and
+evaluating with the corrected value. All unreviewed exclusions are
+free at evaluation. Score both r values. For any fixed training set
+and its labels, minimize each free case contribution at either binary
+endpoint. These choices attain a bound for that particular omission.
+Take the minimum across complete supported panels. Never call a subset
+feasible if a required fold lacks support. Check the all-eight policy
+also at linked folds, and the full 41-label training policy on ordinary
+folds as a sensitivity. Report what happens with no unknown labels in
+training even if this weakens the result. Subset comparisons are
+audit feasibility bounds with hindsight, not new predictive evidence.
