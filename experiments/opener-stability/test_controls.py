@@ -203,22 +203,28 @@ class Tests(unittest.TestCase):
         self.assertTrue((row["cue"] > row["mean_wrong"]).all())
 
     def test_receipt_detects_changes(self):
-        report, _, _, _ = replay.analyse(CSV)
+        report, tables, _, _ = replay.analyse(CSV)
         golden = json.loads((HERE / "expected.json").read_text())
         replay.check_reference(replay.extract(report), golden)
         omitted = [s.l[self.d.worlds["40"]] for day, s in self.panels["refit_both"].items()
                    if day != FULL]
         negative = (np.min(omitted, axis=0) < 0).sum()
         self.assertEqual(negative, 6)
+        self.assertEqual(negative, golden["negative_deletion_worlds"])
         self.assertEqual(negative, golden["nonpositive_l_worlds"])
         self.assertEqual([round(v, 6) for v in golden["variance_at_26"]], [.030344, .030344])
         targets = [
-            (report["panels"]["refit_both"]["40"]["steps"][0], "nonpositive_l_worlds"),
+            (report["panels"]["refit_both"]["40"], "negative_deletion_worlds"),
+            *[(step, "nonpositive_l_worlds") for step in report["panels"]["refit_both"]["40"]["steps"]],
+            (report["controls"]["observed"]["variance_at_26"], 0),
             (report["controls"]["observed"]["variance_at_26"], 1),
             (report["sensitivity"]["refit_both"]["onset"]["zero"], "pass"),
         ]
         for name in ("refit_eval", "refit_both"):
-            by_date = report["panels"][name]["40"]["by_date"]
+            panel = report["panels"][name]["40"]
+            targets.extend((panel["full"], k) for k in ("negative", "above_2"))
+            targets.extend((panel["full"]["relative"], i) for i in (0, 1))
+            by_date = panel["by_date"]
             self.assertEqual(set(by_date), {FULL, *self.d.days})
             self.assertEqual(sum(v["removed"] for v in by_date.values()), 45)
             for day, row in by_date.items():
@@ -234,6 +240,22 @@ class Tests(unittest.TestCase):
                         replay.check_reference(replay.extract(report), golden)
                 finally:
                     obj[key] = old
+
+        header, rows = tables["panels"]
+        selected = [row for row in rows if row[:2] == ["refit_both", "40"]]
+        self.assertEqual(len(selected), 12)
+        replay.check_panel_rows(golden, (header, rows))
+        for column in ("rel_min", "rel_max", "negative", "above_2", "rows"):
+            with self.subTest(csv=column):
+                altered = [list(row) for row in rows]
+                row = next(r for r in altered if r[:3] == ["refit_both", "40", HUGE])
+                row[header.split().index(column)] += 1
+                with self.assertRaisesRegex(ValueError, "Changed value"):
+                    replay.check_panel_rows(golden, (header, altered))
+        with self.assertRaisesRegex(ValueError, "Missing panels"):
+            replay.check_panel_rows(golden, (header, [r for r in rows if r is not selected[0]]))
+        with self.assertRaisesRegex(ValueError, "repeated panel"):
+            replay.check_panel_rows(golden, (header, rows + [selected[0]]))
 
     def test_expected_guard(self):
         with self.assertRaises(ValueError):

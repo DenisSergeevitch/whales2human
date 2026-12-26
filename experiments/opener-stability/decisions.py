@@ -104,6 +104,9 @@ def summary(data, panels, refusals):
             results[name][fixed] = rec
             if complete:
                 rec["steps"] = [envelope(scores, r) for r in RATES]
+            if fixed == "40" and name == "refit_both":
+                deleted = [s.l for key, s in scores.items() if key != FULL]
+                rec["negative_deletion_worlds"] = int((np.min(deleted, axis=0) < 0).sum())
             for key, s in scores.items():
                 keep = data.active(key)
                 free = {"32": ~data.kept, "40": data.free, "41": data.free & ~data.ninth}[fixed]

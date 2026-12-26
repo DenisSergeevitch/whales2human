@@ -171,9 +171,19 @@ def extract(report):
            "refusals": report["refusals"], "witnesses": report["witnesses"]}
     out["pass_counts"] = {k: {s: list(v["joint"]["all_pass"][h] for h in ("positive", "floor"))
                               for s, v in r.items()} for k, r in report["panels"].items()}
-    out["omissions_40"] = {name: report["panels"][name]["40"]["by_date"]
-                           for name in ("refit_eval", "refit_both")}
-    out["nonpositive_l_worlds"] = report["panels"]["refit_both"]["40"]["steps"][0]["nonpositive_l_worlds"]
+    out["omissions_40"] = {}
+    for name in ("refit_eval", "refit_both"):
+        panel = report["panels"][name]["40"]
+        by_date = panel["by_date"]
+        for field in ("relative", "negative", "above_2"):
+            require(panel["full"][field] == by_date[FULL][field],
+                    f"Changed value in {name}.full.{field}")
+        out["omissions_40"][name] = by_date
+    refits = report["panels"]["refit_both"]["40"]
+    slopes = [step["nonpositive_l_worlds"] for step in refits["steps"]]
+    require(len(slopes) == len(RATES) and len(set(slopes)) == 1, "Changed value in slope counts")
+    out["nonpositive_l_worlds"] = slopes[0]
+    out["negative_deletion_worlds"] = refits["negative_deletion_worlds"]
     out["variance_at_26"] = report["controls"]["observed"]["variance_at_26"]
     out["donor_only_at_26"] = report["controls"]["observed"]["donor_only_at_26"]
     out["sensitivity"] = report["sensitivity"]
@@ -193,6 +203,25 @@ def extract(report):
                           r["common_upper"]] for k, r in report["oracle"].items()}
     out["integer_solves"] = report["integer"]["integer_operator_solves"]
     return round_values(out)
+
+
+def check_panel_rows(compact, table):
+    """Match the rows about to be written to panels.csv to the checked JSON."""
+    header, rows = table
+    columns = header.split()
+    expected = {(policy, day): record for policy, items in compact["omissions_40"].items()
+                for day, record in items.items()}
+    for values in rows:
+        row = dict(zip(columns, values, strict=True))
+        if row["fixed"] != "40" or row["policy"] not in compact["omissions_40"]:
+            continue
+        key = row["policy"], row["omit"]
+        require(key in expected, f"Unexpected or repeated panel {key}")
+        record = expected.pop(key)
+        fields = {"rows": row["rows"], "negative": row["negative"], "above_2": row["above_2"],
+                  "relative": [row["rel_min"], row["rel_max"]]}
+        check_reference(round_values(fields), {k: record[k] for k in fields}, str(key))
+    require(not expected, f"Missing panels {list(expected)}")
 
 
 def analyse(csv_path):
@@ -253,6 +282,7 @@ def main():
     report, tables, checks, generated = analyse(args.s19a)
     compact = extract(report)
     check_reference(compact, json.loads((HERE/"expected.json").read_text()))
+    check_panel_rows(compact, tables["panels"])
     checks["proof"] = proof.build(args.lean_bin, generated, args.fresh)
     checks["environment"] = {"python": platform.python_version(), "numpy": np.__version__}
     checks["inputs"] = {**PINS, "S19A": SOURCE}

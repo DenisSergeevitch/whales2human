@@ -167,7 +167,12 @@ date deletions for both `refit_eval` and `refit_both`. Each entry gives
 the numbers of removed and surviving windows, relative gain bounds,
 negative counts and counts strictly above 2%. `nonpositive_l_worlds`
 counts completions with some nonpositive initial slope on the ordinary
-refit panels. All six have a strictly negative slope on a deletion.
+refit panels, including the full sample. Both threshold calculations
+must agree on that count. `negative_deletion_worlds` separately counts
+strictly negative slopes after omitting a date, excluding the full
+sample. Both counts are six here. The replay also checks the full-panel
+copies and the 24 rows destined for `panels.csv` against this receipt
+before writing the output.
 `variance_at_26` is the range of the Brier contribution from donor
 variance across completions. `donor_only_at_26` identifies the ties
 and records the contrasts after excluding them from scoring.
