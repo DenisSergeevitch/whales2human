@@ -51,3 +51,7 @@ for k in ("gulf", "dolphins", "reef"):
     for _ in range(4000): q = random.choices(v, k=len(v)); B[k].append(sum(x[0] for x in q) / max(1, sum(x[1] for x in q)))
 for k in ("dolphins", "reef"):
     b = sorted(x - y for x, y in zip(B["gulf"], B[k])); print(f"  gulf less {k}, days redrawn: {100 * b[100]:+.2f} to {100 * b[3899]:+.2f} points")
+print("two answers, sperm whale and dolphin: calls refused as dolphin")
+G = rows("segmenter-calls.csv"); w = lambda r: r["kind"] == "sperm whale"; a = lambda r: float(r["dolphin"]) - float(r["sperm_whale"])
+for nm, f in (("Dominica, sperm whale", lambda r: r["place"] == "Dominica"), ("Madeira, sperm whale", lambda r: r["place"] == "Madeira" and w(r)), ("Madeira, dolphins", lambda r: not w(r))):
+    q = [r for r in G if f(r)]; print(f"  {nm:22s} {len(q):3d} calls: network {sum(a(r) > 2.417606 for r in q)}, pitch rule {sum(float(r['share_above_14khz']) > .497489 for r in q)}, looser cut -2 (chosen afterwards) {sum(a(r) > -2 for r in q)}")

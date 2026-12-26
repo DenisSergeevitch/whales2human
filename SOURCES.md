@@ -52,7 +52,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-24 | @cheack · [#2715](https://github.com/DenisSergeevitch/whales2human/pull/2715) | [T-2715 · Shared depth by month](theories/failed/depth-by-month.md) | Reuse the published [SADEON](#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) tables of @abarsegov: minute depths and pairs of three seasons and the two forecast tables, from [#1257](https://github.com/DenisSergeevitch/whales2human/pull/1257) and [#1522](https://github.com/DenisSergeevitch/whales2human/pull/1522), SHA-256 pinned in the programs. The echo counts by recorder are cited from [#2272](https://github.com/DenisSergeevitch/whales2human/pull/2272). No audio, no new material. |
 | 2026-12-25 | @eugeneasib · [#2946](https://github.com/DenisSergeevitch/whales2human/pull/2946) | [T-2946 · Can tag rotation pick the wearer’s coda in a held-out recording block?](theories/failed/wearer-rotation-match.md) | [S19A](#s19a-retagged-deployment), [S06](#s06-depth-and-posture), [S07](#s07-wham-clips) · S07 clips 1204–1422, 1390 omitted from analysis. S19A sw061b line join and collision checks. S06 sw15_061b motion and T-1632 attachment estimate. |
 | 2026-12-24 | @cheack · [#2724](https://github.com/DenisSergeevitch/whales2human/pull/2724) | [T-1978 · Shared pace with body length taken out](experiments/pace-length-days/README.md) | Reuse published [SADEON](#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) tables of paces and pulse spacings of @abarsegov from [#1978](https://github.com/DenisSergeevitch/whales2human/pull/1978), SHA-256 pinned in the program. No audio, no new material. |
-| 2026-12-25 | @crimeacs · [#2847](https://github.com/DenisSergeevitch/whales2human/pull/2847) | [T-2847 · Search for diving calls](theories/failed/dive-call-search.md) | Patterns from click times of [S19A](#s19a-retagged-deployment) and click spectra of Beguš et al. ([S2B](#s2b-click-spectra)), with movement of [S06](#s06-depth-and-posture). Searched: sound of [S04](#s04-may-recordings), [S07](#s07-wham-clips) (Paradise et al., CC BY 4.0), [S62R](#s62r-remote-codas) (Gubnitsky et al.), [SRHGOM](#srhgom-gulf-rockhopper-recordings) (BOEM, Cornell, WHOI), [SANCTGR](#sanctgr-sanctsound-at-grays-reef), [SDCLDE11](#sdclde11-dolphins-of-the-2011-workshop), and smaller sets of [S08](#s08-hawaiian-array), [SADEON](#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), SanctSound, DCLDE 2015 and DCLDE 2027, [listed by set](experiments/dive-call-search/README.md#where-each-set-comes-from). Only counts are published, no sound, labels or patterns. |
+| 2026-12-25 | @crimeacs · [#2847](https://github.com/DenisSergeevitch/whales2human/pull/2847) | [T-2847 · Search for diving calls](theories/failed/dive-call-search.md) | Patterns from click times of [S19A](#s19a-retagged-deployment) and click spectra of Beguš et al. ([S2B](#s2b-click-spectra)), with movement of [S06](#s06-depth-and-posture). Searched: sound of [S04](#s04-may-recordings), [S07](#s07-wham-clips) (Paradise et al., CC BY 4.0), [S62R](#s62r-remote-codas) (Gubnitsky et al.), [SRHGOM](#srhgom-gulf-rockhopper-recordings) (BOEM, Cornell, WHOI), [SANCTGR](#sanctgr-sanctsound-at-grays-reef), [SDCLDE11](#sdclde11-dolphins-of-the-2011-workshop), and smaller sets of [S08](#s08-hawaiian-array), [SADEON](#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), SanctSound, DCLDE 2015 and DCLDE 2027, [listed by set](experiments/dive-call-search/README.md#where-each-set-comes-from). Added later: [S2847B](#s2847b-glider-off-mallorca) for training and [S2432M](#s2432m-madeira-recordings) for a test. Only counts and our own answers are published, no sound, labels or patterns. |
 | 2026-12-25 | @loglapa · [#2915](https://github.com/DenisSergeevitch/whales2human/pull/2915) | T-2915 · [Current listener movement](theories/failed/paired-recent.md) | Reuse DSWP observations via Assayag et al. [S19A](#s19a-retagged-deployment) for roles and timing and Jacobs et al. [S06](#s06-depth-and-posture) v2 for repaired depth on six 2015 tags at ledger hashes and terms. [S2915A](#s2915a-bahamas-recording-search) checks availability. |
 | 2026-12-25 | @NikitaZhidkov · [#2791](https://github.com/DenisSergeevitch/whales2human/pull/2791) | [T-2791 A humpback calf in step](theories/failed/calf-step.md) | Reuse [S2474H](#s2474h-humpback-tags-of-the-antarctic-peninsula), files not used here before: the marked lunges of nine humpback tags, the tag-on files and logs of the mother and calf of 19 May 2010, their depth, and dive tables of seven other whales for made-up pairs. Published: counts and shares, no source rows. No sound, no sperm whale. Two more archives were opened only to count dives and lunges and then left: [Cade 2026](https://doi.org/10.25740/cj696yz9785), CC BY-NC-SA 4.0, and [Sweeney and colleagues 2019](https://doi.org/10.5281/zenodo.4947777), CC0. |
 | 2026-12-24 | @NikitaZhidkov · [#2749](https://github.com/DenisSergeevitch/whales2human/pull/2749) | [T-2749 Lunges in step](theories/current/lunge-step.md) | New [S2749M](#s2749m-lunges-of-antarctic-minke-whales): hand-marked lunges and depth of 15 tags on Antarctic minke whales, 2018 and 2019, and the times of company printed in Table 1 of Allen et al. 2024. Published: counts and shares by group, event and pair, and a [table of 4,864 dives](experiments/lunge-step/dives.csv) derived from the depth records, CC BY-NC-SA 4.0. No lunge and no depth is copied, no sound, no sperm whale and no recording shared with other sources here. |
@@ -6876,6 +6876,11 @@ envelope similarities in ten-second blocks. We supplied the peak
 selection and cross-date pairings. No individual labels supplied.
 No recording, position or metadata sheet copied here.
 
+[T-2847](theories/failed/dive-call-search.md) ran a call detector and a network
+for sperm whales and dolphins on 33 of the 35 recordings (6 July 2023 left out,
+an echosounder is noted). The species seen by people are the reference. Only our
+answers per detected call are included.
+
 ## S1543C Cabrera glider
 
 Greta Jankauskaite, Simone Antichi, Pierre Cauchy, Marga Cerdà, Marissa Garcia,
@@ -6974,6 +6979,17 @@ Zenodo, 30 November 2026, CC BY 4.0, lists raw FLAC audio from
 a glider. Sanne Hessing et al., [foraging communication](https://doi.org/10.5061/dryad.vmcvdnd1x),
 Dryad v3, CC0, concerns Risso's dolphins. Checked these catalogs
 only. No files redistributed.
+
+## S2847B Glider off Mallorca
+
+Greta Jankauskaite and colleagues, [glider acoustic monitoring](https://doi.org/10.5281/zenodo.24695393),
+Zenodo record 24695393, CC BY 4.0. One glider, August and September 2024,
+240 kHz, 30 s of sound every 7.5 minutes, with analysts' marks of clicks and
+whistles. Credit the authors for recordings and marks.
+[T-2847](theories/failed/dive-call-search.md) trained and compared a network on
+2,480 pieces: marked dolphins, Risso's dolphins and sperm whales, and pieces
+without marks. The marks come from listening and pictures, not from sight.
+No sound, marks or network weights are included here.
 
 ## S300C Which tags overlapped?
 

@@ -74,3 +74,7 @@ find first, then judge: calls said to be diving, by place
   reef       16.7 h, 100 days: 1 of 501 calls, 0.20%
   gulf less dolphins, days redrawn: -2.69 to -0.58 points
   gulf less reef, days redrawn: +0.02 to +1.36 points
+two answers, sperm whale and dolphin: calls refused as dolphin
+  Dominica, sperm whale  268 calls: network 0, pitch rule 1, looser cut -2 (chosen afterwards) 3
+  Madeira, sperm whale    81 calls: network 0, pitch rule 3, looser cut -2 (chosen afterwards) 7
+  Madeira, dolphins       50 calls: network 18, pitch rule 12, looser cut -2 (chosen afterwards) 41

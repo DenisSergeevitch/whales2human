@@ -97,6 +97,24 @@ With whole days redrawn the Gulf is 0.6 to 2.7 points **below** the dolphins, an
 
 We then looked at 54 pictures with names hidden, one per file. Claude marked 3 of 14 Gulf calls as looking like sperm whale calls and 0 of 40 control calls. This confirms nothing: Claude has accepted wrong clicks by eye before, and whistles in many pictures gave the dolphins away.
 
+## Dolphins as their own answer: keeps every whale call, refuses too few dolphins
+
+A network now gives two answers for every 40 ms, sperm whale and dolphin, and both may be true ([plan and result](../../experiments/dive-call-search/plan-segmenter.md), written before training). It learned from exact moments, mainly on [one glider off Mallorca](../../SOURCES.md#s2847b-glider-off-mallorca) that recorded both animals.
+
+**On days left out of training it tells the two apart:** AUC 0.98, against 0.68 for the share of energy above 14 kHz. The glider's own ping is as common with either animal, and without it the figure stays 0.98.
+
+**The final test failed one of its four rules.** [Madeira](../../SOURCES.md#s2432m-madeira-recordings) was not used for training.
+
+| Calls our detector found | Calls | Refused as dolphin | Needed |
+| --- | ---: | ---: | ---: |
+| Dominica, matching an expert's marks | 268 | 0 | at most 5% |
+| Madeira, sperm whale recordings, 3 days | 81 | 0 | at most 10% |
+| Madeira, dolphin and pilot whale recordings, 12 days | 50 | **18 (36%, 19 to 48)** | **at least 80%** |
+
+The pitch rule refuses 12 of the 50. The answers rank a dolphin call over a sperm whale call 93% of the time at Madeira, so the cut set on the glider was too cautious there. A cut of −2 would have refused 41 of 50 and lost 7 of 81 and 3 of 268. We found that with the answers open, so it is a hint only.
+
+**A warning.** The quietest two seconds also tell the four sperm whale recordings at Madeira from the rest (AUC 0.99). Faint clicks may do that, or the network may partly know the setting.
+
 ## What survives
 
 - **Do not pool sources.** One row for Dominica hid an excess in one source, and one draw of decoys hid how much the counts move: 195 to 322 for the tags of May 2018.
@@ -104,7 +122,7 @@ We then looked at 54 pictures with names hidden, one per file. Claude marked 3 o
 - **A lead, not tested.** In the short 2005 clips the setting found 1 of 21 at 7 false per 100 h, though the clicks are loud. In the one we looked at, every click is doubled and more clicks follow at once.
 - **A trap.** 16 of 73 marked calls in the first half were the very calls that the patterns came from, once as tag tables and once as public sound clips. The same setting wins without them.
 - **Repeated sound.** 345 of the Gulf files (28.7 h) come from the part of S9 that holds [sound of S7 from 2018](../../SOURCES.md#srhgom-gulf-rockhopper-recordings). Their names say 2020, and 67 of them were also scanned under their true name. We noticed after the scan. Without them the Gulf gives 835 against 417.
-- **Next.** Teach the call detector dolphin clicks as examples of what is not a call. It should keep nearly all marked Dominica calls and lose most dolphin ones, on recordings not used here.
+- **Next.** Fix the looser cut and test it once on DCLDE 2015 clips from California, which hold both animals on the same recorders. Then judge calls at sea again, on recordings not used here.
 
 No listener was tested.
 
