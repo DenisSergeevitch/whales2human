@@ -1,0 +1,31 @@
+author, all September and October: calls 36158 days 524
+ pooled mean {2015: 45.559, 2016: 45.508, 2017: 45.233, 2018: 44.891, 2019: 44.836, 2020: 44.545, 2021: 44.267, 2022: 44.032, 2023: 43.718, 2025: 43.322, 2026: 42.96} slope -0.240 (-0.256 to -0.225)
+ mean of day means slope -0.245 (-0.264 to -0.225)
+author in my hours: 1360 calls; mine: 11139
+author in my hours, pooled slope -0.237 (-0.253 to -0.221)
+author in my hours, mean of hour means {2015: 45.654, 2016: 45.612, 2017: 45.275, 2018: 44.832, 2019: 44.791, 2020: 44.42, 2021: 44.396, 2022: 44.011, 2023: 43.824, 2025: 43.292, 2026: 42.936} slope -0.246 (-0.266 to -0.227)
+chirp_hz PAIRED slope mine minus author -0.030 (-0.053 to -0.006) hours {2015: 8, 2016: 13, 2017: 27, 2018: 9, 2019: 11, 2020: 11, 2021: 8, 2022: 16, 2023: 3, 2025: 4, 2026: 6} 
+   yearly difference {2015: -0.39, 2016: -0.659, 2017: -0.774, 2018: -0.664, 2019: -0.768, 2020: -0.686, 2021: -0.871, 2022: -0.782, 2023: -0.645, 2025: -1.0, 2026: -0.828} 
+   rms after one constant 0.148 correlation of hour means 0.895 and inside years 0.119
+mid_hz PAIRED slope mine minus author +0.000 (-0.022 to +0.022) hours {2015: 8, 2016: 13, 2017: 27, 2018: 9, 2019: 11, 2020: 11, 2021: 8, 2022: 16, 2023: 3, 2025: 4, 2026: 6} 
+   yearly difference {2015: -1.96, 2016: -2.016, 2017: -2.063, 2018: -1.996, 2019: -2.011, 2020: -1.924, 2021: -2.113, 2022: -2.034, 2023: -1.921, 2025: -2.223, 2026: -1.83} 
+   rms after one constant 0.100 correlation of hour means 0.932 and inside years 0.426
+time offset mine minus author 0.85 s; pairs in the peak bin 365, typical bin 6
+      mine  author  matched  of_mine  of_author
+year                                           
+2015   891      77       70     0.08       0.91
+2016   732     195      189     0.26       0.97
+2017  2487     271      250     0.10       0.92
+2018   997     150      143     0.14       0.95
+2019  1235      94       88     0.07       0.94
+2020  1225     146      127     0.10       0.87
+2021   798     111      106     0.13       0.95
+2022  1745     170      158     0.09       0.93
+2023   179      41       40     0.22       0.98
+2025   366      40       35     0.10       0.88
+2026   484      65       54     0.11       0.83
+matched 1260 = 11% of mine, 93% of the author's
+chirp_hz constant -0.470 Hz; within 0.5 Hz after it 79.7% (pairs shuffled inside the hour, a call may keep its own: 71.0%; every call with another of its hour, the row before it in the table: 69.5%, the call before it in time: 70.2%; 61 calls alone in their hour left out); sd 0.44; correlation inside hours 0.50; matched only: slope of difference -0.012 (-0.032 to +0.007)
+mid_hz constant -1.825 Hz; within 0.5 Hz after it 95.3% (pairs shuffled inside the hour, a call may keep its own: 83.0%; every call with another of its hour, the row before it in the table: 80.8%, the call before it in time: 80.6%; 61 calls alone in their hour left out); sd 0.25; correlation inside hours 0.71; matched only: slope of difference +0.005 (-0.003 to +0.014)
+middle pitch of my calls the author does not have, minus those shared, by year {2015: -0.26, 2016: -0.23, 2017: -0.26, 2018: -0.25, 2019: -0.11, 2020: -0.17, 2021: -0.3, 2022: -0.2, 2023: -0.18, 2025: -0.37, 2026: -0.24} change a year -0.003 (-0.018 to +0.011)
+author calls with a partner in my looser list: 93%
