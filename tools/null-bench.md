@@ -82,3 +82,12 @@ print(false_alarm(my_test, exchanges))   # {.05: (share, low, high), .10: ...}
 ```
 
 `effect=` plants a reaction, for power. `per_date=` sets the number of exchanges on each of your dates.
+
+## Unit tests
+
+Offline unit tests for [null_bench.py](null_bench.py) live in [test_null_bench.py](test_null_bench.py) (Python 3.11+, `unittest`, and NumPy; no network access or data files). They cover every synthetic world, null generator, statistical helper, benchmark helper, fixed-seed determinism, boundary/edge cases, and isolated CLI invocation:
+
+```sh
+python3 -I tools/test_null_bench.py -v
+```
+

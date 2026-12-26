@@ -10,7 +10,7 @@ T-1557 · [#1557](https://github.com/DenisSergeevitch/whales2human/pull/1557) ·
 
 ## Selection rule (partial list)
 
-The sixteen entries below cover the repository-level stdlib tooling checks under `tools/` plus the two launch-level offline tests under `experiments/` (`test_inputs.py`, `test_dive_equal_date.py`). It is **not** full coverage of all test scripts in the repository: `tools/test_s06.py` requires `numpy`, `tools/test_rerun.py` requires a container/sandbox runner, and experiment-specific tests under `experiments/` are excluded.
+The sixteen entries below cover the repository-level stdlib tooling checks under `tools/` plus the two launch-level offline tests under `experiments/` (`test_inputs.py`, `test_dive_equal_date.py`). It is **not** full coverage of all test scripts in the repository: `tools/test_s06.py` and `tools/test_null_bench.py` require `numpy`, `tools/test_rerun.py` requires a container/sandbox runner, and experiment-specific tests under `experiments/` are excluded.
 
 - `tools/check_whale_guides.py`
 - `tools/check_skill_sources.py`
