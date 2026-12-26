@@ -51,6 +51,8 @@ Many calls are short anyway. So we hold every forecast against up to three calls
 
 Off Dominica 73 of the 74 forecasts of W01 came after a jump, so nobody could tell the two apart. In raw sound we can. We added this question to the plan while the sound was being read, before anything was counted.
 
+**The count.** If the gap is at least 1.5 times the pace before it, W01 is right in 1,443 of 1,611 calls. If the call was slow already, in 106 of 165. This rule held, too, but narrowly, and one encounter off Saipan carries most of it.
+
 It held by its letter. **We would not build on it yet:**
 
 - One encounter off Saipan carries most of it: 41 of the 59 wrong calls without a jump. Without this recorder the difference is +8.7 (.4 to 18.4), and +9.7 (−.9 to 20.8) for the second reader.
