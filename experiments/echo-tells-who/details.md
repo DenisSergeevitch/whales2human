@@ -9,7 +9,7 @@ What stands behind the [page](../../theories/failed/echo-tells-who.md) and would
 | Question | What was asked for | Known sound | **The test** | Held? | In plain words |
 | --- | --- | --- | --- | --- | --- |
 | 1. Is there a fingerprint? | 50 of 100 calls steady, at most 2 of 100 alike by chance | 84, and .4 | **85, and .3** | held | the ground marks nearly every call with its place |
-| 2. Does it tell who, judged by the spacing of the head's pulses? | told apart .65 or more, both ranges above .50 | .78 (.71 to .89; .70 to .87), 190 and 68 pairs | **.47** (.26 to .72; .27 to .71), 51 and 17 pairs | **not held** | no better than a coin |
+| 2. Does it tell who, judged by the spacing of the head's pulses? | told apart .65 or more, both ranges above .50 | .78 (.71 to .89; .70 to .87), 190 and 68 pairs | **.47** (.26 to .72; .27 to .71), 51 and 17 pairs | **not held** | like a coin, but with 17 pairs of two voices the range is wide |
 | 3. Does it tell who, judged by the whole row of pulses? | the same | .72 (.66 to .75; .66 to .77), 533 and 463 pairs | **.71** (.64 to .75; .62 to .78), 245 and 96 pairs | held | calls with one echo also sound more alike, [within one day](#one-day-at-a-time) a little less clearly |
 | 4. Does a quick next call come from the same whale? | from one place: both lower ends above 50 of 100. With one spacing: above 37 | 69 (62 to 83; 60 to 78) and 86 (71 to 93; 76 to 94) | **77** (64 to 88; 64 to 89) of 64 next calls, and 9 of 9 | held, but it counts for nothing | by our plan it speaks of whales only if rules 2 and 3 hold. Now we know why: "from one place" is not "from one whale" |
 
