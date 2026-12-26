@@ -1,4 +1,7 @@
 # Reproduce the findings
+
+[T-3564 · Moderate masking fell short of the observed duration gap](noise-shortening/README.md) · [Plan](noise-shortening/plan.md) · [Output](noise-shortening/result.txt). At 16 dB all 988 clear trains remained measurable, with 8 ms and 31 ms lost versus 178 ms in the noise-label table. At 10 dB fewer than 27% remained measurable.
+
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
 **Inputs.** [`tools/originals.py`](../tools/originals.md) fetches the original files that a study pins, for example `python3 tools/originals.py get "$D" experiments/duet` ([#3093](https://github.com/DenisSergeevitch/whales2human/pull/3093)).
