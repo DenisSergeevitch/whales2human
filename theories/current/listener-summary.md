@@ -21,6 +21,7 @@
 | | stop its hunting clicks to listen? | No sign in one listener in five or more, 451 cases. Whether it changes its pace could not be told: 2 bouts, 60 needed | [T-2256](../failed/coda-hush.md), [T-1415](hawaii-coda-effect.md) |
 | | come nearer? | **Hardly tested.** 0 of 12 calling bouts closed the distance, formally inconclusive. A plan waits for films | [T-297](pair-range.md), [T-1711](next-approach.md) |
 | **catches prey (buzz)** | make any next move? | Not shown. p = .30 in 2019 with clocks corrected, .13 in 2005 (.40 counting three tests) | [T-1655](../failed/buzz-next-move.md) |
+| | start a buzz after a gap? | On four reused pairs, moving repeat marks within consecutive forecasts left 91.5% of the gain after restoring missing marks. Exact timing contributed 8.5%. | [T-368](../failed/buzz-direction.md), [repair](../../experiments/buzz-marks/README.md), [timing audit](../failed/buzz-run-placement.md) |
 | | head for that depth within a minute? | Not supported. +0.15 m (−1.47 to +1.76), 1,307 buzzes, some perhaps out of earshot | [T-2061](../failed/towards-buzz.md) |
 | | come nearer? | Not shown, one day. Closing in faster by more than about 0.09 m/s is excluded | [T-1710](../failed/come-closer.md) |
 | **clicks on the hunt** | follow its pace? | Not shown. At most about 5% of the change | [T-1171](side-by-side.md) |
