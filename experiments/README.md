@@ -58477,3 +58477,21 @@ python3 -I $E/comeback.py worlds null 200 7   # also residents, place, names 200
 Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT days: yes` and `near 0.222, far 0.092` with `VERDICT years: yes`. The score takes a minute or two, the made-up seas hours. No manual step.
 
 **One line changed after the score.** A loop over a set ran in another order each time, so `score.txt` cannot be repeated to the last digit. The program now sorts it and gives `score_again.txt`, which differs by at most 0.003 in some ranges and one mean. `worlds.txt` was made before that change and was not run again.
+
+## T-3294 Can a turning recorder make whales share a course
+
+[Page](../theories/failed/recorder-turns.md) · [plan](recorder-turns/plan.md) · [program](recorder-turns/turns.py) · [after the score](recorder-turns/after.py)
+
+The tables of ships come with [#3158](https://github.com/DenisSergeevitch/whales2human/pull/3158), into `experiments/whale-minutes`. Until then give a folder with them after `--ships`. No sound is needed. Python 3.9 or later with numpy and scipy. Together they take ten minutes.
+
+```sh
+python3 -m pip install numpy scipy
+cd experiments/recorder-turns
+python3 turns.py ships                 # half a minute, ships.txt and stretches.csv
+python3 turns.py planted 100           # four minutes, planted.txt
+python3 turns.py whales 2000           # a minute, whales.txt
+python3 after.py look                  # two minutes, after.txt
+python3 after.py planted               # two and a half minutes, four processes, after-planted.txt
+```
+
+Expect `45 usable stretches, root mean square 1.00` for Hatteras, and `as high as the whales in 488 of 2000` for the ships' drift in its season 2018-2019. No manual step.
