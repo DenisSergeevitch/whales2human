@@ -2672,6 +2672,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-23 in [#2167](https://github.com/DenisSergeevitch/whales2human/pull/2167). No discovery changed. [T-2167](theories/failed/id-partitionrisk.md) Remote missed both the error and false split limits.*
 
+2026-12-26 · @alitsvin · [#3428](https://github.com/DenisSergeevitch/whales2human/pull/3428) · No discovery changed. [T-2190](theories/current/id-intruder.md) and [T-2192](theories/failed/id-outsidemark.md) replace the replays from #2190 and #2192 without exporting worksheet times. A spectral match verified two of 23 correct singleton proposals. This does not identify a caller.
+
 *Reviewed 2026-12-23 in [#2196](https://github.com/DenisSergeevitch/whales2human/pull/2196). No discovery changed. [T-2196](theories/failed/id-trackrepeat.md) Eighth-mark availability excluded every S07 single-row error and the Remote gain depended on one file.*
 
 *Reviewed 2026-12-23 in [#2201](https://github.com/DenisSergeevitch/whales2human/pull/2201). No discovery changed. [T-2201](theories/failed/id-runtransfer.md) Removing one cluster erased the advantage over segment ranking on this single day.*

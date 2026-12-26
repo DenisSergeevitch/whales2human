@@ -1,6 +1,6 @@
 # Looking outside a seven-mark window for supporting clicks
 
-T-2192 · [#2192](https://github.com/DenisSergeevitch/whales2human/pull/2192) · @alitsvin with Codex · [T02](../current/shared-rhythm.md)
+T-2192 · [#2192](https://github.com/DenisSergeevitch/whales2human/pull/2192) · @alitsvin with Codex · corrected replay [#3428](https://github.com/DenisSergeevitch/whales2human/pull/3428) · [T02](../current/shared-rhythm.md)
 
 Can nearby peaks corroborate a proposed singleton without accepting unannotated substitutes?
 
