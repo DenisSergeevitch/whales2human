@@ -32,3 +32,7 @@ Run `python3 -I experiments/crowd-overlap/score.py` and check the main result in
 ## 26 December, post hoc after the planned comparisons
 
 Shared versus solo was −3.70% and disjoint versus solo −1.08%, yet shared versus disjoint was +1.63%. The three fits used different cells and weights. To show the comparison at a common mix of track lengths and deployments, keep only primary cells containing all three groups (solo, N=2 disjoint, N=2 shared). Average each group's cell mean log interval with the **same** weights, proportional to the number of disjoint tracks in the cell. This targets the lengths and deployments represented by the disjoint tracks. Report the three pairwise differences on the same percent scale, repeating the week jackknife above with support and weights recomputed each time. Show the cell with most disjoint tracks (ties by deployment, recording length bin, then tracking duration, ascending). No change to the decision.
+
+## 26 December, archive correction after the counts
+
+The original plan named only ADEON. The 88 files were selected by station code. [The deployment inventory](../start-stop/inputs.csv) lists Wilmington AMAR371 (`WIL2020-371`) under [AEON](../../SOURCES.md#s-aeon-aeon-recordings), also from University of New Hampshire, JASCO and NOAA NCEI. Keep the frozen files and decision. As a post hoc check omit this deployment alone from the newer table, report the counts and overall slope, and repeat the primary comparison including the week jackknife. No new sound or holdout.
