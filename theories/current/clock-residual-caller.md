@@ -59,8 +59,8 @@ named: a fitted line absorbs the mean path delay of the codas it is
 fitted on. The unknown clock zero moves from inside one excerpt to the
 spread between excerpts.
 
-**Closest open work.** [#1940](https://github.com/DenisSergeevitch/whales2human/pull/1940)
-(same owner, same matched codas): within-excerpt arrival and a
+**Closest work.** [#1940](https://github.com/DenisSergeevitch/whales2human/pull/1940)
+(merged, same owner, same matched codas): within-excerpt arrival and a
 pulse-interval rule. Its arrival gate rests on 1 April 2015. Here a
 coda can be decided when only one wearer calls in its excerpt.
 [#1182](https://github.com/DenisSergeevitch/whales2human/pull/1182):
@@ -73,7 +73,12 @@ the maker of shared search clicks on a Norway pair under a fitted clock.
 Also related, added after the second review:
 [#2051](https://github.com/DenisSergeevitch/whales2human/pull/2051) asks
 whether ambient sound before a click reproduces S07 caller labels. That is
-other data and another cue.
+other data and another cue. Added on 26 December:
+[#3004](../../experiments/recheck-reciprocal-range/README.md) (merged) reads
+two-way timing on 091a/b, 1 April. In its one comparison with
+pulse-interval support the six lags also fit one constant common-source
+path (change −0.074 m, bounds −3.204 to +3.056 m). In its two comparisons
+without that support they do not.
 
 ## Method in brief
 
