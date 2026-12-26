@@ -360,6 +360,12 @@ The [cross-voice tempo forecast and shape sensitivity](../failed/tempo-forecast.
 
 @ignatnikitenko ([#491](https://github.com/DenisSergeevitch/whales2human/pull/491)) tested [waiting until a regular opening is impossible](../failed/regular-deadline.md). The 200 ms wait fails only if W03’s caller assignments and direct paths hold. The [voice check](https://github.com/DenisSergeevitch/whales2human/pull/77) leaves March 1917/1918 ambiguous and May A6/b6 unlocated in the audio. March 1784/1785, the only pair separated by voice, fits. Test shorter expectations against B’s own rhythm on new dates.
 
+At 1917/1918, [the tag depth](../../discoveries/paired-starts.md#could-surface-echoes-hide-the-first-gap) limits
+surface echoes to 17.18 ms under a flat surface model. Even reassigning
+every click requires a delay of at least 57 ms for B to start after
+receiving A’s second click. This assumes a first interval of at least
+200 ms at the recorder. Hearing an overdue beat remains a separate question.
+
 The [side-by-side test](side-by-side.md) followed up to 16 foraging whales at once by direction off Hawaii. Their search clicks show no clear response to each other. Others follow less than about 5% of a change of pace, and one click moves another's by less than about 4 ms, if every whale heard pushes at once and the sound takes almost no extra travel time ([correction](side-by-side.md#for-which-pushes-does-the-4-ms-limit-hold)). The question about codas remains open.
 
 A [forecast from earlier marks](past-phase.md) asked whether that beat persisted into the next half minute. Restarting tracking per file raised forecast error on all three dates. Cutting previously tracked sequences gave a small overall gain. Both approaches had too few minutes to decide.
