@@ -26,6 +26,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-3317 · Direction from BLE delay differences](ble-vector-bounds.md) · @eugeneasib · [#3317](https://github.com/DenisSergeevitch/whales2human/pull/3317). Nominally 259.4 m at 59.7° from north. Held dates give 21.66 ms mean error versus 177.21 ms reversed. At up to 14 m height difference the angular bound reaches 30.8°. Check independent clock and ranging references across the change in tilt.
 
+[T-3586 · Counting within-event gaps as pauses can reverse a planted effect](pause-bias.md). Separate adjustment gaps from the event definition and verify detection coverage before fitting.
+
 [T-3314 · The sounder mark at Blake Escarpment](ble-recovery-marks.md) · @eugeneasib · [#3314](https://github.com/DenisSergeevitch/whales2human/pull/3314). The 2019 entries differ by 0.738 m. From the 2018 estimate to the mark it is 24.427 m, versus 24.935 m to the new estimate. Neither assignment identifies two positions. Seek time-stamped ranges and release IDs for both landers during the overlap.
 
 [T-3234 · New regular-click sources and resident pace](adeon-new-track-directional-pace.md) has three matched encounters with no directional separation. Establish a source-resolved arrival and match controls whose pace forecasts point in different directions.
