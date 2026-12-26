@@ -152,10 +152,11 @@ def scene_report(session, scene, optical, csv_rows, path):
                 ((i, j) for i, j in centres if read(a[i]) is not None and read(b[j]) is not None),
                 key=lambda p: abs(read(a[p[0]]) - read(b[p[1]])),
             )
-            print(
-                "closest pair, optically linked marks out of six",
-                sum(linked(k, r + l) for k, r in enumerate((i, j)) for l in (-1, 0, 1)),
-            )
+            print("closest pair T_H0", float(a[i]), float(b[j]))
+            for k, r in enumerate((i, j)):
+                print(
+                    ("Ali", "Daren")[k], "optical earlier/middle/later", *(int(linked(k, r + l)) for l in (-1, 0, 1))
+                )
             for channel in (0, 1, 4):
                 for onset in (False, True):
                     deltas = []
@@ -225,7 +226,11 @@ def azores(root):
                         flow[f"{k} windows"] += 1
                         t, lag = cell[i : i + k, :2].T
                         ix = index[i : i + k]
-                        if np.any(np.diff(t) <= 0) or any(len(j) != 1 for j in ix):
+                        if np.any(np.diff(t) <= 0):
+                            flow[f"{k} non-increasing"] += 1
+                            continue
+                        if any(len(j) != 1 for j in ix):
+                            flow[f"{k} unmatched CLclean"] += 1
                             continue
                         j = np.array([v[0] for v in ix])
                         control = None if j.max() + 1 >= len(clean) else clean[j + 1]

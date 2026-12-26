@@ -1,6 +1,6 @@
 # T-3326 · Check a missing click against a second recorder
 
-[Result and limits](../../theories/current/ble-missing-middle.md) · [First plan](plan.md) · [Waveform plan](audio-plan.md) · [Later diagnostics](guards.md)
+[Result and limits](../../theories/current/ble-missing-middle.md) · [First plan](plan.md) · [Waveform plan](audio-plan.md) · [Later diagnostics](guards.md) · [Can one echo explain it?](echoes.md) · [Field replay](replay-echoes.md)
 
 For the four-channel comparison with known inputs see the [two tests and failures](mixtures.md) and [replay commands](replay-mixtures.md). The 2023/24 panel was used to develop the cancellation check. [The two test deployments](test-files.csv) use different dates and devices.
 

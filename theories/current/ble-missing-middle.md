@@ -6,6 +6,8 @@ T-3326 · [#3326](https://github.com/DenisSergeevitch/whales2human/pull/3326) ·
 
 **What if the two signals arrive at the very same sample?** We added cuts from separate recordings to check that case. Given the midpoint and two pairs of flanking clicks, a [four-hydrophone check](#a-test-with-known-inputs) flagged both contributions in 260/312 and 166/168 such mixtures on two test deployments. It does not identify emitters.
 
+**Could a reflection account for the second peak?** In [five of the original cases](#do-the-arrivals-fit-an-echo) the order switches between stations. In a separate comparison on the same deployment, both stations found a rhythm incompatible with two fixed paths for 42/43 remeasured two-track examples and 0/43 candidate echoes. This requires assigned neighbouring pulses.
+
 [Replay and one worked example](../../experiments/ble-missing-middle/README.md) · [All natural comparisons](../../experiments/ble-missing-middle/cases.csv) · [Waveform scores](../../experiments/ble-missing-middle/audio-result.txt) · [Known-input tests](../../experiments/ble-missing-middle/mixtures.md)
 
 ## One pair of clicks at two recorders
@@ -58,6 +60,14 @@ A later pulse of one click could survive the shorter exclusion. These [additiona
 - Bypass peak picking. Compare the six delays between four hydrophones in separate 4 ms windows at the predicted times with the delays at each train's flanks. Both centres fit their own train better in 12/13 close pairs with disjoint windows, including all nine gains checkable this way, and in 24/24 controls. In case 16 three tracks overlap and one centre fits the other train better. The three gains with overlapping windows remain unresolved.
 - Selection also matters. Of the 20 close pairs without controls, 15 had gaps. Assigning every missing control a gap or none would put the pooled difference over 44 pairs between +25.0 and +70.5 points. This arithmetic check supplies no new matches.
 
+## Do the arrivals fit an echo?
+
+For a direct pulse and its delayed copy, the direct one must lead on both recorders if the paths are identified consistently. Of the 13 close recoveries, two had competing peaks. Of the [11 with unique hits](../../experiments/ble-missing-middle/echo-cases.txt), five reverse order beyond ±1 ms per peak, four beyond ±2 ms. In case 7 the observed gap goes from +50.56 to −6.50 ms. Wrong links and changing or additional paths are real alternatives.
+
+**Try the neighbours.** In [one field recording](../../experiments/ble-missing-middle/echoes.md) the two central gaps were 221.00 and 221.31 ms. Across the three pairs, one stayed within 0.7 ms while the other shrank by 130 ms. We checked whether motion could change the intervals that much if the same three pulses had taken two stable paths. On the dates outside the pilot, the catalogue comparison gave 66/67 rejections for two tracks vs 2/67 for possible surface echoes on 384, and 66 vs zero on 705. Only 43 comparisons had all peaks remeasured in the audio. The selections depend on track quality and direction. Their wide 384 gaps do not test performance at 0–3 ms.
+
+[Two checks elsewhere](../../experiments/ble-missing-middle/echoes.md#a-shallow-array-with-two-named-animals) show the limits. In a single Mauritius encounter 40 of 41 measurable pairs linked to video exceeded the simple surface delay budget. On an Azores tag even most intentionally shifted echo matches passed the pace bound. A compatible rhythm cannot confirm an echo. [Plans, sources and replay](../../experiments/ble-missing-middle/replay-echoes.md).
+
 ## A test with known inputs
 
 We took recordings made on different days, added a selected click from each on all four channels and checked whether we could still tell that both contributed. The [first attempt](../../experiments/ble-missing-middle/mixtures.md) used the directions of the adjacent clicks to predict a hidden microphone. **It failed** the 50% target at 0–3 ms with 20.94% and 18.13% in 2023 and 2024. The shorter peak spacing sometimes kept several peaks even with only one input. We needed a way to check the mixture directly.
@@ -77,6 +87,6 @@ These are **160 pairs of clicks**, each tested 12 ways. Both deployments passed 
 
 [SADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), University of New Hampshire and JASCO Applied Sciences, ADEON, NOAA NCEI. [Inputs, credit and checksums](../../experiments/ble-missing-middle/README.md#provenance). The panel covers 28 October to 16 November 2019. Matched dates are 30–31 October and 1, 2, 5 and 11 November. The day label on 384 is uncertain on 11 November. Dropping that case leaves 21 vs 6 gaps and 1 → 12 waveform successes in 23 comparisons.
 
-The same animals and reflected paths may recur. A direction is local to a recorder, and a track can join or split sources. No caller, recipient, species or direct path was verified. The [listener question](listener-summary.md) needs separate evidence. Two implementations by the same agent agreed on all 90 natural comparisons, including shifted controls. Separate Sol implementations checked the mixture decisions. These experiments reuse archived recordings. New combinations of recordings do not establish biological replication.
+The same animals and reflected paths may recur. A direction is local to a recorder, and a track can join or split sources. No Blake caller, recipient, species or direct path was verified. The [listener question](listener-summary.md) needs separate evidence. Two implementations by the same agent agreed on all 90 natural comparisons, including shifted controls. Separate Sol implementations checked the mixture decisions. These experiments reuse archived recordings. New combinations of recordings do not establish biological replication.
 
 The next test needs a fresh pair of simultaneous four-channel recordings. Freeze the same comparison, retain the 30-match minimum and independently score isolated single clicks alongside overlaps to measure extra false directions. Until then, flag close projected arrivals for waveform review before scoring a pause. A global change to the detector would need a separate error estimate.
