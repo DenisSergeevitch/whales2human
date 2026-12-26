@@ -53,3 +53,13 @@ git diff --exit-code -- experiments/id-midordercheck.csv
 ```
 
 The CSV reports raw counts, expected counts from date-specific thinning and encounter-balanced rates. Omission numbers follow sorted section pairs. The full support flag requires all dates, two section pairs and ten comparisons in each encounter. Single-date and encounter-only rows are descriptive. A blank rate means no support.
+
+## Independent count check
+
+For a separate selection implementation use @Serouce's [T-3447 checkout](https://github.com/Serouce/whales2human/tree/537f05b633c8c433983586dcc589076fab419496/experiments/middle-click-order) at `537f05b633c8c433983586dcc589076fab419496`. Keep its sibling directory `recheck-interior-gap-covariance` in place. Pass that checkout's experiments directory and the same S01 file to the [checker](id_midordercheck_verify.py).
+
+```sh
+python3 -IB experiments/id_midordercheck_verify.py ../parent/experiments ../inputs/S01/sperm-whale-dialogues.csv
+```
+
+The checker reads the parent selection, recomputes distances from the original CSV as exact fractions and checks linked, wrong, withheld and substitute counts for each gated rule on each date. It checks aggregate agreement on the same annotations. Neither implementation independently observed the source.
