@@ -1,0 +1,20 @@
+the first list alone (263 rows, 200 tries)
+  silent 5% of listeners fall silent for 4 to 30 s        +0.031 |  10% |   8% |  62% |   7%
+  silent 10% of listeners fall silent for 4 to 30 s       +0.062 |  40% |  34% |  20% |  36%
+  silent 15% of listeners fall silent for 4 to 30 s       +0.095 |  85% |  76% |   3% |  74%
+first list, only the first coda of a bout (263 rows, 200 tries)
+  silent 10% of listeners fall silent for 4 to 30 s       +0.028 |   9% |   8% |  60% |   4%
+longer list, only the first coda of a bout (445 rows, 200 tries)
+  silent 10% of listeners fall silent for 4 to 30 s       +0.028 |  16% |  13% |  71% |  11%
+longer list, the new rows are no calls (445 rows, 200 tries)
+  silent 10% of listeners fall silent for 4 to 30 s       +0.043 |  28% |  25% |  48% |  20%
+only the longest quarter of the delays (445 rows, 500 tries)
+  silent 15% of listeners fall silent for 4 to 30 s       +0.058 |  52% |  45% |  26% |  45%
+  silent 20% of listeners fall silent for 4 to 30 s       +0.076 |  75% |  71% |   8% |  71%
+  head   15% of listeners 10 dB louder or fainter         +0.537 |  69% |  58% |  11% |  66%
+  head   20% of listeners 10 dB louder or fainter         +0.702 |  88% |  81% |   2% |  85%
+more tries (445 rows, 999 tries)
+  silent 15% of listeners fall silent for 4 to 30 s       +0.100 |  95% |  93% |   1% |  91%
+  head   15% of listeners 10 dB louder or fainter         +0.753 |  93% |  88% |   1% |  90%
+  pace   all listeners 10% slower                         +0.053 |  84% |  80% |   3% |  75%
+  course 40% of whales turn straight to the caller        +0.213 |  93% |  91% |   1% |  91%

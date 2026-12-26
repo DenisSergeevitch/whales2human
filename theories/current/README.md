@@ -17,6 +17,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 ## Open tracks
 
+[T-3198 · What does a hunting whale do when another one makes a coda?](coda-answer.md) has a public plan and no score yet. 445 coda-like rows at Blake Escarpment, four things a listener could do. Bring faults in the plan before 28 December 2026, 00:00 UTC.
+
 [T-2862 · Shared starts and incomplete coverage](shared-start-bounds.md) checks the limits of the click catalogue. Synchronized audio on both occupied tags through the descent is needed to tell which whale started.
 
 [T-3020 · Does the tag wearer start when the next click is overdue?](overdue-entry.md) had eight starts across 249 opportunities. Documented coverage and positively bracketed starts on separate tags would resolve the timing test.
