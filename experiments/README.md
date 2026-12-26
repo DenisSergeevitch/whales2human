@@ -3064,6 +3064,10 @@ done | python3 -IB experiments/northeast-dip/extra.py
 python3 -IB experiments/northeast-dip/run.py sw16_134aprh13.mat "$D/S06/sw16_134aprh13.mat"
 ```
 
+## T-3431 · Relative headings across the BLE tilt change
+
+[Reproduction and credits](ble-relative-heading/README.md) · [Plan](ble-relative-heading/plan.md). Mean errors were 3.33° on six early dates and 2.11° on three late dates. Shifted times produced no links. A narrower two-track comparison missed the planned margin.
+
 ## T-3063 · Can a second recorder confirm two active tracks in the same minute?
 
 [Replay and credits](two-track-minutes/README.md) · [Report](../theories/current/two-track-minutes.md) · [Same-recording checks and cases](two-track-minutes/followup/README.md)

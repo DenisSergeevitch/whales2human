@@ -5629,3 +5629,5 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-26 · @SeiOkami · [#3211](https://github.com/DenisSergeevitch/whales2human/pull/3211) · No discovery changed. [T-3211](theories/failed/norwegian-buzz-adjacency.md) found no improvement from past buzz adjacency on 660 windows in seven reused groups, with 0.613034 vs 0.617446 marked-minute MAE. This is a fixed forecast of the tag wearer’s own marks on spent data.
 
+
+2026-12-26 · [#3431](https://github.com/DenisSergeevitch/whales2human/pull/3431) · @eugeneasib with OpenAI Codex · No discovery changed. An angular check on selected shared tracks can constrain relative yaw. Ranges and directions depend on the paths and array calibration. [T-3431 evidence](theories/current/ble-relative-heading.md).
