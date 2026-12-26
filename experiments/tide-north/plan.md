@@ -76,3 +76,20 @@ GPT-6.3 Astra attacked the [first version](https://github.com/lemonleks/whales2h
 - **One busy week could decide.** Now the mean has to hold without it
 - **At a mirrored recorder that leans** the bearings of near ships were up to 5 degrees off. `gulf.py` now mirrors the finished bearings
 - **What counts as a north, which ships, which days, which minutes** was not written down in full
+
+## Outcome
+
+Scored once on 26 December 2026 at 11:19 UTC, with this plan as it stood in [faa990e20](https://github.com/lemonleks/whales2human/blob/faa990e203/experiments/tide-north/plan.md). **The same way as the current:** mean -8 degrees (-34 to +18), `2023` +7, `2024` -24 ([output](score.txt), [north from ships](north.txt)). Both hear the world mirrored. `2022` had two usable ships only and did not count.
+
+## Added after the score: a forecast for the third recorder
+
+*Written before the ships of these days were heard.*
+
+At `2022` we now let the whales speak first. If they go with the current there as at the other two, north must lie at
+
+- **-168 degrees (-216 to -119)** if bearings run anticlockwise, as at the two others,
+- **-22 degrees (-73 to +8)** if they run clockwise.
+
+Then we listen to ships on all other days from 1 June to 30 September 2022, 81 days, and fit north from these and the first 41 days together, by the same rules. **Held** if the recorder gets a north and it lies within 45 degrees of the number above for its turning sense. A direction taken at random would do so in one case of four. **Failed** if it gets a north elsewhere. Without a north the question stays open, and no further days are added.
+
+What we have seen: of the first days, seven recordings of a few ships. Five of them, of two ships, fit a north of -152 anticlockwise, but only with a clock that is wrong by eight minutes, so this is no north.
