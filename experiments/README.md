@@ -4265,6 +4265,16 @@ Expected: 23,429 typed 3–10-click calls and 672 untyped 11–29-click calls, i
 
 [T-1424 · Pulse deviations across tags](id-retag.md)
 
+[T-3342 · Two arrival paths](id-masterpeak-pathsupport.md) · [Deletion](id-bandnull-pathdrop.md) · [Order](id-bandcopy-pathorder.md) · [Masks](id-centre-pathmask.md) · [April alignment](id-masterpeak-pathshift.md) · [Alternative matches](id-bandnull-pathalts.md) · [Timing budgets](id-centre-pathclock.md) · [Matched gaps](id-bandcopy-pathgap.md)
+
+[T-3342 · Withheld endings](id-masterpeak-pathsuffix.md) · [Other recordings](id-bandnull-pathdecoy.md) · [Within-bout retrieval](id-bandcopy-pathcandidate.md) · [Missing partners](id-centre-pathabsent.md)
+
+[T-3342 · Clock metadata](id-masterpeak-pathlocal.md) · [Clock shifts](id-bandnull-pathwrong.md) · [Calibration](id-bandcopy-pathanchor.md) · [Prefix clock](id-centre-pathblind.md)
+
+[T-3342 · Both recordings excluded](id-centre-pathboth.md) · [Common clock](id-bandcopy-pathpurge.md) · [Reciprocal choices](id-masterpeak-pathreverse.md) · [Artificial removal](id-bandnull-pathremove.md)
+
+[T-3342 · Earlier recordings](id-centre-pathearly.md) · [Time order](id-masterpeak-pathchron.md) · [Equal daily counts](id-bandcopy-pathtime.md) · [Crossing links](id-bandnull-pathguard.md)
+
 [T-1070 · Entry near the expected start](entry-deferral.md) · [Source and window sensitivity](deferral/README.md)
 
 [T-1152 · ADEON acceleration forecast](adeon-onsets/) · [#1152](https://github.com/DenisSergeevitch/whales2human/pull/1152) · [All test dates and losses of the second track](adeon-onsets/results/days.csv)

@@ -1,0 +1,7 @@
+# How far are six persistent separations from a one-path fit?
+
+@alitsvin with Codex for [#3342](https://github.com/DenisSergeevitch/whales2human/pull/3342). I know the [six persistent separations](id-centre-pathmask.md) and their free-offset checks. [#3335](https://github.com/DenisSergeevitch/whales2human/pull/3335) considered full-bout path thresholds on two March 31 conversations. Here the unit is one fixed pair of links forced different across all six collision and minimum-support panels, using its original primary 1 ms mask matches.
+
+Across all matched observations from both links, include internal constraints. For each comparison find the least per-mark uncertainty permitting a common path at 6 ms/s and the least rate at 0.5 ms per mark. Use exact pairwise inequalities, with zero midpoint separation and rates above the model range flagged. At (6,0.5), (6,1), (12,0.5), (12,1), count failures of a common path, equality permitting a fit. Repeat after dropping any one matched arrival pair, both clock readings together, no rematching. Report the easiest fit for each threshold separately and whether conflict survives every deletion at each setting, including dates. No simultaneous optimization across comparisons.
+
+Expect at least one separation outside March 31 to survive both doubled allowances and every single deletion. Failure is zero such comparisons. These are sensitivity budgets on selected data, with no error estimation, timing calibration, caller, recipient, behavior or forecasting claim. Independent clock measurements would be needed next.
