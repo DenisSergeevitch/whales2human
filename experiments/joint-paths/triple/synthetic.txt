@@ -1,0 +1,1 @@
+instances 200 assignments 110936 admissible 46721 crossing paths 237

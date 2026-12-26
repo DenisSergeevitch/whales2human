@@ -22,17 +22,25 @@ up to .5 ms on each receiver. These are assumptions.
 | Conversation | A / B counts | One | Two | Gain | Three |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | First | 173 / 174 | 161 | 170 | +9 | 171 |
-| Second | 311 / 311 | 267 | 305 | +38 | 308–310 |
+| Second | 311 / 311 | 267 | 305 | +38 | 308 |
 | First, isolated | 167 / 170 | 157 | 163 | +6 | 165 |
-| Second, isolated | 295 / 291 | 252 | 284 | +32 | 286–288 |
+| Second, isolated | 295 / 291 | 252 | 284 | +32 | 286 |
 
 Isolated removes marks within 1 ms of any different row on the
-same tag. A range reports a constructive lower bound and an upper
-bound. For the second complete pool a [later block check](../../experiments/joint-paths/part.md)
-bounds the first 92 A marks against all 311 B marks by 91 matches.
-The remaining 219 A marks add at most 219, giving 310 in total.
-The lower bound 308 has an explicit assignment. One and two
-are exact throughout. Both complete pools pass the planned
+same tag. The initial three-path bounds for the second were
+308–310 and 286–288. The [block check](../../experiments/joint-paths/part.md)
+limited the first 92 A marks to 91 matches. On 26 December a
+[second proof](../../experiments/joint-paths/triple/README.md)
+closed both intervals. Divide the three curves by their possible
+lag at one reference instant. In each branch, assign prices to
+the marks and allow paths to reuse marks when calculating an
+upper bound. Even the relaxed total falls short of the price
+of any 309-pair or 287-pair solution respectively. Two independent
+integer checkers cover all offsets. The three-path gain over two
+is therefore **three pairs** on the second full pool and **two**
+after the isolation cut.
+
+Both complete pools pass the planned
 3 and 9 pair recovery benchmarks derived from the earlier shortfalls
 in [#3345](https://github.com/DenisSergeevitch/whales2human/pull/3345).
 Even the best two curves leave at least 3 and 6 marks per side

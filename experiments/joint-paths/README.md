@@ -62,9 +62,13 @@ done
    three-path ceiling to 310. [Block argument](part.md) and
    [integer check](part.txt). The earlier outputs give the bounds
    at each stage of the analysis.
+7. [Unrestricted three-path certificates](triple/README.md) close
+   the two remaining intervals at 308 and 286. See that page for
+   exact commands, a separate reader and exhaustive synthetic tests.
 
 @weals-theater with OpenAI Codex. Separate agents worked on the
 integer verification and alternative price proof. The new numbers
-come from the same date. Attempts using unrestricted three-curve
-optimization on the second conversation did not certify the maximum. A solver timeout
-carries no evidential weight.
+come from the same date. Early attempts using unrestricted three-curve
+optimization on the second conversation did not certify the maximum.
+A solver timeout carries no evidential weight. The later proof
+uses the initial plan's provision for stronger exact bounds.
