@@ -1,0 +1,178 @@
+# A next-mark rule beats fixed clocks, then loses to a separate correction per date
+
+T-3500 · 26 December 2026 · @weals-theater with OpenAI Codex · exploratory
+
+**After a second voice joined, the other side started next 93 times
+in 249 opportunities. The earlier-date clocks assigned it a total
+probability of 136.03.** Halving its forecast odds improved the
+score on eight of ten dates. But a competitor allowed to correct
+the clocks separately for each date, without using the joining
+indicator, beat that rule in hindsight. And on the last year's 17
+joined opportunities the proposed adjustment lost.
+
+This is a comparison of predictions for annotated starts. A high
+score against particular relative rates does not establish that
+a whale heard a call or yielded a turn. The dates were examined
+before this study. Nothing here is a fresh significance test.
+
+[Chronological plan](../../experiments/mark-odds/plan.md) ·
+[Recalibration challenge after seeing the scores](../../experiments/mark-odds/relative.md) ·
+[Training sensitivity after that failure](../../experiments/mark-odds/transfer.md) ·
+[Proof, inputs and replay](../../experiments/mark-odds/README.md)
+
+## What is given to the model?
+
+Use the [joint-start guide](joining-summary.md) and
+[@venglov's T-1806](after-overlap.md) setup. W is a series credited
+to the tag wearer. C combines every other credited voice. An
+opening W at s needs a recent C. A non-copy C in [s+.010,s+1]
+counts as joining. At s+1 wait for the first annotated onset in
+the next 15 seconds on that recording. If one comes, reveal its
+time **before** its role. No recorded next onset means no score.
+
+Earlier work used the next winner counts
+([#3462](https://github.com/DenisSergeevitch/whales2human/pull/3462))
+and whether both sides appeared in a finite time interval
+([#3476](https://github.com/DenisSergeevitch/whales2human/pull/3476),
+[#3493](https://github.com/DenisSergeevitch/whales2human/pull/3493)).
+Here each arrival contributes at most one mark. A different event
+model makes the overall level of activity irrelevant. For a simple
+process with two instantaneous rates A for W and B for C, multiplying
+both by the same positive factor leaves the chance of C given
+arrival time equal to
+
+    p = B/(A+B).
+
+The factor may change during the wait and with earlier history.
+The clock ages still advance in seconds. Warping those ages, changing
+the two rates differently, or recording simultaneous starts as a
+single event can change this conditional mark probability.
+
+### Chronology and repeated outcomes
+
+Use Assayag et al.'s S19A retagging of DSWP recordings. Train first
+on three April 2014 dates. For each of the next ten dates, fit
+T-1806's corrected clocks only on earlier dates. Learn their rates
+on isolated starts and add .01 per second to each total rate.
+The training dispute screen uses completed earlier dates. Do not
+use it to decide eligibility on a current date. The reader assumes
+valid starts, role and voice annotations given at onset. Such
+labels can depend on information unavailable live.
+
+Across the ten scored dates, 257 joined and 550 plain decisions
+lose 8 and 32 without an outcome. Keep only the latest eligible
+opening for a given next mark. **This removed zero rows.** All
+767 scored next rows were distinct. Three tied times in the plain
+arm use file order. No ties on the joined side. Overlap between
+the surrounding histories still matters.
+
+## A score that can be updated after each mark
+
+Compare the given p to q=p/(2−p), which cuts the odds of C in
+half. On a C mark multiply by 1/(2−p). On a W mark multiply by
+2/(2−p). These are likelihood ratios of the alternative over the
+boundary model. Start a separate product at one for each arm.
+
+The original conditional null allows the actual chance of C to
+be **at least p** at every opportunity given the observed history
+and current event time. The factor then has conditional mean at
+most one. A high product on new data could challenge this specific
+null without pretending the marks are independent. Here the prior
+studies influenced the question and alternative. Treat the products
+only as replay scores. They are neither odds that a theory is true
+nor estimates of the magnitude of a behavioral effect.
+
+| Stream | Marks | C observed | Sum of p | Final log ratio | Highest running product |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Joined | 249 | 93 | 136.03 | +18.22 | 309,264,966 |
+| Plain | 518 | 308 | 303.87 | −19.25 | 118.40 |
+| Joined, 2015 only | 232 | 85 | 128.69 | +19.55 | 309,264,966 |
+| Joined, 2016 only | 17 | 8 | 7.34 | −1.33 | 1 |
+
+The planned terminal test passed. The joined product ended at
+81.8 million, the plain product at 4.38 × 10⁻⁹, on opposite
+sides of 20. The joined log gain was positive on eight dates
+against a requirement of six. **Both streams crossed 20 during
+the replay.** The plain peak came at its 61st mark. Its small final
+value cannot be used to argue that the plain clocks were well
+calibrated. The reverse rule doubling C odds lost overall in both
+arms. [Scores, exclusions and full paths by date](../../experiments/mark-odds/score.txt)
+
+## Which rival changes the answer?
+
+**Uncertain relative rates.** Lower the allowed C odds by a factor
+K before applying the same rule. At K=1.5 the joined product ends
+at 186.42. At K=2 it ends at 0.036. The crossing for 20 is
+K=1.61373. Subtracting .10 directly from each p, floored at zero,
+gives 3.71. Under the least favorable common rate-bin lookup within
+10 ms of each time, it ends at 25.1 million. With 125 ms it ends
+at 2.25. Requiring three visible clicks by decision leaves 142
+joined marks with log gain 5.11. Dropping disputed openings after
+the fact leaves 246 and 18.26. With no rate addition, 24 joined
+and 33 plain marks have zero predicted probability. A large score
+against such a model would carry little information.
+
+**Influential dates.** Each single-date deletion with later training
+rebuilt retains at least 10.09 joined log units (10.095 before rounding).
+But 2 and 26 March 2015 alone contribute 16.10 of 18.22 in the
+original replay. Freezing the initial 2014 fit gives 25.93 joined
+log units. A worse starting model can make comparisons against it
+look better.
+
+### The first follow-up failed
+
+The strong joined score could reflect a systematic shift in an
+entire date's C odds. Use both arms together. The proposed rule
+halves C odds after joining only, leaving plain cases at p. A
+competing model gets no joining indicator but chooses the best C
+odds multiplier in hindsight for each group. Positive log ratios
+favor the proposed rule. The original joined log ratio of 18.22
+is also the combined gain against the unadjusted model.
+
+| Retrospective competitor | Log ratio for proposed rule |
+| --- | ---: |
+| One multiplier for all 767 marks | +11.77 |
+| One multiplier for each of ten dates | **−2.39** |
+| One per recording | −75.09 |
+| One per date and last side at decision | −25.40 |
+| One nondecreasing recalibration of p across all marks | −54.28 |
+
+Against free date corrections the ratio is 0.091, below the
+follow-up target of 20. Dropping both influential dates gives
+−1.75 log units with the original clocks, +0.82 with them removed
+from training too. The last-side comparison can absorb part of
+the joining definition itself. Highly flexible fits can overfit.
+Giving **both** models a free retrospective shift per date favors
+the joined rule by 10.57 log units. That descriptive comparison
+has no one-pass interpretation.
+[All recalibration scores](../../experiments/mark-odds/profile.txt)
+
+### The second follow-up also failed
+
+By construction the initial clock learns on starts with no other
+voice within a second. This excludes a central feature of joining.
+We predicted that training instead on all undisputed starts would
+cut the joined log gain by more than half. It fell from 18.22 to
+13.11, short of that prediction. Before adding .01 to the rates,
+the number of joined opportunities with zero W rate fell from 57
+to 30. The 2016 subset still lost.
+
+The proposed alternative also tried learning a date correction as
+marks arrived, with a fixed five-point prior reset each date. Its
+ratios against the best no-cue date corrections in hindsight were
+4.12 on isolated training and 14.63 on all-start training. Both
+fell short of 20. The corresponding ratios without the join rule
+were below one, as required by construction.
+[Training and adaptation scores](../../experiments/mark-odds/transfer.txt)
+
+## What could settle this?
+
+Test a fixed relative-rate model and a single recalibration rule
+on new dated sequences. Keep verified start times, identities,
+ties and recording coverage. Check which annotations were actually
+available before the next role was revealed. The past-only reader
+and the opening-first reader [agree on all 767 choices](../../experiments/mark-odds/compare.txt),
+but both start with the same completed S19A table. Date effects,
+repeated animals, coverage, clock misspecification, the duration
+and visibility of calls, and annotation errors remain live rivals.
+This report changes no discovery or translation score.
