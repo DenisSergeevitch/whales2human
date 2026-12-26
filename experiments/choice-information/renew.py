@@ -34,13 +34,13 @@ def local(g,control,screen):
     for t,i,x in a:
         issue=t+1
         j=bisect_right(b,issue)
-        if screen!="none" and j and busy[j-1]>=issue:
+        if screen in ("active","quiet") and j and busy[j-1]>=issue:
             continue
-        if screen=="quiet" and j and b[j-1]>=x.start:
+        if screen in ("onset_only","quiet") and j and b[j-1]>=x.start:
             continue
         target=b[j] if j<len(b) and b[j]<=issue+10 else None
         trials.append((issue,target,x.start))
-    ans=Counter()
+    ans=Counter(cues=len(trials),best_fixed=0)
     seen=set()
     free=None
     for s,y,_ in trials:
@@ -81,7 +81,7 @@ def evaluate(records,initial):
     for by_bout in (False,True):
         mode="bout" if by_bout else "primary"
         for control in ("primary","donor","near","any","overlap"):
-            for screen in ("none","active","quiet"):
+            for screen in ("none","active","onset_only","quiet"):
                 count=Counter()
                 blocks=defaultdict(Counter)
                 for (day,*_),g in streams(records,mode).items():

@@ -3,8 +3,6 @@ from bisect import bisect_left, bisect_right
 from collections import Counter, defaultdict
 from decimal import Decimal,localcontext
 
-from recount import read
-
 
 def group(rows,kind):
     ans=defaultdict(list)
@@ -19,14 +17,14 @@ def group(rows,kind):
 def independent_inputs(g,kind,control):
     loose=kind in ("wide","pooled","unlabelled")
     triggers=[]
-    response={}
+    response=defaultdict(list)
     for row in g:
         t=row[6]
         if t is None:continue
         other=kind=="unlabelled" or (loose and row[5] not in (0,1))
         if row[5]==1 or other:
-            assert row[7] is not None
-            response[t]=max(response.get(t,t),row[7])
+            # A tied onset supplies one target. Each row can still block end release.
+            response[t].append(row[7])
         end=row[8 if kind in ("gaps","bout") else 7]
         if (other or row[5]==0) and (loose or row[9]>=3) and end is not None:
             triggers.append((t,end,row[9],row[3],row[4]))
@@ -95,16 +93,18 @@ def verification_horizons(rows,table):
 
 def second_arm(events,responses,screen):
     b=sorted(responses)
+    known_through={t:max((e for e in ends if e is not None),default=t)
+                   for t,ends in responses.items()}
     options=[]
     for s,i,start in events:
         j=bisect_right(b,s)
-        if screen!="none" and any(responses[v]>=s for v in b[:j]):
+        if screen in ("active","quiet") and any(known_through[v]>=s for v in b[:j]):
             continue
-        if screen=="quiet" and any(v>=start for v in b[:j]):
+        if screen in ("onset_only","quiet") and any(v>=start for v in b[:j]):
             continue
         nxt=b[j] if j<len(b) and b[j]<=s+10 else None
         options.append((s,start,nxt))
-    count=Counter(distinct=len({z for _,_,z in options if z is not None}))
+    count=Counter(cues=len(options),distinct=len({z for _,_,z in options if z is not None}))
     last=None
     for s,_,z in reversed(options):
         if z is not None and (last is None or s+10<=last):
@@ -123,7 +123,10 @@ def second_arm(events,responses,screen):
             elif policy=='onset':
                 release=nxt
             else:
-                release=responses[nxt]+int(policy!="end")
+                if any(e is None for e in responses[nxt]):
+                    count[policy+"_stops"]+=1
+                    break
+                release=known_through[nxt]+int(policy!="end")
             j=bisect_left(timestamps,release,lo=j+1)
             if policy=="restart":
                 while j<len(options) and options[j][1]<release:
@@ -146,12 +149,15 @@ def verification_rearm(rows,table):
             assert found==Counter(rep['block_counts'][d]),(key,d,found,rep['block_counts'][d])
             total+=1
         for name,q in rep["total"].items():
-            vals=[v[name] for v in byday.values()]
-            assert sum(vals)==q and sum(vals)-max(vals)==rep['without_largest'][name]
+            largest=max(sorted(byday),key=lambda d:byday[d][name])
+            assert largest==rep["largest_by_method"][name],(key,name,largest)
+            assert sum(v[name] for v in byday.values())==q
+            assert q-byday[largest][name]==rep['without_largest'][name]
     return total
 
 
 def check(root,horizons,armed):
+    from recount import read
     with localcontext() as ctx:
         ctx.prec=120
         rows=read(root)

@@ -27,6 +27,16 @@ responses with **known** starts. A fixed run of silence is not a known
 response. The cap concerns the analytic benchmark only. Apply the
 [family rule](../../tools/listener-family.md) separately.
 
+* `rule_out` excludes 80% power at 5% size for the named ideal
+  benchmark. In the adaptive case all other conditional observation
+  laws must agree at every identical past.
+* `no_uniform_guarantee` excludes a single test meeting both targets
+  under every permitted selection mechanism. This assumes 90% readability
+  in each equally likely cue direction, correct independent random
+  rechecks and retained flags. A [specific known pair](followup.md#keep-the-flag)
+  can be easier.
+* `inconclusive` means only that the count reaches the threshold.
+
 ## Repeat the calculation
 
 Tested locally with Python 3.12.14, NumPy 2.3.5, SciPy 1.16.3, xlrd 2.0.2,
@@ -53,7 +63,10 @@ to run just the numerical checks. Do not use Python optimization flags
 that suppress assertions. The reference [tests](test_controls.py)
 include endpoint equality, duplicate targets, a later donor, a busy
 interval, randomized thresholds, deliberate corruption of a Lean
-inequality and a numerical witness.
+inequality and a numerical witness. Review cases distinguish a uniform
+guarantee from a known pair, separate the two B exclusions, keep
+unknown and tied ends, and change one receipt field at a time. The
+source-credit test reads the local ledger when present.
 
 ## Inputs and scope
 
@@ -89,15 +102,21 @@ data are included and source terms stay with their respective holders.
 * `schedules.csv` contains per-day totals and a stress case removing the
   group with the largest hindsight count. `fixed_positive_time` counts
   time windows with a listed B start, irrespective of coda form.
-  `alternate.csv` separately compares an active-target exclusion and
-  rearming policies. Each column in its last row per policy removes
-  that method's own largest group. See `block_counts` for the common
-  group comparison. `report.json` additionally gives timing perturbations,
-  all-horizon maxima and mathematical certificates.
+  `alternate.csv` compares rearming rules with four screens. `none`
+  accepts all cues, `active` excludes a B active at issue, `onset_only`
+  excludes a B start from A onset through issue, and `quiet` excludes
+  either. Both intervals are closed. Each column in `without_largest`
+  omits its own largest block, breaking ties by earliest ID. Use
+  the chosen variant’s `block_counts` in `report.json` → `empirical`
+  → `renewal` for a common omission before dividing counts. The report also gives timing
+  perturbations, all-horizon maxima and mathematical certificates.
 * The [second reader](recount.py) verifies 896 counts including dynamic
   programming for interval selection. [verify_schedule.py](verify_schedule.py)
   checks the horizon sweep in reverse and the rearming count by jumping
-  to the next eligible trigger. [timing.py](timing.py) checks a continuum
+  to the next eligible trigger (40 variants × 15 blocks). A known onset
+  with an unknown end counts for every rule. End-dependent rules then
+  stop that stream, including when just one of several ties lacks an end.
+  [timing.py](timing.py) checks a continuum
   of shifts from both ends. [horizon.py](horizon.py) and [renew.py](renew.py)
   implement the post-count challenges.
 * [power.py](power.py) computes exact binomial tails. [adaptive.py](adaptive.py)
@@ -114,8 +133,16 @@ data are included and source terms stay with their respective holders.
   maximum disjoint with a start, the latter without the largest block,
   best common horizon count and distinct first starts with no horizon
   limit. Clock columns use 0, 20, 100, 250, 500 and 1,000 milliseconds.
-  Release columns follow `alternate.csv` first in full and then without
-  the largest block. Quarter-audit rows give 40 times the match
+  `schedule_details` gives the omitted block ID (`largest`), full and
+  reduced cue counts, and cues by date. `clock_omissions` pairs the
+  removed ID with the remaining count at each millisecond setting.
+  `earlier_end` follows the seven count columns of `alternate.csv`,
+  first in full and then without each column's largest block.
+  `renewal_details` records `largest_by_method` for every counter
+  and, under `total` and `without_largest`, the screened `cues`, all
+  `*_issues` forecast counts and any `*_stops`. For example, use
+  `primary/donor/active` → `total` → `end_issues` for the 974 forecasts
+  behind 642 starts. Quarter-audit rows give 40 times the match
   probability, number of endpoint configurations, upper probability,
   high endpoint count attaining it, lower probability, corresponding
   high endpoint count and lost-mass bound. Probabilities in fields
@@ -162,5 +189,8 @@ listener test. OpenAI Codex selected the design audit, wrote the
 protocol, numerical programs, proofs and text. An OpenResearch
 mathematical check on synthetic laws contributed the half-audit test,
 the neighboring-intercept calculation and the simple 614 witness.
-The independent computational routes are checks by software and agents
-on shared material. External scientific review is outstanding.
+The computational routes use shared material. [@abarsegov with OpenAI Codex](https://github.com/abarsegov/whales2human/blob/725b55fa717f5d00482a6f39001d9fe6c77d3e85/experiments/release-budget.md)
+independently checked the schedule counts and extended the recognition
+analysis. That linked work supplies the two-wait comparison in
+[the study](study.md#which-ends-start-the-wait). Its separate replays
+are outside `replay.py`. No new field observations were used.

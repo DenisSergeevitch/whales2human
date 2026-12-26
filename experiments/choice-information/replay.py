@@ -130,6 +130,10 @@ def empirical(root):
     return {"inventory":inv,"horizons":hor,"renewal":arm,"clock":clock},verify
 
 
+EMPIRICAL_KEYS=("schedules","schedule_details","clocks","clock_omissions",
+                "first_millis","earlier_end","renewal_details")
+
+
 def receipt(report):
     a=report["audits"]
     o=report["odds"]
@@ -142,17 +146,34 @@ def receipt(report):
     if 'empirical' in report:
         e=report["empirical"]
         out["schedules"]={}
+        out["schedule_details"]={}
         for k,v in e["inventory"].items():
             t=v["total"]
             g=e['horizons'][k]
             out["schedules"][k]=[t['windows'],t['responding'],t['oracle'],
                 v['without_largest']['oracle'],g['max_packed'],g['any_horizon_distinct']]
-        out["clocks"]={k:[z["n"] for z in v["grid"].values()] for k,v in e["clock"].items()}
+            out["schedule_details"][k]={
+                "largest":v["largest"], "cues":t["cues"],
+                "cues_without_largest":v["without_largest"]["cues"],
+                "cues_by_day":{d:row["cues"] for d,row in v["days"].items()},
+            }
+        out["clocks"]={}
+        out["clock_omissions"]={}
+        for k,v in e["clock"].items():
+            grid=v["grid"]
+            out["clocks"][k]=[grid[ms]["n"] for ms in sorted(grid,key=int)]
+            out["clock_omissions"][k]={ms:[z["largest"],z["without"]] for ms,z in grid.items()}
         out["first_millis"]={k:v["first_ms"] for k,v in e["clock"].items() if "first_ms" in v}
         out["earlier_end"]={}
+        out["renewal_details"]={}
         for k,v in e["renewal"].items():
             keys=("fixed","best_fixed","distinct","onset","end","end1","restart")
             out["earlier_end"][k]=[v[what][j] for what in ("total","without_largest") for j in keys]
+            detail={"largest_by_method":dict(v["largest_by_method"])}
+            for scope in ("total","without_largest"):
+                detail[scope]={j:n for j,n in v[scope].items()
+                               if j=="cues" or j.endswith(("_issues","_stops"))}
+            out["renewal_details"][k]=detail
     return out
 
 
@@ -169,8 +190,12 @@ def compute(tmp,root=None):
     data["audits"],meta["separate_recheck"]=missing(tmp)
     for k in (613,614,616,617,677,678,800,801):
         z=gate.screen(k)
-        ensure((z["adaptive_conditional_odds_11_over_9"]["status"]=="rule_out")==(k<614),
-               "Count screen")
+        audits=z["independent_match_with_90_percent_readable"]
+        for cell,n,status in ((z["adaptive_conditional_odds_11_over_9"],614,"rule_out"),
+                              (z["independent_match_50_to_55_percent"],617,"rule_out"),
+                              (audits["random_half_of_missing"],678,"no_uniform_guarantee"),
+                              (audits["random_quarter_of_missing"],801,"no_uniform_guarantee")):
+            ensure(cell["status"]==(status if k<n else "inconclusive"),"Count screen")
     return data,meta
 
 
@@ -208,7 +233,7 @@ def main():
     reduced=receipt(report)
     golden=json.loads((HERE/"expected.json").read_text())
     if args.data is None:
-        for k in ("schedules","clocks","first_millis","earlier_end"):
+        for k in EMPIRICAL_KEYS:
             del golden[k]
     ensure(reduced==golden,"Unexpected numerical or count result")
     args.out.mkdir(parents=True)

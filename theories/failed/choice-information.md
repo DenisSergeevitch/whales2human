@@ -75,20 +75,42 @@ subsequent activity. The 577 ceiling assumes an earlier nonfocal coda with the s
 count in the same bout, fixed issue times and one common length.
 Without that comparison the horizon sweep reaches **687**.
 
+## Which ends must a monitor recognize?
+
+In an [independent check](https://github.com/DenisSergeevitch/whales2human/pull/3315#issuecomment-8089564422),
+@abarsegov with OpenAI Codex recovered the schedule counts below and
+[compared two recognition rules](https://github.com/abarsegov/whales2human/blob/725b55fa717f5d00482a6f39001d9fe6c77d3e85/experiments/release-budget.md).
+The check took the 614 threshold as given. With B inactive at issue and the
+earlier comparison available, a half-second wait after a **scored**
+B allows at most **619** distinct answers. Waiting after **every** B,
+including calls outside a forecast, lowers the maximum to **585**.
+Issuing at the first eligible cue yields **602** and **567** respectively.
+Neither first-eligible policy reaches 614. These are limits on the
+archived timings. Detector latency remains unmeasured.
+
+The [full comparison](../../experiments/choice-information/study.md#which-ends-start-the-wait)
+also covers a one-second wait and replacing an unanswered forecast.
+Replacing it changes which A predicts B. An interrupted forecast cannot
+establish ten seconds of silence. Even with immediate release and
+hindsight, omitting 2 March 2015 leaves at most **416** answers.
+
 ## What to measure before opening a new batch
 
 1. **How soon can the next forecast be issued?** With the earlier comparison
    and B inactive at issue, reserving ten seconds gives 342 starts in
    634 windows. Releasing at the first answer's end gives 642 in 974.
-   One additional second for recognition leaves 533. Removing 2 March
-   2015 leaves 405 even with immediate release. This is a post-count
-   alternative design. End times may depend on form.
+   One additional second after a scored B leaves 533 in 854. Removing
+   2 March 2015 leaves 405 under immediate release and first-eligible
+   scheduling. Time recognition inside and outside forecasts. This alternative
+   was explored after counting. End times may depend on form.
 2. **Which labels were recovered?** In a separate independent experiment
    with known responses and 90% of forms readable in each cue direction,
    selection can hide the effect indefinitely. Under perfect independent
-   random rechecks of missing forms, the minimum is 678 responses for
-   half sampling or 801 for quarter sampling. Losing the audit flag can
-   destroy identification. The 90% is hypothetical.
+   random rechecks of missing forms, a single test guaranteeing both
+   error targets across all permitted selection mechanisms needs 678
+   responses for half sampling or 801 for quarter sampling. A known
+   pair of mechanisms [can be easier](../../experiments/choice-information/followup.md#keep-the-flag).
+   Losing the audit flag can destroy identification. The 90% is hypothetical.
 3. **Can a steward rule the design out using counts alone?** Run the
    [count screen](../../experiments/choice-information/README.md#start-with-a-blinded-count)
    only on an approved upper count. A larger count leaves the decision

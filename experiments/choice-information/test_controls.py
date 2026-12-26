@@ -152,6 +152,129 @@ class Controls(unittest.TestCase):
             with self.assertRaises(ValueError):formal.validate(damaged)
 
 
+class ReviewTests(unittest.TestCase):
+    def test_local_method_credit(self):
+        ledger=Path(__file__).resolve().parents[2]/"SOURCES.md"
+        if not ledger.exists():
+            self.skipTest("The source ledger requires a repository checkout")
+        text=ledger.read_text()
+        row=next(line for line in text.splitlines() if "| [T-3315 " in line)
+        credit=text.split("\n## S3315C ",1)[1].split("\n## ",1)[0]
+        self.assertIn("[S3315C](#s3315c-double-sampling)",row)
+        self.assertNotIn("S3263M",row+credit)
+        self.assertIn("Charles F. Manski",credit)
+        self.assertIn("10.1016/j.ijar.2004.10.006",credit)
+        self.assertIn("10.1017/pan.2016.6",credit)
+
+    def test_uniform_audit_shortfall(self):
+        # A known half-audit pair can be easy at 100 despite the uniform minimum.
+        null=hidden(F(1,2),0,F(1,2))
+        alt=hidden(F(11,20),F(1,10),F(1,2))
+        self.assertEqual(null[2],0)
+        self.assertGreater(1-(1-alt[2])**100,F(99,100))
+        audit="independent_match_with_90_percent_readable"
+        for key,n in [("random_half_of_missing",678),("random_quarter_of_missing",801)]:
+            for cap in (100,n-1,n):
+                result=gate.screen(cap)
+                cell=result[audit][key]
+                self.assertEqual(cell["shortfall"],n-cap)
+                self.assertEqual(cell["status"],"no_uniform_guarantee" if cap<n else "inconclusive")
+                self.assertIn("other conditional observation laws",result["interpretation"])
+                self.assertIn("selection mechanisms",result["interpretation"])
+
+    def both_readers(self,marks,screen):
+        from dataclasses import astuple
+        import verify_schedule as second
+        first=renew.local(marks,"primary",screen)
+        events,responses=second.independent_inputs([astuple(m) for m in marks],"primary","primary")
+        other=second.second_arm(events,responses,screen)
+        self.assertEqual(first,other)
+        return first
+
+    def test_separate_onset_screen(self):
+        screens=("none","active","onset_only","quiet")
+        # A starts at -2 and issues at 0. Both restrictions include equality.
+        for prior,expected in [(reply(2,-3,1),[1,0,1,0]),(reply(2,-2,-1),[1,1,0,0]),
+                               (reply(2,-3,0),[1,0,1,0]),(reply(2,0),[1,0,0,0])]:
+            with self.subTest(start=prior.start,end=prior.end):
+                g=[outside(1,0),prior,reply(3,2)]
+                self.assertEqual([self.both_readers(g,s)["end"] for s in screens],expected)
+        panel=renew.evaluate(g,{})
+        self.assertEqual({k.split("/")[-1] for k in panel},set(screens))
+
+    def test_unknown_and_tied_ends(self):
+        unknown=Mark("2016-04-24","test","rec","A",2,1,F(2),None,None,0,True)
+        known=reply(5,2,5)
+        for tied in ([unknown],[unknown,known],[known,unknown]):
+            g=[outside(1,1),*tied,outside(3,15),reply(4,16)]
+            totals=self.both_readers(g,"none")
+            for policy in ("fixed","onset"):
+                self.assertEqual((totals[policy],totals[policy+"_issues"],totals[policy+"_stops"]),(2,2,0))
+            for policy in ("end","end1","restart"):
+                self.assertEqual((totals[policy],totals[policy+"_issues"],totals[policy+"_stops"]),(1,1,1))
+            self.assertEqual(totals["distinct"],2)
+        g=[outside(1,1),reply(2,2,3),known,outside(3,4),reply(4,6)]
+        self.assertEqual(self.both_readers(g,"none")["end"],1)
+        self.assertEqual(self.both_readers([outside(1,4),unknown,known,reply(4,6)],"active")["end"],0)
+
+    def test_horizon_needs_only_onset(self):
+        from decimal import Decimal
+        import verify_schedule as second
+        rows=[("d","v","r","b",1,0,Decimal(-1),Decimal(0),None,4,True),
+              ("d","v","r","b",2,1,Decimal(2),None,None,0,True)]
+        table={"primary":dict(checked=1,max_packed=1,first_argmax_s=1.0,
+                              fixed={"10":dict(packed=1,distinct=1)},any_horizon_distinct=1)}
+        self.assertEqual(second.verification_horizons(rows,table),1)
+
+    @staticmethod
+    def empty_report():
+        return dict(empirical=dict(inventory={},horizons={},clock={},renewal={}),
+                    binomial={},audits=dict(half=[],quarter=[],impossible=[]),
+                    odds=dict(grid=dict(fails_through=613,passes_by=614,bounds={})))
+
+    def test_receipt_detects_single_field_changes(self):
+        from copy import deepcopy
+        import replay
+        g=[outside(1,1),reply(2,2)]
+        inventory=windows.totals(g)["primary"]
+        key="primary/primary/active"
+        report=self.empty_report()
+        e=report["empirical"]
+        e["inventory"]["primary"]=inventory
+        e["renewal"][key]=renew.evaluate(g,{})[key]
+        e["horizons"]["primary"]=dict(max_packed=1,any_horizon_distinct=1)
+        baseline=replay.receipt(report)
+        paths=[("inventory","primary","largest"),("inventory","primary","days",g[0].day,"cues"),
+               ("renewal",key,"largest_by_method","end"),("renewal",key,"largest_by_method","end_issues")]
+        for scope in ("total","without_largest"):
+            paths.append(("inventory","primary",scope,"cues"))
+            paths.append(("renewal",key,scope,"cues"))
+            for name in ("fixed","onset","end","end1","restart"):
+                paths.append(("renewal",key,scope,name+"_issues"))
+        for path in paths:
+            with self.subTest(field=path):
+                changed=deepcopy(report)
+                obj=changed["empirical"]
+                for field in path[:-1]:
+                    obj=obj[field]
+                self.assertIn(path[-1],obj)
+                value=obj[path[-1]]
+                obj[path[-1]]=value+1 if isinstance(value,int) else "2015-03-02"
+                self.assertNotEqual(replay.receipt(changed),baseline)
+
+    def test_clock_receipt_survives_sorted_json(self):
+        import json
+        import replay
+        grid={"20":dict(n=3,largest="d",without=2),"100":dict(n=4,largest="e",without=1)}
+        report=self.empty_report()
+        report["empirical"]["clock"]["test"]=dict(grid=grid)
+        original=replay.receipt(report)
+        self.assertEqual(original["clocks"]["test"],[3,4])
+        self.assertEqual(replay.receipt(json.loads(json.dumps(report,sort_keys=True))),original)
+        grid["100"]["largest"]="d"
+        self.assertNotEqual(replay.receipt(report),original)
+
+
 if __name__=="__main__":
     SDK=sys.argv[1] if len(sys.argv)>1 else None
     unittest.main(argv=sys.argv[:1],verbosity=2)

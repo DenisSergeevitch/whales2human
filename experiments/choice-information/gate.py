@@ -11,22 +11,27 @@ from power import best
 def screen(cap):
     if isinstance(cap,bool) or not isinstance(cap,int) or cap<0:
         raise ValueError("Use a nonnegative integer hard cap")
-    def decision(n):
+    def decision(n,shortfall_status="rule_out"):
         return {"benchmark_minimum":n, "shortfall":max(0,n-cap),
-                "status":"rule_out" if cap<n else "inconclusive"}
+                "status":shortfall_status if cap<n else "inconclusive"}
     result={
         "maximum_distinct_form_bits":cap,
         "adaptive_conditional_odds_11_over_9":decision(614),
         "independent_match_50_to_55_percent":decision(617),
         "independent_match_with_90_percent_readable":{
-            "random_half_of_missing":decision(678),
-            "random_quarter_of_missing":decision(801),
+            "random_half_of_missing":decision(678,"no_uniform_guarantee"),
+            "random_quarter_of_missing":decision(801,"no_uniform_guarantee"),
             "no_recovery":"indistinguishable in the worst case at any count",
         },
         "interpretation":(
-            "Separate synthetic channels. A shortfall rules out 80% power at 5% size only "
-            "under the named assumptions and a valid cap. Reaching a number does not certify "
-            "a field design. Shared events never count twice. Leave the batch sealed."
+            "Use a fixed or pathwise cap on distinct answers. For the adaptive odds bound, "
+            "all other conditional observation laws must agree at every identical past. "
+            "rule_out excludes 80% power at 5% size in the specified model. "
+            "For independent responses with known starts, equally likely cue directions, "
+            "90% readability in each direction, perfect independent random rechecks and "
+            "retained audit flags, no_uniform_guarantee excludes a single test "
+            "meeting both targets over all permitted selection mechanisms. A known pair can "
+            "be easier. Reaching a threshold is inconclusive. Leave the batch sealed."
         ),
     }
     if cap<=2500:

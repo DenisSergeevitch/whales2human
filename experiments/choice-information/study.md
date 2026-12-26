@@ -18,10 +18,10 @@ outcomes. Neither number describes an observed change in a whale.
 There is a useful way to recover opportunities for a future study.
 Stop reserving time once the first target coda ends. With the comparison
 available and no focal coda active at issue, the count goes from 342 to
-642. An extra second to recognize the target's end reduces it to 533.
-Without the largest date, immediate release gives only 405. Thus
-recognition delay and coverage need to be measured before deciding
-whether this alternative is worth a new encounter.
+642. An extra second to recognize the scored target's end reduces it
+to 533. Without the largest date, immediate release gives only 405.
+[Which ends require recognition](#which-ends-start-the-wait) matters
+even at half a second.
 
 ## Why count returns before asking what they sound like?
 
@@ -143,9 +143,8 @@ instead gives 1,199. The result depends on what a labelled role means.
   seconds. Use the earlier donor and exclude B active at issue. This
   yields 642 listed starts in 974 issued forecasts, compared to 342
   in 634 under fixed reservation. Requiring a whole new A after
-  release plus a second leaves 413. Rejecting any B start since A
-  began leaves 429 with immediate end release. These are alternatives
-  proposed after seeing the counts.
+  release plus a second leaves 413. These are alternatives proposed
+  after seeing the counts.
 * **Repeated windows.** Counting each different first return once gives
   an upper limit of 660 for that active-screened donor schedule.
   It exceeds 642 because an ongoing window that will stay empty can
@@ -153,6 +152,59 @@ instead gives 1,199. The result depends on what a labelled role means.
   at 0 and 5 seconds and the only B at 11, the first ten-second
   reservation blocks the second. Counting overlapping forecasts as
   independent chances to read the same target would inflate the evidence.
+
+### Separate exclusions at issue
+
+The [plan](plan.md#review-clarification-on-26-december-2026) described
+two exclusions. The first implementation applied the onset exclusion
+on top of the active exclusion in `quiet`. We kept that combined column
+and reran the onset exclusion alone in both readers.
+
+| Exclude a cue if… | Screen | Cues | First eligible, immediate release at B end | Distinct possible answers |
+|---|---|---:|---:|---:|
+| B is active at issue, including either endpoint | `active` | 1,633 | 642 / 974 | 660 |
+| B starts anywhere from A onset through issue, inclusive | `onset_only` | 1,330 | 429 / 738 | 444 |
+| Either condition holds | `quiet` | 1,330 | 429 / 738 | 444 |
+
+The table uses the primary grouping and earlier comparison. Within each
+of the ten grouping and comparison combinations, the last two screens
+gave identical counts. They can differ if B starts before A and lasts through issue.
+Conversely a B starting during A and ending before issue passes the
+active screen alone. A known first onset with an unknown end still
+counts. Only rules needing that end stop the stream after that answer.
+
+### Which ends start the wait?
+
+[@abarsegov's independent check](https://github.com/DenisSergeevitch/whales2human/pull/3315#issuecomment-8089564422)
+with OpenAI Codex used the same archived clocks and role proxies. It
+recovered 342 / 634 under ten-second reservation, 642 / 974 at immediate
+release, 533 / 854 after one extra second and 660 distinct candidates.
+The [analysis, proof and replays](https://github.com/abarsegov/whales2human/blob/725b55fa717f5d00482a6f39001d9fe6c77d3e85/experiments/release-budget.md)
+take our 614 requirement as given. The extension compares a hold after
+a scored answer with the same hold after **every** B, even one outside
+an active forecast. Both use the 1,633-cue `active` row above.
+
+| Wait | First eligible after scored B | Hindsight maximum | First eligible after every B | Hindsight maximum |
+|---|---:|---:|---:|---:|
+| 0 s | 642 | 660 | 642 | 660 |
+| 0.5 s | 602 | 619 | 567 | 585 |
+| 1 s | 533 | 547 | 421 | 439 |
+
+The first rule reserves an answered interval through the scored end
+plus the hold. The second also requires enough time since the last B
+end at each issue. Maximizing the count with future timings, the last
+holds compatible with 614 are about **550.1 ms** and **357.9 ms**
+respectively. At 551 ms for scored B and 358 ms for every B, only 613 fit.
+Equality at the exact boundary allows release. This precision describes the
+tables. No detector was timed. Without 2 March 2015 the immediate
+first-eligible count is 405 and even the hindsight maximum is 416.
+
+Replacing an open, unanswered forecast at a newer eligible cue can
+reach these maxima on the listed streams. At 0.5 s after scored B,
+804 of 1,572 forecasts were superseded. For 86 of the 602 targets
+also caught by the first-eligible rule, a different A supplies the
+prediction. Such interruptions cannot count as verified absences.
+This changes the question and leaves the fixed-window result intact.
 
 The end-dependent counts are descriptive. If a response's form changes
 its duration or the future schedule, the observed count is not a hard cap
@@ -195,11 +247,15 @@ estimate 90% coverage on the recordings.
 1. Ask only for a steward-approved upper count of distinct, answerable
    form opportunities and the corresponding count without the dominant
    encounter. [The count screen](gate.py) requires no labels. An
-   insufficient cap rules out the corresponding benchmark. A larger
-   cap leaves the question open.
+   audit shortfall excludes a uniform guarantee. For a
+   [known pair of mechanisms](followup.md#keep-the-flag), 100 responses
+   can already give over 99% power. Reaching a threshold leaves the
+   question open.
 2. Freeze how soon a forecast can start again. Require a measured
-   end-recognition delay and keep each B target unique. Do not choose a
-   window by looking at held-out starts.
+   end-recognition delay inside and outside active forecasts. Specify
+   which ends start the wait, keep each B target unique and log
+   interruptions separately. Do not choose a window by looking at
+   held-out starts.
 3. Preselect the recipient and the earlier comparison. Verify source,
    echoes, arrival, history and follow-up. Separate missing starts from
    missing forms. If the latter can be recovered, retain a random blind

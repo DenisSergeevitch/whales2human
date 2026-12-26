@@ -322,3 +322,20 @@ clock-only comparison ignores the coverage, identity and arrival
 screens even after this restriction. Never turn an unlabelled interval
 into evidence of silence. Explicitly test any apparent gain without
 the largest date. No response forms are scored.
+
+### Review clarification on 26 December 2026
+
+The text above is unchanged. The [first implementation](https://github.com/astandrik/whales2human/blob/2b13d6caacc007ff6ea77f1e71ea8ba95f848e2c/experiments/choice-information/renew.py#L37-L40)
+combined the two exclusions in `quiet`. After review we retained
+`none`, `active` and `quiet` for comparison and added `onset_only`
+for the separate onset exclusion as written. Both readers report
+all four variants. A B spanning the whole A-to-issue interval passes
+`onset_only` if it began before A and no other B starts by issue.
+A known onset with an unknown end counts once. If any row tied there
+lacks an end, stop only the end-dependent policies after scoring that
+onset. The active screen uses the known span, including the onset
+itself even when no end is known. It cannot certify actual inactivity.
+
+The [two recognition holds](study.md#which-ends-start-the-wait)
+come from @abarsegov's follow-up after publication and are separate
+from the original protocol.

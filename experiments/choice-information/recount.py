@@ -113,9 +113,14 @@ def verify(root, inventory):
                 for col,v in zip(names,values):
                     assert report['days'][day][col]==v, (mode,day,col,v,report['days'][day][col])
                     total+=1
-            blocks=Counter()
+            blocks=defaultdict(Counter)
             for day,vals in daily.items():
                 group="2015-03-31+2015-04-01" if day in ('2015-03-31','2015-04-01') else day
-                blocks[group]+=vals[5]
-            assert sum(blocks.values())-max(blocks.values())==report['without_largest']['oracle']
+                blocks[group].update(dict(zip(names,vals)))
+            largest=max(sorted(blocks),key=lambda d:blocks[d]["oracle"])
+            assert largest==report["largest"]
+            for name in names:
+                value=sum(block[name] for block in blocks.values())
+                assert value==report["total"][name]
+                assert value-blocks[largest][name]==report["without_largest"][name]
         return {"rows":len(marks),"comparisons":total,"modes":len(inventory),"xls_reader":"xlrd "+xlrd.__version__}

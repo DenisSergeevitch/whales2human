@@ -55,7 +55,13 @@ For \(a=.5\), choose \(h_0=0\) and \(h_1=.10\).
 | Alternative | .45 | .45 | .05 | 0 | .05 |
 
 Each pooled law is (.50, .45, .05). No number of independent trials
-can separate them. With the flag and \(a>0\), the population value
+can separate them. For this **known pair** with the flag, rejecting
+on at least one audited match has size zero and power
+\(1-.95^{100}\approx .9941\) at 100 responses. Other permitted nulls
+can yield audited matches. The 678 threshold concerns one test meeting
+both error targets uniformly over the class.
+
+With the flag and \(a>0\), the population value
 \(q=P(V+)+P(A+)/a\) is identified. For no audit the sharp boundary
 is \(d\le m\). At or below it, the worst-case power of the best
 size-.05 test is .05 at every count. A coin toss attains that power.
