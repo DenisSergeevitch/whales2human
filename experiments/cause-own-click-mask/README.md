@@ -1,36 +1,40 @@
 # Own-click masking as a natural experiment · replay
 
-Result page: [theories/failed/own-click-mask.md](../../theories/failed/own-click-mask.md) · plan: [plan.md](plan.md) (committed before the score, notes settled while coding added before scoring)
+Result page: [theories/failed/own-click-mask.md](../../theories/failed/own-click-mask.md) · plan: [plan.md](plan.md) (committed before the score, two coding notes added before scoring)
 
 ## Input
 
-[S19A](../../SOURCES.md#s19a-retagged-deployment) `dswp-2014-2016-retagged-maor-2025.csv`, SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856` (listed in [inputs.sha256](../inputs.sha256)). The scorer checks the hash and stops if it differs. Keep the file outside the repository.
+[S19A](../../SOURCES.md#s19a-retagged-deployment) `dswp-2014-2016-retagged-maor-2025.csv`, SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856` (listed in [inputs.sha256](../inputs.sha256)). Keep the file outside the repository. `$D` is the folder that holds it. `posthoc2.py` and `check3.py` also read [deployments.csv](../behaviour-labels/deployments.csv) of T-1632 from this repository.
 
 ## Commands
 
-```sh
-python3 -I experiments/cause-own-click-mask/score.py   --csv PATH/dswp-2014-2016-retagged-maor-2025.csv --out experiments/cause-own-click-mask/score.txt    # about 1 min
-python3 -I experiments/cause-own-click-mask/check.py   --csv PATH/dswp-2014-2016-retagged-maor-2025.csv --out experiments/cause-own-click-mask/check.txt    # independent recount
-python3 -I experiments/cause-own-click-mask/posthoc.py --csv PATH/dswp-2014-2016-retagged-maor-2025.csv --out experiments/cause-own-click-mask/posthoc.txt  # post hoc, chosen after the score
-```
-
-Each program writes its own output file. Expected key lines:
-
-- `score.txt`: `cases 673 dates 14 tags 20 C=1 331 sum p_hat 335.94`, `A1 R = 0.985`, `A2 pass=False (min p 0.0002)`, `OUTCOME MH risk difference +0.0485`, `F copy excess E = +0.0252`, `F MDE = 0.1533  verdict = too weak`, `STAGE 5 found passes: False`.
-- `check.txt` (separately written with the `csv` module, own permutation and bootstrap seeds): the same 673 / 331 / 335.94, R 0.985, A2 differences +1.0226 and −0.1265 (p 0.0005 and 0.0040), RD +0.0485, E +0.0252, MDE 0.1503 → too weak, placebo −0.1455. Permutation p values and the bootstrap SE differ slightly because the random draws differ. No verdict changes.
-
-### Post hoc after review
+Python 3 with NumPy and pandas. The three `check` programs need only the standard library. Each program writes its own output file, and a second run gives the same bytes.
 
 ```sh
-python3 -I experiments/cause-own-click-mask/check2.py  --csv PATH/dswp-2014-2016-retagged-maor-2025.csv --out experiments/cause-own-click-mask/check2.txt   # widened recount, about 2 min
+C="$D/dswp-2014-2016-retagged-maor-2025.csv"; X=experiments/cause-own-click-mask
+python3 -I $X/score.py    --csv "$C" --out $X/score.txt     # planned score, about 1 min
+python3 -I $X/check.py    --csv "$C" --out $X/check.txt     # recount from the plan
+python3 -I $X/posthoc.py  --csv "$C" --out $X/posthoc.txt   # post hoc, after the score
+python3 -I $X/check2.py   --csv "$C" --out $X/check2.txt    # post hoc, after the first review
+python3 -I $X/posthoc2.py --csv "$C" --out $X/posthoc2.txt  # post hoc, after the second review, about 2 min
+python3 -I $X/check3.py   --csv "$C" --out $X/check3.txt    # recount of posthoc2
 ```
 
-The reviewer found that `check.py` rechecked only part of the verdict. `check2.py` is again written separately from `score.py`. It recomputes A1 with its interval and the mark bins, all six A2 covariates, the outcome with its interval and one-sided p, E with its interval, the MDE, the placebo with its interval and the found flag. It does this for the primary run, the development and later dates, the run without 2015-03-02, both shared-mark variants and both windows. It adds a date-clustered interval for the type gap: `date-clustered prior gap -0.1265 CI -0.2258 +0.0148`. That interval includes zero, which weakens the A2 failure (see the result page). Every planned verdict is reproduced (`found passes: False` in all eight runs). `check.txt` is kept unchanged.
+| Output | What it holds | Lines to look for |
+| --- | --- | --- |
+| [score.txt](score.txt) | The planned score. **The verdict comes from here.** | `cases 673 dates 14 tags 20 C=1 331 sum p_hat 335.94`, `A1 R = 0.985`, `A2 pass=False (min p 0.0002)`, `OUTCOME MH risk difference +0.0485`, `F MDE = 0.1533  verdict = too weak`, `STAGE 5 found passes: False` |
+| [check.txt](check.txt) | First recount, with the `csv` module and its own draws | 673, 331, 335.94, both A2 gaps, +0.0485, +0.0252 |
+| [posthoc.txt](posthoc.txt) | A2 with 10 and 20 bands, a regression, cases needed | `about 10406 (37 times this sample)` |
+| [check2.txt](check2.txt) | Wider recount: every planned gate for eight runs. It resamples whole dates for the **type gap only** | `date-clustered prior gap -0.1265 CI -0.2258 +0.0148` |
+| [posthoc2.txt](posthoc2.txt) | Both A2 gaps with whole dates resampled, the centre of the shuffled values, copy excess by collision, a made-up table with merged near misses, disputed credits, attachment | `o_n    planned statistic +1.0226 (+0.5436 to +1.5395)`, `prior  planned statistic -0.1265 (-0.2390 to +0.0249)` |
+| [check3.txt](check3.txt) | Recount of posthoc2, and the planned gates with one tag per date | `n planned +1.0226, dates resampled +0.5715 to +1.5133`, `found passes: False` three times |
 
-## What a reader can repeat by hand
+`check.py` and `check2.py` share no code with `score.py`. `check3.py` takes cases and planned gates from `check2.py`. Intervals and p values of the recounts differ a little because the random draws differ. No verdict differs.
 
-Every rule and constant is in the plan. No manual decision enters. The recount does not apply the duplicate/echo exclusion, because the scorer excluded 0 rows by that rule.
+## Known differences and faults
 
-## Change before the first committed output
-
-On the first run the permutation blocks were listed in `set` order. Python randomizes string hashing per process, so the permutation p values changed between runs, by up to 0.018 (second decimal). The blocks are now sorted. Only permutation p values moved (for example A2 `o_dur` 0.1692 → 0.1514). No gate or verdict changed. The output committed is from the sorted version. The unsorted output was not kept, so this rests on the values quoted here.
+- **Permutation.** `score.py` shuffles collision labels inside band and date, while the statistic is weighted over bands only. So the shuffled values do not centre on zero, and the covariate `later` always gives p = 1.0000. The scorer stays as planned. `posthoc2.txt`, part B, gives the centre and p values measured from it.
+- **10 ms window.** One overlap has 91 of 152 shifts colliding in `score.py` and 92 in `check2.py`, a rounding tie at exactly 10 ms. The limit between two bands is 0.6, or 91.2 shifts. This moves three A2 differences in the third decimal. *(Corrected 26 December 2026: an earlier version blamed a chance of exactly 0.4, which no overlap has.)*
+- **Duplicates.** The recounts do not apply the duplicate and echo rule, because the scorer excluded no row by it.
+- **Before the first committed output.** On the first run the permutation blocks were listed in `set` order, which changes between runs. The blocks are now sorted. By our notes only permutation p values moved, by up to 0.018 (A2 `o_dur` 0.1692 → 0.1514), and no gate changed. The unsorted output was not kept, so this cannot be checked.
+- **Plan.** It says that S19A has 13 dates without sw133b. There are 14, since sw133a has the same date. Its ceiling for F is too low ([why](../../theories/failed/own-click-mask.md#how-much-room-is-there-for-an-effect)).
