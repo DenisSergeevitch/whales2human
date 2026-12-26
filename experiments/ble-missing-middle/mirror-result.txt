@@ -1,0 +1,38 @@
+Spherical witness, position of source then image in array basis (m)
+-5.156161 3.592424 7.778720
+2.319825 11.063740 -14.704779
+Receiver depths m 4.911036 4.756665 4.722145 source depth m 12.421943
+Tilt away from nominal up, degrees 73.824 140.269
+Path differences from forward calculation in samples (01 04 14)
+45.50487 1.49513 -44.00973
+-9.49513 -41.50487 -32.00973
+H0 peaks, then predicted sample nearest each fitted front for channels 0 1 4
+9707902 9709834
+9708158 9708204 9708159 dB over background 29.63 34.37 30.48 dB vs peak 8.22 9.50 11.57 at least 16x 1 1 1
+9709578 9709569 9709536 dB over background -16.05 -13.83 -12.71 dB vs peak -31.40 -30.37 -27.09 at least 16x 0 0 0
+H0 halfwidth 128 time pairs 0 none
+H0 halfwidth 256 time pairs 4095 maximin 1.000000 = 0.00 dB at offsets 255 0
+H0 halfwidth 384 time pairs 23595 maximin 1.000000 = 0.00 dB at offsets 255 0
+Spare columns: rows hits outside among hits. Then within three / mean absolute error for own, preceding, next
+383 344 19  234/10.6084  165/12.5331  168/12.5172
+145 142 1  122/6.0232  65/7.7654  65/7.6631
+Focal joint hits 1 1
+3k inverted -23.3600 -31.4063
+3k unchanged -90.9944 -21.5562
+3k early -55.8928 -16.3699
+3k late -8.6241 -33.1360
+table prediction -23.0913 -31.5953
+other prediction -29.6842 -34.4023
+5k inverted -23.3584 -31.3357
+static opposite signs -31.4161 52.3503
+static opposite signs 54.5797 -35.2966
+Hz width event, best at H0 peak, alternative at peak, exact fitted times
+3000 256 1 0.68216 0.51624 0.43099
+3000 256 2 0.61203 0.57278 0.67796
+3000 512 1 0.76137 0.71710 0.35632
+3000 512 2 0.50160 0.45451 0.58564
+Hz width event, best at H0 peak, alternative at peak, exact fitted times
+5000 256 1 0.54983 0.33174 0.20947
+5000 256 2 0.54563 0.40167 0.07897
+5000 512 1 0.70088 0.51562 0.19569
+5000 512 2 0.47292 0.32848 0.23931
