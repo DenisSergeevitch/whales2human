@@ -1,0 +1,79 @@
+Nonfinite click rows {}
+sw19_241a rows/unique/windows 168025 168025 55144 depth n/med/p90 683.000 0.526 1.209
+sw19_241b 91942 missing minutes
+secondary sw19_241b rows/unique/windows 91942 91942 53219 depth n/med/p90 676.000 0.516 1.283
+sw19_244a 0 missing clicks
+sw19_245a rows/unique/windows 63166 63166 32961 depth n/med/p90 488.000 0.254 0.946
+sw19_248a 31985 missing minutes
+secondary sw19_248a rows/unique/windows 31985 31985 25756 depth n/med/p90 316.000 0.584 1.320
+sw19_248b rows/unique/windows 261046 261046 56906 depth n/med/p90 964.000 0.361 1.016
+sw19_255b rows/unique/windows 130500 130500 36076 depth n/med/p90 512.000 0.532 1.239
+sw19_255c rows/unique/windows 105481 105481 18314 depth n/med/p90 347.000 0.559 1.470
+sw19_259a rows/unique/windows 54580 54580 15637 depth n/med/p90 210.000 0.484 1.098
+sw19_259b rows/unique/windows 155863 155863 49484 depth n/med/p90 728.000 0.299 1.021
+Primary
+241a 241b field simultaneous 1254 exposure +/-/? 126 1128 0 max bound km 2.036 >=4 0
+abstain
+244a 245a range simultaneous 632 exposure +/-/? 80 552 0 max bound km 23.558 >=4 62
+abstain
+255b 255c range simultaneous 492 exposure +/-/? 17 475 0 max bound km 5.283 >=4 16
+separated shift 0 bins 16 opportunities 7 real/reverse 0/0 starts 273 real/reverse 0/0 delay NA
+ exposure + equal-phase 0 bins 14 opportunities 6 real/reverse 0/0 starts 268 real/reverse 0/0 delay NA
+ exposure + equal-phase 1 bins 2 opportunities 1 real/reverse 0/0 starts 5 real/reverse 0/0 delay NA
+unknown shift 0 bins 476 opportunities 149 real/reverse 0/0 starts 4334 real/reverse 0/0 delay NA
+ exposure + equal-phase 0 bins 1 opportunities 0 real/reverse 0/0 starts 0 real/reverse 0/0 delay NA
+ exposure - equal-phase 0 bins 392 opportunities 117 real/reverse 0/0 starts 3508 real/reverse 0/0 delay NA
+ exposure - equal-phase 1 bins 83 opportunities 32 real/reverse 0/0 starts 826 real/reverse 0/0 delay NA
+separated shift -5 bins 16 opportunities 7 real/reverse 0/0 starts 277 real/reverse 0/0 delay NA
+unknown shift -5 bins 476 opportunities 150 real/reverse 0/0 starts 4261 real/reverse 0/0 delay NA
+separated shift -1 bins 16 opportunities 7 real/reverse 0/0 starts 275 real/reverse 0/0 delay NA
+unknown shift -1 bins 476 opportunities 151 real/reverse 0/0 starts 4312 real/reverse 0/0 delay NA
+separated shift -0.11 bins 16 opportunities 7 real/reverse 0/0 starts 273 real/reverse 0/0 delay NA
+unknown shift -0.11 bins 476 opportunities 149 real/reverse 0/0 starts 4322 real/reverse 0/0 delay NA
+separated shift 0.11 bins 16 opportunities 7 real/reverse 0/0 starts 273 real/reverse 0/0 delay NA
+unknown shift 0.11 bins 476 opportunities 149 real/reverse 0/0 starts 4342 real/reverse 0/0 delay NA
+separated shift 1 bins 16 opportunities 7 real/reverse 0/0 starts 271 real/reverse 0/0 delay NA
+unknown shift 1 bins 476 opportunities 149 real/reverse 0/0 starts 4349 real/reverse 0/0 delay NA
+separated shift 5 bins 16 opportunities 6 real/reverse 0/0 starts 261 real/reverse 0/0 delay NA
+unknown shift 5 bins 476 opportunities 149 real/reverse 0/0 starts 4388 real/reverse 0/0 delay NA
+259a 259b unknown simultaneous 300 exposure +/-/? 0 300 0 max bound km 0.000 >=4 0
+unknown shift 0 bins 300 opportunities 145 real/reverse 0/1 starts 6515 real/reverse 0/1 delay NA
+ exposure - equal-phase 0 bins 151 opportunities 66 real/reverse 0/1 starts 3212 real/reverse 0/1 delay NA
+ exposure - equal-phase 1 bins 149 opportunities 79 real/reverse 0/0 starts 3303 real/reverse 0/0 delay NA
+unknown shift -5 bins 300 opportunities 142 real/reverse 0/0 starts 6469 real/reverse 0/0 delay NA
+unknown shift -1 bins 300 opportunities 144 real/reverse 0/0 starts 6501 real/reverse 0/0 delay NA
+unknown shift -0.11 bins 300 opportunities 145 real/reverse 0/1 starts 6505 real/reverse 0/1 delay NA
+unknown shift 0.11 bins 300 opportunities 145 real/reverse 0/1 starts 6523 real/reverse 0/1 delay NA
+unknown shift 1 bins 300 opportunities 145 real/reverse 0/1 starts 6529 real/reverse 0/1 delay NA
+unknown shift 5 bins 300 opportunities 145 real/reverse 0/0 starts 6516 real/reverse 0/0 delay NA
+248a 248b one-whale simultaneous 563 exposure +/-/? 42 521 0 max bound km 0.000 >=4 0
+abstain
+Exposure equal-phase 0 field minus separated excess abstain
+Exposure equal-phase 1 field minus separated excess abstain
+Secondary only: substitute S160W minutes for missing minutes
+241a 241b field simultaneous 1254 exposure +/-/? 126 1128 0 max bound km 2.036 >=4 0
+field shift 0 bins 1254 opportunities 611 real/reverse 66/10 starts 26806 real/reverse 940/18 delay q10/50/90 -0.5999 -0.0558 0.3078
+ exposure + equal-phase 0 bins 66 opportunities 28 real/reverse 1/0 starts 1322 real/reverse 18/0 delay q10/50/90 -0.1032 -0.1018 -0.0998
+ exposure + equal-phase 1 bins 60 opportunities 36 real/reverse 0/0 starts 1675 real/reverse 0/0 delay NA
+ exposure - equal-phase 0 bins 566 opportunities 271 real/reverse 24/4 starts 12167 real/reverse 273/9 delay q10/50/90 -0.5162 -0.1235 0.2956
+ exposure - equal-phase 1 bins 562 opportunities 276 real/reverse 41/6 starts 11642 real/reverse 649/9 delay q10/50/90 -0.6007 0.0200 0.3130
+ delete dive 34 of 34 0.08376 0.09722
+field shift -5 bins 1254 opportunities 604 real/reverse 0/0 starts 26771 real/reverse 0/0 delay NA
+field shift -1 bins 1254 opportunities 611 real/reverse 31/7 starts 26776 real/reverse 417/9 delay q10/50/90 -0.9799 -0.9239 -0.2864
+field shift -0.11 bins 1254 opportunities 611 real/reverse 66/10 starts 26806 real/reverse 940/17 delay q10/50/90 -0.7099 -0.1658 0.1978
+field shift 0.11 bins 1254 opportunities 611 real/reverse 68/10 starts 26821 real/reverse 948/17 delay q10/50/90 -0.4928 0.0496 0.4177
+field shift 1 bins 1254 opportunities 610 real/reverse 51/12 starts 26860 real/reverse 620/15 delay q10/50/90 -0.1806 0.7936 0.9449
+field shift 5 bins 1254 opportunities 607 real/reverse 0/0 starts 27224 real/reverse 0/0 delay NA
+248a 248b one-whale simultaneous 563 exposure +/-/? 42 521 0 max bound km 0.000 >=4 0
+one-whale shift 0 bins 563 opportunities 375 real/reverse 166/112 starts 23504 real/reverse 4910/264 delay q10/50/90 -0.9908 -0.9297 -0.8752
+ exposure + equal-phase 1 bins 42 opportunities 24 real/reverse 5/6 starts 1521 real/reverse 8/12 delay q10/50/90 -0.6939 -0.2866 -0.2229
+ exposure - equal-phase 0 bins 6 opportunities 4 real/reverse 2/2 starts 271 real/reverse 48/2 delay q10/50/90 -0.9675 -0.8880 -0.8874
+ exposure - equal-phase 1 bins 515 opportunities 347 real/reverse 159/104 starts 21712 real/reverse 4854/250 delay q10/50/90 -0.9909 -0.9300 -0.8753
+one-whale shift -5 bins 563 opportunities 373 real/reverse 3/5 starts 20311 real/reverse 7/8 delay q10/50/90 -0.2742 0.0111 0.7209
+one-whale shift -1 bins 563 opportunities 375 real/reverse 12/58 starts 22874 real/reverse 18/118 delay q10/50/90 -0.7822 -0.5918 0.8086
+one-whale shift -0.11 bins 563 opportunities 375 real/reverse 64/100 starts 23406 real/reverse 1290/222 delay q10/50/90 -0.9960 -0.9878 -0.9793
+one-whale shift 0.11 bins 563 opportunities 375 real/reverse 263/130 starts 23602 real/reverse 8579/302 delay q10/50/90 -0.9710 -0.8789 -0.7704
+one-whale shift 1 bins 563 opportunities 375 real/reverse 374/154 starts 23685 real/reverse 12739/395 delay q10/50/90 -0.1983 -0.0418 0.1088
+one-whale shift 5 bins 563 opportunities 373 real/reverse 4/12 starts 21934 real/reverse 11/17 delay q10/50/90 -0.0369 -0.0318 0.8234
+Exposure equal-phase 0 field minus separated excess 0.03571
+Exposure equal-phase 1 field minus separated excess 0.00000

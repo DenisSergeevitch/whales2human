@@ -1,4 +1,7 @@
 # Reproduce the findings
+
+[T-3596 · Overlapping Norwegian tags leave just seven distant minutes with two eligible trains](norway-overlap/README.md) · [Plan](norway-overlap/plan.md) · [Output](norway-overlap/result.txt). Across 2,678 simultaneous minutes, 78 include evidence of separation by at least 4 km. Seven offer trains on both tags with zero matches. The secondary clock gives 66/611 matches versus 10/611 reversed.
+
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
 **Inputs.** [`tools/originals.py`](../tools/originals.md) fetches the original files that a study pins, for example `python3 tools/originals.py get "$D" experiments/duet` ([#3093](https://github.com/DenisSergeevitch/whales2human/pull/3093)).
