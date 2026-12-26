@@ -1,0 +1,5 @@
+archive, places of the two landers: 89 m apart
+two-whales-1.csv, 28 October to 16 November: 142 whales on 8 days; shift 240 m, 95% 184 to 362
+two-whales-1.csv, to 4 November: 128 whales on 6 days; shift 244 m, 95% 199 to 394
+twtheir-whales-1.csv, 28 October to 16 November: 146 whales on 8 days; shift 224 m, 95% 200 to 269
+twtheir-whales-1.csv, to 4 November: 137 whales on 6 days; shift 223 m, 95% 201 to 258

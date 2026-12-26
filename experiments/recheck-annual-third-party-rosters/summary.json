@@ -1,0 +1,200 @@
+{
+  "date_exclusive": {
+    "calendar_years": 6,
+    "counts": {
+      "agreement": 1241,
+      "both_nomination_tie": 2,
+      "direct_nomination_tie": 1,
+      "direct_win": 220,
+      "indirect_nomination_tie": 905,
+      "indirect_win": 403,
+      "profile_support": 7712,
+      "target_tie": 1
+    },
+    "delete_dominant": 0.541994108,
+    "delete_dyad": [
+      0.534801848,
+      0.555274393
+    ],
+    "delete_year": [
+      0.403081253,
+      0.691405771
+    ],
+    "direct": 0.549180933,
+    "dominant_case_count": 162,
+    "indirect": 0.450819067,
+    "scored": 624,
+    "unique_focal_dyads": 237,
+    "verdict": "direction_unresolved",
+    "years": {
+      "2007": {
+        "direct": null,
+        "focals": 0,
+        "profile_support": 360
+      },
+      "2008": {
+        "agreement": 308,
+        "direct": 0.122506419,
+        "direct_win": 42,
+        "focals": 14,
+        "indirect_nomination_tie": 216,
+        "indirect_win": 248,
+        "profile_support": 1361
+      },
+      "2009": {
+        "agreement": 118,
+        "both_nomination_tie": 2,
+        "direct": 0.822222222,
+        "direct_nomination_tie": 1,
+        "direct_win": 19,
+        "focals": 5,
+        "indirect_nomination_tie": 493,
+        "indirect_win": 24,
+        "profile_support": 2763
+      },
+      "2010": {
+        "agreement": 645,
+        "direct": 0.568339002,
+        "direct_win": 66,
+        "focals": 14,
+        "indirect_nomination_tie": 187,
+        "indirect_win": 79,
+        "profile_support": 2442,
+        "target_tie": 1
+      },
+      "2014": {
+        "direct": null,
+        "focals": 0,
+        "profile_support": 252
+      },
+      "2015": {
+        "agreement": 170,
+        "direct": 0.683656088,
+        "direct_win": 93,
+        "focals": 13,
+        "indirect_nomination_tie": 9,
+        "indirect_win": 52,
+        "profile_support": 534
+      }
+    }
+  },
+  "main": {
+    "calendar_years": 6,
+    "counts": {
+      "agreement": 1291,
+      "both_nomination_tie": 6,
+      "direct_nomination_tie": 1,
+      "direct_win": 224,
+      "indirect_nomination_tie": 1268,
+      "indirect_win": 425,
+      "profile_support": 7269,
+      "target_tie": 1
+    },
+    "delete_dominant": 0.538760004,
+    "delete_dyad": [
+      0.531687228,
+      0.551753543
+    ],
+    "delete_year": [
+      0.399129981,
+      0.689887126
+    ],
+    "direct": 0.546066313,
+    "dominant_case_count": 170,
+    "indirect": 0.453933687,
+    "scored": 650,
+    "unique_focal_dyads": 245,
+    "verdict": "direction_unresolved",
+    "years": {
+      "2007": {
+        "direct": null,
+        "focals": 0,
+        "profile_support": 360
+      },
+      "2008": {
+        "agreement": 332,
+        "direct": 0.114603874,
+        "direct_win": 43,
+        "focals": 15,
+        "indirect_nomination_tie": 222,
+        "indirect_win": 267,
+        "profile_support": 1311
+      },
+      "2009": {
+        "agreement": 124,
+        "both_nomination_tie": 6,
+        "direct": 0.822222222,
+        "direct_nomination_tie": 1,
+        "direct_win": 19,
+        "focals": 5,
+        "indirect_nomination_tie": 846,
+        "indirect_win": 24,
+        "profile_support": 2400
+      },
+      "2010": {
+        "agreement": 665,
+        "direct": 0.563783069,
+        "direct_win": 69,
+        "focals": 15,
+        "indirect_nomination_tie": 191,
+        "indirect_win": 82,
+        "profile_support": 2412,
+        "target_tie": 1
+      },
+      "2014": {
+        "direct": null,
+        "focals": 0,
+        "profile_support": 252
+      },
+      "2015": {
+        "agreement": 170,
+        "direct": 0.683656088,
+        "direct_win": 93,
+        "focals": 13,
+        "indirect_nomination_tie": 9,
+        "indirect_win": 52,
+        "profile_support": 534
+      }
+    }
+  },
+  "parent": {
+    "2007": {
+      "attendance_dyads": 45,
+      "mobile_dyads": 45,
+      "used": true,
+      "whales": 10
+    },
+    "2008": {
+      "attendance_dyads": 171,
+      "mobile_dyads": 146,
+      "used": true,
+      "whales": 19
+    },
+    "2009": {
+      "attendance_dyads": 190,
+      "mobile_dyads": 190,
+      "used": true,
+      "whales": 20
+    },
+    "2010": {
+      "attendance_dyads": 190,
+      "mobile_dyads": 190,
+      "used": true,
+      "whales": 20
+    },
+    "2014": {
+      "attendance_dyads": 36,
+      "mobile_dyads": 36,
+      "used": true,
+      "whales": 9
+    },
+    "2015": {
+      "attendance_dyads": 78,
+      "mobile_dyads": 78,
+      "used": true,
+      "whales": 13
+    }
+  },
+  "reference_gap": 0.012740724,
+  "rosters": 399
+}
