@@ -173,6 +173,10 @@ So strong lasting friendships through all families would hardly have been missed
 
 **Our parent study** off the Azores, [T-2799](https://github.com/DenisSergeevitch/whales2human/pull/2799) (open), asked if a whale that was near on one day is *there* again within two weeks: 33% against 13%. Here, once all are there, *beside* A: 44% against 34%. So the first day may tell more about who will be there than about who will be beside whom. The two were measured in different ways.
 
+## Earlier company versus the latest neighbour
+
+The [#3031 follow-up](https://github.com/DenisSergeevitch/whales2human/pull/3031) asks which cue wins when the two predictions disagree and all three whales are photographed again within 14 days. On 157 cases over 62 index dates, earlier history gave 33.6% equal-date hits and the latest neighbour gave 35.1% (−1.5 points, −21.2 to +11.5). The [exploratory comparison](../../experiments/recheck-photo-neighbour-history/result.md) leaves the better rule unresolved on these reused observations.
+
 ## Credit
 
 Photographs, clusters and families: Christine Konrad, Timothy Frasier, Hal Whitehead, Shane Gero and the Dominica Sperm Whale Project ([photographs](https://zenodo.org/records/4937636), [families](https://zenodo.org/records/4932377), both CC0; [S1645B](../../SOURCES.md#s1645b-dominica-sighting-records), [S2511G](../../SOURCES.md#s2511g-dominica-family-table)).
