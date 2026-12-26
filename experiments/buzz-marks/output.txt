@@ -1,0 +1,193 @@
+$ python3 -I plots.py read PLOTS.pdf "$D/pages.npz"
+78 pages with a depth panel and a clock, 10190 buzz circles
+
+$ python3 -I plots.py compare "$D/pages.npz" "$D/Supplementary_data.Rdata" "$D/Manuscript_mtab_etab.Rd"
+78 pages on the table, depth line and minute depths 0.00 to 0.09 m apart (medians); 57 keep their printed hours, the others are set by the depth line
+recording    minutes with a value, on a page | with a mark and a plotted start | mark only | plotted only
+sw16_126a       990    780     38      0      0
+sw16_130a       780    780     58      1      0
+sw16_131a       696    318     26      0      0
+sw16_134a       317    317     18      0      0
+sw16_134b       941    827    113      0      0
+sw16_135a       902    827    113      0      0
+sw16_136a       950    841     61      0      0
+sw17_179a      1074    897    123      0      0
+sw17_180a       988    944    106      0      0
+sw17_182a      1208    822     70      0      0
+sw17_182b       743    743     83      0      0
+sw17_184a       933    806     89      0      0
+sw17_186a      1004   1004    133      0      0
+sw17_186b       828    828    219      0      0
+sw17_188a      1007    863    188      0      0
+sw17_191a       928    928    184      0      0
+sw19_241a      1400   1080    308      0      0
+sw19_241b      1253   1080    292      0      0
+sw19_243a      1249    578    192      0      0
+sw19_244a      1907   1876    397      0    140
+sw19_245a       764    493     90      0      0
+sw19_248a       560    545    226      0      0
+sw19_248b      1463    908    362      0      0
+sw19_250a      1149    974    308      0      0
+sw19_250b      1155    974    301      0      0
+sw19_253b       556    487    205      0      0
+sw19_253c      1091    444     59      0      0
+sw19_254a      1382    609    206      0      0
+sw19_255b      1057    843    136      0    117
+sw19_255c       490    490    212      0      0
+sw19_255d       260    235    116      0      0
+sw19_259b      1344   1144    283      0      0
+2016, 7 recordings that lost nothing: 5576 4690 427 1 0
+2017, 9 recordings that lost nothing: 8713 7835 1195 0 0
+2019, 14 recordings that lost nothing: 14116 10041 3160 0 0
+marks only: sw16_130a 09 May 13:23, nearest start 0.00 s outside the minute
+
+sw19_244a: 140 minutes lost their mark, 136 of them baseline, with 168 plotted starts at depths of 323 to 1578 m. The table marks 405 minutes
+  dive from 02 Sep 15:20:   4 lost from 02 Sep 15:26 to 02 Sep 15:34, 2 marks left
+  dive from 02 Sep 15:51:  20 lost from 02 Sep 15:57 to 02 Sep 16:33, 0 marks left
+  dive from 02 Sep 16:51:  18 lost from 02 Sep 16:56 to 02 Sep 17:27, 0 marks left
+  dive from 02 Sep 17:45:  27 lost from 02 Sep 17:50 to 02 Sep 18:28, 0 marks left
+  dive from 02 Sep 18:44:  16 lost from 02 Sep 18:53 to 02 Sep 19:16, 0 marks left
+  dive from 02 Sep 19:40:  23 lost from 02 Sep 19:44 to 02 Sep 20:14, 0 marks left
+  dive from 02 Sep 20:41:  25 lost from 02 Sep 20:46 to 02 Sep 21:17, 2 marks left
+  dive from 02 Sep 21:43:   1 lost from 02 Sep 22:17 to 02 Sep 22:17, 22 marks left
+  dive from 02 Sep 22:45:   4 lost from 02 Sep 23:02 to 02 Sep 23:22, 23 marks left
+  dive from 03 Sep 01:53:   2 lost from 03 Sep 02:28 to 03 Sep 02:30, 14 marks left
+
+sw19_255b: 117 minutes lost their mark, 84 of them baseline, with 149 plotted starts at depths of 461 to 1906 m. The table marks 159 minutes
+  dive from 12 Sep 11:04:  25 lost from 12 Sep 11:09 to 12 Sep 11:37, 0 marks left
+  dive from 12 Sep 12:06:   1 lost from 12 Sep 12:18 to 12 Sep 12:18, 22 marks left
+  dive from 12 Sep 13:06:  19 lost from 12 Sep 13:14 to 12 Sep 13:36, 0 marks left
+  dive from 12 Sep 15:05:  17 lost from 12 Sep 15:11 to 12 Sep 15:38, 3 marks left
+  dive from 12 Sep 16:06:  25 lost from 12 Sep 16:13 to 12 Sep 16:44, 0 marks left
+  dive from 12 Sep 17:09:  22 lost from 12 Sep 17:14 to 12 Sep 17:44, 0 marks left
+  dive from 12 Sep 18:14:   8 lost from 12 Sep 18:22 to 12 Sep 18:41, 0 marks left
+
+$ python3 -I plots.py repair "$D/pages.npz" "$D/Supplementary_data.Rdata" "$D/Manuscript_mtab_etab.Rd" "$D/repaired"
+filled: 257 values changed; columns that differ now: ['BUZZ_pres']; baseline minutes 13126 -> 13126
+dropped: 487 values changed; columns that differ now: none; baseline minutes 13126 -> 12639
+
+$ python3 -I rest.py "$D/clall.txt" "$D/S101B.zip" "$D/pages.npz" "$D/Supplementary_data.Rdata" "$D/Manuscript_mtab_etab.Rd" "$D/repaired"
+1. 28 recordings of 2005 to 2017: minutes with a value, marked in both tables, in S148M alone, in S101B alone: 24265 3028 33 0
+
+2. minutes of 2019 with a value: recording, all, on no page, on neither page nor whole list | on a whole list and without a mark: drawn, of them with a listed start | not drawn, the same
+   sw19_241a 1400 320 0 | 772 11 | 256 1
+   sw19_241b 1253 173 173 | no whole list
+   sw19_243a 1249 671 671 | no whole list
+   sw19_244a 1907 31 31 | no whole list
+   sw19_245a 764 271 271 | no whole list
+   sw19_248a 560 15 0 | 319 3 | 11 0
+   sw19_248b 1463 555 0 | 546 5 | 449 14
+   sw19_250a 1149 175 0 | 666 5 | 114 2
+   sw19_250b 1155 181 0 | 673 7 | 118 0
+   sw19_253b 556 69 0 | 282 0 | 37 0
+   sw19_253c 1091 647 0 | 385 0 | 387 0
+   sw19_254a 1382 773 0 | 403 4 | 515 7
+   sw19_255b 1057 214 0 | 590 3 | 191 0
+   sw19_255c 490 0 0 | 278 2 | 0 0
+   sw19_255d 260 25 25 | no whole list
+   sw19_259a 346 346 0 | 0 0 | 201 0
+   sw19_259b 1344 200 200 | no whole list
+   all 17426 4666 1371 | 4914 40 | 2279 24
+
+3. dives of 10 minutes and 200 m or more without a mark, a value in every minute
+   sw19_241a 29 Aug 09:40, 13 min, 247 m, 0% of it drawn: 0 circles, 0 listed buzzes in 577 clicks
+   sw19_241a 29 Aug 09:59, 19 min, 283 m, 0% of it drawn: 0 circles, 0 listed buzzes in 731 clicks
+   sw19_244a 02 Sep 14:57, 14 min, 345 m, 100% of it drawn: 0 circles, no whole list
+   sw19_244a 02 Sep 15:51, 51 min, 880 m, 100% of it drawn: 21 circles, no whole list
+   sw19_244a 02 Sep 16:51, 45 min, 1114 m, 100% of it drawn: 20 circles, no whole list
+   sw19_244a 02 Sep 17:45, 50 min, 1268 m, 100% of it drawn: 33 circles, no whole list
+   sw19_244a 02 Sep 18:44, 47 min, 1608 m, 100% of it drawn: 19 circles, no whole list
+   sw19_244a 02 Sep 19:40, 49 min, 1488 m, 100% of it drawn: 32 circles, no whole list
+   sw19_254a 11 Sep 17:14, 15 min, 470 m, 0% of it drawn: 0 circles, 0 listed buzzes in 872 clicks
+   sw19_255b 12 Sep 11:04, 48 min, 1906 m, 100% of it drawn: 35 circles, 35 listed buzzes in 9246 clicks
+   sw19_255b 12 Sep 13:06, 46 min, 1875 m, 100% of it drawn: 29 circles, 28 listed buzzes in 7896 clicks
+   sw19_255b 12 Sep 16:06, 49 min, 1288 m, 100% of it drawn: 28 circles, 28 listed buzzes in 10146 clicks
+   sw19_255b 12 Sep 17:09, 50 min, 1464 m, 100% of it drawn: 27 circles, 27 listed buzzes in 9230 clicks
+   sw19_255b 12 Sep 18:14, 40 min, 701 m, 100% of it drawn: 8 circles, 8 listed buzzes in 5673 clicks
+   sw19_259b 16 Sep 11:02, 19 min, 635 m, 32% of it drawn: 0 circles, no whole list
+   of 304 such dives with and without marks
+
+third: 413 values changed; columns that differ now: ['BUZZ_pres']; baseline minutes 13126 -> 12831
+
+$ python3 -I lists.py compare "$D/clall.txt" "$D/S101B.zip" "$D/pages.npz" "$D/Supplementary_data.Rdata" "$D/Manuscript_mtab_etab.Rd" recordings.csv
+sw05_196a  marked  139 (S101B), on the list  95.0% | listed  145, marked 100% | whole
+sw05_199a  marked  120 (S101B), on the list   0.0% | listed    0, marked   0% | NOT WHOLE
+sw05_199b  marked  193 (S101B), on the list   0.0% | listed    0, marked   0% | NOT WHOLE
+sw05_199c  marked  241 (S101B), on the list  32.0% | listed   85, marked 100% | NOT WHOLE
+sw08_152a  marked   31 (S101B), on the list  45.2% | listed   16, marked  88% | NOT WHOLE
+sw09_141a  marked   12 (S101B), on the list  66.7% | listed   30, marked  50% | NOT WHOLE
+sw09_142a  marked   45 (S101B), on the list  88.9% | listed   52, marked  88% | whole
+sw09_153a  marked   54 (S101B), on the list 100.0% | listed   57, marked  98% | whole
+sw09_160a  marked  252 (S101B), on the list  86.1% | listed  242, marked  93% | whole
+sw10_147a  marked  131 (S101B), on the list  35.1% | listed   59, marked  95% | NOT WHOLE
+sw10_149a  marked   79 (S101B), on the list  19.0% | listed   15, marked 100% | NOT WHOLE
+sw10_150a  marked  187 (S101B), on the list  88.8% | listed  204, marked  99% | whole
+sw16_126a  marked   71 (S101B), on the list 100.0% | listed  270, marked  50% | whole
+sw16_130a  marked   66 (S101B), on the list  98.5% | listed  177, marked  69% | whole
+sw16_131a  marked   42 (S101B), on the list  97.6% | listed  177, marked  33% | whole
+sw16_134a  marked   22 (S101B), on the list 100.0% | listed   60, marked  60% | whole
+sw16_134b  marked  117 (S101B), on the list  97.4% | listed  263, marked 100% | whole
+sw16_135a  marked  137 (S101B), on the list  89.8% | listed  201, marked  94% | whole
+sw16_136a  marked   65 (S101B), on the list 100.0% | listed  325, marked  58% | whole
+sw17_180a  marked  119 (S101B), on the list  96.6% | listed  146, marked  94% | whole
+sw17_182a  marked  137 (S101B), on the list 100.0% | listed  197, marked  98% | whole
+sw17_182b  marked   75 (S101B), on the list  97.3% | listed   78, marked  99% | whole
+sw17_184a  marked  113 (S101B), on the list 100.0% | listed  124, marked  98% | whole
+sw17_186a  marked  187 (S101B), on the list  44.9% | listed  147, marked  99% | NOT WHOLE
+sw17_186b  marked  277 (S101B), on the list  95.3% | listed  269, marked 100% | whole
+sw17_188a  marked  233 (S101B), on the list  98.7% | listed  381, marked  98% | whole
+sw17_191a  marked  204 (S101B), on the list 100.0% | listed  253, marked  96% | whole
+sw19_241a  marked  369 (plots), on the list  97.0% | listed  409, marked  94% | whole
+sw19_241b  marked  343 (plots), on the list  54.8% | listed  262, marked  81% | NOT WHOLE
+sw19_243a  marked  210 (plots), on the list   8.1% | listed  181, marked  10% | NOT WHOLE
+sw19_245a  marked  100 (plots), on the list  64.0% | listed  137, marked  51% | NOT WHOLE
+sw19_248a  marked  260 (plots of sw19_248b), on the list   2.3% | listed   19, marked  37% | NOT WHOLE
+sw19_248b  marked  426 (plots), on the list  99.8% | listed  435, marked  98% | whole
+sw19_250a  marked  393 (plots), on the list  99.5% | listed  438, marked  90% | whole
+sw19_253b  marked  298 (plots), on the list 100.0% | listed  297, marked 100% | whole
+sw19_253c  marked   74 (plots), on the list  98.6% | listed   73, marked 100% | whole
+sw19_254a  marked  243 (plots), on the list  99.6% | listed  246, marked  98% | whole
+sw19_255b  marked  330 (plots), on the list  99.7% | listed  330, marked  99% | whole
+sw19_255c  marked  296 (plots), on the list  99.0% | listed  303, marked  97% | whole
+sw19_259b  marked  327 (plots), on the list  79.5% | listed  392, marked  70% | NOT WHOLE
+S101B together: 3349 marked at 100 m or deeper, 2490 on the lists
+40 of 150 lists compared; 13 not whole: sw05_199a sw05_199b sw05_199c sw08_152a sw09_141a sw10_147a sw10_149a sw17_186a sw19_241b sw19_243a sw19_245a sw19_248a sw19_259b
+sw19_255b, minutes lost: 116 of 117 hold a listed buzz
+sw19_255b, minutes with a mark and a plotted start: 136 of 136 hold a listed buzz
+sw19_255b, minutes empty in both: 24 of 590 hold a listed buzz
+
+$ python3 -I lists.py same "$D/clall.txt"
+22350 comparisons of one list with another, 7 share more than 3%
+sw19_243a on sw19_241a: 90.7% of 135228 clicks, 7.0% by chance
+sw19_241a on sw19_243a: 73.0% of 168025 clicks, 5.6% by chance
+sw03_249b on sw16_126a: 4.5% of 3276 clicks, 4.0% by chance
+sw03_249b on sw09_160a: 3.3% of 3276 clicks, 3.0% by chance
+sw03_249b on sw19_255c: 3.2% of 3276 clicks, 3.1% by chance
+sw03_249b on sw19_255b: 3.2% of 3276 clicks, 2.9% by chance
+pm10_227b on sw19_250a: 3.2% of 1169 clicks, 2.3% by chance
+sw03_249b on sw18_083a: 2.8% of 3276 clicks, 3.1% by chance
+most above chance after the first two: sw20_191a on sw19_253c, 1.0% of 378 clicks
+
+$ python3 -I lists.py clean "$D/clall.txt" "$D/cleaned"
+nobad has 149 lists
+not13 has 137 lists
+whole has 27 lists
+
+$ python3 -I reach.py BUZZ_pres commands.csv
+7619 programs, 0 not readable; 148 name BUZZ_pres, 305 reach it
+0 of them have no row in commands.csv
+
+$ python3 -I reach.py clall commands.csv
+7619 programs, 0 not readable; 384 name clall, 547 reach it
+0 of them have no row in commands.csv
+
+$ python3 -I whole.py "$D"
+four near groups, buzzes left out: sw19_241b
+   as published                                   823 buzzes   +1.26 m (95% -0.87 to +3.38) p 0.1176   minute before -0.63 m, p 0.720, after beyond before p 0.099
+   without the 13 short lists                     698 buzzes   +1.57 m (95% -0.55 to +3.65) p 0.0750   minute before -0.41 m, p 0.650, after beyond before p 0.094
+three other dates, buzzes left out: sw05_199c, sw19_259b
+   as published                                   484 buzzes   -1.74 m (95% -4.19 to +0.75) p 0.9190   minute before +0.56 m, p 0.324, after beyond before p 0.904
+   without the 13 short lists                     338 buzzes   -1.33 m (95% -4.13 to +1.45) p 0.8238   minute before +0.69 m, p 0.307, after beyond before p 0.839
+within earshot, buzzes left out: sw19_241b
+   as published                                   187 buzzes   -2.54 m (95% -7.50 to +2.40) p 0.8338   minute before -0.19 m, p 0.525, after beyond before p 0.747
+   without the 13 short lists                     125 buzzes   +1.21 m (95% -4.93 to +7.26) p 0.3554   minute before -0.23 m, p 0.519, after beyond before p 0.369

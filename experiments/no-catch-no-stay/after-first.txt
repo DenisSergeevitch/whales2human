@@ -1,0 +1,9 @@
+N 235 ascents: 16 before any buzz, 42 from above 100 m, 4 already silent, 173 at risk
+  real gain -0.00053
+  made-up link x1: gain, middle -0.00024, 90% of worlds -0.00101 to +0.00114, at or below the real one 18%
+  made-up link x2: gain, middle +0.00156, 90% of worlds -0.00280 to +0.00724, at or below the real one 19%
+D 192 ascents: 0 before any buzz, 0 from above 100 m, 0 already silent, 192 at risk
+  real gain -0.00033
+  made-up link x1: gain, middle -0.00014, 90% of worlds -0.00036 to +0.00024, at or below the real one 7%
+  made-up link x2: gain, middle +0.00071, 90% of worlds -0.00022 to +0.00231, at or below the real one 2%
+both seas, weighted by precision: hazard x1.20 (0.77 to 1.85)

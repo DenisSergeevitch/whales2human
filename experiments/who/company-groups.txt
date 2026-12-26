@@ -1,0 +1,7 @@
+274 appearances in company, 407 pairs. Every group counts once, whole weeks drawn, 95%
+  linked within 3 hours   159 groups   pace  +2.0% (-1.6 to +5.8)   NO CHANGE beyond the limit
+  linked within 3 hours   159 groups   level +0.4 dB (-0.3 to +1.0)   NO CHANGE beyond the limit
+  linked within a day     137 groups   pace  +1.9% (-1.9 to +6.2)   NO CHANGE beyond the limit
+  linked within a day     137 groups   level +0.4 dB (-0.3 to +1.2)   NO CHANGE beyond the limit
+  linked within a week    106 groups   pace  +3.1% (-1.0 to +7.9)   NO CHANGE beyond the limit
+  linked within a week    106 groups   level +0.4 dB (-0.4 to +1.2)   NO CHANGE beyond the limit

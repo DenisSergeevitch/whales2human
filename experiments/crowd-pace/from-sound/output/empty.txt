@@ -1,0 +1,4 @@
+all   179 hosts; whale-free added: 706 mixes, 180 tracks of no whale, 0.251 for each mix, geometric mean 0.541 s, noise +3.5 dB | lone whale added: 4174 mixes, 1063, 0.306, 0.555 s, +3.2 dB | ratio 0.82 (95%: 0.73 to 0.90)
+1     59 hosts; whale-free added: 228 mixes, 10 tracks of no whale, 0.042 for each mix, geometric mean 0.631 s, noise +3.6 dB | lone whale added: 1626 mixes, 126, 0.079, 0.630 s, +3.2 dB | ratio 0.54 (95%: 0.00 to 0.80)
+2-3   60 hosts; whale-free added: 240 mixes, 39 tracks of no whale, 0.163 for each mix, geometric mean 0.576 s, noise +3.4 dB | lone whale added: 1295 mixes, 261, 0.229, 0.582 s, +3.2 dB | ratio 0.71 (95%: 0.52 to 0.89)
+4-8   60 hosts; whale-free added: 238 mixes, 131 tracks of no whale, 0.546 for each mix, geometric mean 0.525 s, noise +3.5 dB | lone whale added: 1253 mixes, 676, 0.608, 0.532 s, +3.3 dB | ratio 0.90 (95%: 0.80 to 1.00)

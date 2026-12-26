@@ -1,0 +1,29 @@
+against #2095, table placed matched within_1s median_s worst_abs_residual_s
+81019_23 73 0 no comparison
+83031_34 17 0 no comparison
+84015_12 47 39 38 0.0151 1.9806
+84015_34 60 45 45 -0.0002 0.0308
+90036_12 11 8 8 -0.00175 0.02005
+90040_12 58 43 43 -0.0163 0.6084
+90040_34 32 25 25 0.2142 0.4128
+94002_12 2 0 no comparison
+94002_34 19 0 no comparison
+84015 shared 39 scored 39 abstain 0
+full slope ms/min -3.1219
+maximum absolute residuals s 1.98325 1.964817
+both errors above 0.05 s 1
+both errors above 0.25 s 1
+both errors above 1.0 s 1
+flag 19840134 pair times 597.0315 598.9916 residuals -1.98325 -1.964817 anchor 598.997
+all 39 kept 12,34,either 15 19 25
+unflagged 38 kept 12,34,either 15 19 25
+90040 shared 23 scored 23 abstain 0
+full slope ms/min -27.4962
+maximum absolute residuals s 0.2927 0.038792
+both errors above 0.05 s 0
+both errors above 0.25 s 0
+both errors above 1.0 s 0
+all 23 kept 12,34,either 19 15 20
+unflagged 23 kept 12,34,either 19 15 20
+94002 shared 1 scored 0 abstain 1
+unresolved raw offsets s [('19940002', 1509.3115)]

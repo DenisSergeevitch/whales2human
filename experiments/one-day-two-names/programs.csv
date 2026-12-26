@@ -1,0 +1,1523 @@
+program,list,commands,class,reads the date,why not,page
+experiments/accent/check.py,added,1,same,quoted,,experiments/accent/README.md
+experiments/accent/score.py,extra,1,same,dotted,,experiments/accent/README.md
+experiments/acoustic_id.py,first,4,same,quoted,,experiments/README.md
+experiments/adult_practice.py,first,1,same,quoted,,experiments/adult-practice.md
+experiments/aeon-season/season.py,added,2,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/afternoon-gathering/after.py,added,1,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/afternoon-gathering/afternoon.py,added,3,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/afternoon-gathering/check.py,added,1,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/afternoon-gathering/power4.py,added,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/age_direction.py,first,2,same,no,,experiments/README.md
+experiments/age_recount.py,first,1,same,quoted,,experiments/README.md
+experiments/age_spectrum.py,first,1,same,no,,experiments/age-spectrum.md
+experiments/alike-control/check.py,first,0,not started,no,,
+experiments/alike-control/posthoc.py,first,0,not started,no,,
+experiments/alternating-cadence/score.py,first,1,same,quoted,,experiments/README.md
+experiments/anonymous_rhythm.py,added,1,no table,quoted,,experiments/README.md
+experiments/answer-or-together/check.py,first,1,same,quoted,,experiments/README.md
+experiments/answer-or-together/elsewhere.py,first,3,same,no,,experiments/README.md
+experiments/answer-or-together/posthoc.py,first,1,not tested,no,too slow or too much memory,experiments/README.md
+experiments/answer-or-together/score.py,first,2,not tested,quoted,too slow or too much memory,experiments/README.md
+experiments/answer_rows.py,first,1,same,quoted,,experiments/README.md
+experiments/approach_independent.py,first,1,not tested,no,another error,experiments/README.md
+experiments/approval-notes/recount.py,first,0,not started,no,,
+experiments/april_marks.py,first,1,same,no,,experiments/README.md
+experiments/april_training.py,first,1,same,no,,experiments/README.md
+experiments/array-shadow/all_refs.py,added,1,not tested,no,sound that we do not hold,experiments/array-shadow/README.md
+experiments/arrows.py,first,1,same,quoted,,experiments/README.md
+experiments/atwood-cadence/check.py,first,1,same,quoted,,theories/failed/atwood-cadence.md
+experiments/audience_identity.py,first,1,not tested,quoted,too slow or too much memory,experiments/README.md
+experiments/audience_identity_check.py,first,4,same,quoted,,experiments/README.md
+experiments/audience_identity_sections.py,drawn,1,same,no,,experiments/README.md
+experiments/audio_caller_check_check.py,first,3,no table,no,,experiments/README.md
+experiments/audio_ipi_bound_t176.py,extra,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/audio_ipi_bound_t297.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/audio_ipi_bound_t403.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/band_step.py,first,1,same,quoted,,experiments/README.md
+experiments/band_step_check.py,first,1,same,quoted,,experiments/README.md
+experiments/before-joining/check.py,first,1,same,quoted,,experiments/README.md
+experiments/before-joining/score.py,first,1,same,no,,experiments/README.md
+experiments/before_final.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/before_final_audio.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/before_joining.py,first,1,same,quoted,,experiments/README.md
+experiments/between_unit_overlap.py,first,3,same,quoted,,experiments/README.md
+experiments/birth_endings.py,added,1,same,quoted,,experiments/README.md
+experiments/birth_endings_check.py,added,1,same,no,,experiments/README.md
+experiments/birth_endings_repeats.py,added,1,same,no,,experiments/README.md
+experiments/bit-rate/attack.py,added,1,same,no,,experiments/bit-rate/README.md
+experiments/bit-rate/check.py,added,1,same,quoted,,experiments/bit-rate/README.md
+experiments/bit-rate/score.py,added,1,same,quoted,,experiments/bit-rate/README.md
+experiments/body-clocks/check.py,drawn,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/bout_opening_repeat.py,first,1,same,quoted,,experiments/README.md
+experiments/braided_paths.py,first,1,same,quoted,,experiments/README.md
+experiments/bridgesound_transfer.py,first,1,same,quoted,,experiments/README.md
+experiments/burst_phases.py,drawn,1,not tested,no,another error,experiments/burst-timing.md
+experiments/buzz-after-buzz/after.py,first,0,not started,no,,
+experiments/buzz-after-buzz/more_dates.py,first,0,not started,no,,
+experiments/buzz-after-buzz/surface.py,first,0,not started,no,,
+experiments/buzz-after-gap/challenge.py,first,1,not tested,no,another file that we do not hold,experiments/buzz-after-gap/README.md
+experiments/buzz-after-gap/test_synthetic.py,first,1,no table,no,,experiments/buzz-after-gap/README.md
+experiments/buzz-agreement/check.py,first,1,not tested,no,a Python package,experiments/README.md
+experiments/buzz-direction/check.py,first,1,not tested,no,a Python package,experiments/README.md
+experiments/buzz-dive-swap/check.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/buzz-minute-count/check.py,added,2,not tested,no,another file that we do not hold,experiments/README.md
+experiments/buzz-order/check.py,first,0,not started,no,,
+experiments/buzz-placement/check.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/buzz-start-credit/check.py,first,1,not tested,no,a Python package,experiments/README.md
+experiments/buzz-stroke-coincidence/check.py,first,1,not tested,no,a Python package,experiments/README.md
+experiments/buzz-weights/check.py,first,0,not started,no,,
+experiments/buzz-within/check.py,first,2,not tested,no,another file that we do not hold,experiments/README.md
+experiments/buzz_order.py,first,0,not started,no,,
+experiments/buzz_order_audit.py,first,0,not started,no,,
+experiments/buzz_order_check.py,first,0,not started,no,,
+experiments/buzz_travel_order.py,first,0,not started,no,,
+experiments/calf_stay.py,drawn,1,same,no,,experiments/README.md
+experiments/call-entropy/attack.py,first,1,same,no,,experiments/call-entropy/README.md
+experiments/call-entropy/check.py,extra,1,no table,no,,experiments/call-entropy/README.md
+experiments/call-entropy/miscount.py,first,1,no table,no,,experiments/call-entropy/README.md
+experiments/call-entropy/score.py,first,1,same,quoted,,experiments/call-entropy/README.md
+experiments/call-entropy/seeds.py,first,1,same,quoted,,experiments/call-entropy/README.md
+experiments/called-over/check.py,first,1,not tested,quoted,another file that we do not hold,theories/failed/called-over.md
+experiments/caller-by-type/check.py,first,1,same,quoted,,experiments/README.md
+experiments/caller-by-type/run.py,first,1,same,quoted,,experiments/README.md
+experiments/caller-variability/check.py,first,1,same,quoted,,experiments/README.md
+experiments/caller-variability/score.py,first,1,same,quoted,,experiments/README.md
+experiments/caller_dive.py,first,3,same,quoted,,experiments/README.md
+experiments/caller_dive_inventory.py,first,1,label only,quoted,,experiments/README.md
+experiments/caller_dive_recount.py,first,1,same,quoted,,experiments/README.md
+experiments/caller_dive_review.py,first,1,same,no,,experiments/README.md
+experiments/caller_history.py,first,1,other,quoted,,experiments/README.md
+experiments/caribbean-terminal-transport/check.py,first,1,same,quoted,,experiments/caribbean-terminal-transport/README.md
+experiments/caribbean-terminal-transport/clan_check.py,first,1,same,quoted,,experiments/caribbean-terminal-transport/README.md
+experiments/caribbean-terminal-transport/run.py,first,1,same,quoted,,experiments/caribbean-terminal-transport/README.md
+experiments/catch_up.py,first,4,not tested,no,another file that we do not hold,experiments/README.md
+experiments/catch_up_check.py,first,3,same,quoted,,experiments/README.md
+experiments/catch_up_forecast.py,first,3,no table,no,,experiments/README.md
+experiments/catch_up_forecast_check.py,first,3,same,quoted,,experiments/README.md
+experiments/catch_up_posthoc.py,first,2,no table,no,,experiments/README.md
+experiments/catch_up_rivals.py,first,1,no table,no,,experiments/README.md
+experiments/category_check.py,first,1,same,no,,experiments/category-return.md
+experiments/category_source.py,first,1,same,quoted,,experiments/category-return.md
+experiments/change_code.py,first,1,same,quoted,,experiments/README.md
+experiments/check_between_unit_overlap.py,first,2,same,quoted,,experiments/README.md
+experiments/check_edge_types.py,first,1,same,quoted,,experiments/README.md
+experiments/check_inputs.py,drawn,4,not tested,no,another error,experiments/README.md
+experiments/choice_pairs.py,added,2,same,quoted,,experiments/README.md
+experiments/chorus_dive.py,first,1,same,quoted,,experiments/README.md
+experiments/chorus_join.py,first,3,same,quoted,,experiments/README.md
+experiments/chorus_join_check.py,first,3,same,quoted,,experiments/README.md
+experiments/chorus_views.py,first,4,same,quoted,,experiments/README.md
+experiments/claims-multiplicity/check.py,first,1,same,quoted,,experiments/README.md
+experiments/claims-multiplicity/extract.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/claims-multiplicity/multiplicity.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/claims-multiplicity/reuse.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/claims-multiplicity/w01.py,first,1,same,no,,experiments/README.md
+experiments/claims-multiplicity/w04.py,first,1,same,no,,experiments/README.md
+experiments/clan_change.py,first,1,same,no,,experiments/README.md
+experiments/clan_coverage.py,first,1,same,quoted,,experiments/README.md
+experiments/clan_mixture_gate_check.py,first,1,not tested,no,too slow or too much memory,experiments/README.md
+experiments/clan_pause.py,first,1,same,quoted,,experiments/README.md
+experiments/clan_pause_check.py,first,2,same,quoted,,experiments/README.md
+experiments/clan_timing.py,first,2,same,quoted,,theories/failed/clan-shared-ending.md
+experiments/clarification-repeat/check.py,added,2,same,quoted,,experiments/README.md
+experiments/clarification-repeat/repair.py,first,2,same,quoted,,experiments/README.md
+experiments/click-bandwidth/array_paths.py,first,0,not started,no,,
+experiments/click-bandwidth/array_score.py,first,0,not started,no,,
+experiments/click-bandwidth/pair.py,first,0,not started,no,,
+experiments/click-edge/check.py,first,1,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/click-edge/score.py,first,1,same,no,,experiments/README.md
+experiments/click-horizon/check.py,first,1,same,no,,theories/failed/click-horizon.md
+experiments/click-horizon/run.py,first,1,same,no,,theories/failed/click-horizon.md
+experiments/click-imprint/bands.py,first,1,no table,no,,experiments/click-imprint/bands.md
+experiments/click-imprint/illustration.py,first,1,same,quoted,,experiments/click-imprint/illustration.md
+experiments/click-imprint/lag_scan.py,first,1,not tested,no,too slow or too much memory,experiments/click-imprint/mixed.md
+experiments/click-imprint/locate.py,first,1,no table,no,,experiments/click-imprint/README.md
+experiments/click-imprint/order.py,first,1,no table,no,,experiments/click-imprint/README.md
+experiments/click-imprint/score.py,first,1,not tested,no,another error,experiments/click-imprint/README.md
+experiments/click_attraction.py,first,2,same,no,,experiments/click-attraction-results.md
+experiments/click_avoid.py,first,2,same,quoted,,experiments/README.md
+experiments/click_avoid_check.py,first,1,same,quoted,,experiments/README.md
+experiments/click_motion.py,drawn,1,no table,no,,experiments/README.md
+experiments/click_permutation.py,drawn,2,not tested,no,sound that we do not hold,experiments/README.md
+experiments/click_pressure.py,first,1,no table,no,,experiments/README.md
+experiments/click_vowel.py,first,2,not tested,quoted,too slow or too much memory,experiments/README.md
+experiments/click_vowel_check.py,first,1,not tested,quoted,too slow or too much memory,experiments/README.md
+experiments/clicks_so_far.py,first,0,not started,no,,
+experiments/clock_choice.py,added,2,same,quoted,,experiments/README.md
+experiments/coarticulation_depth_audit.py,added,2,no table,quoted,,experiments/README.md
+experiments/coda-bout-tempo-drift/check.py,first,1,same,quoted,,experiments/README.md
+experiments/coda-bout-tempo-drift/score.py,first,2,same,quoted,,experiments/README.md
+experiments/coda-contour-contagion/check.py,first,1,same,quoted,,experiments/README.md
+experiments/coda-contour-contagion/score.py,first,2,same,quoted,,experiments/README.md
+experiments/coda-contour-may-transfer/check.py,first,1,same,quoted,,experiments/README.md
+experiments/coda-contour-may-transfer/score.py,first,2,same,quoted,,experiments/README.md
+experiments/coda-delay/network.py,first,0,not started,no,,
+experiments/coda-delay/posthoc.py,first,0,not started,no,,
+experiments/coda-delay/score.py,first,5,same,dotted,,experiments/README.md
+experiments/coda-echolocation-pause/check.py,first,1,same,quoted,,experiments/README.md
+experiments/coda-echolocation-pause/score.py,first,2,same,quoted,,experiments/README.md
+experiments/coda-hush/after_review.py,first,1,not tested,no,another error,experiments/README.md
+experiments/coda-midpoint/check.py,first,1,stops,no,,experiments/README.md
+experiments/coda-midpoint/pair.py,first,2,same,no,,experiments/README.md
+experiments/coda-midpoint/score.py,first,1,same,quoted,,experiments/README.md
+experiments/coda-roll/score.py,first,0,not started,no,,
+experiments/coda-weight-transfer/check.py,first,1,same,quoted,,experiments/coda-weight-transfer/plan.md
+experiments/coda-weight-transfer/score.py,first,1,same,quoted,,experiments/coda-weight-transfer/plan.md
+experiments/coda_1094.py,added,1,same,quoted,,experiments/README.md
+experiments/coda_1095.py,first,1,same,quoted,,experiments/README.md
+experiments/coda_1095_check.py,first,1,same,quoted,,experiments/README.md
+experiments/coda_1097.py,added,1,same,quoted,,experiments/README.md
+experiments/coda_1107.py,added,1,same,quoted,,experiments/README.md
+experiments/coda_1117.py,drawn,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/coda_1117_check.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/coda_1119_check.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/coda_1122.py,added,2,same,quoted,,experiments/README.md
+experiments/coda_1130.py,added,1,same,quoted,,experiments/README.md
+experiments/coda_1131.py,added,1,same,quoted,,experiments/README.md
+experiments/coda_1139.py,added,1,other,quoted,,experiments/README.md
+experiments/coda_1143.py,drawn,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/coda_1148_check.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/coda_1150_check.py,added,1,no table,no,,experiments/README.md
+experiments/coda_1151.py,added,1,same,quoted,,experiments/README.md
+experiments/coda_1202_check.py,added,1,no table,no,,experiments/README.md
+experiments/coda_1236.py,drawn,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/coda_1251.py,first,1,same,quoted,,experiments/README.md
+experiments/coda_1251_check.py,first,1,same,quoted,,experiments/README.md
+experiments/coda_1261.py,added,1,same,quoted,,experiments/README.md
+experiments/coda_1261_check.py,added,1,same,quoted,,experiments/README.md
+experiments/coda_1382.py,added,1,same,quoted,,experiments/README.md
+experiments/coda_1386.py,added,1,same,quoted,,experiments/README.md
+experiments/coda_1440.py,first,1,same,quoted,,experiments/README.md
+experiments/coda_1440_check.py,extra,1,same,no,,experiments/README.md
+experiments/coda_1580.py,drawn,1,no table,no,,experiments/README.md
+experiments/coda_806.py,added,1,no table,quoted,,experiments/README.md
+experiments/coda_806_check.py,added,1,no table,quoted,,experiments/README.md
+experiments/coda_808.py,added,1,no table,quoted,,experiments/README.md
+experiments/coda_808_check.py,added,1,no table,quoted,,experiments/README.md
+experiments/coda_813.py,first,1,same,quoted,,experiments/README.md
+experiments/coda_813_revise.py,first,1,same,quoted,,experiments/README.md
+experiments/coda_814_revise.py,first,1,same,no,,experiments/README.md
+experiments/coda_815.py,added,2,no table,quoted,,experiments/README.md
+experiments/coda_815_check.py,added,1,no table,quoted,,experiments/README.md
+experiments/coda_816.py,first,2,same,quoted,,experiments/README.md
+experiments/coda_817.py,added,1,same,quoted,,experiments/README.md
+experiments/coda_818.py,added,1,same,quoted,,experiments/README.md
+experiments/coda_819.py,first,1,same,quoted,,experiments/README.md
+experiments/coda_819_check.py,first,1,same,quoted,,experiments/README.md
+experiments/coda_819_revise.py,first,1,same,quoted,,experiments/README.md
+experiments/coda_820_revise.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/coda_824.py,added,1,same,quoted,,experiments/README.md
+experiments/coda_clock.py,first,1,no table,no,,experiments/README.md
+experiments/coda_depth.py,first,1,no table,no,,experiments/README.md
+experiments/coda_end.py,first,4,not tested,no,another file that we do not hold,experiments/README.md
+experiments/coda_end_check.py,first,1,same,quoted,,experiments/README.md
+experiments/coda_end_posthoc.py,first,1,no table,no,,experiments/README.md
+experiments/coda_ensemble.py,added,1,same,quoted,,experiments/README.md
+experiments/coda_ensemble_check.py,added,1,same,no,,experiments/README.md
+experiments/coda_order.py,added,1,no table,quoted,,experiments/README.md
+experiments/coda_order_reversibility.py,first,2,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/coda_order_reversibility_check.py,first,1,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/coda_order_reversibility_diagnostics.py,first,1,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/code_spread.py,first,1,same,quoted,,experiments/README.md
+experiments/come-closer/recount_2.py,first,0,not started,no,,
+experiments/come-closer/recount_3.py,first,0,not started,no,,
+experiments/companion-stop/checks.py,first,1,not tested,no,another error,experiments/README.md
+experiments/companion-stop/slots.py,first,1,not tested,no,another error,experiments/README.md
+experiments/companion_links.py,first,2,same,quoted,,experiments/README.md
+experiments/companion_lists.py,first,1,same,quoted,,theories/current/companion-lists.md
+experiments/companion_power.py,first,2,same,no,,experiments/README.md
+experiments/companion_support.py,first,2,same,quoted,,experiments/README.md
+experiments/company_signals.py,first,1,same,quoted,,experiments/README.md
+experiments/compass-audit/companions_check.py,drawn,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/compass-audit/repaired.py,first,3,same,no,,experiments/README.md
+experiments/complementary/run.py,first,1,same,no,,experiments/README.md
+experiments/contact_checks.py,first,1,same,quoted,,experiments/README.md
+experiments/contact_duet.py,first,1,same,no,,experiments/README.md
+experiments/contact_longest.py,first,1,label only,no,,experiments/README.md
+experiments/contact_signals.py,first,1,label only,quoted,,experiments/README.md
+experiments/content_match.py,first,2,not tested,no,too slow or too much memory,experiments/README.md
+experiments/content_test.py,drawn,4,not tested,no,another file that we do not hold,experiments/README.md
+experiments/copy_verdict.py,first,1,same,quoted,,experiments/README.md
+experiments/count_convergence.py,first,1,two names,quoted,,experiments/count-convergence-results.md
+experiments/count_order.py,first,1,same,quoted,,experiments/README.md
+experiments/count_order_audit.py,first,1,same,no,,experiments/README.md
+experiments/count_order_release.py,first,1,same,no,,experiments/README.md
+experiments/count_order_repeats.py,first,1,same,no,,experiments/README.md
+experiments/count_rhythm.py,first,0,not started,no,,
+experiments/count_rhythm_stress.py,first,0,not started,no,,
+experiments/course-sound/course_sound.py,first,1,not tested,no,another file that we do not hold,experiments/course-sound/README.md
+experiments/course-sound/exact.py,first,1,not tested,no,another file that we do not hold,experiments/course-sound/README.md
+experiments/course-sound/nose.py,first,1,not tested,no,another file that we do not hold,experiments/course-sound/README.md
+experiments/coverage_risk.py,first,1,same,quoted,,theories/current/coverage-risk.md
+experiments/covered/missing.py,drawn,1,same,no,,experiments/covered/README.md
+experiments/credit-consistent-alternation/check.py,first,1,same,quoted,,experiments/README.md
+experiments/credit-consistent-alternation/score.py,first,1,same,quoted,,experiments/README.md
+experiments/credit_check.py,first,1,same,quoted,,experiments/README.md
+experiments/cross-ocean-gap-elasticity/check.py,first,1,same,quoted,,experiments/README.md
+experiments/cross-ocean-gap-elasticity/score.py,first,2,same,quoted,,experiments/README.md
+experiments/cross-ocean-gap-shuffle-audit/check.py,first,1,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/cross-ocean-gap-shuffle-audit/score.py,first,2,same,quoted,,experiments/README.md
+experiments/cross_export_event_correspondence.py,first,1,same,quoted,,experiments/cross-export-event-correspondence-plan.md
+experiments/cross_export_event_correspondence_check.py,first,1,same,quoted,,experiments/cross-export-event-correspondence-plan.md
+experiments/crossed_fives.py,first,1,same,quoted,,theories/failed/crossed-fives.md
+experiments/crossings.py,added,1,same,quoted,,experiments/README.md
+experiments/crowd_pause.py,first,0,not started,no,,
+experiments/crowd_pause_check.py,first,0,not started,no,,
+experiments/cue_envelope.py,first,1,same,quoted,,experiments/README.md
+experiments/cue_sources.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/cutoff_join_cycle.py,first,1,no table,no,,tools/cutoff-check.md
+experiments/cycle-surprise/check.py,first,1,same,quoted,,theories/failed/cycle-surprise.md
+experiments/date-weights/replies.py,first,3,not tested,no,another error,experiments/date-weights/plan.md
+experiments/date_transfer.py,first,1,same,quoted,,experiments/README.md
+experiments/day-talk/checks.py,added,1,not tested,quoted,another error,experiments/README.md
+experiments/day-talk/day_talk.py,added,2,not tested,quoted,another error,experiments/README.md
+experiments/day-talk/recount.py,added,1,same,quoted,,experiments/README.md
+experiments/day-talk/review.py,added,1,not tested,no,another error,experiments/README.md
+experiments/dayvoice.py,first,2,same,quoted,,experiments/README.md
+experiments/dayvoice_check.py,drawn,1,same,no,,experiments/README.md
+experiments/deep_rise.py,first,1,same,quoted,,experiments/README.md
+experiments/deep_rise_check.py,first,1,same,quoted,,experiments/README.md
+experiments/deferral/check.py,first,0,not started,no,,
+experiments/depth-context/compare.py,first,1,same,no,,experiments/depth-context/README.md
+experiments/depth_credit_coverage.py,drawn,1,same,no,,experiments/README.md
+experiments/depth_shrink.py,first,1,same,no,,experiments/depth-shrink.md
+experiments/depth_surprise.py,first,1,no table,no,,experiments/README.md
+experiments/depth_trail.py,first,2,same,no,,experiments/README.md
+experiments/dialect_clock.py,first,2,same,quoted,,experiments/README.md
+experiments/dialect_clock_check.py,first,1,same,quoted,,experiments/README.md
+experiments/dialect_turn.py,first,3,same,quoted,,experiments/dialect-turn-plan.md
+experiments/dialogue-return/return.py,first,4,same,quoted,,experiments/README.md
+experiments/dialogue_audit.py,first,1,same,no,,experiments/README.md
+experiments/dialogue_unit.py,first,1,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/discovery-numbers/match.py,drawn,1,not tested,no,another file that we do not hold,experiments/discovery-numbers/README.md
+experiments/discovery-numbers/recount.py,first,1,spelling,quoted,,experiments/discovery-numbers/README.md
+experiments/discovery-numbers/smooth_starts.py,first,1,not tested,no,another error,experiments/discovery-numbers/README.md
+experiments/disjoint-roster-repertoire/check.py,first,1,stops,quoted,,experiments/disjoint-roster-repertoire/README.md
+experiments/disjoint-roster-repertoire/score.py,first,1,same,quoted,,experiments/disjoint-roster-repertoire/README.md
+experiments/disjoint_arrivals.py,first,1,same,no,,experiments/README.md
+experiments/dive_anchored.py,first,1,same,no,,experiments/README.md
+experiments/dive_depth.py,first,1,same,quoted,,experiments/README.md
+experiments/dive_depth_check.py,first,1,same,quoted,,experiments/README.md
+experiments/dominica-tempo/check.py,added,1,no table,quoted,,experiments/README.md
+experiments/dominica-tempo/run.py,added,1,no table,quoted,,experiments/README.md
+experiments/dominica-unit-date-transfer/check.py,first,1,same,quoted,,experiments/dominica-unit-date-transfer/plan.md
+experiments/dominica-unit-date-transfer/score.py,first,1,same,quoted,,experiments/dominica-unit-date-transfer/plan.md
+experiments/double-marks/after.py,first,1,same,no,,experiments/README.md
+experiments/double-marks/check.py,first,1,same,quoted,,experiments/README.md
+experiments/double-marks/double_marks.py,first,3,same,no,,experiments/README.md
+experiments/duet.py,first,3,same,quoted,,experiments/duet/README.md
+experiments/duet_5r1.py,first,1,same,quoted,,experiments/README.md
+experiments/duet_check.py,first,2,same,quoted,,experiments/README.md
+experiments/duet_days.py,first,1,no table,no,,experiments/README.md
+experiments/duet_shape.py,first,1,same,quoted,,experiments/README.md
+experiments/duet_shape_check.py,first,0,not started,no,,
+experiments/duration-shape/check.py,first,1,same,quoted,,theories/failed/duration-shape.md
+experiments/duration-shape/eight.py,first,1,same,no,,theories/failed/duration-shape.md
+experiments/duration-shape/run.py,first,1,same,no,,theories/failed/duration-shape.md
+experiments/duration-shape/transfer.py,first,1,same,quoted,,theories/failed/duration-shape.md
+experiments/duration_tail.py,added,1,same,quoted,,experiments/README.md
+experiments/duration_tail_check.py,added,1,same,quoted,,experiments/README.md
+experiments/early-arrival/replay.py,first,1,not tested,no,sound that we do not hold,experiments/early-arrival/README.md
+experiments/early_clocks.py,first,1,same,no,,experiments/README.md
+experiments/early_return.py,first,1,same,no,,experiments/README.md
+experiments/edge_budget.py,first,1,same,quoted,,theories/current/edge-budget.md
+experiments/edge_tolerance.py,first,1,same,quoted,,theories/failed/edge-tolerance.md
+experiments/edge_tolerance_check.py,first,1,same,quoted,,theories/failed/edge-tolerance.md
+experiments/edge_types.py,first,1,same,quoted,,experiments/README.md
+experiments/ending_2005_2012.py,first,1,same,quoted,,discoveries/ending-2005-2012.md
+experiments/escape_window.py,added,1,same,quoted,,experiments/README.md
+experiments/escape_window_check.py,added,1,same,no,,experiments/README.md
+experiments/external_clock.py,first,0,not started,no,,
+experiments/external_clock_association.py,first,0,not started,no,,
+experiments/external_clock_phase.py,first,0,not started,no,,
+experiments/external_clock_score.py,first,0,not started,no,,
+experiments/extra_gap.py,first,1,same,quoted,,experiments/README.md
+experiments/faint_groups.py,first,5,no table,no,,experiments/README.md
+experiments/faint_groups_check.py,first,3,no table,no,,experiments/README.md
+experiments/fair-chance-replay/reach.py,first,1,same,no,,experiments/README.md
+experiments/fair-chance-replay/reach_three.py,first,1,not tested,no,a Python package,experiments/README.md
+experiments/fair-chance-replay/replay.py,first,1,not tested,no,another error,experiments/README.md
+experiments/far_groups.py,first,4,two names,quoted,,experiments/README.md
+experiments/far_groups_check.py,first,1,same,quoted,,experiments/README.md
+experiments/far_groups_one_to_one.py,first,1,no table,no,,experiments/README.md
+experiments/far_groups_one_to_one_check.py,first,1,no table,no,,experiments/README.md
+experiments/far_groups_opening.py,first,1,no table,no,,experiments/far-groups-opening.md
+experiments/far_groups_posthoc.py,first,1,no table,no,,experiments/README.md
+experiments/far_groups_review_diagnostics.py,first,1,no table,no,,experiments/README.md
+experiments/fast-call-surface/after.py,first,1,label only,no,,experiments/README.md
+experiments/fast-call-surface/birth.py,first,1,same,quoted,,experiments/README.md
+experiments/fast-call-surface/by_type.py,extra,1,not tested,no,another error,experiments/README.md
+experiments/fast-call-surface/check.py,first,1,not tested,quoted,another error,experiments/README.md
+experiments/fast-call-surface/pairs.py,extra,1,not tested,no,another error,experiments/README.md
+experiments/fast-call-surface/tags.py,extra,1,not tested,no,another error,experiments/README.md
+experiments/fault-audit/audit.py,first,3,not tested,no,another error,experiments/fault-audit/README.md
+experiments/fault-audit/mended.py,first,3,not tested,no,another error,experiments/fault-audit/README.md
+experiments/fifth_owner_check.py,drawn,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/fifth_rank.py,first,1,same,quoted,,experiments/README.md
+experiments/file-shape-transfer/check.py,added,1,not tested,no,another error,experiments/file-shape-transfer/plan.md
+experiments/file-shape-transfer/run.py,added,1,no table,quoted,,experiments/file-shape-transfer/plan.md
+experiments/final-gap-bend/audit.py,drawn,1,same,no,,experiments/final-gap-bend/results.md
+experiments/final-gap-latency/check.py,first,1,same,quoted,,experiments/README.md
+experiments/final-gap-latency/score.py,first,1,same,quoted,,experiments/README.md
+experiments/finish_lead.py,drawn,1,same,no,,experiments/README.md
+experiments/first_voice.py,first,5,same,quoted,,experiments/README.md
+experiments/first_voice_check.py,first,2,same,quoted,,experiments/README.md
+experiments/five-click-scaling.py,added,2,no table,quoted,,theories/failed/five-click-scaling.md
+experiments/five-switch/check.py,first,1,same,no,,theories/failed/five-switch.md
+experiments/five-switch/run.py,first,3,same,no,,theories/failed/five-switch.md
+experiments/five_distances.py,first,1,same,quoted,,experiments/README.md
+experiments/fixed_code_budget.py,first,1,same,quoted,,experiments/README.md
+experiments/floating-audit/floating.py,first,2,same,no,,experiments/README.md
+experiments/floating-audit/one_dive.py,first,1,same,no,,experiments/README.md
+experiments/follower_age.py,first,1,same,quoted,,experiments/README.md
+experiments/forecast-limits/controls.py,drawn,1,same,no,,experiments/forecast-limits/README.md
+experiments/forecast-limits/test_limits.py,first,0,not started,no,,
+experiments/forecast-peeks/layout.py,drawn,1,not tested,no,another file that we do not hold,experiments/forecast-peeks/README.md
+experiments/foreign_endings.py,added,1,same,quoted,,experiments/README.md
+experiments/foreign_endings_check.py,added,1,same,no,,experiments/README.md
+experiments/fourth-return/extra.py,first,1,not tested,no,another file that we do not hold,theories/current/fourth-return.md
+experiments/fourth-return/run.py,first,1,not tested,no,another file that we do not hold,theories/current/fourth-return.md
+experiments/fourth-return/views.py,first,1,not tested,no,another file that we do not hold,theories/current/fourth-return.md
+experiments/fourth_cross.py,first,1,same,quoted,,experiments/README.md
+experiments/fourth_cross_alternate.py,first,1,same,no,,experiments/README.md
+experiments/fourth_cross_check.py,first,1,same,quoted,,experiments/README.md
+experiments/fourth_cross_order.py,first,1,same,no,,experiments/README.md
+experiments/fourth_cross_order_check.py,first,1,same,no,,experiments/README.md
+experiments/fourth_extension.py,first,3,same,quoted,,experiments/README.md
+experiments/fourth_library.py,first,1,same,no,,experiments/README.md
+experiments/fourth_pulse_screen.py,first,1,same,quoted,,experiments/README.md
+experiments/fourth_return.py,first,1,not tested,no,a Python package,experiments/README.md
+experiments/fourth_tail.py,first,1,same,no,,experiments/README.md
+experiments/full_train_window.py,first,1,same,quoted,,experiments/README.md
+experiments/fusion_across_years.py,first,1,same,quoted,,experiments/README.md
+experiments/galapagos_clan_mixture.py,first,1,no table,no,,discoveries/galapagos-clan-mixture.md
+experiments/gap-order/audit.py,first,1,same,no,,experiments/gap-order/README.md
+experiments/gap-size/follow.py,first,2,same,quoted,,experiments/gap-size/README.md
+experiments/gap_activity.py,first,1,no table,no,,experiments/README.md
+experiments/gap_clock.py,first,1,same,no,,experiments/README.md
+experiments/gap_domains.py,first,1,same,quoted,,experiments/README.md
+experiments/gap_domains_check.py,first,1,same,quoted,,experiments/README.md
+experiments/gap_position.py,first,1,no table,no,,experiments/README.md
+experiments/gap_position_check.py,first,1,no table,no,,experiments/README.md
+experiments/gap_position_motion.py,first,1,no table,no,,experiments/README.md
+experiments/gate_brier.py,first,1,same,no,,experiments/README.md
+experiments/gate_mae.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/gate_positions.py,first,1,no table,no,,experiments/README.md
+experiments/gero2016_identity_load.py,first,1,same,quoted,,experiments/caller-truth-screen.md
+experiments/gero2016_paper_check.py,added,1,no table,quoted,,experiments/caller-truth-screen.md
+experiments/hawaii_codas.py,first,3,not tested,no,another file that we do not hold,experiments/README.md
+experiments/hawaii_codas_false_alarms.py,first,1,no table,no,,experiments/hawaii-false-alarm-design-audit.md
+experiments/hawaii_codas_quality.py,first,1,not tested,no,sound that we do not hold,experiments/hawaii-codas-card.md
+experiments/hawaii_codas_score.py,first,1,no table,no,,experiments/README.md
+experiments/hawaii_codas_second.py,first,4,not tested,no,sound that we do not hold,experiments/hawaii-codas-second-plan.md
+experiments/head_hold.py,first,1,same,no,,experiments/head-hold.md
+experiments/heading_audit.py,first,0,not started,no,,
+experiments/hear_catalogue.py,first,1,same,dotted,,experiments/hear-catalogue/README.md
+experiments/hear_catalogue_check.py,first,1,same,quoted,,experiments/hear-catalogue/README.md
+experiments/hear_catalogue_posthoc.py,first,1,same,dotted,,experiments/hear-catalogue/README.md
+experiments/hear_catalogue_posthoc2.py,first,1,same,dotted,,experiments/hear-catalogue/README.md
+experiments/hear_who_check.py,first,1,same,quoted,,experiments/README.md
+experiments/hear_who_match.py,first,1,same,quoted,,experiments/hear-who-cross-view-plan.md
+experiments/heard-type-audit/after.py,first,0,not started,no,,
+experiments/heard-type-audit/audit.py,first,0,not started,no,,
+experiments/heard-type-audit/recount.py,first,1,same,quoted,,experiments/heard-type-audit/README.md
+experiments/heard-type-audit/steady.py,first,0,not started,no,,
+experiments/heard_coda.py,first,2,no table,no,,experiments/README.md
+experiments/heard_coda_surfacing.py,first,0,not started,no,,
+experiments/heard_coda_surfacing_review2.py,first,0,not started,no,,
+experiments/held_marks.py,first,1,same,quoted,,experiments/README.md
+experiments/held_marks_check.py,first,1,same,quoted,,experiments/README.md
+experiments/hidden-second/hidden_time.py,added,1,same,quoted,,experiments/README.md
+experiments/hidden-second/hidden_time_check.py,added,1,same,no,,experiments/README.md
+experiments/hidden-second/hidden_time_transfer.py,added,1,same,no,,experiments/README.md
+experiments/hidden_beat.py,first,2,no table,no,,experiments/README.md
+experiments/hidden_beat_check.py,first,1,no table,no,,experiments/README.md
+experiments/hidden_beat_posthoc.py,first,6,no table,no,,experiments/README.md
+experiments/hidden_beats.py,added,1,same,quoted,,experiments/README.md
+experiments/hidden_beats_check.py,added,1,same,no,,experiments/README.md
+experiments/hidden_dates.py,first,1,same,quoted,,experiments/README.md
+experiments/hidden_dates_check.py,first,1,same,no,,experiments/README.md
+experiments/hidden_position.py,added,1,same,quoted,,experiments/README.md
+experiments/hidden_position_check.py,added,1,same,no,,experiments/README.md
+experiments/hidden_position_repeats.py,added,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/hidden_position_transfer.py,added,1,no table,no,,experiments/README.md
+experiments/hidden_time.py,first,2,same,quoted,,experiments/README.md
+experiments/human_control_after.py,drawn,5,not tested,no,another file that we do not hold,experiments/README.md
+experiments/id_adaptday_quality.py,first,0,not started,no,,
+experiments/id_adeonline_order.py,first,0,not started,no,,
+experiments/id_adeonline_repeat.py,first,0,not started,no,,
+experiments/id_asymmetric.py,first,2,not tested,no,another file that we do not hold,experiments/id-asymmetric-replay.md
+experiments/id_audioablate.py,first,1,not tested,no,another error,experiments/id-audioablate.md
+experiments/id_audioabsent.py,first,0,not started,no,,
+experiments/id_audioassignment.py,first,0,not started,no,,
+experiments/id_audiobackground.py,first,1,same,no,,experiments/id-audiobackground.md
+experiments/id_audioblindcut.py,first,0,not started,no,,
+experiments/id_audioblindorigin.py,first,0,not started,no,,
+experiments/id_audioblindpulse.py,first,0,not started,no,,
+experiments/id_audioblindspan.py,first,0,not started,no,,
+experiments/id_audioguardalign.py,first,0,not started,no,,
+experiments/id_audioguardassign.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audioguardassign.md
+experiments/id_audioguardceiling.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audioguardceiling.md
+experiments/id_audioguardconsensus.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audioguardconsensus.md
+experiments/id_audioguardcontext.py,first,1,not tested,no,sound that we do not hold,experiments/id-audioguardcontext.md
+experiments/id_audioguardcycle.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audioguardcycle.md
+experiments/id_audioguarddual.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audioguarddual.md
+experiments/id_audioguardduplicate.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audioguardduplicate.md
+experiments/id_audioguardearly.py,first,0,not started,no,,
+experiments/id_audioguardfine.py,first,0,not started,no,,
+experiments/id_audioguardfineblind.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audioguardfineblind.md
+experiments/id_audioguardfineties.py,first,0,not started,no,,
+experiments/id_audioguardnull.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audioguardnull.md
+experiments/id_audioguardopen.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audioguardopen.md
+experiments/id_audioguardorient.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audioguardorient.md
+experiments/id_audioguardoverlap.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audioguardoverlap.md
+experiments/id_audioguardpairties.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audioguardpairties.md
+experiments/id_audioguardpartition.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audioguardpartition.md
+experiments/id_audioguardreject.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audioguardreject.md
+experiments/id_audioguardrejectpair.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audioguardrejectpair.md
+experiments/id_audioguardroster.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audioguardroster.md
+experiments/id_audioguardseparate.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audioguardseparate.md
+experiments/id_audioguardties.py,first,0,not started,no,,
+experiments/id_audiohub.py,drawn,1,not tested,no,sound that we do not hold,experiments/id-audiohub.md
+experiments/id_audioindependence.py,first,0,not started,no,,
+experiments/id_audiolabelbias.py,drawn,1,same,no,,experiments/id-audiolabelbias.md
+experiments/id_audiopast.py,first,0,not started,no,,
+experiments/id_audioprior.py,first,0,not started,no,,
+experiments/id_audiopriorspan.py,first,0,not started,no,,
+experiments/id_audioprovenance.py,first,1,not tested,quoted,another file that we do not hold,experiments/id-audioprovenance.md
+experiments/id_audiorhythmcoherence.py,first,0,not started,no,,
+experiments/id_audiorhythmenergy.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audiorhythmenergy.md
+experiments/id_audiorhythmguard.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audiorhythmguard.md
+experiments/id_audiorhythmlist.py,first,0,not started,no,,
+experiments/id_audiorhythmoffset.py,first,1,not tested,no,sound that we do not hold,experiments/id-audiorhythmoffset.md
+experiments/id_audiorhythmonset.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audiorhythmonset.md
+experiments/id_audiorhythmpool.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audiorhythmpool.md
+experiments/id_audiorhythmsearch.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audiorhythmsearch.md
+experiments/id_audiorhythmtransfer.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audiorhythmtransfer.md
+experiments/id_audiorhythmunique.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audiorhythmunique.md
+experiments/id_audioscreen.py,first,1,same,quoted,,experiments/id-audioscreen.md
+experiments/id_audiosharedref.py,first,0,not started,no,,
+experiments/id_audiosize.py,first,1,same,no,,experiments/id-audiosize.md
+experiments/id_audiosupport.py,first,0,not started,no,,
+experiments/id_audiotagbias.py,first,1,not tested,no,sound that we do not hold,experiments/id-audiotagbias.md
+experiments/id_audiotail.py,first,1,no table,no,,experiments/id-audiotail.md
+experiments/id_audiotimebias.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-audiotimebias.md
+experiments/id_block.py,first,1,not tested,no,sound that we do not hold,experiments/id-block.md
+experiments/id_blockreject.py,first,2,not tested,quoted,another error,experiments/id-blockreject.md
+experiments/id_cepstrum.py,first,0,not started,no,,
+experiments/id_cepstrum_march.py,first,1,not tested,no,another file that we do not hold,experiments/id-cepstrum.md
+experiments/id_cepstrum_open.py,first,0,not started,no,,
+experiments/id_coincident.py,first,1,not tested,no,sound that we do not hold,experiments/id-coincident.md
+experiments/id_coloration.py,first,0,not started,no,,
+experiments/id_coloration_omit.py,first,1,not tested,no,sound that we do not hold,experiments/id-coloration.md
+experiments/id_coloration_open.py,first,0,not started,no,,
+experiments/id_coloration_reference.py,first,1,not tested,no,sound that we do not hold,experiments/id-coloration.md
+experiments/id_coloration_transfer.py,first,0,not started,no,,
+experiments/id_contextpairs.py,first,1,same,quoted,,experiments/id-contextpairs.md
+experiments/id_contextperm.py,first,1,same,no,,experiments/id-contextperm.md
+experiments/id_crossedmark.py,first,0,not started,no,,
+experiments/id_crosspulse_interior.py,first,0,not started,no,,
+experiments/id_crosswindow_raw.py,first,0,not started,no,,
+experiments/id_datecells.py,first,0,not started,no,,
+experiments/id_daycontext.py,first,1,same,quoted,,experiments/id-daycontext.md
+experiments/id_daycontext_check.py,first,1,same,quoted,,experiments/id-daycontext.md
+experiments/id_dayvotes.py,first,0,not started,no,,
+experiments/id_delayjitter.py,first,0,not started,no,,
+experiments/id_delayplacebo.py,first,0,not started,no,,
+experiments/id_delayplacebo_score.py,first,0,not started,no,,
+experiments/id_edgeenergy.py,first,0,not started,no,,
+experiments/id_forwardaudit.py,first,0,not started,no,,
+experiments/id_fouranchor.py,first,1,not tested,no,another file that we do not hold,experiments/id-fouranchor.md
+experiments/id_fouranchor_check.py,first,1,not tested,no,another file that we do not hold,experiments/id-fouranchor.md
+experiments/id_fourjoin.py,first,0,not started,no,,
+experiments/id_fourjoin_check.py,first,1,not tested,quoted,sound that we do not hold,experiments/id-fourjoin.md
+experiments/id_fourtrains.py,first,0,not started,no,,
+experiments/id_fourtrains_check.py,first,0,not started,no,,
+experiments/id_frozenupdate.py,first,0,not started,no,,
+experiments/id_historyveto.py,first,0,not started,no,,
+experiments/id_joint.py,first,3,not tested,no,sound that we do not hold,experiments/id-joint.md
+experiments/id_joint_levels.py,first,0,not started,no,,
+experiments/id_labelselection.py,first,1,not tested,quoted,another file that we do not hold,experiments/id-labelselection.md
+experiments/id_lagrescue.py,first,0,not started,no,,
+experiments/id_lagtag_export.py,first,1,not tested,no,another file that we do not hold,experiments/id-lagtag.md
+experiments/id_localpeak.py,first,0,not started,no,,
+experiments/id_markambiguity.py,first,0,not started,no,,
+experiments/id_markmask_raw.py,first,0,not started,no,,
+experiments/id_markoffset.py,first,0,not started,no,,
+experiments/id_markoffset_support.py,first,0,not started,no,,
+experiments/id_matchedcurve.py,first,0,not started,no,,
+experiments/id_microtime_raw.py,first,0,not started,no,,
+experiments/id_missingfamily.py,first,0,not started,no,,
+experiments/id_mixture.py,first,0,not started,no,,
+experiments/id_negative.py,first,0,not started,no,,
+experiments/id_newcaller.py,first,0,not started,no,,
+experiments/id_newcaller_check.py,first,1,same,quoted,,experiments/id-newcaller.md
+experiments/id_newglobal.py,first,0,not started,no,,
+experiments/id_newreject.py,first,0,not started,no,,
+experiments/id_newscatter.py,first,0,not started,no,,
+experiments/id_offerblindtype.py,first,1,same,quoted,,experiments/id-offerblindtype.md
+experiments/id_offerexternal.py,first,1,same,quoted,,experiments/id-offerexternal.md
+experiments/id_offerglobal.py,first,1,same,quoted,,experiments/id-offerglobal.md
+experiments/id_offerlabels.py,first,1,same,quoted,,experiments/id-offerlabels.md
+experiments/id_offerprior.py,first,1,same,quoted,,experiments/id-offerprior.md
+experiments/id_outsiders.py,first,0,not started,no,,
+experiments/id_outsiders_split.py,first,0,not started,no,,
+experiments/id_pairaxis.py,first,1,same,no,,experiments/id-pairaxis.md
+experiments/id_paircenter.py,first,1,not tested,no,another file that we do not hold,experiments/id-paircenter.md
+experiments/id_pairday.py,first,1,not tested,quoted,another file that we do not hold,experiments/id-pairday.md
+experiments/id_pairjlabels.py,first,1,same,quoted,,experiments/id-pairjlabels.md
+experiments/id_pairlabels.py,first,1,label only,quoted,,experiments/id-pairlabels.md
+experiments/id_pairmix.py,first,0,not started,no,,
+experiments/id_pairmodal.py,first,1,not tested,quoted,another file that we do not hold,experiments/id-pairmodal.md
+experiments/id_pairoverlap.py,first,1,not tested,no,another file that we do not hold,experiments/id-pairoverlap.md
+experiments/id_pairprecision.py,first,1,not tested,no,another file that we do not hold,experiments/id-pairprecision.md
+experiments/id_pairroster.py,first,1,not tested,no,another file that we do not hold,experiments/id-pairroster.md
+experiments/id_pairshuffle.py,first,1,same,quoted,,experiments/id-pairshuffle.md
+experiments/id_partialpair_raw.py,first,0,not started,no,,
+experiments/id_pcmfolds_raw.py,first,0,not started,no,,
+experiments/id_peakquality.py,first,0,not started,no,,
+experiments/id_peakquality_check.py,first,1,not tested,no,another error,experiments/id-peakquality.md
+experiments/id_peakquality_data.py,first,0,not started,no,,
+experiments/id_peakquality_picks.py,first,2,not tested,no,another file that we do not hold,experiments/id-peakquality.md
+experiments/id_peakquality_rank.py,first,0,not started,no,,
+experiments/id_peakquality_template.py,first,0,not started,no,,
+experiments/id_peakratios_raw.py,first,0,not started,no,,
+experiments/id_pooledlag_absent.py,first,1,not tested,no,sound that we do not hold,experiments/id-pooledlag.md
+experiments/id_pooledlag_data.py,first,1,not tested,no,sound that we do not hold,experiments/id-pooledlag.md
+experiments/id_pooledlag_later.py,first,1,not tested,no,sound that we do not hold,experiments/id-pooledlag.md
+experiments/id_presence.py,first,1,same,quoted,,experiments/id-presence.md
+experiments/id_presencealert.py,first,0,not started,no,,
+experiments/id_prioroutside.py,first,1,not tested,no,another file that we do not hold,experiments/id-prioroutside.md
+experiments/id_pulse_nonlinear.py,first,1,not tested,no,sound that we do not hold,experiments/id-pulse.md
+experiments/id_pulseassign.py,first,0,not started,no,,
+experiments/id_pulsebackground_cross.py,first,0,not started,no,,
+experiments/id_pulseguard.py,first,0,not started,no,,
+experiments/id_pulseshape.py,first,0,not started,no,,
+experiments/id_pulseshape_peak.py,first,0,not started,no,,
+experiments/id_pulseshape_type.py,first,0,not started,no,,
+experiments/id_remotetransfer.py,first,1,not tested,no,another file that we do not hold,experiments/id-remotetransfer.md
+experiments/id_remotetransfer_control.py,first,1,not tested,no,another file that we do not hold,experiments/id-remotetransfer.md
+experiments/id_response.py,first,0,not started,no,,
+experiments/id_retag.py,first,2,same,no,,experiments/id-retag.md
+experiments/id_retag_review.py,first,1,same,no,,experiments/id-retag.md
+experiments/id_robustcurve.py,first,0,not started,no,,
+experiments/id_rolecontrol.py,first,0,not started,no,,
+experiments/id_selective.py,first,0,not started,no,,
+experiments/id_sharedmarks_raw.py,first,0,not started,no,,
+experiments/id_sightpastveto.py,first,1,same,quoted,,experiments/id-sightpastveto.md
+experiments/id_sightveto.py,first,0,not started,no,,
+experiments/id_single_check.py,first,0,not started,no,,
+experiments/id_spectralpath_raw.py,first,0,not started,no,,
+experiments/id_taper.py,first,0,not started,no,,
+experiments/id_unitbag.py,first,1,same,quoted,,experiments/id-unitbag.md
+experiments/id_unitcost.py,first,1,same,quoted,,experiments/id-unitcost.md
+experiments/id_unitfirst.py,first,1,same,quoted,,experiments/id-unitfirst.md
+experiments/id_unitunlabeled.py,first,1,not tested,quoted,another file that we do not hold,experiments/id-unitunlabeled.md
+experiments/id_verification.py,first,1,same,quoted,,experiments/id-verification.md
+experiments/id_verifier.py,first,0,not started,no,,
+experiments/id_verifier_transfer.py,first,0,not started,no,,
+experiments/id_veto.py,first,0,not started,no,,
+experiments/id_waveform.py,first,0,not started,no,,
+experiments/identified_floor_check.py,drawn,2,same,no,,experiments/README.md
+experiments/idle_roles.py,first,1,same,quoted,,experiments/README.md
+experiments/in_step.py,first,2,no table,no,,experiments/README.md
+experiments/in_step_check.py,first,1,no table,no,,experiments/README.md
+experiments/in_step_posthoc.py,first,1,no table,no,,experiments/README.md
+experiments/incoming/check.py,first,0,not started,no,,
+experiments/individual_repeat.py,first,1,same,quoted,,experiments/individual-repeat.md
+experiments/injected_response.py,first,0,not started,no,,
+experiments/injected_response_check.py,first,0,not started,no,,
+experiments/inner-clock/check.py,added,1,same,quoted,,experiments/inner-clock/README.md
+experiments/inner-clock/endings_check.py,added,1,same,quoted,,experiments/inner-clock/README.md
+experiments/inner-clock/noise.py,first,0,not started,no,,
+experiments/inner-clock/rivals.py,first,1,spelling,dotted,,experiments/inner-clock/README.md
+experiments/inner-clock/score.py,first,2,same,dotted,,experiments/inner-clock/README.md
+experiments/inner-clock/why_check.py,added,1,same,quoted,,experiments/inner-clock/README.md
+experiments/inner_order.py,added,1,same,quoted,,experiments/README.md
+experiments/inner_order_check.py,added,1,same,no,,experiments/README.md
+experiments/interference.py,first,1,same,quoted,,experiments/README.md
+experiments/interference_audit.py,first,1,same,no,,experiments/README.md
+experiments/interior-coda-deceleration/check.py,first,1,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/interior-coda-deceleration/score.py,first,2,same,quoted,,experiments/README.md
+experiments/interior_delay.py,first,1,same,quoted,,experiments/README.md
+experiments/intervening-call/exact.py,first,1,not tested,no,another file that we do not hold,theories/current/intervening-call.md
+experiments/intervening-call/run.py,first,2,not tested,no,another file that we do not hold,theories/current/intervening-call.md
+experiments/intervening_check.py,first,0,not started,no,,
+experiments/ipi_clarity.py,first,4,not tested,quoted,too slow or too much memory,theories/failed/ipi-clarity.md
+experiments/ipi_clarity_check.py,first,1,not tested,quoted,too slow or too much memory,experiments/README.md
+experiments/ipi_octave_recurrence.py,first,2,same,quoted,,experiments/README.md
+experiments/ipi_octave_recurrence_check.py,first,1,same,quoted,,experiments/README.md
+experiments/ipi_roles.py,first,1,same,quoted,,experiments/README.md
+experiments/join-pulse-clock/check.py,first,1,same,quoted,,experiments/README.md
+experiments/join-pulse-clock/run.py,first,2,same,no,,experiments/README.md
+experiments/join_cycle.py,first,7,same,quoted,,experiments/README.md
+experiments/join_cycle_check.py,first,4,same,quoted,,experiments/README.md
+experiments/join_cycle_opportunity_cap.py,first,1,not tested,no,too slow or too much memory,experiments/README.md
+experiments/join_margin.py,first,1,same,no,,experiments/README.md
+experiments/join_opening_match.py,first,2,not tested,quoted,too slow or too much memory,experiments/README.md
+experiments/join_opening_match_check.py,first,1,not tested,quoted,too slow or too much memory,experiments/README.md
+experiments/join_order.py,first,1,same,quoted,,experiments/README.md
+experiments/join_order_check.py,first,1,same,quoted,,experiments/README.md
+experiments/join_stereo.py,first,1,same,no,,experiments/README.md
+experiments/join_witness.py,first,1,same,quoted,,experiments/README.md
+experiments/joining_when_busy.py,drawn,4,same,no,,experiments/README.md
+experiments/joining_when_busy_check.py,first,1,same,quoted,,experiments/README.md
+experiments/joint_quiet_posthoc.py,first,1,same,quoted,,experiments/joint-quiet-recheck.md
+experiments/joint_quiet_posthoc2.py,first,1,same,no,,experiments/joint-quiet-recheck.md
+experiments/joint_quiet_posthoc3.py,first,1,same,no,,experiments/joint-quiet-recheck.md
+experiments/joint_quiet_recheck.py,first,2,same,quoted,,experiments/README.md
+experiments/juvenile_support.py,first,0,not started,no,,
+experiments/known-callers/after-review.py,first,1,not tested,no,too slow or too much memory,experiments/README.md
+experiments/known-callers/cage_calls.py,first,1,no table,no,,experiments/README.md
+experiments/known-callers/posthoc.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/known-callers/review-planted.py,first,1,not tested,no,too slow or too much memory,experiments/README.md
+experiments/known-callers/score.py,first,9,same,no,,experiments/README.md
+experiments/lag_window.py,first,1,same,quoted,,experiments/README.md
+experiments/last-minute/checks.py,drawn,1,same,no,,experiments/README.md
+experiments/last_voice.py,first,0,not started,no,,
+experiments/later_repertoire.py,first,1,same,quoted,,experiments/README.md
+experiments/lead_placebo.py,first,2,same,quoted,,experiments/README.md
+experiments/lead_placebo_interval.py,first,1,not tested,no,too slow or too much memory,experiments/README.md
+experiments/lead_placebo_interval_check.py,first,2,same,no,,experiments/README.md
+experiments/lead_placebo_may.py,first,1,not tested,no,too slow or too much memory,experiments/README.md
+experiments/level_pitch.py,first,2,same,no,,experiments/README.md
+experiments/line-robbing-spread/killer_whales.py,added,1,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/listener-days/check.py,first,1,not tested,dotted,too slow or too much memory,experiments/listener-days/README.md
+experiments/listener-days/power.py,first,6,not tested,quoted,too slow or too much memory,experiments/listener-days/README.md
+experiments/listener_ceiling_review.py,first,0,not started,no,,
+experiments/listener_identity.py,first,1,same,quoted,,experiments/README.md
+experiments/listener_identity_check.py,first,1,same,quoted,,experiments/README.md
+experiments/listener_rule.py,first,3,no table,no,,experiments/README.md
+experiments/listener_rule_addendum.py,first,3,no table,no,,experiments/README.md
+experiments/listener_rule_check.py,first,2,same,quoted,,experiments/README.md
+experiments/listener_rule_posthoc.py,first,1,no table,no,,experiments/README.md
+experiments/listing-share/example.py,drawn,1,no table,no,,experiments/README.md
+experiments/local_contrasts.py,first,1,same,quoted,,experiments/README.md
+experiments/local_contrasts_check.py,first,1,same,no,,experiments/README.md
+experiments/local_echo.py,first,1,same,quoted,,experiments/README.md
+experiments/local_motion.py,first,1,same,no,,experiments/README.md
+experiments/local_turn.py,first,2,same,quoted,,experiments/README.md
+experiments/longer_faster.py,first,2,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/longer_faster_check.py,first,1,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/longer_faster_transfer.py,first,0,not started,no,,
+experiments/lull-timing/origins.py,first,1,not tested,no,too slow or too much memory,experiments/README.md
+experiments/margin_model.py,first,1,no table,no,,experiments/margin-timing.md
+experiments/margin_pair.py,first,2,not tested,no,another file that we do not hold,experiments/margin-timing.md
+experiments/margin_score.py,first,3,not tested,no,another file that we do not hold,experiments/margin-timing.md
+experiments/marker_crossing.py,first,1,same,quoted,,experiments/README.md
+experiments/masked_selection.py,first,1,same,no,,experiments/README.md
+experiments/matched_endings.py,added,1,same,quoted,,experiments/README.md
+experiments/matched_endings_check.py,added,1,same,no,,experiments/README.md
+experiments/matched_phase.py,first,1,same,no,,experiments/matched-phase.md
+experiments/matched_rate.py,first,0,not started,no,,
+experiments/matched_returns.py,first,1,not tested,quoted,another error,experiments/README.md
+experiments/matched_start.py,first,0,not started,no,,
+experiments/matched_start_check.py,first,0,not started,no,,
+experiments/matched_wearer.py,first,6,no table,no,,experiments/README.md
+experiments/matched_wearer_check.py,first,3,same,quoted,,experiments/README.md
+experiments/maternal_rhythm.py,first,1,same,quoted,,experiments/maternal-rhythm.md
+experiments/may_join.py,first,4,same,quoted,,experiments/README.md
+experiments/may_own_cycle.py,first,3,not tested,quoted,too slow or too much memory,experiments/README.md
+experiments/may_own_cycle_check.py,first,1,not tested,quoted,too slow or too much memory,experiments/README.md
+experiments/may_wearer_join.py,first,4,same,quoted,,experiments/README.md
+experiments/may_wearer_join_check.py,first,1,same,quoted,,experiments/README.md
+experiments/middle_order.py,first,1,same,quoted,,experiments/README.md
+experiments/minimal_vowel_check.py,first,1,same,no,,experiments/minimal-vowel-replay.md
+experiments/minimal_vowels.py,first,1,same,no,,experiments/minimal-vowel-replay.md
+experiments/mirror_continuous.py,first,2,same,no,,experiments/lead-window-bounds.md
+experiments/mirror_data.py,first,1,same,quoted,,experiments/lead-window-bounds.md
+experiments/mirror_sharp.py,first,3,same,no,,experiments/lead-window-bounds.md
+experiments/mirror_split.py,first,2,same,no,,experiments/lead-window-bounds.md
+experiments/miscredit.py,first,3,no table,no,,experiments/README.md
+experiments/miscredit_check.py,first,2,no table,no,,experiments/README.md
+experiments/miscredit_direction.py,first,1,same,no,,experiments/README.md
+experiments/miscredit_posthoc.py,first,3,no table,no,,experiments/README.md
+experiments/missed_click_slope.py,first,7,same,no,,experiments/README.md
+experiments/missed_click_slope_check.py,first,1,same,quoted,,experiments/README.md
+experiments/mix_pairs.py,first,1,same,quoted,,theories/failed/recording-mix.md
+experiments/moon/check.py,added,1,same,quoted,,experiments/moon/README.md
+experiments/moon/score.py,extra,2,same,dotted,,experiments/moon/README.md
+experiments/motion_context.py,first,1,same,no,,experiments/README.md
+experiments/motion_context_check.py,first,1,same,no,,experiments/README.md
+experiments/motion_links.py,first,2,same,quoted,,experiments/README.md
+experiments/motion_links_check.py,first,0,not started,no,,
+experiments/motion_transfer_test.py,first,0,not started,no,,
+experiments/motion_transfer_test_check.py,first,0,not started,no,,
+experiments/name_or_abstain.py,first,0,not started,no,,
+experiments/named-spread/check.py,first,1,same,quoted,,experiments/README.md
+experiments/named-spread/run.py,first,1,same,quoted,,experiments/README.md
+experiments/near_join.py,first,4,same,quoted,,experiments/README.md
+experiments/near_join_checks.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/near_join_posthoc.py,first,2,same,quoted,,experiments/README.md
+experiments/near_join_size.py,first,1,same,quoted,,experiments/README.md
+experiments/near_join_sources.py,first,2,not tested,no,another file that we do not hold,experiments/README.md
+experiments/near_overlap.py,first,1,same,no,,experiments/README.md
+experiments/next-collection/attack.py,added,2,not tested,no,another file that we do not hold,experiments/README.md
+experiments/next-collection/check.py,added,2,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/next-collection/method_choices.py,added,2,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/next-collection/nextsea.py,added,6,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/next-collection/open_choices.py,added,2,not tested,no,another file that we do not hold,experiments/README.md
+experiments/next-collection/review_attack.py,added,2,not tested,no,another file that we do not hold,experiments/README.md
+experiments/next-collection/review_check.py,added,2,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/next_role_april.py,first,1,not tested,no,another error,experiments/README.md
+experiments/next_role_transfer.py,first,1,not tested,no,another error,experiments/README.md
+experiments/noise_gaps.py,added,1,no table,quoted,,experiments/README.md
+experiments/noise_repeats.py,added,1,no table,quoted,,experiments/README.md
+experiments/noise_wearer_join.py,added,1,no table,quoted,,theories/failed/noise-wearer-join.md
+experiments/noise_wearer_join_verify.py,added,1,no table,quoted,,theories/failed/noise-wearer-join.md
+experiments/ntp_rangefinder_controls.py,added,1,no table,quoted,,theories/current/ntp-rangefinder-controls.md
+experiments/number-two/added.py,first,1,not tested,no,too slow or too much memory,experiments/README.md
+experiments/number-two/after.py,first,1,not tested,no,too slow or too much memory,experiments/README.md
+experiments/number-two/list.py,first,1,not tested,quoted,another file that we do not hold,theories/current/number-two.md
+experiments/number-two/power.py,first,2,same,no,,theories/current/number-two.md
+experiments/number-two/rerun.py,first,4,spelling,no,,experiments/README.md
+experiments/number-two/revisit.py,first,1,not tested,no,too slow or too much memory,experiments/README.md
+experiments/obs403.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/odd_calls.py,first,9,same,quoted,,experiments/README.md
+experiments/odd_calls_check.py,added,3,same,quoted,,experiments/README.md
+experiments/odd_calls_review.py,first,0,not started,no,,
+experiments/off-beat-audit/audit.py,first,1,same,no,,experiments/README.md
+experiments/off-beat-audit/check.py,first,1,same,quoted,,experiments/README.md
+experiments/off-beat/challenge.py,first,1,not tested,no,too slow or too much memory,experiments/README.md
+experiments/off-beat/check.py,first,1,same,quoted,,experiments/README.md
+experiments/off-beat/score.py,first,1,same,no,,experiments/README.md
+experiments/off-beat/simulate.py,first,1,not tested,no,too slow or too much memory,experiments/README.md
+experiments/off-whale-audit/inside.py,first,2,not tested,no,another error,experiments/off-whale-audit/README.md
+experiments/offset_site.py,first,1,same,quoted,,experiments/README.md
+experiments/older_call.py,first,1,same,quoted,,experiments/README.md
+experiments/older_call_check.py,first,1,same,quoted,,experiments/README.md
+experiments/older_templates.py,first,1,same,quoted,,experiments/README.md
+experiments/one-name/after.py,first,0,not started,no,,
+experiments/one_sided_range.py,first,1,same,quoted,,experiments/README.md
+experiments/one_whale_ranges_check.py,first,1,same,quoted,,experiments/README.md
+experiments/online_pace.py,first,1,same,quoted,,experiments/README.md
+experiments/online_pace_check.py,first,1,same,quoted,,experiments/README.md
+experiments/onset-and-form.py,first,1,same,no,,experiments/README.md
+experiments/onset-order/lead.py,first,1,same,no,,experiments/README.md
+experiments/onset_completion_order.py,first,1,same,quoted,,experiments/README.md
+experiments/onset_completion_order_check.py,first,1,same,quoted,,experiments/README.md
+experiments/onset_completion_overlap_posthoc.py,first,1,same,quoted,,experiments/onset-completion-overlap.md
+experiments/onset_completion_overlap_posthoc_check.py,first,1,same,quoted,,experiments/onset-completion-overlap.md
+experiments/onset_direction.py,first,1,same,quoted,,experiments/README.md
+experiments/onset_race.py,first,1,same,quoted,,experiments/README.md
+experiments/opening-credit/check.py,first,1,same,no,,experiments/README.md
+experiments/opening-credit/score.py,first,1,same,no,,experiments/README.md
+experiments/opening-effort/copies.py,first,1,no table,no,,experiments/opening-effort/README.md
+experiments/opening-effort/coverage.py,first,0,not started,no,,
+experiments/opening-effort/replay.py,first,0,not started,no,,
+experiments/opening-effort/threshold.py,first,1,not tested,no,another file that we do not hold,experiments/opening-effort/README.md
+experiments/opening-pulse-pair/check.py,first,1,same,quoted,,experiments/README.md
+experiments/opening-pulse-pair/run.py,first,2,same,no,,experiments/README.md
+experiments/opening-vertical-speed.py,added,2,no table,quoted,,theories/failed/opening-vertical-speed.md
+experiments/opening-voice/check.py,first,1,label only,quoted,,theories/failed/length-and-voice.md
+experiments/opening-voice/joint.py,first,1,same,no,,theories/failed/length-and-voice.md
+experiments/opening-voice/study.py,first,1,same,no,,theories/failed/length-and-voice.md
+experiments/opening_end_check.py,first,0,not started,no,,
+experiments/order_cost.py,added,1,same,quoted,,experiments/README.md
+experiments/order_cost_check.py,added,1,same,no,,experiments/README.md
+experiments/ornament_choices.py,first,0,not started,no,,
+experiments/ornament_views.py,first,0,not started,no,,
+experiments/other_count.py,first,1,same,quoted,,experiments/README.md
+experiments/other_count_audit.py,first,1,same,no,,experiments/README.md
+experiments/other_count_frequency.py,first,1,same,no,,experiments/README.md
+experiments/other_count_release.py,first,1,same,no,,experiments/README.md
+experiments/other_role.py,first,1,same,quoted,,experiments/README.md
+experiments/other_role_check.py,first,1,same,quoted,,experiments/README.md
+experiments/other_shape.py,first,1,same,no,,experiments/README.md
+experiments/other_shortage.py,first,4,no table,no,,experiments/README.md
+experiments/other_shortage_check.py,first,1,same,quoted,,experiments/README.md
+experiments/other_shortage_posthoc.py,first,1,no table,no,,experiments/README.md
+experiments/other_voice_strokes.py,first,0,not started,no,,
+experiments/overdue_beat.py,first,1,same,quoted,,experiments/README.md
+experiments/overdue_beat_audit.py,first,1,same,no,,experiments/README.md
+experiments/overlap-gap-repair/analysis.py,first,1,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/overlap-suite/core.py,extra,1,no table,no,,experiments/README.md
+experiments/overlap-suite/iter02/check.py,drawn,1,not tested,no,another error,experiments/overlap-suite/iter02/plan.md
+experiments/overlap-suite/iter02/score.py,first,2,same,quoted,,experiments/overlap-suite/iter02/plan.md
+experiments/overlap-suite/iter03/score.py,first,2,same,quoted,,experiments/overlap-suite/iter03/plan.md
+experiments/overlap-suite/iter04/score.py,first,2,label only,quoted,,experiments/overlap-suite/iter04/plan.md
+experiments/overlap-suite/iter05/score.py,first,2,same,quoted,,experiments/overlap-suite/iter05/plan.md
+experiments/overlap-suite/iter07/score.py,first,2,same,quoted,,experiments/overlap-suite/iter07/plan.md
+experiments/overlap-suite/iter08/score.py,first,2,same,quoted,,experiments/overlap-suite/iter08/plan.md
+experiments/overlap-suite/iter09/score.py,first,2,label only,quoted,,experiments/overlap-suite/iter09/plan.md
+experiments/overlap-suite/iter10/score.py,first,2,same,quoted,,experiments/overlap-suite/iter10/plan.md
+experiments/overlap-suite/iter11/score.py,first,2,same,quoted,,experiments/overlap-suite/iter11/plan.md
+experiments/overlap_phase_reset.py,first,1,same,quoted,,experiments/README.md
+experiments/overlap_phase_reset_check.py,first,1,same,quoted,,experiments/README.md
+experiments/overlap_reversal.py,first,1,same,quoted,,experiments/README.md
+experiments/overlap_tempo.py,first,1,same,quoted,,experiments/README.md
+experiments/overlap_tempo_check.py,first,1,same,quoted,,experiments/README.md
+experiments/overlap_turn.py,first,3,same,quoted,,experiments/README.md
+experiments/own_cycle.py,first,4,not tested,quoted,too slow or too much memory,experiments/README.md
+experiments/own_cycle_2018.py,first,5,not tested,no,another file that we do not hold,experiments/README.md
+experiments/own_cycle_2018_robust.py,first,4,no table,no,,experiments/README.md
+experiments/own_cycle_2018_rotation.py,first,1,no table,no,,experiments/README.md
+experiments/own_cycle_check.py,first,2,not tested,quoted,too slow or too much memory,experiments/README.md
+experiments/pace-reset/check.py,first,1,same,quoted,,theories/current/pace-reset.md
+experiments/pace-stability/check.py,first,1,same,quoted,,theories/current/pace-stability.md
+experiments/pace-stability/run.py,first,1,same,no,,theories/current/pace-stability.md
+experiments/pace-triangles/check.py,first,1,same,quoted,,theories/failed/pace-triangles.md
+experiments/pace-triangles/run.py,first,1,same,no,,theories/failed/pace-triangles.md
+experiments/pace_bracket.py,first,1,same,quoted,,experiments/README.md
+experiments/pacific-day-social-context/score.py,added,1,not tested,quoted,another file that we do not hold,experiments/pacific-day-social-context/README.md
+experiments/pacific-day-social-context/verify.py,added,1,not tested,no,another file that we do not hold,experiments/pacific-day-social-context/README.md
+experiments/pacific-fast-start/angle.py,added,1,not tested,no,a Python package,experiments/README.md
+experiments/pacific-fast-start/cards.py,added,2,not tested,no,a Python package,experiments/README.md
+experiments/pacific-fast-start/earlier.py,added,2,not tested,no,a Python package,experiments/README.md
+experiments/pacific-fast-start/figure.py,added,1,not tested,no,a Python package,experiments/README.md
+experiments/pacific-fast-start/grid.py,first,0,not started,no,,
+experiments/pacific-fast-start/lines.py,added,2,not tested,no,a Python package,experiments/README.md
+experiments/pair_motion_check.py,first,0,not started,no,,
+experiments/pair_range.py,first,4,same,quoted,,experiments/README.md
+experiments/pair_ratio.py,added,2,same,quoted,,experiments/README.md
+experiments/pair_tests.py,added,2,same,quoted,,experiments/README.md
+experiments/pair_voice.py,first,3,same,no,,experiments/README.md
+experiments/pair_voice_neighbours.py,first,1,same,no,,experiments/README.md
+experiments/paired-descent-pace/check_movement.py,added,1,no table,no,,experiments/README.md
+experiments/paired-descent-pace/verify.py,added,1,no table,no,,experiments/README.md
+experiments/paired-id-shape/check.py,first,1,same,quoted,,experiments/paired-id-shape/README.md
+experiments/paired-id-shape/score.py,first,1,same,quoted,,experiments/paired-id-shape/README.md
+experiments/paired_ending.py,first,1,same,no,,experiments/README.md
+experiments/paired_interruption.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/paired_path_check.py,drawn,1,same,no,,experiments/README.md
+experiments/paired_smooth.py,drawn,1,same,no,,experiments/README.md
+experiments/paired_span.py,first,1,same,quoted,,experiments/README.md
+experiments/paired_span_check.py,first,1,same,no,,experiments/README.md
+experiments/paired_span_stream.py,first,1,same,no,,experiments/README.md
+experiments/paired_speed_change.py,drawn,1,same,no,,experiments/README.md
+experiments/paired_stay.py,first,1,same,quoted,,experiments/README.md
+experiments/paired_stay_check.py,first,1,same,quoted,,experiments/README.md
+experiments/paired_turns.py,drawn,1,same,no,,experiments/README.md
+experiments/paired_wait.py,first,2,same,no,,experiments/paired-wait.md
+experiments/paired_wait_base.py,first,3,same,no,,experiments/paired-wait.md
+experiments/paired_wait_clock.py,first,4,same,no,,experiments/paired-wait.md
+experiments/paired_wait_controls.py,first,1,not tested,no,another error,experiments/paired-wait.md
+experiments/partner-step.py,added,2,no table,quoted,,theories/failed/partner-step.md
+experiments/partner_bits.py,first,1,same,quoted,,experiments/README.md
+experiments/partner_bits_audit.py,first,1,same,no,,experiments/README.md
+experiments/partner_bits_marks.py,first,1,label only,quoted,,experiments/README.md
+experiments/partner_bits_release.py,first,1,same,no,,experiments/README.md
+experiments/partner_fluke.py,first,1,same,quoted,,experiments/README.md
+experiments/partner_shape_release.py,first,1,same,quoted,,experiments/README.md
+experiments/path_profile.py,first,3,not tested,no,a Python package,experiments/README.md
+experiments/path_profile_witness.py,first,2,not tested,no,a Python package,experiments/README.md
+experiments/path_rivals.py,first,1,same,quoted,,experiments/README.md
+experiments/path_rivals_check.py,first,0,not started,no,,
+experiments/pause-after-repeats.py,added,2,no table,quoted,,theories/failed/pause-after-repeats.md
+experiments/pause-and-role.py,first,3,same,no,,theories/current/pause-and-role.md
+experiments/pause-coverage/next.py,added,1,same,no,,theories/failed/pause-coverage.md
+experiments/pause_across_tags.py,first,1,same,quoted,,experiments/README.md
+experiments/pause_phase.py,first,0,not started,no,,
+experiments/peak_choice_check.py,drawn,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/peak_returns.py,first,1,not tested,quoted,sound that we do not hold,experiments/README.md
+experiments/peak_returns_check.py,first,1,not tested,quoted,sound that we do not hold,experiments/README.md
+experiments/peak_runner.py,added,1,same,quoted,,experiments/README.md
+experiments/peak_runner_check.py,added,1,same,quoted,,experiments/README.md
+experiments/period-change/review.py,first,1,same,no,,theories/failed/period-change.md
+experiments/period-change/run.py,first,1,same,quoted,,theories/failed/period-change.md
+experiments/personal-cycle/check.py,first,1,same,quoted,,theories/failed/personal-cycle.md
+experiments/personal_pause_check.py,first,0,not started,no,,
+experiments/phase-echo/verify.py,drawn,1,not tested,no,another file that we do not hold,experiments/phase-echo/README.md
+experiments/phase_geometry.py,first,1,same,quoted,,experiments/README.md
+experiments/phase_geometry_check.py,first,1,same,no,,experiments/README.md
+experiments/phase_landing.py,first,1,same,quoted,,experiments/README.md
+experiments/phase_landing_check.py,first,1,same,quoted,,experiments/README.md
+experiments/photo-encounter-clock/check.py,first,1,not tested,quoted,another error,experiments/photo-encounter-clock/README.md
+experiments/photo-encounter-clock/score.py,first,1,same,quoted,,experiments/photo-encounter-clock/README.md
+experiments/photo-schedule/review_check.py,first,1,no table,no,,experiments/README.md
+experiments/phrase-return/after_review.py,first,3,label only,dotted,,experiments/README.md
+experiments/phrase-return/by_clan.py,first,1,no table,no,,experiments/README.md
+experiments/phrase-return/score.py,first,3,same,dotted,,experiments/README.md
+experiments/phrase-return/stretch.py,first,1,not tested,no,another error,experiments/README.md
+experiments/pitch-phase/phase.py,first,2,same,no,,experiments/pitch-phase/README.md
+experiments/pitch-phase/test_method.py,first,1,no table,no,,experiments/pitch-phase/README.md
+experiments/pitch_delay.py,drawn,3,not tested,no,another file that we do not hold,experiments/README.md
+experiments/pitch_labels.py,first,1,same,no,,experiments/README.md
+experiments/plan-gaps/clean_pressure.py,first,7,same,no,,experiments/plan-gaps/pressure-fault.md
+experiments/plan-gaps/readers_1452_check.py,drawn,1,same,no,,experiments/plan-gaps/readers-1452.md
+experiments/plan-kept/count.py,first,1,not tested,no,another error,experiments/plan-kept/README.md
+experiments/playback-size/after.py,first,0,not started,no,,
+experiments/playback-size/check.py,first,2,same,quoted,,experiments/README.md
+experiments/playback-size/plays.py,first,7,same,quoted,,experiments/README.md
+experiments/playback-size/review_check.py,first,2,same,quoted,,experiments/README.md
+experiments/posture-audit/turned.py,first,5,same,no,,experiments/README.md
+experiments/pre_entry_cues.py,first,1,same,quoted,,experiments/README.md
+experiments/prefix-order/analyze.py,first,1,not tested,no,another file that we do not hold,experiments/prefix-order/README.md
+experiments/prefix-order/benchmark.py,first,1,not tested,no,another file that we do not hold,experiments/prefix-order/README.md
+experiments/prefix-order/guards.py,first,1,not tested,no,another file that we do not hold,experiments/prefix-order/README.md
+experiments/prefix-order/independent.py,first,1,not tested,quoted,another error,experiments/prefix-order/README.md
+experiments/prefix-order/test.py,first,1,no table,no,,experiments/prefix-order/README.md
+experiments/prefix-order/verify.py,first,1,not tested,quoted,another file that we do not hold,experiments/prefix-order/README.md
+experiments/prefix_audit.py,drawn,1,no table,no,,experiments/README.md
+experiments/prefix_code.py,first,2,same,quoted,,experiments/prefix-code-results.md
+experiments/prefix_collision_list.py,first,2,same,no,,experiments/prefix-code-results.md
+experiments/prefix_rich_transfer.py,first,2,no table,no,,experiments/prefix-rich-transfer-results.md
+experiments/prefix_spectrum.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/pressure-tempo/check.py,first,1,same,dotted,,experiments/pressure-tempo/README.md
+experiments/pressure-tempo/score.py,first,1,same,quoted,,experiments/pressure-tempo/README.md
+experiments/previous_cue_check.py,first,0,not started,no,,
+experiments/prior_delay.py,first,1,same,no,,experiments/README.md
+experiments/profile-direction/check.py,first,1,same,no,,experiments/profile-direction/README.md
+experiments/profile-direction/score.py,first,1,same,quoted,,experiments/profile-direction/README.md
+experiments/profile-direction/test_direction.py,first,1,no table,no,,experiments/profile-direction/README.md
+experiments/projected-beat.py,first,1,same,no,,experiments/README.md
+experiments/prolong.py,first,2,same,quoted,,experiments/README.md
+experiments/prolong_check.py,first,1,same,quoted,,experiments/README.md
+experiments/prolong_review.py,first,4,same,no,,experiments/README.md
+experiments/pulse_check.py,first,1,same,quoted,,experiments/README.md
+experiments/pulse_octave.py,first,1,same,quoted,,experiments/pulse-octave-plan.md
+experiments/pulse_passport.py,first,3,same,quoted,,experiments/README.md
+experiments/pulse_portability.py,first,1,same,quoted,,experiments/README.md
+experiments/pulse_range.py,extra,1,same,no,,experiments/README.md
+experiments/pulse_range_check.py,first,1,same,quoted,,experiments/README.md
+experiments/pulse_range_test.py,added,1,no table,quoted,,experiments/README.md
+experiments/pulse_rival.py,first,2,same,quoted,,experiments/README.md
+experiments/pulse_slip.py,first,1,same,quoted,,experiments/README.md
+experiments/pulse_slip_check.py,added,1,same,quoted,,experiments/README.md
+experiments/pulse_swap.py,first,0,not started,no,,
+experiments/pulse_swap_field.py,first,0,not started,no,,
+experiments/pulse_trim.py,first,1,same,quoted,,experiments/README.md
+experiments/pulse_trim_check.py,extra,1,same,no,,experiments/README.md
+experiments/pulse_verify.py,added,1,same,quoted,,experiments/README.md
+experiments/quiet_offsets.py,first,1,same,no,,experiments/README.md
+experiments/quiet_recruit.py,first,3,same,quoted,,experiments/README.md
+experiments/quiet_recruit_check.py,first,3,same,quoted,,experiments/README.md
+experiments/quiet_recruit_coverage.py,first,2,same,no,,experiments/README.md
+experiments/quiet_recruit_posthoc.py,first,1,same,no,,experiments/README.md
+experiments/quietjoin_anchor.py,first,0,not started,no,,
+experiments/quietjoin_audio.py,first,0,not started,no,,
+experiments/quietjoin_calibration.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/quietjoin_donor.py,first,0,not started,no,,
+experiments/quietjoin_edges.py,first,1,not tested,quoted,sound that we do not hold,experiments/README.md
+experiments/quietjoin_envelope.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/quietjoin_joint.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/quietjoin_march.py,first,0,not started,no,,
+experiments/quietjoin_offset.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/quietjoin_order.py,first,1,not tested,quoted,sound that we do not hold,experiments/README.md
+experiments/quietjoin_outside.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/quietjoin_precursor.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/quietjoin_receiver.py,first,0,not started,no,,
+experiments/quietjoin_relative.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/quietjoin_return.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/quietjoin_return_check.py,first,1,not tested,no,another error,experiments/README.md
+experiments/quietjoin_rival.py,first,1,not tested,quoted,sound that we do not hold,experiments/README.md
+experiments/quietjoin_slide.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/quietjoin_tail.py,first,1,not tested,quoted,sound that we do not hold,experiments/README.md
+experiments/quietjoin_transfer.py,first,1,same,quoted,,experiments/README.md
+experiments/quorum-overlap-witness/audit.py,first,1,not tested,quoted,another file that we do not hold,experiments/quorum-overlap-witness/README.md
+experiments/quorum-overlap-witness/check.py,first,1,not tested,quoted,another file that we do not hold,experiments/quorum-overlap-witness/README.md
+experiments/quorum_descent.py,first,1,not tested,quoted,another error,experiments/README.md
+experiments/quorum_descent_check.py,first,1,not tested,quoted,another error,experiments/README.md
+experiments/quorum_descent_posthoc.py,first,2,same,quoted,,experiments/README.md
+experiments/random-start/t1107.py,first,0,not started,no,,
+experiments/rank-spacing/plot.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/rare_turn.py,first,9,same,quoted,,experiments/README.md
+experiments/rare_turn_check.py,first,3,same,quoted,,experiments/README.md
+experiments/rare_types.py,first,4,not tested,no,too slow or too much memory,experiments/README.md
+experiments/rareform_effort.py,first,1,same,quoted,,theories/failed/rareform-effort.md
+experiments/rareform_effort_check.py,first,1,same,quoted,,theories/failed/rareform-effort.md
+experiments/ratios/check.py,added,1,same,quoted,,experiments/ratios/README.md
+experiments/ratios/score.py,added,2,no table,quoted,,experiments/ratios/README.md
+experiments/rear_transfer.py,first,1,same,quoted,,experiments/README.md
+experiments/rear_transfer_check.py,first,1,same,quoted,,experiments/README.md
+experiments/receiver_sample.py,first,3,same,no,,experiments/README.md
+experiments/recent-starts/audit.py,first,1,same,no,,experiments/README.md
+experiments/recent-starts/check.py,first,1,same,no,,experiments/README.md
+experiments/recent_source.py,first,2,same,quoted,,experiments/README.md
+experiments/recipient-phase/check.py,first,1,not tested,quoted,another error,experiments/README.md
+experiments/recipient-phase/score.py,first,1,not tested,quoted,another error,experiments/README.md
+experiments/recipient/forecast.py,first,3,same,no,,experiments/README.md
+experiments/recipient/omissions.py,first,0,not started,no,,
+experiments/recipient/related.py,first,0,not started,no,,
+experiments/recipient/wham.py,first,2,not tested,no,sound that we do not hold,experiments/recipient/README.md
+experiments/recipient_audit.py,first,1,same,no,,experiments/README.md
+experiments/recipient_sex.py,first,2,same,quoted,,experiments/README.md
+experiments/recipient_turn.py,first,3,same,no,,experiments/README.md
+experiments/reciprocal_clocks.py,first,0,not started,no,,
+experiments/reciprocal_clocks_check.py,first,0,not started,no,,
+experiments/reciprocity.py,first,1,same,quoted,,experiments/README.md
+experiments/recording_mix.py,first,1,same,quoted,,theories/failed/recording-mix.md
+experiments/recount_quiet.py,first,1,same,quoted,,experiments/README.md
+experiments/recurrence_input.py,first,3,not tested,no,another file that we do not hold,experiments/recurrence-power.md
+experiments/recurrence_schedule.py,first,1,no table,no,,experiments/recurrence-power.md
+experiments/regional_rhythm.py,first,3,same,quoted,,experiments/README.md
+experiments/rejected_rhythm.py,added,1,no table,quoted,,experiments/README.md
+experiments/relative-coda-order/check.py,first,1,same,no,,experiments/relative-coda-order/README.md
+experiments/relative-coda-order/score.py,first,2,same,quoted,,experiments/relative-coda-order/README.md
+experiments/relative-role/run.py,first,0,not started,no,,
+experiments/release_check.py,first,1,no table,no,,experiments/README.md
+experiments/remote-reply-blind/check_controls.py,first,1,not tested,no,another error,experiments/remote-reply-blind/README.md
+experiments/remote-reply-gap/priority.py,first,2,not tested,no,another error,experiments/remote-reply-gap/priority.md
+experiments/remote-reply-gap/replay.py,first,1,not tested,no,another error,experiments/remote-reply-gap/split-results.md
+experiments/remote_endings.py,first,1,same,quoted,,experiments/README.md
+experiments/remote_endings_check.py,first,1,same,no,,experiments/README.md
+experiments/remote_join.py,first,3,not tested,no,another file that we do not hold,experiments/README.md
+experiments/remote_join_check.py,first,3,not tested,no,another file that we do not hold,experiments/README.md
+experiments/remote_join_posthoc.py,first,3,not tested,no,another file that we do not hold,experiments/README.md
+experiments/remote_peaks_forecast.py,added,1,not tested,quoted,sound that we do not hold,experiments/README.md
+experiments/remote_shortage.py,first,3,no table,no,,experiments/README.md
+experiments/remote_shortage_check.py,first,3,not tested,no,another error,experiments/README.md
+experiments/remote_shortage_posthoc.py,first,13,not tested,quoted,another error,experiments/README.md
+experiments/remote_voice.py,first,3,same,quoted,,experiments/README.md
+experiments/repeat_bounds.py,first,1,same,quoted,,experiments/README.md
+experiments/repeat_dose.py,first,2,same,no,,experiments/repeat-dose-plan.md
+experiments/repeat_dose_check.py,first,0,not started,no,,
+experiments/repeat_grid.py,added,1,same,quoted,,experiments/README.md
+experiments/repeat_grid_check.py,added,1,same,no,,experiments/README.md
+experiments/replay-sample/check.py,first,0,not started,no,,
+experiments/reply-source/transfer.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/reply_bend.py,first,1,same,quoted,,experiments/README.md
+experiments/reply_direction.py,first,1,same,no,,experiments/README.md
+experiments/reply_direction_2018.py,first,2,not tested,no,another file that we do not hold,experiments/README.md
+experiments/reply_gap_audio.py,first,8,not tested,no,another file that we do not hold,experiments/README.md
+experiments/reply_gap_audio_check.py,first,4,not tested,no,another file that we do not hold,experiments/README.md
+experiments/reply_peak_test.py,drawn,1,no table,no,,theories/current/reply-gap-anchor.md
+experiments/residual-profile-tempo-coupling/check.py,first,1,same,quoted,,experiments/README.md
+experiments/residual-profile-tempo-coupling/score.py,first,2,same,quoted,,experiments/README.md
+experiments/response/audit.py,first,0,not started,no,,
+experiments/restart_exchange.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/restart_repeat.py,first,0,not started,no,,
+experiments/restart_wait.py,first,1,no table,no,,experiments/README.md
+experiments/retained_pauses.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/return-mirror/exposure.py,added,1,no table,no,,experiments/README.md
+experiments/return_bounds.py,first,1,same,quoted,,experiments/README.md
+experiments/return_bounds_check.py,first,1,same,quoted,,experiments/README.md
+experiments/return_deadline_check.py,drawn,1,same,no,,experiments/README.md
+experiments/return_identity.py,first,3,same,quoted,,experiments/return-identity-results.md
+experiments/return_opportunities.py,first,1,same,quoted,,experiments/README.md
+experiments/return_shape.py,drawn,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/return_to_rest.py,first,1,same,no,,experiments/README.md
+experiments/return_views.py,first,1,same,quoted,,experiments/README.md
+experiments/reunion/test_reunion.py,drawn,1,no table,no,,experiments/reunion/README.md
+experiments/reused_gap.py,first,1,same,quoted,,experiments/README.md
+experiments/reversal.py,first,1,not tested,no,another file that we do not hold,theories/failed/reversal.md
+experiments/reverse_spectrum.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/review_window_roles.py,first,1,no table,no,,experiments/README.md
+experiments/review_window_roles_check.py,first,1,no table,no,,experiments/README.md
+experiments/rhythm-roles/check.py,first,1,same,quoted,,experiments/README.md
+experiments/rhythm-roles/movement.py,first,1,same,no,,experiments/README.md
+experiments/rhythm-roles/run.py,first,1,same,no,,experiments/README.md
+experiments/rhythm_audio.py,first,1,not tested,no,a Python package,experiments/README.md
+experiments/rhythm_exchange.py,first,1,no table,no,,experiments/README.md
+experiments/rhythm_maturation.py,first,1,same,quoted,,experiments/rhythm-maturation-plan.md
+experiments/rhythm_return.py,first,1,same,no,,experiments/README.md
+experiments/rhythm_sex.py,first,2,same,quoted,,experiments/README.md
+experiments/rhythm_sex_check.py,first,2,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/rhythm_source.py,first,1,same,no,,experiments/README.md
+experiments/rhythm_specificity.py,first,0,not started,no,,
+experiments/rhythm_stability.py,first,1,same,quoted,,experiments/rhythm-stability.md
+experiments/right-handed/unwind.py,first,0,not started,no,,
+experiments/ring.py,first,2,same,quoted,,experiments/README.md
+experiments/role-ranks/check.py,first,1,same,quoted,,experiments/README.md
+experiments/role-ranks/run.py,first,1,same,quoted,,experiments/README.md
+experiments/role_delta/compare.py,first,1,same,no,,experiments/README.md
+experiments/role_delta/tests.py,first,1,no table,no,,experiments/README.md
+experiments/role_from_voice.py,first,1,same,quoted,,experiments/README.md
+experiments/role_from_voice_check.py,first,1,same,quoted,,experiments/README.md
+experiments/role_history.py,first,1,same,quoted,,experiments/README.md
+experiments/role_history_check.py,first,1,same,quoted,,experiments/README.md
+experiments/role_holdout.py,first,1,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/role_holdout_check.py,first,0,not started,no,,
+experiments/role_horizon.py,first,1,same,quoted,,experiments/README.md
+experiments/role_horizon_check.py,first,1,same,quoted,,experiments/README.md
+experiments/role_neighbours.py,first,1,same,quoted,,experiments/README.md
+experiments/role_neighbours_check.py,first,0,not started,no,,
+experiments/role_permutation.py,first,1,same,quoted,,experiments/README.md
+experiments/role_renaming.py,first,1,same,quoted,,experiments/README.md
+experiments/role_transfer.py,first,1,same,quoted,,experiments/README.md
+experiments/role_transfer_check.py,first,1,same,quoted,,experiments/README.md
+experiments/roll.py,first,1,no table,no,,experiments/README.md
+experiments/round_order.py,added,1,same,quoted,,experiments/README.md
+experiments/round_order_check.py,added,1,same,no,,experiments/README.md
+experiments/row_splice.py,first,1,same,quoted,,experiments/README.md
+experiments/rubato.py,drawn,3,same,no,,experiments/README.md
+experiments/rubato_overlap.py,first,0,not started,no,,
+experiments/run-boundaries/check.py,first,1,same,quoted,,theories/failed/run-boundaries.md
+experiments/runs/2026-12-20-spectral-selection/source.py,first,1,same,quoted,,experiments/runs/2026-12-20-spectral-selection/RUN.md
+experiments/s01_later_dates.py,first,1,same,quoted,,experiments/README.md
+experiments/s07-join-audit/check.py,first,2,not tested,quoted,sound that we do not hold,experiments/README.md
+experiments/s07-join-audit/edge_rank.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/s07-join-audit/group_search.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/s07-join-audit/map_check.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/s07-join-audit/overlap.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/s07-join-audit/overlap_check.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/s07-join-audit/recover.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/s07-join-audit/recover_date.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/s07-join-audit/score.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/s07-join-audit/selftest.py,first,1,no table,no,,experiments/README.md
+experiments/s07-join-audit/summarize.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/s07-join-audit/tune.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/s07-join-audit/typepool.py,first,1,not tested,quoted,sound that we do not hold,experiments/README.md
+experiments/s07-join-audit/w04_rows.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/s19a_density_disagreement.py,first,1,same,quoted,,experiments/s19a-density-disagreement-plan.md
+experiments/s19a_density_disagreement_check.py,first,1,same,quoted,,experiments/README.md
+experiments/s62r_seven_ceiling.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/s62r_seven_ceiling_posthoc.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/s62r_seven_ceiling_review2.py,first,1,not tested,quoted,sound that we do not hold,experiments/README.md
+experiments/s62r_seven_ceiling_review3.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/s62r_seven_merge.py,first,2,not tested,no,sound that we do not hold,experiments/README.md
+experiments/s62r_seven_merge_posthoc.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/s62r_seven_merge_review2.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/same-call-again/check.py,first,1,same,quoted,,theories/failed/same-call-again.md
+experiments/same-call-again/corrections.py,first,1,same,no,,theories/failed/same-call-again.md
+experiments/same-call-again/long_run.py,first,1,same,no,,theories/failed/same-call-again.md
+experiments/same-call-again/posthoc.py,first,1,same,no,,theories/failed/same-call-again.md
+experiments/same-call-again/review_attack.py,first,1,same,no,,theories/failed/same-call-again.md
+experiments/same-call-again/review_check.py,first,1,same,quoted,,theories/failed/same-call-again.md
+experiments/same-call-again/score.py,first,5,same,quoted,,experiments/same-call-again/plan.md
+experiments/scale_overlap.py,added,1,same,quoted,,experiments/README.md
+experiments/scale_overlap_check.py,extra,1,same,no,,experiments/README.md
+experiments/second-click-delay/check.py,drawn,1,same,no,,experiments/README.md
+experiments/second-gap-surprise/surprise.py,drawn,1,same,no,,experiments/anticipated-ending/README.md
+experiments/second-gap-surprise/test_surprise.py,drawn,1,no table,no,,experiments/second-gap-surprise/README.md
+experiments/second-voice/after.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/second-voice/after2.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/second-voice/check.py,added,1,same,quoted,,experiments/README.md
+experiments/second-voice/one_recording.py,added,1,same,no,,experiments/README.md
+experiments/second-voice/review_check.py,first,1,not tested,quoted,sound that we do not hold,experiments/README.md
+experiments/second-voice/second_voice.py,added,3,same,quoted,,experiments/README.md
+experiments/second_return.py,first,1,same,quoted,,experiments/README.md
+experiments/second_return_check.py,first,1,same,quoted,,experiments/README.md
+experiments/second_return_marks.py,first,1,same,quoted,,experiments/README.md
+experiments/selection_audit.py,added,2,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/selection_audit_review.py,added,1,not tested,quoted,another file that we do not hold,experiments/selection-audit.md
+experiments/sequence-cue/check.py,first,1,not tested,no,another file that we do not hold,theories/failed/sequence-cue.md
+experiments/sequence-cue/credits.py,first,1,same,no,,theories/failed/sequence-cue.md
+experiments/sequence-cue/run.py,first,1,same,no,,theories/failed/sequence-cue.md
+experiments/sequence_heldout.py,first,2,spelling,quoted,,experiments/README.md
+experiments/sequence_heldout_check.py,first,1,spelling,quoted,,experiments/README.md
+experiments/sequence_heldout_explore.py,first,1,same,no,,experiments/README.md
+experiments/session-rhythm-trough/check.py,added,1,same,quoted,,experiments/session-rhythm-trough/README.md
+experiments/session-rhythm-trough/score.py,added,1,same,quoted,,experiments/session-rhythm-trough/README.md
+experiments/session-trend/blocks.py,first,1,not tested,quoted,another file that we do not hold,experiments/session-trend/README.md
+experiments/session-trend/check.py,added,1,same,quoted,,experiments/session-trend/README.md
+experiments/session-trend/order.py,first,1,not tested,dotted,another file that we do not hold,experiments/session-trend/README.md
+experiments/session-trend/ordered.py,extra,1,same,dotted,,experiments/session-trend/README.md
+experiments/session-trend/score.py,extra,2,same,dotted,,experiments/session-trend/README.md
+experiments/seven-ending/check.py,first,1,same,quoted,,theories/failed/seven-ending.md
+experiments/seven-ending/run.py,first,1,same,quoted,,theories/failed/seven-ending.md
+experiments/seven_delay.py,drawn,1,not tested,no,another error,experiments/README.md
+experiments/sex_pairs.py,first,1,same,no,,experiments/README.md
+experiments/sex_pairs_check.py,added,1,same,quoted,,experiments/README.md
+experiments/sex_turn.py,first,2,same,quoted,,experiments/README.md
+experiments/sex_turn_check.py,first,2,not tested,quoted,sound that we do not hold,experiments/README.md
+experiments/shape-return_check.py,drawn,1,same,no,,experiments/README.md
+experiments/shape-risk/check.py,first,0,not started,no,,
+experiments/shared-activity/review.py,first,1,same,no,,theories/failed/shared-activity.md
+experiments/shared-activity/run.py,first,1,same,quoted,,theories/failed/shared-activity.md
+experiments/shared_occasion.py,first,2,same,quoted,,experiments/README.md
+experiments/shared_occasion_check.py,first,1,same,quoted,,experiments/README.md
+experiments/shared_order.py,first,1,same,quoted,,theories/current/shared-order.md
+experiments/shared_overlap.py,first,2,same,quoted,,experiments/README.md
+experiments/shared_overlap_check.py,first,1,same,quoted,,experiments/README.md
+experiments/ship-noise-classifier/noise_codas.py,added,3,not tested,quoted,too slow or too much memory,experiments/README.md
+experiments/ship-noise-classifier/posthoc.py,first,6,not tested,no,too slow or too much memory,experiments/README.md
+experiments/ship-noise-classifier/review_check.py,added,5,not tested,quoted,too slow or too much memory,experiments/README.md
+experiments/ship_noise_vowel_audit.py,added,1,no table,quoted,,experiments/README.md
+experiments/shortlist_check.py,first,1,same,quoted,,experiments/README.md
+experiments/shortlist_history.py,first,1,same,quoted,,experiments/README.md
+experiments/side_roll.py,drawn,1,same,no,,experiments/README.md
+experiments/silent-sleep/score.py,first,1,spelling,dotted,,experiments/silent-sleep/README.md
+experiments/six_deletions.py,first,1,same,quoted,,theories/current/six-deletions.md
+experiments/six_edges.py,first,1,same,quoted,,theories/failed/six-edges.md
+experiments/sixth_alignment.py,first,0,not started,no,,
+experiments/sixth_alignment_check.py,first,0,not started,no,,
+experiments/sixth_nested.py,first,0,not started,no,,
+experiments/sixth_transfer.py,first,1,same,quoted,,experiments/README.md
+experiments/sixth_transfer_check.py,first,1,same,quoted,,experiments/README.md
+experiments/size_reply.py,first,8,same,quoted,,experiments/README.md
+experiments/size_reply_check.py,first,4,same,quoted,,experiments/README.md
+experiments/sleepers-face/sun.py,first,0,not started,no,,
+experiments/sleeping-heart/after.py,first,0,not started,no,,
+experiments/sleeping-heart/paper/figures.py,first,0,not started,no,,
+experiments/sleeping-heart/rising.py,first,0,not started,no,,
+experiments/slips/check.py,first,1,same,quoted,,experiments/slips/README.md
+experiments/slips/runs.py,first,0,not started,no,,
+experiments/slips/score.py,first,2,same,quoted,,experiments/slips/README.md
+experiments/slow-click-surfacing/second/rechecks.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/slow-ending-caller/check_support.py,added,2,same,quoted,,experiments/README.md
+experiments/slow-ending-caller/run.py,first,1,same,quoted,,experiments/README.md
+experiments/small_caller_rise.py,first,0,not started,no,,
+experiments/small_caller_rise_posthoc.py,first,0,not started,no,,
+experiments/small_caller_rise_power.py,first,0,not started,no,,
+experiments/spectral-mirror/measure.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/spectral-reply/check.py,first,1,same,quoted,,experiments/spectral-reply/README.md
+experiments/spectral-reply/score.py,first,1,same,quoted,,experiments/spectral-reply/README.md
+experiments/spectral-self-timing/check.py,first,1,same,quoted,,experiments/spectral-self-timing/README.md
+experiments/spectral-self-timing/score.py,first,1,same,quoted,,experiments/spectral-self-timing/README.md
+experiments/spectral_change.py,first,3,same,quoted,,experiments/README.md
+experiments/spectral_entry.py,drawn,1,same,no,,experiments/README.md
+experiments/spectral_imitation.py,first,1,same,no,,experiments/spectral-imitation.md
+experiments/spectrum_depth.py,first,1,same,no,,experiments/spectrum-depth.md
+experiments/spectrum_phase.py,first,1,same,no,,experiments/spectrum-phase.md
+experiments/spectrum_posture.py,first,1,same,no,,experiments/spectrum-posture.md
+experiments/speedup_invites_check.py,first,0,not started,no,,
+experiments/splice-slot.py,first,1,same,quoted,,experiments/README.md
+experiments/splice-slot_check.py,first,1,same,quoted,,experiments/README.md
+experiments/split_switch.py,first,2,no table,no,,experiments/README.md
+experiments/spread_challenge.py,first,1,not tested,no,a Python package,experiments/README.md
+experiments/stage_inputs.py,drawn,1,not tested,no,another error,experiments/README.md
+experiments/steady_strokes.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/steering/score.py,first,1,same,no,,theories/failed/steering.md
+experiments/step_radius.py,first,1,same,no,,experiments/README.md
+experiments/step_radius_check.py,first,1,same,no,,experiments/README.md
+experiments/stereo-path-veto/check.py,first,1,not tested,no,sound that we do not hold,experiments/stereo-path-veto/README.md
+experiments/stereo-path-veto/no_donor_margin.py,first,2,not tested,no,sound that we do not hold,experiments/stereo-path-veto/README.md
+experiments/stereo-path-veto/run.py,first,1,not tested,quoted,sound that we do not hold,experiments/stereo-path-veto/README.md
+experiments/stereo-tail-steering/check.py,first,1,not tested,no,sound that we do not hold,experiments/stereo-tail-steering/plan.md
+experiments/stereo-tail-steering/run.py,first,1,not tested,quoted,sound that we do not hold,experiments/stereo-tail-steering/plan.md
+experiments/stereotyped_run_check.py,first,0,not started,no,,
+experiments/stillness_check.py,first,1,same,quoted,,experiments/README.md
+experiments/stroke-spread/score.py,first,0,not started,no,,
+experiments/stroke_pause.py,first,4,same,quoted,,experiments/README.md
+experiments/stroke_pause_check.py,first,4,same,quoted,,experiments/README.md
+experiments/stroke_replay.py,first,1,same,no,,experiments/README.md
+experiments/stroke_replay_check.py,first,1,same,no,,experiments/README.md
+experiments/stroke_replay_review.py,first,1,same,no,,experiments/README.md
+experiments/sudden_move.py,first,1,same,quoted,,experiments/README.md
+experiments/sudden_move_check.py,first,1,same,quoted,,experiments/README.md
+experiments/suffix-scaling/score.py,first,1,not tested,quoted,another file that we do not hold,experiments/suffix-scaling/README.md
+experiments/surface_chorus_check.py,first,1,same,no,,experiments/README.md
+experiments/surface_event_detachment_coverage.py,first,1,same,quoted,,experiments/README.md
+experiments/surface_event_latency.py,first,2,same,quoted,,experiments/README.md
+experiments/surface_event_latency_check.py,first,2,same,quoted,,experiments/README.md
+experiments/swim-rhythm/bouts.py,first,0,not started,no,,
+experiments/swim-rhythm/check.py,first,1,same,dotted,,experiments/swim-rhythm/README.md
+experiments/swim-rhythm/score.py,first,2,same,quoted,,experiments/swim-rhythm/README.md
+experiments/switch_contagion_check.py,first,0,not started,no,,
+experiments/switch_flag.py,first,1,same,no,,experiments/README.md
+experiments/switch_review.py,first,1,same,no,,experiments/README.md
+experiments/switch_transfer.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/syntax.py,first,2,same,quoted,,theories/failed/syntax.md
+experiments/t1421-clock-contrast/check.py,added,1,not tested,no,another error,experiments/t1421-clock-contrast/README.md
+experiments/t93_source_integrity.py,first,1,same,quoted,,experiments/README.md
+experiments/table_overlap.py,first,1,same,quoted,,experiments/README.md
+experiments/tempo-agreement-windows/score.py,drawn,1,not tested,no,too slow or too much memory,theories/current/tempo-agreement-windows.md
+experiments/tempo-decades-confounds/score.py,extra,1,not tested,quoted,another error,experiments/README.md
+experiments/tempo-edges/check.py,added,1,no table,quoted,,experiments/README.md
+experiments/tempo-edges/run.py,added,1,no table,quoted,,experiments/README.md
+experiments/tempo-repeats/check.py,added,1,no table,quoted,,experiments/README.md
+experiments/tempo-repeats/run.py,added,1,no table,quoted,,experiments/README.md
+experiments/tempo-rhythm-invariance/check.py,first,1,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/tempo-rhythm-invariance/score.py,first,2,same,quoted,,experiments/README.md
+experiments/tempo-weights/check.py,first,1,same,quoted,,experiments/README.md
+experiments/tempo-weights/extra.py,first,1,same,no,,experiments/README.md
+experiments/tempo-weights/run.py,first,1,same,quoted,,experiments/README.md
+experiments/tempo_census.py,first,3,same,no,,experiments/tempo-support.md
+experiments/tempo_following_check.py,first,1,no table,no,,experiments/README.md
+experiments/tempo_midpoint.py,first,1,same,quoted,,experiments/README.md
+experiments/tempo_midpoint_check.py,first,1,same,quoted,,experiments/README.md
+experiments/tempo_scale.py,first,1,same,quoted,,experiments/README.md
+experiments/tempoalias.py,first,1,same,quoted,,experiments/README.md
+experiments/ten-second-total/score.py,first,2,same,no,,experiments/README.md
+experiments/ten-second-total/test_score.py,first,2,same,no,,experiments/README.md
+experiments/test_count_order.py,first,1,no table,no,,experiments/README.md
+experiments/test_count_order_release.py,first,1,no table,no,,experiments/README.md
+experiments/test_dialogue_unit.py,first,1,no table,no,,experiments/README.md
+experiments/test_edge_types.py,first,0,not started,no,,
+experiments/test_fourth_pulse_screen.py,first,1,no table,no,,experiments/README.md
+experiments/test_interference.py,first,1,no table,no,,experiments/README.md
+experiments/test_interference_audit.py,first,1,no table,no,,experiments/README.md
+experiments/test_join_order.py,first,1,no table,no,,experiments/README.md
+experiments/test_obs403.py,first,1,not tested,no,another error,experiments/README.md
+experiments/test_other_count.py,first,1,no table,no,,experiments/README.md
+experiments/test_other_shape.py,first,1,no table,no,,experiments/README.md
+experiments/test_overdue_beat.py,first,1,no table,no,,experiments/README.md
+experiments/test_paired_pitch_rhythm.py,first,0,not started,no,,
+experiments/test_paired_span.py,first,1,no table,no,,experiments/README.md
+experiments/test_partner_bits.py,first,1,no table,no,,experiments/README.md
+experiments/test_partner_bits_release.py,first,1,no table,no,,experiments/README.md
+experiments/test_partner_shape_release.py,first,1,no table,no,,experiments/README.md
+experiments/test_pause_across_tags.py,first,1,no table,no,,experiments/README.md
+experiments/test_pause_phase.py,first,0,not started,no,,
+experiments/test_reciprocity.py,first,1,no table,no,,experiments/README.md
+experiments/test_release_check.py,first,1,no table,no,,experiments/README.md
+experiments/test_repeat_bounds.py,first,1,no table,no,,experiments/README.md
+experiments/test_review_window_roles.py,first,1,no table,no,,experiments/README.md
+experiments/test_rhythm_exchange.py,first,1,no table,no,,experiments/README.md
+experiments/text-after-rule/traces/t05.py,first,0,not started,no,,
+experiments/third_path.py,first,1,same,quoted,,experiments/README.md
+experiments/thirty/e6.py,first,0,not started,no,,
+experiments/threshold_transfer.py,first,1,same,quoted,,experiments/README.md
+experiments/threshold_transfer_check.py,first,1,same,quoted,,experiments/README.md
+experiments/tilt-mismatch/links.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/tilt-mismatch/score.py,first,2,not tested,no,another file that we do not hold,experiments/README.md
+experiments/tilt-or-travel/earlier_check.py,first,1,same,no,,experiments/README.md
+experiments/tilt-or-travel/magnitude.py,extra,2,same,no,,experiments/README.md
+experiments/tilt-or-travel/magnitude_check.py,first,2,same,no,,experiments/README.md
+experiments/tilt-or-travel/rise_check.py,first,2,same,no,,experiments/README.md
+experiments/tilt-or-travel/third.py,drawn,1,same,no,,experiments/README.md
+experiments/tilt_side.py,first,0,not started,no,,
+experiments/tilt_side_check.py,first,0,not started,no,,
+experiments/time_budget.py,first,1,same,quoted,,experiments/README.md
+experiments/timing_collisions.py,first,1,same,quoted,,experiments/README.md
+experiments/timing_links.py,added,1,no table,quoted,,experiments/README.md
+experiments/topic-words/check.py,added,1,no table,quoted,,experiments/topic-words/README.md
+experiments/topic-words/score.py,extra,1,same,dotted,,experiments/topic-words/README.md
+experiments/track_clock.py,first,1,same,no,,experiments/track-roles.md
+experiments/track_credit.py,first,1,same,quoted,,experiments/track-roles.md
+experiments/track_input.py,first,1,same,quoted,,experiments/track-roles.md
+experiments/track_refit.py,first,2,same,no,,experiments/track-roles.md
+experiments/track_roles.py,first,1,same,no,,experiments/track-roles.md
+experiments/trio_majority.py,added,2,same,quoted,,experiments/README.md
+experiments/trio_shape.py,added,2,same,quoted,,experiments/README.md
+experiments/triplet.py,first,1,same,quoted,,experiments/README.md
+experiments/turn-clock-race/check.py,first,2,same,quoted,,experiments/README.md
+experiments/turn-clock-race/review_check.py,first,2,same,quoted,,experiments/README.md
+experiments/turn-clock-race/score.py,first,2,same,quoted,,experiments/README.md
+experiments/turn-excess/check.py,drawn,1,same,no,,experiments/README.md
+experiments/turn-pause-resolution/check.py,first,0,not started,no,,
+experiments/turn_credit.py,drawn,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/turn_displacement.py,first,1,same,quoted,,experiments/README.md
+experiments/turn_displacement_check.py,first,1,same,quoted,,experiments/README.md
+experiments/turn_memory.py,first,1,same,quoted,,experiments/README.md
+experiments/turn_reversal.py,drawn,1,same,no,,experiments/README.md
+experiments/turn_sources.py,first,3,same,no,,experiments/README.md
+experiments/turn_timing.py,first,2,same,no,,experiments/README.md
+experiments/turn_timing_check.py,first,2,same,no,,experiments/README.md
+experiments/turns_boundaries.py,first,1,same,no,,experiments/README.md
+experiments/turns_boundaries_check.py,first,1,same,no,,experiments/README.md
+experiments/turns_long.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/turns_long_check.py,first,1,not tested,no,another error,experiments/README.md
+experiments/turns_onset.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/turns_onset_check.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/turns_rhythm.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/turns_rhythm_check.py,first,1,not tested,no,another error,experiments/README.md
+experiments/two-whales/gates.py,first,1,not tested,no,too slow or too much memory,experiments/README.md
+experiments/two-whales/net.py,first,1,not tested,no,a Python package,experiments/README.md
+experiments/two-whales/pairs.py,first,1,same,no,,experiments/README.md
+experiments/two-whales/recount.py,first,1,same,quoted,,experiments/README.md
+experiments/two-whales/score.py,first,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/two-whales/years.py,first,1,same,no,,experiments/README.md
+experiments/two_bin_evidence.py,first,0,not started,no,,
+experiments/two_listeners.py,first,1,same,quoted,,experiments/README.md
+experiments/two_recordings.py,first,1,same,quoted,,theories/failed/two-recordings.md
+experiments/two_tag_shape.py,first,1,same,no,,experiments/README.md
+experiments/two_view_pulses.py,first,1,same,no,,experiments/README.md
+experiments/type_budget.py,first,1,same,quoted,,experiments/README.md
+experiments/typical-pace/check.py,first,1,same,quoted,,experiments/README.md
+experiments/typical-pace/run.py,first,1,same,no,,experiments/README.md
+experiments/unanswered.py,added,6,same,quoted,,experiments/README.md
+experiments/unfamiliar.py,first,1,same,quoted,,experiments/README.md
+experiments/unfamiliar_blocks.py,first,1,same,no,,experiments/README.md
+experiments/unfamiliar_tags.py,first,1,same,no,,experiments/README.md
+experiments/unfamiliar_turns.py,first,1,same,no,,experiments/README.md
+experiments/unit-drift/convergence_power.py,first,1,same,no,,experiments/README.md
+experiments/unit-drift/coverage.py,first,1,same,no,,experiments/README.md
+experiments/unit-drift/power.py,first,1,same,no,,experiments/README.md
+experiments/unit-split-annotations/check.py,added,1,same,no,,experiments/unit-split-annotations/README.md
+experiments/unit-split-annotations/run.py,added,2,same,quoted,,experiments/unit-split-annotations/plan.md
+experiments/unit_arrival.py,first,3,same,quoted,,experiments/unit-arrival-plan.md
+experiments/unit_arrival_2019.py,first,0,not started,no,,
+experiments/unit_arrival_check.py,first,1,same,quoted,,experiments/README.md
+experiments/unit_convergence.py,first,1,same,quoted,,experiments/unit-convergence.md
+experiments/unit_memory.py,added,1,no table,quoted,,experiments/README.md
+experiments/unit_order.py,first,1,same,quoted,,experiments/README.md
+experiments/unit_pairs.py,first,1,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/unit_transfer.py,first,2,same,quoted,,experiments/README.md
+experiments/variety_next.py,first,1,same,quoted,,experiments/README.md
+experiments/variety_sex.py,first,3,same,quoted,,experiments/README.md
+experiments/variety_sex_check.py,first,4,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/vertical_path.py,first,1,same,no,,experiments/README.md
+experiments/voice_quorum.py,first,1,same,no,,experiments/README.md
+experiments/voice_reply.py,first,8,same,quoted,,experiments/README.md
+experiments/voice_reply_check.py,first,5,same,quoted,,experiments/README.md
+experiments/voice_stability.py,first,1,same,quoted,,experiments/voice-stability.md
+experiments/vowel-pairs/check.py,first,1,same,no,,experiments/vowel-pairs/README.md
+experiments/vowel-pairs/run.py,first,1,same,no,,experiments/vowel-pairs/README.md
+experiments/vowel.py,first,2,not tested,no,another file that we do not hold,experiments/README.md
+experiments/vowel_move.py,first,5,same,quoted,,experiments/README.md
+experiments/vowel_move_check.py,first,2,same,quoted,,experiments/README.md
+experiments/vowel_switch.py,first,1,not tested,quoted,too slow or too much memory,experiments/README.md
+experiments/vowel_switch_check.py,first,1,same,quoted,,experiments/README.md
+experiments/w01_focal_listener.py,first,2,same,quoted,,theories/failed/w01-focal-listener.md
+experiments/w01_focal_listener_check.py,first,1,same,quoted,,theories/failed/w01-focal-listener.md
+experiments/w01_long_robust.py,first,1,no table,no,,discoveries/closing-ceiling.md
+experiments/w01_pause_recovery.py,drawn,1,no table,no,,experiments/README.md
+experiments/w02-before-crossing/score.py,first,0,not started,no,,
+experiments/w02-steward/self_test.py,first,1,stops,no,,experiments/README.md
+experiments/w02_later.py,first,4,same,quoted,,experiments/README.md
+experiments/w02_later_posthoc.py,first,1,same,no,,experiments/README.md
+experiments/w02_later_review2.py,first,1,same,quoted,,experiments/README.md
+experiments/w02_overlap.py,first,1,not tested,no,sound that we do not hold,experiments/README.md
+experiments/w02_right_edge.py,first,1,no table,no,,experiments/README.md
+experiments/w02_right_edge_check.py,first,1,no table,no,,experiments/README.md
+experiments/w03-ipi-vector-check.py,first,1,same,quoted,,experiments/README.md
+experiments/w03-ipi-vector.py,first,1,same,quoted,,experiments/README.md
+experiments/w03-part5-date-split.py,first,1,same,quoted,,experiments/README.md
+experiments/w04_disjoint_peers_full.py,first,1,no table,no,,experiments/README.md
+experiments/w04_fifth_click.py,first,2,same,quoted,,experiments/README.md
+experiments/w04_fifth_click_check.py,first,1,same,quoted,,experiments/README.md
+experiments/w04_fifth_remote.py,first,3,no table,no,,experiments/README.md
+experiments/w04_long_days.py,first,1,same,no,,experiments/README.md
+experiments/w04_long_days_check.py,first,1,same,quoted,,experiments/README.md
+experiments/w04_recount_scout.py,first,1,same,quoted,,experiments/README.md
+experiments/w04_remote_posthoc.py,first,1,same,quoted,,experiments/README.md
+experiments/w04_tail_opening.py,first,2,same,quoted,,experiments/README.md
+experiments/w04_tail_opening_check.py,first,1,same,quoted,,experiments/README.md
+experiments/w04_tail_transfer.py,first,2,same,no,,experiments/README.md
+experiments/w04_tail_transfer_check.py,first,1,same,quoted,,experiments/README.md
+experiments/w04_transfer.py,first,1,not tested,quoted,another file that we do not hold,discoveries/fourth-click-new-encounters.md
+experiments/wait-count-power/check_power.py,first,1,same,no,,experiments/wait-count-power/README.md
+experiments/wait-count-power/power.py,first,2,same,no,,experiments/wait-count-power/README.md
+experiments/wait-count/check.py,first,1,not tested,quoted,another error,experiments/wait-count/README.md
+experiments/wait-count/diagnose.py,first,0,not started,no,,
+experiments/wait-count/score.py,first,1,not tested,quoted,another error,experiments/wait-count/README.md
+experiments/wait-count/test_score.py,first,0,not started,no,,
+experiments/warning_clock.py,first,2,same,no,,experiments/README.md
+experiments/warning_deadlines.py,drawn,2,not tested,no,a folder in place of a file,experiments/README.md
+experiments/warning_expiry.py,first,1,same,quoted,,experiments/README.md
+experiments/warning_recount.py,first,1,same,quoted,,experiments/README.md
+experiments/warning_tests.py,first,1,no table,no,,experiments/README.md
+experiments/way_down_prefix.py,first,1,not tested,quoted,another error,experiments/README.md
+experiments/way_down_prefix_check.py,first,1,not tested,quoted,another error,experiments/README.md
+experiments/wearer_heard_type.py,first,3,same,quoted,,experiments/README.md
+experiments/wearer_join.py,first,6,same,quoted,,experiments/README.md
+experiments/wearer_join_check.py,first,1,not tested,quoted,too slow or too much memory,experiments/README.md
+experiments/wearer_join_coverage.py,first,1,not tested,no,too slow or too much memory,experiments/README.md
+experiments/wearer_join_interval.py,first,2,not tested,no,too slow or too much memory,experiments/README.md
+experiments/wearer_join_interval_check.py,first,4,spelling,quoted,,experiments/README.md
+experiments/wearer_physics.py,first,1,not tested,quoted,sound that we do not hold,experiments/README.md
+experiments/wearer_transfer.py,first,0,not started,no,,
+experiments/wearer_transfer_check.py,first,0,not started,no,,
+experiments/weber/check.py,added,1,same,quoted,,experiments/weber/README.md
+experiments/weber/score.py,extra,2,same,dotted,,experiments/weber/README.md
+experiments/week_apart.py,first,1,same,quoted,,experiments/README.md
+experiments/weekend/check.py,added,1,same,quoted,,experiments/weekend/README.md
+experiments/weekend/score.py,extra,1,same,dotted,,experiments/weekend/README.md
+experiments/whale-accent/check.py,first,1,same,quoted,,experiments/README.md
+experiments/whale-accent/posthoc.py,first,1,same,no,,experiments/README.md
+experiments/whale-accent/run.py,first,2,same,quoted,,experiments/README.md
+experiments/which-ear/under.py,first,0,not started,no,,
+experiments/which-gap/elsewhere.py,first,1,same,quoted,,experiments/README.md
+experiments/which-sensor/dependent.py,first,0,not started,no,,
+experiments/who-comes-next/check.py,added,1,not tested,quoted,another file that we do not hold,experiments/README.md
+experiments/who-comes-next/gate.py,added,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/who-comes-next/posthoc.py,added,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/who-comes-next/score.py,added,1,not tested,no,another file that we do not hold,experiments/README.md
+experiments/who_adjusts.py,first,3,no table,no,,experiments/README.md
+experiments/who_adjusts_check.py,first,3,same,quoted,,experiments/README.md
+experiments/who_adjusts_posthoc.py,first,1,no table,no,,experiments/README.md
+experiments/width-library.py,first,1,two names,quoted,,experiments/README.md
+experiments/width-library_check.py,first,1,stops,quoted,,experiments/README.md
+experiments/width_library_repair.py,first,2,two names,quoted,,experiments/README.md
+experiments/width_library_repair_check.py,first,1,same,quoted,,experiments/README.md
+experiments/width_library_transfer.py,first,2,two names,quoted,,experiments/README.md
+experiments/width_library_transfer_check.py,first,1,stops,quoted,,experiments/README.md
+experiments/wind/check.py,added,1,same,quoted,,experiments/wind/README.md
+experiments/wind/score.py,extra,2,same,no,,experiments/wind/README.md
+experiments/within_rhythm.py,first,4,spelling,quoted,,experiments/README.md
+experiments/worn-words/check.py,added,1,same,quoted,,experiments/worn-words/README.md
+experiments/worn-words/score.py,extra,2,same,dotted,,experiments/worn-words/README.md
+experiments/year_decay.py,first,3,same,quoted,,experiments/README.md
+experiments/yield_diversity.py,first,1,same,quoted,,theories/failed/yield-diversity.md
+experiments/yield_turn_check.py,drawn,1,not tested,no,another file that we do not hold,experiments/README.md
+tools/check_corpus_hygiene.py,first,4,spelling,quoted,,tools/corpus-hygiene.md
+tools/cutoff_check.py,first,1,no table,no,,experiments/cutoff-audit/README.md
+tools/recheck.py,first,9,not tested,no,another file that we do not hold,tools/recheck.md
+tools/run_checks.py,first,1,not tested,no,another error,tools/offline-checks.md
+tools/test_corpus_hygiene.py,first,0,not started,no,,
+tools/test_cutoff_check.py,first,1,no table,no,,experiments/cutoff-audit/README.md
+tools/test_recheck.py,first,1,not tested,no,another error,tools/recheck.md
+tools/test_run_checks.py,first,1,not tested,no,another error,tools/offline-checks.md
