@@ -61,6 +61,33 @@ def losses(rows, tag):
                       *errors[keep].mean(axis=0).round(8))
 
 
+def challenge(primary, outcomes):
+    # Expected squared error across assignments, with identity allowed.
+    for label in ("all", "covered", "aligned"):
+        cases = [r for r in primary if label == "all" or r.row_a in outcomes]
+        blocks = np.array([r.t//6000 for r in cases])
+        flag = np.array([r.x[-1] for r in cases])
+        local = np.array([flag[blocks == k].mean() for k in blocks])
+        mixed = (local > 0) & (local < 1)
+        p = np.array([.25 + .5*r.projected for r in cases])
+        y = np.array([outcomes[r.row_a] if label == "aligned" else r.y for r in cases])
+        base = (p-y)**2
+        delta = (p+.05-y)**2 - base
+        scores = np.stack([base, base+flag*delta, base+delta, base+local*delta], axis=1)
+        for name, mask in (("all", flag >= 0), ("mixed", mixed)):
+            if mask.any():
+                print("challenge", label, name, mask.sum(), *scores[mask].mean(axis=0).round(8))
+        if label == "aligned":
+            group = np.array([(r.t-primary[0].t)//18000 for r in cases])
+            for g in np.unique(group):
+                print("keep outside", g, (group != g).sum(),
+                      (-flag*delta)[group != g].mean())
+    for missing in (0, 1):
+        change = [(.1*(outcomes.get(r.row_a, missing)-(.25+.5*r.projected))-.0025)*r.x[-1]
+                  for r in primary]
+        print("missing as", missing, np.mean(change))
+
+
 def run(root, file, details):
     tracks = read(root, 1)
     b, c = tracks["255b"], tracks["255c"]
@@ -71,7 +98,7 @@ def run(root, file, details):
     swap = {r.row_a for r in primary if r.y != swapped[r.row_a]}
     print("swap", len(swap), Counter((int(r.x[-1]), r.y) for r in primary))
     at = pressure(file)
-    changes, stable = [], []
+    changes, stable, outcomes = [], [], {}
     for shift in (-2, 0, 2):
         err = np.abs([at(t, shift)-z for t, z in zip(c.time, c.depth)])
         good = np.isfinite(err)
@@ -89,6 +116,8 @@ def run(root, file, details):
             gaps = abs(b.depth[[i, i+2]]-z)
             margin = gaps[0]-gaps[1]-10
             y = int(margin >= 0)
+            if shift == 0:
+                outcomes[r.row_a] = y
             tally[flag, r.y, y] += 1
             (changed if y != r.y else same).add(r.row_a)
             rows.append((r.y, y, flag, r.projected, r.x[2]-r.x[3] >= 10))
@@ -101,6 +130,7 @@ def run(root, file, details):
         print("changes, missed, possible", shift, len(changed), len(changed-swap),
               len(primary)-len(same))
         losses(rows, shift)
+    challenge(primary, outcomes)
     certain, unchanged = set.intersection(*changes), set.intersection(*stable)
     print("bounds", len(certain), len(primary)-len(unchanged), "missed", len(certain-swap))
     print("robust rows", sorted(certain))

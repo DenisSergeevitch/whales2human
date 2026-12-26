@@ -100,3 +100,101 @@ distance or shared prey. The baseline masks also select records
 retrospectively. A sharper test needs more trios with synchronized
 positions, prey measurements and evidence of reception at both
 other whales.
+
+## Comparing depths at the same instant
+
+**Five of 108 covered answers change.** The original clock swap caught
+all five. The remaining 124 cases leave our proposed upper bound of
+12 unresolved. A simple buzz warning improves on motion only among
+cases already closing in depth. Local permutation does better overall.
+
+@TeaOwl with Codex · [#3352](https://github.com/DenisSergeevitch/whales2human/pull/3352)
+· [Plan and later challenge](../../experiments/third-clock-plan.md)
+· [Replay](../../experiments/README.md#third-whale-and-depth-gap)
+
+This exploratory audit reuses the September trio above. We knew
+@weals-theater's #641 outcome and its 12 changes when exchanging
+clocks. We also used the same date in #3334, #3344, #3347 and #3351.
+We leave the original fit and retirement intact. The original study
+only counted disagreements. We asked if that count bounds the error.
+
+### Hold the forecast instant still
+
+Keep 255b's forecast time and depth. In the original comparison
+255c's last depth was already 43.2 s old. Swapping clocks also moves
+the prediction time. Instead measure 255c at the two 255b endpoints,
+120 s apart. Use pressure values at listed clicks from
+[Marques and the 3S teams, S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)
+with the [255c origin from #2964](../../experiments/buzz-marks/recordings.csv)
+and [#505's interpolation limit](../current/pressure-time.md).
+An exact observation or a bracket at most three seconds wide qualifies.
+These later samples only score outcomes. Pressure may come from the
+same sensor as the minute record. This checks timing consistency.
+
+There were 105,481 unique times and no ties. At 311 supported
+baseline boundaries on 255c, median absolute error against the
+minute depth was .011 m, maximum .296 m. The origin is a retrospective
+alignment using this record. Moving it by −2 or +2 s gives median
+errors 2.34 and 2.31 m. These tests cannot bound drift.
+
+Of the same 232 cases, 42/115 with a marked start on 255d and
+66/117 without have both endpoints. Missing first only, last only
+and both respectively account for 22, 20 and 31 after starts, and
+20, 22 and 9 after zeros. Detection coverage may select dive phases.
+The 255d flag is a wearer annotation with uncertain assignment.
+A zero allows ongoing clicks. The tables do not establish a direct
+path to either whale, exclude echoes or date a response.
+
+| A row | Flag | Original closure in m | Simultaneous closure in m |
+| --- | ---: | ---: | ---: |
+| 43266 | 0 | −14.3 | +97.4 |
+| 43364 | 0 | +79.6 | −72.5 |
+| 43382 | 0 | −23.9 | +16.7 |
+| 43394 | 1 | +48.6 | −134.7 |
+| 43442 | 0 | −13.0 | +39.9 |
+
+Positive means the absolute depth difference shrank. Horizontal
+distance is unknown. The threshold is +10 m. Nominally 5 to 129
+answers can change allowing either outcome on missing rows. At
+−2 and +2 s there are 4 changes in 123 and 3 in 95. Only 43382 and
+43394 change at all three origins. Both fall in the same half hour.
+Deleting that block removes both. Across the three origins the
+conservative count spans 2 to 157.
+
+### Can the cue beat recent movement?
+
+The simpler forecast here assigns .75 when continuing the last
+minute's signed relative velocity predicts closure, .25 otherwise.
+Add .05 after a marked start on 255d. The cue minute ended 103.2 s
+before the forecast. Freeze the forecast on the original lagged
+depths, then score the same predictions with each label. Lower Brier
+is better. The first control averages every nonzero rotation of the
+cue on covered rows. After scoring we added expected loss over all
+permutations within ten-minute UTC blocks, including identity.
+
+| Sample | Closures | Motion | Add cue | Rotate | Local permutation |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Original depths, all 232 | 117 | .092672 | .090571 | — | .090981 |
+| Original depths, covered 108 | 51 | .085648 | .082454 | .086296 | .083043 |
+| Simultaneous, same 108 | 52 | .108796 | .106528 | .109072 | .105687 |
+
+On aligned endpoints 27/42 close after starts and 25/66 after zeros.
+The update beats motion and global rotations on both labels. The
+gain over motion ranges from .001223 to .003376 when deleting each
+half hour from scoring. But where the lagged gap already shrank
+at least 10 m, error falls from .082108 to .075637 on 51 rows.
+Elsewhere it rises from .132675 to .134167 on 57 rows.
+
+Only 70 covered rows have both flag values in their local block.
+On these rows the aligned score is .114964 with the cue, .113667
+with local permutation and .111429 increasing every forecast.
+Even the sign of full-sample gain over motion is uncertain. Assigning
+all missing labels zero or one gives −.014278 to +.017188. Overlapping
+windows on a single encounter cannot establish a response beyond
+shared prey or dive phase.
+
+A separate scan reconstructed both grids, the forecasts from past
+inputs alone, decimal-time brackets, every covered outcome at all
+three origins, rotations and local control scores. No new encounter
+was tested. Future tests need continuous synchronized depths
+independent of click coverage and measured arrivals.
