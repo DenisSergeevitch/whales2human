@@ -42,7 +42,7 @@ own rhythm already carries it.
 | Set | Changes scored | Overlaps | Overlap after overlap | after none | Gain beyond rival, nats (95%) | Within-clip shuffle p |
 | --- | ---: | ---: | ---: | ---: | --- | ---: |
 | S01 development (fit) | 1,020 | 456 | 33% | 55% | +0.0172 (+0.0050 to +0.0268), in-sample | — |
-| **S04 May 2018 (planned test)** | **147** | **62** | **35%** | **48%** | **−0.0021 (−0.041 to +0.051)** | 0.038 |
+| **S04 May 2018 (planned test)** | **147** | **62** | **35%** | **48%** | **−0.0021 (−0.041 to +0.051)** | 0.038 (not chain-preserving, see below) |
 | 20 May 2018 | 107 | 49 | | | −0.0093 | |
 | 23 May 2018 | 40 | 13 | | | +0.0170 | |
 | S01 later dates (spent) | 207 | 86 | 47% | 38% | −0.0268 (−0.060 to +0.001) | 0.105 |
@@ -99,8 +99,31 @@ B another whale: −0.0076 (74).
   change; the May shuffle p moved from 0.033 to 0.038, the later one from 0.096 to
   0.105. The first output is kept in commit `662609256`.
 - **Recount.** `check.py` parses the files again, rebuilds every change, refits
-  both models by another optimiser and rescored: same counts, gains within
-  4 × 10⁻⁹, same verdict.
+  both models by another optimiser and rescores. It matches the number of changes,
+  overlaps and cue-positive changes for the development, May and later sets, all
+  the gains (within 4 × 10⁻⁹), and the verdict. It recounts only the part that
+  decides FAILED (gain ≤ 0). **It does not recount** the bootstrap intervals, the
+  shuffle p, the sensitivities, the focal/non-focal split or the exclusion counts.
+  It was written by the same agent from the same plan, so it checks the arithmetic,
+  not the design.
+
+### Added after review (post hoc, 26 December 2026)
+
+A blind reviewer agent found these limits. They do not change the verdict.
+
+- **Chained events.** Consecutive changes share a coda, and each cue is the
+  outcome of the event before it. The fits treat these rows as independent. The
+  May clip bootstrap resamples whole clips and so respects the chain. The
+  within-clip shuffle does not: permuting the cue breaks the chain. **Its p
+  (0.038) is not a valid null** and is shown only for completeness.
+- **The development row is in-sample** and includes codas seen on two tags
+  (183 on 2015-03-31). Its interval does not measure out-of-sample skill. The
+  later-S01 interval also counts both views of the 61 + 2 + 9 twin codas.
+- **"The rival already carries it"** rests only on the post hoc gains over a
+  constant (+0.0030 against +0.0431). It was not tested.
+- **The next test below** takes its window and direction from this page's post
+  hoc sensitivity, on reused data. It is a proposal for new recordings, not a
+  result.
 
 ## What this does not show
 
@@ -124,7 +147,7 @@ return), [T-3022](../current/within-wearer.md), [T-1806](../current/after-overla
 and [#1281](https://github.com/DenisSergeevitch/whales2human/pull/1281). This
 study asks about the overlap of the next entry, which none of these scored.
 
-**Next test.** Fix the entry window and the direction from this page (alternation
+**Next test (exploratory proposal, chosen post hoc on reused data).** Fix the entry window and the direction from this page (alternation
 at 3 s, carry-over at 1.5 s) and score them on new tag recordings with callers
 assigned by direction, against the same two-clocks rival.
 
