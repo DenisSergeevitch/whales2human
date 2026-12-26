@@ -1,0 +1,11 @@
+Checked all 128 partitions of eight events by enumeration
+Rows from R 3933 {'not one to one': 124, 'valid linked rows': 2789, 'click count': 20, 'intervals': 5, 'pair flags': 7, 'unselected tag': 988}
+Cells 144 {'eligible': 24, 'under ten': 111, 'one role': 8, 'ties': 1}
+Selected 13 cells, 1582 events
+Bins 624 largest 8 events in nonsingletons 1406
+Units 12
+Extrema checked by enumerating each occupied bin
+Cells spanning zero 1
+low mean, min and max after omission 0.48582117 0.44700393 0.53328569
+Positive guaranteed by these bins True
+high mean, min and max after omission 0.79737869 0.78298054 0.81644932

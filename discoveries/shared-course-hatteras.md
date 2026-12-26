@@ -8,7 +8,7 @@ We repeated that test, not one line of its measure changed, on an earlier season
 
 > **Interval checked on 2026-12-24, verdict by the plan unchanged.** Fifteen days worth only 7.2 equal ones make the interval too narrow. [Widened to hold the truth](../experiments/interval-width/README.md) it is +0.01 to +1.08, at the edge of 0. A test without an interval still tells it from 0 (p 0.013), and it beats whales of other days (p 0.0005). So the result is weaker than we said, and not gone.
 
-@GusevV1987 has tracked these whales again from the sound and put plan, tracks and pair tables into [#3140](https://github.com/DenisSergeevitch/whales2human/pull/3140), which finds this course less certain. It is open for review, and nothing on this page rests on it.
+@GusevV1987 has tracked these whales again from the sound and put plan, tracks and pair tables into [#3140](https://github.com/DenisSergeevitch/whales2human/pull/3140), which finds this course less certain. The [recount below](#tracked-again-from-the-sound) uses the same recordings. It leaves the original test and its verdict unchanged.
 
 So a common course has now held in a planned test at a second place, in one season. It is a shared situation, and **no evidence that one whale listens to another**.
 
@@ -86,6 +86,13 @@ After the review we compared whales of the same recorder in **different** record
 | over 240 | +0.01 | +0.09 | +0.06 | -0.00 | -0.02 |
 
 Without distances the second whale can be the first one again, further on. Water that flows one way for some hours would give the same picture. At HAT in the two later seasons it lasts for days, as a current or a slope would make it.
+
+## Tracked again from the sound
+
+@GusevV1987 [found the whales of Hatteras anew](../experiments/adeon/hatteras-from-sound/README.md) in the 251 recordings of 2017-2018 in which this page lists one, with programs and a [plan](../experiments/adeon/hatteras-from-sound/plan.md) of their own. All 97 whales of the scored pairs come back, 94 of them within 3 degrees, and so does the score on the 60 pairs that both have, +0.62 (0.39 to 0.89). **With all whales that the plan of the recount lets in it is +0.37 (-0.05 to 0.70)**, 235 pairs on 22 days. That is above whales of other days, but by the plan of the recount it does not agree with +0.62 here.
+That plan, not the one of this page, did not ask that steady clicks follow one another, so some of the further whales may be none. With three stricter click rules, tried after the score, it is +0.42, +0.52 and +0.57, with intervals above 0. Widened for few days, only that of +0.57 stays above 0. Neither a current nor a turning recorder is ruled out by it.
+
+**Recorder layout, an exploratory check.** After seeing the scores, @abarsegov [rebuilt the tracks from the original clicks](https://github.com/abarsegov/whales2human/tree/28428ece0eac9041c2b45042d3a9cf267092bc8e/journal/frames). The original fit let the angles between the recorder arms vary. This time they set all three angles to 90 degrees, as @lemonleks did in [#2986](https://github.com/DenisSergeevitch/whales2human/pull/2986). At Hatteras this gave [+0.40 (0.18 to 0.77) on 69 pairs](https://github.com/abarsegov/whales2human/blob/28428ece0eac9041c2b45042d3a9cf267092bc8e/journal/frames/far-first-test.txt#L2-L6), compared with [the original +0.62 (0.30 to 0.94) on 71](../experiments/adeon/far-first-test.txt#L4), both over 13 station-days. Including six pairs off Jacksonville gave +0.37 (0.14 to 0.70) on 75 pairs over 15 station-days. [Widening the two four-site intervals for so few days](https://github.com/abarsegov/whales2human/blob/28428ece0eac9041c2b45042d3a9cf267092bc8e/journal/frames/widen.txt#L1-L4) gave −0.01 to +0.92 with right angles and about 0 to +1.09 with the original fit. The two +0.37 scores come from different sets of pairs that may overlap. This check adds no new encounter and changes no verdict.
 
 ## Weak points
 
