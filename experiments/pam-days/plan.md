@@ -1,0 +1,171 @@
+# Were the test recordings kept out of the click detector?
+
+26 December 2026 · @Waland2 with OpenAI Codex · Before counting overlaps
+
+[Garrobé Fonollosa et al., §II.D](https://doi.org/10.1121/10.0044583)
+describe a random file split of the six collections in
+[Zenodo 22879232](https://doi.org/10.5281/zenodo.22879232), potentially
+sharing the 2019–20 survey with [T-28](../../discoveries/fourth-click-new-encounters.md)
+and California 2009–13 with [T-1425](../../theories/current/dclde15-pace-coupling.md),
+and **a short training clip from the exact test filename**, as opposed
+to a different file on the same day, would distinguish direct reuse of
+the recording from a shared acoustic setting.
+
+This audit can test what the released split code and tables imply, and
+how to keep files apart. It cannot determine the original runs behind a
+paper from an example configuration, measure accuracy inflation, or
+credit a listener. A future test could ask if A's change in click pace
+forecasts B's next 10 s beyond B's preceding pace as in T-1425. Here a
+label covers an entire 240 s or 30 s recording, available only after it
+ends. No marks at issue, direct arrivals, echo check, separate callers,
+prior movement, or continuous coverage of B. Abstain on every behavioral
+prediction, including absence, order and hearing. No audio, networks,
+checkpoints or reserved tests. No progress check or power claim.
+
+## What was visible
+
+[The data exchange](https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-7952089093)
+suggested a Caribbean overlap. [S2072Z](../paired-bank-archive.md) inventories
+the deposit. [A later comment](https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-8038166567)
+noted about half positive. We read the README, methods, metadata, headers
+and initial AS examples. The same first AS row shows test and validation
+in the two example runs, so cross-run agreement is exploratory. The
+[WeakDetector snapshot](https://github.com/laiagf/WeakDetector/tree/63e11b491d613bc3564c77f24f67f218d8e0288e)
+has run manifests, which make a direct audit stronger than the originally
+considered hypothetical file split. Inspected the configuration and
+source as text. No score or aggregate from those files yet.
+
+The JASA paper reports 7,668 four-minute files, 9,912 thirty-second files
+and 101,210 much shorter training clips. Check the binary counts against
+Table VI's first two versus last two columns per source. The
+[transfer paper, §2.2](https://doi.org/10.1111/mms.70265) reports 7,824
+four-minute files. Do not assume equal versions, annotation categories
+or membership. [T-28's 24 cases](../w04-transfer-cases.csv) are public.
+The four matched hits in 1981–90 and three in 2018 are outside CS's stated
+years. All 24 [T-1425 dates](../dclde15-pace-coupling-files.tsv) are
+screened or spent. No new encounter is claimed.
+
+## Primary audit
+
+1. Pin the two Zenodo CSVs and README, both released classifier
+   `dataset.csv` tables (handcrafted RMS and spectrogram VAE) and
+   `files/short_clips.csv`. Verify that WeakDetector's two duration
+   tables are byte-identical to Zenodo. Count rows, exact filename
+   repeats, source, label and split conflicts and uncovered names.
+   Require unique four-minute filenames and an exact name, Dataset and
+   binary Label match in each manifest. Use FileName as written,
+   case-sensitive, and the original row order. Check unique Tensor_name,
+   matching ParentFile and Dataset and whether each tensor name starts
+   with its stated parent stem plus an underscore. Keep every short
+   input row for permutation. Credit a child to a parent only on exact
+   filename and source. Flag failures. No match by row number or date.
+2. Read [split_sw_dataset and split_click_dataset](https://github.com/laiagf/WeakDetector/blob/63e11b491d613bc3564c77f24f67f218d8e0288e/weakDetector/utils/dm.py#L47-L129).
+   Reconstruct CPU PyTorch 2.9.1 random_split of row indices with a new
+   generator each time, seeds 0 for RMS and 1 for VAE according to the
+   saved configs. Training is the first floor(0.70 N) permuted indices,
+   validation the next floor(0.15 N) and test the rest. **Require every
+   classifier assignment by filename to match** both saved manifests
+   before interpreting any derived assignment as the intended rule.
+   Count the cross-run split matrix. No effort to guess a missing seed.
+3. Apply the same configured seed 1 afresh to the short rows as the
+   [encoder](https://github.com/laiagf/WeakDetector/blob/63e11b491d613bc3564c77f24f67f218d8e0288e/experiments/experiment_VAE/train_vae/train_vae.py#L46-L53)
+   does under `random`, all sources, minimum SNR zero. Separately
+   examine the first floor(0.85 N) of this same permutation per
+   [standardisation](https://github.com/laiagf/WeakDetector/blob/63e11b491d613bc3564c77f24f67f218d8e0288e/weakDetector/utils/mm.py#L79-L92).
+   Primary numerator is the number of **distinct VAE test parents**
+   with at least one child in encoder training. Denominator is *every*
+   VAE test file, including those with no linked child. Report counts by
+   source, date and label, missing parents, child counts, standardisation
+   separately and validation as a diagnostic. No classifier test label
+   is needed by the encoder. No proof of which tensors ran historically.
+4. Zero is strict parent separation. One exact example refutes it for
+   this reconstruction. Predict **more than half** of test parents
+   exposed, also after omitting each source and the busiest test date
+   (by number of VAE test files, earliest tie, fixed assignments).
+   A miss retires the majority claim. Failed calibration makes actual
+   exposure unresolved. For order sensitivity reverse short-row order
+   before assigning the same split. Also compute the expected count
+   under every uniform permutation via probability of missing all c
+   children of a parent, choose(N−c,m) / choose(N,m), m training rows.
+   For a deterministic lower bound even with adversarial order, fill
+   training first with everything outside test parents then use the
+   largest remaining test families first. These are finite inventory
+   checks, not independent-whale error bars.
+5. Reroute each short row by the split of its parent, holding the VAE
+   test list fixed, discarding unmatched parents. Count training rows,
+   exact parent collisions and exposure to a *different* training parent
+   in the same source and day. Then hold the same test list fixed but
+   quarantine every training or validation file and its children on a
+   test date across sources. Also quarantine training files sharing a
+   validation date still in use. Report retained sizes and zero checks.
+   These are candidate data partitions. Existing model weights cannot
+   be treated as refitted.
+
+## Is the day informative without the recording?
+
+Check both saved runs separately. For each test file estimate its label
+from **training** files of the same Dataset and date using (positives+1)
+divided by (files+2). Missing donors give 1/2. Evaluate squared probability
+error averaged over all test files. Compare on identical targets against
+1/2, the same rule on the entire training source, and all training files
+on the nearest different date of the same source (pool ties). Also
+replace the same-day donors by an equally large uniform sample without
+replacement from that training source. Average this control exactly
+using the hypergeometric mean and variance. No use of validation,
+outputs, PMR or the order within a day. Only a descriptive shortcut if
+the date rule beats each rival in both runs. Give per-source scores,
+loss without the largest test day of each run, and no-donor misses.
+Other same-day clips may come later. This is a split diagnostic.
+
+## Calendar and controls
+
+Use valid YYYYMMDD in the penultimate underscore field of FileName and
+Dataset as supplied. Check the prefix, label and missing dates, stopping
+for a dated clarification before scoring if the schema fails. Treat the
+three BAL codes separately if distinguished. Make a row per duration,
+source and date. Count AS and MED dates and files shared across lengths.
+Provide an alternative label-blind grouping across both lengths and all
+children. Keep the same day together across sources and join consecutive
+days when one study spans both (combine BAL here), taking transitive
+links. Key blocks by earliest date. Missing clocks, different crops,
+other instruments or repeated animals can link still more days. Mark all
+groups as audited.
+
+For CS compare all [S28V](../../SOURCES.md#s28v-caribbean-repertoires)
+FULL rows from 2019–20 by Year, Month and Day. Count distinct REC names
+and those starting with that day's YYYYMMDD. Mark all T-28 sharp cases,
+matched if peer_codas nonempty, hit if seven is 1. For CAL use date_utc
+and file from T-1425 ([SDCLDE15](../../SOURCES.md#sdclde15-dclde-2015-california-harps)),
+including both skipped dates and separately dates with at least ten
+A-to-B rows. Check full stems against CS or CAL ignoring case and .wav
+or .x.flac. Count days and clips of both classes on reference dates
+and after moving the dates by −7, −1, +1 and +7 days. Week shifts probe
+crowded calendars, one-day shifts date conventions. Include unmatched
+days. Even an equal name needs a clock or waveform to establish a call.
+Never publish positions, raw inputs or third-party model files.
+
+## Verification
+
+SHA-256 in order for 4minDataset.csv, 30secDataset.csv, README.md,
+hc-dataset.csv, vae-dataset.csv, short_clips.csv, S28V workbook v1,
+T-28 cases and T-1425 file table (LF for the last two).
+
+```
+94be0a69d52e191f5843bb81cb7ffab691134a95c8ba9d4ebcc7460b38dfd454
+9ceaa34d4dbb0673dea5617136e540ae3b681985ce35a25e0844428c809f4cfc
+8cd226e958e004ec98fafa15cfa5ea42fdf5a4a178331e863b3ca048c370e696
+9e3beaedac851ca4de1be5876671f75fd6eec20bddacac01ae2ee1171a8b5ca7
+983daae5448ff08d617eb7e650494313f88cf9ea01bdb5c947b90ef580b1e9b8
+674cbc9700d8bf2d3658cef5061a079e1092850f904e1f72332ae4f5c6b33599
+0fbb7f496d866284b99a27c052cfd535a8c3b37e035f9a6851c63679c4ff63c8
+71aa89c761d3f69995dafb7bbffcacdb37212b0186289ee23790bb9ee556ac60
+65946908c78c1aae477fb12bb9d0dbe0917499bcda0f65ec0a785d0e97fb889d
+```
+
+Use Python 3.12 and external directories. Independently reconstruct
+and recount the decisive joins from the original tables.
+
+```sh
+python3 -I experiments/pam-days/audit.py "$PAM" "$RUNS" "$XLSX" "$OUT"
+python3 -I experiments/pam-days/check.py "$PAM" "$RUNS" "$XLSX" "$OUT"
+```
