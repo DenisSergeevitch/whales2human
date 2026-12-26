@@ -107,3 +107,14 @@ hearing, silence or two animals responding.
 Run python3 -I experiments/return-screen/score.py "$D" --detail and
 check.py "$D" with NumPy and SciPy. Independently rebuild the counts and
 primary gains from CSV using the alternative #737 reader.
+
+## 26 December, after the primary run
+
+P and H agreed on every presence flag and ignoring the returning B
+restored all 47 lost exposures. To explain the equality, count members
+where any A in the cue window starts at or before that wait's E, and
+those with at least one A already in conflict before t. For each restored
+return, report when the last candidate A surviving H first conflicts
+with the returning B (maximum of the first conflict times, among
+candidates restored by dropping this B). Count at t versus strictly
+later. These are descriptive checks only. Keep the decision unchanged.

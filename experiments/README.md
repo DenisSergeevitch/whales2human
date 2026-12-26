@@ -19436,6 +19436,28 @@ To reproduce the original estimate on these same dates, average
 the seven original daily differences on dates scored in both main
 runs, retaining unrounded ratios of count difference to pairs.
 
+## Which clicks were visible before a return?
+
+[T02 · Screen timing](../theories/current/return-screen.md) · [Plan and dated follow-up](return-screen/plan.md)
+· [Summary by tag and date](return-screen/output.txt). Use the two
+[wearer joining inputs](#wearer-joining-beyond-its-own-cycle) outside the checkout.
+Both programs verify [SHA-256](wearer-join.sha256). Tested with Python 3.12.16,
+NumPy 2.5.5 and SciPy 1.18.1. No manual classification.
+
+```sh
+python3 -I experiments/return-screen/score.py "$D" --detail > "$D/returns.txt"
+python3 -I experiments/return-screen/check.py "$D" "$D/returns.txt"
+```
+
+Expect 959 returns, 258 warnings before screening or with earlier clicks only,
+211 after screening whole codas. Gains in nats per return are +.053138,
++.053138 and +.027473. All 47 losses return on ignoring the target row.
+Each local `return` line gives B line, A lines, five flags (P, H, F, lag,
+restored), then gains in the same order. Date rows give date, events, flag
+counts and mean gains. View rows give date, tag, rows, waits and events.
+The [alternate fit](return-screen/check.py) checks every flag and gain
+except the lag control, with absolute tolerance 1e−6 for gains.
+
 ## Count or presence
 
 [T02 · #1807](../theories/failed/recent-starts.md) · [Frozen method and post hoc note](recent-starts/plan.md).
