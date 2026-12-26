@@ -1,0 +1,10 @@
+until 4 November   AMAR384 lies 277 m from AMAR705 at bearing 64 in the frame of AMAR705, S 1.08
+from 5 November    AMAR384 lies 319 m from AMAR705 at bearing 62 in the frame of AMAR705, S 0.82
+moved by 43 m, pairs of recordings drawn again: 26 to 75; along +28 (-11 to +66), across +33 (+21 to +49)
+one fit for all, then by distance: parallax seen over parallax expected, 1 if the echoes are right, less if the whales are farther
+whales 0 to 1600 m: 91 windows, 21 whales, expected 10.5 degrees in the middle, seen over expected 1.03 (0.95 to 1.12)
+whales 1600 to 2400 m: 200 windows, 57 whales, expected 6.1 degrees in the middle, seen over expected 1.02 (0.94 to 1.11)
+whales 2400 to 3200 m: 119 windows, 56 whales, expected 4.9 degrees in the middle, seen over expected 1.00 (0.91 to 1.10)
+whales 3200 to 4000 m: 162 windows, 66 whales, expected 4.2 degrees in the middle, seen over expected 0.90 (0.80 to 1.00)
+whales 4000 to 5000 m: 148 windows, 61 whales, expected 3.2 degrees in the middle, seen over expected 0.94 (0.84 to 1.08)
+whales 5000 to 9999 m: 99 windows, 49 whales, expected 2.2 degrees in the middle, seen over expected 1.26 (1.09 to 1.44)
