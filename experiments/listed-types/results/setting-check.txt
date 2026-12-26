@@ -1,0 +1,20 @@
+3472 calls, 1961 with four comparisons, 11 dates
+dates equal: moment 0.494, episode 0.496, day 0.355, other days 0.331
+  seven development dates (7 kept): moment 0.535, episode 0.525, day 0.382, other days 0.333
+  later dates (4 kept): moment 0.422, episode 0.446, day 0.307, other days 0.327
+  moment over episode without one date: -0.015 to +0.011
+switch, dates equal: heard 0.123, elsewhere 0.107, 881 calls on 10 dates
+POST HOC, calls equal in place of dates
+  moment over episode: +0.041 [-0.030, +0.068], without one date +0.026 to +0.051
+  episode over day:    +0.155 [+0.088, +0.212], without one date +0.143 to +0.168
+  switch to heard:     +0.009 [-0.020, +0.040], without one date +0.003 to +0.017
+POST HOC, agreement with another caller's earlier call by the time between them, dates with 15 pairs or more equal
+  0 to 5 s: 0.484, 13 dates, 3101 pairs
+  5 to 15 s: 0.484, 13 dates, 5255 pairs
+  15 to 30 s: 0.464, 13 dates, 6910 pairs
+  30 to 60 s: 0.493, 12 dates, 10411 pairs
+  60 to 120 s: 0.385, 9 dates, 13047 pairs
+  120 to 1000000000 s: 0.428, 5 dates, 155064 pairs
+  the same 12 dates up to 60 s: 5 s 0.508, 15 s 0.506, 30 s 0.484, 60 s 0.493
+POST HOC, day comparison only inside one file: moment 0.474, episode 0.481, day 0.303 on 11 dates, 1266 calls
+found in the table 3734 not found 92

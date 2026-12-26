@@ -1,0 +1,74 @@
+$ first_down.py GOC --plan
+247 dives of 8 whales begun while a companion within 5 km was at the bottom; it had gone down 17 min before; spread of B's depth beyond its own past 37%;  {'4400829': 9, '4400837': 59, '4405841': 47, '4405843': 13, '4405883': 46, '4405910': 30, '4405922': 3, '4405963': 40}
+  B goes 0% of the way: found in 2% of 240 seas
+  B goes 10% of the way: found in 38% of 240 seas
+  B goes 20% of the way: found in 96% of 240 seas
+  B goes 30% of the way: found in 100% of 240 seas
+
+$ first_down.py GOC --extra
+247 dives of 8 whales begun while a companion within 5 km was at the bottom; it had gone down 17 min before; spread of B's depth beyond its own past 37%;  {'4400829': 9, '4400837': 59, '4405841': 47, '4405843': 13, '4405883': 46, '4405910': 30, '4405922': 3, '4405963': 40}
+  B's depth and the depth at which A is hunting: goes +14% of the way, partial r +0.174, with A's other dives +0.045 (to +0.139), p 0.0115, 247 dives
+  -> B goes to where A is
+  A at the bottom for 1 to 5 min: goes +54% of the way, partial r +0.525, with A's other dives +0.170 (to +0.360), p 0.0010, 71 dives
+  A at the bottom for 5 to 15 min: goes +5% of the way, partial r +0.051, with A's other dives -0.001 (to +0.142), p 0.2700, 133 dives
+  A at the bottom for 15 to 120 min: goes +11% of the way, partial r +0.153, with A's other dives +0.071 (to +0.220), p 0.1800, 87 dives
+  A 0 to 1 km away: goes +28% of the way, partial r +0.328, with A's other dives +0.088 (to +0.258), p 0.0070, 97 dives
+  A 1 to 5 km away: goes +13% of the way, partial r +0.156, with A's other dives +0.063 (to +0.170), p 0.0690, 176 dives
+  A 5 to 20 km away: goes +1% of the way, partial r +0.006, with A's other dives +0.018 (to +0.078), p 0.6410, 140 dives
+  A 20 to 300 km away: goes -12% of the way, partial r -0.130, with A's other dives -0.097 (to +0.016), p 0.6860, 159 dives
+  without B = 4400829: goes +14% of the way, partial r +0.170, with A's other dives +0.049 (to +0.140), p 0.0150, 238 dives
+  without B = 4400837: goes +12% of the way, partial r +0.150, with A's other dives +0.015 (to +0.120), p 0.0190, 188 dives
+  without B = 4405841: goes +15% of the way, partial r +0.180, with A's other dives +0.058 (to +0.159), p 0.0240, 200 dives
+  without B = 4405843: goes +14% of the way, partial r +0.171, with A's other dives +0.042 (to +0.137), p 0.0130, 234 dives
+  without B = 4405883: goes +17% of the way, partial r +0.226, with A's other dives +0.067 (to +0.174), p 0.0070, 201 dives
+  without B = 4405910: goes +20% of the way, partial r +0.203, with A's other dives +0.050 (to +0.153), p 0.0060, 217 dives
+  without B = 4405922: goes +14% of the way, partial r +0.175, with A's other dives +0.046 (to +0.145), p 0.0110, 244 dives
+  without B = 4405963: goes +11% of the way, partial r +0.140, with A's other dives +0.041 (to +0.136), p 0.0470, 207 dives
+  dives below 200 m, bottom from 0.6: goes +14% of the way, partial r +0.180, with A's other dives +0.046 (to +0.128), p 0.0060, 272 dives
+  dives below 300 m, bottom from 0.8: goes +15% of the way, partial r +0.198, with A's other dives +0.049 (to +0.157), p 0.0150, 187 dives
+
+$ recount.py GOC
+280 dives, 99 blocks: B is nearer to A's present dive than to A's dives before and after by +0.024 (log depth; chance to +0.021), p 0.029; in 54% of dives
+
+$ break.py GOC   (written after the score)
+  only A's 2 dives before and after as chance, 186 dives: goes +13% of the way, partial r +0.157, chance +0.030 (to +0.128), p 0.0160
+  only A's 3 dives before and after as chance, 220 dives: goes +15% of the way, partial r +0.178, chance +0.029 (to +0.122), p 0.0030
+  only A's 10 dives before and after as chance, 251 dives: goes +14% of the way, partial r +0.173, chance +0.035 (to +0.132), p 0.0090
+  B's forecast also knows A's last finished dive, 247 dives: goes +17% of the way, partial r +0.200, chance +0.062 (to +0.158), p 0.0055
+  B's forecast also knows hour of the day, 247 dives: goes +13% of the way, partial r +0.157, chance +0.033 (to +0.127), p 0.0125
+  B's forecast also knows B's rest before the dive, 247 dives: goes +14% of the way, partial r +0.172, chance +0.046 (to +0.138), p 0.0095
+  B's forecast also knows a mean for each six hours of B's group, 247 dives: goes +9% of the way, partial r +0.110, chance -0.008 (to +0.101), p 0.0375
+  each half day left out: partial r +0.105 to +0.218, 18 half days; lowest five [(0.105, 26), (0.144, 28), (0.147, 49), (0.165, 1), (0.173, 8)]
+  by ranks: +0.146, chance +0.040 (to +0.130), p 0.0290
+  in metres: B's last dive 334 m, A now 320 m, middle distance between them 113 m; when A is over 100 m deeper than B's last dive B goes +5 m (46), when over 100 m higher -75 m (82), else +9 m
+
+$ review.py GOC   (after an internal review)
+  as planned, six before and six after: r +0.178, substitutes +0.048 (to +0.141), p 0.0106, 255 dives
+  only earlier dives of A: r +0.180, substitutes +0.012 (to +0.097), p 0.0008, 252 dives
+  only later dives of A: r +0.188, substitutes +0.117 (to +0.203), p 0.0872, 245 dives
+  only the dive before and the dive after: r +0.188, substitutes +0.096 (to +0.191), p 0.0558, 156 dives
+  A at the bottom for 1 to 5 min, only later dives: r +0.533, substitutes +0.278 (to +0.429), p 0.0014, 73 dives
+  A within 1 km, only later dives: r +0.327, substitutes +0.167 (to +0.312), p 0.0354, 95 dives
+  30 blocks of six hours, 205 different dives of A among 259 rows
+made-up whales that do not affect each other: how often the test says yes (5% meant), mean r
+  shared part 0%, lasting 1 h: 4%, r -0.005
+  shared part 15%, lasting 1 h: 27%, r +0.094
+  shared part 30%, lasting 1 h: 72%, r +0.180
+  shared part 15%, lasting 2 h: 28%, r +0.105
+  shared part 30%, lasting 2 h: 62%, r +0.180
+  shared part 15%, lasting 4 h: 15%, r +0.093
+  shared part 30%, lasting 4 h: 43%, r +0.177
+  shared part 15%, lasting 8 h: 14%, r +0.087
+  shared part 30%, lasting 8 h: 20%, r +0.149
+  shared part 15%, lasting 24 h: 6%, r +0.060
+  shared part 30%, lasting 24 h: 10%, r +0.103
+
+$ fair.py GOC   (after the review)
+made-up whales that ignore each other, only A's later dives as chance: how often yes (5% meant), mean r
+  common part 0%, lasting 1 h: all 5%, r +0.00; A at the bottom for 1 to 5 min 6%, r +0.01; A within 1 km 6%, r +0.01
+  common part 30%, lasting 1 h: all 62%, r +0.19; A at the bottom for 1 to 5 min 47%, r +0.23; A within 1 km 32%, r +0.17
+  common part 60%, lasting 1 h: all 99%, r +0.34; A at the bottom for 1 to 5 min 83%, r +0.43; A within 1 km 75%, r +0.34
+  common part 30%, lasting 2 h: all 41%, r +0.19; A at the bottom for 1 to 5 min 21%, r +0.20; A within 1 km 22%, r +0.18
+  common part 60%, lasting 2 h: all 93%, r +0.34; A at the bottom for 1 to 5 min 72%, r +0.39; A within 1 km 60%, r +0.33
+  common part 30%, lasting 4 h: all 25%, r +0.18; A at the bottom for 1 to 5 min 18%, r +0.19; A within 1 km 18%, r +0.19
+  common part 60%, lasting 4 h: all 60%, r +0.31; A at the bottom for 1 to 5 min 41%, r +0.35; A within 1 km 37%, r +0.30

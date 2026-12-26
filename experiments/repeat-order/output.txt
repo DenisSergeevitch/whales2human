@@ -1,0 +1,115 @@
+Loader exclusions {'other view': 787, 'duration or release': 56}
+Development
+Sequential exclusions {'no U': 252, 'no typed conflict': 1316, 'no W': 109}
+Independent strict check: rows, distinct histories, common to both arms 49 48 0
+Verified parent rows, arms, outcomes, controls and order counts 690
+Matches/total, repeated then changed. Full slope -0.030849
+all 66/467 21/223
+before 9/41 4/13 contribution -0.007476
+between 14/75 3/24 contribution -0.002470
+after 12/96 1/57 contribution +0.009454
+overlap 31/255 13/129 contribution -0.030357
+Between, U matched W after conditioning on U != V, changed arm 11 / 24
+Before slope -0.09254454636229266 same bout 8/38 4/11 also adjacent 8/38 4/11
+cells 0/48 mixed, no comparison
+Without 061b cells 0/10 mixed, no comparison
+Tag | before | between | after | overlap | before slope excluding tag | strict support
+sw106a | 0/2 0/0 | 0/0 0/2 | 0/4 0/7 | 0/5 0/4 | -0.070615 | cells 0/2 mixed, no comparison
+sw114b | 0/0 0/0 | 0/0 0/0 | 0/0 0/0 | 1/1 0/1 | -0.092545 | cells 0/0 mixed, no comparison
+sw119b | 0/0 0/0 | 1/1 0/1 | 0/4 0/1 | 0/2 2/4 | -0.092545 | cells 0/0 mixed, no comparison
+sw061b | 7/34 3/10 | 11/57 3/19 | 10/63 1/38 | 17/181 8/75 | -0.467261 | cells 0/38 mixed, no comparison
+sw078a | 1/2 0/1 | 2/7 0/1 | 0/1 0/2 | 1/12 1/12 | -0.09334 | cells 0/3 mixed, no comparison
+sw085a | 0/1 0/1 | 0/7 0/0 | 2/18 0/5 | 6/28 2/21 | -0.121786 | cells 0/2 mixed, no comparison
+sw090b | 1/2 1/1 | 0/3 0/1 | 0/6 0/4 | 6/26 0/12 | -0.048906 | cells 0/3 mixed, no comparison
+First examples by X line, order repeat match W V U X
+overlap 1 1 8 9 10 11
+overlap 1 0 12 14 13 15
+after 1 0 12 14 15 16
+overlap 0 0 22 24 23 26
+before 1 0 36 37 34 38
+between 0 0 34 38 37 40
+before 1 1 50 51 49 52
+after 0 0 49 52 54 55
+between 1 0 63 65 64 66
+before 0 1 105 106 104 108
+before 0 0 164 165 160 166
+between 1 1 165 167 166 168
+between 0 1 167 169 168 170
+overlap 0 1 176 177 175 178
+after 1 1 194 196 199 200
+after 0 1 1197 1198 1199 1201
+Later
+Sequential exclusions {'no U': 103, 'no typed conflict': 379, 'no W': 36, 'few controls': 2}
+Independent strict check: rows, distinct histories, common to both arms 8 8 0
+Verified parent rows, arms, outcomes, controls and order counts 203
+Matches/total, repeated then changed. Full slope +0.008026
+all 20/139 5/64
+before 2/3 1/5 contribution +0.004114
+between 1/32 1/11 contribution -0.004319
+after 0/27 0/10 contribution -0.004291
+overlap 17/77 3/38 contribution +0.012522
+Between, U matched W after conditioning on U != V, changed arm 5 / 11
+Before slope 0.33496940056948316 same bout 2/3 1/5 also adjacent 2/3 1/5
+cells 0/8 mixed, no comparison
+Without 061b cells 0/8 mixed, no comparison
+Tag | before | between | after | overlap | before slope excluding tag | strict support
+sw091b | 0/0 0/0 | 0/3 1/1 | 0/2 0/1 | 1/6 0/7 | 0.334969 | cells 0/0 mixed, no comparison
+sw097a | 0/0 0/0 | 0/1 0/0 | 0/4 0/0 | 1/1 1/1 | 0.334969 | cells 0/0 mixed, no comparison
+sw100b | 0/0 1/1 | 0/8 0/6 | 0/3 0/5 | 4/25 0/11 | 0.531702 | cells 0/1 mixed, no comparison
+sw115b | 0/0 0/1 | 0/5 0/0 | 0/3 0/2 | 1/3 0/1 | 0.401393 | cells 0/1 mixed, no comparison
+sw133b | 0/0 0/1 | 0/8 0/3 | 0/7 0/0 | 4/17 1/6 | 0.488764 | cells 0/1 mixed, no comparison
+sw134a | 0/0 0/0 | 1/5 0/0 | 0/3 0/1 | 1/7 0/3 | 0.334969 | cells 0/0 mixed, no comparison
+sw103a | 2/3 0/2 | 0/2 0/1 | 0/5 0/1 | 5/18 1/9 | None | cells 0/5 mixed, no comparison
+First examples by X line, order repeat match W V U X
+overlap 1 1 2707 2709 2708 2710
+overlap 0 0 2705 2708 2709 2711
+between 1 0 2780 2782 2781 2783
+after 1 0 2780 2782 2783 2784
+between 0 1 2781 2783 2782 2785
+after 0 0 2782 2785 2786 2787
+overlap 1 0 2795 2797 2798 2799
+overlap 0 1 2837 2838 2839 2841
+before 0 1 2921 2922 2920 2923
+between 0 0 2922 2925 2924 2926
+before 1 1 3102 3103 3101 3104
+before 1 0 3110 3111 3108 3113
+before 0 0 3156 3157 3155 3158
+between 1 1 3900 3902 3901 3903
+Development excluding the truncated mark
+Loader exclusions {'truncated': 1, 'other view': 787, 'duration or release': 56}
+Sequential exclusions {'no U': 252, 'no typed conflict': 1316, 'no W': 109}
+Matches/total, repeated then changed. Full slope -0.030696
+all 66/466 21/223
+before 9/39 4/13 contribution -0.007218
+between 14/75 3/24 contribution -0.002517
+after 12/96 1/57 contribution +0.009465
+overlap 31/256 13/129 contribution -0.030425
+Between, U matched W after conditioning on U != V, changed arm 11 / 24
+Before slope -0.08789468244490202 same bout 8/36 4/11 also adjacent 8/36 4/11
+cells 0/46 mixed, no comparison
+Without 061b cells 0/10 mixed, no comparison
+Tag | before | between | after | overlap | before slope excluding tag | strict support
+sw106a | 0/2 0/0 | 0/0 0/2 | 0/4 0/7 | 0/5 0/4 | -0.064849 | cells 0/2 mixed, no comparison
+sw114b | 0/0 0/0 | 0/0 0/0 | 0/0 0/0 | 1/1 0/1 | -0.087895 | cells 0/0 mixed, no comparison
+sw119b | 0/0 0/0 | 1/1 0/1 | 0/4 0/1 | 0/2 2/4 | -0.087895 | cells 0/0 mixed, no comparison
+sw061b | 7/32 3/10 | 11/57 3/19 | 10/63 1/38 | 17/182 8/75 | -0.467261 | cells 0/36 mixed, no comparison
+sw078a | 1/2 0/1 | 2/7 0/1 | 0/1 0/2 | 1/12 1/12 | -0.088368 | cells 0/3 mixed, no comparison
+sw085a | 0/1 0/1 | 0/7 0/0 | 2/18 0/5 | 6/28 2/21 | -0.117924 | cells 0/2 mixed, no comparison
+sw090b | 1/2 1/1 | 0/3 0/1 | 0/6 0/4 | 6/26 0/12 | -0.042704 | cells 0/3 mixed, no comparison
+First examples by X line, order repeat match W V U X
+overlap 1 1 8 9 10 11
+overlap 1 0 12 14 13 15
+after 1 0 12 14 15 16
+overlap 0 0 22 24 23 26
+before 1 0 36 37 34 38
+between 0 0 34 38 37 40
+before 1 1 50 51 49 52
+after 0 0 49 52 54 55
+between 1 0 63 65 64 66
+before 0 1 105 106 104 108
+before 0 0 164 165 160 166
+between 1 1 165 167 166 168
+between 0 1 167 169 168 170
+overlap 0 1 176 177 175 178
+after 1 1 194 196 199 200
+after 0 1 1197 1198 1199 1201
