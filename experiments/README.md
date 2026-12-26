@@ -60114,3 +60114,20 @@ python3 -I "$H/after.py" "$D/clall.txt" "$D/sperm-whale-dialogues.csv" "$D/pacif
 
 Each program takes under half a minute. Expect 38 of 83 hunting forecasts right beside 93% in the calls, difference −0.47 (−0.73 to −0.25), verdict *it belongs to calls*. Counted a second time by the same agent with plain loops and with the reading rules as T-3250's `recount.py` has them: the same 83 forecasts, 38 right.
 
+## T-3399 Which results hang on Pacific codas measured in steps of 12.5 ms?
+
+[Result](pacific-steps/README.md) · [plan](pacific-steps/plan.md) · [every command](pacific-steps/commands.csv), [every study](pacific-steps/studies.csv), [every number that moves](pacific-steps/moves.csv), [what we read](pacific-steps/read.csv)
+
+Python 3.11 or later with numpy, scipy, pandas and openpyxl. `$D` holds `pacific_coda_data.csv` of [S02](../SOURCES.md#s02-pacific-codas) (SHA-256 `96bbf264…`), and for `draws.py` also `DominicaCodas.csv` of [S01](../SOURCES.md#s01-dominica-dialogues), `rsos211737_si_002.xlsx` of [S28V](../SOURCES.md#s28v-caribbean-repertoires) and the analysed table of [S782M](../SOURCES.md#s782m-mediterranean-dialects) as `med.csv`.
+
+```sh
+E=experiments/pacific-steps
+python3 -I $E/coarse.py days "$D/pacific_coda_data.csv"          # the days, places and clans, seconds
+python3 -I $E/coarse.py write "$D/pacific_coda_data.csv" OUT.csv without
+python3 -I $E/equal.py "$D/pacific_coda_data.csv"                # equal.txt, half a minute
+python3 -I $E/other_days.py "$D/pacific_coda_data.csv"           # other-days.txt, about two minutes
+python3 -I $E/draws.py "$D" 200 4                                # draws.txt, about twelve minutes
+python3 -I tools/check_corpus_hygiene.py --corpus s02 "$D/pacific_coda_data.csv" --verify-sha
+```
+
+Expect 2276 of 24237 rows on 21 days, a table of 21,961 rows, 9.842%, 8.772% and .079% equal pairs of three-click calls, p below .025 in 27.3% of the 400 sets, 1121 near-copies with 439 left without the rows, and in the last line 682 of them on coarse steps. The run of all published commands takes about 18 hours of computing and is described [there](pacific-steps/README.md#repeat-it).

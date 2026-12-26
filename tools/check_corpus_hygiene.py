@@ -63,6 +63,9 @@ HEBREW_MONTHS = {
 ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 MIN_GAP_S = 0.015
 DUP_TOL_S = 0.002
+# From 24 June 1992 to 28 April 1993 some S02 gaps were timed in steps of 12.5 ms and written down to 5 ms (T-3399).
+# Different calls often look equal there, so a near-duplicate among them need not be a copy.
+COARSE_FROM, COARSE_TO, COARSE_GRID_S, COARSE_SLACK_S = "1992-06-01", "1993-04-30", 0.005, 0.000051
 UNCLASSIFIED_TYPES = frozenset({"noise", "-noise", "i", "na", "#n/a", ""})
 
 
@@ -119,6 +122,12 @@ def extract_icis(row: dict[str, str], nclicks: int) -> list[float] | None:
             return None
         gaps.append(v)
     return gaps
+
+
+def on_coarse_steps(date: str, gaps: list[float]) -> bool:
+    if not COARSE_FROM <= date <= COARSE_TO:
+        return False
+    return all(abs(g - COARSE_GRID_S * round(g / COARSE_GRID_S)) < COARSE_SLACK_S for g in gaps)
 
 
 def count_cross_tag_dups(rows: list[tuple[str, str, int, list[float]]], tol: float = DUP_TOL_S) -> tuple[int, int]:
@@ -217,6 +226,8 @@ def audit_s02(path: Path) -> dict:
         missing_type = 0
         bad_ici = 0
         dups = 0
+        coarse = 0
+        coarse_dups = 0
         seen: dict[tuple[str, str, int], list[list[float]]] = defaultdict(list)
 
         for r in reader:
@@ -240,10 +251,13 @@ def audit_s02(path: Path) -> dict:
             if gaps is None:
                 bad_ici += 1
                 continue
+            on_steps = date_ok and on_coarse_steps(date, gaps)
+            coarse += on_steps
             if clan and clan.lower() not in {"#n/a", "na"} and date_ok:
                 key = (date, clan, nc)
                 if any(max(abs(a - b) for a, b in zip(gaps, prev)) <= DUP_TOL_S for prev in seen[key]):
                     dups += 1
+                    coarse_dups += on_steps
                 else:
                     seen[key].append(gaps)
 
@@ -255,6 +269,8 @@ def audit_s02(path: Path) -> dict:
         "missing_or_unclassified_type_rows": missing_type,
         "bad_or_short_ici_rows": bad_ici,
         "near_dup_rows_within_date_clan_nclicks": dups,
+        "coarse_step_rows_1992_1993": coarse,
+        "near_dup_rows_on_coarse_steps": coarse_dups,
     }
 
 
