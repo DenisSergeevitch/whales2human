@@ -76,17 +76,18 @@ def missed(data, offset, event, width, tol=32, shift=0, swap=False):
     return mask
 
 
-def margins(path, offset, pair):
+def margins(path, offset, pair, width=64):
     """L1 distance to rival flanks minus distance to own flanks. No picked centres."""
-    if abs(pair[0].centre - pair[1].centre) <= 64:
+    if abs(pair[0].centre - pair[1].centre) <= width:
         return None
 
     def profile(t):
-        x, _ = sf.read(path, start=offset + t - 32, frames=64, dtype="float64")
-        # Two channels of length 63 give lag 0 at index 62.
+        x, _ = sf.read(path, start=offset + t - width // 2, frames=width, dtype="float64")
+        # Two first differences of length width-1 give lag 0 at index width-2.
+        zero = width - 2
         return np.array(
             [
-                np.argmax(np.correlate(b, a, "full")[53:72]) - 9
+                np.argmax(np.correlate(b, a, "full")[zero - 9 : zero + 10]) - 9
                 for a, b in itertools.combinations(np.diff(x, axis=0).T, 2)
             ]
         )

@@ -80,6 +80,9 @@ def donors(path, rec, bearing, marks, flow):
             continue
         if (np.abs(all_times - t) <= 768).sum() != 1 or np.any(np.abs(all_times - (t - 1920)) <= 768):
             continue
+        # A flank can approach a file edge even with the one-second centre guard.
+        if lft < 128 or rgt + 128 > len(samples):
+            continue
         if any(np.abs(samples[j - 128 : j + 128]).max() >= 0.999 for j in (lft, t, rgt, t - 1920)):
             continue
         key = hashlib.sha256(f"{path.name}:{t}".encode("ascii")).digest()
@@ -138,10 +141,12 @@ def trials(x, y, rank, calibration, detector):
         for mix, single in zip(mixes, (None, ta, tb, None, None), strict=True):
             values.append(peaks(mix, calibration, detector, expected, single))
         result = ["-"] * 6
+        tests = "-"
         if ms < 8:
             result = [normal.decide(mix[7872:8128]) for mix in mixes]
             result.append(reverse.decide(mixes[0][7872:8128]))
-        yield (ms, db, *result, *values)
+            tests = normal.tests(mixes[0][7872:8128])
+        yield (ms, db, *result, *values, tests)
 
 
 def inputs(folder, recorders):
@@ -195,6 +200,7 @@ def run(folder, dest):
                 "B",
                 "N",
                 "C",
+                "tests",
             ]
         )
         for dev, group in itertools.groupby(jobs, key=lambda j: j[0]):

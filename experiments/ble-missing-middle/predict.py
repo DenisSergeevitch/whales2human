@@ -81,11 +81,15 @@ class Test:
             h = design[self.keep]
             self.models = np.stack([residual_matrix(m) for m in (h[:, :, :1], h[:, :, 1:], h)])
 
-    def decide(self, clip):
+    def tests(self, clip):
         if self.count < 24:
-            return -1
+            return "-"
         y = np.fft.rfft(clip * WINDOW, axis=0)[BAND][self.keep]
         power = np.sum(np.abs(y) ** 2)
         errors = self.models @ y[:, :, None]
         a, b, both = np.sum(np.abs(errors) ** 2, axis=(1, 2, 3))
-        return int(power > 0 and both < 0.8 * min(a, b) and both <= 0.25 * power)
+        return f"{int(both < 0.8 * min(a, b))}{int(power > 0 and both <= 0.25 * power)}"
+
+    def decide(self, clip):
+        bits = self.tests(clip)
+        return -1 if bits == "-" else int(bits == "11")
