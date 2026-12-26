@@ -43,7 +43,7 @@ A whale lifts its tail as it leaves for depth. If it wears the tag, its depth re
 
 ## First use
 
-[T-1384](left-before-click.md) found that second whales had often left the surface before the first whale clicked. In seven such cases a third tagged whale could not be excluded as the cue, because `061a` and `090c` had no clock. **In three of the seven a third tag was on its whale, and it was silent in the minute before.** In the other four it was not on a whale at that time. So no third tagged whale gave the cue by clicking. Whales without a tag remain possible. [Output](../../experiments/tag-names/first_use.txt), chosen after the score.
+[T-1384](left-before-click.md) found that second whales had often left the surface before the first whale clicked. In seven such cases a third tagged whale could not be excluded as the cue, because `061a` and `090c` had no clock. **In three of the seven a third tag was on its whale, and it was silent in the minute before.** In the other four it was not on a whale at that time. So no third tagged whale gave the cue by clicking in the last minute. Earlier clicks are not excluded: in one of the three, `090c` made 343 clicks in the ten minutes before and stopped 403 s before the whale left. Whales without a tag remain possible. [Output](../../experiments/tag-names/first_use.txt), chosen after the score. *Corrected in [#3089](https://github.com/DenisSergeevitch/whales2human/pull/3089) after a note of @DenisSergeevitch: the sentence on the cue had no time limit.*
 
 ## Corrections to the plan
 

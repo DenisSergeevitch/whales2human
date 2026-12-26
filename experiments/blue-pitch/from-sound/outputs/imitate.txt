@@ -1,0 +1,19 @@
+shape, Hz below the start {0: 0.0, 1: -0.6, 3: -1.38, 5: -1.88, 5.5: -2.0, 8: -2.31} | calls 2125
+chance: the published pitch of another shared call of the same hour; 67 calls that are alone in their hour are left out
+  first version, a call could keep its own pitch (random order in the hour, seed 1584): same step 1,066 of 2,058 = 52%, at most one step off 1,791 = 87%
+  second version, every call gets the pitch of another call of its hour, the row before it in our table (not in order of time): same step 891 of 2,058 = 43%, at most one step off 1,726 = 84%
+  the same with the call before it in time: same step 934 of 2,058 = 45%, at most one step off 1,760 = 86%
+
+one shape of 8 s against the published pitch: as it comes, same step 1,506 of 2,125 = 71%, at most one step off 2,084 = 98%
+  after taking off the median difference of +0.0 Hz, same step 1,506 of 2,125 = 71%, at most one step off 2,084 = 98%
+  the shape minus our chirp_hz: within 0.5 Hz after one constant 73%; by year {2015: 0.28, 2016: 0.42, 2017: 0.51, 2018: 0.47, 2019: 0.54, 2020: 0.51, 2021: 0.62, 2022: 0.58, 2023: 0.6, 2025: 0.59, 2026: 0.73} change +0.029 (+0.018 to +0.040)
+  published minus our chirp_hz: within 0.5 Hz after one constant 73%; by year {2015: 0.28, 2016: 0.36, 2017: 0.47, 2018: 0.43, 2019: 0.51, 2020: 0.52, 2021: 0.58, 2022: 0.55, 2023: 0.59, 2025: 0.61, 2026: 0.67} change +0.030 (+0.021 to +0.038)
+  the shape minus our mid_hz: within 0.5 Hz after one constant 94%; by year {2015: 1.83, 2016: 1.86, 2017: 1.87, 2018: 1.87, 2019: 1.88, 2020: 1.89, 2021: 1.86, 2022: 1.9, 2023: 1.89, 2025: 1.84, 2026: 1.86} change +0.001 (-0.003 to +0.005)
+  published minus our mid_hz: within 0.5 Hz after one constant 92%; by year {2015: 1.83, 2016: 1.8, 2017: 1.83, 2018: 1.84, 2019: 1.85, 2020: 1.89, 2021: 1.82, 2022: 1.88, 2023: 1.88, 2025: 1.86, 2026: 1.8} change +0.002 (-0.004 to +0.009)
+
+one shape of 3 s against the published pitch: as it comes, same step 779 of 2,125 = 37%, at most one step off 1,679 = 79%
+  after taking off the median difference of -0.5 Hz, same step 675 of 2,125 = 32%, at most one step off 1,815 = 85%
+  the shape minus our chirp_hz: within 0.5 Hz after one constant 70%; by year {2015: 0.07, 2016: 0.15, 2017: 0.1, 2018: 0.1, 2019: 0.17, 2020: 0.1, 2021: 0.26, 2022: 0.34, 2023: 0.33, 2025: 0.33, 2026: 0.4} change +0.030 (+0.019 to +0.040)
+  published minus our chirp_hz: within 0.5 Hz after one constant 73%; by year {2015: 0.28, 2016: 0.36, 2017: 0.47, 2018: 0.43, 2019: 0.51, 2020: 0.52, 2021: 0.58, 2022: 0.55, 2023: 0.59, 2025: 0.61, 2026: 0.67} change +0.030 (+0.021 to +0.038)
+  the shape minus our mid_hz: within 0.5 Hz after one constant 69%; by year {2015: 1.62, 2016: 1.59, 2017: 1.47, 2018: 1.5, 2019: 1.51, 2020: 1.48, 2021: 1.5, 2022: 1.67, 2023: 1.62, 2025: 1.58, 2026: 1.53} change +0.002 (-0.012 to +0.016)
+  published minus our mid_hz: within 0.5 Hz after one constant 92%; by year {2015: 1.83, 2016: 1.8, 2017: 1.83, 2018: 1.84, 2019: 1.85, 2020: 1.89, 2021: 1.82, 2022: 1.88, 2023: 1.88, 2025: 1.86, 2026: 1.8} change +0.002 (-0.004 to +0.009)
