@@ -373,6 +373,8 @@ The [side-by-side test](side-by-side.md) followed up to 16 foraging whales at on
 
 A [forecast from earlier marks](past-phase.md) asked whether that beat persisted into the next half minute. Restarting tracking per file raised forecast error on all three dates. Cutting previously tracked sequences gave a small overall gain. Both approaches had too few minutes to decide.
 
+[The Atlantic forecast](frozen-directions.md) learned from a full minute and froze the directions before predicting. Adding phase helped in 7 of 25 weeks. Even with only a 2.2 ms beat in the target the mean saving was 0.66 ms², below the required 1. Test changing the click times and later histories before using new encounters.
+
 ## A two-tag sampling limit
 
 In the [spectral comparison](../../experiments/category-return.md), 116 calls were marked on both tags. At most five pairs of opposite categories share timing type, direction and recent activity with more than 34 s between decisions on the second device. This is too little for the planned test. Seek more contrasts across separate paired deployments.

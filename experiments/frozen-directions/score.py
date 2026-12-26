@@ -99,7 +99,10 @@ def decisions(path, rate, counts):
                            angle=angle, clear=int(clear), median_ms=b.pace[i] / MS,
                            gap_ms=gap / MS if i + 1 < len(b.t) else '',
                            y=np.clip(deviation, -50, 50), H=h, P=p, M=m,
-                           unit=unit, u=u, v=v, c=c)
+                           unit=unit, u=u, v=v, c=c,
+                           A_six=' '.join(map(str, a.rows[j-5:j+1])),
+                           B_six=' '.join(map(str, b.rows[i-5:i+1])),
+                           next_row=b.rows[i+1] if i + 1 < len(b.t) else '')
 
 
 def group(rows, field):
