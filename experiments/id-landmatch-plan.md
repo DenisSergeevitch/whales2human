@@ -40,3 +40,13 @@ cutoff on these predictions, never a deployable threshold. Report
 also the minimum false assignments needed for half correct. No tuning
 for new days. The two component plans differ in their definition of
 day, tie break and rotation. Check the actual date and tie differences.
+
+## Diagnostic after the first pooled scores
+
+The pooled rule made 25 correct assignments and accepted 60
+substitutes. The upstream axis changes on 5 November. Recompute the
+same bound training and testing only before that change. Since the
+ranking analysis also suggests log range may be useful, apply the
+same bound to absolute log range error on both panels. This is a
+descriptive ceiling after seeing results. Neither estimate resolves
+the matched-click selection in the source.
