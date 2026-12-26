@@ -51,6 +51,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-3109 · Can an array distinguish moving sources from their images?](multi-scene.md)
 
+[T-3354 · A gap on one recorder](beat-warning.md) gave five warnings from earlier click rhythms. Continuous paired tracks with known timing uncertainty could show which apparent pauses are local losses.
+
 [T-2862 · Shared starts and incomplete coverage](shared-start-bounds.md) checks the limits of the click catalogue. Synchronized audio on both occupied tags through the descent is needed to tell which whale started.
 
 [T-3222 · One forecast per preceding FORK start](cycle-gap.md) found a drop in pooled next turns. Delaying the forecast did not help. Independent trios in several exchanges per day could separate timing from competition.
