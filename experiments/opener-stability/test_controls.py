@@ -153,6 +153,8 @@ class Tests(unittest.TestCase):
                 return log
 
             compile_one("Opener")
+            compile_one("OpenerData", ("⟨28367,", "⟨(-28367),"))
+            compile_one("OpenerCases", error="decide")
             compile_one("OpenerData", ("66181045906", "96181045906"))
             compile_one("OpenerCases", error="grind")
             compile_one("OpenerData")

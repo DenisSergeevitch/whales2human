@@ -262,3 +262,61 @@ def direct_controls(data, scores, fixed, linked):
             worst = max(worst, float(np.max(abs(actual-reference[name]))))
             total += len(y)
     return {"checks": total, "max_discrepancy": worst}
+
+
+S01 = "1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2"
+
+
+def extra_link(s19a, s01):
+    """One published S01 sensitivity, checked with decimal source times."""
+    from decimal import Decimal as Dec
+    from study import SOURCE, verified
+
+    def rows(path, digest):
+        verified(path, digest)
+        with open(path, encoding="utf-8-sig", newline="") as f:
+            return list(csv.DictReader(f))
+
+    a, b = rows(s19a, SOURCE), rows(s01, S01)
+    require((len(a), len(b)) == (3933, 3840), "Export sizes")
+    tag = a[1211]["Tag"]
+    left = [i for i, r in enumerate(a) if r["Tag"] == tag]
+    right = [j for j, r in enumerate(b) if r["REC"].startswith(tag)]
+    # Date occurs in numeric and Hebrew forms. Use the frozen tag day and year.
+    dates = {date(int(a[i]["Date"][-4:]), 1, 1)+timedelta(days=int(tag[2:5])-1) for i in left}
+    require(dates == {date(2015, 3, 2)}, "Ambiguous deployment date")
+    require(a[1212]["Tag"] == tag and a[1211]["REC"] == a[1212]["REC"]
+            and a[1211]["Bout"] != a[1212]["Bout"], "Expected a source group change")
+
+    def signature(r):
+        n = int(r["nClicks"])
+        return [Dec(r["TsTo"])] + [Dec(r[f"ICI{k}"]) for k in range(1, n)]
+
+    def close(r, q, eps):
+        if r["nClicks"] != q["nClicks"] or abs(Dec(r["TsTo"])-Dec(q["TsTo"])) > eps:
+            return False
+        return all(abs(v-w) <= eps for v, w in zip(signature(r), signature(q), strict=True))
+
+    # Do not prune ambiguous matches by response label or match to a preferred target.
+    for ms in ("0.5", "1.0", "2.0"):
+        eps = Dec(ms)/1000
+        matches = []
+        for i in (1211, 1212):
+            js = [j for j in right if close(a[i], b[j], eps)]
+            require(len(js) == 1 and [k for k in left if close(a[k], b[js[0]], eps)] == [i],
+                    "Non-unique shape link")
+            matches.append(js[0])
+        j, k = matches
+        order = sorted((Dec(r["TsTo"]), v) for v, r in enumerate(b) if r["REC"] == b[j]["REC"])
+        same = [v for _, v in order]
+        require(same[same.index(j)+1] == k, "Not the immediate row")
+        gap = Dec(b[k]["TsTo"]) - sum(signature(b[j]))
+        old = next(x for x in public("opener-crosswalk.json")["tolerances"][ms]["cases"]
+                   if x["anchor"] == 1211)
+        require((j, k) == (old["s01_anchor"], old["s01_target"]) and old["mapped_target"] == 1212
+                and 5 < gap <= 60 and old["h"] == 0 and old["old_h"] is None
+                and old["rec_calibrated"], "Different alternate target or status")
+        require(abs(float(gap)-old["next_gap"]) < 1e-9, "Alternate gap")
+    return {"tolerances_ms": [.5, 1., 2.], "same_rec": True, "same_bout": False,
+            "date_strings": len({a[i]["Date"] for i in left}), "deployment_dates": len(dates),
+            "mutual_unique": True, "gap_s": float(gap), "alternate_h": 0}

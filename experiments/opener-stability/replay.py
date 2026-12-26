@@ -2,6 +2,7 @@
 import argparse
 import csv
 import hashlib
+from itertools import combinations
 import json
 import os
 from pathlib import Path
@@ -51,6 +52,7 @@ def witnesses(d, panels):
     require(d.ids[d.free].tolist() == [454, 1211, 3102, 3147, 3391], "Locator order")
     u = d.worlds["40"]
     a, b, c, z, e = d.y[u][:, d.free].astype(bool).T
+    require(int(d.ref[d.eight].sum()) == 4, "Excluded recorded positives")
     m2, m26 = ~z, b & ~e
     joint = m2 & m26
     require(joint.sum() == 4 and not joint[~b].any(), "Decision cube")
@@ -65,6 +67,11 @@ def witnesses(d, panels):
             else:
                 require(np.array_equal(result, joint) and np.array_equal(pass_map[HUGE], m2)
                         and np.array_equal(pass_map[enclose.MARCH], m26), "Two-date reduction")
+                # Minimality within the tested panels, not a prescription for new data.
+                pairs = [(i, j) for i, j in combinations(pass_map, 2)
+                         if np.array_equal(pass_map[i] & pass_map[j], joint)]
+                require(min(v.sum() for v in pass_map.values()) == 8 and pairs == [(HUGE, enclose.MARCH)],
+                        "Unexpected single or competing two-deletion certificate")
         if name != "retained_eval":
             worst = np.min([s.gain[u]/s.b[u] for s in p.values()], axis=0)
             out[name] = {"passing_minima": decisions.span(worst[joint]), "failures": int((~joint).sum())}
@@ -224,6 +231,7 @@ def main():
     p.add_argument("s19a", type=Path)
     p.add_argument("out", type=Path, help="new directory for aggregate results only")
     p.add_argument("--lean-bin", type=Path, required=True)
+    p.add_argument("--s01", type=Path, help="optional source check of the 1211 alternate view")
     p.add_argument("--fresh", action="store_true", help="also replay all imported Lean declarations")
     args = p.parse_args()
     require(not args.out.exists(), "Choose a new output directory")
@@ -233,6 +241,9 @@ def main():
     checks["proof"] = proof.build(args.lean_bin, generated, args.fresh)
     checks["environment"] = {"python": platform.python_version(), "numpy": np.__version__}
     checks["inputs"] = {**PINS, "S19A": SOURCE}
+    if args.s01:
+        checks["alternate"] = independent.extra_link(args.s19a, args.s01)
+        checks["inputs"]["S01"] = independent.S01
     args.out.mkdir(parents=True)
     for name, (header, rows) in tables.items():
         cols = header.split()
