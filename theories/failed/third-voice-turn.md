@@ -3,8 +3,9 @@
 **Not supported.** On the Dominica days with two tags, a coda from a third whale (listed on both
 tags, credited to neither wearer) was not followed by more turning of the listening wearer than
 a coda of its co-tagged partner. Beyond the rival the difference is −1.77° over 30 s (episode
-bootstrap 95% −7.55 to +3.22). Adding the cue made held-out error worse. The listener had in
-fact turned somewhat more in the 30 s **before** third-voice codas (+6.34°, −0.41 to +21.68).
+bootstrap 95% −7.55 to +3.22). Adding the cue made held-out error worse. In the 30 s **before**
+the coda the estimate leans the other way (+6.34°), but its interval includes zero (−0.41 to
++21.68).
 Only two dates yielded moments, so the planned test could never have passed its date criterion.
 Stage 4 Listener, check *found*, does not move.
 
@@ -69,8 +70,8 @@ listener. Episodes join them, and the bootstrap resamples episodes within dates.
   pairs ran into the same limit ([unanswered turn](unanswered-turn.md)). A planned test of this
   design needs a date gate written in.
 - **Nine episodes.** The interval for `F` rests on nine resampled units, and most moments come from
-  one date (101 of 140 on 2015-03-31). Turning more than about 3° extra after a third voice is
-  outside the interval. A small or rare reaction is not.
+  one date (101 of 140 on 2015-03-31). The interval's upper end is +3.22°. With nine
+  clusters that is a rough guide, not a firm exclusion. A small or rare reaction stays possible.
 - **The held-out comparison is fragile.** Each fold fits 16 numbers on one or two dates. The
   separate recount, which drops the single 2015-03-19 moment (next point), has only two folds, and
   its held-out errors run into the millions from extrapolation. The cue does worse in both.
@@ -85,8 +86,11 @@ listener. Episodes join them, and the bootstrap resamples episodes within dates.
 - **The listener heard the call?** Both tags list each used call, so the sound reached the
   listener's tag. Whether the whale attended to it is not known.
 - **Not repaired:** slow posture drift within dives ([drifting posture](../../discoveries/drifting-posture.md))
-  and record skips on 078c and 091a. Dropping moments near the skips leaves `F` at −1.77
-  (−6.65 to +3.11).
+  and record skips on 078c and 091a. The planned skip sensitivity removes no moment, so its
+  row below repeats the primary with another bootstrap draw. Its code also uses a different rule
+  from the plan: it drops everything from 100 s before a skip onward, not only ±100 s. Under the
+  plan's rule, the post hoc script also finds 0 moments near a skip. The skips cannot affect the
+  result.
 
 ## Planned sensitivities
 
@@ -99,11 +103,27 @@ listener. Episodes join them, and the bootstrap resamples episodes within dates.
 | Listener-tag-only codas counted as third | 195 (145) | −1.21 (−2.18 to +2.51) | −6.71 (−9.94 to −0.33) |
 | Near record skips dropped | 140 (90) | −1.77 (−6.65 to +3.11) | −8.11 (−28.19 to +2.42) |
 
-None points to more turning after a third voice. Where `D` is reliably negative, it is because
-the listener was already turning more before the third voice's coda, not less after it. When
-listener-tag-only codas count as third, the before-coda placebo is +5.50° (+1.25 to +9.99). Third
-voices are heard when the listener is turning. That is a state, not a response, and it was found
-after the score.
+None points to more turning after a third voice. In the primary score the placebo interval
+includes zero. Only when listener-tag-only codas count as third does it exclude zero: +5.50°
+(+1.25 to +9.99). Read after the score, this hints that such calls arrive while the listener is
+already turning, which would be a state rather than a response. It is not a result.
+
+## Post hoc, after the pre-publication review
+
+A reviewer subagent read the branch without seeing our reasoning. The
+[post hoc script](../../experiments/third_voice_turn_posthoc.py) reuses the recount's code, not
+the scorer's, and checks every input hash ([output](../../experiments/third-voice-turn/posthoc-output.txt)).
+Earlier outputs are unchanged.
+
+| Question from the review | Answer |
+| --- | --- |
+| Does the separate code reproduce the deciding numbers? | Under the scorer's span reading: 140 moments, `F` −1.77, `D` −8.11, held-out 955.12 → 980.67, bootstrap `F` −7.55 to +3.22 and `D` −29.59 to +2.54, identical. Under the plan's reading: 139 moments, the same `F` and `D` intervals, and 8 episodes on 2 dates. |
+| Does the bootstrap silently drop resamples? | No: 0 of 2,000 lost a class, under either reading. |
+| One listener, sw15_090a, heard only third voices (26 of 26) | With listener effects in place of date effects: `F` −0.42 (−7.70 to +4.01), `D` −7.31 (−29.31 to +3.28). Without sw15_090a: `F` +0.30 (114 moments). Not supported either way. |
+| Does the pitch rule remove the arms unequally? | Yes: 55 of 105 partner moments that reached it (52%) against 63 of 153 third (41%). Steep swimming hides more partner moments. The arms are not balanced for posture, and this was not planned. |
+
+With nine clusters, the interval for `F` is only a rough guide. It is not a firm bound on how
+large a reaction these data can rule out.
 
 ## Related work
 
@@ -112,6 +132,12 @@ heading, failed). [#1112 joint settling](../current/joint-quiet.md) (codas exter
 pitch variation). [T-641](third-depth.md) (third whale and depth gap). Open: #3260 (partner's
 identity coda versus its other codas, heading, too few), #2484 (T-1943 eligibility audit),
 #3047 / #3264 (third caller's entry, vocal), #1370 (shared clicks named to a third whale).
+Added after the review: #3189 (does an outside coda mark come before a faster ongoing turn? It
+follows T-429 and compares a marked opening with no mark; here both arms heard a call). #3272
+(@aklto, on the same four pairs: whether a call is missing from the listener's tag, as a
+natural experiment; no caller contrast). #2898 (on the same dates, changing the presumed listener
+reverses movement comparisons. Here the listener is fixed as the other wearer, but #2898 warns
+that this naming matters).
 
 ## What would move it
 
