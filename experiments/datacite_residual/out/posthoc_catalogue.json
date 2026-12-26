@@ -1,0 +1,268 @@
+{
+ "label": "post hoc, after the second review",
+ "run_utc": "2026-12-26T13:33:08+00:00",
+ "plurals": {
+  "plan_query_now": {
+   "stated_totals": [
+    657,
+    657
+   ],
+   "unique_per_try": [
+    657,
+    657
+   ],
+   "union": 657,
+   "two_complete_tries_agree": true
+  },
+  "plan_query_now_not_in_enumeration": [],
+  "terms": {
+   "\"toothed whales\"": {
+    "stated_totals": [
+     20,
+     20
+    ],
+    "unique_per_try": [
+     20,
+     20
+    ],
+    "union": 20,
+    "two_complete_tries_agree": true,
+    "not_in_enumeration": 7
+   },
+   "\"sperm whales\"": {
+    "stated_totals": [
+     53,
+     53
+    ],
+    "unique_per_try": [
+     53,
+     53
+    ],
+    "union": 53,
+    "two_complete_tries_agree": true,
+    "not_in_enumeration": 1
+   },
+   "\"pilot whales\"": {
+    "stated_totals": [
+     10,
+     10
+    ],
+    "unique_per_try": [
+     10,
+     10
+    ],
+    "union": 10,
+    "two_complete_tries_agree": true,
+    "not_in_enumeration": 3
+   },
+   "\"killer whales\"": {
+    "stated_totals": [
+     50,
+     50
+    ],
+    "unique_per_try": [
+     50,
+     50
+    ],
+    "union": 50,
+    "two_complete_tries_agree": true,
+    "not_in_enumeration": 4
+   },
+   "\"false killer whales\"": {
+    "stated_totals": [
+     7,
+     7
+    ],
+    "unique_per_try": [
+     7,
+     7
+    ],
+    "union": 7,
+    "two_complete_tries_agree": true,
+    "not_in_enumeration": 1
+   },
+   "\"beaked whales\"": {
+    "stated_totals": [
+     40,
+     40
+    ],
+    "unique_per_try": [
+     40,
+     40
+    ],
+    "union": 40,
+    "two_complete_tries_agree": true,
+    "not_in_enumeration": 7
+   },
+   "\"dive profiles\"": {
+    "stated_totals": [
+     0,
+     0
+    ],
+    "unique_per_try": [
+     0,
+     0
+    ],
+    "union": 0,
+    "two_complete_tries_agree": true,
+    "not_in_enumeration": 0
+   },
+   "\"bio-logger\"": {
+    "stated_totals": [
+     0,
+     0
+    ],
+    "unique_per_try": [
+     0,
+     0
+    ],
+    "union": 0,
+    "two_complete_tries_agree": true,
+    "not_in_enumeration": 0
+   },
+   "\"bio-loggers\"": {
+    "stated_totals": [
+     0,
+     0
+    ],
+    "unique_per_try": [
+     0,
+     0
+    ],
+    "union": 0,
+    "two_complete_tries_agree": true,
+    "not_in_enumeration": 0
+   },
+   "\"bio-logging\"": {
+    "stated_totals": [
+     6,
+     6
+    ],
+    "unique_per_try": [
+     6,
+     6
+    ],
+    "union": 6,
+    "two_complete_tries_agree": true,
+    "not_in_enumeration": 0
+   },
+   "\"bio-logged\"": {
+    "stated_totals": [
+     0,
+     0
+    ],
+    "unique_per_try": [
+     0,
+     0
+    ],
+    "union": 0,
+    "two_complete_tries_agree": true,
+    "not_in_enumeration": 0
+   }
+  },
+  "records_added_by_plurals": 20,
+  "added_with_cetacean_or_dtag_title": 5,
+  "added_candidates_by_plan_filter": 4,
+  "added_strict_by_plan_filter": 0
+ },
+ "type_filter": {
+  "plan_query_any_type_stated_totals": [
+   2103,
+   2103,
+   2103
+  ]
+ },
+ "recall": {
+  "zenodo_record_7991775_doi": "10.5061/dryad.zcrjdfnj2",
+  "10.5281/zenodo.7991775_registered_at_datacite": false,
+  "record_doi_in_enumeration": true,
+  "deposits_named_in_merged_studies": {
+   "10.5061/dryad.gqnk98sm0": {
+    "what": "beaked whales, #2629 and #2814",
+    "in_enumeration": false,
+    "found_by_the_added_terms": false,
+    "device_terms_in_record": []
+   },
+   "10.5061/dryad.6rj64": {
+    "what": "pilot whales, #2629",
+    "in_enumeration": true,
+    "found_by_the_added_terms": true,
+    "device_terms_in_record": [
+     "tagged",
+     "tags"
+    ]
+   },
+   "10.5061/dryad.vmcvdnd1x": {
+    "what": "Risso's dolphins, #2629",
+    "in_enumeration": true,
+    "found_by_the_added_terms": true,
+    "device_terms_in_record": [
+     "biologgers",
+     "biologging",
+     "dtag",
+     "dtags",
+     "tag",
+     "tagged"
+    ]
+   },
+   "10.5061/dryad.000000046": {
+    "what": "narwhals, #2797",
+    "in_enumeration": true,
+    "found_by_the_added_terms": false,
+    "device_terms_in_record": [
+     "acousonde",
+     "acousondes",
+     "animal-borne",
+     "hydrophone",
+     "tags"
+    ]
+   }
+  },
+  "known_deposits_recovered": "5 of 5"
+ },
+ "licence": {
+  "10.6084/m9.figshare.6217754": {
+   "datacite_now": [
+    "cc0-1.0"
+   ],
+   "datacite_in_enumeration": [
+    "Creative Commons Zero v1.0 Universal"
+   ],
+   "figshare_api": "empty"
+  },
+  "10.6084/m9.figshare.15050277": {
+   "datacite_now": [
+    "cc-by-4.0"
+   ],
+   "datacite_in_enumeration": [
+    "Creative Commons Attribution 4.0 International"
+   ],
+   "figshare_api": "empty"
+  },
+  "10.6084/m9.figshare.16915687": {
+   "datacite_now": [
+    "cc-by-4.0"
+   ],
+   "datacite_in_enumeration": [
+    "Creative Commons Attribution 4.0 International"
+   ],
+   "figshare_api": "empty"
+  },
+  "10.6084/m9.figshare.16920577": {
+   "datacite_now": [
+    "cc-by-4.0"
+   ],
+   "datacite_in_enumeration": [
+    "Creative Commons Attribution 4.0 International"
+   ],
+   "figshare_api": "empty"
+  }
+ },
+ "licence_other_figshare_records": {
+  "articles": 42,
+  "figshare_api_states_licence": 33,
+  "figshare_api_licence_empty": 9,
+  "empty_but_datacite_states_one": 9,
+  "not_found": 0
+ }
+}

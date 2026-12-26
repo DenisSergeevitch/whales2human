@@ -1,0 +1,97 @@
+{
+ "label": "post hoc, after the second review",
+ "calls": {
+  "Balder": {
+   "call_rows": 146,
+   "distinct_call_seconds": 146,
+   "repeated_timestamps": 0
+  },
+  "Eistla": {
+   "call_rows": 508,
+   "distinct_call_seconds": 489,
+   "repeated_timestamps": 19,
+   "plan_target_Ames2021": 500,
+   "seconds_vs_target_percent": -2.2,
+   "by_plan_wording": "no match"
+  },
+  "Freya": {
+   "call_rows": 21,
+   "distinct_call_seconds": 21,
+   "repeated_timestamps": 0,
+   "plan_target_Ames2021": 26,
+   "seconds_vs_target_percent": -19.2,
+   "by_plan_wording": "no match"
+  },
+  "Frida": {
+   "call_rows": 149,
+   "distinct_call_seconds": 149,
+   "repeated_timestamps": 0
+  },
+  "Mara": {
+   "call_rows": 1,
+   "distinct_call_seconds": 1,
+   "repeated_timestamps": 0
+  },
+  "Thora": {
+   "call_rows": 762,
+   "distinct_call_seconds": 752,
+   "repeated_timestamps": 10,
+   "plan_target_Ames2021": 586,
+   "seconds_vs_target_percent": 28.3,
+   "by_plan_wording": "no match"
+  }
+ },
+ "depth": {
+  "Eistla": {
+   "shared_seconds": 299101,
+   "disagree_over_0.5m": 0,
+   "of_these_ames_0_and_blackwell_negative": 0,
+   "lowest_blackwell_depth_m": 0.0,
+   "disagree_after_setting_negative_to_0": 0,
+   "largest_difference_after_setting_negative_to_0_m": 0.0
+  },
+  "Thora": {
+   "shared_seconds": 331122,
+   "disagree_over_0.5m": 60516,
+   "of_these_ames_0_and_blackwell_negative": 60516,
+   "lowest_blackwell_depth_m": -3.19,
+   "disagree_after_setting_negative_to_0": 0,
+   "largest_difference_after_setting_negative_to_0_m": 0.05
+  }
+ },
+ "thora_mara_null": {
+  "overlap_s": 3655,
+  "share_of_shifts_wrapping_into_lag_window": 0.32
+ },
+ "planted": {
+  "cue_seconds": 160,
+  "target_seconds": 67,
+  "repeats": 40,
+  "shown": {
+   "3": {
+    "shown": 0,
+    "above_null_99th": 0
+   },
+   "5": {
+    "shown": 1,
+    "above_null_99th": 3
+   },
+   "8": {
+    "shown": 14,
+    "above_null_99th": 31
+   },
+   "10": {
+    "shown": 30,
+    "above_null_99th": 40
+   },
+   "15": {
+    "shown": 40,
+    "above_null_99th": 40
+   },
+   "20": {
+    "shown": 40,
+    "above_null_99th": 40
+   }
+  }
+ }
+}

@@ -1,0 +1,38 @@
+doi	concerns	holds	fails	reason
+10.21966/k6t6-bp93	toothed whale	Drone video, GPS tracks and laser altimeter of killer whales, with a tagging boat and focal follows	U1	Files only through an online access-request form. U3, U4, U5 and U6 are not stated in the record, so not verified
+10.5061/dryad.37pvmcvfr	toothed whale	Ross Sea killer whale call catalogue: 9 encounters, one hydrophone lowered by hand at the ice edge	U3 U5 U6	No tag or track on any animal and no caller label
+10.5061/dryad.4f4qrfj99	toothed whale	Bottlenose dolphin clicks from one hydrophone beside groups, for a sampling-rate test	U3 U5 U6	No tag or track on any animal and no caller label
+10.5061/dryad.msbcc2fw5	toothed whale	Harbour porpoise detections by click loggers at 21 stations round an oil platform	U3 U5 U6	Moored loggers, no individual animal
+10.15468/b8ca8b	toothed whale	Marine mammal DNA in water samples off Reunion Island	U3 U5 U6	No sound and no animal followed
+10.57745/u0pdjw	toothed whale	Same dataset as 10.15468/b8ca8b under a second DOI	U3 U5 U6	No sound and no animal followed
+10.15468/tqvv4t	other animal	Satellite track of one Steller sea lion	U2 U3 U5	Killer whales, dolphins and porpoises appear only in the history of the aquarium
+10.82144/b32fa3f2	other animal	Same dataset as 10.15468/tqvv4t under a second DOI	U2 U3 U5	As above
+10.5061/dryad.3n5tb2rv9	other animal	Painted turtle calls and movement in tanks, alone and in pairs	U2	Turtles. "Sousa" is an author name
+10.5281/zenodo.6611026	other animal	Depth use of 38 shark and ray species from 989 tags	U2 U5	Sharks and rays, no sound
+10.5281/zenodo.6885455	other animal	Version of 10.5281/zenodo.6611026	U2 U5	Sharks and rays, no sound
+10.5061/dryad.v15dv420m	other animal	Bat and mammal DNA in air samples	U2 U3 U5 U6	Bats
+10.5061/dryad.g1jwstr28	other animal	DNA reference data for carabid beetles in soil	U2 U3 U5 U6	Beetles
+10.5061/dryad.q2bvq83r1	other animal	Chum salmon allele frequencies	U2 U3 U5 U6	Salmon genetics
+10.5061/dryad.qz612jmc8	other animal	Genotyping assay for the shrimp Penaeus monodon	U2 U3 U5 U6	Shrimp. "Monodon" is the species name
+10.5061/dryad.rxwdbrvjq	other animal	Population genetics of a freshwater snail	U2 U3 U5 U6	Snails. "Beluga" is a computer cluster
+10.5061/dryad.8pk0p2p32	other topic	Pigmentation of plant nectaries	U2 U3 U5 U6	Plants. "Sousa" is a name
+10.5061/dryad.3r2280gpg	other topic	Cohesin complexes in human cells	U2 U3 U5 U6	Cell biology
+10.5061/dryad.4qrfj6qpw	other topic	Synaptotagmin 7 splicing and synapses	U2 U3 U5 U6	Cell biology
+10.5061/dryad.9zw3r22tn	other topic	VCAM1 in kidney tubules	U2 U3 U5 U6	Cell biology
+10.5061/dryad.bcc2fqzcw	other topic	Calcium imaging of mouse beta cells	U2 U3 U5 U6	Cell biology
+10.5061/dryad.kkwh70s82	other topic	Pain control neurons in mice	U2 U3 U5 U6	Neuroscience
+10.5061/dryad.tmpg4f5d1	other topic	Imaging of fruit fly neural stem cells	U2 U3 U5 U6	Cell biology
+10.5061/dryad.tx95x6b6w	other topic	CD20 and antibodies under the microscope	U2 U3 U5 U6	Cell biology
+10.25442/hku.29379365	other topic	Light-emitting molecules	U2 U3 U5 U6	Chemistry. "ORCA" is software
+10.25442/hku.29379365.v1	other topic	Version of 10.25442/hku.29379365	U2 U3 U5 U6	Chemistry. "ORCA" is software
+10.5281/zenodo.23644801	other topic	Quantum chemistry outputs (ChiroptMap)	U2 U3 U5 U6	Chemistry. "ORCA" is software
+10.5281/zenodo.24347726	other topic	Version of 10.5281/zenodo.23644801	U2 U3 U5 U6	Chemistry. "ORCA" is software
+10.5282/ubm/data.469	other topic	Automated compound synthesis (dissertation supplement)	U2 U3 U5 U6	Chemistry
+10.5281/zenodo.22285419	other topic	Motion sensors on people standing up from a chair	U2 U5	People. "Sousa" is a name
+10.5281/zenodo.22285420	other topic	Version of 10.5281/zenodo.22285419	U2 U5	People. "Sousa" is a name
+10.5281/zenodo.3660984	other topic	Text corpus for authorship analysis	U1 U2 U3 U5 U6	Text. Restricted access
+10.5281/zenodo.16030289	other topic	Essay on harmonic theory	U2 U3 U5 U6	Text
+10.5281/zenodo.19483131	other topic	Essay on energy policy	U2 U3 U5 U6	Text
+10.5281/zenodo.19483132	other topic	Version of 10.5281/zenodo.19483131	U2 U3 U5 U6	Text
+10.5281/zenodo.19551417	other topic	Essay on public restrooms	U2 U3 U5 U6	Text
+10.5281/zenodo.19551418	other topic	Version of 10.5281/zenodo.19551417	U2 U3 U5 U6	Text
