@@ -1,6 +1,6 @@
 # Details: does the ground tell who called?
 
-What stands behind the [page](../../theories/failed/echo-tells-who.md) and would make it too long: every pair with its reason, why it failed, two faults of our own, and every change that we tried. The pictures are on the page. 26 December 2026, @Tenischev with Claude Code (Claude Opus 5.6), [#3247](https://github.com/DenisSergeevitch/whales2human/pull/3247). [Plan](plan.md) · [Replay](../README.md#does-the-ground-tell-who-called)
+What stands behind the [page](../../theories/failed/echo-tells-who.md) and would make it too long: every pair with its reason, why it failed, two faults of our own, every change that we tried, and each day by itself. The pictures are on the page. 26 December 2026, @Tenischev with Claude Code (Claude Opus 5.6), [#3247](https://github.com/DenisSergeevitch/whales2human/pull/3247). [Plan](plan.md) · [Replay](../README.md#does-the-ground-tell-who-called)
 
 ## The four rules
 
@@ -10,7 +10,7 @@ What stands behind the [page](../../theories/failed/echo-tells-who.md) and would
 | --- | --- | --- | --- | --- | --- |
 | 1. Is there a fingerprint? | 50 of 100 calls steady, at most 2 of 100 alike by chance | 84, and .4 | **85, and .3** | held | the ground marks nearly every call with its place |
 | 2. Does it tell who, judged by the spacing of the head's pulses? | told apart .65 or more, both ranges above .50 | .78 (.71 to .89; .70 to .87), 190 and 68 pairs | **.47** (.26 to .72; .27 to .71), 51 and 17 pairs | **not held** | no better than a coin |
-| 3. Does it tell who, judged by the whole row of pulses? | the same | .72 (.66 to .75; .66 to .77), 533 and 463 pairs | **.71** (.64 to .75; .62 to .78), 245 and 96 pairs | held | calls with one echo also sound more alike |
+| 3. Does it tell who, judged by the whole row of pulses? | the same | .72 (.66 to .75; .66 to .77), 533 and 463 pairs | **.71** (.64 to .75; .62 to .78), 245 and 96 pairs | held | calls with one echo also sound more alike, [within one day](#one-day-at-a-time) a little less clearly |
 | 4. Does a quick next call come from the same whale? | from one place: both lower ends above 50 of 100. With one spacing: above 37 | 69 (62 to 83; 60 to 78) and 86 (71 to 93; 76 to 94) | **77** (64 to 88; 64 to 89) of 64 next calls, and 9 of 9 | held, but it counts for nothing | by our plan it speaks of whales only if rules 2 and 3 hold. Now we know why: "from one place" is not "from one whale" |
 
 ## Every pair, with a reason
@@ -63,6 +63,8 @@ All of this was asked after the count ([output](after.txt)). It explains, it doe
 | only spacings that show a second hump at twice the time, as a head does. Asked: .60 | .44, only 18 and 6 pairs | |
 | lines drawn elsewhere | .00 to .53 | .67 to .80 |
 | only pairs of the same encounter against each other | .54, 7 encounters | |
+| only pairs of the same recorder and day against each other, every day counts the same | .43 (.10 to .79) | .64 (.48 to .78) |
+| the same, a day counts as its pairs | .50 (.20 to .77) | .67 (.56 to .72) |
 | without the encounter with the most pairs | .44 | .70 |
 | without each encounter in turn | .44 to .53 | .69 to .72 |
 | a second reader that works by other means | .47 (.27 to .76; .26 to .74) | .73 (.56 to .82; .61 to .82) |
@@ -82,9 +84,37 @@ The .00 comes from lines that leave only 14 and 4 pairs or fewer. Under the seco
 
 In the test loudness did better than the echo, by .24 (.00 to .45). On the known sound it was the other way round. We make no rule of it. But who builds on this should take loudness along. @rskvazh had found for hunting clicks that loudness and tone tell whales apart for some seconds ([T-2110](../../theories/current/s09-wideband-hear.md)).
 
+## One day at a time
+
+Our plan holds pairs of equal age against each other. It does not ask for the same day. If on one day all calls come from one whale in one place, all pairs of that day have one echo and one voice. Such a day lifts the score, although within it nothing goes together. @alitsvin saw this and counted again in [#3265](https://github.com/DenisSergeevitch/whales2human/pull/3265): only pairs of the same recorder, the same day and the same class of age, no two pairs that share a call, and every day counts the same. We did it once more with a program of our own, written from the words there ([days.py](days.py), [the test](test-days.txt), [the known sound](known-days.txt)). The numbers are the same, .43 for rule 2 and .64 for rule 3.
+
+**How to read the first table.** Each row is one way to put the days together. In brackets: 95 of 100 draws of whole days by lot. With only six and eight days these ranges are rough.
+
+| How much a day counts | Rule 2, the spacing | Rule 3, the row | Rule 3 on the known sound |
+| --- | --- | --- | --- |
+| as planned, the days mixed | .47 | .71 | .72 |
+| every day the same | .43 (.10 to .79) | **.64** (.48 to .78) | .74 (.66 to .82) |
+| as its pairs | .50 (.20 to .77) | **.67** (.56 to .72) | .69 (.67 to .73) |
+| as its comparisons | .62 (.24 to .89) | **.69** (.62 to .71) | .69 (.68 to .73) |
+
+**How to read the second table.** Each row is a day of the test on which there are pairs of both kinds. A *comparison* is one pair with one echo against one pair with two. .50 is chance.
+
+| Day and recorder | Pairs with one echo, with two | Comparisons | Rule 3 | In plain words |
+| --- | ---: | ---: | ---: | --- |
+| 26 April 2016, phr_b_09 | 31, 6 | 93 | .69 | as in the whole count |
+| 15 September 2022, phr_b_15 | 5, 3 | 7 | .57 | too few pairs to say |
+| 6 March 2023, phr_b_15 | 34, 9 | 100 | .77 | holds |
+| 6 May 2023, phr_b_15 | 4, 5 | 14 | .50 | two voices in turn from one place. It is the first of the five moments above |
+| 3 June 2023, phr_b_15 | 11, 4 | 20 | .20 | nearly all from one minute, the last of the five moments above. The pairs with one echo are faint calls with unsteady pulses. The pairs with two echoes have nearly one spacing, so perhaps one whale whose echo had changed |
+| 9 March 2024, phr_b_16 | 2, 3 | 6 | 1.00 | too few pairs to say |
+| 15 March 2024, phr_b_16 | 45, 26 | 384 | .68 | as in the whole count |
+| 26 June 2024, phr_b_16 | 50, 32 | 519 | .70 | as in the whole count |
+
+**What follows.** Rule 2 fails in every way of counting. Rule 3 held as planned. But whether it reaches the .65 that we had asked for depends on how the days are put together, and if every day counts the same, chance is not ruled out. Two days of 2024 bring 903 of the 1,143 comparisons. A new test should hold pairs only against pairs of the same day.
+
 ## Which places
 
-- **Many places.** 64 of the 68 pairs behind rule 2 come from two recorders at one spot, phr_b_15 and phr_b_16, from March 2023 to June 2024. All 68 come from 16 encounters on 12 days at 4 recorders. Rule 3 stands on 25 encounters, 19 days and 6 recorders.
+- **Many places.** 64 of the 68 pairs behind rule 2 come from two recorders at one spot, phr_b_15 and phr_b_16, from March 2023 to June 2024. All 68 come from 16 encounters on 12 days at 4 recorders. The 245 and 96 pairs of rule 3 come from 22 encounters on 16 days at 5 recorders, and only eight days have pairs of both kinds.
 - **Other seas.** At 12 recorders off Hawaii, Saipan and Cross Seamount we looked without a vote ([output](other.txt)). There is a fingerprint, too, in 66 of 100 of the 219 calls. But only 2 and 2 pairs have two clear spacings, so nothing can be said about who. At the Kona recorder hawaii_k_33 none of 40 calls is steady. #3086 had already said that too many calls in its list are no calls. In the Gulf of Mexico the echo often comes so early that it falls among the whale's own pulses.
 - **Whales that we do not hear.** If the second whale is too faint for our list, the next call in the list is again one of the first.
 
