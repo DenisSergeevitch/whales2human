@@ -79,6 +79,15 @@ rows. Keep the filename-keyed block output outside the repository.
 
 ```sh
 export OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
-../inputs/env/bin/python -IB experiments/id_seedmask.py ../research-id-adeonline/experiments ../inputs ../inputs/seedmask-blocks.csv
-git diff --exit-code -- experiments/id-seedmask-summary.csv
+python3 -IB experiments/id_seedmask.py ../research-id-adeonline/experiments ../inputs ../inputs/seedmask-blocks.csv
+python3 -IB experiments/id_seedmask_verify.py ../inputs ../inputs/seedmask-blocks.csv
+python3 -IB experiments/id_seedmask_recount.py ../inputs/seedmask-blocks.csv
+python3 -IB experiments/id_seedaudit.py ../inputs/seedmask-blocks.csv
+git diff --exit-code -- experiments/id-seedmask-summary.csv experiments/id-seedaudit.csv
 ```
+
+The [verification](id_seedmask_verify.py) uses a separate scalar replay.
+The [post-result recount](id_seedmask_recount.py) uses the full reference
+to identify blocks that cannot be completed without an older seed.
+The [evaluation exclusions](id-seedaudit.md) remove the only SAV date
+with any exact successes. They leave the trained model unchanged.

@@ -38,7 +38,7 @@ comparisons. The offline directional labels do not establish animal identity.
 
 ## Replay
 
-Generate the private block file following the [seed plan](id-seedmask-plan.md)
+Generate the private block file following the [seed replay](id-seedmask.md#replay)
 and [ADEON input instructions](id-many.md). Run from the repository root.
 
 ```sh

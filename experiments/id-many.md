@@ -136,12 +136,9 @@ Its exact counts must equal Weight by construction since the histories
 can diverge only after the first error. A correct refresh can move
 a mark outside the trained age or confidence range.
 
-## Remaining question
+## Comparing the same fitted model
 
-Direct and Weight differ in both their fitted scores and which seeds
-they can use. To separate those changes, compare frozen Weight with
-all seeds available against the same fit restricted to the two most
-recent seed IDs at block start. Keep the same blocks, full scoring
-labels, 0.95 threshold and update rules. Compare complete blocks gained
-and lost by date and false assignments on unseeded marks. A masked
-older seed still requires an assignment for credit.
+The [fixed-fit replay](id-seedmask.md) changed only the starting list.
+At fixed Weight, older seeds raised complete blocks from 89 to 131 and 46 to 63. Both versions misassigned 7/174 unseeded repeat marks.
+The [evaluation exclusions](id-seedaudit.md) removed the entire SAV
+gain. Omitting 6 July 2020 erased the repeat gain. Separate exhausted histories from low confidence and wrong assignments at the first two-seed error.
