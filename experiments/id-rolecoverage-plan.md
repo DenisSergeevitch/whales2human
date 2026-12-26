@@ -1,7 +1,7 @@
 # Which worksheet role loses marks to the frozen count search?
 
 Exploratory by @alitsvin with Codex. The aggregate results and ranks
-of [#2280](https://github.com/alitsvin/whales2human/blob/fd398f0de678397e7e5a0d1396afbf8f959751a3/experiments/id-taggrid.md)
+of [#3442](https://github.com/alitsvin/whales2human/blob/f00c3743b0765293e10a420016862ed5ecda1f53/experiments/id-taggrid.md)
 are known. Freeze a new analysis of unequal coverage before joining
 those ranks to roles. [#914](../theories/current/stereo-caller-label.md)
 uses delay, [#1453](../theories/failed/id-stereo.md) assigns supplied
@@ -55,3 +55,7 @@ other marks in that second, ties by earlier Focal 1 then Focal 0 time.
 Use the same credit contrast on these pairs and show cluster support.
 Treat fewer than 20 pairs as descriptive only. No regression,
 significance test, generalization, source attribution or tuning.
+
+## Post-score export correction
+
+After the [#2284 review](https://github.com/DenisSergeevitch/whales2human/pull/2284#pullrequestreview-6488581389), use the [clean #3442 replay](https://github.com/alitsvin/whales2human/tree/f00c3743b0765293e10a420016862ed5ecda1f53/experiments) of #2280. Reconstruct worksheet mark offsets, Focal values and crop starts from verified S19A locally. Export neither times, flag sequences, selected pair times nor rescued mark locations. Retain measured levels, detector peaks and derived credit statistics. Verify all retained fields and aggregate scores without changing sample selection.

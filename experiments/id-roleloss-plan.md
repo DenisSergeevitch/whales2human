@@ -1,6 +1,6 @@
 # Where do mixed-role marks disappear in the tag peak search?
 
-Exploratory by @alitsvin with Codex. [#2284](https://github.com/alitsvin/whales2human/blob/f5e91bbf8ac8297d3a14f0607bf53df89bdab2da/experiments/id-rolecoverage.md)
+Exploratory by @alitsvin with Codex. [#2284](id-rolecoverage.md)
 measured unequal worksheet coverage and stereo rescue. A subsequent
 local support audit already saw 90/188 Focal 0 matches at estimated
 count and 164/188 at 13 on channel one. [#2248](https://github.com/DenisSergeevitch/whales2human/pull/2248)
@@ -13,7 +13,7 @@ source, identity or independent replication.
 ## Fixed audit
 
 Use all 66 mixed seconds from #2284, both dependent channels separately
-on March 2, 2015 sw061b. Recompute [#2280](https://github.com/alitsvin/whales2human/blob/fd398f0de678397e7e5a0d1396afbf8f959751a3/experiments/id-taggrid.md)
+on March 2, 2015 sw061b. Recompute [#2280](https://github.com/alitsvin/whales2human/blob/f00c3743b0765293e10a420016862ed5ecda1f53/experiments/id-taggrid.md)
 on the same selected 120 kHz crops and starting frames. Use one second
 with 2400 real frames on each side, fourth-order Butterworth bandpass
 3–20 kHz SOS forward and backward, absolute local maxima by default
@@ -56,3 +56,8 @@ post-k credits exceed all remaining losses combined on both channels
 and after dropping each cluster. Report how many remain past rank
 13 separately. The ceiling applies to this ordering and credit rule.
 No tuning or change of spacing.
+
+
+Replay note after review. Links point to the cleaned versions.
+The offset diagnostics remain local. The [separate sensitivity](id-roleloss-duplicates-plan.md)
+checks whether several entries could refer to the same click.

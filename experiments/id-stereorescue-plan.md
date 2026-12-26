@@ -6,7 +6,7 @@ separately. #2160 matches individual events between channels. Here
 ask how much of channel one's Focal 0 deficit a second ranked list
 could cover. All groups refer to worksheet flags on one deployment.
 
-Use #2280 native peaks, #2284 mark order, channel one first. For
+Use #2280 native peaks from the clean [#3442 replay](https://github.com/DenisSergeevitch/whales2human/pull/3442) and #2284 mark order rebuilt locally from S19A, channel one first. For
 each channel take its estimated count prefix, then in a separate
 diagnostic take 13 on both. Rebuild channel one with the same
 filter, margins, peak suppression and tie order, extending to 26
