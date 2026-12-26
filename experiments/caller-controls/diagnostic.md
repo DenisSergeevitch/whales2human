@@ -54,3 +54,20 @@ therefore includes any common choice inside the range.
 
 Run `python -I experiments/caller-controls/diagnostic.py CLALL MINUTES OSF OUT.csv`
 with the score program's output as the last argument.
+
+## Refinement after the first diagnostic, 26 December 2026
+
+The first sweep gave 9 witnesses and an upper bound of 11. It could
+not reject runs 23 and 30. A separate calculation from the plan,
+by another Codex instance on the same files, reported nine possible
+trains. Keep the loose bound. On the pieces it admits also require
+**one** time consistent with a particular previous B mark, the
+corresponding signed gap, third-click status, veto and prior duration.
+For each possible preceding mark restrict to the closed interval
+from that mark through the next, extending the ends by 10⁻⁷ s.
+Intersect with its own gap half-line, giving equality and the same
+slack to the bound. On that clipped piece recheck veto, shifted
+third-mark coverage and range of prior duration as before, with
+10⁻⁷ slack. If a loose case still survives, report the residual
+range. Report the runs changing control target when restricting the
+search-only comparison to the nine and rematching.
