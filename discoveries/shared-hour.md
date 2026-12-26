@@ -162,4 +162,6 @@ A forecast of a whale from its neighbours can look good only because they share 
 
 **What would refute it:** at another site with distances, whales an hour apart, too far away to be one, that are no more alike than whales of other days.
 
+For depth this was tried at Savannah Deep and Wilmington: [these tables cannot tell yet](../experiments/depth-hour-elsewhere/README.md), only 16 station-days have whales far enough apart.
+
 [Replay](../experiments/README.md#an-hour-not-a-moment) · Source: [SADEON](../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive)
