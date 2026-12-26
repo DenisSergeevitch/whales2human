@@ -1,0 +1,50 @@
+PLAN      67 cases on 12 days, 17 joint, 18 with a call. 6 days with 35 cases can tell
+THIS      67 cases on 12 days, 17 joint, 18 with a call. 6 days with 35 cases can tell
+LITERAL   71 cases on 12 days, 18 joint, 18 with a call. 6 days with 38 cases can tell   (without the two added rules)
+  day  1:  4 cases,  0 joint,  1 with a call
+  day  2:  7 cases,  2 joint,  1 with a call
+  day  3:  7 cases,  3 joint,  0 with a call
+  day  4:  4 cases,  3 joint,  2 with a call
+  day  5:  6 cases,  3 joint,  3 with a call
+  day  6:  4 cases,  2 joint,  3 with a call
+  day  7:  7 cases,  2 joint,  4 with a call
+  day  8:  9 cases,  0 joint,  1 with a call
+  day  9:  4 cases,  0 joint,  0 with a call
+  day 10:  7 cases,  2 joint,  1 with a call
+  day 11:  5 cases,  0 joint,  2 with a call
+  day 12:  3 cases,  0 joint,  0 with a call
+Chance of a yes at odds of 1, 2, 4, 8.5, 36: 4%, 21%, 54%, 85%, 99%   (plan: 4%, 21%, 54%, 85%, 99%)
+Company, 40 cases on 11 days, 13 joint, 14 with a call. 3 days with 16 cases can tell
+  chance of p <= .10 at odds of 8.5: 76%, of p <= .05: 30%   (plan: 30%)
+
+PLANNED TEST
+  joint after a call, days kept apart                   67 cases  17 joint  18 with a call    7 against  6.2   p 0.411   odds 0.27 to 9.4
+  after a call 7 of 18 joint, without 10 of 49
+  verdict: NOT SHOWN
+  rival, only cases in company                          40 cases  13 joint  14 with a call    6 against  6.0   p 0.685   odds 0.10 to 10.5
+  the rival check decides nothing without a yes
+
+WHERE THE PLAN LEAVES A CHOICE (not deciding)
+  literal plan, without the two added rules             71 cases  18 joint  18 with a call    7 against  5.8   p 0.298   odds 0.35 to 11.6
+  tag need not be on the whale 10 min before            69 cases  18 joint  18 with a call    7 against  6.2   p 0.399   odds 0.28 to 9.7
+  boat photographs on either clock                      69 cases  17 joint  18 with a call    7 against  5.8   p 0.308   odds 0.34 to 11.3
+  a photograph of the last 2 min shows no boat          63 cases  14 joint  17 with a call    6 against  5.2   p 0.381   odds 0.25 to 14.0
+  came up from the last dive below 200 m                61 cases  14 joint  12 with a call    4 against  3.4   p 0.439   odds 0.20 to 11.0
+  rival, tagged companions are company too              47 cases  14 joint  17 with a call    7 against  7.1   p 0.699   odds 0.13 to 6.2
+
+CHECKS NAMED IN THE PLAN (not deciding)
+  together within 1 min                                 67 cases  12 joint  18 with a call    7 against  4.4   p 0.037   odds 0.87 to 73.5
+  together within 5 min                                 67 cases  22 joint  18 with a call    8 against  7.4   p 0.450   odds 0.22 to 11.7
+  boat there in the last 15 min                         61 cases  17 joint  16 with a call    7 against  5.8   p 0.271   odds 0.33 to 18.0
+  a call of any whale                                   67 cases  17 joint  22 with a call    8 against  7.3   p 0.420   odds 0.27 to 8.1
+  a call in the 10 min before leaving                   67 cases  17 joint  13 with a call    7 against  5.0   p 0.123   odds 0.56 to 23.5
+  a call from surfacing to leaving                      67 cases  17 joint  10 with a call    6 against  4.1   p 0.111   odds 0.55 to 46.6
+  a call in the 10 min after leaving (length chosen here)  67 cases  17 joint  21 with a call    9 against  8.1   p 0.387   odds 0.31 to 8.3
+  days not kept apart                                   67 cases  17 joint  18 with a call    7 against  4.6   p 0.112   odds 0.63 to 9.3
+  without the days with two cameras                     53 cases   9 joint  10 with a call    2 against  1.7   p 0.577   odds 0.08 to 22.8
+  without day 2                                         60 cases  15 joint  17 with a call    7 against  5.9   p 0.322   odds 0.31 to 15.9
+  without day 4                                         63 cases  14 joint  16 with a call    6 against  4.7   p 0.257   odds 0.35 to 18.2
+  without day 5                                         61 cases  14 joint  15 with a call    5 against  4.7   p 0.567   odds 0.15 to 10.3
+  without day 6                                         63 cases  15 joint  15 with a call    5 against  4.7   p 0.564   odds 0.17 to 8.1
+  without day 7                                         60 cases  15 joint  14 with a call    6 against  5.1   p 0.350   odds 0.26 to 16.3
+  without day 10                                        60 cases  15 joint  17 with a call    6 against  5.9   p 0.633   odds 0.15 to 7.0

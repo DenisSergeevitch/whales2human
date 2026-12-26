@@ -1,0 +1,22 @@
+{
+  "max_absolute_difference": 8.459899447643693e-14,
+  "numeric_checks": 4438,
+  "tolerances": {
+    "0.5": {
+      "anchors": 267,
+      "links": 3521,
+      "views": 1068
+    },
+    "1.0": {
+      "anchors": 267,
+      "links": 3521,
+      "views": 1068
+    },
+    "2.0": {
+      "anchors": 267,
+      "links": 3521,
+      "views": 1068
+    }
+  },
+  "verdict": "all match"
+}
