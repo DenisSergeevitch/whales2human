@@ -50,14 +50,6 @@ def apart(Q, way="place", col="g", tries=2000, seed=1):
     return n, d(n), np.nanpercentile([d(N[g.integers(0, len(N), len(N))].sum(0)) for _ in range(tries)], (2.5, 97.5)), [d(n - x) for x in N if x[2:].sum() or x[:2].sum()]
 
 
-def echo(Q):
-    """Right forecasts with nothing left. If the last click were an echo of the one before, the wide gap would be the same in call after call of the same minutes, and the last click would be fainter"""
-    P = [r for r in Q if r["place"] == "right" and r["left"] == "0"]; F = collections.defaultdict(list); d = []; step = lambda r: float(np.subtract(*[float(x) for x in r["levels_db"].split()][:-3:-1]))
-    for r in P: F[r["deployment"], r["file"]].append((float(r["start"]), 1e3 * r["g"][-1]))
-    for L in F.values(): d += [abs(a[1] - b[1]) for i, a in enumerate(L) for b in L[:i] if abs(a[0] - b[0]) <= 240]
-    d = np.array(d); print(f"   {len(P)} right ones with nothing left. {len(d)} pairs of them lie within 4 minutes: in {(d <= 2).sum()} the wide gaps agree within 2 ms, {((d > 5) & (d <= 25)).sum() / 10:.0f} would be expected from pairs that differ by 5 to 25 ms. The last click is {np.median([step(r) for r in P]):+.0f} dB against the one before it, {np.median([step(r) for r in Q if r['place'] == 'no forecast']):+.0f} dB where a call ends without a wide gap")
-
-
 def main(calls, others, lengths):
     R = count.table(calls, others); sound = {(r["deployment"], r["file"]): float(r["seconds"]) for r in csv.DictReader(open(lengths))}
     for sea in SEAS:
@@ -78,10 +70,9 @@ def main(calls, others, lengths):
         n = collections.Counter(len(r["g"]) + 1 for r in A if r["place"] == "no forecast"); m = [r["g"][-1] / np.median(r["g"][-5:-1]) for r in A if r["place"] == "no forecast"]
         if m: print(f"   the {sum(n.values())} calls without a gap of 100 ms: {sum(v for k, v in n.items() if k <= 12)} have 9 to 12 clicks, {sum(v for k, v in n.items() if 12 < k <= 25)} 13 to 25, {sum(v for k, v in n.items() if k > 25)} more. Their last gap is {np.median(m):.2f} times the pace before it (half of them {np.percentile(m, 25):.2f} to {np.percentile(m, 75):.2f})")
 
-    print("\nCOULD THE LAST CLICK BE AN ECHO?"); [(print(f"   {sea}", end=""), echo([r for r in R if r["sea"] == sea])) for sea in SEAS]
     print("\nIS THE SIGN A JUMP? Rule 4, looked at from more sides")
     for name, way, col in (("the caller's clicks", "place", "g"), ("second reader", "second", "g2")):
-        for part, Q in (("both seas", R), ("the Gulf alone", [r for r in R if r["sea"] == "gulf"]), ("the Pacific alone", [r for r in R if r["sea"] == "pacific"]), ("rows of up to 25 clicks", [r for r in R if len(r[col]) < count.LONGEST])):
+        for part, Q in (("both seas", R), ("the Gulf alone", [r for r in R if r["sea"] == "gulf"]), ("the Pacific alone", [r for r in R if r["sea"] == "pacific"]), ("without saipan_a_07", [r for r in R if r["deployment"] != "saipan_a_07"]), ("rows of up to 25 clicks", [r for r in R if len(r[col]) < count.LONGEST])):
             n, d, (a, b), L = apart(Q, way, col); print(f"   {name:20s} {part:24s} after a jump {n[0]:.0f} of {n[:2].sum():.0f}, without one {n[2]:.0f} of {n[2:].sum():.0f}, difference {d:+.3f} ({a:+.3f} to {b:+.3f}); without each encounter in turn {min(L):+.3f} to {max(L):+.3f}")
         low = [apart(R, way, col, seed=k)[2][0] for k in range(1, 9)]; print(f"   {name:20s} the lower limit with eight other draws: {min(low):+.3f} to {max(low):+.3f}")
 

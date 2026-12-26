@@ -51,18 +51,16 @@ PACIFIC, the caller's clicks
    days: 62 with a call past the opening of W01, 44 with a sure forecast, 44 days and places
    the 813 calls without a gap of 100 ms: 363 have 9 to 12 clicks, 347 13 to 25, 103 more. Their last gap is 1.24 times the pace before it (half of them 1.03 to 1.66)
 
-COULD THE LAST CLICK BE AN ECHO?
-   gulf   524 right ones with nothing left. 848 pairs of them lie within 4 minutes: in 43 the wide gaps agree within 2 ms, 24 would be expected from pairs that differ by 5 to 25 ms. The last click is -1 dB against the one before it, -1 dB where a call ends without a wide gap
-   pacific   405 right ones with nothing left. 708 pairs of them lie within 4 minutes: in 30 the wide gaps agree within 2 ms, 18 would be expected from pairs that differ by 5 to 25 ms. The last click is -1 dB against the one before it, +0 dB where a call ends without a wide gap
-
 IS THE SIGN A JUMP? Rule 4, looked at from more sides
    the caller's clicks  both seas                after a jump 1443 of 1611, without one 106 of 165, difference +0.253 (+0.020 to +0.386); without each encounter in turn +0.087 to +0.270
    the caller's clicks  the Gulf alone           after a jump 741 of 784, without one 54 of 62, difference +0.074 (-0.005 to +0.160); without each encounter in turn +0.059 to +0.094
    the caller's clicks  the Pacific alone        after a jump 702 of 827, without one 52 of 103, difference +0.344 (-0.004 to +0.446); without each encounter in turn +0.121 to +0.375
+   the caller's clicks  without saipan_a_07      after a jump 1328 of 1458, without one 84 of 102, difference +0.087 (+0.004 to +0.184); without each encounter in turn +0.071 to +0.102
    the caller's clicks  rows of up to 25 clicks  after a jump 1194 of 1288, without one 93 of 114, difference +0.111 (-0.003 to +0.201); without each encounter in turn +0.050 to +0.126
    the caller's clicks  the lower limit with eight other draws: +0.017 to +0.028
    second reader        both seas                after a jump 1325 of 1602, without one 68 of 104, difference +0.173 (+0.032 to +0.244); without each encounter in turn +0.108 to +0.186
    second reader        the Gulf alone           after a jump 699 of 793, without one 33 of 42, difference +0.096 (-0.049 to +0.227); without each encounter in turn +0.055 to +0.116
    second reader        the Pacific alone        after a jump 626 of 809, without one 35 of 62, difference +0.209 (-0.009 to +0.301); without each encounter in turn +0.134 to +0.230
+   second reader        without saipan_a_07      after a jump 1248 of 1448, without one 52 of 68, difference +0.097 (-0.009 to +0.208); without each encounter in turn +0.072 to +0.113
    second reader        rows of up to 25 clicks  after a jump 1202 of 1308, without one 64 of 79, difference +0.109 (-0.016 to +0.188); without each encounter in turn +0.049 to +0.122
    second reader        the lower limit with eight other draws: +0.023 to +0.034
