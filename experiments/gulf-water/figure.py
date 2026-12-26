@@ -37,7 +37,7 @@ for k, colour in (("entrance", ORANGE), ("inside", BLUE)):
     b.axhline(real[k], color=colour, lw=1.5, ls=(0, (5, 3)))
     b.text(1.5, real[k] + 0.012, f"{k}, real whales {real[k] + 1e-9:+.2f}", ha="right", va="bottom", color=INK, fontsize=9)
 b.set(xlim=(0.3, 1.5), ylim=(-0.17, 0.62), xlabel="speed of the whales through the water, m/s (assumed)", ylabel="likeness of two whales heard together")
-b.set_title("Water that explains the entrance leaves the inside unexplained", loc="left", fontsize=11, color=INK)
+b.set_title("Water that fits the entrance falls short inside", loc="left", fontsize=11, color=INK)
 b.legend(loc="upper right", frameon=False, fontsize=9)
 for x in (a, b):
     x.grid(axis="x" if x is a else "y", color=GRID, lw=0.8)
