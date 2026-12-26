@@ -211,6 +211,25 @@ recency, change the design. For instance, at matched ages of C,
 vary whether W was still producing clicks when C began. Verify
 durations and coverage independently of the next mark.
 
+**Is there enough variation here?** In a post-score design check,
+241 of the 249 scored joins have exactly one C start in the window.
+C began before W's last click in 215 and after it in 26. Require W
+to have finished by the decision and at least 10 ms between those
+two events. That leaves 85 overlaps and 25 gaps. Match one of each
+without reusing an opening, within one recording. At most **two
+pairs** have C ages within 50 ms, four within 100 ms.
+
+Also match the age of W's final click. Even one pair needs a
+tolerance of 108.6 ms on both coordinates. Those openings are just
+4.4292 s apart. Requiring more than 31 s between openings to keep
+their 15 s lookbacks and 16 s forward windows separate raises that
+minimum to **307.4 ms**. These are exact limits for the printed
+annotations and these filters. A series spanning another start
+does not imply two clicks were simultaneous. The matching check
+uses the existence of a next mark but never compares its role.
+[Support counts](../../experiments/mark-odds/age.txt) ·
+[Matching proof](../../experiments/mark-odds/README.md#support-for-an-overlap-comparison)
+
 Test a fixed relative-rate model and a single recalibration rule
 on new dated sequences. Keep verified start times, identities,
 ties and recording coverage. Check which annotations were actually

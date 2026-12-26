@@ -142,6 +142,38 @@ the observed W spacing. Both results include openings without a
 scored next event. [Counts](recency.txt) ·
 [Derivation](../../theories/current/mark-odds.md#two-equivalent-rules-found-after-scoring)
 
+## Support for an overlap comparison
+
+[age.py](age.py) uses the same ten scored views. On single-C joins
+let x be C onset minus W onset and z the duration from W's first
+to last click. The two arms have z greater or less than x. Exact
+ties are dropped. Compare (i) x alone and (ii) both x and z, each
+within the stated tolerance. Ages at decision are 1−x and 1−z.
+Conditioning exactly on both would fix the ordering by definition.
+With a margin m on each side, even a tolerance below m on both
+coordinates is impossible since the differences in z−x must span
+at least 2m. The empirical minimum can be much larger.
+
+Build a bipartite graph of candidate pairs for each tolerance and
+grouping (one date or one recording).
+An augmenting-path search finds disjoint edges. Starting from free
+left vertices, traverse candidate edges to the right and matched
+edges back to the left. The code checks that unreached left and
+reached right vertices cover every edge and that this cover is as
+small as the matching. A disjoint set of edges needs a different
+cover vertex for each, proving optimality. Single-pair thresholds
+are direct minima over all opposite-order pairs. A separate integer
+reader and linear assignment reproduced the cardinalities.
+
+[Output](age.txt) gives pairs/dates for within-date matches and
+pairs/dates/recordings within recording. W_ended=1 requires z≤1.
+The margin is in seconds. The final three rows restrict spacing
+strictly for a single pair. Disjoint anchor lines do not imply
+independent histories or animals. W duration uses the completed
+annotation and eligibility uses the presence of a future onset.
+These are design diagnostics on spent data, with no new outcome
+comparison or claim of a usable live predictor.
+
 ## Inputs, credit and replay
 
 Set D to an external directory with **retagged.csv**, the unchanged
@@ -169,7 +201,7 @@ P=experiments/after-overlap/score.py
 for a in trees tests; do
     python3 -IB "$E/$a.py" | diff -u "$E/$a.txt" -
 done
-for a in score profile transfer recency; do
+for a in score profile transfer recency age; do
     python3 -IB "$E/$a.py" "$D" "$P" | diff -u "$E/$a.txt" -
 done
 python3 -IB "$E/compare.py" "$D" "$P" "$A" | diff -u "$E/compare.txt" -
