@@ -3172,6 +3172,7 @@ The paper's contribution statement credits Shane Gero and the Dominica Sperm Wha
 
 **Types:** `coda_type` is given for calls of 3 to 10 clicks only. The 808 dated calls without one have 2 or 11 to 29 clicks. Do not count them as one type ([#1664](https://github.com/DenisSergeevitch/whales2human/pull/1664)).
 **Before use:** `coda_number` is text. 3,077 dated calls on 55 days have a prefix such as `TON0001` or `WatGal001`. Reading the column as a number drops them ([#1479](https://github.com/DenisSergeevitch/whales2human/pull/1479), [#1599](https://github.com/DenisSergeevitch/whales2human/pull/1599)).
+**Before use:** on 21 days from June 1992 to April 1993 the gaps are measured in steps of 12.5 ms, 2,276 rows in all. Each gap may be off by up to 9 ms, and different calls look equal. The days are not spread evenly over places and clans. [T-3399](experiments/pacific-steps/README.md) lists them, says when to leave them out and writes a copy without them.
 
 ## S03 Galapagos codas
 
@@ -3732,6 +3733,8 @@ unclear. No code, figures or data copied.
 **Taylor A. Hersh, Shane Gero, Luke Rendell and Hal Whitehead**, [Using identity calls to detect structure in acoustic datasets](https://doi.org/10.1111/2041-210X.13644), *Methods in Ecology and Evolution* (2021). The **Watkins Marine Mammal Sound Database, Woods Hole Oceanographic Institution**, stewards the historical Caribbean recordings. The **Balearic Sperm Whale Project**, a collaboration between the University of St Andrews and Asociación Tursiops, collected the Balearic recordings. [Watkins archive paper](https://doi.org/10.1121/2.0000358) · [Balearic field studies](https://balearicspermwhales.wp.st-andrews.ac.uk/publications/) · [Hersh thesis, Appendix B](https://dalspaceb.library.dal.ca/server/api/core/bitstreams/e681ba10-3808-4577-a3bd-b9574f317d18/content#page=194)
 
 The [IDcall OSF deposit](https://osf.io/5fter/) supplies [`IDcallR_SpermWhaleCodas.csv` v2](https://osf.io/download/y5nrv/?version=2), SHA-256 `9386f61bfe74cee4165578c5e8eac72eacee59613f7d54581c1a7d4395e5e7c4`. PR #44 used `CAR` rows through 1995 for Watkins and `BAL` rows for the follow-up. Date, repertoire and coda keys determine archive blocks. Annotated click count and the first four inter-click intervals determine eligibility and errors. PR #72 used only `CAR` rows through 1995; annotated click count and inter-click intervals determine W04 eligibility, matching and outcomes. The paper carries CC BY-NC-ND. The OSF project metadata lists no separate dataset license. WHOI permits personal and academic downloading of its audio. Commercial use requires separate authorization. The project links to the original files and reports aggregate scores. [WHOI use and credit guidance](https://www.whoi.edu/press-room/news-release/historic-marine-mammal-sound-archive-now-available-online/)
+
+**Before use:** on 22 days from June 1992 to April 1993 the gaps are measured in steps of 12.5 ms, 2,354 rows in all, 102 of them from the Gulf of Mexico and the others from the Pacific. Each gap may be off by up to 9 ms, and different calls look equal ([T-3399](experiments/pacific-steps/README.md)). No row of the Balearic Sea or of the Caribbean is among them.
 
 ## S20 Final-interval pretraining
 

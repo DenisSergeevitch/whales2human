@@ -62,6 +62,25 @@ def main() -> None:
         assert d2["missing_or_unclassified_type_rows"] == 1
         assert d2["bad_or_short_ici_rows"] == 1
         assert d2["near_dup_rows_within_date_clan_nclicks"] == 1
+        assert d2["coarse_step_rows_1992_1993"] == 0
+
+        # 2b. S02 gaps on steps of 12.5 ms, written down to 5 ms: only in 1992-1993, only if every gap is on them, also with float noise
+        coarse = root / "s02-coarse.csv"
+        coarse.write_text(
+            "clan_name,coda_type,date,nclicks,ICI1,ICI2\n"
+            "FP,3R,1992-10-06,3,0.265,0.29000000000000004\n"
+            "FP,3R,1992-10-06,3,0.265,0.290\n"
+            "FP,3R,1992-10-06,3,0.2662,0.290\n"
+            "FP,3R,1993-05-01,3,0.265,0.290\n"
+            "FP,3R,1993-05-01,3,0.265,0.290\n",
+            encoding="utf-8",
+        )
+        rc = run(["--corpus", "s02", str(coarse), "--json"])
+        assert rc.returncode == 0, rc.stderr
+        dc = json.loads(rc.stdout)
+        assert dc["near_dup_rows_within_date_clan_nclicks"] == 3
+        assert dc["coarse_step_rows_1992_1993"] == 2
+        assert dc["near_dup_rows_on_coarse_steps"] == 1
 
         # 3. S01 dialogue synthetic test: missing TsTo and Whale, duplicate, optional CodaType with 5-NOISE
         s01 = root / "s01.csv"

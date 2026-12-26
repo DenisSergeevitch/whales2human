@@ -1,0 +1,225 @@
+study,pages,commands,outcome,without,loose,numbers_move,counts_move,stay
+accent,experiments/accent/README.md experiments/accent/date-resolution-result.md theories/current/accent.md theories/failed/s02-date-resolution.md,10,a number moves,p sign,p,445,4,224
+advance_warning,theories/failed/advance-warning.md,3,nothing changes,,,0,0,0
+advance_warning_sensitivity,,1,nothing changes,,,0,0,0
+approval-notes,experiments/approval-notes/README.md,1,only counts move,,,0,1,10
+arrows,theories/current/arrows.md,2,a number moves,,,3,1,48
+birth_endings,theories/current/birth-endings.md,2,a number moves,,,55,1,54
+birth_endings_repeats,theories/current/birth-endings.md,1,a number moves,,,68,1,67
+bit-rate,experiments/bit-rate/README.md theories/failed/bit-rate.md,3,a number moves,,,26,0,18
+california_clans,,1,only counts move,,,0,0,0
+call-entropy,experiments/call-entropy/README.md theories/current/call-entropy.md,5,a number moves,p,p,50,0,22
+call-entropy-local,experiments/call-entropy-local/README.md theories/current/call-entropy.md,3,a number moves,sign,,27,1,46
+change_code,theories/failed/change-code.md,1,only counts move,,,0,0,18
+choice_pairs,theories/failed/choice-pairs.md,4,a number moves,sign,sign,173,14,188
+claims-multiplicity,discoveries/fourth-click.md experiments/claims-multiplicity/README.md,1,only counts move,,,0,0,36
+clan-name-leak,theories/current/clan-name-leak.md,7,a number moves,p sign,p sign,44,5,28
+clan-opening-swap,experiments/clan-opening-swap/README.md theories/current/README.md theories/current/coda-1125.md,2,a number moves,sign,sign,8,42,36
+clan-openings,experiments/clan-openings/README.md theories/current/README.md theories/current/coda-1125.md,2,a number moves,sign word,sign,125,6,178
+clan_mixture_gate,experiments/clan-mixture-gate.md,1,nothing changes,,,0,0,0
+clan_mixture_gate_posthoc,experiments/clan-mixture-gate.md,1,nothing changes,,,0,0,0
+clan_pairs,theories/current/clan-pairs.md,1,a number moves,sign,,8,2,70
+clan_timing,theories/failed/clan-shared-ending.md,3,only counts move,,,0,0,88
+clock_choice,theories/failed/clock-choice.md,4,a number moves,,,47,5,26
+closing,discoveries/closing.md,1,nothing changes,,,0,0,0
+coda-weight-transfer,theories/failed/coda-weight-transfer.md,2,a number moves,,,19,3,27
+coda_1094,theories/failed/coda-1094.md,2,a number moves,sign,sign,29,7,43
+coda_1100,theories/failed/coda-1100.md,2,a number moves,sign,,23,9,48
+coda_1101,theories/failed/coda-1101.md,2,a number moves,sign word,sign,47,7,52
+coda_1121,theories/current/coda-1121.md,2,only counts move,,,0,0,18
+coda_1124,theories/failed/coda-1124.md,2,a number moves,,sign,34,5,15
+coda_1125,theories/current/coda-1125.md,2,a number moves,sign,sign,51,11,37
+coda_1128,theories/current/coda-1128.md,2,only counts move,,,0,0,47
+coda_1135,theories/current/coda-1135.md,2,only counts move,,,0,0,33
+coda_1139,theories/failed/coda-1139.md,2,a number moves,sign word,,19,3,19
+coda_1149,theories/failed/coda-1149.md,2,a number moves,sign word,,33,3,17
+coda_1192,theories/failed/coda-1192.md,2,a number moves,sign word,,25,0,61
+coda_1198,theories/failed/coda-1198.md,2,a number moves,sign word,,16,2,40
+coda_1221,theories/failed/coda-1221.md,2,a number moves,sign word,sign word,16,3,6
+coda_1237,theories/current/coda-1237.md,2,a number moves,sign word,sign word,28,6,45
+coda_1261,theories/current/coda-1261.md,2,a number moves,sign,,3,0,95
+coda_1382,theories/failed/coda-1382.md,2,only counts move,,,0,0,4
+coda_1386,theories/failed/coda-1386.md,2,only counts move,,,0,0,59
+coda_1433,theories/failed/coda-1433.md,2,a number moves,sign word,,28,9,32
+coda_817,theories/current/coda-817.md,2,a number moves,,,34,1,20
+coda_818,theories/failed/coda-818.md,2,a number moves,sign,sign,40,6,19
+coda_824,theories/failed/coda-824.md,2,a number moves,sign,sign,50,1,79
+coda_ensemble,theories/failed/coda-ensemble.md,2,a number moves,,,24,7,45
+coda_profile_transfer,theories/current/coda-profile-transfer.md,3,a number moves,sign word,sign word,15,2,0
+contrast,experiments/contrast/README.md theories/current/contrast.md,9,a number moves,p sign,,52,8,37
+count-rhythm-audit,theories/current/count-rhythm.md,5,a number moves,p sign,sign,22,0,61
+count_rhythm,theories/current/count-rhythm.md,4,a number moves,p sign,,33,0,38
+cross-ocean-coda-adjacent-gap-corr,theories/current/cross-ocean-coda-adjacent-gap-corr.md,2,a number moves,,,10,2,61
+cross-ocean-coda-interior-vs-edge-var,theories/failed/cross-ocean-coda-interior-vs-edge-var.md,2,a number moves,sign,,16,12,55
+cross-ocean-coda-linear-vs-curved-contour,theories/current/cross-ocean-coda-linear-vs-curved-contour.md,2,a number moves,,,11,2,92
+cross-ocean-coda-opening-vs-closing-var,theories/current/cross-ocean-coda-opening-vs-closing-var.md,2,a number moves,,,13,7,57
+cross-ocean-coda-tempo-lag1-autocorr,theories/current/cross-ocean-coda-tempo-lag1-autocorr.md,2,a number moves,,,10,19,47
+cross-ocean-gap-elasticity,theories/current/cross-ocean-gap-elasticity.md,2,a number moves,p sign,p,23,6,212
+cross-ocean-gap-shuffle-audit,theories/current/cross-ocean-gap-shuffle-audit.md,2,a number moves,,,33,9,150
+crossclan,theories/current/crossclan.md,2,a number moves,sign word,sign,45,1,18
+crossings,theories/failed/crossings.md,2,a number moves,sign word,sign,81,1,25
+cut_scale,,1,only counts move,,,0,0,0
+date_transfer,theories/failed/date-transfer.md,1,a number moves,sign,,38,3,28
+day-style,experiments/day-style/README.md theories/failed/day-style.md,17,a number moves,p sign,p sign,32,14,118
+dialect-map,experiments/dialect-map/README.md theories/failed/dialect-map.md,4,a number moves,p sign,,14,6,3
+dialect_clock,theories/failed/dialect-clock.md,2,a number moves,,,4,1,175
+dialect_clock_inputs,,1,nothing changes,,,0,0,0
+dialect_turn,theories/failed/dialect-turn.md,3,a number moves,,,42,0,168
+discovery-numbers,discoveries/fourth-click-tail-transfer.md experiments/discovery-numbers/README.md tools/guide-numbers.md,1,nothing changes,,,0,0,0
+dive-call-islands,theories/current/dive-call-islands.md,1,a number moves,,,2,0,27
+donorpairs,theories/current/donorpairs.md,2,a number moves,sign,,25,0,18
+donorpairs_transfer,theories/current/donorpairs.md,2,a number moves,sign,sign,18,3,11
+donorpairs_typeban,theories/current/donorpairs.md,2,a number moves,,,14,1,1
+duration_tail,theories/failed/duration-tail.md,2,a number moves,sign,sign,105,2,122
+ending-without-listener,experiments/ending-without-listener/README.md experiments/ending-without-listener/next.md theories/current/ending-without-listener.md,1,nothing changes,,,0,0,0
+escape_window,theories/failed/escape-window.md,2,a number moves,sign,sign,76,3,98
+extra_gap,theories/failed/extra-gap.md,1,only counts move,,,0,0,3
+extra_mark,theories/failed/extra-mark.md,1,only counts move,sign,sign,0,0,0
+field_season,theories/current/field-season.md,2,a number moves,,,31,6,104
+footprint,theories/current/footprint.md,2,a number moves,,,30,19,6
+foreign-accent,experiments/foreign-accent/README.md theories/current/foreign-accent.md,3,a number moves,p sign,,18,1,4
+foreign_endings,theories/current/foreign-endings.md,2,a number moves,sign word,sign word,47,1,33
+form_profile_transfer,theories/current/crossclan.md,2,a number moves,sign,,9,1,28
+four-gap-order,theories/current/four-gap-order.md,1,nothing changes,,,0,0,0
+fourth-return,theories/current/fourth-return.md theories/failed/choice-of-ending.md,2,a number moves,sign,sign,9,5,185
+fourth_extension,,1,only counts move,,,0,0,0
+galapagos-archive-rhythm,theories/failed/galapagos-archive-rhythm.md,2,nothing changes,,,0,0,0
+galapagos_clan_mixture,discoveries/galapagos-clan-mixture.md,2,nothing changes,,,0,0,0
+galapagos_cross_era,discoveries/galapagos-cross-era.md,2,nothing changes,,,0,0,0
+galapagos_date_weight_full,experiments/galapagos-date-weight.md,1,nothing changes,,,0,0,0
+gap_covariance,theories/failed/gap-covariance.md,2,a number moves,sign,sign,61,4,51
+greeting,experiments/greeting/README.md experiments/greeting/g4-label-bound/README.md theories/failed/greeting.md,8,a number moves,p,,37,10,38
+grid_trace,theories/current/grid-trace.md,2,only counts move,,,0,0,65
+hawaii_codas_second,,1,only counts move,,,0,0,0
+hear_catalogue,experiments/hear-catalogue/README.md,1,a number moves,,,15,4,157
+hear_catalogue_posthoc2,experiments/hear-catalogue/README.md,1,only counts move,,,0,0,117
+held_marks,theories/current/held-marks.md,2,a number moves,sign word,sign word,48,1,169
+hidden-second,theories/current/hidden-time.md theories/failed/hidden-time.md,3,a number moves,sign word,sign,203,2,87
+hidden_beats,theories/failed/hidden-beats.md,2,a number moves,sign word,,24,2,24
+hidden_dates,theories/current/hidden-dates.md,2,a number moves,sign,sign,93,1,171
+hidden_fourth,theories/failed/hidden-fourth.md,2,a number moves,sign,,6,15,16
+hidden_position,theories/current/hidden-position.md,2,a number moves,,sign,106,1,101
+hidden_time,theories/current/hidden-time.md theories/failed/hidden-time.md,2,a number moves,,,8,5,153
+idcall_w04,discoveries/fourth-click-idcall.md,5,nothing changes,,,0,0,0
+idcall_w04_crosswalk,discoveries/fourth-click-idcall.md,1,nothing changes,,,0,0,0
+identity_near,theories/current/identity-near.md,7,a number moves,,,31,0,26
+inner-clock,experiments/inner-clock/README.md theories/current/inner-clock.md,11,a number moves,p sign,sign,8,2,49
+inner_order,theories/failed/inner-order.md,2,a number moves,sign,sign,166,5,17
+interior-break-balance,experiments/interior-break-balance/README.md theories/failed/triplet.md,1,a number moves,,,15,3,24
+interior-coda-deceleration,theories/failed/interior-coda-deceleration.md,2,a number moves,sign,,12,2,150
+island,theories/failed/island.md,2,a number moves,,sign,64,1,73
+last-gap,experiments/last-gap/README.md theories/current/last-gap.md,3,a number moves,p,p,3,1,28
+long-hello,experiments/long-hello/README.md theories/current/long-hello.md,3,a number moves,sign,,6,3,27
+longer_faster,theories/current/longer-faster.md,3,a number moves,p,,4,0,25
+magnetic,experiments/magnetic/README.md theories/failed/magnetic.md,3,a number moves,,,19,3,22
+matched_endings,theories/current/matched-endings.md,2,a number moves,sign word,sign word,43,3,34
+middle_order,theories/failed/middle-order.md,3,a number moves,sign,,41,13,96
+missed_click_slope,theories/current/missed-click-slope.md,5,a number moves,p,,7,0,33
+moon,experiments/magnetic/README.md experiments/moon/README.md theories/failed/moon.md,3,a number moves,,,26,3,22
+near-strangers,experiments/near-strangers/README.md theories/current/near-strangers.md,5,a number moves,p sign,,42,0,3
+odd_calls,theories/current/odd-calls.md,1,a number moves,,,8,0,65
+offset_site,theories/failed/offset-site.md,1,only counts move,,,0,1,11
+opening-tempo-closing,theories/failed/opening-tempo-closing.md,3,a number moves,sign,,76,8,75
+order_arrow,theories/failed/order-arrow.md,3,a number moves,,,4,1,15
+order_cost,theories/current/order-cost.md,2,a number moves,sign,sign,126,1,98
+pace-company,theories/failed/pace-company.md,9,a number moves,p sign,,28,9,26
+pacific-day-social-context,experiments/pacific-day-social-context/README.md theories/failed/pacific-day-social-context.md,1,nothing changes,,,0,0,0
+pacific-occupancy,theories/failed/pacific-long-coda-mixture.md,2,only counts move,,,0,0,15
+pacific-release-order,experiments/pacific-release-order/README.md,2,only counts move,,,0,1,0
+pacific_campaign_measurement,theories/current/pacific-campaign-measurement.md,2,a number moves,,,37,18,109
+pacific_cut,,1,only counts move,,,0,0,0
+pacific_disjoint,,1,only counts move,,,0,0,0
+pacific_edges,theories/failed/pacific-edges.md,2,only counts move,sign,,0,0,18
+pacific_form_tempo,theories/current/pacific-form-tempo.md,2,a number moves,,,34,12,4
+pacific_shift,theories/failed/pacific-shift.md,1,a number moves,sign word,sign,17,1,13
+pacific_w04_repertoire,discoveries/fourth-click-pacific-repertoire.md,1,only counts move,sign,,0,0,5
+pair_ratio,theories/failed/pair-ratio.md,4,a number moves,sign,,53,0,44
+pair_tests,theories/failed/pair-tests.md,4,a number moves,sign,,139,1,75
+pause_lead,theories/failed/pause-lead.md,1,nothing changes,,,0,0,0
+peak_runner,theories/failed/peak-runner.md,2,a number moves,sign word,,34,3,113
+phrase-return,theories/failed/phrase-return.md,5,only counts move,,,0,0,54
+pivot,experiments/whole-turns/pivot.md,1,only counts move,,,0,0,1
+pivot_stress,theories/current/pivot-stress.md,1,nothing changes,,,0,0,0
+prefix_code,theories/failed/prefix-code.md,2,a number moves,sign,,8,3,19
+punctuation,theories/failed/punctuation.md,1,a number moves,,,3,8,20
+rare_types,theories/failed/rare-types.md,3,a number moves,word,,41,33,52
+ratios,experiments/ratios/README.md theories/failed/ratios.md,3,only counts move,,,0,1,3
+raw-final-gap-within-type,theories/failed/raw-final-gap-within-type.md,2,a number moves,sign,,58,6,40
+recheck-disjoint-coda-tilt,experiments/recheck-disjoint-coda-tilt/README.md theories/current/disjoint-coda-tilt.md,4,a number moves,sign,sign,17,0,55
+recheck-pacific-disjoint-tempo,experiments/recheck-pacific-disjoint-tempo/README.md theories/current/README.md theories/current/clan-name-leak.md,2,only counts move,,,0,47,218
+regional_rhythm,theories/failed/regional-rhythm.md,2,only counts move,,,0,5,90
+remote_endings,theories/current/remote-endings.md,2,a number moves,sign,sign,14,0,84
+repeat_grid,theories/failed/repeat-grid.md,2,a number moves,sign,sign,94,13,101
+residual-profile-tempo-coupling,theories/failed/residual-profile-tempo-coupling.md,2,a number moves,sign,,18,4,132
+restart,theories/failed/restart.md,2,a number moves,sign word,sign,12,5,30
+rhythm-universals,experiments/rhythm-universals/README.md theories/current/rhythm-universals.md,6,a number moves,p,,21,13,90
+ring,theories/failed/ring.md,2,a number moves,sign,,19,5,27
+round_order,theories/current/round-order.md,2,a number moves,sign word,word,29,3,115
+s02_duplicate_collision,,2,only counts move,,,0,0,0
+s02_duplicate_location_sensitivity,,2,only counts move,,,0,0,0
+s02_duplicate_precision_sensitivity,,2,only counts move,,,0,0,0
+s03-tempo-rhythm-transfer,theories/current/s03-tempo-rhythm-transfer.md,2,nothing changes,,,0,0,0
+s03_misfit_diagnosis,discoveries/s03-misfit-diagnosis.md,2,nothing changes,,,0,0,0
+same-company,experiments/same-company/README.md theories/failed/same-company.md,5,a number moves,p sign,p,21,3,5
+scale_overlap,theories/failed/scale-overlap.md,2,a number moves,sign,,45,5,4
+session-rhythm-trough,experiments/session-rhythm-trough/README.md theories/current/rhythm-universals.md,2,only counts move,,,0,0,88
+session-trend,experiments/session-trend/README.md theories/failed/session-trend.md,5,a number moves,p sign,,14,5,57
+shoreline,theories/failed/shoreline.md,2,a number moves,sign,,23,4,15
+sixth_abroad,theories/failed/sixth-abroad.md,1,only counts move,,,0,0,3
+skew_sign,theories/failed/skew-sign.md,2,a number moves,sign,,15,6,32
+spliced,theories/current/spliced.md,2,a number moves,sign,,13,1,26
+subdivision,experiments/subdivision/README.md theories/failed/subdivision.md,1,a number moves,,,10,4,67
+syntax,theories/failed/syntax.md,3,a number moves,sign word,sign,68,4,167
+t1421-clock-contrast,experiments/t1421-clock-contrast/README.md theories/current/tempo-decades.md,1,nothing changes,,,0,0,0
+table_overlap,experiments/table-overlap.md,1,a number moves,sign,sign,1,3,23
+tempo-decades,experiments/tempo-decades/README.md theories/current/tempo-decades.md,3,a number moves,p,,14,0,42
+tempo-decades-confounds,theories/failed/tempo-decades-confounds.md,2,a number moves,p,,14,1,143
+tempo-rhythm-invariance,theories/failed/tempo-rhythm-invariance.md,2,a number moves,sign,,20,6,136
+tempo_scale,theories/failed/tempo-scale.md,1,only counts move,,,0,0,27
+tempoalias,theories/current/tempoalias.md,2,a number moves,sign,sign,10,2,50
+tick_lock,theories/failed/tick-lock.md,2,a number moves,sign,,20,2,60
+ticks,theories/failed/ticks.md,2,a number moves,sign,,17,1,40
+time_budget,theories/failed/time-budget.md,1,only counts move,,,0,0,17
+tools,experiments/one-day-two-names/README.md tools/corpus-hygiene.md,1,only counts move,,,0,1,24
+topic-words,experiments/topic-words/README.md theories/current/topic-words.md,7,a number moves,p sign word,,12,1,11
+trio_majority,theories/failed/trio-majority.md,4,a number moves,sign,sign,67,2,43
+trio_shape,theories/failed/trio-shape.md,4,a number moves,sign,sign,94,1,63
+triplet,theories/failed/triplet.md,1,only counts move,,,0,2,36
+typed-long-tempo-transfer,experiments/typed-long-tempo-transfer/README.md theories/current/typed-long-tempo.md,2,a number moves,,,7,4,4
+typeexpiry,theories/current/typeexpiry.md,2,a number moves,sign,,9,8,55
+typeexpiry_med,theories/current/typeexpiry.md,1,only counts move,,,0,0,38
+unseen,theories/failed/unseen.md,2,a number moves,sign,sign,32,3,1
+w01_both_ends,theories/current/w01-both-ends.md,1,only counts move,,,0,4,51
+w01_clan_ceiling,discoveries/closing-clan-ceiling.md experiments/discovery-numbers/README.md,2,nothing changes,,,0,0,0
+w01_count_hazard,theories/failed/w01-count-clock.md,2,nothing changes,,,0,0,0
+w01_count_hazard_diag,theories/failed/w01-count-clock.md,1,nothing changes,,,0,0,0
+w01_count_hazard_review,theories/failed/w01-count-clock.md,1,nothing changes,,,0,0,0
+w01_count_hazard_review2,theories/failed/w01-count-clock.md,1,nothing changes,,,0,0,0
+w01_gap_order,discoveries/closing-gap-order.md,1,nothing changes,,,0,0,0
+w01_long,discoveries/closing-ceiling.md,2,nothing changes,,,0,0,0
+w01_long_robust,discoveries/closing-ceiling.md,1,nothing changes,,,0,0,0
+w01_missed_click,,2,nothing changes,,,0,0,0
+w01_missed_click_recount,experiments/w01-missed-click-results.md,1,nothing changes,,,0,0,0
+w01_missed_click_review,experiments/w01-missed-click-results.md,1,nothing changes,,,0,0,0
+w01_missed_tenth,theories/failed/w01-missed-tenth.md,1,only counts move,sign,,0,0,93
+w01_pause_recovery,,2,only counts move,,,0,0,0
+w01_prefix_rise,theories/current/w01-prefix-rise.md,2,nothing changes,,,0,0,0
+w01_previous_template,theories/current/w01-previous-template.md,3,nothing changes,,,0,0,0
+w01_previous_template_diag,theories/current/w01-previous-template.md,1,nothing changes,,,0,0,0
+w01_previous_template_review,theories/current/w01-previous-template.md,1,only counts move,,,0,4,66
+w01_rhythm_template,theories/current/w01-rhythm-template.md,2,nothing changes,,,0,0,0
+w01_rhythm_template_posthoc,theories/current/w01-rhythm-template.md,1,only counts move,,,0,3,156
+w01_tail_omission_exact,,1,nothing changes,,,0,0,0
+w04-first-mark,theories/failed/w04-first-mark.md,3,only counts move,,,0,9,9
+w04_fifth_click,discoveries/fourth-click-fifth.md experiments/shuffle-text/README.md,2,nothing changes,,,0,0,0
+w04_tail_opening,discoveries/fourth-click-tail-opening.md experiments/by-conversation/README.md experiments/run-twice/README.md,3,a number moves,,,14,0,87
+weber,experiments/weber/README.md theories/current/weber.md,3,a number moves,sign,,12,2,27
+weber-all-clans,theories/failed/weber-all-clans.md,2,a number moves,sign,sign,102,10,66
+weekend,experiments/weekend/README.md theories/failed/weekend.md,3,a number moves,sign,,6,1,21
+which-gap,theories/current/which-gap.md,4,only counts move,,,0,0,91
+width_library_transfer,,1,only counts move,sign,sign,0,0,0
+wind,experiments/wind/README.md theories/failed/wind.md,4,a number moves,,,46,5,46
+within_rhythm,theories/current/within-rhythm.md,3,a number moves,,,1,1,141
+within_rhythm_fetch,,1,nothing changes,,,0,0,0
+worn-words,experiments/worn-words/README.md theories/failed/worn-words.md,3,a number moves,,,8,2,7
+zipf_brevity,theories/failed/zipf-brevity.md,3,a number moves,p sign,sign,19,0,8

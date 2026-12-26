@@ -33,12 +33,17 @@ HASHES = "96bbf264286eadc94c3d2d68229b133fa135733f759c0bad915c66ccd7a84acf", "93
 TABLE = r"96bbf26428|pacific_coda_data|9hwmj|S02\.csv|S02_pacific|9386f61bfe|IDcallR|IDcall_|IDCALL|SpermWhaleCodas"          # names of the two tables in a program
 GIVEN = TABLE + r"|\bpacific\.csv|\bS02\b"                                                                                  # and in the words handed to it
 MED, PACIFIC, MAY = "$D/med.csv", "$D/pacific_coda_data.csv", "$D/S04"
-OWN = {"experiments/file_split": {"F": MED}, "experiments/type_flags": {"F": MED}, "experiments/typeexpiry_med": {"F": PACIFIC},
+OWN = {"experiments/file_split": {"F": MED}, "experiments/type_flags": {"F": MED}, "experiments/typeexpiry": {"F": PACIFIC},
        "experiments/skew_sign": {"M": MED, "P": PACIFIC}, "experiments/coda_1433": {"PAC": PACIFIC}, "experiments/click_rounding": {"G": "$D/S03.csv", "M": MED, "MAY": MAY},
        "experiments/w01_count": {"S782M": MED, "S28V": names_again.BOOK}, "experiments/hellenic_substitute": {"CSV": MED},
        "experiments/cross-ocean-gap-elasticity": {"OUT/t2631.json": "/tmp/t2631.json"}, "experiments/fourth-return/": {"mktemp": "$D/fourth-return"},
        "experiments/recheck-disjoint-coda-tilt": {"D/S01.csv": "$D/S01/sperm-whale-dialogues.csv"}, "experiments/two-forms-apart/pieces": {"l": "0.15"},
        "experiments/pace-company/": {"l": "0.5"}, "experiments/width_library_": {"W": "$D"},
+       "experiments/galapagos_date_weight_full": {"/path/to/codasp.galapagos.20260423.csv": "$D/S03/codasp.galapagos.20260423.csv"},
+       "experiments/advance_warning": {"s": "galapagos", "f": "$D/S03/codasp.galapagos.20260423.csv"}, "experiments/clan-name-leak/starts": {"part": "settled"},
+       "experiments/phrase-return/stretch": {"m": "merged"}, "experiments/phrase-return/after_review": {"n": "200"}, "experiments/ending-without-listener/": {"what": "calls"},
+       "experiments/coda_1100": {"CARIBBEAN": names_again.BOOK}, "experiments/w01_count_hazard": {"S03": "$D/S03/codasp.galapagos.20260423.csv"},
+       "experiments/four-gap-order/run": {"S19": "$D/IDcallR_SpermWhaleCodas.csv"},
        **{f"experiments/{p}": {"F": PACIFIC} for p in ("donorpairs_", "shoreline", "footprint", "form_profile_transfer")}}
 PLACES = {"experiments/interior-break-balance/": [PACIFIC, MED], "experiments/local-file-span/": [MED]}         # their pages say "<Mediterranean CSV>"
 picked, first_blocks, first_run = rerun.chosen, names_again.filled, rerun.run_block
@@ -67,7 +72,7 @@ def blocks(wanted, programs):
     given = {}
     for page, line, steps in out:
         for s in steps:
-            own = next((v for start, v in OWN.items() if s["program"].startswith(start)), {})
+            own = {k: v for start, some in OWN.items() if s["program"].startswith(start) for k, v in some.items()}
             if (s["stdin"] or "").endswith(">"):
                 s["given"], s["stdin"] = list(next((v for start, v in PLACES.items() if s["program"].startswith(start)), s["given"])), None
             for k, a in enumerate(s["given"]):
@@ -135,7 +140,15 @@ def collect(out, works):
     print the same there as in a run with the assert statements."""
     rank, best, usual = ("differs", "same", "stops", "too slow", "error", "not known", "not read"), {}, {}
     programs, wanted, _ = chosen("", "")
-    listed = {short(program, " ".join(given)) for program, *given in blocks(wanted, programs)[1]}
+    commands, forms, first = blocks(wanted, programs)[1], {}, {}
+    for work in map(Path, works):                                      # A run writes a file for a name such as $S01, and the folder can differ from run to run.
+        root, out_, names = work / "in" / "plain", work / "OUT", {}    # So a command goes by its form in the first run
+        for f in sorted(map(Path, json.loads((work / "inputs.json").read_text())), key=lambda f: (len(f.parts), f)):
+            names.setdefault(f.name, str(f))
+        for command in commands:
+            words = " ".join(rerun.put(command[1:], root, out_, names)).replace(str(root), "$D").replace(str(out_), "$O")
+            form = short(command[0], words)
+            forms.setdefault(form, first.setdefault(command, form))
     for work in map(Path, works):
         changed = {name: set(paths) for name, paths in json.loads((work / "changed.json").read_text()).items()}
         for r in rerun.results(work, "without"):
@@ -147,9 +160,10 @@ def collect(out, works):
             if r["result"] in ("same", "differs") and not plain["out"] and not plain["files"]:     # it refuses the published table too, or does nothing
                 r["result"], r["note"] = "error", (plain["err"].strip().splitlines() or ["prints nothing"])[-1][:110]
             for name in OTHERS:
-                r[name] = " ".join(filter(None, rerun.verdict(block, r["step"], name, changed[name]))) if name in block["passes"] else ""
-            key, said = short(r["program"], r["arguments"]), (plain["out"], plain["code"])
-            if key not in listed:                                      # an earlier run had filled in its words in another way
+                there = block["passes"][name][r["step"]] if name in block["passes"] else None
+                r[name] = "" if there is None else "stops" if plain["code"] == 0 != there["code"] and there["code"] != "time" else " ".join(filter(None, rerun.verdict(block, r["step"], name, changed[name])))
+            key, said = forms.get(short(r["program"], r["arguments"])), (plain["out"], plain["code"])
+            if key is None:                                            # an earlier run had filled in its words in another way
                 continue
             if work.name.endswith("bare"):
                 if usual.get(key) != said:
@@ -162,7 +176,7 @@ def collect(out, works):
                 r["result"], r["note"] = "not read", "it is handed other tables only"
             if key not in best or rank.index(r["result"]) < rank.index(best[key]["result"]):
                 best[key] = r
-    print("not run:", *sorted(" ".join(k) for k in listed - set(best)), sep="\n  ")
+    print("not run:", *sorted(" ".join(k) for k in set(first.values()) - set(best)), sep="\n  ")
     rows = [best[k] for k in sorted(best)]
     for r in rows:
         r["note"] = re.sub(r"^subprocess\.CalledProcessError.*", "it starts another program, and that one stops", r["note"])         # no local path in the table
