@@ -24,6 +24,8 @@ A *coda* is a short sequence of clicks. Some studies group codas by count alone.
 
 For [two initiators and a third voice](third-coda.md), the next recorded type matched a sender in three of five returns after close starts and three of five after staggered starts. No comparison matching both sender counts, order and conversation had a return in both windows. [Selection can change which forms we record](../../experiments/third-coda/choice-results.md) even at equal calling rates.
 
+**Count different answers before scoring.** With a matched earlier rhythm, the studied schedules give at most 366 disjoint ten-second windows with a listed answer, even with hindsight. Suppose that at each identical past the conditional form odds differ by at most a factor of 11/9 and all other conditional observation laws agree. With the count fixed or capped on every path, even the best test needs a budget of 614 distinct answers for 80% power at 5% size ([T-3315](../failed/choice-information.md)). Measure recognition delay inside and outside forecasts. Keep the fresh batch sealed until the full test can detect its target.
+
 ## Two leads that still need a fair comparison
 
 - **Different openings.** [T-1741](count-surprise.md) expected B to change count. The fitted effect went the other way. The [reverse prediction](count-repeat-transfer.md#attempts-to-disprove-the-warning-in-reverse) improved forecasts on both 2018 dates, but all 1,944 tested reassignments within recording and prior count also improved them. Even the wrong pairing could help.
