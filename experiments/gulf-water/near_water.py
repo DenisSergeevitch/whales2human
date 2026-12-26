@@ -42,7 +42,7 @@ def whales():
 class Measured:
     def __init__(self):
         far = {(r["recording"], int(r["whale"])): float(r["range_m"]) for r in csv.DictReader(open(RANGES))}
-        files, pool, self.rows, own, self.any = whales(), [], [], [], 0
+        files, pool, self.rows, own, self.any = whales(), [], [], [], [0, 0]
         for (name, day), v in files.items():
             pool += [(PLACE[day[:5]], when(day), w[:, 1].mean(), *rate(w), far[name, i]) for i, w in v if (name, i) in far and len(w) >= 4]
             own += [ear(name, day)] * (len(pool) - len(own))
@@ -61,7 +61,8 @@ class Measured:
                         continue
                     away, side = abs(self.pool[:, 0] - when(day)) >= AWAY, []
                     here = np.flatnonzero((place == PLACE[day[:5]]) & away)
-                    if len(here) < FEW:
+                    alone = len(here) < FEW
+                    if alone:
                         here = np.flatnonzero(abs(self.pool[:, 0] - when(day)) >= AWAY)      # a place without ranges takes those of the others
                     mine = here if AS_SCORED else np.flatnonzero((own == ear(name, day)) & away)      # bearings of two recorders cannot be compared, drifts and ranges can
                     for k, x in ((i, p), (j, q)):
@@ -70,7 +71,7 @@ class Measured:
                         near = mine[off < NEAR] if (off < NEAR).sum() >= FEW else mine[np.argsort(off)[:FEW]]
                         if len(near) < FEW:
                             near = here                                                   # a recorder without enough ranges takes any whale of its place
-                            self.any += 1
+                            self.any[alone] += 1
                         same = here[np.argsort(abs(abs(self.pool[here, 2]) - abs(d)))[:ALIKE]]
                         side.append((b, d, e, far.get((name, k)), near, self.pool[same, 4]))
                     self.rows.append((day, np.cos(np.radians(gap)), side))
@@ -132,7 +133,7 @@ if __name__ == "__main__":
     print(f"inside the Gulf: {P.total} whales, {len(P.pool)} with a range; {len(P.rows)} pairs in {P.unit.max() + 1} runs of dates, both ranges known {(known == 2).sum()}, one {(known == 1).sum()}")
     if sys.argv[1] == "count":
         off = [max(abs(F.turn(P.pool[s[4], 1] - s[0]))) for r in P.rows for s in r[2]]
-        print(f"{len(off)} sides of pairs, {P.any} with strangers from anywhere in the place, {sum(o > NEAR for o in off)} with a stranger farther off than {NEAR} degrees", file=sys.stderr)
+        print(f"{len(off)} sides of pairs, {sum(P.any)} without five whales at the recorder, of them {P.any[0]} with strangers from anywhere in the place and {P.any[1]} from the other places, {sum(o > NEAR for o in off)} with a stranger farther off than {NEAR} degrees", file=sys.stderr)
         sys.exit()
     W, load = model(sys.argv[2]), np.bincount(P.unit, abs(P.real))
     top = int(load.argmax())

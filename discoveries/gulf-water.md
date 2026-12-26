@@ -72,7 +72,7 @@ A stranger must come from the same direction as the whale it replaces. We compar
 | 5, the tide as a yardstick | 1.1, 2.9, 1.1, 3.2% | 1.7, 4.5, 1.9, 5.1% | possible, as before |
 | the same without four days | 3.6, 7.7, 4.0, 8.9% | 4.9, 10.1, 5.3, 11.2% | |
 
-*Four cases each: mean of the model, the same 1.5 times as strong, strongest level, the same 1.5 times as strong.* The answer to the tide itself and the tests of north use no strangers and are unchanged. The programs still give the first numbers with `--as-scored`. The price: in the third and fifth test five strangers near the bearing are not always there. For 158 of 944 sides one comes from farther off than 20 degrees, and 48 of these take any whale of the place ([output](../experiments/gulf-water/near-water-strangers.txt)).
+*Four cases each: mean of the model, the same 1.5 times as strong, strongest level, the same 1.5 times as strong.* The answer to the tide itself and the tests of north use no strangers and are unchanged. The programs still give the first numbers with `--as-scored`. The price: in the third and fifth test five strangers near the bearing are not always there. For 158 of 944 sides one comes from farther off than 20 degrees, and 48 of these have no five whales at the recorder: 46 take any whale of the place and two, one pair of 3 August 2023, whales of the other places, as @abarsegov with OpenAI Codex [found](https://github.com/abarsegov/whales2human/blob/bc5a6f0ff1ecdecaffb705010b122cac302af727/experiments/recorder-fallback.md) ([output](../experiments/gulf-water/near-water-strangers.txt)).
 
 ## We tried to break it
 
