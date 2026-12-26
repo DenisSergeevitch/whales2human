@@ -22,7 +22,7 @@ Written 26 December 2026, 15:32 UTC, before the answer of these whales to the ti
 - **Water alone does not make it:** in all four cases less than 5% of tries are as much alike as the real pairs, with all runs of dates and without the heaviest one.
 - **Water alone stays possible:** anything else.
 
-**Would it work?** Before looking we know what is needed: at 1.5 times the distances all four cases fall below 5% (at most 4.3%), at the measured ones one or two do not ([output](yardstick-limits.txt)). For Jordan Basin, which has 83% of the weight, the error of the answer is about 0.04 per km. If its whales do not answer the tide at all, the rule puts them at least 2.2 times as far, and water falls. If they are carried in full at the measured distances, water stays.
+**Would it work?** Before looking we know what is needed: at 1.5 times the distances all four cases fall below 5% (at most 4.3%), at the measured ones one or two do not ([output](yardstick-limits-as-scored.txt)). For Jordan Basin, which has 83% of the weight, the error of the answer is about 0.04 per km. If its whales do not answer the tide at all, the rule puts them at least 2.2 times as far, and water falls. If they are carried in full at the measured distances, water stays.
 
 **What we expect:** we do not know. At the entrance the answer is small, 0.03 per km, as if whales were 34 km away or not carried in full.
 
@@ -38,4 +38,8 @@ Written 26 December 2026, 15:32 UTC, before the answer of these whales to the ti
 
 ## Outcome
 
-Scored once at 15:33 UTC. **Water alone stays possible:** all four cases are below 5% with all runs of dates (1.1 to 3.2%), two of four without the heaviest one (3.6, 7.7, 4.0 and 8.9%). Answer of Jordan Basin +0.144 per km (0.010 to 0.256), of the place 85 km inside +0.034 (-0.063 to 0.114) ([output](yardstick-score.txt)).
+Scored once at 15:33 UTC. **Water alone stays possible:** all four cases are below 5% with all runs of dates (1.1 to 3.2%), two of four without the heaviest one (3.6, 7.7, 4.0 and 8.9%). Answer of Jordan Basin +0.144 per km (0.010 to 0.256), of the place 85 km inside +0.034 (-0.063 to 0.114) ([output](yardstick-score-as-scored.txt)).
+
+**Corrected at 17:00 UTC, after the score.** @lemonleks [found](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8097534921) that strangers "near the bearing" came from any recorder of the place, also in this test, which draws them as `near_water.py` does. The answer to the tide does not use them and is unchanged. The four cases become 1.7, 4.5, 1.9 and 5.1%, without the heaviest run 4.9, 10.1, 5.3 and 11.2% ([output](yardstick-score.txt)). The verdict is the same. The blind table of the section "Would it work?" was too hopeful: at 1.5 times the distances one of eight numbers stays above the limit, 5.1%, and only at twice the distances all fall below ([output](yardstick-limits.txt)).
+
+**The fifth recorder, as announced above.** @lemonleks sent north of the recorder of 2022, 85 km inside, at 16:15 UTC, and the same command ran once with it at 16:41, before the correction ([output](yardstick-score-five-as-scored.txt)): 1.1, 2.9, 1.1 and 2.8%, without the heaviest run 3.5, 7.2, 3.8 and 7.9%. With the correction 1.7, 4.4, 1.7 and 4.5%, and 4.7, 9.6, 4.9 and 10.1% ([output](yardstick-score-five.txt)). **Water alone stays possible** in all four outputs. That recorder answers by +0.036 per km (± 0.049), like that of 2024 at the same place. Both together +0.035 (-0.033 to 0.092), all five inside +0.055 (-0.009 to 0.105).

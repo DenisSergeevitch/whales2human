@@ -5,7 +5,9 @@
 
 One whale of each pair is replaced by a whale of another day, heard within 20 degrees of its bearing. Then both are carried by the same water, that of the
 model at this recorder at a random moment of the same season. Distances are not known. A whale that swims SPEED in a random direction and drifts by so much
-must be so far away, and the water moves its bearing accordingly."""
+must be so far away, and the water moves its bearing accordingly.
+
+Strangers come from the same recorder. As first scored they came from the same station, which had more than one. With --as-scored at the end it does that again."""
 import collections
 import csv
 import datetime as dt
@@ -25,6 +27,9 @@ INSIDE = ["inner-tracks", "course-tracks", "again-tracks", "third-tracks"]      
 ENTRANCE = ["tracks", "last-tracks", "sides-tracks"]                                   # the Northeast Channel, no vote
 PLACE = {"aeon1": "entrance", "aeon2": "second", "aeon3": "georges", "aeon4": "jordan", "aeon5": "wilkinson"}
 SPEED, FAST, SEASON, RANGE, TRIES = 1.0, 1.5, 45, (300.0, 10000.0), 2000
+AS_SCORED = "--as-scored" in sys.argv                                               # strangers of the same place, as first scored, and not of the same recorder
+if AS_SCORED:
+    sys.argv.remove("--as-scored")
 DEG = np.degrees(1) * 60                                                               # radians a second to degrees a minute
 
 
@@ -36,12 +41,17 @@ def rate(w):
     return b, float(np.sqrt(2 * max((r @ r) / max(len(t) - 2, 1), 0.05 ** 2) / (t @ t)))
 
 
+def ear(name, station_day):
+    """what counts as one recorder: a place can have had several, each with its own zero for bearings, some of them the other way round"""
+    return station_day[:-8] if AS_SCORED else station_day[:-8] + " " + name.split("/")[-1].split(".")[0]
+
+
 class Pairs:
     def __init__(self, names):
         files = {}
         for p in names:
             files.update({k: v for k, v in F.read(HERE.parent / "aeon" / f"{p}.csv.gz")[0].items() if k[1][:5] in PLACE and (k[1][:5] == "aeon1") == (names is ENTRANCE)})
-        pool = [(d[:-8], when(d), w[:, 1].mean(), *rate(w)) for (_, d), v in files.items() for w in v if len(w) >= 4]
+        pool = [(ear(n, d), when(d), w[:, 1].mean(), *rate(w)) for (n, d), v in files.items() for w in v if len(w) >= 4]
         ps, pd, pb, pr, pe = (np.array([p[k] for p in pool]) for k in range(5))
         self.pool, self.rows = np.column_stack([pb, pr, pe]), []
         for (name, d), whales in files.items():
@@ -53,7 +63,7 @@ class Pairs:
                         continue
                     gap = float(F.turn(p[:, 1].mean() - q[:, 1].mean()))
                     if abs(gap) >= F.APART:
-                        near = [np.flatnonzero((ps == d[:-8]) & (abs(pd - when(d)) >= AWAY) & (abs(F.turn(pb - x[:, 1].mean())) < NEAR)) for x in (p, q)]
+                        near = [np.flatnonzero((ps == ear(name, d)) & (abs(pd - when(d)) >= AWAY) & (abs(F.turn(pb - x[:, 1].mean())) < NEAR)) for x in (p, q)]
                         self.rows.append(((name, d), np.cos(np.radians(gap)), (p[:, 1].mean(), *rate(p)), (q[:, 1].mean(), *rate(q)), near))
         self.season = np.array([dt.date.fromordinal(when(r[0][1])).timetuple().tm_yday for r in self.rows])
         y = np.array([c * z(a[1] / a[2]) * z(b[1] / b[2]) for _, c, a, b, _ in self.rows])

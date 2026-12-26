@@ -2,22 +2,22 @@ inside the Gulf: 472 pairs, likeness +0.295
   model, mean of 100 to 200 m, m/s: entrance 0.47 (fastest of 734: 1.30), georges 0.15 (fastest of 734: 0.40), jordan 0.18 (fastest of 734: 0.41), second 0.27 (fastest of 734: 0.59), wilkinson 0.10 (fastest of 734: 0.29)
   model, strongest level below 50 m, m/s: entrance 0.51 (fastest of 734: 1.30), georges 0.21 (fastest of 734: 0.54), jordan 0.22 (fastest of 734: 0.45), second 0.36 (fastest of 734: 0.67), wilkinson 0.14 (fastest of 734: 0.32)
 WATER OF THE MODEL AT A RANDOM MOMENT OF THE SEASON
-    mean of 100 to 200 m, times 1                                  +0.063 (-0.06 to +0.18), as high as the whales in 0.0%
-    mean of 100 to 200 m, times 1.5                                +0.117 (-0.01 to +0.24), as high as the whales in 0.1%
-    strongest level below 50 m, times 1                            +0.087 (-0.04 to +0.20), as high as the whales in 0.0%
-    strongest level below 50 m, times 1.5                          +0.157 (+0.03 to +0.28), as high as the whales in 1.4%
+    mean of 100 to 200 m, times 1                                  +0.057 (-0.07 to +0.19), as high as the whales in 0.1%
+    mean of 100 to 200 m, times 1.5                                +0.110 (-0.02 to +0.24), as high as the whales in 0.3%
+    strongest level below 50 m, times 1                            +0.079 (-0.05 to +0.20), as high as the whales in 0.2%
+    strongest level below 50 m, times 1.5                          +0.150 (+0.02 to +0.28), as high as the whales in 1.1%
   BY THE RULE: WATER ALONE DOES NOT MAKE IT
 no vote: how much stronger must it be
-    mean, times 2                                                  +0.175 (+0.03 to +0.30), as high as the whales in 3.0%
-    mean, times 3                                                  +0.297 (+0.16 to +0.41), as high as the whales in 54.0%
-    mean, times 4                                                  +0.402 (+0.26 to +0.53), as high as the whales in 94.8%
-    mean, times 6                                                  +0.533 (+0.39 to +0.66), as high as the whales in 100.0%
-    top, times 2                                                   +0.232 (+0.10 to +0.35), as high as the whales in 16.2%
-    top, times 3                                                   +0.375 (+0.25 to +0.49), as high as the whales in 89.8%
-    top, times 4                                                   +0.483 (+0.35 to +0.61), as high as the whales in 99.4%
-    top, times 6                                                   +0.598 (+0.47 to +0.71), as high as the whales in 100.0%
-    strongest level, times 1.5, whales swim 0.8 m/s                +0.190 (+0.06 to +0.32), as high as the whales in 5.5%
-    strongest level, times 1.5, whales swim 1.2 m/s                +0.134 (+0.01 to +0.26), as high as the whales in 1.0%
+    mean, times 2                                                  +0.160 (+0.03 to +0.29), as high as the whales in 2.4%
+    mean, times 3                                                  +0.283 (+0.13 to +0.42), as high as the whales in 44.0%
+    mean, times 4                                                  +0.390 (+0.25 to +0.53), as high as the whales in 89.6%
+    mean, times 6                                                  +0.526 (+0.39 to +0.65), as high as the whales in 100.0%
+    top, times 2                                                   +0.216 (+0.08 to +0.34), as high as the whales in 13.6%
+    top, times 3                                                   +0.361 (+0.22 to +0.49), as high as the whales in 84.8%
+    top, times 4                                                   +0.473 (+0.35 to +0.59), as high as the whales in 99.2%
+    top, times 6                                                   +0.591 (+0.46 to +0.70), as high as the whales in 100.0%
+    strongest level, times 1.5, whales swim 0.8 m/s                +0.183 (+0.05 to +0.31), as high as the whales in 4.5%
+    strongest level, times 1.5, whales swim 1.2 m/s                +0.127 (-0.02 to +0.25), as high as the whales in 0.5%
 no vote, the entrance, where the tide is known to show: 1050 pairs, likeness +0.071
-    no water                                                       +0.008 (-0.09 to +0.09), as high as the whales in 7.3%
-    mean of 100 to 200 m                                           +0.303 (+0.19 to +0.40), as high as the whales in 100.0%
+    no water                                                       +0.002 (-0.08 to +0.09), as high as the whales in 6.7%
+    mean of 100 to 200 m                                           +0.301 (+0.19 to +0.39), as high as the whales in 100.0%

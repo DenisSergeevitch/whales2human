@@ -1,8 +1,8 @@
-distances divided by 1, mean of 100 to 200 m: as much alike as the whales in 0.9%, without the heaviest run 2.9%
-distances divided by 1, strongest level below 50 m: as much alike as the whales in 1.2%, without the heaviest run 4.1%
-distances divided by 1.25, mean of 100 to 200 m: as much alike as the whales in 1.2%, without the heaviest run 3.9%
-distances divided by 1.25, strongest level below 50 m: as much alike as the whales in 2.0%, without the heaviest run 6.1%
-distances divided by 1.5, mean of 100 to 200 m: as much alike as the whales in 1.7%, without the heaviest run 5.8%
-distances divided by 1.5, strongest level below 50 m: as much alike as the whales in 3.1%, without the heaviest run 8.9%
-distances divided by 2, mean of 100 to 200 m: as much alike as the whales in 3.8%, without the heaviest run 10.4%
-distances divided by 2, strongest level below 50 m: as much alike as the whales in 7.4%, without the heaviest run 16.8%
+distances divided by 1, mean of 100 to 200 m: as much alike as the whales in 1.1%, without the heaviest run 4.0%
+distances divided by 1, strongest level below 50 m: as much alike as the whales in 1.9%, without the heaviest run 5.4%
+distances divided by 1.25, mean of 100 to 200 m: as much alike as the whales in 2.1%, without the heaviest run 5.4%
+distances divided by 1.25, strongest level below 50 m: as much alike as the whales in 3.4%, without the heaviest run 7.7%
+distances divided by 1.5, mean of 100 to 200 m: as much alike as the whales in 3.1%, without the heaviest run 7.0%
+distances divided by 1.5, strongest level below 50 m: as much alike as the whales in 5.1%, without the heaviest run 11.8%
+distances divided by 2, mean of 100 to 200 m: as much alike as the whales in 6.0%, without the heaviest run 13.5%
+distances divided by 2, strongest level below 50 m: as much alike as the whales in 10.8%, without the heaviest run 21.4%

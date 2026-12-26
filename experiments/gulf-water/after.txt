@@ -1,29 +1,29 @@
 whales inside: +0.295 (+0.13 to +0.42), runs of dates as units: 53, worth 10 of one size
-  more alike than in water, mean of 100 to 200 m: +0.23 (+0.04 to +0.42), whales drawn by runs of dates, water by tries. Below zero in 1.1%
-  more alike than in water, the same, times 1.5: +0.18 (-0.02 to +0.36), whales drawn by runs of dates, water by tries. Below zero in 3.9%
-  more alike than in water, strongest level: +0.21 (+0.01 to +0.39), whales drawn by runs of dates, water by tries. Below zero in 1.9%
-  more alike than in water, the same, times 1.5: +0.14 (-0.06 to +0.32), whales drawn by runs of dates, water by tries. Below zero in 8.4%
+  more alike than in water, mean of 100 to 200 m: +0.24 (+0.04 to +0.43), whales drawn by runs of dates, water by tries. Below zero in 1.1%
+  more alike than in water, the same, times 1.5: +0.19 (-0.01 to +0.37), whales drawn by runs of dates, water by tries. Below zero in 3.4%
+  more alike than in water, strongest level: +0.22 (+0.02 to +0.40), whales drawn by runs of dates, water by tries. Below zero in 1.8%
+  more alike than in water, the same, times 1.5: +0.15 (-0.06 to +0.34), whales drawn by runs of dates, water by tries. Below zero in 7.3%
 one place at a time, strongest level times 1.5
     only second, 80 pairs, likeness +0.44                          +0.336 (-0.03 to +0.65), as high as the whales in 29.5%
-    without second, 392 pairs, likeness +0.28                      +0.124 (-0.02 to +0.26), as high as the whales in 1.2%
-    without georges, 471 pairs, likeness +0.29                     +0.155 (+0.03 to +0.29), as high as the whales in 1.8%
-    only jordan, 363 pairs, likeness +0.29                         +0.119 (-0.02 to +0.26), as high as the whales in 1.0%
-    without jordan, 109 pairs, likeness +0.32                      +0.304 (+0.00 to +0.55), as high as the whales in 48.1%
-    only wilkinson, 28 pairs, likeness -0.07                       +0.152 (-0.35 to +0.63), as high as the whales in 80.1%
-    without wilkinson, 444 pairs, likeness +0.31                   +0.155 (+0.02 to +0.29), as high as the whales in 0.8%
+    without second, 392 pairs, likeness +0.28                      +0.112 (-0.03 to +0.25), as high as the whales in 1.1%
+    without georges, 471 pairs, likeness +0.29                     +0.151 (+0.02 to +0.29), as high as the whales in 1.8%
+    only jordan, 363 pairs, likeness +0.29                         +0.114 (-0.03 to +0.25), as high as the whales in 0.5%
+    without jordan, 109 pairs, likeness +0.32                      +0.302 (-0.01 to +0.54), as high as the whales in 46.8%
+    only wilkinson, 28 pairs, likeness -0.07                       +0.159 (-0.38 to +0.63), as high as the whales in 79.8%
+    without wilkinson, 444 pairs, likeness +0.31                   +0.147 (+0.02 to +0.27), as high as the whales in 0.5%
 distances instead of speeds, all whales as far away, strongest level times 1.5
-    500 m                                                          +0.637 (+0.52 to +0.74), as high as the whales in 100.0%
-    1000 m                                                         +0.548 (+0.43 to +0.65), as high as the whales in 100.0%
-    2000 m                                                         +0.385 (+0.25 to +0.49), as high as the whales in 92.2%
-    4000 m                                                         +0.202 (+0.07 to +0.33), as high as the whales in 6.0%
+    500 m                                                          +0.636 (+0.52 to +0.75), as high as the whales in 100.0%
+    1000 m                                                         +0.544 (+0.42 to +0.67), as high as the whales in 100.0%
+    2000 m                                                         +0.379 (+0.25 to +0.51), as high as the whales in 90.6%
+    4000 m                                                         +0.198 (+0.07 to +0.32), as high as the whales in 6.8%
 the fastest water of the model, a tenth of the moments of each place, strongest level
     entrance 0.87 m/s, georges 0.37 m/s, jordan 0.37 m/s, second 0.57 m/s, wilkinson 0.25 m/s
-    any season                                                     +0.170 (+0.04 to +0.29), as high as the whales in 2.5%
+    any season                                                     +0.169 (+0.05 to +0.30), as high as the whales in 3.1%
 the entrance, 1050 pairs, likeness +0.071. How much of the water of the model would strangers need
-    times 0.1: +0.012 (-0.08 to +0.09), as low as the whales in 94.0%
-    times 0.2: +0.029 (-0.06 to +0.11), as low as the whales in 86.5%
-    times 0.3: +0.054 (-0.04 to +0.14), as low as the whales in 67.5%
-    times 0.4: +0.085 (-0.01 to +0.17), as low as the whales in 36.0%
-    times 0.5: +0.119 (+0.02 to +0.21), as low as the whales in 12.0%
-    times 0.75: +0.211 (+0.10 to +0.32), as low as the whales in 1.0%
-    times 1: +0.304 (+0.18 to +0.42), as low as the whales in 0.0%
+    times 0.1: +0.015 (-0.06 to +0.10), as low as the whales in 89.5%
+    times 0.2: +0.033 (-0.06 to +0.12), as low as the whales in 77.5%
+    times 0.3: +0.058 (-0.03 to +0.15), as low as the whales in 65.5%
+    times 0.4: +0.088 (-0.00 to +0.18), as low as the whales in 38.5%
+    times 0.5: +0.121 (+0.03 to +0.22), as low as the whales in 14.5%
+    times 0.75: +0.213 (+0.11 to +0.32), as low as the whales in 0.5%
+    times 1: +0.306 (+0.20 to +0.42), as low as the whales in 0.0%

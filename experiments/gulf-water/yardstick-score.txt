@@ -7,14 +7,14 @@ tide at the strongest level
     second  2024-507 +0.027 ± 0.036 | together +0.027 (-0.048 to +0.101) per km, whales carried in full 0.200. So at least 1.6 times as far as measured
     all     2022-504 +0.093 ± 0.069, 2023-696 -0.148 ± 0.258, 2023-929 +0.157 ± 0.088, 2024-507 +0.027 ± 0.036 | together +0.051 (-0.011 to +0.107) per km, whales carried in full 0.204. So at least 1.5 times as far as measured
 THE VOTE, each place with its own yardstick
-    mean of 100 to 200 m, times 1                +0.050 (-0.07 to +0.17), real +0.352, as much alike in 1.1%, without the heaviest run 3.6%
-    mean of 100 to 200 m, times 1.5              +0.102 (-0.02 to +0.22), real +0.352, as much alike in 2.9%, without the heaviest run 7.7%
-    strongest level below 50 m, times 1          +0.054 (-0.06 to +0.17), real +0.352, as much alike in 1.1%, without the heaviest run 4.0%
-    strongest level below 50 m, times 1.5        +0.109 (-0.01 to +0.23), real +0.352, as much alike in 3.2%, without the heaviest run 8.9%
-    BY THE RULE: WATER ALONE STAYS POSSIBLE (4 and 2 of 4 cases below 5%)
+    mean of 100 to 200 m, times 1                +0.066 (-0.05 to +0.19), real +0.352, as much alike in 1.7%, without the heaviest run 4.9%
+    mean of 100 to 200 m, times 1.5              +0.116 (-0.01 to +0.24), real +0.352, as much alike in 4.5%, without the heaviest run 10.1%
+    strongest level below 50 m, times 1          +0.070 (-0.05 to +0.19), real +0.352, as much alike in 1.9%, without the heaviest run 5.3%
+    strongest level below 50 m, times 1.5        +0.125 (+0.00 to +0.25), real +0.352, as much alike in 5.1%, without the heaviest run 11.2%
+    BY THE RULE: WATER ALONE STAYS POSSIBLE (3 and 1 of 4 cases below 5%)
 no vote, one yardstick for all places
-    mean of 100 to 200 m, times 1                +0.022 (-0.09 to +0.13), real +0.352, as much alike in 0.7%, without the heaviest run 2.4%
-    mean of 100 to 200 m, times 1.5              +0.045 (-0.07 to +0.16), real +0.352, as much alike in 1.1%, without the heaviest run 3.2%
-    strongest level below 50 m, times 1          +0.025 (-0.09 to +0.14), real +0.352, as much alike in 0.7%, without the heaviest run 2.5%
-    strongest level below 50 m, times 1.5        +0.051 (-0.07 to +0.16), real +0.352, as much alike in 1.1%, without the heaviest run 4.0%
-    the same rule: WATER ALONE DOES NOT MAKE IT (4 and 4 of 4 cases below 5%)
+    mean of 100 to 200 m, times 1                +0.037 (-0.08 to +0.16), real +0.352, as much alike in 0.9%, without the heaviest run 2.9%
+    mean of 100 to 200 m, times 1.5              +0.061 (-0.06 to +0.18), real +0.352, as much alike in 1.6%, without the heaviest run 4.6%
+    strongest level below 50 m, times 1          +0.040 (-0.08 to +0.16), real +0.352, as much alike in 0.9%, without the heaviest run 3.1%
+    strongest level below 50 m, times 1.5        +0.068 (-0.05 to +0.19), real +0.352, as much alike in 1.8%, without the heaviest run 5.3%
+    the same rule: WATER ALONE STAYS POSSIBLE (4 and 3 of 4 cases below 5%)

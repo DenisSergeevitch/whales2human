@@ -1,11 +1,11 @@
 inside the Gulf: drifts of the whales, quartiles [0.09 0.23 0.48] degrees a minute. Distances of 10000 m in the middle, two thirds within a factor 2.7, give [0.11 0.25 0.5 ]
-    water of the model, mean, times 1: made-up whales are alike by +0.017, carry.py says +0.051
-    water of the model, top, times 1.5: made-up whales are alike by +0.060, carry.py says +0.158
+    water of the model, mean, times 1: made-up whales are alike by +0.017, carry.py says +0.052
+    water of the model, top, times 1.5: made-up whales are alike by +0.060, carry.py says +0.163
 entrance: drifts of the whales, quartiles [0.09 0.22 0.43] degrees a minute. Distances of 10000 m in the middle, two thirds within a factor 1.8, give [0.12 0.25 0.44]
-    water of the model, mean, times 1: made-up whales are alike by +0.084, carry.py says +0.266
-    water of the model, top, times 1.5: made-up whales are alike by +0.234, carry.py says +0.450
+    water of the model, mean, times 1: made-up whales are alike by +0.084, carry.py says +0.265
+    water of the model, top, times 1.5: made-up whales are alike by +0.234, carry.py says +0.451
 one place at a time, water as in the model
-    only jordan, 363 pairs, likeness +0.29, mean                   +0.048 (-0.09 to +0.18), as high as the whales in 0.0%
-    only jordan, 363 pairs, likeness +0.29, top                    +0.065 (-0.08 to +0.20), as high as the whales in 0.0%
+    only jordan, 363 pairs, likeness +0.29, mean                   +0.039 (-0.10 to +0.17), as high as the whales in 0.0%
+    only jordan, 363 pairs, likeness +0.29, top                    +0.055 (-0.09 to +0.19), as high as the whales in 0.0%
     only second, 80 pairs, likeness +0.44, mean                    +0.146 (-0.19 to +0.46), as high as the whales in 3.1%
     only second, 80 pairs, likeness +0.44, top                     +0.211 (-0.13 to +0.53), as high as the whales in 8.5%

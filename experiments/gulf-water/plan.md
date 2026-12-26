@@ -16,7 +16,7 @@ Distances are not known there. So each whale swims 1.0 m/s in a random direction
 
 **Generous to the water:** 1.0 m/s is slow, whales at Blake Escarpment swim 1.2. The strongest level is taken for all whales. And the drifts of the strangers hold the water of their own day already.
 
-**What it would take** ([made-up currents](trial.txt)): water of 0.42 m/s all the time to reach the whales in 5% of tries, and 0.57 m/s in half of them.
+**What it would take** ([made-up currents](trial-as-scored.txt)): water of 0.42 m/s all the time to reach the whales in 5% of tries, and 0.57 m/s in half of them.
 
 **Shown beside, no vote:** how much stronger the water of the model would have to be, other speeds of whales, and the entrance of the Gulf, where the tide is known to show.
 
@@ -33,3 +33,5 @@ All whales. Of the currents 120 moments of three days in a trial of the reader, 
 ## A wrong assumption, noted after the score
 
 "1.0 m/s is slow" was wrong. @lemonleks [measured](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8094646322) 0.84 m/s over ground in the middle of 368 tracks at other places. With those speeds [a check by Codex](https://github.com/abarsegov/whales2human/blob/cde8c2672758690fad4792795d477e5a14869ec2/experiments/jordan-speeds.md) reaches the whales in 9.0% at 1.5 times the strongest level, over the 5% of this rule. The outcome of the rule stays as it was scored, and the page says what it is worth.
+
+**Corrected at 17:00 UTC, after the score.** The plan says "heard by the same recorder". The program took the same station, and three recorders stood at one of them, one after the other. Codex [counted](https://github.com/abarsegov/whales2human/blob/d2f42fafdc1/experiments/station-strangers.md) that 17.6% of the strangers came from another recorder, after @lemonleks had [found the same](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8097534921) in the next test. With the same recorder, as planned, the four cases are 0.1, 0.3, 0.2 and 1.1% ([output](score.txt)), before 0.0, 0.1, 0.0 and 1.4% ([output](score-as-scored.txt), again with `--as-scored`). The verdict is the same. The numbers in "What it would take" are those of the first program. With the same recorder it is 2.4% at 0.4 m/s, 18.6% at 0.5 and 53.6% at 0.6 ([output](trial.txt)).

@@ -33,23 +33,28 @@ parts["2023-705"] = ("second", h, N.turned(3.2 - (sign * b + off)), -sign * d, e
 
 groups = {"Jordan Basin": ["2022-504", "2023-929"], "85 km inside, 2024": ["2024-507"], "85 km inside, 2023": ["2023-705"], "85 km inside, both": ["2024-507", "2023-705"],
           "inside, all but Wilkinson": ["2022-504", "2023-929", "2024-507", "2023-705"]}
-rng = np.random.default_rng(11)
-for label, names in groups.items():
-    P = [parts[k] for k in names]
-    k, se, best, ci, _ = Y.pooled(P, "mean")
-    w = 1 / se ** 2 / (1 / se ** 2).sum()
-    flow = [lambda x, t=Y.tide(p[0], "mean"): Y.water(t, x) for p in P]
-    late = np.arange(-6, 6.3, 1)
-    scan = [sum(a * Y.fit(*p[1:], f(p[1] - q))[0] for a, p, f in zip(w, P, flow)) for q in late]
-    null = []
-    for _ in range(2000):                                                             # every week moved by its own random hours, up to 300 days
-        x = 0
-        for a, p, f in zip(w, P, flow):
-            u, i = np.unique(p[1] // 168, return_inverse=True)
-            x += a * Y.fit(*p[1:], f(p[1] + rng.uniform(0, 7200, len(u))[i]))[0]
-        null.append(x)
-    print(f"{label}: {sum(len(p[1]) for p in P)} whales, {best:+.3f} ({ci[0]:+.3f} to {ci[1]:+.3f}) per km. As much with the hours of the weeks moved at random in {np.mean(np.array(null) >= best):.1%}")
-    print("    water late by -6 to 6 hours:", " ".join(f"{x:+.2f}" for x in scan), flush=True)
+
+
+def ask(groups, rng):
+    for label, names in groups.items():
+        P = [parts[k] for k in names]
+        k, se, best, ci, _ = Y.pooled(P, "mean")
+        w = 1 / se ** 2 / (1 / se ** 2).sum()
+        flow = [lambda x, t=Y.tide(p[0], "mean"): Y.water(t, x) for p in P]
+        late = np.arange(-6, 6.3, 1)
+        scan = [sum(a * Y.fit(*p[1:], f(p[1] - q))[0] for a, p, f in zip(w, P, flow)) for q in late]
+        null = []
+        for _ in range(2000):                                                             # every week moved by its own random hours, up to 300 days
+            x = 0
+            for a, p, f in zip(w, P, flow):
+                u, i = np.unique(p[1] // 168, return_inverse=True)
+                x += a * Y.fit(*p[1:], f(p[1] + rng.uniform(0, 7200, len(u))[i]))[0]
+            null.append(x)
+        print(f"{label}: {sum(len(p[1]) for p in P)} whales, {best:+.3f} ({ci[0]:+.3f} to {ci[1]:+.3f}) per km. As much with the hours of the weeks moved at random in {np.mean(np.array(null) >= best):.1%}")
+        print("    water late by -6 to 6 hours:", " ".join(f"{x:+.2f}" for x in scan), flush=True)
+
+
+ask(groups, np.random.default_rng(11))
 # the whales of the pairs, and one heavy stretch left out
 from near_water import Measured                                                       # noqa: E402
 P = Measured()
@@ -86,3 +91,6 @@ for by_model, label in ((1, "model right about the tide"), (Y.OFF, "model hides 
     print(f"best value, {label}: whales of Jordan Basin {scale['mean'][where == 'jordan'][0]:.1f} times as far as measured")
     for n, x, a, b in Y.alone(P, W, scale):
         print(f"    {n:44s} likeness {x.mean():+.3f} of {P.real.sum() / abs(P.real).sum():+.3f}, as much alike in {a:.1%}, without the heaviest run {b:.1%}", flush=True)
+if "2022-507" in parts:                                                               # north of this one came after the score
+    ask({"85 km inside, 2022": ["2022-507"], "85 km inside, 2022 and 2024": ["2022-507", "2024-507"], "85 km inside, all three years": ["2022-507", "2024-507", "2023-705"],
+         "all five of the score": ["2022-504", "2022-507", "2023-696", "2023-929", "2024-507"]}, np.random.default_rng(12))
