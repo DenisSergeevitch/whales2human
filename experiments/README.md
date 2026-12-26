@@ -42,6 +42,12 @@ Expect `SELF_TEST PASS` and `PASS 8193 calls 124 groups ORD_SHARE=0.182892 RAW_S
 
 [T02 · Ordered coda prefix coverage](../theories/current/paired-ordered-prefix.md#recordings-and-replay) · [Frozen plan](recheck-paired-ordered-prefix/plan.md). With pinned S19A, expect seven issued cues, four jointly credited next marks and zero cue disagreements in both timing settings.
 
+[T-3205 · Peak buzz rate and next-pursuit effort](../theories/failed/next-pursuit-effort.md#replay-and-limit) · [Frozen plan](recheck-next-pursuit-effort/plan.md). On pinned S101B Data Sheet 1 expect 843 scores and mean squared errors of 0.134867 and 0.138622. The second replay verifies each opportunity and forecast independently.
+
+[T-3207 · Adjacent gaps across paired coda views](../theories/current/interior-gap-covariance.md#replay-and-evidence-limits) · [Frozen plan](recheck-interior-gap-covariance/plan.md). Two replays reconstruct 243 links and compare the negative difference covariance against within-section rotations.
+
+[T-3208 · Stereo spectral tilt across marked clicks](../theories/current/stereo-tilt-locality.md#coverage-and-replay) · [Frozen plan](recheck-s07-interchannel-spectral-tilt-locality/plan.md). Replay and independently recount 836 matched next-click targets from 219 pinned S07 WAVs and S19A annotations.
+
 [T-2256 · Search-click phase after a coda](../theories/current/coda-search-phase.md#replay) · [Frozen plan](recheck-coda-search-phase/plan.md). Rebuild the four spent Hawaiian click tables from pinned blobs. Expect 26 eligible opportunities, one matched shift and zero scorable interrupted pairs.
 
 [T-1443 · Three-way wearer-form audit](recheck-wearer-repertoire/README.md) · [Frozen plan](recheck-wearer-repertoire/plan.md) · Reconstruct the original 145 corrected returns and the only eligible three-way comparison with two standard-library replays.
@@ -116,6 +122,8 @@ python3 -I experiments/peak-spacing/report.py experiments/peak-spacing/slots.csv
 [Replay the four-second phase forecast](../theories/current/phase-history.md#replay) on 18 SADEON files.
 
 [Faster calling and the next 20 seconds](../theories/failed/eight-onsets.md#replay) · [Plan](eight-onsets/plan.md) and [checks](eight-onsets/notes.md).
+
+[T-3211 · Past buzz adjacency and next marked minutes](../theories/failed/norwegian-buzz-adjacency.md) · [Frozen plan](recheck-norwegian-buzz-clustering-at-fixed-count-and-recency/plan.md) · [Scorer](recheck-norwegian-buzz-clustering-at-fixed-count-and-recency/score.py) · [Independent check](recheck-norwegian-buzz-clustering-at-fixed-count-and-recency/check.py). Pinned S23 input. Expect 660 windows in seven groups and MAE 0.613034 vs 0.617446.
 
 ## Completed click gaps before hunt end
 
@@ -213,6 +221,14 @@ python3 -I "$E/postreview.py" "$D" --repo-root . --role scoring --workers 4
 ```
 
 Expect `CLAIM 1 (T-2952 4-ch validation): FAIL` (`18` trusted pairs / `4` dates, `ref_match 17/17`, `R_asym 14.1x`, `R_ctrl 7.9x`, `D/F/U = 40/10/154`, `placebo_plus 0/204`, net `+25.2 pp` date-equal / `+19.6 pp` pooled, `S2b_u_collide_4ch 8/121 = 6.6%`), `CLAIM 2 (confirmatory V3_uwave_echo): FAIL` (frozen-catalog coverage `-1.1 pp` date-equal / `-2.1 pp` pooled, excess/100 `-29.5%` date-equal / `-26.1%` pooled, `S1a -3.9 pp`, `S3 -4.2 pp`, `V4_refract12` `-35.5 pp` on `S2_close_2w`), blind `recount.py` confirming both `FAIL` verdicts (`all-46 g50 = 465`, `pl+ = 0`, `F = 13`), and `postreview.py` confirming `47.9%` / `74.4%` false `D` at `0.25x` / `0.00x` C-D amplitude (`pl+ = 0`) and `25.2%` deq / `25.7%` pooled `V3` excess reduction on the unfiltered raw catalog (`387` events).
+
+## T-3212 · Who starts before click three?
+
+[T-3212](../theories/current/turn-clock.md) · [Replay, five programs and input versions](turn-clock/README.md)
+
+Run `python3 -IB experiments/turn-clock/score.py "$D"` from the root.
+On S19A expect 274 decisions, 187 usable revisions at click three
+and 101 at click five. Neither could gain on more than two dates.
 
 ## T-3048 · At which click does a third number enter?
 
@@ -5469,6 +5485,10 @@ Expect 964 windows with 101 positives. The equal-date Brier gain over history is
 Verification requires seeing `Independent replay passed`. A zero exit code from the second command alone is insufficient if the first failed. Both read the CSV independently. Keep all data and audit outputs outside git.
 
 ## Dive forecasts
+
+### T-3210 · Same-dive ascent transit
+
+The [pressure-only forecast](../theories/failed/ascent-transit-history.md) adds a dive's 100–200 m descent time relative to its preceding dive to predict the return through that band. See the [frozen plan](recheck-ascent-transit-history/plan.md) for pinned inputs and the [replay](../theories/failed/ascent-transit-history.md#replay-and-scope) for the two commands and the private miss-list option.
 
 [W02](../discoveries/dive.md) has two levels of reproduction.
 
@@ -38668,6 +38688,8 @@ Expect 1,282, 774, 485 and 38 targets respectively, with H4 product .02886 vs �
 
 The [within-type caller-code follow-up](paired-id-shape/README.md) links S01 and S28V in overlapping historical recordings. After 211 codas on eleven dates qualify, both replays give a score of 121/180 and date-swap p = 360/2048. The registered test fails.
 
+The [IDcall rank follow-up](recheck-idcall-caller-rank/README.md) independently checks the 211-call join and compares file order with shape after the numeric-key rule yields zero eligible pairs.
+
 ## Keeping the early starts
 
 [T02 · #2541](../theories/failed/early-return.md) · [Plan and later checks](early-return-plan.md). Tested with Python 3.12.10, NumPy 2.5.1 and SciPy 1.18.1. Use the [same external inputs as #1820](#acceleration-at-the-first-click). Keep [S01 and S19A](wearer-join.sha256) at the two manifest paths under D. Put [S06 v2](../SOURCES.md#s06-depth-and-posture) under D/S06 with the [sensor filenames](translator/sensors.sha256) for 106a/b, 114b, 119a, 061b, 078a/b, 085a, 090a/b, 091b, 097a, 100a/b, 103a, 115b and 134a. Extract the LF version of [the wear table](behaviour-labels/deployments.csv) into D. The script checks input hashes. From the repository root in a POSIX shell with D set to a fresh external input directory containing the data, run
@@ -42893,6 +42915,19 @@ and 7902 out of 10000. Append `--cases` to either command for every
 test case by track class, dive and one-based decision click on the
 sorted cleaned list, then target, copy, history and updated log gap.
 The primary adds weighted gain. No manual decisions. Keep cases local.
+
+## Fresh and preceding echo-range rates
+
+[T-624 follow-up #3206](../theories/current/prey-range-update.md) · [Plan and SHA-256 pins](recheck-azores-native-prey-range-recent-versus-stale-slope/plan.md)
+
+Keep the three original `sw17_196a_*.mat` files from [Dryad v1](https://doi.org/10.5061/dryad.tqjq2bvwg) together in `INPUT_DIR` outside the repository. Run from the repository root with Python 3.11.9, NumPy 1.26.4 and SciPy 1.16.2.
+
+```sh
+python -I -X utf8 experiments/recheck-azores-native-prey-range-recent-versus-stale-slope/score.py INPUT_DIR
+python -I -X utf8 experiments/recheck-azores-native-prey-range-recent-versus-stale-slope/check.py INPUT_DIR
+```
+
+Expect 25 eligible histories, 23 issues, 8 scored fourth returns from one dive and mean errors 0.585, 0.504 and 1.578 m for the newest, preceding and zero slope. Both report `unresolved coverage`. The second program reconstructs the joins and predictions without importing the first. Append `--cases PRIVATE_JSON` to either command to reproduce the full issue and miss list locally. No manual steps.
 
 ## Prey-return closing speed and buzz onset
 
@@ -59530,4 +59565,15 @@ python3 -I experiments/near-collision-cross-ocean/make_report.py \
 ```
 
 Both `score.py` and the independent `check.py` (zero imports from `score.py`) use Python standard library only and verify all three pinned SHA-256 checksums before parsing. Expect `VERDICT: REPLICATED_WITH_RESIDUAL (2/3 base replications)` and `CHECK PASS`. Fixed seed `20261225`, 999 permutations, no manual steps.
+
+## T-3214 · Pressure interruption and recovery during descent
+
+[Report](../theories/current/descent-pause-resumption.md) · [Plan](recheck-descent-pause-resumption/plan.md)
+
+Pass the pinned S19A table and directory of 12 S06 v2 files. Expect 13 nominal pairs, six common placebo pairs and 0 versus 0 joint slowing-and-recovery events.
+
+```sh
+python -I -B experiments/recheck-descent-pause-resumption/score.py /path/to/retag.csv /path/to/S06
+python -I -B experiments/recheck-descent-pause-resumption/check.py /path/to/retag.csv /path/to/S06
+```
 
