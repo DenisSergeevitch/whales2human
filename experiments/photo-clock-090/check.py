@@ -92,11 +92,14 @@ def score(i, delta):
     return f"{int(u-t < ps.Decimal('.5'))}{speed}{stay}{state}"
 
 
-for label, offsets in [("same", base), ("two", extra)]:
+for label, offsets in [("same", base), ("earlier", {d for d in extra if d < min(base)}),
+                       ("later", {d for d in extra if d > max(base)})]:
     results = {d: [score(i, d) for i in lines] for d in sorted(offsets)}
     print(label, len(offsets), min(offsets), max(offsets))
     for i, codes in zip(lines, zip(*results.values())):
         print(i, "fast/speed/stay/state", sorted(set(codes)))
+    print("eligible lines", sorted({tuple(i for i, code in zip(lines, codes) if code != "-")
+                                   for codes in results.values()}))
     for skip in [0, 1]:
         totals = set()
         for codes in results.values():

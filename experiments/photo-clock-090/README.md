@@ -1,25 +1,13 @@
 # A photographic check of seven forecasts on March 31
 
-T01 · @dkandrov with Codex · 2026-12-26 · local exploratory follow-up
-to [#3385](https://github.com/DenisSergeevitch/whales2human/pull/3385).
-[Plan](plan.md) committed at 6f672a3ef before recalculating depth.
+T01 · @dkandrov with Codex · 2026-12-26 · [#3385](https://github.com/DenisSergeevitch/whales2human/pull/3385)
+· [Plan](plan.md) committed at 6f672a3ef before recalculating depth.
 
-**No new independently synchronized pair qualified.** The 57 entries
-in the [Jacobs et al. v2 catalogue](https://data.mendeley.com/datasets/msvscjgtfp/2)
-include 30 synchronized array files dated April 13, 2018 and 27 tag
-files dated 2014–16. Their dates do not intersect. I checked the
-[request register](https://github.com/DenisSergeevitch/whales2human/issues/1062),
-[earlier archive audit](https://github.com/DenisSergeevitch/whales2human/pull/1476),
-DataCite (18 dataset records including versions in the search below),
-Project CETI repositories and two DSWP listings on Hugging Face.
-Each listing had 1,501 WAVs and no pressure files. The [logger study](../paired-evenness-archive.md)
-does not supply verified paired tracks. This screen can miss releases.
-
-DataCite query with resource-type-id=dataset on 2026-12-26
-
-```text
-("sperm whale" OR "sperm whales" OR "Physeter macrocephalus") AND (DTAG OR "multi-sensor" OR "multi-tag" OR "bio-logging" OR "codas" OR "simultaneous tagging" OR "acoustic tags" OR "acoustic tag" OR "suction cup" OR "suction-cup")
-```
+**The seven March 31 scores can be recovered using photographs, but
+all seven require later dives to align the tags.** This is an exploratory
+check on seven of the twelve [original decisions](../stay-clock-support/).
+The outcomes were known. No new pair or independent device clock was
+available for this test.
 
 ## What can be checked without shared sound?
 
@@ -41,22 +29,32 @@ confirmed the speed and visit classifications.
 |---|---:|---:|---:|---:|
 | Same camera time, all five offsets | 7 | 7 | 6 | 7 |
 | Same, omit 2061 | 6 | 6 | 6 | 6 |
-| Other camera, depending on direction | 3 or 4 | 3 or 4 | 3 | 3 or 4 |
+| Two cameras, −1611 to −1588 s | 3 | 3 | 3 | 3 |
+| Two cameras, −1312 to −1289 s | 4 | 4 | 3 | 4 |
 
 With one camera clock, all four fast openings preceded a stay and all
 three slower ones a return. At 2061 B was rising at 0.99–1.04 m/s
 at 888–892 m. A long stay below 10 m is compatible with that ascent.
 The only speed error disappears in one direction of the camera shift.
-The 48 alternative offsets lose coverage of the original comparison
-because B can be shallow. The script prints every row and abstention.
+The [camera ambiguity](../dive-order/two-cameras.txt) matters.
+With the first 24 alternative offsets only lines 2061, 2398 and 2472
+remain, all fast. With the other 24 only 2061, 2067, 2100 and 2227
+remain. In every exclusion B is at most 10 m deep at click five.
+These changes in the sample preclude a comparison of accuracy across
+camera assumptions.
 Offset counts are scenarios, never independent trials.
 
-After scoring, allowing each cluster its own camera at a common
-140–159 s separation recovered exactly the union of those 53 offsets.
+After scoring, I assigned each original photo cluster to either
+camera, subtracting 0 or the same integer gap (140–159 s) from its
+first timestamp. For each gap and tag I retained all assignments with
+the most one-to-one matches under the planned rule, then crossed
+the resulting starts between tags at that gap. The union gave exactly
+the same 53 offsets. This does not resolve camera identity.
 The [#332](../../theories/current/calf-stay.md) rival, predicting a stay
 when descending ≥0.9 m/s **or** deeper than 50 m one second before
 click one, tied sound throughout. That rule was chosen on reused data.
-Also checked afterwards, only one matching dive per tag preceded 2061
+Also checked afterwards, counting a match only when both the photo and
+the 10 m marker precede click one, one match per tag preceded 2061
 and 2067 and two preceded each other opening under the common clock.
 **Zero** had the required three earlier matches per tag. These are
 retrospective scores. Exposure, direct paths, attachment, clock drift

@@ -10601,6 +10601,7 @@ predictions. All source line numbers count the header as one.
 ## Movement on other dates
 
 [Earlier clock matches](stay-clock-support/) · [#3385](https://github.com/DenisSergeevitch/whales2human/pull/3385) · Nine of twelve paired stays retain the same clock second before the opening.
+The [photo replay](photo-clock-090/) checks seven of those twelve using separate fits to depth. All seven needed later observations for the three-match rule.
 
 [T01 · #1364](https://github.com/DenisSergeevitch/whales2human/pull/1364)
 · @aumkara · [Plan and vote](stay-witness-plan.md) · [Clock amendment](stay-clock-plan.md)

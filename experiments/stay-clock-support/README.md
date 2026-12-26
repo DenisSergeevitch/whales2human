@@ -24,6 +24,17 @@ The two extra hits have different problems.
   descriptive sensitivity after scoring, setting aside this unbridged
   clock too gives **8/8 each**.
 
+## Can photographs recover March 31?
+
+Yes, retrospectively. In the [separate photo fits](../photo-clock-090/)
+we remeasured B's speed and shallow visits for the **same seven**
+March 31 openings, including 2061 and 2067. With a common camera
+clock, sound scored 7/7 and B's speed 6/7 at all five offsets.
+Adding B's prior depth to speed also gave 7/7. Before 2061 each tag
+had only one matching dive photograph. No opening had the three
+earlier matches per tag required to fit the clocks this way.
+The photo replay therefore adds no cases to the nine below.
+
 ## What survives
 
 Each row groups all views of a date. Scores list sound then speed.
