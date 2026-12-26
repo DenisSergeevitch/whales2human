@@ -58480,13 +58480,14 @@ Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT da
 
 ## Re-check of the drifting posture
 
-[Re-check of T-2647](recheck-drifting-posture/README.md) · @aklto · PR pending · [Plan](recheck-drifting-posture/plan.md) · Programs: [recheck.py](recheck-drifting-posture/recheck.py), [posthoc.py](recheck-drifting-posture/posthoc.py) (post hoc)
+[Re-check of T-2647](recheck-drifting-posture/README.md) · @aklto · PR pending · [Plan](recheck-drifting-posture/plan.md) · Programs: [recheck.py](recheck-drifting-posture/recheck.py), [posthoc.py](recheck-drifting-posture/posthoc.py) and [posthoc_review.py](recheck-drifting-posture/posthoc_review.py) (post hoc)
 
 `D/S06` holds the 27 `prh` files of [S06](../SOURCES.md#s06-depth-and-posture), checked against [nose-axis/inputs.sha256](nose-axis/inputs.sha256). The program does not use the code of `nose-axis`. It uses `tools/s06.py` with the depth-fault and end repairs only.
 
 ```sh
 python3 -I experiments/recheck-drifting-posture/recheck.py --data "$D/S06" --out experiments/recheck-drifting-posture/results.txt --dives experiments/recheck-drifting-posture/dives.csv
 python3 -I experiments/recheck-drifting-posture/posthoc.py --data "$D/S06" --out experiments/recheck-drifting-posture/posthoc.txt
+python3 -I experiments/recheck-drifting-posture/posthoc_review.py --data "$D/S06" --out experiments/recheck-drifting-posture/posthoc_review.txt
 ```
 
-Expect the same ten drifting files as `nose-axis/corners.txt` and a side slope of −0.002 (−0.061 to +0.042) over 44 dives on 8 tags ("sat still" by my planted line 0.364 and by 0.34). Accelerometer beats give +0.091 (−0.116 to +0.701), undecided. The 133a sliding windows are in [results.txt](recheck-drifting-posture/results.txt). Post hoc, for open #2572: add `--off-end` and write `results_offend.txt` (46 dives, same slope). No manual step.
+Expect the same ten drifting files as `nose-axis/corners.txt` and a side slope of −0.002 (−0.061 to +0.042) over 44 dives on 8 tags ("sat still" by my planted line 0.364 and by 0.34). Accelerometer beats give +0.091 (−0.116 to +0.701), undecided. The 133a sliding windows are in [results.txt](recheck-drifting-posture/results.txt). Post hoc: `--off-end` with `--out` set to `results_offend.txt` takes later off times (46 dives, same slope). `posthoc_review.txt` has the checks made after review, among them +0.716 (+0.650 to +0.790) when the same 44 dives are made to slide as their files say. No manual step.

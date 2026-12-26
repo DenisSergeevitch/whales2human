@@ -54,3 +54,11 @@ Dives are not independent: one tag gives several. Every interval draws whole tag
 
 - **Rule 9, sign.** "The data `g` is rotated the opposite way" is wrong. If the whale axes in the tag frame turn by a rotation Q (`C` becomes `QC`), gravity in the tag frame becomes `Qg`, the same way. A real slide is planted as `C → QC` and `g → Qg` (for B2 every band-passed `A` sample → `QA`). A false slide moves `C` only. The intent of the rule, a nose that really moves as the file claims, is unchanged.
 - **Rule 4.** "Between any two blocks" is computed exactly, as the largest angle between the first columns of `C` over all pairs of blocks of the dive.
+
+## Note, 26 December 2026, after the results and a second review
+
+Nothing above was changed. Three of its statements are wrong or incomplete. The [result page](README.md) has the corrections.
+
+- **"No independent re-implementation is on record."** There was one. @DenisSergeevitch recomputed the deciding number with their own version in the review of [#2647](https://github.com/DenisSergeevitch/whales2human/pull/2647). [T-2654](../which-sensor/README.md) had its own code for the nose, and [T-2775](../few-days/README.md) had given the number a wider range. [Earlier work](README.md#earlier-work).
+- **"The README discovery table has no row to change."** It has a row for T-2647. The result agrees with it, so it stays.
+- **Rule 1, block time.** At 12.5 Hz (133b, 134a) a block of round(5·fs) samples lasts 4.96 s, not 5 s. The [result does not change](posthoc_review.txt).
