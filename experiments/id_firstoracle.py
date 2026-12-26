@@ -52,6 +52,10 @@ def ceiling(t, labels, row):
             break
     else:
         counts['feasible'] += 1
+        # Post-result split by the observed first mistake on feasible blocks.
+        if error < 5:
+            counts['feasible_hold_error' if observed[error] == '6'
+                   else 'feasible_issue_error'] += 1
         counts['holds_only'] += int(truth == '66666')
         counts['with_hold'] += int('6' in truth)
         counts['exact_with_hold'] += int('6' in truth and error == 5)
@@ -83,9 +87,12 @@ def audit(root):
     def result(panel, subset, sample):
         total = sum(sample.values(), Counter())
         assert total['blocks'] == total['feasible'] + total['blocked']
+        assert total['feasible'] == (total['exact'] + total['feasible_hold_error'] +
+                                     total['feasible_issue_error'])
         misses = total['blocks'] - total['exact']
         fields = ('files blocks exact feasible blocked target rival earlier_error '
-                  'forced_hold optional_hold with_hold exact_with_hold holds_only').split()
+                  'forced_hold optional_hold with_hold exact_with_hold holds_only '
+                  'feasible_hold_error feasible_issue_error').split()
         return dict(panel=panel, subset=subset, dates=len(sample),
                     **{k: total[k] for k in fields},
                     blocked_pct=f"{100*total['blocked']/misses:.4f}" if misses else '')

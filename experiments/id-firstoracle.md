@@ -32,9 +32,12 @@ under the gate but required by truth. Later marks are outside this count.
 After the [#3168 exclusions](id-seedaudit.md), the blocked share of
 misses is 50.41% original and 70.76% repeat. Dropping each remaining
 date gives 47.50–52.89% and 51.34–75.46% respectively. SAV retains
-146 feasible blocks out of 300, yet Weight completes zero. A useful
-next check is how often withholding on eligible steps prevents
-completion specifically in feasible blocks. These are reused offline
+146 feasible blocks out of 300, yet Weight completes zero. After seeing the totals, we split the feasible misses by their
+[first error](id-firstfail.md). A withheld assignment came first in
+381 of 382 feasible original misses and 380 of 384 feasible repeat misses.
+The remaining one and four began with an erroneous assignment.
+These are the feasible_hold_error and feasible_issue_error columns.
+Feasibility uses future labels and cannot serve as a decision rule. These are reused offline
 directional tracks, with no independent caller or listener labels.
 
 ## Replay

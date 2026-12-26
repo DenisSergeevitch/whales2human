@@ -141,4 +141,12 @@ a mark outside the trained age or confidence range.
 The [fixed-fit replay](id-seedmask.md) changed only the starting list.
 At fixed Weight, older seeds raised complete blocks from 89 to 131 and 46 to 63. Both versions misassigned 7/174 unseeded repeat marks.
 The [evaluation exclusions](id-seedaudit.md) removed the entire SAV
-gain. Omitting 6 July 2020 erased the repeat gain. Separate exhausted histories from low confidence and wrong assignments at the first two-seed error.
+gain. Omitting 6 July 2020 erased the repeat gain.
+
+## The first error on two-track blocks
+
+With two starting tracks, the first error was an eligible abstention in 657/757 original and 1,173/1,409 repeat failures. The [first-error counts](id-firstfail.md) include only the first discrepancy in each block. Of seven repeat assignments to unseeded marks, two were first errors and five followed an earlier error.
+
+The [rank check](id-firstaudit.md) found the correct track ahead of its rival and the outside option in 489/657 original and 689/1,173 repeat abstentions. These counts condition on a missed target. They cannot tell us how many extra false assignments a different cutoff would produce.
+
+The [perfect-score bound](id-firstoracle.md) separates the first observed failure from a later hard limit. Even perfect choices could complete only 427/1,452 repeat blocks under the age rules. Test a rejection rule calibrated on other dates against the same false-assignment cap on unseen recordings.

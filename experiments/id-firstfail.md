@@ -60,9 +60,9 @@ all unseeded marks would not estimate a corrected policy's error rate.
 
 These reused recordings have inferred directions from offline processing
 that includes the tested receiver. No source identity or listener
-behavior follows. A separate diagnostic could distinguish first
-abstentions where the top candidate was correct from those where the
-top candidate was wrong, retaining the original confidence threshold.
+behavior follows. The [rank check](id-firstaudit.md) reconstructs the scores on these
+abstentions. The [perfect-score bound](id-firstoracle.md) tests whether
+a later age constraint would still prevent completion.
 
 ## Replay
 
@@ -78,5 +78,6 @@ new audio decoding or block-level export is needed.
 
 ```sh
 python3 -IB experiments/id_firstfail.py ../inputs
+python3 -IB experiments/id_firstfail_verify.py ../inputs ../inputs/seedmask-blocks.csv
 git diff --exit-code -- experiments/id-firstfail-summary.csv
 ```

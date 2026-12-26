@@ -10,7 +10,9 @@ Full-list hits rose from 6285 to 13380 on 22314 queries, with 62/585 false assig
 
 [Fixed-fit replay](../../experiments/id-seedmask.md). At fixed Weight, older seeds raised complete blocks from 89 to 131 and 46 to 63. Both versions misassigned 7/174 unseeded repeat marks. The [exclusion check](../../experiments/id-seedaudit.md) left no exact successes on SAV.
 
-Separate exhausted histories from low confidence and wrong assignments at the first two-seed error.
+[First errors](../../experiments/id-firstfail.md). With two starting tracks, the first error was an eligible abstention in 657/757 original and 1,173/1,409 repeat failures. The correct track led both alternatives in 689 of those 1,173 repeat cases. Even perfect scores could complete only 427/1,452 repeat blocks under the age rules.
+
+Test a rejection rule calibrated on other dates against the same false-assignment cap on unseen recordings.
 
 Exploratory analysis of reused recordings. Related work [#1060](https://github.com/DenisSergeevitch/whales2human/pull/1060) · [#1152](https://github.com/DenisSergeevitch/whales2human/pull/1152) · [#1435](https://github.com/DenisSergeevitch/whales2human/pull/1435) · [#1570](https://github.com/DenisSergeevitch/whales2human/pull/1570).
 

@@ -60,9 +60,8 @@ uses target labels retrospectively and cannot guide candidate selection.
 
 These are reused, clustered recordings. The four-channel reference
 includes the tested receiver and offline processing. Track labels do
-not establish animal identity. A next check would separate the first
-failure on two-seed blocks into exhausted histories, low confidence
-and wrong assignments before subsequent updates.
+not establish animal identity. The [first-error replay](id-firstfail.md) separates unavailable histories,
+low confidence and wrong assignments before subsequent updates.
 
 ## Replay
 
