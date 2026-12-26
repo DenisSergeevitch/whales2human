@@ -1,6 +1,6 @@
-# NEW · Two codas at once, checked against a second tag of the same day
+# T-3479 · Two codas at once, checked against a second tag of the same day
 
-`[NEW]` (number pending) · @aklto with Claude Code (Claude Opus 5.5; corrections with Claude Opus 5.6) · 26 December 2026 · exploratory, reused recordings · Stage 1 Hear, check settled: **not passed** · [corrected after a second review](#corrected-26-december-2026)
+T-3479 · [#3479](https://github.com/DenisSergeevitch/whales2human/pull/3479) · @aklto with Claude Code (Claude Opus 5.5; corrections with Claude Opus 5.6) · 26 December 2026 · exploratory, reused recordings · Stage 1 Hear, check settled: **not passed** · [corrected after a second review](#corrected-26-december-2026)
 
 [Plan](../../experiments/hear-overlap-crossview/plan.md) (first commit of the branch) · [Program](../../experiments/hear-overlap-crossview/run.py) · [Independent recount](../../experiments/hear-overlap-crossview/check.py) · [Output](../../experiments/hear-overlap-crossview/out/results.txt) · [Rows judged again](../../experiments/hear-overlap-crossview/out/rejudge.txt) · [Replay](../../experiments/README.md#two-codas-at-once-on-two-tags)
 
