@@ -1,0 +1,135 @@
+POST HOC, 26 December 2026. The frozen result of T-1943 stands; only the clock hour is corrected here.
+
+1. With the hour as written, all three programs reproduce their saved outputs.
+
+2. Tag-on times of the two tags of a pair, minus the offset from the codas both recorded
+  2014-04-29 sw14_119a against sw14_119b: +0 s as written, +0 s corrected
+  2015-03-19 sw15_078a against sw15_078c: -3599 s as written, +1 s corrected
+  2015-03-31 sw15_090a against sw15_090b: +3600 s as written, +0 s corrected
+  2015-04-01 sw15_091a against sw15_091b: -10 s as written, -10 s corrected
+  On 2015-04-01 both tags are early by the same hour, so the pair cannot show it; it stands on the
+  photographs of T-2023. That pair gave no moments.
+
+3. Held-out error, leave one date out (frozen scorer)
+  moments 74; time of day changes for 23, on sw15_078a
+  mean squared error, deg^2: plain average of the other dates | rival -> rival + cue
+  as written 2014-04-29: n 16  374.8 | 575.3 -> 586.1 (+1.89%)
+  as written 2015-03-19: n 23  129.0 | 608.6 -> 729.1 (+19.80%)
+  as written 2015-03-31: n 35  129.8 | 3883982.9 -> 4006429.3 (+3.15%)
+  as written pooled, criterion (c): 182.6 | 1837332.48 -> 1895286.11 (+3.15%)
+  as written without 2015-03-31: 229.9 | 594.92 -> 670.45 (+12.70%)
+  corrected  2014-04-29: n 16  374.8 | 548.1 -> 551.4 (+0.61%)
+  corrected  2015-03-19: n 23  129.0 | 952.7 -> 1179.1 (+23.76%)
+  corrected  2015-03-31: n 35  129.8 | 476725.7 -> 476294.0 (-0.09%)
+  corrected  pooled, criterion (c): 182.6 | 225892.99 -> 225759.87 (-0.06%)
+  corrected  without 2015-03-31: 229.9 | 786.73 -> 921.58 (+17.14%)
+
+4. Lines that change
+
+Frozen scorer: 15 of 56 lines change
+  PRIMARY (answer window 3 s, horizon 30 s, depth gate 5 m):
+    as written | all dates: n 74 (36 unanswered), episodes 9; F +2.12 deg [-2.72, +10.13]; P -2.82 [-23.81, +4.08]; D +4.93 [-4.62, +29.34]
+    corrected  | all dates: n 74 (36 unanswered), episodes 9; F +2.23 deg [-2.61, +10.13]; P -3.48 [-23.83, +4.02]; D +5.72 [-4.33, +29.36]
+  Leaving out one date (with date effects):
+    as written | without 2014-04-29: F -0.36
+    corrected  | without 2014-04-29: F -0.35
+    as written | without 2015-03-31: F +1.09
+    corrected  | without 2015-03-31: F +1.39
+  Held-out squared error, leave one date out (rival vs rival + cue):
+    as written | 2014-04-29: n 16 MSE 575.3 -> 586.1
+    corrected  | 2014-04-29: n 16 MSE 548.1 -> 551.4
+    as written | 2015-03-19: n 23 MSE 608.6 -> 729.1
+    corrected  | 2015-03-19: n 23 MSE 952.7 -> 1179.1
+    as written | 2015-03-31: n 35 MSE 3883982.9 -> 4006429.3
+    corrected  | 2015-03-31: n 35 MSE 476725.7 -> 476294.0
+    as written | pooled: 1837332.48 -> 1895286.11
+    corrected  | pooled: 225892.99 -> 225759.87
+    as written | Pass rule: {'a': False, 'b': False, 'c': False, 'd': False} (positive dates 1/2)
+    corrected  | Pass rule: {'a': False, 'b': False, 'c': True, 'd': False} (positive dates 1/2)
+  Planned sensitivities (verdict unchanged by these):
+    as written | answer window 2 s: n 76 (54 unanswered), episodes 9; F -0.77 deg [-6.96, +15.40]; P -0.31 [-11.65, +9.63]; D -0.46 [-9.98, +21.01]
+    corrected  | answer window 2 s: n 76 (54 unanswered), episodes 9; F -0.64 deg [-7.06, +15.40]; P -1.36 [-12.16, +9.39]; D +0.73 [-9.88, +21.06]
+    as written | answer window 5 s: n 76 (30 unanswered), episodes 9; F -8.03 deg [-12.57, +1.93]; P -0.65 [-33.97, +5.91]; D -7.39 [-11.35, +29.48]
+    corrected  | answer window 5 s: n 76 (30 unanswered), episodes 9; F -8.49 deg [-12.49, +1.92]; P -1.05 [-33.51, +5.92]; D -7.45 [-11.34, +28.56]
+    as written | horizon 15 s: n 75 (36 unanswered), episodes 9; F -2.66 deg [-6.69, +2.75]; P -3.92 [-22.32, +4.14]; D +1.26 [-7.87, +21.70]
+    corrected  | horizon 15 s: n 75 (36 unanswered), episodes 9; F -2.53 deg [-6.65, +2.72]; P -4.51 [-22.18, +4.07]; D +1.98 [-7.91, +21.72]
+    as written | horizon 60 s: n 73 (35 unanswered), episodes 9; F +5.39 deg [-9.38, +6.09]; P -4.18 [-25.01, +3.34]; D +9.57 [-3.62, +19.95]
+    corrected  | horizon 60 s: n 73 (35 unanswered), episodes 9; F +5.45 deg [-9.38, +6.04]; P -4.38 [-25.01, +3.09]; D +9.83 [-3.62, +19.85]
+    as written | depth gate 10 m: n 42 (26 unanswered), episodes 6; F -1.42 deg [-3.94, +4.01]; P -4.51 [-15.73, +2.19]; D +3.09 [-4.56, +14.78]
+    corrected  | depth gate 10 m: n 42 (26 unanswered), episodes 6; F -1.42 deg [-3.92, +3.89]; P -4.56 [-13.55, +2.17]; D +3.14 [-4.19, +12.85]
+    as written | drop last row of REC: n 72 (34 unanswered), episodes 9; F +2.47 deg [-2.45, +10.56]; P -3.15 [-24.11, +4.35]; D +5.63 [-4.57, +26.92]
+    corrected  | drop last row of REC: n 72 (34 unanswered), episodes 9; F +2.54 deg [-2.32, +10.56]; P -3.79 [-24.13, +4.23]; D +6.34 [-4.02, +26.93]
+    as written | answers by co-tagged A only: n 40 (36 unanswered), episodes 9; F +4.06 deg [-7.06, +79.71]; P -149.19 [-329.68, +39.12]; D +153.25 [-35.33, +339.69]
+    corrected  | answers by co-tagged A only: n 40 (36 unanswered), episodes 9; F +4.08 deg [-6.56, +79.71]; P -150.08 [-326.67, +41.62]; D +154.16 [-31.82, +336.74]
+  verdict with the hour corrected | VERDICT: NOT SUPPORTED
+
+Separate recount and its post hoc checks: 21 of 120 lines change
+    as written | RECOUNT F +2.12 CI [-2.70, +9.84]  P -2.82  D +4.93 CI [-4.62, +30.69]
+    corrected  | RECOUNT F +2.23 CI [-2.70, +9.84]  P -3.48  D +5.72 CI [-4.39, +30.76]
+    as written | RECOUNT pooled held-out MSE 1837332.48 -> 1895286.11
+    corrected  | RECOUNT pooled held-out MSE 225892.99 -> 225759.87
+    as written | RECOUNT criteria a b c d: False False False False (positive dates 1/2)
+    corrected  | RECOUNT criteria a b c d: False False True False (positive dates 1/2)
+  POST HOC 3: covariate ranges by date (held-out blow-up check)
+    as written | 2015-03-19  5.52  19.33  5.32   19.17 -0.24    0.53  0.44  0.76 -0.90 -0.65  0.01  0.09
+    corrected  | 2015-03-19  5.52  19.33  5.32   19.17 -0.24    0.53  0.19  0.56 -0.98 -0.83  0.01  0.09
+  POST HOC 6: codas credited to both wearers also count as answers
+    as written | n 74, unanswered 36 (0 moments change label); F +2.12 CI [-2.70, +9.84]; P -2.82; D CI [-4.62, +30.69]
+    corrected  | n 74, unanswered 36 (0 moments change label); F +2.23 CI [-2.70, +9.84]; P -3.48; D CI [-4.39, +30.76]
+  POST HOC 7: leak removed. Own, heard and partner coda counts over the 60 s before the coda starts
+    as written | leak-free rival: F +2.12 CI [-2.82, +9.90]; P -2.92; D +5.04 CI [-6.65, +32.68]
+    corrected  | leak-free rival: F +2.22 CI [-2.81, +9.91]; P -3.85; D +6.07 CI [-6.61, +32.68]
+  POST HOC 8: every covariate measured before the coda (window ending at its start), for both the forward outcome and the placebo
+    as written | pre-coda rival: F -4.82 CI [-9.19, +1.73]; P -14.43; D +9.60 CI [-8.05, +48.58]
+    corrected  | pre-coda rival: F -4.82 CI [-9.20, +1.72]; P -15.07; D +10.25 CI [-8.12, +48.59]
+  answer window 2 s: n 76, unanswered 54
+    as written | frozen: F -0.77 CI [-7.26, +13.50]; P -0.31; D -0.46 CI [-10.42, +16.58]
+    corrected  | frozen: F -0.64 CI [-7.43, +13.50]; P -1.36; D +0.73 CI [-10.46, +16.62]
+    as written | leak-free: F -1.09 CI [-7.47, +13.37]; P +0.56; D -1.65 CI [-19.15, +17.99]
+    corrected  | leak-free: F -0.99 CI [-8.15, +13.39]; P -0.66; D -0.32 CI [-18.71, +18.03]
+  answer window 5 s: n 76, unanswered 30
+    as written | frozen: F -8.03 CI [-12.57, +1.93]; P -0.65; D -7.39 CI [-10.96, +31.49]
+    corrected  | frozen: F -8.49 CI [-12.41, +5.67]; P -1.05; D -7.45 CI [-11.08, +32.38]
+    as written | leak-free: F -6.30 CI [-11.05, +4.11]; P +0.31; D -6.61 CI [-12.56, +37.84]
+    corrected  | leak-free: F -6.92 CI [-10.95, +6.22]; P -0.38; D -6.53 CI [-12.77, +38.28]
+  horizon 15 s: n 75, unanswered 36
+    as written | frozen: F -2.66 CI [-6.83, +2.01]; P -3.92; D +1.26 CI [-7.85, +23.50]
+    corrected  | frozen: F -2.53 CI [-6.83, +1.92]; P -4.51; D +1.98 CI [-7.81, +23.37]
+    as written | leak-free: F -3.65 CI [-7.23, +1.19]; P -4.27; D +0.62 CI [-10.47, +20.00]
+    corrected  | leak-free: F -3.48 CI [-7.18, +1.01]; P -5.10; D +1.62 CI [-10.41, +19.85]
+  horizon 60 s: n 73, unanswered 35
+    as written | frozen: F +5.39 CI [-9.26, +6.61]; P -4.18; D +9.57 CI [-3.00, +23.40]
+    corrected  | frozen: F +5.45 CI [-9.26, +6.61]; P -4.38; D +9.83 CI [-2.87, +23.37]
+    as written | leak-free: F +7.27 CI [-4.88, +8.77]; P -4.39; D +11.66 CI [-2.78, +26.25]
+    corrected  | leak-free: F +7.28 CI [-4.87, +8.71]; P -4.85; D +12.13 CI [-2.65, +26.06]
+  depth gate 10 m: n 42, unanswered 26
+    as written | frozen: F -1.42 CI [-4.14, +4.01]; P -4.51; D +3.09 CI [-4.56, +14.78]
+    corrected  | frozen: F -1.42 CI [-4.11, +3.89]; P -4.56; D +3.14 CI [-4.19, +12.85]
+    as written | leak-free: F -2.72 CI [-6.27, +3.30]; P +3.23; D -5.96 CI [-10.00, +2.01]
+    corrected  | leak-free: F -2.72 CI [-6.27, +3.28]; P +3.20; D -5.93 CI [-9.92, +1.78]
+  drop last row of REC: n 72, unanswered 34
+    as written | frozen: F +2.47 CI [-2.60, +10.06]; P -3.15; D +5.63 CI [-4.01, +30.04]
+    corrected  | frozen: F +2.54 CI [-2.62, +10.06]; P -3.79; D +6.34 CI [-3.99, +30.06]
+    as written | leak-free: F +2.53 CI [-2.64, +10.78]; P -3.20; D +5.73 CI [-6.17, +31.17]
+    corrected  | leak-free: F +2.57 CI [-2.64, +10.78]; P -4.12; D +6.69 CI [-6.03, +31.10]
+  answers by co-tagged A only: n 40, unanswered 36
+    as written | frozen: F +4.06 CI [-6.29, +75.43]; P -149.19; D +153.25 CI [-74.48, +330.97]
+    corrected  | frozen: F +4.08 CI [-6.45, +75.43]; P -150.08; D +154.16 CI [-74.48, +329.11]
+    as written | leak-free: F +3.26 CI [-6.65, +43.78]; P -127.69; D +130.95 CI [-22.27, +272.13]
+    corrected  | leak-free: F +3.24 CI [-6.57, +43.95]; P -128.14; D +131.38 CI [-17.36, +270.96]
+  verdict with the hour corrected | RECOUNT VERDICT: NOT SUPPORTED
+
+Latency script: 6 of 67 lines change
+  episode bootstrap stratified by date, 2,000 resamples, seed 7
+    as written | W  3 s, frozen   : unanswered 36; F +2.12 CI [-2.70, +9.84]; without 2014-04-29 -0.36, without 2015-03-19 +5.87, without 2015-03-31 +1.09
+    corrected  | W  3 s, frozen   : unanswered 36; F +2.23 CI [-2.70, +9.84]; without 2014-04-29 -0.35, without 2015-03-19 +5.87, without 2015-03-31 +1.39
+    as written | W  3 s, leak-free: unanswered 36; F +2.12 CI [-2.82, +9.90]; without 2014-04-29 -1.22, without 2015-03-19 +6.99, without 2015-03-31 -0.36
+    corrected  | W  3 s, leak-free: unanswered 36; F +2.22 CI [-2.81, +9.91]; without 2014-04-29 -1.21, without 2015-03-19 +6.99, without 2015-03-31 -0.09
+    as written | W 10 s, frozen   : unanswered 18; F +7.09 CI [-6.34, +19.69]; without 2014-04-29 +2.96, without 2015-03-19 +10.72, without 2015-03-31 +0.68
+    corrected  | W 10 s, frozen   : unanswered 18; F +8.00 CI [-6.22, +19.69]; without 2014-04-29 +3.25, without 2015-03-19 +10.72, without 2015-03-31 +1.92
+    as written | W 10 s, leak-free: unanswered 18; F +6.35 CI [-6.29, +19.94]; without 2014-04-29 +2.42, without 2015-03-19 +10.91, without 2015-03-31 +2.01
+    corrected  | W 10 s, leak-free: unanswered 18; F +7.27 CI [-5.89, +19.91]; without 2014-04-29 +2.74, without 2015-03-19 +10.91, without 2015-03-31 +3.43
+    as written | W 30 s, frozen   : unanswered 16; F +9.61 CI [-24.66, +64.76]; without 2014-04-29 +6.61, without 2015-03-19 +16.44, without 2015-03-31 -26.34
+    corrected  | W 30 s, frozen   : unanswered 16; F +10.85 CI [-22.69, +66.80]; without 2014-04-29 +7.25, without 2015-03-19 +16.44, without 2015-03-31 -19.64
+    as written | W 30 s, leak-free: unanswered 16; F +8.94 CI [-24.94, +75.16]; without 2014-04-29 +6.22, without 2015-03-19 +16.54, without 2015-03-31 +1.28
+    corrected  | W 30 s, leak-free: unanswered 16; F +10.20 CI [-24.98, +76.33]; without 2014-04-29 +6.88, without 2015-03-19 +16.54, without 2015-03-31 +11.82
