@@ -2,7 +2,10 @@
 """The forecast at its moment: the same reader, but it hears nothing after the click at which W01 speaks.
 
     python3 live.py read LIST.csv KEEP LIVE PROCESSES                LIST: test.csv or practice.csv. KEEP: what listen.py wrote. LIVE gets one pickle for each stretch
+    python3 live.py draw LIST.csv NUMBER DRAWN.csv                   so many stretches of each sea, drawn by lot
+    python3 live.py read DRAWN.csv KEEP LIVE PROCESSES everywhere    asked at every arrival of the stretches, not only around the rows that were read afterwards
     python3 live.py collect LIST.csv KEEP LIVE calls.csv live.csv    one line for each row that had nine clicks at some moment
+    python3 live.py why LIST.csv KEEP live.csv calls.csv silent.csv PROCESSES       what was missing where our reader makes no forecast live, but made one afterwards
     python3 live.py made SEA LIST.csv S01.csv KEEP FIRST LAST PROCESSES OUT.csv     the made-up calls of made_up.py, with the same words after its command "read"
 
 live_count.py counts the tables. ear.py goes back and forth over a whole call, so later clicks help to choose the earlier ones, and holes.py asks for the pace after a gap. count.py therefore judges rows
@@ -240,19 +243,26 @@ def grow(s, seed, p, st, inside=ear.INSIDE, end=ear.END, rounds=6):
     return np.array(O), D
 
 
+@njit
+def _free(Q, I, J, prev, n):
+    """the chains that end with the links Q, in this order, that share no arrival with one before: all arrivals in a line, and where each chain ends"""
+    used = np.zeros(n, np.uint8); c = np.empty(n + 1, np.int64); line, ends = [np.int64(0)][:0], [np.int64(0)][:0]
+    for q in Q:
+        c[0] = J[q]; m = 1; free = not used[J[q]]; k = q
+        while free and k >= 0:
+            if used[I[k]]: free = False
+            else: c[m] = I[k]; m += 1; k = prev[k]
+        if not free: continue
+        for x in range(m - 1, -1, -1): used[c[x]] = 1; line.append(c[x])
+        ends.append(np.int64(len(line)))
+    return np.array(line), np.array(ends)
+
 def seeds(s):
     """ear.seeds, only faster"""
     I, J, V = ear.links(s.t, s.db, s.K)
     if not len(I): return []
-    best, prev, size = ear.chains(I, J, V, s.t, len(s.t)); used = set(); o = []; q = np.argsort(-best, kind="stable")
-    for q in q[size[q] >= ear.FIVE]:
-        c = [int(J[q])]; k = int(q)
-        while k >= 0: c.append(int(I[k])); k = int(prev[k])
-        c = c[::-1]
-        if used & set(c): continue
-        used |= set(c)
-        if ear.PACE[0] <= np.median(np.diff(s.t[c])) <= ear.PACE[1]: o.append(c)
-    return o
+    best, prev, size = ear.chains(I, J, V, s.t, len(s.t)); q = np.argsort(-best, kind="stable"); line, ends = _free(q[size[q] >= ear.FIVE], np.asarray(I), np.asarray(J), np.asarray(prev), len(s.t))
+    C = [line[a:b] for a, b in zip([0, *ends[:-1]], ends)]; return [c for c in C if ear.PACE[0] <= np.median(np.diff(s.t[c])) <= ear.PACE[1]]
 
 
 def rows(s, p, kept, store, i=None):
@@ -301,7 +311,7 @@ def speak(t, H):
 
 def partner(t, F):
     """number of the row read afterwards that shares most clicks with t, None if it has fewer than half of them"""
-    n = [sum(np.abs(c["t"] - q).min() < SAME for q in t) for c in F]; k = int(np.argmax(n)) if n else 0; return k if n and n[k] >= len(t) / 2 else None
+    n = [sum(np.abs(c["t"] - q).min() < SAME for q in t) if c["t"][0] <= t[-1] + SAME and c["t"][-1] >= t[0] - SAME else 0 for c in F]; k = int(np.argmax(n)) if n else 0; return k if n and n[k] >= len(t) / 2 else None
 
 
 def follow(y, f4, t0, nine):
@@ -320,17 +330,18 @@ def follow(y, f4, t0, nine):
     return None, states, whole
 
 
-def stretch(x, t0, w, F, only=None):
-    """x: raw sound, F: the rows of the stretch as they were read afterwards, only: numbers of those to follow. What was heard live: one note for each row of F that ever had nine clicks, and the forecasts whose row cannot be found again"""
+def stretch(x, t0, w, F, only=None, everywhere=False):
+    """x: raw sound, F: the rows of the stretch as they were read afterwards, only: numbers of those to follow, everywhere: ask at every arrival of the stretch. What was heard live: one note for each row of F that ever had nine clicks, and the
+    forecasts whose row cannot be found again"""
     f4 = w.F4; watch = [n for n, c in enumerate(F) if (only is None or n in only) and len(c["t"]) >= SHORT and np.median(c["db"][:9]) >= FAINT and np.median(c["colour"][:9]) <= HUE]; notes = {}
-    if not watch: return notes, []
+    if not watch and not everywhere: return notes, []
     y = listen.flat(x, w).astype(float); s = Heard(y, f4, t0); span = {n: (F[n]["t"][4], F[n]["t"][-1] + ear.GAP) for n in watch}; kept, store = {}, Store(); done = set()
-    past = {n for n in watch if W.opening(np.diff(F[n]["t"])) is not None}; wait = {n: F[n]["t"][min(13, len(F[n]["t"]) - 1)] for n in watch}; ids = sorted({int(i) for a, b in span.values() for i in range(*np.searchsorted(s.t, (a, b)))})
-    first = lambda T, on: int(np.searchsorted(s.t, min(T - BACK, min(F[n]["t"][0] for n in on) - 5)))
+    past = {n for n in watch if W.opening(np.diff(F[n]["t"])) is not None}; wait = {n: F[n]["t"][min(13, len(F[n]["t"]) - 1)] for n in watch}; ids = range(len(s.t)) if everywhere else sorted({int(i) for a, b in span.values() for i in range(*np.searchsorted(s.t, (a, b)))})
+    first = lambda T, on: int(np.searchsorted(s.t, min([T - BACK] + [F[n]["t"][0] - 5 for n in on])))
     for i in ids:
         T = s.t[i]; on = [n for n in watch if n not in done and span[n][0] <= T <= span[n][1]]
         for n in [n for n in on if n not in past and T > wait[n] and n not in notes]: done.add(n); on.remove(n)          # a row that does not begin like a call, neither in the end nor so far
-        if not on: continue
+        if not on and not everywhere: continue
         q = s.upto(i, first(T, on))
         if q is None: continue
         L = rows(q, ear.PLACE, kept, store, i); R = next(((O, D) for O, D in L if O[-1] == i), None)
@@ -361,28 +372,39 @@ def stretch(x, t0, w, F, only=None):
     return {n: v for n, v in notes.items() if n >= 0}, [dict(v, start=-(n + 1) / 1e4) for n, v in notes.items() if n < 0]
 
 
-def one(a):
-    d, stem, k, keep, out = a; name = f"{d}_{stem}_{k:02d}.pkl"; q = pathlib.Path(out) / name; F = pickle.load(open(pathlib.Path(keep) / name, "rb")); T = time.time()
-    if q.exists(): return name, -1, 0
+def sound(d, stem, k):
+    """raw sound of a stretch and the time of its first sample, as listen.py takes them"""
     w = listen.sea(d); file, size = listen.files(d)[stem]
-    if any(len(c["t"]) >= SHORT and np.median(c["db"][:9]) >= FAINT for c in F):
-        for tries in range(4):
-            try: tot = w.length(file); x, t0 = w.sound(file, size, max(0., listen.STEP * k - 2), min(tot, min(tot, listen.STEP * (k + 1)) + 12)); break
-            except Exception as e: err = repr(e)[:150]; time.sleep(1 + 2 * tries)
-        else: return name, err, 0
-        o = stretch(x, t0, w, F)
-    else: o = {}, []
+    for tries in range(4):
+        try: tot = w.length(file); return w.sound(file, size, max(0., listen.STEP * k - 2), min(tot, min(tot, listen.STEP * (k + 1)) + 12))
+        except Exception as e: err = e; time.sleep(1 + 2 * tries)
+    raise err
+
+
+def one(a):
+    d, stem, k, keep, out, everywhere = a; name = f"{d}_{stem}_{k:02d}.pkl"; q = pathlib.Path(out) / name; F = pickle.load(open(pathlib.Path(keep) / name, "rb")); T = time.time(); o = {}, []
+    if q.exists(): return name, -1, 0
+    if everywhere or any(len(c["t"]) >= SHORT and np.median(c["db"][:9]) >= FAINT for c in F):
+        try: x, t0 = sound(d, stem, k)
+        except Exception as e: return name, repr(e)[:150], 0
+        o = stretch(x, t0, listen.sea(d), F, everywhere=everywhere)
     h = q.with_name("half_" + name); pickle.dump(o, open(h, "wb")); h.replace(q); return name, len(o[0]), time.time() - T
 
 
-def read(table, keep, out, procs):
-    L = [(r["deployment"], r["file"], int(r["stretch"]), keep, out) for r in csv.DictReader(open(table))]; pathlib.Path(out).mkdir(parents=True, exist_ok=True); [listen.files(d) for d in sorted({a[0] for a in L})]; t = time.time(); n = bad = 0
+def read(table, keep, out, procs, everywhere=""):
+    L = [(r["deployment"], r["file"], int(r["stretch"]), keep, out, everywhere == "everywhere") for r in csv.DictReader(open(table))]; pathlib.Path(out).mkdir(parents=True, exist_ok=True); [listen.files(d) for d in sorted({a[0] for a in L})]; t = time.time(); n = bad = 0
     with Pool(int(procs)) as pool:
         for i, (name, c, sec) in enumerate(pool.imap_unordered(one, L)):
             if isinstance(c, str): bad += 1; print("failed", name, c, flush=True)
             else: n += max(c, 0)
             if i % 20 == 19: print(i + 1, "of", len(L), n, "rows followed", round(time.time() - t), "s", flush=True)
     print("finished", len(L), "stretches,", n, "rows followed,", bad, "failed,", round(time.time() - t), "s")
+
+
+def draw(table, number, out):
+    """so many stretches of each sea by lot, as a list like the first one"""
+    R = list(csv.DictReader(open(table))); g = np.random.default_rng(1); sea = np.array([r["deployment"][:3] == "dep" for r in R]); q = sorted(int(i) for on in (True, False) for i in g.choice(np.flatnonzero(sea == on), int(number), replace=False))
+    with open(out, "w", newline="") as f: w = csv.DictWriter(f, list(R[0]), lineterminator="\n"); w.writeheader(); w.writerows(R[i] for i in q)
 
 
 CELLS = dict(cut="click after sure left run_ms pace_ms states end_ms gaps_ms", look="click after sure left end_ms found", second="click after sure left run_ms pace_ms states end_ms")
@@ -398,18 +420,49 @@ def cells(v, way, start, clicks):
 
 
 def collect(table, keep, out, calls, live):
-    """kind: counted, a call of calls.csv; other, a row that was read afterwards and does not count there; lost, none that was read afterwards has half of its clicks"""
-    E = count.encounters(table); K = {(r["file"], r["start"]) for r in csv.DictReader(open(calls))}; R = []
+    """kind: counted, a call of calls.csv; other, a row that was read afterwards and does not count there; lost, none that was read afterwards has half of its clicks. Stretches that are not in LIVE are left out"""
+    E = count.encounters(table); K = {(r["file"], r["start"]) for r in csv.DictReader(open(calls))}; R = []; has = lambda a, d, f, k: (pathlib.Path(a) / f"{d}_{f}_{k:02d}.pkl").exists(); get = lambda a, d, f, k: pickle.load(open(pathlib.Path(a) / f"{d}_{f}_{k:02d}.pkl", "rb")); E = {x: e for x, e in E.items() if has(out, *x)}
     for (d, f, k), e in E.items():
-        name = f"{d}_{f}_{k:02d}.pkl"; notes, lost = pickle.load(open(pathlib.Path(out) / name, "rb")); F = pickle.load(open(pathlib.Path(keep) / name, "rb"))
-        for n, v in [*notes.items(), *((None, v) for v in lost)]:
+        (notes, lost), F, gone = get(out, d, f, k), get(keep, d, f, k), []; beside = [c for x in (k - 1, k + 1) if lost and has(keep, d, f, x) for c in get(keep, d, f, x)]
+        for v in lost:                                                                                      # a row that begins in the stretch before or after, or is in its list, belongs there; and the same row may have been noted twice
+            t = next((v[way]["t"] for way in WAYS[:2] if v[way]), v["nine"])
+            if listen.STEP * k <= t[0] < listen.STEP * (k + 1) and partner(t, beside) is None and partner(t, gone) is None: gone.append(dict(v, t=t))
+        for n, v in [*notes.items(), *((None, v) for v in gone)]:
             start = v["start"] if n is None else F[n]["t"][0]; at = f"{start:.4f}"; clicks = 0 if n is None else len(F[n]["t"])
             r = dict(sea="gulf" if d[:3] == "dep" else "pacific", deployment=d, encounter=e, file=f, start=at, kind="lost" if n is None else "counted" if (f, at) in K else "other", clicks=clicks or "", second_clicks=v["second_clicks"], since_ms=f"{1e3 * (v['since'] - start):.1f}", level=v["level"], colour=v["hue"], whole="" if n is None else int(v["whole"]))
             for way in WAYS: r.update({f"{way}_{x}": y for x, y in cells(v, way, start, v["second_clicks"] if way == "second" else clicks).items() if x in CELLS[way].split()})
             R.append(r)
     R.sort(key=lambda r: (r["sea"], r["encounter"], r["file"], float(r["start"])))
     with open(live, "w", newline="") as g: w = csv.DictWriter(g, COLUMNS, lineterminator="\n"); w.writeheader(); w.writerows(R)
-    print(len(R), "rows with nine clicks at some moment:", ", ".join(f"{k} {v}" for k, v in collections.Counter(r["kind"] for r in R).items()))
+    print(len(E), "stretches,", len(R), "rows with nine clicks at some moment:", ", ".join(f"{k} {v}" for k, v in collections.Counter(r["kind"] for r in R).items()))
+
+
+REASONS = ("the click that ends the gap was put in by the second look only later", "the click that ends the gap is not taken for the caller's yet", "the row has fewer than nine clicks so far", "the call is fainter than 22 dB over the noise so far",
+           "the row does not begin like a call of W01 so far", "the row has another click in the gap", "it looks like a dolphin, or like the echo of a louder call")
+
+
+def missing(a):
+    """for the calls S of a stretch: what was not there at the moment at which the wide gap of the row read afterwards ended"""
+    (d, stem, k), S, keep = a; w = listen.sea(d); f4 = w.F4; F = pickle.load(open(pathlib.Path(keep) / f"{d}_{stem}_{k:02d}.pkl", "rb")); x, t0 = sound(d, stem, k); y = listen.flat(x, w).astype(float); s = Heard(y, f4, t0); store = Store(); o = []
+    for start in S:
+        t = min(F, key=lambda c: abs(c["t"][0] - float(start)))["t"]; T = t[W.forecast(t)[1]]; i = int(np.argmin(np.abs(s.t - T))); q = s.upto(i, int(np.searchsorted(s.t, min(T - BACK, t[0] - 5)))) if abs(s.t[i] - T) < SAME else None
+        if q is None: o.append((stem, start, REASONS[0])); continue
+        R = [r for r, _ in rows(q, ear.PLACE, {}, store) if r[-1] == i and sum(np.abs(t - s.t[a]).min() < SAME for a in r) >= len(r) / 2]
+        if not R: o.append((stem, start, REASONS[1])); continue
+        u, db, H, _ = listen.mend(y[:s.end(i)], f4, t0, q, np.searchsorted(q.at, R[0])); no = len(u) < W.WAIT, np.median(db[:9]) < count.LOUD, W.opening(np.diff(u)) is None, W.forecast(u)[1] is None
+        o.append((stem, start, REASONS[2 + no.index(True)] if any(no) else REASONS[6]))
+    return o
+
+
+def why(table, keep, live, calls, out, procs):
+    """the first reason that fits for each sure forecast of calls.csv that our reader does not make live"""
+    L = {(r["file"], r["start"]) for r in csv.DictReader(open(live)) if r["cut_click"]}; S = collections.defaultdict(list); D = {(r["file"], int(r["stretch"])): r["deployment"] for r in csv.DictReader(open(table))}
+    for r in csv.DictReader(open(calls)):
+        if r["place"] in ("right", "wrong") and (r["file"], r["start"]) not in L: k = int(float(r["start"]) // listen.STEP); S[D[r["file"], k], r["file"], k].append(r["start"])
+    [listen.files(d) for d in sorted({a[0] for a in S})]
+    with Pool(int(procs)) as p: R = sorted((x for o in p.imap_unordered(missing, [(a, v, keep) for a, v in S.items()]) for x in o), key=lambda x: (x[0], float(x[1])))
+    with open(out, "w", newline="") as f: w = csv.writer(f, lineterminator="\n"); w.writerow("file start reason".split()); w.writerows(R)
+    print(len(R), "sure forecasts read afterwards are not made live"); [print(f"   {n} {x}") for x, n in collections.Counter(r[2] for r in R).most_common()]
 
 
 MADE = "sea number order host true_clicks truth found level clicks second_clicks".split() + [f"{way}_{x}" for way in WAYS for x in CELLS[way].split() if x not in ("end_ms", "gaps_ms", "found")] + [way + "_true" for way in WAYS]
@@ -440,4 +493,4 @@ def made(sea, table, source, keep, first, last, procs, out):
     with open(out, "w", newline="") as f: w = csv.DictWriter(f, MADE, lineterminator="\n"); w.writeheader(); w.writerows(r for r in R if "error" not in r)
 
 
-if __name__ == "__main__": dict(read=read, collect=collect, made=made)[sys.argv[1]](*sys.argv[2:])
+if __name__ == "__main__": dict(read=read, draw=draw, collect=collect, why=why, made=made)[sys.argv[1]](*sys.argv[2:])

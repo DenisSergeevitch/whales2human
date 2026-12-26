@@ -208,3 +208,22 @@ python3 live.py made gulf test.csv $S KEEP 0 400 4 made-live-gulf.csv
 python3 live.py made pacific test.csv $S KEEP 0 400 4 made-live-pacific.csv
 python3 live_count.py live.csv calls.csv others.csv made-live-gulf.csv made-live-pacific.csv > live.txt
 ```
+
+## Added at 16:45 UTC on 26 December, while the sound was being read live and before anything of it was counted: an ear that is always open
+
+[live.py](live.py) asks only around the rows that were read afterwards. So it could miss forecasts that a listener without the later sound would also make: on rows that hold together for a moment and that later sound dissolves. Two things are shown for that. The bar stays as it is.
+
+1. **Near the rows that we follow** such forecasts are noted anyway, as rows "that cannot be found again". Nobody can say how those calls went on. So the share of right forecasts is shown a second time, with every one of them as a wrong one. A row that begins in the stretch before or after, or that stands in the list of that stretch, belongs there and is not counted here, and a row that was noted twice counts once. The first version of `collect` did not do that.
+2. **Everywhere else** we take 100 stretches of each sea by lot, 13 hours of sound, and ask at every arrival in them. We show how many sure forecasts come on top, and what became of them.
+
+If the share with all these as wrong ones falls under 80 of 100, the page says so beside the verdict.
+
+On ten practice stretches drawn by lot ([list](practice/drawn.csv), [rows](practice/everywhere.csv)) all 55 rows that we had followed came out the same. Two more turned up that cannot be found again, and W01 did not speak in either.
+
+```sh
+python3 live.py draw test.csv 100 drawn.csv
+python3 live.py read drawn.csv KEEP EVERYWHERE 4 everywhere            # about 25 minutes
+python3 live.py collect test.csv KEEP EVERYWHERE calls.csv everywhere.csv
+python3 live.py why test.csv KEEP live.csv calls.csv silent.csv 4
+python3 live_count.py live.csv calls.csv others.csv made-live-gulf.csv made-live-pacific.csv silent.csv drawn.csv everywhere.csv > live.txt
+```

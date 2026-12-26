@@ -10,8 +10,10 @@ GULF: 120 calls read afterwards, 115 of them had nine clicks and the opening of 
       not counted                0       1       1       0       8
       forecasts of rows that cannot be found again: 0, sure and in time 0
       of the 13 sure forecasts read afterwards 10 have the same word live (10 at the same click), 0 the other one, 0 are open, 0 come too late, 3 are not made
+         not made, the click that ends the gap is not taken for the caller's yet: 3
       sure and in time: right 10 of 12 = 0.833 (0.429 to 1.000) in 5 encounters; without the largest (6) 4 of 6; every encounter alike 0.700
          2 of these 12 were no sure forecasts afterwards
+      the same, with those of rows that cannot be found again as wrong ones: right 10 of 12 = 0.833 (0.429 to 1.000) in 5 encounters; without the largest (6) 4 of 6; every encounter alike 0.700
       all in time, also the open ones: right 18 of 21 = 0.857 (0.429 to 0.955) in 5 encounters; without the largest (14) 5 of 7; every encounter alike 0.686
       against counting, all in time: right 13 of 14, calls that had not slowed when they had as many clicks let expect 10.8, more by +0.155 (+0.056 to +0.750)
    OUR READER, WITH A LOOK INTO THE WIDE GAP
@@ -39,6 +41,7 @@ GULF: 120 calls read afterwards, 115 of them had nine clicks and the opening of 
          11 of these 33 were no sure forecasts afterwards
       all in time, also the open ones: right 26 of 33 = 0.788 (0.727 to 1.000) in 7 encounters; without the largest (25) 7 of 8; every encounter alike 0.894
       against counting, all in time: right 17 of 21, calls that had not slowed when they had as many clicks let expect 15.3, more by +0.079 (+0.033 to +1.000)
+   ASKED AT EVERY ARRIVAL, in 5 stretches of four minutes drawn by lot: 1 sure forecasts in time, 1 right, 0 wrong, 0 of rows that cannot be found again. Asked only around the rows that were read afterwards: 1, 1 right, 0 wrong, 0 of rows that cannot be found again. Not among them: 0
    MADE-UP CALLS HEARD LIVE: 90, 72 of them found and of 22 dB and more. In truth: what W01 says about the clicks that were laid into the sound
    OUR READER, NOTHING ADDED
       in truth               right   wrong    open    late  silent   <- live
@@ -75,7 +78,7 @@ GULF: 120 calls read afterwards, 115 of them had nine clicks and the opening of 
       of the made-up forecasts 71 of 100 right ones and 30 of 100 wrong ones are read as right live; the real calls, put right for that: 0.000 (0.000 to 1.000)
    AT ITS MOMENT, gulf: stays open. Not reached: only 12 forecasts in 5 encounters; our reader as read; our reader with its misreading taken out; second reader cannot tell; second reader with its misreading taken out; second reader against an order drawn by lot
 
-PACIFIC: 449 calls read afterwards, 415 of them had nine clicks and the opening of W01 at some moment live. 43 more rows had, that do not count afterwards, and 9 that cannot be found again
+PACIFIC: 449 calls read afterwards, 415 of them had nine clicks and the opening of W01 at some moment live. 43 more rows had, that do not count afterwards, and 8 that cannot be found again
    with the sound that comes after the call the same program gives the row that was read afterwards, click by click, in 458 of 458
    OUR READER, NOTHING ADDED
       read afterwards        right   wrong    open    late  silent   <- live
@@ -86,8 +89,13 @@ PACIFIC: 449 calls read afterwards, 415 of them had nine clicks and the opening 
       not counted                1       1       3       2      36
       forecasts of rows that cannot be found again: 2, sure and in time 2
       of the 156 sure forecasts read afterwards 122 have the same word live (122 at the same click), 1 the other one, 4 are open, 12 come too late, 17 are not made
+         not made, the call is fainter than 22 dB over the noise so far: 8
+         not made, the click that ends the gap is not taken for the caller's yet: 4
+         not made, the row has another click in the gap: 3
+         not made, the row does not begin like a call of W01 so far: 2
       sure and in time: right 113 of 139 = 0.813 (0.500 to 0.940) in 4 encounters; without the largest (71) 46 of 68; every encounter alike 0.658
          16 of these 139 were no sure forecasts afterwards
+      the same, with those of rows that cannot be found again as wrong ones: right 113 of 141 = 0.801 (0.500 to 0.927) in 4 encounters; without the largest (72) 46 of 69; every encounter alike 0.652
       all in time, also the open ones: right 128 of 165 = 0.776 (0.500 to 0.890) in 4 encounters; without the largest (84) 53 of 81; every encounter alike 0.639
       against counting, all in time: right 88 of 114, calls that had not slowed when they had as many clicks let expect 58.5, more by +0.259 (+0.075 to +0.521)
    OUR READER, WITH A LOOK INTO THE WIDE GAP
@@ -115,6 +123,7 @@ PACIFIC: 449 calls read afterwards, 415 of them had nine clicks and the opening 
          66 of these 180 were no sure forecasts afterwards
       all in time, also the open ones: right 115 of 184 = 0.625 (0.543 to 0.750) in 4 encounters; without the largest (103) 59 of 81; every encounter alike 0.693
       against counting, all in time: right 77 of 119, calls that had not slowed when they had as many clicks let expect 66.8, more by +0.085 (-0.073 to +0.356)
+   ASKED AT EVERY ARRIVAL, in 5 stretches of four minutes drawn by lot: 9 sure forecasts in time, 4 right, 4 wrong, 1 of rows that cannot be found again. Asked only around the rows that were read afterwards: 9, 4 right, 4 wrong, 1 of rows that cannot be found again. Not among them: 0
    MADE-UP CALLS HEARD LIVE: 90, 77 of them found and of 22 dB and more. In truth: what W01 says about the clicks that were laid into the sound
    OUR READER, NOTHING ADDED
       in truth               right   wrong    open    late  silent   <- live

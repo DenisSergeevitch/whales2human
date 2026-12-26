@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The forecast at its moment, counted from the tables that live.py wrote. No sound is needed.
 
-    python3 live_count.py live.csv calls.csv others.csv [made-live.csv ...]
+    python3 live_count.py live.csv calls.csv others.csv [made-live.csv ...] [silent.csv] [drawn.csv everywhere.csv]
 
 A forecast made live is in time if the wide gap ends with the click just heard. It is sure if every way to read the row so far (words.readings) speaks at the same gap. It is right if at most two
 clicks of the row that was read afterwards come later.
@@ -54,8 +54,8 @@ def crossed(head, rows, T):
     for a in rows: print("      " + a.ljust(20) + "".join(f"{T[a, x]:8d}" for x in WORDS))
 
 
-def real(sea, Q, R):
-    """Q: the calls read afterwards. R: the rows that had nine clicks at some moment live"""
+def real(sea, Q, R, silent):
+    """Q: the calls read afterwards. R: the rows that had nine clicks at some moment live. silent: why a forecast was not made"""
     key = lambda r: (r["file"], r["start"]); at, then = {key(r): r for r in R}, {key(r): r for r in Q}; kinds = collections.Counter(r["kind"] for r in R); known = [r for r in R if r["kind"] != "lost"]; w = [r["whole"] == "1" for r in known]
     print(f"\n{sea.upper()}: {len(Q)} calls read afterwards, {kinds['counted']} of them had nine clicks and the opening of W01 at some moment live. {kinds['other']} more rows had, that do not count afterwards, and {kinds['lost']} that cannot be found again")
     keep = {}; print(f"   with the sound that comes after the call the same program gives the row that was read afterwards, click by click, in {sum(w)} of {len(w)}")
@@ -67,10 +67,19 @@ def real(sea, Q, R):
             q = at.get(key(r)); x = word(q, way) if q else "silent"; n["same word" if x == r[old] else "other word" if x in SURE else x] += 1
             if x == r[old] and way != "second": n["same click"] += abs(float(q[way + "_end_ms"]) - 1e3 * r["g"][:int(r["forecast_click"]) - 1].sum()) < 1.6
         print(f"      of the {len(sure)} sure forecasts read afterwards {n['same word']} have the same word live" + (f" ({n['same click']} at the same click)" if way != "second" else "") + f", {n['other word']} the other one, {n['open']} are open, {n['late']} come too late, {n['silent']} are not made")
+        if way == "cut" and silent: c = collections.Counter(silent[key(r)] for r in sure if key(r) in silent); [print(f"         not made, {x}: {m}") for x, m in c.most_common()]
         f = [r for r in known if word(r, way) in SURE]; new = sum(r["kind"] == "other" or then[key(r)][old] not in SURE for r in f); keep[way] = [share("sure and in time", [word(r, way) == "right" for r in f], [r["encounter"] for r in f])]; print(f"         {new} of these {len(f)} were no sure forecasts afterwards")
+        if way == "cut": share("the same, with those of rows that cannot be found again as wrong ones", [word(r, way) == "right" for r in R if word(r, way) in (*SURE, "lost")], [r["encounter"] for r in R if word(r, way) in (*SURE, "lost")])
         f = [r for r in known if word(r, way) in (*SURE, "open")]; share("all in time, also the open ones", [int(r[way + "_left"]) <= 2 for r in f], [r["encounter"] for r in f])
         if way != "look": G = against(known, way); keep[way] += [G, gain("against counting, all in time", G, [u for u, *_ in G])]
     return keep
+
+
+def everywhere(D, A, R):
+    """D: stretches drawn by lot, A: what our reader said there when it was asked at every arrival, R: the rows of live.csv, for which it was asked only around the rows that were read afterwards"""
+    tell = lambda T: collections.Counter(word(r, "cut") for r in T if word(r, "cut") in (*SURE, "lost")); mine = lambda r: (r["file"], int(float(r["start"]) // 240)) in {(q["file"], int(q["stretch"])) for q in D}
+    a, b = tell(A), tell(filter(mine, R)); have = {(r["file"], r["cut_end_ms"], r["start"]) for r in R}; new = [r for r in A if word(r, "cut") in (*SURE, "lost") and (r["file"], r["cut_end_ms"], r["start"]) not in have]
+    print(f"   ASKED AT EVERY ARRIVAL, in {len(D)} stretches of four minutes drawn by lot: {sum(a.values())} sure forecasts in time, {a['right']} right, {a['wrong']} wrong, {a['lost']} of rows that cannot be found again. Asked only around the rows that were read afterwards: {sum(b.values())}, {b['right']} right, {b['wrong']} wrong, {b['lost']} of rows that cannot be found again. Not among them: {len(new)}")
 
 
 def made(M, Q, R, keep):
@@ -103,9 +112,10 @@ def verdict(sea, keep):
 
 
 def main(live, calls, others, *more):
-    L = list(csv.DictReader(open(live))); C = count.table(calls, others); M = [r for m in more for r in csv.DictReader(open(m))]
+    L = list(csv.DictReader(open(live))); C = count.table(calls, others); T = [r for m in more for r in csv.DictReader(open(m))]; M = [r for r in T if "truth" in r]; A = [r for r in T if "whole" in r]; D = [r for r in T if "stretch" in r]; silent = {(r["file"], r["start"]): r["reason"] for r in T if "reason" in r}
     for sea in dict.fromkeys(r["sea"] for r in C):
-        Q, R, S = ([r for r in x if r["sea"] == sea] for x in (C, L, M)); keep = real(sea, Q, R)
+        Q, R, S = ([r for r in x if r["sea"] == sea] for x in (C, L, M)); keep = real(sea, Q, R, silent)
+        if D: everywhere([r for r in D if (r["deployment"][:3] == "dep") == (sea == "gulf")], [r for r in A if r["sea"] == sea], R)
         if S: made(S, Q, R, keep); verdict(sea, keep)
 
 

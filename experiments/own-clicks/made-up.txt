@@ -56,3 +56,9 @@ Is the last click that is an arrival also the last one read?
       place   cut short 491, too long 204; whole call without a fault 749
       voice   cut short 590, too long 272; whole call without a fault 588
       second  cut short 675, too long 280; whole call without a fault 498
+
+Click by click: how many of the clicks that a reader gives to the caller are the caller's, and how many of the caller's arrivals does it find?
+   gulf    place   20035 of 21543 clicks given to the caller are the caller's = 0.930; it finds 19980 of 21294 = 0.938; no strange click in 790 of 1142 calls
+   gulf    second  18745 of 21090 clicks given to the caller are the caller's = 0.889; it finds 18680 of 21294 = 0.877; no strange click in 777 of 1142 calls
+   pacific place   13964 of 16454 clicks given to the caller are the caller's = 0.849; it finds 13950 of 18657 = 0.748; no strange click in 638 of 970 calls
+   pacific second  14262 of 19861 clicks given to the caller are the caller's = 0.718; it finds 14227 of 18657 = 0.763; no strange click in 623 of 970 calls

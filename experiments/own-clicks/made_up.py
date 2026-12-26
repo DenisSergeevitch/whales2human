@@ -109,6 +109,11 @@ def count(*tables):
         z = {w: np.array([r[w + "_end"] == "right" for r in Q], float) for w in WAYS[:3]}; d = z["place"] - z["voice"]; a, b = limits(d, [r["sea"] + r["number"] for r in Q])
         print(f"   {name:8s}{len(Q)} calls: with the copies {100 * z['place'].mean():.1f}, by the voice alone {100 * z['voice'].mean():.1f}, second reader {100 * z['second'].mean():.1f} of 100. The copies bring {100 * d.mean():+.1f} ({100 * a:+.1f} to {100 * b:+.1f})")
         for w in WAYS[:3]: e = collections.Counter(r[w + "_end"] for r in Q); print(f"      {w:8s}cut short {e['cut short']}, too long {e['too long']}; whole call without a fault {sum(int(r[w + '_missed']) + int(r[w + '_strange']) == 0 for r in Q)}")
+    print("\nClick by click: how many of the clicks that a reader gives to the caller are the caller's, and how many of the caller's arrivals does it find?")
+    for sea in seas:
+        for w, gaps in (("place", "gaps_ms"), ("second", "second_gaps_ms")):
+            Q = [r for r in R if r["sea"] == sea and good(r)]; given = sum(len(r[gaps].split()) + 1 for r in Q); strange, missed, there = (sum(int(r[k]) for r in Q) for k in (w + "_strange", w + "_missed", "audible"))
+            print(f"   {sea:8s}{w:8s}{given - strange} of {given} clicks given to the caller are the caller's = {1 - strange / given:.3f}; it finds {there - missed} of {there} = {1 - missed / there:.3f}; no strange click in {sum(r[w + '_strange'] == '0' for r in Q)} of {len(Q)} calls")
 
 
 if __name__ == "__main__": read(*sys.argv[2:10]) if sys.argv[1] == "read" else count(*sys.argv[1:])

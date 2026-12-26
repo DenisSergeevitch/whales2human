@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """The pictures of the page.
 
-    python3 figure.py ways calls.csv ways.png          what W01 can do with the same calls, heard in five ways
+    python3 figure.py ways calls.csv live.csv ways.png      what W01 can do with the same calls, heard in six ways
     python3 figure.py ends calls.csv ends.png          every sure forecast: how many clicks were left after the first gap of 100 ms
     python3 figure.py call calls.csv PICKS call.png    single calls in the raw sound. PICKS: file@start,file@start,... or lot: three drawn by lot, one right in each sea and one wrong
     python3 figure.py jumps calls.csv S01.csv jumps.png    the same against the size of the jump, beside the calls off Dominica on which W01 was found
 """
 import collections, csv, sys
+import live_count
 import numpy as np
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
 
@@ -18,20 +19,22 @@ SEAS = dict(gulf="Gulf of Mexico", pacific="Pacific Islands")
 def rows(path): return list(csv.DictReader(open(path)))
 
 
-def ways(calls, out):
-    R = rows(calls); W = [("as_heard", "every click that is heard"), ("copies_out", "every click but the copies"), ("voice", "the caller's clicks, by its voice alone"), ("place", "the caller's clicks, with the ground's echo"), ("second", "the second reader")]
-    C = [("right", BLUE, "white"), ("wrong", ORANGE, INK), ("open", "#c9c9c4", INK), ("no forecast", "#e9e9e5", INK), ("not eligible", "white", SOFT)]; fig, ax = plt.subplots(1, 2, figsize=(12, 3.6), sharey=True); fig.subplots_adjust(.255, .13, .99, .74, wspace=.05)
+def ways(calls, live, out):
+    """the last bar: live.csv, the reader of the test with nothing that it heard after the forecast. A gap that it saw too late stands with the open ones, a call that never had nine clicks by then cannot start"""
+    R = rows(calls); at = {(r["file"], r["start"]): live_count.word(r, "cut") for r in rows(live)}; tell = dict(late="open", silent="no forecast"); W = [("as_heard", "every click that is heard"), ("copies_out", "every click but the copies"), ("voice", "clicks given to one caller, by voice alone"), ("place", "the same with the ground's echo: the test"), ("second", "the second reader"), ("live", "the test's reader at the moment itself")]
+    for r in R: x = at.get((r["file"], r["start"]), "not eligible"); r["live"] = tell.get(x, x)
+    C = [("right", BLUE, "white"), ("wrong", ORANGE, INK), ("open", "#c9c9c4", INK), ("no forecast", "#e9e9e5", INK), ("not eligible", "white", SOFT)]; fig, ax = plt.subplots(1, 2, figsize=(12, 4.1), sharey=True); fig.subplots_adjust(.268, .115, .99, .77, wspace=.05)
     for a, sea in zip(ax, SEAS):
         Q = [r for r in R if r["sea"] == sea]
-        for y, (w, name) in enumerate(W):
-            n = collections.Counter(r[w] for r in Q); x = 0
+        for i, (w, name) in enumerate(W):
+            n = collections.Counter(r[w] for r in Q); x = 0; y = len(W) - 1 - i - (.25 if w == "live" else 0)
             for k, c, ink in C:
-                v = 100 * n[k] / max(1, len(Q)); a.barh(len(W) - 1 - y, v, .68, left=x, color=c, edgecolor="#bbbbb6" if k == "not eligible" else "white", lw=.8 if k == "not eligible" else 1.6)
-                if v >= 4: a.text(x + v / 2, len(W) - 1 - y, n[k], ha="center", va="center", color=ink, fontsize=9)
+                v = 100 * n[k] / max(1, len(Q)); a.barh(y, v, .68, left=x, color=c, edgecolor="#bbbbb6" if k == "not eligible" else "white", lw=.8 if k == "not eligible" else 1.6)
+                if v >= 4: a.text(x + v / 2, y, f"{n[k]:,}", ha="center", va="center", color=ink, fontsize=9)
                 x += v
-        a.set_xlim(0, 100); a.set_title(f"{SEAS[sea]}, {len(Q)} calls", loc="left", fontsize=11, fontweight="bold"); a.set_xlabel("of 100 calls"); a.tick_params(length=0); [a.spines[s].set_visible(False) for s in ("top", "right", "left")]
-    ax[0].set_yticks(range(len(W))); ax[0].set_yticklabels([n for _, n in W[::-1]], color=INK)
-    fig.legend([plt.Rectangle((0, 0), 1, 1, fc=c, ec="#bbbbb6", lw=.6) for _, c, _ in C], ["W01 is right", "W01 is wrong", "open: a click may be missing", "no gap of 100 ms, no forecast", "W01 cannot start"], loc="upper left", bbox_to_anchor=(.25, 1.), ncol=5, frameon=False, fontsize=9.5, handlelength=1.1, columnspacing=1.6)
+        a.set_xlim(0, 100); a.set_title(f"{SEAS[sea]}, {len(Q):,} calls", loc="left", fontsize=11, fontweight="bold"); a.set_xlabel("of 100 calls"); a.tick_params(length=0); [a.spines[s].set_visible(False) for s in ("top", "right", "left")]
+    ax[0].set_yticks([len(W) - 1 - i - (.25 if w == "live" else 0) for i, (w, _) in enumerate(W)]); ax[0].set_yticklabels([n for _, n in W], color=INK)
+    fig.legend([plt.Rectangle((0, 0), 1, 1, fc=c, ec="#bbbbb6", lw=.6) for _, c, _ in C], ["W01 is right", "W01 is wrong", "open: a click may be missing", "no gap of 100 ms, no forecast", "W01 cannot start"], loc="upper left", bbox_to_anchor=(.263, 1.), ncol=5, frameon=False, fontsize=9.5, handlelength=1.1, columnspacing=1.6)
     fig.savefig(out, dpi=170); plt.close(fig)
 
 
