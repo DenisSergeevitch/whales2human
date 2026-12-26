@@ -177,3 +177,29 @@ Then require the end separation from the current start to be at
 most 60 seconds as a further sensitivity. This relaxes anonymous
 caller identity and does not inspect any of B's forms. B and the
 control need only have different roles, as in the primary proxy.
+
+## After first inventory. Can relaxing the balanced null rescue the test?
+
+The first implementation counted 408 mark-containing windows by the
+fixed order, 433 with hindsight and 596 in the expanded stream set.
+The initial balanced binomial calculation suggested 617 informative
+answers for 80% power. This leaves a serious rival. If baseline risks
+are very different across contexts or adapt after each outcome, the
+balanced experiment may understate the best power.
+
+Test this rival separately. Let the conditional five-click odds
+ratio between two laws, given a common history at each informative
+response, lie between 9/11 and 11/9. This includes .50 to .55 and
+.50 to .45. It is a different restriction from a constant five-point
+shift at every baseline. Permit arbitrary baseline risk, either sign,
+adaptation, early stopping, shared randomization and a test informed of
+both laws. All other transitions have the same conditional law. Bound
+the power of any size .05 test through the convex function V(t), the
+supremum of power minus t times size. Each step takes an average of
+continuation values at thresholds of mean t whose ratio is at most
+11/9. Enclose the maximizing chord on a geometric grid, using outward
+integer arithmetic and safe boundary values. Compare the upper bound
+to .80, try a finer grid when needed, and check against a second
+implementation, the balanced lower bound and elementary cases.
+Report the unsuccessful alternative too if the bound does not decide.
+Separate this post-count extension from the initial benchmark.
