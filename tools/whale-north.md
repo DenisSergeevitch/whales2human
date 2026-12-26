@@ -103,7 +103,7 @@ On the side towards which the true vertical leans every ship comes in too low, o
 | leaning as the ships say | 1.03° | 3.2° | 10.2° | 25 m |
 | leaning the opposite way | 2.15° | 4.5° | 22.3° | 120 m |
 
-- **So the heights of whales at `HAT2018-381` are wrong in our tables,** most of all on the side towards which it leans and on the opposite one. We do not know the lean well enough to make them anew. North there moves by about a degree.
+- **So the heights of whales at `HAT2018-381` are wrong in our tables,** by 4 to 6 degrees in the middle case, most of all on the side towards which it leans and on the opposite one. Bearings hardly suffer: 0.4 to 0.6 degrees, and less than 1.5 in 95% of the minutes ([output](../experiments/whale-minutes/ships-lean-whales.txt)). We found no published study that uses its heights. The lean is not known well enough to make the tables anew. North there moves by about a degree.
 - **Close ships alone cannot tell.** They fit an upright recorder too, if its place is wrong by some 50 m. This page said before that close ships speak against a lean there. That was wrong.
 - **On a slope ships see a lean too.** Off Cape Hatteras and at Virginia Canyons the floor slopes by 4 to 5 degrees and rises towards 292 to 312 from north. There four other recorders come out with a lean of 4 to 8 degrees, and true up lies towards 260 to 304, which is uphill. A lander that stands square on the slope would do that. But sound on its way up a slope gets steeper as well. We cannot tell the two apart.
 - **Two more may lean:** `JAX2020-495` by 7.5 ± 3.0 and `JAX2017-504` by 5.6 ± 1.7. Our tables have them upright, and nothing else has checked this yet.

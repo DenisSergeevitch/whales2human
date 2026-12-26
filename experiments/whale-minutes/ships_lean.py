@@ -3,6 +3,7 @@
   python3 ships_lean.py [FOLDER]     FOLDER holds ships-heard.csv.gz, ships-passed.csv.gz, recorders.csv and, if a recorder moved, moved.csv. Without it: the 32 recorders of this folder
   python3 ships_lean.py slope        how the sea floor slopes at each recorder, from GEBCO, to ships-slope.csv
   python3 ships_lean.py try RECORDER LEAN TOWARD [LEAN TOWARD ...]    how well do ships fit with this lean? The fit of ships.py, which looks at bearings only, and then the heights
+  python3 ships_lean.py whales RECORDER LEAN TOWARD [...]             how far would the bearings and heights of whales in minutes/ move, if an upright recorder leaned like this?
 
 How high the sound of a ship comes in depends on its distance. What goes round with its bearing is the lean: on one side ships seem too low, on the other too high. We fit both at
 once: four heights for ships at 0.7, 2, 6 and 25 times the depth of the recorder, with straight lines between them, and the vertical. The error comes from leaving out one ship after
@@ -153,12 +154,30 @@ def attempt(recorder, tries):
         )
 
 
+def whales(recorder, tries):
+    """Bearings against a new zero, because north is fitted anew too"""
+    with gzip.open(HERE / "minutes" / f"{recorder}.csv.gz", "rt") as f:
+        b, h = np.array([(float(r["bearing"]), float(r["height"])) for r in csv.DictReader(f) if r["bearing"] and r["height"]]).T
+    ray = np.stack([np.cos(np.radians(h)) * np.cos(np.radians(b)), np.cos(np.radians(h)) * np.sin(np.radians(b)), np.sin(np.radians(h))], 1)
+    for lean, toward in tries:
+        up = vertical(lean, toward)
+        x = np.array([1, 0, 0]) - up[0] * up
+        x /= np.linalg.norm(x)
+        turned = np.arctan2(ray @ np.cross(up, x), ray @ x) - np.radians(b)
+        bearing, height = np.abs(np.degrees(np.angle(np.exp(1j * (turned - np.angle(np.exp(1j * turned).mean())))))), np.degrees(np.arcsin(ray @ up))
+        print(
+            f"{recorder} leaning by {lean:g} toward {toward:g}, {len(b)} minutes of whales: bearings move by {np.median(bearing):.1f} in the middle, 95% by less than",
+            f"{np.percentile(bearing, 95):.1f}. Heights by {np.median(np.abs(height - h)):.1f}, 95% by less than {np.percentile(np.abs(height - h), 95):.1f}.",
+            f"More than 5 degrees below the horizon are {(height < -5).mean():.0%}, not {(h < -5).mean():.0%}",
+        )
+
+
 if __name__ == "__main__":
     what, *rest = sys.argv[1:] or [""]
     if what == "slope":
         slope()
-    elif what == "try":
+    elif what in ("try", "whales"):
         numbers = list(map(float, rest[1:]))
-        attempt(rest[0], list(zip(numbers[::2], numbers[1::2], strict=True)))
+        (attempt if what == "try" else whales)(rest[0], list(zip(numbers[::2], numbers[1::2], strict=True)))
     else:
         every(pathlib.Path(what) if what else HERE)
