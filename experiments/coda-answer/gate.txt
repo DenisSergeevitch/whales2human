@@ -1,0 +1,30 @@
+Moved moments only. 106 recordings, 280 rows, 26 encounters
+silent  228.2 cases in 20 encounters, 20 or more in 4; largest 20180910 48, 20181129 44, 20191003 28, 20190416 27; after callers with pulses 165; usual +0.164, SD of the moves 0.0242; limit 0.100
+pace     49.6 cases in 14 encounters, 20 or more in 0; largest 20180910 14, 20190416 6, 20181129 6, 20191031 4; after callers with pulses 32; usual -0.007, SD of the moves 0.0162; limit 0.060
+head    208.9 cases in 19 encounters, 20 or more in 4; largest 20180910 45, 20181129 40, 20191003 26, 20190416 24; after callers with pulses 151; usual +2.406, SD of the moves 0.1605; limit 0.700
+course   97.7 cases in 16 encounters, 20 or more in 1; largest 20180910 22, 20181129 17, 20190416 9, 20190826 8; after callers with pulses 71; usual +0.017, SD of the moves 0.0593; limit 0.233
+pause   228.2 cases in 20 encounters, 20 or more in 4; largest 20180910 48, 20181129 44, 20191003 28, 20190416 27; after callers with pulses 165; usual +0.123, SD of the moves 0.0217
+If nothing happens, one of the four corrected p is .05 or less at 4.6% of 999 moves
+
+Planted answers, 200 tries each, p counted four times. Callers known by the place only are real in 62%
+                                                      on average | a change is read | and its interval leaves out 0 | no change larger than the limit | a change, callers with pulses alone
+  silent 0% of listeners fall silent for 4 to 30 s        -0.002 |   1% |   0% |  88% |   2%
+  silent 5% of listeners fall silent for 4 to 30 s        +0.040 |  21% |  17% |  48% |  17%
+  silent 10% of listeners fall silent for 4 to 30 s       +0.080 |  71% |  60% |   6% |  62%
+  silent 15% of listeners fall silent for 4 to 30 s       +0.117 |  97% |  92% |   0% |  95%
+  head   0% of listeners 0 dB louder or fainter           -0.009 |   1% |   0% |  91% |   1%
+  head   5% of listeners 10 dB louder or fainter          +0.311 |  24% |  15% |  42% |  30%
+  head   10% of listeners 10 dB louder or fainter         +0.620 |  76% |  60% |   7% |  74%
+  head   10% of listeners 6 dB louder or fainter          +0.327 |  29% |  23% |  44% |  34%
+  head   20% of listeners 6 dB louder or fainter          +0.639 |  86% |  75% |   2% |  84%
+  pace   all listeners 0% slower                          -0.000 |   2% |   2% |  79% |   2%
+  pace   all listeners 3% slower                          +0.025 |  18% |  17% |  45% |  14%
+  pace   all listeners 4% slower                          +0.034 |  32% |  29% |  28% |  22%
+  pace   all listeners 5% slower                          +0.042 |  46% |  43% |  12% |  35%
+  pace   all listeners 6% slower                          +0.050 |  66% |  61% |   4% |  52%
+  pace   all listeners 8% slower                          +0.066 |  92% |  87% |   0% |  86%
+  course 0% of whales turn straight to the caller         +0.006 |   0% |   0% |  86% |   2%
+  course 10% of whales turn straight to the caller        +0.091 |  19% |  16% |  47% |  14%
+  course 20% of whales turn straight to the caller        +0.176 |  66% |  60% |  10% |  59%
+  course 25% of whales turn straight to the caller        +0.220 |  82% |  75% |   0% |  81%
+  course 30% of whales turn straight to the caller        +0.260 |  92% |  86% |   0% |  93%
