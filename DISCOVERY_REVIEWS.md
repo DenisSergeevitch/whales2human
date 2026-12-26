@@ -589,6 +589,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 in [#1762](https://github.com/DenisSergeevitch/whales2human/pull/1762). No discovery changed and the progress bar is unchanged. [Rhythms of three oceans](theories/current/rhythm-universals.md) often end with a long last gap in the Pacific and the Mediterranean, not in the usual calls of the Caribbean clan EC1 (corrected after review). Separate shared rhythms are not shown, though the frozen rule passed. Hunting clicks also end with a late last click, by about 6%.*
 
+*Reviewed 2026-12-23 in [#1960](https://github.com/DenisSergeevitch/whales2human/pull/1960) by @SeiOkami. No discovery changed. The [S01/S19A boundary audit](experiments/within-rhythm-boundary-s25/checks.md) was corrected on 2026-12-24. Full S19A marks reveal 13 fused S01 openings, all outside the scored trials. Pairing the original trials by onset and intervals recovers 96 of 97 S01 trials and favors Repeat over Copy. With full marks, 97 paired trials give a small advantage to Copy. Changed-boundary effects remain unresolved.*
+
 2026-12-24 · @SeiOkami · [#2491](https://github.com/DenisSergeevitch/whales2human/pull/2491) · No discovery changed. The [active sonar audit](experiments/donor-timing-sonar/README.md) removed 135 forecasts and preserved the negative named-donor result on the reused 2005 trio.
 
 *Reviewed 2026-12-23 in [#2356](https://github.com/DenisSergeevitch/whales2human/pull/2356). No discovery changed. [Morse timing across three codas](theories/failed/morse-timing.md) fits at most four mixed triples in 1,726 on reused data. A timing match cannot establish a message.*
