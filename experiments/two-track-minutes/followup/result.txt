@@ -1,0 +1,102 @@
+T-3063 | exploratory checks on the same recordings
+Counts are minutes. Before = before 2019-11-05 UTC. After includes that date.
+group windows A full early late swap +10 -10 early_and_full late_and_full same_ID
+all 570 228 143 114 94 0 0 0 110 91 80
+before 426 166 101 80 69 0 0 0 76 66 59
+after 144 62 42 34 25 0 0 0 34 25 21
+sperm 459 222 138 109 90 0 0 0 105 87 76
+pilot_zero 555 228 143 114 94 0 0 0 110 91 80
+pilot_na 15 0 0 0 0 0 0 0 0 0 0
+pilot_yes 0 0 0 0 0 0 0 0 0 0 0
+20191028 30 10 6 4 3 0 0 0 4 3 3
+20191029 63 0 0 0 0 0 0 0 0 0 0
+20191030 57 35 22 19 17 0 0 0 19 17 16
+20191031 54 30 14 12 10 0 0 0 11 9 6
+20191101 42 20 11 9 8 0 0 0 9 8 8
+20191102 114 67 45 33 28 0 0 0 30 26 23
+20191103 9 0 0 0 0 0 0 0 0 0 0
+20191104 57 4 3 3 3 0 0 0 3 3 3
+20191105 57 33 24 19 13 0 0 0 19 13 10
+20191106 39 23 13 10 8 0 0 0 10 8 7
+20191108 3 0 0 0 0 0 0 0 0 0 0
+20191109 3 0 0 0 0 0 0 0 0 0 0
+20191110 18 0 0 0 0 0 0 0 0 0 0
+20191111 15 6 5 5 4 0 0 0 5 4 4
+20191112 9 0 0 0 0 0 0 0 0 0 0
+
+Multiple eligible quartets: full 64 early 42
+group common real sham cone_coverage cone3 cone5 cone10 joint5 joint10 depths range eligible order same_sign swapped
+all 141 128 1 137 137 137 108 73 56 46 38 17 16 17 0
+before 99 91 1 97 97 97 79 53 43 35 27 15 14 15 0
+after 42 37 0 40 40 40 29 20 13 11 11 2 2 2 0
+sperm 136 123 1 132 132 132 104 69 53 45 37 17 16 17 0
+pilot_zero 141 128 1 137 137 137 108 73 56 46 38 17 16 17 0
+pilot_na 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+pilot_yes 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+20191028 6 5 0 6 6 6 2 2 2 2 0 0 0 0 0
+20191029 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+20191030 22 19 0 22 22 22 19 13 10 10 9 7 7 7 0
+20191031 14 14 1 13 13 13 12 6 6 7 7 3 2 3 0
+20191101 10 10 0 10 10 10 10 8 8 3 2 0 0 0 0
+20191102 45 42 0 44 44 44 36 23 17 13 9 5 5 5 0
+20191103 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+20191104 2 1 0 2 2 2 0 1 0 0 0 0 0 0 0
+20191105 24 20 0 22 22 22 17 10 8 7 7 2 2 2 0
+20191106 13 12 0 13 13 13 8 6 2 3 3 0 0 0 0
+20191108 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+20191109 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+20191110 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+20191111 5 5 0 5 5 5 4 4 3 1 1 0 0 0 0
+20191112 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+Units: minutes, distinct recording pairs, UTC days
+cand 228 83 9
+full 143 60 9
+early 114 54 9
+late 94 50 9
+same 80 46 9
+paired 141 60 9
+delta 128 57 9
+cone5 137 59 9
+triple 73 43 9
+triple10 56 35 8
+deep 17 12 4
+order 16 11 4
+Distinct sets of tracks within each recording pair
+groups 72
+ipiAvailable 4
+ipi30 0
+swapIpi30 0
+ipi50 0
+swapIpi50 0
+ipiClose 4
+joint10_unique 31 20 7
+depthIntersection 8 4 3
+priority 3 2 2
+outlier280 2 1 1
+
+Post-score geometry. Coordinate distance 89.037 m. All-date fit 259.425 m.
+test_date n training_m then pooled median absolute error (ms) / within 10 ms
+Models in order: fitted, fixed 89 m, reversed sign, zero
+20191028 6 257.564 16.772/0 52.282/0 122.384/0 70.845/0
+20191030 22 258.865 6.196/17 39.948/4 132.009/3 64.493/4
+20191031 14 258.075 3.517/9 83.056/0 253.306/0 126.713/0
+20191101 10 229.847 58.067/0 187.989/0 481.645/0 269.957/0
+20191102 45 258.410 9.629/24 45.610/1 127.857/0 67.085/1
+20191104 2 259.479 0.692/2 2.312/2 8.454/1 3.881/2
+20191105 24 281.005 4.079/19 65.683/0 143.136/0 86.311/0
+20191106 13 257.388 11.311/6 43.586/0 118.503/0 62.835/0
+20191111 5 258.142 7.497/5 56.337/0 155.426/0 81.742/0
+total 141 - 7.986/82 52.031/7 139.482/4 72.088/7
+over_89m_plus_0ms 34
+over_89m_plus_10ms 32
+over_250m_plus_0ms 5
+over_250m_plus_10ms 5
+over_280m_plus_0ms 2
+over_280m_plus_10ms 2
+Leave-one-date-out range of fractions. Omit dates with no denominator.
+late early 0.8105 to 0.8526
+pairedDelta paired 0.8958 to 0.9231
+pairedSham paired 0.0000 to 0.0104
+triple full 0.4924 to 0.5294
+order deep 0.9000 to 1.0000
