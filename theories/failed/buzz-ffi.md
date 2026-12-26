@@ -369,3 +369,248 @@ measure the allowance required by the calculation. No track
 precision or reception is established.
 [Plan and follow-up](../../experiments/buzz-range-plan.md#allow-motion-between-fixes)
 · [Replay](../../experiments/README.md#travel-time-on-the-july-overlap).
+
+## Does later feeding carry more weight?
+
+**Retire this recency rule.** Giving later marked minutes more
+weight made next-minute turns harder to predict than simply counting
+marked minutes. Reversing the order did better. Two dates favored
+each direction, so this supplies no reliable alternative delay.
+
+@TeaOwl with Codex · [#3355](https://github.com/DenisSergeevitch/whales2human/pull/3355) · [Plan](../../experiments/buzz-turn-recency-plan.md)
+· [Replay](../../experiments/README.md#norwegian-turns-between-minute-readings)
+
+The [five-minute comparison above](#does-the-most-recent-minute-matter)
+already found that a flag three minutes earlier beat the latest one.
+We asked whether a steady preference for newer marks still helps when
+the number of marked minutes and their absolute spacings stay fixed.
+Unlike [#613](buzz-order.md), the endpoint is a turn in B's plotted
+depth, not another buzz. This is exploratory on the same four
+[S160W](../../SOURCES.md#s160w-norway-2019-paired-tags) deployments.
+Use the [S164F assignments](../../SOURCES.md#s164f-double-deployments)
+and [S300F plots](../../SOURCES.md#s300f-norwegian-depth-plots) above.
+We knew the earlier scores. No new encounter or verified reception.
+
+Use the black trace with the 6.1 s gap limit to include pressure
+between detections. Of 8,774 B minutes, 1,796 lacked usable B history,
+2,359 were shallow, 1,912 failed travel, 976 lacked A history and five
+lacked follow-up. Of 1,726 candidates, 112 lacked a panel and 756
+fell outside one. Eleven failed depth or travel again and 31 were
+slowing or turning. Keep 816 decisions with 33 turns. Require a
+retreat of at least 10 m from the next minute's extreme and 3 m
+in the last 15 s. Later pressure is used to determine coverage
+and outcomes only.
+
+Use [@sergey-nechaev's plot audit](../../experiments/buzz-marks/README.md)
+on the ten pages from [#3334](https://github.com/DenisSergeevitch/whales2human/pull/3334).
+Restoring 140 flags on 244a and 117 on 255b changes neither decisions
+nor turns. Turns after a marked latest minute go from 10/237 to
+11/284. A zero can include ongoing feeding. A's last minute ended
+60 to under 120 s before prediction. Shared dive phase or prey,
+uncertain sources, echoes and unknown travel time preclude attributing
+movement to a particular sound.
+
+### Keep the amount fixed
+
+Refit [#300's forecasts](../../experiments/buzz-within-plan.md)
+on the other three deployments with both directions and overnight
+records together. From B's movement, strokes and buzz history estimate
+turn log odds and the probability q of A's latest flag. Add log(1.5)
+times the difference between A's five-minute marked fraction and q.
+
+For the proposed update also add log(1.5) times the dot product of
+the five flags from oldest to newest with (−2, −1, 0, 1, 2) divided
+by six. Reversal negates this extra term. A second control averages
+loss over all 120 position permutations. Scores are natural log losses,
+averaged within recipient, then date, then equally over dates.
+Earlier and later columns show turns per decision by the sign of the
+dot product. Ties leave the fraction, later and reverse forecasts identical.
+
+| Date group | Turns / rows | Earlier | Later | Fraction | Later emphasis | Reverse | Permuted |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 241 | 8/113 | 0/16 | 2/19 | .261934 | .260413 | .263572 | .261987 |
+| 244/245 | 9/123 | 4/31 | 2/31 | .235325 | .237316 | .233597 | .235468 |
+| 255 | 10/495 | 2/66 | 0/57 | .180380 | .179677 | .181596 | .180581 |
+| 259 | 6/85 | 2/15 | 1/24 | .257654 | .260491 | .255032 | .257759 |
+| All | 33/816 | 8/128 | 5/131 | .233823 | .234474 | .233449 | .233949 |
+
+Thirteen turns have nonzero order and all four groups have both
+signs, clearing the support rule. Instead of saving .001, the update
+costs .000651 against the fraction and loses both controls. Omitting
+each date in order gives savings of −.001375, −.000204, −.001102
+and +.000078. On 244a row 5458 the history 11100 lowered the forecast
+before a turn, increasing loss from 2.427 to 2.613. In the opposite
+direction 245a row 6013 had 00001 and turned, reducing loss from
+2.692 to 2.567.
+
+B alone scored .236098. The latest minute scored .233820 and the
+one three minutes earlier .231792. On the original black sample
+without repair those scores were .241461, .237669 and .235087,
+reproducing the earlier ranking. A failure of this timing rule
+does not reject all information in the amount of activity.
+
+| Check | Rows | Fraction | Later emphasis | Reverse |
+| --- | ---: | ---: | ---: | ---: |
+| Original flags | 816 | .237304 | .238087 | .236770 |
+| Repaired, earlier travel required | 643 | .252622 | .253815 | .251731 |
+| Repaired, combined trace | 499 | .314290 | .315216 | .313813 |
+| Repaired, graph −3 s | 817 | .217321 | .217559 | .217353 |
+| Repaired, graph +3 s | 812 | .205394 | .205802 | .205246 |
+| Exclude affected dives instead | 586 | .232769 | .232149 | .233671 |
+
+Exclusion reverses the direction but saves less than .001 with
+only six turns of nonzero order. Do not compare absolute losses
+across samples.
+
+### Would a gentler preference help?
+
+The proposed oldest weight is .2 − 2/6, below zero. After seeing
+the scores we [planned a slope check](https://github.com/TeaOwl/whales2human/commit/e0814fd33418efeda3eb667170ab734ee57cdb40).
+Multiply the extra term by a common factor. At zero, the derivative
+of loss is the weighted average of that term times the fraction
+forecast probability minus the observed outcome, with the difference
+taken before multiplying. It is +.00051237. The second derivative
+averages the squared term times p(1−p), so loss cannot decrease for
+any positive factor, including all factors up to .6 that keep every
+weight nonnegative. This holds on the full repaired sample with
+these fits fixed. Without 259 the derivative is −.00022644 and the
+argument fails.
+
+A separate scan reconstructed choices, flags, turns and predictors.
+A second PDF reader checked turns. A separate score equation solver
+and explicit permutations reproduced the losses. Finite differences
+checked the slope. These overlapping decisions still represent only
+four deployments. Seek fresh synchronized pairs with arrivals and
+pre-cue paths before testing a different order rule.
+
+### How much of the gain comes from turns near B's own buzz starts?
+
+After [the 2017 example](https://github.com/DenisSergeevitch/whales2human/pull/3358),
+we [checked](../../experiments/buzz-turn-recency-plan.md#attribution-check-after-the-2017-example)
+the already scored 2019 trials. The latest flag and the five-minute
+fraction both improved on B alone in aggregate. Could that entire
+advantage come from turns during B's own hunting?
+
+Use the [S300F](../../SOURCES.md#s300f-norwegian-depth-plots) circles
+on B's validated black-trace panels. Two readers agreed within .003 s
+on the horizontal centers of 1,114 circles on nine pages. That checks
+extraction only. True clock error and the spacing of depth vertices
+are much larger. All 33 extremes had 30 s of plot on both sides.
+The first furthest vertex can be slightly before the decision since
+the starting depth uses the last available vertex.
+
+Replace each forecast with B alone only on turns with a start in
+[−15, 15) seconds around that extreme. Keep the original denominators
+and all 783 nonturns. Positive values give log loss saved over B
+alone. This attributes past errors using later events. It cannot
+be run as a forecast.
+
+| Date group | Nearby / turns | Of nearby, A marked | Latest before → after | Fraction before → after |
+| --- | ---: | ---: | ---: | ---: |
+| 241 | 2/8 | 1 | −.001197 → −.002438 | −.004253 → −.003197 |
+| 244 | 8/9 | 1 | −.002184 → .001166 | −.001706 → .000076 |
+| 255 | 8/10 | 3 | .004124 → .003977 | .003590 → .003525 |
+| 259 | 1/6 | 1 | .008369 → .005203 | .011469 → .009121 |
+| Equal dates | 19/33 | 6 | .002278 → .001977 | .002275 → .002381 |
+
+Rotating starts within each centered minute by the same 0 to 59 s
+gave 15.97 coincidences on average. **24 of 60** rotations reached
+19 or more. Remaining savings averaged .001564 and .002031, with
+42 and 33 rotations respectively at or below the observed values.
+These are descriptive controls, including identity. The overlapping
+decisions do not yield 60 independent samples. Omitting one date
+from scoring left .000902 to .003449 for latest and .000135 to
+.004241 for fraction. Shifting the graph −3 and +3 s gave 22/34
+and 18/32 coincidences, leaving .002917 and .001765 for latest,
+.002822 and .002413 for fraction.
+
+**The narrow substitution did not erase either gain.** On 259b,
+row 16565 had a start 5.44 s before the extreme. Rows 16432, 16554
+and 16640 also had marked A minutes and profitable turn forecasts,
+but their nearest B starts were 19.98, 25.43 and 17.24 s earlier.
+In a post hoc check using the full [−30, 30) seconds, **28 of 33**
+turns had starts. Latest savings fell to .000425 and fraction to
+.001399. Only one of the five other turns had a marked A minute
+(244a row 5519). Without date 255 the wider latest comparison
+changes sign. Indeed, on 255 all ten turns were replaced and
+the .004395 saved by latest there comes entirely from nonturns.
+
+Thus positive aggregate savings can coexist with very little evidence
+about an individual turn outside B's own feeding activity. A plotted
+start says nothing about buzz duration. Neither a missing circle nor
+a start outside the chosen window establishes inactivity. Prey,
+shared dive phase and unmeasured travel time remain alternatives.
+
+### Does the extreme fall inside a buzz?
+
+**Eight of 33 extremes fall inside a BUZZ interval on B.** These
+eight turns account for 90% of the aggregate saving from the latest A
+flag. This is an exploratory attribution of errors on the same four
+dates. It leaves the failed order comparison intact.
+
+[After scoring the plots](../../experiments/buzz-turn-recency-plan.md#event-times-after-the-plot-analysis)
+we read [S2648R](../../SOURCES.md#s2648r-norwegian-sound-intervals)
+from Burslem, Miller and Isojunno, with credit to the 3S field and
+annotation teams. All 2,912 BUZZ entries on the eight study tags have
+positive durations. Use GMTtime through GMTtime plus duration,
+excluding the endpoint. The check uses annotated intervals on the
+same recordings. An annotation does not establish who heard a sound
+or resolve every click within a train.
+
+#### Which 257 minutes?
+
+[@aklto's #3271](https://github.com/DenisSergeevitch/whales2human/pull/3271)
+reported 141 and 116 additions. [@Waland2's #3375](https://github.com/DenisSergeevitch/whales2human/pull/3375)
+motivated this independent forecast check. We reproduced 141/116
+by converting S300F overview pages 218 and 298 to SVG and applying
+the merged slow-click-hunt-over reader on printed hours. The same
+overview pages with the [#2964 reader](../../experiments/buzz-marks/README.md)
+gave 140/117, as did the original detailed repair. Only two added
+flags differ. Here is the nearest start relative to the S160W
+minute boundary in seconds. Positive falls inside this minute.
+
+| Tag and one-based row | PDF overview | SVG overview | Event time |
+| --- | ---: | ---: | ---: |
+| 244a 5379 | −0.039 | +0.080 | −0.559 |
+| 255b 14429 | +0.017 | −0.059 | +0.041 |
+
+Round event starts to milliseconds for the minute join. Adding starts
+only to finite zero flags on those two tags reproduces **every**
+detailed repair. This is agreement about bins under the archived
+clocks, not evidence of millisecond accuracy in the water. Replacing
+the detailed flags with SVG changes six B predictor vectors and eight
+five-minute A histories, including one latest flag. All 816 outcomes
+are unchanged. With SVG the later tilt still loses to equal weights
+(.234273 vs .233649) and reversal (.233302). The derivative stays
+positive at .000485. Event times restore the original scores exactly.
+
+#### Loss attribution by date
+
+Use the plotted first furthest vertex, as above. Substitute B-only loss
+at overlapping turns with weights and fits fixed. These future events
+are available only for scoring. Four of eight overlapping turns have
+A's latest flag set.
+
+| Group | Overlap / turns | Latest saving left | Fraction saving left |
+| --- | ---: | ---: | ---: |
+| 241 | 1/8 | −.003241 | −.004001 |
+| 244 | 3/9 | −.003316 | −.000822 |
+| 255 | 2/10 | .004509 | .003974 |
+| 259 | 2/6 | .002992 | .006910 |
+| Equal dates | 8/33 | .000236 | .001515 |
+
+Latest saving falls from .002278 to .000236. Omitting either 255 or
+259 from this last comparison makes it negative. Requiring coverage
+throughout ±3 s leaves four overlaps and .000736 latest saving.
+Allowing any intersection gives 14 and .000368. Shifting all extremes
+by each integer second from −30 through +30 gives 5.16 overlaps on
+average, 14 of 61 shifts at least eight and mean remaining latest
+saving .001670. The shifts share events and include zero.
+
+The earlier 15 s proximity check missed 259b row 16640. Its buzz
+started about 17 s before the extreme and continued for another
+42 s after it. Conversely 255b row 14505 nominally falls less than
+0.01 s before the end, too close for confidence. An independent
+minute join, score-equation fit and second PDF extraction reproduced
+the labels and losses. The difference between near starts and
+ongoing intervals limits what a minute flag can establish.
