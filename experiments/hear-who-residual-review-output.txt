@@ -1,0 +1,26 @@
+POST HOC after independent review: unit = recording-file pair.
+('sw090a', 'sw090b') excerpt pairs 20 file pairs 5
+('sw091a', 'sw091b') excerpt pairs 7 file pairs 2
+('sw078a', 'sw078c') excerpt pairs 4 file pairs 1
+('sw119a', 'sw119b') excerpt pairs 8 file pairs 1
+Frozen OLS tau 2.0: decided 29 agree 27 (0.931), file pairs 4 (majority agree 4), file-pair bootstrap 0.826-1.000, exact flip p 1/16 = 0.062, dates {'01-04-2015': 16, '19-03-2015': 8, '29-04-2014': 5}
+    ('sw078a', 'sw078c', 'sw078a001', 'sw078c001') agree 7 of 8
+    ('sw091a', 'sw091b', 'sw091a002', 'sw091b001') agree 1 of 1
+    ('sw091a', 'sw091b', 'sw091a003', 'sw091b002') agree 15 of 15
+    ('sw119a', 'sw119b', 'sw119a001', 'sw119b001') agree 4 of 5
+OLS tau 1.5: decided 31 agree 29 (0.935), file pairs 4 (majority agree 4), file-pair bootstrap 0.826-1.000, exact flip p 1/16 = 0.062, dates {'01-04-2015': 18, '19-03-2015': 8, '29-04-2014': 5}
+    ('sw078a', 'sw078c', 'sw078a001', 'sw078c001') agree 7 of 8
+    ('sw091a', 'sw091b', 'sw091a002', 'sw091b001') agree 2 of 2
+    ('sw091a', 'sw091b', 'sw091a003', 'sw091b002') agree 16 of 16
+    ('sw119a', 'sw119b', 'sw119a001', 'sw119b001') agree 4 of 5
+Interpolated tau 2.0: decided 34 agree 30 (0.882), file pairs 4 (majority agree 4), file-pair bootstrap 0.692-1.000, exact flip p 1/16 = 0.062, dates {'01-04-2015': 17, '19-03-2015': 5, '29-04-2014': 12}
+    ('sw078a', 'sw078c', 'sw078a001', 'sw078c001') agree 5 of 5
+    ('sw091a', 'sw091b', 'sw091a002', 'sw091b001') agree 1 of 1
+    ('sw091a', 'sw091b', 'sw091a003', 'sw091b002') agree 16 of 16
+    ('sw119a', 'sw119b', 'sw119a001', 'sw119b001') agree 8 of 12
+Theil-Sen tau 2.0: decided 30 agree 28 (0.933), file pairs 4 (majority agree 4), file-pair bootstrap 0.846-1.000, exact flip p 1/16 = 0.062, dates {'01-04-2015': 16, '19-03-2015': 8, '29-04-2014': 6}
+    ('sw078a', 'sw078c', 'sw078a001', 'sw078c001') agree 7 of 8
+    ('sw091a', 'sw091b', 'sw091a002', 'sw091b001') agree 1 of 1
+    ('sw091a', 'sw091b', 'sw091a003', 'sw091b002') agree 15 of 15
+    ('sw119a', 'sw119b', 'sw119a001', 'sw119b001') agree 5 of 6
+held-out single credits 84 matched 144
