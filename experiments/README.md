@@ -58489,6 +58489,7 @@ python3 -I experiments/datacite_residual/enumerate.py --raw DATA/datacite-residu
 python3 -I experiments/datacite_residual/residual.py --records DATA/datacite-residual/records.jsonl --repo-commit 020107111 --data-dir DATA --out experiments/datacite_residual/out
 python3 -I experiments/datacite_residual/codetect.py --blackwell DATA/S-NARWHAL-SOUNDPROD/blackwell2018.txt --ames-dir DATA/S-NARWHAL-CALLS --out experiments/datacite_residual/out/codetect.json
 python3 -I experiments/datacite_residual/blackwell_check.py --blackwell DATA/S-NARWHAL-SOUNDPROD/blackwell2018.txt --ames-dir DATA/S-NARWHAL-CALLS --out experiments/datacite_residual/out/blackwell_check.json
+python3 -I experiments/datacite_residual/review_fix.py --blackwell DATA/S-NARWHAL-SOUNDPROD/blackwell2018.txt --ames-dir DATA/S-NARWHAL-CALLS --out experiments/datacite_residual/out/review_fix.json   # post hoc after review
 ```
 
 Expect 657 records, 144 already seen, 513 residual, 111 candidates and 37 strict candidates (on 2026-12-26). For Eistla's own calls to Balder, expect a best match of 4 against a null 99th percentile of 9, and `codetection_shown: false` for every pair. The hand screen of the 37 records is a manual step, recorded in the result table.
