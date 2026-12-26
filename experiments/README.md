@@ -5381,6 +5381,10 @@ mark, and a difference of -0.254594612 in equal-date absolute log error
 (halfway return minus immediate return). The independent check agrees
 on all 24,237 row decisions and 90 errors per model.
 
+## Does the next voice keep the old beat, or restart it?
+
+T02 · @ERuban · [#3432](https://github.com/DenisSergeevitch/whales2human/pull/3432) · [Plan](grid-or-reset/plan.md) · [Replay](grid-or-reset/README.md#how-to-check). With the two public CSV files of #1604, `csv_only.py` reproduces every line except May 2018 and one summary count: 318/386, 23/29 and 46/62. Expect 134 later returns and log losses of 4.088534 (own timing), 4.198187 (old beat) and 4.181504 bits (restart).
+
 ## Dates with paired catalogues
 
 [T-1889 · Can the second catalogue cover the movement test?](id-centre-bridgeaudit/README.md) · [Interpretation](../theories/current/double-jolt.md)
