@@ -1,0 +1,112 @@
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+[build_intervals] 1580 candidate wearer rows: retained 1002, no follow-up 50, origin blocked 6, unknown end 2, duplicate flag 363, focal unknown 157
+[build_intervals] 1002 intervals, 959 events
+home waits events tags dates clusters O E 1002 959 20 14 79 262 135.903082
+[load] 3933 rows, 23 tags, 14 dates
+home N short-only long-only net mean
+01-04-2015 6 2 2 0 +0.000000
+02-03-2015 100 17 17 0 +0.000000
+07-04-2015 2 0 0 0 +0.000000
+10-04-2015 5 0 1 -1 -0.200000
+12-04-2016 15 1 4 -3 -0.200000
+12-05-2016 6 0 2 -2 -0.333333
+16-04-2014 20 2 4 -2 -0.100000
+19-03-2015 22 6 2 4 +0.181818
+24-04-2014 2 0 0 0 +0.000000
+24-04-2016 2 1 0 1 +0.500000
+26-03-2015 50 9 12 -3 -0.060000
+31-03-2015 15 2 3 -1 -0.066667
+full 871 101 164 -63 -0.072331
+omitted 245 40 47 -7 -0.028571
+omitted >=1s 240 37 46 -9 -0.037500
+omitted buffer 245 26 45 -19 -0.077551
+omitted screen 245 37 46 -9 -0.036735
+same REC Bout full 799 92 153 -61 -0.076345
+same REC Bout omitted 177 33 37 -4 -0.022599
+max disjoint and gain bounds 153 -0.11111111 +0.03921569
+[load] 27 worksheets, 758 rows
+[flag_duplicates] 2 rows flagged, 1 wearer rows
+[build_intervals] 517 candidate wearer rows: retained 258, no follow-up 14, duplicate flag 1, own overlap 1, focal unknown 243
+[build_intervals] 258 intervals, 248 events
+may waits events tags dates clusters O E 258 248 3 2 24 53 28.141110
+[load] 27 worksheets, 758 rows
+full one sheet deleted, net range 8 17
+omitted one sheet deleted, net range 15 20
+may N short-only long-only net mean
+20-05-2018 42 12 2 10 +0.238095
+23-05-2018 47 10 0 10 +0.212766
+full 223 32 19 13 +0.058296
+full sw140a_Coda_15 5 2 1 1 +0.200000
+full sw140a_Coda_16 10 0 0 0 +0.000000
+full sw140a_Coda_2 10 1 1 0 +0.000000
+full sw140a_Coda_3 3 0 0 0 +0.000000
+full sw140b_Coda_11 16 5 2 3 +0.187500
+full sw140b_Coda_12 16 1 1 0 +0.000000
+full sw140b_Coda_13 9 4 1 3 +0.333333
+full sw140b_Coda_14 8 0 0 0 +0.000000
+full sw140b_Coda_25 31 5 9 -4 -0.129032
+full sw140b_Coda_27 22 1 1 0 +0.000000
+full sw143a_Coda_1 6 0 0 0 +0.000000
+full sw143a_Coda_2 12 0 0 0 +0.000000
+full sw143a_Coda_3 17 0 0 0 +0.000000
+full sw143a_Coda_4 2 1 0 1 +0.500000
+full sw143a_Coda_5 8 1 0 1 +0.125000
+full sw143a_Coda_6 5 0 0 0 +0.000000
+full sw143a_Coda_7 24 4 1 3 +0.125000
+full sw143a_Coda_8 18 7 2 5 +0.277778
+full sw143a_Coda_9 1 0 0 0 +0.000000
+omitted 89 22 2 20 +0.224719
+omitted >=1s 74 20 2 18 +0.243243
+omitted buffer 89 19 2 17 +0.191011
+omitted screen 89 22 2 20 +0.224719
+omitted sw140a_Coda_15 3 1 0 1 +0.333333
+omitted sw140a_Coda_16 4 0 0 0 +0.000000
+omitted sw140a_Coda_2 3 0 0 0 +0.000000
+omitted sw140a_Coda_3 2 0 0 0 +0.000000
+omitted sw140b_Coda_11 7 3 1 2 +0.285714
+omitted sw140b_Coda_12 3 1 0 1 +0.333333
+omitted sw140b_Coda_13 4 2 1 1 +0.250000
+omitted sw140b_Coda_14 2 0 0 0 +0.000000
+omitted sw140b_Coda_25 14 5 0 5 +0.357143
+omitted sw140b_Coda_27 0 0 0 0 -
+omitted sw143a_Coda_1 0 0 0 0 -
+omitted sw143a_Coda_2 9 0 0 0 +0.000000
+omitted sw143a_Coda_3 7 0 0 0 +0.000000
+omitted sw143a_Coda_4 0 0 0 0 -
+omitted sw143a_Coda_5 5 1 0 1 +0.200000
+omitted sw143a_Coda_6 0 0 0 0 -
+omitted sw143a_Coda_7 16 4 0 4 +0.250000
+omitted sw143a_Coda_8 10 5 0 5 +0.500000
+omitted sw143a_Coda_9 0 0 0 0 -
+max disjoint and gain bounds 51 +0.17647059 +0.25490196
+[load] 27 worksheets, 758 rows
+[flag_duplicates] 0 rows flagged, 0 wearer rows
+[build_intervals] 471 candidate wearer rows: retained 213, no follow-up 14, own overlap 1, focal unknown 243
+[build_intervals] 213 intervals, 206 events
+clean waits events tags dates clusters O E 213 206 3 2 21 47 23.441579
+[load] 27 worksheets, 758 rows
+clean N short-only long-only net mean
+20-05-2018 43 12 3 9 +0.209302
+23-05-2018 37 5 0 5 +0.135135
+full 184 24 17 7 +0.038043
+omitted 80 17 3 14 +0.175000
+omitted >=1s 67 15 3 12 +0.179104
+omitted buffer 80 16 3 13 +0.162500
+omitted screen 80 17 3 14 +0.175000
+max disjoint and gain bounds 47 +0.12765957 +0.19148936
+[load] 30 worksheets, 847 rows
+[flag_duplicates] 41 rows flagged, 29 wearer rows
+[build_intervals] 517 candidate wearer rows: duplicate flag 17, retained 244, no follow-up 12, own overlap 1, focal unknown 243
+[build_intervals] 244 intervals, 234 events
+views waits events tags dates clusters O E 244 234 3 2 22 51 27.537359
+[load] 27 worksheets, 758 rows
+views N short-only long-only net mean
+20-05-2018 35 11 2 9 +0.257143
+23-05-2018 47 10 0 10 +0.212766
+full 211 30 18 12 +0.056872
+omitted 82 21 2 19 +0.231707
+omitted >=1s 67 19 2 17 +0.253731
+omitted buffer 82 19 2 17 +0.207317
+omitted screen 82 21 2 19 +0.231707
+max disjoint and gain bounds 47 +0.19148936 +0.25531915
