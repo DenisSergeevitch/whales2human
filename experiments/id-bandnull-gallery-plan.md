@@ -1,0 +1,5 @@
+# Can an outside and a matched direction share the same history?
+
+The history test reports label totals. The [recovery in #3094](https://github.com/DenisSergeevitch/whales2human/pull/3094) locates quality failures in outside triples. Neither reports a within-gallery comparison. Freeze all complete outside triples from the twelve recovered cases and all stay/switch queries in the same history table. Use the exact ordered pair of reference row indices, without skipping any prior run, changing lookbacks, recombining galleries or relaxing quality. Count matches before and after the published 1.2 quality floor. Count individual reference reuse as a diagnostic only.
+
+For each complete outside gallery check whether its own query mechanically replaces a reference for any later nonoverlapping query and whether earlier matched directions used it. Compare reference and query quality coverage, separately for the same fields. Report structure and availability only, with no substitution of unmatched controls, thresholds, or new assignment scores. Derived local tables only.

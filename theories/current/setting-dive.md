@@ -66,7 +66,7 @@ The verdict of T-1560 itself [stays with the split](../../experiments/setting-di
 
 ## What else hangs on this rule of kinds
 
-*Seen afterwards.* The rule of T-1560 is not that of T-1866, but it has the same fault. It served in four earlier tests. We ran their programs again with quick calls of five clicks as a kind of their own and nothing else changed. **No verdict changes. One size does.**
+*Seen afterwards.* The rule of T-1560 is not that of T-1866, but it has the same fault. It served in four earlier tests. We ran their programs again with quick calls of five clicks as a kind of their own and nothing else changed. **No verdict changes. One size does.** *(Added on 25 December: this holds for this split. With all the listed types the answer of T-2265 is [open](../failed/memory-or-dive.md#correction-the-kinds-were-mixed). The first three verdicts below stay, and P2 of T-1530 falls to +.083 bits, or +.104 with the caller numbers mended too. With both mended T-1752 passes its old rule, +.050, p .040, a lead and not a finding, [T-3106](../../experiments/listed-types/README.md).)*
 
 | Test | Before | With the split |
 | --- | --- | --- |
