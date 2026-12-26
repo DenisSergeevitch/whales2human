@@ -10,6 +10,8 @@ A *coda* is a short sequence of clicks. Some studies group codas by count alone.
 
 ## Which prediction are you testing?
 
+At a later decision point, [T-3148](sixth-after-six.md) asks whether B continues after click five. Adding whether A reached six to B’s prefix and history reduced mean squared error by .000165 on seven reused dates, below the .005 target.
+
 | Prediction | What the comparison showed | What limits the answer |
 | --- | --- | --- |
 | B copies the opening | In [T-15](../failed/count-copy.md), B repeated its own count in 28 of 38 disagreements and matched A in six. | Only the first half-second counted. Whole calls could match even when their openings differed. |
@@ -21,6 +23,8 @@ A *coda* is a short sequence of clicks. Some studies group codas by count alone.
 | A’s type predicts a different type from B | [T-1533](../failed/content-test.md#results) found no clear association after accounting for habit and removing direct copies. Its 897 pairs came from 11 groups of nearby dates. May 2018 added 157 pairs in one group. | In [T-1994](../failed/content-loss.md#same-number-of-omissions-different-outcomes), 1,000 simulations yielded 932 detections of a planted rule under random loss and 610 when the same number of omissions targeted the shortest delays. That extreme case has no measured field rate. |
 
 **How much a "no" is worth** *(added 25 December 2026 in [#2806](https://github.com/DenisSergeevitch/whales2human/pull/2806))*. With an extra copied rhythm hidden in about every eleventh coda, 0 of 16 tests of this kind noticed it, among them T-251, T-252, T-298 and T-1111 ([T-2806](planted-answer.md)). A single "not shown" therefore says little about rare copying.
+
+For [two initiators and a third voice](third-coda.md), the next recorded type matched a sender in three of five returns after close starts and three of five after staggered starts. No comparison matching both sender counts, order and conversation had a return in both windows. [Selection can change which forms we record](../../experiments/third-coda/choice-results.md) even at equal calling rates.
 
 ## Two leads that still need a fair comparison
 

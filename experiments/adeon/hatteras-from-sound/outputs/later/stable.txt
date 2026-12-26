@@ -1,0 +1,17 @@
+first, all ours: +0.373 (-0.049 to +0.696) (-0.046 to +0.695) 235 pairs 22 days, signs 0.1513 widened x1.64 x1.64
+first, all ours, 20 degrees or more: +0.354 (-0.079 to +0.723) (-0.079 to +0.725) 161 pairs 21 days, signs 0.1628 widened x1.53 x1.53
+first, all ours, 12 to 20: +0.407 (-0.024 to +0.728) (-0.026 to +0.732) 74 pairs 12 days, signs 0.1636 
+second, all ours: +0.522 (+0.159 to +0.771) (+0.159 to +0.772) 80 pairs 13 days, signs 0.0386 widened x1.81 x1.81
+second, all ours, 20 degrees or more: +0.480 (-0.049 to +0.854) (-0.048 to +0.856) 46 pairs 11 days, signs 0.1445 widened x1.82 x1.82
+second, all ours, 12 to 20: +0.583 (+0.348 to +0.788) (+0.344 to +0.786) 34 pairs 8 days, signs 0.0234 
+second, common pairs: +0.726 (+0.464 to +0.879) (+0.464 to +0.880) 52 pairs 13 days, signs 0.01 widened x1.79 x1.79
+second, common pairs, 20 degrees or more: +0.712 (+0.280 to +0.976) (+0.285 to +0.977) 33 pairs 11 days, signs 0.0303 widened x1.82 x1.82
+second, common pairs, 12 to 20: +0.749 (+0.511 to +0.946) (+0.509 to +0.946) 19 pairs 8 days, signs 0.0234 
+first, common pairs: +0.622 (+0.393 to +0.894) (+0.393 to +0.896) 60 pairs 13 days, signs 0.0078 widened x1.88 x1.88
+first, common pairs, 20 degrees or more: +0.647 (+0.389 to +0.899) (+0.388 to +0.900) 38 pairs 12 days, signs 0.0088 widened x1.86 x1.86
+first, common pairs, 12 to 20: +0.579 (+0.111 to +0.973) (+0.111 to +0.973) 22 pairs 8 days, signs 0.0938 
+page's table: +0.619 (+0.285 to +0.933) (+0.286 to +0.936) 71 pairs 13 days, signs 0.0056 widened x1.82 x1.82
+page's table, 20 degrees or more: +0.546 (+0.121 to +0.969) (+0.122 to +0.969) 45 pairs 12 days, signs 0.0327 widened x1.95 x1.95
+page's table, 12 to 20: +0.707 (+0.402 to +1.000) (+0.401 to +1.000) 26 pairs 8 days, signs 0.0078 
+first strangers, two seeds [{'real': 0.3734, 'middle': -0.0211, 'top': 0.1217, 'p': 0.0005, 'pairs': 235.0}, {'real': 0.3734, 'middle': -0.0218, 'top': 0.1216, 'p': 0.0005, 'pairs': 235.0}]
+second strangers, two seeds [{'real': 0.522, 'middle': -0.1133, 'top': 0.1244, 'p': 0.0005, 'pairs': 80.0}, {'real': 0.522, 'middle': -0.1134, 'top': 0.1262, 'p': 0.0005, 'pairs': 80.0}]
