@@ -48,15 +48,25 @@ Added 26 December after an independent review, with [separate code](../../experi
 | Flag as observed against flag set to 0, inside W\* | +0.0023 (−0.0032 to +0.0075) | +0.6293 (+0.5508 to +0.7089) |
 | Area under the curve: S alone | 0.502 | 0.668 |
 | … click number alone | 0.796 | 0.744 |
-| … R2 / W\* | 0.812 / 0.816 | 0.747 / 0.688 |
+| … R2 / W\* | 0.812 / 0.815 | 0.747 / 0.688 |
 
 **Caribbean.** The flag does almost nothing here. The 33 groups with no slowdown click at all gain +0.053 on average, the 22 with at least one +0.018. Dominica gains most in raw bits, yet has 17 slowdown clicks, and +119 of its +123 bits come from other clicks. With the flag in the Pacific fit, the weight of the elapsed time before the current gap moves from −0.93 to +1.53 (standardised), and the weight of click five from +0.48 to −0.37. In raw bits the gain sits at click five (+289), with losses at clicks three and four (−42, −138).
 
-**Mediterranean.** Here the slowdown carries information. A click after a doubled gap is the last in 70% of cases, against 30% otherwise (Balearic 98% against 39%, Hellenic 59% against 21%). Yet the Pacific-fitted rival and W\* both put far too little weight on the end there (mean forecast 0.25 and 0.32 where 70% ended). W\* also lowers the forecast after ordinary gaps (0.17 against an observed 0.30), and that is where it loses. The small gain at slowdown clicks is not even: in raw bits they give +589 in the Balearic groups and −635 in the Hellenic ones. W\* ranks clicks worse than the rival. Refitting only the intercept on Mediterranean groups does not repair this (−6.7%).
+**Mediterranean.** Here the slowdown carries information. A click after a doubled gap is the last in 70% of cases, against 30% otherwise (Balearic 98% against 39%, Hellenic 59% against 21%). Yet the Pacific-fitted rival and W\* both put far too little weight on the end there (mean forecast 0.25 and 0.32 where 70% ended). W\* ranks clicks worse than the rival. Refitting only the intercept on Mediterranean groups does not repair this (−6.7%).
+
+The pooled split in the table hides two regions that behave in opposite ways ([program](../../experiments/slowdown-heldout/posthoc_regions.py), [output](../../experiments/slowdown-heldout/posthoc_regions.txt)):
+
+| Mediterranean, bits per coda | Balearic, 70 groups | Hellenic, 44 groups |
+| --- | ---: | ---: |
+| Gain of W\* over R2 | −0.017 (−0.087 to +0.054) | −0.295 (−0.355 to −0.237) |
+| … at clicks after a slowdown | +0.246 (+0.206 to +0.288) | −0.224 (−0.295 to −0.155) |
+| … at all other clicks | −0.263 (−0.295 to −0.231) | −0.070 (−0.097 to −0.047) |
+
+The Hellenic groups supply 92% of the Mediterranean loss, and three quarters of theirs sits at the slowdown clicks. Most of that is click four after a slowdown: 1,263 clicks, of which 73% end the coda. The rival forecasts 0.13 there and W\* 0.11, lower even with its flag on. In the Balearic groups a gain at slowdown clicks and a loss at the others nearly cancel, and the total is not clear of zero. In the Caribbean the regions agree on the main point: wherever there are ten groups or more (Dominica, Martinique, St Lucia), slowdown clicks give at most 0.002 bits per coda either way.
 
 **Three corrupt codas.** The rule "gap above 0" let in three Caribbean codas with an impossible gap: 0.8 and 2.4 microseconds (group 102, 2019) and 0.2 microseconds (group 130, 2020). The next shortest gap is 16 ms. We found this after the score. They cause all five near-certain wrong forecasts in the within-sea fits, and four of the 236 slowdown clicks. Without them the frozen gain is +0.0367 (+1.48%, +0.0145 to +0.0597) and the verdict is the same. The within-sea rival's loss is 1.89 instead of 1.98, and the slowdown adds −0.49% (−1.01% to −0.04%) by unit folds and −0.25% (−0.68% to +0.13%) by group folds.
 
-**How much the within-sea fits can say.** Without those codas, clicks after a slowdown hold 1.4% of the local rival's loss in the Caribbean (unit folds). To gain 1% at them, nearly three quarters of that loss would have to go. In the Mediterranean they hold 30%. Over 30 other draws of the unit folds the slowdown adds −1.30% to −0.07% in the Caribbean (median −0.31%) and +0.10% to +0.34% in the Mediterranean. Every draw reads "rival explains".
+**How much the within-sea fits can say.** Without those codas, clicks after a slowdown hold 1.4% of the local rival's loss in the Caribbean (unit folds). To gain 1% at them, nearly three quarters of that loss would have to go. In the Mediterranean they hold 30%. Over 30 other draws of the unit folds the slowdown adds −1.30% to −0.07% in the Caribbean (median −0.31%) and +0.10% to +0.34% in the Mediterranean. Every draw reads "rival explains". Fitted inside each Mediterranean region (unit folds), the slowdown adds +0.23% in the Balearic groups (+0.02% to +0.55%) and −0.19% in the Hellenic ones (−0.49% to +0.03%). Over 30 other draws no estimate exceeds +0.41%, but 4 of the 30 Balearic draws have an upper bound above 1% (at most +1.23%). So "under 1%" is firm for the two regions together and for the Hellenic groups, and less so for the Balearic groups alone. Those carry no social-unit labels.
 
 ## What this shows and does not show
 
@@ -91,6 +101,7 @@ A second, independent review recomputed the primary numbers with its own code an
 - **"S alone ranks them at 0.790."** That value ranked tied clicks by click number, the rival's own feature. With ties averaged S alone gives 0.668 in the Mediterranean and 0.502 in the Caribbean, so both Pacific models rank clicks better than S alone. The wrong label stays in `diag.txt`, with a note in the script.
 - **"Counting, elapsed time and recent pace leave the threshold nothing it can use."** Under 1% in the Mediterranean, where by group folds the interval even excludes zero (+0.01% to +0.65%). Hardly testable in the Caribbean.
 - **"It goes away only when the slopes are learned in the same ocean"** and **"the one positive cell is close to where the cue came from"** explained the Caribbean gain as an effect of the cue. It is not one.
+- **"W\* loses after ordinary gaps."** A first version of today's corrections said so for the whole Mediterranean. It holds for the Balearic groups. In the Hellenic groups, which carry the loss, most of it sits at the slowdown clicks (found by a second check).
 - **"Two catalogues no stopping model had seen"** (old title, and the title of the frozen plan). Too broad, see Reuse above.
 - **"That fits the Mediterranean "+1" codas"** and **"repertoire differences matter more than any single cue"** were not computed.
 - **The next test.** It named S28V 2020 after 2019, and the Mediterranean 2017–2021 after 2003–2016, as if they were held out. They are the rows scored here.

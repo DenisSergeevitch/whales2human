@@ -2,7 +2,7 @@
 
 Copied verbatim from the terminal, 25 December 2026, on the commit that adds `score.py` and `check.py` (scored once).
 
-**26 December 2026.** The same outputs are now saved unedited: [score.txt](score.txt), [check.txt](check.txt), [diag.txt](diag.txt) and [check_posthoc.txt](check_posthoc.txt), each made with `python3 -I experiments/slowdown-heldout/NAME.py "$D" > NAME.txt`. The four blocks below equal those files byte for byte. A fifth, [posthoc_split.txt](posthoc_split.txt), was added after an independent review (last section).
+**26 December 2026.** The same outputs are now saved unedited: [score.txt](score.txt), [check.txt](check.txt), [diag.txt](diag.txt) and [check_posthoc.txt](check_posthoc.txt), each made with `python3 -I experiments/slowdown-heldout/NAME.py "$D" > NAME.txt`. The four blocks below equal those files byte for byte. A fifth, [posthoc_split.txt](posthoc_split.txt), was added after an independent review, and a sixth, [posthoc_regions.txt](posthoc_regions.txt), after a second check (last two sections).
 
 ## `python3 -I experiments/slowdown-heldout/score.py <data-dir>`
 
@@ -108,8 +108,12 @@ S782M clean rows 4879: 10 clicks (ending never scored) 21
   frozen slopes + local intercept, folds by social unit: R2 1.92780, gain -0.12854 (-6.67%), CI -0.16864 to -0.08863 [-8.75% to -4.60%] -> plan rule: RIVAL EXPLAINS
 ```
 
-**One mismatch with `diag.py`, explained.** The S28V local fit by group gives R2 1.88441 and gain −0.01014 here, against 1.85053 and −0.00482 in `diag.py`. The folds, features and fitted coefficients are identical; we checked each with scratch scripts kept outside the repository. The difference: `score.py` and `diag.py` clip probabilities to [10⁻¹², 1 − 10⁻¹²], so no single forecast can cost more than 39.9 bits. `check.py` does not clip. In fold 4 of the S28V local fit, five held-out opportunities got near-certain wrong forecasts (up to 112.7 bits under R2 and 115.9 under W\*). The clip caps them. (26 December: all five sit in three codas with an impossible gap of 0.2 to 2.4 microseconds, see the last section.) On the frozen primary numbers both programs agree to five decimals, so there the clip makes no visible difference. Both versions of the local fit give "rival explains" by the plan's rule.
+**One mismatch with `diag.py`, explained.** The S28V local fit by group gives R2 1.88441 and gain −0.01014 here, against 1.85053 and −0.00482 in `diag.py`. The folds, features and fitted coefficients are identical; we checked each with scratch scripts kept outside the repository. The difference: `score.py` and `diag.py` clip probabilities to [10⁻¹², 1 − 10⁻¹²], so no single forecast can cost more than 39.9 bits. `check.py` does not clip. In fold 4 of the S28V local fit, five held-out opportunities got near-certain wrong forecasts (up to 112.7 bits under R2 and 115.9 under W\*). The clip caps them. (26 December: all five sit in three codas with an impossible gap of 0.2 to 2.4 microseconds, see [posthoc_split.txt](posthoc_split.txt).) On the frozen primary numbers both programs agree to five decimals, so there the clip makes no visible difference. Both versions of the local fit give "rival explains" by the plan's rule.
 
 ## Post hoc after an independent review: `python3 -I experiments/slowdown-heldout/posthoc_split.py <data-dir>`
 
 Added 26 December 2026. Output: [posthoc_split.txt](posthoc_split.txt). It is built on `check.py` and does not change the frozen verdict. It splits the frozen gain into clicks with and without a slowdown, scores the same W\* with the flag switched off, averages ties in the area under the curve, and repeats the main numbers without three corrupt codas, with the penalty read literally, without repeated S02 rows and over 30 other fold draws.
+
+## Post hoc, by region: `python3 -I experiments/slowdown-heldout/posthoc_regions.py <data-dir>`
+
+Added 26 December 2026 after a second check. Output: [posthoc_regions.txt](posthoc_regions.txt). The same split of the frozen gain for each region, the main clicks of the two Mediterranean regions, and fits inside each of those two.
