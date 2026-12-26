@@ -49,6 +49,16 @@ Confirmation cost 37 of the 331 initially correct choices on intact rosters. Out
 
 **The catalogue used complete click times to select links.** The bout was supplied, and duration matching also uses information from the ending. These are consistency checks on selected rows. They cannot estimate field error rates or establish that a specific animal made a sound.
 
+## Can we find the other recording without being given its bout?
+
+We searched seven fixed tag pairs on five dates. There were 977 queries on 795 distinct rows, including 455 with one catalogue partner, six ambiguous and 516 unlisted. Unlisted rows have unknown status. These counts describe recovery of a timing catalogue, which used full click trains to select links. They cannot establish caller identity.
+
+[Metadata clocks](../../experiments/id-masterpeak-pathlocal.md) put only 164 of 455 partners within ten seconds. [Shifting those clocks](../../experiments/id-bandnull-pathwrong.md) by −60 seconds recovered four listed partners on March 19. Such shifts can correct a clock error and cannot supply reliable negatives.
+
+We next held out the query recording on side A and searched within one second of the estimated offset. [Catalogue anchors](../../experiments/id-bandcopy-pathanchor.md) supported 964 of 977 queries. [Voting from the first two intervals](../../experiments/id-centre-pathblind.md) without catalogue labels supported 790. Both put 447 of 455 unique partners in range. With interval votes, nearest start agreed on 415 and disagreed on 32. Prefix alignment agreed on 422, disagreed on zero and withheld 25 among these 447. Checking both endings sacrificed 60 agreements without removing another disagreement. Outside March 31, 161 confirmed agreements remained.
+
+The winning clock bin reused no candidate B recording on the 447 queries, but other bins included the partner recording on 349 of them. Excluding those queries after fitting left 76 confirmations among 98 queries, including 73 confirmations outside March 31. A stricter follow-up would exclude the entire candidate recording from all votes on side B as well. This is offline matching on reused dates.
+
 ## Evidence and replay
 
 [Assayag, Gero, Paradise and Diamant (2026)](https://doi.org/10.1080/09524622.2026.2684665) used Dominica Sperm Whale Project recordings. The [S19A](../../SOURCES.md#s19a-retagged-deployment) data overlap S01. All five dates were previously studied. Of 461 links, six reused an endpoint within a tag pair, six had no surviving match and one was alone in its group. The remaining 448 links contained 2,065 matched clicks. No validation against independent locations, individual names, listeners or behavior was possible. A useful next test would compare the six stable separations with independently localized direct arrivals.
@@ -68,5 +78,9 @@ python3 -IB experiments/id-masterpeak-pathsuffix.py "$D/S19A/retagged.csv" "$D/c
 python3 -IB experiments/id-bandcopy-pathcandidate.py "$D"
 python3 -IB experiments/id-bandnull-pathdecoy.py "$D"
 python3 -IB experiments/id-centre-pathabsent.py "$D"
+python3 -IB experiments/id-masterpeak-pathlocal.py "$D/S19A/retagged.csv" "$D/coda-pairs-62225543.csv"
+python3 -IB experiments/id-bandcopy-pathanchor.py "$D"
+python3 -IB experiments/id-bandnull-pathwrong.py "$D"
+python3 -IB experiments/id-centre-pathblind.py "$D"
 git diff --exit-code -- experiments
 ```
