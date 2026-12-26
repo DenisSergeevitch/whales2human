@@ -1,0 +1,11 @@
+pair sw119a sw119b 94 94 1
+pair sw078a sw078b 5 3 0
+pair sw078a sw078c 21 19 1
+pair sw078b sw078c 5 5 0
+pair sw090a sw090b 256 254 1
+pair sw091a sw091b 70 70 1
+pair sw133a sw133b 10 10 1
+minimum 63 blocks with windows 24 swap and relabel checks passed
+opening worst, opening best, binary optimum
+equal -2499/15950 -1589/15950 562/23925
+pooled -8/29 -19/116 9/116

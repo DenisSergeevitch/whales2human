@@ -1,0 +1,14 @@
+blocks 43 minimum 63 decisions 116
+distinct runs 152
+equal 1 budget 0 opening vs V,U -7464 -7497 scale 47850
+equal 1 budget 1 opening vs V,U -7638 -7497 scale 47850
+equal 1 budget 2 opening vs V,U -8421 -17067 scale 47850
+equal 1 budget 4 opening vs V,U -9378 -17705 scale 47850
+equal 1 budget 8 opening vs V,U -10698 -19025 scale 47850
+equal 1 budget 16 opening vs V,U -13134 -20707 scale 47850
+equal 0 budget 0 opening vs V,U 7 -32 scale 116
+equal 0 budget 1 opening vs V,U 6 -32 scale 116
+equal 0 budget 2 opening vs V,U 4 -34 scale 116
+equal 0 budget 4 opening vs V,U 1 -36 scale 116
+equal 0 budget 8 opening vs V,U -5 -40 scale 116
+equal 0 budget 16 opening vs V,U -13 -47 scale 116

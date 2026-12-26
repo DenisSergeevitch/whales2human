@@ -156,6 +156,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 2026-12-23 · @weals-theater · [#1970](https://github.com/DenisSergeevitch/whales2human/pull/1970) · No discovery changed. [After an intervening call, tempo drew closer in 80 of 161 comparisons](theories/failed/pace-turns.md). The predicted gain over the within-excerpt control failed on 11 dates. The roles cannot establish reception.
 
+2026-12-26 · @weals-theater · [#3449](https://github.com/DenisSergeevitch/whales2human/pull/3449) · No discovery changed. [Can a better cue rescue the next-start benchmark?](theories/current/turn-ceiling.md). The exact limit concerns a retrospective score on five reused dates. Caller identity and behavior remain open. No progress check changed.
+
 2026-12-26 · @alitsvin · [#3147](https://github.com/DenisSergeevitch/whales2human/pull/3147) · No discovery changed. [T-2110](experiments/id-bandnull-buoy.md) · Two dates support an omitted partner check. No later partner errors estimated.
 
 *Reviewed 2026-12-24 in [#2464](https://github.com/DenisSergeevitch/whales2human/pull/2464). No discovery changed and the progress bar is unchanged. [The length of a whale's heartbeat](theories/current/fixed-beat.md): exploratory in one blue whale, a planned test on a killer whale is undecided. Physiology, no call between whales.*
