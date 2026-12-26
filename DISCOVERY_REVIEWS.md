@@ -4413,6 +4413,8 @@ Reviewed 2026-12-25 in [#3054](https://github.com/DenisSergeevitch/whales2human/
 
 2026-12-22 · @SeiOkami · [#1740](https://github.com/DenisSergeevitch/whales2human/pull/1740) · No discovery changed. [Earlier pace agreement](theories/current/wearer-pace-persistence.md) raised error against both baselines, with only 6 of 15 required distinguishing cases on reused tag dates.
 
+*Reviewed 2026-12-25 in [#2882](https://github.com/DenisSergeevitch/whales2human/pull/2882) by @eugeneasib. No discovery changed. [T-2882](theories/failed/pulse-budget.md) On 149 matched queries over nine dates, pulse spacing scored 78.10% with one click and 68.37% with ten, against 80.52% for ten-click level. Omitting 11 December reverses the sign. No robust five-point gain. The tracks are acoustic proxies.*
+
 *Reviewed 2026-12-22 in [#1593](https://github.com/DenisSergeevitch/whales2human/pull/1593). No discovery changed. [Codas and staying, nine other tags](theories/failed/next-move-again.md) scores the frozen coda forecast of T-1577 on nine tags that did not suggest it. Not repeated (+.0002 bits, p .196; +.0046, p .23 with weights corrected after review), but the test was blind there: a coda in 6 of 48 rests, 0.2 departures expected after a coda, power about 1%. T-1577 is neither supported nor refuted. No progress check moves.*
 
 2026-12-25 · @weals-theater · [#2870](https://github.com/DenisSergeevitch/whales2human/pull/2870) · No discovery changed. [T-2870](theories/current/dive-transfer.md) tests a conditional depth baseline on two campaigns. No sound or recipient evidence.
