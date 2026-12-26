@@ -1,0 +1,26 @@
+verdict undecided | pull 0.124 s (cos +0.008, sin -0.123), p 0.001, upper bound 0.176 | without 2023-01-28: 0.108, p 0.003 | p against lost notes nan | lags by pair: 1428, due 1061, p 0.001 | intervals 9803, singers 133, days 46 | pull with the link cut: median 0.035, 95% 0.075, 99% 0.091
+mean shift by sixth of the interval (s): -0.065 -0.136 -0.078 +0.099 +0.065 +0.146
+notes 2 to 14 s after a heard note, by 2 s: [2236 1999 2367 2372 2193 2302] due [2242 2247 2244 2247 2246 2243]
+planned rows, none decides
+3 to 6 km
+  verdict undecided | pull 0.152 s (cos +0.042, sin -0.146), p 0.015, upper bound 0.255 | without 2023-01-28: 0.115, p 0.100 | p against lost notes nan | lags by pair: 567, due 463, p 0.020 | intervals 3483, singers 75, days 28 | pull with the link cut: median 0.064, 95% 0.121, 99% 0.137
+6 to 12 km
+  verdict undecided | pull 0.188 s (cos +0.088, sin -0.166), p 0.100, upper bound 0.294 | without 2017-12-29: 0.149, p 0.310 | p against lost notes nan | lags by pair: 309, due 199, p 0.010 | intervals 1370, singers 44, days 18 | pull with the link cut: median 0.101, 95% 0.217, 99% 0.252
+12 to 40 km
+  verdict undecided | pull 0.109 s (cos -0.046, sin -0.099), p 0.050, upper bound 0.167 | without 2021-12-17: 0.094, p 0.105 | p against lost notes nan | lags by pair: 656, due 484, p 0.005 | intervals 4956, singers 61, days 25 | pull with the link cut: median 0.052, 95% 0.107, 99% 0.127
+note arrives one interval later
+  verdict undecided | pull 0.029 s (cos -0.026, sin -0.013), p 0.735, upper bound 0.108 | without 2018-02-06: 0.008, p 0.990 | p against lost notes nan | lags by pair: 1435, due 1072, p 0.005 | intervals 9605, singers 131, days 45 | pull with the link cut: median 0.038, 95% 0.077, 99% 0.101
+note arrived one interval earlier
+  verdict undecided | pull 0.029 s (cos +0.029, sin -0.001), p 0.600, upper bound 0.097 | without 2023-01-28: 0.006, p 0.990 | p against lost notes nan | lags by pair: 1439, due 1063, p 0.005 | intervals 10065, singers 133, days 46 | pull with the link cut: median 0.033, 95% 0.071, 99% 0.089
+season 2017-2018
+  verdict undecided | pull 0.194 s (cos +0.110, sin -0.160), p 0.010, upper bound 0.244 | without 2017-12-29: 0.170, p 0.015 | p against lost notes 0.155 | lags by pair: 391, due 288, p 0.005 | intervals 2610, singers 34, days 9 | pull with the link cut: median 0.065, 95% 0.145, 99% 0.164
+season 2018-2019
+  verdict undecided | pull 0.223 s (cos -0.105, sin +0.196), p 0.605, upper bound 0.727 | without 2018-12-28: 0.202, p 0.730 | p against lost notes nan | lags by pair: 63, due 60, p 0.420 | intervals 216, singers 9, days 3 | pull with the link cut: median 0.266, 95% 0.571, 99% 0.667
+season 2019-2020
+  verdict undecided | pull 0.103 s (cos -0.093, sin +0.044), p 0.355, upper bound 0.219 | without 2020-02-11: 0.080, p 0.595 | p against lost notes nan | lags by pair: 246, due 146, p 0.005 | intervals 1374, singers 19, days 8 | pull with the link cut: median 0.087, 95% 0.176, 99% 0.198
+season 2020-2021
+  verdict undecided | pull 0.069 s (cos -0.063, sin -0.028), p 0.815, upper bound 0.370 | without 2021-01-04: 0.086, p 0.785 | p against lost notes nan | lags by pair: 117, due 89, p 0.060 | intervals 411, singers 16, days 6 | pull with the link cut: median 0.127, 95% 0.262, 99% 0.303
+season 2021-2022
+  verdict undecided | pull 0.168 s (cos -0.065, sin -0.154), p 0.005, upper bound 0.239 | without 2021-12-06: 0.148, p 0.015 | p against lost notes 0.170 | lags by pair: 458, due 337, p 0.010 | intervals 3281, singers 40, days 13 | pull with the link cut: median 0.062, 95% 0.117, 99% 0.145
+season 2022-2023
+  verdict undecided | pull 0.239 s (cos +0.086, sin -0.222), p 0.035, upper bound 0.890 | without 2023-01-28: 0.137, p 0.295 | p against lost notes nan | lags by pair: 155, due 147, p 0.370 | intervals 1911, singers 15, days 7 | pull with the link cut: median 0.091, 95% 0.215, 99% 0.276

@@ -1,0 +1,12 @@
+test, other sites: unevenness of the real days 1.11
+    made-up 0.0: unrelated whales score as high in  0.03%. Their days 1.02, as uneven as the real ones in  29.8%. With s 0.4 1.05,  36.1%
+    made-up 0.5: unrelated whales score as high in  0.44%. Their days 1.32, as uneven as the real ones in  90.4%. With s 0.4 1.34,  92.5%
+    made-up 0.8: unrelated whales score as high in  2.34%. Their days 1.61, as uneven as the real ones in  99.9%. With s 0.4 1.61,  99.8%
+    made-up 1.0: unrelated whales score as high in  4.96%. Their days 1.77, as uneven as the real ones in 100.0%. With s 0.4 1.76, 100.0%
+    made-up 1.2: unrelated whales score as high in  7.83%. Their days 1.90, as uneven as the real ones in 100.0%. With s 0.4 1.88, 100.0%
+development, Blake Escarpment: unevenness of the real days 0.85
+    made-up 0.0: unrelated whales score as high in  0.01%. Their days 0.61, as uneven as the real ones in   5.6%. With s 0.4 0.71,  12.6%
+    made-up 0.5: unrelated whales score as high in  0.11%. Their days 1.08, as uneven as the real ones in  98.0%. With s 0.4 1.13,  99.3%
+    made-up 0.8: unrelated whales score as high in  1.02%. Their days 1.50, as uneven as the real ones in 100.0%. With s 0.4 1.49, 100.0%
+    made-up 1.0: unrelated whales score as high in  2.37%. Their days 1.74, as uneven as the real ones in 100.0%. With s 0.4 1.68, 100.0%
+    made-up 1.2: unrelated whales score as high in  4.21%. Their days 1.92, as uneven as the real ones in 100.0%. With s 0.4 1.81, 100.0%

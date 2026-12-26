@@ -1,0 +1,22 @@
+MAIN TEST, 15 minutes after, alike before
+  53 bouts on 40 days against 131 on 87
+others leave after slaps                     observed  22  expected  26.25  ratio 0.84  p 0.4878  (twice the tail 0.5235)
+  slap  others left before: False   26 bouts,   7 departures, 0.27 each
+  slap  others left before: True    27 bouts,  15 departures, 0.56 each
+  quiet others left before: False   66 bouts,  35 departures, 0.53 each
+  quiet others left before: True    65 bouts,  34 departures, 0.52 each
+RANDOM MINUTES of the same day, with a photograph and departures (or none) before, like the bout
+  53 bouts on 40 days
+others leave after slaps                     observed  22  expected  21.29  ratio 1.03  p 0.9295  (twice the tail 0.9316)
+MIRROR, 15 minutes before, no layers
+  53 bouts on 40 days against 131 on 87
+others left before slaps                     observed  34  expected  38.02  ratio 0.89  p 0.4927  (twice the tail 0.5491)
+OTHER CLUSTERS ONLY, after, alike before
+  53 bouts on 40 days against 131 on 87
+others of other clusters                     observed  11  expected  12.25  ratio 0.90  p 0.7825  (twice the tail 0.8601)
+THE SLAPPER ITSELF, does it leave in the 15 minutes after (describes only)
+  24 bouts on 21 days against 80 on 54
+bout begun by a numbered adult               observed  11  expected   8.31  ratio 1.32  p 0.2251  (twice the tail 0.2867)
+  42 bouts on 33 days against 110 on 73
+begun by a whale ever logged as adult        observed  11  expected  10.22  ratio 1.08  p 0.8340  (twice the tail 0.8935)
+VERDICT: NOT SHOWN

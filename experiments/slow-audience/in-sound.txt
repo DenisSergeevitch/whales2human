@@ -1,0 +1,14 @@
+12474 rows added to 1905 recordings. By the number of whales that hunt in the recording:
+   0: 390 rows, 73% of the clicks heard, 58.5% found
+   1: 1632 rows, 79% of the clicks heard, 60.4% found
+   2: 2748 rows, 82% of the clicks heard, 60.7% found
+   3: 3180 rows, 83% of the clicks heard, 58.4% found
+   4: 2238 rows, 84% of the clicks heard, 55.7% found
+   5: 1344 rows, 83% of the clicks heard, 57.6% found
+   6 or more: 942 rows, 80% of the clicks heard, 52.5% found
+2023 and 2024 to 2025, the test, 421 sets, for each other whale: published x1.02 (0.87 to 1.21), added rows found x1.02 (0.99 to 1.06), corrected for it x1.00 (0.86 to 1.18)
+   -> NO AUDIENCE EFFECT, AS PUBLISHED
+2022, 283 sets, for each other whale: published x0.91 (0.70 to 1.15), added rows found x1.05 (1.02 to 1.09), corrected for it x0.87 (0.66 to 1.12)
+2023, 228 sets, for each other whale: published x0.90 (0.75 to 1.08), added rows found x1.01 (0.98 to 1.04), corrected for it x0.89 (0.75 to 1.07)
+2024 to 2025, 193 sets, for each other whale: published x1.23 (0.90 to 1.60), added rows found x1.04 (0.98 to 1.12), corrected for it x1.18 (0.87 to 1.56)
+all three, 704 sets, for each other whale: published x0.99 (0.87 to 1.12), added rows found x1.03 (1.01 to 1.06), corrected for it x0.95 (0.83 to 1.09)

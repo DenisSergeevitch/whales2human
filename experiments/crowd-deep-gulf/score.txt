@@ -1,0 +1,30 @@
+A  all trains                                              -1.6% (-2.3 to -0.9), 12173 trains, 6267 recordings, 85 weeks
+B  six of ten clicks are its own                           -3.6% (-4.7 to -2.5), 1227 trains, 1019 recordings, 83 weeks
+  -> HELD
+C  clear spacing                                           -2.7% (-3.7 to -1.7), 4180 trains, 2849 recordings, 84 weeks
+C  the same, size taken out                                -1.6% (-2.6 to -0.7), 4180 trains, 2849 recordings, 84 weeks
+   size changes it by +1.1 points (+0.7 to +1.4)
+Without a vote
+  eight of ten clicks are its own                          -4.3% (-5.8 to -2.6), 497 trains, 439 recordings, 75 weeks
+  noise and loudness taken out                             -1.8% (-2.5 to -1.1), 12173 trains, 6267 recordings, 85 weeks
+  intervals below 0.8 s                                    -0.6% (-1.1 to -0.1), 11189 trains, 5985 recordings, 85 weeks
+  a yearly curve taken out                                 -1.6% (-2.3 to -0.9), 12173 trains, 6267 recordings, 85 weeks
+  dep02_s1                                                 -0.6% (-3.9 to +2.6), 521 trains, 300 recordings, 25 weeks
+  dep02_s3                                                 -0.5% (-2.8 to +1.9), 902 trains, 452 recordings, 27 weeks
+  dep02_s6                                                 -4.4% (-6.8 to -2.0), 1267 trains, 565 recordings, 17 weeks
+  dep02_s7                                                 -11.5% (-16.2 to -6.8), 190 trains, 108 recordings, 26 weeks
+  dep02_s9_2                                               -1.7% (-3.3 to +0.2), 2376 trains, 1160 recordings, 28 weeks
+  dep03_s1                                                 -2.7% (-4.8 to -0.4), 864 trains, 502 recordings, 27 weeks
+  dep03_s3                                                 +0.9% (-1.2 to +2.8), 934 trains, 547 recordings, 26 weeks
+  dep03_s6                                                 -0.7% (-2.3 to +1.2), 1649 trains, 717 recordings, 23 weeks
+  dep03_s7                                                 +3.8% (-0.9 to +12.7), 210 trains, 116 recordings, 21 weeks
+  dep03_s9                                                 -1.6% (-4.2 to +1.5), 808 trains, 471 recordings, 27 weeks
+  dep04_s3                                                 -0.5% (-2.2 to +1.2), 1235 trains, 678 recordings, 28 weeks
+  dep04_s6                                                 -0.7% (-2.6 to +1.0), 669 trains, 308 recordings, 25 weeks
+  dep04_s7                                                 -5.8% (-11.4 to +1.9), 109 trains, 59 recordings, 14 weeks
+  dep04_s9                                                 -3.2% (-6.3 to -0.8), 439 trains, 284 recordings, 19 weeks
+  0 to 0 trains around: middle interval 0.499 s, 954 trains
+  1 to 2 trains around: middle interval 0.525 s, 1077 trains
+  3 to 5 trains around: middle interval 0.527 s, 2387 trains
+  6 to 10 trains around: middle interval 0.516 s, 4465 trains
+  11 to 999 trains around: middle interval 0.497 s, 3290 trains

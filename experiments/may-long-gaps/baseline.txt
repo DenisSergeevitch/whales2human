@@ -1,0 +1,14 @@
+matched: N H ongoing C rotated_ongoing ongoing/H rotated_ongoing/C
+shares: observed_gap rotated_gap observed_H_with_rotated_fractions
+screen False
+all early N hits ongoing 956 260 237
+all May N hits ongoing 240 52 45
+early 238 0.30380508 0.28025632 0.14924338 0.12369762 0.92248727 0.82883153
+May 84 0.10723720 0.10723720 0.10000065 0.08225695 1.00000000 0.82256414
+shares 0.88020037 0.84155914 0.83225069
+screen True
+all early N hits ongoing 956 209 189
+all May N hits ongoing 240 52 45
+early 238 0.24387091 0.22032215 0.14166181 0.11620088 0.90343760 0.82026962
+May 84 0.10723720 0.10723720 0.10000065 0.08225695 1.00000000 0.82256414
+shares 0.82765043 0.81476201 0.81846876

@@ -1,0 +1,58 @@
+inputs verified: 220 files
+Donors: {'components': 149, 'mapped': 218, 'complete_5plus': 156, 'isolated': 108, 'usable': 101} represented components: 96
+Strict = exact alert with measured lag difference >4 us.
+Paired = shifted strict, no-shift exact alert measured <=4 us.
+Any = include incorrect partitions. Survive = not flagged as a copy.
+delay_ms missed right_shift attempts nine located eligible exact alert measured strict survive paired any_joint any_survive strict_donors strict_components
+all - 0 606 571 484 321 85 25 25 0 0 0 0 0 0 0
+all - 1 606 571 481 318 85 25 25 25 0 25 53 22 11 11
+one_per_component - 0 576 541 460 297 79 22 22 0 0 0 0 0 0 0
+one_per_component - 1 576 541 457 294 79 22 22 22 0 22 46 21 10 10
+50 3 0 101 96 82 59 0 0 0 0 0 0 0 0 0 0
+50 3 1 101 96 82 59 0 0 0 0 0 0 4 4 0 0
+50 5 0 101 95 80 55 27 7 7 0 0 0 0 0 0 0
+50 5 1 101 95 79 54 27 7 7 7 0 7 16 7 7 7
+58 3 0 101 98 84 54 0 0 0 0 0 0 0 0 0 0
+58 3 1 101 98 84 54 0 0 0 0 0 0 3 3 0 0
+58 5 0 101 96 82 50 30 9 9 0 0 0 0 0 0 0
+58 5 1 101 96 81 49 30 9 9 9 0 9 14 3 9 9
+67 3 0 101 96 81 53 0 0 0 0 0 0 0 0 0 0
+67 3 1 101 96 81 53 0 0 0 0 0 0 4 4 0 0
+67 5 0 101 90 75 50 28 9 9 0 0 0 0 0 0 0
+67 5 1 101 90 74 49 28 9 9 9 0 9 12 1 9 9
+First shifted strict (clip, delay ms, missing, delta and control us): (1207, 67, 5, 8.59375, 0.2604166666666661)
+
+Post hoc, shifted alerts surviving the first veto: 22 donors 13 components 13
+True cross-gaps >=20 ms at planted and detected peaks: 22
+Same eligible split, alert and no veto in measured control <=4 us: 22
+Veto on true labels: 22
+First survivor (clip, delay ms, missing, true, decoded, R, L, delta and control us): (1206, 50, 5, '010101010', '010101101', 1.2944875154997786, 0.19105991944632333, 8.072916666666668, 0.0)
+
+Follow-up after first scores: counts as trials/donors/PCM_components.
+Blind = all decodable nine-peak mixtures. Located adds the planting check.
+Eligible adds the decoded start and cross-gap rules. Joint adds direction to alert.
+right_shift panel subset total copy_veto union_veto survives_both
+0 blind all 571/101/96 216/80/77 571/101/96 0/0/0
+0 blind alert 203/57/57 106/44/44 203/57/57 0/0/0
+0 blind joint 3/1/1 3/1/1 3/1/1 0/0/0
+0 blind+eligible all 393/71/66 131/50/47 393/71/66 0/0/0
+0 blind+eligible alert 76/26/26 43/18/18 76/26/26 0/0/0
+0 blind+eligible joint 3/1/1 3/1/1 3/1/1 0/0/0
+0 located all 484/87/83 180/68/65 484/87/83 0/0/0
+0 located alert 172/50/50 85/37/37 172/50/50 0/0/0
+0 located joint 0/0/0 0/0/0 0/0/0 0/0/0
+0 located+eligible all 321/59/55 106/40/37 321/59/55 0/0/0
+0 located+eligible alert 58/21/21 31/13/13 58/21/21 0/0/0
+0 located+eligible joint 0/0/0 0/0/0 0/0/0 0/0/0
+1 blind all 571/101/96 216/80/77 571/101/96 0/0/0
+1 blind alert 203/57/57 106/44/44 203/57/57 0/0/0
+1 blind joint 188/54/54 103/43/43 188/54/54 0/0/0
+1 blind+eligible all 393/71/66 131/50/47 393/71/66 0/0/0
+1 blind+eligible alert 76/26/26 43/18/18 76/26/26 0/0/0
+1 blind+eligible joint 68/24/24 40/17/17 68/24/24 0/0/0
+1 located all 481/87/83 180/68/65 481/87/83 0/0/0
+1 located alert 172/50/50 85/37/37 172/50/50 0/0/0
+1 located joint 160/48/48 85/37/37 160/48/48 0/0/0
+1 located+eligible all 318/59/55 106/40/37 318/59/55 0/0/0
+1 located+eligible alert 58/21/21 31/13/13 58/21/21 0/0/0
+1 located+eligible joint 53/20/20 31/13/13 53/20/20 0/0/0

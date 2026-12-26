@@ -1,0 +1,9 @@
+run,roles,paths,pattern,lower_H_m,upper_H_m
+2,listed,direct,DDDDDDDD,0.0,1.331385
+2,listed,either,DDDDDDDD,0.0,1.331385
+2,reversed,direct,DDDDDDDD,0.0,0.478769
+2,reversed,either,DDDDDDDD,0.0,0.478769
+4,listed,direct,DDD,0.0,4.706577
+4,listed,either,DDD,0.0,4.706577
+4,listed,either,DRD,197.585062,200.43657
+4,reversed,either,DRD,192.364954,195.21383

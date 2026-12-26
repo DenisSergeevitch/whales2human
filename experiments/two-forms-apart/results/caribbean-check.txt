@@ -1,0 +1,4 @@
+7679 calls, 22 types, 31 pairs; middle K +0.416; link +0.492, p 0.0056
+with clicks held fixed +0.528
+without pairs of two types that end in i: 25 pairs, link +0.257, p 0.1246
+without any type that ends in i: 14 pairs, link +0.305, p 0.1652

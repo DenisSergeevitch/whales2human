@@ -1,0 +1,106 @@
+$ dive_memory_again.py D --plan
+stretches of ten dives: {'4400829': 2, '4400837': 9, '4405841': 9, '4405843': 2, '4405883': 48, '4405910': 21, '4405963': 25, '4700837': 25, '4810843': 65}
+  true likeness 0: found in 1% of made-up sets
+  true likeness 0.05: found in 12% of made-up sets
+  true likeness 0.1: found in 33% of made-up sets
+  true likeness 0.2: found in 92% of made-up sets
+
+$ dive_memory_again.py D
+stretches of ten dives: {'4400829': 2, '4400837': 9, '4405841': 9, '4405843': 2, '4405883': 48, '4405910': 21, '4405963': 25, '4700837': 25, '4810843': 65}
+  pause   neighbours +0.034, random order -0.111, p 0.0004 -> repeated
+  depth   neighbours +0.106, random order -0.111, p 0.0002 -> repeated
+  length  neighbours +0.144, random order -0.110, p 0.0002    (not predicted)
+
+$ checks.py D
+  pause: only 4400829                        -0.222 against -0.114, p 0.6810
+  pause: only 4400837                        -0.005 against -0.110, p 0.1525
+  pause: only 4405841                        +0.086 against -0.110, p 0.0300
+  pause: only 4405843                        +0.007 against -0.112, p 0.2975
+  pause: only 4405883                        +0.049 against -0.110, p 0.0005
+  pause: only 4405910                        +0.095 against -0.110, p 0.0010
+  pause: only 4405963                        +0.170 against -0.113, p 0.0005
+  pause: only 4700837                        +0.028 against -0.113, p 0.0140
+  pause: only 4810843                        +0.086 against -0.111, p 0.0005
+  pause: stretches of 6                      -0.183 against -0.199, p 0.3855
+  pause: stretches of 20                     +0.177 against -0.054, p 0.0005
+  pause: dives from 100 m                    +0.026 against -0.112, p 0.0010
+  pause: 2 dives back                        -0.072 against -0.109, p 0.2015
+  pause: 3 dives back                        -0.194 against -0.111, p 0.9655
+  pause: 5 dives back                        -0.095 against -0.110, p 0.4075
+  pause: straight line taken out             -0.099 against -0.198, p 0.0020
+  pause: without the first day               +0.083 against -0.113, p 0.0005
+  pause: stretches of 40, 1 back             +0.239 against -0.025, p 0.0005
+  pause: stretches of 40, 2 back             +0.143 against -0.025, p 0.0005
+  pause: stretches of 40, 3 back             +0.061 against -0.025, p 0.0035
+  pause: stretches of 40, 5 back             -0.012 against -0.026, p 0.3285
+  pause: stretches of 40, 8 back             -0.069 against -0.025, p 0.9150
+  pause: stretches of 40, 12 back            -0.043 against -0.025, p 0.6890
+  pause: stretches of 40, 16 back            +0.037 against -0.025, p 0.0535
+  pause: stretches of 40, 20 back            -0.092 against -0.026, p 0.9440
+  depth: only 4400829                        +0.145 against -0.107, p 0.1345
+  depth: only 4400837                        +0.098 against -0.112, p 0.0265
+  depth: only 4405841                        -0.002 against -0.114, p 0.1415
+  depth: only 4405843                        -0.071 against -0.111, p 0.4375
+  depth: only 4405883                        +0.042 against -0.111, p 0.0005
+  depth: only 4405910                        +0.153 against -0.113, p 0.0005
+  depth: only 4405963                        +0.167 against -0.111, p 0.0005
+  depth: only 4700837                        +0.203 against -0.112, p 0.0005
+  depth: only 4810843                        +0.215 against -0.110, p 0.0005
+  depth: stretches of 6                      -0.128 against -0.201, p 0.0915
+  depth: stretches of 20                     +0.279 against -0.053, p 0.0005
+  depth: dives from 100 m                    +0.102 against -0.113, p 0.0005
+  depth: 2 dives back                        -0.057 against -0.110, p 0.1110
+  depth: 3 dives back                        -0.284 against -0.111, p 1.0000
+  depth: 5 dives back                        -0.148 against -0.111, p 0.7320
+  depth: straight line taken out             -0.027 against -0.197, p 0.0005
+  depth: without the first day               +0.153 against -0.112, p 0.0005
+  depth: stretches of 40, 1 back             +0.357 against -0.026, p 0.0005
+  depth: stretches of 40, 2 back             +0.182 against -0.026, p 0.0005
+  depth: stretches of 40, 3 back             +0.072 against -0.026, p 0.0015
+  depth: stretches of 40, 5 back             -0.006 against -0.025, p 0.2570
+  depth: stretches of 40, 8 back             -0.040 against -0.026, p 0.6660
+  depth: stretches of 40, 12 back            -0.059 against -0.023, p 0.8455
+  depth: stretches of 40, 16 back            -0.113 against -0.026, p 0.9890
+  depth: stretches of 40, 20 back            -0.119 against -0.025, p 0.9875
+  length: only 4400829                       +0.074 against -0.107, p 0.2200
+  length: only 4400837                       +0.150 against -0.109, p 0.0075
+  length: only 4405841                       +0.234 against -0.113, p 0.0010
+  length: only 4405843                       +0.313 against -0.116, p 0.0200
+  length: only 4405883                       +0.004 against -0.111, p 0.0075
+  length: only 4405910                       +0.056 against -0.110, p 0.0075
+  length: only 4405963                       +0.041 against -0.111, p 0.0070
+  length: only 4700837                       +0.255 against -0.111, p 0.0005
+  length: only 4810843                       +0.162 against -0.111, p 0.0005
+  length: stretches of 6                     -0.040 against -0.200, p 0.0010
+  length: stretches of 20                    +0.251 against -0.052, p 0.0005
+  length: dives from 100 m                   +0.131 against -0.111, p 0.0005
+  length: 2 dives back                       -0.090 against -0.111, p 0.3160
+  length: 3 dives back                       -0.163 against -0.112, p 0.8595
+  length: 5 dives back                       -0.143 against -0.111, p 0.7025
+  length: straight line taken out            -0.056 against -0.197, p 0.0005
+  length: without the first day              +0.157 against -0.112, p 0.0005
+  length: stretches of 40, 1 back            +0.335 against -0.026, p 0.0005
+  length: stretches of 40, 2 back            +0.214 against -0.027, p 0.0005
+  length: stretches of 40, 3 back            +0.120 against -0.025, p 0.0005
+  length: stretches of 40, 5 back            +0.042 against -0.025, p 0.0185
+  length: stretches of 40, 8 back            -0.028 against -0.025, p 0.5410
+  length: stretches of 40, 12 back           -0.126 against -0.026, p 0.9990
+  length: stretches of 40, 16 back           -0.142 against -0.024, p 0.9985
+  length: stretches of 40, 20 back           -0.172 against -0.025, p 1.0000
+
+$ recount.py D
+pause   9 whales, neighbours +0.033, random order -0.110, p 0.002
+depth   9 whales, neighbours +0.106, random order -0.111, p 0.001
+length  9 whales, neighbours +0.144, random order -0.109, p 0.001
+
+$ six.py GOC   (after the review)
+nine ['4400829', '4400837', '4405841', '4405843', '4405883', '4405910', '4405963', '4700837', '4810843'] added {'4405922'} {'4400829': 3, '4400837': 15, '4405841': 15, '4405843': 4, '4405883': 80, '4405910': 35, '4405922': 1, '4405963': 42, '4700837': 43, '4810843': 108}
+pause all with six 10 -0.183 against -0.199 p 0.3798
+pause the nine 9 -0.127 against -0.199 p 0.0334
+   4405922 pause [-0.7]
+depth all with six 10 -0.128 against -0.201 p 0.0854
+depth the nine 9 -0.050 against -0.200 p 0.0002
+   4405922 depth [-0.84]
+length all with six 10 -0.040 against -0.199 p 0.0004
+length the nine 9 -0.054 against -0.200 p 0.0002
+   4405922 length [0.09]

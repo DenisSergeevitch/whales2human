@@ -1,0 +1,28 @@
+N 433 ascents: 25 before any buzz, 50 from above 100 m, 4 already silent, 354 at risk
+  standard error 0.230; at this spread a link is found in: x1.5 39%, x2 83%, x3 99%
+  had risen 10 m or more in the three minutes before the forecast: 51% of the ascents at risk
+  last climb starts from less than 80% of the deepest point: 130 of 354, less than 60%: 58
+  all: only the buzzes read one minute earlier               hazard x0.71 (0.54 to 0.93), p 0.0148
+  all: one minute earlier, cue and clock only                hazard x0.96 (0.75 to 1.22), p 0.7006
+  old dates: only the buzzes read one minute earlier         hazard x0.76 (0.55 to 1.05), p 0.0946
+  old dates: one minute earlier, cue and clock only          hazard x0.82 (0.61 to 1.10), p 0.1706
+  new dates: only the buzzes read one minute earlier         hazard x0.59 (0.37 to 0.92), p 0.0248
+  new dates: one minute earlier, cue and clock only          hazard x1.38 (0.84 to 2.25), p 0.1746
+D 208 ascents: 0 before any buzz, 0 from above 100 m, 0 already silent, 208 at risk
+  standard error 0.350; at this spread a link is found in: x1.5 18%, x2 46%, x3 85%
+  had risen 10 m or more in the three minutes before the forecast: 65% of the ascents at risk
+  last climb starts from less than 80% of the deepest point: 88 of 208, less than 60%: 6
+  all: only the buzzes read one minute earlier               hazard x1.36 (0.72 to 2.60), p 0.3268
+  all: one minute earlier, cue and clock only                hazard x1.48 (0.80 to 2.74), p 0.1944
+  without new dives after a sonar experiment                 hazard x1.15 (0.66 to 2.01), p 0.6086
+      342 dives, 269 at risk
+    the same, one minute earlier                             hazard x0.64 (0.46 to 0.89), p 0.0106
+    the same, new dates alone                                hazard x1.55 (0.28 to 8.55), p 0.5767
+      107 dives, 96 at risk
+  nor after other sonar or killer or pilot whales            hazard x1.93 (0.98 to 3.82), p 0.0580
+      173 dives, 128 at risk
+both seas, weighted by precision: hazard x1.03 (0.70 to 1.50)
+N made-up link x1: forecast gain, middle -0.00014, 90% of worlds -0.00043 to +0.00040, at or below the real one (-0.00011) 61%
+N made-up link x2: forecast gain, middle +0.00138, 90% of worlds -0.00094 to +0.00560, at or below the real one (-0.00011) 12%
+D made-up link x1: forecast gain, middle -0.00012, 90% of worlds -0.00037 to +0.00030, at or below the real one (-0.00033) 7%
+D made-up link x2: forecast gain, middle +0.00072, 90% of worlds -0.00018 to +0.00249, at or below the real one (-0.00033) 4%

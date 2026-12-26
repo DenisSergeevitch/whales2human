@@ -1,0 +1,86 @@
+POST HOC, after the held result and a second review. The plan verdict stays NOT HELD.
+
+## A. What there was to forecast
+
+development dates
+  2014-04-16 points   90: ascending  12 (cue   1), descending   78 (cue  29); of the descending, net ascent over t+2 to t+32  0 (cue 0), ascending over its last 10 s  0 (cue 0)
+  2014-04-24 points   92: ascending  58 (cue  17), descending   34 (cue   6); of the descending, net ascent over t+2 to t+32  0 (cue 0), ascending over its last 10 s  0 (cue 0)
+  2014-04-29 points  157: ascending  21 (cue   0), descending  136 (cue  50); of the descending, net ascent over t+2 to t+32 18 (cue 0), ascending over its last 10 s 25 (cue 0)
+  2015-03-02 points  621: ascending 227 (cue  73), descending  394 (cue 125); of the descending, net ascent over t+2 to t+32 13 (cue 0), ascending over its last 10 s 21 (cue 0)
+  2015-03-19 points   87: ascending  22 (cue   5), descending   65 (cue  18); of the descending, net ascent over t+2 to t+32  1 (cue 0), ascending over its last 10 s  1 (cue 0)
+  2015-03-26 points   93: ascending  13 (cue   5), descending   80 (cue  27); of the descending, net ascent over t+2 to t+32  7 (cue 6), ascending over its last 10 s  7 (cue 6)
+  2015-03-31 points  366: ascending 101 (cue   9), descending  265 (cue  49); of the descending, net ascent over t+2 to t+32 13 (cue 0), ascending over its last 10 s 17 (cue 0)
+  all        points 1506: ascending 454 (cue 110), descending 1052 (cue 304); of the descending, net ascent over t+2 to t+32 52 (cue 6), ascending over its last 10 s 71 (cue 6)
+  the 52 descending points with net ascent lie in 15 stretches on tags {'sw061b': 13, 'sw078b': 1, 'sw085a': 7, 'sw090a': 6, 'sw090b': 7, 'sw119a': 8, 'sw119b': 10}
+  at these points v0 is -0.288 to -0.004 m/s and the depth 21 to 174 m
+  descending: median v0 -1.13 m/s, SD of y 0.138 m/s
+  ascending: median v0 +1.13 m/s, SD of y 0.164 m/s
+
+later dates
+  2015-04-01 points  267: ascending  44 (cue   8), descending  223 (cue  74); of the descending, net ascent over t+2 to t+32  0 (cue 0), ascending over its last 10 s  0 (cue 0)
+  2015-04-07 points   52: ascending   0 (cue   0), descending   52 (cue  13); of the descending, net ascent over t+2 to t+32  0 (cue 0), ascending over its last 10 s  0 (cue 0)
+  2015-04-10 points  124: ascending  24 (cue   8), descending  100 (cue  38); of the descending, net ascent over t+2 to t+32  1 (cue 0), ascending over its last 10 s  1 (cue 0)
+  2016-04-12 points  202: ascending  85 (cue  14), descending  117 (cue  31); of the descending, net ascent over t+2 to t+32  0 (cue 0), ascending over its last 10 s  0 (cue 0)
+  2016-04-24 points   47: ascending   0 (cue   0), descending   47 (cue   7); of the descending, net ascent over t+2 to t+32  0 (cue 0), ascending over its last 10 s  0 (cue 0)
+  2016-05-12 points   84: ascending  31 (cue   9), descending   53 (cue  20); of the descending, net ascent over t+2 to t+32  0 (cue 0), ascending over its last 10 s  0 (cue 0)
+  2016-05-13 points   42: ascending   0 (cue   0), descending   42 (cue   6); of the descending, net ascent over t+2 to t+32  0 (cue 0), ascending over its last 10 s  0 (cue 0)
+  all        points  818: ascending 184 (cue  39), descending  634 (cue 189); of the descending, net ascent over t+2 to t+32  1 (cue 0), ascending over its last 10 s  1 (cue 0)
+  the 1 descending points with net ascent lie in 1 stretches on tags {'sw100b': 1}
+  at these points v0 is -0.004 to -0.004 m/s and the depth 21 to 21 m
+  descending: median v0 -1.14 m/s, SD of y 0.171 m/s
+  ascending: median v0 +1.33 m/s, SD of y 0.164 m/s
+
+## B. Codas credited to both wearers of a tag pair
+  sw078a/078b: no shared coda
+  sw078a/078c: codas on both tags 9, credited to both wearers 0
+  sw078b/078c: codas on both tags 4, credited to both wearers 0
+  sw090a/090b: codas on both tags 182, credited to both wearers 8 (of 142 and 40 own codas)
+  sw091a/091b: codas on both tags 60, credited to both wearers 6 (of 56 and 54 own codas)
+  sw100a/100b: codas on both tags 1, credited to both wearers 0
+  sw106a/106b: no shared coda
+  sw114a/114b: no shared coda
+  sw119a/119b: codas on both tags 75, credited to both wearers 37 (of 59 and 54 own codas)
+  sw133a/133b: codas on both tags 9, credited to both wearers 0
+  development cue points with such a coda: sw090a 3 of 37, sw090b 3 of 21, sw119a 25 of 25, sw119b 25 of 25; together 56 of 414
+  later cue points with such a coda: sw091a 5 of 34, sw091b 5 of 48; together 10 of 228
+  as scored: development 1506 points (414 cue), leave one date out -0.000089 (2/7); later 818 points (228 cue), gain +0.000047 on 3/7 scored dates, rotation p 0.344, contrast +0.0063, one-sided p 0.604
+  P3: development 1450 points (358 cue), leave one date out -0.000157 (2/6); later 808 points (218 cue), gain +0.000050 on 3/7 scored dates, rotation p 0.358, contrast +0.0038, one-sided p 0.596
+  P3b: development 1506 points (358 cue), leave one date out -0.000153 (2/6); later 818 points (218 cue), gain +0.000040 on 3/7 scored dates, rotation p 0.374, contrast +0.0048, one-sided p 0.608
+  P4: development 1284 points (192 cue), leave one date out -0.000083 (1/6); later 680 points (90 cue), gain +0.000006 on 2/4 scored dates, rotation p 0.290, contrast -0.0066, one-sided p 0.345
+
+## C. Codas starting while the wearer is level at depth (30 s speed -0.1 to +0.3 m/s downward, >= 50 m)
+  sw061b (development): 112 of 648 deep codas, 3 own, of these 0 credited to both wearers of a pair
+  sw119a (development): 5 of 21 deep codas, 5 own, of these 5 credited to both wearers of a pair
+  sw119b (development): 5 of 22 deep codas, 5 own, of these 5 credited to both wearers of a pair
+  development tags together: 122 of 1075 deep codas, 13 own, 3 own and not credited twice
+  later tags together: 0 of 581 deep codas, 0 own, 0 own and not credited twice
+
+## D. The planned S06_COMPASS=mag sensitivity
+  sw106b [1 faults of the depth bridged; wrong sign turned, magnetometer blamed; ends at 32120 s, where the tag came off]: against the default the roll only changes sign, largest |roll + roll before| 0.0e+00 rad
+  sw114b [1 faults of the depth bridged; wrong sign turned, magnetometer blamed; ends at 23360 s, where the tag came off]: against the default the roll only changes sign, largest |roll + roll before| 0.0e+00 rad
+  sw119b [3 faults of the depth bridged; wrong sign turned, magnetometer blamed; ends at 31580 s, where the tag came off]: against the default the roll only changes sign, largest |roll + roll before| 0.0e+00 rad
+  same points: True; largest difference in any feature or y: 0.0e+00
+  mag: development 1506 points (414 cue), leave one date out -0.000089 (2/7); later 818 points (228 cue), gain +0.000047 on 3/7 scored dates, rotation p 0.344, contrast +0.0063, one-sided p 0.604
+
+## E. What this test could detect
+  arrays against score.py: largest difference of a per-date gain 1e-17; verdict NOT HELD, placebo -0.000223
+  E1. shift planted at the real cue points (on top of whatever is there)
+    -0.10 m/s: gain +0.002095, 6/7 dates, rotation p 0.001, contrast p 0.003, HELD
+    -0.05 m/s: gain +0.000708, 6/7 dates, rotation p 0.005, contrast p 0.068, INCONCLUSIVE
+    -0.03 m/s: gain +0.000356, 6/7 dates, rotation p 0.063, contrast p 0.227, INCONCLUSIVE
+    +0.00 m/s: gain +0.000047, 3/7 dates, rotation p 0.344, contrast p 0.604, NOT HELD
+    +0.03 m/s: gain -0.000001, 4/7 dates, rotation p 0.237, contrast p 0.099, NOT HELD
+    +0.05 m/s: gain +0.000113, 4/7 dates, rotation p 0.078, contrast p 0.022, INCONCLUSIVE
+    +0.10 m/s: gain +0.000904, 6/7 dates, rotation p 0.001, contrast p 0.001, HELD
+  E2. 200 rotated placements of all own codas for each shift, 199 rotations each
+    +0.00 m/s: rotation p <= .05 in 6%, HELD 2%, INCONCLUSIVE 16%, NOT HELD 82% (later cue points: median 208)
+    +0.03 m/s: rotation p <= .05 in 22%, HELD 16%, INCONCLUSIVE 32%, NOT HELD 52% (later cue points: median 210)
+    +0.05 m/s: rotation p <= .05 in 52%, HELD 40%, INCONCLUSIVE 40%, NOT HELD 20% (later cue points: median 208)
+    +0.10 m/s: rotation p <= .05 in 96%, HELD 83%, INCONCLUSIVE 12%, NOT HELD 4% (later cue points: median 209)
+    +0.15 m/s: rotation p <= .05 in 100%, HELD 97%, INCONCLUSIVE 2%, NOT HELD 0% (later cue points: median 208)
+
+## F. Two small points
+  per-date placebo gains, absolute, against the real mean gain: 12.0 to 34.4 times
+  blank Focal on the 22 tags with an own coda: 0; on sw133b (not used): 157
+  development: Focal 1 1116, Focal 0 1876
+  later: Focal 1 307, Focal 0 477

@@ -55,7 +55,7 @@ Data: [Sharma et al. dialogue table](../../SOURCES.md#s01-dominica-dialogues). D
 - **Shuffled cue** (1,000 permutations within date and stratum): median −0.00013, 95th percentile +0.00059. p = 0.9201.
 - **Rotated cue** (1,000 rotations within recording and caller): median −0.00044, 95th percentile −0.00007. p = 0.6364.
 - **Pooled coefficient** −0.3473 (expected positive).
-- **Later dates** (reuse check): −0.00012, positive on 2/6.
+- **Later dates** (reuse check): −0.00012, positive on 2/6. *Post hoc sensitivity checks, added 2026-12-22 in [#1654](https://github.com/DenisSergeevitch/whales2human/pull/1654):* +0.00000, 2/5 without 1 April 2015, and +0.00019, 1/3 with those dates also joined when at most three days apart. Both use calendar gaps only and do not show that 31 March and 1 April are one encounter: the first has codas of units F and U, the second of unit S, with no identified whale in common. Six dates joined by recorded unit (S, J, A): +0.00013, 1/3. Joined by an identified whale in common: −0.00004, 1/4. All three units were also recorded on development dates ([units and whales by date](../../experiments/README.md#1654-s01-later-dates)). The sign depends on the grouping. The verdict comes from the development dates and stays.
 
 **Reading.** A stretched opening gap did not improve the forecast of an annotated start within 2 s. The fitted association is negative, opposite to the prediction.
 

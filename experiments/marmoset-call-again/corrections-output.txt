@@ -1,0 +1,21 @@
+1. Whales, 1183 pairs of T-2637: when does another whale's coda start? Counted from the START of her first coda
+   0.15 to  1 s: 253 pairs; others moved in time 146 (123 to 172)
+      1 to  2 s:  84 pairs; others moved in time 172 (142 to 201)
+      2 to  3 s:  68 pairs; others moved in time 168 (141 to 195)
+      3 to  5 s: 239 pairs; others moved in time 202 (173 to 231)
+      5 to 10 s:  80 pairs; others moved in time 97 (85 to 110)
+     10 to 30 s:  44 pairs; others moved in time 48 (40 to 55)
+2. Cage, planned model, without the quick runs of calls
+   silence over 0 s: unanswered 5936/11303, answered 2676/4168, -1.6 (-4.0 to +0.8)
+   silence over 1.5 s: unanswered 4227/6554, answered 2517/3870, -1.1 (-2.6 to +0.4)
+3. Cage: the mate calls within 1 s after the end of hers in 1461 answered pairs, 869 by chance. So about 592 real quick answers, 14% of 4168 answered pairs
+   A reaction planted after real quick answers only, on top of her real calls. 100 trials a row, planned rule
+    -10 points of repeats: effect -0.1; planned yes above 5 points 0%; T-2637's own rule: no 100%
+    -20 points of repeats: effect +1.5; planned yes above 5 points 0%; T-2637's own rule: same again 48%, not told from shared phases 41%, no 11%
+    -30 points of repeats: effect +3.1; planned yes above 5 points 0%; T-2637's own rule: same again 100%
+    -50 points of repeats: effect +6.1; planned yes above 5 points 0%; T-2637's own rule: same again 100%
+    -60 points of repeats: effect +7.6; planned yes above 5 points 29%; T-2637's own rule: same again 100%
+    +10 points of repeats: effect -3.1; planned yes above 5 points 0%; T-2637's own rule: another form 83%, no 9%, not told from shared phases 8%
+    +20 points of repeats: effect -4.5; planned yes above 5 points 0%; T-2637's own rule: another form 100%
+    +30 points of repeats: effect -6.0; planned yes above 5 points 0%; T-2637's own rule: another form 100%
+    +35 points of repeats: effect -6.7; planned yes above 5 points 0%; T-2637's own rule: another form 100%

@@ -1,0 +1,75 @@
+planned score. air guns, clock skip, shared clicks among, on dates, rolling | stretches, hours, both silent seen, expected | ratio (95%), p high | without any one date | reading
+cut    cut   all   nine  clock |  86 39.01  3711  3257.6 | 1.0891 (1.001-1.185) 0.0161 | 1.011 to 1.118 | SILENT TOGETHER
+cut    cut   all   nine  first |  86 39.01  3711  3255.5 | 1.0856 (1.001-1.178) 0.0172 | 1.007 to 1.114 | SILENT TOGETHER
+cut    cut   all   seven clock |  86 40.26  4046  3435.3 | 1.0955 (1.008-1.191) 0.0113 | 1.017 to 1.125 | SILENT TOGETHER
+cut    cut   all   seven first |  86 40.26  4046  3444.6 | 1.0913 (1.006-1.183) 0.0131 | 1.013 to 1.121 | SILENT TOGETHER
+cut    cut   usual nine  clock |  86 39.18  3760  3280.0 | 1.0935 (1.006-1.189) 0.0126 | 1.015 to 1.123 | SILENT TOGETHER
+cut    cut   usual nine  first |  86 39.18  3760  3282.5 | 1.0893 (1.004-1.181) 0.0143 | 1.011 to 1.119 | SILENT TOGETHER
+cut    cut   usual seven clock |  86 40.31  4051  3436.9 | 1.0988 (1.011-1.194) 0.0097 | 1.021 to 1.129 | SILENT TOGETHER
+cut    cut   usual seven first |  86 40.31  4051  3446.7 | 1.0942 (1.009-1.186) 0.0111 | 1.016 to 1.124 | SILENT TOGETHER
+cut    whole all   nine  clock |  84 38.22  3701  3227.1 | 1.0974 (1.008-1.195) 0.0097 | 1.019 to 1.118 | SILENT TOGETHER
+cut    whole all   nine  first |  84 38.22  3701  3224.7 | 1.0940 (1.008-1.187) 0.0103 | 1.016 to 1.115 | SILENT TOGETHER
+cut    whole all   seven clock |  84 39.47  4036  3404.8 | 1.1039 (1.014-1.201) 0.0064 | 1.026 to 1.125 | SILENT TOGETHER
+cut    whole all   seven first |  84 39.47  4036  3413.9 | 1.0998 (1.014-1.193) 0.0073 | 1.022 to 1.121 | SILENT TOGETHER
+cut    whole usual nine  clock |  84 38.39  3750  3249.5 | 1.1019 (1.012-1.199) 0.0073 | 1.024 to 1.123 | SILENT TOGETHER
+cut    whole usual nine  first |  84 38.39  3750  3251.7 | 1.0977 (1.012-1.191) 0.0079 | 1.020 to 1.119 | SILENT TOGETHER
+cut    whole usual seven clock |  84 39.52  4041  3406.4 | 1.1073 (1.018-1.205) 0.0054 | 1.030 to 1.129 | SILENT TOGETHER
+cut    whole usual seven first |  84 39.52  4041  3415.9 | 1.1026 (1.016-1.196) 0.0063 | 1.025 to 1.124 | SILENT TOGETHER
+moment cut   all   nine  clock |  86 39.01  3711  3257.6 | 1.0891 (1.001-1.185) 0.0161 | 1.011 to 1.118 | SILENT TOGETHER
+moment cut   all   nine  first |  86 39.01  3711  3255.4 | 1.0856 (1.001-1.178) 0.0172 | 1.007 to 1.114 | SILENT TOGETHER
+moment cut   all   seven clock |  86 40.26  4046  3435.2 | 1.0955 (1.008-1.191) 0.0112 | 1.017 to 1.125 | SILENT TOGETHER
+moment cut   all   seven first |  86 40.26  4046  3444.5 | 1.0913 (1.006-1.184) 0.0131 | 1.013 to 1.121 | SILENT TOGETHER
+moment cut   usual nine  clock |  86 39.18  3760  3279.9 | 1.0935 (1.006-1.189) 0.0126 | 1.015 to 1.123 | SILENT TOGETHER
+moment cut   usual nine  first |  86 39.18  3760  3282.4 | 1.0893 (1.004-1.181) 0.0142 | 1.011 to 1.119 | SILENT TOGETHER
+moment cut   usual seven clock |  86 40.31  4051  3436.9 | 1.0988 (1.011-1.194) 0.0097 | 1.021 to 1.129 | SILENT TOGETHER
+moment cut   usual seven first |  86 40.31  4051  3446.6 | 1.0942 (1.009-1.186) 0.0111 | 1.016 to 1.124 | SILENT TOGETHER
+moment whole all   nine  clock |  84 38.22  3701  3227.1 | 1.0974 (1.008-1.195) 0.0096 | 1.019 to 1.118 | SILENT TOGETHER
+moment whole all   nine  first |  84 38.22  3701  3224.7 | 1.0940 (1.008-1.187) 0.0103 | 1.016 to 1.115 | SILENT TOGETHER
+moment whole all   seven clock |  84 39.47  4036  3404.7 | 1.1039 (1.014-1.201) 0.0065 | 1.026 to 1.125 | SILENT TOGETHER
+moment whole all   seven first |  84 39.47  4036  3413.8 | 1.0998 (1.014-1.193) 0.0073 | 1.022 to 1.121 | SILENT TOGETHER
+moment whole usual nine  clock |  84 38.39  3750  3249.4 | 1.1019 (1.012-1.199) 0.0072 | 1.024 to 1.123 | SILENT TOGETHER
+moment whole usual nine  first |  84 38.39  3750  3251.7 | 1.0977 (1.012-1.191) 0.0079 | 1.020 to 1.119 | SILENT TOGETHER
+moment whole usual seven clock |  84 39.52  4041  3406.4 | 1.1073 (1.018-1.205) 0.0054 | 1.030 to 1.129 | SILENT TOGETHER
+moment whole usual seven first |  84 39.52  4041  3415.9 | 1.1026 (1.016-1.196) 0.0063 | 1.025 to 1.124 | SILENT TOGETHER
+kept   cut   all   nine  clock | 102 45.92  4447  3864.8 | 1.0951 (1.007-1.191) 0.0111 | 1.017 to 1.125 | SILENT TOGETHER
+kept   cut   all   nine  first | 102 45.92  4447  3861.8 | 1.0917 (1.007-1.184) 0.0124 | 1.013 to 1.121 | SILENT TOGETHER
+kept   cut   all   seven clock | 102 47.30  4782  4040.0 | 1.1018 (1.014-1.198) 0.0077 | 1.024 to 1.133 | SILENT TOGETHER
+kept   cut   all   seven first | 102 47.30  4782  4049.3 | 1.0976 (1.012-1.190) 0.0095 | 1.020 to 1.128 | SILENT TOGETHER
+kept   cut   usual nine  clock | 102 46.09  4496  3887.1 | 1.0995 (1.011-1.195) 0.0084 | 1.021 to 1.130 | SILENT TOGETHER
+kept   cut   usual nine  first | 102 46.09  4496  3888.8 | 1.0954 (1.011-1.187) 0.0100 | 1.017 to 1.126 | SILENT TOGETHER
+kept   cut   usual seven clock | 102 47.35  4787  4041.6 | 1.1051 (1.017-1.201) 0.0063 | 1.027 to 1.137 | SILENT TOGETHER
+kept   cut   usual seven first | 102 47.35  4787  4051.4 | 1.1004 (1.015-1.193) 0.0074 | 1.023 to 1.131 | SILENT TOGETHER
+kept   whole all   nine  clock | 100 45.14  4437  3834.3 | 1.1035 (1.014-1.201) 0.0067 | 1.026 to 1.125 | SILENT TOGETHER
+kept   whole all   nine  first | 100 45.14  4437  3831.1 | 1.1002 (1.014-1.194) 0.0069 | 1.022 to 1.122 | SILENT TOGETHER
+kept   whole all   seven clock | 100 46.51  4772  4009.5 | 1.1102 (1.020-1.208) 0.0043 | 1.033 to 1.133 | SILENT TOGETHER
+kept   whole all   seven first | 100 46.51  4772  4018.6 | 1.1061 (1.019-1.200) 0.0050 | 1.028 to 1.128 | SILENT TOGETHER
+kept   whole usual nine  clock | 100 45.31  4486  3856.6 | 1.1079 (1.018-1.206) 0.0050 | 1.030 to 1.130 | SILENT TOGETHER
+kept   whole usual nine  first | 100 45.31  4486  3858.1 | 1.1039 (1.017-1.198) 0.0056 | 1.026 to 1.126 | SILENT TOGETHER
+kept   whole usual seven clock | 100 46.56  4777  4011.2 | 1.1136 (1.024-1.211) 0.0035 | 1.036 to 1.137 | SILENT TOGETHER
+kept   whole usual seven first | 100 46.56  4777  4020.6 | 1.1090 (1.022-1.203) 0.0042 | 1.032 to 1.132 | SILENT TOGETHER
+
+chance that keeps the phase of the dive (rolling plays no part)
+cut    cut   all   nine  | from the start: 86 stretches, 1.106 (1.005-1.217), p low 0.977 high 0.023, without one date 1.019 to 1.138 | from the end: 86 stretches, 1.069 (0.971-1.178), p low 0.938 high 0.062, without one date 1.001 to 1.093
+cut    cut   all   seven | from the start: 86 stretches, 1.112 (1.010-1.223), p low 0.982 high 0.018, without one date 1.025 to 1.145 | from the end: 86 stretches, 1.075 (0.976-1.184), p low 0.949 high 0.051, without one date 1.007 to 1.099
+cut    cut   usual nine  | from the start: 86 stretches, 1.111 (1.009-1.222), p low 0.981 high 0.019, without one date 1.024 to 1.144 | from the end: 86 stretches, 1.074 (0.976-1.183), p low 0.947 high 0.053, without one date 1.006 to 1.099
+cut    cut   usual seven | from the start: 86 stretches, 1.115 (1.013-1.227), p low 0.985 high 0.015, without one date 1.029 to 1.149 | from the end: 86 stretches, 1.079 (0.980-1.188), p low 0.957 high 0.043, without one date 1.011 to 1.104
+cut    whole all   nine  | from the start: 84 stretches, 1.107 (1.005-1.220), p low 0.982 high 0.019, without one date 1.020 to 1.135 | from the end: 84 stretches, 1.077 (0.979-1.184), p low 0.955 high 0.045, without one date 1.009 to 1.101
+cut    whole all   seven | from the start: 84 stretches, 1.113 (1.010-1.226), p low 0.985 high 0.016, without one date 1.026 to 1.141 | from the end: 84 stretches, 1.083 (0.985-1.190), p low 0.964 high 0.037, without one date 1.015 to 1.107
+cut    whole usual nine  | from the start: 84 stretches, 1.112 (1.009-1.226), p low 0.984 high 0.016, without one date 1.025 to 1.140 | from the end: 84 stretches, 1.082 (0.984-1.190), p low 0.963 high 0.038, without one date 1.015 to 1.107
+cut    whole usual seven | from the start: 84 stretches, 1.116 (1.013-1.230), p low 0.986 high 0.014, without one date 1.030 to 1.146 | from the end: 84 stretches, 1.087 (0.988-1.195), p low 0.967 high 0.034, without one date 1.019 to 1.112
+moment cut   all   nine  | from the start: 86 stretches, 1.117 (1.014-1.230), p low 0.985 high 0.015, without one date 1.030 to 1.151 | from the end: 86 stretches, 1.065 (0.967-1.174), p low 0.933 high 0.067, without one date 0.997 to 1.088
+moment cut   all   seven | from the start: 86 stretches, 1.122 (1.019-1.236), p low 0.987 high 0.013, without one date 1.036 to 1.157 | from the end: 86 stretches, 1.071 (0.972-1.180), p low 0.945 high 0.055, without one date 1.002 to 1.094
+moment cut   usual nine  | from the start: 86 stretches, 1.122 (1.018-1.236), p low 0.988 high 0.013, without one date 1.035 to 1.157 | from the end: 86 stretches, 1.070 (0.971-1.180), p low 0.944 high 0.056, without one date 1.002 to 1.094
+moment cut   usual seven | from the start: 86 stretches, 1.126 (1.022-1.240), p low 0.990 high 0.011, without one date 1.040 to 1.161 | from the end: 86 stretches, 1.074 (0.975-1.184), p low 0.951 high 0.049, without one date 1.006 to 1.099
+moment whole all   nine  | from the start: 84 stretches, 1.118 (1.014-1.233), p low 0.987 high 0.013, without one date 1.032 to 1.147 | from the end: 84 stretches, 1.073 (0.975-1.181), p low 0.952 high 0.049, without one date 1.005 to 1.096
+moment whole all   seven | from the start: 84 stretches, 1.123 (1.019-1.239), p low 0.989 high 0.011, without one date 1.037 to 1.154 | from the end: 84 stretches, 1.078 (0.980-1.187), p low 0.958 high 0.042, without one date 1.011 to 1.102
+moment whole usual nine  | from the start: 84 stretches, 1.123 (1.018-1.239), p low 0.989 high 0.011, without one date 1.037 to 1.153 | from the end: 84 stretches, 1.078 (0.979-1.187), p low 0.957 high 0.043, without one date 1.010 to 1.102
+moment whole usual seven | from the start: 84 stretches, 1.127 (1.022-1.243), p low 0.991 high 0.010, without one date 1.041 to 1.158 | from the end: 84 stretches, 1.082 (0.983-1.192), p low 0.963 high 0.038, without one date 1.015 to 1.107
+kept   cut   all   nine  | from the start: 102 stretches, 1.133 (1.029-1.247), p low 0.991 high 0.009, without one date 1.047 to 1.169 | from the end: 102 stretches, 1.079 (0.980-1.188), p low 0.954 high 0.046, without one date 1.011 to 1.104
+kept   cut   all   seven | from the start: 102 stretches, 1.138 (1.034-1.252), p low 0.992 high 0.008, without one date 1.052 to 1.175 | from the end: 102 stretches, 1.084 (0.985-1.193), p low 0.963 high 0.037, without one date 1.017 to 1.110
+kept   cut   usual nine  | from the start: 102 stretches, 1.137 (1.033-1.252), p low 0.993 high 0.008, without one date 1.052 to 1.175 | from the end: 102 stretches, 1.084 (0.985-1.193), p low 0.963 high 0.037, without one date 1.017 to 1.110
+kept   cut   usual seven | from the start: 102 stretches, 1.142 (1.037-1.256), p low 0.994 high 0.006, without one date 1.056 to 1.180 | from the end: 102 stretches, 1.088 (0.988-1.198), p low 0.967 high 0.033, without one date 1.021 to 1.114
+kept   whole all   nine  | from the start: 100 stretches, 1.134 (1.029-1.249), p low 0.993 high 0.007, without one date 1.048 to 1.166 | from the end: 100 stretches, 1.087 (0.988-1.195), p low 0.969 high 0.031, without one date 1.019 to 1.112
+kept   whole all   seven | from the start: 100 stretches, 1.139 (1.034-1.255), p low 0.995 high 0.005, without one date 1.054 to 1.172 | from the end: 100 stretches, 1.092 (0.993-1.201), p low 0.974 high 0.026, without one date 1.025 to 1.118
+kept   whole usual nine  | from the start: 100 stretches, 1.139 (1.033-1.255), p low 0.995 high 0.005, without one date 1.053 to 1.171 | from the end: 100 stretches, 1.092 (0.993-1.201), p low 0.974 high 0.026, without one date 1.025 to 1.118
+kept   whole usual seven | from the start: 100 stretches, 1.143 (1.037-1.259), p low 0.995 high 0.005, without one date 1.057 to 1.176 | from the end: 100 stretches, 1.096 (0.996-1.205), p low 0.977 high 0.023, without one date 1.029 to 1.123

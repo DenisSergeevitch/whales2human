@@ -1,0 +1,4 @@
+12 clips; clicks found in the clips alone: [62, 108, 83, 47, 28, 45, 107, 54, 104, 75, 83, 99]
+22 earthquakes without whales
+strong: 15. Short sounds a second without clicks: before 0.03, in the rumble 0.29. With the same clicks planted: before 1.48, in the rumble 1.53, ratio 1.03, lowest single ratio 0.39
+weaker: 7. Short sounds a second without clicks: before 0.02, in the rumble 0.01. With the same clicks planted: before 1.47, in the rumble 1.53, ratio 1.04, lowest single ratio 0.00

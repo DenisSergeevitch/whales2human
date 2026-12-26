@@ -2,6 +2,7 @@
 
     python3 figures.py heading OUT.png --dev A.pkl [...] --test B.pkl [...]
     python3 figures.py days    OUT.csv --test B.pkl [...]
+    python3 figures.py depth   OUT.png --dev A.pkl [...] --test B.pkl [...]
     python3 figures.py bahamas OUT.png --audio FOLDER"""
 import argparse
 
@@ -10,6 +11,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 
+import depth_checks  # noqa: E402
+import vertical  # noqa: E402
 from bahamas import CHANNEL, LATE, chains, clicks, grid, join, peaks, segment  # noqa: E402
 from heading import FULL, OWN, between_files, boot, forecasts, pair_windows, read  # noqa: E402
 
@@ -62,6 +65,40 @@ def heading(dev, test, out):
     fig.savefig(out, bbox_inches="tight", facecolor="white")
 
 
+def depth(dev, test, out):
+    fig, (a, b) = plt.subplots(1, 2, figsize=(9.2, 3.7), dpi=170, gridspec_kw=dict(wspace=0.28))
+    edges = np.array([-600, -300, -150, -50, 50, 150, 300, 600])
+    for paths, colour, label, dx in ((dev, DEV, "2018-2019, exploratory", -1), (test, TEST, "2019-2020, plan fixed first", 1)):
+        files = vertical.load(paths)
+        scale = vertical.standard(files)
+        day, z = vertical.together(files, scale)
+        rows = [boot(day, z[:, 0], np.ones(len(z)))[:2]]
+        day, z = vertical.apart_in_time(files, scale)
+        for lo, hi in ((0, 1), (1, 2), (2, 4), (4, 12)):
+            m = (z[:, 0] >= lo) & (z[:, 0] < hi)
+            rows.append(boot(day[m], z[m, 1], np.ones(m.sum()))[:2])
+        points(a, np.arange(5) + 0.09 * dx, rows, colour, label)
+        day, z = depth_checks.forecasts(files, True)
+        x, y, deeper = z[:, 3:9], z[:, 10], 500 * (z[:, 12] - z[:, 6])
+        extra = y - x @ np.linalg.lstsq(x, y, rcond=None)[0]
+        part = [(deeper >= lo) & (deeper < hi) for lo, hi in zip(edges[:-1], edges[1:])]
+        points(b, (edges[:-1] + edges[1:]) / 2 + 9 * dx, [boot(day[m], extra[m], np.ones(m.sum()))[:2] for m in part], colour, label)
+    a.set_title("Whales hunt at similar depths\nin the same minute", loc="left", fontsize=10)
+    a.set_xticks(range(5), ["same\nminute", "to 1 h", "1-2 h", "2-4 h", "4-12 h"])
+    a.axvline(0.5, color=GRID, lw=1, zorder=0)
+    a.set_xlabel("Time apart. Later it may be the same whale")
+    a.set_ylabel("Correlation of depths")
+    a.legend(frameon=False, loc="upper right", fontsize=8.5)
+    b.set_title("Drift towards the neighbours' depth:\nweak and not settled", loc="left", fontsize=10)
+    b.set_xlabel("Neighbours are deeper by, m")
+    b.set_ylabel("Extra downward speed in the next 2 min, m/s")
+    for x in (a, b):
+        x.axhline(0, color=SOFT, lw=1, zorder=1)
+        x.grid(axis="y", color=GRID, lw=0.8, zorder=0)
+        x.tick_params(length=0)
+    fig.savefig(out, bbox_inches="tight", facecolor="white")
+
+
 def bahamas(folder, out):
     times = [clicks(folder, c) - late for c, late in zip(CHANNEL, LATE)]
     whales = join([segment(times, p) for s, p in chains(peaks(times, *grid()), 8) if s >= 16])
@@ -102,12 +139,14 @@ def days(test, out):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("which", choices=["heading", "days", "bahamas"])
+    p.add_argument("which", choices=["heading", "days", "depth", "bahamas"])
     p.add_argument("out")
     p.add_argument("--dev", nargs="+", default=[])
     p.add_argument("--test", nargs="+", default=[])
     p.add_argument("--audio", help="folder with the 2002 Bahamas files")
     a = p.parse_args()
+    if a.which == "depth":
+        return depth(a.dev, a.test, a.out)
     dev, test = ([f for q in x for f in read(q)] for x in (a.dev, a.test))
     if a.which == "heading":
         heading(dev, test, a.out)

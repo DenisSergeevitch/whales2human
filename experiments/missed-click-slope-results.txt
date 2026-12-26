@@ -42,7 +42,7 @@ taken off: BAL -0.245  EC1 -0.135  FP -0.084  HEL -0.079  PALI -0.029  PO -0.055
   RI    SURVIVES
   SH    SURVIVES
   SI    SURVIVES
-READING: 6 of 6 survive
+BY DATE: 6 of 6 survive
 errors in 1%: pass with the slope taken off ['EC1', 'PALI', 'PO', 'RI', 'SH', 'SI']  taken off BAL -0.065  EC1 -0.044  FP -0.008  HEL -0.014  PALI -0.008  PO -0.004  REG -0.013  RI -0.009  SH -0.017  SI -0.014
 errors in 5%: pass with the slope taken off ['EC1', 'PALI', 'PO', 'RI', 'SH', 'SI']  taken off BAL -0.245  EC1 -0.135  FP -0.084  HEL -0.079  PALI -0.029  PO -0.055  REG -0.058  RI -0.052  SH -0.075  SI -0.071
 errors in 10%: pass with the slope taken off ['EC1', 'PALI', 'PO', 'RI', 'SH']  taken off BAL -0.336  EC1 -0.199  FP -0.129  HEL -0.131  PALI -0.056  PO -0.090  REG -0.101  RI -0.093  SH -0.120  SI -0.121
@@ -87,3 +87,120 @@ without all three kinds of suspects: 5 faster, 1 slower, 10 groups -> unresolved
 as many codas removed at random, missed:  BAL -0.337  EC1 -1.029  FP -0.081  HEL +0.254  PALI -0.899  PO -0.687  REG +0.058  RI -0.427  SH -0.353  SI -0.217
 as many codas removed at random, extra:  BAL -0.224  EC1 -1.027  FP -0.095  HEL +0.230  PALI -0.885  PO -0.666  REG +0.054  RI -0.489  SH -0.354  SI -0.204
 as many codas removed at random, joined:  BAL -0.240  EC1 -1.035  FP -0.107  HEL +0.235  PALI -0.887  PO -0.674  REG +0.052  RI -0.485  SH -0.355  SI -0.215
+
+BY ENCOUNTER, dates up to 1 days apart joined
+  T-1298  BAL    23 dates  20 encounters  -0.240  p 0.14197  adjusted 0.50482
+  T-1298  EC1    58 dates  40 encounters  -1.034  p 0.00000  adjusted 0.00005
+  T-1298  FP     26 dates  23 encounters  -0.107  p 0.35357  adjusted 0.50482
+  T-1298  HEL    37 dates  27 encounters  +0.235  p 0.02855  adjusted 0.14275
+  T-1298  PALI   15 dates   4 encounters  -0.887  p 0.12620  adjusted 0.50482
+  T-1298  PO     15 dates   8 encounters  -0.674  p 0.00794  adjusted 0.04767
+  T-1298  REG    50 dates  32 encounters  +0.052  p 0.19388  adjusted 0.50482
+  T-1298  RI     19 dates  18 encounters  -0.485  p 0.00139  adjusted 0.01112
+  T-1298  SH     47 dates  37 encounters  -0.355  p 0.00000  adjusted 0.00005
+  T-1298  SI     16 dates  10 encounters  -0.215  p 0.00184  adjusted 0.01288
+  screen  BAL    22 dates  19 encounters  -0.295  p 0.10885  adjusted 0.43540
+  screen  EC1    57 dates  39 encounters  -1.004  p 0.00000  adjusted 0.00005
+  screen  FP     26 dates  23 encounters  -0.044  p 0.68660  adjusted 0.68660
+  screen  HEL    37 dates  27 encounters  +0.260  p 0.01545  adjusted 0.07727
+  screen  PALI   15 dates   4 encounters  -0.887  p 0.12433  adjusted 0.43540
+  screen  PO     15 dates   8 encounters  -0.681  p 0.00799  adjusted 0.05439
+  screen  REG    50 dates  32 encounters  +0.061  p 0.12933  adjusted 0.43540
+  screen  RI     19 dates  18 encounters  -0.402  p 0.00777  adjusted 0.05439
+  screen  SH     47 dates  37 encounters  -0.343  p 0.00001  adjusted 0.00013
+  screen  SI     16 dates  10 encounters  -0.220  p 0.00189  adjusted 0.01516
+  offset  BAL    23 dates  20 encounters  +0.005  p 0.97646  adjusted 1.00000
+  offset  EC1    58 dates  40 encounters  -0.899  p 0.00000  adjusted 0.00005
+  offset  FP     26 dates  23 encounters  -0.023  p 0.83801  adjusted 1.00000
+  offset  HEL    37 dates  27 encounters  +0.314  p 0.00434  adjusted 0.03041
+  offset  PALI   15 dates   4 encounters  -0.858  p 0.12562  adjusted 0.37686
+  offset  PO     15 dates   8 encounters  -0.619  p 0.00789  adjusted 0.03945
+  offset  REG    50 dates  32 encounters  +0.110  p 0.01289  adjusted 0.05156
+  offset  RI     19 dates  18 encounters  -0.434  p 0.00290  adjusted 0.02324
+  offset  SH     47 dates  37 encounters  -0.281  p 0.00001  adjusted 0.00009
+  offset  SI     16 dates  10 encounters  -0.144  p 0.00598  adjusted 0.03588
+  reading: 3 of 6 survive, ['EC1', 'SH', 'SI']
+  all three kinds of suspects out: pass ['EC1', 'SH', 'SI']
+  offset at 1% errors: pass ['EC1', 'PO', 'RI', 'SH', 'SI']
+  offset at 5% errors: pass ['EC1', 'PO', 'RI', 'SH', 'SI']
+  offset at 10% errors: pass ['EC1', 'PO', 'RI', 'SH']
+  offset at 20% errors: pass ['EC1', 'PO', 'SH']
+  offset at 30% errors: pass ['EC1']
+
+BY ENCOUNTER, dates up to 2 days apart joined
+  T-1298  BAL    23 dates  19 encounters  -0.240  p 0.15130  adjusted 0.50584
+  T-1298  EC1    58 dates  34 encounters  -1.034  p 0.00000  adjusted 0.00005
+  T-1298  FP     26 dates  22 encounters  -0.107  p 0.35686  adjusted 0.63441
+  T-1298  HEL    37 dates  22 encounters  +0.235  p 0.02774  adjusted 0.13872
+  T-1298  PALI   15 dates   4 encounters  -0.887  p 0.12646  adjusted 0.50584
+  T-1298  PO     15 dates   8 encounters  -0.674  p 0.00775  adjusted 0.04650
+  T-1298  REG    50 dates  24 encounters  +0.052  p 0.31720  adjusted 0.63441
+  T-1298  RI     19 dates  15 encounters  -0.485  p 0.00230  adjusted 0.01840
+  T-1298  SH     47 dates  33 encounters  -0.355  p 0.00001  adjusted 0.00009
+  T-1298  SI     16 dates   9 encounters  -0.215  p 0.00391  adjusted 0.02737
+  screen  BAL    22 dates  18 encounters  -0.295  p 0.07256  adjusted 0.29024
+  screen  EC1    57 dates  33 encounters  -1.004  p 0.00000  adjusted 0.00005
+  screen  FP     26 dates  22 encounters  -0.044  p 0.69180  adjusted 0.69180
+  screen  HEL    37 dates  22 encounters  +0.260  p 0.01592  adjusted 0.08031
+  screen  PALI   15 dates   4 encounters  -0.887  p 0.12640  adjusted 0.37920
+  screen  PO     15 dates   8 encounters  -0.681  p 0.00753  adjusted 0.05274
+  screen  REG    50 dates  24 encounters  +0.061  p 0.23632  adjusted 0.47265
+  screen  RI     19 dates  15 encounters  -0.402  p 0.01338  adjusted 0.08031
+  screen  SH     47 dates  33 encounters  -0.343  p 0.00002  adjusted 0.00018
+  screen  SI     16 dates   9 encounters  -0.220  p 0.00413  adjusted 0.03304
+  offset  BAL    23 dates  19 encounters  +0.005  p 0.97971  adjusted 1.00000
+  offset  EC1    58 dates  34 encounters  -0.899  p 0.00000  adjusted 0.00005
+  offset  FP     26 dates  22 encounters  -0.023  p 0.84006  adjusted 1.00000
+  offset  HEL    37 dates  22 encounters  +0.314  p 0.00658  adjusted 0.04606
+  offset  PALI   15 dates   4 encounters  -0.858  p 0.12493  adjusted 0.37479
+  offset  PO     15 dates   8 encounters  -0.619  p 0.00793  adjusted 0.04758
+  offset  REG    50 dates  24 encounters  +0.110  p 0.04515  adjusted 0.18060
+  offset  RI     19 dates  15 encounters  -0.434  p 0.00565  adjusted 0.04524
+  offset  SH     47 dates  33 encounters  -0.281  p 0.00011  adjusted 0.00103
+  offset  SI     16 dates   9 encounters  -0.144  p 0.01180  adjusted 0.05902
+  reading: 2 of 6 survive, ['EC1', 'SH']
+  all three kinds of suspects out: pass ['EC1', 'SH', 'SI']
+  offset at 1% errors: pass ['EC1', 'PO', 'RI', 'SH', 'SI']
+  offset at 5% errors: pass ['EC1', 'PO', 'RI', 'SH']
+  offset at 10% errors: pass ['EC1', 'SH']
+  offset at 20% errors: pass ['EC1']
+  offset at 30% errors: pass ['EC1']
+
+BY ENCOUNTER, dates up to 3 days apart joined (main rule)
+  T-1298  BAL    23 dates  19 encounters  -0.240  p 0.15247  adjusted 0.49974
+  T-1298  EC1    58 dates  31 encounters  -1.034  p 0.00000  adjusted 0.00005
+  T-1298  FP     26 dates  22 encounters  -0.107  p 0.35632  adjusted 0.63472
+  T-1298  HEL    37 dates  21 encounters  +0.235  p 0.02753  adjusted 0.13765
+  T-1298  PALI   15 dates   4 encounters  -0.887  p 0.12493  adjusted 0.49974
+  T-1298  PO     15 dates   8 encounters  -0.674  p 0.00824  adjusted 0.06592
+  T-1298  REG    50 dates  23 encounters  +0.052  p 0.31736  adjusted 0.63472
+  T-1298  RI     19 dates  13 encounters  -0.485  p 0.00831  adjusted 0.06592
+  T-1298  SH     47 dates  32 encounters  -0.355  p 0.00001  adjusted 0.00009
+  T-1298  SI     16 dates   8 encounters  -0.215  p 0.00832  adjusted 0.06592
+  screen  BAL    22 dates  18 encounters  -0.295  p 0.07200  adjusted 0.28800
+  screen  EC1    57 dates  31 encounters  -1.004  p 0.00000  adjusted 0.00005
+  screen  FP     26 dates  22 encounters  -0.044  p 0.69248  adjusted 0.69248
+  screen  HEL    37 dates  21 encounters  +0.260  p 0.01549  adjusted 0.09297
+  screen  PALI   15 dates   4 encounters  -0.887  p 0.12577  adjusted 0.37731
+  screen  PO     15 dates   8 encounters  -0.681  p 0.00736  adjusted 0.05888
+  screen  REG    50 dates  23 encounters  +0.061  p 0.23365  adjusted 0.46730
+  screen  RI     19 dates  13 encounters  -0.402  p 0.03027  adjusted 0.15135
+  screen  SH     47 dates  32 encounters  -0.343  p 0.00001  adjusted 0.00013
+  screen  SI     16 dates   8 encounters  -0.220  p 0.00752  adjusted 0.05888
+  offset  BAL    23 dates  19 encounters  +0.005  p 0.97975  adjusted 1.00000
+  offset  EC1    58 dates  31 encounters  -0.899  p 0.00000  adjusted 0.00005
+  offset  FP     26 dates  22 encounters  -0.023  p 0.83804  adjusted 1.00000
+  offset  HEL    37 dates  21 encounters  +0.314  p 0.00677  adjusted 0.05416
+  offset  PALI   15 dates   4 encounters  -0.858  p 0.12518  adjusted 0.37555
+  offset  PO     15 dates   8 encounters  -0.619  p 0.00774  adjusted 0.05421
+  offset  REG    50 dates  23 encounters  +0.110  p 0.04436  adjusted 0.17746
+  offset  RI     19 dates  13 encounters  -0.434  p 0.01522  adjusted 0.09135
+  offset  SH     47 dates  32 encounters  -0.281  p 0.00014  adjusted 0.00126
+  offset  SI     16 dates   8 encounters  -0.144  p 0.02282  adjusted 0.11410
+  READING: 2 of 6 survive, ['EC1', 'SH']
+  all three kinds of suspects out: pass ['EC1', 'SH']
+  offset at 1% errors: pass ['EC1', 'SH']
+  offset at 5% errors: pass ['EC1', 'SH']
+  offset at 10% errors: pass ['EC1', 'SH']
+  offset at 20% errors: pass ['EC1']
+  offset at 30% errors: pass ['EC1']

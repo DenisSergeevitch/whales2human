@@ -1,0 +1,297 @@
+synthetic boundary and optimization checks passed
+gates (965, 262, 130, 65, 2559) 116/48.351625=2.399092
+40 vs 41 mark ceiling on the wide table: same near pairs and flags
+broad split: in target, pairs, witnesses, shared
+True 116 46 0
+False 146 84 65
+target near edges, distinct wearer and other 116 116 116
+exact boundaries by panel (nearest distances)
+262 0 0 starts at zero 7
+116 0 0 starts at zero 0
+primary 116/48.351625=2.399092 baseline-mark 46 removed 70 minimum 46/44.391600=1.036232 needed free/any/paid 56 55 0
+removed pairs and expected 70/3.960025=17.676658
+threshold 1.0 free/any/paid None 71 2
+threshold 1.33 free/any/paid 56 55 0
+threshold 1.94 free/any/paid 24 24 0
+drop budget, retained observed/expected, last removed line
+0 116/48.351625=2.399092 -
+10 106/48.126625=2.202523 172
+25 91/47.547087=1.913892 3217
+26 90/47.496719=1.894868 142
+52 64/45.838619=1.396203 593
+54 62/45.688619=1.357012 723
+55 61/45.613619=1.337320 774
+56 60/45.538619=1.317563 782
+60 56/45.238619=1.237880 1670
+70 46/44.391600=1.036232 1885
+one removal order, CSV lines 383 1941 2246 2251 3112 3131 3298 3464 33 172 247 328 521 1185 1193 1850 2045 2279 2840 3124 3130 3199 3516 3126 3217 142 20 31 94 112 420 515 749 772 1889 2585 3084 3301 3715 345 854 863 1927 3089 117 237 242 358 514 565 587 593 596 723 774 782 794 1443 1446 1670 1706 1887 1911 2039 1359 10 183 776 781 1885
+release 1 45/44.372850=1.014134
+release 2 44/44.354100=0.992017
+release 5 41/44.260350=0.926337
+release 10 36/44.072850=0.816829
+061b 51/24.795514=2.056824 marked 14
+omit-061b 65/23.556111=2.759369 baseline-mark 32 removed 33 minimum 32/21.910986=1.460455 needed free/any/paid None 36 3
+078a 4/3.115606=1.283859 marked 1
+omit-078a 112/45.236019=2.475903 baseline-mark 45 removed 67 minimum 45/41.509394=1.084092 needed free/any/paid 56 55 0
+085a 16/6.519277=2.454260 marked 7
+omit-085a 100/41.832348=2.390495 baseline-mark 39 removed 61 minimum 39/38.444198=1.014457 needed free/any/paid 48 47 0
+090a 11/3.695188=2.976844 marked 6
+omit-090a 105/44.656437=2.351285 baseline-mark 40 removed 65 minimum 40/40.883912=0.978380 needed free/any/paid 49 49 0
+091a 4/1.863012=2.147060 marked 3
+omit-091a 112/46.488612=2.409192 baseline-mark 43 removed 69 minimum 43/42.584838=1.009749 needed free/any/paid 54 53 0
+097a 2/0.440625=4.539007 marked 1
+omit-097a 114/47.911000=2.379412 baseline-mark 45 removed 69 minimum 45/43.988475=1.022995 needed free/any/paid 54 54 0
+100b 7/1.662725=4.209958 marked 5
+omit-100b 109/46.688900=2.334602 baseline-mark 41 removed 68 minimum 41/42.857938=0.956649 needed free/any/paid 51 50 0
+103a 8/1.584254=5.049696 marked 1
+omit-103a 108/46.767371=2.309302 baseline-mark 45 removed 63 minimum 45/43.049384=1.045311 needed free/any/paid 50 49 0
+106a 2/1.312500=1.523810 marked 0
+omit-106a 114/47.039125=2.423514 baseline-mark 46 removed 68 minimum 46/43.154100=1.065947 needed free/any/paid 56 55 0
+114b 0/0.863125=0.000000 marked 0
+omit-114b 116/47.488500=2.442697 baseline-mark 46 removed 70 minimum 46/43.528475=1.056779 needed free/any/paid 57 56 0
+115b 1/0.404300=2.473411 marked 0
+omit-115b 115/47.947325=2.398465 baseline-mark 46 removed 69 minimum 46/44.006050=1.045311 needed free/any/paid 55 55 0
+119a 2/0.704274=2.839804 marked 1
+omit-119a 114/47.647351=2.392578 baseline-mark 45 removed 69 minimum 45/43.724826=1.029164 needed free/any/paid 55 54 0
+133a 7/0.731250=9.572650 marked 6
+omit-133a 109/47.620375=2.288936 baseline-mark 40 removed 69 minimum 40/43.716600=0.914984 needed free/any/paid 49 49 0
+134a 1/0.659975=1.515209 marked 1
+omit-134a 115/47.691650=2.411324 baseline-mark 45 removed 70 minimum 45/43.731625=1.029004 needed free/any/paid 56 55 0
+omit-090a-091a 101/42.793424=2.360176 baseline-mark 37 removed 64 minimum 37/39.077150=0.946845 needed free/any/paid 48 47 0
+band-1-10 116/48.351625=2.399092 baseline-mark 46 removed 95 minimum 21/42.829750=0.490313 needed free/any/paid 55 55 0
+band-1-15 116/48.351625=2.399092 baseline-mark 46 removed 80 minimum 36/43.716319=0.823491 needed free/any/paid 56 55 0
+band-1-25 116/48.351625=2.399092 baseline-mark 46 removed 62 minimum 54/44.748763=1.206737 needed free/any/paid 56 55 0
+band-2-20 116/48.351625=2.399092 baseline-mark 46 removed 70 minimum 46/44.391600=1.036232 needed free/any/paid 56 55 0
+band-5-20 116/48.351625=2.399092 baseline-mark 46 removed 73 minimum 43/44.185350=0.973173 needed free/any/paid 56 55 0
+all 116/48.351625=2.399092 baseline-mark 46 removed 70 minimum 46/44.391600=1.036232 needed free/any/paid 56 55 0
+omit00 116/48.351625=2.399092 baseline-mark 46 removed 76 minimum 40/44.072850=0.907588 needed free/any/paid 56 55 0
+later 116/48.351625=2.399092 baseline-mark 46 removed 77 minimum 39/43.997850=0.886407 needed free/any/paid 56 55 0
+two 116/48.351625=2.399092 baseline-mark 46 removed 97 minimum 19/42.760069=0.444340 needed free/any/paid 55 55 0
+max-10 116/48.351625=2.399092 baseline-mark 46 removed 60 minimum 56/44.914412=1.246816 needed free/any/paid 56 55 0
+max-15 116/48.351625=2.399092 baseline-mark 46 removed 70 minimum 46/44.391600=1.036232 needed free/any/paid 56 55 0
+max-20 116/48.351625=2.399092 baseline-mark 46 removed 70 minimum 46/44.391600=1.036232 needed free/any/paid 56 55 0
+screens-True-False 119/49.026625=2.427253 baseline-mark 49 removed 70 minimum 49/45.066600=1.087280 needed free/any/paid 58 57 0
+screens-False-True 152/55.672178=2.730269 baseline-mark 64 removed 88 minimum 64/50.756747=1.260916 needed free/any/paid 84 83 0
+screens-False-False 155/56.422178=2.747147 baseline-mark 67 removed 88 minimum 67/51.506747=1.300800 needed free/any/paid 87 85 0
+round-us 116/48.351625=2.399092 baseline-mark 46 removed 70 minimum 46/44.391600=1.036232 needed free/any/paid 56 55 0
+recluster 65 2489 46/44.391600=1.036232
+merge either-first 70 onsets moved 35 clusters 65 rows 2486 46/44.197857=1.040774
+merge wearer-first 35 onsets moved 0 clusters 65 rows 2523 81/46.242882=1.751621
+broad witness observed/shift expectation, ratio and group-resampling interval
+overlap groups 86 unsupported 0 empty draws 0 130/145.7880=0.8917 [0.7943,1.0143]
+also-near groups 86 unsupported 0 empty draws 0 130/154.9748=0.8388 [0.7417,0.9599]
+also-no-shared groups 86 unsupported 0 empty draws 0 130/154.7585=0.8400 [0.7430,0.9622]
+target witness observed/shift expectation, ratio and group-resampling interval
+overlap groups 13 unsupported 0 empty draws 0 46/63.8774=0.7201 [0.5719,0.9840]
+also-near groups 13 unsupported 0 empty draws 0 46/68.6042=0.6705 [0.5275,0.9384]
+also-no-shared groups 13 unsupported 0 empty draws 0 46/68.5000=0.6715 [0.5276,0.9392]
+May 140 9 files 8 clusters 244 calls
+140 8/6.562248=1.219094 baseline-mark 5 removed 3 minimum 5/6.318498=0.791327 needed free/any/paid 0 0 0
+May 143 8 files 4 clusters 107 calls
+143 0/1.690370=0.000000 baseline-mark 0 removed 0 minimum 0/1.690370=0.000000 needed free/any/paid 0 0 0
+May both 17 files 12 clusters 351 calls
+both 8/8.252618=0.969389 baseline-mark 5 removed 3 minimum 5/8.008868=0.624308 needed free/any/paid 0 0 0
+merged spans overlapping another wearer row 0
+shape same tag incomplete 0 matched 4 donors 12 rougher 4 medians 0.75087 0.10033
+shape other dates incomplete 0 matched 39 donors 45 rougher 39 medians 0.66922 0.06897
+isolated above other-date maximum, early only False total 110 unsupported 0 outside 12
+isolated above other-date maximum, early only True total 83 unsupported 0 outside 6
+strict match counts by target tag [('061b', 29), ('085a', 4), ('090a', 1), ('097a', 1), ('100b', 2), ('115b', 1), ('133a', 1)]
+strict match other lines [10, 20, 33, 94, 112, 142, 172, 237, 242, 247, 328, 345, 358, 420, 514, 515, 521, 565, 587, 593, 596, 772, 774, 776, 781, 782, 863, 1185, 1193, 1670, 1885, 1887, 1889, 2279, 2840, 3084, 3089, 3464, 3715]
+exclude 061b on both sides, supported and disjoint 10 5
+maximum disjoint matches 14 one control 21 largest reuse 19
+S19A relaxation 0 support 39 tags 7 donors 45 above largest 39 rougher than both parts 57 of 65
+required outside 25 delete all inside and unmatched 85/46.769937=1.817407
+maximum disjoint matches 26 one control 31 largest reuse 20
+S19A relaxation 1 support 62 tags 12 donors 62 above largest 59 rougher than both parts 57 of 65
+required outside 45 delete all inside and unmatched 105/47.668225=2.202725
+maximum disjoint matches 40 one control 0 largest reuse 38
+S19A relaxation 2 support 70 tags 12 donors 107 above largest 57 rougher than both parts 57 of 65
+required outside 43 delete all inside and unmatched 103/47.731094=2.157922
+maximum disjoint matches 2 one control 0 largest reuse 2
+May relaxation 0 support 2 tags 1 donors 2 above largest 2 rougher than both parts 3 of 3
+required outside 0 delete all inside and unmatched 7/8.158868=0.857962
+maximum disjoint matches 3 one control 1 largest reuse 2
+May relaxation 1 support 3 tags 1 donors 3 above largest 3 rougher than both parts 3 of 3
+required outside 0 delete all inside and unmatched 8/8.252618=0.969389
+maximum disjoint matches 3 one control 0 largest reuse 3
+May relaxation 2 support 3 tags 1 donors 6 above largest 3 rougher than both parts 3 of 3
+required outside 0 delete all inside and unmatched 8/8.252618=0.969389
+new checks targeted 14 60/44.766600=1.340285
+one set of pairs to check (wearer,other) by S19A line
+061b 384 383 0.018750
+085a 1942 1941 0.018750
+090a 2245 2246 0.018750
+090a 2250 2251 0.018750
+103a 3111 3112 0.018750
+103a 3132 3131 0.018750
+106a 3297 3298 0.018750
+115b 3465 3464 0.018750
+061b 34 33 0.037500
+061b 173 172 0.037500
+061b 246 247 0.037500
+061b 329 328 0.037500
+061b 520 521 0.037500
+061b 1184 1185 0.037500
+new checks any 15 61/45.613619=1.337320
+inputs verified: 220 files
+stereo 9 10 two 0
+stereo 20 21 two 0
+stereo 31 32 two 0
+stereo 33 34 two 0
+stereo 42 43 two 1
+stereo 44 45 two 1
+stereo 71 72 two 1
+stereo 92 93 two 1
+stereo 94 95 two 0
+stereo 112 113 unmeasured 0
+stereo 116 117 two 0
+stereo 118 119 two 1
+stereo 136 137 two 1
+stereo 142 143 two 0
+stereo 172 173 two 0
+stereo 183 184 two 0
+stereo 189 190 two 1
+direction, mark [(('two', False), 9), (('two', True), 7), (('unmeasured', False), 1)]
+protect two directions too 116/48.351625=2.399092 baseline-mark 46 removed 61 minimum 55/44.943088=1.223770 needed free/any/paid 56 55 0
+new checks targeted 5 60/45.036838=1.332243
+one set of pairs to check (wearer,other) by S19A line
+061b 384 383 0.018750
+085a 1942 1941 0.018750
+090a 2245 2246 0.018750
+090a 2250 2251 0.018750
+103a 3111 3112 0.018750
+new checks any 6 61/45.457738=1.341906
+level 1.33 failures 0 targeted / any 5 6
+level 1.33 failures 1 targeted / any 6 7
+level 1.33 failures 2 targeted / any 7 8
+level 1.33 failures 5 targeted / any 10 11
+level 1.35 failures 0 targeted / any 6 7
+level 1.35 failures 1 targeted / any 7 8
+level 1.35 failures 2 targeted / any 8 9
+level 1.35 failures 5 targeted / any 11 12
+level 1.36 failures 0 targeted / any 7 7
+level 1.36 failures 1 targeted / any 8 9
+level 1.36 failures 2 targeted / any 9 10
+level 1.36 failures 5 targeted / any 12 13
+level 1.5 failures 0 targeted / any 13 15
+level 1.5 failures 1 targeted / any 14 16
+level 1.5 failures 2 targeted / any 15 17
+level 1.5 failures 5 targeted / any 19 20
+audit: tag wearer_line other_line mark stereo shift_mass review_priority
+061b 9 10 0 two 0.0886187500 -
+061b 21 20 0 two 0.0562500000 -
+061b 32 31 0 two 0.0562500000 -
+061b 34 33 0 two 0.0375000000 -
+061b 42 43 1 two 0.0420687500 -
+061b 45 44 1 two 0.0609562500 -
+061b 72 71 1 two 0.0375000000 -
+061b 93 92 1 two 0.0656250000 -
+061b 95 94 0 two 0.0562500000 -
+061b 113 112 0 unmeasured 0.0562500000 24
+061b 116 117 0 two 0.0750000000 -
+061b 119 118 1 two 0.0562500000 -
+061b 137 136 1 two 0.0375000000 -
+061b 143 142 0 two 0.0503687500 -
+061b 173 172 0 two 0.0375000000 -
+061b 184 183 0 two 0.0937500000 -
+061b 190 189 1 two 0.0375000000 -
+061b 238 237 0 unavailable 0.0750000000 39
+061b 241 242 0 unavailable 0.0750000000 40
+061b 246 247 0 unavailable 0.0375000000 9
+061b 329 328 0 unavailable 0.0375000000 10
+061b 346 345 0 unavailable 0.0571625000 34
+061b 351 352 1 unavailable 0.0750000000 -
+061b 359 358 0 unavailable 0.0750000000 41
+061b 364 363 1 unavailable 0.0750000000 -
+061b 384 383 0 unavailable 0.0187500000 1
+061b 419 420 0 unavailable 0.0562500000 25
+061b 513 514 0 unavailable 0.0750000000 42
+061b 516 515 0 unavailable 0.0562500000 26
+061b 520 521 0 unavailable 0.0375000000 11
+061b 564 565 0 unavailable 0.0750000000 43
+061b 586 587 0 unavailable 0.0750000000 44
+061b 589 590 1 unavailable 0.0750000000 -
+061b 592 593 0 unavailable 0.0750000000 45
+061b 595 596 0 unavailable 0.0750000000 46
+061b 724 723 0 unavailable 0.0750000000 47
+061b 750 749 0 unavailable 0.0562500000 27
+061b 773 772 0 unavailable 0.0562500000 28
+061b 775 774 0 unavailable 0.0750000000 48
+061b 777 776 0 unavailable 0.0937500000 59
+061b 778 779 1 unavailable 0.1125000000 -
+061b 780 781 0 unavailable 0.0937500000 60
+061b 783 782 0 unavailable 0.0750000000 49
+061b 795 794 0 unavailable 0.0750000000 50
+061b 853 854 0 unavailable 0.0656250000 35
+061b 864 863 0 unavailable 0.0656250000 36
+061b 1158 1157 1 unavailable 0.0375000000 -
+061b 1171 1170 1 unavailable 0.0562500000 -
+061b 1184 1185 0 unavailable 0.0375000000 12
+061b 1191 1190 1 unavailable 0.0562500000 -
+061b 1192 1193 0 unavailable 0.0375000000 13
+078a 1358 1359 0 unavailable 0.0834000000 58
+078a 1444 1443 0 unavailable 0.0750000000 51
+078a 1445 1446 0 unavailable 0.0750000000 52
+078a 1447 1448 1 unavailable 0.0656250000 -
+085a 1577 1576 1 unavailable 0.0375000000 -
+085a 1661 1662 1 unavailable 0.0750000000 -
+085a 1664 1665 1 unavailable 0.0750000000 -
+085a 1669 1670 0 unavailable 0.0750000000 53
+085a 1698 1697 1 unavailable 0.0571000000 -
+085a 1705 1706 0 unavailable 0.0750000000 54
+085a 1707 1708 1 unavailable 0.0750000000 -
+085a 1851 1850 0 unavailable 0.0375000000 14
+085a 1855 1856 1 unavailable 0.0562500000 -
+085a 1864 1865 1 unavailable 0.0187500000 -
+085a 1884 1885 0 unavailable 0.0937500000 61
+085a 1886 1887 0 unavailable 0.0750000000 55
+085a 1888 1889 0 unavailable 0.0562500000 29
+085a 1910 1911 0 unavailable 0.0750000000 56
+085a 1928 1927 0 unavailable 0.0656250000 37
+085a 1942 1941 0 unavailable 0.0187500000 2
+090a 2040 2039 0 unavailable 0.0750000000 57
+090a 2046 2045 0 unavailable 0.0375000000 15
+090a 2063 2062 1 unavailable 0.0428187500 -
+090a 2245 2246 0 unavailable 0.0187500000 3
+090a 2250 2251 0 unavailable 0.0187500000 4
+090a 2269 2268 1 unavailable 0.0562500000 -
+090a 2270 2271 1 unavailable 0.0750000000 -
+090a 2273 2272 1 unavailable 0.0750000000 -
+090a 2275 2274 1 unavailable 0.0750000000 -
+090a 2276 2277 1 unavailable 0.0562500000 -
+090a 2278 2279 0 unavailable 0.0375000000 16
+091a 2586 2585 0 unavailable 0.0562500000 30
+091a 2645 2646 1 unavailable 0.0893250000 -
+091a 2675 2676 1 unavailable 0.0375000000 -
+091a 2684 2685 1 unavailable 0.0562500000 -
+097a 2839 2838 1 unavailable 0.0562500000 -
+097a 2841 2840 0 unavailable 0.0375000000 17
+100b 2935 2934 1 unavailable 0.0750000000 -
+100b 2939 2938 1 unavailable 0.0750000000 -
+100b 2953 2952 1 unavailable 0.0562500000 -
+100b 2976 2975 1 unavailable 0.0375000000 -
+100b 2981 2980 1 unavailable 0.0750000000 -
+100b 3085 3084 0 unavailable 0.0562500000 31
+100b 3088 3089 0 unavailable 0.0728120188 38
+103a 3111 3112 0 unavailable 0.0187500000 5
+103a 3123 3124 0 unavailable 0.0375000000 18
+103a 3125 3126 0 unavailable 0.0451625000 22
+103a 3129 3130 0 unavailable 0.0375000000 19
+103a 3132 3131 0 unavailable 0.0187500000 6
+103a 3189 3190 1 unavailable 0.0187500000 -
+103a 3200 3199 0 unavailable 0.0375000000 20
+103a 3216 3217 0 unavailable 0.0468750000 23
+106a 3297 3298 0 unavailable 0.0187500000 7
+106a 3302 3301 0 unavailable 0.0562500000 32
+115b 3465 3464 0 unavailable 0.0187500000 8
+119a 3515 3516 0 unavailable 0.0375000000 21
+119a 3518 3517 1 unavailable 0.0375000000 -
+133a 3705 3704 1 unavailable 0.0656250000 -
+133a 3706 3707 1 unavailable 0.0750000000 -
+133a 3711 3710 1 unavailable 0.0750000000 -
+133a 3714 3715 0 unavailable 0.0562500000 33
+133a 3718 3717 1 unavailable 0.0562500000 -
+133a 3719 3720 1 unavailable 0.0562500000 -
+133a 3730 3731 1 unavailable 0.0187500000 -
+134a 3920 3921 1 unavailable 0.0375000000 -

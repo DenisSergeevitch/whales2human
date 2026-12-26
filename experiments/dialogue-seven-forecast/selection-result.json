@@ -1,0 +1,592 @@
+{
+  "count_order": [
+    "H0",
+    "H1",
+    "retained_H0",
+    "retained_H1"
+  ],
+  "primary": {
+    "all": {
+      "by_5_clicks": {
+        "False": [
+          59,
+          44,
+          45,
+          33
+        ],
+        "True": [
+          148,
+          110,
+          120,
+          69
+        ]
+      },
+      "ci": [
+        -0.4223731820271533,
+        -0.04751707432352597
+      ],
+      "date_counts": {
+        "2014-04-16": [
+          6,
+          2,
+          5,
+          0
+        ],
+        "2014-04-24": [
+          2,
+          4,
+          2,
+          2
+        ],
+        "2014-04-29": [
+          25,
+          3,
+          23,
+          2
+        ],
+        "2015-03-02": [
+          93,
+          65,
+          69,
+          40
+        ],
+        "2015-03-19": [
+          20,
+          13,
+          17,
+          9
+        ],
+        "2015-03-26": [
+          15,
+          15,
+          10,
+          10
+        ],
+        "2015-03-31": [
+          6,
+          13,
+          5,
+          7
+        ],
+        "2015-04-01": [
+          4,
+          17,
+          3,
+          15
+        ],
+        "2015-04-07": [
+          13,
+          5,
+          13,
+          4
+        ],
+        "2015-04-10": [
+          7,
+          8,
+          5,
+          6
+        ],
+        "2016-04-12": [
+          7,
+          2,
+          4,
+          2
+        ],
+        "2016-04-24": [
+          4,
+          3,
+          4,
+          2
+        ],
+        "2016-05-12": [
+          3,
+          1,
+          3,
+          0
+        ],
+        "2016-05-13": [
+          2,
+          3,
+          2,
+          3
+        ]
+      },
+      "gate": true,
+      "largest_date": "2015-03-02",
+      "mean_retention_gap": -0.22160545111344784,
+      "omit_largest": -0.22891734208476291,
+      "paired_dates": 14,
+      "paired_support": [
+        207,
+        154
+      ],
+      "pooled": [
+        207,
+        154,
+        165,
+        102
+      ],
+      "rapid_share_before": 0.4265927977839335,
+      "rapid_share_retained": 0.38202247191011235
+    },
+    "case_sha256": "f877199839b86870a0b3e578eec6831bcff318ca4a2eb8d38bc2f6776702216a",
+    "counterexamples": [
+      {
+        "anchor": 3339,
+        "date": "2014-04-16",
+        "h": 1,
+        "open": false,
+        "reason": "target_collision",
+        "target": 3340
+      },
+      {
+        "anchor": 3371,
+        "date": "2014-04-16",
+        "h": 1,
+        "open": false,
+        "reason": "target_collision",
+        "target": 3372
+      },
+      {
+        "anchor": 3404,
+        "date": "2014-04-24",
+        "h": 1,
+        "open": false,
+        "reason": "target_collision",
+        "target": 3405
+      },
+      {
+        "anchor": 3410,
+        "date": "2014-04-24",
+        "h": 1,
+        "open": false,
+        "reason": "target_collision",
+        "target": 3411
+      },
+      {
+        "anchor": 3512,
+        "date": "2014-04-29",
+        "h": 1,
+        "open": false,
+        "reason": "target_collision",
+        "target": 3513
+      }
+    ],
+    "counts": {
+      "anchor_overlap_prefix": 450,
+      "newer_onset_by_issue": 446,
+      "no_prior_focal": 569,
+      "prefix_eligible": 402,
+      "prefix_openers": 45,
+      "valid_nonfocal_anchors": 1867
+    },
+    "exclusion_reasons": {
+      "anchor_future_collision": 5,
+      "opener_target_collision": 8,
+      "target_collision": 89
+    },
+    "opening": {
+      "by_5_clicks": {
+        "False": [
+          10,
+          2,
+          9,
+          1
+        ],
+        "True": [
+          21,
+          7,
+          18,
+          4
+        ]
+      },
+      "ci": [
+        -0.7,
+        -0.08
+      ],
+      "date_counts": {
+        "2014-04-16": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "2014-04-29": [
+          5,
+          0,
+          5,
+          0
+        ],
+        "2015-03-02": [
+          10,
+          2,
+          9,
+          1
+        ],
+        "2015-03-19": [
+          3,
+          0,
+          2,
+          0
+        ],
+        "2015-03-26": [
+          3,
+          3,
+          2,
+          2
+        ],
+        "2015-03-31": [
+          2,
+          2,
+          2,
+          1
+        ],
+        "2015-04-01": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "2015-04-10": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "2016-04-12": [
+          2,
+          0,
+          1,
+          0
+        ],
+        "2016-04-24": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "2016-05-12": [
+          2,
+          1,
+          2,
+          0
+        ]
+      },
+      "gate": false,
+      "largest_date": "2015-03-02",
+      "mean_retention_gap": -0.38,
+      "omit_largest": -0.375,
+      "paired_dates": 5,
+      "paired_support": [
+        18,
+        9
+      ],
+      "pooled": [
+        31,
+        9,
+        27,
+        5
+      ],
+      "rapid_share_before": 0.225,
+      "rapid_share_retained": 0.15625
+    },
+    "unscored": {
+      "invalid_future_row": 4,
+      "no_future_row": 37,
+      "opener_no_future_row": 5
+    }
+  },
+  "source_sha256": "17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856",
+  "synthetic_guard": "future-only injection leaves prefix decision unchanged but rejects full-file anchor",
+  "without_sw061b00": {
+    "all": {
+      "by_5_clicks": {
+        "False": [
+          38,
+          31,
+          29,
+          22
+        ],
+        "True": [
+          104,
+          90,
+          87,
+          59
+        ]
+      },
+      "ci": [
+        -0.4223516993335796,
+        -0.047507849293563616
+      ],
+      "date_counts": {
+        "2014-04-16": [
+          6,
+          2,
+          5,
+          0
+        ],
+        "2014-04-24": [
+          2,
+          4,
+          2,
+          2
+        ],
+        "2014-04-29": [
+          25,
+          3,
+          23,
+          2
+        ],
+        "2015-03-02": [
+          28,
+          32,
+          20,
+          19
+        ],
+        "2015-03-19": [
+          20,
+          13,
+          17,
+          9
+        ],
+        "2015-03-26": [
+          15,
+          15,
+          10,
+          10
+        ],
+        "2015-03-31": [
+          6,
+          13,
+          5,
+          7
+        ],
+        "2015-04-01": [
+          4,
+          17,
+          3,
+          15
+        ],
+        "2015-04-07": [
+          13,
+          5,
+          13,
+          4
+        ],
+        "2015-04-10": [
+          7,
+          8,
+          5,
+          6
+        ],
+        "2016-04-12": [
+          7,
+          2,
+          4,
+          2
+        ],
+        "2016-04-24": [
+          4,
+          3,
+          4,
+          2
+        ],
+        "2016-05-12": [
+          3,
+          1,
+          3,
+          0
+        ],
+        "2016-05-13": [
+          2,
+          3,
+          2,
+          3
+        ]
+      },
+      "gate": true,
+      "largest_date": "2015-03-02",
+      "mean_retention_gap": -0.22117579724197373,
+      "omit_largest": -0.22891734208476291,
+      "paired_dates": 14,
+      "paired_support": [
+        142,
+        121
+      ],
+      "pooled": [
+        142,
+        121,
+        116,
+        81
+      ],
+      "rapid_share_before": 0.4600760456273764,
+      "rapid_share_retained": 0.41116751269035534
+    },
+    "case_sha256": "33051e7d4725db19c8976b6093edfdc4c5bcdb9dd3d39c9dc4d2713af9eb2545",
+    "counterexamples": [
+      {
+        "anchor": 3339,
+        "date": "2014-04-16",
+        "h": 1,
+        "open": false,
+        "reason": "target_collision",
+        "target": 3340
+      },
+      {
+        "anchor": 3371,
+        "date": "2014-04-16",
+        "h": 1,
+        "open": false,
+        "reason": "target_collision",
+        "target": 3372
+      },
+      {
+        "anchor": 3404,
+        "date": "2014-04-24",
+        "h": 1,
+        "open": false,
+        "reason": "target_collision",
+        "target": 3405
+      },
+      {
+        "anchor": 3410,
+        "date": "2014-04-24",
+        "h": 1,
+        "open": false,
+        "reason": "target_collision",
+        "target": 3411
+      },
+      {
+        "anchor": 3512,
+        "date": "2014-04-29",
+        "h": 1,
+        "open": false,
+        "reason": "target_collision",
+        "target": 3513
+      }
+    ],
+    "counts": {
+      "anchor_overlap_prefix": 330,
+      "newer_onset_by_issue": 281,
+      "no_prior_focal": 342,
+      "prefix_eligible": 294,
+      "prefix_openers": 35,
+      "valid_nonfocal_anchors": 1247
+    },
+    "exclusion_reasons": {
+      "anchor_future_collision": 3,
+      "opener_target_collision": 8,
+      "target_collision": 63
+    },
+    "opening": {
+      "by_5_clicks": {
+        "False": [
+          6,
+          2,
+          5,
+          1
+        ],
+        "True": [
+          18,
+          6,
+          15,
+          3
+        ]
+      },
+      "ci": [
+        -0.7666666666666666,
+        -0.1
+      ],
+      "date_counts": {
+        "2014-04-16": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "2014-04-29": [
+          5,
+          0,
+          5,
+          0
+        ],
+        "2015-03-02": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "2015-03-19": [
+          3,
+          0,
+          2,
+          0
+        ],
+        "2015-03-26": [
+          3,
+          3,
+          2,
+          2
+        ],
+        "2015-03-31": [
+          2,
+          2,
+          2,
+          1
+        ],
+        "2015-04-01": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "2015-04-10": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "2016-04-12": [
+          2,
+          0,
+          1,
+          0
+        ],
+        "2016-04-24": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "2016-05-12": [
+          2,
+          1,
+          2,
+          0
+        ]
+      },
+      "gate": false,
+      "largest_date": "2015-03-26",
+      "mean_retention_gap": -0.4333333333333333,
+      "omit_largest": -0.5416666666666666,
+      "paired_dates": 5,
+      "paired_support": [
+        11,
+        8
+      ],
+      "pooled": [
+        24,
+        8,
+        20,
+        4
+      ],
+      "rapid_share_before": 0.25,
+      "rapid_share_retained": 0.16666666666666666
+    },
+    "unscored": {
+      "invalid_future_row": 3,
+      "no_future_row": 28,
+      "opener_no_future_row": 3
+    }
+  }
+}

@@ -1,0 +1,32 @@
+coverage, first list only: 11 of 12 = 91.7%
+coverage, all listed programs, the rule of the plan: 11 of 12 = 91.7%
+listed programs that no run has started: 0
+why not tested, programs: {'another error': 1}
+drawn as a check: {}
+13 commands, 13 programs
+     4 two names    4 programs
+     4 same         4 programs
+     2 spelling     2 programs
+     1 not tested   1 programs
+     1 label only   1 programs
+     1 no table     1 programs
+commands that move a number under `split` (they group by the text of the date): 6
+commands that move on the same bytes: 0 of 11
+
+ok   broken | not tested | one, other, swap, split, nothing: - - - - -
+ok   by_order | spelling | one, other, swap, split, nothing: number number number number no
+ok   count_days | two names | one, other, swap, split, nothing: number number no number no
+ok   drops_hebrew | spelling | one, other, swap, split, nothing: number number number number no
+ok   first_name | same | one, other, swap, split, nothing: no no no no no
+ok   left_out | two names | one, other, swap, split, nothing: number number no number no
+ok   left_out_clean | same | one, other, swap, split, nothing: no no no no no
+ok   listing | label only | one, other, swap, split, nothing: label label label label no
+ok   other_input | no table | one, other, swap, split, nothing: - - - - -
+ok   rows | same | one, other, swap, split, nothing: no no no no no
+ok   sized | two names | one, other, swap, split, nothing: number number no number no
+ok   wants_name | same | one, other, swap, split, nothing: stops no number no no
+ok   wants_slash | two names | one, other, swap, split, nothing: stops number no number no
+## experiments/left_out.py $D/retag.csv $D/other.txt | page.md | differs word
++ [] error 25.8541 failed
+- [] error 8.1242 held
+

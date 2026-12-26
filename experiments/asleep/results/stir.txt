@@ -1,0 +1,5 @@
+common rest: ['984 s, stirs 1 and 6', '761 s, stirs 3 and 7', '838 s, stirs 3 and 5', '1005 s, stirs 2 and 12', '669 s, stirs 1 and 5']
+stirs with a partner's within 3 s: 4%, turned 2%, excess +2.1 points (-4.4 to +4.4), one-sided p 0.4393
+sw090a sw090b time under in common rests, s: [(1133, 1140), (989, 918), (971, 986), (1131, 1135), (827, 830)]
+sw100a sw100b time under in common rests, s: [(1612, 1619), (1291, 1334), (1349, 1271), (1306, 1275)]
+mean difference in time under 29 s, with other rests of the pair 135 s, as small in 0.0083 of 2880 matchings

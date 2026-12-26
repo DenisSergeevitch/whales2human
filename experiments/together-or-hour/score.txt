@@ -1,0 +1,39 @@
+Entrance of the Gulf of Maine, 2022 to 2025: 850 pairs in one recording, 1856 within 1.5 h, 67 weeks worth 36.1. Two clear spacings in 248 and 624
+  planned                                                    +0.033 (-0.052 to +0.118)  one recording +0.349, within 1.5 h +0.364, heard twice 13.4%
+    likeness as published, one recording less within 1.5 h: -0.016 (-0.090 to +0.059)
+    -> LITTLE OR NOTHING
+  a whale is like itself by 0.5                              +0.005 (-0.081 to +0.091)  one recording +0.349, within 1.5 h +0.364, heard twice 13.4%
+  a whale is like itself by 0.85                             +0.060 (-0.026 to +0.145)  one recording +0.349, within 1.5 h +0.364, heard twice 13.4%
+  a whale is like itself by 1.0                              +0.083 (-0.005 to +0.171)  one recording +0.349, within 1.5 h +0.364, heard twice 13.4%
+  whales heard twice 0.5 times as often                      +0.007 (-0.072 to +0.086)  one recording +0.349, within 1.5 h +0.364, heard twice 6.7%
+  whales heard twice 1.5 times as often                      +0.064 (-0.031 to +0.159)  one recording +0.349, within 1.5 h +0.364, heard twice 20.1%
+  whales heard twice 2.0 times as often                      +0.100 (-0.011 to +0.211)  one recording +0.349, within 1.5 h +0.364, heard twice 26.9%
+  number of whales left in                                   +0.033 (-0.051 to +0.118)  one recording +0.350, within 1.5 h +0.366, heard twice 13.4%
+  number, noise and loudness taken out                       +0.052 (-0.037 to +0.141)  one recording +0.229, within 1.5 h +0.244, heard twice 13.4%
+  number, noise, loudness and clock taken out                +0.053 (-0.034 to +0.141)  one recording +0.210, within 1.5 h +0.227, heard twice 13.4%
+  25 degrees apart or more                                   -0.010 (-0.098 to +0.078)  one recording +0.287, within 1.5 h +0.317, heard twice 5.4%
+  both slower than 0.45 s                                    +0.044 (-0.064 to +0.152)  one recording +0.332, within 1.5 h +0.344, heard twice 14.3%
+  only days with both sorts of pairs                         +0.034 (-0.042 to +0.110)  one recording +0.358, within 1.5 h +0.364, heard twice 11.3%
+  only surely different whales, nothing to correct           +0.025 (-0.124 to +0.175)  one recording +0.401, within 1.5 h +0.375, heard twice 0.0%
+    one week left out: value +0.023 to +0.048, upper end up to +0.135, lower end up to -0.035
+  season 2022                                                +0.023 (-0.117 to +0.163)  one recording +0.390, within 1.5 h +0.429, heard twice 19.6%
+  season 2023                                                +0.044 (-0.103 to +0.191)  one recording +0.250, within 1.5 h +0.216, heard twice 2.1%
+  season 2024                                                +0.041 (-0.152 to +0.235)  one recording +0.378, within 1.5 h +0.368, heard twice 9.2%
+Inside the Gulf, no vote: 221 pairs in one recording, 972 within 1.5 h, 25 weeks worth 11.8. Two clear spacings in 124 and 674
+  planned                                                    -0.130 (-0.435 to +0.174)  one recording +0.197, within 1.5 h +0.392, heard twice 18.4%
+    likeness as published, one recording less within 1.5 h: -0.195 (-0.427 to +0.037)
+    -> OPEN
+  a whale is like itself by 0.5                              -0.171 (-0.467 to +0.125)  one recording +0.197, within 1.5 h +0.392, heard twice 18.4%
+  a whale is like itself by 0.85                             -0.092 (-0.406 to +0.222)  one recording +0.197, within 1.5 h +0.392, heard twice 18.4%
+  a whale is like itself by 1.0                              -0.059 (-0.382 to +0.265)  one recording +0.197, within 1.5 h +0.392, heard twice 18.4%
+  whales heard twice 0.5 times as often                      -0.166 (-0.428 to +0.096)  one recording +0.197, within 1.5 h +0.392, heard twice 9.2%
+  whales heard twice 1.5 times as often                      -0.086 (-0.451 to +0.279)  one recording +0.197, within 1.5 h +0.392, heard twice 27.5%
+  whales heard twice 2.0 times as often                      -0.028 (-0.484 to +0.427)  one recording +0.197, within 1.5 h +0.392, heard twice 36.7%
+  number of whales left in                                   -0.136 (-0.427 to +0.155)  one recording +0.208, within 1.5 h +0.406, heard twice 18.4%
+  number, noise and loudness taken out                       -0.079 (-0.291 to +0.132)  one recording +0.304, within 1.5 h +0.438, heard twice 18.4%
+  number, noise, loudness and clock taken out                -0.060 (-0.281 to +0.161)  one recording +0.289, within 1.5 h +0.410, heard twice 18.4%
+  25 degrees apart or more                                   -0.165 (-0.495 to +0.164)  one recording +0.162, within 1.5 h +0.372, heard twice 12.6%
+  both slower than 0.45 s                                    -0.097 (-0.387 to +0.193)  one recording +0.233, within 1.5 h +0.393, heard twice 18.1%
+  only days with both sorts of pairs                         -0.034 (-0.304 to +0.235)  one recording +0.297, within 1.5 h +0.392, heard twice 17.6%
+  only surely different whales, nothing to correct           -0.051 (-0.350 to +0.248)  one recording +0.354, within 1.5 h +0.404, heard twice 0.0%
+    one week left out: value -0.172 to -0.034, upper end up to +0.282, lower end up to -0.321

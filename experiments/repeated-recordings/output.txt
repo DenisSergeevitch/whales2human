@@ -1,0 +1,6 @@
+74482 files in 19 folders, 12 without a length or a checksum of the sound, so not compared:
+   1 in boem/audio/boem_ngomexpam/rockhopper/dep02_s6/audio
+   2 in boem/audio/boem_ngomexpam/rockhopper/dep04_s3/audio
+   9 in boem/audio/boem_ngomexpam/rockhopper/dep04_s6/audio
+1547 recordings are stored more than once:
+   1547 in boem/audio/boem_ngomexpam/rockhopper/dep01_s7/audio and boem/audio/boem_ngomexpam/rockhopper/dep04_s9/audio

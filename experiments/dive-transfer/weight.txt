@@ -1,0 +1,6 @@
+0.482629378693640
+2026-12-25. S-GOC only. 2089 scored out of 7754 issues.
+C = 10224.692491953, V = 21185.391821005. One convex Gulf estimate.
+The two extractions agree on all 7852 crossings and exclusions.
+Frozen before opening the BiP Earth depth sequences or computing external gains.
+S06 case counts were independently inventoried. All S06 dates are spent.

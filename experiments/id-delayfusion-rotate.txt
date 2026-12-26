@@ -1,0 +1,3 @@
+full 375 available 353
+blocks 77 queries 1385 varying blocks 52 queries therein 950
+min median max 261 285.0 307 at_least_observed 0

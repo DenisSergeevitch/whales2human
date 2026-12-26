@@ -1,0 +1,6 @@
+67 departures of tagged whales on 12 days, 17 with another whale, 18 after a call while coming up
+by day (departures, joint, with a call): 2014-04-16 4/0/1, 2014-04-24 7/2/1, 2014-04-29 7/3/0, 2015-03-02 4/3/2, 2015-03-19 6/3/3, 2015-03-26 4/2/3, 2015-03-31 7/2/4, 2015-04-01 9/0/1, 2015-04-07 4/0/0, 2015-04-10 7/2/1, 2016-05-12 5/0/2, 2016-05-13 3/0/0
+days that can tell: 6 with 35 departures
+minutes from surfacing to leaving, least, quartiles, most: 4.7 8.0 9.1 10.8 36.2
+chance of a yes: no link 0.04, odds x2 0.21, x4 0.54, x8.5 0.85, x36 0.99
+with another named whale photographed in the 30 minutes before: 40 departures, 13 joint, 14 with a call, chance of a yes at x8.5 0.30

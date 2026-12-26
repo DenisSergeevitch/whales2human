@@ -1,0 +1,4 @@
+own calls  slow push  calls  57 dates 13  x1.86  above one 10  p 0.0383
+own calls  tilt       calls  57 dates 13  x1.38  above one 8  p 0.1880
+others     slow push  calls 657 dates 12  x0.97  above one 7  p 0.6758
+others     tilt       calls 657 dates 12  x0.92  above one 4  p 0.0693

@@ -1,0 +1,10 @@
+
+=== THINNED, T-2637's own rule
+  wild, 5 date: undecided 99%, not told from shared phases 1%; effect from -26.1 to +23.3
+  wild, 14 date: undecided 93%, no 6%, another form 0%; effect from -11.2 to +5.2
+  wild, 25 date: undecided 70%, no 30%; effect from -5.9 to +2.2
+  cage, 300 pairs: undecided 82%, no 10%, not told from shared phases 6%, same again 2%, another form 1%; effect from -16.0 to +9.7
+  cage, 600 pairs: undecided 62%, no 30%, not told from shared phases 4%, another form 2%, same again 2%; effect from -12.1 to +7.5
+  cage, 1183 pairs: no 74%, undecided 22%, another form 2%, not told from shared phases 2%; effect from -8.3 to +4.7
+  cage, 2500 pairs: no 88%, another form 6%, not told from shared phases 4%, undecided 2%, same again 1%; effect from -6.6 to +2.3
+  cage, 5000 pairs: no 88%, not told from shared phases 7%, another form 5%, same again 0%; effect from -5.2 to +1.1

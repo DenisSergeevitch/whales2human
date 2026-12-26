@@ -1,0 +1,63 @@
+May [('candidate', 171), ('clips', 17), ('collision', 82), ('edge', 11), ('issued', 53), ('locked', 10), ('prior', 5), ('rows', 399), ('short', 10)]
+140 clips, issued, R 8 31 25
+143 clips, issued, R 4 22 20
+CSV, selected rows 3933 3028
+gates [('attachment', 13), ('candidates', 1878), ('clean', 161), ('collision', 907), ('disputed', 4), ('early', 17), ('incomplete', 1), ('issued', 287), ('locked', 141), ('no_prior', 512), ('not_open', 18), ('unlisted', 104)]
+issues, blocks, dates 287 79 13
+R U L (missing opening=-1) [((0, 0, -1), 104), ((1, 0, 0), 13), ((1, 0, 1), 9), ((1, 1, 0), 98), ((1, 1, 1), 63)]
+original R by group, by row, IDN, acoustic -0.00663842 -0.00850460 -0.10443272 -0.01464427
+follow-up: issues, unlisted, groups, gain 222 64 10 -0.04081174
+omit 061b -0.02621736 -0.00816689
+omit 078a -0.01151431 -0.01346999
+omit 085a -0.01221086 -0.01030588
+omit 090a -0.01481957 -0.01139365
+omit 097a -0.00904918 -0.00922908
+omit 103a +0.01209156 -0.00353487
+omit 106a +0.00794145 -0.00662449
+omit 114b -0.00812810 -0.01143498
+omit 115b +0.01560104 -0.00501915
+omit 119a -0.00917342 -0.00947692
+omit 134a -0.03232495 -0.01238533
+May R by date then mean +0.00932863 +0.01452835 +0.01192849
+May omit sw140a_Coda_15 +0.01127521
+May omit sw140a_Coda_16 +0.01239177
+May omit sw140a_Coda_2 +0.01123970
+May omit sw140a_Coda_3 +0.01271090
+May omit sw140b_Coda_11 +0.01382173
+May omit sw140b_Coda_12 +0.01050926
+May omit sw140b_Coda_13 +0.01277994
+May omit sw140b_Coda_25 +0.00982417
+May omit sw143a_Coda_3 +0.00740593
+May omit sw143a_Coda_4 +0.01319682
+May omit sw143a_Coda_5 +0.00908499
+May omit sw143a_Coda_7 +0.02763737
+CSV, selected rows 3933 3028
+gates [('attachment', 13), ('candidates', 1878), ('clean', 161), ('collision', 907), ('disputed', 4), ('early', 17), ('incomplete', 1), ('issued', 287), ('locked', 141), ('no_prior', 512), ('not_open', 18), ('unlisted', 104)]
+issues, blocks, dates 287 79 13
+R U L (missing opening=-1) [((0, 0, -1), 104), ((1, 0, 0), 13), ((1, 0, 1), 9), ((1, 1, 0), 98), ((1, 1, 1), 63)]
+collapsed R by group, by row, IDN, acoustic +0.01173473 -0.00354521 -0.06660459 +0.00713947
+follow-up: issues, unlisted, groups, gain 222 64 10 -0.01700269
+omit 061b -0.00942596 -0.00116753
+omit 078a +0.00556953 -0.00820615
+omit 085a +0.00110785 -0.00625386
+omit 090a -0.00215446 -0.00795250
+omit 097a +0.00901799 -0.00482594
+omit 103a +0.03418460 +0.00122367
+omit 106a +0.03394278 -0.00025979
+omit 114b +0.01113656 -0.00636870
+omit 115b +0.01556546 -0.00557842
+omit 119a +0.00908464 -0.00439662
+omit 134a -0.01530641 -0.00779421
+May R by date then mean +0.00912913 +0.02289856 +0.01601385
+May omit sw140a_Coda_15 +0.01516561
+May omit sw140a_Coda_16 +0.01606215
+May omit sw140a_Coda_2 +0.01530682
+May omit sw140a_Coda_3 +0.01678520
+May omit sw140b_Coda_11 +0.01809916
+May omit sw140b_Coda_12 +0.01433483
+May omit sw140b_Coda_13 +0.01681499
+May omit sw140b_Coda_25 +0.01521883
+May omit sw143a_Coda_3 +0.01196412
+May omit sw143a_Coda_4 +0.01708477
+May omit sw143a_Coda_5 +0.01314199
+May omit sw143a_Coda_7 +0.03125166

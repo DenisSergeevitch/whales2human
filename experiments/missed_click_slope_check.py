@@ -3,7 +3,9 @@
   python -I missed_click_slope_check.py DominicaCodas.csv pacific_coda_data.csv data_MedSpermWhales_AnalysedCodas.csv
 """
 import csv
+import datetime
 import math
+import pathlib
 import random
 import statistics as st
 import sys
@@ -85,6 +87,47 @@ def exact(b):
     return sum(abs(s) >= total for s in sums) / len(sums)
 
 
+def whole(days, join):
+    """{group: [sum of date slopes of each encounter]}. A date within `join` days of the one before belongs to the same encounter."""
+    found = defaultdict(list)
+    for (name, d), codas in days.items():
+        b = slope(codas)
+        if b is not None:
+            form = "%Y %m %d" if d[0] > 31 else "%m %d %Y" if name in ("BAL", "HEL") else "%d %m %Y"
+            found[name].append((datetime.datetime.strptime(" ".join(map(str, d)), form), b))
+    out = {}
+    for name, v in found.items():
+        if len(v) < 8:
+            continue
+        last, out[name] = None, []
+        for day, b in sorted(v):
+            if last and (day - last).days <= join:
+                out[name][-1].append(b)
+            else:
+                out[name].append([b])
+            last = day
+    return out
+
+
+def by_encounter(raw, screened):
+    """The three steps with whole encounters flipped: all sign patterns up to 20 encounters, draws above. Offsets are the first program's."""
+    text = pathlib.Path(__file__).with_name("missed-click-slope-results.txt").read_text()
+    words = next(x for x in text.splitlines() if x.startswith("taken off:")).split()[2:]
+    off = dict(zip(words[::2], map(float, words[1::2])))
+    for join, least in ((1, 1), (2, 1), (3, 1), (1, 8), (2, 8), (3, 8)):
+        passed = []
+        print(f"  dates up to {join} days apart joined, groups with at least {least} encounters")
+        for title, days, shift in (("T-1298", raw, {}), ("screen", screened, {}), ("offset", raw, off)):
+            v = {k: [sum(b - shift.get(k, 0) for b in e) for e in x] for k, x in whole(days, join).items() if len(x) >= least}
+            p = {k: exact(x) if len(x) <= 20 else flips(x, 100000) for k, x in v.items()}
+            high, holm = 0, {}
+            for i, k in enumerate(sorted(p, key=p.get)):
+                high = holm[k] = max(high, min(1, p[k] * (len(p) - i)))
+            passed.append({k for k in SIX if holm.get(k, 1) <= .05 and sum(v[k]) < 0})
+            print(f"    {title}: " + ", ".join(f"{k} {len(v[k])} enc. p {p[k]:.5f} adj. {holm[k]:.4f}" for k in sorted(v)))
+        print(f"    pass all three: {sorted(set.intersection(*passed))}")
+
+
 def show(title, groups):
     p = {k: flips(v) for k, v in groups.items()}
     high, adjusted = 0, {}
@@ -146,6 +189,9 @@ def main():
     print("added after the score: exact p of SI with a slope taken off. It is third from last in the Holm order, so it needs p <= .05 / 3")
     for off in (0, .05, .06, .068, .071, .075, .08, .09, .1):
         print(f"  {off:.3f}: p {exact([x + off for x in raw['SI']]):.4f}")
+
+    print("correction: whole encounters flipped, dates of a group up to 1, 2 or 3 days apart joined, Holm step over ten groups")
+    by_encounter(days, strict)
 
 
 if __name__ == "__main__":

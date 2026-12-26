@@ -1,0 +1,30 @@
+length of a train (s), 10, 50, 90%: [ 18.5  49.  114.4] | foreign clicks a second, 10, 25, 50%: [1.08 2.14 4.1 ]
+trains of 0 s or more, company as planned                  -1.6% (-2.3 to -0.9), 12173 trains, 6267 recordings, 85 weeks
+trains of 20 s or more, company as planned                 -2.6% (-3.4 to -1.8), 10602 trains, 5752 recordings, 85 weeks
+trains of 30 s or more, company as planned                 -2.7% (-3.5 to -1.8), 8389 trains, 4908 recordings, 85 weeks
+trains of 45 s or more, company as planned                 -2.6% (-3.7 to -1.5), 6405 trains, 4038 recordings, 84 weeks
+trains of 60 s or more, company as planned                 -2.1% (-3.1 to -1.0), 5329 trains, 3392 recordings, 84 weeks
+company counted from trains of 30 s or more                -1.5% (-2.1 to -0.9), 12173 trains, 6267 recordings, 85 weeks
+both 30 s or more                                          -2.5% (-3.2 to -1.7), 8389 trains, 4908 recordings, 85 weeks
+under 0.25 foreign clicks a second, company as planned     -4.8% (-6.8 to -2.7), 329 trains, 304 recordings, 70 weeks
+  and both 30 s or more                                    -4.0% (-9.3 to +2.1), 50 trains, 50 recordings, 36 weeks
+under 0.5 foreign clicks a second, company as planned      -4.6% (-6.3 to -2.9), 561 trains, 500 recordings, 75 weeks
+  and both 30 s or more                                    -4.0% (-8.0 to +0.1), 99 trains, 95 recordings, 48 weeks
+under 1.0 foreign clicks a second, company as planned      -2.8% (-4.3 to -1.2), 1116 trains, 932 recordings, 83 weeks
+  and both 30 s or more                                    -1.1% (-4.4 to +2.4), 269 trains, 250 recordings, 70 weeks
+under 2.0 foreign clicks a second, company as planned      -2.5% (-3.5 to -1.3), 2764 trains, 2098 recordings, 83 weeks
+  and both 30 s or more                                    -2.3% (-3.9 to -0.6), 1049 trains, 937 recordings, 83 weeks
+clear spacing, both 30 s or more                           -3.2% (-4.3 to -2.2), 3264 trains, 2325 recordings, 83 weeks
+  the same, size taken out                                 -2.0% (-2.9 to -0.9), 3264 trains, 2325 recordings, 83 weeks
+the planned 60% where the limit is pushed on made-up whales: each clean train keeps its company and its foreign clicks a second and gets the pace of a random train of its deployment
+  60%: slope from the limit alone -1.1% (-1.9 to -0.2)
+  80%: slope from the limit alone -0.8% (-2.2 to +0.6)
+fast whales easier to count: every neighbour of 30 s or more weighs (its pace / 0.5 s) to a power
+  power 0.7, trains of 30 s or more                        -1.9% (-2.7 to -1.2), 8389 trains, 4908 recordings, 85 weeks
+  power 0.7, clear spacing, size taken out                 -1.4% (-2.4 to -0.4), 3264 trains, 2325 recordings, 83 weeks
+  power 1.3, trains of 30 s or more                        -1.4% (-2.2 to -0.7), 8389 trains, 4908 recordings, 85 weeks
+  power 1.3, clear spacing, size taken out                 -1.0% (-1.9 to -0.0), 3264 trains, 2325 recordings, 83 weeks
+  power 1.9, trains of 30 s or more                        -1.0% (-1.7 to -0.3), 8389 trains, 4908 recordings, 85 weeks
+  power 1.9, clear spacing, size taken out                 -0.6% (-1.5 to +0.3), 3264 trains, 2325 recordings, 83 weeks
+  power 3.0, trains of 30 s or more                        -0.4% (-1.0 to +0.2), 8389 trains, 4908 recordings, 85 weeks
+  power 3.0, clear spacing, size taken out                 -0.1% (-0.8 to +0.7), 3264 trains, 2325 recordings, 83 weeks

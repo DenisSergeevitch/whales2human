@@ -5,6 +5,7 @@ The POST HOC part was written after the planned result was known.
 python3 -I w04_fifth_click_check.py DIALOGUES WORKBOOK OLDER BIRTH PACIFIC
 """
 import csv
+import hashlib
 import math
 import random
 import re
@@ -12,6 +13,18 @@ import sys
 import zipfile
 from collections import Counter, defaultdict
 from decimal import Decimal as D
+
+WANT = ["1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2",
+        "0fbb7f496d866284b99a27c052cfd535a8c3b37e035f9a6851c63679c4ff63c8",
+        "53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45",
+        "a5be2fc8c5f35efd3b5f815de7c9fcd4791e1e1e1e7eda8c116e399372f1e5b7",
+        "96bbf264286eadc94c3d2d68229b133fa135733f759c0bad915c66ccd7a84acf"]         # dialogues, workbook, older, birth, pacific
+if len(sys.argv) != len(WANT) + 1:
+    sys.exit("expected files: DIALOGUES WORKBOOK OLDER BIRTH PACIFIC")
+for name, want in zip(sys.argv[1:], WANT):
+    with open(name, "rb") as f:
+        if hashlib.sha256(f.read()).hexdigest() != want:
+            sys.exit(f"refused: {name} is not the pinned input")
 
 dialogues, workbook, older, birth, pacific = sys.argv[1:6]
 LO, HI, OPEN, CUT = D(".015"), D(".160"), D(".220"), D(".130")

@@ -1,0 +1,21 @@
+files and click counts [('1032', 3), ('1080', 7), ('1106', 6), ('1150', 7), ('1496', 4), ('391', 6), ('425', 5), ('552', 9), ('553', 8), ('605', 11), ('725', 12), ('751', 3), ('898', 4), ('919', 8)]
+interrupt {'pairs': 91, 'peaks': 1158, 'planted': 1209, 'recovered': 1158, 'close': 56, 'stereo_proposals': 167, 'stereo_spans': 43, 'stereo': 10, 'stereo_swapped': 0, 'shape_proposals': 173, 'shape_spans': 58, 'shape': 11, 'shape_swapped': 0}
+omit: stereo minus shape {'1032': -1, '1080': 4, '1106': 1, '1150': 1, '1496': -1, '391': 2, '425': 0, '552': -1, '553': 0, '605': -2, '725': -2, '751': -1, '898': -9, '919': -3}
+pair order as combinations of listed files, X both, S stereo, M magnitude, - neither
+-----M-----S-MM-M--MMM-S-M-M------S-----------M------S-M-----S------S--------------SS-SS---
+together {'pairs': 91, 'peaks': 1063, 'planted': 1209, 'recovered': 1063, 'close': 150, 'stereo_proposals': 157, 'stereo_spans': 24, 'stereo': 0, 'stereo_swapped': 0, 'shape_proposals': 168, 'shape_spans': 47, 'shape': 0, 'shape_swapped': 0}
+omit: stereo minus shape {'1032': 0, '1080': 0, '1106': 0, '1150': 0, '1496': 0, '391': 0, '425': 0, '552': 0, '553': 0, '605': 0, '725': 0, '751': 0, '898': 0, '919': 0}
+pair order as combinations of listed files, X both, S stereo, M magnitude, - neither
+-------------------------------------------------------------------------------------------
+offset {'pairs': 91, 'peaks': 1141, 'planted': 1209, 'recovered': 1141, 'close': 85, 'stereo_proposals': 162, 'stereo_spans': 54, 'stereo': 11, 'stereo_swapped': 0, 'shape_proposals': 173, 'shape_spans': 76, 'shape': 17, 'shape_swapped': 0}
+omit: stereo minus shape {'1032': -6, '1080': -1, '1106': -5, '1150': -5, '1496': -3, '391': -2, '425': -4, '552': -8, '553': -3, '605': -8, '725': -6, '751': -6, '898': -11, '919': -4}
+pair order as combinations of listed files, X both, S stereo, M magnitude, - neither
+-----M-----S-MMMM--MM--S----------------------M--MSM-SMM---M-SM-----X--SS-------M---S-SX---
+weak {'pairs': 91, 'peaks': 1156, 'planted': 1209, 'recovered': 1156, 'close': 56, 'stereo_proposals': 163, 'stereo_spans': 34, 'stereo': 8, 'stereo_swapped': 0, 'shape_proposals': 173, 'shape_spans': 44, 'shape': 5, 'shape_swapped': 0}
+omit: stereo minus shape {'1032': 3, '1080': 3, '1106': 4, '1150': 4, '1496': 3, '391': 5, '425': 4, '552': 3, '553': 3, '605': 2, '725': 1, '751': 3, '898': -3, '919': 1}
+pair order as combinations of listed files, X both, S stereo, M magnitude, - neither
+-------------------------M-M------S-----------M------S-M-----S---M--S--------------SS-SS---
+mono {'pairs': 91, 'peaks': 1158, 'planted': 1209, 'recovered': 1158, 'close': 56, 'stereo_proposals': 91, 'stereo_spans': 12, 'stereo': 0, 'stereo_swapped': 0, 'shape_proposals': 174, 'shape_spans': 58, 'shape': 11, 'shape_swapped': 0}
+omit: stereo minus shape {'1032': -9, '1080': -7, '1106': -8, '1150': -8, '1496': -9, '391': -7, '425': -8, '552': -11, '553': -11, '605': -10, '725': -11, '751': -11, '898': -11, '919': -11}
+pair order as combinations of listed files, X both, S stereo, M magnitude, - neither
+--M--M-------MM-M---M----M-M------------------MM-------M-----------------------------------

@@ -1,0 +1,105 @@
+[load] 27 worksheets, 758 rows
+[flag_duplicates] 2 rows flagged, 1 wearer rows
+[build_intervals] 517 candidate wearer rows: retained 258, no follow-up 14, duplicate flag 1, own overlap 1, focal unknown 243
+[build_intervals] 258 intervals, 248 events
+May raw input dates 20-05-2018 23-05-2018
+finds sw140a_Coda_15 2 0
+finds sw140a_Coda_16 1 1
+finds sw140a_Coda_2 1 1
+finds sw140a_Coda_3 1 1
+finds sw140b_Coda_11 0 0
+finds sw140b_Coda_12 2 0
+finds sw140b_Coda_13 1 0
+finds sw140b_Coda_14 0 0
+finds sw140b_Coda_25 4 3
+finds sw140b_Coda_27 37 22
+finds sw143a_Coda_1 0 0
+finds sw143a_Coda_2 3 3
+finds sw143a_Coda_3 0 0
+finds sw143a_Coda_4 0 0
+finds sw143a_Coda_5 0 0
+finds sw143a_Coda_6 0 0
+finds sw143a_Coda_7 0 0
+finds sw143a_Coda_8 1 1
+finds sw143a_Coda_9 1 0
+total, accepted 54 32
+[load] 27 worksheets, 758 rows
+[flag_duplicates] 2 rows flagged, 1 wearer rows
+[build_intervals] 517 candidate wearer rows: retained 258, no follow-up 14, duplicate flag 1, own overlap 1, focal unknown 243
+[build_intervals] 258 intervals, 248 events
+order: accepted exact, accepted wide, all exact, all wide
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+[build_intervals] 1580 candidate wearer rows: retained 1002, no follow-up 50, origin blocked 6, unknown end 2, duplicate flag 363, focal unknown 157
+[build_intervals] 1002 intervals, 959 events
+early raw input dates 01-04-2015 02-03-2015 07-04-2015 10-04-2015 12-04-2016 12-05-2016 13-05-2016 16-04-2014 19-03-2015 24-04-2014 24-04-2016 26-03-2015 29-04-2014 31-03-2015
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+[build_intervals] 1580 candidate wearer rows: retained 1002, no follow-up 50, origin blocked 6, unknown end 2, duplicate flag 363, focal unknown 157
+[build_intervals] 1002 intervals, 959 events
+early screen input dates 01-04-2015 02-03-2015 07-04-2015 10-04-2015 12-04-2016 12-05-2016 13-05-2016 16-04-2014 19-03-2015 24-04-2014 24-04-2016 26-03-2015 29-04-2014 31-03-2015
+focus N distinct empty, then added edges and distinct waits by repair
+pool 88 58 80 0 0 0 0 0 0 0 0
+shared 84 57 76 0 0 0 0 0 0 0 0
+sw140a_Coda_15 3 2 3 0 0 0 0 0 0 0 0
+sw140a_Coda_16 4 2 4 0 0 0 0 0 0 0 0
+sw140a_Coda_2 3 2 2 0 0 0 0 0 0 0 0
+sw140a_Coda_3 2 1 2 0 0 0 0 0 0 0 0
+sw140b_Coda_11 7 4 4 0 0 0 0 0 0 0 0
+sw140b_Coda_12 3 2 3 0 0 0 0 0 0 0 0
+sw140b_Coda_13 4 3 3 0 0 0 0 0 0 0 0
+sw140b_Coda_14 2 1 2 0 0 0 0 0 0 0 0
+sw140b_Coda_25 13 10 13 0 0 0 0 0 0 0 0
+sw143a_Coda_2 9 8 9 0 0 0 0 0 0 0 0
+sw143a_Coda_3 7 4 7 0 0 0 0 0 0 0 0
+sw143a_Coda_5 5 3 5 0 0 0 0 0 0 0 0
+sw143a_Coda_7 16 9 13 0 0 0 0 0 0 0 0
+sw143a_Coda_8 10 7 10 0 0 0 0 0 0 0 0
+20-05-2018 41 27 36 0 0 0 0 0 0 0 0
+23-05-2018 47 31 44 0 0 0 0 0 0 0 0
+H gap raw and screened, minimum distinct flags needed +0.196568 +0.136634 7 5
+new H May, gaps raw, screened 0.107237 +0.196568 +0.136634
+new H May, gaps raw, screened 0.107237 +0.196568 +0.136634
+new H May, gaps raw, screened 0.107237 +0.196568 +0.136634
+new H May, gaps raw, screened 0.107237 +0.196568 +0.136634
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+[build_intervals] 1580 candidate wearer rows: retained 1002, no follow-up 50, origin blocked 6, unknown end 2, duplicate flag 363, focal unknown 157
+[build_intervals] 1002 intervals, 959 events
+early screen False event, >=1, H, spanning, unknown, finished 959 956 260 237 2 21
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+[build_intervals] 1580 candidate wearer rows: retained 1002, no follow-up 50, origin blocked 6, unknown end 2, duplicate flag 363, focal unknown 157
+[build_intervals] 1002 intervals, 959 events
+early screen True event, >=1, H, spanning, unknown, finished 959 956 209 189 0 20
+[load] 27 worksheets, 758 rows
+[flag_duplicates] 2 rows flagged, 1 wearer rows
+[build_intervals] 517 candidate wearer rows: retained 258, no follow-up 14, duplicate flag 1, own overlap 1, focal unknown 243
+[build_intervals] 258 intervals, 248 events
+May screen False event, >=1, H, spanning, unknown, finished 248 240 52 45 0 7
+long N distinct empty, then added edges and distinct waits by repair
+pool 102 102 89 1 1 1 1 1 1 1 1
+shared 102 102 89 1 1 1 1 1 1 1 1
+sw140a_Coda_15 2 2 2 0 0 0 0 0 0 0 0
+sw140a_Coda_16 10 10 10 1 1 1 1 1 1 1 1
+sw140a_Coda_2 3 3 2 0 0 0 0 0 0 0 0
+sw140a_Coda_3 2 2 2 0 0 0 0 0 0 0 0
+sw140b_Coda_11 4 4 3 0 0 0 0 0 0 0 0
+sw140b_Coda_12 12 12 9 0 0 0 0 0 0 0 0
+sw140b_Coda_13 3 3 3 0 0 0 0 0 0 0 0
+sw140b_Coda_14 8 8 8 0 0 0 0 0 0 0 0
+sw140b_Coda_25 6 6 5 0 0 0 0 0 0 0 0
+sw143a_Coda_2 9 9 9 0 0 0 0 0 0 0 0
+sw143a_Coda_3 12 12 12 0 0 0 0 0 0 0 0
+sw143a_Coda_4 3 3 2 0 0 0 0 0 0 0 0
+sw143a_Coda_5 6 6 4 0 0 0 0 0 0 0 0
+sw143a_Coda_6 5 5 5 0 0 0 0 0 0 0 0
+sw143a_Coda_7 9 9 6 0 0 0 0 0 0 0 0
+sw143a_Coda_8 8 8 7 0 0 0 0 0 0 0 0
+20-05-2018 50 50 44 1 1 1 1 1 1 1 1
+23-05-2018 52 52 45 0 0 0 0 0 0 0 0
+H gap raw and screened, minimum distinct flags needed +0.115269 +0.060806 11 6
+new H May, gaps raw, screened 0.135992 +0.105677 +0.051214
+new H May, gaps raw, screened 0.135992 +0.105677 +0.051214
+new H May, gaps raw, screened 0.135992 +0.105677 +0.051214
+new H May, gaps raw, screened 0.135992 +0.105677 +0.051214

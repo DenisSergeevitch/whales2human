@@ -1,0 +1,24 @@
+Share of calls listed on the other tag, by the shallowest depth of this tag during the call
+  0 to 0.5 m                                     16/ 233    6.9%   dates 3
+  0.5 to 1 m                                     13/  28   46.4%   dates 2
+  1 to 2 m                                        5/   6   83.3%   dates 2
+  2 to 3 m                                       18/  20   90.0%   dates 3
+  3 to 5 m                                       42/  45   93.3%   dates 3
+  5 to 10 m                                     104/ 112   92.9%   dates 3
+  10 to 50 m                                    260/ 268   97.0%   dates 4
+  50 to 200 m                                   362/ 376   96.3%   dates 3
+  200 to 2000 m                                  26/  85   30.6%   dates 3
+The other whale shallower than 50 m as well, so the two are not far apart in depth
+  surface                                        34/ 237   14.3%   dates 4
+  below                                         420/ 441   95.2%   dates 4
+Calls of the second wearer, credited on its own tag, so a strong call nearby
+  surface                                        10/ 100   10.0%   dates 4
+  below                                         128/ 131   97.7%   dates 4
+Only calls with one of the other kind within 2 minutes
+  surface                                        31/ 135   23.0%   dates 3
+  below                                         142/ 154   92.2%   dates 3
+    sw078a hears sw078c: surface 0/17  below 10/13
+    sw078c hears sw078a: surface 8/53  below 6/8
+    sw090a hears sw090b: surface 4/42  below 49/53
+    sw090b hears sw090a: surface 18/21  below 54/57
+    sw119b hears sw119a: surface 1/2  below 23/23

@@ -55,6 +55,13 @@ within station. Eight later positive rows had unavailable flags.
 | Dates with decisions | 1,076 | 940 |
 | Missing fast labels | 1,239 | 484 |
 
+**Added 2026-12-22 ([#1665](https://github.com/DenisSergeevitch/whales2human/pull/1665)).** Most missing fast labels
+are bins with clicks but no label of any class: 1,087 of 1,239
+early and 428 of 484 later. Such bins are far more common near
+the slow class. Leaving them out gives 18 early warnings with 6
+breaks and the same 5 later with 1. The verdict does not change.
+[Recount](../../experiments/gulf-visits/README.md).
+
 Estimate the break rate without slow in the two history bins,
 grouped by station, fast run length, both counts, middle flag
 and half-day. Shrink toward station and run length. See the
@@ -147,3 +154,5 @@ at a boundary can create an apparent gain. For that
 question seek separate tracks assigned from waveform or
 direction before the decision, with detection effort recorded
 even when the next window is empty.
+
+**Ships in the same table, 24 December 2026.** At Mississippi Canyon the clicks do not fall by a clear amount in the hour after a ship, but that place alone is undecided ([T-2706](ship-passes.md)). Its [plan](../../experiments/ship-passes/plan.md#why-not-alaska-and-why-not-the-cut-out-times) also found that the minutes cut out for ship noise come more often when no whale clicks. So these gaps in the effort are not random with respect to whales.

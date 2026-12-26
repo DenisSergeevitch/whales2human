@@ -1,0 +1,142 @@
+unassigned Counter({'133b': 157})
+audio sw140a_Coda_15 169060783 17 clicks beyond 0
+audio sw140a_Coda_16 142541450 23 clicks beyond 0
+audio sw140a_Coda_2 138121550 32 clicks beyond 0
+audio sw140a_Coda_3 55690616 16 clicks beyond 0
+audio sw140b_Coda_11 128176800 34 clicks beyond 0
+audio sw140b_Coda_12 117845316 28 clicks beyond 0
+audio sw140b_Coda_13 68508300 20 clicks beyond 0
+audio sw140b_Coda_14 66132600 10 clicks beyond 0
+audio sw140b_Coda_25 160221000 79 clicks beyond 0
+skip sw140b_Coda_27 84
+skip sw140b_Coda_28 62
+skip sw140b_Coda_30 26
+skip sw140b_Coda_31 23
+skip sw140b_Coda_33 22
+skip sw140b_Coda_36 68
+skip sw140b_Coda_38 8
+skip sw140b_Coda_7 22
+skip sw140b_Coda_8 12
+audio sw143a_Coda_1 29966866 8 clicks beyond 0
+audio sw143a_Coda_2 201104983 18 clicks beyond 0
+audio sw143a_Coda_3 121325983 25 clicks beyond 0
+audio sw143a_Coda_4 44198900 6 clicks beyond 0
+audio sw143a_Coda_5 70773483 15 clicks beyond 0
+audio sw143a_Coda_6 110718233 9 clicks beyond 0
+audio sw143a_Coda_7 209944766 54 clicks beyond 0
+skip sw143a_Coda_8 32
+audio sw143a_Coda_9 162430950 5 clicks beyond 0
+flow 106a {'drops': 0, 'wearer': 50, 'superseded': 518, 'edge': 674}
+flow 114b {'drops': 0, 'wearer': 28, 'superseded': 397}
+flow 119a {'drops': 0, 'wearer': 59, 'superseded': 900}
+flow 061b {'drops': 0, 'wearer': 407, 'superseded': 6320}
+flow 078a {'drops': 0, 'wearer': 70, 'superseded': 945}
+flow 085a {'drops': 0, 'wearer': 199, 'superseded': 2809}
+flow 090b {'drops': 0, 'wearer': 40, 'superseded': 503}
+flow 091a {'drops': 0, 'wearer': 56, 'superseded': 869}
+flow 097a {'drops': 0, 'wearer': 15, 'superseded': 214}
+flow 100a {'drops': 0, 'wearer': 25, 'superseded': 365}
+flow 103a {'drops': 0, 'wearer': 47, 'superseded': 460}
+flow 115b {'drops': 0, 'wearer': 7, 'superseded': 85}
+flow 133a {'drops': 0, 'wearer': 31, 'superseded': 413}
+flow 134a {'drops': 0, 'wearer': 17, 'superseded': 289}
+#794 16789 675 4235 152 169 1.131285
+flow 106a 114b 119a 061b 078a 085a 090b offset 0 [('anchor superseded', 8856), ('disputed', 0), ('excluded starts', 61), ('flipped', 9826), ('kept starts', 2363), ('wearer starts', 826)]
+flow 091a 097a 100a 103a 115b 133a 134a offset 0 [('anchor superseded', 1942), ('disputed', 0), ('excluded starts', 0), ('flipped', 1963), ('kept starts', 483), ('wearer starts', 198)]
+flow 140 143 offset 0 [('anchor superseded', 2212), ('disputed', 0), ('edge', 133), ('excluded starts', 0), ('flipped', 2488), ('kept starts', 399), ('wearer starts', 228)]
+training ticks, labels, cues, hits 20054 675 3393 100
+A added slopes -0.345396
+P added slopes +0.247631 -0.630609 -0.360806
+R added slopes -3.515469 +0.908894
+held-out gain per 1000 BP CA BR OP CT JP KO CL
+date ticks positives cues hits eligible_before_delay added_positives gains
+091a 1325 48 212 12 1091 0 +1.941659 +0.136521 +9.911866 +1.995974 +0.041652 +0.839865 -0.715081 +14.362311
+097a 371 12 60 2 311 0 +1.113659 -0.017116 +3.610375 +1.054085 +0.049739 +0.323038 -0.294429 +8.094610
+100a 614 21 98 1 510 0 +1.274416 +0.417033 +5.068039 +1.367332 -0.016020 +0.793500 +0.393411 +6.577753
+103a 1325 28 131 1 1185 0 -0.391707 +0.042061 +1.531497 -0.374275 +0.004771 +0.123960 +0.109174 +1.125390
+115b 185 5 30 0 160 0 -0.046185 +0.239370 -1.632485 +0.000643 +0.072539 +0.484242 +0.352657 -0.427437
+133a 787 23 81 0 672 0 +0.368950 +0.155445 +2.077462 +0.391156 +0.003112 +0.251315 +0.119137 +2.548894
+134a 381 15 74 6 306 0 +6.258010 +0.050225 +21.184337 +6.274277 +0.056535 +1.631248 -1.379102 +25.803407
+total 4988 152 686 22 support 6 mean +1.502686 +0.146220 +5.964442 +1.529884 +0.030332 +0.635310 -0.202033 +8.297847
+loss per 1000 H=117.677203 C=117.883816 A=117.737596 B=115.870494 P=114.367808 R=109.906053 O=115.897693 L=109.585969 T=117.853484 J=115.003118 K=115.695660
+W ticks, hits 453 0
+N ticks, hits 353 22
+d ticks, hits 262 17
+s ticks, hits 439 4
+l ticks, hits 71 1
+largest loss BP 091a 14618200000 anchor line 2656 label 1 flags 0 0 0 cost 0.377624
+largest loss CA 091a 14618200000 anchor line 2656 label 1 flags 0 0 0 cost 0.076322
+largest loss BR 091a 14612600000 anchor line 2654 label 1 flags 0 0 0 cost 0.613028
+largest loss OP 091a 14618200000 anchor line 2656 label 1 flags 0 0 0 cost 0.406047
+largest loss CT 091a 14577400000 anchor line 2640 label 1 flags 0 0 0 cost 0.029852
+largest loss JP 091a 14618200000 anchor line 2656 label 1 flags 0 0 0 cost 0.409282
+largest loss KO 091a 14618200000 anchor line 2656 label 1 flags 0 0 0 cost 0.296545
+largest loss CL 091a 6790400000 anchor line 2586 label 0 flags 0 0 1 cost 0.352961
+BP positive 5 sign 0.2265625 Holm 0.2265625 sd 2.246565 date bootstrap +0.268721 +3.233513 omit each +1.429524 +1.567524 +1.540731 +1.818418 +1.760831 +1.691642 +0.710132
+CA positive 6 sign 0.0625000 Holm 0.1875000 sd 0.146594 date bootstrap +0.053308 +0.252189 omit each +0.147837 +0.173443 +0.101085 +0.163580 +0.130695 +0.144683 +0.162219
+BR positive 6 sign 0.0625000 Holm 0.1875000 sd 7.594356 date bootstrap +1.518181 +11.709782 omit each +5.306537 +6.356786 +6.113842 +6.703266 +7.230596 +6.612271 +3.427792
+pulse class to roles (ticks can overlap): ticks hits W-only N-only both
+262 17 27 153 82
+439 4 274 52 113
+71 1 32 28 11
+recent wearer 753 0 7 within +1.794829 +1.064157 +12.678709 contribution +0.311097 +0.170808 +1.975943
+eligible originally 4235 152 7 within +1.474259 -0.031301 +4.941354 contribution +1.191589 -0.024588 +3.988498
+later REC 3935 130 7 within +1.787420 +0.172198 +7.300433 contribution +1.546537 +0.145331 +6.129788
+unbracketed 1053 22 6 within -0.317605 -0.076288 -1.235636 contribution -0.043851 +0.000889 -0.165347
+U gap disagreements, hits 164 0
+V gap disagreements, hits 250 0
+rotation mobile ticks and hits 684 22 B to rotated P and cost vs P -0.258213 +1.760899
+May gain per 1000 CA CL
+date ticks positives cues hits eligible_before_delay added_positives gains
+140 3172 108 563 29 2648 1 -0.034094 +9.852275
+143 2463 69 299 9 2125 0 +0.509275 +4.165309
+total 5635 177 862 38 support 2 mean +0.237591 +7.008792
+loss per 1000 H=123.907618 C=122.236428 A=121.998838 L=115.227636
+W ticks, hits 519 1
+N ticks, hits 393 38
+d ticks, hits 0 0
+s ticks, hits 0 0
+l ticks, hits 862 38
+largest loss CA sw140b_Coda_25 35200000 anchor line 13 label 1 flags 0 0 1 cost 0.113385
+largest loss CL sw140b_Coda_25 101000000 anchor line 51 label 1 flags 0 0 1 cost 2.143610
+omit clip 140 CA CL min -0.203602 +8.594964 max +0.082519 +11.067332
+omit clip 143 CA CL min +0.220983 +3.283796 max +0.612110 +5.275906
+selection-only refit S19A CA by day +2.138121 +0.933345 +0.172772 +0.276157 -0.526593 -0.236800 +3.621787
+selection-only refit May CA by day +1.359683 -1.009672
+sensitivity BP CA BR
+flow 091a 097a 100a 103a 115b 133a 134a offset 100000 [('anchor superseded', 1943), ('disputed', 0), ('excluded starts', 0), ('kept starts', 483), ('wearer starts', 198)]
+offset +1.321939 +0.246053 +5.536904
+flow 091b 097a 100b 103a 115b 133a 134a offset 0 [('anchor superseded', 2168), ('disputed', 0), ('excluded starts', 0), ('kept starts', 618), ('wearer starts', 226)]
+alternate +1.089867 +0.130981 +4.113945
+omit train 106a +1.446288 +0.152147 +5.924976
+omit train 114b +1.466900 +0.144317 +6.014594
+omit train 119a +1.494833 +0.134086 +6.029624
+omit train 061b +2.386969 +0.101746 +5.611274
+omit train 078a +1.510492 +0.138745 +5.996867
+omit train 085a +1.022102 +0.132117 +5.548468
+omit train 090b +1.531192 +0.146285 +6.017481
+motion missing 0 0 +1.475867 +0.152755 +5.939855
+flow 106a 114b 119a 061b 078a 085a 090b offset 0 [('anchor superseded', 8376), ('disputed', 45), ('excluded starts', 61), ('kept starts', 2318), ('wearer starts', 781)]
+flow 091a 097a 100a 103a 115b 133a 134a offset 0 [('anchor superseded', 1857), ('disputed', 8), ('excluded starts', 0), ('kept starts', 475), ('wearer starts', 190)]
+disputed refit 4793 145 +1.408482 +0.145996 +6.117309
+Recent wearer history | nats saved per 1000 ticks
+contrast mean positive_dates minimum_drop_one 091a 097a 100a 103a 115b 133a 134a
+B:BW +5.719399 6 +3.445954 +9.294213 +2.929361 +5.411603 +1.511215 -0.612212 +2.141543 +19.360071
+B:BN +1.577784 6 +0.710681 +1.961256 +1.795394 +0.995698 +0.182051 -1.426915 +0.756605 +6.780397
+BW:BWN +0.245042 4 -0.018162 +0.617654 +0.681014 -0.343564 +0.020281 -1.020274 -0.064080 +1.824267
+BN:BWN +4.386658 6 +2.717111 +7.950610 +1.814981 +4.072341 +1.349446 -0.205571 +1.320858 +14.403940
+B:BWN +5.964442 6 +3.427792 +9.911866 +3.610375 +5.068039 +1.531497 -1.632485 +2.077462 +21.184337
+B:BV +1.502686 5 +0.710132 +1.941659 +1.113659 +1.274416 -0.391707 -0.046185 +0.368950 +6.258010
+BU:BV +1.529884 6 +0.739152 +1.995974 +1.054085 +1.367332 -0.374275 +0.000643 +0.391156 +6.274277
+BU:BUV +1.766054 5 +0.883258 +2.568361 +1.458640 +1.276528 -0.271971 -0.107854 +0.375847 +7.062828
+BQ:BQN +0.587974 5 +0.272651 +1.503332 +0.676884 +0.203073 +0.065776 -0.606683 -0.206478 +2.479916
+BQ:BQV +0.136126 5 +0.030611 +0.769215 +0.198170 +0.147802 +0.180800 -0.753613 -0.140429 +0.550938
+BQU:BQUV -0.215321 3 -0.268677 -0.235540 -0.283294 +0.022321 +0.104810 -0.012914 +0.043658 -1.146290
+BQU:BQV -0.425330 2 -0.513501 -0.696466 -0.420582 -0.022686 +0.103699 -0.197528 +0.074933 -1.818679
+share-W +5.053029 6 +3.081532 +8.622412 +2.372171 +4.741972 +1.430331 -0.408891 +1.731200 +16.882006
+share-N +0.911413 6 +0.346260 +1.289455 +1.238204 +0.326067 +0.101166 -1.223594 +0.346262 +4.302332
+W N ticks positives B:BV_contribution_full_denominator
+0 0 4302 130 -0.078499
+0 1 233 22 +1.140657
+1 0 333 0 +0.345229
+1 1 120 0 +0.095299

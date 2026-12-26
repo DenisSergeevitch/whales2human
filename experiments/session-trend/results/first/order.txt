@@ -1,0 +1,11 @@
+S02 Pacific                      days 168  steps to fewer clicks 0.305, shuffled 0.358, ratio 0.85  days under half 4 of 168
+S782M Mediterranean              days  64  steps to fewer clicks 0.196, shuffled 0.258, ratio 0.76  days under half 6 of 64
+S01 catalogue 2005 to 2010       days  57  steps to fewer clicks 0.032, shuffled 0.220, ratio 0.14  days under half 55 of 57
+S01 catalogue 2011 to 2012       days   3  steps to fewer clicks 0.209, shuffled 0.252, ratio 0.83  days under half 0 of 3
+S01 catalogue 2014 to 2016       days  18  steps to fewer clicks 0.101, shuffled 0.169, ratio 0.60  days under half 4 of 18
+S28V 1981 to 1995                days  15  steps to fewer clicks 0.105, shuffled 0.186, ratio 0.56  days under half 3 of 15
+S28V 2005 to 2010                days  51  steps to fewer clicks 0.034, shuffled 0.218, ratio 0.15  days under half 49 of 51
+S28V 2011 to 2012                days   3  steps to fewer clicks 0.190, shuffled 0.237, ratio 0.80  days under half 0 of 3
+S28V 2014 to 2016                days  14  steps to fewer clicks 0.092, shuffled 0.158, ratio 0.58  days under half 3 of 14
+S28V 2018 to 2020                days  58  steps to fewer clicks 0.150, shuffled 0.219, ratio 0.68  days under half 7 of 58
+S19A by tag time (known order)   days  21  steps to fewer clicks 0.155, shuffled 0.177, ratio 0.87  days under half 0 of 21

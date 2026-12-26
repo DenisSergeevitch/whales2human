@@ -1,0 +1,46 @@
+T-2122 from the sound: posted numbers beside those from the tables of this folder
+
+THE SAMPLE
+ok  sets, recordings, with and without slow clicks: posted 70, 205, 70, 135 | recalculated 70 205 70 135
+ok  recordings that stand in two sets, places: posted 7, 212 | recalculated 7 212
+ok  sets of the whole test: posted 421 | recalculated 421
+
+PLANNED RUN: our click detector, the rules of the page for a row and a whale
+ok  listed rows found: posted 58 of 97, 59.8% | recalculated 58 97 59.794
+ok  comparison recordings with a row that the table lacks: posted 12 of 135, 9% | recalculated 12 135 9
+ok    by chance, after taking these off: posted about 3, 6% | recalculated 3.3 6.4444
+ok  rows missed with 0 or 1 whale, with 3 or more: posted 25 of 54 and 7 of 20, 46% and 35% | recalculated 25 54 7 20 46.296 35
+ok  extra rows with 0 or 1 whale, with 3 or more: posted 3 of 16 and 6 of 92, 19% and 7% | recalculated 3 16 6 92 18.75 6.5217
+ok    counting whales more than 90 degrees away there too: posted 8 of 90 and 3 of 26, 9% and 12% | recalculated 8 90 3 26 8.8889 11.538
+ok  whales more than 90 degrees away: middle difference, correlation: posted 0 and 0.95 | recalculated 0 0.95
+ok  share of the beats with a click: middle; elsewhere, mean: posted 75%, 4% | recalculated 75 3.6
+ok    same direction at other times: mean, middle: posted 15%, 11% | recalculated 15.3 11
+ok  odds in the 70 sets: table, ours: posted x1.39, x1.27 | recalculated 1.39 1.27
+ok    difference, ratio: posted -0.12 (-0.38 to 0.12), 0.91 (0.75 to 1.10) | recalculated -0.122 -0.379 0.119 0.912 0.753 1.097
+ok    all 421 sets: posted x1.02 | recalculated 1.019
+ok  a true x1.25 called "no audience effect": our counts seen, other way round, no errors: posted 9%, 3%, 3% | recalculated 8.7 3.4 2.9
+ok    our first simulation, which had an error: posted 10% | recalculated 9.7
+ok  with 24% of the sets by chance: effect seen, and without: posted 67%, 89% | recalculated 67 89
+ok    "no audience effect", and without: posted 12%, 3% | recalculated 12.3 2.9
+ok  loudness limit 10.3, 10.0, 9.5 dB in place of 10.6: rows found, fewest and most: posted 62 to 66 | recalculated 62 66
+
+LATER RUN, exploratory: the click rules of the page too
+ok  listed rows found, with our calibration: posted 84 | recalculated 84
+ok    more than in the planned run, lost: posted 28, 2 | recalculated 28 2
+ok    comparison recordings with a row that the table lacks: posted 4 of 135 | recalculated 4 135
+ok  with the calibration of the page: rows found, extra rows anywhere: posted 97 of 97, 0 of 135, 0 | recalculated 97 97 0 135 0
+ok    recordings with another number of whales: posted 0 of 205 | recalculated 0 205
+ok    odds in the 70 sets: posted x1.39 | recalculated 1.39
+ok  times must overlap: rows found, planned run and this one: posted 58, 97 | recalculated 58 97
+
+EIGHT ROWS OF 2022, on which rules could change
+ok  from the words of the text: first, second try: posted 2, 1 of 8 | recalculated 2 1 8
+ok  with the rules of the page for a row and a whale: posted 4 | recalculated 4
+ok  with its click rules, delay search corrected: posted 8 | recalculated 8
+
+Posted, but not recalculated here
+--  the 7 of 8 rows of 2022 before the delay search was corrected: that table was overwritten
+--  that the click rules of the page had worked on seven recordings of the sample before the later run: a trial of a critic, its program is not here
+--  the clicks, the rows and whales themselves and beats.csv (is there a click on each beat of a listed row?): they need the sound (README, "From the sound")
+
+ALL AGREE: 30 of 30 posted lines come out of the committed tables, 3 are listed as not recalculated.

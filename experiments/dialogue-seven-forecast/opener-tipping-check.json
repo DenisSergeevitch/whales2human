@@ -1,0 +1,34 @@
+{
+  "primary": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "recorded_fixed": [
+    3,
+    3,
+    2,
+    2,
+    3,
+    2
+  ],
+  "without_largest": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "without_largest_recorded_fixed": [
+    3,
+    4,
+    2,
+    2,
+    2,
+    2
+  ]
+}
