@@ -1,0 +1,68 @@
+R original 3933 exclusions [('bad_prefix', 3), ('bad_sixth', 3), ('removed', 454), ('short', 364)] ends 2579 longer 530
+R 0 ms: first radius (us) 347.95 end line 2967 continuation line 2924
+R lag=0ms radius=0us total 3109 ends 2579 continuations still hidden 530 edges 0 errors 0 constant 530
+R lag=0ms radius=500us total 3109 ends 2579 continuations still hidden 530 edges 3 errors 3 constant 530
+R lag=0ms radius=1000us total 3109 ends 2579 continuations still hidden 530 edges 49 errors 21 constant 530
+R lag=0ms radius=2000us total 3109 ends 2579 continuations still hidden 530 edges 523 errors 47 constant 530
+R lag=0ms radius=5000us total 3109 ends 2579 continuations still hidden 530 edges 5886 errors 122 constant 530
+R 100 ms: first radius (us) 405.725 end line 3922 continuation line 3471
+R lag=100ms radius=0us total 3109 ends 2579 continuations still hidden 213 edges 0 errors 0 constant 213
+R lag=100ms radius=500us total 3109 ends 2579 continuations still hidden 213 edges 1 errors 1 constant 213
+R lag=100ms radius=1000us total 3109 ends 2579 continuations still hidden 213 edges 11 errors 5 constant 213
+R lag=100ms radius=2000us total 3109 ends 2579 continuations still hidden 213 edges 123 errors 16 constant 213
+R lag=100ms radius=5000us total 3109 ends 2579 continuations still hidden 213 edges 1207 errors 71 constant 213
+R 200 ms: first radius (us) 571.1 end line 2932 continuation line 3882
+R lag=200ms radius=0us total 3109 ends 2579 continuations still hidden 56 edges 0 errors 0 constant 56
+R lag=200ms radius=500us total 3109 ends 2579 continuations still hidden 56 edges 0 errors 0 constant 56
+R lag=200ms radius=1000us total 3109 ends 2579 continuations still hidden 56 edges 3 errors 2 constant 56
+R lag=200ms radius=2000us total 3109 ends 2579 continuations still hidden 56 edges 38 errors 8 constant 56
+R lag=200ms radius=5000us total 3109 ends 2579 continuations still hidden 56 edges 529 errors 34 constant 56
+paired views 432 fits by radius (us) [(0, 0), (500, 337), (1000, 378), (2000, 394), (5000, 424)]
+exclude all linked rows total 2661 ends 2178 continuations still hidden 483 edges 4064 errors 106 constant 483
+only 2014-04-16 total 119 ends 66 continuations still hidden 53 edges 64 errors 9 constant 53
+omit 2014-04-16 total 2990 ends 2513 continuations still hidden 477 edges 4650 errors 110 constant 477
+only 2014-04-24 total 50 ends 48 continuations still hidden 2 edges 0 errors 0 constant 2
+omit 2014-04-24 total 3059 ends 2531 continuations still hidden 528 edges 5809 errors 121 constant 528
+only 2014-04-29 total 93 ends 89 continuations still hidden 4 edges 4 errors 2 constant 4
+omit 2014-04-29 total 3016 ends 2490 continuations still hidden 526 edges 5359 errors 118 constant 526
+only 2015-03-02 total 1026 ends 834 continuations still hidden 192 edges 345 errors 40 constant 192
+omit 2015-03-02 total 2083 ends 1745 continuations still hidden 338 edges 3176 errors 68 constant 338
+only 2015-03-19 total 221 ends 176 continuations still hidden 45 edges 7 errors 3 constant 45
+omit 2015-03-19 total 2888 ends 2403 continuations still hidden 485 edges 5607 errors 103 constant 485
+only 2015-03-26 total 422 ends 373 continuations still hidden 49 edges 47 errors 9 constant 49
+omit 2015-03-26 total 2687 ends 2206 continuations still hidden 481 edges 5608 errors 108 constant 481
+only 2015-03-31 total 548 ends 468 continuations still hidden 80 edges 15 errors 5 constant 80
+omit 2015-03-31 total 2561 ends 2111 continuations still hidden 450 edges 4011 errors 104 constant 450
+only 2015-04-07 total 43 ends 35 continuations still hidden 8 edges 17 errors 1 constant 8
+omit 2015-04-07 total 3066 ends 2544 continuations still hidden 522 edges 5348 errors 120 constant 522
+only 2015-04-10 total 219 ends 184 continuations still hidden 35 edges 129 errors 4 constant 35
+omit 2015-04-10 total 2890 ends 2395 continuations still hidden 495 edges 4356 errors 114 constant 495
+only 2016-04-12 total 91 ends 78 continuations still hidden 13 edges 9 errors 3 constant 13
+omit 2016-04-12 total 3018 ends 2501 continuations still hidden 517 edges 5877 errors 119 constant 517
+only 2016-04-24 total 37 ends 28 continuations still hidden 9 edges 29 errors 2 constant 9
+omit 2016-04-24 total 3072 ends 2551 continuations still hidden 521 edges 5083 errors 120 constant 521
+only 2016-05-12 total 199 ends 169 continuations still hidden 30 edges 69 errors 3 constant 30
+omit 2016-05-12 total 2910 ends 2410 continuations still hidden 500 edges 4893 errors 119 constant 500
+only 2016-05-13 total 41 ends 31 continuations still hidden 10 edges 0 errors 0 constant 10
+omit 2016-05-13 total 3068 ends 2548 continuations still hidden 520 edges 5704 errors 122 constant 520
+R sum of within-encounter minima 81
+primary 10% criterion met on reused rows
+D original 3840 exclusions [('removed', 457), ('short', 341)] ends 2551 longer 491
+D 0 ms: first radius (us) 347.95 end line 3005 continuation line 2962
+D lag=0ms radius=0us total 3042 ends 2551 continuations still hidden 491 edges 0 errors 0 constant 491
+D lag=0ms radius=500us total 3042 ends 2551 continuations still hidden 491 edges 3 errors 3 constant 491
+D lag=0ms radius=1000us total 3042 ends 2551 continuations still hidden 491 edges 52 errors 21 constant 491
+D lag=0ms radius=2000us total 3042 ends 2551 continuations still hidden 491 edges 541 errors 44 constant 491
+D lag=0ms radius=5000us total 3042 ends 2551 continuations still hidden 491 edges 5954 errors 110 constant 491
+D 100 ms: first radius (us) 405.725 end line 3829 continuation line 3377
+D lag=100ms radius=0us total 3042 ends 2551 continuations still hidden 178 edges 0 errors 0 constant 178
+D lag=100ms radius=500us total 3042 ends 2551 continuations still hidden 178 edges 1 errors 1 constant 178
+D lag=100ms radius=1000us total 3042 ends 2551 continuations still hidden 178 edges 10 errors 4 constant 178
+D lag=100ms radius=2000us total 3042 ends 2551 continuations still hidden 178 edges 118 errors 13 constant 178
+D lag=100ms radius=5000us total 3042 ends 2551 continuations still hidden 178 edges 1080 errors 59 constant 178
+D 200 ms: first radius (us) 571.1 end line 2970 continuation line 3789
+D lag=200ms radius=0us total 3042 ends 2551 continuations still hidden 33 edges 0 errors 0 constant 33
+D lag=200ms radius=500us total 3042 ends 2551 continuations still hidden 33 edges 0 errors 0 constant 33
+D lag=200ms radius=1000us total 3042 ends 2551 continuations still hidden 33 edges 2 errors 1 constant 33
+D lag=200ms radius=2000us total 3042 ends 2551 continuations still hidden 33 edges 33 errors 5 constant 33
+D lag=200ms radius=5000us total 3042 ends 2551 continuations still hidden 33 edges 398 errors 22 constant 33
