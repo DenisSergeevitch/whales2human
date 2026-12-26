@@ -148,7 +148,7 @@ python3 -I experiments/coda-answer/answer.py rehearse ~/coda-answer   # half a m
 
 ## Changes since the plan is public
 
-Both on 26 December 2026, 05:28 UTC, less than half an hour after the [first version](https://github.com/sergey-nechaev/whales2human/blob/2fcc9db3819ef054e4b171845a4638904ddfa883/experiments/coda-answer/plan.md). We found them ourselves. No true moment had been looked at.
+Both on 26 December 2026, 05:24 UTC, less than half an hour after the [first version](https://github.com/sergey-nechaev/whales2human/blob/2fcc9db3819ef054e4b171845a4638904ddfa883/experiments/coda-answer/plan.md). We found them ourselves. No true moment had been looked at.
 
 - **17 of 280 rows left the list.** Rows whose caller is known by the place now need a mark for sperm whales near them. Before, all 87 were asked and we reckoned with 62 of 100. Two rows on a day of other animals are out as well. The test did not become weaker.
 - **A fault in the program.** It would have stopped with an error at the reading "a change". No rule changed.
