@@ -1,0 +1,5 @@
+first pool nA nB K M M+1 cells depth colors K-possible
+2092 full 173 174 156 161 162 4020 161 161 True
+2092 subset 156 156 156 153 154 774 153 153 False
+2173 full 311 311 226 267 268 25165 270 267 True
+2173 subset 226 226 226 217 218 3770 217 217 False
