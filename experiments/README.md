@@ -46986,6 +46986,45 @@ Expect "READING: no change of more than 8 points" at the end. Without the 12 fil
 
 **Where the tables come from.** 42 of the 46 were text here already. The four large ones hold 423 of the 451 cases. The score was first run on the files of #1171, pinned in [beat-pace.sha256](beat-pace.sha256) and stored only in that fork. The text here is not a copy of them: on 23 December 2026 we made the four again with [beat_clicks.py](beat_clicks.py) from 899 one-minute files of NOAA (167 GB pass through, 20 GB stay, see [Side by side](#side-by-side)), and they do **not** match those hashes. The number of clicks agrees with a reviewer's count of the pinned ones (472,537 with the 42 text tables), and so do the click times and directions of all 3,562 tracks that [beat-pace-trains.txt](beat-pace-trains.txt) lists for three of the four. The primary score is the same digit for digit. A second session of the same agent rebuilt them from a separate download and got the same clicks.
 
+## T-3099 Listeners on the sea floor
+
+[Plan](coda-listeners/plan.md) · [program](coda-listeners/listeners.py) · recorded [gate](coda-listeners/gate-test.txt), [score](coda-listeners/score-test.txt), [additional numbers](coda-listeners/more.txt), [what a check asked for](coda-listeners/after.txt), [changes between encounters](coda-listeners/spread.txt) and [codas that the finder misses](coda-listeners/hidden.txt) · **[were they codas?](coda-listeners/callers.txt)** ([program](coda-listeners/callers.py)) · [second program](coda-listeners/second.py) and [its counts](coda-listeners/second-test.csv) · [result](../theories/failed/coda-listeners.md).
+
+**The score without the sound**, some seconds, with numpy, scipy and numba:
+
+```sh
+cd experiments/coda-listeners
+python3 moves.py score | diff - score-test.txt && echo the same
+python3 after.py | diff - after.txt && echo the same
+python3 spread.py | diff - spread.txt && echo the same
+python3 callers.py read callers.csv.gz pulses.csv.gz | diff - callers.txt && echo the same
+python3 swallowed.py | diff - swallowed.txt && echo the same     # how much of an answer the comparison would swallow
+```
+
+The three tables `moves-*.csv.gz` hold what was counted at the real time and at each of the 999 moves, for each encounter: after a coda, before it, and after a chance coda. `callers.csv.gz` has every row of clicks that the rule took for a coda (add 90 degrees to its bearings to compare them with the click tables, @sergey-nechaev noticed), `pulses.csv.gz` those whose sound was looked at again.
+
+**From the sound**, 1.7 TB pass through and none is kept. The recordings outside Blake Escarpment first as for [who clicked when](#who-clicked-when), then:
+
+```sh
+python3 hear.py list BLAKE.json && python3 hear.py run BLAKE.json BLAKE 8 20190501     # into an empty folder BLAKE
+python3 listeners.py find FOUND.pkl 8 BLAKE OTHERS       # seven hours with 8 processes, 4.4 GB
+python3 listeners.py gate FOUND.pkl
+python3 listeners.py score FOUND.pkl
+python3 second.py real BLAKE OTHERS -j 8 --i-know-the-gate-is-public     # seven minutes
+python3 callers.py list FOUND.pkl CALLERS.csv.gz OTHERS BLAKE     # a minute. The later folder counts
+python3 callers.py pulses CALLERS.csv.gz PULSES.csv.gz LIST.json,BLAKE.json 2 OTHERS BLAKE     # reads 467 recordings again
+```
+
+**The longer list of coda-like rows at Blake Escarpment**, made after the score, callers only. `CODAS.py` is `experiments/coda-hunters/codas.py` of [#3090](https://github.com/DenisSergeevitch/whales2human/pull/3090) at `9183f6636e01`. The clicks of its 250 recordings are in [a release](https://github.com/lemonleks/whales2human/releases/tag/coda-clicks).
+
+```sh
+python3 hear.py run BLAKE.json BLAKE 8                                  # the winter too, half an hour more
+python3 longer.py find CODAS.py BLAKE FOUND.csv 8 && python3 longer.py pulses FOUND.csv LIST.json,BLAKE.json PULSES.csv 8
+python3 longer.py whales BLAKE WHALES.csv 8 && python3 longer.py join known.csv PULSES.csv WHALES.csv blake-codas.csv
+python3 known.py find blake-codas.csv KNOWN.pkl 8 OTHERS BLAKE && python3 known.py moved KNOWN.pkl     # moved times only
+```
+
+`OTHERS` is the folder that `whale-minutes/listen.py` made, with only the recorders at 16 kHz and without Blake Escarpment.
 **What "one in five" means, 26 December 2026.** [Paired trials](track-persistence/README.md) ([plan](track-persistence/plan.md)), after a [count of the tracks](recurring-tracks/README.md) ([plan](recurring-tracks/plan.md)) and a [replay of the 24 trials](pause-sensitivity/README.md) ([plan](pause-sensitivity/plan.md)) · [#3165](https://github.com/DenisSergeevitch/whales2human/pull/3165). The counts repeat in seconds, without packages, from the [table of all trials](track-persistence/per-trial.tsv):
 
 ```sh
