@@ -1,7 +1,8 @@
 """Tracks of all AEON recorders with the frame as built, and the range of every whale inside the Gulf that has one. See plan-near.md
 
     python3 built.py SITE=WORK [SITE=WORK ...]     clicks of WORK (scan.py). Writes ../aeon/built-inside.csv.gz, ../aeon/built-entrance.csv.gz, ranges.csv
-    python3 built.py score                         the published likeness of T-2233 and T-2022 beside that of the new tracks"""
+    python3 built.py score                         the published likeness of T-2233 and T-2022 beside that of the new tracks
+    python3 built.py north                         the norths of north.py once more, from the new tracks"""
 import csv
 import gzip
 import io
@@ -38,6 +39,10 @@ def table(names):
 
 
 if __name__ == "__main__":
+    if sys.argv[1] == "north":
+        import north
+        north.TRACKS = [OLD / "built-entrance.csv.gz"]
+        sys.exit(north.score(["2022:231.9:-1", "2023:326.8:-1", "2024:232.8:-1"]))
     if sys.argv[1] == "score":
         inside, out = ["inner-tracks", "course-tracks", "again-tracks", "third-tracks"], ["tracks", "last-tracks", "sides-tracks"]
         for name, old, new in (("inside the Gulf, T-2233", inside, "built-inside"), ("entrance, T-2022", out, "built-entrance")):

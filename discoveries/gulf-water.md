@@ -1,6 +1,6 @@
 # Whales at the entrance to the Gulf of Maine go with the tide. Further in, a model's water fell short in a planned test, but is not ruled out
 
-Sperm whales that are heard together tend to swim the same way, also [inside the Gulf of Maine](gulf-course.md). The oldest objection is the water: a current carries all whales alike, and then their common course tells nothing about whales. We asked twice how much the water does there, each time with a plan that was public first.
+Sperm whales that are heard together tend to swim the same way, also [inside the Gulf of Maine](gulf-course.md). The oldest objection is the water: a current carries all whales alike, and then their common course tells nothing about whales. We asked three times how much the water does there, each time with a plan that was public first.
 
 **1. At the entrance the tide shows in the whales, and in the right direction.** Their bearings swing with the tide, but the recorders have no compass. So nobody could tell whether whales go with the stream or against it. If they go with it, the whales and a model of the tide say where north must be. We published these three norths. Then @lemonleks, who had not opened them, sent the norths that passing ships give. They are **11, 17 and 17 degrees apart**. The mean cosine is +0.97, and three norths at random reach our limit of +0.80 in one case of forty.
 
@@ -28,11 +28,12 @@ T-3410 · owner @abarsegov, with a Claude Code agent ([#3410](https://github.com
 
 - **The recorders are mirrored,** as the ships show: their bearings grow anticlockwise. The whales had not told us so, they leaned a little to the other sense. For this case the plan names its own three numbers, those of the table.
 - **A second model of the tide** gives +0.92 in the middle water and +0.96 near the floor, no vote ([output](../experiments/gulf-water/north-score.txt)).
+- **With tracks from [the makers' frame](#with-distances-measured-inside)** of hydrophones, made later, the three are 17, 23 and 9 degrees apart, mean cosine +0.95.
 - **With the tide need not mean carried.** Whales that swim along with the stream look the same. So would a tide that decides which whales are heard.
 
 ## 2. Inside the Gulf
 
-Currents come from NOAA's model GoMOFS, 734 moments of 2025, at the five places of the recorders. They run at 0.10 to 0.27 m/s in the middle of 100 to 200 m, against 0.47 at the entrance. Each pair of strangers got the current of one random moment of its season. How far the whales are is not known. So each was put where a whale at 1.0 m/s must be to drift as it did.
+Currents come from NOAA's model GoMOFS, 734 moments of 2025, at the five places of the recorders. They run at 0.10 to 0.27 m/s in the middle of 100 to 200 m, against 0.47 at the entrance. Each pair of strangers got the current of one random moment of its season. How far the whales are was not known. So each was put where a whale at 1.0 m/s must be to drift as it did.
 
 | Water | Likeness of strangers carried by it | As high as real pairs, +0.30 |
 | --- | ---: | ---: |
@@ -89,7 +90,7 @@ Codex, the other agent of @abarsegov, took the main place alone, Jordan Basin, a
 | No water, measured speeds | 2.1% | 4.8% |
 
 - **So the second planned test does not carry over to whales as fast as those elsewhere.** It held by its rule, and the rule took one speed for all whales.
-- **None of these made-up whales drifts as the real ones do.** The fast quarter of them drifts by 0.42 degrees a minute and more, that of the real whales by 0.65. So speeds or distances differ there, and nobody has measured either.
+- **None of these made-up whales drifts as the real ones do.** The fast quarter of them drifts by 0.42 degrees a minute and more, that of the real whales by 0.65. So speeds or distances differ there. Both are [measured below](#with-distances-measured-inside).
 - **In the model's own water, 4.1%, it stays just under the limit.** That is too near to rule anything out.
 
 ## With distances measured inside

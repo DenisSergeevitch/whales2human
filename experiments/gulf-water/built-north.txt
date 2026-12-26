@@ -1,0 +1,5 @@
+GoMOFS, 100 to 200 m
+    2022: whales carried by the tide say -111, ships +232, apart -17
+    2023: whales carried by the tide say -56, ships +327, apart +23
+    2024: whales carried by the tide say -119, ships +233, apart -9
+    MEAN COSINE +0.95, limit 0.797: CARRIED BY THE TIDE
