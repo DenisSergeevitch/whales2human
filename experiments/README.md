@@ -1,4 +1,7 @@
 # Reproduce the findings
+
+[T-3542 · First crossings find more hidden arrivals with loud copies but fail the full test](hidden-arrival/README.md) · [Plan](hidden-arrival/plan.md) · [Output](hidden-arrival/result.txt). With different delays and a louder copy, the first crossing covered 759 of 1,280 hidden targets versus 414 peaks and 246 waveform matches.
+
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
 **Inputs.** [`tools/originals.py`](../tools/originals.md) fetches the original files that a study pins, for example `python3 tools/originals.py get "$D" experiments/duet` ([#3093](https://github.com/DenisSergeevitch/whales2human/pull/3093)).
