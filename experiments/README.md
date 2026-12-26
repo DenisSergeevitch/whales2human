@@ -58566,6 +58566,37 @@ python3 -I experiments/dolphin-buzz-law/drop.py "$F"
 
 Expect `published recipe, all 12: slope -0.420 (-0.448 to -0.392)`, `TEST 1: undecided`, `TEST 2: undecided` and, in the review, ceilings of 17.1, 19.2 and 26.2%. `drop.py` should give −0.380 with 980 pieces. Each takes about a minute or less. Fixed seeds, no manual step. The word "burst" in the outputs means a listed call.
 
+## T-3245 Across the recorder
+
+[Result](../theories/current/opposite-drift.md) · [Plan and dates](opposite-drift/plan.md)
+· [Additional checks](opposite-drift/checks.md) · [Input hashes](opposite-drift/inputs.sha256)
+
+From the repository root, CPython 3.11 standard library, no manual
+selection or audio. The scorer verifies the 66 pinned files in
+[whale-minutes](whale-minutes). Use a new directory outside the checkout.
+
+```sh
+out=$(mktemp -d)
+python3 -I experiments/opposite-drift/score.py --rows "$out/cases.csv"
+python3 -I experiments/opposite-drift/check.py --rows "$out/cases.csv"
+```
+
+Expect 644 opposite-side forecasts, 455 scored in 172 recordings on
+72 UTC dates. Gain +.0053472, 32/53 blocks, p=.0844889, inconclusive.
+The check rebuilds 4,250 choices including the same-side control,
+lists five changes of favourite and reports 146 of 2,000 shuffles.
+
+In cases.csv use recorder, file and local track IDs A and B.
+Minute is the zero-based start of a four-minute chunk. The forecast
+is issued two minutes later. The columns da, db and dy are signed
+bearing changes in tenths of a degree for early A, early B and later
+B. Gap is the smaller early separation in the same units. The other
+track IDs give the context h. Vote is the sign predicted by A.
+The target y is 1 for an increase, 0 for a decrease and .5 for a tie.
+Positive gain favours adjusted over base. Blank targets lack follow-up.
+Forward and backward are gains without context on the time check pairs.
+Block is the first UTC file date in a run of consecutive scored dates.
+
 ## Who clicked when
 
 [Page](../tools/whale-minutes.md) with the meaning of every column. Programs in [whale-minutes](whale-minutes). **Without the sound**, one minute, with Python 3.11 and the repository alone:
