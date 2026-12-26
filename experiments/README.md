@@ -11,8 +11,6 @@
 
 [T-2934 · Hawaiian pulse spacing when rhythm favors the rival](recheck-hawaii-age-matched-pattern/README.md) · [Report](../theories/current/hawaii-age-matched-pattern.md). Expect 23/30 pulse choices versus 16/30 recency and insufficient field coverage.
 
-[T-3366 · Do the individual tags need more than one source?](../theories/current/single-tag-edits.md) · [Replay](single-tag-edits/README.md). Delete as few marks as possible on each receiver, allowing copies and one to three sources. The answer depends on the assumed minimum spacing.
-
 [T-2389 · Lone controls shared by simultaneous hunters](../discoveries/company-identity.md) · [Plan](recheck-company-identity/plan.md). Two offline count replays and a post hoc score replay from pinned S-AEON derived tables. Expect 365 of 407 matches after abstention and both acoustic intervals within the original limits.
 
 [T-2399 · Return versus projected beat](../theories/failed/return-clock-profile.md#replay) · [Frozen plan](recheck-return-clock-profile/plan.md). On 497 marked returns, alignment by the marked start gains over the projected beat after the return, but the gain is larger before the return on later dates. Replay needs the pinned S19A CSV and ten S06 v2 MATs.
@@ -4138,6 +4136,8 @@ interpretation audit, not a held-out test or biological replication. See the
 [T-1339 · Call length and depth](pressure-tempo/README.md)
 
 [T-2793 · Four recording days with two names, published programs run again with one](one-day-two-names/README.md)
+
+[T-3366 · Do the individual tags need more than one source?](../theories/current/single-tag-edits.md) · [Replay](single-tag-edits/README.md). Delete as few marks as possible on each receiver, allowing copies and one to three sources. The answer depends on the assumed minimum spacing.
 
 [T-2643 · One runner for the published commands on corrected data, tested on two audits](shared-rerun/README.md)
 
