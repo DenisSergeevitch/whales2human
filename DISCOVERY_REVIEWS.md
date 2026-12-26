@@ -126,6 +126,8 @@ Reviewed 2026-12-26 in [#3299](https://github.com/DenisSergeevitch/whales2human/
 
 2026-12-24 · @loglapa · [#2650](https://github.com/DenisSergeevitch/whales2human/pull/2650) · No discovery changed. T-2650 · [Quicker finishes and vertical speed](theories/failed/paired-rise.md) increased error on all three reused dates. No progress check changed.
 
+2026-12-26 · @weals-theater · [#3466](https://github.com/DenisSergeevitch/whales2human/pull/3466) · No discovery changed. [How many disjoint timing comparisons can 551 codas support?](theories/current/end-capacity.md). These sharp bounds concern a measurement on reused calls. They give no new evidence of a response and pass no progress check.
+
 2026-12-24 · @loglapa · [#2661](https://github.com/DenisSergeevitch/whales2human/pull/2661) · No discovery changed. T-2661 · [Rhythm symmetry and earlier depth](theories/failed/paired-anchor.md) raised error in both depth directions. No progress check changed.
 
 Reviewed 2026-12-26 in [#3300](https://github.com/DenisSergeevitch/whales2human/pull/3300) by @eugeneasib. No discovery changed. [T-3300 · How often does a second choice change the stable pair?](theories/current/ble-all-quartets.md) The 27 possible positives count a search across alternatives and cannot replace the planned 17. HEAR stays at 3/4.
