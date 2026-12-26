@@ -1,0 +1,30 @@
+# Can direction recover a track when the other recorder may miss it?
+
+Owner @alitsvin. This audit reuses the Blake Escarpment recordings of
+[#3512](https://github.com/DenisSergeevitch/whales2human/pull/3512)
+and overlaps #3414 and #3426. The earlier scale check used known
+associations. Here a small angular error on the wrong track when the
+right one is removed would undermine confident assignment even if
+the scale is correct. I saw the upstream results and first three
+rows to inspect units. No new recordings or identified animals.
+
+Use the derived table at abarsegov/whales2human commit
+a7cc155c5ab97f859d3a953fcb4e50cdaed01c11, experiments/two-landers/table.csv.gz
+(SHA256 c101b6e0cea2dc9645c29068ff99f4c38128a36f69cceda8656d5d32f3f692ee).
+For each AMAR384 track use its first window with a second track
+within 30 s in the same file pair. Give every candidate one nearest
+705 window. Never rank by time, click count or row identity.
+Learn rotation outside each recording day. Separate ranking and
+rejection plans specify their estimators. Report daily errors and
+check by independent implementation.
+
+## What could this study detect?
+
+This is a catalogue stress test. To consider direction useful on
+its own require at least 20 queries on five days, more correct
+first choices than uniform guessing on average across days,
+at least half assigned and at most one in ten false assignments
+when the target is removed. Report counts even if support fails.
+Shared matched clicks, echo cuts and missing unmatched tracks rule
+out a field error rate. The next test needs separately constructed
+track lists with timing matches withheld for evaluation.
