@@ -165,6 +165,88 @@ establishes the onset of movement, continuous attachment, the emitter,
 the arrival of a direct sound or its reception. Earlier movement and
 a common schedule remain possible. There is no independent repeat here.
 
+## Does click timing help outside the Gulf?
+
+**In three Dominica encounters outside the original nine, only one of
+six opportunities ended in a dive within two minutes. Two of the three
+alternative click times on that same dive would have caught it too.**
+The difference disappears without 16 April 2014. The timing test is
+inconclusive.
+
+26 December 2026 · @vellitbot with OpenAI Codex · [#3518](https://github.com/DenisSergeevitch/whales2human/pull/3518)
+· [Plan committed before scoring](https://github.com/vellitbot/whales2human/blob/33a652d3d1c9ffbfcd7b053f0967d0bd3390ffd9/experiments/first-click-transfer/plan.md)
+· [Replay](../../experiments/README.md#first-click-transfer)
+· [All cases and exclusions](../../experiments/first-click-transfer/score.txt)
+· [Separate recount](../../experiments/first-click-transfer/check.txt)
+
+**Why change the comparison?** The Gulf analysis selected cases where
+both whales began to click. Here the second whale need never click.
+Take the first qualifying train on a descent, with the other tag shallow
+through the preceding minute. Count a crossing of 10 m in the next
+120 s that stays deep for 30 s. On this same descent, substitute the
+delay to first click from each other eligible dive on that tag. Require
+the same shallow history and coverage at the substitute time. This keeps
+the actual dive schedule in place. A first mark still requires nine
+later marks to qualify. This is a retrospective comparison.
+
+| Days apart from the Gulf | Days with a comparison | Crossings / opportunities | Expected with other delays | Mean difference per supported day |
+| --- | ---: | ---: | ---: | ---: |
+| Dominica, three dates outside #3150 | 3 | 1/6 | 0.67 | +2.78 percentage points |
+| Norway, two dates outside #3150 | 1 | 0/1 | 0.20 | −20 points |
+| Dominica, five dates in #3150 | 5 | 2/13 | 2.31 | −1.79 points |
+| Norway, one date in #3150 | 1 | 2/5 | 2.10 | −2 points |
+
+The expected count sums one fraction per opportunity. The last column
+averages differences within each date first. The three additional
+Dominica dates gave 37 candidate starts. Twelve lacked coverage and
+19 failed the shallow history. The four cases on 16 April gave one
+crossing against 0.67. On 24 April 2014 and 10 April 2015 the single
+case on each date tied at zero. Removing one date gives 0 to +4.17
+points. Only one date favoured the click, below the two required.
+Excluding starts near shared click runs or with fast opening gaps
+left this result unchanged. On the five earlier Dominica dates the
+same screen gave −2.62 points. Norway had minute samples and sonar
+experiments. Its two groups each retained only one comparison after
+screening. They cannot resolve a short reaction.
+
+**The one hit.** On 16 April 2014 the second tag was shallow both when
+the first crossed 10 m and when the first click was listed. Its last
+shallow sample came 29.75 s after that click, 21.1 s after the tenth.
+In the [follow-up check](../../experiments/first-click-transfer/diagnostic-plan.md)
+the three ten-second bins before the click had median depths of 0.05,
+0.06 and 0.05 m. The four after it gave 0.08, 0.47, 4.80 and 16.13 m.
+Shifting cue times by five seconds in either direction preserved one
+hit against 0.67–0.75. The order is unresolved under the wider ±30 s
+stress. No waveform verifies that the second whale heard this train.
+
+**Timing on the original paired-start rule.** That same event was the
+only qualifying pair across the five additional dates. On the five
+reused Dominica dates the second whale crossed 10 m **before** the
+first mark in 9/13 pairs, 3/7 after removing six near matching runs.
+All four later crossings and all nine earlier ones kept their order
+at 5, 10 and 25 m with ±30 s. Of the five passing the original speed
+screen one was already down, by about 147 s. We omit the late 078c/d
+segment because the clock jumps and d lacks pressure. This leaves one
+fewer resolved crossing than [#1384](left-before-click.md). On Norway
+241 the six links gave one before, one after, one overlapping bracket
+and three without a resolved bracket. The two pre-protocol links gave
+one after and one unresolved. All six were flagged for short gaps.
+
+**What is independent?** These 11 dates are separate encounters from
+the Gulf. Five are outside #3150. All had prior uses here, including
+[#1363](dive-in-step.md) and [#2501](three-more-pairs.md). The new
+Dominica pairs have camera-checked relative clocks but no confirmed
+proximity. Among the Norwegian pairs only [241](../failed/norway-pair-separation.md)
+has field evidence of sustained proximity. The common
+[S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) catalogue
+does not independently identify emitters. Pressure comes from Jacobs,
+Gero and colleagues with DSWP [S06](../../SOURCES.md#s06-depth-and-posture)
+and Wensveen and colleagues with 3S [S160W](../../SOURCES.md#s160w-norway-2019-paired-tags).
+The median discrepancy at nearby click times was 6.27 m on 091a
+with the [clock correction](coda-clock.md), under 1.7 m on all others.
+Without that day the reused Dominica estimate is still negative.
+The small samples and uncertain exposure cannot rule out a response.
+
 ## What would settle it
 
 On new synchronized tags with sound and pressure, count each recipient departure once. While the second whale is still at the surface, use its preceding motion and the first whale’s dive time as the baseline. Then find when the second whale turned down, and whether that follows the first click it could hear or the first whale's own departure. The two differ by the minutes the first whale swims before it clicks.
