@@ -35,6 +35,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 
 | Track | What a new contributor could bring |
 | --- | --- |
+| [T-3377 · Fading peaks and missed beats](fade-warning.md) | Two winters gave opposite estimates. Check direct arrivals on other synchronized channels, blind to fades. |
 | [T-2977 · Do minutes without a catch tell that a whale will soon surface?](no-catch-no-stay.md) | Not found off Norway (×0.94, 0.59 to 1.51), open for undisturbed whales and off Dominica. Bring depth and feeding buzzes of tags in neither collection, from dives before any sonar experiment. |
 | [T01 · Which recent hunting depth?](recent-buzz-layer.md) · @SeiOkami [#3003](https://github.com/DenisSergeevitch/whales2human/pull/3003) | Inconclusive on local-control support. Thirty band hits in 278 covered opportunities, five with a mutable cue. Bring new synchronized paired tags with verified incoming buzzes and depth at each start. |
 | [T02 · Paired recipient map](paired-recipient-map.md) | Zero of 497 cues qualified for a two-companion history map. Inventory continuous bouts with two independently localized candidates before testing the next caller. |

@@ -13,6 +13,8 @@
 
 Each entry records how a pull request affected the [published discoveries](README.md#discoveries-so-far). See the [experiment log](LOG.md) for the comparisons, contributors and next steps.
 
+2026-12-26 · @AlexandrYZ · [#3377](https://github.com/DenisSergeevitch/whales2human/pull/3377) · No discovery changed. [T-3377 · Fade warning](theories/current/fade-warning.md) gave opposite estimates in two winters. The test concerns a detector on one channel and leaves the progress bar unchanged.
+
 *Reviewed 2026-12-25 in [#2991](https://github.com/DenisSergeevitch/whales2human/pull/2991). No discovery changed and the progress bar is unchanged. [At one depth, whales going up do not click 10% faster or slower than whales going down](theories/failed/adeon-updown-pace.md): a planned test on reused seafloor recordings of one site, negative (+0.2%, −3.1% to +4.5%, 1,622 tracks on 128 station-days). The three seasons disagree in sign, and each season is one deployment. It concerns one whale's clicks and its own movement, not a listener, and it compares different whales, so the tag results of T-2463 and T-2465 stand as they were. Found after the score: with the depths that the open [#2968](https://github.com/DenisSergeevitch/whales2human/pull/2968) proposes for 2018-2019, and without the days that the open [#2986](https://github.com/DenisSergeevitch/whales2human/pull/2986) marks as probably not sperm whales, the verdict is the same (+1.9%, −1.3% to +6.2% with both) and no season excludes 0.*
 
 2026-12-25 · @loglapa · [#2989](https://github.com/DenisSergeevitch/whales2human/pull/2989) · No discovery changed. T-2989 · [Rhythm added to slowdown](theories/current/paired-increment.md) failed the single-call deletion check. No progress check changed.
