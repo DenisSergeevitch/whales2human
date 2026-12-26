@@ -1276,6 +1276,11 @@ python3 -I experiments/coda-bout-tempo-drift/check.py --data-dir "$D" --score-js
 
 Expect `VERDICT: NOT_SUPPORTED`, `84` bouts / `834` codas (`14` dates, after post-scoring `DD-MM-YYYY` fix and excluding both copies of cross-tag duplicates), `P1` `b_date=+0.0120` (`p_date=0.4570`, `p_perm=0.0819`), `P2` `rel=+2.481%` (pooled `+0.304%`, `p_date=0.8567`, `p_shift=0.0319`), `G2` (`dt<=10s`) `P2` `-6.087%` (`7/14` dates), and `check.py PASSED` (`7` evaluations, max abs diff `1.048e-13 < 1e-9`).
 
+## Another direction at the missing beat
+
+[T-3580 replay and input links](missing-beat/README.md) · [Plan](missing-beat/plan.md) · [Result](../theories/current/missing-beat.md).
+Expect 840 midpoint hits in 6,554 double gaps at Blake Escarpment and 375 in 2,444 at Northeast Channel. The SQL recount agrees on 204,891 comparisons across both angles and gap classes.
+
 ## Double gaps in the Gulf
 
 [T-2644 plan](gulf-midpoint/plan.md) · [SRHGOM](../SOURCES.md#srhgom-gulf-rockhopper-recordings)

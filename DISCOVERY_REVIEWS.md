@@ -5876,3 +5876,5 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-26 · @ormeilu · [#3368](https://github.com/DenisSergeevitch/whales2human/pull/3368) · No discovery changed. [T-3368 · Choosing a hunting depth by pace](theories/current/pace-depth-choice.md) saved 0.375 m against a 1 m target and lost to choosing the deeper track on reused observations. Shared depth and the progress bar stand.
 
+
+2026-12-27 · @AlexandrYZ · [#3580](https://github.com/DenisSergeevitch/whales2human/pull/3580) · No discovery changed. [Competing clicks](theories/current/missing-beat.md) were more frequent at double-gap midpoints, but the planned five points remain unresolved at Blake. This check of detection cannot establish hearing or a response.
