@@ -49,7 +49,7 @@ Then W01 is asked, unchanged. If an unheard click could change its word, the cal
 
 ## Every call, with a reason
 
-5,194 calls pass the opening of W01. None is left out. Each one that W01 does not get right has the first reason that fits, by rules that were public before the count ([every one of them](../experiments/own-clicks/reasons.csv), [output](../experiments/own-clicks/reasons.txt)).
+We read 57,186 calls in 126 hours of sound. 19,096 of them are 22 dB or more over the noise, 17,418 of these are no dolphins, 16,290 of these no echo of a louder call, and 5,194 pass the opening of W01 ([output](../experiments/own-clicks/collect.txt)). All of this is known at click nine. None of the 5,194 is left out. Each one that W01 does not get right has the first reason that fits, by rules that were public before the count ([every one of them](../experiments/own-clicks/reasons.csv), [output](../experiments/own-clicks/reasons.txt)).
 
 | What happened | Gulf | Pacific | In plain words |
 | --- | ---: | ---: | --- |
