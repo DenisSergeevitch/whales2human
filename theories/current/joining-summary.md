@@ -47,25 +47,44 @@ The gain is a log score: +0.065 makes the forecast about 7% better per start. In
 - **"It answers what it has just heard."** Not shown. A coda that begins just after the wearer's own start cannot have been heard before it, and still goes with it: 1.91, against 2.99 for a coda already heard (2014–2016). The heard one is ahead by 1.57 (1.02–2.39, a [sensitivity range](lead-placebo-interval.md); first given as 1.12–2.19), and undecided in 2018 ([T-865](lead-placebo.md)). That lead is fragile. For codas off the caller's beat it falls from 1.79 to an undecided 1.28 (0.58–2.85) when the moments compared are chosen more strictly ([T-1336](off-beat-join.md)), and by another measure from +0.043 to −0.012 per start ([T-740](onset-direction.md)). A second test found no more starts just after a heard coda than just before an unheard one ([T-902](../failed/arrival-order.md)). Both kinds are far above chance, so a reaction is not excluded.
 - **"It matters that the other whale breaks its own rhythm."** Once a forecast knows how many codas began in the last second, this adds nothing: −0.00064 nats per start ([off-beat audit](../failed/off-beat-audit.md)). Nor does counting a second start, which is rare: 10 of 959 ([recent starts](../failed/recent-starts.md)).
 - **"It joins when the opening matches its own coda."** Not established: 1.40 (0.96–2.03). The forecast gains 0.00002 per start in 2014–2016 and loses 0.0027 in 2018 ([T-1297](../failed/join-opening-match.md)).
+- **Does a previous overlap help after a pause?** Four seconds after the last series ended, it did not improve prediction of a marked restart in the next second on either archive. Requiring a later mark removed 55 early and 16 May opportunities. Check coverage independently of future activity ([T-2996](../failed/four-second-return.md)).
 - **"It slows down to fit in."** The planned 5% failed in the codas as annotated. Without the cases that look like lost clicks the sign turns round, so this sets no limit for the whales ([T-435](../failed/overlap-tempo.md)).
 - **"It matters whether the other coda is still running."** Not seen. An early effect stays open, and a dip just after the end comes close to the limit (p = 0.073, first given as 0.057) ([T-1085](../failed/coda-end.md)).
+- **Does a recent overlap predict the next quick return?** From the end of the wearer’s coda, a previous overlap added +0.00307 nat per forecast on the earlier dates and +0.00113 in May, below the +0.01 rule. The May difference in return rates fell from 15.28 percentage points pooled to 0.60 within excerpts, with opposite signs on the two dates ([T-3008](../failed/restart-clock.md)).
 - **As a forecast of other whales joining the wearer.** On seven dates of 2014–2015 the gain was below the planned limit, and a loss once recent calling was matched. On seven later dates it was +0.039 per return, with a cautious range that just includes 0 ([T-1000](../failed/join-pulse.md)).
 
 ## What is open
 
-- **Reaction, or the same moment?** On the tags of 2014–2016 answers alone do not fit. Two whales start within 0.15 s of each other 2.40 times as often as chance, simulated whales that only answer 1.06 times (0.81–1.33). The real ratio is above 1 on 13 of 14 dates, and without the largest date it is 2.76. The 0.15 s come from trained dolphins, nobody knows how fast a sperm whale can answer ([T-2357](../failed/answering-alone.md)). One coda split between two whales would have to explain 45% of these pairs, and the marks allow at most about 22% ([T-2524](second-voice.md)). In May 2018 and in the remote recordings it is undecided, and at the birth of 2023 it failed its rule. What else links the whales is not known. (*Later:* [T-2507](push-from-outside.md) tried calling that people started, in dolphins. It could not decide either.)
+- **Reaction, or the same moment?** On the tags of 2014–2016 answers alone do not fit. Two whales start within 0.15 s of each other 2.40 times as often as chance, simulated whales that only answer 1.06 times (0.81–1.33). The real ratio is above 1 on 13 of 14 dates, and without the largest date it is 2.76. The 0.15 s come from trained dolphins, nobody knows how fast a sperm whale can answer ([T-2357](../failed/answering-alone.md)). The [direct check of these 116 pairs](second-voice.md#the-116-pairs-in-the-timing-test) supersedes the 45% versus 22% comparison. Keeping every pair with clicks 1 to under 20 ms apart, it takes at least 56 removals to reach the old 1.33 on fixed clocks. How many series were actually split remains open. In May 2018 and in the remote recordings it is undecided, and at the birth of 2023 it failed its rule. What else links the whales is not known. (*Later:* [T-2507](push-from-outside.md) tried calling that people started, in dolphins. It could not decide either.) (*Later:* on the same tags the near starts are 4.8 times chance while the wearer goes down and 1.9 times at other stages, [T-2821](joint-starts-by-stage.md).)
 - **Does it exist outside the tags?** Not shown, and not excluded:
   - four encounters off Hawaii, callers told apart by direction: 1.19 (0.63–2.25), where the same count on tags gives 3.58 (1.88–6.83). These callers did not call in shared spells, so perhaps they were not talking to each other ([T-1437](near-join.md));
   - a fifth encounter there, whales of the same group, nearly all pairs from one group: 1.08 (0.86–1.34). Over the window in which the tags give 1.42 (1.24–1.64) it is 1.02 (0.73–1.43). Picked afterwards, callers at least 4° apart give 1.46 (1.14–1.86) ([T-1475](../failed/hawaii-within-group-join.md));
   - a table of codas from the Gulf of Mexico was not good enough to ask ([T-1765](gulf-codas.md));
   - the remote recordings off Dominica allow anything from 0.69 to 1.76 ([T-1068](remote-join.md)). Telling whales apart by pulse interval may hide part of the link: in the same bouts on the tags it goes from 2.02 to 1.43, by its frozen rule undetermined ([T-1081](listener-rule.md)). And people who mark remote recordings may miss codas that overlap.
+- **Does one wearer switch as activity changes?** In [T-3022](within-wearer.md), the four-second return contrast on seven named wearers was +11.62 points with no earlier A onset and +11.34 with one or more. Two of 150 alternating triples permitted a comparison. An earlier overlap itself can supply the next activity label. Check independent activity and coverage before counting switches.
 - **Do others join the wearer?** In 2014–2016, without the codas that look like the wearer's own, 1.38 (0.82–2.30) is left ([T-548](join-cycle.md)). But many of those codas may be real other whales: in two stereo hours 24 of 28 came from another direction ([T-2524](second-voice.md)). On the 2018 tags it was undecided ([T-493](may-join.md)). Whether joining weakens when others are already calling is not shown ([T-1952](joining-when-busy.md)).
 
 ## Next test
 
+**Record the times we could actually issue forecasts.** In a separate
+[fixed-clock audit](../failed/marked-grid.md#one-second-without-voice-labels)
+(@weals-theater, [#2884](https://github.com/DenisSergeevitch/whales2human/pull/2884)), requiring a second without a wearer start
+already identified the role of every newer opening. Dropping that
+condition reversed the fitted sign for an opening of unknown source.
+Keep forecasts issued before the role is known and compare with a
+detector of the wearer's own starts alone. This leaves the conditional
+rates above unchanged.
+
 **Two tagged whales that call together, on one clock, or an encounter recorded by tags and by a hydrophone array at once.** Then the order of the two starts can be measured at both whales, if each caller is checked independently ([hear who](cross-view-callers.md)). [T-1437](near-join.md#what-to-do-next) names array recordings beside Dominican families that might do. Most of them can only be had on request. We will not cut S19A or S04 again for this question.
 
 **A smaller one, without new whales:** listen blind to the pairs within 0.15 s of 2014–2016, beside pairs 0.15 to 0.5 s apart. Are there two whales in both? If not, the fastest starts are a matter of labels ([T-2357](../failed/answering-alone.md#next-test)).
+
+**Check the individual clicks.** In [T-2895](../failed/blind-gap-tracks.md)
+even assigning alternating clicks to the two rows put the median
+delays more than 4 µs apart in ten of 13 pairs on one day. In none
+did every delay on one side clear every delay on the other by that
+much. Look for a partial echo before grouping clicks and retain
+unresolved assignments.
 
 ## The 21 pages
 
@@ -88,6 +107,7 @@ Pages that test whether, when or why two whales start within a second of each ot
 | [T-902](../failed/arrival-order.md) | More starts after a heard coda than before an unheard one? | No, and both are above chance |
 | [T-1099](../failed/last-round.md) | Set by the last round? | No |
 | [T-2357](../failed/answering-alone.md) | Are they only answering? | Not in 2014–2016, judging by simulations. Elsewhere undecided or failed |
+| [T-2821](joint-starts-by-stage.md) | At which stage of the dive are the fastest starts? | Most of all on the way down, on seven spent dates |
 | [T-1085](../failed/coda-end.md) | Tied to the end of the other coda? | Not seen |
 | [T-1002](../failed/sync-buildup.md) | Does it build up? | No |
 | [T-1297](../failed/join-opening-match.md) | Only after a matching opening? | Not shown |

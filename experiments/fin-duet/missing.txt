@@ -1,0 +1,12 @@
+due notes missing, all tracks: 0.062 of 78304
+   -30 to -20 s past the meeting zone: 0.127 of 624
+   -20 to -10 s past the meeting zone: 0.085 of 2579
+   -10 to  -6 s past the meeting zone: 0.085 of 1416
+    -6 to  -2 s past the meeting zone: 0.130 of 1642
+    -2 to   0 s past the meeting zone: 0.170 of 1261
+     0 to   2 s past the meeting zone: 0.122 of 1434
+     2 to   4 s past the meeting zone: 0.090 of 1302
+     4 to   6 s past the meeting zone: 0.072 of 920
+     6 to   8 s past the meeting zone: 0.065 of 754
+     8 to  10 s past the meeting zone: 0.077 of 543
+    10 to  15 s past the meeting zone: 0.070 of 1046
