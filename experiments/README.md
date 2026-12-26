@@ -56609,6 +56609,20 @@ python3 -I experiments/tide-by-pressure/checks.py "$D/accessory.csv.zip" "$D/BEH
 
 Expect `VERDICT HELD` and `swing 25 m (95% 13 to 37), p 0.0050`, for the Gulf `plan's chance 0.0014`, and in the review `p by dealt stretches 0.0050`. The first three take up to a minute each, the last about four. Fixed seeds, no manual step. Trial on made-up whales and counts are in the guide.
 
+## T-9999 Where is north for the whales?
+
+[Page](../tools/whale-north.md). Program [ships.py](whale-minutes/ships.py), outputs [ships.csv](whale-minutes/ships.csv), [ships-break.txt](whale-minutes/ships-break.txt), [ships-questions.txt](whale-minutes/ships-questions.txt). Without sound, with numpy and scipy, some minutes each:
+
+```sh
+cd experiments/whale-minutes
+python3 ships.py fit            # writes ships.csv and the columns north and north_error of recorders.csv: no difference expected
+python3 ships.py questions | diff - ships-questions.txt
+python3 ships.py break 4 | diff - ships-break.txt
+python3 test_tables.py
+```
+
+From the start it takes 150 daily files of ship positions, about 300 MB each, and 520 recordings: `ships.py days`, `passes`, `hear` and `keep`, see the first lines of the program.
+
 ## Overlapping killer whale calls
 
 [T-2747](../theories/failed/orca-overlap.md) · [plan and later notes](orca-overlap/plan.md) · [program](orca-overlap/overlap.py), its [trials](orca-overlap/trial.txt) and [score](orca-overlap/score.txt) · [after the score](orca-overlap/after.py), [output](orca-overlap/after.txt) · [second agent's program](orca-overlap/check.py), [output](orca-overlap/check.txt) · [encounters, shared calls and the ratio without a link](orca-overlap/units.py), [output](orca-overlap/units.txt) · [calls merged in one box](orca-overlap/boxes.py), [output](orca-overlap/boxes.txt)
