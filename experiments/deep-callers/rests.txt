@@ -1,0 +1,6 @@
+hawaii_k_33: 21 recordings, 21 with rests inside, 41 calls, clock off by up to 15.3 minutes, 40 calls by more than a second
+hawaii_k_36: 14 recordings, 0 with rests inside, 23 calls, clock off by up to 0.0 minutes, 0 calls by more than a second
+phr_b_13: 92 recordings, 0 with rests inside, 981 calls, clock off by up to 0.0 minutes, 0 calls by more than a second
+phr_b_15: 37 recordings, 0 with rests inside, 269 calls, clock off by up to 0.0 minutes, 0 calls by more than a second
+phr_b_16: 48 recordings, 0 with rests inside, 456 calls, clock off by up to 0.0 minutes, 0 calls by more than a second
+a rest lies inside these calls: hawaii_k_33 20201016_043044@899.4768

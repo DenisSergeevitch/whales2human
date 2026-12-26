@@ -123,5 +123,6 @@ We first asked whether the group's depth *around* the time explains the effect, 
 - **A wrong range makes false movement.** We first wrote that it only stretches depth. That holds for a constant error. If the range is thought to grow by 1 m/s too much, a level whale 500 m deep and 1,500 m away seems to move at about 0.3 m/s. The forecast effect is about half of that.
 - Old and new landers recorded side by side for some days. Those days were dropped before this question was asked.
 - Three of our recordings were scored before in [#1060](https://github.com/DenisSergeevitch/whales2human/pull/1060) by @rskvazh, two of them with pairs. (Of its 26 files 15 come from our test landers, but the other 12 are not among our recordings.) Without the three, and without CHB: +0.29 (0.14 to 0.59) and +0.11 (0.04 to 0.22). The strict forecast then gives +0.10 (0.03 to 0.22), and against the same day p = 0.08.
+- **Bent sound is not the reason** that whole hunts of one recording look alike in depth at this site, all seasons together ([bent sound](bent-sound.md)). That check was not made minute by minute.
 
 [Commands](../experiments/README.md#shared-depth) · [Sources](../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) · [Three whales with depth tags in Norway, T-95](../theories/failed/shared-foraging.md)
