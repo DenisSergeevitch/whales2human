@@ -48,6 +48,8 @@ Expect `SELF_TEST PASS` and `PASS 8193 calls 124 groups ORD_SHARE=0.182892 RAW_S
 
 [T-3208 · Stereo spectral tilt across marked clicks](../theories/current/stereo-tilt-locality.md#coverage-and-replay) · [Frozen plan](recheck-s07-interchannel-spectral-tilt-locality/plan.md). Replay and independently recount 836 matched next-click targets from 219 pinned S07 WAVs and S19A annotations.
 
+[T-3216 · Pair order after a third role enters](../theories/current/pair-order-restoration.md#replay) · [Frozen plan](recheck-s01-pair-order-restoration/plan.md). Recount 188 parent scores and 77 outside entries using pinned S01 and S19A CSVs. Expect 30 issued forecasts, two strict pair returns, and zero resolved clock disagreements.
+
 [T-2256 · Search-click phase after a coda](../theories/current/coda-search-phase.md#replay) · [Frozen plan](recheck-coda-search-phase/plan.md). Rebuild the four spent Hawaiian click tables from pinned blobs. Expect 26 eligible opportunities, one matched shift and zero scorable interrupted pairs.
 
 [T-1443 · Three-way wearer-form audit](recheck-wearer-repertoire/README.md) · [Frozen plan](recheck-wearer-repertoire/plan.md) · Reconstruct the original 145 corrected returns and the only eligible three-way comparison with two standard-library replays.
@@ -57392,6 +57394,17 @@ python3 -I experiments/recheck-dolphin-crossover/check.py FILE.xlsx
 
 Expect 8 complete rectangles, 3 reciprocal and 0 eligible. Of the three reciprocal rectangles, two pass only the female annotation gate and one passes none. Both scripts check the workbook hash. The second counts complete rectangles using row combinations and reciprocal rectangles by joining pairs with reversed caller roles. No duration is read when no rectangle qualifies.
 
+## Does the visible-response contrast survive unknown responder identity?
+
+[T-2555 follow-up](../theories/current/who-calls.md#does-the-visible-response-contrast-survive-unknown-responder-identity) · [plan](recheck-dolphin-individual-response/plan.md) · [#3215](https://github.com/DenisSergeevitch/whales2human/pull/3215). Use Python 3.11 or newer and the SHA-256-pinned [S2555K workbook](../SOURCES.md#s2555k-dolphin-alliance-playbacks) stored outside the repository. Substitute its path for `FILE.xlsx`.
+
+```sh
+python3 -I experiments/recheck-dolphin-individual-response/score.py FILE.xlsx
+python3 -I experiments/recheck-dolphin-individual-response/check.py FILE.xlsx
+```
+
+Expect 19/20 versus 15/20 published visible responses and 28 versus 35 opportunities across 12 equally weighted males. The exact individual bounds are `-59/180` to `53/90` against a same-opportunity proxy of `17/60`. The second program independently enumerates trial assignments and checks all aggregate output. To regenerate the private assignment and coverage list, add `--cases PRIVATE_FILE.json` to the first command and keep that file outside the repository.
+
 ## T-2707 Ashore together
 
 [Result](../theories/failed/ashore-together.md) · [plan](ashore-together/plan.md) · [program](ashore-together/strand.py), [score](ashore-together/output.txt), [made-up tables](ashore-together/plan-output.txt) · [checks](ashore-together/check.py), [output](ashore-together/check.txt) · [what could be missed](ashore-together/missed.py), [output](ashore-together/missed.txt) · [second reader](ashore-together/second-reader.py), [output](ashore-together/second-reader.txt) · [attacks](ashore-together/second-attack.py), [output](ashore-together/second-attack.txt) · [rows added after review](ashore-together/review-rows.py), [output](ashore-together/review-rows.txt). Python with NumPy. `second-reader.py` needs only the standard library.
@@ -59565,4 +59578,15 @@ python3 -I experiments/near-collision-cross-ocean/make_report.py \
 ```
 
 Both `score.py` and the independent `check.py` (zero imports from `score.py`) use Python standard library only and verify all three pinned SHA-256 checksums before parsing. Expect `VERDICT: REPLICATED_WITH_RESIDUAL (2/3 base replications)` and `CHECK PASS`. Fixed seed `20261225`, 999 permutations, no manual steps.
+
+## T-3214 · Pressure interruption and recovery during descent
+
+[Report](../theories/current/descent-pause-resumption.md) · [Plan](recheck-descent-pause-resumption/plan.md)
+
+Pass the pinned S19A table and directory of 12 S06 v2 files. Expect 13 nominal pairs, six common placebo pairs and 0 versus 0 joint slowing-and-recovery events.
+
+```sh
+python -I -B experiments/recheck-descent-pause-resumption/score.py /path/to/retag.csv /path/to/S06
+python -I -B experiments/recheck-descent-pause-resumption/check.py /path/to/retag.csv /path/to/S06
+```
 
