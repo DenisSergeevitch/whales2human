@@ -1,0 +1,7 @@
+band,deployment,four,support,five,common,equal
+control,all,1,1,0,0,0
+control,phr_b_13,1,1,0,0,0
+near,all,15,15,15,14,12
+near,phr_b_13,7,7,7,6,5
+near,phr_b_15,3,3,3,3,3
+near,phr_b_16,5,5,5,5,4
