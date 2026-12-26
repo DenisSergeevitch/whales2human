@@ -1,6 +1,6 @@
 # Does moving the counting grid by half a second change which worksheet marks survive?
 
-Exploratory by @alitsvin with Codex. [#2262](https://github.com/alitsvin/whales2human/blob/deebaa1c5602bc1de45a2c342d16fceb20acda03/experiments/id-gapcount.md)
+Exploratory by @alitsvin with Codex. [#2262](id-gapcount.md)
 published one grid and its errors. #2267 checked reliability on that
 grid. #2249 changed peak ranking. Here keep the detector fixed and
 compare identical worksheet entries under two arbitrary boundaries.
