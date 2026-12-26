@@ -103,12 +103,12 @@ def evaluate_panel(items: list[dict], tol_ms: float = MATCH_TOL_MS, do_perm: boo
     wk_rates = [sum(1 for x in by_week[w] if abs(x["a"] - x["b"]) <= tol_ms) / len(by_week[w]) for w in weeks]
     eq_week_rate = sum(wk_rates) / n_weeks
 
-    # Cross-week decoy rate: pair a_i with b_j from ALL tracks in DIFFERENT ISO weeks
+    # Cross-week decoy rate (plan.md Rule 19): pair a_i with b_j from DIFFERENT ISO weeks IN THE SAME OCEAN
     dec_tot, dec_hit = 0, 0
     dec_strat_tot, dec_strat_hit = 0, 0
     for i, xi in enumerate(items):
         for j, xj in enumerate(items):
-            if xi["week"] != xj["week"]:
+            if xi["ocean"] == xj["ocean"] and xi["week"] != xj["week"]:
                 dec_tot += 1
                 if abs(xi["a"] - xj["b"]) <= tol_ms:
                     dec_hit += 1
@@ -129,27 +129,33 @@ def evaluate_panel(items: list[dict], tol_ms: float = MATCH_TOL_MS, do_perm: boo
 
     if do_perm and n_weeks >= 2:
         rng = random.Random(seed)
-        # Week-clustered derangement permutation: assign every track in week w the b-values from a random track in week perm[w] != w
-        # Compare observed match rate against null distribution where b comes from another ISO week!
+        # Week-clustered derangement permutation within each ocean (plan.md Rule 19/20)
+        by_ocean_weeks: dict[str, list[str]] = collections.defaultdict(list)
+        for w in weeks:
+            oc_key = w.split(":", 1)[0]
+            by_ocean_weeks[oc_key].append(w)
+        can_derange = all(len(ws) >= 2 for ws in by_ocean_weeks.values())
         ge_cnt = 0
-        for _ in range(N_PERM):
-            # Random derangement of week indices (every week maps to a different week)
-            perm = list(range(n_weeks))
-            while True:
-                rng.shuffle(perm)
-                if all(perm[idx] != idx for idx in range(n_weeks)):
-                    break
-            p_hits = 0
-            for wi, w in enumerate(weeks):
-                other_b = by_week[weeks[perm[wi]]]
-                m_o = len(other_b)
-                for x in by_week[w]:
-                    bj = other_b[rng.randrange(m_o)]["b"]
-                    if abs(x["a"] - bj) <= tol_ms:
-                        p_hits += 1
-            if p_hits >= hits:
-                ge_cnt += 1
-        p_perm = (ge_cnt + 1) / (N_PERM + 1)
+        if can_derange:
+            for _ in range(N_PERM):
+                p_hits = 0
+                for _oc_key, oc_weeks in by_ocean_weeks.items():
+                    m_w = len(oc_weeks)
+                    perm = list(range(m_w))
+                    while True:
+                        rng.shuffle(perm)
+                        if all(perm[idx] != idx for idx in range(m_w)):
+                            break
+                    for wi, w in enumerate(oc_weeks):
+                        other_b = by_week[oc_weeks[perm[wi]]]
+                        m_o = len(other_b)
+                        for x in by_week[w]:
+                            bj = other_b[rng.randrange(m_o)]["b"]
+                            if abs(x["a"] - bj) <= tol_ms:
+                                p_hits += 1
+                if p_hits >= hits:
+                    ge_cnt += 1
+            p_perm = (ge_cnt + 1) / (N_PERM + 1)
 
         # Whole-week bootstrap 95% CI
         boot_rates = []
@@ -263,6 +269,7 @@ def score_rows(rows: list[dict], seed: int = SEED) -> dict:
                 echo_minus_dir = (b - a) if kind == "D1-E2" else (a - b)
                 items.append({
                     "a": a, "b": b, "q": qp, "kind": kind,
+                    "ocean": r["ocean"],
                     "week": f"{r['ocean']}:{r['iso_week']}",
                     "dep": r["deployment"],
                     "dt_ms": _flt(r["dt_med_ms"]),
