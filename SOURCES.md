@@ -8,6 +8,7 @@ This is the ledger for the work published here. The original researchers collect
 
 | Date | Owner and PR | Work | Sources and use |
 | --- | --- | --- | --- |
+| 2026-12-26 | @Waland2 · [#3375](https://github.com/DenisSergeevitch/whales2human/pull/3375) | [T-3375 · Which minutes have a listed buzz?](theories/current/buzz-key.md) | [S160W](#s160w-norway-2019-paired-tags), [S2648R](#s2648r-norwegian-sound-intervals), [S300F](#s300f-norwegian-depth-plots), [S148M](#s148m-norwegian-minute-records). Reuse [T-2964](experiments/buzz-marks/README.md) chart assignments, [T-2648](experiments/click-imprint/intervals.md) event layout and [T-1286](experiments/buzz-side/score.py) paired windows. Compare released starts and two native count fields to the same 2019 tags. [Row keys](experiments/buzz-key/README.md) and counts only. |
 | 2026-12-25 | @lemonleks · [#2986](https://github.com/DenisSergeevitch/whales2human/pull/2986) | [T-2986 Who clicked when](tools/whale-minutes.md) | Reuse [SADEON](#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) and [S-AEON](#s-aeon-aeon-recordings), University of New Hampshire and JASCO, kept by NOAA: the recordings of [#2069](https://github.com/DenisSergeevitch/whales2human/pull/2069) without AMAR375 at VAC, 58,609 in all, streamed once against their MD5 and not kept. [SADEONP](#sadeonp-adeon-hourly-marine-mammal-presence-spreadsheets-and-ctd-metadata), Martin and Miksis-Olds, CC BY 4.0: who else was heard in each hour. The guide of the makers for the shape of the array. Published are measurements and estimates from the sound and, for each day, the share of recordings with a whale in whose hour JASCO has a mark. No sound. |
 | 2026-12-25 | @solucas1 · [#2977](https://github.com/DenisSergeevitch/whales2human/pull/2977) | [T-2977 Minutes without a catch and the last climb](theories/current/no-catch-no-stay.md) | Reuse Isojunno et al. 2020 [S148M](#s148m-norwegian-minute-records), SHA-256 `966fe648…`: baseline minutes, depth, buzz counts, clicking share, pitch, state and the marks for other sonar and whales. Reuse Wensveen et al. 2025 and the 3S-2019-OPS crews [S160W](#s160w-norway-2019-paired-tags), SHA-256 `aba021b7…`: depth, buzz presence, state, exposure and `fitBool_baseline`, which keeps the hours after sonar experiments. Reuse Zaffina et al. 2026 [S590Z](#s590z-dominica-feeding-buzzes) at 8ae26d8: `buzz_events.csv`, `trajectory_index.csv` and the 228 paths, checksums verified. No rows redistributed, only counts and scores. |
 | 2026-12-25 | @cheack · [#2876](https://github.com/DenisSergeevitch/whales2human/pull/2876) | [T-2564 · Counting off Virginia to Florida](experiments/lost-slow-coast/README.md) | Reuse published tables of @abarsegov made from [SADEON](#sadeon-adeon-4-channel-bottom-lander-acoustic-archive): the coastal whales of [#2564](https://github.com/DenisSergeevitch/whales2human/pull/2564) and their times, bearings and steady intervals, with the programs that found them. No audio, no new material. Added later: the loss rate 0.88 (0.77 to 1.00) from the output of [#2903](https://github.com/DenisSergeevitch/whales2human/pull/2903) by @abarsegov, not recounted. |
@@ -4965,6 +4966,12 @@ takes these dives out of the baseline. Give a result with both. `state`, `NF_pro
 used the marks, and have no repair. [How we know, and which results change](experiments/buzz-marks/README.md)
 (@sergey-nechaev, [#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964), 2026-12-25; the gap was [counted again](https://github.com/DenisSergeevitch/whales2human/pull/2964#issuecomment-8066769278) by @solucas1). Not confirmed by the authors.
 
+**[T-3375](theories/current/buzz-key.md)** compared these minutes with
+[S2648R](#s2648r-norwegian-sound-intervals) on the same recordings.
+All 257 repairs match the listed starts. Among the 1,371 minutes above,
+two more zeros on sw19_243a have starts. The native count fields
+differ there. Keep both readings. [Row keys](experiments/buzz-key/README.md) for the comparison.
+
 - [Supplementary_data.Rdata](https://github.com/PaulWens/sperm-whale-RL-v-Distance/blob/0a36e4c7cccc514bf19796b3ae5f087bda9d4904/Supplementary_data.Rdata)
   SHA-256 `aba021b76f73f759ac98bc435e85faaca4320812a3526502917365b6cbdbd7b8`.
   Reuse [#160](https://github.com/DenisSergeevitch/whales2human/pull/160)
@@ -6361,6 +6368,23 @@ and indsummary Start_UTC as a check. Compare regular-click intervals with
 [S429C](#s429c-click-times-of-tagged-sperm-whales) times. Same 29–30 August
 2019 encounter as [S160W](#s160w-norway-2019-paired-tags),
 [S164F](#s164f-double-deployments) and [S300F](#s300f-norwegian-depth-plots).
+
+[T-3375](theories/current/buzz-key.md) extends this to the 2019 BUZZ
+events across all available deployments and to the 37,301 × 182
+mtab_all frame at uncompressed offset 177151528. Compare deployment
+(`Deploy`), UTC and elapsed time, depths, audit flag and two counts.
+In this frame `ind` can pool two tags. Compare the smaller export
+[mtabs.rd](https://osf.io/download/6ac6e05b40a132e1f4265b93/?version=1)
+(v1, 893851 bytes, SHA-256
+`d400813cf6e4485c13ea6d9cfe15bb9f378a61cecac0a6ea0d19752641bfb0fe`)
+on individual, elapsed time and mean depth. The authors'
+[README](https://osf.io/download/6ac70a2aa00dc5cddbc0af0d/?version=1)
+defines nBUZZ as a count in a minute. Their
+[5_model_BUZZ.R](https://osf.io/download/6ac6e02655eba6ab6f265c2e/?version=1)
+derives presence from nBUZZ. Both v1 files were inspected as text.
+The released UTC starts match nBUZZ2 exactly on 12,758 audited minutes.
+The reason for the 12 differences from nBUZZ remains open.
+[Inputs, field names and transformations](experiments/buzz-key/README.md).
 
 The [clock check](experiments/click-imprint/pings.md) uses the same event
 table's SON starts and the RLdata fields wavfile, signal, GMTtime and range
