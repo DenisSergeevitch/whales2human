@@ -46632,6 +46632,31 @@ Expect "READING: no change of more than 8 points" at the end. Without the 12 fil
 
 **Where the tables come from.** 42 of the 46 were text here already. The four large ones hold 423 of the 451 cases. The score was first run on the files of #1171, pinned in [beat-pace.sha256](beat-pace.sha256) and stored only in that fork. The text here is not a copy of them: on 23 December 2026 we made the four again with [beat_clicks.py](beat_clicks.py) from 899 one-minute files of NOAA (167 GB pass through, 20 GB stay, see [Side by side](#side-by-side)), and they do **not** match those hashes. The number of clicks agrees with a reviewer's count of the pinned ones (472,537 with the 42 text tables), and so do the click times and directions of all 3,562 tracks that [beat-pace-trains.txt](beat-pace-trains.txt) lists for three of the four. The primary score is the same digit for digit. A second session of the same agent rebuilt them from a separate download and got the same clicks.
 
+## T-3174 Did a sperm whale make this row?
+
+[Plan](whose-clicks/plan.md) · [rows](whose-clicks/rows.py) · [network, rivals and score](whose-clicks/whose.py) · recorded [teaching](whose-clicks/learn.txt), [open fortnights](whose-clicks/check.txt), [closed places](whose-clicks/closed.txt), [codas](whose-clicks/codas.txt), [after the score](whose-clicks/closed-after.txt), [rows of T-3099](whose-clicks/t3099.txt) · [networks](https://github.com/lemonleks/whales2human/releases/tag/whose-clicks) · [result](../theories/current/whose-clicks.md).
+
+**Test 1 without sound and without a graphics card**, some seconds, with numpy:
+
+```sh
+cd experiments/whose-clicks
+python3 whose.py again closed.csv.gz ways.json closed     # closed.txt up to "moments without a click", then closed-after.txt
+python3 whose.py count t3099.csv.gz | diff - t3099.txt && echo the same
+python3 figure.py closed.csv.gz ways.json whose.png       # needs matplotlib
+```
+
+**From the sound**, 91 GB pass through and none is kept. `FILES.json` is the list that `whale-minutes/listen.py files` makes, `PRESENCE.zip` that of `whale-minutes/days.py`. Teaching took nine minutes on a small graphics card, with PyTorch.
+
+```sh
+python3 rows.py cut list.csv.gz ROWS 8                    # an hour with eight processes
+python3 rows.py given rows-3170.csv FILES.json GIVEN 8
+python3 whose.py pack ROWS rows.npz && python3 whose.py pack GIVEN given.npz
+python3 whose.py learn rows.npz MODELS 6000               # or take MODELS from the release
+python3 whose.py score rows.npz MODELS closed
+python3 whose.py codas rows.npz given.npz rows-3170.csv MODELS
+```
+
+`list.csv.gz` was drawn by `rows.py list PRESENCE.zip FILES.json CLOSED.csv list.csv.gz`, where `CLOSED.csv` was `sound.csv` of #3170 as of 26 December, 02:02 UTC.
 **What "one in five" means, 26 December 2026.** [Paired trials](track-persistence/README.md) ([plan](track-persistence/plan.md)), after a [count of the tracks](recurring-tracks/README.md) ([plan](recurring-tracks/plan.md)) and a [replay of the 24 trials](pause-sensitivity/README.md) ([plan](pause-sensitivity/plan.md)) · [#3165](https://github.com/DenisSergeevitch/whales2human/pull/3165). The counts repeat in seconds, without packages, from the [table of all trials](track-persistence/per-trial.tsv):
 
 ```sh

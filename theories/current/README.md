@@ -17,6 +17,7 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 ## Open tracks
 
+[T-3174 · Did a sperm whale make this row of clicks?](whose-clicks.md) A small network accepts many more rows of hunting whales than the pulse test, but its limit does not travel to every place. Rows from Hatteras that somebody names by listening would tell who passes there, and proven codas of a second place would be needed to teach it codas.
 [T-2960 · Gaps within archive dives](transit-dive-boundaries.md) compares 437 Norwegian dives with 237 ten-minute segments. Continuous audio and measured strokes could distinguish silent glides from missed detections.
 
 [T-3109 · Can an array distinguish moving sources from their images?](multi-scene.md)
