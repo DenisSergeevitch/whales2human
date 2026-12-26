@@ -142,6 +142,7 @@ Two of the seven are no real disagreement, because the picture was too short for
 
 - **Whole calls are read less well.** Of the made-up calls the reader gets every click right in 46 of 100 in the Gulf and in 23 in the Pacific. For W01 it only has to find the wide gap and the end.
 - **We do not know how many whales these are.** The Gulf forecasts come from 68 encounters on 63 days at 16 recorders, 2018 to 2020. The same group can have passed twice.
+- **Hardly any call stands twice.** A call that repeats a louder one at one delay counts as its echo and is left out. Among the sure forecasts 6 pairs in the Gulf and 10 in the Pacific could still be one call each. Without the fainter call of every pair 789 of 840 are right and 748 of 921, the same shares as before ([twice.py](twice.py), [output](twice.txt)).
 
 ## How it was checked
 
