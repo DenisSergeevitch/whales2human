@@ -31,6 +31,33 @@
 [T02 · A third voice after a joint start](../theories/current/third-coda.md) · [Quick recount and full replay](third-coda/README.md) · [Timing](third-coda/three-way-results.md) · [Caller ambiguity](third-coda/caller-results.md) · [Selection](third-coda/choice-results.md)
 
 [T02 · Does a whale change a coda while making it?](../theories/current/coda-in-progress.md) · [Methods](coda-in-progress/README.md) · [First plan](coda-in-progress/plan.md) · [Screen future opportunities](coda-in-progress/opportunity-plan.md). The comparison of 102 pending gaps matched at the same age gives −0.52 ms.
+
+## Timing and activity interactions
+
+[T-3516 results](../theories/failed/paired-incremental.md) · [Plan](paired-incremental-plan.md) · [Source screen](paired-incremental-archive.md)
+
+Use the [paired swing download](#paired-swing) with the S19A CSV and
+S06 v2 `sw15_<tag>prh10.mat` for 078a, 078c, 090a, 090b, 091a and 091b
+flat in external directory D. Seven hashes checked. Python 3.13.18,
+NumPy 2.5.5 and SciPy 1.18.1. No manual matching.
+
+```sh
+python3 -I experiments/test_paired_incremental.py
+python3 -I experiments/paired_incremental.py "$D" > incremental.jsonl
+python3 -I experiments/paired_incremental_table.py < incremental.jsonl > incremental.csv
+cmp incremental.csv experiments/paired-incremental-results.csv
+```
+
+Expect seven tests, 6,000 fold-level planted checks, 81 main cases, 999 joint rotations,
+2,000 retirements. Cycle 54 gains 0.009472 m over the additive model.
+The CSV reports errors and gains in metres to ten significant digits.
+Controls, dates, tags, omissions, earlier, equal_call and reruns give gains
+over each run's additive baseline. Minus and plus move B by half a second,
+s_minus and s_plus move A. A swaps gap source, tight narrows the clock
+limit, spacing doubles separation, low and high change the penalty.
+Best and worst identify tag and CSV line on each side. The JSONL keeps
+the full precision audit including link exclusions, windows and fold fits.
+
 ## Fifth-click ending from four-gap share order
 
 [T-2990 result](../theories/failed/fifth-click-ending.md) · [Frozen plan](fifth-click-ending/plan.md) · [Blind design check](fifth-click-ending/design.json) · [124-group summary](fifth-click-ending/groups.csv)
