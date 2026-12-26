@@ -987,6 +987,18 @@ python3 -I experiments/s429c-paired-pause-synchrony/check.py --data-dir "$D" --s
 
 Expect `VERDICT: NOT_SUPPORTED`, `8,235` bins (`8` dates, incl. `2,373` from sonar-exposed `sw19_241`), primary `pause_A(k)` `+0.309%` (`p_date=0.2578`, `p_shift=0.1756`), concurrent `k+1` `+1.000%` (`p_date=0.1875`), strictly-future `k+2` `+0.954%` (`p_date=0.0703`), post hoc excl. `sw19_241` (`5,862` bins, 7 dates): `-0.019%` / `+0.127%` / `+0.126%`, and `check.py PASSED` (`7` evaluations, max abs diff `2.154e-14 < 1e-9`).
 
+## T-3149 · Do shared deletions create paired pauses?
+
+[Plan](shared-gap-accounting/plan.md) · [Report and replay](shared-gap-accounting/README.md) · [Scores](shared-gap-accounting/output.txt) · [Recount](shared-gap-accounting/recount.txt). Use the same S429C input as T-2679 above with Python 3.12 and NumPy.
+
+```sh
+python3 -I experiments/shared-gap-accounting/score.py "$D/clall.txt"
+python3 -I experiments/shared-gap-accounting/check.py "$D/clall.txt"
+python3 -I experiments/shared-gap-accounting/starts.py "$D/clall.txt"
+```
+
+Expect 129 joint changes in 8,235 forecasts, +0.214068 of +0.308614 points and −0.118215% on the 7,649 unchanged rows. In the [post hoc check](shared-gap-accounting/restore.md), restoring one run shortens both gaps in 58 of 129 cases. Counting [only newly starting gaps](shared-gap-accounting/starts.txt) gives +0.208560% on all rows and −0.230658% on the same subset.
+
 ## T-2680 · Within-bout coda tempo drift and inter-coda gap coupling on single wearers (S19A)
 
 [Results](../theories/failed/coda-bout-tempo-drift.md) · [Plan](coda-bout-tempo-drift/plan.md) · [Scorer](coda-bout-tempo-drift/score.py) · [Independent stdlib check](coda-bout-tempo-drift/check.py).
@@ -50169,6 +50181,19 @@ python3 -m venv "$D/env"; P="$D/env/bin/python"; E=experiments/two-tags-one-whal
 ```
 
 Under a minute each and 1.3 GB of memory. Expect −2.50 s on 248a/b and +5.17 s on 250a/b. `recount.py` shares no code and gives −2.51 and +5.17. `after.py` was chosen after the score and `review.py` in review: the error alone gives the Dominica medians in .033% and .002% of draws with a constant of up to 2.50 s. The wearers come from the field report, by hand. No other manual step.
+
+## First click followers
+
+[T-1362 audit](../theories/current/first-click-cue.md#counting-each-possible-follower-once) · [Plan](first-click-followers/plan.md) · [Output](first-click-followers/output.txt)
+
+Use Python 3.12 and NumPy 2.3.5. Download clall.txt via Related Files in the [Marques supplement](https://github.com/TiagoAMarques/SpermWhaleCueRates/blob/f35af43d1978877a95bf832dc5c2b2725512b377/SpermWhaleCueRatesSuppPub1.Rmd) to an external directory D. Both programs check the [S429C digest and release](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales). Local use only.
+
+```sh
+python3 -I experiments/first-click-followers/score.py "$D/clall.txt"
+python3 -I experiments/first-click-followers/check.py "$D/clall.txt"
+```
+
+Expect 14 early and 24 possible pairs, 22 distinct possible second starts, 14.934 shifted and 74 of 999 shifts at least as high. The second program also reports 20 single and two double credits.
 
 ## First click cue
 
