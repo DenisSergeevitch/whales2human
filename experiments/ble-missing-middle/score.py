@@ -9,7 +9,7 @@ import math
 import statistics
 from bisect import bisect_left
 from collections import Counter, defaultdict
-from datetime import date, datetime, timedelta, timezone
+from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 from typing import NamedTuple
 
@@ -68,15 +68,18 @@ def load(folder, serial):
             continue
         flow[serial + " recordings"] += 1
         if float(r["fit"] or 0) >= 70 and name[:8] not in other:
-            start = datetime.strptime(name, "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc)
+            start = datetime.strptime(name, "%Y%m%dT%H%M%SZ").replace(tzinfo=UTC)
             rec[name] = (int(start.timestamp()) - (51 if serial == IDS[0] else 0), float(r["seconds"]))
     flow[serial + " kept"] = len(rec)
-    good = {(r["recording"], int(r["whale"])) for r in rows("whales")
-            if float(r["steady"] or 0) >= 60 and .5 <= float(r["uneven"] or 0) < 10}
+    good = {
+        (r["recording"], int(r["whale"]))
+        for r in rows("whales")
+        if float(r["steady"] or 0) >= 60 and 0.5 <= float(r["uneven"] or 0) < 10
+    }
     data = defaultdict(list)
     cols = ["recording", "second", "bearing", "loud", "whale", "echo"]
     table = pq.read_table(folder / f"{serial}.parquet", columns=cols, filters=[("recording", "in", list(rec))])
-    for name, t, b, s, w, echo in zip(*(table[c].to_pylist() for c in cols)):
+    for name, t, b, s, w, echo in zip(*(table[c].to_pylist() for c in cols), strict=True):
         if not math.isfinite(b):
             continue
         known = w >= 0 and not echo and (name, w) in good and math.isfinite(s)
@@ -130,8 +133,10 @@ def clock(w, r):
 
 def links(w, r, start):
     def outside(tracks):
-        return {k: np.array([m.t for m in v if not start - 40000 <= m.t < start + 200000],
-                            dtype=np.int64) for k, v in tracks.items()}
+        return {
+            k: np.array([m.t for m in v if not start - 40000 <= m.t < start + 200000], dtype=np.int64)
+            for k, v in tracks.items()
+        }
 
     edges = []
     for (x, a), (y, b) in itertools.product(outside(w).items(), outside(r).items()):
@@ -236,6 +241,7 @@ def outcomes(pair, tracks, marks):
 
 
 def compare(folder):
+    flow.clear()
     (ra, da), (rb, db) = [load(folder, name) for name in IDS]
     for a, (start, length) in sorted(ra.items()):
         for m in range(int(length // 60)):
@@ -245,15 +251,19 @@ def compare(folder):
             if len(targets) != 1:
                 continue
             b = targets[0]
-            day = datetime.fromtimestamp(t, timezone.utc).date()
+            day = datetime.fromtimestamp(t, UTC).date()
             flow[f"minutes {day}"] += 1
             flow["common minutes"] += 1
-            flow["midnight splits"] += day != datetime.fromtimestamp(t + 59, timezone.utc).date()
+            flow["midnight splits"] += day != datetime.fromtimestamp(t + 59, UTC).date()
             views = [minute(da[a], m * 60 * HZ), minute(db[b], (t - rb[b][0]) * HZ)]
             for j, target in enumerate((384, 705)):
                 w, _ = views[1 - j]
                 r, marks = views[j]
                 for ids, events in sorted(candidates(w, r).items()):
+                    # Post hoc accounting only. The matching routine never sees these outcomes.
+                    for x, y in events:
+                        if abs(x.pred - y.pred) < 128:
+                            flow["post hoc gaps in all close pairs"] += bool(outcomes((x, y), r, marks)[0])
                     for shift in SHIFTS:
                         for close, ctl in match(events, shift):
                             g, h = outcomes(close, r, marks)
@@ -261,22 +271,37 @@ def compare(folder):
                             x, y = close
                             gap = x if g == 1 else y
                             present = y if g == 1 else x
-                            yield dict(day=str(day), file384=a, minute=m, file705=b, target=target,
-                                       ids="/".join(map(str, ids)), shift=shift,
-                                       close=f"{x.i}/{y.i}", control=f"{ctl[0].i}/{ctl[1].i}",
-                                       sep=abs(x.pred - y.pred), refsep=abs(ctl[0].pred - ctl[1].pred),
-                                       g=g, u=u, h=h, v=v,
-                                       R=(gap.left.s + gap.right.s - present.left.s - present.right.s)
-                                       if g in (1, 2) else "",
-                                       W=gap.mid.s - present.mid.s if g in (1, 2) else "")
+                            yield {
+                                "day": str(day),
+                                "file384": a,
+                                "minute": m,
+                                "file705": b,
+                                "target": target,
+                                "ids": "/".join(map(str, ids)),
+                                "shift": shift,
+                                "close": f"{x.i}/{y.i}",
+                                "control": f"{ctl[0].i}/{ctl[1].i}",
+                                "sep": abs(x.pred - y.pred),
+                                "refsep": abs(ctl[0].pred - ctl[1].pred),
+                                "g": g,
+                                "u": u,
+                                "h": h,
+                                "v": v,
+                                "R": (gap.left.s + gap.right.s - present.left.s - present.right.s)
+                                if g in (1, 2)
+                                else "",
+                                "W": gap.mid.s - present.mid.s if g in (1, 2) else "",
+                            }
 
 
 def summary(rows, label, keys="gu"):
     x, y = (Counter(r[k] for r in rows) for k in keys)
     n = len(rows)
     gain = 100 * (y[0] - x[0]) / n if n else math.nan
-    print(f"{label:16} {n:5} {n-x[0]:5} {n-y[0]:5} {gain:+7.2f}",
-          " ".join("/".join(str(c[i]) for i in range(4)) for c in (x, y)))
+    print(
+        f"{label:16} {n:5} {n - x[0]:5} {n - y[0]:5} {gain:+7.2f}",
+        " ".join("/".join(str(c[i]) for i in range(4)) for c in (x, y)),
+    )
     return gain
 
 
@@ -296,8 +321,10 @@ def report(rows):
     days = sorted({r["day"] for r in s})
     gains = [summary([r for r in s if r["day"] == day], day) for day in days]
     print(f"equal date {statistics.mean(gains):+.2f} pp")
-    print("paired counts (close gap?, control gap?)", sorted(Counter(
-        (int(bool(r["g"])), int(bool(r["u"]))) for r in s).items()))
+    print(
+        "paired counts (close gap?, control gap?)",
+        sorted(Counter((int(bool(r["g"])), int(bool(r["u"]))) for r in s).items()),
+    )
     for key in ("R", "W"):
         q = [r[key] for r in s if r[key] != ""]
         print(key, "missing fainter/tied/louder", sum(x < 0 for x in q), q.count(0), sum(x > 0 for x in q))
@@ -306,16 +333,26 @@ def report(rows):
     if len(set(days)) > 1:
         omit = [100 * diff[days != d].mean() for d in set(days)]
         print(f"omit date {min(omit):+.2f} to {max(omit):+.2f} pp")
-    first = max(range(18), key=lambda d: np.sum((days >= d) & (days < d+3)))
-    summary([r for r, d in zip(s, days) if not first <= d < first + 3], "omit " + str(START + timedelta(first)))
+    first = max(range(18), key=lambda d: np.sum((days >= d) & (days < d + 3)))
+    summary(
+        [r for r, d in zip(s, days, strict=True) if not first <= d < first + 3],
+        "omit " + str(START + timedelta(first)),
+    )
     n = np.bincount(days // 3, minlength=7)
     d = np.bincount(days // 3, weights=diff, minlength=7)
     print("block n", n.tolist(), "net gaps", d.astype(int).tolist())
     ix = np.random.default_rng(384705).integers(7, size=(20000, 7))
     ok = n[ix].sum(axis=1) > 0
     est = 100 * d[ix[ok]].sum(axis=1) / n[ix[ok]].sum(axis=1)
-    lo, hi = np.quantile(est, [.025, .975])
+    lo, hi = np.quantile(est, [0.025, 0.975])
     print(f"block range {lo:+.2f} to {hi:+.2f} pp, {(~ok).sum()} empty")
+    total = flow["+0 ms close"]
+    lost = total - len(s)
+    x = flow["post hoc gaps in all close pairs"] - sum(bool(r["g"]) for r in s)
+    best = diff.sum() + x
+    print(
+        f"post hoc unmatched gaps {x}/{lost}, envelope {100 * (best - lost) / total:+.2f} to {100 * best / total:+.2f} pp"
+    )
 
 
 if __name__ == "__main__":
