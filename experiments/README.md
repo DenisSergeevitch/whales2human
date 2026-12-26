@@ -1,4 +1,7 @@
 # Reproduce the findings
+
+[T-3560 · None of 17 shortlisted minutes clears the gain seen for a single reflected source](two-path-audit/README.md) · [Plan](two-path-audit/plan.md) · [Output](two-path-audit/result.txt). Three of 14 scored minutes win the raw two-trajectory comparison. Zero clear the false-win margin, versus three of 97 scored comparison minutes at 280 m.
+
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
 **Inputs.** [`tools/originals.py`](../tools/originals.md) fetches the original files that a study pins, for example `python3 tools/originals.py get "$D" experiments/duet` ([#3093](https://github.com/DenisSergeevitch/whales2human/pull/3093)).
