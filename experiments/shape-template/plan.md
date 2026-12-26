@@ -98,8 +98,9 @@ python3 -I experiments/shape-template/check.py <data-dir> --out experiments/shap
 ## Dated note, 26 December 2026 (after the score and a second review; nothing above was changed)
 
 - **"The strongest counting rival we can build" is too strong.** R2 adds its terms with one slope each. Up to click five its inputs already fix every gap so far. A post hoc rival that uses the same neighbour step on those inputs gives back +0.344 of the +0.390 bits in H1. A pass would therefore not have shown a forecast "beyond counting, elapsed time and tempo", only beyond this additive form.
+- **Added after a further review, same day.** With the template's own distance, R2's information alone gives back +0.392 bits in H1, the whole gain.
 - **"Later years of the same whales" holds for 69% of H1.** The other 892 of 2,888 codas come from units K and V, which have no coda in development.
 - **"DominicaCodas 2005–2012 has not been used for a stopping or ending-forecast model" is wrong.** Merged [#1571](https://github.com/DenisSergeevitch/whales2human/pull/1571) forecast coda length from the gaps so far on the 2005–2010 rows.
 - **The dates are not all DD/MM/YYYY.** Some 2014–2016 rows use dashes, so H3 has 14 dates, not 18.
 
-Numbers: [posthoc_rival.txt](posthoc_rival.txt). Discussion: [result page](../../theories/current/shape-template.md#a-rival-on-the-same-inputs-post-hoc).
+Numbers: [posthoc_rival.txt](posthoc_rival.txt). Discussion: [result page](../../theories/current/shape-template.md#a-rival-on-the-same-information-post-hoc).

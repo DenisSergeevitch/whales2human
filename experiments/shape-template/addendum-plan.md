@@ -34,4 +34,4 @@ python3 -I experiments/shape-template/addendum_check.py <data-dir> --out experim
 
 ## Dated note, 26 December 2026 (after the score and a second review; nothing above was changed)
 
-A pass would not have shown a forecast "beyond counting + elapsed + tempo", only beyond the additive R2. Post hoc, the same neighbour step on R2's own inputs does as well on S03 as the template (gain over R2 +0.191 against +0.161). See [posthoc_rival.txt](posthoc_rival.txt).
+A pass would not have shown a forecast "beyond counting + elapsed + tempo", only beyond the additive R2. Post hoc, the same neighbour step on R2's own inputs does as well on S03 as the template (gain over R2 +0.191 against +0.161, and +0.180 with the template's own distance). See [posthoc_rival.txt](posthoc_rival.txt).
