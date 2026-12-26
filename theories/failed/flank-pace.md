@@ -51,6 +51,32 @@ Forecasts came from 143 files on 84 dates in 57 blocks. The measured cases came 
 1. Giving every unscored case its worst or best hypothetical binary outcome gives gains of **−0.046905 to +0.035086** over all 641. This includes the target. We cannot extend the decision to all issued forecasts.
 2. On measured cases, even shrinking the vote cannot help the overall score. At any constant fraction a between 0 and 1 the gain is `−0.000124136 a − 0.006103532 a²`. The linear term can change sign when one block is removed. This calculation describes this sample only.
 
+## Could missing tracks reverse this result?
+
+**Fourteen additional candidate directions could not turn the loss into a gain, even if we changed or dropped any of them.** That leaves 323 unresolved cases. The full sample still admits a useful gain. This follow-up on the same recordings tests how much the result depends on losing tracks. It does not change the original test.
+
+The [audit plan](../../experiments/flank-pace/recovery-plan.md) was pushed before measuring new directions. Take B's last recorded position and look for a continuing cluster of individual clicks every 30 seconds. Hide the later track numbers during the search. Then flag a path if at least a quarter of its accepted clicks in any step belonged to other labelled tracks. Repeat with the start rotated by 90°, −90° and 180°.
+
+| Original cases | Paths giving a direction | Flagged | Retained | Rotated starts giving a direction |
+| --- | ---: | ---: | ---: | ---: |
+| 304 measured | 144 | 4 | 140 | 0 of 912 |
+| 337 unscored | 29 | 15 | 14 | 2 of 1,011 |
+
+The two methods agreed on **133 of 140** retained directions with an earlier score. They disagreed, for example, on `2024 / 20240807T022124Z / m=2 / B=0`. The minute estimate increased and the click estimate decreased. We kept every original score. Among the 337, the search lost 292 paths and 16 more had no clear change. Fifteen of the 29 that gave a direction had competing labels. This is why the low rate at rotated starts alone cannot establish identity. Of the 14 left, 11 required a skipped step. They comprise 11 formerly missing rows, one sparse case and two ties.
+
+| Set | Directions | Blocks | Movement loss | With pace | Gain (95% block interval) |
+| --- | ---: | ---: | ---: | ---: | --- |
+| Additional candidates | 14 | 11 | 0.222219 | 0.228545 | −0.006326 (−0.046445 to +0.033325) |
+| Original plus candidates | 318 | 47 | 0.230061 | 0.237484 | −0.007423 (−0.020399 to +0.006011) |
+
+Both the original and extended scores use the preassigned blocks. The extension covers 112 files and 68 dates. Removing any one scored block still gave a loss (−0.010390 to −0.005063). Keeping only the three extra paths without skips gave −0.005439 overall. Accepting the 15 flagged paths too gave −0.006706.
+
+**How much can a mistaken identification matter?** After seeing those scores we [specified a further check](https://github.com/djsaijr/whales2human/blob/769c748384348a350b65526c1e0bb73638b1f42f/experiments/flank-pace/recovery.md). Keep the 304 directions fixed. Let each candidate point either way or drop out. For the 14 retained paths, the possible gains run from **−0.010278 to −0.001630**. Allow even the flagged paths into that exercise and the range for all 29 becomes **−0.011810 to +0.000284**. A tiny gain is possible, but the original target of +0.010 is out of reach from these paths alone.
+
+The distinction matters. If we keep the 14 as found and impute outcomes to **all 323 still unresolved**, the earlier full-sample bounds change only to −0.046127 through +0.033627. At least 73 of those 323 must favour the cue to reach +0.010, even placing the favourable outcomes where they have the most weight and setting all others against it. We have no evidence those outcomes occurred.
+
+[Replay the click search and exact bounds](../../experiments/flank-pace/recovery.md) · [all paths](../../experiments/flank-pace/paths.csv) · [block comparisons](../../experiments/flank-pace/recovery.txt) · [independent calculation](../../experiments/flank-pace/recovery-check.txt). A second program filtered the same detections again and reproduced all 641 straight path decisions. Neither method observes B when it stops clicking.
+
 ## Sources and replay
 
 These are reused, retrospectively selected recordings. [T-2986](../../tools/whale-minutes.md) by @lemonleks, using @abarsegov's tracking methods, derives directions and intervals from the University of New Hampshire and JASCO Applied Sciences archives at NOAA NCEI, [SADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) and [S-AEON](../../SOURCES.md#s-aeon-aeon-recordings). See the archive entries for their respective terms. We used the class in the day table, not the hourly species marks. [Input hashes](../../experiments/flank-pace/inputs.csv) also cover @sergey-nechaev's exclusion list. The [plan](../../experiments/flank-pace/plan.md) lists the development dates from @yesetsissenov's #1863. No new audio, fine timing or locations are distributed.
