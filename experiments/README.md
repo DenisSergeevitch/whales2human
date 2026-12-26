@@ -60626,3 +60626,13 @@ python3 experiments/adeon/hatteras-from-sound/check.py
 
 It makes the pairs again from our tracks, sets them beside the table of T-1976 and prints the numbers posted on [#2969](https://github.com/DenisSergeevitch/whales2human/pull/2969) beside the new ones. Expect **ALL AGREE: 36 of 36 posted lines**.
 
+## Within-type tempo bimodality across three oceans (`S02`, `S782M`, `S01`)
+
+[Note](../theories/failed/within-type-tempo-bimodality.md) · [plan](within-type-tempo-bimodality/plan.md) · [report](within-type-tempo-bimodality/report.md) · [results](within-type-tempo-bimodality/results.json). Python 3.11+ standard library only, from the repository root with external inputs in `$D`:
+
+```sh
+python3 -I experiments/within-type-tempo-bimodality/score.py --s02 "$D/S02/pacific_coda_data.csv" --s782m "$D/S782M/data_MedSpermWhales_AnalysedCodas.csv" --s01 "$D/S01/DominicaCodas.csv" --out experiments/within-type-tempo-bimodality/results.json
+python3 -I experiments/within-type-tempo-bimodality/check.py --s02 "$D/S02/pacific_coda_data.csv" --s782m "$D/S782M/data_MedSpermWhales_AnalysedCodas.csv" --s01 "$D/S01/DominicaCodas.csv"
+```
+
+
