@@ -1,0 +1,44 @@
+{
+  "2018-05-20": {
+    "conditional": {
+      "own": 0.011169706500813758,
+      "shift": 0.01970514474938993,
+      "hard": 0.031236994202861905,
+      "pooled": 0.009570207124202637,
+      "pass": true,
+      "n": 105
+    },
+    "positive_ticks": 107,
+    "distinct_marked_starts": 107,
+    "shared": 96,
+    "rank_only": 9,
+    "tick_only": 11,
+    "extra_A_click": 7,
+    "extra_history_ms": [
+      21.283333333334724,
+      115.37500000000136,
+      219.54999999999927
+    ]
+  },
+  "2018-05-23": {
+    "conditional": {
+      "own": 0.002247588618688209,
+      "shift": 0.004141134790353972,
+      "hard": 0.006091504907572947,
+      "pooled": 0.00388478228172033,
+      "pass": true,
+      "n": 86
+    },
+    "positive_ticks": 69,
+    "distinct_marked_starts": 69,
+    "shared": 69,
+    "rank_only": 17,
+    "tick_only": 0,
+    "extra_A_click": 9,
+    "extra_history_ms": [
+      21.99999999999818,
+      98.88333333333293,
+      219.21666666668045
+    ]
+  }
+}

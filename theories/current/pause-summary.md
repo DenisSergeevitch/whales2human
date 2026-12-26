@@ -38,6 +38,7 @@ In 2014–2016 two of the three closer comparisons shrink the pause to 0.89, and
   - 2014–2016: +0.0014, and −0.0012 within the same spell of calling ([T-465](own-cycle.md));
   - 2018: +0.0072, positive on both dates (+0.0111 and +0.0024) ([T-516](may-own-cycle.md), [T-738](own-cycle-2018.md)). That is two dates only, and the cue needs the marked end of the other coda. A rule that used only clicks already heard lost on both dates;
   - both sets, with the rebound two to four seconds later: +0.003 (−0.006 to +0.014), and −0.0007 within the same spell. Fitted on 2014–2016 and scored on 2018: +0.0100, on dates that had been studied before ([T-949](catch-up-forecast.md)).
+  - [T-3475](../failed/when-done.md) estimated endings from click number and elapsed silence. The added windows helped rank returns on both May dates, but lost on 23 May without the largest training date. The [fixed 200 ms forecast](../failed/when-done.md#test-the-actual-warning-first) also lost that day against #2015. This does not re-estimate the pause.
 - **"The wearer holds back after every coda alike."** In 2014–2016 it is at 0.58 after codas near its own pulse interval and at 0.93 after the others ([T-1232](wrong-labels.md), p = 0.004).
 
 ## What is open

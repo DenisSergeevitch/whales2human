@@ -1,0 +1,162 @@
+{
+  "bench/experiments/before-joining/score.py": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/before-joining/score.py",
+    "sha256": "f462f7033e5b7e2ebf190e2f317b5db39f1f37b5b7960c83527aa34169bf9b77"
+  },
+  "bench/experiments/catch-up-forecast.sha256": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/catch-up-forecast.sha256",
+    "sha256": "7b07bddcec0cfb7e74529e5b94ae4e814f022725503e0b8a3ee8a38aa284a4c4"
+  },
+  "bench/experiments/catch_up_forecast.py": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/catch_up_forecast.py",
+    "sha256": "264cb24468281d69d661b742af49c166b3e5ea7545698b11d9ace48eb2f56b42"
+  },
+  "bench/experiments/catch_up_forecast_check.py": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/catch_up_forecast_check.py",
+    "sha256": "33d102fc049d61663e11bdc99d7a4879094ef7abb74e24f357b2066c9bb23d67"
+  },
+  "bench/experiments/early-arrival/acoustics.py": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/early-arrival/acoustics.py",
+    "sha256": "c7ad4cbd3e4e696151a3760f1b425b92967654e3bbbd7e5e4fe42bc5a5c27c78"
+  },
+  "bench/experiments/early-arrival/clock.py": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/early-arrival/clock.py",
+    "sha256": "0418e4c5c216674a5aff65b468849ce583f0ad44dec1f2abead513a63221fd1a"
+  },
+  "bench/experiments/early-arrival/cohorts.py": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/early-arrival/cohorts.py",
+    "sha256": "3bf03c8de08dfaf9309c676ec60581c693cd4ce0eef5903ad9ceef098b649cd4"
+  },
+  "bench/experiments/early-arrival/expected.json": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/early-arrival/expected.json",
+    "sha256": "907fe1bda8270997cac4d4d26d8e2df6603d5f907b12fce785ebc3b7f720fdbc"
+  },
+  "bench/experiments/early-arrival/pool.py": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/early-arrival/pool.py",
+    "sha256": "7b7dff182582a85239d794e742efe28b3f65fdb1c05ee4edbec3724fd8e735d1"
+  },
+  "bench/experiments/early-arrival/primary.py": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/early-arrival/primary.py",
+    "sha256": "464bb6752fd81c13fd25017255e30ccfb2b526306131451be79f46ec48f0a15c"
+  },
+  "bench/experiments/inputs.sha256": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/inputs.sha256",
+    "sha256": "6669ad80142cec467dc2a51f1e66f4121cc177c2f696edfbd5130e50f9fabbbb"
+  },
+  "bench/experiments/may-audio.sha256": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/may-audio.sha256",
+    "sha256": "79b905ad4ea01a7eb9f2bc1d3777592b3ef12242848f2f08089458058c8f8a86"
+  },
+  "bench/experiments/missed-codas/answers.csv": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/missed-codas/answers.csv",
+    "sha256": "e8a305ea2711f75e00d4e905413a42081b130e52eba35b850f6b37afd65214b5"
+  },
+  "bench/experiments/missed-codas/find.py": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/missed-codas/find.py",
+    "sha256": "bb28cdfa4c1d837933296c3391d10a7ad5581627ad202bfaaccbf31fced1db02"
+  },
+  "bench/experiments/missed-codas/inputs.sha256": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/missed-codas/inputs.sha256",
+    "sha256": "323fe70afb97f92267cb8312918d3779e537487ec0a23560d508e3a9549c6a80"
+  },
+  "bench/experiments/missed-codas/recordings.csv": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/missed-codas/recordings.csv",
+    "sha256": "f5c70e4c8772f8d99e92df779a655014d3a30df14218a07312c44d132d8cf816"
+  },
+  "bench/experiments/missed-codas/weights.json": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/missed-codas/weights.json",
+    "sha256": "b89b54bf18d76006dc0ff1d84b4356d90a10149a9044a56cc8b64b638eb958b5"
+  },
+  "bench/experiments/off-beat/score.py": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/off-beat/score.py",
+    "sha256": "0f3900ee16adaec02796597ef17388fe23466a6cd9e8baa5efcb3bd47ec049d4"
+  },
+  "bench/experiments/pause-prefix/check.py": {
+    "commit": "9937f32aaaa43fa83727065e10ed48d03ab8eb6b",
+    "path": "experiments/pause-prefix/check.py",
+    "sha256": "58cfd35702ca93ece4a28858852f16698144c66337ab65845fdc395ca883ed54"
+  },
+  "bench/experiments/pause-prefix/output.txt": {
+    "commit": "9937f32aaaa43fa83727065e10ed48d03ab8eb6b",
+    "path": "experiments/pause-prefix/output.txt",
+    "sha256": "9bf73dcc905054c05569d6d66498606f3c311c662cca4d1af71520010b664f38"
+  },
+  "bench/experiments/pause-prefix/run.py": {
+    "commit": "9937f32aaaa43fa83727065e10ed48d03ab8eb6b",
+    "path": "experiments/pause-prefix/run.py",
+    "sha256": "35e350235b72e674f3727895184e4404cff73f57b5e75e1fac31ec5c94b72e8e"
+  },
+  "bench/experiments/s04_biff.py": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/s04_biff.py",
+    "sha256": "0ed9c3354d0ddb6d7359bc5d4e776a798de44ea8281caf084a098401e3d459b0"
+  },
+  "bench/experiments/sensor-shape.sha256": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/sensor-shape.sha256",
+    "sha256": "bf967176bb164c1a0a5417f8783483c2d13f7b7dca2a13dedde3c06201a6baac"
+  },
+  "bench/experiments/wearer-join.sha256": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/wearer-join.sha256",
+    "sha256": "7b07bddcec0cfb7e74529e5b94ae4e814f022725503e0b8a3ee8a38aa284a4c4"
+  },
+  "bench/experiments/wearer_join.py": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/wearer_join.py",
+    "sha256": "072d1df5098d46abe1b48eb6a8aeae44e987b2f42b6b4d8d6c8641ea5e41f804"
+  },
+  "data/t465/own-cycle.sha256": {
+    "commit": "82356744f9dd2a83442171f62051976493ed624e",
+    "path": "experiments/own-cycle.sha256",
+    "sha256": "7b07bddcec0cfb7e74529e5b94ae4e814f022725503e0b8a3ee8a38aa284a4c4"
+  },
+  "data/t465/own_cycle.py": {
+    "commit": "82356744f9dd2a83442171f62051976493ed624e",
+    "path": "experiments/own_cycle.py",
+    "sha256": "d73c77da9378a46945499b3e4249a9c9f0ff28e1b477ae43cbd198c5f4b0cf47"
+  },
+  "data/t738/inputs.sha256": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/inputs.sha256",
+    "sha256": "6669ad80142cec467dc2a51f1e66f4121cc177c2f696edfbd5130e50f9fabbbb"
+  },
+  "data/t738/own_cycle_2018.py": {
+    "commit": "b9d73c0ab9e337f28db918db73f612f02e9b163f",
+    "path": "experiments/own_cycle_2018.py",
+    "sha256": "75e566c9cd4b2ee61118f2e02ac6e619225fac440a267e91699d3b48705caf1c"
+  },
+  "data/t738/sensor-shape.sha256": {
+    "commit": "e787e716ec0ac2df8e54620733324fe424c14dac",
+    "path": "experiments/sensor-shape.sha256",
+    "sha256": "bf967176bb164c1a0a5417f8783483c2d13f7b7dca2a13dedde3c06201a6baac"
+  },
+  "data/t929/catch-up.sha256": {
+    "commit": "d1959e3a00f24e68be9ceb4f3b61f05c4da987f8",
+    "path": "experiments/catch-up.sha256",
+    "sha256": "7b07bddcec0cfb7e74529e5b94ae4e814f022725503e0b8a3ee8a38aa284a4c4"
+  },
+  "data/t929/catch_up.py": {
+    "commit": "d1959e3a00f24e68be9ceb4f3b61f05c4da987f8",
+    "path": "experiments/catch_up.py",
+    "sha256": "033ea4791ce1ed2bfedecbc108af9efe35aedd06d3c68dfc9449fad567188667"
+  }
+}
