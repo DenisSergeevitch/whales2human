@@ -17,6 +17,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 ## Open tracks
 
+[T-3326 · Can two clicks arriving together look like a pause?](ble-missing-middle.md) The same sound yielded both expected directions in 1/24 close pairs at 8 ms peak spacing and 13/24 at 2 ms. The gap test lacked six matches. Try a fresh pair of recorders.
+
 [T-2862 · Shared starts and incomplete coverage](shared-start-bounds.md) checks the limits of the click catalogue. Synchronized audio on both occupied tags through the descent is needed to tell which whale started.
 
 [T-3020 · Does the tag wearer start when the next click is overdue?](overdue-entry.md) had eight starts across 249 opportunities. Documented coverage and positively bracketed starts on separate tags would resolve the timing test.
