@@ -2,13 +2,14 @@
 """When another whale makes a coda, does a hunting sperm whale fall silent, change its pace, turn its head or turn towards the caller?
 Every rule is in plan.md.
 
-  answer.py list BLAKE-CODAS.csv CODAS.csv CALLERS.csv.gz BLAKE-CODAS-CLICKS.parquet HourlyPresenceSpreadsheets.zip
-                                             make rows.csv from the lists of T-3099 and T-3090 and the hours in which JASCO marked sperm whales
+  answer.py list BLAKE-CODAS.csv CODAS.csv CALLERS.csv.gz BLAKE-CODAS-CLICKS.parquet HourlyPresenceSpreadsheets.zip FIRST.csv
+                                             the rows with a slow end, from the lists of T-3099 and T-3090 and the hours in which JASCO marked sperm whales.
+                                             rows.py adds those of T-3213, found without asking for a rhythm, and makes rows.csv
   answer.py fetch FOLDER                     the click tables of @lemonleks, checked against inputs.csv; keeps the recordings with a coda
   answer.py gate FOLDER                      how many cases there are and what can be found: moved moments and planted answers only
   answer.py detector FOLDER                  what a detector would do that hears less while a coda lasts: moved moments only
   answer.py rehearse FOLDER                  the whole score with one of the moves in place of the true moments
-  answer.py score FOLDER                     the planned score, once, not before 27 December 2026, 00:00 UTC
+  answer.py score FOLDER                     the planned score, once, not before 28 December 2026, 00:00 UTC
 
 gate, detector and rehearse compute nothing within 20 s of a true moment.
 """
@@ -38,7 +39,7 @@ EARLY, AGO = 3, (72.0, 132.0)                              # before the coda: as
 QUIET = 10.0                                               # such a look counts only if no row like a coda begins from so many s before it until the end of
 SHOWS = dict(silent=4.0, head=11.0, course=30.0)           # so many s after it: else an answer to that row would pass for a change before ours
 HIDE = 0, 3, 6, 10, np.inf                                 # detector: dB by which a coda lowers the other clicks of its seconds; all are lost
-CRITICS = datetime.datetime(2026, 12, 27, tzinfo=datetime.timezone.utc)    # until then everybody can object to the plan, and nobody scores
+CRITICS = datetime.datetime(2026, 12, 28, tzinfo=datetime.timezone.utc)    # until then everybody can object to the plan, and nobody scores
 AWAY = 20.0                                                # gate, detector and rehearse leave out moved rows within so many s of the true moment of any row
 QUESTIONS = dict(silent="falls silent", pace="changes its pace", head="turns its head", course="turns towards the caller")
 LIMIT = dict(silent=0.10, pace=0.06, head=0.7, course=0.25)    # "no change": the interval lies within: share of listeners; pace; dB; share of whales that turn straight
@@ -63,7 +64,7 @@ def marked_hours(path):
     return out
 
 
-def make_list(blake, runs, scored, later, sheets):
+def make_list(blake, runs, scored, later, sheets, to):
     """All rows like a coda of both lists. marked: did JASCO mark a sperm whale in the hour of the row or in the one before or after? seen: who has looked at listeners at this true moment before. out: why a row is not asked."""
     hours = marked_hours(sheets); others = {(r["recorder"], r["day"]) for r in csv.DictReader(open(HERE.parent / "whale-minutes/days.csv")) if r["kind"] == "other"}
     runs = [r for r in csv.DictReader(open(runs)) if r["way"] == "forward"]; names = (*CLOSED, TWIN[0], "BLE2019-705"); out, seen = [], collections.defaultdict(list)
@@ -84,7 +85,7 @@ def make_list(blake, runs, scored, later, sheets):
     for r in runs:
         if r["recorder"] in CLOSED: add(r, whole(r), "the place", "#3090", "")
     out.sort(key=lambda r: (r[0], r[1], float(r[3])))
-    with open(HERE / "rows.csv", "w", newline="") as f:
+    with open(to, "w", newline="") as f:
         w = csv.writer(f, lineterminator="\n"); w.writerow("recorder recording seconds first last clicks bearing height caller source marked seen out".split()); w.writerows(out)
     asked, ours = [r for r in out if not r[-1]], [r for r in out if r[9] == "#3170"]
     print(len(out), "rows. Asked:", dict(collections.Counter(r[0] for r in asked)), "| not asked:", dict(collections.Counter(r[-1] for r in out if r[-1])), "| asked and seen before by:", dict(collections.Counter(r[-2] or "nobody" for r in asked)))
@@ -472,7 +473,8 @@ def score(data, group, pool, rehearsal=False):
     lost = lambda m: sum(r.courses((r.last + x[:, None]) % r.end, True) for r, x in zip(data, m)); a, b = lost(true)[0], lost(rest).sum(0); print(f"\nWhales with a way up to the coda that have no place a minute after it, so that their course has no vote: {a[1]:.0f} of {a[0]:.0f}, {a[1] / max(a[0], 1):.0%}, usually {b[1] / max(b[0], 1):.0%}")
     line = lambda name, q, rows=None: print(f"  {name}: {show(judge(*both(q, rows)))}" if both(q, rows)[0][:, 1].sum() >= 10 else f"  {name}: fewer than 10 cases")
     print("\nNo vote"); line("a pause of T-2256, not longer than 12 s", "pause"); line("the listener makes a row like a coda within 30 s", "reply"); line("the same, of those that fall silent", "reply of the silent")
-    for name, f in {"callers by the place": lambda r, i: not pulses(r, i), "first coda of a bout": lambda r, i: r.bout[i], "moments never looked at before": lambda r, i: not r.rows[i]["seen"]}.items():
+    new = lambda r, i: r.rows[i]["source"] == "T-3213"
+    for name, f in {"callers by the place": lambda r, i: not pulses(r, i), "first coda of a bout": lambda r, i: r.bout[i], "moments never looked at before": lambda r, i: not r.rows[i]["seen"], "rows with a slow end, the first list": lambda r, i: not new(r, i), "rows found without asking for a rhythm": new}.items():
         for q in QUESTIONS:
             if (name, q) != ("first coda of a bout", "pace"): line(f"{name}, {q}", q, mask(f))
     print("\nEncounter by encounter: cases and what is seen less the usual")
