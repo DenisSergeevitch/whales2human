@@ -1,0 +1,13 @@
+Post hoc cohort adds 229 minutes in one rest: 224 negatives, 5 unknown
+118 tags, complete 445/5914 = 0.075245
+Edge-aware [445,460]/6527 = [0.068178,0.070476]
+Actual inflation [0.004769,0.007067]
+Cut 50% 152/1189 vs 157/2260 = +0.058369; unknown 75
+Cut 65% 242/2583 vs 247/3605 = +0.025174; unknown 77
+Cut 80% 316/3346 vs 335/5202 = +0.030043; unknown 105
+Mean cut difference +0.037862
+50% independent cut estimate and interval +0.058369 +0.016020 +0.100719
+65% independent cut estimate and interval +0.025174 +0.002686 +0.047662
+80% independent cut estimate and interval +0.030043 +0.008234 +0.051852
+pooled independent cut estimate and interval +0.037862 +0.017495 +0.058229
+Independent counts and rate bounds agree
