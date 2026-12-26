@@ -38,9 +38,15 @@ Expect `SELF_TEST PASS` and `PASS 8193 calls 124 groups ORD_SHARE=0.182892 RAW_S
 
 [T-2960 · Norwegian dive boundaries](../theories/current/transit-dive-boundaries.md#sources-and-replay) · [Plan](transit-dive-boundaries/plan.md) · [Results](transit-dive-boundaries/results.txt). Rebuild 237 segments and 437 archive dives from S429C and S2648R. Expect ascent excesses of 18.03 and 20.64 percentage points. The [depth comparison](transit-dive-boundaries/depth-results.txt) gives 21.29 points on the same 437 dives.
 
+[T-3189 · Faster ongoing turns](../theories/current/ongoing-turn-innovation.md#replay-and-limits) · [Frozen plan](recheck-ongoing-turn-innovation/plan.md). Rebuild 42 marked openings from pinned S19A and S06 v2. Expect zero earlier matches.
+
+[T02 · Ordered coda prefix coverage](../theories/current/paired-ordered-prefix.md#recordings-and-replay) · [Frozen plan](recheck-paired-ordered-prefix/plan.md). With pinned S19A, expect seven issued cues, four jointly credited next marks and zero cue disagreements in both timing settings.
+
 [T-2256 · Search-click phase after a coda](../theories/current/coda-search-phase.md#replay) · [Frozen plan](recheck-coda-search-phase/plan.md). Rebuild the four spent Hawaiian click tables from pinned blobs. Expect 26 eligible opportunities, one matched shift and zero scorable interrupted pairs.
 
 [T-1443 · Three-way wearer-form audit](recheck-wearer-repertoire/README.md) · [Frozen plan](recheck-wearer-repertoire/plan.md) · Reconstruct the original 145 corrected returns and the only eligible three-way comparison with two standard-library replays.
+
+[T-1443 · Earlier own transitions](recheck-wearer-predecessor-form/README.md) · [Frozen plan](recheck-wearer-predecessor-form/plan.md) · Replay the 145 corrected returns. Ten forecasts differ from the intervening form and the unordered repertoire, zero from repeating the last form.
 
 [T01 · Two recent hunting depths](../theories/current/recent-buzz-layer.md#replay-and-evidence-limits) · [Plan](recheck-recent-buzz-layer/plan.md). Replay on pinned S160W. Expect 281 issues, 278 scores and only five band hits that can change cue under the local control.
 
@@ -185,6 +191,8 @@ Expect `P1 max_dive_z | tags=77 dives=743 | adj_tag=+0.2496 (62/77) p_tag=0.0001
 ## Head size and direction
 
 [T-2848](../theories/current/head-and-direction.md). `python3 -I experiments/head-and-direction/check.py`, Python alone, no input, about a second. It recounts the tables from the measured groups, and the failed locked test from `closed_groups.csv.gz`. Expect `other animals ... could pass  487, pass    0` and the lines of [check.txt](head-and-direction/check.txt). `dirs.py`, `score.py`, `read.py`, `run2.py` and `read2.py` are the programs that read the sound. They expect our own folders and are here to be read. [Rule](head-and-direction/rule.md), [plan](head-and-direction/plan.md). [SHA-256 of 18 recordings of other animals](head-and-direction/recheck-sha256.csv), all near misses among them, for a check from the sound.
+
+`python3 -I experiments/head-and-direction/per_end.py`, Python alone, no input, about ten seconds. It counts both readings of the two-end rule from `per_end.csv.gz`, the scores of each end ([page](../theories/current/paired-pulse-delay.md)). Expect `common centre  1718 | pairwise  1618` for sperm whales in the larger run and `30` and `29` in the closed one.
 
 [T-2856 · Two high-pass cutoffs on the Mauritius array](optical-times/README.md) · [Arrival measurements](optical-times/audit.txt) · [Any-range check](optical-times/range.txt) · [Which part sets the direction?](optical-times/direction.md).
 
@@ -1103,6 +1111,8 @@ Expect 7,990 releases, 7,802 available widths, 164 with too few marks and 24 wit
 · [Transfer](buzz-search/transfer.md) · [Archive checks](buzz-search/archives.md)
 · [Earlier-control selection and sensitivity audit](buzz-sham-coverage/README.md) ([#2726](https://github.com/DenisSergeevitch/whales2human/pull/2726); replays the pinned derived ledger only, stdlib).
 
+[T-2582 · Matched long and short rapid runs](recheck-buzz-short-run-search/README.md) · [Frozen plan](recheck-buzz-short-run-search/plan.md). Replay on pinned S429C. Expect one complete pair on each original date and 12,453 admissions checked across three clock settings.
+
 Use the authors' **clall.txt** link under Related Files in the
 [Marques supplement](https://github.com/TiagoAMarques/SpermWhaleCueRates/blob/f35af43d1978877a95bf832dc5c2b2725512b377/SpermWhaleCueRatesSuppPub1.Rmd).
 Keep the file outside the clone. The scorer checks [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)
@@ -1416,6 +1426,14 @@ Run with the frozen S06/S19A subset and the pinned T-2863 forward clock.
 Expect 7,661 scored ticks across 110 periods, with +0.278760 and +0.172931
 joint bits per 1,000 ticks under the two score weights.
 
+## T01 · Coda timing within the current shallow run
+
+[Result and replay](recheck-surface-run-coda/README.md) · [Plan](recheck-surface-run-coda/plan.md) · [#3188](https://github.com/DenisSergeevitch/whales2human/pull/3188)
+
+Use the frozen T-3000 S06/S19A subset. Expect 7,726 issued ticks and nine
+crossing ticks with a listed recent end. Seven have a wholly current
+coda and two are uncertain at the primary clock margin.
+
 ## T-2925 · One, two or three contributing files from six clicks without a caller template?
 
 [T-2925 · One, two or three contributing files from six clicks without a caller template?](six-click-census/README.md) · [Result](../theories/failed/six-click-census.md)
@@ -1425,6 +1443,8 @@ joint bits per 1,000 ticks under the two score weights.
 [T-2524 / T-2357 · The 116 near pairs](near-start-bound/README.md)
 checks the overlap sample, recalculates chance after removal and
 refits the simulated answerers after merging rows. [Result](../theories/current/second-voice.md#the-116-pairs-in-the-timing-test).
+
+[An onset-anchored missed-click echo](recheck-onset-anchored-echo/README.md) tests later positive marks in the same 116 pairs. The report links the frozen plan and both replays.
 
 [Result](../theories/current/second-voice.md) · [plan](second-voice/plan.md) · [program](second-voice/second_voice.py), [score](second-voice/output.txt), [made-up worlds](second-voice/synth.txt) · [our second count](second-voice/check.py), [output](second-voice/check.txt) · after the score: [direction and marks](second-voice/after.py), [output](second-voice/after.txt), [pulse interval from the sound](second-voice/after2.py), [output](second-voice/after2.txt) · [review by a second agent](second-voice/review_check.py), [output](second-voice/review_check.txt).
 
@@ -1734,6 +1754,8 @@ Expect 191 forecasts issued and 129 scored on 11 reused dates, with equal-date M
 [T-2910 · Does one sample of channel skew hurt grouping before peaks disappear?](clock-or-masking/README.md) · [Result](../theories/failed/clock-or-masking.md)
 
 ## T-2415 · Coda impact on active echolocation
+
+Follow-up [#3191](https://github.com/DenisSergeevitch/whales2human/pull/3191): [first search beat replay](recheck-coda-first-search-beat/README.md) uses the three releases below and includes an independent Decimal checker.
 
 [Result](../theories/failed/coda-echolocation-pause.md) · [Frozen plan](coda-echolocation-pause/plan.md) · [Scorer](coda-echolocation-pause/score.py) · [Independent checker](coda-echolocation-pause/check.py). Place the pinned [S19A](../SOURCES.md#s19a-retagged-deployment) CSV as `S19A.csv`, [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) as `clall.txt`, and [S01](../SOURCES.md#s01-dominica-dialogues) `DominicaCodas.csv` in an external directory `$D`. Both programs verify all three SHA-256 digests before scoring. Scorer requires `numpy` and `pandas`; checker uses only the Python standard library.
 
@@ -19079,6 +19101,8 @@ python3 -I experiments/turn-reversal-placebo/check.py "$D/retag.csv" "$D/S06"
 
 [GUDBK tests and reproduction](../theories/failed/gudbk.md) compare first contact with two earlier windows. See the [plan](gudbk-plan.md), [audit replay](gudbk.py) and [remote waveform screen](gudbk_audio.py).
 
+[Azores action and source order](recheck-azores-action-source-order/README.md) replays both pinned Case 1 audits. Four named actions have 2/4 nominal acoustic start leads vs 1/4 robust role-distinct completion leads. See the replay for both local verification commands.
+
 ## Ali and Daren
 
 [T-130](../theories/failed/sparring.md) reads the embedded plots directly
@@ -27887,6 +27911,8 @@ count and minimum and maximum credited radii across choices. Numeric
 violation keys are r in metres. The script tests the four branches of
 the bound before reading inputs. No manual selection.
 
+[April surface-path audit](recheck-reciprocal-surface-path/README.md) tests whether the direct reversal exclusions survive a physical reflection rival. Its two programs replay the S19A and S06 v2 calculation and independently verify the switch counts and geometry.
+
 ## Expected returns and turning
 
 [T-642 result and counterexamples](../theories/current/expected-turn.md) ·
@@ -29493,7 +29519,7 @@ elapsed, rank and reversed. The date summaries include interior counts.
 
 ## When a third number appears
 
-[T-3047](../theories/current/third-entry.md) · [Commands, input versions and independent checks](third-entry/README.md). Expect 3/8 versus 48/61 marked returns and no cross-tag links at the eight first entries.
+[T-3047](../theories/current/third-entry.md) · [Commands, input versions and independent checks](third-entry/README.md). Expect 3/8 versus 48/61 marked returns and no cross-tag links at the eight first entries. [Boundary audit](third-entry/README.md#checking-the-call-boundaries) gives 4/8 vs 48/61 with the same cues in S01.
 
 ## Role permutation
 
@@ -36631,6 +36657,13 @@ returns and 81 paths at four click resolutions. Among unequal starts
 158 responses drew closer against 159.91 expected. Excess path
 shrinkage changed sign across panels.
 
+### T-3152 · Which approaches could a different call undo?
+
+[Plan](forced-approaches/plan.md) · [Results and replay](forced-approaches/README.md#replay).
+On 14 reused S19A dates 122 of 125 approaches survived every
+reassignment within conversation that kept the cue eligible.
+The independent check verifies 496 returns and seven changeable scores.
+
 ## Synchrony build-up
 
 Scores [T-1002](../theories/failed/sync-buildup.md): cross-role onsets within 0.5 s in the early and late halves of each S01 development recording, against within-half shifts. Needs the [quick-start file](#start-with-one-file); fixed seed, no third-party package, about a minute.
@@ -42577,6 +42610,10 @@ grep -E '^(rows|coverage|skip|scheme|counts|summary|range)' "$D/precision-main.l
 ```
 
 Expect 2,267 matching lines and an empty diff. True removes near copies, False retains them. Scheme lists count, admitted forms, **zero-based** positions gaining then losing a bit for the ratio and variance rules, payload bits including count and one-time header bits. Day lists count, label, date, calls and mean credits in order of ratio, equal precision, overall variance, random transfer and uncompressed. Counts gives training and test pools, scored calls, scored forms, test dates and scored calls hitting the cap. The two primary comparisons are .564557178 vs .569690954 on 7,407 Pacific calls and .601445043 vs .612985892 on 1,441 Mediterranean calls. Range lists minima then maxima across single-year omissions for the ratio minus the three compressed controls. Examples use one-based CSV line numbers including the header.
+
+## T-3187 · Close matches in Dominica
+
+[Event counts and replay](id-bandnull-coincide.md) · [Earlier dates and replay](id-bandcopy-coincide.md)
 
 ## T-2020 · S02 same-date near-collisions conditional on form and duration
 
@@ -55424,6 +55461,17 @@ The gate takes about a minute on four cores, the score 40 seconds, the others un
 [check.txt](whale-accent/check.txt). `check.py` was written from the plan alone by a separate agent that saw no results. All counts
 and all whole-day distances agree, and the class means differ by less than .01.
 
+## T-3202 · Pacific identity coda placement
+
+[T-3202](../theories/current/pacific-identity-placement.md) compares own-clan identity coda labels at opposite edges of a listed repertoire-day within click count. Use the exact [S02 Pacific v2 file](../SOURCES.md#s02-pacific-codas). Both Python 3.11 scripts verify its SHA-256. The [frozen plan](recheck-pacific-identity-placement/plan.md) records selection, matching and decision rules.
+
+```sh
+python -I experiments/recheck-pacific-identity-placement/score.py PATH_TO_PACIFIC_V2_CSV
+python -I experiments/recheck-pacific-identity-placement/check.py PATH_TO_PACIFIC_V2_CSV
+```
+
+Each prints the [same JSON summary](recheck-pacific-identity-placement/results.json). Expect 3,814 pairs on 187 dates, 28.6643% versus 27.0406%, +1.6237 percentage points, p .162781 and verdict `UNRESOLVED`. To regenerate the full private miss list append `--cases PATH_OUTSIDE_THE_PUBLIC_TREE.json` to the first command. This includes every pair's own-clan indicators and excluded source row locators. Use source catalogue row numbers with the header counted as row 1. Keep this file local.
+
 ## Identity near
 [Finding](../theories/current/identity-near.md) · [plan](identity-near-plan.md). Needs Python 3.10 or later with NumPy and `rdata`, and `pacific_coda_data.csv` and `Figure4_Data.RData` from
 [S02](../SOURCES.md#s02-pacific-codas). Run from the repository root with both files in `$D`.
@@ -59350,6 +59398,13 @@ Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT da
 
 **One line changed after the score.** A loop over a set ran in another order each time, so `score.txt` cannot be repeated to the last digit. The program now sorts it and gives `score_again.txt`, which differs by at most 0.003 in some ranges and one mean. `worlds.txt` was made before that change and was not run again.
 
+[File-tempo contamination, confidence, and dialect-LOO audit of T-1882](../theories/current/file-tempo-contamination-audit.md) · [Frozen plan](file-tempo-contamination-audit/plan.md) · [Scorer](file-tempo-contamination-audit/score.py) · [Independent check](file-tempo-contamination-audit/check.py) · [Report renderer](file-tempo-contamination-audit/render_report.py). External `S782M` CSV (`data_MedSpermWhales_AnalysedCodas.csv`, SHA-256 `67148f6eed6d8373755eabe9409941e4fc033d34c365949d3a77897f5ebe2d71`). Python 3.11+ stdlib only:
+
+```sh
+python3 -I experiments/file-tempo-contamination-audit/score.py "$D/S782M/data_MedSpermWhales_AnalysedCodas.csv" --json-out experiments/file-tempo-contamination-audit/results.json
+python3 -I experiments/file-tempo-contamination-audit/check.py "$D/S782M/data_MedSpermWhales_AnalysedCodas.csv" --results experiments/file-tempo-contamination-audit/results.json
+```
+
 ## T-2850 Raw closing-gap scaling with disjoint opening tempo (`S782M` & `S03`)
 
 Pre-registered plan: [`experiments/opening-tempo-cross-ocean/plan.md`](opening-tempo-cross-ocean/plan.md) (frozen in `7729a61ef`). Report: [`theories/current/opening-tempo-cross-ocean.md`](../theories/current/opening-tempo-cross-ocean.md).
@@ -59431,4 +59486,46 @@ python3 $E/figure.py
 ```
 
 Expect `all: 10,981 pair-minutes, +0.343 ms2, SD by chance 0.267, p 0.1038`. Each line of [gate.csv](heard-click/results/gate.csv) names its push, its seed and its set. A push of 2.2 ms made at the whale is planted as 2.06, because the sound keeps 0.88 of a squared push.
+
+## Opening-tempo to closing-gap scaling within identified whales and matched coda types
+
+[Plan](opening-tempo-within-whale/plan.md) (frozen at `77f848578`) · [Results](../theories/current/opening-tempo-within-whale.md) · [JSON](opening-tempo-within-whale/results.json). Standard library only (Python 3.11+). Keep [S19A](../SOURCES.md#s19a-retagged-deployment) (`dswp-2014-2016-retagged-maor-2025.csv`, SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`) and [S01](../SOURCES.md#s01-dominica-dialogues) (`DominicaCodas.csv`, SHA-256 `53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45`) outside the checkout.
+
+```sh
+python3 -I experiments/opening-tempo-within-whale/score.py \
+  "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" \
+  "$D/S01/DominicaCodas.csv" \
+  --out experiments/opening-tempo-within-whale/results.json
+python3 -I experiments/opening-tempo-within-whale/check.py \
+  "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" \
+  "$D/S01/DominicaCodas.csv" \
+  --results experiments/opening-tempo-within-whale/results.json
+python3 -I experiments/opening-tempo-within-whale/render_report.py
+```
+
+Expect `VERDICT: REPLICATED_BOTH`, `S19A_FOCAL_BY_IDN_TYPE` `n=1288` (`10/13` dates scored, `Delta_MAE = +0.073758`, `beta = +0.605776`, `p_null = 0.0050`), `S01_NAMED_BY_IDN_TYPE` `n=2782` (`49/56` dates scored, `Delta_MAE = +0.044005`, `beta = +0.555126`, `p_null = 0.0050`), and `CHECK PASS` (`max_det_diff = 3.553e-15 < 1e-9`). Fixed seeds, no manual steps.
+
+## Cross-ocean replication of T-2020 same-date near-collisions
+
+Pre-registered replication and place/unit/contamination audit of [T-2020](../theories/current/s02-collision.md) across `S782M`, `S01`, and `S03` ([plan](near-collision-cross-ocean/plan.md) frozen at `ab9c49189`; [report](../theories/current/near-collision-cross-ocean.md)). Set `$D` to the directory holding the three verified external CSVs outside Git:
+
+```sh
+python3 -I experiments/near-collision-cross-ocean/score.py \
+  --s782m "$D/S782M/data_MedSpermWhales_AnalysedCodas.csv" \
+  --s01 "$D/S01/DominicaCodas.csv" \
+  --s03 "$D/S03/codasp.galapagos.20260423.csv" \
+  --out experiments/near-collision-cross-ocean/results.json
+
+python3 -I experiments/near-collision-cross-ocean/check.py \
+  --s782m "$D/S782M/data_MedSpermWhales_AnalysedCodas.csv" \
+  --s01 "$D/S01/DominicaCodas.csv" \
+  --s03 "$D/S03/codasp.galapagos.20260423.csv" \
+  --results experiments/near-collision-cross-ocean/results.json
+
+python3 -I experiments/near-collision-cross-ocean/make_report.py \
+  --results experiments/near-collision-cross-ocean/results.json \
+  --out theories/current/near-collision-cross-ocean.md
+```
+
+Both `score.py` and the independent `check.py` (zero imports from `score.py`) use Python standard library only and verify all three pinned SHA-256 checksums before parsing. Expect `VERDICT: REPLICATED_WITH_RESIDUAL (2/3 base replications)` and `CHECK PASS`. Fixed seed `20261225`, 999 permutations, no manual steps.
 

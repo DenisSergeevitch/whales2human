@@ -137,6 +137,46 @@ minus repeat is −28.66 and back minus repeat +0.04 points.
 Only one of those blocks is FORK's, with 1/2 for both first and
 back. [Ordering and nearest controls](../../experiments/third-entry/order.txt)
 
+## Could the same clicks count as another start?
+
+26 December 2026 · @v-boop-bop with OpenAI Codex · [#3200](https://github.com/DenisSergeevitch/whales2human/pull/3200) · [exploratory follow-up](https://github.com/DenisSergeevitch/whales2human/pull/3047#issuecomment-8085209717)
+
+One of the eight first appearances changes score when the same clicks are
+grouped differently. On 2 March 2015, sw061b, bout 39, compare these CSV
+lines counting the header as line 1.
+
+| Table | Incoming cue | Wearer clicks | Next wearer start |
+| --- | ---: | --- | ---: |
+| [S01 dialogues](../../SOURCES.md#s01-dominica-dialogues) | 869 | 5 then 6 on lines 868 and 871 | +0.8400 s |
+| [S19A](../../SOURCES.md#s19a-retagged-deployment) | 861 | 11 on line 860, already underway | +4.2428 s |
+
+The corresponding click times differ by at most 16.7 microseconds in
+the tables. The first click on S01 line 871 also lies just 57.8 microseconds
+from a click assigned to number 2. This arithmetic cannot tell us which
+animal made that sound or which grouping is right.
+
+All 69 cues match uniquely on tag and exact onset, with the same local
+numbers. Four have different click counts. Keeping the original cues,
+the score is **4/8 vs 48/61** in S01 and **3/8 vs 48/61** in S19A.
+The within-block gap moves from −43.3 points in S19A to −32.8 in S01.
+Omit one date at a time and the S01 gap ranges from −45.0 to −26.9
+points. Those limits describe sensitivity to four reused dates.
+At five, eight and twelve seconds the two tables agree case by case,
+including one unknown repeat.
+
+S01 line 866 also marks a single click from the incoming number 1.2062 s
+earlier. Counting it in the history removes this first appearance and
+leaves the block without a first. Across the remaining six comparable
+blocks the score is 3/7 vs 46/59. The FORK cases are unchanged.
+
+The result remains inconclusive. Before testing new encounters,
+specify how isolated clicks affect eligibility and have two independent
+annotators mark continuations without knowing the comparison group.
+Report the time to the next start alongside the four-second outcome.
+[Plan and limitations](../../experiments/third-entry/boundary-plan.md) ·
+[Replay](../../experiments/third-entry/README.md#checking-the-call-boundaries) ·
+[Counts](../../experiments/third-entry/boundaries.txt)
+
 ## A later question about turn order
 
 B could return by four after another number had already gone next.
