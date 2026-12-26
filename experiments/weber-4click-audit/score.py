@@ -33,6 +33,11 @@ SEED = 20261225
 LOG_2PI = math.log(2.0 * math.pi)
 T1843_NON_REG_BETA = 0.489
 
+# Timing-grid sensitivity, added after scoring in review of #3184. Coarse-row rule from draft #3399:
+# dated June 1992 to April 1993 and every positive gap a multiple of 5 ms (12.5 ms steps rounded to 5 ms).
+COARSE_FIRST, COARSE_LAST = "1992-06-01", "1993-04-30"
+COARSE_SLACK_MS = 0.051
+
 CLANS = ("REG", "FP", "PALI", "PO", "RI", "SH", "SI")
 DATE_BY_PREFIX = {
     "106": "2014-04-16",
@@ -141,7 +146,20 @@ def finalize_groups(
     return groups
 
 
-def load_s02_nc4(path: Path) -> tuple[list[dict], dict[str, int]]:
+def in_coarse_months(row: dict[str, str]) -> bool:
+    iso = parse_iso_date(row.get("date"))
+    return iso is not None and COARSE_FIRST <= iso <= COARSE_LAST
+
+
+def is_coarse_row(row: dict[str, str]) -> bool:
+    if not in_coarse_months(row):
+        return False
+    gaps = [parse_float(v) for k, v in row.items() if re.fullmatch(r"ICI\d+", k or "")]
+    ms = [1000.0 * g for g in gaps if g is not None and g > 0]
+    return bool(ms) and all(abs(x - 5.0 * round(x / 5.0)) < COARSE_SLACK_MS for x in ms)
+
+
+def load_s02_nc4(path: Path, exclude=None) -> tuple[list[dict], dict[str, int]]:
     if sha256_file(path) != S02_SHA:
         raise ValueError("S02 SHA-256 mismatch")
     stats: dict[str, int] = defaultdict(int)
@@ -151,6 +169,10 @@ def load_s02_nc4(path: Path) -> tuple[list[dict], dict[str, int]]:
     with path.open("r", encoding="utf-8-sig", newline="") as f:
         for r in csv.DictReader(f):
             stats["total_rows"] += 1
+            if exclude is not None and exclude(r):
+                stats["drop_timing_grid"] += 1
+                stats["drop_timing_grid_nc4"] += parse_float(r.get("nclicks")) == 4
+                continue
             clan = (r.get("clan_name") or "").strip()
             if clan.upper() in BAD_TOKENS:
                 stats["drop_bad_clan"] += 1
@@ -501,6 +523,20 @@ def main() -> int:
     subsets["S19A_FOCAL_ALL_4_10_DROPBOTH"] = eval_subset(s19a_db_groups)
 
     verdict = decide_verdict(subsets)
+
+    grid: dict[str, dict] = {}
+    for name, rule in (("WITHOUT_COARSE_ROWS", is_coarse_row), ("WITHOUT_JUN1992_APR1993", in_coarse_months)):
+        gs, st = load_s02_nc4(args.s02, exclude=rule)
+        grid[name] = {
+            "load_stats": st,
+            "subsets": {
+                "ALL": eval_subset(gs),
+                "NON_REG": eval_subset([g for g in gs if g["clan"] != "REG"]),
+                "UNEVEN": eval_subset([g for g in gs if not g["is_even"]]),
+                "EVEN": eval_subset([g for g in gs if g["is_even"]]),
+            },
+        }
+
     out = {
         "plan_commit": PLAN_COMMIT,
         "verdict": verdict,
@@ -514,6 +550,7 @@ def main() -> int:
             "S19A_FOCAL_DROPBOTH": s19a_db_stats,
         },
         "subsets": subsets,
+        "timing_grid_sensitivity": {"label": "added after scoring", **grid},
     }
     if args.out is not None:
         args.out.write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
@@ -522,7 +559,10 @@ def main() -> int:
     print("load_stats S02_NC4:", s02_stats)
     print("load_stats S19A_FOCAL:", s19a_stats)
     print("load_stats S19A_FOCAL_DROPBOTH:", s19a_db_stats)
-    for k, v in subsets.items():
+    for name, g in grid.items():
+        print(f"timing grid (added after scoring) {name}:", g["load_stats"])
+    shown = {**subsets, **{f"{n}/{k}": v for n, g in grid.items() for k, v in g["subsets"].items()}}
+    for k, v in shown.items():
         if v is None:
             print(f"  {k:28s}: < 2 dates")
             continue

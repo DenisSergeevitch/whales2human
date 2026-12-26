@@ -98,12 +98,28 @@ def make_groups(buckets: dict[tuple[str, str, str, int], list[list[float]]], lab
     return out
 
 
-def read_s02(path: Path) -> list[dict]:
+def on_grid(row: dict[str, str], months_only: bool) -> bool:
+    """Timing-grid rule (added after scoring): June 1992 to April 1993, all positive gaps on 5 ms multiples."""
+    dt = (row.get("date") or "").strip()
+    if not ISO_RE.match(dt) or not (1992, 6) <= (int(dt[:4]), int(dt[5:7])) <= (1993, 4):
+        return False
+    if months_only:
+        return True
+    vals = [num(row[c]) for c in row if c and c.startswith("ICI") and c[3:].isdigit()]
+    rest = [math.fmod(v * 1000.0, 5.0) for v in vals if v is not None and v > 0]
+    return len(rest) > 0 and max(min(x, 5.0 - x) for x in rest) < 0.051
+
+
+def read_s02(path: Path, grid: str | None = None, removed: list[str] | None = None) -> list[dict]:
     assert hashlib.sha256(path.read_bytes()).hexdigest() == EXP_S02_SHA, "S02 SHA-256 mismatch"
     seen: dict[tuple[str, str, int], list[list[float]]] = {}
     buckets: dict[tuple[str, str, str, int], list[list[float]]] = {}
     with path.open("r", encoding="utf-8-sig", newline="") as fh:
         for row in csv.DictReader(fh):
+            if grid is not None and on_grid(row, months_only=grid == "WITHOUT_JUN1992_APR1993"):
+                if removed is not None:
+                    removed.append((row.get("nclicks") or "").strip())
+                continue
             clan = (row.get("clan_name") or "").strip()
             dt = (row.get("date") or "").strip()
             ct = (row.get("coda_type") or "").strip()
@@ -359,6 +375,20 @@ def main() -> int:
     for name, grps in checks.items():
         got_map[name] = verify_subset(name, grps, ref["subsets"][name])
 
+    for name in ("WITHOUT_COARSE_ROWS", "WITHOUT_JUN1992_APR1993"):
+        block = ref["timing_grid_sensitivity"][name]
+        gone: list[str] = []
+        gg = read_s02(args.s02, grid=name, removed=gone)
+        assert len(gone) == block["load_stats"]["drop_timing_grid"], f"{name}: removed rows"
+        assert sum(num(x) == 4 for x in gone) == block["load_stats"]["drop_timing_grid_nc4"], f"{name}: removed 4-click rows"
+        for key, part in {
+            "ALL": gg,
+            "NON_REG": [g for g in gg if g["clan"] != "REG"],
+            "UNEVEN": [g for g in gg if not g["even"]],
+            "EVEN": [g for g in gg if g["even"]],
+        }.items():
+            verify_subset(f"{name}.{key}", part, block["subsets"][key])
+
     a = got_map["S02_NC4_ALL"]
     nr = got_map["S02_NC4_NON_REG"]
     s4 = got_map["S19A_FOCAL_NC4"]
@@ -389,7 +419,8 @@ def main() -> int:
 
     print(
         f"CHECK PASS: independent verifier matched all {len(checks)} S02/S19A 4-click vs 5-10-click "
-        f"Weber subsets, LODO NLLs, CIs, betas, pos_beta, and verdict ({exp_verdict})."
+        f"Weber subsets, LODO NLLs, CIs, betas, pos_beta, and verdict ({exp_verdict}), "
+        "plus 8 timing-grid sensitivity subsets (added after scoring)."
     )
     return 0
 
