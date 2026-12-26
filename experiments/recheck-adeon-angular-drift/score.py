@@ -320,16 +320,42 @@ def product_prediction(x, y, weights, target, combined):
             deriv[1:3] = -beta[1:3] / length
         return deriv
 
-    start = np.linalg.lstsq(gram, rhs, rcond=None)[0]
-    start[0] = max(start[0], np.linalg.norm(start[1:3]))
-    if combined:
-        start[-1] = max(0.0, start[-1])
+    def project(beta):
+        """Euclidean projection onto the Lorentz cone times the nonnegative line."""
+        beta = beta.copy()
+        length = np.linalg.norm(beta[1:3])
+        if length <= -beta[0]:
+            beta[:3] = 0.0
+        elif length > beta[0]:
+            beta[0] = (beta[0] + length) / 2
+            beta[1:3] *= beta[0] / length
+        if combined:
+            beta[-1] = max(0.0, beta[-1])
+        return beta
+
+    start = project(np.linalg.lstsq(gram, rhs, rcond=None)[0])
     result = minimize(objective, start, jac=gradient, method="SLSQP", bounds=bounds,
                       constraints={"type": "ineq", "fun": cone, "jac": jacobian},
-                      options={"ftol": 1e-11, "maxiter": 300})
-    if not result.success or not np.all(np.isfinite(result.x)) or cone(result.x) < -1e-7:
-        raise FitError(f"Covariance fit failed: {result.message}; cone gap {cone(result.x):.6g}")
-    return dest @ result.x
+                      options={"ftol": 1e-12, "maxiter": 300})
+    if not np.all(np.isfinite(result.x)):
+        raise FitError(f"Nonfinite covariance fit: {result.message}")
+    value = project(result.x)
+    if not result.success or cone(result.x) < -1e-9:
+        # Refine a boundary fit and certify it with the projected gradient.
+        # The scaling above bounds the gradient's Lipschitz constant by one.
+        accelerated = value.copy()
+        step = 1.0
+        for _ in range(10000):
+            candidate = project(accelerated - gradient(accelerated))
+            new_step = (1 + math.sqrt(1 + 4 * step * step)) / 2
+            accelerated = candidate + ((step - 1) / new_step) * (candidate - value)
+            step = new_step
+            value = candidate
+            if np.linalg.norm(project(value - gradient(value)) - value) <= 1e-9:
+                break
+        else:
+            raise FitError(f"Boundary fit failed certification: {result.message}")
+    return dest @ value
 
 
 def evaluate(rows, fit, outcomes, combined=True, moment_detail=False):
