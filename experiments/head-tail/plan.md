@@ -177,6 +177,12 @@ role contrast); #1960 (S01 vs S19A segmentation); #1592 (S62R seven
 ceiling); #3250 (W01 on Gulf of Mexico raw sound). None compares
 head and tail truncation shapes between wearer and non-wearer calls.
 
+## Coding notes (dated, before any result was printed)
+
+* 2026-12-26: the first run stopped on a 5-click row with a missing or
+  non-positive gap. A 4- or 5-click row with any gap missing or ≤ 0
+  is left out everywhere (S19A and May) and counted in the output.
+
 ## Files
 
 `experiments/head_tail.py --s19a PATH --may-dir DIR --out FILE`
