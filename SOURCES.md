@@ -10,6 +10,7 @@ This is the ledger for the work published here. The original researchers collect
 
 | Date | Owner and PR | Work | Sources and use |
 | --- | --- | --- | --- |
+| 2026-12-26 | @loglapa · [#3572](https://github.com/DenisSergeevitch/whales2human/pull/3572) | T-3572 · [Fading weight of the earlier call](theories/failed/paired-retention.md) | Reuse DSWP observations via Assayag et al. [S19A](#s19a-retagged-deployment) for roles and timing and Jacobs et al. [S06](#s06-depth-and-posture) v2 for repaired depth on six 2015 tags at ledger hashes and terms. [S3572A](#s3572a-tag-archive-check) checks availability. |
 | 2026-12-25 | @cheack · [#3062](https://github.com/DenisSergeevitch/whales2human/pull/3062) | [T-1978 · Counting and shared pace](experiments/shared-pace-counting/README.md) | Reuse published tables of @abarsegov made from [SADEON](#sadeon-adeon-4-channel-bottom-lander-acoustic-archive): paces and whales of [#1978](https://github.com/DenisSergeevitch/whales2human/pull/1978) and [#2564](https://github.com/DenisSergeevitch/whales2human/pull/2564) with the programs that found them, and the made-up seas of [#2876](https://github.com/DenisSergeevitch/whales2human/pull/2876). The loss rate 0.88 is from the output of [#2903](https://github.com/DenisSergeevitch/whales2human/pull/2903), not recounted. No audio, no new material. |
 | 2026-12-25 | @lemonleks · [#3074](https://github.com/DenisSergeevitch/whales2human/pull/3074) | [T-3074 Codas that stand twice](tools/coda-pairs.md) | Reuse [S19A](#s19a-retagged-deployment) (`Tag`, `TsTo`, `nClicks`, `ICI1`–`ICI40`, `IPI1`–`IPI40`, `Focal`, `codaNUM2018`) and both tables of [S01](#s01-dominica-dialogues). Clocks compared with those of [#1940](https://github.com/DenisSergeevitch/whales2human/pull/1940), one taken from [#429](https://github.com/DenisSergeevitch/whales2human/pull/429). The list holds line numbers, times between tags and counts of clicks, no rows of the tables. No sound read. |
 | 2026-12-25 | @lemonleks · [#3093](https://github.com/DenisSergeevitch/whales2human/pull/3093) | [T-3093 Get the originals](tools/originals.md) | Addresses of files that are pinned here, with the checksums that ETH Zurich ([S09](#s09-whalesonic)), Hugging Face ([S07](#s07-wham-clips)) and Mendeley Data ([S06](#s06-depth-and-posture)) publish. 954 files were fetched once to compare them. No file and no row is included. The terms of each source hold. |
@@ -3201,6 +3202,10 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-26 | @ormeilu with OpenAI Codex · [#3365](https://github.com/DenisSergeevitch/whales2human/pull/3365) | [T-3365 · Within-hunt warning](theories/failed/within-hunt-warning.md) | [S429C](#s429c-click-times-of-tagged-sperm-whales) · Marques and field teams, clall.txt f35af43, local only. Rebuilt #3348 forecasts on eight spent dates and split held errors. Reused [S06](#s06-depth-and-posture) wear screens via #1632 and [S174G](#s174g-gulf-trio) Gulf timing via #996 and #1229 from the [parent plan](https://github.com/Waland2/whales2human/blob/2ab2b0736da49d92aaba22b31bd2528f10143f6a/experiments/paired-hunt-pace/plan.md). |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
+
+## S3572A Tag archive check
+
+23 DataCite records and two PANGAEA headers checked 26 December 2026. [Credits and replay](experiments/paired-retention-archive.md). No new qualifying paired dives identified.
 
 ## S3336A Southern Ocean island search
 
