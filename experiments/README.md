@@ -373,8 +373,6 @@ interpretation audit, not a held-out test or biological replication. See the
 
 [T-1186 · Timing at an overlapped gap](repair-turn.md)
 
-[T-1584 · Expanding the recent track list](id-many.md)
-
 [T-1424 · Pulse deviations across tags](id-retag.md)
 
 [T-1070 · Entry near the expected start](entry-deferral.md) · [Source and window sensitivity](deferral/README.md)
@@ -495,6 +493,8 @@ The [three-role order replay](three-order/README.md) measures sensitivity to mis
 
 [T-1183 · Within-day rhythm dispersion](juvenile-support.md)
 
+
+[T-1584 · Expanding the recent track list](id-many.md)
 [T-1472 · Starting two tracks from four ungrouped marks](id-bootstrap.md)
 
 [T-1076 · Rhythm in adult repeats](adult-practice.md)

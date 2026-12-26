@@ -2100,6 +2100,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-21 in [#1004](https://github.com/DenisSergeevitch/whales2human/pull/1004). No discovery changed. [Unit exclusions](theories/current/role-holdout.md) give no new independent encounters and only four jointly varying dates for the surviving threshold.*
 
+*Reviewed 2026-12-22 in [#1584](https://github.com/DenisSergeevitch/whales2human/pull/1584). No discovery changed. [T-1584](theories/failed/id-many.md) The 2% limit failed. Reweighting reduced errors to 4/312 on extra BLE dates but gained 4.58 points against a five-point target. Weight completed fewer five-step blocks than Direct (131/1,764 vs 154/1,764 originally and 63/1,756 vs 68/1,756 on repeat). It misassigned 7/174 unseeded repeat marks, above 2%.*
+
 2026-12-22 · @weals-theater · [#1141](https://github.com/DenisSergeevitch/whales2human/pull/1141). No discovery changed. [T-1141](theories/current/coda-1141.md) One date lacked enough long intervals and the period substitution outperformed the proposed contrast on both panels.
 
 2026-12-22 · @weals-theater · [#1190](https://github.com/DenisSergeevitch/whales2human/pull/1190). No discovery changed. [T-1190](theories/failed/coda-1190.md) This tests waveform prediction on previously used clips. It assigns no source, listener or causal mechanism.
@@ -2137,8 +2139,6 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-22 in [#1480](https://github.com/DenisSergeevitch/whales2human/pull/1480). No discovery changed. [T-1480](theories/failed/id-clutter.md) Exact precision of 30.75% fell below 50%.*
 
 *Reviewed 2026-12-22 in [#1186](https://github.com/DenisSergeevitch/whales2human/pull/1186). No discovery changed. [T-1186](theories/failed/repair-turn.md) The prediction failed. Forward minus reverse was only +.060 points.*
-
-*Reviewed 2026-12-22 in [#1584](https://github.com/DenisSergeevitch/whales2human/pull/1584). No discovery changed. [T-1584](theories/failed/id-many.md) The 2% limit failed. Reweighting reduced errors to 4/312 on extra BLE dates but gained 4.58 points against a five-point target. Weight completed fewer five-step blocks than Direct (131/1,764 vs 154/1,764 originally and 63/1,756 vs 68/1,756 on repeat). It misassigned 7/174 unseeded repeat marks, above 2%.*
 
 *Reviewed 2026-12-22 in [#1424](https://github.com/DenisSergeevitch/whales2human/pull/1424). No discovery changed. [T-1424](theories/failed/id-retag.md) No reliable cross-tag advantage.*
 
