@@ -1,4 +1,4 @@
-# Random second review for unresolved encounter signs
+# T-3362 · Random second review for unresolved encounter signs
 
 On 40 synthetic encounters, with equal 75% first-pass scoreability and a 75% positive-sign alternative, a budget of ten random second reviews raises power from **10.01% to 83.29%**. The full-review reference at the same threshold reaches **89.68%**. The audit actually uses a mean of 8.92 reviews, because some cohorts have fewer than ten unresolved signs.
 
