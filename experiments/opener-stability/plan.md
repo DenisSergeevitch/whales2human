@@ -101,9 +101,16 @@ online recognition of the last click are unverified.
 ## Fits and decisions
 
 Reproduce the context X and cue Z in [the parent reader](../dialogue-seven-forecast/cases.py).
-For nonnegative a use log(1+a) for history length, last gap, lags to
-latest focal, nonfocal and same-role ends (60 s if missing), and focal
-and nonfocal counts in the previous 10 s. Include focal flag, switching
+Use the **onset** of the opener A as the clock for history. Measure
+the last gap and the lags to the latest focal, nonfocal and same-role
+ends from those ends to A's onset (60 s for a missing lag). Count
+focal and nonfocal ends in the preceding 10 s of eligible history,
+including exactly 10 s before onset. Apply log(1+a) to history length,
+last gap, the three lags and both counts. The forecast is issued at
+the **end** of A, when its shape is available. The five-second target
+window starts there. See [context](../dialogue-seven-forecast/cases.py#L95-L106)
+and the [second reconstruction](independent.py).
+Include focal flag, switching
 fraction over adjacent focal flags in the last up to five (denominator
 at least one), then shape of latest focal, same-role and nonfocal.
 Same nonfocal role also requires equal local number. Shape is presence,
@@ -289,3 +296,35 @@ all gaps within 0.5, 1 and 2 ms, and inspect the immediate S01 row
 within its recording and the S19A group keys. Use decimal times.
 Do not use this to change the target definition or assign any of the
 five primary unknowns. No new outcome modeling.
+
+## 26 December 2026 · review checks
+
+[The review](https://github.com/DenisSergeevitch/whales2human/pull/3263#pullrequestreview-6513253805)
+followed the 4/32 and 0/16 results. The code already used the opener
+onset as the history clock. We clarified the wording above. These
+additional checks use the same dates and are exploratory.
+
+* With the 40 recorded outcomes fixed, pair completions differing
+  only at 1211. Check both assignments, agreement of the other four
+  unknowns, and the number of changed all-panel decisions. Compare
+  the least relative gain within each completion. As a separate check,
+  remove the entire 1211 window from fitting, scaling and scoring,
+  keeping the other windows and their original features. Reweight
+  the remaining cases within each date. Enumerate all 16 completions
+  again with the ordinary folds and with the linked pair. Test the
+  full panel and all applicable deletions in both schemes.
+* As a diagnostic for the ambiguous wording, move only the three
+  history lags and the two ten-second counts to the issue time.
+  Keep the prefix, inter-coda gap, eligibility and response target
+  fixed. Compare the 32 decisions with the onset calculation after
+  full refits. This is a different feature specification.
+* For the readable-only fits without 26 March, measure how much
+  weight belongs to dates with no alternative cue. Remove those
+  dates from scoring alone, renormalize the remaining date means
+  and compare the actual cue with both the random donor loss and
+  the loss at the mean donor prediction. Keep all training sets fixed.
+  This restriction tests the cost of including automatic ties.
+
+Retain the same two-class loss, clipping, support checks and strict
+2% floor. All changes of the evaluation set change the population
+of windows being described. None establishes a missing response.
