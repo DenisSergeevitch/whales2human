@@ -4804,6 +4804,10 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 
 [T-2323 · Timing-guided waveform agreement below the detector threshold](id-hydroweak.md)
 
+[T-2284 · The peak search missed 98 of 188 Focal 0 marks on one stereo tag](id-rolecoverage.md)
+
+[T-2288 · Most missing Focal 0 marks still had a peak in the first 13](id-roleloss.md)
+
 [T-1411 · Predicting catalogue labels on later dates](id-block.md)
 
 [T-1072 · Posture at the last click](head-hold.md)
