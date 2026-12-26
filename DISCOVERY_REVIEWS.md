@@ -1905,6 +1905,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-21 in [#589](https://github.com/DenisSergeevitch/whales2human/pull/589). No discovery changed. [T-589](theories/failed/first-handoff.md) found that first-click level outperformed shape for existing role labels on both May dates. The review control recovered 66.92% and 67.07% shape accuracy on labels made entirely from intensity. Neither method independently identifies a caller.*
 
+*Reviewed 2026-12-22 in [#1159](https://github.com/DenisSergeevitch/whales2human/pull/1159). No discovery changed. The [exploratory G3f–G3j audit](theories/failed/pause-location.md) reuses previously studied recordings. Knowing where a change occurred in a complete sequence cannot determine whether a pause was predictable.*
+
 *Reviewed 2026-12-21 in [#591](https://github.com/DenisSergeevitch/whales2human/pull/591). No discovery changed. [T-591](theories/failed/noise-gaps.md) · The target is a workbook annotation. Noise, detection, caller and behavior remain confounded. No progress check changed.*
 
 *Reviewed 2026-12-21 in [#592](https://github.com/DenisSergeevitch/whales2human/pull/592). No discovery changed. [T-592](theories/failed/timing-links.md) · The roster was small and deliberately selected. Only one unfamiliar pair shared a social unit. No progress check changed.*
