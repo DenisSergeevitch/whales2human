@@ -69,3 +69,30 @@ of decisions in blocks with both flags and score them separately.
 Also test deleting each 30-minute block from scoring at nominal
 alignment. Bound the full-sample gain over motion allowing arbitrary
 binary outcomes on all uncovered rows. This cannot promote a result.
+
+## Can the 3S depth plot resolve the missing outcomes?
+
+After the S429C audit we found that the black trace on S300F
+Appendix B page 313 spans the whole 255c comparison in time.
+We inspected its printed axis and vertex spacing (maximum 6.027 s),
+and know #300 used this page. We have not scored the trace.
+Extend the same audit before interpreting the 124 missing cases.
+Keep every other input fixed, including B depths and the forecasts.
+
+Use #2964 plots.py read and the fixed 0.43 s depth-line lag after
+the printed hours. Sample the trace at UTC seconds of day plus
+0.43 s. Take median depth at tied x coordinates, linear interpolation
+only within a bracket of at most 6.1 s as in #300. No extrapolation.
+Check nominal alignment at the 255c baseline minute starts. Require
+at least 200 checks with median absolute discrepancy below 1 m.
+At both endpoints of the 108 known cases require at least 100
+complete pairs with median absolute discrepancy below 1 m across
+their endpoints against S429C. Abort the extension on failure.
+Report all label disagreements including any near 10 m.
+
+Score at nominal time and repeat at plus and minus 2 s as before.
+Report uncertainty from the same three-origin bounds and omissions,
+the counts among previously uncovered rows and the same motion,
+cue and local controls. Verify the outcome separately. The two
+traces may use the same instrument. This measures sensitivity to
+coverage, not replication. No new threshold or forecast.
