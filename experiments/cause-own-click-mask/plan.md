@@ -63,6 +63,10 @@ Annotation, not hearing: clicks that sit under the wearer's click are entered di
 
 Per date counts and effects; development dates (before 2015-04-01) versus later dates; one tag per date (first tag name in sort order); leave out the date with most cases; windows 10/30 ms; the two shared-mark variants.
 
+## Notes settled while coding, before scoring (26 December 2026)
+
+- The `Date` column writes some months in Hebrew (`מרץ` = March, `מאי` = May), e.g. `02-מרץ-2015`. Dates are read as day-month-year with these two names mapped to 03 and 05. This gives 14 calendar dates for the 23 tags (13 if sw133b, which has no `Focal`, is left out).
+
 ## Data already examined
 
 The S19A table is the most reused table in this repository. Studies that used its overlaps or click timing include T-2524 (all overlapping pairs, mark distances), T-451, T-319, T-15 (on S01, the same recordings), #317 (open, type copying), T-896 and T-1832. Before this plan I counted only that 640 wearer codas are overlapped by 674 non-wearer codas (no outcome, no collision). All dates are therefore exploratory; nothing here is a held-out test, and no constant above was tuned on outcomes.
