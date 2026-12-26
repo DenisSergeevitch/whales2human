@@ -25099,6 +25099,32 @@ both files with pyreadr, joins forward from cue times, refits by solving
 the score equations and compares row keys, flags, labels, probabilities
 and losses (absolute tolerance 1e-8). No manual selection.
 
+### Seconds before a turn
+
+[Plan](buzz-turn-seconds-plan.md) · [Results](../theories/failed/buzz-turn-seconds.md).
+Set D to a directory outside this checkout holding
+[S160W](../SOURCES.md#s160w-norway-2019-paired-tags) Supplementary_data.Rdata,
+[S300F](../SOURCES.md#s300f-norwegian-depth-plots) Appendix B as plots.pdf
+and [S2648R](../SOURCES.md#s2648r-norwegian-sound-intervals)
+experiment_clean.RData v1. The readers check hashes. From the repository
+root with Python 3.14.7 run
+
+~~~sh
+python -m pip install numpy==2.5.5 pandas==3.1.2 xarray==2026.12.0 rdata==1.0.0 scipy==1.18.1 PyMuPDF==2.3 pillow==13.0.0 pypdf==7.4.2
+python -m experiments.buzz_turn_seconds "$D/Supplementary_data.Rdata" "$D/plots.pdf" "$D/experiment_clean.RData"
+~~~
+
+Expect 816 decisions, 33 turns, eight with A activity. Score lines give
+date, cases, turns, exposed cases and turns for A then B, losses for
+context, B seconds, A seconds, both and optionally the earlier control.
+Expect .241496 with B and .241483 with both. Coefficients give B then A.
+Steps give omitted date, threshold count, negative count and least slope.
+Bound gives linear slope at zero, best nonnegative coefficient and loss.
+Rows give group, B, one-based B and A cue rows, outcome, A cue flag,
+count, scaled age and carry-in for A then B, A and B seconds divided by
+ten, earlier value (zero placeholder outside control), then log odds in
+score order. Keep output local. No manual choices.
+
 ### Norwegian turns between minute readings
 
 [T-300 results](../theories/failed/buzz-ffi.md) ·
