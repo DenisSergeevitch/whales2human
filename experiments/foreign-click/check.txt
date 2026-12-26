@@ -1,2 +1,2 @@
 78 cases, 11 units, difference +0.71%, longer in 42
-289 cases, 17 units, difference +1.24%, longer in 149
+291 cases, 17 units, difference +1.23%, longer in 150

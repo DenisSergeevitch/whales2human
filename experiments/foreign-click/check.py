@@ -53,7 +53,7 @@ def rows_of(path):
             val = []
             for c in node.getElementsByTagName("c"):
                 v = c.getElementsByTagName("v")
-                x = v[0].firstChild.data if v else "0"
+                x = "".join(p.data for p in v[0].childNodes) if v else "0"
                 val.append(names[int(x)] if c.getAttribute("t") == "s" else x)
             if len(val) < 5:
                 continue
@@ -132,5 +132,6 @@ def run(path):
     )
 
 
-for name in sys.argv[1:]:
-    run(name)
+if __name__ == "__main__":
+    for name in sys.argv[1:]:
+        run(name)

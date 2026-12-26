@@ -75,7 +75,6 @@ def main(retag, xlsx):
         show("no trimming", rows(cases, quiet, cap=9))
         show("matched on the gap before as well", rows(cases, quiet, skip=(1,)))
         # Same kind of company, but the other voice had gone or was still there.
-        entries, _, _ = split(calls)
         used = {b.row for b, _, _ in cases}
         by_group = defaultdict(list)
         for c in calls:
