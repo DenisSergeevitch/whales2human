@@ -238,3 +238,11 @@ reported this and an August crop miss, three truncated views, 242
 clicks and no IPI in the September extra view, 864 distinct loading
 lines vs 838 loaded and 81 loaded starts with neither plot. Those
 are now known comparisons. Keep the predeclared log and track rules.
+
+An all-member format pass found two nonstandard PNGs and one further
+GOOD rendering (Aug 11 13:00, folder 2, flag checked without using its
+values). The September `_2` pair is 1876 × 1001. Read the count at
+x [1650,1760), full height. The red-channel rectangles x [1664,1760)
+at y [130,200) and [230,300) are flat 255 and 0 respectively. I also
+read 242, LOW and two blank fields directly. Keep this view in all
+counts and omit it from 810-interval axis checks.
