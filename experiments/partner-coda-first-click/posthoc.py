@@ -48,17 +48,17 @@ def quiet(f, *a, **k):
 
 def shared(L, P, shift, t1, tol=0.010, reach=5.0):
     """Listener clicks from t1 on that lie within tol of a partner click at one constant lag (|lag| <= reach, partner minus listener).
-    The lag is the one with the most hits, then the smallest. Returns lag, hits among the first 14 clicks, n, hits in the first 60 s, n."""
+    The lag is the one with the most hits, then the smallest. Returns lag, hits among the first 14 clicks, n, hits in the first 60 s, n, index of the first hit."""
     k = K[L][(K[L] >= t1) & (K[L] < t1 + 60)]
     o = K[P] + shift
     d = o[(o > t1 - 1 - reach) & (o < t1 + 61 + reach)][None, :] - k[:, None]
     lags = d[np.abs(d) <= reach]
     if not len(lags):
-        return None, 0, min(14, len(k)), 0, len(k)
+        return None, 0, min(14, len(k)), 0, len(k), None
     hits = np.array([(np.abs(d - lag).min(1) <= tol).sum() for lag in lags])
     lag = lags[np.lexsort((np.abs(lags), -hits))[0]]
     hit = np.abs(d - lag).min(1) <= tol
-    return float(np.median([row[np.argmin(np.abs(row - lag))] for row in d[hit]])), int(hit[:14].sum()), min(14, len(k)), int(hit.sum()), len(k)
+    return float(np.median([row[np.argmin(np.abs(row - lag))] for row in d[hit]])), int(hit[:14].sum()), min(14, len(k)), int(hit.sum()), len(k), int(np.argmax(hit))
 
 
 def first_click(L, s0):
@@ -148,7 +148,7 @@ print("   dive                 lag ms   of the first 14   of the first 60 s")
 for title, group in (("the 7 dives with a cue", cue), ("the 8 dives that abstained as copied", [(L, s) for L, s, _ in copied])):
     print("  " + title)
     for d in group:
-        lag, a, n, b, m = share[d]
+        lag, a, n, b, m, _ = share[d]
         print(f"   {name(d):20s} {'-' if lag is None else format(1000 * lag, '+.0f'):>6s} {a:>11d}/{n} {b:>14d}/{m}")
 rest = [d for L, s, _ in at_risk for d in [(L, s)] if d in share and d not in cue]
 f = sorted(((share[d][3] / share[d][4], share[d][1] / share[d][2], d) for d in rest), reverse=True)
@@ -164,9 +164,12 @@ for d in sorted(SHARED):
     L, P = d[0], PARTNER[d[0]]
     t1 = first_click(*d)
     i, o = int(np.searchsorted(K[L], t1)), K[P] + SHIFT[(L, P)]
-    g = np.diff(K[L][i:i + 9])
-    best = min((int((np.abs(np.diff(o[j:j + 9]) - g) > .003).sum()), float(np.abs(np.diff(o[j:j + 9]) - g).max())) for j in np.flatnonzero(np.abs(o - t1) <= 5) if j + 8 < len(o))
-    print(f"   {name(d)}: {best[0]} of 8 gaps, {1000 * best[1]:.0f} ms")
+    text = []
+    for i in dict.fromkeys((i, i + share[d][5])):
+        g = np.diff(K[L][i:i + 9])
+        best = min((int((np.abs(np.diff(o[j:j + 9]) - g) > .003).sum()), float(np.abs(np.diff(o[j:j + 9]) - g).max())) for j in np.flatnonzero(np.abs(o - K[L][i]) <= 5) if j + 8 < len(o))
+        text.append(f"{best[0]} of 8 gaps, {1000 * best[1]:.0f} ms")
+    print(f"   {name(d)}: {text[0]}" + (f"; counted from its first shared click, number {share[d][5] + 1}: {text[1]}" if len(text) > 1 else ""))
 
 # ---------------------------------------------------------------- 2
 print("\n2. The planned table with and without the dives of part 1 whose first train is on both lists")
@@ -201,6 +204,9 @@ for (L, P), sh in sorted(SHIFT.items()):
         drop[P] = {id(c) for c in dbl}
         lags = [1000 * (p["start"] + sh - c["start"]) for p in dbl for c in C[L] if c["focal"] == 1 and S.ici_match(p, c) and abs(p["start"] + sh - c["start"]) <= 2]
         print(f"  {P}: {len(dbl)} of {len(own)} own codas are own codas of {L} as well" + (f", lag {min(lags):+.0f} to {max(lags):+.0f} ms" if lags else ""))
+    elif P in C:
+        n = sum(r["L"] == L for r in R.info)
+        print(f"  {P}: cannot be checked against {L}. S19A lists no coda on {L}, so for its {n} steps the listener's own codas and third voices are unknown, not absent")
 total = {}   # no count per dive: with the coda times it would bound the first click
 for d in cue:
     P, sh, last = PARTNER[d[0]], SHIFT[(d[0], PARTNER[d[0]])], max(r["b"] for r in R.info if r["dive"] == d)
@@ -212,7 +218,7 @@ for d in cue:
     if lag:
         print(f"   {name(d)}: some partner codas that can set the cue are credited to the listener too, lag {min(lag):+.0f} to {max(lag):+.0f} ms (clicks {1000 * share[d][0]:+.0f} ms)")
 for known, (nd, nw, nl) in sorted(total.items(), reverse=True):
-    print(f"   {nd} dives of tags {'with' if known else 'without'} listed codas: {nw} partner codas can set the cue, {nl} of them credited to the listener too")
+    print(f"   {nd} dives of tags {'with' if known else 'without'} listed codas: {nw} partner codas can set the cue, " + (f"{nl} of them credited to the listener too" if known else "double credit cannot be checked"))
 # the listener keeps its own codas: only the partner list loses the doubly credited ones
 _build = S.build
 
@@ -282,13 +288,30 @@ lib.PAIRS = MAIN
 
 # ---------------------------------------------------------------- 8
 print("\n8. How many dives could have had a cue")
-n_any, n_cov = set(), set()
-for L, s0, t1 in at_risk:
-    P = PARTNER[L]
-    sh = SHIFT[(L, P)]
-    ends = [c["end"] + sh for c in C[P] if c["focal"] == 1 and s0 - 30 <= c["end"] + sh < s0 + 595]
-    if ends:
-        n_any.add((L, s0))
-    if any(K[P][0] + sh <= e + 5 and e <= K[P][-1] + sh for e in ends):
-        n_cov.add((L, s0))
-print(f"  dives at risk with a partner coda ending from 30 s before leaving 10 m to 595 s after, whenever the listener starts: {len(n_any)}; with the partner's click record covering it: {len(n_cov)}")
+
+
+def reach(pairs):
+    """Dives at risk by the planned rules with a partner coda from 30 s before leaving to 595 s after; the second set asks that the partner's click record covers it."""
+    some, covered = set(), set()
+    for (first, second), off in pairs.items():
+        for L, P, sh in ((second, first, -off), (first, second, off)):
+            if P not in C:
+                continue
+            for s0, _ in S.dives(Z[L]):
+                t1 = first_click(L, s0)
+                if s0 < 60 or s0 + 600 >= len(Z[L]) or np.isnan(Z[L][s0 - 60:s0 + 601]).any() or (t1 is not None and t1 < s0 + 5):
+                    continue
+                if t1 is not None and S.copied(K[L], K[P] + sh, int(np.searchsorted(K[L], t1))):
+                    continue
+                ends = [c["end"] + sh for c in C[P] if c["focal"] == 1 and s0 - 30 <= c["end"] + sh < s0 + 595]
+                if ends:
+                    some.add((L, s0))
+                if any(K[P][0] + sh <= e + 5 and e <= K[P][-1] + sh for e in ends):
+                    covered.add((L, s0))
+    return some, covered
+
+
+some, covered = reach(MAIN)
+print(f"  dives at risk with a partner coda ending from 30 s before leaving 10 m to 595 s after, whenever the listener starts: {len(some)}; with the partner's click record covering it: {len(covered)}")
+some2, covered2 = reach(EXTRA)
+print(f"  the pairs of part 7 add {len(some2 - some)} and {len(covered2 - covered)}: {', '.join(name(d) for d in sorted(some2 - some))}")

@@ -98,3 +98,5 @@ python3 -I experiments/partner-coda-first-click/recount.py RETAG.csv CLALL.txt S
 ```
 
 `recount.py` will be written separately from the plan text and recompute the counts, gain and placebo.
+
+*Note of 26 December 2026, after the score; nothing above is changed.* The short checksums under "Data" end wrongly. The files used are `retag.csv` `17b37605…069856` and `clall.txt` `26606776…808eb2`, as pinned in full in `lib.py`, which the programs check.
