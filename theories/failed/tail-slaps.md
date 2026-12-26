@@ -46,7 +46,7 @@ A bout is a run of photographs of slaps or leaps with pauses up to 15 minutes. T
 
 In the first five minutes 4 others left, where 10.5 were expected. From 5 to 30 minutes the numbers are alike. It resembles [T-1606](silence-before-leaving.md), where a tagged whale seldom left within five minutes of another whale's coda, and which was not held to be an effect of the call. We do not claim it:
 
-- It is one of four windows, and its p is .057. Set against quiet acts alone the ratio is .31 (.06 to .71), and at ten minutes .52 (.25 to .92). Both ranges lie below 1. Random minutes do not bear this out. Against them it is 3 against 8.0 (p .13) and 11 against 14.7 (p .51), all after the score.
+- It is one of four windows, and its p is .057. Set against quiet acts alone the ratio is .31 (.06 to .71), and at ten minutes .52 (.25 to .92). Both ranges lie below 1. Random minutes of the same day lean the same way but do not settle it. At five minutes it is 3 against 8.0 (p .13), a ratio of .38 (.00 to .88, whole days drawn again), so this range lies below 1 too, on three departures. At ten minutes it is 11 against 14.7 (p .51), a ratio of .75 (.36 to 1.24). All of this was done after the score. *Corrected in [#3089](https://github.com/DenisSergeevitch/whales2human/pull/3089) after a note of @DenisSergeevitch: we had written that random minutes do not bear the lead out.*
 - **The camera is the simplest reason.** Who photographs a slapping whale misses the others. Side flukes hold the eye too, but perhaps less.
 - Whales that socialise stay up, with or without a slap.
 

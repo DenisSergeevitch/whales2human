@@ -1,0 +1,10 @@
+whales split on purpose, every other click                          531, clicks together against chance: middle 0.00, under half of chance 93.2% (495)
+whales split on purpose, clicks at random                           531, clicks together against chance: middle 0.00, under half of chance 97.4% (517)
+whales split on purpose, spells of 10 s                             535, clicks together against chance: middle 0.00, under half of chance 100.0% (535)
+1171 pairs with two common places
+all pairs                                                          1033, clicks together against chance: middle 0.96, under half of chance 1.3% (13)
+5 to 12 degrees apart                                               216, clicks together against chance: middle 0.97, under half of chance 1.4% (3)
+12 to 40 degrees apart                                              388, clicks together against chance: middle 0.97, under half of chance 1.3% (5)
+40 degrees apart or more                                            429, clicks together against chance: middle 0.95, under half of chance 1.2% (5)
+same range and depth (5%, 30 m), 5 to 12 degrees apart               17, clicks together against chance: middle 0.92, under half of chance 5.9% (1)
+same range and depth (5%, 30 m), 12 degrees apart or more            49, clicks together against chance: middle 0.96, under half of chance 0.0% (0)

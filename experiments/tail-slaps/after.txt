@@ -17,3 +17,5 @@ is SF a dive? 161 side-fluke bouts of one numbered whale: 48 followed by another
 
 15 min, quiet acts alone would give 30.7, ratio 0.75. The 28.6 of the score has slaps and quiet acts dealt out together
 15 min, random minutes of the same day: 50 bouts on 37 days, 22 left, 21.3 expected, ratio 1.03 (95% range 0.46 to 1.98, whole days drawn again)
+5 min, random minutes of the same day: 50 bouts on 38 days, 3 left, 8.0 expected, ratio 0.38 (95% range 0.00 to 0.88, whole days drawn again)
+10 min, random minutes of the same day: 50 bouts on 37 days, 11 left, 14.7 expected, ratio 0.75 (95% range 0.36 to 1.24, whole days drawn again)
