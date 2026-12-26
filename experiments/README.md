@@ -1,4 +1,7 @@
 # Reproduce the findings
+
+[T-3456 · None of 84 candidate boundaries in the first AMAR705 file gives a stable reference](ble-settling/README.md) · [Plan](ble-settling/plan.md) · [Output](ble-settling/result.txt). The best split reduces phase variability by 0.02673 against 0.10 required. Late low-band power still exceeds the references by 7.74 and 6.84 dB against a 3 dB allowance. Seven of 106 shifts do at least as well.
+
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
 
