@@ -2662,6 +2662,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-23 in [#1802](https://github.com/DenisSergeevitch/whales2human/pull/1802). No discovery changed. [T-1802](theories/failed/id-tailgate.md) Rejection changed with the calibration animals and failed on later absences.*
 
+*Reviewed 2026-12-23 by @SeiOkami in [#1932](https://github.com/DenisSergeevitch/whales2human/pull/1932). No discovery changed. [T-1754 / #1932](theories/failed/id-attraction.md) corrects a first-run weighting error: after matching gallery counts, the result is 6/206 wrong-only, same as the historical full galleries. Clean-only refit gives 5/101, all on 17 February folds in one pair. An independent full-data Newton refit with clean-only galleries gives 2/101 on clean queries, versus 0/101 under historical full galleries; it reproduces 206/206 historical full-set scores and threshold decisions. Four query dates miss the plan's five-date minimum; no source identity claim.*
+
 *Reviewed 2026-12-23 in [#2167](https://github.com/DenisSergeevitch/whales2human/pull/2167). No discovery changed. [T-2167](theories/failed/id-partitionrisk.md) Remote missed both the error and false split limits.*
 
 *Reviewed 2026-12-23 in [#2196](https://github.com/DenisSergeevitch/whales2human/pull/2196). No discovery changed. [T-2196](theories/failed/id-trackrepeat.md) Eighth-mark availability excluded every S07 single-row error and the Remote gain depended on one file.*

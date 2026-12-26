@@ -4444,6 +4444,8 @@ The [three-role order replay](three-order/README.md) measures sensitivity to mis
 
 [T-1754 · One-day enrollment for unseen labels](id-pooledlag.md)
 
+[T-1754 / #1932 · Directed catalogue assignment errors after matching gallery size](../theories/failed/id-attraction.md)
+
 [T-2128 · Stability under single-reference deletion](id-rejectpair.md)
 
 [T-2025 · Chronological clip-index control for T-1754](id-clip-index-control.md)
