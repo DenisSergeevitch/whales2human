@@ -100,14 +100,16 @@ def select(exp, key, b, a):
     print(key, len(b), dict(counts))
 
 
-def predict(cases, details):
+def predict(cases, details, training=None):
+    if training is None:
+        training = cases
     groups = defaultdict(list)
     for q in cases:
         def distance(r):
             return (sum(abs(x-y)/w for x, y, w in zip(q.features, r.features, SCALES)),
                     r.row)
 
-        peers = sorted((r for r in cases if r.exp != q.exp), key=distance)[:25]
+        peers = sorted((r for r in training if r.exp != q.exp), key=distance)[:25]
         if len(peers) < 25:
             print("abstain", q.row)
             continue
