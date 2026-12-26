@@ -73,6 +73,20 @@ All of this was asked after the count ([output](after.txt)). It explains, it doe
 
 The .00 comes from lines that leave only 14 and 4 pairs or fewer. Under the second reader rule 1 is not held, by one point: 49 of 100 calls are steady where we had asked for 50. It is the stricter one, on the known sound it found 53.
 
+**Each recorder by itself,** rule 2: .42 at phr_b_15 (22 pairs with one spacing, 6 with two) and .48 at phr_b_16 (26 and 10). So it fails at both. phr_b_09 has 3 and 0 pairs, phr_a_01 has 0 and 1, and the other three have none, so nothing can be said there ([output](test.txt)).
+
+**Rule 4 with the line for "one place" drawn elsewhere** ([output](test-around.txt)). As planned, a likeness of .25 or more is one place, and 77 of 100 next calls come from there. All 9 next calls with two clear spacings have the same one. By chance it is 13 of 100: that many of 3,604 pairs of calls more than five minutes apart.
+
+| One place means a likeness of at least | Next calls from one place |
+| --- | ---: |
+| .2 | 78 of 100 |
+| **.25, as planned** | **77 of 100** |
+| .3 | 69 of 100 |
+| .4 | 55 of 100 |
+| .5 | 41 of 100 |
+
+*How to read it:* the stricter the line, the fewer next calls pass it, and with .5 most of them fail. Without the encounter with the most of them it is 75 of 100, without each encounter in turn 73 to 80.
+
 **What else tells the voices apart?** The echo competes with ears that know much less:
 
 | An ear that knows only | Known sound | Known sound, within one day | The test | The test, within one day |
