@@ -64,7 +64,7 @@ class Donor(NamedTuple):
     response: np.ndarray
 
 
-def donors(path, rec, bearing, marks, flow):
+def donors(path, rec, bearing, marks, flow, clipping=None):
     """All screening precedes output scoring. Take separate flanks for every accepted centre."""
     samples, sr = sf.read(path, dtype="float32", always_2d=True)
     if sr != 16000 or samples.shape[1] != 4:
@@ -101,6 +101,15 @@ def donors(path, rec, bearing, marks, flow):
         if not rms > 0:
             raise ValueError("degenerate click")
         cut = samples[t - 11200 : t + 9600].astype(float) / rms
+        if clipping is not None:
+            zones = [
+                (t - 10176, t + 8256),
+                (t - 232, t + 184),
+                (t - 2104, t - 1736),
+                (lft - 128, lft + 128),
+                (rgt - 128, rgt + 128),
+            ]
+            clipping.append([np.count_nonzero(abs(samples[lo:hi]) >= 0.999) for lo, hi in zones])
         lag = delays(rec, marks[lft], marks[rgt])
         pattern = cancel.response(lag, [samples[j - 64 : j + 64] for j in (lft, rgt)])
         chosen.append(Donor(t, direction, lag, cut, pattern))
@@ -192,9 +201,25 @@ def decoy(blocks, block, x, y):
     return "-", None
 
 
-def run(folder, dest, panel="development"):
+def deployments(folder, panel, clipping=None):
     recorders = verify(folder, panel)
     jobs = inputs(folder, recorders, panel)
+    for dev, group in itertools.groupby(jobs, key=lambda j: j[0]):
+        files = list(group)
+        records = clicks(folder, dev, [j[2].split(".")[1] for j in files])
+        rec = recorders[dev]
+        blocks, selection = {}, []
+        for block, pair in itertools.groupby(files, key=lambda j: j[1]):
+            selected = []
+            for _, _, name, bearing in pair:
+                flow = [dev, block, name]
+                selected.append(donors(folder / name, rec, bearing, records[name.split(".")[1]], flow, clipping))
+                selection.append(flow)
+            blocks[block] = selected
+        yield dev, rec, blocks, selection
+
+
+def run(folder, dest, panel="development"):
     sys.path.insert(0, str(HERE.parent / "adeon"))
     import lander
 
@@ -235,19 +260,9 @@ def run(folder, dest, panel="development"):
                 "othercentre",
             ]
         )
-        for dev, group in itertools.groupby(jobs, key=lambda j: j[0]):
-            files = list(group)
-            records = clicks(folder, dev, [j[2].split(".")[1] for j in files])
-            rec = recorders[dev]
+        for dev, rec, blocks, selection in deployments(folder, panel):
+            track.writerows(selection)
             cal = audio.geometry(rec, lander)
-            blocks = {}
-            for block, pair in itertools.groupby(files, key=lambda j: j[1]):
-                selected = []
-                for _, _, name, bearing in pair:
-                    flow = [dev, block, name]
-                    selected.append(donors(folder / name, rec, bearing, records[name.split(".")[1]], flow))
-                    track.writerow(flow)
-                blocks[block] = selected
             for block, selected in blocks.items():
                 print(dev, block, *map(len, selected), flush=True)
                 for rank, (x, y) in enumerate(zip(*selected, strict=False), 1):

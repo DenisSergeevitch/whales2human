@@ -2,6 +2,8 @@
 
 [Result and limits](../../theories/current/ble-missing-middle.md) · [First plan](plan.md) · [Waveform plan](audio-plan.md) · [Later diagnostics](guards.md)
 
+For the four-channel comparison with known inputs see the [two tests and failures](mixtures.md) and [replay commands](replay-mixtures.md). The 2023/24 panel was used to develop the cancellation check. [The two test deployments](test-files.csv) use different dates and devices.
+
 Start at the repository root on this branch. No manual annotation, credentials or changes to the detector are needed.
 
 ## Check the arithmetic offline

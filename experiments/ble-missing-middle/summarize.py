@@ -77,6 +77,7 @@ def report(rows, cancel):
         "controls": max(avg[4:8]) <= 5,
         "all omissions": min(gain) > 0,
     }
+    specific = None
     if cancel:
         rng = Random(3326)
         values = [v[0] for v in groups.values()]
@@ -93,7 +94,7 @@ def report(rows, cancel):
         specific = "inconclusive" if n < 0.9 * len(main) else ("pass" if false <= 0.05 else "fail")
         print("Additional specificity criterion", specific)
     print("Failed criteria", [k for k, passed in rules.items() if not passed])
-    return sum(v >= 48 for v in counts.values()) >= 6, all(rules.values())
+    return sum(v >= 48 for v in counts.values()) >= 6, all(rules.values()), specific
 
 
 def check_grid(rows):
@@ -132,11 +133,17 @@ if __name__ == "__main__":
     for year in ("2022", "VAC2019-510") if test else ("2023", "2024"):
         rows = [r for r in grid if r["year"] == year]
         print("\nDeployment", year)
-        results.append(report(rows, args.cancel) if len({r["block"] for r in rows}) >= 2 else (False, False))
+        results.append(report(rows, args.cancel) if len({r["block"] for r in rows}) >= 2 else (False, False, None))
     if not all(v[0] for v in results):
         print("Inconclusive")
-    else:
-        if args.cancel and not test:
+    elif args.cancel:
+        print("Overlap criterion across deployments", "pass" if all(v[1] for v in results) else "fail")
+        status = {v[2] for v in results}
+        print(
+            "Real decoy criterion across deployments",
+            "inconclusive" if "inconclusive" in status else ("fail" if "fail" in status else "pass"),
+        )
+        if not test:
             print("Exploratory only")
-        else:
-            print("Pass" if all(v[1] for v in results) else "Retire this version")
+    else:
+        print("Pass" if all(v[1] for v in results) else "Retire this version")

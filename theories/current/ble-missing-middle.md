@@ -1,10 +1,12 @@
 # Can two clicks arriving together look like a pause?
 
-T-3326 · [#3326](https://github.com/DenisSergeevitch/whales2human/pull/3326) · @wargoblin with OpenAI Codex · 26 December 2026 · exploratory measurement audit
+T-3326 · [#3326](https://github.com/DenisSergeevitch/whales2human/pull/3326) · @wargoblin with OpenAI Codex and Sol subagents · 26 December 2026 · measurement audit
 
 **Check for overlap before interpreting a gap.** On the same recordings, shortening the minimum spacing between detected peaks from 8 to 2 ms revealed both expected directions in **13 of 24** close pairs, up from **one**. In matched pairs farther apart the count rose from 21 to 22. This tests what the detector keeps. Whether a whale paused or heard another remains open.
 
-[Replay and one worked example](../../experiments/ble-missing-middle/README.md) · [All comparisons](../../experiments/ble-missing-middle/cases.csv) · [Waveform scores](../../experiments/ble-missing-middle/audio-result.txt)
+**What if the two signals arrive at the very same sample?** We added cuts from separate recordings to check that case. Given the midpoint and two pairs of flanking clicks, a [four-hydrophone check](#a-test-with-known-inputs) flagged both contributions in 260/312 and 166/168 such mixtures on two test deployments. It does not identify emitters.
+
+[Replay and one worked example](../../experiments/ble-missing-middle/README.md) · [All natural comparisons](../../experiments/ble-missing-middle/cases.csv) · [Waveform scores](../../experiments/ble-missing-middle/audio-result.txt) · [Known-input tests](../../experiments/ble-missing-middle/mixtures.md)
 
 ## One pair of clicks at two recorders
 
@@ -56,10 +58,25 @@ A later pulse of one click could survive the shorter exclusion. These [additiona
 - Bypass peak picking. Compare the six delays between four hydrophones in separate 4 ms windows at the predicted times with the delays at each train's flanks. Both centres fit their own train better in 12/13 close pairs with disjoint windows, including all nine gains checkable this way, and in 24/24 controls. In case 16 three tracks overlap and one centre fits the other train better. The three gains with overlapping windows remain unresolved.
 - Selection also matters. Of the 20 close pairs without controls, 15 had gaps. Assigning every missing control a gap or none would put the pooled difference over 44 pairs between +25.0 and +70.5 points. This arithmetic check supplies no new matches.
 
+## A test with known inputs
+
+We took recordings made on different days, added a selected click from each on all four channels and checked whether we could still tell that both contributed. The [first attempt](../../experiments/ble-missing-middle/mixtures.md) used the directions of the adjacent clicks to predict a hidden microphone. **It failed** the 50% target at 0–3 ms with 20.94% and 18.13% in 2023 and 2024. The shorter peak spacing sometimes kept several peaks even with only one input. We needed a way to check the mixture directly.
+
+We then used those two deployments to develop [a cancellation rule](../../experiments/ble-missing-middle/cancel-plan.md). Learn how each train sounds across the four hydrophones from its flanking clicks. Subtract the first pattern on two disjoint pairs of sensors. Do the residuals agree with the second? Require agreement both ways. We fixed the rule before opening the two test deployments' click files or sound.
+
+| Both contributions at 0–3 ms | 2 ms peak picker | Hidden channel | Cancellation | Wrong B from another block |
+| --- | ---: | ---: | ---: | ---: |
+| [Northeast Channel](../../SOURCES.md#s-aeon-aeon-recordings), 13 file pairs | 24/1,248 | 207/1,248 | **1,053/1,248** | 2/1,248 |
+| [Virginia Canyons](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), 7 file pairs | 21/672 | 299/672 | **662/672** | 24/672 |
+
+These are **160 pairs of clicks**, each tested 12 ways. Both deployments passed the planned overlap check. Cancellation gave zero positives on the four primary controls with one input, noise or a same-direction delayed copy. It requires the approximate midpoint and both pairs of flanks. The peak picker has to estimate two times and bearings. [Results by block and controls](../../experiments/ble-missing-middle/mixtures.md#second-test-with-cancellation) · [Commands and credits](../../experiments/ble-missing-middle/replay-mixtures.md).
+
+**Use the flag to review a proposed overlap.** Moving the window just 4 ms cut recovery to 22–27%. When we tried all eligible substitutes for B, at least one wrong template passed in about 35% of settings. A second path from the same emitter could also pass. On the original 11 Blake cases under 4 ms, cancellation flagged ten, including the three found by the 2 ms picker. Case 22 also passed with a deliberately altered template. [These checks](../../experiments/ble-missing-middle/mixtures.md#what-this-tells-us-about-blake) cannot tell which natural cases really included two clicks.
+
 ## Limits and next test
 
 [SADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), University of New Hampshire and JASCO Applied Sciences, ADEON, NOAA NCEI. [Inputs, credit and checksums](../../experiments/ble-missing-middle/README.md#provenance). The panel covers 28 October to 16 November 2019. Matched dates are 30–31 October and 1, 2, 5 and 11 November. The day label on 384 is uncertain on 11 November. Dropping that case leaves 21 vs 6 gaps and 1 → 12 waveform successes in 23 comparisons.
 
-The same animals and reflected paths may recur. A direction is local to a recorder, and a track can join or split sources. No caller, recipient, species or direct path was verified. The [listener question](listener-summary.md) needs separate evidence. Two implementations by the same agent agreed on all 90 comparisons, including shifted controls. All observations here are reused.
+The same animals and reflected paths may recur. A direction is local to a recorder, and a track can join or split sources. No caller, recipient, species or direct path was verified. The [listener question](listener-summary.md) needs separate evidence. Two implementations by the same agent agreed on all 90 natural comparisons, including shifted controls. Separate Sol implementations checked the mixture decisions. These experiments reuse archived recordings. New combinations of recordings do not establish biological replication.
 
 The next test needs a fresh pair of simultaneous four-channel recordings. Freeze the same comparison, retain the 30-match minimum and independently score isolated single clicks alongside overlaps to measure extra false directions. Until then, flag close projected arrivals for waveform review before scoring a pause. A global change to the detector would need a separate error estimate.

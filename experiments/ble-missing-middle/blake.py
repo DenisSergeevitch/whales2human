@@ -5,6 +5,7 @@ import re
 import sys
 from pathlib import Path
 
+import numpy as np
 import soundfile as sf
 
 HERE = Path(__file__).resolve().parent
@@ -43,6 +44,7 @@ def run(folder, raw):
 
     placements, seen = [], set()
     spatial = []
+    clipping = []
     print("Pair both reversed +120 -120 flanks    post hoc: 32 and 48 sample lag margins, local gap masks")
     for i, (r, (origin, pair, control)) in enumerate(cases, 1):
         unit = r[4]
@@ -54,7 +56,9 @@ def run(folder, raw):
         centre = origin + round(sum(mark.centre for mark in pair) / 2)
 
         def clip(at, half=128, source=path):
-            return sf.read(source, start=at - half, frames=2 * half, dtype="float64")[0]
+            data = sf.read(source, start=at - half, frames=2 * half, dtype="float64")[0]
+            clipping.append(np.count_nonzero(abs(data) >= 0.999))
+            return data
 
         test = Test(a, b)
         direct = test.decide(clip(centre))
@@ -96,6 +100,7 @@ def run(folder, raw):
     print("Cancellation: pair separation(samples) both conjugate +120 -120 four flanks")
     for row in spatial:
         print(*row)
+    print("Clipping, sample-channel exceedances across", len(clipping), "reads", sum(clipping))
     for short in (True, False):
         part = [r for r in spatial if (r[1] < 64) == short]
         print(

@@ -17,7 +17,7 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 ## Open tracks
 
-[T-3326 · Can two clicks arriving together look like a pause?](ble-missing-middle.md) The same sound yielded both expected directions in 1/24 close pairs at 8 ms peak spacing and 13/24 at 2 ms. The gap test lacked six matches. Try a fresh pair of recorders.
+[T-3326 · Can two clicks arriving together look like a pause?](ble-missing-middle.md) Shortening peak spacing found both directions in 13/24 close pairs, up from one. With known midpoints and flanks a four-channel check flagged 84–99% of controlled overlaps on two test deployments. The natural gap test lacked six matches. Try fresh simultaneous recorders.
 
 [T-2862 · Shared starts and incomplete coverage](shared-start-bounds.md) checks the limits of the click catalogue. Synchronized audio on both occupied tags through the descent is needed to tell which whale started.
 

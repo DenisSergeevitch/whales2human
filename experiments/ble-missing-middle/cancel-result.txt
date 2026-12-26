@@ -70,4 +70,6 @@ Exploratory block resampling, middle 95% of recoveries 68.06 to 91.40%
 Real decoy positives 74/840 of 840 possible, 10.03% block-weighted
 Additional specificity criterion fail
 Failed criteria []
+Overlap criterion across deployments pass
+Real decoy criterion across deployments fail
 Exploratory only

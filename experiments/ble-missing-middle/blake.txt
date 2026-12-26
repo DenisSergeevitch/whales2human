@@ -51,5 +51,6 @@ Cancellation: pair separation(samples) both conjugate +120 -120 four flanks
 22 16 1 1 0 0 0 0 0 0
 23 28 1 0 0 0 0 0 0 0
 24 92 1 0 0 0 0 0 0 0
+Clipping, sample-channel exceedances across 456 reads 0
 Under 4ms 11 pairs, positives by column 10 1 0 0 0 0 0 0
 Rest 13 pairs, positives by column 7 0 0 0 0 0 0 0

@@ -67,6 +67,13 @@ done
 
 Expect empty diffs. The [predictor](predict.py) uses the leave-one-out residual identity and the two singular values from the three-channel Gram matrix to avoid repeated small fits. [Cancellation](cancel.py) uses the leading eigenvector of the locally averaged four-channel correlation matrix. [Mixture construction](mixtures.py) runs the original detector at both spacings on the same samples. No manual annotation.
 
+The [post hoc checks](stress.md) use the same files. In [stress.txt](stress.txt) the first three percentages are the average pass rate for unrelated templates, the rate with at least one passing rival, and the rate with the original B strictly highest. The next four compare the original to the single nearest rival. The last five give recovery with the indicated midpoint timing errors, averaging both signs.
+
+```sh
+"$py" -IB "$p/stress.py" "$d/development" "$d/test" > "$d/stress.txt"
+diff -u "$p/stress.txt" "$d/stress.txt"
+```
+
 To check the old Blake cases as well, run the [two Blake download steps](README.md#rebuild-the-cases-from-clicks) including the FLACs first. The output shows both models' decisions per pair, the lag margins and gap masks, and the shifted comparisons sharing the original strata. The last table gives four flank placements in order, first train's earlier and later flank then the second train's.
 
 ```sh
