@@ -119,6 +119,8 @@ So the whole gain lies between recordings. Course is left out here, because its 
 | **Less the usual course of the day and other whales at the same spot** | **+0.29 (0.22 to 0.43)** | 583 on 48 |
 | Whales of other days | -0.02 | |
 
+*Corrected on 2026-12-26: strangers had come from other recorders of a site too. With those of the own recorder the three planned numbers are +0.28 (0.22 to 0.41), +0.31 (0.16 to 0.46) and +0.25 (0.17 to 0.47), and the verdict stays ([both ways](../experiments/own-recorder/README.md)).*
+
 - **As a forecast** it takes 13% (6 to 19%) off the squared error (12%, 7 to 18%, before the [tilt of one lander](../experiments/adeon/lander-moved.md) was put right), with the coefficient of the first row. In the middle the later whale still lies 121 m from an earlier one.
 - **Attempts to break it** ([output](../experiments/depth-ahead/after.txt)): a limit of 5 m/s leaves +0.32 (0.24 to 0.46), bearings 45 degrees apart or more +0.23 (0.17 to 0.45), without the three heaviest days +0.33 (0.15 to 0.49). A [second program](../experiments/depth-ahead/recount.txt) without shared code gives the same pairs.
 - **Our plan was wrong in one sentence.** It says that no earlier whale of these seasons had been compared with a later one. The table above had done so, by another measure. The plan stands as frozen, with a note.
