@@ -1,0 +1,58 @@
+1. The tables
+  W: 175681 minutes, 0 given twice, 0 missing, 5.6 days called an outage
+  N: 174895 minutes, 0 given twice, 0 missing, 3.9 days called an outage
+  S: 175681 minutes, 0 given twice, 0 missing, 4.9 days called an outage
+  S again: 204481 minutes, 0 given twice, 0 missing, 1.8 days called an outage
+2. The plan: 115 mornings, 2015-06-27 to 2015-10-19
+  W: before 0.290 dawn 0.310 after 0.296, change +0.058
+  N: before 0.241 dawn 0.250 after 0.262, change -0.004
+  S: before 0.169 dawn 0.155 after 0.212, change -0.184
+  PLANNED: not as foretold. +0.058 (-0.079 to +0.212), p 0.782, before 0.757, after 0.723 | deep -0.082 (-0.192 to +0.038) | W minus deep +0.140 (-0.061 to +0.344), p 0.909
+  S again, 139 mornings: cannot tell. -0.263 (-0.374 to -0.143), p 0.000, before 0.385, after 0.000
+3. Would the word change with longer blocks, or without the outage rule?
+  blocks of 1: not as foretold. +0.058 (-0.076 to +0.208), p 0.793, before 0.794, after 0.729 | deep -0.082 (-0.203 to +0.052) | W minus deep +0.140 (-0.050 to +0.332), p 0.926
+  blocks of 2: not as foretold. +0.058 (-0.078 to +0.215), p 0.791, before 0.778, after 0.723 | deep -0.082 (-0.199 to +0.044) | W minus deep +0.140 (-0.062 to +0.350), p 0.913
+  blocks of 7: not as foretold. +0.058 (-0.081 to +0.223), p 0.755, before 0.733, after 0.748 | deep -0.082 (-0.193 to +0.048) | W minus deep +0.140 (-0.083 to +0.374), p 0.889
+  blocks of 10: not as foretold. +0.058 (-0.081 to +0.212), p 0.759, before 0.737, after 0.764 | deep -0.082 (-0.195 to +0.048) | W minus deep +0.140 (-0.072 to +0.356), p 0.903
+  blocks of 14: not as foretold. +0.058 (-0.099 to +0.246), p 0.741, before 0.700, after 0.717 | deep -0.082 (-0.213 to +0.078) | W minus deep +0.140 (-0.140 to +0.400), p 0.854
+  blocks of 20: not as foretold. +0.058 (-0.088 to +0.242), p 0.720, before 0.700, after 0.815 | deep -0.082 (-0.207 to +0.067) | W minus deep +0.140 (-0.129 to +0.390), p 0.861
+  blocks of 28: not as foretold. +0.058 (-0.120 to +0.330), p 0.689, before 0.673, after 0.645 | deep -0.082 (-0.229 to +0.113) | W minus deep +0.140 (-0.226 to +0.455), p 0.793
+  no outage rule, 121 mornings: not as foretold. +0.058 (-0.078 to +0.213), p 0.780, before 0.748, after 0.708 | deep -0.076 (-0.178 to +0.041) | W minus deep +0.134 (-0.070 to +0.333), p 0.907
+  W alone, every morning of its table, 121: not as foretold. +0.058 (-0.078 to +0.213), p 0.780, before 0.748, after 0.708
+4. Crowded minutes. T-2802 needs 3 clicks in 7 s, which is 26 a minute, and finds most of its drop above 4 clicks a second, 240 a minute
+  26 or more: W minutes with so many: before 227, dawn 197, after 220, on 79 mornings
+   : cannot tell. +0.175 (-0.150 to +0.558), p 0.839, before 0.759, after 0.856 | deep -0.008 (-0.275 to +0.321) | W minus deep +0.183 (-0.355 to +0.706), p 0.745
+  40 or more: W minutes with so many: before 75, dawn 69, after 68, on 60 mornings
+   : cannot tell. +0.287 (-0.209 to +1.019), p 0.844, before 0.771, after 0.866 | deep +0.183 (-0.234 to +0.720) | W minus deep +0.104 (-0.700 to +1.012), p 0.609
+  60 or more: W minutes with so many: before 8, dawn 10, after 18, on 22 mornings
+  90 or more: W minutes with so many: before 0, dawn 0, after 2, on 2 mornings
+  120 or more: W minutes with so many: before 0, dawn 0, after 0, on 0 mornings
+  240 or more: W minutes with so many: before 0, dawn 0, after 0, on 0 mornings
+5. Is one drop, or none, a fair word for the whole summer at W?
+  without month 6, 111 mornings: not as foretold. +0.068 (-0.080 to +0.226), p 0.793, before 0.797, after 0.708 | deep -0.095 (-0.199 to +0.021) | W minus deep +0.163 (-0.043 to +0.367), p 0.935
+  without month 7, 84 mornings: not as foretold. +0.127 (+0.011 to +0.253), p 0.973, before 0.928, after 0.933 | deep -0.139 (-0.259 to -0.011) | W minus deep +0.266 (+0.111 to +0.420), p 1.000
+  without month 8, 84 mornings: not as foretold. +0.078 (-0.061 to +0.223), p 0.849, before 0.867, after 0.625 | deep -0.066 (-0.197 to +0.075) | W minus deep +0.144 (-0.084 to +0.360), p 0.889
+  without month 9, 85 mornings: cannot tell. -0.040 (-0.163 to +0.094), p 0.273, before 0.158, after 0.561 | deep -0.085 (-0.229 to +0.082) | W minus deep +0.045 (-0.203 to +0.275), p 0.643
+  without month 10, 96 mornings: not as foretold. +0.048 (-0.089 to +0.208), p 0.745, before 0.598, after 0.799 | deep -0.021 (-0.147 to +0.114) | W minus deep +0.069 (-0.158 to +0.296), p 0.722
+  27 June to 31 August, 66 mornings: cannot tell. -0.079 (-0.211 to +0.064), p 0.135, before 0.029, after 0.625 | deep +0.013 (-0.172 to +0.214) | W minus deep -0.092 (-0.381 to +0.188), p 0.254
+  second half minus first +0.351; as far apart in 83 of 5000 new orders of blocks of 4
+  second half minus first +0.351; as far apart in 98 of 5000 new orders of blocks of 7
+  second half minus first +0.351; as far apart in 111 of 5000 new orders of blocks of 10
+  the same at 43 false sunrises: as far apart in 1, spread 0.152
+6. The rule of the plan for one summer at a time where T-2802 has its drop (S397G, 5-minute bins with any click, 27 June to 19 October)
+  MC 2010, 101 mornings: cannot tell. -0.082 (-0.179 to +0.021), p 0.066, before 0.011, after 0.529
+  MC 2011, 74 mornings: cannot tell. -0.172 (-0.304 to -0.026), p 0.019, before 0.004, after 0.187
+  MC 2012, 113 mornings: cannot tell. -0.184 (-0.357 to -0.010), p 0.020, before 0.010, after 0.110
+  MC 2014, 115 mornings: drop. -0.233 (-0.387 to -0.112), p 0.001, before 0.016, after 0.005
+  MC 2015, 85 mornings: cannot tell. -0.053 (-0.233 to +0.109), p 0.267, before 0.030, after 0.700
+  MC 2016, 91 mornings: cannot tell. -0.170 (-0.349 to +0.001), p 0.036, before 0.008, after 0.258
+  MC, all these summers: drop. -0.147 (-0.205 to -0.088), p 0.000, before 0.000, after 0.029
+  GC 2010, 87 mornings: drop. -0.474 (-0.754 to -0.254), p 0.001, before 0.004, after 0.051
+  GC 2011, 70 mornings: cannot tell. -0.164 (-0.360 to +0.018), p 0.058, before 0.098, after 0.159
+  GC 2012, 113 mornings: drop. -0.435 (-0.649 to -0.220), p 0.000, before 0.002, after 0.009
+  GC 2013, 56 mornings: cannot tell. -0.085 (-0.321 to +0.138), p 0.246, before 0.147, after 0.394
+  GC 2014, 95 mornings: cannot tell. -0.040 (-0.329 to +0.115), p 0.331, before 0.202, after 0.588
+  GC 2015, 73 mornings: cannot tell. -0.177 (-0.423 to -0.005), p 0.042, before 0.038, after 0.122
+  GC 2016, 92 mornings: drop. -0.309 (-0.497 to -0.128), p 0.002, before 0.069, after 0.004
+  GC, all these summers: drop. -0.237 (-0.334 to -0.140), p 0.000, before 0.000, after 0.000
+  one summer at a time: {'cannot tell': 9, 'drop': 4} of 13 | changes from low to high -0.47 -0.44 -0.31 -0.23 -0.18 -0.18 -0.17 -0.17 -0.16 -0.08 -0.08 -0.05 -0.04
