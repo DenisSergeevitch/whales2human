@@ -11,7 +11,7 @@ biological count, identity, listener or behavioral inference.
 
 ## Support before scoring
 
-[Support freeze 08ab18eaf](id-taggrid-support-plan.md). March 2, 2015,
+[Support freeze](id-taggrid-support-plan.md). March 2, 2015,
 sw061b. Reuse #914 timing join of lines 2–219 in S19A grouped in
 first-seen REC order then numeric Whale and line to S07 clips
 1204–1422 except 1390. Origin is rounded (row start minus 0.5 s)
@@ -51,3 +51,7 @@ omissions. Secondary channel two is paired. Report predicted count
 agreement and joint and discordant exact-count and full-timing results.
 Check unique coverage and predictions independently. No inference
 across days, independent devices or continuous unselected audio.
+
+## Post-score export correction
+
+After the [#2280 review](https://github.com/DenisSergeevitch/whales2human/pull/2280#pullrequestreview-6488580840), reconstruct click offsets and crop origins from hash-verified S19A locally. Neither within-second annotation positions nor exact crop starts belong in the exported tables. Preserve derived coverage, count and error fields and detector peaks measured from S07. Replay both channels, require all retained columns, counts, summaries and cluster omissions unchanged, then check independently from the pinned sources. This changes storage only.
