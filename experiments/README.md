@@ -54883,3 +54883,15 @@ python3 -I $E/porpoises.py $DATA $RULES 2017 thin 100 3
 
 Expect `PLANNED T-2757, a ship comes, hours +1 to +4: fewer, perhaps hidden. scored 634, weeks 43. missing +0.165 (+0.022 to +0.274)` for 2017 and `no. scored 1278, weeks 102. missing -0.037 (-0.117 to +0.047)` for 2018 and 2019. The scores and checks take a few minutes, each long line 10 to 60 minutes. Fixed seeds, no manual step.
 
+### T-3531 · S19A inter-coda gap vs. tempo change in chronological single-wearer sequences
+
+[Result](../theories/failed/s19a-inter-coda-gap-vs-tempo-change.md) · [plan](s19a-inter-coda-gap-vs-tempo-change/plan.md) · [scorer](s19a-inter-coda-gap-vs-tempo-change/score.py) · [independent stdlib check](s19a-inter-coda-gap-vs-tempo-change/check.py). Reuses pinned `S19A.csv` and `DominicaCodas.csv` (`utf-8-sig`) outside the repository (SHA-256 verified).
+
+```bash
+python3 -I experiments/s19a-inter-coda-gap-vs-tempo-change/score.py --self-test
+python3 -I experiments/s19a-inter-coda-gap-vs-tempo-change/score.py --data-dir "$D" --json-out "$D/t3531.json"
+python3 -I experiments/s19a-inter-coda-gap-vs-tempo-change/check.py --data-dir "$D" --score-json "$D/t3531.json"
+```
+
+Expect `SELF_TEST_PASS`, `verdict: "NOT_SUPPORTED"` (`P1` `+0.0328`, `p = 0.00122`; `G1` `0.5–30 s` `+0.0281`, `p = 0.01953`), and `CHECK_PASS max_diff=6.939e-18`.
+
