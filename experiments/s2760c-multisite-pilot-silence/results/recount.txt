@@ -1,0 +1,23 @@
+Independent recount of results (zero imports from multisite_pilot.py)
+raw SHA-256 verification: 10/10 files matched
+
+=== arm1_beaked_direct_ab ===
+counts: n_pilot=11654 n_dolphin=27633 n_spatial=7268 n_weeks=157 n_sites=8 [EXACT MATCH]
+d_ab_pilot=-0.0654 (reported -0.0654) CI95_rep=[-0.2425, 0.0995] CI95_indep(seed=77771)=[-0.2337, +0.0997]
+d_ab_pilot_w=-0.0742 CI95_indep=[-0.2424, +0.0947] | d_ab_dolphin_w=+0.0112 CI95_indep=[-0.1092, +0.1251]
+pilot_minus_dolphin_w=-0.0855 p5_p95_rep=[-0.2567, 0.0896] p5_p95_indep=[-0.2466, +0.0806]
+d_ab_spatial=-0.0951 CI95_rep=[-0.2567, 0.0764] CI95_indep=[-0.2593, +0.0665] | own_minus_spatial_p5_rep=-0.1729 indep=-0.1631 spatial_ok=True
+loss_pilot after=+0.0506 before=+0.1160 | loss_dolphin_w after=-0.0392 before=-0.0505
+min_loso=-0.1274 min_lospo=-0.2481 | verdict=NO SILENCE >= 25% [MATCH]
+
+=== arm2_sperm_direct_ab ===
+counts: n_pilot=5706 n_dolphin=11599 n_spatial=0 n_weeks=157 n_sites=11 [EXACT MATCH]
+d_ab_pilot=-0.0593 (reported -0.0593) CI95_rep=[-0.119, 0.0015] CI95_indep(seed=77771)=[-0.1206, +0.0017]
+d_ab_pilot_w=-0.0517 CI95_indep=[-0.1136, +0.0099] | d_ab_dolphin_w=-0.0293 CI95_indep=[-0.0821, +0.0251]
+pilot_minus_dolphin_w=-0.0224 p5_p95_rep=[-0.0913, 0.047] p5_p95_indep=[-0.0926, +0.0457]
+loss_pilot after=+0.0703 before=+0.1295 | loss_dolphin_w after=+0.0187 before=+0.0480
+min_loso=-0.0777 | verdict=NO SILENCE >= 15% [MATCH]
+
+strata.csv: 33/33 rows matched [EXACT counts, tol=0.001]
+
+RECOUNT: PASS
