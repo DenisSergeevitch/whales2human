@@ -229,28 +229,46 @@ def gain(losses):
     return 100 * (1 - losses[..., 2] / losses[..., 1])
 
 
-def score(label, rows, archive=None):
+def weights(rows):
+    """One vote per block, then issue, splitting duplicated issues over A tags."""
+    copies = Counter(r.issue for r in rows)
+    sizes = Counter(key[0][:8].replace("sw15_091", "sw15_090") for key in copies)
+    return np.array([1 / (copies[r.issue] * sizes[r.block]) for r in rows])
+
+
+def forecasts(rows, simple=False, replace=None):
     group = np.array([r.block for r in rows])
-    date = np.array([r.issue[0][:8] for r in rows])
     blocks = np.unique(group)
     if len(blocks) < 2:
-        print(label, "unsupported")
-        return
+        raise ValueError("unsupported panel")
     y = np.array([r.y for r in rows])
-    copies = Counter(r.issue for r in rows)
-    sizes = Counter(issue[0][:8].replace("sw15_091", "sw15_090") for issue in copies)
-    w = np.array([1 / (copies[r.issue] * sizes[r.block]) for r in rows])
+    w = weights(rows)
     own = np.array([r.own for r in rows])
-    rival = np.column_stack([own, np.array([r.partner for r in rows])])
+    rival = own if simple else np.column_stack([own, np.array([r.partner for r in rows])])
     models = [own, rival, np.column_stack([rival, [r.recent for r in rows]]),
               np.column_stack([rival, [r.displaced for r in rows]])]
     forecast, slopes = np.empty((len(y), 4)), []
     for block in blocks:
         hold = group == block
         for j, x in enumerate(models):
+            if j == 2 and replace is not None:
+                # Only test rows receive the changed cue. All fits and scales stay fixed.
+                x = x.copy()
+                x[hold, -1] = replace[hold]
             forecast[hold, j], slope = fit(x, y, w, ~hold)
             if j == 2:
                 slopes.append(slope)
+    return forecast, slopes
+
+
+def score(label, rows, archive=None):
+    group = np.array([r.block for r in rows])
+    date = np.array([r.issue[0][:8] for r in rows])
+    blocks = np.unique(group)
+    y = np.array([r.y for r in rows])
+    copies = {r.issue for r in rows}
+    w = weights(rows)
+    forecast, slopes = forecasts(rows)
     errors = (forecast - y[:, None])**2
     misses = (forecast >= .5) != y[:, None]
 
@@ -284,7 +302,11 @@ def score(label, rows, archive=None):
     print("misses", *misses.sum(axis=0))
     print("new misses / rescues", np.sum(misses[:, 2] & ~misses[:, 1]),
           np.sum(~misses[:, 2] & misses[:, 1]))
-    print("largest deterioration", rows[np.argmax(errors[:, 2] - errors[:, 1])].issue)
+    i = int(np.argmax(errors[:, 2] - errors[:, 1]))
+    r = rows[i]
+    print("largest deterioration", *r.issue, r.tag_a, r.run_a, r.y, fmt(forecast[i]))
+    print("distinct positive issues / B runs", len({r.issue for r in rows if r.y}),
+          len({r.issue[:2] for r in rows if r.y}))
     with open(archive, "w", encoding="utf-8", newline="") as f:
         out = csv.writer(f)
         names = ["own", "rival", "recent", "displaced"]
@@ -293,6 +315,38 @@ def score(label, rows, archive=None):
         for r, wi, p, miss in zip(rows, w, forecast, misses, strict=True):
             out.writerow([*r.issue, r.tag_a, r.run_a, r.block, wi, r.recent, r.displaced,
                           int(r.steady), int(r.wide_copy), r.y, *p, *miss.astype(int)])
+
+
+def diagnostics(rows, panels):
+    """Post-score contrasts from diagnostics.md. Keep the decision fixed."""
+    print("diagnostics: runs issues pairs losses_own rival recent displaced gain% misses new rescued")
+
+    def summarize(label, cases, p):
+        y = np.array([r.y for r in cases])[:, None]
+        v = np.average((p - y)**2, weights=weights(cases), axis=0)
+        miss = (p >= .5) != y
+        print(label, len({r.issue[:2] for r in cases}), len({r.issue for r in cases}), len(cases),
+              *(f"{x:.6f}" for x in v), f"{gain(v):+.4f}", *miss.sum(axis=0),
+              np.sum(miss[:, 2] & ~miss[:, 1]), np.sum(~miss[:, 2] & miss[:, 1]))
+
+    summarize("own-as-rival", rows, forecasts(rows, simple=True)[0])
+    stable = [r.steady for r in rows]
+    summarize("steady-no-refit", [r for r in rows if r.steady], forecasts(rows)[0][stable])
+
+    by_clock = {name: {(r.issue, r.tag_a): r for r in panel} for name, panel in panels.items()}
+    common = sorted(set.intersection(*(set(v) for v in by_clock.values())))
+    nominal = [by_clock["nominal"][k] for k in common]
+    before = np.array([r.recent for r in nominal])
+    for name, by_id in by_clock.items():
+        aligned = [by_id[k] for k in common]
+        if any(a.y != b.y for a, b in zip(aligned, nominal)):
+            raise ValueError("outcome changed with A's clock")
+        summarize("common-" + name, aligned, forecasts(aligned)[0])
+        if name != "nominal":
+            moved = np.array([r.recent for r in aligned])
+            print("changed / became positive / lost positive", np.sum(moved != before),
+                  np.sum((before <= 0) & (moved > 0)), np.sum((before > 0) & (moved <= 0)))
+            summarize("cue-only-" + name, nominal, forecasts(nominal, replace=moved)[0])
 
 
 def test():
@@ -322,12 +376,15 @@ def main(path, archive):
         score("drop-" + g, [r for r in rows if r.block != g])
     score("steady", [r for r in rows if r.steady])
     score("wide", [r for r in rows if not r.wide_copy])
+    panels = {"nominal": rows}
     for sign, name in [(-1, "earlier"), (1, "later")]:
         other = select(tags, sign)
         keys = lambda seq: {(r.issue, r.tag_a) for r in seq}
         print("lost / added / common", len(keys(rows) - keys(other)), len(keys(other) - keys(rows)),
               len(keys(rows) & keys(other)))
         score(name, other)
+        panels[name] = other
+    diagnostics(rows, panels)
 
 
 if __name__ == "__main__":

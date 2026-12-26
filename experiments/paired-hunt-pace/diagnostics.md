@@ -33,3 +33,11 @@ No new predictions on unused data, no changes to the decision or screens.
    with both tag and run locators. No biological inference or permutation p value.
    The original command will also produce these summaries.
 
+## Reporting the two shift sizes separately
+
+26 December, after the checks above. On 675 common rows, replacing only
+the held cue changed +0.9128% to −0.0494% for the earlier clock and
++0.6032% for the later one. A minute in the Gulf and three seconds on
+the other dates are very different displacements. Report the same three
+fixed-fit gains separately for the Gulf block and the other six blocks,
+keeping existing predictions, equal block weights and no new decision.
