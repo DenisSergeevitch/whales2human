@@ -24,6 +24,7 @@
 | | head for that depth within a minute? | Not supported. +0.15 m (−1.47 to +1.76), 1,307 buzzes, some perhaps out of earshot | [T-2061](../failed/towards-buzz.md) |
 | | come nearer? | Not shown, one day. Closing in faster by more than about 0.09 m/s is excluded | [T-1710](../failed/come-closer.md) |
 | **clicks on the hunt** | follow its pace? | Not shown. At most about 5% of the change | [T-1171](side-by-side.md) |
+| | end its own hunt within ten minutes when the other speeds up? | The speedup saved 0.84% of the error against a 3% target at 708 forecast moments. The target tag's own history beat both models that used the two tags' histories. Only listed clicks were tested. | [T-3348](../failed/paired-hunt-pace.md) |
 | | turn with it? | No sign. Copying half of its turning or more is excluded, nearly all from one site | [T-2229](unseen-turns.md) |
 | **starts or stops clicking** | start or stop within a minute? | No sign. A habit above 3 in 100 is excluded, near companions not covered | [T-2069](../failed/start-stop.md) |
 | | change depth once a newcomer has a measured depth? | No average shift of 10 m. Whether it leaves is undetermined | [T-1760](newcomer.md) |
