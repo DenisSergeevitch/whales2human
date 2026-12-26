@@ -131,23 +131,35 @@ def grid(first, second, lag, runs):
     return np.stack([before, after, before @ weights, after @ weights], axis=-1)
 
 
+def period(a, b, lag):
+    delta = b.length - (a.length - lag)
+    if -600 <= delta < 0:
+        return "before"
+    if 0 <= delta <= 480.2:
+        return "early"
+    return "late" if 480.2 < delta < 600 else "outside"
+
+
 def counts(pairs):
-    ends = [b.length - (a.length - lag) for a, b, lag in pairs]
-    return np.array([len(ends), sum(-600 <= x < 0 for x in ends),
-                     sum(0 <= x < 600 for x in ends), sum(480.2 < x < 600 for x in ends)])
+    labels = [period(*pair) for pair in pairs]
+    late = labels.count("late")
+    return np.array([len(labels), labels.count("before"), labels.count("early") + late, late])
 
 
 def clock_check(day, runs, pairs):
-    baseline = {(a, b) for a, b, _ in pairs}
+    baseline = {(a, b): period(a, b, lag) for a, b, lag in pairs}
     span = 60 if day == "sw02_254" else 3
     for tag in runs:
         for delta in (-span, span):
             shifted = list(links(day, runs, tag, delta))
-            changed = len(baseline ^ {(a, b) for a, b, _ in shifted})
+            changed = len(baseline.keys() ^ {(a, b) for a, b, _ in shifted})
             diff = counts(shifted) - counts(pairs)
             if changed or diff.any():
                 print("clock", tag, delta, "links changed", changed,
                       "change in n/before/after/late", *diff)
+            for a, b, lag in shifted:
+                if (a, b) in baseline and period(a, b, lag) != baseline[a, b]:
+                    print("  shifted", a.label(), b.label(), baseline[a, b], "to", period(a, b, lag))
 
 
 def simulate(data, screened):
@@ -181,10 +193,7 @@ def simulate(data, screened):
             draws[0] += scores[i, free[b]]
             draws[1] += scores[i, fit[b]]
             draws[2] += scores[fit[a], fit[b]]
-            delta = b.length - (a.length - lag)
-            outcome = ("before" if -600 <= delta < 0 else "early" if 0 <= delta <= 480.2
-                       else "late" if 480.2 < delta < 600 else "outside")
-            print(day, a.label(), b.label(), outcome)
+            print(day, a.label(), b.label(), period(a, b, lag))
         if not screened:
             np.testing.assert_allclose(actual, target, atol=1e-10, rtol=0)
         results[day] = (actual, draws, share)
@@ -208,11 +217,14 @@ def report(name, selected, full):
     print(name, "observed/reference", " ".join(f"{v:.4f}" for v in observed),
           "fit share", f"{share:.8g}")
     for rule, null in zip(("free", "fit B", "fit both"), draws):
-        exceed = (sos.excess(null) >= sos.excess(observed) - 1e-9).sum(axis=0)
+        scores = sos.excess(null)
+        exceed = (scores >= sos.excess(observed) - 1e-9).sum(axis=0)
         p = (exceed + 1) / (N + 1)
         print(f"  {rule:8s}", " ".join(f"{x:.6f}" for x in p), sos.verdict(p),
               "mean counts", *(f"{v:.4f}" for v in null[:, :2].mean(axis=0)))
         if full:
+            print("   shuffled contrast mean and SD", f"{scores[:, 3].mean():.4f}",
+                  f"{scores[:, 3].std():.4f}")
             print("   exceedances", *exceed, "Wilson",
                   " ".join("[%.5f,%.5f]" % wilson(k) for k in exceed))
 
