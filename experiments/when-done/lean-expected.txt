@@ -1,0 +1,11 @@
+Endpoint.lower (e c p : Rat) (he : 0 ≤ e) (hc : 0 ≤ c) : loss e c (best e c) ≤ loss e c p
+Endpoint.gap_nonneg (s : Cell) (p : Rat) : 0 ≤ gap s p
+Endpoint.split (rows : List Cell) :
+  total (fun s => cost s s.ageOnly) rows - total (fun s => cost s s.fitted) rows =
+    total (fun s => gap s s.ageOnly) rows - total (fun s => gap s s.fitted) rows
+Endpoint.floorBound (rows : List Cell) :
+  total (fun s => cost s (best s.ended s.continuing)) rows ≤ total (fun s => cost s s.fitted) rows
+'Endpoint.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Endpoint.gap_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Endpoint.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Endpoint.floorBound' depends on axioms: [propext, Classical.choice, Quot.sound]
