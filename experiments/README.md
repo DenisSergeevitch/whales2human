@@ -58485,7 +58485,8 @@ Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT da
 Put the [S19A](../SOURCES.md#s19a-retagged-deployment) table `dswp-2014-2016-retagged-maor-2025.csv` in an external folder `$D`. Python 3 standard library only; the program checks the SHA-256.
 
 ~~~sh
-python3 -I experiments/listener-foreign-type/score.py --data "$D/dswp-2014-2016-retagged-maor-2025.csv" --out experiments/listener-foreign-type/results.txt --posthoc experiments/listener-foreign-type/posthoc.txt
+python3 -I experiments/listener-foreign-type/score.py --data "$D/dswp-2014-2016-retagged-maor-2025.csv" --out experiments/listener-foreign-type/results.txt --posthoc experiments/listener-foreign-type/posthoc.txt --review experiments/listener-foreign-type/review.txt
+python3 -I experiments/listener-foreign-type/check.py --data "$D/dswp-2014-2016-retagged-maor-2025.csv" --out experiments/listener-foreign-type/check.txt
 ~~~
 
-Expect `PRIMARY: N=75 informative on 11 dates; adoptions M=1; expected E=2.176` and `FOUND: NOT PASSED`. `posthoc.txt` holds the checks added after the score. No manual step. Every S19A date has been used before, so this is exploratory.
+Expect `PRIMARY: N=75 informative on 11 dates; adoptions M=1; expected E=2.176` and `FOUND: NOT PASSED`. `posthoc.txt` holds the checks added after the score, `review.txt` those added after the branch review. `check.py` is the separately written recount. No manual step. Every S19A date has been used before, so this is exploratory.

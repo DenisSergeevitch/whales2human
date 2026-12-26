@@ -157,7 +157,8 @@ def build(rows, decoy_win=DECOY_WIN, placebo=False):
             if len(S) < 2:
                 c("uninformative: no decoy type")
                 out.append({"tag": t["tag"], "date": t["date"], "S": len(S), "x": int(t["type"] == cue["type"]),
-                            "inS": t["type"] in S, "info": False})
+                            "inS": t["type"] in S, "info": False, "new": t["type"] not in H,
+                            "t0": t["t0"], "ttype": t["type"], "ctype": cue["type"]})
                 continue
             c("informative target")
             prev_own = [r for r in lst[:i] if r["focal"] == 1]
@@ -167,7 +168,7 @@ def build(rows, decoy_win=DECOY_WIN, placebo=False):
                 "x": int(t["type"] == cue["type"]), "inS": t["type"] in S,
                 "p": (1.0 / len(S)) if t["type"] in S else 0.0,
                 "info": True, "echo": is_echo(t, cue), "gap_own": gap_own,
-                "ttype": t["type"], "ctype": cue["type"], "t0": t["t0"],
+                "ttype": t["type"], "ctype": cue["type"], "t0": t["t0"], "new": t["type"] not in H,
             })
     return out, counts
 
@@ -200,6 +201,7 @@ def main():
     ap.add_argument("--data", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--posthoc", help="post hoc checks (added after the primary score) written here")
+    ap.add_argument("--review", help="post hoc checks added after the branch review, written here")
     a = ap.parse_args()
     h = hashlib.sha256(open(a.data, "rb").read()).hexdigest()
     say(f"input sha256 {h} {'OK' if h == SHA else 'MISMATCH'}")
@@ -300,6 +302,59 @@ def main():
         f.write("\n".join(OUT) + "\n")
     if a.posthoc:
         posthoc(recs, a.posthoc)
+    if a.review:
+        review(rows, recs, a.review)
+
+
+def review(rows, recs, path):
+    """Added after the branch review (post hoc after review). Writes its own file."""
+    OUT.clear()
+    say("POST HOC AFTER REVIEW, added 2026-12-26 after the result and the review were seen")
+    inf = [r for r in recs if r["info"]]
+    ins = [r for r in inf if r["inS"]]
+    say(f"informative targets {len(inf)}; target type inside the candidate set S: {len(ins)}; "
+        f"these carry all of E; adopted among them {sum(r['x'] for r in ins)}")
+    for r in ins:
+        say(f"  {r['date']} {r['tag']} t={r['t0']:.2f} cue {r['ctype']} -> {r['ttype']} |S|={r['S']} p={r['p']:.3f} x={r['x']}")
+    say(f"informative targets whose type is neither the cue's nor any decoy's: {len(inf) - len(ins)}")
+    # chance level for the raw take-up: how often the wearer's next type is new (not in H) at all
+    new = [r for r in recs if r["new"]]
+    say(f"foreign-cue targets {len(recs)}; wearer's next type new (not in its last 5): {len(new)}; "
+        f"of these, the cue's type: {sum(r['x'] for r in new)}")
+    say("the four take-ups (date, tag, time, cue -> target, |S|, informative):")
+    for r in recs:
+        if r["x"]:
+            say(f"  {r['date']} {r['tag']} t={r['t0']:.2f} {r['ctype']} -> {r['ttype']} |S|={r['S']} {r['info']}")
+    byrec = {}
+    for r in rows:
+        byrec.setdefault(r["rec"], []).append(r)
+    for lst in byrec.values():
+        lst.sort(key=lambda r: (r["t0"], r["t1"]))
+    # P1 under the other reading of the plan: every wearer coda with >= 2 earlier wearer codas
+    alt = []
+    for lst in byrec.values():
+        for i, t in enumerate(lst):
+            if t["focal"] != 1 or t["type"] is None:
+                continue
+            hist = [x["type"] for x in lst[:i] if x["focal"] == 1 and x["type"]][-HIST_K:]
+            if len(hist) < HIST_MIN:
+                continue
+            H = set(hist)
+            later = [x for x in lst[i + 1:] if x["t0"] >= t["t1"] and x["t0"] - t["t1"] <= CUE_MAX]
+            cand = [x for x in later if x["focal"] == 0 and x["type"] and x["type"] not in H]
+            if not cand:
+                continue
+            cue = cand[0]
+            dec = {x["type"] for x in lst if x["focal"] == 0 and x["type"] and x["t0"] > cue["t0"]
+                   and x["t0"] - t["t1"] <= DECOY_WIN and x["type"] not in H and x["type"] != cue["type"]}
+            S = {cue["type"]} | dec
+            if len(S) < 2:
+                continue
+            alt.append({"info": True, "date": t["date"], "x": int(t["type"] == cue["type"]),
+                        "p": (1.0 / len(S)) if t["type"] in S else 0.0})
+    summary("P1 other reading (all wearer codas with >= 2 earlier wearer codas)", alt)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("\n".join(OUT) + "\n")
 
 
 def clopper_upper(k, n, alpha=0.05):

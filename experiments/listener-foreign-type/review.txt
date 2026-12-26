@@ -1,0 +1,16 @@
+POST HOC AFTER REVIEW, added 2026-12-26 after the result and the review were seen
+informative targets 75; target type inside the candidate set S: 6; these carry all of E; adopted among them 1
+  2015-03-02 sw061b t=7319.23 cue 10R -> 7D2 |S|=2 p=0.500 x=0
+  2015-03-02 sw061b t=14531.94 cue 4R2 -> 6i |S|=5 p=0.200 x=0
+  2015-03-02 sw061b t=14765.92 cue 4R2 -> 10i |S|=2 p=0.500 x=0
+  2015-03-02 sw061b t=14787.95 cue 4R2 -> 1+1+3 |S|=3 p=0.333 x=0
+  2015-03-19 sw078a t=3330.19 cue 10R -> 8R |S|=7 p=0.143 x=0
+  2015-04-10 sw100b t=10056.67 cue 1+1+3 -> 1+1+3 |S|=2 p=0.500 x=1
+informative targets whose type is neither the cue's nor any decoy's: 69
+foreign-cue targets 162; wearer's next type new (not in its last 5): 24; of these, the cue's type: 4
+the four take-ups (date, tag, time, cue -> target, |S|, informative):
+  2015-03-31 sw090a t=612.80 5R2 -> 5R2 |S|=1 False
+  2015-04-10 sw100b t=199.58 5R1 -> 5R1 |S|=1 False
+  2015-04-10 sw100b t=10056.67 1+1+3 -> 1+1+3 |S|=2 True
+  2014-04-29 sw119a t=2903.52 1+1+3 -> 1+1+3 |S|=1 False
+P1 other reading (all wearer codas with >= 2 earlier wearer codas): N=182 informative on 12 dates; adoptions M=7; expected E=6.226; M-E=+0.774; exact one-sided p=0.4362
