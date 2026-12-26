@@ -5,6 +5,7 @@ review   recounts the bound proposed by @abarsegov on #3430
 support  prints coverage and power only, never the expected share
 score    runs the comparison frozen in periods.md
 swap     runs the second control added there after the first score
+backwards runs the third control, the same staggers in reversed time
 """
 
 import random
@@ -210,8 +211,63 @@ def swap(name, v):
     print("  " + ", ".join(f"{d} {n[d]} {100 * g:+.0f}" for d, g in daily.items()))
 
 
+def centres(clips):
+    """Waits after and before each stagger of the mirror test."""
+    seqs = {clip[0].rec: clip for clip in clips if clip}
+    for rec, ia, ib in s["mirror"](clips):
+        a, b = (next(v for v in seqs[rec] if v.i == i) for i in (ia, ib))
+        waits = []
+        for m in (a, b):
+            times = [v.t for v in seqs[rec] if v.who == m.who]
+            waits.append(
+                (
+                    min(t for t in times if t > m.t) - m.t,
+                    m.t - max(t for t in times if t < m.t),
+                )
+            )
+        (after_a, before_a), (after_b, before_b) = waits
+        d = b.t - a.t
+        # Backwards B comes first, so its earlier wait takes the place of A's.
+        yield rec[:6], d, (after_a, after_b), (before_b, before_a)
+
+
+def backwards(name, clips):
+    rows = list(centres(clips))
+
+    def fair(d, w):
+        return w[1] > d + WAIT and w[0] <= LAST
+
+    def turn(d, w):
+        x = w[0] - w[1]
+        return int(0 < x < 2 * d) - int(0 < -x < 2 * d)
+
+    kept = [r for r in rows if fair(r[1], r[2]) and fair(r[1], r[3])]
+    if not kept:
+        print(name, "no centre")
+        return
+    size = defaultdict(int)
+    for r in kept:
+        size[r[0]] += 1
+    w = [100 / (len(size) * size[r[0]]) for r in kept]
+    after = [turn(r[1], r[2]) for r in kept]
+    before = [turn(r[1], r[3]) for r in kept]
+    diff = [k * (x - y) for k, x, y in zip(w, after, before, strict=True)]
+    rng = random.Random(3430)
+    sims = [sum(x if rng.random() < 0.5 else -x for x in diff) for _ in range(DRAWS)]
+    p = (1 + sum(x >= sum(diff) - 1e-9 for x in sims)) / (1 + DRAWS)
+    print(
+        name,
+        f"centres {len(kept)} of {len(rows)} on {len(size)} dates",
+        f"| after {after.count(1)} against {after.count(-1)},",
+        f"before {before.count(1)} against {before.count(-1)}",
+        f"| by date after {sum(k * x for k, x in zip(w, after, strict=True)):+.1f}",
+        f"before {sum(k * x for k, x in zip(w, before, strict=True)):+.1f}",
+        f"difference {sum(diff):+.1f} p {p:.4f}",
+    )
+
+
 def run(root):
-    for mode in ("review", "support", "score", "swap"):
+    for mode in ("review", "support", "score", "swap", "backwards"):
         print("---", mode)
         main(mode, root)
 
@@ -220,6 +276,9 @@ def main(mode, root):
     panels = s["api"]["data"](Path(root))
     for name, clips in panels.items():
         if not clips:
+            continue
+        if mode == "backwards":
+            backwards(name, clips)
             continue
         for tag, space in [("", False), (" disjoint", True)]:
             v = cases(clips, space)

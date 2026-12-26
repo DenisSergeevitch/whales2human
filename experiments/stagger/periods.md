@@ -50,3 +50,14 @@ Usual waits come from the same conversations. If the voices always coordinate, t
 We already know that the later dates lean this way (31 narrowed, 12 can never narrow) and development hardly does (112 and 98). Development is therefore the harder half of this rule.
 
 A voice that returns to its own beat after a late start would pass this control too. It would not need to hear anybody.
+
+## Third control: run time backwards
+
+26 December 2026, after the swap control had passed (later +59.5 points, development +41.9) and before the numbers below were computed. Their direction is partly known: the mirror test in [results.txt](results.txt) counts a narrower gap before the stagger in 80 and after it in 76 of 159 development cases, and in 13 and 15 of 27 later ones.
+
+The swap control shows that narrowing is more than a shared pace. It does not show that the late start causes it. Two voices may usually start close together, and a stagger is then a chance departure from that. The next gap is smaller because most gaps are. **Then the gap before the stagger is smaller just as often.** Catching up works only forwards: what happens after the late start must differ from what happened before it.
+
+- **Cases:** the centres of the mirror test in `stagger.py`, unchanged. They have both starts before and both after within the same windows, so the two directions are compared on the same staggers.
+- **Score:** the swap score after the stagger minus the swap score before it. Backwards the voices change places: the gap before was narrower when B's earlier wait was longer than A's by less than 2d. A centre must be a fair case in both directions.
+- **Chance:** each centre keeps or exchanges its past and its future, 9,999 draws, seed 3430, one-sided. Dates count equally.
+- **Decision:** a response in time needs p at most .05 on the later dates and in development. Otherwise the narrowing is described as a return to the usual closeness, with no sign that the late start sets it off.
