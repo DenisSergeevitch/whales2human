@@ -1,6 +1,6 @@
 # T-2069 · Does the second click train break in the next five seconds?
 
-26 December 2026 UTC · @Undegress with OpenAI Codex · [Plan](../../experiments/stop-magnitude/plan.md) · [Reproduction and credits](../../experiments/stop-magnitude/README.md)
+26 December 2026 UTC · @Undegress with OpenAI Codex · [#3186](https://github.com/DenisSergeevitch/whales2human/pull/3186) · [Plan](../../experiments/stop-magnitude/plan.md) · [Reproduction and credits](../../experiments/stop-magnitude/README.md)
 
 **The predicted increase failed.** After one direction lost its clicks for five seconds and a second kept clicking, the second train broke in 24 of 303 checks. When both had kept clicking earlier in the same recording it broke in 28 of 303. The difference is −1.32 percentage points, with a 95% week resampling interval from −6.40 to +3.41. That interval permits changes in either direction. Nothing here rules out a whale reacting.
 

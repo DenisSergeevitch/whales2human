@@ -2,7 +2,7 @@
 
 [Finding and limitations](../../theories/failed/after-clicks-stop.md) · [Plan](plan.md) · [Post-score timing check](immediate-plan.md)
 
-**Owner** @Undegress, 26 December 2026 UTC. OpenAI Codex selected the test, wrote and ran both implementations and prepared the report. One analyst with two calculations, no independent observer. The local plan at `133360f` preceded the score at `171fd9a`. [The first outputs](results/summary.json) were preserved at `7748d81`. The timing diagnostic was planned at `70f0d4d` after inspecting those scores. Passing click level through the reader for that diagnostic left all five original outputs byte-identical. No public preregistration or unseen recording is claimed.
+**Owner** @Undegress · [#3186](https://github.com/DenisSergeevitch/whales2human/pull/3186) · 26 December 2026 UTC. OpenAI Codex selected the test, wrote and ran both implementations and prepared the report. One analyst with two calculations, no independent observer. The local plan at [`133360f`](https://github.com/Undegress/whales2human/commit/133360fd4bbae6c9a7a1d925fa98162a888e12d2) preceded the score at [`171fd9a`](https://github.com/Undegress/whales2human/commit/171fd9a59730b1d22a8592b3e020d826b474d258). [The first outputs](results/summary.json) were preserved at [`7748d81`](https://github.com/Undegress/whales2human/commit/7748d812979156a19231c1412dcab11da1ab426b). The timing diagnostic was planned at [`70f0d4d`](https://github.com/Undegress/whales2human/commit/70f0d4dc89ad28e1e68f4c53ee140eeb15e55278) after inspecting those scores. Passing click level through the reader for that diagnostic left all five original outputs byte-identical. No public preregistration or unseen recording is claimed.
 
 ## Data
 
