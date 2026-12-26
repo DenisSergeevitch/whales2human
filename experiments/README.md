@@ -1,4 +1,6 @@
 # Reproduce the findings
+[T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
+
 
 
 [T-2907 · Late rest clock at the record edge](../theories/current/rest-clock-edge.md#replay) · [Plan](recheck-rest-clock-edge/plan.md) · [Score](recheck-rest-clock-edge/score.txt) · [Recount](recheck-rest-clock-edge/check.txt). Use the pinned S429C click file. Expect 445/5,914 versus 445–455/6,298 and +3.53 points across artificial cuts. With `--all-unexposed`, expect 445–460/6,527 and +3.79 points. [Expanded recount](recheck-rest-clock-edge/all-check.txt).
@@ -55152,6 +55154,33 @@ python3 -I $E/split_rerun.py memory-or-dive/score.py "$D/retag.csv" "$D/S06" --s
 
 Expect agreements of 0.520, 0.519 and 0.317 and a share of +1.00 from both programs, for tempo 0.239, 0.214 and 0.611 ([plan](setting-dive/plan-tempo.md)). `tempo_after.py` shows why the tempo result is not believed. `split_rerun.py` runs older programs with one kind split. Each run takes less than a minute, the last about two.
 
+## Listed types
+
+[Page](listed-types/README.md) · [Plan](listed-types/plan.md) · [Saved output](listed-types/results/)
+
+NumPy. Inputs: `retag.csv` of [S19A](../SOURCES.md#s19a-retagged-deployment) and the dialogue table of [S01](../SOURCES.md#s01-dominica-dialogues). The programs refuse other files.
+
+```sh
+E=experiments/listed-types
+C="$D/S01/sperm-whale-dialogues.csv"
+for L in guy_coda_type decision_tree_coda_type; do
+  python3 -I $E/rerun.py $L "$D/retag.csv" agreement_scale.py --dialogues "$C"
+  python3 -I $E/rerun.py $L "$D/retag.csv" joint_switch.py --dialogues "$C"
+  python3 -I $E/rerun.py $L "$D/retag.csv" call_memory.py --dialogues "$C" --turns 400
+done
+python3 -I $E/rerun.py guy_coda_type "$D/retag.csv" joint_switch.py --dialogues "$C" --two-voices
+for p in agreement_scale joint_switch call_memory; do python3 -I $E/rerun_check.py "$D/retag.csv" ${p}_check.py "$C"; done
+# types and caller numbers mended together
+for t in setting switch memory arrow; do for r in file numbers talk; do python3 -I $E/both.py "$C" "$D/retag.csv" $t $r; done; done
+for t in switch arrow; do for r in numbers talk; do python3 -I $E/both.py "$C" "$D/retag.csv" $t $r rule; done; done
+python3 -I $E/both.py "$C" "$D/retag.csv" memory numbers rule
+for r in numbers talk; do python3 -I $E/both.py "$C" "$D/retag.csv" switch $r --draws 40; done
+python3 -I $E/arrow_after.py "$C" "$D/retag.csv"
+for p in agreement_scale joint_switch call_memory arrow; do python3 -I $E/both_check.py "$D/retag.csv" "$C" $p; done
+```
+
+Expect a moment over episode of -0.003, P2 of +0.0831 and a joint change of -0.043. With both repairs (`numbers`) expect -0.003, P2 of +0.1041, a joint change of +0.050 with p 0.0400 and 58.7% for `arrow`. For P4 of `call_memory.py` expect p 0.0125 with the first list, 0.0349 with the second, 0.0100 with `numbers` and 0.0324 with `talk`. `memory-first.txt` and `memory-second.txt` are the first runs with 100 rotations. Each run takes about a minute or less, `call_memory` with 400 rotations two to four.
+
 ## Memory or dive
 
 [T-2265](../theories/failed/memory-or-dive.md) · [Plan](memory-or-dive/plan.md) · NumPy and SciPy, pandas for the second program. Inputs: the [S19A](../SOURCES.md#s19a-retagged-deployment) table and 22 files of [S06](../SOURCES.md#s06-depth-and-posture), [hashes](memory-or-dive/S06.sha256).
@@ -58608,6 +58637,17 @@ Expect 213 old and 199 same-window positives across 5,618 windows, and paired cl
 ## T-2899 Exact chance for paired dive endings
 
 [Plan](recheck-beyond-clocks-exact-deal/plan.md) · [Results and replay](../theories/current/beyond-clocks-exact-deal.md#replay-and-credit). Exact conditional expectations and a paired swap check on the published Gulf of California dive table.
+
+## T-2818 Calibration of isolated wearer-joining comparisons
+
+[Result](../theories/current/wearer-join-isolation.md) · [Frozen plan](recheck-wearer-join-isolation/plan.md) · [Per-world aggregates](recheck-wearer-join-isolation/results.json)
+
+The original replay gives 930 guarded wearer starts and lag/lead ratios of 1.556 under the symmetric guards and 1.088 after isolating controls. The paired calibration gives 62/64 valid worlds, 62/64 positive increments after count matching and 0/64 with attenuation above the frozen quarter-increment threshold. Use Python 3.11+ and NumPy. These commands check both external file digests. The checker can take a saved scorer JSON via `--score` to avoid rerunning the primary fit before reconstructing the panels.
+
+```sh
+python -I experiments/recheck-wearer-join-isolation/score.py PATH/retag.csv PATH/DominicaCodas.csv
+python -I experiments/recheck-wearer-join-isolation/check.py PATH/retag.csv PATH/DominicaCodas.csv
+```
 
 ## T-2805 Chance summary
 
