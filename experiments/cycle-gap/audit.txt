@@ -1,0 +1,76 @@
+S19A
+identical decisions and labels 879 retained 720
+first N next return (143, 83, 84) (10, 2, 6)
+last (hindsight) N next return (142, 88, 88) (11, 5, 8)
+joint states 320 next / return / return but not next -43.79001 to -8.04196 | -7.42638 to 21.25874 | 15.95745 to 55.55556
+joint states 24 next / return / return but not next -49.26471 to -16.16162 | 0.73529 to 17.17172 | 22.22222 to 62.50000
+joint states 24 next / return / return but not next -28.70370 to 42.72727 | -28.70370 to 41.81818 | -0.92593 to 0.00000
+equal dates -38.98420 to 13.28283 | -13.98420 to 29.49495 | 10.64815 to 31.25000
+three slots, X line, new, previous B unfinished, first other, B next, after ignoring C, return
+  1351 1 1 C 0 1 1
+  1354 0 1 C 0 1 1
+  1357 0 0 B 1 1 1
+  1359 0 1 other 0 0 1
+  1370 0 1 other 0 0 1
+  1383 0 0 C 0 0 0
+  1390 1 0 other 0 0 0
+  1398 1 0 none 0 0 0
+  1779 1 1 X 0 0 0
+  1792 0 0 B 1 1 1
+{'N': 10, 'during': 5, 'next': 2, 'revised': 4, 'returned': 6}
+new (4, 0, 1) gain 0.286900
+repeat (6, 2, 5) gain -0.152500
+all three-slot next wins: X line, first X line, support, wait, forecast, absolute error
+  1352 1351 4 0.420200 0.496600 0.076400
+  1355 1354 0 0.012600 2.000000 1.987400
+  1357 1357 4 0.253700 0.469200 0.215500
+  example X line, arm, B line, elapsed and uncapped remaining 1395 2 1397 0.020500 5.175000
+  1396 1395 3 0.423000 3.427500 3.004500
+  example X line, arm, B line, elapsed and uncapped remaining 1396 3 1397 4.772500 0.423000
+  1792 1792 5 0.254800 0.713400 0.458600
+leave out a block: block count 19
+  lost date dropping block containing X line 1342
+  lost date dropping block containing X line 1749
+  gain3 or lost date to number of omissions {'-0.017788': 17, 'lost date': 2}
+Common dates retaining fallback N 490
+  equal dates 5 0.815291 1.658752 0.843712 0.019526 -0.005319 0.024845 -0.005638 -0.000318 0.040146
+Common dates with support N 428
+  equal dates 5 0.637844 1.656700 0.671460 -0.057313 -0.024719 -0.032594 -0.082814 -0.058095 -0.019998
+S01
+identical decisions and labels 853 retained 698
+first N next return (144, 82, 85) (10, 2, 6)
+last (hindsight) N next return (143, 89, 89) (11, 5, 8)
+joint states 640 next / return / return but not next -44.05594 to -6.94444 | -7.69231 to 20.97222 | 14.55399 to 55.55556
+joint states 48 next / return / return but not next -49.26471 to -13.13131 | 0.73529 to 17.17172 | 19.19192 to 62.50000
+joint states 36 next / return / return but not next -29.05199 to 43.24324 | -29.05199 to 41.44144 | -1.83486 to 0.00000
+equal dates -39.15835 to 15.05597 | -14.15835 to 29.30658 | 8.67853 to 31.25000
+three slots, X line, new, previous B unfinished, first other, B next, after ignoring C, return
+  1367 1 1 C 0 1 1
+  1370 0 1 C 0 1 1
+  1373 0 0 B 1 1 1
+  1375 0 1 other 0 0 1
+  1386 0 1 other 0 0 1
+  1400 0 0 C 0 0 0
+  1407 1 0 other 0 0 0
+  1415 1 0 none 0 0 0
+  1809 1 1 X 0 0 0
+  1822 0 0 B 1 1 1
+{'N': 10, 'during': 5, 'next': 2, 'revised': 4, 'returned': 6}
+new (4, 0, 1) gain 0.286900
+repeat (6, 2, 5) gain -0.152500
+all three-slot next wins: X line, first X line, support, wait, forecast, absolute error
+  1368 1367 4 0.420200 0.496600 0.076400
+  1371 1370 0 0.012600 2.000000 1.987400
+  1373 1373 4 0.253700 0.469200 0.215500
+  example X line, arm, B line, elapsed and uncapped remaining 1412 2 1414 0.020500 5.175000
+  1413 1412 3 0.423000 3.427500 3.004500
+  example X line, arm, B line, elapsed and uncapped remaining 1413 3 1414 4.772500 0.423000
+  1822 1822 5 0.254800 0.713400 0.458600
+leave out a block: block count 19
+  lost date dropping block containing X line 1357
+  lost date dropping block containing X line 1777
+  gain3 or lost date to number of omissions {'-0.017788': 17, 'lost date': 2}
+Common dates retaining fallback N 550
+  equal dates 5 0.811908 1.622102 0.832547 0.012415 -0.024846 0.037260 -0.009808 0.015038 0.052542
+Common dates with support N 494
+  equal dates 5 0.687689 1.623193 0.711439 -0.056262 -0.036777 -0.019484 -0.078484 -0.041707 -0.006765

@@ -1,0 +1,16 @@
+The published program with the shape, vertical and lean of @lemonleks (recorders.csv and moved.csv of ../upright in #3016), corrected kinds of days
+
+2017-2018 and 2019-2020: sure 27 days, 81% of the weight, open 9 days, 12% of the weight, doubtful 11 days, 7% of the weight
+  all days                 +0.182 (+0.076 to +0.356), widened +0.045 to +0.408, 47 days
+  without doubtful days    +0.100 (+0.027 to +0.212), widened +0.003 to +0.248, 36 days, as low after random days 0.002
+  doubtful days alone      +1.275 (+0.448 to +2.107), widened -0.095 to +2.653, 11 days
+  the published program on the kept days alone: +0.105 (+0.029 to +0.228), 755 pairs on 36 days
+  second whale three days away or more: -0.001, 95% of draws below +0.067, interval on average -0.095 to +0.095
+  second whale 0.2 to 1.5 hours away: +0.058, 95% of draws below +0.104, interval on average -0.020 to +0.147
+2018-2019: sure 26 days, 78% of the weight, open 1 days, 0% of the weight, doubtful 9 days, 22% of the weight
+  all days                 +0.160 (+0.071 to +0.288), widened +0.047 to +0.323, 36 days
+  without doubtful days    +0.135 (+0.049 to +0.243), widened +0.022 to +0.278, 27 days, as low after random days 0.195
+  doubtful days alone      +0.251 (+0.041 to +0.970), widened -0.146 to +1.605, 9 days
+  the published program on the kept days alone: +0.134 (+0.052 to +0.240), 724 pairs on 27 days
+  second whale three days away or more: +0.002, 95% of draws below +0.071, interval on average -0.083 to +0.089
+  second whale 0.2 to 1.5 hours away: +0.028, 95% of draws below +0.086, interval on average -0.055 to +0.121

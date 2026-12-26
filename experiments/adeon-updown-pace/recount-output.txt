@@ -1,0 +1,6 @@
+tracks 1622 (down 625, up 169, level 828) on 128 station-days
+delta +0.0022 (-0.0315 to +0.0438), K* 0.1, decoys mean +0.0012 sd 0.0149 p 0.8816
+left out -0.0120 to +0.0079; above 600 m -0.0052 (-0.0509 to +0.0508); forecast gain -0.3258%
+verdict REFUTED, above 600 m REFUTED
+compared 40 exact values, 56 numbers (largest difference 4.89e-16) and 129 rows of days.csv
+PASS

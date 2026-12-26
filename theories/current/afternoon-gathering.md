@@ -137,3 +137,7 @@ Photographs or notes from other years with **four or more adults and blocks of t
 ## Sources
 
 Photographs: **Christine M. Konrad, Timothy R. Frasier, Hal Whitehead, Shane Gero** and the Dominica Sperm Whale Project ([S1645B](../../SOURCES.md#s1645b-dominica-sighting-records), CC0). Galápagos 2023: **Ana Eguiguren, Luke Rendell, Elizabeth Zwamborn, Isabel Fernandez-McAuley, Hal Whitehead** ([S1645E](../../SOURCES.md#s1645e-galapagos-group-behaviour), CC BY-NC-SA 4.0, no rows published). Earlier work on the hour of the day: **Hal Whitehead and Linda Weilgart** 1991, **Hal Whitehead** 1999, **Marina Milligan** 2013 ([S2543A](../../SOURCES.md#s2543a-gathering-by-hour-of-day)).
+
+## Follow-up with same-window counts
+
+[T-3095](afternoon-cluster-evidence.md) compared the whole-cluster assignment with counts recorded inside each 20-minute window. The 16:30 versus 07:30 odds ratios were 2.79 and 3.06, respectively (old-to-same-window ratio 0.913, 0.828–1.017). The positive contrast persisted with contemporaneous evidence. Windows without a qualifying photograph leave whale state unknown.

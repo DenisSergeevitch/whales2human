@@ -57,6 +57,8 @@ The plan asked for p below .05 and for two stricter tests by days. **All three f
 
 The published control took strangers from any other day at any hour, and they score about 0 (-0.01 with our tracks). It could not see this rival. The author had looked another way: whales of different days at the same phase of the daily tide (23.93 hours) gave -0.01 in this season and +0.10 (p .01) in 2017-2018, so that daily tides [are not ruled out](../theories/failed/tide-carries-whales.md) there. For depth and pace the clock was tested directly. That test pools all days. Ours asks about days 3 to 15 apart.
 
+> **Later, for a habit that is the same every year: not the main cause.** Laid on one compass, whales of *other years* at the same hour do not go the same way: 0.00 (−0.03 to 0.04) beside +0.23 for two whales of one recording ([page](way-of-the-place.md), 26 December 2026). What our test left undecided, days 3 to 15 apart in 2019-2020, stays undecided. By velocity on the tracks of that page there is no sign of a likeness, +0.02 (−0.16 to 0.30) beside +0.14 for two whales of one recording in that season ([output](../experiments/place-hour/near-days.txt)).
+
 **Our test is close to one comparison of two days.** 26 June and 6 July 2020 carry 71% of its weight, and each is the other's largest source of strangers.
 
 Looked at after the score: the likeness of same-hour strangers within 15 days is itself uncertain (+0.19, -0.18 to +0.30). It is gone for strangers more than 15 days away, so a fixed daily habit of the place is not what we see. It could be chance on few days.

@@ -1,0 +1,5 @@
+habit   0% of the common way: HABIT 0%, NOT THE MAIN CAUSE 100%, UNDECIDED 0%; company +0.29 +- 0.05, strangers -0.00 +- 0.01
+habit  25% of the common way: HABIT 60%, NOT THE MAIN CAUSE 36%, UNDECIDED 5%; company +0.29 +- 0.06, strangers +0.07 +- 0.04
+habit  50% of the common way: HABIT 98%, NOT THE MAIN CAUSE 2%, UNDECIDED 0%; company +0.29 +- 0.09, strangers +0.15 +- 0.09
+habit  75% of the common way: HABIT 100%, NOT THE MAIN CAUSE 0%, UNDECIDED 0%; company +0.29 +- 0.11, strangers +0.21 +- 0.11
+habit 100% of the common way: HABIT 100%, NOT THE MAIN CAUSE 0%, UNDECIDED 0%; company +0.30 +- 0.16, strangers +0.29 +- 0.16

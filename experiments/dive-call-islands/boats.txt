@@ -1,0 +1,67 @@
+MAIN boats, Dominica, to 2017
+  old     9 days, five-click 1002, badge 692, exact 4 on 2 days (0.006 per badge)
+  modern 28 days, five-click 2160, badge 1009, exact 444 on 19 days (0.440 per badge)
+  shuffled days: rate as low p 0.0004, days with one as few p 0.0216
+named whales three or fewer left out
+  old     9 days, five-click 1002, badge 692, exact 4 on 2 days (0.006 per badge)
+  modern 11 days, five-click 803, badge 459, exact 81 on 5 days (0.176 per badge)
+  shuffled days: rate as low p 0.0204, days with one as few p 0.2807
+only recordings with no name at all
+  old     9 days, five-click 1002, badge 692, exact 4 on 2 days (0.006 per badge)
+  modern  3 days, five-click 224, badge 105, exact 10 on 1 days (0.095 per badge)
+  shuffled days: rate as low p 0.1075, days with one as few p 0.6164
+all modern, tags and later years in
+  old     9 days, five-click 1002, badge 692, exact 4 on 2 days (0.006 per badge)
+  modern 55 days, five-click 6349, badge 3656, exact 976 on 37 days (0.267 per badge)
+  shuffled days: rate as low p 0.0002, days with one as few p 0.0152
+
+modern boat days
+           five   e    b     Y
+day                           
+2005-1-23   110  18   64  2005
+2005-2-1     30   0   27  2005
+2005-2-3     54   0   30  2005
+2007-2-15    39   6   19  2007
+2008-3-20    63  27   23  2008
+2008-3-27    27   3   13  2008
+2008-4-19   185  11  110  2008
+2008-4-25   100   0   12  2008
+2008-5-3     89  20   35  2008
+2008-5-4     71   0   62  2008
+2009-1-31    99  10   63  2009
+2009-2-5     17   0   13  2009
+2009-3-23    27  16   10  2009
+2010-1-16    24   0   14  2010
+2010-1-20    42   0   18  2010
+2010-1-26   152  63   35  2010
+2010-2-11    98  46   15  2010
+2010-2-12    81   7   52  2010
+2010-2-3    189  74   84  2010
+2010-2-6    149  18   98  2010
+2010-3-17    22   0   12  2010
+2010-3-30    30   7   11  2010
+2010-3-4    164   7   87  2010
+2010-4-1     34   4   10  2010
+2010-4-14    35  19   13  2010
+2010-4-15    56  29   16  2010
+2010-4-2    137  59   33  2010
+2015-3-31    36   0   30  2015
+
+names read from a sample
+                                                           REC  nm
+6483                                DOM_20120603_120034_edited   0
+5484                    2010-DOM20100312_0005-TERKA-TURNER-TIP   3
+2654                   2008-DOM20080410_191502-RAUCOUS-ROUTINE   1
+3755               2010-LR20100124_0005_processed441-KNIFE-CAN   2
+3464                                             2009Feb01-000   0
+6057                                      2011MAR05-000_edited   0
+5355             DOM20100304_0007_processed-TT-FIN-TWE-ENG-MYS   4
+2574                     2008-DOM20080325_172623-RITA-ROSALITA   2
+6435                                DOM_20120603_113018_edited   0
+5028       2010-DOM20100228_0004-ROUNDER-ATW-SLBC-LADYO-LOCALF   5
+2472             2008-DOM20080321_144847-DISTINCT-DRIFTER-DROP   3
+2308  2005-02180206_processedSTEREO441-TT-THB-MAYBE_MYS-1AUNID   2
+5047       2010-DOM20100228_0011-ATW-SLBC-ROUNDER-LADYO-LOCALF   5
+3259                                    2008-MAY03-015-OED-LAI   2
+
+old, all places: exact 7 mirror 6 shuffled mean 4.6625 p 0.15992003998001

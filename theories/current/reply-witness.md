@@ -234,3 +234,5 @@ histories, links and folds. Compare null and planted effects through
 the full original decision rule before interpreting a failure as a
 bound on response. This audit establishes no new listener response,
 absence of response or translation.
+
+The [T-3083 follow-up](coherent-floor-delay.md) attempted this for T-255 by postponing marked onsets. Eight targets could be moved on the original timeline, but there were zero matches to equally large control shifts. The frozen calibration therefore had no positive dose.

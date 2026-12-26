@@ -1,0 +1,20 @@
+1. INTERVAL AGAINST ALONE, tracks of added whales. Median and counts: every track the same. Shares of the tracks: each track has the weight of its mix, 1 / (mixes of that added recording in the group), so an added recording found in more of its mixes counts more. Percent: interval / own - 1. Log: difference of the natural logarithm, as score3.py printed it
+  others 0    1251 tracks, median +0.91% | percent: over 2% 55.4%, (for comparison, not used: 56.5% if each of the 181 added recordings with a track counts the same), over 10% 8.7%, 33 shorter 76 longer | log: over .02 55.3%, over .10 8.8%, 35 shorter 75 longer
+  others 1    1582 tracks, median +0.99% | percent: over 2% 55.7%, (for comparison, not used: 56.8% if each of the 183 added recordings with a track counts the same), over 10% 8.2%, 42 shorter 86 longer | log: over .02 55.3%, over .10 7.9%, 45 shorter 80 longer
+  others 2-3  1905 tracks, median +1.12% | percent: over 2% 58.6%, (for comparison, not used: 59.9% if each of the 186 added recordings with a track counts the same), over 10% 8.3%, 44 shorter 115 longer | log: over .02 58.4%, over .10 8.1%, 53 shorter 103 longer
+  others 4-8  1215 tracks, median +1.44% | percent: over 2% 62.1%, (for comparison, not used: 64.1% if each of the 165 added recordings with a track counts the same), over 10% 12.1%, 40 shorter 92 longer | log: over .02 61.8%, over .10 11.5%, 41 shorter 83 longer
+2. GROUPS WEIGHTED AS IN THE PAGE'S TABLE (2,442, 1,808, 2,260, 1,650 whales)
+  score3.py, both slopes with the weight of the mixes: -2.15%; the first with the weight of the tracks scored (critic): -2.10%
+3. LEVEL ABOVE THE NOISE of the added whales (snr, median), faster and slower half
+  AMAR384, 113 whales: split at the median of both recorders 0.59155 s: faster 15.70, slower 16.75 dB; split at its own median 0.57112 s: faster 15.70, slower 16.30 dB;
+  AMAR705, 81 whales: split at the median of both recorders 0.59155 s: faster 15.70, slower 16.70 dB; split at its own median 0.61856 s: faster 15.70, slower 16.80 dB;
+4. DIRECTIONS
+  81 of 7268 mixes with whales in the published table of the host, but none counted there by my run: no direction, weight left as it is; 4 hosts
+5. CROWDS OF SINGLE RECORDINGS (exactly one whale counted, an even one): how many hold two recordings of one day
+  lot: others 0: 0 of 369, others 1: 232 of 2196, others 2-3: 470 of 1260, others 4-7: 539 of 660
+  close: others 0: 0 of 369, others 1: 387 of 2196, others 2-3: 651 of 1260, others 4-7: 602 of 660
+  days of the 194 added recordings: 94
+6. COUNTED WHALES WITH A NEIGHBOUR UNDER 10 DEGREES AWAY: whales of one real recording (pace-development.csv, both recorders), crowds of single recordings; every counted whale the same
+  2 whales: real 30.7% of 814 | lot 7.2% | close 24.4%
+  3 to 4 whales: real 37.7% of 1413 | lot 19.7% | close 46.3%
+  5 to 8 whales: real 43.1% of 1017 | lot 34.7% | close 64.6%

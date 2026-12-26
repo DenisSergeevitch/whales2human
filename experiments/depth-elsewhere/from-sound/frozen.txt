@@ -1,0 +1,13 @@
+Frozen 2026-12-25 01:49:11 UTC, before any sample recording was opened.
+Constants: as in the programs with these checksums. Floor depth 790 m (sav), 460 m (wil), sound 1500 m/s.
+Entry of a whale of mine: 40 clicks with echo or more over 90 s or more, depth 150 m or more, distance 4 km or less, and 'sure'. Shorter ones (25 clicks, 40 s) and unsure ones are kept apart and only used to say whether a table whale was heard.
+cf78fd238a1642a95b4608ba66c2e88254abb111ad06aace0184b3d4824844e5  plan.md
+e6cbf22f81fff41a8cad13e8fd98aa1bb6059dd68e885caff02e2bce190e256e  draw.py
+e664c12c72ed7d6d96d622ff11ed05e0462c7854e762a1a9914cad976a66b127  sample.csv
+10dc23f9a0c69bbebe730acea15f5c48b929da9381703342503aed13c09a75cd  sample-files.csv
+bf4df8151d7db488dd6593e30a849fe96c64c831df9c585b60708d2c4680a5f4  clicks.py
+fd09a04b4647253daa77ed633a94a0a85566d0cebb47db8d72119c1135bf9359  track.py
+669fad5562eae9d47551cdac397903514bae0c0b84a9b941199fc66fd4372a94  calib.py
+570966897a8a32864965f00f19454835732f02ac557766f2365a56b7b8feddd6  score.py
+2026-12-25 02:10 UTC first comparison with the table (first-run.txt)
+2026-12-25 02:34:24 UTC: both runs from the text closed (first-run.txt, second-run.txt). From here on definitions are looked up in elsewhere.py and README.

@@ -1,0 +1,185 @@
+$ heading_turn.py S06 --plan
+10 min: 658 moments every 300 s {'sw14_119a-b': 123, 'sw15_061b-c': 73, 'sw15_078a-b': 55, 'sw15_078a-c': 46, 'sw15_078b-c': 46, 'sw15_090a-b': 113, 'sw15_091a-b': 111, 'sw16_133a-b': 91} own weights [0.45 0.35]
+  5 min, whales of different dates: shared 0% found in 4%, shared 5% found in 68%, shared 10% found in 98%, shared 20% found in 100%
+  10 min, whales of different dates: shared 0% found in 4%, shared 5% found in 48%, shared 10% found in 94%, shared 20% found in 100%
+  20 min, whales of different dates: shared 0% found in 6%, shared 5% found in 42%, shared 10% found in 75%, shared 20% found in 99%
+  30 min, whales of different dates: shared 0% found in 11%, shared 5% found in 36%, shared 10% found in 72%, shared 20% found in 98%
+  60 min, whales of different dates: shared 0% found in 27%, shared 5% found in 42%, shared 10% found in 60%, shared 20% found in 88%
+
+$ heading_turn.py S06 --extra
+10 min: 658 moments every 300 s {'sw14_119a-b': 123, 'sw15_061b-c': 73, 'sw15_078a-b': 55, 'sw15_078a-c': 46, 'sw15_078b-c': 46, 'sw15_090a-b': 113, 'sw15_091a-b': 111, 'sw16_133a-b': 91} own weights [0.45 0.35]
+  agreement +0.093, by chance +0.007 (to +0.061), p 0.0049 -> they change together
+by the length of the window
+    1 min: -0.003, by chance +0.020 (to +0.062), p 0.8130, 718 moments
+    2 min: +0.042, by chance +0.011 (to +0.049), p 0.1025, 711 moments
+    5 min: +0.035, by chance +0.010 (to +0.052), p 0.1640, 690 moments
+   10 min: +0.093, by chance +0.006 (to +0.061), p 0.0035, 658 moments
+   20 min: +0.155, by chance +0.003 (to +0.078), p 0.0005, 594 moments
+   30 min: +0.169, by chance -0.054 (to +0.036), p 0.0005, 530 moments
+   60 min: +0.082, by chance +0.037 (to +0.191), p 0.3340, 278 moments
+by pair, 10 min
+  sw14_119a-b: -0.22, by chance -0.02 (to +0.10), p 0.990, 123 moments
+  sw15_061b-c: +0.48, by chance -0.01 (to +0.17), p 0.001, 73 moments
+  sw15_078a-b: +0.18, by chance +0.01 (to +0.26), p 0.090, 55 moments
+  sw15_078a-c: +0.17, by chance -0.03 (to +0.11), p 0.001, 46 moments
+  sw15_078b-c: +0.12, by chance -0.01 (to +0.14), p 0.109, 46 moments
+  sw15_090a-b: +0.18, by chance +0.07 (to +0.18), p 0.068, 113 moments
+  sw15_091a-b: +0.04, by chance +0.02 (to +0.13), p 0.425, 111 moments
+  sw16_133a-b: -0.07, by chance +0.03 (to +0.18), p 0.847, 91 moments
+  without sw14_119: +0.147, p 0.0005
+  without sw15_061: +0.039, p 0.1810
+  without sw15_078: +0.064, p 0.1025
+  without sw15_090: +0.083, p 0.0090
+  without sw15_091: +0.103, p 0.0035
+  without sw16_133: +0.122, p 0.0005
+by pair, 30 min
+  sw14_119a-b: -0.35, by chance -0.02 (to +0.18), p 1.000, 107 moments
+  sw15_061b-c: +0.79, by chance -0.04 (to +0.26), p 0.001, 57 moments
+  sw15_078a-b: +0.20, by chance -0.10 (to +0.01), p 0.001, 39 moments
+  sw15_078a-c: +0.37, by chance -0.41 (to -0.11), p 0.001, 30 moments
+  sw15_078b-c: +0.26, by chance -0.22 (to -0.11), p 0.001, 30 moments
+  sw15_090a-b: +0.14, by chance +0.24 (to +0.43), p 0.798, 97 moments
+  sw15_091a-b: +0.28, by chance +0.00 (to +0.27), p 0.049, 95 moments
+  sw16_133a-b: -0.11, by chance +0.08 (to +0.47), p 0.700, 75 moments
+  without sw14_119: +0.258, p 0.0005
+  without sw15_061: +0.079, p 0.0105
+  without sw15_078: +0.120, p 0.1825
+  without sw15_090: +0.173, p 0.0005
+  without sw15_091: +0.151, p 0.0005
+  without sw16_133: +0.227, p 0.0005
+
+$ repaired.py S06 
+sw14_119a: dip -38.1, middle half 1.4 degrees; field size varies 1%; best of 48 changes of axes: (0, 1, 2) (1, 1, 1) -38.1, 1.4
+sw14_119b: dip -11.0, middle half 65.5 degrees; field size varies 1%; best of 48 changes of axes: (0, 1, 2) (-1, 1, 1) -37.6, 1.1
+sw15_061b: dip -37.5, middle half 1.2 degrees; field size varies 1%; best of 48 changes of axes: (0, 1, 2) (1, 1, 1) -37.5, 1.2
+sw15_061c: dip -37.0, middle half 1.7 degrees; field size varies 1%; best of 48 changes of axes: (0, 1, 2) (1, 1, 1) -37.0, 1.7
+sw15_078a: dip -37.3, middle half 1.3 degrees; field size varies 1%; best of 48 changes of axes: (0, 1, 2) (1, 1, 1) -37.3, 1.3
+sw15_078b: dip -38.1, middle half 1.6 degrees; field size varies 1%; best of 48 changes of axes: (0, 1, 2) (1, 1, 1) -38.1, 1.6
+sw15_078c: dip -37.8, middle half 2.1 degrees; field size varies 1%; best of 48 changes of axes: (0, 1, 2) (1, 1, 1) -37.8, 2.1
+sw15_090a: dip -38.6, middle half 2.5 degrees; field size varies 4%; best of 48 changes of axes: (0, 1, 2) (1, 1, 1) -38.6, 2.5
+sw15_090b: dip -37.8, middle half 1.6 degrees; field size varies 1%; best of 48 changes of axes: (0, 1, 2) (1, 1, 1) -37.8, 1.6
+sw15_091a: dip -37.8, middle half 2.3 degrees; field size varies 2%; best of 48 changes of axes: (0, 1, 2) (1, 1, 1) -37.8, 2.3
+sw15_091b: dip -38.2, middle half 1.7 degrees; field size varies 1%; best of 48 changes of axes: (0, 1, 2) (1, 1, 1) -38.2, 1.7
+sw16_133a: dip -37.3, middle half 2.1 degrees; field size varies 3%; best of 48 changes of axes: (0, 1, 2) (1, 1, 1) -37.3, 2.1
+sw16_133b: dip -18.0, middle half 54.0 degrees; field size varies 14%; best of 48 changes of axes: (2, 1, 0) (-1, 1, -1) -7.3, 33.7
+broken: ['sw14_119b', 'sw16_133b']
+5 min, whole compasses only
+  all: +0.106, by chance +0.015 (to +0.066), p 0.0022, 468 moments, 6 pairs
+10 min, whole compasses only
+  all: +0.193, by chance +0.010 (to +0.077), p 0.0001, 444 moments, 6 pairs
+  without sw15_061: +0.132, by chance +0.014 (to +0.085), p 0.0032, 371 moments, 5 pairs
+  without sw15_078: +0.227, by chance +0.028 (to +0.109), p 0.0001, 297 moments, 3 pairs
+  without sw15_090: +0.194, by chance -0.002 (to +0.075), p 0.0001, 331 moments, 5 pairs
+  without sw15_091: +0.234, by chance +0.007 (to +0.085), p 0.0001, 333 moments, 5 pairs
+20 min, whole compasses only
+  all: +0.288, by chance -0.005 (to +0.083), p 0.0001, 396 moments, 6 pairs
+30 min, whole compasses only
+  all: +0.357, by chance -0.093 (to -0.003), p 0.0001, 348 moments, 6 pairs
+  without sw15_061: +0.257, by chance -0.103 (to -0.013), p 0.0001, 291 moments, 5 pairs
+  without sw15_078: +0.445, by chance +0.049 (to +0.187), p 0.0001, 249 moments, 3 pairs
+  without sw15_090: +0.385, by chance -0.140 (to -0.040), p 0.0001, 251 moments, 5 pairs
+  without sw15_091: +0.374, by chance -0.118 (to -0.021), p 0.0001, 253 moments, 5 pairs
+119b repaired, if the magnetometer is wrong
+  all: +0.140, by chance +0.006 (to +0.064), p 0.0001, 567 moments, 7 pairs
+  the pair of 119: -0.161, by chance -0.008 (to +0.114), p 1.0000, 123 moments, 1 pairs
+119b repaired, if the accelerometer is wrong
+  all: +0.187, by chance +0.015 (to +0.075), p 0.0001, 567 moments, 7 pairs
+  the pair of 119: +0.169, by chance +0.057 (to +0.186), p 0.0616, 123 moments, 1 pairs
+
+$ course.py S06 
+all moments: cosine +0.525, moved +0.309 (to +0.372), p 0.0001; 15_061bc +0.79 (79), 15_078ab +0.14 (61), 15_078ac +0.35 (52), 15_078bc +0.39 (52), 15_090ab +0.75 (119), 15_091ab +0.46 (117)
+   without sw15_061: +0.472, moved +0.341, p 0.0002
+   without sw15_078: +0.651, moved +0.426, p 0.0002
+   without sw15_090: +0.451, moved +0.174, p 0.0002
+   without sw15_091: +0.547, moved +0.306, p 0.0002
+both deeper than 200 m: cosine +0.563, moved +0.331 (to +0.468), p 0.0012; 15_061bc +0.73 (41), 15_078ab -0.15 (19), 15_078ac +0.09 (22), 15_078bc +0.43 (14), 15_090ab +0.75 (57), 15_091ab +0.72 (52)
+   without sw15_061: +0.521, moved +0.408, p 0.0806
+   without sw15_078: +0.734, moved +0.471, p 0.0002
+   without sw15_090: +0.490, moved +0.171, p 0.0002
+   without sw15_091: +0.511, moved +0.262, p 0.0064
+both shallower than 50 m: cosine +0.508, moved +0.327 (to +0.487), p 0.0313; 15_061bc +0.99 (10), 15_078ab +0.53 (26), 15_078ac +0.63 (22), 15_078bc +0.35 (22), 15_090ab +0.81 (37), 15_091ab -0.12 (25)
+
+$ lags.py S06 
+5 min windows, agreement when one whale is taken later than the other
+   0 min: +0.106
+   5 min: +0.088
+  10 min: +0.004
+  15 min: +0.025
+  20 min: -0.042
+  30 min: +0.043
+  45 min: +0.026
+  60 min: -0.000
+    sw15_061b-c, second whale from 30 min earlier to 30 min later: +0.02 -0.04 +0.14 +0.11 -0.02 +0.16 +0.29 +0.13 -0.08 -0.11 -0.03 -0.05 +0.16
+    sw15_078a-b, second whale from 30 min earlier to 30 min later: +0.01 -0.20 -0.26 -0.03 +0.12 +0.07 +0.15 +0.11 -0.16 -0.06 -0.12 +0.01 +0.06
+    sw15_078a-c, second whale from 30 min earlier to 30 min later: -0.12 -0.08 -0.02 +0.01 +0.05 -0.04 +0.18 +0.12 +0.16 +0.01 -0.12 -0.11 -0.07
+    sw15_078b-c, second whale from 30 min earlier to 30 min later: +0.20 +0.01 -0.30 -0.06 -0.02 +0.15 -0.00 +0.13 +0.00 -0.06 +0.08 -0.02 +0.02
+    sw15_090a-b, second whale from 30 min earlier to 30 min later: +0.11 +0.07 -0.01 +0.13 -0.03 -0.01 +0.11 +0.12 +0.02 +0.05 +0.02 -0.03 +0.10
+    sw15_091a-b, second whale from 30 min earlier to 30 min later: -0.04 +0.17 -0.06 +0.18 -0.03 +0.18 -0.05 -0.03 +0.07 -0.02 +0.05 +0.08 +0.03
+10 min windows, agreement when one whale is taken later than the other
+   0 min: +0.193
+   5 min: +0.141
+  10 min: +0.075
+  15 min: +0.034
+  20 min: -0.003
+  30 min: +0.023
+  45 min: +0.010
+  60 min: -0.016
+    sw15_061b-c, second whale from 30 min earlier to 30 min later: -0.17 -0.05 +0.10 +0.18 +0.18 +0.36 +0.47 +0.29 -0.02 -0.16 -0.13 -0.04 +0.09
+    sw15_078a-b, second whale from 30 min earlier to 30 min later: -0.08 -0.30 -0.29 -0.04 +0.13 +0.17 +0.18 +0.10 -0.03 -0.12 -0.10 -0.11 -0.05
+    sw15_078a-c, second whale from 30 min earlier to 30 min later: -0.15 -0.09 -0.06 +0.03 +0.07 +0.06 +0.17 +0.29 +0.25 +0.13 +0.00 -0.06 +0.07
+    sw15_078b-c, second whale from 30 min earlier to 30 min later: +0.27 +0.03 -0.26 -0.15 +0.09 +0.11 +0.12 +0.11 +0.12 +0.21 +0.15 -0.00 +0.02
+    sw15_090a-b, second whale from 30 min earlier to 30 min later: +0.20 +0.19 +0.14 +0.04 -0.06 +0.00 +0.19 +0.16 +0.05 +0.02 +0.01 -0.00 +0.03
+    sw15_091a-b, second whale from 30 min earlier to 30 min later: +0.07 +0.16 +0.23 +0.22 +0.15 +0.08 +0.04 +0.01 +0.01 +0.03 +0.08 +0.09 +0.05
+
+$ recount.py S06 
+sw15_061b-c: 38 cells, cosine +0.63 against +0.52, sines +0.09 against +0.01
+sw15_078a-b: 29 cells, cosine +0.46 against +0.44, sines +0.09 against +0.00
+sw15_078a-c: 25 cells, cosine +0.45 against +0.48, sines +0.02 against +0.02
+sw15_078b-c: 25 cells, cosine +0.54 against +0.46, sines +0.06 against +0.01
+sw15_090a-b: 58 cells, cosine +0.67 against +0.59, sines +0.00 against -0.00
+sw15_091a-b: 57 cells, cosine +0.49 against +0.55, sines -0.05 against -0.01
+all: 232 cells, cosine of the difference +0.555, by chance +0.522 (to +0.563), p 0.0904
+all: 232 cells, product of the sines +0.023, by chance +0.003 (to +0.035), p 0.1396
+
+$ recount.py S06 1200
+sw15_061b-c: 18 cells, cosine +0.87 against +0.57, sines +0.22 against +0.01
+sw15_078a-b: 13 cells, cosine +0.46 against +0.37, sines +0.03 against -0.02
+sw15_078a-c: 11 cells, cosine +0.27 against +0.37, sines -0.05 against -0.01
+sw15_078b-c: 11 cells, cosine +0.48 against +0.44, sines +0.00 against -0.08
+sw15_090a-b: 28 cells, cosine +0.70 against +0.67, sines +0.03 against -0.00
+sw15_091a-b: 28 cells, cosine +0.57 against +0.58, sines -0.05 against -0.01
+all: 109 cells, cosine of the difference +0.601, by chance +0.541 (to +0.585), p 0.0128
+all: 109 cells, product of the sines +0.030, by chance -0.014 (to +0.024), p 0.0264
+
+$ recount_same.py S06 
+6 pairs, 444 moments, weights [0.46 0.32]: agreement +0.191; whales of other dates +0.014 (to +0.080), p 0.0002
+
+$ recount_same.py S06 --all
+8 pairs, 658 moments, weights [0.45 0.35]: agreement +0.092; whales of other dates +0.006 (to +0.062), p 0.0072
+
+$ review.py   (after an internal review)
+  1 min, all six pairs: +0.001, by chance +0.027, p 0.8012, 488 moments
+  2 min, all six pairs: +0.096, by chance +0.015, p 0.0020, 483 moments
+  2 min, without sw15_061: +0.092, by chance +0.021, p 0.0108, 403 moments
+  2 min, without sw15_078: +0.107, by chance +0.017, p 0.0072, 316 moments
+  2 min, without sw15_090: +0.074, by chance +0.008, p 0.0270, 365 moments
+  2 min, without sw15_091: +0.115, by chance +0.014, p 0.0012, 365 moments
+  3 min, all six pairs: +0.077, by chance +0.016, p 0.0170, 477 moments
+  10 min, all six pairs: +0.193, by chance +0.010, p 0.0002, 444 moments
+  10 min, without sw15_061: +0.132, by chance +0.015, p 0.0030, 371 moments
+  10 min, without sw15_078: +0.227, by chance +0.028, p 0.0002, 297 moments
+  10 min, without sw15_090: +0.194, by chance -0.004, p 0.0002, 331 moments
+  10 min, without sw15_091: +0.234, by chance +0.008, p 0.0002, 333 moments
+  10 min, only sw15_061: +0.475, by chance -0.009, p 0.0002, 73 moments
+    each of its 62 other alignments once: 0 as large, p 0.016
+  10 min, only sw15_078: +0.156, by chance -0.010, p 0.0058, 147 moments
+  10 min, only sw15_090: +0.191, by chance +0.077, p 0.0620, 113 moments
+    each of its 102 other alignments once: 6 as large, p 0.068
+  10 min, only sw15_091: +0.039, by chance +0.021, p 0.4736, 111 moments
+    each of its 100 other alignments once: 47 as large, p 0.475
+  10 min, 090 and 091 together: +0.107, by chance +0.047, p 0.1208, 224 moments
+  10 min windows, minutes between the whales: 0: +0.19, 5: +0.14, 10: +0.07, 15: +0.03, 20: -0.00, 30: +0.02
+  20 min, all six pairs: +0.288, by chance -0.004, p 0.0002, 396 moments
+  20 min windows, minutes between the whales: 0: +0.29, 5: +0.26, 10: +0.21, 15: +0.16, 20: +0.10, 30: +0.06
+  30 min, all six pairs: +0.357, by chance -0.091, p 0.0002, 348 moments
+  30 min windows, minutes between the whales: 0: +0.36, 5: +0.34, 10: +0.31, 15: +0.27, 20: +0.21, 30: +0.11

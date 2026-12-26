@@ -1,0 +1,7 @@
+panel,view,n,unlinked,count_lost,duration_lost,center_gate_lost,same_cuts,changed_cuts
+before,retag,459,0,5,0,0,459,0
+before,dialog,459,5,0,0,0,454,0
+matched,retag,231,0,3,0,0,231,0
+matched,dialog,231,3,0,0,0,228,0
+greedy,retag,28,0,1,0,0,28,0
+greedy,dialog,28,1,0,0,0,27,0

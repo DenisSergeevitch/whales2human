@@ -1,0 +1,27 @@
+if every listener answers, the four measures change by
+   silent for 15 s: hush -0.478, turn +0.000, rise +0.000, over +0.022
+   silent for 30 s: hush -0.860, turn +0.001, rise -0.002, over +0.085
+   turns by .4 ms/s, up or down: hush -0.174, turn +0.100, rise +0.014, over +0.106
+   comes up by .2 ms/s more: hush +0.042, turn +0.045, rise -0.135, over -0.008
+   comes up by .4 ms/s more: hush -0.086, turn +0.104, rise -0.189, over +0.095
+   ends its hunt within 5 minutes: hush -0.056, turn +0.014, rise +0.006, over +0.305
+27 training encounters with 13 or more quiet moments with listeners. Share of 1000 tries in which an answer is seen, with 54 encounters and 4 bouts in each (2 for the end of the hunt)
+   none, 0% of the listeners: hush 0%, turn 0%, rise 0%, over 1%, ANY 2%
+   silent for 15 s, 20% of the listeners: hush 8%, turn 1%, rise 0%, over 1%, ANY 9%
+   silent for 15 s, 50% of the listeners: hush 81%, turn 1%, rise 0%, over 0%, ANY 81%
+   silent for 15 s, 100% of the listeners: hush 100%, turn 0%, rise 0%, over 0%, ANY 100%
+   silent for 30 s, 20% of the listeners: hush 40%, turn 0%, rise 0%, over 1%, ANY 41%
+   silent for 30 s, 50% of the listeners: hush 100%, turn 0%, rise 0%, over 4%, ANY 100%
+   silent for 30 s, 100% of the listeners: hush 100%, turn 0%, rise 0%, over 21%, ANY 100%
+   turns by .4 ms/s, up or down, 20% of the listeners: hush 1%, turn 27%, rise 1%, over 1%, ANY 28%
+   turns by .4 ms/s, up or down, 50% of the listeners: hush 7%, turn 98%, rise 2%, over 6%, ANY 99%
+   turns by .4 ms/s, up or down, 100% of the listeners: hush 55%, turn 100%, rise 5%, over 38%, ANY 100%
+   comes up by .2 ms/s more, 20% of the listeners: hush 0%, turn 3%, rise 11%, over 0%, ANY 15%
+   comes up by .2 ms/s more, 50% of the listeners: hush 1%, turn 43%, rise 86%, over 0%, ANY 90%
+   comes up by .2 ms/s more, 100% of the listeners: hush 1%, turn 99%, rise 100%, over 1%, ANY 100%
+   comes up by .4 ms/s more, 20% of the listeners: hush 0%, turn 30%, rise 22%, over 1%, ANY 44%
+   comes up by .4 ms/s more, 50% of the listeners: hush 2%, turn 99%, rise 99%, over 8%, ANY 100%
+   comes up by .4 ms/s more, 100% of the listeners: hush 11%, turn 100%, rise 100%, over 44%, ANY 100%
+   ends its hunt within 5 minutes, 20% of the listeners: hush 0%, turn 0%, rise 0%, over 10%, ANY 11%
+   ends its hunt within 5 minutes, 50% of the listeners: hush 1%, turn 1%, rise 0%, over 79%, ANY 79%
+   ends its hunt within 5 minutes, 100% of the listeners: hush 3%, turn 6%, rise 1%, over 100%, ANY 100%

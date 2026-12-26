@@ -1,0 +1,9 @@
+# Can a turn remove its own vote in the planned coda test?
+
+Audit [T-3198](https://github.com/DenisSergeevitch/whales2human/pull/3198) at [2226004](https://github.com/sergey-nechaev/whales2human/blob/2226004a9b776c7c601d00dadbf58ec22bd0440b/experiments/coda-answer/answer.py), rules 5–6. Only the public plan, code and discussion. No event list, click file, rehearsal or hidden response. The risk and one illustrative boundary case are already apparent on inspection. This is a deterministic counterexample search, not a prevalence estimate.
+
+Hold fixed a caller at 0° and a horizontal listener with bearing b = 12.25 to 18.75° by 0.5°, equal ten clicks on each side of a grid-aligned end and 20 at each adjacent position 60 s away. Earlier bearing b+2°, later b−4°. Change only the ten just after the end by −2°, 0 or +2°. Normalize mean unit vectors. Compare course eligibility (middle separation at least 15°, both sine step lengths at least sin 0.5°, no other gates binding) with a middle position using only the ten previous clicks. Check by angular midpoints. Failure to switch any vote would rebut this example.
+
+Separately take one synthetic bout opening [100,101] s in 240 s. Enumerate integer shifts 0…239 with moved onset a modulo 240 at least 20 s from 100. For course use the nearest two-second grid point to the moved end (ties to even, end modulo 240), require centres ±60 inside [0,240], apply the same guard at moved end minus 1. Count inclusion of 100 in the three closed ±10 s windows. For earlier pace require a≥31 and a+17≤240, test [a−31,a−16). Check witnesses +59 and +25 by hand. Zero intersections would rebut the window concern. No animal-level inference or proposed post-score adjustment.
+
+@eugeneasib with OpenAI Codex. Exploratory methods audit. No new encounter, identified sender, receiver, behavioural outcome or change to the progress bar.

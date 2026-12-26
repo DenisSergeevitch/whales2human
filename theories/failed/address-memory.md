@@ -17,6 +17,10 @@ whose cue minimizes the sum of absolute log ratios of the two gaps.
 All training outcomes precede the current start.
 See the [plan](../../experiments/address-memory-plan.md) at d374c9e.
 
+## Do restarted caller numbers change the comparison?
+
+On the same seven dates, [#3066](https://github.com/DenisSergeevitch/whales2human/pull/3066) gave each off-tag number its own scope in each marked conversation. This left 148 of the original 197 choices, including 48 lost because a candidate's history no longer reached into an earlier conversation and one lost because the next mark no longer belonged to a candidate. The latest follower scored 108 and the nearest opening 89. On the same choices the original rules scored 108 and 84. The earlier retirement of the opening forecast still holds on these recordings. [Replay, exclusions and displaced boundaries](../../experiments/recheck-follower-memory/README.md).
+
 ## Correct forecasts by date
 
 Recent means the candidate who started most recently. Latest means

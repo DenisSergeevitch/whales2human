@@ -1,0 +1,33 @@
+1. Gales
+   hours with no gale in the 72 h before (the comparison hours of the page): 112355, sperm whales missing against the usual +0.003
+   hours with of these: a gale within the next 72 h: 17413, sperm whales missing against the usual +0.042
+   hours with of these: none within the next 72 h: 94942, sperm whales missing against the usual -0.005
+   as planned, no real gale within 72 h after, days, dates found 530 to 568:  400 tables,   487 scored | missing -0.032 sd 0.046 mirror -0.001 sd 0.078 | printed loss 0.003 gain 0.083 (both 0.061 to 0.116) no 0.915 undecided 0.000 | range leaves out 0: 0.085 | biased
+        printed -0.009, remains +0.023 (-0.065 to +0.111), as far off in 0.613 (without scaling 0.633)
+   as planned, no real gale within 72 h after, year, dates found 478 to 523:  400 tables,   451 scored | missing -0.028 sd 0.048 mirror -0.070 sd 0.102 | printed loss 0.003 gain 0.058 (both 0.041 to 0.088) no 0.938 undecided 0.003 | range leaves out 0: 0.060 | in between
+        printed -0.009, remains +0.019 (-0.069 to +0.107), as far off in 0.683 (without scaling 0.701)
+   a real gale may follow after 24 h, as with real gales, days, dates found 566 to 585:  400 tables,   496 scored | missing -0.006 sd 0.048 mirror -0.005 sd 0.083 | printed loss 0.010 gain 0.020 (both 0.017 to 0.052) no 0.968 undecided 0.003 | range leaves out 0: 0.030 | clean
+        printed -0.009, remains -0.003 (-0.094 to +0.089), as far off in 0.958 (without scaling 0.958)
+   a real gale may follow after 24 h, as with real gales, year, dates found 538 to 565:  400 tables,   475 scored | missing -0.005 sd 0.054 mirror -0.074 sd 0.102 | printed loss 0.018 gain 0.035 (both 0.035 to 0.079) no 0.943 undecided 0.005 | range leaves out 0: 0.055 | in between
+        printed -0.009, remains -0.004 (-0.105 to +0.097), as far off in 0.938 (without scaling 0.940)
+2. Loss minus mirror: page, mean and scatter of the moved tables, share as far off (scaled as planned)
+   T-2752 days: page +0.094, moved +0.010 sd 0.083, as far 0.312
+   T-2752 year: page +0.094, moved -0.008 sd 0.088, as far 0.257
+   T-2769 days: page +0.142, moved +0.002 sd 0.046, as far 0.002
+   T-2769 year: page +0.142, moved +0.008 sd 0.049, as far 0.007
+   T-2672 days: page +0.036, moved +0.011 sd 0.141, as far 0.868
+   T-2672 year: page +0.036, moved +0.016 sd 0.151, as far 0.880
+   T-2706 days: page -0.018, moved -0.013 sd 0.093, as far 0.955
+   T-2757 days: page +0.147, moved -0.017 sd 0.091, as far 0.070
+   T-2757 year: page +0.147, moved -0.052 sd 0.096, as far 0.035
+   T-2774 days: page -0.062, moved -0.031 sd 0.083, as far 0.683
+   T-2774 year: page -0.062, moved +0.042 sd 0.101, as far 0.314
+   T-2777 days: page +0.084, moved +0.003 sd 0.053, as far 0.135
+   T-2777 year: page +0.084, moved -0.001 sd 0.050, as far 0.110
+3. Together: what remains of each printed loss, weighted by 1 / scatter squared
+   six pages without T-2769, with T-2789 added, days: remains +0.116 +0.067 +0.020 +0.070 -0.003 +0.073 -0.037 | mean +0.038 (+0.002 to +0.074) if the pages were independent
+   six pages without T-2769, with T-2789 added, year: remains +0.129 +0.050 +0.020 +0.100 -0.004 +0.077 -0.037 | mean +0.037 (-0.001 to +0.076) if the pages were independent
+   six pages without T-2769, days: remains +0.116 +0.067 +0.020 +0.070 -0.003 +0.073 | mean +0.057 (+0.017 to +0.097) if the pages were independent
+   six pages without T-2769, year: remains +0.129 +0.050 +0.020 +0.100 -0.004 +0.077 | mean +0.060 (+0.016 to +0.104) if the pages were independent
+   without the gales too, days: remains +0.116 +0.067 +0.020 +0.070 +0.073 | mean +0.071 (+0.026 to +0.116) if the pages were independent
+   without the gales too, year: remains +0.129 +0.050 +0.020 +0.100 +0.077 | mean +0.075 (+0.026 to +0.124) if the pages were independent

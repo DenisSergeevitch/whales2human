@@ -1,0 +1,14 @@
+2017-2018 and 2019-2020: sure 25 days, 83% of the weight, open 10 days, 11% of the weight, doubtful 11 days, 6% of the weight
+  all days                 +0.152 (+0.055 to +0.299), widened +0.024 to +0.346, 46 days
+  without doubtful days    +0.071 (+0.015 to +0.135), widened -0.004 to +0.158, 35 days, as low after random days 0.000
+  doubtful days alone      +1.368 (+0.180 to +2.666), widened -0.631 to +3.552, 11 days
+  the published program on the kept days alone: +0.063 (+0.004 to +0.135), 912 pairs on 35 days
+  second whale three days away or more: -0.006, 95% of draws below +0.080, interval on average -0.093 to +0.082
+  second whale 0.2 to 1.5 hours away: +0.059, 95% of draws below +0.114, interval on average -0.022 to +0.140
+2018-2019: sure 23 days, 76% of the weight, open 0 days, 0% of the weight, doubtful 10 days, 24% of the weight
+  all days                 +0.187 (+0.088 to +0.328), widened +0.056 to +0.374, 33 days
+  without doubtful days    +0.124 (+0.034 to +0.237), widened -0.003 to +0.283, 23 days, as low after random days 0.042
+  doubtful days alone      +0.389 (+0.131 to +1.177), widened -0.084 to +1.836, 10 days
+  the published program on the kept days alone: +0.129 (+0.038 to +0.243), 651 pairs on 23 days
+  second whale three days away or more: -0.011, 95% of draws below +0.066, interval on average -0.109 to +0.086
+  second whale 0.2 to 1.5 hours away: +0.024, 95% of draws below +0.083, interval on average -0.056 to +0.114

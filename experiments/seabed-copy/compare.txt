@@ -1,0 +1,36 @@
+
+forecast.csv
+place      height at steep angles   known   forecast
+PHR B            0.290              rock       rock  right
+Saipan           0.209              rock       rock  right
+Kona             0.122              soft       rock  wrong
+PHR A            0.078              rock       soft  wrong
+S9               0.077              soft       soft  right
+S1               0.071              soft       soft  right
+S3 moved         0.066              soft       soft  right
+S1 moved         0.045              soft       soft  right
+Wake             0.045              rock       soft  wrong
+S6               0.044              soft       soft  right
+S9 moved         0.036              soft       soft  right
+S3               0.033              soft       soft  right
+by the rule                                   12 places, rank correlation 0.51, p = 0.055: UNDECIDED | words right 9, by the guess 'Gulf soft, islands hard' 11
+Kona counted as rock, as the dives there say  12 places, rank correlation 0.66, p = 0.015: YES | words right 10, by the guess 'Gulf soft, islands hard' 12
+without Kona                                  11 places, rank correlation 0.60, p = 0.036: YES | words right 9, by the guess 'Gulf soft, islands hard' 11
+
+forecast_clean.csv
+place      height at steep angles   known   forecast
+PHR B            0.290              rock
+Saipan           0.222              rock
+Kona             0.208              soft
+PHR A            0.078              rock
+S9               0.077              soft
+S1               0.076              soft
+S3 moved         0.064              soft
+S1 moved         0.048              soft
+S6               0.040              soft
+S9 moved         0.037              soft
+Wake             0.034              rock
+S3               0.033              soft
+by the rule                                   12 places, rank correlation 0.41, p = 0.107: UNDECIDED
+Kona counted as rock, as the dives there say  12 places, rank correlation 0.56, p = 0.037: YES
+without Kona                                  11 places, rank correlation 0.48, p = 0.082: UNDECIDED

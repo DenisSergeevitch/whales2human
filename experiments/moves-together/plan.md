@@ -37,6 +37,8 @@
 
 ## Outcome, 2026-12-23
 
+**Later, 2026-12-25:** without the days on which other animals were probably heard this test [is on the line with our vertical of the recorders and holds with another person's](../which-animal/README.md). As first scored:
+
 Scored once with the program of commit 262cf06ff. **Held:** +0.165 (+0.067 to +0.323), 946 pairs on 45 station-days, second whales from three days away or more 95% below +0.067. [Output](test.txt), [strangers](test-strangers.txt).
 
 - Each season alone: 2019-2020 +0.18 (-0.03 to +0.51), 2017-2018 +0.14 (+0.01 to +0.43).

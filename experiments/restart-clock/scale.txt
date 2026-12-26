@@ -1,0 +1,52 @@
+mode panel scale known groups informative matched_N slope low high
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+[build_intervals] 1580 candidate wearer rows: retained 1002, no follow-up 50, origin blocked 6, unknown end 2, duplicate flag 363, focal unknown 157
+[build_intervals] 1002 intervals, 959 events
+main early origins 1052 units 21 verified FLACs 0
+main early unit 991 20 17 958 +0.11978210 +0.08366838 +0.15696568
+main early tag 991 20 17 958 +0.11978210 +0.08366838 +0.15696568
+main early cluster 991 77 49 879 +0.05375462 +0.02682118 +0.08688408
+main early minute 991 171 91 723 +0.05820713 +0.03398284 +0.08515164
+main early shifted 991 172 96 712 +0.05851609 +0.03539947 +0.08840419
+[load] 27 worksheets, 758 rows
+[flag_duplicates] 2 rows flagged, 1 wearer rows
+[build_intervals] 517 candidate wearer rows: retained 258, no follow-up 14, duplicate flag 1, own overlap 1, focal unknown 243
+[build_intervals] 258 intervals, 248 events
+main May origins 272 units 19 verified FLACs 19
+main May unit 256 19 9 169 +0.00600739 -0.01917858 +0.06906681
+main May tag 256 3 3 256 +0.13834582 +0.08330837 +0.18251354
+main May cluster 256 24 9 155 -0.00031629 -0.02343710 +0.06216960
+main May minute 256 36 15 142 -0.01818847 -0.04119049 +0.04408284
+main May shifted 256 49 16 119 -0.00629253 -0.02103979 +0.03978521
+main 20-05-2018 unit 151 10 7 125 +0.16150194 +0.14620857 +0.19312059
+main 20-05-2018 tag 151 2 2 151 +0.26002248 +0.24371320 +0.27637686
+main 20-05-2018 cluster 151 12 7 111 +0.15509300 +0.14265267 +0.18478669
+main 20-05-2018 minute 151 19 10 98 +0.15957539 +0.14080374 +0.19087261
+main 20-05-2018 shifted 151 27 12 87 +0.13583835 +0.12278542 +0.14576920
+main 23-05-2018 unit 105 9 2 44 -0.33041071 -0.33663366 -0.16905024
+main 23-05-2018 tag 105 1 1 105 -0.13712375 -0.23529412 -0.00392157
+main 23-05-2018 cluster 105 12 2 44 -0.33041071 -0.33663366 -0.16905024
+main 23-05-2018 minute 105 17 5 44 -0.38715869 -0.38577552 -0.23384664
+main 23-05-2018 shifted 105 22 4 32 -0.40934066 -0.37947494 -0.22434368
+by-tag sw140a unit 36 4 2 19 +0.58064516 +0.53658537 +0.63414634
+by-tag sw140b unit 115 6 5 106 +0.04027629 +0.03203908 +0.06413832
+by-tag sw143a unit 105 9 2 44 -0.33041071 -0.33663366 -0.16905024
+flips 20-05-2018 known 4 after unknowns 4
+flips 23-05-2018 known 5 after unknowns 3
+[load] 27 worksheets, 758 rows
+[flag_duplicates] 0 rows flagged, 0 wearer rows
+[build_intervals] 471 candidate wearer rows: retained 213, no follow-up 14, own overlap 1, focal unknown 243
+[build_intervals] 213 intervals, 206 events
+clean May origins 227 units 17 verified FLACs 17
+clean May unit 212 17 7 124 +0.03918216 +0.02274271 +0.10421465
+clean 20-05-2018 unit 126 9 6 99 +0.16956654 +0.15255642 +0.20420464
+clean 23-05-2018 unit 86 8 1 25 -0.38970588 -0.35474006 -0.18654434
+[load] 30 worksheets, 847 rows
+[flag_duplicates] 41 rows flagged, 29 wearer rows
+[build_intervals] 517 candidate wearer rows: duplicate flag 17, retained 244, no follow-up 12, own overlap 1, focal unknown 243
+[build_intervals] 244 intervals, 234 events
+views May origins 256 units 18 verified FLACs 19
+views May unit 242 18 8 162 -0.01450736 -0.03549632 +0.04218061
+views 20-05-2018 unit 137 9 6 118 +0.14289601 +0.13452679 +0.16144223
+views 23-05-2018 unit 105 9 2 44 -0.33041071 -0.33663366 -0.16905024

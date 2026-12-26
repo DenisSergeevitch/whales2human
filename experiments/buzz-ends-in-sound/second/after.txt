@@ -1,0 +1,87 @@
+THE SECOND TEST
+   27.9 to 1 for the buzzes, 95% 6 to 170 if the dates of the calls and the whales are drawn again. Without A099 10.5 to 1 for the buzzes, with A099 steady 2.8 to 1 for the buzzes
+   by the labellers 13.0 to 1 for the buzzes, 95% 3 to 55. With B002 steady, too, 2.8 to 1 for the buzzes
+   by the measure of the first plan:
+      as read
+   steady with days counted equally 23% (0% to 45%)
+   calls planted with own voice 60%, real minus planted -61 to -10 points
+   buzzes planted with own voice 23%, real minus planted -21 to +26 points
+   calls planted with changed voice 61%, real minus planted -61 to -11 points
+   buzzes planted with changed voice 24%, real minus planted -22 to +25 points
+      with A099 steady
+   steady with days counted equally 32% (9% to 59%)
+   calls planted with own voice 60%, real minus planted -54 to +2 points
+   buzzes planted with own voice 23%, real minus planted -16 to +37 points
+   calls planted with changed voice 61%, real minus planted -54 to -1 points
+   buzzes planted with changed voice 24%, real minus planted -16 to +36 points
+   ends less than 20 minutes from an end of the first test: A050 56 s from A051, A099 62 s from A098, A118 1014 s from A125, B360 1089 s from A133, N033 67 s from N034
+   ends on a visit without one of the first test: A076, B056, B139
+
+PROGRAM AND LABELLERS
+   in the 14 new ends 127 clicks of the program on the sheets, 127 of them named by both. Named by both and not taken: A076 -455 ms from the last click of the program, A099 +267 ms from the last click of the program
+   in the 28 planted ends 275 planted clicks are on the sheets, 14 more were too weak or too near to another sound for a picture of their own. Of the 275 the program lost 30, the labellers 19, both 17. Other sounds named by both: 26, 17 of them before the first planted click, where the clicks of the whale itself are
+   of all 289 planted clicks since the beginning of the sheets the program lost 40. The labellers named 13 of these
+   18 planted ends are steady in truth: read as steady by the program 12, by the labellers 11, by both together 12
+   10 planted ends are not steady: read as steady by the program 0, by the labellers 0, by both together 0
+   planted ends that the clicks of the labellers make steady: A050, A083, A118. That they break: A076, B002, B360
+   real ends that the clicks of the labellers make steady: A098, N058, A099. That they break: none
+   ends in which they name a click after the last one of the program: real 1 of 45, planted 5 of 28
+
+ALL ENDS TOGETHER
+   first test, read again: 31 finished, steady by the program 10, by the labellers 12, by both together 12. Read without error the calls would give 26.5, the buzzes 11.0
+      odds, program: 25021.8 to 1 for the buzzes, 10 to 1 if 22% more are lost, even at 33%
+      odds, together: 3308.7 to 1 for the buzzes, 10 to 1 if 16% more are lost, even at 25%
+   second test: 13 finished, steady by the program 4, by the labellers 4, by both together 5. Read without error the calls would give 11.1, the buzzes 4.4
+      odds, program: 27.9 to 1 for the buzzes, 10 to 1 if 7% more are lost, even at 30%
+      odds, together: 2.8 to 1 for the buzzes, 10 to 1 if 0% more are lost, even at 8%
+   all: 44 finished, steady by the program 14, by the labellers 16, by both together 17. Read without error the calls would give 37.6, the buzzes 15.4
+      odds, program: 698121.1 to 1 for the buzzes, 10 to 1 if 24% more are lost, even at 32%
+      odds, together: 9339.9 to 1 for the buzzes, 10 to 1 if 14% more are lost, even at 20%
+   How many are steady in truth?
+   ends count equally: 44 ends on 19 days, worth 13.6 equal ones, intervals to be widened 1.39 times by T-2716. Planted calls 66% read as steady, 86% in truth. Planted buzzes 28% and 35%
+      program : read as steady 32 (15 to 49, wider 8 to 56)%. In truth 40 (19 to 62, wider 10 to 70)%, less the calls -45 (-69 to -22, wider -79 to -13) points
+      together: read as steady 39 (21 to 55, wider 14 to 61)%. In truth 49 (26 to 69, wider 17 to 77)%, less the calls -36 (-62 to -14, wider -72 to -6) points
+   days count equally: 44 ends on 19 days, worth 13.6 equal ones, intervals to be widened 1.32 times by T-2716. Planted calls 62% read as steady, 85% in truth. Planted buzzes 26% and 35%
+      program : read as steady 24 (10 to 40, wider 5 to 45)%. In truth 32 (12 to 54, wider 6 to 61)%, less the calls -53 (-76 to -29, wider -83 to -22) points
+      together: read as steady 29 (14 to 45, wider 9 to 50)%. In truth 39 (18 to 61, wider 11 to 69)%, less the calls -47 (-71 to -22, wider -78 to -14) points
+   The 13 ends of the second test alone
+   ends count equally: 13 ends on 11 days, worth 9.9 equal ones, intervals to be widened 1.66 times by T-2716. Planted calls 62% read as steady, 86% in truth. Planted buzzes 24% and 34%
+      program : read as steady 31 (0 to 57, wider -20 to 75)%. In truth 43 (8 to 79, wider -16 to 102)%, less the calls -42 (-80 to -6, wider -104 to 18) points
+      together: read as steady 38 (9 to 64, wider -10 to 81)%. In truth 54 (15 to 90, wider -11 to 114)%, less the calls -32 (-72 to 5, wider -99 to 29) points
+   days count equally: 13 ends on 11 days, worth 9.9 equal ones, intervals to be widened 1.68 times by T-2716. Planted calls 61% read as steady, 86% in truth. Planted buzzes 23% and 34%
+      program : read as steady 23 (0 to 45, wider -15 to 61)%. In truth 33 (5 to 68, wider -14 to 92)%, less the calls -52 (-82 to -16, wider -102 to 8) points
+      together: read as steady 32 (9 to 59, wider -6 to 78)%. In truth 46 (12 to 83, wider -11 to 109)%, less the calls -40 (-76 to -2, wider -100 to 24) points
+   The ends in places that keep the three rules of the second plan
+   ends count equally: 36 ends on 18 days, worth 11.8 equal ones, intervals to be widened 1.42 times by T-2716. Planted calls 72% read as steady, 85% in truth. Planted buzzes 29% and 35%
+      program : read as steady 33 (12 to 54, wider 2 to 63)%. In truth 40 (15 to 64, wider 4 to 74)%, less the calls -46 (-72 to -20, wider -83 to -9) points
+      together: read as steady 39 (15 to 58, wider 5 to 66)%. In truth 47 (20 to 68, wider 8 to 78)%, less the calls -39 (-67 to -14, wider -79 to -4) points
+   without any one of the 16 visits, program: 33% to 46%
+   without any one of the 16 visits, together: 44% to 57%
+   45 ends on 19 days and 16 visits (days up to 3 apart)
+
+WHERE DO THE ENDS GO BACK? A step is a gap against the one before it
+   all: steps back in 44 ends, from the fourth last to the last: 19, 12, 5, 2. Ends with none, one, more: 14, 22, 8
+   second test: steps back in 13 ends, from the fourth last to the last: 5, 4, 0, 0. Ends with none, one, more: 4, 9, 0
+   steps that go up in all 44 ends, from the fourth last to the last: real 57%, 73%, 89%, 95%; planted calls 88%, 92%, 91%, 91%; planted buzzes 68%, 71%, 78%, 87%
+   38 steps back in the real ends. In 36 of them the gap before the step is at least 1.5 times the usual gap of the buzz, in 30 at least twice
+   the three steps before these in the real ends: 68%, 73%, 66%
+   all, the last two up: real 37 of 44, 84 (71 to 95)%. Planted calls 82%, real less these 2 (-14 to 17, wider -21 to 24). Planted buzzes 66%, real less these 18 (4 to 30, wider -2 to 35). In truth calls 93%, buzzes 71%
+   all, the two before up: real 14 of 44, 32 (14 to 49)%. Planted calls 80%, real less these -48 (-67 to -31, wider -74 to -23). Planted buzzes 44%, real less these -12 (-31 to 5, wider -38 to 13). In truth calls 93%, buzzes 50%
+   all, all four up: real 14 of 44, 32 (14 to 49)%. Planted calls 66%, real less these -35 (-54 to -17, wider -61 to -9). Planted buzzes 28%, real less these 4 (-14 to 22, wider -22 to 29). In truth calls 86%, buzzes 35%
+   second test, the last two up: real 13 of 13, 100 (100 to 100)%. Planted calls 79%, real less these 21 (13 to 31, wider 8 to 37). Planted buzzes 63%, real less these 37 (31 to 44, wider 26 to 48). In truth calls 93%, buzzes 73%
+   second test, the two before up: real 4 of 13, 31 (0 to 56)%. Planted calls 78%, real less these -47 (-76 to -21, wider -95 to -3). Planted buzzes 43%, real less these -12 (-41 to 15, wider -61 to 33). In truth calls 93%, buzzes 50%
+   second test, all four up: real 4 of 13, 31 (0 to 56)%. Planted calls 62%, real less these -31 (-60 to -4, wider -79 to 14). Planted buzzes 24%, real less these 6 (-22 to 33, wider -42 to 51). In truth calls 86%, buzzes 37%
+
+COULD ONE HIDDEN CLICK HAVE BROKEN THEM? Copies at all places where one more click would make an unsteady end steady (hidden.py)
+   usual: 30 unsteady ends, 6 without any such place. In the other 24 the program finds the copy at 92% of the places on average, in 12 of them at all
+   weaker: 30 unsteady ends, 6 without any such place. In the other 24 the program finds the copy at 78% of the places on average, in 7 of them at all
+   changed: 30 unsteady ends, 6 without any such place. In the other 24 the program finds the copy at 86% of the places on average, in 4 of them at all
+   The yardstick, the usual copy in planted ends whose truth we know (hidden-yardstick.csv)
+   121 steady calls broken by one lost click: 0 without any such place, in the other 121 found at 66% of the places
+   169 buzzes that are uneven in truth and read without error: 58 without any such place, in the other 111 found at 92% of the places
+
+BY THE TABLES OF T-2986
+   kind of day for our 45 ends: {'sperm': 45}
+   recordings with a whale of 25 dB or more at our four recorders: 304 on 72 days. We searched 218 of them, and 32 of our 45 ends lie there
+   recordings with a whale of 25 dB or more at others, 16 kHz: 203 on 130 days
+   recordings with a whale of 25 dB or more at others, 8 kHz: 197 on 36 days

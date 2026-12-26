@@ -35,3 +35,15 @@ A stronger test needs new dates with repeated unequal starting pairs,
 independently localized callers, direct arrivals and motion before
 each series. Score multi-step approaches against both roles' ordinary
 continuations, with counts checked on a second recorder.
+
+## Which single returns could distinguish two preceding calls?
+
+[The T-3152 audit](../../experiments/forced-approaches/README.md) ([#3152](https://github.com/DenisSergeevitch/whales2human/pull/3152)) found
+125 approaches in the 496 unequal starts on the 14 S19A dates, against
+126.37 under the original count reassignment. Even that reassignment
+could change only 13 binary approach scores. Keeping calls in the same
+conversation and requiring them to finish in time left **seven**.
+Three approaches could disappear and four misses could become approaches.
+On 12 dates no score could change. This leaves the single response open
+and the three-return prediction retired. A new comparison needs enough
+alternative counts that would give different predictions for B.

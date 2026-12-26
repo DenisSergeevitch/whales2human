@@ -1,0 +1,27 @@
+finds sw140a_Coda_15 2 0
+finds sw140a_Coda_16 1 1
+finds sw140a_Coda_2 1 1
+finds sw140a_Coda_3 1 1
+finds sw140b_Coda_11 0 0
+finds sw140b_Coda_12 2 0
+finds sw140b_Coda_13 1 0
+finds sw140b_Coda_14 0 0
+finds sw140b_Coda_25 4 3
+finds sw140b_Coda_27 37 22
+finds sw143a_Coda_1 0 0
+finds sw143a_Coda_2 3 3
+finds sw143a_Coda_3 0 0
+finds sw143a_Coda_4 0 0
+finds sw143a_Coda_5 0 0
+finds sw143a_Coda_6 0 0
+finds sw143a_Coda_7 0 0
+finds sw143a_Coda_8 1 1
+finds sw143a_Coda_9 1 0
+focus accepted-only True wide False edges, distinct 0 0
+focus accepted-only True wide True edges, distinct 0 0
+focus accepted-only False wide False edges, distinct 0 0
+focus accepted-only False wide True edges, distinct 0 0
+long accepted-only True wide False edges, distinct 1 1
+long accepted-only True wide True edges, distinct 1 1
+long accepted-only False wide False edges, distinct 1 1
+long accepted-only False wide True edges, distinct 1 1

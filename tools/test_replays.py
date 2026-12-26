@@ -90,6 +90,23 @@ class TestGuide(unittest.TestCase):
             guide_errors(text, FILES), {"Missing command under Spectral entry test"}
         )
 
+    def test_nested_script_paths(self):
+        files = FILES | {"experiments/sub/run.py"}
+        valid = GUIDE + "```sh\npython3 -I experiments/sub/run.py\n```\n"
+        self.assertEqual(guide_errors(valid, files), set())
+        missing = GUIDE + "```sh\npython3 -I experiments/sub/missing.py\n```\n"
+        self.assertEqual(
+            guide_errors(missing, files),
+            {"Unfenced or missing command: sub/missing.py"},
+        )
+        inline = GUIDE + "Run `python3 -I experiments/sub/run.py --check`.\n"
+        self.assertEqual(guide_errors(inline, files), set())
+        bare = GUIDE + "python3 -I experiments/sub/run.py\n"
+        self.assertEqual(
+            guide_errors(bare, files),
+            {"Unfenced or missing command: sub/run.py"},
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

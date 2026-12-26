@@ -1,0 +1,39 @@
+deployment,file,start,apart_ms,lag_ms,first_db,second_db,group,reason
+phr_b_13,PHR_B_13_200623_032345.x,639.8528,9.0,9.0,31.1,26.8,surface,"9.0 ms later, 4 dB weaker: too loud for this ground"
+phr_b_16,PHR_B_16_240315_094230.x,393.4780,9.9,10.1,25.7,26.0,surface,"10.1 ms later, as loud: too loud for this ground"
+phr_b_13,PHR_B_13_200623_024615.x,80.7522,12.1,12.3,32.2,32.7,surface,"12.3 ms later, as loud: too loud for this ground"
+phr_b_13,PHR_B_13_200623_151615.x,660.4917,87.8,25.8,156.5,140.0,surface,"25.8 ms later, too late for the ground, 16 dB weaker"
+phr_b_13,PHR_B_13_200425_222230.x,639.3597,31.6,31.6,25.1,26.6,surface,"31.6 ms later, too late for the ground, 2 dB louder"
+phr_b_13,PHR_B_13_200603_035230.x,1973.0689,47.4,47.4,31.4,30.4,surface,"47.4 ms later, too late for the ground, 1 dB weaker"
+phr_b_13,PHR_B_13_200611_223845.x,761.1802,4.4,4.4,44.0,35.0,either,"4.4 ms later, 9 dB weaker"
+phr_b_13,PHR_B_13_200603_054500.x,892.6675,5.4,5.4,36.7,30.1,either,"5.4 ms later, 7 dB weaker"
+phr_b_13,PHR_B_13_200603_054500.x,903.7129,5.5,5.5,33.9,27.0,either,"5.5 ms later, 7 dB weaker"
+phr_b_13,PHR_B_13_191207_103845.x,231.4564,9.0,9.0,38.6,24.3,either,"9.0 ms later, 14 dB weaker"
+phr_b_16,PHR_B_16_240626_222730.x,1267.8762,10.8,10.8,34.0,25.6,either,"10.8 ms later, 8 dB weaker"
+phr_b_16,PHR_B_16_240626_222730.x,1201.2865,11.2,11.2,39.8,27.1,either,"11.2 ms later, 13 dB weaker"
+phr_b_15,PHR_B_15_230613_124000.x,11.4766,11.5,11.5,32.7,24.4,either,"11.5 ms later, 8 dB weaker"
+phr_b_15,PHR_B_15_230613_124000.x,20.7929,11.6,11.6,34.9,27.9,either,"11.6 ms later, 7 dB weaker"
+phr_b_16,PHR_B_16_240228_222730.x,142.6558,13.9,14.0,30.8,24.9,either,"14.0 ms later, 6 dB weaker"
+phr_b_16,PHR_B_16_240315_140500.x,1345.1113,14.9,14.9,31.3,25.6,either,"14.9 ms later, 6 dB weaker"
+phr_b_15,PHR_B_15_230603_031730.x,961.0955,14.9,14.9,30.7,25.3,either,"14.9 ms later, 5 dB weaker"
+phr_b_15,PHR_B_15_230306_103730.x,1778.5450,185.0,18.0,36.7,25.8,either,"18.0 ms later, 11 dB weaker"
+phr_b_13,PHR_B_13_200603_070000.x,1480.8792,228.5,0.1,26.6,34.3,listed twice,5 of 5 clicks are the very same ones
+phr_b_13,PHR_B_13_200603_062230.x,933.5278,230.4,-7.3,24.6,28.4,part,"4 of 6 clicks at one lag of 7.3 ms: an echo cut wrongly, or chance"
+phr_b_13,PHR_B_13_200612_030115.x,1425.5422,26.6,26.6,32.8,26.1,two,at most 1 of 5 clicks fit one lag
+phr_b_13,PHR_B_13_200612_110845.x,1610.1895,26.6,26.6,30.3,25.3,two,at most 3 of 8 clicks fit one lag
+phr_b_15,PHR_B_15_230306_092230.x,1294.7013,46.1,-488.1,26.7,25.8,two,at most 2 of 7 clicks fit one lag
+phr_b_16,PHR_B_16_240309_211230.x,48.9509,95.8,95.8,24.3,28.8,two,at most 1 of 5 clicks fit one lag
+phr_b_13,PHR_B_13_200603_054500.x,892.6729,116.7,116.7,30.1,29.0,two,at most 1 of 6 clicks fit one lag; one is an echo from above
+phr_b_15,PHR_B_15_230603_031730.x,1535.5363,120.7,120.7,28.6,26.2,two,at most 1 of 5 clicks fit one lag
+phr_b_13,PHR_B_13_200603_054500.x,892.6675,122.1,122.1,36.7,29.0,two,at most 1 of 6 clicks fit one lag
+phr_b_13,PHR_B_13_200510_045230.x,1212.9792,243.5,243.5,26.3,30.9,two,at most 1 of 5 clicks fit one lag
+phr_b_16,PHR_B_16_240315_102000.x,854.0563,279.3,279.5,25.8,25.7,two,at most 2 of 6 clicks fit one lag
+phr_b_13,PHR_B_13_200603_035230.x,1439.1037,353.1,353.1,27.4,26.4,two,at most 1 of 5 clicks fit one lag
+phr_b_13,PHR_B_13_200612_030115.x,1375.6352,354.5,354.5,25.5,26.8,two,at most 1 of 5 clicks fit one lag
+phr_b_13,PHR_B_13_200612_030115.x,149.1662,371.7,371.7,26.9,24.3,two,at most 1 of 5 clicks fit one lag
+phr_b_13,PHR_B_13_200603_035230.x,1972.5879,481.0,223.8,24.4,31.4,two,at most 2 of 5 clicks fit one lag
+phr_b_15,PHR_B_15_230306_134500.x,92.5539,487.1,487.1,25.3,25.2,two,at most 1 of 5 clicks fit one lag
+phr_b_13,PHR_B_13_200603_070000.x,1968.2479,333.4,333.4,26.6,38.4,row,begins 333 ms after the other
+phr_b_13,PHR_B_13_200607_203115.x,1094.2955,388.6,402.8,28.9,27.7,row,begins 389 ms after the other
+phr_b_13,PHR_B_13_200514_220000.x,1063.2501,406.0,406.0,29.5,31.3,row,begins 406 ms after the other
+phr_b_13,PHR_B_13_200623_140115.x,768.0397,490.2,490.2,24.0,28.5,row,begins 490 ms after the other

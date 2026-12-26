@@ -1,0 +1,25 @@
+noise error under 0.25, band low: 37 recordings, 14 days; slope 0.85 (0.05 to 1.10) spread of drifts: whales 0.83, noise 1.29, middle |noise| 0.59
+noise error under 0.25, band mid: 53 recordings, 22 days; slope 1.00 (0.55 to 1.15) spread of drifts: whales 1.10, noise 1.55, middle |noise| 0.94
+noise error under 0.25, band high: 54 recordings, 20 days; slope 0.75 (0.35 to 0.90) spread of drifts: whales 1.14, noise 1.37, middle |noise| 0.62
+noise error under 0.25, band best: 83 recordings, 29 days; slope 0.75 (0.35 to 0.95) spread of drifts: whales 0.98, noise 1.22, middle |noise| 0.59
+noise error under 0.5, band low: 72 recordings, 25 days; slope 0.65 (0.15 to 1.10) spread of drifts: whales 0.88, noise 1.59, middle |noise| 0.74
+noise error under 0.5, band mid: 87 recordings, 27 days; slope 0.95 (0.55 to 1.05) spread of drifts: whales 1.10, noise 1.64, middle |noise| 0.85
+noise error under 0.5, band high: 86 recordings, 27 days; slope 0.75 (0.35 to 0.85) spread of drifts: whales 1.06, noise 1.55, middle |noise| 0.62
+noise error under 0.5, band best: 134 recordings, 38 days; slope 0.60 (0.30 to 0.85) spread of drifts: whales 0.96, noise 1.39, middle |noise| 0.60
+recordings where a whale moves over 0.4 deg/min: 124 ; in which some band of the noise surely moves less than half as fast: 15 on 7 days
+                    recording          day  whale  band    kw    ew    kn    en  strength     off  bearing  windows  steps
+38   AMAR381.20180628T090050Z  hat20180628      2   low -0.63  0.07  0.03  0.03      0.99  161.36  -153.68       23     24
+372  AMAR509.20180510T063256Z  hat20180510      0   mid -3.39  0.24 -0.51  0.29      0.77  148.78   -35.14        9     11
+116  AMAR381.20180804T010050Z  hat20180804      0  high -1.01  0.03 -0.18  0.06      0.77    7.49   -42.54       37     39
+8    AMAR381.20180622T100050Z  hat20180622      5   low  1.45  0.02  0.40  0.15      0.76    6.77   107.68       26     27
+32   AMAR381.20180628T092050Z  hat20180628      3   mid -3.53  0.29  0.11  0.64      0.75    7.74  -167.24        9     11
+225  AMAR381.20181003T040050Z  hat20181003      1   mid  0.80  0.12 -0.02  0.07      0.75  157.85   118.92       16     17
+254  AMAR381.20181003T032050Z  hat20181003      1  high -0.68  0.20  0.12  0.06      0.71  147.22   111.71        8     10
+332  AMAR381.20181007T080050Z  hat20181007      1   low -1.22  0.04  0.08  0.10      0.71   25.95   133.81       37     39
+307  AMAR381.20181003T030050Z  hat20181003      3  high  0.90  0.16  0.21  0.09      0.69  149.97   116.08       13     14
+242  AMAR381.20181003T022050Z  hat20181003      3  high -0.93  0.19 -0.21  0.11      0.67  154.52   119.49        4      5
+284  AMAR381.20181003T020050Z  hat20181003      1   low -1.86  0.09  0.00  0.36      0.65   30.01  -188.22       25     25
+211  AMAR381.20181003T014050Z  hat20181003      0  high -1.07  0.12 -0.07  0.13      0.61  154.19   171.54        9     11
+274  AMAR381.20181003T010050Z  hat20181003      3  high  0.75  0.11 -0.10  0.04      0.56  174.33   143.55       33     33
+50   AMAR381.20180630T062050Z  hat20180630      2   mid -1.25  0.05 -0.40  0.09      0.55  153.77   145.33       30     39
+227  AMAR381.20181003T012050Z  hat20181003      3  high -0.71  0.07 -0.01  0.02      0.55  170.26   154.83       36     36

@@ -1,0 +1,98 @@
+Check by a second, skeptical agent (same model). Program: ../skeptic_check.py. The seven published programs are used as they are, bench.py is not
+bench.py was also run again: all 13 planned sets (5,200 tables) come out byte for byte as kept in tables/, and so do the naive counts
+
+A. The planned score again
+T-2752 days: 400 tables, mean +0.8 sd 4.7, false loss 1.2% gain 0.2%, clean; as far as the page 0.017; moved tables that miss 5% of the whales or more 19%, 7% or more 10%; 95% range wholly above 0 in 2.0%, wholly below 0 in 1.0%
+T-2752 year: 400 tables, mean -0.5 sd 5.3, false loss 0.8% gain 2.5%, clean; as far as the page 0.032; moved tables that miss 5% of the whales or more 16%, 7% or more 6%; 95% range wholly above 0 in 1.5%, wholly below 0 in 3.2%
+T-2769 days: 400 tables, mean -1.1 sd 3.3, false loss 0.0% gain 0.2%, clean; as far as the page 0.002; moved tables that miss 5% of the whales or more 3%, 7% or more 1%; 95% range wholly above 0 in 0.0%, wholly below 0 in 0.5%
+T-2769 year: 400 tables, mean -1.4 sd 3.7, false loss 0.0% gain 0.2%, clean; as far as the page 0.002; moved tables that miss 5% of the whales or more 3%, 7% or more 0%; 95% range wholly above 0 in 0.0%, wholly below 0 in 0.8%
+T-2672 days: 400 tables, mean -0.0 sd 8.0, false loss 1.2% gain 0.0%, clean; as far as the page 0.449; moved tables that miss 5% of the whales or more 28%, 7% or more 20%; 95% range wholly above 0 in 3.5%, wholly below 0 in 2.0%
+T-2672 year: 400 tables, mean +1.7 sd 11.3, false loss 1.8% gain 0.0%, clean; as far as the page 0.651; moved tables that miss 5% of the whales or more 39%, 7% or more 32%; 95% range wholly above 0 in 6.8%, wholly below 0 in 2.8%
+T-2706 days: 400 tables, mean -1.2 sd 4.2, false loss 0.0% gain 0.0%, clean; as far as the page 0.723; moved tables that miss 5% of the whales or more 7%, 7% or more 1%; 95% range wholly above 0 in 0.0%, wholly below 0 in 3.5%
+T-2757 days: 400 tables, mean -0.2 sd 7.3, false loss 1.0% gain 0.0%, clean; as far as the page 0.284; moved tables that miss 5% of the whales or more 24%, 7% or more 17%; 95% range wholly above 0 in 2.8%, wholly below 0 in 1.5%
+T-2757 year: 400 tables, mean -3.2 sd 9.2, false loss 1.8% gain 0.0%, clean; as far as the page 0.244; moved tables that miss 5% of the whales or more 18%, 7% or more 13%; 95% range wholly above 0 in 3.0%, wholly below 0 in 9.2%
+T-2774 days: 400 tables, mean -3.2 sd 4.6, false loss 0.2% gain 8.2%, biased; as far as the page 0.613; moved tables that miss 5% of the whales or more 4%, 7% or more 1%; 95% range wholly above 0 in 0.2%, wholly below 0 in 8.2%
+T-2774 year: 400 tables, mean -2.8 sd 4.8, false loss 0.2% gain 5.8%, in between; as far as the page 0.683; moved tables that miss 5% of the whales or more 4%, 7% or more 2%; 95% range wholly above 0 in 0.2%, wholly below 0 in 5.8%
+T-2777 days: 400 tables, mean +1.3 sd 3.8, false loss 0.5% gain 0.2%, clean; as far as the page 0.050; moved tables that miss 5% of the whales or more 16%, 7% or more 6%; 95% range wholly above 0 in 1.8%, wholly below 0 in 0.8%
+T-2777 year: 400 tables, mean +0.9 sd 3.7, false loss 0.2% gain 0.2%, clean; as far as the page 0.032; moved tables that miss 5% of the whales or more 14%, 7% or more 5%; 95% range wholly above 0 in 2.5%, wholly below 0 in 0.5%
+biased ['T-2774'] clean ['T-2752', 'T-2769', 'T-2672', 'T-2706', 'T-2757', 'T-2777'] -> mixed
+  Holm T-2769: 0.0025 -> 0.017
+  Holm T-2752: 0.0324 -> 0.195
+  Holm T-2777: 0.0499 -> 0.249
+  Holm T-2757: 0.2843 -> 1.000
+  Holm T-2672: 0.6509 -> 1.000
+  Holm T-2774: 0.6833 -> 1.000
+  Holm T-2706: 0.7232 -> 1.000
+B. "Days" has 94 possible first moves. Tables with the same first move kept together, 4,000 draws
+T-2752: 91 first moves, one used up to 10 times, likeness within a move (ICC) 0.76; false answers 1.5% (0.0 to 3.4) from 3 moves; mean +0.8 (-0.1 to +1.7); tables as far off as the page, not scaled: 4 from 3 moves
+T-2769: 93 first moves, one used up to 10 times, likeness within a move (ICC) 0.42; false answers 0.2% (0.0 to 0.8) from 1 moves; mean -1.1 (-1.7 to -0.6); tables as far off as the page, not scaled: 0 from 0 moves
+T-2672: 93 first moves, one used up to 9 times, likeness within a move (ICC) 0.59; false answers 1.2% (0.3 to 2.4) from 5 moves; mean -0.0 (-1.5 to +1.4); tables as far off as the page, not scaled: 164 from 74 moves
+T-2706: 92 first moves, one used up to 13 times, likeness within a move (ICC) 0.49; false answers 0.0% (0.0 to 0.0) from 0 moves; mean -1.2 (-1.9 to -0.5); tables as far off as the page, not scaled: 257 from 85 moves
+T-2757: 93 first moves, one used up to 11 times, likeness within a move (ICC) 0.46; false answers 1.0% (0.0 to 2.3) from 3 moves; mean -0.2 (-1.4 to +0.9); tables as far off as the page, not scaled: 144 from 74 moves
+T-2774: 93 first moves, one used up to 11 times, likeness within a move (ICC) 0.44; false answers 8.5% (5.0 to 12.4) from 20 moves; mean -3.2 (-4.0 to -2.5); tables as far off as the page, not scaled: 253 from 87 moves
+T-2777: 92 first moves, one used up to 11 times, likeness within a move (ICC) 0.39; false answers 0.8% (0.0 to 1.7) from 3 moves; mean +1.3 (+0.7 to +1.9); tables as far off as the page, not scaled: 25 from 23 moves
+C. T-2672, T-2706 and T-2757 have no word for a gain. With the word of the gale program (10% or more too many, range wholly below 0):
+  T-2672 days: gain 8, loss 5 of 400, false answers 3.2% -> clean
+  T-2672 year: gain 11, loss 7 of 400, false answers 4.5% -> clean
+  T-2706 days: gain 12, loss 0 of 400, false answers 3.0% -> clean
+  T-2757 days: gain 6, loss 4 of 400, false answers 2.5% -> clean
+  T-2757 year: gain 37, loss 7 of 400, false answers 11.0% -> biased
+D. Loss minus mirror, less the same of the moved tables, six pages without T-2769, gales as planned, weighted by 1 / scatter squared
+  days: +8.3 +2.5 -0.5 +16.4 -3.1 +8.1 | together +6.1 (-0.3 to +12.5)
+  year: +10.1 +2.0 -0.5 +19.9 -10.5 +8.5 | together +6.5 (-0.0 to +13.1)
+E. Do bunches stay whole? The plan's rule for moving, rebuilt, 20 tables a line
+T-2752 days: 298 arrivals, land 298; largest group with one move 256 (86% of all); different moves in one table 5; next-door arrivals (within 3 days) that keep one move 85%
+T-2752 year: 298 arrivals, land 298; largest group with one move 141 (47% of all); different moves in one table 9; next-door arrivals (within 3 days) that keep one move 84%
+T-2769 days: 1552 arrivals, land 1314; largest group with one move 563 (36% of all); different moves in one table 42; next-door arrivals (within 3 days) that keep one move 30%
+T-2769 year: 1552 arrivals, land 1419; largest group with one move 462 (30% of all); different moves in one table 48; next-door arrivals (within 3 days) that keep one move 38%
+T-2672 days: 252 arrivals, land 248; largest group with one move 157 (62% of all); different moves in one table 11; next-door arrivals (within 3 days) that keep one move 62%
+T-2672 year: 252 arrivals, land 229; largest group with one move 71 (28% of all); different moves in one table 17; next-door arrivals (within 3 days) that keep one move 71%
+T-2706 days: 2224 arrivals, land 1564; largest group with one move 697 (31% of all); different moves in one table 38; next-door arrivals (within 3 days) that keep one move 34%
+T-2757 days: 194 arrivals, land 191; largest group with one move 95 (49% of all); different moves in one table 16; next-door arrivals (within 3 days) that keep one move 46%
+T-2757 year: 194 arrivals, land 170; largest group with one move 78 (40% of all); different moves in one table 18; next-door arrivals (within 3 days) that keep one move 42%
+T-2774 days: 588 arrivals, land 549; largest group with one move 237 (40% of all); different moves in one table 32; next-door arrivals (within 3 days) that keep one move 42%
+T-2774 year: 588 arrivals, land 501; largest group with one move 132 (22% of all); different moves in one table 40; next-door arrivals (within 3 days) that keep one move 31%
+T-2777 days: 263 arrivals, land 257; largest group with one move 113 (43% of all); different moves in one table 15; next-door arrivals (within 7 days) that keep one move 36%
+T-2777 year: 263 arrivals, land 259; largest group with one move 84 (32% of all); different moves in one table 24; next-door arrivals (within 7 days) that keep one move 39%
+F. Every arrival moves by one number of days, once, no second try. All bunches that land are true ones
+   (T-2774+ is the author's mended rule. T-2774's real line is quoted, not run)
+T-2752: real arrivals 122 scored, missing +12.4% (no)
+  days: 94 moves, landed 256 of 298 (237 to 270), scored 118; mean +0.3 median +0.6 sd 5.2 (brought to the page 5.1); false loss 1 gain 0; range off 0: 1 above 2 below; clean; as far as the page 0.021
+  year: 120 moves, landed 124 of 298 (80 to 207), scored 58; mean -0.3 median -0.5 sd 8.7 (brought to the page 6.0); false loss 1 gain 0; range off 0: 1 above 3 below; clean; as far as the page 0.017
+T-2769: real arrivals 752 scored, missing +23.8% (pilot)
+  days: 94 moves, landed 713 of 2455 (669 to 787), scored 267; mean -1.2 median -1.2 sd 6.6 (brought to the page 3.9); false loss 0 gain 0; range off 0: 0 above 1 below; clean; as far as the page 0.011
+  year: 61 moves, landed 684 of 2455 (649 to 716), scored 291; mean -0.6 median -1.7 sd 4.8 (brought to the page 3.0); false loss 0 gain 0; range off 0: 0 above 0 below; clean; as far as the page 0.016
+T-2672: real arrivals 85 scored, missing +6.7% (no)
+  days: 94 moves, landed 157 of 252 (123 to 184), scored 60; mean -0.0 median -0.5 sd 10.0 (brought to the page 8.4); false loss 2 gain 0; range off 0: 3 above 2 below; clean; as far as the page 0.358
+  year: 120 moves, landed 80 of 252 (63 to 124), scored 31; mean +1.2 median -0.2 sd 17.7 (brought to the page 10.8); false loss 6 gain 0; range off 0: 10 above 4 below; clean; as far as the page 0.645
+T-2706: real arrivals 757 scored, missing +0.8% (no)
+  days: 94 moves, landed 690 of 2224 (592 to 788), scored 484; mean -0.8 median -0.5 sd 7.2 (brought to the page 5.8); false loss 1 gain 0; range off 0: 1 above 2 below; clean; as far as the page 0.789
+T-2757: real arrivals 106 scored, missing +6.8% (no)
+  days: 94 moves, landed 109 of 194 (91 to 132), scored 54; mean -1.5 median -0.4 sd 9.7 (brought to the page 6.9); false loss 0 gain 0; range off 0: 1 above 3 below; clean; as far as the page 0.263
+  year: 61 moves, landed 90 of 194 (76 to 102), scored 52; mean -3.6 median -3.5 sd 13.7 (brought to the page 9.6); false loss 3 gain 0; range off 0: 4 above 11 below; clean; as far as the page 0.290
+T-2774: real arrivals 516 scored, missing -0.9% (as printed)
+  days: 94 moves, landed 238 of 588 (199 to 280), scored 217; mean -0.7 median -0.7 sd 6.6 (brought to the page 4.3); false loss 4 gain 2; range off 0: 4 above 2 below; in between; as far as the page 0.968
+  year: 77 moves, landed 156 of 588 (147 to 176), scored 146; mean -0.7 median -0.1 sd 8.0 (brought to the page 4.2); false loss 3 gain 1; range off 0: 3 above 1 below; in between; as far as the page 0.949
+T-2777: real arrivals 160 scored, missing +8.6% (no change by a fifth)
+  days: 94 moves, landed 113 of 263 (91 to 126), scored 71; mean +1.4 median +1.7 sd 5.2 (brought to the page 3.5); false loss 0 gain 0; range off 0: 3 above 0 below; clean; as far as the page 0.032
+  year: 120 moves, landed 92 of 263 (66 to 123), scored 62; mean +0.2 median +0.8 sd 6.0 (brought to the page 3.7); false loss 0 gain 1; range off 0: 3 above 2 below; clean; as far as the page 0.025
+T-2774+: real arrivals 516 scored, missing -0.9% (as printed)
+  days: 94 moves, landed 297 of 588 (261 to 338), scored 268; mean +0.8 median +0.3 sd 6.4 (brought to the page 4.6); false loss 5 gain 2; range off 0: 5 above 2 below; in between; as far as the page 0.684
+  year: 120 moves, landed 193 of 588 (162 to 219), scored 176; mean +1.1 median +1.0 sd 7.2 (brought to the page 4.2); false loss 6 gain 5; range off 0: 6 above 5 below; biased; as far as the page 0.661
+G. Gales: the same moved tables, whole or thinned, 150 a line
+no real gale from 72 h before to 72 h after, days, all that land, as in bench.py: 549 moved gales, mean -2.7 sd 4.4, false gain 5% loss 0%
+no real gale from 72 h before to 72 h after, days, a random 43% of them: 235 moved gales, mean -0.3 sd 6.1, false gain 4% loss 4%
+no real gale from 72 h before to 72 h after, days, only those that land with the first move: 238 moved gales, mean -0.9 sd 6.9, false gain 3% loss 5%
+no real gale from 72 h before to 72 h after, days, only those that land later: 311 moved gales, mean -0.6 sd 5.5, false gain 2% loss 1%
+no real gale from 72 h before to 72 h after, year, all that land, as in bench.py: 501 moved gales, mean -2.6 sd 4.6, false gain 5% loss 0%
+no real gale from 72 h before to 72 h after, year, a random 43% of them: 215 moved gales, mean -0.2 sd 6.6, false gain 3% loss 1%
+no real gale from 72 h before to 72 h after, year, only those that land with the first move: 111 moved gales, mean -0.5 sd 9.2, false gain 3% loss 3%
+no real gale from 72 h before to 72 h after, year, only those that land later: 390 moved gales, mean -2.1 sd 5.5, false gain 7% loss 0%
+no real gale from 72 h before to 24 h after, days, all that land, as in bench.py: 577 moved gales, mean -0.2 sd 4.8, false gain 3% loss 1%
+no real gale from 72 h before to 24 h after, days, a random 43% of them: 248 moved gales, mean +1.4 sd 6.9, false gain 1% loss 7%
+no real gale from 72 h before to 24 h after, days, only those that land with the first move: 296 moved gales, mean +0.4 sd 6.8, false gain 1% loss 6%
+no real gale from 72 h before to 24 h after, days, only those that land later: 281 moved gales, mean +1.5 sd 6.4, false gain 1% loss 7%
+no real gale from 72 h before to 24 h after, year, all that land, as in bench.py: 552 moved gales, mean -0.1 sd 5.4, false gain 3% loss 1%
+no real gale from 72 h before to 24 h after, year, a random 43% of them: 237 moved gales, mean +1.8 sd 7.3, false gain 1% loss 9%
+no real gale from 72 h before to 24 h after, year, only those that land with the first move: 144 moved gales, mean +0.3 sd 8.1, false gain 3% loss 1%
+no real gale from 72 h before to 24 h after, year, only those that land later: 408 moved gales, mean +0.7 sd 6.6, false gain 3% loss 5%

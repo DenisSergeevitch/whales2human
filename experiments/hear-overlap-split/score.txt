@@ -1,0 +1,266 @@
+Printed by replay.sh. The first three runs are the plan and its recount; the rest are post hoc.
+
+$ python3 -I experiments/hear-overlap-split/split.py <S62R folder>
+inputs checked: 66/66 match paired-opening.sha256
+file groups: 18
+  dev  CETI22-027
+  test CETI23-037,CETI23-038
+  dev  CETI23-070
+  test CETI23-086
+  dev  CETI23-093,CETI23-093b
+  test CETI23-104
+  dev  CETI23-109
+  test CETI23-116
+  dev  CETI23-131
+  test CETI23-157
+  dev  CETI23-163,CETI23-163b,CETI23-163c,CETI23-164
+  test CETI23-181,CETI23-184
+  dev  CETI23-190,CETI23-192
+  test CETI23-203,CETI23-203b,CETI23-203c,CETI23-205
+  dev  CETI23-213,CETI23-213b
+  test CETI23-221,CETI23-222,CETI23-223,CETI23-224,CETI23-225
+  dev  CETI23-232
+  test CETI23-239
+rows 1184 interleaved pairs 265 overlap rows 436 shared clicks 464 rows with a shared click 191
+  dev: files 15 rows 259 pairs 50 overlap rows 97
+  test: files 18 rows 925 pairs 215 overlap rows 339
+dev choice R0: g=0.55 dev recall 0.5058
+dev choice R1: r=3 C=0.6 dev recall 0.4208
+RESULTS (constants from dev)
+  dev  all      rows   259  R0   131 (0.506)  R1   109 (0.421)
+  dev  overlap  rows    97  R0     1 (0.010)  R1     4 (0.041)
+  dev  single   rows   162  R0   130 (0.802)  R1   105 (0.648)
+  dev  precision R0 131/194 = 0.675   R1 109/288 = 0.378
+  test all      rows   925  R0   444 (0.480)  R1   434 (0.469)
+  test overlap  rows   339  R0     0 (0.000)  R1     5 (0.015)
+  test single   rows   586  R0   444 (0.758)  R1   429 (0.732)
+  test precision R0 412/613 = 0.672   R1 403/791 = 0.509
+(A) test recall R1 - R0 = -0.0108  95% group bootstrap [-0.0276, +0.0121]  groups 9
+    single-row recall change R1 - R0 = -0.0256 (qualifier if < -0.05)
+    per test group (R0, R1, rows): [('CETI23-037', 70, 71, 124), ('CETI23-086', 3, 2, 7), ('CETI23-104', 5, 3, 8), ('CETI23-116', 6, 6, 8), ('CETI23-157', 10, 8, 18), ('CETI23-181', 8, 10, 20), ('CETI23-203', 70, 72, 173), ('CETI23-221', 258, 248, 535), ('CETI23-239', 14, 14, 32)]
+(A) verdict: FAIL
+    without CETI23-037: -0.0137
+    without CETI23-086: -0.0098
+    without CETI23-104: -0.0087
+    without CETI23-116: -0.0109
+    without CETI23-157: -0.0088
+    without CETI23-181: -0.0133
+    without CETI23-203: -0.0160
+    without CETI23-221: +0.0000
+    without CETI23-239: -0.0112
+AUDIO AUDIT
+  clicks left out (within 3 ms of another row's click): 930
+  eligible interleaved pairs 178 of 265; control single rows 191
+  all: separated pairs 164/178 = 0.921; separated control rows 24/191 = 0.126
+  test: separated pairs 124/132 = 0.939; separated control rows 13/136 = 0.096
+  dev: separated pairs 40/46 = 0.870; separated control rows 11/55 = 0.200
+(B) share difference +0.7957  95% group bootstrap [+0.6422, +0.8490]  groups 18
+(B) verdict: PASS
+    per group (sep pairs, pairs, sep ctrl, ctrl): [('CETI22-027', np.int64(24), 24, np.int64(0), 3), ('CETI23-037', np.int64(4), 4, np.int64(0), 7), ('CETI23-070', 0, 0, np.int64(0), 2), ('CETI23-086', np.int64(2), 2, np.int64(2), 3), ('CETI23-093', 0, 0, np.int64(2), 3), ('CETI23-104', 0, 0, np.int64(0), 4), ('CETI23-109', np.int64(3), 3, np.int64(2), 6), ('CETI23-116', np.int64(1), 1, np.int64(0), 1), ('CETI23-131', np.int64(0), 1, 0, 0), ('CETI23-157', np.int64(2), 3, np.int64(0), 3), ('CETI23-163', np.int64(4), 6, np.int64(5), 26), ('CETI23-181', np.int64(6), 6, np.int64(1), 3), ('CETI23-190', np.int64(2), 3, np.int64(1), 3), ('CETI23-203', np.int64(45), 47, np.int64(3), 11), ('CETI23-213', np.int64(7), 8, np.int64(0), 6), ('CETI23-221', np.int64(56), 61, np.int64(7), 103), ('CETI23-232', np.int64(0), 1, np.int64(1), 6), ('CETI23-239', np.int64(8), 8, np.int64(0), 1)]
+    without CETI22-027: +0.7814
+    without CETI23-037: +0.7891
+    without CETI23-086: +0.8034
+    without CETI23-109: +0.8011
+    without CETI23-116: +0.7946
+    without CETI23-131: +0.8009
+    without CETI23-157: +0.7981
+    without CETI23-163: +0.8151
+    without CETI23-181: +0.7963
+    without CETI23-190: +0.8034
+    without CETI23-203: +0.7917
+    without CETI23-213: +0.7938
+    without CETI23-221: +0.7299
+    without CETI23-232: +0.8022
+    without CETI23-239: +0.7913
+  eligible pairs with both rows reproduced by R1: 3; of those audio-separated: 3
+
+$ python3 -I experiments/hear-overlap-split/split.py <S62R folder> --wide
+inputs checked: 66/66 match paired-opening.sha256
+file groups: 18
+  dev  CETI22-027
+  test CETI23-037,CETI23-038
+  dev  CETI23-070
+  test CETI23-086
+  dev  CETI23-093,CETI23-093b
+  test CETI23-104
+  dev  CETI23-109
+  test CETI23-116
+  dev  CETI23-131
+  test CETI23-157
+  dev  CETI23-163,CETI23-163b,CETI23-163c,CETI23-164
+  test CETI23-181,CETI23-184
+  dev  CETI23-190,CETI23-192
+  test CETI23-203,CETI23-203b,CETI23-203c,CETI23-205
+  dev  CETI23-213,CETI23-213b
+  test CETI23-221,CETI23-222,CETI23-223,CETI23-224,CETI23-225
+  dev  CETI23-232
+  test CETI23-239
+rows 1184 interleaved pairs 348 overlap rows 526 shared clicks 464 rows with a shared click 191
+  dev: files 15 rows 259 pairs 50 overlap rows 97
+  test: files 18 rows 925 pairs 298 overlap rows 429
+dev choice R0: g=0.55 dev recall 0.5058
+dev choice R1: r=3 C=0.6 dev recall 0.4208
+RESULTS (constants from dev)
+  dev  all      rows   259  R0   131 (0.506)  R1   109 (0.421)
+  dev  overlap  rows    97  R0     1 (0.010)  R1     4 (0.041)
+  dev  single   rows   162  R0   130 (0.802)  R1   105 (0.648)
+  dev  precision R0 131/194 = 0.675   R1 109/288 = 0.378
+  test all      rows   925  R0   444 (0.480)  R1   434 (0.469)
+  test overlap  rows   429  R0    65 (0.152)  R1    68 (0.159)
+  test single   rows   496  R0   379 (0.764)  R1   366 (0.738)
+  test precision R0 412/613 = 0.672   R1 403/791 = 0.509
+(A) test recall R1 - R0 = -0.0108  95% group bootstrap [-0.0276, +0.0121]  groups 9
+    single-row recall change R1 - R0 = -0.0262 (qualifier if < -0.05)
+    per test group (R0, R1, rows): [('CETI23-037', 70, 71, 124), ('CETI23-086', 3, 2, 7), ('CETI23-104', 5, 3, 8), ('CETI23-116', 6, 6, 8), ('CETI23-157', 10, 8, 18), ('CETI23-181', 8, 10, 20), ('CETI23-203', 70, 72, 173), ('CETI23-221', 258, 248, 535), ('CETI23-239', 14, 14, 32)]
+(A) verdict: FAIL
+    without CETI23-037: -0.0137
+    without CETI23-086: -0.0098
+    without CETI23-104: -0.0087
+    without CETI23-116: -0.0109
+    without CETI23-157: -0.0088
+    without CETI23-181: -0.0133
+    without CETI23-203: -0.0160
+    without CETI23-221: +0.0000
+    without CETI23-239: -0.0112
+AUDIO AUDIT
+  clicks left out (within 3 ms of another row's click): 930
+  eligible interleaved pairs 178 of 348; control single rows 191
+  all: separated pairs 164/178 = 0.921; separated control rows 24/191 = 0.126
+  test: separated pairs 124/132 = 0.939; separated control rows 13/136 = 0.096
+  dev: separated pairs 40/46 = 0.870; separated control rows 11/55 = 0.200
+(B) share difference +0.7957  95% group bootstrap [+0.6422, +0.8490]  groups 18
+(B) verdict: PASS
+    per group (sep pairs, pairs, sep ctrl, ctrl): [('CETI22-027', np.int64(24), 24, np.int64(0), 3), ('CETI23-037', np.int64(4), 4, np.int64(0), 7), ('CETI23-070', 0, 0, np.int64(0), 2), ('CETI23-086', np.int64(2), 2, np.int64(2), 3), ('CETI23-093', 0, 0, np.int64(2), 3), ('CETI23-104', 0, 0, np.int64(0), 4), ('CETI23-109', np.int64(3), 3, np.int64(2), 6), ('CETI23-116', np.int64(1), 1, np.int64(0), 1), ('CETI23-131', np.int64(0), 1, 0, 0), ('CETI23-157', np.int64(2), 3, np.int64(0), 3), ('CETI23-163', np.int64(4), 6, np.int64(5), 26), ('CETI23-181', np.int64(6), 6, np.int64(1), 3), ('CETI23-190', np.int64(2), 3, np.int64(1), 3), ('CETI23-203', np.int64(45), 47, np.int64(3), 11), ('CETI23-213', np.int64(7), 8, np.int64(0), 6), ('CETI23-221', np.int64(56), 61, np.int64(7), 103), ('CETI23-232', np.int64(0), 1, np.int64(1), 6), ('CETI23-239', np.int64(8), 8, np.int64(0), 1)]
+    without CETI22-027: +0.7814
+    without CETI23-037: +0.7891
+    without CETI23-086: +0.8034
+    without CETI23-109: +0.8011
+    without CETI23-116: +0.7946
+    without CETI23-131: +0.8009
+    without CETI23-157: +0.7981
+    without CETI23-163: +0.8151
+    without CETI23-181: +0.7963
+    without CETI23-190: +0.8034
+    without CETI23-203: +0.7917
+    without CETI23-213: +0.7938
+    without CETI23-221: +0.7299
+    without CETI23-232: +0.8022
+    without CETI23-239: +0.7913
+  eligible pairs with both rows reproduced by R1: 3; of those audio-separated: 3
+
+$ python3 -I experiments/hear-overlap-split/recount.py <S62R folder>
+rows 1184 pairs 265
+chosen g 0.55 r 3 C 0.6
+(A) test R0 444/925 R1 434/925 diff -0.0108 [-0.0276, +0.0121] -> FAIL
+(B) pairs 164/178 ctrl 24/191 diff +0.7957 [+0.6422, +0.8490] -> PASS
+
+$ python3 -I experiments/hear-overlap-split/posthoc.py <S62R folder>
+rows 1184; exact duplicate rows 78; distinct listed calls 1106
+interleaved pairs 265; distinct pairs of distinct calls 212
+(A, distinct calls) dev: R0 131/259 = 0.506  R1 109/259 = 0.421
+(A, distinct calls) test: R0 412/847 = 0.486  R1 403/847 = 0.476
+(A, distinct calls) test diff -0.0106 [-0.0302, +0.0111]
+(B, distinct) separated pairs 181/197 = 0.919; control 25/199 = 0.126
+echo-like distinct pairs (same count, all gaps within 5 ms): 7; of them separated 5
+(B, distinct, no echo-like) separated 176/190 = 0.926
+   test: pairs 137/147  control 14/144
+   dev: pairs 39/43  control 11/55
+(B, distinct, no echo-like) diff +0.8007 [+0.6581, +0.8512]
+later row quieter than earlier in 106/190 distinct pairs; median level difference -1.5 dB
+not separated (file, group): [('CETI23-037', np.float64(0.6)), ('CETI23-157', np.float64(0.6)), ('CETI23-163b', np.float64(0.33)), ('CETI23-163b', np.float64(0.71)), ('CETI23-190', np.float64(0.36)), ('CETI23-203', np.float64(0.2)), ('CETI23-203b', np.float64(0.43)), ('CETI23-222', np.float64(0.71)), ('CETI23-222', np.float64(0.62)), ('CETI23-222', np.float64(0.52)), ('CETI23-224', np.float64(0.52)), ('CETI23-224', np.float64(0.2)), ('CETI23-225', np.float64(0.37)), ('CETI23-232', np.float64(0.72))]
+
+$ python3 -I experiments/hear-overlap-split/stereo027.py <S62R folder>
+channel correlation (whole file, band-passed): 0.936
+interleaved pairs 24, eligible 24; delay-separated 0/24
+control single rows 3; delay-separated 0/3
+median |delay difference| between paired rows (ms): 0.0
+median within-row delay SD (ms): 0.0
+  rows   1,  2  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows   7,  8  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows  10, 11  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows  12, 13  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows  16, 17  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows  18, 19  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows  20, 21  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows  22, 23  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows  25, 26  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows  28, 29  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows  30, 31  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows  32, 33  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows  34, 35  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows  38, 39  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows  43, 44  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows  45, 46  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows  47, 48  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows  49, 50  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows  52, 53  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows  54, 55  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows  60, 61  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows  62, 63  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows  66, 67  sep 0.00  median delay -0.010 vs -0.010 ms
+  rows  78, 79  sep 0.00  median delay -0.010 vs -0.010 ms
+
+$ python3 -I experiments/hear-overlap-split/posthoc_review.py <S62R folder>
+1. wider grid: dev choice r=3 C=0.6 dev 109/259 = 0.421 (R0 dev 131/259 = 0.506)
+   test R0 444 R1 434 of 925; diff -0.0108 [-0.0276, +0.0121]
+2. pairs not eligible (plan rule): {'duplicate row in pair': 76, 'a row has <3 clicks after 3 ms rule': 11}
+4. strict exclusion: pairs 164/178 separated, size-matched chance 12.0 (0.068); controls 24/191, chance 37.6 (0.197); median clicks per pair 10, per control 7
+   pairs: observed minus size-matched chance share +0.8538 [+0.7818, +0.8913] over 15 groups
+3/4. loose exclusion: pairs 164/178 separated, size-matched chance 11.8 (0.066); controls 24/191, chance 37.7 (0.197); median clicks per pair 10, per control 7
+   pairs: observed minus size-matched chance share +0.8552 [+0.7841, +0.8915] over 15 groups
+
+$ python3 -I experiments/hear-overlap-split/posthoc_controls.py <S62R folder>
+1. dated recordings 12 of 33; blocks: plan 18, plan + known days 15, numbers up to 5 apart + known days 14
+   March 04 is in more than one plan group: 109 dev, 116 test
+   March 10 is in more than one plan group: 184 test, 192 dev
+   March 13 is in more than one plan group: 205 test, 221 test, 225 test
+   (A) plan groups: R0 444 R1 434 of 925; -0.0108 [-0.0302, +0.0120] over 9 blocks
+   (A) known days joined: R0 444 R1 434 of 925; -0.0108 [-0.0588, +0.0120] over 8 blocks
+   (A) numbers up to 5 apart + known days: R0 444 R1 434 of 925; -0.0108 [-0.0526, +0.0119] over 7 blocks
+   (A) known days joined, test groups on a dev day left out: R0 430 R1 418 of 897; -0.0134 [-0.1000, -0.0023] over 6 blocks
+   tuned without the dev groups on a documented test day (109, 190, 192)
+      12 files, 209 rows: g 0.55 r 3 C 0.6; listed rows reproduced by the tracker at C 0.6: r 2 65, r 3 84, r 4 83, r 6 80
+   (A) those constants, known days joined: R0 444 R1 434 of 925; -0.0108 [-0.0588, +0.0120] over 8 blocks
+   file numbers rise with the 12 known dates: True
+   tuned also without 213 and 213b (13 March by number)
+      10 files, 175 rows: g 0.55 r 4 C 0.6; listed rows reproduced by the tracker at C 0.6: r 2 52, r 3 70, r 4 71, r 6 70
+   (A) those constants, plan groups: R0 444 R1 421 of 925; -0.0249 [-0.0374, -0.0082] over 9 blocks
+   (A) those constants, known days joined: R0 444 R1 421 of 925; -0.0249 [-0.0429, -0.0128] over 8 blocks
+   tuned also without 093 and 093b (2 or 3 March by number)
+      8 files, 159 rows: g 0.5 r 6 C 0.6; listed rows reproduced by the tracker at C 0.6: r 2 40, r 3 57, r 4 58, r 6 59
+   (A) those constants, plan groups: R0 451 R1 420 of 925; -0.0335 [-0.0462, -0.0034] over 9 blocks
+   (A) those constants, known days joined: R0 451 R1 420 of 925; -0.0335 [-0.0516, +0.0000] over 8 blocks
+   (A) planned constants, without test files of 4, 10 and 13 March (181 and 222 to 224 by number): R0 163 R1 163 of 351; +0.0000 [-0.1000, +0.0169] over 6 blocks
+   (A) planned constants, also without 086 and 104: R0 155 R1 158 of 336; +0.0089 [-0.0400, +0.0213] over 4 blocks
+2-3. separated at 0.8, by feature
+   interleaved pairs [178]: level 136 (0.764), centroid 111 (0.624), both 83 (0.466), either 164 (0.921)
+   pairs separated by centroid only 28, by level only 53
+   single rows, odd/even clicks (planned control) [191]: level 17 (0.089), centroid 11 (0.058), both 4 (0.021), either 24 (0.126)
+   single rows, first/second half [191]: level 67 (0.351), centroid 52 (0.272), both 19 (0.099), either 100 (0.524)
+   single rows, click order of a random pair [191]: level 0.142, centroid 0.133, both 0.032, either 0.242
+   interleaved pairs thinned to the control sizes [178]: level 0.784, centroid 0.654, both 0.514, either 0.923
+   neighbouring rows, no overlap, under 5 s apart [441]: level 285 (0.646), centroid 234 (0.531), both 169 (0.383), either 350 (0.794)
+   (B) odd/even, plan groups: +0.7957 [+0.6433, +0.8500] over 18 blocks
+   (B) odd/even, known days joined: +0.7957 [+0.6023, +0.8489] over 15 blocks
+   (B) odd/even, numbers up to 5 apart + known days: +0.7957 [+0.5996, +0.8478] over 14 blocks
+   (B) odd/even, the same with 213 on 13 March: +0.7957 [+0.5782, +0.8470] over 13 blocks
+   (B) first/second half, numbers up to 5 apart + known days: +0.3978 [+0.3284, +0.5088] over 14 blocks
+   (B) pair click order, plan groups: +0.6791 [+0.6104, +0.7067] over 18 blocks
+   (B) pair click order, numbers up to 5 apart + known days: +0.6791 [+0.5653, +0.7065] over 14 blocks
+   (B) pair click order, the same with 213 on 13 March: +0.6791 [+0.5615, +0.7126] over 13 blocks
+   (B) pair click order, pairs thinned, numbers up to 5 apart + known days: +0.6811 [+0.5868, +0.7056] over 14 blocks
+   (B) pair click order, centroid alone, numbers up to 5 apart + known days: +0.4909 [+0.2030, +0.5551] over 14 blocks
+   chance that a click of the later row comes after one of the earlier row: median 0.80; below 0.6 in 36 pairs, 30 of them separated
+4. interleaved pairs, development and test together
+   pairs: 265
+   same count: 141
+   both five clicks: 129
+   same count and all gaps within 20%: 48
+   same count and all gaps within a factor of 1.5: 104
+   median gap within 20%: 129
+   later row starts 0.1 to 0.6 s after the earlier: 166
+   later row's first click opens its own track: 64
+   test rows in an interleaved pair 339: 70 repeat another row exactly, 20 share a click with a different row
+5. echo-like among 178 eligible pairs: same count and all gaps within 5 ms 5; every click of the shorter row at one lag 12; at least 4 clicks at one lag 17
+   without any of these: 150 of 161 separated
+6. CETI22-027: correlation of channel 2 with channel 1 at lags -2 to +2 samples: 0.936, 0.985, 0.936, 0.811, 0.654; channel 2 minus channel 1 +10.5 dB

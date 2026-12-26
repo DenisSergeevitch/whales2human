@@ -1,0 +1,9 @@
+1260 calls in 122 recordings
+pairs that overlap, starts less than .5 s apart, one call heard twice: 19 of 34 = 0.56, 95% interval by 24 recordings 0.38 to 0.74
+all pairs that start less than .5 s apart, one call heard twice: 19 of 38 = 0.50, 95% interval by 27 recordings 0.34 to 0.67
+control, starts 1 to 3 s apart, one call heard twice: 0 of 124 = 0.00, 95% interval by 42 recordings 0.00 to 0.00
+kinds: {'copy': 19, 'two': 14, 'row': 4, 'part': 1}
+one call heard twice: the later one is the weaker in 15 of 19, by 6.6 dB in the middle
+other overlapping pairs: the later one is the weaker in 10 of 15, by 0.9 dB in the middle
+lags of the echoes, ms: 0.1 4.4 5.4 5.5 9.0 9.0 10.1 10.8 11.2 11.5 11.6 12.3 14.0 14.9 14.9 18.0 25.8 31.6 47.4
+calls of two recordings laid over each other: 14 of 100000 pass for an echo

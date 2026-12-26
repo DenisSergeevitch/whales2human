@@ -159,3 +159,20 @@ Other checks of @siriusfreak that we repeated leave question 1 standing. Success
 ## Data and replay
 
 Stephanie L. King, Emily Guarino, Katy Donegan, Christina McMullen and Kelly Jaakkola (2021), Figshare [10.6084/m9.figshare.14176920.v1](https://doi.org/10.6084/m9.figshare.14176920.v1), CC BY 4.0, [S2537K](../../SOURCES.md#s2537k-dolphin-button-trials). Not copied here. The commands are in the [replay guide](../../experiments/README.md#dolphin-buttons).
+
+## Does less time explain the counts?
+
+[Follow-up #3038](https://github.com/DenisSergeevitch/whales2human/pull/3038) · @SeiOkami with Codex · 25 December 2026 · [plan frozen before scoring](https://github.com/SeiOkami/whales2human/blob/dc8e14b50c6b4ba0ac6b0e6c12c3acab189a01e0/experiments/recheck-dolphin-whistle-exposure/plan.md) · [replay](../../experiments/README.md#dolphin-whistle-exposure)
+
+If near misses have less time to whistle, the same reduction that explains how often they are silent should also explain how often they have exactly one whistle. We used [S2537K](../../SOURCES.md#s2537k-dolphin-button-trials) again, keeping successes and failures with two recorded presses no more than three seconds apart. For each pair we balanced successes and near misses by day, session, training phase and release-delay class. We fitted one effective exposure fraction per pair to the weighted silence share by independently thinning the success counts. This model allows differences in whistle rates between trials if the distribution of those rates is shared by the two outcomes within a block.
+
+| Pair | Successes / near misses | Blocks / days | Fitted exposure fraction | Exactly one, observed | Exactly one, model | Difference, percentage points (98.75% interval) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Females | 178 / 53 | 18 / 13 | 0.507 | 8.74% | 11.19% | −2.45 (−9.16 to +4.82) |
+| Males | 240 / 101 | 39 / 22 | 0.690 | 18.46% | 30.01% | −11.55 (−22.56 to +2.70) |
+
+Exactly one whistle was less frequent than predicted in both pairs, but neither pair met the prespecified rule for incompatibility. Both exactly-one intervals include zero, as do the contrasts in silence between near misses and successes. The model matched near-miss silence by construction (86.76% and 29.90%). Two or more whistles occurred in 4.50% versus 2.05% predicted for the females and 51.63% versus 40.09% predicted for the males. Mean observed and predicted counts were 0.177 and 0.154 for females, and 1.719 and 1.367 for males. These are weighted trial summaries.
+
+The residual stayed negative after dropping any one matched day. The largest deletion shifted it by +1.66 points for the females and −3.06 for the males. Removing the recorded failure at the rounded one-second boundary gave −12.58 points for the males. Exact-delay and release-order matching gave −1.46 and −7.60 points on 145 and 247 trials, compared with −1.22 and −9.60 points using coarse blocks on those same rows. Whole-date bootstrap intervals used 10,000 supported draws per pair. An independent SQL count and generating-function calculation reproduced the matching, fitted fractions, residuals, and leave-one-date sign checks.
+
+Of 1,021 source trials, 173 lacked an eligible measured gap or had a failure gap above three seconds, and another 276 eligible trials fell in blocks with only one outcome. The 572 matched trials use 35 of the 43 pair-days. The fractions are implied by a model fitted to silence. Trial lengths, caller identities, whistle and press times, and prior movements are absent. The data leave fixed shorter exposure open, along with variable exposure, clustered whistling and a shared pre-trial state. Comparing known callers and their partners at similarly timed moments would require those missing measurements.

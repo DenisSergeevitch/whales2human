@@ -1,0 +1,23 @@
+== B1 limit on the pre-trigger gap (post hoc) ==
+S02 limit 5.000000 ms: 35/37 vs 36.00, 13 dates, pairs 27, -1 to -1; min after removing one date -1 to +0
+S02 limit 9.999999 ms: 62/64 vs 60.33, 19 dates, pairs 41, +1 to +2; min after removing one date +0 to +2
+S02 limit 10.000000 ms: 62/64 vs 60.33, 19 dates, pairs 41, +1 to +2; min after removing one date +0 to +2
+S02 limit 10.000001 ms: 62/65 vs 60.33, 20 dates, pairs 42, +1 to +2; min after removing one date +0 to +2
+S02 limit 15.000000 ms: 85/88 vs 81.00, 23 dates, pairs 54, +3 to +5; min after removing one date +2 to +4
+S02 limit 20.000000 ms: 96/99 vs 89.00, 25 dates, pairs 58, +7 to +8; min after removing one date +5 to +8
+S02 limit 30.000000 ms: 113/118 vs 100.83, 27 dates, pairs 63, +6 to +9; min after removing one date +5 to +7
+S02 limit 10 ms, exact decimals of printed values: 62/65 vs 60.33, 20 dates, pairs 42, +1 to +2; min after removing one date +0 to +2
+
+== Pairs on B1 dates with a nonzero minimum (limit 10 ms, floats) ==
+  1985-04-16 forecast row 4600 loc GAL t=7 clicks 9 hit 1 peer expectation 0.00
+     pair 4600-19329 score +1
+     pair 4600-19330 score +1
+  2013-02-16 forecast row 8056 loc GAL t=7 clicks 11 hit 1 peer expectation 0.00
+     pair 8056-19316 score +1
+  2013-05-22 forecast row 19916 loc MID t=9 clicks 14 hit 0 peer expectation 1.00
+     pair 19916-19960 score -1
+
+== B1 on S05 at other limits (post hoc) ==
+S05 withheld limit 5 ms: 26/27 vs 22.17, 1 dates, pairs 19, +1 to +5; min after removing one date +0 to +0
+S05 withheld limit 10 ms: 35/36 vs 28.50, 1 dates, pairs 23, +4 to +9; min after removing one date +0 to +0
+S05 withheld limit 20 ms: 57/59 vs 42.67, 1 dates, pairs 25, +6 to +11; min after removing one date +0 to +0

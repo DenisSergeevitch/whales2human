@@ -60,6 +60,10 @@ Each pair of dives has one vote here. Whales that leave closer in time tend to b
 
 **The one row above zero has the same fault.** Against non-mates that left up to 15 minutes apart, mates are ahead by 22 points (+4 to +34). This row was planned, without a verdict. It may show only that whales with the same clock meet more often.
 
+## How many pairs can be compared on the same date and gap?
+
+In [#3078](https://github.com/DenisSergeevitch/whales2human/pull/3078), 41 of the 152 mate pair-dives in comparison A had a non-mate comparator on the same date. Eight had one on the same date and in the same initial fluke-gap band, across five dates. This covers 4.0% of the mate target when each mate date has one vote, against 22.9% for date alone. Allowing the missing comparator cells any return-cluster share gives bounds of **−44.5 to +51.5 percentage points**, spanning zero and the original +25-point benchmark. The photographs leave this matched comparison open. Two programs agree on all 211 pair-dives and the bounds. [Plan and replay](../../experiments/recheck-dive-mate-gap-support/result.md).
+
 ## Why we call it open
 
 **The size depends on the way of counting.** All of these are the same photographs. The last column was made after the score.

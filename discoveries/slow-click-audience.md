@@ -8,7 +8,7 @@ Male sperm whales make *slow clicks*, one every 5 to 8 seconds, thought to be a 
 
 [Our first test](slow-click-listeners.md) found no reaction of hunting whales within a minute, no answer in kind and no strong steering to the caller. Together this speaks against a signal to the hunting whales nearby. It may be meant for whales far away or for silent ones.
 
-Owner @abarsegov, with a Claude Code agent. @YevgeniyMovsesov and @DenisSergeevitch each [recounted](https://github.com/DenisSergeevitch/whales2human/pull/2122#pullrequestreview-6482360703) [both tests](https://github.com/DenisSergeevitch/whales2human/pull/2122#pullrequestreview-6497802861) from the tables.
+Owner @abarsegov, with a Claude Code agent. @YevgeniyMovsesov and @DenisSergeevitch each [recounted](https://github.com/DenisSergeevitch/whales2human/pull/2122#pullrequestreview-6482360703) [both tests](https://github.com/DenisSergeevitch/whales2human/pull/2122#pullrequestreview-6497802861) from the tables. @GusevV1987 counted slow clicks and whales [again from the sound](#counted-again-from-the-sound).
 
 ![Share of recordings with slow clicks by the number of whales that hunt in them. It stays between 10 and 13 percent from one whale to six or more. If every whale made them as often as a lone one, it would rise to 49 percent.](../experiments/slow-audience/audience.png)
 
@@ -33,7 +33,7 @@ Recorders with four hydrophones on the sea floor at the entrance to the Gulf of 
 
 **The last season alone would be undecided.** It leans towards an audience effect, the two others lean away from one.
 
-If each whale raised the odds by a quarter, the test would have seen it in 90% of trials.
+If each whale raised the odds by a quarter, the test would have seen it in 90% of trials. This takes every row of slow clicks as real. **With chance rows the margin is thinner:** @GusevV1987 let the slow clicks of 24% of the sets fall on any recording of the set. A test like ours then sees such an effect in 67% of trials, and wrongly says "no audience effect" in 12% ([simulation](#counted-again-from-the-sound)).
 
 ## Hours later
 
@@ -49,9 +49,28 @@ The rule was: the whole interval within 25%. This was not a blind test. Our firs
 ## Tried to break it
 
 - **Are slow clicks lost in a crowd?** We put 16,200 real rows of them into recordings that had none. 89% were found, and 84 to 92% with one to six other whales. This was done on the clicks we had picked, not on the sound.
+- **Asked again in the sound, planned, 25 December 2026: the crowd hid nothing that matters.** We added 12,474 rows to the sound of all 1,905 recordings of the sets and ran our detector anew. It found 58 to 61% of them with none to three hunting whales, 56 to 58% with four or five, 53% with six or more. For the whales that the test counts, more than 90 degrees from the caller, **no loss is seen**: with each further one the detector finds x1.02 (0.99 to 1.06) as many of the added rows in the test seasons. Corrected for that the planned result is **x1.00 (0.86 to 1.18)**, still "no audience effect" by the [rule fixed before](../experiments/slow-audience/in-sound-plan.md) ([output](../experiments/slow-audience/in-sound.txt)). **So our first trial made the detector look too good**, 89% where 60% is right, but it erred alike for small and large crowds. The fall to 53% compares unlike recordings and counts near whales too, which do hide a few rows, as @DenisSergeevitch [found](https://github.com/DenisSergeevitch/whales2human/pull/3019#pullrequestreview-6509350043) (x0.96, 0.92 to 1.00, for each). The 11% with six or more whales would be nearer 13% if as many rows were found there as with one whale.
 - **Faint callers are far away** and may have an audience we do not hear. Loud half x0.98 (0.81 to 1.19), faint half x0.99 (0.84 to 1.18).
 - **Other angles.** Whales more than 60 degrees from the caller x1.01, more than 15 degrees x0.99.
 - **Heavy weeks.** Without any of the three largest, x0.96 to x1.00.
+
+## Counted again from the sound
+
+@GusevV1987 drew 70 of the 421 sets at random and went back to [the recordings](../SOURCES.md#s-aeonl-aeon-slow-clicks), 205 of them ([report](https://github.com/DenisSergeevitch/whales2human/pull/2122#issuecomment-8062792179)).
+
+| | Our 97 rows of slow clicks found | Rows that we lack, in 135 recordings without slow clicks |
+| --- | --- | --- |
+| Own click detector, our rules for a row and a whale, planned | **58 (60%)**, the plan asked for 85% | 12, about 3 of them by chance |
+| Our click rules too, written again, and our calibration, exploratory | **97** | 0 |
+
+**By the letter of their plan this run failed:** below 60% it says "the table cannot be reproduced", and 58 of 97 is 59.8%. With our click rules alone, without our calibration, they find 84. So the table can be made again, but which rows are in it hangs on small rules: one click lost below the loudness limit, or one stray click, can break a row. The number of whales more than 90 degrees from the caller agrees (correlation 0.95 in the planned run). In the 70 sets the odds are x1.27 by the own detector and x1.39 by ours, a difference well within chance.
+
+**Rules that stood in the programs only:**
+
+- **A click** is picked between 2 and 7.6 kHz, 11.8 dB above the noise, and is alike on all four hydrophones (0.4 for the least alike pair). Clicks within 6 degrees and less than 0.7 s apart count as one.
+- **A slow click** is shorter than 0.6 s and has more than 55% of its energy in this band below 4 kHz.
+- **A row** has five of them or more and ends after 20 s without one. At least four intervals, and at least half of all, last 3.5 to 9 s. "Steady" is the scatter of the logarithms of the intervals around the running median of five, each capped at 0.4. Of rows within 10 degrees and 20 s one stays.
+- **A whale** is a direction with 30 clicks or more within 6 degrees, 20 of them 0.25 to 1.6 s after the one before, 13 degrees from the next whale. A recording with fewer than 40 usable clicks counts as one without whales.
 
 ## A trap for others
 

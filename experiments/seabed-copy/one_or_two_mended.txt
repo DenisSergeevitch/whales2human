@@ -1,0 +1,12 @@
+share of the energy around the return that one copy of the click explains, median of the minutes
+
+                          samples   quarter   middle   quarter   under .8
+laid in by hand, height 0.06    69      0.96      0.98      0.99        0%
+laid in by hand, height 0.12    69      0.99      0.99      0.99        0%
+laid in by hand, height 0.2    69      0.99      0.99      1.00        0%
+sign sure                     67      0.63      0.75      0.81       72%
+sign in between               87      0.57      0.68      0.78       80%
+too few minutes               25      0.48      0.59      0.74       84%
+may be the whale             118      0.56      0.62      0.76       84%
+
+sign sure less sign in between: 0.07, p by lot 0.01438

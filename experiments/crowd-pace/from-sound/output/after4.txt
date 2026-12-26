@@ -1,0 +1,58 @@
+ALL TRACKS
+  1701 tracks of no whale, 81 of them in hosts without a counted whale (left as they are)
+  planned                                                                  -2.25% (-3.71 to -0.79) | larger of two spreads (-3.06 to -1.45) | both at once (-3.47 to -0.99)
+  each has the mean interval of the counted whales of its host             -2.41% (-3.90 to -0.92) | larger of two spreads (-3.23 to -1.58) | both at once (-3.63 to -1.20)
+  each measured against the counted whales of its host                     +0.19% (-0.89 to +1.26) | larger of two spreads (-0.57 to +0.94) | both at once (-0.96 to +1.42)
+  VERDICT: undecided; the page minus the bias -2.49% (-4.10 to -0.88)
+     by the larger of two spreads: it does not; the page minus the bias -2.49% (-3.90 to -1.07)
+     by both at once: undecided; the page minus the bias -2.49% (-4.18 to -0.79)
+  their interval against the counted whales of the same host: +0.1% (95%, whole days drawn: -2.6 to +3.4), 1620 tracks on 69 days
+EVEN TRACKS
+  1437 tracks of no whale, 70 of them in hosts without a counted whale (left as they are)
+  planned                                                                  -1.96% (-3.41 to -0.50) | larger of two spreads (-2.82 to -1.09) | both at once (-3.19 to -0.67)
+  each has the mean interval of the counted whales of its host             -1.94% (-3.43 to -0.45) | larger of two spreads (-2.81 to -1.07) | both at once (-3.21 to -0.69)
+  each measured against the counted whales of its host                     +0.12% (-1.15 to +1.39) | larger of two spreads (-0.77 to +1.01) | both at once (-1.17 to +1.43)
+  VERDICT: undecided; the page minus the bias -2.72% (-4.58 to -0.86)
+     by the larger of two spreads: undecided; the page minus the bias -2.72% (-4.34 to -1.10)
+     by both at once: undecided; the page minus the bias -2.72% (-4.60 to -0.84)
+  their interval against the counted whales of the same host: -0.5% (95%, whole days drawn: -3.6 to +3.2), 1367 tracks on 67 days
+  others 0: tracks of no whale 58, 4% of the tracks scored, 4% of all tracks in the mixes
+  others 1: tracks of no whale 164, 9% of the tracks scored, 6% of all tracks in the mixes
+  others 2-3: tracks of no whale 417, 18% of the tracks scored, 7% of all tracks in the mixes
+  others 4-8: tracks of no whale 1062, 47% of the tracks scored, 11% of all tracks in the mixes
+
+AMAR384 ALONE
+ALL TRACKS
+  796 tracks of no whale, 34 of them in hosts without a counted whale (left as they are)
+  planned                                                                  -0.97% (-2.37 to +0.42) | larger of two spreads (-1.91 to -0.04) | both at once (-2.32 to +0.31)
+  each has the mean interval of the counted whales of its host             -1.01% (-2.59 to +0.56) | larger of two spreads (-1.90 to -0.12) | both at once (-2.36 to +0.35)
+  each measured against the counted whales of its host                     +0.12% (-1.20 to +1.44) | larger of two spreads (-1.03 to +1.27) | both at once (-1.49 to +1.55)
+  their interval against the counted whales of the same host: -0.4% (95%, whole days drawn: -2.9 to +2.1), 762 tracks on 40 days
+EVEN TRACKS
+  681 tracks of no whale, 33 of them in hosts without a counted whale (left as they are)
+  planned                                                                  -0.61% (-2.02 to +0.81) | larger of two spreads (-1.57 to +0.35) | both at once (-2.11 to +0.89)
+  each has the mean interval of the counted whales of its host             -0.49% (-2.00 to +1.02) | larger of two spreads (-1.43 to +0.44) | both at once (-1.96 to +0.99)
+  each measured against the counted whales of its host                     +0.12% (-1.55 to +1.79) | larger of two spreads (-1.20 to +1.44) | both at once (-1.69 to +1.81)
+  their interval against the counted whales of the same host: -0.6% (95%, whole days drawn: -3.2 to +2.0), 648 tracks on 38 days
+  others 0: tracks of no whale 31, 4% of the tracks scored, 4% of all tracks in the mixes
+  others 1: tracks of no whale 90, 8% of the tracks scored, 6% of all tracks in the mixes
+  others 2-3: tracks of no whale 194, 15% of the tracks scored, 5% of all tracks in the mixes
+  others 4-8: tracks of no whale 481, 44% of the tracks scored, 9% of all tracks in the mixes
+
+AMAR705 ALONE
+ALL TRACKS
+  905 tracks of no whale, 47 of them in hosts without a counted whale (left as they are)
+  planned                                                                  -3.70% (-6.18 to -1.22) | larger of two spreads (-5.08 to -2.32) | both at once (-5.55 to -1.74)
+  each has the mean interval of the counted whales of its host             -3.98% (-6.39 to -1.58) | larger of two spreads (-5.41 to -2.55) | both at once (-5.95 to -2.15)
+  each measured against the counted whales of its host                     +0.28% (-1.45 to +2.01) | larger of two spreads (-1.06 to +1.61) | both at once (-1.56 to +2.01)
+  their interval against the counted whales of the same host: +0.5% (95%, whole days drawn: -3.8 to +7.7), 858 tracks on 29 days
+EVEN TRACKS
+  756 tracks of no whale, 37 of them in hosts without a counted whale (left as they are)
+  planned                                                                  -3.43% (-5.84 to -1.01) | larger of two spreads (-4.92 to -1.94) | both at once (-5.33 to -1.33)
+  each has the mean interval of the counted whales of its host             -3.51% (-5.93 to -1.10) | larger of two spreads (-4.96 to -2.06) | both at once (-5.64 to -1.61)
+  each measured against the counted whales of its host                     +0.13% (-1.79 to +2.05) | larger of two spreads (-1.43 to +1.69) | both at once (-1.89 to +2.07)
+  their interval against the counted whales of the same host: -0.3% (95%, whole days drawn: -5.5 to +7.1), 719 tracks on 29 days
+  others 0: tracks of no whale 27, 5% of the tracks scored, 5% of all tracks in the mixes
+  others 1: tracks of no whale 74, 11% of the tracks scored, 7% of all tracks in the mixes
+  others 2-3: tracks of no whale 223, 22% of the tracks scored, 9% of all tracks in the mixes
+  others 4-8: tracks of no whale 581, 49% of the tracks scored, 12% of all tracks in the mixes

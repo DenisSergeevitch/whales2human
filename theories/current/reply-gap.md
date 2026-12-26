@@ -60,6 +60,10 @@ The [plan](../../experiments/near-overlap-plan.md) was frozen before the compari
   - **The turn depletion is robust; the overlap excess depends on these near codas.**
 - **Independent check.** A second implementation written only from the plans reproduced every count.
 
+## How much depends on consecutive onsets?
+
+The [adjacency audit](../failed/reply-adjacency.md) on the same ten S19A dates found 104 / 249.020 starts at 0.25–2 s with consecutive onsets and 131 / 274.762 when allowing intervening marks. This recovered 10.2% of the deficit against the shared shuffles. It measures sensitivity to the filter on these listings.
+
 ## What this means
 
 - "Turn-taking within 2 s" should not be used as evidence that whales answer each other promptly. In these data they do the opposite.

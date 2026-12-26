@@ -1,0 +1,17 @@
+own codas 1423, double credits dropped 102
+codas in long stays 630
+Unit A active/quiet by type: {'1+1+3': (14, 65), '10R': (0, 1), '10i': (0, 15), '5R1': (0, 1), '6R': (0, 1), '6i': (0, 7), '9R': (1, 0)}
+T* 10i, log OR -1.851, gate p 0.1469 -> FAILED; test codas of T* in active/quiet: 0 of 63
+VERDICT (recount): not found (gate failed)
+
+POST HOC after review
+  unit F: active 12 quiet 3; 1+1+3 active 12 quiet 3
+  unit S: active 8 quiet 15; 1+1+3 active 8 quiet 15
+  unit U: active 6 quiet 19; 1+1+3 active 6 quiet 8
+  tag 078a: active 6 (6 1+1+3), quiet 0 (0 1+1+3); MH stratum defined: False
+  tag 078c: active 5 (5 1+1+3), quiet 3 (3 1+1+3); MH stratum defined: False
+  tag 085a: active 0 (0 1+1+3), quiet 19 (8 1+1+3); MH stratum defined: False
+  tag 090a: active 7 (7 1+1+3), quiet 0 (0 1+1+3); MH stratum defined: False
+  tag 119a: active 0 (0 1+1+3), quiet 12 (12 1+1+3); MH stratum defined: False
+  tag 119b: active 8 (8 1+1+3), quiet 3 (3 1+1+3); MH stratum defined: False
+  bouts (gap > 300 s) among active/quiet own codas: Unit A 4, test units 11; Unit A 10i codas in 2 bouts

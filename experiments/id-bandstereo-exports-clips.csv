@@ -1,0 +1,6 @@
+panel,n,cue,linked_cue,invalid,missing,onset_changed,ambiguous,linked,role_changed,wearer_changed,dialogue_gap_changed,duration_changed,catalog_count_changed,catalog_gap_changed,retag_failed,retag_changed,dialog_failed,dialog_changed
+mapped,218,92,91,3,6,0,0,209,0,0,0,25,,,,,,
+used,172,92,91,1,6,0,0,165,0,0,0,20,3,5,1,0,0,0
+before,144,78,78,0,2,0,0,142,0,0,0,16,2,2,0,0,0,0
+matched,98,53,53,0,2,0,0,96,0,0,0,10,2,2,0,0,0,0
+greedy,56,33,33,0,1,0,0,55,0,0,0,7,1,1,0,0,0,0

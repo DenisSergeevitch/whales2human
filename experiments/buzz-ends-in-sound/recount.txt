@@ -1,0 +1,111 @@
+1. THE FIRST TEST (plan.md)
+
+31 ends on 14 days. Finished: 27 (87%) on 14 days, 7 of these steady.
+Places where at least half of the planted ends count: 31 of 34, the places of these ends.
+  A029: 1.8% of the planted ends count, 0% and 4% in the two ways, not used
+  A135: 53.2% of the planted ends count, 94% and 12% in the two ways, used
+  N002: 1.5% of the planted ends count, 2% and 1% in the two ways, not used
+  N058: 64.0% of the planted ends count, 79% and 49% in the two ways, used
+  N067: 2.0% of the planted ends count, 4% and 0% in the two ways, not used
+
+Steady, days counted equally: 17.3% (4.8% to 31.5%)
+
+All planted ends of a day in one pool:
+  mean       calls  ruler 71.1%, real minus ruler -53.9 points (-68.4 to -38.7)
+  mean       buzzes ruler 29.7%, real minus ruler -12.5 points (-26.0 to +2.0)
+  neighbours calls  ruler 68.1%, real minus ruler -50.8 points (-65.4 to -36.4)
+  neighbours buzzes ruler 30.1%, real minus ruler -12.8 points (-27.3 to +2.5)
+  Reading: UNEVEN
+  Steady ends that would change it if read the other way: 6 of 7 A012 A018 A033 A053 N030 N034
+  Uneven ends that would change it if read the other way: 0 of 20
+
+Each place of a day counts alike:
+  mean       calls  ruler 71.0%, real minus ruler -53.7 points (-68.3 to -38.5)
+  mean       buzzes ruler 29.6%, real minus ruler -12.3 points (-26.0 to +2.2)
+  neighbours calls  ruler 68.7%, real minus ruler -51.5 points (-65.8 to -37.1)
+  neighbours buzzes ruler 30.4%, real minus ruler -13.2 points (-27.6 to +2.1)
+  Reading: UNEVEN
+  Steady ends that would change it if read the other way: 6 of 7 A012 A018 A033 A053 N030 N034
+  Uneven ends that would change it if read the other way: 0 of 20
+
+The rule about the second program cannot be checked: its readings are not in these tables.
+
+
+2. THE SECOND TEST (second/plan.md)
+
+93 new ends have the three signs. In 26 places the rulers lie 25 points apart. 14 places on 11 days keep all three rules.
+Fallen out by "exactly as planted": N015 7.4%, N063 1.0%, B014 12.7%, B054 18.2%, B055 9.7%, B213 14.2%, B219 13.5%, B238 10.2%, C018 0.8%, C028 0.0%
+Fallen out by the foreign sound: N085 28.3%, B213 39.9%, B332 28.7%, C018 40.7%, C028 99.7%
+
+end   day                          calls  buzzes   exactly as planted (averaged like the shares)   foreign
+A050  Blake Escarpment 2019-02-08  51.5%   21.5%               39.08%                  41.6%            0.4%
+A076  Blake Escarpment 2019-11-02  48.4%   21.2%               27.66%                  27.0%            0.1%
+A083  Blake Escarpment 2020-06-07  50.8%   25.1%               28.57%                  28.1%            0.1%
+A099  Blake Escarpment 2020-06-12  69.4%   18.7%               24.58%                  25.2%            2.4%
+A118  Savannah Deep 2018-11-30     76.7%   28.1%               49.60%                  51.3%            0.1%
+B002  Blake Escarpment 2018-11-25  63.3%   27.3%               64.69%                  64.4%            2.6%
+B056  Blake Escarpment 2019-06-16  71.6%   24.6%               41.88%                  40.5%            4.0%
+B139  Blake Escarpment 2020-01-26  60.0%   27.0%               50.89%                  44.7%            3.0%
+B214  Blake Escarpment 2020-07-03  62.1%   22.1%               60.37%                  58.9%            0.3%
+B356  Savannah Deep 2019-07-31     72.3%   27.1%               48.59%                  49.7%            1.8%
+B360  Savannah Deep 2019-08-01     41.7%   13.3%               21.04%                  21.0%            0.3%
+C033  Savannah Deep 2018-11-30     51.8%   18.3%               20.04%                  21.0%           11.2%
+C048  Savannah Deep 2019-07-31     79.6%   32.3%               66.81%                  62.9%            6.8%
+N033  Blake Escarpment 2018-11-25  85.8%   36.7%               91.64%                  91.0%            0.2%
+Differs from the table of the plan: nothing
+The same places with the other average: yes
+
+13 of 14 ends are finished, not C048
+Expected steady ends: 8.1 like the calls, 3.1 like the buzzes
+By the program 4 of 13 are steady, 27.9 to 1 for the buzzes: A076 A118 B002 C033
+By the eyes    4 of 13 are steady, 13.0 to 1 for the buzzes: A076 A099 A118 C033
+The eyes name at least 7 clicks in each of these ends
+Answer by all rules: UNEVEN
+
+Reported only
+  Days without an end of the first test: 1 of 5 steady, 6.6 to 1 for the buzzes (eyes 6.6)
+  Days with an end of the first test: 3 of 8 steady, 4.2 to 1 for the buzzes (eyes 2.0)
+  Own voice alone: 25.6 to 1 (eyes 16.0)
+  Changed voice alone: 30.0 to 1 (eyes 11.3)
+  At least half read exactly as planted: B002 B139 B214 C048 N033
+  Planted clicks that the eyes name: 261 of 275
+
+One end of the program read the other way: odds for the buzzes and answer
+  A050  uneven to steady     7.2  open
+  A076  steady to uneven    97.0  uneven
+  A083  uneven to steady     9.0  open
+  A099  uneven to steady     2.8  open
+  A118  steady to uneven   234.9  uneven
+  B002  steady to uneven   128.1  uneven
+  B056  uneven to steady     3.6  open
+  B139  uneven to steady     6.9  open
+  B214  uneven to steady     4.8  open
+  B356  uneven to steady     4.0  open
+  B360  uneven to steady     6.0  open
+  C033  steady to uneven   133.8  uneven
+  N033  uneven to steady     2.7  open
+
+One end of the eyes read the other way: odds for the buzzes and answer
+  A050  uneven to steady     3.3  uneven
+  A076  steady to uneven    45.1  uneven
+  A083  uneven to steady     4.2  uneven
+  A099  steady to uneven   128.1  uneven
+  A118  steady to uneven   109.1  uneven
+  B002  uneven to steady     2.8  uneven
+  B056  uneven to steady     1.7  uneven
+  B139  uneven to steady     3.2  uneven
+  B214  uneven to steady     2.2  uneven
+  B356  uneven to steady     1.8  uneven
+  B360  uneven to steady     2.8  uneven
+  C033  steady to uneven    62.2  uneven
+  N033  uneven to steady     1.2  uneven
+
+
+3. DOES "STEADY" FOLLOW FROM THE CLICK TIMES (second/last-clicks.csv)?
+
+second/read.csv: yes in 14 of 14 ends
+  B139 is uneven by 0.9 ms. Its last gaps in ms: 45.2 45.6 44.6 46.9 142.2
+  C033 is steady by 1.1 ms. Its last gaps in ms: 43.3 44.4 57.0 75.0 152.6
+second/again.csv: yes in 31 of 31 ends
+  A033 is steady by 0.6 ms. Its last gaps in ms: 27.7 28.2 29.3 66.1 85.9
+  A065 is uneven by 0.3 ms. Its last gaps in ms: 137.3 137.0 157.2 227.2 256.3

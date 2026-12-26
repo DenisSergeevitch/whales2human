@@ -1,0 +1,18 @@
+A flat sea gives back the whole click, a rough one: 0.99 at 2 m/s, 0.98 at 6 m/s, 0.97 at 10 m/s
+
+1. The tail of an echo 200 ms after its click, in the wind of the 78 days
+measured                        middle 4.7 ms, two thirds of the days 3.5 to 6.2; when the steepness doubles, 2.05 times as long
+computed, whales 300 m deep     middle 4.4 ms, two thirds 3.9 to 5.5; 1.86 times; measured over computed 1.05; 78 days, whales 0.7 to 3.7 km away
+computed, whales 400 m deep     middle 5.3 ms, two thirds 4.6 to 6.4; 1.77 times; measured over computed 0.89; 76 days, whales 1.6 to 5.3 km away
+computed, whales 500 m deep     middle 5.9 ms, two thirds 5.2 to 6.9; 1.65 times; measured over computed 0.80; 76 days, whales 2.1 to 6.8 km away
+computed, whales 600 m deep     middle 6.3 ms, two thirds 5.6 to 7.4; 1.60 times; measured over computed 0.76; 76 days, whales 2.5 to 8.3 km away
+computed, whales 700 m deep     middle 6.8 ms, two thirds 6.2 to 7.5; 1.55 times; measured over computed 0.67; 56 days, whales 4.8 to 9.7 km away
+computed, whales 800 m deep     middle 6.9 ms, two thirds 6.3 to 7.9; 1.49 times; measured over computed 0.66; 56 days, whales 5.5 to 11.2 km away
+computed, whales 900 m deep     middle 7.0 ms, two thirds 6.4 to 8.0; 1.51 times; measured over computed 0.66; 56 days, whales 6.2 to 12.6 km away
+
+2. Whales at one distance but not at one depth: the tail goes with the delay to the power
+measured, within an encounter   .51
+computed, 1 km away           0.63
+computed, 2 km away           0.63
+computed, 4 km away           0.62
+computed, 6 km away           0.52

@@ -1,0 +1,39 @@
+S429C unique times {'061a': 17618, '061b': 22812, '061c': 24058, '090a': 28071, '090b': 25531, '090c': 20387}
+Scores = rows with any hit, exactly one hit, REC with a unique hit
+Controls ordered -300 to +300 s in 60 s steps, excluding 0
+
+061b -> 061a (+4986 s) listed 1270, valid 1237
+  source  1237 rows, 407 Focal=1, 830 Focal=0, 20 REC, 11 mixed
+  nominal 212 rows, 108 Focal=1, 104 Focal=0, 11 REC, 5 mixed
+  safe    212 rows, 108 Focal=1, 104 Focal=0, 11 REC, 5 mixed
+  common  212 rows, 108 Focal=1, 104 Focal=0, 11 REC, 5 mixed
+  own source (0, 0, 0) own safe (0, 0, 0) target safe (0, 0, 0)
+  3 ms own (0, 0, 0) aligned (0, 0, 0) shift unique [0, 0, 0, 0, 0, 0, 0, 0, 0, 0] pass False
+  10 ms own (0, 0, 0) aligned (0, 0, 0) shift unique [0, 0, 0, 0, 0, 0, 0, 0, 0, 0] pass False
+
+061b -> 061c (-3832 s) listed 1270, valid 1237
+  source  1237 rows, 407 Focal=1, 830 Focal=0, 20 REC, 11 mixed
+  nominal 1149 rows, 354 Focal=1, 795 Focal=0, 17 REC, 9 mixed
+  safe    1148 rows, 354 Focal=1, 794 Focal=0, 17 REC, 9 mixed
+  common  1112 rows, 334 Focal=1, 778 Focal=0, 16 REC, 8 mixed
+  own source (0, 0, 0) own safe (0, 0, 0) target safe (0, 0, 0)
+  3 ms own (0, 0, 0) aligned (0, 0, 0) shift unique [0, 0, 0, 0, 0, 0, 0, 0, 0, 0] pass False
+  10 ms own (0, 0, 0) aligned (0, 0, 0) shift unique [0, 0, 0, 1, 0, 0, 0, 0, 0, 2] pass False
+
+090a -> 090c (-4789 s) listed 333, valid 333
+  source  333 rows, 142 Focal=1, 191 Focal=0, 23 REC, 15 mixed
+  nominal 202 rows, 66 Focal=1, 136 Focal=0, 15 REC, 9 mixed
+  safe    202 rows, 66 Focal=1, 136 Focal=0, 15 REC, 9 mixed
+  common  202 rows, 66 Focal=1, 136 Focal=0, 15 REC, 9 mixed
+  own source (0, 0, 0) own safe (0, 0, 0) target safe (0, 0, 0)
+  3 ms own (0, 0, 0) aligned (0, 0, 0) shift unique [0, 0, 0, 0, 0, 0, 0, 0, 0, 0] pass False
+  10 ms own (0, 0, 0) aligned (0, 0, 0) shift unique [0, 0, 0, 0, 0, 0, 0, 0, 0, 0] pass False
+
+090b -> 090c (-3340 s) listed 295, valid 295
+  source  295 rows, 40 Focal=1, 255 Focal=0, 21 REC, 5 mixed
+  nominal 212 rows, 18 Focal=1, 194 Focal=0, 16 REC, 2 mixed
+  safe    212 rows, 18 Focal=1, 194 Focal=0, 16 REC, 2 mixed
+  common  212 rows, 18 Focal=1, 194 Focal=0, 16 REC, 2 mixed
+  own source (0, 0, 0) own safe (0, 0, 0) target safe (0, 0, 0)
+  3 ms own (0, 0, 0) aligned (0, 0, 0) shift unique [0, 0, 0, 0, 0, 0, 0, 0, 0, 0] pass False
+  10 ms own (0, 0, 0) aligned (0, 0, 0) shift unique [0, 0, 0, 0, 0, 0, 0, 0, 0, 0] pass False

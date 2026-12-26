@@ -1,0 +1,13 @@
+pull0.4   runs 40: yes 39, no 0, undecided 1 | pull mean 0.249 s, upper bound mean 0.301, p<=.05 in 40, lag p<=.05 in 11, lag p<=.01 in 3
+pull0.5   runs 40: yes 40, no 0, undecided 0 | pull mean 0.307 s, upper bound mean 0.359, p<=.05 in 40, lag p<=.05 in 18, lag p<=.01 in 5
+none      runs 100: yes 0, no 97, undecided 3 | pull mean 0.039 s, upper bound mean 0.095, p<=.05 in 2, lag p<=.05 in 3, lag p<=.01 in 1
+lost      runs 100: yes 0, no 68, undecided 32 | pull mean 0.087 s, upper bound mean 0.177, p<=.05 in 32, lag p<=.05 in 4, lag p<=.01 in 0
+blur      runs 40: yes 0, no 35, undecided 5 | pull mean 0.038 s, upper bound mean 0.100, p<=.05 in 2, lag p<=.05 in 4, lag p<=.01 in 0
+pauses    runs 40: yes 0, no 27, undecided 13 | pull mean 0.044 s, upper bound mean 0.110, p<=.05 in 1, lag p<=.05 in 13, lag p<=.01 in 5
+split     runs 25: yes 0, no 0, undecided 25 | pull mean 0.031 s, upper bound mean 0.090, p<=.05 in 1, lag p<=.05 in 25, lag p<=.01 in 25
+harsh     runs 12: yes 4, no 0, undecided 8 | pull mean 0.279 s, upper bound mean 0.453, p<=.05 in 10, lag p<=.05 in 0, lag p<=.01 in 0
+pull0.1   runs 20: yes 0, no 18, undecided 2 | pull mean 0.063 s, upper bound mean 0.119, p<=.05 in 4, lag p<=.05 in 1, lag p<=.01 in 0
+pull0.2   runs 30: yes 1, no 7, undecided 22 | pull mean 0.131 s, upper bound mean 0.183, p<=.05 in 27, lag p<=.05 in 0, lag p<=.01 in 0
+pull0.3   runs 30: yes 15, no 0, undecided 15 | pull mean 0.190 s, upper bound mean 0.244, p<=.05 in 30, lag p<=.05 in 2, lag p<=.01 in 0
+own0.5    runs 12: yes 0, no 10, undecided 2 | pull mean 0.045 s, upper bound mean 0.131, p<=.05 in 2, lag p<=.05 in 1, lag p<=.01 in 0
+own1      runs 12: yes 0, no 2, undecided 10 | pull mean 0.078 s, upper bound mean 0.202, p<=.05 in 4, lag p<=.05 in 10, lag p<=.01 in 9

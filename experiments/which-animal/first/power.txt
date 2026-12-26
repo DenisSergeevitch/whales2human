@@ -1,0 +1,24 @@
+course, Blake Escarpment 2019-2020                         without doubtful days  leaves out   8%. On random days instead it would stand in 98%
+course, Blake Escarpment 2019-2020                         sure days only         leaves out   8%. On random days instead it would stand in 98%
+course, Blake Escarpment 2017-2018                         without doubtful days  leaves out   2%. On random days instead it would stand in 100%
+course, Blake Escarpment 2017-2018                         sure days only         leaves out  12%. On random days instead it would stand in 100%
+course, Cape Hatteras 2017-2018                            sure days only         leaves out  15%. On random days instead it would stand in 99%
+side by side, Blake Escarpment 2019-2020                   without doubtful days  leaves out  22%. On random days instead it would stand in 96%
+side by side, Blake Escarpment 2019-2020                   sure days only         leaves out  22%. On random days instead it would stand in 96%
+pace, Cape Hatteras and Jacksonville 2017-2018             sure days only         leaves out  18%. On random days instead it would stand in 77%
+pace, Savannah Deep and Wilmington                         without doubtful days  leaves out  14%. On random days instead it would stand in 100%
+pace, Savannah Deep and Wilmington                         sure days only         leaves out  45%. On random days instead it would stand in 100%
+depth in one minute, 2019-2020                             without doubtful days  leaves out   6%. On random days instead it would stand in 100%
+depth in one minute, 2019-2020                             sure days only         leaves out   6%. On random days instead it would stand in 100%
+down or up together, Blake Escarpment and others           without doubtful days  leaves out   6%. On random days instead it would stand in 100%
+down or up together, Blake Escarpment and others           sure days only         leaves out  17%. On random days instead it would stand in 99%
+depth of a later whale                                     without doubtful days  leaves out   6%. On random days instead it would stand in 100%
+depth of a later whale                                     sure days only         leaves out  17%. On random days instead it would stand in 100%
+depth of a later whale, without the two heaviest days      without doubtful days  leaves out  15%. On random days instead it would stand in 100%
+depth of a later whale, without the two heaviest days      sure days only         leaves out  48%. On random days instead it would stand in 88%
+depth of a later whale, less the usual course of the day   without doubtful days  leaves out   7%. On random days instead it would stand in 100%
+depth of a later whale, less the usual course of the day   sure days only         leaves out  20%. On random days instead it would stand in 100%
+depth in one recording, Savannah Deep and Wilmington       without doubtful days  leaves out  37%. On random days instead it would stand in 100%
+depth in one recording, Savannah Deep and Wilmington       sure days only         leaves out  60%. On random days instead it would stand in 98%
+depth in one recording, less strangers at the same place   without doubtful days  leaves out  40%. On random days instead it would stand in 95%
+depth in one recording, less strangers at the same place   sure days only         leaves out  62%. On random days instead it would stand in 64%

@@ -548,3 +548,14 @@ the ascent rival. *Earlier version* of this section proposed freezing
 the rule with that restriction ("listeners that are descending or level,
 excluding ascents above 100 m") as the next test, without saying that it
 had been examined.
+
+## Allowing the period to change
+
+The [two-cycle follow-up](../../experiments/recheck-stroke-period/README.md)
+found four stable late cases with weaker movement at the original
+period. Zero recovered when the period could change. Three still
+weakened on both tag sensors and one was mixed. One of the three
+attenuations held at both ±1 s window shifts, on 119b. Two other late
+cases already weakened before the first marked click and had
+unstable histories. No suitable earlier moment matched in the same
+dive. The mechanism and the coda association remain open.

@@ -1,0 +1,13 @@
+panel,unit,method,hit_000,hit_001,hit_010,hit_011,hit_100,hit_101,hit_110,hit_111
+May20,common,screened,470,9,7,5,12,3,3,75
+May20,common,whole,420,14,7,7,12,5,6,113
+May20,first,screened,271,2,6,2,8,2,3,56
+May20,first,whole,228,5,6,3,8,4,6,90
+May23,common,screened,120,3,0,1,2,6,2,36
+May23,common,whole,85,4,0,1,2,6,2,70
+May23,first,screened,85,1,0,0,2,5,2,26
+May23,first,whole,53,2,0,0,2,5,2,57
+all,common,screened,590,12,7,6,14,9,5,111
+all,common,whole,505,18,7,8,14,11,8,183
+all,first,screened,356,3,6,2,10,7,5,82
+all,first,whole,281,7,6,3,10,9,8,147

@@ -14,6 +14,8 @@ Multiple past `whales2human` reviews caught silent data-hygiene bugs in the most
 
 `tools/check_corpus_hygiene.py` is a read-only, Python 3.11+ standard-library pre-screen that reports these counts and optionally enforces pinned SHA-256 hashes (`--verify-sha`) before an analysis script runs.
 
+**Did older programs fall into the date trap?** [T-2793](../experiments/one-day-two-names/README.md) ([#2793](https://github.com/DenisSergeevitch/whales2human/pull/2793), 25 December 2026) ran the published ones again with one name for each day. A number depends on it in five studies, no verdict does.
+
 ## Usage
 
 ```sh

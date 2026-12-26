@@ -137,3 +137,11 @@ verified coverage. Compare observed and shifted non-focal ends within the
 same prior movement state, holding out entire connected encounters. Require
 a gain on reaching depth that survives removal of any one group before
 pursuing a listener interpretation. No discovery or translation step changes.
+
+[T-3000](../failed/return-period-weights.md) held its subset forecasts fixed
+and averaged equally over return periods within each tag. The three-outcome
+gain fell by 38%, short of its planned 50% reduction, and one period supplied
+most of the tick-weighted gain. It refitted the forward recipe without
+133b pressure. The full-archive scores above still describe T-2863.
+
+[T01, #3188](../../experiments/recheck-surface-run-coda/README.md) held the same subset ticks fixed and checked each recent local coda against the start of the current uninterrupted shallow run. Seven of nine crossing ticks had a wholly current coda and two were unresolved. With the unresolved cases allowed, no crossing period lost support.

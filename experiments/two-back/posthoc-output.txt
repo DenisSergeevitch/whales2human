@@ -1,0 +1,8 @@
+(a) no recent-five mix | S04: n 192, gain +0.0529, bootstrap [+0.0256, +0.0830], theta +0.707
+(a) no recent-five mix | S19A later: n 222, gain +0.0003, bootstrap [-0.0182, +0.0265], theta +0.707
+   per tag: sw140a +0.0639, sw140b +0.0515, sw143a +0.0501
+(b) no whole-record repertoire | S04: n 192, gain -0.0349, bootstrap [-0.0932, +0.0339], theta +0.908
+(b) no whole-record repertoire | S19A later: n 222, gain -0.0180, bootstrap [-0.0530, +0.0140], theta +0.908
+   per tag: sw140a +0.0653, sw140b -0.1458, sw143a +0.0409
+(c) recent-five mix over the three-term rival | S04: n 192, gain +0.0373, bootstrap [+0.0150, +0.0553]
+(c) recent-five mix over the three-term rival | S19A later: n 222, gain +0.0076, bootstrap [-0.0015, +0.0249]

@@ -129,6 +129,24 @@ All of it is by @siriusfreak, 24 December 2026, counted again by us ([program](.
 - The family without an order, and the check by quality of the photographs.
 - Rules that stood only in the program. The main one: the plan leaves out rows without a whale number, but the program kept `UNID` and names like `XX005` as whales. Without them the first test is unchanged and the second gives 62.3% of 302 (56 to 68%, p .007). The [notes under the plan](../../experiments/dive-lead/plan.md#notes-added-after-the-score) list the others.
 
+## Can earlier dorsal photographs separate pair history from photo order?
+
+[#3039](https://github.com/DenisSergeevitch/whales2human/pull/3039) · @SeiOkami with OpenAI Codex · 25 December 2026 · [Frozen plan](../../experiments/recheck-dorsal-photo-order/plan.md) · [Coverage counts](../../experiments/recheck-dorsal-photo-order/output.json)
+
+**The annotations did not support the comparison.** We asked whether the first adult photographed by its dorsal fin would also be the first photographed by its flukes, against the pair's first-fluke order on earlier dates. The earlier dorsal order could carry information about which individual the camera tracks within that sighting.
+
+| Planned screen | Count |
+| --- | ---: |
+| Reconstructed corrected, numeric-ID joint dives on 210 dates | 605 |
+| Clusters with at least one qualifying dorsal photograph | 205 |
+| Clusters with two distinct adults photographed in order within 300 s and before either adult's fluke mark | 5 |
+| These five with a directional earlier-date pair history at the cutoff | 2 |
+| These five that match the reconstructed joint-dive cohort | 2 |
+| Matched joint dives with both fluke photographs in the forecast horizon | 1 |
+| Joint dives with both forecasts and an eligible outcome | 0 |
+
+Of the 205 dorsal clusters, 199 had no second distinct adult within the window and one had tied first dorsal images. Three of the five clusters with an eligible dorsal order lacked at least one eligible fluke photograph for the selected pair. The single joint dive within the forecast horizon lacked a directional history vote. The two rules therefore have no paired accuracy, disagreement or date-deletion estimate. An independent reconstruction with openpyxl and SQLite reproduced every aggregate from the raw XML replay. The previous order results are unchanged. The next observation needed is synchronized, individually identified coverage of both adults before and through the dive, with enough repeated pairs to estimate earlier-day order.
+
 ## Next test
 
 Named dive photographs from after 2016 or from another place, with clocks compared first and ages fixed in advance: does the habit hold at gaps of 10 s and more, and do the young go second? To tell waiting from a shorter rest, one needs the time at which each whale came up, so tags on a mother and her grown young at once.

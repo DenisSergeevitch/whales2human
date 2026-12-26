@@ -1,0 +1,12 @@
+POST HOC, after a second check; does not change the frozen verdict
+
+rule 'either': fits 129 of 151 marked codas and 153 unmarked ones
+marks resting only on a coda that starts at or after T: cue H 7 of 46, own coda P 8 of 41
+without those turns: turns 1162, cues 39, echoes 2, expected by date 1.55, P(<= 2) = 0.801, P(>= 2) = 0.468
+
+rule 'nearest': fits 126 of 151 marked codas and 88 unmarked ones
+marks resting only on a coda that starts at or after T: cue H 13 of 46, own coda P 17 of 41
+without those turns: turns 1147, cues 33, echoes 2, expected by date 1.36, P(<= 2) = 0.850, P(>= 2) = 0.399
+
+history of a non-wearer B reaching into an earlier 12 s block: 199 turns (9 cue turns), of them on 2015-03-02 190 (8 cue turns)
+cues on the five dates with links in #1053: 8 of 46; on 2015-03-02 26

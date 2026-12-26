@@ -1,0 +1,7 @@
+course: 948 moments with a companion within 5 km, 22 whales, 75 blocks of six hours, {'2 Apr 2007': 264, '20 Apr 2008': 168, '27 Mar 2007': 316, '28 Jun 2008': 44, '29 Apr 2008': 14, '7 Apr 2007': 142}
+  strangers set beside each other: p <= 0.05 in 5% of 120 seas (p <= .05 in 5%), about 351 moments each
+  planted weight 0: found in 0% of 100 seas
+  planted weight 0.05: found in 8% of 100 seas
+  planted weight 0.1: found in 32% of 100 seas
+  planted weight 0.2: found in 85% of 100 seas
+  planted weight 0.3: found in 100% of 100 seas

@@ -1,0 +1,30 @@
+67 departures of tagged whales on 12 days, 17 with another whale, 18 after a call while coming up
+by day (departures, joint, with a call): 2014-04-16 4/0/1, 2014-04-24 7/2/1, 2014-04-29 7/3/0, 2015-03-02 4/3/2, 2015-03-19 6/3/3, 2015-03-26 4/2/3, 2015-03-31 7/2/4, 2015-04-01 9/0/1, 2015-04-07 4/0/0, 2015-04-10 7/2/1, 2016-05-12 5/0/2, 2016-05-13 3/0/0
+days that can tell: 6 with 35 departures
+minutes from surfacing to leaving, least, quartiles, most: 4.7 8.0 9.1 10.8 36.2
+chance of a yes: no link 0.04, odds x2 0.21, x4 0.54, x8.5 0.85, x36 0.99
+with another named whale photographed in the 30 minutes before: 40 departures, 13 joint, 14 with a call, chance of a yes at x8.5 0.30
+
+SCORE
+  planned                                        67 departures, 17 joint, 18 with a call: both  7, expected  6.2, p 0.411 (fewer: 0.836)
+  odds that fit (95%): x0.27 to x9.33
+  joint after a call 7 of 18, without one 10 of 49
+  with another named whale in the 30 min before  40 departures, 13 joint, 14 with a call: both  6, expected  6.0, p 0.685 (fewer: 0.685)
+VERDICT NOT SHOWN
+
+CHECKS, none of them decides
+  together within 1 min                          67 departures, 12 joint, 18 with a call: both  7, expected  4.4, p 0.037 (fewer: 0.996)
+  together within 5 min                          67 departures, 22 joint, 18 with a call: both  8, expected  7.4, p 0.450 (fewer: 0.826)
+  boat there in the 15 min before                61 departures, 17 joint, 16 with a call: both  7, expected  5.8, p 0.271 (fewer: 0.924)
+  a call of any whale                            67 departures, 17 joint, 22 with a call: both  8, expected  7.2, p 0.420 (fewer: 0.825)
+  a call in the 10 min before leaving            67 departures, 17 joint, 13 with a call: both  7, expected  5.0, p 0.123 (fewer: 0.973)
+  a call from 1 min after surfacing to leaving   67 departures, 17 joint,  5 with a call: both  2, expected  1.5, p 0.518 (fewer: 0.893)
+  a call in the 5 min after leaving              67 departures, 17 joint, 21 with a call: both  9, expected  8.1, p 0.387 (fewer: 0.842)
+  days not kept apart                            67 departures, 17 joint, 18 with a call: both  7, expected  4.6, p 0.112 (fewer: 0.966)
+  without the three days with two cameras        53 departures,  9 joint, 10 with a call: both  2, expected  1.7, p 0.577 (fewer: 0.813)
+  without 2014-04-24                             60 departures, 15 joint, 17 with a call: both  7, expected  5.9, p 0.322 (fewer: 0.898)
+  without 2015-03-02                             63 departures, 14 joint, 16 with a call: both  6, expected  4.7, p 0.257 (fewer: 0.928)
+  without 2015-03-19                             61 departures, 14 joint, 15 with a call: both  5, expected  4.7, p 0.567 (fewer: 0.757)
+  without 2015-03-26                             63 departures, 15 joint, 15 with a call: both  5, expected  4.7, p 0.564 (fewer: 0.743)
+  without 2015-03-31                             60 departures, 15 joint, 14 with a call: both  6, expected  5.1, p 0.350 (fewer: 0.892)
+  without 2015-04-10                             60 departures, 15 joint, 17 with a call: both  6, expected  5.9, p 0.633 (fewer: 0.678)

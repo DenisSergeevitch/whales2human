@@ -96,6 +96,13 @@ control can draw a cue from. It does not validate any particular boundary.
 
 ## What to do next
 
+[The fixed-start follow-up](../../experiments/recheck-cue-tempo-window/README.md)
+checks whether changing the caller tempo can move the cue's end outside
+the original T-269 reply window. On the seven development dates, 138 of
+166 nominally movable cases still move in rotations that preserve every
+window. The corresponding permutation count is 487 of 502. The window
+check leaves the forecast verdict unchanged.
+
 Before scoring, list what a proposed control must keep fixed. Count the
 positions it can change, including after recipient history enters the cue.
 If unchanged draws alone exhaust the tail budget, report that limit.

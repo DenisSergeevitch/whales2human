@@ -75,3 +75,5 @@ The older nonoverlapping window did slightly better overall on the larger matche
 These are tag detections. Duplicated marks, echoes, uncertain clocks, attachment and missing coverage can all matter. We lack paths and arrival bounds for a specific listener. There is no verified second source or proof that the putative response had not started. Seven groups give little precision. No discovery or progress check changes.
 
 **Next test.** On new synchronized pairs with verified sources and direct arrivals, define windows before either whale's follow-up, track B continuously and match dive phase and prey conditions. Test whether the most recent A window beats the preceding one on the same B targets beyond B's own rhythm and movement.
+
+**Target-availability follow-up.** [#3033](https://github.com/DenisSergeevitch/whales2human/pull/3033) scored whether B had a measurable next width on all 7,990 issued releases. [Adding A’s width raised Brier loss](../failed/next-rhythm-availability.md) from .015205265 to .015215292 beyond both histories. The result leaves the causes of 188 missing targets unresolved.

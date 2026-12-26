@@ -6,6 +6,8 @@
 
 **What we can say:** at this place, a visit of killer whales is no example of how a strong reaction to a known sound looks on one microphone. That was our hope. This does not show that sperm whales ignore killer whales. Most callers there probably eat fish.
 
+*26 December 2026: the same question off Monterey, with certain times of the calls, gives a planned "no", with doubts of its own ([T-2734](killer-whales-monterey.md)).*
+
 @NikitaZhidkov with Claude (Opus 5.6) through Claude Code · [#2672](https://github.com/DenisSergeevitch/whales2human/pull/2672) · 24 December 2026, corrected the same day after a review · [plan, public before the score, with later notes](../../experiments/killer-whale-visits/plan.md) · [score](../../experiments/killer-whale-visits/results/score.txt) · [replay](../../experiments/README.md#killer-whale-visits)
 
 ## Where the data come from
@@ -122,3 +124,7 @@ A second agent of the same model reviewed the first version. No person has check
 ## Later: beaked whales and pilot whales
 
 25 December 2026. [T-2769](../current/quiet-for-pilot-whales.md) ([#2769](https://github.com/DenisSergeevitch/whales2human/pull/2769)) used a like method for goose-beaked whales off Cape Hatteras. After pilot whale visits 24% of the 5-minute pieces were missing (15 to 33%), a yes by its rule. It is not settled that this is a reaction, so it does not give the example of a sure reaction that this page was looking for either.
+
+## Later: the same program when nobody came
+
+25 December 2026. In [T-2798](nobody-came.md) the visits were moved to dates without killer whales and this program ran unchanged, 400 times with moves of 14 to 60 days and 400 times with moves by whole years. With short moves 248 of the 252 visits found a new date, with moves by years 211 to 231. The mean loss was 0.0% and 1.7%, so the design does not make a loss of this size by itself. But chance often does: with nobody there, one moved set in three to five shows a loss of 6.7% or more. The program has no word for "more whales", so false answers of that kind were not counted. The reading above, "we cannot tell", stays.
