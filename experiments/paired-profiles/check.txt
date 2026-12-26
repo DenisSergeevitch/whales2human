@@ -1,0 +1,90 @@
+bout 2092 split None links eligible 34 33
+a n 22 raw offset last k1 k2 k3 4.386364 4.045455 6.204545 6.340909 3.363636 2.715909
+ Q 2 5 7.700000 1.300000 0.900000
+ Q 3 9 5.888889 3.444444 3.277778
+ Q 4 8 6.000000 4.562500 3.218750
+ rotation n, real2 real3 shift2 shift3 22 3.363636 2.715909 6.568182 6.363636
+ wins ties losses 3 vs 2 [14, 4, 4]
+b n 22 raw offset last k1 k2 k3 4.386364 4.045455 6.431818 7.318182 3.625000 3.375000
+ Q 2 5 9.700000 2.750000 2.550000
+ Q 3 9 7.000000 3.500000 3.722222
+ Q 4 8 6.187500 4.312500 3.500000
+ rotation n, real2 real3 shift2 shift3 22 3.625000 3.375000 6.522727 7.409091
+ wins ties losses 3 vs 2 [10, 8, 4]
+same ranks [22, 19] joint middle [2106, 2107, 2109, 2110, 2116]
+retrospective
+a n 33 raw offset last k1 k2 k3 4.636364 4.484848 7.924242 7.803030 3.795455 3.560606
+ Q 1 8 13.687500 4.406250 4.062500
+ Q 2 8 8.375000 1.875000 2.625000
+ Q 3 9 3.111111 4.222222 4.111111
+ Q 4 8 6.625000 4.625000 3.375000
+ rotation n, real2 real3 shift2 shift3 33 3.795455 3.560606 10.492424 10.287879
+ wins ties losses 3 vs 2 [15, 10, 8]
+ focus 2092 ranks/errors/margins k2 k3 [1, 1] [3.0, 3.0] [12.375, 10.375]
+ focus 2093 ranks/errors/margins k2 k3 [2, 2] [0, 3] [6.875, 0.75]
+ focus 2094 ranks/errors/margins k2 k3 [1, 1] [4.5, 4.5] [10.625, 8.625]
+ focus 2095 ranks/errors/margins k2 k3 [2, 2] [1.0, 2.0] [0.875, 2.875]
+b n 33 raw offset last k1 k2 k3 4.636364 4.484848 16.500000 7.893939 3.598485 3.204545
+ Q 1 8 11.750000 3.656250 3.156250
+ Q 2 8 10.625000 3.250000 3.125000
+ Q 3 9 3.555556 3.333333 2.888889
+ Q 4 8 6.187500 4.187500 3.687500
+ rotation n, real2 real3 shift2 shift3 33 3.598485 3.204545 9.583333 9.674242
+ wins ties losses 3 vs 2 [11, 15, 7]
+ focus 2092 ranks/errors/margins k2 k3 [1, 1] [2.25, 2.25] [5.125, 3.0]
+ focus 2093 ranks/errors/margins k2 k3 [2, 3] [1, 2] [10.0, 1.0]
+ focus 2094 ranks/errors/margins k2 k3 [1, 1] [2.75, 2.75] [5.5, 3.0]
+ focus 2095 ranks/errors/margins k2 k3 [2, 2] [7.0, 3.0] [9.0, 0.0]
+same ranks [33, 25] joint middle [2090, 2095, 2106, 2107, 2109, 2110, 2116]
+omission negative delta lines [[], [2084, 2089, 2096, 2098]]
+omission delta 2-3 range [(0.454545, 0.821429), (-0.857143, 0.714286)] without 2185 None
+bout 2092 split 0 links eligible 34 31
+  scored n, mean k2-k3 22 [0.170455, -0.272727]
+bout 2092 split 1 links eligible 34 31
+  scored n, mean k2-k3 22 [-0.125, -0.636364]
+bout 2173 split None links eligible 42 31
+a n 21 raw offset last k1 k2 k3 47.714286 46.476190 64.761905 54.440476 48.238095 47.857143
+ Q 2 3 131.416667 126.333333 125.833333
+ Q 3 8 76.437500 74.500000 75.875000
+ Q 4 10 13.750000 3.800000 2.050000
+ rotation n, real2 real3 shift2 shift3 21 48.238095 47.857143 59.928571 60.047619
+ wins ties losses 3 vs 2 [9, 8, 4]
+ focus 2184 ranks/errors/margins k2 k3 [2, 2] [3.0, 3] [3.25, 5.5]
+b n 21 raw offset last k1 k2 k3 47.714286 46.476190 11.285714 10.357143 9.892857 5.095238
+ Q 2 3 11.500000 9.333333 9.000000
+ Q 3 8 5.312500 5.093750 5.468750
+ Q 4 10 14.050000 13.900000 3.625000
+ rotation n, real2 real3 shift2 shift3 21 9.892857 5.095238 10.238095 14.488095
+ wins ties losses 3 vs 2 [15, 2, 4]
+ focus 2184 ranks/errors/margins k2 k3 [2, 2] [12.0, 11.5] [6.25, 4.75]
+same ranks [13, 10] joint middle [2184]
+retrospective
+a n 31 raw offset last k1 k2 k3 34.112903 33.161290 42.145161 39.120968 34.306452 33.758065
+ Q 1 8 8.312500 4.750000 3.062500
+ Q 2 5 79.950000 78.300000 79.200000
+ Q 3 8 76.125000 73.625000 72.625000
+ Q 4 10 13.750000 4.500000 4.500000
+ rotation n, real2 real3 shift2 shift3 31 34.306452 33.758065 44.177419 43.370968
+ wins ties losses 3 vs 2 [11, 10, 10]
+ focus 2174 ranks/errors/margins k2 k3 [2, 2] [3.5, 7] [7.25, 3.0]
+ focus 2175 ranks/errors/margins k2 k3 [1, 1] [2.0, 2.0] [25.75, 23.0]
+ focus 2176 ranks/errors/margins k2 k3 [2, 3] [5.5, 10.0] [14.0, 1.0]
+ focus 2184 ranks/errors/margins k2 k3 [1, 1] [15.0, 15.0] [2.0, 1.5]
+b n 31 raw offset last k1 k2 k3 34.112903 33.161290 13.838710 10.266129 9.225806 5.032258
+ Q 1 8 10.000000 9.750000 8.000000
+ Q 2 5 9.450000 5.700000 5.600000
+ Q 3 8 6.312500 5.062500 3.625000
+ Q 4 10 14.050000 13.900000 3.500000
+ rotation n, real2 real3 shift2 shift3 31 9.225806 5.032258 11.225806 14.354839
+ wins ties losses 3 vs 2 [20, 3, 8]
+ focus 2174 ranks/errors/margins k2 k3 [1, 2] [2.25, 5.0] [180.75, 10.0]
+ focus 2175 ranks/errors/margins k2 k3 [1, 1] [30.75, 14] [203.75, 13.0]
+ focus 2176 ranks/errors/margins k2 k3 [2, 2] [4, 5.0] [5.5, 5.5]
+ focus 2184 ranks/errors/margins k2 k3 [2, 2] [12, 11.0] [3.5, 6.0]
+same ranks [20, 16] joint middle [2167, 2169, 2170, 2172, 2174, 2189, 2191, 2194]
+omission negative delta lines [[], []]
+omission delta 2-3 range [(0.025, 1.4), (1.4375, 6.975)] without 2185 [0.025, 1.4375]
+bout 2173 split 0 links eligible 42 28
+  scored n, mean k2-k3 18 [1.222222, 5.444444]
+bout 2173 split 1 links eligible 42 28
+  scored n, mean k2-k3 18 [1.138889, 0.611111]

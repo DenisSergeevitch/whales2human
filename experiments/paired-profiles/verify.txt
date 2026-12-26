@@ -1,0 +1,35 @@
+bout 2092
+  blocked, split, checked directions False None 44
+  blocked, split, checked directions True None 66
+  blocked, split, checked directions False 0 44
+  blocked, split, checked directions False 1 44
+  forward fits unchanged under perturbation 44
+bout 2173
+  blocked, split, checked directions False None 42
+  blocked, split, checked directions True None 62
+  blocked, split, checked directions False 0 36
+  blocked, split, checked directions False 1 36
+  forward fits unchanged under perturbation 42
+  a to b, k3, largest errors [2187, 2185] 922.5 of 1005.0 ticks
+  b to a, line on a, upper x center k2/k3, assigned rank k2/k3
+    2183 410.0 414 1 1
+    2184 410.0 414 2 2
+    2185 410.0 414 2 3
+    2187 410.0 414.0 2 3
+    2189 411.5 414 2 2
+    2191 410.0 414 2 3
+    2193 784.0 784.0 1 1
+    2194 784.0 784.0 1 2
+    2195 784.0 784.0 1 2
+    2196 784.0 784.0 1 1
+    2197 784.0 784.0 1 2
+    2198 784.0 784.0 1 1
+    2199 784.0 784.0 1 2
+    2200 784.0 784.0 1 1
+    2201 784.0 784.0 1 2
+    2202 784.0 784.0 1 1
+    2203 784.0 784.0 1 2
+    2204 784.0 784.0 1 1
+    2205 784.0 784.0 1 2
+    2206 784.0 784.0 1 1
+    2207 784.0 784.0 1 1
