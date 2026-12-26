@@ -33,15 +33,25 @@ def picks(path, detector):
         for r in csv.DictReader(f):
             if r["recorder"] == row["recorder"] and r["from"] <= stamp:
                 row.update(r)
+    audio, rate = sf.read(path, dtype="float32", always_2d=True)
+    if rate != 16000 or audio.shape[1] != 4:
+        raise ValueError("unexpected audio")
+    return pick_at_both_widths(audio, detector, geometry(row, detector))
+
+
+def geometry(row, detector):
     if row["corner"] != "3":
         raise ValueError("unexpected array")
     arms = [float(row[k]) / 100 for k in ("x_cm", "y_cm", "up_cm")]
     mat = (detector.VERT[[1, 3, 0]] - detector.VERT[2]) / np.array(arms)[:, None]
     tilt, az = np.radians([float(row["lean"]), float(row["toward"])])
     up = np.array([np.sin(tilt) * np.cos(az), np.sin(tilt) * np.sin(az), np.cos(tilt)])
-    audio, rate = sf.read(path, dtype="float32", always_2d=True)
-    if rate != 16000 or audio.shape[1] != 4:
-        raise ValueError("unexpected audio")
+    return mat, up
+
+
+def pick_at_both_widths(audio, detector, calibration):
+    """Keep calibration fixed within a file for original or mixed waveforms."""
+    mat, up = calibration
     results = {}
     for width in (8, 2):
         data, _ = detector.detect(audio.T, mind=width * 16)
@@ -49,7 +59,7 @@ def picks(path, detector):
         v = d[:, 2:5].astype(float) @ mat.T
         v /= np.maximum(np.linalg.norm(v, axis=1), 1e-9)[:, None]
         bearing = (detector.azel(v, up)[0] + 270) % 360 - 180
-        results[width] = (np.rint(d[:, 0].astype(float) * rate).astype(int), np.rint(bearing * 10).astype(int))
+        results[width] = (np.rint(d[:, 0].astype(float) * 16000).astype(int), np.rint(bearing * 10).astype(int))
     return results
 
 
