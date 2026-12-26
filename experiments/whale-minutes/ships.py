@@ -31,6 +31,7 @@ import time
 import urllib.parse
 import urllib.request
 import zipfile
+import zlib
 
 import listen
 import numpy as np
@@ -89,14 +90,23 @@ def days(work, wanted):
             rows = csv.reader(io.TextIOWrapper(f, "utf-8", errors="replace"))
             head = [x.strip().lower() for x in next(rows)]
             mmsi, when, lat, lon, knots, length = (head.index(k) for k in ("mmsi", "basedatetime", "lat", "lon", "sog", "length"))
-            for r in rows:
-                a, b = float(r[lat]), float(r[lon])
-                if (
-                    BOX[0] < a < BOX[1]
-                    and BOX[2] < b < BOX[3]
-                    and any(abs(a - p) * KM < 25 and abs(b - q) * KM * math.cos(math.radians(p)) < 25 for p, q in PLACES.values())
-                ):
-                    kept.append((r[mmsi], r[when], f"{a:.5f}", f"{b:.5f}", r[knots], r[length]))
+            last = ""
+            try:
+                for r in rows:
+                    a, b = float(r[lat]), float(r[lon])
+                    if (
+                        BOX[0] < a < BOX[1]
+                        and BOX[2] < b < BOX[3]
+                        and any(abs(a - p) * KM < 25 and abs(b - q) * KM * math.cos(math.radians(p)) < 25 for p, q in PLACES.values())
+                    ):
+                        kept.append((r[mmsi], r[when], f"{a:.5f}", f"{b:.5f}", r[knots], r[length]))
+                    last = r[when]
+            except (
+                ValueError,
+                IndexError,
+                zlib.error,
+            ):  # the file of 18 October 2024 is damaged on the server from 13:54 UTC on. The rows are in the order of their times
+                print(day, "is damaged after", last, flush=True)
         whole.unlink()
         with gzip.open(out, "wt", newline="") as f:
             csv.writer(f, lineterminator="\n").writerows([("ship", "time", "lat", "lon", "knots", "length"), *sorted(kept)])
@@ -212,8 +222,7 @@ def around(u, wide=5.0, step=0.5):
 def whence(x, rate, recorder):
     """For every five seconds the direction (parts along the arms of hydrophone 2, of the other level arm and of the upright one) in which the four hydrophones agree best"""
     r = listen.recorders()[recorder]
-    corner, arms = int(r["corner"]) - 1, np.array([float(r[k]) / 100 for k in ("x_cm", "y_cm", "up_cm")])
-    ends, n = [h for h in (1, 2, 3) if h != corner] + [0], 1024 * rate // 16000
+    ends, arms, n = listen.ends(r), np.array([float(r[k]) / 100 for k in ("x_cm", "y_cm", "up_cm")]), 1024 * rate // 16000
     f = np.fft.rfftfreq(n, 1 / rate)
     band = (f >= 400) & (f <= min(3500, 0.46 * rate))
     f, window, step, out = f[band].astype("f4"), np.hanning(n).astype("f4"), int(EVERY * rate), []

@@ -1,20 +1,32 @@
-"""Ships near four recorders in the Gulf of Maine, on the days that @abarsegov named before anybody had looked (his plan-ships-gulf.md, 464ca6973aa). Rules and steps are those of ships.py.
+"""Ships near five recorders in the Gulf of Maine: which way do they look, and which way round do their bearings run? Rules and steps are those of ships.py.
 
-  python3 gulf.py days WORK [RECORDER]   ships near the recorders on the 31 days, about 300 MB pass through for a day
-  python3 gulf.py passes WORK    the recordings in which one ship passes and no other is near
-  python3 gulf.py hear WORK [RECORDER]   listens to the 16 nearest ships of each recorder. No sound is kept
-  python3 gulf.py keep WORK      gulf/ships-passed.csv.gz and gulf/ships-heard.csv.gz
-  python3 gulf.py north          do the directions point to where the ships are? North as in ships.py
+  python3 gulf.py days WORK SET [K N]        ships near the recorders. About 300 MB pass through for a day. K N: only every Nth day from the Kth on, to run side by side
+  python3 gulf.py passes WORK SET            the recordings in which one ship passes and no other is near
+  python3 gulf.py hear WORK SET [RECORDER]   listens to the ships, each in its two nearest recordings. No sound is kept
+  python3 gulf.py keep WORK                  the tables in gulf/
+  python3 gulf.py north                      do the directions point to where the ships are? North as in ships.py, with the level hydrophones as in gulf/recorders.csv and swapped
 
-gulf/recorders.csv: places and depths from the archive. Arms of 504 and 507 from the matrices of @abarsegov (arrays.json), of the other two the mean of our 30 recorders with the same corner. The lean of
-none of them is known, so they stand upright here."""
+SET. @abarsegov named days before anybody had looked, to learn how much four recorders turn (his plan-ships-gulf.md, 464ca6973aa): named (31 days), before (the day before each) and
+after (the day after). before2 and after2 (two days before and after) are ours, because his days gave few ships. A day that was there already does not come twice. ours: the 20 days
+with most whales at AE22023-705 (days.csv), a recorder of our own table. Two of the others were down on the same days.
 
+gulf/                     ships-heard.csv.gz and ships-passed.csv.gz by his plan: his three sets, the first 16 ships of each recorder
+gulf/all, gulf/ours       every ship of his days and of the rings around them; every ship of our 20 days
+gulf/recordings.csv       to which set a recording belongs, and which place its ship has in the order: set by set, in each the nearest first
+gulf/recorders.csv        places and depths from the archive. Arms from the clicks of whales, 160 recordings for each recorder (place.py arms). swapped: the level hydrophones stand the
+                          other way round than at the recorders further south. Whales cannot tell that, ships can"""
+
+import collections
 import csv
+import datetime
+import gzip
+import json
 import pathlib
+import shutil
 import sys
+import tempfile
 
 import listen
-import numpy as np
 
 HERE = pathlib.Path(__file__).resolve().parent
 OUT = HERE / "gulf"
@@ -25,38 +37,112 @@ listen.ARRAYS = listen.arrays()
 
 import ships
 
-ships.HERE = OUT
 ships.FAR_PLACES |= {"Jordan Basin": 10, "Wilkinson Basin": 10}  # km, as for the other places of the Gulf
 FOLDER, MOST = "aeon/audio/{0}/aeon_{0}_{1}.1-2-3-4.16000/audio/", 16
+SITE = {"AEON4-504": "aeon4", "AEON4JOB-929": "aeon4-job", "AEON2ECS-507": "aeon2-ecs", "AEON5WIB-696": "aeon5-wib", "AE22023-705": "aeon2-ecs"}
 DAYS = {
-    "AEON4-504": ("aeon4", "2022", "0425 0426 0524 0529 0603 0613 0618 0814 0824 0825 0908"),
-    "AEON4JOB-929": ("aeon4-job", "2023", "0411 0413 0613 0622 0623 0709 0714 0722 0912"),
-    "AEON2ECS-507": ("aeon2-ecs", "2024", "0807 0811 0819 0919 0926 0930 1002 1004 1018"),
-    "AEON5WIB-696": ("aeon5-wib", "2023", "0610 0812"),
+    "AEON4-504": "20220425 20220426 20220524 20220529 20220603 20220613 20220618 20220814 20220824 20220825 20220908",
+    "AEON4JOB-929": "20230411 20230413 20230613 20230622 20230623 20230709 20230714 20230722 20230912",
+    "AEON2ECS-507": "20240807 20240811 20240819 20240919 20240926 20240930 20241002 20241004 20241018",
+    "AEON5WIB-696": "20230610 20230812",
 }
-WANTED = {r: [year + d for d in days.split()] for r, (_, year, days) in DAYS.items()}
+OURS = "20230319 20230328 20230329 20230602 20230629 20230723 20230729 20230731 20230813 20230815 20230906 20230907 20230909 20230914 20230922 20230923 20230927 20230928 20230929 20231017"
+SETS = {"named": 0, "before": -1, "after": 1, "before2": -2, "after2": 2}  # days beside the named ones
+PLAN = ("named", "before", "after")
+
+
+def wanted(which):
+    """For each recorder the days of this set that no earlier set holds"""
+    if which == "ours":
+        return {recorder: set(OURS.split()) for recorder in ("AE22023-705", "AEON4JOB-929", "AEON5WIB-696")}
+    beside = lambda days, n: {(datetime.datetime.strptime(d, "%Y%m%d") + datetime.timedelta(n)).strftime("%Y%m%d") for d in days.split()}
+    earlier = list(SETS.values())[: list(SETS).index(which)]
+    return {recorder: beside(days, SETS[which]).difference(*(beside(days, n) for n in earlier)) for recorder, days in DAYS.items()}
+
+
+def passes(work, which):
+    days = wanted(which)
+    ships.passes(work / which, {r: ([FOLDER.format(SITE[r], ROWS[r]["amar"].lower())], days.get(r, set()).__contains__) for r in ROWS})
+
+
+def keep(work, sets, out):
+    """Every ship of these sets, and for each recording its set and the place of its ship in the order"""
+    out.mkdir(exist_ok=True)
+    every, rows, place = [], [], collections.Counter()
+    with tempfile.TemporaryDirectory() as t:
+        both = pathlib.Path(t)
+        (both / "rows").mkdir()
+        for which in sets:
+            some = collections.defaultdict(list)
+            for p in json.loads((work / which / "passes.json").read_text()):
+                some[p["recorder"], p["ship"], p["recording"][:8]].append(p)  # a ship counts once a day, as in ships.py
+            for v in sorted((sorted(v, key=lambda p: p["km"])[:2] for v in some.values()), key=lambda v: v[0]["km"]):
+                recorder = v[0]["recorder"]
+                place[recorder] += 1
+                for p in v:
+                    name = f"{recorder}.{p['recording']}.csv"
+                    shutil.copy(work / which / "rows" / name, both / "rows")
+                    every.append(p)
+                    rows.append((recorder, p["recording"], which, place[recorder], p["km"]))
+        (both / "passes.json").write_text(json.dumps(every))
+        ships.HERE = out
+        ships.keep(both)
+    shutil.copy(OUT / "recorders.csv", out)
+    return sorted(rows)
+
+
+def part(folder, out, use):
+    """The rows of some recordings"""
+    for name in ("ships-heard.csv.gz", "ships-passed.csv.gz"):
+        head, *lines = gzip.decompress((folder / name).read_bytes()).decode().splitlines()
+        with (out / name).open("wb") as f, gzip.GzipFile("", "wb", 9, f, 0) as z:
+            z.write("\n".join([head, *(x for x in lines if tuple(x.split(",", 2)[:2]) in use)]).encode() + b"\n")
+
+
+def tables(work):
+    his, ours = keep(work, SETS, OUT / "all"), keep(work, ["ours"], OUT / "ours")
+    part(OUT / "all", OUT, {r[:2] for r in his if r[2] in PLAN and r[3] <= MOST})
+    with (OUT / "recordings.csv").open("w", newline="") as f:
+        csv.writer(f, lineterminator="\n").writerows([("recorder", "recording", "set", "place_in_order", "km"), *his, *ours])
+
+
+def swap(folder, out):
+    """The same directions with the two level arms swapped"""
+    shutil.copy(folder / "ships-passed.csv.gz", out)
+    with gzip.open(folder / "ships-heard.csv.gz", "rt") as f, gzip.open(out / "ships-heard.csv.gz", "wt", newline="") as g:
+        rows = csv.DictReader(f)
+        new = csv.DictWriter(g, rows.fieldnames, lineterminator="\n")
+        new.writeheader()
+        new.writerows(r | {"x": r["y"], "y": r["x"]} for r in rows)
 
 
 def north():
-    for recorder, some in ships.load().items():
-        row = ships.score(recorder, some)
-        *_, good = ships.settle(some)
-        mirrored = ships.solve(good, -1) if good else None
-        row["mirrored_miss"] = ships.middle(np.abs(np.concatenate(ships.missed(mirrored[0].x, good, mirrored[1], -1)))) if mirrored else ""
-        print(
-            " ".join(f"{k} {v}" for k, v in row.items() if v != ""), "| by the rule of ships.py north is", "sure" if ships.sure(row) else "not sure", flush=True
-        )
+    for folder in (OUT / "all", OUT / "ours"):
+        with tempfile.TemporaryDirectory() as t:
+            swap(folder, pathlib.Path(t))
+            for name, where in (("level hydrophones as in gulf/recorders.csv", folder), ("the other way round", pathlib.Path(t))):
+                print(f"gulf/{folder.name}, {name}")
+                ships.HERE = where
+                for recorder, some in ships.load().items():
+                    row = ships.score(recorder, some)
+                    numbers = " ".join(f"{k} {v}" for k, v in row.items() if v != "" and k != "recorder")
+                    print(f"  {recorder:12s} {numbers} | north {'given' if ships.sure(row) else 'not given'} by the rule of ships.py", flush=True)
 
 
 if __name__ == "__main__":
-    what, work, only = sys.argv[1], pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else None, sys.argv[3] if len(sys.argv) > 3 else None
-    if what == "days":
-        ships.days(work, sorted(d for r, v in WANTED.items() for d in v if only in (None, r)))
-    elif what == "passes":
-        ships.passes(work, {r: ([FOLDER.format(DAYS[r][0], ROWS[r]["amar"].lower())], set(WANTED[r]).__contains__) for r in ROWS})
-    elif what == "hear":
-        ships.hear(work, MOST, only)
-    elif what == "keep":
-        ships.keep(work)
-    elif what == "north":
+    what, *rest = sys.argv[1:] or [""]
+    if what == "north" and not rest:
         north()
+    elif what == "keep" and len(rest) == 1:
+        tables(pathlib.Path(rest[0]))
+    elif what in ("days", "passes", "hear") and len(rest) >= 2 and rest[1] in (*SETS, "ours"):
+        work, which = pathlib.Path(rest[0]), rest[1]
+        if what == "days":
+            first, step = map(int, rest[2:] or (0, 1))
+            ships.days(work / which, sorted(set().union(*wanted(which).values()))[first::step])
+        elif what == "passes":
+            passes(work, which)
+        else:
+            ships.hear(work / which, 999, *rest[2:])
+    else:
+        sys.exit(__doc__)

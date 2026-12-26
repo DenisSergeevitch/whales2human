@@ -1,0 +1,5 @@
+AEON4-504             20 ships, 60 recordings:  6.5 toward   29, error  1.3, use | recorders.csv  5.1 toward   57, apart  3.1 | heights 47 25 9 3
+AEON4JOB-929          18 ships, 50 recordings:  4.0 toward  168, error  1.1, use | recorders.csv  3.9 toward -175, apart  1.2 | heights 57 28 11 2
+AEON2ECS-507          10 ships, 18 recordings:  1.0 toward  -32, error  1.4, -   | recorders.csv  0.0 toward    0, apart  1.0 | heights 57 29 12 4
+AEON5WIB-696          21 ships, 39 recordings:  2.1 toward   55, error  1.3, -   | recorders.csv  0.0 toward    0, apart  2.1 | heights 57 14 23 -1
+AE22023-705            0 ships, too few
