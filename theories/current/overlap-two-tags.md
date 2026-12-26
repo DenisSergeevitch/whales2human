@@ -12,7 +12,9 @@ becomes two rows on another tag. It placed 849 rows of four clicks or more
 whole counterpart, none is two complete rows, and 25 need parts of two rows.
 In 19 of those 25 one of the two rows gives a single click.
 [T-1512](covered-calls.md) (@boris-timofeenko) asked whether overlapping calls
-are dropped on the other tag: 30 of 30 were listed, on three of these dates.
+are dropped on the other tag. All 15 overlaps it could test were listed, each
+seen from both tags (30 of 30 views), on three of these dates. It limits this to
+exchanges of close whales that were annotated on both tags.
 So the first question below is a re-check. New here are the comparison of
 overlapping with isolated codas, the rows T-658 could not place, and the score
 of a tracker against a gap threshold.
@@ -90,7 +92,7 @@ clicks held, 5.54 against 5.69 dev), and the difference is there for codas of
   the other tag does list something within 30 s, 3 of 244 overlapping rows are
   absent on dev, and 0 of 24 and 0 of 36 on 2014-04-29 and 2015-04-01. All 34
   others are on 2015-03-19, where 21 of 49 isolated rows are absent as well.
-  T-1512's 30 of 30 is the better answer.
+  T-1512 answers this only inside exchanges annotated on both tags.
 
 ## What was done
 
@@ -181,9 +183,10 @@ checks answer its points. They do not change the verdict. Output:
 - **Chance and one-click splits.** At the local click density some rows pick
   up a click of another coda within 3 ms by chance: 17.2 dev and 8.5 held
   overlapping rows are expected, if such a click counts only where the coda's
-  own click is absent or farther away. (Without that condition, as first
-  published, 22.1 and 12.2.) There are 16 and 10 one-click splits whose click
-  is not double-listed. So chance can supply about as many foreign clicks as
+  own click is absent or farther away. With shifts up to ±60 ms it is 19.7 and
+  8.3, so about 17 to 20 and 8 to 9. (Without that condition, as first written
+  here, 22.1 and 12.2.) There are 16 and 10 one-click splits whose click is not
+  double-listed. So chance can supply about as many foreign clicks as
   are seen. It does not make the disagreement: in 14 of the 16 and 9 of the 10
   the row that holds the rest of the coda lacks a click.
 - **Both directions count one coda twice.** Using each pair once (first tag
@@ -235,7 +238,9 @@ remain. All judged-again numbers were chosen after the score was known.
 
 The plan was committed at 12:32:02 and the program with its output at
 12:33:37. Git shows the order, not that the program was still unwritten when
-the plan was committed.
+the plan was committed. Before the first push the commits after the plan were
+rebuilt to take out the per-cluster table that `run.py` writes, because it
+repeats S19A start times. Dates, programs and all other files stayed the same.
 
 ## Related work
 
@@ -246,8 +251,11 @@ Merged, same tag pairs:
   overlapping with isolated codas. New here: that comparison, rows of three
   clicks and rows without two matched neighbours, and the splitting rules.
 - [T-1512](covered-calls.md): are calls under the wearer's own calls missing?
-  30 of 30 overlapping and 143 of 143 other calls of the second wearer were
-  listed. It counts a call as listed, not how its clicks are cut.
+  None of 15 overlaps was, in four short runs, each overlap seen from both tags
+  (30 of 30 views). The tag pairs entered because they already share five calls
+  or more, so this holds for jointly annotated exchanges of close whales. Its
+  later follow-ups leave the size of the listing difference open. It counts a
+  call as listed, not how its clicks are cut.
 - [T-1940](cross-view-callers.md) (same owner): the same 2 ms copies, clock
   offsets and copy counts, used for who called, not for cuts.
 - [T-1487](deaf-surface.md) and the [T-2304 follow-up](receiver-listing.md):
@@ -268,10 +276,12 @@ after artificial interleaving).
 Open: #3276 (same lane, S62R rows as their own reference): the tracker did not
 beat a gap threshold there either, while click level or spectrum separated 164
 of 178 interleaved pairs. #3292 follows it with one spectral split inside
-groups cut at 0.55 s, scored by exact rows; its page, as read during the
-review and not recounted here, reports gap 444, spectrum 614 and level 691 of
-925 rows. If that holds, sound beats a gap threshold on those recordings.
-#3306 takes exact row recovery to continuous audio. #3319 scores where the
+groups cut at 0.55 s, scored by exact rows. Its text of 26 December, not
+recounted here, reports for 925 rows gap 444, spectrum 614 and level 691 **when
+the annotated click marks are given**, and 2, 5 and 51 on peaks found by a
+detector. #3306 repeats the detector case with a stricter setting: 35, 90 and
+132. So sound beats a gap threshold there, but most rows are recovered only
+when the marks are given. #3319 scores where the
 clicks of 441 overlapping pairs fall, not how rows are cut. #3275 (same
 owner: two tag views of one call, on where a call ends), #3278 and #3272 (same
 owner, S19A tag pairs, on search-click credits and missing calls), #3074 (list

@@ -60,9 +60,13 @@ held overlapping not-double-listed same 1
 
 J4 role status present | expected by chance, own click ignored | own click competing | one-click splits, not double-listed
 dev overlapping 241 | 22.1 | 17.2 | 41 16
+dev overlapping shifts to 60 ms | 25.4 | 19.7
 dev isolated 241 | 0.1 | 0.1 | 0 0
+dev isolated shifts to 60 ms | 0.3 | 0.3
 held overlapping 81 | 12.2 | 8.5 | 17 10
+held overlapping shifts to 60 ms | 12.2 | 8.3
 held isolated 248 | 0.2 | 0.1 | 0 0
+held isolated shifts to 60 ms | 0.2 | 0.0
 
 J5 date status rows merged absent | covered rows, absent among them
 2014-04-29 overlapping 24 0 0 | 24 0

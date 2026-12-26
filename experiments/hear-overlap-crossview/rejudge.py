@@ -19,7 +19,8 @@ J3 What the one-click splits become, by whether the matched foreign click itself
    in the majority row (within 1 ms).
 J4 Expected rows with a foreign click by chance (lag moved by +-10 to +-30 ms, as in
    reviewfix.py R1), without and with the rule that a foreign click is only taken when
-   the majority row has no click as near at the true lag.
+   the majority row has no click as near at the true lag. The second line of each pair
+   uses +-10 to +-60 ms in 5 ms steps, to show how much the choice of shifts matters.
 J5 Merged and absent rows by date. 'Covered' = the other tag has a row starting within 30 s.
 J6 Codas of 3 to 5 clicks and of 6 or more, rejudged reading.
 J7 Tracker and gap by held date and cluster type; best overlapping score of any of the 440
@@ -36,6 +37,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import run as R
 
 SHIFTS = [-0.030, -0.025, -0.020, -0.015, -0.010, 0.010, 0.015, 0.020, 0.025, 0.030]
+WIDER = [z * s / 1000 for z in (-1, 1) for s in range(10, 61, 5)]
 PAIRS = [(p, "dev") for p in R.DEV] + [(p, "held") for p in R.HELD]
 EPS = 1e-9
 READINGS = ["planned", "dup-fix", "rejudged", "left-out"]
@@ -90,17 +92,18 @@ def records(rows, offs):
                 e["one"] = out[k] == "split" and not e["strict"]
                 if e["one"]:
                     e["rejudged"] = "missing" if not hit.all() else ("same" if len(mt) == len(c) else "extended")
-                free = comp = 0
-                for s in SHIFTS:
-                    f = g = False
-                    for x, h, near in zip(c, hit, dist):
-                        i = R.nearest(x + lag + s, bt)
-                        if i is not None and bown[i] != maj:
-                            f = True
-                            g |= bool(not h or abs(bt[i] - (x + lag + s)) < near)
-                    free += f
-                    comp += g
-                e["free"], e["comp"] = free / len(SHIFTS), comp / len(SHIFTS)
+                for name, shifts in (("", SHIFTS), ("_wide", WIDER)):
+                    free = comp = 0
+                    for s in shifts:
+                        f = g = False
+                        for x, h, near in zip(c, hit, dist):
+                            i = R.nearest(x + lag + s, bt)
+                            if i is not None and bown[i] != maj:
+                                f = True
+                                g |= bool(not h or abs(bt[i] - (x + lag + s)) < near)
+                        free += f
+                        comp += g
+                    e["free" + name], e["comp" + name] = free / len(shifts), comp / len(shifts)
     return recs
 
 
@@ -238,6 +241,7 @@ def main():
             q = [e for e in recs if e["role"] == role and e["st"] == s and e["planned"] != "absent"]
             P(role, s, len(q), "|", f"{sum(e['free'] for e in q):.1f}", "|", f"{sum(e['comp'] for e in q):.1f}", "|",
               sum(e["one"] for e in q), sum(e["one"] and not e["dup"] for e in q))
+            P(role, s, "shifts to 60 ms", "|", f"{sum(e['free_wide'] for e in q):.1f}", "|", f"{sum(e['comp_wide'] for e in q):.1f}")
 
     P("\nJ5 date status rows merged absent | covered rows, absent among them")
     for dt in dates:
