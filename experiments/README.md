@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+
+[T-2907 · Late rest clock at the record edge](../theories/current/rest-clock-edge.md#replay) · [Plan](recheck-rest-clock-edge/plan.md) · [Score](recheck-rest-clock-edge/score.txt) · [Recount](recheck-rest-clock-edge/check.txt). Use the pinned S429C click file. Expect 445/5,914 versus 445–455/6,298 and +3.53 points across artificial cuts. With `--all-unexposed`, expect 445–460/6,527 and +3.79 points. [Expanded recount](recheck-rest-clock-edge/all-check.txt).
 ## Fifth-click ending from four-gap share order
 
 [T-2990 result](../theories/failed/fifth-click-ending.md) · [Frozen plan](fifth-click-ending/plan.md) · [Blind design check](fifth-click-ending/design.json) · [124-group summary](fifth-click-ending/groups.csv)
@@ -1902,6 +1904,8 @@ Expect 495 sender candidates, 98 listed and 9 unlisted acoustic opportunities, t
 On 149 matched queries over nine dates, pulse spacing scored 78.10% with one click and 68.37% with ten, against 80.52% for ten-click level. Omitting 11 December reverses the sign.
 
 ## T-2686 · Who clicks
+
+[Hawaii end agreement and choice coverage](id-bandcopy-centre.md) · [Other evenings](id-bandcopy-next-evenings.md) · [Matched queries](id-bandcopy-next-outside.md)
 
 [Result](../discoveries/who-clicks.md) · [plan](who-clicks/plan.md) · [tables and replay](who-clicks/README.md) · [#2686](https://github.com/DenisSergeevitch/whales2human/pull/2686)
 
