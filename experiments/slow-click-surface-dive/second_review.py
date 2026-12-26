@@ -204,6 +204,13 @@ if __name__ == "__main__":
     lines("+1 / -1, expected = median", D, out, np.median, sign=True)
     lines(f"minutes, no stay over {LONG} min", D2, out)
     lines(f"+1 / -1, no stay over {LONG} min", D2, out, sign=True)
+    M, on = D["sw05_196a"]; every = np.unique(M[:, 0]); bare = np.setdiff1d(every, M[on, 0])
+    out.append(f"  the planned minutes with other limits (the limit is a cut on the outcome); sw05_196a has {len(every)} stays with sound, {len(bare)} without a slow click, "
+               f"{len(np.intersect1d(long_stays(M), bare))} of its {len(long_stays(M))} long stays among them")
+    for limit in (20, 30, 40, 44, 45, 50, 80):
+        Y = {w: without(M, on, long_stays(M, limit)) for w, (M, on) in D.items()}
+        s = R.score({w: (M, expect(M), on) for w, (M, on) in Y.items()})
+        R.line(f"no stay over {limit} min ({R.verdict(s)})", s, out)
 
     out.append("\n3. What could this test detect? 500 tries each, 20,000 rolls, seed 1; five whales with their own stays and numbers of marks")
     P = {}

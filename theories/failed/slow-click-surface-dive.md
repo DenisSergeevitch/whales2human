@@ -60,7 +60,7 @@ Five stays last over 40 minutes: 45 and 74 on sw05_196a, 105 on sw05_199b, 42 an
 | Without all five long stays | 45 | 428 | 429.5 | .21 | .46 | 2 : 3 | .44 |
 
 - **Without the stay of 105 minutes** the planned rule still says NOT HELD, with two whales later. The functions of the second program give the same 428, 530.8 and 3 of 5. The plan does not allow taking a case out after the score. (Replaced: "428 against 572.7, chance .010, 4 of 5 whales, sign-flip .0625". That number left the stay in the expected values of the whale's other cases.)
-- **Without all five long stays nothing is left**: 428 minutes against 429.5.
+- **Without the stays over 40 minutes the difference is gone**: 428 minutes against 429.5. Three of the five do this, since sw05_199c has no case. **The cut is on the outcome, so it cannot tell chance from effect.** Both long stays of sw05_196a are among its 5 stays without a slow click, of 28 with sound. It also hangs on the stay of 45 minutes: with a limit of 50 minutes it is 428 against 467.1, chance .034, 3 of 5 whales, sign-flip .19, still NOT HELD.
 - **The count "36 of 46 surfacings were shorter than expected" is withdrawn as a lead.** The expected value is a mean, and a few long stays raise it. On sw05_196a, which gives 22 of the 36, stays with a slow click have a median of 10 minutes. The five without one that have sound in their first minute (6, 6, 8, 45, 74) have a median of 8. With the median as the expected value 20 are shorter, 18 longer and 8 equal. Without the five long stays it is 24 to 21. Stays of these whales *without* a slow click in the first minute are "shorter than expected" in 33 of 64 cases.
 
 ## What could this test detect?
@@ -108,7 +108,7 @@ A first version, slow clicks made deep (≥100 m) and not yet climbing, was drop
 - Slow-click times come from a drawing, at about one minute's resolution. Many circles overlap: the 402 drawn circles stand for 755 slow clicks in the thesis. A marked minute means at least one.
 - The placement of the circles is the largest source of error. The second program shares it. T-2258's own second program and the maintainer's recount checked it.
 - The minute table gives depth at the start of each minute. A surfacing that begins mid-minute may be counted from the next row.
-- Development marks include nearby whales; test marks are the wearer's own by angle. The two parts are not measured alike. Open [#3338](https://github.com/DenisSergeevitch/whales2human/pull/3338) finds repeated marks between two of the development tags, sw19_241a and b (3 cases here).
+- Development marks include nearby whales; test marks are the wearer's own by angle. The two parts are not measured alike. Open [#3338](https://github.com/DenisSergeevitch/whales2human/pull/3338) (@Waland2) looks at sw19_241a and b, two of the development tags (3 cases here), in another list of marks (S2648R): eight apparent replies came from four marks on one tag. Whether one slow click can be marked on both tags is open.
 - Nothing here bears on listeners, meaning or cause.
 
 ## Corrected after review

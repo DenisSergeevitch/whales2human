@@ -109,4 +109,5 @@ A second, separately written count from this text is planned after the score (`r
 - *The guide #3274 (same owner) lists the test tags and the development plots as spent for slow-click questions about the caller's next move. A HELD here would have been a result on reused recordings, not a clean pass of the check "held".*
 - *"the majority" of slow clicks: 52% are at the surface in the source paper, but the placement used here puts nearly half of the circles drawn at the surface into the last climbing minute.*
 - *Development: 1,013 of 6,189 surface minutes lie outside the drawings and were counted as minutes without a slow click.*
+- *Closest work: [#1733](https://github.com/DenisSergeevitch/whales2human/pull/1733) is not about the wearer's return to the surface. It asks whether first-pulse spacing predicts the wearer's next marked call. [#3229](https://github.com/DenisSergeevitch/whales2human/pull/3229) is about the surface.*
 - *The folder name under Commands is a local one. Any folder with the listed files will do.*

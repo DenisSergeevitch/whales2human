@@ -28,6 +28,14 @@ minutes, no stay over 40 min                           45      5     428     429
   rolled among first minutes only                      45      5     428     429.5   0.4608    2 to 3  0.4375
 +1 / -1, no stay over 40 min                           45      5      42      45.0   0.4415    3 to 2  0.2500
   rolled among first minutes only                      45      5      42      45.0   0.5564    3 to 2  0.2500
+  the planned minutes with other limits (the limit is a cut on the outcome); sw05_196a has 28 stays with sound, 5 without a slow click, 2 of its 2 long stays among them
+no stay over 20 min (NOT HELD)                         45      5     428     429.5   0.2087    2 to 3  0.4375
+no stay over 30 min (NOT HELD)                         45      5     428     429.5   0.2087    2 to 3  0.4375
+no stay over 40 min (NOT HELD)                         45      5     428     429.5   0.2087    2 to 3  0.4375
+no stay over 44 min (NOT HELD)                         45      5     428     429.5   0.2087    2 to 3  0.4375
+no stay over 45 min (NOT HELD)                         45      5     428     467.1   0.0344    3 to 2  0.1875
+no stay over 50 min (NOT HELD)                         45      5     428     467.1   0.0344    3 to 2  0.1875
+no stay over 80 min (NOT HELD)                         45      5     428     530.8   0.0475    3 to 2  0.1875
 
 3. What could this test detect? 500 tries each, 20,000 rolls, seed 1; five whales with their own stays and numbers of marks
    0 min shorter: all five whales sooner in 17 of 500 tries, HELD in 7
