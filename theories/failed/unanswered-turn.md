@@ -5,7 +5,7 @@
 [scorer](../../experiments/unanswered_turn.py) (commit `eb0c3e5ba`, before its first run) ·
 [output](../../experiments/unanswered-turn/output.txt) · [separate recount and post hoc checks](../../experiments/unanswered-turn/check-output.txt) ·
 [reply latency, post hoc](../../experiments/unanswered-turn/latency-output.txt) ·
-[clock hour corrected, post hoc](../../experiments/unanswered-turn/hour-output.txt) ·
+[input errors corrected, post hoc](../../experiments/unanswered-turn/hour-output.txt) ·
 [replay](../../experiments/README.md#no-reply-within-3-s-and-the-listeners-turn)
 
 **Not supported, and underpowered.** Four tag pairs with a shared clock were searched. 74 of the
@@ -16,12 +16,13 @@ than after the 38 where one did, once its own movement, calling, the co-tagged w
 were taken into account (95% interval −2.7 to +10.1°). None of the four planned criteria passed.
 **Stage 4 (Listener), check "found", does not move.**
 
-**Correction, 26 December 2026 (PR pending): the verdict stays "not supported", but one planned criterion,
-(c), is now met, by 0.06%.** The time of day was one hour early for 23 of the 74 moments, all on 078a. With
-only that hour corrected, the extra turn is +2.2° (95% interval −2.6 to +10.1°). "None of the four planned
-criteria passed" therefore holds only for the hour as written. (a), (b) and (d) still fail, and the plan
-asks for all four. The 0.06% does not speak for the cue: the error falls on one date and rises on the other
-two ([below](#the-clock-hour-corrected-post-hoc-26-december-2026)). Every other number on this page uses the hour as written, unless it says otherwise.
+**Correction, 26 December 2026 (PR pending): the verdict stays "not supported". With two known errors of the
+inputs corrected, none of the four criteria is met, as before.** The time of day was one hour early for the 23
+moments of 078a, and the heading of 119b, with 11 moments, had a wrong sign. With both corrected the extra turn is
++0.6° (95% interval −2.5 to +10.2°), and the one suggestive episode is gone. If only one of the two is corrected,
+criterion (c) is met by a small margin. With both it fails again, so it is no result
+([below](#two-input-errors-corrected-post-hoc-26-december-2026)). Every other number on this page uses the inputs as
+published, unless it says otherwise.
 
 **The cue measured a reply later than 3 s, not an exchange that broke off.** Half of the 36 codas
 called unanswered got a reply within 10 s of their end, 9 of them at 3–4 s. Only 16 had none for 30 s.
@@ -74,48 +75,55 @@ heading was undefined. 74 remained: 5 on 119a, 11 on 119b, 23 on 078a, 35 on 090
   608.6 → 729.1 on 2015-03-19. On 2015-03-31 the error is huge for both models, because that date holds
   the only moments deeper than 20 m (to 108 m) and the rival extrapolates. That date dominates the pooled
   error, but criterion (c) failed on the other two dates as well.
-  **Corrected 26 December 2026:** with the right hour the pooled error falls by 0.06%, so criterion (c) is met.
-  "On every left-out date" is no longer true: the error falls by 0.09% on 2015-03-31. It still rises on
-  2014-04-29 (548.1 → 551.4) and on 2015-03-19 (952.7 → 1,179.1) ([below](#the-clock-hour-corrected-post-hoc-26-december-2026)).
+  **Corrected 26 December 2026:** with the hour and the compass right, criterion (c) still fails, but the error no
+  longer rises on every date: 281.2 → 281.6 on 2014-04-29, 168.5 → 168.2 on 2015-03-19 and 32,774 → 130,140 on
+  2015-03-31 ([below](#two-input-errors-corrected-post-hoc-26-december-2026)).
 - Planned sensitivities put `F` between −8.0° and +5.4°; no interval excludes zero on the right side.
 
-## The clock hour corrected (post hoc, 26 December 2026)
+## Two input errors corrected (post hoc, 26 December 2026)
 
-The plan takes the time of day from `TagOnTime` in the coda table. For 078a, 090b, 091a and 091b that time is
-one hour early ([T-2023](../current/dive-order.md), and [T-208](../current/own-tag-reply.md) for the 078 and
-090 pairs). The codas that both tags recorded show it for 078a and 090b: against their partners' clocks they
-are 3,599 and 3,600 s early. 091a and 091b are early together, which only the photographs of T-2023 show.
-Of these four tags only 078a gave moments. A [post hoc script](../../experiments/unanswered_turn_hour.py)
-adds the hour and changes nothing else ([output](../../experiments/unanswered-turn/hour-output.txt)). The plan,
-the scorer and their saved output are unchanged, and the verdict is still the frozen one.
+- **The clock hour.** The plan takes the time of day from `TagOnTime` in the coda table. For 078a and 090b that time
+  is one hour early, and for 091a and 091b as well ([T-2023](../current/dive-order.md)). Only 078a gave moments.
+- **The compass.** One axis of a sensor of 119b has the wrong sign, so its heading is wrong
+  ([#1613](https://github.com/DenisSergeevitch/whales2human/pull/1613), repaired by [s06.py](../../tools/s06.md)).
 
-| | Hour as written (frozen) | Hour corrected (post hoc) |
-| --- | ---: | ---: |
-| Forward `F` | +2.12° (−2.72 to +10.13) | +2.23° (−2.61 to +10.13) |
-| Placebo `P` | −2.82° (−23.81 to +4.08) | −3.48° (−23.83 to +4.02) |
-| `D = F − P` | +4.93° (−4.62 to +29.34) | +5.72° (−4.33 to +29.36) |
-| Held-out error, 2014-04-29 | 575.3 → 586.1 | 548.1 → 551.4 |
-| Held-out error, 2015-03-19 | 608.6 → 729.1 | 952.7 → 1,179.1 |
-| Held-out error, 2015-03-31 | 3,883,982.9 → 4,006,429.3 | 476,725.7 → 476,294.0 |
-| Held-out error, pooled: criterion (c) | 1,837,332 → 1,895,286 (+3.15%) | 225,893 → 225,760 (−0.06%) |
-| Criteria met | none | (c) only |
-| Rival without the cue leak, `F` | +2.12° (−2.82 to +9.90) | +2.22° (−2.81 to +9.91) |
-| Rival measured before the coda, `F` | −4.82° (−9.19 to +1.73) | −4.82° (−9.20 to +1.72) |
-| No reply within 10 s, `F` (described only) | +7.09° (−6.34 to +19.69) | +8.00° (−6.22 to +19.69) |
-| No reply within 30 s, `F` (described only) | +9.61° (−24.66 to +64.76) | +10.85° (−22.69 to +66.80) |
+A [post hoc script](../../experiments/unanswered_turn_hour.py) runs the frozen scorer on the corrected inputs and
+changes nothing in it ([output](../../experiments/unanswered-turn/hour-output.txt)). The plan, the scorer and their saved
+output are unchanged, and the frozen result is still the result of the plan.
 
-- **Criterion (c) is met, and it carries no weight.** The pooled error with the right hour is about 225,900.
-  A plain average of the other dates' turns has 183 on the same 74 moments. So both models forecast a new date
-  more than a thousand times worse than an average does, with the cue and without it. The pooled failure with
-  the hour as written was no better as evidence (1,837,332 against the same 183). Without 2015-03-31, the
-  only date with moments deeper than 20 m, the cue raises the error by 17% (786.7 → 921.6).
-- **The other criteria do not change.** The intervals of `F` and `D` include zero. The effects within dates stay
-  +0.19° and −0.51°, one positive date of two against the three asked for.
-- **Planned sensitivities:** `F` lies between −8.49° and +5.45° (was −8.03° and +5.39°). No interval lies above zero.
-- **The separate recount** with its own code, corrected on its own, gives the same `F`, `P`, `D`, pooled errors,
-  criteria and verdict (`F` −2.70 to +9.84, `D` −4.39 to +30.76).
-- **Not recomputed:** the [compass audit](../../experiments/compass-audit/README.md) starts from the +2.1° with
-  the hour as written. The [weighting audit](../../experiments/unanswered-turn/balance.md) uses raw turns and no hour.
+| | As published (frozen) | Hour only | Compass only | **Hour and compass** |
+| --- | ---: | ---: | ---: | ---: |
+| Forward `F` | +2.12° (−2.72 to +10.13) | +2.23° (−2.61 to +10.13) | +0.55° (−2.60 to +10.18) | **+0.61° (−2.53 to +10.17)** |
+| Placebo `P` | −2.82° | −3.48° | −3.56° | −3.92° |
+| `D = F − P` | +4.93° (−4.62 to +29.34) | +5.72° (−4.33 to +29.36) | +4.11° (−4.38 to +27.78) | +4.54° (−4.21 to +28.44) |
+| Raw mean turn, no reply / reply | 16.1° / 14.0° | 16.1° / 14.0° | 10.2° / 14.3° | 10.2° / 14.3° |
+| Held-out error, 2014-04-29 | 575.3 → 586.1 | 548.1 → 551.4 | 266.1 → 268.6 | 281.2 → 281.6 |
+| Held-out error, 2015-03-19 | 608.6 → 729.1 | 952.7 → 1,179.1 | 521.3 → 494.1 | 168.5 → 168.2 |
+| Held-out error, 2015-03-31 | 3,883,983 → 4,006,429 | 476,726 → 476,294 | 2,662,752 → 2,636,228 | 32,774 → 130,140 |
+| Held-out error, pooled | 1,837,332 → 1,895,286 | 225,893 → 225,760 | 1,259,629 → 1,247,076 | **15,615 → 61,666** |
+| Criteria met | none | (c), by 0.06% | (c), by 1.0% | **none** |
+| Verdict | not supported | not supported | not supported | **not supported** |
+
+- **Criterion (c) is no result in any column.** It is met only while one of the two errors stays in. The pooled error
+  is nearly all from 2015-03-31, the only date with moments deeper than 20 m. With both corrected, the rival is 3.5 times
+  worse than a plain average of the other dates' turns on 2014-04-29, 1.3 times on 2015-03-19 and 230 times on
+  2015-03-31 (912 times with the cue). With the hour alone it is 1.5, 7.4 (9.1 with the cue) and 3,670 times worse.
+- **Which tag is early.** The codas that both tags recorded show a difference of one hour inside the 078 and the 090
+  pair, not which tag is wrong. That 078a and 090b are the early ones follows from the photographs of T-2023, where 078c
+  and 090a fit the camera as written and 090b only with an hour added. 078a has no fit of its own there. The verdict is
+  the same for all four ways to share out the hour, with the compass as published or corrected. (c) is met in three of
+  these eight versions and fails in five.
+- **The separate recount** gives the same `F`, `P`, `D`, pooled errors, criteria and verdict in all four columns.
+- **The compass repair** gives the same numbers whichever of the two sensors is blamed, and with all repairs of s06.py.
+- **Other figures with both corrected:** the planned sensitivities put `F` between −5.78° and +5.26°. The rival without the
+  cue leak gives +0.43° (−2.72 to +8.26), the rival measured before the coda −5.72° (−8.44 to +3.35). No interval of `F`
+  or `D` lies above zero. The effects within dates stay +0.19° and −0.51°. A typical turn is 12.3° (SD 10.7°).
+- **Earlier audits** kept the hour as written. The [compass audit](../../experiments/compass-audit/README.md) gives +0.6°, and
+  the [audit with all repairs](../../experiments/all-repairs/README.md) "one of four met (c)"
+  ([table](../../experiments/all-repairs/studies.csv)): both are the third column here. The
+  [posture audit](../../experiments/posture-audit/README.md) repairs a third error, a drift of the angles on 090a, 090b and
+  091a, and gets −1.3° with no criterion met. With all three corrected `F` is −3.3° (−12.3 to +7.2) on 76 moments, and
+  again no criterion is met. That third repair has weaker support: for the roll it failed its own checks.
 
 ## What the cue measured
 
@@ -151,6 +159,8 @@ tag that began after the wearer's coda began.
   turning against 5.5° after the other 10. On 2015-03-31 it reverses: 6.2° after the 11 codas with no reply
   in 10 s against 18.1° after the rest. Leaving out one date moves `F` from +0.7° to +10.7° (10 s) and from
   −26.3° to +16.4° (30 s). One run of 6 codas cannot carry a pattern.
+  **Corrected 26 December 2026:** the 40.2° came from the wrong heading of 119b. With the hour and the compass right it is
+  4.7° against 6.7°, and `F` is +2.7° (−3.9 to +15.2) for 10 s and +5.1° (−22.5 to +30.2) for 30 s.
 
 ## Counterexamples and the one suggestive episode
 
@@ -158,6 +168,9 @@ Raw means, no rival (post hoc): in one 2014-04-29 episode the wearer turned 36.0
 codas and 4.4° after 7 answered ones. In the largest 2015-03-19 episode it was the opposite (5.4° vs
 12.2°, 8 and 8), and on 2015-03-31 unanswered codas came with less turning (12.2° vs 16.8°). One
 episode cannot carry a pattern.
+
+**Corrected 26 December 2026:** the suggestive episode came from the wrong heading of 119b. With the compass right the
+wearer turned 5.5° after the 7 unanswered codas and 6.1° after the 7 answered ones.
 
 ## Checks
 
@@ -198,8 +211,8 @@ An independent pre-publication review found design faults. None changes the verd
 - Title and headline. Replaced: "did not turn more when its own coda went unanswered" and "the 36 that no
   other voice answered within 3 s". The cue is a reply missing for 3 s, not a broken-off exchange.
 - Replaced: "Criterion (c) is therefore uninformative, not evidence against the cue" and "only criteria (a)
-  and (b) were informative". (c) failed on the two dates without extrapolation too. (26 December 2026: with the
-  hour corrected the error still rises on those two dates, though the pooled criterion is met, [above](#the-clock-hour-corrected-post-hoc-26-december-2026).)
+  and (b) were informative". (c) failed on the two dates without extrapolation too. (26 December 2026: with hour and
+  compass corrected the error there moves by +0.11% and −0.18%, and (c) still fails, [above](#two-input-errors-corrected-post-hoc-26-december-2026).)
 - Replaced: "The same cue against a vocal outcome failed in T-1317". T-1317's cue is no other voice in the
   10 s before the wearer's coda ends. The frozen plan (lines 20–22) repeats that slip and stays unchanged.
 - Replaced: "All three dates had been used"; four were searched. Replaced: "37 of 59 on each 119 tag";
