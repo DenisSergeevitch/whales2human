@@ -1,14 +1,14 @@
-# Labels with no biological content also pass T-2018's test
+# Labels from randomly picked codas also pass T-2018's test
 
 **Labels made from randomly picked codas passed T-2018's own test on S02 in 20 of 20 runs.** So a pass alone cannot separate whale-specific forms from grouping codas by shape. [T-2018](coda-profile-transfer.md) by @SeiOkami ([#2018](https://github.com/DenisSergeevitch/whales2human/pull/2018)) already named this rival. Its numbers were reproduced exactly and stand. The rival stays open.
 
 The test can fail. An arbitrary label made from the gaps (parity) failed it, and labels dealt at random failed it in 20 of 20 runs.
 
-Owner @lebedevilya, with Claude Code · 2026-12-26 · exploratory reuse of S02 · [plan](../../experiments/t2018-circularity/plan.md), committed in `91ff53def` before any fake label was scored · [scorer](../../experiments/t2018-circularity/score.py) · [results by run](../../experiments/t2018-circularity/results.json) · [recount](../../experiments/t2018-circularity/check.py) · [replay](../../experiments/README.md#circularity-controls-for-t-2018)
+Owner @lebedevilya · 2026-12-26 · exploratory reuse of S02 · [plan](../../experiments/t2018-circularity/plan.md), committed in `91ff53def` before any fake label was scored · [scorer](../../experiments/t2018-circularity/score.py) · [results by run](../../experiments/t2018-circularity/results.json) · [recount](../../experiments/t2018-circularity/check.py) · [replay](../../experiments/README.md#circularity-controls-for-t-2018)
 
 ## Why ask
 
-T-2018 forecasts the slope of log gap over gap position in a cell (date × place × clan × form × click count) from cells of other clans and other years. Donors of the same catalogue form did better than click count alone or zero. But the catalogue forms were made from the gaps ([notes in T-3262](../../experiments/hear-transfer/README.md)), and the slope is computed from the same gaps. We ran the same test, with the same cells, donor rule, averaging and pass rule, on labels that know nothing about whales.
+T-2018 forecasts the slope of log gap over gap position in a cell (date × place × clan × form × click count) from cells of other clans and other years. Donors of the same catalogue form did better than click count alone or zero. But the catalogue forms were made from the gaps ([notes in T-3262](../../experiments/hear-transfer/README.md)), and the slope is computed from the same gaps. We ran the same test, with the same cells, donor rule, averaging and pass rule, on labels made without the catalogue forms. B still groups real codas by shape. C and D have no real codas left to group.
 
 ## Result
 
