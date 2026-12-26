@@ -30,12 +30,12 @@ def value(t):
 
 
 def homes(program, pages):
-    """The pages of a program: the one of its name, those that link its folder or lie in it. If there is none, those that name it. No plans."""
+    """The pages of a program: those that link its folder or lie in it. If there is none, the one of its name, else those that name it. No plans."""
     p = program.removeprefix("experiments/")
     folder, stem = p.split("/")[0] if "/" in p else None, re.sub(r"[-_](check|stress|diagnostics|replay)$", "", p.split("/")[-1][:-3])
-    stem, kept = LINKED.get(stem, stem.replace("_", "-")), {k: t for k, t in pages.items() if "plan" not in Path(k).name.lower()}
-    own = [k for k, t in kept.items() if Path(k).stem == stem or folder and (f"experiments/{folder}/" in t or k.startswith(f"experiments/{folder}/"))]
-    return sorted(own or [k for k, t in kept.items() if p in t])
+    name, kept = LINKED.get(stem, folder or stem.replace("_", "-")), {k: t for k, t in pages.items() if "plan" not in Path(k).name.lower()}
+    own = [k for k, t in kept.items() if folder and (f"experiments/{folder}/" in t or k.startswith(f"experiments/{folder}/"))]
+    return sorted(own or [k for k in kept if Path(k).stem == name] or [k for k, t in kept.items() if p in t])
 
 
 def couples(a, b):

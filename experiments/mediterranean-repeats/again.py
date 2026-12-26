@@ -142,6 +142,8 @@ def collect(out, works):
             once = block["passes"].get("once", block["passes"]["plain"])[r["step"]]
             if r["result"] == "differs" and plain["code"] == 0 != once["code"]:                    # it ends with a message of its own, such as "STOP: 5258 rows"
                 r["result"], r["note"] = "stops", (once["err"].strip().splitlines() or [""])[-1][:110]
+            if r["result"] in ("same", "differs") and not plain["out"] and not plain["files"]:     # it refuses the published table too, or does nothing
+                r["result"], r["note"] = "error", (plain["err"].strip().splitlines() or ["prints nothing"])[-1][:110]
             for name in OTHERS:
                 r[name] = " ".join(filter(None, rerun.verdict(block, r["step"], name, changed[name]))) if name in block["passes"] else ""
             key, said = short(r["program"], r["arguments"]), (plain["out"], plain["code"])

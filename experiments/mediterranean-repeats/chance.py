@@ -5,6 +5,9 @@
 Step 1, by region, clicks and whether the gaps are whole milliseconds: the pairs of one file within 8 ms that the rule did not take, times the
 share of pairs from two files within 8 ms that are also within 0.2 ms. Step 2, for each file with three sure pairs or more: the places looked
 at, times the share of the other pairs of that file within 10 ms.
+
+Added after the published programs had run: does one coda stand in two recordings of a day? The pairs of equal length from two files of one day
+within 0.2 ms, against the share of such pairs from two days. The second rows are left out.
 """
 import sys
 from collections import Counter, defaultdict
@@ -57,6 +60,25 @@ def step2(files):
     print(f"step 2: {total:.2f} pairs expected by chance")
 
 
+def two_recordings(files, second):
+    kinds, near, every = defaultdict(list), Counter(), Counter()
+    for (region, name, *day), rows in files.items():
+        for number, _, gaps in rows:
+            if number not in second:
+                kinds[region, len(gaps)].append((name, "-".join(day), gaps))
+    for calls in kinds.values():
+        name, day, gaps = np.array([c[0] for c in calls]), np.array([c[1] for c in calls]), np.array([c[2] for c in calls])
+        for a in range(len(calls) - 1):
+            equal, other = np.abs(gaps[a + 1:] - gaps[a]).max(1) <= repeats.SAME, day[a + 1:] != day[a]
+            here = ~other & (name[a + 1:] != name[a])
+            for word, which in (("one day", here), ("two days", other)):
+                every[word] += int(which.sum())
+                near[word] += int((which & equal).sum())
+    expected = near["two days"] / every["two days"] * every["one day"]
+    print(f"two recordings of one day: {near['one day']} of {every['one day']} pairs of equal length within {repeats.SAME} ms, {expected:.2f} expected "
+          f"from two days ({near['two days']} of {every['two days']})")
+
+
 if __name__ == "__main__":
     if len(sys.argv) != 2 or sys.argv[1] == "--help":
         print(__doc__)
@@ -64,3 +86,4 @@ if __name__ == "__main__":
     tables = repeats.codas(sys.argv[1])
     step1(tables, {tuple(sorted((rows[i][0], rows[j][0]))) for rows in tables.values() for i, j, _, kind in repeats.pairs(rows) if kind != "open"})
     step2(tables)
+    two_recordings(tables, {int(r["second"]) for r in repeats.listed()})

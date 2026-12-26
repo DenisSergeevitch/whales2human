@@ -1,7 +1,7 @@
 """Two studies whose programs stop on a changed table, because they compare its rows with a number written in them. Run with that number answered.
 
-  python3 -I experiments/mediterranean-repeats/answered.py five-six TABLE       T-3043, seconds
-  python3 -I experiments/mediterranean-repeats/answered.py weber TABLE          T-3052, two minutes
+  python3 -I experiments/mediterranean-repeats/answered.py five-six TABLE       #3043 (T-2603), seconds
+  python3 -I experiments/mediterranean-repeats/answered.py weber TABLE          #3052 (T-2124), two minutes
 
 TABLE is the S782M table, as published or as repeats.py has written it. Start it in the root of a checkout. Only the lines named below are changed:
 the hash of the table, and the counts and scores that the two studies took from the published one. Compare the two outputs with diff.

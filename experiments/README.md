@@ -58189,10 +58189,10 @@ python3 -I $E/chance.py "$D/data_MedSpermWhales_RawCodas.csv"                   
 python3 -I $E/repeats.py write "$D/S782M.csv" "$FIX/S782M.csv"                         # a table without the second rows
 python3 -I $E/repeats.py write "$D/IDcallR_SpermWhaleCodas.csv" "$FIX/IDcall.csv"
 python3 -I $E/control.py "$D/sperm-whale-dialogues.csv" "$FIX/IDcall.csv"              # with scipy: T-44's numbers without the block
-python3 -I $E/answered.py five-six "$FIX/S782M.csv"                                    # T-3043 without the second rows
+python3 -I $E/answered.py five-six "$FIX/S782M.csv"                                    # #3043 without the second rows
 ```
 
-Expect 26 sure pairs and 7 by place, 0.38 and 0.17 pairs by chance, tables of 5,258 and 32,261 rows, and in the control 126 openings with 66.71, 61.08 and 61.09 ms and 94.10 against 81.09. T-3043 then has 13 pairs of recordings on five dates and stays `coverage_only`. The run of all published commands takes four hours of computing and is described [there](mediterranean-repeats/README.md#repeat-it).
+Expect 26 sure pairs and 7 by place, 0.38 and 0.17 pairs by chance, 0 of 108560 pairs in two recordings of one day, tables of 5,258 and 32,261 rows, and in the control 126 openings with 66.71, 61.08 and 61.09 ms and 94.10 against 81.09. #3043 then has 13 pairs of recordings on five dates and stays `coverage_only`. The run of all published commands takes four hours of computing and is described [there](mediterranean-repeats/README.md#repeat-it).
 
 ## T-2793 One day under two names
 
