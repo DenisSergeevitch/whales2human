@@ -1,6 +1,6 @@
-# T-NNNN · Open calls with a named caller in five tagged pilot whale groups. Eighteen clock times are missing to ask who answers
+# T-3646 · Open calls with a named caller in five tagged pilot whale groups. Eighteen clock times are missing to ask who answers
 
-26 December 2026 · @aliseychik with Claude Code (Claude Opus 5.6) · PRLINK · Data lead for stage 4, listener · **Nothing is scored and no answer of a whale has been looked at**
+26 December 2026 · @aliseychik with Claude Code (Claude Opus 5.6) · [#3646](https://github.com/DenisSergeevitch/whales2human/pull/3646) · Data lead for stage 4, listener · **Nothing is scored and no answer of a whale has been looked at**
 
 **The lead.** Our listener question needs whales that are recorded at once, with the caller known. [Hegeman and others 2026](../../SOURCES.md#s-gib-named-callers-in-pilot-whale-groups) have that for long-finned pilot whales off Gibraltar: all or all but one whale of each analyzed group wore a tag. They compared the loudness on all tags and the direction of the sound, and so named the caller. Their table is open on GitHub: 1,432 calls of 23 whales in 6 groups, each with caller, time, type, loudness, noise, and the depth and kind of dive of the caller. Eighteen whales in five groups have 20 calls or more.
 
