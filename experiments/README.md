@@ -18091,6 +18091,24 @@ events change a cue`.
 
 [T-684 length retrieval](../theories/failed/opening-memory.md) uses [opening_memory.py](opening_memory.py) with the pinned S01 dialogue file above. [Timer audit and replay](../theories/failed/opening-memory.md#reproduce-the-follow-up) also use the seven S04 clips and worksheets. The [caller audit](../theories/failed/opening-voice.md#replay) uses those files alone for signed waveform, gain and pulse checks.
 
+## Paired pressure at three openings
+
+[Plan](opening-depth-plan.md) · [Report](../theories/current/opening-depth.md).
+Set D outside the checkout. Use [S19A](../SOURCES.md#s19a-retagged-deployment)
+and [S06](../SOURCES.md#s06-depth-and-posture) v2 sw15_090aprh10.mat
+and sw15_090bprh10.mat. From the root with Python 3.14.7, numpy 2.5.5
+and scipy 1.18.1 run
+
+~~~sh
+python -I experiments/opening-depth.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" "$D/S06"
+~~~
+
+Hashes checked. No manual steps. Expect 38, 9 and 51 candidates.
+Cue output gives absolute gap change, signed gaps, signed crossing
+seconds (negative for ascent, zero for no crossing), prior 4 and 20 s
+changes and next 20 s changes. Positive depth change means descent.
+History rows give depth, 4 and 20 s speeds and capped annotation gap.
+
 ## Partner call and fluke strokes
 ## W03 voice check
 ## Reply direction
