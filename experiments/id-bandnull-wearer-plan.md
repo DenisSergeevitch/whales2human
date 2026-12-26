@@ -1,0 +1,3 @@
+# Does the joined S07 stereo inventory cover the nine mixed blocks?
+
+Intersect [#3054](https://github.com/DenisSergeevitch/whales2human/pull/3054)'s safe 061b to 061c attachment set with [#914](https://github.com/DenisSergeevitch/whales2human/pull/914) and [#2946](https://github.com/DenisSergeevitch/whales2human/pull/2946)'s inferred stereo inventory by exact S19A line, before any waveform quality screening. Count openings by REC and Focal, mixed blocks with either and both roles joined, and any documented independent 061c side. Keep the unassigned clip unassigned. The published camera and attachment bounds constrain availability only. No stereo inference from a tag name, no S429C matching or audio access, no downstream test without independent source evidence.
