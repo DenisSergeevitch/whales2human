@@ -10,6 +10,7 @@ This is the ledger for the work published here. The original researchers collect
 
 | Date | Owner and PR | Work | Sources and use |
 | --- | --- | --- | --- |
+| 2026-12-26 | @loglapa · [#3509](https://github.com/DenisSergeevitch/whales2human/pull/3509) | T-3509 · [Vertical travel](theories/failed/paired-travel.md) | Reuse DSWP observations via Assayag et al. [S19A](#s19a-retagged-deployment) for roles and timing and Jacobs et al. [S06](#s06-depth-and-posture) v2 for repaired depth on six 2015 tags at ledger hashes and terms. [S3509A](#s3509a-azores-travel-search) checks availability. |
 | 2026-12-25 | @cheack · [#3062](https://github.com/DenisSergeevitch/whales2human/pull/3062) | [T-1978 · Counting and shared pace](experiments/shared-pace-counting/README.md) | Reuse published tables of @abarsegov made from [SADEON](#sadeon-adeon-4-channel-bottom-lander-acoustic-archive): paces and whales of [#1978](https://github.com/DenisSergeevitch/whales2human/pull/1978) and [#2564](https://github.com/DenisSergeevitch/whales2human/pull/2564) with the programs that found them, and the made-up seas of [#2876](https://github.com/DenisSergeevitch/whales2human/pull/2876). The loss rate 0.88 is from the output of [#2903](https://github.com/DenisSergeevitch/whales2human/pull/2903), not recounted. No audio, no new material. |
 | 2026-12-25 | @lemonleks · [#3074](https://github.com/DenisSergeevitch/whales2human/pull/3074) | [T-3074 Codas that stand twice](tools/coda-pairs.md) | Reuse [S19A](#s19a-retagged-deployment) (`Tag`, `TsTo`, `nClicks`, `ICI1`–`ICI40`, `IPI1`–`IPI40`, `Focal`, `codaNUM2018`) and both tables of [S01](#s01-dominica-dialogues). Clocks compared with those of [#1940](https://github.com/DenisSergeevitch/whales2human/pull/1940), one taken from [#429](https://github.com/DenisSergeevitch/whales2human/pull/429). The list holds line numbers, times between tags and counts of clicks, no rows of the tables. No sound read. |
 | 2026-12-25 | @lemonleks · [#3093](https://github.com/DenisSergeevitch/whales2human/pull/3093) | [T-3093 Get the originals](tools/originals.md) | Addresses of files that are pinned here, with the checksums that ETH Zurich ([S09](#s09-whalesonic)), Hugging Face ([S07](#s07-wham-clips)) and Mendeley Data ([S06](#s06-depth-and-posture)) publish. 954 files were fetched once to compare them. No file and no row is included. The terms of each source hold. |
@@ -3209,6 +3210,10 @@ DataCite, Figshare, Lin et al. (2021), S2667A and S468T revisited 26 December 20
 ## S3353A Sri Lanka and Crete search
 
 DataCite and Dryad metadata, Skarsoulis et al. (2022) and S1575O revisited 26 December 2026. [Credits and replay](experiments/paired-interval-archive.md). Availability only. No recordings copied.
+
+## S3509A Azores travel search
+
+Pérez-Jorge et al. and Silva et al. (PANGAEA), Martín López et al. (Dryad) and DataCite checked 26 December 2026. [Credits and replay](experiments/paired-travel-archive.md). No new qualifying paired dives identified.
 
 ## S2989A Irish and Scottish recording search
 
