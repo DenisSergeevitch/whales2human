@@ -60626,3 +60626,14 @@ python3 experiments/adeon/hatteras-from-sound/check.py
 
 It makes the pairs again from our tracks, sets them beside the table of T-1976 and prints the numbers posted on [#2969](https://github.com/DenisSergeevitch/whales2human/pull/2969) beside the new ones. Expect **ALL AGREE: 36 of 36 posted lines**.
 
+## Time-irreversibility and off-diagonal Markov structure in coda sequences
+
+[Plan](coda-transition-irreversibility/plan.md) · [report](coda-transition-irreversibility/report.md) · [summary](../theories/current/coda-transition-irreversibility.md). From the repository root, with `$D` pointing to the verified external catalogues directory (`S19A`, `S782M`, `S01`, `S02`), using Python 3.11+ standard library only:
+
+```sh
+python3 -I experiments/coda-transition-irreversibility/score.py --inputs-dir "$D" --json-out experiments/coda-transition-irreversibility/results.json
+python3 -I experiments/coda-transition-irreversibility/check.py --inputs-dir "$D" --results experiments/coda-transition-irreversibility/results.json
+```
+
+Expect `CHECK PASS: verified all 4 SHA-256 hashes, 11 cohorts, nulls, CIs, and verdict (PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV).`
+
