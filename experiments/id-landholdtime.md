@@ -51,5 +51,5 @@ After [roster construction](id-landroster.md) on the same
 run from the repository root with DuckDB and NumPy.
 
 ```sh
-PYTHONPATH=../inputs/landers3536/lib ../inputs/env/bin/python -B experiments/id_landholdtime.py ../inputs/landers3536
+python3 -IB experiments/id_landholdtime.py "$INPUTS"
 ```

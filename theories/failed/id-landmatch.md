@@ -96,3 +96,12 @@ wrong, 34 holds and nine substitutes. Removing November 2 raised
 the substitute rate above 10%. The same detections still determine
 both the timing labels and directions. These recordings overlap
 the earlier work and provide no independent animal labels.
+
+## Later dates and fresh clicks
+
+[Only four later test dates](../../experiments/id-landforward.md)
+qualified against a minimum of five. Refitting on all other late dates
+gave 19/30 correct. Strictly earlier late dates gave 10/30 including
+15 first-day holds. In a separate check on the earlier files, later
+clicks fit the original delay in 76/85 supported pairs, but 25 of those
+had competing peaks. Delay persistence cannot uniquely identify a source.
