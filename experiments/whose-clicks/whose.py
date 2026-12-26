@@ -397,6 +397,38 @@ def score(rows, models, which):
         if len(s) and len(o):
             print(f"  {low} to {high} dB: finds {100 * s.mean():.0f}% of {len(s)}, passes {100 * o.mean():.0f}% of {len(o)}")
     silence(rows, models)
+    swap(rows, models, ways["network"]["limit"])
+
+
+def swap(rows, models, limit):
+    """Does it lean on the sea or the recorder? The clicks of each row get as much noise again as they have, from moments without a click in another recording of the same place: once of the same
+    kind, once of the other kind. If only the clicks count, both give the same answer"""
+    names = np.array([" ".join(w) for w in rows.whose])
+    quiet = {n: np.flatnonzero(names == n) for n in np.unique(names)}
+    own = np.array([" ".join(v) for v in zip(rows.side, rows.recorder, rows.recording, strict=True)])
+    use = np.flatnonzero(~rows.like)
+    said = {}
+    for same in (True, False):
+        rng, x = np.random.default_rng(0), rows.x.astype("f4")
+        for r in use:
+            pool = [
+                n
+                for n in quiet
+                if n.split()[1][:3] == rows.place[r] and (n.startswith("sperm") == rows.sperm[r]) == same and n != own[r] and len(quiet[n]) >= 8
+            ]
+            k = np.arange(rows.first[r], rows.first[r] + rows.count[r])
+            some = rows.noise[rng.choice(quiet[rng.choice(pool)], len(k))].astype("f4")
+            loud = np.sqrt((x[k][:, :, :24] ** 2).mean(-1, keepdims=True))  # before the click
+            x[k] += some / (np.sqrt((some**2).mean(-1, keepdims=True)) + 1e-9) * loud
+        said[same] = hear(models, x, rows.first[use], rows.count[use]) > limit
+    small = type("Some", (), {"place": rows.place[use], "week": rows.week[use]})()
+    for word, side in (("finds", True), ("passes", False)):
+        k = rows.sperm[use] == side
+        a, b = share(small, k, said[True]), share(small, k, said[False])
+        print(
+            f"noise added from the same kind: {word} {say(a)}, from the other kind: {word} {say(b)}, {points(share(small, k, said[False].astype(int) - said[True], True))}",
+            flush=True,
+        )
 
 
 def silence(rows, models):
@@ -409,8 +441,16 @@ def silence(rows, models):
         got += [(side == "sperm", recorder[:3], week(recorder, recording), f) for f in k[0] + np.arange(0, len(k) - 7, 8)]
     quiet = type("Quiet", (), {})()
     quiet.sperm, quiet.place, quiet.week = (np.array([g[i] for g in got]) for i in range(3))
-    v = hear(models, rows.noise, np.array([g[3] for g in got]), np.full(len(got), 8))
+    first = np.array([g[3] for g in got])
+    v = hear(models, rows.noise, first, np.full(len(got), 8))
     print("moments without a click: in order {:.3f} ({:.3f} to {:.3f}), 0.5 is chance".format(*order(quiet, np.ones(len(got), bool), v)))
+    s = rows.noise.astype("f4")
+    sharp = (np.abs(s).max(-1) / (np.sqrt((s**2).mean(-1)) + 1e-9)).max(
+        -1
+    )  # the loudest sample over the mean loudness, at the hydrophone where it stands out most
+    calm = np.array([np.median(sharp[f : f + 8]) for f in first])
+    for name, k in (("the calmer half", calm <= np.median(calm)), ("the sharper half", calm > np.median(calm))):
+        print("  {}: {:.3f} ({:.3f} to {:.3f})".format(name, *order(quiet, k, v)))
 
 
 def codas(rows, given, table, models):

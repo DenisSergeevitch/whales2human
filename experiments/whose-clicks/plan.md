@@ -88,6 +88,25 @@ What it says about his other rows is reported without a vote: those with clear p
 - **Loudness, height and number alone.** If this regression reaches the same line of the table as the network, the network has shown nothing.
 - **Each place alone,** by loudness, and with the first five clicks only.
 
+## After the look at the open fortnights, 26 December, 04:02 UTC
+
+**Written before any closed place was scored.** Two networks learned 6,000 steps each from 1,679 rows with a sperm whale and 1,358 without ([learn.txt](learn.txt)). On the fortnights that did not teach ([check.txt](check.txt), all months):
+
+| Place | Rows with / without | Pulse test finds / passes | Network finds / passes |
+| --- | ---: | ---: | ---: |
+| Jacksonville | 731 / 292 | 36% / 8% | 92% / 4% |
+| Savannah | 792 / 205 | 30% / 1% | 88% / 2% |
+| Wilmington | 348 / 226 | 36% / 3% | 93% / 4% |
+| Charleston Bump, 3 weeks with a whale | 48 / 259 | 73% / 2% | 79% / 5% |
+
+These places taught it, other fortnights though, and here its limit was set. So this is no result.
+
+**One control is not clean.** On moments without a click the two kinds come out in order 0.670 (0.616 to 0.724), where 0.5 is chance. So every reading below gets the note: *a part of what the network knows may be the sea and not the click.* Such moments can hold clicks too faint for the detector.
+To see how much it matters we **add one control, without a vote:** the clicks of each row get as much noise again as they have, from another recording of the same place, once of the same kind and once of the other. On the open fortnights the network finds 47% and 43% of the rows with a sperm whale then, −4 points (−7.7 to +1.5), and passes 0% both times. So noise makes it find
+fewer, and it matters little whose noise it is.
+
+**Nothing else changes. What is scored at the closed places:** the networks `0.pt` (SHA-256 `8f09a67d2e1a7892047ddd0dcf9f32ef0e74f8a9aea296082e87ece5e8e125f9`) and `1.pt` (`d849110ce340dc455906df7fdf7b0ccf0c3c755fac304da3d05b53e343c5a88f`), regressions and limits in [ways.json](ways.json).
+
 ## What for
 
 The 6,944 rows that T-3099 took for codas, less those in recordings of #3170: what share does each way call a sperm whale, place by place? We do not turn it into a share of codas, because the rates of test 1 are those of other rows. No listener is looked at.
