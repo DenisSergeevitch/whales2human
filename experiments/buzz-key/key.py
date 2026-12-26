@@ -51,6 +51,10 @@ def attach(m, events):
             buzz.loc[buzz.index[loc][good], "minute_row"] = g.index.to_numpy()[target[good]]
             starts.sort()
             g["supported"] = supported
+            # An edge check only. Interior gaps can lack annotation too.
+            spans = ms(raw.GMTtime[finite(raw.GMTtime)])
+            g["bracketed"] = ((t >= spans.min()) & (t + MINUTE <= spans.max())
+                              if supported else False)
             g["block"] = BLOCK[tag[5:8]]
             g["repaired"] = g.BUZZ_pres.mask(g["add"] > 0, 1)
             g["interior"] = g.BUZZ_pres.notna().rolling(3, center=True).sum().eq(3)
@@ -77,6 +81,8 @@ def summary(g):
         original_only=(a & ~y).sum(), event_only=(~a & y).sum(),
         repaired_only=(r & ~y).sum(), extra=(~r & y).sum(),
         baseline_conflicts=((r != y) & q.baseline).sum(),
+        unbracketed=(~q.bracketed).sum(),
+        unbracketed_conflicts=((r != y) & ~q.bracketed).sum(),
         additions=len(added), with_start=(added["count"] > 0).sum(),
         same_count=(added["count"] == added["add"]).sum(),
         robust=(added.definite > 0).sum(), impossible=(added.possible == 0).sum(),
@@ -184,6 +190,7 @@ def main():
           q.assign(ms=ms(q.GMTtime)).duplicated(["Deploy", "ms"]).sum(), (buzz.minute_row == 0).sum())
     print("all", summary(m))
     print("baseline", summary(m[m.baseline]))
+    print("BUZZ outside minute tables", buzz[buzz.minute_row == 0].groupby("Deploy").size().to_dict())
     table = pd.DataFrame({k: summary(g) for k, g in m.groupby("ind")}).T
     write(table, dest / "summary.csv", "deployment")
     write(m.drop(columns="depth_first"), dest / "minutes.csv", "minute_row")

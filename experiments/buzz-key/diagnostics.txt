@@ -1,0 +1,24 @@
+original labels {'bz': 6190}
+invalid durations 0
+native minutes 12758 mismatches by tag clock, UTC, centred, overlap
+nBUZZ 16 12 2771 762
+nBUZZ2 4 0 2763 760
+UTC discrepancies, near edge, excess by one, change in presence 12 2 12 3
+additions by tag, exact UTC matches, equal nBUZZ, equal nBUZZ2
+sw19_244a 140 140 140 140
+sw19_255b 117 117 117 117
+extra minute, R name, event, offset ms, definite at 2 s, native minute, UTC lag ms, depth difference cm, tag offset ms, nBUZZ, nBUZZ2
+3527 31013 32263 31641 True 25527 -8400 -378 40000 0 1
+3561 31047 32453 1141 False 25561 -8400 354 9500 0 1
+pair, windows, repaired cues, repaired targets, either, unstable cues, unstable targets, either, repairs in unstable windows, differing windows -60/0/+60
+241a 241b left rows 1406 exclusions {'no match': 152, 'history': 278, 'shallow': 467, 'later mask': 6} lost by cue {(1, 0): 2, (1, 1): 1, (0, 0): 2, (0, 1): 1} scored 503 lead seconds 35.0
+244a 245a left rows 2075 exclusions {'no match': 1443, 'history': 338, 'shallow': 109, 'later mask': 4} lost by cue {(1, 0): 3, (1, 1): 1} scored 181 lead seconds 53.8
+255b 255c left rows 1059 exclusions {'no match': 567, 'history': 23, 'shallow': 210} lost by cue {} scored 259 lead seconds 43.2
+259a 259b left rows 363 exclusions {'no match': 63, 'history': 63, 'shallow': 59} lost by cue {} scored 178 lead seconds 36.0
+241a/241b 503 0 0 0 25 24 48 0 400 0 396
+244a/245a 181 42 44 56 6 6 12 5 145 0 146
+255b/255c 259 46 50 60 6 8 14 8 161 0 154
+259a/259b 178 0 0 0 6 6 12 0 139 0 139
+all 1121 88 94 116 43 44 86 13 845 0 835
+distinct cue or target minutes, repaired, repaired near edge 2482 95 5
+R 32882, minute, event rows, offsets ms 5395 34580 34584 14741 53641
