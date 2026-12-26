@@ -1,0 +1,6 @@
+aeon1511: 2203 whales, with a range 33, upside down 7
+aeon1700: 2123 whales, with a range 1, upside down 1, not used
+aeon1370: 0 whales, with a range 0, upside down 0, not used
+  aeon1511: 33 whales in 17 runs of dates, range 2897 m (middle half 1539 to 4381), speed across the line of sight, middle 0.37 m/s (0.24 to 0.61), quarters 0.20 and 0.67
+ALL, 4326 whales heard: 33 whales in 17 runs of dates, range 2897 m (middle half 1539 to 4381), speed across the line of sight, middle 0.37 m/s (0.24 to 0.61), quarters 0.20 and 0.67
+BY THE RULE: AS SLOW AS ELSEWHERE
