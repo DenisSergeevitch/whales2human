@@ -4151,6 +4151,7 @@ Expected: 23,429 typed 3–10-click calls and 672 untyped 11–29-click calls, i
 [T-1845 · The corkscrew of diving sperm whales](corkscrew/README.md)
 
 [T-1842 · Weber's law in hunting clicks](hunt-weber/README.md)
+[T-1842 follow-up · Covariance-aware scaling](hunt-weber-covariance/README.md) · Inconclusive. Ten bins fail the q>0 gate
 
 [T-2614 · What happens to a correction that comes with an approval?](approval-notes/README.md)
 
