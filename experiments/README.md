@@ -256,6 +256,25 @@ PY
 Expect three tests, main N flag W T L 81 29 16 52 13, ten reruns
 and verdict retire. The file includes exclusions and individual errors.
 
+## Paired range
+
+[T-3346 result](../theories/failed/paired-range.md) · [Plan](paired-range-plan.md) · [Archive screen](paired-range-archive.md)
+
+Use the [paired swing download](#paired-swing) with the S19A CSV and
+S06 v2 `sw15_<tag>prh10.mat` for 078a, 078c, 090a, 090b, 091a and 091b
+flat in external directory D. Hashes checked. Python 3.13.18, NumPy
+2.5.5 and SciPy 1.18.1. No manual matching.
+
+```sh
+python3 -I experiments/test_paired_range.py
+python3 -I experiments/paired_range.py "$D" > "$D/range.txt"
+grep -E '^(scenario |equal_date |verdict)' "$D/range.txt"
+```
+
+Expect four tests, first equal_date row beginning 81 29 10 52 19,
+nine reruns and verdict retire. Join case and link rows within each
+scenario by B line to recover A line and both timestamps.
+
 ## Completed click gaps before hunt end
 
 [T-3097 report](../theories/failed/hunt-gap-timing.md) · [Plan](recheck-hunt-gap-timing/plan.md) · [Aggregate output](recheck-hunt-gap-timing/output.json). Use the pinned [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) clall.txt outside the clone. Both replays expect 10,542 forecasts and Brier 0.134281 vs 0.134591.
