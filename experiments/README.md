@@ -56546,15 +56546,20 @@ Under a minute each. Expect `tags with a wearer in S19A that the rule names: 12,
 
 ## T-ascent-call-stay
 
-[Question and verdict](../theories/current/ascent-call-stay.md) · [Plan](caller-ascent-stay/plan.md) · [Scorer](caller-ascent-stay/score.py) · [Recount](caller-ascent-stay/check.py) · [Output](caller-ascent-stay/output-later.txt)
+[Question and verdict](../theories/current/ascent-call-stay.md) · [Plan](caller-ascent-stay/plan.md) · [Scorer](caller-ascent-stay/score.py) · [Output](caller-ascent-stay/output-later.txt) · [Recount](caller-ascent-stay/check.py) and [output](caller-ascent-stay/output-check.txt) · [Post hoc checks](caller-ascent-stay/posthoc.py) and [output](caller-ascent-stay/output-posthoc.txt)
 
 Does the tag wearer's own coda on the final ascent of a deep dive forecast how long it then stays above 30 m? Inputs: [S19A](../SOURCES.md#s19a-retagged-deployment) `retag.csv` under `D/S01/` and 23 [S06](../SOURCES.md#s06-depth-and-posture) prh files under `D/S06/`, all SHA-256 checked by the scorer against the values in [inputs.sha256](inputs.sha256). The scripts read S06 through [tools/s06.py](../tools/s06.md) with `repair=faults,end`. Python 3 with NumPy, SciPy and pandas (recount). No manual step, no randomness except the bootstrap seed 20261225.
 
 ```sh
 python3 -I experiments/caller-ascent-stay/score.py "$D" --dev
 python3 -I experiments/caller-ascent-stay/score.py "$D" --later
-python3 -I experiments/caller-ascent-stay/check.py "$D"
+python3 -I experiments/caller-ascent-stay/check.py "$D"      # output-check.txt
+python3 -I experiments/caller-ascent-stay/posthoc.py "$D"    # output-posthoc.txt, post hoc
+# compare the main run with the saved output
+python3 -I experiments/caller-ascent-stay/score.py "$D" --later | cmp - <(sed '1,/^(stdout)$/d' experiments/caller-ascent-stay/output-later.txt)
 ```
 
 `--dev` prints 37 development stays (6 with an ascent coda), cue coefficient −0.0415 and leave-one-date-out gain −0.0832. `--later` adds 29 later stays (2 with the cue, 4 dates), `VERDICT: INCONCLUSIVE (support rule)`, G −0.0007 and `P1 False P2 False P3 False P4 True`. The recount prints the same counts, coefficient and gain and `RECOUNT VERDICT: INCONCLUSIVE (support rule)`. Post hoc after review it also prints `post hoc recount: P1 False P2 False P3 False (boot 2.5% -0.00388) P4 True (1/2 dates)`.
+
+Added 26 December 2026, after a second review: `posthoc.py` prints the uncertainty of the development coefficient (95% −0.77 to +0.69), two stays shared by 090a and 090b (counted once: +0.2412 or +0.1309), the corrected `TagOnTime` (gain −0.0067), a constant forecast (0.3480 against the rival's 0.6425), the exclusions by tag, the listed codas around each way up and the returns needed. `check.py` recounts six of these lines with its own code. The frozen plan runs the scorer through `tools/s06.py run`; the scorer opens that reader itself, and both ways print the same.
 
