@@ -1324,7 +1324,7 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *2026-12-23 · @ERuban · [#2093](https://github.com/DenisSergeevitch/whales2human/pull/2093). No discovery changed. At 1.5 s every later step was forced. [Splitting an excerpt](experiments/whole-turns/README.md#what-sets-the-sign) changed the selected roles and reversed the small signed mean even before subtracting the reference. This does not establish joint pace changes or test the arrival order in W03.*
 
-*Reviewed 2026-12-26 in [#3430](https://github.com/DenisSergeevitch/whales2human/pull/3430) by @ERuban. No discovery changed. The gap after a [staggered start](theories/failed/stagger.md) narrowed in 31 of 44 later pairs, but the planned half-gap forecast failed on development and May dates. This is timing between local labels, not a listener response. No progress check changed.*
+*Reviewed 2026-12-26 in [#3430](https://github.com/DenisSergeevitch/whales2human/pull/3430) by @ERuban. No discovery changed. The gap after a [staggered start](theories/failed/stagger.md) narrowed in 31 of 44 later pairs, but the planned half-gap forecast failed on development and May dates. Controls added after review do not show that the late voice catches up: the gap before the stagger is not clearly different. This is timing between local labels, not a listener response. No progress check changed.*
 
 *2026-12-22 · @ERuban · [#1604](https://github.com/DenisSergeevitch/whales2human/pull/1604). No discovery changed. [Paired return times](experiments/duet/README.md) tests when both labels start again, not the initial switch in W03. The gain over a stricter shared clock depended on one date and the planned update failed in May.*
 

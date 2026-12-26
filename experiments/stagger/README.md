@@ -4,6 +4,8 @@ T02 · @ERuban with My Hermes · analysis of 22 December 2026, published 26 Dece
 
 **Often yes, but the planned forecast failed.** When voice B started 0.5–1.5 s after voice A, their next starts were closer together in 31 of 44 later pairs. Predicting half the gap still lost to predicting an unchanged gap on the seven development dates and on both May dates. The size of the gap told us almost nothing extra: a rule fitted on the development dates did only 5.0 ms better with the real gap than with other gaps from the same excerpt.
 
+**Added after review, 26 December.** The narrowing is more than each voice's usual rhythm or a shared pace would give. But the gap *before* a staggered start does not differ clearly from the gap after it (p .10 and .22). So we cannot say that the late start makes anyone catch up. [Three controls](#does-the-late-voice-catch-up)
+
 These are marked starts of local labels. We do not know that the labels are two particular whales, that either heard the other, or that anyone adjusted.
 
 ## The forecast
@@ -41,13 +43,31 @@ Two cases from the [dialogue table](../duet/inputs.tsv), picked as extremes:
 - `sw134a001_10`, lines 3801 and 3802: gap 1,325.1 ms, next 200.8 ms. The largest win.
 - `sw133b001_5000`, lines 3675 and 3676: gap 1,401.7 ms, next 1,397.7 ms. Counts as narrowed, yet it is the largest miss for the half rule.
 
+## Does the late voice catch up?
+
+@abarsegov [pointed out](https://github.com/DenisSergeevitch/whales2human/pull/3430#issuecomment-8096653892) that the next gap depends on two waits. If A starts again after PA and B after PB, it is narrower exactly when 0 < PA − PB < 2d. In 29 of the 44 later pairs that holds for every delay from 0.5 to 1.5 s, in 12 for none, and only 3 depend on the delay. Our recount agrees. So "31 of 44" says that B usually came back a little sooner than A. We asked whether that is unusual. Each control was [written down and pushed](periods.md) before its own numbers were computed, but after the earlier scores. All of this is exploratory.
+
+| Control | Later dates | Development | |
+| --- | ---: | ---: | --- |
+| **Usual rhythm.** Draw both waits from the same voices' other waits | 78.0% narrower, 36.9% expected, 38 pairs | 61.9%, 39.3% expected, 206 pairs | more than usual |
+| **Shared pace.** Exchange the two waits of a pair | 31 narrower, 11 after the exchange, p .0006 | 109 and 73, p .0005 | more than a shared pace |
+| **Backwards.** The same staggers in reversed time | +42 points after, −2 before, 25 staggers, p .22 | +32 after, −0 before, 148 staggers, p .10 | **not passed** |
+
+Percentages and points give every date the same weight.
+
+**The third control decides.** A reaction to a late start can only come after it. If two voices simply tend to start close together, a stagger is a chance departure, and the gap is smaller on both sides of it. The rule asked for p ≤ .05 on both panels. The scores lean forwards, but counted by cases the past looks the same: before the stagger the gap was narrower in 76 development cases and in 46 after the exchange, against 69 and 57 after it. Later it was 13 and 9 before, 15 and 8 after.
+
+So a return to the usual closeness is enough to explain the narrowing. With 25 later staggers a real reaction could be missed. A voice returning to its own beat after a late start would look the same and would not need to hear anybody.
+
+## Too little off Hawaii
+
 A Hawaiian table had too little to test: three usable cases on one date, against 25 on four dates required.
 
 ## Limits and next test
 
 All panels had been studied before, including the close-return counts of #1604. Cases from one conversation are not independent, and animals may recur across dates. The later 2015–2016 dates share recordings with the retagged table, so agreement there is not replication.
 
-**Next:** new encounters with two voices located independently and continuous coverage. Freeze the 0.715 fraction and compare it with each voice's own earlier gaps, counting the cases where nobody returns.
+**Next:** new encounters with two voices located independently and continuous coverage. Compare the gap after a staggered start with the gap before it, on the same staggers, and count the cases where nobody returns. Our 25 later staggers were too few.
 
 ## How to check
 
@@ -68,13 +88,15 @@ python -I csv_only.py stagger.py results.txt "$D" "$H"
 python -I csv_only.py challenge.py challenge.txt "$D"
 python -I csv_only.py rivals.py rivals.txt "$D"
 python -I csv_only.py check.py check.txt "$D" "$H"
+python -I csv_only.py periods.py periods.txt "$D"
+python -I csv_only.py check_periods.py check_periods.txt "$D"
 ```
 
-Expect 137 of 163, 103 of 124, 85 of 102 and 15 of 18 lines identical. The remaining lines are May. The scripts stop on a wrong input digest.
+Expect 137 of 163, 103 of 124, 85 of 102 and 15 of 18 lines identical. The remaining lines are May. The three controls add 117 of 117 and 12 of 12 lines, without May. The scripts stop on a wrong input digest.
 
-**May was not recomputed for this PR.** Its numbers come from the run of 22 December. The 12 worksheets sit on Google Drive, whose download host disallows automated access in `robots.txt`. To check May too, download them by hand from the [annotation folder](https://drive.google.com/drive/folders/18QCPA8cVxPD4j2qKmZoVAfSkJGHuSi5K) into `$D/may` under the names in [inputs.tsv](../duet/inputs.tsv). Then run each script directly, for example `python -I stagger.py "$D" "$H" | diff -u results.txt -`.
+**We did not recompute May for this PR.** Its numbers come from the run of 22 December. @abarsegov [checked them](https://github.com/DenisSergeevitch/whales2human/pull/3430#issuecomment-8096653892) from local copies of the 12 worksheets with separate code and got the same 22 of 30 returns, 10 narrower gaps and three errors. The 12 worksheets sit on Google Drive, whose download host disallows automated access in `robots.txt`. To check May too, download them by hand from the [annotation folder](https://drive.google.com/drive/folders/18QCPA8cVxPD4j2qKmZoVAfSkJGHuSi5K) into `$D/may` under the names in [inputs.tsv](../duet/inputs.tsv). Then run each script directly, for example `python -I stagger.py "$D" "$H" | diff -u results.txt -`.
 
-[check.py](check.py) rebuilds the pairs, scores and shuffles from the source rows with separate code. The same agent wrote both versions. No other person has checked them.
+[check.py](check.py) rebuilds the pairs, scores and shuffles from the source rows with separate code. [check_periods.py](check_periods.py) does the same for the three controls, with exact chances. The same agent wrote both versions. @abarsegov [matched all 424 opportunities](https://github.com/DenisSergeevitch/whales2human/pull/3430#issuecomment-8096653892) of the first part independently. Nobody else has checked the three controls.
 
 **Order of work.** The plan was committed locally before the new outcomes were computed. [challenge.md](challenge.md) and [rivals.md](rivals.md) followed the first scores and cannot change the verdict. Nothing was public at the time, so this is not a public preregistration. `csv_only.py` and this text are from 26 December. The scoring code and its outputs are unchanged.
 

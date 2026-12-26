@@ -10264,7 +10264,7 @@ Use the [14 pinned CSV and XLS inputs](duet/inputs.tsv) outside the checkout. Wi
 
 ## Does a staggered pair come closer next time?
 
-T02 · @ERuban · [#3430](https://github.com/DenisSergeevitch/whales2human/pull/3430) · [Plan](stagger/plan.md) · [Replay](stagger/README.md#how-to-check). With the two public CSV files of #1604 and three Hawaiian tables, `csv_only.py` reproduces every line except May 2018: 137/163, 103/124, 85/102 and 15/18. Expect 31 of 44 later gaps narrower and a half-gap error of 427.311 ms against 523.598 ms for an unchanged gap.
+T02 · @ERuban · [#3430](https://github.com/DenisSergeevitch/whales2human/pull/3430) · [Plan](stagger/plan.md) · [Replay](stagger/README.md#how-to-check). With the two public CSV files of #1604 and three Hawaiian tables, `csv_only.py` reproduces every line except May 2018: 137/163, 103/124, 85/102 and 15/18. Expect 31 of 44 later gaps narrower and a half-gap error of 427.311 ms against 523.598 ms for an unchanged gap. `periods.py` and `check_periods.py` add 117 and 12 lines, all identical, with exact p .2153 for the later dates backwards.
 
 ## Can a common finish predict the next entry?
 
