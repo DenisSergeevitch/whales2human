@@ -1,4 +1,4 @@
-# [NEW] · A sperm whale's pulse spacing agrees along direct and surface-reflected paths in two oceans
+# T-3412 · A sperm whale's pulse spacing agrees along direct and surface-reflected paths in two oceans
 
 **On a single deep seafloor hydrophone, the spacing of pulses inside a sperm whale's foraging click agrees closely between clicks traveling straight down and clicks bouncing upward off the sea surface — across two untouched ocean basins, over a verified matched range of 3.74 to 9.16 ms.**
 
