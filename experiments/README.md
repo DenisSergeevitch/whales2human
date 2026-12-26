@@ -51465,6 +51465,31 @@ Not repeatable from here: the training of the weights, the planted codas, the pi
 
 ## T-746 Buzz recency
 
+### Corrected replay
+
+[Repair plan](recency-repair-plan.md) · [Corrected result](../theories/failed/buzz-recency-746.md#corrected-ranking-after-the-plot-audit)
+
+Use the original environment below and PyMuPDF 2.3. Obtain the
+separate [S300F Appendix B](../SOURCES.md#s300f-norwegian-depth-plots)
+as PLOTS.pdf. Keep the input files and page arrays outside the
+repository. Run both commands from the repository root.
+
+```sh
+python -I experiments/buzz-marks/plots.py read "$D/PLOTS.pdf" "$D/pages.npz"
+python -I experiments/recency_repair.py "$D/Supplementary_data.Rdata" "$D/pages.npz" --rows
+```
+
+The [#2964 reader](buzz-marks/README.md) checks the PDF and finds
+10,190 circles on 78 pages. Here only 2019 records enter page
+alignment. The scorer checks the original S160W hash and applies
+both repairs in memory. Expect 140 and 117 lost flags. Original,
+filled and dropped scores are 42.45%, 47.90% and 50.64%. Limits
+give equal-group extrema at maximum matching size. Pairs lines give
+recipient, status relative to original, comparisons and wins. Roles
+show each group and their average. No manual choices.
+
+### Original replay
+
 [Plan](buzz-recency-746-plan.md) · [Matching checks](buzz-recency-check.md) · [Report](../theories/failed/buzz-recency-746.md)
 
 Use the unmodified [S160W](../SOURCES.md#s160w-norway-2019-paired-tags)
