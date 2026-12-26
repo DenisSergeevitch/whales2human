@@ -143,6 +143,8 @@ python3 -I experiments/peak-spacing/report.py experiments/peak-spacing/slots.csv
 
 [Replay the four-second phase forecast](../theories/current/phase-history.md#replay) on 18 SADEON files.
 
+[Managed-care toothed whales: data screen for Stage 4](data-captive-callers/README.md) · [Plan](data-captive-callers/plan.md). 28 archive queries found no open collection that passes U1–U5 (0 of 9 scored); sanity count `success 34/40 = 85.0%` and `25/40 = 62.5%` from [S-DOLPHIN-NOISE](../SOURCES.md#s-dolphin-noise-two-tagged-dolphins-in-noise).
+
 [Faster calling and the next 20 seconds](../theories/failed/eight-onsets.md#replay) · [Plan](eight-onsets/plan.md) and [checks](eight-onsets/notes.md).
 
 [T-3211 · Past buzz adjacency and next marked minutes](../theories/failed/norwegian-buzz-adjacency.md) · [Frozen plan](recheck-norwegian-buzz-clustering-at-fixed-count-and-recency/plan.md) · [Scorer](recheck-norwegian-buzz-clustering-at-fixed-count-and-recency/score.py) · [Independent check](recheck-norwegian-buzz-clustering-at-fixed-count-and-recency/check.py). Pinned S23 input. Expect 660 windows in seven groups and MAE 0.613034 vs 0.617446.
