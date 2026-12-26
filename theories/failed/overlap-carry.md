@@ -1,25 +1,34 @@
 # Does an overlapping change of voice forecast the next one?
 
-[NEW] · @aklto with Claude Code (Opus 5.5) · 26 December 2026 · planned test, held-out recordings
-· [Plan](../../experiments/exchange-overlap-carry/plan.md) (commit `500ec3f4f`, before any score)
+[NEW] · @aklto with Claude Code (Opus 5.5, corrections Opus 5.6) · 26 December 2026 · planned test on reused recordings, a re-check of [T-569](reciprocal.md)
+· [Plan](../../experiments/exchange-overlap-carry/plan.md) (commit `500ec3f4f`, before the scorer and its first result)
 · [Program](../../experiments/exchange-overlap-carry/score.py) · [Result](../../experiments/exchange-overlap-carry/result.json)
-· [Independent recount](../../experiments/exchange-overlap-carry/check.py) · [Post hoc diagnostic](../../experiments/exchange-overlap-carry/diag.py)
+· [Recount](../../experiments/exchange-overlap-carry/check.py) · Post hoc: [timing split](../../experiments/exchange-overlap-carry/timing_split.py), [fragility](../../experiments/exchange-overlap-carry/fragility.py), [entry classes](../../experiments/exchange-overlap-carry/diag.py)
 
-**Failed.** In an exchange the voice changes again and again: whale A calls,
-then whale B comes in, sometimes while A's coda is still going (an
-**overlap**). Whether the previous change of voice overlapped did not improve
-the forecast of whether this one overlaps, once each whale's own rhythm, the
-recent crowding and the recording's overlap rate so far were known. On the
-held-out May 2018 tags the gain was **−0.0021 nats per change** (147 changes,
-62 overlaps; clip bootstrap −0.041 to +0.051). The plan needed a gain above
-zero with the whole interval above zero.
+**Failed by the planned rule, and the test had a timing fault.** In an exchange
+whale A calls, then whale B comes in, sometimes while A's coda is still going
+(an **overlap**). Whether the previous change of voice overlapped did not improve
+the forecast of whether this one overlaps. On the reused May 2018 tags the gain
+was **−0.0021 nats per change** (147 changes, 62 overlaps; clip bootstrap −0.041
+to +0.051). The plan needed a gain above zero with the whole interval above zero.
+The data neither show nor exclude an effect as large as the one fitted on the
+development dates.
 
-On the development dates the previous overlap did carry information, but the
-**opposite** way from the expected direction: after an overlap the next change
-overlapped less often (33% against 55%). The diagnostic chosen after the score
-shows why: overlaps and late entries (B starting 1.5 to 3 s after A ends)
-alternate. That alternation is also in May, but there the rival of each whale's
-own rhythm already carries it.
+**The cue was often not yet known.** The plan sets the forecast at the first
+click of A's coda. In 34 of the 147 May cases and 264 of the 1,020 development
+cases the cue counts as an overlap only because of a click that comes later
+([below](#the-cue-was-not-always-known-in-time)). So this is not a clean
+forecast, and the direction of the pooled numbers comes from those cases.
+
+[T-569](reciprocal.md) (@Oyshoboy, [#569](https://github.com/DenisSergeevitch/whales2human/pull/569))
+asked nearly the same thing first. On all 13 dates of S01, one tag per date, it
+asked whether a previous overlap forecasts B starting inside A's next coda beyond
+both whales' histories. In 851 windows B did so in 67 of 163 after an overlap and
+236 of 688 otherwise, and the forecast got worse (Brier 0.202864 to 0.204051).
+Its cue was settled in time: it skipped every start with a click of either whale
+in the 600 ms before. Our fit uses seven of the same dates and our secondary set
+the other six. What is added here is the restriction to actual changes of voice,
+a two-clocks rival and a score on the May 2018 tags, which T-569 did not use.
 
 ## The test
 
@@ -37,44 +46,91 @@ own rhythm already carries it.
   frozen on 17 [S04](../../SOURCES.md#s04-may-recordings) clips of 20 and 23 May
   2018 (primary) and on the six spent S01 later dates (secondary).
 
-## Results
+## Planned results
 
 | Set | Changes scored | Overlaps | Overlap after overlap | after none | Gain beyond rival, nats (95%) | Within-clip shuffle p |
 | --- | ---: | ---: | ---: | ---: | --- | ---: |
 | S01 development (fit) | 1,020 | 456 | 33% | 55% | +0.0172 (+0.0050 to +0.0268), in-sample | — |
-| **S04 May 2018 (planned test)** | **147** | **62** | **35%** | **48%** | **−0.0021 (−0.041 to +0.051)** | 0.038 (not chain-preserving, see below) |
+| **S04 May 2018 (planned test)** | **147** | **62** | **35%** | **48%** | **−0.0021 (−0.041 to +0.051)** | 0.038 (not a valid null, see below) |
 | 20 May 2018 | 107 | 49 | | | −0.0093 | |
 | 23 May 2018 | 40 | 13 | | | +0.0170 | |
 | S01 later dates (spent) | 207 | 86 | 47% | 38% | −0.0268 (−0.060 to +0.001) | 0.105 |
 
-The frozen full model gives the cue a weight of −0.86 (standardised rival,
-development fit). The shuffle p of 0.038 in May means the real cue does better
-than a cue scrambled within its clip under that strong negative weight, not
-that it does better than leaving it out. The verdict rule asks for both.
+The fitted cue weight is −0.86, against the expected direction.
 
-**Post hoc, after the result** ([diag.json](../../experiments/exchange-overlap-carry/diag.json)).
-Gain over a constant forecast in May: cue alone +0.0030 nats, rival alone
-+0.0431. On the later S01 dates: cue alone −0.0444, rival alone +0.1253. Cue
-class against outcome class, planned 3.0 s rule:
+**Declared sensitivities** (they do not decide). Without the shared-click screen:
+May −0.0105. With a 1.5 s entry window instead of 3.0 s the cue weight is
+positive, and May gives +0.0148 (clip interval +0.0010 to +0.0408; −0.0001 to
++0.0393 with other random draws) but −0.0043 on 23 May, so it would have failed
+the per-date condition. B the tag wearer: +0.0035 (73 changes); B another whale:
+−0.0076 (74).
 
-| Set | overlap → overlap | overlap → late | late → overlap | late → late |
-| --- | ---: | ---: | ---: | ---: |
-| S01 development | 150 | 230 | 231 | 47 |
-| S04 May 2018 | 23 | 26 | 27 | 7 |
-| S01 later | 40 | 31 | 28 | 15 |
+## The cue was not always known in time
 
-"Late" is an entry 1.5 to 3.0 s after the end; the full 3 × 3 tables with the
-near entries are in the file. In 663 of the 1,020 development changes the
-previous change ends with the same coda that opens this one (A of this change
-was B of the last), so the two changes share a coda.
+*Post hoc, after the result and a review. [Output](../../experiments/exchange-overlap-carry/timing_split.json).*
 
-**Declared sensitivities** (they do not decide). Without the shared-click
-screen: May −0.0105. With a 1.5 s entry window instead of 3.0 s the sign of the
-cue turns positive (overlap follows overlap, 72% against 42% in May), May gain
-+0.0148 (clip interval +0.0010 to +0.0408), but −0.0043 on 23 May; later S01
-+0.0155. The rule would have failed on its per-date condition there too, and
-that window was not the planned one. B the tag wearer: +0.0035 (73 changes);
-B another whale: −0.0076 (74).
+The plan calls all inputs "known at `a0`", the start of A's coda, and points to a
+timing note that it does not contain. Often the previous change ends with the
+very coda that opens this one. Then `a0` is also the moment of the previous
+entry, and it counts as an overlap only if the coda before it clicks again.
+
+| | Development | May 2018 | Later S01 |
+| --- | ---: | ---: | ---: |
+| Changes scored | 1,020 | 147 | 207 |
+| Cue on A's own coda | 663 | 88 | 81 |
+| Cue rests on a click after `a0` | 264 | 34 | 21 |
+| … of these, B itself still in its coda at `a0` | 206 | 34 | 21 |
+| B's last duration rests on a click after `a0` | 248 | 34 | 35 |
+| Any input does (A's duration and the running rate add few) | 307 | 34 | 35 |
+
+In the other cases on A's own coda the cue is "no overlap". No later click
+contradicts that, but nobody could be sure of it at `a0`.
+
+The raw table falls into two opposite halves:
+
+| Overlaps, after an overlap / after none | Cue on A's own coda | Cue on another coda | Difference in the second column, points (95%, whole dates or clips) |
+| --- | --- | --- | --- |
+| Development | 27/264 (10%) / 241/399 (60%) | 123/195 (63%) / 65/162 (40%) | +23 (+13 to +37) |
+| May 2018 | 3/34 (9%) / 27/54 (50%) | 20/31 (65%) / 12/28 (43%) | +22 (+5 to +40) |
+| Later S01 | 0/21 (0%) / 26/60 (43%) | 40/64 (63%) / 20/62 (32%) | +30 (+8 to +44) |
+
+In the left half B is mostly still clicking when A starts. To overlap, it must
+finish and start again before A ends. That is B's own state, which the rival did
+not contain. In the right half the raw direction is the expected one, as in
+T-569. It is a raw difference, before any rival.
+
+Refitting both models on the development dates and scoring May:
+
+| Refit | Changes, development / May | Cue weight | Development gain (in-sample) | May gain (95%, clips) |
+| --- | ---: | ---: | ---: | --- |
+| As planned | 1,020 / 147 | −0.86 | +0.0172 | −0.0021 (−0.042 to +0.052) |
+| Rival also has B's silence since its last click by `a0` | 1,020 / 147 | −0.37 | +0.0020 | −0.0093 (−0.023 to +0.004) |
+| Rival also has B's silence, with later clicks | 1,020 / 147 | −0.12 | +0.0002 | −0.0035 (−0.008 to +0.001) |
+| Only cues that rest on no later click | 756 / 113 | +0.12 | +0.0002 | +0.0034 (−0.002 to +0.008) |
+| Only cases where no input rests on a later click | 713 / 113 | +0.17 | +0.0005 | +0.0048 (−0.003 to +0.011) |
+| Only cues on another coda | 357 / 59 | +0.78 | +0.0167 | +0.0074 (−0.029 to +0.062), 23 May −0.041 |
+| The same, rival with B's silence by `a0` | 357 / 59 | +0.59 | +0.0079 | +0.0091 (−0.018 to +0.041), 23 May −0.021 |
+
+Nothing here rescues the idea: no May interval lies above zero. The negative
+weight of the planned fit goes away once the late cues are left out. The 1.5 s
+window keeps far fewer cues on A's own coda (180 of 674 development changes, 21 of
+102 in May). Fitted apart, the weight there is −0.27, and +0.74 on another coda.
+
+## How firm is the zero?
+
+*Post hoc. [Output](../../experiments/exchange-overlap-carry/fragility.json).*
+
+- **Few clips.** One clip (sw140b 25) gives 48 of the 147 changes and two give 82.
+  Leaving out one clip at a time moves the May gain between −0.0147 and +0.0173,
+  and above zero in 3 of 13 cases. The rule would then read "undecided".
+- **The fit decides too.** With one tag per development date the May gain is
+  −0.0028, without changes that touch a coda seen on two tags −0.0008, without
+  31 March 2015 +0.0021, and with a 5 ms shared-click screen +0.0042.
+- **Little power.** We drew May outcomes 1,000 times from the fitted full model,
+  so with an effect of the development size, keeping cues and features as
+  observed. The rule said "held" in at most 22% (its shuffle condition was left
+  out), "undecided" in 64% and "failed" in 14%. With no cue effect: 0.5%, 13% and
+  87%.
 
 ## Checks on the data
 
@@ -82,8 +138,9 @@ B another whale: −0.0076 (74).
   2 ms on another tag of the same date (computed in the scoring run, not before
   it): development 75 on 2014-04-29, 14 on 2015-03-19, 183 on 2015-03-31, 0 on
   the two 2014 April dates with two tags; later 61 on 2015-04-01, 2 on
-  2015-04-10, 9 on 2016-05-12. These affect only the fit and the secondary
-  score. The 17 May clips have no view in common ([#749](https://github.com/DenisSergeevitch/whales2human/pull/749)
+  2015-04-10, 9 on 2016-05-12. They enter the fit, which decides the May score
+  (see the refits above), and the secondary score. The 17 May clips have no view
+  in common ([#749](https://github.com/DenisSergeevitch/whales2human/pull/749)
   found overlap only with sw140b 19 and 21, which are not used).
 - **Joins and clocks.** None: each recording unit is used alone.
 - **Enough outcome.** May has 62 overlaps and 85 non-overlaps, above the gate of
@@ -99,57 +156,74 @@ B another whale: −0.0076 (74).
   change; the May shuffle p moved from 0.033 to 0.038, the later one from 0.096 to
   0.105. The first output is kept in commit `662609256`.
 - **Recount.** `check.py` parses the files again, rebuilds every change, refits
-  both models by another optimiser and rescores. It matches the number of changes,
-  overlaps and cue-positive changes for the development, May and later sets, all
-  the gains (within 4 × 10⁻⁹), and the verdict. It recounts only the part that
-  decides FAILED (gain ≤ 0). **It does not recount** the bootstrap intervals, the
-  shuffle p, the sensitivities, the focal/non-focal split or the exclusion counts.
-  It was written by the same agent from the same plan, so it checks the arithmetic,
-  not the design.
+  both models by another optimiser and rescores. For the development, May and
+  later sets it compares the number of changes, overlaps and cue-positive
+  changes, the gain and the gain of every date, plus the cue weight and the
+  verdict. All agree, gains and weight within 4 × 10⁻⁹. It does not recount the
+  intervals, the shuffle, the sensitivities, the focal split or the exclusions.
+  The same agent wrote it from the same plan, so it checks the arithmetic, not
+  the design. A reviewing agent's own program gave the same timing split table.
 
-### Added after review (post hoc, 26 December 2026)
-
-A blind reviewer agent found these limits. They do not change the verdict.
+## Limits
 
 - **Chained events.** Consecutive changes share a coda, and each cue is the
   outcome of the event before it. The fits treat these rows as independent. The
   May clip bootstrap resamples whole clips and so respects the chain. The
-  within-clip shuffle does not: permuting the cue breaks the chain. **Its p
-  (0.038) is not a valid null** and is shown only for completeness.
-- **The development row is in-sample** and includes codas seen on two tags
-  (183 on 2015-03-31). Its interval does not measure out-of-sample skill. The
-  later-S01 interval also counts both views of the 61 + 2 + 9 twin codas.
-- **"The rival already carries it"** rests only on the post hoc gains over a
-  constant (+0.0030 against +0.0431). It was not tested.
-- **The next test below** takes its window and direction from this page's post
-  hoc sensitivity, on reused data. It is a proposal for new recordings, not a
-  result.
-
-## What this does not show
-
+  within-clip shuffle breaks it, so **its p (0.038) is not a valid null**.
+- **The development row is in-sample** and counts codas seen on two tags. The
+  later-S01 interval also counts both views.
 - Callers are annotation roles. S04's non-focal class can pool several whales,
   so some changes between two other whales are invisible and B's own clock can
   mix whales. S01 labels are local to a recording.
 - A missed coda changes which pair counts as consecutive. Empty time in a table
   is not silence.
-- The sentence about the alternation in May being "carried by the rival" rests on
-  the post hoc gains above. That two clocks with a steady phase offset make
-  overlaps and late entries alternate is our reading, not a computed result.
 - All recordings were used before (S04 by T-3008 for overlaps, with another
-  outcome). One population, two seasons.
+  outcome). One population, in 2014, 2015, 2016 and 2018.
+
+## Corrections
+
+**26 December 2026, before publication, after a review.** The planned score and
+the verdict are unchanged. Withdrawn from the first version of this page:
+
+| First version | Now |
+| --- | --- |
+| "Overlaps and late entries alternate", given as the reason for the reversed direction, and "the rival of each whale's own rhythm already carries it" | Not shown. In the development set 197 of the 230 overlap-then-late cases and 198 of the 231 late-then-overlap cases have the cue on A's own coda. Where it is on another coda, overlap follows overlap in 123 cases and a late entry in 33. That the rival contains the pattern was never tested. |
+| Next test: "alternation at 3 s, carry-over at 1.5 s" | Withdrawn. It would have fixed the timing fault as a prediction. |
+| None of the listed studies "scored" the overlap of the next entry | T-569 asked almost the same and was missed. |
+| Twin codas "affect only the fit and the secondary score" | The fit decides the May score. Refits are given above. |
+| The recount "matches" all development counts and gains | It did not compare them then. It does now. |
+
+The [entry-class output](../../experiments/exchange-overlap-carry/diag.json) behind
+the first row stays as it was. In May the cue alone gains +0.0030 nats over a
+constant and the rival alone +0.0431, which does not show that one contains the
+other.
 
 ## Closest work
 
-[T-3008](restart-clock.md) (a previous overlap does not forecast a quick
-return), [T-3022](../current/within-wearer.md), [T-1806](../current/after-overlap.md),
-[T-2375](route-vote.md), open [#3282](https://github.com/DenisSergeevitch/whales2human/pull/3282)
-(a quick second voice and exchange length), open [#1534](https://github.com/DenisSergeevitch/whales2human/pull/1534)
-and [#1281](https://github.com/DenisSergeevitch/whales2human/pull/1281). This
-study asks about the overlap of the next entry, which none of these scored.
+- [T-569](reciprocal.md), the same question on S01, see the top.
+- [T-2996](four-second-return.md) and [T-3008](restart-clock.md): a previous
+  overlap does not forecast B's return four seconds after its coda, or within
+  four seconds of its end. Both also use May 2018.
+- [T-1806](../current/after-overlap.md): after a companion joins, it is less often
+  the next to call (37% against 59%), and each whale's own clock explains about
+  two fifths of that. [T-3022](../current/within-wearer.md): no switch shown within
+  one wearer.
+- The [guide to joining](../current/joining-summary.md) lists the studies on
+  starting together. Its answer does not change.
+- Open: [#3320](https://github.com/DenisSergeevitch/whales2human/pull/3320) (an
+  overlap gave no reliable forecast of a third voice),
+  [#3324](https://github.com/DenisSergeevitch/whales2human/pull/3324) (a new coda
+  during a pending wait), [#3319](https://github.com/DenisSergeevitch/whales2human/pull/3319)
+  (where clicks fall in overlapping pairs),
+  [#3282](https://github.com/DenisSergeevitch/whales2human/pull/3282) (quick second
+  voice and exchange length, the "sister claim" of the plan),
+  [#1534](https://github.com/DenisSergeevitch/whales2human/pull/1534) and
+  [#1281](https://github.com/DenisSergeevitch/whales2human/pull/1281).
 
-**Next test (exploratory proposal, chosen post hoc on reused data).** Fix the entry window and the direction from this page (alternation
-at 3 s, carry-over at 1.5 s) and score them on new tag recordings with callers
-assigned by direction, against the same two-clocks rival.
+**What a fair test needs.** New tag recordings with callers assigned
+independently. A forecast issued only once the previous overlap is settled, as
+T-569 did. B's own silence in the rival. And more than 147 changes from more than
+two dates.
 
 Data: Sharma, Gero, Payne, Gruber, Rus, Torralba and Andreas with Project CETI and
 the Dominica Sperm Whale Project (S01); Gubnitsky, Mevorach, Gero, Gruber and
