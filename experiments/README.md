@@ -57374,6 +57374,7 @@ python3 ships_lean.py                # expect ships-lean.txt
 python3 ships_lean.py gulf/all       # with the next line: gulf/lean.txt
 python3 ships_lean.py gulf/ours
 python3 ships_lean.py try HAT2018-381 0 0 9.5 -1 15.3 6 9.5 179    # expect ships-lean-try.txt
+python3 ships_lean.py whales HAT2018-381 9.5 -1 15.3 6             # expect ships-lean-whales.txt
 ```
 
 From the start it takes 150 daily files of ship positions, about 300 MB each, and 803 recordings: `ships.py days`, `passes`, `hear` with 16 ships for each recorder, and `keep`, see the first lines of the program.
