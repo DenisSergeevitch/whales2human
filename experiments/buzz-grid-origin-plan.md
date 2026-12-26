@@ -96,3 +96,40 @@ relative time, flags and contribution. For each, also report
 whether the decision one second later qualifies and turns, with
 its flag history if present. Inspect the preceding second too.
 This is retrospective attribution, not model selection.
+
+## Does one pressure peak also account for the separate clocks?
+
+We know the two common wins share a 182a extreme at -15775.168 s.
+Of 3,600 separate schedules 73 win against both comparisons. We
+have not checked which depend on that peak. Freeze all fits, rows
+and weights. At every decision on 182a whose turn has that same
+first maximum (within .01 s), replace only the later log loss by
+the fraction loss. Count how many of those 73 still beat the
+fraction and how many beat both. Predict zero survivors against
+the fraction. Reject on one. Report newly favorable schedules too.
+This is attribution, not a new deployable rule.
+
+We know the five-minute B fractions at the two common wins and
+the A pattern 00010. We have not inspected the underlying event
+times around this peak. Use the original S101B table on the #127
+clocks to identify every A start in the positive bin for both
+decisions. Report the last B start before each decision and whether
+a B interval intersects the A interval, either decision or the
+maximum. Treat bouts as half open. Check plus and minus 3 s on
+A against B and on B relative to pressure. All extra evidence
+is retrospective. Do not change any forecast.
+
+Use the pinned S429C click lists on the same clocks as the
+[earlier timing check](buzz-ffi-arrival-plan.md). Follow the
+published July convention of unique finite-depth detections.
+For each A interval count 20-click windows with all gaps at most
+100 ms inside it. Seek matches in B within +/-5 s of A, allowing
+2 ms gap differences and 2 ms residual against a single offset.
+Repeat with reversed B gaps, moving B timestamps by every nonzero
+multiple of 10 s from -100 to 100 and expanding to +/-60 s.
+Report how often B even has a rapid window to compare, nearest
+B runs and local pressure discrepancies against each black trace
+within five minutes of the peak. Report matches as compatibility
+only. Absence from a list cannot exclude hearing. Verify source
+times, comparisons and schedule counts independently. Keep the
+original test intact.
