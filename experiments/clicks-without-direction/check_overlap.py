@@ -95,8 +95,8 @@ def rebuild(tags, limits, marks, files, offset, e):
         day, tags, limits, marks[tags[0]], [x + offset for x in marks[tags[1]]], offset, e
     )
     grid = list(range(-10 * e, 10 * e + 1))
-    singles = np.zeros((len(rows), 8))
-    by_clock = np.zeros((len(pairs), len(grid), 2))
+    measured = np.zeros((len(rows), 2, 8))
+    separate = np.zeros((len(pairs), 2, len(grid), 2))
     rate = np.zeros(len(pairs))
     for side in range(2):
         use = [k for k, (_, s, _) in enumerate(rows) if s == side]
@@ -110,6 +110,8 @@ def rebuild(tags, limits, marks, files, offset, e):
             a, b = [median(gaps(rows[i][2])) for i in pairs[k]]
             rate[k] = (typical[0] - typical[1]) * (a - b)
         for i, tag in enumerate(tags):
+            singles = measured[:, i]
+            by_clock = separate[:, i]
 
             def local(block, owner=i, label=tag):
                 if owner:
@@ -143,12 +145,20 @@ def rebuild(tags, limits, marks, files, offset, e):
                         signal, fs, other, [(-z if i else z) / 10 for z in grid]
                     )
                     by_clock[active, :, int(name == "direction")] += (same - swap) @ original
+    singles = measured.sum(axis=1)
+    by_clock = separate.sum(axis=1)
     for k, (i, s, _) in enumerate(rows):
         yield (day, "single", k, i, s), singles[k]
     for k, (i, j) in enumerate(pairs):
         yield (
             (day, "pair", i, j, rows[i][1]),
-            np.r_[singles[i] + singles[j], rate[k], by_clock[k].ravel()],
+            np.r_[
+                singles[i] + singles[j],
+                rate[k],
+                by_clock[k].ravel(),
+                (measured[i] + measured[j]).ravel(),
+                separate[k].ravel(),
+            ],
         )
 
 

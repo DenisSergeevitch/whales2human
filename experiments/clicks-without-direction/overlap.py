@@ -82,7 +82,7 @@ def pace(clock, groups, pairs, side, keep):
     return difference * np.asarray(typical)[1 - side[pairs[:, 0]]]
 
 
-def evaluate(data, spec, writer):
+def evaluate(data, spec, writer, votes):
     first, second, _, error = spec
     day = first[:3]
     files, wear, _, _ = data
@@ -91,11 +91,13 @@ def evaluate(data, spec, writer):
     if not len(owner):
         return None
     grid = np.arange(-10 * error, 10 * error + 1) / 10
-    single = np.zeros((len(owner), len(NAMES)))
-    stressed = np.zeros((len(pairs), len(grid), 2))
+    per_tag = np.zeros((len(owner), 2, len(NAMES)))
+    per_clock = np.zeros((len(pairs), 2, len(grid), 2))
     for i, tag in enumerate((first, second)):
         # Each sensor scores both lists. A shift of inter-tag clock affects only the other list.
         own, other = pairs[:, i], pairs[:, 1 - i]
+        single = per_tag[:, i]
+        stressed = per_clock[:, i]
         signals = sc.load(tag, files[tag], wear[tag], False)[1]
         sign = 1 - 2 * (owner != i).astype(int)
         for key in ("A", "length", "direction"):
@@ -120,19 +122,40 @@ def evaluate(data, spec, writer):
             intact = (v[:, 0] * vector_w).sum(axis=1)
             if key == "direction":
                 single[:, -1] += sign * intact
-            for j in range(0, len(grid), 8) if len(other) else ():
+            if not len(other):
+                continue
+            other_times = native[i, keep][other]
+            for j in range(0, len(grid), 8):
                 queries = (1 - 2 * i) * grid[j : j + 8]
-                rival = sc.features(d, native[i, keep][other], 10, queries)
+                rival = sc.features(d, other_times, 10, queries)
                 swapped = (rival * vector_w[other, None, :]).sum(axis=2)
                 stressed[:, j : j + 8, int(key == "direction")] += intact[own, None] - swapped
 
+    single = per_tag.sum(axis=1)
+    separate = per_tag[pairs].sum(axis=1)
+    stressed = per_clock.sum(axis=1)
     margins = np.column_stack((single[pairs].sum(axis=1), pace(clock, groups, pairs, side, keep)))
     sc.require(np.allclose(stressed[:, 10 * error], margins[:, [0, 7]], atol=1e-10, rtol=0), day)
+    sc.require(
+        np.allclose(per_clock[:, :, 10 * error], separate[:, :, [0, 7]], atol=1e-10, rtol=0), day
+    )
     if writer:
         for index, row in enumerate(single):
             writer.writerow([day, "single", index, owner[index], side[index], *row])
-        for (i, j), row, series in zip(pairs, margins, stressed):
-            writer.writerow([day, "pair", i, j, side[i], *row, *series.ravel()])
+        for k, (i, j) in enumerate(pairs):
+            writer.writerow(
+                [
+                    day,
+                    "pair",
+                    i,
+                    j,
+                    side[i],
+                    *margins[k],
+                    *stressed[k].ravel(),
+                    *separate[k].ravel(),
+                    *per_clock[k].ravel(),
+                ]
+            )
     print("single tag n A length direction flat")
     singles = []
     for i, tag in enumerate((first, second)):
@@ -147,6 +170,8 @@ def evaluate(data, spec, writer):
     for name, row in zip((*NAMES, "pace"), margins.T):
         print(name, np.sum(row > 0), np.sum(row < 0), np.sum(row == 0))
     hits, clocks = sc.credit(margins), sc.credit(stressed)
+    if complete:
+        votes[day] = (separate, per_clock, hits)
     a, baseline = hits[:, 0], hits[:, -1]
     misses = np.flatnonzero(a == 0) + 1
     print(
@@ -221,6 +246,59 @@ def panel(name, results):
     )
 
 
+def separate_choices(name, votes):
+    """A positive vote prefers the tag's own train. Count who actually agrees."""
+    print(
+        "\n" + name,
+        "nominal | right swap same tie first-same joint-credit-on-same pace-credit-on-divided",
+    )
+    means = {}
+    for day, (individual, grid, hits) in votes.items():
+        for j, key in enumerate(NAMES):
+            x = individual[:, :, j]
+            right, swap = (x > 0).all(axis=1), (x < 0).all(axis=1)
+            tie = (x == 0).any(axis=1)
+            same = ~(right | swap | tie)
+            first = np.flatnonzero(same) + 1
+            print(
+                day,
+                key,
+                sum(right),
+                sum(swap),
+                sum(same),
+                sum(tie),
+                first[0] if first.size else "-",
+                hits[same, j].sum(),
+                hits[right | swap, -1].sum(),
+            )
+            means.setdefault(key, []).append(vote_rates(right, swap, hits[:, -1]))
+        for j, key in enumerate(("A-stable", "flat-stable")):
+            x = grid[:, :, :, j]
+            right, swap = (x > 0).all(axis=(1, 2)), (x < 0).all(axis=(1, 2))
+            print(
+                day,
+                key,
+                "right swap abstain pace-credit",
+                sum(right),
+                sum(swap),
+                sum(~(right | swap)),
+                hits[right | swap, -1].sum(),
+            )
+            means.setdefault(key, []).append(vote_rates(right, swap, hits[:, -1]))
+    print(name, "complete dates only | coverage accuracy pace minimum coverage")
+    for key, rows in means.items():
+        coverage, accuracy, pace_score = np.mean(rows, axis=0)
+        floor = min(x[0] for x in rows)
+        print(key, *np.round([coverage, accuracy, pace_score, floor], 6))
+
+
+def vote_rates(right, swap, pace_credit):
+    decided = right | swap
+    if not decided.any():
+        return (0.0, np.nan, np.nan)
+    return decided.mean(), right[decided].mean(), pace_credit[decided].mean()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("table", type=Path)
@@ -236,9 +314,13 @@ def main():
         )
     with args.cases.open("x", newline="") if args.cases else nullcontext() as f:
         writer = csv.writer(f) if f else None
+        separate = {}
         for name, specs in (("extra", EXTRA), ("reference", REFERENCE)):
             print("\n" + name, "grid wins from -E to +E by 0.1 s in each row")
-            panel(name, [evaluate(data, spec, writer) for spec in specs])
+            separate[name] = {}
+            panel(name, [evaluate(data, spec, writer, separate[name]) for spec in specs])
+        for name, votes in separate.items():
+            separate_choices(name, votes)
 
 
 if __name__ == "__main__":
