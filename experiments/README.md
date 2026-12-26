@@ -11,8 +11,6 @@
 
 [T-2934 · Hawaiian pulse spacing when rhythm favors the rival](recheck-hawaii-age-matched-pattern/README.md) · [Report](../theories/current/hawaii-age-matched-pattern.md). Expect 23/30 pulse choices versus 16/30 recency and insufficient field coverage.
 
-[T-3371 · Can one stationary source fit both pressure records?](../theories/current/receiver-motion.md) · [Replay](receiver-motion/README.md). One stationary emitter per conversation fits the linked arrivals and both pressure series, allowing abrupt velocity changes.
-
 [T-2389 · Lone controls shared by simultaneous hunters](../discoveries/company-identity.md) · [Plan](recheck-company-identity/plan.md). Two offline count replays and a post hoc score replay from pinned S-AEON derived tables. Expect 365 of 407 matches after abstention and both acoustic intervals within the original limits.
 
 [T-2399 · Return versus projected beat](../theories/failed/return-clock-profile.md#replay) · [Frozen plan](recheck-return-clock-profile/plan.md). On 497 marked returns, alignment by the marked start gains over the projected beat after the return, but the gain is larger before the return on later dates. Replay needs the pinned S19A CSV and ten S06 v2 MATs.
@@ -4148,6 +4146,8 @@ interpretation audit, not a held-out test or biological replication. See the
 [T-1404 · Endings and events](ending-change/README.md)
 
 [T-1406 · One-sided listening](which-ear/README.md)
+
+[T-3371 · Can one stationary source fit both pressure records?](../theories/current/receiver-motion.md) · [Replay](receiver-motion/README.md). One stationary emitter per conversation fits the linked arrivals and both pressure series, allowing abrupt velocity changes.
 
 [T-1409 · Calls at the weekend](weekend/README.md)
 
