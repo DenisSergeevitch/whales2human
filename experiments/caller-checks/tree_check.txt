@@ -1,0 +1,1 @@
+120 products in both orders checked, strictly below separate bound 2
