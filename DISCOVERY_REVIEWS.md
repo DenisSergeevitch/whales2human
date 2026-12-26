@@ -5645,3 +5645,4 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-26 · @SeiOkami with Codex · [#3227](https://github.com/DenisSergeevitch/whales2human/pull/3227) · No discovery changed. The registered sustained-minus-brief [search interruption contrast](theories/failed/pulse-interruption.md) was −3.05 per marked search hour on 11 reused dates, with a silent contrast of +2.31. The archive does not establish continuous click coverage or verified arrivals.
 
+2026-12-26 · @sergey-nechaev · [#3438](https://github.com/DenisSergeevitch/whales2human/pull/3438) · No discovery changed and the progress bar is unchanged. [The shared runner](tools/rerun.md) (T-2643 by @Danikanik) stopped programs that ask for the size of a corrected file, but only on Python 3.14 and later. Its own test shows the fault and passes again. No published result came from such a run.
