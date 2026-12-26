@@ -71,8 +71,6 @@ Both commands report 605 joint dives, 205 dorsal clusters, five frozen dorsal op
 
 [T-2892 follow-up · Tag coverage after a companion leaves](../theories/failed/untagged-post-coverage.md) · [#3067](https://github.com/DenisSergeevitch/whales2human/pull/3067) · [Frozen plan](recheck-untagged-post-coverage/plan.md) · [Replay](../theories/failed/untagged-post-coverage.md#replay-and-sources). On 52 reused departures, expect 0.5 against 3.081 after matching, versus 3.527 expected under the original rule.
 
-[T-3302 · Disjoint clicks in two conversations](../theories/current/disjoint-clicks.md) · [Replay](disjoint-clicks/README.md). Compare all three-series orderings on paired clicks and check local arrival differences.
-
 [T-2862 · Shared starts and incomplete coverage](../theories/current/shared-start-bounds.md#replay) · [Plan](recheck-shared-start-bounds/plan.md) · [Aggregate output](recheck-shared-start-bounds/output.json). Rebuild 106 dives with S429C and the pinned dive and wear tables. Expect −9.50% to +10.09% with dive-specific retention and −21.57% to +19.50% after widening five rows for follow-up coverage.
 
 [T-3100 · Calls behind both Dominica W01 scores](../theories/current/w01-coda-support.md#check-and-limits) · [Plan](recheck-w01-coda-support/plan.md). Replay pinned S01 and S19A dialogue CSVs with Python 3.11+. Expect 52/54 vs 32.67 and 49/51 vs 31.17 unrestricted, then zero matched release-only forecasts for either table.
@@ -84,6 +82,8 @@ Both commands report 605 joint dives, 205 dorsal clusters, five frozen dorsal op
 [T-2868 follow-up · Preceding companion turn](../theories/current/prior-companion-turn.md#replay) · [Frozen plan](recheck-prior-companion-turn/plan.md) · [Aggregate output](recheck-prior-companion-turn/result.json). Replay the six pinned S06 v2 files and recount 66 outcome-covered, 50 matched and 46 trio forecasts.
 
 [T-2937 · Seven dialogue forecasts](dialogue-seven-forecast/README.md) · [Report](../theories/current/dialogue-seven-forecast.md) · [Selection audit](dialogue-seven-forecast/selection-audit.md) · [Opener bounds](dialogue-seven-forecast/opener-bounds.md) · [Cross-export audit](dialogue-seven-forecast/opener-crosswalk.md) · [Conditional audit budget](dialogue-seven-forecast/opener-audit-budget.md) · [Immediate-transition crosswalk](dialogue-seven-forecast/transition-crosswalk.md) · [Repair issue crosswalk](dialogue-seven-forecast/repair-crosswalk.md) · [Adaptation support](dialogue-seven-forecast/adaptation-support.md) · [Triadic order and prospective design](dialogue-seven-forecast/triad-order.md). Negative family result, differential observed selection, conditional label bounds and agreement without acoustic validation. · [Three physical tags](dialogue-seven-forecast/tag-triad.md): one conditional date, 37 focal-ID windows, no movement score. · [AEON three-track and pace audit](dialogue-seven-forecast/aeon-neighbour.md): strict zero test, acoustic-only nearest gain zero.
+
+[T-3302 · Disjoint clicks in two conversations](../theories/current/disjoint-clicks.md) · [Replay](disjoint-clicks/README.md). Compare all three-series orderings on paired clicks and check local arrival differences.
 
 [T-3036 · Calls off Dominica, labelled as diving or not](dive-call-labels/README.md). Python only: `python3 -I experiments/dive-call-labels/check.py` recomputes the 1,156 tag labels and should print [check.txt](dive-call-labels/check.txt).
 
