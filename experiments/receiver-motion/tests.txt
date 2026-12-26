@@ -1,0 +1,3 @@
+Mixed orientations, reversed receptions, sub-ms enclosures, interior pressure motion, eight rejection tests passed
+Synthetic mixed-integer search and exact acceptance passed
+400 synthetic pressure envelopes agree with exhaustive paths
