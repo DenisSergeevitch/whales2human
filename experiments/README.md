@@ -37495,6 +37495,29 @@ then control. Day lines give count, earlier and later wins, gains
 and losses. Expect later means .508965, .483965, .493813, .397854
 for original, +2 s, −2 s and coda offsets.
 
+## T-801 Clock correction
+
+[Correction plan](activity-clock-plan.md) · [Results](../theories/failed/gap-activity.md#corrected-activity-comparison)
+
+Use all four [T-801 inputs](#t-801-gap-and-activity), including the
+two CSVs for fixed-cue retiming, with the same hash checks and
+environment. No manual steps. The earlier commands reproduce the
+original analysis before the 078c cutoff and post hoc 091a sensor repair.
+
+```sh
+python -I experiments/activity_clock.py "$D/clall.txt" "$D" --rows
+```
+
+View lines list tag, count, first and last marked seconds and sensor
+sample count after release stops. Pool counts give long then regular
+blocks by recipient. Expect 38 matches with earlier and later means
+.714646 and .396465. The rebuilt −2 and +2 s results have 38 and 41
+matches, with later means .505357 and .513889. Moving only B gives
+.464646, .479798 and .396465 for −2 s, +2 s and coda alignment.
+Case, grid and fixed columns follow T-801. Grid comparisons use the
+preceding original sample for the correction and the restricted
+sample as baseline for each clock shift.
+
 ## T-826 · Clock origin
 
 Use Python 3.10+ and the pinned [S01](../SOURCES.md#s01-dominica-dialogues) CSV from the first example. No manual choices.
@@ -37902,6 +37925,10 @@ and checks recovery of 11.2 s on 091a. Expect 59/108 at the fixed seam,
 51/127 searching locally, and 169 and 15 later windows with corrected
 minimum B margins +.299 and +.302 s before additional uncertainty.
 The original unadjusted margin is on click clocks only.
+
+## Marked pursuit episode endings
+
+[Plan](episode-cessation/plan.md) and [result with replay commands](../theories/current/episode-cessation.md#replay-and-limits). The original S160W run scored 312 decisions and 47 endings at the primary clock on four spent pairs. The [review replay](https://github.com/DenisSergeevitch/whales2human/pull/1718#issuecomment-8080512396) scored 347 decisions after restoring the missing buzz marks.
 
 ## Within pursuit
 
