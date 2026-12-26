@@ -14,6 +14,11 @@ BLE dates completed 25 versus 43. Repeat false assignments fell from
 change survived every single test-date omission. The original pooled
 gain of six blocks obscures that reversal.
 
+The [paired replay](../../experiments/id-daytruth.md) supplied the previous
+reference labels. On repeat, false assignments fell from 7 to 2 at 0.95
+and from 3 to 1 after calibration. Perfect blocks were unchanged and
+correct assignments fell. This requires information unavailable at run time.
+
 These are reused, inferred directional labels. A next test could
 calibrate on disjoint five-mark training blocks with feedback and
 evaluate on a separate deployment with enough unseeded marks.

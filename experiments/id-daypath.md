@@ -14,7 +14,7 @@ that age limits explain most removals failed at both thresholds.
 
 The columns describe changes within each policy on the same 137 marks
 outside the initial tracks. Never add the rows together. A removal
-with both tracks eligible means that neither score exceeded the
+with both tracks eligible means that neither score passed the
 required gate under the corrected history. It cannot identify which
 feature changed the decision. An age failure prevents an assignment
 regardless of what its score might have been.

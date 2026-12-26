@@ -72,6 +72,15 @@ The offline directional reference includes the tested receiver. This
 does not establish animal identity, biological response or independent
 validation.
 
+## Paired follow-up
+
+With the original cutoffs frozen, [supplying the previous track labels](id-daytruth.md)
+removed five false assignments at 0.95 and two at the calibrated cutoff
+on the repeat panel, at the cost of 157 and 83 correct assignments.
+These labels are available only in the retrospective replay.
+[Recording dates](id-daypair.md) and [track availability](id-daypath.md)
+help explain the tradeoff. The original prediction remains failed.
+
 ## Replay
 
 Credit the University of New Hampshire, JASCO Applied Sciences,

@@ -69,6 +69,15 @@ A refreshed history can alter both eligibility and confidence. The
 paired counts alone do not identify which change mattered or establish
 animal identity or a causal response.
 
+## Where did the changes occur?
+
+The [date audit](id-daypair.md) separates added and lost hits under
+the evaluation exclusions. The [age check](id-daypath.md) found that
+four of five removals at 0.95 and both removals at the calibrated cutoff
+occurred while both histories still permitted assignments. A later
+breakdown of hits showed that age eligibility mattered more for the
+loss of correct assignments.
+
 ## Replay
 
 Credit the University of New Hampshire, JASCO Applied Sciences,
@@ -86,5 +95,7 @@ can involve different chosen tracks.
 export OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 python3 -IB experiments/id_daytruth.py ../research-id-many/experiments ../inputs
 python3 -IB experiments/id_daytruth_verify.py ../research-id-many/experiments ../inputs
-git diff --exit-code -- experiments/id-daytruth-summary.csv
+python3 -IB experiments/id_daypair.py ../inputs
+python3 -IB experiments/id_daypath.py ../inputs | cmp - experiments/id-daypath.csv
+git diff --exit-code -- experiments/id-daytruth-summary.csv experiments/id-daypair.csv
 ```
