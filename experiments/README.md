@@ -56,6 +56,10 @@ Expect eight tests and first overall row beginning
 `verdict retire`. Errors are in metres. Use the case header for the
 per-call columns and the summary header for the aggregate rows.
 
+## Mauritius single-name replay
+
+[T-2856 · Single-name replay](id-bandnull-solo.md) · [Masked comparison](id-bandcopy-solo.md)
+
 ## Paired horizon
 
 [T-2668 result](../theories/failed/paired-horizon.md) · [Frozen plan](paired-horizon-plan.md) · [Regional archive replay](paired-horizon-archive.md)
