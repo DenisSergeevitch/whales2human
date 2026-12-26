@@ -1,0 +1,27 @@
+# What if moving one click changes the following history?
+
+26 December 2026 · sensitivity extension to [#3574](https://github.com/DenisSergeevitch/whales2human/pull/3574) · @raphaelorlev with OpenAI Codex
+
+The [observed result](output.txt) and [later label check](after.txt) are known and stand. [Hawaii](../past-phase/moved-plan.md) and our [first sensitivity check](plan.md) add a beat to targets. They leave the clock for the next decision alone. **On the same pairs of unrelated trains, will the forecast still recover a 10 ms beat when every change moves all subsequent marks?** Compare with adding the effect only to the score targets. Also report the 2.2 ms scale. A listener can only use the past in this simulation.
+
+This uses the same [19 deployments](cohort.csv) as a development resource. No new biological test. Before this extension we counted training histories, finding 3,659 files with a possible train. No artificial pair results seen. Publish this note before calculating them.
+
+## Generate one artificial survey
+
+1. Use the [original archive exclusions and training screens](plan.md) at T = 120, 150, … s as before, now requiring T+40 ≤ file length. Start with 60 to 1,200 fitting vectors and ≥70% fit in [T−60,T). In each file take the first T with an accepted cone and the first accepted cone in seed order, without requiring any other cone. Keep its retained marks from T−60 through strictly before T+40. Set the local origin at T−60. The extra ten seconds are padding for marks shifted earlier (≤10 ms per gap of >120 ms).
+2. For each integer seed 357400 through 357463 reset NumPy default_rng. In ascending deployment order permute its clips sorted by recording start. Take the first unused clip as B and the first remaining clip from a different UTC Monday–Sunday week as A. Skip B without such an A. Remove both once matched. Draw a uniform angle θ in [0,2π) immediately for each pair. Reuse the pairs and angles for every condition of that seed. No recording used twice within a survey. Group by B's week. A and B have independent dates by construction, not necessarily different individual whales.
+3. Supply ideal directions 90° apart. The published marks already have noise, breaks and possible misassignments. We neither synthesize sound nor remove that noise. Reset the observation to [0,90) seconds. Rerun the retained-mark filter, cone screens, echo test, nomination and forecasts of the [original plan](plan.md) at cut 60. Only score B as the receiver. Changes in eligibility count. Ties favour the earlier mark, then A. No post-selection or replacement.
+
+## The same law, two ways to plant it
+
+A has no response. At B time t query A through u = t unless otherwise specified. Let f(t) be zero unless A passes the [five-gap and age screens](plan.md#from-one-mark-to-the-next) at u. Otherwise use cos(2π × age / median + θ). This uses only previously retained A marks. No B regularity requirement in the plant.
+
+* **Targets only** (2.2 or 10 ms). Add amplitude times f(t) to the already capped outcome in training and scoring. Fit again. All predictors, decisions and clocks stay fixed.
+* **Moving marks** (2.2 or 10 ms). Start B at its first mark. At each new B time t take the next original B gap and add amplitude times f(t), rounded to the nearest µs, ties to even. Use this sum as the next gap. Recompute the cue at the new t, including through gaps between training and scoring. Then rebuild all observable histories. No shift is applied to the final score.
+* **Zero** shares the original marks with the first condition. **Changing delay** at 10 ms moves marks but uses u = t − 0.20 − 0.20 t/90 in seconds. The fitted model still sees the recorder clock. **Masking** at zero and 10 ms removes B marks strictly less than 8 ms from any A mark after the moves and before rerunning the filters. This is an adverse case for B, loosely based on [minimum peak spacing](../adeon/lander.py). No claim to simulate the actual detector.
+
+## Decide before counting
+
+Run the [entire forecast decision](plan.md#verdict-and-checks) in each condition, including its support and 10 ms sensitivity requirements, bootstrap, rotations, metronome, median, deletion and timing checks. Use the original seeds for these checks within each trial. Report successes out of **all 64** with 95% Wilson intervals (z = 1.96), including insufficient trials in the denominator. Report numerical errors separately and correct any before interpretation. For diagnosis report counts reaching +1 ms² alone, the equal-week saving, decisions, and the same score for H plus the true increment at the scored decision (knowing θ and the planted law). This last comparison is unavailable on real data. It still need not be optimal after clipping and changes to H.
+
+Treat the forecast as sensitive in this simulation only if at least 52 of 64 moving 10 ms trials meet the full rule and no more than three of the 64 zero trials do. Report the paired difference between moving and target-only saves at each amplitude. This tests the existing procedure. Reusing the same clips measures variability under pair and angle selection. It cannot establish power on new recordings, an absence of response or an upper bound in whales. Do not change the field verdict. Verify the moved clock separately and compare predictions on a synthetic train after changing later marks.
