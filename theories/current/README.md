@@ -17,6 +17,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 ## Open tracks
 
+[T-3415 · Time-matched BLE directions and delays](ble-bin-geometry.md) · @eugeneasib · [#3415](https://github.com/DenisSergeevitch/whales2human/pull/3415). None of 120 choices of ten-second intervals fit a shared height difference within 14 m. Minimum excess is 144.82 m beyond the 15 m timing allowance. Check individual arrivals against independently timed direct paths.
+
 [T-2960 · Gaps within archive dives](transit-dive-boundaries.md) compares 437 Norwegian dives with 237 ten-minute segments. Continuous audio and measured strokes could distinguish silent glides from missed detections.
 
 [T-3109 · Can an array distinguish moving sources from their images?](multi-scene.md)
