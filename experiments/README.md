@@ -3391,7 +3391,7 @@ Expected: 23,429 typed 3–10-click calls and 672 untyped 11–29-click calls, i
 
 [T-1424 · Pulse deviations across tags](id-retag.md)
 
-[T-3342 · Two arrival paths](id-masterpeak-pathsupport.md) · [Deletion](id-bandnull-pathdrop.md) · [Order](id-bandcopy-pathorder.md) · [Masks](id-centre-pathmask.md)
+[T-3342 · Two arrival paths](id-masterpeak-pathsupport.md) · [Deletion](id-bandnull-pathdrop.md) · [Order](id-bandcopy-pathorder.md) · [Masks](id-centre-pathmask.md) · [April alignment](id-masterpeak-pathshift.md) · [Alternative matches](id-bandnull-pathalts.md) · [Timing budgets](id-centre-pathclock.md) · [Matched gaps](id-bandcopy-pathgap.md)
 
 [T-1070 · Entry near the expected start](entry-deferral.md) · [Source and window sensitivity](deferral/README.md)
 

@@ -18,6 +18,16 @@ The [initial plan](../../experiments/id-masterpeak-pathsupport-plan.md) predicte
 - [Changing the collision mask and minimum support](../../experiments/id-centre-pathmask.md) left six forced separations among 2,858 pairs feasible under all six settings. Three were outside March 31. On April 1 a triangle of mutually conflicting links prevented two paths from fitting. Those links had one, four and two matched clicks. Requiring three removed two vertices. This does not establish a third caller.
 - [Testing turn order](../../experiments/id-bandcopy-pathorder.md) gave only eight groups where a balanced random assignment could either fit or fail. Alternation fit seven, repeating AABB fit five and random assignment averaged 3.23. Nearby series have less time for the lag to change, so order alone can look useful. This is different from [#3332](https://github.com/DenisSergeevitch/whales2human/pull/3332), which forecast a hidden arrival.
 
+## Does the April contradiction depend on the first click?
+
+**Yes.** We kept all 23 catalogue links from April 1. Within [link 2678/2748](../../experiments/id-masterpeak-pathshift.md), matching the first click on the first tag to the second click on the other tag supported four matches instead of one. Changing just that link raised the total from 93 to 96 matched clicks, reduced conflicts from 12 to six and made two paths feasible. Selecting the largest supported alignment separately within each link changed four links and gave 103 matches. The clocks themselves did not move. This alternative removes the contradiction without verifying which clicks were physically the same.
+
+Unlike the March [free-pool test #3345](https://github.com/DenisSergeevitch/whales2human/pull/3345), this April check kept catalogue partners fixed. The following tests also reuse previously inspected data.
+
+- [Allowing a free offset within each link](../../experiments/id-bandnull-pathalts.md) left all six persistent separations intact. Each of the 12 links had a unique maximum. We cannot exclude shorter alternatives.
+- [Doubling the error and rate allowances](../../experiments/id-centre-pathclock.md) to 1 ms per clock mark and 12 ms/s on the original correspondences left two separations. Only one, on March 31, survived every single matched-click deletion as well. The prediction of a survivor outside March 31 failed. These allowances are sensitivity tests, not measured uncertainties.
+- [Matching odd and even steps by elapsed time and overlap](../../experiments/id-bandcopy-pathgap.md) kept only six of 28 conflicts in 758 matched comparisons. Four were on the odd side and two on the even side. One group accounted for the entire excess. All 63 overlapping pairs were odd, so none had a comparable even pair. The apparent advantage of alternating assignments remains confounded with temporal proximity.
+
 ## Evidence and replay
 
 [Assayag, Gero, Paradise and Diamant (2026)](https://doi.org/10.1080/09524622.2026.2684665) used Dominica Sperm Whale Project recordings. The [S19A](../../SOURCES.md#s19a-retagged-deployment) data overlap S01. All five dates were previously studied. Of 461 links, six reused an endpoint within a tag pair, six had no surviving match and one was alone in its group. The remaining 448 links contained 2,065 matched clicks. No validation against independent locations, individual names, listeners or behavior was possible. A useful next test would compare the six stable separations with independently localized direct arrivals.
@@ -29,5 +39,9 @@ python3 -IB experiments/id-masterpeak-pathsupport.py "$D/S19A/retagged.csv" "$D/
 python3 -IB experiments/id-bandcopy-pathorder.py "$D"
 python3 -IB experiments/id-bandnull-pathdrop.py "$D"
 python3 -IB experiments/id-centre-pathmask.py "$D"
+python3 -IB experiments/id-masterpeak-pathshift.py "$D/S19A/retagged.csv" "$D/coda-pairs-62225543.csv"
+python3 -IB experiments/id-bandcopy-pathgap.py "$D"
+python3 -IB experiments/id-bandnull-pathalts.py "$D"
+python3 -IB experiments/id-centre-pathclock.py "$D"
 git diff --exit-code -- experiments
 ```
