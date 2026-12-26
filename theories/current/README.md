@@ -19,6 +19,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-2862 · Shared starts and incomplete coverage](shared-start-bounds.md) checks the limits of the click catalogue. Synchronized audio on both occupied tags through the descent is needed to tell which whale started.
 
+[T-3386 · Natural click recovery](natural-bins.md) found 262 versus 257 marks at equal unmatched counts. One PASCAL date passed clock checks. Obtain new independently timed, exhaustively marked recordings.
+
 [T-3020 · Does the tag wearer start when the next click is overdue?](overdue-entry.md) had eight starts across 249 opportunities. Documented coverage and positively bracketed starts on separate tags would resolve the timing test.
 
 [T-3018 · Early and late coda tilt](disjoint-coda-tilt.md) needs independently marked prefixes and continuous follow-up. The Pacific positive prediction failed, and the Mediterranean and Dominica matched comparisons remain open.

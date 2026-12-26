@@ -41,6 +41,8 @@ Both commands report 605 joint dives, 205 dorsal clusters, five frozen dorsal op
 
 [T-2873 · Peak spacing in paired recordings](../theories/failed/peak-spacing.md#replay) · [Plan](peak-spacing/plan.md) · [Results](peak-spacing/results.txt). Recount the 46 pairs with NumPy. Expect +0.2178 points and `retire`.
 
+[T-3386 · Natural click recovery](../theories/current/natural-bins.md#replay) · [Plan](natural-bins/plan.md) · [Results](natural-bins/results.txt). Recount the published ledger with `python3 -I experiments/natural-bins/report.py` and NumPy. Expect 262 versus 257 of 456, inconclusive.
+
 ```sh
 python3 -I experiments/peak-spacing/report.py experiments/peak-spacing/slots.csv
 ```
