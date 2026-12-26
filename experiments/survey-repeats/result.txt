@@ -1,0 +1,30 @@
+EM710 rows 5 excluded 0
+total names times repeated_MD5 5 5 5 0
+2019-10-27 nearest 2019-10-21T17:19:31 -
+gap_min 0 before 0 0 0 0 after 0 0 0 0
+gap_min 1 before 0 0 0 0 after 0 0 0 0
+2019-10-28 nearest 2019-10-21T17:19:31 -
+gap_min 0 before 0 0 0 0 after 0 0 0 0
+gap_min 1 before 0 0 0 0 after 0 0 0 0
+2019-10-29 nearest 2019-10-21T17:19:31 -
+gap_min 0 before 0 0 0 0 after 0 0 0 0
+gap_min 1 before 0 0 0 0 after 0 0 0 0
+EK80 rows 27231 excluded 0
+total names times repeated_MD5 27231 27231 27231 0
+2019-10-27 nearest 2019-10-27T14:57:29 2019-10-27T14:58:40
+gap_min 0 before 50 50 50 0 after 50 50 50 0
+gap_min 1 before 49 49 49 0 after 49 49 49 0
+2019-10-28 nearest 2019-10-28T14:57:41 2019-10-28T14:58:47
+gap_min 0 before 55 55 55 0 after 54 54 54 0
+gap_min 1 before 54 54 54 0 after 53 53 53 0
+2019-10-29 nearest 2019-10-29T14:57:47 2019-10-29T14:58:21
+gap_min 0 before 105 105 105 0 after 105 105 105 0
+gap_min 1 before 103 103 103 0 after 103 103 103 0
+EM710 XYZ88 sequence count first last
+0000 108 2019-10-21T16:16:28.770 2019-10-21T16:17:48.242
+0001 2374 2019-10-21T16:19:30.359 2019-10-21T16:49:28.455
+0002 1325 2019-10-21T16:49:29.684 2019-10-21T17:19:27.958
+0003 62 2019-10-21T17:19:29.832 2019-10-21T17:20:27.464
+9999 70 2019-10-21T16:18:11.576 2019-10-21T16:18:59.410
+all distinct on_release_day 3939 3939 0
+seconds from latest XYZ88 to release minute 596252.536

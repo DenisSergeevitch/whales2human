@@ -1,4 +1,7 @@
 # Reproduce the findings
+
+[T-3538 · All 3,939 EM710 survey records predate the release by nearly a week](survey-repeats/README.md) · [Plan](survey-repeats/plan.md) · [Output](survey-repeats/result.txt). On 28 October EK80 has 55 file starts before and 54 after the release minute in adjacent hours. All EM710 survey records are on 21 October.
+
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
 **Inputs.** [`tools/originals.py`](../tools/originals.md) fetches the original files that a study pins, for example `python3 tools/originals.py get "$D" experiments/duet` ([#3093](https://github.com/DenisSergeevitch/whales2human/pull/3093)).
