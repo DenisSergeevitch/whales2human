@@ -86,3 +86,14 @@ The planned claim of the guide — that the two merged pages agree once the gap 
 ```sh
 python3 -I experiments/w01_peer_model.py --dominica "$D/S01/sperm-whale-dialogues.csv" --pacific "$D/S02/pacific_coda_data.csv" --out experiments/w01-peer-model-output.txt
 ```
+
+## Notes added 26 December 2026, after scoring and review
+
+The plan above is unchanged. These notes correct or complete it.
+
+- **Trigger index.** "First i ≥ 8 (0-based gap index)" is wrong. The scorer, like `closing.py`, starts at 0-based index 7, which is the eighth gap and ends at click nine. The published counts and all results use that. Read literally, the plan would start at click ten.
+- **Opening screen in words.** The plan gives it only by reference. Each of the first eight gaps is at least 15 ms, and the first two are at most 230 ms. The pace is the median of the first six gaps; if one of the first two is at least 100 ms, it is the median of the six gaps after the larger of the two. It must lie from 30 to 60 ms. Peers pass the same screen ([W01](../discoveries/closing.md#try-it-by-ear-or-by-hand)).
+- **"S02 has one row per coda" is not quite true.** Rows 19537 and 19539 (2000-08-05) agree within 0.029 ms at every gap, and both are among the 129 forecasts. The [post hoc output](w01-peer-model-posthoc2-output.txt) gives the result without one of them.
+- **What Git can show.** This plan was committed 68 seconds before the scorer and its output. The commit order is right, but Git cannot show that nothing was run earlier. That rests on the author's word.
+- **Closer earlier work.** [#1591](../theories/current/w01-rhythm-template.md) (merged, same owner) had already compared 279 of the 285 Pacific forecasts with rhythm-matched peers of other years. The plan should have named it.
+- **Seed and settings.** The verdict rule turned out to sit on its edge. How often another seed, ridge, training sea or form of the gap changes the reading is in the [guide](../theories/current/ending-guide.md#new-calculation-does-the-gap-length-explain-the-matched-peer-advantage).
