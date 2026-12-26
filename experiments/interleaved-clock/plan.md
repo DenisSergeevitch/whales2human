@@ -33,3 +33,9 @@ First verify the published baseline on the reference and unmodified different da
 Only call a candidate lag worth checking if the guards hold and the new search has ≥3 separated minutes, more than the baseline and every unmodified decoy. Report all candidate and challenge scores either way. No qualifying lag means no new clock by this rule. A positive result identifies a common pattern, without establishing emitter, direct paths, clock drift, propagation or hearing. The four planted stretches simulate a particular kind of corruption. Their recovery cannot establish how many real stretches existed.
 
 Run `python3 -I experiments/interleaved-clock/search.py "$D/clall.txt"` with NumPy and SciPy. Verify the decisive matches by another search strategy. No held-out recordings, behavioral forecast or progress claim.
+
+## 26 December, after the planned score
+
+Both searches recovered 28/28 replacements. With an active background the extension recovered 25/28 and the parent 0/28. Requiring three background marks deliberately favors the extension. To check that choice repeat the entire 28-pair experiment, same seeds and both scoring methods, changing only the minimum background count from three to zero. Count how many of the 112 windows have zero, one, two or at least three original marks strictly inside. These are new samples from the same lists. The choice of qualifying minutes can change all four copied trains even with the same seed.
+
+For each original addition inspect the four intended paths using the identity of the inserted marks. Count first failures of the elapsed-time tolerance, then gap and SD screen, then the two-extra-per-gap limit. Report whether alternate paths recover support. This checks why a plant is missed, with no further change to the method or decision.
