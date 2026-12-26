@@ -1,0 +1,6 @@
+Norway: 27 tags, 265 hours of steady clicking, 11138 silences below 100 m, 42 an hour; 10294 buzzes
+   any silence: 11138, a buzz begins between 1 s before the last click and 8 s after it in 45%
+   after a speed-up: 4056, a buzz begins between 1 s before the last click and 8 s after it in 74%
+   without one (0.95 or more): 5976, a buzz begins between 1 s before the last click and 8 s after it in 23%
+Dominica: 27 tags, 109 hours of steady clicking, 2976 silences below 100 m, 27 an hour; 185 buzzes
+BLE2018-384: 162 hours of steady clicking, 7794 silences, 48 an hour
