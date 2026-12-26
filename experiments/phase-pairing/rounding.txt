@@ -1,0 +1,103 @@
+Diagnostic only. Link counts and timing hashes can differ from choice.txt.
+SHRU_2018_0707_065929.flac 303 304
+anchors 701 candidates 407 links 407 distinct partners 407
+shared 200 m marks 0 time hash ab5edb48825a60740f40a11c19ca4d327ec8ddc0ff5d1d12824caa2d14c138d1
+native halves 40 of 3256 changed cuts 20
+link 238 native 73632247.5 stored 73632247.49999982
+stored inputs minus 73632247.5 -99841/549755813888 samples -1.8160972103942186e-07
+rounded stored 73632247 native 73632248
+stored
+links 407 usable 407
+group 5 all usable minute gap disjoint 403 403 375 347 327
+native
+links 407 usable 407
+group 5 all usable minute gap disjoint 403 403 375 347 327
+single
+links 407 usable 407
+group 5 all usable minute gap disjoint 403 403 375 347 327
+SHRU_2018_0707_065929.flac 306 307
+anchors 893 candidates 307 links 307 distinct partners 307
+shared 200 m marks 0 time hash 2769c53c1a7e06b4aae843def7343d7344ad75cbc2b02b9fa012bacfe920afec
+native halves 25 of 2456 changed cuts 9
+stored
+links 307 usable 307
+group 5 all usable minute gap disjoint 303 303 284 274 274
+native
+links 307 usable 307
+group 5 all usable minute gap disjoint 303 303 284 274 274
+single
+SHRU_2018_0819_085057.flac 671 672
+anchors 73 candidates 42 links 42 distinct partners 42
+shared 200 m marks 0 time hash 2aec58ef5ffa28a7f3eeadefb0e6e141b7681fc703ca75ec064835ef57018d03
+native halves 1 of 336 changed cuts 0
+stored
+links 42 usable 42
+group 5 all usable minute gap disjoint 38 38 27 27 27
+native
+single
+reading stored
+track 303 groups 327 budget 49
+grid 1 cut 0.809168 top right wrong abstain false 160 32 16 606 17
+integer bound 238
+grid 64 cut 0.914212 top right wrong abstain false 162 9 7 638 8
+budget 49 monotone lower grid upper 233 234 250
+track 306 groups 274 budget 41
+grid 1 cut 0.809168 top right wrong abstain false 108 8 5 535 5
+integer bound 135
+grid 64 cut 0.914212 top right wrong abstain false 113 3 6 539 4
+budget 41 monotone lower grid upper 133 133 146
+track 671 groups 27 budget 4
+grid 1 cut 0.763706 top right wrong abstain false 11 10 12 32 13
+integer bound 13
+grid 64 cut 0.866442 top right wrong abstain false 7 16 18 20 17
+budget 4 monotone lower grid upper 14 14 16
+reading native
+track 303 groups 327 budget 49
+grid 1 cut 0.809168 top right wrong abstain false 160 32 16 606 17
+integer bound 239
+grid 64 cut 0.914212 top right wrong abstain false 162 9 7 638 8
+budget 49 monotone lower grid upper 234 234 250
+track 306 groups 274 budget 41
+grid 1 cut 0.809168 top right wrong abstain false 108 8 5 535 5
+integer bound 135
+grid 64 cut 0.914212 top right wrong abstain false 113 3 6 539 4
+budget 41 monotone lower grid upper 132 133 146
+track 671 groups 27 budget 4
+grid 1 cut 0.763706 top right wrong abstain false 11 10 12 32 13
+integer bound 13
+grid 64 cut 0.866442 top right wrong abstain false 7 16 18 20 17
+budget 4 monotone lower grid upper 14 14 16
+reading single
+track 303 groups 327 budget 49
+grid 1 cut 0.809168 top right wrong abstain false 160 32 16 606 17
+integer bound 239
+grid 64 cut 0.914212 top right wrong abstain false 162 9 7 638 8
+budget 49 monotone lower grid upper 233 234 250
+track 306 groups 274 budget 41
+grid 1 cut 0.809168 top right wrong abstain false 108 8 5 535 5
+integer bound 135
+grid 64 cut 0.914212 top right wrong abstain false 113 3 6 539 4
+budget 41 monotone lower grid upper 133 133 146
+track 671 groups 27 budget 4
+grid 1 cut 0.763706 top right wrong abstain false 11 10 12 32 13
+integer bound 13
+grid 64 cut 0.866442 top right wrong abstain false 7 16 18 20 17
+budget 4 monotone lower grid upper 14 14 16
+303 selection, observed 0110 August cut 0.809168
+mask links groups budget top right wrong abstain false bound
+0000 405 326 48 160 32 16 604 17 237
+0001 406 327 49 161 32 16 606 17 240
+0010 406 326 48 160 32 16 604 17 237
+0011 407 327 49 161 32 16 606 17 240
+0100 406 327 49 160 32 16 606 17 238
+0101 407 328 49 161 32 16 608 17 240
+0110 407 327 49 160 32 16 606 17 238
+0111 408 328 49 161 32 16 608 17 240
+1000 406 327 49 160 32 16 606 17 237
+1001 407 328 49 161 32 16 608 17 239
+1010 407 327 49 160 32 16 606 17 237
+1011 408 328 49 161 32 16 608 17 239
+1100 407 328 49 160 32 16 608 17 237
+1101 408 329 49 161 32 16 610 17 239
+1110 408 328 49 160 32 16 608 17 237
+1111 409 329 49 161 32 16 610 17 239

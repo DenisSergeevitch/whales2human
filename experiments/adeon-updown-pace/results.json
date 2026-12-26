@@ -1,0 +1,148 @@
+{
+ "control_tracks": {
+  "150 m and deeper": 1452,
+  "recordings where every echo fits": 904,
+  "three minutes of depth or more": 1183,
+  "tracks with a clear pulse spacing": 311,
+  "without level tracks": 794
+ },
+ "controls": {
+  "150 m and deeper": 0.010409502437420035,
+  "day only, no depth": -0.04856102288465769,
+  "depth only, no day": 0.018928428851696242,
+  "moving from 0.2 m/s": -0.0007034588791971737,
+  "moving from 0.5 m/s": -0.01713215772806642,
+  "raw difference of means, moving tracks": -0.027174400856639143,
+  "recordings where every echo fits": -0.01932462046898194,
+  "the same with ln pulse spacing": 0.02658449786958807,
+  "three minutes of depth or more": -0.003178580113259595,
+  "tracks with a clear pulse spacing": 0.02884793456230887,
+  "with ln range": 0.002650593759463986,
+  "with ln whales in the recording": 0.0025286817115352314,
+  "with vertical speed": 0.01403961403288506,
+  "within day and 50 m band": 0.010450310328784579,
+  "within one recording": 0.0012900525747219487,
+  "without level tracks": 0.0363360764183154
+ },
+ "days_with_both": {
+  "days": 49,
+  "up_faster": 28,
+  "up_slower": 21
+ },
+ "decoys": {
+  "as_far_from_zero": 1763,
+  "highest": 0.04829492522733448,
+  "lowest": -0.05029873990608479,
+  "mean": 0.0012382136218477206,
+  "n": 2000,
+  "p": 0.881559220389805,
+  "sd": 0.014875546007468397
+ },
+ "direction": "slower on the way up",
+ "dry_run": false,
+ "forecast": {
+  "days_better": 43,
+  "days_worse": 58,
+  "error_with": 26.432586883281942,
+  "error_without": 26.346741955056512,
+  "gain": -0.0032582749082170626,
+  "hi": -0.0013981232016837541,
+  "lo": -0.004882376477770123
+ },
+ "inputs": {
+  "corrected/echo-tracks.csv": "b0cff817e1028bb2ba504386e93e1adad5fc7a368b7c3ad1af2d8f151830877a",
+  "corrected/first-minutes.csv": "0a71789342d135f64ca4ee6b96d8adf07df646c069ae6774d6312c73b4d26267",
+  "corrected/heading-windows.csv": "e27b557b5d8a9e1a8f9698ca66ad5d2ea6bf81600e83a1adbaffa6476a41426e",
+  "corrected/season-minutes.csv": "10a67e1d35da9334a925a0f61aab3f84b57c9dbe904bd96bbde989fdfcde4306",
+  "corrected/season-windows.csv": "3bf9c4681d8b36cad83f408a183c20fc38db1edcb81a79a0c5d183a96817ac44",
+  "corrected/vertical-forecasts.csv": "dea95a93535869449cab0834752a74f495b124d1ed64f29826623042e5adeb35",
+  "corrected/vertical-minutes.csv": "090db1560d2633a0e1a38e062c1493c2bbeedf49a78494790a2365056adb9fd2",
+  "length-development.csv": "26d47bd0892fdadb7c293ae7a28beb59c0b4de50b8766e8fd9959c8de97b4d37",
+  "pace-ranged-2017-2018.csv": "3d3f7f54e8fd4a6588af67cc34de7881e442a6e86f65f0d0f7e02e2315805743",
+  "pace-ranged-2018-2020.csv": "fdc3d369a8f398ec5e8e1af4b7a886407df815ddb73fc7c7960394928fbc0e57"
+ },
+ "kinds": {
+  "down": 625,
+  "level": 828,
+  "up": 169
+ },
+ "kstar": 0.1,
+ "left_out": {
+  "below_zero": 4,
+  "days": 128,
+  "heaviest": [
+   "ble20180910",
+   "ble20180911"
+  ],
+  "highest": 0.007906897125862464,
+  "lowest": -0.012001416825834258,
+  "without_heaviest": {
+   "delta": 0.003158036976566764,
+   "failed": 0,
+   "hi": 0.0506296784736197,
+   "lo": -0.03632298250336093
+  }
+ },
+ "primary": {
+  "delta": 0.0021944562272703267,
+  "failed": 0,
+  "hi": 0.043759403156730825,
+  "lo": -0.03152071195361599
+ },
+ "recorder_left_out": {
+  "AMAR384": 0.04166947962240342,
+  "AMAR501": -0.005880299998010237,
+  "AMAR508": 0.00019594011317011618,
+  "AMAR705": -0.013128721095803767
+ },
+ "robust": false,
+ "seasons": {
+  "2017-2018": {
+   "delta": 0.03884913928211065,
+   "failed": 0,
+   "hi": 0.11933690236644555,
+   "lo": -0.00822544898771976,
+   "tracks": 450
+  },
+  "2018-2019": {
+   "delta": -0.04546298657950774,
+   "failed": 0,
+   "hi": -0.01722777387640267,
+   "lo": -0.07632811074922673,
+   "tracks": 682
+  },
+  "2019-2020": {
+   "delta": 0.06659723007545768,
+   "failed": 0,
+   "hi": 0.16429030872337486,
+   "lo": -0.03932205633534708,
+   "tracks": 490
+  }
+ },
+ "station_days": 128,
+ "tracks": 1622,
+ "verdict": "REFUTED",
+ "verdict_above_600_m": "REFUTED",
+ "week_clusters": {
+  "clusters": 76,
+  "failed": 0,
+  "hi": 0.051089576738280795,
+  "lo": -0.030287602974519608
+ },
+ "zones": {
+  "lower": {
+   "delta": 0.014348135246762693,
+   "failed": 0,
+   "hi": 0.04993624554746669,
+   "lo": -0.017632475983742558,
+   "up": 69
+  },
+  "upper": {
+   "delta": -0.005210232818521532,
+   "failed": 0,
+   "hi": 0.050808360717942286,
+   "lo": -0.05094336610001353,
+   "up": 100
+  }
+ }
+}

@@ -1,0 +1,7 @@
+63 whale-days (42 boat, 21 tag), 189 dives, 22 whales, 27 dates, groups A 2016 8, F&U 2015 5, F&U 2016 7, J 2015 5, J 2016 10, R 2015 7, tag 21
+pairs of one whale on two dates: 106 (51 boat with boat, 46 boat with tag, 9 tag with tag) of 12 whales; pairs of two whales: 1788
+own share 0.00: YES in 4% of 600 made-up studies, NO in 48%, middle score -0.04
+own share 0.25: YES in 22% of 600 made-up studies, NO in 21%, middle score +0.05
+own share 0.50: YES in 46% of 600 made-up studies, NO in 5%, middle score +0.15
+own share 0.75: YES in 67% of 600 made-up studies, NO in 2%, middle score +0.24
+own share 1.00: YES in 80% of 600 made-up studies, NO in 1%, middle score +0.36

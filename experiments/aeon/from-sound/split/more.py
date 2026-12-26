@@ -1,0 +1,11 @@
+import sys,io,contextlib,datetime as dt
+args=sys.argv[1:]; src=open(args[5]).read()
+with contextlib.redirect_stdout(io.StringIO()): exec(src)
+P=pairs({r:M[r] for r in M if r in recs}); kk=[(p[0],p[1],p[2]) for p in P]; s=mk(P); m=np.array([L[k]['matched']=='True' for k in kk]); m2=np.array([k in tr2 for k in kk])
+print('the two pairs:',[(k,round(s.low[i],2),s.sg[i]) for i,k in enumerate(kk) if m2[i] and not m[i]])
+print('counts by group with 219:',[(int((m2&(s.low>=a)&(s.low<b)).sum()),int((~m2&(s.low>=a)&(s.low<b)).sum())) for a,b,_ in G])
+c=lambda z:cut(z,z.low>=2)
+gap(cut(s,m2),cut(s,~m2),'w','219/312 signs'); gap(cut(s,m2),cut(s,~m2),'ws','219/312 score'); gap(c(cut(s,m2)),c(cut(s,~m2)),'w','219/312 clear')
+gap(T,cut(s,~m),'w','author 260 against 314, signs'); gap(T,cut(s,~m),'ws','author 260 against 314, score')
+w=dt.date(2023,6,19).toordinal(); q=(s.wk==w)&(s.low>=2); print('week 19 June clear:',{(dep[k[0]]) for i,k in enumerate(kk) if q[i]},sorted({k[0][8:16] for i,k in enumerate(kk) if q[i]}),'recordings',len({k[0] for i,k in enumerate(kk) if q[i]}))
+Pp=mk(pairs({r:M[r] for r in M if r in recs},True)); o=cut(Pp,(~m)&(Pp.low>=2)); print('plain clear others %.5f'%((o.w*o.sg).sum()/o.w.sum()))

@@ -1,0 +1,42 @@
+{
+  "case_sha256": "600d9605b54243558a8a065896914e9adeb81b31ef8538635fd1a35be7f24189",
+  "fits": 0,
+  "screen": {
+    "ambiguous_candidate_pair": 5,
+    "angular_margin_failed": 2,
+    "eligible": 29,
+    "fewer_than_two_candidates": 1643,
+    "missing_focal_late": 1209
+  },
+  "test": {
+    "candidates": {},
+    "dates": 0,
+    "deployments": [],
+    "recordings": 0,
+    "rows": 0,
+    "weeks": 0
+  },
+  "train": {
+    "candidates": {
+      "2": 29
+    },
+    "dates": 9,
+    "deployments": [
+      "AMAR504",
+      "AMAR511",
+      "AMAR700",
+      "AMAR929"
+    ],
+    "recordings": 12,
+    "rows": 29,
+    "weeks": 8
+  },
+  "validation": {
+    "crosswalked": 7878,
+    "early_support_keys": 2888,
+    "incomplete_early_track": 4990,
+    "pace_rows": 7878,
+    "quarantined_recordings": 0
+  },
+  "verdict": "no-go: coverage"
+}

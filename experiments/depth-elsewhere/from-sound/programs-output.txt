@@ -1,0 +1,200 @@
+######## first run
+sav505 turn: mirror -1, +139 deg, score 6.5 of 8 (mirror -1 alone 6.5)
+sav509 turn: mirror -1, +100 deg, score 75.8 of 103 (mirror -1 alone 75.8)
+sav510 turn: mirror 1, +64 deg, score 2.6 of 3 (mirror -1 alone 2.4)
+sav679 turn: mirror -1, -161 deg, score 3.6 of 34 (mirror -1 alone 3.6)
+wil379 turn: mirror -1, +171 deg, score 29.4 of 35 (mirror -1 alone 29.4)
+wil504 turn: mirror 1, -13 deg, score 54.7 of 66 (mirror -1 alone 14.7)
+wil511 turn: mirror -1, +83 deg, score 10.1 of 13 (mirror -1 alone 10.1)
+wil532 turn: mirror -1, +91 deg, score 60.9 of 74 (mirror -1 alone 60.9)
+ALL: table whales 336, found 279 (83%), of these as full whales 174; bearing within 3 deg 77%; range ratio 0.99, within 20% 85%; depth diff middle -7, |middle| 43 m, within 100 m 76%, r 0.69
+pairs: table whales 286, found 232 (81%), of these as full whales 150; bearing within 3 deg 75%; range ratio 0.98, within 20% 85%; depth diff middle -8, |middle| 41 m, within 100 m 78%, r 0.68
+table: table whales 50, found 47 (94%), of these as full whales 24; bearing within 3 deg 85%; range ratio 1.04, within 20% 81%; depth diff middle -1, |middle| 63 m, within 100 m 68%, r 0.75
+sav505: table whales 8, found 7 (88%), of these as full whales 3; bearing within 3 deg 100%; range ratio 1.01, within 20% 86%; depth diff middle +65, |middle| 65 m, within 100 m 57%, r 0.99
+sav509: table whales 103, found 88 (85%), of these as full whales 47; bearing within 3 deg 76%; range ratio 1.01, within 20% 80%; depth diff middle -5, |middle| 39 m, within 100 m 80%, r 0.78
+sav510: table whales 3, found 3 (100%), of these as full whales 1; bearing within 3 deg 67%; range ratio 0.70, within 20% 0%; depth diff middle -150, |middle| 150 m, within 100 m 0%, r 0.99
+sav679: table whales 34, found 5 (15%), of these as full whales 3; bearing within 3 deg 60%; range ratio 0.56, within 20% 20%; depth diff middle -219, |middle| 219 m, within 100 m 0%, r -0.18
+wil379: table whales 35, found 35 (100%), of these as full whales 18; bearing within 3 deg 74%; range ratio 1.02, within 20% 94%; depth diff middle -9, |middle| 39 m, within 100 m 86%, r 0.71
+wil504: table whales 66, found 60 (91%), of these as full whales 42; bearing within 3 deg 83%; range ratio 0.97, within 20% 93%; depth diff middle -5, |middle| 39 m, within 100 m 80%, r 0.40
+wil511: table whales 13, found 11 (85%), of these as full whales 8; bearing within 3 deg 64%; range ratio 0.90, within 20% 73%; depth diff middle -16, |middle| 43 m, within 100 m 73%, r 0.53
+wil532: table whales 74, found 70 (95%), of these as full whales 52; bearing within 3 deg 74%; range ratio 0.99, within 20% 89%; depth diff middle -11, |middle| 55 m, within 100 m 74%, r 0.24
+CHANCE (my whales of the next recording): table whales 336, found 73 (22%), of these as full whales 33; bearing within 3 deg 49%; range ratio 0.92, within 20% 14%; depth diff middle -86, |middle| 131 m, within 100 m 47%, r 0.13
+my full whales by group {'near': 6, 'pairs': 448, 'table': 93} not in the table {'near': 6, 'pairs': 298, 'table': 69}
+--- published table, sampled pair recordings, usual from whole table
+res: +0.46 (+0.25 to +0.64), 344 pairs on 45 days
+less: +0.32 (+0.08 to +0.57), 267 pairs on 38 days
+--- the same, only whales I found
+res: +0.43 (+0.24 to +0.59), 245 pairs on 40 days
+less: +0.33 (+0.08 to +0.54), 189 pairs on 33 days
+--- my whales alone, usual from my whales
+res: +0.20 (+0.06 to +0.35), 1008 pairs on 38 days
+less: +0.28 (+0.13 to +0.43), 663 pairs on 29 days
+--- my whales, usual from the table
+res: +0.25 (+0.10 to +0.43), 1008 pairs on 38 days
+less: +0.18 (+0.02 to +0.39), 760 pairs on 31 days
+--- table whales with my depth and place, usual from my whales
+res: +0.25 (+0.01 to +0.50), 243 pairs on 39 days
+less: +0.29 (+0.04 to +0.51), 151 pairs on 31 days
+
+######## second run
+sav505 turn: mirror -1, +139 deg, score 5.8 of 8 (mirror -1 alone 5.8)
+sav509 turn: mirror -1, +100 deg, score 76.3 of 103 (mirror -1 alone 76.3)
+sav510 turn: mirror -1, +94 deg, score 2.5 of 3 (mirror -1 alone 2.5)
+sav679 turn: mirror -1, -135 deg, score 27.8 of 34 (mirror -1 alone 27.8)
+wil379 turn: mirror -1, +171 deg, score 29.3 of 35 (mirror -1 alone 29.3)
+wil504 turn: mirror 1, -14 deg, score 54.6 of 66 (mirror -1 alone 14.1)
+wil511 turn: mirror -1, +83 deg, score 10.5 of 13 (mirror -1 alone 10.5)
+wil532 turn: mirror -1, +91 deg, score 61.1 of 74 (mirror -1 alone 61.1)
+ALL: table whales 336, found 304 (90%), of these as full whales 194; bearing within 3 deg 79%; range ratio 1.00, within 20% 87%; depth diff middle -0, |middle| 33 m, within 100 m 79%, r 0.68
+pairs: table whales 286, found 257 (90%), of these as full whales 168; bearing within 3 deg 79%; range ratio 1.00, within 20% 89%; depth diff middle -0, |middle| 30 m, within 100 m 81%, r 0.70
+table: table whales 50, found 47 (94%), of these as full whales 26; bearing within 3 deg 83%; range ratio 1.01, within 20% 79%; depth diff middle +3, |middle| 61 m, within 100 m 64%, r 0.59
+sav505: table whales 8, found 7 (88%), of these as full whales 3; bearing within 3 deg 71%; range ratio 0.98, within 20% 71%; depth diff middle +2, |middle| 72 m, within 100 m 71%, r 0.65
+sav509: table whales 103, found 89 (86%), of these as full whales 47; bearing within 3 deg 76%; range ratio 1.02, within 20% 81%; depth diff middle -6, |middle| 35 m, within 100 m 78%, r 0.78
+sav510: table whales 3, found 3 (100%), of these as full whales 1; bearing within 3 deg 67%; range ratio 0.69, within 20% 0%; depth diff middle -51, |middle| 153 m, within 100 m 33%, r -0.55
+sav679: table whales 34, found 26 (76%), of these as full whales 15; bearing within 3 deg 88%; range ratio 0.98, within 20% 88%; depth diff middle -2, |middle| 32 m, within 100 m 81%, r 0.57
+wil379: table whales 35, found 35 (100%), of these as full whales 17; bearing within 3 deg 74%; range ratio 1.02, within 20% 94%; depth diff middle -0, |middle| 50 m, within 100 m 71%, r 0.56
+wil504: table whales 66, found 63 (95%), of these as full whales 48; bearing within 3 deg 78%; range ratio 0.98, within 20% 90%; depth diff middle +3, |middle| 30 m, within 100 m 78%, r 0.52
+wil511: table whales 13, found 11 (85%), of these as full whales 8; bearing within 3 deg 82%; range ratio 0.95, within 20% 91%; depth diff middle -11, |middle| 20 m, within 100 m 82%, r 0.75
+wil532: table whales 74, found 70 (95%), of these as full whales 55; bearing within 3 deg 84%; range ratio 1.01, within 20% 93%; depth diff middle -1, |middle| 25 m, within 100 m 86%, r 0.51
+CHANCE (my whales of the next recording): table whales 336, found 68 (20%), of these as full whales 36; bearing within 3 deg 47%; range ratio 0.98, within 20% 22%; depth diff middle -64, |middle| 109 m, within 100 m 44%, r 0.14
+my full whales by group {'near': 12, 'pairs': 465, 'table': 91} not in the table {'near': 12, 'pairs': 297, 'table': 65}
+--- published table, sampled pair recordings, usual from whole table
+res: +0.46 (+0.25 to +0.64), 344 pairs on 45 days
+less: +0.32 (+0.08 to +0.57), 267 pairs on 38 days
+--- the same, only whales I found
+res: +0.43 (+0.25 to +0.58), 267 pairs on 44 days
+less: +0.32 (+0.09 to +0.53), 202 pairs on 36 days
+--- my whales alone, usual from my whales
+res: +0.20 (+0.08 to +0.35), 1038 pairs on 39 days
+less: +0.28 (+0.14 to +0.41), 773 pairs on 30 days
+--- my whales, usual from the table
+res: +0.28 (+0.14 to +0.44), 1038 pairs on 39 days
+less: +0.23 (+0.08 to +0.41), 754 pairs on 34 days
+--- table whales with my depth and place, usual from my whales
+res: +0.31 (+0.11 to +0.54), 263 pairs on 43 days
+less: +0.25 (+0.02 to +0.46), 175 pairs on 32 days
+
+######## extras
+sav505 bearing difference: middle +0.3, after taking it off within 3 deg 71%, within 5 100%
+sav509 bearing difference: middle -0.0, after taking it off within 3 deg 76%, within 5 93%
+sav510 bearing difference: middle +0.1, after taking it off within 3 deg 67%, within 5 100%
+sav679 bearing difference: middle +0.0, after taking it off within 3 deg 88%, within 5 96%
+wil379 bearing difference: middle +0.1, after taking it off within 3 deg 77%, within 5 91%
+wil504 bearing difference: middle -0.2, after taking it off within 3 deg 78%, within 5 95%
+wil511 bearing difference: middle +0.0, after taking it off within 3 deg 82%, within 5 100%
+wil532 bearing difference: middle +0.1, after taking it off within 3 deg 83%, within 5 96%
+all: within 3 deg after the turn is set to the middle: 79%, within 5: 95%
+  whales farther than 1.5 km 83% (n 137), nearer 76% (n 167)
+kind   another of mine within 8 deg  ...  table whale within 8 deg
+group                                ...
+near                              8  ...                         0
+pairs                            57  ...                       199
+table                            22  ...                        40
+
+[3 rows x 4 columns]
+                                  n   range  depth  misfit  elev
+kind
+another of mine within 8 deg  122.0  1517.7  252.9     1.7  10.7
+in table                      211.0  1306.1  274.2     1.4  10.7
+new direction                 129.5   966.1  242.4     1.2  15.6
+table whale within 8 deg      150.0  1481.7  261.9     1.7   8.8
+                              minutes  misfit_abs  rate
+kind
+another of mine within 8 deg     4.19        1.77  0.49
+in table                         4.78        1.45  0.67
+new direction                    3.50        1.27  0.60
+table whale within 8 deg         4.48        1.89  0.59
+table whales in the 70 recordings 286 ; my full whales a recording 6.642857142857143
+both depths from the table: +0.43 (+0.25 to +0.58)
+both depths mine: +0.32 (+0.14 to +0.54)
+one from the table, the other mine: +0.35 (+0.18 to +0.52)
+the same, free of independent errors (cov across / cov of the same whale): +0.53 (+0.30 to +0.75)
+shared spread in m: +67.65 (+47.02 to +88.86)
+covariance across programs / inside the table: +0.89 (+0.63 to +1.18)
+267 pairs 44 days; the same whale in the two programs, r of what is left 0.63 spread table 111 mine 123 difference 101 m
+
+######## repair
+my whales, second run, the 70 recordings
+   plan's frozen score: plain +0.20 (+0.08 to +0.35), 1038 pairs, 39 days | less strangers +0.28 (+0.14 to +0.41), 773 pairs, 30 days
+   page's definitions: 465 whales | plain +0.29 (+0.17 to +0.44), 1038 pairs, 39 days | less strangers +0.23 (+0.06 to +0.42), 906 pairs, 36 days | plain, every pair weighs the same +0.20 (+0.11 to +0.34), 1038 pairs, 39 days
+the table, the 70 recordings
+   plan's frozen score: plain +0.46 (+0.25 to +0.64), 344 pairs, 45 days | less strangers +0.32 (+0.08 to +0.57), 267 pairs, 38 days
+   page's definitions: 286 whales | plain +0.43 (+0.27 to +0.58), 344 pairs, 45 days | less strangers +0.37 (+0.18 to +0.54), 318 pairs, 43 days | plain, every pair weighs the same +0.39 (+0.23 to +0.56), 344 pairs, 45 days
+my whales with my own bearings, never turned to the table
+   plan's frozen score: plain +0.20 (+0.08 to +0.35), 1038 pairs, 39 days | less strangers +0.28 (+0.14 to +0.41), 773 pairs, 30 days
+   page's definitions: 465 whales | plain +0.27 (+0.16 to +0.42), 1038 pairs, 39 days | less strangers +0.30 (+0.17 to +0.47), 918 pairs, 35 days | plain, every pair weighs the same +0.20 (+0.11 to +0.34), 1038 pairs, 39 days
+
+whales at the three recorders whose vertical is more than 15 degrees from the mast 228
+without them, usual fitted again
+   plan's frozen score: plain +0.21 (+0.06 to +0.41), 621 pairs, 20 days | less strangers +0.26 (+0.11 to +0.42), 443 pairs, 12 days
+   page's definitions: 284 whales | plain +0.26 (+0.08 to +0.52), 621 pairs, 20 days | less strangers +0.30 (+0.14 to +0.52), 421 pairs, 16 days | plain, every pair weighs the same +0.17 (+0.05 to +0.42), 621 pairs, 20 days
+the table without them
+   plan's frozen score: plain +0.47 (+0.21 to +0.67), 237 pairs, 23 days | less strangers +0.29 (-0.01 to +0.58), 183 pairs, 19 days
+   page's definitions: 192 whales | plain +0.37 (+0.18 to +0.57), 237 pairs, 23 days | less strangers +0.27 (+0.03 to +0.48), 202 pairs, 22 days | plain, every pair weighs the same +0.37 (+0.16 to +0.58), 237 pairs, 23 days
+
+recordings with false whales 19
+their pairs left out, whales kept in "usual" and as strangers: 230 whales | plain +0.41 (+0.21 to +0.60), 533 pairs, 29 days | less strangers +0.42 (+0.25 to +0.58), 466 pairs, 26 days | plain, every pair weighs the same +0.32 (+0.15 to +0.50), 533 pairs, 29 days
+left out altogether
+   plan's frozen score: plain +0.28 (+0.08 to +0.46), 533 pairs, 29 days | less strangers +0.37 (+0.12 to +0.58), 368 pairs, 19 days
+   page's definitions: 230 whales | plain +0.35 (+0.14 to +0.55), 533 pairs, 29 days | less strangers +0.41 (+0.24 to +0.57), 466 pairs, 26 days | plain, every pair weighs the same +0.26 (+0.09 to +0.44), 533 pairs, 29 days
+the table, left out altogether
+   plan's frozen score: plain +0.50 (+0.22 to +0.71), 230 pairs, 35 days | less strangers +0.34 (+0.03 to +0.63), 182 pairs, 29 days
+   page's definitions: 196 whales | plain +0.51 (+0.30 to +0.67), 230 pairs, 35 days | less strangers +0.42 (+0.16 to +0.62), 208 pairs, 33 days | plain, every pair weighs the same +0.46 (+0.22 to +0.66), 230 pairs, 35 days
+my whales sav
+   plan's frozen score: plain +0.39 (+0.09 to +0.61), 240 pairs, 13 days | less strangers +0.36 (+0.06 to +0.63), 161 pairs, 6 days
+   page's definitions: 125 whales | plain +0.53 (+0.26 to +0.73), 240 pairs, 13 days | less strangers +0.60 (+0.45 to +0.75), 173 pairs, 10 days | plain, every pair weighs the same +0.46 (+0.21 to +0.67), 240 pairs, 13 days
+my whales wil
+   plan's frozen score: plain +0.11 (+0.01 to +0.25), 798 pairs, 26 days | less strangers +0.22 (+0.04 to +0.37), 612 pairs, 24 days
+   page's definitions: 340 whales | plain +0.20 (+0.09 to +0.36), 798 pairs, 26 days | less strangers +0.14 (-0.05 to +0.36), 733 pairs, 26 days | plain, every pair weighs the same +0.14 (+0.06 to +0.27), 798 pairs, 26 days
+
+the page's definitions, one change at a time
+   res page's weights +0.29 (+0.17 to +0.44), 1038 pairs | every pair the same weight +0.20 (+0.11 to +0.34), 1038 pairs
+   less page's weights +0.23 (+0.06 to +0.42), 906 pairs | every pair the same weight +0.16 (+0.01 to +0.34), 906 pairs
+
+strict matches 236 of them in the 70 recordings 203
+   table against mine, res: +0.40 (+0.25 to +0.55), 189 pairs
+   table against mine, less: +0.34 (+0.17 to +0.51), 163 pairs
+
+recorders with one table recording ['sav510'] , their whales 3
+
+######## falsecheck
+full whales by delay added (s) {0.0: 465, 4.3: 141, 6.9: 144}
+off         0.0  4.3  6.9
+deployment
+sav505        5    0    0
+sav509       92    8    6
+sav510        6    0    0
+sav679       22    0    0
+wil379       60   29   30
+wil504      106   12   14
+wil511       15    0    0
+wil532      159   92   94
+recordings with false whales 19 of 68 ; whales in them 235
+my whales, all: 465 whales | plain +0.29 (+0.17 to +0.44), 1038 pairs, 39 days | less strangers +0.23 (+0.06 to +0.42), 906 pairs, 36 days | plain, every pair weighs the same +0.20 (+0.11 to +0.34), 1038 pairs, 39 days
+my whales, recordings without false ones: 230 whales | plain +0.41 (+0.21 to +0.60), 533 pairs, 29 days | less strangers +0.42 (+0.25 to +0.58), 466 pairs, 26 days | plain, every pair weighs the same +0.32 (+0.15 to +0.50), 533 pairs, 29 days
+my whales, recordings with false ones: 235 whales | plain +0.19 (+0.07 to +0.41), 505 pairs, 14 days | less strangers +0.08 (-0.12 to +0.36), 440 pairs, 14 days | plain, every pair weighs the same +0.12 (+0.04 to +0.29), 505 pairs, 14 days
+table, recordings without false ones: 196 whales | plain +0.51 (+0.29 to +0.67), 230 pairs, 35 days | less strangers +0.41 (+0.15 to +0.61), 211 pairs, 33 days | plain, every pair weighs the same +0.47 (+0.22 to +0.66), 230 pairs, 35 days
+table, recordings with false ones: 90 whales | plain +0.31 (+0.09 to +0.58), 114 pairs, 14 days | less strangers +0.30 (+0.03 to +0.57), 107 pairs, 14 days | plain, every pair weighs the same +0.29 (+0.11 to +0.54), 114 pairs, 14 days
+my whales sav: 125 whales | plain +0.53 (+0.26 to +0.73), 240 pairs, 13 days | less strangers +0.60 (+0.45 to +0.75), 173 pairs, 10 days | plain, every pair weighs the same +0.46 (+0.21 to +0.67), 240 pairs, 13 days
+table sav: 127 whales | plain +0.52 (+0.27 to +0.71), 156 pairs, 15 days | less strangers +0.40 (+0.05 to +0.62), 138 pairs, 14 days | plain, every pair weighs the same +0.50 (+0.19 to +0.74), 156 pairs, 15 days
+my whales wil: 340 whales | plain +0.20 (+0.09 to +0.36), 798 pairs, 26 days | less strangers +0.14 (-0.05 to +0.36), 733 pairs, 26 days | plain, every pair weighs the same +0.14 (+0.06 to +0.27), 798 pairs, 26 days
+table wil: 159 whales | plain +0.37 (+0.17 to +0.59), 188 pairs, 30 days | less strangers +0.35 (+0.14 to +0.56), 180 pairs, 29 days | plain, every pair weighs the same +0.31 (+0.17 to +0.51), 188 pairs, 30 days
+
+######## firstscore
+first run: found 219 of 336 (65%); bearing within 3 deg 160, missed by 59 (73%); distance ratio median 0.99, within 20% 187, missed 32 (85%); depth median |difference| 40 m, within 100 m 180, missed 39 (82%)
+   by recorder {'sav505': '6/8', 'sav509': '54/103', 'sav510': '2/3', 'sav679': '3/34', 'wil379': '26/35', 'wil504': '55/66', 'wil511': '10/13', 'wil532': '63/74'}
+   first run, my whales: 448 whales | plain +0.21 (+0.07 to +0.39), 1008 pairs, 38 days | less strangers +0.16 (-0.01 to +0.37), 904 pairs, 35 days | plain, every pair weighs the same +0.15 (+0.03 to +0.33), 1008 pairs, 38 days
+second run: found 236 of 336 (70%); bearing within 3 deg 177, missed by 59 (75%); distance ratio median 1.01, within 20% 211, missed 25 (89%); depth median |difference| 26 m, within 100 m 201, missed 35 (85%)
+   by recorder {'sav505': '5/8', 'sav509': '53/103', 'sav510': '2/3', 'sav679': '18/34', 'wil379': '25/35', 'wil504': '58/66', 'wil511': '11/13', 'wil532': '64/74'}
+   second run, my whales: 465 whales | plain +0.29 (+0.17 to +0.44), 1038 pairs, 39 days | less strangers +0.23 (+0.06 to +0.42), 906 pairs, 36 days | plain, every pair weighs the same +0.20 (+0.11 to +0.34), 1038 pairs, 39 days
+
+######## strict
+plan's rule (nearest in distance), all my tracks: found 298 of 336 (89%), by chance 19%; bearing within 3 deg 72%, within 5 93%; distance ratio 1.00, within 20% 88%; depth middle difference 33 m, within 100 m 78%, 150 m 88%
+plan's rule, full whales only: found 236 of 336 (70%), by chance 14%; bearing within 3 deg 75%, within 5 94%; distance ratio 1.01, within 20% 89%; depth middle difference 26 m, within 100 m 85%, 150 m 94%
+   by recorder {'sav505': '5/8', 'sav509': '53/103', 'sav510': '2/3', 'sav679': '18/34', 'wil379': '25/35', 'wil504': '58/66', 'wil511': '11/13', 'wil532': '64/74'}
+bearing and echo delay, all my tracks: found 242 of 336 (72%), by chance 4%; bearing within 3 deg 80%, within 5 95%; distance ratio 1.01, within 20% 89%; depth middle difference 19 m, within 100 m 95%, 150 m 99%
+bearing and echo delay, full whales only: found 189 of 336 (56%), by chance 3%; bearing within 3 deg 80%, within 5 95%; distance ratio 1.01, within 20% 88%; depth middle difference 18 m, within 100 m 96%, 150 m 98%
+
+######## unmatched
+recordings of the table: 465 full whales of mine, 203 with a strict partner, 262 without; of these 152 have a table whale within 6 degrees, 110 have none
+scored groups: {'pairs': 465}

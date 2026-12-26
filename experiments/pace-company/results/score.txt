@@ -1,0 +1,4 @@
+MAIN two clicks apart or more: 170 pairs, middle K +0.30, link +0.306, dealt +0.009 (95% up to +0.161), one-sided p 0.0003
+the same, difference in clicks held fixed: 170 pairs, middle K +0.30, link +0.290, dealt -0.003 (95% up to +0.149), one-sided p 0.0006
+all pairs: 342 pairs, middle K +0.29, link +0.241, dealt +0.006 (95% up to +0.124), one-sided p 0.0002
+less than two clicks apart: 172 pairs, middle K +0.28, link +0.154, dealt -0.002 (95% up to +0.147), one-sided p 0.0434

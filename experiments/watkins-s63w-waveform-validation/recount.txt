@@ -1,0 +1,256 @@
+==========================================================================
+BLIND INDEPENDENT RECOUNT: Watkins S63W 4-Channel Waveform Validation
+==========================================================================
+role=scoring, groups=23, verified_flacs=92/92 (SHA-256 PASS), workers=2
+total_duration=49.39 min, total_pairs=46, trusted_pairs=20
+
+==========================================================================
+TRUST GATE TABLE (all pairs, unchanged V0_base)
+==========================================================================
+gid      date        pair trusted given   shifted ref inf tr   N_dom  N_opp g50
+s84016a  20-Mar-1984 1-2  yes      0.2500  0.0000   1   1   11     18     0    4
+s84016a  20-Mar-1984 3-4  yes      0.1838  0.0000   0   0   13     68     0    3
+s84016b  20-Mar-1984 1-2  yes      0.4266  0.0033   0   0   15     49     1    5
+s84016b  20-Mar-1984 3-4  yes      0.1738  0.0081   1   1   13     47     0    2
+s84018a  21-Mar-1984 1-2  no       0.0208  0.0000   0   0    8      0     0    0
+s84018a  21-Mar-1984 3-4  no       0.0428  0.0000   0   0   16      1     0    0
+s84018b  21-Mar-1984 1-2  no       0.0237  0.0000   0   0   11     12     0    2
+s84018b  21-Mar-1984 3-4  no       0.0422  0.0000   0   0   13     20     0    1
+s90043a  15-Oct-1990 1-2  yes      0.2491  0.0016   1   1  107    409    24   17
+s90043a  15-Oct-1990 3-4  yes      0.2843  0.0102   0   0  234   1511    54   58
+s90046a  19-Oct-1990 1-2  yes      0.1748  0.0141   1   1   13     30     1    2
+s90046a  19-Oct-1990 3-4  no       0.0725  0.0000   0   0    3      5     0    1
+s90046b  19-Oct-1990 1-2  no       0.0091  0.0000   0   0    1      0     0    0
+s90046b  19-Oct-1990 3-4  no       0.0160  0.0000   1   0    2      0     0    0
+s90046c  19-Oct-1990 1-2  yes      0.5155  0.1628   1   1   83    479    29   15
+s90046c  19-Oct-1990 3-4  yes      0.4130  0.0063   0   0   44    147     5    5
+s90046d  19-Oct-1990 1-2  yes      0.3456  0.0407   0   0  174    733    46   13
+s90046d  19-Oct-1990 3-4  yes      0.5484  0.0134   1   1  113    529    49   12
+s90046e  19-Oct-1990 1-2  yes      0.6452  0.0752   1   1  149    826    75   21
+s90046e  19-Oct-1990 3-4  no       0.5686  0.2253   0   0  275   1623   141   57
+s90046f  19-Oct-1990 1-2  no       0.7234  0.4216   0   0  418   3168   268   99
+s90046f  19-Oct-1990 3-4  yes      0.7055  0.1330   1   1  161   1491   116   34
+s90065a  22-Oct-1990 1-2  yes      0.4292  0.0067   1   1   19    128    12    3
+s90065a  22-Oct-1990 3-4  yes      0.5464  0.0291   1   1   98   1240    39   57
+s90065b  22-Oct-1990 1-2  yes      0.2190  0.0000   0   0    8      5     1    1
+s90065b  22-Oct-1990 3-4  yes      0.1482  0.0000   1   1    7      2     0    0
+s90065c  22-Oct-1990 1-2  yes      0.1627  0.0000   1   1   13     12     0    0
+s90065c  22-Oct-1990 3-4  no       0.0586  0.0000   0   0    9     16     0    1
+s90065d  22-Oct-1990 1-2  no       0.0428  0.0000   0   0    5      0     0    0
+s90065d  22-Oct-1990 3-4  no       0.0444  0.0000   1   0    1      0     0    0
+s90065e  22-Oct-1990 1-2  no       0.0257  0.0086   0   0    4      7     0    1
+s90065e  22-Oct-1990 3-4  no       0.1994  0.2849   1   1  101    839    52   50
+s90065f  22-Oct-1990 1-2  yes      0.2529  0.0000   0   0    9     19     3    1
+s90065f  22-Oct-1990 3-4  no       0.0000  0.0000   1   0    0      0     0    0
+s90065g  22-Oct-1990 1-2  yes      0.2927  0.0000   1   1   10      6     1    0
+s90065g  22-Oct-1990 3-4  no       0.0315  0.0000   0   0    3      0     0    0
+s95001a  27-Apr-1995 1-2  no       0.0000  0.0000   0   0    0      0     0    0
+s95001a  27-Apr-1995 3-4  no       0.0000  0.0000   0   0    0      0     0    0
+s95001b  27-Apr-1995 1-2  no       0.0000  0.0000   0   0    0      0     0    0
+s95001b  27-Apr-1995 3-4  no       0.0000  0.0000   0   0    0      0     0    0
+s95001c  27-Apr-1995 1-2  no       0.0000  0.0000   1   0    0      0     0    0
+s95001c  27-Apr-1995 3-4  no       0.0000  0.0000   1   0    0      0     0    0
+s95001d  27-Apr-1995 1-2  no       0.0000  0.0000   0   0    0      0     0    0
+s95001d  27-Apr-1995 3-4  no       0.0000  0.0000   0   0    0      0     0    0
+s95001e  27-Apr-1995 1-2  no       0.0000  0.0000   0   0    0      0     0    0
+s95001e  27-Apr-1995 3-4  no       0.0000  0.0000   0   0    0      0     0    0
+
+==========================================================================
+PART 1: PHYSICAL 4-CHANNEL VALIDATION OF T-2952
+==========================================================================
+
+--- Part 1 Stratum: Primary (trusted=yes) (pairs=20, tracks=1294) ---
+  ref_match(all): 20/20 (100.0%) | ref_match(N_dom>=10): 17/17 (100.0%)
+  N_dom=7749, N_opp=456, R_asym=16.99x | N_ctrl=786.7, R_ctrl=9.85x
+  g50=253/1294 (19.6%) | opp_g50=2 | trev_g50=1 | louder_50=78/253 (30.8%)
+  D/F/U (N=253, D+F+U=253): D=46 (18.2% of all, 22.8% of 202 sym-elig), F=10 (4.0%), U=197 (77.9%), bounded FDP=[4.0%, 81.8%]
+  placebo_plus=0/253 (0.0%) | zero_shift=2/253 (0.8%) | D_top1=9 vs placebo_top1=0
+  non-ref mechanism (n=253): pre_pulse=18 (7.1%), post_p1=125 (49.4%), ref_only_multipath=110 (43.5%)
+  real distinct-3D non-g50 2-whale control (n=2680): D=38 (1.4%), F=84 (3.1%), U=2558 (95.4%), pl+=0
+  all overlapping non-g50 pairs (n=3608): D=64 (1.8%), F=85 (2.4%), U=3459 (95.9%), pl+=0
+  net (D - pl+)/N: pooled=+18.2 pp, date-equal=+24.6 pp (dates D>pl+: 4/4), LODO date-equal=[+16.1, +29.0] pp, LODO pooled=[+16.3, +20.4] pp
+  per-date breakdown:
+    15-Oct-1990: pairs=2, tracks=341, g50=75, D=16, F=6, U=53, pl+=0, net=+21.3 pp
+    19-Oct-1990: pairs=7, tracks=737, g50=102, D=16, F=0, U=86, pl+=0, net=+15.7 pp
+    20-Mar-1984: pairs=4, tracks=52, g50=14, D=7, F=3, U=4, pl+=0, net=+50.0 pp
+    22-Oct-1990: pairs=7, tracks=164, g50=62, D=7, F=1, U=54, pl+=0, net=+11.3 pp
+
+--- Part 1 Stratum: Sensitivity 1 (all pairs) (pairs=46, tracks=2164) ---
+  ref_match(all): 41/46 (89.1%) | ref_match(N_dom>=10): 23/23 (100.0%)
+  N_dom=13440, N_opp=917, R_asym=14.66x | N_ctrl=1302.3, R_ctrl=10.32x
+  g50=465/2164 (21.5%) | opp_g50=3 | trev_g50=3 | louder_50=141/465 (30.3%)
+  D/F/U (N=465, D+F+U=465): D=60 (12.9% of all, 19.6% of 306 sym-elig), F=13 (2.8%), U=392 (84.3%), bounded FDP=[2.8%, 87.1%]
+  placebo_plus=0/465 (0.0%) | zero_shift=2/465 (0.4%) | D_top1=14 vs placebo_top1=0
+  non-ref mechanism (n=465): pre_pulse=45 (9.7%), post_p1=178 (38.3%), ref_only_multipath=242 (52.0%)
+  real distinct-3D non-g50 2-whale control (n=5107): D=70 (1.4%), F=86 (1.7%), U=4951 (96.9%), pl+=0
+  all overlapping non-g50 pairs (n=7630): D=126 (1.7%), F=87 (1.1%), U=7417 (97.2%), pl+=0
+  net (D - pl+)/N: pooled=+12.9 pp, date-equal=+24.4 pp (dates D>pl+: 5/5), LODO date-equal=[+18.0, +29.0] pp, LODO pooled=[+11.3, +15.1] pp
+  per-date breakdown:
+    15-Oct-1990: pairs=2, tracks=341, g50=75, D=16, F=6, U=53, pl+=0, net=+21.3 pp
+    19-Oct-1990: pairs=12, tracks=1436, g50=259, D=29, F=0, U=230, pl+=0, net=+11.2 pp
+    20-Mar-1984: pairs=4, tracks=52, g50=14, D=7, F=3, U=4, pl+=0, net=+50.0 pp
+    21-Mar-1984: pairs=4, tracks=48, g50=3, D=1, F=2, U=0, pl+=0, net=+33.3 pp
+    22-Oct-1990: pairs=14, tracks=287, g50=114, D=7, F=2, U=105, pl+=0, net=+6.1 pp
+    27-Apr-1995: pairs=10, tracks=0, g50=0, D=0, F=0, U=0, pl+=0, net=n/a
+
+--- Part 1 Stratum: Sensitivity 2 (4 new dates disjoint from #2762, trusted=yes) (pairs=16, tracks=1242) ---
+  ref_match(all): 16/16 (100.0%) | ref_match(N_dom>=10): 13/13 (100.0%)
+  N_dom=7567, N_opp=455, R_asym=16.63x | N_ctrl=776.7, R_ctrl=9.74x
+  g50=239/1242 (19.2%) | opp_g50=2 | trev_g50=1 | louder_50=71/239 (29.7%)
+  D/F/U (N=239, D+F+U=239): D=39 (16.3% of all, 20.6% of 189 sym-elig), F=7 (2.9%), U=193 (80.8%), bounded FDP=[2.9%, 83.7%]
+  placebo_plus=0/239 (0.0%) | zero_shift=2/239 (0.8%) | D_top1=4 vs placebo_top1=0
+  non-ref mechanism (n=239): pre_pulse=18 (7.5%), post_p1=116 (48.5%), ref_only_multipath=105 (43.9%)
+  real distinct-3D non-g50 2-whale control (n=2659): D=36 (1.4%), F=71 (2.7%), U=2552 (96.0%), pl+=0
+  all overlapping non-g50 pairs (n=3582): D=60 (1.7%), F=72 (2.0%), U=3450 (96.3%), pl+=0
+  net (D - pl+)/N: pooled=+16.3 pp, date-equal=+16.1 pp (dates D>pl+: 3/3), LODO date-equal=[+13.5, +18.5] pp, LODO pooled=[+14.0, +18.1] pp
+  per-date breakdown:
+    15-Oct-1990: pairs=2, tracks=341, g50=75, D=16, F=6, U=53, pl+=0, net=+21.3 pp
+    19-Oct-1990: pairs=7, tracks=737, g50=102, D=16, F=0, U=86, pl+=0, net=+15.7 pp
+    22-Oct-1990: pairs=7, tracks=164, g50=62, D=7, F=1, U=54, pl+=0, net=+11.3 pp
+
+--- Part 1 Stratum: Sensitivity 3 (excluding 27-Apr-1995, trusted=yes) (pairs=20, tracks=1294) ---
+  ref_match(all): 20/20 (100.0%) | ref_match(N_dom>=10): 17/17 (100.0%)
+  N_dom=7749, N_opp=456, R_asym=16.99x | N_ctrl=786.7, R_ctrl=9.85x
+  g50=253/1294 (19.6%) | opp_g50=2 | trev_g50=1 | louder_50=78/253 (30.8%)
+  D/F/U (N=253, D+F+U=253): D=46 (18.2% of all, 22.8% of 202 sym-elig), F=10 (4.0%), U=197 (77.9%), bounded FDP=[4.0%, 81.8%]
+  placebo_plus=0/253 (0.0%) | zero_shift=2/253 (0.8%) | D_top1=9 vs placebo_top1=0
+  non-ref mechanism (n=253): pre_pulse=18 (7.1%), post_p1=125 (49.4%), ref_only_multipath=110 (43.5%)
+  real distinct-3D non-g50 2-whale control (n=2680): D=38 (1.4%), F=84 (3.1%), U=2558 (95.4%), pl+=0
+  all overlapping non-g50 pairs (n=3608): D=64 (1.8%), F=85 (2.4%), U=3459 (95.9%), pl+=0
+  net (D - pl+)/N: pooled=+18.2 pp, date-equal=+24.6 pp (dates D>pl+: 4/4), LODO date-equal=[+16.1, +29.0] pp, LODO pooled=[+16.3, +20.4] pp
+  per-date breakdown:
+    15-Oct-1990: pairs=2, tracks=341, g50=75, D=16, F=6, U=53, pl+=0, net=+21.3 pp
+    19-Oct-1990: pairs=7, tracks=737, g50=102, D=16, F=0, U=86, pl+=0, net=+15.7 pp
+    20-Mar-1984: pairs=4, tracks=52, g50=14, D=7, F=3, U=4, pl+=0, net=+50.0 pp
+    22-Oct-1990: pairs=7, tracks=164, g50=62, D=7, F=1, U=54, pl+=0, net=+11.3 pp
+
+--- 4-Channel Adversarial Control: S2b_u_collide_4ch ---
+  groups=12, planted_W2=172, W2_flagged_g50=67, D=0 (0.00%), F=67 (100.00%), U=0 (0.00%), pl+=0
+
+==========================================================================
+PART 2: FIXED INDEPENDENT CROSS-PAIR CATALOG (Primary trusted=yes)
+==========================================================================
+catalog_events=155, dual_source_pairs=62
+variant        cov_pool cov_deq  exc_pool exc_deq  dual_pl  dual_dq  g50_res
+V0_base          36.13%   41.98%   503.87   497.40   12.90%   17.42%  253/1294
+V1_u_earlier     35.48%   41.63%   372.90   351.38   12.90%   17.42%    0/1039
+V1_u_louder      34.84%   40.24%   403.23   384.02   12.90%   17.42%   74/1090
+V1_u_waveform    35.48%   41.63%   373.55   351.96   12.90%   17.42%    0/1043
+V2_echo_noamp    35.48%   41.63%   416.77   390.97   12.90%   17.42%  117/1124
+V3_uwave_echo    35.48%   41.63%   357.42   334.25   12.90%   17.42%    0/1007
+V4_refract12     25.81%   27.49%   218.06   206.13    4.84%    9.09%   16/604
+
+  V3_uwave_echo vs V0_base: cov_drop pooled=+0.65 pp, deq=+0.35 pp | exc/100 reduction pooled=29.1%, deq=32.8%
+  [Sensitivity 1 (all pairs), n_ev=214]: V0 cov=38.3% (deq 47.0%), exc/100=659.3 (deq 483.9) -> V3 cov=37.9% (deq 46.7%), exc/100=482.2 (deq 340.6, red 26.9% pool / 29.6% deq), g50_res=0/1659
+  [Sensitivity 2 (4 new dates, trusted=yes), n_ev=137]: V0 cov=33.6% (deq 37.5%), exc/100=543.8 (deq 596.5) -> V3 cov=32.8% (deq 37.0%), exc/100=389.1 (deq 406.8, red 28.5% pool / 31.8% deq), g50_res=0/970
+  [Sensitivity 3 (excl 27-Apr-1995, trusted=yes), n_ev=155]: V0 cov=36.1% (deq 42.0%), exc/100=503.9 (deq 497.4) -> V3 cov=35.5% (deq 41.6%), exc/100=357.4 (deq 334.3, red 29.1% pool / 32.8% deq), g50_res=0/1007
+
+==========================================================================
+PART 3: CONTROLLED 1-TO-1 SYNTHETIC BENCHMARK
+==========================================================================
+trusted_template_groups=12
+
+  Scenario: S0_bg_only (planted=271)
+    variant        matched    recall   d_rec_pp  excess  exc_red
+    V0_base           0/271      0.00%    +0.00       0     +0.0%
+    V1_u_earlier      0/271      0.00%    +0.00       0     +0.0%
+    V1_u_louder       0/271      0.00%    +0.00       0     +0.0%
+    V1_u_waveform     0/271      0.00%    +0.00       0     +0.0%
+    V2_echo_noamp     0/271      0.00%    +0.00       0     +0.0%
+    V3_uwave_echo     0/271      0.00%    +0.00       0     +0.0%
+    V4_refract12      0/271      0.00%    +0.00       0     +0.0%
+
+  Scenario: S1a_p1_louder (planted=237)
+    variant        matched    recall   d_rec_pp  excess  exc_red
+    V0_base         219/237     92.41%    +0.00     211     +0.0%
+    V1_u_earlier     51/237     21.52%   -70.89     207     +1.9%
+    V1_u_louder     219/237     92.41%    +0.00      52    +75.4%
+    V1_u_waveform   215/237     90.72%    -1.69      46    +78.2%
+    V2_echo_noamp    75/237     31.65%   -60.76     201     +4.7%
+    V3_uwave_echo   215/237     90.72%    -1.69      38    +82.0%
+    V4_refract12    221/237     93.25%    +0.84      16    +92.4%
+
+  Scenario: S1b_p0_louder (planted=230)
+    variant        matched    recall   d_rec_pp  excess  exc_red
+    V0_base         206/230     89.57%    +0.00      57     +0.0%
+    V1_u_earlier    204/230     88.70%    -0.87      47    +17.5%
+    V1_u_louder     205/230     89.13%    -0.43      46    +19.3%
+    V1_u_waveform   204/230     88.70%    -0.87      47    +17.5%
+    V2_echo_noamp   206/230     89.57%    +0.00      51    +10.5%
+    V3_uwave_echo   204/230     88.70%    -0.87      44    +22.8%
+    V4_refract12    214/230     93.04%    +3.48      15    +73.7%
+
+  Scenario: S1c_ref_echo (planted=245)
+    variant        matched    recall   d_rec_pp  excess  exc_red
+    V0_base         220/245     89.80%    +0.00     151     +0.0%
+    V1_u_earlier    219/245     89.39%    -0.41      18    +88.1%
+    V1_u_louder     115/245     46.94%   -42.86     137     +9.3%
+    V1_u_waveform   219/245     89.39%    -0.41      18    +88.1%
+    V2_echo_noamp   220/245     89.80%    +0.00      43    +71.5%
+    V3_uwave_echo   219/245     89.39%    -0.41      18    +88.1%
+    V4_refract12    157/245     64.08%   -25.71     128    +15.2%
+
+  Scenario: S1d_2ch_echo (planted=251)
+    variant        matched    recall   d_rec_pp  excess  exc_red
+    V0_base         194/251     77.29%    +0.00     181     +0.0%
+    V1_u_earlier    192/251     76.49%    -0.80      70    +61.3%
+    V1_u_louder     104/251     41.43%   -35.86     163     +9.9%
+    V1_u_waveform   192/251     76.49%    -0.80      70    +61.3%
+    V2_echo_noamp   194/251     77.29%    +0.00      80    +55.8%
+    V3_uwave_echo   192/251     76.49%    -0.80      61    +66.3%
+    V4_refract12    137/251     54.58%   -22.71     142    +21.5%
+
+  Scenario: S2_close_2w (planted=542)
+    variant        matched    recall   d_rec_pp  excess  exc_red
+    V0_base         519/542     95.76%    +0.00       5     +0.0%
+    V1_u_earlier    513/542     94.65%    -1.11       4    +20.0%
+    V1_u_louder     519/542     95.76%    +0.00       4    +20.0%
+    V1_u_waveform   513/542     94.65%    -1.11       4    +20.0%
+    V2_echo_noamp   519/542     95.76%    +0.00       5     +0.0%
+    V3_uwave_echo   513/542     94.65%    -1.11       4    +20.0%
+    V4_refract12    331/542     61.07%   -34.69       3    +40.0%
+
+  Scenario: S2b_u_collide_2w (planted=340)
+    variant        matched    recall   d_rec_pp  excess  exc_red
+    V0_base         332/340     97.65%    +0.00       4     +0.0%
+    V1_u_earlier    330/340     97.06%    -0.59       2    +50.0%
+    V1_u_louder     332/340     97.65%    +0.00       1    +75.0%
+    V1_u_waveform   330/340     97.06%    -0.59       2    +50.0%
+    V2_echo_noamp   332/340     97.65%    +0.00       4     +0.0%
+    V3_uwave_echo   330/340     97.06%    -0.59       2    +50.0%
+    V4_refract12    336/340     98.82%    +1.18       0   +100.0%
+
+  Scenario: S3_mixed_2w (planted=542)
+    variant        matched    recall   d_rec_pp  excess  exc_red
+    V0_base         476/542     87.82%    +0.00     297     +0.0%
+    V1_u_earlier    306/542     56.46%   -31.37     269     +9.4%
+    V1_u_louder     464/542     85.61%    -2.21     115    +61.3%
+    V1_u_waveform   458/542     84.50%    -3.32     121    +59.3%
+    V2_echo_noamp   339/542     62.55%   -25.28     272     +8.4%
+    V3_uwave_echo   458/542     84.50%    -3.32     103    +65.3%
+    V4_refract12    498/542     91.88%    +4.06      27    +90.9%
+
+==========================================================================
+PRE-REGISTERED VERDICTS (plan.md Section 5)
+==========================================================================
+
+Claim 1 (Physical 4-Channel Validation of T-2952): FAIL
+  [PASS] 1. ref_match(N_dom>=10) >= 90.0% -> 100.0%
+  [PASS] 2. R_asym >= 5.0 AND R_ctrl >= 3.0 -> R_asym=16.99x, R_ctrl=9.85x
+  [FAIL] 3. (D - pl+)/N >= 35.0 pp (both deq & pooled) -> deq=+24.6 pp, pooled=+18.2 pp
+  [PASS] 4. placebo_plus / N <= 5.0% -> 0.00%
+  [PASS] 5. S2b_u_collide_4ch false-D <= 5.0% -> 0.00%
+  [PASS] 6. dates(D > pl+) >= ceil(0.75*4)=3 -> 4/4
+
+Claim 2 (Confirmatory Separator Fix V3_uwave_echo vs V0_base): FAIL
+  [FAIL] 1. Part 2 cov_drop <= 3.0 pp AND exc_red >= 35.0% (both deq & pooled) -> cov_drop=+0.65/+0.35 pp, exc_red=29.1/32.8%
+  [PASS] 2. Part 3 S0_bg_only recall <= 0.5% AND excess <= 2 -> recall=0.00%, excess=0
+  [PASS] 3a. S1a_p1_louder rec_drop <= 3.0 pp AND exc_red >= 60.0% -> rec_drop=+1.69 pp, exc_red=82.0%
+  [PASS] 3b. S1c_ref_echo rec_drop <= 3.0 pp AND exc_red >= 75.0% -> rec_drop=+0.41 pp, exc_red=88.1%
+  [PASS] 3c. S1d_2ch_echo rec_drop <= 3.0 pp AND exc_red >= 35.0% -> rec_drop=+0.80 pp, exc_red=66.3%
+  [PASS] 3d. S3_mixed_2w rec_drop <= 4.0 pp AND exc_red >= 50.0% -> rec_drop=+3.32 pp, exc_red=65.3%
+  [PASS] 4a. S2_close_2w rec_drop <= 4.0 pp -> rec_drop=+1.11 pp
+  [PASS] 4b. S2b_u_collide_2w rec_drop <= 3.0 pp -> rec_drop=+0.59 pp
+  [DIAG] Negative control V4_refract12 on S2_close_2w: rec_drop=+34.69 pp (expected >= 15 pp)
+
+Elapsed: 578.8 s
