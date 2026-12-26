@@ -1,4 +1,4 @@
-# Per-PR ledger fragment pilot, PR audit, and read-only conflict preflight
+# Per-PR ledger fragment pilot, PR audit, conflict preflight and resolver
 
 T-1292 · [#1292](https://github.com/DenisSergeevitch/whales2human/pull/1292) · T-1379 · [#1379](https://github.com/DenisSergeevitch/whales2human/pull/1379) · Addresses [#434](https://github.com/DenisSergeevitch/whales2human/issues/434) · @lebedevilya with Antigravity · 2026-12-22
 
@@ -8,7 +8,7 @@ Every research PR currently appends to `DISCOVERY_REVIEWS.md`, `LOG.md`, `SOURCE
 
 ## Pilot design (opt-in, zero breaking changes)
 
-`tools/ledger_pilot.py` uses Python 3.11+ standard library only and provides three workflows:
+`tools/ledger_pilot.py` uses Python 3.11+ standard library only and provides five workflows:
 
 1. **One file per PR (`records/{reviews,log,sources,failed,experiments}/<PR>.md`) + deterministic rebuild (`build`):**
    - `validate` checks filename (`<PR>.md`), `YYYY-MM-DD` date, matching `#<PR>` / `/pull/<PR>` link, `@owner` handle, `## ` section heading for `experiments`, and exact table column counts (**8 columns** for `LOG.md` `## Contributions`, **4 columns** for `SOURCES.md` `## Use log`, **3 columns** for `theories/failed/README.md`).
@@ -24,12 +24,17 @@ Every research PR currently appends to `DISCOVERY_REVIEWS.md`, `LOG.md`, `SOURCE
    - With `--base <ref>`, also verifies every relative local Markdown link in non-ledger `.md` files changed by the branch.
 4. **Read-only repo-wide table check (`check-tables [--only FILTER]`):**
    - Audits every pipe block and data row across all 5 shared ledger/index files (`discoveries/README.md` 4 cols, `theories/current/README.md` 2 cols, `theories/failed/README.md` 3 cols, `LOG.md` `## Open tracks` 4 cols and `## Contributions` 8 cols, `SOURCES.md` `## Use log` 4 cols) for detached blocks and wrong column widths.
+5. **Combine added lines in a conflicted merge (`resolve`):**
+   - Run `python3 -I tools/ledger_pilot.py resolve` after `git merge origin/main` stops on conflicts in `DISCOVERY_REVIEWS.md`, `LOG.md`, `SOURCES.md`, `experiments/README.md`, `theories/current/README.md` or `theories/failed/README.md`. It rebuilds each file from the three versions in the git index, so hand edits made to a conflicted file since the merge stopped are overwritten.
+   - Where the sides conflict it keeps the incoming lines first, then the branch's, so new rows follow those already on `main`. It stages the files and never commits. Review the staged result before committing.
+   - It refuses and changes nothing if no merge is in progress, any other file conflicts, a side changed or removed existing lines in a conflicting region, both sides added or edited the entry for the same PR, track or `## ` heading, or joining the two would detach a table row or move text under a new heading.
+   - It does not judge content. Two entries that contradict each other are both kept.
 
 ## Who runs `build` and when (and current status)
 
 - **Contributors never run `build` or commit compiled ledger outputs on PR branches.** Committing compiled outputs on PR branches would reintroduce the exact same append-only merge conflicts. Under the pilot, a contributor would only add/update `records/{reviews,log,sources,failed,experiments}/<PR>.md` and run `validate` (plus `preflight`).
 - **The maintainer (or a post-merge workflow on `main`) runs `build` on `main` after merging a PR**, committing the regenerated combined blocks once on `main` so readers always have a single authoritative combined history.
-- **Current status:** Until the maintainer updates `AGENTS.md` to adopt this pilot, a fragment file alone does **not** meet the current three-record merge requirement in `AGENTS.md`. Meanwhile, `preflight`, `audit`, and `check-tables` work immediately as read-only checks on the current workflow.
+- **Current status:** Until the maintainer updates `AGENTS.md` to adopt this pilot, a fragment file alone does **not** meet the current three-record merge requirement in `AGENTS.md`. Meanwhile, `preflight`, `audit`, and `check-tables` work immediately as read-only checks on the current workflow, and `resolve` works on any conflicted merge.
 
 ## Check from the repository root
 
