@@ -2688,6 +2688,15 @@ Expect [the season counts](gulf-codas-minutes.csv), [the hours](gulf-codas-hours
 | [gulf-codas-second.csv](gulf-codas-second.csv) | the 740 cards of the second look | what it shows, call, and how many of its two judges said yes |
 | [gulf-codas-7july.csv](gulf-codas-7july.csv) | the development day | as the table |
 
+### T-1765 hourly file-edge confirmation · [#2024](https://github.com/DenisSergeevitch/whales2human/pull/2024)
+
+Exploratory reanalysis of the already judged second-look cards in [T-1765](../theories/current/gulf-codas.md). Inputs are `gulf-codas-second.csv` and `gulf-codas-hours.csv` from [SRHGOM](../SOURCES.md#srhgom-gulf-rockhopper-recordings); hashes and the frozen cutoffs are in [the plan](gulf-boundary-plan.md). No audio is needed. The score compares two-judge acceptance of calls starting 50–120 s or 3480–3600 s from file start against starts 120–3480 s, within the same hour; the first 50 s are excluded. Expect 438 cards, 45 near edge, 393 interior, 14 paired hours; 19/45 vs 71/393 confirmed, equal-hour difference +0.055, encounter-bootstrap 95% −0.062 to +0.201, `INCONCLUSIVE`. The corrected bootstrap keeps every repeated draw of an encounter. The report gives the post-score check without the 28 June 10:49 UTC file.
+
+```sh
+python -I experiments/gulf_boundary.py --cards experiments/gulf-codas-second.csv --hours experiments/gulf-codas-hours.csv
+python -I experiments/gulf_boundary_check.py --cards experiments/gulf-codas-second.csv --hours experiments/gulf-codas-hours.csv
+```
+
 ## Gulf coda motif and judge agreement
 
 [T-1765 follow-up · #2016](../theories/current/gulf-motif-agreement.md) · Frozen plan [gulf-motif-agreement-plan.md](gulf-motif-agreement-plan.md). Replays the judged four-click motif comparison from the two published tables; no sound or extra package is needed.
