@@ -46,6 +46,17 @@ The extra ending windows were less reliable. On 23 May, 56 of 105 returns got a 
 
 We also removed the supplied A boundaries, starting a new series only after a gap over 750 ms, following the internal-gap check in [#124](../current/reply-gap.md). The 1,306 May A clicks formed 221 groups instead of 241 rows. After refitting, gains against the model's own baseline were +0.002552 and +0.003252. We still needed the A clicks selected by the annotators and the B waits.
 
+## Were the two tests scoring different starts?
+
+We checked this after seeing the results. Keep the 17 clips in the fixed-clock test and drop sw140b 27 and sw143a 8 from the ranking, retaining the original duplicate flags and coefficients. Match targets by worksheet and row. Both days still pass the conditional comparisons, so the two extra clips alone cannot explain the split verdict.
+
+| Date | Ranked starts | Starts on eligible ticks | In both | In both with extra A clicks available to the ranking |
+|---|---:|---:|---:|---:|
+| 20 May | 105 | 107 | 96 | 7 |
+| 23 May | 86 | 69 | 69 | 9 |
+
+In these same clips the ranking gains over its own baseline are +0.011170 and +0.002248 nats. The ranking can look up to the return itself. The other model stops reading A 20 ms before the tick begins. For the common starts, the median extra history is 115.4 ms and 98.9 ms respectively. In 16/165 cases at least one more marked A click falls in the difference. Even without a further click the wait gets longer. **On 23 May every positive tick's start also enters the ranking.** The ranking still has 17 additional starts and a different denominator. This [row-level check](../../experiments/when-done/alignment-plan.md) cannot attribute the difference in scores to any single cause.
+
 ## What five possible omissions change
 
 We rebuilt [#1647's search](../current/missing-codas.md) from the sound using [#2015's recovery code](../../experiments/early-arrival/pool.py). Five possible omissions fell on 23 May. Adding one as B can change which intervals compete and how many starts we score. Adding one as A changes the evidence about recent sounds.

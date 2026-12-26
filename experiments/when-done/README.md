@@ -27,6 +27,7 @@ PY="$RUN/env/bin/python"
 "$PY" -m pip install numpy==2.3.5 scipy==1.16.3 xlrd==2.0.2 soundfile==0.13.1
 "$PY" -IB -m unittest discover -s experiments/when-done -p 'test_*.py'
 "$PY" -IB experiments/when-done/replay.py --inputs "$D" --out "$RUN/labels"
+"$PY" -IB experiments/when-done/alignment.py --inputs "$D" --fit "$RUN/labels/transfer.json"
 ```
 
 Use fresh outputs **outside** the checkout and data. Do not use Python optimization flags. The runner creates its own temporary input tree, verifies the earlier programs as Git blobs and keeps local tables and fitted parameters out of the repository. Read [pins.json](pins.json) and inspect the pinned code before running it. No network is needed during replay. For an exported archive of this PR, add `--repo /path/to/git-clone` pointing to a separate trusted repository with the Git objects.
@@ -38,6 +39,8 @@ Use fresh outputs **outside** the checkout and data. Do not use Python optimizat
 This path replays both original #2015 controls. It fits the rank and wait rules without using the full duration of a test coda. All model fitting uses older dates. The 14 dates for the ranking supply 1,002 waits and 959 returns. The tick model uses 26,211 earlier ticks with 1,017 positive labels on 13 of those dates. The [plan](plan.md) specifies the different recording sets. The ranking on S04 retains 244 waits with 234 returns, after 17 duplicate flags, 12 waits without follow-up and one overlapping start removed from the candidate waits.
 
 [The second tick calculation](tick_check.py) reads CSV and XLS independently of the #2015 event loader, scans the grid directly and fits by reweighted least squares. It checks 40 mean Brier and log contrasts across the two days, both definitions of B's expected repeat and five rivals, within 10⁻⁹. It shares the original wear table and, without audio, the published limits. With audio it checks the limits against frame counts. The [regression tests](test_when_done.py) cover both cutoff edges, rank pooling, changing risk sets, denominator coupling and output placement.
+
+The last command is a [post hoc check](alignment-plan.md) on the common 17 clips. [alignment.py](alignment.py) matches the original sheet rows and checks both role and click times against the ranking reader. Expect [96 and 69 common target starts](alignment.json), of which 7 and 9 have at least one extra marked A click available to the ranking. Counting starts by onset with the alternative #949 reader gave the same results. During this check rounding an XLS value directly versus rounding its printed decimal moved one matching key by 10⁻¹² s. Matching on rows avoids that ambiguity. No change in the counts.
 
 ### Full replay including sound, extra archives and formal checks
 
