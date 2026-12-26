@@ -1,0 +1,7 @@
+1  +0.36 (+0.15 to +0.80), 29 days worth 5.6, widened +0.03 to +1.07: clear of 0
+2  +0.15 (+0.06 to +0.30), 46 days worth 15.9, widened +0.03 to +0.35: clear of 0
+3a +0.29 (+0.23 to +0.41), 50 days worth 3.7, widened +0.21 to +0.45: clear of 0
+3b +0.32 (+0.18 to +0.47), 48 days worth 17.8, widened +0.14 to +0.50: clear of 0
+3c +0.29 (+0.22 to +0.43), 48 days worth 4.2, widened +0.20 to +0.50: clear of 0
+4a +0.43 (+0.27 to +0.59), 45 days worth 22.6, widened +0.23 to +0.63: clear of 0
+4b +0.37 (+0.19 to +0.53), 43 days worth 21.3, widened +0.14 to +0.58: clear of 0

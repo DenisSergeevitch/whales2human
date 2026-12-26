@@ -1,0 +1,77 @@
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+[build_intervals] 1580 candidate wearer rows: retained 1002, no follow-up 50, origin blocked 6, unknown end 2, duplicate flag 363, focal unknown 157
+[build_intervals] 1002 intervals, 959 events
+home waits events tags dates clusters O E 1002 959 20 14 79 262 135.903082
+[load] 3933 rows, 23 tags, 14 dates
+sample N S0 L0 L- | F end change totals | averages | short-only long-only
+home 871 215 278 137 | 78 -63 141 | +0.089552 -0.072331 +0.161883 | 101 164
+mirror 626 140 196 101 | 39 -56 95 | +0.062300 -0.089457 +0.151757 | 61 117
+omitted 245 75 82 36 | 39 -7 46 | +0.159184 -0.028571 +0.187755 | 40 47
+>=1s 866 212 277 135 | 77 -65 142 | +0.088915 -0.075058 +0.163972 | 98 163
+screen 871 172 228 124 | 48 -56 104 | +0.055109 -0.064294 +0.119403 | 98 154
+buffer 871 148 198 94 | 54 -50 104 | +0.061998 -0.057405 +0.119403 | 78 128
+02-03-2015 351 120 138 82 | 38 -18 56 | +0.108262 -0.051282 +0.159544 | 46 64
+offset0 458 112 146 70 | 42 -34 76 | +0.091703 -0.074236 +0.165939 | 55 89
+offset1 413 103 132 67 | 36 -29 65 | +0.087167 -0.070218 +0.157385 | 46 75
+19-03-2015 53 10 11 7 | 3 -1 4 | +0.056604 -0.018868 +0.075472 | 8 9
+26-03-2015 170 25 41 18 | 7 -16 23 | +0.041176 -0.094118 +0.135294 | 15 31
+31-03-2015 56 8 10 7 | 1 -2 3 | +0.017857 -0.035714 +0.053571 | 5 7
+01-04-2015 17 9 10 4 | 5 -1 6 | +0.294118 -0.058824 +0.352941 | 4 5
+07-04-2015 11 6 7 3 | 3 -1 4 | +0.272727 -0.090909 +0.363636 | 0 1
+10-04-2015 61 10 20 5 | 5 -10 15 | +0.081967 -0.163934 +0.245902 | 4 14
+12-04-2016 34 7 9 2 | 5 -2 7 | +0.147059 -0.058824 +0.205882 | 5 7
+16-04-2014 64 9 18 2 | 7 -9 16 | +0.109375 -0.140625 +0.250000 | 7 16
+24-04-2014 19 0 0 0 | 0 0 0 | +0.000000 +0.000000 +0.000000 | 0 0
+24-04-2016 5 1 0 0 | 1 1 0 | +0.200000 +0.200000 +0.000000 | 1 0
+29-04-2014 1 0 0 0 | 0 0 0 | +0.000000 +0.000000 +0.000000 | 0 0
+12-05-2016 16 2 8 3 | -1 -6 5 | -0.062500 -0.375000 +0.312500 | 1 7
+13-05-2016 13 8 6 4 | 4 2 2 | +0.307692 +0.153846 +0.153846 | 5 3
+max disjoint and gain bounds 458 -0.13537118 -0.00873362
+[load] 27 worksheets, 758 rows
+[flag_duplicates] 2 rows flagged, 1 wearer rows
+[build_intervals] 517 candidate wearer rows: retained 258, no follow-up 14, duplicate flag 1, own overlap 1, focal unknown 243
+[build_intervals] 258 intervals, 248 events
+may waits events tags dates clusters O E 258 248 3 2 24 53 28.141110
+[load] 27 worksheets, 758 rows
+sample N S0 L0 L- | F end change totals | averages | short-only long-only
+may 223 56 43 39 | 17 13 4 | +0.076233 +0.058296 +0.017937 | 32 19
+mirror 134 28 35 26 | 2 -7 9 | +0.014925 -0.052239 +0.067164 | 10 17
+omitted 89 28 8 13 | 15 20 -5 | +0.168539 +0.224719 -0.056180 | 22 2
+>=1s 208 54 43 37 | 17 11 6 | +0.081731 +0.052885 +0.028846 | 30 19
+screen 223 56 43 39 | 17 13 4 | +0.076233 +0.058296 +0.017937 | 32 19
+buffer 223 51 35 35 | 16 16 0 | +0.071749 +0.071749 +0.000000 | 29 13
+20-05-2018 130 37 34 24 | 13 3 10 | +0.100000 +0.023077 +0.076923 | 19 16
+offset0 115 29 22 23 | 6 7 -1 | +0.052174 +0.060870 -0.008696 | 17 10
+offset1 108 27 21 16 | 11 6 5 | +0.101852 +0.055556 +0.046296 | 15 9
+23-05-2018 93 19 9 15 | 4 10 -6 | +0.043011 +0.107527 -0.064516 | 13 3
+max disjoint and gain bounds 115 -0.06086957 +0.13913043
+rows, flags, intervals, events, members 3933 457 1002 959 100565
+sw061b 2015-03-02 members {'ok': 75752} events {'ok': 378}
+sw078a 2015-03-19 members {'ok': 867} events {'ok': 41}
+sw078b 2015-03-19 members {'ok': 28} events {'ok': 7}
+sw078c 2015-03-19 members {'clock': 78} events {'clock': 12}
+sw085a 2015-03-26 members {'margin': 556, 'ok': 17287} events {'margin': 5, 'ok': 179}
+sw090a 2015-03-31 members {'ok': 1128} events {'ok': 47}
+sw090b 2015-03-31 members {'ok': 89} events {'ok': 12}
+sw091a 2015-04-01 members {'clock': 170} events {'clock': 17}
+sw091b 2015-04-01 members {'ok': 14} events {'ok': 4}
+sw097a 2015-04-07 members {'ok': 116} events {'ok': 13}
+sw100a 2015-04-10 members {'ok': 234} events {'ok': 20}
+sw100b 2015-04-10 members {'ok': 1174} events {'ok': 47}
+sw103a 2016-04-12 members {'ok': 894} events {'ok': 40}
+sw106a 2014-04-16 members {'margin': 54, 'ok': 373, 'after': 606} events {'margin': 3, 'ok': 18, 'after': 23}
+sw106b 2014-04-16 members {'ok': 493} events {'ok': 29}
+sw114b 2014-04-24 members {'ok': 299} events {'ok': 23}
+sw115b 2016-04-24 members {'margin': 15, 'ok': 12} events {'margin': 4, 'ok': 2}
+sw119a 2014-04-29 members {'ok': 3} events {'ok': 2}
+sw133a 2016-05-12 members {'clock': 188} events {'clock': 18}
+sw134a 2016-05-13 members {'margin': 64, 'ok': 71} events {'margin': 9, 'ok': 6}
+1810 events pairs disagreements state wins 860 419 43 13
+1810 two unequal observed waits 402
+sample N S0 L0 L- | F end change totals | averages | short-only long-only
+1810 402 102 116 62 | 40 -14 54 | +0.099502 -0.034826 +0.134328 | 54 68
+mirror 302 72 81 43 | 29 -9 38 | +0.096026 -0.029801 +0.125828 | 36 45
+omitted 100 30 35 19 | 11 -5 16 | +0.110000 -0.050000 +0.160000 | 18 23
+>=1s 399 100 116 60 | 40 -16 56 | +0.100251 -0.040100 +0.140351 | 52 68
+1810 disjoint 402 fixed mean -0.03482587

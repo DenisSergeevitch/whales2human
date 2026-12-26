@@ -55,6 +55,34 @@ In four of the other five the second whale was above 10 m at least once between 
 
 **And the last minute?** In [#1405](https://github.com/DenisSergeevitch/whales2human/pull/1405) we looked for codas there and found none listed before any of ten joint departures.
 
+## Counting each possible follower once
+
+**The 24 pairings represent 22 later starts.** Two starts in the Gulf of Mexico each followed two other tags' starts. Counting each once gives 22 against 14.93 with the clocks shifted. In 74 of 999 shifts there were at least 22. The excess is **unresolved** by the [planned rule](../../experiments/first-click-followers/plan.md). The original 14 early pairs still rule out a departure prompted by that first listed click under the original speed and clock assumptions.
+
+26 December 2026 · @ivan-magda with OpenAI Codex · [#3150](https://github.com/DenisSergeevitch/whales2human/pull/3150) · [plan commit](https://github.com/ivan-magda/whales2human/blob/b023b8852423f75cf3cdd33122bbd0ed5aa4c186/experiments/first-click-followers/plan.md) · [replay](../../experiments/README.md#first-click-followers) · [all counts by date and pair](../../experiments/first-click-followers/output.txt). This audit reuses all nine dates above. See also the [movement and hunting guide](listener-summary.md).
+
+### What changed the comparison?
+
+The 2002 recordings include an airgun experiment. [The inherited rule](../../experiments/companion-stop/plan.md) starts at 15:20 local time, one hour after the guns stopped. The [original program](../../experiments/first-click-cue/first_click_cue.py) applied that cutoff **after** moving the clocks. This admitted earlier marks in 759 of 999 shifts, including marks before 14:20 in 378. Admission alone does not mean those marks entered a scored pair. Fixing the cutoff to the real clock changed the number of possible pairs in 269 shifts and barely changed the average. It left the unshifted observations intact.
+
+| Cutoff and counting unit | Observed | Shift mean | Middle 95% of shifts | Upper rank |
+|---|---:|---:|---:|---:|
+| Moved, pairs as published | 24 | 15.19 | 7–24 | .036 |
+| Fixed, pairs | 24 | 15.04 | 7–24 | .032 |
+| Moved, distinct second starts | 22 | 15.06 | 7–24 | .083 |
+| Fixed, distinct second starts | 22 | 14.93 | 7–23 | .075 |
+| Fixed, distinct and away from matching click runs | 18 | 12.34 | 6–19.05 | .078 |
+
+The unit matters. A pair tells us whether one particular earlier train could have preceded departure. To count opportunities for a whale to follow, give its later start one credit if **any** paired cue allows enough time. Twenty starts had one qualifying cue and two had two. Both rows counting pairs clear the .05 rule and neither row counting distinct starts does. Upper ranks include ties and add one to numerator and denominator. The intervals describe shifted counts. Linear interpolation gives the fractional upper endpoint. These intervals do not estimate the range of biological effects.
+
+**Gulf influence.** Seven distinct starts there against 1.46 expected account for 5.54 of the 7.07 excess. Removing that date gives 15 against 13.47 (rank .402). Across all nine single-date omissions ranks range from .044 to .402. On 31 March 2015 all four pairs were already too early. The screen for a matching five-click run on another tag removed four of Norway's five possible starts and none elsewhere. A match suggests a shared sound. Even a surviving start need not come from the wearer.
+
+**Recount.** Across 14 tag-pair lists, 230 train starts gave 216 adjacent comparisons. We excluded 62 from the same list, 104 too far apart, none already used, eight at the record edge and four with intervening prior activity on B. All 38 retained pairs had a depth. A second implementation formed trains before shifting and merged the lists independently. It recovered the 14 early pairs, 24 possible pairs, 22 distinct starts and the same shifted total (14,919) and tail (74). After scoring we added the exclusion breakdown and counts of changed draws for explanation. No rule or score changed.
+
+**What could a whale predict?** These data select starts retrospectively. Ten clicks certify a train, and the second tag's later depth only gives a latest possible departure under a 2 m/s limit. Even in a possible case the whale might already have been diving. Shifting preserves individual rhythms but changes overlap and disrupts shared schedules. Missing marks cannot establish silence. [A5](../failed/thirty-checks.md) compared first starts with the listener's own gap history. Neither comparison demonstrates hearing or an effect beyond prior movement.
+
+Data from Tiago A. Marques and the original multi-site tag teams, including DSWP, SWSS and 3S, via [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales). The [Gulf timing](../../SOURCES.md#s174g-gulf-trio) and [Norway exposure note](../../SOURCES.md#s164f-double-deployments) are inherited. No new pressure or audio was read.
+
 ## What would settle it
 
-The 24. On tags with sound and pressure, find when the second whale turned down, and whether that follows the first click it could hear or the first whale's own departure. The two differ by the minutes the first whale swims before it clicks.
+On new synchronized tags with sound and pressure, count each recipient departure once. While the second whale is still at the surface, use its preceding motion and the first whale’s dive time as the baseline. Then find when the second whale turned down, and whether that follows the first click it could hear or the first whale's own departure. The two differ by the minutes the first whale swims before it clicks.

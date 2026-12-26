@@ -1,0 +1,12 @@
+S58B focal values [('True', 1375)]
+sw078a name FORK / B, S58B matches / other 69 70 0 112
+sw085a name FORK / B, S58B matches / other 196 199 0 228
+sw090b name FORK / B, S58B matches / other 40 40 0 255
+sw078a exact S01 hits A B C [1, 1, 1] prior S01 slots ['1', '2']
+S58B labels A B C [None, 'FORK', None]
+retrospective S06 phase phase_b tag_position surface surface moved
+B-C nearest ms, equal IPI pairs below 0.1 ms, pairs 1-20 ms 0.0499000 2 0
+sw085a exact S01 hits A B C [1, 1, 1] prior S01 slots ['1', '2']
+S58B labels A B C [None, 'FORK', None]
+retrospective S06 phase phase_b tag_position shallow shallow ok
+B-C nearest ms, equal IPI pairs below 0.1 ms, pairs 1-20 ms 13.9913000 0 1

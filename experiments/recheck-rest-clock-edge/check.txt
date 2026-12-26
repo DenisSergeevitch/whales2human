@@ -1,0 +1,8 @@
+104 tags, complete 445/5914 = 0.075245
+Edge-aware [445,455]/6298 = [0.070657,0.072245]
+Actual inflation [0.003000,0.004588]
+Cut 50% 152/1189 vs 157/2169 = +0.055455; unknown 70
+Cut 65% 242/2583 vs 247/3477 = +0.022651; unknown 72
+Cut 80% 316/3346 vs 335/5028 = +0.027814; unknown 100
+Mean cut difference +0.035307
+Independent counts and rate bounds agree

@@ -1,0 +1,5 @@
+# Can one geometry within each coda fit all five clicks?
+
+Post hoc question after seeing the separate ordinal results. On all three runs and both role assignments use all five corresponding clicks at once. Require one offset per run and one horizontal separation and own path per coda. Keep zero drift, 1 ms lag tolerance, point pressures sampled per click and the other direct path from the variable-distance model. No other allowances. Test whether any fit exists before comparing distance spans. An empty intersection for either role invalidates any inference from its separate ordinal fits under these restrictions.
+
+For each event and each own path, bound the offset as a function of horizontal separation by intersecting the five lag constraints. If one click pair cannot fit over any nonnegative distance using the monotonic difference of two slant lengths, record the obstruction. For remaining cases seek verified fits, reporting unresolved cases separately. Use the archived first-mark roster, never the previous assignment outcomes to choose events. Repeated clicks share errors and a single encounter. This check cannot adjudicate source identity.

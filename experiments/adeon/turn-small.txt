@@ -1,0 +1,25 @@
+far-first-test.csv.gz hat: 71 pairs, score +0.62
+   no turn                              1 rates, rms 0.00: -0.02 (-0.33 to +0.29), as high in 0.03%
+   made up                            4000 rates, rms 0.10: +0.00 (-0.31 to +0.31), as high in 0.00%
+   made up                            4000 rates, rms 0.19: +0.06 (-0.24 to +0.36), as high in 0.03%
+   made up                            4000 rates, rms 0.26: +0.12 (-0.18 to +0.42), as high in 0.00%
+far-test.csv.gz hat: 13 pairs, score +0.64
+   no turn                              1 rates, rms 0.00: -0.03 (-0.76 to +0.74), as high in 4.35%
+   made up                            4000 rates, rms 0.10: -0.01 (-0.74 to +0.74), as high in 4.65%
+   made up                            4000 rates, rms 0.19: +0.06 (-0.67 to +0.75), as high in 5.67%
+   made up                            4000 rates, rms 0.26: +0.13 (-0.58 to +0.80), as high in 8.05%
+far-development.csv.gz hat: 32 pairs, score +0.46
+   no turn                              1 rates, rms 0.00: +0.15 (-0.33 to +0.58), as high in 8.82%
+   made up                            4000 rates, rms 0.10: +0.24 (-0.22 to +0.66), as high in 17.08%
+   made up                            4000 rates, rms 0.19: +0.36 (-0.08 to +0.73), as high in 33.90%
+   made up                            4000 rates, rms 0.26: +0.45 (+0.04 to +0.80), as high in 50.38%
+far-test.csv.gz vac: 190 pairs, score +0.26
+   no turn                              1 rates, rms 0.00: +0.00 (-0.19 to +0.19), as high in 0.43%
+   made up                            4000 rates, rms 0.10: +0.02 (-0.17 to +0.20), as high in 0.43%
+   made up                            4000 rates, rms 0.19: +0.04 (-0.14 to +0.23), as high in 1.10%
+   made up                            4000 rates, rms 0.26: +0.07 (-0.11 to +0.26), as high in 2.17%
+far-development.csv.gz vac: 68 pairs, score +0.64
+   no turn                              1 rates, rms 0.00: +0.09 (-0.18 to +0.37), as high in 0.00%
+   made up                            4000 rates, rms 0.10: +0.10 (-0.18 to +0.38), as high in 0.00%
+   made up                            4000 rates, rms 0.19: +0.10 (-0.18 to +0.39), as high in 0.00%
+   made up                            4000 rates, rms 0.26: +0.11 (-0.18 to +0.38), as high in 0.00%
