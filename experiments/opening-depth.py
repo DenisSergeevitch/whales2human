@@ -11,6 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import partner_fluke as parent
 
 OPEN = [(2058, 2343), (2136, 2421), (2217, 2504)]
+EXCLUDED = {n for pair in OPEN for n in pair}
 DIGESTS = ("3ea8e4faaeaba078b3497b354ee3f0212bd42bd3a08940d435ce816a0d1ec371",
            "277e832d6a0729ed0b7a0fae3a1127c0dbfc4d0a2aebe724612671b1613c7ff8")
 
@@ -45,8 +46,10 @@ def history(p, calls, start, stop, control):
         return None
     if control and any(r["t"] <= start+1 and r["t"]+r["dur"] > start-10 for r in calls):
         return None
-    # The tested opening may be slightly early on the aligned B clock.
-    last = max((r["t"]+r["dur"] for r in calls if r["t"] < start-.1), default=-np.inf)
+    # Exclude the opening itself from its preceding gap, even on a
+    # slightly offset clock. Retain past openings for later controls.
+    last = max((r["t"]+r["dur"] for r in calls if r["t"] < start
+                and (control or r["line"] not in EXCLUDED)), default=-np.inf)
     z = med(p, u)
     return z, (z-med(p, u-4))/4, (z-med(p, u-20))/20, min(300, start-last)
 
@@ -101,6 +104,12 @@ def compare(traces, calls, a, lag):
         print("missing cue")
         return
     print("cue", *origin)
+    # Post hoc. Look for excursions hidden by the endpoint and verify
+    # whether any eligible controls also had two ongoing ascents.
+    trajectory = np.array([[med(p, s+1+k) for k in range(21)]
+                           for p, s in zip(traces, (a, a-lag))])
+    gap = trajectory[0]-trajectory[1]
+    print("max departure", max(abs(gap-gap[0])))
     print("history", prior(traces, calls, a, lag, False))
     print("phases", [movement(traces, a, lag, i)[2] for i in range(10)])
     for r, s in zip(calls, (a, a-lag)):
@@ -112,6 +121,9 @@ def compare(traces, calls, a, lag):
         print("outcome", movement(traces, q, lag))
         results = [movement(traces, -x[1], lag) for x in pool]
         ok = [r[0] for r in results if r is not None]
+        prior_rise = [r for r in results if r is not None and max(r[4]) <= -3]
+        print("both rose 3 m", len(prior_rise), "both subsequently rose 3 m",
+              sum(max(r[2]) < 0 for r in prior_rise))
         print("lost", len(pool)-len(ok), "range", min(ok, default=None), max(ok, default=None))
 
 
