@@ -1,0 +1,12 @@
+panel,day,n,eligible,issued,rhythm_adult_error,majority_adult_error,difference_without_day
+visible,,14,14,0,0,0,0
+visible,2008-05-05,2,2,0,0,0,0
+visible,2010-02-12,4,4,0,0,0,0
+visible,2010-03-03,2,2,0,0,0,0
+visible,2010-03-04,6,6,0,0,0,0
+linked,,146,120,81,63,73,-10
+linked,2008-05-05,7,6,6,6,6,-10
+linked,2009-02-11,7,6,6,3,6,-7
+linked,2010-02-12,13,13,4,2,2,-10
+linked,2010-03-03,10,8,3,3,3,-10
+linked,2010-03-04,109,87,62,49,56,-3
