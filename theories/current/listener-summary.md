@@ -63,9 +63,9 @@ Of 318 pages picked by topic and title and read in full, 303 ask the question at
 ## Traps, each met on several pages
 
 - **It moved before the sound.** Look at the same time before the cue.
+- **Two plots can come from the same sound.** In the [Ionian archive](ionian.md), 1,295 of 1,316 pairs show the same visible energy wherever the peak symbols leave it clear. Use the original recordings to check which whale made each click.
 - **The whale's own last move forecasts as well.** Beat that first.
 - **A cue that works before it exists.** In 90 dives a companion's *next* hunt told more than the one just heard ([T-1369](../failed/companion-depth.md)). Try the event after the decision too.
-- **Two plots can come from the same sound.** In the [Ionian archive](ionian.md), 1,295 of 1,316 pairs show the same visible energy wherever the peak symbols leave it clear. Use the original recordings to check which whale made each click.
 - **Strangers pass as partners** when their first hunts begin together, in 52% of made-up studies by one usual way of counting chance ([T-1930](strangers.md)).
 - **Clocks and lists.** Seconds of clock error turn signs. One click may be listed for both whales. A call that is not listed is not silence.
 - **One date carries the result.** Leave out the largest date and the strongest whale together.
