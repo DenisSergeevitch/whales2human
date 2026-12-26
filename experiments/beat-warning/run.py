@@ -15,7 +15,8 @@ import pyarrow.parquet as pq
 
 S = 16_000
 MS = S // 1000
-CONE, EXCLUDE = np.cos(np.deg2rad([3, 6]))
+# Treat roundoff at an angular boundary consistently in counting and membership.
+CONE, EXCLUDE = np.cos(np.deg2rad([3, 6])) + 1e-14
 SIDES = ("384", "705")
 LISTS = Path(__file__).resolve().parents[1] / "whale-minutes" / "recordings"
 PINS = {
@@ -336,5 +337,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("folder", type=Path)
     parser.add_argument("out", type=Path)
+    parser.add_argument("--inclusive", action="store_true", help="include angular ties")
     args = parser.parse_args()
+    if args.inclusive:
+        CONE, EXCLUDE = np.cos(np.deg2rad([3, 6])) - 1e-14
     run(args.folder, args.out)
