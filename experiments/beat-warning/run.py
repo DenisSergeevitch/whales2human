@@ -192,16 +192,16 @@ def issues(data, h, end, counts):
                 if not all(100*MS <= z-t*S < 1100*MS for z in (a, b)):
                     continue
                 counts["both_due"] += 1
-                info = dict(h=h, side=SIDES[i], A=A.pair[i].index, B=local.index,
+                info = dict(h=h, side=SIDES[i], trackA=A.pair[i].index, trackB=local.index,
                             wA=A.pair[1-i].index, wB=witness.index, t=t,
                             a=a, b=b, u=u, v=v, local_n=n, witness_n=r,
                             m=B.m, prior=prior, strict=strict)
-                yield info, local, witness
+                yield info, local, witness, A.pair[i]
 
 
-def hit(data, track, when):
+def nearby(data, track, when):
     part = data.cut(when - 80*MS, when + 80*MS + 1)
-    return int(np.any(part.direction @ track.center > CONE))
+    return part.time[part.direction @ track.center > CONE]
 
 
 def classify(row, delay=0):
@@ -212,14 +212,19 @@ def classify(row, delay=0):
         return "warn"
     return "clear" if abs(distance) >= 80*MS else "middle"
 
-def score_one(data, info, local, witness):
+def score_one(data, info, local, witness, caller):
     i = SIDES.index(info["side"])
     b, v = info["b"], info["v"]
+    # Post-score diagnostic only. No condition on a later A or B.
+    a_hits = nearby(data[i], caller, info["a"])
+    w_hits = nearby(data[1-i], witness, b+v)
+    distance = min((abs(x-y+v) for x, y in product(a_hits, w_hits)), default="")
     return dict(info, kind=classify(info), earlier=classify(info, -120),
-                later=classify(info, 120), L=hit(data[i], local, b),
-                W=hit(data[1-i], witness, b+v),
-                Wminus=hit(data[1-i], witness, b+v - 16*MS),
-                Wplus=hit(data[1-i], witness, b+v + 16*MS))
+                later=classify(info, 120), L=int(nearby(data[i], local, b).size > 0),
+                W=int(w_hits.size > 0),
+                Wminus=int(nearby(data[1-i], witness, b+v - 16*MS).size > 0),
+                Wplus=int(nearby(data[1-i], witness, b+v + 16*MS).size > 0),
+                nA=len(a_hits), nW=len(w_hits), separation=distance)
 
 
 def write(path, rows):
@@ -266,7 +271,7 @@ def report(rows):
     partners = []
     for x in warnings:
         possible = [z for z in rows if z["kind"] == "clear"
-                    and all(x[k] == z[k] for k in ("pair", "h", "A", "B", "side"))]
+                    and all(x[k] == z[k] for k in ("pair", "h", "trackA", "trackB", "side"))]
         if possible:
             y = min(possible, key=lambda z: (abs(z["t"] - x["t"]), z["t"]))
             partners.append((x, y))
@@ -311,18 +316,18 @@ def run(folder, out):
             counts["blocks"] += 1
             # Make decisions without the later outcomes.
             found = list(issues(data, h, end, counts))
-            for info, local, witness in found:
+            for info, local, witness, caller in found:
                 if classify(info) == "warn":
                     t = info["t"]
                     i = SIDES.index(info["side"])
                     centers = (local.center, witness.center)[::1-2*i]
                     test = [altered(m, t, c) for m, c in zip(data, centers)]
-                    before = [x for x, _, _ in found if x["t"] == t]
-                    after = [x for x, _, _ in issues(test, h, t+4, Counter()) if x["t"] == t]
+                    before = [x for x, *_ in found if x["t"] == t]
+                    after = [x for x, *_ in issues(test, h, t+4, Counter()) if x["t"] == t]
                     if after != before:
                         raise AssertionError("Future marks changed an issue")
                     counts["cutoff_checks"] += 1
-                score = score_one(data, info, local, witness)
+                score = score_one(data, info, local, witness, caller)
                 rows.append(dict(pair=p, day=view["day"], **score))
         view.update(pair=p, projected=len(rows)-begin,
                     warnings=sum(x["kind"] == "warn" for x in rows[begin:]))

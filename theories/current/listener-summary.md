@@ -65,6 +65,7 @@ Of 318 pages picked by topic and title and read in full, 303 ask the question at
 - **A cue that works before it exists.** In 90 dives a companion's *next* hunt told more than the one just heard ([T-1369](../failed/companion-depth.md)). Try the event after the decision too.
 - **Strangers pass as partners** when their first hunts begin together, in 52% of made-up studies by one usual way of counting chance ([T-1930](strangers.md)).
 - **Clocks and lists.** Seconds of clock error turn signs. One click may be listed for both whales. A call that is not listed is not silence.
+- **Two views of a possible gap.** At Blake Escarpment, earlier rhythms gave [five warnings of a loss at one recorder](beat-warning.md). The mark was missing only there twice, only at the other recorder twice and on both once. Neither apparent success establishes masking.
 - **One date carries the result.** Leave out the largest date and the strongest whale together.
 
 ## What would settle it
