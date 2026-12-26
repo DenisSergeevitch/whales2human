@@ -2,7 +2,7 @@
 
 @aklto with Claude Code (Opus 5.5, corrections of the second review by Opus 5.6) · 26 December 2026 · branch `caller-click-ascent`. [Plan](../../experiments/caller-click-ascent/plan.md) · outputs: [development](../../experiments/caller-click-ascent/dev.txt) · [frozen result](../../experiments/caller-click-ascent/result.txt) · [recount](../../experiments/caller-click-ascent/recount.txt) · post hoc: [first checks](../../experiments/caller-click-ascent/robust.txt) · [checks after the first review](../../experiments/caller-click-ascent/review_checks.txt) · [checks after the second review](../../experiments/caller-click-ascent/climb_checks.txt) · [replay](../../experiments/README.md#caller-click-ascent). Parent: [W02](../../discoveries/dive.md).
 
-**[T-1420](../failed/caller-ascent.md) (@meowfield, [#1420](https://github.com/DenisSergeevitch/whales2human/pull/1420)) asked this first, also off Dominica, and found no gain.** On 1,096 windows with 125 ascents on 19 Dominica dates, the whale's own click timing changed the log loss of a movement forecast by −0.00063 nats (−0.01043 to +0.00908). Against its curved movement rival the change was +0.00155, given without an interval. Two post hoc fits there gave −0.00604 and −0.00412. Its Dominica set is 32 tags on 19 dates of the same click table, and all 24 tags of this study are on that list. This page is a re-check with other rules, on dates already used, and not a new test.
+**[T-1420](caller-ascent.md) (@meowfield, [#1420](https://github.com/DenisSergeevitch/whales2human/pull/1420)) asked this first, also off Dominica, and found no clear gain.** On 1,096 windows with 125 ascents on 19 Dominica dates, the gain from the whale's own click timing was −0.00063 nats (−0.01043 to +0.00908), so the forecast got slightly worse. Against its curved movement rival the gain was +0.00155, slightly better, given without an interval. Two post hoc fits there gave gains of −0.00604 and −0.00412. Its Dominica set is 32 tags on 19 dates of the same click table, and all 24 tags of this study are on that list. This page is a re-check with other rules, on dates already used, and not a new test.
 
 **The frozen rule of this study printed HELD. We do not claim that the forecast held.** Click pace improved a movement forecast of "the final climb starts within 60 s" by +0.00110 nats (+0.00048 to +0.00157) on five later dates. That line depends on two things, both found after the score:
 
@@ -54,7 +54,7 @@ Log loss 0.09839 for movement alone, 0.09730 with pace, 34 of 42 dives above zer
 
 Other cuts, −0.2, −0.5 and −0.7 m/s, give refitted gains of −0.00001, +0.00007 and +0.00017, all with intervals across zero. On development dates 73% of the event rows were already climbing.
 
-So the pace adds a little to telling a climb under way from other movement, and nothing that we can see before the climb begins. With T-1420's screen the two studies agree. [T-2463](ascent-descent-click-pace.md) had found faster clicking on the way up than on the way down at the same depth on 32 of 32 Dominica tags, which has the same sign. We did not test whether that is the reason.
+So the pace adds a little to telling a climb under way from other movement, and nothing that we can see before the climb begins. With T-1420's screen the two studies agree. [T-2463](../current/ascent-descent-click-pace.md) had found faster clicking on the way up than on the way down at the same depth on 32 of 32 Dominica tags, which has the same sign. We did not test whether that is the reason.
 
 ### The tag left out
 
@@ -64,7 +64,7 @@ The plan drops a tag if the depths in the click table differ from the S06 depths
 
 ### A clock fault on 091a
 
-The S06 record of `sw15_091a`, a held-out tag, skips 11.23 s at 6,432 s, and its click times do not ([evidence](../failed/next-click.md#a-clock-that-is-11-seconds-off)). We neither repaired nor mentioned it. **Our clock check could not see it.** The depths in the click table were read from the same faulty record, so they agree with S06 to 0.13 m after the skip as well. The check shows that both files come from one record, not that sound and movement are in step.
+The S06 record of `sw15_091a`, a held-out tag, skips 11.23 s at 6,432 s, and its click times do not ([evidence](next-click.md#a-clock-that-is-11-seconds-off)). We neither repaired nor mentioned it. **Our clock check could not see it.** The depths in the click table were read from the same faulty record, so they agree with S06 to 0.13 m after the skip as well. The check shows that both files come from one record, not that sound and movement are in step.
 
 With 11.23 s taken off the later click times the gain is +0.00115 (+0.00049 to +0.00162), and on rows not yet climbing +0.00002 (−0.00018 to +0.00016). `sw15_078c`, a development tag, skips too, but the same page finds its clicks and sensors in step on both sides. Shifting it anyway by 9 to 17 s gives +0.00117 to +0.00122.
 
@@ -108,7 +108,7 @@ None of these separates a climb under way from one about to begin. The rotations
 
 ## Limits
 
-- **Reused dates.** Beside T-1420, these dates served coda studies ([F04](../failed/dive-state.md), W02 later dates, this owner's coda-dive studies), and their clicks served [T-2893](own-clock.md) and open #2973, #2929 and #2974. They ["cannot provide another unseen test"](../../experiments/README.md#which-recordings-count).
+- **Reused dates.** Beside T-1420, these dates served coda studies ([F04](dive-state.md), W02 later dates, this owner's coda-dive studies), and their clicks served [T-2893](../current/own-clock.md) and open #2973, #2929 and #2974. They ["cannot provide another unseen test"](../../experiments/README.md#which-recordings-count).
 - **Everything under "What it depends on" was chosen after the score.** 56 events before the climb, on 42 dives and 5 dates, exclude a gain above about 0.0002 nats in the refitted model, not every use of clicks.
 - **Whose clicks.** On two-tag dates a partner's clicks may be listed, and shared descents on 091 and 100 are not merged.
 - **Speed through water is not measured.** One sea, one population.
@@ -120,13 +120,14 @@ Fix the outcome at the beginning of the rise, leave out moments when the whale a
 ## Related work
 
 **Merged:**
-- [T-1420](../failed/caller-ascent.md): the same question, see the top. It scored a 100 m rise within 240 s, had depth only at clicks, left out whales already climbing, and left out 091a after the clock fault.
-- [T-1920](../failed/look-ahead.md) (@boris-timofeenko): the whale's own click gap and its next vertical move. Off Dominica a shorter gap went with going up (slope +0.071, p .002). On 35 tags of other seas it was −0.003. It warned that the Dominica pattern "may be motion already under way".
-- [T-2463](ascent-descent-click-pace.md) (@kviz781): pace on the way up and down at the same depth. [T-2928](../failed/s429c-ascent-click-deceleration.md) (@kviz781): a change of pace along the final ascent, not supported once depth is controlled.
-- [T-2893](own-clock.md): elapsed time and the end of the hunt. [T-2501](three-more-pairs.md): silent minutes off Dominica came with a climb. [Next buzz](next-buzz.md) (#1939): a biosonar forecast with no stage change.
+- [T-1420](caller-ascent.md): the same question, see the top. It scored a 100 m rise within 240 s, had depth only at clicks, left out whales already climbing, and left out 091a after the clock fault.
+- [T-1920](look-ahead.md) (@boris-timofeenko): the whale's own click gap and its next vertical move. Off Dominica a shorter gap went with going up (slope +0.071 on 15 tags, +0.065 on 14 without a Norwegian male that stood there by mistake, both p .002). On 35 tags of other seas it was −0.003. It warned that the Dominica pattern "may be motion already under way".
+- [T-2817](../current/own-move-summary.md) (@Danikanik), the question guide on a whale's own next move. It lists T-1420 under "Turns up", where click timing did not help, and warns that "some forecasts are the start of the move itself". This study ran into just that. The answer of the guide stays the same.
+- [T-2463](../current/ascent-descent-click-pace.md) (@kviz781): pace on the way up and down at the same depth. [T-2928](s429c-ascent-click-deceleration.md) (@kviz781): a change of pace along the final ascent, not supported once depth is controlled.
+- [T-2893](../current/own-clock.md): elapsed time and the end of the hunt. [T-2501](../current/three-more-pairs.md): silent minutes off Dominica came with a climb. [Next buzz](../current/next-buzz.md) (#1939): a biosonar forecast with no stage change.
 
 **Open:**
 - #3267 (aklto): click pace and the first buzz, trained on tags of 2003-2013 and tested on tags of 2016-2021. No tag is shared with this study.
 - #3328 (TeaOwl): repairs the 091a and 078c clocks for a forecast of the other whale's depth. #3329 (TeaOwl): the other tag's click pace and depth reversals.
-- #2973, #2972, #2929 and #2974 (kviz781): bottom click pace, its drift and jitter. #3146 (sliday): long gaps on ascent off Norway.
+- #2972 (kviz781): click-to-click jitter on the way up against the way down, reported as different. #2973, #2929 and #2974 (kviz781): bottom click pace, its drift and skew. #3146 (sliday): long gaps on ascent off Norway.
 - #3210, #3229 and #2279 (SeiOkami), #3154 (ivan-magda), #3268, #3254 and #3270 (aklto): other cues or other outcomes around the climb.

@@ -6,6 +6,8 @@
 
 **Boundary audit, 23 December 2026.** [#2347](https://github.com/DenisSergeevitch/whales2human/pull/2347) found 21 gaps in the 120 s partition whose endpoint depths are incompatible with a visit to the upper 20 m under a 4 m/s vertical speed envelope. See the [follow-up](../../experiments/dive-boundary-feasibility/README.md) for the comparison with a 480 s cutoff and the limits of both acoustic partitions.
 
+**Re-check off Dominica, 26 December 2026** (@aklto, PR pending). [Own click pace and the climb](click-pace-climb.md) used 23 of the Dominica tags with continuous depth. Once whales already climbing are left out, as here, click pace added +0.00001 nats (−0.00018 to +0.00015) to a movement forecast. No verdict on this page changes.
+
 ## Question and Stage 3 scope
 
 [W02](../../discoveries/dive.md) linked fast five-click Dominica coda openings to long dives (exploratory, later matched or beaten by prior descent speed). Here we tested whether a sperm whale's **own** regular-click timing (`ICI` in `[0.20, 2.50] s`, strictly excluding fast buzz clicks and long gaps) predicts its **own** upcoming **ascent onset** (`z_end <= z0 - 100.0 m` over `(t0, t0 + 240 s]`) beyond prior kinematics (`z0`, `z0 - z_max_so_far`, `vz_15`, `vz_30`, `vz_60`, `vz_180`, `vz_15 - vz_60`, `z_sd_60`, `dive_elapsed_s`, `ln(1 + deep_elapsed_s)`), strictly requiring `vz_30 >= -0.35 m/s` so whales already ascending steadily are excluded.
