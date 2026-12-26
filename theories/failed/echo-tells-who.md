@@ -1,13 +1,13 @@
-# T-3247 · Does the echo off the ground tell who made the call? It tells the place, not the whale (Pearl and Hermes Reef, planned test, main rule failed)
+# T-3247 · Does the echo off the ground tell who made the call? It marks the place, but that it names the whale is not shown (Pearl and Hermes Reef, planned test, main rule failed)
 
 26 December 2026 · @Tenischev with Claude Code (Claude Opus 5.6) · [#3247](https://github.com/DenisSergeevitch/whales2human/pull/3247) · [Plan](../../experiments/echo-tells-who/plan.md) · [Details](../../experiments/echo-tells-who/details.md) · [Replay](../../experiments/README.md#does-the-ground-tell-who-called)
 
-**A microphone near the sea floor hears every click twice: straight, and a moment later off the ground. This echo is a fingerprint of the place from which the call came. We had hoped that it also tells who called. In our planned test it did not.**
+**A microphone near the sea floor hears every click twice: straight, and a moment later off the ground. This echo is a fingerprint of the place from which the call came. We had hoped that it also tells who called. Our planned test does not show that.**
 
 - **The fingerprint is real.** In 85 of 100 calls the echo of one half of the clicks looks like that of the other half. With a call from another hour it is alike in only 3 of 1,000.
-- **It does not name the caller.** The pulses of the whale's own head say whether two calls have one voice or two. The echo guesses that no better than a coin: .47, where .50 is chance and we had asked for .65. On the sound on which we made the rules it was .78.
-- **Two voices often share one echo.** That is the reason, and we found it afterwards. In 9 of 17 pairs of calls with two different voices both had the same echo. Whales that call one after the other are probably close together, and one place has one echo.
-- **Still, place and voice go together, a little.** Calls with one echo sound more alike than calls with two (.71, this rule held). Within one and the same day this is less clear, .64 to .69. So the echo may help the voice. It cannot replace it.
+- **That it names the caller is not shown.** The pulses of the whale's own head say whether two calls have one voice or two. The echo guesses that no better than a coin: .47 (.26 to .72), where .50 is chance and we had asked for .65. On the sound on which we made the rules it was .78. So an effect as strong as there is ruled out, a weaker one is not.
+- **Two voices often share one echo.** That is the likely reason, and we found it afterwards. In 9 of 17 pairs of calls with two different voices both had the same echo. Whales that call one after the other are probably close together, and one place has one echo.
+- **Still, place and voice go together, a little.** Calls with one echo sound more alike than calls with two (.71, this rule held). Within one and the same day this is less clear, .64 to .69. So the echo may help the voice. That it could take its place is not shown.
 
 ![Four panels of dots, known sound left, the test right. In both the blue dots, one voice, lie above the grey band in two of three cases. The orange dots, two voices, lie mostly below it on the known sound, but 9 of 17 lie above it in the test](../../experiments/echo-tells-who/pairs.png)
 
@@ -18,11 +18,11 @@
 | Question | What was asked for | Known sound | **The test** | Held? | In plain words |
 | --- | --- | --- | --- | --- | --- |
 | 1. Is there a fingerprint? | 50 of 100 calls steady, at most 2 of 100 alike by chance | 84, and .4 | **85, and .3** | held | the ground marks nearly every call with its place |
-| 2. Does it tell who, judged by the spacing of the head's pulses? | told apart .65 or more, both ranges above .50 | .78 (.71 to .89; .70 to .87) | **.47** (.26 to .72; .27 to .71), 51 and 17 pairs | **not held** | no better than a coin |
+| 2. Does it tell who, judged by the spacing of the head's pulses? | told apart .65 or more, both ranges above .50 | .78 (.71 to .89; .70 to .87) | **.47** (.26 to .72; .27 to .71), 51 and 17 pairs | **not held** | like a coin, but with 17 pairs of two voices the range is wide |
 | 3. Does it tell who, judged by the whole row of pulses? | the same | .72 (.66 to .75; .66 to .77) | **.71** (.64 to .75; .62 to .78), 245 and 96 pairs | held | calls with one echo also sound more alike, [within one day](../../experiments/echo-tells-who/details.md#one-day-at-a-time) a little less clearly |
 | 4. Does a quick next call come from the same whale? | from one place: both lower ends above 50 of 100. With one spacing: above 37 | 69 and 86 | **77** (64 to 88; 64 to 89) of 64 next calls, and 9 of 9 | held, but it counts for nothing | "from one place" is not "from one whale" |
 
-**Rules 2 and 3 were to carry the question together. One of them failed, so the answer is no.**
+**Rules 2 and 3 were to carry the question together. One of them failed, so the test does not show that the echo tells who.**
 
 ## Why ask
 
@@ -59,7 +59,7 @@ All of this was asked after the count. It explains, it does not prove ([details]
 
 ## What it does not show
 
-- **That the echo knows nothing of the caller.** The range of rule 2 goes up to .72, and rule 3 held. Shown is only that it does not name the caller by itself.
+- **That the echo knows nothing of the caller.** The range of rule 2 goes up to .72, and rule 3 held. A test with more pairs of two voices may still find something. But even .72 would be far from a name.
 - **That the whales lay side by side.** This explanation came after the count. A test of its own has to show it.
 - **Many places.** 64 of the 68 pairs behind rule 2 come from two recorders at one spot. All 68 come from 16 encounters on 12 days. At 12 recorders elsewhere in the Pacific only 4 pairs have two clear spacings, too few to say anything.
 - **Meaning.** Not who answers whom, nor why.
