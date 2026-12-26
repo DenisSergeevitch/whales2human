@@ -1,0 +1,113 @@
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+first tag bout earlier slots unknown Y sw061b 11 2 False 1
+first tag bout earlier slots unknown Y sw061b 11 3 False 1
+first tag bout earlier slots unknown Y sw061b 37 1 False 0
+first tag bout earlier slots unknown Y sw061b 39 1 False 0
+first tag bout earlier slots unknown Y sw061b 42 3 False 1
+first tag bout earlier slots unknown Y sw061b 60 1 False 1
+first tag bout earlier slots unknown Y sw078a 6 1 False 1
+first tag bout earlier slots unknown Y sw078a 6 3 False 0
+first tag bout earlier slots unknown Y sw078a 6 7 False -1
+first tag bout earlier slots unknown Y sw085a 16 1 False 0
+first tag bout earlier slots unknown Y sw100b 2 1 False 0
+comparison strata dates IDs treated N delta lower upper
+all
+third raw (('first', 2, 6, 6), ('repeat', 224, 362, 375), ('back', 0, 0, 0))
+third 6 4 3 6 45 -0.59010385 -0.59010385 -0.59010385
+third matched (('first', 2, 6, 6), ('repeat', 32, 39, 39), ('back', 0, 0, 0))
+later-number 2 2 2 2 10 -0.12500000 -0.19230769 +0.07692308
+third-twice 1 1 1 1 2 -1.00000000 -1.00000000 -1.00000000
+original matched (('first', 3, 8, 8), ('repeat', 48, 61, 61), ('back', 0, 0, 0))
+at least 7 seconds (('first', 3, 8, 8), ('repeat', 47, 59, 59), ('back', 0, 0, 0))
+overlapping target with another matched case (('first', 1, 2, 2), ('repeat', 23, 23, 23), ('back', 0, 0, 0))
+cyclic at or below, total, share 39132 2328480 +0.01680581
+drop-first 8 -0.52632822 -0.35054726
+flip-first 8 -0.56772886 -0.28303863
+flip-repeat 61 -0.49580712 -0.36994407
+prior 6 4 3 7 47 -0.63070996 -0.63070996 -0.63070996
+nearest direction threshold counts -1 0 [('-1', 3), ('0', 4), ('none', 1)]
+nearest direction threshold counts -1 11 [('-1', 1), ('0', 3), ('none', 4)]
+later 6 4 3 7 29 -0.28679245 -0.28679245 -0.28679245
+nearest direction threshold counts 1 0 [('-1', 2), ('0', 5), ('none', 1)]
+nearest direction threshold counts 1 11 [('-1', 1), ('0', 5), ('none', 2)]
+common sw061b 37 (('first', 0, 1, 1), ('repeat', 18, 20, 20), ('back', 1, 1, 1))
+common sw061b 42 (('first', 1, 1, 1), ('repeat', 5, 6, 6), ('back', 1, 1, 1))
+common sw078a 6 (('first', 1, 2, 2), ('repeat', 2, 3, 3), ('back', 1, 2, 2))
+common weights first-repeat back-repeat first-back -0.28664091 +0.00041402 -0.28705493
+two-arm weights -0.30379747 +0.01265823 -0.25000000
+FORK
+third raw (('first', 1, 2, 2), ('repeat', 52, 88, 92), ('back', 0, 0, 0))
+third 2 2 1 2 11 -0.48000000 -0.48000000 -0.48000000
+third matched (('first', 1, 2, 2), ('repeat', 7, 9, 9), ('back', 0, 0, 0))
+later-number 1 1 1 1 3 -0.50000000 -0.50000000 +0.00000000
+third-twice 0 0 0 0 0 - - -
+original matched (('first', 1, 3, 3), ('repeat', 12, 18, 18), ('back', 0, 0, 0))
+at least 7 seconds (('first', 1, 3, 3), ('repeat', 12, 18, 18), ('back', 0, 0, 0))
+overlapping target with another matched case (('first', 1, 1, 1), ('repeat', 3, 3, 3), ('back', 0, 0, 0))
+cyclic at or below, total, share 24 80 +0.30000000
+drop-first 3 -0.66666667 -0.16666667
+flip-first 3 -0.66666667 +0.05263158
+flip-repeat 18 -0.57309942 -0.19883041
+prior 2 2 1 3 13 -0.61764706 -0.61764706 -0.61764706
+nearest direction threshold counts -1 0 [('-1', 2), ('0', 1)]
+nearest direction threshold counts -1 11 [('-1', 1), ('0', 1), ('none', 1)]
+later 2 2 1 3 12 -0.26666667 -0.26666667 -0.26666667
+nearest direction threshold counts 1 0 [('0', 3)]
+nearest direction threshold counts 1 11 [('0', 3)]
+common sw078a 6 (('first', 1, 2, 2), ('repeat', 2, 3, 3), ('back', 1, 2, 2))
+common weights first-repeat back-repeat first-back -0.16666667 -0.16666667 +0.00000000
+two-arm weights -0.16666667 -0.16666667 +0.00000000
+others
+third raw (('first', 1, 4, 4), ('repeat', 172, 274, 283), ('back', 0, 0, 0))
+third 4 2 2 4 34 -0.63852243 -0.63852243 -0.63852243
+third matched (('first', 1, 4, 4), ('repeat', 25, 30, 30), ('back', 0, 0, 0))
+later-number 1 1 1 1 7 +0.16666667 +0.16666667 +0.16666667
+third-twice 1 1 1 1 2 -1.00000000 -1.00000000 -1.00000000
+original matched (('first', 2, 5, 5), ('repeat', 36, 43, 43), ('back', 0, 0, 0))
+at least 7 seconds (('first', 2, 5, 5), ('repeat', 35, 41, 41), ('back', 0, 0, 0))
+overlapping target with another matched case (('first', 0, 1, 1), ('repeat', 20, 20, 20), ('back', 0, 0, 0))
+cyclic at or below, total, share 1458 29106 +0.05009276
+drop-first 5 -0.61558274 -0.32736912
+flip-first 5 -0.65982555 -0.23088763
+flip-repeat 43 -0.49050795 -0.37762955
+prior 4 2 2 4 34 -0.63852243 -0.63852243 -0.63852243
+nearest direction threshold counts -1 0 [('-1', 1), ('0', 3), ('none', 1)]
+nearest direction threshold counts -1 11 [('0', 2), ('none', 3)]
+later 4 2 2 4 17 -0.30000000 -0.30000000 -0.30000000
+nearest direction threshold counts 1 0 [('-1', 2), ('0', 2), ('none', 1)]
+nearest direction threshold counts 1 11 [('-1', 1), ('0', 2), ('none', 2)]
+common sw061b 37 (('first', 0, 1, 1), ('repeat', 18, 20, 20), ('back', 1, 1, 1))
+common sw061b 42 (('first', 1, 1, 1), ('repeat', 5, 6, 6), ('back', 1, 1, 1))
+common weights first-repeat back-repeat first-back -0.38142292 +0.13241107 -0.51383399
+two-arm weights -0.39473684 +0.13157895 -0.50000000
+FORK 19-03-2015 raw (('first', 1, 1, 1), ('repeat', 11, 16, 16), ('back', 0, 0, 0))
+third-19-03-2015 1 1 1 1 2 +0.00000000 +0.00000000 +0.00000000
+matched (('first', 1, 1, 1), ('repeat', 1, 1, 1), ('back', 0, 0, 0))
+FORK 26-03-2015 raw (('first', 0, 1, 1), ('repeat', 37, 66, 70), ('back', 0, 0, 0))
+third-26-03-2015 1 1 1 1 9 -0.75000000 -0.75000000 -0.75000000
+matched (('first', 0, 1, 1), ('repeat', 6, 8, 8), ('back', 0, 0, 0))
+FORK 31-03-2015 raw (('first', 0, 0, 0), ('repeat', 4, 6, 6), ('back', 0, 0, 0))
+third-31-03-2015 0 0 0 0 0 - - -
+matched (('first', 0, 0, 0), ('repeat', 0, 0, 0), ('back', 0, 0, 0))
+three arms omit 02-03-2015
+common sw078a 6 (('first', 1, 2, 2), ('repeat', 2, 3, 3), ('back', 1, 2, 2))
+common weights first-repeat back-repeat first-back -0.16666667 -0.16666667 +0.00000000
+two-arm weights -0.16666667 -0.16666667 +0.00000000
+three arms omit 10-04-2015
+common sw061b 37 (('first', 0, 1, 1), ('repeat', 18, 20, 20), ('back', 1, 1, 1))
+common sw061b 42 (('first', 1, 1, 1), ('repeat', 5, 6, 6), ('back', 1, 1, 1))
+common sw078a 6 (('first', 1, 2, 2), ('repeat', 2, 3, 3), ('back', 1, 2, 2))
+common weights first-repeat back-repeat first-back -0.28664091 +0.00041402 -0.28705493
+two-arm weights -0.30379747 +0.01265823 -0.25000000
+three arms omit 19-03-2015
+common sw061b 37 (('first', 0, 1, 1), ('repeat', 18, 20, 20), ('back', 1, 1, 1))
+common sw061b 42 (('first', 1, 1, 1), ('repeat', 5, 6, 6), ('back', 1, 1, 1))
+common weights first-repeat back-repeat first-back -0.38142292 +0.13241107 -0.51383399
+two-arm weights -0.39473684 +0.13157895 -0.50000000
+three arms omit 26-03-2015
+common sw061b 37 (('first', 0, 1, 1), ('repeat', 18, 20, 20), ('back', 1, 1, 1))
+common sw061b 42 (('first', 1, 1, 1), ('repeat', 5, 6, 6), ('back', 1, 1, 1))
+common sw078a 6 (('first', 1, 2, 2), ('repeat', 2, 3, 3), ('back', 1, 2, 2))
+common weights first-repeat back-repeat first-back -0.28664091 +0.00041402 -0.28705493
+two-arm weights -0.30379747 +0.01265823 -0.25000000
