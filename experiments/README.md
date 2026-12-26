@@ -1,4 +1,7 @@
 # Reproduce the findings
+
+[T-3578 · Unfamiliar coda types still receive familiar names at matched coverage](type-refusal/README.md) · [Plan](type-refusal/plan.md) · [Output](type-refusal/result.txt). At 80% known coverage, nearest examples accepted 8.64%, 43.69% and 34.65% of withheld types’ examples in Dominica, the Pacific and the Balearics. Nearest means accepted 8.93%, 47.37% and 50.10%.
+
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
 **Inputs.** [`tools/originals.py`](../tools/originals.md) fetches the original files that a study pins, for example `python3 tools/originals.py get "$D" experiments/duet` ([#3093](https://github.com/DenisSergeevitch/whales2human/pull/3093)).
