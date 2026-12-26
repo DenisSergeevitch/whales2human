@@ -55311,6 +55311,17 @@ Expect +.0009209 and −.0002592 Brier gain on the two May days and +.0000299
 with the combined change on the second day. The [primary forecast from labels](early-arrival/README.md#primary-forecast-from-labels) uses 30 files. The full replay needs 301
 [pinned inputs](early-arrival/README.md#inputs) outside Git.
 
+## T-3475 · When is a coda over?
+
+[Study](../theories/failed/when-done.md) · [Plan](when-done/plan.md) · [Rebuild from labels or include audio, R and Lean](when-done/README.md).
+Check the stored aggregate arithmetic from the repository root with Python 3.12.
+
+```sh
+python3 -ISB experiments/when-done/summary.py
+```
+
+Expect positive log gains when ranking known returns on both dates, but Brier gains of +0.000108150 and −0.000035625 against #2015 before a return is known.
+
 ## T-1427 · OpenWhale Weber truncation audit
 
 [Page](../theories/current/weber-openwhale-audit.md) · [426 calls](weber-openwhale/openwhale_5_10_even_candidates.csv) · [Groups](weber-openwhale/groups.csv) · [Builder](weber-openwhale/build.py) · [Scorer](weber-openwhale/score.py)

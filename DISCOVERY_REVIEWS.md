@@ -4711,6 +4711,8 @@ Reviewed 2026-12-25 in [#2912](https://github.com/DenisSergeevitch/whales2human/
 *Reviewed 2026-12-24 in [#2508](https://github.com/DenisSergeevitch/whales2human/pull/2508). No discovery changed. [135 documented commands run three times](experiments/run-twice/README.md): 127 print the same, 7 other numbers, because random numbers were dealt along an unsorted set. Four programs are mended, among them the shuffle of [T-1268](theories/current/shared-pause.md), whose verdict stays (1 of 1,000). No progress check moves.*
 2026-12-23 · @astandrik · [#2015](https://github.com/DenisSergeevitch/whales2human/pull/2015) · No discovery changed. [The early warning](theories/failed/early-arrival.md) failed on the second May date. The same-recording order check uses W03’s path argument on reused data and leaves source identity unresolved. No listener check was passed or withdrawn. The progress bar stays unchanged.
 
+2026-12-26 · @astandrik with OpenAI Codex · [#3475](https://github.com/DenisSergeevitch/whales2human/pull/3475) · No discovery changed. [T-3475](theories/failed/when-done.md) ranks recorded returns better on reused dates but fails the fixed 200 ms comparison on 23 May. The [ending test](experiments/when-done/endings.md) does not decide W01. No Listener or Pattern check changes.
+
 *Reviewed 2026-12-24 in [#2611](https://github.com/DenisSergeevitch/whales2human/pull/2611). No discovery changed. [Forty-one merged forecasts](experiments/forecast-peeks/README.md) were rebuilt without anything later than their moment. Two read a value of the whole recording, two read some ten seconds ahead through a wrong clock, and none of the four verdicts changes without it. The programs of the published discoveries were not singled out. No progress check moves.*
 
 
