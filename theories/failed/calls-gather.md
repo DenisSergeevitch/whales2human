@@ -41,6 +41,8 @@ The interval leaves out one tag at a time. The sign turns when gm10_157b is left
 - Seven tags, and only two years. The table does not say whether some follows held experiments.
 - **Corrected:** the plan first named a wrong data DOI and place. A dated note there gives the right ones.
 
+**Who had seen this table before.** @NikitaZhidkov listed it on 24 December in the [plan of T-2629](../../experiments/voice-or-mover/plan.md) and passed it over: with one tag per group it cannot follow a single companion. That is true here too. We ask only about the spacing of the whole group. Our plan did not name this.
+
 **What the authors had found.** Outside foraging these whales were more silent in larger and closer groups. That compares states. We add that within a follow, calling does not foretell the next step of spacing.
 
 ## Next
