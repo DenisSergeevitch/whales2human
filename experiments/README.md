@@ -59178,6 +59178,8 @@ Expect `visits  160  expected  290.9  seen  266.0  missing +0.086  (+0.018, +0.1
 
 [Result](../theories/current/right-whale-replies.md) · [plan](right-whale-replies/plan.md) · [model](right-whale-replies/model.py), [program](right-whale-replies/replies.py), [score](right-whale-replies/output.txt), [made-up bays](right-whale-replies/trials.txt) · [gate](right-whale-replies/rebuild.txt) · [second program](right-whale-replies/check.txt) · [reviewer's program](right-whale-replies/review_check.py), [output](right-whale-replies/review_check.txt) · [other starting values](right-whale-replies/starts.py), [output](right-whale-replies/starts.txt) · [every check with the background in bounds](right-whale-replies/held.py), [output](right-whale-replies/held.txt) · [many starts](right-whale-replies/best.py). Python with NumPy and SciPy.
 
+[T-3528 · One caller along a chain of recorder labels](recorder-paths/README.md) · [Plan](recorder-paths/plan.md) · [Scope](../theories/current/recorder-paths.md). Run `python3 -I experiments/recorder-paths/run.py "$DATA/ccb.RData"` with NumPy and SciPy, then use the linked private reconstruction check.
+
 The input is `ccb.RData` of [S2761K](../SOURCES.md#s2761k-right-whale-up-calls), kept outside the repository. No licence is stated, so download it from the authors.
 
 ```sh
