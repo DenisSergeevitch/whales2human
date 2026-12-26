@@ -113,3 +113,9 @@ For the overlap controls use floor bins, match only onset-anchored pairs
 on the observed record, preserve that pairing under displacement.
 Use clip bounds. Audio check uses peak absolute successive sample difference
 within 2 ms vs the higher peak at ±25 ms. Displacements need not be silent.
+
+## Publication note, 26 December 2026
+
+Added after analysis. The [first plan on this branch](https://github.com/yes-i-like-pina-coladas/whales2human/blob/8d0530f69215c5de8619be369cc7bd295ac285f7/experiments/arrival-overlap/plan.md) preserves the text of local revision `6c5066321`. The publication branch consolidates later development. Dates and hashes describe local work, without independent registration.
+
+The [joining guide](../../theories/current/joining-summary.md) and [block shifts (#1253)](https://github.com/DenisSergeevitch/whales2human/pull/1253) already constrain claims about overlap in the same Dominica records. Here the comparison holds both internal rhythms fixed, ranks their placement within each overlapping pair and asks whether the later clicks were predictable before they occurred. Better performance than admissible shifts and the wearer's own pace on new encounters would distinguish a stable timing rule from a coincidence. The best-tenth count and next-click checks came after the primary score. The assignment limits in [interval following (#1513)](https://github.com/DenisSergeevitch/whales2human/pull/1513) also apply.

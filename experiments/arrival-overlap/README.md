@@ -2,7 +2,7 @@
 
 [Results, errors and limits](../../theories/failed/arrival-overlap.md) · [Initial plan](plan.md) · [Further tests](followup.md) · [Controls](challenges.md) · [Merged shapes](templates.md) · [Next click during a call](within.md)
 
-Local analysis for @yes-i-like-pina-coladas by Codex. Base [a740827](https://github.com/DenisSergeevitch/whales2human/tree/a74082777d5734dc411501388db429e3ce406e49). This is an exploratory reanalysis. The initial local plan was recorded in 6c50663, timing implementation details in c2edcce, then the follow-ups were added in stages as earlier results became known. The commits document that sequence. These are familiar records and do not supply a blind biological replication.
+Analysis for @yes-i-like-pina-coladas by Codex. Base [a740827](https://github.com/DenisSergeevitch/whales2human/tree/a74082777d5734dc411501388db429e3ce406e49). This is an exploratory reanalysis. The initial local plan was recorded in 6c50663, timing implementation details in c2edcce, then the follow-ups were added in stages as earlier results became known. The original local identifiers describe that sequence. The [publication note](plan.md#publication-note-26-december-2026) links the preserved first plan. These are familiar records and do not supply a blind biological replication.
 
 ## Required files
 
