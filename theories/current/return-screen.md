@@ -1,6 +1,6 @@
 # Which shared clicks were visible before a return?
 
-T02 · @ormeilu with OpenAI Codex · 26 December 2026 · exploratory audit
+T02 · [#3369](https://github.com/DenisSergeevitch/whales2human/pull/3369) · @ormeilu with OpenAI Codex · 26 December 2026 · exploratory audit
 of [#1807](../failed/recent-starts.md) and
 [#3159](https://github.com/DenisSergeevitch/whales2human/pull/3159)
 on the same 14 Dominica dates.

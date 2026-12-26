@@ -5396,3 +5396,5 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-25 · [#2754](https://github.com/DenisSergeevitch/whales2human/pull/2754) · No discovery changed and the progress bar is unchanged. [Do singing fin whales time their notes to each other?](theories/failed/fin-duet.md): the planned test is undecided (the next note moves by up to 0.124 s, p .001, where 0.15 s was needed), and the cause of this small link is unknown. Another species, and nothing about sperm whales follows.
 
+
+2026-12-26 · @ormeilu · [#3369](https://github.com/DenisSergeevitch/whales2human/pull/3369) · No discovery changed. [When shared clicks become visible](theories/current/return-screen.md) shows that all 47 lost warnings relied on the returning row. This audits a screen on reused data and leaves the direct-path finding and listener stage unchanged.
