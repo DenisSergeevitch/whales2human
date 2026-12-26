@@ -17,8 +17,9 @@ FREQUENCY = np.fft.rfftfreq(256, 1 / 16000)[BAND]
 WINDOW = tukey(256, alpha=0.5)[:, None]
 
 
-def verify(folder):
-    pins = re.findall(r"^([0-9a-f]{64})  (\S+)$", (HERE / "mixture-plan.md").read_text(), re.MULTILINE)
+def verify(folder, panel="development"):
+    plan = {"development": "mixture-plan.md", "test": "cancel-plan.md"}[panel]
+    pins = re.findall(r"^([0-9a-f]{64})  (\S+)$", (HERE / plan).read_text(), re.MULTILINE)
     common = re.findall(r"[a-f0-9]{64}", (HERE / "audio-plan.md").read_text())
     (days,) = re.findall(
         r"^([a-f0-9]{64})  experiments/whale-minutes/days.csv$", (HERE / "plan.md").read_text(), re.MULTILINE

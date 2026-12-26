@@ -1,4 +1,4 @@
-"""Apply the held-out channel test to the old, labelled Blake examples. No known truth here."""
+"""Apply the two four-channel tests to the original Blake examples. No known truth here."""
 
 import csv
 import re
@@ -10,6 +10,7 @@ import soundfile as sf
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import audio
+import cancel
 from predict import TABLES, Test, clicks, delays
 from recount import checked
 
@@ -41,6 +42,7 @@ def run(folder, raw):
         marks[unit] = clicks(folder, dev, stamps)
 
     placements, seen = [], set()
+    spatial = []
     print("Pair both reversed +120 -120 flanks    post hoc: 32 and 48 sample lag margins, local gap masks")
     for i, (r, (origin, pair, control)) in enumerate(cases, 1):
         unit = r[4]
@@ -51,13 +53,20 @@ def run(folder, raw):
         a, b = [delays(rec, *(table[origin + t] for t in mark.flanks)) for mark in pair]
         centre = origin + round(sum(mark.centre for mark in pair) / 2)
 
-        def clip(at, source=path):
-            return sf.read(source, start=at - 128, frames=256, dtype="float64")[0]
+        def clip(at, half=128, source=path):
+            return sf.read(source, start=at - half, frames=2 * half, dtype="float64")[0]
 
         test = Test(a, b)
         direct = test.decide(clip(centre))
         reversed_b = Test(a, -b).decide(clip(centre))
         early, late = [test.decide(clip(centre + d)) for d in (-1920, 1920)]
+        ca, cb = [
+            cancel.response(lag, [clip(origin + t, 64) for t in mark.flanks])
+            for lag, mark in zip((a, b), pair, strict=True)
+        ]
+        y = cancel.spectra(clip(centre, 64))
+        flags = [cancel.decide(y, ca, cb), cancel.decide(y, ca, cb.conj())]
+        flags.extend(cancel.decide(cancel.spectra(clip(centre + d, 64)), ca, cb) for d in (1920, -1920))
         flank = []
         for point in pair:
             for t in point.flanks:
@@ -65,6 +74,8 @@ def run(folder, raw):
                 # Translate both predictions before rounding their midpoint.
                 mid = origin + round(sum(p.centre for p in pair) / 2 + t - point.centre)
                 flank.append(test.decide(clip(mid)))
+                flags.append(cancel.decide(cancel.spectra(clip(mid, 64)), ca, cb))
+        spatial.append((i, abs(pair[0].centre - pair[1].centre), *flags))
         placements.extend(flank)
         margins = [audio.margins(path, origin, pair, w) for w in (32, 48)]
         gaps = []
@@ -82,6 +93,17 @@ def run(folder, raw):
     print("Both at flank placements", placements.count(1), "of", len(placements), "unique flank peaks", len(seen))
     with (HERE / "cases.csv").open() as f:
         sensitivity(list(csv.DictReader(f)))
+    print("Cancellation: pair separation(samples) both conjugate +120 -120 four flanks")
+    for row in spatial:
+        print(*row)
+    for short in (True, False):
+        part = [r for r in spatial if (r[1] < 64) == short]
+        print(
+            "Under 4ms" if short else "Rest",
+            len(part),
+            "pairs, positives by column",
+            *[c.count(1) for c in list(zip(*part))[2:]],
+        )
 
 
 if __name__ == "__main__":

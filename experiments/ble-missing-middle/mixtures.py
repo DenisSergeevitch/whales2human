@@ -1,4 +1,4 @@
-"""T-3326. Build paired known-input trials. python -IB mixtures.py AEON_DIR OUTPUT_DIR"""
+"""T-3326. Build paired known-input trials. python -IB mixtures.py DATA_DIR OUTPUT_DIR [development|test]"""
 
 import base64
 import csv
@@ -17,7 +17,11 @@ import soundfile as sf
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import audio
+import cancel
 from predict import TABLES, Test, clicks, delays, verify
+
+START = {"2023": "20230214", "2024": "20240419", "2022": "20220107", "VAC2019-510": "20191022"}
+PANELS = {"development": ("2023", "2024"), "test": ("2022", "VAC2019-510")}
 
 
 def arc(a, b):
@@ -26,7 +30,7 @@ def arc(a, b):
 
 def select_files(dev):
     """Choose one file pair per eligible 21-day block using only the file and track summaries."""
-    first = datetime.strptime({"2023": "20230214", "2024": "20240419"}[dev], "%Y%m%d")
+    first = datetime.strptime(START[dev], "%Y%m%d")
     with (TABLES / "days.csv").open() as f:
         good = {r["day"] for r in csv.DictReader(f) if r["recorder"] == dev and r["kind"] == "sperm"}
     with gzip.open(TABLES / f"recordings/{dev}.csv.gz", "rt") as f:
@@ -57,6 +61,7 @@ class Donor(NamedTuple):
     bearing: float
     delay: np.ndarray
     cut: np.ndarray  # 1 s with margins for all placements and background
+    response: np.ndarray
 
 
 def donors(path, rec, bearing, marks, flow):
@@ -96,7 +101,9 @@ def donors(path, rec, bearing, marks, flow):
         if not rms > 0:
             raise ValueError("degenerate click")
         cut = samples[t - 11200 : t + 9600].astype(float) / rms
-        chosen.append(Donor(t, direction, delays(rec, marks[lft], marks[rgt]), cut))
+        lag = delays(rec, marks[lft], marks[rgt])
+        pattern = cancel.response(lag, [samples[j - 64 : j + 64] for j in (lft, rgt)])
+        chosen.append(Donor(t, direction, lag, cut, pattern))
         if len(chosen) == 8:
             break
     flow.append(len(chosen))
@@ -130,7 +137,7 @@ def peaks(mixture, calibration, detector, expected, single):
     return "".join(flags)
 
 
-def trials(x, y, rank, calibration, detector):
+def trials(x, y, rank, calibration, detector, other):
     normal, reverse = Test(x.delay, y.delay), Test(x.delay, -y.delay)
     for ms, db in itertools.product((*range(8), 32), (-6, 0, 6)):
         half = ms * 8 * (1 if rank % 2 else -1)
@@ -141,22 +148,28 @@ def trials(x, y, rank, calibration, detector):
         for mix, single in zip(mixes, (None, ta, tb, None, None), strict=True):
             values.append(peaks(mix, calibration, detector, expected, single))
         result = ["-"] * 6
+        pattern = ["-"] * 7
         tests = "-"
         if ms < 8:
             result = [normal.decide(mix[7872:8128]) for mix in mixes]
             result.append(reverse.decide(mixes[0][7872:8128]))
             tests = normal.tests(mixes[0][7872:8128])
-        yield (ms, db, *result, *values, tests)
+            a, b = x.response, y.response
+            waves = [cancel.spectra(mix[7936:8064]) for mix in mixes]
+            pattern = [cancel.decide(w, a, b) for w in waves]
+            pattern.append(cancel.decide(waves[0], a, b.conj()))
+            pattern.append("-" if other is None else cancel.decide(waves[0], a, other.response))
+        yield (ms, db, *result, *values, tests, *pattern)
 
 
-def inputs(folder, recorders):
-    with (HERE / "donors.csv").open() as f:
+def inputs(folder, recorders, panel="development"):
+    with (HERE / ("donors.csv" if panel == "development" else "test-files.csv")).open() as f:
         manifest = list(csv.DictReader(f))
     jobs = []
-    for dev in ("2023", "2024"):
+    for dev in PANELS[panel]:
         for k, pair in select_files(dev):
             for stamp, _, bearing, *_ in pair:
-                name = recorders[dev]["amar"] + "." + stamp + ".flac"
+                name = recorders[dev]["amar"] + "." + stamp + (".wav" if dev == "2022" else ".flac")
                 jobs.append((dev, str(k), name, bearing))
     if [job[:3] for job in jobs] != [(r["deployment"], r["block"], r["file"]) for r in manifest]:
         raise ValueError("file selection differs")
@@ -169,9 +182,19 @@ def inputs(folder, recorders):
     return jobs
 
 
-def run(folder, dest):
-    recorders = verify(folder)
-    jobs = inputs(folder, recorders)
+def decoy(blocks, block, x, y):
+    keys = list(blocks)
+    i = keys.index(block)
+    for key in keys[i + 1 :] + keys[:i]:
+        for z in blocks[key][1]:
+            if min(abs(arc(z.bearing, d.bearing)) for d in (x, y)) >= 200:
+                return key, z
+    return "-", None
+
+
+def run(folder, dest, panel="development"):
+    recorders = verify(folder, panel)
+    jobs = inputs(folder, recorders, panel)
     sys.path.insert(0, str(HERE.parent / "adeon"))
     import lander
 
@@ -201,6 +224,15 @@ def run(folder, dest):
                 "N",
                 "C",
                 "tests",
+                "both",
+                "onlyA",
+                "onlyB",
+                "background",
+                "delayed",
+                "conjugate",
+                "decoy",
+                "otherblock",
+                "othercentre",
             ]
         )
         for dev, group in itertools.groupby(jobs, key=lambda j: j[0]):
@@ -208,21 +240,25 @@ def run(folder, dest):
             records = clicks(folder, dev, [j[2].split(".")[1] for j in files])
             rec = recorders[dev]
             cal = audio.geometry(rec, lander)
+            blocks = {}
             for block, pair in itertools.groupby(files, key=lambda j: j[1]):
                 selected = []
                 for _, _, name, bearing in pair:
                     flow = [dev, block, name]
                     selected.append(donors(folder / name, rec, bearing, records[name.split(".")[1]], flow))
                     track.writerow(flow)
+                blocks[block] = selected
+            for block, selected in blocks.items():
                 print(dev, block, *map(len, selected), flush=True)
                 for rank, (x, y) in enumerate(zip(*selected, strict=False), 1):
                     if abs(arc(x.bearing, y.bearing)) < 200:
                         continue
-                    for trial in trials(x, y, rank, cal, lander):
-                        write.writerow((dev, block, rank, x.t, y.t, *trial))
+                    key, other = decoy(blocks, block, x, y)
+                    for trial in trials(x, y, rank, cal, lander, other):
+                        write.writerow((dev, block, rank, x.t, y.t, *trial, key, other.t if other else "-"))
                 out.flush()
                 log.flush()
 
 
 if __name__ == "__main__":
-    run(Path(sys.argv[1]), Path(sys.argv[2]))
+    run(Path(sys.argv[1]), Path(sys.argv[2]), *sys.argv[3:])
