@@ -54394,7 +54394,7 @@ python3 -I $E/second.py page68.svg clall.txt
 
 Expect [13 against 8.49, p .074](coda-then-hunt/score.txt) from [both](coda-then-hunt/second.txt). We took the list of single descents out of what the second program prints.
 
-## T-NEW · Own descent coda and hunt length
+## T-3269 · Own descent coda and hunt length
 
 [Page](../theories/failed/caller-descent-hunt-length.md) · [Plan](caller-descent-hunt-length/plan.md) · [Score](caller-descent-hunt-length/score.py) · [Second program](caller-descent-hunt-length/recount.py)
 
