@@ -29,7 +29,7 @@ def run(directory):
             print('collision ms', radius, 'quartet', first, 'AABB ABAB ABBA')
             q = list(range(first, first+4))
             result = gaps(q, seq, True)
-            print('  separation ms', *result)
+            print('  separation ms', *(result or ['abstain']))
             other = []
             ids = list(seq)
             for j in range(len(ids)-3):
