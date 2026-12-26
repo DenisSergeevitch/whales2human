@@ -71,6 +71,14 @@ remaining date counts as one group. No group was reserved. The
 ranges above omit one group at a time. They describe sensitivity,
 with possible repeated individuals even across groups.
 
+## Dates with paired catalogues
+
+2026-12-26 · @alitsvin · [#3266](https://github.com/DenisSergeevitch/whales2human/pull/3266) · [Report and replay](../../experiments/id-centre-bridgeaudit/README.md)
+
+The five dates in [#3241](https://github.com/DenisSergeevitch/whales2human/pull/3241) cover at most 30 of 54 pairs across four groups, below the original minimum of 50 pairs in six groups. Movement peaks numbered 11 versus 10. The pooled difference reverses if either March 2 or March 19 is omitted. Equal group weights preserve the sign.
+
+These are published totals before any matching of individual clicks between tags. Date overlap alone cannot identify a caller or show that the other catalogue contains a missing click. Seek additional synchronized dates with independently assigned sources.
+
 ## Replay from the repository root
 
 Use Python 3.11 or newer with NumPy and SciPy (tested with 2.5.5
