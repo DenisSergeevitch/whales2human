@@ -1,0 +1,5 @@
+0% of calls answered on purpose: found in 2%, median observed/expected 0.98
+5% of calls answered on purpose: found in 40%, median observed/expected 1.31
+10% of calls answered on purpose: found in 83%, median observed/expected 1.52
+15% of calls answered on purpose: found in 93%, median observed/expected 1.64
+20% of calls answered on purpose: found in 100%, median observed/expected 1.81
