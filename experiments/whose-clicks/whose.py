@@ -3,12 +3,16 @@
   python3 whose.py pack ROWS ROWS.npz                 all rows that rows.py cut, in one file
   python3 whose.py learn ROWS.npz MODELS STEPS        teaches the networks and the regressions at the open places, and sets the limits on fortnights that did not teach. Writes MODELS/*.pt, ways.json
   python3 whose.py score ROWS.npz MODELS PART         test 1. PART is check (the fortnights that did not teach) or closed (the places that nothing here has heard)
+  python3 whose.py table ROWS.npz MODELS PART OUT.csv.gz   what every way says about each row of a part
+  python3 whose.py again closed.csv.gz ways.json closed    test 1 once more from such a table, without sound and without a graphics card
   python3 whose.py codas ROWS.npz GIVEN.npz TABLE.csv MODELS   test 2. GIVEN.npz holds the rows of TABLE.csv, those of #3170 with loudness and what their pulses showed
   python3 whose.py apply GIVEN.npz MODELS OUT.csv.gz  what the ways say about rows of rows.py given
+  python3 whose.py count OUT.csv.gz                   how many of these each way takes, by recorder
 
 The network gets 16 ms of each click from one hydrophone at a time, each click as loud as the others. It does not get the times of the clicks, their direction, their loudness, the place or the day.
 Every step loads the rows of its own part and no others. If somebody starts the language model on this computer, teaching stops within seconds."""
 
+import collections
 import csv
 import datetime
 import gzip
@@ -367,7 +371,14 @@ def compare(rows, k, said, limits):
 
 def score(rows, models, which):
     ways = json.loads((pathlib.Path(models) / "ways.json").read_text())
-    said = values(rows, models, ways)
+    said, five = values(rows, models, ways), values(rows, models, ways, True)["network"]
+    tell(rows, said, five, ways, which)
+    silence(rows, models)
+    swap(rows, models, ways["network"]["limit"])
+
+
+def tell(rows, said, five, ways, which):
+    """Everything about test 1 that follows from what the ways said about each row"""
     both = {m for m in np.unique(rows.month) if len(set(rows.sperm[rows.month == m])) == 2}
     fair = np.isin(rows.month, sorted(both))
     vote = VOTE if which == "closed" else sorted(set(rows.place[fair & ~rows.like]))
@@ -390,14 +401,86 @@ def score(rows, models, which):
         compare(rows, ~rows.like & (rows.place == place), said, ways)
     print("rows that look like codas, all months")
     compare(rows, rows.like, said, ways)
-    five = values(rows, models, ways, True)["network"]
     print("network with the first five clicks only: in order {:.3f} ({:.3f} to {:.3f})".format(*order(rows, main, five)))
     for low, high, v in zip(LEVELS[:-1], LEVELS[1:], range(1, len(LEVELS)), strict=True):
         s, o = (a[main & (rows.level == v) & (rows.sperm == side)] for side in (True, False))
         if len(s) and len(o):
             print(f"  {low} to {high} dB: finds {100 * s.mean():.0f}% of {len(s)}, passes {100 * o.mean():.0f}% of {len(o)}")
-    silence(rows, models)
-    swap(rows, models, ways["network"]["limit"])
+
+
+KEPT = ["clicks", "begin", "loud", "height", "khz", "clear"]
+
+
+def table(rows, models, which, out):
+    """What every way says about each row of a part, so that the score can be repeated without sound"""
+    ways = json.loads((pathlib.Path(models) / "ways.json").read_text())
+    said, five = values(rows, models, ways), values(rows, models, ways, True)["network"]
+    gap = [float(np.median(np.diff(rows.time[a : a + c]))) for a, c in zip(rows.first, rows.count, strict=True)]
+    with gzip.open(out, "wt", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["side", "recorder", "recording", "like_coda", *KEPT, "gap", *said, "network, five clicks"])
+        for r in range(len(rows.side)):
+            some = [f"{rows[k][r]:.6g}" for k in KEPT]
+            w.writerow(
+                [
+                    rows.side[r],
+                    rows.recorder[r],
+                    rows.recording[r],
+                    int(rows.like[r]),
+                    *some,
+                    f"{gap[r]:.3f}",
+                    *(f"{v[r]:.17g}" for v in said.values()),
+                    f"{five[r]:.17g}",
+                ]
+            )
+    print(len(rows.side), "rows of part", which)
+
+
+class Told:
+    """The rows as they stand in such a table"""
+
+    def __init__(self, path):
+        with gzip.open(path, "rt") as f:
+            self.rows = list(csv.DictReader(f))
+        column = lambda k: np.array([r[k] for r in self.rows])
+        self.recorder, self.recording = column("recorder"), column("recording")
+        self.sperm, self.like = column("side") == "sperm", column("like_coda") == "1"
+        self.place = np.array([r[:3] for r in self.recorder])
+        self.month = np.array([r + s[:6] for r, s in zip(self.recorder, self.recording, strict=True)])
+        self.week = np.array([week(*v) for v in zip(self.recorder, self.recording, strict=True)])
+        self.level = np.digitize(self["loud"], LEVELS)
+
+    def __getitem__(self, name):
+        return np.array([float(r[name]) for r in self.rows])
+
+
+def again(path, ways, which):
+    """The score of test 1 from the table, some seconds"""
+    rows, ways = Told(path), json.loads(pathlib.Path(ways).read_text())
+    tell(rows, {k: rows[k] for k in ("network", *(w for w in ways if "middle" in ways[w]))}, rows["network, five clicks"], ways, which)
+    print(
+        "After the score, no vote. If the limit had been set at Hatteras and Blake Escarpment themselves, so that so many rows without a sperm whale pass there, the network would find:"
+    )
+    v, use = rows["network"], ~rows.like
+    for part_ in (0.01, 0.02, 0.05, 0.1):
+        out = [(v[k & rows.sperm] > np.quantile(v[k & ~rows.sperm], 1 - part_)).mean() for k in (use & (rows.place == p) for p in VOTE)]
+        print(f"  {100 * part_:.0f}% pass: {100 * np.mean(out):.0f}% ({' and '.join(f'{100 * x:.0f}%' for x in out)})")
+    out = []
+    for p in VOTE:
+        good, bad = (use & (rows.place == p) & k for k in (rows.sperm, ~rows.sperm))
+        as_many = (rows["clear"][bad] > 0).mean()
+        out.append(
+            f"{p} {100 * (v[good] > np.quantile(v[bad], 1 - as_many)).mean():.0f}% with {100 * as_many:.1f}% passing, the pulse test {100 * (rows['clear'][good] > 0).mean():.0f}%"
+        )
+    print("  as many as the pulse test lets pass at each: " + "; ".join(out))
+    yes, gap = v > ways["network"]["limit"], rows["gap"]
+    for p in np.unique(rows.recorder[np.isin(rows.place, VOTE)]):
+        for word, k in (("taken", yes), ("not taken", ~yes)):
+            k = use & (rows.recorder == p) & ~rows.sperm & k
+            below, slow = (rows["height"][k] < -5).mean(), ((gap[k] > 0.35) & (gap[k] < 1.6)).mean()
+            print(
+                f"  {p}, without a sperm whale, {word}: {k.sum()} rows in {len(set(rows.recording[k]))} recordings, {100 * below:.0f}% from below -5 degrees, {100 * slow:.0f}% with 0.35 to 1.6 s from click to click, {100 * (rows['clear'][k] > 0).mean():.0f}% with clear pulses"
+            )
 
 
 def swap(rows, models, limit):
@@ -456,22 +539,21 @@ def silence(rows, models):
 def codas(rows, given, table, models):
     """Test 2, on the rows of #3170 that look like codas. What does the network say about those at Blake Escarpment whose clicks show no clear pulses?"""
     ways = json.loads((pathlib.Path(models) / "ways.json").read_text())
+    about = collections.defaultdict(list)
     with open(table) as f:
-        about = {(r["recorder"], r["recording"], round(float(r["times"].split()[0]), 2), r["kind"]): r for r in csv.DictReader(f)}
+        for r in csv.DictReader(f):
+            about[r["recorder"], r["recording"]].append(r)  # rows.py given keeps their order
     given.week = np.array([s[:8] for s in given.recording])  # drawn by days
     near, far, group = values(given, models, ways), values(rows, models, ways), np.full(len(given.side), "", dtype="U60")
     loud = np.zeros(len(group))
-    for kind in ("hunting", "backwards", "run"):  # a run wins if two sets begin with the same click
-        for n, key in enumerate(zip(given.recorder, given.recording, np.round(given["begin"], 2), strict=True)):
-            if r := about.get((*key, kind)):
-                shown = {"own pulses": "clear", "as its neighbour": "beside a clear one"}.get(r["shown_by"], "not clear")
-                place = (
-                    "Blake Escarpment"
-                    if r["recorder"].startswith("BLE")
-                    else "other places, " + ("a sperm whale near" if r["group"] == "near" else "none near")
-                )
-                group[n] = f"{place}, {shown}" if kind == "run" and place[0] == "B" else f"{place}, {kind}" if kind != "run" else place
-                loud[n] = float(r["loud"])
+    for n, key in enumerate(zip(given.recorder, given.recording, strict=True)):
+        r = about[key].pop(0)
+        if abs(float(r["times"].split()[0]) - given["begin"][n]) > 0.01:
+            sys.exit(f"{key}: another row than in {table}")
+        kind, shown = r["kind"], {"own pulses": "clear", "as its neighbour": "beside a clear one"}.get(r["shown_by"], "not clear")
+        place = "Blake Escarpment" if r["recorder"].startswith("BLE") else "other places, " + ("a sperm whale near" if r["group"] == "near" else "none near")
+        group[n] = f"{place}, {shown}" if kind == "run" and place[0] == "B" else f"{place}, {kind}" if kind != "run" else place
+        loud[n] = float(r["loud"])
     none = rows.like & ~rows.sperm
     target = group == "Blake Escarpment, not clear"
     level = np.digitize(loud, LEVELS)
@@ -509,11 +591,30 @@ def apply(rows, models, out):
     print(len(rows.side), "rows")
 
 
+def count(path):
+    """What each way takes for a sperm whale, by recorder, from a table that apply made"""
+    with gzip.open(path, "rt") as f:
+        rows = list(csv.DictReader(f))
+    recorder = np.array([r["recorder"] for r in rows])
+    blake, odd = np.char.startswith(recorder, "BLE"), recorder == "HAT2018-501"
+    groups = {"all but Blake Escarpment": ~blake, "the same without HAT2018-501": ~blake & ~odd, "Blake Escarpment": blake} | {
+        r: recorder == r for r in np.unique(recorder)
+    }
+    for name, k in groups.items():
+        print(
+            f"{name:29} {k.sum():5} rows: "
+            + ", ".join(
+                f"{way.split(':')[0]} {100 * np.mean([int(r[way]) for r, u in zip(rows, k, strict=True) if u]):.0f}%"
+                for way in rows[0]
+                if way == "pulse test" or ": yes" in way
+            )
+        )
+
+
 if __name__ == "__main__":
     step, *rest = sys.argv[1:] or [""]
-    if (step, len(rest)) not in {("pack", 2), ("learn", 3), ("score", 3), ("codas", 4), ("apply", 3)} or (
-        step == "score" and rest[2] not in ("check", "closed")
-    ):
+    size = {"pack": 2, "learn": 3, "score": 3, "table": 4, "again": 3, "codas": 4, "apply": 3, "count": 1}
+    if size.get(step) != len(rest) or (step in ("score", "table", "again") and rest[2] not in ("check", "closed")):
         sys.exit(__doc__)
     if step == "pack":
         pack(*rest)
@@ -521,6 +622,12 @@ if __name__ == "__main__":
         learn(Rows(rest[0], "learn", "check"), *rest[1:])
     elif step == "score":
         score(Rows(rest[0], rest[2]), *rest[1:])
+    elif step == "table":
+        table(Rows(rest[0], rest[2]), *rest[1:])
+    elif step == "again":
+        again(*rest)
+    elif step == "count":
+        count(*rest)
     elif step == "codas":
         codas(Rows(rest[0], "closed"), Rows(rest[1], "given"), *rest[2:])
     else:

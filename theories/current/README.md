@@ -17,6 +17,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 ## Open tracks
 
+[T-3174 · Did a sperm whale make this row of clicks?](whose-clicks.md) A small network accepts many more rows of hunting whales than the pulse test, but its limit does not travel to every place. Rows from Hatteras that somebody names by listening would tell who passes there, and proven codas of a second place would be needed to teach it codas.
+
 [T-2862 · Shared starts and incomplete coverage](shared-start-bounds.md) checks the limits of the click catalogue. Synchronized audio on both occupied tags through the descent is needed to tell which whale started.
 
 [T-3020 · Does the tag wearer start when the next click is overdue?](overdue-entry.md) had eight starts across 249 opportunities. Documented coverage and positively bracketed starts on separate tags would resolve the timing test.

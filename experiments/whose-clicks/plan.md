@@ -70,7 +70,7 @@ Both regressions are read by the same table. **We recommend the network only if*
 
 ## Test 2. Does it find codas that the pulse test misses?
 
-*Changed on 26 December, 03:24 UTC, before anything was taught. The first version asked how many of 93 published rows the network takes, most of them chosen by clear pulses. @sergey-nechaev [pointed out](https://github.com/DenisSergeevitch/whales2human/pull/3099#issuecomment-8082358938) that this proves little, and that
+*Changed on 26 December, 03:22 UTC, before anything was taught. The first version asked how many of 93 published rows the network takes, most of them chosen by clear pulses. @sergey-nechaev [pointed out](https://github.com/DenisSergeevitch/whales2human/pull/3099#issuecomment-8082358938) that this proves little, and that
 #3170 has its result now. The new version is his idea.*
 
 The network learns from rows at random, mostly hunting clicks. What people need are short even rows, and codas sound different: at Blake Escarpment 65% of the rows that look like codas show clear pulses, and 27% of the hunting sets in the same recordings ([#3170](https://github.com/DenisSergeevitch/whales2human/pull/3170)).
@@ -88,7 +88,7 @@ What it says about his other rows is reported without a vote: those with clear p
 - **Loudness, height and number alone.** If this regression reaches the same line of the table as the network, the network has shown nothing.
 - **Each place alone,** by loudness, and with the first five clicks only.
 
-## After the look at the open fortnights, 26 December, 04:02 UTC
+## After the look at the open fortnights, 26 December, 03:59 UTC
 
 **Written before any closed place was scored.** Two networks learned 6,000 steps each from 1,679 rows with a sperm whale and 1,358 without ([learn.txt](learn.txt)). On the fortnights that did not teach ([check.txt](check.txt), all months):
 
@@ -116,3 +116,5 @@ The 6,944 rows that T-3099 took for codas, less those in recordings of #3170: wh
 - **The recordings "with" are chosen by pulses,** the same thing that the pulse test looks for. That favours the pulse test. What anybody finds of whales whose pulses cannot be measured stays unknown.
 - **The two kinds differ in more than the animal:** season, who else is there, regular hunting clicks against anything. The controls above show a part of it, and only rows that somebody has named one by one could settle it.
 - **One coast.** Seven places off the eastern United States are no proof for another sea.
+
+*The times of the two changes were a few minutes ahead when they were written. Since the score they are those of the commits. Nothing else in this plan was touched.*
