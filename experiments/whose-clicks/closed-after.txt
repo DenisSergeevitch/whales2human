@@ -12,3 +12,7 @@ After the score, no vote. If the limit had been set at Hatteras and Blake Escarp
   HAT2018-501, without a sperm whale, not taken: 290 rows in 59 recordings, 17% from below -5 degrees, 33% with 0.35 to 1.6 s from click to click, 7% with clear pulses
   HAT2019-378, without a sperm whale, taken: 64 rows in 17 recordings, 9% from below -5 degrees, 81% with 0.35 to 1.6 s from click to click, 3% with clear pulses
   HAT2019-378, without a sperm whale, not taken: 231 rows in 39 recordings, 10% from below -5 degrees, 46% with 0.35 to 1.6 s from click to click, 2% with clear pulses
+  recordings with a long steady train whose pulses could not be measured. Without them 14% (9 to 19) pass
+    BLE2018-384: 6 recordings, 72 rows, 1 taken
+    BLE2019-705: 1 recordings, 12 rows, 1 taken
+    HAT2019-378: 4 recordings, 48 rows, 24 taken

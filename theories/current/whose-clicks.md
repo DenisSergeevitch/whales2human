@@ -35,7 +35,7 @@ The network puts a row with a sperm whale before one without in 92% of cases (90
 **Looked at after the score, without a vote** ([output](../../experiments/whose-clicks/closed-after.txt)):
 
 - **With a limit for each place that lets as many pass as the pulse test does,** it finds 65% at Hatteras and 53% at Blake Escarpment. The pulse test finds 31% and 27%. These limits were set on the same rows, so take it as a hint.
-- **What passes at Hatteras?** Perhaps two different things. At `HAT2018-501` 60% of the 103 rows that it takes come from more than 5 degrees below the horizon, of those that it leaves 17%. See below. At `HAT2019-378` it is 9% of 64, but 81% have 0.35 to 1.6 s from click to click, which would fit a hunting sperm whale, and of those that it leaves 46%. So some may be whales that nobody marked: of the 67 recordings at Hatteras in which we measured pulses only 9 have a mark for a sperm whale in their own hour, at Blake Escarpment 53 of 107. Somebody would have to listen.
+- **What passes at Hatteras?** Perhaps two different things. At `HAT2018-501` 60% of the 103 rows that it takes come from more than 5 degrees below the horizon, of those that it leaves 17%. See below. At `HAT2019-378` it is 9% of 64, but 24 of them come from four recordings with a long steady train of clicks 0.54 to 0.63 s apart, as a hunting sperm whale makes. Its pulses could not be measured, so the plan had left such recordings in. Without all eleven of them 14% pass in place of 15%, so they explain a small part. The marks do not help: of the 67 recordings at Hatteras in which we measured pulses only 9 have a mark for a sperm whale in their own hour, at Blake Escarpment 53 of 107. Somebody would have to listen.
 
 ## Can I use it?
 

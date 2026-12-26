@@ -481,6 +481,27 @@ def again(path, ways, which):
             print(
                 f"  {p}, without a sperm whale, {word}: {k.sum()} rows in {len(set(rows.recording[k]))} recordings, {100 * below:.0f}% from below -5 degrees, {100 * slow:.0f}% with 0.35 to 1.6 s from click to click, {100 * (rows['clear'][k] > 0).mean():.0f}% with clear pulses"
             )
+    trains(rows, yes)
+
+
+def trains(rows, yes):
+    """Recordings "without" in which T-2986 followed a long steady train of clicks, but could not measure its pulses. How many pass without them?"""
+    folder, odd = pathlib.Path(__file__).resolve().parent.parent / "whale-minutes" / "whales", set()
+    for recorder in np.unique(rows.recorder[np.isin(rows.place, VOTE)]):
+        with gzip.open(folder / f"{recorder}.csv.gz", "rt") as f:
+            odd |= {
+                (recorder, w["recording"])
+                for w in csv.DictReader(f)
+                if int(w["clicks"]) >= 60 and int(w["steady"]) >= 30 and 0.35 <= float(w["interval"]) <= 1.6
+            }
+    bad = ~rows.sperm & np.array([v in odd for v in zip(rows.recorder, rows.recording, strict=True)])
+    both = {m for m in np.unique(rows.month) if len(set(rows.sperm[rows.month == m])) == 2}
+    use = ~rows.like & ~rows.sperm & np.isin(rows.place, VOTE)
+    fair = use & ~bad & np.isin(rows.month, sorted(both))
+    print(f"  recordings with a long steady train whose pulses could not be measured. Without them {say(share(rows, fair, yes))} pass")
+    for recorder in np.unique(rows.recorder[use & bad]):
+        k = use & bad & (rows.recorder == recorder)
+        print(f"    {recorder}: {len(set(rows.recording[k]))} recordings, {k.sum()} rows, {(k & yes).sum()} taken")
 
 
 def swap(rows, models, limit):
