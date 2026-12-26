@@ -177,3 +177,20 @@ retrospective), echoes or split codas (T-2524), and annotation coverage gaps
 - counts of overlaps and non-overlaps on the held-out dates (enough to test?);
 - an independent recount with separately written code of the S04 events,
   outcomes, cue and the verdict.
+
+---
+
+**Note added 26 December 2026, after the result and a review.** The text above is
+unchanged. Four things to know when reading it:
+
+- The "timing note below" was never written, and "all known at `a0`" is wrong. In
+  264 of 1,020 development, 34 of 147 May and 21 of 207 later cases the cue rests
+  on a click after `a0`. Counts and refits: `timing_split.py`, and the
+  [result page](../../theories/failed/overlap-carry.md#the-cue-was-not-always-known-in-time).
+- The closest merged study is missing from the list:
+  [T-569](../../theories/failed/reciprocal.md) asked nearly the same question on
+  S01. T-2996 is missing too. T-2375 concerns a whale's body turn and does not
+  belong there.
+- The "sister claim in this run" is
+  [#3282](https://github.com/DenisSergeevitch/whales2human/pull/3282).
+- The rule and the verdict stand as frozen.

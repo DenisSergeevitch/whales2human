@@ -3,6 +3,12 @@
 Rebuilds every event from the source files with its own parsing, recomputes
 features, refits both logistic models with scipy (not Newton), rescores S04 and
 the S01 later dates, recomputes the verdict, and compares with result.json.
+PASS compares, for the development, May and later sets: the number of changes,
+of overlaps and of cue-positive changes, the gain and the gain of every date,
+plus the cue weight and the verdict. The development counts and gain, the later
+counts and the gains by date were added on 26 December 2026, after the result
+and a review. It does not recount intervals, the shuffle, sensitivities, the
+focal split or exclusions.
 
 usage: python3 -I check.py --data DIR --result result.json --out FILE
 """
@@ -19,6 +25,11 @@ from scipy.optimize import minimize
 
 DEV = ("106", "114", "119", "061", "078", "085", "090")
 LATER = ("091", "097", "100", "115", "133", "134")
+DATES = {"106": "2014-04-16", "114": "2014-04-24", "119": "2014-04-29",
+         "061": "2015-03-02", "078": "2015-03-19", "085": "2015-03-26",
+         "090": "2015-03-31", "091": "2015-04-01", "097": "2015-04-07",
+         "100": "2015-04-10", "115": "2016-04-24", "133": "2016-05-12",
+         "134": "2016-05-13"}
 CLIPS = ["sw140a_Coda_2", "sw140a_Coda_3", "sw140a_Coda_15", "sw140a_Coda_16",
          "sw140b_Coda_11", "sw140b_Coda_12", "sw140b_Coda_13",
          "sw140b_Coda_14", "sw140b_Coda_25"] + [
@@ -149,8 +160,9 @@ def main():
         return R, np.column_stack([R, X])
     Rd, Fdm = mats(Fd, Xd)
     wR, wF = fitw(Rd, Yd), fitw(Fdm, Yd)
-    rep = {"n_dev": len(Yd), "dev_X_coef": float(wF[-1])}
+    rep = {"dev_X_coef": float(wF[-1])}
     for name, units, keep, lab in [
+            ("dev", s01, lambda u: u[2:5] in DEV, lambda u: u[2:5]),
             ("may", s04, lambda u: True, lambda u: "2018-05-20" if u.startswith("sw140") else "2018-05-23"),
             ("later", s01, lambda u: u[2:5] in LATER, lambda u: u[2:5])]:
         F, X, Y, G, U = collect(units, keep, lab)
@@ -168,14 +180,18 @@ def main():
         v = "NEEDS_CI_AND_SHUFFLE"
     rep["verdict"] = v
     ref = json.load(open(a.result))["primary"]
-    diffs = [abs(rep["may"]["gain"] - ref["may"]["gain"]),
-             abs(rep["later"]["gain"] - ref["later"]["gain"]),
-             abs(rep["dev_X_coef"] - ref["coef_F"]["X"])]
-    same = (rep["n_dev"] == ref["dev"]["n"] and rep["may"]["n"] == ref["may"]["n"]
-            and rep["may"]["overlaps"] == ref["may"]["overlaps"]
-            and rep["may"]["cue1"] == ref["may"]["cue_overlap"]
-            and rep["later"]["n"] == ref["later"]["n"]
-            and max(diffs) < 1e-5 and v == ref["verdict"])
+    diffs = [abs(rep["dev_X_coef"] - ref["coef_F"]["X"])]
+    same = v == ref["verdict"]
+    for name in ("dev", "may", "later"):
+        mine, theirs = rep[name], ref[name]
+        same = same and (mine["n"], mine["overlaps"], mine["cue1"]) == (
+            theirs["n"], theirs["overlaps"], theirs["cue_overlap"])
+        diffs.append(abs(mine["gain"] - theirs["gain"]))
+        dates = {DATES.get(g, g): x for g, x in mine["by_group"].items()}
+        same = same and sorted(dates) == sorted(theirs["by_group"])
+        diffs += [abs(x - theirs["by_group"][g]["gain"]) for g, x in dates.items()]
+    same = same and max(diffs) < 1e-5
+    rep["values_compared"] = len(diffs)
     rep["max_abs_diff"] = max(diffs)
     rep["CHECK"] = "PASS" if same else "MISMATCH"
     with open(a.out, "w") as f:

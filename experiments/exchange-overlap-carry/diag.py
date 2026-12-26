@@ -4,7 +4,11 @@ Why does the sign of the cue flip between the 3.0 s window (plan) and the
 1.5 s sensitivity? Cross-tabulate, for the scored events of the planned 3.0 s
 rule, the class of the cue change (overlap / near entry 0-1.5 s / late entry
 1.5-3 s) against the class of the scored change. Uses check.py's parser so the
-events are identical to the recount (same counts are asserted).
+events are identical to the recount (the number of events is asserted).
+
+Corrected 26 December 2026, after a review: this table does not show why the sign
+flips. timing_split.py shows that the overlap/late pattern sits in the changes
+whose cue shares A's coda, where the cue needs clicks after the prediction time.
 
 usage: python3 -I diag.py --data DIR --out FILE
 """
@@ -79,6 +83,10 @@ def main():
            "dev": table(s01, lambda u: u[2:5] in check.DEV),
            "later": table(s01, lambda u: u[2:5] in check.LATER),
            "may": table(s04, lambda u: True)}
+    for name, units, days in [("dev", s01, check.DEV), ("later", s01, check.LATER),
+                              ("may", s04, None)]:
+        got = check.collect(units, lambda u: days is None or u[2:5] in days, lambda u: u)
+        assert res[name]["n"] == len(got[2])
     # Does the cue alone help, and does the rival alone help, over a constant?
     import numpy as np
     Fd, Xd, Yd, _, _ = check.collect(s01, lambda u: u[2:5] in check.DEV, lambda u: u)
