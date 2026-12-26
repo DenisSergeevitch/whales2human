@@ -1,5 +1,6 @@
 """Currents of NOAA's Gulf of Maine model (GoMOFS) at five recorders, every three hours of every fourth day of 2025. Nothing here knows of whales.
 
+    python3 currents.py buoy-model.csv.gz --buoy   the same moments at the buoy M01 in Jordan Basin and at the recorder 38 km from it
     python3 currents.py currents.csv.gz [DAYS]     reads a few hundred numbers of each file over the web, about 4 MB of 737. Takes 20 to 30 minutes
 
 Files gomofs.tHHz.DATE.fields.nNNN.nc of https://registry.opendata.aws/noaa-ofs. Ten of thirty levels, turned to east and north. Written for each moment and
@@ -20,6 +21,9 @@ import numpy as np
 BASE = "https://noaa-nos-ofs-pds.s3.amazonaws.com/gomofs/netcdf/"
 PLACES = {"entrance": (42.304, -65.988), "second": (42.841, -66.731), "georges": (42.621, -68.143), "jordan": (43.806, -67.680), "wilkinson": (42.866, -70.064)}
 LEVELS = range(1, 30, 3)
+if "--buoy" in sys.argv:                                                               # the buoy M01 and the recorder nearest to it
+    sys.argv.remove("--buoy")
+    PLACES = {"buoy": (43.490, -67.880), "jordan": PLACES["jordan"]}
 
 
 def get(url, a, n):
