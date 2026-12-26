@@ -4,8 +4,9 @@
   python3 callers.py pulses CALLERS.csv.gz PULSES.csv.gz LISTS JOBS KEPT [KEPT ...]  do they show the pulses of a sperm whale? LISTS: the lists of recordings of listen.py and hear.py, with a comma
   python3 callers.py read CALLERS.csv.gz PULSES.csv.gz                             prints callers.txt. Needs moves-after.csv.gz too
 
-The pulse test is that of rule 4, on the 5 to 14 clicks of one run. Of each encounter up to four recordings at random, the more runs the likelier. Beside each run: as many clicks in a row of the
-hunting whales in the same recordings."""
+The pulse test is that of rule 4, on the 5 to 14 clicks of one run. Of each encounter up to four recordings at random, the more runs the likelier. They were drawn before the echoes of runs were taken
+out. Beside them: in the same recordings four windows of each hunting whale, with as many clicks as a run drawn at random. The recordings in callers-closed.txt are not opened: @sergey-nechaev keeps
+them closed for his test in #3170."""
 
 import collections
 import csv
@@ -44,43 +45,32 @@ def kept_files(folders):
 
 
 def make_list(found, out, *kept):
+    """Rule 2 as in listeners.codas(), with what it says about each run. An echo of a run before it is kept here and marked"""
     files, rows = kept_files(kept), []
     for e, g in enumerate(listeners.encounters(pickle.loads(pathlib.Path(found).read_bytes()))):
         for r in g:
             if not r["number"]:
                 continue
-            cal = listen.array(r["recorder"], r["recording"])
+            cal, first = listen.array(r["recorder"], r["recording"]), []
             with np.load(files[r["recorder"], r["recording"]]) as z:
                 d = z["d"]
             c, u = lander.directions(d, cal, 0)
-            t, level = c[:, 0].astype(float), c[:, 1].astype(float)
+            t, level, up = c[:, 0].astype(float), c[:, 1].astype(float), cal["up"]
             for own in listeners.groups(t, level, np.ascontiguousarray(u, float)):
-                gap = np.diff(t[own])
-                even = np.median(np.abs(np.diff(np.log(gap)))) < listeners.EVEN
-                if (
-                    listeners.FIRST[0] < gap[:3].mean() < listeners.FIRST[1]
-                    and even
-                    and np.median(level[own]) >= listeners.LOUD
-                    and level[own].std() < listeners.SPREAD
-                ):
-                    way = np.median(u[own], 0)
-                    (az,), (el,) = lander.azel((way / np.linalg.norm(way))[None], cal["up"])
-                    about = f"{np.median(level[own]):.1f} {az:.1f} {el:.1f} {np.median(c[own, 8]):.2f}".split()
-                    times = " ".join(f"{x:.4f}" for x in t[own])
-                    rows.append(
-                        (
-                            e,
-                            " ".join(g[0][k] for k in ("recorder", "recording")),
-                            r["recorder"],
-                            r["recording"],
-                            len(own),
-                            f"{gap.mean():.4f}",
-                            f"{gap[-1] / gap[0]:.3f}",
-                            *about,
-                            times,
-                        )
-                    )
-    write(out, "encounter name recorder recording clicks gap last_to_first loud bearing height khz times", rows)
+                gap, loud = np.diff(t[own]), np.median(level[own])
+                tempo = listeners.FIRST[0] < gap[:3].mean() < listeners.FIRST[1] and np.median(np.abs(np.diff(np.log(gap)))) < listeners.EVEN
+                if not (tempo and loud >= listeners.LOUD and level[own].std() < listeners.SPREAD):
+                    continue
+                way = np.median(u[own], 0)
+                way /= np.linalg.norm(way)
+                same = [0 < t[own[0]] - s < listeners.ECHO and listeners.bearing(w, up) @ listeners.bearing(way, up) > listeners.WAY for s, w in first]
+                if not any(same):
+                    first.append((t[own[0]], way))
+                (az,), (el,) = lander.azel(way[None], up)
+                about = f"{gap.mean():.4f} {gap[-1] / gap[0]:.3f} {loud:.1f} {az:.1f} {el:.1f} {np.median(c[own, 8]):.2f}".split()
+                where = f"{g[0]['recorder']} {g[0]['recording']}", r["recorder"], r["recording"]
+                rows.append((e, *where, int(any(same)), len(own), *about, " ".join(f"{x:.4f}" for x in t[own])))
+    write(out, "encounter name recorder recording echo clicks gap last_to_first loud bearing height khz times", rows)
 
 
 def clear(y, clicks):
@@ -100,7 +90,7 @@ def one(job):
     for r in codas:
         t = np.array(r["times"].split(), float)
         if v := clear(y, t):
-            out.append((e, recorder, recording, KINDS[0], len(t), r["loud"], *v))
+            out.append((e, recorder, recording, KINDS[0], r["echo"], len(t), r["loud"], *v))
             sizes.append(len(t))
     with np.load(kept) as z:
         d = z["d"]
@@ -112,7 +102,7 @@ def one(job):
                     i = int(rng.integers(0, max(len(t) - n, 1)))
                     if v := clear(y, t[i : i + n]):
                         near = np.searchsorted(d[:, 0], t[i : i + n]).clip(0, len(d) - 1)
-                        out.append((e, recorder, recording, KINDS[1 if has else 2], n, f"{np.median(d[near, 1]):.1f}", *v))
+                        out.append((e, recorder, recording, KINDS[1 if has else 2], 0, n, f"{np.median(d[near, 1]):.1f}", *v))
     return out
 
 
@@ -123,14 +113,16 @@ def pulses(callers, out, lists, jobs, *kept):
         parts |= {(r, n.split(".")[1]): p for r, n, p in (some["take"] if isinstance(some, dict) else some)}
     for r in rows_of(callers):
         by[int(r["encounter"])][r["recorder"], r["recording"]].append(r)
+    closed = {tuple(x.split()) for x in (HERE / "callers-closed.txt").read_text().splitlines()}
     files, rng, work = kept_files(kept), np.random.default_rng(0), []
     for _, g in sorted(by.items()):
         keys = sorted(g)
         w = np.array([len(g[k]) for k in keys], float)
         work += [(keys[i], parts[keys[i]], g[keys[i]], files[keys[i]]) for i in rng.choice(len(keys), min(4, len(keys)), replace=False, p=w / w.sum())]
+    work = [w for w in work if w[0] not in closed]
     with multiprocessing.Pool(int(jobs)) as pool:
         rows = [r for some in pool.map(one, work, chunksize=1) for r in some]
-    write(out, "encounter recorder recording what clicks loud ms peak clear", rows)
+    write(out, "encounter recorder recording what echo clicks loud ms peak clear", rows)
 
 
 def share(rows):
@@ -147,7 +139,7 @@ def share(rows):
 
 
 def read(callers, found):
-    all_, tried = rows_of(callers), rows_of(found)
+    all_, tried = ([r for r in rows_of(f) if r["echo"] == "0"] for f in (callers, found))
     print(len(all_), "runs of clicks that rule 2 takes for a coda,", len({(r["recorder"], r["recording"]) for r in tried}), "recordings tried for pulses")
     blake = lambda r: r["recorder"].startswith("BLE")
     for name, where in (("outside Blake Escarpment", lambda r: not blake(r)), ("Blake Escarpment", blake)):

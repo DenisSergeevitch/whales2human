@@ -46324,7 +46324,7 @@ python3 listeners.py gate FOUND.pkl
 python3 listeners.py score FOUND.pkl
 python3 second.py real BLAKE OTHERS -j 8 --i-know-the-gate-is-public     # seven minutes
 python3 callers.py list FOUND.pkl CALLERS.csv.gz OTHERS BLAKE     # a minute. The later folder counts
-python3 callers.py pulses CALLERS.csv.gz PULSES.csv.gz LIST.json,BLAKE.json 2 OTHERS BLAKE     # reads 467 recordings again
+python3 callers.py pulses CALLERS.csv.gz PULSES.csv.gz LIST.json,BLAKE.json 2 OTHERS BLAKE     # reads 450 recordings again, those in callers-closed.txt stay closed
 ```
 
 `OTHERS` is the folder that `whale-minutes/listen.py` made, with only the recorders at 16 kHz and without Blake Escarpment.
