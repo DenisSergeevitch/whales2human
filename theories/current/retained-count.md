@@ -1,6 +1,6 @@
 # Does a change of click count last for another call?
 
-26 December 2026 - Exploratory follow-up to [T-3092](../failed/count-roles.md)
+26 December 2026 - @ivanbaluta - [#3463](https://github.com/DenisSergeevitch/whales2human/pull/3463) - Exploratory follow-up to [T-3092](../failed/count-roles.md)
 and [T-896](../failed/heard-count.md) on seven reused dates off Dominica.
 [Plan](../../experiments/retained-count/plan.md) - [Program](../../experiments/retained-count/run.py)
 - [Coda choice guide](coda-choice-summary.md).
