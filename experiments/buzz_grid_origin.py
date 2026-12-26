@@ -138,7 +138,7 @@ def evaluate(pool, marks, label, shift=0, prior=False, details=False):
     if len(fits) != len(groups):
         return
     # Test origin on rows, training origin on columns.
-    scores = []
+    scores, influence = [], {}
     for day, other in (("182", "186"), ("186", "182")):
         beta = np.stack([fits[other, k] for k in range(60)]).T
         per_grid = []
@@ -150,7 +150,8 @@ def evaluate(pool, marks, label, shift=0, prior=False, details=False):
                 loss = np.logaddexp(0, z)-z*y[:, None, None]
                 values.append(loss.mean(axis=0))
                 if details:
-                    for t, row in zip(times, loss[:, k]):
+                    for t, row, event in zip(times, loss[:, k], y):
+                        influence[tag, t] = (int(event), (row[0]-row[1])/(4*len(y)))
                         print("loss", tag, t, *row)
             score = np.mean(values, axis=0)
             per_grid.append(score)
@@ -167,11 +168,40 @@ def evaluate(pool, marks, label, shift=0, prior=False, details=False):
               (diff < 0).all(axis=1).sum())
 
 
+    if details:
+        return joint, influence
+
+
+def inspect(joint, influence, marks, tracks):
+    for phase in (0, 51):
+        gain = joint[phase, phase, 0]-joint[phase, phase, 1]
+        print("winning", phase, gain)
+        for (tag, t), (event, saved) in influence.items():
+            if t % 60 == phase and event and saved >= gain:
+                print("pivotal", tag, t, saved, gain-saved)
+                # Post hoc: do two decisions share the same pressure extreme?
+                x, y = tracks[tag]
+                prev, start, end = x.searchsorted([t-60, t, t+60], side="right")-1
+                sign = np.sign(y[start]-y[prev])
+                path = sign*y[start:end+1]
+                peaks = x[start:end+1][path == path.max()]
+                print("extreme", tag, t, peaks[0], peaks[-1], path.max()-path[-1])
+                a = tag[:3]+("a" if tag[3] == "b" else "b")
+                for j in (t-1, t, t+1):
+                    if (tag, j) in influence:
+                        bits = flags(marks[a], np.array([j-60]))[0]
+                        print("adjacent", j, influence[tag, j][0], "".join(map(str, bits.astype(int))))
+                    else:
+                        print("adjacent", j, "excluded")
+
+
 def run(pdf, archive, details):
     tracks, marks, listed = inputs(pdf, archive)
     pool = {(b, a): list(windows(tracks, b, a)) for b in tracks for a in tracks
             if b != a and b[:3] == a[:3]}
-    evaluate(pool, marks, "plot", details=details)
+    result = evaluate(pool, marks, "plot", details=details)
+    if details and result is not None:
+        inspect(*result, marks, tracks)
     evaluate(pool, listed, "listed")
     for shift in (-3, 3):
         evaluate(pool, marks, f"shift{shift}", shift=shift)

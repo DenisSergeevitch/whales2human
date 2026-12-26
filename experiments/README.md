@@ -25068,6 +25068,24 @@ all cyclic shifts per group and by weighting the two possible losses
 by flag proportions. Omission lines give mean rotated minus actual
 loss on retained dates without refitting.
 
+For the [July origin sweep](buzz-grid-origin-plan.md) use only
+the S300F plots PDF and the pinned [S101B Data Sheet 1](../SOURCES.md#s101b-buzz-tables)
+ZIP. Run from the repository root using Python 3.14.7.
+
+~~~sh
+python -m pip install numpy==2.5.5 pandas==3.1.2 scipy==1.18.1 PyMuPDF==2.3 rdata==1.0.0 pypdf==7.4.2 pillow==13.0.0
+python -m experiments.buzz_grid_origin "$D/plots.pdf" "$D/Data_Sheet_1.ZIP" --rows
+~~~
+
+Expect 14,290 overlapping decisions and 58 common origins losing
+to both alternatives. With --rows, look for extreme lines at
+−15775.168 s on 182a for decisions −15780 and −15789.
+Grid lines give date, origin, cases, turns, cases and turns with
+nonzero order, then fraction, later and reversal losses. Summary
+lines give the three means, minima and maxima of later minus each
+control, then counts losing to each, losing to both and beating both.
+Keep individual rows local. No manual decision steps.
+
 The same commands run the [five-minute comparison](../theories/failed/buzz-ffi.md#does-the-most-recent-minute-matter)
 ([plan](https://github.com/lazarevtill/whales2human/commit/ec9128566516f42f882edeac0a021f8a1579bc4e)).
 
