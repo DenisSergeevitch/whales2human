@@ -2686,6 +2686,26 @@ python3 -I experiments/return-mirror/exposure.py experiments/near-join-calls.csv
 
 [Replay and credits](wearer-clock-anchors/README.md) · [Report](../theories/failed/wearer-clock-anchors.md)
 
+## Dive floor in 2019
+
+[Plan](dive-floor19-plan.md) · [Results](../theories/failed/dive-floor19.md).
+Point D outside the repository to [S160W](../SOURCES.md#s160w-norway-2019-paired-tags)
+0a36e4c and [S2648R](../SOURCES.md#s2648r-norwegian-sound-intervals) v1.
+From the root with Python 3.14.7, rdata 1.0.0, pandas 3.1.2 and numpy 2.5.5 run
+
+~~~sh
+python -m experiments.dive_floor19 "$D/Supplementary_data.Rdata" "$D/experiment_clean.RData"
+~~~
+
+Both hashes checked. POSIXct warnings leave numeric UTC seconds.
+Expect 31 dives at zero offset and equal-date MAE 149.216, 151.019,
+150.055 and 144.537 m. Case lines give offset in ms, B, one-based mtab
+row, recent and earlier classes, one-based event rows, durations in s,
+B minute depth changes before recent onset and at issue, past and future
+excursions, then errors for persistence, recent, earlier and constant
+subtraction in m. Bound lines give numerator and dive count per pair.
+No manual joins.
+
 ## Dive floor
 
 [T-1659](../theories/current/dive-floor.md) · [Plan](dive-floor-plan.md).
