@@ -314,14 +314,16 @@ def looks(now, past, group, q):
 
 
 def judge(real, null):
-    """What is seen less the usual value of each encounter under the moves. p from the moves, two-sided. 95% interval: one encounter left out at a time, never narrower than the moves give.
+    """What is seen less the usual value of each encounter under the moves. 95% interval: one encounter left out at a time, never narrower than the moves give.
+    p, two-sided: the true moments and the moves are rows treated alike. For p the usual value is the mean of all of them, the true moments included, and p is the share of rows that lie as far from it or farther.
     least: what is left without the encounter that carries most of it (which)."""
     from scipy.stats import t as student
     n = null[..., 1].sum(0); usual = np.where(n > 0, null[..., 0].sum(0) / np.maximum(n, 1), null[..., 0].sum() / max(n.sum(), 1)); part = lambda q: q[..., 0] - q[..., 1] * usual; cases = max(real[:, 1].sum(), 1)
     x, chance = part(real).sum() / cases, part(null).sum(1) / np.maximum(null[..., 1].sum(1), 1); used = np.flatnonzero(real[:, 1]); e = len(used)
     left = np.array([(part(real).sum() - part(real)[j]) / max(real[:, 1].sum() - real[j, 1], 1) for j in used]); knife = np.sqrt((e - 1) / e * ((left - left.mean()) ** 2).sum()) if e > 1 else np.inf
     wide = student.ppf(0.975, max(e - 1, 1)) * max(knife, chance.std()); k = int(np.argmin(left * np.sign(x))) if e > 1 else 0
-    return dict(n=real[:, 1].sum(), e=e, x=x, low=x - wide, high=x + wide, p=(1 + (np.abs(chance) >= abs(x) - 1e-12).sum()) / (1 + len(null)), usual=(real[:, 1] * usual).sum() / cases, sd=chance.std(), least=left[k] if e > 1 else 0.0, which=used[k] if e else 0)
+    alike = np.concatenate([real[None], null]); centre = alike[..., 0].sum(0) / np.maximum(alike[..., 1].sum(0), 1); far = np.abs((alike[..., 0] - alike[..., 1] * centre).sum(1)) / np.maximum(alike[..., 1].sum(1), 1)
+    return dict(n=real[:, 1].sum(), e=e, x=x, low=x - wide, high=x + wide, p=(far >= far[0] - 1e-12).mean(), usual=(real[:, 1] * usual).sum() / cases, sd=chance.std(), least=left[k] if e > 1 else 0.0, which=used[k] if e else 0)
 
 
 def draw(data, sealed=False):
@@ -359,8 +361,9 @@ def gate(data, group, pool):
     print(f"Moved moments only. {len(data)} recordings, {sum(len(r.rows) for r in data)} rows, {len(first)} encounters", flush=True)
     for q, v in null[0].items():
         n = v[..., 1].mean(0); print(f"{q:7s}{n.sum():6.1f} cases in {(n >= 0.5).sum()} encounters, 20 or more in {(n >= 20).sum()}; largest " + ", ".join(f"{first[i]} {n[i]:.0f}" for i in np.argsort(-n)[:4]) + f"; after callers with pulses {null[1][q][..., 1].mean(0).sum():.0f}; usual {v[..., 0].sum() / v[..., 1].sum():+.3f}, SD of the moves {judge(v[0], v[1:])['sd']:.4f}" + (f"; limit {limit[q]:.3f}; before the coda {' and '.join(f'{b[..., 1].sum(1).mean():.0f}' for b in past[q])} cases" if q in limit else ""))
-    alone = {q: [judge(null[0][q][k], np.delete(null[0][q], k, 0))["p"] for k in range(MOVES)] for q in QUESTIONS}; wrong = np.mean([min(holm({q: alone[q][k] for q in QUESTIONS}).values()) <= 0.05 for k in range(MOVES)])
-    print(f"If nothing happens, one of the four corrected p is .05 or less at {wrong:.1%} of {MOVES} moves")
+    one = lambda x, k: judge(x[k], np.delete(x, k, 0)); alone = {q: [one(null[0][q], k) for k in range(MOVES)] for q in QUESTIONS}; fixed = [holm({q: alone[q][k]["p"] for q in QUESTIONS}) for k in range(MOVES)]
+    said = [any(h[q] <= 0.05 and reading(q, alone[q][k], [one(x, k) for x in past[q]], one(null[1][q], k), h[q], limit[q]).startswith("A CHANGE") for q in QUESTIONS) for k, h in enumerate(fixed)]
+    print(f"If nothing happens, one of the four corrected p is .05 or less at {np.mean([min(h.values()) <= 0.05 for h in fixed]):.1%} of {MOVES} moves, and a change is read at {np.mean(said):.1%}")
     print(f"\nPlanted answers, {TRIES} tries each, p counted four times. Callers known by the place and the hour are real in {REAL:.0%}. The sound needs {LATE} s more in the middle case\n{'':54s}on average | a change is read | and its interval leaves out 0 | no change larger than the limit | a change, callers with pulses alone")
 
     def tries(q, make):
@@ -384,9 +387,10 @@ def gate(data, group, pool):
         def turned(rows):
             rng, out = np.random.default_rng(SEED + 9), np.zeros((TRIES, len(first), 2))
             for i, (r, m, (_, c), e) in enumerate(zip(data, moves, got, group)):
-                for k in range(TRIES if rows is None or rows[i].any() else 0):
-                    v = votes(c[k])
-                    for w in np.flatnonzero(np.isfinite(v) & (rng.random(len(v)) < share * r.real)):
+                for k in range(TRIES):
+                    v = votes(c[k]); turn = np.flatnonzero(np.isfinite(v) & (rng.random(len(v)) < share * r.real))    # the same whales with and without the callers known by the place
+                    if rows is not None and not rows[i].any(): continue
+                    for w in turn:
                         new = [r.straight(w, (r.last[j] + m[k]) % r.end, r.d[j]) for j in np.flatnonzero(np.isfinite(c[k][:, w]))]; v[w] = np.nanmean(new) if np.isfinite(new).any() else np.nan
                     out[k, e] += np.nansum(v), np.isfinite(v).sum()
             return out
@@ -446,7 +450,7 @@ def reading(q, j, b, c, corrected, limit):
     more = dict(silent=("falls silent more often", "falls silent less often"), pace=("clicks more slowly", "clicks faster"), head=("its loudness changes more", "its loudness changes less"), course=("turns towards the caller", "turns away from the caller"))
     if corrected > 0.05: return f"no change larger than {SAYS[q]}, all rows together" if j["p"] > 0.05 and max(-j["low"], j["high"]) <= limit else "cannot tell"
     if any(x["p"] <= 0.05 and half(x["x"], j) for x in b): return "already under way before the coda"
-    if not half(j["least"], j): return "a change in one encounter only"
+    if not half(j["least"], j): return "a change that hangs on one encounter"
     if not half(c["x"], j): return "a change only after callers known by the place and the hour"
     return f"A CHANGE: {more[q][int(j['x'] < 0)]}" + ("" if j["low"] * j["high"] > 0 else ", in these encounters; it need not hold in others")
 

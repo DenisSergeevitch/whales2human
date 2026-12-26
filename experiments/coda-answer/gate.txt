@@ -4,13 +4,13 @@ pace     46.7 cases in 13 encounters, 20 or more in 0; largest 20180910 13, 2019
 head    202.7 cases in 15 encounters, 20 or more in 4; largest 20180910 44, 20181129 40, 20191003 26, 20190416 24; after callers with pulses 151; usual +2.423, SD of the moves 0.1592; limit 0.700; before the coda 101 and 354 cases
 course   95.4 cases in 15 encounters, 20 or more in 1; largest 20180910 21, 20181129 17, 20190416 9, 20191031 8; after callers with pulses 71; usual +0.021, SD of the moves 0.0588; limit 0.232; before the coda 72 and 93 cases
 pause   221.6 cases in 16 encounters, 20 or more in 4; largest 20180910 48, 20181129 44, 20191003 28, 20190416 27; after callers with pulses 165; usual +0.123, SD of the moves 0.0220
-If nothing happens, one of the four corrected p is .05 or less at 4.6% of 999 moves
+If nothing happens, one of the four corrected p is .05 or less at 4.6% of 999 moves, and a change is read at 4.2%
 
 Planted answers, 200 tries each, p counted four times. Callers known by the place and the hour are real in 70%. The sound needs 1.9 s more in the middle case
                                                       on average | a change is read | and its interval leaves out 0 | no change larger than the limit | a change, callers with pulses alone
   silent 0% of listeners fall silent for 4 to 30 s        -0.002 |   2% |   2% |  86% |   2%
-  silent 5% of listeners fall silent for 4 to 30 s        +0.033 |  14% |  11% |  57% |  11%
-  silent 10% of listeners fall silent for 4 to 30 s       +0.067 |  50% |  40% |  15% |  43%
+  silent 5% of listeners fall silent for 4 to 30 s        +0.033 |  13% |  11% |  57% |  11%
+  silent 10% of listeners fall silent for 4 to 30 s       +0.067 |  49% |  40% |  15% |  43%
   silent 12% of listeners fall silent for 4 to 30 s       +0.082 |  68% |  58% |   8% |  60%
   silent 15% of listeners fall silent for 4 to 30 s       +0.103 |  90% |  82% |   2% |  84%
   head   0% of listeners 0 dB louder or fainter           -0.010 |   0% |   0% |  88% |   0%
@@ -24,10 +24,10 @@ Planted answers, 200 tries each, p counted four times. Callers known by the plac
   pace   all listeners 8% slower                          +0.045 |  66% |  58% |   8% |  52%
   pace   all listeners 10% slower                         +0.054 |  82% |  74% |   2% |  70%
   course 0% of whales turn straight to the caller         -0.003 |   0% |   0% |  88% |   2%
-  course 10% of whales turn straight to the caller        +0.086 |  14% |  11% |  53% |  12%
-  course 20% of whales turn straight to the caller        +0.171 |  57% |  53% |   8% |  49%
-  course 25% of whales turn straight to the caller        +0.217 |  78% |  70% |   0% |  67%
-  course 30% of whales turn straight to the caller        +0.258 |  88% |  84% |   0% |  83%
+  course 10% of whales turn straight to the caller        +0.086 |  16% |  12% |  53% |  13%
+  course 20% of whales turn straight to the caller        +0.171 |  62% |  56% |   8% |  48%
+  course 25% of whales turn straight to the caller        +0.217 |  84% |  76% |   0% |  71%
+  course 30% of whales turn straight to the caller        +0.258 |  92% |  88% |   0% |  88%
 
 Nothing planted and no change is read: the interval after callers with pulses alone goes beyond the limit all the same in: silent 25%, head 12%, pace 47%, course 31%
 
@@ -44,5 +44,5 @@ If both whales share a change of the size of the limit and nobody answers, it is
   head   growing over 5 minutes      3%
   head   over 2 minutes             11%
   head   over 1 minute              32%
-  head   over half a minute         65%
+  head   over half a minute         66%
   course there for hours             3%

@@ -62,9 +62,10 @@ A moment is a row with its first click at *a*, its last click at *z* and the dir
 5. **course,** as in #3112, for every whale that the tables follow with 60 clicks or more. Its place is the mean direction of its clicks from 10 s before to 10 s after a point of a 2 s grid, of five or more. The grid begins with the recording and ends with the first point at or after its end. We take the point nearest to *z*, the one 60 s before and the one 60 s after. Both steps must be 0.5 degrees or longer. The whale must be 15 degrees or more along the horizon from the caller and at most 60 degrees high. The score is the cosine of the angle between its way after *z* and the way to the caller, less 0.3 times the same for its way before. Each whale has one vote in a recording, its mean over the rows.
 6. **Chance:** 999 times all rows of a recording move together around the circle of the recording by any amount, each recording by its own. Everything is found anew each time. A moment counts if 15 s before *a* and 16 s after *z* lie in the recording, for the course the three points of the grid.
 7. **Encounter:** recordings whose dates are at most two apart, at any of the recorders, joined like the links of a chain.
-8. **Score:** what is seen, less the usual value of each encounter under the moves, summed and divided by the number of cases. *p* = (1 + the number of moves that lie as far from the usual or farther, up or down) / (1 + 999). The four *p* are corrected together by Holm's rule. The 95% interval is Student's *t* for the number *E* of encounters less one, times the larger of two errors: the spread of the moves (SD), and √((*E* − 1) / *E* × the sum of squares of the values with one encounter left out at a time, each less their mean).
+8. **Score:** what is seen, less the usual value of each encounter under the moves, summed and divided by the number of cases. For *p* the true moments and the 999 moves are 1,000 rows treated alike. The usual value of an encounter is here its mean over all 1,000 (all sums divided by all cases). Each row is what it shows less these values, summed over the encounters and divided by the cases of the row. *p* is the share of rows that lie as far from zero as the true moments or farther, up or down, these themselves included. That is exact if nothing sets the true moments apart from other moments of the same recording. A change that both whales share does set them apart, and rule 9 is there for that. The four *p* are corrected together by Holm's rule. The 95% interval is Student's *t* for the number *E* of encounters less one, times the larger of two errors: the spread of the moves (SD), and √((*E* − 1) / *E* × the sum of squares of the values with one encounter left out at a time, each less their mean).
 9. **Before the coda:** silent and head again, as if the coda had ended 16, 32 and 48 s before it began, each time with the listeners found for that time. For the course the same score at the moments 72 and 132 s before *a*, so that the last click used still lies before the coda, and one vote for each whale. For the pace the last 15 s before *a* against the 15 s that end 16 s before *a*.
    - **Another coda may come before ours,** and an answer to that one would pass for a change before ours. So a look counts only if no other row like a coda, asked or not, begins near it: from 10 s before the coda that we suppose there until 4 s after its end for silent and 11 s for head, and from 10 s before the moment until 30 s after it for the course.
+   - A long answer can still reach in. One that lasts 30 s, to a coda 44 s before ours, shows in the closest look for loudness. So we may read "already under way" too often, never "a change" for that reason. And after a move over the end of a recording a look does not see the row on the other side. That concerns 96 of 22,269 looks for silent and 193 of 10,761 for the course (both found by [@lemonleks](https://github.com/DenisSergeevitch/whales2human/pull/3099#issuecomment-8086621458)).
    - We read the look closest to the coda alone, and all looks together.
 
 ## Reading, the first that applies
@@ -72,7 +73,7 @@ A moment is a row with its first click at *a*, its last click at *z* and the dir
 | Result | Reading |
 | --- | --- |
 | corrected *p* ≤ .05, and before the coda, in the closest look or in all together, *p* ≤ .05 with the same sign and at least half the size | already under way before the coda |
-| corrected *p* ≤ .05, but there is an encounter without which the sign changes or less than half is left | a change in one encounter only |
+| corrected *p* ≤ .05, but there is an encounter without which the sign changes or less than half is left | a change that hangs on one encounter |
 | corrected *p* ≤ .05, but after callers with pulses the sign changes or less than half is left | a change only after callers known by the place and the hour |
 | corrected *p* ≤ .05 | **a change.** If the interval includes 0: in these encounters, and it need not hold in others |
 | *p* > .05 before correction, and the interval lies within the limit | no change larger than the size in the table below, all rows together |
@@ -80,12 +81,14 @@ A moment is a row with its first click at *a*, its last click at *z* and the dir
 
 **Limits.** What we plant is measured smaller than it is: sound needs time, some callers are not sperm whales, and some whales are silent already. So the words name a larger change than the limit of the interval.
 
-| Question | The interval lies within | Then we say: no change larger than | At that size we would say so wrongly in |
+| Question | The interval lies within | Then we say: no change larger than | At that size we would say so wrongly in ([4,000 tries by @lemonleks](https://github.com/DenisSergeevitch/whales2human/pull/3099#issuecomment-8086621458)) |
 | --- | --- | --- | ---: |
-| **silent** | 10 more or fewer silences in 100 listeners | 15 in 100 listeners who fall silent | 2% of tries |
-| **pace** | 6% | 10% for all listeners | 2% |
-| **head** | 0.7 dB | 15 in 100 listeners who change by 10 dB | 0% |
-| **course** | 0.25 × (0.95 less the usual score) | 25 in 100 whales who turn straight to the caller. Such a turn scores 0.95 ([#3112](https://github.com/DenisSergeevitch/whales2human/pull/3112)) | 0% |
+| **silent** | 10 more or fewer silences in 100 listeners | 15 in 100 listeners who fall silent | 1.6% of tries |
+| **pace** | 6% | 10% for all listeners | 2.7% |
+| **head** | 0.7 dB | 15 in 100 listeners who change by 10 dB | 1.3% |
+| **course** | 0.25 × (0.95 less the usual score) | 25 in 100 whales who turn straight to the caller. Such a turn scores 0.95 ([#3112](https://github.com/DenisSergeevitch/whales2human/pull/3112)) | 2.5% |
+
+**These rates hold if the whales that answer are like all the others.** Say only those answer whose answer is the last to reach the recorder, the longest quarter of the delays [below](#what-could-this-study-detect). Then we would say "no change" wrongly in 32 of 100 tries at 15 silences in 100 listeners and in 13 at 20. For loudness it is 13 and 2.
 
 **No vote:** silences of 4 to 12 s alone. Each question after callers known by the place and the hour alone, after first rows of a bout, and at moments never looked at before. Listeners from whose own direction, within 10 degrees, another row like a coda begins in the 30 s after *a*: all, and those that fell silent (a wish of @lemonleks). Each encounter.
 
@@ -112,8 +115,8 @@ All numbers are from moved moments ([gate.txt](gate.txt), seed in the program). 
 | Planted | A change is read | and its interval leaves out 0 | No change larger than the limit | A change, callers with pulses alone |
 | --- | ---: | ---: | ---: | ---: |
 | nothing, **silent** | 2% | 2% | 86% | 2% |
-| 5 of 100 listeners fall silent | 14% | 11% | 57% | 11% |
-| **10 of 100 fall silent** | 50% | 40% | 15% | 43% |
+| 5 of 100 listeners fall silent | 13% | 11% | 57% | 11% |
+| **10 of 100 fall silent** | 49% | 40% | 15% | 43% |
 | 12 of 100 | 68% | 58% | 8% | 60% |
 | 15 of 100 | 90% | 82% | 2% | 84% |
 | nothing, **pace** | 2% | 1% | 77% | 2% |
@@ -127,14 +130,14 @@ All numbers are from moved moments ([gate.txt](gate.txt), seed in the program). 
 | **10 of 100 by 10 dB** | 71% | 52% | 10% | 64% |
 | 15 of 100 by 10 dB | 92% | 80% | 0% | 88% |
 | nothing, **course** | 0% | 0% | 88% | 2% |
-| 10 of 100 whales turn straight to the caller | 14% | 11% | 53% | 12% |
-| 20 of 100 | 57% | 53% | 8% | 49% |
-| **25 of 100** | 78% | 70% | 0% | 67% |
-| 30 of 100 | 88% | 84% | 0% | 83% |
+| 10 of 100 whales turn straight to the caller | 16% | 12% | 53% | 13% |
+| 20 of 100 | 62% | 56% | 8% | 48% |
+| **25 of 100** | 84% | 76% | 0% | 71% |
+| 30 of 100 | 92% | 88% | 0% | 88% |
 
-- **If nothing happens,** one of the four corrected *p* is .05 or less at 4.6% of 999 moves.
-- **An answer of one listener in ten is found in 50% of tries,** one in seven in 90%, one in twenty mostly not. That is less than one would wish. We go on all the same: @lemonleks has searched all recordings of the two later recorders with hunting sperm whales near, and a result inside the limits is an answer too.
-- **One encounter cannot make a change alone.** If six in ten listeners fall silent in one of the four largest encounters and none elsewhere, a change is read in 2 to 5 of 100 tries.
+- **If nothing happens,** one of the four corrected *p* is .05 or less at 4.6% of 999 moves, and a change is read at 4.2%.
+- **An answer of one listener in ten is found in 49% of tries,** one in seven in 90%, one in twenty mostly not. That is less than one would wish. We go on all the same: @lemonleks has searched all recordings of the two later recorders with hunting sperm whales near, and a result inside the limits is an answer too.
+- **One encounter seldom makes a change alone.** If six in ten listeners fall silent in one of the four largest encounters and none elsewhere, a change is read in 2 to 5 of 100 tries. @lemonleks finds up to 6 for silent and up to 7 for pace and course. The other way round, "hangs on one encounter" does not say that nothing happened in the others.
 - **"No change" speaks about all rows together.** If nothing happens and we read it, the interval after callers with pulses alone still goes beyond the limit in 25% of tries for silent, 47% for the pace, 12% for head and 31% for the course.
 - **Why the callers known by the place and the hour count at all:** they bring more encounters, and the test finds a little more with them than without. A change must be there without them too.
 
@@ -143,7 +146,7 @@ All numbers are from moved moments ([gate.txt](gate.txt), seed in the program). 
 | Shared change | goes on for hours | grows over 5 minutes | 2 minutes | 1 minute | half a minute |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | **silent:** 10 more silences in 100 listeners | 1% | 3% | 9% | 30% | 64% |
-| **head:** 0.7 dB | 1% | 3% | 11% | 32% | 65% |
+| **head:** 0.7 dB | 1% | 3% | 11% | 32% | 66% |
 | **pace:** 6% slower from each quarter of a minute to the next | 7% |  |  |  |  |
 | **course:** as if a quarter of the whales kept turning to the caller | 3% |  |  |  |  |
 
@@ -152,9 +155,9 @@ So rule 9 catches a change that goes on for minutes. One that grows within the h
 ## What no result can settle
 
 - **A shared change within the half minute before the coda.** Rule 9 shows only slower ones, see above.
-- **Whales that nobody can follow.** For the course only whales have a vote that still click a minute after the coda. One that falls silent for long has none. At the moved moments 18 of 100 drop out so. The score prints how many do at the true ones.
+- **Whales that nobody can follow.** For the course only whales have a vote that still click a minute after the coda. One that falls silent for long has none. At the moved moments 15 of 100 whales drop out so, or 18 of 100 when a whale counts once for each row. The score prints the second number for the true ones.
 - **Whether the listener heard the coda.** We do not know how far away it is.
-- **The choice of the rows.** A coda is easier to find, and its pulses are clearer, when fewer other clicks fall into it. @lemonleks measured the first part: +0.8 points of silence (−2.6 to +3.7, [output](https://github.com/lemonleks/whales2human/blob/6fb92ad540/experiments/coda-listeners/hidden.txt)). An excess of 2 points or less would mean nothing.
+- **The choice of the rows.** A coda is easier to find, and its pulses are clearer, when fewer other clicks fall into it. @lemonleks measured it: 191 of the codas asked here were cut out of the sound and added at 17,539 random moments of 69 recordings of the two later recorders. Around those that are found and show clear pulses, silences are more frequent by 0.4 points (−0.5 to +1.3), together with what a coda does to the detector by 0.6 (−0.3 to +1.6). Loudness changes less by 0.03 dB, the pace differs by less than 0.1% and the course by 0.003 ([output](https://github.com/lemonleks/whales2human/blob/fe3c4738de/experiments/coda-listeners/chosen.txt)). An excess of 2 points or less would mean nothing.
 - **The detector** makes no silence of its own: codas added to the sound changed the rate by +0.3 points ([T-3099](https://github.com/lemonleks/whales2human/blob/6fb92ad540/experiments/coda-listeners/inject.txt)). For the other questions we asked it at moved moments ([detector.txt](detector.txt)). If every coda made the detector 10 dB deafer to all others for its seconds, the pace would change by −0.4%, loudness by 0.2 dB and silences by +1.6 points. If it lost all other clicks of these seconds, silences would rise by 5.5 points.
 - **A wrong direction** would make a caller pass for a listener that falls silent at its own coda. It is rare: when a beat of a steady whale was missing, 2,422 times, a click from 15 degrees or more away came at the moment it was due 824 times, and 761 and 789 times half a beat before and after.
 - **A silence is a direction without clicks.** The whale may have turned its beam away. That is why silent and head belong together.
@@ -164,7 +167,7 @@ So rule 9 catches a change that goes on for minutes. One that grows within the h
 
 1. Plan, rows, program and gate are public in this pull request. [rehearsal.txt](rehearsal.txt) is the whole score with one move in place of the true moments. [Every listener](rehearsal-listeners.csv) and [every course](rehearsal-courses.csv) of that move are there too, so that a second program written from this text can be checked against them. By chance this move looks like a change of pace (corrected *p* .016). It is a false alarm, and shows what one looks like.
    - Our own checks, at moved moments: the program of T-3099 finds the same silences in all of 1,434 rows. The listeners differ in one row and the pace in another, where two clicks lie exactly 3.0 degrees apart. The program of #3112 gives the same 1,446 scores of courses.
-   - A second program, written by GPT-6.3 Astra for @lemonleks from this text alone, found 224 of the 225 listeners at the coda and all 217 courses ([comment](https://github.com/DenisSergeevitch/whales2human/pull/3099#issuecomment-8085694067)). That was the version of 05:24 UTC. The looks before the coda have changed since then. On made-up recordings @lemonleks also finds false alarms in 5.0% of tries when silences come in clusters, and intervals that hold the truth in 97.5%. No whale counts twice among 14,530 listeners.
+   - **A second program,** written by GPT-6.3 Astra for @lemonleks from this text alone, agrees with ours in everything ([comment](https://github.com/DenisSergeevitch/whales2human/pull/3099#issuecomment-8086621458)): 225 listeners and 217 courses at the coda, 136, 154 and 150 listeners and 113 and 137 courses before it, and with the same moves every number and reading of the rehearsal. That was the version of 06:12 UTC. Since then only the way to count *p* has changed. It will run beside the score too. On made-up recordings @lemonleks also finds false alarms in 5.0% of tries when silences come in clusters, and intervals that hold the truth in 97.5%. No whale counts twice among 14,530 listeners.
    - The whole score was run on made-up recordings as well: with silences planted after the codas, with silences that begin before them, with silences in one encounter only, and with none. It gives the right reading for each.
 2. Everybody can object **until 27 December 2026, 00:00 UTC**. Changes before that are dated here.
 3. @lemonleks's team runs `answer.py score` once and publishes the output, whatever it says. Before that time the program refuses. It also writes every listener and every course, as in the rehearsal.
@@ -191,3 +194,9 @@ All on 26 December 2026, after the [first version](https://github.com/sergey-nec
   - **The power was overstated.** Planted answers came without the way of the sound, and a slower pace was added to the measured changes, not to the clicks. One listener in ten is found in 50% of tries, not 70%. All listeners 6% slower: 36%, not 86%. 10 of 100 by 10 dB: 71%, not 86%.
   - **"No change"** now names the real change that it excludes, a larger one than the limit of the interval.
   - **Words:** what rule 9 cannot catch, whom the course leaves out, that "no change" speaks about all rows together, the 16 like clicks of loud rows, and how directions, repeats, chains of dates, *p*, the interval and the grid are made.
+- **06:56 UTC: how *p* is counted, the gate of the course and some words,** after a [check by @astandrik](https://github.com/DenisSergeevitch/whales2human/pull/3198#issuecomment-8086800923) with OpenAI Codex and [both checks of the last version](https://github.com/DenisSergeevitch/whales2human/pull/3099#issuecomment-8086621458) by @lemonleks. No row, no measure and no limit changed.
+  - ***p*:** before, the usual value came from the 999 moves alone. So each move stood in its own reference and the true moments did not. In made-up data with many equal values @astandrik gets false alarms in 96 of 1,000 cases that way, where 50 are allowed. Now all 1,000 rows are treated alike, and that example gives none. At our moved moments it hardly matters: *p* changes by 0.006 at most, and false alarms stay at 4.6%.
+  - **The gate of the course** turned other whales for the check after callers with pulses than for the rest. With the same whales in both, 25 of 100 are found in 84% of tries, not 78%.
+  - **What "no change" and "one encounter" promise** is said more carefully: whom the rates speak about, and that a change can hang on one encounter without being in it alone.
+  - **Better numbers:** how often "no change" is wrong comes from 4,000 tries, no longer from 200 (they gave 2, 2, 0 and 0%). What the choice of the rows does was +0.8 points (−2.6 to +3.7) and is now measured with the codas themselves.
+  - **Two small gaps** of the looks before the coda are named in rule 9.
