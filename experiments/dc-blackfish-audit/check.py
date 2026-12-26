@@ -8,13 +8,15 @@ Independently decodes RDX2/RDX3 gzipped R archives (including structural VECSXP 
 and `clall.txt`, verifies all six pinned SHA-256 digests, rejects NaN/Inf anywhere in
 `results.json`, and independently recomputes from raw archives:
   - Exploratory 2019 counts, depths, physical context, S160W DW_2h reconstruction, 9 pure-dc lead-in
-  - C1: all 13 tag clock gates, buzz-free ICI/short-fraction contrasts, same-RC, 9-date & 8-group
+  - C1: cross-tag 2 ms duplicate screen (excluding S429C sw19_243a == sw19_241a as negative control),
+        all 12 clean tag clock gates, buzz-free ICI/short-fraction contrasts, same-RC, 8-date & 7-group
         sensitivities, LOTO, and computed verdict
   - C2a: all 72 models (NF_prob, NF_bin, BUZZ_pres, fluken x baseline/exposures x 9 variants),
         including pure-stdlib symmetric Jacobi CR2 SEs (15 tags and 14 physical whales) & all verdicts
   - C2b: segment-preserving mtabs alignment (-559 s shift on 250ab), 13/14 non-edge look-ahead
         transitions, quality-filtered dtab & 1-to-1 linked base reconstructions (4 R^2 metrics each),
-        all 60 dtab+base OLS/symGLM/sign-flip models, 10/6 onsets, behavioral placebo, and algorithmic verdicts
+        all 66 dtab+base OLS/symGLM/sign-flip models (incl. excl. sw19_244a), <20 m sonar-history wipe,
+        10/6 onsets, behavioral placebo, and algorithmic verdicts
   - C3: all S148M GMOO_tsince resets (63/64 all, 9/10 null-prev, true-BF-only, per-tag, classification)
   - C4: exact 450 s S160W future leaks, all 11 T-401 pairs x 4 variants, T01/#1038 default
         eligibility/leaks, and full pure-stdlib T01/#1038 --strict-coverage ridge regression + pass_rule verdicts
@@ -26,6 +28,7 @@ from __future__ import annotations
 
 import argparse
 import bisect
+import csv
 import gzip
 import hashlib
 import json
@@ -43,6 +46,14 @@ EXPECTED_SHA256 = {
     "dtabs.rd": "8deb27c094070102bb224ca5d22990631bbb46f07fdc3ff39b21dfd85589771f",
     "clall.txt": "266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2",
     "Manuscript_mtab_etab.Rd": "966fe64865e55ed970cfd2e1cc54f271b9daa00dc8ae6b5764fcb9c5e06860bb",
+}
+
+EXPECTED_EXTRACT_SHA256 = {
+    "s2648r_audit_dw.csv.gz": "17da3e260e2b504f2e50ad8a3574f667570c0ee73e7ef6c9f4ec541ba1580f60",
+    "s2648r_audit_rc_buzz.csv.gz": "68d88fb970c1ad06bb1cf91c164db3cca8798b9c39ae91916c93977f2cc6a52d",
+    "s2648r_mtabs_c2b.csv.gz": "e4277e3ffa4b596f8182f6c03256f9ea474e1e279bdf199ca0366647d6e74c77",
+    "s2648r_dtab_c2b.csv.gz": "b8665a492518cbf100c9175ad5ca3ef21ca01c9bc0cebf66ebac3ec14f5ff64b",
+    "s2648r_base_c2b.csv.gz": "13d850f7c3be6349121cc4ed1736be7258a476949ad34d372bc41934c37ce603",
 }
 
 TRUE_BF_RAW = {"ORCA", "kw", "pkw", "pkw?", "pkw/dw?", "pw", "pw/sonar"}
@@ -955,12 +966,50 @@ def build_tt_reco_pure(times_s: list[float], events: list[tuple[float, float]], 
 # FULL INDEPENDENT VERIFICATION OF EVERY HEADLINE SECTION
 # =============================================================================
 
+def _parse_float(s: str) -> float:
+    return float("nan") if s == "" else float(s)
+
+
+def read_csv_gz_cols(path: Path, str_cols: set[str]) -> dict[str, list]:
+    cols: dict[str, list] = {}
+    with gzip.open(path, "rt", encoding="utf-8", newline="") as f:
+        reader = csv.DictReader(f)
+        assert reader.fieldnames is not None
+        for fn in reader.fieldnames:
+            cols[fn] = []
+        for row in reader:
+            for fn in reader.fieldnames:
+                v = row[fn]
+                cols[fn].append(v if fn in str_cols else _parse_float(v))
+    return cols
+
+
+def read_audit_extract(dw_path: Path, rc_bz_path: Path) -> list[dict]:
+    out: list[dict] = []
+    for p, has_notes in ((dw_path, True), (rc_bz_path, False)):
+        with gzip.open(p, "rt", encoding="utf-8", newline="") as f:
+            for row in csv.DictReader(f):
+                dur_v = _parse_float(row["duration"])
+                out.append(
+                    {
+                        "ind": row["ind"],
+                        "sfromtot": _parse_float(row["sfromtot"]),
+                        "GMTtime": _parse_float(row["GMTtime"]),
+                        "duration": 0.0 if math.isnan(dur_v) else dur_v,
+                        "label": row["label"],
+                        "notes": row["notes"] if has_notes else "",
+                        "label_orig": row["label_orig"],
+                    }
+                )
+    return out
+
+
 def verify_all(inputs_root: Path, results_path: Path) -> None:
     res = json.loads(results_path.read_text(encoding="utf-8"))
     # 0. Reject any NaN / Inf anywhere in results.json before running targeted checks
     assert_all_finite(res)
 
-    # 1. Verify all 6 SHA-256 digests (+ inputs.sha256 manifest if alongside results.json)
+    # 1. Verify pinned SHA-256 digests (raw OSF S2648R files if present, else committed CC BY 4.0 extract)
     rel_map = {
         "Supplementary_data.Rdata": inputs_root / "S160W" / "Supplementary_data.Rdata",
         "experiment_clean.RData": inputs_root / "S2648R" / "experiment_clean.RData",
@@ -969,27 +1018,64 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
         "clall.txt": inputs_root / "S429C" / "clall.txt",
         "Manuscript_mtab_etab.Rd": inputs_root / "S148M" / "Manuscript_mtab_etab.Rd",
     }
-    paths = {}
-    for fname, default_p in rel_map.items():
-        p = default_p if default_p.exists() else inputs_root / fname
+
+    def _sha(p: Path) -> str:
         h = hashlib.sha256()
         with p.open("rb") as f:
             for ch in iter(lambda: f.read(1 << 20), b""):
                 h.update(ch)
-        got_sha = h.hexdigest()
-        assert_eq(f"sha256({fname})", got_sha, EXPECTED_SHA256[fname])
-        assert_eq(f"results.pinned_sha256({fname})", res["pinned_sha256"][fname], EXPECTED_SHA256[fname])
+        return h.hexdigest()
+
+    for fname, exp in EXPECTED_SHA256.items():
+        assert_eq(f"results.pinned_sha256({fname})", res["pinned_sha256"][fname], exp)
+    for fname, exp in EXPECTED_EXTRACT_SHA256.items():
+        assert_eq(f"results.s2648r_extract_sha256({fname})", res["s2648r_extract_sha256"][fname], exp)
+
+    paths: dict[str, Path] = {}
+    for fname in ("Supplementary_data.Rdata", "clall.txt", "Manuscript_mtab_etab.Rd"):
+        default_p = rel_map[fname]
+        p = default_p if default_p.exists() else inputs_root / fname
+        assert p.exists(), f"Missing required input {fname} under {inputs_root}"
+        assert_eq(f"sha256({fname})", _sha(p), EXPECTED_SHA256[fname])
         paths[fname] = p
+
+    s2648_names = ("experiment_clean.RData", "mtabs.rd", "dtabs.rd")
+    raw_s2648 = {}
+    for fname in s2648_names:
+        default_p = rel_map[fname]
+        p = default_p if default_p.exists() else inputs_root / fname
+        if p.exists():
+            raw_s2648[fname] = p
+
+    used_extract = len(raw_s2648) < len(s2648_names)
+    if not used_extract:
+        for fname, p in raw_s2648.items():
+            assert_eq(f"sha256({fname})", _sha(p), EXPECTED_SHA256[fname])
+            paths[fname] = p
+    else:
+        ext_dir = Path(__file__).resolve().parent / "extract"
+        for fname, exp in EXPECTED_EXTRACT_SHA256.items():
+            ep = ext_dir / fname
+            assert ep.exists(), f"Missing committed S2648R extract {ep}"
+            assert_eq(f"sha256(extract/{fname})", _sha(ep), exp)
+            paths[fname] = ep
+
     manifest = results_path.parent / "inputs.sha256"
     if manifest.exists():
         m_lines = [l.strip() for l in manifest.read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")]
         m_map = {Path(l.split()[1]).name: l.split()[0] for l in m_lines}
         for fname, sha in EXPECTED_SHA256.items():
             assert_eq(f"inputs.sha256({fname})", m_map.get(fname), sha)
-    print("[OK] All 6 SHA-256 checksums + manifest independently verified.")
+    if used_extract:
+        print("[OK] Verified S160W/S429C/S148M + committed CC BY 4.0 S2648R extract SHA-256 digests.")
+    else:
+        print("[OK] All 6 SHA-256 checksums + manifest independently verified.")
 
-    # 2. Structural parse of audit table & S160W
-    audit = read_audit_structural(paths["experiment_clean.RData"])
+    # 2. Structural parse of audit table (or committed extract) & S160W
+    if used_extract:
+        audit = read_audit_extract(paths["s2648r_audit_dw.csv.gz"], paths["s2648r_audit_rc_buzz.csv.gz"])
+    else:
+        audit = read_audit_structural(paths["experiment_clean.RData"])
     s160_ws = PureRdaReader(paths["Supplementary_data.Rdata"].read_bytes()).read_workspace()
     s160_cols, s160_rnames = r_df_to_cols(s160_ws["mtab"])
     s160_base = [bool(v) for v in s160_ws["fitBool_baseline"].val]
@@ -1352,8 +1438,70 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
             return None
         return min(clk[k + 1] - clk[k] for k in range(i0, i1 - 1))
 
+    def count_within_tol_pure(a: list[float], b: list[float], tol_s: float = 0.002, shift_s: float = 0.0) -> int:
+        if not a or not b:
+            return 0
+        hits = 0
+        nb = len(b)
+        for x in a:
+            target = x - shift_s
+            idx = bisect.bisect_left(b, target)
+            best = 1e18
+            if idx < nb:
+                d = abs(b[idx] - target)
+                if d < best:
+                    best = d
+            if idx > 0:
+                d = abs(b[idx - 1] - target)
+                if d < best:
+                    best = d
+            if best <= tol_s:
+                hits += 1
+        return hits
+
     c1_res = res["test_c1_s429c_clicks"]
-    assert_eq("C1 total clicks", sum(len(v) for v in c1_sorted.values()), c1_res["n_clicks_total_13tags"])
+    all_c1_tags = sorted(c1_sorted.keys())
+    dup_flags: dict[str, dict] = {}
+    for a in all_c1_tags:
+        best_f, best_b, best_k = 0.0, None, 0
+        for b in all_c1_tags:
+            if a == b:
+                continue
+            k = count_within_tol_pure(c1_sorted[a], c1_sorted[b], 0.002, 0.0)
+            frac = k / max(len(c1_sorted[a]), 1)
+            if frac > best_f:
+                best_f, best_b, best_k = frac, b, k
+        if best_f > 0.10 and best_b is not None:
+            rc_a = [r["sfromtot"] for r in by_tag_aud[a] if r["label"] == "RC"]
+            rc_b = [r["sfromtot"] for r in by_tag_aud[best_b] if r["label"] == "RC"]
+            ha = count_within_tol_pure(rc_a, c1_sorted[a], 0.050, 0.0) / max(len(rc_a), 1)
+            hb = count_within_tol_pure(rc_b, c1_sorted[best_b], 0.050, 0.0) / max(len(rc_b), 1)
+            if ha < hb:
+                k7 = count_within_tol_pure(c1_sorted[a], c1_sorted[best_b], 0.002, 7.0)
+                dup_flags[a] = {
+                    "duplicate_of": best_b,
+                    "n_clicks": len(c1_sorted[a]),
+                    "n_within_2ms": best_k,
+                    "pct_within_2ms": 100.0 * best_f,
+                    "n_within_2ms_plus7s": k7,
+                    "pct_within_2ms_plus7s": 100.0 * k7 / max(len(c1_sorted[a]), 1),
+                }
+
+    clean_c1_tags = [tg for tg in all_c1_tags if tg not in dup_flags]
+    max_clean_pct = 0.0
+    for a in clean_c1_tags:
+        for b in clean_c1_tags:
+            if a == b:
+                continue
+            pct = 100.0 * count_within_tol_pure(c1_sorted[a], c1_sorted[b], 0.002, 0.0) / max(len(c1_sorted[a]), 1)
+            if pct > max_clean_pct:
+                max_clean_pct = pct
+
+    assert_eq("C1 total clicks 12 clean", sum(len(c1_sorted[t]) for t in clean_c1_tags), c1_res["n_clicks_total_12tags"])
+    assert_eq("C1 total clicks 13 raw", sum(len(v) for v in c1_sorted.values()), c1_res["n_clicks_total_13tags_raw"])
+    assert_eq("C1 n_excluded_dup", len(dup_flags), c1_res["n_excluded_duplicate_tags"])
+    assert_close("C1 max_clean_pair_2ms_pct", max_clean_pct, c1_res["max_clean_pair_2ms_pct"], 0.02)
+    assert_eq("C1 excluded_dup keys", sorted(dup_flags.keys()), sorted(c1_res["excluded_duplicate_controls"].keys()))
 
     tag_d_ici, tag_d_short = [], []
     same_rc_tag_d = []
@@ -1365,10 +1513,14 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
     pooled_same_dc, pooled_same_ct, pooled_same_dc_s, pooled_same_ct_s = [], [], [], []
     pooled_all_dc, pooled_real_dw = [], []
 
-    for tg in sorted(c1_sorted.keys()):
+    for tg in all_c1_tags:
+        is_dup = tg in dup_flags
         clk = c1_sorted[tg]
         evs = by_tag_aud[tg]
         rcs = [(r["sfromtot"], r["sfromtot"] + r["duration"]) for r in evs if r["label"] == "RC"]
+        rc_starts = [a for a, _ in rcs]
+        rc_50 = 100.0 * count_within_tol_pure(rc_starts, clk, 0.050, 0.0) / max(len(rc_starts), 1)
+        rc_50_7 = 100.0 * count_within_tol_pure(rc_starts, clk, 0.050, -7.0) / max(len(rc_starts), 1)
         diffs = []
         for st, _ in rcs:
             idx = bisect.bisect_left(clk, st)
@@ -1389,7 +1541,10 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
         assert_eq(f"C1 gate.{tg}.n_rc", len(diffs), cg_e["n_rc_matched"])
         assert_close(f"C1 gate.{tg}.delta", delta_tg, cg_e["delta_tag_s"], 2e-4)
         assert_close(f"C1 gate.{tg}.resid", med_res, cg_e["median_abs_resid_s"], 2e-4)
-        assert_eq(f"C1 gate.{tg}.passed", gate_ok, cg_e["passed"])
+        assert_close(f"C1 gate.{tg}.rc_50ms", rc_50, cg_e["rc_start_within_50ms_pct"], 0.02)
+        assert_close(f"C1 gate.{tg}.rc_50ms_7s", rc_50_7, cg_e["rc_start_within_50ms_plus7s_pct"], 0.02)
+        assert_eq(f"C1 gate.{tg}.excluded_dup", is_dup, cg_e["excluded_duplicate"])
+        assert_eq(f"C1 gate.{tg}.passed", gate_ok and (not is_dup), cg_e["passed"])
 
         rc_iv = [(a + delta_tg, b + delta_tg) for a, b in rcs]
         bz_iv = [(r["sfromtot"] + delta_tg - 2.0, r["sfromtot"] + r["duration"] + delta_tg + 2.0) for r in evs if r["label"] == "BUZZ"]
@@ -1397,13 +1552,15 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
         dc_iv = [(r["sfromtot"] + delta_tg - 2.0, r["sfromtot"] + r["duration"] + delta_tg + 2.0) for r in dc_tg]
 
         t_d, t_c, t_ds, t_cs, t_same = [], [], [], [], []
-        n_bf = 0
+        n_bf = n_all_s = 0
         for r in dc_tg:
             tev = r["sfromtot"] + delta_tg
             dur = r["duration"]
             w0, w1 = tev - 2.0, tev + dur + 2.0
             md = min_ici_in(clk, w0, w1)
-            if md is not None:
+            if md is not None and md <= 0.30:
+                n_all_s += 1
+            if (not is_dup) and md is not None:
                 pooled_all_dc.append(md)
             if any(w0 <= b1 and b0 <= w1 for b0, b1 in bz_iv):
                 continue
@@ -1433,65 +1590,84 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
                 t_c.append(cm)
                 t_ds.append(ds)
                 t_cs.append(cs)
-                pooled_dc.append(md)
-                pooled_ct.append(cm)
-                pooled_dc_s.append(ds)
-                pooled_ct_s.append(cs)
+                if not is_dup:
+                    pooled_dc.append(md)
+                    pooled_ct.append(cm)
+                    pooled_dc_s.append(ds)
+                    pooled_ct_s.append(cs)
 
-            ev_rc = next(((a, b) for a, b in rc_iv if a <= tev <= b), None)
-            if ev_rc is not None:
-                svals = []
-                for offset in (15.0, 30.0):
-                    for sgn in (-1.0, 1.0):
-                        tc = tev + sgn * offset
-                        c0, c1 = tc - 2.0, tc + dur + 2.0
-                        if (
-                            ev_rc[0] <= tc <= ev_rc[1]
-                            and not any(c0 <= b1 and b0 <= c1 for b0, b1 in bz_iv)
-                            and not any(c0 <= b1 and b0 <= c1 for b0, b1 in dc_iv)
-                        ):
-                            mc = min_ici_in(clk, c0, c1)
-                            if mc is not None:
-                                svals.append(mc)
+            if not is_dup:
+                ev_rc = next(((a, b) for a, b in rc_iv if a <= tev <= b), None)
+                if ev_rc is not None:
+                    svals = []
+                    for offset in (15.0, 30.0):
+                        for sgn in (-1.0, 1.0):
+                            tc = tev + sgn * offset
+                            c0, c1 = tc - 2.0, tc + dur + 2.0
+                            if (
+                                ev_rc[0] <= tc <= ev_rc[1]
+                                and not any(c0 <= b1 and b0 <= c1 for b0, b1 in bz_iv)
+                                and not any(c0 <= b1 and b0 <= c1 for b0, b1 in dc_iv)
+                            ):
+                                mc = min_ici_in(clk, c0, c1)
+                                if mc is not None:
+                                    svals.append(mc)
+                        if svals:
+                            break
                     if svals:
-                        break
-                if svals:
-                    scm = mean(svals)
-                    scs = mean([1.0 if v <= 0.30 else 0.0 for v in svals])
-                    t_same.append(scm - md)
-                    pooled_same_dc.append(md)
-                    pooled_same_ct.append(scm)
-                    pooled_same_dc_s.append(1.0 if md <= 0.30 else 0.0)
-                    pooled_same_ct_s.append(scs)
+                        scm = mean(svals)
+                        scs = mean([1.0 if v <= 0.30 else 0.0 for v in svals])
+                        t_same.append(scm - md)
+                        pooled_same_dc.append(md)
+                        pooled_same_ct.append(scm)
+                        pooled_same_dc_s.append(1.0 if md <= 0.30 else 0.0)
+                        pooled_same_ct_s.append(scs)
 
-        for r in evs:
-            if r["label"] == "DW" and r["label_orig"] != "dc":
-                tev = r["sfromtot"] + delta_tg
-                dur = r["duration"]
-                w0, w1 = tev - 2.0, tev + dur + 2.0
-                if any(a <= tev <= b for a, b in rc_iv) and not any(w0 <= b1 and b0 <= w1 for b0, b1 in bz_iv):
-                    rm = min_ici_in(clk, w0, w1)
-                    if rm is not None:
-                        pooled_real_dw.append(rm)
+        if not is_dup:
+            for r in evs:
+                if r["label"] == "DW" and r["label_orig"] != "dc":
+                    tev = r["sfromtot"] + delta_tg
+                    dur = r["duration"]
+                    w0, w1 = tev - 2.0, tev + dur + 2.0
+                    if any(a <= tev <= b for a, b in rc_iv) and not any(w0 <= b1 and b0 <= w1 for b0, b1 in bz_iv):
+                        rm = min_ici_in(clk, w0, w1)
+                        if rm is not None:
+                            pooled_real_dw.append(rm)
 
-        pt_c1 = c1_res["per_tag"][tg]
-        assert_eq(f"C1 {tg} n_dc", len(dc_tg), pt_c1["n_dc_total"])
-        assert_eq(f"C1 {tg} n_bf", n_bf, pt_c1["n_dc_buzzfree"])
-        assert_eq(f"C1 {tg} n_paired", len(t_d), pt_c1["n_dc_paired"])
-        if t_d:
-            di = mean([c - d for d, c in zip(t_d, t_c)])
-            dsh = mean([ds - cs for ds, cs in zip(t_ds, t_cs)])
-            assert_close(f"C1 {tg} delta_ici", di, pt_c1["delta_ici_s"], 2e-5)
-            assert_close(f"C1 {tg} delta_short", dsh, pt_c1["delta_short"], 2e-4)
-            tag_d_ici.append(di)
-            tag_d_short.append(dsh)
-            date_ici_map[tg[:-1]].append(di)
-            date_short_map[tg[:-1]].append(dsh)
-            ov_k = "sw19_254_255" if tg[:-1] in ("sw19_254", "sw19_255") else tg[:-1]
-            ov_ici_map[ov_k].append(di)
-            ov_short_map[ov_k].append(dsh)
-        if t_same:
-            same_rc_tag_d.append(mean(t_same))
+        if is_dup:
+            ex_e = c1_res["excluded_duplicate_controls"][tg]
+            assert tg not in c1_res["per_tag"], f"Excluded duplicate tag {tg} must not appear in primary C1 per_tag"
+            assert_eq(f"C1 dup.{tg}.duplicate_of", dup_flags[tg]["duplicate_of"], ex_e["duplicate_of"])
+            assert_eq(f"C1 dup.{tg}.n_within_2ms", dup_flags[tg]["n_within_2ms"], ex_e["n_within_2ms"])
+            assert_close(f"C1 dup.{tg}.pct_within_2ms", dup_flags[tg]["pct_within_2ms"], ex_e["pct_within_2ms"], 0.02)
+            assert_eq(f"C1 dup.{tg}.n_within_2ms_7s", dup_flags[tg]["n_within_2ms_plus7s"], ex_e["n_within_2ms_plus7s"])
+            assert_close(f"C1 dup.{tg}.pct_within_2ms_7s", dup_flags[tg]["pct_within_2ms_plus7s"], ex_e["pct_within_2ms_plus7s"], 0.02)
+            assert_eq(f"C1 dup.{tg}.n_dc", len(dc_tg), ex_e["n_dc_total"])
+            assert_eq(f"C1 dup.{tg}.n_all_short", n_all_s, ex_e["n_dc_all_le030"])
+            assert_eq(f"C1 dup.{tg}.n_paired", len(t_d), ex_e["n_dc_paired"])
+            if t_d:
+                assert_close(f"C1 dup.{tg}.delta_ici", mean([c - d for d, c in zip(t_d, t_c)]), ex_e["delta_ici_s"], 2e-5)
+                assert_close(f"C1 dup.{tg}.delta_short", mean([ds - cs for ds, cs in zip(t_ds, t_cs)]), ex_e["delta_short"], 2e-4)
+        else:
+            pt_c1 = c1_res["per_tag"][tg]
+            assert_eq(f"C1 {tg} n_dc", len(dc_tg), pt_c1["n_dc_total"])
+            assert_eq(f"C1 {tg} n_all_short", n_all_s, pt_c1["n_dc_all_le030"])
+            assert_eq(f"C1 {tg} n_bf", n_bf, pt_c1["n_dc_buzzfree"])
+            assert_eq(f"C1 {tg} n_paired", len(t_d), pt_c1["n_dc_paired"])
+            if t_d:
+                di = mean([c - d for d, c in zip(t_d, t_c)])
+                dsh = mean([ds - cs for ds, cs in zip(t_ds, t_cs)])
+                assert_close(f"C1 {tg} delta_ici", di, pt_c1["delta_ici_s"], 2e-5)
+                assert_close(f"C1 {tg} delta_short", dsh, pt_c1["delta_short"], 2e-4)
+                tag_d_ici.append(di)
+                tag_d_short.append(dsh)
+                date_ici_map[tg[:-1]].append(di)
+                date_short_map[tg[:-1]].append(dsh)
+                ov_k = "sw19_254_255" if tg[:-1] in ("sw19_254", "sw19_255") else tg[:-1]
+                ov_ici_map[ov_k].append(di)
+                ov_short_map[ov_k].append(dsh)
+            if t_same:
+                same_rc_tag_d.append(mean(t_same))
 
     p_ici = exact_sign_flip_p_pure(tag_d_ici)
     p_short = exact_sign_flip_p_pure(tag_d_short)
@@ -1550,7 +1726,7 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
     assert_close("C1 same_rc frac_dc", mean(pooled_same_dc_s), sr_s["frac_dc_le030"], 2e-4)
     assert_close("C1 same_rc frac_ct", mean(pooled_same_ct_s), sr_s["frac_ctrl_le030"], 2e-4)
     assert_close("C1 same_rc p", exact_sign_flip_p_pure(same_rc_tag_d), sr_s["exact_sign_flip_p_ici"], 2e-6)
-    print(f"[OK] Test C1 fully verified (G={len(tag_d_ici)}, n={len(pooled_dc)}, same_RC={len(pooled_same_dc)}, date_p={exact_sign_flip_p_pure(d_ici_dt):.6f}, ov8_p={exact_sign_flip_p_pure(ov_ici_dt):.6f}, verdict={c1_verdict}).")
+    print(f"[OK] Test C1 fully verified (G={len(tag_d_ici)}, n={len(pooled_dc)}, same_RC={len(pooled_same_dc)}, date_p={exact_sign_flip_p_pure(d_ici_dt):.6f}, ov7_p={exact_sign_flip_p_pure(ov_ici_dt):.6f}, verdict={c1_verdict}).")
 
     # 5. Complete Test C2a verification (ALL 72 models: baseline & exposures x NF_prob/NF_bin/BUZZ_pres/fluken x 9 variants, incl. pure-stdlib CR2 & CR2-phys14 + all 5 verdicts)
     c2a_res = res["test_c2a_s160w_wensveen"]
@@ -1742,11 +1918,16 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
     print(f"[OK] Test C2a fully verified ({n_c2a_models} GLM+OLS+CR1+CR2+CR2_phys14 models, CR2={v_exp_cr2}/{v_base_cr2}/{v_base_cr2_p14}, CR1={v_exp_cr1}/{v_base_cr1}).")
 
     # 6. Complete Test C2b verification (mtabs segment alignment, unbiased look-ahead, dtab & base <20m & >=20m & counterexample, onsets & placebo)
-    mt_ws = PureRdaReader(paths["mtabs.rd"].read_bytes()).read_workspace()
-    mt_cols, _ = r_df_to_cols(mt_ws["mtab"])
-    dt_ws = PureRdaReader(paths["dtabs.rd"].read_bytes()).read_workspace()
-    dt_cols, _ = r_df_to_cols(dt_ws["dtab"])
-    bs_cols, _ = r_df_to_cols(dt_ws["base"])
+    if used_extract:
+        mt_cols = read_csv_gz_cols(paths["s2648r_mtabs_c2b.csv.gz"], {"ind", "Session"})
+        dt_cols = read_csv_gz_cols(paths["s2648r_dtab_c2b.csv.gz"], {"ind"})
+        bs_cols = read_csv_gz_cols(paths["s2648r_base_c2b.csv.gz"], {"ind"})
+    else:
+        mt_ws = PureRdaReader(paths["mtabs.rd"].read_bytes()).read_workspace()
+        mt_cols, _ = r_df_to_cols(mt_ws["mtab"])
+        dt_ws = PureRdaReader(paths["dtabs.rd"].read_bytes()).read_workspace()
+        dt_cols, _ = r_df_to_cols(dt_ws["dtab"])
+        bs_cols, _ = r_df_to_cols(dt_ws["base"])
     c2b = res["test_c2b_s2648r_burslem"]
 
     # Group mtab by ind preserving original file order and split monotonic sfromtot segments
@@ -2051,12 +2232,13 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
     assert_close("C2b base r2_mtab_mean", b_rstats["r2_mtab_mean"], c2b["base_reconstruction"]["r2_vs_published_mtab_mean"], 2e-5)
     assert_close("C2b base r2_mtab_max", b_rstats["r2_mtab_max"], c2b["base_reconstruction"]["r2_vs_published_mtab_max"], 2e-5)
 
-    for lbl, tcols, vidxs, diag_e in [
-        ("dtab", dt_cols, d_valid, c2b["dtab_lt20m_zeroing_diag"]),
-        ("base", bs_cols, b_valid, c2b["base_lt20m_zeroing_diag"]),
+    for lbl, tcols, vidxs, diag_e, has_sonar_diag in [
+        ("dtab", dt_cols, d_valid, c2b["dtab_lt20m_zeroing_diag"], True),
+        ("base", bs_cols, b_valid, c2b["base_lt20m_zeroing_diag"], False),
     ]:
         assert_eq(f"C2b {lbl} lt20_n", sum(1 for i in vidxs if tcols["Max_depth"][i] < 20.0), diag_e["lt20m_n"])
         assert_eq(f"C2b {lbl} lt20_pos", sum(1 for i in vidxs if tcols["Max_depth"][i] < 20.0 and tcols["tt_reco_bf"][i] > 0), diag_e["lt20m_bf_pos"])
+        assert_eq(f"C2b {lbl} lt20_244a", sum(1 for i in vidxs if tcols["Max_depth"][i] < 20.0 and tcols["ind"][i] == "sw19_244a"), diag_e["lt20m_sw19_244a_n"])
         assert_eq(f"C2b {lbl} 20_50_n", sum(1 for i in vidxs if 20.0 <= tcols["Max_depth"][i] < 50.0), diag_e["20_to_50m_n"])
         assert_eq(f"C2b {lbl} 20_50_pos", sum(1 for i in vidxs if 20.0 <= tcols["Max_depth"][i] < 50.0 and tcols["tt_reco_bf"][i] > 0), diag_e["20_to_50m_bf_pos"])
         assert_eq(f"C2b {lbl} ge50_n", sum(1 for i in vidxs if tcols["Max_depth"][i] >= 50.0), diag_e["ge50m_n"])
@@ -2066,12 +2248,33 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
         for i in vidxs:
             by_ind_seq[tcols["ind"][i]].append(i)
         sand: Counter = Counter()
+        ps_lt20, ps_ge20 = [], []
         for ind_n, seq_i in by_ind_seq.items():
-            for pos_s in range(1, len(seq_i) - 1):
-                if tcols["Max_depth"][seq_i[pos_s]] < 20.0 and tcols["tt_reco_bf"][seq_i[pos_s - 1]] > 0.0 and tcols["tt_reco_bf"][seq_i[pos_s + 1]] > 0.0:
-                    sand[ind_n] += 1
+            seen_sonar = False
+            for pos_s in range(len(seq_i)):
+                gi = seq_i[pos_s]
+                if 0 < pos_s < len(seq_i) - 1:
+                    if tcols["Max_depth"][gi] < 20.0 and tcols["tt_reco_bf"][seq_i[pos_s - 1]] > 0.0 and tcols["tt_reco_bf"][seq_i[pos_s + 1]] > 0.0:
+                        sand[ind_n] += 1
+                if has_sonar_diag:
+                    sel_v = tcols["SEL_cum_prev"][gi]
+                    ts_v = tcols["ts_prev"][gi]
+                    up_v = tcols["tt_reco_UPAS"][gi]
+                    if seen_sonar:
+                        rec = (sel_v == 0.0, ts_v == 54000.0, (not math.isnan(up_v)) and up_v > 0.0)
+                        (ps_lt20 if tcols["Max_depth"][gi] < 20.0 else ps_ge20).append(rec)
+                    if ((not math.isnan(sel_v)) and sel_v > 0.0) or ((not math.isnan(ts_v)) and ts_v < 54000.0):
+                        seen_sonar = True
         assert_eq(f"C2b {lbl} sandwiched_n", sum(sand.values()), diag_e["sandwiched_lt20m_count"])
         assert_eq(f"C2b {lbl} sandwiched_by_ind", dict(sand), diag_e["sandwiched_lt20m_by_ind"])
+        if has_sonar_diag:
+            assert_eq(f"C2b {lbl} ps_lt20_n", len(ps_lt20), diag_e["post_sonar_lt20m_n"])
+            assert_eq(f"C2b {lbl} ps_lt20_sel0", sum(1 for x in ps_lt20 if x[0]), diag_e["post_sonar_lt20m_sel_zero"])
+            assert_eq(f"C2b {lbl} ps_lt20_ts54k", sum(1 for x in ps_lt20 if x[1]), diag_e["post_sonar_lt20m_tsprev_54000"])
+            assert_eq(f"C2b {lbl} ps_lt20_upas", sum(1 for x in ps_lt20 if x[2]), diag_e["post_sonar_lt20m_upas_pos"])
+            assert_eq(f"C2b {lbl} ps_ge20_n", len(ps_ge20), diag_e["post_sonar_ge20m_n"])
+            assert_eq(f"C2b {lbl} ps_ge20_sel0", sum(1 for x in ps_ge20 if x[0]), diag_e["post_sonar_ge20m_sel_zero"])
+            assert_eq(f"C2b {lbl} ps_ge20_ts54k", sum(1 for x in ps_ge20 if x[1]), diag_e["post_sonar_ge20m_tsprev_54000"])
 
     # Verify ALL 60 dtab (13x3) and base (7x3) dive models (OLS + symGLM + SE + p + df_both + sign-flip + rank, tol <= 5e-4)!
     def verify_dive_suite(tcols: dict[str, list], vidxs: list[int], recon_map: dict, include_sonar: bool, models_e: dict, specs: list[tuple]) -> dict:
@@ -2162,6 +2365,8 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
     dtab_specs = [
         ("all29_published", lambda i: True, "pub"),
         ("all29_ge20m_published", lambda i: dt_cols["Max_depth"][i] >= 20.0, "pub"),
+        ("all28_excl_244a_published", lambda i: dt_cols["ind"][i] != "sw19_244a", "pub"),
+        ("all28_excl_244a_ge20m_published", lambda i: dt_cols["ind"][i] != "sw19_244a" and dt_cols["Max_depth"][i] >= 20.0, "pub"),
         ("y2019_published", lambda i: dt_cols["ind"][i].startswith("sw19_"), "pub"),
         ("y2019_ge20m_published", lambda i: dt_cols["ind"][i].startswith("sw19_") and dt_cols["Max_depth"][i] >= 20.0, "pub"),
         ("pre2019_published", lambda i: not dt_cols["ind"][i].startswith("sw19_"), "pub"),
@@ -2309,7 +2514,7 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
 
     assert_eq("C2b verdict_dive_paradox", _c2b_verd_p(False), c2b["verdict_dive_paradox"])
     assert_eq("C2b verdict_dive_paradox_glm_reading", _c2b_verd_p(True), c2b["verdict_dive_paradox_glm_reading"])
-    print(f"[OK] Test C2b fully verified (mtabs R2={r2_mt:.4f}, 60 dtab+base models, alignments, <20m diag, {len(on_recs)}/{len(by_wh_on)} onsets+behavioral placebo, algorithmic verdicts).")
+    print(f"[OK] Test C2b fully verified (mtabs R2={r2_mt:.4f}, 66 dtab+base models, alignments, <20m+sonar diag, {len(on_recs)}/{len(by_wh_on)} onsets+behavioral placebo, algorithmic verdicts).")
 
     # 7. Complete Test C3 verification (all + null-prev + strict-BF + per-tag + zero raw transitions)
     s148_ws = PureRdaReader(paths["Manuscript_mtab_etab.Rd"].read_bytes()).read_workspace()

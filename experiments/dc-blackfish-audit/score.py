@@ -54,6 +54,14 @@ PINNED_SHA256 = {
     "Manuscript_mtab_etab.Rd": "966fe64865e55ed970cfd2e1cc54f271b9daa00dc8ae6b5764fcb9c5e06860bb",
 }
 
+EXTRACT_SHA256 = {
+    "s2648r_audit_dw.csv.gz": "17da3e260e2b504f2e50ad8a3574f667570c0ee73e7ef6c9f4ec541ba1580f60",
+    "s2648r_audit_rc_buzz.csv.gz": "68d88fb970c1ad06bb1cf91c164db3cca8798b9c39ae91916c93977f2cc6a52d",
+    "s2648r_mtabs_c2b.csv.gz": "e4277e3ffa4b596f8182f6c03256f9ea474e1e279bdf199ca0366647d6e74c77",
+    "s2648r_dtab_c2b.csv.gz": "b8665a492518cbf100c9175ad5ca3ef21ca01c9bc0cebf66ebac3ec14f5ff64b",
+    "s2648r_base_c2b.csv.gz": "13d850f7c3be6349121cc4ed1736be7258a476949ad34d372bc41934c37ce603",
+}
+
 TRUE_BF_RAW = {"ORCA", "kw", "pkw", "pkw?", "pkw/dw?", "pw", "pw/sonar"}
 TRUE_BF_STRICT = {"ORCA", "kw", "pkw", "pw"}
 DELPHINID_RAW = {"dw", "dw?", "dcs", "dbz"}
@@ -96,7 +104,7 @@ def sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
-def verify_inputs(input_root: Path) -> dict[str, Path]:
+def verify_inputs(input_root: Path, extract_dir: Path | None = None) -> tuple[dict[str, Path], bool]:
     rel_map = {
         "Supplementary_data.Rdata": input_root / "S160W" / "Supplementary_data.Rdata",
         "experiment_clean.RData": input_root / "S2648R" / "experiment_clean.RData",
@@ -105,8 +113,12 @@ def verify_inputs(input_root: Path) -> dict[str, Path]:
         "clall.txt": input_root / "S429C" / "clall.txt",
         "Manuscript_mtab_etab.Rd": input_root / "S148M" / "Manuscript_mtab_etab.Rd",
     }
-    paths = {}
-    for name, default_p in rel_map.items():
+    always_req = ("Supplementary_data.Rdata", "clall.txt", "Manuscript_mtab_etab.Rd")
+    s2648_files = ("experiment_clean.RData", "mtabs.rd", "dtabs.rd")
+    paths: dict[str, Path] = {}
+
+    for name in always_req:
+        default_p = rel_map[name]
         p = default_p if default_p.exists() else input_root / name
         if not p.exists():
             raise FileNotFoundError(f"Missing required input {name} under {input_root}")
@@ -115,7 +127,63 @@ def verify_inputs(input_root: Path) -> dict[str, Path]:
         if got != exp:
             raise ValueError(f"SHA-256 mismatch for {name}: got {got}, expected {exp}")
         paths[name] = p
-    return paths
+
+    raw_s2648 = {}
+    for name in s2648_files:
+        default_p = rel_map[name]
+        p = default_p if default_p.exists() else input_root / name
+        if p.exists():
+            raw_s2648[name] = p
+
+    if len(raw_s2648) == len(s2648_files):
+        for name, p in raw_s2648.items():
+            got = sha256_file(p)
+            exp = PINNED_SHA256[name]
+            if got != exp:
+                raise ValueError(f"SHA-256 mismatch for {name}: got {got}, expected {exp}")
+            paths[name] = p
+        return paths, False
+
+    ext = extract_dir if extract_dir is not None else (Path(__file__).resolve().parent / "extract")
+    for fn, exp in EXTRACT_SHA256.items():
+        ep = ext / fn
+        if not ep.exists():
+            missing = [n for n in s2648_files if n not in raw_s2648]
+            raise FileNotFoundError(
+                f"Missing raw S2648R files {missing} under {input_root} and missing committed extract {ep}"
+            )
+        got = sha256_file(ep)
+        if got != exp:
+            raise ValueError(f"SHA-256 mismatch for committed extract {fn}: got {got}, expected {exp}")
+        paths[fn] = ep
+    return paths, True
+
+
+def read_s2648r_extract(paths: dict[str, Path]) -> tuple[pd.DataFrame, dict, dict]:
+    """Load credited CC BY 4.0 S2648R extract tables matching raw OSF schema."""
+    dw = pd.read_csv(
+        paths["s2648r_audit_dw.csv.gz"],
+        dtype={"ind": str, "label": str, "notes": str, "label_orig": str},
+        keep_default_na=False,
+    )
+    rc_bz = pd.read_csv(
+        paths["s2648r_audit_rc_buzz.csv.gz"],
+        dtype={"ind": str, "label": str, "label_orig": str},
+        keep_default_na=False,
+    )
+    rc_bz["notes"] = ""
+    audit = pd.concat(
+        [dw[["ind", "sfromtot", "GMTtime", "duration", "label", "notes", "label_orig"]], rc_bz[["ind", "sfromtot", "GMTtime", "duration", "label", "notes", "label_orig"]]],
+        ignore_index=True,
+    )
+    for col in ("sfromtot", "GMTtime", "duration"):
+        audit[col] = pd.to_numeric(audit[col], errors="coerce").astype(float)
+    audit["duration"] = np.where(np.isfinite(audit["duration"]), audit["duration"], 0.0)
+
+    mtab = pd.read_csv(paths["s2648r_mtabs_c2b.csv.gz"])
+    dtab = pd.read_csv(paths["s2648r_dtab_c2b.csv.gz"])
+    base = pd.read_csv(paths["s2648r_base_c2b.csv.gz"])
+    return audit, {"mtab": mtab}, {"dtab": dtab, "base": base}
 
 
 def read_s2648r_audit(path: Path) -> pd.DataFrame:
@@ -769,14 +837,78 @@ def containing_interval(x: float, intervals: list[tuple[float, float]]) -> tuple
     return None
 
 
+def _overlap_within_tol(a: np.ndarray, b: np.ndarray, tol_s: float = 0.002, shift_s: float = 0.0) -> int:
+    if len(a) == 0 or len(b) == 0:
+        return 0
+    bs = b + shift_s
+    idx = np.searchsorted(bs, a)
+    d = np.full(len(a), np.inf, dtype=float)
+    m1 = idx < len(bs)
+    d[m1] = np.minimum(d[m1], np.abs(bs[idx[m1]] - a[m1]))
+    m2 = idx > 0
+    d[m2] = np.minimum(d[m2], np.abs(bs[idx[m2] - 1] - a[m2]))
+    return int(np.sum(d <= tol_s))
+
+
 def run_test_c1(audit: pd.DataFrame, clall_path: Path) -> dict:
     aud19 = audit[audit["ind"].str.startswith("sw19_")].copy()
     aud19_tags = set(aud19["ind"].unique())
     clicks_by_tag = load_s429c_clicks(clall_path, aud19_tags)
     overlap_tags = sorted(set(clicks_by_tag.keys()) & aud19_tags)
 
+    # Cross-tag 2 ms duplicate click-list screen (post-review fix for S429C sw19_243a == sw19_241a)
+    dup_info: dict[str, dict] = {}
+    max_nondup_pair_pct = 0.0
+    max_nondup_pair = None
+    for a in overlap_tags:
+        best_frac, best_b, best_k = 0.0, None, 0
+        for b in overlap_tags:
+            if a == b:
+                continue
+            k = _overlap_within_tol(clicks_by_tag[a], clicks_by_tag[b], tol_s=0.002, shift_s=0.0)
+            frac = k / max(len(clicks_by_tag[a]), 1)
+            if frac > best_frac:
+                best_frac, best_b, best_k = frac, b, k
+        if best_frac > 0.10 and best_b is not None:
+            # Among a duplicated pair, check which tag's RC starts fail a 50 ms alignment test
+            # (or mark the one with worse RC-start 50 ms match as the misattributed duplicate)
+            sub_a = aud19[(aud19["ind"] == a) & (aud19["label"] == "RC") & np.isfinite(aud19["sfromtot"])]
+            sub_b = aud19[(aud19["ind"] == best_b) & (aud19["label"] == "RC") & np.isfinite(aud19["sfromtot"])]
+            rc_a = sub_a["sfromtot"].to_numpy(float)
+            rc_b = sub_b["sfromtot"].to_numpy(float)
+            hit_a = _overlap_within_tol(rc_a, clicks_by_tag[a], tol_s=0.050, shift_s=0.0) / max(len(rc_a), 1)
+            hit_b = _overlap_within_tol(rc_b, clicks_by_tag[best_b], tol_s=0.050, shift_s=0.0) / max(len(rc_b), 1)
+            if hit_a < hit_b:
+                k7 = _overlap_within_tol(clicks_by_tag[a], clicks_by_tag[best_b], tol_s=0.002, shift_s=7.0)
+                dup_info[a] = {
+                    "duplicate_of": best_b,
+                    "n_clicks": int(len(clicks_by_tag[a])),
+                    "n_within_2ms": int(best_k),
+                    "pct_within_2ms": round(100.0 * best_frac, 2),
+                    "n_within_2ms_plus7s": int(k7),
+                    "pct_within_2ms_plus7s": round(100.0 * k7 / max(len(clicks_by_tag[a]), 1), 2),
+                }
+        else:
+            if 100.0 * best_frac > max_nondup_pair_pct:
+                max_nondup_pair_pct = 100.0 * best_frac
+                max_nondup_pair = [a, best_b]
+    # Recompute max pair overlap excluding any pair involving a flagged duplicate
+    clean_tags = [tg for tg in overlap_tags if tg not in dup_info]
+    max_clean_pair_pct = 0.0
+    max_clean_pair = None
+    for a in clean_tags:
+        for b in clean_tags:
+            if a == b:
+                continue
+            k = _overlap_within_tol(clicks_by_tag[a], clicks_by_tag[b], tol_s=0.002, shift_s=0.0)
+            pct = 100.0 * k / max(len(clicks_by_tag[a]), 1)
+            if pct > max_clean_pair_pct:
+                max_clean_pair_pct = pct
+                max_clean_pair = [a, b]
+
     clock_gate = {}
     per_tag_results = {}
+    excluded_dup_controls = {}
     raw_d_ici_by_tag = {}
     raw_d_short_by_tag = {}
     pooled_dc_bf = []
@@ -786,14 +918,21 @@ def run_test_c1(audit: pd.DataFrame, clall_path: Path) -> dict:
     same_rc_by_tag = {}
     pooled_dc_all = []
     pooled_real_dw_bf = []
+    total_clicks_12tags = 0
     total_clicks_13tags = 0
 
     for tg in overlap_tags:
+        is_dup = tg in dup_info
         clk = clicks_by_tag[tg]
         total_clicks_13tags += len(clk)
+        if not is_dup:
+            total_clicks_12tags += len(clk)
         icis_all = np.diff(clk)
         sub = aud19[(aud19["ind"] == tg) & np.isfinite(aud19["sfromtot"])]
         rcs = [(float(r.sfromtot), float(r.sfromtot + r.duration)) for r in sub[sub["label"] == "RC"].itertuples(index=False)]
+        rc_starts = np.array([a for a, _ in rcs], dtype=float)
+        rc_50ms_pct = round(100.0 * _overlap_within_tol(rc_starts, clk, tol_s=0.050, shift_s=0.0) / max(len(rc_starts), 1), 2)
+        rc_50ms_7s_pct = round(100.0 * _overlap_within_tol(rc_starts, clk, tol_s=0.050, shift_s=-7.0) / max(len(rc_starts), 1), 2)
         rc_diffs = []
         for rc_st, _ in rcs:
             idx = int(np.searchsorted(clk, rc_st))
@@ -818,7 +957,10 @@ def run_test_c1(audit: pd.DataFrame, clall_path: Path) -> dict:
             "n_rc_matched": len(rc_diffs),
             "delta_tag_s": round(delta_tag, 4),
             "median_abs_resid_s": round(med_resid, 4),
-            "passed": gate_ok,
+            "rc_start_within_50ms_pct": rc_50ms_pct,
+            "rc_start_within_50ms_plus7s_pct": rc_50ms_7s_pct,
+            "excluded_duplicate": is_dup,
+            "passed": gate_ok and (not is_dup),
         }
         if not gate_ok:
             continue
@@ -836,14 +978,16 @@ def run_test_c1(audit: pd.DataFrame, clall_path: Path) -> dict:
 
         tag_dc_bf, tag_ctrl_bf, tag_dc_short, tag_ctrl_short = [], [], [], []
         tag_same_rc_diffs = []
-        n_dc_tot = n_dc_buzzfree = n_dc_paired = 0
+        n_dc_tot = n_dc_buzzfree = n_dc_paired = n_dc_all_short = 0
         for r in dc_rows.itertuples(index=False):
             n_dc_tot += 1
             t_ev = float(r.sfromtot) + delta_tag
             dur = float(r.duration)
             w0, w1 = t_ev - 2.0, t_ev + dur + 2.0
             _, m_ici_all, s_all = window_ici_stats(clk, w0, w1)
-            if m_ici_all is not None:
+            if s_all == 1:
+                n_dc_all_short += 1
+            if (not is_dup) and m_ici_all is not None:
                 pooled_dc_all.append((m_ici_all, s_all))
             if intervals_overlap(w0, w1, bz_iv):
                 continue
@@ -875,57 +1019,57 @@ def run_test_c1(audit: pd.DataFrame, clall_path: Path) -> dict:
                 tag_ctrl_bf.append(c_ici)
                 tag_dc_short.append(float(s_all))
                 tag_ctrl_short.append(c_short)
-                pooled_dc_bf.append((m_ici_all, float(s_all)))
-                pooled_ctrl_bf.append((c_ici, c_short))
+                if not is_dup:
+                    pooled_dc_bf.append((m_ici_all, float(s_all)))
+                    pooled_ctrl_bf.append((c_ici, c_short))
 
             # Sensitivity control: strictly inside the EXACT SAME RC interval as t_ev
-            ev_rc = containing_interval(t_ev, rc_iv)
-            if ev_rc is not None:
-                same_vals = []
-                for offset in (15.0, 30.0):
-                    for sign in (-1.0, 1.0):
-                        tc = t_ev + sign * offset
-                        c0, c1 = tc - 2.0, tc + dur + 2.0
-                        if (
-                            ev_rc[0] <= tc <= ev_rc[1]
-                            and not intervals_overlap(c0, c1, bz_iv)
-                            and not intervals_overlap(c0, c1, dc_iv)
-                        ):
-                            _, cm, cs = window_ici_stats(clk, c0, c1)
-                            if cm is not None:
-                                same_vals.append((cm, cs))
+            if not is_dup:
+                ev_rc = containing_interval(t_ev, rc_iv)
+                if ev_rc is not None:
+                    same_vals = []
+                    for offset in (15.0, 30.0):
+                        for sign in (-1.0, 1.0):
+                            tc = t_ev + sign * offset
+                            c0, c1 = tc - 2.0, tc + dur + 2.0
+                            if (
+                                ev_rc[0] <= tc <= ev_rc[1]
+                                and not intervals_overlap(c0, c1, bz_iv)
+                                and not intervals_overlap(c0, c1, dc_iv)
+                            ):
+                                _, cm, cs = window_ici_stats(clk, c0, c1)
+                                if cm is not None:
+                                    same_vals.append((cm, cs))
+                        if same_vals:
+                            break
                     if same_vals:
-                        break
-                if same_vals:
-                    sc_ici = float(np.mean([v[0] for v in same_vals]))
-                    sc_short = float(np.mean([v[1] for v in same_vals]))
-                    tag_same_rc_diffs.append(sc_ici - m_ici_all)
-                    pooled_dc_same_rc.append((m_ici_all, float(s_all)))
-                    pooled_ctrl_same_rc.append((sc_ici, sc_short))
+                        sc_ici = float(np.mean([v[0] for v in same_vals]))
+                        sc_short = float(np.mean([v[1] for v in same_vals]))
+                        tag_same_rc_diffs.append(sc_ici - m_ici_all)
+                        pooled_dc_same_rc.append((m_ici_all, float(s_all)))
+                        pooled_ctrl_same_rc.append((sc_ici, sc_short))
 
-        real_dw_rows = sub[(sub["label"] == "DW") & (sub["label_orig"] != "dc")]
-        for r in real_dw_rows.itertuples(index=False):
-            t_ev = float(r.sfromtot) + delta_tag
-            dur = float(r.duration)
-            w0, w1 = t_ev - 2.0, t_ev + dur + 2.0
-            if point_in_intervals(t_ev, rc_iv) and not intervals_overlap(w0, w1, bz_iv):
-                _, rm, rs = window_ici_stats(clk, w0, w1)
-                if rm is not None:
-                    pooled_real_dw_bf.append((rm, float(rs), r.label_orig))
+        if not is_dup:
+            real_dw_rows = sub[(sub["label"] == "DW") & (sub["label_orig"] != "dc")]
+            for r in real_dw_rows.itertuples(index=False):
+                t_ev = float(r.sfromtot) + delta_tag
+                dur = float(r.duration)
+                w0, w1 = t_ev - 2.0, t_ev + dur + 2.0
+                if point_in_intervals(t_ev, rc_iv) and not intervals_overlap(w0, w1, bz_iv):
+                    _, rm, rs = window_ici_stats(clk, w0, w1)
+                    if rm is not None:
+                        pooled_real_dw_bf.append((rm, float(rs), r.label_orig))
 
         if n_dc_paired >= 1:
             d_ici = float(np.mean(np.array(tag_ctrl_bf) - np.array(tag_dc_bf)))
             d_short = float(np.mean(np.array(tag_dc_short) - np.array(tag_ctrl_short)))
-            raw_d_ici_by_tag[tg] = d_ici
-            raw_d_short_by_tag[tg] = d_short
         else:
             d_ici = float("nan")
             d_short = float("nan")
-        if tag_same_rc_diffs:
-            same_rc_by_tag[tg] = float(np.mean(tag_same_rc_diffs))
 
-        per_tag_results[tg] = {
+        row_summary = {
             "n_dc_total": n_dc_tot,
+            "n_dc_all_le030": n_dc_all_short,
             "n_dc_buzzfree": n_dc_buzzfree,
             "n_dc_paired": n_dc_paired,
             "mean_dc_min_ici_s": round(float(np.mean(tag_dc_bf)), 5) if n_dc_paired else None,
@@ -935,14 +1079,28 @@ def run_test_c1(audit: pd.DataFrame, clall_path: Path) -> dict:
             "frac_ctrl_le030": round(float(np.mean(tag_ctrl_short)), 4) if n_dc_paired else None,
             "delta_short": round(d_short, 4) if np.isfinite(d_short) else None,
         }
+        if is_dup:
+            excluded_dup_controls[tg] = {
+                **dup_info[tg],
+                "rc_start_within_50ms_pct": rc_50ms_pct,
+                "rc_start_within_50ms_plus7s_pct": rc_50ms_7s_pct,
+                **row_summary,
+            }
+        else:
+            if n_dc_paired >= 1:
+                raw_d_ici_by_tag[tg] = d_ici
+                raw_d_short_by_tag[tg] = d_short
+            if tag_same_rc_diffs:
+                same_rc_by_tag[tg] = float(np.mean(tag_same_rc_diffs))
+            per_tag_results[tg] = row_summary
 
-    qual_tags = [tg for tg in overlap_tags if tg in raw_d_ici_by_tag]
+    qual_tags = [tg for tg in clean_tags if tg in raw_d_ici_by_tag]
     d_ici_vec = np.array([raw_d_ici_by_tag[tg] for tg in qual_tags], dtype=float)
     d_short_vec = np.array([raw_d_short_by_tag[tg] for tg in qual_tags], dtype=float)
     p_ici = exact_sign_flip_p(d_ici_vec)
     p_short = exact_sign_flip_p(d_short_vec)
 
-    # Date-clustered sensitivity (9 deployment dates) + overlapping-recording 8-cluster sensitivity (merges 254a + 255b/c)
+    # Date-clustered sensitivity (8 deployment dates after dropping sw19_243a) + overlapping-recording 7-cluster sensitivity
     by_date_ici = defaultdict(list)
     by_date_short = defaultdict(list)
     by_ov_ici = defaultdict(list)
@@ -987,8 +1145,12 @@ def run_test_c1(audit: pd.DataFrame, clall_path: Path) -> dict:
 
     return {
         "verdict": verdict,
-        "n_clicks_total_13tags": int(total_clicks_13tags),
-        "n_overlap_tags": len(overlap_tags),
+        "n_clicks_total_12tags": int(total_clicks_12tags),
+        "n_clicks_total_13tags_raw": int(total_clicks_13tags),
+        "n_overlap_tags_raw": len(overlap_tags),
+        "n_excluded_duplicate_tags": len(excluded_dup_controls),
+        "max_clean_pair_2ms_pct": round(max_clean_pair_pct, 2),
+        "max_clean_pair_2ms": max_clean_pair,
         "n_clock_passed": int(sum(1 for v in clock_gate.values() if v["passed"])),
         "n_qualifying_tags": G,
         "n_paired_buzzfree_dc": n_paired_tot,
@@ -1051,6 +1213,7 @@ def run_test_c1(audit: pd.DataFrame, clall_path: Path) -> dict:
             "frac_le030": round(float(np.mean([x[1] for x in pooled_real_dw_bf])), 4) if pooled_real_dw_bf else None,
             "raw_counts": dict(Counter(x[2] for x in pooled_real_dw_bf)),
         },
+        "excluded_duplicate_controls": excluded_dup_controls,
         "clock_gate": clock_gate,
         "per_tag": per_tag_results,
     }
@@ -1671,12 +1834,14 @@ def run_test_c2b(audit: pd.DataFrame, mtabs_raw: dict, dtabs_raw: dict) -> dict:
     dtab_rec_stats["nz_dives_8_no_truebf_excl_255ab"] = int((dtab["ind"].isin(inds_8_no_truebf_excl_255ab) & (dtab["tt_reco_bf"] > 0)).sum())
     dtab_rec_stats["nz_dives_9_no_truebf_all"] = int((dtab["ind"].isin(inds_9_no_truebf_all) & (dtab["tt_reco_bf"] > 0)).sum())
 
-    # Fit dtab models (ALL dives, >=20 m dives, Astra counterexample recon_pub vs truebf_causal_zero_lt20)
+    # Fit dtab models (ALL dives, >=20 m dives, excl. sw19_244a sensitivity, Astra counterexample)
     dtab_models = {}
     for target in ("p_deepgi", "Max_depth", "non_foraging"):
         dtab_models[target] = {
             "all29_published": _fit_dive_table_model(dtab, target, "tt_reco_bf", True),
             "all29_ge20m_published": _fit_dive_table_model(dtab[dtab["Max_depth"] >= 20.0], target, "tt_reco_bf", True),
+            "all28_excl_244a_published": _fit_dive_table_model(dtab[dtab["ind"] != "sw19_244a"], target, "tt_reco_bf", True),
+            "all28_excl_244a_ge20m_published": _fit_dive_table_model(dtab[(dtab["ind"] != "sw19_244a") & (dtab["Max_depth"] >= 20.0)], target, "tt_reco_bf", True),
             "y2019_published": _fit_dive_table_model(dtab[dtab["is_2019"]], target, "tt_reco_bf", True),
             "y2019_ge20m_published": _fit_dive_table_model(dtab[dtab["is_2019"] & (dtab["Max_depth"] >= 20.0)], target, "tt_reco_bf", True),
             "pre2019_published": _fit_dive_table_model(dtab[~dtab["is_2019"]], target, "tt_reco_bf", True),
@@ -1703,20 +1868,33 @@ def run_test_c2b(audit: pd.DataFrame, mtabs_raw: dict, dtabs_raw: dict) -> dict:
             "pre2019_mapped_truebf_causal": _fit_dive_table_model(base[~base["is_2019"]], target, "tt_reco_bf_truebf_causal", False),
         }
 
-    # Post-hoc <20 m zeroing diagnostics on BOTH dtab and base
-    def _lt20_counts(tbl: pd.DataFrame) -> dict:
+    # Post-hoc <20 m zeroing diagnostics on BOTH dtab and base (incl. post-sonar SEL_cum_prev/ts_prev wipe)
+    def _lt20_counts(tbl: pd.DataFrame, include_sonar_diag: bool = False) -> dict:
         lt20 = tbl[tbl["Max_depth"] < 20.0]
         d20_50 = tbl[(tbl["Max_depth"] >= 20.0) & (tbl["Max_depth"] < 50.0)]
         ge50 = tbl[tbl["Max_depth"] >= 50.0]
         sandwiched = []
+        ps_lt20, ps_ge20 = [], []
         for ind_n, g in tbl.groupby("ind", sort=False):
             g = g.reset_index(drop=True)
-            for i in range(1, len(g) - 1):
-                if g.loc[i, "Max_depth"] < 20.0 and g.loc[i - 1, "tt_reco_bf"] > 0 and g.loc[i + 1, "tt_reco_bf"] > 0:
-                    sandwiched.append(ind_n)
-        return {
+            seen_sonar = False
+            for i in range(len(g)):
+                if 0 < i < len(g) - 1:
+                    if g.loc[i, "Max_depth"] < 20.0 and g.loc[i - 1, "tt_reco_bf"] > 0 and g.loc[i + 1, "tt_reco_bf"] > 0:
+                        sandwiched.append(ind_n)
+                if include_sonar_diag:
+                    sel_v = float(g.loc[i, "SEL_cum_prev"]) if np.isfinite(g.loc[i, "SEL_cum_prev"]) else float("nan")
+                    ts_v = float(g.loc[i, "ts_prev"]) if np.isfinite(g.loc[i, "ts_prev"]) else float("nan")
+                    up_v = float(g.loc[i, "tt_reco_UPAS"]) if np.isfinite(g.loc[i, "tt_reco_UPAS"]) else 0.0
+                    if seen_sonar:
+                        rec = (sel_v == 0.0, ts_v == 54000.0, up_v > 0.0)
+                        (ps_lt20 if g.loc[i, "Max_depth"] < 20.0 else ps_ge20).append(rec)
+                    if (np.isfinite(sel_v) and sel_v > 0.0) or (np.isfinite(ts_v) and ts_v < 54000.0):
+                        seen_sonar = True
+        out = {
             "lt20m_n": int(len(lt20)),
             "lt20m_bf_pos": int((lt20["tt_reco_bf"] > 0).sum()),
+            "lt20m_sw19_244a_n": int((lt20["ind"] == "sw19_244a").sum()),
             "20_to_50m_n": int(len(d20_50)),
             "20_to_50m_bf_pos": int((d20_50["tt_reco_bf"] > 0).sum()),
             "ge50m_n": int(len(ge50)),
@@ -1725,6 +1903,17 @@ def run_test_c2b(audit: pd.DataFrame, mtabs_raw: dict, dtabs_raw: dict) -> dict:
             "sandwiched_lt20m_count": int(len(sandwiched)),
             "sandwiched_lt20m_by_ind": dict(Counter(sandwiched)),
         }
+        if include_sonar_diag:
+            out.update({
+                "post_sonar_lt20m_n": int(len(ps_lt20)),
+                "post_sonar_lt20m_sel_zero": int(sum(1 for x in ps_lt20 if x[0])),
+                "post_sonar_lt20m_tsprev_54000": int(sum(1 for x in ps_lt20 if x[1])),
+                "post_sonar_lt20m_upas_pos": int(sum(1 for x in ps_lt20 if x[2])),
+                "post_sonar_ge20m_n": int(len(ps_ge20)),
+                "post_sonar_ge20m_sel_zero": int(sum(1 for x in ps_ge20 if x[0])),
+                "post_sonar_ge20m_tsprev_54000": int(sum(1 for x in ps_ge20 if x[1])),
+            })
+        return out
 
     # Step 3: Corrected strictly causal wild true-blackfish onset & behavioral placebo (mtabs.rd Baseline)
     onset_records = []
@@ -1851,8 +2040,8 @@ def run_test_c2b(audit: pd.DataFrame, mtabs_raw: dict, dtabs_raw: dict) -> dict:
     )
 
     # Algorithmic C2b verdict computation from fitted metrics & plan criteria (zero hardcoded verdict literals)
-    dtab_lt20_diag = _lt20_counts(dtab)
-    base_lt20_diag = _lt20_counts(base)
+    dtab_lt20_diag = _lt20_counts(dtab, include_sonar_diag=True)
+    base_lt20_diag = _lt20_counts(base, include_sonar_diag=False)
     pub_deep = dtab_models["p_deepgi"]["all29_published"]
     pub_mxd = dtab_models["Max_depth"]["all29_published"]
     pre_tbf = dtab_models["p_deepgi"]["pre2019_mapped_truebf_causal"]
@@ -2678,16 +2867,20 @@ def main() -> None:
         ap.error("--inputs is required unless --self-test is passed")
 
     run_self_test()
-    paths = verify_inputs(args.inputs)
-    print("All 6 pinned SHA-256 input checksums verified.")
-
-    audit = read_s2648r_audit(paths["experiment_clean.RData"])
+    paths, used_extract = verify_inputs(args.inputs)
+    if used_extract:
+        print("Verified S160W/S429C/S148M SHA-256s + committed CC BY 4.0 S2648R extract SHA-256s.")
+        audit, mtabs_raw, dtabs_raw = read_s2648r_extract(paths)
+    else:
+        print("All 6 pinned SHA-256 input checksums verified.")
+        audit = read_s2648r_audit(paths["experiment_clean.RData"])
+        mtabs_raw = rdata.read_rda(paths["mtabs.rd"])
+        dtabs_raw = rdata.read_rda(paths["dtabs.rd"])
     s160_raw = rdata.read_rda(paths["Supplementary_data.Rdata"])
-    mtabs_raw = rdata.read_rda(paths["mtabs.rd"])
-    dtabs_raw = rdata.read_rda(paths["dtabs.rd"])
 
     results = {
         "pinned_sha256": PINNED_SHA256,
+        "s2648r_extract_sha256": EXTRACT_SHA256,
         "exploratory_2019": run_exploratory_2019(audit, s160_raw),
         "test_c1_s429c_clicks": run_test_c1(audit, paths["clall.txt"]),
         "test_c2a_s160w_wensveen": run_test_c2a(audit, s160_raw),
