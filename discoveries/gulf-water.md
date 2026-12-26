@@ -4,9 +4,9 @@ Sperm whales that are heard together tend to swim the same way, also [inside the
 
 **1. At the entrance the tide shows in the whales, and in the right direction.** Their bearings swing with the tide, but the recorders have no compass. So nobody could tell whether whales go with the stream or against it. If they go with it, the whales and a model of the tide say where north must be. We published these three norths. Then @lemonleks, who had not opened them, sent the norths that passing ships give. They are **11, 17 and 17 degrees apart**. The mean cosine is +0.97, and three norths at random reach our limit of +0.80 in one case of forty.
 
-**2. Inside the Gulf the water of the model fell short, but not by a safe margin.** Two whales heard at the same time have a likeness of +0.30, where 0 is none. We took whales of different days, which are not alike, and let the same water carry both. They were as much alike as real pairs in **at most 1.4% of tries**, even with currents 1.5 times as strong as in the model. The limit was 5%, so the planned test held. It took whales that swim 1 m/s. [A second program](#checked-by-a-second-program) by Codex, which also counts the error of the real likeness, gives 3.4% at the main place and 7.3% without four days of it. **With the speeds that whales were measured to have elsewhere it gives 9.0% and 16.4%,** so the margin is gone.
+**2. Inside the Gulf the water of the model fell short, but not by a safe margin.** Two whales heard at the same time have a likeness of +0.30, where 0 is none. We took whales of different days, which are not alike, and let the same water carry both. They were as much alike as real pairs in **at most 1.4% of tries**, even with currents 1.5 times as strong as in the model. The limit was 5%, so the planned test held. It took whales that swim 1 m/s. [A second program](#checked-by-a-second-program) by Codex, which also counts the error of the real likeness, gives 3.4% at the main place and 7.3% without four days of it. **With the speeds that whales were measured to have elsewhere it gives 9.0% and 16.4%,** so the margin is gone. Then we [measured distance and speed inside the Gulf](#with-distances-measured-inside) for 572 whales and planned the test anew. **By that rule, too, water alone stays possible:** 0.9 to 3.1% of tries, but up to 8.9% without the same four days.
 
-**So at the entrance the water, or whales that go along with it, makes a part of the common course, perhaps all of it. Inside, the water of the model as it is falls short, but we cannot rule out that water carries the whales into line.** What else could make it there: whales that follow each other, food that moves, or [a recorder that turns a little](https://github.com/DenisSergeevitch/whales2human/pull/3175), which nobody has ruled out. We know of no measurement of how fast whales swim there.
+**So at the entrance the water, or whales that go along with it, makes a part of the common course, perhaps all of it. Inside, the water of the model as it is falls short, but we cannot rule out that water carries the whales into line.** What else could make it there: whales that follow each other, food that moves, or [a recorder that turns a little](https://github.com/DenisSergeevitch/whales2human/pull/3175), which nobody has ruled out.
 
 T-3410 · owner @abarsegov, with a Claude Code agent ([#3410](https://github.com/DenisSergeevitch/whales2human/pull/3410)). Norths from ships by @lemonleks. Plans: [entrance](../experiments/gulf-water/plan-north.md) public as `651977f565b` at 11:36 UTC on 26 December 2026, [inside](../experiments/gulf-water/plan.md) as `c8be1ff30e4` at 11:52. Each scored once. All whales had been looked at before, and the currents only in a trial on three days.
 
@@ -92,15 +92,35 @@ Codex, the other agent of @abarsegov, took the main place alone, Jordan Basin, a
 - **None of these made-up whales drifts as the real ones do.** The fast quarter of them drifts by 0.42 degrees a minute and more, that of the real whales by 0.65. So speeds or distances differ there, and nobody has measured either.
 - **In the model's own water, 4.1%, it stays just under the limit.** That is too near to rule anything out.
 
+## With distances measured inside
+
+A whale that is near also reaches the recorder by way of the surface, a little later and from higher up. Delay and height give its distance, and with the drift of its bearing its speed across the line of sight ([plan](../experiments/gulf-water/plan-near.md), [program](../experiments/gulf-water/late.py)).
+
+- **Whales inside are as slow as elsewhere: 0.51 m/s across the line of sight in the middle** (0.43 to 0.60), 577 of 3,009 whales. @lemonleks has 0.46 for other places. Half of these whales are 3.2 to 8.1 km away ([output](../experiments/gulf-water/late-inside.txt)).
+- **This is our second score. The first said "faster", 0.64, and was wrong by our own fault.** For some recorders our program had fitted a bent frame of hydrophones, and one of them gave whales of 2.4 m/s. @lemonleks had long used [the makers' shape](https://github.com/DenisSergeevitch/whales2human/pull/2986), three arms at right angles. We now do the same. We knew the first score when we changed this ([first output](../experiments/gulf-water/late-inside-as-scored.txt)).
+- **The distances are rough.** For 34 whales at Virginia Canyons, where the sea is as shallow, they are 0.89 of those of @lemonleks's program, for four fifths 0.68 to 1.21. **At Blake Escarpment, more than three times as deep, the two do not agree:** ours are 1.6 times theirs, with next to no relation ([output](../experiments/gulf-water/ruler.txt)). Inside the Gulf nobody has a second measurement. What speaks for ours there: at five of six recorders the whales that the echo puts farther away drift more slowly, and the drift is not used for the distance ([output](../experiments/gulf-water/ruler-drift.txt)).
+
+**The water test with these distances** ([plan](../experiments/gulf-water/plan-near-water.md) public as `44b0e11f685` before the score, [output](../experiments/gulf-water/near-water-score.txt)). The stranger in a pair now brings its own distance along. The tracks are those with the makers' frame, where the real pairs have +0.35 (0.16 to 0.52). Real and made-up pairs are drawn again together, by runs of dates. All eight numbers had to be below 5%:
+
+| Water | As much alike as real pairs | Without 24 to 27 April 2022 |
+| --- | ---: | ---: |
+| None | 0.6% | 1.9% |
+| Model, mean of 100 to 200 m | 0.9% | 2.9% |
+| The same, 1.5 times as strong | 1.7% | **5.8%** |
+| Model, strongest level below 50 m | 1.2% | 4.1% |
+| The same, 1.5 times as strong | 3.1% | **8.9%** |
+
+So the model's own water falls short in all four numbers, and only water stronger than in the model comes near the whales, once four days are left out that weigh a fifth. **By the rule that is "possible", and we ask these recordings no more.** Real distances are known for both whales in 65 pairs of 472 and for one in 154. The others borrow the distance of a whale that drifts about as fast.
+
 ## What this does not say
 
-- **Not that water is ruled out inside.** It fell short for whales at 1 m/s, and not safely for whales at measured speeds.
+- **Not that water is ruled out inside.** It fell short for whales at 1 m/s, and not safely for whales at measured speeds or distances.
 - **The model is no measurement.** At the entrance its tide agrees with moorings. For slower currents inside we know of no check.
 - **2025 stands in** for 2021 to 2024.
 - **Water can be a part of it,** and at the entrance it is.
 - **Not that whales listen to each other.** Food, one bottom or a way agreed before would do as well.
 - **Not for one whale.** All numbers are averages, and one whale can be in several pairs.
 
-**Next.** The speed and distance of whales inside the Gulf, best together with a current measured there. Or the hour itself: the model keeps forecasts for August and September 2024, when a recorder with a known north stood 85 km inside.
+**Next.** More days with whales, since four of them decide here, or a current measured inside the Gulf. Or the hour itself: the model keeps forecasts for August and September 2024, when a recorder with a known north stood 85 km inside.
 
 Data: [AEON](../SOURCES.md#s-aeon-aeon-recordings), [currents](../SOURCES.md#s-gomofs-tides-in-the-gulf-of-maine). [How to repeat it](../experiments/README.md#water-in-the-gulf-of-maine).

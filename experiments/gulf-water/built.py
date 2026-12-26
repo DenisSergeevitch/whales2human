@@ -1,6 +1,6 @@
 """Tracks of all AEON recorders with the frame as built, and the range of every whale inside the Gulf that has one. See plan-near.md
 
-    python3 built.py SITE=WORK [SITE=WORK ...]     clicks of WORK (scan.py). Writes ../aeon/built-inside-tracks.csv.gz, ../aeon/built-entrance-tracks.csv.gz, ranges.csv
+    python3 built.py SITE=WORK [SITE=WORK ...]     clicks of WORK (scan.py). Writes ../aeon/built-inside.csv.gz, ../aeon/built-entrance.csv.gz, ranges.csv
     python3 built.py score                         the published likeness of T-2233 and T-2022 beside that of the new tracks"""
 import csv
 import gzip
@@ -12,6 +12,7 @@ from pathlib import Path
 import numpy as np
 
 import late as L
+from again import interval
 from late import F
 
 HERE = Path(__file__).resolve().parent
@@ -39,16 +40,17 @@ def table(names):
 if __name__ == "__main__":
     if sys.argv[1] == "score":
         inside, out = ["inner-tracks", "course-tracks", "again-tracks", "third-tracks"], ["tracks", "last-tracks", "sides-tracks"]
-        for name, old, new in (("inside the Gulf, T-2233", inside, "built-inside-tracks"), ("entrance, T-2022", out, "built-entrance-tracks")):
+        for name, old, new in (("inside the Gulf, T-2233", inside, "built-inside"), ("entrance, T-2022", out, "built-entrance")):
             for label, files in (("published", table(old)), ("frame as built", table([new]))):
                 files = {k: v for k, v in files.items() if k[1].startswith("aeon1") == name.startswith("entrance")}
                 day, x = F.pairs(files)
                 for unit in ("", *(sorted({k[0].split(".")[0] for k in files}) if name.startswith("entrance") else ())):
                     use = np.array([True] * len(day)) if not unit else np.isin(day, [k[1] for k in files if k[0].startswith(unit)])
-                    s, q, n, _ = F.agree(day[use], *x[use, :3].T)
-                    print(f"{name}, {label}{', ' + unit if unit else ''}: {s:+.2f} ({q[0]:+.2f} to {q[1]:+.2f}), {use.sum()} pairs on {len(n)} days")
+                    n = x[use, 0] * x[use, 1] * x[use, 2]
+                    q, weeks = interval(day[use], n, abs(n))
+                    print(f"{name}, {label}{', ' + unit if unit else ''}: {n.sum() / abs(n).sum():+.2f} ({q[0]:+.2f} to {q[1]:+.2f}), {use.sum()} pairs on {len(set(day[use]))} days in {weeks} weeks")
         sys.exit()
-    files = {k: text(OLD / f"built-{k}-tracks.csv.gz") for k in ("inside", "entrance")}
+    files = {k: text(OLD / f"built-{k}.csv.gz") for k in ("inside", "entrance")}
     for f in files.values():
         f.write("recording,station_day,tilt,whale,second,bearing\n")
     with open(HERE / "ranges.csv", "w", newline="") as g:

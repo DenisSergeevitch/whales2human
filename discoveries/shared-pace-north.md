@@ -27,6 +27,7 @@ AEON is a network of seafloor recorders with four hydrophones, which tell the di
 | All three, no vote | +0.35 (0.26 to 0.44), 850 pairs | +0.07 (-0.03 to 0.20), 1,050 pairs | |
 
 - Whales of other days score as high as the pace in at most 0.05% of draws, each year (the least that 2,000 draws can show).
+- **Tracked again on 2026-12-26 with [the makers' frame](gulf-water.md#with-distances-measured-inside)** of hydrophones, since our fit had bent that of 2023 and of 2024 to 2025, the course is +0.18, +0.06 and +0.07 in the three years and +0.11 (0.00 to 0.25) together ([output](../experiments/gulf-water/built-score.txt)). Still not confirmed. The [tide alone](gulf-water.md) can make as much.
 - **The course of 2022 is close to the line**: whales of other days score as high in 2.1% of draws, but the interval includes 0 ([output](../experiments/aeon/first-2022.txt)).
 - In 2022 and in 2024 to 2025 the vote was on whales less than 90 degrees apart: +0.41 (0.23 to 0.59, with 12 pairs of a second site) and +0.37 (0.12 to 0.58). The table shows all pairs, by the rule of the first plan.
 - The last column is squared error removed. A minus means more error. **It does not mean that neighbours mislead.** The frozen rule also trusts the own pace less, 0.50 instead of 0.60, and that alone costs 8 to 14%. These whales would need 0.72 to 0.83. With weights fitted to them neighbours get 0.03, 0.08 and 0.00 ([output](../experiments/aeon/review.txt)).

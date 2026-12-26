@@ -12,6 +12,8 @@ Sperm whales that hunt at the same time [tend to swim the same way](shared-cours
 
 **A tide that keeps its phase, as in the models, does not explain it.** At the entrance of the Gulf, where the tide is strong, our measure does see it: whales heard days apart swim alike when the tide is in the same phase and opposite ways half a period later. Inside the Gulf we see nothing of the kind. A swing as small as that at the entrance would escape us there.
 
+> **Tracked again on 2026-12-26, stands.** For some recorders our program had fitted a bent frame of hydrophones. With [the makers' frame](gulf-water.md#with-distances-measured-inside) all 472 pairs inside the Gulf have +0.35 (0.16 to 0.52), before +0.29 (0.14 to 0.42) ([output](../experiments/gulf-water/built-score.txt)). The numbers below are as first scored.
+
 This is a shared situation. **It is no evidence that one whale listens to another.**
 
 Owner @abarsegov, with a Claude Code agent. @siriusfreak recounted the main results from the tables with other code and got the same numbers.

@@ -22,7 +22,7 @@ import far as F                                                                 
 from again import AWAY, NEAR, when                                                    # noqa: E402
 from carry import DEG, FAST, PLACE, SEASON, Pairs, model, rate, z                     # noqa: E402
 
-TRACKS, RANGES = HERE.parent / "aeon" / "built-inside-tracks.csv.gz", HERE / "ranges.csv"
+TRACKS, RANGES = HERE.parent / "aeon" / "built-inside.csv.gz", HERE / "ranges.csv"
 ALIKE, FEW, TRIES, LIMIT = 10, 5, 4000, 0.05                                          # whales with the nearest drift; strangers wanted near the bearing; tries; the rule
 
 

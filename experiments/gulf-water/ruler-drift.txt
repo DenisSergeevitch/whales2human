@@ -1,0 +1,6 @@
+aeon2 AMAR507: 125 whales, drift against range, rank correlation -0.39, as low by chance in 0.00%
+aeon2-ecs AMAR507: 60 whales, drift against range, rank correlation -0.40, as low by chance in 0.07%
+aeon4 AMAR504: 197 whales, drift against range, rank correlation -0.46, as low by chance in 0.00%
+aeon4 AMAR509: 23 whales, drift against range, rank correlation -0.40, as low by chance in 3.23%
+aeon4-job AMAR929: 141 whales, drift against range, rank correlation -0.39, as low by chance in 0.00%
+aeon5-wib AMAR696: 25 whales, drift against range, rank correlation -0.01, as low by chance in 46.45%
