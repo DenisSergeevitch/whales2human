@@ -1,0 +1,16 @@
+wild: file names whose date can be read in more than one way inside the study: 0
+
+WILD, followed animal, unknown voices count as another: 596 pairs, 378 unanswered, 218 answered, 33 units, 262 sessions, left out {'more than 30 s': 171}
+  same kind again: unanswered 230/378, answered 131/218
+  effect -1.80 (-9.0 to +5.4), earlier +3.81, later +7.81, beyond both -7.62
+  1000 shifts: chance +0.3 +- 7.2, p 0.561; beyond both p 0.300; without 2022-09-26 -2.8
+  verdict of T-2637's rule: no; interval over units inside 5 points: False
+  answered pairs 218, with the others moved 194
+  answered by an unknown voice only 185, by a named one only 33, by both 0
+
+CAGE, all three settings: 15471 pairs, 11303 unanswered, 4168 answered, 10 units, 372 sessions, left out {'more than 30 s': 1432, 'overlap': 215}
+  same kind again: unanswered 5936/11303, answered 2676/4168
+  effect -1.57 (-4.0 to +0.8), earlier -1.09, later +1.07, beyond both -1.56
+  1000 shifts: chance -1.0 +- 1.7, p 0.482; beyond both p 0.466; without pair3 -1.4
+  verdict of T-2637's rule: no; interval over units inside 5 points: True
+  answered pairs 4168, with the others moved 3807

@@ -1,0 +1,30 @@
+days in the two pools [12, 12], tags [18, 17]
+day drawn first: score +0.569, chance +0.155, 95% below +0.447, p 0.0013
+without any one day: p 0.0010 to 0.0022
+sw15_061a alone: score +0.548, strangers as high in 0.5% (day first), 0.8% (tag first)
+sw15_090c alone: score +0.590, strangers as high in 8.4% (day first), 7.2% (tag first)
+sw15_061a with sw15_061b: dives of sw15_061a with minutes in common
+   dive 1:  13 minutes,  -161 and   -72 degrees, -0.16
+   dive 2:  15 minutes,  +150 and  +146 degrees, +0.43
+   dive 3:  30 minutes,    +6 and   +14 degrees, +0.45
+   dive 4:  26 minutes,    -9 and    -6 degrees, +0.64
+   whole dives +0.75, the companion's dives in another order +0.01, as high in 1 of 24 orders
+sw15_061a with sw15_061c: dives of sw15_061a with minutes in common
+   dive 1:   1 minutes,   +21 and   -59 degrees, +0.17
+   dive 2:  26 minutes,   +11 and    +8 degrees, +0.51
+   dive 3:  26 minutes,    -9 and    -7 degrees, +0.82
+   whole dives +0.72, the companion's dives in another order +0.77, as high in 5 of 6 orders
+sw15_090c with sw15_090a: dives of sw15_090c with minutes in common
+   dive 1:  40 minutes,   -26 and   -45 degrees, +0.55
+   dive 3:  38 minutes,    -5 and   -47 degrees, +0.71
+   dive 4:  36 minutes,    +6 and   -41 degrees, +0.45
+   dive 5:  44 minutes,   -24 and   -35 degrees, +0.65
+   dive 6:  20 minutes,   -15 and   -33 degrees, +0.61
+   whole dives +0.86, the companion's dives in another order +0.86, as high in 81 of 120 orders
+sw15_090c with sw15_090b: dives of sw15_090c with minutes in common
+   dive 1:  40 minutes,   -38 and   -50 degrees, +0.78
+   dive 3:  43 minutes,   -12 and   -54 degrees, +0.53
+   dive 4:  32 minutes,   +10 and   -53 degrees, +0.28
+   dive 5:  44 minutes,   -24 and   -41 degrees, +0.71
+   dive 6:   3 minutes,   -11 and   +98 degrees, -0.17
+   whole dives +0.56, the companion's dives in another order +0.56, as high in 55 of 120 orders

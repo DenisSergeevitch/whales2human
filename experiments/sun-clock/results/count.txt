@@ -1,0 +1,16 @@
+Gulf dolphins: series with at least 60 dates 6 of 6
+   Gg DT 781, Gg GC 78, Gg MC 451, Ssp DT 884, Ssp GC 913, Ssp MC 1334
+   weeks 302. Dates within 28 days before and after summer time begins, before and after it ends: [350, 328, 297, 293]
+Pacific white-sided dolphins: series with at least 60 dates 4 of 5
+   LoA OCNMS 270, LoA PS 443, LoA CINMS_C 599, LoA SCB_H 549, LoB SCB_T 34
+   weeks 414. Dates within 28 days before and after summer time begins, before and after it ends: [150, 120, 99, 131]
+Western North Atlantic: series with at least 60 dates 11 of 11
+   ShortBeakedCommonDolphin WAT_HZ 900, ShortBeakedCommonDolphin WAT_OC 951, ShortBeakedCommonDolphin WAT_NC 1011, ShortBeakedCommonDolphin WAT_BC 1040, ShortBeakedCommonDolphin WAT_WC 1083, ShortBeakedCommonDolphin NFC 1043, ShortBeakedCommonDolphin HAT 956, ShortBeakedCommonDolphin WAT_GS 372, ShortBeakedCommonDolphin WAT_BP 487, ShortBeakedCommonDolphin WAT_BS 557, ShortBeakedCommonDolphin JAX 514
+   weeks 157. Dates within 28 days before and after summer time begins, before and after it ends: [731, 713, 668, 675]
+Hawaii: series with at least 60 dates 12 of 12
+   St Hawaii 2379, Tt_Pe Hawaii 177, Sb Hawaii 304, Gm Hawaii 1131, St Kauai 457, Tt_Pe Kauai 137, Sb Kauai 518, Gm Kauai 155, St Manawai 381, Tt_Pe Manawai 255, Sb Manawai 428, Gm Manawai 92
+   weeks 490. Dates within 28 days before and after summer time begins, before and after it ends: [553, 340, 366, 449]
+ship surveys: 41, whales and dolphins 13453, dates 1168, with 10 or more dates 41
+Chilean longliners: whales and dolphins with a time 1168, dates 544
+monicet-azores: trips with a time 8453, in the 28 days before and after summer time begins, before and after it ends [218, 623, 467, 174]
+futurismo-azores: trips with a time 4208, in the 28 days before and after summer time begins, before and after it ends [202, 313, 313, 200]
