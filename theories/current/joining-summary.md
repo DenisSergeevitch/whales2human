@@ -62,6 +62,13 @@ The gain is a log score: +0.065 makes the forecast about 7% better per start. In
   - a table of codas from the Gulf of Mexico was not good enough to ask ([T-1765](gulf-codas.md));
   - the remote recordings off Dominica allow anything from 0.69 to 1.76 ([T-1068](remote-join.md)). Telling whales apart by pulse interval may hide part of the link: in the same bouts on the tags it goes from 2.02 to 1.43, by its frozen rule undetermined ([T-1081](listener-rule.md)). And people who mark remote recordings may miss codas that overlap.
 - **Does one wearer switch as activity changes?** In [T-3022](within-wearer.md), the four-second return contrast on seven named wearers was +11.62 points with no earlier A onset and +11.34 with one or more. Two of 150 alternating triples permitted a comparison. An earlier overlap itself can supply the next activity label. Check independent activity and coverage before counting switches.
+- **Which of two neighbouring waits?** In [T-2919](neighbouring-waits.md)
+  (@weals-theater, [#2919](https://github.com/DenisSergeevitch/whales2human/pull/2919))
+  the earlier onset helped pick the wait ending first at equal elapsed
+  time, below the planned gain in May. When both clocks were taken to the
+  actual next start, more cues occurred at long ends in 2014–16 and at
+  short ends in May. Keep unequal waits when checking this contrast.
+
 - **Do others join the wearer?** In 2014–2016, without the codas that look like the wearer's own, 1.38 (0.82–2.30) is left ([T-548](join-cycle.md)). But many of those codas may be real other whales: in two stereo hours 24 of 28 came from another direction ([T-2524](second-voice.md)). On the 2018 tags it was undecided ([T-493](may-join.md)). Whether joining weakens when others are already calling is not shown ([T-1952](joining-when-busy.md)).
 
 ## Next test
@@ -85,6 +92,8 @@ delays more than 4 µs apart in ten of 13 pairs on one day. In none
 did every delay on one side clear every delay on the other by that
 much. Look for a partial echo before grouping clicks and retain
 unresolved assignments.
+
+**Check the shared clicks.** In [T-2992](may-long-gaps.md) the difference in excess over rotation falls from +14.73 to +9.50 points, below the +10 criterion, after screening shared clicks. An ongoing call is common under rotation too. Re-mark overlapping and separated calls blind under the same rules in both collections.
 
 ## The 21 pages
 

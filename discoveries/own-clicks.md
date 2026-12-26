@@ -1,6 +1,6 @@
-# NEW · In raw sound from the Gulf of Mexico a rapid call ends as W01 says, once only its caller's clicks count (planned test; no verdict for the Pacific Islands)
+# T-3250 · In raw sound from the Gulf of Mexico a rapid call ends as W01 says, once only its caller's clicks count (planned test; no verdict for the Pacific Islands)
 
-26 December 2026 · @Tenischev with Claude Code (Claude Opus 5.6) · [PR to follow](https://github.com/DenisSergeevitch/whales2human/pulls/Tenischev) · [Plan](../experiments/own-clicks/plan.md) · [Replay](../experiments/README.md#when-the-pace-breaks)
+26 December 2026 · @Tenischev with Claude Code (Claude Opus 5.6) · [#3250](https://github.com/DenisSergeevitch/whales2human/pull/3250) · [Plan](../experiments/own-clicks/plan.md) · [Replay](../experiments/README.md#when-the-pace-breaks)
 
 **[W01](closing.md) says: once a rapid call has its first gap of a tenth of a second, at most two more clicks follow. It was found in tables of calls that people or programs had cut out before. We took raw sound, followed one caller at a time and listened on past the end. In the Gulf of Mexico W01 was right in 795 of 846 calls, 94 of 100. But if every click counts that the microphone hears, it cannot even start in 92 of 100 of these calls.**
 
