@@ -12,6 +12,8 @@ Verifies:
    (DISCOVERY_REVIEWS.md, LOG.md, SOURCES.md, theories/failed/README.md, experiments/README.md).
 5. `audit --pr <N>` passes on a valid PR (including real merged PR #1290) and
    catches broken local links, wrong column counts, and misplaced SOURCES.md rows.
+6. `resolve` combines added lines in conflicted shared ledgers and stages them, and
+   refuses everything else without touching a file.
 
 Usage:
     python3 -I tools/test_ledger_pilot.py
@@ -494,6 +496,169 @@ def test_check_tables_subcommand() -> None:
     print("PASS: check-tables verifies clean shared tables and flags malformed/detached/missing tables")
 
 
+def ledger_edit(pr_num: int, owner: str):
+    link = f"[#{pr_num}](https://example.com/pull/{pr_num})"
+
+    def edit(repo: Path) -> None:
+        with (repo / "DISCOVERY_REVIEWS.md").open("a", encoding="utf-8") as f:
+            f.write(f"\n2026-12-22 · {link} · No discovery changed. Entry {pr_num}.\n")
+        with (repo / "LOG.md").open("a", encoding="utf-8") as f:
+            f.write(f"| 2026-12-22 | T-{pr_num} | {owner} | {link} | Q | R | V | S01 |\n")
+        src = repo / "SOURCES.md"
+        src.write_text(src.read_text(encoding="utf-8").replace(
+            "\n\nFor a new entry", f"\n| 2026-12-22 | {owner} · {link} | T-{pr_num} | S01 |\n\nFor a new entry"
+        ), encoding="utf-8")
+        with (repo / "experiments" / "README.md").open("a", encoding="utf-8") as f:
+            f.write(f"\n## T-{pr_num} · Replay\n\n```sh\npython3 -I exp_{pr_num}.py\n```\n")
+    return edit
+
+
+def start_merge(repo: Path, branch_edit, main_edit, base_edit=None) -> None:
+    """Leave repo on a branch with `git merge main` stopped on conflicts."""
+    init_repo(repo)
+    if base_edit:
+        base_edit(repo)
+        run(["git", "commit", "-am", "Base edit"], cwd=repo)
+    run(["git", "checkout", "-b", "pr"], cwd=repo)
+    branch_edit(repo)
+    run(["git", "commit", "-am", "Branch"], cwd=repo)
+    run(["git", "checkout", "main"], cwd=repo)
+    main_edit(repo)
+    run(["git", "commit", "-am", "Main"], cwd=repo)
+    run(["git", "checkout", "pr"], cwd=repo)
+    assert run(["git", "merge", "main"], cwd=repo).returncode == 1
+
+
+def resolve(repo: Path) -> subprocess.CompletedProcess[str]:
+    return run([sys.executable, "-I", str(TOOL), "--root", str(repo), "resolve"])
+
+
+def both(*edits):
+    return lambda repo: [edit(repo) for edit in edits]
+
+
+def replace_in(rel: str, old: str, new: str):
+    def edit(repo: Path) -> None:
+        text = (repo / rel).read_text(encoding="utf-8")
+        assert old in text
+        (repo / rel).write_text(text.replace(old, new), encoding="utf-8")
+    return edit
+
+
+def test_resolve_combines_added_lines() -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        repo = Path(tmp)
+        start_merge(repo, ledger_edit(602, "@b"), ledger_edit(601, "@a"))
+        head = run(["git", "rev-parse", "HEAD"], cwd=repo).stdout
+        res = resolve(repo)
+        assert res.returncode == 0, res.stderr
+        assert sorted(res.stdout.splitlines()) == [
+            f"RESOLVED: {rel}" for rel in ("DISCOVERY_REVIEWS.md", "LOG.md", "SOURCES.md", "experiments/README.md")
+        ], res.stdout
+        assert run(["git", "ls-files", "-u"], cwd=repo).stdout == ""
+        assert run(["git", "diff", "--name-only"], cwd=repo).stdout == ""
+        assert run(["git", "rev-parse", "HEAD"], cwd=repo).stdout == head
+        assert run(["git", "rev-parse", "--verify", "MERGE_HEAD"], cwd=repo).returncode == 0
+        for pr_num in ("601", "602"):
+            aud = run([sys.executable, "-I", str(TOOL), "--root", str(repo), "audit", "--pr", pr_num])
+            assert aud.returncode == 0, aud.stderr
+        assert (repo / "experiments" / "README.md").read_text(encoding="utf-8") == (
+            "# Reproduce the findings\n\n## Seed\n\nRun seed.\n"
+            "\n## T-601 · Replay\n\n```sh\npython3 -I exp_601.py\n```\n"
+            "\n## T-602 · Replay\n\n```sh\npython3 -I exp_602.py\n```\n"
+        )
+    print("PASS: resolve combines and stages both sides' entries without committing")
+
+
+def test_resolve_without_trailing_newline() -> None:
+    rel = "experiments/README.md"
+    with tempfile.TemporaryDirectory() as tmp:
+        repo = Path(tmp)
+        start_merge(
+            repo,
+            replace_in(rel, "Run seed.", "Run seed.\n\n## B\n\nRun b."),
+            replace_in(rel, "Run seed.", "Run seed.\n\n## A\n\nRun a."),
+            base_edit=lambda r: (r / rel).write_text("# Reproduce\n\n## Seed\n\nRun seed.", encoding="utf-8"),
+        )
+        res = resolve(repo)
+        assert res.returncode == 0, res.stderr
+        assert (repo / rel).read_text(encoding="utf-8") == (
+            "# Reproduce\n\n## Seed\n\nRun seed.\n\n## A\n\nRun a.\n\n## B\n\nRun b.\n"
+        )
+    print("PASS: resolve handles files that do not end in a newline")
+
+
+def test_resolve_joins_blocks_and_rows() -> None:
+    row = "| 2026-12-22 | T-{0} | @a | #{0} | Q | R | V | S01 |\n"
+    seed = "| 2026-12-20 | W01 | @init | #1 | Seed | Seed | Seed | S01 |\n"
+    with tempfile.TemporaryDirectory() as tmp:
+        repo = Path(tmp)
+        start_merge(
+            repo,
+            both(replace_in("LOG.md", seed, seed + "\n" + row.format(602)),
+                 replace_in("experiments/README.md", "Run seed.\n", "Run seed.\n## B\n\nRun b.\n")),
+            both(replace_in("LOG.md", seed, seed + row.format(601)),
+                 replace_in("experiments/README.md", "Run seed.\n", "Run seed.\n## A\n\nRun a.\n")),
+        )
+        res = resolve(repo)
+        assert res.returncode == 0, res.stderr
+        assert (repo / "LOG.md").read_text(encoding="utf-8").endswith(seed + row.format(601) + row.format(602))
+        assert "Run a.\n\n## B\n" in (repo / "experiments" / "README.md").read_text(encoding="utf-8")
+    print("PASS: resolve separates sections with a blank line and keeps table rows attached")
+
+
+def test_resolve_refusals_change_nothing() -> None:
+    main_601, branch_602 = ledger_edit(601, "@a"), ledger_edit(602, "@b")
+    seed_row = "| Seed | Seed | Seed | S01 |\n"
+
+    def append(rel: str, text: str):
+        def edit(repo: Path) -> None:
+            with (repo / rel).open("a", encoding="utf-8") as f:
+                f.write(text)
+        return edit
+
+    cases = {
+        "analysis.py: not a shared ledger": (
+            both(branch_602, replace_in("analysis.py", "base", "b")),
+            both(main_601, replace_in("analysis.py", "base", "a")),
+        ),
+        "LOG.md: a side changed or removed existing lines": (
+            branch_602, both(main_601, replace_in("LOG.md", seed_row, "| Seed | Fixed | Seed | S01 |\n")),
+        ),
+        "LOG.md: both sides added or edited the entry for PR #601": (ledger_edit(601, "@b"), main_601),
+        "LOG.md: combining would detach a table row": (
+            append("LOG.md", "| 2026-12-22 | T-602 | @b | #602 | Q | R | V | S01 |\n"),
+            both(main_601, append("LOG.md", "\nA note.\n")),
+        ),
+        "experiments/README.md: incoming lines add a heading": (
+            append("experiments/README.md", "\nMore about the seed.\n"), main_601,
+        ),
+        "DISCOVERY_REVIEWS.md: added or deleted on one side": (
+            lambda repo: (repo / "DISCOVERY_REVIEWS.md").unlink(), main_601,
+        ),
+        "LOG.md: combining would detach": (
+            append("LOG.md", "| 2026-12-22 | T-602 | @b | #602 | Q | R | V | S01 |\n"), append("LOG.md", "\n"),
+        ),
+    }
+    for message, (branch_edit, main_edit) in cases.items():
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            start_merge(repo, branch_edit, main_edit)
+
+            def snapshot():
+                files = {p: p.read_bytes() for p in repo.rglob("*") if p.is_file() and ".git" not in p.parts}
+                return files, run(["git", "ls-files", "-s"], cwd=repo).stdout
+            before = snapshot()
+            res = resolve(repo)
+            assert res.returncode == 1 and message in res.stderr, f"{message}: {res.stdout} {res.stderr}"
+            assert res.stdout == "" and snapshot() == before, message
+    with tempfile.TemporaryDirectory() as tmp:
+        init_repo(Path(tmp))
+        res = resolve(Path(tmp))
+        assert res.returncode == 1 and "no merge in progress" in res.stderr, res.stderr
+    print("PASS: resolve refuses unsafe merges and leaves every file and the index unchanged")
+
+
 def main() -> None:
     test_two_branch_zero_conflict()
     test_validation_rejects_bad_fragments()
@@ -501,6 +666,10 @@ def main() -> None:
     test_build_against_real_repo_ledgers()
     test_audit_subcommand()
     test_check_tables_subcommand()
+    test_resolve_combines_added_lines()
+    test_resolve_without_trailing_newline()
+    test_resolve_joins_blocks_and_rows()
+    test_resolve_refusals_change_nothing()
     print("All ledger_pilot tests passed.")
 
 
