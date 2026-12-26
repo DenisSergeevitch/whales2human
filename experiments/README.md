@@ -1,4 +1,7 @@
 # Reproduce the findings
+
+[T-3553 · Perfect echo matching still leaves most simulated lengths ambiguous](echo-transfer/README.md) · [Plan](echo-transfer/plan.md) · [Output](echo-transfer/result.txt). True uniform-water delays transferred in 720/720 cases. Only 174 yielded a unique length at 10 ms. Two measured profiles gave 170 and 168 unique recoveries.
+
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
 **Inputs.** [`tools/originals.py`](../tools/originals.md) fetches the original files that a study pins, for example `python3 tools/originals.py get "$D" experiments/duet` ([#3093](https://github.com/DenisSergeevitch/whales2human/pull/3093)).
