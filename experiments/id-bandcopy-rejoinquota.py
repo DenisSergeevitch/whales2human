@@ -9,7 +9,7 @@ import numpy as np
 helpers = Path(sys.argv[1]) if len(sys.argv)>1 else Path(__file__).resolve().parent
 path = helpers/'id-centre-rejointurn.py'
 import runpy
-assert sha256(path.read_bytes()).hexdigest()=='62522e9aa69cf7650aa4fd60dd873c19b717c45152b8b6a455eb1fd91f00b51e'
+assert sha256(path.read_bytes()).hexdigest()=='3ba187d3b01f80d1bc2b1f9e5e03947bf69062612dbfae680cbdc61b8aa72431'
 m = runpy.run_path(str(path))
 g = m['load'](helpers/'id-centre-rejoin.py')
 fields = ('correct','false','entrant','departed','departed_entrant','survivor_entrant',

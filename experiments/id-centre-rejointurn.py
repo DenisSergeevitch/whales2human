@@ -115,7 +115,7 @@ def main(g):
                 totals['all',rule].update(s)
         for (run,rule),s in totals.items():
             assert s['scenes']==(93 if run=='all' else 31)
-            output.append(dict(rate=rate or 'clean',run=run,rule=rule,threshold_seconds=cut,**s))
+            output.append(dict(rate=rate or 'clean',run=run,rule=rule,threshold_seconds=format(cut,'.9g'),**s))
     with Path(__file__).with_suffix('.csv').open('w',newline='') as f:
         writer = csv.DictWriter(f, fieldnames=output[0],lineterminator='\n')
         writer.writeheader()

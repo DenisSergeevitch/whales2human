@@ -61,7 +61,7 @@ def measure(choice, ids, departed, tie):
 
 def audit(folder):
     driver = folder/"id-centre-rejointurn.py"
-    if sha256(driver.read_bytes()).hexdigest() != "62522e9aa69cf7650aa4fd60dd873c19b717c45152b8b6a455eb1fd91f00b51e":
+    if sha256(driver.read_bytes()).hexdigest() != "3ba187d3b01f80d1bc2b1f9e5e03947bf69062612dbfae680cbdc61b8aa72431":
         raise ValueError("Expected #3398 id-centre-rejointurn.py")
     api = runpy.run_path(str(driver))
     generator = api["load"](folder/"id-centre-rejoin.py")
@@ -87,7 +87,7 @@ def audit(folder):
         assert c["variants"] == (93 if run == "held" else 31)*(1 if case == "intact" else 5)
         assert c["survivors"] == c["correct"] + c["switches"] + c["refused"]
         assert c["complete"] == totals[rate, cutoff, run, case, "mutual_cutoff"]["complete"] + c["gained"] - c["lost"]
-        yield dict(rate=rate, cutoff_s=cutoff, run=run, case=case, rule=name, **c)
+        yield dict(rate=rate, cutoff_s=format(cutoff,'.9g'), run=run, case=case, rule=name, **c)
 
 
 if __name__ == "__main__":
