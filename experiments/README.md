@@ -58490,7 +58490,13 @@ E=experiments/caller-pause-resume
 A="--repo . --s06 $D/S06 --s19a $D/S19A/dswp-2014-2016-retagged-maor-2025.csv --clall $D/S429C/clall.txt"
 python3 -I $E/score.py $A --out $E/score.txt
 python3 -I $E/posthoc.py $A --out $E/posthoc.txt
-python3 -I $E/second.py . $D/S06 $D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S429C/clall.txt $E/second.txt
 ```
 
-Expect `GATE: FAILED -> inconclusive`, `G (nats, full - rival, all later rows) = -5.3065`, rotation `p = 0.8382` and `VERDICT: INCONCLUSIVE (gate)`. The second program prints the same counts and `G later -5.2976`, because it uses a different solver. Each run takes a few minutes, and no step is manual.
+Expect `GATE: FAILED -> inconclusive`, `G (nats, full - rival, all later rows) = -5.3065`, rotation `p = 0.8382` and `VERDICT: INCONCLUSIVE (gate)`. Each run takes a few minutes, and no step is manual.
+
+**Post hoc after review.** `second.py` now has a tighter solver tolerance and writes `second_review.txt` (`G later -5.3065`, with pause episodes and restarts at other times). `second.txt` holds the output of the first version (`G later -5.2976`). `review_fixes.py` writes `review_fixes.txt`: bout counts, sensitivities, a 60 s horizon and skipped rows.
+
+```sh
+python3 -I $E/second.py . $D/S06 $D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S429C/clall.txt $E/second_review.txt
+python3 -I $E/review_fixes.py $A --out $E/review_fixes.txt
+```

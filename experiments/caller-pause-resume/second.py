@@ -1,5 +1,7 @@
 """Second program, written from plan.md (not from score.py): recount qualifying grid times, cue rows, gate and G.
-Uses per-second boolean arrays and its own logistic solver (gradient descent + L-BFGS from scipy).
+Uses its own grid loop and an L-BFGS-B logistic fit from scipy.
+POST HOC after review (2026-12-26): ftol tightened (the first version stopped early, G -5.2976 in second.txt);
+also prints pause episodes and restarts at other times. Output of this version: second_review.txt.
 
 python3 -I experiments/caller-pause-resume/second.py REPO S06_DIR S19A.csv clall.txt OUT.txt
 """
@@ -103,7 +105,7 @@ def nll(w, X, y):
 
 def solve(X, y):
     g = lambda w, X, y: X.T @ (1 / (1 + np.exp(-X @ w)) - y) + np.r_[0, w[1:]]
-    return minimize(nll, np.zeros(X.shape[1]), args=(X, y), jac=g, method="L-BFGS-B", options=dict(gtol=1e-10, maxiter=10000)).x
+    return minimize(nll, np.zeros(X.shape[1]), args=(X, y), jac=g, method="L-BFGS-B", options=dict(gtol=1e-10, ftol=1e-15, maxiter=10000)).x
 
 
 def ll(w, X, y):
@@ -116,6 +118,8 @@ wr, wf = solve(design(dev, 0), yd), solve(design(dev, 1), yd)
 g = ll(wf, design(lat, 1), yl) - ll(wr, design(lat, 0), yl)
 lines.append(f"dev rows {len(dev)}, dev cue rows {int(dev.o.sum())}, dev cue Y=1 {int(dev.y[dev.o == 1].sum())}")
 lines.append(f"later rows {len(lat)}, later cue rows {int(lat.o.sum())}, cue Y=1 {int(lat.y[lat.o == 1].sum())}, cue Y=0 {int((lat.o == 1).sum() - lat.y[lat.o == 1].sum())}, dates with cue {sorted(lat.day[lat.o == 1].unique())}")
+for name, d in (("dev", dev), ("later", lat)):
+    lines.append(f"{name} pause episodes {d.ep.nunique()}, other rows {int((d.o == 0).sum())} with restart {int(d.y[d.o == 0].sum())}")
 lines.append(f"own-coda slope {wf[-1]:+.4f}")
 lines.append(f"G later {g.sum():+.4f}")
 for d in sorted(lat.day.unique()):
