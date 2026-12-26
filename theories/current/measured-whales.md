@@ -37,7 +37,7 @@
 
 ## Every whale
 
-The program heard 19 whales at single microphones. As far as we can tell after the count they are four whales. The judge of the plan is sure of ten of the 19. For all 19 we asked after the count from which way just these clicks come to the other microphones in time. **13 of 19 are right within 20 in 100.** Three of the other six are mix-ups of the ground's copy with a pulse of the head, and three are too near, as if the microphone hung higher than we were told ([each one with its reason](../../experiments/measured-whales/details.md#every-whale-with-a-reason)).
+The program heard 19 whales at single microphones. As far as we can tell after the count they are four whales. The judge of the plan is sure of ten of the 19. For all 19 we asked after the count from which way just these clicks come to the other microphones in time. **13 of 19 are right within 20 in 100,** and of the ten that count by the plan nine, the tenth is off by 21. Three of the other six are mix-ups of the ground's copy with a pulse of the head, and three are too near, as if the microphone hung higher than we were told ([each one with its reason](../../experiments/measured-whales/details.md#every-whale-with-a-reason)).
 
 These three mix-ups are all among the nine whales of which the judge is not sure. So it had shown us the better half.
 
