@@ -243,3 +243,28 @@ an actually missing start changes the fixed inventory. Under a
 different absolute-effect assumption test the low-risk counterexample
 p=.01 versus .06 at the primary count, preserving the original odds
 result rather than generalizing it.
+
+## Blind follow-up after the half-audit calculation
+
+The independent mathematical proposal ZCHOICE1, produced in
+OpenResearch on an abstract question and rechecked by integer
+convolution here, gives the exact 678 threshold for a=.5.
+The no-audit and complete-audit regimes give no guaranteed power
+above size and a threshold of 617, respectively. Ask whether a
+cheaper a=.25 design can also have a useful two-sided certificate.
+Search for a difficult pair of missingness laws and a valid randomized
+test separately. The construction may be tuned on synthetic laws
+only. Certify any successful bounds against all allowed laws.
+Keep any gap between necessary and sufficient counts visible.
+
+The experiment has known non-silent responses, independent fair
+rhythm directions, P(correct form)=.50 or .55, and visibility .90
+in each direction. Missingness depends on the cue and label and
+may vary independently by window. The audit, only among unread
+forms, is randomized independently of everything else, succeeds
+without error, and records how a reading was obtained. No feedback
+in the mechanism for this calculation. Size and power include all
+audit and rhythm randomness. In particular a fixed quota of audited
+rows, a failed recovery and an unknown response occurrence can yield
+different tests. This audit calculation and the adaptive-odds
+ceiling are distinct models. Do not multiply their factors.
