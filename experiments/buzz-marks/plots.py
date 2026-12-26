@@ -44,7 +44,7 @@ def near(v, lines):
     return best if abs(best - v) < 4 else v
 
 
-def page(job):
+def page(job, *, black_only=False):
     """Buzz circles and depth line of one page, seconds after midnight and metres. None without depth panel or clock."""
     import pymupdf
     path, n = job
@@ -87,7 +87,7 @@ def page(job):
                 buzz.append((np.polyval(kx, x), np.polyval(ky, y)))
     for g in mine:
         c = g["color"]
-        if g["type"] == "s" and c and (max(c) < .05 or c[0] > .9 and c[2] > .9 and c[1] < .1):
+        if g["type"] == "s" and c and (max(c) < .05 or not black_only and c[0] > .9 and c[2] > .9 and c[1] < .1):
             line += [(np.polyval(kx, q.x), np.polyval(ky, q.y)) for i in g["items"] if i[0] == "l" for q in i[1:3]]
     info = sec[0], sec[-1], np.abs(np.polyval(kx, px) - sec).max(), np.polyval(kx, x0), np.polyval(kx, x1)
     return n, np.array(sorted(buzz)).reshape(-1, 2), np.array(sorted(set(line))).reshape(-1, 2), np.array(info)
