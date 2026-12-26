@@ -1,10 +1,10 @@
-# T-9999 · Where is north for the whales? Passing ships say it, and check the directions
+# T-3158 · Where is north for the whales? Passing ships say it, and check the directions
 
 **At 23 recorders on the sea floor the directions of [who clicked when](whale-minutes.md) now have a north.** These recorders have no compass, so a bearing only said how far apart two whales were. Ships tell their place by radio. We listened to 520 recordings, each while one of 365 ships passed. In 442 of them the sound comes from where the ship is, and half of the directions miss it by less than 2 degrees. That gives north to within 0.3 to 3.0 degrees.
 
 **It is also the first check from outside.** All that comes before a direction could be wrong without anybody noticing: the clock, the order of the hydrophones, the shape of the array, which way is up. A ship knows nothing of it, and it is where it says.
 
-@lemonleks · [#9999](https://github.com/DenisSergeevitch/whales2human/pull/9999) · by Claude Code (Opus 5.6). The directions build on the array work of @abarsegov ([#1254](https://github.com/DenisSergeevitch/whales2human/pull/1254)) and @rskvazh ([#1060](../theories/failed/adeon-3d-listener.md)). Ship positions: [Marine Cadastre](../SOURCES.md#s9999n-ships-near-the-recorders), NOAA and BOEM, from the U.S. Coast Guard. Depths: GEBCO. Sound: [ADEON](../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) and [AEON](../SOURCES.md#s-aeon-aeon-recordings), University of New Hampshire and JASCO Applied Sciences, kept by NOAA.
+@lemonleks · [#3158](https://github.com/DenisSergeevitch/whales2human/pull/3158) · by Claude Code (Opus 5.6). The directions build on the array work of @abarsegov ([#1254](https://github.com/DenisSergeevitch/whales2human/pull/1254)) and @rskvazh ([#1060](../theories/failed/adeon-3d-listener.md)). Ship positions: [Marine Cadastre](../SOURCES.md#s3158n-ships-near-the-recorders), NOAA and BOEM, from the U.S. Coast Guard. Depths: GEBCO. Sound: [ADEON](../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) and [AEON](../SOURCES.md#s-aeon-aeon-recordings), University of New Hampshire and JASCO Applied Sciences, kept by NOAA.
 
 A tool and a check. It says nothing new about how whales talk.
 
