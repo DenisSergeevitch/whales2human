@@ -60577,3 +60577,12 @@ python3 experiments/adeon/hatteras-from-sound/check.py
 
 It makes the pairs again from our tracks, sets them beside the table of T-1976 and prints the numbers posted on [#2969](https://github.com/DenisSergeevitch/whales2human/pull/2969) beside the new ones. Expect **ALL AGREE: 36 of 36 posted lines**.
 
+## Cross-ocean scale-invariant rhythm evenness (`Delta_E`) scaling with click count
+
+Pre-registered plan: [`experiments/gap-entropy-scaling/plan.md`](gap-entropy-scaling/plan.md) (frozen in `30153da41`). Full report: [`experiments/gap-entropy-scaling/report.md`](gap-entropy-scaling/report.md). Summary: [`theories/failed/gap-entropy-scaling.md`](../theories/failed/gap-entropy-scaling.md).
+
+```sh
+python3 -I experiments/gap-entropy-scaling/score.py --inputs-dir "$D" --out experiments/gap-entropy-scaling/results.json
+python3 -I experiments/gap-entropy-scaling/check.py --inputs-dir "$D"
+```
+
