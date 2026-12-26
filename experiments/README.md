@@ -60626,3 +60626,15 @@ python3 experiments/adeon/hatteras-from-sound/check.py
 
 It makes the pairs again from our tracks, sets them beside the table of T-1976 and prints the numbers posted on [#2969](https://github.com/DenisSergeevitch/whales2human/pull/2969) beside the new ones. Expect **ALL AGREE: 36 of 36 posted lines**.
 
+## Bout-level Menzerath-Altmann compression across multi-ocean coda catalogues
+
+[Result](../theories/failed/bout-menzerath-compression.md) · [Frozen plan](bout-menzerath-compression/plan.md) · [Full report](bout-menzerath-compression/report.md) · [Pinned input SHA-256s](bout-menzerath-compression/inputs.sha256)
+
+Place pinned `S19A`, `S01`, `S782M`, and `S03` CSVs in an external directory `$D` outside git (all four SHA-256 digests are verified automatically at runtime). Python 3.11+ standard library only (`score.py` and independent `check.py` share zero imports):
+
+```sh
+python3 -I experiments/bout-menzerath-compression/score.py --data-dir "$D"
+python3 -I experiments/bout-menzerath-compression/check.py --data-dir "$D"
+```
+
+Expect `verdict=HETEROGENEOUS_OR_NULL` (`S19A` focal `T_bout = 10 s` `beta_pooled = -0.046220 [-0.056218, -0.037147]`, `p = 0.0262`, `T_bout = 20 s` `-0.021378` `p = 0.3017`; `S782M` coarse file-count proxy `-0.004919 [-0.020848, +0.006580]`, `p = 0.5601`; `S03` structurally ineligible) and `PASS` from `check.py`.

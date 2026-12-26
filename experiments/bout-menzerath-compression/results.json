@@ -1,0 +1,996 @@
+{
+  "experiment": "bout-menzerath-compression",
+  "frozen_plan_commit": "c25ccc132",
+  "seeds": {
+    "bootstrap": 20261226,
+    "permutation": 20261227
+  },
+  "draws": {
+    "bootstrap": 4000,
+    "permutation": 4000
+  },
+  "verified_sha256": {
+    "S19A": "17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856",
+    "S01": "1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2",
+    "S782M": "67148f6eed6d8373755eabe9409941e4fc033d34c365949d3a77897f5ebe2d71",
+    "S03": "7836c5e6c051927f2f4ead31414ad3250603664ceaadcb43edde3c5aa34c638d"
+  },
+  "hygiene_counts": {
+    "S19A": {
+      "raw_rows": 3933,
+      "valid_rows": 3871,
+      "valid_focal_rows": 1410,
+      "dropped_ici_hygiene": 62,
+      "cross_tag_dup_rows_dropped": 109,
+      "valid_focal_dedup_rows": 1301
+    },
+    "S01": {
+      "raw_rows": 3840,
+      "valid_focal_rows": 1387,
+      "non_focal_rows": 2446,
+      "dropped_ici_hygiene": 4,
+      "dropped_invalid_core": 3
+    },
+    "S782M": {
+      "raw_rows": 5291,
+      "clean_valid_rows": 4878,
+      "clean_dedup_rows": 4861,
+      "dropped_contam": 412,
+      "raw_exact_dups": 19,
+      "clean_exact_dups_removed": 17,
+      "dropped_ici_hygiene": 1
+    },
+    "S03": {
+      "status": "INELIGIBLE_NO_TIMESTAMPS_OR_RECORDING_ID",
+      "raw_rows": 687,
+      "valid_rows": 676,
+      "n_dates": 23,
+      "reason": "S03 contains only date and codanum with no within-recording timestamps and no recording/file/bout identifier; any day-level count is constant within date and identically zeroed by within-date demeaning."
+    }
+  },
+  "verdict": "HETEROGENEOUS_OR_NULL",
+  "destination": "theories/failed/bout-menzerath-compression.md",
+  "decision_checks": {
+    "s19a_neg_clear": true,
+    "s19a_pos_clear": false,
+    "s782m_neg_clear": false
+  },
+  "S19A_primary_duration": {
+    "n_codas": 1290,
+    "n_bouts": 201,
+    "n_strata": 54,
+    "n_dates": 14,
+    "median_bout_len": 5.0,
+    "max_bout_len": 31,
+    "beta_pooled": -0.04622,
+    "beta_eq_date": -0.028826,
+    "n_dates_neg": 13,
+    "n_dates_pos": 1,
+    "pos_controlled": {
+      "beta_len_given_pos": -0.046304,
+      "beta_pos_given_len": -0.016675
+    },
+    "boot_ci95_pooled": [
+      -0.056218,
+      -0.037147
+    ],
+    "boot_ci95_eq_date": [
+      -0.065683,
+      0.028197
+    ],
+    "perm_p_pooled": 0.026243,
+    "perm_p_eq_date": 0.356911,
+    "lodo_pooled": {
+      "min": -0.048235,
+      "min_drop_date": "2015-03-31",
+      "max": -0.043953,
+      "max_drop_date": "2015-04-10",
+      "all_same_sign": true
+    },
+    "lodo_eq_date": {
+      "min": -0.053971,
+      "min_drop_date": "2016-05-13",
+      "max": -0.021512,
+      "max_drop_date": "2016-04-12",
+      "all_same_sign": true
+    }
+  },
+  "S19A_primary_mean_ici": {
+    "n_codas": 1290,
+    "n_bouts": 201,
+    "n_strata": 54,
+    "n_dates": 14,
+    "median_bout_len": 5.0,
+    "max_bout_len": 31,
+    "beta_pooled": -0.04545,
+    "beta_eq_date": -0.027932,
+    "n_dates_neg": 13,
+    "n_dates_pos": 1,
+    "boot_ci95_pooled": [
+      -0.056127,
+      -0.035543
+    ],
+    "boot_ci95_eq_date": [
+      -0.065434,
+      0.029159
+    ],
+    "perm_p_pooled": 0.031492,
+    "perm_p_eq_date": 0.373157,
+    "lodo_pooled": {
+      "min": -0.047411,
+      "min_drop_date": "2015-03-02",
+      "max": -0.043064,
+      "max_drop_date": "2015-03-26",
+      "all_same_sign": true
+    },
+    "lodo_eq_date": {
+      "min": -0.053009,
+      "min_drop_date": "2016-05-13",
+      "max": -0.02055,
+      "max_drop_date": "2016-04-12",
+      "all_same_sign": true
+    }
+  },
+  "S19A_sensitivities": {
+    "T_bout_5s": {
+      "n_codas": 1181,
+      "n_bouts": 240,
+      "n_strata": 52,
+      "n_dates": 14,
+      "median_bout_len": 4.0,
+      "max_bout_len": 24,
+      "beta_pooled": -0.063365,
+      "beta_eq_date": -0.043964,
+      "n_dates_neg": 12,
+      "n_dates_pos": 2,
+      "boot_ci95_pooled": [
+        -0.09021,
+        -0.03533
+      ],
+      "boot_ci95_eq_date": [
+        -0.091046,
+        0.019609
+      ],
+      "perm_p_pooled": 0.005499,
+      "perm_p_eq_date": 0.172957,
+      "lodo_pooled": {
+        "min": -0.069202,
+        "min_drop_date": "2015-04-01",
+        "max": -0.05518,
+        "max_drop_date": "2015-03-26",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.070273,
+        "min_drop_date": "2016-05-13",
+        "max": -0.034366,
+        "max_drop_date": "2014-04-16",
+        "all_same_sign": true
+      }
+    },
+    "T_bout_20s": {
+      "n_codas": 1294,
+      "n_bouts": 148,
+      "n_strata": 54,
+      "n_dates": 13,
+      "median_bout_len": 6.0,
+      "max_bout_len": 38,
+      "beta_pooled": -0.021378,
+      "beta_eq_date": -0.011373,
+      "n_dates_neg": 10,
+      "n_dates_pos": 3,
+      "boot_ci95_pooled": [
+        -0.062455,
+        0.015007
+      ],
+      "boot_ci95_eq_date": [
+        -0.05868,
+        0.053026
+      ],
+      "perm_p_pooled": 0.301675,
+      "perm_p_eq_date": 0.775556,
+      "lodo_pooled": {
+        "min": -0.035235,
+        "min_drop_date": "2015-03-02",
+        "max": -0.009831,
+        "max_drop_date": "2015-03-26",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.037159,
+        "min_drop_date": "2016-05-13",
+        "max": -0.002223,
+        "max_drop_date": "2015-04-10",
+        "all_same_sign": true
+      }
+    },
+    "onset_gap_10s": {
+      "n_codas": 1294,
+      "n_bouts": 212,
+      "n_strata": 56,
+      "n_dates": 14,
+      "median_bout_len": 5.0,
+      "max_bout_len": 26,
+      "beta_pooled": -0.056298,
+      "beta_eq_date": -0.035046,
+      "n_dates_neg": 13,
+      "n_dates_pos": 1,
+      "boot_ci95_pooled": [
+        -0.072102,
+        -0.041748
+      ],
+      "boot_ci95_eq_date": [
+        -0.073536,
+        0.022713
+      ],
+      "perm_p_pooled": 0.009498,
+      "perm_p_eq_date": 0.267683,
+      "lodo_pooled": {
+        "min": -0.062927,
+        "min_drop_date": "2015-03-02",
+        "max": -0.048541,
+        "max_drop_date": "2015-03-26",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.06067,
+        "min_drop_date": "2016-05-13",
+        "max": -0.027094,
+        "max_drop_date": "2016-04-12",
+        "all_same_sign": true
+      }
+    },
+    "min_bout_len_1": {
+      "n_codas": 1313,
+      "n_bouts": 223,
+      "n_strata": 55,
+      "n_dates": 14,
+      "median_bout_len": 5.0,
+      "max_bout_len": 31,
+      "beta_pooled": -0.036286,
+      "beta_eq_date": -0.019814,
+      "n_dates_neg": 13,
+      "n_dates_pos": 1,
+      "boot_ci95_pooled": [
+        -0.050188,
+        -0.024399
+      ],
+      "boot_ci95_eq_date": [
+        -0.05325,
+        0.033552
+      ],
+      "perm_p_pooled": 0.032492,
+      "perm_p_eq_date": 0.522619,
+      "lodo_pooled": {
+        "min": -0.044241,
+        "min_drop_date": "2015-03-02",
+        "max": -0.032565,
+        "max_drop_date": "2015-03-26",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.044265,
+        "min_drop_date": "2016-05-13",
+        "max": -0.014464,
+        "max_drop_date": "2016-04-24",
+        "all_same_sign": true
+      }
+    },
+    "native_bout_col": {
+      "n_codas": 1300,
+      "n_bouts": 162,
+      "n_strata": 54,
+      "n_dates": 13,
+      "median_bout_len": 6.0,
+      "max_bout_len": 46,
+      "beta_pooled": -0.00698,
+      "beta_eq_date": 0.005957,
+      "n_dates_neg": 10,
+      "n_dates_pos": 3,
+      "boot_ci95_pooled": [
+        -0.0494,
+        0.070606
+      ],
+      "boot_ci95_eq_date": [
+        -0.052625,
+        0.08104
+      ],
+      "perm_p_pooled": 0.75881,
+      "perm_p_eq_date": 0.870282,
+      "lodo_pooled": {
+        "min": -0.030221,
+        "min_drop_date": "2015-03-19",
+        "max": 0.006372,
+        "max_drop_date": "2015-03-26",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.018385,
+        "min_drop_date": "2016-05-13",
+        "max": 0.015931,
+        "max_drop_date": "2016-04-12",
+        "all_same_sign": false
+      }
+    },
+    "cross_tag_dedup": {
+      "n_codas": 1215,
+      "n_bouts": 187,
+      "n_strata": 54,
+      "n_dates": 14,
+      "median_bout_len": 5.0,
+      "max_bout_len": 31,
+      "beta_pooled": -0.044973,
+      "beta_eq_date": -0.023785,
+      "n_dates_neg": 13,
+      "n_dates_pos": 1,
+      "boot_ci95_pooled": [
+        -0.053914,
+        -0.033856
+      ],
+      "boot_ci95_eq_date": [
+        -0.061258,
+        0.031756
+      ],
+      "perm_p_pooled": 0.04174,
+      "perm_p_eq_date": 0.482629,
+      "lodo_pooled": {
+        "min": -0.046703,
+        "min_drop_date": "2015-03-31",
+        "max": -0.042468,
+        "max_drop_date": "2015-04-10",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.048542,
+        "min_drop_date": "2016-05-13",
+        "max": -0.016083,
+        "max_drop_date": "2016-04-12",
+        "all_same_sign": true
+      }
+    },
+    "decision_tree_type": {
+      "n_codas": 1285,
+      "n_bouts": 201,
+      "n_strata": 56,
+      "n_dates": 14,
+      "median_bout_len": 5.0,
+      "max_bout_len": 31,
+      "beta_pooled": -0.050283,
+      "beta_eq_date": -0.024849,
+      "n_dates_neg": 13,
+      "n_dates_pos": 1,
+      "boot_ci95_pooled": [
+        -0.060524,
+        -0.039547
+      ],
+      "boot_ci95_eq_date": [
+        -0.058553,
+        0.03036
+      ],
+      "perm_p_pooled": 0.003499,
+      "perm_p_eq_date": 0.408898,
+      "lodo_pooled": {
+        "min": -0.053297,
+        "min_drop_date": "2015-03-26",
+        "max": -0.048136,
+        "max_drop_date": "2015-03-02",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.049688,
+        "min_drop_date": "2016-05-13",
+        "max": -0.019887,
+        "max_drop_date": "2016-04-24",
+        "all_same_sign": true
+      }
+    },
+    "nClicks_stratum": {
+      "n_codas": 1332,
+      "n_bouts": 205,
+      "n_strata": 44,
+      "n_dates": 14,
+      "median_bout_len": 5.0,
+      "max_bout_len": 31,
+      "beta_pooled": 0.026582,
+      "beta_eq_date": 0.005899,
+      "n_dates_neg": 6,
+      "n_dates_pos": 8,
+      "boot_ci95_pooled": [
+        -0.137103,
+        0.113348
+      ],
+      "boot_ci95_eq_date": [
+        -0.122134,
+        0.127163
+      ],
+      "perm_p_pooled": 0.625844,
+      "perm_p_eq_date": 0.952262,
+      "lodo_pooled": {
+        "min": -0.006061,
+        "min_drop_date": "2015-03-02",
+        "max": 0.071388,
+        "max_drop_date": "2014-04-29",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.025448,
+        "min_drop_date": "2014-04-16",
+        "max": 0.053444,
+        "max_drop_date": "2014-04-29",
+        "all_same_sign": false
+      }
+    },
+    "all_whales_10s": {
+      "n_codas": 3712,
+      "n_bouts": 259,
+      "n_strata": 96,
+      "n_dates": 14,
+      "median_bout_len": 9.0,
+      "max_bout_len": 185,
+      "beta_pooled": -0.020546,
+      "beta_eq_date": -0.02491,
+      "n_dates_neg": 9,
+      "n_dates_pos": 5,
+      "boot_ci95_pooled": [
+        -0.053599,
+        0.017899
+      ],
+      "boot_ci95_eq_date": [
+        -0.068164,
+        0.016034
+      ],
+      "perm_p_pooled": 0.087228,
+      "perm_p_eq_date": 0.203449,
+      "lodo_pooled": {
+        "min": -0.028035,
+        "min_drop_date": "2015-04-10",
+        "max": -0.015003,
+        "max_drop_date": "2016-05-12",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.038849,
+        "min_drop_date": "2015-04-10",
+        "max": -0.013401,
+        "max_drop_date": "2016-05-12",
+        "all_same_sign": true
+      }
+    }
+  },
+  "S19A_per_type": {
+    "1+1+3": {
+      "n_codas": 809,
+      "n_bouts": 120,
+      "n_strata": 11,
+      "n_dates": 11,
+      "median_bout_len": 6.0,
+      "max_bout_len": 31,
+      "beta_pooled": -0.072343,
+      "beta_eq_date": -0.046036,
+      "n_dates_neg": 10,
+      "n_dates_pos": 1
+    },
+    "10i": {
+      "n_codas": 46,
+      "n_bouts": 16,
+      "n_strata": 4,
+      "n_dates": 4,
+      "median_bout_len": 8.5,
+      "max_bout_len": 22,
+      "beta_pooled": -0.011831,
+      "beta_eq_date": -0.029018,
+      "n_dates_neg": 3,
+      "n_dates_pos": 1
+    },
+    "4R2": {
+      "n_codas": 35,
+      "n_bouts": 11,
+      "n_strata": 3,
+      "n_dates": 3,
+      "median_bout_len": 5.0,
+      "max_bout_len": 22,
+      "beta_pooled": -0.043355,
+      "beta_eq_date": -0.045422,
+      "n_dates_neg": 2,
+      "n_dates_pos": 1
+    },
+    "5R1": {
+      "n_codas": 208,
+      "n_bouts": 44,
+      "n_strata": 8,
+      "n_dates": 8,
+      "median_bout_len": 5.0,
+      "max_bout_len": 16,
+      "beta_pooled": -0.00127,
+      "beta_eq_date": 0.002866,
+      "n_dates_neg": 6,
+      "n_dates_pos": 2
+    },
+    "6i": {
+      "n_codas": 45,
+      "n_bouts": 33,
+      "n_strata": 7,
+      "n_dates": 7,
+      "median_bout_len": 7.0,
+      "max_bout_len": 24,
+      "beta_pooled": 0.26432,
+      "beta_eq_date": 0.441207,
+      "n_dates_neg": 3,
+      "n_dates_pos": 4
+    },
+    "8R": {
+      "n_codas": 20,
+      "n_bouts": 13,
+      "n_strata": 5,
+      "n_dates": 5,
+      "median_bout_len": 4.0,
+      "max_bout_len": 24,
+      "beta_pooled": -0.022238,
+      "beta_eq_date": -0.845691,
+      "n_dates_neg": 2,
+      "n_dates_pos": 3
+    }
+  },
+  "S19A_per_unit": {
+    "A": {
+      "n_codas": 475,
+      "n_bouts": 65,
+      "n_strata": 17,
+      "n_dates": 3,
+      "median_bout_len": 5.0,
+      "max_bout_len": 23,
+      "beta_pooled": -0.044788,
+      "beta_eq_date": -0.059891,
+      "n_dates_neg": 3,
+      "n_dates_pos": 0
+    },
+    "F": {
+      "n_codas": 151,
+      "n_bouts": 28,
+      "n_strata": 6,
+      "n_dates": 2,
+      "median_bout_len": 5.0,
+      "max_bout_len": 13,
+      "beta_pooled": 0.031716,
+      "beta_eq_date": 0.046078,
+      "n_dates_neg": 0,
+      "n_dates_pos": 2
+    },
+    "J": {
+      "n_codas": 136,
+      "n_bouts": 20,
+      "n_strata": 8,
+      "n_dates": 4,
+      "median_bout_len": 5.5,
+      "max_bout_len": 26,
+      "beta_pooled": -0.058353,
+      "beta_eq_date": 0.03828,
+      "n_dates_neg": 3,
+      "n_dates_pos": 1
+    },
+    "S": {
+      "n_codas": 185,
+      "n_bouts": 30,
+      "n_strata": 7,
+      "n_dates": 3,
+      "median_bout_len": 6.0,
+      "max_bout_len": 16,
+      "beta_pooled": -0.053713,
+      "beta_eq_date": -0.052535,
+      "n_dates_neg": 3,
+      "n_dates_pos": 0
+    },
+    "U": {
+      "n_codas": 286,
+      "n_bouts": 43,
+      "n_strata": 15,
+      "n_dates": 3,
+      "median_bout_len": 4.0,
+      "max_bout_len": 31,
+      "beta_pooled": -0.074618,
+      "beta_eq_date": -0.119506,
+      "n_dates_neg": 3,
+      "n_dates_pos": 0
+    }
+  },
+  "S01_overlap_check": {
+    "primary_10s_nClicks": {
+      "n_codas": 1322,
+      "n_bouts": 194,
+      "n_strata": 41,
+      "n_dates": 13,
+      "median_bout_len": 5.0,
+      "max_bout_len": 33,
+      "beta_pooled": 0.027947,
+      "beta_eq_date": 0.019023,
+      "n_dates_neg": 6,
+      "n_dates_pos": 7,
+      "boot_ci95_pooled": [
+        -0.129742,
+        0.119081
+      ],
+      "boot_ci95_eq_date": [
+        -0.122174,
+        0.149469
+      ],
+      "perm_p_pooled": 0.627593,
+      "perm_p_eq_date": 0.834541,
+      "lodo_pooled": {
+        "min": -0.005155,
+        "min_drop_date": "2015-03-02",
+        "max": 0.071582,
+        "max_drop_date": "2014-04-29",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.014431,
+        "min_drop_date": "2014-04-16",
+        "max": 0.071623,
+        "max_drop_date": "2014-04-29",
+        "all_same_sign": false
+      }
+    },
+    "T_bout_5s_nClicks": {
+      "n_codas": 1216,
+      "n_bouts": 229,
+      "n_strata": 37,
+      "n_dates": 13,
+      "median_bout_len": 4.0,
+      "max_bout_len": 32,
+      "beta_pooled": 0.010194,
+      "beta_eq_date": 0.017622,
+      "n_dates_neg": 6,
+      "n_dates_pos": 7,
+      "boot_ci95_pooled": [
+        -0.156857,
+        0.115997
+      ],
+      "boot_ci95_eq_date": [
+        -0.109095,
+        0.12438
+      ],
+      "perm_p_pooled": 0.860035,
+      "perm_p_eq_date": 0.84054,
+      "lodo_pooled": {
+        "min": -0.033217,
+        "min_drop_date": "2015-03-02",
+        "max": 0.057225,
+        "max_drop_date": "2014-04-29",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.005748,
+        "min_drop_date": "2016-05-13",
+        "max": 0.067335,
+        "max_drop_date": "2014-04-29",
+        "all_same_sign": false
+      }
+    },
+    "T_bout_20s_nClicks": {
+      "n_codas": 1329,
+      "n_bouts": 143,
+      "n_strata": 41,
+      "n_dates": 12,
+      "median_bout_len": 7.0,
+      "max_bout_len": 40,
+      "beta_pooled": 0.037142,
+      "beta_eq_date": 0.042689,
+      "n_dates_neg": 3,
+      "n_dates_pos": 9,
+      "boot_ci95_pooled": [
+        -0.088562,
+        0.152954
+      ],
+      "boot_ci95_eq_date": [
+        -0.099028,
+        0.179807
+      ],
+      "perm_p_pooled": 0.498125,
+      "perm_p_eq_date": 0.68133,
+      "lodo_pooled": {
+        "min": 0.012774,
+        "min_drop_date": "2015-03-31",
+        "max": 0.074457,
+        "max_drop_date": "2014-04-29",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": 0.010643,
+        "min_drop_date": "2014-04-16",
+        "max": 0.087466,
+        "max_drop_date": "2016-05-12",
+        "all_same_sign": true
+      }
+    },
+    "within_REC_10s_nClicks": {
+      "n_codas": 1322,
+      "n_bouts": 194,
+      "n_strata": 41,
+      "n_dates": 13,
+      "median_bout_len": 5.0,
+      "max_bout_len": 33,
+      "beta_pooled": 0.027947,
+      "beta_eq_date": 0.019023,
+      "n_dates_neg": 6,
+      "n_dates_pos": 7,
+      "boot_ci95_pooled": [
+        -0.129742,
+        0.119081
+      ],
+      "boot_ci95_eq_date": [
+        -0.122174,
+        0.149469
+      ],
+      "perm_p_pooled": 0.626593,
+      "perm_p_eq_date": 0.84079,
+      "lodo_pooled": {
+        "min": -0.005155,
+        "min_drop_date": "2015-03-02",
+        "max": 0.071582,
+        "max_drop_date": "2014-04-29",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.014431,
+        "min_drop_date": "2014-04-16",
+        "max": 0.071623,
+        "max_drop_date": "2014-04-29",
+        "all_same_sign": false
+      }
+    }
+  },
+  "S782M_coarse_file_proxy": {
+    "primary_file_codatype": {
+      "n_codas": 3346,
+      "n_bouts": 268,
+      "n_strata": 295,
+      "n_dates": 64,
+      "median_bout_len": 10.0,
+      "max_bout_len": 110,
+      "beta_pooled": -0.004919,
+      "beta_eq_date": 0.005742,
+      "n_dates_neg": 32,
+      "n_dates_pos": 32,
+      "boot_ci95_pooled": [
+        -0.020848,
+        0.00658
+      ],
+      "boot_ci95_eq_date": [
+        -0.038204,
+        0.052477
+      ],
+      "perm_p_pooled": 0.56011,
+      "perm_p_eq_date": 0.815046,
+      "lodo_pooled": {
+        "min": -0.008826,
+        "min_drop_date": "2005-07-19",
+        "max": -0.002151,
+        "max_drop_date": "2006-07-27",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.007602,
+        "min_drop_date": "2008-08-04",
+        "max": 0.013303,
+        "max_drop_date": "2008-07-14",
+        "all_same_sign": false
+      }
+    },
+    "primary_file_mean_ici": {
+      "n_codas": 3346,
+      "n_bouts": 268,
+      "n_strata": 295,
+      "n_dates": 64,
+      "median_bout_len": 10.0,
+      "max_bout_len": 110,
+      "beta_pooled": -0.004919,
+      "beta_eq_date": 0.005742,
+      "n_dates_neg": 32,
+      "n_dates_pos": 32,
+      "boot_ci95_pooled": [
+        -0.020848,
+        0.00658
+      ],
+      "boot_ci95_eq_date": [
+        -0.038204,
+        0.052477
+      ],
+      "perm_p_pooled": 0.56011,
+      "perm_p_eq_date": 0.815046,
+      "lodo_pooled": {
+        "min": -0.008826,
+        "min_drop_date": "2005-07-19",
+        "max": -0.002151,
+        "max_drop_date": "2006-07-27",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.007602,
+        "min_drop_date": "2008-08-04",
+        "max": 0.013303,
+        "max_drop_date": "2008-07-14",
+        "all_same_sign": false
+      }
+    },
+    "file_nClicks": {
+      "n_codas": 3932,
+      "n_bouts": 289,
+      "n_strata": 187,
+      "n_dates": 70,
+      "median_bout_len": 9.0,
+      "max_bout_len": 110,
+      "beta_pooled": -0.045388,
+      "beta_eq_date": -0.044674,
+      "n_dates_neg": 35,
+      "n_dates_pos": 35,
+      "boot_ci95_pooled": [
+        -0.105251,
+        0.00366
+      ],
+      "boot_ci95_eq_date": [
+        -0.122639,
+        0.037053
+      ],
+      "perm_p_pooled": 0.117971,
+      "perm_p_eq_date": 0.290927,
+      "lodo_pooled": {
+        "min": -0.05759,
+        "min_drop_date": "2005-07-19",
+        "max": -0.032358,
+        "max_drop_date": "2006-07-23",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.067315,
+        "min_drop_date": "2019-08-08",
+        "max": -0.03356,
+        "max_drop_date": "2014-07-31",
+        "all_same_sign": true
+      }
+    },
+    "file_codamax_ge_080": {
+      "n_codas": 2220,
+      "n_bouts": 231,
+      "n_strata": 224,
+      "n_dates": 59,
+      "median_bout_len": 8.0,
+      "max_bout_len": 101,
+      "beta_pooled": -0.001508,
+      "beta_eq_date": -0.048765,
+      "n_dates_neg": 31,
+      "n_dates_pos": 28,
+      "boot_ci95_pooled": [
+        -0.019932,
+        0.011516
+      ],
+      "boot_ci95_eq_date": [
+        -0.171694,
+        0.037271
+      ],
+      "perm_p_pooled": 0.899275,
+      "perm_p_eq_date": 0.510622,
+      "lodo_pooled": {
+        "min": -0.006079,
+        "min_drop_date": "2019-05-15",
+        "max": 0.001632,
+        "max_drop_date": "2006-07-27",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.059316,
+        "min_drop_date": "2020-06-29",
+        "max": 0.001352,
+        "max_drop_date": "2008-08-04",
+        "all_same_sign": false
+      }
+    },
+    "file_without_dedup": {
+      "n_codas": 3360,
+      "n_bouts": 268,
+      "n_strata": 294,
+      "n_dates": 64,
+      "median_bout_len": 10.0,
+      "max_bout_len": 110,
+      "beta_pooled": -0.005285,
+      "beta_eq_date": 0.005542,
+      "n_dates_neg": 33,
+      "n_dates_pos": 31,
+      "boot_ci95_pooled": [
+        -0.021412,
+        0.00609
+      ],
+      "boot_ci95_eq_date": [
+        -0.038252,
+        0.052472
+      ],
+      "perm_p_pooled": 0.529618,
+      "perm_p_eq_date": 0.822794,
+      "lodo_pooled": {
+        "min": -0.009207,
+        "min_drop_date": "2005-07-19",
+        "max": -0.002533,
+        "max_drop_date": "2006-07-27",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.007805,
+        "min_drop_date": "2008-08-04",
+        "max": 0.0131,
+        "max_drop_date": "2008-07-14",
+        "all_same_sign": false
+      }
+    },
+    "BAL_file_codatype": {
+      "n_codas": 2031,
+      "n_bouts": 165,
+      "n_strata": 138,
+      "n_dates": 37,
+      "median_bout_len": 9.0,
+      "max_bout_len": 81,
+      "beta_pooled": -0.000463,
+      "beta_eq_date": -0.004032,
+      "n_dates_neg": 17,
+      "n_dates_pos": 20,
+      "boot_ci95_pooled": [
+        -0.02395,
+        0.012107
+      ],
+      "boot_ci95_eq_date": [
+        -0.049153,
+        0.045628
+      ],
+      "perm_p_pooled": 0.967258,
+      "perm_p_eq_date": 0.885779,
+      "lodo_pooled": {
+        "min": -0.005749,
+        "min_drop_date": "2005-07-19",
+        "max": 0.003144,
+        "max_drop_date": "2013-08-01",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.015209,
+        "min_drop_date": "2015-07-20",
+        "max": 0.003139,
+        "max_drop_date": "2003-07-08",
+        "all_same_sign": false
+      }
+    },
+    "HEL_file_codatype": {
+      "n_codas": 1300,
+      "n_bouts": 103,
+      "n_strata": 159,
+      "n_dates": 29,
+      "median_bout_len": 12.0,
+      "max_bout_len": 110,
+      "beta_pooled": -0.014342,
+      "beta_eq_date": 0.01691,
+      "n_dates_neg": 15,
+      "n_dates_pos": 14,
+      "boot_ci95_pooled": [
+        -0.032842,
+        0.004294
+      ],
+      "boot_ci95_eq_date": [
+        -0.053665,
+        0.101818
+      ],
+      "perm_p_pooled": 0.206698,
+      "perm_p_eq_date": 0.71882,
+      "lodo_pooled": {
+        "min": -0.016247,
+        "min_drop_date": "2007-08-03",
+        "max": -0.006452,
+        "max_drop_date": "2006-07-27",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.012715,
+        "min_drop_date": "2008-08-04",
+        "max": 0.034321,
+        "max_drop_date": "2008-07-14",
+        "all_same_sign": false
+      }
+    }
+  }
+}
