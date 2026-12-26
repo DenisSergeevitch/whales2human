@@ -1,0 +1,106 @@
+place,recordings,hours,similarity_from,diving_call_wins,decoy_wins
+dev,58,6.7,0.4,501,468
+dev,58,6.7,0.45,144,125
+dev,58,6.7,0.5,42,23
+dev,58,6.7,0.55,8,6
+dev,58,6.7,0.6,1,2
+dev,58,6.7,0.65,0,1
+dev,58,6.7,0.7,0,0
+dolphins,393,32.2,0.4,6732,5733
+dolphins,393,32.2,0.45,3636,2595
+dolphins,393,32.2,0.5,1619,975
+dolphins,393,32.2,0.55,633,350
+dolphins,393,32.2,0.6,179,114
+dolphins,393,32.2,0.65,29,28
+dolphins,393,32.2,0.7,1,6
+dominica: CETI remote,33,0.31,0.4,287,209
+dominica: CETI remote,33,0.31,0.45,167,104
+dominica: CETI remote,33,0.31,0.5,94,49
+dominica: CETI remote,33,0.31,0.55,55,30
+dominica: CETI remote,33,0.31,0.6,30,12
+dominica: CETI remote,33,0.31,0.65,12,7
+dominica: CETI remote,33,0.31,0.7,2,2
+dominica: May 2018 tags,27,1.03,0.4,774,981
+dominica: May 2018 tags,27,1.03,0.45,522,657
+dominica: May 2018 tags,27,1.03,0.5,296,392
+dominica: May 2018 tags,27,1.03,0.55,162,235
+dominica: May 2018 tags,27,1.03,0.6,75,127
+dominica: May 2018 tags,27,1.03,0.65,26,66
+dominica: May 2018 tags,27,1.03,0.7,4,29
+dominica: S07 clips,396,0.88,0.4,254,270
+dominica: S07 clips,396,0.88,0.45,180,172
+dominica: S07 clips,396,0.88,0.5,122,101
+dominica: S07 clips,396,0.88,0.55,78,66
+dominica: S07 clips,396,0.88,0.6,48,32
+dominica: S07 clips,396,0.88,0.65,23,19
+dominica: S07 clips,396,0.88,0.7,9,4
+dominica: S07 clips that patterns came from,32,0.07,0.4,23,24
+dominica: S07 clips that patterns came from,32,0.07,0.45,22,18
+dominica: S07 clips that patterns came from,32,0.07,0.5,20,14
+dominica: S07 clips that patterns came from,32,0.07,0.55,18,13
+dominica: S07 clips that patterns came from,32,0.07,0.6,12,10
+dominica: S07 clips that patterns came from,32,0.07,0.65,5,10
+dominica: S07 clips that patterns came from,32,0.07,0.7,1,6
+dominica: mono clips,133,0.06,0.4,57,69
+dominica: mono clips,133,0.06,0.45,27,25
+dominica: mono clips,133,0.06,0.5,8,13
+dominica: mono clips,133,0.06,0.55,2,2
+dominica: mono clips,133,0.06,0.6,0,0
+dominica: mono clips,133,0.06,0.65,0,0
+dominica: mono clips,133,0.06,0.7,0,0
+dominica: stereo clips,940,0.48,0.4,182,312
+dominica: stereo clips,940,0.48,0.45,86,140
+dominica: stereo clips,940,0.48,0.5,49,71
+dominica: stereo clips,940,0.48,0.55,33,41
+dominica: stereo clips,940,0.48,0.6,20,16
+dominica: stereo clips,940,0.48,0.65,13,6
+dominica: stereo clips,940,0.48,0.7,8,2
+gulf,16540,1376.1,0.4,52694,49902
+gulf,16540,1376.1,0.45,13793,10482
+gulf,16540,1376.1,0.5,3377,2024
+gulf,16540,1376.1,0.55,840,425
+gulf,16540,1376.1,0.6,145,93
+gulf,16540,1376.1,0.65,21,17
+gulf,16540,1376.1,0.7,4,2
+gulf judged,40,40.0,0.4,4848,4609
+gulf judged,40,40.0,0.45,1084,966
+gulf judged,40,40.0,0.5,230,177
+gulf judged,40,40.0,0.55,48,32
+gulf judged,40,40.0,0.6,5,3
+gulf judged,40,40.0,0.65,0,0
+gulf judged,40,40.0,0.7,0,0
+hawaii,5,0.1,0.4,11,9
+hawaii,5,0.1,0.45,3,2
+hawaii,5,0.1,0.5,0,0
+hawaii,5,0.1,0.55,0,0
+hawaii,5,0.1,0.6,0,0
+hawaii,5,0.1,0.65,0,0
+hawaii,5,0.1,0.7,0,0
+hawaii pilot,40,0.7,0.4,181,175
+hawaii pilot,40,0.7,0.45,85,47
+hawaii pilot,40,0.7,0.5,28,17
+hawaii pilot,40,0.7,0.55,9,5
+hawaii pilot,40,0.7,0.6,3,1
+hawaii pilot,40,0.7,0.65,0,0
+hawaii pilot,40,0.7,0.7,0,0
+reef,100,418.9,0.4,150648,169325
+reef,100,418.9,0.45,35418,37418
+reef,100,418.9,0.5,7046,6796
+reef,100,418.9,0.55,1315,1197
+reef,100,418.9,0.6,175,183
+reef,100,418.9,0.65,22,26
+reef,100,418.9,0.7,0,1
+sanct,515,8.6,0.4,134,210
+sanct,515,8.6,0.45,26,36
+sanct,515,8.6,0.5,2,5
+sanct,515,8.6,0.55,0,0
+sanct,515,8.6,0.6,0,0
+sanct,515,8.6,0.65,0,0
+sanct,515,8.6,0.7,0,0
+train,503,11.3,0.4,414,470
+train,503,11.3,0.45,80,71
+train,503,11.3,0.5,14,10
+train,503,11.3,0.55,3,1
+train,503,11.3,0.6,0,0
+train,503,11.3,0.65,0,0
+train,503,11.3,0.7,0,0
