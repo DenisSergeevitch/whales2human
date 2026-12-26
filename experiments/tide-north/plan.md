@@ -10,7 +10,7 @@ Ships tell both. They say by radio where they are. At [28 recorders further sout
 
 ## Question
 
-**At the hour at which the current flows, do the bearings change as they would if the whales went with it, or as if they went the opposite way?** We look at how whales move over the ground. Whether they swim or are carried this cannot tell.
+**At the hour at which the current flows, do the bearings change as they would if the whales went with it, or as if they went the opposite way?** We only see how the direction to a whale changes. Whether it swims or is carried this cannot tell.
 
 ## Data
 
@@ -31,11 +31,11 @@ Ships tell both. They say by radio where they are. At [28 recorders further sout
 **"The same way as the current"** needs all of these, and "the opposite way" the same around 180 degrees:
 
 - the mean is within 45 degrees of the current
-- its 95% interval stays within 90 degrees (weeks drawn anew for each recorder, north of the ships within its error)
+- its 95% interval stays within 90 degrees: 4,000 draws, seed 0, of the weeks of each recorder and of north of the ships with its error as a standard deviation
 - each recorder is within 90 degrees
 - the mean is within 90 degrees also without the busiest week of each recorder, because the five busiest weeks hold 35 to 61% of the tracks
 
-Otherwise, or with fewer than two recorders: cannot tell.
+Otherwise, or with fewer than two recorders: cannot tell. All recorders with a north take part, in the order of the years.
 
 **Printed without a vote:** the same with a recorder that turns by degrees in step with the tide and not by errors, the share that the tide explains at each recorder, and the interval of each.
 
@@ -46,19 +46,20 @@ Made-up causes in our tracks with their drifts shuffled, each recorder with a no
 | Cause | Same way | Opposite way | Cannot tell |
 | --- | ---: | ---: | ---: |
 | Nothing | 1.6% | 1.2% | 97.2% |
-| The tide, 1% | 98.0% | 0.0% | 2.0% |
-| The tide, 2% | 100.0% | 0.0% | 0.0% |
+| Nothing, two recorders | 2.0% | 1.8% | 96.2% |
+| The tide, 1% | 98.4% | 0.0% | 1.6% |
+| The tide, 2% | 99.9% | 0.0% | 0.1% |
 | The tide, 3% | 100.0% | 0.0% | 0.0% |
-| Something with one unknown direction, the same in all years, 2% | 25.2% | 23.7% | 51.1% |
-| Whales that swim up and down the channel at an hour of their own, 2% | 34.6% | 33.6% | 31.8% |
-| The tide in the busiest week of each recorder only, 2% | 7.3% | 0.3% | 92.4% |
+| Something with one unknown direction, the same in all years, 2% | 25.0% | 24.8% | 50.2% |
+| Whales that swim up and down the channel at an hour of their own, 2% | 32.8% | 34.4% | 32.8% |
+| The tide in the busiest week of each recorder only, 2% of this week | 8.0% | 0.2% | 91.8% |
 
-- **A yes against mere noise is worth a lot,** it comes in fewer than 2 of 100 cases
-- **Against another cause it is worth little.** If something else moves the whales in a compass direction of its own, all three years share it, and it falls into "the same way" in one case of four. So a yes makes the current about four times as likely against such a cause, and no more. Three recorders are not three proofs
+- **Mere noise** gives one of the two answers in 2.8% of these tries, with two recorders in 3.8%
+- **Another cause with a compass direction of its own** would be shared by all three years, and falls into "the same way" in one case of four. So against such a cause a yes counts for little: a factor of four in these made-up cases, and no more. Three recorders are not three proofs
 - **Whales that swim up and down the channel with the tide by their own will look the same** as whales that are carried
 - A tide seen in a few busy weeks only passes seldom
 
-**We expect: the same way as the current.** If it came out the opposite way, the water could not be what moves them.
+**We expect: the same way as the current.** The opposite way would speak against whales that simply drift with this current.
 
 ## Limits known now
 

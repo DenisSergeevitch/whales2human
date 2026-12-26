@@ -113,14 +113,15 @@ def plant():
     recorders = [Recorder(tide, h, b) for h, b, *_ in data]
     along = np.linalg.svd(np.array([tide[k]["M2"] for k in "uv"]))[0][:, 0]  # the long axis of the tide, which is that of the channel
     print("tracks", {s: len(d[0]) for s, d in zip(SEASONS, data, strict=True)}, "| 1,000 tries for each line")
-    for name, share, kind in (
+    for name, share, kind, *few in (
         ("nothing", 0, "tide"),
+        ("nothing, two recorders", 0, "tide", 2),
         ("the tide, 1%", 0.01, "tide"),
         ("the tide, 2%", 0.02, "tide"),
         ("the tide, 3%", 0.03, "tide"),
         ("the tide turned by one unknown angle, the same in all years, 2%", 0.02, "turned"),
         ("whales that swim up and down the channel at an hour of their own, 2%", 0.02, "axis"),
-        ("the tide in the busiest week of each recorder only, 2%", 0.02, "week"),
+        ("the tide in the busiest week of each recorder only, 2% of this week", 0.02, "week"),
     ):
         says, means = collections.Counter(), []
         for _ in range(1000):
@@ -134,7 +135,8 @@ def plant():
                 if kind == "week":
                     f = np.where(np.isin(np.arange(len(h)), r.weeks[r.busiest]), f, 0)
                 drifts.append(np.clip(rng.permutation(z) + f, -CUT, CUT))
-            _, mean, *_, word = answer(recorders, drifts, norths, (2, 2, 2), 200, rng)
+            k = (few or [3])[0]
+            _, mean, *_, word = answer(recorders[:k], drifts[:k], norths[:k], (2, 2, 2)[:k], 200, rng)
             says[word] += 1
             means.append(abs(mean))
         print(
@@ -144,7 +146,7 @@ def plant():
 
 
 def score(given):
-    tide, words = json.loads((HERE.parent / "tide" / "tides.json").read_text()), [w.split(":") for w in given]
+    tide, words = json.loads((HERE.parent / "tide" / "tides.json").read_text()), sorted(w.split(":") for w in given)
     seasons, senses = [w[0] for w in words], [int(w[3]) for w in words]
     if len(set(seasons)) < len(seasons) or not set(seasons) <= set(SEASONS) or not set(senses) <= {1, -1}:
         sys.exit("each season once, and a sense of 1 or -1")
