@@ -1,0 +1,13 @@
+dev stays 37 cue 6; later stays 29 cue 2 no-cue 27 tags with stays 7
+later stays per tag: {'091a': 3, '091b': 6, '100a': 1, '100b': 3, '103a': 5, '133a': 6, '133b': 5}
+dev cue coefficient -0.0415; later MSE_R 0.64245 MSE_RC 0.64291 G -0.0007
+RECOUNT VERDICT: INCONCLUSIVE (support rule)
+post hoc recount: P1 False P2 False P3 False (boot 2.5% -0.00388) P4 True (1/2 dates)
+post hoc 26 December, as published: dev 37, coefficient -0.0415 (SE 0.356), later MSE_R 0.6425, G -0.0007
+post hoc 26 December, 2 shared stays, 090b copies dropped: dev 35, coefficient +0.2412 (SE 0.358), later MSE_R 0.5409, G -0.0069
+post hoc 26 December, 2 shared stays, 090a copies dropped: dev 35, coefficient +0.1309 (SE 0.361), later MSE_R 0.5161, G +0.0046
+post hoc 26 December, corrected TagOnTime: dev 37, coefficient -0.0654 (SE 0.361), later MSE_R 0.5848, G -0.0067
+post hoc 26 December, corrected TagOnTime, 090b copies dropped: dev 35, coefficient +0.2297 (SE 0.356), later MSE_R 0.5076, G +0.0049
+post hoc 26 December, development mean for every later return: MSE 0.3480
+post hoc 26 December, without tags that have no wearer coda (133b), later 24 with cue 2: dev 37, coefficient -0.0415 (SE 0.356), later MSE_R 0.5658, G -0.0035
+post hoc 26 December, the same returns, development mean: MSE 0.3326
