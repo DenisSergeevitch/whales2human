@@ -63,3 +63,16 @@ savings by choosing one nonnegative coefficient on A seconds with
 hindsight while holding the B model fixed. This is an optimistic
 limit only for that direct adjustment. Reused dates cannot establish
 replication or exclude a listener effect.
+
+## After the planned scores
+
+Only eight turns had prior A activity. The linear positive adjustment
+could save nothing even in hindsight. Ask if the same is true of every
+nonnegative nondecreasing addition to the frozen B log odds, zero at
+zero A seconds. At each distinct positive duration compute the weighted
+sum of predicted probability minus outcome for all exposures at least
+that long. If all sums are nonnegative, any such addition has a
+nonnegative directional derivative at zero, since its increments at
+the thresholds are nonnegative. Convexity then gives a bound. If any
+sum is negative report the failure. Check scoring omissions without
+refitting. This is a post hoc property of these predictions only.
