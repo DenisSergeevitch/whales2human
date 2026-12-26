@@ -1,0 +1,15 @@
+LISTS THAT HOLD FOUR IN FIVE OF THE BUZZES MARKED BY A PERSON (T-2964)
+66 of 172 forecasts right, 21 tags
+  These lists, beside S01 and S02: 62 of 172 forecasts have a call beside them, 16 tags | right 33 (53%), in their calls 92% | difference -0.38 (-0.73 to -0.13) | each tag alike (7 tags) -0.41 (-0.72 to -0.05)
+  These lists, beside the raw sound: 87 of 172 forecasts have a call beside them, 15 tags | right 42 (48%), in their calls 98% | difference -0.49 (-0.81 to -0.29) | each tag alike (10 tags) -0.58 (-0.77 to -0.33)
+
+WRONG FORECASTS AFTER WHICH THE ROW IS QUICK AGAIN: 38. A missed click would look like that. Without them
+  The rest, beside S01 and S02: 69 of 215 forecasts have a call beside them, 21 tags | right 38 (55%), in their calls 93% | difference -0.38 (-0.69 to -0.12) | each tag alike (8 tags) -0.38 (-0.72 to -0.01)
+  The rest, beside the raw sound: 91 of 215 forecasts have a call beside them, 23 tags | right 47 (52%), in their calls 97% | difference -0.45 (-0.73 to -0.24) | each tag alike (9 tags) -0.58 (-0.79 to -0.25)
+
+WHERE THE FORECAST COMES, click at 10, 50 and 90%
+  hunting rows: 9, 33, 285
+  S01 and S02: 9, 10, 19
+  raw sound: 9, 14, 36
+
+HUNTING ROWS WITH A CALL IN RAW SOUND BESIDE THEM, forecast wrong: 64. Clicks that follow, middle 56. Middle of the next four gaps 134 ms (quarter to quarter 82 to 204)
