@@ -1,4 +1,7 @@
 # Reproduce the findings
+
+[T-3417 · AR40 coverage of BLE paired minutes](ble-cruise-track/README.md) · [Plan](ble-cruise-track/plan.md). GNSS covered 405/570 minutes. Three adjacent minutes in one pair qualified. Of 141 contrasts, 122 had coverage and none qualified.
+
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
 
