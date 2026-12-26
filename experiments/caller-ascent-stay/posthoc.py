@@ -1,7 +1,8 @@
 """POST HOC checks of 26 December 2026, written after an independent review of the result.
 
 Nothing here was planned and nothing here changes the frozen verdict. The frozen plan, scorer
-and output stay as they were. Units, features and fits come from score.py, unchanged.
+and output stay as they were. Section 6 (pooled piece of 061b), the unfinished dives in section 7 and
+section 10 were added after a second review the same day. Units, features and fits come from score.py, unchanged.
 
   python3 -I experiments/caller-ascent-stay/posthoc.py D > experiments/caller-ascent-stay/output-posthoc.txt
 
@@ -163,7 +164,7 @@ def main():
             if len(p) == 2:
                 lead[q["REC"]] = min(lead.get(q["REC"], 1e9), float(q["TsTo"]) - float(p[1]))
     print("\n6. Is the ascent annotated at all? Listed codas of any whale on the same tag, and annotated pieces (REC)")
-    print(f"  the number in REC is read as the second at which a piece starts: on {len(lead)} pieces it lies {min(lead.values()):.1f} to {max(lead.values()):.1f} s before the first coda")
+    print(f"  the number in REC is read as the second at which a piece starts: on {len(lead)} pieces it lies {min(lead.values()):.1f} to {max(lead.values()):.1f} s before the first coda; sw061b00 has no number and pools many bouts, so each bout is one piece there")
     for name, us in (("development", dev), ("later", later)):
         none = far = inside = c1 = 0
         for u in us:
@@ -172,7 +173,8 @@ def main():
             seg = {}
             for q in R:
                 p = q["REC"].split("_"); s = float(p[1]) if len(p) == 2 else float(q["TsTo"])
-                lo_, hi_ = seg.get(q["REC"], (s, s)); seg[q["REC"]] = (min(lo_, s), max(hi_, float(q["TsTo"])))
+                k = q["REC"] if len(p) == 2 else (q["REC"], q["Bout"])  # sw061b00 pools many bouts under one name
+                lo_, hi_ = seg.get(k, (s, s)); seg[k] = (min(lo_, s), max(hi_, float(q["TsTo"])))
             ok = any(a <= u["tU"] and u["tA"] <= b for a, b in seg.values()); inside += ok; c1 += ok and u["C"]
         print(f"  {name}: of {len(us)} returns {none} have no listed coda of any whale on the ascent, {far} none within 10 min either side; "
               f"in {inside} the whole ascent lies between the start of one REC piece and its last coda ({c1} of these with the cue)")
@@ -180,19 +182,22 @@ def main():
     print("\n7. Exclusions by set (plan rules 3 to 6)")
     ph = np.zeros(3, int); rec = {}
     for name, tags in (("development", K.DEV), ("later", K.LATER)):
-        tot = out = cens = cue_out = 0
+        tot = out = cens = cue_out = unf = cut = 0
         for t in sorted(tags):
             rec[t] = K.load_tag(S6, t); fs = rec[t]["fs"]; T = [float(q["TsTo"]) for q in rows[t]]; s0, s1 = min(T), max(T)
             own = [(float(q["TsTo"]), float(q["TsTo"]) + float(q["Duration"])) for q in rows[t] if q["Whale"].strip() == "1" and float(q["nClicks"]) >= 3]
             n = o = c = 0
             for t0, tF, tU, tA, stay, _, _ in dives(rec[t]["depth"], fs):
-                n += 1; bad = tU < s0 or tA > s1; o += bad; c += (not bad) and stay is None
+                n += 1; bad = tU < s0 or tA > s1; o += bad; unf += bad and stay is None; c += (not bad) and stay is None
                 cue_out += bad and any(s >= tU and e <= tA for s, e in own)
                 if not bad and stay is not None:
                     ph += [sum(t0 <= s < tF for s, _ in own), sum(tF <= s < tU for s, _ in own), sum(tU <= s <= tA for s, _ in own)]
+            z = np.flatnonzero(rec[t]["depth"] <= 10); last = rec[t]["depth"][z[-1] + 1:] if len(z) else rec[t]["depth"]
+            cut += len(last) >= 300 * fs and last.max() >= 100  # a deep dive still under way when the record or the tag ends
             tot += n; out += o; cens += c
             print(f"  {t}: {n} deep dives, {o} outside the annotated span ({s0:.0f} to {s1:.0f} s, {s1 - s0:.0f} s long), {c} censored, {n - o - c} used")
         print(f"  {name}: {tot} deep dives, {out} outside the span ({cue_out} of them with an own ascent coda), {cens} censored, {tot - out - cens} used")
+        print(f"  {name}: of those outside the span {unf} have no finished stay; {cut} more deep dives never came back to 10 m before the record or tag ended and are not counted above")
     print(f"  own codas in the used dives by start: {ph[0]} before the first 100 m, {ph[1]} between first and last 100 m, {ph[2]} on the ascent")
 
     print("\n8. The window of the cue")
@@ -219,6 +224,22 @@ def main():
     for p in (22, 35, 50, 65, 100):
         print(f"  a stay {p}% longer: {math.ceil((z * s / math.log(1 + p / 100)) ** 2)}")
     print(f"  with 30 returns: {100 * (math.exp(z * s / math.sqrt(30)) - 1):.0f}% longer or more; with 5: {100 * (math.exp(z * s / math.sqrt(5)) - 1):.0f}%")
+
+    print("\n10. Tags on which no coda is credited to the wearer (Whale = 1): their returns could not have the cue")
+    mute = {t for t in rows if not any(q["Whale"].strip() == "1" for q in rows[t])}
+    for t in sorted(mute):
+        w = [q["Whale"].strip() for q in rows[t]]; print(f"  {t}: {len(w)} listed codas, Whale " + ", ".join(f"{k} on {w.count(k)}" for k in sorted(set(w))))
+    lm = [u for u in later if u["tag"] not in mute]; dm = [u for u in dev if u["tag"] not in mute]
+    print(f"  returns left: development {len(dm)} of {len(dev)}, later {len(lm)} of {len(later)} on {len({u['date'] for u in lm})} dates, {sum(u['C'] for u in lm)} with the cue")
+    refit("later returns without these tags", dev, lm); ym = np.array([u["Y"] for u in lm])
+    m = K.models(dev, K.FEATS, "C"); _, a, b = K.score(lm, K.FEATS, "C", *m)
+    print(f"  gain {(1 - b.mean() / a.mean()) * 100:+.2f}% of the rival's error; development mean for every return {((ym - yd.mean()) ** 2).mean():.4f}")
+    none = far = 0
+    for u in lm:
+        t = np.array([float(q["TsTo"]) for q in rows[u["tag"]]])
+        none += not ((t >= u["tU"]) & (t <= u["tA"])).any(); far += not ((t >= u["tU"] - 600) & (t <= u["tA"] + 600)).any()
+    print(f"  {none} have no listed coda of any whale on the ascent, {far} none within 10 min either side")
+    print(f"  geometric mean stay without the cue {math.exp(np.mean([u['Y'] for u in lm if not u['C']])) / 60:.1f} min")
 
 
 if __name__ == "__main__":

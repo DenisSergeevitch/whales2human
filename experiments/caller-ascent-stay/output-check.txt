@@ -9,3 +9,5 @@ post hoc 26 December, 2 shared stays, 090a copies dropped: dev 35, coefficient +
 post hoc 26 December, corrected TagOnTime: dev 37, coefficient -0.0654 (SE 0.361), later MSE_R 0.5848, G -0.0067
 post hoc 26 December, corrected TagOnTime, 090b copies dropped: dev 35, coefficient +0.2297 (SE 0.356), later MSE_R 0.5076, G +0.0049
 post hoc 26 December, development mean for every later return: MSE 0.3480
+post hoc 26 December, without tags that have no wearer coda (133b), later 24 with cue 2: dev 37, coefficient -0.0415 (SE 0.356), later MSE_R 0.5658, G -0.0035
+post hoc 26 December, the same returns, development mean: MSE 0.3326

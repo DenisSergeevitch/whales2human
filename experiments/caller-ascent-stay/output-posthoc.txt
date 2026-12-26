@@ -65,8 +65,8 @@ POST HOC after review, 26 December 2026. Not planned. The frozen verdict (INCONC
   later, stay minus rival forecast in log units: placebo -0.36 (n=12), none -0.43 (n=17)
 
 6. Is the ascent annotated at all? Listed codas of any whale on the same tag, and annotated pieces (REC)
-  the number in REC is read as the second at which a piece starts: on 232 pieces it lies 0.6 to 100.5 s before the first coda
-  development: of 37 returns 26 have no listed coda of any whale on the ascent, 20 none within 10 min either side; in 8 the whole ascent lies between the start of one REC piece and its last coda (4 of these with the cue)
+  the number in REC is read as the second at which a piece starts: on 232 pieces it lies 0.6 to 100.5 s before the first coda; sw061b00 has no number and pools many bouts, so each bout is one piece there
+  development: of 37 returns 26 have no listed coda of any whale on the ascent, 20 none within 10 min either side; in 4 the whole ascent lies between the start of one REC piece and its last coda (2 of these with the cue)
   later: of 29 returns 24 have no listed coda of any whale on the ascent, 17 none within 10 min either side; in 0 the whole ascent lies between the start of one REC piece and its last coda (0 of these with the cue)
 
 7. Exclusions by set (plan rules 3 to 6)
@@ -84,6 +84,7 @@ POST HOC after review, 26 December 2026. Not planned. The frozen verdict (INCONC
   sw119a: 8 deep dives, 8 outside the annotated span (1976 to 4506 s, 2531 s long), 0 censored, 0 used
   sw119b: 7 deep dives, 7 outside the annotated span (106 to 2636 s, 2530 s long), 0 censored, 0 used
   development: 84 deep dives, 47 outside the span (0 of them with an own ascent coda), 0 censored, 37 used
+  development: of those outside the span 3 have no finished stay; 10 more deep dives never came back to 10 m before the record or tag ended and are not counted above
   sw091a: 8 deep dives, 5 outside the annotated span (6775 to 15198 s, 8423 s long), 0 censored, 3 used
   sw091b: 6 deep dives, 0 outside the annotated span (5865 to 28270 s, 22405 s long), 0 censored, 6 used
   sw097a: 6 deep dives, 6 outside the annotated span (485 to 689 s, 203 s long), 0 censored, 0 used
@@ -95,6 +96,7 @@ POST HOC after review, 26 December 2026. Not planned. The frozen verdict (INCONC
   sw133b: 5 deep dives, 0 outside the annotated span (2450 to 16282 s, 13832 s long), 0 censored, 5 used
   sw134a: 3 deep dives, 3 outside the annotated span (14 to 472 s, 458 s long), 0 censored, 0 used
   later: 50 deep dives, 21 outside the span (0 of them with an own ascent coda), 0 censored, 29 used
+  later: of those outside the span 2 have no finished stay; 7 more deep dives never came back to 10 m before the record or tag ended and are not counted above
   own codas in the used dives by start: 128 before the first 100 m, 330 between first and last 100 m, 58 on the ascent
 
 8. The window of the cue
@@ -112,3 +114,11 @@ POST HOC after review, 26 December 2026. Not planned. The frozen verdict (INCONC
   a stay 65% longer: 17
   a stay 100% longer: 9
   with 30 returns: 44% longer or more; with 5: 146%
+
+10. Tags on which no coda is credited to the wearer (Whale = 1): their returns could not have the cue
+  sw133b: 157 listed codas, Whale 2 on 110, 3 on 47
+  returns left: development 37 of 37, later 24 of 29 on 4 dates, 2 with the cue
+  later returns without these tags: dev 37 later 24  coef -0.0415  MSE_R 0.5658  MSE_RC 0.5678  G -0.0035  boot of MSE_R-MSE_RC -0.0045 to +0.0026
+  gain -0.35% of the rival's error; development mean for every return 0.3326
+  20 have no listed coda of any whale on the ascent, 15 none within 10 min either side
+  geometric mean stay without the cue 13.3 min

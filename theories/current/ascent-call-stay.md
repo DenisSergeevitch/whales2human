@@ -1,6 +1,6 @@
 # Does a call on the way up say how long the caller stays up?
 
-**It could not be tested: on the later dates only 2 of 29 returns from a deep dive had a listed coda of the whale's own on the way up.** The plan needed at least 5. The other 27 are not known to be silent: on 24 of the 29 ways up the table lists no coda of any whale. The development dates do not tell the direction either (coefficient −0.04 on the log stay, 95% −0.77 to +0.69). **Verdict by the frozen rule: inconclusive. Stage 3 `held` is not passed and the progress bar does not move.**
+**It could not be tested: on the later dates only 2 of 29 returns from a deep dive had a listed coda of the whale's own on the way up.** The plan needed at least 5. The other 27 are not known to be silent: on 24 of the 29 ways up the table lists no coda of any whale, and five returns are from a tag (133b) on which no coda is credited to its wearer. The development dates do not tell the direction either (coefficient −0.04 on the log stay, 95% −0.77 to +0.69). **Verdict by the frozen rule: inconclusive. Stage 3 `held` is not passed and the progress bar does not move.**
 
 *Corrected 26 December 2026 after an independent review. Replaced: "The rule had already failed on the development dates. There, a coda on the ascent went with a slightly shorter stay". That sign rested on two stays that two tagged whales shared, each counted twice. All replaced claims are listed [below](#corrections-26-december-2026).*
 
@@ -14,6 +14,7 @@ When a tagged sperm whale comes back from a deep dive, it stays near the surface
 
 - [T-1577](next-move.md) (13 tags, six dates): after a listed coda, the whale's own included, a whale seldom started a deep dive within the minute. Its cue falls anywhere in the rest, and its outcome is the next departure. It says that whales in a calling bout "may simply not be about to dive".
 - [T-1593](../failed/next-move-again.md) (nine other tags, seven dates): not repeated, for lack of codas. It advises counting the moments with the cue before planning. We did not do that, and our test failed for the same reason.
+- [T-2139](../failed/coda-then-stays.md) (seven Azores tags of 2010, with the rule set on 22 Dominica tags) is the only one limited to the caller's **own** codas. After an own coda at the surface 1 departure came within four minutes, 3.95 expected, p .08, not held.
 - [T-1502](../failed/leaving-or-hearing.md) (38 dives, five dates): codas credited to the wearer lean 8 to 2 to the way down against the way up (p = .11, not shown). So few codas on the way up were a known risk.
 
 Every return scored here is from a date that T-1577 or T-1593 used. New here are the cue, a coda *before* the stay begins, and the outcome, the length of the whole stay. This is another look at the same recordings, not a new sample.
@@ -31,7 +32,7 @@ Every return scored here is from a date that T-1577 or T-1593 used. New here are
 | Development | 84 | 47 | 0 | 37 | 6 | 6 |
 | Later | 50 | 21 | 0 | 29 | 2 | 4 |
 
-None of the 68 dives left out had an own coda on the way up (counted post hoc, by tag in the [output](../../experiments/caller-ascent-stay/output-posthoc.txt)). Tags with no return used: 078a, 106b, 114a, 119a, 119b (development), 097a, 115b, 134a (later).
+The table counts dives with a return to 10 m. Another 17 were still under way when the record or the tag ended. Of the 68 left out none had an own coda on the way up, and 5 have no finished stay (counted post hoc, by tag in the [output](../../experiments/caller-ascent-stay/output-posthoc.txt)). Tags with no return used: 078a, 106b, 114a, 119a, 119b (development), 097a, 115b, 134a (later).
 
 ## Result
 
@@ -66,10 +67,11 @@ Tags 090a and 090b list the same codas 1,449.7 s apart. On that clock their wear
 
 ## What this cannot say
 
-- **Silence is not shown.** On 24 of the 29 later ways up the table lists no coda of any whale, and on 17 none within ten minutes either side (development 26 and 20 of 37). No later way up lies whole inside one annotated piece of S19A, from its start (read from the `REC` name) to its last coda, against 8 of 37 on development. [T-1512](covered-calls.md) found that away from listed calls an empty table says nothing, at any depth, and [T-1487](deaf-surface.md) that whole exchanges are missing while a tagged whale is at the surface. So "no cue" means "none listed".
+- **Five later returns could not have the cue.** None of the 157 codas listed on 133b is credited to its wearer: `Focal` is empty and `Whale` is 2 or 3 in every row, as [SOURCES.md](../../SOURCES.md#s19a-retagged-deployment) already records. The plan did not exclude this tag. Without it 2 of 24 later returns have the cue, the rival's error is 0.566 against 0.333 for a constant forecast, and the gain is −0.35% (post hoc). The support rule still fails, so the verdict is the same.
+- **Silence is not shown.** On 24 of the 29 later ways up the table lists no coda of any whale, and on 17 none within ten minutes either side (development 26 and 20 of 37). No later way up lies whole inside one annotated piece of S19A, from its start (read from the `REC` name) to its last coda, against 4 of 37 on development. [T-1512](covered-calls.md) found that away from listed calls an empty table says nothing, at any depth, and [T-1487](deaf-surface.md) that whole exchanges are missing while a tagged whale is at the surface. So "no cue" means "none listed".
 - **The gain cannot be read, because the rival is worse than no model.** Its later mean squared error is 0.642. Forecasting the development mean for every return gives 0.348. On 091a, 100b and 133b it forecasts 32 to 50 minutes for 11 returns. Eight of them stayed 10 to 19 minutes, the others 28.2, 49.5 and 160.9. We did not test why it fails.
 - **The time of day is wrong by an hour on 18 of the 66 returns, and missing on 6.** [T-2023](dive-order.md) says to add an hour to `TagOnTime` on 091a, 091b, 097a, 100a and 100b, and [#345](https://github.com/DenisSergeevitch/whales2human/pull/345) and [#979](https://github.com/DenisSergeevitch/whales2human/pull/979) had shown the same for 078a and 090b. T-2023 also gives the missing start of 133a. The scorer used the times as listed. With the corrected hours the coefficient is −0.07, the rival's error 0.585 and the gain −0.7% (post hoc). With the shared stays counted once as well, 090a kept, they are +0.23, 0.508 and +0.5%. None of these versions reaches the 3% of P2 (highest +1.0%), and all have the same 2 later returns with the cue.
-- **The dates are not unseen.** The later dates are [already scored](../../experiments/README.md#which-recordings-count), and 103a was used before for other outcomes. They were not used to choose this rule, but even a pass would not have counted as `held` without the maintainer's say. No public coda table with the caller's depth exists outside these 14 dates ([last-buzz plan](../../experiments/last-buzz-plan.md), [calling-together](../failed/calling-together.md)).
+- **The dates are not unseen.** The later dates are [already scored](../../experiments/README.md#which-recordings-count), and 103a was used before for other outcomes. They were not used to choose this rule, but even a pass would not have counted as `held` without the maintainer's say. Outside these 14 dates the only public record we know with the caller's depth and its own codas is a drawing of seven Azores whales ([S300Z](../../SOURCES.md#s300z-azores-overlap-and-short-depth-bins)), read to about one minute and 15 m and already used by T-2139 and [T-2152](../failed/coda-then-hunt.md).
 - **What the author knew.** The cue comes from the literature and was fixed before any ascent or stay was computed for this question. But the same owner had already worked with the depth and the wearers' codas of these tags in [W02 / #876](../../discoveries/dive.md), [T-877](depth-credit.md), [T-1590](surface-opening.md) and [W02 at every coda](../failed/w02-every-coda.md). The cutoffs (10, 30 and 100 m, 300 s, 5-sample median) also come from earlier work on these records. Plan, scorer and result were committed at 22:47, 22:49 and 22:52 on one evening and not pushed in between, so the order rests on local commit times.
 - **Dependence.** Later returns of two tags can be close in time but are not the same stay. 133a at 3,069 s and 133b at 2,962 s came up within 2 s of each other and stayed 10.2 and 28.2 minutes. Two pairs of returns of 091a and 091b lie 4 and 8 minutes apart. Whole dates were resampled, but there are only four. Of the 6 development returns with the cue 4 come from 061b.
 - **The placebo** made later forecasts worse. Its own link with the later stays is not determined (−0.22, 95% −0.85 to +0.40, fitted on those dates).
@@ -82,7 +84,7 @@ In the dives used, 128 own codas start before the whale first reaches 100 m, 330
 
 ## Next test
 
-Tags with caller-attributed codas, the caller's depth and documented annotation of whole ascents, on dates nobody has scored. How many are needed depends on the effect. With the spread of the development stays (0.72 log units), 80% power at two-sided 5%, independent returns and many more without the cue, it takes **103 returns with the cue to see a stay 22% longer, 46 for 35% and 17 for 65%**. The plan's minimum of 5 had no such calculation behind it: five would show only a stay about two and a half times as long. All 14 dates together gave 8. Count the returns with the cue from the coda table before writing a plan.
+Tags with caller-attributed codas, the caller's depth and documented annotation of whole ascents, on dates nobody has scored. The Azores drawing is the one candidate we know. A way up from 100 m takes 49 to 197 s here, one to three of its columns, and we did not check whether it can answer this question. How many are needed depends on the effect. With the spread of the development stays (0.72 log units), 80% power at two-sided 5%, independent returns and many more without the cue, it takes **103 returns with the cue to see a stay 22% longer, 46 for 35% and 17 for 65%**. The plan's minimum of 5 had no such calculation behind it: five would show only a stay about two and a half times as long. All 14 dates together gave 8. Count the returns with the cue from the coda table before writing a plan.
 
 ## Other close work
 
@@ -90,7 +92,7 @@ Tags with caller-attributed codas, the caller's depth and documented annotation 
 
 ## Corrections, 26 December 2026
 
-After a second review by a separate agent with its own programs. Verdict, plan, scorer and its output are unchanged.
+After reviews by two separate agents with their own programs. Verdict, plan, scorer and its output are unchanged.
 
 | Replaced | Why |
 | --- | --- |
@@ -103,7 +105,9 @@ After a second review by a separate agent with its own programs. Verdict, plan, 
 | "About 30 returns with an ascent coda would be needed" | No calculation was behind it. 30 would show only a stay 44% longer or more |
 | "The cue was chosen from the literature before any data were opened" | Not for these tags, see "What the author knew" |
 | The stay "grows with how deep and long the dive was" (also in the plan), credited to T-1862 | T-1862 found no growth with length at a given depth |
-| Watwood and others 2006 as support for the cue (also in the plan) | The paper does not mention codas |
+| Watwood and others 2006 as support for the cue (also in the plan) | The word "coda" does not occur in the paper (text search of the full PDF, 26 December 2026) |
+| "No public coda table with the caller's depth exists outside these 14 dates" (also in the plan) | It left out the Azores drawing that T-2139 and T-2152 read |
+| 8 of 37 development ways up inside one annotated piece (first version of 26 December) | `sw061b00` pools 37 bouts under one name. By bout it is 4 |
 | Annotated stretches under 15 minutes "cannot hold a whole ascent" | Four of the five (187 to 776 s) could. No way up of these tags lies whole inside them |
 | Gains in percent beside limits in squared error | Both now as shares of the rival's error |
 

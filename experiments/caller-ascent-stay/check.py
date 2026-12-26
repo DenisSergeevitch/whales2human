@@ -4,7 +4,7 @@ python3 -I experiments/caller-ascent-stay/check.py D
 Recomputes: eligible stays and cue counts per set, the support rule, the development
 coefficient of the cue (P1), and the later MSE gain G, from the source files.
 Post hoc, 26 December 2026: the support rule now also tests the number of dates (it left that
-part out), and the last lines recount three numbers of posthoc.py. Earlier lines print as before.
+part out), and the last lines recount eight results of posthoc.py. Earlier lines print as before.
 """
 import math, os, sys
 import numpy as np
@@ -138,6 +138,10 @@ def main():
     report("corrected TagOnTime", reclock(dev), reclock(lat))
     report("corrected TagOnTime, 090b copies dropped", reclock(dev).drop(ib), reclock(lat))
     print(f"post hoc 26 December, development mean for every later return: MSE {((lat.Y - dev.Y.mean()) ** 2).mean():.4f}")
+    own = S[S.Whale == 1].groupby("Tag").size(); silent = [t for t in DEV + LATER if "sw" + t not in own.index]
+    l2 = lat[~lat.tag.isin(silent)]
+    report(f"without tags that have no wearer coda ({' '.join(silent)}), later {len(l2)} with cue {int(l2.C.sum())}", dev, l2)
+    print(f"post hoc 26 December, the same returns, development mean: MSE {((l2.Y - dev.Y.mean()) ** 2).mean():.4f}")
 
 
 if __name__ == "__main__":
