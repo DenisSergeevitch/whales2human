@@ -60569,3 +60569,21 @@ python3 experiments/adeon/hatteras-from-sound/check.py
 
 It makes the pairs again from our tracks, sets them beside the table of T-1976 and prints the numbers posted on [#2969](https://github.com/DenisSergeevitch/whales2human/pull/2969) beside the new ones. Expect **ALL AGREE: 36 of 36 posted lines**.
 
+## Cross-ocean small-integer rhythm-ratio quantization
+
+Pre-registered plan: [`experiments/rhythm-ratio-quantization/plan.md`](rhythm-ratio-quantization/plan.md) (frozen in `73216c615`). Report: [`theories/failed/rhythm-ratio-quantization.md`](../theories/failed/rhythm-ratio-quantization.md) · [experiment report](rhythm-ratio-quantization/report.md) · [`results.json`](rhythm-ratio-quantization/results.json).
+
+Python 3.11+, standard library only. Place the five verified CSVs (`S02`, `S782M`, `S01`, `S03`, `S19A`) under `$INPUTS_DIR` outside the repository. Both scripts verify exact SHA-256 checksums before scoring; `check.py` has zero imports from `score.py`.
+
+```sh
+python3 -I experiments/rhythm-ratio-quantization/score.py \
+  --inputs-dir "$INPUTS_DIR" \
+  --out experiments/rhythm-ratio-quantization/results.json
+python3 -I experiments/rhythm-ratio-quantization/check.py \
+  --inputs-dir "$INPUTS_DIR" \
+  --results experiments/rhythm-ratio-quantization/results.json
+```
+
+Expect `VERDICT: ISOCHRONY_ONLY (H1 pass 4/5: ['S02', 'S782M', 'S01', 'S19A']; H2 pass 0/5: [])` and `CHECK PASS: 5/5 datasets verified exactly`.
+
+
