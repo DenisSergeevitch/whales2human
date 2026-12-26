@@ -66,7 +66,7 @@ def evaluate(directory, driver):
     assert seen == {(r, i) for r in range(4, 7) for i in range(31)}
     for (scope, layout, method), c in records.items():
         assert c["scenes"] == (93 if scope == "all" else 31)
-        yield dict(run=scope, layout=layout, contrast=method, cutoff_s=cuts[method], **c)
+        yield dict(run=scope, layout=layout, contrast=method, cutoff_s=format(cuts[method],".9g"), **c)
     for (scope, layout, contrast), c in paired.items():
         assert sum(c.values()) == 5*(93 if scope == "all" else 31)
         yield dict(run=scope, layout=layout, contrast=contrast, **c)
