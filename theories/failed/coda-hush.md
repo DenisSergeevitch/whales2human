@@ -109,3 +109,5 @@ About half of a planted reaction arrives in the score, because some of these wha
 
 **Retire** the forecast that a hunting whale interrupts its clicking after another whale's coda, for reactions of about one listener in five or more within range of such an array.
 What remains is a small or a close-range reaction. It needs two tags with audio on one clock: score the same pause only for codas that the listener's own tag received, split by received level. A hush should grow with loudness. A shared habit should not.
+
+[Phase follow-up, #2999](../current/coda-search-phase.md). Reuse of four Hawaiian encounters with a shorter phase measurement left no matched apparent interruption with interpretable returns. Both clean unmatched returns fit their own earlier clock more closely than the second coda click's clock.

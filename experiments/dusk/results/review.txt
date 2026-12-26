@@ -1,0 +1,11 @@
+EVENING, shallow: against before | against later | against both
+  all pieces                 +0% (-6 to +7) | -10% (-16 to -3) | -5% (-10 to +0) 1156 evenings
+  fewer than 10 high clicks  -5% (-13 to +5) | -12% (-20 to -2) | -8% (-15 to -1) 982 evenings
+  fewer than 5               -7% (-15 to +3) | -12% (-21 to -2) | -10% (-17 to -2) 943 evenings
+  a sperm whale by the rule: in 59% of pieces with 10 high clicks or more, in 24% of the others
+DAWN AND DUSK, middle against both sides; dawn offsets [-2.1, -1.5, -0.6, -0.45, -0.3, -0.15, 0.75, 1.35]
+  S3, 712 m            dawn -35% (-44 to -26), dusk -10% (-20 to +0), dawn minus dusk -25 points (-38 to -11)
+  S9, 1,067 m          dawn -25% (-37 to -12), dusk -4% (-14 to +8), dawn minus dusk -21 points (-38 to -4)
+  S3 and S9 together   dawn -30% (-38 to -22), dusk -7% (-14 to +1), dawn minus dusk -23 points (-34 to -12)
+  S6, 685 m            dawn -16% (-25 to -7), dusk -3% (-10 to +3), dawn minus dusk -12 points (-23 to -2)
+  1,375 m and more     dawn -9% (-14 to -5), dusk +5% (+1 to +10), dawn minus dusk -15 points (-22 to -8)
