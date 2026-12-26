@@ -42660,6 +42660,73 @@ Expect **A +0.15 (+0.08 to +0.21)**, **B +0.12 (+0.05 to +0.19)**, **C +0.06 (+0
 
 [Page](../theories/failed/newcomer-pace.md) · [plan](newcomers-gulf/plan.md) · [commands](newcomers-gulf/README.md). Three minutes with numpy, from the tables of the section above. Expect **-0.020 (-0.069 to +0.015)** with every newcomer alike and "NOT SHOWN, taking over 10% excluded" ([output](newcomers-gulf/test.txt)).
 
+## The course of a newcomer
+
+[Page](../discoveries/newcomer-course.md), [plan](newcomer-course/plan.md). Whether whales that hunt already foretell where the next one swims, before its first click. From tables, no sound, Python 3.11 with numpy:
+
+```sh
+cd experiments/newcomer-course
+python3 newcomer_course.py test
+python3 newcomer_course.py explore
+python3 newcomer_course.py count
+python3 after.py
+```
+
+The first command is the planned score, ten seconds. Expect `1. all newcomers` with +0.94 (+0.76 to +1.28), `2. hunters 200 m deeper` with +0.85 (+0.73 to +1.12), and `1. HOLDS · 2. HOLDS` ([output](newcomer-course/test.txt)). What follows "no vote" had none. `explore` is the season on which the method was chosen ([output](newcomer-course/explore.txt)), `count` the numbers known before the score ([output](newcomer-course/count.txt)). `python3 newcomer_course.py worlds` makes newcomers with a known slope, half a minute on four cores ([output](newcomer-course/worlds.txt)). `after.py` came after the score ([output](newcomer-course/after.txt)), and so did `encounters.py`, which repeats both tests with whole encounters in the place of days ([output](newcomer-course/encounters.txt)), and `flagged.py`, which leaves out the days of other animals, five minutes ([output](newcomer-course/flagged.txt)). After the score we also corrected how many separate times the program prints for a part of the newcomers. No slope, interval or p changed. `python3 figure.py newcomer-course.png` needs matplotlib.
+
+**Does it swim towards them?** [Second plan](newcomer-course/plan-join.md), same table:
+
+```sh
+python3 join.py test
+python3 join.py explore
+python3 join.py count
+python3 join.py worlds
+python3 after-join.py
+```
+
+**At seven other places?** [Third plan](newcomer-course/plan-elsewhere.md), from our tables of bearings in `aeon` and `adeon` and [one of Blake Escarpment](newcomer-course/blake-bearings.csv.gz):
+
+```sh
+python3 elsewhere.py test
+python3 elsewhere.py explore
+python3 elsewhere.py count
+python3 elsewhere.py worlds
+python3 after-elsewhere.py angles
+python3 after-elsewhere.py turning
+python3 after-elsewhere.py doubtful
+```
+
+Expect `THE TEST` with +0.33 (+0.12 to +0.53), p 0.0020, and `HOLDS`, one minute ([output](newcomer-course/test-elsewhere.txt)). `explore` is Blake Escarpment, where the settings were chosen ([output](newcomer-course/explore-elsewhere.txt)), then the [counts](newcomer-course/count-elsewhere.txt) and [made-up whales](newcomer-course/worlds-elsewhere.txt). `angles`, `turning` and `doubtful` came after the score. `python3 after-elsewhere.py truth ble384.pkl` needs the tracks of [`adeon/scan.py`](adeon/scan.py) ([output of all four](newcomer-course/after-elsewhere.txt)).
+
+**Could the recorders turn there?** [Fourth](newcomer-course/plan-turns.md) and [fifth plan](newcomer-course/plan-turns-on.md), with `stretches.csv` of [#3294](https://github.com/DenisSergeevitch/whales2human/pull/3294):
+
+```sh
+curl -fL https://raw.githubusercontent.com/sergey-nechaev/whales2human/6b429cd3216/experiments/recorder-turns/stretches.csv -o stretches.csv
+sha256sum stretches.csv   # 3bd865f70509ad5f6f16506e7b2e662a891c42c1008f449db21848b9c2c26a9f
+python3 turns.py score stretches.csv
+python3 turns_on.py score stretches.csv
+python3 after-turns.py
+python3 turns_on.py after stretches.csv
+```
+
+Expect `A TURN STAYS POSSIBLE` from the first, five minutes ([output](newcomer-course/test-turns.txt), [counts before the score](newcomer-course/count-turns.txt)), and `A TURN ALONE DOES NOT MAKE IT` from the second, ten minutes on three cores ([output](newcomer-course/test-turns-on.txt), [counts](newcomer-course/count-turns-on.txt)). The other two came after the scores ([way and turn](newcomer-course/after-turns.txt), [other choices of ships](newcomer-course/after-turns-on.txt)). The fifth plan says 8 pairs of stretches at Virginia canyons, there are 7 after all rules. [ship_drift.py](newcomer-course/ship_drift.py) makes the table of #3294 again from the tables of #3158 ([output](newcomer-course/ship-drift-check.txt)). [still.py](newcomer-course/still.py) asks whales heard at the same time how much a recorder can turn at most (`python3 still.py score entrance`, one minute, [output](newcomer-course/still.txt)). At Savannah Deep and Wilmington there are too few pairs to tell, seen [with the answer hidden](newcomer-course/still-power.txt), so we did not look. [allowed.py](newcomer-course/allowed.py) says what such turns would do ([output](newcomer-course/allowed.txt)). 
+
+**Ships in the Gulf of Maine,** the sixth [plan](newcomer-course/plan-ships-gulf.md). The tables of @lemonleks are at commit [5c83ea746e](https://github.com/lemonleks/whales2human/tree/5c83ea746e/experiments/whale-minutes/gulf). Put `ships-heard.csv.gz`, `ships-passed.csv.gz` and `recorders.csv` of `gulf/` and of `gulf/all/` into two folders. Half an hour for each score:
+
+```sh
+python3 ship_drift.py FOLDER plan.csv && python3 ships_gulf.py score plan.csv
+python3 ship_drift.py FOLDER/all more.csv && python3 ships_gulf.py score more.csv
+python3 one_passage.py more.csv
+python3 family.py times; python3 family.py; python3 family.py 30; python3 family.py 90 half
+python3 lasting.py more.csv
+```
+
+Expect `NO VERDICT, TOO FEW SHIPS` and `A TURN STAYS POSSIBLE` from the first ([output](newcomer-course/test-ships-gulf.txt)), and twice `A TURN STAYS POSSIBLE` from the second ([output](newcomer-course/test-ships-gulf-more.txt)). [family.py](newcomer-course/family.py) puts 108 kinds of turns into the entrance and into the Gulf, 25 minutes each ([output](newcomer-course/family.txt), [close pairs](newcomer-course/family30.txt), [half opposite](newcomer-course/familyhalf.txt), [times](newcomer-course/family-times.txt)). [lasting.py](newcomer-course/lasting.py) gives the hidden ones to the new whales ([output](newcomer-course/lasting.txt)).
+
+Expect -0.06 m/s (-0.23 to +0.08) to the middle of the hunters, -0.07 (-0.25 to +0.08) to the nearest one, and `GOING TO THE HUNTERS AT 0.30 m/s OR MORE IS RULED OUT` ([output](newcomer-course/test-join.txt)). The others make [explore-join.txt](newcomer-course/explore-join.txt), [count-join.txt](newcomer-course/count-join.txt), [worlds-join.txt](newcomer-course/worlds-join.txt) and, after the score, [after-join.txt](newcomer-course/after-join.txt).
+
+[`whales.csv`](newcomer-course/whales.csv) has one row for each newcomer and for each window of two minutes of a hunter before the newcomer's first click: speeds along and across the line of sight with their errors, bearing, distance, depth. `python3 newcomer_course.py table OUT.csv TRACKS.pkl` makes it, and `python3 after.py table TRACKS.pkl` makes [`context.csv`](newcomer-course/context.csv), from the tracks of [`adeon/scan.py`](adeon/scan.py) after `echo_check.py`, for the lander that tilted with the verticals of [#2968](https://github.com/DenisSergeevitch/whales2human/pull/2968).
+
 ## May deadline
 
 [T-558](../theories/failed/may-deadline.md) searches the waveform for
@@ -47279,6 +47346,28 @@ python3 -I experiments/track-persistence/recount.py experiments/track-persistenc
 ```
 
 Expect `none 3 157 92 68 28` first and `Checked 4,000 rows and the reported intervals.` last. The three pages give the full replay from the click tables.
+
+## T-3213 Calls of any rhythm at Blake Escarpment
+
+[Plan](blake-calls/plan.md) · [program](blake-calls/calls.py) · recorded [open part](blake-calls/open.txt), [score](blake-calls/test.txt), [after the score](blake-calls/after.txt), [the same with other clicks beside a row](blake-calls/company.txt) · rows of the [open part](blake-calls/open.csv), the [test part](blake-calls/test.csv) and [with company](blake-calls/company.csv), those of 2018 [apart](blake-calls/company-open.csv) · [calls that do not end late](blake-calls/others.csv) · [what the program said on the way](blake-calls/found.txt) · [result](../theories/current/blake-calls.md).
+
+**From the tables here**, some seconds, with numpy and scipy. `DominicaCodas.csv` is that of [S01](../SOURCES.md#s01-dominica-dialogues), `pacific_coda_data.csv` that of [S02](../SOURCES.md#s02-pacific-codas), `KNOWN.csv` is `experiments/coda-listeners/blake-codas.csv` of [#3099](https://github.com/DenisSergeevitch/whales2human/pull/3099).
+
+```sh
+cd experiments/blake-calls
+python3 calls.py score test.csv DominicaCodas.csv | diff - test.txt && echo the same
+python3 calls.py score company.csv DominicaCodas.csv | diff - company.txt && echo the same
+python3 after.py DominicaCodas.csv pacific_coda_data.csv KNOWN.csv | diff - after.txt && echo the same
+python3 figure.py DominicaCodas.csv pacific_coda_data.csv calls.svg
+```
+
+**From the sound.** `KEPT` is the folder with the clicks of all recordings that `hear.py` of [#3099](https://github.com/DenisSergeevitch/whales2human/pull/3099) makes from the archive, `LISTS` are its lists of files. Some minutes for the search, a quarter of an hour for the pulses.
+
+```sh
+python3 calls.py find FOUND.csv 1 20190101 20201231 KEPT
+python3 calls.py pulses FOUND.csv LISTS test.csv 1
+python3 calls.py company FOUND2.csv 1 20190101 20201231 KEPT     # after the score
+```
 
 ## Side by side, the 4 ms limit
 
