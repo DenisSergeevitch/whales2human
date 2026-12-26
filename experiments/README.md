@@ -17825,9 +17825,14 @@ The independent reader checks the matched lines and all nine log
 probabilities per return in both runs within .00001. Lines beginning
 with `post` are separate diagnostics outside that solver check.
 
+## Neighbouring waits
+
+[Adjacent waits and the two real ends, T-2919](neighbouring-waits/README.md#replay) · [Result](../theories/current/neighbouring-waits.md) · [Mirror and coverage](neighbouring-waits/README.md#which-end-is-being-tested)
+
 ## State before joining
 
 [T02 · #1810](../theories/failed/earlier-state.md) · [Plan](before-joining/plan.md).
+
 Use Python 3.11+ with NumPy and SciPy (tested on 3.14.6, 2.5.5 and 1.18.1).
 Outside the checkout put [S19A](../SOURCES.md#s19a-retagged-deployment) and
 [S01](../SOURCES.md#s01-dominica-dialogues) in the two [manifest paths](wearer-join.sha256)
@@ -17903,6 +17908,10 @@ Expect 959 starts, 91/73 exposed, no overlap with the masking probes, 73 travel 
 ## T-2996 · Four seconds into a pause
 
 [Result](../theories/failed/four-second-return.md) · [Five replays, inputs and plans](four-second-return/README.md). A previous overlap missed the one-second forecast gate. Test whether a decision could have been issued without a later cluster mark.
+
+## T-2992 · The last second of a long wait in May
+
+[Question and result](../theories/current/may-long-gaps.md) · [Plans, versions and commands](may-long-gaps/README.md). Compare 238 and 84 matched pairs, check every return, then locate unlisted May candidates from the sound.
 
 ## T-865 lead placebo for wearer joining
 
@@ -43208,6 +43217,28 @@ python3 -IB experiments/coda_1196_sources.py "$CLALL" "$FORAGING"
 
 Expect 59,587 and 128,584 Gulf rows, 258 NPZ and 10 CSV entries and 3,686 and 336 buzz rows. Inspect the named fields for cross-tag arrivals. For other candidates the report links the source descriptions for manual eligibility checks. No individual records are redistributed.
 
+## How far away is the whale
+
+[Page](../theories/current/measured-whales.md) · [Plan](measured-whales/plan.md) · Output: [the four rules](measured-whales/count.txt), [a second program](measured-whales/recount.txt), [the practice day](measured-whales/practice/count.txt) · Asked after the count: [the doubles among the judge's whales](measured-whales/doubles.txt), [the way of every whale by arrival times](measured-whales/after.txt), [one depth at two microphones, and the program with other numbers](measured-whales/depth.txt) · Tables: [every whale](measured-whales/every_whale.csv), [every line of echoes](measured-whales/minutes.csv), [every click](measured-whales/clicks.csv), [the places of the judge](measured-whales/places.csv), [depth and distance of four whales over 20 minutes](measured-whales/depth.csv), [37 recordings with size and SHA-256](measured-whales/recordings.csv)
+
+**The counts need no sound,** only the tables here, Python 3.10 or later, NumPy and SciPy, and Matplotlib and Pillow for the pictures. All but `after.py` take some seconds, `after.py` two to three minutes. `recount.py` needs plain Python alone. The programs write their tables (`every_whale.csv`, `after.csv`, `depth.csv`) into the folder again.
+
+```sh
+D=$(mktemp -d); cd experiments/measured-whales
+python3 count.py > "$D/count.txt"
+python3 recount.py > "$D/recount.txt"
+python3 doubles.py > "$D/doubles.txt"
+python3 after.py > "$D/after.txt"
+python3 depth.py > "$D/depth.txt"
+python3 figure.py distances "$D/distances.png"
+python3 figure.py depths "$D/depths.png"
+for f in "$D"/*; do cmp "$f" "$(basename "$f")" && echo "$(basename "$f") is the same"; done; git status --short .
+```
+
+Expect [count.txt](measured-whales/count.txt): rules 1 to 3 "TOO FEW" with 6 (3 to 18) in 100, rule 4 "NOT HELD" with 1,510 of 2,210 clicks. `git status` should list nothing. The pictures can differ by the fonts of your machine.
+
+**From the sound:** download the files of [recordings.csv](measured-whales/recordings.csv) from the [archive](../SOURCES.md#smonaco-bahamas-workshop-recordings), the test day into one folder and the practice day into another. `python3 count.py hear FOLDER` writes the tables of the test again in about a minute, `python3 after.py pulses TEST_FOLDER PRACTICE_FOLDER` those behind the changes. The commands of the practice stand at the end of the plan.
+
 ## Last ascent
 
 [T-531](../theories/current/last-ascent.md) checks a possible coverage
@@ -57853,6 +57884,22 @@ python3 -I $E/porpoises.py $DATA $RULES 2017 thin 100 3
 ```
 
 Expect `PLANNED T-2757, a ship comes, hours +1 to +4: fewer, perhaps hidden. scored 634, weeks 43. missing +0.165 (+0.022 to +0.274)` for 2017 and `no. scored 1278, weeks 102. missing -0.037 (-0.117 to +0.047)` for 2018 and 2019. The scores and checks take a few minutes, each long line 10 to 60 minutes. Fixed seeds, no manual step.
+
+## T-2988 Climb after a stop
+
+[Result](../theories/failed/climb-after-stop.md) · [plan](climb-after-stop/plan.md) · [program](climb-after-stop/climb_after_stop.py), [blind design run](climb-after-stop/design.txt), [score](climb-after-stop/output.txt), [numbers](climb-after-stop/results.json), [by encounter](climb-after-stop/encounters.csv) · [second count](climb-after-stop/recount.py), [output](climb-after-stop/recount.txt) · [checks after the score](climb-after-stop/after_score.py), [output](climb-after-stop/after-score.txt). Python 3, standard library only.
+
+Nine tables of [SADEON](../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) that are checked in under `experiments/adeon/`. No audio, no download, no manual step. The programs stop if a table differs from the checksums of the plan.
+
+```sh
+E=experiments/climb-after-stop
+python3 -I $E/climb_after_stop.py design
+python3 -I $E/climb_after_stop.py score
+python3 -I $E/recount.py
+python3 -I $E/after_score.py
+```
+
+Expect `all checks: PASS` and `nothing planted: CONFIRMED 0, REFUTED 20, INCONCLUSIVE 0` in the design run, `+3.500 m (95% -1.030 to +7.336)` and `Verdict by the frozen rule: REFUTED` in the score, and `167 of 167 numbers agree with results.json` with `PASS` from the second count. Fixed seeds, so all outputs repeat. The design run takes about two minutes, the others under half a minute each. In `results.json` the readings without a vote are the first item of the list `sensitivity`.
 
 ## T-2844 Dive mates
 
