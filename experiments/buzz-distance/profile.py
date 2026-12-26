@@ -1,5 +1,6 @@
 """After review: vary only the comparison depth, keeping Side controls fixed."""
 import argparse
+import csv
 import hashlib
 from itertools import permutations
 from pathlib import Path
@@ -57,12 +58,14 @@ def contributions(a, b, pair):
     return np.r_[fitted, observed], np.r_[weights, -weights], len(pair.at), inside
 
 
-def profile(label, parts, curves=None):
+def profile(label, parts, curves=None, *, quiet=False):
     """Evaluate sum w |x-y| at every slope change and at the three reference points."""
     groups = list(parts)
     n = sum(row[2] for row in groups)
     y = np.concatenate([row[0] for row in groups])
     w = np.concatenate([row[1] for row in groups]) / n
+    if quiet:
+        return y, w, 1, 0
     order = np.argsort(y)
     y, w = y[order], w[order]
     x = np.unique(np.r_[-30., 0., 30., y[(abs(y) < 30) & (w != 0)]])
@@ -117,12 +120,14 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("folder", type=Path)
     parser.add_argument("--plot", type=Path, help="optional PNG, needs matplotlib")
+    parser.add_argument("--coverage", action="store_true", help="additional T-2964 list checks")
     args = parser.parse_args()
-    by_date = {}
+    by_date, entries = {}, []
     for date, sender, recipient, a, b, pair in data(args.folder):
         part = contributions(a, b, pair)
         profile(f"{sender} to {recipient}", [part])
         by_date.setdefault(date, []).append(part)
+        entries.append((date, sender, recipient, part))
     n = sum(p[2] for group in by_date.values() for p in group)
     inside = sum(p[3] for group in by_date.values() for p in group)
     if (n, len(by_date)) != (1307, 7):
@@ -135,6 +140,21 @@ def main():
         profile("without " + omit, [v for d, v in days.items() if d != omit], curves)
     if args.plot:
         draw(curves, args.plot)
+    if args.coverage:
+        path = PARENT.parent / "buzz-marks/recordings.csv"
+        if hashlib.sha256(path.read_bytes()).hexdigest() != "5ec623bc03c5932f72ee487e789265c23b5577be56702de17e02d575b8a2763a":
+            raise ValueError("Unexpected T-2964 list audit")
+        with path.open() as f:
+            status = {r["recording"]: r["whole"] for r in csv.DictReader(f)}
+        for name, keep in (("omit short senders", lambda a, b: a != "no"),
+                           ("checked senders", lambda a, b: a == "yes"),
+                           ("both checked", lambda a, b: a == b == "yes")):
+            selected = {}
+            for d, a, b, part in entries:
+                if keep(status.get(a), status.get(b)):
+                    selected.setdefault(d, []).append(part)
+            print(name, "cases", sum(p[2] for parts in selected.values() for p in parts))
+            profile(name, [profile(d, parts, quiet=True) for d, parts in selected.items()])
 
 
 if __name__ == "__main__":

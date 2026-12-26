@@ -49,6 +49,8 @@ The curve can bend only where a shifted reference meets a predicted or observed 
 
 For 253c → a alone, the maximum sits **12.06 m farther**, exactly where case 29 finished. For 253b → a it is 14.57 m farther and for 140b → a it is 3.11 m nearer. These peaks were chosen with the outcomes in hand. They cannot identify a whale's intended destination.
 
+**Coverage check after review.** [T-2964](../buzz-marks/README.md#the-click-lists-of-s429c) found that some lists missed many marked buzzes. None of our five original tags has a confirmed completeness rating there. Omitting senders on its 13 short lists leaves 1,036 cases on six dates. The score at the reference minus the average at ±30 m falls from +0.088 to +0.044 m. Keeping only senders on its 27 checked lists with at least 80% coverage gives +0.134 m on 480 cases from two Norwegian dates. Requiring both lists checked leaves one date, 239 cases and −0.079 m. These are different samples. A baseline minute in Norway can follow earlier sonar exposure.
+
 ## Limits and replay
 
 Moving 253c's clock 20 s later gave **−1.42 m** at side on 42 cases. The shift changes eligibility too. In Dominica, matching phase and recent B buzz starts gave +6.70 m with a start and +1.80 m without. In 19/93 cases no such comparison lay at least a minute away. Overlap, pursuit and movement already underway remain plausible. Missing clicks cannot establish silence.
@@ -70,6 +72,7 @@ An independent Codex agent wrote the [recount](check.py) from the plans without 
 
 ```sh
 python3 -I experiments/buzz-distance/profile.py "$D" --plot "$D/profile.png"
+python3 -I experiments/buzz-distance/profile.py "$D" --coverage
 ```
 
-[All 17 directions, date means and omissions](profile.txt). Another implementation combined separate per-date curves and recovered all seven omission maxima, the three selected maxima and the equal-date peak. Both use #2061's tag readers and clocks.
+[All 17 directions, date means and omissions](profile.txt). Another implementation combined separate per-date curves and recovered all seven omission maxima, the three selected maxima and the equal-date peak. Both use #2061's tag readers and clocks. The additional coverage lines use the [published list audit](../buzz-marks/recordings.csv), which compares S429C with [S101B](../../SOURCES.md#s101b-buzz-tables) and [S300F](../../SOURCES.md#s300f-norwegian-depth-plots). We do not take buzzes from the faulty S160W presence field.
