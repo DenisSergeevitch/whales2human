@@ -1,0 +1,13 @@
+none: 24 recordings, whales 86, found 74 (86%), tracks 87, bearing error half within 0.61, 95% within 2.5 deg | score -0.28 (-0.40 to -0.12) 88 pairs; 12-20 deg +0.05 (18), 20+ -0.39; plain product same side -0.27, across -0.01 (13)
+   rates differ by over two errors in 81% of pairs; rests go together r +0.05
+   told: {'': 87, 'echo': 1}
+same: 24 recordings, whales 73, found 65 (89%), tracks 83, bearing error half within 0.56, 95% within 1.8 deg | score +0.67 (+0.39 to +1.00) 70 pairs; 12-20 deg +1.00 (7), 20+ +0.61; plain product same side +0.53, across -0.50 (9)
+   rates differ by over two errors in 81% of pairs; rests go together r +0.10
+turn: 24 recordings, whales 86, found 78 (91%), tracks 95, bearing error half within 0.62, 95% within 2.1 deg | score +0.17 (-0.15 to +0.45) 91 pairs; 12-20 deg +0.61 (8), 20+ +0.12; plain product same side +0.36, across +0.73 (18)
+   rates differ by over two errors in 85% of pairs; rests go together r +0.04
+twice: 24 recordings, whales 107, found 95 (89%), tracks 118, bearing error half within 0.55, 95% within 2.2 deg | score +0.21 (-0.05 to +0.50) 159 pairs; 12-20 deg +0.58 (25), 20+ +0.11; plain product same side +0.27, across +0.20 (29)
+   rates differ by over two errors in 75% of pairs; rests go together r +0.02
+   told: {'': 131, 'echo': 28}
+close: 24 recordings, whales 83, found 76 (92%), tracks 79, bearing error half within 0.53, 95% within 1.9 deg | score +0.13 (-0.27 to +0.44) 71 pairs; 12-20 deg +0.45 (20), 20+ -0.03; plain product same side +0.06, across -0.08 (8)
+   rates differ by over two errors in 66% of pairs; rests go together r +0.08
+   pairs 12 to 20 degrees apart: 19, both found 16, as two tracks 16

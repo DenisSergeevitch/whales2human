@@ -1,0 +1,30 @@
+3661 codas of four clicks or more with a role, on 22 tags
+100% of the calls: the same role next after 0.6 to 2.5 s 0.31 (676 pairs), after 2.5 to 10 s 0.67 (1649), step +36 points
+70% of the calls: the same role next after 0.6 to 2.5 s 0.33 (393 pairs), after 2.5 to 10 s 0.65 (1288), step +31 points
+50% of the calls: the same role next after 0.6 to 2.5 s 0.34 (226 pairs), after 2.5 to 10 s 0.61 (922), step +28 points
+35% of the calls: the same role next after 0.6 to 2.5 s 0.35 (118 pairs), after 2.5 to 10 s 0.59 (584), step +24 points
+   sw061b: +38 points (361 and 391 pairs)
+   sw078a: +19 points (41 and 68 pairs)
+   sw078b: +0 points (2 and 5 pairs), too few
+   sw078c: +6 points (14 and 17 pairs)
+   sw085a: +31 points (65 and 191 pairs)
+   sw090a: +40 points (33 and 191 pairs)
+   sw090b: +40 points (33 and 164 pairs)
+   sw091a: +40 points (11 and 60 pairs)
+   sw091b: +59 points (10 and 75 pairs)
+   sw097a: +64 points (2 and 28 pairs), too few
+   sw100a: +47 points (8 and 19 pairs)
+   sw100b: +20 points (29 and 84 pairs)
+   sw103a: +16 points (16 and 64 pairs)
+   sw106a: -23 points (1 and 30 pairs), too few
+   sw106b: +47 points (4 and 36 pairs), too few
+   sw114b: +94 points (13 and 18 pairs)
+   sw115b: +83 points (1 and 29 pairs), too few
+   sw119a: +23 points (12 and 66 pairs)
+   sw119b: +27 points (11 and 66 pairs)
+   sw133a: -17 points (2 and 29 pairs), too few
+   sw134a: +47 points (7 and 18 pairs)
+Silence around a call, calls of 5 to 9 clicks. The shortest pause between two calls of one whale is 0.81 s
+   all calls: 3187 calls, the same role next in 33% of 542 short and 70% of 1567 long pairs, step +37 (+29 to +43, whole tags drawn)
+   no call of the same whale within .6 s: 3187 calls, the same role next in 33% of 542 short and 70% of 1567 long pairs, step +37 (+29 to +43, whole tags drawn)
+   no call of any whale within .6 s: 1434 calls, the same role next in 52% of 165 short and 88% of 840 long pairs, step +36 (+26 to +53, whole tags drawn)
