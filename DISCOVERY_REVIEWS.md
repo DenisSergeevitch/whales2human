@@ -5396,3 +5396,5 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-25 · [#2754](https://github.com/DenisSergeevitch/whales2human/pull/2754) · No discovery changed and the progress bar is unchanged. [Do singing fin whales time their notes to each other?](theories/failed/fin-duet.md): the planned test is undecided (the next note moves by up to 0.124 s, p .001, where 0.15 s was needed), and the cause of this small link is unknown. Another species, and nothing about sperm whales follows.
 
+
+2026-12-26 · PR pending (`shape-template-catalogue`) · No discovery changed and the progress bar is unchanged. [Rhythm-shape template against the counting rival](theories/current/shape-template.md) tested Stage 2 Pattern **settled**: the template beat the T-1177 counting rival on held-out Dominica years (+0.390 bits per coda) but not in the Pacific (−0.050, interval spans 0), and a frozen post hoc addendum on S03 (+0.161, interval reaches −0.016) did not clear zero. Inconclusive by the frozen rule, so no check passes.

@@ -85,6 +85,8 @@ A [learned stopping model](../theories/failed/w01-count-clock.md) that already s
 
 The [previous coda in the same recording](../theories/current/w01-previous-template.md) gave no stable gain over that same stopping model either. The average was positive (+0.114 and +0.143 bits per coda), but both year intervals include zero, more dates lost than won, and three codas carry the whole average (by year, mostly 1989). The trigger added nothing stable beyond it. Inconclusive; the counting rival is not ruled out.
 
+A [rhythm-shape template](../theories/current/shape-template.md) was tested on catalogue codas of 3–10 clicks, which cannot test the 100 ms rule itself. It beat the same counting rival on later Dominica years (+0.390 bits per coda) but not in the Pacific (−0.050, interval spans zero). A frozen addendum on the 2023 Galápagos codas did not clear zero either (+0.161, interval from −0.016). Inconclusive; Stage 2 settled is not passed.
+
 [Rejoining rows](../theories/current/moved-boundary.md) less than 600 ms apart left the Dominica gain over peers at +18.33, from +19.33. The planned check on that test could not pass as written, so it gives no verdict. The birth labels count overlapping calls, so they cannot show one caller continuing.
 
 A [per-clan length split](closing-clan-ceiling.md) (T-193, [PR #193](https://github.com/DenisSergeevitch/whales2human/pull/193)) of the 129 matched cases gives PALI 9/9 vs 9.00 and SH 5/9 vs 1.00 on ≥12-click forecasts. The SH excess includes +2 on 2007-10-11 and 2008-09-23 and −1 on 2013-05-22. That split describes these samples and does not establish the cause of the clan difference. See also the [ceiling algebra](https://github.com/DenisSergeevitch/whales2human/pull/93).
