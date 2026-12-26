@@ -9,6 +9,7 @@
   python3 ships.py break [JOBS]           the same with mistakes put in on purpose: which of them would we notice?
   python3 ships.py chance JOBS TIMES      each recording gets the way of some other ship: how often would our rule still give a north?
   python3 ships.py questions              did a recorder turn when it fell over, and are two hydrophones of HAT2019-378 swapped?
+  python3 ships.py jumps                  north without the half minutes in which the direction jumps against the ship, so that something else was heard
   python3 ships.py picture                ships.png, needs matplotlib
 
 A ship tells its place by radio (AIS) every minute or so. Its noise comes from the propeller, which is some way behind the antenna."""
@@ -624,6 +625,34 @@ def chance(jobs, times):
     print(f"with the ships of other recordings the rule still gives a north in {sum(ok for _, ok, _ in out)} of {len(out)} trials")
 
 
+def jumps():
+    """@sergey-nechaev found moments in which something else than the ship was heard (T-3294): there the direction jumps against that of the ship by 3 degrees or more from one half minute to the next"""
+    given = {r["recorder"]: r for r in csv.DictReader((HERE / "ships.csv").open()) if r["given"] == "yes"}
+    most = 0
+    for recorder, some in load().items():
+        if recorder not in given:
+            continue
+        best, ships, good = settle(some)
+        kept, gone, every = [], 0, 0
+        for p, r in zip(good, missed(best.x, good, ships)):
+            half = (p["t"] // 30).astype(int)
+            k = np.unique(half)
+            m = [np.median(r[half == i]) for i in k]
+            bad = {i for a, b, x, y in zip(k, k[1:], m, m[1:]) if b == a + 1 and abs(turn(y - x)) >= 3 for i in (a, b)}
+            stay = ~np.isin(half, list(bad))
+            gone, every = gone + len(bad), every + len(k)
+            if stay.sum() >= 8:
+                kept.append(p | {c: p[c][stay] for c in ("t", "bearing", "height", "mast")})
+        new = score(recorder, kept)
+        by = turn(new["north"] - float(given[recorder]["north"]))
+        most = max(most, abs(by))
+        print(
+            f"{recorder} north {new['north']} +- {new['north_error']} without {gone} of {every} half minutes, {by:+.1f} against {given[recorder]['north']} +- {given[recorder]['north_error']} with them",
+            flush=True,
+        )
+    print(f"{len(given)} norths, none moves by more than {most:.1f} degrees")
+
+
 def two_questions():
     """Did a recorder turn when it fell over? And would HAT2019-378 fit the ships with its hydrophones as the guide has them?"""
     some, days = load(), {}
@@ -667,5 +696,7 @@ if __name__ == "__main__":
         chance(int(rest[0]), int(rest[1]))
     elif what == "questions":
         two_questions()
+    elif what == "jumps":
+        jumps()
     elif what == "picture":
         picture()
