@@ -20436,7 +20436,7 @@ Counting actual bins corrected the inventory without changing scores.
 
 [T-2494 · Lunges in step](lunge-together/README.md)
 
-[T-2447 · Are calls marked while a sperm whale rests?](silent-sleep/README.md)
+[T-2447 · Are calls marked while a sperm whale rests?](silent-sleep/README.md) · [Which marks survive an interruption?](rest-interruption/README.md)
 
 [Neighbour clicks](../theories/failed/neighbour-clicks.md) needs Python 3.11, numpy, scipy, numba and soundfile. Tracking one deployment takes one to three hours on four cores and streams tens of gigabytes. The scores take two minutes.
 
