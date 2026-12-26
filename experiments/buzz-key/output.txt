@@ -1,0 +1,39 @@
+BUZZ rows, UTC missing, elapsed missing, repeated UTC ms, no minute 6190 0 0 0 396
+all {'rows': 17710, 'finite': 17426, 'compared': 15711, 'baseline': 13126, 'starts': 5792, 'positive': 4745, 'original_only': 0, 'event_only': 259, 'repaired_only': 0, 'extra': 2, 'baseline_conflicts': 2, 'additions': 257, 'with_start': 257, 'same_count': 257, 'robust': 251, 'impossible': 0, 'untested': 1371, 'untested_ones': 371, 'untested_extra': 2, 'untested_lost': 0, 'NA_starts': 2}
+baseline {'rows': 13126, 'finite': 13126, 'compared': 13126, 'baseline': 13126, 'starts': 4966, 'positive': 4065, 'original_only': 0, 'event_only': 222, 'repaired_only': 0, 'extra': 2, 'baseline_conflicts': 2, 'additions': 220, 'with_start': 220, 'same_count': 220, 'robust': 214, 'impossible': 0, 'untested': 1176, 'untested_ones': 351, 'untested_extra': 2, 'untested_lost': 0, 'NA_starts': 0}
+repaired conflicts by minute row 3527 3561
+finite contiguous triples 15681 errors for event shifts -60, 0, +60 s
+BUZZ_pres 3565 259 3573
+repaired 3496 2 3498
+all supported flags 15711 errors for event shifts -1, 0, +1 s
+BUZZ_pres 358 259 344
+repaired 111 2 89
+omitted block, compared, original errors, repaired errors
+241 13058 259 2
+243 11791 117 0
+248 14248 259 2
+250 14562 259 2
+253 10875 142 2
+259 14021 259 2
+tag, events, origin span (ms), native audited, tag/UTC count errors, coincident depths, within 1 cm, common, within 1 cm (-60, 0, +60 s)
+sw19_241a 2642 0 1257 2 0 0 0 0 0 0 0
+sw19_241b 2113 0 0 - - 0 0 0 0 0 0
+sw19_243a 2219 0 1230 7 7 0 0 0 0 0 0
+sw19_244a 2425 0 1890 1 1 1890 1890 1888 8 1888 8
+sw19_245a 1048 0 748 0 0 748 748 746 7 746 7
+sw19_248a 0 - 0 - - 0 0 0 0 0 0
+sw19_248b 2852 0 1448 0 0 1448 1448 1446 19 1446 19
+sw19_250a 2159 0 0 - - 0 0 0 0 0 0
+sw19_250b 0 - 1121 - - 1121 1121 1119 21 1119 21
+sw19_253a 461 0 0 - - 0 0 0 0 0 0
+sw19_253b 924 0 487 2 2 0 0 0 0 0 0
+sw19_253c 1744 0 1054 0 0 0 0 0 0 0 0
+sw19_254a 2807 0 1240 2 0 0 0 0 0 0 0
+sw19_255b 1431 0 1036 2 2 1036 1036 1034 33 1034 33
+sw19_255c 1028 0 491 0 0 0 0 0 0 0 0
+sw19_255d 1305 0 233 0 0 0 0 0 0 0 0
+sw19_259a 640 0 346 0 0 346 346 344 7 344 7
+sw19_259b 1791 0 1298 0 0 1298 1298 1296 17 1296 17
+records, no key, ambiguous 13879 0 0
+records, no key, ambiguous 12416 0 0
+large only, small only, both, finite pairs, differences 1463 0 12416 12416 0

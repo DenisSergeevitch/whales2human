@@ -103,7 +103,7 @@ def controls(g):
 
 
 def clocks(m, events, full):
-    print("tag, events, origin min and max (ms), native audited, tag/UTC count errors,"
+    print("tag, events, origin span (ms), native audited, tag/UTC count errors,"
           " coincident depths, within 1 cm, common, within 1 cm (-60, 0, +60 s)")
     for tag in sorted(set(m.ind) | set(events.Deploy)):
         e = events[events.Deploy == tag]
@@ -111,7 +111,7 @@ def clocks(m, events, full):
         w = m[m.ind == tag]
         use = finite(e.GMTtime) & finite(e.sfromtot)
         offset = ms(e.GMTtime[use]) - ms(e.sfromtot[use])
-        print(tag, len(e), *(["-", "-"] if not len(offset) else [offset.min(), offset.max()]), end=" ")
+        print(tag, len(e), "-" if not len(offset) else np.ptp(offset), end=" ")
         u = x[finite(x.nBUZZ) & (x.audits > 0)]
         print(len(u), end=" ")
         for stamp, col in [("sfromtot", "sfromtot"), ("GMTtime", "datetime")]:
@@ -173,7 +173,7 @@ def main():
     if args.pages:
         fresh = dest / "reference.csv"
         rebuild(args.folder, args.pages, m, fresh)
-        if fresh.read_bytes() != source.read_bytes():
+        if fresh.read_text(encoding="utf-8") != source.read_text(encoding="utf-8"):
             raise ValueError("Rebuilt reference differs from T-3375")
     m = reference(m, source)
     e, full = archive(args.archive or args.folder / ARCHIVE)

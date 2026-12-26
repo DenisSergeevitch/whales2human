@@ -120,6 +120,9 @@ def rebuild(folder, pages, m, dest):
 
 def reference(m, path):
     """One-based positions, inclusive. Omitted ranges are outside plotted coverage."""
+    digest = hashlib.sha256(path.read_text(encoding="utf-8").encode()).hexdigest()
+    if digest != "e15928740edb2c4bf55448881eb01d27ce74e74dec62c82b9da954c380af6f61":
+        raise ValueError("Unexpected T-2964 reference")
     covered = np.zeros(len(m), bool)
     count = np.zeros(len(m), int)
     with path.open(encoding="utf-8") as f:
