@@ -32,6 +32,7 @@ class Projected(NamedTuple):
     absent: bool
     level: int
     sides: int
+    flanks: tuple
 
 
 def inventory(folder, dev):
@@ -115,7 +116,7 @@ def project(x, y, lag, all_r, begin):
         gap = labels.index(q) == labels.index(p)+1
         absent = not any(arc(d, direction) <= 60 for z, d in
                          all_r[lower(all_r, (pred-192,)):lower(all_r, (pred+193,))])
-        item = Projected(i, t, pred, direction, gap, absent, x[t][1], y[p][1]+y[q][1])
+        item = Projected(i, t, pred, direction, gap, absent, x[t][1], y[p][1]+y[q][1], (p, q))
         yield item, x[t][0], p, q
 
 

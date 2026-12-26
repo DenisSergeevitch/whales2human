@@ -2,6 +2,7 @@
 
 import csv
 import hashlib
+import itertools
 import re
 import runpy
 import sys
@@ -65,6 +66,25 @@ def missed(data, offset, event, width, tol=32, shift=0, swap=False):
     return mask
 
 
+def margins(path, offset, pair):
+    """L1 distance to rival flanks minus distance to own flanks. No picked centres."""
+    if abs(pair[0].centre - pair[1].centre) <= 64:
+        return None
+
+    def profile(t):
+        x, _ = sf.read(path, start=offset+t-32, frames=64, dtype="float64")
+        # Two channels of length 63 give lag 0 at index 62.
+        return np.array([np.argmax(np.correlate(b, a, "full")[53:72])-9
+                         for a, b in itertools.combinations(np.diff(x, axis=0).T, 2)])
+
+    flanks = [[profile(t) for t in mark.flanks] for mark in pair]
+    answer = []
+    for i, mark in enumerate(pair):
+        d = np.abs(np.asarray(flanks) - profile(mark.centre)).sum(axis=(1, 2))
+        answer.append(int(d[1-i] - d[i]))
+    return tuple(answer)
+
+
 def replay(folder, audio):
     pins = re.findall(r"[a-f0-9]{64}", (HERE / "audio-plan.md").read_text())
     for name, sha in zip([HERE.parent / "adeon/lander.py", T / "recorders.csv", T / "moved.csv"], pins, strict=True):
@@ -82,7 +102,7 @@ def replay(folder, audio):
         raise ValueError("target files differ")
     for name, sha in manifest.items():
         check(audio / name, sha)
-    rows = []
+    rows, diagnostics = [], {}
     for name, group in sorted(by_file.items()):
         data = picks(audio / name, lander)
         for i, row, (offset, close, control) in group:
@@ -95,7 +115,10 @@ def replay(folder, audio):
             rows.append((i, row[0], row[4], wkeys, agreement, both(close), both(control),
                          both(close, shift=120), both(close, shift=-120),
                          both(close, swap=True) if int(row[9]) > 64 else None))
-    return sorted(rows)
+            placements = [(j, tuple(missed(data, offset+t-mark.centre, close, w) for w in (8, 2)))
+                          for j, mark in enumerate(close) for t in mark.flanks]
+            diagnostics[i] = (placements, margins(audio/name, offset, close), margins(audio/name, offset, control))
+    return sorted(rows), diagnostics
 
 
 def stats(label, rows, col=5):
@@ -107,7 +130,7 @@ def stats(label, rows, col=5):
     print(f"{label:16} {len(pairs):3} {before:3} {after:3} {wins:5} {losses:4} {wins-losses:+4}")
 
 
-def report(rows):
+def report(rows, diagnostics):
     used, keep = set(), []
     print("Pair   day       R    disjoint  same12  close control +120 -120 swap  (missing masks 8/2 ms)")
     for i, day, dev, keys, same, *outcomes in rows:
@@ -127,7 +150,26 @@ def report(rows):
     for day in sorted({r[1] for r in rows}):
         stats(day, [r for r in rows if r[1] == day])
         stats("omit " + day, [r for r in rows if r[1] != day])
+    print("\nPost hoc checks: see guards.md")
+    placements = [p for v in diagnostics.values() for p in v[0]]
+    for j, width in enumerate((8, 2)):
+        print(width, "ms anchored hits", sum(not (v[j] & (1 << k)) for k, v in placements),
+              "both", sum(v[j] == 0 for k, v in placements), "of", len(placements))
+    print("flank gains", sum(x != 0 and y == 0 for _, (x, y) in placements),
+          "losses", sum(x == 0 and y != 0 for _, (x, y) in placements))
+    print("Pair   lag margins (close, control), positive favours own")
+    for i in sorted(diagnostics):
+        print(f"{i:3}", *diagnostics[i][1:])
+    wide = [r for r in rows if diagnostics[r[0]][1] is not None]
+    stats("over 4 ms", wide)
+    stats("rest", [r for r in rows if r not in wide])
+    for label, ix, subset in [("close", 1, wide), ("control", 2, rows),
+                              ("gains", 1, [r for r in wide if r[5][0] and not r[5][1]])]:
+        margins_list = [diagnostics[r[0]][ix] for r in subset]
+        own = sum(min(a) > 0 for a in margins_list)
+        opp = sum(max(a) < 0 for a in margins_list)
+        print(label, "own / reversed / other", own, opp, len(subset)-own-opp)
 
 
 if __name__ == "__main__":
-    report(replay(Path(sys.argv[1]), Path(sys.argv[2])))
+    report(*replay(Path(sys.argv[1]), Path(sys.argv[2])))
