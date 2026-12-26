@@ -117,6 +117,8 @@ Both commands report 605 joint dives, 205 dorsal clusters, five frozen dorsal op
 
 [T-2846 · Watkins cross-pair ordinary track audit](watkins-track-crosscheck/README.md) · [Report](../theories/failed/watkins-track-crosscheck.md) · Full-match and [four-click prefix-only](watkins-track-crosscheck/README.md#four-click-prefix-follow-up) engineering gates failed on both main tapes; replay needs six pinned derived gzip tables only.
 
+[T-3476 · Both clocks after a quiet interval](first-slot/README.md) · [Result](../theories/current/first-slot.md). After a join, C appeared in 120/262 first occupied slots, at most 126 allowing uncertain edges, against at least 139.98 expected. The gap survived all date deletions but disappeared at half a second and under the three-click screen.
+
 [T-3110 · Receiver benchmark](multi-split/README.md) · [Report](../theories/current/multi-split.md)
 
 [T-3049 · The diving call on other islands](../theories/current/dive-call-islands.md). With openpyxl and the four public tables: `python3 experiments/dive-call-islands/count.py S28V.xlsx S02.csv S782M.csv S19A.csv` should print [count.txt](dive-call-islands/count.txt), in about a minute. In `experiments/dive-call-islands`: `python3 depth.py S19A.csv ../galapagos-ocean/extensions/dominica/retag_context.csv` ([depth.txt](dive-call-islands/depth.txt)), `python3 old.py ../watkins-masters/clicks` ([old.txt](dive-call-islands/old.txt), under a minute), `python3 boats.py S28V.xlsx` ([boats.txt](dive-call-islands/boats.txt)). `python3 cuts.py 9400*.flac` needs the public cuts of S63W: 10 matches in the true order, 0 to 2 in the orders that change the shape.
@@ -329,6 +331,10 @@ python3 -IB experiments/pacific-sunrise/check.py \
 
 Expect: `VERDICT: FAIL` (`2,519` effort-eligible days, `before=0.03235, dawn=0.03280, after=0.03938, pct_vs_mid=-8.54% [-18.80, +2.17], p_vs_mid=0.0553, pct_vs_before=+1.38% p=0.5896, pct_vs_after=-16.70% p=0.0022`; `fixed_utc_1400=-14.98%`; `sunset=+6.59%`; `SDCLDE15` upper `n=10, +12.59%` after `DCPP-C` coordinate fix [pre-fix `+8.57%`]; `check.py`: `VERIFY: PASS`, Spencer 1971 raw cross-check `vs_mid=-8.02%`).
 
+## T-3296 · Does the short baseline fail even with a free compass direction?
+
+[Plan](ble-spacing-profile/plan.md) · [Replay](ble-spacing-profile/README.md) · [Result](../theories/current/ble-spacing-profile.md)
+
 ## Paired spacing
 
 [T-2913 result](../theories/failed/paired-spacing.md) · [Frozen plan](paired-spacing-plan.md) · [Alaska archive replay](paired-spacing-archive.md)
@@ -346,6 +352,10 @@ grep -E '^(pooled |verdict)' "$D/spacing.txt"
 
 Expect five tests and first pooled row beginning `pooled 57 35 22 22 22 13`,
 then seven reruns and `verdict retire`.
+
+## T-3297 · Can one offset or linear drift reconcile the arrival times?
+
+[Plan](ble-clock-envelope/plan.md) · [Replay](ble-clock-envelope/README.md) · [Result](../theories/current/ble-clock-envelope.md)
 
 ## Paired increment
 
@@ -367,6 +377,10 @@ deletion range −.008908 to .036294, ten reruns and
 `verdict inconclusive`. The two numbers per run are comparison
 count and accuracy gain, expressed as a fraction.
 
+## T-3298 · Do the two November exceptions survive a search for alternative arrivals?
+
+[Plan](ble-november-aliases/plan.md) · [Replay](ble-november-aliases/README.md) · [Result](../theories/current/ble-november-aliases.md)
+
 ## Ascent vs. descent transit click-pause asymmetry across seven regions (`S429C`)
 
 [T-2960 result](../theories/current/s429c-ascent-descent-pause-asymmetry.md) · [Frozen plan](s429c-ascent-descent-pause-asymmetry/plan.md)
@@ -380,6 +394,10 @@ python3 -I experiments/s429c-ascent-descent-pause-asymmetry/check.py --data-dir 
 ```
 
 Expect `P1 | tags=105 dives=501 | d_tag=+0.0756 (pos=69/105) p_tag=0.0001`, equal-region `+0.1257` (`6/7`, `p_reg=0.0312`), `G1 +0.0733`, `G2 +0.0480`, `G3 +0.1011`, `VERDICT: TRANSIT_PAUSE_ASYMMETRIC`, and `check.py PASSED (max abs diff = 1.388e-17 < 1e-9)`.
+
+## T-3299 · Which original links survive redetection, regrouping and partner selection?
+
+[Plan](ble-link-crosswalk/plan.md) · [Replay](ble-link-crosswalk/README.md) · [Result](../theories/current/ble-link-crosswalk.md)
 
 ## Linear ramp vs. curved contour variance share in within-coda timing residuals (`S02`, `S782M`, `S01`, `S19A`)
 
@@ -395,6 +413,10 @@ python3 -I experiments/cross-ocean-coda-linear-vs-curved-contour/check.py --data
 
 Expect `P1_lin`: `S02 +0.0948` (`p=0.0001`), `S782M +0.1069` (`p=0.0098`), `S01 +0.0782` (`p=0.0001`), `S19A +0.0834` (`p=0.0244`); `G2_quad` null (`S02 -0.0095`, `S01 -0.0254`); `VERDICT: LINEAR_RAMP_DOMINANT`; and `check.py PASSED (max abs diff = 5.690e-16 < 1e-9)`.
 
+## T-3300 · How often does a second choice change the stable pair?
+
+[Plan](ble-all-quartets/plan.md) · [Replay](ble-all-quartets/README.md) · [Result](../theories/current/ble-all-quartets.md)
+
 ## Within-coda adjacent-gap timing residual correlation across four coda archives (`S02`, `S782M`, `S01`, `S19A`)
 
 [T-2955 result](../theories/current/cross-ocean-coda-adjacent-gap-corr.md) · [Frozen plan](cross-ocean-coda-adjacent-gap-corr/plan.md)
@@ -408,6 +430,10 @@ python3 -I experiments/cross-ocean-coda-adjacent-gap-corr/check.py --data-dir "$
 ```
 
 Expect `P1`: `S02 +0.0899` (`p=0.0001`, 118 d), `S782M +0.1512` (`p=0.0039`, 10 d), `S01 +0.0870` (`p=0.0001`, 75 d), `S19A +0.1226` (`p=0.0010`, 13 d); positive across `G1` (`>50 ms`), `G2` (`even` and `uneven`), and `G3` (`m >= 5`); `VERDICT: CROSS_OCEAN_ADJACENT_COUPLING`; and `check.py PASSED (max abs diff = 4.163e-16 < 1e-9)`.
+
+## T-3301 · Can one moving source generate two persistent timing links?
+
+[Plan](ble-image-source/plan.md) · [Replay](ble-image-source/README.md) · [Result](../theories/current/ble-image-source.md)
 
 ## Opening vs. closing gap relative variability across four coda archives (`S02`, `S782M`, `S01`, `S19A`)
 
@@ -423,6 +449,10 @@ python3 -I experiments/cross-ocean-coda-opening-vs-closing-var/check.py --data-d
 
 Expect `P1`: `S02 -0.2160` (`p=0.0002`, 118 d), `S782M -0.1532` (`p=0.2129`, 10 d), `S01 -0.1614` (`p=0.0004`, 75 d), `S19A -0.0315` (`p=0.8633`, 13 d); `G3_even` flat (`S02 +0.0339`, `S01 -0.0424`); `G3_uneven` negative (`S02 -0.4058`, `S01 -0.2612`, `p=0.0001`); `VERDICT: PARTIAL_OR_MIXED`; and `check.py PASSED (max abs diff = 5.551e-17 < 1e-9)`.
 
+## T-3303 · Can two local arrays fix a common 3D geometry for both tracks?
+
+[Plan](ble-ray-closure/plan.md) · [Replay](ble-ray-closure/README.md) · [Result](../theories/current/ble-ray-closure.md)
+
 ## Preceding search-click pace/acceleration and ensuing feeding-buzz duration (`S299R`)
 
 [T-2951 result](../theories/failed/s299r-buzz-train-duration-preceding.md) · [Frozen plan](s299r-buzz-train-duration-preceding/plan.md)
@@ -436,6 +466,10 @@ python3 -I experiments/s299r-buzz-train-duration-preceding/check.py --data-dir "
 ```
 
 Expect `P1 pre-sonar LODCO | cl=12 tags=13 pairs=838 | dMSE=-0.002984 (-1.16%) | pos=2/12 p_cl=0.0068 p_sh=0.8822`, `G1 -1.45%`, `G2a -0.97%`, `G2b -0.16%`, `G3 -0.72%`, `VERDICT: NOT_SUPPORTED`, and `check.py PASSED (max abs diff = 4.330e-14 < 1e-9)`.
+
+## T-3304 · Do both receivers see the same change in angular separation?
+
+[Plan](ble-relative-motion/plan.md) · [Replay](ble-relative-motion/README.md) · [Result](../theories/current/ble-relative-motion.md)
 
 ## Dive-bottom acoustic foraging activity and ensuing surface recovery silence (`S429C`)
 
@@ -451,6 +485,10 @@ python3 -I experiments/s429c-inter-dive-surface-pause/check.py --data-dir "$D" -
 
 Expect `P1 LORO (listed) | regs=7 tags=102 pairs=665 | dMSE=-0.001036 (-1.15%) | pos=4/7 p_reg=0.8125 p_sh=0.8403`, `G1 LOTO +0.002057 (+2.78%, p_tag=0.1722)`, `G3 LOTO +0.004272 (+4.87%, p_tag=0.0307)`, `VERDICT: NOT_SUPPORTED`, and `check.py PASSED (max abs diff = 1.092e-13 < 1e-9)`.
 
+## T-3305 · Do two trajectories predict later arrivals better than one and its image?
+
+[Plan](ble-track-forecast/plan.md) · [Replay](ble-track-forecast/README.md) · [Result](../theories/current/ble-track-forecast.md)
+
 ## Within-dive initial-descent depth–click-pace scaling across seven regions (`S429C`)
 
 [T-2943 result](../theories/current/s429c-descent-click-pace-ramp.md) · [Frozen plan](s429c-descent-click-pace-ramp/plan.md)
@@ -464,6 +502,10 @@ python3 -I experiments/s429c-descent-click-pace-ramp/check.py --data-dir "$D" --
 ```
 
 Expect `P1: 300s descent OLS | tags=117 dives= 826 ints=351320 | b_tag=-1.4743 (pos=6/117) | p_tag=0.0001 p_sh=0.0020`, equal-region `-1.2986` (`6/7`), `G1 -1.7148`, `G2 -0.5358`, `G3 -1.2004`, `VERDICT: DESCENT_DEPTH_COUPLED`, and `check.py PASSED (max abs diff = 2.220e-16 < 1e-9)`.
+
+## T-3293 · Can a turn remove its own vote in the planned coda test?
+
+[Plan](course-window-audit/plan.md) · [Replay](course-window-audit/README.md) · [Result](../theories/current/course-window-audit.md)
 
 ## T-2743 · Within-whale Lombard effect in regular search-click level (S299R)
 
@@ -4635,6 +4677,8 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 
 [T-2183 · Joint selection of seven peaks](id-peakset.md)
 
+[T-2956 · An early lag against wrong minutes](id-masterpeak-gaporder.md) · [Plan](id-masterpeak-gaporder-plan.md) · [Aggregate results](id-masterpeak-gaporder.csv)
+
 [T-2166 · Counting worksheet tracks from seven marks](id-trackcount.md)
 
 [T-1729 · Channel changes and adult assignments](id-coloration.md)
@@ -4762,6 +4806,18 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 [T-1638 · Early grouping on one array only](id-oneanchor.md)
 
 [T-2159 · Matching two grouped continuations by spectrum](id-trackcontrast.md)
+
+[T-1477 · Full Remote rows](id-bandnull-strictrows.md) · [S04 transfer](id-masterpeak-strictmay.md) · [Time translations](id-bandcopy-strictnull.md) · [Agreement](id-centre-strictagree.md)
+
+[T-1477 · Timing screen](id-bandnull-strictgate.md) · [Second pause check](id-centre-strictregap.md) · [Combined rules](id-masterpeak-strictjoint.md) · [Upper bounds](id-bandcopy-strictbound.md)
+
+[T-1477 · Mono transfer](id-masterpeak-strictmono.md) · [Stereo transfer](id-bandnull-strictstereo.md) · [Channel agreement](id-bandcopy-strictchannel.md) · [Boundary checks](id-centre-strictedge.md)
+
+[T-1477 · Stereo selection](id-bandcopy-lineagree.md) · [Focal coverage](id-bandnull-linebias.md) · [Mono boundary transfer](id-masterpeak-linemono.md) · [May boundary transfer](id-centre-linemay.md)
+
+[T-1477 · May crops](id-centre-cropmay.md) · [Grouping only](id-bandnull-cropgroup.md) · [Crop position](id-bandcopy-cropshift.md) · [Fixed grid](id-masterpeak-cropgrid.md)
+
+[T-1477 · Grid placement](id-bandcopy-gridphase.md) · [Matched review volume](id-bandnull-gridnull.md) · [Clipping sensitivity](id-centre-gridveto.md) · [Remote transfer](id-masterpeak-gridremote.md)
 
 [T-1477 · Interleavings without supplied marks](id-detector.md)
 
@@ -4930,6 +4986,10 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 [T-1570 · Two recent tracks across ADEON sites](id-adeonline.md)
 
 [T-1188 · Rhythm change within young callers](rhythm-maturation.md)
+
+[T-2163 · Spectral splits of long groups](id-bandnull-remotesplit.md) · [Plan](id-bandnull-remotesplit-plan.md) · [Aggregate results](id-bandnull-remotesplit.csv) · [Level](id-centre-wardlevel.md) · [Timing shifts](id-bandcopy-wardshift.md) · [S04 transfer](id-bandnull-wards04.md) · [Agreement](id-masterpeak-wardagree.md)
+
+[T-2163 · Full recordings](id-bandnull-warddetect.md) · [Diagnostic edits](id-masterpeak-wardoracle.md) · [Single omissions](id-bandcopy-wardmiss.md) · [Upper bounds](id-centre-wardbound.md)
 
 [T-2163 · Separating eight shuffled clicks without prefixes](id-blindpartition.md)
 
