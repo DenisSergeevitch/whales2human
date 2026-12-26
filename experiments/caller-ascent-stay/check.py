@@ -3,6 +3,8 @@
 python3 -I experiments/caller-ascent-stay/check.py D
 Recomputes: eligible stays and cue counts per set, the support rule, the development
 coefficient of the cue (P1), and the later MSE gain G, from the source files.
+Post hoc, 26 December 2026: the support rule now also tests the number of dates (it left that
+part out), and the last lines recount three numbers of posthoc.py. Earlier lines print as before.
 """
 import math, os, sys
 import numpy as np
@@ -60,7 +62,7 @@ def stays(D, short, S):
             s_, c_ = np.nan, np.nan
         else:
             hh = (hour0 + tA / 3600) % 24; s_, c_ = np.sin(2 * np.pi * hh / 24), np.cos(2 * np.pi * hh / 24)
-        out.append([short, np.log(seg.max()), np.log(tA - t0), vz, hz, tA / 3600, s_, c_, cue, np.log(tN - tA)])
+        out.append([short, np.log(seg.max()), np.log(tA - t0), vz, hz, tA / 3600, s_, c_, cue, np.log(tN - tA), hour0])
     return out
 
 
@@ -68,7 +70,7 @@ def main():
     D = sys.argv[1]
     S = pd.read_csv(os.path.join(D, "S01", "retag.csv"), low_memory=False)
     S["Whale"] = pd.to_numeric(S.Whale, errors="coerce")
-    cols = ["tag", "lnmax", "lndur", "vz", "hz", "el", "ts", "tc", "C", "Y"]
+    cols = ["tag", "lnmax", "lndur", "vz", "hz", "el", "ts", "tc", "C", "Y", "h0"]
     dev = pd.DataFrame([r for t in DEV for r in stays(D, t, S)], columns=cols)
     lat = pd.DataFrame([r for t in LATER for r in stays(D, t, S)], columns=cols)
     F = ["lnmax", "lndur", "vz", "hz", "el", "ts", "tc"]
@@ -88,7 +90,8 @@ def main():
           f"no-cue {int((lat.C == 0).sum())} tags with stays {lat.tag.nunique()}")
     print("later stays per tag:", lat.groupby("tag").size().to_dict())
     print(f"dev cue coefficient {bC[-1]:+.4f}; later MSE_R {eR:.5f} MSE_RC {eC:.5f} G {1 - eC / eR:+.4f}")
-    support = len(lat) >= 20 and lat.C.sum() >= 5 and (lat.C == 0).sum() >= 5
+    dates4 = lat.tag.str[:3].nunique() >= 4  # added 26 December 2026: the plan also asks for 4 dates (one day number is one date here)
+    support = len(lat) >= 20 and dates4 and lat.C.sum() >= 5 and (lat.C == 0).sum() >= 5
     print("RECOUNT VERDICT:", "INCONCLUSIVE (support rule)" if not support else "support met, see score.py")
     # post hoc after review: P2-P4 and the date bootstrap, recomputed here
     D2 = {"091": "2015-04-01", "097": "2015-04-07", "100": "2015-04-10", "103": "2016-04-12",
@@ -106,6 +109,35 @@ def main():
     lo = np.percentile(bs, 2.5)
     print(f"post hoc recount: P1 {bC[-1] > 0} P2 {1 - eC / eR >= 0.03} P3 {lo > 0} "
           f"(boot 2.5% {lo:+.5f}) P4 {len(both) > 0 and 2 * len(pos) >= len(both)} ({len(pos)}/{len(both)} dates)")
+
+    # post hoc, 26 December 2026: recount of posthoc.py (standard error, shared stays, clock, no model)
+    def report(name, d, l):
+        nonlocal mu, sd
+        mu, sd = d[F].mean(), d[F].std(ddof=0)
+        A = X(d, 1); b = ols(A, d.Y.to_numpy()); r = d.Y.to_numpy() - A @ b
+        se = np.sqrt(r @ r / (len(d) - A.shape[1]) * np.linalg.inv(A.T @ A)[-1, -1])
+        q = ((l.Y - X(l, 0) @ ols(X(d, 0), d.Y.to_numpy())) ** 2).mean(); c = ((l.Y - X(l, 1) @ b) ** 2).mean()
+        print(f"post hoc 26 December, {name}: dev {len(d)}, coefficient {b[-1]:+.4f} (SE {se:.3f}), later MSE_R {q:.4f}, G {1 - c / q:+.4f}")
+
+    def shared(df):  # returns of 090b whose arrival and next descent both fall within 60 s of one of 090a
+        a, b = df[df.tag == "090a"], df[df.tag == "090b"]; ta, tb = a.el * 3600, b.el * 3600 + 1449.7
+        ea, eb = ta + np.exp(a.Y), tb + np.exp(b.Y)
+        hit = [(i, j) for i in b.index for j in a.index if abs(tb[i] - ta[j]) <= 60 and abs(eb[i] - ea[j]) <= 60]
+        return [i for i, _ in hit], [j for _, j in hit]
+
+    def reclock(df):
+        g = df.copy(); h = g.h0.astype(float) + g.tag.isin(["091a", "091b", "097a", "100a", "100b", "078a", "090b"])
+        w = 2 * np.pi * (h.where(g.tag != "133a", 9 + 46 / 60 + 51 / 3600) + g.el) / 24
+        g["ts"], g["tc"] = np.sin(w), np.cos(w)
+        return g
+
+    ib, ia = shared(dev)
+    report("as published", dev, lat)
+    report(f"{len(ib)} shared stays, 090b copies dropped", dev.drop(ib), lat)
+    report(f"{len(ia)} shared stays, 090a copies dropped", dev.drop(ia), lat)
+    report("corrected TagOnTime", reclock(dev), reclock(lat))
+    report("corrected TagOnTime, 090b copies dropped", reclock(dev).drop(ib), reclock(lat))
+    print(f"post hoc 26 December, development mean for every later return: MSE {((lat.Y - dev.Y.mean()) ** 2).mean():.4f}")
 
 
 if __name__ == "__main__":
