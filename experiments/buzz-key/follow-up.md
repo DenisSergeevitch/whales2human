@@ -37,3 +37,12 @@ are prompted by these results. Keep the original comparison unchanged.
   windows touched by the repair and by these uncertainties separately.
   A minute can play both roles. No prediction score, exclusion from the
   existing analysis or new timing claim follows from these diagnostics.
+
+### After inspecting the 12 UTC counterexamples
+
+All twelve have one more in nBUZZ2 than nBUZZ and all BUZZ events
+have original label bz. Compare the two fields on every eligible
+native record with the same time rules. Also report how many of the
+257 minutes coincide exactly by UTC with a native row and compare
+both counts there. The count definition may matter. These checks
+cannot identify the annotation rule that produced either value.

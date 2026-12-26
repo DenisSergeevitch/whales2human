@@ -31,13 +31,16 @@ def check(path, name):
             raise ValueError(f"Expected pinned {name}")
 
 
-def minute_files(folder):
+def minute_files(folder, follow_up=False):
     for name in NEW, "mtabs.rd":
         check(folder / name, name)
     with warnings.catch_warnings():
         warnings.filterwarnings("ignore", 'Missing constructor for R class "POSIX')
         bundle = rdata.read_rda(folder / NEW)
         m = bundle["mtab"][["ind", "datetime", "depth_first", "BUZZ_pres"]].copy()
+        if follow_up:
+            m["fluken"] = bundle["mtab"].fluken
+            m["source_name"] = m.index.to_numpy(int)
         m["baseline"] = np.asarray(bundle["fitBool_baseline"], bool)
         m["ind"] = m.ind.astype(str)
         m.index = np.arange(1, len(m) + 1)
@@ -78,7 +81,7 @@ def vectors(b, n, width, names_at, wanted):
     return pd.DataFrame(out, index=np.arange(1, n + 1))
 
 
-def archive(path):
+def archive(path, follow_up=False):
     """Never load an R workspace. Layout of the events follows T-2648's intervals.py."""
     check(path, ARCHIVE)
     with gzip.open(path) as f:
@@ -86,12 +89,14 @@ def archive(path):
         b = f.read(230734158 - 177151528 + 4096)
         full = vectors(b, 37301, 182, 230734158 - 177151528,
                        ["Deploy", "datetime", "sfromtot", "depth_first", "depth_mean",
-                        "ind", "audits", "nBUZZ"])
+                        "ind", "audits", "nBUZZ"] +
+                       (["nBUZZ2", "BUZZ", "BUZZ2"] if follow_up else []))
         del b
         f.seek(527381899)
         b = f.read(534988669 - 527381899 + 1024)
     events = vectors(b, 53567, 17, 534988669 - 527381899,
-                     ["ind", "sfromtot", "GMTtime", "label"])
+                     ["ind", "sfromtot", "GMTtime", "label"] +
+                     (["label_orig", "duration"] if follow_up else []))
     loc = b.index(struct.pack(">II", 16, 44), 16 + 4 * len(events), 527596981 - 527381899)
     tags = list(strings(b, loc + 8, 44))
     if len(set(tags)) != 44 or not events.ind.isin(range(1, 45)).all():
