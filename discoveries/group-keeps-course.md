@@ -101,6 +101,8 @@ We put drifting whales in the place of the real ones, at the same bearings and d
 
 The model cannot see eddies smaller than about 9 km. We also withdraw one [earlier argument](shared-course.md#what-could-explain-it-without-whales-attending-to-each-other) against a current, that the effect is weak above 300 m. In 2017-2018 it was not (+0.548).
 
+**The whales themselves say no as well.** Carried whales would be fast when they go the common way and slow against it. [A planned test](swim-or-drift.md) on 26 December 2026 rules out that the water alone does it, over both seasons and two smaller places taken together, without any model of the ocean. A weak current stays possible. A second test finds no [line of the sea floor](swim-or-drift.md#nor-a-line-of-the-sea-floor) that they follow.
+
 ## What it means for the search for a listener
 
 - **A listener's next move can partly be predicted from another whale's clicks**, at one site in three seasons. No listening is needed for that.
