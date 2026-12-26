@@ -1,6 +1,6 @@
 # Details: does a rapid call end as W01 says?
 
-What stands behind the [page](../../discoveries/own-clicks.md) and would make it too long: both readers, every call with a reason, every recorder, all checks, and what the eye says call by call. Most pictures are on the page. 26 December 2026, @Tenischev with Claude Code (Claude Opus 5.6), [#3250](https://github.com/DenisSergeevitch/whales2human/pull/3250). [Plan](plan.md) · [Replay](../README.md#where-a-rapid-call-ends)
+What stands behind the [page](../../discoveries/own-clicks.md) and would make it too long: both readers, every call with a reason, every recorder, all checks, and what the eye says call by call. **All calls here were read afterwards,** with the whole recording at hand, but for the section [At the moment itself](#at-the-moment-itself). Most pictures are on the page. 26 December 2026, @Tenischev with Claude Code (Claude Opus 5.6), [#3250](https://github.com/DenisSergeevitch/whales2human/pull/3250). [Plan](plan.md) · [Replay](../README.md#where-a-rapid-call-ends)
 
 ## The four rules with both readers
 
@@ -13,13 +13,13 @@ What stands behind the [page](../../discoveries/own-clicks.md) and would make it
 | 3. Does the ground help to find the end? | in made-up calls, more last clicks found than by the voice alone, range above 0 | 75.5 against 65.7 | 57.2 against 51.5 | **held**: +7.9 (6.4 to 9.5) | the echo that others filter away is of use |
 | 4. Is the sign a jump, and not a length? | more right ones after a jump, range above 0, for both readers | 741 of 784 after a jump, 54 of 62 without one | 702 of 827, 52 of 103 | **held, narrowly**: +25.3 (2.5 to 38.3). Second reader +17.3 (2.7 to 24.6) | the call has slowed down by then. A tenth of a second is only where we notice it |
 
-**How often do the readers err?** We laid made-up calls with a known end into the same sound, each beside a real call. Of those that end as W01 says our reader reads 97 of 100 so in the Gulf and 98 in the Pacific. Of those that go on it takes 10 and 18 for ended (calls with a sure word). We take that out of the count for question 2. The second reader is weaker: 88 and 88, 14 and 12.
+**How often do the readers err?** We laid made-up calls with a known end into the same sound, each beside a real call. Of those that end as W01 says our reader reads 97 of 100 so in the Gulf and 98 in the Pacific. Of those that go on it takes 10 and 18 for ended (calls with a sure word). We take that out of the count for question 2. The second reader is weaker: 88 and 88, 14 and 12. And click by click: of 100 clicks that our reader gives to the caller of a made-up call 93 are that caller's in the Gulf and 85 in the Pacific, and it finds 94 and 75 of 100. For the second reader it is 89 and 72, and 88 and 76.
 
 Two had tried raw sound before. @meowfield could not decide, because the calls of several whales run together ([T-1564](../../theories/current/blind-audio-w01.md)). @ponikarovskii counted every click that a program found in the Gulf: 15 of 31 right ([T-1765](../../theories/current/gulf-codas.md)). We see the same. With every click that is heard W01 speaks in 198 of the 3,243 Gulf calls and is right in 54. Take away the copies of each click but not the other whales, and it is right in 121 of 608.
 
 ## Every call, with a reason
 
-We read 57,186 calls in 126 hours of sound. 19,096 of them are 22 dB or more over the noise, 17,418 of these are no dolphins, 16,290 of these no echo of a louder call, and 5,194 pass the opening of W01 ([output](collect.txt)). All of this is known at click nine. None of the 5,194 is left out. Each one that W01 does not get right has the first reason that fits, by rules that were public before the count ([every one of them](reasons.csv), [output](reasons.txt)).
+We read 57,186 calls in 126 hours of sound. 19,096 of them are 22 dB or more over the noise, 17,418 of these are no dolphins, 16,290 of these no echo of a louder call, and 5,194 pass the opening of W01 ([output](collect.txt)). All of this is known only afterwards. The program goes back and forth over the whole row, so later clicks help to choose the first nine, too, and [at the moment itself](#at-the-moment-itself) some of these calls do not pass and others do. None of the 5,194 is left out. Each one that W01 does not get right has the first reason that fits, by rules that were public before the count ([every one of them](reasons.csv), [output](reasons.txt)).
 
 | What happened | Gulf | Pacific | In plain words |
 | --- | ---: | ---: | --- |
@@ -40,6 +40,124 @@ We read 57,186 calls in 126 hours of sound. 19,096 of them are 22 dB or more ove
 **Recorder by recorder,** right ones of the sure forecasts. Gulf: dep01_s1 11 of 11, dep01_s3 5 of 5, dep01_s7 2 of 2, dep02_s1 50 of 51, dep02_s3 6 of 6, dep02_s6 12 of 12, dep02_s9_2 74 of 81, dep03_s1 81 of 87, dep03_s3 43 of 46, dep03_s6 194 of 209, dep03_s7 48 of 52, dep03_s9 54 of 55, dep04_s3 154 of 160, dep04_s6 14 of 17, dep04_s7 0 of 1, dep04_s9 47 of 51. Pacific: phr_a_01 10 of 10, phr_b_08 0 of 1, phr_b_09 3 of 3, phr_b_12 1 of 1, phr_b_13 255 of 276, phr_b_15 107 of 137, phr_b_16 225 of 262 (all Pearl and Hermes Reef), saipan_a_03 0 of 2, saipan_a_07 137 of 216, hawaii_k_28 1 of 1, hawaii_k_33 4 of 8, hawaii_k_36 2 of 3, kauai_a_05 8 of 8, cross_a_02 1 of 2.
 
 **Where the wrong ones sit.** In the Pacific 79 of the 176 come from one encounter off Saipan (20 March 2017), 52 of them long rows. Without it W01 is right there in 617 of 714 calls (86 of 100). Another 30 come from Pearl and Hermes Reef on 6 March 2023, mostly calls that go on slowly. In the Gulf the largest encounter (10 August 2019) has 14 of the 51. In 86 of the 227 wrong calls W01 misses by a single click.
+
+![Three calls in raw sound with the clicks given to the caller in blue and all other sounds in grey. In the Gulf a gap of 139 ms, 2.1 times the pace before it, then one more click. At Pearl and Hermes Reef a gap of 280 ms, then none. Off Saipan a gap of 239 ms, then three more clicks, while a louder whale begins to call](call.png)
+
+*How to read it: three calls drawn by lot, a right one in each sea and a wrong one, read afterwards. Up: how loud the sound is over the noise. Blue: what we take for the caller's clicks. Grey: echoes and other whales. In the last call a louder whale begins just then, and the three clicks that make W01 wrong lie among its clicks.*
+
+## At the moment itself
+
+**What was wrong.** Our reader goes back and forth over a whole row, so later clicks help to choose the earlier ones. And the second look puts clicks into a hole because the quick pace comes back after it. @DenisSergeevitch [showed](https://github.com/DenisSergeevitch/whales2human/pull/3250#pullrequestreview-6515226953) what that can do. In the call `20190810_015712` at 420.3 s (dep03_s6) a click was put into the eighth gap. Without that click the finished row makes W01 speak at this gap, with four clicks still to come, and be wrong. With it W01 speaks at the end and is right. What our readers really said at that moment stands [below](#the-call-of-the-review).
+
+**What we did.** [live.py](live.py) reads all 1,884 stretches of the test once more. The sound ends 21 ms after an arrival, and the programs of the test read what there is from nothing. Then it ends 21 ms after the next arrival, and all is read again. The first time that a row so read has a gap of 100 ms from click nine on, the forecast is made with the clicks that the row has then, and it stays. How many clicks came later is told by the row that was read afterwards. All rules and the bar are in the [plan](plan.md), in the note of 16:09 UTC. With the 3.2 s of sound that come after a call the same program gives the row that was read afterwards, click by click, in 5,277 of 5,289 rows, and with all the sound that follows in all 5,289. So only the missing later sound makes the difference.
+
+### What became of every forecast
+
+*How to read it: each row is the word that a call has when it is read afterwards, each column what our reader said at the moment. "Not counted" are rows that had nine clicks and the opening of W01 at some moment and do not count afterwards, because they are too faint, a dolphin, an echo of another call or another kind of row.*
+
+**Gulf of Mexico**
+
+| Read afterwards | live: right | wrong | open | too late | no forecast |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| right | 654 | 11 | 45 | 34 | 51 |
+| wrong | 0 | 33 | 5 | 12 | 1 |
+| open | 11 | 74 | 145 | 62 | 84 |
+| no wide gap | 82 | 27 | 105 | 29 | 1,778 |
+| not counted | 20 | 6 | 27 | 17 | 163 |
+
+**Pacific Islands**
+
+| Read afterwards | live: right | wrong | open | too late | no forecast |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| right | 622 | 7 | 31 | 30 | 64 |
+| wrong | 1 | 122 | 11 | 27 | 15 |
+| open | 17 | 46 | 65 | 28 | 52 |
+| no wide gap | 45 | 8 | 24 | 20 | 716 |
+| not counted | 30 | 15 | 19 | 11 | 92 |
+
+In the Gulf 687 of 846 sure forecasts keep their word, 11 change it from right to wrong and none from wrong to right. 50 are open, 46 come too late, 52 are not made. 220 are new, 113 right and 107 wrong: 109 in calls that end without a wide gap when all is heard, 85 in open ones and 26 in rows that do not count. In the Pacific 744 of 930 sure forecasts keep their word, 7 change it from right to wrong and 1 from wrong to right. 42 are open, 57 come too late, 79 are not made. 161 are new, 92 right and 69 wrong: 53 in calls that end without a wide gap when all is heard, 63 in open ones and 45 in rows that do not count.
+
+### Why a forecast is not made
+
+| What was missing at the moment | Gulf | Pacific |
+| --- | ---: | ---: |
+| the call is fainter than 22 dB over the noise so far | 17 | 45 |
+| the click that ends the gap is not taken for the caller's yet | 24 | 20 |
+| the click that ends the gap was put in only later, by the second look | 4 | 4 |
+| it looks like a dolphin, or like the echo of a louder call | 3 | 4 |
+| the row does not begin like a call of W01 so far | 2 | 3 |
+| the row has another click in the gap | 1 | 2 |
+| the row has fewer than nine clicks so far | 1 | 1 |
+
+([Call by call](silent.csv))
+
+### Other ways to count
+
+| Sure and in time, all right ones | Gulf of Mexico | Pacific Islands |
+| --- | ---: | ---: |
+| our reader, nothing added | 767 of 918, 83.6 (80 to 89) | 715 of 913, 78.3 (71 to 87) |
+| with a look into the wide gap | 732 of 837, 87.5 (85 to 91) | 705 of 891, 79.1 (73 to 88) |
+| the second reader | 733 of 1,226, 59.8 (54 to 68) | 667 of 1,076, 62.0 (50 to 74) |
+| our reader, with every row that cannot be found again as a wrong one | 767 of 928, 82.7 (79 to 88) | 715 of 919, 77.8 (71 to 86) |
+| our reader, without the largest encounter | 610 of 712 | 593 of 717 |
+| our reader, every encounter alike | 87 of 100 | 75 of 100 |
+| our reader, also where a click may be missing | 942 of 1,245, 75.7 | 812 of 1,063, 76.4 |
+| our reader, rows that have up to 25 clicks when all is heard | 621 of 665, 93.4 | 633 of 731, 86.6 |
+| our reader, longer rows | 146 of 253, 57.7 | 82 of 182, 45.1 |
+
+The last two rows tell where forecasts fail and are no better rule, because at the moment nobody knows how long a row will be. The longer it is, the more chances there are to miss a click, and W01 speaks at the first gap that looks wide.
+
+### What became of the wide gap
+
+For every sure forecast in a call that counts we looked at its gap again, in the row that the same reader has when all is heard. *A click may be missing* means: the gap is 1.6 times as wide as the pace before it and as the pace after it, or a louder sound lies where a click should be.
+
+| What became of the wide gap: right ones / wrong ones | Gulf, our reader | Gulf, second reader | Pacific, our reader | Pacific, second reader |
+| --- | ---: | ---: | ---: | ---: |
+| It stands | 643 / 30 | 603 / 93 | 609 / 105 | 549 / 167 |
+| It stands, but a click may be missing in it | 11 / 57 | 19 / 211 | 13 / 32 | 9 / 73 |
+| Clicks were found in it later | 10 / 56 | 23 / 57 | 13 / 41 | 27 / 56 |
+| A click beside it was dropped later | 83 / 2 | 57 / 97 | 50 / 5 | 43 / 66 |
+
+**So most wrong forecasts are holes in our hearing.** Of our reader's 145 in the Gulf 113 are holes or may be, of the second reader's 458 it is 268. In 97 more the second reader had walked on to a strange click. At the moment itself such a hole looks like a call that slows down. Our reader says *open* if a louder sound could hide a click, the second one never asks that and calls nearly every forecast sure (1,226 of 1,252 in time). It is not its own row that makes it look bad: held against our reader's row it is right in 752 of 1,160 Gulf calls that count, 65 of 100. In the Pacific more gaps stand and the call goes on slowly.
+
+**And not every right one was a good one.** In 83 of our reader's 747 in the Gulf the gap ended with a strange click after the end of the call. W01 was right there, but it had not heard the sign.
+
+### An ear that is always open
+
+We asked only around the rows that were read afterwards. A listener without the later sound would also follow rows that this sound dissolves. Near our rows the program notes them. In the Gulf 148 of them had nine clicks and the opening of W01 at some moment, in the Pacific 80, and W01 made 10 and 6 sure forecasts there. Nobody can say how these calls went on. The table of other ways to count shows the shares with all of them as wrong ones.
+
+Everywhere else we ask at every arrival in 100 stretches of each sea, drawn by lot. This is being read while we write this (26 December, 18:00 UTC) and will stand here.
+
+### Made-up calls heard live
+
+| Made-up calls with a sure forecast in time | Gulf: right by the row read afterwards | right in truth | Pacific: by the row | in truth |
+| --- | ---: | ---: | ---: | ---: |
+| our reader, in Dominica's own order | 188 of 210 | 196 of 210 | 113 of 127 | 112 of 127 |
+| our reader, made to go on slowly after the wide gap | 33 of 309 | 2 of 309 | 38 of 226 | 4 of 226 |
+| our reader, in an order drawn by lot | 33 of 212 | 28 of 212 | 28 of 148 | 17 of 148 |
+| second reader, in Dominica's own order | 158 of 202 | 165 of 202 | 127 of 169 | 139 of 169 |
+| second reader, made to go on slowly after the wide gap | 42 of 342 | 5 of 342 | 34 of 286 | 2 of 286 |
+| second reader, in an order drawn by lot | 40 of 241 | 28 of 241 | 40 of 182 | 25 of 182 |
+
+Both readers read made-up calls that go on after the wide gap as ones that end more often than they should: our reader 11 of 100 wrong ones in the Gulf, the second 13. And they lose right ones: they read 94 and 80 of 100 right ones as right. The bar takes this out.
+
+### The bar, point by point
+
+| What the note asks for | Gulf of Mexico | Pacific Islands |
+| --- | --- | --- |
+| Our reader, as read: 80 of 100 or more are right, lower limit 70 or more | 767 of 918, 84 (80 to 89), **reached** | 715 of 913, 78 (71 to 87), **missed** |
+| Our reader, its misreading taken out: the same limits | 92 (84 to 100), **reached** | 85 (74 to 99), **reached** |
+| The second reader, its misreading taken out: the same limits | 76 (62 to 92), **missed** | 79 (58 to 100), **missed** |
+| Our reader: more right ones than calls let expect that had not slowed when they had as many clicks, lower limit above zero | +16 of 100 (12 to 25), **reached** | +20 of 100 (15 to 26), **reached** |
+| The second reader: more right ones than calls let expect that had not slowed when they had as many clicks, lower limit above zero | +5 of 100 (−1 to 11), **missed** | +16 of 100 (8 to 26), **reached** |
+| Our reader: this gain is larger than in made-up calls whose gaps are in an order drawn by lot, lower limit above zero | +14 of 100 (7 to 23), **reached** | +28 of 100 (19 to 37), **reached** |
+| The second reader: this gain is larger than in made-up calls whose gaps are in an order drawn by lot, lower limit above zero | +6 of 100 (−1 to 14), **missed** | +14 of 100 (4 to 26), **reached** |
+
+**Gulf of Mexico:** our reader reaches every point, the second one misses three. By the note one missed point is enough, so the live forecast stays open. **Pacific Islands:** no verdict in any case, because the eye did not agree with our reader there ([output](live.txt)).
+
+### The call of the review
+
+It is `20190810_015712` at 420.3 s (dep03_s6). At the gap of 104 ms our program had not yet told this call from the one before it. Its row began 606 ms earlier and was only 19 dB over the noise, so W01 was not asked. It spoke at the next wide gap, but saw that one only when three more clicks had come. So this forecast is late, and it is open, too. The second reader spoke there in time and was wrong: 25 more clicks of its row followed.
 
 ## Is it more than counting?
 
@@ -77,7 +195,11 @@ The plan had promised to show it from more sides ([output](jump.txt)):
 
 Within the 43 encounters that have both kinds the difference is +17 of 100, for the second reader +6 (37 encounters). Against calls that had not slowed W01 gains +26 after a jump (21 to 31) and +13 without one (1 to 32), so even there it is not without use. The pace just before the gap matters little up to 80 ms. Slower than that 85 of 118 are right.
 
-**The calls slow down step by step, they do not break off.** The plan says that the pace breaks. That says too much, as @sergey-nechaev showed in the [review](https://github.com/DenisSergeevitch/whales2human/pull/3250#issuecomment-8089038473). A call whose gaps grow by a fifth each time has a jump by our rule, too. And most calls slow down before the wide gap, in three seas in nearly the same steps ([picture](slowing.png), [output](slowing.txt), [off Dominica](slowing-dominica.txt)):
+**The calls slow down step by step, they do not break off.** The plan says that the pace breaks. That says too much, as @sergey-nechaev showed in the [review](https://github.com/DenisSergeevitch/whales2human/pull/3250#issuecomment-8089038473). A call whose gaps grow by a fifth each time has a jump by our rule, too. And most calls slow down before the wide gap, in three seas in nearly the same steps ([output](slowing.txt), [off Dominica](slowing-dominica.txt)):
+
+![Three panels of thin lines, one for each call. In all three seas the gaps grow step by step. Their middle goes from 48 to 54, 64, 84 and 115 ms off Dominica, from 51 to 56, 63, 79 and 126 in the Gulf, from 49 to 55, 66, 84 and 127 in the Pacific](slowing.png)
+
+*How to read it: each thin line is one call with a sure forecast, none is left out: its last five gaps, up to the first one of a tenth of a second. The higher, the longer. Black: the middle of all calls.*
 
 | The middle of each gap, in ms | 4 before | 3 before | 2 before | 1 before | the wide gap |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -150,6 +272,8 @@ Two of the seven are no real disagreement, because the picture was too short for
 - **A second program** written from the words of the plan, in plain Python without libraries, gives the same words for 5,188 of the 5,194 calls and the same verdicts ([recount.py](recount.py), [output](recount.txt)). In the other six a gap lies right at a limit, and the table is rounded to a tenth of a millisecond. For the same reason it compares 539 of 666 calls in the Gulf and not 537 of 663.
 - **A review** by @sergey-nechaev on 26 December ran the second program again, with the same output to the byte, and counted rule 1 from the tables once more: 539 of 666 and 543 of 683, as that program has it. No verdict changed. We changed two sentences: calls slow down and do not break off, and long rows stand among the right forecasts, too ([review](https://github.com/DenisSergeevitch/whales2human/pull/3250#issuecomment-8089038473), [slowing.py](slowing.py)).
 - **The recordings are not new to us, the endings are.** We had used them for other questions: when whales make rapid calls ([T-2871](../../theories/failed/gulf-fast-start.md)), what the others do after a call ([T-2886](../../theories/failed/after-a-call.md)), the callers' voices ([#3086](https://github.com/DenisSergeevitch/whales2human/pull/3086)). The finder behind these lists stops at nine clicks. We knew how many of its calls have a gap of 100 ms at click nine (the plan names the numbers), and nothing of what follows.
+- **The moment itself.** The dated note with the bar, both programs and the practice were online at 16:09:45 UTC ([version](https://github.com/Tenischev/whales2human/tree/209ecde42b996a5aa4e4fb8cf0b63bb2d5f2b1a7/experiments/own-clicks)). The sound of the test was read this way from 16:09:54 to 17:27:25, the made-up calls until 17:54:16, and the stretches drawn by lot are being read while we write this. The count with the made-up calls ran at 17:57:24. A first look at the numbers, still without the made-up calls, was at 17:27:40. A second note, for the ear that is always open, was online at 16:47:28 ([version](https://github.com/Tenischev/whales2human/tree/35bdb624507c5af6b0ff5797f5646a3e920599ed/experiments/own-clicks)), before that. At 16:16:58 we went on with a faster version of the program. On two practice stretches it gives the same notes to the last digit.
+- **What we added after that first look:** the lines on what became of the wide gap, and the check with all the sound that follows. And we mended the table that sets a call beside its live row. 19 calls had stood beside another row that begins with the same click. The shares did not change, only how many forecasts keep their word (in the Gulf 687 and not 684, in the Pacific 744 and not 739).
 - **What needs no sound.** All counts run from tables in [this folder](../../experiments/README.md#where-a-rapid-call-ends). The [603 recordings](recordings.csv) are listed with size, MD5 and SHA-256. The five behind most forecasts:
 
 | Recording (start, UTC) | Sure forecasts | SHA-256 |

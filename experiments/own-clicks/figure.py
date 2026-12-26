@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """The pictures of the page.
 
-    python3 figure.py ways calls.csv live.csv ways.png      what W01 can do with the same calls, heard in six ways
+    python3 figure.py ways calls.csv live.csv ways.png      what W01 can do with the same calls, heard in seven ways
     python3 figure.py ends calls.csv ends.png          every sure forecast: how many clicks were left after the first gap of 100 ms
     python3 figure.py call calls.csv PICKS call.png    single calls in the raw sound. PICKS: file@start,file@start,... or lot: three drawn by lot, one right in each sea and one wrong
+    python3 figure.py moment calls.csv others.csv live.csv PICK moment.png    one call at the moment of its forecast and afterwards. PICK: file@start, or lot: a wrong forecast of the Gulf in whose gap clicks were found later
     python3 figure.py jumps calls.csv S01.csv jumps.png    the same against the size of the jump, beside the calls off Dominica on which W01 was found
 """
 import collections, csv, sys
@@ -20,20 +21,20 @@ def rows(path): return list(csv.DictReader(open(path)))
 
 
 def ways(calls, live, out):
-    """the last bar: live.csv, the reader of the test with nothing that it heard after the forecast. A gap that it saw too late stands with the open ones, a call that never had nine clicks by then cannot start"""
-    R = rows(calls); at = {(r["file"], r["start"]): live_count.word(r, "cut") for r in rows(live)}; tell = dict(late="open", silent="no forecast"); W = [("as_heard", "every click that is heard"), ("copies_out", "every click but the copies"), ("voice", "clicks given to one caller, by voice alone"), ("place", "the same with the ground's echo: the test"), ("second", "the second reader"), ("live", "the test's reader at the moment itself")]
-    for r in R: x = at.get((r["file"], r["start"]), "not eligible"); r["live"] = tell.get(x, x)
-    C = [("right", BLUE, "white"), ("wrong", ORANGE, INK), ("open", "#c9c9c4", INK), ("no forecast", "#e9e9e5", INK), ("not eligible", "white", SOFT)]; fig, ax = plt.subplots(1, 2, figsize=(12, 4.1), sharey=True); fig.subplots_adjust(.268, .115, .99, .77, wspace=.05)
+    """the last two bars: live.csv, both readers with nothing that they heard after the forecast. A gap that was seen too late stands with the open ones, a call that never had nine clicks by then cannot start"""
+    R = rows(calls); at = {(r["file"], r["start"]): r for r in rows(live) if r["kind"] == "counted"}; tell = dict(late="open", silent="no forecast"); W = [("as_heard", "every click that is heard"), ("copies_out", "every click but the copies"), ("voice", "clicks given to one caller, by voice alone"), ("place", "the same with the ground's echo: the test"), ("second", "the second reader"), ("live", "the test's reader at the moment itself"), ("live_second", "the second reader at the moment itself")]
+    for r in R: x = at.get((r["file"], r["start"])); r["live"], r["live_second"] = (tell.get(w, w) for w in ((live_count.word(x, "cut"), live_count.word(x, "second")) if x else ("not eligible",) * 2))
+    C = [("right", BLUE, "white"), ("wrong", ORANGE, INK), ("open", "#c9c9c4", INK), ("no forecast", "#e9e9e5", INK), ("not eligible", "white", SOFT)]; fig, ax = plt.subplots(1, 2, figsize=(12, 4.6), sharey=True); fig.subplots_adjust(.268, .105, .99, .79, wspace=.05); low = lambda w: .25 * w.startswith("live")
     for a, sea in zip(ax, SEAS):
         Q = [r for r in R if r["sea"] == sea]
         for i, (w, name) in enumerate(W):
-            n = collections.Counter(r[w] for r in Q); x = 0; y = len(W) - 1 - i - (.25 if w == "live" else 0)
+            n = collections.Counter(r[w] for r in Q); x = 0; y = len(W) - 1 - i - low(w)
             for k, c, ink in C:
                 v = 100 * n[k] / max(1, len(Q)); a.barh(y, v, .68, left=x, color=c, edgecolor="#bbbbb6" if k == "not eligible" else "white", lw=.8 if k == "not eligible" else 1.6)
                 if v >= 4: a.text(x + v / 2, y, f"{n[k]:,}", ha="center", va="center", color=ink, fontsize=9)
                 x += v
         a.set_xlim(0, 100); a.set_title(f"{SEAS[sea]}, {len(Q):,} calls", loc="left", fontsize=11, fontweight="bold"); a.set_xlabel("of 100 calls"); a.tick_params(length=0); [a.spines[s].set_visible(False) for s in ("top", "right", "left")]
-    ax[0].set_yticks([len(W) - 1 - i - (.25 if w == "live" else 0) for i, (w, _) in enumerate(W)]); ax[0].set_yticklabels([n for _, n in W], color=INK)
+    ax[0].set_yticks([len(W) - 1 - i - low(w) for i, (w, _) in enumerate(W)]); ax[0].set_yticklabels([n for _, n in W], color=INK)
     fig.legend([plt.Rectangle((0, 0), 1, 1, fc=c, ec="#bbbbb6", lw=.6) for _, c, _ in C], ["W01 is right", "W01 is wrong", "open: a click may be missing", "no gap of 100 ms, no forecast", "W01 cannot start"], loc="upper left", bbox_to_anchor=(.263, 1.), ncol=5, frameon=False, fontsize=9.5, handlelength=1.1, columnspacing=1.6)
     fig.savefig(out, dpi=170); plt.close(fig)
 
@@ -74,6 +75,23 @@ def call(calls, picks, out):
     a.set_xlabel("ms since the first click"); fig.savefig(out, dpi=170); plt.close(fig)
 
 
+def moment(calls, others, live, pick, out):
+    """above: what our reader had when it spoke, and nothing of what it had not heard. Below: the same call when all is heard"""
+    import count, listen
+    C = {(r["file"], r["start"]): r for r in count.table(calls, others)}; L = [r for r in rows(live) if r["kind"] == "counted" and live_count.word(r, "cut") == "wrong" and r["sea"] == "gulf" and int(r["clicks"]) <= 25 and live_count.fate(r, C[r["file"], r["start"]], "cut") == "clicks were found in it"]
+    r = L[np.random.default_rng(1).integers(len(L))] if pick == "lot" else next(r for r in rows(live) if r["kind"] == "counted" and f"{r['file']}@{r['start']}" == pick); q = C[r["file"], r["start"]]; first = float(r["start"]); T = np.r_[0, np.cumsum(q["g"])]; g = np.array([float(x) for x in r["cut_gaps_ms"].split()]) / 1e3; k = int(r["cut_click"]); u = np.r_[0, np.cumsum(g)]; u += float(r["cut_end_ms"]) / 1e3 - u[k - 1]
+    w = listen.sea(r["deployment"]); name, size = listen.files(r["deployment"])[r["file"]]; x, t0 = w.sound(name, size, max(0, first + min(T[0], u[0]) - 1.5), first + T[-1] + 1.5); y = np.asarray(listen.flat(x, w), float); noise = np.median(np.median(np.abs(y[:len(y) // 2000 * 2000].reshape(-1, 2000)), 1) / .6745) ** 2
+    e = 10 * np.log10(np.maximum(np.convolve(y ** 2, np.ones(10) / 10, "same") / noise, 1e-3)); n = int(.0006 * w.F4); e = e[:len(e) // n * n].reshape(-1, n).max(1); t = t0 + (np.arange(len(e)) + .5) * n / w.F4 - first; a, b = min(T[0], u[0]) - .1, T[-1] + .3; s = (t > a) & (t < b); t, e = 1e3 * t[s], np.maximum(e[s], 8); T, u = 1e3 * T, 1e3 * u; end = u[k - 1]; top = e.max() + 14
+    new = [v for v in T if v < end - 1 and np.abs(u - v).min() > 1]; fig, ax = plt.subplots(2, 1, figsize=(12, 5), sharex=True); fig.subplots_adjust(.05, .1, .99, .93, hspace=.3)
+    for i, (z, mine) in enumerate(((ax[0], u), (ax[1], T))):
+        here = t <= end + 21 if i == 0 else t < np.inf; own = np.any([(t > v - 1.5) & (t < v + 2) for v in mine], 0); late = np.any([(t > v - 1.5) & (t < v + 2) for v in new], 0) & (i == 1)
+        for on, colour in ((here & ~own, "#c4c4bf"), (here & own & ~late, BLUE), (late, ORANGE)): z.fill_between(t, 8, np.where(on, e, 8), color=colour, lw=0)
+        z.set_ylim(8, top); z.set_xlim(t[0], t[-1]); z.tick_params(length=0); [z.spines[v].set_visible(False) for v in ("top", "right")]; z.set_ylabel("dB over noise"); h = top - 6
+        if i == 0: z.axvspan(end + 21, t[-1], color="#f4f4f1", lw=0); z.annotate("", (end, h), (u[k - 2], h), arrowprops=dict(arrowstyle="<->", color=ORANGE, lw=1.3)); z.text(end + 27, h, f"{end - u[k - 2]:.0f} ms without a click of the caller. W01 says: at most two more", va="center", fontsize=9.5); z.text(end + 27, top - 16, "not heard yet", va="center", fontsize=9.5, color=SOFT)
+        else: z.text(end + 27, h, f"orange: clicks found only now. {int((T > end + 1).sum())} more come after the gap", va="center", fontsize=9.5)
+    ax[0].set_title(f"At the moment of the forecast. {SEAS[r['sea']]}, {r['deployment']}, {q['utc']} UTC", loc="left", fontsize=10.5, fontweight="bold"); ax[1].set_title("The same call when all is heard", loc="left", fontsize=10.5, fontweight="bold"); ax[1].set_xlabel("ms since the first click"); fig.savefig(out, dpi=170); plt.close(fig); print(r["file"], r["start"], "out of", len(L), "clicks found", len(new), "in the gap", sum(v > u[k - 2] + 1 for v in new), "left", int((T > end + 1).sum()), "gap", round(end - u[k - 2], 1))
+
+
 def jumps(calls, source, out, top=9):
     import made_up, jump
     ms = lambda x: np.array([float(v) for v in x.split()]) / 1e3; P = [("Off Dominica, the calls on which W01 was found", [(jump.jump(np.array(g)), len(g)) for g in made_up.times(source)])]
@@ -88,4 +106,4 @@ def jumps(calls, source, out, top=9):
     ax[0].set_ylabel("clicks left after it"); fig.savefig(out, dpi=170); plt.close(fig)
 
 
-if __name__ == "__main__": dict(ways=ways, ends=ends, call=call, jumps=jumps)[sys.argv[1]](*sys.argv[2:])
+if __name__ == "__main__": dict(ways=ways, ends=ends, call=call, moment=moment, jumps=jumps)[sys.argv[1]](*sys.argv[2:])

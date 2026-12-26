@@ -38,6 +38,14 @@ def against(R, way):
     return o
 
 
+def fate(r, q, way):
+    """what became of the wide gap at which a reader spoke, in its row of the call q that was read afterwards"""
+    t = np.r_[0., np.cumsum(q["g2" if way == "second" else "g"])]; b = float(r[way + "_end_ms"]) / 1e3; a = b - float(r["second_gap_ms"] if way == "second" else r["cut_gaps_ms"].split()[int(r["cut_click"]) - 2]) / 1e3
+    if ((t > a + count.SAME) & (t < b - count.SAME)).any(): return "clicks were found in it"
+    if max(np.abs(t - a).min(), np.abs(t - b).min()) >= count.SAME: return "a click beside it was dropped"
+    return "it stands, but a click may be missing in it" if q["second" if way == "second" else "place"] == "open" else "it stands"
+
+
 def share(name, hit, unit):
     if not hit: print(f"      {name}: none"); return 0, np.nan, np.nan, 0
     a, b = count.limits(hit, unit) if len(set(unit)) > 1 else (np.nan, np.nan); big, most = collections.Counter(unit).most_common(1)[0]; rest = [h for h, u in zip(hit, unit) if u != big]
@@ -56,9 +64,9 @@ def crossed(head, rows, T):
 
 def real(sea, Q, R, silent):
     """Q: the calls read afterwards. R: the rows that had nine clicks at some moment live. silent: why a forecast was not made"""
-    key = lambda r: (r["file"], r["start"]); at, then = {key(r): r for r in R}, {key(r): r for r in Q}; kinds = collections.Counter(r["kind"] for r in R); known = [r for r in R if r["kind"] != "lost"]; w = [r["whole"] == "1" for r in known]
+    key = lambda r: (r["file"], r["start"]); at, then = {key(r): r for r in R if r["kind"] == "counted"}, {key(r): r for r in Q}; kinds = collections.Counter(r["kind"] for r in R); known = [r for r in R if r["kind"] != "lost"]; w = collections.Counter(r["whole"] for r in known)
     print(f"\n{sea.upper()}: {len(Q)} calls read afterwards, {kinds['counted']} of them had nine clicks and the opening of W01 at some moment live. {kinds['other']} more rows had, that do not count afterwards, and {kinds['lost']} that cannot be found again")
-    keep = {}; print(f"   with the sound that comes after the call the same program gives the row that was read afterwards, click by click, in {sum(w)} of {len(w)}")
+    keep = {}; print(f"   with the 3.2 s of sound that come after the call the same program gives the row that was read afterwards, click by click, in {w['1']} of {len(known)}, with all the sound that follows in {w['1'] + w['2']}")
     for way, name in NAMES.items():
         print(f"   {name.upper()}"); old = "second" if way == "second" else "place"; T = collections.Counter((r[old], word(at[key(r)], way) if key(r) in at else "silent") for r in Q); T.update(("not counted", word(r, way)) for r in known if r["kind"] == "other")
         crossed("read afterwards", (*count.WORDS, "open", "not counted"), T); lost = [word(r, way) for r in R if r["kind"] == "lost" and r[way + "_click"]]; print(f"      forecasts of rows that cannot be found again: {len(lost)}, sure and in time {lost.count('lost')}")
@@ -69,6 +77,10 @@ def real(sea, Q, R, silent):
         print(f"      of the {len(sure)} sure forecasts read afterwards {n['same word']} have the same word live" + (f" ({n['same click']} at the same click)" if way != "second" else "") + f", {n['other word']} the other one, {n['open']} are open, {n['late']} come too late, {n['silent']} are not made")
         if way == "cut" and silent: c = collections.Counter(silent[key(r)] for r in sure if key(r) in silent); [print(f"         not made, {x}: {m}") for x, m in c.most_common()]
         f = [r for r in known if word(r, way) in SURE]; new = sum(r["kind"] == "other" or then[key(r)][old] not in SURE for r in f); keep[way] = [share("sure and in time", [word(r, way) == "right" for r in f], [r["encounter"] for r in f])]; print(f"         {new} of these {len(f)} were no sure forecasts afterwards")
+        long = [int(r["second_clicks" if way == "second" else "clicks"]) > count.LONGEST for r in f]; print("         " + ", ".join(f"in rows that have {name} {count.LONGEST} clicks in the end right {sum(word(r, way) == 'right' for r, on in zip(f, long) if on == more)} of {long.count(more)}" for more, name in ((False, "up to"), (True, "more than"))))
+        if way != "look":
+            for x in SURE: T = collections.Counter(fate(r, then[key(r)], way) for r in f if r["kind"] == "counted" and word(r, way) == x); print(f"         what became of the wide gap afterwards, {sum(T.values())} {x} ones that count: " + ", ".join(f"{k} {v}" for k, v in T.most_common()))
+        if way == "second": o = [int((np.cumsum(then[key(r)]["g"]) > float(r["second_end_ms"]) / 1e3 + count.SAME).sum()) <= 2 for r in f if r["kind"] == "counted"]; print(f"         held against the row of our reader and not its own, right {sum(o)} of {len(o)} that count")
         if way == "cut": share("the same, with those of rows that cannot be found again as wrong ones", [word(r, way) == "right" for r in R if word(r, way) in (*SURE, "lost")], [r["encounter"] for r in R if word(r, way) in (*SURE, "lost")])
         f = [r for r in known if word(r, way) in (*SURE, "open")]; share("all in time, also the open ones", [int(r[way + "_left"]) <= 2 for r in f], [r["encounter"] for r in f])
         if way != "look": G = against(known, way); keep[way] += [G, gain("against counting, all in time", G, [u for u, *_ in G])]
@@ -84,7 +96,7 @@ def everywhere(D, A, R):
 
 def made(M, Q, R, keep):
     """the made-up calls, whose end is known. A click of theirs counts if it is an arrival at all"""
-    tell = lambda r, way: {"silent": "no forecast"}.get(word(r, way), word(r, way)); at = {(r["file"], r["start"]): r for r in R}; more = lambda G: [h - x for _, h, x in G]
+    tell = lambda r, way: {"silent": "no forecast"}.get(word(r, way), word(r, way)); at = {(r["file"], r["start"]): r for r in R if r["kind"] == "counted"}; more = lambda G: [h - x for _, h, x in G]
     print(f"   MADE-UP CALLS HEARD LIVE: {len(M)}, {sum(map(count.good, M))} of them found and of {count.LOUD:g} dB and more. In truth: what W01 says about the clicks that were laid into the sound")
     for way, name in NAMES.items():
         print(f"   {name.upper()}"); crossed("in truth", (*count.WORDS, "not eligible"), collections.Counter((r["truth"], word(r, way)) for r in M)); f = [r for r in M if count.good(r) and word(r, way) in SURE]

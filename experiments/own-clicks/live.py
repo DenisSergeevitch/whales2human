@@ -366,9 +366,11 @@ def stretch(x, t0, w, F, only=None, everywhere=False):
     for n, note in notes.items():
         note["second"], note["second_states"], whole = follow(y, f4, t0, note["nine"]); note["second_clicks"] = len(whole)
         if n < 0: continue
-        T = F[n]["t"][-1]; i = int(np.searchsorted(s.t, T + REACH)) - 1; q = None                                        # the same program with the sound that comes after the call: does it give the row that was read afterwards?
-        while q is None: q = s.upto(i, first(T, [n])); i -= 1
-        note["whole"] = any(len(t) == len(F[n]["t"]) and np.abs(t - F[n]["t"]).max() < 2e-4 for t in (listen.mend(y, f4, t0, q, np.searchsorted(q.at, o))[0] for o, _ in rows(q, ear.PLACE, {}, store) if abs(s.t[o[-1]] - T) < 2e-4))
+        T, note["whole"] = F[n]["t"][-1], 0
+        for tells, i in (1, int(np.searchsorted(s.t, T + REACH)) - 1), (2, len(s.t) - 1):                                # the same program with REACH of sound after the call, else with all that follows: does it give the row that was read afterwards?
+            q = None
+            while q is None: q = s.upto(i, first(T, [n])); i -= 1
+            if any(len(t) == len(F[n]["t"]) and np.abs(t - F[n]["t"]).max() < 2e-4 for t in (listen.mend(y, f4, t0, q, np.searchsorted(q.at, o))[0] for o, _ in rows(q, ear.PLACE, {}, store) if abs(s.t[o[-1]] - T) < 2e-4)): note["whole"] = tells; break
     return {n: v for n, v in notes.items() if n >= 0}, [dict(v, start=-(n + 1) / 1e4) for n, v in notes.items() if n < 0]
 
 
@@ -407,21 +409,21 @@ def draw(table, number, out):
     with open(out, "w", newline="") as f: w = csv.DictWriter(f, list(R[0]), lineterminator="\n"); w.writeheader(); w.writerows(R[i] for i in q)
 
 
-CELLS = dict(cut="click after sure left run_ms pace_ms states end_ms gaps_ms", look="click after sure left end_ms found", second="click after sure left run_ms pace_ms states end_ms")
+CELLS = dict(cut="click after sure left run_ms pace_ms states end_ms gaps_ms", look="click after sure left end_ms found", second="click after sure left run_ms pace_ms states end_ms gap_ms")
 COLUMNS = "sea deployment encounter file start kind clicks second_clicks since_ms level colour whole".split() + [f"{way}_{x}" for way in WAYS for x in CELLS[way].split()]
 
 
 def cells(v, way, start, clicks):
     """the forecast of one way as cells of a table. click: number of the click that ends the wide gap, in the row as it was then; after: clicks that were heard after it before the gap was seen; left: clicks of the row read afterwards that come after it; run_ms, pace_ms: time since the first click and pace of the opening.
     states, for calls of up to 25 clicks: gaps so far, time since the first click, pace, clicks still to come, for each click before W01 speaks"""
-    x = v[way]; o = {} if x is None else dict(click=x["gap"] + 1, after=x["after"], sure=int(x["sure"]), left="" if x["left"] is None else x["left"], run_ms=f"{1e3 * (x['end'] - x['t'][0]):.1f}", pace_ms=f"{1e3 * x['pace']:.2f}", end_ms=f"{1e3 * (x['end'] - start):.1f}",
+    x = v[way]; o = {} if x is None else dict(click=x["gap"] + 1, after=x["after"], sure=int(x["sure"]), left="" if x["left"] is None else x["left"], run_ms=f"{1e3 * (x['end'] - x['t'][0]):.1f}", pace_ms=f"{1e3 * x['pace']:.2f}", end_ms=f"{1e3 * (x['end'] - start):.1f}", gap_ms=f"{1e3 * (x['end'] - x['t'][x['gap'] - 1]):.1f}",
                                                gaps_ms=" ".join(f"{1e3 * g:.1f}" for g in np.diff(x["t"])), found=" ".join(f"{a}:{b}:{c:.2f}:{e:.2f}" for a, b, c, e in x.get("found", ())))
     o["states"] = " ".join(f"{a}:{1e3 * b:.0f}:{1e3 * c:.1f}:{e}" for a, b, c, e in v[way + "_states"] if e is not None) if clicks and clicks <= count.LONGEST else ""; return o
 
 
 def collect(table, keep, out, calls, live):
     """kind: counted, a call of calls.csv; other, a row that was read afterwards and does not count there; lost, none that was read afterwards has half of its clicks. Stretches that are not in LIVE are left out"""
-    E = count.encounters(table); K = {(r["file"], r["start"]) for r in csv.DictReader(open(calls))}; R = []; has = lambda a, d, f, k: (pathlib.Path(a) / f"{d}_{f}_{k:02d}.pkl").exists(); get = lambda a, d, f, k: pickle.load(open(pathlib.Path(a) / f"{d}_{f}_{k:02d}.pkl", "rb")); E = {x: e for x, e in E.items() if has(out, *x)}
+    E = count.encounters(table); K = {(r["file"], r["start"], int(r["clicks"])) for r in csv.DictReader(open(calls))}; R = []; has = lambda a, d, f, k: (pathlib.Path(a) / f"{d}_{f}_{k:02d}.pkl").exists(); get = lambda a, d, f, k: pickle.load(open(pathlib.Path(a) / f"{d}_{f}_{k:02d}.pkl", "rb")); E = {x: e for x, e in E.items() if has(out, *x)}
     for (d, f, k), e in E.items():
         (notes, lost), F, gone = get(out, d, f, k), get(keep, d, f, k), []; beside = [c for x in (k - 1, k + 1) if lost and has(keep, d, f, x) for c in get(keep, d, f, x)]
         for v in lost:                                                                                      # a row that begins in the stretch before or after, or is in its list, belongs there; and the same row may have been noted twice
@@ -429,7 +431,7 @@ def collect(table, keep, out, calls, live):
             if listen.STEP * k <= t[0] < listen.STEP * (k + 1) and partner(t, beside) is None and partner(t, gone) is None: gone.append(dict(v, t=t))
         for n, v in [*notes.items(), *((None, v) for v in gone)]:
             start = v["start"] if n is None else F[n]["t"][0]; at = f"{start:.4f}"; clicks = 0 if n is None else len(F[n]["t"])
-            r = dict(sea="gulf" if d[:3] == "dep" else "pacific", deployment=d, encounter=e, file=f, start=at, kind="lost" if n is None else "counted" if (f, at) in K else "other", clicks=clicks or "", second_clicks=v["second_clicks"], since_ms=f"{1e3 * (v['since'] - start):.1f}", level=v["level"], colour=v["hue"], whole="" if n is None else int(v["whole"]))
+            r = dict(sea="gulf" if d[:3] == "dep" else "pacific", deployment=d, encounter=e, file=f, start=at, kind="lost" if n is None else "counted" if (f, at, clicks) in K else "other", clicks=clicks or "", second_clicks=v["second_clicks"], since_ms=f"{1e3 * (v['since'] - start):.1f}", level=v["level"], colour=v["hue"], whole="" if n is None else int(v["whole"]))
             for way in WAYS: r.update({f"{way}_{x}": y for x, y in cells(v, way, start, v["second_clicks"] if way == "second" else clicks).items() if x in CELLS[way].split()})
             R.append(r)
     R.sort(key=lambda r: (r["sea"], r["encounter"], r["file"], float(r["start"])))
@@ -444,8 +446,8 @@ REASONS = ("the click that ends the gap was put in by the second look only later
 def missing(a):
     """for the calls S of a stretch: what was not there at the moment at which the wide gap of the row read afterwards ended"""
     (d, stem, k), S, keep = a; w = listen.sea(d); f4 = w.F4; F = pickle.load(open(pathlib.Path(keep) / f"{d}_{stem}_{k:02d}.pkl", "rb")); x, t0 = sound(d, stem, k); y = listen.flat(x, w).astype(float); s = Heard(y, f4, t0); store = Store(); o = []
-    for start in S:
-        t = min(F, key=lambda c: abs(c["t"][0] - float(start)))["t"]; T = t[W.forecast(t)[1]]; i = int(np.argmin(np.abs(s.t - T))); q = s.upto(i, int(np.searchsorted(s.t, min(T - BACK, t[0] - 5)))) if abs(s.t[i] - T) < SAME else None
+    for start, clicks in S:
+        t = next(c["t"] for c in F if f"{c['t'][0]:.4f}" == start and len(c["t"]) == clicks); T = t[W.forecast(t)[1]]; i = int(np.argmin(np.abs(s.t - T))); q = s.upto(i, int(np.searchsorted(s.t, min(T - BACK, t[0] - 5)))) if abs(s.t[i] - T) < SAME else None
         if q is None: o.append((stem, start, REASONS[0])); continue
         R = [r for r, _ in rows(q, ear.PLACE, {}, store) if r[-1] == i and sum(np.abs(t - s.t[a]).min() < SAME for a in r) >= len(r) / 2]
         if not R: o.append((stem, start, REASONS[1])); continue
@@ -456,16 +458,16 @@ def missing(a):
 
 def why(table, keep, live, calls, out, procs):
     """the first reason that fits for each sure forecast of calls.csv that our reader does not make live"""
-    L = {(r["file"], r["start"]) for r in csv.DictReader(open(live)) if r["cut_click"]}; S = collections.defaultdict(list); D = {(r["file"], int(r["stretch"])): r["deployment"] for r in csv.DictReader(open(table))}
+    L = {(r["file"], r["start"]) for r in csv.DictReader(open(live)) if r["kind"] == "counted" and r["cut_click"]}; S = collections.defaultdict(list); D = {(r["file"], int(r["stretch"])): r["deployment"] for r in csv.DictReader(open(table))}
     for r in csv.DictReader(open(calls)):
-        if r["place"] in ("right", "wrong") and (r["file"], r["start"]) not in L: k = int(float(r["start"]) // listen.STEP); S[D[r["file"], k], r["file"], k].append(r["start"])
+        if r["place"] in ("right", "wrong") and (r["file"], r["start"]) not in L: k = int(float(r["start"]) // listen.STEP); S[D[r["file"], k], r["file"], k].append((r["start"], int(r["clicks"])))
     [listen.files(d) for d in sorted({a[0] for a in S})]
     with Pool(int(procs)) as p: R = sorted((x for o in p.imap_unordered(missing, [(a, v, keep) for a, v in S.items()]) for x in o), key=lambda x: (x[0], float(x[1])))
     with open(out, "w", newline="") as f: w = csv.writer(f, lineterminator="\n"); w.writerow("file start reason".split()); w.writerows(R)
     print(len(R), "sure forecasts read afterwards are not made live"); [print(f"   {n} {x}") for x, n in collections.Counter(r[2] for r in R).most_common()]
 
 
-MADE = "sea number order host true_clicks truth found level clicks second_clicks".split() + [f"{way}_{x}" for way in WAYS for x in CELLS[way].split() if x not in ("end_ms", "gaps_ms", "found")] + [way + "_true" for way in WAYS]
+MADE = "sea number order host true_clicks truth found level clicks second_clicks".split() + [f"{way}_{x}" for way in WAYS for x in CELLS[way].split() if x not in ("end_ms", "gaps_ms", "gap_ms", "found")] + [way + "_true" for way in WAYS]
 
 
 def made_one(a):

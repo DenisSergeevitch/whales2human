@@ -1,6 +1,6 @@
 
 GULF: 120 calls read afterwards, 115 of them had nine clicks and the opening of W01 at some moment live. 10 more rows had, that do not count afterwards, and 1 that cannot be found again
-   with the sound that comes after the call the same program gives the row that was read afterwards, click by click, in 125 of 125
+   with the 3.2 s of sound that come after the call the same program gives the row that was read afterwards, click by click, in 125 of 125, with all the sound that follows in 125
    OUR READER, NOTHING ADDED
       read afterwards        right   wrong    open    late  silent   <- live
       right                      9       0       0       0       3
@@ -13,6 +13,9 @@ GULF: 120 calls read afterwards, 115 of them had nine clicks and the opening of 
          not made, the click that ends the gap is not taken for the caller's yet: 3
       sure and in time: right 10 of 12 = 0.833 (0.429 to 1.000) in 5 encounters; without the largest (6) 4 of 6; every encounter alike 0.700
          2 of these 12 were no sure forecasts afterwards
+         in rows that have up to 25 clicks in the end right 10 of 11, in rows that have more than 25 clicks in the end right 0 of 1
+         what became of the wide gap afterwards, 10 right ones that count: it stands 9, a click beside it was dropped 1
+         what became of the wide gap afterwards, 1 wrong ones that count: it stands 1
       the same, with those of rows that cannot be found again as wrong ones: right 10 of 12 = 0.833 (0.429 to 1.000) in 5 encounters; without the largest (6) 4 of 6; every encounter alike 0.700
       all in time, also the open ones: right 18 of 21 = 0.857 (0.429 to 0.955) in 5 encounters; without the largest (14) 5 of 7; every encounter alike 0.686
       against counting, all in time: right 13 of 14, calls that had not slowed when they had as many clicks let expect 10.8, more by +0.155 (+0.056 to +0.750)
@@ -27,6 +30,7 @@ GULF: 120 calls read afterwards, 115 of them had nine clicks and the opening of 
       of the 13 sure forecasts read afterwards 10 have the same word live (9 at the same click), 0 the other one, 0 are open, 0 come too late, 3 are not made
       sure and in time: right 10 of 12 = 0.833 (0.429 to 1.000) in 5 encounters; without the largest (6) 4 of 6; every encounter alike 0.700
          2 of these 12 were no sure forecasts afterwards
+         in rows that have up to 25 clicks in the end right 10 of 11, in rows that have more than 25 clicks in the end right 0 of 1
       all in time, also the open ones: right 15 of 18 = 0.833 (0.429 to 0.947) in 5 encounters; without the largest (11) 5 of 7; every encounter alike 0.682
    SECOND READER, TOLD THE NINE CLICKS THAT OUR READER HAS AT THAT MOMENT
       read afterwards        right   wrong    open    late  silent   <- live
@@ -39,6 +43,9 @@ GULF: 120 calls read afterwards, 115 of them had nine clicks and the opening of 
       of the 22 sure forecasts read afterwards 21 have the same word live, 1 the other one, 0 are open, 0 come too late, 0 are not made
       sure and in time: right 26 of 33 = 0.788 (0.727 to 1.000) in 7 encounters; without the largest (25) 7 of 8; every encounter alike 0.894
          11 of these 33 were no sure forecasts afterwards
+         in rows that have up to 25 clicks in the end right 25 of 31, in rows that have more than 25 clicks in the end right 1 of 2
+         what became of the wide gap afterwards, 23 right ones that count: it stands 20, a click beside it was dropped 2, clicks were found in it 1
+         what became of the wide gap afterwards, 6 wrong ones that count: it stands, but a click may be missing in it 3, it stands 2, clicks were found in it 1
       all in time, also the open ones: right 26 of 33 = 0.788 (0.727 to 1.000) in 7 encounters; without the largest (25) 7 of 8; every encounter alike 0.894
       against counting, all in time: right 17 of 21, calls that had not slowed when they had as many clicks let expect 15.3, more by +0.079 (+0.033 to +1.000)
    ASKED AT EVERY ARRIVAL, in 5 stretches of four minutes drawn by lot: 1 sure forecasts in time, 1 right, 0 wrong, 0 of rows that cannot be found again. Asked only around the rows that were read afterwards: 1, 1 right, 0 wrong, 0 of rows that cannot be found again. Not among them: 0
@@ -79,7 +86,7 @@ GULF: 120 calls read afterwards, 115 of them had nine clicks and the opening of 
    AT ITS MOMENT, gulf: stays open. Not reached: only 12 forecasts in 5 encounters; our reader as read; our reader with its misreading taken out; second reader cannot tell; second reader with its misreading taken out; second reader against an order drawn by lot
 
 PACIFIC: 449 calls read afterwards, 415 of them had nine clicks and the opening of W01 at some moment live. 43 more rows had, that do not count afterwards, and 8 that cannot be found again
-   with the sound that comes after the call the same program gives the row that was read afterwards, click by click, in 458 of 458
+   with the 3.2 s of sound that come after the call the same program gives the row that was read afterwards, click by click, in 458 of 458, with all the sound that follows in 458
    OUR READER, NOTHING ADDED
       read afterwards        right   wrong    open    late  silent   <- live
       right                    105       1       3       6      16
@@ -95,6 +102,9 @@ PACIFIC: 449 calls read afterwards, 415 of them had nine clicks and the opening 
          not made, the row does not begin like a call of W01 so far: 2
       sure and in time: right 113 of 139 = 0.813 (0.500 to 0.940) in 4 encounters; without the largest (71) 46 of 68; every encounter alike 0.658
          16 of these 139 were no sure forecasts afterwards
+         in rows that have up to 25 clicks in the end right 82 of 102, in rows that have more than 25 clicks in the end right 31 of 37
+         what became of the wide gap afterwards, 112 right ones that count: it stands 104, a click beside it was dropped 7, clicks were found in it 1
+         what became of the wide gap afterwards, 25 wrong ones that count: it stands 17, clicks were found in it 4, it stands, but a click may be missing in it 4
       the same, with those of rows that cannot be found again as wrong ones: right 113 of 141 = 0.801 (0.500 to 0.927) in 4 encounters; without the largest (72) 46 of 69; every encounter alike 0.652
       all in time, also the open ones: right 128 of 165 = 0.776 (0.500 to 0.890) in 4 encounters; without the largest (84) 53 of 81; every encounter alike 0.639
       against counting, all in time: right 88 of 114, calls that had not slowed when they had as many clicks let expect 58.5, more by +0.259 (+0.075 to +0.521)
@@ -109,6 +119,7 @@ PACIFIC: 449 calls read afterwards, 415 of them had nine clicks and the opening 
       of the 156 sure forecasts read afterwards 120 have the same word live (119 at the same click), 1 the other one, 3 are open, 11 come too late, 21 are not made
       sure and in time: right 109 of 133 = 0.820 (0.333 to 0.952) in 4 encounters; without the largest (69) 43 of 64; every encounter alike 0.536
          12 of these 133 were no sure forecasts afterwards
+         in rows that have up to 25 clicks in the end right 80 of 99, in rows that have more than 25 clicks in the end right 29 of 34
       all in time, also the open ones: right 117 of 144 = 0.812 (0.333 to 0.954) in 4 encounters; without the largest (72) 48 of 72; every encounter alike 0.535
    SECOND READER, TOLD THE NINE CLICKS THAT OUR READER HAS AT THAT MOMENT
       read afterwards        right   wrong    open    late  silent   <- live
@@ -121,6 +132,9 @@ PACIFIC: 449 calls read afterwards, 415 of them had nine clicks and the opening 
       of the 128 sure forecasts read afterwards 108 have the same word live, 6 the other one, 1 are open, 0 come too late, 13 are not made
       sure and in time: right 112 of 180 = 0.622 (0.539 to 0.750) in 4 encounters; without the largest (100) 58 of 80; every encounter alike 0.691
          66 of these 180 were no sure forecasts afterwards
+         in rows that have up to 25 clicks in the end right 96 of 132, in rows that have more than 25 clicks in the end right 16 of 48
+         what became of the wide gap afterwards, 102 right ones that count: it stands 84, a click beside it was dropped 9, clicks were found in it 6, it stands, but a click may be missing in it 3
+         what became of the wide gap afterwards, 64 wrong ones that count: it stands, but a click may be missing in it 24, it stands 20, a click beside it was dropped 12, clicks were found in it 8
       all in time, also the open ones: right 115 of 184 = 0.625 (0.543 to 0.750) in 4 encounters; without the largest (103) 59 of 81; every encounter alike 0.693
       against counting, all in time: right 77 of 119, calls that had not slowed when they had as many clicks let expect 66.8, more by +0.085 (-0.073 to +0.356)
    ASKED AT EVERY ARRIVAL, in 5 stretches of four minutes drawn by lot: 9 sure forecasts in time, 4 right, 4 wrong, 1 of rows that cannot be found again. Asked only around the rows that were read afterwards: 9, 4 right, 4 wrong, 1 of rows that cannot be found again. Not among them: 0
