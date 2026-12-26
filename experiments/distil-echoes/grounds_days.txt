@@ -1,0 +1,7 @@
+JOB 1, Pacific, the test: of 100 overlapping pairs are one call heard twice: +55.9 (+37.8 to +80.0), 14 days worth 8.1, arms x 1.52: +28.4 to +92.5
+JOB 1, Gulf, known before: +67.0 (+54.8 to +75.0), 24 days worth 7.9, arms x 1.45: +49.2 to +78.6
+RULE 1, right ground less echo left in: +1.1 (-0.9 to +3.0), 152 days worth 87.6, arms x 1.08: -1.1 to +3.2
+RULE 1, right ground less the echo of another whale: +1.3 (-0.6 to +3.2), 152 days worth 87.6, arms x 1.08: -0.7 to +3.3
+RULE 2, right ground less wrong ground: -0.3 (-2.5 to +1.9), 152 days worth 87.6, arms x 1.08: -2.7 to +2.1
+RULE 3, distance against high tones: -0.77 (-0.82 to -0.71), 166 days worth 96.0, arms x 1.08: -0.83 to -0.70
+RULE 4, depth against the tones beyond the distance: -0.11 (-0.23 to -0.01), 158 days worth 93.6, arms x 1.08: -0.24 to -0.00
