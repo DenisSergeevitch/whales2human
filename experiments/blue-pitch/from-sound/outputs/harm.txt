@@ -1,0 +1,7 @@
+overtone 1, near 14 Hz: calls 1320, mean strength at the right place +12.9 dB, elsewhere -0.5 dB, peak at offset +0.00 Hz; strong at the right place in 86% of calls, 2 Hz beside it in 38%
+overtone 2, near 29 Hz: calls 1320, mean strength at the right place +14.4 dB, elsewhere -0.7 dB, peak at offset +0.00 Hz; strong at the right place in 88% of calls, 2 Hz beside it in 8%
+overtone 3, near 43 Hz: calls 1320, mean strength at the right place +27.4 dB, elsewhere -0.5 dB, peak at offset +0.00 Hz; strong at the right place in 100% of calls, 2 Hz beside it in 21%
+overtone 4, near 57 Hz: calls 1320, mean strength at the right place +9.9 dB, elsewhere -0.7 dB, peak at offset +0.00 Hz; strong at the right place in 80% of calls, 2 Hz beside it in 19%
+overtone 5, near 72 Hz: calls 1320, mean strength at the right place +3.8 dB, elsewhere -0.8 dB, peak at offset -0.03 Hz; strong at the right place in 52% of calls, 2 Hz beside it in 19%
+overtone 6, near 86 Hz: calls 1320, mean strength at the right place +1.0 dB, elsewhere -0.8 dB, peak at offset -0.03 Hz; strong at the right place in 33% of calls, 2 Hz beside it in 16%
+offset of the second (near 29 Hz) by year {np.int64(2015): -0.035, np.int64(2016): 0.0, np.int64(2017): -0.004, np.int64(2018): 0.012, np.int64(2019): 0.007, np.int64(2020): 0.007, np.int64(2021): -0.007, np.int64(2022): 0.005, np.int64(2023): 0.029, np.int64(2025): 0.014, np.int64(2026): 0.007}

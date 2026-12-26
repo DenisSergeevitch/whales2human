@@ -1,5 +1,7 @@
 # Eight dual-credit links affect the late 5R1 roster
 
+**Linkage update.** [The later cross-tag ledger](id-bandnull-credits.md) links ten conflicting pairs on the same roster. The original eight-link analysis follows.
+
 [Plan 87b086c3e](id-pairlabels-plan.md) · [Code](id_pairlabels.py) · [Audit](id-pairlabels.txt) · [Day and ID](id-pairlabels-days.csv) · [Gate results](id-pairlabels-summary.csv) · [One-view sensitivity](id-pairlabels-oneview.csv)
 
 Of 511 post-2010 [S01](../SOURCES.md#s01-dominica-dialogues) 5R1 rows, 267 lack an ID. Sixty-four have a repeated day/gap key, including 20 unnamed and 44 named. Removing all unnamed rows and those 44 leaves pairnovel's **200 calls on ten dates**. All have a positive [S19A](../SOURCES.md#s19a-retagged-deployment) focal flag, role 1, corresponding IDN and matching timing within 1 ms. Both copies of S19A are byte-identical. Both [S58B](../SOURCES.md#s58b-spectral-labels) tables agree on positive focal credit and type. Names agree for 195. Five have blank spectral names, all ID 6052 in S01. No placeholder 9999 enters the 200.

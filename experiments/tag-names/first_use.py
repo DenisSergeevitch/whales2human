@@ -25,6 +25,7 @@ for d, (new, base, shift) in CLOCK.items():
     for _, pair, first, y, o, second, _, _ in (q for q in m.joint(clicks) if q[0] == d):
         at = max(s for s in dive[y] if s <= second - o + 5) + o; early = at < first; before = ((t >= at - 60) & (t < at)).any(); own = at - offset[base] - shift; on = worn[new][0] <= own <= worn[new][1]
         near = min((abs(s + shift + offset[base] - at) for s in dive[new]), default=np.inf)
+        last = f", the last {at - t[t < at].max():.0f} s before" if ((t >= at - 600) & (t < at)).any() else ""
         total += 1; gone += early; known += early and on; third += early and before
-        print(f"{d}: second whale {'left before' if early else 'left after'} the first click; {new} {'on its whale' if on else 'not on a whale'} then, {'clicking' if before else 'silent'} in the minute before; clicks of it within 10 min before {int(((t >= at - 600) & (t < at)).sum())}; its nearest dive begins {'within 60 s' if near <= 60 else 'within 10 min' if near <= 600 else 'later'}")
+        print(f"{d}: second whale {'left before' if early else 'left after'} the first click; {new} {'on its whale' if on else 'not on a whale'} then, {'clicking' if before else 'silent'} in the minute before; clicks of it within 10 min before {int(((t >= at - 600) & (t < at)).sum())}{last}; its nearest dive begins {'within 60 s' if near <= 60 else 'within 10 min' if near <= 600 else 'later'}")
 print(f"{total} joint starts, second whale gone before the first click in {gone}; in {known} of them a third tag was on its whale, clicking in the minute before in {third}")

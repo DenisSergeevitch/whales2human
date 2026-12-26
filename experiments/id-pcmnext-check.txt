@@ -1,0 +1,17 @@
+natural duration 4 4 1 6
+natural first 4 4 0 0
+natural forced 4 4 4 7
+natural matched 4 4 1 6
+natural primary 4 4 4 7
+natural pure 4 4 4 6
+natural removed 4 0 0 0
+natural skip181 4 4 4 7
+natural skip196 4 4 4 7
+natural threshold 4 4 4 7
+masked duration 75 75 53 44
+masked first 75 75 49 85
+masked forced 75 75 39 41
+masked matched 75 41 36 22
+masked primary 75 41 16 2
+masked removed 75 11 0 0
+masked threshold 75 63 33 28
