@@ -1,0 +1,9 @@
+# Does #1441 remain usable with only earlier reference deployments?
+
+Post hoc. This diagnostic follows earlier results on the same material. Original order is self-reported. See the [review correction](id-sourceclock-plan.md).
+
+Sourcechoice found seven natural repeated labels among 20 agreed S19A/S58B/S01 sessions. #1441 used 12 retrospective eligible queries and all other dates. #1057 varied the supplied rivals. Caller-transfer needs S182C, unavailable here. Instead reuse the exact #1441 0.10 ms radius and #1057 select function. Preserve its focal, name, IPI, duration, and cross-tag dispute screens without changing the #1441 event definition. Restrict eligible deployments to the sourcechoice common panel, not future returners.
+
+Primary queries must have 128 valid measurements as in #1441. Use the first 16, summarize by median, compare to prior label medians of earlier eligible tag medians with at least 16 values. Strictly earlier dates only, with and without the day-end S1663B photo intersection. Separately report coverage at 16 measurements without the retrospective 128 gate as an explicitly secondary availability diagnostic. Neither comparison is online. No threshold tuning. Check #1441's retrospective counts before scoring.
+
+For every session show original roster size, label availability after reference filters, photo overlap, radius inclusion, mistaken singleton suggestions, nonempty false lists, empty results and known-label omissions. Separate genuine first observations from returns whose references were lost. Quantify raw measurement exclusions and inspect the first 16 for within-sample spread and number of codas. Give the same candidate-size uniform benchmark and test deletion of the true label. No identity prediction from singleton sets or absent photos. No generalization if fewer than four returning labels remain.
