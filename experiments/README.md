@@ -50979,6 +50979,22 @@ loss .253701 baseline, .251708 with cue and .252041 rotated. Detail
 rows use one-based mtab positions, seconds of lead and squared errors.
 The final diagnostics follow the [plan addendum](stroke-restart-plan.md#diagnostic-after-scoring).
 
+For the [correction](stroke-repair-plan.md), put the pinned
+[S300F](../SOURCES.md#s300f-norwegian-depth-plots) Appendix B PDF
+and [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)
+click list in the same external folder. Use the original files.
+
+~~~sh
+"$P" -m pip install PyMuPDF==2.3
+"$P" -I experiments/buzz-marks/plots.py read "$D/PLOTS.pdf" "$D/pages.npz"
+"$P" -I experiments/stroke_repair.py "$D/data.Rdata" "$D/pages.npz" --details --clicks "$D/clall.txt"
+~~~
+
+Expect 140 and 117 restored flags, 53 forecasts, filled gain −.005202
+and no dropped gain. Each influence line gives the one-based minute,
+gain adding it alone, gain withholding it alone and affected rows.
+Omit --clicks to skip only the later onset check (362 runs).
+
 ## Paired lulls
 
 [T-175](../theories/current/paired-lull.md) uses [S160W](../SOURCES.md#s160w-norway-2019-paired-tags).
