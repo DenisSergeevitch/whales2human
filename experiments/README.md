@@ -59522,6 +59522,8 @@ Fixed seeds, no manual step. The made-up mornings take many minutes, the others 
 
 ## T-3112 · A neighbour falls silent
 
+For the [Blake week audit](../theories/failed/silent-neighbour.md#does-one-busy-week-explain-the-blake-estimate), run `python3 -I experiments/silent-neighbour/blake.py` with Python 3.11 or later. It checks both published summaries by SHA-256. Expect 27 single and 351 paired deletions, minimum paired estimate +0.016210 and equal-week estimate +0.003375. No download needed.
+
 [Result](../theories/failed/silent-neighbour.md) · [plan](silent-neighbour/plan.md) · [program](silent-neighbour/silent.py) · [second program](silent-neighbour/second.py) · [what it can find, corrected](silent-neighbour/power.py) · [what a silence means on tags](silent-neighbour/tags.py) · [looks after the score](silent-neighbour/after.py) · [recordings left out](silent-neighbour/left-out.csv) · [recordings scored before by others](silent-neighbour/seen.csv) · [silences whose sound we looked at](silent-neighbour/results/loudest.csv) · [outputs](silent-neighbour/results)
 
 Python 3 with numpy, scipy and duckdb. The first command downloads the tables of [#2986](https://github.com/DenisSergeevitch/whales2human/pull/2986) into a folder of yours, about 820 MB, and checks them against [inputs.csv](silent-neighbour/inputs.csv). Without `--keep` it removes the large ones again, but the second program needs them. `clall.txt` is the click list of [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales).

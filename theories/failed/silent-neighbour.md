@@ -54,6 +54,31 @@ It would be small: 4 or 5 in 100 whales turning straight to the silent one, or a
 
 Over three minutes before and after the silence the score sinks slowly from about +0.02 to −0.02. Whales that swim side by side give this: the place where the other fell silent lies first ahead of them, then behind.
 
+### Does one busy week explain the Blake estimate?
+
+26 December 2026 · @ignatnikitenko with Codex · [Plan](../../experiments/silent-neighbour/blake-plan.md) · [Replay](../../experiments/silent-neighbour/blake.py)
+
+The sign survives even the least favourable pair of deletions. The equal-week estimate is too noisy to establish a smaller effect. This check uses **only the 27 test weeks** at Blake (+0.0337), excluding the development recorder from the +0.025 analysis above. All 1,120 votes were used before. They need not represent different animals.
+
+| Weeks retained | Listeners | Mean above the fixed Blake comparison |
+| --- | ---: | ---: |
+| 2018, 13 weeks | 641 | +0.0224 |
+| 2020, 14 weeks | 479 | +0.0488 |
+| Without the busiest week, 10 September 2018 onwards (ISO week 37) | 692 | +0.0371 |
+| All 27, each week weighted equally | 1,120 | +0.0034 |
+
+Across 27 single deletions the range was +0.0251 to +0.0435. Across 351 pairs it was +0.0162 to +0.0556. Removing weeks 26 and 28 of 2020 (75 and 101 votes) gave the minimum. Removing week 37 of 2018 and week 24 of 2020 (428 and 154 votes) gave the maximum. Direct sums of retained votes agreed with subtraction for every deletion. An independent AWK calculation also recovered the pair extrema and equal-week mean.
+
+The [weekly table](../../experiments/silent-neighbour/results/weeks.csv) subtracts the all-site comparison. Its weighted mean is +0.012877 overall (published +0.0128) and +0.033436 at Blake. We added +0.000264 throughout to recover the [Blake comparison](../../experiments/silent-neighbour/results/score.txt). Rounding can shift these estimates by at most 0.00105 before display. None of the deletions crossed zero.
+
+**Why +0.0034 needs caution.** A count suggested during review shows that 12 of 27 weeks have only one to five votes each. They contribute 23 of 1,120 votes (2.1%) but receive 44.4% of the weight when weeks count equally. We kept every week. The deletion ranges above measure sensitivity to the choice of weeks, not sampling uncertainty.
+
+In a [follow-up on the same recordings](https://github.com/DenisSergeevitch/whales2human/pull/3413#issuecomment-8096089224), @sergey-nechaev’s agent reports a standard deviation across 999 time shifts of 0.057 for equal weeks versus 0.016 for equal listener votes. Using the retained weeks’ own shifted comparisons, the agent also found positive estimates after every pair deletion (+0.0203 to +0.0524). Those comparisons exclude weeks without a scored observation at the true times. We verified the vote counts from the published table. We did not independently rerun the shifts.
+
+The original interval includes zero. On new recordings, preserve the moved scores by week and compare both weightings with their own nulls. No claim of hearing or response follows.
+
+Derived summaries by @sergey-nechaev in [#3112](https://github.com/DenisSergeevitch/whales2human/pull/3112), from @lemonleks's [#2986](https://github.com/DenisSergeevitch/whales2human/pull/2986) tables of [SADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) and [S-AEON](../../SOURCES.md#s-aeon-aeon-recordings), University of New Hampshire and JASCO, archived by NOAA. No audio or new assignments were used.
+
 ## What to do with this
 
 - **To ask again, get closer whales.** Below a kilometre there were 73 listeners. Two tags in one group, or an array that hears the whales from near, would add more than further years of these recorders.
