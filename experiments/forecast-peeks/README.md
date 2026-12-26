@@ -124,6 +124,7 @@ If only calls with three clicks count as heard, the planned verdict goes from "t
 ## Limits
 
 - **A clean result does not make a forecast right.** The test sees neither features chosen after looking at outcomes nor wrong labels. Fitted weights from other dates count as allowed.
+- **Hidden `-7.5 min` look-ahead inside `S160W` `DW_2h` (note added 2026-12-26 from [T-3107](../../discoveries/double-clicks-as-blackfish.md)):** Like the late clocks above, `peek.py` cuts by listed table timestamps and cannot see pre-windowed columns that already look ahead inside the upstream table. In `S160W`, `DW_2h` turns on `7.5 min` before acoustic `DW` timestamps (`238` rows where lagged `DW_2h[j-1] == 1` peeks up to `449.84 s` ahead), affecting `4 / 200` (`delayed_buzz`), `4 / 200` (`stroke_dip`), and `1 / 200` (`buzz_recency`) rows inside `T-2611`'s tested samples (`50`, `48`, and `50` recipient rows across their full scored tables). Repairing `DW_2h` changes none of the verdicts (`T-3107` Test C4).
 - The moment is the one the page names.
 - Ten programs were tested in part or with a stand-in for a missing table (last column).
 - The sample leaves out second programs, follow-ups, stored tables and the fourth and later programs of one author. None of my own programs is in it. Tests that count what follows a cue were not drawn.
