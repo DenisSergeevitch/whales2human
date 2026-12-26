@@ -1,0 +1,44 @@
+not in the tables, left out: BLE2018-384 20181218T144618Z 100.486
+not in the tables, left out: BLE2018-384 20191003T134618Z 134.142
+not in the tables, left out: BLE2018-384 20190416T172618Z 260.413
+not in the tables, left out: BLE2018-384 20190416T204618Z 477.285
+not in the tables, left out: BLE2019-705 20191031T125956Z 398.110
+not in the tables, left out: BLE2019-705 20200414T071956Z 58.897
+not in the tables, left out: BLE2019-705 20200414T081958Z 123.999
+not in the tables, left out: BLE2019-705 20200414T055956Z 226.912
+row     all           365 on 34 days, with a later copy   7%, the same before the row   0%
+row     16 to 20 dB    95 on 27 days, with a later copy   1%, the same before the row   0%
+row     20 to 26 dB   132 on 22 days, with a later copy   5%, the same before the row   0%
+  with a place 23, 15 of them by a copy that came over the sea floor. Best fit: 0 to 60 m 14, 60 to 150 m 4, 150 to 300 m 1, 300 to 500 m 1, 500 to 868 m 3
+  every depth that fits is at 300 m or less: 18, deeper than 300 m: 3, neither: 2
+hunting all          2046 on 30 days, with a later copy  42%, the same before the row   2%
+hunting 16 to 20 dB   674 on 30 days, with a later copy  28%, the same before the row   1%
+hunting 20 to 26 dB   628 on 29 days, with a later copy  56%, the same before the row   3%
+  with a place 773, 76 of them by a copy that came over the sea floor. Best fit: 0 to 60 m 0, 60 to 150 m 14, 150 to 300 m 83, 300 to 500 m 165, 500 to 868 m 511
+  every depth that fits is at 300 m or less: 52, deeper than 300 m: 557, neither: 164
+
+so deep, m | copy found if it loses 2, 6, 10 or 14 dB more than by the longer way | the same if it is scattered by 3 ms | rows that T-3213 would lose because of the copy, at 6 dB
+  30 |   0%   0%   0%   0% |   0%   0%   0%   0% |   6% | 335 rows
+  60 |  10%  10%   5%   3% |   3%   3%   1%   1% |  29% | 335 rows
+ 100 |  58%  41%  23%  15% |  22%  13%   9%   7% |  61% | 337 rows
+ 150 |  83%  64%  40%  23% |  45%  31%  20%  13% |  48% | 338 rows
+ 200 |  91%  70%  45%  25% |  53%  38%  22%  12% |  14% | 338 rows
+ 300 |  91%  71%  39%  24% |  52%  37%  24%  11% |   2% | 337 rows
+ 400 |  87%  61%  36%  19% |  52%  33%  20%   9% |   1% | 336 rows
+ 600 |  64%  41%  17%   7% |  35%  20%   9%   4% |   0% | 334 rows
+
+height above the horizon, degrees: -90 to 4, 4 to 8, 8 to 12, 12 to 16, 16 to 20, 20 to 30, 30 to 90
+BLE2018-384 rows                   262:   1%   0%   1%  23%  38%  18%  19%
+BLE2018-384 minutes of hunting   12800:  15%  18%  26%  26%  10%   3%   1%
+BLE2018-508 rows                    72:   0%   0%   3%  54%   8%  14%  21%
+BLE2018-508 minutes of hunting   11342:  19%  12%  44%  22%   1%   1%   1%
+BLE2019-705 rows                   111:   0%   0%   5%  36%  24%  27%   8%
+BLE2019-705 minutes of hunting   10549:   7%  17%  38%  28%   5%   2%   1%
+
+373 callers, 36 of them come in from too low for 20 m depth. The others, m from the recorder: middle 3100, half between 2200 and 3900, nine in ten between 500 and 5200
+687 pairs of a call and a hunting whale with a place in the same recording, on 21 days, m between them: middle 1900, half between 1300 and 2900, nine in ten between 700 and 5300
+each day the same: middle 1800, half between 1400 and 2200, nine in ten between 800 and 3400
+depth of these hunting whales: middle 400, half between 200 and 500, nine in ten between 100 and 700
+
+a later copy: rows 9%, hunting 37%, each of 19 encounters the same (362 rows). Rows less half of hunting -9 points (-17 to -1): most of these rows were not made where the whales hunt
+from lower than 12 degrees: rows 10%, hunting 59%, each of 21 encounters the same (372 rows). Rows less half of hunting -20 points (-33 to -6): most of these rows were not made where the whales hunt
