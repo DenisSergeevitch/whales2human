@@ -12,8 +12,7 @@ CLICKS = "266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2"
 
 
 def windows(path):
-    # Reuse only the vector reader in @gulldan's #2648. Avoid its plotting
-    # dependencies by using the primitive offsets directly below.
+    # Primitive XDR offsets from @gulldan's #2648, click-imprint/intervals.py.
     import gzip
     import struct
     with path.open("rb") as f:
@@ -47,7 +46,7 @@ def windows(path):
             for tag in (b"sw19_259a", b"sw19_259b")]
     end = utc+duration
     pairs = [(i, j) for i in a for j in b if abs(utc[i]-utc[j]) <= 1 and abs(end[i]-end[j]) <= 1]
-    print("events", len(a), len(b), "pairs", [(i+1, j+1) for i, j in pairs])
+    print("events", len(a), len(b), "pairs", [(int(i)+1, int(j)+1) for i, j in pairs])
     if len(pairs) != 2:
         raise ValueError("unexpected annotations")
     return [[np.rint(1e6*np.array([local[k], local[k]+duration[k]])).astype(np.int64)
@@ -72,7 +71,7 @@ def detections(path):
     return [np.unique(times) for times in tags.values()]
 
 
-def ceiling(a, b, error):
+def ceiling(a, b, error, runs=False):
     """Longest ordered pairing under the relaxed successive-gap test."""
     # Divide (1450+10)/(1450-10) by 20 on both sides. For gap x in A
     # the permitted B gaps y satisfy 72*y <= 73*x+290*error and vice versa.
@@ -82,6 +81,8 @@ def ceiling(a, b, error):
     gaps, s, t = gaps[order], s[order], t[order]
     match = np.zeros((len(a), len(b)), dtype=int)
     prefix = np.zeros((len(a)+1, len(b)+1), dtype=int)
+    first = np.zeros_like(match)
+    length = np.zeros(len(b), dtype=int)
     for i in range(len(a)):
         # Jumps by >=9 positions are unconstrained apart from strict order.
         best = prefix[max(0, i-8), :-1].copy()
@@ -90,8 +91,25 @@ def ceiling(a, b, error):
             lo = (72*x-290*error+72)//73
             hi = (73*x+290*error)//72
             left, right = gaps.searchsorted((lo, hi+1))
-            np.maximum.at(best, t[left:right], match[k, s[left:right]])
-        match[i] = 1+best
+            start, end = s[left:right], t[left:right]
+            if runs and k == i-1:
+                skip = end != start+1
+                start, end = start[skip], end[skip]
+            np.maximum.at(best, end, match[k, start])
+        first[i] = match[i] = 1+best
+        if runs:
+            # first counts a new run after a gap on either list. Extend a
+            # diagonal suffix only while all its pairwise tests still pass.
+            length = np.r_[1, length[:-1]+1]
+            for d in range(1, length.max()):
+                j = np.flatnonzero(length > d)
+                if not len(j):
+                    break
+                x, y = a[i]-a[i-d], b[j]-b[j-d]
+                ok = 72*np.maximum(x, y) <= 73*np.minimum(x, y)+290*error
+                length[j[~ok]] = d
+                use = j[ok]
+                match[i, use] = np.maximum(match[i, use], first[i-d, use-d]+d)
         prefix[i+1, 1:] = np.maximum(prefix[i, 1:], np.maximum.accumulate(match[i]))
     return int(prefix[-1, -1])
 
@@ -99,7 +117,9 @@ def ceiling(a, b, error):
 def check():
     a = np.arange(20)*72000
     b = np.arange(20)*73000+40000
-    assert ceiling(a, b, 0) == 20
+    assert ceiling(a, b, 0) == ceiling(a, b, 0, True) == 20
+    drift = np.arange(20)*74500
+    assert ceiling(a, drift, 500) == 20 and ceiling(a, drift, 500, True) < 20
     assert ceiling(a, np.delete(b, [3, 5]), 0) == 18
     assert ceiling(a[:2], np.array([0, 73001]), 0) == 1
     rng = np.random.default_rng(3405)
@@ -112,6 +132,20 @@ def check():
         exact = max(n for n in range(1, 7) if any(
             fits(p, q) for p in combinations(a, n) for q in combinations(b, n)))
         assert exact == ceiling(a, b, e)
+        # Enumerate selected indices from scratch for the post hoc check.
+        def valid(u, v):
+            if not fits(a[list(u)], b[list(v)]):
+                return False
+            for i, j in combinations(range(len(u)), 2):
+                if u[j]-u[i] == v[j]-v[i] == j-i:
+                    if not fits(a[[u[i], u[j]]], b[[v[i], v[j]]]):
+                        return False
+            return True
+
+        indices = range(6)
+        tight = max(n for n in range(1, 7) if any(
+            valid(u, v) for u in combinations(indices, n) for v in combinations(indices, n)))
+        assert tight == ceiling(a, b, e, True)
 
 
 def main(events, clicks):
@@ -132,6 +166,10 @@ def main(events, clicks):
                     ab, ba = ceiling(a, y, err), ceiling(y, a, err)
                     print(label, i+1, control, err, len(a), len(y), need, ab, ba,
                           min(ab, ba), flush=True)
+                if label == "primary":
+                    ab = ceiling(a, y, 2000, True)
+                    ba = ceiling(y, a, 2000, True)
+                    print("runs", i+1, control, ab, ba, min(ab, ba))
 
 
 if __name__ == "__main__":
