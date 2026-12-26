@@ -1,0 +1,7 @@
+# Sensitivity to near-coincident entries in T-2288
+
+@alitsvin with Codex · exploratory correction after the [review](https://github.com/DenisSergeevitch/whales2human/pull/2288#pullrequestreview-6488582433). The reviewer already reports three Focal 0 losses in second 3934 and adjusted fractions of 74/95 and 78/100. Check this explanation on the same March 2, 2015 sw061b recordings. No independent replication.
+
+Retain the [original protocol](id-roleloss-plan.md), 66 mixed seconds, original lists, k, nearest credits, marks and omissions. For each channel and flag, count losing entries with an admitted peak credited to another mark. Check separation from that credited entry and from the nearest other mark within that second, reporting aggregate counts within three and nine samples at 120 kHz and the number of seconds. Check whether both channels flag the same entries. Do not equate annotation competition with distinct clicks.
+
+For the requested sensitivity only, exclude Focal 0 competition losses in second 3934 within three samples of the credited entry. Do not remove any winning entries or rerun credit allocation. Report misses at k, recovered through 13, later and residual by channel pooled and after each cluster omission. The original direction fails if all post-k recoveries do not exceed residual misses in either channel or any omission. The reviewer comparison remains descriptive even if it holds. Independent pulse attribution would be needed to establish duplication. Keep per-mark offsets and flags local, including in the independent checker.
