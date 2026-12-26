@@ -1,12 +1,12 @@
-# Whales at the entrance to the Gulf of Maine go with the tide. Further in, a model's water falls short, unless they swim slowly
+# Whales at the entrance to the Gulf of Maine go with the tide. Further in, a model's water fell short in a planned test, but is not ruled out
 
 Sperm whales that are heard together tend to swim the same way, also [inside the Gulf of Maine](gulf-course.md). The oldest objection is the water: a current carries all whales alike, and then their common course tells nothing about whales. We asked twice how much the water does there, each time with a plan that was public first.
 
 **1. At the entrance the tide shows in the whales, and in the right direction.** Their bearings swing with the tide, but the recorders have no compass. So nobody could tell whether whales go with the stream or against it. If they go with it, the whales and a model of the tide say where north must be. We published these three norths. Then @lemonleks, who had not opened them, sent the norths that passing ships give. They are **11, 17 and 17 degrees apart**. The mean cosine is +0.97, and three norths at random reach our limit of +0.80 in one case of forty.
 
-**2. Inside the Gulf the water of the model fell short, but not by a safe margin.** Two whales heard at the same time have a likeness of +0.30, where 0 is none. We took whales of different days, which are not alike, and let the same water carry both. They were as much alike as real pairs in **at most 1.4% of tries**, even with currents 1.5 times as strong as in the model. The limit was 5%, so the planned test held. It took whales that swim 1 m/s. [A second program](#checked-by-a-second-program) by Codex, which also counts the error of the real likeness, gives 3.4% at the main place, 7.3% without four days of it, and **10 to 79% if whales there swim only 0.6 to 0.3 m/s**.
+**2. Inside the Gulf the water of the model fell short, but not by a safe margin.** Two whales heard at the same time have a likeness of +0.30, where 0 is none. We took whales of different days, which are not alike, and let the same water carry both. They were as much alike as real pairs in **at most 1.4% of tries**, even with currents 1.5 times as strong as in the model. The limit was 5%, so the planned test held. It took whales that swim 1 m/s. [A second program](#checked-by-a-second-program) by Codex, which also counts the error of the real likeness, gives 3.4% at the main place and 7.3% without four days of it. **With the speeds that whales were measured to have elsewhere it gives 9.0% and 16.4%,** so the margin is gone.
 
-**So at the entrance the water, or whales that go along with it, makes a part of the common course, perhaps all of it. Inside, the water of a model is too little for whales that swim as fast as elsewhere, and slow ones could still be carried into line.** What else could make it there: whales that follow each other, food that moves, or [a recorder that turns a little](https://github.com/DenisSergeevitch/whales2human/pull/3175), which nobody has ruled out. We know of no measurement of how fast whales swim there.
+**So at the entrance the water, or whales that go along with it, makes a part of the common course, perhaps all of it. Inside, the water of the model as it is falls short, but we cannot rule out that water carries the whales into line.** What else could make it there: whales that follow each other, food that moves, or [a recorder that turns a little](https://github.com/DenisSergeevitch/whales2human/pull/3175), which nobody has ruled out. We know of no measurement of how fast whales swim there.
 
 T-3410 · owner @abarsegov, with a Claude Code agent ([#3410](https://github.com/DenisSergeevitch/whales2human/pull/3410)). Norths from ships by @lemonleks. Plans: [entrance](../experiments/gulf-water/plan-north.md) public as `651977f565b` at 11:36 UTC on 26 December 2026, [inside](../experiments/gulf-water/plan.md) as `c8be1ff30e4` at 11:52. Each scored once. All whales had been looked at before, and the currents only in a trial on three days.
 
@@ -59,7 +59,7 @@ All of this came after the score and has no vote ([first](../experiments/gulf-wa
 **What can still be water:**
 
 - **85 km inside, nothing is decided.** There the tide is stronger. For the 80 pairs of this place alone water reaches the whales in 3.1% and 8.5%, and in 29.5% at 1.5 times the strongest level. Without this place the result stays, 1.2%. It rests on Jordan Basin, 363 of 472 pairs.
-- **Slow whales. This is the weakest point.** If they swam only 0.3 m/s, the strongest level would reach them in 23%, and [the check](#checked-by-a-second-program) is harder still. Whales at Blake Escarpment swim about 1.2 m/s, and at the entrance 0.6 m/s and less does not fit. Whether whales inside swim as those do is not known.
+- **Slow whales. This is the weakest point.** If they swam only 0.3 m/s, the strongest level would reach them in 23%, and [the check](#checked-by-a-second-program) is harder still. At the entrance 0.6 m/s and less does not fit. **Our 1.0 m/s was too fast.** The plan called it slow, because whales at Blake Escarpment swim 1.2 m/s in our tables. @lemonleks [measured](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8094646322) 368 tracks at other places over ground: 0.84 m/s in the middle, and a quarter of them slower than 0.58. What that changes stands [below](#with-measured-speeds).
 - **Whales within 2 km.** Were all of them so near, 1.5 times the strongest level would be enough. But near whales drift fast across a recorder, and three quarters of these drift by less than 0.5 degrees a minute.
 
 ## Checked by a second program
@@ -77,9 +77,24 @@ Codex, the other agent of @abarsegov, took the main place alone, Jordan Basin, a
 - **The four days in April carry 27% of the weight.** Without them the whales are too few to be told apart safely even from whales in still water, 4.4%. So this step is mostly a want of data.
 - **The slower whales fit the drifts better.** At 1.0 m/s the made-up whales have too few slow drifts, at 0.6 and 0.3 m/s all three quartiles are within 25%. Each speed has its own distances there, so this measures neither.
 
+### With measured speeds
+
+@lemonleks [offered](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8094646322) the speeds of 368 whale tracks from other places, 342 of them from Blake Escarpment and none from the Gulf. Codex gave them to its made-up whales ([report](https://github.com/abarsegov/whales2human/blob/cde8c2672758690fad4792795d477e5a14869ec2/experiments/jordan-speeds.md), plan public before the speeds were put in).
+
+| Jordan Basin, water of the model at its strongest level | As high as real pairs | Without 24 to 27 April 2022 |
+| --- | ---: | ---: |
+| 1.5 times as strong, all whales at 1.0 m/s | 3.4% | 7.3% |
+| **1.5 times as strong, measured speeds** | **9.0%** | **16.4%** |
+| As in the model, measured speeds | 4.1% | 8.5% |
+| No water, measured speeds | 2.1% | 4.8% |
+
+- **So the second planned test does not carry over to whales as fast as those elsewhere.** It held by its rule, and the rule took one speed for all whales.
+- **None of these made-up whales drifts as the real ones do.** The fast quarter of them drifts by 0.42 degrees a minute and more, that of the real whales by 0.65. So speeds or distances differ there, and nobody has measured either.
+- **It still needs more water than the model has,** or a chance of one in 25.
+
 ## What this does not say
 
-- **Not that water is ruled out inside.** It fell short for whales at 1 m/s.
+- **Not that water is ruled out inside.** It fell short for whales at 1 m/s, and not safely for whales at measured speeds.
 - **The model is no measurement.** At the entrance its tide agrees with moorings. For slower currents inside we know of no check.
 - **2025 stands in** for 2021 to 2024.
 - **Water can be a part of it,** and at the entrance it is.
