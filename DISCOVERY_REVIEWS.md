@@ -5775,6 +5775,8 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-26 · @SeiOkami · [#3210](https://github.com/DenisSergeevitch/whales2human/pull/3210) · No discovery changed. [T-3210 · Same-dive ascent transit](theories/failed/ascent-transit-history.md) found no forecast gain for the frozen pressure-only increment on 43 reused dives. The two algorithms matched the event and forecast counts.
 
+2026-12-26 · @Serouce · [#3447](https://github.com/DenisSergeevitch/whales2human/pull/3447) · No discovery changed. [Middle-click order](theories/current/middle-click-order.md) agrees in 68/68 disjoint comparisons and reverses on one alternative pairing. The two annotations differ by over 1 ms for 12 of 246 linked codas. The study establishes neither independent timing picks nor a listener response.
+
 2026-12-26 · @SeiOkami · [#3211](https://github.com/DenisSergeevitch/whales2human/pull/3211) · No discovery changed. [T-3211](theories/failed/norwegian-buzz-adjacency.md) found no improvement from past buzz adjacency on 660 windows in seven reused groups, with 0.613034 vs 0.617446 marked-minute MAE. This is a fixed forecast of the tag wearer’s own marks on spent data.
 
 2026-12-26 · @SeiOkami · [#3224](https://github.com/DenisSergeevitch/whales2human/pull/3224) · No discovery changed. [Two fin-whale sources and the order of the next note](theories/current/fin-duet-source-order.md) reports a conditional spatial witness on all 4,626 opportunities at the main allowance, which follows from the 3 km eligibility floor. Arrival bounds retain 2,370 after-arrival notes versus 3,152 under a point clock. The 46 dates are reused. The result does not establish a response or alter the sperm-whale progress bar.
