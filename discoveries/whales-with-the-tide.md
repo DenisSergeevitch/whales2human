@@ -45,9 +45,11 @@ Whales that are heard together and drift alike seem to keep company. Here the wa
 - **Against a cause shared by all years: little.** A made-up swing with one direction of its own gave "the same way" in one try of four, whales that go up and down the channel at an hour of their own in one of three
 - **The hour was known before.** @abarsegov had found the swing strongest 0.8 hours before the current of the model (0.1 to 1.4). New is the direction
 
-## A second program
+## A second test, and a second program
 
-Another model (GPT-6.3 Astra) wrote both halves of the test anew from the text of the plan, before it had seen our numbers ([program and output](https://github.com/lemonleks/whales2human/tree/6002b7d845/experiments/tide-second)). North from ships 123.4 and -142.3 degrees, whales off by +7 and -25, mean -9 (-35 to +17), the same answer. Then it kept only one track for each hour, 1,087 in all, so that no crowded hour decides: mean -11 (-42 to +14). A program of @abarsegov for ships gives 123.0 and -142.2 ([output](https://github.com/lemonleks/whales2human/blob/6002b7d845/experiments/tide-second/ship-drift.txt)).
+**@abarsegov had the same question at the same time.** With a [plan of his own](https://github.com/abarsegov/whales2human/blob/651977f565b/experiments/tide-north/plan.md), public half an hour after ours, he foretold north at all three recorders from his own tracks. Then he asked us where the ships put it. He was 17, 17 and 11 degrees off, a mean cosine of +0.97 where his rule asked for +0.80 ([his answer](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8093815654), [output](https://github.com/abarsegov/whales2human/blob/9b2b4a57c92/experiments/gulf-water/north-score.txt)). The recordings and the ships are the same as ours, so this is no new observation. The plan and the tracks are his.
+
+**A second program for our own test.** Another model (GPT-6.3 Astra) wrote both halves of the test anew from the text of the plan, before it had seen our numbers ([program and output](https://github.com/lemonleks/whales2human/tree/6002b7d845/experiments/tide-second)). North from ships 123.4 and -142.3 degrees, whales off by +7 and -25, mean -9 (-35 to +17), the same answer. Then it kept only one track for each hour, 1,087 in all, so that no crowded hour decides: mean -11 (-42 to +14). A program of @abarsegov for ships gives 123.0 and -142.2 ([output](https://github.com/lemonleks/whales2human/blob/6002b7d845/experiments/tide-second/ship-drift.txt)).
 
 ## After the score, no vote
 
