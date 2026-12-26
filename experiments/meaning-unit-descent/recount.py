@@ -49,11 +49,26 @@ def main():
     ap.add_argument("--s19a", required=True)
     ap.add_argument("--s06", required=True)
     ap.add_argument("--out", required=True)
+    # added post hoc after review (2026-12-26); defaults reproduce the committed recount.txt
+    ap.add_argument("--vmin", type=float, default=.5)
+    ap.add_argument("--mindepth", type=float, default=10)
+    ap.add_argument("--add114a", action="store_true")
+    ap.add_argument("--sha")
     a = ap.parse_args()
+    if a.add114a:
+        FAM["sw114a"], PRH["sw114a"] = "J", "sw14_114a"
+    if a.sha:
+        import hashlib
+        ref = dict(reversed(l.split()) for l in open(a.sha) if l.strip())
+        chk = [(k, hashlib.sha256(open(os.path.join(os.path.dirname(a.s06) if k.startswith("S06") else os.path.dirname(os.path.dirname(a.s19a)), k), "rb").read()).hexdigest() == ref[k])
+               for k in ["S19A/" + os.path.basename(a.s19a)] + ["S06/" + f for f in sorted(os.listdir(a.s06)) if any(f.startswith(s + "prh") for s in PRH.values())]]
+        shaline = "checksums: " + ("all match" if all(ok for _, ok in chk) else "DIFFER " + str([k for k, ok in chk if not ok]))
     d = pd.read_csv(a.s19a)
     d = d[d.Focal == 1.0].fillna({f"ICI{i}": 0 for i in range(1, 13)})
     drop = shared(d)
     out = [f"wearer rows {len(d)}, shared between two wearers {len(drop)}"]
+    if a.sha:
+        out.insert(0, f"options: vmin {a.vmin}, mindepth {a.mindepth}, add114a {a.add114a}; " + shaline)
     recs = []
     for tag, g in d.drop(index=list(drop)).groupby("Tag"):
         if tag not in FAM:
@@ -68,14 +83,14 @@ def main():
                 continue
             j = int(round(r.TsTo * fs))
             w = int(round(10 * fs))
-            if j < w or j + w >= len(z) or z[j] <= 10:
+            if j < w or j + w >= len(z) or not z[j] > 10 or not z[j] >= a.mindepth:
                 continue
             k = j
             while k > 0 and z[k - 1] > 10:  # walk back to the first sample of this run deeper than 10 m
                 k -= 1
             g4 = [r[f"ICI{i}"] for i in range(1, 5)]
             recs.append(dict(fam=FAM[tag], exc=f"{tag}:{k}", fast=int(r.nClicks >= 5 and sum(g4) < .5),
-                             down=int((z[j + w] - z[j - w]) / 20 > .5),
+                             down=int((z[j + w] - z[j - w]) / 20 > a.vmin),
                              st=f"{np.digitize(z[j], [60, 250])}-{np.digitize((j - k) / fs, [60, 180])}"))
     R = pd.DataFrame(recs)
     out.append(f"kept {len(R)} calls below 10 m in families A F J S U")
@@ -115,7 +130,7 @@ def main():
         passed += ok
         failed += not ok
         wrong += o < 1
-        out.append(f"{f}: {'pass' if ok else 'fail'}")
+        out.append(f"{f}: {'pass' if ok else 'fail'} (log OR {np.log(o):+.3f}, needed {LA / 2:+.3f})" if (a.vmin, a.mindepth, a.add114a) != (.5, 10, False) else f"{f}: {'pass' if ok else 'fail'}")
     v = "HELD ACROSS FAMILIES (exploratory)" if passed >= 3 and not wrong else "FAILED" if failed >= 2 else "INCONCLUSIVE"
     out.append(f"verdict: passed {passed}, failed {failed}, wrong side {wrong} -> {v}")
     with open(a.out, "w") as fh:
