@@ -1,4 +1,4 @@
-# NEW (third-voice-turn) · Too few exchanges to tell whether a third whale's coda turns the listener more than its partner's
+# T-3480 · Too few exchanges to tell whether a third whale's coda turns the listener more than its partner's
 
 *Corrected 26 December 2026 after an independent review. The plan, the scorer, its saved output and the
 frozen verdict are unchanged. Corrected are the codas said to have no known caller, the clock hour, the
