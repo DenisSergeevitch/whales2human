@@ -203,3 +203,17 @@ to .80, try a finer grid when needed, and check against a second
 implementation, the balanced lower bound and elementary cases.
 Report the unsuccessful alternative too if the bound does not decide.
 Separate this post-count extension from the initial benchmark.
+
+## Numerical refinement after the first odds envelope
+
+The expanded schedule had 596, and a coarse outer grid could not
+exclude 80%. Finer outer grids with scale 768 and 1536 did. Try to
+locate the first informative count in the freely chosen adaptive
+experiment. On the grid r^k = G = 11/9 use a feasible chord whose
+endpoints are grid nodes. Bound loss against an arbitrary chord by
+convexity on the intervals at each end. Add a one-step quadratic
+error, fixed point error and boundary correction. Bound the dual
+minimum between grid points as well. Allow an observed auxiliary
+random seed to mix policies and tests, as in #1676. This refinement
+can certify the best-case transition count only if the two sides
+cross .80 on adjacent integers. Otherwise retain the bracket.
