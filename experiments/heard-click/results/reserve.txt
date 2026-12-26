@@ -1,0 +1,10 @@
+549 closed files, 480 of them at Blake Escarpment. We compared two whales in 448 recordings, 0 of them closed
+BLE2018-384 2018-12-18: 24 closed files, the nearest 20 minutes from one of ours
+BLE2019-705 2020-06-20: 6 closed files, the nearest 1000 minutes from one of ours
+BLE2019-705 2020-06-21: 18 closed files, the nearest 40 minutes from one of ours
+BLE2019-705 2020-07-05: 1 closed file, the nearest 540 minutes from one of ours
+BLE2019-705 2020-07-06: 41 closed files, the nearest 20 minutes from one of ours
+BLE2019-705 2020-07-07: 13 closed files, the nearest 1780 minutes from one of ours
+BLE2019-705 2020-07-08: 5 closed files, the nearest 2040 minutes from one of ours
+within 48 hours: 108 closed files on 7 days, beside 10 recordings of ours: 20181219T000618Z, 20181219T002618Z, 20181219T004618Z, 20181219T012618Z, 20200621T161958Z, 20200706T085956Z, 20200706T091956Z, 20200706T093956Z, 20200706T125956Z, 20200706T141956Z
+these carry 0.5% of our weight; squared push +0.358 ms2, without them +0.364
