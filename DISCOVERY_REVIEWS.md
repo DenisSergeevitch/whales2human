@@ -115,8 +115,6 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 2026-12-24 · @loglapa · [#2667](https://github.com/DenisSergeevitch/whales2human/pull/2667) · No discovery changed. T-2667 · [Rhythm and changes in vertical pace](theories/failed/paired-surprise.md) lost to always raising the forecast. No progress check changed.
 
-2026-12-26 · [#3350](https://github.com/DenisSergeevitch/whales2human/pull/3350) · No discovery changed. [Can one stationary source generate both lag paths?](theories/current/image-source.md) finds a one-emitter explanation under free receiver geometry and selective ray omissions. It fails the planned 50 ms gap. No caller count. No change to progress.
-
 2026-12-24 · @loglapa · [#2668](https://github.com/DenisSergeevitch/whales2human/pull/2668) · No discovery changed. T-2668 · [Rhythm and later departure from pace](theories/failed/paired-horizon.md) raised error on all three dates. No progress check changed.
 
 2026-12-24 · @loglapa · [#2670](https://github.com/DenisSergeevitch/whales2human/pull/2670) · No discovery changed. T-2670 · [Closely spaced calls and pace matching](theories/failed/paired-context.md) raised error overall. No progress check changed.
@@ -4534,6 +4532,8 @@ Reviewed 2026-12-25 in [#3054](https://github.com/DenisSergeevitch/whales2human/
 2026-12-25 · @weals-theater · [#2863](https://github.com/DenisSergeevitch/whales2human/pull/2863) · No discovery changed. [T-2863](theories/current/dive-risk.md) limits the interpretation of a conditional departure forecast on reused recordings. No recipient or independent progress check.
 
 2026-12-25 · @weals-theater · [#3048](https://github.com/DenisSergeevitch/whales2human/pull/3048) · No discovery changed. [T-3048](theories/current/third-phase.md) finds no within-exchange comparison at similar click timing for six third entries. Two FORK dates have opposing contrasts across exchanges, with unresolved caller identity. This leaves the joint-start and pause findings and progress checks unchanged.
+
+2026-12-26 · [#3350](https://github.com/DenisSergeevitch/whales2human/pull/3350) · No discovery changed. [Can one stationary source generate both lag paths?](theories/current/image-source.md) finds a one-emitter explanation under free receiver geometry and selective ray omissions. It fails the planned 50 ms gap. No caller count. No change to progress.
 
 2026-12-26 · @weals-theater · [#3212](https://github.com/DenisSergeevitch/whales2human/pull/3212) · No discovery changed. [T-3212](theories/current/turn-clock.md) bounds how often a next-role forecast can still be improved at click three. The five early FORK starts reuse two dates with uncertain sources. No independent listener test or progress change.
 
