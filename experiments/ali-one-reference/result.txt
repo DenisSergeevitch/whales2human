@@ -1,0 +1,177 @@
+081356 835 {'not focal': 298, 'kept': 377, 'no unique link': 156, 'labels': 3, 'clock': 1}
+085452 458 {'not focal': 113, 'kept': 245, 'no unique link': 89, 'clock': 11}
+column 1 eligible by scene (Ali, Daren)
+1 67 0
+2 30 0
+3 90 55
+4 30 105
+7 66 0
+8 64 38
+9 20 57
+max gap ms 100 within 3 dB only False order spectrum level-distance louder
+scene 3 reference 66 pairs 37 wins 25 25 13 ties 0 0 0 accuracy 0.67568 0.67568 0.35135
+scene 4 reference 66 pairs 15 wins 7 2 13 ties 0 0 0 accuracy 0.46667 0.13333 0.86667
+scene 8 reference 97 pairs 8 wins 4 0 0 ties 0 0 0 accuracy 0.50000 0.00000 0.00000
+scene 9 reference 97 pairs 13 wins 6 12 12 ties 0 0 0 accuracy 0.46154 0.92308 0.92308
+pooled 73 0.57534 0.53425 0.52055
+macro 4 0.52597 0.43302 0.53527
+to 081356 2 0.57117 0.40450 0.60901
+to 085452 2 0.48077 0.46154 0.46154
+omit 3 3 0.47607 0.35214 0.59658
+omit 4 3 0.54574 0.53292 0.42481
+omit 8 3 0.53463 0.57736 0.71370
+omit 9 3 0.54745 0.26967 0.40601
+max gap ms 50 within 3 dB only False order spectrum level-distance louder
+scene 3 reference 66 pairs 33 wins 24 23 11 ties 0 0 0 accuracy 0.72727 0.69697 0.33333
+scene 4 reference 66 pairs 14 wins 6 2 12 ties 0 0 0 accuracy 0.42857 0.14286 0.85714
+scene 8 reference 97 pairs 8 wins 4 0 0 ties 0 0 0 accuracy 0.50000 0.00000 0.00000
+scene 9 reference 97 pairs 12 wins 6 11 11 ties 0 0 0 accuracy 0.50000 0.91667 0.91667
+pooled 67 0.59701 0.53731 0.50746
+macro 4 0.53896 0.43912 0.52679
+to 081356 2 0.57792 0.41991 0.59524
+to 085452 2 0.50000 0.45833 0.45833
+omit 3 3 0.47619 0.35317 0.59127
+omit 4 3 0.57576 0.53788 0.41667
+omit 8 3 0.55195 0.58550 0.70238
+omit 9 3 0.55195 0.27994 0.39683
+max gap ms 200 within 3 dB only False order spectrum level-distance louder
+scene 3 reference 66 pairs 41 wins 27 27 15 ties 0 0 0 accuracy 0.65854 0.65854 0.36585
+scene 4 reference 66 pairs 16 wins 8 2 14 ties 0 0 0 accuracy 0.50000 0.12500 0.87500
+scene 8 reference 97 pairs 9 wins 5 0 0 ties 0 0 0 accuracy 0.55556 0.00000 0.00000
+scene 9 reference 97 pairs 15 wins 8 13 13 ties 0 0 0 accuracy 0.53333 0.86667 0.86667
+pooled 81 0.59259 0.51852 0.51852
+macro 4 0.56186 0.41255 0.52688
+to 081356 2 0.57927 0.39177 0.62043
+to 085452 2 0.54444 0.43333 0.43333
+omit 3 3 0.52963 0.33056 0.58056
+omit 4 3 0.58248 0.50840 0.41084
+omit 8 3 0.56396 0.55007 0.70251
+omit 9 3 0.57136 0.26118 0.41362
+max gap ms 100 within 3 dB only True order spectrum level-distance louder
+scene 3 reference 66 pairs 16 wins 10 10 6 ties 0 0 0 accuracy 0.62500 0.62500 0.37500
+scene 4 reference 66 pairs 12 wins 6 2 10 ties 0 0 0 accuracy 0.50000 0.16667 0.83333
+scene 8 reference 97 pairs 0 unscored
+scene 9 reference 97 pairs 0 unscored
+pooled 28 0.57143 0.42857 0.57143
+macro 2 0.56250 0.39583 0.60417
+to 081356 2 0.56250 0.39583 0.60417
+to 085452 0 unscored
+omit 3 1 0.50000 0.16667 0.83333
+omit 4 1 0.62500 0.62500 0.37500
+column 4 eligible by scene (Ali, Daren)
+1 67 0
+2 30 0
+3 90 55
+4 30 105
+7 66 0
+8 64 38
+9 20 57
+max gap ms 100 within 3 dB only False order spectrum level-distance louder
+scene 3 reference 66 pairs 37 wins 29 30 17 ties 0 0 0 accuracy 0.78378 0.81081 0.45946
+scene 4 reference 66 pairs 15 wins 8 1 15 ties 0 0 0 accuracy 0.53333 0.06667 1.00000
+scene 8 reference 97 pairs 8 wins 4 6 0 ties 0 0 0 accuracy 0.50000 0.75000 0.00000
+scene 9 reference 97 pairs 13 wins 5 0 13 ties 0 0 0 accuracy 0.38462 0.00000 1.00000
+pooled 73 0.63014 0.50685 0.61644
+macro 4 0.55043 0.40687 0.61486
+to 081356 2 0.65856 0.43874 0.72973
+to 085452 2 0.44231 0.37500 0.50000
+omit 3 3 0.47265 0.27222 0.66667
+omit 4 3 0.55613 0.52027 0.48649
+omit 8 3 0.56724 0.29249 0.81982
+omit 9 3 0.60571 0.54249 0.48649
+max gap ms 50 within 3 dB only False order spectrum level-distance louder
+scene 3 reference 66 pairs 33 wins 26 28 14 ties 0 0 0 accuracy 0.78788 0.84848 0.42424
+scene 4 reference 66 pairs 14 wins 8 1 14 ties 0 0 0 accuracy 0.57143 0.07143 1.00000
+scene 8 reference 97 pairs 8 wins 4 6 0 ties 0 0 0 accuracy 0.50000 0.75000 0.00000
+scene 9 reference 97 pairs 12 wins 4 0 12 ties 0 0 0 accuracy 0.33333 0.00000 1.00000
+pooled 67 0.62687 0.52239 0.59701
+macro 4 0.54816 0.41748 0.60606
+to 081356 2 0.67965 0.45996 0.71212
+to 085452 2 0.41667 0.37500 0.50000
+omit 3 3 0.46825 0.27381 0.66667
+omit 4 3 0.54040 0.53283 0.47475
+omit 8 3 0.56421 0.30664 0.80808
+omit 9 3 0.61977 0.55664 0.47475
+max gap ms 200 within 3 dB only False order spectrum level-distance louder
+scene 3 reference 66 pairs 41 wins 32 31 20 ties 0 0 0 accuracy 0.78049 0.75610 0.48780
+scene 4 reference 66 pairs 16 wins 9 1 16 ties 0 0 0 accuracy 0.56250 0.06250 1.00000
+scene 8 reference 97 pairs 9 wins 4 7 0 ties 0 0 0 accuracy 0.44444 0.77778 0.00000
+scene 9 reference 97 pairs 15 wins 6 0 15 ties 0 0 0 accuracy 0.40000 0.00000 1.00000
+pooled 81 0.62963 0.48148 0.62963
+macro 4 0.54686 0.39909 0.62195
+to 081356 2 0.67149 0.40930 0.74390
+to 085452 2 0.42222 0.38889 0.50000
+omit 3 3 0.46898 0.28009 0.66667
+omit 4 3 0.54164 0.51129 0.49593
+omit 8 3 0.58100 0.27287 0.82927
+omit 9 3 0.59581 0.53213 0.49593
+max gap ms 100 within 3 dB only True order spectrum level-distance louder
+scene 3 reference 66 pairs 15 wins 10 11 11 ties 0 0 0 accuracy 0.66667 0.73333 0.73333
+scene 4 reference 66 pairs 5 wins 0 0 5 ties 0 0 0 accuracy 0.00000 0.00000 1.00000
+scene 8 reference 97 pairs 0 unscored
+scene 9 reference 97 pairs 0 unscored
+pooled 20 0.50000 0.55000 0.80000
+macro 2 0.33333 0.36667 0.86667
+to 081356 2 0.33333 0.36667 0.86667
+to 085452 0 unscored
+omit 3 1 0.00000 0.00000 1.00000
+omit 4 1 0.66667 0.73333 0.73333
+column 0 eligible by scene (Ali, Daren)
+1 67 0
+2 30 0
+3 90 55
+4 30 105
+7 66 0
+8 64 38
+9 20 57
+max gap ms 100 within 3 dB only False order spectrum level-distance louder
+scene 3 reference 66 pairs 37 wins 26 26 12 ties 0 0 0 accuracy 0.70270 0.70270 0.32432
+scene 4 reference 66 pairs 15 wins 11 3 12 ties 0 0 0 accuracy 0.73333 0.20000 0.80000
+scene 8 reference 97 pairs 8 wins 7 0 0 ties 0 0 0 accuracy 0.87500 0.00000 0.00000
+scene 9 reference 97 pairs 13 wins 2 12 12 ties 0 0 0 accuracy 0.15385 0.92308 0.92308
+pooled 73 0.63014 0.56164 0.49315
+macro 4 0.61622 0.45644 0.51185
+to 081356 2 0.71802 0.45135 0.56216
+to 085452 2 0.51442 0.46154 0.46154
+omit 3 3 0.58739 0.37436 0.57436
+omit 4 3 0.57718 0.54193 0.41580
+omit 8 3 0.52996 0.60859 0.68247
+omit 9 3 0.77035 0.30090 0.37477
+max gap ms 50 within 3 dB only False order spectrum level-distance louder
+scene 3 reference 66 pairs 33 wins 24 23 11 ties 0 0 0 accuracy 0.72727 0.69697 0.33333
+scene 4 reference 66 pairs 14 wins 11 2 12 ties 0 0 0 accuracy 0.78571 0.14286 0.85714
+scene 8 reference 97 pairs 8 wins 7 0 0 ties 0 0 0 accuracy 0.87500 0.00000 0.00000
+scene 9 reference 97 pairs 12 wins 2 11 11 ties 0 0 0 accuracy 0.16667 0.91667 0.91667
+pooled 67 0.65672 0.53731 0.50746
+macro 4 0.63866 0.43912 0.52679
+to 081356 2 0.75649 0.41991 0.59524
+to 085452 2 0.52083 0.45833 0.45833
+omit 3 3 0.60913 0.35317 0.59127
+omit 4 3 0.58965 0.53788 0.41667
+omit 8 3 0.55988 0.58550 0.70238
+omit 9 3 0.79600 0.27994 0.39683
+max gap ms 200 within 3 dB only False order spectrum level-distance louder
+scene 3 reference 66 pairs 41 wins 28 29 13 ties 0 0 0 accuracy 0.68293 0.70732 0.31707
+scene 4 reference 66 pairs 16 wins 11 3 13 ties 0 0 0 accuracy 0.68750 0.18750 0.81250
+scene 8 reference 97 pairs 9 wins 7 0 0 ties 0 0 0 accuracy 0.77778 0.00000 0.00000
+scene 9 reference 97 pairs 15 wins 3 14 14 ties 0 0 0 accuracy 0.20000 0.93333 0.93333
+pooled 81 0.60494 0.56790 0.49383
+macro 4 0.58705 0.45704 0.51573
+to 081356 2 0.68521 0.44741 0.56479
+to 085452 2 0.48889 0.46667 0.46667
+omit 3 3 0.55509 0.37361 0.58194
+omit 4 3 0.55357 0.54688 0.41680
+omit 8 3 0.52348 0.60938 0.68764
+omit 9 3 0.71607 0.29827 0.37652
+max gap ms 100 within 3 dB only True order spectrum level-distance louder
+scene 3 reference 66 pairs 11 wins 9 6 5 ties 0 0 0 accuracy 0.81818 0.54545 0.45455
+scene 4 reference 66 pairs 11 wins 8 3 8 ties 0 0 0 accuracy 0.72727 0.27273 0.72727
+scene 8 reference 97 pairs 0 unscored
+scene 9 reference 97 pairs 1 wins 0 1 0 ties 0 0 0 accuracy 0.00000 1.00000 0.00000
+pooled 23 0.73913 0.43478 0.56522
+macro 3 0.51515 0.60606 0.39394
+to 081356 2 0.77273 0.40909 0.59091
+to 085452 1 0.00000 1.00000 0.00000
+omit 3 2 0.36364 0.63636 0.36364
+omit 4 2 0.40909 0.77273 0.22727
+omit 9 2 0.77273 0.40909 0.59091
