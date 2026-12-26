@@ -192,6 +192,8 @@ Expect `P1 max_dive_z | tags=77 dives=743 | adj_tag=+0.2496 (62/77) p_tag=0.0001
 
 [T-2848](../theories/current/head-and-direction.md). `python3 -I experiments/head-and-direction/check.py`, Python alone, no input, about a second. It recounts the tables from the measured groups, and the failed locked test from `closed_groups.csv.gz`. Expect `other animals ... could pass  487, pass    0` and the lines of [check.txt](head-and-direction/check.txt). `dirs.py`, `score.py`, `read.py`, `run2.py` and `read2.py` are the programs that read the sound. They expect our own folders and are here to be read. [Rule](head-and-direction/rule.md), [plan](head-and-direction/plan.md). [SHA-256 of 18 recordings of other animals](head-and-direction/recheck-sha256.csv), all near misses among them, for a check from the sound.
 
+`python3 -I experiments/head-and-direction/per_end.py`, Python alone, no input, about ten seconds. It counts both readings of the two-end rule from `per_end.csv.gz`, the scores of each end ([page](../theories/current/paired-pulse-delay.md)). Expect `common centre  1718 | pairwise  1618` for sperm whales in the larger run and `30` and `29` in the closed one.
+
 [T-2856 · Two high-pass cutoffs on the Mauritius array](optical-times/README.md) · [Arrival measurements](optical-times/audit.txt) · [Any-range check](optical-times/range.txt) · [Which part sets the direction?](optical-times/direction.md).
 
 [T-2856 · Mauritius sender-label comparison](recheck-mauritius-sender/README.md) compares both candidates' recent optical positions with rhythm on the same selected clicks. Direction recovered 174/275 labels and rhythm 187/275. The replay uses the pinned optical CSV.
@@ -29517,7 +29519,7 @@ elapsed, rank and reversed. The date summaries include interior counts.
 
 ## When a third number appears
 
-[T-3047](../theories/current/third-entry.md) · [Commands, input versions and independent checks](third-entry/README.md). Expect 3/8 versus 48/61 marked returns and no cross-tag links at the eight first entries.
+[T-3047](../theories/current/third-entry.md) · [Commands, input versions and independent checks](third-entry/README.md). Expect 3/8 versus 48/61 marked returns and no cross-tag links at the eight first entries. [Boundary audit](third-entry/README.md#checking-the-call-boundaries) gives 4/8 vs 48/61 with the same cues in S01.
 
 ## Role permutation
 
