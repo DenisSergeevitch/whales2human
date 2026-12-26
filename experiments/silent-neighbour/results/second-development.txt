@@ -1,0 +1,4 @@
+563 recordings, 3585 silences, 598 after a speed-up
+any silence       1062 listeners, 22 weeks: +0.0183 (95% -0.0195 to +0.0560), p 0.224; moves: mean +0.030, SD 0.0153
+after a speed-up  364 listeners, 17 weeks: +0.0268 (95% -0.0428 to +0.0965), p 0.383; moves: mean +0.051, SD 0.0329
+within 1,000 m    149 listeners, 15 weeks: -0.0554 (95% -0.1841 to +0.0732), p 0.274; moves: mean +0.102, SD 0.0511

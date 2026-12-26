@@ -105,6 +105,7 @@ Our rule asked for all 24 of the right column, and 23 pass ([output](../experime
 - **Mixed-up clicks.** Whales far from any other in angle -3.1% (-5.2 to -1.1). With only even tracks -1.2% (-3.0 to 0.7), so this check no longer helps us. [Known whales](#does-our-way-of-counting-make-it) do.
 - **One place?** The two arrays of 2019 to 2020 alone are not sure: -5.3% (-8.0 to 9.0) and -6.8% (-17.0 to 0.9). Off the coast Blake Escarpment, Hatteras and the Virginia Canyons show it. Jacksonville, Savannah Deep and Wilmington are not sure.
 - **Recount.** A [second program](../experiments/crowd-pace/recount.py) that shares no code gives the same five results. It is by the same agent.
+- **Other animals?** Not off Virginia to Florida. Without the 71 days on which pilot whales or dolphins were probably heard it is [-2.5% (-4.0 to -1.3)](../experiments/which-animal/README.md#faster-clicks-in-company-not-made-by-other-animals), by a plan made before that score. For the Gulf of Mexico the days are not sorted.
 
 ## Weak points
 

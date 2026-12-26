@@ -1,0 +1,65 @@
+T-2559 with two verticals at wil532: written numbers beside those from the tables
+
+THE TWO SCORES
+ok  score fixed beforehand: plain, pairs, days; less strangers: posted +0.09 (-0.10 to 0.33), 1,115 pairs, 39 days; +0.22 (0.03 to 0.42) | recalculated 0.09 -0.1 0.33 1115 39 0.22 0.03 0.42
+ok  definitions of the page: posted +0.22 (0.05 to 0.43); +0.25 (0.09 to 0.43) | recalculated 0.22 0.05 0.43 0.25 0.09 0.43
+ok    every pair alike: posted +0.10 (-0.08 to 0.35) | recalculated 0.1 -0.08 0.35
+ok    never turned to the table: posted +0.20 (0.03 to 0.41); +0.30 (0.13 to 0.50) | recalculated 0.2 0.03 0.41 0.3 0.13 0.5
+ok  fixed score with "usual" fitted on the table: posted +0.19 (-0.00 to 0.43); +0.25 (0.08 to 0.44) | recalculated 0.19 -0 0.43 0.25 0.08 0.44
+ok  the table, cut to the whales we found, fixed score: posted +0.44 (0.25 to 0.59); +0.32 (0.09 to 0.54) | recalculated 0.44 0.25 0.59 0.32 0.09 0.54
+ok  Savannah Deep alone, fixed score: posted +0.39 (0.09 to 0.61); +0.36 (0.06 to 0.63) | recalculated 0.39 0.09 0.61 0.36 0.06 0.63
+ok    definitions of the page: posted +0.53 (0.26 to 0.73); +0.60 (0.45 to 0.75) | recalculated 0.53 0.26 0.73 0.6 0.45 0.75
+ok  Wilmington alone, fixed score: posted -0.03 (-0.20 to 0.23); +0.13 (-0.07 to 0.41) | recalculated -0.03 -0.2 0.23 0.13 -0.07 0.41
+ok    definitions of the page: posted +0.11 (-0.06 to 0.35); +0.18 (0.00 to 0.38) | recalculated 0.11 -0.06 0.35 0.18 0 0.38
+ok  one depth from the table, one from us: posted +0.43 (0.29 to 0.58) | recalculated 0.43 0.29 0.58
+
+WITHOUT wil532, AND wil532 ALONE
+ok  ours without it, fixed score: posted +0.29 (0.11 to 0.44); +0.35 (0.17 to 0.51) | recalculated 0.29 0.11 0.44 0.35 0.17 0.51
+ok    definitions of the page: posted +0.38 (0.20 to 0.55); +0.33 (0.10 to 0.58) | recalculated 0.38 0.2 0.55 0.33 0.1 0.58
+ok  the table without it, fixed score: posted +0.50 (0.25 to 0.69); +0.36 (0.09 to 0.63) | recalculated 0.5 0.25 0.69 0.36 0.09 0.63
+ok    definitions of the page: posted +0.53 (0.36 to 0.68); +0.45 (0.24 to 0.62) | recalculated 0.53 0.36 0.68 0.45 0.24 0.62
+ok  ours at wil532 alone, fixed score, pairs, days: posted -0.13 (-0.34 to 0.21), 458 pairs, 7 days | recalculated -0.13 -0.34 0.21 458 7
+ok    definitions of the page: posted -0.11 (-0.28 to 0.25) | recalculated -0.11 -0.28 0.25
+ok  the table at wil532 alone, definitions of the page: posted +0.11 (-0.04 to 0.23) | recalculated 0.11 -0.04 0.23
+ok  ours at wil532 alone as posted, one vertical, fixed score, pairs, days: posted +0.05 (-0.04 to 0.22), 381 pairs, 7 days | recalculated 0.05 -0.04 0.22 381 7
+ok  ours without sav509; without wil504; definitions of the page, plain: posted +0.13 (-0.03 to 0.35); +0.17 (-0.02 to 0.42) | recalculated 0.13 -0.03 0.35 0.17 -0.02 0.42
+ok  without the three recorders over 15 degrees, fixed score: posted +0.05 (-0.17 to 0.38), 698 pairs, 20 days; +0.18 (-0.05 to 0.47) | recalculated 0.05 -0.17 0.38 698 20 0.18 -0.05 0.47
+ok    definitions of the page: posted +0.14 (-0.08 to 0.50); +0.16 (-0.07 to 0.63) | recalculated 0.14 -0.08 0.5 0.16 -0.07 0.63
+ok  never turned to the table, less strangers: as in the two scores: posted +0.20; +0.30 | recalculated 0.2 0.3
+ok  without the 19 recordings with impossible echoes, fixed score: posted +0.27 (0.08 to 0.44); +0.37 (0.12 to 0.58) | recalculated 0.27 0.08 0.44 0.37 0.12 0.58
+ok    definitions of the page: posted +0.35 (0.14 to 0.55); +0.39 (0.18 to 0.58) | recalculated 0.35 0.14 0.55 0.39 0.18 0.58
+
+THE WHALES
+ok  whales by our rules, all recordings: before, now: posted 568, 584 | recalculated 568 584
+ok    at wil532: posted 194, 210 | recalculated 194 210
+ok    of these before 6 April and after, now: posted 63, 147 | recalculated 63 147
+ok  whales of the table found, by chance: posted 232 of 336, 69%, 14% | recalculated 232 336 69 14
+ok    bearings within 3 degrees; distance within 20%; depth: middle difference, within 100 m: posted 72%; 84%; 32 m, 81% | recalculated 72 84 32 81
+
+AT wil532, THE TABLE BESIDE US, BEFORE AND AFTER THE TILT
+ok  to 5 April 2020: whales of both, ours deeper by (middle, m), our distance over theirs (middle): posted 12, 104, 1.37 | recalculated 12 104.13 1.3686
+ok  from 6 April 2020: whales of both, ours deeper by (middle, m), our distance over theirs (middle): posted 48, 15, 1.00 | recalculated 48 15.425 1.0023
+ok  verticals: degrees from the mast, toward: posted 20.7 toward 42; 9.5 toward 46 | recalculated 20.715 42.429 9.5334 45.897
+ok    the one vertical used before: posted 12.1 toward 47 | recalculated 12.122 47.372
+
+RECORDINGS IN WHICH #2986 FOLLOWS A WHALE, AND THE OTHERS: FIXED SCORE, TWO FITS
+ok  ours as posted, all whales: followed; others: posted +0.16 (-0.02 to 0.35), 398, 17; +0.22 (0.07 to 0.47), 640, 28; difference +0.05 (-0.18 to 0.34) | recalculated 0.16 -0.02 0.35 398 17 0.22 0.07 0.47 640 28 0.05 -0.18 0.34
+ok    less strangers: posted +0.23 (-0.03 to 0.34), 264, 11; +0.30 (0.11 to 0.52), 509, 23; difference +0.07 (-0.17 to 0.45) | recalculated 0.23 -0.03 0.34 264 11 0.3 0.11 0.52 509 23 0.07 -0.17 0.45
+ok  ours as posted, fitted again: followed; others: posted -0.02 (-0.15 to 0.14), 398, 17; +0.06 (-0.04 to 0.24), 640, 28; difference +0.08 (-0.11 to 0.29) | recalculated -0.02 -0.15 0.14 398 17 0.06 -0.04 0.24 640 28 0.08 -0.11 0.29
+ok    less strangers: posted -0.14 (-0.36 to 0.40), 50, 6; +0.22 (-0.00 to 0.48), 418, 20; difference +0.35 (-0.25 to 0.78) | recalculated -0.14 -0.36 0.4 50 6 0.22 -0 0.48 418 20 0.35 -0.25 0.78
+ok  ours, two verticals, all whales: followed; others: posted -0.08 (-0.31 to 0.29), 450, 17; +0.21 (0.04 to 0.50), 665, 28; difference +0.30 (-0.13 to 0.64) | recalculated -0.08 -0.31 0.29 450 17 0.21 0.04 0.5 665 28 0.3 -0.13 0.64
+ok    less strangers: posted +0.25 (-0.03 to 0.37), 239, 10; +0.20 (-0.01 to 0.53), 518, 23; difference -0.05 (-0.29 to 0.39) | recalculated 0.25 -0.03 0.37 239 10 0.2 -0.01 0.53 518 23 -0.05 -0.29 0.39
+ok  ours, two verticals, fitted again: followed; others: posted -0.10 (-0.21 to 0.11), 450, 17; +0.08 (-0.04 to 0.30), 665, 28; difference +0.19 (-0.07 to 0.42) | recalculated -0.1 -0.21 0.11 450 17 0.08 -0.04 0.3 665 28 0.19 -0.07 0.42
+ok    less strangers: posted -0.13 (-0.36 to 0.40), 49, 5; +0.14 (-0.08 to 0.50), 459, 20; difference +0.27 (-0.33 to 0.81) | recalculated -0.13 -0.36 0.4 49 5 0.14 -0.08 0.5 459 20 0.27 -0.33 0.81
+ok  the table of the page, all whales: followed; others: posted +0.55 (0.25 to 0.74), 123, 22; +0.36 (0.16 to 0.62), 221, 29; difference -0.19 (-0.44 to 0.18) | recalculated 0.55 0.25 0.74 123 22 0.36 0.16 0.62 221 29 -0.19 -0.44 0.18
+ok    less strangers: posted +0.38 (-0.07 to 0.68), 85, 19; +0.28 (0.07 to 0.63), 182, 24; difference -0.10 (-0.46 to 0.49) | recalculated 0.38 -0.07 0.68 85 19 0.28 0.07 0.63 182 24 -0.1 -0.46 0.49
+ok  the table of the page, fitted again: followed; others: posted +0.48 (0.25 to 0.60), 123, 22; +0.27 (0.11 to 0.47), 221, 29; difference -0.20 (-0.38 to 0.07) | recalculated 0.48 0.25 0.6 123 22 0.27 0.11 0.47 221 29 -0.2 -0.38 0.07
+ok    less strangers: posted +0.22 (-0.15 to 0.37), 46, 9; +0.33 (0.06 to 0.55), 151, 22; difference +0.11 (-0.12 to 0.61) | recalculated 0.22 -0.15 0.37 46 9 0.33 0.06 0.55 151 22 0.11 -0.12 0.61
+ok  our whales as posted in the 70 recordings, followed, others; their recordings: posted 465, 167, 298; 29, 39 | recalculated 465 167 298 29 39
+ok    two verticals: posted 476, 172, 304; 29, 39 | recalculated 476 172 304 29 39
+
+Posted, but not recalculated here
+--  the fits of the verticals and the whales themselves: they need the clicks (README, "From the sound")
+--  the leans of the ten periods and the draws of days: leans.txt, printed by leans.py from the clicks
+
+ALL AGREE: 48 of 48 posted lines come out of the committed tables, 2 are listed as not recalculated.

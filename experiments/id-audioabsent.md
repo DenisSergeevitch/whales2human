@@ -126,3 +126,5 @@ A prospective test needs later encounters with independently verified emitters, 
 ```sh
 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python3 -IB experiments/id_audioabsent.py ../inputs ../inputs/id-audiolink-triples.csv ../inputs/id-audioscreen-clips.csv ../inputs/id-audioindependence-components.csv
 ```
+
+Follow-up [#2993](https://github.com/DenisSergeevitch/whales2human/pull/2993) measures [how many tied alignments can change a refusal to a wrong name](id-fineminimal.md) on the same recordings.

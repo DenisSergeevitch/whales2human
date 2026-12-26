@@ -1,0 +1,24 @@
+Between 27 June and 19 October. Change against both sides, against the hours before alone, against the hours after alone
+  MC over 980 m (2010 2011 2012), 288 mornings: both sides -0.128 (-0.214 to -0.047) | before alone -0.202 (-0.287 to -0.119) | after alone -0.039 (-0.148 to +0.076)
+  MC over 800 m (2014 2015 2016), 291 mornings: both sides -0.142 (-0.235 to -0.057) | before alone -0.188 (-0.284 to -0.096) | after alone -0.090 (-0.222 to +0.047)
+  MC over 800 m, 2015, 85 mornings: both sides -0.039 (-0.219 to +0.117) | before alone -0.133 (-0.288 to +0.003) | after alone +0.078 (-0.174 to +0.346)
+  GC 1,100 m (2010 2011 2012 2013 2014 2015 2016), 586 mornings: both sides -0.235 (-0.338 to -0.129) | before alone -0.242 (-0.349 to -0.128) | after alone -0.227 (-0.354 to -0.089)
+  GC 1,100 m, 2015, 73 mornings: both sides -0.188 (-0.441 to -0.029) | before alone -0.207 (-0.405 to -0.054) | after alone -0.168 (-0.498 to +0.144)
+  S3 712 m, 2018, 83 mornings: both sides -0.335 (-0.483 to -0.210) | before alone -0.367 (-0.494 to -0.250) | after alone -0.299 (-0.514 to -0.067)
+  S6 685 m, 2018 and 2019, sides 3 hours away, 187 mornings: both sides -0.187 (-0.305 to -0.061) | before alone -0.325 (-0.440 to -0.203) | after alone +0.022 (-0.167 to +0.289)
+One summer at a time by the rule of the plan, W alone against it: change and word
+  MC 2010, 101 mornings, 52 with holes: by minutes -0.063 cannot tell | all alike -0.082 cannot tell
+  MC 2011, 74 mornings, 12 with holes: by minutes -0.158 cannot tell | all alike -0.172 cannot tell
+  MC 2012, 113 mornings, 36 with holes: by minutes -0.174 cannot tell | all alike -0.184 cannot tell
+  MC 2014, 115 mornings, 28 with holes: by minutes -0.231 drop | all alike -0.234 drop
+  MC 2015, 85 mornings, 9 with holes: by minutes -0.039 cannot tell | all alike -0.055 cannot tell
+  MC 2016, 91 mornings, 21 with holes: by minutes -0.154 cannot tell | all alike -0.170 cannot tell
+  GC 2010, 87 mornings, 5 with holes: by minutes -0.468 drop | all alike -0.474 drop
+  GC 2011, 70 mornings, 15 with holes: by minutes -0.198 cannot tell | all alike -0.164 cannot tell
+  GC 2012, 113 mornings, 67 with holes: by minutes -0.426 drop | all alike -0.435 drop
+  GC 2013, 56 mornings, 23 with holes: by minutes +0.032 cannot tell | all alike -0.085 cannot tell
+  GC 2014, 95 mornings, 58 with holes: by minutes +0.048 cannot tell | all alike -0.040 cannot tell
+  GC 2015, 73 mornings, 25 with holes: by minutes -0.188 cannot tell | all alike -0.177 cannot tell
+  GC 2016, 92 mornings, 17 with holes: by minutes -0.338 drop | all alike -0.309 drop
+  by minutes: {'cannot tell': 9, 'drop': 4} of 13, from -0.468 to +0.048
+  all alike: {'cannot tell': 9, 'drop': 4} of 13, from -0.474 to -0.040

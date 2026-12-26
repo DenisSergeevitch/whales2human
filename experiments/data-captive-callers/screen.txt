@@ -1,0 +1,48 @@
+Printed by replay_posthoc.py, 26 December 2026: screen.py run on the 28 saved
+responses of 25 December 2026. Correction: the first version of this file gave
+total=0 returned=0 flagged=0 for 'datacite / harbour porpoise captive acoustic'.
+The program had printed total=1 returned=1 flagged=1. See README.md, Corrections.
+
+zenodo	dolphin whistle tag	total=2839	returned=25	flagged=3	sha256=a67f7ea9f80bd4222c5e9486073fe158a56c51d9fff7f46bbb1a05b49da0d143
+zenodo	captive dolphin vocalization	total=1568	returned=25	flagged=4	sha256=3200ec49c0a67c989edbaea1bfc8c518382390892788dadade01eb5d2dc5e4b9
+zenodo	bottlenose dolphin hydrophone array	total=5424	returned=25	flagged=2	sha256=49595879cc3147c2a41eba7a49740010f9b1abafb5d4e395ac8b2b6801858a56
+zenodo	beluga aquarium vocalization	total=1037	returned=25	flagged=2	sha256=cfda15a83e6663e3da1703bc81beaa40bd5e69dec89f051507596e879b8af34d
+zenodo	killer whale captive calls	total=4323	returned=25	flagged=0	sha256=bc805cabfe3eac8f04a0d9a1e4754f3d624f195deba973b760ad2bf3d37b942c
+zenodo	harbour porpoise captive acoustic	total=5470	returned=25	flagged=1	sha256=700a78e3aaefce5426181bda1eceff2fc2ecc8c784eaabf570f3c3a943ff2134
+zenodo	dolphin video vocalization	total=8141	returned=25	flagged=4	sha256=96de6a00192fd7a253040950946ce9199147bfa7146ebd41852ddf2e6d4c318a
+dryad	dolphin whistle tag	total=1	returned=1	flagged=1	sha256=4fee47e0a7c94d6a779dea6fc1a73822e30fea20c7f8728f06a674e9ab1c08b5
+dryad	captive dolphin vocalization	total=0	returned=0	flagged=0	sha256=42e95158ca0368a2a580017b517e345677d1184d146e51a381d39d7f9348fa70
+dryad	bottlenose dolphin hydrophone array	total=1	returned=1	flagged=0	sha256=7b1564d8c4b66f82428047309ea7f69c0a7a09ad52e9fd64455bc3428c9256db
+dryad	beluga aquarium vocalization	total=0	returned=0	flagged=0	sha256=f58245bdb279620a6ae95b5e8c3053e2c03f4469da2d45e85f1ab1498992b1bd
+dryad	killer whale captive calls	total=0	returned=0	flagged=0	sha256=ef9002a149d495db957759cbfd8fe9d37b9fad62f45022408f0dc6ade007ddd7
+dryad	harbour porpoise captive acoustic	total=0	returned=0	flagged=0	sha256=3a2072fffc563d2fad01d9a1ea8693a22df2fcf72935ccda10dca1eee0fd4649
+dryad	dolphin video vocalization	total=0	returned=0	flagged=0	sha256=331eae340a0a70186a96202b6d6557135252d380d139d1f379e249ae34d43000
+figshare	dolphin whistle tag	total=0	returned=0	flagged=0	sha256=4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+figshare	captive dolphin vocalization	total=6	returned=6	flagged=0	sha256=86c46406eb85402cc679d08f437505e27edee42f98cbcf6ce82f43d28e6a9d1b
+figshare	bottlenose dolphin hydrophone array	total=2	returned=2	flagged=0	sha256=ad6fba000f21ee8f9761eb1212441aff9760112a8ffa07547c806227da9a4b5b
+figshare	beluga aquarium vocalization	total=0	returned=0	flagged=0	sha256=4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+figshare	killer whale captive calls	total=0	returned=0	flagged=0	sha256=4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+figshare	harbour porpoise captive acoustic	total=0	returned=0	flagged=0	sha256=4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+figshare	dolphin video vocalization	total=1	returned=1	flagged=0	sha256=101a3553e73e31efdcefbfe04139d8b7690358c452afa1ae78a5c9989398a12c
+datacite	dolphin whistle tag	total=2	returned=2	flagged=2	sha256=a05a74580926f984e4661bdc42435eb2b34f027a799f71450f77713eff9ef19f
+datacite	captive dolphin vocalization	total=1	returned=1	flagged=1	sha256=8c7f5854e929de7ef8f2bd741c19516c7e9fc7a629fc90d6df85a6dc6b50dd74
+datacite	bottlenose dolphin hydrophone array	total=1	returned=1	flagged=0	sha256=c7b906d5200117f50b87e3697f04f09a7fdeef2469194a0fcb7c4429a514e1ef
+datacite	beluga aquarium vocalization	total=0	returned=0	flagged=0	sha256=f5dffe4266261b8bc378b82708b5804674064d94aaeba88408d9890e33fe862e
+datacite	killer whale captive calls	total=0	returned=0	flagged=0	sha256=c694e6349b07d496a6e77030aa468a4baa968c6b8835f3a93a62d0015113a0dd
+datacite	harbour porpoise captive acoustic	total=1	returned=1	flagged=1	sha256=51a9640f8bc2f5b5f2faea836c532a408b8b3e38d207326044521aa740747904
+datacite	dolphin video vocalization	total=0	returned=0	flagged=0	sha256=be39d44a80dbaff22c5d2361b7410536c1eabe0c08709d95ef3836c35d6a2b0b
+unique flagged: 12
+
+Flagged rows (doi, queries as archive:number from 0, title):
+10.5061/dryad.r2280gb9h	zenodo:1,zenodo:2,zenodo:6	Acoustic coordination by allied male dolphins in a cooperative context
+10.5281/zenodo.14989668	zenodo:5	Batch Processing in PAMGuard - Tutorial Dataset
+10.17882/109081	datacite:0	Bottlenose Dolphin Vocalizations in Controlled Environments: A Dataset for Behavioral Classification
+10.5281/zenodo.24183095	zenodo:3	Characterizing the Prey Landscape of Endangered Cook Inlet Beluga Whales Using an eDNA Time Series
+10.5061/dryad.g1jwstqv3	datacite:0,zenodo:0,zenodo:1,zenodo:6	Data from: Anthropogenic noise impairs cooperation in bottlenose dolphins
+doi:10.5061/dryad.g1jwstqv3	dryad:0	Data from: Anthropogenic noise impairs cooperation in bottlenose dolphins
+10.5061/dryad.1pf43rb	zenodo:1,zenodo:6	Data from: Bottlenose dolphins can understand their partner's role in a cooperative task
+10.5061/dryad.6b70g11	zenodo:3	Data from: Migratory culture, population structure and stock identity in North Pacific beluga whales (Delphinapterus leucas)
+10.5061/dryad.n8pk0p2w1	datacite:5	Echolocating toothed whales use ultra-fast echo-kinetic responses to track evasive prey
+10.5061/dryad.931zcrjjm	zenodo:0,zenodo:1,zenodo:6	Evidence that bottlenose dolphins can communicate with vocal signals to solve a cooperative task
+10.14457/cu.the.2015.488	datacite:1	Sound characteristics of captive Irrawaddy dolphin Orcaella brevirostris
+10.5061/dryad.1jwstqjr3	zenodo:0,zenodo:2	Whistle variation in Mediterranean common bottlenose dolphin: the role of geographical, anthropogenic, social and behavioural factors

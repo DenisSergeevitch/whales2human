@@ -1,0 +1,20 @@
+in their table: 349 tracks; with rhythm 97%; ten steady intervals in half of the windows 98%; windows 11, clicks a minute 78
+   of these in a scored pair: 88 tracks; with rhythm 98%; ten steady intervals in half of the windows 99%; windows 16, clicks a minute 83
+not in their table: 259 tracks; with rhythm 64%; ten steady intervals in half of the windows 66%; windows 6, clicks a minute 70
+               n  rhythm   ten
+q                             
+(20, 40]      36    0.86  0.78
+(40, 80]     119    0.75  0.73
+(80, 160]     84    0.48  0.56
+(160, 2000]   20    0.30  0.50
+               n  rhythm   ten
+q                             
+(20, 40]      24    1.00  1.00
+(40, 80]     160    1.00  1.00
+(80, 160]    123    0.98  1.00
+(160, 2000]   42    0.83  0.86
+both tracks with rhythm in 50% of windows     +0.504 (+0.099 to +0.808) 170 pairs, 16 days, 11 above 0, worth 5.5; signs p 0.0587; widened x1.84 (-0.240 to +1.062)
+both tracks with rhythm in 30% of windows     +0.473 (+0.040 to +0.804) 180 pairs, 16 days, 11 above 0, worth 5.6; signs p 0.0970; widened x1.84 (-0.323 to +1.081)
+both tracks with rhythm in 70% of windows     +0.504 (+0.093 to +0.807) 161 pairs, 16 days, 11 above 0, worth 5.4; signs p 0.0667; widened x1.88 (-0.271 to +1.075)
+at least one without rhythm (50%)             -0.309 (-0.573 to +0.203) 65 pairs, 13 days, 6 above 0, worth 4.9; signs p 0.2554
+ten steady in half of the windows, both       +0.468 (+0.077 to +0.800) 167 pairs, 16 days, 11 above 0, worth 5.8; signs p 0.0714; widened x1.82 (-0.244 to +1.073)
