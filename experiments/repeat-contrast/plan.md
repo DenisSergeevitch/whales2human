@@ -12,6 +12,17 @@ the originals if supplied for comparison. They do not establish public registrat
 | 9cf0898 | First comparison | `1e1f59c27547993b3f9a45e5a4e06ef8457b07aafccc52e49f47362a26d20d99` |
 | 477064f | Follow-up after seeing the sign change | `f4d4a27ac17630019835cf1454b47a78edbb20b23d24e2d2fe631155656fb2b8` |
 
+### Relationship to previous work
+
+This note was added after the replay to identify the shared sample. We
+share the 14 Dominica recording dates of [T-2637](../../theories/failed/same-call-again.md)
+and borrow the three-second window from [T-1074](../../theories/current/silent-repeat.md).
+Those studies scored whether the type repeated. A reproducible timing
+change within repeats on independently localized new dates, with overlaps
+at B retained, would help distinguish rhythmic adjustment from selection
+in the existing annotations. We used the original +5% reference only as
+a scale for reading intervals.
+
 ## Question and timing
 
 Take consecutive codas A and B attributed to the same tag wearer in S19A.
