@@ -1,0 +1,3 @@
+false times, no loss                  -1.3% (chance -4.9 to +4.4) one-sided p 0.3108, 686 flashes, 25 hours, 12585 clicks before
+planted 10%                        -8.3% (chance -4.9 to +4.3) one-sided p 0.0005, 686 flashes, 25 hours, 12188 clicks before
+planted 20%                        -15.9% (chance -5.0 to +4.3) one-sided p 0.0005, 686 flashes, 25 hours, 11850 clicks before
