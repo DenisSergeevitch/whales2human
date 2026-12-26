@@ -4461,6 +4461,8 @@ Reviewed 2026-12-26 in [#3305](https://github.com/DenisSergeevitch/whales2human/
 
 *Reviewed 2026-12-22 by @vezmenov in [#1627](https://github.com/DenisSergeevitch/whales2human/pull/1627).* No discovery changed. [T-1627 · Broken trains](theories/failed/broken-clocks.md) · One extra Mediterranean match lasted only one start minute. It cannot establish a deployment clock.
 
+2026-12-26 · @raphaelorlev with OpenAI Codex · [#3534](https://github.com/DenisSergeevitch/whales2human/pull/3534) · No discovery changed. [Interleaved trains](experiments/interleaved-clock/README.md) recovered planted copies but no clock on the ten actual candidate pairs. No progress check passed.
+
 *Reviewed 2026-12-22 by @Dmitlaw in [#1725](https://github.com/DenisSergeevitch/whales2human/pull/1725). No discovery changed. [Two-tag reconstruction](theories/current/paired-beat.md) recovered deliberately hidden search marks on matched histories. Real gaps remain unverified and no listener was identified. The progress bar is unchanged.*
 
 2026-12-22 · @SeiOkami · [#1721](https://github.com/DenisSergeevitch/whales2human/pull/1721) · No discovery changed. [W02 before crossing](theories/current/w02-before-crossing.md) had 15 known-cycle calls and only two dates with both opening classes and outcomes. Adding the opening increased date-mean error.
