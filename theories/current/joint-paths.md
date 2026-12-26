@@ -22,14 +22,16 @@ up to .5 ms on each receiver. These are assumptions.
 | Conversation | A / B counts | One | Two | Gain | Three |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | First | 173 / 174 | 161 | 170 | +9 | 171 |
-| Second | 311 / 311 | 267 | 305 | +38 | 308–311 |
+| Second | 311 / 311 | 267 | 305 | +38 | 308–310 |
 | First, isolated | 167 / 170 | 157 | 163 | +6 | 165 |
 | Second, isolated | 295 / 291 | 252 | 284 | +32 | 286–288 |
 
 Isolated removes marks within 1 ms of any different row on the
 same tag. A range reports a constructive lower bound and an upper
-bound. The three-path upper bound of 311 is just the smaller list
-size. The lower bound 308 has an explicit assignment. One and two
+bound. For the second complete pool a [later block check](../../experiments/joint-paths/part.md)
+bounds the first 92 A marks against all 311 B marks by 91 matches.
+The remaining 219 A marks add at most 219, giving 310 in total.
+The lower bound 308 has an explicit assignment. One and two
 are exact throughout. Both complete pools pass the planned
 3 and 9 pair recovery benchmarks derived from the earlier shortfalls
 in [#3345](https://github.com/DenisSergeevitch/whales2human/pull/3345).

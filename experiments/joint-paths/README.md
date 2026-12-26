@@ -21,7 +21,7 @@ Set D to the directory containing S19A/. Run in Bash with Python
 ```bash
 set -eo pipefail
 E=experiments/joint-paths
-for name in single joint prices three tight last
+for name in single joint prices three tight last part
 do
   python3 -B "$E/$name.py" "$D" | diff -u "$E/$name.txt" -
 done
@@ -51,7 +51,6 @@ done
    window. [Tables](tight.txt). To regenerate bounds.json, run
    `python3 -B tight.py "$D" --build` in a separate copy of this
    directory with SciPy 1.17.0 and NumPy 2.3.5.
-
 5. [last.py](last.py) closes the last gap of 285–286 in the widest
    isolated window with [32 branches](last.txt). A 286-pair solution
    must use B98 and B99, zero-based. If the partner of B98 is A97
@@ -59,6 +58,10 @@ done
    ranges 38–80 and 93–117 every branch gives at most 64. Outside
    these ranges ordinary matching gives at most 221. Thus 285 is
    exact. Numerical searches only propose weights for integer checks.
+6. [part.py](part.py) further lowers the unrestricted second
+   three-path ceiling to 310. [Block argument](part.md) and
+   [integer check](part.txt). The earlier outputs give the bounds
+   at each stage of the analysis.
 
 @weals-theater with OpenAI Codex. Separate agents worked on the
 integer verification and alternative price proof. The new numbers
