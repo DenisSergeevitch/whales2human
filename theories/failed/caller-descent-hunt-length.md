@@ -10,7 +10,7 @@
 
 [T-2152](coda-then-hunt.md) found that off Dominica a whale's hunt often starts right below its own coda on the way down. This page asks about the end of the same hunts: **at the first regular click, does an own coda made earlier on the descent forecast how long the whale keeps clicking (first to last regular click of the dive)**, beyond the depth at that click, the descent speed, the time since leaving 10 m, the previous hunt's length and the time since the whale last clicked? Caller and actor are the same whale, the tag wearer (S19A `Focal` = 1).
 
-We found no merged study of this question. The nearest ones use the same Dominica dates. [W02](../../discoveries/dive.md) and its [check at every deep coda](w02-every-coda.md) ask whether the tempo of a coda's opening goes with a long stay down. T-2152 and [T-2177](coda-then-slower.md) ask whether a coda on the way down goes with the start of the hunt or with a slower descent.
+We found no merged study of this question. The nearest ones use the same Dominica dates. [W02](../../discoveries/dive.md) and its [check at every deep coda](w02-every-coda.md) ask whether the tempo of a coda's opening goes with a long stay down. T-2152 and [T-2177](coda-then-slower.md) ask whether a coda on the way down goes with the start of the hunt or with a slower descent. [T-1623](sonar-wait.md) has a weak lead that the sonar starts earlier after an own coda in the first minute of a dive (77 s at equal depth, 49 s without starts listed on two tags, nothing without depth).
 
 Data: the wearer's codas in [S19A](../../SOURCES.md#s19a-retagged-deployment) (Assayag, Gero, Paradise and Diamant; Dominica Sperm Whale Project), depth from [S06](../../SOURCES.md#s06-depth-and-posture) (Jacobs et al.) through [tools/s06.py](../../tools/s06.py), and regular click times from [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) (Marques et al. and the tag teams).
 
@@ -49,11 +49,11 @@ With that hunt the rival forecasts the later dates worse than the development me
 - **A heard coda** on the descent does no better (later ΔMSE −0.00012). Both together: −0.0019. Neither the caller's own coda nor the social-departure reading of [T-1384](../current/left-before-click.md) gives a gain at this size. On a date with two tags, one whale's own coda can be the other tag's heard coda, so the two cues are not independent.
 - **Annotation coverage** (planned secondary). Restricted to dives with any annotated coda (31 development and 16 later hunts), the later ΔMSE is +0.0014. *Added on 26 December:* its date bootstrap is −0.0023 to +0.0037, and the development interval includes zero (−0.204 to +0.056). *Withdrawn:* "where annotators were clearly at work, the coda term may help a little".
 - **Refitted on the later dates alone** (planned, descriptive), the own-coda coefficient is −0.085, hunts about 8% shorter after an own descent coda. *Added on 26 December:* its interval is −0.204 to +0.053. All 13 dates together give −0.029 (−0.108 to +0.033).
-- **Coda alone against a constant** (post hoc): the development difference is −0.006 and the later ΔMSE +0.00004. The rival's depth, speed and elapsed time are read at the first click, after the coda. T-2152 and T-2177 tie a descent coda on these tags to the hunt start and the descent speed. So the main score cannot see an effect that runs through those, but the coda alone shows no gain either.
+- **Coda alone against a constant** (post hoc): the development difference is −0.006 and the later ΔMSE +0.00004. The rival's depth, speed and elapsed time are read at the first click, after the coda. T-2152, T-2177 and T-1623 tie a descent coda on these tags to the hunt start or the descent speed. So the main score cannot see an effect that runs through those, but the coda alone shows no gain either.
 
 ## Corrections of 26 December
 
-A second Claude Code agent of the same owner reviewed the branch, not an outside person. Everything here is post hoc. It comes from [posthoc2.py](../../experiments/caller-descent-hunt-length/posthoc2.py) ([output](../../experiments/caller-descent-hunt-length/posthoc2.txt)). A separately written [recount2.py](../../experiments/caller-descent-hunt-length/recount2.py) ([output](../../experiments/caller-descent-hunt-length/recount2.txt)) gives the same hunts, coefficients, MSE and ΔMSE for the 14 hunts, the one hunt and the coverage table.
+A second Claude Code agent of the same owner reviewed the branch, and a third checked these corrections. Neither is an outside person. Everything here is post hoc. Unless another file is named, it comes from [posthoc2.py](../../experiments/caller-descent-hunt-length/posthoc2.py) ([output](../../experiments/caller-descent-hunt-length/posthoc2.txt)). A separately written [recount2.py](../../experiments/caller-descent-hunt-length/recount2.py) ([output](../../experiments/caller-descent-hunt-length/recount2.txt)) gives the same hunts, coefficients, MSE and ΔMSE for the 14 hunts, the one hunt and the coverage table.
 
 ### 14 hunts were cut by the plan
 
@@ -79,14 +79,24 @@ With the 14 hunts back there are 79 development hunts (23 cued) and 45 later one
 
 S19A is a partial annotation, and a missing coda does not show silence. For 30 silent hunts the dive starts after the last annotated coda of any whale on that tag. For 16 more the first click comes before the first one. Nothing in the table shows that anyone was annotating then, and no hunt there can have a cue. Most are on sw14_119a (7 of 8 hunts), sw14_106b (6 of 7), sw14_114a (6 of 6), sw15_078a (6 of 7), sw15_097a (5 of 6) and sw14_119b (4 of 5).
 
-| Hunts used | Development, cued | Development b (95%) | Later, cued | Later ΔMSE | ΔMSE without the hunt of 12 April |
+| Hunts used | Development, cued | Development b (95%, all date combinations) | Later, cued | Later ΔMSE | ΔMSE without the hunt of 12 April |
 | --- | ---: | --- | ---: | ---: | ---: |
-| As planned | 73, 22 | −0.025 (−0.124 to +0.027) | 37, 10 | −0.00061 | +0.00030 |
-| Dive starts before the last annotated coda | 53, 22 | −0.029 (−0.123 to +0.041) | 27, 10 | −0.00217 | +0.00051 |
-| **Between the first and the last annotated coda** | 40, 22 | **−0.059 (−0.157 to −0.009)** | 24, 10 | −0.00169 | −0.00015 |
-| The same with the 14 hunts back | 43, 23 | −0.050 (−0.134 to −0.004) | 27, 12 | −0.00057 | +0.00040 |
+| As planned | 73, 22 | −0.025 (−0.123 to +0.028) | 37, 10 | −0.00061 | +0.00030 |
+| Dive starts before the last annotated coda | 53, 22 | −0.029 (−0.123 to +0.040) | 27, 10 | −0.00217 | +0.00051 |
+| Between the first and the last annotated coda | 40, 22 | −0.059 (−0.160 to −0.002) | 24, 10 | −0.00169 | −0.00015 |
+| The same with the 14 hunts back | 43, 23 | −0.050 (−0.137 to +0.004) | 27, 12 | −0.00057 | +0.00040 |
 
-**The third row matters for the verdict.** Inside the annotated span the development hunts are about 6% shorter after an own coda, and the interval excludes zero. By the frozen rule that sample would read "rule fails" instead of "nothing to hold", since the later ΔMSE is not above zero. Neither reading passes. We chose this filter after seeing the scores, it rests on seven dates, and in the last row the upper end is on the edge (−0.004 in one program, +0.0003 in the other). It is a hint to test on new tags, not a result.
+The intervals in this table count out every combination of the seven dates ([posthoc3.py](../../experiments/caller-descent-hunt-length/posthoc3.py), [output](../../experiments/caller-descent-hunt-length/posthoc3.txt)).
+
+**Inside the annotated span the interval ends just short of zero.** The development hunts there are about 6% shorter after an own coda, −0.160 to −0.002. That does not hold up:
+
+- 2,000 random draws, as in the plan, put the upper end between −0.011 and +0.004 over 40 seeds. It is above zero for 12 of them.
+- With one tag per date the coefficient is −0.030 (−0.099 to +0.036, 29 hunts, 16 cued). There are 24 ways to choose the tags. All give a negative coefficient (−0.076 to −0.007), and none gives an interval that excludes zero.
+- With the 14 hunts back the interval includes zero.
+
+The later ΔMSE is not above zero either, so no reading of the frozen rule passes. The span is drawn from the codas themselves, the cue codas included. A cued hunt can therefore never fall outside it, and only silent hunts are lost. We chose this filter after seeing the scores. It says how to count silence on new tags. It does not show an effect.
+
+*Replaced later on 26 December, after a further check:* "the interval excludes zero" (−0.157 to −0.009, one seed) and "by the frozen rule that sample would read 'rule fails'".
 
 ### What the shuffle p means
 
