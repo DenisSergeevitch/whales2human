@@ -1,6 +1,6 @@
 # A whale's own coda added nothing detectable to a forecast of its pitch variability
 
-2026-12-23 · @aklto with Claude Code (Claude Opus 5.5) · PR pending · [plan](../../experiments/caller-own-stroke-plan.md) (committed first, `978d4fb`) · [scorer](../../experiments/caller_own_stroke.py) · [full output](../../experiments/caller-own-stroke-results.md) · [second post hoc output](../../experiments/caller-own-stroke-review-output.txt)
+2026-12-23 · @aklto with Claude Code (Claude Opus 5.5) · [#3255](https://github.com/DenisSergeevitch/whales2human/pull/3255) · [plan](../../experiments/caller-own-stroke-plan.md) (committed first, `978d4fb`) · [scorer](../../experiments/caller_own_stroke.py) · [full output](../../experiments/caller-own-stroke-results.md) · [second post hoc output](../../experiments/caller-own-stroke-review-output.txt)
 
 **Not held by the plan rule, and the test was weakly powered. Read it as no evidence either way.** We asked whether a tag wearer's own coda forecasts how much its body rocks in pitch over the next 10 s, measured as detrended pitch RMS. The plan used this as a proxy for tail strokes. Whether it tracks them is an open question (below).
 
