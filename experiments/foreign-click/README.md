@@ -6,7 +6,7 @@
 
 *A **coda** is a short pattern of clicks. A **gap** is the time between two clicks of one coda. A **tag** is a recorder on a whale's back.*
 
-T02 · follow-up to [A coda in progress](../../theories/current/coda-in-progress.md) · @ERuban · [#PRNUM](https://github.com/DenisSergeevitch/whales2human/pull/PRNUM) · 26 December 2026 · My Hermes (Claude) wrote the plan and all programs and ran them. No person has checked them. **Exploratory:** both sets were used here before for other questions.
+T02 · follow-up to [A coda in progress](../../theories/current/coda-in-progress.md) · @ERuban · [#3506](https://github.com/DenisSergeevitch/whales2human/pull/3506) · 26 December 2026 · My Hermes (Claude) wrote the plan and all programs and ran them. No person has checked them. **Exploratory:** both sets were used here before for other questions.
 
 ## What [#3324](https://github.com/DenisSergeevitch/whales2human/pull/3324) had already shown
 
