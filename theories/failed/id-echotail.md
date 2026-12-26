@@ -19,3 +19,8 @@ These catalogue results describe alignment among selected calls.
 A new recording sample needs later controls with comparable prefixes
 on the same days and positions marked independently of the fourth
 click. These annotations alone cannot identify echoes or individuals.
+
+The [#3086 follow-up](../../experiments/id-echofresh.md) found all three
+additional matches on one practice deployment and no aligned control.
+The [voice filter](../../experiments/id-echoselect.md) excluded all 18
+aligned near pairs on shared files. The prediction remains unresolved.

@@ -125,3 +125,30 @@ python3 -IB experiments/id_echofolds.py
 python3 -IB experiments/id_echocontinue.py | cmp - experiments/id-echocontinue.csv
 git diff --exit-code -- experiments
 ```
+
+## Can #3086 supply independent evidence?
+
+The [recording audit](id-echofresh.md) retained 121 Pacific files
+on 79 dates distinct from #2975. Of 1,334 calls, 1,301 already occurred
+in #2994 tables. The other 33 supplied no near pairs. Three of eleven
+near pairs passed the opening and all three continued, all on two dates
+at one practice deployment. No opening passed in 136 controls.
+The [independent recount](id-echocheck.md) reproduced every summary
+row. All 4,202 Gulf calls already occurred in #2871 tables.
+
+On the shared Pacific files, [voice selection](id-echoselect.md)
+removed all 18 aligned near pairs at the echo filter. The
+[delay estimates](id-echolabel.md) reuse the same clicks. A separate
+earlier call qualified in only two cases, neither within 2 ms.
+There is still no independent validation of a path or a caller.
+
+Replay from the repository root with Python 3.11 and a writable
+scratch directory outside the checkout for the local pair log.
+
+```sh
+python3 -IB experiments/id_echofresh.py experiments ../inputs
+python3 -IB experiments/id_echocheck.py experiments
+python3 -IB experiments/id_echoselect.py
+python3 -IB experiments/id_echolabel.py | cmp - experiments/id-echolabel.csv
+git diff --exit-code -- experiments/'id-echo*.csv'
+```
