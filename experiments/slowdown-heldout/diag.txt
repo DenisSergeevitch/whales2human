@@ -1,0 +1,23 @@
+checksums verified
+S02 dev: rows 24237, kept 23429, excluded {'clicks outside 3-10': 808, 'missing or non-positive gap': 0}
+S28V 2019-20: rows 6181, kept 6086, excluded {'clicks outside 3-10': 92, 'missing or non-positive gap': 3}
+S782M: 412 contaminated rows dropped
+S782M clean: rows 4879, kept 4878, excluded {'clicks outside 3-10': 0, 'missing or non-positive gap': 1}
+
+== S28V 2019-20
+AUC frozen: R2 0.8122, W 0.8155; S alone 0.7900
+local 5-fold fit: R2 1.85053, gain -0.00482 (-0.26%), CI -0.01119 to +0.00050
+frozen slopes, intercept refitted on other folds: R2 2.47828, gain +0.04627 (+1.87%), CI +0.02281 to +0.07019
+frozen W coefficient on S (standardised): +0.4255
+
+== S782M
+AUC frozen: R2 0.7466, W 0.6883; S alone 0.7902
+local 5-fold fit: R2 0.92685, gain +0.00279 (+0.30%), CI +0.00011 to +0.00602
+frozen slopes, intercept refitted on other folds: R2 1.92555, gain -0.12956 (-6.73%), CI -0.16949 to -0.08973
+frozen W coefficient on S (standardised): +0.4255
+  BAL S=0: opportunities 4156, end rate 0.392
+  BAL S=1: opportunities 962, end rate 0.984
+  HEL S=0: opportunities 4216, end rate 0.210
+  HEL S=1: opportunities 2379, end rate 0.587
+
+S02 dev: end rate S=1 0.516 (n 7993), S=0 0.267

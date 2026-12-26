@@ -58477,3 +58477,18 @@ python3 -I $E/comeback.py worlds null 200 7   # also residents, place, names 200
 Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT days: yes` and `near 0.222, far 0.092` with `VERDICT years: yes`. The score takes a minute or two, the made-up seas hours. No manual step.
 
 **One line changed after the score.** A loop over a set ran in another order each time, so `score.txt` cannot be repeated to the last digit. The program now sorts it and gives `score_again.txt`, which differs by at most 0.003 in some ranges and one mean. `worlds.txt` was made before that change and was not run again.
+## Slowdown against a counting rival in two other seas
+
+[Result](../theories/failed/slowdown-heldout.md) · [Plan](slowdown-heldout/plan.md) (committed before any fit and left as it was; its title and its list of earlier uses are [corrected on the result page](../theories/failed/slowdown-heldout.md#corrections-26-december-2026)) · [Recorded outputs](slowdown-heldout/outputs.md), also saved unedited as `.txt` files beside it. Put [S02](../SOURCES.md#s02-pacific-codas) `pacific_coda_data.csv` at the top of a data folder `D`, [S28V](../SOURCES.md#s28v-caribbean-repertoires) `rsos211737_si_002.xlsx` in `D/S28V` and [S782M](../SOURCES.md#s782m-mediterranean-dialects) `mediterranean_codas.csv` in `D/S782M`. Each script checks the three SHA-256 digests first.
+
+```sh
+python3 -I experiments/slowdown-heldout/score.py "$D"
+python3 -I experiments/slowdown-heldout/check.py "$D"
+python3 -I experiments/slowdown-heldout/diag.py "$D"   # post hoc, after the score
+python3 -I experiments/slowdown-heldout/check_posthoc.py "$D"   # post hoc, after review
+python3 -I experiments/slowdown-heldout/posthoc_split.py "$D"   # post hoc, after a second, independent review
+python3 -I experiments/slowdown-heldout/posthoc_regions.py "$D"   # post hoc, the same split by region
+```
+
+About a minute each. Expect `VERDICT (frozen rule): INCONCLUSIVE`, S28V 2019-20 gain `+0.03873` (CI `+0.01700` to `+0.06191`), S782M gain `-0.12389` (CI `-0.17745` to `-0.06867`), and the same numbers with `recount verdict: INCONCLUSIVE` from the recount. From `posthoc_split.py` expect, for S28V, `part at clicks with S = 0: +0.03523` and `S alone 0.502`; from `posthoc_regions.py`, `BAL 8%, HEL 92%`. Fixed seed 20261225, no manual step.
+

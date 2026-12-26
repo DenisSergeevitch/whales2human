@@ -1,0 +1,80 @@
+checksums verified
+S02 rows 24237, repeats of an earlier row (same date, group and gaps) 730
+
+== Coefficients fitted on S02 (standardised features)
+  click 4              R2 -0.002   W* -0.612
+  click 5              R2 +0.484   W* -0.366
+  click 6              R2 +0.193   W* -0.641
+  click 7              R2 +0.228   W* -0.541
+  click 8              R2 +0.332   W* -0.319
+  click 9              R2 +0.240   W* -0.217
+  log g1               R2 -0.322   W* -0.421
+  log elapsed before   R2 -0.928   W* +1.529
+  log elapsed through  R2 +1.326   W* +0.136
+  log previous gap     R2 +0.193   W* -0.041
+  log recent mean      R2 +0.314   W* -0.036
+  S                    R2      -   W* +0.425
+  intercept            R2 -1.063   W* -1.073
+
+== S28V 2019-20: 6086 codas, 21347 clicks, 55 groups
+slowdown clicks (S = 1): 236 of 21347 (1.1%), in 210 codas; share of clicks with S = 1: 1.4% of ending clicks, 1.0% of others; end rate 0.347 with S = 1, 0.277 with S = 0
+  by year: 2019: 74 of 9010, 2020: 162 of 12337
+frozen gain R2 - W*: +0.03873 (95% +0.01700 to +0.06191) = +1.57% of 2.47332 (+0.69% to +2.50%), meets the pass conditions
+  part at clicks with S = 1: +0.00350 (95% -0.00003 to +0.00897)
+  part at clicks with S = 0: +0.03523 (95% +0.01275 to +0.05878), 91% of the total
+gain of the same W* with S set to 0 at every test click: +0.03647 (95% +0.01313 to +0.06072) = +1.47% of 2.47332 (+0.53% to +2.46%), meets the pass conditions
+flag as observed against flag set to 0, inside W*: +0.00226 (95% -0.00322 to +0.00748)
+  groups without a slowdown click: 33, mean gain +0.053
+  groups with a slowdown click: 22, mean gain +0.018
+raw bits gained by click number: 3: -42, 4: -138, 5: +289, 6: +22, 7: +1, 8: -2, 9: -6
+raw bits gained by place (S = 1 clicks; bits there; bits at S = 0; groups): ANT (3; +2; -20; 1); CAR (0; +0; +0; 2); DOM (17; +4; +119; 19); GRN (57; +6; +11; 3); GUA (0; +0; +4; 1); MAR (24; +3; -36; 13); MNT (23; -2; +22; 1); SLU (53; +5; -61; 12); STK (2; +0; +13; 1); STV (57; +7; +44; 4)
+area under the curve, ties averaged: S alone 0.502, click number alone 0.796, S then click number (diag.py's 'S alone') 0.790, R2 0.812, W* 0.815
+within-ocean fit, folds by group: gain -0.01014 (95% -0.02212 to -0.00141) = -0.54% of 1.88441 (-1.17% to -0.07%), meets the rival conditions
+  R2's loss at S = 1 clicks: 0.08121 bits per coda, 4.31% of its loss (the most a perfect forecast at those clicks could save)
+  forecasts costing more than score.py's 39.9-bit cap: 5, in codas with shortest gap (s) 2.0e-07, 8.0e-07, 2.4e-06
+within-ocean fit, folds by social unit: gain -0.01419 (95% -0.03059 to -0.00321) = -0.72% of 1.98036 (-1.54% to -0.16%), meets the rival conditions
+  R2's loss at S = 1 clicks: 0.08572 bits per coda, 4.33% of its loss (the most a perfect forecast at those clicks could save)
+  forecasts costing more than score.py's 39.9-bit cap: 5, in codas with shortest gap (s) 2.0e-07, 8.0e-07, 2.4e-06
+kept codas with a gap under 1 ms: 3
+  group 102, 2019, 5 clicks: gap 1 = 8.0e-07 s, slowdown clicks 2
+  group 102, 2019, 5 clicks: gap 1 = 2.4e-06 s, slowdown clicks 2
+  group 130, 2020, 9 clicks: gap 6 = 2.0e-07 s, slowdown clicks 0
+  shortest gap in the other codas: 16.2 ms
+  without them, frozen gain +0.03665 (95% +0.01450 to +0.05967) = +1.48% of 2.46845 (+0.59% to +2.42%), meets the pass conditions
+  without them, within-ocean fit, folds by group: gain -0.00449 (95% -0.01226 to +0.00233) = -0.25% of 1.81469 (-0.68% to +0.13%), meets the rival conditions
+    R2's loss at S = 1 clicks: 0.02734 bits per coda, 1.51% of its loss
+  without them, within-ocean fit, folds by social unit: gain -0.00922 (95% -0.01912 to -0.00074) = -0.49% of 1.89262 (-1.01% to -0.04%), meets the rival conditions
+    R2's loss at S = 1 clicks: 0.02571 bits per coda, 1.36% of its loss
+
+== S782M: 4878 codas, 11713 clicks, 114 groups
+slowdown clicks (S = 1): 3341 of 11713 (28.5%), in 2498 codas; share of clicks with S = 1: 48.2% of ending clicks, 14.6% of others; end rate 0.701 with S = 1, 0.300 with S = 0
+frozen gain R2 - W*: -0.12389 (95% -0.17745 to -0.06867) = -5.29% of 2.34206 (-7.58% to -2.93%), meets the rival conditions
+  part at clicks with S = 1: +0.06460 (95% +0.00897 to +0.11952)
+  part at clicks with S = 0: -0.18848 (95% -0.21613 to -0.16051), 152% of the total
+gain of the same W* with S set to 0 at every test click: -0.75316 (95% -0.83683 to -0.67485) = -32.16% of 2.34206 (-35.73% to -28.81%), meets the rival conditions
+flag as observed against flag set to 0, inside W*: +0.62927 (95% +0.55084 to +0.70891)
+  groups without a slowdown click: 11, mean gain -0.406
+  groups with a slowdown click: 103, mean gain -0.094
+raw bits gained by click number: 3: -127, 4: -644, 5: -64, 6: -23, 7: -8, 8: -4, 9: -2
+raw bits gained by place (S = 1 clicks; bits there; bits at S = 0; groups): BAL (962; +589; -691; 70); HEL (2379; -635; -135; 44)
+area under the curve, ties averaged: S alone 0.668, click number alone 0.744, S then click number (diag.py's 'S alone') 0.790, R2 0.747, W* 0.688
+within-ocean fit, folds by group: gain +0.00279 (95% +0.00011 to +0.00602) = +0.30% of 0.92685 (+0.01% to +0.65%), meets the rival conditions
+  R2's loss at S = 1 clicks: 0.27801 bits per coda, 30.00% of its loss (the most a perfect forecast at those clicks could save)
+  forecasts costing more than score.py's 39.9-bit cap: 0
+within-ocean fit, folds by social unit: gain +0.00186 (95% -0.00096 to +0.00488) = +0.20% of 0.92989 (-0.10% to +0.52%), meets the rival conditions
+  R2's loss at S = 1 clicks: 0.28059 bits per coda, 30.17% of its loss (the most a perfect forecast at those clicks could save)
+  forecasts costing more than score.py's 39.9-bit cap: 0
+kept codas with a gap under 1 ms: 0
+
+== Other readings of the frozen fit
+S02 codas used: 23429, without repeated rows 22701
+penalty as the plan words it (sum of squares, not half of it), S28V 2019-20: gain +0.03920 (95% +0.01736 to +0.06251) = +1.58% of 2.47356 (+0.70% to +2.53%), meets the pass conditions
+penalty as the plan words it (sum of squares, not half of it), S782M: gain -0.11869 (95% -0.17196 to -0.06384) = -5.06% of 2.34410 (-7.34% to -2.72%), meets the rival conditions
+S02 without repeated rows, S28V 2019-20: gain +0.03970 (95% +0.01773 to +0.06305) = +1.63% of 2.42962 (+0.73% to +2.60%), meets the pass conditions
+S02 without repeated rows, S782M: gain -0.12577 (95% -0.17665 to -0.07333) = -5.51% of 2.28081 (-7.75% to -3.22%), meets the rival conditions
+
+== Within-ocean fits over 30 other fold draws (seeds 1 to 30), gain in % of R2's loss
+S28V 2019-20, folds by group: median -0.31, range -0.67 to -0.04; 30 of 30 meets the rival conditions
+S28V 2019-20, folds by social unit: median -0.31, range -1.30 to -0.07; 30 of 30 meets the rival conditions
+S782M, folds by group: median +0.25, range +0.17 to +0.33; 30 of 30 meets the rival conditions
+S782M, folds by social unit: median +0.29, range +0.10 to +0.34; 30 of 30 meets the rival conditions
