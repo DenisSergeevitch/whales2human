@@ -1,0 +1,11 @@
+training starts 1463 anchors/with outcome 846 806
+unresolved 8 REC ends early 6
+first early W/C examples by CSV line 46 124
+C 98/262 independent 139.557339 witness 98.485721
+early W 55 upper all 54.452392 C 38 lower 45.132868
+unresolved 32 REC ends early 30
+first early W/C examples by CSV line 38 12
+C 323/544 independent 348.235105 witness 324.008520
+early W 74 upper all 102.411980 C 234 lower 222.255846
+free lower 0.001853897 contrast -0.295232168 to 0.014333364
+symmetric lower 0.097775790 contrast -0.234306341 to -0.023655002
