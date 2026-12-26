@@ -139,6 +139,13 @@ def report(name, cases, labels, **options):
     return tail
 
 
+def date_loss(rows):
+    days = defaultdict(list)
+    for x in rows:
+        days[x.rec[2:6]].append(x.loss - x.gain)
+    return mean(map(mean, days.values()))
+
+
 def cut_check(files, cases, real_tail):
     rng = Random(20261226)
     tails = []
@@ -159,7 +166,7 @@ def prior_check(path, groups, trials, cases, labels):
     calls = {c.row: c for rows in groups.values() for c in rows}
     with path.open(newline="") as f:
         roles = {i: r["Whale"] for i, r in enumerate(csv.DictReader(f), 2)}
-    witness = {}
+    witness, lead_ms = {}, {}
     short = ties = 0
     for t in trials:
         if t.lag <= 1:
@@ -169,35 +176,42 @@ def prior_check(path, groups, trials, cases, labels):
         enough = len(calls[b].gaps) >= 4
         span = sum(calls[b].gaps[:4])
         witness[a] = enough and span < gap
+        if enough:
+            lead_ms[a] = 1000 * (gap - span)
         short += not enough
         ties += enough and span == gap
     print("B under five marks, B5 tied with A, B5 before A:", short, ties, sum(witness.values()))
     seven = {1905, 1907, 1910, 1916, 1918, 1920, 1922}
-    fixed = labels | {j: ("fixed", j) for j in seven}
-    for name, keys in [("fix-seven", fixed), ("B5", witness), ("role", roles),
-                       ("both", {j: (roles[j], v) for j, v in witness.items()})]:
-        extra = {j: (labels.get(j), keys[j]) for j in witness} if name != "fix-seven" else fixed
+    for name, key in [("fix-seven", lambda j: j if j in seven else None),
+                      ("B5", witness.get), ("role", roles.get),
+                      ("both", lambda j: (roles[j], witness[j]))]:
+        extra = {j: (labels.get(j), key(j)) for j in witness}
         report(name, cases, extra)
         report(name + "-rotate", cases, extra, rotate=True)
 
     alt = {x.row: x for x in fit(trials, flags=witness)}
-    print("scope n agree A-errors B-errors A-loss B-loss (equal dates)")
+    print("scope n agree A-wrong-direction B-wrong-direction A-loss B-loss (equal dates)")
+
     def compare(name, rows):
-        days = sorted({x.rec[2:6] for x in rows})
-        def loss(sample):
-            return mean(mean(x.loss - x.gain for x in sample if x.rec[2:6] == d) for d in days)
         other = [alt[x.row] for x in rows]
         print(name, len(rows), sum(x.fast == y.fast for x, y in zip(rows, other)),
               sum(x.fast != x.early for x in rows), sum(y.fast != y.early for y in other),
-              f"{float(loss(rows)):.7f}", f"{float(loss(other)):.7f}")
+              f"{float(date_loss(rows)):.7f}", f"{float(date_loss(other)):.7f}")
+
     compare("all", cases)
     for day in dict.fromkeys(x.rec[2:6] for x in cases):
         compare(day, [x for x in cases if x.rec[2:6] == day])
     selected = [x for x in cases if x.row in seven]
     compare("seven", selected)
-    print("A row, fast, B5 before A, early")
+    print("A row, fast, B5 before A, early, lead of B5 (ms)")
     for x in selected:
-        print(x.row, x.fast, witness[x.row], x.early)
+        print(x.row, x.fast, witness[x.row], x.early, lead_ms[x.row])
+    # Only this binary feature varies. A tie counts as no witness.
+    ambiguous = {j: v for j, v in lead_ms.items() if -4 < v <= 4}
+    print("ambiguous A rows under ±2 ms per mark:", sorted(ambiguous))
+    for best in (True, False):
+        flags = witness | {x.row: x.early == best for x in cases if x.row in ambiguous}
+        print("best" if best else "worst", "B loss", f"{float(date_loss(fit(trials, flags=flags))):.7f}")
 
 
 def main():

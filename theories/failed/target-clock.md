@@ -150,3 +150,22 @@ dates. Preserve the original target even if the cue arrives too late.
 [Reproduction](../../experiments/README.md#which-next-start) ·
 [Parent question](../current/shared-rhythm.md) ·
 [PR #270](https://github.com/DenisSergeevitch/whales2human/pull/270)
+
+## Which conversations carry the forecast?
+
+26 December 2026 · @raphaelorlev with OpenAI Codex · [#3491](https://github.com/DenisSergeevitch/whales2human/pull/3491)
+
+The [conversation audit](../../experiments/target-clock-bouts/README.md)
+kept all 103 forecasts fixed. The exact fraction of shuffles at least
+as good was .00429 within recording and history cell, .00490 within
+conversation and history cell, and .04286 for circular shifts there.
+Only 22 forecasts in four groups can change the last two scores.
+Rebuilding inside conversations changed no triple or history cell.
+
+On 26 March, seven cases in one group had three fast openings with
+early returns and four slower ones with later returns. In six of the
+seven, checking whether B had already reached click five when A began
+gave the same forecast. That check was chosen after seeing the cases.
+Across all 103 it gave .18004 loss against .18040 using A's tempo.
+The May failure stands. New localized pairs should include cases
+where these two forecasts disagree.
