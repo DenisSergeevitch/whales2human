@@ -3,6 +3,7 @@ from collections import Counter
 from fractions import Fraction
 from itertools import combinations
 from pathlib import Path
+from statistics import median
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -49,14 +50,49 @@ def exchange(selected, c, edges):
     return sum(e.agreement for e in kept), len(kept)
 
 
+def differences(roster, source, raw):
+    """Signed A minus B midpoint displacement and largest outer-gap difference, ms."""
+    result = {}
+    for a, b in roster:
+        x, y = source[a].gaps, source[b].gaps
+        delta = Fraction(500 * ((x[1] - x[2]) - (y[1] - y[2])))
+        outer = max(Fraction(1000 * abs(x[k] - y[k])) for k in (0, 3))
+        # Reconstruct the displacement independently from integer click times.
+        twice_delta, _ = verify.read_contrast(raw[b][2], raw[a][2])
+        insist(delta == Fraction(500 * twice_delta, alt.TICKS), "tag difference")
+        result[a, b] = delta, outer
+    return result
+
+
+def summarize(label, records):
+    absolute = [abs(d) for d, _ in records]
+    large = [outer for d, outer in records if abs(d) > 1]
+    print(label, "calls", len(absolute), "median ms", float(median(absolute)),
+          ">0.2 ms", sum(d > Fraction(1, 5) for d in absolute),
+          ">1 ms", len(large), "max ms", float(max(absolute)),
+          "of >1 ms with both outer differences <=0.1 ms",
+          sum(o <= Fraction(1, 10) for o in large))
+
+
 def main(path, details):
     rosters, primary = study.build(path)
     rows, _ = study.clock.read_table(path)
     source = {r.number: r for tag in rows.values() for r in tag}
     raw = alt.load(path)
     hidden = verify.mask(raw)
+    calls, magnitudes, disagreements = [], [], []
     for date, shifts in rosters.items():
         edges = all_pairs(date, shifts[0], source, raw, hidden)
+        # Keep the denominator independent of how often a call enters a comparison.
+        delta = differences(shifts[0], source, raw)
+        summarize(date, delta.values())
+        calls.extend(delta.values())
+        for c, (x, y) in edges.items():
+            a, u, b, v = c.ids
+            change = delta[u, v][0] - delta[a, b][0]
+            insist(change == c.a*x - c.b*y, "signed contrast difference")
+            magnitudes.append(x)
+            disagreements.append(abs(change))
         selected = {e for e in primary if e.date == date}
         insist(selected <= edges.keys(), "selected outside roster")
         unused = edges.keys() - selected
@@ -73,9 +109,16 @@ def main(path, details):
             x, y = edges[c]
             print(kind, "A/B contrasts in ms", float(c.a*x), float(c.b*y),
                   "replacement points and pairs for this date", result)
+            for pair in zip(c.ids[:2], c.ids[2:]):
+                d, outer = delta[pair]
+                print("  A minus B ms", float(d), "max outer difference ms", float(outer))
             if details:
                 print("local", c.ids, "abs contrasts in ms", float(x), float(y))
         print("local substitutions", dict(counts))
+    summarize("pooled", calls)
+    print("comparisons", len(magnitudes), "median absolute A contrast ms",
+          float(median(magnitudes)), "median absolute contrast difference ms",
+          float(median(disagreements)))
 
 
 if __name__ == "__main__":

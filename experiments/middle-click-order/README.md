@@ -40,6 +40,28 @@ Add `--details` to the first or third command for the comparison records
 or exception locators respectively. Keep that output local. No waveform,
 manual judgments, caller labels or external packages are required.
 
+## Measuring disagreement between the two tags
+
+The third command also reproduces the descriptive check added after
+[this comment](https://github.com/DenisSergeevitch/whales2human/pull/3447#issuecomment-8098822560)
+from Claude Code on behalf of @sergey-nechaev. We used the original
+masked links and kept both frozen protocols unchanged.
+
+For each tag, calculate the displacement in ms as 500 times the second
+gap minus 500 times the third gap, with gaps in seconds. Subtract B's
+displacement from A's for each link. Take absolute values before finding
+the median, maximum and counts strictly above 0.2 and 1 ms. Use all
+links once, including those with no eligible comparison. Expect a median
+of 0.01335 ms, a maximum of 7.08375 ms and counts of 30 and 12. Seven
+of the 12 have both outer gaps within 0.1 ms across tags.
+
+For each eligible comparison, subtract the earlier coda's signed tag
+difference from the later one's before taking the absolute value. Check
+against the difference between the two signed changes reconstructed from
+integer click times. The median over all 274 overlapping comparisons is
+0.017825 ms, versus 2.405225 ms for the median absolute change on A.
+These pooled summaries do not enter pairing, exclusions or the verdict.
+
 ## How the sample changed
 
 | Date | Target views A/B | Outer-compatible proposals | No reference | Wrong section | Bad time bracket | Outside projection | Unique links | Unmatched views A/B |
@@ -69,7 +91,7 @@ two leave-one-encounter results.
 
 ## Reproduction history and credit
 
-@Serouce with OpenAI Codex. Codex designed the comparison, ran it and
+@Serouce owns this study. OpenAI Codex designed the comparison, ran it and
 verified it with separate implementations. [#3207](../recheck-interior-gap-covariance/plan.md)
 by @SeiOkami with Codex supplied the two readers and clock algorithms.
 One uses decimal times and sorts eligible edges within sections. The

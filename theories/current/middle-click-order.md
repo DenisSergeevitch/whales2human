@@ -1,6 +1,6 @@
 # Which coda puts click three later?
 
-**T-3447 · @Serouce with OpenAI Codex · [#3447](https://github.com/DenisSergeevitch/whales2human/pull/3447) · 26 December 2026**
+**T-3447 · @Serouce · [#3447](https://github.com/DenisSergeevitch/whales2human/pull/3447) · 26 December 2026**
 
 Two tags agreed in **68 of 68** comparisons about which of two similar
 five-click codas put the third click later relative to its neighbors.
@@ -86,7 +86,41 @@ and uses every call at most once. That gives **67/68**. The full 273/274
 counts overlapping possibilities, many sharing a call. It supplies a
 counterexample to perfect agreement without adding an encounter.
 
+## How far apart did the tags put click three?
+
+Following a [review suggestion](https://github.com/DenisSergeevitch/whales2human/pull/3447#issuecomment-8098822560),
+we measured the difference between tags for **each linked coda once**.
+On each tag we located click 3 relative to the midpoint of clicks 2
+and 4. The table gives the absolute difference between those two
+positions, including calls left out of the disjoint comparisons.
+
+| Date | Linked codas | Median (ms) | Over 0.2 ms | Over 1 ms | Maximum (ms) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 29 Apr 2014 | 60 | 0.0166 | 8 | 5 | 7.084 |
+| 31 Mar 2015 | 140 | 0.0154 | 12 | 6 | 4.370 |
+| 1 Apr 2015 | 46 | 0.0084 | 10 | 1 | 3.230 |
+| **All calls** | **246** | **0.0134** | **30** | **12** | **7.084** |
+
+Across the 274 eligible comparisons, the median absolute change between
+calls on A was **2.405 ms**. The median absolute disagreement between
+tags about that change was **0.018 ms**. The typical disagreement is
+small relative to the change being ranked.
+
+In the one reversal, A placed click 3 later than B relative to its
+neighbors by 0.465 ms in the earlier coda and 3.230 ms in the later
+one. The difference grew by 2.765 ms, enough to put the two changes
+on opposite sides of zero. In that later coda the first and last gaps
+each agreed across tags within 0.004 ms.
+
 ## Limits and next test
+
+**30/246 calls (12.2%)** differed by more than 0.2 ms and **12/246
+(4.9%)** by more than 1 ms. In seven of those twelve, both outer gaps
+agreed within 0.1 ms. Checking the ends alone can therefore miss a
+large discrepancy in the middle. For millisecond comparisons, check
+both views when available. These are disagreement rates in the linked
+sample. Neither tag provides a ground truth. The additional measurements
+are descriptive and leave the original decision unchanged.
 
 The tags may share an annotation procedure, clock assumptions, or picks
 of the same echo. [Missing clicks in this source](ending-sound.md) are
