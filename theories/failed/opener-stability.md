@@ -16,6 +16,9 @@ as well and only **4 of 32** completions survive every check. All four
 require a rapid focal successor at window 1211. Adopting the provisional
 S01 reading of zero there leaves **0 of 16**. Excluding that window
 entirely also leaves **0 of 16**. S19A leaves its outcome unresolved.
+[An independent check by @abarsegov](#independent-check-across-linked-dates)
+found the same four passes above 2% even after grouping two more
+dates. The number with any positive gain depends on the grouping.
 
 Against the positive fraction on training dates, even the best blend of the
 three predictions falls short of 2% without 2 March 2015. This last
@@ -107,8 +110,9 @@ missing outcomes. The ranges do not measure sampling uncertainty.
 
 ## The exact decision on these data
 
-After scoring we reduced the full test to two omissions. Both rules
-below hold for the sign and for the 2% floor. Numbers refer to zero-based
+After scoring we reduced the original test to two omissions. With
+the original folds and deletions, both rules below hold for the sign
+and for the 2% floor. Numbers refer to zero-based
 S19A source indices after the header. A one denotes a rapid focal successor.
 
 - Without **2 March**, a completion passes exactly when 3147 is zero.
@@ -174,6 +178,77 @@ The three-reading rule and the decision from a zero at 1211 apply
 to the original onset convention. These additional checks are
 numerical and use the same recordings. The replay checks the original
 losses against both fits before reporting these comparisons.
+
+## Independent check across linked dates
+
+On 26 December 2026, [@abarsegov with OpenAI Codex](https://github.com/DenisSergeevitch/whales2human/pull/3263#issuecomment-8093512129)
+[reconstructed the same 45 windows](https://github.com/abarsegov/whales2human/blob/e857cfceadf01653fb8bc147e86473682c5b2e48/experiments/opener-recount.md)
+from S19A and checked the alternate link against S01. A separate
+reader matched the labels, statuses and [9,810 feature values](https://github.com/abarsegov/whales2human/blob/e857cfceadf01653fb8bc147e86473682c5b2e48/experiments/or02.txt)
+across the two history clocks and the cue. An augmented least-squares
+fit using SVD recovered the same two March conditions. The S01 link
+at 1211 still leaves coverage unresolved. Both analyses use the
+same encounters.
+
+The selected tags for 19 and 26 March 2015 share a recorded S19A
+`Name`. Holding those dates out together is a precaution against
+repeated observations. With 134 rows lacking a usable name across
+the selected tags, further links could be missed. The field cannot
+establish who made a call.
+In both rows below, scoring 31 March or 1 April excludes both dates
+from training. In the second row the same rule applies to 19 and
+26 March. Calendar dates retain equal weight.
+
+We repeated [@abarsegov's crossed comparison](https://github.com/abarsegov/whales2human/blob/e857cfceadf01653fb8bc147e86473682c5b2e48/experiments/or07.txt)
+with history timed at onset. The [additional analysis](https://github.com/abarsegov/whales2human/blob/e857cfceadf01653fb8bc147e86473682c5b2e48/experiments/or_cross.py)
+varies the dates held out of training separately from the list of
+deletions. Entries count completions out of 32 that beat history by
+**any positive amount** on every panel.
+
+| Held out together when fitting | Original 13 panels | Whole groups, 10 panels | Union, 14 panels |
+|---|---:|---:|---:|
+| 31 March and 1 April | 4 | 8 | 4 |
+| Also 19 and 26 March | 6 | 11 | 6 |
+
+Every column includes the full sample. The original list also drops
+each of 11 dates individually and the March–April pair together.
+The middle column drops each of nine whole groups in turn, treating
+both pairs as groups in both rows. The union adds the joint removal
+of 19 and 26 March to the original list. In the second row the count
+rises from 6 to 11 when the four paired dates no longer face
+individual deletions.
+Restoring those deletions brings it back to 6.
+
+**The same four completions clear 2% in all six comparisons.** In
+the order 454, 1211, 3102, 3147, 3391 they are `01000`, `01100`, `11000`
+and `11100`. With the provisional zero at 1211, 0 of 16 clear it.
+In the nine-group check,
+[removing 2 March leaves 16 passes](https://github.com/abarsegov/whales2human/blob/e857cfceadf01653fb8bc147e86473682c5b2e48/experiments/or04.txt)
+and removing the 19 and 26 March group leaves eight. The other
+whole-group deletions each leave 32. The intersection contains four.
+No completion beats the training frequency by 2% throughout the
+nine-group check. The extra grouping is a numerical sensitivity
+check outside the original Lean certificate.
+
+**Training support.** For the nine-group check the smallest training
+set has 22 windows on eight dates. The fewest dates occur in two
+different folds. Omit 19 and 26 March and hold out 31 March and
+1 April, or reverse the pairs. That leaves 45 − 9 − 5 = 31 windows
+on 11 − 2 − 2 = **seven dates**. The [reported minimum](https://github.com/abarsegov/whales2human/blob/e857cfceadf01653fb8bc147e86473682c5b2e48/experiments/or_fits.py#L77-L91)
+selects the smallest window count first. All 81 folds clear the
+required 20 windows and four dates.
+
+**What was rerun.** On [411a30b820](https://github.com/astandrik/whales2human/commit/411a30b82014e85e53e230d05bd7fc644ee7a4a1),
+@abarsegov's [Windows replay](https://github.com/abarsegov/whales2human/blob/e857cfceadf01653fb8bc147e86473682c5b2e48/experiments/or05.txt)
+used both CSVs, passed [18 tests](https://github.com/abarsegov/whales2human/blob/e857cfceadf01653fb8bc147e86473682c5b2e48/experiments/or05-tests.txt)
+and checked 27 statements with Lean 4.33.1 and `--fresh`. The run
+included 1,720,320 loss comparisons and 410 integer-enclosed solves. On
+[696ff26407](https://github.com/astandrik/whales2human/commit/696ff26407ec38e52fd45420dcd6acec38fbc30b)
+the [numerical rerun](https://github.com/abarsegov/whales2human/blob/e857cfceadf01653fb8bc147e86473682c5b2e48/experiments/or06.txt)
+and updated receipt test confirmed the same decisions, all 24 table
+rows and six completions with a negative deletion slope. The generated
+Lean table was byte-identical. The independent kernel run was on the
+earlier revision.
 
 ## Try to rescue the forecast
 
@@ -296,8 +371,9 @@ hide the required answers and mix in control windows. Ask raters to
 check coverage, timing and source attribution and allow unresolved
 outcomes. A reliable zero at 1211 would settle the original onset-based test.
 
-Before a new test, fix the training-only frequency comparison and the
-rule for losing a whole encounter. Compare the mean prediction over
+Before a new test, specify separately which dates must leave training
+together and which losses of data the claim must survive. Fix the
+training-only frequency comparison. Compare the mean prediction over
 replacement cues alongside their mean loss. Use independently dated,
 identified pairs with verified sound arrival and follow-up for a
 biological test. No reserve was consumed.
