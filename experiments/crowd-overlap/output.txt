@@ -37,3 +37,6 @@ Post hoc, common mix: 57 cells 114 weeks solo=757 disjoint=195 shared=339
     solo n=14 geometric mean=0.5652s
     disjoint n=13 geometric mean=0.5807s
     shared n=15 geometric mean=0.5585s
+Post hoc, omit AEON Wilmington AMAR371
+ADEON only        tracks=8339 recordings=4134 slope=-2.5244%
+ADEON disjoint vs solo  exposed/control=234/797 files=923 dates=348 weeks=110 cells=78 stations=6 -0.7666% [-5.0384,+3.6973]

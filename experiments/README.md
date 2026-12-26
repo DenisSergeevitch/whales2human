@@ -23380,6 +23380,13 @@ Earlier version (before review correction 1; omitted views not read): 2 flagged 
 
 ## Clicks and company
 
+[Coastal overlap comparison](crowd-overlap/README.md) · [Plan](crowd-overlap/plan.md) · [Output](crowd-overlap/output.txt). Use the committed T-2564 and T-2986 tables with Python 3.11+ and NumPy for the scorer. The independent check needs only the standard library. Expect 242 tracks with a companion at a different time versus 814 solo, −1.0762% (−5.2735 to +3.3070).
+
+```sh
+python3 -I experiments/crowd-overlap/score.py
+python3 -I experiments/crowd-overlap/check.py
+```
+
 [Page](../discoveries/crowd-pace.md), [plan](crowd-pace/plan.md). Without the audio, three minutes with Python 3.11, numpy and matplotlib:
 
 ```sh

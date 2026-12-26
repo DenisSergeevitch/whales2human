@@ -290,6 +290,10 @@ def main():
                            ("steady >=120", dict(steady=120)), ("no rejected tracks", dict(complete=True))):
         compare(label, classify(tracks, **options))
     common_mix(cases)
+    print("Post hoc, omit AEON Wilmington AMAR371")
+    adeon = [c for c in cases if c.track.recorder != "WIL2020-371"]
+    slope("ADEON only", [(t.recorder, t.key, t.interval) for t, _, _ in adeon])
+    compare("ADEON disjoint vs solo", adeon)
 
 
 if __name__ == "__main__":
