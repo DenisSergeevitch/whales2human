@@ -1,6 +1,6 @@
 # T-3099 · Do hunting sperm whales react when another whale makes a coda? Not answered: most of our "codas" were probably none
 
-**The planned test ran once and found no reaction. Then it turned out that it had hardly tested codas.** A coda is a short pattern of clicks that whales make among themselves. Our rule takes a short, even row of clicks from one direction for one. After the score @sergey-nechaev [looked into the clicks](https://github.com/DenisSergeevitch/whales2human/pull/3099#issuecomment-8081725720): away from Blake Escarpment only 8 in 100 of these rows show the pulses of a sperm whale, and of rows of as many hunting clicks 41 in 100. We drew recordings of our own and get 8 and 35 in 100.
+**The planned test ran once and found no reaction. Then it turned out that it had hardly tested codas.** A coda is a short pattern of clicks that whales make among themselves. Our rule takes a short, even row of clicks from one direction for one. After the score @sergey-nechaev [looked into the clicks](https://github.com/DenisSergeevitch/whales2human/pull/3099#issuecomment-8081725720): away from Blake Escarpment only 8 in 100 of these rows show the pulses of a sperm whale, and of rows of as many hunting clicks 41 in 100. We drew recordings of our own and get 8 and 36 in 100.
 
 **So this page is a warning, not a result about whales.** By his estimate about one pair of a "coda" and a listener in five follows a real one. Then a real reaction would show in our numbers at a fifth of its size.
 
@@ -12,13 +12,13 @@
 
 | Rows of 5 to 14 clicks | Rows | Clear row of pulses | Of the clear ones, spacing under 2.6 ms |
 | --- | ---: | ---: | ---: |
-| **Our "codas", outside Blake Escarpment** | 3,138 in 118 encounters | **8%** (6 to 9%) | 64% |
-| Clicks of hunting whales there whose pulses we can measure | 220 | 35% (29 to 41%) | 12% |
-| Clicks of hunting whales there whose pulses we cannot measure | 164 | 14% (9 to 20%) | 22% |
+| **Our "codas", outside Blake Escarpment** | 3,238 in 119 encounters | **8%** (6 to 9%) | 65% |
+| Clicks of hunting whales there whose pulses we can measure | 236 | 36% (30 to 42%) | 11% |
+| Clicks of hunting whales there whose pulses we cannot measure | 172 | 13% (8 to 19%) | 22% |
 | **Our "codas", Blake Escarpment** | 168 in 9 encounters | **20%** (6 to 38%) | 29% |
 | Clicks of hunting whales there whose pulses we can measure | 48 | 29% (5 to 36%) | 64% |
 
-*A click of a sperm whale is itself a row of pulses, a few milliseconds apart. A row of clicks is clear if both halves of it and three of four hydrophones show the same spacing ([length.py](../../experiments/adeon/length.py)). With so few clicks this often fails for true sperm whales too. So compare with the hunting clicks, of which four windows were cut for each whale, with as many clicks as a "coda". They come from fewer recordings, 43 outside Blake Escarpment. Of the 221 "codas" in just these, 9% are clear. 95% by drawing encounters. Up to four recordings of each encounter, the more "codas" the likelier ([program](../../experiments/coda-listeners/callers.py), [output](../../experiments/coda-listeners/callers.txt)). Left out are 17 recordings that @sergey-nechaev keeps closed for a test of his own ([#3170](https://github.com/DenisSergeevitch/whales2human/pull/3170)).*
+*A click of a sperm whale is itself a row of pulses, a few milliseconds apart. A row of clicks is clear if both halves of it and three of four hydrophones show the same spacing ([length.py](../../experiments/adeon/length.py)). With so few clicks this often fails for true sperm whales too. So compare with the hunting clicks, of which four windows were cut for each whale, with as many clicks as a "coda". They come from fewer recordings, 47 outside Blake Escarpment. Of the 251 "codas" in just these, 9% are clear. 95% by drawing encounters. Up to four recordings of each encounter, the more "codas" the likelier ([program](../../experiments/coda-listeners/callers.py), [output](../../experiments/coda-listeners/callers.txt)). 15 rows stand in the table of @sergey-nechaev ([#3170](https://github.com/DenisSergeevitch/whales2human/pull/3170)) and in ours with the same clicks. His program and ours agree on every one.*
 
 **Even the clear rows mostly do not fit.** Outside Blake Escarpment two thirds of them have a spacing under 2.6 ms, and the hunting whales of the same recordings mostly 3.4 to 5 ms.
 
@@ -51,7 +51,7 @@ What was tested is: does a hunting whale react when a fast, even row of clicks c
 
 ## What to do before anybody asks this again
 
-1. **Prove the codas first, by their pulses,** with a rule fixed on other recordings. @sergey-nechaev has a public plan for it ([#3170](https://github.com/DenisSergeevitch/whales2human/pull/3170)).
+1. **Prove the codas first, by their pulses.** @sergey-nechaev has done it with his own, stricter rule for codas, planned before ([#3170](https://github.com/DenisSergeevitch/whales2human/pull/3170)): in encounters that nobody there had opened before, 15 of 24 rows at Blake Escarpment with a sperm whale near are clear, 9 of 29 at seven other places, and 4 of 71 with no sperm whale near. He lists 126 rows at Blake Escarpment that are probably a sperm whale's.
 2. Then count the pairs of a proven coda and a hunting whale, at moved times only. Close listeners come first, and there are few: he counts 69 pairs within 2 km at moved times on all these recorders, before anybody has proven the callers.
 3. Only if these are enough, a new plan for what the listeners do.
 
