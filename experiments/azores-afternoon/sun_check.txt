@@ -1,0 +1,10 @@
+756 pairs, 1694 and 1683 meetings
+before 12:00 is by the sun, 5%, middle, 95%: 7.6 8.7 9.8 h
+after 14:00 is by the sun, 5%, middle, 95%: 12.4 14.0 16.0 h
+after 14:00: at 15 h by the sun or later 312 , at 16 h or later 83
+km between the mean places of the two halves, quarter, middle, three quarters: 5.7 10.4 16.4
+main 1.09 (0.84 to 1.39)
+afternoon crews wrote down 0.98 of the whales: 1.14, upper end 1.46, 1.5 or more in 0 of 40
+afternoon crews wrote down 0.97 of the whales: 1.17, upper end 1.50, 1.5 or more in 17 of 40
+afternoon crews wrote down 0.96 of the whales: 1.19, upper end 1.52, 1.5 or more in 24 of 40
+afternoon crews wrote down 0.95 of the whales: 1.23, upper end 1.57, 1.5 or more in 39 of 40

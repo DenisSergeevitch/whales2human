@@ -1,0 +1,44 @@
+NAMED IN THE PLAN
+without the Azores, all moments: 14714 moments, 422 hunts, 47 dates, happened in 27.9% | error taken off +40.3% (95% +34.1% to +46.6%)
+without the Azores, at depth: 7362 moments, 412 hunts, 47 dates, happened in 27.3% | error taken off +24.7% (95% +17.9% to +32.1%)
+a silence of 5 min ends a hunt, all moments: 24254 moments, 720 hunts, 69 dates, happened in 28.6% | error taken off +49.5% (95% +44.8% to +53.5%)
+a silence of 5 min ends a hunt, at depth: 12210 moments, 696 hunts, 69 dates, happened in 27.6% | error taken off +33.0% (95% +25.7% to +39.8%)
+a silence of 12 min ends a hunt, all moments: 22781 moments, 573 hunts, 68 dates, happened in 25.2% | error taken off +15.7% (95% +11.8% to +19.8%)
+a silence of 12 min ends a hunt, at depth: 11344 moments, 568 hunts, 68 dates, happened in 25.0% | error taken off +9.8% (95% +5.0% to +14.7%)
+first hunts kept, all moments: 27781 moments, 787 hunts, 78 dates, happened in 27.9% | error taken off +33.0% (95% +23.7% to +40.6%)
+first hunts kept, at depth: 14201 moments, 774 hunts, 77 dates, happened in 26.5% | error taken off +26.3% (95% +21.0% to +31.8%)
+at depth means risen less than 20 m in 2 min: 9996 moments, 671 hunts, 69 dates, happened in 25.6% | error taken off +28.3% (95% +22.4% to +34.5%)
+at depth means risen less than 100 m in 2 min: 13633 moments, 671 hunts, 69 dates, happened in 27.5% | error taken off +29.5% (95% +23.9% to +35.3%)
+one tag per date, all moments: 19731 moments, 570 hunts, 69 dates, happened in 27.5% | error taken off +43.1% (95% +38.8% to +47.5%)
+one tag per date, at depth: 9934 moments, 558 hunts, 69 dates, happened in 26.4% | error taken off +28.6% (95% +22.8% to +34.6%)
+
+CHOSEN AFTER THE SCORE
+without Norway, all moments: 20557 moments, 571 hunts, 60 dates, happened in 26.9% | error taken off +51.8% (95% +47.8% to +55.4%)
+without Norway, at depth: 11153 moments, 568 hunts, 60 dates, happened in 25.8% | error taken off +39.7% (95% +34.8% to +44.2%)
+Norway by itself, every date from the 8 others, clock, all moments: 3306 moments, 112 hunts, 9 dates, happened in 31.5% | error taken off +5.2% (95% +1.7% to +8.7%)
+Norway by itself, every date from the 8 others, clock and depth, all moments: 3306 moments, 112 hunts, 9 dates, happened in 31.5% | error taken off +24.9% (95% +11.1% to +40.4%)
+Norway by itself, every date from the 8 others, clock, at depth: 1019 moments, 103 hunts, 9 dates, happened in 30.5% | error taken off -1.4% (95% -2.8% to -0.5%)
+Norway by itself, every date from the 8 others, clock and depth, at depth: 1019 moments, 103 hunts, 9 dates, happened in 30.5% | error taken off +9.6% (95% -1.3% to +25.1%)
+hunts by sea, minutes: median, middle half, tenth and ninetieth percent
+   Azores          261 hunts  36  33  40  29  46
+   Delaware          7 hunts  33  33  37  32  43
+   Dominica        160 hunts  38  34  41  31  45
+   Gulf of Mexico   95 hunts  39  34  42  30  45
+   Kaikoura         13 hunts  43  40  46  38  47
+   Mediterranean    35 hunts  36  34  41  32  42
+   Norway          112 hunts  28  22  35  17  49
+length of a hunt, from hunts before it. Error in minutes, every date alike: median, and root mean square
+   all, 589 hunts: usual length in other seas 4.5 and 8.5, in the same sea, other dates 4.4 and 8.7, mean of its earlier hunts 3.2 and 9.7
+   without Norway, 486 hunts: usual length in other seas 4.0 and 6.6, in the same sea, other dates 4.3 and 6.8, mean of its earlier hunts 3.2 and 5.6
+   Norway, 103 hunts: usual length in other seas 12.0 and 16.0, in the same sea, other dates 9.1 and 16.6, mean of its earlier hunts 4.7 and 22.3
+does the forecast mean what it says? chance given (all moments, seas left out), then what happened, Norway apart
+   warm seas 0.03: 0.00 (5672)  0.11: 0.04 (5902)  0.29: 0.28 (3094)  0.50: 0.55 (2341)  0.70: 0.80 (2393)  0.86: 0.95 (1155)
+   Norway 0.02: 0.08 (1276)  0.11: 0.30 (641)  0.29: 0.53 (317)  0.50: 0.61 (217)  0.70: 0.53 (196)  0.95: 0.55 (659)
+when does the climb begin? minutes from the last moment at depth to the last click, median and middle half
+   Azores 4.1 (2.3 to 7.6), Delaware 4.1 (3.4 to 4.5), Dominica 4.1 (2.4 to 7.0), Gulf of Mexico 2.0 (1.0 to 3.7), Kaikoura 6.8 (4.3 to 10.3), Mediterranean 4.5 (1.6 to 5.9), Norway 6.1 (2.1 to 10.3)
+two whales that never met, both begin a hunt at the same minute (pairs of hunts from different dates, warm seas, every pair of dates alike): how often do they end within 2, 5 and 10 minutes of each other?
+   begun together: 17%, 41%, 71%
+   one begins 10 minutes later: 9%, 23%, 47%
+hunts of 30 to 45 minutes: warm seas 77% of 571, longest 60; Norway 29% of 112, longest 140
+silences of 8 to 12 minutes, which a 12 minute rule would count as part of a hunt
+   127: long enough to reach the surface and come back at 1.3 m/s in 99%; last click at 64 m and first at 14 m, medians

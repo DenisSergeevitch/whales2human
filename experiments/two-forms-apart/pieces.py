@@ -1,7 +1,7 @@
 """After the scores, no plan. Is it pace, or are some short kinds of call pieces of longer ones?
 
-Two types are "pieces" if every gap of the shorter fits a stretch of the longer within .25 in log.
-Usage: python3 -I experiments/two-forms-apart/pieces.py S28V.xlsx DominicaCodas.csv codas.csv
+Two types are "pieces" if every gap of the shorter fits a stretch of the longer within .25 in log, or within LIMIT.
+Usage: python3 -I experiments/two-forms-apart/pieces.py S28V.xlsx DominicaCodas.csv codas.csv [LIMIT]
 Needs NumPy, pandas and openpyxl. The programs it calls refuse files with another SHA-256."""
 import csv
 import importlib.util
@@ -22,7 +22,7 @@ def get(name):
 
 
 C, A = get("caribbean.py"), get("apart.py")
-LIMIT, DEALS = .25, 4000
+LIMIT, DEALS = float(sys.argv[4]) if len(sys.argv) > 4 else .25, 4000
 
 
 def middle(calls):

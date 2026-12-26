@@ -1,0 +1,15 @@
+sw15_061a with sw15_061b: +0.442
+sw15_061a with sw15_061c: +0.654
+sw15_090c with sw15_090a: +0.595
+sw15_090c with sw15_090b: +0.586
+dates [0.548 0.59 ], average +0.569. Chance +0.149, needed +0.442, p 0.0020
+-> HELD
+Without a vote
+   sw15_061a, its clock moved by 30 to 180 minutes: +0.016 on average, 33 moves
+   sw15_090c, its clock moved by 30 to 180 minutes: +0.332 on average, 62 moves
+   both: +0.174. Together less moved +0.395
+   clock wrong by -5 minutes: +0.558
+   clock wrong by -2 minutes: +0.562
+   clock wrong by +2 minutes: +0.566
+   clock wrong by +5 minutes: +0.588
+   without the mean course of each dive: +0.030

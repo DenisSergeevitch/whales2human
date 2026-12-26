@@ -1,0 +1,64 @@
+inputs: checksums OK (S19A retag, 17 S04 worksheets)
+S19A disputed wearer credits flagged: 109 rows
+[S19A all dates] wearer 1423, fewer than 2 earlier wearer codas 43, scored 1112, gap rule 162, disputed credit 106
+S19A scored: dev 890, later 222, other dates 0
+  dev 2014-04-16: 72
+  dev 2014-04-24: 20
+  dev 2014-04-29: 30
+  dev 2015-03-02: 373
+  dev 2015-03-19: 83
+  dev 2015-03-26: 177
+  dev 2015-03-31: 135
+dev class shares (3..10,11+): 0.005 0.033 0.810 0.052 0.013 0.016 0.023 0.007 0.041
+S04 rows 399, wearer 228, missing Focal 0, Coda size != click cells 0, disputed wearer credits flagged 0
+[S04] wearer 228, fewer than 2 earlier wearer codas 34, scored 192, gap rule 2
+rival R weights: b4 +0.643, b5 +1.575, b6 +0.810, b7 +0.259, b8 +0.083, b9 +0.236, b10 -0.138, b11 +0.556, g4 +0.510, g5 +0.203, g6 +0.275, g7 +0.251, g8 +0.397, g9 +0.274, g10 -0.071, g11 -0.526, x1_repeat +1.678, x2_repeat_x_z -0.378, x3_repertoire +0.309, x4_recent5 +0.363
+cue C weights:   b4 +0.792, b5 +1.796, b6 +0.934, b7 +0.386, b8 +0.168, b9 +0.342, b10 +0.032, b11 +0.659, g4 +0.491, g5 +0.194, g6 +0.265, g7 +0.234, g8 +0.370, g9 +0.256, g10 -0.113, g11 -0.570, x1_repeat +1.501, x2_repeat_x_z -0.400, x3_repertoire +0.313, x4_recent5 -0.453, theta_t2 +0.874
+
+S04 PRIMARY: scored 192, gain G -0.0167 bits/coda, file bootstrap 95% [-0.0669, +0.0419]
+  log2-lik R -256.15, C -259.35
+  tag sw140a: n 31, gain +0.0663
+  tag sw140b: n 82, gain -0.1057
+  tag sw143a: n 79, gain +0.0430
+    file sw140a_Coda_2: n 10, gain -0.0003, switches t-1!=t-2 0
+    file sw140a_Coda_3: n 3, gain -0.0015, switches t-1!=t-2 0
+    file sw140a_Coda_15: n 7, gain +0.1641, switches t-1!=t-2 2
+    file sw140a_Coda_16: n 11, gain +0.0831, switches t-1!=t-2 4
+    file sw140b_Coda_11: n 16, gain -0.1873, switches t-1!=t-2 4
+    file sw140b_Coda_12: n 16, gain -0.0556, switches t-1!=t-2 0
+    file sw140b_Coda_13: n 9, gain -0.0299, switches t-1!=t-2 3
+    file sw140b_Coda_14: n 8, gain -0.0629, switches t-1!=t-2 0
+    file sw140b_Coda_25: n 33, gain -0.1213, switches t-1!=t-2 16
+    file sw143a_Coda_1: n 6, gain +0.0006, switches t-1!=t-2 0
+    file sw143a_Coda_2: n 14, gain -0.0048, switches t-1!=t-2 0
+    file sw143a_Coda_3: n 17, gain +0.1151, switches t-1!=t-2 11
+    file sw143a_Coda_4: n 2, gain +0.1010, switches t-1!=t-2 1
+    file sw143a_Coda_5: n 8, gain -0.0002, switches t-1!=t-2 0
+    file sw143a_Coda_6: n 7, gain +0.1249, switches t-1!=t-2 4
+    file sw143a_Coda_7: n 24, gain +0.0180, switches t-1!=t-2 8
+    file sw143a_Coda_9: n 1, gain +0.0002, switches t-1!=t-2 0
+  switch rows (t-1 != t-2): n 53, gain +0.0552; non-switch n 139, gain -0.0441
+  after a switch A,B: next = A (return) 19, next = B (repeat) 26, other 8
+  placebo rows (have t-3): n 175, cue gain -0.0214, t-3 placebo gain +0.0094 (theta' +0.146)
+P1 False, P2 False, P3 False -> VERDICT: FAIL
+
+S19A development leave-one-date-out (exploratory):
+  2014-04-16: n 72, gain -0.0637, theta +1.020
+  2014-04-24: n 20, gain +0.0193, theta +0.872
+  2014-04-29: n 30, gain -0.0231, theta +0.893
+  2015-03-02: n 373, gain +0.0147, theta +0.963
+  2015-03-19: n 83, gain -0.1092, theta +0.882
+  2015-03-26: n 177, gain +0.0341, theta +0.736
+  2015-03-31: n 135, gain +0.0284, theta +0.783
+  pooled LODO gain +0.0015 over 890
+
+S19A later dates (sensitivity, spent): n 222, gain -0.0177, date bootstrap [-0.0487, +0.0130]
+  2015-04-01: n 64, gain +0.0242
+  2015-04-07: n 13, gain -0.0255
+  2015-04-10: n 68, gain -0.0489
+  2016-04-12: n 37, gain -0.0312
+  2016-04-24: n 5, gain -0.2207
+  2016-05-12: n 22, gain +0.0038
+  2016-05-13: n 13, gain +0.0269
+[S24G] wearer 1460, fewer than 2 earlier wearer codas 181, scored 1279
+S24G secondary (no time terms): n 1279, gain -0.0110, date bootstrap [-0.0181, -0.0033], theta +0.849

@@ -66,6 +66,10 @@ On 4 March 2010 the 0005 minus 0008 median span was +485.45 ms for code 5561 on 
 
 **Shared-click sensitivity added after review of [#1923](https://github.com/DenisSergeevitch/whales2human/pull/1923).** Reconstruct the retained S19A and S04 marks by adding rounded gaps to the rounded first onset. Within the same excerpt and unit, flag a focal and outside pair if at least two focal clicks each have an outside mark within 10 ms inclusive. An outside mark can qualify twice. Remove both calls of all 38 pairs, 76 rows, before rebuilding the comparison. Historical keys have no usable onsets and stay unchanged. We get 75.14% by date and 49.15% pooled (174 agreements in 354 choices over 106 pairs on 19 dates). This screen cannot verify the remaining assignments.
 
+## Missing caller assignments on the historical dates
+
+[Follow-up #3072](https://github.com/DenisSergeevitch/whales2human/pull/3072) held each reported caller's supplied type and click count fixed across paired recordings and required the two callers to use different counts. This leaves 20 quartets on three of the seven historical dates. Nine agree on the recording rank and 11 disagree. None of the 202 typed calls with unknown caller IDs matches an eligible recording, type and count cell. The completion bounds therefore equal the known-caller estimate, 77.78% by date and 45.00% pooled. One date accounts for 18 quartets. This audit establishes a coverage gap for the attribution test. [Results and replay](../../experiments/recheck-role-rank-attribution/README.md).
+
 ## Data, limits and replay
 
 **Replay correction, 24 December 2026.** After [#1950](https://github.com/DenisSergeevitch/whales2human/pull/1950) added an unrelated S24G entry, both programs stopped at the whole-manifest checksum. The [27 S04 workbook entries](../../experiments/inputs.sha256) are unchanged. Both programs now pin just those lines (sorted, one LF per line, SHA-256 `31d2cf60bea1a9126b5db85d24fadb79bc371c70f48be9350a849ca5fc216f8a`) and still verify every workbook. The original plan and scores stand.

@@ -1,0 +1,16 @@
+2015_01_26_20_28_31 call at its place 37 dB, best moment elsewhere in the clip 16 dB, at places 10 km away [11 12 11  9 12  7 12]
+2015_01_26_20_33_43 call at its place 36 dB, best moment elsewhere in the clip 16 dB, at places 10 km away [13 11 12  7 10  8 14]
+2015_01_26_20_38_38 call at its place 35 dB, best moment elsewhere in the clip 11 dB, at places 10 km away [11 16 12 14  6 10  6  9]
+2015_01_26_20_44_13 call at its place 35 dB, best moment elsewhere in the clip 14 dB, at places 10 km away [12 12 11 15  8 12  9  6]
+2015_01_26_20_50_40 call at its place 32 dB, best moment elsewhere in the clip 15 dB, at places 10 km away [11  9 12 10 12  9  8 10]
+2015_01_26_20_56_02 call at its place 34 dB, best moment elsewhere in the clip 16 dB, at places 10 km away [13 11 10 16  7  9 10  9]
+2015_01_26_21_01_20 call at its place 33 dB, best moment elsewhere in the clip 18 dB, at places 10 km away [15 14 12  7 11 10  7 10]
+2015_01_26_21_10_01 call at its place 34 dB, best moment elsewhere in the clip 14 dB, at places 10 km away [ 9 15 10 13  7  9  6 10]
+2015_01_26_21_15_57 call at its place 28 dB, best moment elsewhere in the clip 13 dB, at places 10 km away [ 7  9 10 11  5 11  8  7]
+2015_01_26_21_22_23 call at its place 33 dB, best moment elsewhere in the clip 14 dB, at places 10 km away [ 8 13 13 14  8 15  9 11]
+2015_01_26_21_27_57 call at its place 35 dB, best moment elsewhere in the clip 14 dB, at places 10 km away [ 7 11  9 12  5 10  7 11]
+2015_01_26_21_29_20.mat placed calls in the clip: 0 - left out
+2015_01_26_21_34_15 call at its place 20 dB, best moment elsewhere in the clip 11 dB, at places 10 km away [ 8  4  7  6  7 13  4  2]
+2015_01_26_21_40_21.mat placed calls in the clip: 0 - left out
+2015_01_26_21_59_18 call at its place 26 dB, best moment elsewhere in the clip 8 dB, at places 10 km away [10  4  9  6  3 11  8  6]
+13 clips: weakest listed call 19.8 dB, strongest false one at the place 18.3 dB in 268 s, at 102 wrong places 16.3 dB

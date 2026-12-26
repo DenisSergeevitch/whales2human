@@ -1,0 +1,15 @@
+573 whales in 237 recordings on 60 days
+all our pairs                                 +0.373 (-0.052 to +0.698) 235 pairs, 22 days, 14 above 0, worth 7.1; signs p 0.1513; widened x1.64 (-0.324 to +0.905)
+  whales of other days instead: {'real': np.float64(0.3734), 'middle': -0.0211, 'top': 0.1217, 'p': np.float64(0.0005), 'pairs': 235}
+  AMAR381                                     +0.356 (-0.117 to +0.704) 220 pairs, 16 days, 10 above 0, worth 6.2; signs p 0.2222; widened x1.78 (-0.489 to +0.977)
+  AMAR509                                     +0.600 (-0.220 to +0.987) 15 pairs, 6 days, 4 above 0, worth 4.6; signs p 0.1875; widened x2.44 (-1.398 to +1.543)
+  the page's 13 days                          +0.436 (-0.012 to +0.802) 199 pairs, 13 days, 10 above 0, worth 5.7; signs p 0.1274; widened x1.89 (-0.414 to +1.129)
+  other days                                  -0.122 (-0.502 to +0.419) 36 pairs, 9 days, 4 above 0, worth 4.4; signs p 0.6133
+  12 to 20 degrees apart                      +0.407 (-0.021 to +0.728) 74 pairs, 12 days, 7 above 0, worth 5.0; signs p 0.1636
+  20 degrees or more                          +0.354 (-0.073 to +0.725) 161 pairs, 21 days, 13 above 0, worth 8.3; signs p 0.1628; widened x1.53 (-0.298 to +0.920)
+  20 to 30                                    +0.509 (+0.026 to +0.900) 61 pairs, 12 days, 7 above 0, worth 6.1; signs p 0.1245
+  30 degrees or more                          +0.187 (-0.194 to +0.571) 100 pairs, 18 days, 11 above 0, worth 10.3; signs p 0.3603
+  same side (under 90)                        +0.393 (-0.059 to +0.730) 216 pairs, 19 days, 12 above 0, worth 6.4; signs p 0.1573
+  across (90 or more)                         +0.046 (-0.610 to +0.595) 19 pairs, 9 days, 4 above 0, worth 5.9; signs p 0.8789
+  without the two heaviest days               +0.302 (-0.198 to +0.726) 158 pairs, 20 days, 12 above 0, worth 6.2; signs p 0.3074
+  every day the same: +0.122 (-0.214 to +0.437)

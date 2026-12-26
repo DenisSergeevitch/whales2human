@@ -1,0 +1,5 @@
+2650 moments, 2648 of them also in the first program's list of 2650; 2623 listeners, 2593 of them also found by the first program, which has 2621
+   hush: -0.061 in 190 bouts of 56 encounters, p = 0.28
+   turn: -0.002 in 190 bouts of 56 encounters, p = 0.8
+   rise: -0.012 in 190 bouts of 56 encounters, p = 0.44
+   over: -0.008 in 90 bouts of 53 encounters, p = 0.85

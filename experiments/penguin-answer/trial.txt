@@ -1,0 +1,12 @@
+no link                              yes   2%  no  57%  undecided  41% | mirror yes   0% | forecast better  24%, median -0.9% | came: answered 19%, silent 14%
+no link, days differ (1)             yes   4%  no  34%  undecided  61% | mirror yes   0% | forecast better  36%, median -0.6% | came: answered 22%, silent 10%
+no link, near groups do both (0.7)   yes   2%  no  49%  undecided  48% | mirror yes   0% | forecast better  21%, median -1.0% | came: answered 21%, silent 11%
+no link, approach times 2 s off      yes   2%  no  52%  undecided  46% | mirror yes   0% | forecast better  24%, median -0.9% | came: answered 19%, silent 14%
+ARTEFACT hidden alertness 0.5        yes   6%  no  41%  undecided  53% | mirror yes   0% | forecast better  28%, median -0.8% | came: answered 20%, silent 12%
+ARTEFACT hidden alertness 1          yes  34%  no  10%  undecided  57% | mirror yes   0% | forecast better  62%, median +0.9% | came: answered 22%, silent 10%
+ARTEFACT hidden alertness 2          yes  95%  no   0%  undecided   5% | mirror yes   0% | forecast better  98%, median +9.2% | came: answered 27%, silent 4%
+link 1.0                             yes  42%  no   5%  undecided  54% | mirror yes   0% | forecast better  46%, median -0.2% | came: answered 24%, silent 8%
+link 1.5, HALF THE GEESE             yes  74%  no   0%  undecided  26% | mirror yes   0% | forecast better  58%, median +0.7% | came: answered 25%, silent 6%
+link 1.5, days differ (1)            yes  70%  no   0%  undecided  30% | mirror yes   0% | forecast better  73%, median +2.1% | came: answered 27%, silent 4%
+link 2.0                             yes  92%  no   0%  undecided   8% | mirror yes   0% | forecast better  71%, median +2.0% | came: answered 27%, silent 4%
+link 3.0, as the geese               yes 100%  no   0%  undecided   0% | mirror yes   0% | forecast better  83%, median +3.9% | came: answered 29%, silent 2%

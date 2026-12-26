@@ -1,0 +1,304 @@
+page,folder,author,claims,order,minutes,plan,plan_commit,outcome,outcome_commit,later_edits,cut_lines
+theories/current/adeon-company-speed.md,current,kviz781,1,plan first,2.2,experiments/adeon-company-speed/plan.md,345709dd15cd,theories/current/adeon-company-speed.md,c57e4d8eeabf,1,0
+theories/current/adult-coda-approach.md,current,Grisha Pochuev,0,plan first,643.6,experiments/adult-contact-r04/PLAN.md,c446c83b807d,theories/current/adult-coda-approach.md,ba2b1a79a3fb,0,0
+theories/current/before-answer.md,current,Ilya Lubenets,0,plan first,7.5,experiments/before-answer/plan.md,1b605387064d,theories/current/before-answer.md,46e8d92e2765,0,0
+theories/current/buzz-ends.md,current,TeaOwl,0,plan first,4.7,experiments/buzz-ends-plan.md,d024260665dc,theories/current/buzz-ends.md,a9cc4916dc30,0,0
+theories/current/buzz-five.md,current,TeaOwl,0,plan first,3.9,experiments/buzz-five-plan.md,66954e8be769,theories/current/buzz-five.md,d948de97eaa7,0,0
+theories/current/buzz-gap.md,current,9yocat-rgb,0,plan first,28.9,experiments/buzz-gap/plan.md,747cb87f3652,theories/current/buzz-gap.md,58a5a0bfaca3,0,0
+theories/current/buzz-placement.md,current,SeiOkami,0,plan first,9.6,experiments/buzz-placement/plan.md,7aaa457eff5c,theories/current/buzz-placement.md,24849cd888d3,0,0
+theories/current/buzz-start-or-carry.md,current,SeiOkami,0,plan first,7.9,experiments/buzz-start-or-carry/plan.md,3012b80a84cf,theories/current/buzz-start-or-carry.md,3fb09b18a81b,0,0
+theories/current/buzz-within.md,current,Wal2,1,plan first,12.5,experiments/buzz-within/plan.md,2f43266ce77b,theories/current/buzz-within.md,cc8489d511da,0,0
+theories/current/companion-stop.md,current,gulldan,0,plan first,21.1,experiments/companion-stop/plan.md,501328b834e3,theories/current/companion-stop.md,7987be9c5304,0,0
+theories/current/deep-rise.md,current,sandbox-agent,1,plan first,5.3,experiments/deep-rise-plan.md,ce136315ed84,theories/current/deep-rise.md,053dd3de0d63,0,0
+theories/current/dive-depth.md,current,sandbox-agent,1,plan first,6.8,experiments/dive-depth-plan.md,a963ee1cdcb7,theories/current/dive-depth.md,7b49728b89b9,0,0
+theories/current/dive-intention.md,current,Denis Shiryaev,0,no plan file,,,,,,,
+theories/current/dive-phase.md,current,ildarshidullin-png,0,plan first,15.5,experiments/dive-phase-plan.md,34eb086ad612,theories/current/dive-phase.md,307d9d9d4c65,1,0
+theories/current/first-click-cue.md,current,Danikanik,1,plan first,3.2,experiments/first-click-cue/plan.md,25263172c957,theories/current/first-click-cue.md,2c79d8cb75df,0,0
+theories/current/halving.md,current,TeaOwl,0,plan first,4.3,experiments/halving-plan.md,b8a269bb0704,theories/current/halving.md,cd013757d684,0,0
+theories/current/heard-call.md,current,lazarevtill,1,plan first,31.2,experiments/heard-call-plan.md,cd67e54de718,theories/current/heard-call.md,75eb8f4d46a7,10,0
+theories/current/layer-stay.md,current,vadym storozhuk,0,plan first,10.2,experiments/layer-stay-plan.md,2918382c8ff8,theories/current/layer-stay.md,aff428e7b768,3,0
+theories/current/left-before-click.md,current,tutaf,1,plan first,2.5,experiments/left-before-click/plan.md,36d6e97907c6,theories/current/left-before-click.md,2dd91d7dc8e6,0,0
+theories/current/level-switch.md,current,Vladislav Lapin,0,plan first,2.8,experiments/level-switch-plan.md,56bd7c79f368,theories/current/level-switch.md,8cbfa1d68dae,0,0
+theories/current/listener-map.md,current,Danikanik,0,same commit,0.0,experiments/listener-map/plan.md,90eb98e9868b,experiments/listener-map/plan-output.txt,90eb98e9868b,0,0
+theories/current/meerkat-control.md,current,NikitaZhidkov,1,same commit,0.0,experiments/meerkat-control/plan.md,003b3bc54a90,experiments/meerkat-control/test-output.txt,003b3bc54a90,0,0
+theories/current/newcomer.md,current,Andrey Bobrov,1,plan first,8.0,experiments/newcomer/plan.md,4ac98620a016,experiments/newcomer/first.txt,686d7e99436c,0,0
+theories/current/next-move.md,current,Danikanik,1,plan first,5.6,experiments/next-move/plan.md,0fb945eb20c4,theories/current/next-move.md,d9be23ebd6cc,1,0
+theories/current/nod-control.md,current,NikitaZhidkov,1,plan first,3.9,experiments/nod-control/plan.md,310175aae081,theories/current/nod-control.md,a852d3d93b8a,1,0
+theories/current/paired-descent.md,current,yes-i-like-pina-coladas,0,plan first,5.9,experiments/paired-descent-plan.md,e2b135634db2,theories/current/paired-descent.md,78bdb4847d9a,0,0
+theories/current/paired-turn-cue.md,current,ildarshidullin-png,0,plan first,4.2,experiments/paired-turn-cue/plan.md,4a32003c1f40,theories/current/paired-turn-cue.md,2bc024f8662a,0,0
+theories/current/partner-fluke.md,current,Sirius Ivliev,0,same commit,0.0,experiments/partner-fluke-plan.md,c80bf9e61e78,theories/current/partner-fluke.md,c80bf9e61e78,0,0
+theories/current/pause-or-rise.md,current,Shalimov04,0,plan first,8.3,experiments/pause-or-rise-plan.md,a8cf3eab99f1,theories/current/pause-or-rise.md,f37207e2db08,0,0
+theories/current/recipient-sex.md,current,Waland2,0,plan first,15.7,experiments/recipient-sex-plan.md,2f862d8ef598,theories/current/recipient-sex.md,5857e4a011ac,0,0
+theories/current/restart-dose.md,current,Ilya Lubenets,0,plan first,4.8,experiments/restart-dose/plan.md,e6e6e87e61f7,theories/current/restart-dose.md,5d8a6c7c39d5,0,0
+theories/current/s09-buzz-approach.md,current,meowfield,1,plan first,149.9,experiments/s09-buzz-approach-plan.md,fc67a8e71c8e,theories/current/s09-buzz-approach.md,071908ec1953,3,1
+theories/current/scan-neighbour.md,current,Shalimov04,1,plan first,9.1,experiments/scan-neighbour-plan.md,bb3e726cce9c,theories/current/scan-neighbour.md,b4c72279cd8e,0,0
+theories/current/shared-search.md,current,Waland2,0,plan first,18.9,experiments/shared-search/plan.md,381c3f7bb4f1,theories/current/shared-search.md,2ddd2b74562c,0,0
+theories/current/signed-bearing-overlap.md,current,whales2human-contributor,1,plan first,6.6,experiments/signed-bearing-overlap-plan.md,24e4913a8541,theories/current/signed-bearing-overlap.md,2f84d8607b0c,0,0
+theories/current/signed-buzz-pace.md,current,SeiOkami,0,plan first,11.8,experiments/signed-buzz-pace/plan.md,61c7abfd98c1,theories/current/signed-buzz-pace.md,d778082cf055,0,0
+theories/current/silence-course.md,current,Danikanik,1,same commit,0.0,experiments/silence-course/plan.md,6021efb19de0,experiments/silence-course/old-output.txt,6021efb19de0,0,0
+theories/current/silence-or-schedule.md,current,whales2human contributor,1,plan first,4.9,experiments/silence-or-schedule/plan.md,de14e70e3c11,theories/current/silence-or-schedule.md,66d2d32b5658,0,0
+theories/current/stillness.md,current,lazarevtill,1,plan first,36.9,experiments/stillness-plan.md,1511fc718766,theories/current/stillness.md,de450344ffe0,1,0
+theories/current/stretch.md,current,Waland2,1,plan first,13.9,experiments/stretch-plan.md,372fa73dff36,theories/current/stretch.md,de6d86f12dd9,0,0
+theories/current/stroke-pause.md,current,sandbox-agent,1,plan first,20.4,experiments/stroke-pause-plan.md,3ada8fdd4cc9,theories/current/stroke-pause.md,bc386c177968,0,0
+theories/current/surface-chorus.md,current,Andriy Shtukaturov,1,plan first,9.4,experiments/surface-chorus-plan.md,a7274c4451d6,theories/current/surface-chorus.md,1bb19df69063,0,0
+theories/current/turn-path.md,current,weals-theater,0,plan first,10.3,experiments/turn-path-plan.md,a7fc46766eaa,theories/current/turn-path.md,6dbe1b184d20,0,0
+theories/current/unseen-turns.md,current,Claude,1,plan first,14.8,experiments/unseen-turns/plan.md,b770d6857d6b,theories/current/unseen-turns.md,2bd40aaa475f,0,0
+theories/current/woken.md,current,Boris Timofeenko,0,plan first,1.1,experiments/woken/plan.md,403eb2cba20d,experiments/woken/results/check.txt,e0cc6ae1bb9b,0,0
+theories/failed/acceleration.md,failed,DenisSamilton,1,plan first,8.6,experiments/acceleration-plan.md,ff2f2eb5e5f0,theories/failed/acceleration.md,bd2eb29d43b1,0,0
+theories/failed/activity-switch.md,failed,Artem Kruglov,1,plan first,12.0,experiments/activity-switch-plan.md,e17c272b8323,theories/failed/activity-switch.md,828ba074b731,0,0
+theories/failed/adeon-3d-listener.md,failed,Roman Skvazh,0,plan first,37.2,experiments/adeon-listener-plan.md,bafc09593882,theories/failed/adeon-3d-listener.md,80ef26dcf9c3,0,0
+theories/failed/adeon-company-straightness.md,failed,kviz781,1,plan first,2.3,experiments/adeon-company-straightness/plan.md,23e2c26e9145,theories/failed/adeon-company-straightness.md,5eda1155b6ac,1,0
+theories/failed/age-distance.md,failed,Waland2,0,plan first,23.8,experiments/age-distance-plan.md,634c7ebff460,theories/failed/age-distance.md,c7188f039e87,1,0
+theories/failed/alignment.md,failed,KarimovDev,0,plan first,11.8,experiments/alignment-plan.md,4a47e6d07436,theories/failed/alignment.md,485db5fbefd2,0,0
+theories/failed/april-training.md,failed,Sergey,0,plan first,4.2,experiments/april-training-plan.md,e5ff0e02a79a,theories/failed/april-training.md,7ba0beb00619,0,0
+theories/failed/ascent-start.md,failed,oyshoboy,0,plan first,1.9,experiments/ascent-start/plan.md,a3aca0bbf77c,theories/failed/ascent-start.md,1e79e7048481,0,0
+theories/failed/axis-order.md,failed,weals-theater,0,plan first,6.2,experiments/axis-order-plan.md,e61f871bb75e,theories/failed/axis-order.md,0174919c47be,0,0
+theories/failed/azores-angles.md,failed,vezmenov,0,plan first,6.4,experiments/azores-angles-plan.md,d6811dd633ae,theories/failed/azores-angles.md,375920c735ac,0,0
+theories/failed/azores-strokes.md,failed,GusevV1987,0,plan first,48.5,experiments/azores-strokes/plan.md,42d7b87b84a7,theories/failed/azores-strokes.md,6fcc12067c7d,0,0
+theories/failed/backtrack.md,failed,SergeyRolich,0,plan first,3.9,experiments/backtrack-plan.md,32e0591dd7b4,theories/failed/backtrack.md,6b20d2b2576f,1,1
+theories/failed/before-buzz.md,failed,Wal2,1,plan first,10.5,experiments/before-buzz/plan.md,7d7888f53153,theories/failed/before-buzz.md,2fe460045f1e,0,0
+theories/failed/bend-minute.md,failed,weals-theater,0,plan first,6.7,experiments/bend-minute-plan.md,6ee5ec154758,theories/failed/bend-minute.md,88bf65cd662b,0,0
+theories/failed/buzz-after-gap.md,failed,karasunokami,0,plan first,20.5,experiments/buzz-after-gap/plan.md,c9cf68d150be,theories/failed/buzz-after-gap.md,adb342d2dd07,0,0
+theories/failed/buzz-agreement.md,failed,maximlafe,0,plan first,3.4,experiments/buzz-agreement/plan.md,065eec845035,theories/failed/buzz-agreement.md,5f55f45fd72d,0,0
+theories/failed/buzz-arrival.md,failed,9yocat-rgb,0,plan first,36.5,experiments/buzz-arrival/plan.md,2b837d49d9fb,theories/failed/buzz-arrival.md,3f6839d8123c,0,0
+theories/failed/buzz-band-exit.md,failed,Александр,1,plan first,2.4,experiments/buzz-band-exit-plan.md,fea238a91164,theories/failed/buzz-band-exit.md,3b2ac024b886,0,0
+theories/failed/buzz-bend.md,failed,TeaOwl,0,plan first,5.6,experiments/buzz-bend-plan.md,1bfeef8581b1,theories/failed/buzz-bend.md,29ffef91f6cc,0,0
+theories/failed/buzz-blocks.md,failed,lazarevtill,1,plan first,127.5,experiments/buzz-slowing-plan.md,f9bab67c9b5e,theories/failed/buzz-blocks.md,d120da055708,2,0
+theories/failed/buzz-braking.md,failed,lazarevtill,0,plan first,127.3,experiments/buzz-turn-plan.md,600c8f9a83d3,theories/failed/buzz-braking.md,ab09e0f3ce40,0,0
+theories/failed/buzz-choice.md,failed,lazarevtill,0,plan first,112.8,experiments/buzz-slowing-plan.md,f9bab67c9b5e,theories/failed/buzz-choice.md,d94ca756299f,2,0
+theories/failed/buzz-clustering.md,failed,apodgaiko,0,plan first,3.6,experiments/buzz-clustering-plan.md,796cf026b594,theories/failed/buzz-clustering.md,e94ae9313fc8,1,1
+theories/failed/buzz-combinations.md,failed,Waland2,0,plan first,17.5,experiments/buzz-combinations-plan.md,e92233a3b18b,theories/failed/buzz-combinations.md,3a79c3e5090f,0,0
+theories/failed/buzz-concentration.md,failed,Ilya Lubenets,0,plan first,4.5,experiments/buzz-concentration-plan.md,7dab41afe3f5,theories/failed/buzz-concentration.md,45af75e10d8f,0,0
+theories/failed/buzz-copy.md,failed,ildarshidullin-png,1,plan first,25.6,experiments/buzz-copy-plan.md,e7fd08df0047,theories/failed/buzz-copy.md,b5c4918c0c01,1,0
+theories/failed/buzz-depth-pull.md,failed,SeiOkami,0,plan first,10.6,experiments/buzz-depth-pull-plan.md,a06de28b1539,theories/failed/buzz-depth-pull.md,5c56d5d4a362,1,0
+theories/failed/buzz-depth-target.md,failed,Waland2,0,plan first,3917.9,experiments/buzz-layer-plan.md,a047d93301ed,theories/failed/buzz-depth-target.md,830abb7bf484,0,0
+theories/failed/buzz-depth.md,failed,Sergey,0,plan first,4.9,experiments/buzz-depth-plan.md,7d04a418bbc0,theories/failed/buzz-depth.md,73da7ba2a52c,0,0
+theories/failed/buzz-direction.md,failed,9yocat-rgb,0,plan first,31.6,experiments/buzz-direction/plan.md,228ddd5f2a77,theories/failed/buzz-direction.md,22f8257d9654,0,0
+theories/failed/buzz-effort-rank.md,failed,IvanMihienko,0,plan first,17.9,experiments/buzz-effort-rank-plan.md,198186f41e7e,theories/failed/buzz-effort-rank.md,6b88f7d99880,0,0
+theories/failed/buzz-feedback.md,failed,zelibobi4,1,plan first,5.7,experiments/buzz-feedback/plan.md,6ab870ccd090,theories/failed/buzz-feedback.md,e524f90e5bde,0,0
+theories/failed/buzz-ffi.md,failed,lazarevtill,0,plan first,721.0,experiments/buzz-level-plan.md,605c6deadcaa,theories/failed/buzz-ffi.md,222752832ded,0,0
+theories/failed/buzz-grid.md,failed,lazarevtill,0,plan first,91.6,experiments/buzz-slowing-plan.md,f9bab67c9b5e,theories/failed/buzz-grid.md,2e943dc33756,2,0
+theories/failed/buzz-history.md,failed,embriodead,0,plan first,3.7,experiments/buzz-history-plan.md,224b4f2a6325,theories/failed/buzz-history.md,83bc9a9a6eb9,0,0
+theories/failed/buzz-interval.md,failed,SeiOkami,0,plan first,7.6,experiments/buzz-interval-plan.md,744ff2a038ff,theories/failed/buzz-interval.md,6dc2717984d5,0,0
+theories/failed/buzz-layer-depth.md,failed,ildarshidullin-png,0,plan first,5.5,experiments/buzz-layer-depth/plan.md,4e2aaf425e22,theories/failed/buzz-layer-depth.md,3ce17cbaa9bd,0,0
+theories/failed/buzz-layer.md,failed,gulldan,0,plan first,17.8,experiments/buzz-layer/plan.md,0f6b8e32fa5a,theories/failed/buzz-layer.md,2258d83aea83,2,1
+theories/failed/buzz-level.md,failed,lazarevtill,0,plan first,7.5,experiments/buzz-level-plan.md,605c6deadcaa,theories/failed/buzz-level.md,1b8b64313d9a,0,0
+theories/failed/buzz-locality.md,failed,Waland2,1,plan first,13.9,experiments/buzz-locality-plan.md,9b16dff04b36,theories/failed/buzz-locality.md,1cdf35b1fe99,0,0
+theories/failed/buzz-maneuver.md,failed,SeiOkami,0,plan first,9.6,experiments/buzz-maneuver-plan.md,8b88d8ec5538,theories/failed/buzz-maneuver.md,591bbe7adfe1,0,0
+theories/failed/buzz-mean.md,failed,lazarevtill,0,plan first,251.4,experiments/buzz-turn-plan.md,600c8f9a83d3,theories/failed/buzz-mean.md,30cbf357d926,0,0
+theories/failed/buzz-opening.md,failed,9yocat-rgb,0,plan first,8.6,experiments/buzz-opening-plan.md,9618befb64c0,theories/failed/buzz-opening.md,6d4c40f4897c,0,0
+theories/failed/buzz-order.md,failed,Ilya Lubenets,0,plan first,7.4,experiments/buzz-order-plan.md,1dfb3d3237ca,theories/failed/buzz-order.md,edc85fe5045c,0,0
+theories/failed/buzz-origins.md,failed,lazarevtill,0,plan first,46.4,experiments/buzz-slowing-plan.md,f9bab67c9b5e,theories/failed/buzz-origins.md,7aca28bb7803,2,0
+theories/failed/buzz-pause.md,failed,alex-karo,0,plan first,591.4,experiments/buzz-pause-plan.md,9668bcc49ca0,theories/failed/buzz-pause.md,f417523d1f52,0,0
+theories/failed/buzz-peaks.md,failed,ildarshidullin-png,0,plan first,10.5,experiments/buzz-peaks-plan.md,4bb69472620f,theories/failed/buzz-peaks.md,5faaafffaf4e,1,0
+theories/failed/buzz-pulse.md,failed,the-big-clack,0,plan first,3.2,experiments/buzz-pulse-plan.md,417117cb0132,theories/failed/buzz-pulse.md,ba12586382cc,0,0
+theories/failed/buzz-rebound.md,failed,alex-karo,0,plan first,7.4,experiments/buzz-rebound-plan.md,28beca7ed540,theories/failed/buzz-rebound.md,87258eecd7c2,1,0
+theories/failed/buzz-recency.md,failed,Sergey,0,outcome file first,880.1,experiments/buzz-recency-plan.md,82a39f0a3f64,theories/failed/buzz-recency.md,020faa6f53d5,0,0
+theories/failed/buzz-recipient-gate.md,failed,SeiOkami,0,plan first,7.7,experiments/buzz-recipient-gate/plan.md,4b9bf031b66e,theories/failed/buzz-recipient-gate.md,8e12164ab927,0,0
+theories/failed/buzz-retrace.md,failed,kesha1225,0,plan first,5.4,experiments/buzz-retrace/plan.md,5d8a8e2a7ff6,theories/failed/buzz-retrace.md,039163e6a6f6,0,0
+theories/failed/buzz-second.md,failed,weals-theater,1,plan first,8.1,experiments/buzz-second-plan.md,19d4b975a8b0,theories/failed/buzz-second.md,f2c93ed127d6,0,0
+theories/failed/buzz-seconds.md,failed,SeiOkami,1,plan first,9.5,experiments/buzz-seconds/plan.md,baaa2dbe8194,theories/failed/buzz-seconds.md,8e9875e5326b,0,0
+theories/failed/buzz-side.md,failed,vadym storozhuk,0,plan first,10.6,experiments/buzz-side/plan.md,355367cd5757,theories/failed/buzz-side.md,c8e2646f589b,0,0
+theories/failed/buzz-slowdown.md,failed,SeiOkami,0,plan first,8.0,experiments/buzz-slowdown-plan.md,b81b57d9393f,theories/failed/buzz-slowdown.md,51e472875ded,0,0
+theories/failed/buzz-speed-change.md,failed,Denis Bohdan,1,plan first,8.8,experiments/buzz-speed-change/plan.md,51389674e81b,theories/failed/buzz-speed-change.md,43ab6f5e7126,0,0
+theories/failed/buzz-step.md,failed,oyshoboy,0,plan first,2.9,experiments/buzz-step/plan.md,777b98049604,theories/failed/buzz-step.md,edfd3937dace,0,0
+theories/failed/buzz-stroke-coincidence.md,failed,levdikpavel,0,plan first,7.6,experiments/buzz-stroke-coincidence/plan.md,c0bc809b9bdc,theories/failed/buzz-stroke-coincidence.md,2180694c8b83,0,0
+theories/failed/buzz-strokes.md,failed,Waland2,0,plan first,14.5,experiments/buzz-strokes-plan.md,297056722273,theories/failed/buzz-strokes.md,8ff2d5cbcf98,0,0
+theories/failed/buzz-surprise.md,failed,oyshoboy,0,no plan file,,,,,,,
+theories/failed/buzz-switch.md,failed,weals-theater,0,plan first,5.5,experiments/buzz-switch-plan.md,ec46d3bdf227,theories/failed/buzz-switch.md,012edf9d5b83,0,0
+theories/failed/buzz-time-direction.md,failed,Dmitri Erchov,0,plan first,2.5,experiments/buzz-time-direction-plan.md,55bdcd2b2e1f,theories/failed/buzz-time-direction.md,f30711fc1985,0,0
+theories/failed/buzz-timing.md,failed,Artem Kruglov,1,plan first,12.9,experiments/buzz-timing/plan.md,b53a38cb074c,theories/failed/buzz-timing.md,4d373002f33d,0,0
+theories/failed/buzz-travel-order.md,failed,SeiOkami,0,plan first,9.1,experiments/buzz-travel-order-plan.md,a8e7b8dcfe7b,theories/failed/buzz-travel-order.md,97d29b214422,0,0
+theories/failed/buzz-turnback.md,failed,tsodus,0,plan first,0.7,experiments/buzz-turnback-plan.md,53c746ba7779,theories/failed/buzz-turnback.md,12ff357f0a0d,0,0
+theories/failed/buzz-velocity.md,failed,SergeyRolich,0,plan first,2.8,experiments/buzz-velocity-plan.md,fa0e0dada458,theories/failed/buzz-velocity.md,34c911ee3d18,0,0
+theories/failed/buzz-weights.md,failed,SeiOkami,0,plan first,9.8,experiments/buzz-weights/plan.md,9fea8879640d,theories/failed/buzz-weights.md,32e2fd1e56c6,0,0
+theories/failed/calf-contact.md,failed,Waland2,0,plan first,26.1,experiments/calf-contact-plan.md,9338790f3b06,theories/failed/calf-contact.md,ed4bbfed90bf,0,0
+theories/failed/calf-sonar.md,failed,Waland2,0,plan first,21.1,experiments/calf-sonar-plan.md,128ed763e0b1,theories/failed/calf-sonar.md,0ff73130a635,0,0
+theories/failed/calling-listener.md,failed,weals-theater,1,plan first,5.7,experiments/calling-listener-plan.md,f01e5fc65ec5,theories/failed/calling-listener.md,20bb361cf3a3,0,0
+theories/failed/calling-together.md,failed,whiterabbit74,1,same commit,0.0,experiments/calling-together/plan.md,39cc7ba31fd5,experiments/calling-together/plan-output.txt,39cc7ba31fd5,0,0
+theories/failed/clan-depth.md,failed,Wal2,0,plan first,37.8,experiments/clan-depth-plan.md,aa4750393119,theories/failed/clan-depth.md,d70ea4e6bca7,0,0
+theories/failed/clan-pause.md,failed,Waland2,0,plan first,18.2,experiments/clan-pause-plan.md,224ddb0dc88a,theories/failed/clan-pause.md,76d47fa97169,6,0
+theories/failed/click-brake.md,failed,SergeyRolich,0,plan first,3.3,experiments/click-brake-plan.md,0e3d1c7a6e07,theories/failed/click-brake.md,7aaca93987ef,0,0
+theories/failed/closing-range.md,failed,vezmenov,0,plan first,4.8,experiments/closing-range-plan.md,49cf2c2209bf,theories/failed/closing-range.md,f5ad520452bd,0,0
+theories/failed/coda-1110.md,failed,Theater of Whales,1,plan first,12.9,experiments/buzz-opposite-plan.md,86d6af4bb2a9,theories/failed/coda-1110.md,ff76c01501c6,0,0
+theories/failed/coda-1134.md,failed,Theater of Whales,1,plan first,8.9,experiments/gap-order-plan.md,7753b827774d,theories/failed/coda-1134.md,1ba18d6bbc49,0,0
+theories/failed/coda-1146.md,failed,Theater of Whales,1,plan first,39.4,experiments/bank-load-plan.md,3698abc49995,theories/failed/coda-1146.md,84ccebe33edd,0,0
+theories/failed/coda-1147.md,failed,Theater of Whales,1,plan first,17.4,experiments/gap-fragmentation-plan.md,ba15f12e94f5,theories/failed/coda-1147.md,3876e9ab9af4,0,0
+theories/failed/coda-1189.md,failed,Theater of Whales,1,plan first,7.6,experiments/turn-after-gap-plan.md,f0dccc89d126,theories/failed/coda-1189.md,fbb7a8f59d26,0,0
+theories/failed/coda-1191.md,failed,Theater of Whales,0,plan first,6.1,experiments/pace-band-return-plan.md,533ffb315d28,theories/failed/coda-1191.md,7cac63d0027d,0,0
+theories/failed/coda-1202.md,failed,Theater of Whales,1,plan first,10.2,experiments/gap-depth-interaction-plan.md,1d78ecebfd90,theories/failed/coda-1202.md,792f4648a834,0,0
+theories/failed/coda-1219.md,failed,Theater of Whales,1,plan first,8.1,experiments/click-bearing-allocation-plan.md,879c7b5827ac,theories/failed/coda-1219.md,1e55d86cbf11,0,0
+theories/failed/coda-1235.md,failed,Theater of Whales,1,plan first,34.1,experiments/counterturn-into-alignment-plan.md,ca0cb70a5fc2,theories/failed/coda-1235.md,a72746651058,0,0
+theories/failed/coda-hush.md,failed,Claude,1,same commit,0.0,experiments/coda-hush/plan.md,78d7132a21d3,experiments/coda-hush/gate.txt,78d7132a21d3,1,0
+theories/failed/companion-depth.md,failed,katymyk,1,plan first,5.4,experiments/companion-depth/plan.md,df3f01206391,experiments/companion-depth/checks.txt,ec430ff05cc9,0,0
+theories/failed/company-below.md,failed,kateryna-che,1,same commit,0.0,experiments/company-below/plan.md,e9afafc97863,experiments/company-below/plan-output.txt,e9afafc97863,0,0
+theories/failed/cumulative-turn.md,failed,watchmesink,1,outcome file first,12.9,experiments/cumulative-turn-plan.md,34d578c1b170,theories/failed/cumulative-turn.md,5b64beb548ad,1,1
+theories/failed/deep-cadence.md,failed,vezmenov,0,plan first,14.8,experiments/deep-cadence-plan.md,26a7940eb787,theories/failed/deep-cadence.md,477da671ae59,0,0
+theories/failed/delayed-buzz.md,failed,vezmenov,0,plan first,5.0,experiments/delayed-buzz-plan.md,c6b46608e067,theories/failed/delayed-buzz.md,370a86e667c4,1,0
+theories/failed/delayed-motion.md,failed,9yocat-rgb,0,plan first,30.1,experiments/delayed-motion-plan.md,0117407b0307,theories/failed/delayed-motion.md,8baeed1121e5,0,0
+theories/failed/depth-direction.md,failed,alex-karo,1,plan first,9.2,experiments/depth-direction/plan.md,2532bc6d422a,theories/failed/depth-direction.md,0c8fe5fe403c,0,0
+theories/failed/depth-order.md,failed,venglov,1,plan first,673.9,experiments/depth-order-plan.md,31d78a452c84,theories/failed/depth-order.md,1d2e8cad16dd,0,0
+theories/failed/depth-retrace.md,failed,weals-theater,0,plan first,6.7,experiments/depth-retrace-plan.md,9f5fc201eae8,theories/failed/depth-retrace.md,c9b19b606353,0,0
+theories/failed/depth-side.md,failed,weals-theater,0,plan first,3.5,experiments/depth-side-plan.md,23f873b719fd,theories/failed/depth-side.md,7a969778099c,0,0
+theories/failed/depth-spread.md,failed,TeaOwl,0,plan first,5.4,experiments/depth-spread-plan.md,78d5827ae91d,theories/failed/depth-spread.md,5edc845bf6b0,0,0
+theories/failed/depth-surprise.md,failed,Sergey,0,plan first,5.0,experiments/depth-surprise-plan.md,a127d0a27f51,theories/failed/depth-surprise.md,d93e82d8963e,0,0
+theories/failed/depth-trail.md,failed,SergeyRolich,1,plan first,112.1,experiments/depth-trail-plan.md,eea57f173268,theories/failed/depth-trail.md,05e85aee95cf,0,0
+theories/failed/depthband.md,failed,weals-theater,0,plan first,10.5,experiments/depthband-plan.md,4433af98836d,theories/failed/depthband.md,76a3eb59c593,0,0
+theories/failed/depthcurve.md,failed,weals-theater,0,plan first,10.9,experiments/depthcurve-plan.md,1ccc22d06b56,theories/failed/depthcurve.md,8015dd29615d,0,0
+theories/failed/depthflow.md,failed,weals-theater,0,plan first,11.0,experiments/depthflow-plan.md,c204f392387b,theories/failed/depthflow.md,e0652c8c33e3,0,0
+theories/failed/depthreach.md,failed,weals-theater,0,plan first,10.0,experiments/depthreach-plan.md,e5cfebec5860,theories/failed/depthreach.md,ba94c651c003,0,0
+theories/failed/depthsign.md,failed,weals-theater,0,plan first,10.0,experiments/depthsign-plan.md,d9a01e15843b,theories/failed/depthsign.md,df284c957e91,0,0
+theories/failed/descent-command.md,failed,Denis Shiryaev,0,no plan file,,,,,,,
+theories/failed/dialect-turn.md,failed,Waland2,1,plan first,34.9,experiments/dialect-turn-plan.md,1e5c9ffc90e5,theories/failed/dialect-turn.md,ae022d00c242,0,0
+theories/failed/dive-layer.md,failed,9yocat-rgb,1,plan first,18.5,experiments/dive-layer-plan.md,f57c9441853e,theories/failed/dive-layer.md,9d17f6cf06e6,0,0
+theories/failed/donor-switch.md,failed,Sergey,0,plan first,5.4,experiments/donor-switch-plan.md,3e76843bbee9,theories/failed/donor-switch.md,973bd71a42d2,0,0
+theories/failed/double-buzz.md,failed,alitsvin,0,plan first,3.3,experiments/double-buzz-plan.md,eae4e0ab9721,theories/failed/double-buzz.md,147fedf27358,0,0
+theories/failed/duration.md,failed,Sergey,1,no plan file,,,,,,,
+theories/failed/early-count.md,failed,weals-theater,1,plan first,4.4,experiments/early-count-plan.md,e3311cbf9507,theories/failed/early-count.md,4c169663e37a,0,0
+theories/failed/early-travel.md,failed,SergeyRolich,0,plan first,3.2,experiments/early-travel-plan.md,29843a1fcc44,theories/failed/early-travel.md,b89b5ae145c3,0,0
+theories/failed/effort-shift.md,failed,SergeyRolich,0,plan first,3.3,experiments/effort-shift-plan.md,dc8d848485b1,theories/failed/effort-shift.md,32b500ff2d3d,0,0
+theories/failed/effort-transfer.md,failed,IvanMihienko,1,plan first,19.1,experiments/effort-transfer-plan.md,efddeddd07fd,theories/failed/effort-transfer.md,0822213abc96,0,0
+theories/failed/end-decoys.md,failed,TeaOwl,0,plan first,6.2,experiments/end-decoys-plan.md,b4e0c98d65d9,theories/failed/end-decoys.md,539770d47288,0,0
+theories/failed/far-edge.md,failed,SergeyRolich,0,plan first,3.0,experiments/far-edge-plan.md,7caba1530275,theories/failed/far-edge.md,f93ef45feb7f,0,0
+theories/failed/fast-listener.md,failed,vezmenov,0,plan first,6.9,experiments/listener-plan.md,50010eeefe84,theories/failed/fast-listener.md,9628742aa3d9,0,0
+theories/failed/fifth-rank.md,failed,Wal2,1,plan first,19.5,experiments/fifth-rank-plan.md,708d466bc0fa,theories/failed/fifth-rank.md,fbcdef16b737,0,0
+theories/failed/final-buzz.md,failed,oyshoboy,0,plan first,3.0,experiments/final-buzz-plan.md,4c78f380cdde,theories/failed/final-buzz.md,f2d188182091,0,0
+theories/failed/first-down.md,failed,weals-theater,0,plan first,6.3,experiments/first-down-plan.md,d8d810f74614,theories/failed/first-down.md,29305fe9d35a,0,0
+theories/failed/first-gap.md,failed,TeaOwl,0,plan first,10.8,experiments/first-gap-plan.md,3bb0689205f2,theories/failed/first-gap.md,53b5a6d6f764,0,0
+theories/failed/forage-start.md,failed,oyshoboy,0,plan first,2.5,experiments/forage-start/plan.md,3fb7fcc4e2b7,theories/failed/forage-start.md,540e2a8a2553,0,0
+theories/failed/gap-activity.md,failed,Sergey,0,plan first,3.6,experiments/gap-activity-plan.md,47e43cbfed69,theories/failed/gap-activity.md,df011100cad9,0,0
+theories/failed/gap-shrink.md,failed,Sergey,0,plan first,3.1,experiments/gap-shrink-plan.md,59ba4b7b9d77,theories/failed/gap-shrink.md,c1d6b7365424,1,0
+theories/failed/gudbk.md,failed,Artemii Novoselov,1,plan first,0.0,experiments/gudbk-plan.md,4e532d2daed8,theories/failed/gudbk.md,e8a4f8afd094,0,0
+theories/failed/gulf-ascent.md,failed,vezmenov,0,plan first,5.6,experiments/gulf-ascent-plan.md,a2d23947d220,theories/failed/gulf-ascent.md,1bc6bcb5d137,0,0
+theories/failed/gulf-bend.md,failed,Vladislav Lapin,0,plan first,4.5,experiments/gulf-bend-plan.md,fb8499f0d51f,theories/failed/gulf-bend.md,7b9aabf4a336,0,0
+theories/failed/gulf-click-clock.md,failed,vezmenov,0,plan first,5.1,experiments/gulf-click-clock-plan.md,3061964595ec,theories/failed/gulf-click-clock.md,4d2c5ecd258c,0,0
+theories/failed/gulf-turn.md,failed,vezmenov,0,plan first,15.8,experiments/gulf-turn-plan.md,d48379461b2c,theories/failed/gulf-turn.md,160bc9bbd883,0,0
+theories/failed/head-start.md,failed,Vyacheslav Venglovsky,1,same commit,0.0,experiments/head-start/plan.md,d65436678b3b,experiments/head-start/results/plan.txt,d65436678b3b,0,0
+theories/failed/heard-coda-surfacing.md,failed,Vitalii Novokshonov,1,plan first,6.0,experiments/heard-coda-surfacing-plan.md,d24c5410bab9,theories/failed/heard-coda-surfacing.md,096cad501684,0,0
+theories/failed/hydroaxis.md,failed,weals-theater,0,plan first,11.7,experiments/hydroaxis-plan.md,6b9b15cc72dd,theories/failed/hydroaxis.md,fbe981fe8e4b,0,0
+theories/failed/hydrocue.md,failed,weals-theater,0,plan first,11.7,experiments/hydrocue-plan.md,e66ec99e1397,theories/failed/hydrocue.md,f2a2e5972444,0,0
+theories/failed/incoming-rotation.md,failed,Ilya Lubenets,1,plan first,13.3,experiments/incoming/plan.md,86328d0483cb,theories/failed/incoming-rotation.md,c9649d2ebc94,0,0
+theories/failed/intervening.md,failed,Waland2,0,plan first,13.3,experiments/intervening-plan.md,ef130e5e97b8,theories/failed/intervening.md,2de06555b4ae,0,0
+theories/failed/irish-pass.md,failed,vezmenov,0,plan first,13.4,experiments/irish-pass-plan.md,17ed4c3c3a89,theories/failed/irish-pass.md,269db6f8f241,0,0
+theories/failed/last-minute.md,failed,Danikanik,1,plan first,1.5,experiments/last-minute/plan.md,1f011d728622,theories/failed/last-minute.md,b327d00d5446,0,0
+theories/failed/late-dive-marks.md,failed,weals-theater,0,plan first,4.8,experiments/late-dive-marks-plan.md,b1967423b6fb,theories/failed/late-dive-marks.md,4cdc5559464c,0,0
+theories/failed/later-motion.md,failed,TeaOwl,0,plan first,15.8,experiments/later-motion-plan.md,c6ca2a01a918,theories/failed/later-motion.md,f397a9d147b5,2,0
+theories/failed/layer-landing.md,failed,Evgeny Ruban,1,plan first,11.7,experiments/landing/plan.md,9113381aab9d,theories/failed/layer-landing.md,2efbcb458145,0,0
+theories/failed/layer-pass.md,failed,weals-theater,1,plan first,4.0,experiments/layer-pass-plan.md,8de0ef0a60c8,theories/failed/layer-pass.md,7da5876722ab,0,0
+theories/failed/level-pitch.md,failed,SergeyRolich,0,plan first,3.8,experiments/level-pitch-plan.md,2a15a3ca2c1a,theories/failed/level-pitch.md,ac85bed071c4,0,0
+theories/failed/listener-follow.md,failed,dimicorn,0,plan first,1.6,experiments/listener-follow-audit-plan.md,c850228703c8,theories/failed/listener-follow.md,711607d2ba1c,0,0
+theories/failed/local-motion.md,failed,Sergey,0,plan first,3.8,experiments/local-motion-plan.md,71054f184eb4,theories/failed/local-motion.md,1d2f813cbd88,0,0
+theories/failed/long-return.md,failed,Waland2,0,plan first,19.4,experiments/long-return-plan.md,6dae52c7553a,theories/failed/long-return.md,967d5d9ed0b9,0,0
+theories/failed/lull-timing.md,failed,Waland2,0,plan first,18.7,experiments/lull-timing/plan.md,da065c13c6db,theories/failed/lull-timing.md,6d23c161f1f8,5,0
+theories/failed/matched-turn.md,failed,Waland2,0,plan first,16.7,experiments/matched-turn-plan.md,9a41046a4ef5,theories/failed/matched-turn.md,cf952639ca2c,0,0
+theories/failed/measured-companion.md,failed,vezmenov,0,plan first,5.5,experiments/measured-companion-plan.md,24de665156a3,theories/failed/measured-companion.md,a662c72159e7,0,0
+theories/failed/mid-buzz.md,failed,TeaOwl,0,plan first,15.6,experiments/mid-buzz-plan.md,66daa2b9973a,theories/failed/mid-buzz.md,a1c1e4d0d6fd,0,0
+theories/failed/missed-search-beat.md,failed,Taras Khakhulin,1,same commit,0.0,experiments/missed-search-beat-plan.md,6ca375db024a,theories/failed/missed-search-beat.md,6ca375db024a,0,0
+theories/failed/motion-links.md,failed,weals-theater,0,plan first,5.2,experiments/motion-links-plan.md,313e317260de,theories/failed/motion-links.md,fae1897bd64c,0,0
+theories/failed/newborn-contact.md,failed,vezmenov,0,plan first,5.2,experiments/newborn-contact-plan.md,32ab8333fdf4,theories/failed/newborn-contact.md,0073e3416b42,0,0
+theories/failed/next-click.md,failed,lazarevtill,0,plan first,32.5,experiments/next-click-plan.md,8a23345ae589,theories/failed/next-click.md,42b7402b0a93,4,7
+theories/failed/next-dives.md,failed,Vladislav Lapin,0,plan first,4.3,experiments/next-dives-plan.md,3c7538b9c2fe,theories/failed/next-dives.md,931481db288b,0,0
+theories/failed/offbeat.md,failed,Waland2,0,plan first,11.9,experiments/offbeat-plan.md,c666f1f99a52,theories/failed/offbeat.md,2ad5bc74e4ce,0,0
+theories/failed/one-sonar.md,failed,Andrey Bobrov,1,plan first,1.5,experiments/one-sonar/plan.md,f8517831d3d8,experiments/one-sonar/checks-output.txt,ac325ffeddeb,0,0
+theories/failed/overlap-turn.md,failed,whales2human-contributor,1,plan first,14.0,experiments/overlap-turn-plan.md,3d4eb0c2e149,theories/failed/overlap-turn.md,0e4e48ebd5f3,0,0
+theories/failed/own-return-clock.md,failed,weals-theater,0,plan first,5.5,experiments/own-return-clock-plan.md,0ae63b197ca3,theories/failed/own-return-clock.md,fa28146d9759,0,0
+theories/failed/pace-adjustment.md,failed,Sergey,0,plan first,6.0,experiments/pace-adjustment-plan.md,6311fa7089f4,theories/failed/pace-adjustment.md,2d134af06607,0,0
+theories/failed/pace-transfer.md,failed,Sergey,0,plan first,8.3,experiments/pace-transfer-plan.md,daeb571bdbea,theories/failed/pace-transfer.md,4d83dc90f141,0,0
+theories/failed/pair241-timing.md,failed,Evgeny Ruban,0,plan first,4.7,experiments/pair241/PLAN.md,6384e5717632,theories/failed/pair241-timing.md,3e6a4e2763ed,0,0
+theories/failed/paired-descent-pace.md,failed,Waland2,1,plan first,15.8,experiments/paired-descent-pace/plan.md,49b5827f7488,theories/failed/paired-descent-pace.md,f49eff0d4717,1,1
+theories/failed/paired-posture.md,failed,Vladislav Lapin,0,plan first,4.4,experiments/paired-posture-plan.md,f4fcc4ad8826,theories/failed/paired-posture.md,a758f17fa2d5,0,0
+theories/failed/paired-stay.md,failed,sandbox-agent,1,plan first,5.9,experiments/paired-stay-plan.md,989bbe919832,theories/failed/paired-stay.md,523b7445f2a0,0,0
+theories/failed/paired-swing.md,failed,vezmenov,0,plan first,5.6,experiments/paired-swing-plan.md,006d48903314,theories/failed/paired-swing.md,1e7ae37a13ca,0,0
+theories/failed/partner-strokes.md,failed,Sirius Ivliev,0,same commit,0.0,experiments/matched-rate-plan.md,d0bc2be8a5bc,theories/failed/partner-strokes.md,d0bc2be8a5bc,0,0
+theories/failed/path-buzz.md,failed,9yocat-rgb,0,plan first,30.6,experiments/path-buzz-plan.md,3e0cbb971d07,theories/failed/path-buzz.md,d25d6e90c57a,0,0
+theories/failed/path-rivals.md,failed,weals-theater,0,plan first,6.7,experiments/path-rivals-plan.md,781e6d43bf91,theories/failed/path-rivals.md,3e4bcb38eb5f,0,0
+theories/failed/peak-arrow.md,failed,Sergey,0,plan first,4.9,experiments/peak-arrow-plan.md,a8021d3aab47,theories/failed/peak-arrow.md,4d2d62d4139a,0,0
+theories/failed/peak-order.md,failed,oyshoboy,0,plan first,3.0,experiments/peak-order-plan.md,ccbc05f2f76f,theories/failed/peak-order.md,ca1513259e6d,0,0
+theories/failed/peak-placement.md,failed,axlsane,0,plan first,1.9,experiments/peak-placement-plan.md,b0da00fa2392,theories/failed/peak-placement.md,142b689ac1dd,0,0
+theories/failed/pitch-continuity.md,failed,weals-theater,0,plan first,4.1,experiments/pitch-continuity-plan.md,6c9e003bf6f2,theories/failed/pitch-continuity.md,e6ef210027cb,0,0
+theories/failed/pitch-cycles.md,failed,OpenAI Codex,0,plan first,19.4,experiments/pitch-cycles-plan.md,f611b249fe7c,theories/failed/pitch-cycles.md,867470220c11,0,0
+theories/failed/pitch-delay.md,failed,ildarshidullin-png,0,plan first,9.1,experiments/pitch-delay-plan.md,dbc04d912f3b,theories/failed/pitch-delay.md,b8bafceabd02,0,0
+theories/failed/pitch-labels.md,failed,Waland2,0,plan first,19.1,experiments/pitch-labels-plan.md,432702558248,theories/failed/pitch-labels.md,6e7ee3ce3751,0,0
+theories/failed/pitch-phase.md,failed,9yocat-rgb,0,plan first,30.7,experiments/pitch-phase/plan.md,51aeb6f45d6b,theories/failed/pitch-phase.md,d50aca6533bd,0,0
+theories/failed/pulse-turn-5s.md,failed,khakhulin,0,plan first,14.5,experiments/pulse-turn-5s-plan.md,34d578c1b170,theories/failed/pulse-turn-5s.md,687091b8d665,2,1
+theories/failed/pursuit-rate.md,failed,vezmenov,0,plan first,5.1,experiments/pursuit-rate-plan.md,e474fd628a7b,theories/failed/pursuit-rate.md,2a20b9c04018,3,0
+theories/failed/rank-spacing.md,failed,AndreyBobrov,0,plan first,16.1,experiments/rank-spacing/plan.md,fb475780d9db,theories/failed/rank-spacing.md,81587cf6684c,0,0
+theories/failed/rare-turn.md,failed,sandbox-agent,1,plan first,5.4,experiments/rare-turn-plan.md,17853c0aeff0,theories/failed/rare-turn.md,5a744ddd1c13,0,0
+theories/failed/rate-direction.md,failed,TeaOwl,0,plan first,6.5,experiments/rate-direction-plan.md,0d4d916b4fb7,theories/failed/rate-direction.md,cabf9e2e1a16,0,0
+theories/failed/received-run.md,failed,SergeyRolich,0,plan first,4.7,experiments/received-run-plan.md,4b8217a69c2d,theories/failed/received-run.md,15c00d6d2711,0,0
+theories/failed/recipient-depth-trend.md,failed,SeiOkami,0,plan first,7.9,experiments/recipient-depth-trend-plan.md,acab1e2a23e9,theories/failed/recipient-depth-trend.md,983b67f71c03,0,0
+theories/failed/recipient-pitch.md,failed,weals-theater,0,plan first,3.8,experiments/recipient-pitch-plan.md,29eb62146bf0,theories/failed/recipient-pitch.md,788df587cf45,0,0
+theories/failed/recipient-roll.md,failed,levdikpavel,0,plan first,9.8,experiments/roll-plan.md,5a0f901207c7,theories/failed/recipient-roll.md,f1e42e129205,0,0
+theories/failed/recipient-side.md,failed,Sergey,0,plan first,47.3,experiments/recipient-side-plan.md,b701d75028f9,theories/failed/recipient-side.md,14d2f34ae4c9,0,0
+theories/failed/recipient-turn.md,failed,KarimovDev,1,plan first,8.0,experiments/turn-plan.md,e6983576ad2d,theories/failed/recipient-turn.md,f62607002148,0,0
+theories/failed/reciprocal-clocks.md,failed,zelibobi4,1,plan first,6.1,experiments/reciprocal-clocks-plan.md,04bb70865f4d,theories/failed/reciprocal-clocks.md,3e22f4108cd3,0,0
+theories/failed/regular-time.md,failed,vezmenov,0,plan first,4.4,experiments/regular-time-plan.md,ca90a45414b0,theories/failed/regular-time.md,9ed6bf5df1e6,0,0
+theories/failed/repeated-buzz.md,failed,Waland2,0,plan first,16.9,experiments/repeated-buzz-plan.md,adcd2e50941a,theories/failed/repeated-buzz.md,bbf1bafa36c6,0,0
+theories/failed/restart-repeat.md,failed,zelibobi4,0,plan first,4.8,experiments/restart-repeat-plan.md,24501b29dc1d,theories/failed/restart-repeat.md,e754ae190c20,0,0
+theories/failed/resurfacing.md,failed,weals-theater,0,plan first,6.5,experiments/resurfacing-plan.md,938cad77988c,theories/failed/resurfacing.md,e257c5d8ff06,0,0
+theories/failed/rhythm-disruption.md,failed,felixjkee,1,plan first,9.4,experiments/rhythm-disruption-plan.md,10daa62375a8,theories/failed/rhythm-disruption.md,f51ccb342e7c,0,0
+theories/failed/righting.md,failed,weals-theater,0,plan first,4.7,experiments/righting-plan.md,1d468001911c,theories/failed/righting.md,a01f91a8cdc2,0,0
+theories/failed/roll-return.md,failed,weals-theater,0,plan first,7.2,experiments/roll-return-plan.md,f2b60b95bc3f,theories/failed/roll-return.md,24842550cbb3,0,0
+theories/failed/same-buzz.md,failed,the-big-clack,0,plan first,3.2,experiments/same-buzz-plan.md,6657087e0076,theories/failed/same-buzz.md,a840f0c35d66,0,0
+theories/failed/same-call.md,failed,gulldan,0,plan first,38.0,experiments/same-call/plan.md,940ceead501e,theories/failed/same-call.md,34d18c258738,0,0
+theories/failed/search-effort.md,failed,Ilya Lubenets,0,plan first,11.5,experiments/search-effort/plan.md,4c587886d8ca,theories/failed/search-effort.md,3af09397a787,1,0
+theories/failed/search-gap.md,failed,Waland2,1,plan first,36.1,experiments/search-gap-plan.md,b4081451a7a6,theories/failed/search-gap.md,e0cc48e81bb1,0,0
+theories/failed/search-level.md,failed,vezmenov,0,plan first,4.8,experiments/search-level-plan.md,a327cc32d9a2,theories/failed/search-level.md,fcd7989f983f,0,0
+theories/failed/search-return.md,failed,Waland2,0,plan first,34.3,experiments/search-return/plan.md,0bb64ff2eae2,theories/failed/search-return.md,301583bd9141,0,0
+theories/failed/search-reversal.md,failed,oyshoboy,0,plan first,5.3,experiments/search-reversal/plan.md,8e69ca92c7e5,theories/failed/search-reversal.md,3c2619747e62,0,0
+theories/failed/search-stroke-change.md,failed,SeiOkami,1,plan first,8.8,experiments/search-stroke-change-plan.md,3602a310746f,theories/failed/search-stroke-change.md,0feba7eb500a,0,0
+theories/failed/search-time.md,failed,Ilya Lubenets,0,plan first,7.8,experiments/search-time-plan.md,bcfa59faea8b,theories/failed/search-time.md,1cf4e3d45ebd,0,0
+theories/failed/second-sensor.md,failed,vezmenov,0,plan first,9.9,experiments/second-sensor-plan.md,9d0470531ef1,theories/failed/second-sensor.md,3da87e65d37d,1,0
+theories/failed/shared-foraging.md,failed,vezmenov,0,plan first,5.4,experiments/shared-foraging-plan.md,00741474c2df,theories/failed/shared-foraging.md,f90d70941948,2,0
+theories/failed/shorter-rest.md,failed,kateryna-che,1,plan first,3.9,experiments/shorter-rest/plan.md,642bd7d5cf45,theories/failed/shorter-rest.md,5260f8b9d169,0,0
+theories/failed/silence-before-leaving.md,failed,kateryna-che,1,same commit,0.0,experiments/deaf-minute/plan.md,3277e1028937,experiments/deaf-minute/plan-output.txt,3277e1028937,0,0
+theories/failed/slow-ascent.md,failed,vezmenov,0,plan first,8.5,experiments/slow-ascent-plan.md,3fcbf9f3d4bc,theories/failed/slow-ascent.md,480aee0db88d,0,0
+theories/failed/sound-travel.md,failed,eugeneasib,0,plan first,0.9,experiments/sound-travel-plan.md,6fa3cd8faf92,theories/failed/sound-travel.md,430692c0e359,0,0
+theories/failed/spanish-bearing.md,failed,vezmenov,0,plan first,6.8,experiments/spanish-bearing-plan.md,6d2a16b6cde7,theories/failed/spanish-bearing.md,9ab4ec290cf4,0,0
+theories/failed/sparring-pull.md,failed,Ilya Lubenets,0,plan first,7.6,experiments/sparring-pull-plan.md,20dc09e41d24,theories/failed/sparring-pull.md,dd0aef8feed4,0,0
+theories/failed/spectral-glide.md,failed,Ilya Lubenets,0,plan first,11.9,experiments/spectral-glide-plan.md,d81f2357bb1c,theories/failed/spectral-glide.md,2bd1d4c1b0e1,0,0
+theories/failed/spectral-order-turn.md,failed,Ilya Lubenets,0,plan first,4.1,experiments/spectral-order-turn-plan.md,f2f946d6ff58,theories/failed/spectral-order-turn.md,12deb073ec2f,0,0
+theories/failed/speed-swing.md,failed,vadym storozhuk,0,plan first,8.9,experiments/speed-swing-plan.md,214b34ad042a,theories/failed/speed-swing.md,65021921b9a6,0,0
+theories/failed/stage-lull.md,failed,Waland2,0,plan first,24.2,experiments/stage-lull-plan.md,418a3ec7d348,theories/failed/stage-lull.md,027faf5ecd67,0,0
+theories/failed/start-stop.md,failed,Claude,0,same commit,0.0,experiments/start-stop/plan.md,6ff2f52a1a8c,experiments/start-stop/development.txt,6ff2f52a1a8c,1,0
+theories/failed/steady-strokes.md,failed,vadym storozhuk,0,plan first,7.8,experiments/steady-strokes-plan.md,f5f621fe283a,theories/failed/steady-strokes.md,aa2aaf69706c,0,0
+theories/failed/steady-target.md,failed,oyshoboy,0,no plan file,,,,,,,
+theories/failed/steering.md,failed,oyshoboy,0,plan first,2.9,experiments/steering/plan.md,c54a71d8aa29,theories/failed/steering.md,a29fabd041e1,0,0
+theories/failed/stop-or-turn-back.md,failed,lemonleks,0,plan first,10.5,experiments/called-off-dives-plan.md,c70c7e4cced6,theories/failed/stop-or-turn-back.md,92d7f6c1061c,0,0
+theories/failed/stroke-break.md,failed,SergeyRolich,0,plan first,3.1,experiments/stroke-break-plan.md,4bc8c316792d,theories/failed/stroke-break.md,9a28b39e19a1,0,0
+theories/failed/stroke-depth-order.md,failed,vadym storozhuk,0,plan first,7.3,experiments/stroke-depth-order/plan.md,8d3b89a66cc8,theories/failed/stroke-depth-order.md,446aaaedd859,0,0
+theories/failed/stroke-dip.md,failed,ildarshidullin-png,0,plan first,8.2,experiments/stroke-dip-plan.md,c1d68caea5f3,theories/failed/stroke-dip.md,dc7ed701d677,0,0
+theories/failed/stroke-effort.md,failed,oyshoboy,0,plan first,1.9,experiments/stroke-effort/plan.md,23d36b790130,theories/failed/stroke-effort.md,92d7d49ce610,0,0
+theories/failed/stroke-matching.md,failed,robikgrin,0,outcome file first,307.6,experiments/stroke-matching-plan.md,297056722273,theories/failed/stroke-matching.md,98c9d39325d2,0,0
+theories/failed/stroke-range.md,failed,oyshoboy,0,plan first,3.4,experiments/stroke-range-plan.md,d151e50113ef,theories/failed/stroke-range.md,6d2e3cd66a3d,0,0
+theories/failed/stroke-reversal.md,failed,noesskeetit,0,plan first,15.5,experiments/stroke-reversal-plan.md,fd2b01c03b22,theories/failed/stroke-reversal.md,7ae5634eee6b,0,0
+theories/failed/stroke-share.md,failed,weals-theater,0,plan first,7.3,experiments/stroke-share-plan.md,d315491cccc3,theories/failed/stroke-share.md,7a639de0e86d,0,0
+theories/failed/stroke-spread.md,failed,vadym storozhuk,0,plan first,6.5,experiments/stroke-spread/plan.md,8eff2cb27ed9,theories/failed/stroke-spread.md,40cf082a4477,0,0
+theories/failed/stroke-stop.md,failed,oyshoboy,0,plan first,2.5,experiments/stroke-stop-plan.md,866c03b67da5,theories/failed/stroke-stop.md,cbdea56535e8,0,0
+theories/failed/stroke-transfer.md,failed,zelibobi4,1,plan first,28.4,experiments/stroke-high-plan.md,c603e1b180b9,theories/failed/stroke-transfer.md,97b339e9c6bd,0,0
+theories/failed/sudden-move.md,failed,sandbox-agent,1,plan first,4.5,experiments/sudden-move-plan.md,1e0006ae64ce,theories/failed/sudden-move.md,2ad29d6fa15a,0,0
+theories/failed/surface-budget.md,failed,weals-theater,0,plan first,4.8,experiments/surface-budget-plan.md,b62749c2c99f,theories/failed/surface-budget.md,b7fc2852b113,0,0
+theories/failed/surface-buzz.md,failed,Waland2,0,plan first,16.8,experiments/surface-buzz-plan.md,e9fd1e6fa8e4,theories/failed/surface-buzz.md,408c91452acc,0,0
+theories/failed/sustained-strokes.md,failed,SeiOkami,1,plan first,8.9,experiments/sustained-strokes-plan.md,0997c5b34d8f,theories/failed/sustained-strokes.md,898b09d52731,0,0
+theories/failed/sweep-lag.md,failed,weals-theater,0,plan first,4.2,experiments/sweep-lag-plan.md,20ee8d698d76,theories/failed/sweep-lag.md,d91ac3359b3e,0,0
+theories/failed/tempo-return.md,failed,Shalimov04,0,plan first,11.1,experiments/tempo-return-plan.md,c993795ac57e,theories/failed/tempo-return.md,aa8c1ac29a7b,0,0
+theories/failed/third-depth.md,failed,weals-theater,1,plan first,4.3,experiments/third-depth-plan.md,56f606ce9227,theories/failed/third-depth.md,ab9ee8608fc6,0,0
+theories/failed/thirty-checks.md,failed,lazarevtill,1,plan first,100.1,experiments/thirty-plan.md,3487b8d00b92,experiments/thirty/calibration/a1.txt,79cf7d2ab47d,1,0
+theories/failed/three-click-pitch.md,failed,PureTuber,0,same commit,0.0,experiments/three-click-pitch-plan.md,b490731e480d,theories/failed/three-click-pitch.md,b490731e480d,0,0
+theories/failed/tilt-mismatch.md,failed,SeiOkami,0,plan first,11.8,experiments/tilt-mismatch/plan.md,8864d3d847e1,theories/failed/tilt-mismatch.md,ba97f08eef3e,0,0
+theories/failed/tilt-side.md,failed,weals-theater,1,plan first,3.9,experiments/tilt-side-plan.md,c1a3810c9757,theories/failed/tilt-side.md,89e58af0b118,0,0
+theories/failed/towards-buzz.md,failed,Claude,1,plan first,3.3,experiments/towards-buzz/plan.md,e4edf59d7f51,theories/failed/towards-buzz.md,c16ddd1c57a3,0,0
+theories/failed/triad-buzz-choice.md,failed,SeiOkami,0,plan first,12.9,experiments/triad-buzz-choice/plan.md,1169271725bc,theories/failed/triad-buzz-choice.md,30f8eb90672f,0,0
+theories/failed/triad-rank.md,failed,weals-theater,0,plan first,4.5,experiments/triad-rank-plan.md,499c0e6e9cee,theories/failed/triad-rank.md,5038e10ebc1d,0,0
+theories/failed/trio-choice.md,failed,TeaOwl,0,plan first,10.6,experiments/trio-choice-plan.md,c40cc251c286,theories/failed/trio-choice.md,a1c04d2e2393,1,0
+theories/failed/trio-effort.md,failed,TeaOwl,0,plan first,5.5,experiments/trio-effort-plan.md,bb3f4f12e14d,theories/failed/trio-effort.md,4d9e52aa7c25,0,0
+theories/failed/turn-reversal.md,failed,SeiOkami,0,plan first,8.6,experiments/turn-reversal-plan.md,d49aea7c9fb1,theories/failed/turn-reversal.md,121888b242b3,0,0
+theories/failed/turn-sign.md,failed,weals-theater,0,plan first,8.9,experiments/turn-sign-plan.md,0ed8d19bc79c,theories/failed/turn-sign.md,387a61d07b0c,0,0
+theories/failed/turn-timing.md,failed,Dima Karimov,1,plan first,9.9,experiments/turn-timing-plan.md,fbeed0373eb7,theories/failed/turn-timing.md,8f1e6e488b3e,1,0
+theories/failed/turn-window.md,failed,vezmenov,0,plan first,12.8,experiments/turn-window-plan.md,d46d8f730437,theories/failed/turn-window.md,517d798ec26e,2,0
+theories/failed/upper-smooth.md,failed,weals-theater,0,plan first,4.1,experiments/upper-smooth-plan.md,7c4a914b5996,theories/failed/upper-smooth.md,c8096f04a351,0,0
+theories/failed/vertical-pace.md,failed,weals-theater,1,plan first,16.5,experiments/vertical-pace-plan.md,ccb717e39515,theories/failed/vertical-pace.md,05e202e12cd7,0,0
+theories/failed/voice-quorum.md,failed,Sirius Ivliev,0,same commit,0.0,experiments/voice-quorum-plan.md,3892684dae1c,theories/failed/voice-quorum.md,3892684dae1c,0,0
+theories/failed/vowel-move.md,failed,sandbox-agent,1,plan first,5.5,experiments/vowel-move-plan.md,864df4ddb29a,theories/failed/vowel-move.md,a7acd5042cd9,0,0
+theories/failed/within-pursuit.md,failed,weals-theater,0,plan first,6.5,experiments/within-pursuit-plan.md,30bf107f9ae2,theories/failed/within-pursuit.md,cb6ce30d9d2c,0,0
+theories/failed/young-depth.md,failed,Waland2,0,plan first,29.3,experiments/young-depth-plan.md,2c869569615a,theories/failed/young-depth.md,c09c07a6cab1,1,0

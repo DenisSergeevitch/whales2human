@@ -1,0 +1,66 @@
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+each filter: links blocks incompatible-blocks lost, then 7s adjacencies
+sw078a sw078b no clock 0
+sw078a sw078c candidates and decoys 9 0 0
+external clock passed unavailable 0 4
+base all 9 4 1 1 adj 00/01/10/11 2 0 1 1
+unique all 4 2 0 0 adj 00/01/10/11 2 0 0 0
+strict all 4 2 0 0 adj 00/01/10/11 2 0 0 0
+external all 0 0 0 0 adj 00/01/10/11 0 0 0 0
+sw078b sw078c no clock 4
+sw090a sw090b candidates and decoys 179 0 0
+external clock passed unavailable 145 0
+base all 176 20 5 33 adj 00/01/10/11 73 3 3 52
+base FORK-nonfocal 154 18 5 33 adj 00/01/10/11 61 3 3 44
+unique all 150 20 5 28 adj 00/01/10/11 59 1 0 39
+unique FORK-nonfocal 133 18 5 28 adj 00/01/10/11 50 1 0 36
+strict all 145 20 5 26 adj 00/01/10/11 59 1 0 33
+  FORK bout, PINCHY bout, n, lost, (FORK,PINCHY):counts 3 6 16 7 [((3, 1), 1), ((3, 2), 2), ((3, 4), 3), ((4, 1), 4), ((4, 3), 6)]
+  FORK bout, PINCHY bout, n, lost, (FORK,PINCHY):counts 8 10 20 8 [((3, 3), 5), ((3, 4), 2), ((3, 5), 2), ((4, 3), 10), ((4, 5), 1)]
+  FORK bout, PINCHY bout, n, lost, (FORK,PINCHY):counts 10 12 6 2 [((2, 1), 2), ((2, 2), 2), ((3, 1), 2)]
+  FORK bout, PINCHY bout, n, lost, (FORK,PINCHY):counts 15 17 19 6 [((2, 1), 3), ((2, 2), 7), ((3, 1), 6), ((3, 2), 3)]
+  FORK bout, PINCHY bout, n, lost, (FORK,PINCHY):counts 20 22 12 3 [((2, 1), 3), ((2, 2), 5), ((3, 1), 4)]
+strict FORK-nonfocal 128 18 5 26 adj 00/01/10/11 50 1 0 30
+external all 145 20 5 26 adj 00/01/10/11 59 1 0 33
+external FORK-nonfocal 128 18 5 26 adj 00/01/10/11 50 1 0 30
+sw091a sw091b candidates and decoys 88 1 0
+external clock passed unavailable 38 0
+base all 60 7 0 0 adj 00/01/10/11 24 0 0 25
+unique all 39 7 0 0 adj 00/01/10/11 10 0 0 13
+strict all 38 7 0 0 adj 00/01/10/11 8 0 0 13
+external all 38 7 0 0 adj 00/01/10/11 8 0 0 13
+sw100a sw100b no clock 2
+sw106a sw106b no clock 0
+sw114a sw114b no clock 0
+sw119a sw119b candidates and decoys 77 1 1
+external clock passed unavailable 66 0
+base all 75 8 1 1 adj 00/01/10/11 52 1 0 6
+unique all 72 8 1 1 adj 00/01/10/11 46 1 0 6
+strict all 66 8 0 0 adj 00/01/10/11 45 0 0 2
+external all 66 8 0 0 adj 00/01/10/11 45 0 0 2
+sw133a sw133b candidates and decoys 9 0 0
+external clock passed unavailable 0 6
+base all 9 2 0 0 adj 00/01/10/11 6 0 0 0
+unique all 9 2 0 0 adj 00/01/10/11 6 0 0 0
+strict all 9 2 0 0 adj 00/01/10/11 6 0 0 0
+external all 0 0 0 0 adj 00/01/10/11 0 0 0 0
+opportunities: n earlier entrant both-on-one-tag same-block both-focal agreement
+base all first (11, 0, 0, 0, 0, 0, 0)
+base all back (13, 0, 0, 0, 0, 0, 0)
+base all repeat (458, 50, 55, 42, 42, 29, 41)
+base FORK first (4, 0, 0, 0, 0, 0, 0)
+base FORK back (2, 0, 0, 0, 0, 0, 0)
+base FORK repeat (111, 2, 3, 1, 1, 1, 1)
+base matched first (8, 0, 0, 0, 0, 0, 0)
+base matched back (0, 0, 0, 0, 0, 0, 0)
+base matched repeat (61, 0, 0, 0, 0, 0, 0)
+strict all first (11, 0, 0, 0, 0, 0, 0)
+strict all back (13, 0, 0, 0, 0, 0, 0)
+strict all repeat (458, 36, 37, 21, 21, 15, 21)
+strict FORK first (4, 0, 0, 0, 0, 0, 0)
+strict FORK back (2, 0, 0, 0, 0, 0, 0)
+strict FORK repeat (111, 1, 3, 1, 1, 1, 1)
+strict matched first (8, 0, 0, 0, 0, 0, 0)
+strict matched back (0, 0, 0, 0, 0, 0, 0)
+strict matched repeat (61, 0, 0, 0, 0, 0, 0)

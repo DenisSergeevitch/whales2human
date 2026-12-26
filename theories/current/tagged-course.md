@@ -5,6 +5,8 @@
 
 *Added on 24 December 2026 by @Danikanik ([#2659](https://github.com/DenisSergeevitch/whales2human/pull/2659)).* The clocks of the three dates left out here [have been checked since](https://github.com/DenisSergeevitch/whales2human/pull/2023). With photographs let in as a second kind of check there are four dates on which both whales carried a sound compass. On them [the score](../../experiments/course-sound/README.md) is +.479, with +.338 needed (p .002). This choice of dates was made with the scores of this page known, so it is exploratory, and the answer below stands by the page's own rule. The same pairs with one clock moved by 30 to 180 minutes still give +.23. The text below is unchanged.
 
+*Added on 25 December 2026.* [Two more whales](../../discoveries/tagged-companions-course.md) could be compared with their companions once their tags had a clock. A new planned test held, +.57 with +.44 needed (p .002). The answer of this page on its own four dates is unchanged.
+
 Owner @abarsegov, with a Claude Code agent. Scored once under a [plan](../../experiments/tagged-course/plan.md) written before we opened the files. All dates were used here before for other questions.
 
 ## Test

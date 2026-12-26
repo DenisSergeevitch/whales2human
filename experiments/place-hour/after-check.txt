@@ -1,0 +1,16 @@
+B, Cape Hatteras, any hour, one deployment left out
+  without HAT2017-509                                   66491 pairs,  67 encounters: +0.007, widened -0.059 to +0.143: UNDECIDED
+  without HAT2018-381                                   24920 pairs,  71 encounters: +0.026, widened -0.090 to +0.163: UNDECIDED
+  without HAT2018-501                                   43301 pairs,  59 encounters: -0.009, widened -0.075 to +0.093: NOT THE MAIN CAUSE
+  without HAT2019-378                                   23416 pairs,  46 encounters: -0.004, widened -0.106 to +0.153: UNDECIDED
+A as first scored, two deployments of Jacksonville in 2018 taken for one, and as planned, now corrected in elsewhere.py
+  as scored                                             21475 pairs, 194 encounters: +0.051, widened -0.041 to +0.150: UNDECIDED
+  as planned                                            21559 pairs, 194 encounters: +0.052, widened -0.041 to +0.150: UNDECIDED
+  as planned, no pair in one calendar year              20564 pairs, 192 encounters: +0.058, widened -0.037 to +0.169: UNDECIDED
+  B, no pair in one calendar year                       71060 pairs,  81 encounters: +0.010, widened -0.060 to +0.135: UNDECIDED
+Only days surely of sperm whales (../whale-minutes/days.csv)
+  A, 1285 of 1714 whales                                13210 pairs, 117 encounters: +0.051, widened -0.057 to +0.202: UNDECIDED
+  B, 208 of 484 whales                                  10332 pairs,  42 encounters: +0.097, widened -0.158 to +0.312: UNDECIDED
+Blake Escarpment: whales of other years against whales of one recording, both from the same drawn encounters
+  their share                          +0.018 (-0.090 to +0.125), widened -0.128 to +0.162
+  half of company less the strangers   +0.112 (+0.075 to +0.148), widened +0.063 to +0.161

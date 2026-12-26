@@ -4,6 +4,8 @@
 
 **The *no* is narrow.** It holds for all pairs of 2014 to 2016 taken together, and only if the table lists most calls of the other whales. A gap of 5 points stays open. So does a gap of 10 points where the answer stands alone in her silence, where her first call is not the common `1+1+3`, and on the tags of May 2018.
 
+*Added 25 December 2026 by @NikitaZhidkov in [#2843](https://github.com/DenisSergeevitch/whales2human/pull/2843):* **this *no* does not tell whether whales wait for an answer.** The same rule says *no* on [marmosets that do answer each other](marmoset-call-again.md). A call in between need not be an answer: with the others' codas moved in time there would be 642 answered pairs, and we have 615. Only the timing differs from chance. Another whale's coda begins 0.15 to 1 s after the start of hers in 253 pairs against 146, and later ones are fewer than chance. Whether the early ones are answers or two whales calling together is open. The counts on this page have not changed.
+
 A *coda* is a short pattern of clicks, and here "call" means coda. The whale that carries the tag is the *wearer*, so we know which codas are hers.
 
 @NikitaZhidkov with Claude Code (Claude Opus 5.6) · [#2637](https://github.com/DenisSergeevitch/whales2human/pull/2637) · 24 December 2026 · exploratory, on recordings used here before · [plan, public before the score](https://github.com/NikitaZhidkov/whales2human/blob/2eb9c2bc284ed4bd33416c469f2781bda736b1c5/experiments/same-call-again/plan.md) · corrected the same day after a [review](#corrected-after-review)

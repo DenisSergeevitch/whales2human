@@ -1,0 +1,106 @@
+== noisy.-6.0.txt
+AMAR384.20190301T150618Z snr 15.4 3 dB weaker 0 noise added 1.0 found 0
+AMAR384.20190517T130618Z unmixed 2
+AMAR384.20181129T150618Z snr 13.9 3 dB weaker 0 noise added 1.0 found 1
+AMAR384.20190517T200618Z snr 17.9 3 dB weaker 1 noise added 1.0 found 1
+AMAR384.20181109T010618Z snr 20.6 3 dB weaker 1 noise added 1.1 found 1
+AMAR384.20190406T234618Z snr 15.6 3 dB weaker 1 noise added 1.1 found 1
+AMAR384.20190516T204618Z snr 14.3 3 dB weaker 1 noise added 1.0 found 1
+AMAR384.20190517T034618Z snr 17.4 3 dB weaker 1 noise added 1.0 found 1
+AMAR384.20191031T210618Z snr 13.8 3 dB weaker 0 noise added 1.0 found 0
+AMAR384.20190517T210618Z snr 16.2 3 dB weaker 1 noise added 1.0 found 1
+AMAR384.20191103T020618Z snr 15.0 3 dB weaker 0 noise added 1.0 found 0
+AMAR384.20190925T194618Z snr 13.5 3 dB weaker 0 noise added 1.0 found 1
+AMAR384.20181218T160618Z snr 15.0 3 dB weaker 1 noise added 1.0 found 1
+AMAR384.20190516T220618Z snr 14.4 3 dB weaker 1 noise added 1.0 found 1
+AMAR384.20191029T080618Z snr 13.7 3 dB weaker 0 noise added 1.0 found 0
+AMAR384.20191110T040618Z snr 15.0 3 dB weaker 1 noise added 1.0 found 1
+AMAR384.20191029T170618Z snr 15.8 3 dB weaker 1 noise added 1.0 found 0
+AMAR384.20191102T004618Z snr 14.3 3 dB weaker 2 noise added 1.0 found 2
+AMAR384.20190826T020618Z snr 14.4 3 dB weaker 0 noise added 1.0 found 1
+AMAR384.20191015T130618Z snr 14.1 3 dB weaker 1 noise added 1.0 found 1
+AMAR384.20181205T080618Z unmixed 0
+AMAR384.20191013T170618Z snr 14.8 3 dB weaker 1 noise added 1.0 found 1
+AMAR384.20190925T210618Z snr 13.9 3 dB weaker 0 noise added 1.0 found 1
+AMAR384.20190521T074618Z snr 14.5 3 dB weaker 0 noise added 1.0 found 0
+AMAR384.20190330T100618Z snr 13.4 3 dB weaker 0 noise added 1.0 found 0
+AMAR384.20191014T130618Z snr 14.6 3 dB weaker 1 noise added 1.0 found 1
+== noisy.-6.1.txt
+AMAR384.20190728T114618Z snr 16.1 3 dB weaker 0 noise added 1.1 found 0
+AMAR384.20190516T230618Z snr 14.6 3 dB weaker 1 noise added 1.0 found 1
+AMAR384.20190521T104618Z snr 13.8 3 dB weaker 0 noise added 1.0 found 0
+AMAR384.20190219T080618Z snr 13.4 3 dB weaker 0 noise added 1.0 found 0
+AMAR384.20190517T204618Z snr 15.1 3 dB weaker 1 noise added 1.0 found 1
+AMAR384.20191029T150618Z snr 15.7 3 dB weaker 0 noise added 1.0 found 1
+AMAR384.20191029T124618Z snr 14.1 3 dB weaker 1 noise added 1.0 found 1
+AMAR384.20191029T134618Z snr 13.9 3 dB weaker 0 noise added 1.0 found 1
+AMAR384.20190209T030618Z snr 13.7 3 dB weaker 0 noise added 1.0 found 1
+AMAR384.20191029T144618Z snr 14.1 3 dB weaker 0 noise added 1.0 found 2
+AMAR384.20190925T174618Z snr 14.2 3 dB weaker 1 noise added 1.0 found 1
+AMAR384.20191029T130618Z snr 14.1 3 dB weaker 1 noise added 1.0 found 1
+AMAR384.20181120T094618Z unmixed 0
+AMAR384.20191104T024618Z snr 16.6 3 dB weaker 1 noise added 1.0 found 1
+AMAR384.20181218T134618Z snr 16.7 3 dB weaker 2 noise added 1.0 found 1
+AMAR384.20190925T180618Z unmixed 2
+AMAR384.20191029T180618Z snr 14.0 3 dB weaker 1 noise added 1.0 found 1
+AMAR384.20190406T174618Z snr 13.9 3 dB weaker 0 noise added 1.0 found 1
+AMAR384.20190407T094618Z snr 13.3 3 dB weaker 0 noise added 1.0 found 0
+AMAR384.20190517T180618Z snr 14.3 3 dB weaker 1 noise added 1.0 found 1
+AMAR384.20190517T094618Z unmixed 2
+AMAR384.20190406T170618Z snr 14.1 3 dB weaker 1 noise added 1.0 found 1
+AMAR384.20181219T040618Z snr 14.5 3 dB weaker 0 noise added 1.0 found 0
+AMAR384.20190507T070618Z snr 14.7 3 dB weaker 1 noise added 1.1 found 1
+AMAR384.20191029T120618Z snr 15.2 3 dB weaker 1 noise added 1.0 found 1
+== noisy.0.0.txt
+AMAR384.20190301T150618Z snr 15.4 3 dB weaker 0 noise added 3.1 found 0
+AMAR384.20190517T130618Z unmixed 2
+AMAR384.20181129T150618Z snr 13.9 3 dB weaker 0 noise added 3.1 found 0
+AMAR384.20190517T200618Z snr 17.9 3 dB weaker 1 noise added 3.1 found 1
+AMAR384.20181109T010618Z snr 20.6 3 dB weaker 1 noise added 3.3 found 1
+AMAR384.20190406T234618Z snr 15.6 3 dB weaker 1 noise added 3.2 found 1
+AMAR384.20190516T204618Z snr 14.3 3 dB weaker 1 noise added 3.1 found 1
+AMAR384.20190517T034618Z snr 17.4 3 dB weaker 1 noise added 3.1 found 1
+AMAR384.20191031T210618Z snr 13.8 3 dB weaker 0 noise added 3.0 found 0
+AMAR384.20190517T210618Z snr 16.2 3 dB weaker 1 noise added 3.1 found 1
+AMAR384.20191103T020618Z snr 15.0 3 dB weaker 0 noise added 3.0 found 0
+AMAR384.20190925T194618Z snr 13.5 3 dB weaker 0 noise added 3.1 found 0
+AMAR384.20181218T160618Z snr 15.0 3 dB weaker 1 noise added 3.0 found 2
+AMAR384.20190516T220618Z snr 14.4 3 dB weaker 1 noise added 3.1 found 1
+AMAR384.20191029T080618Z snr 13.7 3 dB weaker 0 noise added 3.1 found 0
+AMAR384.20191110T040618Z snr 15.0 3 dB weaker 1 noise added 3.1 found 1
+AMAR384.20191029T170618Z snr 15.8 3 dB weaker 1 noise added 3.1 found 1
+AMAR384.20191102T004618Z snr 14.3 3 dB weaker 2 noise added 3.1 found 0
+AMAR384.20190826T020618Z snr 14.4 3 dB weaker 0 noise added 3.1 found 0
+AMAR384.20191015T130618Z snr 14.1 3 dB weaker 1 noise added 3.1 found 1
+AMAR384.20181205T080618Z unmixed 0
+AMAR384.20191013T170618Z snr 14.8 3 dB weaker 1 noise added 3.1 found 1
+AMAR384.20190925T210618Z snr 13.9 3 dB weaker 0 noise added 3.1 found 0
+AMAR384.20190521T074618Z snr 14.5 3 dB weaker 0 noise added 3.0 found 0
+AMAR384.20190330T100618Z snr 13.4 3 dB weaker 0 noise added 3.1 found 0
+AMAR384.20191014T130618Z snr 14.6 3 dB weaker 1 noise added 3.0 found 1
+== noisy.0.1.txt
+AMAR384.20190728T114618Z snr 16.1 3 dB weaker 0 noise added 3.2 found 0
+AMAR384.20190516T230618Z snr 14.6 3 dB weaker 1 noise added 3.1 found 1
+AMAR384.20190521T104618Z snr 13.8 3 dB weaker 0 noise added 3.0 found 0
+AMAR384.20190219T080618Z snr 13.4 3 dB weaker 0 noise added 3.2 found 0
+AMAR384.20190517T204618Z snr 15.1 3 dB weaker 1 noise added 3.1 found 1
+AMAR384.20191029T150618Z snr 15.7 3 dB weaker 0 noise added 3.1 found 0
+AMAR384.20191029T124618Z snr 14.1 3 dB weaker 1 noise added 3.1 found 0
+AMAR384.20191029T134618Z snr 13.9 3 dB weaker 0 noise added 3.1 found 0
+AMAR384.20190209T030618Z snr 13.7 3 dB weaker 0 noise added 3.1 found 0
+AMAR384.20191029T144618Z snr 14.1 3 dB weaker 0 noise added 3.1 found 0
+AMAR384.20190925T174618Z snr 14.2 3 dB weaker 1 noise added 3.1 found 0
+AMAR384.20191029T130618Z snr 14.1 3 dB weaker 1 noise added 3.1 found 1
+AMAR384.20181120T094618Z unmixed 0
+AMAR384.20191104T024618Z snr 16.6 3 dB weaker 1 noise added 3.1 found 1
+AMAR384.20181218T134618Z snr 16.7 3 dB weaker 2 noise added 3.2 found 1
+AMAR384.20190925T180618Z unmixed 2
+AMAR384.20191029T180618Z snr 14.0 3 dB weaker 1 noise added 3.1 found 1
+AMAR384.20190406T174618Z snr 13.9 3 dB weaker 0 noise added 3.1 found 0
+AMAR384.20190407T094618Z snr 13.3 3 dB weaker 0 noise added 3.0 found 0
+AMAR384.20190517T180618Z snr 14.3 3 dB weaker 1 noise added 3.1 found 1
+AMAR384.20190517T094618Z unmixed 2
+AMAR384.20190406T170618Z snr 14.1 3 dB weaker 1 noise added 3.1 found 1
+AMAR384.20181219T040618Z snr 14.5 3 dB weaker 0 noise added 3.0 found 0
+AMAR384.20190507T070618Z snr 14.7 3 dB weaker 1 noise added 3.2 found 0
+AMAR384.20191029T120618Z snr 15.2 3 dB weaker 1 noise added 3.1 found 1

@@ -1,0 +1,14 @@
+sw21_215a: silent 135 s, then 37 clicks in 14 s
+sw21_215b: silent 129 s, then 39 clicks in 21 s
+the two dives end 0.4 s apart. Closing clicks of a with one of b within 20 ms: 36 of 37, of b with one of a: 36 of 39
+the ten minutes before the silence: 8% of a's clicks. The closing clicks laid 200 to 900 s earlier: 8%, at most 22%
+
+published  as is   86 | planned 1.089 (1.001-1.185), p high 0.0161 | planned, dates with buzzes 1.347 (1.140-1.592), p high 0.0001 | start 1.106 (1.003-1.219), p low 0.978 high 0.022 | end 1.069 (0.972-1.177), p low 0.940 high 0.060
+published  moved   86 | planned 1.019 (0.942-1.101), p high 0.2592 | planned, dates with buzzes 1.102 (0.962-1.263), p high 0.0655 | start 1.025 (0.941-1.117), p low 0.777 high 0.223 | end 0.997 (0.915-1.087), p low 0.553 high 0.447
+published  sixty   83 | planned 1.009 (0.934-1.090), p high 0.3443 | planned, dates with buzzes 1.075 (0.943-1.226), p high 0.1203 | start 1.012 (0.928-1.103), p low 0.679 high 0.321 | end 0.978 (0.895-1.069), p low 0.389 high 0.611
+T-1229     as is   84 | planned 1.107 (1.018-1.205), p high 0.0054 | planned, dates with buzzes 1.384 (1.175-1.630), p high 0.0001 | start 1.127 (1.021-1.244), p low 0.988 high 0.012 | end 1.082 (0.982-1.192), p low 0.963 high 0.038
+T-1229     moved   84 | planned 1.036 (0.958-1.120), p high 0.1477 | planned, dates with buzzes 1.132 (0.992-1.292), p high 0.0259 | start 1.045 (0.958-1.140), p low 0.881 high 0.119 | end 1.010 (0.925-1.102), p low 0.660 high 0.340
+T-1229     sixty   81 | planned 1.023 (0.947-1.104), p high 0.2277 | planned, dates with buzzes 1.094 (0.962-1.243), p high 0.0735 | start 1.027 (0.941-1.122), p low 0.786 high 0.214 | end 0.987 (0.902-1.079), p low 0.461 high 0.539
+passes     as is  100 | planned 1.114 (1.024-1.211), p high 0.0035 | planned, dates with buzzes 1.384 (1.175-1.630), p high 0.0001 | start 1.143 (1.037-1.260), p low 0.994 high 0.006 | end 1.096 (0.996-1.206), p low 0.978 high 0.022
+passes     moved  100 | planned 1.042 (0.964-1.126), p high 0.1161 | planned, dates with buzzes 1.132 (0.992-1.292), p high 0.0259 | start 1.059 (0.972-1.154), p low 0.936 high 0.064 | end 1.022 (0.938-1.115), p low 0.758 high 0.242
+passes     sixty   97 | planned 1.028 (0.953-1.110), p high 0.1867 | planned, dates with buzzes 1.094 (0.962-1.243), p high 0.0735 | start 1.042 (0.955-1.136), p low 0.869 high 0.132 | end 0.999 (0.914-1.091), p low 0.570 high 0.430

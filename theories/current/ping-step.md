@@ -87,6 +87,8 @@ None of them changes the verdict, because the first limit is above 11% under eve
 
 ## What would settle it
 
+[T-3040](../failed/ping-restart-risk.md) rechecked the short-pulse recordings using phase-specific eligible time at each pause age. It found 73 forward starts vs 75.32 expected and 64 pre-arrival starts vs 71.40 expected on 11 reused dates. This narrows the evidence for nominal synchrony on the annotated short-pulse sessions. Actual arrival timing and masking remain unresolved.
+
 **First, the times of the codas** that the field team heard during these sessions. Then single codas and single noises of the same loudness, played by the clock to families at the surface. We found no open recording of that kind.
 
 More of the same would help less. The [open files](../../SOURCES.md#s160w-norway-2019-paired-tags) of the 2019 trials hold 27 more sonar sessions on 15 whales, but only minute by minute. With times to 0.1 s they would give roughly 430 more starts, almost twice as many as here. That is still few for a share of 3 to 7%.

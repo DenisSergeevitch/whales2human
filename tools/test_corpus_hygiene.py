@@ -103,7 +103,52 @@ def main() -> None:
         assert d4["unclassified_type_rows"] == 3
         assert d4["bad_or_short_ici_rows"] == 1
 
-        # 5. Fail-closed checks: --verify-sha mismatch, missing file, missing required columns (including TsTo/Whale on S01)
+        # 5. S782M synthetic test: contaminated row, bad date, nclicks > 10, duration mismatch, short ICI, near-duplicate
+        s782m = root / "s782m.csv"
+        s782m.write_text(
+            "loc,nclicks,duration,ICI1,ICI2,date,codacontam\n"
+            "BAL,3,0.400,0.180,0.220,7/31/2004,clean\n"
+            "BAL,3,0.401,0.181,0.220,7/31/2004,clean\n"
+            "HEL,3,0.500,0.180,0.220,7/31/2004,contam\n"
+            "BAL,3,0.400,0.005,0.220,13/45/2004,clean\n"
+            ",11,1.000,0.100,0.100,7/31/2004,clean\n",
+            encoding="utf-8",
+        )
+        r5 = run(["--corpus", "s782m", str(s782m), "--json"])
+        assert r5.returncode == 0, r5.stderr
+        d5 = json.loads(r5.stdout)
+        assert d5["rows"] == 5
+        assert d5["contaminated_rows"] == 1
+        assert d5["missing_loc_rows"] == 1
+        assert d5["bad_date_rows"] == 1
+        assert d5["nclicks_gt_10_rows"] == 1
+        assert d5["bad_or_short_ici_rows"] == 2
+        assert d5["duration_mismatch_rows"] == 1
+        assert d5["near_dup_rows_within_date_loc_nclicks"] == 1
+
+        # 6. S03 synthetic test: bad YYYYMMDD date, ICI hole, short ICI, codadur mismatch, unclassified autovbycoda, near-duplicate
+        s03 = root / "s03.csv"
+        s03.write_text(
+            "codanum,date,codadur,autovbycoda,ICI1,ICI2,ICI3\n"
+            "0,20230215,0.300,a,0.100,0.200,\n"
+            "1,20230215,0.301,?,0.101,0.200,\n"
+            "2,20230230,0.500,i,0.100,0.200,\n"
+            "3,20230216,0.300,a,0.100,,0.200\n"
+            "4,20230216,0.205,a,0.005,0.200,\n",
+            encoding="utf-8",
+        )
+        r6 = run(["--corpus", "s03", str(s03), "--json"])
+        assert r6.returncode == 0, r6.stderr
+        d6 = json.loads(r6.stdout)
+        assert d6["rows"] == 5
+        assert d6["bad_date_rows"] == 1
+        assert d6["ici_hole_rows"] == 1
+        assert d6["bad_or_short_ici_rows"] == 2
+        assert d6["duration_mismatch_rows"] == 1
+        assert d6["unclassified_autovbycoda_rows"] == 1
+        assert d6["near_dup_rows_within_date_nclicks"] == 1
+
+        # 7. Fail-closed checks: --verify-sha mismatch, missing file, missing required columns (including TsTo/Whale on S01)
         r_sha = run(["--corpus", "s19a", str(s19a), "--verify-sha"])
         assert r_sha.returncode == 1 and "SHA-256 mismatch" in r_sha.stderr, r_sha.stderr
 
@@ -114,6 +159,11 @@ def main() -> None:
         bad_cols.write_text("REC,nClicks,ICI1\nsw14_01,2,0.120\n", encoding="utf-8")
         r_col = run(["--corpus", "s01", str(bad_cols)])
         assert r_col.returncode == 1 and "missing required columns" in r_col.stderr and "TsTo" in r_col.stderr and "Whale" in r_col.stderr, r_col.stderr
+
+        bad_s03 = root / "bad_s03.csv"
+        bad_s03.write_text("codanum,date,codadur,ICI1\n0,20230215,0.100,0.100\n", encoding="utf-8")
+        r_s03_col = run(["--corpus", "s03", str(bad_s03)])
+        assert r_s03_col.returncode == 1 and "missing required columns" in r_s03_col.stderr and "autovbycoda" in r_s03_col.stderr, r_s03_col.stderr
 
     print("All check_corpus_hygiene tests passed.")
 

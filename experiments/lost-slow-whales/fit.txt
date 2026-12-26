@@ -1,0 +1,45 @@
+real: likeness hours apart +0.12; even trains a recording, clicks, share of the clicks, length (s)
+    50 to  199 clicks: 1.01   33  0.70   22
+   200 to  399 clicks: 1.33   43  0.44   30
+   400 to  799 clicks: 1.92   73  0.27   51
+   800 to 3000 clicks: 2.26  193  0.18  112
+closest seas: mean distance of the 16 numbers, as a logarithm
+   0.092  {'stray': 0.4, 'lost': 0.1, 'spell': 8}  likeness +0.15
+   0.099  {'stray': 0.2, 'lost': 0.1, 'spell': 8}  likeness +0.14
+   0.111  {'stray': 0.2, 'lost': 0.2, 'spell': 8}  likeness +0.09
+   0.112  {'stray': 0.4, 'lost': 0.1, 'spell': 15}  likeness +0.14
+   0.125  {'shared': 0.7}  likeness +0.21
+   0.125  {'shared': 0.35}  likeness +0.10
+   0.127  {'stray': 0.2, 'lost': 0.2, 'spell': 15}  likeness +0.12
+   0.129  {'stray': 0.6, 'lost': 0.1, 'spell': 15}  likeness +0.15
+   0.132  {'stray': 0.4, 'lost': 0.0, 'spell': 8}  likeness +0.17
+   0.133  {'stray': 0.2, 'lost': 0.1, 'spell': 15}  likeness +0.17
+   0.138  {'stray': 0.6, 'lost': 0.0, 'spell': 15}  likeness +0.15
+   0.141  {'stray': 0.4, 'lost': 0.2, 'spell': 15}  likeness +0.12
+   0.145  {'stray': 0.6, 'lost': 0.0, 'spell': 8}  likeness +0.14
+   0.145  {'stray': 0.6, 'lost': 0.1, 'spell': 8}  likeness +0.13
+   0.146  {'stray': 0.4, 'lost': 0.0, 'spell': 15}  likeness +0.18
+   0.165  {'stray': 0.2, 'lost': 0.2, 'spell': 30}  likeness +0.13
+   0.166  {'stray': 0.4, 'lost': 0.1, 'spell': 30}  likeness +0.13
+   0.169  {'stray': 0.4, 'lost': 0.2, 'spell': 8}  likeness +0.10
+   0.175  {'stray': 0.4, 'lost': 0.2, 'spell': 30}  likeness +0.11
+   0.186  {'stray': 0.4, 'lost': 0.0, 'spell': 30}  likeness +0.18
+   0.187  {'stray': 0.6, 'lost': 0.1, 'spell': 30}  likeness +0.14
+   0.189  {'stray': 0.6, 'lost': 0.0, 'spell': 30}  likeness +0.18
+   0.190  {'stray': 0.2, 'lost': 0.0, 'spell': 8}  likeness +0.19
+   0.195  {'stray': 0.2, 'lost': 0.1, 'spell': 30}  likeness +0.16
+   0.207  {'stray': 0.2, 'lost': 0.0, 'spell': 15}  likeness +0.19
+   0.209  {'stray': 0.6, 'lost': 0.2, 'spell': 15}  likeness +0.10
+   0.234  {'stray': 0.6, 'lost': 0.2, 'spell': 30}  likeness +0.11
+   0.242  {'stray': 0.6, 'lost': 0.2, 'spell': 8}  likeness +0.08
+   0.245  {'stray': 0.2, 'lost': 0.0, 'spell': 30}  likeness +0.19
+{'stray': 0.4, 'lost': 0.1, 'spell': 8}: likeness hours apart +0.15; even trains a recording, clicks, share of the clicks, length (s)
+    50 to  199 clicks: 0.95   34  0.76   20
+   200 to  399 clicks: 1.62   43  0.47   29
+   400 to  799 clicks: 1.81   74  0.30   55
+   800 to 3000 clicks: 1.52  178  0.21  109
+{'stray': 0.2, 'lost': 0.1, 'spell': 8}: likeness hours apart +0.14; even trains a recording, clicks, share of the clicks, length (s)
+    50 to  199 clicks: 1.22   37  0.76   22
+   200 to  399 clicks: 1.92   43  0.49   29
+   400 to  799 clicks: 2.25   71  0.30   51
+   800 to 3000 clicks: 1.98  179  0.20  109

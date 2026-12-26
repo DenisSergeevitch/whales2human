@@ -574,6 +574,101 @@ def cmd_audit(root: Path, pr_num: int, base: str | None) -> int:
     return 0
 
 
+def _scan_table_lines(label: str, lines: list[str], expected_cols: int, line_offset: int = 0) -> tuple[int, list[str]]:
+    """Validate every pipe block and data row in lines against expected_cols."""
+    errors: list[str] = []
+    data_rows = 0
+    valid_tables = 0
+    idx = 0
+    while idx < len(lines):
+        if not lines[idx].strip().startswith("|"):
+            idx += 1
+            continue
+        b_start = idx
+        while idx < len(lines) and lines[idx].strip().startswith("|"):
+            idx += 1
+        b_end = idx
+        has_hdr = (
+            b_end - b_start >= 2
+            and len(split_markdown_row(lines[b_start])) == expected_cols
+            and is_gfm_separator(lines[b_start + 1], expected_cols)
+        )
+        if not has_hdr:
+            for ridx in range(b_start, b_end):
+                cols = split_markdown_row(lines[ridx])
+                if len(cols) != expected_cols:
+                    errors.append(f"{label}: line {line_offset + ridx + 1} has {len(cols)} columns (expected {expected_cols})")
+                errors.append(
+                    f"{label}: line {line_offset + ridx + 1} row is detached from the table "
+                    f"(block has no {expected_cols}-column GFM header/separator)"
+                )
+        else:
+            valid_tables += 1
+            for ridx in range(b_start + 2, b_end):
+                data_rows += 1
+                cols = split_markdown_row(lines[ridx])
+                if len(cols) != expected_cols:
+                    errors.append(f"{label}: line {line_offset + ridx + 1} has {len(cols)} columns (expected {expected_cols})")
+    if valid_tables == 0:
+        errors.append(f"{label}: no valid {expected_cols}-column GFM table (header + separator) found")
+    return data_rows, errors
+
+
+def cmd_check_tables(root: Path, only: str | None = None) -> int:
+    """Read-only repo-wide GFM table audit across all 5 shared ledger and index files."""
+    checks: list[tuple[str, str, int]] = [
+        ("discoveries/README.md", "full", 4),
+        ("theories/current/README.md", "full", 2),
+        ("theories/failed/README.md", "full", 3),
+        ("LOG.md", "open_tracks", 4),
+        ("LOG.md", "contributions", 8),
+        ("SOURCES.md", "use_log", 4),
+    ]
+    selected = [c for c in checks if not only or only in c[0] or only in c[1]]
+    if not selected:
+        print(f"TABLES FAIL: no shared tables match --only {only!r}", file=sys.stderr)
+        return 2
+
+    errors: list[str] = []
+    total_rows = 0
+    for rel, section, exp_cols in selected:
+        p = root / rel
+        if not p.exists():
+            errors.append(f"{rel}: file missing")
+            continue
+        txt = p.read_text(encoding="utf-8")
+        all_lines = txt.splitlines()
+        if section == "full":
+            n_rows, errs = _scan_table_lines(rel, all_lines, exp_cols, 0)
+        elif section == "open_tracks":
+            oi = next((i for i, ln in enumerate(all_lines) if ln.startswith("## Open tracks")), None)
+            li = next((i for i, ln in enumerate(all_lines) if ln.startswith("## Launch") or ln.startswith("## Contributions")), len(all_lines))
+            if oi is None:
+                errors.append("LOG.md: missing '## Open tracks' heading")
+                continue
+            n_rows, errs = _scan_table_lines("LOG.md (Open tracks)", all_lines[oi:li], exp_cols, oi)
+        elif section == "contributions":
+            ci = next((i for i, ln in enumerate(all_lines) if ln.startswith("## Contributions")), None)
+            if ci is None:
+                errors.append("LOG.md: missing '## Contributions' heading")
+                continue
+            n_rows, errs = _scan_table_lines("LOG.md (Contributions)", all_lines[ci:], exp_cols, ci)
+        elif section == "use_log":
+            ov = next((i for i, ln in enumerate(all_lines) if ln.startswith("## Which recordings overlap")), len(all_lines))
+            n_rows, errs = _scan_table_lines("SOURCES.md (Use log)", all_lines[:ov], exp_cols, 0)
+        else:
+            continue
+        total_rows += n_rows
+        errors.extend(errs)
+
+    if errors:
+        for err in errors:
+            print(f"TABLES FAIL: {err}", file=sys.stderr)
+        return 1
+    print(f"TABLES PASS: {len(selected)} shared table(s) ({total_rows} data rows) valid and contiguous.")
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Per-PR ledger fragment pilot, PR audit, and read-only conflict preflight.")
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
@@ -592,7 +687,10 @@ def main() -> int:
 
     p_aud = sub.add_parser("audit", help="Read-only PR hygiene check for ledger rows, column counts, placement, and local links.")
     p_aud.add_argument("--pr", type=int, required=True, help="Pull request number to audit.")
-    p_aud.add_argument("--base", default=None, help="Optional base ref to check branch Markdown links and failed-index columns.")
+    p_aud.add_argument("--base", default=None, help="Optional base ref to check branch Markdown links and index tables.")
+
+    p_tbl = sub.add_parser("check-tables", help="Read-only repo-wide GFM table audit across all 5 shared ledger/index files.")
+    p_tbl.add_argument("--only", default=None, help="Optional substring filter on filename or section name.")
 
     args = parser.parse_args()
     root = args.root.resolve()
@@ -606,6 +704,8 @@ def main() -> int:
         return cmd_preflight(root, args.base, args.head, args.prior_head)
     if args.cmd == "audit":
         return cmd_audit(root, args.pr, args.base)
+    if args.cmd == "check-tables":
+        return cmd_check_tables(root, args.only)
     return 2
 
 

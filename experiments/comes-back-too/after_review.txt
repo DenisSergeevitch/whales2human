@@ -1,0 +1,70 @@
+===== A. sources read in the order of the program (DBUAC last), the planned score
+rows by source {'dbuac': 2067, 'filipa': 186, 'ines clara': 73, 'none': 897, 'other': 181, 'quaresma': 360, 'steiner': 2429}
+days: whale-days 196, first dates 97, near 0.332, far 0.126, near minus far +0.206 (+0.118 to +0.333), names exchanged +0.006, p 0.0002, near minus twice far +0.080 (-0.028 to +0.253)
+   beyond own rate: near +0.280, far +0.080, difference +0.199 (+0.096 to +0.339)
+   only when A is 8 km or more from its first place: whale-days 151, dates 82, near 0.338, far 0.147, difference +0.192 (+0.095 to +0.334)
+   VERDICT days: yes
+years: whale-days 419, first dates 165, near 0.222, far 0.092, near minus far +0.131 (+0.083 to +0.179), names exchanged +0.003, p 0.0002, near minus twice far +0.039 (-0.035 to +0.108)
+   beyond own rate: near +0.248, far +0.122, difference +0.125 (+0.062 to +0.183)
+   only when A is 8 km or more from its first place: whale-days 381, dates 156, near 0.235, far 0.093, difference +0.142 (+0.091 to +0.188)
+   VERDICT years: yes
+--- all figures below in points, ranges 97.5%
+== days
+photographed on the same date (planned): 196 cases, 97 dates, near 33.2, far 12.6, +20.6 (+11.8 to +33.8)
+beyond own rate, no later day dropped: 196 cases, 97 dates, near 25.9, far 7.6, +18.3 (+9.2 to +31.3)
+photographed SIDE BY SIDE again: 196 cases, 97 dates, near 12.9, far 1.7, +11.2 (+5.6 to +20.6)
+days on which both have a place: side by side: 49 cases, 21 dates, near 36.4, far 11.2, +25.2 (+7.4 to +50.6)
+cases in which any near whale comes again 123 , any far whale 72 of 196
+cases in the three largest families 112 of 196 | least difference with one family left out +18.0
+mirror: earlier days with A and a near whale 244 , of them on or after a day on which the two had been near each other 175
+first recorded meeting only, later days: 100 cases, 58 dates, near 24.9, far 8.1, +16.8 (+5.5 to +29.8)
+first recorded meeting only, earlier days: 96 cases, 56 dates, near 19.9, far 10.8, +9.1 (+0.4 to +19.5)
+far whales of the same family as A 100 of 404
+without far whales of the family of A (families use later days too): 143 cases, 75 dates, near 31.0, far 4.9, +26.1 (+15.3 to +37.7)
+== years
+photographed on the same date (planned): 419 cases, 165 dates, near 22.2, far 9.2, +13.1 (+8.3 to +18.0)
+beyond own rate, no later day dropped: 419 cases, 165 dates, near 21.1, far 8.1, +13.0 (+8.2 to +17.9)
+photographed SIDE BY SIDE again: 419 cases, 165 dates, near 7.9, far 2.3, +5.6 (+3.5 to +8.4)
+days on which both have a place: side by side: 130 cases, 56 dates, near 34.3, far 31.2, +3.2 (-5.2 to +12.5)
+cases in which any near whale comes again 294 , any far whale 169 of 419
+cases in the three largest families 175 of 419 | least difference with one family left out +12.2
+mirror: earlier days with A and a near whale 1655 , of them on or after a day on which the two had been near each other 1178
+first recorded meeting only, later days: 278 cases, 116 dates, near 18.2, far 6.6, +11.5 (+5.8 to +18.0)
+first recorded meeting only, earlier days: 276 cases, 123 dates, near 11.2, far 4.8, +6.4 (+2.9 to +10.7)
+far whales of the same family as A 190 of 958
+without far whales of the family of A (families use later days too): 340 cases, 136 dates, near 21.3, far 3.6, +17.7 (+10.7 to +22.8)
+===== B. sources read in the order of the plan (DBUAC second)
+rows by source {'dbuac': 2162, 'filipa': 186, 'ines clara': 72, 'none': 897, 'other': 181, 'quaresma': 266, 'steiner': 2429}
+days: whale-days 204, first dates 100, near 0.345, far 0.129, near minus far +0.216 (+0.129 to +0.347), names exchanged +0.005, p 0.0002, near minus twice far +0.087 (-0.016 to +0.266)
+   beyond own rate: near +0.293, far +0.083, difference +0.209 (+0.111 to +0.353)
+   only when A is 8 km or more from its first place: whale-days 157, dates 84, near 0.345, far 0.150, difference +0.195 (+0.099 to +0.351)
+   VERDICT days: yes
+years: whale-days 430, first dates 170, near 0.222, far 0.092, near minus far +0.130 (+0.082 to +0.179), names exchanged +0.002, p 0.0002, near minus twice far +0.038 (-0.032 to +0.107)
+   beyond own rate: near +0.248, far +0.120, difference +0.128 (+0.067 to +0.189)
+   only when A is 8 km or more from its first place: whale-days 392, dates 161, near 0.233, far 0.093, difference +0.140 (+0.093 to +0.189)
+   VERDICT years: yes
+--- all figures below in points, ranges 97.5%
+== days
+photographed on the same date (planned): 204 cases, 100 dates, near 34.5, far 12.9, +21.6 (+13.2 to +35.1)
+beyond own rate, no later day dropped: 204 cases, 100 dates, near 27.3, far 8.0, +19.3 (+10.5 to +32.8)
+photographed SIDE BY SIDE again: 204 cases, 100 dates, near 12.4, far 1.8, +10.6 (+5.1 to +20.3)
+days on which both have a place: side by side: 53 cases, 22 dates, near 33.9, far 13.0, +20.9 (+0.0 to +48.6)
+cases in which any near whale comes again 131 , any far whale 76 of 204
+cases in the three largest families 118 of 204 | least difference with one family left out +19.1
+mirror: earlier days with A and a near whale 246 , of them on or after a day on which the two had been near each other 177
+first recorded meeting only, later days: 106 cases, 59 dates, near 28.6, far 9.2, +19.4 (+7.6 to +32.7)
+first recorded meeting only, earlier days: 94 cases, 56 dates, near 19.6, far 10.1, +9.5 (+1.1 to +19.7)
+far whales of the same family as A 106 of 419
+without far whales of the family of A (families use later days too): 147 cases, 77 dates, near 32.3, far 4.8, +27.6 (+16.9 to +39.0)
+== years
+photographed on the same date (planned): 430 cases, 170 dates, near 22.2, far 9.2, +13.0 (+8.3 to +17.9)
+beyond own rate, no later day dropped: 430 cases, 170 dates, near 21.0, far 8.1, +12.9 (+8.2 to +17.9)
+photographed SIDE BY SIDE again: 430 cases, 170 dates, near 7.9, far 2.4, +5.5 (+3.5 to +8.3)
+days on which both have a place: side by side: 136 cases, 58 dates, near 34.0, far 31.2, +2.7 (-5.3 to +12.3)
+cases in which any near whale comes again 301 , any far whale 176 of 430
+cases in the three largest families 181 of 430 | least difference with one family left out +12.1
+mirror: earlier days with A and a near whale 1673 , of them on or after a day on which the two had been near each other 1184
+first recorded meeting only, later days: 285 cases, 121 dates, near 18.4, far 6.6, +11.7 (+6.1 to +17.9)
+first recorded meeting only, earlier days: 281 cases, 126 dates, near 11.1, far 4.6, +6.6 (+2.7 to +10.5)
+far whales of the same family as A 196 of 990
+without far whales of the family of A (families use later days too): 345 cases, 140 dates, near 21.3, far 3.6, +17.7 (+11.1 to +22.6)

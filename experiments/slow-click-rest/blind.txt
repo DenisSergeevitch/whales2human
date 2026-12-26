@@ -1,0 +1,8 @@
+test whales read 6: sw05_196a, sw05_199a, sw05_199b, sw05_199c, sw10_147a, sw10_149a
+test deep dives left out: {'not deep': 17, 'no heard climb': 19, 'no next deep dive': 3, 'gap before next deep dive': 0}
+  sw05_196a: case dives 28, with a slow click on the climb 18, next dive fully heard 27, of them marked 17
+  sw05_199a: case dives 22, with a slow click on the climb 1, next dive fully heard 21, of them marked 1
+  sw05_199b: case dives 15, with a slow click on the climb 0, next dive fully heard 15, of them marked 0
+  sw05_199c: case dives 8, with a slow click on the climb 2, next dive fully heard 7, of them marked 2
+  sw10_147a: case dives 14, with a slow click on the climb 10, next dive fully heard 14, of them marked 10
+  sw10_149a: case dives 24, with a slow click on the climb 3, next dive fully heard 23, of them marked 2

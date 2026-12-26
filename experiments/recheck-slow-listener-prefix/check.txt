@@ -1,0 +1,3 @@
+SQL agrees on 922 case rows and 162 week-by-class rows.
+Primary classes: {'certified': 185, 'impossible': 96, 'indeterminate': 330}
+Synthetic threshold, saturation, and cutoff-invariance checks passed.

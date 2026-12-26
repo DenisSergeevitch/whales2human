@@ -1,0 +1,15 @@
+departures 52 on 12 days, 15 with two possible times, 14 on 2015-03-31
+left out: 41 without 5 minutes of tag record before, 36 within 2 minutes of a dive of a tagged whale
+PLANNED: call of a tagged wearer, 5 minutes                 5.5 with a call before,  5.66 expected, p = 0.5135
+ORDER: call only before 5.5, only after 0, one-sided p = 1.0000
+VERDICT: NOT SHOWN + shared state not excluded 
+
+check: 1 minutes                                            0.0 with a call before,  1.68 expected, p = 0.0720
+check: 2 minutes                                            1.0 with a call before,  2.85 expected, p = 0.1115
+check: 10 minutes                                           7.0 with a call before,  8.04 expected, p = 0.3762
+check: calls of any whale                                   6.5 with a call before,  6.89 expected, p = 0.4594
+check: without 2015-03-31                                   3.5 with a call before,  4.15 expected, p = 0.3740
+my choice changed: merged at any possible time (51, 14)     5.5 with a call before,  5.66 expected, p = 0.5126
+my choice changed: random seconds also near tagged dives    5.5 with a call before,  5.35 expected, p = 0.5930
+my choice changed: two possible times drawn apart           5.5 with a call before,  5.95 expected, p = 0.4618
+my choice changed: only dives below 200 m count as down     5.5 with a call before,  6.05 expected, p = 0.4213

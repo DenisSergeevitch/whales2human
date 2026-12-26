@@ -1,0 +1,26 @@
+days 629: 470 with 1 in the list, 159 with NA. A day with 1 has more recordings with a whale than a day with NA in 0.877 of the pairs
+  days with 1 or more such recordings: of the days with 1 0.806, of the days with NA 0.132
+  days with 2 or more such recordings: of the days with 1 0.709, of the days with NA 0.050
+  days with 4 or more such recordings: of the days with 1 0.615, of the days with NA 0.013
+  2015-08: days 13, with 1 13, hours a day with a whale 17.1
+  2015-10: days 31, with 1 26, hours a day with a whale 5.8, on days with NA 0.4
+  2015-11: days 30, with 1 23, hours a day with a whale 4.5, on days with NA 0.0
+  2015-12: days 31, with 1 17, hours a day with a whale 1.2, on days with NA 0.1
+  2016-01: days 31, with 1 19, hours a day with a whale 1.6, on days with NA 0.0
+  2016-02: days 29, with 1 12, hours a day with a whale 0.6, on days with NA 0.0
+  2016-03: days 31, with 1 12, hours a day with a whale 0.5, on days with NA 0.2
+  2016-04: days 30, with 1 14, hours a day with a whale 1.5, on days with NA 0.2
+  2016-05: days 31, with 1 25, hours a day with a whale 6.2, on days with NA 0.7
+  2016-06: days 30, with 1 29, hours a day with a whale 6.1, on days with NA 1.0
+  2016-07: days 31, with 1 31, hours a day with a whale 14.9
+  2016-08: days 31, with 1 31, hours a day with a whale 13.5
+  2016-10: days 31, with 1 31, hours a day with a whale 11.2
+  2016-11: days 30, with 1 29, hours a day with a whale 9.3, on days with NA 2.0
+  2016-12: days 31, with 1 21, hours a day with a whale 2.9, on days with NA 0.0
+  2017-01: days 31, with 1 16, hours a day with a whale 1.1, on days with NA 0.0
+  2017-02: days 28, with 1 17, hours a day with a whale 0.9, on days with NA 0.1
+  2017-03: days 31, with 1 18, hours a day with a whale 0.6, on days with NA 0.0
+  2017-04: days 30, with 1 21, hours a day with a whale 1.7, on days with NA 0.6
+  2017-05: days 31, with 1 30, hours a day with a whale 6.8, on days with NA 1.0
+  2017-06: days 30, with 1 29, hours a day with a whale 10.6, on days with NA 8.0
+  2017-07: days 7, with 1 6, hours a day with a whale 8.0, on days with NA 5.0

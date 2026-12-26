@@ -1,0 +1,37 @@
+Isolated S19A rows >=5 marks: 1948, 100 attempts per row.
+Split seed 2357, shared mark 2358, Gaussian duplicate (SD 0.3 ms) 2359.
+Size per side before sharing. Near adds |start difference| <150 ms.
+Screened adds both pairwise vetoes. Sources count distinct input rows.
+kind       min stage       marked   draws   fraction  sources_with_hit/sources
+split        2 size           916  131537   0.006964  14/1948
+split        2 near           843   35523   0.023731  13/721
+split        2 screened       790   34770   0.022721  13/720
+split        3 size           891   23929   0.037235  14/356
+split        3 near           834   14285   0.058383  13/228
+split        3 screened       782   13706   0.057055  13/227
+shared       2 size           916  131537   0.006964  14/1948
+shared       2 near           860   77403   0.011111  14/1948
+shared       2 screened         0       0         NA  0/0
+shared       3 size           891   23929   0.037235  14/356
+shared       3 near           848   17462   0.048563  14/356
+shared       3 screened         0       0         NA  0/0
+duplicate    2 size           957  194800   0.004913  756/1948
+duplicate    2 near           957  194800   0.004913  756/1948
+duplicate    2 screened         0       0         NA  0/0
+
+Synthetic panels, independent witnesses. A cut is one false pair.
+Below: 1 - (M/116)/.562 < cuts/116, with no truncation.
+Exclude: M > 64, applying perfect specificity even if p_cut > 0.
+cuts p_two p_cut            P(below)       P(exclude 52)
+   0 0.562 0.000        0.4785765566        0.5529919216
+   0 0.562 0.010        0.4785765566        0.5529919216
+   0 0.750 0.000     1-6.6809652e-06     1-2.7223341e-06
+   0 0.750 0.010     1-6.6809652e-06     1-2.7223341e-06
+   0 0.950 0.000      1-4.493758e-35     1-2.9494022e-36
+   0 0.950 0.010      1-4.493758e-35     1-2.9494022e-36
+  52 0.562 0.000        0.5489161627                   0
+  52 0.562 0.010        0.5980372773     1.483644938e-14
+  52 0.750 0.000        0.9996727953                   0
+  52 0.750 0.010        0.9997639649      1.07501159e-07
+  52 0.950 0.000     1-4.5762823e-21                   0
+  52 0.950 0.010     1-2.8020657e-21       0.03102613737

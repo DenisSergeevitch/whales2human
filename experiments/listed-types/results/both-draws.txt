@@ -1,0 +1,6 @@
+switch, reading: numbers, kinds: listed, 40 draws of cuts elsewhere
+mean +0.031, from +0.008 to +0.049, middle nine tenths +0.012 to +0.048
+names: {'named': 149480, 'not in the table': 3560}
+switch, reading: talk, kinds: listed, 40 draws of cuts elsewhere
+mean +0.053, from +0.018 to +0.084, middle nine tenths +0.022 to +0.080
+names: {'named': 149480, 'not in the table': 3560}

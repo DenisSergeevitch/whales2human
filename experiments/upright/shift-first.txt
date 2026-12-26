@@ -1,0 +1,12 @@
+recorder  whales in both | depth, new less published: middle, half within | range: middle, half within
+ble705    733 |    -3 m   33 m |   -1%  10%
+ble508    355 |    -8 m   35 m |   -3%   8%
+ble501    154 |    +8 m   22 m |   +4%   8%
+sav505      8 |    +4 m    7 m |   +2%  13%
+sav509    133 |    -4 m   41 m |   -1%  14%
+sav510      8 |   -18 m   38 m |  -10%  11%
+sav679     36 |   +50 m   80 m |  +20%  29%
+wil379     15 |   +26 m  176 m |  +11%  55%
+wil504     67 |    -7 m   14 m |   -5%   9%
+wil511     13 |   +24 m   47 m |  +17%  25%
+wil532     56 |    -0 m   61 m |   -0%  24%

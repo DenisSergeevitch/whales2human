@@ -1,0 +1,44 @@
+A050
+A076 turned buzzes
+A083 other calls
+A099
+A118 neighbours buzzes
+B002 mean calls
+B056
+B139 drift buzzes
+B214 turned calls
+B356
+B360 other buzzes
+C033 neighbours calls
+C048
+N033 mean buzzes
+
+A050 mean calls
+A076
+A083 drift buzzes
+A099 turned calls
+A118
+B002 other buzzes
+B056 neighbours calls
+B139
+B214 mean buzzes
+B356 drift calls
+B360
+C033 turned buzzes
+C048 other calls
+N033
+
+A050 other buzzes
+A076 neighbours calls
+A083
+A099 mean buzzes
+A118 drift calls
+B002
+B056 turned buzzes
+B139 other calls
+B214
+B356 neighbours buzzes
+B360 mean calls
+C033
+C048 drift buzzes
+N033 turned calls

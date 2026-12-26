@@ -1,0 +1,18 @@
+counts: {'total': 497, 'double': 102, 'span': 155, 'move': 0, 'shallow': 80} used 160
+
+exposure L: logged 160, unlogged 0
+  one arm empty -> natural experiment absent; Cause 'found' not passed
+
+exposure Ls: logged 118, unlogged 42
+  depthB    SMD -0.153
+  vspeedB   SMD +0.025
+  gap       SMD -0.426
+  ownB60    SMD -0.118
+  heardB60  SMD +0.142
+  overlapB  SMD -0.232
+  nclicks   SMD -0.135
+  placebo   SMD -0.165
+  placebo diff -0.077
+  response 28/118 vs 17/42, diff -0.167
+  balance failures (SMD rule only; bootstrap placebo CI not recomputed): ['gap']
+  verdict: assumptions fail -> Cause 'found' not passed

@@ -1,0 +1,56 @@
+1. Counts on the pages
+  T-11             overlap                not found as written: totals -; by date 0/1 0/1 7/14 7/14 1/1 1/1 1/4 1/4 3/4 3/4
+  T-403            size-reply             not found as written: totals -; by date 1/8 2/14 9/12 3/13
+  T-335            caller-acceleration    not found as written: totals 41/159; by date 2/5 1/25 29/88 1/3 5/13 3/24
+  T-500            phase-entry            not found as written: totals 3/70 2/70; by date 0/7 0/7 0/4 0/4 2/40 2/40 0/1 0/1 1/8 0/8 0/2 0/2 0/2 0/2 0/2 0/2 0/2 0/2 0/2 0/2
+  T-325            paired-stay            not found as written: totals -; by date 0/3
+  T-697            rhythm-bend            not found as written: totals 40/520 40/336; by date -
+  T-135            type-switch            not found as written: totals 13/45 48/253; by date -
+  T-565            click-vowel            not found as written: totals 98/956 217/2828; by date -
+  T-446            audience-identity      not found as written: totals 63/83; by date 0/11 14/47 3/6 23/34 42/45 6/8 24/26 24/30
+  T-417            quiet-recruit          not found as written: totals 31/875 44/5153; by date 0/123 0/101
+  T-1493           before-answer          not found as written: totals 11/34; by date 6/10 8/10 1/6 2/6 2/9 1/9 2/7 2/7 0/2 0/2
+  T-225            overlap-repeat         not found as written: totals -; by date 2/2 1/2 9/9 9/9 61/79 60/79 7/9 8/9 49/50 45/50 23/23 23/23
+  T02/backchannel  backchannel            not found as written: totals 36/75 9/18; by date 0/1 1/3 1/1 29/67 2/3 0/2 6/6 5/9 1/1
+  32 of 45 tests have every count on their page as written
+2. Supply for half of the geese's link, tests with cases by date. Exact signs of whole dates, every case alike; 600 studies
+  F05                0%  (best of four in scale.py 6%)
+  T-11               7%  (best of four in scale.py 44%)
+  T-53               0%  (best of four in scale.py 19%)
+  T-420             97%  (best of four in scale.py 98%)
+  T-38              82%  (best of four in scale.py 83%)
+  T-403             56%  (best of four in scale.py 78%)
+  T-51              38%  (best of four in scale.py 68%)
+  T-156             99%  (best of four in scale.py 98%)
+  T-31               0%  (best of four in scale.py 70%)
+  T-335             62%  (best of four in scale.py 74%)
+  T-386             26%  (best of four in scale.py 68%)
+  T-427             65%  (best of four in scale.py 77%)
+  T-500             14%  (best of four in scale.py 40%)
+  T-211              0%  (best of four in scale.py 12%)
+  T-1317           100%  (best of four in scale.py 100%)
+  T-2637           100%  (best of four in scale.py 100%)
+  T-325              0%  (best of four in scale.py 0%)
+  T-33               0%  (best of four in scale.py 28%)
+  T-697            100%  (best of four in scale.py 100%)
+  T-135             23%  (best of four in scale.py 53%)
+  T-73               0%  (best of four in scale.py 0%)
+  T-604             28%  (best of four in scale.py 69%)
+  T-388             19%  (best of four in scale.py 40%)
+  T-302              0%  (best of four in scale.py 4%)
+  T-565            100%  (best of four in scale.py 100%)
+  T-370              0%  (best of four in scale.py 0%)
+  T-446             98%  (best of four in scale.py 99%)
+  T-416              0%  (best of four in scale.py 56%)
+  T-362              0%  (best of four in scale.py 4%)
+  T-16               0%  (best of four in scale.py 0%)
+  T-445             94%  (best of four in scale.py 94%)
+  T-417              0%  (best of four in scale.py 38%)
+  T-426             60%  (best of four in scale.py 71%)
+  T-1801            15%  (best of four in scale.py 40%)
+  T-357              0%  (best of four in scale.py 0%)
+  T-458              0%  (best of four in scale.py 0%)
+  T-1493            29%  (best of four in scale.py 63%)
+  T-225             37%  (best of four in scale.py 71%)
+  T02/backchannel    0%  (best of four in scale.py 25%)
+  enough by this one test: 9 of 39

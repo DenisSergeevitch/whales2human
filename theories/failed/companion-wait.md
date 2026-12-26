@@ -10,7 +10,7 @@ fill the holes in the click lists. *Added 2026-12-22:* four other whales with de
 
 **It need not be the clicks, and these dates cannot tell.** A companion that still clicks hunts on for another 16 minutes (median). A silent one is mostly up
 already or comes up within minutes of the whale. So the timing changes along with the sound. Stays with like timing are too few to separate the two:
-28 pairs, 21 of them from one date, give +0.2 minutes (−2.0 to +1.5).
+28 pairs, 21 of them from one date, give +0.2 minutes (−2.0 to +1.2).
 
 @gulldan with Claude · [#1326](https://github.com/DenisSergeevitch/whales2human/pull/1326)
 · [plan and definitions](../../experiments/companion-wait/plan.md)
@@ -63,20 +63,28 @@ Chosen after the score. We tried dozens of splits, so a low p here proves little
 | all silent, one in step | 30 | 2 min away | +0.8 min | 6 |
 
 The click lists miss some hunts and rests, so we filled in those of ten tags from their depth records. That adds ten stays, three of them over an hour.
+The table uses the original ten depth records before the release correction. The timing-alike row now
+requires both gaps to be on the same side of zero in the random draws too. The
+[review replay](../../experiments/companion-wait/review.md) preserves both readings.
+
 Minutes by which stays are longer (+) or shorter (−), their 95% range and both p:
 
 | Compared | Click lists, as scored | Lists filled in with depth | Depth for both whales, 58 stays |
 | --- | --- | --- | --- |
 | more companions clicking (the plan) | **−1.2** (−2.0 to −0.3), .009 / .018 | **−0.8** (−1.5 to +0.3), .038 / .187 | **+0.3** (−1.5 to +1.6), .76 / .31 |
 | the same, no stay in step | **−0.6** (−1.3 to +0.4), .085 / .58 | **−0.4** (−0.9 to +0.5), .12 / .66 | **+0.2** (−2.5 to +2.7), .83 / .26 |
-| the same, timing alike | **+0.2** (−2.0 to +1.5), .86 / .79 | **0.0** (−2.0 to +2.7), .95 / .83 | 8 pairs of stays by one tag |
+| the same, timing alike | **+0.2** (−2.0 to +1.2), .87 / .79 | **−0.4** (−2.0 to +2.7), .89 / .80 | 8 pairs of stays by one tag |
 | one in step, all stays beside silent companions | **+1.0** (+0.4 to +3.5), .016 / .001 | **+0.8** (−0.2 to +3.3), .19 / .10 | 12 pairs by three tags |
 
 - **With the timing alike nothing can be told.** *Alike* means that in both stays the nearest coming up of a companion was equally far away and on the same side, within five minutes.
   Only 28 of 164 pairs pass, and they disagree: 21 from 2015-03-19 give −1.5 minutes (−4.2 to +1.2), the other seven +1.4 (−1.1 to +3.8). Nor need that companion be the one that clicked.
   Our first version of this row was unfair. All stays 5 to 15 minutes from a companion's gave −0.3 minutes (−1.8 to +0.8), and +0.8 on seven pairs with depth for both whales.
   But there the clicking companion came up *after* the whale in 23 of 27 stays, the silent one in 3 of 23.
-- **Company may make a stay longer. That is not shown either.** The last row fails once the lists are filled in. With three minutes instead of five it fails as scored (p = .17 and .02) and just passes filled in (.050 and .034), with ten nothing is left.
+- **Company may make a stay longer. That is not shown either.** The last row fails once the lists are filled in. With three minutes instead of five it fails as scored (p = .17 and .02).
+  The original filled-in comparison barely passed (.050 and .034). **It fails when pressure ends at release**,
+  both on the original ten tags (.085 and .034) and with sw15_061c added (.069 and .034).
+  [T-2403](../../experiments/off-whale-audit/README.md) used the larger selection, which gives .038 and .032 before trimming.
+  At ten minutes nothing is left.
   Filled in, 11 of the 15 stays over 15 minutes began in step, against 5.3 by chance (p = .001). But six of them are one pair on 2015-03-31, and the 11 are only seven occasions, against 4.7 (p = .31).
 - **Clicks on both lists fit two whales in step.** Fifteen stays begin or end on clicks that two tags list. The 13 with a clear cue all have a silent companion, began in step and run 1.7 minutes over the whale's own middle.
   Eleven also ended in step, on shared clicks that open the next hunt. But they are only seven rests, most of them counted from both whales.

@@ -1,0 +1,14 @@
+pieces, difference in pace 1.00 to 1.16 times: 34 pairs, middle K +0.16
+pieces, difference in pace 1.16 to 1.35 times: 11 pairs, middle K +0.21
+pieces, difference in pace 1.35 to 1.82 times: 6 pairs, middle K +0.20
+others, difference in pace 1.00 to 1.16 times: 8 pairs, middle K +0.34
+others, difference in pace 1.16 to 1.35 times: 16 pairs, middle K +0.43
+others, difference in pace 1.35 to 1.82 times: 48 pairs, middle K +0.25
+others, difference in pace 1.82 to 99.00 times: 47 pairs, middle K +0.41
+alike in pace (under 1.35 times): pieces 45 pairs, mean K +0.191, others 24, mean K +0.414
+K with pace +0.306, K with misfit +0.421, pace with misfit +0.851
+K with pace, misfit held fixed -0.108; K with misfit, pace held fixed +0.320
+both types uneven, all: 68 pairs, link +0.314, p 0.0160
+both types uneven, without pieces: 56 pairs, link +0.172, p 0.1679
+at least one type even, all: 102 pairs, link +0.283, p 0.0035
+at least one type even, without pieces: 63 pairs, link +0.034, p 0.4053

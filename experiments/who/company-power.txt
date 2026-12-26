@@ -1,0 +1,11 @@
+291 pairs, 195 whales in company, 47 weeks
+  pace, true change 0.000: CHANGES 4%, CHANGES, but by less than the limit 2%, NO CHANGE beyond the limit 93%, open 0%
+  pace, true change 0.040: CHANGES 45%, CHANGES, but by less than the limit 2%, NO CHANGE beyond the limit 51%, open 2%
+  pace, true change 0.080: CHANGES 96%, CHANGES, but by less than the limit 1%, NO CHANGE beyond the limit 2%, open 0%
+  pace, true change 0.120: CHANGES 100%
+  pace, true change 0.160: CHANGES 100%
+  level, true change 0.000: CHANGES 10%, NO CHANGE beyond the limit 77%, open 13%
+  level, true change 1.000: CHANGES 44%, NO CHANGE beyond the limit 36%, open 20%
+  level, true change 2.000: CHANGES 90%, NO CHANGE beyond the limit 2%, open 8%
+  level, true change 3.000: CHANGES 100%
+  level, true change 4.000: CHANGES 100%

@@ -1,0 +1,452 @@
+test,station_day,weight,sum
+"course, Blake Escarpment 2019-2020",ble20200113,14.99,6.4412
+"course, Blake Escarpment 2019-2020",ble20200126,24.51,-1.51227
+"course, Blake Escarpment 2019-2020",ble20200315,36.14,-6.12934
+"course, Blake Escarpment 2019-2020",ble20200317,69.63,21.2302
+"course, Blake Escarpment 2019-2020",ble20200324,1.58,-0.94958
+"course, Blake Escarpment 2019-2020",ble20200405,8.22,0.478404
+"course, Blake Escarpment 2019-2020",ble20200415,45.07,2.6366
+"course, Blake Escarpment 2019-2020",ble20200503,349.99,-26.7392
+"course, Blake Escarpment 2019-2020",ble20200520,6.13,-10.2205
+"course, Blake Escarpment 2019-2020",ble20200528,5.09,-0.266716
+"course, Blake Escarpment 2019-2020",ble20200601,8,-2.556
+"course, Blake Escarpment 2019-2020",ble20200607,113.68,45.4947
+"course, Blake Escarpment 2019-2020",ble20200608,99.54,45.0319
+"course, Blake Escarpment 2019-2020",ble20200609,520.38,41.0059
+"course, Blake Escarpment 2019-2020",ble20200612,43.38,-22.5923
+"course, Blake Escarpment 2019-2020",ble20200615,715.84,-15.9632
+"course, Blake Escarpment 2019-2020",ble20200616,36.45,-1.87718
+"course, Blake Escarpment 2019-2020",ble20200621,87.67,36.9967
+"course, Blake Escarpment 2019-2020",ble20200625,4.05,-0.28917
+"course, Blake Escarpment 2019-2020",ble20200626,1380.36,453.586
+"course, Blake Escarpment 2019-2020",ble20200703,95.93,39.3025
+"course, Blake Escarpment 2019-2020",ble20200704,354.27,22.7441
+"course, Blake Escarpment 2019-2020",ble20200706,1803.88,340.392
+"course, Blake Escarpment 2019-2020",ble20201024,10.36,9.45246
+"course, Blake Escarpment 2019-2020",chb20200808,45.52,55.1976
+"course, Blake Escarpment 2019-2020",sav20200402,0.67,0.009983
+"course, Blake Escarpment 2019-2020",sav20200412,20.1,3.9396
+"course, Blake Escarpment 2019-2020",sav20200817,131.51,12.2699
+"course, Blake Escarpment 2019-2020",wil20191127,3.96,0.019404
+"course, Blake Escarpment 2019-2020",wil20191201,1.45,0.06583
+"course, Blake Escarpment 2019-2020",wil20200511,3.65,-0.289445
+"course, Blake Escarpment 2017-2018",ble20171207,16.013,6.82
+"course, Blake Escarpment 2017-2018",ble20171225,10.729,12.164
+"course, Blake Escarpment 2017-2018",ble20180206,55.424,13.045
+"course, Blake Escarpment 2017-2018",ble20180214,4.151,0.321
+"course, Blake Escarpment 2017-2018",ble20180217,8.67,-2.1
+"course, Blake Escarpment 2017-2018",ble20180310,8.152,1.988
+"course, Blake Escarpment 2017-2018",ble20180324,3.852,-0.043
+"course, Blake Escarpment 2017-2018",ble20180330,15.011,9.119
+"course, Blake Escarpment 2017-2018",ble20180331,229.731,95.474
+"course, Blake Escarpment 2017-2018",ble20180402,3.797,2.827
+"course, Blake Escarpment 2017-2018",ble20180410,36.054,-14.643
+"course, Blake Escarpment 2017-2018",ble20180428,42.714,41.77
+"course, Blake Escarpment 2017-2018",ble20180430,24.497,7.736
+"course, Blake Escarpment 2017-2018",ble20180604,13.993,5.45
+"course, Blake Escarpment 2017-2018",ble20180710,43.039,40.984
+"course, Blake Escarpment 2017-2018",ble20180714,39.43,11.119
+"course, Blake Escarpment 2017-2018",ble20180909,1.04,-1.39
+"course, Blake Escarpment 2017-2018",ble20180910,1881.91,719.021
+"course, Blake Escarpment 2017-2018",ble20180911,1013.78,494.222
+"course, Blake Escarpment 2017-2018",ble20180912,20.178,-0.551
+"course, Blake Escarpment 2017-2018",ble20181004,246.723,142.82
+"course, Blake Escarpment 2017-2018",ble20181006,199.023,46.508
+"course, Blake Escarpment 2017-2018",ble20181008,22.794,-8.321
+"course, Blake Escarpment 2017-2018",wil20180122,4.151,0.508
+"course, Blake Escarpment 2017-2018",wil20180502,20.972,44.67
+"course, Blake Escarpment 2017-2018",wil20181014,1.344,3.452
+"course, Cape Hatteras 2017-2018",hat20171227,1.00239,-1.00239
+"course, Cape Hatteras 2017-2018",hat20180108,8.27557,8.27557
+"course, Cape Hatteras 2017-2018",hat20180412,18.9643,18.9643
+"course, Cape Hatteras 2017-2018",hat20180605,0.158314,0.158314
+"course, Cape Hatteras 2017-2018",hat20180628,27.878,25.389
+"course, Cape Hatteras 2017-2018",hat20180630,11.3215,11.3215
+"course, Cape Hatteras 2017-2018",hat20180703,5.06118,5.06118
+"course, Cape Hatteras 2017-2018",hat20180705,0.628182,0.628182
+"course, Cape Hatteras 2017-2018",hat20180811,1.54859,1.54859
+"course, Cape Hatteras 2017-2018",hat20181003,54.4041,-4.233
+"course, Cape Hatteras 2017-2018",hat20181004,40.8093,31.1901
+"course, Cape Hatteras 2017-2018",hat20181005,42.5984,28.8528
+"course, Cape Hatteras 2017-2018",hat20181007,14.1933,14.1933
+"course, Cape Hatteras 2017-2018",jax20180607,9.22976,-8.98992
+"course, Cape Hatteras 2017-2018",jax20180608,5.79491,3.31074
+"side by side, Blake Escarpment 2019-2020",ble20200113,7.016,-4.90418
+"side by side, Blake Escarpment 2019-2020",ble20200126,2.352,-1.32182
+"side by side, Blake Escarpment 2019-2020",ble20200315,0.749,0.635152
+"side by side, Blake Escarpment 2019-2020",ble20200317,22.804,-15.9172
+"side by side, Blake Escarpment 2019-2020",ble20200405,0.003,-0.003
+"side by side, Blake Escarpment 2019-2020",ble20200415,1.92,-0.2208
+"side by side, Blake Escarpment 2019-2020",ble20200503,33.006,-14.9847
+"side by side, Blake Escarpment 2019-2020",ble20200520,0.502,-0.46435
+"side by side, Blake Escarpment 2019-2020",ble20200601,0.722,0.109744
+"side by side, Blake Escarpment 2019-2020",ble20200607,21.981,1.97829
+"side by side, Blake Escarpment 2019-2020",ble20200609,3.854,-2.44344
+"side by side, Blake Escarpment 2019-2020",ble20200612,3.634,-3.36145
+"side by side, Blake Escarpment 2019-2020",ble20200615,83.311,-49.0702
+"side by side, Blake Escarpment 2019-2020",ble20200621,7.836,3.44784
+"side by side, Blake Escarpment 2019-2020",ble20200626,5.206,-4.05027
+"side by side, Blake Escarpment 2019-2020",ble20200703,3.072,1.86778
+"side by side, Blake Escarpment 2019-2020",ble20200704,6.189,-5.63199
+"side by side, Blake Escarpment 2019-2020",ble20200706,63.744,-40.1587
+"side by side, Blake Escarpment 2019-2020",ble20201024,0.515,-0.370285
+"side by side, Blake Escarpment 2019-2020",chb20200808,2.472,1.08274
+"side by side, Blake Escarpment 2019-2020",sav20200402,0.005,0.00498
+"side by side, Blake Escarpment 2019-2020",sav20200412,0.77,0.21637
+"side by side, Blake Escarpment 2019-2020",sav20200622,1.172,0.185176
+"side by side, Blake Escarpment 2019-2020",sav20200817,6,-5.118
+"side by side, Blake Escarpment 2019-2020",wil20200511,0.147,0.14259
+"pace, Cape Hatteras and Jacksonville 2017-2018",hat20171227,0.0487142,0.0427031
+"pace, Cape Hatteras and Jacksonville 2017-2018",hat20180108,0.0455754,0.0204104
+"pace, Cape Hatteras and Jacksonville 2017-2018",hat20180412,0.0522988,-0.0256786
+"pace, Cape Hatteras and Jacksonville 2017-2018",hat20180605,0.00248753,0.00248718
+"pace, Cape Hatteras and Jacksonville 2017-2018",hat20180628,0.0645973,0.0631071
+"pace, Cape Hatteras and Jacksonville 2017-2018",hat20180630,0.0070345,0.00487706
+"pace, Cape Hatteras and Jacksonville 2017-2018",hat20180703,0.0314139,0.017511
+"pace, Cape Hatteras and Jacksonville 2017-2018",hat20180705,0.0303061,-0.029723
+"pace, Cape Hatteras and Jacksonville 2017-2018",hat20180811,0.102788,0.100177
+"pace, Cape Hatteras and Jacksonville 2017-2018",hat20181003,0.0419825,0.0370052
+"pace, Cape Hatteras and Jacksonville 2017-2018",hat20181004,0.0391227,0.0338116
+"pace, Cape Hatteras and Jacksonville 2017-2018",hat20181005,0.109239,0.107397
+"pace, Cape Hatteras and Jacksonville 2017-2018",hat20181007,0.0078435,-0.0060291
+"pace, Cape Hatteras and Jacksonville 2017-2018",jax20180607,0.00183478,0.00109944
+"pace, Cape Hatteras and Jacksonville 2017-2018",jax20180608,0.00227481,0.000892197
+"pace, Savannah Deep and Wilmington",sav20180506,0.0273476,0.025231
+"pace, Savannah Deep and Wilmington",sav20180527,0.0135928,0.00749363
+"pace, Savannah Deep and Wilmington",sav20180605,0.0305019,-0.00236601
+"pace, Savannah Deep and Wilmington",sav20180617,0.0628956,0.0100242
+"pace, Savannah Deep and Wilmington",sav20180626,0.0449322,0.0065773
+"pace, Savannah Deep and Wilmington",sav20181130,0.00460924,0.00106734
+"pace, Savannah Deep and Wilmington",sav20181206,0.0472061,0.0123276
+"pace, Savannah Deep and Wilmington",sav20190330,0.0326697,0.03219
+"pace, Savannah Deep and Wilmington",sav20190417,0.0178428,0.015332
+"pace, Savannah Deep and Wilmington",sav20190424,0.0472304,0.0436289
+"pace, Savannah Deep and Wilmington",sav20190430,0.0107593,0.00187389
+"pace, Savannah Deep and Wilmington",sav20190501,0.0325279,0.0306995
+"pace, Savannah Deep and Wilmington",sav20190503,0.0184513,0.0153663
+"pace, Savannah Deep and Wilmington",sav20190516,0.0145279,0.0134664
+"pace, Savannah Deep and Wilmington",sav20190521,0.0301186,0.00590767
+"pace, Savannah Deep and Wilmington",sav20190523,0.0357341,0.0334728
+"pace, Savannah Deep and Wilmington",sav20190611,0.0129496,0.0127839
+"pace, Savannah Deep and Wilmington",sav20190731,0.0685075,-0.0359304
+"pace, Savannah Deep and Wilmington",sav20190801,0.0415273,0.0113192
+"pace, Savannah Deep and Wilmington",wil20180207,0.0352297,0.0263681
+"pace, Savannah Deep and Wilmington",wil20180214,0.0746117,0.0743487
+"pace, Savannah Deep and Wilmington",wil20180311,0.0705156,0.0683077
+"pace, Savannah Deep and Wilmington",wil20180502,0.02957,0.0106631
+"pace, Savannah Deep and Wilmington",wil20180813,0.0147332,-0.00241217
+"pace, Savannah Deep and Wilmington",wil20180830,0.0742722,0.0196113
+"pace, Savannah Deep and Wilmington",wil20180930,0.183678,0.162881
+"pace, Savannah Deep and Wilmington",wil20181109,0.113545,0.105105
+"pace, Savannah Deep and Wilmington",wil20190519,0.00990486,-0.000384566
+"pace, Savannah Deep and Wilmington",wil20190523,0.0234467,0.0175394
+"pace, Savannah Deep and Wilmington",wil20190608,0.0273729,0.0199267
+"depth in one minute, 2019-2020",ble20200113,3,7.63292
+"depth in one minute, 2019-2020",ble20200126,7,4.00272
+"depth in one minute, 2019-2020",ble20200315,3,1.37547
+"depth in one minute, 2019-2020",ble20200317,32,5.94161
+"depth in one minute, 2019-2020",ble20200324,3,-3.49357
+"depth in one minute, 2019-2020",ble20200405,3,-0.69713
+"depth in one minute, 2019-2020",ble20200415,9,4.05883
+"depth in one minute, 2019-2020",ble20200503,64,11.5295
+"depth in one minute, 2019-2020",ble20200520,1,-0.107832
+"depth in one minute, 2019-2020",ble20200528,2,3.03536
+"depth in one minute, 2019-2020",ble20200601,1,-0.693654
+"depth in one minute, 2019-2020",ble20200607,35,21.9073
+"depth in one minute, 2019-2020",ble20200608,53,19.4492
+"depth in one minute, 2019-2020",ble20200609,215,49.7845
+"depth in one minute, 2019-2020",ble20200612,14,19.9603
+"depth in one minute, 2019-2020",ble20200615,206,307.564
+"depth in one minute, 2019-2020",ble20200616,5,0.619771
+"depth in one minute, 2019-2020",ble20200621,20,18.3553
+"depth in one minute, 2019-2020",ble20200626,422,29.8939
+"depth in one minute, 2019-2020",ble20200703,38,2.80428
+"depth in one minute, 2019-2020",ble20200704,89,6.47311
+"depth in one minute, 2019-2020",ble20200706,549,132.246
+"depth in one minute, 2019-2020",ble20201024,2,0.786231
+"depth in one minute, 2019-2020",sav20200402,1,-0.860258
+"depth in one minute, 2019-2020",sav20200412,2,0.205567
+"depth in one minute, 2019-2020",sav20200622,1,1.53485
+"depth in one minute, 2019-2020",sav20200817,29,8.46975
+"depth in one minute, 2019-2020",wil20191201,3,4.17733
+"depth in one minute, 2019-2020",wil20200511,1,-0.0213478
+"down or up together, Blake Escarpment and others",ble20171225,2,0.146389
+"down or up together, Blake Escarpment and others",ble20180206,11.0454,4.22547
+"down or up together, Blake Escarpment and others",ble20180214,2.64575,2.2557
+"down or up together, Blake Escarpment and others",ble20180217,6.48074,-0.866276
+"down or up together, Blake Escarpment and others",ble20180324,1.41421,4.49813
+"down or up together, Blake Escarpment and others",ble20180330,2,-1.87519
+"down or up together, Blake Escarpment and others",ble20180331,15.0997,2.07404
+"down or up together, Blake Escarpment and others",ble20180402,1.73205,-4.33177
+"down or up together, Blake Escarpment and others",ble20180410,3,3.67259
+"down or up together, Blake Escarpment and others",ble20180428,1.73205,7.02757
+"down or up together, Blake Escarpment and others",ble20180430,7.87401,1.19583
+"down or up together, Blake Escarpment and others",ble20180604,2.23607,-0.0144234
+"down or up together, Blake Escarpment and others",ble20180909,2,1.05983
+"down or up together, Blake Escarpment and others",ble20180910,66.6633,0.963824
+"down or up together, Blake Escarpment and others",ble20180911,48.6724,1.54978
+"down or up together, Blake Escarpment and others",ble20181004,22.0681,1.61097
+"down or up together, Blake Escarpment and others",ble20181006,14.7986,-0.178438
+"down or up together, Blake Escarpment and others",ble20200113,3.60555,-3.94772
+"down or up together, Blake Escarpment and others",ble20200126,3.4641,6.07867
+"down or up together, Blake Escarpment and others",ble20200315,2,4.10483
+"down or up together, Blake Escarpment and others",ble20200317,3.74166,-2.80824
+"down or up together, Blake Escarpment and others",ble20200324,2.44949,0.073782
+"down or up together, Blake Escarpment and others",ble20200415,7.14143,-0.935688
+"down or up together, Blake Escarpment and others",ble20200503,11.2694,18.0005
+"down or up together, Blake Escarpment and others",ble20200520,1.41421,2.35718
+"down or up together, Blake Escarpment and others",ble20200528,1.73205,-1.56807
+"down or up together, Blake Escarpment and others",ble20200607,11.5758,0.733323
+"down or up together, Blake Escarpment and others",ble20200608,13.5647,5.35167
+"down or up together, Blake Escarpment and others",ble20200609,25.219,2.08907
+"down or up together, Blake Escarpment and others",ble20200612,5,-2.54779
+"down or up together, Blake Escarpment and others",ble20200615,24.454,0.493114
+"down or up together, Blake Escarpment and others",ble20200621,6.7082,3.1309
+"down or up together, Blake Escarpment and others",ble20200626,38.9744,4.03278
+"down or up together, Blake Escarpment and others",ble20200703,14.0712,1.93104
+"down or up together, Blake Escarpment and others",ble20200704,19.7737,3.08664
+"down or up together, Blake Escarpment and others",ble20200706,46.0217,2.48885
+"down or up together, Blake Escarpment and others",ble20201024,2,-0.338424
+"down or up together, Blake Escarpment and others",sav20180511,1.73205,-1.30366
+"down or up together, Blake Escarpment and others",sav20180829,2,-2.02601
+"down or up together, Blake Escarpment and others",sav20200402,1.41421,-0.478638
+"down or up together, Blake Escarpment and others",sav20200412,1.73205,1.83901e-05
+"down or up together, Blake Escarpment and others",sav20200622,1.41421,0.0334434
+"down or up together, Blake Escarpment and others",wil20180502,5.38516,1.35186
+"down or up together, Blake Escarpment and others",wil20180830,1,10.8232
+"down or up together, Blake Escarpment and others",wil20181014,1.41421,-1.23637
+"down or up together, Blake Escarpment and others",wil20200511,2.23607,0.174745
+depth of a later whale,ble50120171207,0.64441,-0.190092
+depth of a later whale,ble50120171225,4.42426,3.64221
+depth of a later whale,ble50120180120,1.27462,1.26406
+depth of a later whale,ble50120180206,6.43142,3.81935
+depth of a later whale,ble50120180330,2.33023,2.32903
+depth of a later whale,ble50120180331,12.945,10.4771
+depth of a later whale,ble50120180430,13.4599,1.12239
+depth of a later whale,ble50120180604,2.47388,1.36038
+depth of a later whale,ble50820180625,2.60124,1.53973
+depth of a later whale,ble50820180701,0.259672,0.0780598
+depth of a later whale,ble50820180710,7.24004,5.53537
+depth of a later whale,ble50820180711,2.58757,-2.17066
+depth of a later whale,ble50820180714,0.522604,0.511753
+depth of a later whale,ble50820180825,4.35261,4.34045
+depth of a later whale,ble50820180909,15.038,4.72409
+depth of a later whale,ble50820180910,274.687,65.1888
+depth of a later whale,ble50820180911,88.4935,32.3147
+depth of a later whale,ble50820180912,1.15073,1.05383
+depth of a later whale,ble50820181004,34.0669,9.18865
+depth of a later whale,ble50820181006,6.47692,2.26274
+depth of a later whale,ble50820181008,3.66953,0.933835
+depth of a later whale,sav50920181130,3.88882,-1.37707
+depth of a later whale,sav50920190116,0.341057,0.0613771
+depth of a later whale,sav50920190330,1.95166,1.94056
+depth of a later whale,sav50920190417,3.80087,-0.132499
+depth of a later whale,sav50920190424,1.74821,0.78599
+depth of a later whale,sav50920190430,2.44952,0.987759
+depth of a later whale,sav50920190501,0.380058,-0.202319
+depth of a later whale,sav50920190521,2.27545,1.28394
+depth of a later whale,sav50920190523,2.06712,1.87929
+depth of a later whale,sav50920190611,2.58383,-2.06131
+depth of a later whale,sav50920190801,2.02056,0.607413
+depth of a later whale,sav67920200412,1.17328,0.591227
+depth of a later whale,sav67920200503,3.44434,1.32127
+depth of a later whale,sav67920200622,2.92416,1.72446
+depth of a later whale,wil37920180808,2.76124,0.303481
+depth of a later whale,wil37920180811,2.88715,2.58797
+depth of a later whale,wil37920180830,4.37219,-0.919136
+depth of a later whale,wil37920181014,1.02505,0.178106
+depth of a later whale,wil50420181212,2.65662,-2.60992
+depth of a later whale,wil50420190330,2.27445,1.78906
+depth of a later whale,wil50420190715,8.2923,4.85727
+depth of a later whale,wil50420190716,1.60448,1.31459
+depth of a later whale,wil50420190929,9.41804,5.04105
+depth of a later whale,wil51120180502,0.499613,0.148458
+depth of a later whale,wil53220191130,1.31058,-0.0378676
+depth of a later whale,wil53220200818,6.75395,-4.47465
+depth of a later whale,wil53220200819,4.68751,-2.06349
+depth of a later whale,wil53220200827,0.00901683,-0.00548834
+depth of a later whale,wil53220201104,1.29391,-0.0458273
+"depth of a later whale, without the two heaviest days",ble50120171207,0.64441,-0.190092
+"depth of a later whale, without the two heaviest days",ble50120171225,4.42426,3.64221
+"depth of a later whale, without the two heaviest days",ble50120180120,1.27462,1.26406
+"depth of a later whale, without the two heaviest days",ble50120180206,6.43142,3.81935
+"depth of a later whale, without the two heaviest days",ble50120180330,2.33023,2.32903
+"depth of a later whale, without the two heaviest days",ble50120180331,12.945,10.4771
+"depth of a later whale, without the two heaviest days",ble50120180430,13.4599,1.12239
+"depth of a later whale, without the two heaviest days",ble50120180604,2.47388,1.36038
+"depth of a later whale, without the two heaviest days",ble50820180625,2.60124,1.53973
+"depth of a later whale, without the two heaviest days",ble50820180701,0.259672,0.0780598
+"depth of a later whale, without the two heaviest days",ble50820180710,7.24004,5.53537
+"depth of a later whale, without the two heaviest days",ble50820180711,2.58757,-2.17066
+"depth of a later whale, without the two heaviest days",ble50820180714,0.522604,0.511753
+"depth of a later whale, without the two heaviest days",ble50820180825,4.35261,4.34045
+"depth of a later whale, without the two heaviest days",ble50820180909,15.038,4.72409
+"depth of a later whale, without the two heaviest days",ble50820180912,1.15073,1.05383
+"depth of a later whale, without the two heaviest days",ble50820181004,34.0669,9.18865
+"depth of a later whale, without the two heaviest days",ble50820181006,6.47692,2.26274
+"depth of a later whale, without the two heaviest days",ble50820181008,3.66953,0.933835
+"depth of a later whale, without the two heaviest days",sav50920181130,3.88882,-1.37707
+"depth of a later whale, without the two heaviest days",sav50920190116,0.341057,0.0613771
+"depth of a later whale, without the two heaviest days",sav50920190330,1.95166,1.94056
+"depth of a later whale, without the two heaviest days",sav50920190417,3.80087,-0.132499
+"depth of a later whale, without the two heaviest days",sav50920190424,1.74821,0.78599
+"depth of a later whale, without the two heaviest days",sav50920190430,2.44952,0.987759
+"depth of a later whale, without the two heaviest days",sav50920190501,0.380058,-0.202319
+"depth of a later whale, without the two heaviest days",sav50920190521,2.27545,1.28394
+"depth of a later whale, without the two heaviest days",sav50920190523,2.06712,1.87929
+"depth of a later whale, without the two heaviest days",sav50920190611,2.58383,-2.06131
+"depth of a later whale, without the two heaviest days",sav50920190801,2.02056,0.607413
+"depth of a later whale, without the two heaviest days",sav67920200412,1.17328,0.591227
+"depth of a later whale, without the two heaviest days",sav67920200503,3.44434,1.32127
+"depth of a later whale, without the two heaviest days",sav67920200622,2.92416,1.72446
+"depth of a later whale, without the two heaviest days",wil37920180808,2.76124,0.303481
+"depth of a later whale, without the two heaviest days",wil37920180811,2.88715,2.58797
+"depth of a later whale, without the two heaviest days",wil37920180830,4.37219,-0.919136
+"depth of a later whale, without the two heaviest days",wil37920181014,1.02505,0.178106
+"depth of a later whale, without the two heaviest days",wil50420181212,2.65662,-2.60992
+"depth of a later whale, without the two heaviest days",wil50420190330,2.27445,1.78906
+"depth of a later whale, without the two heaviest days",wil50420190715,8.2923,4.85727
+"depth of a later whale, without the two heaviest days",wil50420190716,1.60448,1.31459
+"depth of a later whale, without the two heaviest days",wil50420190929,9.41804,5.04105
+"depth of a later whale, without the two heaviest days",wil51120180502,0.499613,0.148458
+"depth of a later whale, without the two heaviest days",wil53220191130,1.31058,-0.0378676
+"depth of a later whale, without the two heaviest days",wil53220200818,6.75395,-4.47465
+"depth of a later whale, without the two heaviest days",wil53220200819,4.68751,-2.06349
+"depth of a later whale, without the two heaviest days",wil53220200827,0.00901683,-0.00548834
+"depth of a later whale, without the two heaviest days",wil53220201104,1.29391,-0.0458273
+"depth of a later whale, less the usual course of the day",ble50120171207,1.29466,0.726602
+"depth of a later whale, less the usual course of the day",ble50120171225,5.16128,3.53381
+"depth of a later whale, less the usual course of the day",ble50120180120,1.15741,1.08103
+"depth of a later whale, less the usual course of the day",ble50120180206,6.64678,2.10827
+"depth of a later whale, less the usual course of the day",ble50120180330,3.52075,3.36409
+"depth of a later whale, less the usual course of the day",ble50120180331,14.4651,10.7202
+"depth of a later whale, less the usual course of the day",ble50120180430,13.4161,0.957064
+"depth of a later whale, less the usual course of the day",ble50120180604,3.52729,2.28677
+"depth of a later whale, less the usual course of the day",ble50820180625,2.64641,1.71701
+"depth of a later whale, less the usual course of the day",ble50820180701,0.121776,-0.0676644
+"depth of a later whale, less the usual course of the day",ble50820180710,9.77573,8.20426
+"depth of a later whale, less the usual course of the day",ble50820180711,2.09171,-1.10513
+"depth of a later whale, less the usual course of the day",ble50820180714,1.15879,0.909854
+"depth of a later whale, less the usual course of the day",ble50820180825,4.01578,3.96496
+"depth of a later whale, less the usual course of the day",ble50820180909,16.1142,8.17393
+"depth of a later whale, less the usual course of the day",ble50820180910,241.082,50.0703
+"depth of a later whale, less the usual course of the day",ble50820180911,86.8085,27.7312
+"depth of a later whale, less the usual course of the day",ble50820180912,0.97178,0.961478
+"depth of a later whale, less the usual course of the day",ble50820181004,38.2398,10.2828
+"depth of a later whale, less the usual course of the day",ble50820181006,5.19763,0.574637
+"depth of a later whale, less the usual course of the day",ble50820181008,4.00028,1.17193
+"depth of a later whale, less the usual course of the day",sav50920181130,5.26783,-3.45563
+"depth of a later whale, less the usual course of the day",sav50920190116,0.204918,0.0169153
+"depth of a later whale, less the usual course of the day",sav50920190330,1.37516,1.34101
+"depth of a later whale, less the usual course of the day",sav50920190417,4.7675,1.0282
+"depth of a later whale, less the usual course of the day",sav50920190424,0.26103,-0.259634
+"depth of a later whale, less the usual course of the day",sav50920190430,1.95217,1.10546
+"depth of a later whale, less the usual course of the day",sav50920190521,3.8855,3.32525
+"depth of a later whale, less the usual course of the day",sav50920190523,1.65094,1.2065
+"depth of a later whale, less the usual course of the day",sav50920190611,2.11743,-1.39049
+"depth of a later whale, less the usual course of the day",sav50920190801,1.28705,1.28433
+"depth of a later whale, less the usual course of the day",sav67920200412,1.54876,0.412609
+"depth of a later whale, less the usual course of the day",sav67920200503,2.23398,-0.385547
+"depth of a later whale, less the usual course of the day",sav67920200622,3.09041,1.01251
+"depth of a later whale, less the usual course of the day",wil37920180808,1.55408,1.54712
+"depth of a later whale, less the usual course of the day",wil37920180811,2.17735,1.47986
+"depth of a later whale, less the usual course of the day",wil37920180830,6.13398,-3.18323
+"depth of a later whale, less the usual course of the day",wil37920181014,1.63459,0.185744
+"depth of a later whale, less the usual course of the day",wil50420190330,3.74324,3.24503
+"depth of a later whale, less the usual course of the day",wil50420190715,7.79469,5.19157
+"depth of a later whale, less the usual course of the day",wil50420190716,0.88511,0.843267
+"depth of a later whale, less the usual course of the day",wil50420190929,9.40972,4.47099
+"depth of a later whale, less the usual course of the day",wil51120180502,0.617794,0.00517961
+"depth of a later whale, less the usual course of the day",wil53220191130,1.14101,-0.741668
+"depth of a later whale, less the usual course of the day",wil53220200818,4.33347,0.920552
+"depth of a later whale, less the usual course of the day",wil53220200819,6.16564,-2.70439
+"depth of a later whale, less the usual course of the day",wil53220200827,0.108071,-0.105558
+"depth of a later whale, less the usual course of the day",wil53220201104,1.38665,-0.308875
+"depth in one recording, Savannah Deep and Wilmington",sav50520181013,6.58855,6.57954
+"depth in one recording, Savannah Deep and Wilmington",sav50920181130,8.10898,0.749633
+"depth in one recording, Savannah Deep and Wilmington",sav50920190330,5.68908,5.66899
+"depth in one recording, Savannah Deep and Wilmington",sav50920190417,12.113,5.70437
+"depth in one recording, Savannah Deep and Wilmington",sav50920190424,5.98688,1.91514
+"depth in one recording, Savannah Deep and Wilmington",sav50920190430,5.89692,-0.831828
+"depth in one recording, Savannah Deep and Wilmington",sav50920190521,9.3993,5.33722
+"depth in one recording, Savannah Deep and Wilmington",sav50920190523,13.0708,12.2193
+"depth in one recording, Savannah Deep and Wilmington",sav50920190611,4.50324,-0.827223
+"depth in one recording, Savannah Deep and Wilmington",sav50920190801,0.464621,-0.0419506
+"depth in one recording, Savannah Deep and Wilmington",sav51020180502,2.52827,-1.6492
+"depth in one recording, Savannah Deep and Wilmington",sav67920200412,2.17723,1.17918
+"depth in one recording, Savannah Deep and Wilmington",sav67920200503,6.29699,1.07089
+"depth in one recording, Savannah Deep and Wilmington",sav67920200622,17.2071,14.1657
+"depth in one recording, Savannah Deep and Wilmington",sav67920200817,1.51861,1.47421
+"depth in one recording, Savannah Deep and Wilmington",wil37920180806,0.993568,0.836521
+"depth in one recording, Savannah Deep and Wilmington",wil37920180813,13.2209,13.2157
+"depth in one recording, Savannah Deep and Wilmington",wil37920180827,0.702309,0.442155
+"depth in one recording, Savannah Deep and Wilmington",wil37920180830,2.85403,1.78236
+"depth in one recording, Savannah Deep and Wilmington",wil37920180831,1.6882,1.02027
+"depth in one recording, Savannah Deep and Wilmington",wil37920180903,1.29534,1.18403
+"depth in one recording, Savannah Deep and Wilmington",wil37920180910,0.316644,0.0922893
+"depth in one recording, Savannah Deep and Wilmington",wil37920181014,0.897229,0.21602
+"depth in one recording, Savannah Deep and Wilmington",wil50420190201,0.427945,-0.185865
+"depth in one recording, Savannah Deep and Wilmington",wil50420190330,5.51688,2.91401
+"depth in one recording, Savannah Deep and Wilmington",wil50420190522,2.12016,2.05644
+"depth in one recording, Savannah Deep and Wilmington",wil50420190523,0.677555,0.140088
+"depth in one recording, Savannah Deep and Wilmington",wil50420190528,1.17755,1.17056
+"depth in one recording, Savannah Deep and Wilmington",wil50420190608,3.02103,2.99647
+"depth in one recording, Savannah Deep and Wilmington",wil50420190711,1.9234,1.03179
+"depth in one recording, Savannah Deep and Wilmington",wil50420190715,12.9695,1.71718
+"depth in one recording, Savannah Deep and Wilmington",wil50420190716,4.81344,3.94376
+"depth in one recording, Savannah Deep and Wilmington",wil50420190908,2.33298,-0.100875
+"depth in one recording, Savannah Deep and Wilmington",wil50420190929,16.3768,11.8371
+"depth in one recording, Savannah Deep and Wilmington",wil51120180311,4.46497,-1.03814
+"depth in one recording, Savannah Deep and Wilmington",wil51120180502,2.49616,1.54139
+"depth in one recording, Savannah Deep and Wilmington",wil51120180613,1.04642,-1.03849
+"depth in one recording, Savannah Deep and Wilmington",wil53220191130,3.00765,0.150572
+"depth in one recording, Savannah Deep and Wilmington",wil53220191201,6.947,-3.20554
+"depth in one recording, Savannah Deep and Wilmington",wil53220200107,1.45965,1.0143
+"depth in one recording, Savannah Deep and Wilmington",wil53220200818,20.2873,2.89927
+"depth in one recording, Savannah Deep and Wilmington",wil53220200819,6.78401,-0.433365
+"depth in one recording, Savannah Deep and Wilmington",wil53220200821,0.11479,0.114353
+"depth in one recording, Savannah Deep and Wilmington",wil53220200827,0.0298308,-0.0146126
+"depth in one recording, Savannah Deep and Wilmington",wil53220201104,16.4518,4.07964
+"depth in one recording, less strangers at the same place",sav50520181013,6.43382,5.66267
+"depth in one recording, less strangers at the same place",sav50920181130,8.43928,-4.71522
+"depth in one recording, less strangers at the same place",sav50920190330,5.35638,5.04012
+"depth in one recording, less strangers at the same place",sav50920190417,14.0777,5.0797
+"depth in one recording, less strangers at the same place",sav50920190424,4.88143,1.39008
+"depth in one recording, less strangers at the same place",sav50920190430,5.88176,-1.56968
+"depth in one recording, less strangers at the same place",sav50920190521,6.53304,3.456
+"depth in one recording, less strangers at the same place",sav50920190523,13.7569,11.373
+"depth in one recording, less strangers at the same place",sav50920190611,3.99041,-1.63123
+"depth in one recording, less strangers at the same place",sav51020180502,2.26542,-1.56394
+"depth in one recording, less strangers at the same place",sav67920200412,3.60801,2.32616
+"depth in one recording, less strangers at the same place",sav67920200503,7.64073,-0.813691
+"depth in one recording, less strangers at the same place",sav67920200622,23.841,17.5659
+"depth in one recording, less strangers at the same place",sav67920200817,1.21712,1.17393
+"depth in one recording, less strangers at the same place",wil37920180806,0.703383,0.663954
+"depth in one recording, less strangers at the same place",wil37920180813,13.8611,13.8594
+"depth in one recording, less strangers at the same place",wil37920180827,0.873426,0.548523
+"depth in one recording, less strangers at the same place",wil37920180830,3.92925,0.438528
+"depth in one recording, less strangers at the same place",wil37920180831,1.643,0.960647
+"depth in one recording, less strangers at the same place",wil37920180903,1.36758,1.17996
+"depth in one recording, less strangers at the same place",wil37920180910,0.174305,-0.056946
+"depth in one recording, less strangers at the same place",wil37920181014,1.30583,0.118157
+"depth in one recording, less strangers at the same place",wil50420190201,0.430499,-0.0194586
+"depth in one recording, less strangers at the same place",wil50420190330,8.02404,4.93039
+"depth in one recording, less strangers at the same place",wil50420190522,2.54082,2.47559
+"depth in one recording, less strangers at the same place",wil50420190523,0.652251,0.0935295
+"depth in one recording, less strangers at the same place",wil50420190528,0.908128,0.873514
+"depth in one recording, less strangers at the same place",wil50420190711,2.38573,1.66998
+"depth in one recording, less strangers at the same place",wil50420190715,13.0446,1.38888
+"depth in one recording, less strangers at the same place",wil50420190716,2.71701,2.53091
+"depth in one recording, less strangers at the same place",wil50420190908,2.1877,-0.279387
+"depth in one recording, less strangers at the same place",wil50420190929,18.3764,13.5967
+"depth in one recording, less strangers at the same place",wil51120180311,4.31602,0.563757
+"depth in one recording, less strangers at the same place",wil51120180502,2.65316,1.41115
+"depth in one recording, less strangers at the same place",wil51120180613,1.34814,-1.33909
+"depth in one recording, less strangers at the same place",wil53220191130,4.02626,-0.309604
+"depth in one recording, less strangers at the same place",wil53220191201,7.61492,-3.7422
+"depth in one recording, less strangers at the same place",wil53220200107,1.2766,0.705708
+"depth in one recording, less strangers at the same place",wil53220200818,16.4286,3.20233
+"depth in one recording, less strangers at the same place",wil53220200819,6.31689,-0.979563
+"depth in one recording, less strangers at the same place",wil53220200821,0.0148395,0.00072747
+"depth in one recording, less strangers at the same place",wil53220200827,0.226121,-0.0750194
+"depth in one recording, less strangers at the same place",wil53220201104,16.7977,3.68107

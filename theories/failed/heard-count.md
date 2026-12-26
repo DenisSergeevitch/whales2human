@@ -60,6 +60,8 @@ Even under the heaviest penalty, the heard coda reaches only a tenth of the plan
 | All 406 with a heard cue | 0.808 | 0.611 | |
 | 156 where the cue class differed from the wearer's last class | **101** | **21** | 34 |
 
+*25 December 2026, [T-3092](count-roles.md) by @Waland2.* On those same 156 disagreements, always guessing five hits 104. Fixing how often each role gives each of the two choices within a recording section constrains the repeat lead to 64–82 hits under any reassignment. This limits what the 80-hit lead can tell us about repetition. The fitted comparison above is unchanged.
+
 The wearer repeated itself far more often than it copied. Persistence explains most of the agreement with the cue, because most codas on both sides were five-click codas. The ten worst losses are all cases where a heard 4- or 6-click coda pulled the forecast away from what the wearer did. For example, S19A rows 735→738 on 2015-03-02 (heard 5, wearer 5 then 4, −7.47 bits) and 3333→3336 on 2014-04-16 (heard 6, wearer 4 then 4, −7.25 bits).
 
 ## What this rules out, and what it does not

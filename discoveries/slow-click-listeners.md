@@ -12,7 +12,7 @@ Owner @abarsegov, with a Claude Code agent. @siriusfreak recounted the test from
 
 ![Share of time with hunting clicks from two minutes before to two minutes after the first slow click. For other whales it stays between 26 and 30 percent. From the direction of the caller it drops from 7 to 2 percent and comes back within a minute.](../experiments/slow-listeners/listeners.png)
 
-*2022 and 2024 to 2025, with 95% intervals. The caller's dip is partly made by us: a slow click only counts if nothing else comes from its direction for 2.5 s. @ponikarovskii [compared callers](https://github.com/DenisSergeevitch/whales2human/pull/2038#issuecomment-8005831005) of 2023 with other whales that had been silent as long: 24 of 41 callers hunt again within two minutes, 26.8 expected, so no clear difference is left. Exploratory.*
+*2022 and 2024 to 2025, with 95% intervals. The caller's dip is partly made by us: a slow click only counts if nothing else comes from its direction for 2.5 s. @ponikarovskii [compared callers](https://github.com/DenisSergeevitch/whales2human/pull/2038#issuecomment-8005831005) of 2023 with other whales that had been silent as long: 24 of 41 callers hunt again within two minutes, 26.8 expected, so no clear difference is left. Exploratory. The planned test on the other two years, [T-2759](../theories/failed/slow-or-silent.md) by @NikitaZhidkov, gives 27 of 51 against 31.5: not shown, not ruled out.*
 
 ## The test
 
@@ -25,7 +25,13 @@ The Northeast Channel is the entrance to the Gulf of Maine. Recorders on its flo
 | 1. Change in time clicking, after minus before | -1.1 points (-3.1 to +1.3) | **-1.0 (-2.7 to +0.5)** | within 4 points: **they go on hunting** |
 | 2. A second slow clicker, same recording minus 15 to 45 minutes away | 0.0 points (-7.0 to +6.7) | **-1.2 (-4.9 to +2.6)** | less than half as often again: **not answered** |
 
-The intervals draw whole weeks. In made-up reactions, one listener in ten falling silent for a minute was found in every trial with the 559 cases of 2023 alone.
+The intervals draw whole weeks. In made-up reactions, one listener in ten falling silent for a minute met the rule for "they react" in 86 to 91% of trials with the cases of the test years, and in 55 to 67% with those of 2023 alone ([output](../experiments/slow-listeners/power.txt)). One in twenty met it in about a third and in 13 to 25%. So the test speaks against a net silence of about one listener in ten or more. Whales that stop while others begin would not show.
+
+*Corrected on 24 December 2026 by @DenisKOMAROV with a Claude Code agent. This page said that one in ten "was found in every trial with the 559 cases of 2023 alone". Those trials added the silence to the real cases, which already lean 1.1 points towards silence. The new ones start without a change. The verdict stays.*
+
+**Could a simulated silence make the listener disappear from the study?** In a [replay of one simulation](../experiments/slow-silence-selection/README.md) by @ivan-magda with OpenAI Codex ([#3151](https://github.com/DenisSergeevitch/whales2human/pull/3151), 26 December 2026), removing a minute of clicks left fewer than the required 30 clicks in 37 of 1,047 cases. With one in ten silenced, rechecking this minimum changed detection from 905 to 897 trials out of 1,000. The five-second bins alone left 379 cases uncertain under the 20-gap rule.
+
+[After review](../experiments/slow-silence-selection/README.md#individual-clicks), we repeated @sergey-nechaev’s check using individual click times from @lemonleks. The detector found 1,018 of the original 1,047 cases again. It lost **47 of those 1,018** when a minute of clicks was removed, and **329** when we removed clicks through the end of the recording. With one in ten silenced, the test detected a change in 893 and 779 of 1,000 simulations respectively, keeping the 29 unmatched cases. A longer pause can hide a listener from the study. This changes how we read the simulation, while the measured average stays the same.
 
 ## Do they swim to him?
 

@@ -102,6 +102,10 @@ The reviewer's own program is less kind to the accent: "stands" in about six of 
 - The better evidence for an accent is T-1709's Caribbean test. Eight of its nine groups are families, not named from the calls. They alone give **+.48** (p = .006). The ninth is clan EC1, and with it r is +.75. This rival does not touch the eight.
 - Any test here that predicts speed, rhythm or style from the Pacific clan names may have the same problem. [#1719](https://github.com/DenisSergeevitch/whales2human/pull/1719) and [#1980](https://github.com/DenisSergeevitch/whales2human/pull/1980) predict speed from them. We did not redo these.
 
+## Follow-up with disjoint call lengths
+
+[Follow-up #3057](https://github.com/DenisSergeevitch/whales2human/pull/3057) tested whether the rhythm of four- and five-click calls could assign a clan from earlier years and improve the estimate of longer-call tempo beyond the same area's history and the short calls' pace. Fitting excluded the target's linked repertoire and calendar dates. Only the Galápagos had enough earlier local data for two candidate clans (195 of 650 cases, 52 dates). Mean absolute log-gap error was 0.33574 with the clan layer versus 0.33458 without it. The 95% year-block interval for the gain was −0.01280 to +0.00882. The minimum of three areas was unmet. The test documents a coverage gap and leaves open whether a separately assigned clan has an accent. [Result and replay](../../experiments/recheck-pacific-disjoint-tempo/README.md).
+
 ## What would settle it
 
 Clan names that come from the whales, not from the calls of the day. The place to start is the families off Galápagos that Rendell and Whitehead knew from photographs in 1985 to 1999. If the days of this table can be matched to those families, all days of a family get one name that does not hang on any single day. Then the test of T-1709 can be run as it is. The Pacific table has no such column.

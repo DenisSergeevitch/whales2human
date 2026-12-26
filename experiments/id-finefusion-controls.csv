@@ -1,0 +1,11 @@
+panel,day,rule,pairs,positive,quota,partial,mixed_outcomes,cosine_partial,joint_hits,lag_hits,cosine_hits,random_hits
+duration,2005-02-03,lag,150,104,544,30,0,102,544,544,498,544
+duration,all,lag,185,110,550,30,0,102,550,550,504,550
+duration,2005-02-03,five,150,92,348,16,0,92,348,348,323,348
+duration,all,five,185,98,354,16,0,92,354,354,329,354
+duration,2005-02-07,lag,35,6,6,0,0,0,6,6,6,6
+duration,2005-02-07,five,35,6,6,0,0,0,6,6,6,6
+unmixed,2005-02-03,lag,13,11,15,0,0,11,11,11,10,11
+unmixed,all,lag,13,11,15,0,0,11,11,11,10,11
+unmixed,2005-02-03,five,13,11,14,0,0,11,11,11,9,11
+unmixed,all,five,13,11,14,0,0,11,11,11,9,11

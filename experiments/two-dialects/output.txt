@@ -1,0 +1,41 @@
+MAIN: type A within 24 h of a visit of type B, without the hours of B and one hour beside them
+all five sites                                 visits 230  heard  46  expected  34.5  ratio 1.33 (1.06 to 1.59)  left out 0+33
+  SCB_H                                        visits 118  heard  32  expected  23.4  ratio 1.37 (1.04 to 1.69)  left out 0+9
+  the other four                               visits 112  heard  14  expected  11.1  ratio 1.26 (0.81 to 1.70)  left out 0+24
+two to four days off, ratio 1.14
+VERDICT NO, together more often than expected
+
+PLANNED SECOND LOOKS
+  SCB_N                                        visits  41  heard  11  expected   7.8  ratio 1.41 (0.94 to 1.94)  left out 0+7
+  SCB_M                                        visits  17  heard   3  expected   2.9  ratio 1.05 (0.00 to 3.17)  left out 0+6
+  SCB_P                                        visits  24  heard   0  expected   0.1  ratio 0.00 (0.00 to 0.00)  left out 0+8
+  SCB_T                                        visits  30  heard   0  expected   0.4  ratio 0.00 (0.00 to 0.00)  left out 0+3
+hours of B and one hour beside them            visits 236  heard  30  expected   8.1  ratio 3.71 (2.60 to 5.73)  left out 0+27
+whole window with those hours                  visits 230  heard  56  expected  36.1  ratio 1.55 (1.25 to 1.88)  left out 0+33
+A in the 24 h before B comes                   visits 236  heard  34  expected  20.3  ratio 1.67 (1.28 to 2.12)  left out 0+27
+A in the 24 h after B has gone                 visits 233  heard  28  expected  20.2  ratio 1.39 (0.97 to 1.83)  left out 0+30
+B visits of 10 minutes or more                 visits  82  heard  14  expected  11.3  ratio 1.24 (0.64 to 1.68)  left out 0+16
+turned round: B near a visit of A              visits 709  heard  44  expected  36.5  ratio 1.21 (0.91 to 1.49)  left out 0+69
+until June 2014                                visits  41  heard  19  expected  12.7  ratio 1.49 (1.14 to 1.92)  left out 0+14
+from July 2014                                 visits 189  heard  27  expected  21.8  ratio 1.24 (0.86 to 1.61)  left out 0+19
+A at another recorder, 60 km or more away
+  B at SCB_H, A at SCB_N                       visits 102  heard   7  expected   9.8  ratio 0.71 (0.37 to 1.14)  left out 22+3
+  B at SCB_H, A at SCB_M                       visits  16  heard   3  expected   2.0  ratio 1.51 (0.00 to 4.84)  left out 109+2
+  B at SCB_N, A at SCB_H                       visits  39  heard  10  expected  12.0  ratio 0.83 (0.43 to 1.23)  left out 7+2
+  B at SCB_N, A at SCB_M                       visits  22  heard   2  expected   1.9  ratio 1.03 (0.00 to 2.70)  left out 23+3
+  B at SCB_M, A at SCB_H                       visits  19  heard   1  expected   1.4  ratio 0.71 (0.00 to 2.26)  left out 0+4
+  B at SCB_M, A at SCB_N                       visits  14  heard   1  expected   1.3  ratio 0.80 (0.00 to 4.35)  left out 7+2
+days from the B visit: ratio
+  -6: 31 heard, 33.4 expected, 0.93
+  -5: 36 heard, 33.4 expected, 1.08
+  -4: 40 heard, 33.4 expected, 1.20
+  -3: 40 heard, 33.8 expected, 1.18
+  -2: 38 heard, 33.8 expected, 1.12
+  -1: 54 heard, 34.3 expected, 1.57
+  +0: 46 heard, 34.5 expected, 1.33
+  +1: 49 heard, 34.0 expected, 1.44
+  +2: 39 heard, 34.0 expected, 1.15
+  +3: 37 heard, 33.3 expected, 1.11
+  +4: 37 heard, 33.3 expected, 1.11
+  +5: 41 heard, 33.3 expected, 1.23
+  +6: 39 heard, 33.3 expected, 1.17

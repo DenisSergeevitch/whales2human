@@ -1,0 +1,20 @@
+whale-days 63 | boat 42 | tag 21
+dives 189 | boat recordings 57 | tag dives 132
+whales 22 | dates 27 | whales on two dates or more 12
+groups [5, 5, 7, 7, 8, 10, 21] whale-days
+pairs of one whale on two dates 106 | boat-boat 51 | boat-tag 46 | tag-tag 9
+
+SCORE -0.070 | one-sided p 0.6984 from 9999 deals
+own share 0.00, range 0.00 to 0.55
+made-up studies with own share 0.75 that score this low: 0.0103
+VERDICT NO, pace is not mostly the whale's own
+
+Side lines, no vote: score, one-sided p, pairs of one whale
+  boat with boat                   -0.079  p 0.5882  51
+  boat with tag                    -0.085  p 0.7411  46
+  tag with tag                     -0.017  p 0.4807  9
+  more than 7 days apart           -0.172  p 0.9447  75
+  dates in two years               -0.259  p 0.9828  59
+  ranks inside each group          -0.076  p 0.7310  106
+  tags dealt inside a family       -0.070  p 0.8501  106
+  each of 12 whales left out: score -0.126 to -0.037, p 0.5489 to 0.8857

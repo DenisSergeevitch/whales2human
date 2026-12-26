@@ -1,0 +1,12 @@
+starts of clicking that T-1284 also has: 70 of 106, on 11 tags. New: 36, companion clicking 25, on 14_106a 14_106b 14_114a 14_114b 15_061a 15_061b 15_061c 15_078c 15_090c 15_100a 15_100b
+  starts that T-1284 also has: +12% (-6 to +34), p 0.23 | -14% (-31 to +4), p 0.16
+  new starts: +9% (-31 to +59), p 0.67 | +9% (-30 to +59), p 0.68
+rule of T-1338, as planned: of 14 doubtful starts own 4, the other whale's 6, not told 4
+  own starts kept, the other whale's replaced by the first clicks of its own, not told both ways: from -5% (-21 to +13), p 0.54 to +5% (-13 to +25), p 0.62
+  own starts kept, all other doubtful ones dropped, 96 dives: +6% (-11 to +24), p 0.54
+rule of T-1338, tolerant: of 14 doubtful starts own 5, the other whale's 7, not told 2
+  own starts kept, the other whale's replaced by the first clicks of its own, not told both ways: from -4% (-20 to +15), p 0.67 to +3% (-14 to +23), p 0.79
+  own starts kept, all other doubtful ones dropped, 97 dives: +6% (-11 to +27), p 0.52
+rule of T-1338, tolerant, @tutaf: of 14 doubtful starts own 4, the other whale's 6, not told 4
+  own starts kept, the other whale's replaced by the first clicks of its own, not told both ways: from -5% (-21 to +13), p 0.57 to +5% (-13 to +25), p 0.64
+  own starts kept, all other doubtful ones dropped, 96 dives: +6% (-11 to +27), p 0.52

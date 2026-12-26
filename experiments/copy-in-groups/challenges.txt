@@ -1,0 +1,55 @@
+in scope rows 3775 cases 155 kept 145 exclusions [('tag not on whale', 4), ('wearer coda credited to two wearers', 6)]
+n 145 lower/upper hits fraction Wilson95 Wilson95/100
+  0/0.475        12120 0.12120 0.11919/0.12324 0.11765/0.12484
+  0.225/1         1995 0.01995 0.01910/0.02084 0.01847/0.02155
+  0.05/0.51      10938 0.10938 0.10746/0.11133 0.10599/0.11286
+  0.2/0.825       3027 0.03027 0.02923/0.03135 0.02844/0.03221
+n 89 lower/upper hits fraction Wilson95 Wilson95/100
+  0.05/0.51      11178 0.11178 0.10984/0.11375 0.10836/0.11530
+  0.2/0.825       6152 0.06152 0.06005/0.06303 0.05893/0.06422
+conflicts per contributing group [29, 13, 5, 7, 2, 6, 3] matches 10
+k None Pr(forced <= matches) 0.005230979
+k 9 Pr(forced <= matches) 0.055279698
+k 3 Pr(forced <= matches) 0.139224103
+k 1 Pr(forced <= matches) 0.245240203
+k 0 Pr(forced <= matches) 0.371194600
+component sw061b ['sw061b'] ['02-03-2015']
+component sw078a ['sw078a', 'sw078b', 'sw078c', 'sw085a', 'sw090a', 'sw090b'] ['19-03-2015', '26-03-2015', '31-03-2015']
+component sw091a ['sw091a', 'sw091b', 'sw097a', 'sw119a', 'sw119b'] ['01-04-2015', '07-04-2015', '29-04-2014']
+component sw100a ['sw100a', 'sw100b', 'sw134a'] ['10-04-2015', '13-05-2016']
+component sw103a ['sw103a'] ['12-04-2016']
+component sw106a ['sw106a', 'sw106b'] ['16-04-2014']
+component sw114b ['sw114b', 'sw133a'] ['12-05-2016', '24-04-2014']
+component sw115b ['sw115b'] ['24-04-2016']
+candidates, retained, X reused as P: 155 145 45
+matches among disagreements 10 65
+native
+
+shuffle tag+P n 145
+matches 72 excess 2447/1386 1.765512
+Pr(T<=observed | number of copying groups k=0..G)
+0.87954688 0.47861876 0.19342363 0.05163381 0.00613381 0.00007735 0.00000000 0.00000000 0.00000000
+drop  no-switch-term(.30)  total(.30)  q-at-.05
+   0  0.05070413            0.21660857   0.505759
+perfect groups 1 / 8 binomial lower tail at .30 0.25529833
+all groups have a miss: minimum groups 9
+omit ambiguous H
+
+shuffle tag+P n 124
+matches 68 excess 7697/1881 4.091972
+Pr(T<=observed | number of copying groups k=0..G)
+0.97490681 0.66553808 0.38683666 0.17965192 0.05970113 0.01104351 0.00063703 0.00000000 0.00000000
+drop  no-switch-term(.30)  total(.30)  q-at-.05
+   0  0.05620144            0.35673566   0.624303
+perfect groups 2 / 8 binomial lower tail at .30 0.55177381
+all groups have a miss: minimum groups 9
+date
+
+shuffle tag+P n 145
+matches 79 excess 2974/693 4.291486
+Pr(T<=observed | number of copying groups k=0..G)
+0.96857760 0.73767005 0.49965821 0.29667311 0.15090048 0.06317094 0.02025269 0.00432599 0.00045315 0.00000844 0.00000000 0.00000000 0.00000000
+drop  no-switch-term(.30)  total(.30)  q-at-.05
+   0  0.01340636            0.26749285   0.523793
+perfect groups 3 / 12 binomial lower tail at .30 0.492515773435
+all groups have a miss: minimum groups 9

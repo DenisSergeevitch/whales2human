@@ -1,0 +1,28 @@
+sw14_106a S19A 5720 | NAMED 5720 3 of 3 dives fit, record begins 10:50:22, next best score 2 | 6196 0/2, 5719 0/3 | 1 bouts at the surface, 0 with the tag in a dive; clock moved 10 to 120 min: 86% in a dive, as few in 14% of shifts; other whales 0 of 0
+sw14_106b S19A 5719 | open  5719 2 of 2 dives fit, record begins 14:25:18, next best score 1 | 5720 0/2, 6196 0/2
+sw14_114a S19A 5979 | open  5979 1 of 1 dives fit, record begins 4:02:09, next best score 1 | 5981 0/1, 5987 0/1
+sw14_114b S19A 5987 | open  5981 1 of 1 dives fit, record begins 4:38:22, next best score 1 | 5987 1/1, 5979 0/1
+sw14_119a S19A 6052 | open  6052 1 of 1 dives fit, record begins 4:31:26, next best score 1 | 5759 0/1, 5726 0/2
+sw14_119b S19A 5759 | open  5759 3 of 3 dives fit, record begins 10:40:19, next best score 3 | 5726 2/5, 6052 0/1
+sw15_061a S19A -    | NAMED 5719 4 of 4 dives fit, record begins 9:54:14, next best score 2 | 6196 0/1, 5586 0/2, 5720 0/2 | 3 bouts at the surface, 1 with the tag in a dive; clock moved 10 to 120 min: 75% in a dive, as few in 26% of shifts; other whales 7 of 8
+sw15_061b S19A 5586 | NAMED 5586 4 of 4 dives fit, record begins 11:19:49, next best score 2 | 5714 2/2, 6088 0/1, 6196 0/2 | 5 bouts at the surface, 0 with the tag in a dive; clock moved 10 to 120 min: 74% in a dive, as few in 11% of shifts; other whales 2 of 7
+sw15_061c S19A -    | NAMED 5712 4 of 4 dives fit, record begins 12:23:41, next best score 2 | 6088 0/1, 5714 0/2, 6196 0/2 | 1 bouts at the surface, 0 with the tag in a dive; clock moved 10 to 120 min: 72% in a dive, as few in 19% of shifts; other whales 3 of 6
+sw15_078a S19A 5151 | NAMED 5151 3 of 3 dives fit, record begins 8:47:25, next best score 1 | 6058 0/2, 5560 2/7, 5562 0/3 | 1 bouts at the surface, 0 with the tag in a dive; clock moved 10 to 120 min: 35% in a dive, as few in 65% of shifts; other whales 6 of 25
+sw15_078b S19A 5133 | NAMED 5133 5 of 5 dives fit, record begins 9:07:45, next best score 2 | 6058 0/2, 5560 1/5, 5151 0/3 | 8 bouts at the surface, 0 with the tag in a dive; clock moved 10 to 120 min: 52% in a dive, as few in 6% of shifts; other whales 3 of 17
+sw15_078c S19A 6070 | open  5151 2 of 3 dives fit, record begins 9:02:43, next best score 1 | 6058 0/2, 5560 2/7, 5562 0/3
+sw15_085a S19A 5151 | NAMED 5151 3 of 3 dives fit, record begins 8:52:29, next best score 2 | 5562 1/2, 5722 0/2, 6058 0/2 | 1 bouts at the surface, 0 with the tag in a dive; clock moved 10 to 120 min: 57% in a dive, as few in 43% of shifts; other whales 2 of 3
+sw15_090a S19A 5560 | NAMED 5560 3 of 3 dives fit, record begins 8:54:11, next best score 1 | 5151 1/3, 5722 0/4, 6058 0/6 | 4 bouts at the surface, 0 with the tag in a dive; clock moved 10 to 120 min: 63% in a dive, as few in 10% of shifts; other whales 9 of 12
+sw15_090b S19A 5151 | NAMED 5151 3 of 3 dives fit, record begins 9:18:20, next best score 2 | 5560 2/3, 5722 0/4, 6058 0/6 | 1 bouts at the surface, 0 with the tag in a dive; clock moved 10 to 120 min: 75% in a dive, as few in 25% of shifts; other whales 11 of 13
+sw15_090c S19A -    | NAMED 6058 5 of 5 dives fit, record begins 10:14:00, next best score 2 | 5151 0/1, 5560 0/1, 5562 1/6 | 1 bouts at the surface, 0 with the tag in a dive; clock moved 10 to 120 min: 64% in a dive, as few in 29% of shifts; other whales 6 of 7
+sw15_091a S19A 5759 | NAMED 5759 5 of 6 dives fit, record begins 9:34:12, next best score 1 | 5726 1/1, 6052 0/1 | 1 bouts at the surface, 0 with the tag in a dive; clock moved 10 to 120 min: 62% in a dive, as few in 7% of shifts; other whales 0 of 1
+sw15_091b S19A 5726 | open  6052 1 of 1 dives fit, record begins 4:44:22, next best score 1 | 5726 0/1, 5759 0/2
+sw15_097a S19A 5759 | NAMED 5759 5 of 5 dives fit, record begins 11:56:38, next best score 1 | 5726 1/2, 6052 0/1 | 7 bouts at the surface, 0 with the tag in a dive; clock moved 10 to 120 min: 80% in a dive, as few in 10% of shifts; other whales 0 of 0
+sw15_100a S19A 5981 | NAMED 5981 3 of 3 dives fit, record begins 8:08:36, next best score 1 | 5726 0/1, 5979 0/2, 5987 0/4 | 5 bouts at the surface, 0 with the tag in a dive; clock moved 10 to 120 min: 75% in a dive, as few in 0% of shifts; other whales 2 of 4
+sw15_100b S19A 5979 | NAMED 5979 6 of 6 dives fit, record begins 8:54:27, next best score 1 | 5726 0/1, 5981 1/4, 5987 0/6 | 3 bouts at the surface, 0 with the tag in a dive; clock moved 10 to 120 min: 71% in a dive, as few in 7% of shifts; other whales 1 of 5
+sw16_133a S19A 5987 | NAMED 5987 4 of 4 dives fit, record begins 9:46:55, next best score 1 | 5979 0/3, 5981 0/3 | 1 bouts at the surface, 0 with the tag in a dive; clock moved 10 to 120 min: 84% in a dive, as few in 16% of shifts; other whales 5 of 8
+sw16_133b S19A -    | NAMED 5981 3 of 3 dives fit, record begins 9:48:39, next best score 1 | 5979 2/3, 5987 0/3 | 0 bouts at the surface, 0 with the tag in a dive; clock moved 10 to 120 min: nan% in a dive, as few in 100% of shifts; other whales 0 of 7
+sw16_134a S19A 5981 | open  5981 2 of 2 dives fit, record begins 12:00:46, next best score 1 | 5987 0/1, 5979 1/4
+tags with a wearer in S19A that the rule names: 12, as in S19A: 12
+known: 0 of 38 bouts at the surface fall in a dive of the tag
+new: 1 of 5 bouts at the surface fall in a dive of the tag
+133b: 0 of 0 bouts at the surface fall in a dive of the tag

@@ -1,0 +1,9 @@
+6 calls with a level over 100 dB, 6 read again, 4 of them fainter than 24 dB
+As counted: one call heard twice in 19 of 34 = 0.56, 95% limits by 24 recordings 0.38 to 0.74, by 14 days 0.38 to 0.80
+Without the calls that are too faint: one call heard twice in 18 of 33 = 0.55, 95% limits by 23 recordings 0.37 to 0.73, by 14 days 0.37 to 0.78
+Also without the call that the finder had listed twice: one call heard twice in 17 of 32 = 0.53, 95% limits by 22 recordings 0.35 to 0.72, by 14 days 0.35 to 0.78
+
+Read again with the right sum: 10 of 1260 calls fall out, 12 come in
+With these calls out and in: one call heard twice in 20 of 35 = 0.57, 95% limits by 24 recordings 0.40 to 0.75, by 14 days 0.40 to 0.79
+Also without the call that the finder had listed twice: one call heard twice in 19 of 34 = 0.56, 95% limits by 23 recordings 0.38 to 0.74, by 14 days 0.39 to 0.79
+Control, starts 1 to 3 s apart: one call heard twice in 0 of 126

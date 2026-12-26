@@ -1,0 +1,22 @@
+A. four places, another deployment, same hour
+  upper end with 20 other sets of chance numbers: +0.146 to +0.157, below 0.125 in 0
+  without the heaviest encounter                              16357 pairs, 193 encounters: +0.050, widened -0.060 to +0.179
+  drifts over 5 degrees a minute counted as 5                 21559 pairs, 194 encounters: +0.051, widened -0.041 to +0.150
+  only the sense, every drift alike                           21559 pairs, 194 encounters: +0.028, widened -0.019 to +0.078
+  only drifts three times as large as their error              3841 pairs, 140 encounters: +0.040, widened -0.130 to +0.184
+B. Cape Hatteras, another deployment, any hour
+  upper end with 20 other sets of chance numbers: +0.102 to +0.117, below 0.125 in 20
+  without the heaviest encounter                              59416 pairs,  80 encounters: +0.019, widened -0.053 to +0.130
+  drifts over 5 degrees a minute counted as 5                 79064 pairs,  81 encounters: +0.005, widened -0.049 to +0.116
+  only the sense, every drift alike                           79064 pairs,  81 encounters: +0.004, widened -0.030 to +0.071
+  only drifts three times as large as their error             10187 pairs,  51 encounters: +0.011, widened -0.088 to +0.190
+Cape Hatteras, two deployments at a time, any hour
+  HAT2017-509 beside HAT2018-381                               4761 pairs,  24 encounters: +0.002, widened -0.193 to +0.186
+  HAT2017-509 beside HAT2018-501                               2548 pairs,  36 encounters: +0.005, widened -0.360 to +0.267
+  HAT2018-381 beside HAT2018-501                              16107 pairs,  32 encounters: -0.010, widened -0.129 to +0.233
+  HAT2017-509 beside HAT2019-378                               5264 pairs,  49 encounters: +0.001, widened -0.209 to +0.190
+  HAT2018-381 beside HAT2019-378                              33276 pairs,  45 encounters: -0.018, widened -0.104 to +0.136
+  HAT2018-501 beside HAT2019-378                              17108 pairs,  57 encounters: +0.046, widened -0.128 to +0.221
+Cape Hatteras, the usual drift there, degrees a minute, clockwise, by where the whale is
+  east: +0.04 (-0.07 to +0.17), usual size 0.33, 288 whales
+  south: +0.10 (-0.07 to +0.26), usual size 0.39, 172 whales

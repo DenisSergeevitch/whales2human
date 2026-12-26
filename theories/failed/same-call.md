@@ -6,6 +6,14 @@ In the five seconds after two similar codas, two listeners did not change their
 movement measurably more alike than after two different ones. The largest of five scores
 was matched or beaten in 29% of trials with the codas swapped inside each exchange.
 
+**History correction, 2026-12-25.** A centred average let up to a second of acceleration
+after each forecast enter the wearer's earlier activity. [Ending that average at the forecast](../../experiments/same-call/review.md)
+leaves the same 2,071 codas. The largest of the five scores gives **p = .2588** instead of
+.2926, and .3643 without the largest date. The [maintainer's independent check](https://github.com/DenisSergeevitch/whales2human/pull/1079#pullrequestreview-6452947774)
+gave .25. The rule still fails. With the same correction, [the six other listeners](../../experiments/same-call/review.md#controls-and-other-listeners)
+give p = .590, or .619 without their help fitting the expectation. See the [movement and hunting guide](../current/listener-summary.md).
+The historical results and calibration below remain as reported.
+
 The test could have seen a modest effect. If the kind of coda had pushed listeners
 0.1 m/s up or down, or tilted them by about 6°, 84–98% of planted trials would have
 reached p ≤ .05 and 68–98% would have passed our whole rule.

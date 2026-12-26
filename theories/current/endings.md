@@ -20,6 +20,8 @@ A [one-click omission replay](../failed/w04-first-mark.md) created two new sharp
 
 The same sheets hold 162 seven-click rows (155 without the repeats of two second annotation passes) and no eights. [A seven-click ceiling?](seven-ceiling.md) On the audio, an unannotated click with the row's pulse interval followed 28 of 92 sevens and 31 of 83 sixes, and was at least as common before the first click. The frozen verdict is inconclusive (D −0.069, 95% −0.20 to +0.31). The test has little power. Post hoc, the matches on both sides often keep the row's rhythm, so comparing after with before cannot separate a cut train from a same-rhythm copy. Whether sevens are cut, or long codas were dropped whole, remains open.
 
+Does the view far from the credited caller lose a call's last clicks? On two reused two-tag days off Dominica, [77 calls linked across two tags](tail-views.md) differed once at the end and once at the start. In 62 calls credited to one wearer the far view ended first once. The plan required 100 calls, more than these dates hold with one clock per tag pair, so there is no verdict.
+
 ## Proposed test
 
 Use the [100 ms rule](../../discoveries/closing.md#try-it-by-ear-or-by-hand) unchanged. Find a separate recording with enough sound after the supposed ending to establish whether another click belongs to the same train. Keep a second annotator blind to the rule and existing boundary. Record uncertainty, overlap and plausible echoes. If a click cannot be assigned, show the range of scores over the plausible readings.
@@ -184,4 +186,47 @@ cutting-rule rival remain untested there. In [the sound of 16 endings](ending-so
 off Dominica one long gap held such a click, 205 ms were 93 and 112, and
 one call went on for one more click.
 
+<a id="do-marked-calls-end-where-the-clicks-fade"></a>
+
+## Do marked calls end where the clicks fade?
+
+If the train went on but the next click was too faint to mark, the
+last marked click should sit near the faintest marked levels. On the
+[S62R](../../SOURCES.md#s62r-remote-codas) remote audio (2022–2023,
+1,055 rows, 16 encounter groups), it sits as near them as a click the
+whale did follow, and about 0.5 dB nearer than a first click (median
+margin difference −0.53 dB, 95% −0.81 to −0.41), as a slow fade along
+the whole call would make it. Take the floor as the 5th percentile of
+marked interior levels in a file. One ordinary click-to-click drop
+would then take the next click below it at 7.6% of endings (95%
+7.1–9.1% over groups). The figure is 6.3% at the first click and 7.8%
+at a click the whale did follow. The frozen plan reads this as the
+faint tail **ruled out on S62R**, but its 0.10 limit sat close to that
+null. Post hoc, planted fades were caught behind 15% or more of
+endings when planted as a driftless walk of the pooled interior steps,
+and behind 10% or more when they fall steadily by 1 to 3 dB per click;
+5% is not reliably caught. The 64 slowed endings, the W01-like case,
+score 10.4% (3.9–16.5%) and are too few to tell; they are quieter rows
+overall rather than fading ends. A sudden drop after the last click
+cannot be seen by levels. See the
+[result](../../experiments/s62r-end-level-results.md) and
+[plan](../../experiments/s62r-end-level-plan.md). Untested on this
+audio: an annotation rule that cuts at a gap whatever the level (on S01
+marks see [T-2902](../failed/closing-as-cut.md)), and two calls
+merged. [#1592](https://github.com/DenisSergeevitch/whales2human/pull/1592)
+(merged) found unmarked same-pulse-interval clicks of at least half the
+row's median amplitude no more often after the end than before the
+first click. An unmarked next click between the floor and that
+threshold (a median 3.5 dB band, present in 70% of rows) is covered by
+neither test.
+
 [Inputs and credit](../../SOURCES.md) · [Log](../../LOG.md) · [Participation rules](../../AGENTS.md)
+
+## How much masking can the detector handle?
+
+[#3235](../../experiments/recheck-s07-nuisance-terminal/README.md) added a held
+terminal waveform to recorded stereo windows. Subtracting a fitted competing
+click raised recovery from 140/404 to 220/404 at similar unaltered-window
+alert counts (6/101 and 5/101). The offset control gave 261/404 both ways.
+The check on hidden real marks found no eligible nuisance fit in the accepted
+windows, leaving the question of naturally masked clicks open.

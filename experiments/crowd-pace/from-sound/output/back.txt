@@ -1,0 +1,11 @@
+comes back within 3% with at least two other planted whales: 1249 of 1701; by chance 965 (largest of 200: 1008)
+comes back within 1% with at least two other planted whales: 1008 of 1701; by chance 496 (largest of 200: 546)
+interval within 3% of a counted whale of the host 825 (of those that come back 686 ); half or twice 20 ; of the planted whale 188
+   by chance, host and planted [677. 186.]
+come back (1249, 'geometric mean 0.550', 'steady median 109', 'snr 17.2', 'even 0.85', 'share planted over 5%: 0.04, host over 5%: 0.40')
+others (452, 'geometric mean 0.575', 'steady median 102', 'snr 17.2', 'even 0.82', 'share planted over 5%: 0.37, host over 5%: 0.35')
+hosts with such a track 252 of 399 ; in over half of their mixes 71 hosts with 1267 tracks
+0 58 come back 0 by group
+1 164 come back 92 by group
+2-3 417 come back 282 by group
+4-8 1062 come back 875 by group

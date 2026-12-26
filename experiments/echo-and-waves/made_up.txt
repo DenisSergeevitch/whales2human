@@ -1,0 +1,7 @@
+Tail that smear.py gives back, ms, the middle of 60 made-up minutes
+clicks of others a second / echo over noise, dB: 0/+10  0/+3  0/-3  2/+10  2/+3  2/-3  8/+10  8/+3  8/-3
+put in    1:   1.0    1.0    1.2    1.0    1.0    1.0    1.0    1.0    1.0
+put in    2:   2.0    2.0    2.0    2.0    2.0    2.0    1.9    1.9    1.9
+put in    4:   4.0    3.7    3.7    4.0    4.0    4.0    3.7    3.7    3.7
+put in    8:   6.9    7.4    6.9    6.9    6.9    7.4    6.9    6.9    6.9
+put in   16:  11.3   10.9   10.1   11.3   11.3   10.9   10.9   10.9   11.8

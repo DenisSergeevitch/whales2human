@@ -1,0 +1,42 @@
+T-2942 directed 80 links 63
+options including answer [(2, 64), (3, 15), (4, 1)]
+short queries 0 incomplete reference sets 0
+T-3029 full two-option correct 80 / 80
+n: correct wrong abstain / accepted-when-absent abstain   correct-rate false-rate
+5/6 40 ms 80: 34 2 44 / 2 78   0.425 0.025
+  only 2023-11-25 19: 5 0 14 / 0 19   0.263 0.000
+  omit 2023-11-25 61: 29 2 30 / 2 59   0.475 0.033
+  only 2023-12-06 42: 15 2 25 / 2 40   0.357 0.048
+  omit 2023-12-06 38: 19 0 19 / 0 38   0.500 0.000
+  only 2023-12-08 19: 14 0 5 / 0 19   0.737 0.000
+  omit 2023-12-08 61: 20 2 39 / 2 59   0.328 0.033
+4/6 40 ms 80: 49 7 24 / 12 68   0.613 0.150
+6/6 40 ms 80: 12 2 66 / 2 78   0.150 0.025
+5/6 20 ms 80: 31 2 47 / 2 78   0.388 0.025
+5/6 80 ms 80: 37 5 38 / 9 71   0.463 0.113
+Post-score diagnostic: maximum below five and wrong links (query, answer, counts)
+2023-12-06 5267 5229 {5228: 6, 5229: 1}
+2023-12-06 5401 5369 {5366: 6, 5369: 2}
+below five 44
+
+T-2956 directed 8 links 8
+options including answer [(2, 8)]
+short queries 0 incomplete reference sets 0
+T-3029 full two-option correct 8 / 8
+n: correct wrong abstain / accepted-when-absent abstain   correct-rate false-rate
+5/6 40 ms 8: 3 0 5 / 0 8   0.375 0.000
+  only 2023-12-19 4: 2 0 2 / 0 4   0.500 0.000
+  omit 2023-12-19 4: 1 0 3 / 0 4   0.250 0.000
+  only 2023-12-21 2: 1 0 1 / 0 2   0.500 0.000
+  omit 2023-12-21 6: 2 0 4 / 0 6   0.333 0.000
+  only 2023-12-23 1: 0 0 1 / 0 1   0.000 0.000
+  omit 2023-12-23 7: 3 0 4 / 0 7   0.429 0.000
+  only 2023-12-25 1: 0 0 1 / 0 1   0.000 0.000
+  omit 2023-12-25 7: 3 0 4 / 0 7   0.429 0.000
+4/6 40 ms 8: 5 0 3 / 0 8   0.625 0.000
+6/6 40 ms 8: 2 0 6 / 0 8   0.250 0.000
+5/6 20 ms 8: 3 0 5 / 0 8   0.375 0.000
+5/6 80 ms 8: 4 0 4 / 0 8   0.500 0.000
+Post-score diagnostic: maximum below five and wrong links (query, answer, counts)
+below five 5
+

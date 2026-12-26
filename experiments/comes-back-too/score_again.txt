@@ -1,0 +1,53 @@
+days: whale-days 196, first dates 97, near 0.332, far 0.126, near minus far +0.206 (+0.118 to +0.333), names exchanged +0.006, p 0.0002, near minus twice far +0.080 (-0.028 to +0.253)
+   beyond own rate: near +0.280, far +0.080, difference +0.199 (+0.096 to +0.339)
+   only when A is 8 km or more from its first place: whale-days 151, dates 82, near 0.338, far 0.147, difference +0.192 (+0.095 to +0.334)
+   VERDICT days: yes
+years: whale-days 419, first dates 165, near 0.222, far 0.092, near minus far +0.131 (+0.083 to +0.179), names exchanged +0.003, p 0.0002, near minus twice far +0.039 (-0.035 to +0.108)
+   beyond own rate: near +0.248, far +0.122, difference +0.125 (+0.062 to +0.183)
+   only when A is 8 km or more from its first place: whale-days 381, dates 156, near 0.235, far 0.093, difference +0.142 (+0.091 to +0.188)
+   VERDICT years: yes
+
+Same day, A photographed again an hour or more later: 32 whale-days, 28 dates, B again too 0.106 (+0.000 to +0.241)
+
+Curve: window in days, whale-days, first dates, near, far, difference (95%)
+later 1-1: 49, 35, near 0.291 (+0.156 to +0.524), far 0.157 (+0.073 to +0.270), +0.134 (-0.016 to +0.389)
+later 2-3: 76, 50, near 0.274 (+0.138 to +0.371), far 0.077 (+0.029 to +0.139), +0.197 (+0.091 to +0.315)
+later 4-7: 85, 47, near 0.338 (+0.230 to +0.524), far 0.133 (+0.064 to +0.208), +0.205 (+0.093 to +0.404)
+later 8-14: 94, 54, near 0.306 (+0.177 to +0.444), far 0.115 (+0.024 to +0.158), +0.191 (+0.074 to +0.321)
+later 15-60: 142, 77, near 0.151 (+0.074 to +0.208), far 0.101 (+0.058 to +0.149), +0.050 (+0.000 to +0.107)
+later 61-250: 49, 35, near 0.073 (+0.014 to +0.165), far 0.014 (+0.000 to +0.051), +0.058 (-0.007 to +0.154)
+later 251-800: 310, 134, near 0.256 (+0.210 to +0.305), far 0.119 (+0.083 to +0.157), +0.137 (+0.071 to +0.201)
+later 801-1600: 265, 127, near 0.222 (+0.154 to +0.269), far 0.112 (+0.072 to +0.154), +0.110 (+0.057 to +0.167)
+later 1601-99999: 332, 143, near 0.167 (+0.121 to +0.208), far 0.065 (+0.044 to +0.085), +0.102 (+0.064 to +0.141)
+earlier (mirror) 1-1: 55, 36, near 0.253 (+0.118 to +0.392), far 0.172 (+0.067 to +0.277), +0.081 (-0.033 to +0.221)
+earlier (mirror) 2-3: 78, 48, near 0.363 (+0.254 to +0.554), far 0.157 (+0.055 to +0.271), +0.206 (+0.099 to +0.416)
+earlier (mirror) 4-7: 71, 37, near 0.277 (+0.153 to +0.409), far 0.147 (+0.051 to +0.273), +0.130 (+0.000 to +0.276)
+earlier (mirror) 8-14: 95, 55, near 0.293 (+0.192 to +0.397), far 0.172 (+0.083 to +0.284), +0.122 (+0.033 to +0.202)
+earlier (mirror) 15-60: 145, 75, near 0.232 (+0.129 to +0.303), far 0.149 (+0.061 to +0.202), +0.083 (+0.008 to +0.161)
+earlier (mirror) 61-250: 46, 30, near 0.247 (+0.119 to +0.458), far 0.145 (+0.049 to +0.269), +0.102 (-0.050 to +0.349)
+earlier (mirror) 251-800: 334, 146, near 0.242 (+0.201 to +0.289), far 0.111 (+0.081 to +0.144), +0.131 (+0.084 to +0.179)
+earlier (mirror) 801-1600: 267, 129, near 0.162 (+0.122 to +0.202), far 0.081 (+0.036 to +0.119), +0.081 (+0.038 to +0.126)
+earlier (mirror) 1601-99999: 216, 115, near 0.166 (+0.107 to +0.230), far 0.045 (+0.024 to +0.068), +0.121 (+0.060 to +0.191)
+
+Other readings, near minus far (95%)
+main, days: 196 whale-days, 97 dates, near 0.332, far 0.126, +0.206 (+0.116 to +0.302)
+main, months: 158 whale-days, 85 dates, near 0.144, far 0.090, +0.054 (+0.003 to +0.109)
+main, years: 419 whale-days, 165 dates, near 0.222, far 0.092, +0.131 (+0.088 to +0.173)
+mirror in time, days: 194 whale-days, 97 dates, near 0.328, far 0.164, +0.163 (+0.093 to +0.267)
+mirror in time, months: 168 whale-days, 87 dates, near 0.270, far 0.159, +0.111 (+0.028 to +0.195)
+mirror in time, years: 439 whale-days, 177 dates, near 0.218, far 0.096, +0.122 (+0.089 to +0.156)
+far too far for one moving group, days: 76 whale-days, 37 dates, near 0.329, far 0.102, +0.227 (+0.084 to +0.375)
+far too far for one moving group, months: 62 whale-days, 33 dates, near 0.182, far 0.064, +0.118 (+0.025 to +0.221)
+far too far for one moving group, years: 145 whale-days, 57 dates, near 0.248, far 0.084, +0.164 (+0.092 to +0.235)
+any source, days: 251 whale-days, 128 dates, near 0.314, far 0.108, +0.205 (+0.134 to +0.300)
+any source, months: 208 whale-days, 112 dates, near 0.169, far 0.067, +0.102 (+0.046 to +0.162)
+any source, years: 540 whale-days, 207 dates, near 0.225, far 0.074, +0.150 (+0.114 to +0.188)
+any source, far strict, days: 124 whale-days, 64 dates, near 0.286, far 0.078, +0.209 (+0.110 to +0.310)
+any source, far strict, months: 108 whale-days, 57 dates, near 0.187, far 0.043, +0.143 (+0.060 to +0.235)
+any source, far strict, years: 259 whale-days, 99 dates, near 0.232, far 0.052, +0.180 (+0.135 to +0.237)
+
+Squared error taken off the forecast that B is seen, by knowing whether A is
+days, A was near: +14.2% (+10.0 to +17.9), 32846 cases, 315 weeks, B seen in 3.71%, A in 3.71%
+days, A was far: +2.8% (+0.9 to +4.3), 33250 cases, 216 weeks, B seen in 6.84%, A in 6.84%
+years, A was near: +2.4% (+0.5 to +4.0), 314044 cases, 311 weeks, B seen in 0.58%, A in 0.58%
+years, A was far: +0.6% (+0.1 to +1.0), 311864 cases, 205 weeks, B seen in 0.95%, A in 0.95%

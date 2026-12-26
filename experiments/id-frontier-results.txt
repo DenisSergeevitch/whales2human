@@ -1,0 +1,46 @@
+natural ties 0
+date natural 2005-02-01 hits 0 blocked 0 maximal_errors 9
+date natural 2005-02-02 hits 1 blocked 1 maximal_errors 0
+date natural 2005-02-03 hits 29 blocked 29 maximal_errors 0
+date natural 2005-02-07 hits 7 blocked 5 maximal_errors 0
+date natural 2005-02-17 hits 8 blocked 8 maximal_errors 1
+date natural 2005-02-18 hits 28 blocked 0 maximal_errors 0
+date natural 2005-03-02 hits 0 blocked 0 maximal_errors 0
+bound natural 1 score 3 132 0 0 0
+bound natural 1 margin 26 132 0 0 0
+bound natural 1 rectangle 30 132 0 0 0
+bound natural 1 monotone 30 132 0 0 0
+bound natural 0 score 6 132 0 0 1
+bound natural 0 margin 30 132 2 0 0
+bound natural 0 rectangle 32 132 2 0 0
+bound natural 0 monotone 32 132 2 0 0
+masked ties 0
+date masked 2005-02-01 hits 0 blocked 0 maximal_errors 3
+date masked 2005-02-02 hits 0 blocked 0 maximal_errors 1
+date masked 2005-02-03 hits 74 blocked 69 maximal_errors 1
+date masked 2005-02-07 hits 5 blocked 5 maximal_errors 0
+date masked 2005-02-17 hits 5 blocked 5 maximal_errors 2
+date masked 2005-02-18 hits 28 blocked 1 maximal_errors 0
+date masked 2005-03-02 hits 0 blocked 0 maximal_errors 0
+bound masked 1 score 2 161 0 0 0
+bound masked 1 margin 25 161 0 0 0
+bound masked 1 rectangle 32 161 0 0 0
+bound masked 1 monotone 32 161 0 0 0
+bound masked 0 score 34 161 1 7 6
+bound masked 0 margin 38 161 1 12 2
+bound masked 0 rectangle 44 161 0 9 4
+bound masked 0 monotone 45 161 0 10 4
+supported ties 0
+date supported 2005-02-03 hits 52 blocked 47 maximal_errors 3
+date supported 2005-02-07 hits 5 blocked 5 maximal_errors 1
+date supported 2005-02-17 hits 5 blocked 5 maximal_errors 2
+date supported 2005-02-18 hits 28 blocked 1 maximal_errors 0
+date supported 2005-03-02 hits 0 blocked 0 maximal_errors 1
+bound supported 1 score 2 126 0 0 0
+bound supported 1 margin 28 126 0 0 0
+bound supported 1 rectangle 32 126 0 0 0
+bound supported 1 monotone 32 126 0 0 0
+bound supported 0 score 35 126 1 8 0
+bound supported 0 margin 37 126 1 6 0
+bound supported 0 rectangle 42 126 0 7 0
+bound supported 0 monotone 45 126 0 7 0

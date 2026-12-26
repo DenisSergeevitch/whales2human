@@ -102,6 +102,10 @@ These checks were chosen after the score, except the 18% and a swap test that ig
 - **Does not carry over:** the size, the delay and the reason. This is another species hearing a rival species for 15 minutes, not a sperm whale hearing a coda of a second or two.
 - **Not shown:** that the whales knew the sound for pilot whales, were afraid, or that the sound and not the boat ahead of them was the cause. The paper says too that it cannot rule out the boat. We did not run the paper's movement model again.
 
+## What made the sampled displacement larger?
+
+On six usable tags and dates from this same panel, [#3055](https://github.com/DenisSergeevitch/whales2human/pull/3055) matched each 15-minute playback window to ordinary windows with similar earlier movement. Of the +0.473 m/s chord-speed gain, +0.402 m/s came from faster steps between five-minute fixes and +0.072 m/s from a straighter sampled route. The contributions differed by +0.330 m/s (frozen 95% date interval +0.042 to +0.615). An expanded interval computed after scoring spans −0.077 to +0.708 m/s, and a Student t interval spans −0.098 to +0.759 m/s. The ordering beyond these six trials remains undecided. Noise showed the same ordering in four trials (+0.426 m/s speed, +0.147 m/s straightness). The short and interpolated tracks fell outside matching support. The measurement covers sampled geometry, with sub-grid movement and stimulus specificity still open. [Result and replay](../../experiments/recheck-killer-whale-path-components/result.md).
+
 ## What would settle it
 
 More whales with both sounds, in both orders. If noise also moves the whales, five are too few. The place of the loudspeaker and the second-by-second track, which the authors reconstructed but which their tables lack, would give the direction and a real delay.

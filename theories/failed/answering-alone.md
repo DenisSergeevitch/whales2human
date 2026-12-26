@@ -118,8 +118,19 @@ T-865's reading that part of the link needs no hearing is therefore supported he
 
 ## Next test
 
+**25 December 2026.** [The 116 pairs checked directly](../current/second-voice.md#the-116-pairs-in-the-timing-test)
+([#2887](https://github.com/DenisSergeevitch/whales2human/pull/2887), @weals-theater) reproduce the excess. The 22% limit sometimes
+carried over from T-2524 depends on another selection and a model.
+The [list for a blind check](../../experiments/near-start-bound/README.md#where-to-listen)
+gives the decision for the original benchmark separately from new
+simulations after joining suspect series.
+
+**26 December 2026.** On those same pairs, a [missed-click echo with changing delay](../../experiments/recheck-onset-anchored-echo/README.md) fails to match the marked prefixes in 110/116 cases and 44/46 with the historical short-gap flag. Allowing one unlisted direct origin leaves 96 and 42 contradictions, respectively. [#3197](https://github.com/DenisSergeevitch/whales2human/pull/3197) fixes the two marked onsets to one emission and does not make an independent caller assignment. The short-gap flag remains insufficient on its own.
+
 Listen to the pairs within 0.15 s of 2014 to 2016, blind, beside pairs 0.15 to 0.5 s apart. Are there two whales in both? If yes, look for what differs from May 2018 and the remote recordings. If not, the excess is a matter of labels. Do not use the balance of *before* and *after* to decide whether whales answer.
 
 *Added 2026-12-24 in [#2627](https://github.com/DenisSergeevitch/whales2human/pull/2627):* [run on callers we know](../current/known-callers.md), the near starts are high in people laughing (2.47) and bushcrickets (8.85), 1.30 in people talking and 0.72 to 0.78 in marmosets. Made-up whales that answer quickly get a high number too if 4 to 8% of their codas are listed for two whales, so the blind hearing above matters more.
+
+*Added 2026-12-24 in [#2821](https://github.com/DenisSergeevitch/whales2human/pull/2821):* [by stage of the dive](../current/joint-starts-by-stage.md), the near starts are 4.8 times chance while the wearer goes down and 1.9 times at the other stages. The hearing should begin with the pairs of the way down. The other years have no depth, so a different mix of stages could be why they show no excess. That is untested.
 
 Data: Assayag, Gero, Paradise and Diamant, [S19A](../../SOURCES.md#s19a-retagged-deployment); Sharma et al., [S01](../../SOURCES.md#s01-dominica-dialogues); Gubnitsky et al., [S04](../../SOURCES.md#s04-may-recordings) and [S62R](../../SOURCES.md#s62r-remote-codas); Aluma et al., [S05](../../SOURCES.md#s05-birth-encounter). Field recordings by the Dominica Sperm Whale Project. Model of the placebo: @YevgeniyMovsesov, [#865](https://github.com/DenisSergeevitch/whales2human/pull/865), after @Takexito, [#737](https://github.com/DenisSergeevitch/whales2human/pull/737).

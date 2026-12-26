@@ -1,0 +1,5 @@
+VOTE, all flashes within 15 km   686 flashes, 25 hours, 11916 clicks before, 12198 after: +2.4% (chance -4.8 to +4.4), one-sided p 0.852
+control, 25 to 60 km             4500 flashes, 25 hours, 84268 clicks before, 83581 after: -0.8% (chance -2.3 to +1.2), one-sided p 0.398
+first after two quiet minutes    122 flashes, 25 hours, 3037 clicks before, 2761 after: -9.1% (chance -10.1 to +9.5), one-sided p 0.046
+the same, 60 s                   122 flashes, 25 hours, 8846 clicks before, 8720 after: -1.4% (chance -10.0 to +7.1), one-sided p 0.516
+the same, 120 s                  116 flashes, 25 hours, 16296 clicks before, 16544 after: +1.5% (chance -11.5 to +6.5), one-sided p 0.841

@@ -1,0 +1,7 @@
+# Does a hidden caller reach the recorded unit?
+
+Calfarrival checked natural first dates with supplied labels. Calfcontext masks query fields, calfdisjoint removes a click count and calfseason tests seasons. Here remove one four-digit ID throughout prior history including type, unit and name models, keeping its later days for testing. No parameter tuning.
+
+* Replay calfcontext on all 1,537 named queries. Contrast full history, excluding that recorded ID only (zeros may conceal it), and only other four-digit IDs. Keep the original day/gap duplicate screen fixed, including for within-day copies. Also mask the name gallery alone as an intermediate control. Learn types, unit histograms and templates only on preceding dates. Compare with most frequent historical unit by training day count.
+* Use all valid same-day peers except the query, as before. Strict training still uses anonymous query-day peers. Add an oracle diagnostic excluding all same-ID peers for strict training only. This uses labels and cannot be deployed.
+* Tabulate first and later dates separately, per ID, mixed versus single unit days and days shared with other four-digit IDs. Report true unit availability, at least two unit profiles, competing names under predicted type in routed and true unit, unit agreement, false names including those within correct routes, and common support. Give equal-ID summaries. Check full replay 860 recorded unit matches, 125 correct and 83 wrong names. No claims of independent attribution or online prediction.

@@ -1,4 +1,4 @@
-"""Read-only data-hygiene pre-screen for S19A, S02, and S01 coda tables.
+"""Read-only data-hygiene pre-screen for S19A, S02, S01, S782M, and S03 coda tables.
 
 Standard library only (Python 3.11+). Never modifies input files or writes to git.
 Catches recurring corpus pitfalls observed in past whales2human reviews:
@@ -8,11 +8,20 @@ Catches recurring corpus pitfalls observed in past whales2human reviews:
   within-(date, clan, nclicks) near-duplicates (#1291, #1377).
 - S01: missing REC/TsTo/Whale fields, short/non-finite ICIs, duplicates, and
   unclassified NOISE/-NOISE/i types when a coda-type column is present (#1815).
+- S782M: contaminated codas (codacontam != clean), invalid dates, nclicks > 10
+  truncated by ICI1..ICI9, short/non-finite ICIs, duration mismatches, and
+  within-(date, loc, nclicks) near-duplicates (#2124).
+- S03: invalid YYYYMMDD dates, intermediate ICI holes, short/non-finite ICIs,
+  codadur vs sum(ICI) mismatches, unclassified autovbycoda ('?'), and
+  within-(date, nclicks) near-duplicates.
 
 Usage:
-    python3 -I tools/check_corpus_hygiene.py --corpus s19a "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" --verify-sha
-    python3 -I tools/check_corpus_hygiene.py --corpus s02  "$D/S02/pacific_coda_data.csv" --verify-sha
-    python3 -I tools/check_corpus_hygiene.py --corpus s01  "$D/S01/sperm-whale-dialogues.csv" --verify-sha
+    python3 -I tools/check_corpus_hygiene.py --corpus s19a      "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" --verify-sha
+    python3 -I tools/check_corpus_hygiene.py --corpus s02       "$D/S02/pacific_coda_data.csv" --verify-sha
+    python3 -I tools/check_corpus_hygiene.py --corpus s01       "$D/S01/sperm-whale-dialogues.csv" --verify-sha
+    python3 -I tools/check_corpus_hygiene.py --corpus s01-codas "$D/S01/DominicaCodas.csv" --verify-sha
+    python3 -I tools/check_corpus_hygiene.py --corpus s782m     "$D/S782M/data_MedSpermWhales_AnalysedCodas.csv" --verify-sha
+    python3 -I tools/check_corpus_hygiene.py --corpus s03       "$D/S03/codasp.galapagos.20260423.csv" --verify-sha
 """
 from __future__ import annotations
 
@@ -32,6 +41,8 @@ KNOWN_SHAS = {
     "s02": "96bbf264286eadc94c3d2d68229b133fa135733f759c0bad915c66ccd7a84acf",
     "s01": "1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2",
     "s01-codas": "53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45",
+    "s782m": "67148f6eed6d8373755eabe9409941e4fc033d34c365949d3a77897f5ebe2d71",
+    "s03": "7836c5e6c051927f2f4ead31414ad3250603664ceaadcb43edde3c5aa34c638d",
 }
 
 HEBREW_MONTHS = {
@@ -388,9 +399,194 @@ def audit_s01_codas(path: Path) -> dict:
     }
 
 
+SLASH_MDY_RE = re.compile(r"^(\d{1,2})/(\d{1,2})/(\d{4})$")
+COMPACT_YMD_RE = re.compile(r"^(\d{4})(\d{2})(\d{2})$")
+DUR_TOL_S = 0.005
+
+
+def is_valid_mdy_or_iso_date(val: str) -> bool:
+    s = val.strip()
+    if not s:
+        return False
+    if is_valid_iso_date(s):
+        return True
+    m = SLASH_MDY_RE.match(s)
+    if m:
+        try:
+            datetime.date(int(m.group(3)), int(m.group(1)), int(m.group(2)))
+            return True
+        except ValueError:
+            return False
+    return False
+
+
+def is_valid_compact_ymd(val: str) -> bool:
+    m = COMPACT_YMD_RE.match(val.strip())
+    if not m:
+        return False
+    try:
+        datetime.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+        return True
+    except ValueError:
+        return False
+
+
+def audit_s782m(path: Path) -> dict:
+    """Audit S782M Mediterranean coda table (data_MedSpermWhales_AnalysedCodas.csv)."""
+    with path.open(newline="", encoding="utf-8-sig") as f:
+        reader = csv.DictReader(f)
+        fields = set(reader.fieldnames or [])
+        required = {"loc", "nclicks", "duration", "ICI1", "date", "codacontam"}
+        missing = sorted(required - fields)
+        if missing:
+            raise ValueError(f"S782M missing required columns: {missing}")
+
+        total = 0
+        contaminated = 0
+        bad_date = 0
+        missing_loc = 0
+        nclicks_gt_10 = 0
+        bad_ici = 0
+        dur_mismatch = 0
+        dups = 0
+        seen: dict[tuple[str, str, int], list[list[float]]] = defaultdict(list)
+
+        for r in reader:
+            total += 1
+            contam = (r.get("codacontam") or "").strip().lower()
+            if contam != "clean":
+                contaminated += 1
+            loc = (r.get("loc") or "").strip()
+            if not loc:
+                missing_loc += 1
+            date = (r.get("date") or "").strip()
+            date_ok = is_valid_mdy_or_iso_date(date)
+            if not date_ok:
+                bad_date += 1
+
+            nc_f = parse_float(r.get("nclicks"))
+            if nc_f is None or int(nc_f) != nc_f or int(nc_f) < 2:
+                bad_ici += 1
+                continue
+            nc = int(nc_f)
+            if nc > 10:
+                nclicks_gt_10 += 1
+            gaps = extract_icis(r, nc)
+            if gaps is None:
+                bad_ici += 1
+                continue
+            dur = parse_float(r.get("duration"))
+            if dur is None or abs(sum(gaps) - dur) > DUR_TOL_S:
+                dur_mismatch += 1
+            if loc and date_ok:
+                key = (date, loc, nc)
+                if any(max(abs(a - b) for a, b in zip(gaps, prev)) <= DUP_TOL_S for prev in seen[key]):
+                    dups += 1
+                else:
+                    seen[key].append(gaps)
+
+    return {
+        "corpus": "s782m",
+        "rows": total,
+        "contaminated_rows": contaminated,
+        "missing_loc_rows": missing_loc,
+        "bad_date_rows": bad_date,
+        "nclicks_gt_10_rows": nclicks_gt_10,
+        "bad_or_short_ici_rows": bad_ici,
+        "duration_mismatch_rows": dur_mismatch,
+        "near_dup_rows_within_date_loc_nclicks": dups,
+    }
+
+
+def audit_s03(path: Path) -> dict:
+    """Audit S03 Galapagos 2023 coda table (codasp.galapagos.20260423.csv)."""
+    with path.open(newline="", encoding="utf-8-sig") as f:
+        reader = csv.DictReader(f)
+        fields = set(reader.fieldnames or [])
+        required = {"codanum", "date", "codadur", "autovbycoda", "ICI1"}
+        missing = sorted(required - fields)
+        if missing:
+            raise ValueError(f"S03 missing required columns: {missing}")
+
+        ici_cols = sorted(
+            (int(c[3:]), c) for c in fields if c.startswith("ICI") and c[3:].isdigit()
+        )
+
+        total = 0
+        bad_date = 0
+        ici_hole_rows = 0
+        bad_ici = 0
+        dur_mismatch = 0
+        unclassified_autov = 0
+        dups = 0
+        seen: dict[tuple[str, int], list[list[float]]] = defaultdict(list)
+
+        for r in reader:
+            total += 1
+            date = (r.get("date") or "").strip()
+            date_ok = is_valid_compact_ymd(date)
+            if not date_ok:
+                bad_date += 1
+            av = (r.get("autovbycoda") or "").strip().lower()
+            if av in {"", "?", "na", "#n/a"}:
+                unclassified_autov += 1
+
+            non_empty_ks: list[int] = []
+            raw_vals: list[str] = []
+            for k, col in ici_cols:
+                s = (r.get(col) or "").strip()
+                if s != "":
+                    non_empty_ks.append(k)
+                    raw_vals.append(s)
+            if not non_empty_ks:
+                bad_ici += 1
+                continue
+            if non_empty_ks != list(range(1, len(non_empty_ks) + 1)):
+                ici_hole_rows += 1
+                bad_ici += 1
+                continue
+
+            gaps: list[float] = []
+            ok_gaps = True
+            for s in raw_vals:
+                v = parse_float(s)
+                if v is None or v < MIN_GAP_S:
+                    ok_gaps = False
+                    break
+                gaps.append(v)
+            if not ok_gaps:
+                bad_ici += 1
+                continue
+
+            dur = parse_float(r.get("codadur"))
+            if dur is None or abs(sum(gaps) - dur) > DUR_TOL_S:
+                dur_mismatch += 1
+
+            if date_ok:
+                nc = len(gaps) + 1
+                key = (date, nc)
+                if any(max(abs(a - b) for a, b in zip(gaps, prev)) <= DUP_TOL_S for prev in seen[key]):
+                    dups += 1
+                else:
+                    seen[key].append(gaps)
+
+    return {
+        "corpus": "s03",
+        "rows": total,
+        "bad_date_rows": bad_date,
+        "ici_hole_rows": ici_hole_rows,
+        "bad_or_short_ici_rows": bad_ici,
+        "duration_mismatch_rows": dur_mismatch,
+        "unclassified_autovbycoda_rows": unclassified_autov,
+        "near_dup_rows_within_date_nclicks": dups,
+    }
+
+
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Read-only corpus hygiene pre-screen for S19A, S02, S01 dialogues, and S01 DominicaCodas.")
-    ap.add_argument("--corpus", choices=("s19a", "s02", "s01", "s01-codas"), required=True)
+    ap = argparse.ArgumentParser(
+        description="Read-only corpus hygiene pre-screen for S19A, S02, S01, S782M, and S03 coda tables."
+    )
+    ap.add_argument("--corpus", choices=("s19a", "s02", "s01", "s01-codas", "s782m", "s03"), required=True)
     ap.add_argument("csv_path", type=Path)
     ap.add_argument("--verify-sha", action="store_true", help="Fail if file SHA-256 does not match the pinned corpus hash.")
     ap.add_argument("--json", action="store_true", help="Emit JSON output.")
@@ -413,6 +609,10 @@ def main() -> int:
             report = audit_s02(args.csv_path)
         elif args.corpus == "s01-codas":
             report = audit_s01_codas(args.csv_path)
+        elif args.corpus == "s782m":
+            report = audit_s782m(args.csv_path)
+        elif args.corpus == "s03":
+            report = audit_s03(args.csv_path)
         else:
             report = audit_s01(args.csv_path)
     except (OSError, UnicodeDecodeError, csv.Error, ValueError) as exc:

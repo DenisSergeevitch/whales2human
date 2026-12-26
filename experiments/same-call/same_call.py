@@ -7,6 +7,8 @@
   same_call.py --self-check    needs no data
 
 D holds the S19A table and the S06 movement files named in inputs.sha256.
+Append --cut-past to cap the centred acceleration averages used in the past at
+the forecast time. Without this flag the original score is reproduced.
 """
 import csv
 import sys
@@ -56,7 +58,7 @@ def read_table(path):
 class Record:
     """Movement of one wearer. Running sums give the average over any window."""
 
-    def __init__(self, path):
+    def __init__(self, path, cut_past=False):
         m = loadmat(path, squeeze_me=True, variable_names=["p", "fs", "pitch", "roll", "head", "A"])
         self.fs, self.depth = float(m["fs"]), np.asarray(m["p"], float)
         pitch, roll, head, a = (np.asarray(m[k], float) for k in ("pitch", "roll", "head", "A"))
@@ -64,12 +66,33 @@ class Record:
         jolt = sum((a[:, k] - np.convolve(a[:, k], flat, "same")) ** 2 for k in range(3))
         x = np.column_stack([np.cos(pitch) * np.cos(head), np.cos(pitch) * np.sin(head), np.sin(pitch),
                              np.cos(pitch) * np.cos(roll), jolt])
+        self.acceleration = a if cut_past else None
+        if cut_past:
+            # Future gaps in acceleration must not make an earlier predictor unavailable.
+            self.bad_activity = np.r_[0, np.cumsum(~np.isfinite(jolt))]
+            x[~np.isfinite(jolt), 4] = 0
         good = np.isfinite(x).all(1) & np.isfinite(self.depth)
         self.bad = np.r_[0, np.cumsum(~good)]
         self.sums = np.vstack([np.zeros(5), np.cumsum(np.where(good[:, None], x, 0), 0)])
         self.until = (np.flatnonzero(self.depth > 5)[-1] + 1) / self.fs      # later the tag may be floating free
 
-    def window(self, a, b):
+    def past_activity(self, i, j):
+        """Sum the original activity up to the first mean that reaches sample j.
+        Recompute the remainder from samples strictly before j, shortening the divisor too."""
+        width = int(2 * self.fs) + 1
+        left, right = width // 2, (width - 1) // 2  # 'same' takes 13 earlier and 12 later samples at 12.5 Hz
+        stop = np.maximum(i, j - right)
+        earlier = self.sums[stop, 4] - self.sums[i, 4]
+        # At sample j-d the shortened mean uses d+left samples ending at j-1.
+        distance = np.arange(1, width)
+        index = j[:, None] - distance
+        raw = np.where((index >= 0)[:, :, None], self.acceleration[np.maximum(index, 0)], 0)
+        means = np.cumsum(raw, axis=1)[:, left:] / distance[None, left:, None]
+        jolts = np.sum((raw[:, :right] - means) ** 2, axis=2)
+        tail = np.where(index[:, :right] >= i[:, None], jolts, 0).sum(1)
+        return earlier + tail, stop
+
+    def window(self, a, b, cap=False):
         """Vertical speed, pointing direction (3), belly down and log activity in [a, b). nan where not covered."""
         n = len(self.depth)
         i, j = (np.floor(v * self.fs).astype(int) for v in (a, b))
@@ -77,7 +100,13 @@ class Record:
         i, j = np.where(ok, i, 0), np.where(ok, j, 1)
         second = np.arange(int(self.fs))
         rim = [np.median(self.depth[np.clip(k, 0, n - 1)], 1) for k in (i[:, None] + second, j[:, None] - 1 - second)]
-        m = (self.sums[j] - self.sums[i]) / (j - i)[:, None]
+        total = self.sums[j] - self.sums[i]
+        if self.acceleration is not None:
+            stop = j
+            if cap:
+                total[:, 4], stop = self.past_activity(i, j)
+            ok &= (self.bad_activity[stop] == self.bad_activity[i]) & np.isfinite(total[:, 4])
+        m = total / (j - i)[:, None]
         out = np.column_stack([(rim[1] - rim[0]) / (b - a - 1), m[:, :4], np.log10(np.maximum(m[:, 4], 1e-12)) / 2])
         out[~ok | (self.bad[j] > self.bad[i])] = np.nan
         return out
@@ -98,9 +127,12 @@ def around(rec, t, k, span, shift):
 
     def view(said):
         at = said + shift
-        far, near, then = (rec.window(at + q * span, at + (q + 1) * span) for q in (-2, -1, 0))
+        # The far window ends at least five seconds before the forecast.
+        far = rec.window(at - 2 * span, at - span)
+        near = rec.window(at - span, at, cap=True)
+        then = rec.window(at, at + span)
         then, near = moves(then, near), moves(near, far)
-        now, far = rec.window(at - JUST, at)[:, LEVELS], far[:, LEVELS]
+        now, far = rec.window(at - JUST, at, cap=True)[:, LEVELS], far[:, LEVELS]
         heard = [np.log1p(np.searchsorted(v, said) - np.searchsorted(v, said - 60)) for v in calls]
         depth = rec.depth[np.clip(np.floor(at * rec.fs).astype(int), 0, len(rec.depth) - 1)]
         past = [now, near, far, np.log1p(np.maximum(depth, 0)), *heard, np.log1p(np.maximum(said - first, 0))]
@@ -108,11 +140,11 @@ def around(rec, t, k, span, shift):
     return {"after": view(t["end"][k]), "before": view(t["start"][k] - span)}
 
 
-def gather(root, span=SPAN, own=False, rank=0, shift=0.0, skip=None):
+def gather(root, span=SPAN, own=False, rank=0, shift=0.0, skip=None, cut_past=False):
     """Scored codas of one tag per date: the one with most of them, or the next ones by rank."""
     dates = {}
     for tag, t in read_table(root / TABLE).items():
-        rec = Record(next((root / "S06").glob(f"sw??_{tag[2:]}prh*.mat")))
+        rec = Record(next((root / "S06").glob(f"sw??_{tag[2:]}prh*.mat")), cut_past)
         k = np.flatnonzero(t["own"] == own)
         if not len(k) or tag == skip:
             continue
@@ -327,9 +359,9 @@ def second_tag(data, tags):
     return seen, theirs
 
 
-def who(root):
+def who(root, *, cut_past=False):
     for name, how in (("one listener per date", {}), ("the second listener", {"rank": 1}), ("the wearer's own codas", {"own": True})):
-        data = gather(root, **how)
+        data = gather(root, cut_past=cut_past, **how)
         c = stack(data)
         print(f"{name}: {len(c.date)} codas, {c.exchange.max() + 1} exchanges, {len(data)} dates, {len(set(c.whale))} whales")
         if "own" not in how:
@@ -342,7 +374,7 @@ def who(root):
                   f"Tag last below 5 m {d['spare'] / 60:.1f} min after the last window")
 
 
-def calibrate(root, reps=50, draws=1000):
+def calibrate(root, reps=50, draws=1000, *, cut_past=False):
     rng = np.random.default_rng(1)
 
     def show(name, rs):
@@ -350,11 +382,11 @@ def calibrate(root, reps=50, draws=1000):
         print(f"{name:36} p<=.05 {np.mean(p <= .05):.2f}  p<=.01 {np.mean(p <= .01):.2f}  supported {holds.all(1).mean():.2f}", flush=True)
     wrong = []
     for minutes in (m for m in range(-60, 61, 3) if abs(m) >= 6):
-        data = gather(root, shift=60.0 * minutes)
+        data = gather(root, cut_past=cut_past, shift=60.0 * minutes)
         c = stack(data)
         wrong.append(rule(*both(data, c.whale), c, draws, rng))
     show(f"{len(wrong)} wrong clocks", wrong)
-    data = gather(root)
+    data = gather(root, cut_past=cut_past)
     c = stack(data)
     for lasting in (False, True):
         for measure, sizes in ((0, (.05, .1)), (1, (.05, .1)), (2, (.1, .2)), (3, (.1, .2))):
@@ -385,9 +417,9 @@ def without_one_date(after, before, c, rng):
         line(f"{d}  p {q['p']:.3f}", q["z"])
 
 
-def score(root, draws=20000):
+def score(root, draws=20000, *, cut_past=False):
     rng = np.random.default_rng(2)
-    data = gather(root)
+    data = gather(root, cut_past=cut_past)
     c = stack(data)
     after, before = both(data, c.whale)
     r = rule(after, before, c, draws, rng)
@@ -414,7 +446,7 @@ def score(root, draws=20000):
     print("Other checks, none of them decides")
     for name, how in (("10 s windows", {"span": 10.}), ("20 s windows", {"span": 20.}), ("30 s windows", {"span": 30.}),
                       ("second listener", {"rank": 1}), ("the wearer's own codas", {"own": True}), ("pairs in one exchange", {})):
-        data = gather(root, **how)
+        data = gather(root, cut_past=cut_past, **how)
         c = stack(data)
         q = test(pairs(c, within=not how), *both(data, c.whale), c, draws, rng)
         line(f"{name}, {len(c.date)}", q["z"])
@@ -422,7 +454,7 @@ def score(root, draws=20000):
         print(f"    {len(data)} dates, p {q['p']:.3f} after, {q['p before']:.3f} before")
 
 
-def follow_up(root, draws=20000, reps=200):
+def follow_up(root, draws=20000, reps=200, *, cut_past=False):
     rng = np.random.default_rng(3)
     print("Forecast from other listeners, mean of dates: % of error saved, and p")
     line("", MOVES, "{:>15}")
@@ -431,7 +463,7 @@ def follow_up(root, draws=20000, reps=200):
         v = v.mean(0)
         line(name, 100 * v[0])
         line("  p", tail(v[0], v[1:]), "{:15.3f}")
-    data = gather(root)
+    data = gather(root, cut_past=cut_past)
     c = stack(data)
     after, before = both(data, c.whale)
     saved("after the coda", forecast(after, c, 2000, rng))
@@ -445,7 +477,7 @@ def follow_up(root, draws=20000, reps=200):
     saved("after, fitted without the date", np.array(rows))
     least = []
     for minutes in (m for m in range(-60, 61, 3) if abs(m) >= 6):
-        data = gather(root, shift=60.0 * minutes)
+        data = gather(root, cut_past=cut_past, shift=60.0 * minutes)
         c = stack(data)
         v = forecast(both(data, c.whale)[0], c, 2000, rng).mean(0)
         least.append(tail(v[0], v[1:]).min())
@@ -454,7 +486,7 @@ def follow_up(root, draws=20000, reps=200):
     print(f"Without {UNLABELLED}, the rule of plan.md")
     line("z after the coda", MOVES, "{:>15}")
     for span in (5., 10., 20., 30.):
-        data = gather(root, span=span, skip=UNLABELLED)
+        data = gather(root, cut_past=cut_past, span=span, skip=UNLABELLED)
         c = stack(data)
         after, before = both(data, c.whale)
         r = rule(after, before, c, draws, rng)
@@ -466,7 +498,7 @@ def follow_up(root, draws=20000, reps=200):
 
     print("Own past learned from every tag, the same codas scored")
     for skip in (None, UNLABELLED):
-        data = {d + late: v for rank, late in enumerate(("", " second", " third")) for d, v in gather(root, rank=rank, skip=skip).items()}
+        data = {d + late: v for rank, late in enumerate(("", " second", " third")) for d, v in gather(root, cut_past=cut_past, rank=rank, skip=skip).items()}
         c = stack(data)
         first = np.char.find(c.date, " ") < 0
         r = rule(*(e[first] for e in both(data, c.whale)), keep(c, first), draws, rng)
@@ -474,12 +506,12 @@ def follow_up(root, draws=20000, reps=200):
         print(f"    {f'without {skip}, ' if skip else ''}p {r['p']:.4f} after, {r['p before']:.4f} before, conditions {[bool(v) for v in r['holds']]}")
 
     print("The second listeners")
-    data = gather(root, rank=1, skip=UNLABELLED)
+    data = gather(root, cut_past=cut_past, rank=1, skip=UNLABELLED)
     c = stack(data)
     kinds(both(data, c.whale)[0], c)
     print("Belly down: the second listeners against the pattern of the first listeners on other dates")
     for span in (10., 5., 20.):
-        data = {d + late: v for rank, late in enumerate(("", " second")) for d, v in gather(root, span=span, rank=rank, skip=UNLABELLED).items()}
+        data = {d + late: v for rank, late in enumerate(("", " second")) for d, v in gather(root, cut_past=cut_past, span=span, rank=rank, skip=UNLABELLED).items()}
         c = stack(data)
         late = np.char.find(c.date, " ") > 0
         group = np.unique(c.date, return_inverse=True)[1]
@@ -500,6 +532,40 @@ def follow_up(root, draws=20000, reps=200):
                   f"a lasting push of 0.1 is seen in {power[0]:.0%} of tries, 0.2 in {power[1]:.0%}")
 
 
+def check_past(folder, fs):
+    """Only the outcome may change when acceleration changes from the forecast on."""
+    rng = np.random.default_rng(1079)
+    a = rng.normal(size=(900, 3))
+    t = {"start": np.array([32.13]), "end": np.array([33.38]), "exchange": np.array([0]), "own": np.array([False])}
+    stationary = {"fs": fs, "p": np.full(len(a), 10.), **{k: np.zeros(len(a)) for k in ("pitch", "roll", "head")}}
+
+    def read(name, raw, cut):
+        path = Path(folder) / f"{fs}-{view}-{name}.mat"
+        savemat(path, {**stationary, "A": raw})
+        return around(Record(path, cut), t, np.array([0]), SPAN, 0.)[view]
+
+    for view, u in (("after", t["end"][0]), ("before", t["start"][0] - SPAN)):
+        j = int(np.floor(fs * u))
+        y, x = read("original", a, True)
+        altered = a.copy()
+        altered[j:j + 3] += 25.
+        changed, past = read("altered", altered, True)
+        np.testing.assert_array_equal(x, past)
+        assert not np.isclose(y[0, 3], changed[0, 3])
+        assert not np.allclose(read("uncut", a, False)[1], read("uncut-altered", altered, False)[1])
+        altered[j] = np.nan
+        np.testing.assert_array_equal(x, read("missing", altered, True)[1])
+
+        width = int(2 * fs) + 1
+        for seconds, column in ((JUST, 3), (SPAN, 7)):
+            energy = []
+            for k in range(int(np.floor(fs * (u - seconds))), j):
+                left = k - width // 2
+                mean = a[left:min(left + width, j)].mean(0)
+                energy.append(np.sum((a[k] - mean) ** 2))
+            np.testing.assert_allclose(x[0, column], np.log10(np.mean(energy)) / 2, atol=1e-12)
+
+
 def self_check():
     rng = np.random.default_rng(0)
     t = {"end": np.array([10., 14., 50.]), "own": np.zeros(3, bool), "kind": np.array(["a", "b", "a"])}
@@ -510,6 +576,8 @@ def self_check():
         for a, b in ((0, 12), (12, 22), (30, 60), (70, 119)):
             assert abs(push(np.array([a]), np.array([b]))[0] - value[(at >= a) & (at < b)].mean()) < 1e-3
     with tempfile.TemporaryDirectory() as d:
+        for fs in (10., 12.5):
+            check_past(d, fs)
         n = 6000
         savemat(f"{d}/x.mat", {"p": 10 + .05 * np.arange(n), "fs": 10., "pitch": np.full(n, -.3), "roll": np.full(n, .2),
                                "head": np.full(n, 1.), "A": rng.normal(size=(n, 3))})
@@ -530,7 +598,14 @@ def self_check():
 
 
 if __name__ == "__main__":
-    if sys.argv[1:] == ["--self-check"]:
+    args = sys.argv[1:]
+    cut_past = args[-1:] == ["--cut-past"]
+    if cut_past:
+        args.pop()
+    commands = {"--who": who, "--calibrate": calibrate, "--score": score, "--follow-up": follow_up}
+    if args == ["--self-check"]:
         self_check()
+    elif len(args) == 2 and args[1] in commands:
+        commands[args[1]](Path(args[0]), cut_past=cut_past)
     else:
-        {"--who": who, "--calibrate": calibrate, "--score": score, "--follow-up": follow_up}[sys.argv[2]](Path(sys.argv[1]))
+        sys.exit(__doc__)

@@ -1,0 +1,34 @@
+NAMED IN THE PLAN
+blocks of 10: 122 pairs, link +0.365, p 0.0010
+blocks of 40: 196 pairs, link +0.230, p 0.0070
+days by clan {'#N/A': 8, 'FP': 24, 'PALI': 14, 'PO': 15, 'REG': 50, 'RI': 19, 'SH': 49, 'SI': 16}
+without #N/A: 170 pairs, link +0.307, p 0.0005
+without FP: 165 pairs, link +0.290, p 0.0010
+without PALI: 139 pairs, link +0.258, p 0.0065
+without PO: 141 pairs, link +0.305, p 0.0005
+without REG: 121 pairs, link +0.170, p 0.0570
+without RI: 130 pairs, link +0.404, p 0.0005
+without SH: 124 pairs, link +0.470, p 0.0005
+without SI: 162 pairs, link +0.341, p 0.0005
+only #N/A: 0 pairs, too few
+only FP: 3 pairs, too few
+only PALI: 19 pairs, link +0.105, p 0.3538
+only PO: 22 pairs, link +0.682, p 0.0025
+only REG: 46 pairs, link +0.342, p 0.0315
+only RI: 10 pairs, link -0.103, p 0.5937
+only SH: 23 pairs, link +0.095, p 0.4098
+only SI: 6 pairs, too few
+without any one type: +0.278 (without 82) to +0.370
+days drawn anew: +0.133 to +0.384
+THOUGHT OF AFTERWARDS
+three clicks apart or more: 97 pairs, link +0.292, p 0.0060
+four clicks apart or more: 48 pairs, link +0.233, p 0.0825
+without pairs in which every gap of the shorter fits a stretch of the longer within 0.15 in log: 144 pairs, link +0.158, p 0.0530
+without pairs in which every gap of the shorter fits a stretch of the longer within 0.25 in log: 119 pairs, link +0.048, p 0.3363
+without pairs in which every gap of the shorter fits a stretch of the longer within 0.40 in log: 85 pairs, link +0.049, p 0.3458
+pairs with at least one uneven type: 117 pairs, link +0.149, p 0.0715
+both types uneven: 68 pairs, link +0.314, p 0.0150
+link of K with the difference in whole length -0.046, with pace +0.306, between the two -0.361
+pairs alike in pace: 57, factor in pace 1.10, middle K +0.19
+pairs between: 56, factor in pace 1.42, middle K +0.29
+pairs unlike: 57, factor in pace 2.10, middle K +0.38

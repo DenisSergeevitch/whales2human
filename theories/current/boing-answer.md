@@ -95,6 +95,8 @@ The authors checked 26 tracks by hand and found 4.6% of the calls missing, mostl
 
 **One thing we cannot explain.** Some calls are also missing *before* either whale could hear the other: 0.84 among two slow callers at 10 to 45 km, 1.00 among two fast ones. A likely reason, not tested, is the wider pattern above: two whales that waited for each other last time are still out of step. The finder may also lose a few there, since double gaps are a little more frequent (7.6% against 7.4%, which may be chance).
 
+**Added on 25 December 2026: the finder does seem to lose calls that come close together.** [T-2804](minke-then-bryde.md) used the same table and took arrivals in which the recorders had the call at least 20 s before the listening whale. Among slow callers 30% of the listener's calls are missing when both calls reach the *recorders* within 10 s of each other (0.70 times the usual, 0.66 to 0.74), and 13% next to a fast neighbour. That is before either whale could hear the other. Lost calls are the likely cause, not tested. So this is another likely reason for the 0.84 above, and "fast callers miss nothing" does not hold for calls that close. The dip after arrival is a separate one: it follows the moment the call reaches the whale (0.77), not the recorders (0.91). That speaks against a recorder fault behind it. It is a new cut of the same table, so the pattern still needs fresh data.
+
 ## What follows for sperm whales
 
 - **Can follow:** a reaction to a call can be a *silence*, tens of seconds long, in an animal more than ten kilometres away. A test that looks only for replies in the next seconds would miss it. A test that mixes animals in different states can come out empty, as ours did.
@@ -108,7 +110,15 @@ A fixed test on boings not in this table: slow with slow, 10 to 45 km, 10 to 30 
 
 **Added on 24 December 2026: another species was tried, and it does not settle this.** [T-2751](bryde-wait.md) took the same window and distances to Bryde's whales on the same recorders. There 4 calls stand where 61 were due. But calls lost for about a minute after another whale's call would give the same result, and in 32 of 150 tracks the authors of that table could not tell whether a missing call belonged to the whale or to a neighbour. The planned rule there cannot tell the two apart, and it left out the condition on the speed of sound. So the pattern in minke whales stays exploratory. What speaks against lost calls here is that fast callers miss nothing. A new test should also plant losses that last a minute or more.
 
+**Added on 25 December 2026: ask the finder first.** In a list of Bryde's whale calls from the Panama Basin, made by another team with another finder, one call was usually missing when two whales called within 15 s of each other ([T-2785](panama-quiet.md)). Whether the Kauai finder does this to minke whales is not known. A new test should check it in the sound.
+
+**A later test at the same place, another species.** [T-2754](../failed/fin-duet.md) (25 December 2026) asked whether singing fin whales shift their next note when a neighbour's note arrives. Undecided. There the link of far pairs did *not* follow the travel time: it was stronger when the other sang than when the sound arrived.
+
+**Added on 26 December 2026.** [#3228](https://github.com/DenisSergeevitch/whales2human/pull/3228) tested whether a fresh neighbour's call improves a forecast beyond the receiver's own rhythm. [The rapid-pair panel](../../experiments/recheck-minke-rapid-burst/README.md) had 4 real and 9 control positives in 52,504 matches, below the support requirement. On the reused early panel, adding the cue reduced mean Brier from 0.143054 to 0.142221. The upper limit of the gain was +0.001917 against the planned +0.005.
+
 ## Limits
+
+The [two-cycle phase check](../../experiments/recheck-boing-return-phase/README.md) reused S2687M. It found 443 boings in 3,137 matched arrival windows against 666 in the controls. The control calls were too dispersed by the second later cycle to decide whether a delay carries forward. [#3028](https://github.com/DenisSergeevitch/whales2human/pull/3028)
 
 - Every row of the open table was used in the first look. There is no untouched part.
 - **The tracks are automatic.** The authors checked by hand only the 509 that touch a central area of 16 by 39 km, and joining or removing tracks there cut their number by 15.7%. One whale can stand as two tracks close together. The open copy does not say which tracks were checked. One whale in two tracks would also look like two that keep out of step. That is unlikely more than 10 km apart, and its quiet time would not move with the speed of sound, but we did not test it.

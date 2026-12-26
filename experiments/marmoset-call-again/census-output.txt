@@ -1,0 +1,49 @@
+wild, the followed animal: pairs 596, unanswered 378, answered 218, units 33, sessions 262; left out {'more than 30 s apart': 171} {'recordings in which the followed animal has no call': 170, 'recordings without a code of a followed animal': 4}
+    2022-07-27  unanswered 0, answered 1
+    2022-07-30  unanswered 6, answered 0
+    2022-08-01  unanswered 0, answered 1
+    2022-08-02  unanswered 3, answered 0
+    2022-09-17  unanswered 1, answered 2
+    2022-09-19  unanswered 13, answered 6
+    2022-09-20  unanswered 15, answered 5
+    2022-09-21  unanswered 24, answered 27
+    2022-09-22  unanswered 9, answered 7
+    2022-09-23  unanswered 6, answered 3
+    2022-09-25  unanswered 3, answered 2
+    2022-09-26  unanswered 67, answered 39
+    2022-10-11  unanswered 3, answered 3
+    2022-10-12  unanswered 2, answered 2
+    2022-10-13  unanswered 4, answered 3
+    2022-10-14  unanswered 15, answered 8
+    2022-10-15  unanswered 10, answered 8
+    2022-10-16  unanswered 43, answered 9
+    2022-10-17  unanswered 28, answered 16
+    2022-10-18  unanswered 6, answered 2
+    2022-11-02  unanswered 13, answered 10
+    2022-11-03  unanswered 12, answered 3
+    2022-11-04  unanswered 8, answered 8
+    2022-11-06  unanswered 1, answered 11
+    2022-12-13  unanswered 18, answered 3
+    2022-12-14  unanswered 30, answered 8
+    2022-12-15  unanswered 2, answered 3
+    2022-12-16  unanswered 3, answered 5
+    2022-12-17  unanswered 2, answered 4
+    2022-12-18  unanswered 6, answered 2
+    2023-03-12  unanswered 21, answered 10
+    2023-03-13  unanswered 4, answered 5
+    2023-03-17  unanswered 0, answered 2
+wild, unknown voices left out: pairs 411, unanswered 378, answered 33, units 32, sessions 194; left out {'more than 30 s apart': 171, 'a coda without caller flag between them': 185} {'recordings in which the followed animal has no call': 170, 'recordings without a code of a followed animal': 4}
+wild, every named animal: pairs 847, unanswered 519, answered 328, units 38, sessions 405; left out {'more than 30 s apart': 257} {}
+cage: pairs 15471, unanswered 11303, answered 4168, units 10, sessions 372; left out {'more than 30 s apart': 1432, 'overlap of two wearer codas': 215} {}
+    pair 01  unanswered 737, answered 224
+    pair 02  unanswered 987, answered 449
+    pair 03  unanswered 2186, answered 1140
+    pair 04  unanswered 1332, answered 58
+    pair 05  unanswered 1852, answered 838
+    pair 06  unanswered 578, answered 129
+    pair 07  unanswered 813, answered 410
+    pair 08  unanswered 1001, answered 189
+    pair 09  unanswered 931, answered 339
+    pair 10  unanswered 886, answered 392
+cage, together: pairs 7519, unanswered 5817, answered 1702, units 10, sessions 239; left out {'more than 30 s apart': 737, 'overlap of two wearer codas': 93} {}
+cage, together, other cages count: pairs 7519, unanswered 4264, answered 3255, units 10, sessions 152; left out {'more than 30 s apart': 867, 'overlap of two wearer codas': 93} {}

@@ -1,5 +1,8 @@
 # Only six files per panel let both train and depth flags vary
 
+
+**Sensitivity to [#3162](https://github.com/DenisSergeevitch/whales2human/pull/3162)** · [#3167](https://github.com/DenisSergeevitch/whales2human/pull/3167) · [Recount](../../experiments/id-bandnull-revision.md). Removing April 6, 2019 reduced +0.48 to +0.19 percentage points. Removing doubtful depth periods as well leaves +0.21 points in five variable files from three encounters. 112 of 729 encounter phase combinations tie the observed result. This exploratory comparison cannot identify the callers. The original analysis follows.
+
 T-2239 · [#2239](https://github.com/DenisSergeevitch/whales2human/pull/2239) · @alitsvin with Codex · [T02](../current/shared-rhythm.md)
 
 Do two directional train spans align with paired depth tracks in the same minutes?

@@ -1,0 +1,23 @@
+mean depth and sd {'ble': (393, 192), 'sav': (398, 217), 'wil': (175, 110)}
+1 depth of two whales, correlation (mean product of standardised depths)
+  same minute                +0.3394  95% [+0.0918, +0.6973]  1154 rows, 26 station-days 
+    median difference 136 m
+  ble                        +0.3536  95% [+0.1026, +0.7445]  1123 rows, 23 station-days 
+  sav                        too few days (2)
+  wil                        too few days (1)
+  without ble20200706        +0.4682  95% [+0.0854, +0.7879]  760 rows, 25 station-days 
+  range removed              +0.2214  95% [+0.0458, +0.3639]  1154 rows, 26 station-days 
+  both within 1,800 m        +0.2686  95% [+0.1136, +0.3516]  245 rows, 13 station-days 
+2 the same for whales in different recordings
+  0-1 h                      +0.3971  95% [+0.1793, +0.7301]  2409 rows, 46 station-days 
+  1-2 h                      +0.2488  95% [+0.0541, +0.5373]  2218 rows, 25 station-days 
+  2-4 h                      +0.0869  95% [-0.0710, +0.4004]  1674 rows, 20 station-days 
+  4-12 h                     -0.1049  95% [-0.4882, +0.3214]  3694 rows, 13 station-days 
+3 forecast of the next 2 min of vertical movement
+  own history explains 0.292 of the variance
+  neighbours, gain           +0.0177  95% [+0.0024, +0.0366]  452 rows, 18 station-days 
+  partial r, neighbours' rate +0.1267  95% [-0.0191, +0.3206]  452 rows, 18 station-days 
+  partial r, neighbours' relative depth +0.1202  95% [+0.0354, +0.2217]  452 rows, 18 station-days 
+4 the same with the depth of whales in earlier recordings, up to 1.5 h before
+  partial r, earlier depth   +0.0449  95% [-0.0511, +0.2039]  441 rows, 17 station-days 
+  partial r, neighbours' depth, given earlier +0.1215  95% [+0.0370, +0.2053]  441 rows, 17 station-days 

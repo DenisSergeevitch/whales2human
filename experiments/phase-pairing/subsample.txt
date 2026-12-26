@@ -1,0 +1,130 @@
+upper error including numerical allowance 0.000130048544
+SHRU_2018_0707_065929.flac 303 304
+anchors 701 candidates 407 links 407 distinct partners 407
+shared 200 m marks 0 time hash ab5edb48825a60740f40a11c19ca4d327ec8ddc0ff5d1d12824caa2d14c138d1
+links 407 usable 407
+group 2 all usable minute gap disjoint 406 406 399 391 386
+group 5 all usable minute gap disjoint 403 403 375 347 327
+SHRU_2018_0707_065929.flac 306 307
+anchors 893 candidates 307 links 307 distinct partners 307
+shared 200 m marks 0 time hash 2769c53c1a7e06b4aae843def7343d7344ad75cbc2b02b9fa012bacfe920afec
+links 307 usable 307
+group 2 all usable minute gap disjoint 306 306 299 295 295
+group 5 all usable minute gap disjoint 303 303 284 274 274
+SHRU_2018_0819_085057.flac 671 672
+anchors 73 candidates 42 links 42 distinct partners 42
+shared 200 m marks 0 time hash 2aec58ef5ffa28a7f3eeadefb0e6e141b7681fc703ca75ec064835ef57018d03
+links 42 usable 42
+group 2 all usable minute gap disjoint 41 41 38 37 37
+group 5 all usable minute gap disjoint 38 38 27 27 27
+track 303 adjacent 386 five 327
+grid per sample, adjacent wins, cutoff, top, right, wrong, abstain, false
+1 261.0 0.809168 160 32 16 606 17
+2 279.0 0.881880 157 14 6 634 8
+4 299.0 0.907362 159 6 4 644 5
+8 303.0 0.910975 159 8 8 638 8
+16 303.0 0.913725 163 9 7 638 8
+32 303.0 0.914048 162 9 7 638 8
+64 303.0 0.914212 162 9 7 638 8
+continuous: adjacent 303 303 top 161 162 right 9 9 false 8 8
+budget 49 monotone lower grid upper 233 234 250
+finest grid: n top right wrong abstain false always
+minute 114 4 3 0 0 8 0 4
+minute 115 28 16 0 0 56 0 28
+minute 116 5 2 0 0 10 0 5
+minute 117 34 12 0 0 68 0 34
+minute 122 75 60 0 0 150 0 75
+minute 125 65 35 5 3 122 3 65
+minute 126 80 23 4 4 152 5 80
+minute 127 36 11 0 0 72 0 36
+disjoint 66 33 3 2 127 2 66
+track 306 adjacent 295 five 274
+grid per sample, adjacent wins, cutoff, top, right, wrong, abstain, false
+1 187.0 0.809168 108 8 5 535 5
+2 235.0 0.881880 106 0 5 543 4
+4 242.0 0.907362 117 3 6 539 4
+8 241.0 0.910975 116 3 6 539 4
+16 241.0 0.913725 115 3 6 539 4
+32 241.0 0.914048 113 3 6 539 4
+64 241.0 0.914212 113 3 6 539 4
+continuous: adjacent 241 241 top 113 114 right 3 3 false 4 4
+budget 41 monotone lower grid upper 133 133 146
+finest grid: n top right wrong abstain false always
+minute 127 47 11 0 0 94 0 47
+minute 128 46 16 0 0 92 0 46
+minute 129 73 27 1 6 139 4 73
+minute 130 83 49 0 0 166 0 83
+minute 131 25 10 2 0 48 0 25
+disjoint 54 23 0 1 107 1 54
+without 19 269 112 3 6 529 4 269
+track 671 adjacent 37 five 27
+grid per sample, adjacent wins, cutoff, top, right, wrong, abstain, false
+1 32.0 0.763706 11 10 12 32 13
+2 30.0 0.831502 7 15 22 17 21
+4 32.0 0.856785 7 16 19 19 18
+8 33.0 0.864082 8 16 18 20 17
+16 33.0 0.865908 7 16 18 20 17
+32 33.0 0.866381 7 16 18 20 17
+64 33.0 0.866442 7 16 18 20 17
+continuous: adjacent 33 33 top 7 7 right 16 16 false 17 17
+budget 4 monotone lower grid upper 14 14 16
+finest grid: n top right wrong abstain false always
+minute 59 20 4 11 12 17 12 20
+minute 63 7 3 5 6 3 5 7
+disjoint 5 0 1 5 4 4 5
+Subtract swapped agreement from each candidate score
+track 303 adjacent 386 five 327
+grid per sample, adjacent wins, cutoff, top, right, wrong, abstain, false
+1 261.0 0.193017 162 65 25 564 30
+2 279.0 0.216634 170 11 1 642 3
+4 299.0 0.206806 183 22 2 630 3
+8 303.0 0.210395 180 22 3 629 4
+16 303.0 0.210154 178 22 3 629 4
+32 303.0 0.209950 179 22 3 629 4
+64 303.0 0.210093 179 22 3 629 4
+continuous: adjacent 303 303 top 178 179 right 22 22 false 4 4
+budget 49 monotone lower grid upper 245 247 256
+finest grid: n top right wrong abstain false always
+minute 114 4 3 0 0 8 0 4
+minute 115 28 14 0 0 56 0 28
+minute 116 5 3 0 0 10 0 5
+minute 117 34 12 0 0 68 0 34
+minute 122 75 56 2 1 147 1 75
+minute 125 65 40 14 2 114 3 65
+minute 126 80 31 0 0 160 0 80
+minute 127 36 20 6 0 66 0 36
+disjoint 66 35 5 1 126 1 66
+track 306 adjacent 295 five 274
+grid per sample, adjacent wins, cutoff, top, right, wrong, abstain, false
+1 187.0 0.193017 144 54 24 470 28
+2 235.0 0.216634 158 36 4 508 6
+4 242.0 0.206806 155 41 6 501 9
+8 241.0 0.210395 154 41 5 502 8
+16 241.0 0.210154 156 41 5 502 9
+32 241.0 0.209950 155 41 5 502 9
+64 241.0 0.210093 155 41 5 502 9
+continuous: adjacent 241 241 top 154 155 right 41 41 false 9 9
+budget 41 monotone lower grid upper 184 187 193
+finest grid: n top right wrong abstain false always
+minute 127 47 24 4 0 90 0 47
+minute 128 46 29 6 0 86 1 46
+minute 129 73 40 11 1 134 2 73
+minute 130 83 52 16 3 147 4 83
+minute 131 25 10 4 1 45 2 25
+disjoint 54 35 6 0 102 1 54
+without 19 269 152 41 5 492 9 269
+track 671 adjacent 37 five 27
+grid per sample, adjacent wins, cutoff, top, right, wrong, abstain, false
+1 32.0 0.190487 10 3 2 49 3
+2 30.0 0.162020 7 5 5 44 5
+4 32.0 0.168832 11 5 2 47 4
+8 33.0 0.168370 10 5 2 47 4
+16 33.0 0.169026 11 5 2 47 4
+32 33.0 0.169045 10 5 2 47 4
+64 33.0 0.169104 10 5 2 47 4
+continuous: adjacent 33 33 top 9 11 right 5 5 false 4 4
+budget 4 monotone lower grid upper 16 17 25
+finest grid: n top right wrong abstain false always
+minute 59 20 8 5 1 34 3 20
+minute 63 7 2 0 1 13 1 7
+disjoint 5 0 1 1 8 1 5

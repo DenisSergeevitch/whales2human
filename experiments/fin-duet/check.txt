@@ -1,0 +1,30 @@
+== check2.py, written by the reviewer from plan.md (999 worlds, own random numbers)
+tracks 313, notes 130402, intervals with a usual length 105650, within 5 s 83015
+rows 9803, different intervals 9217 (0.111 of the usable ones), listeners 133, pairs 104, days 46
+pull 0.124 s (cos +0.008, sin -0.123)
+days drawn again: 95% point 0.176
+link cut, 999 worlds: median 0.037, 95% 0.077, 99% 0.096, p 0.002
+without 2023-01-28: 0.108, p 0.005
+
+== check2_after.py, the reviewer's attack on the checks made after the score (200 worlds of each kind)
+1. time turned round, by distance: forward, backward
+  3 to 40 km: 0.124, 0.097
+  3 to 12 km: 0.161, 0.120
+  12 to 40 km: 0.109, 0.082
+2. who carries the 12 to 40 km pull at the moment of singing, and at the arrival
+  travel time x0: 0.186 (cos +0.078, sin -0.169), rows 4977, pairs 40; without one pair 0.160 (236 rows), 0.165, 0.172; without one day 0.159 (2021-12-17, 238 rows), 0.168
+  travel time x1: 0.109 (cos -0.046, sin -0.099), rows 4956, pairs 40; without one pair 0.093 (236 rows), 0.100, 0.102; without one day 0.094 (2021-12-17, 239 rows), 0.103
+3. link cut: the largest far pull over the 12 travel times
+  real 0.186; 200 cut worlds: median 0.098, 95% 0.138, 99% 0.148, p 0.005
+4. reactions the page did not try: far pull at singing and arrival, all-distance pull forward and backward
+  real                                 0.186 0.109 | 0.124 0.097
+  shared, up to 0.2 s                0.054 0.128 | 0.126 0.044; share of worlds: singing at least the real one 0.000, singing above arrival by the real margin 0.000, forward at least real 0.495, backward at least real 0.020, difference at most real 0.045
+  shared 0.15 s + measured loss      0.065 0.102 | 0.115 0.063; share of worlds: singing at least the real one 0.000, singing above arrival by the real margin 0.020, forward at least real 0.390, backward at least real 0.130, difference at most real 0.265
+  shared 0.15 s + twice the loss     0.079 0.123 | 0.152 0.109; share of worlds: singing at least the real one 0.010, singing above arrival by the real margin 0.020, forward at least real 0.700, backward at least real 0.580, difference at most real 0.370
+  own place, up to 0.5 s             0.056 0.073 | 0.060 0.042; share of worlds: singing at least the real one 0.000, singing above arrival by the real margin 0.020, forward at least real 0.040, backward at least real 0.015, difference at most real 0.595
+  own place, up to 1 s               0.070 0.118 | 0.091 0.049; share of worlds: singing at least the real one 0.000, singing above arrival by the real margin 0.035, forward at least real 0.235, backward at least real 0.065, difference at most real 0.430
+5. a shared reaction up to 0.3 s in any direction (the page tried only the direction seen), 150 worlds
+  mean 0.193, share above 0.124 0.993; with the measured loss 0.185, 0.940
+
+== check.py, the author's second program, rerun by the reviewer on the real tracks
+tracks 313, intervals 9803, pull 0.124 s (cos +0.008, sin -0.123)

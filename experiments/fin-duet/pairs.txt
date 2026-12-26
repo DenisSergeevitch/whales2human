@@ -1,0 +1,45 @@
+all: 9803 intervals, 104 pairs, pull 0.124 s
+without one pair: lowest 0.108 0.116 0.117 0.118 0.119 highest 0.132
+without the five pairs that carry most: 0.083 s, 8918 intervals
+without one singer: lowest 0.108 0.108 0.110 0.114 0.115
+pairs with 30 intervals or more: 69, leaning the way of the others 51; slope on the wave of the others 0.130 s
+pull if the sound is given another travel time (times the true one; 0 is the moment of singing):
+  -2.00: 3 to 40 km 0.029, 3 to 12 km 0.172, 12 to 40 km 0.133
+  -1.00: 3 to 40 km 0.071, 3 to 12 km 0.139, 12 to 40 km 0.005
+  -0.50: 3 to 40 km 0.052, 3 to 12 km 0.140, 12 to 40 km 0.100
+   0.00: 3 to 40 km 0.146, 3 to 12 km 0.133, 12 to 40 km 0.186
+   0.25: 3 to 40 km 0.088, 3 to 12 km 0.143, 12 to 40 km 0.080
+   0.50: 3 to 40 km 0.061, 3 to 12 km 0.152, 12 to 40 km 0.050
+   0.75: 3 to 40 km 0.075, 3 to 12 km 0.163, 12 to 40 km 0.040
+   1.00: 3 to 40 km 0.124, 3 to 12 km 0.161, 12 to 40 km 0.109
+   1.25: 3 to 40 km 0.127, 3 to 12 km 0.159, 12 to 40 km 0.113
+   1.50: 3 to 40 km 0.067, 3 to 12 km 0.149, 12 to 40 km 0.050
+   2.00: 3 to 40 km 0.071, 3 to 12 km 0.135, 12 to 40 km 0.014
+   3.00: 3 to 40 km 0.040, 3 to 12 km 0.085, 12 to 40 km 0.004
+starting day, intervals, pull of the days with 200 or more:
+  2017-12-01   459  cos +0.170 sin -0.192
+  2017-12-29   423  cos +0.173 sin -0.318
+  2017-12-30   500  cos +0.182 sin -0.164
+  2018-01-22   488  cos +0.161 sin -0.143
+  2018-02-06   252  cos +0.135 sin +0.003
+  2020-01-06   296  cos +0.105 sin +0.237
+  2020-01-09   249  cos -0.260 sin -0.143
+  2020-01-11   273  cos -0.022 sin +0.070
+  2020-02-10   318  cos -0.085 sin +0.030
+  2021-12-06   623  cos -0.090 sin -0.242
+  2021-12-15   456  cos -0.032 sin -0.216
+  2021-12-17   239  cos -0.401 sin -0.277
+  2021-12-25   501  cos +0.019 sin -0.046
+  2022-01-04   364  cos -0.074 sin -0.084
+  2022-01-05   335  cos -0.019 sin -0.167
+  2022-01-15   471  cos -0.029 sin -0.130
+  2022-12-14  1452  cos -0.019 sin -0.116
+  2023-01-28   375  cos +0.338 sin -0.583
+singers 12 to 40 km apart, pull at the moment of singing (nobody has heard anything yet) and at the arrival; real, then 200 made-up worlds of each kind:
+  real: singing 0.186, arrival 0.109
+  no link: singing 0.051 (at least the real one in 0.000), arrival 0.049 (0.015)
+  measured loss: singing 0.059 (at least the real one in 0.000), arrival 0.062 (0.090)
+  twice: singing 0.091 (at least the real one in 0.020), arrival 0.082 (0.240)
+  3 times: singing 0.119 (at least the real one in 0.150), arrival 0.115 (0.525)
+  reaction up to 0.2: singing 0.051 (at least the real one in 0.000), arrival 0.126 (0.670)
+  reaction up to 0.3: singing 0.057 (at least the real one in 0.000), arrival 0.191 (0.980)
