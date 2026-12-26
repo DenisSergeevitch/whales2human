@@ -19,6 +19,10 @@ python -I experiments/recheck-dorsal-photo-order/check.py PHOTOS.xlsx
 
 Both commands report 605 joint dives, 205 dorsal clusters, five frozen dorsal opportunities, one in-horizon joint dive and zero paired scores.
 
+[T-3040 · Search starts after nominal pulsed sonar arrival](../theories/failed/ping-restart-risk.md) · [Frozen plan](recheck-ping-restart-risk/plan.md) · [Replay and independent check](../theories/failed/ping-restart-risk.md#replay). Pinned S299R CSV. The short-pulse sample gives 73 forward starts vs 75.32 matched expected.
+
+[T-2748 · Was a listener direction eligible before onset?](recheck-slow-listener-prefix/README.md#replay) · [Frozen plan](recheck-slow-listener-prefix/plan.md) · The primary split is 185 certified, 96 below 30 clicks and 330 indeterminate in the pinned T-2038 tables.
+
 [T-2937 · Seven dialogue forecasts](dialogue-seven-forecast/README.md) · [Report](../theories/current/dialogue-seven-forecast.md) · [Selection audit](dialogue-seven-forecast/selection-audit.md) · [Opener bounds](dialogue-seven-forecast/opener-bounds.md) · [Cross-export audit](dialogue-seven-forecast/opener-crosswalk.md) · [Conditional audit budget](dialogue-seven-forecast/opener-audit-budget.md) · [Immediate-transition crosswalk](dialogue-seven-forecast/transition-crosswalk.md) · [Repair issue crosswalk](dialogue-seven-forecast/repair-crosswalk.md) · [Adaptation support](dialogue-seven-forecast/adaptation-support.md) · [Triadic order and prospective design](dialogue-seven-forecast/triad-order.md). Negative family result, differential observed selection, conditional label bounds and agreement without acoustic validation. · [Three physical tags](dialogue-seven-forecast/tag-triad.md): one conditional date, 37 focal-ID windows, no movement score. · [AEON three-track and pace audit](dialogue-seven-forecast/aeon-neighbour.md): strict zero test, acoustic-only nearest gain zero.
 
 [T-2846 · Watkins cross-pair ordinary track audit](watkins-track-crosscheck/README.md) · [Report](../theories/failed/watkins-track-crosscheck.md) · Full-match and [four-click prefix-only](watkins-track-crosscheck/README.md#four-click-prefix-follow-up) engineering gates failed on both main tapes; replay needs six pinned derived gzip tables only.
@@ -1142,6 +1146,20 @@ histories, outcome and errors in the printed header order.
 
 [T-2662 · Spectral class and next annotated other-role coda timing](spectral-reply/README.md) · [Result](../theories/current/spectral-reply.md), [frozen plan](spectral-reply/plan.md), and [post-score review audit](spectral-reply/review-audit.md).
 
+## T-3041 Spectral coda timing across annotation exports
+
+[Result](../theories/current/spectral-annotation-portability.md) · [Frozen plan and input digests](recheck-spectral-annotation-portability/plan.md)
+
+From the repository root, supply external paths for the pinned S19A retagged CSV, S58B codamd.csv and S01 sperm-whale-dialogues.csv, in that order. No additional packages or manual matches are required.
+
+~~~sh
+python -I experiments/recheck-spectral-annotation-portability/score.py RETAG_CSV CODAMD_CSV DIALOGUES_CSV
+python -I experiments/recheck-spectral-annotation-portability/check.py RETAG_CSV CODAMD_CSV DIALOGUES_CSV
+~~~
+
+Both report 873 eligible cues, 660 with shared section support, 169 portable cues out of 177 clean with a target in S19A, and eight unresolved. The independent recount also reports the four changes of selected annotated start outside the clean subset. For private case-by-case verification, add the scorer's `--cases PATH` and the checker's `--compare-cases PATH` using the same external output path. Both scripts accept `--self-test` for synthetic checks. Verified with Python 3.11.9.
+
+
 ## Paired quiet
 
 [T-2123 result](../theories/failed/paired-quiet.md) · [Frozen plan](paired-quiet-plan.md) · [DataONE and Atlantic inventory](paired-quiet-archive.md)
@@ -1283,6 +1301,9 @@ python3 -I experiments/double-marks/check.py "$D"                    # about 2 m
 ```
 
 Expect `repaired, every double mark deleted from both codas 2.41 (2.00 to 2.89) starts 961`, `VERDICT: stands | size: between` and, from the review, `quotient 0.968 | stands, size between`. Fixed seeds, no manual step.
+
+
+[Exclusive-credit onset audit](recheck-exclusive-double-mark-order/README.md) ([#3044](https://github.com/DenisSergeevitch/whales2human/pull/3044)): in 56 doubled-opening pairs, 14 of 43 listed strict orders can leave the window and 2 can reverse. The audit has [its own plan](recheck-exclusive-double-mark-order/plan.md), [scorer](recheck-exclusive-double-mark-order/score.py) and [recount](recheck-exclusive-double-mark-order/check.py).
 
 
 ## T-2589 · One click and a photo name
@@ -1591,7 +1612,7 @@ Expect 167, 114, 154 and 167 forecasts with 43, 29, 39 and 39 positive labels. P
 
 ## Paired smooth
 
-[T-2079 result](../theories/current/paired-smooth.md) · [Plan](paired-smooth-plan.md) · [Figshare inventory](paired-smooth-archive.md)
+[T-2079 result](../theories/current/paired-smooth.md) · [Plan](paired-smooth-plan.md) · [Figshare inventory](paired-smooth-archive.md) · [Pre-mark coverage follow-up](recheck-repeat-smoothness-before-first-mark/README.md)
 
 Follow the [paired swing download](#paired-swing) into external D.
 Only the S19A CSV and six S06 v2 MAT files named
@@ -3903,6 +3924,8 @@ interpretation audit, not a held-out test or biological replication. See the
 [T-1388 · The last gap of a call](last-gap/README.md)
 
 [T-2603 · Fives and sixes elsewhere](five-six-elsewhere/README.md)
+
+[T-2603 · Type-fixed five/six coverage across Mediterranean files](../theories/current/file-five-six-closing.md#replay)
 
 [T-1374 · Neighboring gaps in a call](inner-clock/README.md)
 
