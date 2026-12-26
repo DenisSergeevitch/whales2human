@@ -5652,6 +5652,8 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-26 · @SeiOkami · [#3205](https://github.com/DenisSergeevitch/whales2human/pull/3205) · No discovery changed. [T-3205](theories/failed/next-pursuit-effort.md) found that adding peak buzz rate raised next-pursuit effort error from 0.134867 to 0.138622 on 843 scored continuations in three spent encounters. Independent replay verified the counts and fitted forecasts. This conditional same-wearer biosonar test passes no translation check.
 
+2026-12-26 · @Serouce · [#3440](https://github.com/DenisSergeevitch/whales2human/pull/3440) · No discovery changed. [Lag stability](theories/current/lag-aliases.md) held for the earlier ranked pairs. Two links outside those choices admitted distant offsets. This audit of reused detections leaves physical arrival order and the progress checks open.
+
 2026-12-26 · @SeiOkami · [#3210](https://github.com/DenisSergeevitch/whales2human/pull/3210) · No discovery changed. [T-3210 · Same-dive ascent transit](theories/failed/ascent-transit-history.md) found no forecast gain for the frozen pressure-only increment on 43 reused dives. The two algorithms matched the event and forecast counts.
 
 2026-12-26 · @SeiOkami · [#3211](https://github.com/DenisSergeevitch/whales2human/pull/3211) · No discovery changed. [T-3211](theories/failed/norwegian-buzz-adjacency.md) found no improvement from past buzz adjacency on 660 windows in seven reused groups, with 0.613034 vs 0.617446 marked-minute MAE. This is a fixed forecast of the tag wearer’s own marks on spent data.
