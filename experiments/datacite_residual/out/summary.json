@@ -1,0 +1,20 @@
+{
+ "records": 657,
+ "repo_files_read": 23649,
+ "data_files_read": 673,
+ "seen_dois": 3566,
+ "seen_zenodo_ids": 893,
+ "seen_figshare_ids": 427,
+ "already_seen": 144,
+ "residual": 513,
+ "candidates": 111,
+ "candidates_strict": 37,
+ "screened_set": "strict candidates only",
+ "recall_known": {
+  "10.5281/zenodo.7991775": "missing",
+  "10.6084/m9.figshare.15050277": "record",
+  "10.5281/zenodo.13333019": "record",
+  "10.5281/zenodo.13328931": "record",
+  "10.5281/zenodo.13308835": "record"
+ }
+}

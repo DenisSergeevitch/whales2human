@@ -75,3 +75,24 @@ Searched `open-prs.tsv` (468 rows, 2026-12-26) for `1062`, `archive`, `dataset`,
 ## Already seen
 
 The #3256 result page and plan, the #1062 comment thread headlines, the two merged DataCite query blocks above. No query of this plan has been run.
+
+## Dated note 1, 2026-12-26, while coding the enumeration (before any record was screened)
+
+The first cursor run returned 484 records of a stated total of 657, and numbered pages of 200 returned 549, with pages of uneven length. So `enumerate.py` takes the union of three passes: (A) the plan's cursor pagination of the full query, (B) numbered pages of 200 on the full query, (C) one cursor query per taxon term with the same device group. The gap between the union and the stated total is reported. (On the run used, pass A alone returned all 657.)
+
+## Dated note 2, 2026-12-26, after the hand screen and before downloading any data file
+
+**Screen outcome so far** (saved by `residual.py`): 657 records, 144 already seen, 513 residual, 111 candidates, 37 strict candidates screened. None meets U1–U6. One strict candidate is a lead (Hakai killer-whale drone observations, 2019–2020, CC BY 4.0, but files only through an access-request form; fails U1).
+
+**A residual record outside the screened set, found post hoc** while reading the titles of residual records that the keyword filter dropped: figshare [10.6084/m9.figshare.6217754](https://doi.org/10.6084/m9.figshare.6217754), "Database for paper 'Spatial and temporal patterns of sound production in East Greenland narwhals'" (Blackwell, Tervo, Conrad, Sinding, Hansen, Ditlevsen, Heide-Jørgensen; data for Blackwell et al. 2018, PLOS One 13: e0198295). Its metadata lists one 48.65 MB text file (MD5 `f487f716cd116b6ee732964f57e856d0`) with one row per second: Datetime, Ind (whale name), Depth, Area (fjord), Buzz and **Call (1 if a call was begun by the tag wearer or another whale)**. No licence is shown (fails U1). The filter missed it because its metadata has no TWO term. Nothing in the repository, the #1062 thread or the earlier screens names it.
+
+Why it matters: #3256 found narwhal tag pairs (Balder & Eistla 2016, Mára & Thora 2014) but left U3 (no clock relation between the two tags) and U4 (no evidence the whales were together) open, and had call labels only for Eistla and Thora. If this file gives call onsets for Balder and Mára, a call heard on both tags can do both: it fixes the clock offset between the tags, and it shows that both tags were within hearing range of the same caller at that moment.
+
+**Decision, made now before opening the file.** Download the one file (48.65 MB, open link, no login) to a temporary name under the shared data folder, check the MD5, rename. Do not redistribute rows (no licence); publish counts only. Then run these checks:
+
+1. **Sanity check (published counts).** Ames et al. 2021 Results text, already reproduced from figshare 15050277 by #3256, gives 500 sounds in Eistla's record, 586 signals in Thora's and 26 in Freya's. Count the Call = 1 seconds per whale in this file and compare: a match is equality, and within ±2% is reported as "close". Also list the whales and their spans, and compare the names with the six of Blackwell et al. 2018.
+2. **Co-detection test, per pair whose two whales are both in the file.** Cue: the call onsets of the labelled whale's **own** calls (figshare 15050277 labels `contactCall`, `tonalCall`, `pulsedCall`, `mixedCall`) inside the pair's overlap. Target: the partner's Call = 1 seconds. For each lag L from −600 to +600 s in 1 s steps, M(L) counts the cue calls with at least one partner call onset at cue time + L ± 1 s. Statistic: max over L of M(L) and its lag L\*. Null: the same statistic after shifting the partner's call series circularly within the overlap by a random offset drawn uniformly from 3,600 to 43,200 s, in either direction (1,000 draws, seed 1). **Co-detection is shown** if the observed maximum is above the null's 99th percentile **and** L\* computed separately on the first and second half of the overlap agrees within ±2 s. The secondary cue (reported, not deciding) is every Call = 1 second of the labelled whale in this file.
+3. **What a pass would mean, and what it would not.** L\* estimates the offset between the two file clocks (part of U3), and each co-detected own call puts the partner's tag within hearing range of the labelled caller at that moment (evidence for U4 at those moments, not group membership over the deployment). The share of own calls co-detected at L\* is reported. U1 still fails, so the verdict "no usable collection" stands whatever the result.
+4. **Descriptive only:** the share of overlap seconds in which both whales of a pair have the same Area code.
+
+A failed sanity check is reported, and the co-detection test is run anyway, labelled accordingly.
