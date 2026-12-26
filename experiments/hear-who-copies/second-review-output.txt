@@ -1,0 +1,104 @@
+# A 19 March 2015 and the 078c break
+sw078a/sw078c: 9 matched codas at 721-875 s on 078c, break at 16346 s
+  before: covered 180, shared by the frozen rule 0; by depth gap 0-10 m 14, 10-50 m 58, 50-150 m 76, >=150 m 32
+  across: covered 0, shared by the frozen rule 0; by depth gap 0-10 m 0, 10-50 m 0, 50-150 m 0, >=150 m 0
+  after: covered 243, shared by the frozen rule 0; by depth gap 0-10 m 30, 10-50 m 82, 50-150 m 72, >=150 m 59
+sw078b/sw078c: 4 matched codas at 697-714 s on 078c, break at 16346 s
+  before: covered 111, shared by the frozen rule 0; by depth gap 0-10 m 18, 10-50 m 44, 50-150 m 20, >=150 m 29
+  across: covered 1, shared by the frozen rule 0; by depth gap 0-10 m 1, 10-50 m 0, 50-150 m 0, >=150 m 0
+  after: covered 9, shared by the frozen rule 0; by depth gap 0-10 m 3, 10-50 m 6, 50-150 m 0, >=150 m 0
+wide lag scan, +-25 s, same share rule: blocks passing (of the frozen shared blocks), and with the second tag moved by +300 and -300 s
+  sw090a/sw090b: 14 (14 of 14); moved 0, 0
+  sw119a/sw119b: 12 (12 of 12); moved 0, 0
+  sw078a/sw078c: 0 (0 of 0); moved 0, 0
+  sw078b/sw078c: 0 (0 of 0); moved 0, 0
+sw078c/sw078d, five equal gaps in a row (2 ms): 37 matches at offset 586.553 s, next offset 5
+
+# B least number of wrong credits proved by the double listings
+sw090a/sw090b: double-listed 446 of 20902 on A (2.13%), 446 of 22094 on B (2.02%); at least 446 wrong of 42996 credits = 1.04%; for one list alone the minimum is 0
+sw119a/sw119b: double-listed 471 of 15558 on A (3.03%), 471 of 16453 on B (2.86%); at least 471 wrong of 32011 credits = 1.47%; for one list alone the minimum is 0
+both pairs: at least 917 of 75007 = 1.22%
+
+# C 119a/b coda offsets in order of time (ms from the frozen constant clock)
+bout (gap > 120 s)	codas	min	median	max	SD
+1976-2066 s	12	-2.80	-2.65	-2.00	0.34
+2891-3062 s	26	-1.40	+0.10	+2.20	1.04
+3562-3661 s	16	-7.60	-0.65	+2.60	2.69
+3860-3898 s	4	-13.80	-13.55	-13.00	0.39
+4442-4506 s	17	+11.90	+12.30	+12.50	0.16
+swing 26.3 ms between 3894 and 4446 s = 48 ppm if it were clock drift; fitted drift on 090a/b -5.65 ppm
+clock	codas	residual ms	allowance without its distance term ms	train lags ms	decided of 12
+frozen, all codas	75	6.85	30.6	+10.13 to +13.15	0
+without the last bout	58	3.98	21.9	+10.48 to +13.50	0
+last bout only	17	0.17	10.5	-2.17 to +0.85	0
+line through all (T-1940)	75	5.54	26.6	+2 to +6	0	slope +4.76 ppm
+
+# E choice of the chain threshold on decoys only (blocks passing in 4 decoys, all four pairs, 078 before the break)
+  at least 6 clicks: 0 of 4102
+  at least 8 clicks: 0 of 4102
+  at least 10 clicks: 0 of 4102
+  at least 12 clicks: 0 of 4102
+  at least 15 clicks: 0 of 4102
+  at least 20 clicks: 0 of 4102
+chain threshold 6
+
+# D and E planted trains, blocks found / covered blocks (real shared blocks left out)
+the maker's clicks are copied onto the other list; constant horizontal distance; 1500 m/s; the other whale's own clicks stay
+share of clicks copied: 100%
+  sw090a/sw090b maker A, 0 m apart: 10-50 m frozen 54, chain 114 of 114; 50-150 m frozen 90, chain 200 of 200; >=150 m frozen 34, chain 94 of 94
+  sw090a/sw090b maker B, 0 m apart: 10-50 m frozen 56, chain 114 of 114; 50-150 m frozen 92, chain 200 of 200; >=150 m frozen 37, chain 94 of 94
+  sw090a/sw090b maker A, 100 m apart: 10-50 m frozen 110, chain 114 of 114; 50-150 m frozen 117, chain 200 of 200; >=150 m frozen 34, chain 94 of 94
+  sw090a/sw090b maker B, 100 m apart: 10-50 m frozen 109, chain 114 of 114; 50-150 m frozen 115, chain 200 of 200; >=150 m frozen 42, chain 94 of 94
+  sw090a/sw090b maker A, 300 m apart: 10-50 m frozen 114, chain 114 of 114; 50-150 m frozen 171, chain 200 of 200; >=150 m frozen 49, chain 94 of 94
+  sw090a/sw090b maker B, 300 m apart: 10-50 m frozen 114, chain 114 of 114; 50-150 m frozen 173, chain 200 of 200; >=150 m frozen 50, chain 94 of 94
+  sw090a/sw090b maker A, 600 m apart: 10-50 m frozen 114, chain 114 of 114; 50-150 m frozen 194, chain 200 of 200; >=150 m frozen 70, chain 94 of 94
+  sw090a/sw090b maker B, 600 m apart: 10-50 m frozen 114, chain 114 of 114; 50-150 m frozen 196, chain 200 of 200; >=150 m frozen 68, chain 94 of 94
+  sw119a/sw119b maker A, 0 m apart: 10-50 m frozen 46, chain 85 of 85; 50-150 m frozen 32, chain 90 of 90; >=150 m frozen 23, chain 74 of 74
+  sw119a/sw119b maker B, 0 m apart: 10-50 m frozen 46, chain 85 of 85; 50-150 m frozen 34, chain 90 of 90; >=150 m frozen 25, chain 74 of 74
+  sw119a/sw119b maker A, 100 m apart: 10-50 m frozen 80, chain 85 of 85; 50-150 m frozen 51, chain 90 of 90; >=150 m frozen 23, chain 74 of 74
+  sw119a/sw119b maker B, 100 m apart: 10-50 m frozen 83, chain 85 of 85; 50-150 m frozen 52, chain 90 of 90; >=150 m frozen 27, chain 74 of 74
+  sw119a/sw119b maker A, 300 m apart: 10-50 m frozen 85, chain 85 of 85; 50-150 m frozen 73, chain 90 of 90; >=150 m frozen 28, chain 74 of 74
+  sw119a/sw119b maker B, 300 m apart: 10-50 m frozen 85, chain 85 of 85; 50-150 m frozen 74, chain 90 of 90; >=150 m frozen 31, chain 74 of 74
+  sw119a/sw119b maker A, 600 m apart: 10-50 m frozen 85, chain 85 of 85; 50-150 m frozen 89, chain 90 of 90; >=150 m frozen 45, chain 74 of 74
+  sw119a/sw119b maker B, 600 m apart: 10-50 m frozen 85, chain 85 of 85; 50-150 m frozen 89, chain 90 of 90; >=150 m frozen 43, chain 74 of 74
+share of clicks copied: 50%
+  sw090a/sw090b maker A, 0 m apart: 10-50 m frozen 26, chain 58 of 114; 50-150 m frozen 40, chain 96 of 200; >=150 m frozen 16, chain 48 of 94
+  sw090a/sw090b maker B, 0 m apart: 10-50 m frozen 27, chain 65 of 114; 50-150 m frozen 36, chain 108 of 200; >=150 m frozen 13, chain 56 of 94
+  sw090a/sw090b maker A, 100 m apart: 10-50 m frozen 76, chain 63 of 114; 50-150 m frozen 59, chain 124 of 200; >=150 m frozen 16, chain 42 of 94
+  sw090a/sw090b maker B, 100 m apart: 10-50 m frozen 79, chain 67 of 114; 50-150 m frozen 51, chain 119 of 200; >=150 m frozen 16, chain 57 of 94
+  sw090a/sw090b maker A, 300 m apart: 10-50 m frozen 108, chain 51 of 114; 50-150 m frozen 115, chain 124 of 200; >=150 m frozen 26, chain 52 of 94
+  sw090a/sw090b maker B, 300 m apart: 10-50 m frozen 109, chain 63 of 114; 50-150 m frozen 105, chain 121 of 200; >=150 m frozen 26, chain 62 of 94
+  sw090a/sw090b maker A, 600 m apart: 10-50 m frozen 114, chain 62 of 114; 50-150 m frozen 163, chain 131 of 200; >=150 m frozen 36, chain 51 of 94
+  sw090a/sw090b maker B, 600 m apart: 10-50 m frozen 113, chain 62 of 114; 50-150 m frozen 160, chain 142 of 200; >=150 m frozen 38, chain 55 of 94
+  sw119a/sw119b maker A, 0 m apart: 10-50 m frozen 17, chain 52 of 85; 50-150 m frozen 14, chain 51 of 90; >=150 m frozen 9, chain 32 of 74
+  sw119a/sw119b maker B, 0 m apart: 10-50 m frozen 21, chain 51 of 85; 50-150 m frozen 19, chain 60 of 90; >=150 m frozen 11, chain 38 of 74
+  sw119a/sw119b maker A, 100 m apart: 10-50 m frozen 57, chain 51 of 85; 50-150 m frozen 23, chain 58 of 90; >=150 m frozen 13, chain 35 of 74
+  sw119a/sw119b maker B, 100 m apart: 10-50 m frozen 56, chain 58 of 85; 50-150 m frozen 25, chain 67 of 90; >=150 m frozen 12, chain 40 of 74
+  sw119a/sw119b maker A, 300 m apart: 10-50 m frozen 80, chain 55 of 85; 50-150 m frozen 49, chain 57 of 90; >=150 m frozen 12, chain 50 of 74
+  sw119a/sw119b maker B, 300 m apart: 10-50 m frozen 83, chain 62 of 85; 50-150 m frozen 46, chain 62 of 90; >=150 m frozen 15, chain 43 of 74
+  sw119a/sw119b maker A, 600 m apart: 10-50 m frozen 85, chain 63 of 85; 50-150 m frozen 68, chain 70 of 90; >=150 m frozen 22, chain 47 of 74
+  sw119a/sw119b maker B, 600 m apart: 10-50 m frozen 85, chain 55 of 85; 50-150 m frozen 69, chain 65 of 90; >=150 m frozen 26, chain 45 of 74
+both pairs, depth gap 50 m or more:
+  100% copied, maker A, 0 m: frozen rule 179 of 458 (39%), chain screen 458 of 458 (100%)
+  100% copied, maker B, 0 m: frozen rule 188 of 458 (41%), chain screen 458 of 458 (100%)
+  100% copied, maker A, 100 m: frozen rule 225 of 458 (49%), chain screen 458 of 458 (100%)
+  100% copied, maker B, 100 m: frozen rule 236 of 458 (52%), chain screen 458 of 458 (100%)
+  100% copied, maker A, 300 m: frozen rule 321 of 458 (70%), chain screen 458 of 458 (100%)
+  100% copied, maker B, 300 m: frozen rule 328 of 458 (72%), chain screen 458 of 458 (100%)
+  100% copied, maker A, 600 m: frozen rule 398 of 458 (87%), chain screen 458 of 458 (100%)
+  100% copied, maker B, 600 m: frozen rule 396 of 458 (86%), chain screen 458 of 458 (100%)
+  50% copied, maker A, 0 m: frozen rule 79 of 458 (17%), chain screen 227 of 458 (50%)
+  50% copied, maker B, 0 m: frozen rule 79 of 458 (17%), chain screen 262 of 458 (57%)
+  50% copied, maker A, 100 m: frozen rule 111 of 458 (24%), chain screen 259 of 458 (57%)
+  50% copied, maker B, 100 m: frozen rule 104 of 458 (23%), chain screen 283 of 458 (62%)
+  50% copied, maker A, 300 m: frozen rule 202 of 458 (44%), chain screen 283 of 458 (62%)
+  50% copied, maker B, 300 m: frozen rule 192 of 458 (42%), chain screen 288 of 458 (63%)
+  50% copied, maker A, 600 m: frozen rule 289 of 458 (63%), chain screen 299 of 458 (65%)
+  50% copied, maker B, 600 m: frozen rule 293 of 458 (64%), chain screen 307 of 458 (67%)
+
+# E chain screen on the real lists: blocks passing by depth gap (four decoys)
+sw090a/sw090b: 0-10 m 14 of 33 (0, 0, 0, 0); 10-50 m 1 of 115 (0, 0, 0, 0); 50-150 m 0 of 200 (0, 0, 0, 0); >=150 m 0 of 94 (0, 0, 0, 0)
+    not in the frozen list: 1 block
+sw119a/sw119b: 0-10 m 12 of 38 (0, 0, 0, 0); 10-50 m 0 of 85 (0, 0, 0, 0); 50-150 m 0 of 90 (0, 0, 0, 0); >=150 m 0 of 74 (0, 0, 0, 0)
+sw078a/sw078c: 0-10 m 0 of 14 (0, 0, 0, 0); 10-50 m 0 of 58 (0, 0, 0, 0); 50-150 m 0 of 76 (0, 0, 0, 0); >=150 m 0 of 32 (0, 0, 0, 0)
+sw078b/sw078c: 0-10 m 0 of 18 (0, 0, 0, 0); 10-50 m 0 of 44 (0, 0, 0, 0); 50-150 m 0 of 20 (0, 0, 0, 0); >=150 m 0 of 29 (0, 0, 0, 0)
