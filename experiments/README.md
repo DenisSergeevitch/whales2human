@@ -5677,6 +5677,8 @@ Keep both arms of each comparison inside one recording window. Compare frozen pa
 
 The optional [encounter register](../tools/encounter-register.md) checks known overlaps and spent dates. Check the original records and open PRs for other views.
 
+**Before you write a plan,** `python3 -I tools/known_faults.py SOURCE` prints [what is known to be wrong](../tools/known-faults.md) in a source or a tag.
+
 Programs that open S06 files can get them without their known errors from [s06.py](../tools/s06.md), also unchanged old ones.
 Questions about hunting whales at the 32 sea-floor recorders of ADEON and AEON need no sound: [who clicked when](../tools/whale-minutes.md) has the whales minute by minute.
 The optional [null bench](../tools/null-bench.md) measures how often a chance comparison finds something when nothing is there.
@@ -60328,6 +60330,27 @@ python3 -I experiments/opening-tempo-within-whale/render_report.py
 ```
 
 Expect `VERDICT: REPLICATED_BOTH`, `S19A_FOCAL_BY_IDN_TYPE` `n=1288` (`10/13` dates scored, `Delta_MAE = +0.073758`, `beta = +0.605776`, `p_null = 0.0050`), `S01_NAMED_BY_IDN_TYPE` `n=2782` (`49/56` dates scored, `Delta_MAE = +0.044005`, `beta = +0.555126`, `p_null = 0.0050`), and `CHECK PASS` (`max_det_diff = 3.553e-15 < 1e-9`). Fixed seeds, no manual steps.
+
+## T-3170 Who makes the rows that look like codas
+
+[Result](../discoveries/coda-makers.md) · [plan](coda-makers/plan.md) · [program](coda-makers/makers.py) · [second program](coda-makers/second.py) · [checks after the score](coda-makers/after.py) · [picture](coda-makers/figure.py) · [clicks to look at](coda-makers/sets.csv) · [sound files with SHA-256](coda-makers/sound.csv) · [outputs](coda-makers/results)
+
+The score needs only the repository, Python 3.9 or later, numpy and scipy, and takes seconds. The pulses are measured in the sound: 4.67 GB from the open NOAA bucket, of which only the clicks are kept (18 MB). It needs soundfile and numba too, and matplotlib for the picture.
+
+```sh
+E=experiments/coda-makers; D=your-folder
+python3 $E/makers.py score                       # results/score.txt, results/blake.csv
+python3 $E/after.py                              # results/after.txt
+python3 $E/makers.py try                         # 10 s, made-up clicks, results/try.txt
+python3 $E/makers.py hear $D --split test        # 4.21 GB, 4 min. Also: development (0.43 GB), opened (0.03 GB)
+python3 $E/makers.py table $D                    # results/sets.csv, once all three parts are in the folder
+python3 $E/second.py $D                          # results/second.txt, results/curves.csv.gz
+python3 $E/figure.py                             # discoveries/coda-makers.png
+```
+
+Expect, in the corrected part, `Blake Escarpment, a sperm whale near 15 of 24 = 62% (25% to 83%)`, `no sperm whale near 4 of 71 = 6% (1% to 14%)` and `hypothesis: held`. "No sperm whale near" is the program's short name for: no whale with measured pulses was tracked nearby. The first score follows below it, with 42 of 65 and 6 of 76. It had rows from encounters of which a recording had been opened before the plan, in the development part or among the [166 of the check of #3099](coda-makers/before.csv).
+
+**For rows of clicks of your own:** write a `sets.csv` and a `sound.csv` with the same columns into a folder of yours and add `--lists that-folder` before `hear` or `table`. With `--sound a-folder` files that lie there are not fetched. No manual step.
 
 ## Cross-ocean replication of T-2020 same-date near-collisions
 
