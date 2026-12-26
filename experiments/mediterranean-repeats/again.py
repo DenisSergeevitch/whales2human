@@ -41,6 +41,7 @@ OWN = {"experiments/file_split": {"F": MED}, "experiments/type_flags": {"F": MED
        "experiments/recheck-disjoint-coda-tilt": {"D/S01.csv": "$D/S01/sperm-whale-dialogues.csv"}, "experiments/two-forms-apart/pieces": {"l": "0.15"}}
 PLACES = {"experiments/interior-break-balance/": [PACIFIC, MED], "experiments/local-file-span/": [MED]}         # their pages say "<Mediterranean CSV>"
 picked, first_blocks, first_run = rerun.chosen, names_again.filled, rerun.run_block
+OTHERS = "nothing", "sure", "first", "sham1", "sham2", "sham3"
 FEW = None                                                         # programs named with --programs
 
 
@@ -50,7 +51,7 @@ def text(program):
 
 def chosen(reads, only):
     programs, found, alone = picked(TABLE, only)
-    own = {f for f in found if re.search(TABLE, text(f)) and "one-day-two-names" not in f and Path(f).resolve() not in (HERE, HERE.with_name("repeats.py"))}
+    own = {f for f in found if re.search(TABLE, text(f)) and "one-day-two-names" not in f and "mediterranean-repeats" not in f}
     return programs, found, sorted(own & set(alone))
 
 
@@ -75,6 +76,7 @@ def blocks(wanted, programs):
             s["given"] = [f"/tmp/{a}" if re.fullmatch(r"[\w-]+\.json", a) else a for a in s["given"]]      # written by one program, read by the next
             s["given"] = [w for a in s["given"] for w in (a.split() if re.fullmatch(r"(\S+\.(csv|xlsx)\s*){2,}", a) else [a])]            # three tables in one variable
             s["given"] = [f"$D/{a}" if re.fullmatch(r"S0\w+\.(csv|xlsx)", a) else a for a in s["given"]]                                    # rerun.py leaves these names as they are
+            s["given"] = ["$D/IPI_dataset.xlsx" if a.endswith("/IPI_dataset.xlsx") else a for a in s["given"]]                             # a source of remote_endings.py, no output
             direct = re.search(TABLE, text(s["program"])) or any(re.search(GIVEN, a) for a in s["given"])
             s["id"] = 0 if s["id"] is not None and direct and not re.search("one-day-two-names|mediterranean-repeats", s["program"]) and (FEW is None or s["program"] in FEW) else None
             if s["id"] == 0:
@@ -133,8 +135,15 @@ def collect(out, works):
     programs, wanted, _ = chosen("", "")
     listed = {short(program, " ".join(given)) for program, *given in blocks(wanted, programs)[1]}
     for work in map(Path, works):
+        changed = {name: set(paths) for name, paths in json.loads((work / "changed.json").read_text()).items()}
         for r in rerun.results(work, "once"):
-            plain = json.loads((work / "runs" / r["file"]).read_text())["passes"]["plain"][r["step"]]
+            block = json.loads((work / "runs" / r["file"]).read_text())
+            plain = block["passes"]["plain"][r["step"]]
+            once = block["passes"].get("once", block["passes"]["plain"])[r["step"]]
+            if r["result"] == "differs" and plain["code"] == 0 != once["code"]:                    # it ends with a message of its own, such as "STOP: 5258 rows"
+                r["result"], r["note"] = "stops", (once["err"].strip().splitlines() or [""])[-1][:110]
+            for name in OTHERS:
+                r[name] = " ".join(filter(None, rerun.verdict(block, r["step"], name, changed[name]))) if name in block["passes"] else ""
             key, said = short(r["program"], r["arguments"]), (plain["out"], plain["code"])
             if key not in listed:                                      # an earlier run had filled in its words in another way
                 continue
@@ -151,8 +160,10 @@ def collect(out, works):
                 best[key] = r
     print("not run:", *sorted(" ".join(k) for k in listed - set(best)), sep="\n  ")
     rows = [best[k] for k in sorted(best)]
+    for r in rows:
+        r["note"] = re.sub(r"^subprocess\.CalledProcessError.*", "it starts another program, and that one stops", r["note"])         # no local path in the table
     with open(out, "w", newline="") as f:
-        w = csv.DictWriter(f, ("program", "arguments", "result", "note", "opened", "page"), extrasaction="ignore", lineterminator="\n")
+        w = csv.DictWriter(f, ("program", "arguments", "result", "note", *OTHERS, "opened", "page"), extrasaction="ignore", lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
     print(len(rows), "commands:", ", ".join(f"{n} {k}" for k, n in Counter(r["result"] for r in rows).most_common()))

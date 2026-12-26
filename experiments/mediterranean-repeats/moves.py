@@ -6,7 +6,7 @@ For every command it pairs the numbers of the two outputs, line by line. A numbe
 it equals an output in the digits given there (also times 100 or 1000, or with the other sign), and no equal output keeps those digits.
 A count, a number without a point, has to equal a count.
 MOVES.csv has one row for each such number. "several" means that outputs with different new values fit it, then the closest is given.
-STUDIES.csv has one row for each study. Read a row before you trust it: a short number can fit an output by chance.
+STUDIES.csv has one row for each study, with the class of the plan. "Only counts move" also stands for digits that no page gives. Read a row before you trust it: a short number can fit an output by chance.
 """
 import bisect
 import csv
@@ -86,7 +86,10 @@ def main():
                 p = r["program"].removeprefix("experiments/")
                 study = p.split("/")[0] if "/" in p else re.sub(r"_(check|stress|diagnostics)$", "", p[:-3])
                 b = json.loads((work / "runs" / r["file"]).read_text())["passes"]
-                pairs[study] += couples(b["plain"][r["step"]], b.get("once", b["plain"])[r["step"]])
+                a, b = b["plain"][r["step"]], b.get("once", b["plain"])[r["step"]]
+                if r["result"] == "differs" and a["code"] == 0 != b["code"]:                           # stopped by its own check, no result
+                    continue
+                pairs[study] += couples(a, b)
                 if r["result"] == "not read":                          # its numbers cannot move
                     continue
                 commands[study].add((r["program"], r["arguments"]))
@@ -109,15 +112,19 @@ def main():
                     stay += new == ()
         decimals = [f for f in found if "." in f["number"]]
         rows += found
-        studies.append(dict(study=study, pages=" ".join(own), commands=len(commands[study]), changed="yes" if changed[study] else "no", moves=" ".join(sorted(notes[study])),
+        kind = "a number moves" if decimals else "only counts move" if changed[study] else "nothing changes"         # no verdict does, see the README
+        studies.append(dict(study=study, pages=" ".join(own), commands=len(commands[study]), outcome=kind, moves=" ".join(sorted(notes[study])),
                             numbers_move=len(decimals), counts_move=len(found) - len(decimals), stay=stay))
     for name, table in ((sys.argv[1], rows), (sys.argv[2], studies)):
         with open(name, "w", newline="") as f:
             w = csv.DictWriter(f, table[0], lineterminator="\n")
             w.writeheader()
             w.writerows(table)
-    print(len(studies), "studies,", sum(s["changed"] == "yes" for s in studies), "with a changed output,", sum(s["numbers_move"] > 0 for s in studies),
-          "with a number on a page that moves,", sum(s["numbers_move"] for s in studies), "such numbers,", sum(s["stay"] for s in studies), "stay")
+    kinds = [s["outcome"] for s in studies]
+    print(len(studies), "studies:", ", ".join(f"{kinds.count(k)} {k}" for k in ("a number moves", "only counts move", "nothing changes")))
+    size = [abs(r["without"] - x) / abs(x) if (x := value(r["number"])) else 1 for r in rows if "." in r["number"]]
+    print(len(size), "numbers with a point move,", sum(x <= .05 for x in size), "of them by a twentieth or less,", sum(x > .1 for x in size), "by more than a tenth;",
+          sum(s["stay"] for s in studies), "stay")
 
 
 if __name__ == "__main__":
