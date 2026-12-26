@@ -144,6 +144,7 @@ What we saw after the score has no vote ([output](../experiments/gulf-water/yard
 - **At the best value water makes little.** Then whales of Jordan Basin are 1.2 to 1.5 times as far as we measured, and the water of the model gives two whales a likeness of +0.01 to +0.03, where real ones have +0.35. It is as much alike as they are in 2.9% of tries at most.
 - **The hour fits too.** In Jordan Basin the answer is greatest with the tide of the model on time or an hour early. With the hours of whole weeks moved at random it is as great in 0.2% of tries.
 - **One yardstick for all places** would have met the rule, 4.0% at most. We had not chosen it, because the tide is stronger at one place and most pairs come from the other.
+- **The lower end is close to 0.** Drawn by weeks, two weeks or runs of dates the interval of Jordan Basin stays above 0. Drawn by days or by four weeks it just includes it, -0.005 and -0.018 ([output](../experiments/gulf-water/yardstick-break.txt)).
 - **It need not be the same on every day.** Whales of Jordan Basin on days with a pair answer with +0.18 (-0.01 to 0.31), those of other days with +0.02 (-0.09 to 0.16). The two may still be alike.
 
 **At the entrance the answer is only +0.03 per km,** a fifth of that in Jordan Basin ([output](../experiments/gulf-water/yardstick-check.txt)). Either the whales heard there are much farther away, for example in the deep water before the channel, or they are not carried in full. We do not know.
@@ -156,7 +157,7 @@ Before this we had asked the whales of one more recorder for north, as at the en
 
 ## What this does not say
 
-- **"With the tide" need not mean carried.** Whales that swim along with the stream look the same. A recorder that leans to and fro with the tide would look a little like it, too. At the entrance @lemonleks [worked out](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8093882058) that this is too small by far. Inside nobody has.
+- **"With the tide" need not mean carried.** Whales that swim along with the stream look the same. **A recorder that leans with the tide does not make it.** @lemonleks [worked that out](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8093882058) for the entrance. Inside, a mast that leans by one degree for each 0.1 m/s, nearly 3 degrees at the most, would give 0.003 per km at best, even if all sounds came in from 20 degrees up ([output](../experiments/gulf-water/yardstick-break.txt)).
 
 - **Not that water is ruled out inside.** It fell short for whales at 1 m/s, and not safely for whales at measured speeds or distances, nor by the yardstick.
 - **The model is no measurement.** At the entrance its tide agrees with moorings. For slower currents inside we know of no check.
