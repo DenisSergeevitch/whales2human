@@ -1,0 +1,13 @@
+# Primary replay export for independent checks
+
+Before scoring, 26 December. From the repository root, run
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -I experiments/finish-clock/fit.py PRIVATE_DIR
+The default input is experiments/marmoset-call-again/cage-kinds.csv.gz and can be overridden with --input FILE. PRIVATE_DIR must be new. The CSV exports below are private diagnostics, never commit them.
+
+* rows.csv.gz, one real eligible row per key. Header pair,setting,target,tick,y,a,d,a10,d20,kindA,ageB,ageA,kindB,A10,A30,B10,B30,mid,end,late. Target is B, tick is the integer grid coordinate t/0.1. a,d printed as exact decimal seconds. a10=floor(10a), d20=floor(20d). Age values are zero-based indices into [0,.2,.4,.8,1.6,3.2,6.4,12.8,25.6]. Empty kind or no B call is encoded as the literal string <missing>. mid,end,late correspond to k=.5,1,1.5.
+* coef.csv, header direction,pair,rule,feature,level,value. direction is target setting class "together" or "out" (both 1-out and 2-out pooled), pair is the test pair. rule is H,mid,end,late. feature=intercept,a,d,mid,end,late has empty level. Categorical feature names match rows.csv.gz, with level the actual value printed there. Missing coefficients for unseen test levels imply zero. Slopes use seconds. Numeric estimates printed to 17 significant digits.
+* pred.csv.gz, header pair,setting,target,tick,H,mid,end,late. Four held-out **logits** (not probabilities). All scores computed via stable log likelihood.
+* shifts.csv, header direction,pair,delta,n,y,gain. delta in seconds. n and y are pooled rows and hits. gain is end minus H in bits per 1,000, within test pair. Includes delta 0.
+* No private shifted rows by default. All controls use exactly the real A candidates and shifted B eligibility, age, kind, counts, outcome.
+
+Interpretations fixed before fitting. A,B roles are local animal numbers 1 and 2. The age bin starting at 25.6 includes no previous event (the plan says “with no earlier event grouped with the longest age”). The previous A end means the latest end among **earlier rows**, including ties ordered by source line. B at shifted t+delta uses its untrimmed original stream and the same guard on B alone. No second application of the coverage cut to t+delta. Boundary t+0.1 included for the binary outcome, t itself excluded. Exact decimal input precedes all cut decisions. Each test-pair assessment of variation pools both targets and, for out, both settings. The independent Bernoulli expected difference and standard deviation are for the same equal-pair estimand, with per-row weights 1000/(number of test pairs × rows in this pair). The main contrasts use pair-deletion means without refitting.
