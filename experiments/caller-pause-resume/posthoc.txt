@@ -1,0 +1,30 @@
+POST HOC. Annotated span (first to last S19A row) per tag, record length, seconds >=100 m inside the span
+  sw14_106a span 10000-30623 s of 30624 s, deep seconds in span 17516, rows 105
+  sw14_106b span 26934-27710 s of 32119 s, deep seconds in span 68, rows 68
+  sw14_114a span 24044-24044 s of 27987 s, deep seconds in span 1, rows 1
+  sw14_114b span 3535-21878 s of 23359 s, deep seconds in span 15282, rows 50
+  sw14_119a span 1975-4506 s of 33439 s, deep seconds in span 26, rows 95
+  sw14_119b span 105-2636 s of 31579 s, deep seconds in span 27, rows 94
+  sw15_061b span 126-25086 s of 26799 s, deep seconds in span 16983, rows 1270
+  sw15_078a span 408-9476 s of 35569 s, deep seconds in span 0, rows 182
+  sw15_078b span 1939-13222 s of 18929 s, deep seconds in span 3006, rows 14
+  sw15_078c span 697-16345 s of 16346 s, deep seconds in span 7587, rows 58
+  sw15_085a span 53-22550 s of 34229 s, deep seconds in span 6505, rows 427
+  sw15_090a span 607-33734 s of 36850 s, deep seconds in span 17738, rows 333
+  sw15_090b span 3273-32284 s of 32479 s, deep seconds in span 15316, rows 295
+  sw15_091a span 6774-15198 s of 31530 s, deep seconds in span 5144, rows 119
+  sw15_091b span 5865-28270 s of 29539 s, deep seconds in span 17708, rows 128
+  sw15_097a span 485-688 s of 23059 s, deep seconds in span 174, rows 44
+  sw15_100a span 9493-10283 s of 20509 s, deep seconds in span 134, rows 47
+  sw15_100b span 96-19113 s of 33919 s, deep seconds in span 7109, rows 173
+  sw16_103a span 3266-21827 s of 22117 s, deep seconds in span 13903, rows 134
+  sw16_115b span 49-236 s of 3219 s, deep seconds in span 136, rows 45
+  sw16_133a span 287-20374 s of 22279 s, deep seconds in span 15839, rows 52
+  sw16_134a span 14-472 s of 13509 s, deep seconds in span 83, rows 42
+
+POST HOC. Own codas at >=100 m that start 10-600 s after the last regular click of the dive (the cue codas):
+(per-coda rows withheld: the S429C terms forbid anything that locates a click)
+
+dev: 76 codas; next regular click within 30 s 0; surfaced before any click 71; another own coda within 30 s 68; rising (vz<0) 71; next regular click after 30 to 500 s 5, over 500 s or none 71
+
+later: 40 codas; next regular click within 30 s 3; surfaced before any click 37; another own coda within 30 s 32; rising (vz<0) 37; next regular click after 30 to 500 s 0, over 500 s or none 37
