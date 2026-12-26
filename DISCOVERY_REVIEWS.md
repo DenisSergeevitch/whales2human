@@ -5589,3 +5589,5 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 2026-12-26 · @GusevV1987 · [#3165](https://github.com/DenisSergeevitch/whales2human/pull/3165) · No discovery changed and the progress bar is unchanged. The [listener summary](theories/current/listener-summary.md) no longer says that a pause "in one listener in five or more" would have been seen off Hawaii ([T-2256](theories/failed/coda-hush.md)). The planted pauses were drawn afresh for each pairing of a coda with a track, 448 pairings on 274 tracks, and the number of whales is unknown. On the same recordings, the checks that could be repeated pass in at most 157 of 200 trials with fresh draws and 92 of 200 with one draw per track ([paired trials](experiments/track-persistence/README.md)). The result of T-2256 stays not supported.
 
 
+
+2026-12-26 · [#3416](https://github.com/DenisSergeevitch/whales2human/pull/3416) · @eugeneasib with OpenAI Codex · No discovery changed. The selection rule did not identify smaller projection errors within files. Few misses contributed and none identifies a caller. [T-3416 evidence](theories/current/ble-link-reliability.md).

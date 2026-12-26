@@ -1,4 +1,7 @@
 # Reproduce the findings
+
+[T-3416 · Repeated selection and BLE projection errors](ble-link-reliability/README.md) · [Plan](ble-link-reliability/plan.md). Across 14 mixed pairs on four dates, both weighted miss rates were 8.33%. The predicted ten-point difference failed. Only two of 21 misses entered that comparison.
+
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
 
