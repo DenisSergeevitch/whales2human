@@ -22,19 +22,12 @@ The [April counterexample](../theories/failed/vertical-order.md) fails the
 nominal path bound even with highly similar waveforms. A listener already
 tilting before a cue cannot establish initiation at that cue.
 
-The standard-library check verifies routing, file links and nine worked examples of overlap, coverage, prior movement and bounded arrival order. The examples assume the supplied encounter keys and path decisions. Review
+For every bundled skill, the standard-library check verifies that `SKILL.md` starts with its folder name and a description, and that relative links in its Markdown files lead to something in this repository. It also checks the routing to the two whale guides and nine worked examples of overlap, coverage, prior movement and bounded arrival order. The examples assume the supplied encounter keys and path decisions. Review
 these cases by hand when changing the guides. No extra permissions, software
 or field contact are needed.
-
-## Expanded skill checks (2026-12-26)
-
-`tools/check_whale_guides.py` wraps execution in `main(root: Path | None = None) -> int` behind an `if __name__ == "__main__":` guard so it can be imported without side effects. Alongside the original `whale-data-audit` / `whale-acoustic-validation` routing checks and nine worked `disposition()` examples, it validates every skill directory under `.agents/skills/` for a `SKILL.md` with YAML frontmatter (`name:` matching the directory name and non-empty `description:`), a non-empty body, and valid relative Markdown file links inside the repository (ignoring fenced code blocks, inline code spans, external URLs, `#anchors`, and placeholders).
-
-Offline standard-library unit tests in [`tools/test_whale_guides.py`](test_whale_guides.py) verify clean importability, synthetic temporary-repository pass/fail cases (valid skill layout, missing frontmatter/description, mismatched name, empty body, broken or escaping relative links, missing whale-guide routing), `disposition()` examples, and the live repository.
 
 ## Check from the repository root
 
 ```sh
 python3 -I tools/check_whale_guides.py
-python3 -I tools/test_whale_guides.py
 ```
