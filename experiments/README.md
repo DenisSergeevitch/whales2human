@@ -150,6 +150,8 @@ Expect `SELF_TEST PASS` and `PASS 8193 calls 124 groups ORD_SHARE=0.182892 RAW_S
 
 [T01 · Two recent hunting depths](../theories/current/recent-buzz-layer.md#replay-and-evidence-limits) · [Plan](recheck-recent-buzz-layer/plan.md). Replay on pinned S160W. Expect 281 issues, 278 scores and only five band hits that can change cue under the local control.
 
+[T-3365 · Within-hunt warning](../theories/failed/within-hunt-warning.md#accounting-and-replay) · [Plan](within-hunt-warning/plan.md) · [Output](within-hunt-warning/output.txt). Rebuild 777 paired forecasts from S429C and check the within-run saving by pairwise differences.
+
 [T-3018 · Early and late coda tilt](recheck-disjoint-coda-tilt/README.md) · [Result](../theories/current/disjoint-coda-tilt.md). Replay and independently recount the late spacing forecast on four pinned CSVs.
 
 [T02 · A third listener](../theories/failed/third-listener.md) · [Methods and replay](third-listener/README.md) · [Archive search](third-listener/archives.md). Check the next local voice and wearer depth in Dominica. Compare Norwegian foraging trios separately.
@@ -47197,6 +47199,8 @@ retains all 1,788 primary and three separate forecasts.
 
 ## Side by side
 
+[T-1171 pace cutoff audit](../theories/failed/pace-cutoff.md#replay) · [Plan](pace-cutoff/plan.md) · [#3363](https://github.com/DenisSergeevitch/whales2human/pull/3363). Two calculations find 6,269 of 7,492 rows change when future clicks are removed. Replay from the same track table.
+
 [Plan](beat-pace-plan.md) · [scorer](beat_pace.py) · [followed tracks as text](beat-pace-trains.txt) and their [reader](beat_trains.py) · [independent recount](beat_pace_check.py) · [control and post hoc checks](beat_pace_posthoc.py) · [click tables](beat_clicks.py) · [recorded outputs](beat-pace-checks.md) · [result](../theories/current/side-by-side.md).
 
 The [changing-delay audit](../theories/failed/moving-search-copy.md) uses those followed tracks to test a delayed-copy explanation. Run `python -I experiments/moving-search-copy/score.py` from the repository root. No real pair passed the [planned screen](moving-search-copy/plan.md) in 1,049 covered minutes. The October control fell one recovery short, so the test is inconclusive.
@@ -52420,6 +52424,26 @@ tick or zero, history and updated probability). Both give development
 Brier .288243 → .281800 and April .074380 → .050930 at first decisions.
 The recount prints development then April errors in each four-number list.
 The two tests of seams and future inputs use synthetic traces only.
+
+### Posture and first warnings
+
+[T-509 sensitivity](../theories/current/pace-before-tilt.md#four-april-warnings-depend-on-posture)
+· [Plan](pace-before-tilt/posture-plan.md) · [Repair](nose-axis/frame.py).
+Use the same D, versions and source terms as [above](#pace-before-tilt)
+and the pinned [stays](nose-axis/stays.csv). No manual assignments.
+
+```sh
+python3 -I experiments/pace-before-tilt/test_posture.py
+python3 -I experiments/pace-before-tilt/posture.py "$D"
+python3 -I experiments/pace-before-tilt/check_posture.py "$D"
+```
+
+Compare the decision lines through prior depth change, in order. Expect
+15 published and 11 revised first warnings. The independent reader
+prints aligned, worn, continuous and first counts (136/108/39/15 and
+122/94/31/11). Both give development .288243 → .281800 and April
+.074380 → .050930. All eight distinct development rotations tie.
+The synthetic test checks repair boundaries and the first forecast tick.
 
 ## Search clicks and turn reversal
 
