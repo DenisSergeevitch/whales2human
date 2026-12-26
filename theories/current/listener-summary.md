@@ -31,13 +31,6 @@
 | **makes slow clicks** (males) | hunt less in the next minute? | No average change, 1,047 cases | [T-2038](../../discoveries/slow-click-listeners.md) |
 | **any of nine cues** | shift by 10 m on average, when deep? | Excluded in 24 of 27 pairs of cue and move, in 16 if one limit must hold for all. Codas partly open. A single 10 m descent was planted for one cue only, a companion that starts to click again: found in 10 to 79 of 200 trials, and in 6 to 10 with nothing planted | [T-1667](listener-map.md), [T-1791](restart-dose.md) |
 
-**Which tag starts a feeding buzz?** The [Norwegian chart repair](../../experiments/buzz-marks/README.md)
-touches 116 of the 1,121 paired windows in [T-1286](../failed/buzz-side.md).
-[Archived events](buzz-key.md) support all 257 repaired minutes. That
-still leaves the choice between responding to a partner's buzz and
-discounting one's own. Score a named recipient's absolute chance of
-starting, including windows when both or neither start.
-
 ## What does recur: companions hunt at the same times
 
 Most near companions hunt in the same minutes (+.39, [T-1351](hunt-together.md)) and often begin together. In 14 of 38 such starts the second whale had left the surface before either of the two clicked ([T-1362](first-click-cue.md)). Whales of one place and hour share [course, depth and pace](../../discoveries/shared-hour.md). So the others of an hour foretell a little of what one whale does, and no page shows that sound is the reason.
@@ -64,6 +57,13 @@ On the reused T-2911 click records, the retrospective hunt-start flag gave 16 hi
 Of 318 pages picked by topic and title and read in full, 303 ask the question at least in part: 131 after buzzes, 108 after codas. **275 of the 303 (91%) use, at least in part, the Dominica tags of 2014 to 2016 or the Norwegian tags.** 56 name one and the same table, of four pairs tagged in 2019.
 
 **Most of the Norwegian pairs were not shown to be together.** Of nine only one, 241, has good evidence of having been close. Four were some 5 to 54 km apart at times, and for four nobody knows ([T-401](../failed/norway-pair-separation.md)). A miss on the other eight says little about listening. No page shows that a listener heard the sound. At best its own tag shows that the sound arrived.
+
+**Which tag starts a feeding buzz?** The [Norwegian chart repair](../../experiments/buzz-marks/README.md)
+touches 116 of the 1,121 paired windows in [T-1286](../failed/buzz-side.md).
+[Archived events](buzz-key.md) support all 257 repaired minutes. That
+still leaves the choice between responding to a partner's buzz and
+discounting one's own. Score a named recipient's absolute chance of
+starting, including windows when both or neither start.
 
 **Was the plan there first?** *Added 25 December 2026 in [#2810](https://github.com/DenisSergeevitch/whales2human/pull/2810):* git shows it before the first outcome file on 281 of the 303 pages, open and retired alike. Half of these plans are less than 8 minutes older, so this shows order and not that nobody had looked. Three pages say themselves that the public plan came after the score ([T-2810](../../experiments/plan-order/README.md)).
 
