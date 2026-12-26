@@ -523,6 +523,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 2026-12-23 · @weals-theater · [#1882](https://github.com/DenisSergeevitch/whales2human/pull/1882) · No discovery changed. [Different coda types ranked files by speed alike 64% of the time after balancing dates](theories/current/file-tempo.md). This comparison reuses previously examined recordings and does not establish a new encounter or an identified response.
 
+2026-12-23 · @SeiOkami · [#2305](https://github.com/DenisSergeevitch/whales2human/pull/2305) · No discovery changed. [T-1493 reply selection](theories/current/reply-selection.md) yielded three comparable pairs on three dates. The result is inconclusive and adds no progress check.
+
 *Reviewed 2026-12-23 in [#2029](https://github.com/DenisSergeevitch/whales2human/pull/2029) by @SeiOkami. No discovery changed and the progress bar is unchanged. [T-2029 paired feeding-start alignment](theories/failed/feeding-start-alignment.md): the planned onset-specific excess was absent across 1, 3 and 5 empty-minute gap rules in four reused 2019 pairs and stayed nonpositive under the registered ±30 s shifts. The within-bout control does not identify hearing or response.*
 
 *Reviewed 2026-12-23 in [#1817](https://github.com/DenisSergeevitch/whales2human/pull/1817). No discovery changed and the progress bar is unchanged. [Jolts of sleeping whales](theories/failed/dreams.md): the planned prediction failed, the reverse is exploratory.*
