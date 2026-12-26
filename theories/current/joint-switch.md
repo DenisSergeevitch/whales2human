@@ -1,5 +1,7 @@
 # T-1752 · Do two voices change the kind of coda together?
 
+**Added on 25 December 2026: with both known faults of this test mended, it passes its old rule, +.050, p .040.** The faults were caller numbers that start again in each conversation and a rule of kinds that mixes types. Neither repair does it alone. **We do not claim it:** the lead was seen on these dates before, as many cuts at other places give +.031 on average, and this is one of several readings. "Not shown" no longer stands in the best reading, and "shown" needs new dates. [Numbers and checks](../../experiments/listed-types/README.md#both-repairs-at-once).
+
 **Added on 24 December 2026: the planned "not shown" (p .75) is superseded by a reading inside conversations.** [T-2595](one-name.md) found that on 2 March 2015 the caller numbers start again in every conversation. This test followed them through whole files, and half of its pairs contain a step from one conversation into another. That cost the test part of its sensitivity: a planted link with 13% of changes shared is found in 78% of made-up tables by file and in 92% by conversation. So p .75 is still some evidence against a link of that size, but weaker than it looked. Read by conversation the test gives +.049 (p about .045) over all dates and −.005 (p .51) for 2 March. That is no finding either. The p of .045 appears only if the calls of the tag wearer are cut between conversations too, and she is one whale throughout. With only the other whales' numbers read by conversation the test gives +.013, p .30 (1,897 pairs), still "not shown", and in that reading a planted link of 13% of changes shared is found in 91% of made-up tables ([#2618](https://github.com/DenisSergeevitch/whales2human/pull/2618)). And cuts at wrong moments give a p below .05 in 25 of 100 draws. The numbers below are unchanged.
 
 **Not shown over all recordings, but a lead remains.** When one whale off Dominica changed its kind of coda, the other voices did not change at the same time more often than chance (correlation −.02, p .75). That was the planned test.
@@ -66,7 +68,7 @@ A lead picked after the result is usually weaker than it looks. **Plan for 600 p
 
 - The strict two-voice values and the sample sizes were added on 22 December 2026, after the first version of this page. The planned verdict is unchanged.
 - The lead was one of about 30 numbers looked at. Its p-values are not corrected.
-- Other definitions of kind give the same planned verdict: click count only −.033 (p .84), a finer limit for a long gap −.023 (p .74).
+- Other definitions of kind give the same planned verdict: click count only −.033 (p .84), a finer limit for a long gap −.023 (p .74). With the types listed in the table −.043 (p .94), and the strict two-voice value on the twelve other dates is +.209. With the caller numbers renewed too it is +.050 (p .040) over all pairs ([T-3106](../../experiments/listed-types/README.md), added on 25 December 2026).
 - Callers are retrospective labels inside an episode. No evidence that a call was heard, and nothing about intent.
 - Two scripts without shared code agree. The same agent wrote both.
 
