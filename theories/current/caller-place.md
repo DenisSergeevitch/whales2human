@@ -1,8 +1,8 @@
-# T-3312 · Sperm whales that call at Blake Escarpment are seldom at hunting depth
+# T-3312 · Few sperm whale calls at Blake Escarpment seem to come from hunting depth
 
 **First look, seen before the plan was written:** a click made deep in the water comes to the sea floor a second time, off the surface. Of 365 calls 7% have a later copy, of stretches of hunting clicks in the same recordings 42%. Of the calls 3% come in from lower than 12 degrees above the horizon, of the minutes of hunting 61%.
 
-**The few callers that can be placed are mostly above 300 m.** 41 have a place. For 28 of them every depth that fits is at 300 m or less, for three it is deeper, and for ten we cannot tell. Of 1,172 places of hunting whales in the same recordings it is 61 and 919.
+**The few callers that can be placed are mostly above 300 m.** 41 have a place. For 28 of them all depths that fit nearly as well as the best one are at 300 m or less, for three they are deeper, and for ten we cannot tell. Of 1,172 places of hunting whales in the same recordings it is 61 and 919.
 
 **The planned test asked something harder, and did not pass.** 242 other rows look like calls but show no clear pulses, so nobody knows who made them. Were most of them made above the hunting depth too? By their copies yes. By how high they come in we cannot tell.
 
@@ -24,9 +24,11 @@ Three numbers are measured: from how high a call comes in, from how high its cop
 
 | | Rows | With a place | Only 300 m or less fits | Only deeper fits | Cannot tell |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Calls with the pulses of a sperm whale, 2018 to 2020 | 365 | 23 | 18 | 3 | 2 |
+| Calls with the pulses of a sperm whale*, 2018 to 2020 | 365 | 23 | 18 | 3 | 2 |
 | Rows of `BLE2018-508`, 2018, caller known by place and hour only | 72 | 18 | 10 | 0 | 8 |
 | Stretches of hunting clicks, both groups together | 2,802 | 1,172 | 61 | 919 | 192 |
+
+*\*345 by their own pulses, 20 by those of a neighbouring row from the same direction.*
 
 - **30 of the 41 copies came over the sea floor** and then off the surface. That is what one expects of a call made high up. Off the surface alone its copy would come at nearly the same time as the call.
 - **Calls from one direction mostly get one place.** On 6 July 2020 seven calls within 80 s fit best at 3,850 to 3,900 m from the recorder and 2 to 15 m deep, each worked out by itself. But two calls of 26 June 2020, 20 s apart, fit best at 30 and 360 m, and for the second nearly every depth fits.
@@ -39,10 +41,10 @@ Three numbers are measured: from how high a call comes in, from how high its cop
 
 | As loud as each other, 20 to 26 dB over the background | Rows | With a later copy | From lower than 12 degrees |
 | --- | ---: | ---: | ---: |
-| Calls with the pulses of a sperm whale | 132 | 5% | 3% |
+| Calls with the pulses of a sperm whale, their own or a neighbour's | 132 | 5% | 3% |
 | Hunting clicks in the recordings of the test | 464 | 49% | 64% |
 
-- **Copies put in by calculation** are found. Had the calls been made 200 to 400 m deep, 61 to 71% would show one, if it loses 6 dB more than its longer way costs. At 10 dB more it is 36 to 45%. If it is also scattered by 3 ms, half of that.
+- **Copies put in by calculation** are found. Had the calls been made 200 to 400 m deep, 61 to 71% would show one, if it loses 6 dB more than its longer way costs. At 10 dB more it is 36 to 45%. If it is also scattered by 3 ms, it is 33 to 38% and 20 to 24%.
 - **From 60 to 200 m we are half blind.** There the copy stands close beside the call, and one of the searches that found the calls leaves such rows out, up to 61% of them. Callers at these depths can be missing here.
 - **Most calls have no place,** 342 of 365, nearly always because we find no copy. That fits a caller high up, but it does not measure one.
 - **Ten of the 373 calls come from low.** Seven of these come from the direction of a hunting whale. They may be calls of hunters, or pieces of hunting.
@@ -58,7 +60,7 @@ At the same two recorders 242 rows like a coda show no clear pulses. T-3198 leav
 
 *All together: 3 of the 225 rows that the click tables have show a copy, and 43 of the 242 come from low. Only encounters with hunting whales count.*
 
-**So by the plan this is not shown.** The list may be a mixture: of the rows by the rule of T-1524 36 of 142 come from low, of the others 7 of 100 ([output](../../experiments/caller-place/after.txt), after the score). That speaks for leaving them out of T-3198 until somebody knows more.
+**So by the plan it is not shown that most of these rows were made above the hunting depth.** The list may be a mixture: of the rows by the rule of T-1524 36 of 142 come from low, of the others 7 of 100 ([output](../../experiments/caller-place/after.txt), after the score). That speaks for leaving them out of T-3198 until somebody knows more.
 
 **The 72 rows of `BLE2018-508`** are asked in T-3198 although no pulses can be seen there. They stand in five encounters, too few for a test ([output](../../experiments/caller-place/early.txt)). The 18 that can be placed fit best at 150 m or less, like most of the proven calls.
 
@@ -72,7 +74,7 @@ At the same two recorders 242 rows like a coda show no clear pulses. T-3198 leav
 
 ## For the score of T-3198
 
-It comes on 28 December 2026. [How we will then split its listeners](../../experiments/caller-place/plan.md#after-the-score-of-t-3198-whatever-it-says) into those nearer than 2 km to the caller and the others is public now, with [all distances](../../experiments/caller-place/near.csv). It has no vote there.
+It comes on 28 December 2026. [How we will then split its listeners](../../experiments/caller-place/plan.md#after-the-score-of-t-3198-whatever-it-says) into those nearer than 2 km to the caller and the others is public now, with [the distances](../../experiments/caller-place/near.csv). They cover 248 of the 445 calls asked there, because only some hunting whales have a depth. It has no vote.
 
 ## How it went
 

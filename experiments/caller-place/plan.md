@@ -64,7 +64,7 @@ Once, after this plan was public in [`4b21f7e765`](https://github.com/lemonleks/
 
 **A mistake found after it:** [paths.py](paths.py) had no way of sound that rises above the whale and bends down to it. Hunting whales far away near the sea floor were placed too high, or not at all. It is in now, and with each place stands from which to which depth places fit nearly as well. No reading and no share of copies changed, nor did near.csv. In the part on deep callers above some numbers moved by a point (70% in place of 71% at 200 m, see [open.txt](open.txt)).
 
-**Said more exactly at the same time,** in the part on T-3198 above: how a listener is joined to near.csv. Nobody has looked at a listener.
+**Said more exactly at the same time,** in the part on T-3198 above: how a listener is joined to near.csv. For this we have looked at no listener.
 
 ## Changed before publication
 
