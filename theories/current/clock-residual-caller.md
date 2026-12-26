@@ -1,6 +1,6 @@
 # Can a clock fitted on other excerpts name the caller of a shared coda?
 
-@aklto with Claude Code · 2026-12-23 · PR pending · reused recordings · **inconclusive**
+@aklto with Claude Code · 2026-12-23 · [#3259](https://github.com/DenisSergeevitch/whales2human/pull/3259) · reused recordings · **inconclusive**
 
 **Inconclusive. It decided too few codas, and after review the units turn out to be too few as well. The bar does not move.**
 *(Replaced after independent review: "One coda short of the frozen count
