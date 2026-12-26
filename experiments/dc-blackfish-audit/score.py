@@ -23,6 +23,7 @@ Zero source rows, click timestamps, coordinates, or verbatim auditor notes are e
 from __future__ import annotations
 
 import argparse
+import csv
 import gzip
 import hashlib
 import importlib.util
@@ -144,13 +145,19 @@ def verify_inputs(input_root: Path, extract_dir: Path | None = None) -> tuple[di
             paths[name] = p
         return paths, False
 
+    if raw_s2648:
+        missing = [n for n in s2648_files if n not in raw_s2648]
+        raise FileNotFoundError(
+            f"Partial raw S2648R input set under {input_root}: found {sorted(raw_s2648)}, missing {missing}. "
+            "Provide all 3 raw OSF files or none to use the committed CC BY 4.0 extract."
+        )
+
     ext = extract_dir if extract_dir is not None else (Path(__file__).resolve().parent / "extract")
     for fn, exp in EXTRACT_SHA256.items():
         ep = ext / fn
         if not ep.exists():
-            missing = [n for n in s2648_files if n not in raw_s2648]
             raise FileNotFoundError(
-                f"Missing raw S2648R files {missing} under {input_root} and missing committed extract {ep}"
+                f"Missing raw S2648R files {list(s2648_files)} under {input_root} and missing committed extract {ep}"
             )
         got = sha256_file(ep)
         if got != exp:
@@ -159,30 +166,38 @@ def verify_inputs(input_root: Path, extract_dir: Path | None = None) -> tuple[di
     return paths, True
 
 
+def _read_csv_gz_exact(path: Path, str_cols: set[str]) -> pd.DataFrame:
+    """Parse a gzipped CSV with Python's exact IEEE-754 float() (zero pandas float_precision warnings)."""
+    cols: dict[str, list] = {}
+    with gzip.open(path, "rt", encoding="utf-8", newline="") as f:
+        reader = csv.DictReader(f)
+        assert reader.fieldnames is not None
+        for fn in reader.fieldnames:
+            cols[fn] = []
+        for row in reader:
+            for fn in reader.fieldnames:
+                v = row[fn]
+                if fn in str_cols:
+                    cols[fn].append(v)
+                else:
+                    cols[fn].append(float("nan") if v == "" else float(v))
+    return pd.DataFrame(cols)
+
+
 def read_s2648r_extract(paths: dict[str, Path]) -> tuple[pd.DataFrame, dict, dict]:
     """Load credited CC BY 4.0 S2648R extract tables matching raw OSF schema."""
-    dw = pd.read_csv(
-        paths["s2648r_audit_dw.csv.gz"],
-        dtype={"ind": str, "label": str, "notes": str, "label_orig": str},
-        keep_default_na=False,
-    )
-    rc_bz = pd.read_csv(
-        paths["s2648r_audit_rc_buzz.csv.gz"],
-        dtype={"ind": str, "label": str, "label_orig": str},
-        keep_default_na=False,
-    )
+    dw = _read_csv_gz_exact(paths["s2648r_audit_dw.csv.gz"], {"ind", "label", "notes", "label_orig"})
+    rc_bz = _read_csv_gz_exact(paths["s2648r_audit_rc_buzz.csv.gz"], {"ind", "label", "label_orig"})
     rc_bz["notes"] = ""
     audit = pd.concat(
         [dw[["ind", "sfromtot", "GMTtime", "duration", "label", "notes", "label_orig"]], rc_bz[["ind", "sfromtot", "GMTtime", "duration", "label", "notes", "label_orig"]]],
         ignore_index=True,
     )
-    for col in ("sfromtot", "GMTtime", "duration"):
-        audit[col] = pd.to_numeric(audit[col], errors="coerce").astype(float)
     audit["duration"] = np.where(np.isfinite(audit["duration"]), audit["duration"], 0.0)
 
-    mtab = pd.read_csv(paths["s2648r_mtabs_c2b.csv.gz"])
-    dtab = pd.read_csv(paths["s2648r_dtab_c2b.csv.gz"])
-    base = pd.read_csv(paths["s2648r_base_c2b.csv.gz"])
+    mtab = _read_csv_gz_exact(paths["s2648r_mtabs_c2b.csv.gz"], {"ind", "Session"})
+    dtab = _read_csv_gz_exact(paths["s2648r_dtab_c2b.csv.gz"], {"ind"})
+    base = _read_csv_gz_exact(paths["s2648r_base_c2b.csv.gz"], {"ind"})
     return audit, {"mtab": mtab}, {"dtab": dtab, "base": base}
 
 
@@ -858,8 +873,6 @@ def run_test_c1(audit: pd.DataFrame, clall_path: Path) -> dict:
 
     # Cross-tag 2 ms duplicate click-list screen (post-review fix for S429C sw19_243a == sw19_241a)
     dup_info: dict[str, dict] = {}
-    max_nondup_pair_pct = 0.0
-    max_nondup_pair = None
     for a in overlap_tags:
         best_frac, best_b, best_k = 0.0, None, 0
         for b in overlap_tags:
@@ -870,14 +883,18 @@ def run_test_c1(audit: pd.DataFrame, clall_path: Path) -> dict:
             if frac > best_frac:
                 best_frac, best_b, best_k = frac, b, k
         if best_frac > 0.10 and best_b is not None:
-            # Among a duplicated pair, check which tag's RC starts fail a 50 ms alignment test
-            # (or mark the one with worse RC-start 50 ms match as the misattributed duplicate)
+            # Among a duplicated pair, exclude whichever tag has lower 50 ms RC-start alignment;
+            # fail loudly on an exact tie rather than silently keeping both.
             sub_a = aud19[(aud19["ind"] == a) & (aud19["label"] == "RC") & np.isfinite(aud19["sfromtot"])]
             sub_b = aud19[(aud19["ind"] == best_b) & (aud19["label"] == "RC") & np.isfinite(aud19["sfromtot"])]
             rc_a = sub_a["sfromtot"].to_numpy(float)
             rc_b = sub_b["sfromtot"].to_numpy(float)
             hit_a = _overlap_within_tol(rc_a, clicks_by_tag[a], tol_s=0.050, shift_s=0.0) / max(len(rc_a), 1)
             hit_b = _overlap_within_tol(rc_b, clicks_by_tag[best_b], tol_s=0.050, shift_s=0.0) / max(len(rc_b), 1)
+            if hit_a == hit_b:
+                raise RuntimeError(
+                    f"Ambiguous duplicate click-list pair ({a}, {best_b}) with equal 50 ms RC-start alignment {hit_a:.4f}"
+                )
             if hit_a < hit_b:
                 k7 = _overlap_within_tol(clicks_by_tag[a], clicks_by_tag[best_b], tol_s=0.002, shift_s=7.0)
                 dup_info[a] = {
@@ -888,11 +905,7 @@ def run_test_c1(audit: pd.DataFrame, clall_path: Path) -> dict:
                     "n_within_2ms_plus7s": int(k7),
                     "pct_within_2ms_plus7s": round(100.0 * k7 / max(len(clicks_by_tag[a]), 1), 2),
                 }
-        else:
-            if 100.0 * best_frac > max_nondup_pair_pct:
-                max_nondup_pair_pct = 100.0 * best_frac
-                max_nondup_pair = [a, best_b]
-    # Recompute max pair overlap excluding any pair involving a flagged duplicate
+    # Recompute max pair overlap among clean tags only (excluding flagged duplicates)
     clean_tags = [tg for tg in overlap_tags if tg not in dup_info]
     max_clean_pair_pct = 0.0
     max_clean_pair = None
@@ -1861,6 +1874,8 @@ def run_test_c2b(audit: pd.DataFrame, mtabs_raw: dict, dtabs_raw: dict) -> dict:
         base_models[target] = {
             "all29_published": _fit_dive_table_model(base, target, "tt_reco_bf", False),
             "all29_ge20m_published": _fit_dive_table_model(base[base["Max_depth"] >= 20.0], target, "tt_reco_bf", False),
+            "all28_excl_244a_published": _fit_dive_table_model(base[base["ind"] != "sw19_244a"], target, "tt_reco_bf", False),
+            "all28_excl_244a_ge20m_published": _fit_dive_table_model(base[(base["ind"] != "sw19_244a") & (base["Max_depth"] >= 20.0)], target, "tt_reco_bf", False),
             "y2019_ge20m_published": _fit_dive_table_model(base[base["is_2019"] & (base["Max_depth"] >= 20.0)], target, "tt_reco_bf", False),
             "pre2019_ge20m_published": _fit_dive_table_model(base[(~base["is_2019"]) & (base["Max_depth"] >= 20.0)], target, "tt_reco_bf", False),
             "mapped_nodc_causal": _fit_dive_table_model(base, target, "tt_reco_bf_nodc_causal", False),
@@ -2849,7 +2864,30 @@ def run_self_test() -> None:
     assert o_full["rank"] == o_collin["rank"]
     assert abs(o_full["beta"] - o_collin["beta"]) < 1e-10 and abs(o_full["se"] - o_collin["se"]) < 1e-10
 
-    print("SELF-TEST PASSED: sign-flip, double-click ICI, 450 s causal bound, order-invariant symGLM, rank-aware OLS.")
+    # 6. Duplicate click-list screen shift-sign convention & committed S2648R extract loader
+    a_sig = np.array([10.0, 20.0, 30.0, 40.0])
+    b_dup = np.array([10.001, 20.001, 30.001, 40.001])
+    b_shifted = np.array([3.0, 13.0, 23.0, 33.0])  # b_shifted + 7.0 == a_sig
+    rc_sig = np.array([10.0, 20.0, 30.0, 40.0])
+    clk_plus7 = np.array([17.0, 27.0, 37.0, 47.0])  # rc_sig + 7.0 == clk_plus7 => clk_plus7 + (-7.0) == rc_sig
+    assert _overlap_within_tol(a_sig, b_dup, tol_s=0.002, shift_s=0.0) == 4
+    assert _overlap_within_tol(a_sig, b_dup, tol_s=0.002, shift_s=7.0) == 0
+    assert _overlap_within_tol(a_sig, b_shifted, tol_s=0.002, shift_s=7.0) == 4
+    assert _overlap_within_tol(rc_sig, clk_plus7, tol_s=0.050, shift_s=-7.0) == 4
+    assert _overlap_within_tol(rc_sig, clk_plus7, tol_s=0.050, shift_s=7.0) == 0
+
+    ext_dir = Path(__file__).resolve().parent / "extract"
+    if ext_dir.exists():
+        ext_paths = {}
+        for fn, exp_sha in EXTRACT_SHA256.items():
+            ep = ext_dir / fn
+            assert ep.exists() and sha256_file(ep) == exp_sha, f"Committed extract mismatch for {fn}"
+            ext_paths[fn] = ep
+        ext_aud, ext_mt, ext_dt = read_s2648r_extract(ext_paths)
+        assert len(ext_aud) == 1602 + 37663
+        assert len(ext_mt["mtab"]) == 28358 and len(ext_dt["dtab"]) == 704 and len(ext_dt["base"]) == 363
+
+    print("SELF-TEST PASSED: sign-flip, double-click ICI, 450 s causal bound, order-invariant symGLM, rank-aware OLS, duplicate shift & extract loader.")
 
 
 def main() -> None:

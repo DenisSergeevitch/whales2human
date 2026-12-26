@@ -5151,7 +5151,7 @@ no mark, five on 2 September 2019 from 15:51 to 20:14 UTC and five on 12 Septemb
 click list that could be confirmed. [`plots.py repair`](experiments/buzz-marks/plots.py) writes one table with the marks put back and one that
 takes these dives out of the baseline. Give a result with both. `state`, `NF_prob` and `LRS_prob` come from a model that
 used the marks, and have no repair. [How we know, and which results change](experiments/buzz-marks/README.md)
-(@sergey-nechaev, [#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964), 2026-12-25; the gap was [counted again](https://github.com/DenisSergeevitch/whales2human/pull/2964#issuecomment-8066769278) by @solucas1). Not confirmed by the authors. **In addition (`DW_2h` / `BF_2h`, [T-3107](discoveries/double-clicks-as-blackfish.md), 2026-12-26):** `7,023 / 8,474` (`82.88%`) of `DW_2h == 1` minutes across the `15` audited 2019 tags rest solely on `186` sperm whale deep-foraging double clicks (`label_orig == "dc"`) recoded into `DW`, and `DW_2h` turns on **`7.5 min` before** acoustic `DW` timestamps (`[-510 s, +7590 s]` matches `15,941 / 15,943` minutes, creating `238` future-leaked rows in lagged `DW_2h[j-1]` up to `449.84 s` ahead). Drop `dc` and rebuild a bin-causal `[0, +120 min]` flag from acoustic timestamps before using `DW_2h` in forecasts or 2019 blackfish analyses. Not confirmed by the authors.
+(@sergey-nechaev, [#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964), 2026-12-25; the gap was [counted again](https://github.com/DenisSergeevitch/whales2human/pull/2964#issuecomment-8066769278) by @solucas1). Not confirmed by the authors. **In addition (`DW_2h` / `BF_2h`, [T-3107](discoveries/double-clicks-as-blackfish.md), 2026-12-26):** `7,023 / 8,474` (`82.88%`) of `DW_2h == 1` minutes across the `15` audited 2019 tags come from `186` sperm whale deep-foraging double clicks (`label_orig == "dc"`) recoded into `DW` with no other tag-audit `DW` mark in their window (Wensveen et al. 2025 Section 2.3 / Table 2 also note visual and towed-array detections in `BF_2h`), and `DW_2h` turns on **`7.5 min` before** acoustic `DW` timestamps (`[-510 s, +7590 s]` matches `15,941 / 15,943` minutes, creating `238` future-leaked rows in lagged `DW_2h[j-1]` up to `449.84 s` ahead). Drop `dc` and rebuild a bin-causal `[0, +120 min]` flag from acoustic timestamps before using `DW_2h` in forecasts or 2019 blackfish analyses. Not confirmed by the authors.
 
 - [Supplementary_data.Rdata](https://github.com/PaulWens/sperm-whale-RL-v-Distance/blob/0a36e4c7cccc514bf19796b3ae5f087bda9d4904/Supplementary_data.Rdata)
   SHA-256 `aba021b76f73f759ac98bc435e85faaca4320812a3526502917365b6cbdbd7b8`.
@@ -6610,8 +6610,8 @@ are committed in [experiments/dc-blackfish-audit/extract/](experiments/dc-blackf
 (crediting Alec Burslem, Patrick Miller, Saana Isojunno, and the 3S field and audit teams):
 all `DW`/`DW?` rows (`s2648r_audit_dw.csv.gz`), all `RC`/`BUZZ` rows without notes
 (`s2648r_audit_rc_buzz.csv.gz`), and the C2b columns of `mtabs.rd` and `dtabs.rd`
-(`s2648r_mtabs_c2b.csv.gz`, `s2648r_dtab_c2b.csv.gz`, `s2648r_base_c2b.csv.gz`; zero
-latitude/longitude positions). **Known limits ([T-3107](discoveries/double-clicks-as-blackfish.md)):**
+(`s2648r_mtabs_c2b.csv.gz`, `s2648r_dtab_c2b.csv.gz`, `s2648r_base_c2b.csv.gz`; no `Lat`/`Lon`
+columns, derived `Bathy`/`ts_solno` covariates retained). **Known limits ([T-3107](discoveries/double-clicks-as-blackfish.md)):**
 2019 `DW` includes `186` recoded `dc` double clicks; `mtabs.rd` `tt_reco_bf` turns on `~8 min`
 before acoustic `DW` timestamps; and `dtabs.rd` zeros `tt_reco_bf` (`0/52` `dtab`, `0/37` `base`)
 and post-sonar `SEL_cum_prev`/`ts_prev` (`12/12` post-sonar `< 20 m` dives) on dives shallower than `20 m`.

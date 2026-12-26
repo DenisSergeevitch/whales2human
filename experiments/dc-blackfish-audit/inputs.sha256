@@ -1,6 +1,6 @@
 # Pinned upstream inputs for experiments/dc-blackfish-audit
 # Format: <sha256>  <relative_filename>
-# Sources (never redistributed in this repository):
+# Raw upstream archives (never redistributed in this repository; a compact credited CC BY 4.0 extract of S2648R is committed in extract/):
 # - S160W (Wensveen et al. 2025, MPB 214:117742): Supplementary_data.Rdata
 # - S2648R (Burslem, Miller & Isojunno 2026, OSF g698z): experiment_clean.RData, mtabs.rd, dtabs.rd
 # - S429C (Marques et al. 2024, SpermWhaleCueRates f35af43): clall.txt

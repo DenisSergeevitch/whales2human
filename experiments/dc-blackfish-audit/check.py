@@ -5,8 +5,10 @@ Runs strictly under `python3 -I` with zero third-party packages (no rdata/numpy/
 and zero imports from `score.py` or `experiments/buzz_rdx.py`.
 Independently decodes RDX2/RDX3 gzipped R archives (including structural VECSXP parsing of
 `experiment_clean.RData` with column-name verification and zero hardcoded per-column offsets)
-and `clall.txt`, verifies all six pinned SHA-256 digests, rejects NaN/Inf anywhere in
-`results.json`, and independently recomputes from raw archives:
+and `clall.txt`, verifies pinned SHA-256 digests (all 6 raw archives plus row-for-row parity
+against the committed CC BY 4.0 S2648R extract when OSF files are present, or 3 non-OSF archives
+plus the 5 committed extract files when OSF files are absent), rejects NaN/Inf anywhere in
+`results.json`, and independently recomputes from raw archives or extract:
   - Exploratory 2019 counts, depths, physical context, S160W DW_2h reconstruction, 9 pure-dc lead-in
   - C1: cross-tag 2 ms duplicate screen (excluding S429C sw19_243a == sw19_241a as negative control),
         all 12 clean tag clock gates, buzz-free ICI/short-fraction contrasts, same-RC, 8-date & 7-group
@@ -15,7 +17,7 @@ and `clall.txt`, verifies all six pinned SHA-256 digests, rejects NaN/Inf anywhe
         including pure-stdlib symmetric Jacobi CR2 SEs (15 tags and 14 physical whales) & all verdicts
   - C2b: segment-preserving mtabs alignment (-559 s shift on 250ab), 13/14 non-edge look-ahead
         transitions, quality-filtered dtab & 1-to-1 linked base reconstructions (4 R^2 metrics each),
-        all 66 dtab+base OLS/symGLM/sign-flip models (incl. excl. sw19_244a), <20 m sonar-history wipe,
+        all 72 dtab+base OLS/symGLM/sign-flip models (incl. excl. sw19_244a), <20 m sonar-history wipe,
         10/6 onsets, behavioral placebo, and algorithmic verdicts
   - C3: all S148M GMOO_tsince resets (63/64 all, 9/10 null-prev, true-BF-only, per-tag, classification)
   - C4: exact 450 s S160W future leaks, all 11 T-401 pairs x 4 variants, T01/#1038 default
@@ -1004,6 +1006,91 @@ def read_audit_extract(dw_path: Path, rc_bz_path: Path) -> list[dict]:
     return out
 
 
+def count_within_tol_pure(a: list[float], b: list[float], tol_s: float = 0.002, shift_s: float = 0.0) -> int:
+    if not a or not b:
+        return 0
+    hits = 0
+    nb = len(b)
+    for x in a:
+        target = x - shift_s
+        idx = bisect.bisect_left(b, target)
+        best = 1e18
+        if idx < nb:
+            d = abs(b[idx] - target)
+            if d < best:
+                best = d
+        if idx > 0:
+            d = abs(b[idx - 1] - target)
+            if d < best:
+                best = d
+        if best <= tol_s:
+            hits += 1
+    return hits
+
+
+def _val_equal_cell(raw_v, ext_v, is_str: bool) -> bool:
+    if is_str:
+        rs = "" if raw_v is None else str(raw_v)
+        es = "" if ext_v is None else str(ext_v)
+        return rs == es
+    r_na = raw_v is None or (isinstance(raw_v, float) and math.isnan(raw_v))
+    e_na = ext_v is None or (isinstance(ext_v, float) and math.isnan(ext_v))
+    if r_na and e_na:
+        return True
+    if r_na or e_na:
+        return False
+    return float(raw_v) == float(ext_v)
+
+
+def verify_extract_matches_raw(
+    ext_dir: Path,
+    raw_audit: list[dict],
+    raw_mt_cols: dict[str, list],
+    raw_dt_cols: dict[str, list],
+    raw_bs_cols: dict[str, list],
+) -> None:
+    """Verify SHA-256 digests and exact cell-by-cell parity of all 5 committed CC BY 4.0 extract files against raw OSF tables."""
+    for fname, exp in EXPECTED_EXTRACT_SHA256.items():
+        ep = ext_dir / fname
+        assert ep.exists(), f"Missing committed extract {ep} while verifying raw OSF parity"
+        h = hashlib.sha256()
+        with ep.open("rb") as f:
+            for ch in iter(lambda: f.read(1 << 20), b""):
+                h.update(ch)
+        assert_eq(f"extract_parity.sha256({fname})", h.hexdigest(), exp)
+
+    ext_aud = read_audit_extract(ext_dir / "s2648r_audit_dw.csv.gz", ext_dir / "s2648r_audit_rc_buzz.csv.gz")
+    raw_dw = [r for r in raw_audit if r["label"] in ("DW", "DW?")]
+    raw_rc_bz = [
+        {**r, "notes": ""} for r in raw_audit if r["label"] in ("RC", "BUZZ")
+    ]
+    raw_sub = raw_dw + raw_rc_bz
+    assert_eq("extract_parity.audit_len", len(ext_aud), len(raw_sub))
+    for i, (rr, er) in enumerate(zip(raw_sub, ext_aud)):
+        for k in ("ind", "label", "notes", "label_orig"):
+            if rr[k] != er[k]:
+                raise AssertionError(f"extract_parity.audit[{i}].{k}: raw={rr[k]!r} vs ext={er[k]!r}")
+        for k in ("sfromtot", "GMTtime", "duration"):
+            if not _val_equal_cell(rr[k], er[k], is_str=False):
+                raise AssertionError(f"extract_parity.audit[{i}].{k}: raw={rr[k]!r} vs ext={er[k]!r}")
+
+    for label, fn, raw_cols, str_cols in (
+        ("mtab", "s2648r_mtabs_c2b.csv.gz", raw_mt_cols, {"ind", "Session"}),
+        ("dtab", "s2648r_dtab_c2b.csv.gz", raw_dt_cols, {"ind"}),
+        ("base", "s2648r_base_c2b.csv.gz", raw_bs_cols, {"ind"}),
+    ):
+        ext_cols = read_csv_gz_cols(ext_dir / fn, str_cols)
+        for col, evals in ext_cols.items():
+            assert col in raw_cols, f"extract_parity.{label}: unexpected column {col}"
+            rvals = raw_cols[col]
+            assert_eq(f"extract_parity.{label}.{col}.len", len(evals), len(rvals))
+            is_s = col in str_cols
+            for i, (rv, ev) in enumerate(zip(rvals, evals)):
+                if not _val_equal_cell(rv, ev, is_str=is_s):
+                    raise AssertionError(f"extract_parity.{label}.{col}[{i}]: raw={rv!r} vs ext={ev!r}")
+    print("[OK] Committed CC BY 4.0 S2648R extract verified cell-for-cell identical to raw OSF files.")
+
+
 def verify_all(inputs_root: Path, results_path: Path) -> None:
     res = json.loads(results_path.read_text(encoding="utf-8"))
     # 0. Reject any NaN / Inf anywhere in results.json before running targeted checks
@@ -1047,7 +1134,14 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
         if p.exists():
             raw_s2648[fname] = p
 
-    used_extract = len(raw_s2648) < len(s2648_names)
+    if len(raw_s2648) not in (0, len(s2648_names)):
+        missing = [n for n in s2648_names if n not in raw_s2648]
+        raise AssertionError(
+            f"Partial raw S2648R input set under {inputs_root}: found {sorted(raw_s2648)}, missing {missing}. "
+            "Provide all 3 raw OSF files or none to use the committed CC BY 4.0 extract."
+        )
+
+    used_extract = len(raw_s2648) == 0
     if not used_extract:
         for fname, p in raw_s2648.items():
             assert_eq(f"sha256({fname})", _sha(p), EXPECTED_SHA256[fname])
@@ -1438,27 +1532,6 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
             return None
         return min(clk[k + 1] - clk[k] for k in range(i0, i1 - 1))
 
-    def count_within_tol_pure(a: list[float], b: list[float], tol_s: float = 0.002, shift_s: float = 0.0) -> int:
-        if not a or not b:
-            return 0
-        hits = 0
-        nb = len(b)
-        for x in a:
-            target = x - shift_s
-            idx = bisect.bisect_left(b, target)
-            best = 1e18
-            if idx < nb:
-                d = abs(b[idx] - target)
-                if d < best:
-                    best = d
-            if idx > 0:
-                d = abs(b[idx - 1] - target)
-                if d < best:
-                    best = d
-            if best <= tol_s:
-                hits += 1
-        return hits
-
     c1_res = res["test_c1_s429c_clicks"]
     all_c1_tags = sorted(c1_sorted.keys())
     dup_flags: dict[str, dict] = {}
@@ -1476,6 +1549,7 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
             rc_b = [r["sfromtot"] for r in by_tag_aud[best_b] if r["label"] == "RC"]
             ha = count_within_tol_pure(rc_a, c1_sorted[a], 0.050, 0.0) / max(len(rc_a), 1)
             hb = count_within_tol_pure(rc_b, c1_sorted[best_b], 0.050, 0.0) / max(len(rc_b), 1)
+            assert ha != hb, f"Ambiguous duplicate click-list pair ({a}, {best_b}) with equal 50 ms RC-start alignment {ha:.4f}"
             if ha < hb:
                 k7 = count_within_tol_pure(c1_sorted[a], c1_sorted[best_b], 0.002, 7.0)
                 dup_flags[a] = {
@@ -1642,11 +1716,18 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
             assert_close(f"C1 dup.{tg}.pct_within_2ms", dup_flags[tg]["pct_within_2ms"], ex_e["pct_within_2ms"], 0.02)
             assert_eq(f"C1 dup.{tg}.n_within_2ms_7s", dup_flags[tg]["n_within_2ms_plus7s"], ex_e["n_within_2ms_plus7s"])
             assert_close(f"C1 dup.{tg}.pct_within_2ms_7s", dup_flags[tg]["pct_within_2ms_plus7s"], ex_e["pct_within_2ms_plus7s"], 0.02)
+            assert_close(f"C1 dup.{tg}.rc_50ms", rc_50, ex_e["rc_start_within_50ms_pct"], 0.02)
+            assert_close(f"C1 dup.{tg}.rc_50ms_7s", rc_50_7, ex_e["rc_start_within_50ms_plus7s_pct"], 0.02)
             assert_eq(f"C1 dup.{tg}.n_dc", len(dc_tg), ex_e["n_dc_total"])
             assert_eq(f"C1 dup.{tg}.n_all_short", n_all_s, ex_e["n_dc_all_le030"])
+            assert_eq(f"C1 dup.{tg}.n_bf", n_bf, ex_e["n_dc_buzzfree"])
             assert_eq(f"C1 dup.{tg}.n_paired", len(t_d), ex_e["n_dc_paired"])
             if t_d:
+                assert_close(f"C1 dup.{tg}.mean_dc_ici", mean(t_d), ex_e["mean_dc_min_ici_s"], 2e-5)
+                assert_close(f"C1 dup.{tg}.mean_ctrl_ici", mean(t_c), ex_e["mean_ctrl_min_ici_s"], 2e-5)
                 assert_close(f"C1 dup.{tg}.delta_ici", mean([c - d for d, c in zip(t_d, t_c)]), ex_e["delta_ici_s"], 2e-5)
+                assert_close(f"C1 dup.{tg}.frac_dc", mean(t_ds), ex_e["frac_dc_le030"], 2e-4)
+                assert_close(f"C1 dup.{tg}.frac_ctrl", mean(t_cs), ex_e["frac_ctrl_le030"], 2e-4)
                 assert_close(f"C1 dup.{tg}.delta_short", mean([ds - cs for ds, cs in zip(t_ds, t_cs)]), ex_e["delta_short"], 2e-4)
         else:
             pt_c1 = c1_res["per_tag"][tg]
@@ -1701,7 +1782,7 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
     assert_close("C1 real_dw med", median(pooled_real_dw), c1_res["secondary_real_dw_in_rc_buzzfree"]["median_min_ici_s"], 2e-5)
     assert_close("C1 real_dw frac_le030", mean([1.0 if v <= 0.30 else 0.0 for v in pooled_real_dw]), c1_res["secondary_real_dw_in_rc_buzzfree"]["frac_le030"], 2e-4)
 
-    # Date-clustered, overlapping-recording 8-group, & same-RC sensitivity checks
+    # Date-clustered, overlapping-recording 7-group, & same-RC sensitivity checks
     d_ici_dt = [mean(date_ici_map[k]) for k in sorted(date_ici_map)]
     d_sh_dt = [mean(date_short_map[k]) for k in sorted(date_short_map)]
     dc_s = c1_res["date_clustered_sensitivity"]
@@ -1713,11 +1794,11 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
     ov_ici_dt = [mean(ov_ici_map[k]) for k in sorted(ov_ici_map)]
     ov_sh_dt = [mean(ov_short_map[k]) for k in sorted(ov_short_map)]
     ov_s = c1_res["overlapping_group_sensitivity"]
-    assert_eq("C1 ov8 n", len(ov_ici_dt), ov_s["n_groups"])
-    assert_eq("C1 ov8 pos", sum(1 for x in ov_ici_dt if x > 0.0), ov_s["n_positive_groups_ici"])
-    assert_close("C1 ov8 mean", mean(ov_ici_dt), ov_s["mean_group_delta_ici_s"], 2e-5)
-    assert_close("C1 ov8 p_ici", exact_sign_flip_p_pure(ov_ici_dt), ov_s["exact_sign_flip_p_ici"], 2e-6)
-    assert_close("C1 ov8 p_short", exact_sign_flip_p_pure(ov_sh_dt), ov_s["exact_sign_flip_p_short"], 2e-6)
+    assert_eq("C1 ov7 n", len(ov_ici_dt), ov_s["n_groups"])
+    assert_eq("C1 ov7 pos", sum(1 for x in ov_ici_dt if x > 0.0), ov_s["n_positive_groups_ici"])
+    assert_close("C1 ov7 mean", mean(ov_ici_dt), ov_s["mean_group_delta_ici_s"], 2e-5)
+    assert_close("C1 ov7 p_ici", exact_sign_flip_p_pure(ov_ici_dt), ov_s["exact_sign_flip_p_ici"], 2e-6)
+    assert_close("C1 ov7 p_short", exact_sign_flip_p_pure(ov_sh_dt), ov_s["exact_sign_flip_p_short"], 2e-6)
     sr_s = c1_res["same_rc_interval_sensitivity"]
     assert_eq("C1 same_rc tags", len(same_rc_tag_d), sr_s["n_tags"])
     assert_eq("C1 same_rc n", len(pooled_same_dc), sr_s["n_paired_events"])
@@ -1725,6 +1806,7 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
     assert_close("C1 same_rc med_ct", median(pooled_same_ct), sr_s["median_ctrl_min_ici_s"], 2e-5)
     assert_close("C1 same_rc frac_dc", mean(pooled_same_dc_s), sr_s["frac_dc_le030"], 2e-4)
     assert_close("C1 same_rc frac_ct", mean(pooled_same_ct_s), sr_s["frac_ctrl_le030"], 2e-4)
+    assert_close("C1 same_rc mean", mean(same_rc_tag_d), sr_s["mean_tag_delta_ici_s"], 2e-5)
     assert_close("C1 same_rc p", exact_sign_flip_p_pure(same_rc_tag_d), sr_s["exact_sign_flip_p_ici"], 2e-6)
     print(f"[OK] Test C1 fully verified (G={len(tag_d_ici)}, n={len(pooled_dc)}, same_RC={len(pooled_same_dc)}, date_p={exact_sign_flip_p_pure(d_ici_dt):.6f}, ov7_p={exact_sign_flip_p_pure(ov_ici_dt):.6f}, verdict={c1_verdict}).")
 
@@ -1928,6 +2010,7 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
         dt_ws = PureRdaReader(paths["dtabs.rd"].read_bytes()).read_workspace()
         dt_cols, _ = r_df_to_cols(dt_ws["dtab"])
         bs_cols, _ = r_df_to_cols(dt_ws["base"])
+        verify_extract_matches_raw(Path(__file__).resolve().parent / "extract", audit, mt_cols, dt_cols, bs_cols)
     c2b = res["test_c2b_s2648r_burslem"]
 
     # Group mtab by ind preserving original file order and split monotonic sfromtot segments
@@ -2276,7 +2359,7 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
             assert_eq(f"C2b {lbl} ps_ge20_sel0", sum(1 for x in ps_ge20 if x[0]), diag_e["post_sonar_ge20m_sel_zero"])
             assert_eq(f"C2b {lbl} ps_ge20_ts54k", sum(1 for x in ps_ge20 if x[1]), diag_e["post_sonar_ge20m_tsprev_54000"])
 
-    # Verify ALL 60 dtab (13x3) and base (7x3) dive models (OLS + symGLM + SE + p + df_both + sign-flip + rank, tol <= 5e-4)!
+    # Verify ALL 72 dtab (15x3) and base (9x3) dive models (OLS + symGLM + SE + p + df_both + sign-flip + rank, tol <= 5e-4)!
     def verify_dive_suite(tcols: dict[str, list], vidxs: list[int], recon_map: dict, include_sonar: bool, models_e: dict, specs: list[tuple]) -> dict:
         recomp: dict[str, dict[str, dict]] = {}
         for target in ("p_deepgi", "Max_depth", "non_foraging"):
@@ -2382,6 +2465,8 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
     base_specs = [
         ("all29_published", lambda i: True, "pub"),
         ("all29_ge20m_published", lambda i: bs_cols["Max_depth"][i] >= 20.0, "pub"),
+        ("all28_excl_244a_published", lambda i: bs_cols["ind"][i] != "sw19_244a", "pub"),
+        ("all28_excl_244a_ge20m_published", lambda i: bs_cols["ind"][i] != "sw19_244a" and bs_cols["Max_depth"][i] >= 20.0, "pub"),
         ("y2019_ge20m_published", lambda i: bs_cols["ind"][i].startswith("sw19_") and bs_cols["Max_depth"][i] >= 20.0, "pub"),
         ("pre2019_ge20m_published", lambda i: (not bs_cols["ind"][i].startswith("sw19_")) and bs_cols["Max_depth"][i] >= 20.0, "pub"),
         ("mapped_nodc_causal", lambda i: True, "nodc"),
@@ -2514,7 +2599,7 @@ def verify_all(inputs_root: Path, results_path: Path) -> None:
 
     assert_eq("C2b verdict_dive_paradox", _c2b_verd_p(False), c2b["verdict_dive_paradox"])
     assert_eq("C2b verdict_dive_paradox_glm_reading", _c2b_verd_p(True), c2b["verdict_dive_paradox_glm_reading"])
-    print(f"[OK] Test C2b fully verified (mtabs R2={r2_mt:.4f}, 66 dtab+base models, alignments, <20m+sonar diag, {len(on_recs)}/{len(by_wh_on)} onsets+behavioral placebo, algorithmic verdicts).")
+    print(f"[OK] Test C2b fully verified (mtabs R2={r2_mt:.4f}, 72 dtab+base models, alignments, <20m+sonar diag, {len(on_recs)}/{len(by_wh_on)} onsets+behavioral placebo, algorithmic verdicts).")
 
     # 7. Complete Test C3 verification (all + null-prev + strict-BF + per-tag + zero raw transitions)
     s148_ws = PureRdaReader(paths["Manuscript_mtab_etab.Rd"].read_bytes()).read_workspace()
@@ -2983,6 +3068,33 @@ def run_self_test() -> None:
         pass
     else:
         raise AssertionError("assert_eq failed to reject NaN")
+
+    # 5. Pure-stdlib duplicate click-list shift-sign convention & committed extract loader
+    a_sig = [10.0, 20.0, 30.0, 40.0]
+    b_dup = [10.001, 20.001, 30.001, 40.001]
+    b_shifted = [3.0, 13.0, 23.0, 33.0]
+    clk_plus7 = [17.0, 27.0, 37.0, 47.0]
+    assert count_within_tol_pure(a_sig, b_dup, 0.002, 0.0) == 4
+    assert count_within_tol_pure(a_sig, b_dup, 0.002, 7.0) == 0
+    assert count_within_tol_pure(a_sig, b_shifted, 0.002, 7.0) == 4
+    assert count_within_tol_pure(a_sig, clk_plus7, 0.050, -7.0) == 4
+    assert count_within_tol_pure(a_sig, clk_plus7, 0.050, 7.0) == 0
+
+    ext_dir = Path(__file__).resolve().parent / "extract"
+    if ext_dir.exists():
+        for fn, exp_sha in EXPECTED_EXTRACT_SHA256.items():
+            ep = ext_dir / fn
+            assert ep.exists(), f"Missing committed extract {ep}"
+            h = hashlib.sha256()
+            with ep.open("rb") as f:
+                for ch in iter(lambda: f.read(1 << 20), b""):
+                    h.update(ch)
+            assert_eq(f"self_test.sha256({fn})", h.hexdigest(), exp_sha)
+        ext_aud = read_audit_extract(ext_dir / "s2648r_audit_dw.csv.gz", ext_dir / "s2648r_audit_rc_buzz.csv.gz")
+        assert_eq("self_test.extract_audit_len", len(ext_aud), 1602 + 37663)
+        assert_eq("self_test.extract_mtab_len", len(read_csv_gz_cols(ext_dir / "s2648r_mtabs_c2b.csv.gz", {"ind", "Session"})["ind"]), 28358)
+        assert_eq("self_test.extract_dtab_len", len(read_csv_gz_cols(ext_dir / "s2648r_dtab_c2b.csv.gz", {"ind"})["ind"]), 704)
+        assert_eq("self_test.extract_base_len", len(read_csv_gz_cols(ext_dir / "s2648r_base_c2b.csv.gz", {"ind"})["ind"]), 363)
 
     print("CHECK.PY PURE-STDLIB SELF-TEST PASSED.")
 
