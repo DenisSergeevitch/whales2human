@@ -52141,6 +52141,17 @@ git diff --exit-code $E/shares.csv
 
 Expect 23 of 263 calls listed above 2 m and 777 of 840 at 2 to 200 m, then 44 dives. Each program takes seconds. Both compare every input with [inputs.sha256](listing-share/inputs.sha256) first and stop, writing nothing, if a file is missing or differs.
 
+## T-2009 · Type-specific coda rate by depth
+
+[Result](s46-depth-rate.md) · [Frozen plan](s46-depth-rate-plan.md). The exploratory S19A/S06 comparison reports listed focal `1+1+3` codas per supported tag-on second at 0–2 m and 2–200 m. It needs the pinned S19A retag table and the 22 S06 v2 files named in the plan, outside the checkout; T-1632 `deployments.csv` and local manifests are checked in place. No source rows or traces are published.
+
+```sh
+python -I experiments/s46_depth_rate.py --s19a "$DATA/retag.csv" --s06-dir "$DATA/S06" --details
+python -I experiments/s46_depth_rate_check.py --s19a "$DATA/retag.csv" --s06-dir "$DATA/S06"
+```
+
+Expect 21 tag-dates / 13 dates / 10 encounters. The target counts are `52/121139 s` at 0–2 m and `713/103967 s` at 2–200 m, pooled ratio 15.976243. For all focal codas the same exposure gives `76` versus `1203`, ratio 18.443380. The first plan's equal-date difference is +25.907266 codas/hour. The equal-encounter mean is +30.790642 and the planned interval across encounter means is [−8.186446, +69.767730]. Both programs print all 13 date contrasts and verify that the end trim removes 2,640 s and nine 1+1+3 codas. In the 200–400 m band there are 39 target and 95 total focal codas in 44,938 s. Correct one-second bins give 1,890 s and 1,217 s for the 12.5 Hz deployment. Both commands accept `--without-090b-cut` to compare with the original deployment end. With that switch the pooled target ratio is 15.961653. With the planned cut, the [merged #1992 listing correction](listing-share/README.md#correction-of-23-december) gives a 0–15.07 envelope. The superseded #1653 values gave 0–14.47. Both include a rate ratio of 1.
+
 ## Last minute
 
 [Result](../theories/failed/last-minute.md) · [Plan](last-minute/plan.md) · [Expected output](last-minute/output.txt).
