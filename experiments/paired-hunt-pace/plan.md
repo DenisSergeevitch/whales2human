@@ -131,3 +131,15 @@ Python 3.12 and NumPy 2.5.5. Direct the detailed local CSV outside the checkout.
 ```sh
 python -I experiments/paired-hunt-pace/score.py "$D/S429C/clall.txt" "$D/paired-issues.csv"
 ```
+
+### Implementation details frozen before scoring, 26 December
+
+Use calendar order for bootstrap blocks and NumPy integers with replacement on indices starting at zero.
+Use every scored block. If any training fold lacks an outcome or fails numerically, leave that panel unsupported.
+Apply timing stress after trimming. Shift all A times including its reference history relative to fixed B
+(the reference instant on B's clock stays t−90 s). Number trimmed runs from one. In counting exclusions,
+consider B first, then A, pressures apart, copy screen and follow-up last. Count one opportunity per A,
+but also report distinct B issues. A row with more than one reason for exclusion counts at its first failure.
+Print gains and separate hard misses in ordered rows. A held block's rows retain their paired weights for its
+score. The two component dates of the joint block can also be displayed separately with weights renormalized
+inside each. Each drop refits all remaining folds. The strictly positive cue class is defined before follow-up.
