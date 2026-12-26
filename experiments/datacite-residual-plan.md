@@ -96,3 +96,14 @@ Why it matters: #3256 found narwhal tag pairs (Balder & Eistla 2016, Mára & Tho
 4. **Descriptive only:** the share of overlap seconds in which both whales of a pair have the same Area code.
 
 A failed sanity check is reported, and the co-detection test is run anyway, labelled accordingly.
+
+## Dated note 3, 2026-12-26, after the results and a second review (post hoc)
+
+Nothing above is changed. Four statements above are wrong or too wide, and the [result page](datacite-residual.md#corrections-after-the-second-review-2026-12-26) corrects them:
+
+- Note 2 says of figshare 6217754 "No licence is shown (fails U1)" and "U1 still fails". That was the empty licence field of figshare's API. DataCite lists CC0 1.0 for it, and CC BY 4.0 for figshare 15050277. The release fails U3 and U4.
+- The recall list names the narwhal click series as Zenodo 7991775. That Zenodo record carries the DOI 10.5061/dryad.zcrjdfnj2, which the enumeration holds.
+- "Complete" and "no cap" hold only for records typed as datasets that match the query text. DataCite does not expand a wildcard inside quotes, so plural phrases are missed.
+- "Any of" the open pull requests means the first 600 characters of each description, because the saved list is cut there.
+
+The filter's TWO term has no wording for "second tag". It dropped figshare 16920577 and 16915687, two open tables with two DTAGs worn at once.

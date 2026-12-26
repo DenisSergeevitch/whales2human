@@ -58480,16 +58480,24 @@ Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT da
 
 ## DataCite residual screen for listener data
 
-[Result](datacite-residual.md) · [Plan](datacite-residual-plan.md) · Stage 4 Listener, issue #1062 · sources [S-DCRES](../SOURCES.md#s-dcres-datacite-residual-screen) and [S-NARWHAL-SOUNDPROD](../SOURCES.md#s-narwhal-soundprod-east-greenland-narwhal-sound-production).
+[Result](datacite-residual.md) · [Plan](datacite-residual-plan.md) · Stage 4 Listener, issue #1062 · sources [S-DCRES](../SOURCES.md#s-dcres-datacite-residual-screen), [S-NARWHAL-SOUNDPROD](../SOURCES.md#s-narwhal-soundprod-east-greenland-narwhal-sound-production), [S-NARWHAL-CALLS](../SOURCES.md#s-narwhal-calls-labelled-calls-of-three-tagged-narwhals) and [S-DOLPHIN-2TAG](../SOURCES.md#s-dolphin-2tag-two-tags-at-once-on-sarasota-dolphins).
 
-`DATA` is the shared data folder. The first command needs network access and returns what DataCite holds on the day. The narwhal inputs are checked against [inputs.sha256](inputs.sha256).
+37 of 513 residual records were screened and none is usable. The other 476 were not screened. They include two open dolphin datasets (four records) with two tags worn at once, found post hoc.
+
+`D` is the shared data folder. `enumerate.py` and `posthoc_catalogue.py --fetch` need network access and return what the catalogues hold on the day. The narwhal inputs are checked against [inputs.sha256](inputs.sha256).
 
 ```sh
-python3 -I experiments/datacite_residual/enumerate.py --raw DATA/datacite-residual/pages2 --out DATA/datacite-residual/records.jsonl
-python3 -I experiments/datacite_residual/residual.py --records DATA/datacite-residual/records.jsonl --repo-commit 020107111 --data-dir DATA --out experiments/datacite_residual/out
-python3 -I experiments/datacite_residual/codetect.py --blackwell DATA/S-NARWHAL-SOUNDPROD/blackwell2018.txt --ames-dir DATA/S-NARWHAL-CALLS --out experiments/datacite_residual/out/codetect.json
-python3 -I experiments/datacite_residual/blackwell_check.py --blackwell DATA/S-NARWHAL-SOUNDPROD/blackwell2018.txt --ames-dir DATA/S-NARWHAL-CALLS --out experiments/datacite_residual/out/blackwell_check.json
-python3 -I experiments/datacite_residual/review_fix.py --blackwell DATA/S-NARWHAL-SOUNDPROD/blackwell2018.txt --ames-dir DATA/S-NARWHAL-CALLS --out experiments/datacite_residual/out/review_fix.json   # post hoc after review
+D=/path/to/data   # shared data folder
+E=experiments/datacite_residual
+python3 -I $E/enumerate.py --raw $D/datacite-residual/pages2 --out $D/datacite-residual/records.jsonl
+python3 -I $E/residual.py --records $D/datacite-residual/records.jsonl --repo-commit 020107111 --data-dir $D --out $E/out
+python3 -I $E/codetect.py --blackwell $D/S-NARWHAL-SOUNDPROD/blackwell2018.txt --ames-dir $D/S-NARWHAL-CALLS --out $E/out/codetect.json
+python3 -I $E/blackwell_check.py --blackwell $D/S-NARWHAL-SOUNDPROD/blackwell2018.txt --ames-dir $D/S-NARWHAL-CALLS --out $E/out/blackwell_check.json
+python3 -I $E/review_fix.py --blackwell $D/S-NARWHAL-SOUNDPROD/blackwell2018.txt --ames-dir $D/S-NARWHAL-CALLS --out $E/out/review_fix.json
+# post hoc, after the second review
+python3 -I $E/posthoc_screen.py --records $D/datacite-residual/records.jsonl --out $E/out
+python3 -I $E/posthoc_narwhal.py --blackwell $D/S-NARWHAL-SOUNDPROD/blackwell2018.txt --ames-dir $D/S-NARWHAL-CALLS --out $E/out/posthoc_narwhal.json
+python3 -I $E/posthoc_catalogue.py --raw RAW --records $D/datacite-residual/records.jsonl --fetch --out $E/out   # RAW: an empty folder outside the repository
 ```
 
-Expect 657 records, 144 already seen, 513 residual, 111 candidates and 37 strict candidates (on 2026-12-26). For Eistla's own calls to Balder, expect a best match of 4 against a null 99th percentile of 9, and `codetection_shown: false` for every pair. The hand screen of the 37 records is a manual step, recorded in the result table.
+Expect 657 records, 144 already seen, 513 residual, 111 candidates and 37 strict candidates (on 2026-12-26). For Eistla's own calls to Balder, expect a best match of 4 against a null 99th percentile of 9, and `codetection_shown: false` for every pair. The hand screen of the 37 records is a manual step, recorded in [hand-screen.tsv](datacite_residual/hand-screen.tsv). From the post hoc scripts expect 476 records not screened (402 and 74), 20 records added by plural phrases, recall `5 of 5` and, for Thora's depth, 60,516 disagreements that all go when negative depths are set to 0. `summary.json` still says `missing` for Zenodo 7991775, because the frozen script looks for a DOI that DataCite does not have.
