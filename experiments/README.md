@@ -46301,7 +46301,7 @@ Expect "READING: no change of more than 8 points" at the end. Without the 12 fil
 
 ## T-3099 Listeners on the sea floor
 
-[Plan](coda-listeners/plan.md) · [program](coda-listeners/listeners.py) · recorded [gate](coda-listeners/gate-test.txt), [score](coda-listeners/score-test.txt), [additional numbers](coda-listeners/more.txt), [what a check asked for](coda-listeners/after.txt), [changes between encounters](coda-listeners/spread.txt) and [codas that the finder misses](coda-listeners/hidden.txt) · [second program](coda-listeners/second.py) and [its counts](coda-listeners/second-test.csv) · [result](../theories/failed/coda-listeners.md).
+[Plan](coda-listeners/plan.md) · [program](coda-listeners/listeners.py) · recorded [gate](coda-listeners/gate-test.txt), [score](coda-listeners/score-test.txt), [additional numbers](coda-listeners/more.txt), [what a check asked for](coda-listeners/after.txt), [changes between encounters](coda-listeners/spread.txt) and [codas that the finder misses](coda-listeners/hidden.txt) · **[were they codas?](coda-listeners/callers.txt)** ([program](coda-listeners/callers.py)) · [second program](coda-listeners/second.py) and [its counts](coda-listeners/second-test.csv) · [result](../theories/failed/coda-listeners.md).
 
 **The score without the sound**, some seconds, with numpy, scipy and numba:
 
@@ -46310,9 +46310,10 @@ cd experiments/coda-listeners
 python3 moves.py score | diff - score-test.txt && echo the same
 python3 after.py | diff - after.txt && echo the same
 python3 spread.py | diff - spread.txt && echo the same
+python3 callers.py read callers.csv.gz pulses.csv.gz | diff - callers.txt && echo the same
 ```
 
-The three tables `moves-*.csv.gz` hold what was counted at the real time and at each of the 999 moves, for each encounter: after a coda, before it, and after a chance coda.
+The three tables `moves-*.csv.gz` hold what was counted at the real time and at each of the 999 moves, for each encounter: after a coda, before it, and after a chance coda. `callers.csv.gz` has every row of clicks that the rule took for a coda, `pulses.csv.gz` those whose sound was looked at again.
 
 **From the sound**, 1.7 TB pass through and none is kept. The recordings outside Blake Escarpment first as for [who clicked when](#who-clicked-when), then:
 
@@ -46322,6 +46323,8 @@ python3 listeners.py find FOUND.pkl 8 BLAKE OTHERS       # seven hours with 8 pr
 python3 listeners.py gate FOUND.pkl
 python3 listeners.py score FOUND.pkl
 python3 second.py real BLAKE OTHERS -j 8 --i-know-the-gate-is-public     # seven minutes
+python3 callers.py list FOUND.pkl CALLERS.csv.gz OTHERS BLAKE     # a minute. The later folder counts
+python3 callers.py pulses CALLERS.csv.gz PULSES.csv.gz LIST.json,BLAKE.json 2 OTHERS BLAKE     # reads 467 recordings again
 ```
 
 `OTHERS` is the folder that `whale-minutes/listen.py` made, with only the recorders at 16 kHz and without Blake Escarpment.

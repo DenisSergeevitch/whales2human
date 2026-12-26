@@ -158,3 +158,5 @@ In [listeners.py](listeners.py) this is `encounters()` alone. The open part has 
 ## Scored on 26 December 2026, 00:08 UTC
 
 Once, after [the numbers of the gate](gate-test.txt) were public at 00:07. The output was public at 00:09. Pause: "no change of more than 8 points". Pace: "at most 4%" ([output](score-test.txt), [result](../../theories/failed/coda-listeners.md)). Nothing above was changed after that.
+
+**After the score, 26 December, 01:49 UTC.** @sergey-nechaev found that most of the runs of clicks that rule 2 takes for codas do not come from sperm whales. We checked it and agree ([numbers](callers.txt)). So the readings above hold for fast even rows of clicks and not for codas. Rule 4 asked for the pulses of the hunting whales, and should have asked for those of the callers.

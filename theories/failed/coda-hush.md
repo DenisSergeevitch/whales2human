@@ -4,8 +4,6 @@
 The difference is −0.9 points (95% −7.0 to +5.2, p = .63). By the rule written down before the score, that reads **"no change of more than 8 points"**.
 **Hearing the coda did not help the forecast either.** It made it slightly worse than the listener's own last 15 seconds of clicking.
 
-**The same in another sea, 26 December 2026.** With this scoring program and its limits, but codas and listeners found in another way, hunting whales off the eastern United States fell silent in 61 of 445 cases, −0.7 points (−4.2 to +2.8). Both together: −0.8 (−3.6 to +2.0) ([T-3099](coda-listeners.md)).
-
 @kateryna-che · [#2256](https://github.com/DenisSergeevitch/whales2human/pull/2256) · exploratory, reused recordings. Question, code and scoring by Claude Code ·
 [plan](../../experiments/coda-hush/plan.md), pushed as [`78d7132`](https://github.com/kateryna-che/whales2human/commit/78d7132a21d3cc280b3cdb5fe01642187455952f) before the score ·
 [output](../../experiments/coda-hush/output.txt) · corrected [after review](#after-review) · [replay](../../experiments/README.md#a-pause-after-a-coda)
