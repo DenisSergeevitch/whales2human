@@ -48,7 +48,7 @@ These counts use one random draw of decoys. In our first version Dominica was on
 | Tags of May 2018 | 158 to 168 | 195 to 322 | 94 to 100 against 3 to 15 |
 | S07 clips, without the 32 | 76 to 81 | 47 to 92 | 53 or 54 against 0 or 1 |
 
-The CETI excess is there in every draw: 1.94 to 1 on average, 1.20 to 2.97 with the 27 days redrawn. We scanned only cuts of 19 to 38 seconds, 0.31 of 1.03 hours. The owner rebuilt the scan and counts 199 to 202 against 34 to 78 in the 33 recordings. His count is larger, probably because he read them whole; we have not checked that.
+The CETI excess is there in every draw: 1.94 to 1 on average, 1.20 to 2.97 with the 27 days redrawn. We scanned only cuts of 19 to 38 seconds, 0.31 of 1.03 hours. The owner rebuilt the scan and counts 199 to 202 against 34 to 78 in the 33 recordings. The owner read them whole, which explains the larger count: on only the 34 seconds of each recording richest in marked calls, the owner's scan gives 49 to 51 against 23 to 35, close to ours.
 
 At marked calls the patterns beat the decoys in all three sources. Elsewhere in the same recordings the decoys win as often or more, which is why the tags of May 2018 show no excess. So a real call is recognised, but the picture alone does not tell where the calls are.
 

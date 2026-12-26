@@ -18,7 +18,7 @@ python3 -I check.py    # Python only, a second; prints check.txt
 | `final.csv` | Last test: marked calls found in each recording, at 7 false per 100 h |
 | `judged-dominica.csv` | Detector first, then the picture: 165 Dominica calls with a known direction, the chance with expert and with detector click times |
 | `judged-days.csv` | The same at sea: calls found and said to be diving, by place and day. [Plan](plan-judge.md) |
-| `segmenter-calls.csv` | A network with two answers, sperm whale and dolphin: its answers for each detected call off Dominica and Madeira. [Plan and result](plan-segmenter.md). Programs: `segmenter.py`, `segmenter_final.py`, `segmenter_ping.py` |
+| `segmenter-calls.csv` | A network with two answers, sperm whale and dolphin: its answers for each detected call off Dominica and Madeira. [Plan and result](plan-segmenter.md). Programs: `segmenter.py`, `segmenter_final.py`, `segmenter_ping.py`. Every row names its recording and the place of the call among the listed calls of that recording, in order of time. Madeira (CC BY 4.0) also has the start of the first click in seconds from the start of the original WAV. Dominica has no start times: the source folders state no licence, and these rows were chosen by matching the expert marks, so the times would nearly copy them |
 | `tags.txt` | What the four tag programs print |
 | `reef-files.txt` | The 100 Gray's Reef files, our stand-in for "no sperm whales" |
 | `programs/` | What we ran. They need the recordings and our folder layout, so they document the method and do not run from here. The tag tests also need S19A and S06. No sound, labels or patterns are included. |
