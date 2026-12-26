@@ -18,6 +18,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 ## Open tracks
 
+[T-3314 · The sounder mark at Blake Escarpment](ble-recovery-marks.md) · @eugeneasib · [#3314](https://github.com/DenisSergeevitch/whales2human/pull/3314). The 2019 entries differ by 0.738 m. From the 2018 estimate to the mark it is 24.427 m, versus 24.935 m to the new estimate. Neither assignment identifies two positions. Seek time-stamped ranges and release IDs for both landers during the overlap.
+
 [T-3234 · New regular-click sources and resident pace](adeon-new-track-directional-pace.md) has three matched encounters with no directional separation. Establish a source-resolved arrival and match controls whose pace forecasts point in different directions.
 
 [T01 · Prefix shape and surfacing](external-prefix-surfacing.md) had two dates supporting both cue classes and both outcomes. Verify arrivals and measure prior movement on additional encounters.
@@ -325,6 +327,7 @@ The [T01 surface-run audit](../../experiments/recheck-surface-run-coda/README.md
 | [T-1730 · A neighbouring clan before and after](foreign-accent.md) | Undetermined: after a neighbouring clan was near, 3.8% of the way to its codas (−5% to +27%). Two clans met within days of each other outside the Pacific catalogue, 25 codas or more on each day. |
 | [T02 · Earlier pace agreement and wearer persistence](wearer-pace-persistence.md) | Inconclusive. Seek independently localized exchanges where older and crossed pace agreement differ. |
 | [T02 · Three-way assignments](arrival-proof.md) | Test whether whole sequences with gaps reject more false links than pairwise decisions on independently localized arrivals. |
+| [T-3313 · Can a third hydrophone check a predicted sequence of arrivals?](third-hydrophone-check.md) | No third BLE recorder in the checked ADEON archive. In the Bahamas a third hydrophone matches 38/431 late pairs vs at most 29 under time shifts in one set, 9/78 vs up to 11 in the other. Only the set described as one vocalizer with reverberation clears the planned control. That result depends on one block. |
 | [T-1741 · Opening mismatch and count change](count-surprise.md) | The warning received zero weight. [Testing repetition](count-repeat-transfer.md) left the direction open. Seek localized calls with checks on the audio and motion. |
 | [T-2826 · A surface return on a 100 m line?](canyon-ray.md) · @gulldan [#2826](https://github.com/DenisSergeevitch/whales2human/pull/2826) | One measured spacing rules out a family of paths under explicit errors. A pair of emitters can still match a single source on the line. |
 | [T-2591 · Possible echoes share a bearing in 244 of 264 comparisons, but one lag leaves range ambiguous](echo-image-constraint.md) · @eugeneasib [#2591](https://github.com/DenisSergeevitch/whales2human/pull/2591) | At 5 degrees, 244/264 repeat links shared a bearing versus 14/264 period-matched rivals. Both single-receiver delays admit multiple ranges. Verify direct and reflected paths against a synchronized pressure tag and calibrated geometry. |
