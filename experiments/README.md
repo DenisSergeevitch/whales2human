@@ -12856,6 +12856,10 @@ duration control.
 
 [T-2878 · Does a network beat interpolation of two adjacent rhythms?](../theories/failed/masked-neighbors.md) · [Plan](masked-neighbors/plan.md) · [Recount](masked-neighbors/check.py)
 
+## A call missing from the listener's tag (Stage 5 natural experiment)
+
+[T-3272 · Is a coda not logged on the other wearer's tag a natural experiment?](../theories/failed/listener-tag-gap.md) · [Plan](cause-logged-listener/plan.md) · [scorer](cause-logged-listener/score.py) · [separate recount](cause-logged-listener/recount.py) · [post hoc diagnostic](cause-logged-listener/diag.py) · [post hoc checks after review](cause-logged-listener/review.py). Run from the root with `python3 -I experiments/cause-logged-listener/score.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" "$D/S06"` (add `--strict` for the 2 ms copy rule); `recount.py`, `diag.py` and `review.py` take the same two arguments. `$D` is your data folder. `review.py` also needs the S06 files of sw14_106a/b, sw14_114a/b, sw15_078b, sw15_100a/b and sw16_133a/b. Expected: [primary](cause-logged-listener/output-primary.txt) 160 logged, 0 not; [strict](cause-logged-listener/output-strict.txt) 118/42; [recount](cause-logged-listener/output-recount.txt); [diagnostic](cause-logged-listener/output-diag-posthoc.txt); [checks after review](cause-logged-listener/output-review-posthoc.txt) 23 eligible on the other pairs, 20 not logged; 112 calls without a copy with both whales at 5 m or deeper on all ten pairs. The bootstrap takes about a minute.
+
 ## Missing coda
 
 [T-114](../theories/failed/masked.md) · @weals-theater with OpenAI Codex · [#114](https://github.com/DenisSergeevitch/whales2human/pull/114) · [Plan](masked-plan.md)
@@ -59639,6 +59643,54 @@ Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT da
 python3 -I experiments/file-tempo-contamination-audit/score.py "$D/S782M/data_MedSpermWhales_AnalysedCodas.csv" --json-out experiments/file-tempo-contamination-audit/results.json
 python3 -I experiments/file-tempo-contamination-audit/check.py "$D/S782M/data_MedSpermWhales_AnalysedCodas.csv" --results experiments/file-tempo-contamination-audit/results.json
 ```
+
+## T-3271 · After a slow click on the way up, a male hunts more on its next deep dive
+
+[Page](../theories/failed/slow-click-next-dive.md) · [Plan](slow-click-rest/plan.md) · Programs: [rules and score](slow-click-rest/rest.py), [the one score](slow-click-rest/score.py), [second program](slow-click-rest/recount.py), [slow-click times for it](slow-click-rest/export.py); development only: [surface time](slow-click-rest/dev.py), [dive start](slow-click-rest/dev2.py), [next dive](slow-click-rest/dev3.py), [power](slow-click-rest/power.py); after review, post hoc: [gaps in the development data, power, sonar](slow-click-rest/after.py)
+
+Same inputs as [T-2258](#t-2258--after-a-slow-click-on-the-way-up-a-male-sperm-whale-seldom-hunts-again-in-that-dive), all checksums as in [its list](slow-click-hunt-over/inputs.sha256) (rechecked: identical, including the poppler page files), and its readers unchanged. Python 3.13 with NumPy, pandas and rdata, poppler 26.04.0. Put `appB.pdf`, `thesis.pdf`, `Manuscript_mtab_etab.Rd` and `2019.Rdata` in `$D`, outside the repository, and make `p106.svg` and `pages/N.svg` as T-2258 says.
+
+```sh
+E=experiments/slow-click-rest; set -- $D/pages $D/Manuscript_mtab_etab.Rd $D/2019.Rdata
+python3 -I $E/dev.py "$@" > $E/dev.txt; python3 -I $E/dev2.py "$@" > $E/dev2.txt
+python3 -I $E/dev3.py "$@" > $E/dev3.txt; python3 -I $E/power.py "$@" > $E/power.txt
+python3 -I $E/score.py blind "$@" $D/p106.svg > $E/blind.txt
+python3 -I $E/score.py score "$@" $D/p106.svg > $E/score.txt
+python3 -I $E/export.py "$@" $D/p106.svg $D/slow_times.json
+python3 -I $E/recount.py $D/Manuscript_mtab_etab.Rd $D/2019.Rdata $D/slow_times.json > $E/recount.txt
+python3 -I $E/recount.py $D/Manuscript_mtab_etab.Rd $D/2019.Rdata $D/slow_times.json --roll > $E/recount-roll.txt   # added after review
+python3 -I $E/after.py "$@" $D/p106.svg > $E/after.txt   # added after review
+```
+
+A few minutes in all, fixed seeds, no manual step. Expect [5 whales, 32 marked and 60 unmarked dives, mean +0.290, 4 to 1, sign test .1250, roll .2615, NOT HELD](slow-click-rest/score.txt), and the same mean, whales and sign test from the [second program](slow-click-rest/recount.txt). `power.txt` prints "roll+loo" without the sign test; the share that meets every condition is in part 4 of [after.txt](slow-click-rest/after.txt).
+
+## Caller-own-climb
+
+[Change of vertical speed after one's own coda](../theories/failed/caller-own-climb.md) asks whether the tag wearer's own coda in the past 5 s, at 20 m or deeper, forecasts the change of its vertical velocity over the next 30 s beyond its own depth, vertical motion, posture, time since the surface and calling. [Plan](caller-own-climb/plan.md) committed first, [development choice](caller-own-climb/dev-note.md) committed before the later dates were loaded. The later dates are the reused dates of [Which recordings count](#which-recordings-count) plus 2016-04-12. It reads [S19A](../SOURCES.md#s19a-retagged-deployment) `retag.csv` and 22 [S06](../SOURCES.md#s06-depth-and-posture) v2 prh files (SHA-256 pinned in the script) through [tools/s06.py](../tools/s06.md) with its default repairs. `D` holds `S01/retag.csv` and `S06/`.
+
+```sh
+python3 -I experiments/caller-own-climb/score.py --retag "$D/S01/retag.csv" --tags "$D/S06" --dev
+python3 -I experiments/caller-own-climb/score.py --retag "$D/S01/retag.csv" --tags "$D/S06" --held
+python3 -I experiments/caller-own-climb/check.py --retag "$D/S01/retag.csv" --tags "$D/S06"
+```
+
+`--dev` prints 1,506 development points (414 cue), C1 −0.000089 (2/7), C2 −0.000067 (3/7) and `chosen C1 (default: neither positive)`. `--held` (about a minute) prints 818 later points (228 cue), gain +0.000047 on 3/7 dates, rotation p 0.344, placebo −0.000223, contrast p 0.604 and `NOT HELD` ([output](caller-own-climb/held-output.txt)). The check is separate code and prints the same counts and gains, rotation p 0.333 and `verdict NOT HELD`. Fixed seeds, no manual step. `--out FILE` copies the printed output to a file.
+
+Post hoc, after the result and after independent review (verdict unchanged):
+
+```sh
+python3 -I experiments/caller-own-climb/posthoc.py --retag "$D/S01/retag.csv" --tags "$D/S06"
+```
+
+It prints P1, disputed credits excluded: 690 later points (100 cue), gain +0.000003 on 2/4 dates, rotation p 0.276; and P2, no absolute pitch: +0.000061 on 5/7, rotation p 0.362 ([output](caller-own-climb/posthoc-output.txt)).
+
+Post hoc, after a second review on 2026-12-26 (verdict unchanged, about three minutes):
+
+```sh
+python3 -I experiments/caller-own-climb/posthoc2.py --retag "$D/S01/retag.csv" --tags "$D/S06"
+```
+
+It prints how many points could show the start of a climb (later dates: 634 descending, 1 with net ascent, 0 of 189 with an own coda), the codas credited to both wearers of a pair (37 on 119a/b, 8 on 090a/b, 6 on 091a/b) and the gain without them (P3 +0.000050 on 3/7, rotation p 0.358; P4 +0.000006 on 2/4, p 0.290), codas while level at depth by tag, the planned `S06_COMPASS=mag` run (no difference), and how often a planted shift is found (0.05 m/s: rotation p ≤ .05 in 52%; 0.10 m/s: 96%) ([output](caller-own-climb/posthoc2-output.txt)).
 
 ## W01 against a frozen stopping model on the birth encounter
 
