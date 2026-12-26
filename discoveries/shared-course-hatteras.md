@@ -8,7 +8,7 @@ We repeated that test, not one line of its measure changed, on an earlier season
 
 > **Interval checked on 2026-12-24, verdict by the plan unchanged.** Fifteen days worth only 7.2 equal ones make the interval too narrow. [Widened to hold the truth](../experiments/interval-width/README.md) it is +0.01 to +1.08, at the edge of 0. A test without an interval still tells it from 0 (p 0.013), and it beats whales of other days (p 0.0005). So the result is weaker than we said, and not gone.
 
-@GusevV1987 has tracked these whales again from the sound and put plan, tracks and pair tables into [#3140](https://github.com/DenisSergeevitch/whales2human/pull/3140), which finds this course less certain. It is open for review, and nothing on this page rests on it.
+@GusevV1987 has tracked these whales again from the sound and put plan, tracks and pair tables into [#3140](https://github.com/DenisSergeevitch/whales2human/pull/3140), which finds this course less certain. The [recount below](#tracked-again-from-the-sound) uses the same recordings. It leaves the original test and its verdict unchanged.
 
 So a common course has now held in a planned test at a second place, in one season. It is a shared situation, and **no evidence that one whale listens to another**.
 
@@ -52,12 +52,26 @@ The two tests mostly ask different places. So the second does not overturn the f
 The first three checks came after the score.
 
 - **One whale heard in two directions?** Then the clicks of both would keep a steady lag. They do so in 8% of cases (median), and chance gives up to 10%. Without the four pairs above chance the score is +0.59. So it is unlikely, and for these four not excluded.
-- **A recorder that turns?** It would move all whales at the same rate. In 36% of the pairs the rates differ by more than two errors, where 5% would be chance. At BLE whales on opposite sides drift opposite ways, which a turn cannot do. Here there is no opposite pair, so **a turn is not excluded**. In the two later seasons 19 such pairs do not decide it: -0.44 (-1.00 to 0.43) and +0.45 (-0.29 to 1.00).
+- **A recorder that turns?** It would move all whales at the same rate. In 36% of the pairs the rates differ by more than two errors, where 5% would be chance. At BLE whales on opposite sides drift opposite ways, which a turn cannot do. Here there is no opposite pair, so we could not exclude it. In the two later seasons 19 such pairs do not decide it: -0.44 (-1.00 to 0.43) and +0.45 (-0.29 to 1.00).
+  **Added on 26 December 2026: ships tell, and the answer differs by season.** @sergey-nechaev took the known place of passing ships ([#3158](https://github.com/DenisSergeevitch/whales2human/pull/3158) by @lemonleks) and measured how much each recorder seems to turn at most ([#3294](https://github.com/DenisSergeevitch/whales2human/pull/3294)). Then whales of different days were given such turns, to see how often they reach our score by a turn alone. Our own program gives [nearly the same](../experiments/adeon/turn-check.txt):
+
+  | Season | Pairs | Score | Reached by turns, #3294 | Our recount |
+  | --- | ---: | ---: | ---: | ---: |
+  | **Hatteras 2017-2018, the test of this page** | 71 | +0.62 | 1.9% | 1.3% |
+  | Hatteras 2018-2019 | 13 | +0.64 | 19% | 22% |
+  | Hatteras 2019-2020 | 32 | +0.46 | 86% | 93% |
+  | Virginia canyons 2018-2019 | 190 | +0.26 | 11% | 46% |
+  | Virginia canyons 2019-2020 | 68 | +0.64 | 0% | 0% |
+
+  So a turn alone is **unlikely in the season of the test, and possible in the two later ones at Hatteras**. In Virginia canyons it is out for one season and open for the other, where the answer hangs on which stretches of ships one leaves out. These numbers use a rule found after the score. By the rule fixed before, #3294 had expected to exclude a turn at Hatteras in 2018-2019, and failed: 24%.
+
+  **What if they turn less than ships say?** Whales heard at the same time at the Northeast Channel allow the three recorders there 0.19 to 0.26 degrees a minute at most, if they turn steadily ([#3175](https://github.com/abarsegov/whales2human/blob/claude/newcomer-course/discoveries/gulf-course.md#could-the-recorders-turn)), where ships at our places leave over 0.7 to 0.8. A recorder that turns fast now and then could hide there. If the recorders here stand as still, a steady turn alone reaches the score of 2017-2018 in fewer than 1 of 1,000 tries, and those at Virginia canyons in 0 to 2%. **The two later seasons at Hatteras stay open even then,** 6 to 8% and 34 to 50%, because they have only 13 and 32 pairs ([output](../experiments/adeon/turn-small.txt)). At Hatteras itself whales cannot tell, they are all on one side, and the current is strong.
 - **Other animals?** The sound was recorded up to 4 kHz only, too low to tell species by pitch. But 98% of the whales at HAT click every 0.35 to 1.2 s, as sperm whales do when they search for food.
 - **The Gulf Stream?** This is the strongest rival. HAT lies at its edge, in 296 m of water. We asked an ocean model, under a [plan](../experiments/adeon/far-current-plan.md) written after the score and before we read the currents.
   Whales that swim at random at 1 m/s and are carried by such currents reach +0.56 in 4.2% of draws at 50 m depth, and in 0.1% at 150 and 250 m. **By that plan the current is neither ruled out nor the main rival.**
   The program draws one angle for each draw, the plan says one for each recorder. That way the reviewer finds 4.5%, still just under the limit of 5%.
   We had argued that a current would also carry whales of different days alike. **We withdraw that.** The model has one value a day, no tides and ends in 2015, so it knows nothing of a current that lasts some hours.
+  **Added on 26 December 2026:** there is a [hint against a current that is the same every year](way-of-the-place.md#four-other-places). Whales of other deployments, 30 days apart or more, do not go the same way there, +0.005 (−0.049 to 0.116). That met the rule of a plan, but without any one of three of the four deployments, or without pairs of one calendar year, it would be undecided. A current of some hours or days stays the strongest rival.
 
 ## It lasts for hours, not only for the moment
 
@@ -72,6 +86,13 @@ After the review we compared whales of the same recorder in **different** record
 | over 240 | +0.01 | +0.09 | +0.06 | -0.00 | -0.02 |
 
 Without distances the second whale can be the first one again, further on. Water that flows one way for some hours would give the same picture. At HAT in the two later seasons it lasts for days, as a current or a slope would make it.
+
+## Tracked again from the sound
+
+@GusevV1987 [found the whales of Hatteras anew](../experiments/adeon/hatteras-from-sound/README.md) in the 251 recordings of 2017-2018 in which this page lists one, with programs and a [plan](../experiments/adeon/hatteras-from-sound/plan.md) of their own. All 97 whales of the scored pairs come back, 94 of them within 3 degrees, and so does the score on the 60 pairs that both have, +0.62 (0.39 to 0.89). **With all whales that the plan of the recount lets in it is +0.37 (-0.05 to 0.70)**, 235 pairs on 22 days. That is above whales of other days, but by the plan of the recount it does not agree with +0.62 here.
+That plan, not the one of this page, did not ask that steady clicks follow one another, so some of the further whales may be none. With three stricter click rules, tried after the score, it is +0.42, +0.52 and +0.57, with intervals above 0. Widened for few days, only that of +0.57 stays above 0. Neither a current nor a turning recorder is ruled out by it.
+
+**Recorder layout, an exploratory check.** After seeing the scores, @abarsegov [rebuilt the tracks from the original clicks](https://github.com/abarsegov/whales2human/tree/28428ece0eac9041c2b45042d3a9cf267092bc8e/journal/frames). The original fit let the angles between the recorder arms vary. This time they set all three angles to 90 degrees, as @lemonleks did in [#2986](https://github.com/DenisSergeevitch/whales2human/pull/2986). At Hatteras this gave [+0.40 (0.18 to 0.77) on 69 pairs](https://github.com/abarsegov/whales2human/blob/28428ece0eac9041c2b45042d3a9cf267092bc8e/journal/frames/far-first-test.txt#L2-L6), compared with [the original +0.62 (0.30 to 0.94) on 71](../experiments/adeon/far-first-test.txt#L4), both over 13 station-days. Including six pairs off Jacksonville gave +0.37 (0.14 to 0.70) on 75 pairs over 15 station-days. [Widening the two four-site intervals for so few days](https://github.com/abarsegov/whales2human/blob/28428ece0eac9041c2b45042d3a9cf267092bc8e/journal/frames/widen.txt#L1-L4) gave −0.01 to +0.92 with right angles and about 0 to +1.09 with the original fit. The two +0.37 scores come from different sets of pairs that may overlap. This check adds no new encounter and changes no verdict.
 
 ## Weak points
 
