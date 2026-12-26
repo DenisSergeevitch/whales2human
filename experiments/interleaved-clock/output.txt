@@ -1,0 +1,55 @@
+reference: origins exact/baseline/extended, separated minutes and lag
+21 21 21 (3, np.float64(1870.1711)) (3, np.float64(1870.1711))
+decoys: original origins, baseline/new support, replacement and addition hits (baseline/new)
+0 pm13_061a sw02_238a 0 0 0 0 0 supported 1 1 0 0
+1 pm13_061a sw02_239a 0 0 0 0 0 supported 1 1 0 1
+2 pm13_061a sw02_240a 0 0 0 0 0 supported 1 1 0 1
+3 pm13_061a sw03_165a 0 0 0 0 0 supported 1 1 0 1
+4 pm13_061a sw03_197a 0 0 0 0 0 supported 1 1 0 1
+5 pm13_061a sw03_206a 0 0 0 0 0 supported 1 1 0 1
+6 pm13_061a sw03_249a 0 0 0 0 0 supported 1 1 0 1
+7 sw02_238a sw02_239a 0 0 0 0 0 supported 1 1 0 1
+8 sw02_238a sw02_240a 0 0 0 0 0 supported 1 1 0 1
+9 sw02_238a sw03_165a 0 0 1 0 1 supported 1 1 0 1
+10 sw02_238a sw03_197a 0 0 0 0 0 supported 1 1 0 1
+11 sw02_238a sw03_206a 0 0 0 0 0 supported 1 1 0 1
+12 sw02_238a sw03_249a 0 0 0 0 0 supported 1 1 0 1
+13 sw02_239a sw02_240a 0 0 0 0 0 supported 1 1 0 1
+14 sw02_239a sw03_165a 0 0 0 0 0 supported 1 1 0 1
+15 sw02_239a sw03_197a 0 0 0 0 0 supported 1 1 0 1
+16 sw02_239a sw03_206a 0 0 0 0 0 supported 1 1 0 1
+17 sw02_239a sw03_249a 0 0 0 0 0 supported 1 1 0 1
+18 sw02_240a sw03_165a 0 0 0 0 0 supported 1 1 0 1
+19 sw02_240a sw03_197a 0 0 0 0 0 supported 1 1 0 1
+20 sw02_240a sw03_206a 0 0 0 0 0 supported 1 1 0 1
+21 sw02_240a sw03_249a 0 0 0 0 0 supported 1 1 0 0
+22 sw03_165a sw03_197a 0 0 0 0 0 supported 1 1 0 1
+23 sw03_165a sw03_206a 1 1 1 1 1 supported 1 1 0 1
+24 sw03_165a sw03_249a 0 0 0 0 0 supported 1 1 0 1
+25 sw03_197a sw03_206a 0 0 0 0 0 supported 1 1 0 0
+26 sw03_197a sw03_249a 0 0 0 0 0 supported 1 1 0 1
+27 sw03_206a sw03_249a 0 0 0 0 0 supported 1 1 0 1
+omit None n 28 worst decoy 1 supported/replaced/added 28 28 28 0 25
+omit pm13_061 n 21 worst decoy 1 supported/replaced/added 21 21 21 0 19
+omit sw02_238 n 21 worst decoy 1 supported/replaced/added 21 21 21 0 19
+omit sw02_239 n 21 worst decoy 1 supported/replaced/added 21 21 21 0 18
+omit sw02_240 n 21 worst decoy 1 supported/replaced/added 21 21 21 0 19
+omit sw03_165 n 21 worst decoy 0 supported/replaced/added 21 21 21 0 18
+omit sw03_197 n 21 worst decoy 1 supported/replaced/added 21 21 21 0 19
+omit sw03_206 n 21 worst decoy 1 supported/replaced/added 21 21 21 0 19
+omit sw03_249 n 21 worst decoy 1 supported/replaced/added 21 21 21 0 19
+controls pass True
+real: origins exact/baseline/extended, support before/after, lag if supported
+pm13_061a pm13_061b 0 0 0 0 0 -
+sw02_238a sw02_238b 0 0 0 0 0 -
+sw02_239a sw02_239b 0 0 0 0 0 -
+sw02_240a sw02_240c 0 0 0 0 0 -
+sw03_165a sw03_165b 0 0 0 0 0 -
+sw03_197a sw03_197b 0 0 0 0 0 -
+sw03_206a sw03_206c 0 0 0 0 0 -
+sw03_249a sw03_249b 0 0 0 0 0 -
+sw03_249a sw03_249c 0 0 0 0 0 -
+sw03_249b sw03_249c 0 0 0 0 0 -
+sw03_253a sw03_253b 0 2 2 1 1 -
+sw03_253a sw03_253c 0 0 0 0 0 -
+sw03_253b sw03_253c 3 3 3 1 1 -
