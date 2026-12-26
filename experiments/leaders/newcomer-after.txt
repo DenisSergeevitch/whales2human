@@ -1,0 +1,24 @@
+test, 1 to 3 minutes, less chance
+  every pair alike                             +0.025 (-0.047 to +0.076), p 0.293, every day alike +0.106. 1020 pairs, 128 days
+  every newcomer alike                         +0.015 (-0.043 to +0.072), p 0.308, every day alike +0.106. 1020 pairs, 128 days
+  every recording alike                        +0.009 (-0.059 to +0.085), p 0.460, every day alike +0.108. 1020 pairs, 128 days
+  every day alike                              +0.049 (-0.077 to +0.168), p 0.309, every day alike +0.106. 1020 pairs, 128 days
+  2 to 2 whales, every recording alike         -0.030 (-0.158 to +0.125), p 0.871, every day alike +0.066. 108 pairs, 80 days
+  3 to 4 whales, every recording alike         +0.018 (-0.098 to +0.124), p 0.547, every day alike +0.111. 200 pairs, 78 days
+  5 whales or more, every recording alike      +0.066 (+0.020 to +0.151), p 0.010, every day alike +0.152. 712 pairs, 18 days
+development, 1 to 3 minutes, less chance
+  every pair alike                             +0.038 (-0.028 to +0.112), p 0.124, every day alike +0.040. 852 pairs, 116 days
+  every newcomer alike                         +0.027 (-0.044 to +0.102), p 0.245, every day alike +0.034. 852 pairs, 116 days
+  every recording alike                        +0.038 (-0.032 to +0.112), p 0.133, every day alike +0.035. 852 pairs, 116 days
+  every day alike                              +0.061 (-0.056 to +0.181), p 0.197, every day alike +0.040. 852 pairs, 116 days
+  2 to 2 whales, every recording alike         +0.104 (-0.085 to +0.298), p 0.213, every day alike +0.034. 82 pairs, 62 days
+  3 to 4 whales, every recording alike         +0.016 (-0.067 to +0.099), p 0.453, every day alike +0.017. 321 pairs, 76 days
+  5 whales or more, every recording alike      +0.024 (-0.089 to +0.136), p 0.523, every day alike +0.070. 449 pairs, 33 days
+both, 1 to 3 minutes, less chance
+  every pair alike                             +0.032 (-0.017 to +0.074), p 0.055, every day alike +0.076. 1872 pairs, 244 days
+  every newcomer alike                         +0.022 (-0.025 to +0.065), p 0.110, every day alike +0.073. 1872 pairs, 244 days
+  every recording alike                        +0.024 (-0.026 to +0.073), p 0.115, every day alike +0.075. 1872 pairs, 244 days
+  every day alike                              +0.056 (-0.034 to +0.138), p 0.104, every day alike +0.076. 1872 pairs, 244 days
+  2 to 2 whales, every recording alike         +0.020 (-0.090 to +0.148), p 0.560, every day alike +0.054. 190 pairs, 142 days
+  3 to 4 whales, every recording alike         +0.018 (-0.049 to +0.085), p 0.339, every day alike +0.066. 521 pairs, 154 days
+  5 whales or more, every recording alike      +0.042 (-0.031 to +0.115), p 0.118, every day alike +0.100. 1161 pairs, 51 days

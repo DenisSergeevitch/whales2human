@@ -1,0 +1,18 @@
+escarpment-2017    1693 pairs, 448 with a front, 448 on 19 days at 1 to 3 min, 246 on 12 days at 4 to 6 min
+adeon-other        249 pairs, 89 with a front, 89 on 28 days at 1 to 3 min, 37 on 16 days at 4 to 6 min
+northeast-2023     322 pairs, 96 with a front, 96 on 38 days at 1 to 3 min, 17 on 11 days at 4 to 6 min
+northeast-2024     179 pairs, 54 with a front, 54 on 22 days at 1 to 3 min, 11 on 8 days at 4 to 6 min
+gulf               208 pairs, 58 with a front, 58 on 16 days at 1 to 3 min, 14 on 6 days at 4 to 6 min
+random front labels, 15% of them wrong, 200 worlds. Share the whale ahead takes over: mean index, sd, front seen to follow, rear seen to follow
+  1 to 3 min  0.00: +0.001, 0.026, 2.0%, 3.0%
+  1 to 3 min  0.05: -0.034, 0.026, 23.5%, 0.0%
+  1 to 3 min  0.10: -0.069, 0.027, 66.0%, 0.0%
+  1 to 3 min  0.15: -0.112, 0.029, 95.0%, 0.0%
+  1 to 3 min  0.20: -0.152, 0.030, 99.5%, 0.0%
+  1 to 3 min  0.30: -0.227, 0.032, 100.0%, 0.0%
+  4 to 6 min  0.00: -0.000, 0.071, 6.0%, 1.0%
+  4 to 6 min  0.05: -0.040, 0.072, 9.0%, 0.0%
+  4 to 6 min  0.10: -0.078, 0.065, 18.5%, 0.5%
+  4 to 6 min  0.15: -0.129, 0.073, 45.5%, 0.0%
+  4 to 6 min  0.20: -0.164, 0.072, 54.5%, 0.0%
+  4 to 6 min  0.30: -0.261, 0.071, 88.0%, 0.0%

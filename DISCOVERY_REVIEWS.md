@@ -2679,6 +2679,8 @@ Reviewed 2026-12-26 in [#3305](https://github.com/DenisSergeevitch/whales2human/
 
 *Reviewed 2026-12-22 in [#1660](https://github.com/DenisSergeevitch/whales2human/pull/1660). No discovery changed. [T-1660](theories/failed/id-pulseshape.md) Four of 13 outsiders were named on a later date.*
 
+*Reviewed 2026-12-23 on [#2273](https://github.com/DenisSergeevitch/whales2human/pull/2273). **One finding added**: [hunting whales click faster by day at the entrance of the Gulf of Maine and at Blake Escarpment, and a daily curve explains little of why whales of one hour click alike](discoveries/pace-by-day.md). A frozen test at the entrance of the Gulf of Maine held (-9%, -13 to -4), another off Virginia to Florida too (-4%, -6 to -2), two others are not confirmed. The second comes mainly from Blake Escarpment: without it -1.4% (-5 to +2), and four other places there show nothing. It qualifies [shared pace](discoveries/shared-pace.md): a daily curve, fitted after the score, explains little of it. Corrected after [review](https://github.com/DenisSergeevitch/whales2human/pull/2273#pullrequestreview-6484205674): the planned curve stands beside it, and the change has an interval. It shows no listener, so the progress bar is unchanged.*
+
 *Reviewed 2026-12-22 in [#1683](https://github.com/DenisSergeevitch/whales2human/pull/1683). No discovery changed. [T-1683](theories/failed/id-rolecontrol.md) The gate did not separate the two labels. Only one date contained both orders.*
 
 *Reviewed 2026-12-23 in [#2140](https://github.com/DenisSergeevitch/whales2human/pull/2140). No discovery changed. [T-2140](theories/failed/id-datecells.md) The single-label gain reversed without Jan 23.*
@@ -3040,6 +3042,8 @@ Reviewed 2026-12-26 in [#3305](https://github.com/DenisSergeevitch/whales2human/
 *Reviewed 2026-12-22 in [#1414](https://github.com/DenisSergeevitch/whales2human/pull/1414). No discovery changed. [T-1414](theories/failed/id-pair.md) The stable gain criterion failed.*
 
 *Reviewed 2026-12-22 in [#1073](https://github.com/DenisSergeevitch/whales2human/pull/1073). No discovery changed. [T-1073](theories/failed/click-accent.md) found a fragile within-coda association and no reliable timing cue.*
+
+*Reviewed 2026-12-23 on [#2325](https://github.com/DenisSergeevitch/whales2human/pull/2325). No discovery changed. [Ahead or behind](theories/failed/ahead-or-behind.md): of two hunting whales one ahead of the other, neither is shown to take up the click pace of its companion within three minutes, 0.00 (-0.06 to +0.06). Taking over 15% is excluded under the planned weighting only, not with every day alike. Nor does a newcomer clearly take up the pace of the whale heard first, +0.03 (-0.05 to +0.08). With a third season the dive test of @Anarh2404 ([#2295](https://github.com/DenisSergeevitch/whales2human/pull/2295)) goes from undetermined to not shown, +0.06 (-0.12 to +0.37), copying of half excluded. The progress bar is unchanged.*
 
 *Reviewed 2026-12-23 in [#2189](https://github.com/DenisSergeevitch/whales2human/pull/2189). No discovery changed. [T-2189](theories/current/id-arraycontrol.md) The peak advantage passed, but July 4 alone reached 82.353% after the peak.*
 
