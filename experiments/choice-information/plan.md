@@ -268,3 +268,23 @@ audit and rhythm randomness. In particular a fixed quota of audited
 rows, a failed recovery and an unknown response occurrence can yield
 different tests. This audit calculation and the adaptive-odds
 ceiling are distinct models. Do not multiply their factors.
+
+## Beyond fixed ten-second intervals
+
+A further design question, after the counts above, asks whether a
+different horizon could make the same marked schedules large enough.
+Keep the nominal one-second offset and at most the *first* listed
+B start after each A issue. Within each stream give the oracle the
+choice of any common positive window length. Count distinct B targets
+as a separate relaxation that even permits overlapping predictions
+and arbitrarily long horizons. Never count the same B index twice
+within a stream. Repeat for the same-count earlier cue and the 60 s
+restriction. Sweep all changes in eligibility and conflict, not only
+a chosen set of endpoints. At a discontinuity include equality.
+Also compare all distinct first returns at horizons of 2, 5, 10 and
+30 s. These are audits of capacity, not a proposed retuning on calls.
+Cross-check the ten-second slice against the original inventory.
+
+For the odds certificate, ZCHOICE2 in OpenResearch returned a simpler
+binomial witness and a chord-intercept identity. Verify these here
+independently of the initial grid. Retain the earlier bounds as well.

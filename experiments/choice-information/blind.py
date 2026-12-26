@@ -11,27 +11,41 @@ def bounds(z, d, scale=10**10):
 
 
 def impossible(n=677):
-    """Sum a submass of min(4 P1,11 P0) for the likelihood-ratio bound.
+    """Sum a submass of min(bot P1,top P0) for the likelihood-ratio bound.
     Use counts of audited and unopened outcomes, then a binary search over
     visible matches, with exact integer cross-products throughout.
     """
+    if n==677:
+        law0,law1=(906,894,47,53,100),(988,812,56,44,100)
+        top,bot=11,4
+        sy,sx,ay,ax=39,101,9,64
+    elif n==800:
+        law0,law1=(1824,1776,44,56,300),(1964,1636,59,41,300)
+        top,bot=68,25
+        sy,sx,ay,ax=39,119,3,49
+    else:
+        raise ValueError("A separate pair is required")
+    D=sum(law0)
+    assert sum(law1)==D and law0[4]==law1[4]
+    for i,(a,b,c,d,e) in enumerate((law0,law1)):
+        assert a+b==9*D//10 and c+d+e==D//10 and a+(2 if n==677 else 4)*c==(10+i)*D//20
     common=0
     included=0
-    for v in range(n-101,n-38):
+    for v in range(n-sx,n-sy+1):
         # Counts for v initial readings. The coefficients cancel from the LR.
-        x=[906**i*894**(v-i) for i in range(v+1)]
-        y=[988**i*812**(v-i) for i in range(v+1)]
+        x=[law0[0]**i*law0[1]**(v-i) for i in range(v+1)]
+        y=[law1[0]**i*law1[1]**(v-i) for i in range(v+1)]
         a=list(accumulate((comb(v,i)*x[i] for i in range(v+1)),initial=0))
         b=list(accumulate((comb(v,i)*y[i] for i in range(v+1)),initial=0))
-        assert a[-1]==b[-1]==1800**v
+        assert a[-1]==b[-1]==(9*D//10)**v
         assert all(x[i]*y[i+1]>y[i]*x[i+1] for i in range(v))
-        for j in range(9,min(n-v,64)+1):
+        for j in range(ay,min(n-v,ax)+1):
             u=n-v-j
-            common_factor=comb(n,v)*comb(n-v,j)*100**u
+            common_factor=comb(n,v)*comb(n-v,j)*law0[4]**u
             mass=0
             for plus in range(j+1):
-                x0=11*47**plus*53**(j-plus)
-                x1=4*56**plus*44**(j-plus)
+                x0=top*law0[2]**plus*law0[3]**(j-plus)
+                x1=bot*law1[2]**plus*law1[3]**(j-plus)
                 left,right=-1,v+1
                 while right-left>1:
                     i=(left+right)//2
@@ -43,12 +57,12 @@ def impossible(n=677):
                 assert right>v or x1*y[right]>x0*x[right]
                 mass+=comb(j,plus)*(x1*b[right]+x0*(a[-1]-a[right]))
             common+=common_factor*mass
-            included+=common_factor*(100**j)*a[-1]
-    total=2000**n
-    # power <= 1 + 11/80 - (sum min(4 P1,11 P0))/4.
-    numer=91*total-20*common
-    assert 0<included<=total and numer < 64*total
-    return {"n":n,"upper":bounds(numer,80*total),"mass_counted":bounds(included,total)}
+            included+=common_factor*((law0[2]+law0[3])**j)*a[-1]
+    total=D**n
+    # power <= 1 + top/(20 bot) - (sum min(bot P1,top P0))/bot.
+    numer=(20*bot+top)*total-20*common
+    assert 0<included<=total and numer < 16*bot*total
+    return {"n":n,"upper":bounds(numer,20*bot*total),"mass_counted":bounds(included,total)}
 
 
 def times(vec,coef):
