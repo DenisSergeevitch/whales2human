@@ -54725,6 +54725,18 @@ outside the checkout; it includes errors for every cell and no source rows.
 The second program independently rebuilds validity, target cells, forecasts,
 losses and both bootstrap intervals; no manual steps.
 
+## Circularity controls for T-2018
+
+[Result](../theories/current/t2018-circularity.md) · [Plan](t2018-circularity/plan.md) · [Results by run](t2018-circularity/results.json). Reuse pinned
+[S02](../SOURCES.md#s02-pacific-codas) Pacific v2, no source rows included. Standard library only, Python 3.11+. The scorer imports `coda_profile_transfer.py` unchanged.
+
+```sh
+python3 -I experiments/t2018-circularity/score.py "$D/S02/pacific_coda_data.csv"
+python3 -I experiments/t2018-circularity/check.py "$D/S02/pacific_coda_data.csv"
+```
+
+The scorer took 27 minutes on 8 busy cores (about 1.9 CPU hours) and rewrites `results.json`. The recount takes about 1.5 minutes. Expect `Gate: T-2018's published numbers reproduced`, then passes A 1/1, B 20/20, C 20/20, D 20/20, E 0/1, F 0/20, and from the recount `CHECK PASS: 82 of 82 runs recounted the same`. Fixed seeds, no manual step.
+
 ## S01/S06 audit and NTP rangefinder
 
 [T-295](../theories/current/ntp-rangefinder-controls.md) (plan:
