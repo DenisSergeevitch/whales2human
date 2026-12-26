@@ -53875,7 +53875,7 @@ contiguous / either, and 24 of 56 test dates with one or two codas.
 
 ## No reply within 3 s and the listener's turn
 
-[Plan](unanswered-turn/plan.md) · [scorer](unanswered_turn.py) · [separate recount and post hoc checks](unanswered_turn_check.py) · [reply latency, post hoc](unanswered_turn_latency.py) · [result](../theories/failed/unanswered-turn.md) · [expected output](unanswered-turn/output.txt) · [recount output](unanswered-turn/check-output.txt) · [latency output](unanswered-turn/latency-output.txt).
+[Plan](unanswered-turn/plan.md) · [scorer](unanswered_turn.py) · [separate recount and post hoc checks](unanswered_turn_check.py) · [reply latency, post hoc](unanswered_turn_latency.py) · [result](../theories/failed/unanswered-turn.md) · [expected output](unanswered-turn/output.txt) · [recount output](unanswered-turn/check-output.txt) · [latency output](unanswered-turn/latency-output.txt) · [clock hour corrected, post hoc](unanswered_turn_hour.py) · [its output](unanswered-turn/hour-output.txt).
 
 Needs the [S19A](../SOURCES.md#s19a-retagged-deployment) table and the [S06](../SOURCES.md#s06-depth-and-posture) v2 prh10 files of 119a/b, 078a/c, 090a/b and 091a/b; all three scripts check every file against [inputs.sha256](inputs.sha256). Python 3.13, numpy, scipy, pandas.
 
@@ -53883,9 +53883,12 @@ Needs the [S19A](../SOURCES.md#s19a-retagged-deployment) table and the [S06](../
 python3 -I experiments/unanswered_turn.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" "$D/S06"
 python3 -I experiments/unanswered_turn_check.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" "$D/S06"
 python3 -I experiments/unanswered_turn_latency.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" "$D/S06"
+python3 -I experiments/unanswered_turn_hour.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" "$D/S06" --out experiments/unanswered-turn/hour-output.txt
 ```
 
 Measured run times: about 2 s for the scorer, 35 s for the recount, which also reruns every sensitivity, and 20 s for the latency script. Expect 497 wearer codas, 74 used (36 unanswered) in 9 episodes, `F +2.12 deg [-2.72, +10.13]`, `D +4.93`, held-out error rising on every date (575.3 -> 586.1, 608.6 -> 729.1 and the extrapolated 2015-03-31), criteria all `False` and `VERDICT: NOT SUPPORTED`. The recount prints the same counts, `F` and verdict; its bootstrap interval (−2.70 to +9.84) differs by resampling only. `POST HOC` sections were added after the result, sections 0 and 7–12 after the pre-publication review, and the latency script (POST HOC 13) after the independent review. Expect a leak-free rival at `F +2.12 CI [-2.82, +9.90]` and a pre-coda rival at `F -4.82 CI [-9.19, +1.73]`. The latency script prints 16 answers that began during the wearer's coda and 16 at 2–3 s; of the 36 unanswered codas, 18 had a reply within 10 s (9 at 3–4 s) and 16 none within 30 s. Its descriptive `F` with no reply within 10 s or 30 s, +7.09 and +9.61, uses information after the prediction time.
+
+**Clock hour, post hoc, 26 December 2026.** These three use the clock hour as written, which is one hour early for 078a. `unanswered_turn_hour.py` runs each of them twice, as written and with the hour corrected, stops if the first run differs from the saved output, and takes about 2 minutes. Expect 23 of 74 moments with another time of day, `F +2.23 deg [-2.61, +10.13]`, `D +5.72`, pooled held-out error 225892.99 -> 225759.87 (−0.06%), criterion (c) `True`, the other three `False`, and `VERDICT: NOT SUPPORTED`, with the same criteria from the recount.
 
 ## W01 against a missed click
 
