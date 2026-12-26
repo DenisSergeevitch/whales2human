@@ -2584,7 +2584,7 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 in [#1477](https://github.com/DenisSergeevitch/whales2human/pull/1477). No discovery changed. [T-1477](theories/failed/id-detector.md) Both detector settings missed the precision target.*
 
-2026-12-26 · @alitsvin · [#3342](https://github.com/DenisSergeevitch/whales2human/pull/3342) · No discovery changed. [T-3342 · Two arrival paths](theories/failed/id-pathsupport.md) · Constraints on recorded lags cannot verify callers. The April contradiction depends on matching the first clicks.
+2026-12-26 · @alitsvin · [#3342](https://github.com/DenisSergeevitch/whales2human/pull/3342) · No discovery changed. [T-3342 · Two arrival paths](theories/failed/id-pathsupport.md) · Constraints on recorded lags cannot verify callers. The April contradiction depends on matching the first clicks. Ending checks reuse a catalogue selected on complete series.
 
 *Reviewed 2026-12-21 in [#1043](https://github.com/DenisSergeevitch/whales2human/pull/1043). No discovery changed. [T-1043](theories/failed/sensor-bias.md) This tests spectral shape, a different measurement from the published pulse spacing.*
 

@@ -28,6 +28,27 @@ Unlike the March [free-pool test #3345](https://github.com/DenisSergeevitch/whal
 - [Doubling the error and rate allowances](../../experiments/id-centre-pathclock.md) to 1 ms per clock mark and 12 ms/s on the original correspondences left two separations. Only one, on March 31, survived every single matched-click deletion as well. The prediction of a survivor outside March 31 failed. These allowances are sensitivity tests, not measured uncertainties.
 - [Matching odd and even steps by elapsed time and overlap](../../experiments/id-bandcopy-pathgap.md) kept only six of 28 conflicts in 758 matched comparisons. Four were on the odd side and two on the even side. One group accounted for the entire excess. All 63 overlapping pairs were odd, so none had a comparable even pair. The apparent advantage of alternating assignments remains confounded with temporal proximity.
 
+## Can earlier clicks check the proposed alignment?
+
+We withheld the last two clicks of each row and matched the remaining clicks in order, allowing skips. We required the paired arrival differences to span at most 2 ms. Where one longest alignment contained at least two matches, we used the midpoint of its extreme lags to check the withheld clicks within 1 ms. These checks use the original rows without a collision mask.
+
+- [Ending check](../../experiments/id-masterpeak-pathsuffix.md). Among 455 links, 432 gave a unique estimate. Both endings matched on **369 versus 341** using the first clicks alone. Omitting March 31 left 167 versus 155. Only seven estimates paired different click indices. Most of the gain came from estimating the lag more accurately with unchanged indices.
+- [Other recordings](../../experiments/id-bandnull-pathdecoy.md). We substituted a row on the same tag from another recording with the same click count and duration within 5%. Only 130 links supported both estimates. Both endings matched on 118 catalogue links and six substitutes. No such substitute was available for 2678/2748.
+- [Partner choice](../../experiments/id-bandcopy-pathcandidate.md). Within the supplied bout, 452 queries had a usable catalogue partner and at least one rival. Prefix alignment agreed with the catalogue 344 times, disagreed five times and withheld 103 ties. Comparing prefix count and duration alone gave 394 agreements and 58 disagreements. The alignment rule answered fewer queries. For 2678/2748 it chose the catalogue partner over 22 rivals and matched both endings. The first-click lag matched neither.
+
+### What happens if the catalogue partner is missing?
+
+[Artificial removal](../../experiments/id-centre-pathabsent.md) used 446 queries with at least two usable rivals. We required both a unique winning row and a unique alignment before checking the ending. A failed ending check meant abstention without trying another row.
+
+| Roster | Prefix choices | Confirmed choices | Catalogue agreements among confirmed |
+|---|---:|---:|---:|
+| Intact | 336 | 294 | 294 |
+| Catalogue partner removed | 99 | 4 | 0 by construction |
+
+Confirmation cost 37 of the 331 initially correct choices on intact rosters. Outside March 31 it retained 125 of 141 and reduced choices after removal from 49 to one.
+
+**The catalogue used complete click times to select links.** The bout was supplied, and duration matching also uses information from the ending. These are consistency checks on selected rows. They cannot estimate field error rates or establish that a specific animal made a sound.
+
 ## Evidence and replay
 
 [Assayag, Gero, Paradise and Diamant (2026)](https://doi.org/10.1080/09524622.2026.2684665) used Dominica Sperm Whale Project recordings. The [S19A](../../SOURCES.md#s19a-retagged-deployment) data overlap S01. All five dates were previously studied. Of 461 links, six reused an endpoint within a tag pair, six had no surviving match and one was alone in its group. The remaining 448 links contained 2,065 matched clicks. No validation against independent locations, individual names, listeners or behavior was possible. A useful next test would compare the six stable separations with independently localized direct arrivals.
@@ -43,5 +64,9 @@ python3 -IB experiments/id-masterpeak-pathshift.py "$D/S19A/retagged.csv" "$D/co
 python3 -IB experiments/id-bandcopy-pathgap.py "$D"
 python3 -IB experiments/id-bandnull-pathalts.py "$D"
 python3 -IB experiments/id-centre-pathclock.py "$D"
+python3 -IB experiments/id-masterpeak-pathsuffix.py "$D/S19A/retagged.csv" "$D/coda-pairs-62225543.csv"
+python3 -IB experiments/id-bandcopy-pathcandidate.py "$D"
+python3 -IB experiments/id-bandnull-pathdecoy.py "$D"
+python3 -IB experiments/id-centre-pathabsent.py "$D"
 git diff --exit-code -- experiments
 ```
