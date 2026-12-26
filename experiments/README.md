@@ -17825,9 +17825,14 @@ The independent reader checks the matched lines and all nine log
 probabilities per return in both runs within .00001. Lines beginning
 with `post` are separate diagnostics outside that solver check.
 
+## Neighbouring waits
+
+[Adjacent waits and the two real ends, T-2919](neighbouring-waits/README.md#replay) · [Result](../theories/current/neighbouring-waits.md) · [Mirror and coverage](neighbouring-waits/README.md#which-end-is-being-tested)
+
 ## State before joining
 
 [T02 · #1810](../theories/failed/earlier-state.md) · [Plan](before-joining/plan.md).
+
 Use Python 3.11+ with NumPy and SciPy (tested on 3.14.6, 2.5.5 and 1.18.1).
 Outside the checkout put [S19A](../SOURCES.md#s19a-retagged-deployment) and
 [S01](../SOURCES.md#s01-dominica-dialogues) in the two [manifest paths](wearer-join.sha256)
@@ -17903,6 +17908,10 @@ Expect 959 starts, 91/73 exposed, no overlap with the masking probes, 73 travel 
 ## T-2996 · Four seconds into a pause
 
 [Result](../theories/failed/four-second-return.md) · [Five replays, inputs and plans](four-second-return/README.md). A previous overlap missed the one-second forecast gate. Test whether a decision could have been issued without a later cluster mark.
+
+## T-2992 · The last second of a long wait in May
+
+[Question and result](../theories/current/may-long-gaps.md) · [Plans, versions and commands](may-long-gaps/README.md). Compare 238 and 84 matched pairs, check every return, then locate unlisted May candidates from the sound.
 
 ## T-865 lead placebo for wearer joining
 
