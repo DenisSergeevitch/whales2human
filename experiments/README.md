@@ -58603,6 +58603,24 @@ python3 -I $E/sunclock.py "$I" trials 200 7
 
 Expect `Western North Atlantic: middle -0.49 h (-0.85 to -0.17)` with `AS ASSUMED` and `Hawaii: middle -9.80 h (-10.36 to -9.24)` with `OFF BY -10`. Fixed seeds, so all outputs repeat. The made-up tables take from 10 to 20 minutes, the rest seconds to a minute each. The run of T-2774 needs the programs of [#2774](https://github.com/DenisSergeevitch/whales2human/pull/2774): `wind_table.py unpack WIND`, `shift_wind.py WIND NEW HOURS`, `gale.py TABLES NEW score`.
 
+## T-3340 33 codas stand twice in the Mediterranean tables
+
+[Result](mediterranean-repeats/README.md) · [plan](mediterranean-repeats/plan.md) · [the pairs](mediterranean-repeats/repeats.csv) · [every command](mediterranean-repeats/commands.csv), [every study](mediterranean-repeats/studies.csv), [every number that moves](mediterranean-repeats/moves.csv)
+
+Python 3.11 or later and numpy. `$D` holds `data_MedSpermWhales_RawCodas.csv` of [S28M](../SOURCES.md#s28m-mediterranean-dialects) (SHA-256 `6e8ddf2e…`), `S782M.csv`, the analysed table of [S782M](../SOURCES.md#s782m-mediterranean-dialects) (`67148f6e…`), and for the control `IDcallR_SpermWhaleCodas.csv` of [S19](../SOURCES.md#s19-idcall-watkins-and-balearic-codas) (`9386f61b…`) with `sperm-whale-dialogues.csv` of [S01](../SOURCES.md#s01-dominica-dialogues). `$FIX` is a new folder outside the checkout.
+
+```sh
+E=experiments/mediterranean-repeats
+python3 -I $E/repeats.py find "$D/data_MedSpermWhales_RawCodas.csv"                    # the 33 pairs, seconds
+python3 -I $E/chance.py "$D/data_MedSpermWhales_RawCodas.csv"                          # pairs by chance
+python3 -I $E/repeats.py write "$D/S782M.csv" "$FIX/S782M.csv"                         # a table without the second rows
+python3 -I $E/repeats.py write "$D/IDcallR_SpermWhaleCodas.csv" "$FIX/IDcall.csv"
+python3 -I $E/control.py "$D/sperm-whale-dialogues.csv" "$FIX/IDcall.csv"              # with scipy: T-44's numbers without the block
+python3 -I $E/answered.py five-six "$FIX/S782M.csv"                                    # #3043 without the second rows
+```
+
+Expect 26 sure pairs and 7 by place, 0.38 and 0.17 pairs by chance, 0.23 and 0.69 by place in recording 161 if its other codas are dealt out anew (6 seen), 0 of 108560 pairs in two recordings of one day, tables of 5,258 and 32,261 rows, and in the control 126 openings with 66.71, 61.08 and 61.09 ms and 94.10 against 81.09. #3043 then has 13 pairs of recordings on five dates and stays `coverage_only`. The run of all published commands takes six and a half hours of computing and is described [there](mediterranean-repeats/README.md#repeat-it).
+
 ## T-2793 One day under two names
 
 [Result](one-day-two-names/README.md) · [plan](one-day-two-names/plan.md) · [every command](one-day-two-names/commands.csv), [every program](one-day-two-names/programs.csv), [counts](one-day-two-names/sort.txt) · [how the untested programs read the date](one-day-two-names/reading.csv) · [second count](one-day-two-names/check.py) by another agent, [output](one-day-two-names/check.txt), [output before the corrections](one-day-two-names/check-first.txt) · [made-up programs](one-day-two-names/test.txt)
