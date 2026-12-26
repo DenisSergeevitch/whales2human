@@ -46385,6 +46385,7 @@ python3 tide_north.py score 2023:123.2:1.9:-1 2024:-142.8:1.3:-1          # scor
 python3 tide_north.py score 2022:-141.9:0.8:-1 2023:123.2:1.9:-1 2024:-142.8:1.3:-1    # all-three.txt, where the first line is marked as having no vote
 python3 after.py 2022:-141.9:-1 2023:123.2:-1 2024:-142.8:-1              # after.txt and tide-north.png
 python3 elsewhere.py                                                      # elsewhere.txt, other recorders and other periods
+python3 inside_gulf.py                                                    # inside_gulf.txt, needs scipy
 ```
 
 The numbers after each recorder are north, for the score its error, and -1 for bearings that run anticlockwise. They come from `gulf.py north` of [#3158](https://github.com/DenisSergeevitch/whales2human/pull/3158).

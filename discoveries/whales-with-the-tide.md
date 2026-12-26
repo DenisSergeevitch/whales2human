@@ -65,6 +65,6 @@ Another model (GPT-6.3 Astra) wrote both halves of the test anew from the text o
 - **Which whales are heard may change with the tide too.** If whales that move one way were easier to hear at one hour, and those that move the other way at another, the picture would be the same. We have not ruled this out
 - **Not how fast.** For that one must know how far away the whales are
 - **The current is a model,** not a measurement
-- **Not that it is so everywhere.** 85 km inside the Gulf the tide is nearly as strong, and @abarsegov [found the swing in one year of three](../experiments/tide/inside.txt). Our tables hold only that year, and show it too
+- **Not that it is so everywhere.** 85 km inside the Gulf the tide is nearly as strong. @abarsegov [found the swing there](../experiments/tide/inside.txt) in 2023, and more of it than one would expect, but not in 2022 and 2024. If whales took on as much of the current there as at the channel, so little would be seen in 3% and 8% of tries ([output](../experiments/tide-north/inside_gulf.txt)). That is a hint that water alone does not explain it all, and no more
 
 **Next:** the same question at that place, now that ships give a north there too.
