@@ -288,3 +288,37 @@ Cross-check the ten-second slice against the original inventory.
 For the odds certificate, ZCHOICE2 in OpenResearch returned a simpler
 binomial witness and a chord-intercept identity. Verify these here
 independently of the initial grid. Retain the earlier bounds as well.
+
+## Falsification after the common-length sweep
+
+The initial sweep gives 687 if history matching is ignored but at
+most 577 with a same-count earlier nonfocal donor. Counting distinct
+first target onsets instead of requiring full ten-second reservation
+gives 692 with that donor at ten seconds. This suggests a practical
+alternative which must be labelled separately from the primary rule.
+
+Try to release an issued forecast when its first marked B target is
+settled, instead of always waiting out the ten seconds. Take the first
+eligible A issue after each release. For a listed B start within
+(s,s+10], compare release (1) at B onset, (2) at its annotated end,
+(3) one second after that end, and (4) one second after that end with
+the entire new A required to start after release. Use the last end
+when multiple B rows tie at first onset. Exclude an unknown B end
+in end-dependent variants by stopping that stream after it. A silent
+window still lasts ten seconds in the bookkeeping. It remains unscored
+without coverage. A return cannot be used twice. Onset release is
+optimistic and could reuse overlapping history. End-based inventories
+are descriptive because B duration might itself depend on its form.
+The power theorem always needs a fixed or pathwise count.
+
+Use the primary, donor and near inventories. Repeat with separate
+Bout boundaries, an earlier donor of any role in the same Bout ending
+strictly before A (weaker control), and a nonfocal donor in the same
+Bout starting earlier and ending strictly before A ends. Also exclude
+issues with a B coda active at issue (closed interval) and, separately,
+those with any B onset between A onset and issue inclusive. Use those
+screens for both ten-second packing and distinct-first limits. The
+clock-only comparison ignores the coverage, identity and arrival
+screens even after this restriction. Never turn an unlabelled interval
+into evidence of silence. Explicitly test any apparent gain without
+the largest date. No response forms are scored.
