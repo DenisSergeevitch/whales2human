@@ -173,3 +173,38 @@ python3 jump.py calls.csv others.csv made-gulf.csv made-pacific.csv slow-gulf.cs
 ```
 
 **Every call in which W01 is not right gets a reason,** the first one that fits ([reasons.py](reasons.py)). No verdict hangs on it. Wrong ones: a row of more than 25 clicks; no jump; a jump, and then the call goes on slowly; a jump, and then the quick pace comes back (the middle of the gaps after the wide one is less than 1/1.6 of it). Open ones: a hole that the sound does not settle; a click that could hide in a wide gap.
+
+## Added at 16:09 UTC on 26 December, after the count and because of a review: the forecast at its moment
+
+**What was wrong.** This plan says of the opening of W01 that "all of this is known at click nine". It is not, as the [review](https://github.com/DenisSergeevitch/whales2human/pull/3250#pullrequestreview-6515226953) by @DenisSergeevitch shows. [ear.py](ear.py) goes back and forth over the whole row, so later clicks help to choose the earlier ones, and [holes.py](holes.py) asks for the pace after a gap. In the call `20190810_015712` at 420.3 s (dep03_s6) a click was put into the eighth gap because the quick pace came back after it. Without that click W01 would have spoken there, with four clicks still to come, and been wrong. With it W01 speaks four clicks later, at the end, and is right. So rules 1 to 4 judged **rows that were put together afterwards**. We leave their numbers and call them that. What W01 would have said at the moment itself is counted here.
+
+**What we had seen.** All calls of the test and their count, and the one call from the review. This is a check on calls that were counted before and no new test. The programs were written and tried on the practice recordings only. When this note went online no call of the test had been read in this way.
+
+**How.** [live.py](live.py) reads the 1,884 stretches of the test once more.
+
+1. **The sound ends 21 ms after an arrival,** because the copies of a click come up to 20 ms after it. The programs of the test, with every number as it was, read this piece from nothing: arrivals, rows to start from, own clicks, copies, holes whose pace has come back, loudness, dolphins, echoes of louder calls. The noise is that of the sound so far, and another arrival within the 21 ms is not used yet. Then the sound ends 21 ms after the next arrival, and all is read again. We do this around every row that was read afterwards with seven clicks or more, 20 dB or more and no more than 3 dB on the dolphins' side of the limit, from its fifth click until .6 s after its last one. If a row does not begin like a call of W01, neither afterwards nor so far, we stop at its 14th click. Each time the last 12 s are read, and 5 s before the row if it is longer.
+2. **The first time that the row so read has a gap of 100 ms or more,** counted from the gap that ends at click nine, W01 speaks. The forecast is made with the clicks that the row has at that moment, and it is never taken back. It is *in time* if the gap ends with the click just heard. If more clicks have come before the gap is seen, it is *late* and no forecast. It is *sure* if every way to read the row so far ([words.py](words.py)) speaks at the same gap, else it is *open*.
+3. **Right** means as before: at most two more clicks. They are counted in the row that was read afterwards (the one that shares at least half of the clicks). So the end of a call is still read with all the sound, only the forecast is not.
+4. **With a look into the gap.** The second look at the holes needs the pace after a gap, and at that moment there is none. So we also show what happens if the same look goes into the wide gap with the pace before it alone (the lower middle one of the last four gaps), before the forecast is made. If the places that this pace asks for are more like the caller by .10 than the places halfway between, the clicks are put in, and W01 stays silent.
+5. **The second reader** is told the nine clicks that our reader has when the call first counts. It walks on with the sound cut off 21 ms after each click that it takes. Its noise is that of the sound from 4 s before the call to the ninth click. Its forecast is held against its own row to the end.
+6. **The made-up calls,** whose end is known, are read in the same way, the same 2,400 as before. They tell how often the word is wrong because our reader is.
+
+**What we show, for each sea.** How many of the sure forecasts of the test stay as they are, change their word, come late, are open or are not made, and which ones are new. For each one that is not made we write down what was missing at the moment at which it should have come. How many live forecasts are right, with ranges from drawing whole encounters again, as read and with our misreading taken out as in rule 2. And rule 1 once more, with nothing that was not known at the moment: for every forecast up to three other calls of the encounter that had not slowed when they had as many clicks, with the same time since the first click (within 100 ms) and pace (within 10 ms), of 25 clicks or less in the end.
+
+**When we would say that W01 holds at its moment:** only if all of this is true in a sea.
+
+- With nothing added and nothing taken out (point 4 left aside), 80 of 100 or more of our reader's sure forecasts in time are right, with a lower limit of 70 or more.
+- The same is true for both readers once their misreading is taken out, with the made-up calls heard live (rule 2 again).
+- Both readers are right more often than those other calls let expect, and more often than in made-up calls whose gaps are in an order drawn by lot, both with a lower limit above zero (rule 1 again).
+
+If any of this fails, the live forecast stays open. For the Pacific Islands there is no verdict in any case, because the eye did not agree with our reader there.
+
+**On practice** ([output](practice/live.txt)): with the sound that comes after a call [live.py](live.py) gives the row that was read afterwards, click by click, in all 583 rows. So it is the same reader. Of the 169 sure forecasts that were read afterwards 132 have the same word live, at the same click, 1 has the other word, 4 are open, 12 come too late and 20 are not made. In 8 of these 20 the call is fainter than 22 dB over the noise so far, in 7 the click that ends the gap is not taken for the caller's yet, in 3 the row has another click in the gap, and in 2 it does not begin like a call of W01. In time and sure, our reader is right in 113 of 139 forecasts at the Pacific recorders and in 10 of 12 in the Gulf, the second reader in 112 of 180 and in 26 of 33. The look into the gap changes little (109 of 133 and 10 of 12). For the made-up calls we tried numbers 700 to 729 only.
+
+```sh
+python3 live.py read test.csv KEEP LIVE 4                         # about two hours, KEEP as listen.py wrote it
+python3 live.py collect test.csv KEEP LIVE calls.csv live.csv
+python3 live.py made gulf test.csv $S KEEP 0 400 4 made-live-gulf.csv
+python3 live.py made pacific test.csv $S KEEP 0 400 4 made-live-pacific.csv
+python3 live_count.py live.csv calls.csv others.csv made-live-gulf.csv made-live-pacific.csv > live.txt
+```

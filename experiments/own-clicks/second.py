@@ -29,9 +29,9 @@ def places(y, a, b, bank, hiss, fs):
     k = (at >= a) & (at <= b); return at[k], like[top[k]], 20 * np.log10(np.maximum(amp[top[k]], 1e-15))
 
 
-def follow(y, fs, t0, nine):
-    """y: sound of about 50 kHz, first sample at t0. nine: times of the first nine clicks. Gives the times of all clicks, the nine first"""
-    y = np.asarray(y, float); P = []; b = np.abs(y[:len(y) // 1000 * 1000].reshape(-1, 1000)); hiss = float(np.median(np.median(b, 1)) / .6745) ** 2
+def follow(y, fs, t0, nine, hiss=None):
+    """y: sound of about 50 kHz, first sample at t0. nine: times of the first nine clicks. hiss: power of the noise, if it is not to come from all of y. Gives the times of all clicks, the nine first"""
+    y = np.asarray(y, float); P = []; b = np.abs(y[:len(y) // 1000 * 1000].reshape(-1, 1000)); hiss = float(np.median(np.median(b, 1)) / .6745) ** 2 if hiss is None else hiss
     for t in nine:
         j = int(round((t - t0) * fs)); lo = max(0, j - 25); P.append(lo + int(np.argmax(np.abs(y[lo:j + 26]))))
     if min(P) < BEFORE or max(P) >= len(y) - BEHIND: return np.array(nine)
