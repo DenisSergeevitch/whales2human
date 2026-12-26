@@ -244,6 +244,36 @@ the independent checker. The rows reference source lines and are local
 working material. The checker fails on a key, outcome, probability or
 decision mismatch.
 
+## Paired once
+
+[T-3336 result](../theories/failed/paired-once.md) · [Frozen plan](paired-once-plan.md) · [Southern Ocean search](paired-once-archive.md)
+
+Use the [paired swing download](#paired-swing) with the S19A CSV and
+S06 v2 `sw15_<tag>prh10.mat` for 078a, 078c, 090a, 090b, 091a and 091b
+flat in external directory D. Hashes checked. Python 3.13.18, NumPy
+2.5.5 and SciPy 1.18.1. No manual matching.
+
+```sh
+python3 -I experiments/test_paired_once.py
+python3 -I experiments/paired_once.py "$D" > "$D/once.txt"
+grep -E '^(main |verdict)' "$D/once.txt"
+# Post hoc equal-call check
+python3 - "$D/once.txt" <<'PY'
+import ast, statistics, sys
+errors = []
+for line in open(sys.argv[1]):
+    if line.startswith('main '):
+        break
+    if line.startswith('case '):
+        errors.append(ast.literal_eval(line.split(' errors ')[1]))
+for key in ('H', 'primary', 'persistence', 'always'):
+    print(key, statistics.mean(row[key] for row in errors))
+PY
+```
+
+Expect three tests, main N flag W T L 81 29 16 52 13, ten reruns
+and verdict retire. The file includes exclusions and individual errors.
+
 ## Completed click gaps before hunt end
 
 [T-3097 report](../theories/failed/hunt-gap-timing.md) · [Plan](recheck-hunt-gap-timing/plan.md) · [Aggregate output](recheck-hunt-gap-timing/output.json). Use the pinned [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) clall.txt outside the clone. Both replays expect 10,542 forecasts and Brier 0.134281 vs 0.134591.
