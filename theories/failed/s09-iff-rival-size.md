@@ -1,7 +1,7 @@
 # S09 Biometric Rival-Size ("Свой / Чужой" / IFF) Yielding and Asymmetric Pace/Level Test
 
 - **Status:** `FAILED (well-powered null)` on both co-primary arms (Arm 1: `yield`; Arm 2: `did`)
-- **PR:** pending PR (`@kirill-developer`, branch `research/s09-iff-rival-size`)
+- **PR:** `T-3341` · [#3341](https://github.com/DenisSergeevitch/whales2human/pull/3341) (`@kirill-developer`, branch `research/s09-iff-rival-size`)
 - **Stage:** Stage 4: Listener (biometric size-badge rivalry over multi-hour visits)
 - **Frozen plan commit:** `6b93b149b` ([`plan.md`](../../experiments/s09-iff-rival-size/plan.md), [`iff_rival.py`](../../experiments/s09-iff-rival-size/iff_rival.py)) — committed **before** opening any row of `voices.csv.gz` or `delays.csv.gz`
 - **Data:** Offline replay of [T-2686](../../discoveries/who-clicks.md) (`@gulldan`) published 38-night [`S09 WhaleSonic`](../../SOURCES.md#s09-whalesonic) `BottomHydrophones` tables (`voices.csv.gz`, SHA-256 `eee7e74a960096c22a32f81af5fb56680d6ae0109124bdc7fffd4a87972603e1`; `delays.csv.gz`, SHA-256 `c2cb408aabd400d45a7f40fc2efa1b7e4077dbd31c380b0313b0c78a3f4eddf5`). Zero raw audio downloaded.
