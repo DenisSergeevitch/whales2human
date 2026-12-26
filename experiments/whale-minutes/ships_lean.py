@@ -1,7 +1,7 @@
 """How far does a recorder lean? From ships, where the echoes of whales are too few to tell.
 
   python3 ships_lean.py [FOLDER]     FOLDER holds ships-heard.csv.gz, ships-passed.csv.gz, recorders.csv and, if a recorder moved, moved.csv. Without it: the 32 recorders of this folder
-  python3 ships_lean.py slope        how the sea floor slopes at each place, from GEBCO, to ships-slope.csv
+  python3 ships_lean.py slope        how the sea floor slopes at each recorder, from GEBCO, to ships-slope.csv
   python3 ships_lean.py try RECORDER LEAN TOWARD [LEAN TOWARD ...]    how well do ships fit with this lean? The fit of ships.py, which looks at bearings only, and then the heights
 
 How high the sound of a ship comes in depends on its distance. What goes round with its bearing is the lean: on one side ships seem too low, on the other too high. We fit both at
@@ -85,11 +85,11 @@ def times(folder, r):
 
 def every(folder):
     passages = read(folder)
-    slopes = {r["place"]: r for r in csv.DictReader((HERE / "ships-slope.csv").read_text().splitlines())}
+    slopes = {r["recorder"]: r for r in csv.DictReader((HERE / "ships-slope.csv").read_text().splitlines())}
     for r in csv.DictReader((folder / "recorders.csv").read_text().splitlines()):
         for day, end, known, toward in times(folder, r):
             some = [p for p in passages.get(r["recorder"], ()) if day <= p[1][:8] < end]
-            name, ships, slope = r["recorder"] + (f"+{day}" if day else ""), len({p[0] for p in some}), slopes[r["place"]]
+            name, ships, slope = r["recorder"] + (f"+{day}" if day else ""), len({p[0] for p in some}), slopes[r["recorder"]]
             if ships < SHIPS:
                 print(f"{name:21s} {ships:2d} ships, too few", flush=True)
                 continue
@@ -105,24 +105,28 @@ def every(folder):
 
 
 def slope():
-    """A plane through the depths of GEBCO within 1.2 km"""
+    """A plane through the depths of GEBCO within 1.2 km. Four recorders of 2017 have no place in the archive and get that of the first one at their site"""
     import ships
 
-    rows, places = [], {}
+    rows, done = {}, {}
     for name in ("recorders.csv", "gulf/recorders.csv"):
-        for r in csv.DictReader((HERE / name).read_text().splitlines()):
-            if r["latitude"]:
-                places.setdefault(r["place"], (float(r["latitude"]), float(r["longitude"])))
-    for place, (lat, lon) in places.items():
-        text = ships.urllib.request.urlopen(ships.DEPTHS.format(lat - 0.03, lat + 0.03, lon - 0.04, lon + 0.04), timeout=120).read().decode()
-        v = np.array([[float(x) for x in line.split(",")] for line in text.splitlines()[2:]])
-        east, north = (v[:, 1] - lon) * ships.KM * np.cos(np.radians(lat)), (v[:, 0] - lat) * ships.KM
-        k = np.hypot(east, north) < 1.2
-        a, b, _ = np.linalg.lstsq(np.c_[east[k], north[k], np.ones(k.sum())], v[k, 2] / 1000, rcond=None)[0]
-        rows.append(
-            {"place": place, "degrees": round(float(np.degrees(np.arctan(np.hypot(a, b)))), 1), "up_towards": round(float(np.degrees(np.arctan2(a, b)) % 360))}
-        )
-    ships.write(HERE / "ships-slope.csv", rows)
+        every = list(csv.DictReader((HERE / name).read_text().splitlines()))
+        for r in every:
+            at = r if r["latitude"] else next(x for x in every if x["place"] == r["place"] and x["latitude"])
+            lat, lon = round(float(at["latitude"]), 3), round(float(at["longitude"]), 3)
+            if (lat, lon) not in done:
+                area = ships.DEPTHS.format(lat - 0.03, lat + 0.03, lon - 0.04, lon + 0.04)
+                text = ships.urllib.request.urlopen(area, timeout=120).read().decode()
+                v = np.array([[float(x) for x in line.split(",")] for line in text.splitlines()[2:]])
+                east, north = (v[:, 1] - lon) * ships.KM * np.cos(np.radians(lat)), (v[:, 0] - lat) * ships.KM
+                k = np.hypot(east, north) < 1.2
+                a, b, _ = np.linalg.lstsq(np.c_[east[k], north[k], np.ones(k.sum())], v[k, 2] / 1000, rcond=None)[0]
+                done[lat, lon] = {
+                    "degrees": round(float(np.degrees(np.arctan(np.hypot(a, b)))), 1),
+                    "up_towards": round(float(np.degrees(np.arctan2(a, b)) % 360)),
+                }
+            rows.setdefault(r["recorder"], {"recorder": r["recorder"], "place": r["place"]} | done[lat, lon])
+    ships.write(HERE / "ships-slope.csv", list(rows.values()))
 
 
 def attempt(recorder, tries):

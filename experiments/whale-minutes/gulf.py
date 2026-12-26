@@ -110,7 +110,8 @@ def tables(work):
 
 
 def north():
-    """For both ways in which the level hydrophones can stand. The other way round a bearing b is 90 - b, a lean stays where it is, and all recordings are fitted anew"""
+    """For both ways in which the level hydrophones can stand. For the other way round every bearing is mirrored. Where zero lies does not matter, because north and
+    everything else is fitted anew"""
     for folder in (OUT / "all", OUT / "ours"):
         ships.HERE = folder
         loaded = ships.load()
