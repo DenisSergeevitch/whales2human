@@ -9,7 +9,7 @@
 SET. @abarsegov named days before anybody had looked, to learn how much four recorders turn (his plan-ships-gulf.md, 464ca6973aa): named (31 days), before (the day before each) and
 after (the day after). before2 and after2 (two days before and after) are ours, because his days gave few ships. A day that was there already does not come twice. ours: for the four
 recorders of our own table that lie here. The 20 days with most whales at AE22023-705 (days.csv), on which two of his recorders were down too, and at the Northeast Channel (2022, 2023,
-2024) every third day from June to September, because ship positions reach it on some summer days only.
+2024) every third day from June to September, because ship positions reach it on some summer days only. In 2022 that gave two usable ships, so there every day.
 
 gulf/                     ships-heard.csv.gz and ships-passed.csv.gz by his plan: his three sets, the first 16 ships of each recorder
 gulf/all, gulf/ours       every ship of his days and of the rings around them; every ship of our 20 days
@@ -57,7 +57,7 @@ def wanted(which):
     """For each recorder the days of this set that no earlier set holds"""
     beside = lambda days, n: {(datetime.datetime.strptime(d, "%Y%m%d") + datetime.timedelta(n)).strftime("%Y%m%d") for d in days.split()}
     if which == "ours":
-        summers = {year: set().union(*(beside(year + "0601", n) for n in range(0, 122, 3))) for year in ("2022", "2023", "2024")}
+        summers = {year: set().union(*(beside(year + "0601", n) for n in range(0, 122, step))) for year, step in (("2022", 1), ("2023", 3), ("2024", 3))}
         return summers | {recorder: set(OURS.split()) for recorder in ("AE22023-705", "AEON4JOB-929", "AEON5WIB-696")}
     earlier = list(SETS.values())[: list(SETS).index(which)]
     return {recorder: beside(days, SETS[which]).difference(*(beside(days, n) for n in earlier)) for recorder, days in DAYS.items()}
