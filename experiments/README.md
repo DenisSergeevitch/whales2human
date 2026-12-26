@@ -4210,6 +4210,8 @@ interpretation audit, not a held-out test or biological replication. See the
 
 [T-2372 · Roll and rhythm](roll-and-rhythm/README.md)
 
+[T-3372 · Does slowing follow the last click?](../theories/current/end-swap.md) · [Replay](end-swap/README.md). Swap durations while keeping onsets fixed. A three-second planted dip reverses a two-second timing contrast.
+
 [T-1388 · The last gap of a call](last-gap/README.md)
 
 [T-2603 · Fives and sixes elsewhere](five-six-elsewhere/README.md)

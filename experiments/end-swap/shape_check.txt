@@ -1,0 +1,6 @@
+Energy 2.409985575 / 25.509526866
+Exact transfer before clipping, unit input, no noise
+width 1 seconds 0.027605274
+width 2 seconds 1.000000000
+width 3 seconds -0.308085131
+Attained onset-only ceiling 0.371603441
