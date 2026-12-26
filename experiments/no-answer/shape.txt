@@ -1,0 +1,14 @@
+                                                       published (1)        all (20)     family (28)     turned (28)
+exchanges                                                     263.00          271.75          268.71          268.07
+with two whales or more                                       160.00          161.35          162.57          160.86
+median length of these, s                                      42.06           42.13           42.52           42.95
+starts of the two longest voices apart, median s                5.90            6.90            6.97            6.83
+ends of the two longest voices apart, median s                  5.62            7.72            7.87            7.00
+part of the time in which both call                             0.61            0.58            0.58            0.59
+next coda by another whale                                      0.65            0.62            0.61            0.66
+next coda of another whale overlaps                             0.27            0.16            0.16            0.17
+next coda of another whale has the same type                    0.52            0.38            0.44            0.49
+from coda to coda of one whale, median s                        4.39            4.41            4.41            4.39
+the same, width of the middle half, s                           1.30            1.80            1.89            1.29
+codas that overlap one of the same whale, %                     0.00            0.06            0.15            0.00
+moved codas within 60 s of their old time, %                                    0.01            0.04           81.60
