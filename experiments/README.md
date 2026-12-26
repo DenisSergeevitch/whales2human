@@ -52999,6 +52999,25 @@ P="$D/env/bin/python"; E=experiments/calling-together
 
 Expect 1 of 9 on the new dates, and +0.233 with p 0.1861 over equal time. Second test: 6 of 10 and 2 of 15, p 0.3000, and 5 of 9 on the new dates. `checks.py` and `checks_2.py` were chosen after their scores.
 
+## The third side
+
+[T-1710 follow-up](../theories/failed/third-side.md) · [Fixed plan](third-side/plan.md)
+· [Later weight check](third-side/weight.md). Use the two PDFs and
+environment from [Measured companion](#measured-companion) in external
+directory D. Tested with Python 3.14.11 and the listed package versions.
+No manual choices. Both programs verify hashes.
+
+```sh
+"$D/env/bin/python" -I experiments/third-side/score.py "$D" --cutoff --details
+"$D/env/bin/python" -I experiments/third-side/check.py "$D"
+```
+
+Expect 243 rows, 82 marked, 243 unchanged by later flag edits and
+zero best weights. Gains −1.781 and −1.528 m in both readings.
+Details give each marked local minute and possible caller, predicted
+closure between companions without and with the mark, observed closure
+and both gains (metres).
+
 ## Come closer
 
 [Result](../theories/failed/come-closer.md), [feeding beside a companion](../theories/failed/feed-near.md) · [Plan](come-closer/plan.md) · [Expected output](come-closer/output.txt).
