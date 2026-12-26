@@ -1,8 +1,8 @@
-# How many encounters does a coverage-limited sign test need?
+# T-3343 · How many encounters does a coverage-limited sign test need?
 
 **At 75% scoreability with no sign preference, 36 encounters give 80% power for a 75% positive-sign alternative. Requiring the result to hold after deleting any one scored encounter raises the minimum to 39. At the same overall coverage, selection that favours positive signs can make the one-deletion rule pass 45% of the time under the null in a 40-encounter study.**
 
-[Plan fixed before calculation](plan.md) · [Exact calculator](audit.py). This synthetic audit extends the sign-test example in [T-978](../listener-ceiling.md). No recordings, outcomes or source tables were used. The 75% positive-sign scenario is a hypothetical design target.
+[#3343](https://github.com/DenisSergeevitch/whales2human/pull/3343) · @cheack with Codex · [Plan fixed before calculation](https://github.com/cheack/whales2human/blob/e65d2acdc68b96e2b91ca36c6a52ae7782315a6d/experiments/listener-sign-coverage/plan.md) · [Exact calculator](audit.py). See the [guide to chance and power](../../theories/current/chance-summary.md). This synthetic audit extends the sign-test example in [T-978](../listener-ceiling.md). No recordings, outcomes or source tables were used. The 75% positive-sign scenario is a hypothetical design target.
 
 | Scoreability, equal for both signs | Ordinary minimum at 80% power | With any one encounter removed | Power at robust minimum | Null pass rate at robust minimum |
 | --- | ---: | ---: | ---: | ---: |

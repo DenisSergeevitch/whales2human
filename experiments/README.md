@@ -1,6 +1,6 @@
 # Reproduce the findings
 
-[Listener sign test under incomplete coverage](listener-sign-coverage/README.md) · [Frozen plan](listener-sign-coverage/plan.md). Exact synthetic replay. Expect 39 recruits for the one-encounter deletion rule at 75% scoreability and a 75% positive-sign alternative.
+[T-3343 · Listener sign test under incomplete coverage](listener-sign-coverage/README.md) · [Frozen plan](listener-sign-coverage/plan.md). Exact synthetic replay. Expect 39 recruits for the one-encounter deletion rule at 75% scoreability and a 75% positive-sign alternative.
 
 [T-2256 · Search-click phase after a coda](../theories/current/coda-search-phase.md#replay) · [Frozen plan](recheck-coda-search-phase/plan.md). Rebuild the four spent Hawaiian click tables from pinned blobs. Expect 26 eligible opportunities, one matched shift and zero scorable interrupted pairs.
 
