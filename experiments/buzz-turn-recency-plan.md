@@ -135,3 +135,9 @@ B-only losses, keeping the full denominator. Compare with 61 common
 integer shifts of the extreme from -30 to 30 s. These shifts describe
 local activity. No independent observations, outcome-conditioned
 predictors, inference of silence or new claims of reception.
+
+The overview pages through #2964's PDF reader still gave 140/117.
+After that comparison we reproduced 141/116 with the alternative
+pdftocairo SVG extraction through the merged slow-click-hunt-over
+reader. Include both overview readings, refit and report the two
+changed rows. No unmerged code needed.
