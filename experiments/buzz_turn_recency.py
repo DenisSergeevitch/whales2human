@@ -73,10 +73,14 @@ def compare(data, tracks, label, details):
         s = order[g.index]
         print("score", name, len(g), g.y.sum(), int(g.z.sum()), (s < 0).sum(), (s > 0).sum(),
               g.y[s != 0].sum(), *(level.weights(g).to_numpy() @ scores[g.index]).round(9))
+    slope = (level.logistic(logits[:, 2])-out.y.to_numpy())*level.WEIGHT*order
+    print("derivative", level.weights(out).to_numpy() @ slope)
     savings = scores[:, 3]-scores[:, 4]
     for key in sorted(out.pair.unique()):
         g = out[out.pair != key]
-        print("omit", key, level.weights(g).to_numpy() @ savings[g.index])
+        w = level.weights(g).to_numpy()
+        print("omit", key, w @ savings[g.index])
+        print("derivative without", key, w @ slope[g.index])
     if details:
         for i, r in enumerate(out.itertuples()):
             print("row", r.pair, r.B, r.b_row, r.cue_row, r.y,
