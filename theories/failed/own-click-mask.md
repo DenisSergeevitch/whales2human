@@ -116,7 +116,7 @@ Sound from two tags of one group, where a collision is measured on the waveform 
 - *"The most a collision could take away is 2.5 points."* It is 6.2.
 - *One tag per date still leaves a coda under two wearers.* It does not.
 - T-2538, T-319, T-1443, T-1487 and the T-2304 follow-up were missing or only named.
-- Open [#3183](https://github.com/DenisSergeevitch/whales2human/pull/3183) was described as being about coda starts that nearly coincide. It is about codas of one date with nearly equal click gaps and has no bearing here.
+- [#3183](https://github.com/DenisSergeevitch/whales2human/pull/3183) (merged on 26 December) was described as being about coda starts that nearly coincide. It is about codas of one date with nearly equal click gaps and has no bearing here.
 
 The [plan](../../experiments/cause-own-click-mask/plan.md) stays as committed. It contains four of these errors: the expected chance, the ceiling on F, #3183, and 13 dates without sw133b (there are 14, since sw133a has the same date).
 
