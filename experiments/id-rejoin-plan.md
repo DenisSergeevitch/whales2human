@@ -10,4 +10,4 @@ Keep the clean fragment membership. Round every individual receiver arrival to i
 
 Separate plans cover joint assignment and a missing source. Next require independent physical source tracks and timing uncertainty on new receiver geometries.
 
-26 December, before scoring. For the grid challenge use each late fragment as query and the early fragments as candidates, as in the direct test. Compute rounded seconds by rint(seconds × rate) / rate in float64. Form delays by subtraction after rounding. Keep the candidate time and vector from the first late arrival. Report the forward direction separately in the assignment test.
+26 December, before scoring. For the grid challenge use each late fragment as query and the early fragments as candidates, as in the direct test. Compute rounded seconds by rint(seconds × rate) / rate in float64. Form delays by subtraction after rounding. Keep the candidate time and vector from the first late arrival. The assignment test also uses late queries after its direction clarification. The missing-source test instead queries from early to late.
