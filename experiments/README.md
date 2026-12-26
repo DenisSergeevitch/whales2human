@@ -58480,15 +58480,20 @@ Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT da
 
 ## Caller click ascent
 
-[Result](../theories/current/click-pace-climb.md) · [Plan](caller-click-ascent/plan.md) · [Clock check](caller-click-ascent/clock_check.txt) · [Development run](caller-click-ascent/dev.txt) · [Held-out output](caller-click-ascent/result.txt) · [Post hoc checks](caller-click-ascent/robust.txt) · [Checks after review](caller-click-ascent/review_checks.txt) · [Recount](caller-click-ascent/recount.txt). Inputs: `clall.txt` of [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales), SHA-256 `266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2`, in `D/S429C`; the 23 S06 prh files in `D/S06` (checked by `score.py` against `expected.sha256`). Python 3 with NumPy, SciPy and pandas. `D` is the data folder.
+[Result](../theories/current/click-pace-climb.md) · [Plan](caller-click-ascent/plan.md) · [Clock check](caller-click-ascent/clock_check.txt) · [Development run](caller-click-ascent/dev.txt) · [Held-out output](caller-click-ascent/result.txt) · [Recount](caller-click-ascent/recount.txt). Post hoc: [first checks](caller-click-ascent/robust.txt) · [after the first review](caller-click-ascent/review_checks.txt) · [after the second review](caller-click-ascent/climb_checks.txt) · [scorer with `sw16_134a` put back](caller-click-ascent/result_with_134a.txt).
+
+Set `D` to the data folder. It needs `clall.txt` (SHA-256 `266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2`) and `ListOfTagsUsed.txt` of [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) in `$D/S429C`, and the prh files of [S06](../SOURCES.md#s06-depth-and-posture) in `$D/S06`. `score.py` also reads a checksum list there. The first command makes it from [inputs.sha256](inputs.sha256). Python 3 with NumPy, SciPy and pandas.
 
 ```sh
-python3 -I experiments/caller-click-ascent/clock_check.py --data D --out experiments/caller-click-ascent/clock_check.txt
-python3 -I experiments/caller-click-ascent/score.py --data D --dev-only --out experiments/caller-click-ascent/dev.txt
-python3 -I experiments/caller-click-ascent/score.py --data D --out experiments/caller-click-ascent/result.txt
-python3 -I experiments/caller-click-ascent/robust.py --data D --out experiments/caller-click-ascent/robust.txt
-python3 -I experiments/caller-click-ascent/recount.py --data D --out experiments/caller-click-ascent/recount.txt
-python3 -I experiments/caller-click-ascent/review_checks.py --data D --out experiments/caller-click-ascent/review_checks.txt
+E=experiments/caller-click-ascent
+grep ' S06/sw' experiments/inputs.sha256 | sed 's# S06/# #' > "$D/S06/expected.sha256"
+python3 -I $E/clock_check.py --data "$D" --out $E/clock_check.txt
+python3 -I $E/score.py --data "$D" --dev-only --out $E/dev.txt
+python3 -I $E/score.py --data "$D" --out $E/result.txt
+python3 -I $E/recount.py --data "$D" --out $E/recount.txt
+python3 -I $E/robust.py --data "$D" --out $E/robust.txt
+python3 -I $E/review_checks.py --data "$D" --out $E/review_checks.txt
+python3 -I $E/climb_checks.py --data "$D" --out $E/climb_checks.txt --out134 $E/result_with_134a.txt
 ```
 
-Expect 94 development and 42 held-out dives, cue `C2_pace` chosen (+0.00012), held-out gain `+0.00110`, bootstrap `+0.00048 to +0.00157`, 5 of 5 dates and `VERDICT: HELD`; the recount prints the same gain and verdict. `robust.py` takes several minutes (200 rotations). No manual step. The held-out dates 2015-04-01, 2015-04-07, 2015-04-10, 2016-04-12 and 2016-05-12 are reused dates (see [Which recordings count](#which-recordings-count)).
+Expect 94 development and 42 held-out dives, cue `C2_pace` (+0.00012), held-out gain `+0.00110`, bootstrap `+0.00048 to +0.00157` and `VERDICT: HELD` in `result.txt`. In `climb_checks.txt` expect 77.8% of the held-out event rows already climbing, 90.8% of the gain from rows already climbing, `+0.00001` on rows not yet climbing, and `VERDICT: NOT HELD (inconclusive)` with the tag put back. `robust.py` takes several minutes, the others under a minute each. No manual step. The held-out dates are reused (see [Which recordings count](#which-recordings-count)).
