@@ -26,5 +26,9 @@ POST HOC. Own codas at >=100 m that start 10-600 s after the last regular click 
 (per-coda rows withheld: the S429C terms forbid anything that locates a click)
 
 dev: 76 codas; next regular click within 30 s 0; surfaced before any click 71; another own coda within 30 s 68; rising (vz<0) 71; next regular click after 30 to 500 s 5, over 500 s or none 71
+  dev: rising and surfaced first 71, rising not surfaced 0, sinking/level surfaced 0; rising |vz| 1.01-1.89 m/s; pause before rising codas under 60 s 1, 60 to 120 s 0, 120 s or more 70; next click within 500 s of sinking/level codas 5 of 5
 
 later: 40 codas; next regular click within 30 s 3; surfaced before any click 37; another own coda within 30 s 32; rising (vz<0) 37; next regular click after 30 to 500 s 0, over 500 s or none 37
+  later: rising and surfaced first 37, rising not surfaced 0, sinking/level surfaced 0; rising |vz| 1.04-1.65 m/s; pause before rising codas under 60 s 2, 60 to 120 s 0, 120 s or more 35; next click within 500 s of sinking/level codas 3 of 3
+dev grid rows: after own coda 0 of 73 restart; other rows 308 of 2295 (0.1342)
+later grid rows: after own coda 4 of 47 restart; other rows 153 of 1527 (0.1002)

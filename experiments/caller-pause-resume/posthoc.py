@@ -55,7 +55,7 @@ def main():
             nc = nxt[0] - c if len(nxt) else np.inf
             surfaced = t_up < (c + nc)
             more = sum(1 for o in own if c < o <= c + 30)
-            summ[grp].append((nc, surfaced, more, (z[i] - z[i - 10]) / 10))
+            summ[grp].append((nc, surfaced, more, (z[i] - z[i - 10]) / 10, c - prior[-1]))
     for g, v in summ.items():
         if not v:
             continue
@@ -63,6 +63,18 @@ def main():
         say(f"\n{g}: {len(v)} codas; next regular click within 30 s {int((nc <= 30).sum())}; surfaced before any click {int(sf.sum())}; "
             f"another own coda within 30 s {int((mo > 0).sum())}; rising (vz<0) {int((vz < 0).sum())}; next regular click after 30 "
             f"to 500 s {int(((nc > 30) & (nc <= 500)).sum())}, over 500 s or none {int((nc > 500).sum())}")
+        pz = np.array([x[4] for x in v])
+        r = vz < 0
+        say(f"  {g}: rising and surfaced first {int((r & sf).sum())}, rising not surfaced {int((r & ~sf).sum())}, sinking/level surfaced {int((~r & sf).sum())}; "
+            f"rising |vz| {np.abs(vz[r]).min():.2f}-{np.abs(vz[r]).max():.2f} m/s; pause before rising codas under 60 s {int((pz[r] < 60).sum())}, "
+            f"60 to 120 s {int(((pz[r] >= 60) & (pz[r] < 120)).sum())}, 120 s or more {int((pz[r] >= 120).sum())}; next click within 500 s of sinking/level codas {int((nc[~r] <= 500).sum())} of {int((~r).sum())}")
+    # grid-row shares (same rules as score.py)
+    use = [t for t in tags if len(K[t])]
+    res = S.run(D, R, K, use)
+    for g, d in (("dev", res["dev"]), ("later", res["lat"])):
+        c = d["o"] == 1
+        say(f"{g} grid rows: after own coda {int(d['y'][c].sum())} of {int(c.sum())} restart; other rows {int(d['y'][~c].sum())} of {int((~c).sum())} "
+            f"({d['y'][~c].mean():.4f})")
     with open(a.out, "w") as f:
         f.write("\n".join(out) + "\n")
 
