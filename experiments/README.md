@@ -10295,6 +10295,10 @@ T02 · @ERuban · [#2125](https://github.com/DenisSergeevitch/whales2human/pull/
 [T02 · #1604](https://github.com/DenisSergeevitch/whales2human/pull/1604) · @ERuban · [Report and replay](duet/README.md#replay) · [Original plan](duet/plan.md) · [Lag correction](duet/challenge.md).
 Use the [14 pinned CSV and XLS inputs](duet/inputs.tsv) outside the checkout. With the dependencies in the report, run `python -I experiments/duet/duet.py "$D"`, then `python -I experiments/duet/stress.py "$D"` and `python -I experiments/duet/check.py "$D"`. Expect 120 later pairs, 66 within 500 ms, and a negative May transfer against the basic pace model. The report includes the literal first run and both test scripts.
 
+## Does a staggered pair come closer next time?
+
+T02 · @ERuban · [#3430](https://github.com/DenisSergeevitch/whales2human/pull/3430) · [Plan](stagger/plan.md) · [Replay](stagger/README.md#how-to-check). With the two public CSV files of #1604 and three Hawaiian tables, `csv_only.py` reproduces every line except May 2018: 137/163, 103/124, 85/102 and 15/18. Expect 31 of 44 later gaps narrower and a half-gap error of 427.311 ms against 523.598 ms for an unchanged gap. `periods.py` and `check_periods.py` add 117 and 12 lines, all identical, with exact p .2153 for the later dates backwards.
+
 ## Can a common finish predict the next entry?
 
 T02 · @ERuban · [#2188](https://github.com/DenisSergeevitch/whales2human/pull/2188) · [Plan](entry-clock/plan.md) · [Replay](entry-clock/README.md#reproduce). In 84 decisions, the projected finish saved 0.0009214 nats against 0.005 required. A [different schedule](entry-clock/schedule.txt) preserved every earlier classification.
