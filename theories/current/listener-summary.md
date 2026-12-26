@@ -68,6 +68,7 @@ Of 318 pages picked by topic and title and read in full, 303 ask the question at
 ## Traps, each met on several pages
 
 - **It moved before the sound.** Look at the same time before the cue.
+- **Two plots can come from the same sound.** In the [Ionian archive](ionian.md), 1,295 of 1,316 pairs show the same visible energy wherever the peak symbols leave it clear. Use the original recordings to check which whale made each click.
 - **The whale's own last move forecasts as well.** Beat that first.
 - **A cue that works before it exists.** In 90 dives a companion's *next* hunt told more than the one just heard ([T-1369](../failed/companion-depth.md)). Try the event after the decision too.
 - **Deleting shared clicks can make two apparent pauses.** In [T-2679](../failed/s429c-paired-pause-synchrony.md), 129 of 8,235 forecasts where both measures changed supplied 69% of a small gain. In the [T-3149 audit](../../experiments/shared-gap-accounting/README.md), the earlier pause on the other tag raised error by 0.118% on 7,649 rows with unchanged pause measures.
