@@ -265,3 +265,25 @@ Also resolve an inconsistency in the first plan. The count criterion
 of at least ten rows retained five T-1425 dates, while three went to
 the actual score. Report the count-only comparison and the one also
 requiring status beginning with ok. Both use the same date controls.
+
+## 26 December · Sensitivity to arbitrary fold numbers
+
+The planned partitions put 600 to 2,863 four-minute files in one
+fold. Several large blocks all went to the lowest index. ICE occurs
+only in 0 and 1, so taking them as test and validation together leaves
+no ICE training files. Keep that result. Check whether the fold names
+matter even when every source keeps the same seven sets of members.
+
+Connect blocks sharing a source-duration cell, transitively. Visit
+these separate families by decreasing number of four-minute files,
+earliest block first on ties. Within each family try all permutations
+of 0–6 as new numbers for original folds 0–6 in order. First minimize
+the number of cell and test-fold pairs with positive test count but
+no training after setting aside the next fold for validation. Break
+ties by minimizing the sum over the seven folds and two lengths of
+the squared cumulative file count divided by the squared total for
+that length across the release. Then use lexicographically smallest
+permutation. Preserve all memberships within each cell, route every
+child as before. Report all seven folds, class support and residual
+imbalance. No labels in the assignment. This is a post hoc partition
+check only.
