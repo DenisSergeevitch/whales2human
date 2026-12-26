@@ -111,7 +111,7 @@ def bounds(choices, b):
     return total
 
 
-def compare(a, b, name, details):
+def compare(a, b, name, details, matches=None):
     counts = Counter()
     cells = defaultdict(lambda: ([], []))
     for key, recent, i, j, v in eligible(a, b, counts):
@@ -137,6 +137,8 @@ def compare(a, b, name, details):
         keep = abs(i-k) >= 6 and occupied.isdisjoint(windows)
         x, y = outcomes(b, i), outcomes(b, k)
         result = tuple(1. if p < q else .5 if p == q else 0. for p, q in zip(x, y))
+        if matches is not None:
+            matches[name, int(b.row[i]), int(b.row[k])] = result[0]
         scores.append(result)
         if keep:
             occupied.update(windows)
@@ -153,12 +155,12 @@ def summary(rows):
     return len(rows), [sum(col) for col in zip(*rows)]
 
 
-def run(tags, details):
+def run(tags, details, matches=None):
     groups = defaultdict(list)
     limits, gaps = [], []
     for group, (a, b) in LATE.items():
-        left = compare(tags[a], tags[b], b, details)
-        right = compare(tags[b], tags[a], a, details)
+        left = compare(tags[a], tags[b], b, details, matches)
+        right = compare(tags[b], tags[a], a, details, matches)
         n, lo, hi = left[2]+right[2]
         print("bounds", group, n, lo, hi)
         limits.append((lo/n, hi/n))
