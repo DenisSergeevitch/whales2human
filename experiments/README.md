@@ -43992,6 +43992,34 @@ Both commands also print a **post hoc** split by the worksheet inter-pulse inter
 
 Expect 194 near and 120 away on May 20 (18 and 16 files), then 29 near and 27 away on May 23 (8 and 5 files). Scaling error minus local error is .1114070 and .0942293 on May 20, then .1185192 and .0118020 on May 23. The last gain falls below .02. Of the 41 and 5 intervals below the 2.5 ms search floor, 6 and 0 fall within tolerance. The overall other-file errors are 1.7066767 and 1.2866190. Predicting zero gives 1.0.
 
+## Where a rapid call ends
+
+[Page](../discoveries/own-clicks.md) · [Plan, with its dated notes](own-clicks/plan.md) · Output of the test, with calls read afterwards: [the count and the verdicts](own-clicks/count.txt), [a jump or a length](own-clicks/jump.txt), [how the readers misread](own-clicks/made-up.txt), [the second program](own-clicks/recount.txt), [the reasons](own-clicks/reasons.txt), [the blind look](own-clicks/look.txt) · **The forecast at its moment:** [the count](own-clicks/live.txt), asked in a review and planned before the sound was read that way · Asked after the count: [from more sides](own-clicks/around.txt), [is the last click an echo?](own-clicks/echoed.txt), [does a call stand twice?](own-clicks/twice.txt), [do the calls slow down or break off?](own-clicks/slowing.txt) and [the same off Dominica](own-clicks/slowing-dominica.txt), both asked in the review · Tables: every call with its gaps ([first half](own-clicks/calls-1.csv), [second half](own-clicks/calls-2.csv)), the same calls as the other readers have them ([first half](own-clicks/others-1.csv), [second half](own-clicks/others-2.csv)), made-up calls ([Gulf](own-clicks/made-gulf.csv), [Pacific](own-clicks/made-pacific.csv), without a jump: [Gulf](own-clicks/slow-gulf.csv), [Pacific](own-clicks/slow-pacific.csv)), [every call that W01 gets wrong or leaves open, with a reason](own-clicks/reasons.csv), [what the eye wrote down](own-clicks/looks.csv), [the same beside the readers](own-clicks/looked.csv), what each reader had at the moment of its forecast ([first half](own-clicks/live-1.csv), [second half](own-clicks/live-2.csv)), the same for made-up calls ([Gulf](own-clicks/made-live-gulf.csv), [Pacific](own-clicks/made-live-pacific.csv)), [why a forecast is not made at its moment](own-clicks/silent.csv), 200 stretches drawn by lot in which the program was asked at every arrival ([list](own-clicks/drawn.csv), [rows](own-clicks/everywhere.csv)), [603 recordings with size, MD5 and SHA-256](own-clicks/recordings.csv), [how long each of them is](own-clicks/lengths.csv), read from its head by [lengths.py](own-clicks/lengths.py) · [The practice](own-clicks/practice)
+
+**The counts need no sound,** only the tables here, Python 3.10 or later, NumPy, SciPy and Numba, and Matplotlib for the pictures. They take about two minutes. Long tables come in two halves. Those of the calls are cut between two encounters. [T-3316](../theories/current/hunting-rows.md) reads them from an older commit, where the cut lay nine rows later. Joined they are the same to the byte.
+
+```sh
+D=$(mktemp -d); cd experiments/own-clicks
+for t in calls others live; do { cat $t-1.csv; tail -n +2 $t-2.csv; } > "$D/$t.csv"; done
+python3 made_up.py made-gulf.csv made-pacific.csv > "$D/made-up.txt"
+python3 count.py "$D/calls.csv" "$D/others.csv" made-gulf.csv made-pacific.csv > "$D/count.txt"
+python3 jump.py "$D/calls.csv" "$D/others.csv" made-gulf.csv made-pacific.csv slow-gulf.csv slow-pacific.csv > "$D/jump.txt"
+python3 recount.py "$D/calls.csv" "$D/others.csv" made-gulf.csv made-pacific.csv slow-gulf.csv slow-pacific.csv > "$D/recount.txt"
+python3 reasons.py "$D/calls.csv" "$D/others.csv" "$D/reasons.csv" > "$D/reasons.txt"
+python3 around.py "$D/calls.csv" "$D/others.csv" lengths.csv > "$D/around.txt"
+python3 echoed.py echoed.csv > "$D/echoed.txt"
+python3 slowing.py "$D/calls.csv" "$D/others.csv" > "$D/slowing.txt"
+python3 twice.py "$D/calls.csv" > "$D/twice.txt"
+python3 look.py count "$D/calls.csv" "$D/others.csv" . > "$D/look.txt"
+python3 live_count.py "$D/live.csv" "$D/calls.csv" "$D/others.csv" made-live-gulf.csv made-live-pacific.csv silent.csv drawn.csv everywhere.csv > "$D/live.txt"
+python3 figure.py ways "$D/calls.csv" "$D/live.csv" "$D/ways.png"
+for f in made-up count jump recount reasons around echoed slowing twice look live; do cmp "$D/$f.txt" $f.txt && echo "$f.txt is the same"; done
+```
+
+Expect [count.txt](own-clicks/count.txt): in the Gulf of Mexico 795 of 846 right, verdicts 1 and 2 held. For the Pacific it prints "held", too, but [look.txt](own-clicks/look.txt) ends with "more than one of four", and by the plan that makes both verdicts there undecided. Rule 3 is the line "both" in [made-up.txt](own-clicks/made-up.txt), +7.9 (+6.4 to +9.5), rule 4 the last line of [jump.txt](own-clicks/jump.txt). For the forecast at its moment [live.txt](own-clicks/live.txt) says 767 of 918 for our reader and 733 of 1,226 for the second one in the Gulf, and the last line of each sea says "stays open" and names what was not reached. The calls off Dominica in the two pictures of gaps come from `sperm-whale-dialogues.csv` ([S01](../SOURCES.md#s01-dominica-dialogues)): `python3 slowing.py source S01.csv`, `python3 slowing.py picture "$D/calls.csv" S01.csv slowing.png`, `python3 figure.py jumps "$D/calls.csv" S01.csv jumps.png`.
+
+**From the sound:** [ear.py](own-clicks/ear.py) follows one caller, [listen.py](own-clicks/listen.py) feeds it with the stretches of [test.csv](own-clicks/test.csv). It reads them in pieces out of the public buckets of [SRHGOM](../SOURCES.md#srhgom-gulf-rockhopper-recordings) and [SPIPAN](../SOURCES.md#spipan-pacific-islands-seabed-recordings) and keeps none of the sound, about 80 minutes with four processes. `KEEP` is a folder of your own for what it reads. The commands stand in the plan, with one change: run `count.py collect` before `donors.py`, because it reads every `.pkl` in `KEEP` ([output](own-clicks/collect.txt)). [live.py](own-clicks/live.py) reads the same stretches once more with the sound cut off after each click, and the made-up calls, too, together about two hours. `live.py why` then looks at the forecasts that are not made. The made-up calls, the pictures of the blind look and of single calls, and the first step of [echoed.py](own-clicks/echoed.py) need the sound, too.
+
 ## Coda 1196
 
 [Which direct switches happen during the wait?](../theories/current/coda-1196.md) · [Plan after pilot counts](https://github.com/weals-theater/whales2human/blob/ec30fa24ee72421824e28d30f58b8a1a9a3b77e9/experiments/surviving-warnings-plan.md) · [Original comparison](../theories/current/coda-1120.md)

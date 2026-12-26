@@ -1,0 +1,56 @@
+
+GULF: 3243 calls past the opening of W01, 92 encounters, 85 days, 16 recorders
+   own clicks, with the copies     right 795, wrong 51, no forecast 2021, open 376, not eligible 0
+   own clicks, by the voice alone  right 714, wrong 53, no forecast 1901, open 316, not eligible 259
+   second reader                   right 732, wrong 103, no forecast 2017, open 391, not eligible 0
+   every click but the copies      right 121, wrong 487, no forecast 184, open 0, not eligible 2451
+   every click that is heard       right 54, wrong 144, no forecast 58, open 0, not eligible 2987
+   sure forecasts: right 795 of 846 = 0.940 (0.920 to 0.961) in 68 encounters; clicks left 0: 524, 1: 208, 2: 63, 3: 20, 4: 6, 5: 6, 6: 1, 7: 3, 10: 2, 15: 3, 19: 1, 21: 1, 23: 1, 24: 1, 31: 1, 34: 1, 35: 1, 51: 1, 57: 1, 143: 1
+   with the open ones: right between 918 and 1000 of 1167
+   the encounter with most forecasts has 176 of them; without it right 633 of 670; every encounter counted alike 0.925
+   by recorder: dep01_s1 11 of 11, dep01_s3 5 of 5, dep01_s7 2 of 2, dep02_s1 50 of 51, dep02_s3 6 of 6, dep02_s6 12 of 12, dep02_s9_2 74 of 81, dep03_s1 81 of 87, dep03_s3 43 of 46, dep03_s6 194 of 209, dep03_s7 48 of 52, dep03_s9 54 of 55, dep04_s3 154 of 160, dep04_s6 14 of 17, dep04_s7 0 of 1, dep04_s9 47 of 51
+   1. does the gap tell more than counting? Every call as read, also the open ones
+      own clicks, with the copies: right 537 of 663, calls that had not slowed at that click let expect 388.8, more by +0.223 (+0.134 to +0.295), 47 encounters
+         with rows of more than 25 clicks among those compared: right 725 of 897, expected 319.5, more by +0.452
+         made-up calls, in an order drawn by lot, so that the gap foretells nothing: -0.007 as read (-0.057 to +0.047, 229 forecasts), -0.013 in truth (258)
+            the real calls lie +0.230 higher (+0.128 to +0.322)
+         made-up calls, in Dominica's own order: +0.350 as read (+0.291 to +0.408, 205 forecasts), +0.391 in truth (243)
+      second reader: right 457 of 691, calls that had not slowed at that click let expect 404.2, more by +0.076 (+0.031 to +0.154), 48 encounters
+         with rows of more than 25 clicks among those compared: right 551 of 852, expected 326.0, more by +0.264
+         made-up calls, in an order drawn by lot, so that the gap foretells nothing: -0.068 as read (-0.121 to -0.013, 226 forecasts), -0.013 in truth (258)
+            the real calls lie +0.144 higher (+0.073 to +0.238)
+         made-up calls, in Dominica's own order: +0.204 as read (+0.142 to +0.265, 179 forecasts), +0.391 in truth (243)
+      VERDICT 1, gulf: held
+   2. as good as published? Sure words, misreading taken out
+      own clicks, with the copies: of the made-up forecasts 97 of 100 right ones and 10 of 100 wrong ones are read as right; real calls 795 right, 51 wrong, 2021 without a forecast; put right 1.000 (0.946 to 1.000)
+      second reader: of the made-up forecasts 88 of 100 right ones and 14 of 100 wrong ones are read as right; real calls 732 right, 103 wrong, 2017 without a forecast; put right 1.000 (0.956 to 1.000)
+      VERDICT 2, gulf: held
+   3. 631 calls end at another click once the ground's word is left out. The second reader ends with the ground's word in 101, with the voice alone in 91, elsewhere in 439
+
+PACIFIC: 1951 calls past the opening of W01, 61 encounters, 62 days, 15 recorders
+   own clicks, with the copies     right 754, wrong 176, no forecast 813, open 208, not eligible 0
+   own clicks, by the voice alone  right 680, wrong 157, no forecast 788, open 165, not eligible 161
+   second reader                   right 661, wrong 210, no forecast 891, open 189, not eligible 0
+   every click but the copies      right 87, wrong 491, no forecast 74, open 0, not eligible 1299
+   every click that is heard       right 15, wrong 94, no forecast 17, open 0, not eligible 1825
+   sure forecasts: right 754 of 930 = 0.811 (0.729 to 0.902) in 43 encounters; clicks left 0: 405, 1: 219, 2: 130, 3: 66, 4: 30, 5: 21, 6: 12, 7: 9, 8: 3, 9: 5, 10: 6, 11: 2, 13: 4, 14: 3, 17: 2, 18: 1, 19: 1, 21: 1, 24: 1, 25: 1, 29: 2, 34: 1, 36: 2, 38: 2, 62: 1
+   with the open ones: right between 819 and 893 of 1117
+   the encounter with most forecasts has 216 of them; without it right 617 of 714; every encounter counted alike 0.781
+   by recorder: cross_a_02 1 of 2, hawaii_k_28 1 of 1, hawaii_k_33 4 of 8, hawaii_k_36 2 of 3, kauai_a_05 8 of 8, phr_a_01 10 of 10, phr_b_08 0 of 1, phr_b_09 3 of 3, phr_b_12 1 of 1, phr_b_13 255 of 276, phr_b_15 107 of 137, phr_b_16 225 of 262, saipan_a_03 0 of 2, saipan_a_07 137 of 216
+   1. does the gap tell more than counting? Every call as read, also the open ones
+      own clicks, with the copies: right 543 of 683, calls that had not slowed at that click let expect 349.5, more by +0.283 (+0.223 to +0.353), 26 encounters
+         with rows of more than 25 clicks among those compared: right 657 of 873, expected 268.7, more by +0.445
+         made-up calls, in an order drawn by lot, so that the gap foretells nothing: +0.008 as read (-0.054 to +0.072, 177 forecasts), -0.044 in truth (243)
+            the real calls lie +0.276 higher (+0.190 to +0.371)
+         made-up calls, in Dominica's own order: +0.326 as read (+0.257 to +0.393, 145 forecasts), +0.297 in truth (223)
+      second reader: right 452 of 651, calls that had not slowed at that click let expect 356.2, more by +0.147 (+0.074 to +0.243), 24 encounters
+         with rows of more than 25 clicks among those compared: right 502 of 767, expected 265.3, more by +0.309
+         made-up calls, in an order drawn by lot, so that the gap foretells nothing: +0.020 as read (-0.044 to +0.084, 188 forecasts), -0.044 in truth (243)
+            the real calls lie +0.128 higher (+0.030 to +0.244)
+         made-up calls, in Dominica's own order: +0.246 as read (+0.173 to +0.319, 159 forecasts), +0.297 in truth (223)
+      VERDICT 1, pacific: held
+   2. as good as published? Sure words, misreading taken out
+      own clicks, with the copies: of the made-up forecasts 98 of 100 right ones and 18 of 100 wrong ones are read as right; real calls 754 right, 176 wrong, 813 without a forecast; put right 0.838 (0.731 to 0.966)
+      second reader: of the made-up forecasts 88 of 100 right ones and 12 of 100 wrong ones are read as right; real calls 661 right, 210 wrong, 891 without a forecast; put right 0.892 (0.714 to 1.000)
+      VERDICT 2, pacific: held
+   3. 460 calls end at another click once the ground's word is left out. The second reader ends with the ground's word in 58, with the voice alone in 56, elsewhere in 346

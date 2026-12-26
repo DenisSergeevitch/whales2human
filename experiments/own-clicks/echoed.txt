@@ -1,0 +1,8 @@
+Gulf of Mexico, no forecast: 2021 calls. After 4.5 of 100 clicks before the last gap something else arrives at that delay, 5.3 by chance. Calls in which this is so after half of the clicks or more: 6, by chance 9.8
+Gulf of Mexico, right, 0 left: 524 calls. After 4.9 of 100 clicks before the last gap something else arrives at that delay, 4.4 by chance. Calls in which this is so after half of the clicks or more: 0, by chance 0.3
+Gulf of Mexico, right, 1 left: 208 calls. After 3.8 of 100 clicks before the last gap something else arrives at that delay, 3.9 by chance. Calls in which this is so after half of the clicks or more: 0, by chance 0.1
+Gulf of Mexico, right, 2 left: 63 calls. After 3.5 of 100 clicks before the last gap something else arrives at that delay, 4.2 by chance. Calls in which this is so after half of the clicks or more: 1, by chance 0.1
+Pacific Islands, no forecast: 813 calls. After 6.0 of 100 clicks before the last gap something else arrives at that delay, 6.4 by chance. Calls in which this is so after half of the clicks or more: 10, by chance 7.3
+Pacific Islands, right, 0 left: 405 calls. After 5.1 of 100 clicks before the last gap something else arrives at that delay, 5.6 by chance. Calls in which this is so after half of the clicks or more: 0, by chance 1.1
+Pacific Islands, right, 1 left: 219 calls. After 5.2 of 100 clicks before the last gap something else arrives at that delay, 4.8 by chance. Calls in which this is so after half of the clicks or more: 1, by chance 0.2
+Pacific Islands, right, 2 left: 130 calls. After 3.5 of 100 clicks before the last gap something else arrives at that delay, 4.3 by chance. Calls in which this is so after half of the clicks or more: 0, by chance 0.1
