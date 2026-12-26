@@ -1,0 +1,8 @@
+150 recordings  ; found with nothing added 0.0
+  all: 6 dB 0.07, 8 dB 0.17, 10 dB 0.38, 12 dB 0.78, 15 dB 0.99, 20 dB 0.99
+  quieter half, background under -76 dB: 6 dB 0.03, 8 dB 0.15, 10 dB 0.39, 12 dB 0.80, 15 dB 0.99, 20 dB 0.99
+  louder half: 6 dB 0.12, 8 dB 0.19, 10 dB 0.37, 12 dB 0.76, 15 dB 0.99, 20 dB 0.99
+150 recordings with made-up sonar ; found with nothing added 0.0
+  all: 6 dB 0.04, 8 dB 0.12, 10 dB 0.41, 12 dB 0.73, 15 dB 0.98, 20 dB 0.93
+  quieter half, background under -74 dB: 6 dB 0.03, 8 dB 0.11, 10 dB 0.39, 12 dB 0.72, 15 dB 0.97, 20 dB 0.97
+  louder half: 6 dB 0.05, 8 dB 0.13, 10 dB 0.43, 12 dB 0.73, 15 dB 0.99, 20 dB 0.88

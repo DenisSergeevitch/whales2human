@@ -5,10 +5,19 @@ then compares repeats with and without another voice's call in between.
 python3 -I experiments/call_memory_check.py DIALOGUES
 """
 import csv
+import hashlib
 import math
 import random
 import sys
 from collections import Counter, defaultdict
+
+WANT = ["1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2"]         # dialogues
+if len(sys.argv) != len(WANT) + 1:
+    sys.exit("expected files: DIALOGUES")
+for name, want in zip(sys.argv[1:], WANT):
+    with open(name, "rb") as f:
+        if hashlib.sha256(f.read()).hexdigest() != want:
+            sys.exit(f"refused: {name} is not the pinned input")
 
 calls = []
 for line in csv.DictReader(open(sys.argv[1], encoding="utf-8-sig")):
