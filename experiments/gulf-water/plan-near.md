@@ -26,3 +26,13 @@ The thresholds were chosen on these three. **Not looked at:** any echo of any re
 | Fewer than ten whales, or neither | **Cannot say** |
 
 **What it cannot show.** These are near whales and loud ones, a few in a hundred. The current is in their speed. And a slow whale does not prove that water makes the common course.
+
+## After the first score: bent frames. Written 14:53 UTC, before the second score
+
+**First score, 14:47 UTC: "faster than elsewhere",** 0.64 m/s (0.53 to 0.82), 432 of 3,021 whales ([output](late-inside-as-scored.txt)). It does not stand. One recorder, Jordan Basin 2023, gave 2.4 m/s across the line of sight for its middle whale. No whale swims like that, so the ruler was wrong there.
+
+**The cause is ours.** The four hydrophones stand on three arms of about 0.5 m at right angles. `far.py` does not use this. It fits a frame of any shape to the loud clicks. Where nearly all whales are far away and near the horizon, such a fit is free to bend. We compared all fitted frames with the one that was built. Those of Jordan Basin 2021 and 2022, of the second place in 2024, of the entrance in 2022 and of Virginia Canyons agree with it. The others are bent, and **six of those recorders gave no range at all or one**. A bent frame gives wrong heights.
+
+**What changes.** Where the fitted frame differs from the built one by more than 0.3 in any term, the program now takes right angles, the upright arm as built and only the lengths of the two level arms from the clicks, and makes the tracks again. All other thresholds, the recorders and the rule stay. On the known places the numbers above come back ([output](late-known.txt)). The entrance in 2023 and 2024 is still left out by the rule on chance.
+
+**This second score is not blind.** We know the first one, and that the two recorders with the highest speeds are among the bent ones.
