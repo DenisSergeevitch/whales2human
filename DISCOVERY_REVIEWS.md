@@ -5604,3 +5604,5 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-26 · @SeiOkami · [#3193](https://github.com/DenisSergeevitch/whales2human/pull/3193) · No discovery changed. The [April surface-path audit](experiments/recheck-reciprocal-surface-path/README.md) found 10 of 19 reversed caller assignments incompatible with the direct-path bound, and none still incompatible when own-side surface reflections were allowed. The result is conditional on the modeled paths and comes from one reused encounter.
 
+
+2026-12-26 · [#3422](https://github.com/DenisSergeevitch/whales2human/pull/3422) · @eugeneasib with OpenAI Codex · No discovery changed. This is a two-file comparison on one known departure. It cannot establish a continuing orientation or identify a direct path. [T-3422 evidence](theories/current/ble-departure-heading.md).
