@@ -1,0 +1,34 @@
+$ one_ahead.py GOM/gps.csv --plan
+945 forecasts, 470 for 2003GoM-Pma-00843 and 475 for 2013GoM-Pma-00840, 72 blocks of six hours
+  weight 0 of the companion's news: found in 3% of 120 seas
+  weight 0.1 of the companion's news: found in 44% of 120 seas
+  weight 0.2 of the companion's news: found in 93% of 120 seas
+  weight 0.3 of the companion's news: found in 100% of 120 seas
+
+$ one_ahead.py GOM/gps.csv --extra
+945 forecasts, 470 for 2003GoM-Pma-00843 and 475 for 2013GoM-Pma-00840, 72 blocks of six hours
+  both whales: removes +0.8% of the error, weight +0.19, by chance -0.1% (to +0.3%), p 0.0020, 945 forecasts
+  -> helps
+  forecast of 2003GoM-Pma-00843 from the other: removes -0.2% of the error, weight +0.14, by chance -0.4% (to +0.5%), p 0.3490, 470 forecasts
+  forecast of 2013GoM-Pma-00840 from the other: removes +1.1% of the error, weight +0.19, by chance -0.3% (to +0.5%), p 0.0090, 475 forecasts
+  0.5 hours ahead: removes +1.5% of the error, weight +0.21, by chance -0.4% (to +0.9%), p 0.0110, 338 forecasts
+  2 hours ahead: removes +0.8% of the error, weight +0.19, by chance -0.1% (to +0.3%), p 0.0020, 977 forecasts
+  3 hours ahead: removes +0.8% of the error, weight +0.19, by chance -0.1% (to +0.3%), p 0.0030, 984 forecasts
+  companion's fix at most 15 min old: removes +1.4% of the error, weight +0.28, by chance -0.3% (to +0.5%), p 0.0050, 514 forecasts
+  companion's fix at most 30 min old: removes +0.8% of the error, weight +0.21, by chance -0.2% (to +0.3%), p 0.0120, 748 forecasts
+  4 satellites: removes +1.3% of the error, weight +0.21, by chance -0.1% (to +0.2%), p 0.0010, 1219 forecasts
+  6 satellites: removes -0.3% of the error, weight +0.07, by chance -0.2% (to +0.5%), p 0.6190, 471 forecasts
+
+$ recount.py GOM/gps.csv
+both: 890 forecasts, the companion removes +0.7% of the error, weight +0.17; moved in time -0.2% (to +0.4%), p 0.013
+forecast of 2003GoM-Pma-00843: 443 forecasts, the companion removes +0.7% of the error, weight +0.13; moved in time -0.4% (to +0.5%), p 0.011
+forecast of 2013GoM-Pma-00840: 447 forecasts, the companion removes -1.9% of the error, weight +0.17; moved in time -0.3% (to +0.9%), p 0.945
+
+$ review.py GOM/gps.csv   (after an internal review)
+all: +0.81%; by stretch of time: +3.1%, -2.9%, +2.1%, +1.0%, +2.4%
+blocks of 6 h drawn again: weight +0.19 (95% +0.08 to +0.30), gain 95% -1.2% to +2.9%, at or below zero in 20%
+blocks of 24 h drawn again: weight +0.19 (95% +0.07 to +0.31), gain 95% -1.5% to +3.1%, at or below zero in 23%
+at least 4 satellites: gain +1.3%, weight +0.21, 1219 forecasts
+at least 5 satellites: gain +0.8%, weight +0.19, 945 forecasts
+at least 6 satellites: gain -0.3%, weight +0.07, 471 forecasts
+as many fixes as with 6 satellites, chosen at random: gain as low as there in 18% of 300 draws, weight as low in 1.7%
