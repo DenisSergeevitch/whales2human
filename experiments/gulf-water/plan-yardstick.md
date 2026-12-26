@@ -35,3 +35,7 @@ Written 26 December 2026, 15:32 UTC, before the answer of these whales to the ti
 **Later:** @lemonleks may give the north of the recorder of 2022, 85 km inside. Then the same command runs once more with it, and both results are shown.
 
 **What it cannot show.** Water that the model does not have, or has far too weak, is not tested. The tide tells how much a current moves whales, not how strong other currents are.
+
+## Outcome
+
+Scored once at 15:33 UTC. **Water alone stays possible:** all four cases are below 5% with all runs of dates (1.1 to 3.2%), two of four without the heaviest one (3.6, 7.7, 4.0 and 8.9%). Answer of Jordan Basin +0.144 per km (0.010 to 0.256), of the place 85 km inside +0.034 (-0.063 to 0.114) ([output](yardstick-score.txt)).

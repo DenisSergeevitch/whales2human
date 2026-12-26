@@ -34026,6 +34026,15 @@ The first two are the planned scores. Expect `MEAN COSINE +0.85, limit 0.797: CA
 
 **With distances measured inside** ([plan for the distances](gulf-water/plan-near.md), [plan for the water](gulf-water/plan-near-water.md)). `near_water.py score` is the third planned score, three minutes. Expect `WATER ALONE STAYS POSSIBLE (4 of 4 cases below 5%, 2 of 4 without the heaviest run)` ([output](gulf-water/near-water-score.txt)). `built.py score` sets the likeness of the new tracks beside the published one ([output](gulf-water/built-score.txt)), and `built.py north` gives the norths from them ([output](gulf-water/built-north.txt)). From the clicks, as `scan.py` of [click pace in the Gulf](#click-pace-in-the-gulf-of-maine) keeps them, one folder for each recorder: `python3 late.py WORK [WORK ...]` for the speeds ([output](gulf-water/late-inside.txt)), `python3 built.py SITE=WORK [SITE=WORK ...]` for the tables of [tracks](aeon/built-inside.csv.gz) and [distances](gulf-water/ranges.csv) ([output](gulf-water/built.txt)), `python3 near_water.py nearer currents.csv.gz` repeats the water test with every whale nearer ([output](gulf-water/near-water-nearer.txt)). `python3 ruler.py NAME=WORK [NAME=WORK ...]` for the comparison with [#2986](https://github.com/DenisSergeevitch/whales2human/pull/2986) ([output](gulf-water/ruler.txt)).
 
+**The tide as a yardstick** ([plan](gulf-water/plan-yardstick.md)). The planned score, three minutes:
+
+```sh
+python3 yardstick.py score 2022-504=12.9:yes 2023-929=-9.6:no 2023-696=177.7:no 2024-507=-75.1:yes
+python3 inside_north.py score 3.2:-1
+```
+
+Expect `WATER ALONE STAYS POSSIBLE (4 and 2 of 4 cases below 5%)` ([output](gulf-water/yardstick-score.txt)) and, for the recorder of 2023 85 km inside ([plan](gulf-water/plan-inside-north.md)), `apart -41: WITH THE TIDE` ([output](gulf-water/inside-north-score.txt)). The numbers are the norths of @lemonleks and whether the level hydrophones stand the other way round. 3.2 is 90 - 86.8, their north in the bearings of the published table. Blind steps before the plans: `yardstick.py limits`, `power` and `check` ([output](gulf-water/yardstick-limits.txt), [output](gulf-water/yardstick-power.txt), [output](gulf-water/yardstick-check.txt)), `inside_north.py power` and `predict` ([output](gulf-water/inside-north-power.txt), [output](gulf-water/inside-north-predict.txt)). After the scores: `yardstick_after.py` with the same norths, four minutes ([output](gulf-water/yardstick-after.txt)), and `inside_after.py 3.2:-1` ([output](gulf-water/inside-north-after.txt)). `yardstick.py frames SITE=WORK ...` needs the clicks and writes [frames.json](gulf-water/frames.json).
+
 ## Course, depth and slow clicks, measured again from the sound
 
 [Course inside the Gulf of Maine](aeon/from-sound/README.md) · [Shared depth at two more places](depth-elsewhere/from-sound/README.md) · [Slow clicks and company](slow-audience/from-sound/README.md). Rebuilds of T-2233, T-2559 and T-2122 with other programs. From the repository root, **without the audio**, under a minute each with Python 3, numpy, pandas and scipy:

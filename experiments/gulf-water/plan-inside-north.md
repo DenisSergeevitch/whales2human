@@ -41,3 +41,7 @@ Added in a second commit, before we looked at any ship. In the bearings of [T-29
 | --- | ---: | ---: |
 | clockwise | **+107** | ± 43 |
 | anticlockwise, mirrored | **+44** | ± 49 |
+
+## Outcome
+
+@lemonleks's ships put north at 86.8 degrees in the table of #3158, that is 3.2 in the bearings used here (90 - 86.8, their page gives `(3.2 - bearing) % 360`). Bearings run anticlockwise. **41 degrees from the forecast: with the tide** ([output](inside-north-score.txt)). Added after the score: with the hours of whole weeks moved at random the whales pass in 41% of tries, so the test is as weak as said above ([output](inside-north-after.txt)).
