@@ -1,0 +1,155 @@
+"""Synthetic checks for paired_consensus.py. Run directly with python -I."""
+from pathlib import Path
+import runpy
+import unittest
+
+import numpy as np
+
+p = runpy.run_path(str(Path(__file__).with_name('paired_consensus.py')))
+D = p['D']
+
+
+def mark(t, line=1, gaps=(1, 1, 1, 1)):
+    return p['q']['swing']['Mark'](line, D(t), None, tuple(map(D, gaps)), 'A', '')
+
+
+class Consensus(unittest.TestCase):
+    def test_reference(self):
+        choose = p['reference']
+        pair = mark(0), mark(1)
+        self.assertEqual(choose(mark(64), mark(5), [pair], 60), pair)
+        self.assertIsNone(choose(mark(64.001), mark(5), [pair], 60))
+        self.assertIsNone(choose(mark(64), mark(4.999), [pair], 60))
+        self.assertIsNone(choose(mark(35), mark(5), [pair], 30))
+        later = mark(0), mark(2, 3)
+        pool = [pair, (mark(0), mark(2, 4)), later]
+        self.assertEqual(choose(mark(10), mark(10), pool, 60), later)
+
+    def test_clocks(self):
+        ref = mark(2, gaps=(1, 4, 1, 1)), mark(3, gaps=(1, 5, 1, 1))
+        pair = mark(10, gaps=(1, 3, 1, 1)), mark(9, gaps=(1, 2, 1, 1))
+        for clock, elapsed, ratio in [('A', 8, 3), ('B', 6, 2)]:
+            shared, now, prior, dt = p['timing'](pair, ref, clock)
+            self.assertEqual(dt, elapsed)
+            self.assertAlmostEqual(shared[1], np.log(ratio))
+            self.assertAlmostEqual(shared[2], -np.log(ratio))
+        for method in ('geometric', 'harmonic'):
+            shared, now, prior, dt = p['timing'](pair, ref, method)
+            self.assertEqual(dt, 6)
+            self.assertAlmostEqual(prior[1], np.log(5))
+            np.testing.assert_equal(shared, p['consensus'](now, prior, method))
+
+    def test_agreement(self):
+        c = np.array([1., -4, -3, 2, 0, 2, 0, -2, 1e-15])
+        r = np.array([4., -1, 3, -1, 2, 0, 0, -2, 1])
+        for method, value, tiny in [('B', 1, 1e-15), ('geometric', 2, np.sqrt(1e-15)),
+                                    ('harmonic', 1.6, 2e-15/(1+1e-15))]:
+            np.testing.assert_allclose(p['consensus'](c, r, method),
+                                       [value, -value, 0, 0, 0, 0, 0, -2, tiny], atol=0)
+
+    def test_stronger_ties(self):
+        a = np.array
+        controls = p['signed_controls'](a([[-1]]), a([[2]]), a([[-2, 1, 4]]),
+                                        a([[2, -3, 1]]), a([1]))
+        np.testing.assert_equal(controls['average'], [[0, 2, -5]])
+        np.testing.assert_equal(controls['stronger'], [[4, 6, -8]])
+
+    def test_signed_controls(self):
+        a = np.array
+        controls = p['signed_controls'](a([[-1]]), a([[2, 3]]), a([[1, 5]]),
+                                        a([[3, 1]]), a([2]))
+        np.testing.assert_equal(controls['change'], [[4, 6, -8, -12]])
+        np.testing.assert_equal(controls['size'], [[-4, -6, -8, -12]])
+        np.testing.assert_equal(controls['rate'], [[2, 3, -4, -6]])
+        np.testing.assert_equal(controls['pace'], [[-1, -1.5]])
+
+    def test_direction(self):
+        split = p['by_direction']
+        gains = np.array([1., -5., 2., 3.])
+        self.assertEqual(split(np.array([1e-15, 0., -1., 1.]), gains),
+                         dict(positive_n=2, positive_gain=2., zero_n=1, zero_gain=-5.,
+                              negative_n=1, negative_gain=2.))
+        self.assertIsNone(split(abs(gains), gains)['negative_gain'])
+
+    def test_windows(self):
+        data = np.arange(101., dtype=float)
+        data[100] = np.nan
+        windows = p['windows']
+        self.assertIsNone(windows(data, 98, 2))
+        self.assertIsNone(windows(data, 100, 2))
+        np.testing.assert_equal(windows(data, 99, 2).ravel(), np.arange(4.5, 100, 10))
+        self.assertEqual(p['ctx']['tick'](mark('1.0999')), 60)
+        self.assertEqual(p['ctx']['tick'](mark('1.1')), 61)
+
+    def test_forecast(self):
+        now = np.arange(5.)[None, :]
+        np.testing.assert_allclose(p['projection'](now), [[5, 6, 7, 8, 9]])
+        np.testing.assert_allclose(p['projection'](now, now*0), [[5.2, 6.6, 8.2, 10, 12]])
+        travel = p['travel'](now, np.array([[3, 5, 5, 4, 7]]))
+        np.testing.assert_equal(travel.reshape(4, 5)[:, [0, 4]], [[0,5],[1,2],[1,7],[-1,3]])
+
+    def test_weighted_fit_and_score(self):
+        dates = np.array([0, 1, 1, 2])
+        y = np.repeat(np.array([[20.], [2.], [4.], [7.]]), 20, axis=1)
+        z = np.array([[-1.], [1.], [1.], [2.]])
+        pred, mean, bad = p['fit'](dates, z, y*0, y)
+        self.assertFalse(bad.any())
+        np.testing.assert_equal(mean[0], 5.)
+        np.testing.assert_equal(pred[0, :15], 0.)
+        self.assertAlmostEqual(pred[0, 15], -.8*(3+14)/(1+4))
+        errors = p['mae'](pred, y)
+        self.assertAlmostEqual(errors[0, 15], 22.72)
+        self.assertAlmostEqual(p['balanced'](y, dates)[0], 10.)
+
+    def test_joint_rotation(self):
+        x = np.arange(50).reshape(5, 10)
+        tags = np.array(list('babba'))
+        shifted, _ = p['roll'](x, tags)
+        np.testing.assert_equal(shifted, x[[3, 4, 0, 2, 1]])
+        rng = np.random.default_rng(3525)
+        rotated, offsets = p['roll'](x, tags, np.random.default_rng(3525))
+        for tag, idx in [('a', [1, 4]), ('b', [0, 2, 3])]:
+            step = rng.integers(len(idx))
+            self.assertEqual(offsets[tag], step)
+            np.testing.assert_equal(rotated[idx], x[np.roll(idx, step)])
+        self.assertEqual(p['fractions'](np.array([[.1,.3],[.2,.1]]), 0, .2), (1., 2/3))
+
+    def test_control_indexing(self):
+        scores = {k: np.arange(n) for k, n in [('x',200), ('m',200), ('pace',200),
+                                              ('size',2000), ('change',2000), ('rate',2000), ('sign',20)]}
+        # Feature 7, motion 3, target 14 (all zero-based).
+        self.assertEqual(p['select'](scores, 1474),
+                         dict(x=154, m=74, pace=74, size=1474, change=1474, rate=1474, sign=14))
+        self.assertTrue({'average', 'stronger', 'change', 'size', 'rate', 'pace'} <= set(p['RIVALS']))
+
+    def test_single_dates(self):
+        model = np.zeros((4, 1))
+        current = np.array([[-1.], [2.], [1e-10], [1.]])
+        reference = np.array([[2.], [-1.], [1.], [-1.]])
+        np.testing.assert_equal(p['single_wins'](np.array([0, 0, 1, 2]), model,
+                                                 current, reference), [1])
+
+    def test_signs_and_earlier(self):
+        w = np.array([0, 3, -2, 1, 4])[:, None]*np.arange(5.)
+        aw = np.array([-1, 2])[:, None]*np.arange(5.)
+        rows = {0: ('078c', [1], w, aw, [1], [1], 1)}
+        signs = p['inputs'](rows)[4]
+        np.testing.assert_equal(signs[:, 0], [1,1,1,1,1,1,1,1,1,1])
+        earlier = p['inputs'](rows, True)[4]
+        np.testing.assert_equal(earlier[:, 0], [-1,1,-1,1,1,-1,1,-1,-1,-1])
+        dates = np.repeat(np.arange(3), 3)
+        counts, ok = p['sign_support'](dates, np.tile([-1, 0, 1], 3))
+        self.assertTrue(ok)
+        self.assertEqual(counts[0], [1, 1, 1])
+
+    def test_verdict(self):
+        decide = p['verdict']
+        self.assertEqual(decide(False, .05, 1, [.04], [.02], [.01], .05), 'candidate')
+        self.assertEqual(decide(False, .05, 1, [.05-1e-11], [0], [1], .01), 'retire')
+        self.assertEqual(decide(False, .05, 1, [0], [0], [0], .01), 'inconclusive')
+        self.assertEqual(decide(True, .05, 1, [0], [0], [1], .01), 'insufficient')
+        self.assertFalse(p['sign_support'](np.arange(3), np.array([-1,1,1]))[1])
+
+
+if __name__ == '__main__':
+    unittest.main()
