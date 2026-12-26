@@ -78,3 +78,26 @@ any improvement for every positive multiple of this tilt, including
 the range (0, .6] keeping all five coefficients nonnegative. Otherwise
 report that the bound fails. Check each date omission. Do not tune
 a replacement. This check uses the same outcomes.
+
+## Attribution check after the 2017 example
+
+[The 2017 audit](https://github.com/DenisSergeevitch/whales2human/pull/3358)
+found a key extreme during B's buzz. Here the latest flag and fraction
+both beat B alone on the same four 2019 dates already scored above.
+If those gains depend on B starting a buzz around the turn, replacing
+just those turn forecasts with B alone should erase the gains. Check
+both signs separately, keeping all weights, fits and nonturns fixed.
+This is an exploratory attribution of losses using future labels.
+Never feed these starts into a predictor.
+
+Use repaired black trials. Take the first furthest plotted vertex
+used for the retreat. Require B's panel to span 30 s on either side.
+Flag any B start in [-15,15) seconds around that vertex, using the
+final travel gate's duration on either side. Record the nearest lag,
+A flag and row. Compare all 60 common whole-second rotations of plotted
+starts inside each [-30,30) window, keeping local counts and circular
+spacings fixed. Report counts and remaining savings, date omissions,
+and repeat with the graph shifted by three seconds either way.
+Uncovered turns stay unchanged and count separately. A plotted start
+is evidence of concurrent activity only. We cannot establish duration
+from the start or rule out an earlier ongoing train.
