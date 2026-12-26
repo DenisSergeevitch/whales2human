@@ -408,6 +408,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-25 | @eugeneasib · [#3054](https://github.com/DenisSergeevitch/whales2human/pull/3054) | [T-3054 · Can new wearer clocks supply anchors for a second tag on a labelled coda?](theories/failed/wearer-clock-anchors.md) | [S19A](#s19a-retagged-deployment), [S429C](#s429c-click-times-of-tagged-sperm-whales), [S06](#s06-depth-and-posture) · S19A starts, intervals, REC and Focal on sw061b and sw090a/b, S429C times for all six tags on those dates, T-1632 bounds and the corrected T-2858 camera shifts. No audio. |
 | 2026-12-23 | @alex-karo · [#2230](https://github.com/DenisSergeevitch/whales2human/pull/2230) | T-2230 · [Pace after a detection gap](theories/failed/restart-pace.md) | Reuse [S429C](#s429c-click-times-of-tagged-sperm-whales) from Tiago A. Marques and the Dominica and Azores tag teams. Supplement `f35af43`, `clall.txt`, SHA-256 verified against the ledger. Read sss, tag and z for 12 tags on six [T-775](theories/failed/pace-transfer.md) dates. Use [T-429 offsets](experiments/next_click.py) by @lazarevtill and [PR 1953 release estimates](https://github.com/DenisSergeevitch/whales2human/pull/1953) by @boris-timofeenko for the forecast and review checks. No separate licence identified. Local analysis only. No source rows included. |
 | 2026-12-22 | @meowfield · [#1425](https://github.com/DenisSergeevitch/whales2human/pull/1425) | [T-1425 Open data scout + DCLDE 2015 click-pace coupling](theories/current/dclde15-pace-coupling.md) | New [SDCLDE15](#sdclde15-dclde-2015-california-harps) (Scripps Institution of Oceanography / NOAA NCEI, `doi:10.25921/shcg-1p67`, public GCS `noaa-passive-bioacoustic/dclde/2015/`). Six annotation CSVs (`SOCAL-E`/`R`, `CINMS-B`/`C`, `DCPP-C`), 8 `DEV` and 14 `EVAL` `.x.flac` recordings streamed one at a time (`< 500 MB` peak disk, deleted immediately after click extraction), all 28 full 64-character SHA-256s in [dclde15-pace-coupling-archives.sha256](experiments/dclde15-pace-coupling-archives.sha256). Derived 10-s bin tables only ([dclde15-pace-coupling-bins.tsv](experiments/dclde15-pace-coupling-bins.tsv), [dclde15-pace-coupling-rows.tsv](experiments/dclde15-pace-coupling-rows.tsv), and post-hoc line-32 corrected-interval rows [dclde15-pace-coupling-posthoc-l32-rows.tsv](experiments/dclde15-pace-coupling-posthoc-l32-rows.tsv)); no raw audio or mooring coordinates redistributed. Also records systematic open-data screen [S1425D](#s1425d-open-data-scout-screen-2026-12-22) (metadata only; no other datasets downloaded or scored). |
+| 2026-12-26 | @Waland2 · [#3407](https://github.com/DenisSergeevitch/whales2human/pull/3407) | [T-3407 · Click detector training overlap](theories/current/pam-days.md) | Follow [S2072Z](#s2072z-zenodo-tag-inventory) to [S3407P](#s3407p-sperm-whale-pam-labels) and [S3407W](#s3407w-weakdetector-splits). Reconstruct splits, group short pieces by parent and day, check source-only and calendar predictions. Compare dates and recording stems with [S28V](#s28v-caribbean-repertoires) FULL 2019–20, @vsem-azamat's [T-28](experiments/w04-transfer-cases.csv) cases and @meowfield's [T-1425](experiments/dclde15-pace-coupling-files.tsv) table. Count California slots from [SDCLDE15](#sdclde15-dclde-2015-california-harps). |
 | 2026-12-22 | @meowfield · [#1564](https://github.com/DenisSergeevitch/whales2human/pull/1564) | [T-1564 Blind raw-audio W01 test](theories/current/blind-audio-w01.md) | Raw audio only (zero coda CSV or `.xls` read). [S08](#s08-hawaiian-array) NOAA PIFSC HICEAS 2017 (`doi:10.25921/e12p-gj65`): `DCLDE2020_DetectionData.xlsx` metadata plus 78 six-channel 500 kHz FLAC minutes (42 R1, 36 R2; **all 78/78 minutes already appear in `experiments/hawaii-coda-effect-minutes.txt` from [#1415](https://github.com/DenisSergeevitch/whales2human/pull/1415), merged before our first plan commit, with public click times in `hawaii-coda-effect-clicks.txt`;** also 30/78 overlap `beat-clicks.md5` in `T-1171`, 6/78 match `pacific-arrival.sha256`, 1/78 matches `hawaii-pace.sha256`) and derived `S08_DEV` (`far-groups-clicks.csv`, 1 date `2017-07-19` reference from `#1090` `array_codas.py`, forward-backward `sosfiltfilt`, not this PR's detector). [S62R](#s62r-remote-codas) CETI / DSWP / Haifa remote archive: 32 `CETI23-*.WAV` files (18 R1, 14 R2; 32/32 match `paired-opening.sha256`, zero `.xls` read; pilot `CETI22-027.WAV` excluded from holdout). [S04](#s04-may-recordings) Gubnitsky et al. / DSWP / CETI / Haifa: 27 non-duplicate launch mono 60 kHz FLACs (27/27 match `may-audio.sha256`; 2 dates previously in W01 launch spreadsheet; zero `.xls` read). Screening only, excluded before Round-1 freeze: [S09](#s09-whalesonic), [S07](#s07-wham-clips), [S63W](#s63w-watkins-database), [S285P](#s285p-pascal-recordings), [S285A](#s285a-adrift-markers). All 137 archive SHA-256 digests recorded in [blind-audio-w01-archives.sha256](experiments/blind-audio-w01-archives.sha256) and [blind-audio-w01-r2-archives.sha256](experiments/blind-audio-w01-r2-archives.sha256). Derived rapid-opening tables only; no raw audio, `.npy`, `.xlsx`, or annotations redistributed. |
 | 2026-12-25 | @weals-theater · [#3022](https://github.com/DenisSergeevitch/whales2human/pull/3022) | [T-3022](theories/current/within-wearer.md) · Within-wearer activity | Reuse [S19A](#s19a-retagged-deployment) Assayag et al. aab40e2 starts, roles, IDN and pulse intervals, [S01](#s01-dominica-dialogues) Sharma et al. 7228c8e dates and ID links, [S04](#s04-may-recordings) Gubnitsky et al. 27 sheets and [S06](#s06-depth-and-posture) Jacobs et al. via [T-1632](experiments/behaviour-labels/README.md) deployment and phase tables. Same encounters. [Checks and credits](experiments/within-wearer/README.md). |
 | 2026-12-23 | @vikzh · [#1952](https://github.com/DenisSergeevitch/whales2human/pull/1952) | [T-548 Joining when others are calling](theories/current/joining-when-busy.md) | Reuse Assayag et al. [S19A](#s19a-retagged-deployment) tag, start, click and pulse intervals, `Focal`, `REC`, `Whale` and `IDN`, and `codaNUM2018` with `Date` from [S01](#s01-dominica-dialogues) `DominicaCodas.csv`, as in [#548](https://github.com/DenisSergeevitch/whales2human/pull/548). Same checksums and terms. No new source, no new encounter and no source rows published. |
@@ -3098,6 +3099,51 @@ Hugging Face public dataset inventories, 23 December 2026. [Stewards, both pinne
 ## S2067D Dryad tag inventory
 
 Dryad public dataset metadata, 23 December 2026. [Researchers, titles, eight DOI links, pinned version IDs and replay](experiments/paired-plane-archive.md). Metadata only for availability. Link to originals, no recordings copied.
+
+## S3407P Sperm whale PAM labels
+
+**Laia Garrobé Fonollosa, Douglas Gillespie, Lina Stankovic, Vladimir
+Stankovic, Oliver Boisseau, José Maria Brotons, Margalida Cerdà, Michelle
+Dutro, Felicia Vachon, Thomas Webber, Paul J. Wensveen, Hal Whitehead,
+Kirsten Freja Young and Luke Rendell** (2026).
+[Sperm Whale PAM Dataset for Weakly Labelled Classification](https://doi.org/10.5281/zenodo.22879232).
+Zenodo release 22879232, 21 September 2026. README v1.0 dated 1 May.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [S2072Z](#s2072z-zenodo-tag-inventory)
+listed the deposit. [T-3407](theories/current/pam-days.md) uses both
+label CSVs and README. [SHA-256 pins](experiments/pam-days/inputs.sha256).
+Changes include parsing date strings, counting classes, joining views
+and assigning blocks. Derived label and catalogue counts retain CC BY
+4.0 attribution. No sound or source rows included.
+
+Collection and annotation credit follows the deposit. AS came from
+Young and Webber with Greenpeace International, BAL from Brotons and
+Cerdà with Asociación TURSIOPS, CAL from the DCLDE 2015 workshop and
+[Scripps](#sdclde15-dclde-2015-california-harps), CS from Vachon,
+Rendell and Whitehead, ICE from Wensveen and Dutro, and MED from
+Boisseau and Tim Lewis with Marine Conservation Research and the
+International Fund for Animal Welfare. Garrobé Fonollosa, Gillespie,
+L. Stankovic, V. Stankovic and Rendell describe segment selection,
+filtering and splits in [Classifying bioacoustic data without individual
+call annotations](https://doi.org/10.1121/10.0044583), JASA 160 (2026),
+1159–1171. Compare the dataset size in [The More the Merrier](https://doi.org/10.1111/mms.70265),
+Marine Mammal Science 42 (2026), e70265. Article descriptions only.
+
+## S3407W WeakDetector splits
+
+**Laia Garrobé Fonollosa (@laiagf) and collaborators**, [WeakDetector](https://github.com/laiagf/WeakDetector/tree/63e11b491d613bc3564c77f24f67f218d8e0288e)
+(2024–26), revision `63e11b491d613bc3564c77f24f67f218d8e0288e`.
+[MIT software license](https://github.com/laiagf/WeakDetector/blob/63e11b491d613bc3564c77f24f67f218d8e0288e/LICENSE),
+copyright 2024 laiagf. The two duration tables match [S3407P](#s3407p-sperm-whale-pam-labels)
+byte for byte. No separate redistribution grant assumed for other
+inputs. [T-3407](experiments/pam-days/README.md) read the split code,
+loader and configurations as text. It checked two classifier dataset.csv
+files, short_clips.csv and four earlier four-minute tables across the
+[June 2025](https://github.com/laiagf/WeakDetector/commit/ce4b74d3bcc22b310a5973c1f698411572169d23)
+and [April 2026](https://github.com/laiagf/WeakDetector/commit/8ef6e919f982f28742274f3789afdd4495062685)
+edits. [Exact URLs](experiments/pam-days/get_inputs.py) and
+[hashes](experiments/pam-days/inputs.sha256). Only derived statistics
+and regrouping keys. No downloaded code, weights, tensors or audio
+redistributed.
 
 ## S2072Z Zenodo tag inventory
 
@@ -10703,6 +10749,14 @@ Fastloc GPS of 17 whales in July and August of 2011 and 2013. One table of 1,436
 Metadata search only; no separate data license obtained. No article text, source data or software redistributed; no scored opportunity from either source. Both are leads, not proof no public copy exists.
 
 ## SDCLDE15 DCLDE 2015 California HARPs
+
+[T-3407](experiments/pam-days/README.md#california) uses all 13 public
+high-frequency dev and eval annotation CSVs in the detections directory,
+retrieved 26 December 2026, under the credit and terms below.
+[Digests](experiments/pam-days/inputs.sha256) and [retrieval](experiments/pam-days/get_inputs.py).
+The 13 include the six checked by T-1425. Count possible starts by site
+from Pm intervals including suspect dates in a sensitivity run.
+No sound, mooring coordinates or annotation records included.
 
 **Scripps Institution of Oceanography, UC San Diego** (metadata scientists: Simone Baumann-Pickering, Kait Frasier; HARP program: John A. Hildebrand, Sean M. Wiggins; archived and distributed by NOAA National Centers for Environmental Information, Passive Acoustic Data archive), *DCLDE 2015 Datasets*, citation year 2024 (NCEI ISO XML `DCLDE_2015.xml` modified 2025-06-05; DCLDE 2015 workshop sponsored by ONR and Acoustical Society of America). DOI: [10.25921/shcg-1p67](https://doi.org/10.25921/shcg-1p67); [NCEI metadata landing page](https://data.noaa.gov/metaview/page?xml=NOAA/NESDIS/NGDC/MGG/passive_acoustic//iso/xml/DCLDE_2015.xml&view=getDataView); public Google Cloud Storage bucket `noaa-passive-bioacoustic/dclde/2015/`. Terms from `DCLDE_2015.xml` (accessed 2026-12-22): `otherRestrictions` with standard NOAA/NCEI distribution and use liability disclaimers and required attribution (`Scripps Institution of Oceanography 2024. DCLDE 2015 Datasets. NOAA National Centers for Environmental Information. https://doi.org/10.25921/shcg-1p67`); no separate open-content license tag listed.
 
