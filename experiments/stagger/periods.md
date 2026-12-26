@@ -35,3 +35,18 @@ Reported without a vote: development, 12 April 2016, disjoint cases, and where t
 ## What it cannot show
 
 Usual waits come from the same conversations. If the voices always coordinate, that is part of "usual" and hidden here. Cases that share an interval are not independent. Labels are local, and nothing shows hearing.
+
+## Second control, added after the first score
+
+26 December 2026, before this control was computed. The comparison above passed its rule: 78.0% narrowed against 36.9% expected on the later dates, 61.9% against 39.3% in development. We do not trust it yet. It draws the two waits separately. If both voices call at one shared local pace, as [#1604](../duet/README.md) suggested, their waits are alike and PA − PB is small without anybody catching up. Separate draws destroy that likeness.
+
+**Swap the two waits.** Give A the wait of B and B the wait of A. This keeps d, the local pace and the size of PA − PB, and turns only its sign. With a shared pace and no catching up, both orders are equally likely.
+
+- **Fair cases only:** the swapped pair must pass the same window, so PB > d + 0.6 s and PA ≤ 8.6 s. Otherwise A's longer wait is forced by selection, and the case is left out and counted.
+- **Score:** share narrowed as observed minus share narrowed after the swap, averaged within a date, then over dates.
+- **Chance:** each fair case keeps or swaps its waits at random, 9,999 draws, seed 3430, one-sided.
+- **Decision:** catching up stays a lead only if p is at most .05 on the later dates **and** in development, and the score stays above 0 on the later dates without any one date. If not, the first score is put down to a shared pace, or left undecided where the two panels disagree.
+
+We already know that the later dates lean this way (31 narrowed, 12 can never narrow) and development hardly does (112 and 98). Development is therefore the harder half of this rule.
+
+A voice that returns to its own beat after a late start would pass this control too. It would not need to hear anybody.

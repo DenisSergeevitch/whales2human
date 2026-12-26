@@ -4,6 +4,7 @@ Usage: python -I periods.py DATA
 review   recounts the bound proposed by @abarsegov on #3430
 support  prints coverage and power only, never the expected share
 score    runs the comparison frozen in periods.md
+swap     runs the second control added there after the first score
 """
 
 import random
@@ -179,8 +180,38 @@ def score(name, v):
         print(f"  rank of {label}'s wait {mean(dated(u, ranks).values()):.3f}")
 
 
+def swap(name, v):
+    """Exchange the two waits: same pace and difference, other sign."""
+    fair = [c for c in v if c.pb > c.d + WAIT and c.pa <= LAST]
+    if not fair:
+        print(name, "no fair case")
+        return
+    turn = [int(c.narrow) - int(0 < c.pb - c.pa < 2 * c.d) for c in fair]
+    daily = dated(fair, turn)
+    real = mean(daily.values())
+    n = {d: sum(c.day == d for c in fair) for d in daily}
+    w = [x / (len(daily) * n[c.day]) for c, x in zip(fair, turn, strict=True)]
+    rng = random.Random(3430)
+    sims = [sum(x if rng.random() < 0.5 else -x for x in w) for _ in range(DRAWS)]
+    p = (1 + sum(x >= real - 1e-12 for x in sims)) / (1 + DRAWS)
+    left = [c for c in v if c not in fair]
+    print(
+        name,
+        f"fair {len(fair)} of {len(v)}, left out {len(left)} ({sum(c.narrow for c in left)} narrow)",
+        f"| narrower {turn.count(1)} against {turn.count(-1)} after the swap, neither {turn.count(0)}",
+        f"| by date {100 * real:+.1f} p {p:.4f}",
+    )
+    if len(daily) > 1:
+        rest = {
+            d: (sum(daily.values()) - g) / (len(daily) - 1) for d, g in daily.items()
+        }
+        d = min(rest, key=rest.get)
+        print(f"  smallest without one date {100 * rest[d]:+.1f} ({d})")
+    print("  " + ", ".join(f"{d} {n[d]} {100 * g:+.0f}" for d, g in daily.items()))
+
+
 def run(root):
-    for mode in ("review", "support", "score"):
+    for mode in ("review", "support", "score", "swap"):
         print("---", mode)
         main(mode, root)
 
@@ -193,9 +224,9 @@ def main(mode, root):
         for tag, space in [("", False), (" disjoint", True)]:
             v = cases(clips, space)
             if v:
-                {"review": review, "support": support, "score": score}[mode](
-                    name + tag, v
-                )
+                {"review": review, "support": support, "score": score, "swap": swap}[
+                    mode
+                ](name + tag, v)
 
 
 if __name__ == "__main__":
