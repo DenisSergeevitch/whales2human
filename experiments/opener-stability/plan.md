@@ -255,3 +255,24 @@ the first run. For fixed 40 S19A outcomes, in the 45-case refit the
 sign after removing 2 March seems determined by 3147, the sign after
 removing 26 March by 1211 and 3391 together. Test both directions,
 the 2% threshold and linked groups, including all other omissions.
+
+## 26 December 2026 · final exploratory falsifier
+
+The rate-only control on the 40-case training set beat history by at
+least 5.98% and the cue lost to that control by more than 50% after
+dropping 2 March. This motivates an explicitly post hoc upper bound.
+Could even the best convex mixture of the three forecasts rescue the
+comparison against the training fraction? For each panel and world
+allow its own weights, the same across the scored rows of that panel.
+Test all three vertices, all three segment optima and any interior
+stationary optimum of this concave Brier gain. Bound the minimum
+possible loss by a supporting plane. Report the most obstructive
+deletion even for this oracle, and whether one deletion defeats all
+worlds. Check ordinary and linked 40, ordinary 41 and the matching
+all-case refit, with the rate estimated on its own training folds.
+
+To interpret wrong-shape loss, separate its mean prediction from
+variance across possible donors using the quadratic loss identity.
+This tests whether the gap against random mismatches survives
+averaging over those mismatches. No further model selection or
+external testing. These additions are stress tests only.
