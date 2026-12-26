@@ -114,3 +114,54 @@ New encounters with a documented identity for the heard caller and several times
 [#3001](https://github.com/DenisSergeevitch/whales2human/pull/3001) · @SeiOkami with OpenAI Codex · [Plan, replay and results](../../experiments/recheck-wearer-repertoire/README.md)
 
 A wearer can match the intervening form, return to a form it used in at least two of its three earlier calls, or repeat its last form. To distinguish those predictions, the three forms must differ. An independent-code recount recovered all 145 corrected opportunities, but only one qualified for this three-way comparison. The wearer repeated its last form in that case. The data fall short of the planned support across connected groups, so the comparison cannot distinguish copying from repertoire reversion. It leaves the earlier bound for the original test unchanged.
+
+## Holding both click counts fixed
+
+[PR #3390](https://github.com/DenisSergeevitch/whales2human/pull/3390) ·
+@ormeilu with OpenAI Codex · 26 December 2026 ·
+[Frozen plan](../../experiments/type-at-length/plan.md) ·
+[Replay](../../experiments/type-at-length/README.md) ·
+[Coda choice guide](../current/coda-choice-summary.md)
+
+**Every permitted shuffle gives 79 matches once both lengths are fixed.**
+The [corrected study](#corrected-input-and-a-limit-on-copying) asked about
+whole types. Its comparison lets the intervening call H change length.
+Can its 4.29 extra matches tell us whether the returning whale followed a
+particular rhythm among calls of the same length?
+
+Take the same 145 returns X in the [S19A](../../SOURCES.md#s19a-retagged-deployment)
+annotations. At the first marked click of X, guess the type of the preceding
+other call H or repeat the wearer's last type P. H matched 79 times and P
+matched 114 times. Hold each return in place and change which H type goes
+with it. The length of X enters only when we analyse the errors.
+
+| Keep together when moving H labels | Expected matches | Observed minus expected |
+| --- | ---: | ---: |
+| Tag and P type, as in #2709 | 74.7085 | +4.2915 |
+| Also H click count | 79.3889 | −0.3889 |
+| Also X click count | 79 | 0 |
+
+The prediction that half the excess would remain fails arithmetically.
+**The comparison has no power to distinguish rhythms here.** Of 65 groups
+with the same tag, P type and both lengths, 57 had just one type on each
+side. H varied in five groups and X in three. In none did both vary. For
+example, on sw085a after 5R2, four five-click returns were all 5R2. The
+intervening five was 5R1 twice and 5R2 twice. Any rearrangement gives two
+matches. The same constraint holds on every date, including without the
+largest group (54 matches on 89 returns), and within bouts (78 on 143).
+
+For **75 triples of named fives** (1+1+3, 5R1 or 5R2) this also avoids
+calling two different forms a match just because both are labelled
+“other”. Guessing H got 65 right and repeating P got 74. On the ten
+disagreements, nine repeated P and one did neither. On 2 March 2015,
+after 5R1 and an intervening 5R2, the wearer returned with 1+1+3.
+No rearrangement under the same constraints changes the total of 65.
+
+This qualifies what the match count can measure. The original prediction
+loss and [copying limits](#when-the-decision-lasts) concern a different
+question and stand. Counts may themselves be part of a response. Sorting
+on the eventual length can hide such a response. These catalogue labels
+may encode tempo too. There is no estimate here of how often whales copy
+rhythm. Seek continuously recorded, localized exchanges where the same
+wearer after the same call has several possible return types of one length
+and encounters several intervening types of one length in comparable bouts.
