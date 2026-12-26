@@ -1,0 +1,45 @@
+links 2014-4-29 75 (readable 65), 2015-3-31 176 (readable 165), 2015-4-1 60 (readable 55)
+pairs of links at most 60 s apart 2215, of these exactly on a limit (0.5 or 1.5 ms) 135
+planned limits 2 / 6 ms: cases 0 on 0 dates; spacing 0, last readable caller 0; other place last by readable calls 0 (spacing 0), by all linked calls 0 (spacing 0)
+R1 limits 0.5 / 1.5 ms: cases 23 on 3 dates; spacing 17, last readable caller 22; other place last by readable calls 1 (spacing 1), by all linked calls 6 (spacing 6)
+   2014-4-29: cases 1 on 1 dates; spacing 1, last readable caller 1; other place last by readable calls 0 (spacing 0), by all linked calls 0 (spacing 0)
+   2015-3-31: cases 8 on 1 dates; spacing 5, last readable caller 8; other place last by readable calls 0 (spacing 0), by all linked calls 0 (spacing 0)
+   2015-4-1: cases 14 on 1 dates; spacing 11, last readable caller 13; other place last by readable calls 1 (spacing 1), by all linked calls 6 (spacing 6)
+   groups 11; spacing 0.739 (0.464 to 1.000); minus last caller -0.217 (-0.533 to +0.053); without the largest date -3 of 9
+   P1 False P2 False P3 False P4 False P5 False; verdict: UNDECIDED (too few cases)
+   target and own-place call with opposite single wearer labels: 4 cases, spacing right 0; same single label: 14 cases, spacing right 14
+no clock median, 0.5 / 1.5 ms: cases 22 on 3 dates; spacing 16, last readable caller 21; other place last by readable calls 1 (spacing 1), by all linked calls 6 (spacing 6)
+overlapping codas (on either tag), delay difference <= 0.5 / between / >= 1.5 ms
+   2014-4-29: 2 pairs, 0 / 1 / 1
+   2015-3-31: 22 pairs, 18 / 3 / 1
+   2015-4-1: 4 pairs, 2 / 1 / 1
+single wearer labels against the delay sign beyond 0.5 ms: agree / decided, A-only then B-only
+   2014-4-29: 7 / 8, 0 / 0
+   2015-3-31: 21 / 23, 5 / 11
+   2015-4-1: 12 / 13, 14 / 15
+54 settings (0.3/1, 0.5/1.5, 1/3, 2/6 as in sensitivity.py, and 1/4, 3/10 from the plan)
+   same other ownwin otherwin (agreement 0.15) | cases dates | spacing, last readable caller | other place last: spacing
+   0.3 1 15 30 | 25 3 | 17 24 | 1/1
+   0.3 1 30 60 | 36 3 | 23 34 | 1/2
+   0.3 1 60 120 | 52 3 | 31 48 | 1/4
+   0.5 1.5 15 30 | 16 2 | 13 15 | 1/1
+   0.5 1.5 30 60 | 23 3 | 17 22 | 1/1
+   0.5 1.5 60 120 | 42 3 | 25 40 | 2/2
+   1 3 15 30 | 6 1 | 6 5 | 1/1
+   1 3 30 60 | 11 2 | 9 10 | 1/1
+   1 3 60 120 | 12 2 | 10 10 | 2/2
+   1 4 15 30 | 6 1 | 6 5 | 1/1
+   1 4 30 60 | 7 1 | 7 6 | 1/1
+   1 4 60 120 | 9 1 | 9 7 | 2/2
+   2 6 15 30 | 0 0 | 0 0 | 0/0
+   2 6 30 60 | 0 0 | 0 0 | 0/0
+   2 6 60 120 | 6 1 | 6 6 | 0/0
+   3 10 15 30 | 0 0 | 0 0 | 0/0
+   3 10 30 60 | 0 0 | 0 0 | 0/0
+   3 10 60 120 | 0 0 | 0 0 | 0/0
+   settings with cases 39; spacing ahead in 12, equal in 6, last caller ahead in 21; other place last by readable calls at most 5
+added after the second review: stages from readable targets to scored cases, exact limits
+   readable 285: no other-place call 161, no own-place call 25, neither 34, both 65 on 3 dates, of these too alike 42, scored 23
+   singly labelled links at most 60 s apart, place class same / between / other
+   equal labels: 2014-4-29 100 / 12 / 2; 2015-3-31 135 / 75 / 56; 2015-4-1 114 / 39 / 88; all 349 / 126 / 146
+   opposite labels: 2014-4-29 1 / 37 / 8; 2015-3-31 5 / 1 / 3; 2015-4-1 43 / 25 / 149; all 49 / 63 / 160
