@@ -1,0 +1,32 @@
+836 whales; misfit: middle half -0.7 to 0.5, 95% below 1.9
+ whale        recording  depth  range  misfit
+     3 20200615T183956Z  905.4 1255.8     2.7
+     8 20200706T055956Z  899.4 2683.1     4.5
+     1 20200113T173956Z  879.5 2535.8     3.0
+     6 20200503T153956Z  870.5 2230.0     3.6
+     3 20200415T041956Z  867.3  422.0    -0.4
+     9 20200503T155956Z  856.2  840.0     1.5
+     4 20200113T175956Z  851.7 1418.7     2.2
+     2 20200607T071956Z  846.5 1553.4     1.8
+     0 20200113T181958Z  838.3  652.6     2.5
+     0 20200615T181956Z  835.6  640.3     0.7
+     3 20200415T035958Z  830.4  875.4    -0.2
+     2 20200113T181958Z  818.4  838.3     3.0
+    11 20200503T163956Z  802.5 2042.1     2.2
+middle misfit by depth: 0 to 200 m -0.3 (128 whales) | 200 to 400 m -0.1 (377 whales) | 400 to 600 m -0.2 (219 whales) | 600 to 800 m +0.2 (99 whales) | 800 to 868 m +1.8 (9 whales) | 868 to 2000 m +3.3 (4 whales)
+tables/mis3, echo height within 3 degrees: 820 whales, 10 beyond 800 m, 1 beyond 868 m
+all, depth, same minute                                            +0.439 (+0.266, +0.660) widened x1.69 (+0.147, +0.813) | 4226 on 24 days, worth 6.8, 1 below 0, largest ble20200706 23% 
+all, depth, range removed                                          +0.235 (+0.082, +0.507) widened x1.69 (-0.024, +0.696) | 4226 on 24 days, worth 6.8, 4 below 0, largest ble20200706 23% 
+all, depth, matched                                                +0.435 (+0.258, +0.657) widened x1.67 (+0.139, +0.805) | 4178 on 24 days, worth 6.7, 2 below 0, largest ble20200706 23% 
+all, depth, strangers                                              +0.304 (+0.185, +0.512) widened x1.67 (+0.105, +0.651) | 4178 on 24 days, worth 6.7, 1 below 0, largest ble20200706 23% 
+all, depth, less                                                   +0.131 (-0.088, +0.334) widened x1.67 (-0.235, +0.470) | 4178 on 24 days, worth 6.7, 10 below 0, largest ble20200706 23% 
+without the 4 deeper than 868 m, depth, same minute                +0.422 (+0.247, +0.644) widened x1.69 (+0.125, +0.797) | 4195 on 24 days, worth 6.8, 1 below 0, largest ble20200706 23% 
+without the 4 deeper than 868 m, depth, range removed              +0.228 (+0.077, +0.498) widened x1.69 (-0.028, +0.685) | 4195 on 24 days, worth 6.8, 4 below 0, largest ble20200706 23% 
+without the 4 deeper than 868 m, depth, matched                    +0.419 (+0.242, +0.641) widened x1.67 (+0.125, +0.789) | 4147 on 24 days, worth 6.8, 2 below 0, largest ble20200706 23% 
+without the 4 deeper than 868 m, depth, strangers                  +0.305 (+0.186, +0.511) widened x1.67 (+0.107, +0.648) | 4147 on 24 days, worth 6.8, 1 below 0, largest ble20200706 23% 
+without the 4 deeper than 868 m, depth, less                       +0.114 (-0.103, +0.323) widened x1.67 (-0.246, +0.463) | 4147 on 24 days, worth 6.8, 10 below 0, largest ble20200706 23% 
+without the 13 deeper than 800 m, depth, same minute               +0.375 (+0.210, +0.552) widened x1.70 (+0.095, +0.676) | 4127 on 24 days, worth 6.7, 2 below 0, largest ble20200706 23% 
+without the 13 deeper than 800 m, depth, range removed             +0.216 (+0.071, +0.479) widened x1.70 (-0.029, +0.662) | 4127 on 24 days, worth 6.7, 4 below 0, largest ble20200706 23% 
+without the 13 deeper than 800 m, depth, matched                   +0.374 (+0.208, +0.551) widened x1.70 (+0.092, +0.674) | 4086 on 24 days, worth 6.7, 2 below 0, largest ble20200706 23% 
+without the 13 deeper than 800 m, depth, strangers                 +0.298 (+0.180, +0.502) widened x1.70 (+0.097, +0.644) | 4086 on 24 days, worth 6.7, 1 below 0, largest ble20200706 23% 
+without the 13 deeper than 800 m, depth, less                      +0.075 (-0.143, +0.255) widened x1.70 (-0.295, +0.380) | 4086 on 24 days, worth 6.7, 11 below 0, largest ble20200706 23% 

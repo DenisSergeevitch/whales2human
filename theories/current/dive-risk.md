@@ -143,3 +143,5 @@ and averaged equally over return periods within each tag. The three-outcome
 gain fell by 38%, short of its planned 50% reduction, and one period supplied
 most of the tick-weighted gain. It refitted the forward recipe without
 133b pressure. The full-archive scores above still describe T-2863.
+
+[T01, #3188](../../experiments/recheck-surface-run-coda/README.md) held the same subset ticks fixed and checked each recent local coda against the start of the current uninterrupted shallow run. Seven of nine crossing ticks had a wholly current coda and two were unresolved. With the unresolved cases allowed, no crossing period lost support.
