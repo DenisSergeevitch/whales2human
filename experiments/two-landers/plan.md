@@ -6,7 +6,7 @@ By @abarsegov with a Claude Code agent. Written on 26 December 2026 at 18:01 UTC
 
 All our distances to whales come from echoes off the sea floor, one lander at a time. Who is near whom, who swims towards whom and who shares a depth rests on them. From 28 October to 16 November 2019 two landers, AMAR384 and AMAR705, stood close together at Blake Escarpment and heard the same whales. **Is a whale as far away as the echo says?**
 
-That both landers give the same distance is known ([one lander moved](../adeon/lander-moved.md)) and does not answer it: both use the same formula, so both could be wrong by the same share.
+That both landers give the same distance is known ([one lander moved](https://github.com/abarsegov/whales2human/blob/claude/lander-moved/experiments/adeon/lander-moved.md)) and does not answer it: both use the same formula, so both could be wrong by the same share.
 
 ## Idea
 

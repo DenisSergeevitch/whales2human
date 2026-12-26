@@ -12,7 +12,7 @@ Nearly all we know about who hunts near whom at Blake Escarpment rests on distan
 
 - **The way between the landers comes from arrival times.** A click from the east reaches one lander first, a click from the west the other. Over 235 whales on all sides the difference gives the way in metres, without any echo
 - **The distance of a whale comes from two bearings.** Two landers see a near whale in different directions and a far one in nearly the same, as two eyes do
-- That both landers give the same distance [was known](../experiments/adeon/lander-moved.md). It proves little, since both use the same formula
+- That both landers give the same distance [was known](https://github.com/abarsegov/whales2human/blob/claude/lander-moved/experiments/adeon/lander-moved.md). It proves little, since both use the same formula
 
 ## What came out
 
@@ -58,9 +58,9 @@ No part says "wrong". Far whales by themselves cannot decide, since the landers 
 
 ## The lander that tilted
 
-AMAR384 leaned over by 8 degrees on 5 November ([one lander moved](../experiments/adeon/lander-moved.md)). Two things follow from this test, both found after the score:
+AMAR384 leaned over by 8 degrees on 5 November ([one lander moved](https://github.com/abarsegov/whales2human/blob/claude/lander-moved/experiments/adeon/lander-moved.md)). Two things follow from this test, both found after the score:
 
-- **It hardly turned.** Bearings from it change by 13 degrees that day, and the lean alone explains 5 to 12 of them. (The output says 87. The other 75 are the jump of a program that counted bearings from another axis, [corrected](../experiments/adeon/lander-moved.md) in [#2968](https://github.com/DenisSergeevitch/whales2human/pull/2968).)
+- **It hardly turned.** Bearings from it change by 13 degrees that day, and the lean alone explains 5 to 12 of them. (The output says 87. The other 75 are the jump of a program that counted bearings from another axis, [corrected](https://github.com/abarsegov/whales2human/blob/claude/lander-moved/experiments/adeon/lander-moved.md) in [#2968](https://github.com/DenisSergeevitch/whales2human/pull/2968).)
 - **It may have been dragged.** From that day on it seems to lie 43 m from where it lay (26 to 75, recordings drawn again, not widened, [output](../experiments/two-landers/after.txt)). 47 whales carry this. It could be why the minutes of 5 November fit no common way between the landers in the work of @eugeneasib
 
 ## What it does not show
