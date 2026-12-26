@@ -42,26 +42,42 @@ response. The cap concerns the analytic benchmark only. Apply the
 Tested locally with Python 3.12.14, NumPy 2.3.5, SciPy 1.16.3, xlrd 2.0.2,
 Apple Clang 17 with C++17 and unsigned 128-bit integers, and the
 [Lean 4.33.1 release](https://github.com/leanprover/lean4/releases/tag/v4.33.1)
-at `819816b2e0a3`, using `Std`. The Python drivers run without writing
-into the source tree. Choose a new output directory. The only compiled
-programs are the three short C++ files here, compiled into a temporary
-directory, and the four Lean modules in another temporary directory.
-There are no network calls. Run from the repository root.
+at `819816b2e0a3`, using `Std`. The three short C++ files and the four
+Lean modules compile in temporary directories. There are no network calls.
+
+Run from the repository root. Set `DATA` to the external data root
+and `LEAN_BIN` to the directory containing Lean 4.33.1 and leanchecker.
+The example creates a fresh directory beside the checkout and uses its
+`results` subdirectory for both the replay and checksum verification.
+If the checkout's parent is read-only, replace the `parent` assignment
+with an absolute path to a writable directory outside the checkout.
+Leave `results` for the replay to create. The last line prints its path.
 
 ```sh
-study=experiments/choice-information
-sdk=/path/to/lean-4.33.1/bin
-python3 -IB -m unittest discover -s "$study" -p 'test_controls.py'
-python3 -IB "$study/test_controls.py" "$sdk"
-python3 -IB "$study/replay.py" run --data /path/to/data --lean-bin "$sdk" --fresh
-(cd run && shasum -a 256 -c SHA256SUMS)
+(
+  set -eu
+  study=experiments/choice-information
+  parent=$(dirname "$(pwd -P)")
+  work=$(mktemp -d "$parent/choice-information.XXXXXXXX")
+  export TMPDIR="$work"
+  out="$work/results"
+  python3 -ISB "$study/gate.py" 366
+  python3 -IB -m unittest discover -s "$study" -p 'test_controls.py'
+  python3 -IB "$study/test_controls.py" "$LEAN_BIN"
+  python3 -IB "$study/replay.py" "$out" --data "$DATA" --lean-bin "$LEAN_BIN" --fresh
+  cd "$out"
+  shasum -a 256 -c SHA256SUMS
+  printf 'Verified results in %s\n' "$out"
+)
 ```
 
 For the synthetic tests and mathematical certificates alone no source
-tables or xlrd are needed. Omit `--data`. Omit `--fresh` to skip only
-the extra kernel replay of the standard library. Omit both Lean options
-to run just the numerical checks. Do not use Python optimization flags
-that suppress assertions. The reference [tests](test_controls.py)
+tables or xlrd are needed. Omit `--data "$DATA"` to skip the inventory.
+Omit `--fresh` to skip only the extra kernel replay of the standard
+library. To run without Lean, skip the line that passes `"$LEAN_BIN"`
+to `test_controls.py` and omit `--lean-bin "$LEAN_BIN" --fresh` from
+the replay. Avoid Python optimization flags that suppress assertions.
+The reference [tests](test_controls.py)
 include endpoint equality, duplicate targets, a later donor, a busy
 interval, randomized thresholds, deliberate corruption of a Lean
 inequality and a numerical witness. Review cases distinguish a uniform
