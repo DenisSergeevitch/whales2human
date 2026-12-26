@@ -50761,6 +50761,29 @@ losses. None marks an unavailable later comparison. The 11 drop lines
 give block start in epoch seconds, number removed, refitted gain and
 affected B rows. See the [plan](paired-lull-plan.md).
 
+### Paired lulls after the plot audit
+
+[Repair plan](lull-repair-plan.md) · [Results](../theories/failed/paired-lull.md)
+
+Continue with the environment and original data.Rdata above.
+Save the separate [S300F Appendix B](../SOURCES.md#s300f-norwegian-depth-plots)
+as PLOTS.pdf in the same external folder. No manual adjustments.
+
+~~~sh
+"$P" -m pip install PyMuPDF==2.3
+"$P" -I experiments/buzz-marks/plots.py read "$D/PLOTS.pdf" "$D/pages.npz"
+"$P" -I experiments/lull_repair.py "$D/data.Rdata" "$D/pages.npz" --details --blocks
+~~~
+
+Expect 78 panels, 10,190 circles and 140 / 117 restored marks.
+Membership lines show experiment, common rows, removed, added and
+changes to cue, outcome and features among common rows. Training
+and test labels identify the two sources of cases. Added lines
+give experiment, count and mean baseline minus updated error for
+new test rows. Expect 451 published, 500 filled and 451 dropped
+forecasts. Gains with only training or only test repaired are
++.001663 and −.000710. Both repaired give −.000494.
+
 ## Buzz bin comparison
 
 [T-181](../theories/current/buzz-bin.md) uses
