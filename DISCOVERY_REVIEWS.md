@@ -5396,3 +5396,5 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-25 · [#2754](https://github.com/DenisSergeevitch/whales2human/pull/2754) · No discovery changed and the progress bar is unchanged. [Do singing fin whales time their notes to each other?](theories/failed/fin-duet.md): the planned test is undecided (the next note moves by up to 0.124 s, p .001, where 0.15 s was needed), and the cause of this small link is unknown. Another species, and nothing about sperm whales follows.
 
+
+2026-12-26 · @khakhulin · [#3333](https://github.com/DenisSergeevitch/whales2human/pull/3333) · No discovery changed. [T-3333](theories/failed/pace-coverage.md) finds a limit on the [T-2930](theories/failed/forward-pace.md) missing-outcome rule even with perfect forecasts. The same recordings supply no independent listener test. The earlier [pace comparison](discoveries/own-pace.md) and progress bar stand.

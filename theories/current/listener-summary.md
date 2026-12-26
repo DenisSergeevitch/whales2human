@@ -39,6 +39,8 @@ On the reused T-2911 click records, the retrospective hunt-start flag gave 16 hi
 
 **Follow-up across recordings, 25 December.** [T-2310](../../discoveries/own-pace.md) compared earlier histories for tracks heard again. Starting with two tracks instead, [T-2930](../failed/forward-pace.md) could check the next pace in only 165 of 386 cases. Giving the other track a fifth of the forecast lost per check and gained per date. Neither interval excludes zero.
 
+**26 December.** [T-3333](../failed/pace-coverage.md) found that even perfect forecasts on all 165 checks could not outweigh the worst case for the 221 gaps. A second reading supplied four candidate checks. Both new wins came from one follow-up file. The test leaves open a small contribution from another whale.
+
 
 ## How much a "no" is worth
 

@@ -56,6 +56,7 @@ That last page says it does not show that the effects are absent. A later note o
 | Where and how the effect is planted | Planted in the raw times, a 3% effect came back as 1.9% with exact positions and 0.4% with a range error of 15% ([T-1255](../failed/neighbour-clicks.md)). A check of the tag frame found a sudden 20° step in 380/384 inserted copies, and the same rotation spread over four seconds in 1/384 ([T-904](frame-qc.md)). A planted 5 ms avoidance was supported in 5% of 20 trials ([T-451](click-avoidance.md)). |
 | Planting case by case | One series withdrew its power claims because outcomes that share one later onset were planted as independent, for example [T-254](../failed/fast-invites.md). A later page held the list of cues fixed, and the planted answers of all nine timing tests gave impossible combinations in 1,000 of 1,000 draws each. It leaves the 16/20 above in place as a conditional reading ([T-2720](reply-witness.md)). |
 | A bound from the histories alone | One proposed test could reach at most 38.8% power against the one adjustment it named. The bound was worked out after an earlier forecast failed ([phase clock](phase-clock.md)). |
+| A requirement that even perfect results cannot meet | In [T-3333](../failed/pace-coverage.md) measured cases carried 41% of the distance between two pace forecasts. A positive lower bound under arbitrary missing outcomes required over half. Even granting 14 more matches only raised that share to 45%. |
 
 ## What is one observation?
 
