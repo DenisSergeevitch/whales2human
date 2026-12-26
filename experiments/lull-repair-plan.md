@@ -48,3 +48,15 @@ the minute joins, nearest neighbours and rotations.
 Run plots.py read as for #2964, then
 python -I experiments/lull_repair.py S160W PAGES.npz --details --blocks
 from the repository root. Inputs and arrays stay outside the tree.
+
+## Sensitivity after the two overview clocks
+
+In [#3355](https://github.com/DenisSergeevitch/whales2human/pull/3355)
+we compared #3271's 141/116 split with #2964's 140/117. The event
+release supported every #2964 addition to these two tags. An exploratory
+independent replay already showed that interchanging S160W rows 5379
+and 14429 as on the SVG overview leaves 257 additions but changes the
+gain from −.000494 to +.000067. Check the two rows separately and
+together, with the frozen forecast, training and test changes, full
+comparison and no threshold changes. A sign change alone cannot
+establish a useful warning. Preserve the original and corrected scores.
