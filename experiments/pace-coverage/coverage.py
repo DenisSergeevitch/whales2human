@@ -295,6 +295,125 @@ def freeze():
                                     for s, v in group_by(gaps, lambda c: c.status).items()})
 
 
+def pace(c):
+    if c.old:
+        return c.old.log
+    if c.guard == 'added':
+        return math.log(float(c.target.interval))
+    return None
+
+
+def control(cases):
+    covered = [c for c in cases if c.old and c.i.name in SECOND]
+    unique = [c for c in covered if c.target]
+    same = [c for c in unique if c.target.t == c.old_time]
+
+    def close(group):
+        return sum(abs(float(c.target.interval)/math.exp(c.old.log)-1) <= .02 for c in group)
+
+    return dict(covered=len(covered), stage=Counter(c.stage for c in covered), unique=len(unique),
+                close=close(unique), same_file=len(same), same_file_close=close(same))
+
+
+def score(cases):
+    losses = [c.losses(pace(c)) for c in cases]
+    donor = [v for v in losses if v[4] is not None]
+    gains = [v[0] - v[1] for v in losses]
+    days = group_by(cases, lambda c: c.day)
+    date_means = [tracks.mean(c.gain(pace(c)) for c in part) for part in days.values()]
+    return dict(n=len(cases), dates=len(days), weeks=len({c.i.week for c in cases}),
+                issue_files=len({(c.i.name, c.i.t) for c in cases}),
+                target_files=len({(c.i.name, c.old_time if c.old else c.target.t) for c in cases}),
+                equal_measured_date=tracks.mean(date_means),
+                wins=sum(g > 1e-10 for g in gains), misses=sum(g < -1e-10 for g in gains),
+                ties=sum(abs(g) <= 1e-10 for g in gains), gain=tracks.mean(gains),
+                H_Q_B_late=[tracks.mean(v[j] for v in losses) for j in range(4)],
+                donor_n=len(donor), H_Q_displaced=[tracks.mean(v[j] for v in donor)
+                                                   for j in (0, 1, 4)])
+
+
+def outcomes(cases):
+    old = [c for c in cases if c.old]
+    added = extras(cases, 'guarded')
+    return dict(positive_control=control(cases), original=score(old), additions=score(added),
+                combined=score(old + added),
+                later_entrance=score([c for c in old + added if c.i.name in ('2023', '2024')]))
+
+
+def limits_and_bounds(cases):
+    # Actual completion intervals are separate from the perfect-score calculation.
+    row = gate(cases)
+    for mode in ('guarded', 'generous'):
+        candidate = gate(cases, mode)
+        for k in ('extra', 'extra_L', 'perfect', 'fixed'):
+            row[mode + '_' + k] = candidate[k]
+    for name, mode in [('old', 'original'), ('supp', 'guarded')]:
+        added = extras(cases, mode)
+        g = row['observed'] + math.fsum(c.gain(pace(c)) for c in added)
+        gap = row['missing_L'] - math.fsum(c.L for c in added)
+        row[name + '_sum'] = g
+        row[name + '_mean'] = g/(row['checked'] + len(added)) if row['checked'] or added else None
+        row[name + '_lo'] = (g-gap)/len(cases)
+        row[name + '_hi'] = (g+gap)/len(cases)
+    return row
+
+
+def issue_row(c):
+    y = pace(c)
+    return dict(deployment=c.i.name, date=c.day, week=c.i.week, B=c.i.b.line, A=c.i.a.line,
+                parent=c.status, original_line=c.old.line if c.old else None,
+                second=c.stage, second_line=c.target.line if c.target else None, guard=c.guard,
+                L=c.L, gain=c.gain(y) if y is not None else None)
+
+
+def breakdown(cases):
+    for unit, key in [('date', lambda c: c.day), ('week', lambda c: c.i.week),
+                      ('deployment', lambda c: c.i.name)]:
+        groups = group_by(cases, key)
+        if unit == 'deployment':
+            for site in tracks.FILES:
+                groups.setdefault(site, [])
+        for value, part in sorted(groups.items()):
+            if part:
+                yield dict(unit=unit, group=value, **limits_and_bounds(part))
+            if unit != 'date':
+                others = [c for c in cases if key(c) != value]
+                yield dict(unit='omit_' + unit, group=value, **limits_and_bounds(others))
+
+
+def csv_out(path, rows):
+    data = list(rows)
+    with path.open('w', newline='') as stream:
+        writer = csv.DictWriter(stream, list(data[0]), lineterminator='\n')
+        writer.writeheader()
+        for row in data:
+            writer.writerow({k: f'{v:.9f}' if isinstance(v, float) else v for k, v in row.items()})
+
+
+def rounded(x):
+    if isinstance(x, dict):
+        return {k: rounded(v) for k, v in x.items()}
+    if isinstance(x, list):
+        return [rounded(v) for v in x]
+    return round(x, 9) if isinstance(x, float) else x
+
+
+def run(arg):
+    if not __debug__:
+        raise RuntimeError('Run with assertions enabled')
+    cases, result = freeze()
+    if arg == '--ceilings':
+        print(json.dumps(result, sort_keys=True, indent=2))
+        return
+    out = Path(arg)
+    out.mkdir()
+    result.update(outcomes(cases), totals=limits_and_bounds(cases))
+    (out/'summary.json').write_text(json.dumps(rounded(result), sort_keys=True, indent=2) + '\n')
+    csv_out(out/'cases.csv', map(issue_row, cases))
+    csv_out(out/'groups.csv', breakdown(cases))
+
+
 if __name__ == '__main__':
-    if sys.argv[1:] == ['--ceilings']:
-        print(json.dumps(freeze()[1], sort_keys=True, indent=2))
+    if len(sys.argv) != 2:
+        raise SystemExit('usage: python3 -IB coverage.py OUT | --ceilings')
+    run(sys.argv[1])
