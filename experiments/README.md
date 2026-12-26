@@ -19,7 +19,7 @@ python -I experiments/recheck-dorsal-photo-order/check.py PHOTOS.xlsx
 
 Both commands report 605 joint dives, 205 dorsal clusters, five frozen dorsal opportunities, one in-horizon joint dive and zero paired scores.
 
-[T-3398 · Simulated track joins](../theories/failed/id-rejoin.md#replay) · [Plan](id-rejoin-plan.md) · [Timing](id-centre-rejoin.md) · [Assignment](id-masterpeak-rejoin.md) · [Missing sources](id-bandcopy-rejoin.md) · [Precision](id-bandnull-rejoin.md)
+[T-3398 · Simulated track joins](../theories/failed/id-rejoin.md#replay) · [Plan](id-rejoin-plan.md) · [Timing](id-centre-rejoin.md) · [Assignment](id-masterpeak-rejoin.md) · [Missing sources](id-bandcopy-rejoin.md) · [Precision](id-bandnull-rejoin.md) · [Shared errors](id-rejoin-coverage.md)
 
 [T-3398 · Turnover](id-centre-rejointurn.md) · [Equal volume](id-bandcopy-rejoinquota.md) · [Partial assignment](id-masterpeak-rejoinpartial.md) · [Midpoint](id-bandnull-rejoinmid.md)
 

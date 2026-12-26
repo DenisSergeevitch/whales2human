@@ -17,6 +17,20 @@ The [clean gain](../../experiments/id-centre-rejoin.md) held in all four runs. T
 
 [Joint assignment](../../experiments/id-masterpeak-rejoin.md) reduced clean endpoint errors from 13 to six but could not improve the perfect linear score. In a separate [missing continuation test](../../experiments/id-bandcopy-rejoin.md), early fragments searched the entire late series. Reciprocal choice already rejected all 465 removed partners because every remaining column preferred its own row. A threshold trained on run 0 lost 18 intact links without reducing false links further. This deletion cannot simulate a new source entering while another leaves.
 
+## Equal coverage on the original intact fragments
+
+In response to [@mussolene's review](https://github.com/DenisSergeevitch/whales2human/pull/3398#issuecomment-8093150638), we returned to the original 620 late queries at 1 ms. Both methods could refuse low-margin decisions. The prediction that linear extrapolation would make fewer errors failed.
+
+| Decisions issued by each | Last delay wrong | Linear wrong | Shared queries | Both wrong |
+|---|---:|---:|---:|---:|
+| 496 highest margins | 24 | 30 | 447 | 12 |
+| 594 highest margins | 67 | 75 | 569 | 40 |
+| Same 594 queries accepted by last delay | 67 | 79 | 594 | 42 |
+
+On those same 594 fragments the last delay alone was wrong 25 times and linear alone 37 times. On the other 26 the last delay abstained and linear was wrong nine times. Using integer ticks for the endpoint distances gave 46 versus 61 errors on the same 557 queries, with 34 shared errors. At 496 calls the integer endpoint ranking permits 15–46 errors depending on boundary ties. That comparison cannot establish an ordering.
+
+[Coverage plan, tie bounds and run counts](../../experiments/id-rejoin-coverage.md)
+
 ## When one source replaces another
 
 In the [turnover test](../../experiments/id-centre-rejointurn.md) each of 93 held scenes supplies five versions. In turn each of the five sources leaves and the same new source enters. These 465 versions are dependent. We fitted the 95th percentile of true matching costs separately for each timing grid on run 0, then searched from early to late fragments in runs 1–3. With exact times, mutual choice falsely linked 57 departing sources. Adding the cutoff removed all 57 errors and lost 72 correct links to surviving sources.
@@ -45,6 +59,7 @@ python3 -IB experiments/id-centre-rejointurn.py
 python3 -IB experiments/id-bandcopy-rejoinquota.py
 python3 -IB experiments/id-masterpeak-rejoinpartial.py
 python3 -IB experiments/id-bandnull-rejoinmid.py
+python3 -IB experiments/id-rejoin-coverage.py
 git diff --exit-code -- experiments
 ```
 
