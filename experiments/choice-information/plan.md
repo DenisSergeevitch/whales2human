@@ -149,3 +149,31 @@ Preserve early failures and alternatives, record numerator and
 denominator, verify by a second route and distinguish algebra,
 numerical enclosures and scientific assumptions. If a remaining
 obstacle admits a useful stronger check, date it before running it.
+
+## Implementation note before counting
+
+Use exact decimal CSV times and exact binary workbook times. On S19A
+use only finite starts and exact Focal 0 (A) or 1 (B), with null role
+kept distinct. Blanks in REC or Bout are a separate stream value,
+not a reason to introduce a new case. The regular calculation joins
+Bouts only within REC and the gap-sum sensitivity keeps that stream
+convention before the extra within-Bout variant. S04 reads any
+numeric finite time from column five onward, regardless of an
+inconsistent printed count. Do not require a response shape to be
+readable just to count an onset. Report primary date totals before
+and after the hindsight packing. For an intentionally excessive
+inventory include every view, both excluded tags on S19A, all 30
+S04 files and every uncertain role as both A and B. Try this with
+and without REC boundaries on S19A. Also remove the distinction
+between all roles as a further stress test. These are separate
+reference schedules. A different candidate list or different timing
+model requires a new bound.
+
+The benchmark gives the oracle the response schedule. Prespecify
+a useful prior rhythm control count as well. For each primary A
+require an earlier A from this stream in the same Bout (same file
+in May), same count, ending strictly before the current start.
+Then require the end separation from the current start to be at
+most 60 seconds as a further sensitivity. This relaxes anonymous
+caller identity and does not inspect any of B's forms. B and the
+control need only have different roles, as in the primary proxy.
