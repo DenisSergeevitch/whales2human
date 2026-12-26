@@ -1,0 +1,37 @@
+# Would two voices that keep their own rhythm come closer as often?
+
+26 December 2026, @ERuban with My Hermes. Written after the scores of this folder and after the [review by @abarsegov](https://github.com/DenisSergeevitch/whales2human/pull/3430#issuecomment-8096653892), before the expected share below was computed. **Exploratory.** It cannot change the failed verdict of [plan.md](plan.md).
+
+## The question
+
+The review points out that the next gap depends on two waits. If A starts again after PA and B after PB, the next gap is |d − (PA − PB)|. It is narrower exactly when 0 < PA − PB < 2d. So "31 of 44 narrowed" says that B usually came back a little sooner than A.
+
+Two explanations are left:
+
+- **Catching up.** After a staggered start B hurries, or A waits, more than they usually do.
+- **Usual rhythm.** Both wait as they always do. The case rules help: A may return only later than 0.6 s after B's start, so its wait is longer by selection.
+
+The review holds the two observed waits fixed. It cannot say whether those waits were unusual. That is tested here.
+
+## Rules
+
+- **Cases:** the complete pairs of `stagger.py`, unchanged: d in (0.5, 1.5] s, both voices return in (0.6, 8.6] s after B's start.
+- **Usual waits:** all start-to-next-start intervals of the same label in the same excerpt, without the interval that begins at the case itself. They must pass the same window: (d + 0.6, d + 8.6] s for A and (0.6, 8.6] s for B. The next start is that of the same label, whatever others do between.
+- **Support:** at least three usual waits for each voice. Otherwise the case is left out and counted.
+- **Expected share:** of all combinations of one usual wait of A and one of B, the part with 0 < PA − PB < 2d.
+- **Score:** share of narrowed cases minus expected share, averaged within a date, then over dates.
+- **Chance:** 9,999 draws in which each case narrows with its expected share, seed 3430, one-sided. The range comes from drawing dates again, seed 1604.
+
+## Decision, on the six later dates
+
+- **Catching up is a lead** if the excess is at least 10 points, p is at most .05, it stays above 0 without any one date, and it is above 0 on the development dates.
+- **Usual rhythm is enough** if the upper end of the range is below 10 points.
+- Otherwise **undecided**.
+
+**What this can detect.** Coverage and power were counted before the expected share was seen. 38 of 44 later cases and 206 of 221 development cases have enough usual waits. An excess of 10 points on the later dates would reach p .05 in only 23% of draws, 20 points in 57%. In development it is 52% and 97%. A miss on the later dates alone says little, so development is reported beside it.
+
+Reported without a vote: development, 12 April 2016, disjoint cases, and where the real waits of A and B lie among the usual ones (0.5 is typical, catching up needs B below or A above).
+
+## What it cannot show
+
+Usual waits come from the same conversations. If the voices always coordinate, that is part of "usual" and hidden here. Cases that share an interval are not independent. Labels are local, and nothing shows hearing.
