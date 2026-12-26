@@ -1,0 +1,22 @@
+== search endpoint (768 unique records)
+Physeter cuts                      cuts   768 | tapes  36 | dated days  25 | undated: 0 tapes, 0 cuts | distinct (tape, note) 373
+after dropping 91003, 91012        cuts   768 | tapes  36 | dated days  25 | undated: 0 tapes, 0 cuts | distinct (tape, note) 373
+coda cuts                          cuts   101 | tapes  16 | dated days  14 | undated: 0 tapes, 0 cuts | distinct (tape, note)  67
+coda cuts with a term              cuts    36 | tapes   6 | dated days   5 | undated: 0 tapes, 0 cuts | distinct (tape, note)  13
+observation years present: 1952 to 1988
+== all rows (15248 unique records)
+Physeter cuts                      cuts  1422 | tapes  67 | dated days  38 | undated: 5 tapes, 86 cuts | distinct (tape, note) 725
+after dropping 91003, 91012        cuts  1331 | tapes  65 | dated days  36 | undated: 5 tapes, 86 cuts | distinct (tape, note) 709
+coda cuts                          cuts   347 | tapes  37 | dated days  22 | undated: 5 tapes, 86 cuts | distinct (tape, note) 158
+coda cuts with a term              cuts   247 | tapes  24 | dated days  11 | undated: 5 tapes, 86 cuts | distinct (tape, note)  76
+observation years present: 1951 to 1999
+cuts on 1990 tapes (90xxx, any species): 789 on 15 tapes; dated 1990: 428; undated: 361
+  of them on the six T-63 tapes: 90007:10 90008:15 90009:10 90011:5 90033:5 90039:10
+dropped tape 91003: 76 cuts, 0 coda cuts, dates 1991-10-21
+dropped tape 91012: 15 cuts, 0 coda cuts, dates 1991-10-27
+coda cuts whose note contains 'locat': 202; 'locat' only in the CD storage line: 202
+coda cuts whose note contains 'localiz' (not matched by 'locat'): 194
+flagged only by 'locat': 58 cuts on 7 tapes, 53 of them with 'localiz'
+unflagged coda cuts                cuts   100 | tapes  18 | dated days  16 | undated: 0 tapes, 0 cuts | distinct (tape, note)  82
+coda cuts by tape (tape: coda cuts / flagged):
+  61027:4/0 62031:3/0 72009:17/11 75010:5/0 75011:7/0 83019:4/0 84014:12/1 84016:12/12 84018:10/10 84021:1/0 85003:2/0 85005:7/0 87009:9/0 87011:2/0 87017:5/1 88002:1/1 90007:10/10 90008:15/15 90009:10/9 90010:15/15 90011:5/5 90033:5/5 90039:10/10 90043:5/5 90046:31/31 90065:35/35 93001:1/1 93570:8/8 93580:1/1 93582:9/9 93584:23/23 94004:16/0 94005:10/2 94011:6/0 94201:4/0 95001:26/26 95510:1/1
