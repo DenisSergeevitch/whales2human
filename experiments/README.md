@@ -11,8 +11,6 @@
 
 [T-2934 · Hawaiian pulse spacing when rhythm favors the rival](recheck-hawaii-age-matched-pattern/README.md) · [Report](../theories/current/hawaii-age-matched-pattern.md). Expect 23/30 pulse choices versus 16/30 recency and insufficient field coverage.
 
-[T-3389 · Fixed-ray exceptions under acceleration](ray-curvature/README.md) · [Result](../theories/current/ray-curvature.md). At 0.5 ms and 5 m/s the speed bound needs 3 and 8 exceptions. Adding 2 m/s² and a 500 m range floor gives 3 and 10.
-
 [T-2389 · Lone controls shared by simultaneous hunters](../discoveries/company-identity.md) · [Plan](recheck-company-identity/plan.md). Two offline count replays and a post hoc score replay from pinned S-AEON derived tables. Expect 365 of 407 matches after abstention and both acoustic intervals within the original limits.
 
 [T-2399 · Return versus projected beat](../theories/failed/return-clock-profile.md#replay) · [Frozen plan](recheck-return-clock-profile/plan.md). On 497 marked returns, alignment by the marked start gains over the projected beat after the return, but the gain is larger before the return on later dates. Replay needs the pinned S19A CSV and ten S06 v2 MATs.
@@ -4183,6 +4181,8 @@ interpretation audit, not a held-out test or biological replication. See the
 [T-1365 · Calls and the moon](moon/README.md)
 
 [T-2646 · The results on S06 with every known error out at once](all-repairs/README.md)
+
+[T-3389 · Fixed-ray exceptions under acceleration](ray-curvature/README.md) · [Result](../theories/current/ray-curvature.md). At 0.5 ms and 5 m/s the speed bound needs 3 and 8 exceptions. Adding 2 m/s² and a 500 m range floor gives 3 and 10.
 
 [T-1459 · Calls through a day](session-trend/README.md)
 
