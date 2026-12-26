@@ -22,7 +22,7 @@ A *coda* is a short sequence of clicks. Some studies group codas by count alone.
 
 **How much a "no" is worth** *(added 25 December 2026 in [#2806](https://github.com/DenisSergeevitch/whales2human/pull/2806))*. With an extra copied rhythm hidden in about every eleventh coda, 0 of 16 tests of this kind noticed it, among them T-251, T-252, T-298 and T-1111 ([T-2806](planted-answer.md)). A single "not shown" therefore says little about rare copying.
 
-**Count different answers before scoring.** With a matched earlier rhythm, the studied schedules give at most 366 disjoint ten-second windows with a listed answer, even with hindsight. Under the conditional odds cap of 11/9, even the best test needs 614 answers for 80% power at 5% size ([T-3315](../failed/choice-information.md)). Measure the delay before restarting the forecast and keep the fresh batch sealed until the full test can detect its target.
+**Count different answers before scoring.** With a matched earlier rhythm, the studied schedules give at most 366 disjoint ten-second windows with a listed answer, even with hindsight. Suppose that at each identical past the conditional form odds differ by at most a factor of 11/9 and all other conditional observation laws agree. With the count fixed or capped on every path, even the best test needs a budget of 614 distinct answers for 80% power at 5% size ([T-3315](../failed/choice-information.md)). Measure recognition delay inside and outside forecasts. Keep the fresh batch sealed until the full test can detect its target.
 
 ## Two leads that still need a fair comparison
 

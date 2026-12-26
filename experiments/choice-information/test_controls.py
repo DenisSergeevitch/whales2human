@@ -17,6 +17,8 @@ import timing
 import windows
 from windows import Mark
 
+SDK=None
+
 
 def outside(i,s,count=4,bout="A"):
     return Mark("2016-04-24","test","rec",bout,i,0,F(s-2),F(s-1),F(s-1),count,True)
@@ -165,6 +167,22 @@ class ReviewTests(unittest.TestCase):
         self.assertIn("Charles F. Manski",credit)
         self.assertIn("10.1016/j.ijar.2004.10.006",credit)
         self.assertIn("10.1017/pan.2016.6",credit)
+
+    def test_count_screen_visible_in_guide(self):
+        guide=Path(__file__).resolve().parents[2]/"theories/current/chance-summary.md"
+        if not guide.exists():
+            self.skipTest("The question guide requires a repository checkout")
+        lines=guide.read_text().splitlines()
+        i=next(j for j,line in enumerate(lines) if "[T-3315]" in line)
+        start=i
+        while start and lines[start-1].startswith("|"):
+            start-=1
+        # GitHub omits data cells beyond the table header.
+        header=lines[start].strip("|").split("|")
+        cells=lines[i].strip("|").split("|")
+        self.assertEqual(len(cells),len(header))
+        self.assertIn("choice-information/README.md#start-with-a-blinded-count",cells[1])
+        self.assertIn("full power check",cells[1])
 
     def test_uniform_audit_shortfall(self):
         # A known half-audit pair can be easy at 100 despite the uniform minimum.

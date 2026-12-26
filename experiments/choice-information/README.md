@@ -51,6 +51,7 @@ There are no network calls. Run from the repository root.
 ```sh
 study=experiments/choice-information
 sdk=/path/to/lean-4.33.1/bin
+python3 -IB -m unittest discover -s "$study" -p 'test_controls.py'
 python3 -IB "$study/test_controls.py" "$sdk"
 python3 -IB "$study/replay.py" run --data /path/to/data --lean-bin "$sdk" --fresh
 (cd run && shasum -a 256 -c SHA256SUMS)
@@ -66,7 +67,9 @@ interval, randomized thresholds, deliberate corruption of a Lean
 inequality and a numerical witness. Review cases distinguish a uniform
 guarantee from a known pair, separate the two B exclusions, keep
 unknown and tied ends, and change one receipt field at a time. The
-source-credit test reads the local ledger when present.
+source-credit and table-width tests read the ledger and guide when
+present. Discovery skips the kernel test when no SDK is set. The
+direct invocation with the SDK runs the kernel test as well.
 
 ## Inputs and scope
 

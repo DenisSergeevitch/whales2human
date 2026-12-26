@@ -11,10 +11,12 @@
 Given an earlier coda of the same click count for comparison, the two
 Dominica archives offer at most **366** disjoint ten-second windows with
 a recorded answer. Even choosing the best common window length after
-seeing every start yields at most **577**. Under the conditional odds
-bound below, even the most favorable experiment needs **614** distinct
-binary outcomes. Whether an identified whale uses rhythm to choose its
-next coda remains open.
+seeing every start yields at most **577**. At each identical past,
+assume the conditional form odds differ by at most a factor of 11/9
+and all other conditional observation laws agree. For 80% power at
+5% size, a fixed count or cap on every path must allow at least
+**614** distinct binary outcomes. Whether an identified whale uses
+rhythm to choose its next coda remains open.
 
 ## Which part of the proposal is tested?
 
@@ -96,13 +98,20 @@ hindsight, omitting 2 March 2015 leaves at most **416** answers.
 
 ## What to measure before opening a new batch
 
-1. **How soon can the next forecast be issued?** With the earlier comparison
-   and B inactive at issue, reserving ten seconds gives 342 starts in
-   634 windows. Releasing at the first answer's end gives 642 in 974.
-   One additional second after a scored B leaves 533 in 854. Removing
-   2 March 2015 leaves 405 under immediate release and first-eligible
-   scheduling. Time recognition inside and outside forecasts. This alternative
-   was explored after counting. End times may depend on form.
+1. **Which cues are eligible, and when can forecasting resume?** Keep the
+   earlier comparison. Under `active`, B must be inactive at issue.
+   Reserving ten seconds gives 342 starts in 634 windows. Releasing at
+   the first answer's end gives 642 in 974. One extra second after a
+   scored B leaves 533 in 854. Without 2 March 2015, immediate release
+   gives 405 under first-eligible scheduling.
+
+   The [separate `onset_only` rule](../../experiments/choice-information/study.md#separate-exclusions-at-issue)
+   excludes any B start from A onset through issue. Even with immediate
+   release it gives **429 starts in 738 forecasts** and at most **444**
+   distinct answers, short of 614 even with hindsight. Combining both
+   exclusions gives the same counts here. Freeze eligibility first and
+   time recognition inside and outside forecasts. Early release was
+   explored after counting. End times may depend on form.
 2. **Which labels were recovered?** In a separate independent experiment
    with known responses and 90% of forms readable in each cue direction,
    selection can hide the effect indefinitely. Under perfect independent

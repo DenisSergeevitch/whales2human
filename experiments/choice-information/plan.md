@@ -1,8 +1,15 @@
 # Can a rhythm-to-form test ever clear its sensitivity gate?
 
 26 December 2026 · @astandrik with OpenAI Codex · exploratory design audit
-on previously examined recordings. Local plan before this inventory
-and power calculation. No new outcomes held out or requested.
+on previously examined recordings. The [initial plan](https://github.com/astandrik/whales2human/blob/5df6fd3018cc7da8f86d6912ec8c05664588740b/experiments/choice-information/plan.md)
+preceded this inventory and power calculation. No new outcomes held
+out or requested.
+
+**Chronology reconstructed during review.** Each dated link opens
+the first commit containing that section. Times are commit times in
+UTC, to the minute. The notes record which results were already
+available when each follow-up was proposed. The later challenges
+were exploratory. Git history provides no independent preregistration.
 
 ## One question
 
@@ -152,6 +159,8 @@ obstacle admits a useful stronger check, date it before running it.
 
 ## Implementation note before counting
 
+[26 December 2026, 08:05 UTC](https://github.com/astandrik/whales2human/blob/2791e5ca1d013381d3d98209ad3f80aceb58201d/experiments/choice-information/plan.md#L153) · The clock and matching conventions were set before the first inventory.
+
 Use exact decimal CSV times and exact binary workbook times. On S19A
 use only finite starts and exact Focal 0 (A) or 1 (B), with null role
 kept distinct. Blanks in REC or Bout are a separate stream value,
@@ -180,6 +189,8 @@ control need only have different roles, as in the primary proxy.
 
 ## After first inventory. Can relaxing the balanced null rescue the test?
 
+[26 December 2026, 08:07 UTC](https://github.com/astandrik/whales2human/blob/ca07be389ea8f1e0e3964637c349477eb4769f3f/experiments/choice-information/plan.md#L181) · The first pass had yielded 408 starts in issue order, 433 with hindsight and 596 with expanded roles and views. The balanced calculation suggested 617.
+
 The first implementation counted 408 mark-containing windows by the
 fixed order, 433 with hindsight and 596 in the expanded stream set.
 The initial balanced binomial calculation suggested 617 informative
@@ -206,6 +217,8 @@ Separate this post-count extension from the initial benchmark.
 
 ## Numerical refinement after the first odds envelope
 
+[26 December 2026, 08:10 UTC](https://github.com/astandrik/whales2human/blob/fae5dbb54b22a60356cd2f6298f7c01e9655172a/experiments/choice-information/plan.md#L207) · At 596 answers the finer grids already excluded 80% power. The exact transition count was still open.
+
 The expanded schedule had 596, and a coarse outer grid could not
 exclude 80%. Finer outer grids with scale 768 and 1536 did. Try to
 locate the first informative count in the freely chosen adaptive
@@ -219,6 +232,8 @@ can certify the best-case transition count only if the two sides
 cross .80 on adjacent integers. Otherwise retain the bracket.
 
 ## Timing sensitivity after the adaptive grid
+
+[26 December 2026, 08:12 UTC](https://github.com/astandrik/whales2human/blob/6c55c4ea2285e900824551cbc1cd13bd8435d45f/experiments/choice-information/plan.md#L221) · The grid suggested a transition at 614 against the expanded count of 596. The timing stress test followed that result.
 
 At k=768 the adaptive numerical enclosure first points to 614.
 This is close to the 596 ceiling. Test whether this comparison
@@ -246,6 +261,8 @@ result rather than generalizing it.
 
 ## Blind follow-up after the half-audit calculation
 
+[26 December 2026, 08:16 UTC](https://github.com/astandrik/whales2human/blob/30566153c17cdf8577d59fbb2c1eff70621f0067/experiments/choice-information/plan.md#L247) · The half-audit calculation gave 678 and complete recovery gave 617. The quarter-audit threshold was still open.
+
 The independent mathematical proposal ZCHOICE1, produced in
 OpenResearch on an abstract question and rechecked by integer
 convolution here, gives the exact 678 threshold for a=.5.
@@ -271,6 +288,8 @@ ceiling are distinct models. Do not multiply their factors.
 
 ## Beyond fixed ten-second intervals
 
+[26 December 2026, 08:23 UTC](https://github.com/astandrik/whales2human/blob/8f83e3db4e77b050af15f5a92843ac9c1563e800/experiments/choice-information/plan.md#L272) · The audit calculations had reached 678 for half sampling and 801 for quarter sampling. The ten-second counts and the provisional 614 odds threshold preceded the horizon search.
+
 A further design question, after the counts above, asks whether a
 different horizon could make the same marked schedules large enough.
 Keep the nominal one-second offset and at most the *first* listed
@@ -290,6 +309,8 @@ binomial witness and a chord-intercept identity. Verify these here
 independently of the initial grid. Retain the earlier bounds as well.
 
 ## Falsification after the common-length sweep
+
+[26 December 2026, 08:25 UTC](https://github.com/astandrik/whales2human/blob/f72b30c7d6ac449a699e490ad5b334a42410d316/experiments/choice-information/plan.md#L292) · The common-length sweep had reached 687 without the donor and 577 with it. Allowing overlapping ten-second forecasts gave 692 distinct donor targets. The release rules followed those counts.
 
 The initial sweep gives 687 if history matching is ignored but at
 most 577 with a same-count earlier nonfocal donor. Counting distinct
@@ -325,7 +346,8 @@ the largest date. No response forms are scored.
 
 ### Review clarification on 26 December 2026
 
-The text above is unchanged. The [first implementation](https://github.com/astandrik/whales2human/blob/2b13d6caacc007ff6ea77f1e71ea8ba95f848e2c/experiments/choice-information/renew.py#L37-L40)
+The earlier headings and protocol are preserved above, with timing
+notes added at review. The [first implementation](https://github.com/astandrik/whales2human/blob/2b13d6caacc007ff6ea77f1e71ea8ba95f848e2c/experiments/choice-information/renew.py#L37-L40)
 combined the two exclusions in `quiet`. After review we retained
 `none`, `active` and `quiet` for comparison and added `onset_only`
 for the separate onset exclusion as written. Both readers report

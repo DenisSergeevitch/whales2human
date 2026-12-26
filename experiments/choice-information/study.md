@@ -11,17 +11,24 @@ schedules an oracle could select at most **433** disjoint ten-second
 windows containing a listed focal start. Requiring an earlier coda of the
 same count in the same bout as a comparison reduces that to **366**.
 Even allowing the oracle to choose *any* common horizon gives at most
-**577** with this comparison. The best possible test of a specified
-moderate change in form odds needs at least **614** informative binary
-outcomes. Neither number describes an observed change in a whale.
+**577** with this comparison. Suppose that at each identical past the
+conditional form odds differ by at most a factor of 11/9 and all other
+conditional observation laws agree. For 80% power at 5% size, a fixed
+count or cap on every path must allow at least **614** distinct binary
+answers. These are design limits on previously studied schedules.
 
-There is a useful way to recover opportunities for a future study.
-Stop reserving time once the first target coda ends. With the comparison
-available and no focal coda active at issue, the count goes from 342 to
-642. An extra second to recognize the scored target's end reduces it
-to 533. Without the largest date, immediate release gives only 405.
-[Which ends require recognition](#which-ends-start-the-wait) matters
-even at half a second.
+**Whether immediate release clears 614 depends on cue eligibility.**
+With the earlier comparison and B inactive at issue (`active`), releasing
+at the first B end raises the count from 342 to 642. An extra second
+to recognize that end leaves 533. Without the largest date, immediate
+release gives 405. [Which ends require recognition](#which-ends-start-the-wait)
+matters even at half a second.
+
+Under the [separate `onset_only` screen](#separate-exclusions-at-issue),
+a B start from A onset through issue excludes the cue. Immediate release
+gives **429 starts in 738 forecasts**. Even with zero delay and hindsight
+there are at most **444 distinct answers**, below 614. The combined
+screen gives the same counts on these schedules.
 
 ## Why count returns before asking what they sound like?
 
