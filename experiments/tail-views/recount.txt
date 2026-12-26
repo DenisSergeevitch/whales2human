@@ -1,0 +1,8 @@
+held rows 679
+accepted file pairs [('sw091a002', 'sw091b001'), ('sw091a003', 'sw091b002'), ('sw133a004', 'sw133b003')]
+{'F': 1, 'H': 1, 'Honly': 1, 'N': 77, 'NF': 62, 'NF_sw091a/sw091b': 62, 'N_2015-04-01': 70, 'N_2016-05-12': 7, 'Nr': 0, 'T': 1, 'Tonly': 1}
+sign p1 0.7500  p2 0.5000
+exact one-sided 95% upper: far-ends-first share 1/62 <= 0.0742; tail-differs share 1/77 <= 0.0601
+verdict: NO VERDICT (sample below the frozen minimum)
+held rows outside every accepted file pair: 438 by tag: {'sw091b': 60, 'sw100a': 47, 'sw100b': 173, 'sw133a': 7, 'sw133b': 151}
+held wearer-credited rows outside: 59

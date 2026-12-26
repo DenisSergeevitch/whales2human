@@ -1,0 +1,23 @@
+synthetic two-path observations: pass with clear tail flag, three controls rejected
+date n original triple10 bounded all_three unique_map agreement pre_veto accepted depth plus minus swap
+all 228 143 56 56 91 30 29 18 17 2 0 0 0
+2019-10-28 10 6 2 2 0 0 0 0 0 0 0 0 0
+2019-10-30 35 22 10 10 18 4 4 4 4 1 0 0 0
+2019-10-31 30 14 6 6 9 3 3 2 2 0 0 0 0
+2019-11-01 20 11 8 8 10 4 3 2 1 0 0 0 0
+2019-11-02 67 45 17 17 33 12 12 6 6 1 0 0 0
+2019-11-04 4 3 0 0 0 0 0 0 0 0 0 0 0
+2019-11-05 33 24 8 8 14 6 6 3 3 0 0 0 0
+2019-11-06 23 13 2 2 7 1 1 1 1 0 0 0 0
+2019-11-11 6 5 3 3 0 0 0 0 0 0 0 0 0
+agreement minutes, recording pairs, dates 29 22 6
+pre_veto minutes, recording pairs, dates 18 16 6
+accepted minutes, recording pairs, dates 17 15 6
+depth minutes, recording pairs, dates 2 2 2
+omission rate range 0.06736 0.07805
+examples: utc, triple10, agreement, clear, accepted
+2019-10-30T11:05:27Z 1 0 1 0
+2019-10-30T11:07:27Z 1 0 1 0
+2019-10-31T10:07:27Z 1 0 1 0
+2019-11-05T18:46:27Z 0 0 0 0
+2019-11-05T18:47:27Z 0 0 1 0
