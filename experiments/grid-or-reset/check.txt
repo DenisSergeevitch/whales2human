@@ -1,0 +1,29 @@
+fit unique targets all,off,pause 600 168 212
+fit pause reset vs own (date order) -0.162722 -0.207416 -0.010236 -0.519021 0.151093 -0.274433 -0.279333
+fit pause+off all eligible,returns,unique targets,dates with returns 150 102 97 6
+fit pause+off spaced eligible,returns,unique targets,dates with returns 53 34 34 5
+fit prefixes 2491 issued/scored normal -20ms +20ms spaced (799, 647) (799, 648) (803, 651) (264, 207)
+later unique targets all,off,pause 124 25 35
+later pause reset vs own (date order) -0.089826 0.037545 0.197485 -0.095347 0.042533 0.116257
+later off example sw115b001_45 3362 3361 3363 bin probabilities own context old reset 0.042413 0.030570 0.021250 0.024258
+later off example sw091b004_28079 2836 2835 2838 bin probabilities own context old reset 0.008815 0.013757 0.019209 0.015643
+later pause+off all eligible,returns,unique targets,dates with returns 19 13 13 5
+later pause+off spaced eligible,returns,unique targets,dates with returns 7 5 5 3
+later prefixes 592 issued/scored normal -20ms +20ms spaced (164, 134) (170, 139) (168, 139) (70, 53)
+retag unique targets all,off,pause 123 25 35
+retag pause reset vs own (date order) 0.037177 0.037545 0.197485 -0.095347 0.042533 0.116257
+retag pause+off all eligible,returns,unique targets,dates with returns 19 14 14 5
+retag pause+off spaced eligible,returns,unique targets,dates with returns 8 6 6 3
+retag prefixes 589 issued/scored normal -20ms +20ms spaced (162, 133) (168, 138) (166, 138) (70, 53)
+extra unique targets all,off,pause 15 3 4
+extra pause reset vs own (date order) 0.055043
+extra pause+off all eligible,returns,unique targets,dates with returns 4 2 2 1
+extra pause+off spaced eligible,returns,unique targets,dates with returns 3 1 1 1
+extra prefixes 134 issued/scored normal -20ms +20ms spaced (23, 16) (21, 14) (23, 16) (11, 7)
+may unique targets all,off,pause 37 8 12
+may pause reset vs own (date order) 0.372879 -0.060083
+may pause+off all eligible,returns,unique targets,dates with returns 9 5 5 2
+may pause+off spaced eligible,returns,unique targets,dates with returns 5 2 2 1
+may prefixes 228 issued/scored normal -20ms +20ms spaced (54, 40) (54, 40) (54, 40) (23, 16)
+OK all prefixes, keys, roles, visible histories, eligibility, targets, tails, copy flags, probabilities, openings and rotations
+OK 32 certificates: weights, tied steps, primal, gradient and tangent at 1e-9; maximum gap 0.0000006
