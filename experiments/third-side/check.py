@@ -38,6 +38,7 @@ def recount(root):
     data = measured_check.raw(root / "latte.pdf")
     _, marks = measured_check.gulf(root / "swss.pdf")
     gains = []
+    kinks = {"QR": [], "P": []}
     hits = 0
     for t in range(675, 931):
         for p in "ABC":
@@ -59,8 +60,27 @@ def recount(root):
             for past, current, future, new in zip(old, now, end, moved):
                 predicted = current + (current-past)*300/480
                 revised = predicted + hit*(new-current)
+                change = predicted - revised
+                group = "QR" if len(saved) == 2 else "P"
+                if change > 0:
+                    kinks[group].append(((predicted-future)/change, change))
                 saved.append(abs(future-predicted) - abs(future-revised))
             gains.append((saved[2], mean(saved[:2])))
+    for group, values in kinks.items():
+        n = len(gains) * (2 if group == "P" else 1)
+        slope = sum(delta if k <= 0 else -delta for k, delta in values)
+        print(group, "derivative", round(slope/n, 5))
+        w = gain = 0
+        for knot, delta in sorted(values) + [(1, 0)]:
+            if slope >= 0:
+                break
+            if knot > 0:
+                gain -= slope*(min(knot, 1)-w)
+                w = min(knot, 1)
+                slope += 2*delta
+                if w == 1:
+                    break
+        print(group, "best weight", round(w, 5), "gain", round(gain/n, 5))
     print("rows marked gain-QR gain-P", len(gains), hits,
           *(f"{mean(v):.5f}" for v in zip(*gains)))
 

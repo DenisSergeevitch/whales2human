@@ -22,7 +22,7 @@
 | | come nearer? | **Hardly tested.** 0 of 12 calling bouts closed the distance, formally inconclusive. A plan waits for films | [T-297](pair-range.md), [T-1711](next-approach.md) |
 | **catches prey (buzz)** | make any next move? | Not shown. p = .30 in 2019 with clocks corrected, .13 in 2005 (.40 counting three tests) | [T-1655](../failed/buzz-next-move.md) |
 | | head for that depth within a minute? | Not supported. +0.15 m (−1.47 to +1.76), 1,307 buzzes, some perhaps out of earshot | [T-2061](../failed/towards-buzz.md) |
-| | come nearer? | Not shown, one day. Closing in faster by more than about 0.09 m/s is excluded | [T-1710](../failed/come-closer.md) |
+| | come nearer? | Not shown, one day. Closing in faster by more than about 0.09 m/s is excluded in the original comparison. Predicting a 30 m approach by both companions increased error for the gap between them on that day | [T-1710](../failed/come-closer.md), [third side](../failed/third-side.md) |
 | **clicks on the hunt** | follow its pace? | Not shown. At most about 5% of the change | [T-1171](side-by-side.md) |
 | | turn with it? | No sign. Copying half of its turning or more is excluded, nearly all from one site | [T-2229](unseen-turns.md) |
 | **starts or stops clicking** | start or stop within a minute? | No sign. A habit above 3 in 100 is excluded, near companions not covered | [T-2069](../failed/start-stop.md) |
