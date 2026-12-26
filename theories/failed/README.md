@@ -1553,3 +1553,5 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 [Live questions](../current/) · [Experiment log](../../LOG.md) · [Source credits](../../SOURCES.md)
 
 [T02 · Cross-call pace change](third-pull.md) lost to shifted cues without the busiest date.
+
+[T-3401 · Four-second turn forecast](visible-turn69.md) · [#3401](https://github.com/DenisSergeevitch/whales2human/pull/3401). Sound counts did not reliably improve prediction over visible motion and overlap.
