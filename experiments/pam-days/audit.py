@@ -5,7 +5,7 @@ from datetime import date, datetime, timedelta
 from decimal import Decimal
 from fractions import Fraction
 from hashlib import sha256
-from itertools import permutations
+from itertools import permutations, product
 from math import fsum, prod
 from pathlib import Path
 import sys
@@ -482,12 +482,13 @@ def cal_limits(out, runs, parents):
             continue
         with (runs / filename).open(encoding='utf-8-sig') as f:
             for row in csv.reader(f):
-                if row and row[2] == 'Pm':
+                if row and row[2].strip() == 'Pm':
                     a, b = map(datetime.fromisoformat, row[3:5])
-                    ranges.append(('-'.join(row[:2]), a, b))
+                    ranges.append(('-'.join(row[:2]), a, b, row[2]))
     table = []
-    for screen in (False, True):
-        used = [(s, a, b) for s, a, b in ranges if not screen or a <= b <= a + timedelta(days=1)]
+    for trim, screen in product((False, True), repeat=2):
+        used = [(s, a, b) for s, a, b, species in ranges if trim or species == 'Pm'
+                if not screen or a <= b <= a + timedelta(days=1)]
         for pad, step in ((0, 240), (1, 240), (0, 120), (0, 60)):
             bounds = defaultdict(list)
             for site, a, b in used:
@@ -503,10 +504,10 @@ def cal_limits(out, runs, parents):
                     while available <= stop:
                         count += 1
                         available += timedelta(seconds=step)
-            table.append([int(screen), pad, step, len(used), sum(map(len, bounds.values())),
+            table.append([int(trim), int(screen), pad, step, len(used), sum(map(len, bounds.values())),
                           len(bounds), count])
             print('CAL bounds', *table[-1])
-    save(out / 'california.csv', 'screen pad_days min_step_s pm_rows touching sites ceiling', table)
+    save(out / 'california.csv', 'trim screen pad_days min_step_s pm_rows touching sites ceiling', table)
 
 
 def audit(pam, runs, book, out):

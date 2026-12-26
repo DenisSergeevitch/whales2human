@@ -29,6 +29,12 @@ The [source-table audit #2762](https://github.com/DenisSergeevitch/whales2human/
 
 ## Checks that answer adjacent questions
 
+A window detector can meet some test recordings while learning its sound
+features. [#3407](pam-days.md) reconstructs such overlap for all 1,151
+test files in one public example. [Keep training and testing apart](../../experiments/pam-days/README.md#using-the-folds)
+before cropping recordings or fitting the feature extractor. A label
+for an entire window cannot locate the first click.
+
 The pending [#2584](https://github.com/eugeneasib/whales2human/blob/8ebd91e12e233ee5f19e1a0a4e7ffdd54f5b4793/theories/current/blind-clip-edges.md#L31-L35) found a slope peak within 5 ms for 44/44 near and 87/90 far energy peaks, yet no groups matched at both ends with a 250 ms gap rule. The near example had too few groups. [#2587](https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/coincident-stereo.md#L5) concerns separation of constructed collisions, and [#2589](https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/one-pulse-photo.md#L5) tests recovery of a dive label from a pulse interval. Neither establishes that the first marked click belongs to a known caller.
 
 ## Next decisive test

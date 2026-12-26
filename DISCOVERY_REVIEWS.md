@@ -252,6 +252,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 2026-12-23 · @loglapa · [#2072](https://github.com/DenisSergeevitch/whales2human/pull/2072) · No discovery changed. T-2072 · [Banking before turning](theories/failed/paired-bank.md) lost to zero on every date. No progress check changed.
 
+2026-12-26 · @Waland2 · [#3407](https://github.com/DenisSergeevitch/whales2human/pull/3407) · No discovery changed. [T-3407](theories/current/pam-days.md) found training overlap under a released detector recipe. No recording was linked to a W04 hit and no recipient was scored. The progress bar is unchanged.
+
 2026-12-23 · @loglapa · [#2067](https://github.com/DenisSergeevitch/whales2human/pull/2067) · No discovery changed. T-2067 · [Tilt share](theories/failed/paired-plane.md) lost to always adjusting. No progress check changed.
 
 2026-12-23 · @loglapa · [#2052](https://github.com/DenisSergeevitch/whales2human/pull/2052) · No discovery changed. T-2052 · [A less direct turn](theories/failed/paired-path.md) lost with equal date weights. No progress check changed.

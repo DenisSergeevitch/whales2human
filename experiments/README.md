@@ -2205,6 +2205,10 @@ python3 -I experiments/depth-choice/score.py "$D" --cases
 
 Expect 428 forecasts in 80 files and 21 date groups. Depth choice saves 0.136% against equal pooling (−6.358 to +5.616%). The last command lists every case in descending order of error saved. F, D and H mean equal weights, depth choice and horizontal choice, and y is the later speed. The replay starts at derived measurements. It requires no manual scoring and does not reconstruct the acoustic tracks.
 
+## T-3407 · Which test recordings enter training?
+
+[Report](../theories/current/pam-days.md) · [Replay](pam-days/README.md#replay) · [Plan](pam-days/plan.md) · [Day and fold table](pam-days/days.csv). Rebuild both classifier partitions. All 1,151 spectrogram test parents contribute a short piece under the example encoder recipe, zero after assigning by parent.
+
 ## T-2883 · When does a detector lose the start of a coda?
 
 [Report](../theories/current/start-detection-guide.md) · [Replay](start-detection-guide/README.md) · [#2883](https://github.com/DenisSergeevitch/whales2human/pull/2883) · @eugeneasib

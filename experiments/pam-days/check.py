@@ -203,7 +203,7 @@ def check_scores(runs, out):
             assert n == int(r['test'])
             for j, col in enumerate(('day', 'source', 'nearest', 'shuffled'), 1):
                 assert abs(sum(v[0]*v[j] for v in chosen)/n - float(r[col])) <= 5.01e-9
-    print('Both runs and four day controls verified')
+    print('Both runs and donor controls verified')
 
 
 def check_refs(book, out, files):
@@ -228,17 +228,22 @@ def check_cal(runs, out):
     # Independent latest-first placement, including both boundary touches.
     d = datetime(2012, 4, 13)
     spans = []
-    for path in sorted([*runs.glob('dev-*.csv'), *runs.glob('eval-*.csv')]):
-        with path.open() as f:
+    for line in (HERE / 'inputs.sha256').read_text().splitlines():
+        _, key = line.split()
+        if not key.startswith(('runs/dev-', 'runs/eval-')):
+            continue
+        with (runs / Path(key).name).open(encoding='utf-8-sig') as f:
             for row in csv.reader(f):
-                if row and row[2] == 'Pm':
+                if row and row[2].strip() == 'Pm':
                     spans.append((row[0]+row[1], datetime.fromisoformat(row[3]),
-                                  datetime.fromisoformat(row[4])))
+                                  datetime.fromisoformat(row[4]), row[2] == 'Pm'))
     for r in read(out / 'california.csv'):
         pad, step = int(r['pad_days']), timedelta(seconds=int(r['min_step_s']))
         latest = defaultdict(lambda: d + timedelta(days=1+pad))
         n = 0
-        for site, a, b in sorted(spans, key=lambda t: min(t[1:]), reverse=True):
+        for site, a, b, exact in sorted(spans, key=lambda t: min(t[1:3]), reverse=True):
+            if not exact and r['trim'] == '0':
+                continue
             if int(r['screen']) and not timedelta() <= b-a <= timedelta(days=1):
                 continue
             start = min(latest[site], max(a, b))
@@ -264,6 +269,10 @@ def main(pam, runs, book, out):
     check_scores(runs, out)
     check_refs(book, out, files)
     check_cal(runs, out)
+    for table in ('california', 'days', 'references', 'scores', 'shifts', 'support', 'renumbered'):
+        name = table + '.csv'
+        assert (out / name).read_bytes() == (HERE / name).read_bytes().replace(b'\r\n', b'\n'), name
+    print('Seven public tables reproduced')
 
 
 if __name__ == '__main__':
