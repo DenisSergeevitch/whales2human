@@ -7,6 +7,7 @@
   python3 ships.py floor                  how far down one can look from each recorder before the sea floor is in the way, to ships-floor.csv. From the depths of GEBCO
   python3 ships.py fit                    north, clock and height for each recorder, to ships.csv and recorders.csv. Needs only this folder
   python3 ships.py break [JOBS]           the same with mistakes put in on purpose: which of them would we notice?
+  python3 ships.py chance JOBS TIMES      each recording gets the way of some other ship: how often would our rule still give a north?
   python3 ships.py questions              did a recorder turn when it fell over, and are two hydrophones of HAT2019-378 swapped?
   python3 ships.py picture                ships.png, needs matplotlib
 
@@ -30,11 +31,10 @@ import urllib.parse
 import urllib.request
 import zipfile
 
+import listen
 import numpy as np
 from scipy.interpolate import RegularGridInterpolator
 from scipy.optimize import least_squares
-
-import listen
 
 HERE = pathlib.Path(__file__).resolve().parent
 AIS = "https://coast.noaa.gov/htdata/CMSP/AISDataHandler/{0}/AIS_{0}_{1}_{2}.zip"
@@ -297,7 +297,7 @@ def floor():
 
 
 def from_below(recorder):
-    """Whale-minutes heard from below the horizon, and the share of them that comes from where the sea floor falls away, if north lies at each of 72 bearings"""
+    """Whale-minutes heard from below the horizon, and the share of them and of the others that comes from where the sea floor falls away, if north lies at each of 72 bearings"""
     falls = np.array([float(r["lowest"]) for r in csv.DictReader((HERE / "ships-floor.csv").open()) if r["recorder"] == recorder]) < -BELOW
     other = {r["day"] for r in csv.DictReader((HERE / "days.csv").open()) if r["recorder"] == recorder and r["kind"] == "other"}
     rows = [
@@ -305,10 +305,10 @@ def from_below(recorder):
         for r in csv.DictReader(gzip.open(HERE / "minutes" / f"{recorder}.csv.gz", "rt"))
         if r["height"] and int(r["clicks"]) >= 5 and r["recording"][:8] not in other
     ]
-    bearing = np.array([float(r["bearing"]) for r in rows if float(r["height"]) < -BELOW])
-    if len(bearing) < 30 or not falls.any():
-        return len(rows), len(bearing), None
-    return len(rows), len(bearing), np.array([falls[np.round((bearing - north) % 360 / 5).astype(int) % len(ROUND)].mean() for north in ROUND])
+    low, high = (np.array([float(r["bearing"]) for r in rows if (float(r["height"]) < -BELOW) == is_low]) for is_low in (True, False))
+    if len(low) < 30 or not falls.any():
+        return len(rows), len(low), None
+    return len(rows), len(low), [np.array([falls[np.round((b - north) % 360 / 5).astype(int) % len(ROUND)].mean() for north in ROUND]) for b in (low, high)]
 
 
 # ---------------------------------------------------------------- north, clock and height
@@ -409,8 +409,11 @@ def score(recorder, some, errors=True):
         return out
     out |= {"north": round(turn(best.x[0]), 1), "clock": round(best.x[3]), "miss": middle(np.abs(np.concatenate(missed(best.x, good, ships))))}
     if errors and len(ships) > 2:
-        without = [solve([p for p in good if p["ship"] != s])[0].x for s in ships]
-        out |= {"north_error": round(spread([v[0] for v in without]), 1), "clock_error": round(spread([v[3] for v in without]))}
+        without = [settle([p for p in some if p["ship"] != s])[0].x for s in ships]  # what does not fit is chosen anew each time
+        out |= {
+            "north_error": round(spread([v[0] for v in without]), 1),
+            "clock_error": round(math.sqrt((len(ships) - 1) ** 2 / len(ships)) * float(np.std([v[3] for v in without], ddof=1))),
+        }
     deep, off, mast, close = float(listen.recorders()[recorder]["depth_m"]), [], [], set()
     for p in good:
         away = seen(p, best.x[3], best.x[4 + ships.index(p["ship"])], best.x[1:3])[0]
@@ -424,36 +427,55 @@ def score(recorder, some, errors=True):
 
 
 def sure(row):
-    """A north is given if three ships or more agree on it within 3 degrees and none of our clocks has to be off by more than a minute and a half"""
-    return row["north_error"] != "" and float(row["north_error"]) <= 3 and float(row["miss"]) <= 3 and abs(float(row["clock"])) <= 90
+    """A north is given if more than half of the recordings fit, three ships or more agree on it within 3 degrees, and the clock has not to be off by more than a minute and a half.
+    The numbers are taken as they stand in ships.csv, rounded to 0.1 degrees and whole seconds"""
+    if int(row["ships"]) < 3 or row["north_error"] == "" or int(row["recordings"]) <= int(row["left_out"]):
+        return False
+    return float(row["north_error"]) <= 3 and float(row["miss"]) <= 3 and abs(float(row["clock"])) <= 90
+
+
+def with_ship_of(p, q):
+    """The sound of one recording with the ship of another one"""
+    return p | {k: q[k] for k in ("ship", "length", "speed", "track")}
+
+
+def until(recorder, good):
+    """The first day on which a recorder fell over and after which no ship was heard: north may have turned then"""
+    falls = [r["from"] for r in csv.DictReader((HERE / "moved.csv").open()) if r["recorder"] == recorder]
+    return next((f for f in falls if not any(p["recording"] >= f for p in good)), "")
 
 
 def fit():
     out = []
     for recorder, some in load().items():
-        best, ships, good = settle(some)
+        *_, good = settle(some)
         mirrored = solve(good, -1)
-        others = [p | {"track": q["track"]} for p, q in zip(good, good[1:] + good[:1], strict=True)]  # the ship of the next recording: does any ship fit?
-        wrong, theirs = solve(others)
+        others = []  # the ship of the next recording that has another one: does any ship fit?
+        for i, p in enumerate(good):
+            others += [with_ship_of(p, q) for q in good[i + 1 :] + good[:i] if q["ship"] != p["ship"]][:1]
+        wrong, theirs = solve(others) if others else (None, [])
         row = score(recorder, some)
         row |= {
             "mirrored_miss": middle(np.abs(np.concatenate(missed(mirrored[0].x, good, mirrored[1], -1)))),
-            "other_ship_miss": middle(np.abs(np.concatenate(missed(wrong.x, others, theirs)))),
+            "other_ship_miss": middle(np.abs(np.concatenate(missed(wrong.x, others, theirs)))) if others else "",
+            "until": until(recorder, good),
         }
         minutes, low, deep = from_below(recorder)
         row |= (
             {"minutes": minutes, "from_below": low}
-            | dict.fromkeys(("deep_side", "deep_side_any_north", "norths_better"), "")
+            | dict.fromkeys(("deep_side", "deep_side_others", "deep_side_any_north", "norths_as_good"), "")
             | {"given": "yes" if sure(row) else "no"}
         )
         if deep is not None and sure(row):
-            at = deep[round(row["north"] / 5) % len(ROUND)]
-            row |= {"deep_side": round(100 * at), "deep_side_any_north": round(100 * deep.mean()), "norths_better": round(100 * (deep > at).mean())}
+            k = round(row["north"] / 5) % len(ROUND)
+            low, high = deep
+            row |= {"deep_side": round(100 * low[k]), "deep_side_others": round(100 * high[k]), "deep_side_any_north": round(100 * low.mean())}
+            row["norths_as_good"] = round(100 * (np.delete(low, k) >= low[k]).mean())
         out.append(row)
         print(" ".join(f"{k} {v}" for k, v in row.items() if v != ""), flush=True)
     write(HERE / "ships.csv", out)
-    north = {r["recorder"]: r for r in out if sure(r)}
-    every = [r | {k: north.get(r["recorder"], {}).get(k, "") for k in ("north", "north_error")} for r in listen.recorders().values()]
+    north = {r["recorder"]: r | {"north_until": r["until"]} for r in out if sure(r)}
+    every = [r | {k: north.get(r["recorder"], {}).get(k, "") for k in ("north", "north_error", "north_until")} for r in listen.recorders().values()]
     write(HERE / "recorders.csv", every)
 
 
@@ -574,6 +596,34 @@ def spoil(jobs):
             print(line, flush=True)
 
 
+def chance_of(job):
+    """Would the rule still give a north if every recording had the way of some other ship, from any recorder?"""
+    recorder, seed = job
+    every = load()
+    rng, some = np.random.default_rng([seed, *recorder.encode()]), []
+    pool = [q for r in every.values() for q in r]
+    for p in every[recorder]:
+        fits = [q for q in pool if q["ship"] != p["ship"] and q["track"][0, 0] <= p["t"][0] and q["track"][-1, 0] >= p["t"][-1]]
+        some.append(with_ship_of(p, fits[rng.integers(len(fits))]))
+    row = score(recorder, some, errors=False)
+    if row["recordings"] > row["left_out"] and row["miss"] <= 3 and abs(row["clock"]) <= 90:
+        row = score(recorder, some)
+    return recorder, sure(row), row
+
+
+def chance(jobs, times):
+    given = [r["recorder"] for r in csv.DictReader((HERE / "ships.csv").open()) if r["given"] == "yes"]
+    with multiprocessing.Pool(jobs) as pool:
+        out = pool.map(chance_of, [(r, s) for r in given for s in range(times)], chunksize=4)
+    for r in given:
+        k = [row for name, ok, row in out if name == r and ok]
+        print(
+            f"{r} {len(k)} of {times}"
+            + "".join(f"; north {x['north']}, {x['recordings']} of {x['recordings'] + x['left_out']} recordings, miss {x['miss']}" for x in k)
+        )
+    print(f"with the ships of other recordings the rule still gives a north in {sum(ok for _, ok, _ in out)} of {len(out)} trials")
+
+
 def two_questions():
     """Did a recorder turn when it fell over? And would HAT2019-378 fit the ships with its hydrophones as the guide has them?"""
     some, days = load(), {}
@@ -613,6 +663,8 @@ if __name__ == "__main__":
         fit()
     elif what == "break":
         spoil(int(rest[0]) if rest else 1)
+    elif what == "chance":
+        chance(int(rest[0]), int(rest[1]))
     elif what == "questions":
         two_questions()
     elif what == "picture":

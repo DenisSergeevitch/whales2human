@@ -56720,17 +56720,18 @@ Expect `VERDICT HELD` and `swing 25 m (95% 13 to 37), p 0.0050`, for the Gulf `p
 
 ## T-3158 Where is north for the whales?
 
-[Page](../tools/whale-north.md). Program [ships.py](whale-minutes/ships.py), outputs [ships.csv](whale-minutes/ships.csv), [ships-break.txt](whale-minutes/ships-break.txt), [ships-questions.txt](whale-minutes/ships-questions.txt). Without sound, with numpy and scipy, some minutes each:
+[Page](../tools/whale-north.md). Program [ships.py](whale-minutes/ships.py), outputs [ships.csv](whale-minutes/ships.csv), [ships-chance.txt](whale-minutes/ships-chance.txt), [ships-break.txt](whale-minutes/ships-break.txt), [ships-questions.txt](whale-minutes/ships-questions.txt). Without sound, with numpy and scipy:
 
 ```sh
 cd experiments/whale-minutes
-python3 ships.py fit            # writes ships.csv and the columns north and north_error of recorders.csv: no difference expected
-python3 ships.py questions | diff - ships-questions.txt
-python3 ships.py break 4 | diff - ships-break.txt
+python3 ships.py fit                 # some minutes. Writes ships.csv and the columns north, north_error and north_until of recorders.csv
+python3 ships.py questions           # expect ships-questions.txt
+python3 ships.py break 4             # expect the counts of ships-break.txt. The details behind them can differ from one computer to another
+python3 ships.py chance 4 100
 python3 test_tables.py
 ```
 
-From the start it takes 150 daily files of ship positions, about 300 MB each, and 520 recordings: `ships.py days`, `passes`, `hear` and `keep`, see the first lines of the program.
+From the start it takes 150 daily files of ship positions, about 300 MB each, and 803 recordings: `ships.py days`, `passes`, `hear` with 16 ships for each recorder, and `keep`, see the first lines of the program.
 
 ## Overlapping killer whale calls
 
