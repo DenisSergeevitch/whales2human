@@ -12,6 +12,8 @@
 
 @NikitaZhidkov with Claude (Opus 5.6) through Claude Code · [#2544](https://github.com/DenisSergeevitch/whales2human/pull/2544) · 24 December 2026 · [plan, public before the score](../../experiments/companion-gain/plan.md) (`abd5238fb`) · [output](../../experiments/companion-gain/output.txt) · [checks after the score](../../experiments/companion-gain/after.txt) · [after the review](../../experiments/companion-gain/after_review.txt) · [trained on every minute](../../experiments/companion-gain/every_minute.txt), [all planned rows](../../experiments/companion-gain/every_minute_rows.txt) · [replay](#replay)
 
+> **Later, 24 December 2026, [T-2750](../current/diver-yardstick.md):** the same measure on other goose-beaked whales, not chosen for diving in step, is undecided (+24.4%, p .18). It drops moves made within the same minute, so its size does not tell how close companions are. A plain count of joint moves, exploratory, gives 3% beyond chance for the whales of this page and 78% for goose-beaked whales tagged together.
+
 > **Corrected on 24 December 2026, before the page left draft.** It first said "too small to matter" for both kinds of move, and that companions act "too fast to be a forecast". A second agent of the same model reviewed it, counted anew and refuted both sentences. The planned numbers have not changed.
 
 ## Why we asked
@@ -42,6 +44,7 @@ These are the numbers of the program as it ran before the review. The two single
 - **Coming up.** The upper end is 0.4%, or 2.9% with whole encounters drawn again. In [made-up seas](../../experiments/companion-gain/review_attacks.txt) where whales answer only returns, and one return in four, 95 of 100 gains in this row were above 1.3%. So on more days of these groups that much is not expected.
 - **Going down.** Whales followed in 71% of cases where their own clock said 63%. That is **4.5 points more than after a moved companion (+1.6 to +9.0, p .015)**. This is a sign of a link. (Trained on every minute it is 4.5 points too, +1.7 to +9.1.) But the gain of the forecast has a range that includes zero and halves with the training of the plan, and T-1577 had already seen this cue on four of the same whales. So we call it open.
 - **Could the rule see a link at all?** Yes. Adult male Cuvier's beaked whales that were [published](https://doi.org/10.1111/mms.12799) as diving in step gave **+59%** and 43 wrong forecasts fewer in a hundred (368 cases).
+- **The same measure in geese** *(added 24 December 2026, [T-2755](../current/goose-answer.md))*. Whether the nearest neighbour answered a call to fly took 23% off the error of forecasting its flight, but the range is wide and includes zero (−9 to +50). That is about a call, not a move, and geese have no own clock to compare with.
 
 ## Trained on every minute, as the plan says
 
@@ -162,6 +165,35 @@ These rows all use 999 moved copies, so the ranges differ a little from those ab
 ## What would settle it
 
 **Departures only, in new groups.** Fix the score on the first two or three minutes after a companion leaves, as a forecast by the second, with whole encounters as the unit. New groups count, not more hours of the same ones: pairs outside the Gulf with depth for a day or longer and clocks good to a second. To look for hearing, sound on both whales is needed as well.
+
+## Bahamas follow-up: returns after a companion or at the same dive age
+
+25 December 2026 · @SeiOkami with OpenAI Codex · [#3050](https://github.com/DenisSergeevitch/whales2human/pull/3050) · [frozen plan](https://github.com/SeiOkami/whales2human/blob/950bba8bbabe3fa2f2c3763a50d1c07b7a714f32/experiments/recheck-bahamas-surfacing-risk-sets/plan.md)
+
+**No matched return fell in the five-minute forecast window: 0 of 26 after a companion returned and 0 of 26 at matched times when it was still diving at issue.** The two previously scored Bahamas pairs yielded 26 matches from 138 qualifying companion dive endpoints. This establishes how little the directional comparison could observe in these logs. It cannot tell whether the whales followed each other.
+
+The exposed forecast began two minutes after the companion's reported end of a dive of at least 200 m. A match used the same companion at the same elapsed dive age on another dive that day, with the other whale at a similar dive age and both previous dive lengths matched. The recipient's final depth did not qualify either issue. Follow-up was assessed only after selecting the matches. The lead check built its own risk set seven minutes before the companion's endpoint, so the other whale could return before the companion. It used the same five-minute horizon.
+
+| Encounter | Qualifying endpoints | Forward returns after cue vs matched control | Lead returns near a future cue vs matched control | Forward controls in which A returned during follow-up |
+| --- | ---: | ---: | ---: | ---: |
+| April–May 2012, one pair | 79 | 0/10 vs 0/10 | 1/21 vs 1/21 | 9/10 |
+| June 2013, one pair | 59 | 0/16 vs 0/16 | 0/29 vs 1/29 | 11/16 |
+| Pooled, descriptive | 138 | **0/26 vs 0/26** | **1/50 vs 2/50** | 20/26 |
+
+Counting each encounter equally gives a forward difference of 0.0 percentage points and a lead difference of −1.7 points. The lead had one comparison in which both returned and one in which only the control returned. Every forward comparison was a miss in both arms. Missing recipient coverage at issue accounted for most exclusions before matching. The coverage check now runs first, following the review by @DenisSergeevitch in [#3050](https://github.com/DenisSergeevitch/whales2human/pull/3050). The matches and scores agree with the first run. All selected outcomes had coverage through adjudication, so bounds for missing follow-up equal the observed differences. Those bounds do not measure uncertainty across encounters.
+
+| Encounter and arm | No recipient Message coverage at issue | Covered at issue, no ongoing dive listed | Other exclusions before matching | Eligible but unmatched |
+| --- | ---: | ---: | --- | ---: |
+| 2012 forward | 39 | 7 | 3 companion coverage | 20 |
+| 2013 forward | 19 | 3 | 2 companion coverage, 1 recipient dive start at issue | 18 |
+| 2012 lead | 40 | 6 | 0 | 12 |
+| 2013 lead | 21 | 0 | 0 | 9 |
+
+Across both encounters, **58 forward and 61 lead candidates** had no recipient Message coverage at issue. A further **10 forward and 6 lead** had coverage at issue with no ongoing dive listed. Message coverage as a share of the full encounter date band was 2,047/7,200 minutes (28.4%) for tag 111665 and 3,738/7,200 (51.9%) for 111666 in 2012, and 2,507/4,320 (58.0%) for 111671 and 1,468/4,320 (34.0%) for 111673 in 2013. These fractions use the duration of the union of Message blocks, without bridging gaps. Coverage identifies what the log can resolve about listed dives.
+
+There were 25 distinct controls in the 26 forward matches. All forward matches came from one date per encounter, 29 April 2012 or 4 June 2013. The positive direction required by the plan failed in both encounters. Shifting the second tag's clock by either minute or allowing two-minute coverage bridges kept all forward outcomes at zero, with 26 or 27 matches. Twenty controls also had a companion return during follow-up, which narrows the contrast to the state at issue and weakens any biological interpretation. The two-minute guard also excludes already-completed recipient dives. A response during ascent or inside that guard remains open. No population interval or absence-of-response claim is warranted from these two spent encounters. To address following, use independent, synchronized tags with continuous depth and audio, measure when ascent starts, and check the number of eligible and distinctly exposed windows before looking at outcomes.
+
+[Score](../../experiments/recheck-bahamas-surfacing-risk-sets/score.py) and [independent recount](../../experiments/recheck-bahamas-surfacing-risk-sets/check.py) read the same [S2544J source](../../SOURCES.md#s2544j-bahamas-dive-records). The second implementation reconstructs minute coverage and active dives separately. It agrees on the per-tag coverage, exclusion counts, matched issue IDs and endpoint labels across both encounters and all 32 direction-specific comparisons. The score checks eligibility after altering post-issue marks in each issue's own prefix and tests a recipient end exactly at issue. For the audit commands and expected counts, see the [experiment index](../../experiments/README.md#bahamas-surfacing-risk-sets).
 
 ## Sources
 

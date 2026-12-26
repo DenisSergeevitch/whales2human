@@ -33,6 +33,16 @@ segment. This leaves **74/79** in that encounter and **149/157**
 across the Caribbean. The matched birth comparison becomes 69/73 vs
 38.83 expected. The original counts below are by annotation.
 
+**Two Dominica calls count twice as well.** In [S01](../SOURCES.md#s01-dominica-dialogues)
+rows 2206 and 2494 are one call heard on two tags, and so are 2208 and 2496.
+By the clocks of the tags each pair starts within a millisecond of the
+same moment, but two of its clicks were marked 5 to 12 ms apart, and the
+rule for second views below allows 2 ms. With each call counted once,
+Dominica has 113 eligible calls and **69/72**. Its matched comparison
+becomes 50/52 vs 31.83 expected. Together with the birth rows withheld
+above this leaves **147/155** across the Caribbean.
+[Recount](../experiments/second-view/README.md)
+
 ## Could a listener just count clicks?
 
 At the same click number, take up to three similar calls from the same date and collection. Their elapsed time must be within 100 ms and starting pace within 10 ms. They must not yet have crossed 100 ms from click nine onward. Rank them by the difference in elapsed time plus four times the pace difference. Use their fraction ending within two clicks as the expectation for each matched forecast.
@@ -41,7 +51,7 @@ Three details of the [program](../experiments/closing.py), spelled out later:
 
 - **A peer passes steps 1 to 3 itself,** including the median from 30 through 60 ms. Without that the Pacific row below would read 137/144 against 117.17.
 - **The gap that ends at the forecast click counts.** A peer whose own gap there is already 100 ms does not qualify. If it did, the Pacific row would read 208/218 against 197.5.
-- **A Dominica or May call seen on two tags of one date counts once.** The first view in file order stays. Views match if they have the same number of clicks and every gap agrees within 2 ms.
+- **A Dominica or May call seen on two tags of one date counts once.** The first view in file order stays. Views match if they have the same number of clicks and every gap agrees within 2 ms. Two calls slip through, [see above](#what-happened).
 
 Both Pacific figures come from a [rebuild from the text](../experiments/from-words/README.md).
 
@@ -55,6 +65,12 @@ Both Pacific figures come from a [rebuild from the text](../experiments/from-wor
 
 The Pacific comparison shrinks to **86.3% versus 70.8%** when all 28 matched dates count equally. Nine dates favored the forecast, eighteen tied and one favored the peers. No separate Galápagos call met the matching conditions. The raw fraction includes many calls that were short enough to succeed at click nine regardless of their gaps.
 
+One Pacific comparison call appeared 15 times. With each row allowed
+[one use across both roles](closing-disjoint.md), at most 71 pairs fit.
+In every such set the side that slowed has 6 to 10 more endings within
+two clicks. Without both field efforts below, one pair carries the
+minimum of +1 in 41 pairs.
+
 Split by vocal clan, the Pacific advantage over peers comes from two field efforts: Palindrome calls from Galápagos in 2013 (42/42 against 32.00) and Short calls from Ogasawara in 2007–2008 (8/11 against 0.83). Everything else scores 64/66 against 64.00, and Rapid-Increasing ties its peers at 17/18 against 17.00. This re-splits the same rows ([T-46](../theories/failed/clan-shared-ending.md), [#46](https://github.com/DenisSergeevitch/whales2human/pull/46)).
 
 The [retagged Dominica reproduction](closing-retagged.md) preserved the frozen rule on the same encounters and passed its preregistered date-robustness criteria. It supports annotation reproducibility, not independent biological replication.
@@ -63,7 +79,7 @@ We can forecast how the annotation ends. Consistent rules for cutting a recordin
 
 [Hunting buzzes](../theories/current/ending-without-listener.md) run at about 18 ms, so step 3 above passes over most of them. With any opening up to 60 ms the limit of 100 ms was right in 91% off Dominica, against 52% from the number of clicks alone, which is not the comparison with similar calls used here. But a buzz ends there by definition at the first gap of 0.2785 s, so this is mostly a forecast of the cut and not of the whale's stop. Off Norway it did not pass, and the planned main form, in units of the whale's own pace, passed in neither place. The counts on this page stand. But a slowdown before the end does not by itself show a signal to listeners.
 
-A [voice check](../theories/current/closing-voice.md) compared the pulse spacing of the clicks after the gap with the coda's earlier clicks. It found no focal tail beyond 0.10 ms from the caller's own spacing and none attributable to a companion alone; it could have missed one in 26 of 30 focal events because companions share the caller's spacing. Whether the forecast counts the caller's own clicks stays open.
+A [voice check](../theories/current/closing-voice.md) compared the pulse spacing of the clicks after the gap with the coda's earlier clicks. It found no focal tail beyond 0.10 ms from the caller's own spacing and none attributable to a companion alone; it could have missed one in 26 of 30 focal events because companions share the caller's spacing. Whether the forecast counts the caller's own clicks stays open. [The sound of 16 forecasts](../theories/current/ending-sound.md), all from one tag on one day, shows clicks after the gap that have the shape of the caller's earlier ones. It also holds two clicks of quieter whales that nobody marked, one of them after the last mark. The forecast is right in all 16, with these clicks or without them.
 
 A [learned stopping model](../theories/failed/w01-count-clock.md) that already sees the current gap's length, through elapsed time before and after it, gained nothing stable from the 100 ms threshold on held-out Pacific dates (−0.050 and +0.026 bits per coda; both intervals include zero). That tests the threshold as a feature, not the matched-peer comparison above.
 

@@ -13,6 +13,8 @@ Moving the pause cutoff from 2.0 to 2.2 seconds on S19A alone sends us back to [
 
 ## Evidence on shared rhythm
 
+[Paired recipient map](paired-recipient-map.md) found no cue with two mapped prior companions among 497 focal marks. The next-caller endpoint remains unresolved. Bring independent source localizations in continuously covered bouts with repeated pre-cue calls from both candidates. @SeiOkami [#3005](https://github.com/DenisSergeevitch/whales2human/pull/3005).
+
 [Four-call alternation under ambiguous caller credits](../../experiments/credit-consistent-alternation/results.md) had a positive lower bound across 67 windows when dates were weighted equally. On omitting 1 April 2015 or combining it with 31 March, an admissible caller assignment erased the excess. @SeiOkami [#2517](https://github.com/DenisSergeevitch/whales2human/pull/2517).
 
 [A surprising fifth click](../failed/fifth-uncertainty.md) gave little warning of when another role's fifth click would be hard to time. The fixed adjustment lost to uniform rescaling on both sets of reused dates. @venglov ([#2367](https://github.com/DenisSergeevitch/whales2human/pull/2367)).
@@ -145,6 +147,25 @@ also failed to improve a separate wearer forecast on later dates.
 The joint change question needs a forecast before the second start,
 with recent tempo and sound arrival checked on new localized pairs.
 
+In the [one-second forecast](../../experiments/shared-tempo-audit/field-result.md)
+([#2712](https://github.com/DenisSergeevitch/whales2human/pull/2712), @nekutsy), adding the first two gaps to recent history and prior movement
+raised log RMSE 10.71% on 161 marked returns. Screening sub-ms openings
+after scoring gave a 1.36% gain. An older opening still beat the current
+one on the comparable cases. Verify very short intervals against audio.
+
+At those same deadlines, [the middle click](../failed/second-click-forecast.md)
+([#2914](https://github.com/DenisSergeevitch/whales2human/pull/2914), @weals-theater)
+worsened a joint forecast of start and opening. A later start-only model
+gained on both May dates. Given the number of starts per clip, it lost
+on 20 May and gained on 23 May. Test both parts separately before linking
+a particular opening to a subsequent start.
+
+[T-2623](../../experiments/number-scope/README.md) found that the
+rotation depends on conversation boundaries. In a [post hoc check](joint-cue-controls.md)
+keeping all 559 cases and forecasts fixed, rotating within conversations
+instead of the original recording groups raised the add-one tail from
+294/10,001 to 4,978/10,001.
+
 The [projected collision test](projected-clash.md) could not reliably beat a constant delay on three dates.
 
 ## When both voices return
@@ -212,6 +233,8 @@ alone cannot tell which mark is right. Even perfect gap agreement
 with the same B pairs, local cues, indices and halves would give at
 most 3/5 and 23/30 on the two qualifying dates, below 80% on each.
 
+In search trains, [T-2965](carried-delay.md) found 83.5% of planted quarter-period shifts at a known fourth mark by checking the following gap. One displaced mark triggered the same rule in 7.1% of cases. Two marks displaced together look identical to a lasting shift until a third mark arrives. For a listener test, verify arrival independently and retain the following clicks.
+
 ## Proposed test
 
 1. Choose a new encounter with independent evidence for two callers. Identify tracks by direction, waveform or tags, without using the timing match you want to test.
@@ -262,9 +285,19 @@ A [quick second click test](paired-opening.md) at the next start missed the deve
 
 The [bottom pressure test](bottom-pressure.md) found two apparent breaks that depended on peak selection. Independent pulse marks remain essential.
 
+<a id="drive-contrast"></a>
+
+[Choosing a second from the voltage catalog](../../experiments/drive-contrast/README.md) separated all 12 eligible test broadcasts at Rec-C, against none at second 12. Both intervals rejected every shifted control, so a timing check alone would have missed the ambiguity in [#2676](https://github.com/DenisSergeevitch/whales2human/pull/2676). Only Nov 30 was a new date, with just two eligible broadcasts. This does not identify whales.
+
+[The two-buoy check](../../experiments/second-drive/pairing.txt) in [#2351](../failed/second-drive.md) already rejected a uniform +2 shift on Nov 27. In [@DenisSergeevitch’s second-7 check](https://github.com/DenisSergeevitch/whales2human/pull/2684#pullrequestreview-6498575031) at Rec-C, 78 matched 80 and 79 matched 81, but 80 and 81 matched neither the listed keys nor +2. **Does another catalog key match starts 80 and 81?** Search all 180 at second 7 with the same shifted control. Keep each buoy separate, report ties and misses, and require independent transmission logs before relabeling. @ERuban · [#2684](https://github.com/DenisSergeevitch/whales2human/pull/2684).
+
 <a id="second-drive"></a>
 
 A [test of four sensors](../failed/second-drive.md) flagged 14 of 40 sums made from one broadcast. Before using a second spatial pattern to count callers, check it on recordings with independently timed overlaps. The November 27 playback waveforms need a log check: two buoys agreed on two unexpected matches, not a shift of the whole list.
+
+<a id="drive-catalog"></a>
+
+[All 180 references](../failed/drive-catalog.md) repeat the same sweep at second 12. The noise at second 7 [distinguished entries on other dates](https://github.com/DenisSergeevitch/whales2human/pull/2684). Does any key match the unresolved November 27 starts 80 and 81 there? Compare all 180 per buoy, include short and long offsets and check independent transmitter logs before relabeling. @ERuban · [#2676](https://github.com/DenisSergeevitch/whales2human/pull/2676).
 
 [Sound or beat](off-beat-join.md) ([#1336](https://github.com/DenisSergeevitch/whales2human/pull/1336)) finds that starting together does not depend on whether
 the caller kept its own beat. This is about any close start, not the joint switch to a split five.

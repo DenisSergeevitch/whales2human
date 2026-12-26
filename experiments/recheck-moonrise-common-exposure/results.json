@@ -1,0 +1,525 @@
+{
+  "case_blob": "37fc4f15b838a6507d2ada4466693dff0291d12c",
+  "csv_rows": 7974,
+  "panels": {
+    "both": {
+      "full": {
+        "rise": {
+          "rows": 475,
+          "sites": 12,
+          "dates": 343,
+          "months": 98,
+          "sea_months": 109,
+          "cells": 239,
+          "observed": 277.5415,
+          "expected": 268.9671
+        },
+        "set": {
+          "rows": 359,
+          "sites": 12,
+          "dates": 266,
+          "months": 92,
+          "sea_months": 100,
+          "cells": 206,
+          "observed": 197.3752,
+          "expected": 199.5881
+        }
+      },
+      "common": {
+        "rise": {
+          "rows": 294,
+          "sites": 10,
+          "dates": 243,
+          "months": 82,
+          "sea_months": 89,
+          "cells": 135,
+          "observed": 191.6666,
+          "expected": 183.2045
+        },
+        "set": {
+          "rows": 262,
+          "sites": 10,
+          "dates": 212,
+          "months": 82,
+          "sea_months": 89,
+          "cells": 135,
+          "observed": 157.1247,
+          "expected": 160.7506
+        }
+      },
+      "retained": {
+        "rise": {
+          "rows": 0.6189473684210526,
+          "expected": 0.681140927645054
+        },
+        "set": {
+          "rows": 0.7298050139275766,
+          "expected": 0.8054117454898363
+        }
+      },
+      "excluded": {
+        "missing_crossing": {
+          "cells": 167,
+          "rise": 171,
+          "set": 92
+        },
+        "zero_expected_sum": {
+          "cells": 4,
+          "rise": 10,
+          "set": 5
+        }
+      },
+      "shared_cells": 135,
+      "largest_weights": {
+        "cell": [
+          [
+            "gulf",
+            "MC",
+            161
+          ],
+          0.029812731046683326
+        ],
+        "site": [
+          [
+            "gulf",
+            "MC"
+          ],
+          0.5407267684652335
+        ],
+        "sea_month": [
+          [
+            "atlantic",
+            238
+          ],
+          0.047120308144472677
+        ]
+      },
+      "effective_cells": 83.8044564529036,
+      "turns": {
+        "full": {
+          "rise": 0.03187899189157317,
+          "set": -0.011087334365124879,
+          "turn": 0.021483163128349025
+        },
+        "common": {
+          "rise": 0.04618936761924508,
+          "set": -0.02255605888873824,
+          "turn": 0.03437271325399166
+        },
+        "balanced": {
+          "rise": 0.052263174657189326,
+          "set": -0.0040613790808262515,
+          "turn": 0.02816227686900779
+        }
+      },
+      "support_contribution": -0.012889550125642635,
+      "weight_contribution": 0.006210436384983871,
+      "leverage": {
+        "full": 0.5143306004467998,
+        "common": 0.33918702215816166,
+        "balanced": 0
+      },
+      "full_turn_nuisance_bound": 0.041769171637243765,
+      "influence": {
+        "recorder": {
+          "balanced_turn": {
+            "min": [
+              0.02057998126631373,
+              "gulf/DT"
+            ],
+            "max": [
+              0.06594695996131009,
+              "gulf/MC"
+            ],
+            "undefined": 0,
+            "deletions": 13
+          },
+          "weight_contribution": {
+            "min": [
+              0.002232988786048922,
+              "atlantic/NC"
+            ],
+            "max": [
+              0.01170339372658041,
+              "atlantic/WC"
+            ],
+            "undefined": 0,
+            "deletions": 13
+          }
+        },
+        "four_month_block": {
+          "balanced_turn": {
+            "min": [
+              0.010474484201888765,
+              "atlantic/217\u2013220"
+            ],
+            "max": [
+              0.03796235454760964,
+              "atlantic/202\u2013205"
+            ],
+            "undefined": 0,
+            "deletions": 115
+          },
+          "weight_contribution": {
+            "min": [
+              -0.00018287720079544767,
+              "atlantic/227\u2013230"
+            ],
+            "max": [
+              0.011813433088243893,
+              "gulf/207\u2013210"
+            ],
+            "undefined": 0,
+            "deletions": 115
+          }
+        }
+      }
+    },
+    "atlantic": {
+      "full": {
+        "rise": {
+          "rows": 230,
+          "sites": 9,
+          "dates": 136,
+          "months": 36,
+          "sea_months": 36,
+          "cells": 128,
+          "observed": 104.1665,
+          "expected": 103.7437
+        },
+        "set": {
+          "rows": 159,
+          "sites": 9,
+          "dates": 100,
+          "months": 35,
+          "sea_months": 35,
+          "cells": 107,
+          "observed": 63.0006,
+          "expected": 65.9593
+        }
+      },
+      "common": {
+        "rise": {
+          "rows": 122,
+          "sites": 7,
+          "dates": 84,
+          "months": 32,
+          "sea_months": 32,
+          "cells": 61,
+          "observed": 63.458,
+          "expected": 61.9123
+        },
+        "set": {
+          "rows": 94,
+          "sites": 7,
+          "dates": 65,
+          "months": 32,
+          "sea_months": 32,
+          "cells": 61,
+          "observed": 38.7502,
+          "expected": 42.794200000000004
+        }
+      },
+      "retained": {
+        "rise": {
+          "rows": 0.5304347826086957,
+          "expected": 0.5967812985270431
+        },
+        "set": {
+          "rows": 0.5911949685534591,
+          "expected": 0.6487970612180542
+        }
+      },
+      "excluded": {
+        "missing_crossing": {
+          "cells": 109,
+          "rise": 103,
+          "set": 63
+        },
+        "zero_expected_sum": {
+          "cells": 2,
+          "rise": 5,
+          "set": 2
+        }
+      },
+      "shared_cells": 61,
+      "largest_weights": {
+        "cell": [
+          [
+            "atlantic",
+            "WC",
+            238
+          ],
+          0.06418001018488308
+        ],
+        "site": [
+          [
+            "atlantic",
+            "HZ"
+          ],
+          0.23614291769455714
+        ],
+        "sea_month": [
+          [
+            "atlantic",
+            238
+          ],
+          0.16309230126518204
+        ]
+      },
+      "effective_cells": 40.187301591463154,
+      "turns": {
+        "full": {
+          "rise": 0.0040754281946757676,
+          "set": -0.044856449355890726,
+          "turn": 0.024465938775283247
+        },
+        "common": {
+          "rise": 0.024965959914265756,
+          "set": -0.09449878721882876,
+          "turn": 0.05973237356654726
+        },
+        "balanced": {
+          "rise": 0.06402976424241741,
+          "set": -0.028594116861429746,
+          "turn": 0.04631194055192358
+        }
+      },
+      "support_contribution": -0.03526643479126401,
+      "weight_contribution": 0.01342043301462368,
+      "leverage": {
+        "full": 0.5911993142387341,
+        "common": 0.3446746426367591,
+        "balanced": 0
+      },
+      "full_turn_nuisance_bound": 0.04138357096504273,
+      "influence": {
+        "recorder": {
+          "balanced_turn": {
+            "min": [
+              0.02452724756495987,
+              "atlantic/HZ"
+            ],
+            "max": [
+              0.07423256291573035,
+              "atlantic/OC"
+            ],
+            "undefined": 0,
+            "deletions": 10
+          },
+          "weight_contribution": {
+            "min": [
+              -0.001860214362816838,
+              "atlantic/NC"
+            ],
+            "max": [
+              0.0288491245924367,
+              "atlantic/WC"
+            ],
+            "undefined": 0,
+            "deletions": 10
+          }
+        },
+        "four_month_block": {
+          "balanced_turn": {
+            "min": [
+              -0.020995422604774924,
+              "atlantic/217\u2013220"
+            ],
+            "max": [
+              0.08277520819587308,
+              "atlantic/202\u2013205"
+            ],
+            "undefined": 0,
+            "deletions": 37
+          },
+          "weight_contribution": {
+            "min": [
+              -0.007175806584963626,
+              "atlantic/227\u2013230"
+            ],
+            "max": [
+              0.03201508580867976,
+              "atlantic/235\u2013238"
+            ],
+            "undefined": 0,
+            "deletions": 37
+          }
+        }
+      }
+    },
+    "gulf": {
+      "full": {
+        "rise": {
+          "rows": 245,
+          "sites": 3,
+          "dates": 222,
+          "months": 73,
+          "sea_months": 73,
+          "cells": 111,
+          "observed": 173.375,
+          "expected": 165.2234
+        },
+        "set": {
+          "rows": 200,
+          "sites": 3,
+          "dates": 175,
+          "months": 65,
+          "sea_months": 65,
+          "cells": 99,
+          "observed": 134.3746,
+          "expected": 133.6288
+        }
+      },
+      "common": {
+        "rise": {
+          "rows": 172,
+          "sites": 3,
+          "dates": 164,
+          "months": 57,
+          "sea_months": 57,
+          "cells": 74,
+          "observed": 128.2086,
+          "expected": 121.2922
+        },
+        "set": {
+          "rows": 168,
+          "sites": 3,
+          "dates": 151,
+          "months": 57,
+          "sea_months": 57,
+          "cells": 74,
+          "observed": 118.3745,
+          "expected": 117.9564
+        }
+      },
+      "retained": {
+        "rise": {
+          "rows": 0.7020408163265306,
+          "expected": 0.7341103015674535
+        },
+        "set": {
+          "rows": 0.84,
+          "expected": 0.882716899351038
+        }
+      },
+      "excluded": {
+        "missing_crossing": {
+          "cells": 58,
+          "rise": 68,
+          "set": 29
+        },
+        "zero_expected_sum": {
+          "cells": 2,
+          "rise": 5,
+          "set": 3
+        }
+      },
+      "shared_cells": 74,
+      "largest_weights": {
+        "cell": [
+          [
+            "gulf",
+            "MC",
+            161
+          ],
+          0.04192587177787552
+        ],
+        "site": [
+          [
+            "gulf",
+            "MC"
+          ],
+          0.7604281917694503
+        ],
+        "sea_month": [
+          [
+            "gulf",
+            166
+          ],
+          0.051690279576020765
+        ]
+      },
+      "effective_cells": 51.30550475668484,
+      "turns": {
+        "full": {
+          "rise": 0.04933683727607585,
+          "set": 0.00558113221102019,
+          "turn": 0.02187785253252783
+        },
+        "common": {
+          "rise": 0.05702262800081126,
+          "set": 0.0035445300127843193,
+          "turn": 0.02673904899401347
+        },
+        "balanced": {
+          "rise": 0.047482319278698094,
+          "set": 0.0059064599874078475,
+          "turn": 0.020787929645645124
+        }
+      },
+      "support_contribution": -0.0048611964614856396,
+      "weight_contribution": 0.005951119348368346,
+      "leverage": {
+        "full": 0.4649001405095402,
+        "common": 0.3263790524999167,
+        "balanced": 0
+      },
+      "full_turn_nuisance_bound": 0.04705925128039164,
+      "influence": {
+        "recorder": {
+          "balanced_turn": {
+            "min": [
+              0.009849294895695436,
+              "gulf/DT"
+            ],
+            "max": [
+              0.09924745002686576,
+              "gulf/MC"
+            ],
+            "undefined": 0,
+            "deletions": 3
+          },
+          "weight_contribution": {
+            "min": [
+              0.004186991863186919,
+              "gulf/DT"
+            ],
+            "max": [
+              0.012689686040601042,
+              "gulf/MC"
+            ],
+            "undefined": 0,
+            "deletions": 3
+          }
+        },
+        "four_month_block": {
+          "balanced_turn": {
+            "min": [
+              0.008085041603293238,
+              "gulf/156\u2013159"
+            ],
+            "max": [
+              0.03249521795423633,
+              "gulf/194\u2013197"
+            ],
+            "undefined": 0,
+            "deletions": 78
+          },
+          "weight_contribution": {
+            "min": [
+              0.0004813833719878209,
+              "gulf/145\u2013148"
+            ],
+            "max": [
+              0.013382299462139266,
+              "gulf/207\u2013210"
+            ],
+            "undefined": 0,
+            "deletions": 78
+          }
+        }
+      }
+    }
+  }
+}
