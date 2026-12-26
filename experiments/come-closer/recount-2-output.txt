@@ -1,0 +1,2 @@
+evening, first pause, planned: 679 rows, 97 after the cue, extra closing +0.006 m/s
+evening, 8 or 9 s of pause: 679 rows, 344 after the cue, extra closing -0.054 m/s

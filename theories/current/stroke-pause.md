@@ -518,6 +518,16 @@ permutations, so no number changed. p stays 0.053, and the verdict stays
 plan rule p is 0.013, see the
 [correction](#correction-coda-end-unknown-only-above-40-clicks).)
 
+## Later measurement checks
+
+[Two sensors](../failed/second-sensor.md) checked magnetic crossings
+under the earlier end rule. [Stroke replay](../failed/stroke-replay.md)
+checked all 15 delays under the corrected rule. Seven had unstable
+earlier amplitudes. Both oscillations weakened by more than half in
+4/8 stable cases. The rejection of a majority is fragile. Excluding
+already overdue line 741 post hoc gives 4/7. The stroke interpretation
+remains open.
+
 ## Next test
 
 Freeze the plan rule unchanged, for listeners in every direction, and
@@ -538,3 +548,14 @@ the ascent rival. *Earlier version* of this section proposed freezing
 the rule with that restriction ("listeners that are descending or level,
 excluding ascents above 100 m") as the next test, without saying that it
 had been examined.
+
+## Allowing the period to change
+
+The [two-cycle follow-up](../../experiments/recheck-stroke-period/README.md)
+found four stable late cases with weaker movement at the original
+period. Zero recovered when the period could change. Three still
+weakened on both tag sensors and one was mixed. One of the three
+attenuations held at both ±1 s window shifts, on 119b. Two other late
+cases already weakened before the first marked click and had
+unstable histories. No suitable earlier moment matched in the same
+dive. The mechanism and the coda association remain open.

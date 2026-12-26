@@ -1,0 +1,43 @@
+inputs verified: 220 files
+duplicate rounded mark on line 106 4 5
+lines original-class status. Each column = minimum separation / abs median difference (us)
+Order supplied, local, constant, alternating. Negative minimum means interleaved delays.
+9 10 two 7 of 9 20.573/22.396 20.573/22.396 -20.573/22.396 -20.573/22.396
+21 20 two 9 of 9 17.708/18.359 17.708/18.359 -18.229/17.969 -18.229/17.969
+32 31 two 9 of 9 10.938/13.932 10.938/13.932 -13.802/11.328 -13.802/11.328
+34 33 two 8 of 9 10.677/12.240 10.677/12.240 -14.062/10.677 -10.677/11.198
+42 43 two long
+45 44 two long
+72 71 two 9 of 9 8.594/9.375 8.594/9.375 8.594/9.375 -9.375/8.724
+93 92 two 9 of 9 10.938/26.693 10.938/26.693 -27.083/10.938 -27.083/10.938
+95 94 two 9 of 9 11.979/14.453 11.979/14.453 -14.844/12.500 -14.844/12.500
+113 112 unmeasured 6 of 9 NA NA -0.260/0.260 -0.260/0.260
+116 117 two 12 of 12 5.469/7.943 -2.083/7.552 -2.083/7.161 -9.115/0.521
+119 118 two long
+137 136 two 8 of 8 0.260/12.500 0.260/12.500 0.260/12.500 -12.240/0.521
+143 142 two 8 of 8 4.167/5.469 -0.260/4.948 -5.469/2.344 -0.260/4.948
+173 172 two 11 of 11 21.615/21.745 -22.135/10.807 -22.135/10.807 -21.875/21.615
+184 183 two 10 of 10 11.979/17.188 0.000/16.406 -5.208/14.583 -17.708/14.583
+190 189 two 10 of 10 -0.521/7.552 -8.333/4.427 -8.333/4.427 -8.073/0.000
+covered [('two', 16), ('unmeasured', 1)] common 13
+all > 0 12 8 2 0
+all > 4 11 7 1 0
+medians > 4 13 13 12 10
+Follow-up. Wearer line, complete delays, triples: (competing, median, all), any and same sizes
+9 False (69, 69, 1) (54, 54, 1)
+21 True (111, 111, 0) (69, 69, 0)
+32 True (111, 111, 0) (69, 69, 0)
+34 False (99, 81, 1) (69, 51, 1)
+72 True (167, 167, 0) (104, 104, 0)
+93 True (111, 111, 1) (69, 69, 0)
+95 True (111, 111, 0) (69, 69, 0)
+116 True (1001, 287, 0) (239, 75, 0)
+137 True (74, 19, 0) (44, 5, 0)
+143 True (49, 19, 0) (29, 15, 0)
+173 True (491, 491, 0) (251, 251, 0)
+184 True (237, 189, 0) (69, 69, 0)
+190 True (237, 99, 1) (69, 39, 0)
+complete only False size fixed False supported 13 sums 2868 1865 4 pair means 0.76651 0.00291
+complete only False size fixed True supported 13 sums 1204 939 2 pair means 0.78839 0.00254
+complete only True size fixed False supported 11 sums 2700 1715 2 pair means 0.74058 0.00120
+complete only True size fixed True supported 11 sums 1081 834 0 pair means 0.77363 0.00000

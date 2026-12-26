@@ -1,0 +1,3601 @@
+{
+  "audio_placement": {
+    "any": 2,
+    "cases": [
+      {
+        "anchor": 210,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0.5,
+        "tag": "sw061b"
+      },
+      {
+        "anchor": 211,
+        "fully_mapped": false,
+        "known_mapped_seconds": 3.2112083000001803,
+        "tag": "sw061b"
+      },
+      {
+        "anchor": 228,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw061b"
+      },
+      {
+        "anchor": 296,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw061b"
+      },
+      {
+        "anchor": 453,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw061b"
+      },
+      {
+        "anchor": 454,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw061b"
+      },
+      {
+        "anchor": 507,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw061b"
+      },
+      {
+        "anchor": 693,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw061b"
+      },
+      {
+        "anchor": 998,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw061b"
+      },
+      {
+        "anchor": 1203,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw061b"
+      },
+      {
+        "anchor": 1206,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw061b"
+      },
+      {
+        "anchor": 1207,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw061b"
+      },
+      {
+        "anchor": 1208,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw061b"
+      },
+      {
+        "anchor": 1211,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw061b"
+      },
+      {
+        "anchor": 1410,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw078a"
+      },
+      {
+        "anchor": 1424,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw078a"
+      },
+      {
+        "anchor": 1432,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw078a"
+      },
+      {
+        "anchor": 1526,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw085a"
+      },
+      {
+        "anchor": 1535,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw085a"
+      },
+      {
+        "anchor": 1769,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw085a"
+      },
+      {
+        "anchor": 1870,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw085a"
+      },
+      {
+        "anchor": 1913,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw085a"
+      },
+      {
+        "anchor": 1914,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw085a"
+      },
+      {
+        "anchor": 1973,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw090a"
+      },
+      {
+        "anchor": 1974,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw090a"
+      },
+      {
+        "anchor": 2242,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw090a"
+      },
+      {
+        "anchor": 2256,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw090a"
+      },
+      {
+        "anchor": 2734,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw091b"
+      },
+      {
+        "anchor": 2966,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw100b"
+      },
+      {
+        "anchor": 3102,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw103a"
+      },
+      {
+        "anchor": 3112,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw103a"
+      },
+      {
+        "anchor": 3114,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw103a"
+      },
+      {
+        "anchor": 3147,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw103a"
+      },
+      {
+        "anchor": 3390,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw106b"
+      },
+      {
+        "anchor": 3391,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw106b"
+      },
+      {
+        "anchor": 3460,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw115b"
+      },
+      {
+        "anchor": 3465,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw115b"
+      },
+      {
+        "anchor": 3552,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw119a"
+      },
+      {
+        "anchor": 3554,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw119a"
+      },
+      {
+        "anchor": 3555,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw119a"
+      },
+      {
+        "anchor": 3556,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw119a"
+      },
+      {
+        "anchor": 3557,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw119a"
+      },
+      {
+        "anchor": 3725,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw133a"
+      },
+      {
+        "anchor": 3726,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw133a"
+      },
+      {
+        "anchor": 3727,
+        "fully_mapped": false,
+        "known_mapped_seconds": 0,
+        "tag": "sw133a"
+      }
+    ],
+    "full": 0
+  },
+  "bounds": {
+    "A": {
+      "dates": 11,
+      "fixed": 32,
+      "flexible": 13,
+      "gain": [
+        0.0616811088077341,
+        0.2641501948096288
+      ],
+      "min_baseline": 0.35385372375014135,
+      "n": 45,
+      "relative": [
+        0.11633080287528916,
+        0.5088918670241074
+      ],
+      "replaced_retained": []
+    },
+    "A_omit_largest": {
+      "dates": 10,
+      "fixed": 22,
+      "flexible": 9,
+      "gain": [
+        0.07050404688487862,
+        0.2738277500003207
+      ],
+      "min_baseline": 0.3651989684954409,
+      "n": 31,
+      "relative": [
+        0.1291285367591149,
+        0.5175322013985137
+      ],
+      "replaced_retained": []
+    },
+    "B": {
+      "dates": 11,
+      "fixed": 34,
+      "flexible": 11,
+      "gain": [
+        0.016480589269005527,
+        0.20578758657723126
+      ],
+      "min_baseline": 0.3214359660371644,
+      "n": 45,
+      "relative": [
+        0.03432523553592973,
+        0.33762319457890666
+      ],
+      "replaced_retained": []
+    },
+    "B_omit_largest": {
+      "dates": 10,
+      "fixed": 21,
+      "flexible": 10,
+      "gain": [
+        0.012453250338400734,
+        0.21649969134765532
+      ],
+      "min_baseline": 0.32770045607398457,
+      "n": 31,
+      "relative": [
+        0.024923528093736887,
+        0.34136353794486285
+      ],
+      "replaced_retained": []
+    }
+  },
+  "raw_rows": [
+    3933,
+    3840
+  ],
+  "sources": {
+    "S01": "1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2",
+    "S19A": "17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856",
+    "predictions": "13b06afac1325dea05606bed95e5e3f750571ffb19a2953aea31cbe7ecd96f4b"
+  },
+  "tolerances": {
+    "0.5": {
+      "cases": [
+        {
+          "anchor": 210,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 211,
+          "next_gap": 9.914724999999635,
+          "old_h": 0,
+          "old_target": 211,
+          "prior_rec_credit": [
+            14,
+            9,
+            0
+          ],
+          "prior_tag_credit": [
+            98,
+            103,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 213,
+          "s01_target": 214,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 211,
+          "date": "2015-03-02",
+          "h": 1,
+          "mapped_target": 212,
+          "next_gap": 2.7887916999998197,
+          "old_h": 1,
+          "old_target": 212,
+          "prior_rec_credit": [
+            15,
+            9,
+            0
+          ],
+          "prior_tag_credit": [
+            99,
+            103,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 214,
+          "s01_target": 215,
+          "status": "excluded_recorded",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 228,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 229,
+          "next_gap": 4.822294499999771,
+          "old_h": 0,
+          "old_target": 229,
+          "prior_rec_credit": [
+            0,
+            1,
+            0
+          ],
+          "prior_tag_credit": [
+            112,
+            107,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": false,
+          "s01_anchor": 231,
+          "s01_target": 232,
+          "status": "excluded_recorded",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 296,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 297,
+          "next_gap": 2.671296299999085,
+          "old_h": 0,
+          "old_target": 297,
+          "prior_rec_credit": [
+            14,
+            16,
+            0
+          ],
+          "prior_tag_credit": [
+            140,
+            145,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 300,
+          "s01_target": 301,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 453,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 454,
+          "next_gap": 11.357793500001208,
+          "old_h": 0,
+          "old_target": 454,
+          "prior_rec_credit": [
+            17,
+            4,
+            0
+          ],
+          "prior_tag_credit": [
+            250,
+            191,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 459,
+          "s01_target": 460,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 454,
+          "date": "2015-03-02",
+          "h": null,
+          "next_gap": 67.95475599999918,
+          "old_h": null,
+          "old_target": null,
+          "prior_rec_credit": [
+            18,
+            4,
+            0
+          ],
+          "prior_tag_credit": [
+            251,
+            191,
+            0
+          ],
+          "reason": "next_late",
+          "rec_calibrated": true,
+          "s01_anchor": 460,
+          "s01_target": 461,
+          "status": "no_future_row"
+        },
+        {
+          "anchor": 507,
+          "date": "2015-03-02",
+          "h": 1,
+          "mapped_target": 508,
+          "next_gap": 4.379527200000666,
+          "old_h": 1,
+          "old_target": 508,
+          "prior_rec_credit": [
+            0,
+            1,
+            0
+          ],
+          "prior_tag_credit": [
+            278,
+            216,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": false,
+          "s01_anchor": 513,
+          "s01_target": 514,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 693,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 694,
+          "next_gap": 2.920991699998922,
+          "old_h": 0,
+          "old_target": 694,
+          "prior_rec_credit": [
+            134,
+            49,
+            0
+          ],
+          "prior_tag_credit": [
+            412,
+            264,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 700,
+          "s01_target": 701,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 998,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 999,
+          "next_gap": 3.9322057999997924,
+          "old_h": 0,
+          "old_target": 999,
+          "prior_rec_credit": [
+            343,
+            138,
+            0
+          ],
+          "prior_tag_credit": [
+            621,
+            353,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1010,
+          "s01_target": 1011,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1203,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": null,
+          "next_gap": 3.911891600000672,
+          "old_h": 0,
+          "old_target": 1204,
+          "prior_rec_credit": [
+            524,
+            158,
+            0
+          ],
+          "prior_tag_credit": [
+            802,
+            373,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1216,
+          "s01_target": 1217,
+          "status": "retained",
+          "target_relation": "unmatched"
+        },
+        {
+          "anchor": 1206,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 1207,
+          "next_gap": 10.454700000002049,
+          "old_h": 0,
+          "old_target": 1207,
+          "prior_rec_credit": [
+            526,
+            158,
+            0
+          ],
+          "prior_tag_credit": [
+            804,
+            373,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1219,
+          "s01_target": 1220,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1207,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 1208,
+          "next_gap": 11.048216700000921,
+          "old_h": 0,
+          "old_target": 1208,
+          "prior_rec_credit": [
+            527,
+            158,
+            0
+          ],
+          "prior_tag_credit": [
+            805,
+            373,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1220,
+          "s01_target": 1221,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1208,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 1209,
+          "next_gap": 3.827099999998609,
+          "old_h": 0,
+          "old_target": 1209,
+          "prior_rec_credit": [
+            528,
+            158,
+            0
+          ],
+          "prior_tag_credit": [
+            806,
+            373,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1221,
+          "s01_target": 1222,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1211,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 1212,
+          "next_gap": 22.99741670000003,
+          "old_h": null,
+          "old_target": null,
+          "prior_rec_credit": [
+            531,
+            158,
+            0
+          ],
+          "prior_tag_credit": [
+            809,
+            373,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1224,
+          "s01_target": 1225,
+          "status": "no_future_row",
+          "target_relation": "different"
+        },
+        {
+          "anchor": 1410,
+          "date": "2015-03-19",
+          "h": 0,
+          "mapped_target": 1411,
+          "next_gap": 3.2952000000004773,
+          "old_h": 0,
+          "old_target": 1411,
+          "prior_rec_credit": [
+            7,
+            6,
+            0
+          ],
+          "prior_tag_credit": [
+            86,
+            50,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1427,
+          "s01_target": 1428,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1424,
+          "date": "2015-03-19",
+          "h": 0,
+          "mapped_target": 1425,
+          "next_gap": 2.812133299999914,
+          "old_h": 0,
+          "old_target": 1425,
+          "prior_rec_credit": [
+            14,
+            13,
+            0
+          ],
+          "prior_tag_credit": [
+            93,
+            57,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1441,
+          "s01_target": 1442,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1432,
+          "date": "2015-03-19",
+          "h": 0,
+          "mapped_target": 1433,
+          "next_gap": 3.708962099999553,
+          "old_h": 0,
+          "old_target": 1433,
+          "prior_rec_credit": [
+            20,
+            14,
+            0
+          ],
+          "prior_tag_credit": [
+            99,
+            58,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1449,
+          "s01_target": 1450,
+          "status": "excluded_recorded",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1526,
+          "date": "2015-03-26",
+          "h": null,
+          "old_h": 1,
+          "old_target": 1527,
+          "prior_rec_credit": [
+            0,
+            2,
+            0
+          ],
+          "prior_tag_credit": [
+            0,
+            2,
+            0
+          ],
+          "reason": "prior_role_credit_failed",
+          "rec_calibrated": false,
+          "s01_anchor": 1550,
+          "status": "excluded_recorded"
+        },
+        {
+          "anchor": 1535,
+          "date": "2015-03-26",
+          "h": 1,
+          "mapped_target": 1536,
+          "next_gap": 2.4802409999999924,
+          "old_h": 1,
+          "old_target": 1536,
+          "prior_rec_credit": [
+            5,
+            6,
+            0
+          ],
+          "prior_tag_credit": [
+            5,
+            6,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1559,
+          "s01_target": 1560,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1769,
+          "date": "2015-03-26",
+          "h": 0,
+          "mapped_target": 1770,
+          "next_gap": 2.308595000000423,
+          "old_h": 0,
+          "old_target": 1770,
+          "prior_rec_credit": [
+            12,
+            13,
+            0
+          ],
+          "prior_tag_credit": [
+            135,
+            103,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1799,
+          "s01_target": 1800,
+          "status": "excluded_recorded",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1870,
+          "date": "2015-03-26",
+          "h": 1,
+          "mapped_target": 1871,
+          "next_gap": 0.2957953000004636,
+          "old_h": 1,
+          "old_target": 1871,
+          "prior_rec_credit": [
+            0,
+            1,
+            0
+          ],
+          "prior_tag_credit": [
+            183,
+            154,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": false,
+          "s01_anchor": 1900,
+          "s01_target": 1901,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1913,
+          "date": "2015-03-26",
+          "h": 0,
+          "mapped_target": 1914,
+          "next_gap": 6.952438799999072,
+          "old_h": 0,
+          "old_target": 1914,
+          "prior_rec_credit": [
+            10,
+            13,
+            0
+          ],
+          "prior_tag_credit": [
+            202,
+            176,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1946,
+          "s01_target": 1947,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1914,
+          "date": "2015-03-26",
+          "h": 0,
+          "mapped_target": 1915,
+          "next_gap": 2.467899999999645,
+          "old_h": 0,
+          "old_target": 1915,
+          "prior_rec_credit": [
+            11,
+            13,
+            0
+          ],
+          "prior_tag_credit": [
+            203,
+            176,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1947,
+          "s01_target": 1948,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1973,
+          "date": "2015-03-31",
+          "h": 0,
+          "mapped_target": 1974,
+          "next_gap": 8.65159170000004,
+          "old_h": 0,
+          "old_target": 1974,
+          "prior_rec_credit": [
+            10,
+            12,
+            0
+          ],
+          "prior_tag_credit": [
+            10,
+            12,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 2006,
+          "s01_target": 2007,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1974,
+          "date": "2015-03-31",
+          "h": 1,
+          "mapped_target": 1975,
+          "next_gap": 4.446408399999996,
+          "old_h": 1,
+          "old_target": 1975,
+          "prior_rec_credit": [
+            11,
+            12,
+            0
+          ],
+          "prior_tag_credit": [
+            11,
+            12,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 2007,
+          "s01_target": 2008,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 2242,
+          "date": "2015-03-31",
+          "h": 1,
+          "mapped_target": 2243,
+          "next_gap": 2.4865081000025384,
+          "old_h": 1,
+          "old_target": 2243,
+          "prior_rec_credit": [
+            3,
+            3,
+            0
+          ],
+          "prior_tag_credit": [
+            162,
+            127,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 2276,
+          "s01_target": 2277,
+          "status": "excluded_recorded",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 2256,
+          "date": "2015-03-31",
+          "h": 0,
+          "mapped_target": 2257,
+          "next_gap": 3.958558299993456,
+          "old_h": 0,
+          "old_target": 2257,
+          "prior_rec_credit": [
+            10,
+            9,
+            0
+          ],
+          "prior_tag_credit": [
+            169,
+            133,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 2290,
+          "s01_target": 2291,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 2734,
+          "date": "2015-04-01",
+          "h": 0,
+          "mapped_target": 2735,
+          "next_gap": 3.914108299999498,
+          "old_h": 0,
+          "old_target": 2735,
+          "prior_rec_credit": [
+            0,
+            1,
+            0
+          ],
+          "prior_tag_credit": [
+            15,
+            21,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": false,
+          "s01_anchor": 2770,
+          "s01_target": 2771,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 2966,
+          "date": "2015-04-10",
+          "h": 0,
+          "mapped_target": 2967,
+          "next_gap": 4.598633300000017,
+          "old_h": 0,
+          "old_target": 2967,
+          "prior_rec_credit": [
+            3,
+            2,
+            0
+          ],
+          "prior_tag_credit": [
+            31,
+            18,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3004,
+          "s01_target": 3005,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3102,
+          "date": "2016-04-12",
+          "h": null,
+          "old_h": null,
+          "old_target": null,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "no_future_row"
+        },
+        {
+          "anchor": 3112,
+          "date": "2016-04-12",
+          "h": null,
+          "old_h": 0,
+          "old_target": 3113,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "retained"
+        },
+        {
+          "anchor": 3114,
+          "date": "2016-04-12",
+          "h": null,
+          "old_h": 0,
+          "old_target": 3115,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "excluded_recorded"
+        },
+        {
+          "anchor": 3147,
+          "date": "2016-04-12",
+          "h": null,
+          "old_h": null,
+          "old_target": null,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "no_future_row"
+        },
+        {
+          "anchor": 3390,
+          "date": "2014-04-16",
+          "h": 0,
+          "mapped_target": 3391,
+          "next_gap": 8.141240900000412,
+          "old_h": 0,
+          "old_target": 3391,
+          "prior_rec_credit": [
+            3,
+            5,
+            0
+          ],
+          "prior_tag_credit": [
+            30,
+            29,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3296,
+          "s01_target": 3297,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3391,
+          "date": "2014-04-16",
+          "h": null,
+          "old_h": null,
+          "old_target": null,
+          "prior_rec_credit": [
+            4,
+            5,
+            0
+          ],
+          "prior_tag_credit": [
+            31,
+            29,
+            0
+          ],
+          "reason": "no_next_row",
+          "rec_calibrated": true,
+          "s01_anchor": 3297,
+          "status": "no_future_row"
+        },
+        {
+          "anchor": 3460,
+          "date": "2016-04-24",
+          "h": null,
+          "old_h": 1,
+          "old_target": 3461,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "retained"
+        },
+        {
+          "anchor": 3465,
+          "date": "2016-04-24",
+          "h": 0,
+          "mapped_target": 3466,
+          "next_gap": 4.629035999999985,
+          "old_h": 0,
+          "old_target": 3466,
+          "prior_rec_credit": [
+            9,
+            7,
+            0
+          ],
+          "prior_tag_credit": [
+            9,
+            7,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3371,
+          "s01_target": 3372,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3552,
+          "date": "2014-04-29",
+          "h": 0,
+          "mapped_target": 3553,
+          "next_gap": 4.3923415999997815,
+          "old_h": 0,
+          "old_target": 3553,
+          "prior_rec_credit": [
+            13,
+            5,
+            0
+          ],
+          "prior_tag_credit": [
+            29,
+            30,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3458,
+          "s01_target": 3459,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3554,
+          "date": "2014-04-29",
+          "h": 0,
+          "mapped_target": 3555,
+          "next_gap": 8.59198329999981,
+          "old_h": 0,
+          "old_target": 3555,
+          "prior_rec_credit": [
+            15,
+            5,
+            0
+          ],
+          "prior_tag_credit": [
+            31,
+            30,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3460,
+          "s01_target": 3461,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3555,
+          "date": "2014-04-29",
+          "h": 0,
+          "mapped_target": 3556,
+          "next_gap": 6.5502582999997685,
+          "old_h": 0,
+          "old_target": 3556,
+          "prior_rec_credit": [
+            16,
+            5,
+            0
+          ],
+          "prior_tag_credit": [
+            32,
+            30,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3461,
+          "s01_target": 3462,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3556,
+          "date": "2014-04-29",
+          "h": 0,
+          "mapped_target": 3557,
+          "next_gap": 5.409700000000157,
+          "old_h": 0,
+          "old_target": 3557,
+          "prior_rec_credit": [
+            17,
+            5,
+            0
+          ],
+          "prior_tag_credit": [
+            33,
+            30,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3462,
+          "s01_target": 3463,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3557,
+          "date": "2014-04-29",
+          "h": 0,
+          "mapped_target": 3558,
+          "next_gap": 3.511491699999624,
+          "old_h": 0,
+          "old_target": 3558,
+          "prior_rec_credit": [
+            18,
+            5,
+            0
+          ],
+          "prior_tag_credit": [
+            34,
+            30,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3463,
+          "s01_target": 3464,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3725,
+          "date": "2016-05-12",
+          "h": null,
+          "old_h": 0,
+          "old_target": 3726,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "retained"
+        },
+        {
+          "anchor": 3726,
+          "date": "2016-05-12",
+          "h": null,
+          "old_h": 0,
+          "old_target": 3727,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "retained"
+        },
+        {
+          "anchor": 3727,
+          "date": "2016-05-12",
+          "h": null,
+          "old_h": 1,
+          "old_target": 3728,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "excluded_recorded"
+        }
+      ],
+      "link_sha256": "123934fc9c03d73bf1ac791de03d9d8f86daad22b85c69ba97d129f6b9ac8251",
+      "mutual_links": 3521,
+      "summary": {
+        "by_date": {
+          "2014-04-16": {
+            "H0": 1,
+            "cases": 2,
+            "no_next_row": 1,
+            "scoreable": 1
+          },
+          "2014-04-29": {
+            "H0": 5,
+            "cases": 5,
+            "scoreable": 5
+          },
+          "2015-03-02": {
+            "H0": 11,
+            "H1": 2,
+            "cases": 14,
+            "next_late": 1,
+            "scoreable": 13
+          },
+          "2015-03-19": {
+            "H0": 3,
+            "cases": 3,
+            "scoreable": 3
+          },
+          "2015-03-26": {
+            "H0": 3,
+            "H1": 2,
+            "cases": 6,
+            "prior_role_credit_failed": 1,
+            "scoreable": 5
+          },
+          "2015-03-31": {
+            "H0": 2,
+            "H1": 2,
+            "cases": 4,
+            "scoreable": 4
+          },
+          "2015-04-01": {
+            "H0": 1,
+            "cases": 1,
+            "scoreable": 1
+          },
+          "2015-04-10": {
+            "H0": 1,
+            "cases": 1,
+            "scoreable": 1
+          },
+          "2016-04-12": {
+            "cases": 4,
+            "no_anchor_link": 4
+          },
+          "2016-04-24": {
+            "H0": 1,
+            "cases": 2,
+            "no_anchor_link": 1,
+            "scoreable": 1
+          },
+          "2016-05-12": {
+            "cases": 3,
+            "no_anchor_link": 3
+          }
+        },
+        "reasons": {
+          "next_late": 1,
+          "no_anchor_link": 8,
+          "no_next_row": 1,
+          "prior_role_credit_failed": 1,
+          "scoreable": 34
+        },
+        "rec_calibrated_scoreable": 30,
+        "retained_pairs": {
+          "0\u21920": 24,
+          "1\u21921": 4
+        },
+        "scoreable_pairs": {
+          "0\u21920": 27,
+          "1\u21921": 6,
+          "None\u21920": 1
+        }
+      }
+    },
+    "1.0": {
+      "cases": [
+        {
+          "anchor": 210,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 211,
+          "next_gap": 9.914724999999635,
+          "old_h": 0,
+          "old_target": 211,
+          "prior_rec_credit": [
+            14,
+            9,
+            0
+          ],
+          "prior_tag_credit": [
+            98,
+            103,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 213,
+          "s01_target": 214,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 211,
+          "date": "2015-03-02",
+          "h": 1,
+          "mapped_target": 212,
+          "next_gap": 2.7887916999998197,
+          "old_h": 1,
+          "old_target": 212,
+          "prior_rec_credit": [
+            15,
+            9,
+            0
+          ],
+          "prior_tag_credit": [
+            99,
+            103,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 214,
+          "s01_target": 215,
+          "status": "excluded_recorded",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 228,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 229,
+          "next_gap": 4.822294499999771,
+          "old_h": 0,
+          "old_target": 229,
+          "prior_rec_credit": [
+            0,
+            1,
+            0
+          ],
+          "prior_tag_credit": [
+            112,
+            107,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": false,
+          "s01_anchor": 231,
+          "s01_target": 232,
+          "status": "excluded_recorded",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 296,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 297,
+          "next_gap": 2.671296299999085,
+          "old_h": 0,
+          "old_target": 297,
+          "prior_rec_credit": [
+            14,
+            16,
+            0
+          ],
+          "prior_tag_credit": [
+            140,
+            145,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 300,
+          "s01_target": 301,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 453,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 454,
+          "next_gap": 11.357793500001208,
+          "old_h": 0,
+          "old_target": 454,
+          "prior_rec_credit": [
+            17,
+            4,
+            0
+          ],
+          "prior_tag_credit": [
+            250,
+            191,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 459,
+          "s01_target": 460,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 454,
+          "date": "2015-03-02",
+          "h": null,
+          "next_gap": 67.95475599999918,
+          "old_h": null,
+          "old_target": null,
+          "prior_rec_credit": [
+            18,
+            4,
+            0
+          ],
+          "prior_tag_credit": [
+            251,
+            191,
+            0
+          ],
+          "reason": "next_late",
+          "rec_calibrated": true,
+          "s01_anchor": 460,
+          "s01_target": 461,
+          "status": "no_future_row"
+        },
+        {
+          "anchor": 507,
+          "date": "2015-03-02",
+          "h": 1,
+          "mapped_target": 508,
+          "next_gap": 4.379527200000666,
+          "old_h": 1,
+          "old_target": 508,
+          "prior_rec_credit": [
+            0,
+            1,
+            0
+          ],
+          "prior_tag_credit": [
+            278,
+            216,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": false,
+          "s01_anchor": 513,
+          "s01_target": 514,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 693,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 694,
+          "next_gap": 2.920991699998922,
+          "old_h": 0,
+          "old_target": 694,
+          "prior_rec_credit": [
+            134,
+            49,
+            0
+          ],
+          "prior_tag_credit": [
+            412,
+            264,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 700,
+          "s01_target": 701,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 998,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 999,
+          "next_gap": 3.9322057999997924,
+          "old_h": 0,
+          "old_target": 999,
+          "prior_rec_credit": [
+            343,
+            138,
+            0
+          ],
+          "prior_tag_credit": [
+            621,
+            353,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1010,
+          "s01_target": 1011,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1203,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": null,
+          "next_gap": 3.911891600000672,
+          "old_h": 0,
+          "old_target": 1204,
+          "prior_rec_credit": [
+            524,
+            158,
+            0
+          ],
+          "prior_tag_credit": [
+            802,
+            373,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1216,
+          "s01_target": 1217,
+          "status": "retained",
+          "target_relation": "unmatched"
+        },
+        {
+          "anchor": 1206,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 1207,
+          "next_gap": 10.454700000002049,
+          "old_h": 0,
+          "old_target": 1207,
+          "prior_rec_credit": [
+            526,
+            158,
+            0
+          ],
+          "prior_tag_credit": [
+            804,
+            373,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1219,
+          "s01_target": 1220,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1207,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 1208,
+          "next_gap": 11.048216700000921,
+          "old_h": 0,
+          "old_target": 1208,
+          "prior_rec_credit": [
+            527,
+            158,
+            0
+          ],
+          "prior_tag_credit": [
+            805,
+            373,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1220,
+          "s01_target": 1221,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1208,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 1209,
+          "next_gap": 3.827099999998609,
+          "old_h": 0,
+          "old_target": 1209,
+          "prior_rec_credit": [
+            528,
+            158,
+            0
+          ],
+          "prior_tag_credit": [
+            806,
+            373,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1221,
+          "s01_target": 1222,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1211,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 1212,
+          "next_gap": 22.99741670000003,
+          "old_h": null,
+          "old_target": null,
+          "prior_rec_credit": [
+            531,
+            158,
+            0
+          ],
+          "prior_tag_credit": [
+            809,
+            373,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1224,
+          "s01_target": 1225,
+          "status": "no_future_row",
+          "target_relation": "different"
+        },
+        {
+          "anchor": 1410,
+          "date": "2015-03-19",
+          "h": 0,
+          "mapped_target": 1411,
+          "next_gap": 3.2952000000004773,
+          "old_h": 0,
+          "old_target": 1411,
+          "prior_rec_credit": [
+            7,
+            6,
+            0
+          ],
+          "prior_tag_credit": [
+            86,
+            50,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1427,
+          "s01_target": 1428,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1424,
+          "date": "2015-03-19",
+          "h": 0,
+          "mapped_target": 1425,
+          "next_gap": 2.812133299999914,
+          "old_h": 0,
+          "old_target": 1425,
+          "prior_rec_credit": [
+            14,
+            13,
+            0
+          ],
+          "prior_tag_credit": [
+            93,
+            57,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1441,
+          "s01_target": 1442,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1432,
+          "date": "2015-03-19",
+          "h": 0,
+          "mapped_target": 1433,
+          "next_gap": 3.708962099999553,
+          "old_h": 0,
+          "old_target": 1433,
+          "prior_rec_credit": [
+            20,
+            14,
+            0
+          ],
+          "prior_tag_credit": [
+            99,
+            58,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1449,
+          "s01_target": 1450,
+          "status": "excluded_recorded",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1526,
+          "date": "2015-03-26",
+          "h": null,
+          "old_h": 1,
+          "old_target": 1527,
+          "prior_rec_credit": [
+            0,
+            2,
+            0
+          ],
+          "prior_tag_credit": [
+            0,
+            2,
+            0
+          ],
+          "reason": "prior_role_credit_failed",
+          "rec_calibrated": false,
+          "s01_anchor": 1550,
+          "status": "excluded_recorded"
+        },
+        {
+          "anchor": 1535,
+          "date": "2015-03-26",
+          "h": 1,
+          "mapped_target": 1536,
+          "next_gap": 2.4802409999999924,
+          "old_h": 1,
+          "old_target": 1536,
+          "prior_rec_credit": [
+            5,
+            6,
+            0
+          ],
+          "prior_tag_credit": [
+            5,
+            6,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1559,
+          "s01_target": 1560,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1769,
+          "date": "2015-03-26",
+          "h": 0,
+          "mapped_target": 1770,
+          "next_gap": 2.308595000000423,
+          "old_h": 0,
+          "old_target": 1770,
+          "prior_rec_credit": [
+            12,
+            13,
+            0
+          ],
+          "prior_tag_credit": [
+            135,
+            103,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1799,
+          "s01_target": 1800,
+          "status": "excluded_recorded",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1870,
+          "date": "2015-03-26",
+          "h": 1,
+          "mapped_target": 1871,
+          "next_gap": 0.2957953000004636,
+          "old_h": 1,
+          "old_target": 1871,
+          "prior_rec_credit": [
+            0,
+            1,
+            0
+          ],
+          "prior_tag_credit": [
+            183,
+            154,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": false,
+          "s01_anchor": 1900,
+          "s01_target": 1901,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1913,
+          "date": "2015-03-26",
+          "h": 0,
+          "mapped_target": 1914,
+          "next_gap": 6.952438799999072,
+          "old_h": 0,
+          "old_target": 1914,
+          "prior_rec_credit": [
+            10,
+            13,
+            0
+          ],
+          "prior_tag_credit": [
+            202,
+            176,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1946,
+          "s01_target": 1947,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1914,
+          "date": "2015-03-26",
+          "h": 0,
+          "mapped_target": 1915,
+          "next_gap": 2.467899999999645,
+          "old_h": 0,
+          "old_target": 1915,
+          "prior_rec_credit": [
+            11,
+            13,
+            0
+          ],
+          "prior_tag_credit": [
+            203,
+            176,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1947,
+          "s01_target": 1948,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1973,
+          "date": "2015-03-31",
+          "h": 0,
+          "mapped_target": 1974,
+          "next_gap": 8.65159170000004,
+          "old_h": 0,
+          "old_target": 1974,
+          "prior_rec_credit": [
+            10,
+            12,
+            0
+          ],
+          "prior_tag_credit": [
+            10,
+            12,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 2006,
+          "s01_target": 2007,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1974,
+          "date": "2015-03-31",
+          "h": 1,
+          "mapped_target": 1975,
+          "next_gap": 4.446408399999996,
+          "old_h": 1,
+          "old_target": 1975,
+          "prior_rec_credit": [
+            11,
+            12,
+            0
+          ],
+          "prior_tag_credit": [
+            11,
+            12,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 2007,
+          "s01_target": 2008,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 2242,
+          "date": "2015-03-31",
+          "h": 1,
+          "mapped_target": 2243,
+          "next_gap": 2.4865081000025384,
+          "old_h": 1,
+          "old_target": 2243,
+          "prior_rec_credit": [
+            3,
+            3,
+            0
+          ],
+          "prior_tag_credit": [
+            162,
+            127,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 2276,
+          "s01_target": 2277,
+          "status": "excluded_recorded",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 2256,
+          "date": "2015-03-31",
+          "h": 0,
+          "mapped_target": 2257,
+          "next_gap": 3.958558299993456,
+          "old_h": 0,
+          "old_target": 2257,
+          "prior_rec_credit": [
+            10,
+            9,
+            0
+          ],
+          "prior_tag_credit": [
+            169,
+            133,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 2290,
+          "s01_target": 2291,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 2734,
+          "date": "2015-04-01",
+          "h": 0,
+          "mapped_target": 2735,
+          "next_gap": 3.914108299999498,
+          "old_h": 0,
+          "old_target": 2735,
+          "prior_rec_credit": [
+            0,
+            1,
+            0
+          ],
+          "prior_tag_credit": [
+            15,
+            21,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": false,
+          "s01_anchor": 2770,
+          "s01_target": 2771,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 2966,
+          "date": "2015-04-10",
+          "h": 0,
+          "mapped_target": 2967,
+          "next_gap": 4.598633300000017,
+          "old_h": 0,
+          "old_target": 2967,
+          "prior_rec_credit": [
+            3,
+            2,
+            0
+          ],
+          "prior_tag_credit": [
+            31,
+            18,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3004,
+          "s01_target": 3005,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3102,
+          "date": "2016-04-12",
+          "h": null,
+          "old_h": null,
+          "old_target": null,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "no_future_row"
+        },
+        {
+          "anchor": 3112,
+          "date": "2016-04-12",
+          "h": null,
+          "old_h": 0,
+          "old_target": 3113,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "retained"
+        },
+        {
+          "anchor": 3114,
+          "date": "2016-04-12",
+          "h": null,
+          "old_h": 0,
+          "old_target": 3115,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "excluded_recorded"
+        },
+        {
+          "anchor": 3147,
+          "date": "2016-04-12",
+          "h": null,
+          "old_h": null,
+          "old_target": null,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "no_future_row"
+        },
+        {
+          "anchor": 3390,
+          "date": "2014-04-16",
+          "h": 0,
+          "mapped_target": 3391,
+          "next_gap": 8.141240900000412,
+          "old_h": 0,
+          "old_target": 3391,
+          "prior_rec_credit": [
+            3,
+            5,
+            0
+          ],
+          "prior_tag_credit": [
+            30,
+            29,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3296,
+          "s01_target": 3297,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3391,
+          "date": "2014-04-16",
+          "h": null,
+          "old_h": null,
+          "old_target": null,
+          "prior_rec_credit": [
+            4,
+            5,
+            0
+          ],
+          "prior_tag_credit": [
+            31,
+            29,
+            0
+          ],
+          "reason": "no_next_row",
+          "rec_calibrated": true,
+          "s01_anchor": 3297,
+          "status": "no_future_row"
+        },
+        {
+          "anchor": 3460,
+          "date": "2016-04-24",
+          "h": null,
+          "old_h": 1,
+          "old_target": 3461,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "retained"
+        },
+        {
+          "anchor": 3465,
+          "date": "2016-04-24",
+          "h": 0,
+          "mapped_target": 3466,
+          "next_gap": 4.629035999999985,
+          "old_h": 0,
+          "old_target": 3466,
+          "prior_rec_credit": [
+            9,
+            7,
+            0
+          ],
+          "prior_tag_credit": [
+            9,
+            7,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3371,
+          "s01_target": 3372,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3552,
+          "date": "2014-04-29",
+          "h": 0,
+          "mapped_target": 3553,
+          "next_gap": 4.3923415999997815,
+          "old_h": 0,
+          "old_target": 3553,
+          "prior_rec_credit": [
+            13,
+            5,
+            0
+          ],
+          "prior_tag_credit": [
+            29,
+            30,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3458,
+          "s01_target": 3459,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3554,
+          "date": "2014-04-29",
+          "h": 0,
+          "mapped_target": 3555,
+          "next_gap": 8.59198329999981,
+          "old_h": 0,
+          "old_target": 3555,
+          "prior_rec_credit": [
+            15,
+            5,
+            0
+          ],
+          "prior_tag_credit": [
+            31,
+            30,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3460,
+          "s01_target": 3461,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3555,
+          "date": "2014-04-29",
+          "h": 0,
+          "mapped_target": 3556,
+          "next_gap": 6.5502582999997685,
+          "old_h": 0,
+          "old_target": 3556,
+          "prior_rec_credit": [
+            16,
+            5,
+            0
+          ],
+          "prior_tag_credit": [
+            32,
+            30,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3461,
+          "s01_target": 3462,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3556,
+          "date": "2014-04-29",
+          "h": 0,
+          "mapped_target": 3557,
+          "next_gap": 5.409700000000157,
+          "old_h": 0,
+          "old_target": 3557,
+          "prior_rec_credit": [
+            17,
+            5,
+            0
+          ],
+          "prior_tag_credit": [
+            33,
+            30,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3462,
+          "s01_target": 3463,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3557,
+          "date": "2014-04-29",
+          "h": 0,
+          "mapped_target": 3558,
+          "next_gap": 3.511491699999624,
+          "old_h": 0,
+          "old_target": 3558,
+          "prior_rec_credit": [
+            18,
+            5,
+            0
+          ],
+          "prior_tag_credit": [
+            34,
+            30,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3463,
+          "s01_target": 3464,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3725,
+          "date": "2016-05-12",
+          "h": null,
+          "old_h": 0,
+          "old_target": 3726,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "retained"
+        },
+        {
+          "anchor": 3726,
+          "date": "2016-05-12",
+          "h": null,
+          "old_h": 0,
+          "old_target": 3727,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "retained"
+        },
+        {
+          "anchor": 3727,
+          "date": "2016-05-12",
+          "h": null,
+          "old_h": 1,
+          "old_target": 3728,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "excluded_recorded"
+        }
+      ],
+      "link_sha256": "123934fc9c03d73bf1ac791de03d9d8f86daad22b85c69ba97d129f6b9ac8251",
+      "mutual_links": 3521,
+      "summary": {
+        "by_date": {
+          "2014-04-16": {
+            "H0": 1,
+            "cases": 2,
+            "no_next_row": 1,
+            "scoreable": 1
+          },
+          "2014-04-29": {
+            "H0": 5,
+            "cases": 5,
+            "scoreable": 5
+          },
+          "2015-03-02": {
+            "H0": 11,
+            "H1": 2,
+            "cases": 14,
+            "next_late": 1,
+            "scoreable": 13
+          },
+          "2015-03-19": {
+            "H0": 3,
+            "cases": 3,
+            "scoreable": 3
+          },
+          "2015-03-26": {
+            "H0": 3,
+            "H1": 2,
+            "cases": 6,
+            "prior_role_credit_failed": 1,
+            "scoreable": 5
+          },
+          "2015-03-31": {
+            "H0": 2,
+            "H1": 2,
+            "cases": 4,
+            "scoreable": 4
+          },
+          "2015-04-01": {
+            "H0": 1,
+            "cases": 1,
+            "scoreable": 1
+          },
+          "2015-04-10": {
+            "H0": 1,
+            "cases": 1,
+            "scoreable": 1
+          },
+          "2016-04-12": {
+            "cases": 4,
+            "no_anchor_link": 4
+          },
+          "2016-04-24": {
+            "H0": 1,
+            "cases": 2,
+            "no_anchor_link": 1,
+            "scoreable": 1
+          },
+          "2016-05-12": {
+            "cases": 3,
+            "no_anchor_link": 3
+          }
+        },
+        "reasons": {
+          "next_late": 1,
+          "no_anchor_link": 8,
+          "no_next_row": 1,
+          "prior_role_credit_failed": 1,
+          "scoreable": 34
+        },
+        "rec_calibrated_scoreable": 30,
+        "retained_pairs": {
+          "0\u21920": 24,
+          "1\u21921": 4
+        },
+        "scoreable_pairs": {
+          "0\u21920": 27,
+          "1\u21921": 6,
+          "None\u21920": 1
+        }
+      }
+    },
+    "2.0": {
+      "cases": [
+        {
+          "anchor": 210,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 211,
+          "next_gap": 9.914724999999635,
+          "old_h": 0,
+          "old_target": 211,
+          "prior_rec_credit": [
+            14,
+            9,
+            0
+          ],
+          "prior_tag_credit": [
+            98,
+            103,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 213,
+          "s01_target": 214,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 211,
+          "date": "2015-03-02",
+          "h": 1,
+          "mapped_target": 212,
+          "next_gap": 2.7887916999998197,
+          "old_h": 1,
+          "old_target": 212,
+          "prior_rec_credit": [
+            15,
+            9,
+            0
+          ],
+          "prior_tag_credit": [
+            99,
+            103,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 214,
+          "s01_target": 215,
+          "status": "excluded_recorded",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 228,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 229,
+          "next_gap": 4.822294499999771,
+          "old_h": 0,
+          "old_target": 229,
+          "prior_rec_credit": [
+            0,
+            1,
+            0
+          ],
+          "prior_tag_credit": [
+            112,
+            107,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": false,
+          "s01_anchor": 231,
+          "s01_target": 232,
+          "status": "excluded_recorded",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 296,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 297,
+          "next_gap": 2.671296299999085,
+          "old_h": 0,
+          "old_target": 297,
+          "prior_rec_credit": [
+            14,
+            16,
+            0
+          ],
+          "prior_tag_credit": [
+            140,
+            145,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 300,
+          "s01_target": 301,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 453,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 454,
+          "next_gap": 11.357793500001208,
+          "old_h": 0,
+          "old_target": 454,
+          "prior_rec_credit": [
+            17,
+            4,
+            0
+          ],
+          "prior_tag_credit": [
+            250,
+            191,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 459,
+          "s01_target": 460,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 454,
+          "date": "2015-03-02",
+          "h": null,
+          "next_gap": 67.95475599999918,
+          "old_h": null,
+          "old_target": null,
+          "prior_rec_credit": [
+            18,
+            4,
+            0
+          ],
+          "prior_tag_credit": [
+            251,
+            191,
+            0
+          ],
+          "reason": "next_late",
+          "rec_calibrated": true,
+          "s01_anchor": 460,
+          "s01_target": 461,
+          "status": "no_future_row"
+        },
+        {
+          "anchor": 507,
+          "date": "2015-03-02",
+          "h": 1,
+          "mapped_target": 508,
+          "next_gap": 4.379527200000666,
+          "old_h": 1,
+          "old_target": 508,
+          "prior_rec_credit": [
+            0,
+            1,
+            0
+          ],
+          "prior_tag_credit": [
+            278,
+            216,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": false,
+          "s01_anchor": 513,
+          "s01_target": 514,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 693,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 694,
+          "next_gap": 2.920991699998922,
+          "old_h": 0,
+          "old_target": 694,
+          "prior_rec_credit": [
+            134,
+            49,
+            0
+          ],
+          "prior_tag_credit": [
+            412,
+            264,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 700,
+          "s01_target": 701,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 998,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 999,
+          "next_gap": 3.9322057999997924,
+          "old_h": 0,
+          "old_target": 999,
+          "prior_rec_credit": [
+            343,
+            138,
+            0
+          ],
+          "prior_tag_credit": [
+            621,
+            353,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1010,
+          "s01_target": 1011,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1203,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": null,
+          "next_gap": 3.911891600000672,
+          "old_h": 0,
+          "old_target": 1204,
+          "prior_rec_credit": [
+            524,
+            158,
+            0
+          ],
+          "prior_tag_credit": [
+            802,
+            373,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1216,
+          "s01_target": 1217,
+          "status": "retained",
+          "target_relation": "unmatched"
+        },
+        {
+          "anchor": 1206,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 1207,
+          "next_gap": 10.454700000002049,
+          "old_h": 0,
+          "old_target": 1207,
+          "prior_rec_credit": [
+            526,
+            158,
+            0
+          ],
+          "prior_tag_credit": [
+            804,
+            373,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1219,
+          "s01_target": 1220,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1207,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 1208,
+          "next_gap": 11.048216700000921,
+          "old_h": 0,
+          "old_target": 1208,
+          "prior_rec_credit": [
+            527,
+            158,
+            0
+          ],
+          "prior_tag_credit": [
+            805,
+            373,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1220,
+          "s01_target": 1221,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1208,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 1209,
+          "next_gap": 3.827099999998609,
+          "old_h": 0,
+          "old_target": 1209,
+          "prior_rec_credit": [
+            528,
+            158,
+            0
+          ],
+          "prior_tag_credit": [
+            806,
+            373,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1221,
+          "s01_target": 1222,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1211,
+          "date": "2015-03-02",
+          "h": 0,
+          "mapped_target": 1212,
+          "next_gap": 22.99741670000003,
+          "old_h": null,
+          "old_target": null,
+          "prior_rec_credit": [
+            531,
+            158,
+            0
+          ],
+          "prior_tag_credit": [
+            809,
+            373,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1224,
+          "s01_target": 1225,
+          "status": "no_future_row",
+          "target_relation": "different"
+        },
+        {
+          "anchor": 1410,
+          "date": "2015-03-19",
+          "h": 0,
+          "mapped_target": 1411,
+          "next_gap": 3.2952000000004773,
+          "old_h": 0,
+          "old_target": 1411,
+          "prior_rec_credit": [
+            7,
+            6,
+            0
+          ],
+          "prior_tag_credit": [
+            86,
+            50,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1427,
+          "s01_target": 1428,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1424,
+          "date": "2015-03-19",
+          "h": 0,
+          "mapped_target": 1425,
+          "next_gap": 2.812133299999914,
+          "old_h": 0,
+          "old_target": 1425,
+          "prior_rec_credit": [
+            14,
+            13,
+            0
+          ],
+          "prior_tag_credit": [
+            93,
+            57,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1441,
+          "s01_target": 1442,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1432,
+          "date": "2015-03-19",
+          "h": 0,
+          "mapped_target": 1433,
+          "next_gap": 3.708962099999553,
+          "old_h": 0,
+          "old_target": 1433,
+          "prior_rec_credit": [
+            20,
+            14,
+            0
+          ],
+          "prior_tag_credit": [
+            99,
+            58,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1449,
+          "s01_target": 1450,
+          "status": "excluded_recorded",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1526,
+          "date": "2015-03-26",
+          "h": null,
+          "old_h": 1,
+          "old_target": 1527,
+          "prior_rec_credit": [
+            0,
+            2,
+            0
+          ],
+          "prior_tag_credit": [
+            0,
+            2,
+            0
+          ],
+          "reason": "prior_role_credit_failed",
+          "rec_calibrated": false,
+          "s01_anchor": 1550,
+          "status": "excluded_recorded"
+        },
+        {
+          "anchor": 1535,
+          "date": "2015-03-26",
+          "h": 1,
+          "mapped_target": 1536,
+          "next_gap": 2.4802409999999924,
+          "old_h": 1,
+          "old_target": 1536,
+          "prior_rec_credit": [
+            5,
+            6,
+            0
+          ],
+          "prior_tag_credit": [
+            5,
+            6,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1559,
+          "s01_target": 1560,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1769,
+          "date": "2015-03-26",
+          "h": 0,
+          "mapped_target": 1770,
+          "next_gap": 2.308595000000423,
+          "old_h": 0,
+          "old_target": 1770,
+          "prior_rec_credit": [
+            12,
+            13,
+            0
+          ],
+          "prior_tag_credit": [
+            135,
+            103,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1799,
+          "s01_target": 1800,
+          "status": "excluded_recorded",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1870,
+          "date": "2015-03-26",
+          "h": 1,
+          "mapped_target": 1871,
+          "next_gap": 0.2957953000004636,
+          "old_h": 1,
+          "old_target": 1871,
+          "prior_rec_credit": [
+            0,
+            1,
+            0
+          ],
+          "prior_tag_credit": [
+            183,
+            154,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": false,
+          "s01_anchor": 1900,
+          "s01_target": 1901,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1913,
+          "date": "2015-03-26",
+          "h": 0,
+          "mapped_target": 1914,
+          "next_gap": 6.952438799999072,
+          "old_h": 0,
+          "old_target": 1914,
+          "prior_rec_credit": [
+            10,
+            13,
+            0
+          ],
+          "prior_tag_credit": [
+            202,
+            176,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1946,
+          "s01_target": 1947,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1914,
+          "date": "2015-03-26",
+          "h": 0,
+          "mapped_target": 1915,
+          "next_gap": 2.467899999999645,
+          "old_h": 0,
+          "old_target": 1915,
+          "prior_rec_credit": [
+            11,
+            13,
+            0
+          ],
+          "prior_tag_credit": [
+            203,
+            176,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 1947,
+          "s01_target": 1948,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1973,
+          "date": "2015-03-31",
+          "h": 0,
+          "mapped_target": 1974,
+          "next_gap": 8.65159170000004,
+          "old_h": 0,
+          "old_target": 1974,
+          "prior_rec_credit": [
+            10,
+            12,
+            0
+          ],
+          "prior_tag_credit": [
+            10,
+            12,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 2006,
+          "s01_target": 2007,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 1974,
+          "date": "2015-03-31",
+          "h": 1,
+          "mapped_target": 1975,
+          "next_gap": 4.446408399999996,
+          "old_h": 1,
+          "old_target": 1975,
+          "prior_rec_credit": [
+            11,
+            12,
+            0
+          ],
+          "prior_tag_credit": [
+            11,
+            12,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 2007,
+          "s01_target": 2008,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 2242,
+          "date": "2015-03-31",
+          "h": 1,
+          "mapped_target": 2243,
+          "next_gap": 2.4865081000025384,
+          "old_h": 1,
+          "old_target": 2243,
+          "prior_rec_credit": [
+            3,
+            3,
+            0
+          ],
+          "prior_tag_credit": [
+            162,
+            127,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 2276,
+          "s01_target": 2277,
+          "status": "excluded_recorded",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 2256,
+          "date": "2015-03-31",
+          "h": 0,
+          "mapped_target": 2257,
+          "next_gap": 3.958558299993456,
+          "old_h": 0,
+          "old_target": 2257,
+          "prior_rec_credit": [
+            10,
+            9,
+            0
+          ],
+          "prior_tag_credit": [
+            169,
+            133,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 2290,
+          "s01_target": 2291,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 2734,
+          "date": "2015-04-01",
+          "h": 0,
+          "mapped_target": 2735,
+          "next_gap": 3.914108299999498,
+          "old_h": 0,
+          "old_target": 2735,
+          "prior_rec_credit": [
+            0,
+            1,
+            0
+          ],
+          "prior_tag_credit": [
+            15,
+            21,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": false,
+          "s01_anchor": 2770,
+          "s01_target": 2771,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 2966,
+          "date": "2015-04-10",
+          "h": 0,
+          "mapped_target": 2967,
+          "next_gap": 4.598633300000017,
+          "old_h": 0,
+          "old_target": 2967,
+          "prior_rec_credit": [
+            3,
+            2,
+            0
+          ],
+          "prior_tag_credit": [
+            31,
+            18,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3004,
+          "s01_target": 3005,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3102,
+          "date": "2016-04-12",
+          "h": null,
+          "old_h": null,
+          "old_target": null,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "no_future_row"
+        },
+        {
+          "anchor": 3112,
+          "date": "2016-04-12",
+          "h": null,
+          "old_h": 0,
+          "old_target": 3113,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "retained"
+        },
+        {
+          "anchor": 3114,
+          "date": "2016-04-12",
+          "h": null,
+          "old_h": 0,
+          "old_target": 3115,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "excluded_recorded"
+        },
+        {
+          "anchor": 3147,
+          "date": "2016-04-12",
+          "h": null,
+          "old_h": null,
+          "old_target": null,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "no_future_row"
+        },
+        {
+          "anchor": 3390,
+          "date": "2014-04-16",
+          "h": 0,
+          "mapped_target": 3391,
+          "next_gap": 8.141240900000412,
+          "old_h": 0,
+          "old_target": 3391,
+          "prior_rec_credit": [
+            3,
+            5,
+            0
+          ],
+          "prior_tag_credit": [
+            30,
+            29,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3296,
+          "s01_target": 3297,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3391,
+          "date": "2014-04-16",
+          "h": null,
+          "old_h": null,
+          "old_target": null,
+          "prior_rec_credit": [
+            4,
+            5,
+            0
+          ],
+          "prior_tag_credit": [
+            31,
+            29,
+            0
+          ],
+          "reason": "no_next_row",
+          "rec_calibrated": true,
+          "s01_anchor": 3297,
+          "status": "no_future_row"
+        },
+        {
+          "anchor": 3460,
+          "date": "2016-04-24",
+          "h": null,
+          "old_h": 1,
+          "old_target": 3461,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "retained"
+        },
+        {
+          "anchor": 3465,
+          "date": "2016-04-24",
+          "h": 0,
+          "mapped_target": 3466,
+          "next_gap": 4.629035999999985,
+          "old_h": 0,
+          "old_target": 3466,
+          "prior_rec_credit": [
+            9,
+            7,
+            0
+          ],
+          "prior_tag_credit": [
+            9,
+            7,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3371,
+          "s01_target": 3372,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3552,
+          "date": "2014-04-29",
+          "h": 0,
+          "mapped_target": 3553,
+          "next_gap": 4.3923415999997815,
+          "old_h": 0,
+          "old_target": 3553,
+          "prior_rec_credit": [
+            13,
+            5,
+            0
+          ],
+          "prior_tag_credit": [
+            29,
+            30,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3458,
+          "s01_target": 3459,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3554,
+          "date": "2014-04-29",
+          "h": 0,
+          "mapped_target": 3555,
+          "next_gap": 8.59198329999981,
+          "old_h": 0,
+          "old_target": 3555,
+          "prior_rec_credit": [
+            15,
+            5,
+            0
+          ],
+          "prior_tag_credit": [
+            31,
+            30,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3460,
+          "s01_target": 3461,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3555,
+          "date": "2014-04-29",
+          "h": 0,
+          "mapped_target": 3556,
+          "next_gap": 6.5502582999997685,
+          "old_h": 0,
+          "old_target": 3556,
+          "prior_rec_credit": [
+            16,
+            5,
+            0
+          ],
+          "prior_tag_credit": [
+            32,
+            30,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3461,
+          "s01_target": 3462,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3556,
+          "date": "2014-04-29",
+          "h": 0,
+          "mapped_target": 3557,
+          "next_gap": 5.409700000000157,
+          "old_h": 0,
+          "old_target": 3557,
+          "prior_rec_credit": [
+            17,
+            5,
+            0
+          ],
+          "prior_tag_credit": [
+            33,
+            30,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3462,
+          "s01_target": 3463,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3557,
+          "date": "2014-04-29",
+          "h": 0,
+          "mapped_target": 3558,
+          "next_gap": 3.511491699999624,
+          "old_h": 0,
+          "old_target": 3558,
+          "prior_rec_credit": [
+            18,
+            5,
+            0
+          ],
+          "prior_tag_credit": [
+            34,
+            30,
+            0
+          ],
+          "reason": "scoreable",
+          "rec_calibrated": true,
+          "s01_anchor": 3463,
+          "s01_target": 3464,
+          "status": "retained",
+          "target_relation": "same"
+        },
+        {
+          "anchor": 3725,
+          "date": "2016-05-12",
+          "h": null,
+          "old_h": 0,
+          "old_target": 3726,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "retained"
+        },
+        {
+          "anchor": 3726,
+          "date": "2016-05-12",
+          "h": null,
+          "old_h": 0,
+          "old_target": 3727,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "retained"
+        },
+        {
+          "anchor": 3727,
+          "date": "2016-05-12",
+          "h": null,
+          "old_h": 1,
+          "old_target": 3728,
+          "reason": "no_anchor_link",
+          "s01_anchor": null,
+          "status": "excluded_recorded"
+        }
+      ],
+      "link_sha256": "123934fc9c03d73bf1ac791de03d9d8f86daad22b85c69ba97d129f6b9ac8251",
+      "mutual_links": 3521,
+      "summary": {
+        "by_date": {
+          "2014-04-16": {
+            "H0": 1,
+            "cases": 2,
+            "no_next_row": 1,
+            "scoreable": 1
+          },
+          "2014-04-29": {
+            "H0": 5,
+            "cases": 5,
+            "scoreable": 5
+          },
+          "2015-03-02": {
+            "H0": 11,
+            "H1": 2,
+            "cases": 14,
+            "next_late": 1,
+            "scoreable": 13
+          },
+          "2015-03-19": {
+            "H0": 3,
+            "cases": 3,
+            "scoreable": 3
+          },
+          "2015-03-26": {
+            "H0": 3,
+            "H1": 2,
+            "cases": 6,
+            "prior_role_credit_failed": 1,
+            "scoreable": 5
+          },
+          "2015-03-31": {
+            "H0": 2,
+            "H1": 2,
+            "cases": 4,
+            "scoreable": 4
+          },
+          "2015-04-01": {
+            "H0": 1,
+            "cases": 1,
+            "scoreable": 1
+          },
+          "2015-04-10": {
+            "H0": 1,
+            "cases": 1,
+            "scoreable": 1
+          },
+          "2016-04-12": {
+            "cases": 4,
+            "no_anchor_link": 4
+          },
+          "2016-04-24": {
+            "H0": 1,
+            "cases": 2,
+            "no_anchor_link": 1,
+            "scoreable": 1
+          },
+          "2016-05-12": {
+            "cases": 3,
+            "no_anchor_link": 3
+          }
+        },
+        "reasons": {
+          "next_late": 1,
+          "no_anchor_link": 8,
+          "no_next_row": 1,
+          "prior_role_credit_failed": 1,
+          "scoreable": 34
+        },
+        "rec_calibrated_scoreable": 30,
+        "retained_pairs": {
+          "0\u21920": 24,
+          "1\u21921": 4
+        },
+        "scoreable_pairs": {
+          "0\u21920": 27,
+          "1\u21921": 6,
+          "None\u21920": 1
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+  lonely, as committed   sets   60  notices 10.0%  says yes 10.0%  more than chance in  17% of these  no answer   0%  middle size 0.92
+  lonely, 30 s longer    sets   60  notices 13.3%  says yes  5.0%  more than chance in   0% of these  no answer   0%  middle size 1.08
+  strangers, as committed sets   60  notices 11.7%  says yes 23.3%  more than chance in   0% of these  no answer   0%  middle size 0.84
+  strangers, 30 s longer sets   60  notices 13.3%  says yes 15.0%  more than chance in   0% of these  no answer   0%  middle size 0.94

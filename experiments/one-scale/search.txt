@@ -1,0 +1,21 @@
+Part 1, theories/failed/: 60 pages in the list of T-2763, 32 kept
+out, the cue is a feeding buzz, hunting clicks, a depth or a stroke, not a call: 28
+  backtrack buzz-direction buzz-ffi buzz-level buzz-maneuver buzz-mean buzz-order buzz-pulse buzz-retrace buzz-slowdown buzz-travel-order buzz-turnback effort-shift faster-side feeding-start-spacing gap-sweep gulf-slowing layer-landing layer-pass peak-transfer repeated-buzz restart-repeat stroke-depth-order stroke-transfer surface-buzz sustained-strokes third-depth trio-effort
+added by hand, not in that list: none
+
+Part 2, theories/current/ and discoveries/: 191 pages found, 13 kept
+kept but not found by the words: none
+out, the act belongs to two or more whales, or the calls include the listener's own: 7
+  chorus-dive conductor joint-quiet joint-silence pair-motion paired-descent paired-turns
+out, no two groups of cases with and without the call (before and after, two rules, a rate or a hazard): 18
+  content-match first-beat heard-coda join-witness matched-join-witness may-own-cycle may-wearer-join off-beat-join own-tag-reply prolong quorum-descent remote-shortage reply-bend reply-source spectral-imitation tempo-following voice-dependence wearer-join
+out, the split is by the listener's own rhythm or move, or by what it did before: 4
+  companion-regular fourth-cross recipient-sex warning-expiry
+out, an earlier or smaller form of a test that is in (T01, T-2637): 2
+  one-minute-departure silent-repeat
+out, the next act never varied, or fewer than ten cases: 3
+  calf-path paired-pull vowel-match
+out, the cue is a feeding buzz, hunting clicks or a movement: 12
+  buzz-bin buzz-start-credit buzz-vertical-retreat dive-phase donor-timing first-burst layer-stay peak-position s09-buzz-approach shallow-search shared-search stroke-high
+out, no test of what another whale does after a call (measuring, names, endings, clocks, the caller itself): 132
+  adeon-timescale-decay adeon-wideband-ipi age-spectrum alike-control array-identity arrival-bank arrival-rebound ascent-descent-click-pace birth-endings birth-layers blind-audio-w01 buzz-cross-time calf-stay california-codas caller-anchor caller-audio caller-depth click-bandwidth click-imprint closing closing-ceiling closing-clan-ceiling closing-gap-order coarticulation-depth-audit coda-1102 coda-1106 coda-1143 coda-1389 coda-sonar coherent-surface-alias convergence covered-calls cross-view-callers deaf-surface dive dive-equal-date dive-measurement dive-right-edge echo-assignments echo-image-constraint ending-2005-2012 endings fast-call-deeper fifth-stream follower-age fourth-click fourth-click-birth-robust fourth-click-dominica fourth-click-fifth fourth-click-idcall fourth-remote frame-qc galapagos-cross-era gulf-motif-agreement hidden-position human-control id-coincident id-competitionload id-gapplacebo id-hydroweak id-interleaveaudit id-markambiguity id-partitiontag id-reversaltest id-tracks id-transfer independent-recording-leads injected-response intervening-call ipi-reference-date margin-count masked-middle-peak may-arrival-order med-asymmetry missing-codas noise-runs northeast-dip number-two offset-effort older-templates one-body one-click-edit orca-right ornament-change pacific-fast-start pair-voice paired-starts paired-starts-robustness past-context-links path-profile phasehunter-coda-benchmark photo-schedule post-ending-audio previous-cue prey-profiles published pulse-views receiver-overlap remote-sevens repeat-bounds return-to-rest role-arrival role-free role-recovery s03-peak-availability scan-step second-table sensor-loss seven-ceiling shared-pause shared-rhythm ship-noise-vowel-audit side-by-side side-by-side signed-bearing-overlap sleeping-heart sparring-sign stereo-caller-label switch-flag terminal-censoring third-pulse three-role-order turn-continuity two-tag-order unit-pairs w01-rhythm-template w03-delayed-pick w04-recount warning-deadlines wave-arrow way-down within-rhythm

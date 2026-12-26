@@ -1,0 +1,31 @@
+1706-41 1706-77 1706-121 1706-168 1705-97 1706-285 1705-264: each way with its own clear runs and cases, then our 46 cases read this way
+  rule 6, hard 3 to 15 kHz clear 216, on the ripple 71%, our clear runs within .1 ms 100%, right 41 of 46 (89%), last readable caller 41, where the other called last 5 of 5 (100%); our cases 41 of 46 (89%)
+  hard 2 to 15             clear 175, on the ripple 58%, our clear runs within .1 ms 82%, right 24 of 28 (86%), last readable caller 28, where the other called last 0 of 0; our cases 39 of 46 (85%)
+  hard 2.5 to 15           clear 193, on the ripple 62%, our clear runs within .1 ms 84%, right 30 of 37 (81%), last readable caller 34, where the other called last 3 of 3 (100%); our cases 38 of 46 (83%)
+  hard 3.5 to 15           clear 207, on the ripple 58%, our clear runs within .1 ms 87%, right 37 of 42 (88%), last readable caller 34, where the other called last 7 of 8 (88%); our cases 41 of 46 (89%)
+  hard 4 to 15             clear 198, on the ripple 55%, our clear runs within .1 ms 80%, right 34 of 39 (87%), last readable caller 33, where the other called last 6 of 6 (100%); our cases 40 of 46 (87%)
+  hard 5 to 15             clear 173, on the ripple 57%, our clear runs within .1 ms 68%, right 29 of 33 (88%), last readable caller 29, where the other called last 4 of 4 (100%); our cases 37 of 46 (80%)
+  soft 2-5 to 13-17        clear 235, on the ripple 58%, our clear runs within .1 ms 91%, right 46 of 51 (90%), last readable caller 39, where the other called last 11 of 12 (92%); our cases 42 of 46 (91%)
+  soft 3-6 to 13-17        clear 233, on the ripple 58%, our clear runs within .1 ms 86%, right 45 of 50 (90%), last readable caller 40, where the other called last 10 of 10 (100%); our cases 40 of 46 (87%)
+  envelope                 clear 182, on the ripple 55%, our clear runs within .1 ms 64%, right 28 of 31 (90%), last readable caller 27, where the other called last 4 of 4 (100%); our cases 38 of 46 (83%)
+  spectrum                 clear 134, on the ripple 54%, our clear runs within .1 ms 55%, right 13 of 23 (57%), last readable caller 20, where the other called last 3 of 3 (100%); our cases 34 of 46 (74%)
+  pairs                    clear 169, on the ripple 55%, our clear runs within .1 ms 60%, right 26 of 29 (90%), last readable caller 24, where the other called last 5 of 5 (100%); our cases 37 of 46 (80%)
+  our cases in which the two earlier calls lie less than .1 ms apart in all seven other bands, and our wrong ones: own / other / coda in each band
+    coda 201, wrong: 3.77 / 3.87 / 3.91, 3.76 / 3.87 / 3.81, 3.49 / 3.87 / 3.84, 3.81 / 3.87 / 3.93, 3.82 / 3.87 / 3.91, 3.83 / 3.86 / 3.91, 3.80 / 3.87 / 3.91, 3.83 / 3.87 / 3.91
+    coda 1018, wrong: 3.59 / 3.94 / 3.91, 3.59 / 3.95 / 3.92, 3.59 / 3.95 / 3.91, 3.60 / 3.94 / 3.91, 3.70 / 3.95 / 3.70, 3.68 / 3.95 / 3.69, 3.59 / 3.95 / 3.70, 3.59 / 3.95 / 3.92
+    coda 1361, wrong: 6.24 / 3.02 / 3.64, 3.30 / 3.01 / 3.64, 6.25 / 3.02 / 3.63, 3.13 / 3.03 / 3.64, 3.11 / 3.02 / 3.63, 3.11 / 3.02 / 3.63, 3.12 / 3.02 / 3.64, 3.12 / 3.02 / 3.64
+    coda 1377, wrong: 3.30 / 2.64 / 2.92, 6.39 / 2.38 / 2.92, 6.37 / 5.12 / 3.03, 3.30 / 2.73 / 3.03, 2.71 / 4.23 / 2.90, 6.49 / 2.72 / 2.90, 6.40 / 2.72 / 2.92, 6.42 / 2.65 / 2.91
+    coda 2311, right, alike: 4.25 / 4.06 / 4.25, 4.03 / 4.06 / 4.05, 4.03 / 4.06 / 4.06, 4.04 / 4.06 / 4.25, 4.03 / 4.06 / 4.06, 4.01 / 4.06 / 3.90, 4.03 / 4.06 / 4.06, 4.02 / 4.06 / 4.07
+    coda 2317, wrong: 4.07 / 4.49 / 4.49, 4.06 / 4.47 / 4.49, 4.06 / 4.47 / 4.49, 4.07 / 4.47 / 4.49, 4.07 / 4.07 / 4.52, 4.05 / 3.91 / 4.50, 4.06 / 4.47 / 4.49, 4.07 / 4.07 / 4.51
+1706-58: each way with its own clear runs and cases, then our 122 cases read this way
+  rule 6, hard 3 to 15 kHz clear 345, on the ripple 65%, our clear runs within .1 ms 100%, right 100 of 122 (82%), last readable caller 68, where the other called last 40 of 54 (74%); our cases 100 of 122 (82%)
+  hard 2 to 15             clear 279, on the ripple 52%, our clear runs within .1 ms 86%, right 83 of 96 (86%), last readable caller 62, where the other called last 27 of 34 (79%); our cases 94 of 122 (77%)
+  hard 2.5 to 15           clear 325, on the ripple 56%, our clear runs within .1 ms 90%, right 83 of 105 (79%), last readable caller 57, where the other called last 36 of 48 (75%); our cases 95 of 122 (78%)
+  hard 3.5 to 15           clear 351, on the ripple 56%, our clear runs within .1 ms 92%, right 95 of 125 (76%), last readable caller 69, where the other called last 36 of 56 (64%); our cases 100 of 122 (82%)
+  hard 4 to 15             clear 307, on the ripple 51%, our clear runs within .1 ms 81%, right 87 of 109 (80%), last readable caller 55, where the other called last 39 of 54 (72%); our cases 97 of 122 (80%)
+  hard 5 to 15             clear 210, on the ripple 49%, our clear runs within .1 ms 66%, right 48 of 66 (73%), last readable caller 45, where the other called last 13 of 21 (62%); our cases 90 of 122 (74%)
+  soft 2-5 to 13-17        clear 380, on the ripple 53%, our clear runs within .1 ms 94%, right 99 of 130 (76%), last readable caller 68, where the other called last 43 of 62 (69%); our cases 99 of 122 (81%)
+  soft 3-6 to 13-17        clear 339, on the ripple 52%, our clear runs within .1 ms 90%, right 96 of 117 (82%), last readable caller 61, where the other called last 43 of 56 (77%); our cases 101 of 122 (83%)
+  envelope                 clear 312, on the ripple 52%, our clear runs within .1 ms 73%, right 86 of 112 (77%), last readable caller 73, where the other called last 28 of 39 (72%); our cases 85 of 122 (70%)
+  spectrum                 clear 177, on the ripple 45%, our clear runs within .1 ms 54%, right 48 of 60 (80%), last readable caller 40, where the other called last 14 of 20 (70%); our cases 89 of 122 (73%)
+  pairs                    clear 276, on the ripple 51%, our clear runs within .1 ms 71%, right 75 of 100 (75%), last readable caller 60, where the other called last 29 of 40 (72%); our cases 85 of 122 (70%)

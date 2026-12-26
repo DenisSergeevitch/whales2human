@@ -1,0 +1,13 @@
+departures of whales without a table of codas, none within 2 min of a dive of a whale with one: 52 on 12 days
+  by day: 2014-04-16 2, 2014-04-24 4, 2014-04-29 1, 2015-03-02 7, 2015-03-19 7, 2015-03-26 6, 2015-03-31 14, 2015-04-01 1, 2015-04-07 2, 2015-04-10 3, 2016-05-12 1, 2016-05-13 4
+  with a name 52, known by a tag 9, one of two times 15, joint 7
+  with at least a minute of alike seconds 52, of them with and without a call among these seconds 20. Expected with a call 5.2
+  called if at most 2 departures have a call in the 5 min before
+
+planted: how often a whale leaves in the 5 min after a call, against other seconds     share called FEWER
+  no effect                               0.04
+  x0.115, the best fit to T-1606          0.92
+  x0.017, its low end                     1.00
+  x0.457, its high end                    0.33
+  x0.28                                   0.60
+  x0.2                                    0.76

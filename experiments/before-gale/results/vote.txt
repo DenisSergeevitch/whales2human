@@ -1,0 +1,19 @@
+2010 to 2017 MC 115 GC 111 DT 55 gales from 12.5 m/s
+2018 to 2020 dep01_s1 33 dep01_s3 39 dep01_s6 40 dep01_s7 34 dep02_s1 33 dep02_s3 39 dep02_s6 40 dep02_s7 34 dep02_s9_2 38 dep03_s1 35 dep03_s3 35 dep03_s6 40 dep03_s7 34 dep03_s9 37 dep04_s3 35 dep04_s6 40 dep04_s7 34 dep04_s9 37 gales from 12.5 m/s
+12.5 m/s, three days BEFORE, both sets: wrong dates +0.2%, spread 6.0%, 5% lie below -9.3% | REAL -5.1% (2811 hours with whales, usual 2963), one-sided p 0.1958
+   planted loss of 10%: found 56% of the time
+   planted loss of 15%: found 88% of the time
+   planted loss of 19%: found 99% of the time
+12.5 m/s, three days BEFORE, 2010 to 2017: wrong dates -0.5%, spread 6.3%, 5% lie below -10.1% | REAL -14.9% (1797 hours with whales, usual 2113), one-sided p 0.0050
+12.5 m/s, three days BEFORE, 2018 to 2020: wrong dates +2.3%, spread 13.8%, 5% lie below -17.7% | REAL +19.3% (1014 hours with whales, usual 850), one-sided p 0.8811
+12.5 m/s, three days after, both sets: wrong dates +0.2%, spread 5.8%, 5% lie below -9.4% | REAL +0.8% (3371 hours with whales, usual 3346), one-sided p 0.5485
+12.5 m/s, three days after, 2010 to 2017: wrong dates -0.4%, spread 6.0%, 5% lie below -9.8% | REAL -5.4% (2319 hours with whales, usual 2453), one-sided p 0.2048
+12.5 m/s, three days after, 2018 to 2020: wrong dates +2.3%, spread 14.5%, 5% lie below -20.0% | REAL +17.8% (1052 hours with whales, usual 893), one-sided p 0.8521
+15.0 m/s, three days BEFORE, both sets: wrong dates -0.2%, spread 12.0%, 5% lie below -19.2% | REAL -9.8% (545 hours with whales, usual 604), one-sided p 0.2058
+15.0 m/s, three days BEFORE, 2010 to 2017: wrong dates -0.9%, spread 13.3%, 5% lie below -22.7% | REAL -17.5% (321 hours with whales, usual 389), one-sided p 0.1009
+15.0 m/s, three days BEFORE, 2018 to 2020: wrong dates +1.6%, spread 23.2%, 5% lie below -31.6% | REAL +4.2% (224 hours with whales, usual 215), one-sided p 0.5944
+15.0 m/s, three days after, both sets: wrong dates -0.2%, spread 12.2%, 5% lie below -18.3% | REAL -5.9% (619 hours with whales, usual 658), one-sided p 0.3417
+15.0 m/s, three days after, 2010 to 2017: wrong dates -1.0%, spread 13.7%, 5% lie below -22.0% | REAL -5.9% (382 hours with whales, usual 406), one-sided p 0.4036
+15.0 m/s, three days after, 2018 to 2020: wrong dates +2.0%, spread 25.5%, 5% lie below -37.0% | REAL -5.9% (237 hours with whales, usual 252), one-sided p 0.3926
+MC -19% GC -7% DT -6%
+dep01_s1 no scored hour dep01_s3 no scored hour dep01_s6 no scored hour dep01_s7 no scored hour dep02_s1 +91% dep02_s3 +77% dep02_s6 -21% dep02_s7 -5% dep02_s9_2 +7% dep03_s1 +25% dep03_s3 +8% dep03_s6 -87% dep03_s7 -100% dep03_s9 +45% dep04_s3 +76% dep04_s6 +0% dep04_s7 -5% dep04_s9 +38%

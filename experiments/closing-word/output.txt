@@ -1,0 +1,18 @@
+1. heard type, forward (the test): 460 decisions, 28 silences, p 0.8002
+   1+1+3                  silent  12/225 (5.3%), against other types +0.002, z -0.02
+   5R                     silent   5/ 74 (6.8%), against other types +0.007, z +0.60
+   other, up to 5 clicks  silent   6/104 (5.8%), against other types +0.014, z +0.34
+   6 clicks or more       silent   5/ 57 (8.8%), against other types -0.032, z -0.84
+   held-out gain -0.00798 nats a decision, mean of dates -0.01220, better on 4/14
+2. heard type, backward (the mirror): 396 decisions, 21 silences, p 0.0577
+   1+1+3                  silent   9/200 (4.5%), against other types -0.014, z -0.24
+   5R                     silent   5/ 73 (6.8%), against other types +0.019, z +0.08
+   other, up to 5 clicks  silent   3/ 79 (3.8%), against other types -0.039, z -1.35
+   6 clicks or more       silent   4/ 44 (9.1%), against other types +0.091, z +2.33
+   held-out gain -0.00363 nats a decision, mean of dates -0.00585, better on 6/12
+3. the wearer's own type, forward (no decision): 460 decisions, 28 silences, p 0.5367
+   1+1+3                  silent  22/307 (7.2%), against other types +0.046, z +1.36
+   5R                     silent   3/ 64 (4.7%), against other types -0.006, z +0.02
+   other, up to 5 clicks  silent   2/ 23 (8.7%), against other types -0.059, z -0.52
+   6 clicks or more       silent   1/ 66 (1.5%), against other types -0.043, z -1.29
+   held-out gain -0.00274 nats a decision, mean of dates +0.00534, better on 11/14

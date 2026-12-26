@@ -1,0 +1,22 @@
+bouts of slaps or leaps 95 on 67 days, boat already there 53 on 40 days: 41 begin with a slap, 12 with a leap
+quiet acts, boat already there, no slap within 15 min 131 on 87 days: 112 side flukes, 19 heads or rolls
+others left in the 15 min before: slaps 0.53, quiet 0.52 of bouts
+whales that began: slaps {'A': 28, 'C': 20, 'AC': 3, '': 1}, quiet {'A': 80, 'C': 35, 'M': 10, 'AC': 3}
+others that left in the 15 min after a quiet act: 0.58, any in 0.35
+bouts of one named adult: slaps 49 by 33 whales, quiet 110 by 51 whales
+  others leave 1.00 times as often: called in 0.04
+  others leave 0.30 times as often: called in 0.88
+  others leave 0.40 times as often: called in 0.69
+  others leave 0.50 times as often: called in 0.46
+  others leave 0.60 times as often: called in 0.31
+  others leave 1.50 times as often: called in 0.35
+  others leave 1.75 times as often: called in 0.63
+  others leave 2.00 times as often: called in 0.84
+  others leave 2.50 times as often: called in 0.99
+  the quiet whale itself leaves within 15 min in 0.33
+  the slapper leaves in 0.33: called in 0.04
+  the slapper leaves in 0.05: called in 0.99
+  the slapper leaves in 0.10: called in 0.88
+  the slapper leaves in 0.40: called in 0.08
+  the slapper leaves in 0.50: called in 0.47
+  the slapper leaves in 0.60: called in 0.88

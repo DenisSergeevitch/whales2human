@@ -1,0 +1,70 @@
+pairs 91 planted 1209
+stereo peaks matched proposed hit both lost gained F1
+clean 1158 1158 167 43 10 0 0 0.2464
+noise10 1158 1158 169 44 8 3 4 0.2507
+first loss ('605', '919')
+noise0 1158 1158 170 40 8 5 2 0.2273
+first loss ('552', '919')
+gain0.25 1156 1156 163 34 8 9 0 0.1971
+first loss ('1032', '1080')
+gain0.0625 562 562 121 58 0 24 39 0.3828
+first loss ('1032', '1080')
+mono 1158 1158 91 12 0 35 4 0.0879
+first loss ('1032', '1080')
+skew1 1158 1158 165 48 10 12 17 0.2767
+omit 1032 hit delta 3 matched 1044 vs 1044
+omit 1080 hit delta 4 matched 998 vs 998
+omit 1106 hit delta 4 matched 999 vs 999
+omit 1150 hit delta -5 matched 985 vs 985
+omit 1496 hit delta 8 matched 1020 vs 1020
+omit 391 hit delta 4 matched 999 vs 999
+omit 425 hit delta 4 matched 1009 vs 1009
+omit 552 hit delta 6 matched 963 vs 963
+omit 553 hit delta 3 matched 972 vs 972
+omit 605 hit delta 10 matched 941 vs 941
+omit 725 hit delta 5 matched 929 vs 929
+omit 751 hit delta 5 matched 1037 vs 1037
+omit 898 hit delta 1 matched 1025 vs 1025
+omit 919 hit delta 8 matched 975 vs 975
+first loss ('1032', '605')
+skew4 1158 1158 145 33 5 21 11 0.2018
+first loss ('1032', '1080')
+missing 1076 1076 163 44 10 0 1 0.2551
+echo288 1163 1158 167 42 10 1 0 0.2407
+first loss ('552', '898')
+echo1440 2254 1155 180 3 0 40 0 0.0166
+first loss ('1032', '1080')
+survives all 0 of 43
+magnitude peaks matched proposed hit both lost gained F1
+clean 1158 1158 173 58 11 0 0 0.3268
+noise10 1158 1158 173 57 11 1 0 0.3211
+first loss ('425', '898')
+noise0 1158 1158 173 58 11 1 1 0.3268
+first loss ('425', '898')
+gain0.25 1156 1156 173 44 5 15 1 0.2479
+first loss ('1032', '1080')
+gain0.0625 562 562 120 67 0 33 42 0.4437
+first loss ('1032', '1080')
+mono 1158 1158 174 58 11 4 4 0.3258
+first loss ('1080', '553')
+skew1 1158 1158 173 58 11 0 0 0.3268
+omit 1032 hit delta 0 matched 1044 vs 1044
+omit 1080 hit delta 0 matched 998 vs 998
+omit 1106 hit delta 0 matched 999 vs 999
+omit 1150 hit delta 0 matched 985 vs 985
+omit 1496 hit delta 0 matched 1020 vs 1020
+omit 391 hit delta 0 matched 999 vs 999
+omit 425 hit delta 0 matched 1009 vs 1009
+omit 552 hit delta 0 matched 963 vs 963
+omit 553 hit delta 0 matched 972 vs 972
+omit 605 hit delta 0 matched 941 vs 941
+omit 725 hit delta 0 matched 929 vs 929
+omit 751 hit delta 0 matched 1037 vs 1037
+omit 898 hit delta 0 matched 1025 vs 1025
+omit 919 hit delta 0 matched 975 vs 975
+skew4 1158 1158 173 58 11 0 0 0.3268
+missing 1076 1076 167 59 11 0 1 0.3381
+echo288 1163 1158 173 58 11 0 0 0.3268
+echo1440 2254 1155 182 0 0 58 0 0.0000
+first loss ('1032', '1080')
+survives all 0 of 58

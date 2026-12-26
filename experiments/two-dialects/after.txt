@@ -1,0 +1,36 @@
+HOURS WITH BOTH TYPES
+  SCB_H: 27 of 431 B hours; minutes A, B: 10/2 4/3 11/4 10/7 2/1 1/4 7/8 3/11 5/6 20/37 30/20 10/4 2/1 6/3 11/1 24/5 9/3 1/14 1/1 7/8 2/1 2/11 2/1 3/1 10/18 11/9 42/5
+  SCB_N: 5 of 72 B hours; minutes A, B: 2/2 6/1 20/22 1/1 1/3
+  SCB_M: 16 of 77 B hours; minutes A, B: 5/6 16/1 14/28 19/11 3/18 21/22 31/1 10/20 2/10 20/3 5/3 1/6 8/8 23/5 13/1 27/13
+  SCB_P: 0 of 67 B hours; minutes A, B: 
+  SCB_T: 0 of 62 B hours; minutes A, B: 
+  B minutes per hour: 78 hours touching A, median 5, 5 or fewer in 53%; 631 other hours, median 3, 65%
+all B visits without A in their own hours: visits 204, heard 30, expected 25.2, ratio 1.19 (0.84 to 1.54)
+the same, B visits of 10 minutes or more: visits 69, heard 6, expected 6.4, ratio 0.93 (0.32 to 1.56)
+
+WHAT CAN HIDE BEHIND STRAY LABELS? B visits kept at their real number
+observed: near 1.33, inside 3.71, long B visits 1.24, screened 1.19
+stray 0.0%, A cancelled near B 0%: median near 1.01, inside 0.96, long 1.02, screened 0.99 | at least the observed: near 1%, inside 0%, long 18%, screened 9.3%
+stray 0.0%, A cancelled near B 50%: median near 0.68, inside 0.57, long 0.68, screened 0.67 | at least the observed: near 0%, inside 0%, long 1%, screened 0.0%
+stray 0.0%, A cancelled near B 65%: median near 0.52, inside 0.41, long 0.53, screened 0.51 | at least the observed: near 0%, inside 0%, long 0%, screened 0.0%
+stray 0.5%, A cancelled near B 0%: median near 1.13, inside 2.45, long 1.01, screened 0.96 | at least the observed: near 9%, inside 3%, long 15%, screened 6.7%
+stray 0.5%, A cancelled near B 50%: median near 0.86, inside 2.17, long 0.71, screened 0.66 | at least the observed: near 0%, inside 2%, long 0%, screened 0.0%
+stray 0.5%, A cancelled near B 65%: median near 0.74, inside 2.13, long 0.53, screened 0.48 | at least the observed: near 0%, inside 3%, long 0%, screened 0.0%
+stray 1.0%, A cancelled near B 0%: median near 1.28, inside 3.57, long 1.00, screened 0.97 | at least the observed: near 33%, inside 41%, long 17%, screened 11.3%
+stray 1.0%, A cancelled near B 50%: median near 1.03, inside 3.44, long 0.69, screened 0.64 | at least the observed: near 1%, inside 34%, long 1%, screened 0.0%
+stray 1.0%, A cancelled near B 65%: median near 0.91, inside 3.33, long 0.53, screened 0.50 | at least the observed: near 1%, inside 33%, long 0%, screened 0.0%
+stray 2.0%, A cancelled near B 0%: median near 1.46, inside 5.69, long 1.01, screened 0.94 | at least the observed: near 77%, inside 99%, long 17%, screened 8.3%
+stray 2.0%, A cancelled near B 50%: median near 1.27, inside 5.54, long 0.68, screened 0.64 | at least the observed: near 34%, inside 99%, long 1%, screened 0.0%
+stray 2.0%, A cancelled near B 65%: median near 1.19, inside 5.60, long 0.55, screened 0.50 | at least the observed: near 16%, inside 98%, long 0%, screened 0.0%
+stray 3.0%, A cancelled near B 0%: median near 1.58, inside 7.17, long 0.99, screened 0.91 | at least the observed: near 96%, inside 100%, long 20%, screened 7.0%
+stray 3.0%, A cancelled near B 50%: median near 1.46, inside 7.26, long 0.64, screened 0.61 | at least the observed: near 83%, inside 100%, long 2%, screened 0.0%
+stray 3.0%, A cancelled near B 65%: median near 1.39, inside 7.08, long 0.52, screened 0.48 | at least the observed: near 63%, inside 100%, long 0%, screened 0.0%
+swapped 1.0%, A cancelled near B 0%: median near 1.26, inside 2.48, long 1.30, screened 1.08 | at least the observed: near 31%, inside 6%, long 64%, screened 23.7%
+swapped 1.0%, A cancelled near B 50%: median near 1.01, inside 2.27, long 1.04, screened 0.79 | at least the observed: near 3%, inside 2%, long 21%, screened 0.7%
+swapped 1.0%, A cancelled near B 65%: median near 0.91, inside 2.27, long 0.99, screened 0.69 | at least the observed: near 1%, inside 3%, long 12%, screened 0.0%
+swapped 2.0%, A cancelled near B 0%: median near 1.45, inside 3.61, long 1.51, screened 1.18 | at least the observed: near 79%, inside 45%, long 91%, screened 48.7%
+swapped 2.0%, A cancelled near B 50%: median near 1.27, inside 3.67, long 1.34, screened 0.94 | at least the observed: near 32%, inside 49%, long 68%, screened 5.7%
+swapped 2.0%, A cancelled near B 65%: median near 1.19, inside 3.59, long 1.27, screened 0.83 | at least the observed: near 11%, inside 43%, long 56%, screened 2.0%
+swapped 3.0%, A cancelled near B 0%: median near 1.59, inside 4.73, long 1.66, screened 1.29 | at least the observed: near 98%, inside 89%, long 99%, screened 70.7%
+swapped 3.0%, A cancelled near B 50%: median near 1.44, inside 4.57, long 1.51, screened 1.04 | at least the observed: near 75%, inside 90%, long 93%, screened 21.0%
+swapped 3.0%, A cancelled near B 65%: median near 1.39, inside 4.73, long 1.47, screened 0.99 | at least the observed: near 67%, inside 91%, long 88%, screened 11.0%

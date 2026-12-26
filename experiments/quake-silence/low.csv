@@ -1,0 +1,494 @@
+kind,site,deployment,utc,id,state,base,peak,peak_at,base50,peak50,onset
+made-up,hawaii,pipan_hawaii_02,2008-06-03T08:26:19.840000,hv5627071+11d,ok,22.8,26.9,71.2,22.6,25.8,-
+made-up,hawaii,pipan_hawaii_07,2009-12-16T05:21:07.320000,hv60124161+1d,ok,-20.0,-19.0,45.7,-13.0,-12.4,-
+made-up,hawaii,pipan_hawaii_07,2009-11-29T05:21:07.320000,hv60124161-16d,ok,15.8,27.4,68.7,17.9,27.0,-
+made-up,hawaii,pipan_hawaii_10,2010-10-20T19:39:28.670000,hv60182771+17d,ok,15.7,23.8,27.3,15.6,24.3,-
+made-up,hawaii,pipan_hawaii_07,2009-12-11T05:21:07.320000,hv60124161-4d,ok,21.5,29.7,68.7,22.2,26.9,-
+made-up,hawaii,pipan_hawaii_10,2010-10-29T01:09:25.100000,hv60187981-1d,little sound
+made-up,hawaii,pipan_hawaii_10,2010-11-11T04:34:12.730000,hv60192186-13d,ok,24.1,27.2,28.3,23.8,26.6,-
+made-up,hawaii,pipan_hawaii_10,2011-01-16T15:36:25.090000,hv60207336-3d,little sound
+made-up,hawaii,pipan_hawaii_11,2011-06-16T08:21:46.360000,hv60241391+2d,little sound
+quake,hawaii,pipan_hawaii_11,2011-10-20T04:17:33.460000,hv60276786,ok,23.1,51.6,25.5,29.6,57.2,16.5
+quake,hawaii,pipan_hawaii_18,2014-08-05T10:07:59.560000,hv60747871,ok,13.4,74.1,6.4,15.4,57.9,5.4
+made-up,hawaii,pipan_hawaii_18,2014-08-14T10:07:59.560000,hv60747871+9d,ok,12.3,24.8,50.7,14.8,20.9,50.7
+made-up,hawaii,pipan_hawaii_19,2015-01-01T06:42:49.160000,hv60816506+19d,ok,18.3,24.4,88.8,19.2,25.1,-
+made-up,hawaii,pipan_hawaii_18,2014-08-02T08:26:56.400000,hv60755151-20d,ok,16.3,19.3,68.8,19.1,22.5,-
+quake,hawaii,pipan_hawaii_19,2015-01-24T08:30:22.040000,hv60839711,ok,21.2,45.8,28.0,24.7,32.8,14.0
+made-up,hawaii,pipan_hawaii_19,2015-02-01T08:30:22.040000,hv60839711+8d,ok,20.8,31.7,99.7,27.5,55.8,-
+made-up,hawaii,pipan_hawaii_19,2015-01-30T08:30:22.040000,hv60839711+6d,ok,16.3,23.9,44.5,18.6,24.5,-
+made-up,hawaii,pipan_hawaii_19,2015-01-31T08:30:22.040000,hv60839711+7d,ok,16.8,27.4,97.5,21.2,26.0,-
+made-up,hawaii,pipan_hawaii_19,2015-02-28T18:16:15.590000,hv60848586+19d,ok,22.2,27.2,80.2,24.8,28.0,-
+made-up,hawaii,pipan_hawaii_19,2015-02-19T13:17:42.730000,hv60853801+2d,ok,18.2,25.9,43.0,20.4,26.4,-
+made-up,hawaii,pipan_hawaii_20,2015-05-29T12:18:48.280000,hv60922676+20d,ok,16.9,24.6,75.7,15.5,24.6,-
+made-up,hawaii,pipan_hawaii_19,2015-02-18T13:17:42.730000,hv60853801+1d,ok,18.2,25.5,80.5,19.7,25.0,-
+made-up,hawaii,pipan_hawaii_19,2015-02-01T13:17:42.730000,hv60853801-16d,ok,25.5,24.2,18.0,32.5,33.9,-
+quake,hawaii,pipan_hawaii_20,2015-05-28T15:56:16.240000,hv60947536,ok,17.0,67.7,3.5,19.3,51.8,0.5
+quake,hawaii,pipan_hawaii_20,2015-06-28T08:10:10.480000,hv60968241,ok,14.8,72.7,12.8,16.7,46.6,10.8
+quake,hawaii,pipan_hawaii_20,2015-08-16T13:48:34.620000,hv61008996,ok,16.8,49.9,7.6,18.3,26.0,6.6
+made-up,hawaii,pipan_hawaii_22,2015-11-11T10:03:34.010000,hv61106211-7d,ok,13.9,22.0,23.0,16.9,22.2,-
+made-up,hawaii,pipan_hawaii_20,2015-08-12T13:48:34.620000,hv61008996-4d,ok,15.5,28.4,66.1,17.4,26.2,-
+made-up,hawaii,pipan_hawaii_22,2015-12-24T10:19:57.120000,hv61126151+10d,ok,17.0,25.1,14.9,16.4,22.7,-
+quake,hawaii,pipan_hawaii_22,2015-12-19T11:59:07.540000,hv61130321,ok,17.9,27.7,14.5,18.5,23.8,-
+quake,hawaii,pipan_hawaii_22,2015-11-30T06:15:01.650000,hv61117491,ok,17.9,47.5,9.3,23.9,30.0,8.3
+made-up,hawaii,pipan_hawaii_22,2016-01-30T06:32:28.490000,hv61151236+16d,ok,18.6,27.4,88.5,19.6,24.8,-
+made-up,hawaii,pipan_hawaii_22,2016-02-01T06:32:28.490000,hv61151236+18d,ok,19.0,28.0,88.5,19.8,25.3,-
+quake,hawaii,pipan_hawaii_22,2016-01-18T14:01:52.300000,hv61155126,ok,15.6,45.1,8.7,16.1,23.4,7.7
+made-up,hawaii,pipan_hawaii_22,2016-02-01T11:52:10.980000,hv61154946+14d,ok,19.5,28.5,31.0,18.7,24.3,-
+made-up,hawaii,pipan_hawaii_22,2016-01-10T14:01:52.300000,hv61155126-8d,ok,20.1,25.1,49.7,18.3,23.5,-
+quake,hawaii,pipan_hawaii_22,2016-01-18T11:52:10.980000,hv61154946,ok,16.7,62.3,7.0,18.5,38.0,7.0
+made-up,hawaii,pipan_hawaii_22,2016-02-17T19:53:29.040000,hv61174796+7d,ok,20.7,28.5,28.0,23.7,26.9,-
+made-up,hawaii,pipan_hawaii_23,2016-07-22T14:38:02.960000,hv61332136+12d,ok,18.0,19.8,47.0,16.2,22.4,-
+made-up,hawaii,pipan_hawaii_22,2016-03-03T19:23:05.800000,hv61176206+20d,ok,47.4,72.4,1.2,33.6,67.5,-
+made-up,hawaii,pipan_hawaii_23,2016-07-19T07:16:05.250000,hv61350131-4d,ok,13.5,17.7,13.8,13.9,21.2,-
+quake,hawaii,pipan_hawaii_23,2016-07-23T07:16:05.250000,hv61350131,ok,15.9,79.7,46.8,18.1,68.8,42.8
+made-up,hawaii,pipan_hawaii_23,2016-07-31T07:16:05.250000,hv61350131+8d,ok,11.3,19.5,14.8,12.9,22.5,-
+made-up,hawaii,pipan_hawaii_23,2016-08-18T21:07:32.460000,hv61377861+1d,ok,18.7,26.8,51.5,22.3,29.9,-
+quake,hawaii,pipan_hawaii_23,2016-08-17T21:07:32.460000,hv61377861,ok,22.3,62.7,50.5,28.1,40.6,49.5
+made-up,hawaii,pipan_hawaii_23,2016-08-16T20:13:32.950000,hv61385226-7d,ok,15.2,27.1,18.1,21.0,31.1,-
+made-up,hawaii,pipan_hawaii_23,2016-08-15T10:11:25.080000,hv61395796-17d,ok,9.4,27.0,70.9,10.9,30.8,-
+made-up,hawaii,pipan_hawaii_23,2016-09-01T14:25:57.620000,hv61400896-5d,ok,15.7,39.1,9.4,14.7,32.2,-
+quake,hawaii,pipan_hawaii_23,2016-09-01T10:11:25.080000,hv61395796,ok,10.7,61.8,54.9,12.9,38.5,48.9
+made-up,hawaii,pipan_hawaii_23,2016-09-09T17:49:50.290000,hv61408816-3d,ok,14.3,28.1,85.7,24.3,32.6,-
+made-up,hawaii,pipan_hawaii_26,2017-08-14T12:01:06.460000,hv61568507+15d,ok,8.5,27.4,14.5,11.4,30.9,-
+quake,hawaii,pipan_hawaii_26,2017-07-30T12:01:06.460000,hv61568507,ok,10.1,65.0,23.5,10.9,37.1,12.5
+made-up,hawaii,pipan_hawaii_26,2017-07-22T12:01:06.460000,hv61568507-8d,ok,10.6,19.9,87.5,12.3,22.8,-
+quake,hawaii,pipan_hawaii_26,2017-08-03T13:54:20.460000,hv61572897,ok,8.3,70.3,5.5,9.9,48.5,2.5
+made-up,hawaii,pipan_hawaii_26,2017-08-02T13:54:20.460000,hv61572897-1d,ok,10.0,27.2,44.5,10.8,31.0,-
+quake,hawaii,pipan_hawaii_26,2017-10-06T08:41:44.370000,hv61935091,ok,12.2,38.8,12.5,12.9,31.3,8.5
+made-up,hawaii,pipan_hawaii_26,2017-10-04T06:36:20.240000,hv61945376-11d,ok,19.2,29.0,79.6,15.6,31.5,-
+made-up,hawaii,pipan_hawaii_27,2017-11-14T10:40:45.100000,hv61956726+19d,ok,14.7,21.5,33.9,13.1,21.9,-
+quake,hawaii,pipan_hawaii_27,2017-11-22T13:33:21.650000,hv61984741,ok,17.3,39.0,22.4,15.9,22.2,21.4
+made-up,hawaii,pipan_hawaii_27,2017-11-29T13:33:21.650000,hv61984741+7d,ok,17.7,22.0,103.3,16.0,22.5,-
+quake,hawaii,pipan_hawaii_27,2017-12-13T17:09:33.050000,hv62005826,ok,16.7,60.8,8.1,24.5,41.2,4.1
+made-up,hawaii,pipan_hawaii_27,2017-12-13T12:50:18.450000,hv62020231-13d,ok,12.7,20.2,62.7,13.2,21.9,-
+made-up,hawaii,pipan_hawaii_27,2017-12-16T17:09:33.050000,hv62005826+3d,ok,19.9,22.1,46.3,24.8,28.3,-
+quake,hawaii,pipan_hawaii_27,2017-12-26T12:50:18.450000,hv62020231,ok,14.6,69.3,6.6,15.0,52.5,3.6
+made-up,hawaii,pipan_hawaii_27,2018-01-05T12:50:18.450000,hv62020231+10d,ok,15.7,23.1,42.5,16.1,22.4,-
+made-up,hawaii,pipan_hawaii_27,2018-01-08T12:50:18.450000,hv62020231+13d,ok,16.1,20.6,64.6,16.3,22.6,-
+made-up,hawaii,pipan_hawaii_27,2018-02-02T14:20:43.490000,hv70014667+18d,ok,16.1,21.5,41.7,16.4,23.2,-
+made-up,hawaii,pipan_hawaii_27,2018-01-30T14:20:43.490000,hv70014667+15d,ok,17.3,21.1,41.4,15.9,22.5,-
+made-up,hawaii,pipan_hawaii_27,2018-02-12T18:10:57.210000,hv70048152-19d,ok,20.9,23.5,28.8,29.2,37.9,-
+made-up,hawaii,pipan_hawaii_27,2018-03-29T08:02:56.110000,hv70075461-12d,ok,18.4,21.8,43.8,15.0,22.7,-
+quake,hawaii,pipan_hawaii_28,2018-05-01T12:39:11.860000,hv70102511,ok,16.5,42.2,30.1,12.3,22.9,13.1
+made-up,hawaii,pipan_hawaii_27,2018-04-01T08:02:56.110000,hv70075461-9d,ok,18.3,21.3,62.8,15.1,21.1,-
+made-up,hawaii,pipan_hawaii_28,2018-05-20T12:39:11.860000,hv70102511+19d,ok,13.9,20.2,51.1,14.6,22.7,-
+made-up,hawaii,pipan_hawaii_28,2018-05-07T12:39:11.860000,hv70102511+6d,ok,15.1,20.2,51.1,14.3,22.9,-
+made-up,hawaii,pipan_hawaii_28,2018-05-02T12:39:11.860000,hv70102511+1d,ok,16.9,20.9,126.1,12.5,22.9,-
+made-up,hawaii,pipan_hawaii_28,2018-05-11T03:30:15.740000,hv70117676+6d,ok,15.2,20.8,62.3,17.4,22.9,-
+made-up,hawaii,pipan_hawaii_28,2018-05-14T03:30:15.740000,hv70117676+9d,ok,16.1,21.2,137.3,20.0,26.8,-
+made-up,hawaii,pipan_hawaii_28,2018-05-07T04:41:02.420000,hv70122366+1d,ok,17.3,21.3,63.6,14.9,23.4,-
+made-up,hawaii,pipan_hawaii_28,2018-05-13T15:37:52.830000,hv70124101+7d,ok,14.3,19.9,55.2,13.2,22.5,-
+made-up,hawaii,pipan_hawaii_28,2018-05-20T13:26:07.980000,hv70123771+14d,ok,12.9,19.9,85.0,14.2,22.6,-
+made-up,hawaii,pipan_hawaii_28,2018-05-10T13:26:07.980000,hv70123771+4d,ok,15.7,22.9,93.0,15.4,22.6,-
+made-up,hawaii,pipan_hawaii_28,2018-05-11T15:37:52.830000,hv70124101+5d,ok,14.7,21.2,55.2,12.5,22.8,-
+made-up,hawaii,pipan_hawaii_28,2018-05-03T05:50:53.330000,hv70126346-4d,ok,16.8,21.7,99.7,18.2,27.0,-
+made-up,hawaii,pipan_hawaii_28,2018-05-21T09:04:40.320000,hv70139827+11d,ok,13.0,20.0,97.7,14.3,22.8,-
+made-up,hawaii,pipan_hawaii_28,2018-05-27T09:04:40.320000,hv70139827+17d,ok,13.7,20.4,22.7,14.3,23.1,-
+made-up,hawaii,pipan_hawaii_28,2018-05-30T07:25:01.240000,hv70148657+18d,ok,21.2,23.0,54.8,22.3,25.0,-
+made-up,hawaii,pipan_hawaii_28,2018-05-01T07:25:01.240000,hv70148657-11d,ok,16.9,21.5,76.8,14.7,23.3,-
+quake,hawaii,pipan_hawaii_28,2018-05-13T09:53:30.870000,hv70152547,ok,15.6,53.6,29.1,15.0,31.8,16.1
+made-up,hawaii,pipan_hawaii_28,2018-05-06T09:53:30.870000,hv70152547-7d,ok,15.8,21.0,17.1,15.2,23.1,-
+made-up,hawaii,pipan_hawaii_28,2018-05-30T03:59:40.970000,hv70164402+13d,ok,13.2,20.1,97.0,14.6,22.8,-
+made-up,hawaii,pipan_hawaii_28,2018-05-07T09:53:30.870000,hv70152547-6d,ok,16.0,20.9,92.1,14.7,23.2,-
+made-up,hawaii,pipan_hawaii_28,2018-06-02T14:04:10.700000,hv70166177+16d,ok,13.1,25.0,65.3,13.5,22.7,64.3
+quake,hawaii,pipan_hawaii_28,2018-05-17T14:04:10.700000,hv70166177,ok,13.6,20.5,52.3,14.4,22.9,-
+made-up,hawaii,pipan_hawaii_28,2018-06-04T14:04:10.700000,hv70166177+18d,ok,12.9,20.2,52.3,14.4,23.0,-
+made-up,hawaii,pipan_hawaii_28,2018-05-30T01:58:13.320000,hv70165286+10d,ok,15.9,21.1,34.7,22.0,25.4,-
+made-up,hawaii,pipan_hawaii_28,2018-05-03T16:44:13.970000,hv70170542-15d,ok,19.9,23.3,49.0,33.5,36.8,-
+made-up,hawaii,pipan_hawaii_28,2018-06-04T03:51:11.860000,hv70180197+13d,ok,13.7,28.5,6.1,24.8,26.1,-
+made-up,hawaii,pipan_hawaii_28,2018-05-30T10:44:37.620000,hv70193362+4d,ok,18.6,23.0,25.4,18.4,24.3,-
+made-up,hawaii,pipan_hawaii_28,2018-05-27T07:58:46.290000,hv70186707+4d,ok,14.7,20.4,76.7,14.7,22.8,-
+quake,hawaii,pipan_hawaii_28,2018-05-23T07:58:46.290000,hv70186707,ok,13.8,24.3,95.7,14.0,22.8,95.7
+made-up,hawaii,pipan_hawaii_28,2018-05-23T10:44:37.620000,hv70193362-3d,ok,14.1,20.4,100.4,14.2,22.9,-
+made-up,hawaii,pipan_hawaii_28,2018-06-02T10:44:37.620000,hv70193362+7d,ok,12.4,20.3,100.4,13.4,22.8,-
+made-up,hawaii,pipan_hawaii_28,2018-05-10T14:42:56.020000,hv70200557-18d,ok,14.3,20.1,52.0,12.6,22.6,-
+quake,hawaii,pipan_hawaii_28,2018-05-30T14:59:11.240000,hv70209497,ok,18.2,23.3,16.8,18.3,23.8,-
+quake,hawaii,pipan_hawaii_28,2018-05-28T14:42:56.020000,hv70200557,ok,14.0,55.3,19.0,13.6,34.5,9.0
+quake,hawaii,pipan_hawaii_28,2018-06-05T08:14:42.110000,hv70234317,ok,12.5,26.3,22.9,14.9,22.7,12.9
+made-up,hawaii,pipan_hawaii_28,2018-05-20T08:14:42.110000,hv70234317-16d,ok,15.0,20.9,20.9,19.0,25.7,-
+made-up,hawaii,pipan_hawaii_28,2018-05-19T08:14:42.110000,hv70234317-17d,ok,14.6,20.7,20.9,16.6,23.1,-
+made-up,hawaii,pipan_hawaii_28,2018-06-16T07:37:36.710000,hv70251812+7d,ok,13.1,19.8,71.3,14.3,22.8,-
+made-up,hawaii,pipan_hawaii_28,2018-06-05T07:37:36.710000,hv70251812-4d,ok,12.5,20.7,98.3,20.7,23.1,-
+quake,hawaii,pipan_hawaii_28,2018-06-09T07:37:36.710000,hv70251812,ok,12.3,22.0,41.3,15.0,23.2,-
+made-up,hawaii,pipan_hawaii_28,2018-06-02T07:37:36.710000,hv70251812-7d,ok,12.2,20.1,71.3,14.8,22.8,-
+made-up,hawaii,pipan_hawaii_28,2018-06-05T04:21:43.430000,hv70255907-5d,ok,12.8,20.3,49.6,15.1,23.0,-
+made-up,hawaii,pipan_hawaii_28,2018-06-12T04:21:43.430000,hv70255907+2d,ok,13.1,19.6,49.6,13.7,22.8,-
+quake,hawaii,pipan_hawaii_28,2018-06-12T06:54:18.660000,hv70254996,ok,13.9,19.6,44.3,16.5,23.2,-
+made-up,hawaii,pipan_hawaii_28,2018-05-27T06:54:18.660000,hv70254996-16d,ok,15.1,20.8,44.3,15.7,22.6,-
+made-up,hawaii,pipan_hawaii_28,2018-07-01T06:54:18.660000,hv70254996+19d,ok,11.6,19.5,44.3,17.5,26.2,-
+quake,hawaii,pipan_hawaii_28,2018-06-13T08:02:30.490000,hv70259806,ok,11.8,19.7,2.5,13.9,22.9,-
+made-up,hawaii,pipan_hawaii_28,2018-06-04T08:02:30.490000,hv70259806-9d,ok,13.0,20.3,77.5,14.6,23.0,-
+made-up,hawaii,pipan_hawaii_28,2018-06-03T08:02:30.490000,hv70259806-10d,ok,13.6,21.6,77.5,14.8,24.3,-
+made-up,hawaii,pipan_hawaii_28,2018-06-02T12:46:29.760000,hv70275051-14d,ok,17.9,34.9,56.2,13.4,22.3,56.2
+made-up,hawaii,pipan_hawaii_28,2018-06-03T08:39:07.770000,hv70278986-14d,ok,14.8,19.2,55.2,15.5,22.8,-
+made-up,hawaii,pipan_hawaii_28,2018-06-04T10:46:11.710000,hv70308591-19d,ok,13.1,20.1,81.3,14.9,22.9,-
+quake,hawaii,pipan_hawaii_28,2018-06-17T08:39:07.770000,hv70278986,ok,12.7,19.5,55.2,13.2,22.4,-
+made-up,hawaii,pipan_hawaii_28,2018-06-18T00:03:31.960000,hv70286781-1d,ok,17.2,21.2,16.0,42.6,43.8,-
+quake,hawaii,pipan_hawaii_28,2018-06-23T10:46:11.710000,hv70308591,ok,12.7,20.3,81.3,14.4,22.7,-
+made-up,hawaii,pipan_hawaii_28,2018-07-01T14:31:11.410000,hv70309351+8d,ok,11.9,20.4,81.6,12.3,22.9,-
+made-up,hawaii,pipan_hawaii_28,2018-07-07T09:18:49.460000,hv70317846+12d,ok,13.1,19.5,73.5,15.1,23.1,-
+made-up,hawaii,pipan_hawaii_28,2018-06-06T14:31:11.410000,hv70309351-17d,ok,14.7,20.6,6.6,15.4,23.1,-
+made-up,hawaii,pipan_hawaii_28,2018-07-05T09:03:13.270000,hv70322656+9d,ok,13.1,20.3,34.7,13.8,23.2,-
+quake,hawaii,pipan_hawaii_28,2018-06-27T15:01:31.150000,hv70328986,ok,13.2,20.2,61.9,14.6,22.9,-
+made-up,hawaii,pipan_hawaii_28,2018-07-08T15:01:31.150000,hv70328986+11d,ok,12.1,20.2,61.9,14.2,23.1,-
+quake,hawaii,pipan_hawaii_28,2018-06-29T08:00:38.380000,hv70337321,ok,12.8,32.7,13.6,14.1,23.2,-
+made-up,hawaii,pipan_hawaii_28,2018-06-26T08:00:38.380000,hv70337321-3d,ok,12.7,20.5,39.6,15.1,23.2,-
+made-up,hawaii,pipan_hawaii_28,2018-07-07T08:00:38.380000,hv70337321+8d,ok,11.6,23.2,99.6,13.9,23.1,99.6
+quake,hawaii,pipan_hawaii_28,2018-07-01T07:22:49.630000,hv70347256,ok,11.9,26.7,14.4,13.2,22.7,14.4
+made-up,hawaii,pipan_hawaii_28,2018-06-24T07:22:49.630000,hv70347256-7d,ok,14.7,-90.0,0.4,15.6,-90.0,-
+made-up,hawaii,pipan_hawaii_28,2018-07-10T07:22:49.630000,hv70347256+9d,ok,14.5,20.3,58.4,22.6,27.4,-
+made-up,hawaii,pipan_hawaii_28,2018-07-07T13:59:03.340000,hv70367876+2d,ok,12.8,19.7,59.7,14.3,23.0,-
+quake,hawaii,pipan_hawaii_28,2018-07-05T13:59:03.340000,hv70367876,ok,12.3,22.7,4.7,12.9,22.7,-
+made-up,hawaii,pipan_hawaii_28,2018-07-14T13:59:03.340000,hv70367876+9d,ok,21.7,22.7,5.7,19.5,24.1,-
+made-up,hawaii,pipan_hawaii_28,2018-07-01T12:05:13.080000,hv70387306-8d,ok,12.2,20.1,64.9,11.9,22.6,-
+made-up,hawaii,pipan_hawaii_28,2018-07-22T13:08:18.270000,hv70392456+12d,ok,17.0,22.3,104.7,19.3,24.8,-
+quake,hawaii,pipan_hawaii_28,2018-07-18T21:19:46.030000,hv70442332,ok,16.9,22.5,17.0,23.9,26.6,-
+quake,hawaii,pipan_hawaii_28,2018-07-22T04:21:21.390000,hv70458287,ok,17.3,23.7,70.6,24.3,26.3,-
+quake,hawaii,pipan_hawaii_28,2018-07-19T13:22:27.130000,hv70445552,ok,14.9,23.1,42.9,16.7,23.8,-
+made-up,hawaii,pipan_hawaii_28,2018-08-11T03:04:14.370000,hv70462822+19d,ok,12.7,20.2,48.6,24.0,23.5,-
+quake,hawaii,pipan_hawaii_28,2018-07-23T06:48:57.270000,hv70463592,ok,12.3,26.6,89.7,13.8,23.1,80.7
+made-up,hawaii,pipan_hawaii_28,2018-08-09T06:48:57.270000,hv70463592+17d,ok,17.9,22.0,65.7,19.5,24.2,-
+made-up,hawaii,pipan_hawaii_28,2018-08-11T07:40:28.360000,hv70468642+18d,ok,12.6,20.6,49.6,17.2,24.2,-
+quake,hawaii,pipan_hawaii_28,2018-07-24T07:40:28.360000,hv70468642,ok,19.3,30.4,90.6,22.7,25.7,90.6
+quake,hawaii,pipan_hawaii_28,2018-07-24T09:55:42.890000,hv70469097,ok,17.6,21.9,35.1,20.4,25.5,-
+made-up,hawaii,pipan_hawaii_28,2018-07-05T07:40:28.360000,hv70468642-19d,ok,14.6,20.4,49.6,15.8,23.3,-
+made-up,hawaii,pipan_hawaii_28,2018-08-13T09:55:42.890000,hv70469097+20d,ok,13.6,21.5,35.1,17.7,31.6,-
+made-up,hawaii,pipan_hawaii_28,2018-08-11T08:03:03.210000,hv70496917+12d,ok,12.2,30.5,21.8,15.0,23.2,21.8
+made-up,hawaii,pipan_hawaii_28,2018-07-31T09:55:42.890000,hv70469097+7d,ok,14.3,21.0,110.1,16.4,23.8,-
+quake,hawaii,pipan_hawaii_28,2018-07-30T16:12:37.360000,hv70498482,ok,13.1,24.1,61.6,16.0,24.1,-
+made-up,hawaii,pipan_hawaii_28,2018-08-12T16:12:37.360000,hv70498482+13d,ok,15.1,20.3,70.6,18.4,24.7,-
+quake,hawaii,pipan_hawaii_28,2018-07-31T07:42:00.840000,hv70501657,ok,12.6,21.8,96.2,15.0,23.6,-
+made-up,hawaii,pipan_hawaii_28,2018-08-08T07:42:00.840000,hv70501657+8d,ok,12.8,20.3,32.2,17.9,23.7,-
+made-up,hawaii,pipan_hawaii_28,2018-08-12T07:40:11.930000,hv70511012+10d,ok,15.8,26.8,44.1,18.5,24.3,44.1
+made-up,hawaii,pipan_hawaii_28,2018-08-05T10:18:25.390000,hv70511547+3d,ok,16.7,22.3,114.6,16.2,23.7,-
+made-up,hawaii,pipan_hawaii_28,2018-08-11T21:46:34.740000,hv70513657+9d,ok,18.4,23.1,58.3,23.8,33.7,-
+made-up,hawaii,pipan_hawaii_28,2018-08-20T11:13:12.270000,hv70520557+16d,ok,12.7,20.6,110.7,18.1,23.9,-
+made-up,hawaii,pipan_hawaii_28,2018-08-06T11:13:12.270000,hv70520557+2d,ok,12.3,20.2,110.7,16.6,23.7,-
+made-up,hawaii,pipan_hawaii_28,2018-08-24T20:56:09.890000,hv70522347+20d,ok,16.0,21.1,83.1,18.6,23.8,-
+made-up,hawaii,pipan_hawaii_28,2018-08-23T16:50:32.220000,hv70532117+14d,ok,15.9,35.6,104.8,18.3,24.0,100.8
+made-up,hawaii,pipan_hawaii_28,2018-10-03T11:56:42.620000,hv70603737+12d,ok,22.1,30.7,108.4,20.7,30.1,-
+quake,hawaii,pipan_hawaii_28,2018-09-21T11:56:42.620000,hv70603737,ok,12.1,46.8,26.4,15.2,26.9,14.4
+made-up,hawaii,pipan_hawaii_28,2018-10-07T11:56:42.620000,hv70603737+16d,ok,17.0,20.6,125.4,19.3,23.0,-
+made-up,hawaii,pipan_hawaii_28,2018-10-09T11:39:52.210000,hv70651692-5d,ok,11.4,20.0,85.8,15.9,23.5,-
+made-up,hawaii,pipan_hawaii_29,2018-12-09T11:15:03.220000,hv70698806+18d,ok,16.6,21.0,74.8,16.9,23.6,-
+made-up,hawaii,pipan_hawaii_28,2018-11-17T02:22:43.880000,hv70674406+12d,ok,18.7,23.8,25.1,15.9,23.5,-
+made-up,hawaii,pipan_hawaii_29,2018-12-01T11:15:03.220000,hv70698806+10d,ok,18.6,21.1,74.8,18.3,23.4,-
+made-up,hawaii,pipan_hawaii_29,2019-01-25T18:24:04.540000,hv70786196-2d,ok,17.5,24.8,71.5,18.9,24.3,-
+made-up,hawaii,pipan_hawaii_29,2018-11-24T11:15:03.220000,hv70698806+3d,ok,13.4,21.6,74.8,13.4,23.4,-
+quake,hawaii,pipan_hawaii_29,2019-03-13T10:55:13.370000,hv70863117,ok,19.0,72.4,15.6,17.1,52.0,13.6
+made-up,hawaii,pipan_hawaii_29,2019-03-09T10:55:13.370000,hv70863117-4d,ok,17.9,22.0,64.6,16.7,23.5,-
+made-up,hawaii,pipan_hawaii_29,2019-03-28T10:55:13.370000,hv70863117+15d,ok,15.9,20.9,64.6,15.3,23.9,-
+made-up,hawaii,pipan_hawaii_29,2019-03-22T10:55:13.370000,hv70863117+9d,ok,17.4,21.7,93.6,18.0,23.6,-
+quake,hawaii,pipan_hawaii_29,2019-03-23T09:13:08.130000,hv70880802,ok,17.2,53.0,21.9,15.7,34.9,11.9
+made-up,hawaii,pipan_hawaii_29,2019-03-18T09:13:08.130000,hv70880802-5d,ok,18.2,22.4,114.9,17.3,25.0,-
+made-up,hawaii,pipan_hawaii_29,2019-03-09T09:13:08.130000,hv70880802-14d,ok,18.2,21.9,39.9,17.1,23.5,-
+made-up,hawaii,pipan_hawaii_29,2019-03-25T06:29:29.690000,hv70883486-5d,ok,18.3,22.1,33.3,22.2,24.6,-
+quake,hawaii,pipan_hawaii_29,2019-03-31T09:46:29.740000,hv70884891,ok,17.6,47.5,10.3,14.5,23.3,9.3
+made-up,hawaii,pipan_hawaii_30,2019-05-01T03:26:20.530000,hv70927626+3d,ok,19.8,23.9,116.5,22.3,28.7,-
+made-up,hawaii,pipan_hawaii_30,2019-05-21T11:50:48.420000,hv70932556+20d,ok,15.0,17.2,49.6,14.3,18.7,-
+made-up,hawaii,pipan_hawaii_29,2019-03-27T09:46:29.740000,hv70884891-4d,ok,16.3,23.4,91.3,15.7,23.3,-
+made-up,hawaii,pipan_hawaii_30,2019-06-13T13:02:36.220000,hv70984331+7d,ok,13.6,15.3,32.8,16.2,16.6,-
+made-up,hawaii,pipan_hawaii_30,2019-06-16T07:37:15.720000,hv71019711-16d,ok,14.8,22.4,79.3,16.2,19.3,-
+quake,hawaii,pipan_hawaii_30,2019-07-02T07:37:15.720000,hv71019711,ok,13.2,53.6,15.3,16.9,22.0,13.3
+quake,hawaii,pipan_hawaii_30,2019-08-12T14:41:56.840000,hv71084577,ok,11.8,70.5,27.2,13.6,43.4,15.2
+made-up,hawaii,pipan_hawaii_30,2019-08-12T23:19:13.020000,hv71082382+2d,ok,18.4,21.5,110.0,22.9,25.8,-
+made-up,hawaii,pipan_hawaii_30,2019-08-10T14:41:56.840000,hv71084577-2d,ok,12.9,16.4,39.2,13.4,18.7,-
+quake,hawaii,pipan_hawaii_30,2019-08-22T14:33:30.360000,hv71101342,ok,24.2,63.1,29.6,26.0,34.6,15.6
+made-up,hawaii,pipan_hawaii_30,2019-08-09T14:41:56.840000,hv71084577-3d,ok,13.8,18.1,39.2,16.9,20.0,-
+made-up,hawaii,pipan_hawaii_30,2019-08-22T05:54:02.620000,hv71102637-1d,ok,16.9,20.4,44.4,23.5,25.4,-
+made-up,hawaii,pipan_hawaii_30,2019-08-11T14:33:30.360000,hv71101342-11d,ok,19.8,23.8,34.6,13.7,18.8,-
+made-up,hawaii,pipan_hawaii_30,2019-08-25T08:24:09.060000,hv71134367-16d,ok,14.1,16.5,56.9,15.8,19.0,-
+made-up,hawaii,pipan_hawaii_30,2019-09-26T13:09:54.630000,hv71154677+4d,ok,14.3,22.3,79.4,13.2,23.7,-
+quake,saipan,pipan_saipan_03,2012-07-09T10:39:00.850000,usp000jnsx,ok,17.2,27.1,56.1,17.3,25.8,-
+quake,saipan,pipan_saipan_03,2012-08-28T17:10:29.250000,usp000jr00,ok,18.2,29.5,177.8,17.9,27.3,-
+quake,saipan,pipan_saipan_03,2012-09-11T08:28:07.640000,usp000js4x,ok,17.8,26.8,188.4,17.2,25.5,-
+quake,saipan,pipan_saipan_03,2012-10-27T20:55:30.990000,usp000juh8,ok,18.3,32.5,71.0,18.4,29.1,-
+quake,saipan,pipan_saipan_03,2012-10-29T19:16:26.400000,usp000jur8,ok,17.5,33.1,180.6,17.3,28.9,-
+quake,saipan,pipan_saipan_03,2012-10-31T14:27:47.130000,usp000juum,ok,24.1,34.9,225.9,21.0,29.5,-
+made-up,saipan,pipan_saipan_03,2012-10-27T20:02:26.670000,usp000juy5-6d,ok,17.5,32.5,90.3,17.3,28.9,-
+made-up,saipan,pipan_saipan_03,2013-02-23T19:09:05.100000,usc000fbft+16d,ok,18.8,26.1,336.9,20.4,26.3,-
+quake,saipan,pipan_saipan_03,2013-02-07T19:09:05.100000,usc000fbft,ok,21.3,26.7,51.9,20.7,25.9,-
+made-up,saipan,pipan_saipan_03,2013-01-25T04:46:22.580000,usp000jzas-20d,ok,19.9,34.0,184.4,20.4,30.9,-
+made-up,saipan,pipan_saipan_03,2013-02-11T04:35:41.180000,us2013mfbp-18d,ok,18.9,24.4,105.8,20.9,25.5,-
+quake,saipan,pipan_saipan_04,2013-07-31T01:28:39,usc000it5n,ok,19.3,36.6,265.0,17.6,23.0,262.0
+made-up,saipan,pipan_saipan_03,2013-02-10T12:49:56.410000,usc000ff7s-20d,ok,18.5,24.8,45.6,18.5,25.2,-
+made-up,saipan,pipan_saipan_04,2013-08-14T19:43:34.110000,usb000j2uf+10d,ok,24.9,26.0,106.9,19.4,24.6,-
+quake,saipan,pipan_saipan_04,2013-08-09T09:50:25.740000,usb000izf7,ok,22.5,35.5,91.3,22.7,25.1,84.3
+made-up,saipan,pipan_saipan_04,2013-09-10T03:27:00.560000,usb000jgjr+19d,little sound
+made-up,saipan,pipan_saipan_04,2013-08-17T14:05:42.530000,usb000j2v2+12d,ok,34.3,34.7,9.5,20.8,26.1,-
+made-up,saipan,pipan_saipan_04,2013-08-31T15:20:38.880000,usb000jgrm+2d,ok,20.5,29.7,10.1,18.7,23.7,-
+quake,saipan,pipan_saipan_04,2013-08-29T15:20:38.880000,usb000jgrm,little sound
+made-up,saipan,pipan_saipan_04,2013-09-20T13:41:24.890000,usc000jwwr+11d,ok,20.2,39.6,83.1,18.8,23.2,80.1
+quake,saipan,pipan_saipan_04,2013-09-19T10:15:19.800000,usb000jw2z,ok,20.6,52.2,55.2,18.1,25.2,54.2
+made-up,saipan,pipan_saipan_04,2013-10-05T20:36:38.030000,usb000jyfc+18d,little sound
+quake,saipan,pipan_saipan_04,2013-09-21T15:17:02.900000,usb000jx5l,ok,21.1,60.9,62.1,23.8,31.7,58.1
+quake,saipan,pipan_saipan_04,2013-09-22T19:30:34.970000,usb000jxnz,ok,24.0,30.9,124.0,23.9,28.4,-
+made-up,saipan,pipan_saipan_04,2013-10-02T03:51:37.890000,usb000k997-1d,little sound
+made-up,saipan,pipan_saipan_04,2013-10-09T03:35:42.110000,usc000kmt6-16d,little sound
+quake,saipan,pipan_saipan_04,2013-12-06T18:28:19.030000,usb000lcuf,ok,23.1,40.5,81.0,23.5,26.4,-
+made-up,saipan,pipan_saipan_04,2013-12-25T07:28:50,usc000lmrr+11d,little sound
+quake,saipan,pipan_saipan_04,2013-12-24T13:26:19.630000,usc000ly48,ok,21.9,36.2,90.4,24.9,29.5,60.4
+made-up,saipan,pipan_saipan_04,2013-12-19T13:26:19.630000,usc000ly48-5d,little sound
+quake,saipan,pipan_saipan_05,2014-07-13T03:00:44.090000,usb000rwkx,little sound
+made-up,saipan,pipan_saipan_05,2014-07-24T07:49:50.960000,usb000rx3v+9d,ok,20.8,23.8,148.0,21.4,23.2,-
+made-up,saipan,pipan_saipan_05,2014-07-24T03:00:44.090000,usb000rwkx+11d,ok,22.2,23.9,12.9,19.0,22.9,-
+quake,saipan,pipan_saipan_05,2014-07-24T13:58:41.990000,usb000s0a4,little sound
+made-up,saipan,pipan_saipan_05,2014-07-20T13:58:41.990000,usb000s0a4-4d,little sound
+quake,saipan,pipan_saipan_05,2014-08-01T13:12:56.140000,usb000rz4k,ok,19.2,48.2,125.9,17.1,23.0,124.9
+made-up,saipan,pipan_saipan_05,2014-07-26T13:12:56.140000,usb000rz4k-6d,ok,23.7,27.0,52.9,22.8,27.1,-
+quake,saipan,pipan_saipan_05,2014-08-15T18:06:55.870000,usc000s7ds,little sound
+quake,saipan,pipan_saipan_05,2014-08-13T16:11:20.740000,usb000s683,little sound
+quake,saipan,pipan_saipan_05,2014-08-31T12:10:01.920000,usb000sbcv,ok,20.5,52.1,39.1,18.9,24.8,22.1
+quake,saipan,pipan_saipan_05,2014-09-04T16:53:49.150000,usb000sckh,little sound
+quake,saipan,pipan_saipan_05,2014-09-01T21:28:37.610000,usb000sbpp,little sound
+made-up,saipan,pipan_saipan_05,2014-09-24T06:14:45.410000,usb000sdcr+7d,little sound
+quake,saipan,pipan_saipan_05,2014-09-20T12:58:51.970000,usb000shct,ok,28.8,35.3,69.0,17.8,21.7,-
+quake,saipan,pipan_saipan_05,2014-09-21T12:38:57.060000,usb000seqn,ok,19.2,44.5,83.9,17.6,22.2,41.9
+quake,saipan,pipan_saipan_05,2014-09-28T04:59:07.760000,usb000sk7q,little sound
+made-up,saipan,pipan_saipan_05,2014-09-12T04:59:07.760000,usb000sk7q-16d,ok,23.8,44.5,127.2,26.2,37.3,-
+made-up,saipan,pipan_saipan_05,2014-10-17T12:47:36.970000,usb000sme2+14d,ok,20.7,26.2,125.0,18.6,23.7,-
+quake,saipan,pipan_saipan_05,2014-10-21T05:12:58.050000,usb000spdg,little sound
+quake,saipan,pipan_saipan_05,2014-11-05T03:55:12.980000,usc000syfw,little sound
+made-up,saipan,pipan_saipan_05,2014-11-04T18:52:30.770000,usc000svvr-5d,ok,20.2,25.4,56.2,17.8,23.1,-
+quake,saipan,pipan_saipan_05,2014-11-11T17:36:27.420000,usc000swcb,ok,20.4,45.1,96.6,18.0,23.2,54.6
+made-up,saipan,pipan_saipan_05,2014-12-25T07:32:24.190000,usc000tcr0+5d,ok,20.0,26.0,17.8,22.5,24.9,-
+quake,saipan,pipan_saipan_05,2014-12-25T08:51:34.970000,usc000t9y8,ok,21.7,26.1,232.0,23.6,25.5,-
+made-up,saipan,pipan_saipan_05,2015-03-14T16:24:50.560000,usc000ttnw+15d,ok,24.3,46.1,87.4,27.6,36.2,87.4
+quake,saipan,pipan_saipan_05,2015-03-19T14:23:05.420000,us10001q6w,little sound
+quake,saipan,pipan_saipan_05,2015-03-21T15:01:43.590000,us10001pex,little sound
+made-up,saipan,pipan_saipan_05,2015-03-20T05:56:22.370000,us10001pj6-2d,ok,19.5,25.2,19.6,18.3,24.0,-
+made-up,saipan,pipan_saipan_06,2015-05-26T04:00:10.690000,us20002m15+1d,little sound
+made-up,saipan,pipan_saipan_06,2015-06-06T10:51:37.390000,us20002lzg+2d,ok,17.9,25.1,156.6,18.0,22.9,-
+quake,saipan,pipan_saipan_06,2015-06-05T22:16:39.170000,us20002mg7,ok,18.8,33.1,31.8,17.9,23.0,28.8
+quake,saipan,pipan_saipan_06,2015-06-04T10:51:37.390000,us20002lzg,ok,19.3,32.6,85.6,17.6,22.5,83.6
+made-up,saipan,pipan_saipan_06,2015-07-28T07:22:54.710000,us20002xki+13d,ok,18.2,22.9,272.3,16.0,21.1,-
+quake,saipan,pipan_saipan_06,2015-07-20T00:48:34.880000,us100030sy,little sound
+made-up,saipan,pipan_saipan_06,2015-07-21T23:58:21.800000,us10002zup+4d,ok,23.9,26.4,184.2,22.0,24.4,-
+made-up,saipan,pipan_saipan_06,2015-07-20T21:53:24.390000,us20003059-5d,ok,18.6,26.2,2.6,16.6,23.7,-
+made-up,saipan,pipan_saipan_06,2015-07-26T22:54:33.040000,us1000335h-4d,ok,47.8,56.3,42.0,24.3,35.4,-
+made-up,saipan,pipan_saipan_06,2015-08-09T13:40:37.070000,us100035r4-3d,ok,20.6,27.5,44.9,18.4,25.1,-
+made-up,saipan,pipan_saipan_06,2015-08-29T19:15:33.730000,us100035sz+16d,ok,16.1,24.7,68.3,14.4,22.7,-
+made-up,saipan,pipan_saipan_06,2015-07-30T12:46:00.020000,us20003fp4-18d,ok,30.9,30.8,144.0,16.7,22.5,-
+quake,saipan,pipan_saipan_06,2015-08-23T15:48:36.740000,us100034c6,ok,18.7,40.8,27.3,17.0,22.8,24.3
+made-up,saipan,pipan_saipan_06,2015-08-26T10:10:23.910000,us100033mw+6d,ok,19.6,25.4,2.1,17.2,23.3,-
+made-up,saipan,pipan_saipan_06,2015-08-13T09:28:47,us20003ggn-9d,little sound
+made-up,saipan,pipan_saipan_06,2015-09-05T15:48:36.740000,us100034c6+13d,little sound
+quake,saipan,pipan_saipan_06,2015-08-25T11:22:43.020000,us100034qe,ok,17.0,46.9,97.0,14.8,21.4,78.0
+quake,saipan,pipan_saipan_06,2015-08-25T19:17:30.340000,us20003hbu,ok,17.0,24.2,236.7,14.8,22.7,-
+quake,saipan,pipan_saipan_06,2015-08-31T15:19:37.860000,us20003itt,little sound
+quake,saipan,pipan_saipan_06,2015-08-31T17:54:33.590000,us20003itx,ok,19.4,44.1,38.4,16.7,23.4,36.4
+made-up,saipan,pipan_saipan_06,2015-08-23T17:54:33.590000,us20003itx-8d,ok,21.3,25.5,125.4,15.7,22.5,-
+made-up,saipan,pipan_saipan_06,2015-09-13T15:19:37.860000,us20003itt+13d,ok,19.1,26.4,139.1,16.7,23.3,-
+made-up,saipan,pipan_saipan_06,2015-08-31T12:30:28.900000,us20003jmw-2d,ok,19.6,24.3,253.1,16.5,22.6,-
+quake,saipan,pipan_saipan_06,2015-09-05T16:31:53.010000,us20003kqm,ok,19.9,26.3,229.0,17.5,23.3,-
+quake,saipan,pipan_saipan_06,2015-09-06T02:50:16.280000,us20003kmv,ok,17.8,38.6,30.7,16.1,23.1,30.7
+quake,saipan,pipan_saipan_06,2015-09-08T15:31:30.060000,us20003ley,ok,22.8,38.8,29.9,24.9,28.6,28.9
+made-up,saipan,pipan_saipan_06,2015-09-05T13:24:23.720000,us20003p1l-9d,little sound
+made-up,saipan,pipan_saipan_06,2015-10-04T16:29:24.690000,us10003n00+5d,ok,19.7,33.5,164.3,17.8,23.3,137.3
+made-up,saipan,pipan_saipan_06,2015-10-03T08:43:35.600000,us10003r0l-16d,little sound
+quake,saipan,pipan_saipan_06,2015-10-25T17:05:13.510000,us200040ff,ok,17.8,55.6,31.5,16.0,30.2,30.5
+quake,saipan,pipan_saipan_06,2015-12-30T10:17:25.280000,us10004btq,ok,16.6,56.9,21.7,18.5,36.4,7.7
+made-up,saipan,pipan_saipan_06,2016-01-19T10:01:24.960000,us20004ww4-11d,ok,22.0,24.7,143.0,21.9,25.4,-
+made-up,saipan,pipan_saipan_06,2016-01-26T18:03:00.330000,us20004yzk-9d,little sound
+quake,saipan,pipan_saipan_06,2016-02-10T21:33:23.470000,us20004zs8,ok,32.0,45.8,153.5,21.1,25.4,153.5
+quake,saipan,pipan_saipan_06,2016-03-15T05:58:33.430000,us20005a0w,ok,35.1,59.4,13.6,25.0,37.0,9.6
+quake,saipan,pipan_saipan_06,2016-03-21T10:56:36.790000,us20005c8h,ok,20.2,39.6,274.2,16.9,22.9,48.2
+made-up,saipan,pipan_saipan_06,2016-04-02T07:12:09.200000,us20005bsp+14d,ok,17.1,23.9,212.8,16.9,23.0,-
+made-up,saipan,pipan_saipan_06,2016-04-10T10:56:36.790000,us20005c8h+20d,ok,21.9,34.3,215.2,21.6,34.1,173.2
+quake,saipan,pipan_saipan_06,2016-04-10T19:49:04.700000,us20005ikw,little sound
+made-up,saipan,pipan_saipan_06,2016-04-12T11:44:17.920000,us20005ei8+14d,ok,18.5,24.5,129.1,18.3,23.8,-
+quake,saipan,pipan_saipan_06,2016-04-10T22:36:48.720000,us20005il8,ok,18.5,25.5,293.3,17.9,24.6,-
+made-up,saipan,pipan_saipan_06,2016-04-24T19:49:04.700000,us20005ikw+14d,little sound
+quake,saipan,pipan_saipan_06,2016-04-11T18:24:35.880000,us20005jt4,ok,51.1,56.6,29.1,33.6,34.1,-
+made-up,saipan,pipan_saipan_06,2016-04-26T10:30:10.950000,us20005hqf+13d,ok,18.8,28.8,168.1,17.5,26.2,-
+made-up,saipan,pipan_saipan_06,2016-04-14T16:22:03.260000,us10005dqg-5d,little sound
+quake,saipan,pipan_saipan_06,2016-04-28T22:52:03.410000,us10005cax,little sound
+quake,saipan,pipan_saipan_07,2016-07-21T18:17:50.780000,us20006hsv,little sound
+quake,saipan,pipan_saipan_07,2016-08-11T05:39:28.460000,us10006e3a,little sound
+quake,saipan,pipan_saipan_07,2016-06-19T09:26:09.860000,us200066gp,ok,21.8,46.1,60.1,20.9,22.5,30.1
+quake,saipan,pipan_saipan_07,2016-09-25T15:26:58.200000,us10006v6f,little sound
+made-up,saipan,pipan_saipan_07,2016-12-28T10:39:09.580000,us10007rct+9d,ok,25.4,51.3,220.4,22.6,37.0,219.4
+quake,saipan,pipan_saipan_07,2016-12-19T10:39:09.580000,us10007rct,ok,24.5,27.2,32.4,25.4,26.7,-
+made-up,saipan,pipan_saipan_07,2016-09-07T16:22:56.550000,us10006t7y-20d,ok,21.4,26.3,225.4,20.5,22.9,-
+quake,saipan,pipan_saipan_07,2017-02-12T19:53:26.430000,us20008jek,ok,25.7,43.1,96.6,26.4,30.6,96.6
+quake,saipan,pipan_saipan_07,2017-01-16T06:14:50.260000,us10007wnj,little sound
+made-up,saipan,pipan_saipan_07,2017-03-02T21:44:05.130000,us20008kc8+14d,ok,31.5,43.0,347.9,22.9,26.1,-
+made-up,saipan,pipan_saipan_07,2017-03-11T17:22:37.530000,us100086r4+16d,little sound
+quake,saipan,pipan_saipan_07,2017-03-10T10:01:39.940000,us20008srd,ok,53.3,59.4,238.1,28.9,42.9,-
+made-up,saipan,pipan_saipan_07,2017-02-08T17:45:48.290000,us20008kjq-9d,ok,26.5,28.7,293.7,23.9,26.1,-
+quake,saipan,pipan_saipan_07,2017-03-13T08:49:05.310000,us100088m4,little sound
+quake,saipan,pipan_saipan_07,2017-03-09T06:08:07.840000,us20008sqv,ok,56.7,66.3,347.2,29.6,49.8,-
+made-up,saipan,pipan_saipan_07,2017-04-29T11:10:00.590000,us10008n5h+8d,ok,24.6,30.9,178.4,23.7,27.1,-
+made-up,saipan,pipan_saipan_08,2017-06-08T18:00:23.580000,us20009nv4-7d,little sound
+made-up,saipan,pipan_saipan_08,2017-06-02T14:30:04.770000,us20009n39-11d,ok,25.6,32.9,228.2,21.0,26.9,-
+made-up,saipan,pipan_saipan_08,2017-06-02T15:38:59.930000,us10008vcg+8d,little sound
+quake,saipan,pipan_saipan_08,2017-06-19T10:32:33.370000,us20009nkf,ok,23.2,30.5,288.6,20.7,21.4,-
+quake,saipan,pipan_saipan_08,2017-06-21T23:15:03.740000,us20009ny7,ok,39.5,46.0,1.3,37.9,41.2,-
+made-up,saipan,pipan_saipan_08,2017-06-16T20:29:38.600000,us20009pn2-9d,ok,20.6,22.2,68.4,19.5,20.2,-
+made-up,saipan,pipan_saipan_08,2017-06-11T01:14:40.600000,us10009789-18d,little sound
+quake,saipan,pipan_saipan_08,2017-07-10T03:51:17.070000,us20009xwl,little sound
+quake,saipan,pipan_saipan_08,2017-08-12T12:36:59.560000,us2000a8ts,ok,21.3,22.4,123.4,18.9,20.1,-
+quake,saipan,pipan_saipan_08,2017-08-20T14:48:24.290000,us2000aa0m,little sound
+made-up,saipan,pipan_saipan_08,2017-08-15T11:41:46.030000,us2000aazw-3d,little sound
+made-up,saipan,pipan_saipan_08,2017-08-21T11:48:23.110000,us2000ar5h-9d,ok,21.8,25.3,146.9,17.7,23.0,-
+quake,saipan,pipan_saipan_08,2017-09-04T00:14:11.190000,us2000armh,little sound
+quake,saipan,pipan_saipan_08,2017-09-07T09:10:54.230000,us2000arqd,ok,24.5,28.6,66.8,21.2,22.1,-
+quake,saipan,pipan_saipan_08,2017-09-14T08:32:51.170000,us2000askf,little sound
+quake,saipan,pipan_saipan_08,2017-09-14T17:41:27.690000,us2000amk5,ok,25.2,65.4,101.3,20.8,31.3,93.3
+made-up,saipan,pipan_saipan_08,2017-09-28T08:32:51.170000,us2000askf+14d,ok,21.7,38.6,75.8,17.6,19.2,72.8
+made-up,saipan,pipan_saipan_08,2017-09-06T17:41:27.690000,us2000amk5-8d,little sound
+quake,saipan,pipan_saipan_08,2017-09-26T23:44:12.030000,us2000av6e,ok,24.0,47.3,28.0,20.3,31.9,24.0
+quake,saipan,pipan_saipan_08,2017-09-30T21:22:02.160000,us2000b21n,little sound
+quake,saipan,pipan_saipan_08,2017-10-12T02:18:26.600000,us1000auhn,ok,63.8,74.9,60.4,34.3,64.6,-
+made-up,saipan,pipan_saipan_08,2017-10-08T18:05:57.460000,us1000au91-11d,ok,21.5,24.4,97.5,19.4,22.0,-
+quake,saipan,pipan_saipan_08,2017-10-19T18:05:57.460000,us1000au91,ok,33.5,43.8,170.5,29.2,37.1,170.5
+quake,saipan,pipan_saipan_08,2017-10-20T09:31:13.190000,us1000auh9,ok,20.8,32.0,50.8,17.2,19.3,39.8
+made-up,saipan,pipan_saipan_08,2017-11-04T17:44:39.640000,us1000axkt+15d,ok,23.8,27.0,155.4,24.1,23.3,-
+made-up,saipan,pipan_saipan_08,2017-10-30T21:37:53.840000,us1000aymy+8d,ok,28.2,30.8,7.2,20.8,22.6,-
+quake,saipan,pipan_saipan_08,2017-11-16T13:55:16.600000,us2000bq0y,little sound
+made-up,saipan,pipan_saipan_08,2017-11-19T00:24:32.670000,us2000bnmq+4d,ok,22.6,24.2,293.3,20.2,21.9,-
+made-up,saipan,pipan_saipan_08,2017-11-14T13:02:25.300000,us2000bqzj-4d,ok,40.3,48.0,34.7,24.3,37.4,-
+made-up,saipan,pipan_saipan_08,2017-11-11T17:07:04.310000,us1000bjd4-10d,ok,23.6,26.8,123.7,21.6,23.1,-
+made-up,saipan,pipan_saipan_08,2017-12-15T00:04:26.760000,us2000c1ik+16d,ok,21.9,24.8,327.2,21.3,24.8,-
+quake,saipan,pipan_saipan_08,2017-12-15T16:23:31.820000,us1000bui8,ok,22.5,35.2,41.2,22.2,22.9,41.2
+quake,saipan,pipan_saipan_08,2017-12-15T14:20:09.470000,us1000bui4,ok,24.4,42.7,232.5,24.7,25.5,218.5
+made-up,saipan,pipan_saipan_08,2017-12-14T14:20:09.470000,us1000bui4-1d,little sound
+made-up,saipan,pipan_saipan_08,2017-12-23T15:48:14.980000,us2000cix8-5d,little sound
+quake,saipan,pipan_saipan_08,2017-12-30T20:58:01.160000,us2000cj08,ok,23.2,54.7,23.8,21.0,30.2,19.8
+quake,saipan,pipan_saipan_08,2017-12-31T02:28:11,us1000byeh,ok,22.2,27.5,43.0,19.9,21.9,-
+made-up,saipan,pipan_saipan_08,2018-01-19T12:49:04.800000,us2000crdx+2d,little sound
+made-up,saipan,pipan_saipan_08,2018-01-01T12:21:29.100000,us1000bzav-2d,little sound
+quake,saipan,pipan_saipan_08,2018-02-21T22:09:16.880000,us2000d657,ok,22.7,37.3,31.1,23.0,26.1,29.1
+made-up,saipan,pipan_saipan_08,2018-02-21T16:59:20.190000,us2000d6y6+8d,little sound
+made-up,saipan,pipan_saipan_08,2018-02-27T01:42:10.400000,us2000d87z+11d,ok,21.6,24.1,31.6,21.9,27.8,-
+quake,saipan,pipan_saipan_08,2018-02-26T21:58:15.730000,us2000dd4v,ok,28.7,36.3,112.3,28.2,40.9,-
+made-up,saipan,pipan_saipan_08,2018-03-09T10:39:28.430000,us2000ddpy+2d,ok,24.4,30.0,208.6,21.3,22.8,-
+made-up,saipan,pipan_saipan_08,2018-02-19T21:58:15.730000,us2000dd4v-7d,ok,22.2,23.8,72.3,23.6,24.4,-
+made-up,saipan,pipan_saipan_08,2018-02-11T12:37:33.090000,us2000d9qj-18d,little sound
+quake,saipan,pipan_saipan_08,2018-03-09T02:54:08.780000,us1000d1yt,ok,43.5,50.5,1.2,41.3,46.1,-
+made-up,saipan,pipan_saipan_08,2018-02-21T12:26:37.850000,us1000d2qu-17d,ok,23.5,25.8,199.2,22.2,23.6,-
+made-up,saipan,pipan_saipan_08,2018-03-01T08:12:14.340000,us1000d81v-16d,ok,23.2,28.9,42.7,20.2,21.7,-
+quake,saipan,pipan_saipan_08,2018-03-17T08:12:14.340000,us1000d81v,ok,28.0,33.1,53.7,24.9,24.5,-
+quake,saipan,pipan_saipan_08,2018-03-21T11:23:15.410000,us1000d711,little sound
+quake,saipan,pipan_saipan_08,2018-05-01T09:11:24.630000,us1000dv8u,little sound
+quake,saipan,pipan_saipan_08,2018-05-16T00:55:27.120000,us1000e819,ok,22.1,29.4,3.9,19.8,21.5,-
+quake,saipan,pipan_saipan_08,2018-05-15T18:15:57.350000,us1000e7zu,ok,22.2,47.9,54.6,19.8,23.0,26.6
+quake,saipan,pipan_saipan_08,2018-05-16T07:24:33.670000,us1000e66h,little sound
+quake,saipan,pipan_saipan_08,2018-05-18T00:49:06.460000,us1000eahd,ok,22.2,27.9,193.5,21.3,22.0,-
+quake,saipan,pipan_saipan_09,2018-07-17T10:56:50.180000,us2000g9um,ok,28.2,41.1,63.8,25.9,30.5,47.8
+quake,saipan,pipan_saipan_08,2018-05-19T17:45:48.940000,us1000e8lq,ok,21.3,59.4,102.1,20.5,37.2,72.1
+made-up,saipan,pipan_saipan_09,2018-07-13T19:34:21.060000,us2000g6hr-3d,little sound
+quake,saipan,pipan_saipan_09,2018-07-18T12:27:11,us2000g7x7,little sound
+quake,saipan,pipan_saipan_09,2018-07-17T15:20:23.860000,us2000g9ur,little sound
+made-up,saipan,pipan_saipan_09,2018-07-13T23:56:00.530000,us2000gaa3-7d,ok,29.1,32.0,182.5,25.9,27.9,-
+quake,saipan,pipan_saipan_09,2018-07-25T02:55:14.250000,us2000ghab,little sound
+made-up,saipan,pipan_saipan_09,2018-08-19T07:31:42.590000,us1000g58l+11d,little sound
+made-up,saipan,pipan_saipan_09,2018-08-14T12:13:42.340000,us1000gain+3d,ok,27.7,31.5,18.7,26.6,30.3,-
+quake,saipan,pipan_saipan_09,2018-08-18T02:50:04.060000,us1000gc2q,little sound
+quake,saipan,pipan_saipan_09,2018-08-23T21:54:17.730000,us1000ggbm,ok,27.5,34.8,250.3,28.0,32.1,-
+made-up,saipan,pipan_saipan_09,2018-08-26T21:54:17.730000,us1000ggbm+3d,ok,18.6,21.7,73.3,16.6,19.2,-
+quake,saipan,pipan_saipan_09,2018-08-18T23:29:52.720000,us1000ggs1,ok,21.5,37.2,74.3,21.5,30.0,68.3
+quake,saipan,pipan_saipan_09,2018-08-27T12:22:21.350000,us2000h8qs,ok,26.3,41.0,168.7,18.5,22.0,157.7
+made-up,saipan,pipan_saipan_09,2018-09-01T12:22:21.350000,us2000h8qs+5d,little sound
+quake,saipan,pipan_saipan_09,2018-08-28T22:35:13.410000,us1000gj78,ok,46.1,79.5,35.6,32.1,65.6,33.6
+quake,saipan,pipan_saipan_09,2018-08-28T06:43:33.870000,us2000h98u,ok,19.2,52.1,24.1,18.0,28.8,23.1
+quake,saipan,pipan_saipan_09,2018-09-03T00:58:42.700000,us2000h706,ok,21.0,42.9,48.3,18.3,19.4,46.3
+made-up,saipan,pipan_saipan_09,2018-08-26T23:35:45.820000,us2000h7dz-8d,ok,19.4,22.6,66.2,17.1,19.4,-
+quake,saipan,pipan_saipan_09,2018-08-29T17:01:22.450000,us2000h9hm,ok,23.9,37.5,33.5,17.1,18.2,32.5
+made-up,saipan,pipan_saipan_09,2018-08-30T02:23:19.660000,us2000hdt0-14d,little sound
+quake,saipan,pipan_saipan_09,2018-09-23T05:52:15.160000,us2000hiwb,ok,22.4,63.5,89.8,21.5,30.6,49.8
+made-up,saipan,pipan_saipan_09,2018-09-29T00:00:30.700000,us2000hihl+7d,little sound
+quake,saipan,pipan_saipan_09,2018-10-14T05:10:16.630000,us1000hdzg,ok,23.7,39.4,26.4,21.0,23.5,0.4
+made-up,saipan,pipan_saipan_09,2018-11-05T09:05:39.340000,us1000hhgs+10d,little sound
+quake,saipan,pipan_saipan_09,2018-10-16T06:46:17.580000,us1000heh0,ok,18.8,29.1,41.4,18.8,19.6,41.4
+made-up,saipan,pipan_saipan_09,2018-10-23T17:47:03.120000,us2000i61t-6d,ok,22.5,45.1,86.9,24.3,29.4,86.9
+quake,saipan,pipan_saipan_09,2018-11-02T13:46:15.370000,us2000i5wd,little sound
+made-up,saipan,pipan_saipan_09,2018-11-07T06:06:31.330000,us1000hsqq-2d,ok,32.2,32.1,12.7,29.9,30.6,-
+made-up,saipan,pipan_saipan_09,2018-11-30T15:53:35.280000,us1000hv2q+16d,little sound
+quake,saipan,pipan_saipan_09,2018-12-06T01:07:56.220000,us2000isx9,little sound
+quake,saipan,pipan_saipan_09,2018-12-05T18:56:42.560000,us2000istl,little sound
+made-up,saipan,pipan_saipan_09,2018-12-03T18:56:42.560000,us2000istl-2d,ok,39.2,56.9,5.4,35.5,52.3,-
+made-up,saipan,pipan_saipan_09,2018-12-14T14:37:12.650000,us2000iswk+2d,little sound
+made-up,saipan,pipan_saipan_09,2018-12-04T01:07:56.220000,us2000isx9-2d,ok,37.8,60.2,102.8,32.9,55.2,102.8
+quake,saipan,pipan_saipan_09,2018-12-12T14:37:12.650000,us2000iswk,ok,22.1,40.9,169.3,13.4,33.9,-
+quake,saipan,pipan_saipan_09,2018-12-15T18:49:23.250000,us2000ivf8,little sound
+made-up,saipan,pipan_saipan_09,2018-12-14T18:23:31.850000,us2000ivyk-3d,ok,13.8,30.4,10.2,13.4,25.7,-
+made-up,saipan,pipan_saipan_09,2018-12-16T18:49:23.250000,us2000ivf8+1d,little sound
+quake,saipan,pipan_saipan_09,2018-12-17T18:23:31.850000,us2000ivyk,ok,14.3,47.5,231.2,15.6,43.0,220.2
+quake,saipan,pipan_saipan_09,2018-12-28T16:20:43.660000,us2000j4hl,ok,33.3,47.5,127.3,28.8,39.4,86.3
+made-up,saipan,pipan_saipan_09,2019-01-17T13:34:51.130000,us2000iznb+16d,ok,25.9,42.1,69.9,22.0,34.3,-
+quake,saipan,pipan_saipan_09,2019-01-01T13:34:51.130000,us2000iznb,little sound
+made-up,saipan,pipan_saipan_09,2019-01-13T13:37:55.510000,us2000j5vi+10d,little sound
+made-up,saipan,pipan_saipan_09,2019-01-21T10:54:00.610000,us2000jbya+3d,ok,32.4,36.4,3.4,27.2,32.3,-
+quake,saipan,pipan_saipan_09,2019-01-21T18:14:38.680000,us2000jdmu,ok,29.9,63.7,77.3,26.3,47.6,15.3
+quake,saipan,pipan_saipan_09,2019-01-08T22:33:17.160000,us2000j1jn,ok,37.2,49.8,76.8,34.4,45.6,-
+made-up,saipan,pipan_saipan_09,2019-01-23T02:52:25.610000,us2000jean-1d,ok,22.2,47.5,74.4,20.5,40.7,74.4
+quake,saipan,pipan_saipan_09,2019-01-24T02:52:25.610000,us2000jean,little sound
+quake,tinian,pipan_tinian_03,2013-02-19T19:16:13.410000,usp000jzew,ok,-3.7,4.3,262.6,1.1,5.9,-
+quake,tinian,pipan_tinian_03,2013-05-02T22:52:16.590000,usc000gmda,ok,-2.5,2.9,185.4,3.1,5.2,-
+quake,tinian,pipan_tinian_04,2013-09-21T15:17:02.900000,usb000jx5l,ok,72.4,76.5,88.1,45.0,54.3,-
+made-up,tinian,pipan_tinian_04,2014-01-06T14:25:45.200000,usb000m78d-2d,little sound
+quake,tinian,pipan_tinian_04,2014-01-09T20:35:40,usb000m7dq,little sound
+made-up,tinian,pipan_tinian_04,2014-01-05T03:09:32.590000,usc000mgz9-14d,little sound
+quake,tinian,pipan_tinian_04,2014-01-23T04:59:49.820000,usb000m6jc,ok,44.7,53.2,95.2,40.9,46.9,-
+made-up,tinian,pipan_tinian_04,2014-02-08T06:42:18.360000,usc000me9y+8d,ok,62.1,70.3,64.6,36.6,50.3,-
+quake,tinian,pipan_tinian_04,2014-02-11T10:32:58.710000,usc000myee,ok,67.3,72.0,8.3,45.8,51.6,-
+quake,tinian,pipan_tinian_04,2014-03-03T00:03:49.480000,usc000nacx,ok,59.4,64.5,83.5,34.8,34.0,-
+made-up,tinian,pipan_tinian_04,2014-02-18T05:42:37.810000,usc000n3x6-16d,little sound
+quake,tinian,pipan_tinian_04,2014-03-07T17:11:49.150000,usc000nbiw,little sound
+made-up,tinian,pipan_tinian_04,2014-03-18T04:27:12.430000,usc000p59i-8d,ok,50.8,59.4,194.6,25.4,32.9,-
+quake,tinian,pipan_tinian_04,2014-04-06T15:05:33.480000,usb000ptm9,little sound
+made-up,tinian,pipan_tinian_04,2014-04-18T15:05:33.480000,usb000ptm9+12d,little sound
+quake,tinian,pipan_tinian_04,2014-05-15T01:54:16.400000,usc000rah0,little sound
+made-up,tinian,pipan_tinian_04,2014-06-03T01:21:50.850000,usc000rb5h-2d,little sound
+made-up,tinian,pipan_tinian_04,2014-06-02T16:11:32.610000,usc000rb9v+16d,ok,32.8,40.3,145.4,14.4,30.4,-
+quake,tinian,pipan_tinian_04,2014-06-13T23:24:02.190000,usb000rrrp,ok,-0.8,66.9,228.8,3.2,57.1,186.8
+made-up,tinian,pipan_tinian_05,2014-06-18T20:48:13.460000,usc000rmqx+3d,ok,18.4,36.5,289.5,11.5,20.2,119.5
+quake,tinian,pipan_tinian_05,2014-06-26T02:24:32.970000,usc000rrnm,ok,8.4,33.4,246.0,11.6,21.8,104.0
+quake,tinian,pipan_tinian_05,2014-07-05T20:50:25.310000,usb000rvfh,ok,16.3,54.4,71.7,17.9,26.9,69.7
+made-up,tinian,pipan_tinian_05,2014-06-18T17:44:51.480000,usb000rv1p-18d,little sound
+made-up,tinian,pipan_tinian_05,2014-07-15T13:57:22.990000,usb000rwsa-8d,ok,63.7,66.3,109.0,40.1,42.2,-
+quake,tinian,pipan_tinian_05,2014-08-15T18:06:55.870000,usc000s7ds,ok,11.0,36.5,181.1,10.8,33.3,20.1
+made-up,tinian,pipan_tinian_05,2014-09-04T06:14:45.410000,usb000sdcr-13d,little sound
+made-up,tinian,pipan_tinian_05,2014-10-16T21:27:09.810000,usb000sgxk+18d,little sound
+made-up,tinian,pipan_tinian_05,2014-11-01T05:12:58.050000,usb000spdg+11d,ok,71.8,77.1,150.9,62.2,67.5,-
+made-up,tinian,pipan_tinian_06,2016-03-16T10:56:36.790000,us20005c8h-5d,ok,28.9,47.3,170.2,27.4,43.7,-
+made-up,tinian,pipan_tinian_06,2016-04-16T17:34:17.550000,us20005fmn+11d,ok,31.8,37.2,189.4,33.4,36.5,-
+made-up,tinian,pipan_tinian_06,2016-05-18T18:27:39.230000,us10005dfj+15d,ok,15.5,23.8,35.8,11.1,18.6,-
+quake,tinian,pipan_tinian_06,2016-05-18T13:38:19.850000,us20005xte,ok,14.7,23.8,63.1,9.4,18.6,-
+quake,tinian,pipan_tinian_06,2016-05-20T22:59:27.860000,us20005y4y,little sound
+quake,tinian,pipan_tinian_06,2016-05-20T19:13:06.370000,us20005y4u,ok,16.0,25.0,133.6,11.1,19.7,-
+made-up,tinian,pipan_tinian_07,2016-06-18T19:05:06.880000,us200064cg+9d,ok,15.3,36.8,96.1,21.3,34.5,9.1
+made-up,tinian,pipan_tinian_07,2016-06-18T23:54:38.540000,us200064sv+8d,ok,19.2,36.7,19.5,20.0,34.3,-
+made-up,tinian,pipan_tinian_07,2016-07-22T12:10:29.240000,us100063ab+16d,ok,35.9,41.9,131.8,38.5,43.6,-
+quake,tinian,pipan_tinian_07,2016-07-29T06:54:01.490000,us100069qv,little sound
+made-up,tinian,pipan_tinian_07,2016-08-09T21:18:24.740000,us100068jg+11d,ok,44.2,47.1,67.3,47.7,50.7,-
+quake,tinian,pipan_tinian_07,2016-07-30T22:28:19.740000,us100068vz,ok,43.1,46.1,62.3,46.5,47.6,-
+made-up,tinian,pipan_tinian_07,2016-08-05T18:11:04.750000,us10006c47-3d,ok,44.9,52.8,292.2,47.3,54.5,-
+quake,tinian,pipan_tinian_07,2016-08-10T14:58:21.430000,us10006cmb,ok,46.8,52.7,103.6,48.8,52.2,-
+made-up,tinian,pipan_tinian_07,2016-08-14T15:34:05.700000,us10006cd5+5d,ok,43.4,48.9,322.3,47.6,52.5,-
+quake,tinian,pipan_tinian_07,2016-08-12T06:19:18.160000,us10006d7u,little sound
+quake,tinian,pipan_tinian_07,2016-08-13T05:22:32.650000,us10006ep4,little sound
+quake,tinian,pipan_tinian_07,2016-08-16T23:57:58.600000,us10006eb6,ok,40.2,51.1,100.4,42.1,49.6,-
+quake,tinian,pipan_tinian_07,2016-08-20T20:57:27.380000,us10006gla,ok,12.6,58.1,30.6,14.1,46.7,28.6
+quake,tinian,pipan_tinian_07,2016-08-21T14:55:17.750000,us10006fl5,ok,41.5,52.5,104.2,45.0,51.0,58.2
+made-up,tinian,pipan_tinian_07,2016-08-26T14:55:17.750000,us10006fl5+5d,ok,35.1,46.1,121.2,35.6,49.2,-
+made-up,tinian,pipan_tinian_07,2016-08-05T18:52:19.380000,us20006u9z-18d,little sound
+quake,tinian,pipan_tinian_07,2016-08-27T20:30:34.620000,us10006j45,ok,43.4,58.1,29.4,46.8,50.3,29.4
+made-up,tinian,pipan_tinian_07,2016-08-27T04:42:49.290000,us20006v7z-3d,little sound
+made-up,tinian,pipan_tinian_07,2016-09-10T20:30:34.620000,us10006j45+14d,ok,43.6,47.5,26.4,46.0,50.8,-
+quake,tinian,pipan_tinian_07,2016-09-05T10:21:52.740000,us10006kjx,ok,41.7,45.8,221.3,40.2,48.9,-
+made-up,tinian,pipan_tinian_07,2016-08-24T10:21:52.740000,us10006kjx-12d,ok,36.6,44.0,154.3,38.2,46.5,-
+quake,tinian,pipan_tinian_07,2016-09-11T11:02:49.590000,us10006q5a,little sound
+quake,tinian,pipan_tinian_07,2016-09-06T21:22:07.580000,us10006miy,ok,23.2,43.6,139.4,23.5,42.6,128.4
+made-up,tinian,pipan_tinian_07,2016-09-13T21:22:07.580000,us10006miy+7d,ok,22.4,44.5,69.4,23.1,47.2,54.4
+made-up,tinian,pipan_tinian_07,2016-09-20T11:02:49.590000,us10006q5a+9d,ok,24.6,42.7,67.4,22.3,39.3,-
+made-up,tinian,pipan_tinian_07,2016-09-16T15:26:58.200000,us10006v6f-9d,ok,43.1,49.3,152.8,45.7,54.1,-
+made-up,tinian,pipan_tinian_07,2016-10-03T16:22:56.550000,us10006t7y+6d,ok,48.4,53.6,70.5,48.7,55.2,-
+quake,tinian,pipan_tinian_07,2016-09-28T23:49:34.130000,us10006tnw,little sound
+made-up,tinian,pipan_tinian_07,2016-10-09T23:49:34.130000,us10006tnw+11d,little sound
+quake,tinian,pipan_tinian_07,2016-10-14T22:02:34.010000,us20007e8q,ok,37.0,43.1,270.0,39.4,44.6,-
+quake,tinian,pipan_tinian_07,2016-10-02T17:30:11.090000,us20007dmw,ok,39.1,45.6,30.9,41.2,46.1,-
+quake,tinian,pipan_tinian_09,2018-07-16T19:34:21.060000,us2000g6hr,little sound
+quake,tinian,pipan_tinian_09,2018-08-29T17:01:22.450000,us2000h9hm,ok,18.3,37.1,116.5,17.4,23.3,29.6
+quake,tinian,pipan_tinian_09,2019-04-02T14:25:47.861000,us700034fe,ok,47.4,51.1,104.1,16.9,24.2,-

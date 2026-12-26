@@ -1,0 +1,15 @@
+departures kept 163 {'A': 48, 'B': 37, 'F': 35, 'J': 43} | {'left out: one animal without a place in the order': 4, 'cut where an animal left a second time': 5}
+blocks of neighbouring departures: {'A': 10, 'B': 7, 'F': 7, 'J': 9}
+  joint departures 1 to 300 s, two adult females (as the whales)    305 in 132 departures,  11 pairs, 11 animals
+  joint departures 3 to 300 s, two adult females (as the whales)    302 in 132 departures,  11 pairs, 11 animals
+  joint departures 1 to 300 s, all adults                          1322 in 153 departures,  48 pairs, 21 animals
+  joint departures 3 to 300 s, all adults                          1305 in 153 departures,  48 pairs, 21 animals
+  joint departures 1 to 300 s, everybody                           3170 in 160 departures, 113 pairs, 31 animals
+  joint departures 3 to 300 s, everybody                           3114 in 160 departures, 113 pairs, 31 animals
+  group A of 8 animals: {'scored': 231, 'one left to go': 26, 'two left at once': 19} | still there at a scored step, mean 4.8
+  group B of 6 animals: {'scored': 137, 'one left to go': 25, 'two left at once': 3} | still there at a scored step, mean 3.6
+  group F of 6 animals: {'scored': 113, 'one left to go': 24, 'two left at once': 15} | still there at a scored step, mean 3.7
+  group J of 11 animals: {'scored': 273, 'one left to go': 22, 'two left at once': 42} | still there at a scored step, mean 6.4
+  all steps: {'scored': 754, 'one left to go': 97, 'two left at once': 79}
+departures with the distance of every follower to the first animal: 31 {'A': 4, 'B': 6, 'F': 13, 'J': 8} | two or more distance classes among them: 29
+distance to the first animal noted: for the first follower 71 of 163, for later ones 164 of 767

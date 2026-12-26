@@ -1,0 +1,4 @@
+3 broken rows
+before: 2326 calls, 178 quick starts, 25 quick even fives
+between: 968 calls, 53 quick starts, 20 quick even fives
+after: 1891 calls, 156 quick starts, 46 quick even fives

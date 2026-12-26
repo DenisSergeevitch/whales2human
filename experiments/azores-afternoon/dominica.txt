@@ -1,0 +1,8 @@
+largest cluster in the step, 4 or more; after 14 h against 9 to 12 h, same date  2.23 (1.05 to 5.95) |  200 strata  200 dates | 38/761 5.0% before noon, 75/850 8.8% after 14:00
+   the same, whole years side by side                           1.67
+largest cluster in the step, 4 or more; after 14 h against all before 12 h, same date  2.66 (1.26 to 6.40) |  204 strata  204 dates | 44/1036 4.2% before noon, 75/871 8.6% after 14:00
+   the same, whole years side by side                           2.10
+all adults around the boat in the step, 4 or more; after 14 h against 9 to 12 h, same date  1.49 (0.84 to 2.72) |  200 strata  200 dates | 75/761 9.9% before noon, 102/850 12.0% after 14:00
+   the same, whole years side by side                           1.19
+all adults around the boat in the step, 4 or more; after 14 h against all before 12 h, same date  1.68 (0.89 to 3.11) |  204 strata  204 dates | 95/1036 9.2% before noon, 102/871 11.7% after 14:00
+   the same, whole years side by side                           1.39

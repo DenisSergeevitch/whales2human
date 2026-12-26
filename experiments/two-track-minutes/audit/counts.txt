@@ -1,0 +1,13 @@
+cand 228
+full 143
+early 114
+late 94
+swap 0
+plus 0
+minus 0
+same 80
+triple 73
+triple10 56
+effective metres 259.425
+held out median ms 7.986, within 10 ms 82
+candidate recordings 166

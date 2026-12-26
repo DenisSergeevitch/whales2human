@@ -1,0 +1,37 @@
+1. DATES INSIDE GROUPS, how much rests on one date
+ bar 5: most weight F-U 2005-02-18 (10 fives, 8 sixes), 54% of the link
+  all: 52 units, +0.616, p 0.0017
+  without that date: 51 units, +0.416, p 0.0158
+  Caribbean: 35 units, +0.594, p 0.0389
+  Caribbean without that date: 34 units, +0.208, p 0.3928
+  EC1 alone: 20 units, +0.621, p 0.0301
+  EC2 alone: 15 units, -0.335, p 0.4746
+  GRE alone: 17 units, +0.681, p 0.0120
+ bar 3: most weight F-U 2005-02-18 (10 fives, 8 sixes), 44% of the link
+  all: 76 units, +0.496, p 0.0014
+  without that date: 75 units, +0.369, p 0.0108
+  Caribbean: 50 units, +0.539, p 0.0047
+  Caribbean without that date: 49 units, +0.377, p 0.0527
+  EC1 alone: 32 units, +0.623, p 0.0042
+  EC2 alone: 18 units, -0.067, p 0.6869
+  GRE alone: 26 units, +0.395, p 0.1063
+2. PLANNED LINK, other cuts
+  means and deals inside clan and place, 3 groups or more: 26 units, +0.555, p 0.0111
+  nine groups T-1709 did not score: 9 units, +0.858, p 0.0604
+  the same without DD: 8 units, +0.582, p 0.4192
+3. SAME DATES AGAINST OTHER DATES, the author's halves() by sea
+ Caribbean
+  bar 3: 1000 of 1000 splits, 13.1 groups on average: same dates +0.32, other dates +0.33; fives with fives of other dates +0.52, sixes with sixes +0.30
+  bar 5: 999 of 1000 splits, 10.8 groups on average: same dates +0.30, other dates +0.31; fives with fives of other dates +0.50, sixes with sixes +0.30
+ Greece
+  bar 3: 1000 of 1000 splits, 7.7 groups on average: same dates +0.51, other dates -0.02; fives with fives of other dates +0.30, sixes with sixes -0.65
+  bar 5: 775 of 1000 splits, 6.3 groups on average: same dates +0.50, other dates -0.18; fives with fives of other dates +0.17, sixes with sixes -0.78
+4. EXTRA CLICKS PUT ELSEWHERE, the author's wrong() and judge()
+  as in the plan, any gap split, 2.7%: mean +0.18, 95th percentile +0.430, reach +.530 0.9%, whole rule says HELD 3.8%
+  as in the plan, any gap split, 4.8%: mean +0.22, 95th percentile +0.481, reach +.530 2.4%, whole rule says HELD 7.5%
+  one of the earlier gaps split, 2.7%: mean +0.19, 95th percentile +0.479, reach +.530 2.7%, whole rule says HELD 9.2%
+  one of the earlier gaps split, 4.8%: mean +0.25, 95th percentile +0.519, reach +.530 4.1%, whole rule says HELD 12.7%
+  echo 5 to 30 ms after a click, 2.7%: mean +0.20, 95th percentile +0.501, reach +.530 3.4%, whole rule says HELD 8.0%
+  echo 5 to 30 ms after a click, 4.8%: mean +0.26, 95th percentile +0.523, reach +.530 4.7%, whole rule says HELD 14.5%
+  click added before the call, 2.7%: mean +0.23, 95th percentile +0.481, reach +.530 2.0%, whole rule says HELD 8.8%
+  click added before the call, 4.8%: mean +0.30, 95th percentile +0.546, reach +.530 6.9%, whole rule says HELD 22.2%

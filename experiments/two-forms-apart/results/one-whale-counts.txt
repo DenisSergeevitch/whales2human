@@ -1,0 +1,20 @@
+1293 own calls of 22 tags, 102 left out as credited twice
+1214 calls in 78 bouts on 17 tags of 12 days
+  100a: down 1, up 1
+  100b: down 2, shallow 1
+  103a: down 2, up 2
+  106a: deep 1, down 1
+  106b: down 1, shallow 1
+  114b: deep 1, down 1, up 1
+  119a: shallow 2
+  133a: down 2, up 2
+  134a: down 1, shallow 1
+  61b: deep 2, down 5, shallow 5, up 3
+  78a: down 1, shallow 3
+  78c: down 1, shallow 1
+  85a: down 3, shallow 7
+  90a: deep 1, down 3, shallow 6, up 1
+  90b: down 2, shallow 1
+  91a: down 2, shallow 2, up 1
+  91b: down 3, up 1
+tags with bouts both down and shallow: 10; with two bouts of one phase: 11

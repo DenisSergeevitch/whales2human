@@ -1,0 +1,8 @@
+form                               pairs  94, sites 33, mean difference 0.234  500 to 10,000 km +29% (-13 to +71)  p 0.1604
+  form, Short clan alone           pairs  61, sites 14, mean difference 0.200  500 to 10,000 km +31% (-36 to +98)  p 0.3578
+  form, without the Short clan     pairs  33, sites 19, mean difference 0.298  500 to 10,000 km +54% (+8 to +101)  p 0.0225
+  form, less than 5 years apart    pairs  31, sites 26, mean difference 0.246  500 to 10,000 km +62% (-8 to +131)  p 0.0775
+choice                             pairs 219, sites 44, mean difference 0.718  500 to 10,000 km +10% (+1 to +19)  p 0.0320
+  choice, Short clan alone         pairs 153, sites 18, mean difference 0.725  500 to 10,000 km +17% (+4 to +30)  p 0.0130
+  choice, without the Short clan   pairs  66, sites 26, mean difference 0.700  500 to 10,000 km -6% (-16 to +5)  p 0.2969
+  choice, less than 5 years apart  pairs  65, sites 33, mean difference 0.705  500 to 10,000 km +4% (-16 to +24)  p 0.6607

@@ -1,0 +1,24 @@
+1. all bouts of a tag: +0.607, p 0.0001, 17 tags
+2. only bouts of one phase: +0.244, p 0.0014, 11 tags
+3. kinds quicker on the way down than near the surface on 8 of 10 tags: 100b 1.48 times, 106b 3.20 times, 134a 0.88 times, 61b 1.70 times, 78a 2.37 times, 78c 2.46 times, 85a 2.36 times, 90a 2.95 times, 90b 2.30 times, 91a 0.98 times
+   down: 31 bouts, middle pace of the kinds 94 ms
+   deep: 5 bouts, middle pace of the kinds 272 ms
+   up: 12 bouts, middle pace of the kinds 256 ms
+   shallow: 30 bouts, middle pace of the kinds 241 ms
+   without 100a: all +0.607, one phase +0.244
+   without 100b: all +0.636, one phase +0.294
+   without 103a: all +0.614, one phase +0.249
+   without 106a: all +0.665, one phase +0.244
+   without 106b: all +0.574, one phase +0.244
+   without 114b: all +0.584, one phase +0.244
+   without 119a: all +0.615, one phase +0.243
+   without 133a: all +0.575, one phase +0.245
+   without 134a: all +0.612, one phase +0.244
+   without 61b: all +0.614, one phase +0.209
+   without 78a: all +0.629, one phase +0.268
+   without 78c: all +0.602, one phase +0.244
+   without 85a: all +0.608, one phase +0.263
+   without 90a: all +0.599, one phase +0.251
+   without 90b: all +0.598, one phase +0.252
+   without 91a: all +0.588, one phase +0.153
+   without 91b: all +0.598, one phase +0.245

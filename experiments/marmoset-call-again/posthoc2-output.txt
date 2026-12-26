@@ -1,0 +1,12 @@
+
+=== WILD
+without the terms for the silence: -2.5 points; others moved in time +0.7 +- 7.0, p 0.383
+another calls 0 to 1 s after her call ends and before her next one: 158 of 1488 calls; others moved in time 58 (47 to 72)
+another calls 1 to 3 s after her call ends and before her next one: 139 of 1488 calls; others moved in time 80 (65 to 95)
+another calls 3 to 10 s after her call ends and before her next one: 116 of 1488 calls; others moved in time 129 (112 to 146)
+
+=== CAGE
+without the terms for the silence: -6.4 points; others moved in time -5.9 +- 1.4, p 0.493
+another calls 0 to 1 s after her call ends and before her next one: 1741 of 17588 calls; others moved in time 1030 (972 to 1085)
+another calls 1 to 3 s after her call ends and before her next one: 1574 of 17588 calls; others moved in time 1491 (1426 to 1554)
+another calls 3 to 10 s after her call ends and before her next one: 2320 of 17588 calls; others moved in time 2456 (2381 to 2519)

@@ -20,7 +20,7 @@ A second forecast asks only whether the tag was already descending at least 0.9 
 | 2 March 2015 | 1 | 2 | 232, 514, 1197 |
 | 31 March 2015 | 1 | 1 | 2472, 2552 |
 
-These are the trips a critic should examine first. A large raw association leaves little information about whether the sound adds anything once the animal's motion is known.
+These are the trips a critic should examine first. A large raw association leaves little information about whether the sound adds anything once the animal's motion is known. A [later recount](dive-redundancy.md) (T-224, [PR #224](https://github.com/DenisSergeevitch/whales2human/pull/224)) adds the joint table of these same decisions.
 
 A [measurement check](dive-measurement.md) found likely second views of
 both March 31 calls from neighboring start times. The opening closer to
@@ -68,15 +68,54 @@ The two trips the sound won against the 0.9 m/s movement rule had descent speeds
 
 The [record-end check](dive-right-edge.md) found no additional annotated wearer forecasts after dropping the fixed 1,205-second follow-up gate on the development tags.
 
+An exploratory check [at every deep coda](../theories/failed/w02-every-coda.md), not just the first per excursion, found no gain from the opening, fitted on the development dates, over a movement model on the later dates (200 codas, 20 excursions, −0.026 nats, interval −0.077 to +0.014). It is exploratory because #876's return times had already fixed most of those outcomes. The sign of earlier vertical speed separated all of them: every away coda was made while sinking and every return while rising (counted post hoc).
+
 ## How we read the tag
 
 - Use the development dates and usable tag-wearer assignments with at least five clicks. Exclude ambiguous duplicate assignments and conflicting click times. An excursion runs between sustained visits to the shallow band. Require at least 20 minutes plus five seconds of future coverage.
+- **Which calls are left out, spelled out later.** The line above does not say how. The [plan of #876](../experiments/w02-later-plan.md#amendments-before-scoring-the-later-dates-fixed-on-development-tags-only) worked the rules out from the published list:
+  - A call credited to the tag wearer on two tags of one date is left out on both. If the other tag credits its copy to another whale, the call stays. The copies have the same number of clicks, their first four gaps agree within 3 ms, and their times agree within 2 s once the offset between the two tag clocks is removed.
+  - A call is left out if one of its clicks lies within 1 ms of a click in another row of the same tag.
+  - The next eligible call of the same excursion then takes its place.
+
+  These rules return 45 excursions with 19 of 20 and 2 of 25 away, sound right on 42 and movement on 43. One excursion, at the start of sw085a, begins at row 1550 instead of the published 1553, with the same opening and outcome. The reason is not known. Without the rules, a [rebuild from the text](../experiments/from-words/README.md) found 51 excursions.
 - Use the trailing median of five 10 Hz pressure samples. Estimate descent speed from the change between six seconds and one second before the first click. Pressure increases with depth.
 - The [event manifest](../experiments/dive-events.csv) fixes the 45 selected calls. Row numbers include the header as row one. The [replay](../experiments/README.md#dive-forecasts) reconstructs all three decisions on these rows. It leaves the original call selection fixed.
 
 The half-second rule and the 20-minute horizon were specified after earlier explorations of these dates. The longest short trip had 13.43 minutes remaining and the shortest long trip 36.44 minutes. A wide range of cutoffs would separate them. There is no basis for a precise time message. Repeated tags may capture the same exchange, and a tag label can misidentify the caller.
 
 **Caller check.** A later [voice marker audit](../theories/current/voice-marker.md) found that rows 2100 and 2152 (31 March 2015) have a pulse interval closer to another whale's than to the labelled wearer's usual value, in both tag views. This is evidence of a possible caller mismatch, not proof. As a sensitivity analysis, without them the sound forecast is 40/43 and movement 41/43. Eight of the 45 rows could not be checked: six are missing from the IPI table and two come from a tag with too few codas for a signature.
+
+## Hold earlier movement fixed
+
+We reconstructed all 45 decisions from the source files. In an exploratory
+[second comparison](../experiments/dive_conditional.py), we exchanged fast
+labels within each tag **and** prior descent class. Expected sound hits
+rose from 26.24 to **40.80**. Of 80 possible assignments, 32 gave the
+observed 42 hits and 48 gave 40.
+
+Only five trips on one tag could change that score. On `sw061b`, rows
+232, 459, 514, 800 and 942 fell below the speed threshold. Two openings
+were fast. Only row 232 preceded a long absence. Four of ten ways to
+place the two fast labels include that trip. The comparison assumes
+exchangeable trips within each group. It leaves continuous speed and
+shared activity unresolved.
+
+Even with all outcomes visible, the best of 16 binary rules on the two
+flags scored 44 against 43 for descent. Removing March 31 erased the gain.
+We fitted cell majorities on six dates and tested on the seventh in turn.
+Both methods scored 43/45. Movement missed rows 232 and 2472.
+The joint rule missed 514 and 2472.
+
+With equal weight per date, the joint probability forecast reduced mean
+squared error from 0.03190 to 0.01761. The same 32 assignments matched
+that improvement. Removing rows 2100 and 2152 after the
+[voice challenge](https://github.com/DenisSergeevitch/whales2human/pull/71)
+left both methods at 41/43 and the same 32/80 comparison.
+
+We cannot separate an added effect of sound from prior descent with
+these two flags. The [departure check](../theories/failed/fast-departure.md)
+starts from all qualifying trips on these tags, including those without a call.
 
 [Sharma et al. dialogue records](../SOURCES.md#s01-dominica-dialogues) · [Jacobs et al. sensor data](../SOURCES.md#s06-depth-and-posture) · [The posture counterexample](../theories/failed/descent-command.md) · [How to test for a listener response](../theories/current/dive-intention.md)
 
@@ -87,3 +126,18 @@ The half-second rule and the 20-minute horizon were specified after earlier expl
 [Applying the same rule to another whale's calls](../theories/failed/long-return.md)
 gave 30/34 correct for the tag wearer against 32/34 from its own earlier
 descent. Twenty-five trips also appear in the caller sample above.
+
+An exploratory [previous excursion below 10 m check](../theories/failed/w02-cycle-memory.md)
+used the 41 W02 trips with a complete earlier excursion in the sensor record.
+Carrying forward its 20-minute duration class got 25/41 right, against 38/41
+for the opening and 39/41 for pre-coda descent. Equal-date opening-minus-
+excursion-duration accuracy was +0.233 (`p = 0.125`); removing 31 March left
+27/29, 22/29 and 28/29 respectively. The excursion never passed 50 m in
+25/41 cases or 300 m in 28/41; all 13 that passed 300 m lasted over 20 minutes.
+This same-data reanalysis gives no general inference about last-excursion length
+or sound beyond movement/history, and does not change W02 status or the progress
+bar ([#1917](https://github.com/DenisSergeevitch/whales2human/pull/1917)).
+
+**Near the surface (2026-12-24, [T-2597](../theories/current/quick-call-at-surface.md)).** This page counts callers deeper than 10 m only. At 10 m or shallower 66 of 396 calls of tagged whales that were not going down start in under 0.5 s too. 46 of the 66 are a long call of another type, `10i`, as [T-1590](../theories/current/surface-opening.md) had shown on fewer calls. No long dive began within five minutes after 57 of them. The counts above do not change ([#2597](https://github.com/DenisSergeevitch/whales2human/pull/2597)).
+
+**In another population (2026-12-25, [T-2871](../theories/failed/gulf-fast-start.md)).** In the Gulf of Mexico a fast opening does not go with the way down. Recorders near the bottom tell up from down by the echo of the click. Of the callers with a readable echo that shows them deep, 5 of 45 fast ones go down and 2 of 15 slower ones. No difference was detected (fast less slower -2 points, 90% limits -20 to +17), and 25 of the 45 come from one encounter. Below 10 m off Dominica it is 98% and 17% ([T-1947](../theories/current/way-down.md)). That the echoes come from the sea surface is likely, but [still open](../theories/current/echo-direction.md#in-the-gulf). How long these whales stay down was not measured. The counts above do not change ([#2871](https://github.com/DenisSergeevitch/whales2human/pull/2871)).

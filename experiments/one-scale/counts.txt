@@ -1,0 +1,51 @@
+45 tests; the next act is a call in 34 and a movement in 11
+by date on the page: both kinds and outcomes 33, cases only 6, sums only 3, nothing 3
+typical share of the seven usual dates: 140416 5% 140424 4% 140429 3% 150302 51% 150319 9% 150326 18% 150331 11%
+dates per test, middle 7 (1 to 14); fewer than five: F05, T-325, T-370, T-417, T-458
+cases, middle 211; the smaller of the two groups, middle 53, under ten in 6
+dates that hold both kinds of case, middle 5, fewer than five in 15 tests; share of cases on the largest date, middle 54%
+  F05              fast-listener          moves   4 dates,  4 with both kinds,     9 and    28 cases, largest date  35%
+  T-131            matched-reply          calls   7 dates,  7 with both kinds,   243 and   223 cases, largest date  68%
+  T-11             overlap                calls   5 dates,  5 with both kinds,    24 and    24 cases, largest date  58%
+  T-53             resurfacing            moves   7 dates,  3 with both kinds,    42 and     9 cases, largest date  43%
+  T-420            return-competition     calls   7 dates,  7 with both kinds,   115 and  1136 cases, largest date  57%
+  T-38             sixth-click            calls   9 dates,  7 with both kinds,    57 and   289 cases, largest date  35%
+  T-403            size-reply             calls   6 dates,  5 with both kinds,    41 and   226 cases, largest date  67%
+  T-51             thirdvoice             calls   5 dates,  5 with both kinds,    56 and   132 cases, largest date  77%
+  T-156            timing-risk            calls   7 dates,  7 with both kinds,   275 and   234 cases, largest date  64%
+  T-31             recipient-roll         moves   5 dates,  4 with both kinds,   304 and    33 cases, largest date  49%
+  T-335            caller-acceleration    calls   7 dates,  6 with both kinds,    45 and   159 cases, largest date  57%
+  T-386            voice-reply            calls   6 dates,  5 with both kinds,    84 and    74 cases, largest date  65%
+  T-427            second-sensor          moves   6 dates,  6 with both kinds,    54 and   270 cases, largest date  54%
+  T-500            phase-entry            calls  10 dates, 10 with both kinds,    70 and    70 cases, largest date  57%
+  T-211            long-return            moves   7 dates,  3 with both kinds,     9 and    25 cases, largest date  29%
+  T-1317           unanswered             calls  14 dates, 12 with both kinds,   772 and   153 cases, largest date  37%
+  T-1832           type-change-turn       calls   7 dates,  6 with both kinds,    18 and   135 cases, largest date  57%
+  T-2637           same-call-again        calls  14 dates, 14 with both kinds,   615 and   568 cases, largest date  32%
+  T01              within-tag-listener    moves   7 dates,  7 with both kinds,    58 and   261 cases, largest date  51%
+  T-325            paired-stay            moves   4 dates,  1 with both kinds,     8 and     4 cases, largest date  58%
+  T-33             next-role              calls   6 dates,  3 with both kinds,    32 and   142 cases, largest date  50%
+  T-80             recipient-latency      calls   7 dates,  6 with both kinds,    24 and   103 cases, largest date  48%
+  T-1280           repeat-dose            calls   7 dates,  7 with both kinds,   467 and   223 cases, largest date  69%
+  T-697            rhythm-bend            calls  10 dates, 10 with both kinds,   520 and   336 cases, largest date  42%
+  T-135            type-switch            calls   6 dates,  5 with both kinds,    45 and   253 cases, largest date  68%
+  T-73             opening-instability    calls   7 dates,  2 with both kinds,     6 and    83 cases, largest date  49%
+  T-604            missed-beat            calls   7 dates,  5 with both kinds,    63 and   218 cases, largest date  59%
+  T-388            first-voice            calls   6 dates,  5 with both kinds,    21 and    24 cases, largest date  24%
+  T-512            repeat-emphasis        calls   6 dates,  6 with both kinds,    66 and    64 cases, largest date  66%
+  T-302            slower-restatement     calls   7 dates,  4 with both kinds,    29 and   118 cases, largest date  61%
+  T-565            click-vowel            calls  14 dates, 13 with both kinds,   956 and  2828 cases, largest date  35%
+  T-370            deep-cadence           moves   1 dates,  1 with both kinds,     5 and    35 cases, largest date 100%
+  T-446            audience-identity      calls  12 dates,  8 with both kinds,    83 and   418 cases, largest date  29%
+  T-416            chorus-join            calls   6 dates,  4 with both kinds,    24 and   296 cases, largest date  63%
+  T-362            deep-rise              moves   5 dates,  5 with both kinds,   148 and   236 cases, largest date  38%
+  T-16             split-switch           calls   7 dates,  2 with both kinds,    24 and    81 cases, largest date  52%
+  T-445            vowel-switch           calls  12 dates, 10 with both kinds,   248 and   250 cases, largest date  35%
+  T-417            quiet-recruit          calls   4 dates,  4 with both kinds,   875 and  5153 cases, largest date  94%
+  T-426            stroke-pause           moves   7 dates,  6 with both kinds,    95 and 12890 cases, largest date  22%
+  T-1801           keep-five              calls  11 dates,  7 with both kinds,   158 and    53 cases, largest date  29%
+  T-357            clarification-repeat   calls   7 dates,  2 with both kinds,    21 and    35 cases, largest date  62%
+  T-458            twin-start             calls   3 dates,  2 with both kinds,    16 and    75 cases, largest date  67%
+  T-1493           before-answer          moves   5 dates,  5 with both kinds,    34 and    34 cases, largest date  29%
+  T-225            overlap-repeat         calls   6 dates,  6 with both kinds,   172 and   172 cases, largest date  46%
+  T02/backchannel  backchannel            calls   6 dates,  3 with both kinds,    75 and    18 cases, largest date  75%

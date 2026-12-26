@@ -1,0 +1,21 @@
+Rule for the third judgment. Written 22 December 2026 before any new picture or measurement was made.
+Known to the author of this rule: the page of #1647, both earlier reports and three single answers of judge 2. The person-independent parts are therefore
+(a) a fresh judge who sees only pictures and the text in judge/INSTRUCTIONS.md, and (b) a fixed numerical rule. The author gives no verdicts.
+
+Set: the 153 finds; 153 listed codas of 4-10 clicks, each the nearest in loudness to a find, without replacement (loud ones only when the faint run out);
+153 empty places (recordings in the proportions of the finds, lengths of the finds, both edges snapped to a click of my own detector, no overlap with
+a listed coda or a find of either direction-free search at score 0 or more); all finds in reversed time that share under half their clicks with an accepted find
+(shown with each click forward); 24 repeats. Shuffled, seed 1647.
+
+Picture judge: y coda, p probable, n not. Accepted = y or p. Strict = y.
+
+Numerical rule (accept if ALL hold), on clicks of my own detector (3-20 kHz, energy peaks, 12 ms apart, 10 dB over the running median):
+ N1 a click within 15 ms of each edge;
+ N2 some chain from first to last edge click of 4-10 clicks, gaps .04-.8 s, neighbours within 8 dB, neighbour spectra correlated .5 or more (8 bands);
+    of all such chains take the one with the smallest total level change plus 3 dB for every click of similar level (within 6 dB of the chain median) left out;
+ N3 left-out clicks of similar level inside the bracket: no more than half the number of chain clicks;
+ N4 not a train: of the four places one and two median gaps before and after the bracket, fewer than 3 hold a similar click (within 12% of the gap), if gaps vary by under 35%;
+ N5 not an echo: no single delay of 10 ms to 6 s at which 80% of the chain clicks have a click 3 dB louder within 1.5 ms before them, when at most 1% of delays do that by chance.
+
+Read-out: accepted share per kind; kappa with judge 1 and judge 2 on the finds; accepted finds / (listed 818 + accepted), 95% range by resampling 30 recordings;
+the same after removing (1) listed-coda echoes, (2) the same coda seen on two tags, (3) error at the rate of the clean reversed finds.

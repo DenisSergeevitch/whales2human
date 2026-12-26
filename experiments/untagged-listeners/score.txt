@@ -1,0 +1,39 @@
+departures of whales without a table of codas, none within 2 min of a dive of a whale with one: 52 on 12 days
+  by day: 2014-04-16 2, 2014-04-24 4, 2014-04-29 1, 2015-03-02 7, 2015-03-19 7, 2015-03-26 6, 2015-03-31 14, 2015-04-01 1, 2015-04-07 2, 2015-04-10 3, 2016-05-12 1, 2016-05-13 4
+  with a name 52, known by a tag 9, one of two times 15, joint 7
+  with at least a minute of alike seconds 52, of them with and without a call among these seconds 20. Expected with a call 5.2
+
+THE TEST: a call by a tagged whale in the 5 min before another whale leaves
+  planned                                         52 departures, with a call   5.0, expected   5.2, p 0.526 (more: 0.615)
+  mirror: a call in the 5 min AFTER               52 departures, with a call   0.5, expected   3.5, p 0.023 (more: 0.989)
+  order: a call only before 5, only after 1, one-sided p 0.984
+  VERDICT NOT SHOWN
+
+checks, no decision
+  1 min                                           52 departures, with a call   0.0, expected   1.5, p 0.148 (more: 1.000)
+  2 min                                           52 departures, with a call   1.0, expected   2.6, p 0.196 (more: 0.931)
+  10 min                                          52 departures, with a call   6.0, expected   7.8, p 0.236 (more: 0.868)
+  any whale's calls                               52 departures, with a call   6.0, expected   6.7, p 0.429 (more: 0.692)
+  seconds of the two hours, state not alike       52 departures, with a call   5.0, expected   4.5, p 0.679 (more: 0.436)
+  the whole day, state alike                      52 departures, with a call   5.0, expected   5.2, p 0.538 (more: 0.585)
+  one hour                                        52 departures, with a call   5.0, expected   4.9, p 0.633 (more: 0.590)
+  one known time                                  37 departures, with a call   5.0, expected   4.1, p 0.828 (more: 0.389)
+  with a name                                     52 departures, with a call   5.0, expected   5.2, p 0.526 (more: 0.614)
+  without the three added tags                    43 departures, with a call   3.0, expected   3.8, p 0.388 (more: 0.771)
+  a whale with a table is down                    45 departures, with a call   4.0, expected   4.4, p 0.502 (more: 0.669)
+  one left 2 to 10 min before                     19 departures, with a call   3.0, expected   4.2, p 0.299 (more: 0.848)
+  none left in the 10 min before                  33 departures, with a call   2.0, expected   1.1, p 0.931 (more: 0.241)
+  without 2014-04-16                              50 departures, with a call   4.0, expected   5.1, p 0.323 (more: 0.802)
+  without 2014-04-24                              48 departures, with a call   5.0, expected   4.9, p 0.594 (more: 0.549)
+  without 2014-04-29                              51 departures, with a call   5.0, expected   5.2, p 0.528 (more: 0.613)
+  without 2015-03-02                              45 departures, with a call   3.0, expected   3.5, p 0.480 (more: 0.701)
+  without 2015-03-19                              45 departures, with a call   5.0, expected   4.8, p 0.628 (more: 0.539)
+  without 2015-03-26                              46 departures, with a call   5.0, expected   4.8, p 0.645 (more: 0.517)
+  without 2015-03-31                              38 departures, with a call   3.0, expected   3.7, p 0.404 (more: 0.754)
+  without 2015-04-01                              51 departures, with a call   5.0, expected   5.2, p 0.529 (more: 0.615)
+  without 2015-04-07                              50 departures, with a call   5.0, expected   4.8, p 0.631 (more: 0.512)
+  without 2015-04-10                              49 departures, with a call   5.0, expected   5.0, p 0.590 (more: 0.556)
+  without 2016-05-12                              51 departures, with a call   5.0, expected   5.2, p 0.526 (more: 0.617)
+  without 2016-05-13                              48 departures, with a call   5.0, expected   5.2, p 0.527 (more: 0.615)
+
+rates of leaving after a call that fit (95%): 0.25 to 2.82 times the rate at other seconds

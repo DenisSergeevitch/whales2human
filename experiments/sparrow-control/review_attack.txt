@@ -1,0 +1,57 @@
+3. calls answered 0.1 to 0.3 s after their end
+   all real pairs 578 of 4123 = 14.0%; by session, middle 3.7%, sessions under 3%: 14 of 32
+   B1B2: 0 of 63 = 0.0%; without this pair 14.2%
+   B1B3: 10 of 480 = 2.1%; without this pair 15.6%
+   B1B4: 1 of 481 = 0.2%; without this pair 15.8%
+   B1C3: 2 of 239 = 0.8%; without this pair 14.8%
+   B1C4: 8 of 295 = 2.7%; without this pair 14.9%
+   B2B3: 3 of 64 = 4.7%; without this pair 14.2%
+   B2C3: 10 of 93 = 10.8%; without this pair 14.1%
+   B2C4: 1 of 83 = 1.2%; without this pair 14.3%
+   B3B4: 0 of 45 = 0.0%; without this pair 14.2%
+   B3C3: 45 of 174 = 25.9%; without this pair 13.5%
+   B3C4: 147 of 632 = 23.3%; without this pair 12.3%
+   B4C3: 26 of 144 = 18.1%; without this pair 13.9%
+   B4C4: 318 of 1157 = 27.5%; without this pair 8.8%
+   C3C4: 7 of 173 = 4.0%; without this pair 14.5%
+   a lonely bird follows its own call after 0.1 to 0.3 s in 14.8% of calls
+1. real pairs
+  T-124 real, as is      sets  100  notices 90.0%  says yes  0.0%  more than chance in 100% of these  no answer   0%  middle size 1.82
+  T-124 real, moved      sets  100  notices  9.0%  says yes  0.0%  more than chance in   0% of these  no answer   0%  middle size 0.95
+  T-178 real, as is      sets  100  notices  9.0%  says yes  0.0%  more than chance in   0% of these  no answer   0%  middle size -0.09
+  T-178 real, moved      sets  100  notices 20.0%  says yes  4.0%  more than chance in  20% of these  no answer   0%  middle size -0.03
+  T-1027 real, as is     sets  100  notices 83.0%  says yes 80.0%  more than chance in 100% of these  no answer   0%  middle size 3.85  close starts seen 97.0%
+  T-1027 real, moved     sets  100  notices 11.0%  says yes  0.0%  more than chance in 100% of these  no answer   0%  middle size 0.09  close starts seen 1.0%
+  T-2381 real, as is     sets  100  notices 98.0%  says yes 18.0%  more than chance in 100% of these  no answer   0%  middle size 0.38
+  T-2381 real, moved     sets  100  notices  3.0%  says yes  0.0%  more than chance in 100% of these  no answer   0%  middle size 0.06
+  T-2381 whole real, as is sets  100  notices 100.0%  says yes 80.0%  more than chance in 100% of these  no answer   0%  middle size 0.56
+  T-2381 whole real, moved sets  100  notices 87.0%  says yes  8.0%  more than chance in 100% of these  no answer   0%  middle size 0.31
+  T-465 real, as is      sets   40  notices 100.0%  says yes  0.0%  more than chance in 100% of these  no answer   0%  middle size 2.46
+  T-465 real, moved      sets   40  notices 10.0%  says yes  7.5%  more than chance in   0% of these  no answer   0%  middle size 0.92
+  T-548 real, as is      sets   40  notices 100.0%  says yes 75.0%  more than chance in 100% of these  no answer   0%  middle size 3.00
+  T-548 real, moved      sets   40  notices  5.0%  says yes  2.5%  more than chance in 100% of these  no answer   0%  middle size 0.99
+2. never met
+  T-124 lonely, as is    sets  100  notices 20.0%  says yes  2.0%  more than chance in  25% of these  no answer   1%  middle size 0.94
+  T-124 lonely, moved    sets  100  notices 22.0%  says yes  3.0%  more than chance in  14% of these  no answer   8%  middle size 0.93
+  T-124 strangers, as is sets  100  notices 30.0%  says yes  5.0%  more than chance in   3% of these  no answer   0%  middle size 0.90
+  T-124 strangers, moved sets  100  notices 26.0%  says yes  3.0%  more than chance in   8% of these  no answer   0%  middle size 0.92
+  T-178 lonely, as is    sets  100  notices 15.0%  says yes  2.0%  more than chance in  13% of these  no answer   0%  middle size -0.05
+  T-178 lonely, moved    sets  100  notices 12.0%  says yes  5.0%  more than chance in  42% of these  no answer   0%  middle size -0.02
+  T-178 strangers, as is sets  100  notices  8.0%  says yes  4.0%  more than chance in  50% of these  no answer   0%  middle size 0.02
+  T-178 strangers, moved sets  100  notices 18.0%  says yes  8.0%  more than chance in  44% of these  no answer   0%  middle size 0.02
+  T-1027 lonely, as is   sets  100  notices  8.0%  says yes  1.0%  more than chance in 100% of these  no answer   0%  middle size -0.16  close starts seen 5.0%
+  T-1027 lonely, moved   sets  100  notices  8.0%  says yes  0.0%  more than chance in 100% of these  no answer   0%  middle size -0.03  close starts seen 2.0%
+  T-1027 strangers, as is sets  100  notices 12.0%  says yes  1.0%  more than chance in 100% of these  no answer   0%  middle size -0.08  close starts seen 6.0%
+  T-1027 strangers, moved sets  100  notices 13.0%  says yes  0.0%  more than chance in 100% of these  no answer   0%  middle size 0.01  close starts seen 1.0%
+  T-2381 lonely, as is   sets  100  notices  1.0%  says yes  0.0%  more than chance in 100% of these  no answer   0%  middle size 0.06
+  T-2381 lonely, moved   sets  100  notices  1.0%  says yes  0.0%  more than chance in 100% of these  no answer   0%  middle size 0.00
+  T-2381 strangers, as is sets  100  notices  1.0%  says yes  0.0%  more than chance in 100% of these  no answer   0%  middle size 0.00
+  T-2381 strangers, moved sets  100  notices  0.0%  says yes  0.0%  more than chance in nan% of these  no answer   0%  middle size 0.00
+  T-2381 whole lonely, as is sets  100  notices  6.0%  says yes  0.0%  more than chance in 100% of these  no answer   0%  middle size 0.06
+  T-2381 whole lonely, moved sets  100  notices  2.0%  says yes  0.0%  more than chance in 100% of these  no answer   0%  middle size 0.06
+  T-2381 whole strangers, as is sets  100  notices  1.0%  says yes  0.0%  more than chance in 100% of these  no answer   0%  middle size 0.06
+  T-2381 whole strangers, moved sets  100  notices  0.0%  says yes  0.0%  more than chance in nan% of these  no answer   0%  middle size 0.00
+  T-465 lonely, as is    sets   40  notices 10.0%  says yes 10.0%  more than chance in  25% of these  no answer   0%  middle size 0.90
+  T-465 lonely, moved    sets   40  notices 10.0%  says yes 12.5%  more than chance in   0% of these  no answer   0%  middle size 0.83
+  T-465 strangers, as is sets   40  notices 12.5%  says yes 25.0%  more than chance in   0% of these  no answer   0%  middle size 0.85
+  T-465 strangers, moved sets   40  notices 10.0%  says yes 12.5%  more than chance in   0% of these  no answer   0%  middle size 0.85

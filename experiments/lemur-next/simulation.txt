@@ -1,0 +1,29 @@
+Part 2, 200 rounds a world. Limit for p <= .025: the 97.5% point of the same rule on 400 orders without a link
+made-up world                                        gain   range above 0   YES (HELPS, LITTLE)  TOO SMALL  UNDECIDED
+no link: lasting eagerness, spread 0.5              -1.0%        0.0%        0.0% ( 0.0,  0.0)      100.0%      0.0%   limit +0.11%
+no link: lasting eagerness, spread 1                -1.1%        0.0%        0.0% ( 0.0,  0.0)      100.0%      0.0%   limit -0.04%
+no link: eagerness, spread 2                        -1.0%        0.2%        0.2% ( 0.0,  0.2)       99.8%      0.0%   limit -0.04%
+no link: eagerness that changes down the row        -1.0%        0.5%        0.5% ( 0.0,  0.5)       99.5%      0.0%   limit -0.04%
+no link: a new mood each departure                  -1.0%        0.0%        0.0% ( 0.0,  0.0)      100.0%      0.0%   limit -0.04%
+no link: a mood over neighbouring departures        -1.0%        0.2%        0.2% ( 0.0,  0.2)       99.8%      0.0%   limit -0.04%
+LINK: last leaver draws some more, spread 0.5       +1.6%       66.0%       66.0% ( 0.0, 66.0)       34.0%      0.0%   limit -0.04%
+LINK: last leaver draws some more, spread 1         +7.6%      100.0%      100.0% (96.5,  3.5)        0.0%      0.0%   limit -0.04%
+LINK: the same both ways round, spread 1            +7.0%      100.0%      100.0% (88.5, 11.5)        0.0%      0.0%   limit -0.04%
+LINK: draws friends, 1 for each root of the index   +4.8%      100.0%      100.0% (47.5, 52.5)        0.0%      0.0%   limit -0.04%
+TRAP: friends share a mood, nobody follows          -1.1%        0.5%        0.5% ( 0.0,  0.5)       99.5%      0.0%   limit -0.04%
+TRAP: the same, twice as strong                     -0.9%        0.0%        0.0% ( 0.0,  0.0)      100.0%      0.0%   limit -0.04%
+TRAP: only nearness, friends sit nearer             -0.4%        1.5%        1.5% ( 0.0,  1.5)       98.5%      0.0%   limit -0.04%
+TRAP: only nearness, twice as strong                +0.5%       18.5%       18.5% ( 0.0, 18.5)       81.5%      0.0%   limit -0.04%
+TRAP: only nearness, friends side by side           +2.2%       84.0%       84.0% ( 0.0, 84.0)       16.0%      0.0%   limit -0.04%
+
+Part 1, two adult females 1 to 300 s apart. Females as strong as the whales (spread 1.1, error 0.32), 1000 tables: mean 66.2%, 95% from 51.3 to 80.5%
+spread     T-2531's record    p<=.05 & >50%   above the band  below  | T-2023's rule, share
+0.0         50.5% (40.1-57.0)     1.0%            0.0%          52.5% |  49.9%
+0.5         57.8% (47.6-67.8)    28.0%            0.0%          10.5% |  57.6%
+1.0         65.4% (54.7-75.4)    78.5%            0.0%           0.5% |  65.4%
+1.5         71.0% (58.0-80.2)    94.0%            2.5%           0.0% |  71.1%
+2.0         75.6% (62.2-86.6)    98.0%           24.0%           0.5% |  75.8%
+3.0         82.0% (67.5-92.0)    99.5%           61.0%           0.0% |  82.3%
+4.0         85.9% (72.4-95.3)   100.0%           84.0%           0.0% |  86.1%
+0.0 mood    55.2% (39.4-65.5)    12.5%            0.0%          26.5% |  54.8%
+1.0 mood    60.8% (48.3-72.4)    40.5%            0.0%           8.5% |  60.8%

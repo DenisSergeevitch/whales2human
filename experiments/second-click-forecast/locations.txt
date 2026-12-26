@@ -1,0 +1,55 @@
+May [('candidate', 171), ('clips', 17), ('collision', 82), ('edge', 11), ('issued', 53), ('locked', 10), ('prior', 5), ('rows', 399), ('short', 10)]
+CSV, selected rows 3933 3028
+gates [('attachment', 13), ('candidates', 1878), ('clean', 161), ('collision', 907), ('disputed', 4), ('early', 17), ('incomplete', 1), ('issued', 287), ('locked', 141), ('no_prior', 512), ('not_open', 18), ('unlisted', 104)]
+issues, blocks, dates 287 79 13
+R U L (missing opening=-1) [((0, 0, -1), 104), ((1, 0, 0), 13), ((1, 0, 1), 9), ((1, 1, 0), 98), ((1, 1, 1), 63)]
+original motion z: starts/issues -1: 117/192 0: 0/0 1: 66/95
+original motion mixed/blocks 38 79
+vary in outcome and sign 23 starts/issues -1: 53/84 0: 0/0 1: 29/43
+group R mean_p0 mean_p1 bits0 bits1 count_gain location_gain total_gain
+mean +0.53374699 +0.61820099 +0.62005956 +0.92673933 +0.93337776 +0.01095696 -0.01759538 -0.00663842
+original acoustic z: starts/issues -1: 117/192 0: 0/0 1: 66/95
+original acoustic mixed/blocks 38 79
+vary in outcome and sign 23 starts/issues -1: 53/84 0: 0/0 1: 29/43
+group R mean_p0 mean_p1 bits0 bits1 count_gain location_gain total_gain
+mean +0.53374699 +0.62465010 +0.62732724 +0.91238600 +0.92703027 +0.00550725 -0.02015151 -0.01464427
+original May raw sign slope +0.19198939
+original May z: starts/issues -1: 25/32 0: 0/0 1: 20/21
+sw140a_Coda_16 mixed, varies in sign False location bits -0.02287078
+sw140a_Coda_2 mixed, varies in sign False location bits -0.00065090
+sw140a_Coda_3 mixed, varies in sign True location bits +0.03871501
+sw140b_Coda_25 mixed, varies in sign True location bits -0.31795644
+sw143a_Coda_7 mixed, varies in sign True location bits +0.11780950
+original May mixed/blocks 5 12
+vary in outcome and sign 3 starts/issues -1: 16/18 0: 0/0 1: 14/15
+group R mean_p0 mean_p1 bits0 bits1 count_gain location_gain total_gain
+140 +0.80645161 +0.65362544 +0.65796702 +0.67122873 +0.66190010 +0.01909518 -0.00976655 +0.00932863
+143 +0.90909091 +0.66493533 +0.66067979 +0.73910322 +0.72457486 +0.00917338 +0.00535498 +0.01452835
+mean +0.85777126 +0.65928039 +0.65932340 +0.70516597 +0.69323748 +0.01413428 -0.00220579 +0.01192849
+CSV, selected rows 3933 3028
+gates [('attachment', 13), ('candidates', 1878), ('clean', 161), ('collision', 907), ('disputed', 4), ('early', 17), ('incomplete', 1), ('issued', 287), ('locked', 141), ('no_prior', 512), ('not_open', 18), ('unlisted', 104)]
+issues, blocks, dates 287 79 13
+R U L (missing opening=-1) [((0, 0, -1), 104), ((1, 0, 0), 13), ((1, 0, 1), 9), ((1, 1, 0), 98), ((1, 1, 1), 63)]
+collapsed motion z: starts/issues -1: 117/192 0: 0/0 1: 66/95
+collapsed motion mixed/blocks 38 79
+vary in outcome and sign 23 starts/issues -1: 53/84 0: 0/0 1: 29/43
+group R mean_p0 mean_p1 bits0 bits1 count_gain location_gain total_gain
+mean +0.53374699 +0.61899552 +0.62197100 +0.90512486 +0.89339014 +0.01279667 -0.00106194 +0.01173473
+collapsed acoustic z: starts/issues -1: 117/192 0: 0/0 1: 66/95
+collapsed acoustic mixed/blocks 38 79
+vary in outcome and sign 23 starts/issues -1: 53/84 0: 0/0 1: 29/43
+group R mean_p0 mean_p1 bits0 bits1 count_gain location_gain total_gain
+mean +0.53374699 +0.62729491 +0.63012378 +0.86573975 +0.85860028 +0.00814219 -0.00100272 +0.00713947
+collapsed May raw sign slope +0.21145650
+collapsed May z: starts/issues -1: 25/32 0: 0/0 1: 20/21
+sw140a_Coda_16 mixed, varies in sign False location bits -0.03012955
+sw140a_Coda_2 mixed, varies in sign False location bits -0.00156796
+sw140a_Coda_3 mixed, varies in sign True location bits +0.04863190
+sw140b_Coda_25 mixed, varies in sign True location bits -0.37339075
+sw143a_Coda_7 mixed, varies in sign True location bits +0.15379267
+collapsed May mixed/blocks 5 12
+vary in outcome and sign 3 starts/issues -1: 16/18 0: 0/0 1: 14/15
+group R mean_p0 mean_p1 bits0 bits1 count_gain location_gain total_gain
+140 +0.80645161 +0.66397163 +0.66870256 +0.66354437 +0.65441524 +0.02062772 -0.01149859 +0.00912913
+143 +0.90909091 +0.66658584 +0.66476524 +0.73386226 +0.71096370 +0.01590799 +0.00699058 +0.02289856
+mean +0.85777126 +0.66527874 +0.66673390 +0.69870332 +0.68268947 +0.01826785 -0.00225401 +0.01601385

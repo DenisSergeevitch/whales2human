@@ -55,9 +55,28 @@ Data: [Sharma et al. dialogue table](../../SOURCES.md#s01-dominica-dialogues). D
 - **Shuffled cue** (1,000 permutations within date and stratum): median −0.00024, 95th percentile +0.00031. p = 0.0010.
 - **Rotated cue** (1,000 rotations within recording and caller): median −0.00023, 95th percentile +0.00043. p = 0.0060.
 - **Pooled coefficient** +0.1104 (expected positive).
-- **Later dates** (reuse check): +0.00950, positive on 4/6.
+- **Later dates** (reuse check): +0.00950, positive on 4/6. *Post hoc sensitivity checks, added 2026-12-22 in [#1654](https://github.com/DenisSergeevitch/whales2human/pull/1654):* +0.01061, 3/5 without 1 April 2015, and +0.00417, 2/3 with those dates also joined when at most three days apart. Both use calendar gaps only and do not show that 31 March and 1 April are one encounter: the first has codas of units F and U, the second of unit S, with no identified whale in common. Six dates joined by recorded unit (S, J, A): +0.00429, 2/3. Joined by an identified whale in common: +0.00440, 2/4. All three units were also recorded on development dates ([units and whales by date](../../experiments/README.md#1654-s01-later-dates)). The verdict comes from the development dates and stays.
 
 **Reading.** The frozen lead does not survive. When no other role has been marked yet, the frozen baseline assumes 60 s of quiet even if the marks began seconds ago, and the caller's own 30 s count then also measures how long the recording has been marked. Once the baseline knows when the marks began, the gain turns negative (−0.00049 on 2/7 dates, shuffle p = 0.72). [@lemonleks](https://github.com/lemonleks) found this in an [audit posted on this PR](https://github.com/DenisSergeevitch/whales2human/pull/255), made for [#343](https://github.com/DenisSergeevitch/whales2human/pull/343), and this independent rerun agrees.
+
+## How often the rule passes when no whale answers another
+
+*Added 2026-12-22 after the outcomes were known, [#1761](https://github.com/DenisSergeevitch/whales2human/pull/1761). It changes no score and no verdict.*
+
+**The published rule calls "support" in 11% or 34% of tables made without any effect. With the baseline that knows when the marks began it does so in none of 400.** [floor_holding_null.py](../../experiments/floor_holding_null.py) gives each role's codas new times inside every development recording, independent of the other roles, and scores each table with the code of this page. The rule asks for one false pass in 420.
+
+| Made tables, 200 of each kind | Baseline | Gain above 0 | Both controls p ≤ .05 | Support by the whole rule |
+| --- | --- | ---: | ---: | ---: |
+| Each role's runs of codas and pauses in a new order | as published | 194 | 141 | 67 (33.5%) |
+| | knows when the marks began | 40 | 5 | 0 |
+| Each role's codas turned round the recording | as published | 178 | 88 | 22 (11%) |
+| | knows when the marks began | 47 | 3 | 0 |
+
+- **Cause.** The one named above by [@lemonleks](https://github.com/lemonleks) in [#343](https://github.com/DenisSergeevitch/whales2human/pull/343). Telling the baseline when the marks began is the only change between the two rows.
+- **The controls do not catch it.** Shuffling and rotating the cue also break its link with the time since the marks began. So the p-values .0010 and .0060 above are not evidence of an effect.
+- **The two kinds differ threefold**, so neither rate is "the" false-pass rate of the real table.
+- **Two other tests of this series lose power when codas are missing:** see [T-256](interrupted-yields.md#what-this-cannot-settle) and [T-268](switch-contagion.md#what-this-cannot-settle).
+- **Zero of 400** leaves up to 0.9% possible (95%). How well the repaired rule finds a real effect was not measured here.
 
 ## Individual cases
 
@@ -92,7 +111,7 @@ Same dates and same decision rule, with the corrections above. These outcomes ha
 
 ### Frozen score, 2026-12-20
 
-[Transfer plan](../../experiments/floor-holding-transfer-plan.md), frozen and pushed before scoring. Fitted on the seven development dates and scored once on 12 April 2016 ([S19A](../../SOURCES.md#s19a-retagged-deployment) `sw103a`) and on 20 and 23 May 2018 ([S04](../../SOURCES.md#s04-may-recordings) `sw140b`, `sw143a`, focal against pooled others). Counts: `{'May files set aside (disputed or alternate view)': 6, 'May files without focal labels': 8, 'calls': 445, 'eligible': 281, 'no annotation coverage': 65, 'other voice already calling': 99}`.
+[Transfer plan](../../experiments/floor-holding-transfer-plan.md), frozen and pushed before scoring. Fitted on the seven development dates and scored once on 12 April 2016 ([S19A](../../SOURCES.md#s19a-retagged-deployment) `sw103a`) and on 20 and 23 May 2018 ([S04](../../SOURCES.md#s04-may-recordings) `sw140b`, `sw143a`, focal against pooled others). Counts: `{'May files set aside (disputed or alternate view)': 6, 'May files without focal labels': 8, 'calls': 445, 'eligible': 281, 'no annotation coverage': 65, 'other voice already calling': 99}`. *Added 2026-12-22:* 20 and 23 May are three days apart, so they may not be independent. The [field log](../../SOURCES.md#s120-dominica-pulse-intervals) names units A, F and U on 20 May and unit A on 23 May. The S04 sheets do not say which unit called. We cannot tell whether the two dates are one encounter.
 
 | Tag | Date | Cases | Outcome | Baseline error | With cue | Gain |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |

@@ -1,0 +1,3 @@
+turning  starts 89  dates 11  mean of dates +17.2 rank points  above zero 10  p 0.0078
+effort   starts 89  dates 11  mean of dates -9.6 rank points  above zero 3  p 0.3213
+depth    starts 89  dates 11  mean of dates +26.0 rank points  above zero 10  p 0.0098

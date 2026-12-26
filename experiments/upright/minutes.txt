@@ -1,0 +1,28 @@
+TEST 1, depth of two whales in one minute
+  published vertical, all         +0.362 (+0.156 to +0.798),   1813 on 29 days
+  vertical of #2986, all          +0.346 (+0.117 to +0.713),   1153 on 29 days
+  both have them, published       +0.462 (+0.098 to +0.959),   1025 on 28 days
+  both have them, #2986           +0.299 (+0.062 to +0.667),   1025 on 28 days
+    difference                    -0.162 (-0.298 to -0.006)
+  published only                  +0.232 (+0.145 to +0.619),    788 on 13 days
+  #2986 only                      +0.717 (+0.246 to +1.385),    128 on 13 days
+  why 788 of 1813 are lost:
+      726  a whale lies beyond 3,500 m now
+       24  a whale has no track that is the same
+       31  too few clicks with an echo in that minute, or no steady line
+        7  the two are not apart any more
+  vertical of #2986, limit 3700 m  +0.335 (+0.106 to +0.717),   1400 on 29 days, 1214 of them published
+  vertical of #2986, limit 3850 m  +0.328 (+0.105 to +0.719),   1549 on 29 days, 1347 of them published
+  vertical of #2986, limit 4000 m  +0.354 (+0.123 to +0.750),   1707 on 29 days, 1452 of them published
+  ble20200626: 422 published, 72 with #2986
+  ble20200706: 549 published, 383 with #2986
+  ble: 856 whales on both sides, new range over published, middle 1.066, moved out over 3,500 m 175, moved in 53
+  sav: 87 whales on both sides, new range over published, middle 1.099, moved out over 3,500 m 11, moved in 2
+  wil: 34 whales on both sides, new range over published, middle 0.965, moved out over 3,500 m 1, moved in 1
+TEST 2, up and down within three minutes
+  published vertical, all         +0.152 (+0.056 to +0.299),  14149 on 46 days
+  vertical of #2986, all          +0.182 (+0.077 to +0.355),  11271 on 47 days
+  both have them, published       +0.152 (+0.044 to +0.313),   8995 on 42 days
+  both have them, #2986           +0.142 (+0.044 to +0.289),   8995 on 42 days
+  published only                  +0.088 (-0.041 to +0.242),   5154 on 27 days
+  #2986 only                      +0.172 (-0.052 to +0.506),   2276 on 25 days

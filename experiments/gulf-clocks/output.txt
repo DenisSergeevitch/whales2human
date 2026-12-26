@@ -1,0 +1,141 @@
+$ gulf_clocks.py D --plan
+departures in the window: [75, 77, 21, 55]
+slid records: fitted minus mirrored 0.9 (95% below 13)
+  joins in 8% of cases. clock: found in 57%, departures within 120 s 39; clock right: found in 0%, departures within 120 s 42; follow: found in 5%, departures within 120 s 42
+  joins in 12% of cases. clock: found in 81%, departures within 120 s 44; clock right: found in 0%, departures within 120 s 49; follow: found in 5%, departures within 120 s 48
+  joins in 16% of cases. clock: found in 90%, departures within 120 s 48; clock right: found in 0%, departures within 120 s 56; follow: found in 6%, departures within 120 s 56
+  joins in 24% of cases. clock: found in 96%, departures within 120 s 59; clock right: found in 0%, departures within 120 s 71; follow: found in 5%, departures within 120 s 68
+
+$ gulf_clocks.py D
+held-out hours, departures and arrivals within 30 s of the lag: fitted 28, mirrored 32, zero 27
+  slid records: fitted 15.2, mirrored 14.3, zero 14.7
+  fitted minus mirrored -4, by chance +0.9 (95% below 13), p 0.7945
+  clocks fitted on half 1, s against 4400837: 4405841 -90, 4405843 +40, 4405963 -20
+  clocks fitted on half 2, s against 4400837: 4405841 -60, 4405843 +0, 4405963 +30
+
+$ checks.py D
+the planned checks
+  as planned                         fitted  28, mirrored  32, zero  27; slid 15.2, 14.4, 14.5; p 0.788
+  lags fitted on the two halves agree within 30 s for 2 of 6 pairs
+  departures only                    fitted  15, mirrored   9, zero  12; slid  7.2,  7.0,  6.9; p 0.102
+  arrivals only                      fitted   6, mirrored  19, zero  15; slid  7.4,  7.4,  7.2; p 0.998
+  blocks of 2 h                      fitted  30, mirrored  25, zero  27; slid 15.3, 14.4, 14.5; p 0.275
+  blocks of 6 h                      fitted  29, mirrored  20, zero  27; slid 15.4, 14.2, 14.4; p 0.127
+  first against second half          fitted  35, mirrored  23, zero  27; slid 15.8, 14.5, 14.4; p 0.068
+  within 20 s                        fitted  19, mirrored  19, zero  19; slid 10.1,  9.5,  9.7; p 0.558
+  within 45 s                        fitted  42, mirrored  41, zero  36; slid 22.4, 21.4, 21.6; p 0.500
+  without 4400837                    fitted  17, mirrored   7, zero  10; slid  6.7,  5.4,  5.4; p 0.104
+  without 4405841                    fitted   8, mirrored  16, zero  13; slid  5.5,  5.5,  5.6; p 0.993
+  without 4405843                    fitted  25, mirrored  20, zero  20; slid 11.7, 10.9, 11.0; p 0.233
+  without 4405963                    fitted  11, mirrored   7, zero  11; slid  6.9,  7.3,  7.2; p 0.164
+who is first, lags of 60 to 120 s: first-named whale first, other first
+  departures: 837/841 7:3, 837/843 1:1, 837/963 4:4, 841/843 1:0, 841/963 8:4, 843/963 1:2
+  arrivals: 837/841 3:4, 837/843 1:1, 837/963 2:2, 841/843 3:0, 841/963 7:1, 843/963 0:0
+clocks up to 300 s, steps of 20 s
+  fitted 25, mirrored 20; slid 16.7, 14.2; p 0.390
+
+$ after.py D
+what each tag reads at the surface, m, median (lowest to highest): 4400837 -2 (-4 to -2), 4405841 0 (-1 to 1), 4405843 2 (1 to 3), 4405963 -2 (-4 to -2)
+breaks in the records, hours from the start of the window and seconds lost: 4405963 [(226.4, 26), (226.4, 42), (226.4, 50), (226.7, 20)]
+depth as published
+  p for each start of the blocks, half an hour apart: 0.79, 0.04, 0.04, 0.15, 0.10, 0.04, 0.04, 0.21
+  averaged over eight block starts: fitted 33.5, mirrored 23.8, zero 27.0; slid 15.2, 14.5, 14.6; p 0.069
+  departures: within 60 s 19 against 14.3, p 0.1400; within 120 s 55 against 28.6, p 0.0005
+  arrivals: within 60 s 27 against 14.5, p 0.0045; within 120 s 51 against 29.0, p 0.0010
+  second-named whale later : earlier, within 120 s: 837/841 16:10, 837/843 5:5, 837/963 12:12, 841/843 5:2, 841/963 24:8, 843/963 3:4
+  the largest lean is 16; as large in any of the six pairs of slid records: p 0.018
+depth with each tag's surface at zero
+  p for each start of the blocks, half an hour apart: 0.13, 0.03, 0.05, 0.08, 0.18, 0.03, 0.10, 0.18
+  averaged over eight block starts: fitted 33.1, mirrored 22.4, zero 26.0; slid 15.1, 14.4, 14.8; p 0.047
+  departures: within 60 s 21 against 14.3, p 0.0635; within 120 s 54 against 28.8, p 0.0005
+  arrivals: within 60 s 27 against 14.6, p 0.0035; within 120 s 50 against 29.2, p 0.0010
+  second-named whale later : earlier, within 120 s: 837/841 16:10, 837/843 5:5, 837/963 12:12, 841/843 6:1, 841/963 23:7, 843/963 3:4
+  the largest lean is 16; as large in any of the six pairs of slid records: p 0.012
+without the pair 4405841 and 4405963, depth with each tag's surface at zero
+  departures: within 60 s 15 against 11.2, p 0.1515; within 120 s 37 against 22.5, p 0.0065
+  arrivals: within 60 s 21 against 11.4, p 0.0045; within 120 s 37 against 22.8, p 0.0030
+  lags 837 to 841, by minute from -5 to +5: [4, 6, 5, 7, 3, 6, 10, 1, 11, 5]
+  lags 837 to 963, by minute from -5 to +5: [4, 1, 5, 5, 7, 6, 6, 3, 2, 3]
+  lags 841 to 963, by minute from -5 to +5: [1, 2, 3, 4, 3, 8, 15, 6, 2, 2]
+
+$ power.py D
+departures and arrivals joined within  10 s: clock error found in 98% of 259
+departures and arrivals joined within  30 s: clock error found in 94% of 242
+departures and arrivals joined within  60 s: clock error found in 85% of 250
+departures and arrivals joined within  90 s: clock error found in 66% of 300
+departures and arrivals joined within 120 s: clock error found in 46% of 336
+departures only joined within  10 s: clock error found in 83% of 255
+departures only joined within  30 s: clock error found in 72% of 268
+departures only joined within  60 s: clock error found in 39% of 287
+departures only joined within  90 s: clock error found in 25% of 314
+departures only joined within 120 s: clock error found in 17% of 311
+
+$ recount.py D
+4400837 record starts 2007-03-27 18:36:00 | longest gap in window 1.0 s | departures, arrivals in window 75 76
+4405841 record starts 2007-03-27 17:42:00 | longest gap in window 1.0 s | departures, arrivals in window 77 77
+4405843 record starts 2007-03-27 18:08:00 | longest gap in window 1.0 s | departures, arrivals in window 21 22
+4405963 record starts 2007-03-27 18:50:33 | longest gap in window 1.0 s | departures, arrivals in window 55 55
+{} clocks fitted on each half (s, first tag = 0): [[0, -90, 40, -20], [0, -60, 0, 30]]
+both: fitted 28 mirrored 31 zero 27 | chance [15.28 14.29 14.68] | difference -3, chance 0.98, p 0.7460
+departures: fitted 14 mirrored 12 zero 12 | chance [7.68 7.02 7.3 ] | difference 2, chance 0.66, p 0.3955
+arrivals: fitted 14 mirrored 19 zero 15 | chance [7.6  7.28 7.38] | difference -5, chance 0.32, p 0.9250
+departures within 60 s: 20, chance 14.6, p 0.1095
+departures within 120 s: 55, chance 28.9, p 0.0010
+  60-120 s, (second whale later, first whale later): {'837-841': (7, 3), '837-843': (1, 1), '837-963': (4, 4), '841-843': (0, 0), '841-963': (8, 4), '843-963': (1, 2)} sum [21, 14]
+arrivals within 60 s: 27, chance 14.7, p 0.0085
+arrivals within 120 s: 51, chance 29.2, p 0.0020
+  60-120 s, (second whale later, first whale later): {'837-841': (3, 4), '837-843': (1, 1), '837-963': (2, 2), '841-843': (3, 0), '841-963': (7, 1), '843-963': (0, 0)} sum [16, 8]
+
+$ own_clock.py D
+4405883: 13.1 days, 731 fixes. Surfacing before the fix, s: -5.6, -5.2, -4.0, -6.0, -6.0, -6.0. Drift -0.14 s a day (error 0.10). At second 0 to 4 of a minute 42% of fixes, evenly it would be 8%
+4405910:  7.3 days, 438 fixes. Surfacing before the fix, s: -2.7, -2.7, -2.9, -5.8, -3.8, -3.8. Drift -0.23 s a day (error 0.05). At second 0 to 4 of a minute 44% of fixes, evenly it would be 8%
+4405963:  9.6 days, 453 fixes. Surfacing before the fix, s: -6.0, -5.5, -3.7, -4.2, -3.8, -4.4. Drift -0.02 s a day (error 0.06). At second 0 to 4 of a minute 41% of fixes, evenly it would be 8%
+4700837:  9.5 days, 281 fixes. Surfacing before the fix, s: -2.7, -2.6, -1.8, -2.8, -2.9, -2.6. Drift -0.04 s a day (error 0.05). At second 0 to 4 of a minute 17% of fixes, evenly it would be 8%
+4810843: 26.7 days, 849 fixes. Surfacing before the fix, s: -3.5, -4.4, -4.1, -3.1, -3.0, -2.4. Drift +0.06 s a day (error 0.01). At second 0 to 4 of a minute 33% of fixes, evenly it would be 8%
+
+$ early.py D
+without the pair 4405841 and 4405963
+  departures, hour  0 to 50: 37 of 323, by chance 22.4, p 0.0066
+  departures, hour  0 to  6: 16 of 52, by chance 6.3, p 0.0022
+  departures, hour  6 to 50: 21 of 271, by chance 16.1, p 0.1372
+  departures, hour  0 to 12: 22 of 108, by chance 11.6, p 0.0052
+  departures, hour 12 to 50: 15 of 215, by chance 10.8, p 0.1198
+  departures, hour  0 to 25: 29 of 193, by chance 15.9, p 0.0048
+  departures, hour 25 to 50: 8 of 130, by chance 6.5, p 0.3428
+  arrivals, hour  0 to 50: 37 of 327, by chance 22.8, p 0.0058
+  arrivals, hour  0 to  6: 16 of 52, by chance 6.3, p 0.0022
+  arrivals, hour  6 to 50: 21 of 275, by chance 16.5, p 0.1340
+  arrivals, hour  0 to 12: 22 of 109, by chance 12.0, p 0.0074
+  arrivals, hour 12 to 50: 15 of 218, by chance 10.8, p 0.0996
+  arrivals, hour  0 to 25: 31 of 194, by chance 16.3, p 0.0028
+  arrivals, hour 25 to 50: 6 of 133, by chance 6.5, p 0.6352
+all six pairs
+  departures, hour  0 to 50: 54 of 400, by chance 28.7, p 0.0010
+  departures, hour  0 to  6: 19 of 62, by chance 7.3, p 0.0024
+  departures, hour  6 to 50: 35 of 338, by chance 21.4, p 0.0084
+  departures, hour  0 to 12: 27 of 129, by chance 13.5, p 0.0032
+  departures, hour 12 to 50: 27 of 271, by chance 15.2, p 0.0062
+  departures, hour  0 to 25: 42 of 236, by chance 19.5, p 0.0012
+  departures, hour 25 to 50: 12 of 164, by chance 9.1, p 0.2092
+  arrivals, hour  0 to 50: 50 of 404, by chance 29.0, p 0.0020
+  arrivals, hour  0 to  6: 19 of 62, by chance 7.3, p 0.0020
+  arrivals, hour  6 to 50: 31 of 342, by chance 21.7, p 0.0266
+  arrivals, hour  0 to 12: 26 of 130, by chance 13.9, p 0.0044
+  arrivals, hour 12 to 50: 24 of 274, by chance 15.1, p 0.0186
+  arrivals, hour  0 to 25: 39 of 237, by chance 19.9, p 0.0022
+  arrivals, hour 25 to 50: 11 of 167, by chance 9.1, p 0.2896
+that pair alone
+  departures, hour  0 to 50: 17 of 77, by chance 6.2, p 0.0118
+  departures, hour  0 to  6: 3 of 10, by chance 1.0, p 0.1152
+  departures, hour  6 to 50: 14 of 67, by chance 5.2, p 0.0100
+  departures, hour  0 to 12: 5 of 21, by chance 1.9, p 0.0836
+  departures, hour 12 to 50: 12 of 56, by chance 4.4, p 0.0094
+  departures, hour  0 to 25: 13 of 43, by chance 3.6, p 0.0118
+  departures, hour 25 to 50: 4 of 34, by chance 2.6, p 0.2446
+  arrivals, hour  0 to 50: 13 of 77, by chance 6.2, p 0.0476
+  arrivals, hour  0 to  6: 3 of 10, by chance 1.0, p 0.1302
+  arrivals, hour  6 to 50: 10 of 67, by chance 5.2, p 0.0490
+  arrivals, hour  0 to 12: 4 of 21, by chance 1.9, p 0.1330
+  arrivals, hour 12 to 50: 9 of 56, by chance 4.4, p 0.0518
+  arrivals, hour  0 to 25: 8 of 43, by chance 3.6, p 0.0786
+  arrivals, hour 25 to 50: 5 of 34, by chance 2.6, p 0.1256

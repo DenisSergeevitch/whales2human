@@ -1,0 +1,35 @@
+1701 tracks of no whale; share of clicks that are the planted whale's, a host whale's:
+[[909 234 337]
+ [ 66   5  16]
+ [ 72   5  57]]
+neither over 5%: 909  both over 20%: 61
+tracks of no whale whose interval (within 3%) comes back with at least two other planted whales in the same host: 1254 of 1701
+hosts with such a track: 252 of 399
+67 in 56 mixes AMAR384.20191015T170618Z intervals [0.478, 0.51, 0.544, 0.556, 0.574, 0.588, 0.59, 0.596, 0.604] | whales of the host unmixed [0.508, 0.444, 0.691]
+53 in 21 mixes AMAR705.20191031T113956Z intervals [0.484, 0.489, 0.497, 0.5, 0.517, 0.52, 0.524, 0.556, 0.57] | whales of the host unmixed [0.484, 0.508, 0.459]
+50 in 29 mixes AMAR705.20191102T153956Z intervals [0.454, 0.461, 0.465, 0.467, 0.473, 0.48, 0.485, 0.497, 0.524] | whales of the host unmixed [0.501, 0.479, 0.47, 0.524]
+48 in 50 mixes AMAR384.20190302T184618Z intervals [0.612, 0.706, 0.758, 0.765, 0.766, 0.766, 0.772, 0.785] | whales of the host unmixed [0.82]
+46 in 23 mixes AMAR705.20200706T055956Z intervals [0.374, 0.485, 0.489, 0.499, 0.505, 0.522, 0.523, 0.525, 0.527, 0.531] | whales of the host unmixed [0.554, 0.503, 0.491, 0.685, 0.564]
+42 in 28 mixes AMAR705.20191031T133956Z intervals [0.475, 0.478, 0.48, 0.483, 0.484, 0.494, 0.497, 0.501, 0.549] | whales of the host unmixed [0.492, 0.574, 0.52, 0.532, 0.506]
+40 in 22 mixes AMAR705.20191106T003956Z intervals [0.534, 0.539, 0.543, 0.545, 0.547, 0.551, 0.551, 0.556] | whales of the host unmixed [0.555, 0.534, 0.55, 0.528, 0.617]
+36 in 42 mixes AMAR384.20181218T230618Z intervals [0.515, 0.534, 0.536, 0.539, 0.539, 0.542, 0.542, 0.544, 0.546] | whales of the host unmixed [0.481, 0.513, 0.491, 0.569, 0.623]
+35 in 22 mixes AMAR705.20191105T183956Z intervals [0.475, 0.493, 0.507, 0.513, 0.524, 0.531, 0.532, 0.537, 0.564] | whales of the host unmixed [0.511, 0.524, 0.545, 0.701]
+32 in 28 mixes AMAR705.20191102T085956Z intervals [0.472, 0.473, 0.473, 0.473, 0.473, 0.474, 0.482, 0.536] | whales of the host unmixed [0.486, 0.52, 0.528, 0.489, 0.535]
+31 in 16 mixes AMAR705.20191030T095956Z intervals [0.472, 0.476, 0.476, 0.477, 0.479, 0.521, 0.533, 0.54, 0.545, 0.572, 0.592] | whales of the host unmixed [0.639, 0.398, 0.509, 0.47, 0.52]
+30 in 57 mixes AMAR384.20181125T080618Z intervals [0.549, 0.621, 0.627, 0.632, 0.634, 0.638, 0.641, 0.649, 0.651, 0.655] | whales of the host unmixed [0.594, 0.745, 0.687]
+28 in 42 mixes AMAR384.20191015T200618Z intervals [0.471, 0.484, 0.49, 0.491, 0.502, 0.506, 0.511, 0.542, 0.646, 0.688] | whales of the host unmixed [0.529, 0.472, 0.484, 0.536, 0.491]
+25 in 17 mixes AMAR384.20191102T144618Z intervals [0.47, 0.5, 0.51, 0.521, 0.524, 0.544, 0.581, 0.582, 0.582] | whales of the host unmixed [0.499, 0.518, 0.526, 0.517, 0.535]
+24 in 24 mixes AMAR384.20191102T174618Z intervals [0.494, 0.52, 0.523, 0.526, 0.527, 0.531, 0.535, 0.556] | whales of the host unmixed [0.511, 0.517, 0.543, 0.658, 0.551]
+24 in 28 mixes AMAR705.20191102T095956Z intervals [0.44, 0.441, 0.445, 0.448, 0.449, 0.451, 0.452, 0.489] | whales of the host unmixed [0.543, 0.586, 0.591]
+24 in 26 mixes AMAR705.20191106T045956Z intervals [0.508, 0.53, 0.535, 0.539, 0.55, 0.555, 0.559, 0.564] | whales of the host unmixed [0.548, 0.589, 0.567]
+23 in 21 mixes AMAR705.20200626T165956Z intervals [0.555, 0.563, 0.563, 0.567, 0.574, 0.577, 0.577, 0.581, 0.582, 0.583, 0.584, 0.646] | whales of the host unmixed [0.509, 0.526]
+23 in 28 mixes AMAR705.20200615T183956Z intervals [0.545, 0.592, 0.601, 0.602, 0.603, 0.605, 0.605, 0.606, 0.608, 0.608, 0.608, 0.609] | whales of the host unmixed [0.533, 0.551, 0.6]
+23 in 26 mixes AMAR705.20191102T105956Z intervals [0.438, 0.441, 0.447, 0.447, 0.448, 0.448, 0.451, 0.451, 0.452, 0.459, 0.529, 0.915] | whales of the host unmixed [0.463, 0.482, 0.484, 0.511, 0.5]
+22 in 8 mixes AMAR384.20191003T174618Z intervals [0.509, 0.54, 0.545, 0.546, 0.549, 0.559, 0.572, 0.581, 0.589, 0.598, 0.605] | whales of the host unmixed [0.497, 0.593, 0.588, 0.526, 0.534]
+21 in 15 mixes AMAR705.20191031T085956Z intervals [0.486, 0.502, 0.506, 0.515, 0.517, 0.519, 0.52, 0.523, 0.543, 0.554, 0.557] | whales of the host unmixed [0.449, 0.503, 0.484, 0.569, 0.63, 0.493]
+21 in 15 mixes AMAR705.20191030T093956Z intervals [0.453, 0.495, 0.506, 0.551, 0.587, 0.593, 0.719, 0.797, 0.806, 0.809, 0.81] | whales of the host unmixed [0.475, 0.497, 0.55, 0.532, 0.43, 0.473]
+20 in 20 mixes AMAR705.20191105T213958Z intervals [0.6, 0.607, 0.611, 0.616, 0.619, 0.619, 0.62, 0.622, 0.622, 0.628] | whales of the host unmixed [0.531, 0.491, 0.523, 0.799, 0.582]
+19 in 28 mixes AMAR705.20191102T193956Z intervals [0.479, 0.512, 0.515, 0.515, 0.515, 0.516, 0.519, 0.521, 0.523, 0.621] | whales of the host unmixed [0.524]
+share of all from the ten, twenty hosts with most: 0.26 0.41
+by lone recording, most: [(('384', 'AMAR384.20191003T144618Z'), 59), (('384', 'AMAR384.20191105T180618Z'), 53), (('705', 'AMAR705.20200615T235958Z'), 49), (('705', 'AMAR705.20200626T203956Z'), 39), (('384', 'AMAR384.20191028T160618Z'), 34), (('384', 'AMAR384.20181218T100618Z'), 29), (('384', 'AMAR384.20190517T050618Z'), 27), (('384', 'AMAR384.20191031T064618Z'), 26)]
+steady intervals, snr: none 108.0 17.2 planted 147.0 15.5 host 168.0

@@ -1,0 +1,64 @@
+LENGTHS DEALT ANEW WITHIN BLOCKS OF 1.5 HOURS, 300 worlds. In 100 pairs
+   all pairs: 304 pairs, together 33.6. Expected by the formula 24.8, by dealing 31.7, if dealt freely 28.1
+      left by dealing +1.8 (-0.7 to +4.4); without the 34% in which both kept their own length +3.4 (-1.4 to +8.3)
+      the formula leaves +8.8 in the record and +6.4 in dealt worlds (as much as in the record in 0.070), +2.8 if dealt freely
+      next dives begun within 5 minutes of each other: 91 pairs, together 80, by the formula 38, by dealing 66
+      next dives further apart or unknown: 213 pairs, together 14, by the formula 19, by dealing 17
+   four near whales: 242 pairs, together 35.1. Expected by the formula 25.3, by dealing 32.8, if dealt freely 28.2
+      left by dealing +2.3 (-3.8 to +8.4); without the 29% in which both kept their own length +3.6 (-4.4 to +11.7)
+      the formula leaves +9.8 in the record and +6.9 in dealt worlds (as much as in the record in 0.050), +2.3 if dealt freely
+      next dives begun within 5 minutes of each other: 78 pairs, together 85, by the formula 41, by dealing 70
+      next dives further apart or unknown: 164 pairs, together 12, by the formula 18, by dealing 15
+   outside the Gulf of California: 62 pairs, together 27.4. Expected by the formula 22.8, by dealing 27.4, if dealt freely 27.7
+      left by dealing -0.0 (-4.9 to +4.8); without the 53% in which both kept their own length +2.6 (-8.8 to +14.1)
+      the formula leaves +4.6 in the record and +4.3 in dealt worlds (as much as in the record in 0.455), +4.8 if dealt freely
+      next dives begun within 5 minutes of each other: 13 pairs, together 54, by the formula 17, by dealing 43
+      next dives further apart or unknown: 49 pairs, together 20, by the formula 24, by dealing 23
+LENGTHS DEALT ANEW WITHIN BLOCKS OF 3 HOURS, 300 worlds. In 100 pairs
+   all pairs: 304 pairs, together 33.6. Expected by the formula 24.8, by dealing 30.3, if dealt freely 26.3
+      left by dealing +3.3 (-0.3 to +6.9); without the 13% in which both kept their own length +4.0 (-0.7 to +8.7)
+      the formula leaves +8.8 in the record and +4.8 in dealt worlds (as much as in the record in 0.030), +1.0 if dealt freely
+      next dives begun within 5 minutes of each other: 91 pairs, together 80, by the formula 38, by dealing 59
+      next dives further apart or unknown: 213 pairs, together 14, by the formula 19, by dealing 18
+   four near whales: 242 pairs, together 35.1. Expected by the formula 25.3, by dealing 31.3, if dealt freely 26.4
+      left by dealing +3.8 (-2.1 to +9.8); without the 11% in which both kept their own length +4.4 (-1.9 to +10.8)
+      the formula leaves +9.8 in the record and +5.3 in dealt worlds (as much as in the record in 0.017), +0.7 if dealt freely
+      next dives begun within 5 minutes of each other: 78 pairs, together 85, by the formula 41, by dealing 63
+      next dives further apart or unknown: 164 pairs, together 12, by the formula 18, by dealing 16
+   outside the Gulf of California: 62 pairs, together 27.4. Expected by the formula 22.8, by dealing 26.2, if dealt freely 25.8
+      left by dealing +1.2 (-7.2 to +9.6); without the 23% in which both kept their own length +2.4 (-9.2 to +13.9)
+      the formula leaves +4.6 in the record and +2.8 in dealt worlds (as much as in the record in 0.339), +2.3 if dealt freely
+      next dives begun within 5 minutes of each other: 13 pairs, together 54, by the formula 17, by dealing 34
+      next dives further apart or unknown: 49 pairs, together 20, by the formula 24, by dealing 24
+LENGTHS DEALT ANEW WITHIN BLOCKS OF 6 HOURS, 300 worlds. In 100 pairs
+   all pairs: 304 pairs, together 33.6. Expected by the formula 24.8, by dealing 28.2, if dealt freely 25.6
+      left by dealing +5.4 (+1.9 to +8.8); without the 5% in which both kept their own length +5.7 (+1.9 to +9.6)
+      the formula leaves +8.8 in the record and +3.0 in dealt worlds (as much as in the record in 0.003), +0.6 if dealt freely
+      next dives begun within 5 minutes of each other: 91 pairs, together 80, by the formula 38, by dealing 53
+      next dives further apart or unknown: 213 pairs, together 14, by the formula 19, by dealing 18
+   four near whales: 242 pairs, together 35.1. Expected by the formula 25.3, by dealing 29.3, if dealt freely 25.8
+      left by dealing +5.9 (+2.0 to +9.7); without the 4% in which both kept their own length +6.2 (+2.2 to +10.3)
+      the formula leaves +9.8 in the record and +3.6 in dealt worlds (as much as in the record in 0.010), +0.4 if dealt freely
+      next dives begun within 5 minutes of each other: 78 pairs, together 85, by the formula 41, by dealing 57
+      next dives further apart or unknown: 164 pairs, together 12, by the formula 18, by dealing 16
+   outside the Gulf of California: 62 pairs, together 27.4. Expected by the formula 22.8, by dealing 24.0, if dealt freely 24.7
+      left by dealing +3.4 (-5.3 to +12.1); without the 11% in which both kept their own length +3.9 (-6.0 to +13.8)
+      the formula leaves +4.6 in the record and +0.3 in dealt worlds (as much as in the record in 0.156), +1.5 if dealt freely
+      next dives begun within 5 minutes of each other: 13 pairs, together 54, by the formula 17, by dealing 26
+      next dives further apart or unknown: 49 pairs, together 20, by the formula 24, by dealing 24
+LENGTHS DEALT ANEW WITHIN BLOCKS OF 12 HOURS, 300 worlds. In 100 pairs
+   all pairs: 304 pairs, together 33.6. Expected by the formula 24.8, by dealing 26.7, if dealt freely 24.7
+      left by dealing +6.8 (+3.2 to +10.5); without the 3% in which both kept their own length +7.0 (+3.2 to +10.9)
+      the formula leaves +8.8 in the record and +1.8 in dealt worlds (as much as in the record in 0.003), -0.1 if dealt freely
+      next dives begun within 5 minutes of each other: 91 pairs, together 80, by the formula 38, by dealing 48
+      next dives further apart or unknown: 213 pairs, together 14, by the formula 19, by dealing 18
+   four near whales: 242 pairs, together 35.1. Expected by the formula 25.3, by dealing 27.5, if dealt freely 25.2
+      left by dealing +7.6 (+2.8 to +12.5); without the 2% in which both kept their own length +7.8 (+2.8 to +12.9)
+      the formula leaves +9.8 in the record and +2.2 in dealt worlds (as much as in the record in 0.003), -0.1 if dealt freely
+      next dives begun within 5 minutes of each other: 78 pairs, together 85, by the formula 41, by dealing 52
+      next dives further apart or unknown: 164 pairs, together 12, by the formula 18, by dealing 16
+   outside the Gulf of California: 62 pairs, together 27.4. Expected by the formula 22.8, by dealing 23.6, if dealt freely 23.0
+      left by dealing +3.8 (-5.0 to +12.6); without the 6% in which both kept their own length +3.9 (-5.4 to +13.3)
+      the formula leaves +4.6 in the record and +0.4 in dealt worlds (as much as in the record in 0.156), +0.1 if dealt freely
+      next dives begun within 5 minutes of each other: 13 pairs, together 54, by the formula 17, by dealing 23
+      next dives further apart or unknown: 49 pairs, together 20, by the formula 24, by dealing 24

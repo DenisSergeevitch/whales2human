@@ -1,0 +1,6 @@
+sw14,sw15,sw16
+31 tags. Next click minus echo, 20 ms steps from -90 ms: [11562 10609  9336  8114  6794  5574  4796  4047  3331]
+within 10 ms of the echo: +0.4% (95% -2.6 to +5.4) against a smooth curve, -5.6% (-14.7 to +6.7) against 30 to 70 ms away
+pm10,pm13,sw01,sw02,sw03,sw05,sw08,sw09,sw10,sw17,sw18,sw19,sw20,sw21
+114 tags. Next click minus echo, 20 ms steps from -90 ms: [43099 39912 36768 33065 29386 25772 22797 20744 18741]
+within 10 ms of the echo: +0.3% (95% -1.6 to +2.5) against a smooth curve, -2.2% (-8.2 to +5.8) against 30 to 70 ms away

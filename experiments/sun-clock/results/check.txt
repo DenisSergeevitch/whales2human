@@ -1,0 +1,38 @@
+1. Middle of the activity against solar midnight, hours. Two readings of "mean direction ... one vote": vectors as long as the date is concentrated, or all of length 1
+   Gulf         as is   : 6 series, 4441 dates, -0.22 (-0.92 to +0.43) as assumed; single series -1.3 to +0.6
+   Gulf         length 1: 6 series, 4441 dates, -0.19 (-0.98 to +0.41) as assumed; single series -1.3 to +0.6
+   White-sided  as is   : 4 series, 1861 dates, -0.79 (-1.47 to -0.15) as assumed; single series -1.4 to -0.2
+   White-sided  length 1: 4 series, 1861 dates, -0.71 (-1.31 to -0.07) as assumed; single series -1.4 to -0.1
+   Atlantic     as is   : 11 series, 8914 dates, -0.49 (-0.84 to -0.19) as assumed; single series -1.5 to +0.5
+   Atlantic     length 1: 11 series, 8914 dates, -0.37 (-0.68 to -0.07) as assumed; single series -1.5 to +0.7
+   Hawaii       as is   : 12 series, 6414 dates, -9.80 (-10.38 to -9.25) off by -10; single series -11.1 to -8.0
+   Hawaii       length 1: 12 series, 6414 dates, -9.80 (-10.33 to -9.25) off by -10; single series -11.1 to -8.1
+2. Every recording on its own (label gaps over 6 h split them), all kinds of a place together, 15 or more dates. Hours from solar midnight
+   Atlantic: 25 of 25 recordings, -1.9 to +2.2
+   Hawaii: 35 of 47 recordings, -11.8 to -9.1
+      begins at 14:00: 32: Hawaii 2008-07-07 14:00 -9.4 (137), Hawaii 2009-02-09 14:00 -10.0 (75), Kauai 2009-10-07 14:00 -10.0 (366), Manawai 2009-10-19 14:00 -11.0 (94), Hawaii 2009-10-24 14:00 -10.0 (88), Hawaii 2010-04-30 14:00 -9.3 (79), Manawai 2010-05-31 14:00 -11.8 (112), Kauai 2010-06-03 14:00 -11.1 (157), Hawaii 2010-09-29 14:00 -9.6 (364), Manawai 2011-04-11 14:00 -10.7 (124), Hawaii 2011-05-11 14:00 -10.2 (248), Manawai 2011-08-14 14:00 -10.0 (167), Hawaii 2012-05-24 14:00 -10.0 (75), Hawaii 2012-11-16 14:00 -9.7 (136), Hawaii 2013-05-24 14:00 -9.5 (231), Hawaii 2013-10-22 14:00 -9.8 (368), Hawaii 2014-07-27 14:00 -10.0 (78), Manawai 2014-09-11 14:00 -10.3 (163), Hawaii 2014-12-05 14:00 -9.7 (135), Hawaii 2015-04-24 14:00 -10.1 (118), Manawai 2015-10-14 14:00 -10.2 (219), Hawaii 2015-11-06 14:00 -9.9 (196), Hawaii 2016-07-03 14:00 -9.5 (138), Kauai 2016-07-08 14:00 -9.8 (744), Manawai 2016-08-19 14:00 -9.8 (115), Hawaii 2017-04-30 14:00 -10.1 (21), Hawaii 2017-07-11 14:00 -9.8 (183), Hawaii 2017-10-25 14:00 -9.8 (271), Hawaii 2018-04-28 14:00 -10.1 (261), Manawai 2018-10-14 14:00 -9.3 (22), Hawaii 2018-11-22 14:00 -9.1 (236), Hawaii 2019-04-03 14:00 -9.1 (231)
+      begins at another hour: 3: Hawaii 2008-04-18 20:00 -9.1 (123), Hawaii 2009-04-23 00:00 -9.7 (160), Manawai 2010-01-09 00:00 -10.4 (134)
+   first labels, all recordings, the start of the table included:
+      WAT_HZ: 2016-05-01 00:00, 2017-07-09 00:00, 2018-06-11 17:55
+      WAT_OC: 2016-05-01 00:00, 2017-07-06 23:55, 2018-06-10 06:00
+      WAT_NC: 2016-05-01 00:00, 2017-07-16 18:00, 2018-06-10 00:00
+      WAT_BC: 2016-05-01 00:00, 2017-06-30 12:00
+      WAT_WC: 2016-05-01 00:00
+      NFC: 2016-05-01 00:00, 2017-06-30 00:00
+      HAT: 2016-05-01 00:00, 2017-05-09 12:00, 2017-10-26 12:00
+      WAT_GS: 2016-05-01 00:00, 2018-06-28 23:55
+      WAT_BP: 2016-05-01 00:00, 2017-06-27 12:00
+      WAT_BS: 2016-05-01 00:00, 2018-06-28 00:00
+      JAX: 2016-05-01 00:00, 2018-06-27 00:00
+      Hawaii: 2008-04-18 20:00, 2008-07-07 14:00, 2009-02-09 14:00, 2009-04-23 00:00, 2009-10-24 14:00, 2009-12-19 14:00, 2010-01-08 00:00, 2010-02-03 00:00, 2010-02-07 00:00, 2010-02-18 00:00, 2010-02-28 00:00, 2010-03-03 00:00, 2010-04-30 14:00, 2010-09-29 14:00, 2011-05-11 14:00, 2012-05-24 14:00, 2012-11-16 14:00, 2013-05-24 14:00, 2013-10-22 14:00, 2014-06-30 01:00, 2014-07-06 01:00, 2014-07-11 01:00, 2014-07-13 01:00, 2014-07-27 14:00, 2014-12-05 14:00, 2015-04-24 14:00, 2015-11-06 14:00, 2016-07-03 14:00, 2017-04-30 14:00, 2017-07-11 14:00, 2017-10-25 14:00, 2018-04-28 14:00, 2018-11-22 14:00, 2019-04-03 14:00
+      Kauai: 2009-10-07 14:00, 2010-06-03 14:00, 2016-07-08 14:00
+      Manawai: 2009-10-19 14:00, 2010-01-09 00:00, 2010-05-31 14:00, 2011-04-11 14:00, 2011-08-14 14:00, 2014-09-11 14:00, 2015-10-14 14:00, 2016-08-19 14:00, 2017-08-19 14:00, 2018-10-14 14:00
+3. Ship surveys: dates with a sighting while the sun is more than 6 degrees down, labels read as universal | legal; middle of the sightings from noon, legal
+   {'legal': 26, 'universal ruled out': 40, 'legal ruled out': 4, 'cannot tell': 14, 'universal': 1}
+   {'nothing': {'legal': 7, 'cannot tell': 3}, 'local': {'legal': 16, 'cannot tell': 9}, 'contradiction': {'legal': 1}, 'two columns': {'cannot tell': 2, 'legal': 2, 'universal': 1}}
+   fewer than 8 dark dates as universal: 402fe4b9 14 dates, 3 dark (9 sightings of 33); 7844aadd 11 dates, 7 dark (27 sightings of 60); e5de46e1 33 dates, 0 dark (0 sightings of 649)
+4. Azores: MONICET encounters of the firm Futurismo against the nearest one in time in the Futurismo table, same date, within 2 km and 2 h
+   MONICET labels moved by +0 min: summer 780 pairs, within 10 min 0.94, winter 104 pairs, within 10 min 0.91
+   MONICET labels moved by +30 min: summer 779 pairs, within 10 min 0.09, winter 104 pairs, within 10 min 0.02
+   MONICET labels moved by +60 min: summer 777 pairs, within 10 min 0.01, winter 104 pairs, within 10 min 0.00
+   MONICET labels moved by -60 min: summer 780 pairs, within 10 min 0.02, winter 104 pairs, within 10 min 0.00

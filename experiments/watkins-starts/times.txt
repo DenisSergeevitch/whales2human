@@ -1,0 +1,5 @@
+84015_34: 45 codas in both, offset -0.000 s, within 1 s of it 45 = 100%, half within 0.002 s, worst 0.03 s
+90036_12: 8 codas in both, offset -0.002 s, within 1 s of it 8 = 100%, half within 0.002 s, worst 0.02 s
+90040_34: 25 codas in both, offset +0.214 s, within 1 s of it 25 = 100%, half within 0.226 s, worst 0.41 s
+84015_12: 39 codas in both, offset +0.015 s, within 1 s of it 38 = 97%, half within 0.008 s, worst 1.98 s
+90040_12: 43 codas in both, offset -0.016 s, within 1 s of it 43 = 100%, half within 0.016 s, worst 0.61 s

@@ -1,0 +1,16 @@
+1. effects that the turned marks do not reject, two-sided 5%
+   -0.050 to +0.090 m/s
+2. the first half ends at 13:34
+   first minus second half +0.183, p either way 0.0124
+   first half, placebo before the mark: 360 rows, 88 after a mark; extra closing +0.025 m/s, turned marks -0.005 (sd 0.047); p closer 0.2716, p either way 0.6190
+   first half, marks of A: 123 rows, 38 after a mark; extra closing +0.280 m/s, turned marks -0.011 (sd 0.104); p closer 0.0002, p either way 0.0002
+   first half, marks of B: 124 rows, 27 after a mark; extra closing +0.001 m/s, turned marks +0.005 (sd 0.055); p closer 0.4936, p either way 0.9732
+   first half, marks of C: 129 rows, 34 after a mark; extra closing +0.052 m/s, turned marks -0.004 (sd 0.086); p closer 0.2378, p either way 0.5410
+3. the first half against the best of all thirds, halves and whales tried on turned marks
+   best of 8 parts, p closer 0.0222
+4. other limits
+   feeding whale at 200 m or deeper: 759 rows, 254 after a mark; extra closing +0.010 m/s, turned marks +0.003 (sd 0.041); p closer 0.4506, p either way 0.8140
+   feeding whale at 400 m or deeper: 692 rows, 251 after a mark; extra closing +0.031 m/s, turned marks +0.004 (sd 0.038); p closer 0.2484, p either way 0.4390
+   only the first minute of each run of marks: 744 rows, 173 after a mark; extra closing +0.052 m/s, turned marks +0.001 (sd 0.029); p closer 0.0462, p either way 0.0746
+   marks moved by -1 min: 744 rows, 266 after a mark; extra closing +0.028 m/s, turned marks +0.003 (sd 0.036); p closer 0.2424, p either way 0.4402
+   marks moved by +1 min: 744 rows, 248 after a mark; extra closing -0.002 m/s, turned marks +0.002 (sd 0.037); p closer 0.5456, p either way 0.9532

@@ -1,0 +1,33 @@
+Distance against the pair's own usual throughout. The last figures of each row are the ones asked about.
+1. plotted marks in place of pauses, 11:15 to 15:30
+   marks: 714 rows, 231 beside feeding; feeding of the other +0.070 (turned -0.006, sd 0.029), p more 0.0030, either way 0.0127; each halving of distance +0.014 (sd 0.033), p more 0.2130, either way 0.6787
+   pauses, same hours: 714 rows, 255 beside feeding; feeding of the other -0.018 (turned -0.000, sd 0.022), p more 0.7907, either way 0.4143; each halving of distance -0.030 (sd 0.026), p more 0.9153, either way 0.2477
+2. other limits for feeding
+   5 s of pause: 1422 rows, 1085 beside feeding; feeding of the other +0.054 (turned -0.001, sd 0.016), p more 0.0007, either way 0.0007; each halving of distance -0.044 (sd 0.021), p more 0.9913, either way 0.0360
+   12 s of pause: 1422 rows, 346 beside feeding; feeding of the other -0.005 (turned -0.000, sd 0.016), p more 0.6197, either way 0.7527; each halving of distance -0.031 (sd 0.023), p more 0.9173, either way 0.1757
+   20 s of pause: 1422 rows, 62 beside feeding; feeding of the other -0.012 (turned -0.000, sd 0.016), p more 0.7560, either way 0.4610; each halving of distance -0.001 (sd 0.019), p more 0.5543, either way 0.9420
+3. minutes since the feeding whale went deep, and their product with distance, held as well
+   held: 1422 rows, 620 beside feeding; feeding of the other +0.006 (turned -0.001, sd 0.016), p more 0.3307, either way 0.7153; each halving of distance -0.049 (sd 0.021), p more 0.9933, either way 0.0233
+4. clicks on both tags dropped from both lists before looking for pauses
+   sw02_254a: 105 clicks dropped
+   sw02_254b: 61 clicks dropped
+   sw02_254c: 123 clicks dropped
+   dropped: 1422 rows, 620 beside feeding; feeding of the other +0.008 (turned -0.002, sd 0.016), p more 0.2757, either way 0.6237; each halving of distance -0.060 (sd 0.021), p more 0.9983, either way 0.0057
+5. the same minute, and how often companions feed by distance
+   same minute: 1515 rows, 654 beside feeding; feeding of the other +0.073 (turned -0.001, sd 0.027), p more 0.0030, either way 0.0083; each halving of distance +0.015 (sd 0.031), p more 0.3283, either way 0.6167
+   0 to 500 m: 38% of 90 minutes beside feeding, 34% of 186 others
+   500 to 1000 m: 44% of 109 minutes beside feeding, 33% of 213 others
+   1000 to 1500 m: 53% of 273 minutes beside feeding, 46% of 284 others
+   1500 to 9999 m: 58% of 182 minutes beside feeding, 46% of 178 others
+6. each halving of distance, without each hour of the day in turn
+   11h -0.069, 12h -0.064, 13h -0.056, 14h -0.061, 15h -0.060, 16h -0.059, 20h -0.072, 21h -0.041, 22h -0.053
+7. the link in the plotted marks: before, after, and without each whale
+   next 3 min: 714 rows, 231 beside feeding; feeding of the other +0.070 (turned -0.007, sd 0.029), p more 0.0047, either way 0.0193; each halving of distance +0.014 (sd 0.032), p more 0.2217, either way 0.6617
+   same minute: 771 rows, 245 beside feeding; feeding of the other +0.087 (turned -0.005, sd 0.041), p more 0.0167, either way 0.0330; each halving of distance +0.065 (sd 0.050), p more 0.0807, either way 0.2073
+   three minutes before: 771 rows, 245 beside feeding; feeding of the other +0.060 (turned -0.005, sd 0.025), p more 0.0020, either way 0.0173; each halving of distance +0.024 (sd 0.030), p more 0.1637, either way 0.4383
+   next minute: 757 rows, 241 beside feeding; feeding of the other +0.076 (turned -0.004, sd 0.041), p more 0.0250, either way 0.0653; each halving of distance +0.003 (sd 0.052), p more 0.4110, either way 0.9563
+   minutes 4 to 6: 639 rows, 211 beside feeding; feeding of the other +0.044 (turned -0.008, sd 0.031), p more 0.0507, either way 0.1700; each halving of distance -0.001 (sd 0.034), p more 0.3657, either way 0.9727
+   next 6 min: 639 rows, 211 beside feeding; feeding of the other +0.051 (turned -0.008, sd 0.027), p more 0.0113, either way 0.0623; each halving of distance +0.018 (sd 0.029), p more 0.1607, either way 0.5467
+   without whale A: 252 rows, 72 beside feeding; feeding of the other +0.055 (turned -0.004, sd 0.038), p more 0.0600, either way 0.1407; each halving of distance +0.081 (sd 0.051), p more 0.0417, either way 0.1207
+   without whale B: 226 rows, 74 beside feeding; feeding of the other +0.041 (turned -0.006, sd 0.044), p more 0.1450, either way 0.3647; each halving of distance +0.080 (sd 0.076), p more 0.1293, either way 0.2743
+   without whale C: 236 rows, 85 beside feeding; feeding of the other +0.067 (turned -0.003, sd 0.044), p more 0.0567, either way 0.1330; each halving of distance -0.007 (sd 0.058), p more 0.4830, either way 0.9030

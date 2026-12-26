@@ -1,0 +1,26 @@
+  IN COMPANY LESS ALONE                          pace  +0.002 (-0.034 to +0.035) log interval, 407 pairs, 274 whales in company, 57 weeks
+  -> pace NO CHANGE beyond the limit
+  IN COMPANY LESS ALONE                          level -0.079 (-1.079 to +1.092) dB, 407 pairs, 274 whales in company, 57 weeks
+  -> level NO CHANGE beyond the limit
+  company in the later recording                 pace  +0.017 (-0.015 to +0.047) log interval, 188 pairs, 153 whales in company, 48 weeks
+  company in the earlier recording               pace  -0.011 (-0.063 to +0.038) log interval, 219 pairs, 167 whales in company, 47 weeks
+  2023                                           pace  -0.009 (-0.059 to +0.049) log interval, 88 pairs, 66 whales in company, 14 weeks
+  2024                                           pace  +0.032 (-0.065 to +0.120) log interval, 51 pairs, 39 whales in company, 13 weeks
+  georges2022                                    pace  -0.022 (-0.146 to +0.298) log interval, 55 pairs, 22 whales in company, 5 weeks
+  georges2023                                    pace  -0.037 (-0.039 to -0.029) log interval, 14 pairs, 8 whales in company, 2 weeks
+  georges2024                                    pace  +0.010 (-0.129 to +0.304) log interval, 19 pairs, 12 whales in company, 5 weeks
+  jordan2023                                     pace  +0.013 (-0.092 to +0.117) log interval, 59 pairs, 45 whales in company, 7 weeks
+  wilkinson2024                                  pace  -0.122 (-0.122 to -0.122) log interval, 5 pairs, 3 whales in company, 1 weeks
+  jordan2022                                     pace  +0.008 (-0.110 to +0.058) log interval, 107 pairs, 73 whales in company, 8 weeks
+  wilkinson2023                                  pace  -0.034 (-0.065 to +0.029) log interval, 9 pairs, 6 whales in company, 2 weeks
+  company in the later recording                 level -0.631 (-1.882 to +0.896) dB, 188 pairs, 153 whales in company, 48 weeks
+  company in the earlier recording               level +0.411 (-0.839 to +1.515) dB, 219 pairs, 167 whales in company, 47 weeks
+  2023                                           level +0.888 (-0.527 to +2.066) dB, 88 pairs, 66 whales in company, 14 weeks
+  2024                                           level -0.309 (-2.084 to +1.664) dB, 51 pairs, 39 whales in company, 13 weeks
+  georges2022                                    level +1.106 (-1.600 to +2.081) dB, 55 pairs, 22 whales in company, 5 weeks
+  georges2023                                    level -0.566 (-3.579 to +8.475) dB, 14 pairs, 8 whales in company, 2 weeks
+  georges2024                                    level +0.090 (-1.196 to +4.144) dB, 19 pairs, 12 whales in company, 5 weeks
+  jordan2023                                     level -0.288 (-4.175 to +3.612) dB, 59 pairs, 45 whales in company, 7 weeks
+  wilkinson2024                                  level +4.911 (+4.911 to +4.911) dB, 5 pairs, 3 whales in company, 1 weeks
+  jordan2022                                     level -1.054 (-1.970 to +1.094) dB, 107 pairs, 73 whales in company, 8 weeks
+  wilkinson2023                                  level -2.308 (-3.263 to -0.400) dB, 9 pairs, 6 whales in company, 2 weeks

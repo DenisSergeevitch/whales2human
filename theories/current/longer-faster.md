@@ -61,6 +61,8 @@ All numbers here come from the corrected run. The plan is as it was committed.
 
 **Follow-up.** The Dominica slope of −1.03 was not found again on other Caribbean recordings. [T-1489](longer-faster-caribbean.md) is unresolved: −.50 off Martinique, −.33 off Saint Lucia and −.37 (*p* = .08) off Dominica.
 
+**Another species, 24 December 2026.** Youngblood's value for Risso's dolphins mixes calls with hunting buzzes. [T-2628](dolphin-buzz-law.md) could not decide whether the law holds in their calls. It does not touch the codas on this page.
+
 **What would settle it:** new recordings of the Regular clan and of Greek units, with coda forms fixed in advance.
 
 A [Pacific form-pair follow-up](pacific-form-tempo.md) transferred the tempo

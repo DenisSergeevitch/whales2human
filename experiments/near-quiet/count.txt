@@ -1,0 +1,14 @@
+georges2022      1485 recordings,   1726 whales, 37% with another near,   38 callers,    16 of them hunting whales
+georges2024      1701 recordings,   3248 whales, 61% with another near,   71 callers,    36 of them hunting whales
+basin2021         351 recordings,    423 whales, 54% with another near,    3 callers,     2 of them hunting whales
+basin2022         888 recordings,   1200 whales, 66% with another near,    0 callers,     0 of them hunting whales
+basin2023        1563 recordings,   2327 whales, 46% with another near,   14 callers,     6 of them hunting whales
+basin2024         756 recordings,   1135 whales, 71% with another near,    0 callers,     0 of them hunting whales
+jordan2021a       276 recordings,    412 whales, 58% with another near,    4 callers,    -0 of them hunting whales
+jordan2021b      1179 recordings,   1916 whales, 51% with another near,   11 callers,     4 of them hunting whales
+jordan2022       1395 recordings,   2633 whales, 57% with another near,   22 callers,     8 of them hunting whales
+jordan2023       1998 recordings,   4159 whales, 60% with another near,   19 callers,     7 of them hunting whales
+wilkinson2021     588 recordings,    408 whales, 14% with another near,    2 callers,    -0 of them hunting whales
+wilkinson2023    1254 recordings,   1506 whales, 40% with another near,    4 callers,     3 of them hunting whales
+wilkinson2024    3141 recordings,   4380 whales, 32% with another near,   10 callers,     3 of them hunting whales
+all             16575 recordings,  25473 whales, 50% with another near,  198 callers,    83 of them hunting whales

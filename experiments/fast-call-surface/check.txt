@@ -1,0 +1,64 @@
+A. Birth, rows and votes
+5728 rows kept, 3 broken
+  quick even five, all: 25/2326 = 1.07%; 24 5-min pieces: 0.60% to 1.70%
+  quick even five, all: 25/2326 = 1.07%; 9 whole recordings: 0.64% to 1.78%
+  quick even five, alone: 11/837 = 1.31%; 24 5-min pieces: 0.58% to 2.13%
+  quick even five, alone: 11/837 = 1.31%; 9 whole recordings: 0.70% to 2.18%
+  quick even five, leaving one recording out: 0.84% to 1.26%
+  quick even five, after: 46/1891
+  quick even five, 287: 3/485
+  quick even five, 288-289: 17/483
+  quick start, all: 178/2326 = 7.65%; 24 5-min pieces: 5.08% to 10.43%
+  quick start, all: 178/2326 = 7.65%; 9 whole recordings: 4.55% to 11.41%
+  quick start, alone: 65/837 = 7.77%; 24 5-min pieces: 5.37% to 10.31%
+  quick start, alone: 65/837 = 7.77%; 9 whole recordings: 4.98% to 11.79%
+  quick start, leaving one recording out: 6.62% to 8.74%
+  quick start, after: 156/1891
+  quick start, 287: 20/485
+  quick start, 288-289: 33/483
+B. What the quick starts at the birth are, before the first feeding dive
+  by clicks: {'5': 39, '14 or more': 62, '11-13': 20, '6-10': 57} ; all calls: {'5': 2039, '14 or more': 63, '6-10': 204, '11-13': 20}
+  without calls of 14 clicks or more (the paper's 'coda creaks'): 116/2263 = 5.13%, range 3.21% to 7.22%
+  without calls of more than 10 clicks: 96/2243 = 4.28%, range 2.79% to 5.81%
+C. Unit A on other days, quick even five / quick start / calls
+  04/03/2005: 0 / 0 / 10
+  25/03/2008: 4 / 17 / 30
+  05/02/2009: 0 / 0 / 17
+  20/01/2010: 2 / 2 / 46
+  25/02/2010: 1 / 6 / 18
+  28/02/2010: 1 / 2 / 22
+  17/03/2010: 0 / 2 / 25
+  26/03/2010: 4 / 14 / 22
+  2023-03-01: 4 / 6 / 6
+  2023-03-02: 2 / 5 / 5
+  2023-03-03: 0 / 2 / 8
+  2023-03-04: 0 / 5 / 28
+  2023-03-05: 6 / 6 / 6
+  2023-03-07: 9 / 14 / 15
+  2023-03-10: 6 / 10 / 18
+  together 39 / 91 / 276
+  days of ten calls or more: 11, as low as the birth 4: a day of unknown behaviour gives a BELOW-like share with chance 36%
+D. Tags: way down as on the page of T-1947 (nose over 45 degrees down, sinking faster than 0.5 m/s over 20 s)
+  going down: 371 calls, quick start 275, quick even five 209
+  not going down, below 10 m: 484 calls, quick start 6, quick even five 3
+  not going down, 10 m or shallower: 395 calls, quick start 66, quick even five 9
+  all: 1250 calls, quick start 347, quick even five 221
+E. What the quick starts at 10 m or shallower on the tags are
+  by type: [('10i', 46), ('5R2', 9), ('9i', 6), ('6i', 2), ('10R', 2), ('8R', 1)]
+  by clicks: {'14 or more': 44, '6-10': 10, '5': 9, '11-13': 3}
+  by whale: {'ATWOOD': '33/149', 'FORK': '19/110', 'TBB': '7/22', 'PINCHY': '3/46', 'SOPH': '3/26', 'SOURSOP': '1/13'}
+  by tag: {'sw061b': '33/149', 'sw085a': '14/61', 'sw091a': '7/15', 'sw078a': '5/36', 'sw090a': '3/46', 'sw100b': '3/26', 'sw106b': '1/13'}
+  dates with such calls: 8 of 14
+  without the tag of ATWOOD (sw061b): 33/246
+  share 16.7%, range from drawing whole tags 7.5% to 21.1% (15 tags)
+  the wearer goes deeper than 10 m within two minutes after 17 of 66 quick and 84 of 329 slower starts
+  10i: going down 6, not going down below 10 m 1, 10 m or shallower 46
+  all quick starts but 10i: going down 269, not going down below 10 m 6, 10 m or shallower 20
+F. The line of 5% lies midway, as a ratio, between the tag shares of the quick even five. The same for each sign:
+  quick even five: tags not going down 1.4%, all 17.7%, midway 4.9%; birth 1.1%; way down against birth 52 to 1, against tags not going down 41 to 1
+    listed tag calls made on the way down: 30% of all, 95% after the sign, 16% after other calls
+  quick start: tags not going down 8.2%, all 27.8%, midway 15.1%; birth 7.7%; way down against birth 10 to 1, against tags not going down 9 to 1
+    listed tag calls made on the way down: 30% of all, 79% after the sign, 11% after other calls
+G. How often would an ordinary boat day of unit A look BELOW?
+  days of ten calls or more with a share under 5%: 6 of 11
+H. At 10 m or shallower without 10i: quick starts 20/349

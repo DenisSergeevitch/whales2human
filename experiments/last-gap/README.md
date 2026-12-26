@@ -14,4 +14,6 @@ python3 -I experiments/last-gap/check.py "$D/S02.csv" "$D/S782M.csv"
 python3 -I experiments/last-gap/habit.py "$D/S19A.csv"
 ```
 
-Expect .598 against .276 for 4-click Mediterranean calls, date shares of 37% and 5% for Ending, and +.314 against −.090 for the same and another caller, on Dominica calls without a slow ending. `habit.py` prints +.320, +.158, +.029 and −.085 for the same caller as calls move apart. Each takes under a minute.
+`results/first/` holds the output before 3,077 Pacific calls on 55 days with numbers such as `TON0001` were restored.
+
+Expect .598 against .276 for 4-click Mediterranean calls, date shares of 37% and 4% for Ending, and +.314 against −.090 for the same and another caller, on Dominica calls without a slow ending. `habit.py` prints +.320, +.158, +.029 and −.085 for the same caller as calls move apart. Each takes under a minute.

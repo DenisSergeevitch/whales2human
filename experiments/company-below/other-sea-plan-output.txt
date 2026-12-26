@@ -1,0 +1,7 @@
+from hour 3: hunts {'4405963': (53, 29.4), '4405841': (68, 20.0), '4405843': (19, 15.6), '4400837': (78, 14.5)} expected ends before 100.5, after 118.5
+from hour 6: hunts {'4405963': (48, 30.1), '4405841': (63, 19.5), '4405843': (13, 15.6), '4400837': (73, 14.2)} expected ends before 89.6, after 107.3
+   a hunt due to end goes on in 0% of cases: fewer after found in 6%, step found in 4%, both 2%
+   a hunt due to end goes on in 15% of cases: fewer after found in 79%, step found in 62%, both 59%
+   a hunt due to end goes on in 30% of cases: fewer after found in 100%, step found in 97%, both 97%
+   a hunt due to end goes on in 45% of cases: fewer after found in 100%, step found in 100%, both 100%
+from hour 12: hunts {'4405963': (41, 30.6), '4405841': (53, 18.9), '4405843': (2, 9.6), '4400837': (62, 13.6)} expected ends before 65.3, after 75.5

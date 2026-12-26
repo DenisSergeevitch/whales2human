@@ -1,0 +1,4 @@
+H11 674 cases, predictions and date losses verified
+H11-refit 406 cases, predictions and date losses verified
+H13 170 cases, predictions and date losses verified
+H13-refit 112 cases, predictions and date losses verified

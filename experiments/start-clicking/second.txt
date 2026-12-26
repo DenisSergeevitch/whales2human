@@ -1,0 +1,49 @@
+dives 106: companion clicking 55, silent 51, between 0
+scored dives 106 of 19 whales on 8 days; whales with both states 15
+clicks in shared runs: 19493 of 468649
+
+list as it is
+  middle delay 194 s; clicking 203 s, silent 166 s; spread inside a whale (sd of the log) 0.38
+  under 60 s 5, over 600 s 0, never steady 0
+  score +0.105 = +11%, p 0.2774, 95% range -9% to +34%
+
+without shared clicks
+  middle delay 217 s; clicking 203 s, silent 235 s; spread inside a whale (sd of the log) 0.43
+  under 60 s 5, over 600 s 0, never steady 0
+  score -0.052 = -5%, p 0.6089, 95% range -23% to +16%
+
+VERDICT: OPEN
+
+checks (dives with a companion clicking/silent)
+  as planned                                    55/51  whales 15  as it is:  +11% (p 0.277, -9% to +34%)  |  without shared:   -5% (p 0.609, -23% to +16%)
+  begun within 120 s of a companion: 24, of them silent 24
+  without silent dives begun together           55/27  whales 13  as it is:   +6% (p 0.602, -16% to +34%)  |  without shared:   +6% (p 0.602, -16% to +34%)
+  without all dives begun together              55/27  whales 13  as it is:   +6% (p 0.602, -16% to +34%)  |  without shared:   +6% (p 0.602, -16% to +34%)
+  clicking in the last 5 minutes                62/44  whales 15  as it is:  +14% (p 0.180, -6% to +37%)  |  without shared:   -7% (p 0.461, -25% to +14%)
+  without the first dive                        48/44  whales 14  as it is:   +9% (p 0.501, -14% to +36%)  |  without shared:   -2% (p 0.894, -23% to +24%)
+  after rests under 25 minutes                  44/39  whales 11  as it is:   +7% (p 0.568, -15% to +34%)  |  without shared:   -7% (p 0.543, -26% to +18%)
+  without sw14_106                              52/46  whales 13  as it is:   +4% (p 0.680, -15% to +26%)  |  without shared:  -13% (p 0.167, -29% to +6%)
+  without sw14_114                              45/49  whales 13  as it is:  +19% (p 0.079, -2% to +42%)  |  without shared:   -1% (p 0.910, -20% to +20%)
+  without sw14_119                              49/43  whales 13  as it is:  +11% (p 0.313, -10% to +35%)  |  without shared:   -1% (p 0.934, -20% to +22%)
+  without sw15_061                              50/41  whales 14  as it is:  +12% (p 0.266, -8% to +36%)  |  without shared:   -5% (p 0.634, -23% to +16%)
+  without sw15_078                              42/46  whales 13  as it is:  +10% (p 0.377, -12% to +35%)  |  without shared:   -8% (p 0.438, -28% to +14%)
+  without sw15_090                              46/41  whales 12  as it is:  +15% (p 0.243, -9% to +43%)  |  without shared:   -0% (p 0.975, -22% to +26%)
+  without sw15_091                              49/42  whales 13  as it is:  +11% (p 0.358, -11% to +37%)  |  without shared:   -2% (p 0.851, -22% to +22%)
+  without sw15_100                              52/49  whales 14  as it is:   +9% (p 0.412, -12% to +33%)  |  without shared:   -8% (p 0.426, -26% to +13%)
+
+each whale: clicking/silent dives, difference by the list as it is, without shared clicks
+  sw14_106a  1/3    +26%    +26%
+  sw14_106b  2/2   +127%   +127%
+  sw14_114a  4/1    -33%    -33%
+  sw14_114b  6/1    -20%    -20%
+  sw14_119a  3/6     -2%    -21%
+  sw14_119b  3/2    +28%    -35%
+  sw15_061b  2/4     -1%     -6%
+  sw15_078a  4/4    -15%    -15%
+  sw15_078c  6/1    +68%    +68%
+  sw15_090a  3/4    +46%     -4%
+  sw15_090b  2/5     -4%    -24%
+  sw15_090c  4/1    -34%    -34%
+  sw15_091a  3/5    +13%    -20%
+  sw15_091b  3/4    +15%    -24%
+  sw15_100b  1/2    +50%    +50%

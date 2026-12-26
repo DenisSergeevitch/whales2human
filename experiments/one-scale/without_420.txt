@@ -1,0 +1,34 @@
+1. Tests with enough, of 44: dates as they were / spread evenly / every case by itself | dates as they were: 13 tests of a call against none, 31 tests of kinds or numbers of calls
+  the geese, all dates together  x15.30 27 / 36 / 41 | 10 of 13, 17 of 31 (even spread 12 and 24)
+  the geese, inside dates        x7.71  20 / 31 / 32 | 9 of 13, 11 of 31 (even spread 11 and 20)
+  half of the first              x3.91  9 / 22 / 26 | 5 of 13, 4 of 31 (even spread 8 and 14)
+  olive, other attacks less      x2.88  7 / 10 / 22 | 5 of 13, 2 of 31 (even spread 5 and 5)
+  half of the second             x2.78  7 / 9 / 22 | 5 of 13, 2 of 31 (even spread 5 and 4)
+  olive, same pair               x1.73  2 / 3 / 4 | 2 of 13, 0 of 31 (even spread 3 and 0)
+  olive, as published            x1.59  1 / 2 / 2 | 1 of 13, 0 of 31 (even spread 2 and 0)
+  a tenth of the first           x1.31  0 / 0 / 0 | 0 of 13, 0 of 31 (even spread 0 and 0)
+  planned rule: prediction 1 UNDECIDED (20.5% and 50.0%), prediction 2 HELD
+  about movements, x3.91: 0 of 11; middle test finds x3.91 in 55% / 81%
+  had enough for x3.91, call against none: unanswered same-call-again rhythm-bend click-vowel vowel-switch | kinds: sixth-click timing-risk repeat-dose audience-identity
+2. What the tests themselves say of a link of x3.91 that makes the act MORE common (up), or as much rarer (down, x0.26). * had enough
+  range holds neither         7: overlap timing-risk* recipient-roll voice-reply same-call-again* next-role repeat-dose*
+  range holds up and down     3: thirdvoice phase-entry backchannel
+  range holds up only        14: sixth-click* caller-acceleration recipient-latency type-switch opening-instability first-voice deep-cadence audience-identity* chorus-join split-switch vowel-switch* stroke-pause keep-five overlap-repeat
+  range holds down only       6: matched-reply size-reply second-sensor type-change-turn repeat-emphasis before-answer
+  no range can be given       7: fast-listener resurfacing within-tag-listener paired-stay slower-restatement deep-rise clarification-repeat
+  a raw difference            7: long-return unanswered* rhythm-bend* missed-beat click-vowel* quiet-recruit twin-start
+3. The attempts to break it again, x3.91: dates as they were / even
+  as planned                         9 / 22
+  other random numbers               9 / 22
+  other random numbers               9 / 22
+  other random numbers               9 / 23
+  the act may also become rarer      11 / 22
+  cases in runs of four              4 / 7
+  usual chance alike on all dates    11 / 24
+  only the 27 tests with five or more dates that hold both kinds: 9 / 20
+  asked for 50% instead of 80%:     24 / 32
+  asked for 70% instead of 80%:     16 / 24
+  asked for 90% instead of 80%:     8 / 17
+  largest date holds, middle test, 53% of the cases
+  middle test: largest link still found in 80%: x9 / x4
+4. Dates needed, 10 cases a date, half with a call, 30 of 100 act without one: x15.30: 4, x7.71: 5, x3.91: 8

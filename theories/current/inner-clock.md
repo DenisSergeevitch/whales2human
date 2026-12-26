@@ -69,3 +69,5 @@ Careless marks work against our result, since a misplaced click makes one gap lo
 ## Limits
 
 Call types come from the catalogues, and some types are defined by their gaps. Groups with fewer than 8 calls were left out, which removes most Mediterranean dates. Dates count as independent although some whales recur. A last gap that varies for its own reasons and one that is marked less precisely look the same here. The catalogues have served other questions here. This describes how calls are built and says nothing about listeners.
+
+*Note of 25 December 2026 from [T-2793](../../experiments/one-day-two-names/README.md), [#2793](https://github.com/DenisSergeevitch/whales2human/pull/2793).* In [the output on rival explanations](../../experiments/inner-clock/results/rivals.txt) the lines "S19A tag wearers" count three recording days twice. With one name for each day, one whale at a time gives D +0.130 (+0.041 to +0.219) on 13 dates in place of +0.099 on 16. This page does not use those lines, and they lean further its way.

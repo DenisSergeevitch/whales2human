@@ -1,0 +1,48 @@
+T-548. Sessions: 11 of the pairs that answer, 21 of the others. 10 a set
+  answer                 sets   60  notices 100.0%  says yes 100.0%  more than chance in 100% of these  no answer   0%  middle size 4.82
+  answer, half of calls  sets   60  notices 98.3%  says yes 96.7%  more than chance in 100% of these  no answer   0%  middle size 2.65
+  answer, one moved      sets   60  notices  5.0%  says yes  8.3%  more than chance in 100% of these  no answer   0%  middle size 1.05
+  others                 sets   60  notices 13.3%  says yes  0.0%  more than chance in  12% of these  no answer   0%  middle size 0.84
+  others, half of calls  sets   60  notices  8.3%  says yes  0.0%  more than chance in  40% of these  no answer   0%  middle size 0.76
+chosen on the first half: B3-C3 B3-C4 B4-C3 B4-C4
+  chosen, 7 sessions     sets    1  notices 100.0%  says yes 100.0%  more than chance in 100% of these  no answer   0%  middle size 2.75
+  the rest, 12 sessions  sets    1  notices  0.0%  says yes  0.0%  more than chance in nan% of these  no answer   0%  middle size 0.95
+chosen on the second half: B2-C3 B3-C3 B3-C4 B4-C3 B4-C4
+  chosen, 10 sessions    sets    1  notices 100.0%  says yes 100.0%  more than chance in 100% of these  no answer   0%  middle size 2.77
+  the rest, 13 sessions  sets    1  notices  0.0%  says yes  0.0%  more than chance in nan% of these  no answer   0%  middle size 0.59
+T-2381. Sessions: 11 of the pairs that answer, 21 of the others. 10 a set
+  answer                 sets  100  notices 100.0%  says yes 100.0%  more than chance in 100% of these  no answer   0%  middle size 1.00
+  answer, half of calls  sets  100  notices 75.0%  says yes 51.0%  more than chance in 100% of these  no answer   0%  middle size 0.50
+  answer, one moved      sets  100  notices  0.0%  says yes  0.0%  more than chance in nan% of these  no answer   0%  middle size 0.10
+  others                 sets  100  notices  0.0%  says yes  0.0%  more than chance in nan% of these  no answer   0%  middle size 0.10
+  others, half of calls  sets  100  notices  0.0%  says yes  0.0%  more than chance in nan% of these  no answer   0%  middle size 0.00
+chosen on the first half: B3-C3 B3-C4 B4-C3 B4-C4
+  chosen, 7 sessions     sets    1  notices 100.0%  says yes 100.0%  more than chance in 100% of these  no answer   0%  middle size 0.71
+  the rest, 12 sessions  sets    1  notices  0.0%  says yes  0.0%  more than chance in nan% of these  no answer   0%  middle size 0.08
+chosen on the second half: B2-C3 B3-C3 B3-C4 B4-C3 B4-C4
+  chosen, 10 sessions    sets    1  notices 100.0%  says yes 100.0%  more than chance in 100% of these  no answer   0%  middle size 1.00
+  the rest, 13 sessions  sets    1  notices  0.0%  says yes  0.0%  more than chance in nan% of these  no answer   0%  middle size 0.08
+T-2381 whole. Sessions: 11 of the pairs that answer, 21 of the others. 10 a set
+  answer                 sets  100  notices 100.0%  says yes 100.0%  more than chance in 100% of these  no answer   0%  middle size 1.00
+  answer, half of calls  sets  100  notices 97.0%  says yes 95.0%  more than chance in 100% of these  no answer   0%  middle size 0.60
+  answer, one moved      sets  100  notices 91.0%  says yes 71.0%  more than chance in 100% of these  no answer   0%  middle size 0.50
+  others                 sets  100  notices 21.0%  says yes  8.0%  more than chance in 100% of these  no answer   0%  middle size 0.30
+  others, half of calls  sets  100  notices  5.0%  says yes  0.0%  more than chance in 100% of these  no answer   0%  middle size 0.10
+chosen on the first half: B3-C3 B3-C4 B4-C3 B4-C4
+  chosen, 7 sessions     sets    1  notices 100.0%  says yes 100.0%  more than chance in 100% of these  no answer   0%  middle size 0.71
+  the rest, 12 sessions  sets    1  notices 100.0%  says yes  0.0%  more than chance in 100% of these  no answer   0%  middle size 0.33
+chosen on the second half: B2-C3 B3-C3 B3-C4 B4-C3 B4-C4
+  chosen, 10 sessions    sets    1  notices 100.0%  says yes 100.0%  more than chance in 100% of these  no answer   0%  middle size 1.00
+  the rest, 13 sessions  sets    1  notices  0.0%  says yes  0.0%  more than chance in nan% of these  no answer   0%  middle size 0.00
+T-1027. Sessions: 11 of the pairs that answer, 21 of the others. 10 a set
+  answer                 sets  100  notices 100.0%  says yes 100.0%  more than chance in 100% of these  no answer   0%  middle size 35.35  close starts seen 100.0%
+  answer, half of calls  sets  100  notices 98.0%  says yes 98.0%  more than chance in 100% of these  no answer   0%  middle size 12.72  close starts seen 100.0%
+  answer, one moved      sets  100  notices 34.0%  says yes  0.0%  more than chance in 100% of these  no answer   0%  middle size 0.97  close starts seen 0.0%
+  others                 sets  100  notices  4.0%  says yes  0.0%  more than chance in 100% of these  no answer   0%  middle size -0.15  close starts seen 0.0%
+  others, half of calls  sets  100  notices 13.0%  says yes  0.0%  more than chance in 100% of these  no answer   0%  middle size -0.13  close starts seen 1.0%
+chosen on the first half: B3-C3 B3-C4 B4-C3 B4-C4
+  chosen, 7 sessions     sets    1  notices 100.0%  says yes 100.0%  more than chance in 100% of these  no answer   0%  middle size 19.47  close starts seen 100.0%
+  the rest, 12 sessions  sets    1  notices  0.0%  says yes  0.0%  more than chance in nan% of these  no answer   0%  middle size -0.56  close starts seen 0.0%
+chosen on the second half: B2-C3 B3-C3 B3-C4 B4-C3 B4-C4
+  chosen, 10 sessions    sets    1  notices 100.0%  says yes 100.0%  more than chance in 100% of these  no answer   0%  middle size 40.32  close starts seen 100.0%
+  the rest, 13 sessions  sets    1  notices  0.0%  says yes  0.0%  more than chance in nan% of these  no answer   0%  middle size 0.20  close starts seen 0.0%
