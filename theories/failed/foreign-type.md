@@ -53,6 +53,10 @@ Group bootstrap of (M − E)/N: −0.016 (95% −0.034 to +0.029). Without `sw06
 
 **The single adoption** is on 10 April 2015 (`sw100b`, t = 10,056.67 s). A non-wearer `1+1+3` came when `1+1+3` was not among the wearer's last five types, and the wearer's next coda was `1+1+3`. The full list of 75 cases is in the [output](../../experiments/listener-foreign-type/results.txt). 39 of them are on one tag, `sw061b`, on 2 March 2015.
 
+## Independent recount
+
+[check.py](../../experiments/listener-foreign-type/check.py) was written by a separate agent from the plan text alone, without seeing `score.py` or any output. Its [output](../../experiments/listener-foreign-type/check.txt) matches every stage count, N = 75 on 11 dates, M = 1, E = 2.176, p = 0.9429, the per-date table, the placebo (53, 3, 2.976, p = 0.6323) and the verdict. It omits the bootstrap and S2–S5, and does not check the SHA-256. It reads the same table, so it checks the arithmetic, not the data.
+
 ## Rules settled while coding
 
 Both were settled before the first run but were not committed as a dated note before it, so they are named here.
