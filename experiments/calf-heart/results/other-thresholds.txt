@@ -1,0 +1,64 @@
+mn239a   as planned          4 of  11 windows, dealt 0.1, 20.6 a minute, spread 0.172: yes
+mn239a   stiller .9          0 of   6 windows, dealt 0.1, nan a minute, spread nan: cannot vote
+mn239a   less still 1.6      3 of  19 windows, dealt 0.2, 19.0 a minute, spread 0.098: no
+mn239a   peak .25            6 of  11 windows, dealt 0.5, 22.6 a minute, spread 0.16: yes
+mn239a   peak .40            2 of  11 windows, dealt 0.0, 20.9 a minute, spread 0.094: no
+mn239a   20 s                9 of  32 windows, dealt 1.9, 22.5 a minute, spread 0.048: yes
+mn239a   40 s                1 of   8 windows, dealt 0.0, 23.8 a minute, spread 0.0: cannot vote
+mn239a   deeper 40 counts    0 of   1 windows, dealt 0.0, nan a minute, spread nan: cannot vote
+mn239b   as planned          0 of  21 windows, dealt 0.1, nan a minute, spread nan: no
+mn239b   stiller .9          0 of  18 windows, dealt 0.0, nan a minute, spread nan: no
+mn239b   less still 1.6      0 of  23 windows, dealt 0.1, nan a minute, spread nan: no
+mn239b   peak .25            0 of  21 windows, dealt 0.3, nan a minute, spread nan: no
+mn239b   peak .40            0 of  21 windows, dealt 0.0, nan a minute, spread nan: no
+mn239b   20 s                1 of  32 windows, dealt 0.6, 39.3 a minute, spread 0.0: no
+mn239b   40 s                0 of  15 windows, dealt 0.0, nan a minute, spread nan: no
+mn239b   deeper 40 counts    0 of  19 windows, dealt 0.0, nan a minute, spread nan: no
+mn241a   as planned          6 of  19 windows, dealt 0.2, 24.4 a minute, spread 0.093: yes
+mn241a   stiller .9          4 of  15 windows, dealt 0.1, 23.9 a minute, spread 0.054: yes
+mn241a   less still 1.6      3 of  24 windows, dealt 0.2, 24.9 a minute, spread 0.111: no
+mn241a   peak .25            6 of  19 windows, dealt 0.7, 24.4 a minute, spread 0.093: yes
+mn241a   peak .40            2 of  19 windows, dealt 0.0, 24.4 a minute, spread 0.006: no
+mn241a   20 s                9 of  35 windows, dealt 1.7, 24.5 a minute, spread 0.066: yes
+mn241a   40 s                2 of  12 windows, dealt 0.1, 23.6 a minute, spread 0.037: no
+mn241a   deeper 40 counts    0 of   0 windows, dealt 0.0, nan a minute, spread nan: cannot vote
+mn242a   as planned          3 of  11 windows, dealt 0.2, 24.5 a minute, spread 0.101: yes
+mn242a   stiller .9          4 of   8 windows, dealt 0.2, 20.9 a minute, spread 0.107: cannot vote
+mn242a   less still 1.6      5 of  15 windows, dealt 0.3, 23.9 a minute, spread 0.196: yes
+mn242a   peak .25            4 of  11 windows, dealt 0.5, 22.3 a minute, spread 0.186: yes
+mn242a   peak .40            1 of  11 windows, dealt 0.0, 20.5 a minute, spread 0.0: no
+mn242a   20 s                6 of  20 windows, dealt 1.2, 21.6 a minute, spread 0.138: yes
+mn242a   40 s                1 of   6 windows, dealt 0.0, 20.1 a minute, spread 0.0: cannot vote
+mn242a   deeper 40 counts    3 of   9 windows, dealt 0.2, 21.7 a minute, spread 0.092: cannot vote
+mn243a   as planned         25 of  36 windows, dealt 1.1, 26.0 a minute, spread 0.13: yes
+mn243a   stiller .9         15 of  20 windows, dealt 0.6, 25.1 a minute, spread 0.115: yes
+mn243a   less still 1.6     32 of  50 windows, dealt 1.4, 25.6 a minute, spread 0.141: yes
+mn243a   peak .25           29 of  36 windows, dealt 3.3, 25.3 a minute, spread 0.144: yes
+mn243a   peak .40           16 of  36 windows, dealt 0.1, 26.6 a minute, spread 0.14: yes
+mn243a   20 s               47 of  68 windows, dealt 7.2, 25.8 a minute, spread 0.16: yes
+mn243a   40 s               17 of  23 windows, dealt 0.2, 25.1 a minute, spread 0.137: yes
+mn243a   deeper 40 counts   27 of  33 windows, dealt 1.1, 25.4 a minute, spread 0.123: yes
+mn246b   as planned          8 of  29 windows, dealt 0.9, 34.8 a minute, spread 0.074: yes
+mn246b   stiller .9          6 of  22 windows, dealt 0.7, 35.3 a minute, spread 0.047: yes
+mn246b   less still 1.6     10 of  46 windows, dealt 1.0, 34.5 a minute, spread 0.05: no
+mn246b   peak .25           12 of  29 windows, dealt 2.2, 34.8 a minute, spread 0.073: yes
+mn246b   peak .40            5 of  29 windows, dealt 0.1, 34.4 a minute, spread 0.061: no
+mn246b   20 s               20 of  67 windows, dealt 3.8, 34.2 a minute, spread 0.097: yes
+mn246b   40 s                7 of  19 windows, dealt 0.2, 34.6 a minute, spread 0.054: yes
+mn246b   deeper 40 counts    4 of  18 windows, dealt 0.4, 35.2 a minute, spread 0.057: no
+mn247a   as planned         61 of  69 windows, dealt 4.9, 27.6 a minute, spread 0.057: yes
+mn247a   stiller .9         39 of  43 windows, dealt 3.8, 27.3 a minute, spread 0.046: yes
+mn247a   less still 1.6     82 of  95 windows, dealt 6.1, 27.6 a minute, spread 0.071: yes
+mn247a   peak .25           63 of  69 windows, dealt 11.0, 27.6 a minute, spread 0.061: yes
+mn247a   peak .40           56 of  69 windows, dealt 0.7, 27.5 a minute, spread 0.05: yes
+mn247a   20 s              102 of 120 windows, dealt 22.5, 27.6 a minute, spread 0.066: yes
+mn247a   40 s               39 of  43 windows, dealt 1.3, 27.4 a minute, spread 0.049: yes
+mn247a   deeper 40 counts   57 of  64 windows, dealt 4.5, 27.4 a minute, spread 0.048: yes
+mn247b   as planned         18 of  47 windows, dealt 0.7, 21.8 a minute, spread 0.147: yes
+mn247b   stiller .9         17 of  39 windows, dealt 0.7, 21.6 a minute, spread 0.155: yes
+mn247b   less still 1.6     19 of  60 windows, dealt 1.1, 21.7 a minute, spread 0.173: yes
+mn247b   peak .25           22 of  47 windows, dealt 2.3, 22.0 a minute, spread 0.151: yes
+mn247b   peak .40           12 of  47 windows, dealt 0.0, 21.9 a minute, spread 0.172: yes
+mn247b   20 s               31 of  79 windows, dealt 4.3, 21.3 a minute, spread 0.196: yes
+mn247b   40 s               13 of  31 windows, dealt 0.1, 20.7 a minute, spread 0.083: yes
+mn247b   deeper 40 counts   12 of  33 windows, dealt 0.5, 19.5 a minute, spread 0.153: yes

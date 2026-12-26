@@ -1,0 +1,8 @@
+mn238a neighbours 13 differ by 5.6%, far ones 6.3%, shuffled p 0.2890 | rate against seconds since the surface: rho 0.09 p 0.643 n 31 | first minute 24.3, later 24.8
+mn239a neighbours 0 differ by -1.0%, far ones 13.2%, shuffled p 1.0000 | rate against seconds since the surface: rho -0.60 p 0.400 n 4 | first minute 22.4, later 19.1
+mn241a neighbours 4 differ by 12.9%, far ones 13.3%, shuffled p 0.6485 | rate against seconds since the surface: rho -0.14 p 0.787 n 6 | first minute 24.0, later 25.4
+mn242a neighbours 2 differ by 9.5%, far ones -1.0%, shuffled p 0.6755 | rate against seconds since the surface: rho -0.50 p 0.667 n 3 | first minute nan, later 24.5
+mn243a neighbours 10 differ by 8.4%, far ones 12.4%, shuffled p 0.0635 | rate against seconds since the surface: rho -0.32 p 0.122 n 24 | first minute 27.2, later 25.3
+mn246b neighbours 0 differ by -1.0%, far ones 6.6%, shuffled p 1.0000 | rate against seconds since the surface: rho -0.38 p 0.352 n 8 | first minute 34.8, later nan
+mn247a neighbours 34 differ by 3.7%, far ones 6.7%, shuffled p 0.0000 | rate against seconds since the surface: rho -0.25 p 0.057 n 59 | first minute 27.8, later 27.2
+mn247b neighbours 10 differ by 9.5%, far ones 22.3%, shuffled p 0.0065 | rate against seconds since the surface: rho -0.40 p 0.097 n 18 | first minute 23.3, later 20.4

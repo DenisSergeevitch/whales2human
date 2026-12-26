@@ -1,0 +1,10 @@
+mn238a windows 47 beating 26 dealt mean 0.91 most 4 period quartiles [2.4  2.45 2.54] a minute 24.5
+mn238b windows 50 beating 3 dealt mean 0.07 most 1 period quartiles [1.35 1.35 2.68] a minute 44.4
+mn239a windows 11 beating 3 dealt mean 0.11 most 2 period quartiles [2.85 3.1  3.12] a minute 19.4
+mn239b windows 21 beating 0 dealt mean 0.02 most 1 period quartiles  
+mn241a windows 19 beating 2 dealt mean 0.09 most 2 period quartiles [2.46 2.48 2.49] a minute 24.2
+mn242a windows 11 beating 3 dealt mean 0.24 most 2 period quartiles [2.62 2.8  2.9 ] a minute 21.4
+mn243a windows 35 beating 25 dealt mean 0.85 most 5 period quartiles [2.15 2.3  2.45] a minute 26.1
+mn246b windows 28 beating 7 dealt mean 0.75 most 4 period quartiles [1.62 1.7  1.75] a minute 35.3
+mn247a windows 69 beating 61 dealt mean 4.08 most 11 period quartiles [2.1  2.2  2.25] a minute 27.3
+mn247b windows 47 beating 15 dealt mean 0.49 most 3 period quartiles [2.52 2.75 3.02] a minute 21.8

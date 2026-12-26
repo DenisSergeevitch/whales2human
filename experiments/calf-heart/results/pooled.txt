@@ -1,0 +1,10 @@
+mn238a windows 48 mean curve peaks at 2.45 s (24.5 a minute), height 0.314; dealt: median 0.008 most 0.052; at half the period -0.343, at twice 0.202
+mn239a windows 11 mean curve peaks at 2.65 s (22.6 a minute), height 0.154; dealt: median 0.010 most 0.082; at half the period -0.128, at twice 0.022
+mn241a windows 19 mean curve peaks at 2.55 s (23.5 a minute), height 0.148; dealt: median 0.007 most 0.064; at half the period -0.075, at twice 0.066
+mn242a windows 11 mean curve peaks at 2.75 s (21.8 a minute), height 0.131; dealt: median -0.001 most 0.077; at half the period -0.130, at twice -0.011
+mn243a windows 36 mean curve peaks at 2.30 s (26.1 a minute), height 0.261; dealt: median 0.016 most 0.064; at half the period -0.239, at twice 0.095
+mn246b windows 29 mean curve peaks at 1.70 s (35.3 a minute), height 0.195; dealt: median 0.028 most 0.078; at half the period 0.046, at twice 0.075
+mn247a windows 69 mean curve peaks at 2.15 s (27.9 a minute), height 0.483; dealt: median 0.053 most 0.090; at half the period -0.430, at twice 0.348
+mn247b windows 47 mean curve peaks at 2.80 s (21.4 a minute), height 0.142; dealt: median -0.011 most 0.034; at half the period -0.146, at twice 0.035
+mn238b windows 44 mean curve peaks at 1.30 s (46.2 a minute), height 0.065; dealt: median 0.008 most 0.052; at half the period 0.157, at twice -0.065
+mn239b windows 21 mean curve peaks at 1.30 s (46.2 a minute), height 0.029; dealt: median 0.011 most 0.057; at half the period 0.114, at twice -0.036
