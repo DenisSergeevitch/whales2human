@@ -1,0 +1,107 @@
+Remote verified 391 original probabilities and decisions
+S04 verified 146 original probabilities and decisions
+Remote single support 97 Counter({10: 95, 9: 1, 7: 1}) eligible quantiles [ 1157. 14534. 41192.]
+all cases issued correct veto veto_correct 281 203 191 16 11
+actual1+6 cases issued correct veto veto_correct 29 13 11 11 11
+primary repeated peak occurrences 0
+subset n original_issue issue new lost original_isolate isolate original_issued_isolate issued_isolate
+primary 97 11.0 43.0 35.0 3.0 1.0 40.0 0.0 34.0 gain 0.350515
+all_positions 97 11.0 44.28571 37.42857 4.14286 1.57143 44.14286 0.14286 36.14286 gain 0.371134
+ten_strongest 95 11.0 43.0 35.0 3.0 1.0 40.0 0.0 34.0 gain 0.357895
+ten_uniform 95 11.0 56.8 51.2 5.4 1.0 55.4 0.0 52.4 gain 0.551579
+match_strongest 60 6.0 18.0 12.0 0.0 1.0 15.0 0.0 11.0 gain 0.183333
+match_level 60 6.0 17.0 14.0 3.0 1.0 16.0 0.0 12.0 gain 0.2
+first 24 3.0 11.0 8.0 0.0 1.0 9.0 0.0 8.0 gain 0.333333
+stem CETI22-027 1 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 gain 0.0
+stem CETI23-037 2 1.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 gain 0.0
+stem CETI23-038 2 0.0 1.0 1.0 0.0 0.0 1.0 0.0 1.0 gain 0.5
+stem CETI23-070 1 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 gain 0.0
+stem CETI23-086 2 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 gain 0.0
+stem CETI23-093b 1 0.0 1.0 1.0 0.0 0.0 1.0 0.0 1.0 gain 1.0
+stem CETI23-104 4 0.0 3.0 3.0 0.0 0.0 4.0 0.0 3.0 gain 0.75
+stem CETI23-109 2 2.0 1.0 0.0 1.0 0.0 0.0 0.0 0.0 gain 0.0
+stem CETI23-116 1 1.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 gain 0.0
+stem CETI23-163 2 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 gain 0.0
+stem CETI23-163b 2 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 gain 0.0
+stem CETI23-163c 1 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 gain 0.0
+stem CETI23-164 4 1.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 gain 0.0
+stem CETI23-181 1 1.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 gain 0.0
+stem CETI23-190 1 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 gain 0.0
+stem CETI23-203 4 0.0 2.0 2.0 0.0 0.0 2.0 0.0 2.0 gain 0.5
+stem CETI23-203b 1 0.0 1.0 1.0 0.0 1.0 1.0 0.0 1.0 gain 1.0
+stem CETI23-213 4 0.0 2.0 2.0 0.0 0.0 3.0 0.0 2.0 gain 0.5
+stem CETI23-222 23 2.0 15.0 14.0 1.0 0.0 15.0 0.0 14.0 gain 0.608696
+stem CETI23-223 29 3.0 9.0 7.0 1.0 0.0 7.0 0.0 6.0 gain 0.206897
+stem CETI23-224 4 0.0 3.0 3.0 0.0 0.0 3.0 0.0 3.0 gain 0.75
+stem CETI23-225 2 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 gain 0.0
+stem CETI23-232 2 0.0 1.0 1.0 0.0 0.0 2.0 0.0 1.0 gain 0.5
+stem CETI23-239 1 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 gain 0.0
+block 2022-07-09 1 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 gain 0.0
+omit 2022-07-09 96 11.0 43.0 35.0 3.0 1.0 40.0 0.0 34.0 gain 0.354167
+block 2023-03-01 1 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 gain 0.0
+omit 2023-03-01 96 11.0 43.0 35.0 3.0 1.0 39.0 0.0 34.0 gain 0.354167
+block 2023-03-02 2 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 gain 0.0
+omit 2023-03-02 95 11.0 43.0 35.0 3.0 1.0 40.0 0.0 34.0 gain 0.357895
+block 2023-03-03 4 0.0 3.0 3.0 0.0 0.0 4.0 0.0 3.0 gain 0.75
+omit 2023-03-03 93 11.0 40.0 32.0 3.0 1.0 36.0 0.0 31.0 gain 0.333333
+block 2023-03-04 3 3.0 2.0 0.0 1.0 0.0 0.0 0.0 0.0 gain 0.0
+omit 2023-03-04 94 8.0 41.0 35.0 2.0 1.0 40.0 0.0 34.0 gain 0.361702
+block 2023-03-13 2 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 gain 0.0
+omit 2023-03-13 95 11.0 43.0 35.0 3.0 1.0 40.0 0.0 34.0 gain 0.357895
+block 2023-03-15 2 0.0 1.0 1.0 0.0 0.0 2.0 0.0 1.0 gain 0.5
+omit 2023-03-15 95 11.0 42.0 34.0 3.0 1.0 38.0 0.0 33.0 gain 0.347368
+block CETI23-037 2 1.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 gain 0.0
+omit CETI23-037 95 10.0 42.0 35.0 3.0 1.0 40.0 0.0 34.0 gain 0.357895
+block CETI23-038 2 0.0 1.0 1.0 0.0 0.0 1.0 0.0 1.0 gain 0.5
+omit CETI23-038 95 11.0 42.0 34.0 3.0 1.0 39.0 0.0 33.0 gain 0.347368
+block CETI23-093 1 0.0 1.0 1.0 0.0 0.0 1.0 0.0 1.0 gain 1.0
+omit CETI23-093 96 11.0 42.0 34.0 3.0 1.0 39.0 0.0 33.0 gain 0.34375
+block CETI23-163 5 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 gain 0.0
+omit CETI23-163 92 11.0 43.0 35.0 3.0 1.0 40.0 0.0 34.0 gain 0.369565
+block CETI23-164 4 1.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 gain 0.0
+omit CETI23-164 93 10.0 42.0 35.0 3.0 1.0 40.0 0.0 34.0 gain 0.365591
+block CETI23-181 1 1.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 gain 0.0
+omit CETI23-181 96 10.0 42.0 35.0 3.0 1.0 40.0 0.0 34.0 gain 0.354167
+block CETI23-190 1 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 gain 0.0
+omit CETI23-190 96 11.0 43.0 35.0 3.0 1.0 40.0 0.0 34.0 gain 0.354167
+block CETI23-203 5 0.0 3.0 3.0 0.0 1.0 3.0 0.0 3.0 gain 0.6
+omit CETI23-203 92 11.0 40.0 32.0 3.0 0.0 37.0 0.0 31.0 gain 0.336957
+block CETI23-213 4 0.0 2.0 2.0 0.0 0.0 3.0 0.0 2.0 gain 0.5
+omit CETI23-213 93 11.0 41.0 33.0 3.0 1.0 37.0 0.0 32.0 gain 0.344086
+block CETI23-222 23 2.0 15.0 14.0 1.0 0.0 15.0 0.0 14.0 gain 0.608696
+omit CETI23-222 74 9.0 28.0 21.0 2.0 1.0 25.0 0.0 20.0 gain 0.27027
+block CETI23-223 29 3.0 9.0 7.0 1.0 0.0 7.0 0.0 6.0 gain 0.206897
+omit CETI23-223 68 8.0 34.0 28.0 2.0 1.0 33.0 0.0 28.0 gain 0.411765
+block CETI23-224 4 0.0 3.0 3.0 0.0 0.0 3.0 0.0 3.0 gain 0.75
+omit CETI23-224 93 11.0 40.0 32.0 3.0 1.0 37.0 0.0 31.0 gain 0.333333
+block CETI23-239 1 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 gain 0.0
+omit CETI23-239 96 11.0 43.0 35.0 3.0 1.0 40.0 0.0 34.0 gain 0.354167
+S04 single support 60 Counter({10: 52, 0: 3, 3: 2, 7: 1, 1: 1, 2: 1}) eligible quantiles [    0.  17792.5 25541. ]
+all cases issued correct veto veto_correct 83 57 57 12 12
+actual1+6 cases issued correct veto veto_correct 14 12 12 12 12
+primary repeated peak occurrences 0
+subset n original_issue issue new lost original_isolate isolate original_issued_isolate issued_isolate
+primary 57 2.0 41.0 41.0 2.0 0.0 42.0 0.0 40.0 gain 0.701754
+all_positions 57 2.0 42.14286 41.14286 1.0 2.14286 43.28571 0.14286 41.0 gain 0.716792
+ten_strongest 52 1.0 40.0 40.0 1.0 0.0 41.0 0.0 39.0 gain 0.75
+ten_uniform 52 1.0 39.5 39.3 0.8 0.0 43.7 0.0 39.3 gain 0.755769
+match_strongest 4 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 gain 0.0
+match_level 4 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 gain 0.0
+first 13 1.0 7.0 7.0 1.0 0.0 8.0 0.0 7.0 gain 0.538462
+stem sw140a_Coda_15 2 0.0 1.0 1.0 0.0 0.0 2.0 0.0 1.0 gain 0.5
+stem sw140a_Coda_16 1 0.0 1.0 1.0 0.0 0.0 1.0 0.0 1.0 gain 1.0
+stem sw140b_Coda_11 6 0.0 4.0 4.0 0.0 0.0 4.0 0.0 4.0 gain 0.666667
+stem sw140b_Coda_13 5 0.0 4.0 4.0 0.0 0.0 4.0 0.0 4.0 gain 0.8
+stem sw140b_Coda_25 4 0.0 3.0 3.0 0.0 0.0 3.0 0.0 3.0 gain 0.75
+stem sw140b_Coda_27 14 1.0 11.0 11.0 1.0 0.0 11.0 0.0 11.0 gain 0.785714
+stem sw140b_Coda_28 6 0.0 4.0 4.0 0.0 0.0 3.0 0.0 3.0 gain 0.5
+stem sw140b_Coda_30 4 0.0 4.0 4.0 0.0 0.0 4.0 0.0 4.0 gain 1.0
+stem sw140b_Coda_31 4 0.0 4.0 4.0 0.0 0.0 4.0 0.0 4.0 gain 1.0
+stem sw140b_Coda_36 7 0.0 4.0 4.0 0.0 0.0 4.0 0.0 4.0 gain 0.571429
+stem sw140b_Coda_38 2 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 gain 0.0
+stem sw143a_Coda_4 1 0.0 1.0 1.0 0.0 0.0 1.0 0.0 1.0 gain 1.0
+stem sw143a_Coda_7 1 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 gain 0.0
+block 2018-05-20 55 1.0 40.0 40.0 1.0 0.0 41.0 0.0 39.0 gain 0.709091
+omit 2018-05-20 2 1.0 1.0 1.0 1.0 0.0 1.0 0.0 1.0 gain 0.5
+block 2018-05-23 2 1.0 1.0 1.0 1.0 0.0 1.0 0.0 1.0 gain 0.5
+omit 2018-05-23 55 1.0 40.0 40.0 1.0 0.0 41.0 0.0 39.0 gain 0.709091
