@@ -53249,11 +53249,12 @@ Expect [73 development hunts (22 with an own descent coda) and 37 later hunts (1
 
 Post hoc, after review: the second program also recomputes the development bootstrap and the verdict ([output](caller-descent-hunt-length/recount-posthoc.txt)). The sensitivities come from `python3 -I experiments/caller-descent-hunt-length/posthoc.py "$PWD" "$D"` ([output](caller-descent-hunt-length/posthoc.txt)). Its table (d) counts dives only after the cuts of plan rule 3.
 
-Post hoc, 26 December, after a second review: all deep dives of the whole records, the 14 hunts that rule 3 removed, the score hunt by hunt, hunts outside the annotated span, the shuffle null and power ([output](caller-descent-hunt-length/posthoc2.txt)), and a separately written second program for the counts, coefficients and ΔMSE of the main rows ([output](caller-descent-hunt-length/recount2.txt)). Both take under a minute.
+Post hoc, 26 December, after a second review: all deep dives of the whole records, the 14 hunts that rule 3 removed, the score hunt by hunt, hunts outside the annotated span, the shuffle null and power ([output](caller-descent-hunt-length/posthoc2.txt)), and a separately written second program for the counts, coefficients and ΔMSE of the main rows ([output](caller-descent-hunt-length/recount2.txt)). A third script counts the date bootstrap out in full and takes one tag per date ([output](caller-descent-hunt-length/posthoc3.txt)). Each takes under a minute.
 
 ```sh
 python3 -I experiments/caller-descent-hunt-length/posthoc2.py "$PWD" "$D"
 python3 -I experiments/caller-descent-hunt-length/recount2.py "$PWD" "$D"
+python3 -I experiments/caller-descent-hunt-length/posthoc3.py "$PWD" "$D"
 ```
 
 ## T-2139 · A whale that has just called at the surface stays up
