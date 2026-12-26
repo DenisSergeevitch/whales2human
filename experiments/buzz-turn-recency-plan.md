@@ -106,3 +106,32 @@ After seeing several 259b starts 17 to 26 seconds before the extreme,
 also replace forecasts at every turn with any start in the full
 60-second window used in the control. Report this broader post hoc
 check alongside the original. Count remaining turns and A marks.
+
+## Event times after the plot analysis
+
+[PR #3271](https://github.com/DenisSergeevitch/whales2human/pull/3271)
+used one overview per tag and reported 141 and 116 repairs instead
+of 140 and 117. [PR #3375](https://github.com/DenisSergeevitch/whales2human/pull/3375)
+plans an archive audit. Here ask whether the forecast and its loss
+attribution depend on this choice. Same four dates and known results.
+
+Compare these additions to printed zeros on 244a and 255b only,
+leaving missing flags and all exclusions alone. Use (1) the detailed
+pages as before, (2) printed hours on pages 218 and 298, no depth
+adjustment, as a sensitivity inspired by #3271, and (3) all BUZZ
+starts on the same tag in S2648R experiment_clean.RData v1. Bin
+event UTC rounded to ms into the left-closed S160W minutes. Compare
+changed rows, track entry into both five-minute histories and refit
+the primary scores. Check the sign of later minus equal loss and
+the derivative at zero. Report differences even if they cancel.
+
+Then replace the proxy of nearby starts with B's actual annotated
+intervals. At the first furthest vertex of each primary turn check
+start <= extreme < start + duration for positive finite BUZZ durations.
+Use S2648R flags for fitting as above. Check also ±3 s timing error
+by requiring overlap at all possible times in that range, and by
+allowing any overlap. Report score remaining when those turns receive
+B-only losses, keeping the full denominator. Compare with 61 common
+integer shifts of the extreme from -30 to 30 s. These shifts describe
+local activity. No independent observations, outcome-conditioned
+predictors, inference of silence or new claims of reception.
