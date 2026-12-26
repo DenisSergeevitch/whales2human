@@ -1,0 +1,11 @@
+# T-1956 · S19A return-to-type beyond label disagreement?
+
+**Inconclusive.** In the frozen comparison, 80/2,654 unanimous three-coda windows returned to their first type (3.01%) versus a 10.87% mean under a joint paired-label shuffle. The deficit falls below the shuffle's central 95% range (9.75–12.05%). The shuffle breaks the order of ordinary repetitions along with returns, so it cannot isolate a return effect. The frozen decision rule also leaves an opposite-tail deficit inconclusive.
+
+The [post hoc control](../../experiments/return_type_labels/README.md#what-changes-when-transitions-are-kept) holds every directed transition and both endpoints fixed within each run. Across all 3,117 windows, observed return counts are 154 versus 145.46 expected for `guy_coda_type` and 158 versus 150.41 for `decision_tree_coda_type`. Both counts fall inside their respective descriptive path ranges. Unanimous windows give the same ABA outcome by definition. In discordant windows the labelers differed on 28/463 outcomes.
+
+[The review](https://github.com/DenisSergeevitch/whales2human/pull/1956#pullrequestreview-6488401442) identified probable cross-tag duplicates. A check keeping the largest tag by eligible row count per date retained 64/2,200 unanimous returns (2.91%) versus 11.52% under the original shuffle. The one-tag transition-preserving control likewise put counts inside its descriptive ranges. See the [report and replay](../../experiments/return_type_labels/README.md) for per-date counts and all recording summaries.
+
+The closest prior is [T02 · Return after switching](return-after-switch.md). Across seven shared dates, T02 observed 35/103 returns, with 54.35 expected by chain shuffle and 34.40 expected by paths preserving transitions. T-1956 covers 14 reused dates and all local roles, applies both labels, and counts every eligible triple. Further tests need new paired annotations, verified duplicate handling and a transition-preserving comparison set in advance.
+
+Data credit: Assayag, Gero, Paradise and Diamant, [S19A](../../SOURCES.md#s19a-retagged-deployment). [Frozen plan](../../experiments/return_type_labels/plan.md). Pinned table SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`. Derived summaries only.
