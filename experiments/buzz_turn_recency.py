@@ -85,6 +85,7 @@ def compare(data, tracks, label, details):
         for i, r in enumerate(out.itertuples()):
             print("row", r.pair, r.B, r.b_row, r.cue_row, r.y,
                   "".join(str(int(z)) for z in flags[i]), r.base, r.q, *scores[i])
+    return out, scores
 
 
 def run(path, pdf, details):

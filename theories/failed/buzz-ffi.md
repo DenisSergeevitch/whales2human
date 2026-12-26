@@ -482,3 +482,61 @@ and explicit permutations reproduced the losses. Finite differences
 checked the slope. These overlapping decisions still represent only
 four deployments. Seek fresh synchronized pairs with arrivals and
 pre-cue paths before testing a different order rule.
+
+### How much of the gain comes from turns near B's own buzz starts?
+
+After [the 2017 example](https://github.com/DenisSergeevitch/whales2human/pull/3358),
+we [checked](../../experiments/buzz-turn-recency-plan.md#attribution-check-after-the-2017-example)
+the already scored 2019 trials. The latest flag and the five-minute
+fraction both improved on B alone in aggregate. Could that entire
+advantage come from turns during B's own hunting?
+
+Use the [S300F](../../SOURCES.md#s300f-norwegian-depth-plots) circles
+on B's validated black-trace panels. Two readers agreed within .003 s
+on the horizontal centers of 1,114 circles on nine pages. That checks
+extraction only. True clock error and the spacing of depth vertices
+are much larger. All 33 extremes had 30 s of plot on both sides.
+The first furthest vertex can be slightly before the decision since
+the starting depth uses the last available vertex.
+
+Replace each forecast with B alone only on turns with a start in
+[−15, 15) seconds around that extreme. Keep the original denominators
+and all 783 nonturns. Positive values give log loss saved over B
+alone. This attributes past errors using later events. It cannot
+be run as a forecast.
+
+| Date group | Nearby / turns | Of nearby, A marked | Latest before → after | Fraction before → after |
+| --- | ---: | ---: | ---: | ---: |
+| 241 | 2/8 | 1 | −.001197 → −.002438 | −.004253 → −.003197 |
+| 244 | 8/9 | 1 | −.002184 → .001166 | −.001706 → .000076 |
+| 255 | 8/10 | 3 | .004124 → .003977 | .003590 → .003525 |
+| 259 | 1/6 | 1 | .008369 → .005203 | .011469 → .009121 |
+| Equal dates | 19/33 | 6 | .002278 → .001977 | .002275 → .002381 |
+
+Rotating starts within each centered minute by the same 0 to 59 s
+gave 15.97 coincidences on average. **24 of 60** rotations reached
+19 or more. Remaining savings averaged .001564 and .002031, with
+42 and 33 rotations respectively at or below the observed values.
+These are descriptive controls, including identity. The overlapping
+decisions do not yield 60 independent samples. Omitting one date
+from scoring left .000902 to .003449 for latest and .000135 to
+.004241 for fraction. Shifting the graph −3 and +3 s gave 22/34
+and 18/32 coincidences, leaving .002917 and .001765 for latest,
+.002822 and .002413 for fraction.
+
+**The narrow substitution did not erase either gain.** On 259b,
+row 16565 had a start 5.44 s before the extreme. Rows 16432, 16554
+and 16640 also had marked A minutes and profitable turn forecasts,
+but their nearest B starts were 19.98, 25.43 and 17.24 s earlier.
+In a post hoc check using the full [−30, 30) seconds, **28 of 33**
+turns had starts. Latest savings fell to .000425 and fraction to
+.001399. Only one of the five other turns had a marked A minute
+(244a row 5519). Without date 255 the wider latest comparison
+changes sign. Indeed, on 255 all ten turns were replaced and
+the .004395 saved by latest there comes entirely from nonturns.
+
+Thus positive aggregate savings can coexist with very little evidence
+about an individual turn outside B's own feeding activity. A plotted
+start says nothing about buzz duration. Neither a missing circle nor
+a start outside the chosen window establishes inactivity. Prey,
+shared dive phase and unmeasured travel time remain alternatives.

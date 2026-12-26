@@ -25060,6 +25060,7 @@ From the repository root in a Python 3.14.7 environment run
 ~~~sh
 python -m pip install numpy==2.5.5 pandas==3.1.2 xarray==2026.12.0 rdata==1.0.0 scipy==1.18.1 PyMuPDF==2.3 pillow==13.0.0 pypdf==7.4.2
 python -m experiments.buzz_turn_recency "$D/Supplementary_data.Rdata" "$D/plots.pdf" --rows
+python -m experiments.buzz_turn_overlap "$D/Supplementary_data.Rdata" "$D/plots.pdf"
 ~~~
 
 Expect 140 and 117 repairs, 816 filled-black0 cases, 33 turns
@@ -25071,6 +25072,18 @@ be .233823, .234474, .233449 and .233949 on the primary sample.
 Rows give date group, recipient, one-based B and A positions, turn,
 oldest-first flags, B log odds, expected cue probability and the
 same seven losses. Keep outputs local. No manual selection.
+
+The second command [attributes losses](../theories/failed/buzz-ffi.md#how-much-of-the-gain-comes-from-turns-near-bs-own-buzz-starts)
+on the repaired black trials. Turn lines give B, row, latest A flag,
+extreme time relative to decision, local start count, nearest signed
+lag, proximity indicator and savings for latest and fraction.
+Audit lines give shift, group, cases, turns, uncovered, nearby,
+nearby with A marked, mean rotated count, rotations at least as high,
+then pairs of savings before substitution, after, rotated mean and
+counts at or below observed remaining savings. Expect 19/33 nearby
+and .001977 and .002381 remaining at zero shift. Wide lines give
+shift, group, turns outside the wider window, how many had marked A
+and remaining savings. Expect 5, 1, .000425 and .001399.
 
 For the [within-dive control](../theories/failed/buzz-ffi.md#does-timing-matter-within-a-dive)
 run the following after the same downloads.
