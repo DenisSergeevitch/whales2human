@@ -120,6 +120,27 @@ The joint female and familiarity screen was already known to leave zero possible
 
 No reaction durations were scored for this audit. The playback table shows within-day order without calendar dates. The counts establish the coverage limit of these same trials. An exact comparison would need two identified callers crossed over two receiver sets, comparable playback context, and familiarity overlap favoring the other ally at each receiver. Recording identity and receiver behavior before playback would help interpret the contrast.
 
+## Does the visible-response contrast survive unknown responder identity?
+
+26 December 2026 · @SeiOkami with Codex · [#3215](https://github.com/DenisSergeevitch/whales2human/pull/3215) · [frozen plan](../../experiments/recheck-dolphin-individual-response/plan.md) · [replay](../../experiments/README.md#does-the-visible-response-contrast-survive-unknown-responder-identity).
+
+**Individual direction is unresolved on these 40 reused playbacks.** The selected animal's visible response was positive in 19 of 20 teammate playbacks and 15 of 20 other-ally playbacks, a difference of 20 percentage points. Twenty-six trials listed one focal male and 14 listed several. Copying the selected score to everyone in each roster gives a gap of **+28.33 points** when each of the 12 males with both kinds of opportunity has equal weight. They had 28 teammate and 35 other-ally opportunities. Only 24 of those 63 opportunity scores can be assigned individually under the main rules.
+
+A positive multi-male score places at least one positive response in the focal roster. A negative multi-male score places at least one negative there. The other males' scores are unknown. The one field-scored trial without video and the trial with other reacting males nearby enter the denominators with all focal responses unknown. Each male's scores are averaged separately in each class, then his two means are subtracted and the differences are averaged with equal male weights.
+
+| Opportunities and assumptions | Males with both kinds | Team / other opportunities | Selected score copied to every male (points) | Compatible individual gaps (points) |
+| --- | ---: | ---: | ---: | ---: |
+| Main rules | 12 | 28 / 35 | +28.33 | −32.78 to +58.89 |
+| Every male negative on a multi-male zero | 12 | 28 / 35 | +28.33 | −12.64 to +58.89 |
+| Attribution free on positive multi-male scores | 12 | 28 / 35 | +28.33 | −43.33 to +66.67 |
+| Single focal male, excluding the two coverage exceptions | 7 | 10 / 12 | +14.29 | +14.29 |
+| First playback of the day | 11 | 21 / 20 | +56.06 | −18.94 to +74.24 |
+| No pre-playback female annotation | 8 | 17 / 16 | 0.00 | −35.42 to +22.92 |
+
+The lower endpoint is attainable. One allocation gives equal-male rates of 54.86% for teammates and 87.64% for other allies while satisfying every main trial constraint. The upper endpoint is also attainable, with rates of 95.83% and 36.94%. Under the main opportunity weights, singleton rows contribute +13.06 to +19.31 points and multi-male rows contribute −45.83 to +39.58. Each leave-one-male and leave-one-alliance interval spans both directions. The seven-male singleton result describes a narrower set of opportunities.
+
+Codex verified the exact fractions by independently parsing the workbook and enumerating every allowable vector of responses within a trial. These are finite-table bounds, with no sampling inference. The workbook identifies the stimulus caller and intended focal roster, but lacks a responder identity and individual visibility record for group trials, a synchronized arrival clock and full pre-playback trajectories. The prior result on **duration of the selected reaction** addresses a different measure. The next decisive evidence is an identity and visibility timeline for each focal animal, including explicitly observed negatives and pre-playback behavior.
+
 ## What to keep
 
 - **An answer can sit in the length of the reaction.** A test that asks only whether a whale turned or called may miss it.

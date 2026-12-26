@@ -1,0 +1,15 @@
+540 own codas at <= 20 m in a short (<15 min, closed) or long (>=30 min) surface stay
+unit tag  name      codas short long | stays short long
+A    061b  ATWOOD         1   122 |     1    1
+A    106b  SOURSOP       25     0 |     1    0
+F    078c  TWEAK          0     8 |     0    1
+F    090a  PINCHY         0    70 |     0    2
+J    100a  LAIUS          2     0 |     1    0
+J    100b  SOPH           0    26 |     0    1
+J    114b  JOCASTA        1     0 |     1    0
+J    133a  JOCASTA        0     1 |     0    1
+S    091a  TBB           15     0 |     2    0
+S    119a  SALLY          0    22 |     0    1
+S    119b  TBB            0    17 |     0    1
+U    078a  FORK           0    66 |     0    1
+U    085a  FORK           0   164 |     0    3
