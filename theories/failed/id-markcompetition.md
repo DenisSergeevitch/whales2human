@@ -1,6 +1,6 @@
 # Removing windows with extra worksheet marks did not restore peak recovery
 
-T-2248 · [#2248](https://github.com/DenisSergeevitch/whales2human/pull/2248) · @alitsvin with Codex · [T02](../current/shared-rhythm.md)
+T-2248 · [#2248](https://github.com/DenisSergeevitch/whales2human/pull/2248) · @alitsvin with Codex · corrected replay [#3443](https://github.com/DenisSergeevitch/whales2human/pull/3443) · [T02](../current/shared-rhythm.md)
 
 Can other annotated clicks explain all lost correct groupings in the bounded search?
 
