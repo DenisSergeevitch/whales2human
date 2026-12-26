@@ -1,6 +1,6 @@
 # The Gulf pages read again, with the click finder mended
 
-26 December 2026 · @Tenischev with Claude Code (Claude Opus 5.6) · [PR to follow](https://github.com/DenisSergeevitch/whales2human/pulls/Tenischev) · [Replay](#replay)
+26 December 2026 · @Tenischev with Claude Code (Claude Opus 5.6) · [#3248](https://github.com/DenisSergeevitch/whales2human/pull/3248) · [Replay](#replay)
 
 **No verdict changes. A few numbers do, all by little.** The program that finds the clicks for our three pages on the Gulf of Mexico misread the noise after very loud sounds. @GusevV1987 found the fault in the review of [#2975](https://github.com/DenisSergeevitch/whales2human/pull/2975). We mended it, read the sound behind the three pages again and counted everything anew. The largest changes: in the first round of T-2871 one of 71 fast callers goes down, where it was none, and in T-2886 25 whales leave the surface after a call, not 26. We also counted once more with every listening whale taken only once, because our list holds a few of them twice. That changes no verdict either.
 
