@@ -77,34 +77,76 @@ def passing (fixZero : Bool) : List (Bool × Bool × Bool × Bool × Bool) :=
 
 theorem count : (passing false).length = 4 ∧ passing true = [] := by decide
 
-/-- The conditional 2 March oracle certificate uses a feasible point
-    and a supporting plane for each of eight surviving label patterns. -/
-theorem edgeCaps (c d e : Bool) :
-    0 < (edge c d e).bLo ∧ 500000*(edge c d e).ceiling < 6751*(edge c d e).bLo := by
-  cases c <;> cases d <;> cases e <;> simp only [edge] <;> grind
+def nanoCap (linked : Bool) : Rat := if linked then 467534 else 13501111
 
-theorem oracleUpper (c d e : Bool) (B G : Rat)
-    (hb : (edge c d e).bLo ≤ B) (hg : G ≤ (edge c d e).ceiling) :
-    G/B < 6751/500000 ∧ G/B < 1/50 := by
-  obtain ⟨pos, cap⟩ := edgeCaps c d e
-  have hp : 0 < B := by grind
-  have h : G/B < 6751/500000 := by
-    rw [Rat.div_lt_iff' hp]
-    have eq : (6751/500000 : Rat)*500000 = 6751 := Rat.div_mul_cancel (by decide)
-    have : 500000*(B*(6751/500000)) = B*6751 := by grind
+/-- All 16 coefficient boxes. This version uses no precomputed oracle value. -/
+theorem edgeCaps (linked c d e : Bool) :
+    let t := edge linked c d e
+    0 < t.bLo ∧ t.gHi < 0 ∧ 0 < t.kLo ∧ 0 < t.dLo ∧
+    1000000000*t.hHi*t.hHi < 4*t.dLo*t.bLo*nanoCap linked := by
+  cases linked <;> cases c <;> cases d <;> cases e <;>
+    simp only [edge, nanoCap, Bool.false_eq_true, if_false, if_true] <;> grind
+
+def box (t : Edge) (B g h D K : Rat) : Prop :=
+  t.bLo ≤ B ∧ g ≤ t.gHi ∧ h ≤ t.hHi ∧ t.dLo ≤ D ∧ t.kLo ≤ K
+
+/-- The conclusion holds even on the whole nonnegative quadrant.
+    For the triangle of forecasts the additional condition is x + z ≤ 1. -/
+theorem oracleUpper (linked c d e : Bool) (B g h C D K x z : Rat)
+    (bounds : box (edge linked c d e) B g h D K) (hc : 0 ≤ C) (hx : 0 ≤ x) (hz : 0 ≤ z) :
+    poly g h C D K x z / B < nanoCap linked / 1000000000 ∧
+    poly g h C D K x z / B < 1/50 := by
+  let t := edge linked c d e
+  obtain ⟨pb, ng, pk, pd, cap⟩ := edgeCaps linked c d e
+  obtain ⟨bb, bg, bh, bd, bk⟩ := bounds
+  have limit := dropHistory g h C D K x z t.hHi t.dLo
+    (by grind) bh hc bd (by grind) hx hz
+  have disc := discriminant _ _ _ _ pd limit
+  have pos : 0 < B := by grind
+  have rate : 0 < nanoCap linked ∧ nanoCap linked/1000000000 < 1/50 := by
+    cases linked <;> simp only [nanoCap, Bool.false_eq_true, if_false, if_true] <;> grind
+  have hbase := Rat.mul_le_mul_of_nonneg_left bb
+    (show 0 ≤ t.dLo*nanoCap linked from Rat.mul_nonneg (by grind) (by grind))
+  have result : poly g h C D K x z / B < nanoCap linked / 1000000000 := by
+    rw [Rat.div_lt_iff pos]
+    apply Rat.lt_of_mul_lt_mul_left (c := 4*t.dLo*1000000000) _ (by grind)
+    have eq : nanoCap linked/1000000000*1000000000 = nanoCap linked :=
+      Rat.div_mul_cancel (by decide)
+    have move : 4*t.dLo*1000000000*(nanoCap linked/1000000000*B) =
+        4*t.dLo*nanoCap linked*B := by grind
     grind
-  have step : (6751/500000 : Rat) < 1/50 := by grind
   grind
 
-theorem oracleLower (B G : Rat) (pos : 0 < B)
-    (hb : B ≤ (edge false false false).bHi)
-    (hg : (edge false false false).attainable ≤ G) :
-    13501/1000000 < G/B := by
-  have cert : 13501*(edge false false false).bHi <
-      1000000*(edge false false false).attainable := by simp only [edge]; grind
+theorem feasiblePoint (linked : Bool) :
+    let t := edge linked false false false
+    0 ≤ t.probe ∧ t.probe ≤ 1000000 ∧
+    1000*(nanoCap linked-1)*t.bHi < t.probe*(1000000*t.hLo - t.probe*t.dHi) := by
+  cases linked <;> simp only [edge, nanoCap, Bool.false_eq_true, if_false, if_true] <;> grind
+
+/-- A feasible forecast certifies the matching lower bound for the maximum. -/
+theorem oracleLower (linked : Bool) (B g h C D K : Rat) (pos : 0 < B)
+    (hb : B ≤ (edge linked false false false).bHi)
+    (hh : (edge linked false false false).hLo ≤ h)
+    (hd : D ≤ (edge linked false false false).dHi) :
+    ∃ z : Rat, 0 ≤ z ∧ z ≤ 1 ∧
+      (nanoCap linked-1) / 1000000000 < poly g h C D K 0 z / B := by
+  let t := edge linked false false false
+  let z := t.probe/1000000
+  have eq : z*1000000 = t.probe := Rat.div_mul_cancel (by decide)
+  obtain ⟨n, u, cert⟩ := feasiblePoint linked
+  have hz : 0 ≤ z := by grind
+  refine ⟨z, hz, by grind, ?_⟩
   rw [Rat.lt_div_iff pos]
-  have eq : (13501/1000000 : Rat)*1000000 = 13501 := Rat.div_mul_cancel (by decide)
-  have : 1000000*(13501/1000000*B) = 13501*B := by grind
+  have rate : 0 ≤ nanoCap linked - 1 := by
+    cases linked <;> simp only [nanoCap, Bool.false_eq_true, if_false, if_true] <;> grind
+  have := Rat.mul_le_mul_of_nonneg_left hb rate
+  have := Rat.mul_le_mul_of_nonneg_right hh hz
+  have := Rat.mul_le_mul_of_nonneg_right hd (square z)
+  have eq2 : (nanoCap linked-1)/1000000000*1000000000 = nanoCap linked-1 :=
+    Rat.div_mul_cancel (by decide)
+  have mv : t.probe*(1000000*t.hLo - t.probe*t.dHi) =
+      1000000000000*(z*t.hLo - z*z*t.dHi) := by grind
+  unfold poly
   grind
 
 end Opener

@@ -162,11 +162,18 @@ def finite_rows(tables):
 
 
 def oracle_rows(table):
-    """Outward nano-Brier bounds. Two free labels disappear with 2 March."""
-    cert = edge_bound(table[HUGE])
-    require(len(cert) == 32 and cert == 4 * cert[:8], "Projection onto three remaining bits")
-    return [[bound(b, 10**9, True), bound(b, 10**9, False),
-             bound(lo, 10**9, True), bound(hi, 10**9, False)] for b, lo, hi in cert[:8]]
+    """Pico-Brier coefficient boxes, independent of the supporting-plane solver."""
+    t = table[HUGE]
+    low = lambda x: bound(x - 4*ERR, 10**12, True)
+    high = lambda x: bound(x + 4*ERR, 10**12, False)
+    rows = []
+    for i in range(32):
+        b, g, h, d, k = (t[key][i] for key in ("rate", "g", "h", "d", "k"))
+        probe = max(0, min(10**6, round(10**6*h/(2*d))))
+        rows.append([low(b), high(b), high(g), low(h), max(0, high(h)),
+                     low(k), low(d), high(d), probe])
+    require(rows == 4*rows[:8], "Projection onto three remaining bits")
+    return rows[:8]
 
 
 def build(data, panels, steps):
@@ -203,7 +210,7 @@ def build(data, panels, steps):
         require(0 < lo <= hi < F(1, 50) and hi-lo < F(1, 10**10), "Oracle bracket")
         check[name]["oracle_nano_relative"] = [bound(lo, 10**9, True), bound(hi, 10**9, False)]
     return {"integer_operator_solves": 2*len(engine.cache), "tables": check,
-            "certificate": finite_rows([normal, linked]), "oracle": oracle_rows(normal)}
+            "certificate": finite_rows([normal, linked]), "oracle": oracle_rows(normal) + oracle_rows(linked)}
 
 
 def lean_table(result):
@@ -224,10 +231,12 @@ def lean_table(result):
         "def cell : Bool → Bool → Bool → Bool → Bool → Cell",
         *rows(result["certificate"], 5), "",
         "structure Edge where", "  bLo : Rat", "  bHi : Rat",
-        "  attainable : Rat", "  ceiling : Rat", "",
-        "/-- Nano-Brier. Without 2 March only the last three bits can matter. -/",
-        "def edge : Bool → Bool → Bool → Edge",
-        *rows(result["oracle"], 3), "",
+        "  gHi : Rat", "  hLo : Rat", "  hHi : Rat", "  kLo : Rat",
+        "  dLo : Rat", "  dHi : Rat", "  probe : Rat", "",
+        "/-- Pico-Brier. Linked fold flag and three surviving bits without 2 March.",
+        "    The probe is in millionths. hHi is clipped upwards to at least zero. -/",
+        "def edge : Bool → Bool → Bool → Bool → Edge",
+        *rows(result["oracle"], 4), "",
         "end Opener", "",
     ]
     return "\n".join(lines)

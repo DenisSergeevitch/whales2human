@@ -37,6 +37,12 @@ example : ∀ (rs : List Direction) (x z : Rat), 0 ≤ x → 0 ≤ z → 0 < x+z
 example : ∀ (ps : List Rat) (m y : Rat), (ps.map (fun p => p-m)).sum = 0 →
   (ps.map (fun p => loss p y)).sum =
     (ps.map (fun _ => loss m y)).sum + (ps.map (fun p => loss p m)).sum := Opener.donorLoss
+example : ∀ (rs : List Direction) (x z : Rat), total rs x z =
+  poly (dx rs 0 0) (dz rs 0 0) (rs.map uu).sum (rs.map vv).sum (rs.map uv).sum x z :=
+  Opener.expansion
+example : ∀ g h C D K x z H d : Rat, g ≤ 0 → h ≤ H → 0 ≤ C → d ≤ D → 0 ≤ K →
+  0 ≤ x → 0 ≤ z → poly g h C D K x z ≤ z*(H-d*z) := Opener.dropHistory
+example : ∀ v z H d : Rat, 0 < d → v ≤ z*(H-d*z) → 4*d*v ≤ H*H := Opener.discriminant
 example : ∀ a b c d e : Bool,
   (if d then (cell a b c d e).twoHigh < -1 else 1 < (cell a b c d e).twoLow) ∧
   (if b && !e then 1 < (cell a b c d e).sixLow else (cell a b c d e).sixHigh < -1) ∧
@@ -49,13 +55,19 @@ example : ∀ (a b c d e : Bool) (p : Panel) (eps : Rat), 0 ≤ eps → eps ≤ 
 example : ∀ A B C D E : Bool, decides A B C D E ↔ B = true ∧ D = true ∧ E = true :=
   Opener.leastReview
 example : (passing false).length = 4 ∧ passing true = [] := Opener.count
-example : ∀ c d e : Bool, 0 < (edge c d e).bLo ∧
-  500000*(edge c d e).ceiling < 6751*(edge c d e).bLo := Opener.edgeCaps
-example : ∀ (c d e : Bool) (B G : Rat), (edge c d e).bLo ≤ B →
-  G ≤ (edge c d e).ceiling → G/B < 6751/500000 ∧ G/B < 1/50 := Opener.oracleUpper
-example : ∀ B G : Rat, 0 < B → B ≤ (edge false false false).bHi →
-  (edge false false false).attainable ≤ G → 13501/1000000 < G/B := Opener.oracleLower
-
+example : ∀ linked c d e : Bool, let t := edge linked c d e
+  0 < t.bLo ∧ t.gHi < 0 ∧ 0 < t.kLo ∧ 0 < t.dLo ∧
+    1000000000*t.hHi*t.hHi < 4*t.dLo*t.bLo*nanoCap linked := Opener.edgeCaps
+example : ∀ (linked c d e : Bool) (B g h C D K x z : Rat), box (edge linked c d e) B g h D K →
+  0 ≤ C → 0 ≤ x → 0 ≤ z → poly g h C D K x z / B < nanoCap linked / 1000000000 ∧
+  poly g h C D K x z / B < 1/50 := Opener.oracleUpper
+example : ∀ linked : Bool, let t := edge linked false false false
+  0 ≤ t.probe ∧ t.probe ≤ 1000000 ∧
+  1000*(nanoCap linked-1)*t.bHi < t.probe*(1000000*t.hLo-t.probe*t.dHi) := Opener.feasiblePoint
+example : ∀ (linked : Bool) (B g h C D K : Rat), 0 < B → B ≤ (edge linked false false false).bHi →
+  (edge linked false false false).hLo ≤ h → D ≤ (edge linked false false false).dHi →
+  ∃ z : Rat, 0 ≤ z ∧ z ≤ 1 ∧ (nanoCap linked-1) / 1000000000 < poly g h C D K 0 z / B :=
+  Opener.oracleLower
 
 #print axioms Opener.relative
 #print axioms Opener.deletion
@@ -73,10 +85,14 @@ example : ∀ B G : Rat, 0 < B → B ≤ (edge false false false).bHi →
 #print axioms Opener.triangleCap
 #print axioms Opener.rateBest
 #print axioms Opener.donorLoss
+#print axioms Opener.expansion
+#print axioms Opener.dropHistory
+#print axioms Opener.discriminant
 #print axioms Opener.cells
 #print axioms Opener.pass
 #print axioms Opener.leastReview
 #print axioms Opener.count
 #print axioms Opener.edgeCaps
 #print axioms Opener.oracleUpper
+#print axioms Opener.feasiblePoint
 #print axioms Opener.oracleLower

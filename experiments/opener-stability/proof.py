@@ -9,8 +9,8 @@ from tempfile import TemporaryDirectory
 from study import HERE, require
 
 NAMES = ("relative deletion paired sharp reviews square rounding aggregate convexCost "
-         "obstruction tangent commonCap plane triangleCap rateBest donorLoss cells pass "
-         "leastReview count edgeCaps oracleUpper oracleLower").split()
+         "obstruction tangent commonCap plane triangleCap rateBest donorLoss expansion dropHistory discriminant cells pass "
+         "leastReview count edgeCaps oracleUpper feasiblePoint oracleLower").split()
 MODULES = ["Opener", "OpenerData", "OpenerCases", "CheckOpener"]
 
 

@@ -226,4 +226,42 @@ theorem donorLoss (ps : List Rat) (m y : Rat)
   rw [decomp ps, centered]
   grind
 
+def poly (g h C D K x z : Rat) := g*x + h*z - C*x*x - 2*K*x*z - D*z*z
+
+def uu (r : Direction) := 2*r.w*r.u*r.u
+def vv (r : Direction) := 2*r.w*r.v*r.v
+def uv (r : Direction) := 2*r.w*r.u*r.v
+
+/-- Exact link between the row-wise scoring rule and the five coefficients. -/
+theorem expansion (rs : List Direction) (x z : Rat) :
+    total rs x z = poly (dx rs 0 0) (dz rs 0 0) (rs.map uu).sum
+      (rs.map vv).sum (rs.map uv).sum x z := by
+  induction rs with
+  | nil => simp [total, dx, dz, poly] <;> grind
+  | cons r rs ih =>
+    unfold total dx dz poly at *
+    simp only [List.map_cons, List.sum_cons, ih]
+    unfold benefit gx gz disp uu vv uv
+    grind
+
+/-- If the history slope is nonpositive and the cross term nonnegative,
+    any nonnegative history weight can only reduce the improvement. -/
+theorem dropHistory (g h C D K x z H d : Rat) (hg : g ≤ 0) (hh : h ≤ H)
+    (hc : 0 ≤ C) (hd : d ≤ D) (hk : 0 ≤ K) (hx : 0 ≤ x) (hz : 0 ≤ z) :
+    poly g h C D K x z ≤ z*(H-d*z) := by
+  have := Rat.mul_nonneg (show 0 ≤ -g by grind) hx
+  have := Rat.mul_le_mul_of_nonneg_right hh hz
+  have := Rat.mul_nonneg hc (square x)
+  have := Rat.mul_nonneg hk (Rat.mul_nonneg hx hz)
+  have := Rat.mul_le_mul_of_nonneg_right hd (square z)
+  unfold poly
+  grind
+
+/-- Discriminant certificate. No division by a possibly tiny slope. -/
+theorem discriminant (value z H d : Rat) (hd : 0 < d) (hv : value ≤ z*(H-d*z)) :
+    4*d*value ≤ H*H := by
+  have := Rat.mul_le_mul_of_nonneg_left hv (show 0 ≤ d by grind)
+  have := square (H-2*d*z)
+  grind
+
 end Opener
