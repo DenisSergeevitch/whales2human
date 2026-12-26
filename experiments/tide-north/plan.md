@@ -41,7 +41,7 @@ Otherwise, or with fewer than two recorders: cannot tell. All recorders with a n
 
 ## What an answer is worth
 
-Made-up causes in our tracks with their drifts shuffled, each recorder with a north of its own, 1,000 tries for each line ([output](plant.txt)). The share is what we plant before the largest values are cut. @abarsegov found that the tide explains 1.6 to 2.1%.
+Made-up causes in our tracks with their drifts shuffled, each recorder with a north of its own, 1,000 tries for each line ([output](first-outputs.txt)). The share is what we plant before the largest values are cut. @abarsegov found that the tide explains 1.6 to 2.1%.
 
 | Cause | Same way | Opposite way | Cannot tell |
 | --- | ---: | ---: | ---: |
@@ -79,7 +79,7 @@ GPT-6.3 Astra attacked the [first version](https://github.com/lemonleks/whales2h
 
 ## Outcome
 
-Scored once on 26 December 2026 at 11:19 UTC, with this plan as it stood in [faa990e20](https://github.com/lemonleks/whales2human/blob/faa990e203/experiments/tide-north/plan.md). **The same way as the current:** mean -8 degrees (-34 to +18), `2023` +7, `2024` -24 ([output](score.txt), [north from ships](north.txt)). Both hear the world mirrored. `2022` had two usable ships only and did not count.
+Scored once on 26 December 2026 at 11:19 UTC, with this plan as it stood in [faa990e20](https://github.com/lemonleks/whales2human/blob/faa990e203/experiments/tide-north/plan.md). **The same way as the current:** mean -8 degrees (-34 to +18), `2023` +7, `2024` -24 ([output](first-outputs.txt), [north from ships](north.txt)). Both hear the world mirrored. `2022` had two usable ships only and did not count.
 
 ## Added after the score: a forecast for the third recorder
 
@@ -100,7 +100,7 @@ Heard and fitted on 26 December 2026 at 11:36 UTC, 15 minutes after [the commit 
 
 This fit holds the first dates too, as planned, with the two ships that had hinted at -152. On the 81 new dates alone nine other ships give -141 ± 1 (15 of 21 recordings). That check was not planned.
 
-All three together, which has no vote: mean -15 degrees (-38 to +10), by all conditions of the rule the same way as the current ([output](all-three.txt)).
+All three together, which has no vote: mean -15 degrees (-38 to +10), by all conditions of the rule the same way as the current ([output](first-outputs.txt)).
 
 ## Added after the score: the axes of the model
 
@@ -112,6 +112,6 @@ All three together, which has no vote: mean -15 degrees (-38 to +10), by all con
 | `2024` | -24 | +8 |
 | Mean | -8 (-34 to +18) | +24 (-3 to +50) |
 | Without the busiest weeks | -7 | +25 |
-| `2022`: north foretold | -168, 27 degrees off | -137, 5 degrees off |
+| `2022`: north from the whales, ships say -142 | -168, foretold, 27 degrees off | -136, worked out again after the ships were known, 5 degrees off |
 
 The answer by the rule is the same, and the forecast holds as before. All numbers further up are as first written. The [first outputs](first-outputs.txt) are kept.

@@ -4,7 +4,7 @@
 
 @abarsegov [had shown](gulf-course.md#what-a-tide-looks-like) that the directions from which sperm whales are heard at the Northeast Channel swing in step with the tide. The recorders have no compass, so nobody could say whether the whales go with the current or against it. Passing ships now tell where north is.
 
-**The swing fits whales that go with the current, not against it.** At the two recorders of the planned test it is +39 and +8 degrees away from the tidal current, +24 degrees on average (95% interval -3 to +50). For a third recorder we foretold north from its whales, and ships agree. These numbers [were corrected](#corrected-the-axes-of-the-model) on the day of the test. The answer stayed the same.
+**The swing fits whales that go with the current, not against it.** At the two recorders of the planned test it is +39 and +8 degrees away from the tidal current, +24 degrees on average (95% interval -3 to +50). For a third recorder we foretold north from its whales, and ships agreed within the 45 degrees that were allowed. The numbers [were corrected](#corrected-the-axes-of-the-model) on the day of the test. The answer stayed the same.
 
 Water that carries the whales would do this. So would whales that swim along with the tide. And a recorder sees only movement across its line of sight, not towards it or away from it.
 
@@ -28,16 +28,16 @@ Whales that are heard together and drift alike seem to keep company. Here the wa
 | Recorder, months with whales used | North by ships | North if the whales go with the current | Apart |
 | --- | ---: | ---: | ---: |
 | `2023`, February 2023 to January 2024 | 123° ± 2° | 162° (130 to 191) | +39° |
-| `2024`, April 2024 to April 2025 | -143° ± 1° | -135° (-175 to -92) | +8° |
+| `2024`, April 2024 to April 2025 | -143° ± 1° | -134° (-174 to -92) | +8° |
 | **Mean, the test** | | | **+24° (-3 to +50)** |
-| `2022`, February 2022 to February 2023, later | -142° ± 1° | -137° (-184 to -87) | +5° |
+| `2022`, February 2022 to February 2023, later | -142° ± 1° | -136° (-184 to -87) | +5° |
 
 *± is one standard error, brackets are 95% intervals. The last column was worked out before rounding.*
 
 - **All three recorders hear the world mirrored,** as the ships show: their bearings run anticlockwise. Our tables did not say so
 - **`2023` lies turned by about 95 degrees against the two others.** Each with its own north, the whales of all three come out within 34 degrees of each other
 - **At `2023` alone whales and current differ by more than chance,** by 7 to 68 degrees. A second model of the tide [fits better there](#after-the-score-no-vote)
-- **`2022` had too few ships for the test.** So we turned the question round. [Before we searched 81 more dates](https://github.com/lemonleks/whales2human/blob/9816d0f5c4/experiments/tide-north/plan.md) for ships, its whales had to say where north lies. We published -168, still with the wrong axes. All ships together gave the -142 of the table, 27 degrees off, and 45 were allowed. With the right axes the same whales say -137. The new dates alone give -141, from nine other ships ([output](../experiments/tide-north/north-2022.txt))
+- **`2022` had too few ships for the test.** So we turned the question round. [Before we searched 81 more dates](https://github.com/lemonleks/whales2human/blob/9816d0f5c4/experiments/tide-north/plan.md) for ships, its whales had to say where north lies. We published -168, still with the wrong axes. All ships together gave the -142 of the table, 27 degrees off, and 45 were allowed. Worked out again with the right axes, after the ships were known, the same whales say -136. The new dates alone give -141, from nine other ships ([output](../experiments/tide-north/north-2022.txt))
 - **That was not wholly blind.** Two ships of the first dates had hinted at -152, but only with a clock that is wrong by eight minutes. We had written this down with the forecast
 
 ## Corrected: the axes of the model
@@ -63,8 +63,8 @@ Before, it was +7 and -24, -8 degrees on average (-34 to +18), and -27 at `2022`
 [Program](../experiments/tide-north/after.py), [output](../experiments/tide-north/after.txt). All three recorders together: [+17 degrees](../experiments/tide-north/all-three.txt) (-6 to +42).
 
 - **A second model of the tide agrees.** It has a cell at the very place of the recorders. There the flow is strongest towards 308 degrees in midwater and 317 near the floor, in the model of the plan towards 302. The swing of the whales is strongest towards 294, 311 and 290. At `2023` its path is nearly that of the second model near the floor (likeness 0.98, with the model of the plan 0.78)
-- **The rocking we tried is too small to explain the swing.** We leaned each recorder by 10 degrees in the computer and let it rock by another 10 with the tide, with the measured height of every sound. In the direction of the current that makes 0.006 degrees a minute at most, against about 0.04 at the two recorders of the test. We did not measure how the recorders move
-- **Off the open coast there is no such swing.** At ten recorders further south, where one expects a weaker tide, 2.7% of the drift goes with the moon, and 3.0% would by chance. A swing as large as here would have been noticed in 89% of tries ([program](../experiments/tide-north/elsewhere.py), [output](../experiments/tide-north/elsewhere.txt)). At none of these ten and of the four in and before the Gulf do we see one with the sun's half day or with the day. So the method does not make swings out of nothing
+- **The rocking we tried is too small to explain the swing.** We leaned each recorder by 10 degrees in the computer and let it rock by another 10 with the tide, with the height that was measured for each minute, or the nearest ones where it is missing. In the direction of the current that makes 0.006 degrees a minute at most, against about 0.04 at the two recorders of the test. We did not measure how the recorders move
+- **Off the open coast we found no such swing.** At ten recorders further south, where one expects a weaker tide, 2.7% of the drift goes with the moon, and 3.0% would by chance. A swing as large as here would have been noticed in 89% of tries ([program](../experiments/tide-north/elsewhere.py), [output](../experiments/tide-north/elsewhere.txt)). At none of these ten and of the four in and before the Gulf do we see one with the sun's half day or with the day. So a swing as here is not what this method finds everywhere
 - **Which way round the curve runs is open:** clockwise at `2023`, as the current does, anticlockwise at the two others. The curves are so narrow that this says little
 
 ## What this does not say
