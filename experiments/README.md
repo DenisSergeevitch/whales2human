@@ -4373,6 +4373,8 @@ interpretation audit, not a held-out test or biological replication. See the
 
 [T-2646 · The results on S06 with every known error out at once](all-repairs/README.md)
 
+[T-3389 · Fixed-ray exceptions under acceleration](ray-curvature/README.md) · [Result](../theories/current/ray-curvature.md). At 0.5 ms and 5 m/s the speed bound needs 3 and 8 exceptions. Adding 2 m/s² and a 500 m range floor gives 3 and 10.
+
 [T-1459 · Calls through a day](session-trend/README.md)
 
 [T-1982 · Catalogue metadata vs coda-acoustic unit labels](../theories/failed/catalogue-unit-fingerprint.md) · [plan](dominica-unit-metadata-acoustic-plan.md) · [scorer](dominica-unit-metadata-acoustic.py) · [independent check](dominica-unit-metadata-acoustic-check.py) · [catalogue-order diagnostics](dominica-unit-metadata-diagnostics.py)
