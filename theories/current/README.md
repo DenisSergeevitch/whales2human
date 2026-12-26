@@ -794,7 +794,7 @@ The [T01 surface-run audit](../../experiments/recheck-surface-run-coda/README.md
 | [T-973 · Matched endings](matched-endings.md) | Opening separation beat matched endings in four comparisons and lost twice in the Caribbean. Test on new sample-level dates. |
 | [T-1121 · Earlier type frequency and later duration](coda-1121.md) | Find at least two more areas with repeated coverage of the same forms in multiple clans and classify without using duration. |
 | [T-1102 · Bursty background and peak detection](coda-1102.md) | Test a locally adaptive detector on independently dated clips with verified background labels, calibrating thresholds on separate recordings. |
-| [T-806 · Returning individual codes](coda-806.md) | Repeat on new dates from other units with independently checked attribution and types fixed in advance. |
+| [T-806 · Returning individual codes](coda-806.md) | Repeat on new dates from other units with independently checked attribution and types fixed in advance. The [IDcall rank audit](../../experiments/recheck-idcall-caller-rank/README.md) found that published file order matches the supplied codes at least as well as shape on these reused panels. |
 | [T-817 · Pair totals in a five-click coda](coda-817.md) | Compare these contrasts on new dates against a smooth tempo model measured on separate calls with independent timing. |
 | [T-773 · A budget of 16 clicks](ipibudget.md) | Test grid versus one random click per stratum on independent dates with known callers. |
 | [T-1120 · How does B leave a regular click train?](coda-1120.md) | Test verified arrivals on new pairs with more distinct switches into buzzing. |
