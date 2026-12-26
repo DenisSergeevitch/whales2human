@@ -23,7 +23,7 @@ Train on one group, evaluate on the other. Lower Brier score is better. D is [Ju
 | Motion, overlap and audio | .25038 | .30815 | .26397 |
 | Same with 80 ms exclusion | .24637 | .30090 | .25920 |
 
-At 0.5 the combined model missed all four turns and raised five false alarms. Rotating sound features within each group gave equal or smaller error in 37 of 51 other alignments. This is a stress test, not a significance level. Removing two cases with unclear predictors reversed the pooled difference (.27042 visual to .26905 combined). Scoring each rater separately also changed the sign between raters. There are too few encounter groups for a useful population interval.
+At 0.5 the combined model missed all four turns and raised five false alarms. Rotating sound features within each group gave equal or smaller error in 37 of 51 other alignments. This is a stress test, not a significance level. Removing two cases with unclear predictors reversed the pooled difference (.27042 visual to .26905 combined). As [@crimeacs noted](https://github.com/DenisSergeevitch/whales2human/pull/3401#issuecomment-8093948920), Dominica still worsened on that subset (.24614 to .24696), so it also failed the rule requiring improvement in both groups. Scoring each rater separately also changed the sign between raters. There are too few encounter groups for a useful population interval.
 
 ## Limits
 
