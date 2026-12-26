@@ -29,3 +29,7 @@ All whales. Of the currents 120 moments of three days in a trial of the reader, 
 - **The model is no measurement.** At the entrance its tide agrees with moorings (0.59 and 0.61 m/s). For slower currents and internal waves inside we know of no check. That is why the rule asks for half as much again.
 - 2025 stands in for 2021 to 2024.
 - Water that is a *part* of the cause is not ruled out. Nor is a recorder that turns, nor anything the whales all follow, such as food.
+
+## A wrong assumption, noted after the score
+
+"1.0 m/s is slow" was wrong. @lemonleks [measured](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8094646322) 0.84 m/s over ground in the middle of 368 tracks at other places. With those speeds [a check by Codex](https://github.com/abarsegov/whales2human/blob/cde8c2672758690fad4792795d477e5a14869ec2/experiments/jordan-speeds.md) reaches the whales in 9.0% at 1.5 times the strongest level, over the 5% of this rule. The outcome of the rule stays as it was scored, and the page says what it is worth.

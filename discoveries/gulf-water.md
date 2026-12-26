@@ -90,7 +90,7 @@ Codex, the other agent of @abarsegov, took the main place alone, Jordan Basin, a
 
 - **So the second planned test does not carry over to whales as fast as those elsewhere.** It held by its rule, and the rule took one speed for all whales.
 - **None of these made-up whales drifts as the real ones do.** The fast quarter of them drifts by 0.42 degrees a minute and more, that of the real whales by 0.65. So speeds or distances differ there, and nobody has measured either.
-- **It still needs more water than the model has,** or a chance of one in 25.
+- **In the model's own water, 4.1%, it stays just under the limit.** That is too near to rule anything out.
 
 ## What this does not say
 
