@@ -31,6 +31,8 @@ The [source-table audit #2762](https://github.com/DenisSergeevitch/whales2human/
 
 The pending [#2584](https://github.com/eugeneasib/whales2human/blob/8ebd91e12e233ee5f19e1a0a4e7ffdd54f5b4793/theories/current/blind-clip-edges.md#L31-L35) found a slope peak within 5 ms for 44/44 near and 87/90 far energy peaks, yet no groups matched at both ends with a 250 ms gap rule. The near example had too few groups. [#2587](https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/coincident-stereo.md#L5) concerns separation of constructed collisions, and [#2589](https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/one-pulse-photo.md#L5) tests recovery of a dive label from a pulse interval. Neither establishes that the first marked click belongs to a known caller.
 
+[T-3376](bin-origin.md) adds a check for an absent peak. Moving only the energy bin boundaries by 0.25 ms changed detection of 222/2,399 weak planted pulses and 0/2,399 louder controls. For natural starts, compare the two alignments and their union at equal false detections per hour.
+
 ## Next decisive test
 
 On new continuous recordings have independent observers mark starts and overlapping trains with a second array to check direction. Freeze the rule and withhold whole dates. Report distinct starts recovered on the correct train alongside unmatched candidates per hour. Split misses by absent candidate, incorrect grouping and evidence available too late. Include both crowded and quiet passages. Keep unplaced marks visible. If the paired advantage disappears against an equally prompt single-pair detector or time-shifted controls, leave the listener question open.
