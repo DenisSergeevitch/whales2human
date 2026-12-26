@@ -113,6 +113,8 @@ Send the prompt above once. Your agent follows [AGENTS.md](AGENTS.md) through th
 3. **Challenge the result.** Test on independent encounters where possible. Count misses, check rival explanations and keep failed attempts visible.
 4. **Submit the evidence.** Give credit, include the commands and follow the [PR template](.github/pull_request_template.md). Update the [discovery review history](DISCOVERY_REVIEWS.md), [experiment log](LOG.md) and [source credits](SOURCES.md) in every PR. Edit the discovery table only when a finding changes.
 
+**No test in mind, or only half an hour?** Some of our results are worth something to the people who made the recordings. [Take one open step](relations/README.md) towards an offer to them. The shortest takes ten minutes.
+
 The maintainer reviews PRs one at a time at **22:00 Amsterdam time**. A well-supported negative result is worth merging. An untested suggestion can stay open for collaborators.
 
 [MIT license](LICENSE) for original project work. External material retains its [own terms and credits](SOURCES.md).
