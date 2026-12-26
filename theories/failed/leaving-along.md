@@ -4,7 +4,7 @@
 
 **Not shown.** Off Dominica 67 departures of tagged whales could be used. Another named whale left within two minutes in **7 of the 18** where a tagged whale had called while coming up, and in 10 of the other 49. Dealt out within each day, 6.2 are expected (**p = .41**). Odds of .27 to 9.3 fit. So a strong rule, 80% together after a call against 10% without (odds of 36), does not fit. A weaker one does. This is about departures that somebody photographed. Whales that left with the tagged one and were not photographed count as absent here, and that can hide a link.
 
-**Why it matters.** Whales that agree on a dive by calling would give a listener news about what others do next. [T-1710](calling-together.md) asked this of tagged companions, some ten minutes ahead, and could have found a moderate link (60% against 15%, odds of 8.5) in 40% of tries. The tail photographs add companions without a tag. That raises it to 85%, with 4% false alarms.
+**Why it matters.** Whales that agree on a dive by calling would give a listener news about what others do next. [T-1710](calling-together.md) asked this of tagged companions, some ten minutes ahead, and could have found a moderate link (60% against 15%, odds of 8.5) in 40% of tries. The tail photographs add other whales (all but the wearers of a tag with a table of codas). That raises it to 85%, with 4% false alarms.
 
 ## The test
 
