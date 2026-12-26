@@ -67,20 +67,18 @@ angle or background.
 
 ## Replay
 
-Depends on the open #1600. Until it lands, the following commands
-require the pinned sibling checkout. The timing references still
-await independent verification against the source recordings.
+The timing references come from the merged [#1600](https://github.com/DenisSergeevitch/whales2human/pull/1600).
 
 Credit UNH and JASCO via [NOAA ADEON](https://doi.org/10.25921/0ysj-0c90)
-and the #1060, #1152, #1435 and #1600 analyses. Use the
-[pinned source and manifest](https://github.com/alitsvin/whales2human/tree/c14b613eaa10c27ad0e2dc7a7128647687c0b849/experiments)
-in ../research-id-twoarrays. Follow its id-twoarrays-replay.md for the
-original 40 files and caches, excluding the automatic-only additions.
+and the #1060, #1152, #1435 and #1600 analyses. Follow the
+[replay instructions](id-twoarrays-replay.md) for the original 40
+recordings in the [manifest](id-twoarrays.csv) and their caches,
+excluding the automatic-only additions.
 Use Python 3.11, NumPy 2.3.5, SciPy 1.17.1 and SoundFile. From this
 repository root run
 
 ```sh
-src=../research-id-twoarrays/experiments
+src=experiments
 python3 -IB experiments/id_crossvoice.py "$src" ../inputs
 python3 -IB experiments/id_crossvoice_extra.py "$src" ../inputs
 ```
@@ -159,9 +157,9 @@ This checks decisions conditional on the selected windows, timing
 links and feature extraction. It cannot verify those inputs.
 
 To regenerate from the recordings and caches in the full replay,
-use the same pinned sibling and environment.
+use the same environment from the repository root.
 
 ```sh
-python3 -IB experiments/id_crossvoice_export.py ../research-id-twoarrays/experiments ../inputs > ../inputs/crossvoice-windows.jsonl
+python3 -IB experiments/id_crossvoice_export.py experiments ../inputs > ../inputs/crossvoice-windows.jsonl
 cmp ../inputs/crossvoice-windows.jsonl experiments/id-crossvoice-windows.jsonl
 ```
