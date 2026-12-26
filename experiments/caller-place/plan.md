@@ -54,9 +54,17 @@ We put copies into the tables by calculation, as if every call of the open part 
 T-3198 will be scored once on 28 December 2026. It writes down every listener with its direction. **We will then split the listeners by their distance from the caller. This rule is public before the score and has no vote.**
 
 - **Distances** are in [near.csv](near.csv), made by the step `near` before the score, for every asked call and every hunting whale of T-2986 that has a depth and a range in the same recording and lies 6 degrees of bearing or more from the call. Of such a whale we take the mean bearing and the middle height, depth and range over its minutes with a place. The caller is taken as 20 m deep. The height of its call then gives its distance from the recorder. If nothing comes from there at this height, the distance is unknown. The distance between the two counts the difference in depth.
-- **A listener** of T-3198 is the whale of near.csv in the same recording whose direction is nearest to its own, if less than 6 degrees away. Without one, or with an unknown distance, it drops out. That is asked anew for each true and each moved moment.
-- **Near** is less than 2,000 m, the rest is far.
-- **Reported** for near and for far listeners, for the questions "silent" and "head": what is seen less the usual value under the same moves, and its interval, by rule 8 of T-3198. If whales answer calls, we expect more of it near the caller.
+- **A listener** of T-3198 is joined to near.csv by recorder, recording and `first` of the asked call, which stay those of the call when it is moved. Among these lines it is the whale whose direction (bearing and height) makes the smallest angle with its own, if that is less than 6 degrees, at equal angles the lower number. Without one, or with an unknown distance, it drops out. That is asked anew for the true moment and for each of the 999 moves.
+- **Near** is less than 2,000 m in the column `apart`, the rest is far.
+- **Reported** for near and for far listeners, each by themselves, for the questions "silent" and "head": what is seen less the usual value under the same moves, and its interval, by rule 8 of T-3198. An encounter without such listeners adds nothing. If whales answer calls, we expect more of it near the caller.
+
+## Run on 26 December 2026, 08:43 UTC
+
+Once, after this plan was public in [`4b21f7e765`](https://github.com/lemonleks/whales2human/commit/4b21f7e765d8b45139764f68624483347893040b) ([output](test.txt), [result](../../theories/current/caller-place.md)). Copies: **most of these rows were not made where the whales hunt.** Heights: **cannot tell.** So the answer to the question is not a yes. The rows of `BLE2018-508`: too few encounters, as said above ([output](early.txt)).
+
+**A mistake found after it:** [paths.py](paths.py) had no way of sound that rises above the whale and bends down to it. Hunting whales far away near the sea floor were placed too high, or not at all. It is in now, and with each place stands from which to which depth places fit nearly as well. No reading and no share of copies changed, nor did near.csv. In the part on deep callers above some numbers moved by a point (70% in place of 71% at 200 m, see [open.txt](open.txt)).
+
+**Said more exactly at the same time,** in the part on T-3198 above: how a listener is joined to near.csv. Nobody has looked at a listener.
 
 ## Changed before publication
 

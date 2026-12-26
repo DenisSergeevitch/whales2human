@@ -6,6 +6,8 @@
   python3 callers.py heights MINUTES LIST.csv                                  from how high rows and hunting clicks come in. MINUTES: experiments/whale-minutes/minutes
   python3 callers.py apart MINUTES LIST.csv RECORDER[,RECORDER]                how far the callers are from the hunting whales that have a place, if the callers are near the surface
   python3 callers.py score OUT.csv MINUTES LIST.csv                            the planned readings for a list that was searched by copies
+  python3 callers.py after OUT.csv CALLS_OUT.csv LIST.csv CALLS.csv MINUTES    after the score, no vote: rows, calls and hunting whales as loud as each other, and those that come from low
+  python3 callers.py tags S19A.csv                                             how deep tagged whales off Dominica were when they made their own codas
   python3 callers.py near MINUTES LIST.csv RECORDER[,RECORDER] OUT.csv         for the last part of the plan: how far each hunting whale with a place is from each caller of its recording
 
 CLICKS: a folder with the click tables of T-2986 (RECORDER.parquet) and blake-codas-clicks.parquet of T-3099, second release. No sound is needed."""
@@ -29,7 +31,7 @@ SHARE, LEAST = 0.6, 4  # of the clicks of a row must have the copy, and so many
 SAME_CLICK = 0.004  # s: a click of the table is a click of the row if it is so near
 FITS = 3  # a place counts if the three measured numbers miss it by less, see paths.place
 EIGHT, WINDOWS = 8, 6  # clicks in a row of a hunting whale, and how many such rows of each
-DEEP, LOW = [0, 60, 150, 300, 500, 868], 12  # m. Degrees: from lower hardly any sound comes in that was made near the surface
+DEEP, HUNT, LOW = [0, 60, 150, 300, 500, 868], 300, 12  # m, m. Degrees: from lower hardly any sound comes in that was made near the surface
 CONE, SOFT, MERGED = (
     4.5,
     8,
@@ -52,9 +54,11 @@ HEAD = [
     "copy_height",
     "delay_ms",
     "miss",
-    "depth",
-    "range",
     "path",
+    "range",
+    "depth",
+    "depth_from",
+    "depth_to",
 ]
 
 
@@ -138,9 +142,10 @@ def row(d, kind, about, s, bearing, height, loud):
     need = max(LEAST, SHARE * len(s))
     out = [*about, kind, len(s), f"{bearing:.1f}", f"{height:.1f}", f"{loud:.1f}", int(n >= need), int(later(d, s, bearing, height, -1)[0] >= need)]
     if n < need:
-        return out + [""] * 6
-    miss, depth, far, path = min(paths.place(height, high, delay))
-    return [*out, f"{high:.1f}", round(1000 * delay), f"{miss:.1f}", *((int(depth), int(far)) if miss < FITS else ("", "")), path]
+        return out + [""] * 8
+    miss, depth, far, path, top, deep = paths.place(height, high, delay)
+    place = (int(far), int(depth), int(top), int(deep)) if miss < FITS else ("", "", "", "")
+    return [*out, f"{high:.1f}", round(1000 * delay), f"{miss:.1f}", path, *place]
 
 
 def recordings(rows):
@@ -183,12 +188,14 @@ def show(rows):
                 print(
                     f"{kind:8s}{words:12s}{len(k):5d} on {len({r['recording'][:8] for r in k})} days, with a later copy {after:3.0f}%, the same before the row {before:3.0f}%"
                 )
-        z = [int(r["depth"]) for r in some if r["depth"]]
-        over = sum(r["path"] != "1" for r in some if r["depth"])
+        some = [r for r in some if r["depth"]]
+        top, deep = (np.array([int(r[c]) for r in some]) for c in ("depth_from", "depth_to"))
+        count = ", ".join(
+            f"{a} to {b} m {n}" for (a, b), n in zip(itertools.pairwise(DEEP), np.histogram([int(r["depth"]) for r in some], DEEP)[0], strict=True)
+        )
+        print(f"  with a place {len(some)}, {sum(r['path'] != '1' for r in some)} of them by a copy that came over the sea floor. Best fit: {count}")
         print(
-            f"  with a place {len(z)}: "
-            + ", ".join(f"{a} to {b} m {n}" for (a, b), n in zip(itertools.pairwise(DEEP), np.histogram(z, DEEP)[0], strict=True))
-            + f". {over} of these copies came over the sea floor"
+            f"  every depth that fits is at {HUNT} m or less: {(deep <= HUNT).sum()}, deeper than {HUNT} m: {(top > HUNT).sum()}, neither: {((deep > HUNT) & (top <= HUNT)).sum()}"
         )
 
 
@@ -253,7 +260,10 @@ def heights(folder, name):
 def far(rows):
     """How far away the callers are on the map, if they are CALLER m deep: their height above the horizon says it. NaN if nothing comes from there at this height"""
     P = paths.table()[int(np.argmin(abs(paths.DEPTHS - CALLER))), :, 0, 0]
-    k = np.flatnonzero(np.isfinite(P))[::-1]
+    k = np.arange(
+        np.nanargmin(P), -1, -1
+    )  # as far as the lowest height. Ways that bend down to the caller from above come from farther and at nearly the same height
+    k = k[np.isfinite(P[k])]
     return np.interp([float(r["height"]) for r in rows], P[k], paths.RANGES[k], left=np.nan, right=np.nan)
 
 
@@ -353,6 +363,59 @@ def score(found, folder, name):
         )
 
 
+def after(found, known, name, asked, folder):
+    rows, calls = (read(x) for x in (found, known))
+    source = {tuple(r[k] for k in ABOUT[:3]): r["source"] for r in read(name)}
+    sets = {
+        "rows without clear pulses": [r for r in rows if r["kind"] == "row"],
+        "calls of sperm whales": [r for r in calls if r["kind"] == "row"],
+        "hunting": [r for r in rows if r["kind"] == "hunting"],
+    }
+    print("loud, dB: how many, with a later copy, from lower than 12 degrees")
+    for lo, hi in ((12, 16), (16, 20), (20, 26), (26, 60)):
+        for words, some in sets.items():
+            k = [r for r in some if lo <= float(r["loud"]) < hi]
+            print(
+                f"  {lo} to {hi} {words:26s}{len(k):4d} {100 * np.mean([r['copy'] == '1' for r in k]):3.0f}% {100 * np.mean([float(r['height']) < LOW for r in k]):3.0f}%"
+            )
+    print(f"rows from lower than {LOW} degrees by the list they come from:")
+    for s in sorted(set(source.values())):
+        k = [float(r["height"]) < LOW for r in read(name) if r["source"] == s]
+        print(f"  {s}: {sum(k)} of {len(k)}")
+    whales = collections.defaultdict(list)
+    for recorder in ("BLE2018-384", "BLE2019-705"):
+        for m in minutes(folder, recorder):
+            if m["height"]:
+                whales[recorder, m["recording"]].append((float(m["bearing"]), float(m["height"])))
+    for words, some in (("rows without clear pulses", read(name)), ("calls of sperm whales", read(asked, "BLE2018-384,BLE2019-705"))):
+        low = [r for r in some if float(r["height"]) < LOW]
+        same = 0
+        for r in low:
+            v = np.array(whales[r["recorder"], r["recording"]]).reshape(-1, 2)
+            side = ((v[:, 0] - float(r["bearing"]) + 180) % 360 - 180) * np.cos(np.radians(float(r["height"])))
+            same += (np.hypot(side, v[:, 1] - float(r["height"])) < OFF).any()
+        print(
+            f"{words}: {len(low)} of {len(some)} from lower than {LOW} degrees, {same} of these within {OFF} degrees of a hunting whale followed in the same recording"
+        )
+
+
+def tags(path):
+    """The codas that S19A gives to the wearer of the tag (Focal), with the depths of retag_context.csv, as in T-1572"""
+    depth = {int(r["row"]): r for r in read(HERE.parent / "galapagos-ocean/extensions/dominica/retag_context.csv")}
+    own = collections.defaultdict(list)
+    with open(path, encoding="utf-8-sig") as f:
+        for n, r in enumerate(csv.DictReader(f), 2):
+            if r["Focal"].startswith("1") and depth[n]["motion"] == "ok" and depth[n]["depth_m"]:
+                own[r["Tag"]].append(float(depth[n]["depth_m"]))
+    z = np.concatenate(list(own.values()))
+    print(f"{len(z)} codas of the wearers of {len(own)} tags: " + ", ".join(f"above {m} m {100 * np.mean(z < m):.1f}%" for m in (20, 60, 150, 200, 300, 400)))
+    many = [np.array(v) for v in own.values() if len(v) >= 10]
+    print(
+        f"each of the {len(many)} tags with ten or more the same: "
+        + ", ".join(f"above {m} m {100 * np.mean([np.mean(v < m) for v in many]):.0f}%" for m in (20, 60, 150, 200, 300, 400))
+    )
+
+
 if __name__ == "__main__":
     step, *rest = sys.argv[1:] or [""]
     steps = {
@@ -363,5 +426,7 @@ if __name__ == "__main__":
         "apart": (apart, 3),
         "score": (score, 3),
         "near": (near, 4),
+        "after": (after, 5),
+        "tags": (tags, 1),
     }
     steps[step][0](*rest) if step in steps and len(rest) == steps[step][1] else sys.exit(__doc__)
