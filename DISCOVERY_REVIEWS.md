@@ -2138,7 +2138,7 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 in [#1186](https://github.com/DenisSergeevitch/whales2human/pull/1186). No discovery changed. [T-1186](theories/failed/repair-turn.md) The prediction failed. Forward minus reverse was only +.060 points.*
 
-*Reviewed 2026-12-22 in [#1584](https://github.com/DenisSergeevitch/whales2human/pull/1584). No discovery changed. [T-1584](theories/failed/id-many.md) The 2% limit failed. Reweighting reduced errors to 4/312 on extra BLE dates but gained 4.58 points against a five-point target.*
+*Reviewed 2026-12-22 in [#1584](https://github.com/DenisSergeevitch/whales2human/pull/1584). No discovery changed. [T-1584](theories/failed/id-many.md) The 2% limit failed. Reweighting reduced errors to 4/312 on extra BLE dates but gained 4.58 points against a five-point target. Weight completed fewer five-step blocks than Direct (131/1,764 vs 154/1,764 originally and 63/1,756 vs 68/1,756 on repeat). It misassigned 7/174 unseeded repeat marks, above 2%.*
 
 *Reviewed 2026-12-22 in [#1424](https://github.com/DenisSergeevitch/whales2human/pull/1424). No discovery changed. [T-1424](theories/failed/id-retag.md) No reliable cross-tag advantage.*
 

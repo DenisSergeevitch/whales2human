@@ -74,11 +74,10 @@ on 0/130 and 0/65 absent. The small denominators limit interpretation.
 
 These are reused, clustered observations. Only two repeat dates
 supply older hits. The four-channel inferred reference includes
-the test hydrophone and offline processing. Correct preceding labels
-are supplied at each query. This measures conditional retrieval,
-without testing history drift or identification by name. A useful
-next check would keep the weighted fit fixed and propagate mistakes
-over consecutive targets.
+the test hydrophone and offline processing. The single-query tests supply
+correct preceding labels at each query. The [five-step replay](#five-step-feedback)
+below propagated mistakes and failed both the complete-block and
+repeat rejection criteria. Neither test establishes identity by name.
 
 ## Replay
 
@@ -136,3 +135,13 @@ after each step and scored 3563/3573 original and 2832/2844 repeat.
 Its exact counts must equal Weight by construction since the histories
 can diverge only after the first error. A correct refresh can move
 a mark outside the trained age or confidence range.
+
+## Remaining question
+
+Direct and Weight differ in both their fitted scores and which seeds
+they can use. To separate those changes, compare frozen Weight with
+all seeds available against the same fit restricted to the two most
+recent seed IDs at block start. Keep the same blocks, full scoring
+labels, 0.95 threshold and update rules. Compare complete blocks gained
+and lost by date and false assignments on unseeded marks. A masked
+older seed still requires an assignment for credit.

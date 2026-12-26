@@ -4,7 +4,11 @@ T-1584 · [#1584](https://github.com/DenisSergeevitch/whales2human/pull/1584) ·
 
 Can older histories recover correct assignments while rejecting missing sources?
 
-Full-list hits rose from 6285 to 13380 on 22314 queries, with 62/585 false assignments on absent cases. **The 2% limit failed. Reweighting reduced errors to 4/312 on extra BLE dates but gained 4.58 points against a five-point target.** Check five-step feedback with the weighted fit.
+Full-list hits rose from 6285 to 13380 on 22314 queries, with 62/585 false assignments on absent cases. **The 2% limit failed. Reweighting reduced errors to 4/312 on extra BLE dates but gained 4.58 points against a five-point target.**
+
+[Five-step feedback](../../experiments/id-many.md#five-step-feedback) also failed. Weight completed fewer five-step blocks than Direct (131/1,764 vs 154/1,764 originally and 63/1,756 vs 68/1,756 on repeat). It misassigned 7/174 unseeded repeat marks, above 2%. Direct misassigned 2/174.
+
+Test the same frozen Weight fit with older seeds masked versus available. Keep the full seed list for scoring both variants to separate candidate availability from changing the fitted model.
 
 Exploratory analysis of reused recordings. Related work [#1060](https://github.com/DenisSergeevitch/whales2human/pull/1060) · [#1152](https://github.com/DenisSergeevitch/whales2human/pull/1152) · [#1435](https://github.com/DenisSergeevitch/whales2human/pull/1435) · [#1570](https://github.com/DenisSergeevitch/whales2human/pull/1570).
 
