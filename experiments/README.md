@@ -33,6 +33,35 @@
 [T02 · A third voice after a joint start](../theories/current/third-coda.md) · [Quick recount and full replay](third-coda/README.md) · [Timing](third-coda/three-way-results.md) · [Caller ambiguity](third-coda/caller-results.md) · [Selection](third-coda/choice-results.md)
 
 [T02 · Does a whale change a coda while making it?](../theories/current/coda-in-progress.md) · [Methods](coda-in-progress/README.md) · [First plan](coda-in-progress/plan.md) · [Screen future opportunities](coda-in-progress/opportunity-plan.md). The comparison of 102 pending gaps matched at the same age gives −0.52 ms.
+
+## Paired panel
+
+[T-3488 results](../theories/failed/paired-panel.md) · [Frozen plan](paired-panel-plan.md) · [Archive screen](paired-panel-archive.md)
+
+Use the [paired swing download](#paired-swing) with the S19A CSV and
+S06 v2 `sw15_<tag>prh10.mat` for 078a, 078c, 090a, 090b, 091a and 091b
+flat in external directory D. Seven hashes checked. Python 3.13.18,
+NumPy 2.5.5 and SciPy 1.18.1. No manual matching.
+
+```sh
+python3 -I experiments/test_paired_panel.py
+python3 -I experiments/paired_panel.py "$D" > "$D/panel.txt"
+python3 - "$D/panel.txt" <<'PY'
+import json, sys
+from collections import Counter
+rows = [json.loads(line[8:]) for line in open(sys.argv[1]) if line.startswith('summary ')]
+for r in rows:
+    print(r['cycle'], r['flag'], r['path'], round(1000*r['gain'], 3), r['rotation'], r['verdict'])
+print(Counter(r['verdict'] for r in rows))
+PY
+```
+
+Expect six tests, 18 retire and two inconclusive (15 and 20).
+Cycle 20 gives 1.716 mm and .777. Each case line records B line
+as id, A line as A, relative targets and errors in plan order.
+Summary gains include the seven reruns and individual omissions.
+
+
 ## Fifth-click ending from four-gap share order
 
 [T-2990 result](../theories/failed/fifth-click-ending.md) · [Frozen plan](fifth-click-ending/plan.md) · [Blind design check](fifth-click-ending/design.json) · [124-group summary](fifth-click-ending/groups.csv)
