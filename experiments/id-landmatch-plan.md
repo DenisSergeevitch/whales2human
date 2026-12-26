@@ -28,3 +28,15 @@ when the target is removed. Report counts even if support fails.
 Shared matched clicks, echo cuts and missing unmatched tracks rule
 out a field error rate. The next test needs separately constructed
 track lists with timing matches withheld for evaluation.
+
+## Upper bound before viewing results
+
+Use the rejection plan's UTC folds and rotations. To check whether a
+failure merely reflects the 15 degree choice, enumerate every distinct
+absolute angular threshold including rejection of all. Maximize intact
+correct assignments while accepting at most floor(N/10) substitutions.
+This uses the test labels and gives a pooled upper bound for a single
+cutoff on these predictions, never a deployable threshold. Report
+also the minimum false assignments needed for half correct. No tuning
+for new days. The two component plans differ in their definition of
+day, tie break and rotation. Check the actual date and tie differences.
