@@ -1,0 +1,10 @@
+1. Marks rolled only among first surface minutes (minute 0), 200,000 draws, seed 1
+                                                    cases whales    seen  expected   chance    whales   signs
+minutes, the planned score                             46      5     533     580.0   0.2395    3 to 2  0.5625
+each case +1 sooner / -1 later                         46      5      20      46.0   0.0958    4 to 1  0.1250
+
+2. Slow clicks placed in the 46 case minutes: 82; seconds after the row start: median 11, 53 in the first 20 s; table depth at the placed second: median 0.0 m, 0 deeper than 10 m, max 7.2 m
+
+3. Planned minute score without the 105-minute stay of sw05_199b (expected 7.3), same rotation
+                                                    cases whales    seen  expected   chance    whales   signs
+without that one surfacing                             45      5     428     572.7   0.0102    4 to 1  0.0625

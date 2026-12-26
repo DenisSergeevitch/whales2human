@@ -128,5 +128,12 @@ if __name__ == "__main__":
     out.append(f"cases {n}, whales {len(each)}, seen {sum(v[1] for v in each.values())}, expected {sum(v[2] for v in each.values()):.1f}, "
                f"score {obs:.1f}, chance {chance:.4f} (seed 7, 50,000), without any one whale at least {without:.1f}, sign-flip {flip:.4f}")
     out.append("HELD" if held else ("NO DECISION" if n < 10 or len(each) < 5 else "NOT HELD"))
+    # added after review (post hoc): numbers the text quotes besides the rule
+    rest = [v for w, v in each.items() if w != "sw05_196a"]
+    out.append(f"after review: without sw05_196a: cases {sum(v[0] for v in rest)}, seen {sum(v[1] for v in rest)}, expected {sum(v[2] for v in rest):.1f}")
+    allc = [m for w, rows in per.items() for m in cases(rows, [x["mark"] for x in rows])]
+    out.append(f"after review: surfacings shorter than expected {sum(m['left'] < m['exp'] for m in allc)}, longer {sum(m['left'] > m['exp'] for m in allc)}, "
+               f"first surface minute {sum(m['since'] == 0 for m in allc)} of {len(allc)}; marked surface minutes {sum(m['mark'] for r in per.values() for m in r)}, "
+               f"of them first minutes {sum(m['mark'] and m['since'] == 0 for r in per.values() for m in r)}")
     open(a.out, "w").write("\n".join(out) + "\n")
     print("\n".join(out))
