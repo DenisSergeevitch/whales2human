@@ -90,7 +90,13 @@ def events(codas, window=3.0, shared=0.001):
             shares=kc == k - 1, b_spoke_before_a=v[k - 2] == v[k], cue_late=late(kc, x, a0),
             dA_late=bool(e[a] > a0), dB_late=bool(e[b] > a0),
             rate_late=any(late(kk, yy, a0) for kk, yy in before),
-            pair=(c[k - 1], c[k])))
+            # silence at a0 of the coda whose end decides the cue, past clicks only
+            cue_quiet=float(a0 - max(t for t in c[kc - 1]["clicks"] if t <= a0)),
+            # T-569's guard: silence at a0 of both whales
+            both_quiet=float(a0 - max(t for q in c[:k - 1] if q["voice"] in (v[k - 1], v[k])
+                                      for t in q["clicks"] if t < a0)),
+            pair=(c[k - 1], c[k]),
+            used=[c[j] for j in (k - 1, k, kc - 1, kc, a, b, B[-2])]))
     return out
 
 
@@ -196,6 +202,10 @@ def timing(q):
         logDA_uses_click_after_a0=count(lambda r: r["dA_late"]),
         running_rate_uses_click_after_a0=count(lambda r: r["rate_late"]),
         any_of_these=count(lambda r: not all_known(r)),
+        shares_cue_0_quiet_under_600_ms=count(
+            lambda r: r["shares"] and r["x"] == 0 and r["cue_quiet"] < 0.6),
+        shares_cue_1_quiet_600_ms_or_more=count(
+            lambda r: r["shares"] and r["x"] == 1 and r["cue_quiet"] >= 0.6),
         shares_and_B_was_the_voice_before_A=count(
             lambda r: r["shares"] and r["b_spoke_before_a"]),
         shares_and_cue_1=len(one),
@@ -258,7 +268,11 @@ def main():
         return summary(*[[r for r in rows[k, w] if keep(r)] for k in ("dev", "may", "later")],
                        feats)
 
+    # the two selections "settled" and "all_known" look at clicks after a0; "past"
+    # and "guard" use only clicks up to a0 and could have been applied in time
     settled = lambda r: not r["cue_late"]
+    past = lambda r: not r["shares"] or r["cue_quiet"] >= 0.6
+    guard = lambda r: r["both_quiet"] > 0.6
     res["refit"] = {
         "as_planned": refit(lambda r: True),
         "rival_plus_B_silence_with_later_clicks": refit(lambda r: True, CLOCK),
@@ -266,6 +280,8 @@ def main():
         "cue_settled_at_a0": refit(settled),
         "cue_settled_plus_B_silence_known_at_a0": refit(settled, KNOWN),
         "all_inputs_settled_at_a0": refit(all_known),
+        "past_only_cue_on_another_coda_or_600_ms_quiet": refit(past),
+        "past_only_both_whales_600_ms_quiet": refit(guard),
         "cue_shares_A_coda": refit(lambda r: r["shares"]),
         "cue_on_another_coda": refit(lambda r: not r["shares"]),
         "cue_on_another_coda_plus_B_silence_known_at_a0":

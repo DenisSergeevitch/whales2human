@@ -194,3 +194,14 @@ unchanged. Four things to know when reading it:
 - The "sister claim in this run" is
   [#3282](https://github.com/DenisSergeevitch/whales2human/pull/3282).
 - The rule and the verdict stand as frozen.
+
+**Second note, 26 December 2026, after a second review.** The data section misses
+that nine codas of sw140a clips 15 (rows 3 to 5) and 16 (rows 13 to 18) are also
+credited to the wearer of sw140b, on views outside the launch list
+([T-493](../../theories/current/may-join.md),
+[T-1806](../after-overlap/check-notes-output.txt)). The
+[repository rule](../README.md#which-recordings-count) asks to leave out such
+credits, and this plan did not. The frozen rule gives FAILED (−0.0021). Without
+the one change that uses a disputed coda it still reads failed (−0.0004 on 146
+changes). Without both clips it would read undecided (+0.0043 on 141 changes).
+Post hoc: `disputed_credits.py`.

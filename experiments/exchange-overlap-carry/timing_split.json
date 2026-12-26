@@ -237,6 +237,42 @@
    "n_later": 81,
    "n_may": 88
   },
+  "past_only_both_whales_600_ms_quiet": {
+   "cue_weight": -0.14635458854905894,
+   "dev_gain_in_sample": 0.0005061217254045706,
+   "later_gain": -0.005119407774211854,
+   "may_by_date": {
+    "2018-05-20": -0.00626174675431073,
+    "2018-05-23": -0.004933321881893804
+   },
+   "may_ci_clips": [
+    -0.012289774632623738,
+    0.002282915693157809
+   ],
+   "may_gain": -0.005899449061833387,
+   "may_overlaps": 57,
+   "n_dev": 710,
+   "n_later": 163,
+   "n_may": 99
+  },
+  "past_only_cue_on_another_coda_or_600_ms_quiet": {
+   "cue_weight": -0.02025719074131647,
+   "dev_gain_in_sample": 9.591912530634085e-06,
+   "later_gain": -0.000586632647448258,
+   "may_by_date": {
+    "2018-05-20": -0.0007168568522051985,
+    "2018-05-23": -0.00036734076839189223
+   },
+   "may_ci_clips": [
+    -0.0015681695418759496,
+    0.00043339413766040833
+   ],
+   "may_gain": -0.000625236131205594,
+   "may_overlaps": 57,
+   "n_dev": 686,
+   "n_later": 179,
+   "n_may": 103
+  },
   "rival_plus_B_silence_known_at_a0": {
    "cue_weight": -0.3650503852525474,
    "dev_gain_in_sample": 0.002008431535188574,
@@ -708,7 +744,9 @@
    "shares_A_coda": 663,
    "shares_and_B_was_the_voice_before_A": 507,
    "shares_and_cue_1": 264,
-   "shares_and_cue_1_B_still_in_its_coda_at_a0": 206
+   "shares_and_cue_1_B_still_in_its_coda_at_a0": 206,
+   "shares_cue_0_quiet_under_600_ms": 71,
+   "shares_cue_1_quiet_600_ms_or_more": 1
   },
   "later": {
    "any_of_these": 35,
@@ -720,7 +758,9 @@
    "shares_A_coda": 81,
    "shares_and_B_was_the_voice_before_A": 81,
    "shares_and_cue_1": 21,
-   "shares_and_cue_1_B_still_in_its_coda_at_a0": 21
+   "shares_and_cue_1_B_still_in_its_coda_at_a0": 21,
+   "shares_cue_0_quiet_under_600_ms": 7,
+   "shares_cue_1_quiet_600_ms_or_more": 0
   },
   "may": {
    "any_of_these": 34,
@@ -732,7 +772,9 @@
    "shares_A_coda": 88,
    "shares_and_B_was_the_voice_before_A": 88,
    "shares_and_cue_1": 34,
-   "shares_and_cue_1_B_still_in_its_coda_at_a0": 34
+   "shares_and_cue_1_B_still_in_its_coda_at_a0": 34,
+   "shares_cue_0_quiet_under_600_ms": 10,
+   "shares_cue_1_quiet_600_ms_or_more": 0
   }
  },
  "timing_window_1_5": {
@@ -746,7 +788,9 @@
    "shares_A_coda": 180,
    "shares_and_B_was_the_voice_before_A": 87,
    "shares_and_cue_1": 67,
-   "shares_and_cue_1_B_still_in_its_coda_at_a0": 20
+   "shares_and_cue_1_B_still_in_its_coda_at_a0": 20,
+   "shares_cue_0_quiet_under_600_ms": 44,
+   "shares_cue_1_quiet_600_ms_or_more": 0
   },
   "later": {
    "any_of_these": 1,
@@ -758,7 +802,9 @@
    "shares_A_coda": 4,
    "shares_and_B_was_the_voice_before_A": 4,
    "shares_and_cue_1": 0,
-   "shares_and_cue_1_B_still_in_its_coda_at_a0": 0
+   "shares_and_cue_1_B_still_in_its_coda_at_a0": 0,
+   "shares_cue_0_quiet_under_600_ms": 2,
+   "shares_cue_1_quiet_600_ms_or_more": 0
   },
   "may": {
    "any_of_these": 11,
@@ -770,7 +816,9 @@
    "shares_A_coda": 21,
    "shares_and_B_was_the_voice_before_A": 21,
    "shares_and_cue_1": 11,
-   "shares_and_cue_1_B_still_in_its_coda_at_a0": 11
+   "shares_and_cue_1_B_still_in_its_coda_at_a0": 11,
+   "shares_cue_0_quiet_under_600_ms": 3,
+   "shares_cue_1_quiet_600_ms_or_more": 0
   }
  }
 }

@@ -1792,10 +1792,11 @@ python3 -I experiments/exchange-overlap-carry/score.py --data "$D" --out result.
 python3 -I experiments/exchange-overlap-carry/check.py --data "$D" --result result.json --out check.json
 python3 -I experiments/exchange-overlap-carry/timing_split.py --data "$D" --result result.json --out timing_split.json
 python3 -I experiments/exchange-overlap-carry/fragility.py --data "$D" --result result.json --out fragility.json
+python3 -I experiments/exchange-overlap-carry/disputed_credits.py --data "$D" --result result.json --out disputed_credits.json
 python3 -I experiments/exchange-overlap-carry/diag.py --data "$D" --out diag.json
 ```
 
-Expect `verdict FAILED may gain -0.002100245628220276`, then `PASS FAILED` with a difference below 1e-8. The last three are post hoc. `timing_split.py` prints that the cue uses a click after the prediction time in 264 of 1020 development, 34 of 147 May and 21 of 207 later cases, `fragility.py` that one clip gives 48 changes, `diag.py` the gains over a constant (May: cue alone +0.0030, rival +0.0431). Compare the files with the committed ones in `exchange-overlap-carry/`.
+Expect `verdict FAILED may gain -0.002100245628220276`, then `PASS FAILED` with a difference below 1e-8. The last four are post hoc. `timing_split.py` prints that the cue uses a click after the prediction time in 264 of 1020 development, 34 of 147 May and 21 of 207 later cases, `fragility.py` that one clip gives 48 changes, `disputed_credits.py` −0.0004 without the change that uses a disputed coda (FAILED) and +0.0043 without sw140a clips 15 and 16 (UNDECIDED), `diag.py` the gains over a constant (May: cue alone +0.0030, rival +0.0431). Compare the files with the committed ones in `exchange-overlap-carry/`.
 
 ## T-3008 · Two clocks for a return
 

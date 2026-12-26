@@ -119,8 +119,11 @@ def main():
             "one_tag_per_date": fit_on([r for r in dev if main_tag[r["unit"][2:5]] == tag(r)]),
             "changes_with_a_twin_coda_dropped": fit_on(
                 [r for r in dev if not any(id(c) in twins for c in r["pair"])]),
-            "without_2015-03-31": fit_on([r for r in dev if r["group"] != "2015-03-31"]),
+            "shared_click_screen_5_ms_development_only": fit_on(wide["dev"]),
             "shared_click_screen_5_ms_everywhere": fit_on(wide["dev"], wide["may"])},
+        fit_without_one_date={
+            g: fit_on([r for r in dev if r["group"] != g])
+            for g in sorted(set(r["group"] for r in dev))},
         tags_kept_one_per_date=sorted(main_tag.values()),
         simulated_verdicts={
             "cue_weight_as_fitted": simulate(mod, may, 1.0),
@@ -129,8 +132,9 @@ def main():
         json.dump(res, f, indent=1, sort_keys=True)
         f.write("\n")
     print(json.dumps(res["clip_summary"]))
-    for k, r in res["development_rows"].items():
-        print("%-40s dev %d May %d weight %+.3f gain %+.4f"
+    for k, r in list(res["development_rows"].items()) + [
+            ("without " + g, r) for g, r in res["fit_without_one_date"].items()]:
+        print("%-42s dev %d May %d weight %+.3f gain %+.4f"
               % (k, r["n_dev"], r["n_may"], r["cue_weight"], r["may_gain"]))
     print(json.dumps(res["simulated_verdicts"]))
 
