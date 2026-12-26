@@ -1,0 +1,4 @@
+line: plain +0.17, against the place +0.16
+   plain                                        +0.20 (-0.13 to +0.64), widened x1.43 (-0.28 to +0.83); 84 whales, 160 pairs, 16 station-days
+   against the place                            +0.14 (-0.18 to +0.57), widened x1.46 (-0.33 to +0.76); 65 whales, 130 pairs, 14 station-days
+-> UNDECIDED
