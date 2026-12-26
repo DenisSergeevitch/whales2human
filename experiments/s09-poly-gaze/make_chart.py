@@ -126,18 +126,40 @@ def main():
 
     # Panel C: Actual planted head-turn power on scored Test g_head & sd_slhf
     alphas = [0, 10, 15, 20, 30]
-    p50 = [sm["power"]["50%"][str(a)] for a in alphas]
-    p100 = [sm["power"]["100%"][str(a)] for a in alphas]
-    ax3.plot(alphas, p50, "-s", color=C_BLUE, lw=2.2, ms=5.8, label="50% of whales turn")
-    ax3.plot(alphas, p100, "-^", color=C_GREEN, lw=2.3, ms=6.2, label="100% of whales turn")
+    cal_path = res_dir / "calibration.json"
+    if cal_path.exists():
+        cal = json.loads(cal_path.read_text())
+        pw_pre = cal["power_by_slope"]["test_pre_dec11_no_b3"]
+        pw_lo = cal["power_by_slope"]["test_pre_dec11_no_b3_ci_lo"]
+        pw_dev = cal["power_by_slope"]["dev_with_b3"]
+        s_pre = cal["degree_bounds"]["test_pre_dec11_no_b3"]["slope_db_per_deg"]
+        s_lo = cal["degree_bounds"]["test_pre_dec11_no_b3_ci_lo"]["slope_db_per_deg"]
+        s_dev = cal["degree_bounds"]["dev_with_b3"]["slope_db_per_deg"]
+        ax3.plot(alphas, [pw_dev["100%_of_events"][str(a)] for a in alphas], "--", color=C_GRAY, lw=1.4, alpha=0.85,
+                 label=f"Dev with-B3 ({s_dev:.3f}): 100% of events")
+        ax3.plot(alphas, [pw_pre["100%_of_events"][str(a)] for a in alphas], "-^", color=C_GREEN, lw=2.3, ms=5.8,
+                 label=f"Test no-B3 ({s_pre:.4f}): 100% of events")
+        ax3.plot(alphas, [pw_lo["100%_of_events"][str(a)] for a in alphas], ":o", color=C_ORANGE, lw=1.9, ms=4.5,
+                 label=f"Test CI-low ({s_lo:.4f}): 100% of events")
+        ax3.plot(alphas, [pw_pre["50%_per_event"][str(a)] for a in alphas], "-s", color=C_BLUE, lw=2.0, ms=5.0,
+                 label=f"Test no-B3 ({s_pre:.4f}): 50% chance/event")
+        ax3.set_title(f"C. Power by Slope (n={sm['n_primary']}, sd={sm['sd_slhf']:.2f} dB)")
+        ax3.set_ylim(-3, 150)
+        leg_fs = 6.5
+    else:
+        p50 = [sm["power"]["50%"][str(a)] for a in alphas]
+        p100 = [sm["power"]["100%"][str(a)] for a in alphas]
+        ax3.plot(alphas, p50, "-s", color=C_BLUE, lw=2.2, ms=5.8, label="50% chance/event")
+        ax3.plot(alphas, p100, "-^", color=C_GREEN, lw=2.3, ms=6.2, label="100% of events")
+        ax3.set_title(f"C. Actual Power (n={sm['n_primary']}, sd={sm['sd_slhf']:.2f} dB)")
+        ax3.set_ylim(-2, 132)
+        leg_fs = 7.3
     ax3.axhline(80, color=C_DARK, lw=1.0, ls=":", label="80% target power")
-    ax3.axhline(5, color=C_GRAY, lw=0.8, ls="--", label="5% false-positive line")
-    ax3.set_xlabel("Planted Head-Turn Angle α Toward Neighbor (deg)")
+    ax3.axhline(5, color=C_GRAY, lw=0.8, ls="--", alpha=0.55, label="5% false-positive line")
+    ax3.set_xlabel("Planted Turn Toward Neighbor (deg)")
     ax3.set_ylabel("Detection Power at α = 0.05 (%)")
-    ax3.set_ylim(-2, 132)
     ax3.set_yticks([0, 20, 40, 60, 80, 100])
-    ax3.set_title(f"C. Actual Power (n={sm['n_primary']}, sd={sm['sd_slhf']:.2f} dB)")
-    ax3.legend(loc="upper left", fontsize=7.3, frameon=True, facecolor="white", framealpha=0.94)
+    ax3.legend(loc="upper left", fontsize=leg_fs, frameon=True, facecolor="white", framealpha=0.95)
 
     fig.suptitle(
         f"S09 Cross-Cluster Broadband Acoustic Gaze — Verdict: {sm['verdict']}\n"

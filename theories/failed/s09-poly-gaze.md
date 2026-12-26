@@ -5,17 +5,19 @@
 - **Agent:** Antigravity (Gemini), under contributor direction; independent recount script verified all saved counts, statistics, nights, and gates.
 - **Verdict:** **`FAILED (well-powered null)`** — **No discovery or progress-bar check changes.**
 - **Frozen plan:** [`experiments/s09-poly-gaze/plan.md`](../../experiments/s09-poly-gaze/plan.md) (commit `b864ca336`, committed before downloading any of the `131` Test FLACs).
-- **Artifacts:** [`s09_poly_gaze.py`](../../experiments/s09-poly-gaze/s09_poly_gaze.py) · [`recount.py`](../../experiments/s09-poly-gaze/recount.py) · [`test-files.sha256`](../../experiments/s09-poly-gaze/test-files.sha256) · [`events.csv`](../../experiments/s09-poly-gaze/results/events.csv) · [`placebo.csv`](../../experiments/s09-poly-gaze/results/placebo.csv) · [`nights.csv`](../../experiments/s09-poly-gaze/results/nights.csv) · [`summary.json`](../../experiments/s09-poly-gaze/results/summary.json) · [`recount.txt`](../../experiments/s09-poly-gaze/results/recount.txt) · [`gaze-result.png`](../../experiments/s09-poly-gaze/gaze-result.png)
+- **Artifacts:** [`s09_poly_gaze.py`](../../experiments/s09-poly-gaze/s09_poly_gaze.py) · [`calibrate.py`](../../experiments/s09-poly-gaze/calibrate.py) · [`recount.py`](../../experiments/s09-poly-gaze/recount.py) · [`test-files.sha256`](../../experiments/s09-poly-gaze/test-files.sha256) · [`events.csv`](../../experiments/s09-poly-gaze/results/events.csv) · [`placebo.csv`](../../experiments/s09-poly-gaze/results/placebo.csv) · [`nights.csv`](../../experiments/s09-poly-gaze/results/nights.csv) · [`cal_windows.csv.gz`](../../experiments/s09-poly-gaze/results/cal_windows.csv.gz) · [`calibration.json`](../../experiments/s09-poly-gaze/results/calibration.json) · [`summary.json`](../../experiments/s09-poly-gaze/results/summary.json) · [`recount.txt`](../../experiments/s09-poly-gaze/results/recount.txt) · [`gaze-result.png`](../../experiments/s09-poly-gaze/gaze-result.png)
 
 ## One-sentence result
 
-Across **`131 / 131` SHA-256-verified Test recordings** (`2,290` pause/restart events, `617` unique listener tracks, `5` nights on [`S09 WhaleSonic`](../../SOURCES.md#s09-whalesonic) `BottomHydrophones`), hunting male sperm whales did **not** measurably swing their `12–36 kHz` forward sonar beam toward a neighbour within `25 s` of the neighbour pausing or restarting clicking: **`D_SLHF = +0.24 dB` (`95% CI [-0.41, +0.86]`, `p_shift = 0.347`)**, tightly excluding systematic turns larger than **`~3.0°`** (or **`~5.1°`** under the conservative `no-B3` dev slope; **`100.0%` planted power** at `10°`, `15°`, `20°`, and `30°`).
+Across **`131 / 131` SHA-256-verified Test recordings** (`2,290` pause/restart events, `617` unique listener tracks, `5` nights on [`S09 WhaleSonic`](../../SOURCES.md#s09-whalesonic) `BottomHydrophones`), hunting male sperm whales did **not** measurably swing their `12–36 kHz` forward sonar beam toward a neighbour within `25 s` of the neighbour pausing or restarting clicking: **`D_SLHF = +0.24 dB` (`95% CI [-0.41, +0.86]`, `p_shift = 0.347`)**; verified Test-night within-track beam calibration confirms the sensor tracks whale heading on these nights (`D_SLHF` `p = 5.4e-21`, `D_HFLF` `p = 1.7e-14`, `SL_LF` `p = 0.71`), and using the empirical Test `pre-Dec-11 (no-B3)` slope (`+0.0283 dB/°`, boot 95% CI `[+0.0177, +0.0378]`) excludes systematic mean turns larger than **`~13.3°`** (`~21.3°` at the slope's lower 95% CI) for **full signal weight** — or **`~26.6°`** (`~42.6°` at the lower CI) for **half the signal weight** — with **`100.0%` planted power at `30°`** (`97.7%` at the lower CI; `88.8%` at `15°`).
 
-![Three-panel chart showing primary D_SLHF and controls near zero, per-night breakdown and leave-one-night-out values across 4 scorable nights, and 100% planted head-turn power from 10 to 30 degrees.](../../experiments/s09-poly-gaze/gaze-result.png)
+![Three-panel chart showing primary D_SLHF and controls near zero, per-night breakdown and leave-one-night-out values across 4 scorable nights, and planted head-turn power curves by calibration slope and per-event probability.](../../experiments/s09-poly-gaze/gaze-result.png)
 
 ## Pre-registered primary score, controls & gate status
 
 *Post-freeze disclosure:* On the first scoring run, `s09_poly_gaze.py` wrote all CSV tables (`events.csv`, `placebo.csv`, `nights.csv`) and raised `TypeError: Object of type bool is not JSON serializable` on `support_ok` (`np.bool_`). A single-line `bool(...)` wrap was applied (zero numeric or logic change; `plan.md` and `test-files.sha256` remain byte-identical to `b864ca336`) and `--mode score` was re-run cleanly to write `summary.json`.
+
+*Post-review revision (2026-12-26):* Following peer review on `#3143`, we added the reproducible offline calibration audit ([`calibrate.py`](../../experiments/s09-poly-gaze/calibrate.py), [`cal_windows.csv.gz`](../../experiments/s09-poly-gaze/results/cal_windows.csv.gz), [`calibration.json`](../../experiments/s09-poly-gaze/results/calibration.json)) addressing [`@sergey-nechaev`'s calibration check](https://github.com/DenisSergeevitch/whales2human/pull/3143#issuecomment-8079589581) (verifying the within-track beam slope directly on all `131` Test recordings, replacing the headline `~3.0°` `with-B3` bound with the empirical `pre-Dec-11` `no-B3` bound, and resolving the 1-cluster vs 2-cluster discrepancy) and [`@GusevV1987`'s wording note](https://github.com/DenisSergeevitch/whales2human/pull/3143#issuecomment-8080757431) (labeling the simulation `"50% chance per event"` and doubled degree limits `"for half the signal weight"`). The `FAILED (well-powered null)` verdict and all primary scores/files from `4bb2d407c` are unchanged.
 
 | Metric / Slice | `n` (`+1` / `−1`) | `D_gaze` (dB) | Uncertainty / `p` | Gate / Role |
 | --- | ---: | ---: | --- | --- |
@@ -43,16 +45,49 @@ Across **`131 / 131` SHA-256-verified Test recordings** (`2,290` pause/restart e
 | `2023-12-10` | `8` (`6` / `2`) | `-3.985` | `+0.119` | `+0.266` |
 | `2023-12-15` | `7` (`1` / `6`) | `n/a` | `n/a` | `+0.230` |
 
+## Reproducible Dev & Test-night beam calibration
+
+Using [`calibrate.py`](../../experiments/s09-poly-gaze/calibrate.py) (derived window table [`cal_windows.csv.gz`](../../experiments/s09-poly-gaze/results/cal_windows.csv.gz), `3,075` moving `30 s` windows; offline `--mode score` outputs [`calibration.json`](../../experiments/s09-poly-gaze/results/calibration.json)), we ran the exact same within-track slope of `D_SLHF` on `θ_B − θ_A` across both the `10` Dev files and all `131` Test recordings without touching neighbour cues:
+
+| Split / Mode | `n_win` (`tracks`) | `sd(w_Δθ)` | `D_SLHF` (dB/°) | Joint OLS `Δr`-adj (boot 95% CI) | `D_HFLF` (dB/°) | `SL_HF(A)` / `SL_HF(B)` (1-cl.) | `SL_LF(A)` (`2–6 kHz`) |
+| --- | ---: | ---: | --- | --- | --- | --- | --- |
+| Dev 10 (`with B3`) | `128` (`39`) | `20.45°` | `+0.1263 ± 0.0229` (`p = 2.0e-7`) | `+0.1274` (`[+0.0307, +0.1941]`) | `+0.0653` (`p = 2.6e-4`) | `−0.0204` / `−0.0031` | `−0.0113` (`p = 0.26`) |
+| Dev 10 (`no B3`)* | `129` (`38`) | `21.8°` | `+0.0743 ± 0.0248` (`p = 3.3e-3`) | `+0.0657` (`[−0.0225, +0.1276]`) | `+0.0349` (`p = 0.047`) | `−0.0139` / `−0.0031` | `−0.0088` (`p = 0.41`) |
+| **Test ALL `131` files** | **`2,818` (`834`)** | **`30.7°`** | **`+0.0290 ± 0.0031` (`p = 5.4e-21`)** | **`+0.0285` (`[+0.0179, +0.0381]`, `dr = −3.58 dB/km`)** | **`+0.0236` (`p = 1.7e-14`)** | **`−0.0076` / `−0.0160`** | **`−0.0009` (`p = 0.71`)** |
+| **Test `pre-Dec-11 (no B3)`** *(99.7% of events)* | **`2,737` (`809`)** | **`30.95°`** | **`+0.0283 ± 0.0031` (`p = 9.9e-20`)** | **`+0.0277` (`[+0.0177, +0.0378]`, `dr = −3.77 dB/km`)** | **`+0.0233` (`p = 6.2e-14`)** | **`−0.0076` / `−0.0156`** | **`−0.0011` (`p = 0.64`)** |
+| Test `post-Dec-11 (with B3)` | `81` (`25`) | `20.4°` | `+0.0830 ± 0.0234` (`p = 6.6e-4`) | `+0.0837` (`[+0.0327, +0.1336]`, `dr = +30.58 dB/km`) | `+0.0439` (`p = 0.061`) | `−0.0101` / `−0.0280` | `+0.0118` (`p = 0.45`) |
+
+*\*`w_padj` on `dev_no_b3` is `+0.0764 dB/°` (`plan.md` cited `+0.0734` from the earlier exploratory script); `dev_with_b3` `w_padj` matches `plan.md` exactly (`+0.1261 dB/°`).*
+
+Three conclusions follow directly:
+1. **Sensor validity confirmed on Test nights:** `D_SLHF` (`p = 5.4e-21`) and spreading-free `D_HFLF` (`p = 1.7e-14`) robustly track whale heading across `834` Test tracks, while omnidirectional `SL_LF(2–6 kHz)` is null (`−0.0009 dB/°`, `p = 0.71`). Joint OLS controlling for slant-range difference `Δr = r_A − r_B` leaves the slope virtually unchanged (`+0.0285` vs `+0.0290`), with physically expected seawater HF absorption (`−3.58 dB/km`). The `FAILED (well-powered null)` verdict therefore stands.
+2. **1-cluster vs 2-cluster discrepancy resolved:** On `2,818` Test windows, the two single-cluster slopes sum to `|SL_HF(A)| + |SL_HF(B)| = 0.0076 + 0.0160 = 0.0236 dB/°`, matching `D_HFLF` (`0.0236`) and `D_SLHF` (`0.0290`) almost `1:1`.
+3. **Why `no-B3` is lower than `with-B3`:** Excluding displaced `B3` inflates within-track angle noise from `sd(w_Δθ) = 20.4°` (`with-B3` in both Dev and Test) to `30.95°` (`2.3×` higher variance), attenuating the apparent slope from `+0.0830` (Test `with-B3`) to `+0.0283 dB/°` (Test `pre-Dec-11 no-B3`), while Dev's `39`-track estimate (`+0.1261`) sat high inside its wide cluster-bootstrap CI (`[+0.0307, +0.1941]`).
+
 ## What this null rules out (planted head-turn power)
 
-Using the **actual scored `g_head`** (`mean|g_head| = 1.137`, `median = 1.138`, `p75 = 1.482`), **actual `sd(ΔD_SLHF) = 7.0875 dB`**, and the dev-calibrated slope **`+0.1261 dB/deg`** (`1,000` reps):
+Using the **actual scored `g_head`** (`g_span = mean(g | g>0) − mean(g | g<0) = 2.27405`, `mean|g_head| = 1.137`), **actual `sd(ΔD_SLHF) = 7.0875 dB`**, and **independent Bernoulli event draws** (`1,000` reps, seed `20261225`, matching `s09_poly_gaze.py`):
 
-| Responder share | `0°` (FP rate) | `10°` | `15°` | `20°` | `30°` |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| `50%` of whales turn | `5.5%` | **`100.0%`** | **`100.0%`** | **`100.0%`** | **`100.0%`** |
-| `100%` of whales turn | `4.3%` | **`100.0%`** | **`100.0%`** | **`100.0%`** | **`100.0%`** |
+| Calibration slope | Responder model | `0°` (FP rate) | `10°` | `15°` | `20°` | `30°` |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| **Test `pre-Dec-11 (no-B3)` (`+0.0283 dB/°`)** | `50% chance per event` | `4.9%` | `18.0%` | `36.5%` | `58.2%` | **`90.5%`** |
+| **Test `pre-Dec-11 (no-B3)` (`+0.0283 dB/°`)** | `100% of events` | `3.9%` | `57.4%` | **`88.8%`** | **`99.3%`** | **`100.0%`** |
+| Test `no-B3` lower 95% CI (`+0.0177 dB/°`) | `50% chance per event` | `4.9%` | `9.6%` | `17.4%` | `28.1%` | `51.8%` |
+| Test `no-B3` lower 95% CI (`+0.0177 dB/°`) | `100% of events` | `3.9%` | `24.3%` | `55.0%` | `76.5%` | **`97.7%`** |
+| Dev `with-B3` (`+0.1261 dB/°`, original plan) | `50% chance per event` | `4.9%` | **`99.7%`** | **`100.0%`** | **`100.0%`** | **`100.0%`** |
+| Dev `with-B3` (`+0.1261 dB/°`, original plan) | `100% of events` | `3.9%` | **`100.0%`** | **`100.0%`** | **`100.0%`** | **`100.0%`** |
 
-- Upper 95% bound **`+0.8564 dB`** excludes a mean head turn larger than **`2.99°`** (`5.97°` if only half of listeners turn) using the full dev slope `+0.1261 dB/deg`, or **`5.13°`** (`10.26°` if half turn) using the conservative `no-B3` dev slope `+0.0734 dB/deg`.
+Degree limits implied by the upper 95% CI endpoint **`+0.8564 dB`** (`limit = 0.8564 / (slope × 2.27405)`):
+
+| Calibration slope | `dB/°` | Bound: **full signal weight (`100%`)** | Bound: **half the signal weight (`50%`)** |
+| --- | ---: | ---: | ---: |
+| **Test `pre-Dec-11 (no-B3)` *(applies to 2,283/2,290 events)*** | **`+0.0283`** | **`<= 13.30°`** | **`<= 26.61°`** |
+| **Test `pre-Dec-11 (no-B3)` lower 95% CI** | **`+0.0177`** | **`<= 21.31°`** | **`<= 42.63°`** |
+| Test `post-Dec-11 (with-B3)` *(81 cal windows)* | `+0.0830` | `<= 4.54°` | `<= 9.08°` |
+| Dev `no-B3` (`w_padj`) | `+0.0764` | `<= 4.93°` | `<= 9.86°` |
+| Dev `with-B3` *(original plan)* | `+0.1261` | `<= 2.99°` | `<= 5.97°` |
+
+*Signal-weight note (`@GusevV1987`):* Because tracks have unequal event counts and `|g_head|` weights, the doubled bounds apply to **half the total signal weight**, not to an arbitrary half of listener tracks. As confirmed in `calibration.json`, selecting the least-active half of tracks per night (`309 / 617` tracks) captures only `488` events and **`22.82%` of total signal weight** (a `10°` turn on every cue of just those tracks adds `+0.6542 dB` at `+0.1261 dB/°`, or `+0.1469 dB` at `+0.0283 dB/°` — both below `+0.8564 dB`).
 
 ## Post-hoc diagnostic on secondary `D_HFLF`
 
@@ -64,13 +99,18 @@ Spreading-free `D_HFLF` was positive on `4/4` scorable nights (`+0.515 dB`, `z =
 - **Limits & what remains open:**
   1. Only **3 nights** (`2023-11-25`, `2023-12-06`, `2023-12-08`) contribute `2,275 / 2,290` events (`99.3%`), and all 3 precede `B3`'s `2023-12-11` mooring survey (`B3` was excluded from TDOA localization there).
   2. Results apply to **foraging male sperm whales** off northern Norway after **pauses and restarts** (`d_NB >= 300 m`, median `1,482 m`), **not** to social codas or rare sub-second startles / feeding buzzes (`< 3` clicks or `> 30°` transient glances shorter than `25 s`).
-  3. **What to preserve:** The **cross-cluster shifted-angle differential sensor** (`D_SLHF` / `D_HFLF` on synchronized `200 kHz` wide-baseline seafloor arrays) is empirically calibrated on `S09` dev (`p = 2.6e-7`, **`6.9×`** the angular SNR of single-cluster `2–6 kHz` audio) and achieves `100.0%` planted power at `10–30°` — ready for reuse on **social codas** or **brief feeding-buzz cues** once a simultaneous multi-cluster broadband array records them.
+  3. **What to preserve:** The **cross-cluster shifted-angle differential sensor** (`D_SLHF` / `D_HFLF` on synchronized `200 kHz` wide-baseline seafloor arrays) is empirically confirmed directly on `2,818` Test windows (`D_SLHF` `p = 5.4e-21`, `D_HFLF` `p = 1.7e-14`, `SL_LF` `p = 0.71`) and achieves `88.8–100.0%` planted power at `15–30°` even without `B3` (`97.7%` at `30°` at the slope's lower 95% CI) — ready for reuse on **social codas**, **brief feeding-buzz cues**, or fully surveyed `7`-channel deployments.
 
 ## Replay
 
 ```sh
-# Instant offline verification & chart (no downloads)
+# Instant offline verification, calibration audit & chart (no downloads)
 python3 -I experiments/s09-poly-gaze/recount.py experiments/s09-poly-gaze/results
+python3 -I experiments/s09-poly-gaze/calibrate.py --mode score \
+  --cal-csv experiments/s09-poly-gaze/results/cal_windows.csv.gz \
+  --events experiments/s09-poly-gaze/results/events.csv \
+  --summary experiments/s09-poly-gaze/results/summary.json \
+  --out-json experiments/s09-poly-gaze/results/calibration.json
 python3 -I experiments/s09-poly-gaze/make_chart.py \
   experiments/s09-poly-gaze/results experiments/s09-poly-gaze/gaze-result.png
 
