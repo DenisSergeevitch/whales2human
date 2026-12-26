@@ -22,6 +22,8 @@ SHAM  the copy of another whale of the same microphone, or of any if it has no o
 HEIGHT of the microphone over the ground: distance wrong by, in 100
    4.0 m: 15, 4.5 m: 8, 5.0 m: 4, 5.5 m: 5, 6.0 m: 11, 6.5 m: 17
 
-RULE 4  1017 of 1296 clicks are of the right whale, 78 (67 to 90) in 100, asked for: 80 or more, lower limit 70 or more: TOO FEW   [all clicks of the same minutes, not sorted: 52; only whales that the judge is sure of: 89]
+RULE 4  1017 of 1296 clicks are of the right whale, 78 (67 to 90) in 100, asked for: 80 or more, lower limit 70 or more, 80 or more without any one: TOO FEW   [all clicks of the same minutes, not sorted: 52; only whales that the judge is sure of: 89]
+        without microphone G: 69, microphone H: 77, microphone I: 82, microphone J: 83, whale 0: 82, whale 1: 74
+        the limits draw 5 pairs of a whale and a microphone. With their 5 pieces drawn one by one: 67 to 90
 
 SIZE  the whale's own later pulse at two microphones, within .15 ms: the same whale 0 of 0, two whales 1 of 1

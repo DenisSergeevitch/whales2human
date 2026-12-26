@@ -28,4 +28,4 @@ F 3: most like whale 0, 0.23 microphones, the next -0.06; 9 of 9 clicks are of t
 rule 1: distance wrong by 6 (3 to 18) in 100
 rule 2: both echoes less the guess -17 (-31 to -0) in 100
 rule 3: depth, both echoes less the guess 3 (-129 to 125) m
-rule 4: 1510 of 2210 clicks are of the right whale, 68 (55 to 79) in 100: not held
+rule 4: 1510 of 2210 clicks are of the right whale, 68 (50 to 81) in 100 with 12 pairs of a whale and a microphone, at least 57 without any one whale or microphone: undecided

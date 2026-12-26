@@ -103,7 +103,7 @@ def count(folder, mics):
     print("\nmicrophone, whale: minutes, clicks | the judge's whale (support, next) | distance m, true, wrong by | guess wrong by | depth m, true | clicks the judge knows, of this whale")
     for r in R: print(f"  {r['microphone']} {r['whale']:>2s}: {r['minutes']:2d}, {r['clicks']:4d} | {'whale' if r['known'] else 'not sure,'} {r['likest']} ({r['support']}, {r['next']}) | " + (f"{r['distance']:.0f}, {r['distance_true']:.0f}, {100 * r['wrong']:.0f}% | {100 * r['wrong_guess']:.0f}% | {r['depth']:.0f}, {r['depth_true']:.0f}" if r["placed"] else "- | - | -") + f" | {r['given']}, {r['right']}" + ("" if r["counts"] else "   no distance counted" + (f", score {r['score']}" if r["score"] < GOOD else "")))
     if len(U) >= 2: distances(U, J, mics)
-    sorting(R); return R
+    sorting(R, J.P, mics); return R
 
 
 def word(enough, yes, no): return "TOO FEW" if not enough else "HELD" if yes else "NOT HELD" if no else "UNDECIDED"
@@ -128,12 +128,15 @@ def distances(U, J, mics):
     print("\nHEIGHT of the microphone over the ground: distance wrong by, in 100\n  ", ", ".join(f"{h} m: {100 * np.median([off(both(a, c, u, h)[0], f) for a, c, u, f, _ in P.values()]):.0f}" for h in (4., 4.5, 5., 5.5, 6., 6.5)))
 
 
-def sorting(R):
-    """Rule 4, for every whale that the ear hears; and the length of the head, for those with a distance."""
-    n, g, an, ag = (np.array([r[c] for r in R if r["given"]], float) for c in ("right", "given", "all_right", "all_given"))
-    if len(n):
-        i = np.random.default_rng(0).integers(0, len(n), (10000, len(n))); l = np.quantile(n[i].sum(1) / g[i].sum(1), [.025, .975]); s = n.sum() / g.sum(); sure = [r for r in R if r["known"]]
-        print(f"\nRULE 4  {n.sum():.0f} of {g.sum():.0f} clicks are of the right whale, {say(s, l, 100)} in 100, asked for: 80 or more, lower limit 70 or more: {word(len(n) >= PAIRS, s >= SHARE and l[0] >= LOW, l[1] < SHARE)}   [all clicks of the same minutes, not sorted: {100 * an.sum() / ag.sum():.0f}; only whales that the judge is sure of: {100 * sum(r['right'] for r in sure) / max(sum(r['given'] for r in sure), 1):.0f}]")
+def sorting(R, whales, mics):
+    """Rule 4, for every whale that the ear hears; and the length of the head, for those with a distance.
+    The pieces of one whale at one microphone count together, as in the other rules. Until the review of 26 December, 17:50 UTC, the limits drew every piece alone, and nobody looked what happens without any one whale or microphone."""
+    P = [r for r in R if r["given"]]; U = {}; [U.setdefault((r["microphone"], r["likest"]), []).append(r) for r in P]; K = list(U); add = lambda G, a, b: np.array([[sum(r[c] for r in g) for g in G] for c in (a, b)], float); share = lambda x: x[0].sum() / x[1].sum()
+    def lot(x): i = np.random.default_rng(0).integers(0, x.shape[1], (10000, x.shape[1])); return np.quantile(x[0][i].sum(1) / x[1][i].sum(1), [.025, .975])
+    if P:
+        x = add(U.values(), "right", "given"); s, l = share(x), lot(x); drop = {f"microphone {m}": np.array([k[0] != m for k in K]) for m in mics if any(k[0] == m for k in K)} | {f"whale {w}": np.array([k[1] != w for k in K]) for w in whales if any(k[1] == w for k in K)}; w = {n: share(x[:, i]) for n, i in drop.items() if i.any()}; sure = [r for r in R if r["known"]]
+        print(f"\nRULE 4  {x[0].sum():.0f} of {x[1].sum():.0f} clicks are of the right whale, {say(s, l, 100)} in 100, asked for: 80 or more, lower limit 70 or more, 80 or more without any one: {word(len(K) >= PAIRS, s >= SHARE and l[0] >= LOW and min(w.values()) >= SHARE, l[1] < SHARE)}   [all clicks of the same minutes, not sorted: {100 * share(add([P], 'all_right', 'all_given')):.0f}; only whales that the judge is sure of: {100 * sum(r['right'] for r in sure) / max(sum(r['given'] for r in sure), 1):.0f}]\n        without", ", ".join(f"{n}: {100 * v:.0f}" for n, v in w.items()))
+        l = lot(add([[r] for r in P], "right", "given")); print(f"        the limits draw {len(K)} pairs of a whale and a microphone. With their {len(P)} pieces drawn one by one: {100 * l[0]:.0f} to {100 * l[1]:.0f}")
     Q = [r for r in R if r["counts"] and r["own_pulse"]]; D = [(abs(float(a["own_pulse"]) - float(b["own_pulse"])) <= .15, a["likest"] == b["likest"]) for i, a in enumerate(Q) for b in Q[i + 1:] if a["microphone"] != b["microphone"]]; near = lambda same: f"{sum(x for x, y in D if y == same)} of {sum(y == same for _, y in D)}"; print(f"\nSIZE  the whale's own later pulse at two microphones, within .15 ms: the same whale {near(True)}, two whales {near(False)}")
 
 

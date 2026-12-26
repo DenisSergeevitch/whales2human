@@ -27,4 +27,4 @@ The same whale:
    R: A 2 (3.27 ms, -19), A 5 (4.56 ms, -2), A 6 (2.31 ms, -8), A 7 (2.4 ms, -4), F 0 (4.69 ms, -19), F 2 (4.9 ms, -2)
    S: B 1 (7.19 ms, +0), B 2 (7.1 ms, -13), C 0 (7.23 ms, -29), E 1 (7.06 ms, -6)
 
-Rule 4 by clicks, as planned: 68 in 100. With every heard whale the same, whatever its number of clicks: 64
+Rule 4 by clicks, as planned: 68 in 100. With every pair of a whale and a microphone the same, whatever its number of clicks: 66. With every piece the same: 64

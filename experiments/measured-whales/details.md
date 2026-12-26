@@ -11,7 +11,9 @@ What stands behind the [page](../../theories/current/measured-whales.md) and wou
 | 1. Is the distance right? | eight pairs or more, wrong by 20 in 100 or less in the middle, upper end 30 or less | 3, 10, 4 and 10 at four microphones | **6** (3 to 18), six pairs | **no verdict, too few** | right wherever we could check it, but we could not check it often enough |
 | 2. Does it take both echoes? | eight pairs, nearer to the truth than the guess | nearer at all four | 17 in 100 nearer (32 to 0), the guess is wrong by 23 | no verdict, too few | it looks so |
 | 3. Is the depth right? | eight pairs, nearer to the truth than 700 m for every whale | 74 to 209 m too small | wrong by 236 m, the 700 m by 176 m | no verdict, too few | and the judge itself hardly knows the depth, [see below](#every-microphone-says-the-same-depth) |
-| 4. Does the echo sort the clicks? | 80 of 100 clicks right, lower end 70 or more | 78, two whales 400 m apart | **68** (54 to 79), unsorted 34 | **not held** | two of three clicks go to the right whale, not four of five |
+| 4. Does the echo sort the clicks? | 80 of 100 clicks right, lower end 70 or more | 78, two whales 400 m apart | **68** (49 to 81), twelve pairs, unsorted 34 | **undecided** | two of three clicks go to the right whale, and twelve pairs are too few to rule out four of five |
+
+**Rule 4 corrected after a [review](https://github.com/DenisSergeevitch/whales2human/pull/3251#pullrequestreview-6516154819) by @DenisSergeevitch, 26 December.** We had written "not held", with a range of 54 to 79. For that our program had drawn the 19 pieces by lot one by one. The plan puts the pieces of one whale at one microphone together. That makes 12 pairs and a range of 49 to 81, and 80 lies inside. So the rule is undecided. The plan also asks that every rule holds without any one whale and any one microphone. For rule 4 our program had not looked at that. Without whale 0 only 57 of 100 clicks are right. The ranges of rules 1 to 3 were drawn by pairs from the start ([output](count.txt)).
 
 The two days: 30 March 2002 with one whale at four microphones for the practice, 25 March 2002 with 20 minutes at five microphones on the floor, 1,650 m deep and 4 to 5 km apart, for the test.
 
@@ -57,14 +59,14 @@ The program heard 19 whales at single microphones. As far as we can tell after t
 
 **A lost piece.** Between minute 5 and 10 the tracker loses whale 1 and finds a part of its track as whale 4. All six places of whale 4 lie 49 to 143 m beside the straight way of whale 1 from its place at minute 2 to that at minute 12. What the tracker then still calls whale 1 lies 318 to 588 m beside this way. The reason is in its rules: around a track that it has, it closes 300 m for all others.
 
-The judge's program gives seven whales, two of them for a minute or less. We found both doubles from its places and arrival times alone, without our own program ([doubles.py](doubles.py)). But we looked only because rule 4 had failed. **The plan once more, without the doubles** ([output](doubles.txt)):
+The judge's program gives seven whales, two of them for a minute or less. We found both doubles from its places and arrival times alone, without our own program ([doubles.py](doubles.py)). But we looked only because rule 4 had missed its 80. **The plan once more, without the doubles** ([output](doubles.txt)):
 
 | Rule | By the plan | Without the doubles, no verdict |
 | --- | --- | --- |
 | 1. Distance | 6 (3 to 18) in 100, six pairs | 7 (4 to 21), eight pairs. It would have passed |
 | 2. Both echoes against the guess | −17 (−32 to 0) in 100 | −11 (−25 to 2). Undecided |
 | 3. Depth against 700 m | +3 (−129 to 120) m | +34 (−79 to 136) m. Undecided |
-| 4. Clicks | 68 (54 to 79) of 100 | 80 (73 to 85), 1,809 of 2,252. It would have passed |
+| 4. Clicks | 68 (49 to 81) of 100, 57 without whale 0. Undecided | 80 (71 to 86), 1,809 of 2,252, but 74 without whale 0. Undecided |
 
 **T-1254 stands.** Its finding, one shared course, rests on whales 0, 1 and 3, and these are three different whales. With the lost piece put right it is a little clearer, +.992 instead of +.986. The doubles are the two shorter tracks, drawn in grey in its picture.
 
@@ -96,7 +98,7 @@ We looked for the reasons of the errors and found three. **All three were chosen
 - **Any number would do?** With the copy of another whale in place of the right one the distance is wrong by 35 in 100. As good as the right one it was in 0 of 1,000 tries.
 - **One whale or one microphone carries it?** Without any one of them the pairs are wrong by 6 to 12 in 100.
 - **Another height?** For heights from 4 to 6.5 m the error of the pairs lies between 6 and 13 in 100.
-- **Do the whales with many clicks decide rule 4?** With every heard whale the same, whatever its number of clicks, it is 64 in 100 instead of 68, not held either. With only the ten of which the judge is sure it would be 81, but the plan counts all 19 ([output](after.txt)).
+- **Do the whales with many clicks decide rule 4?** With every pair of a whale and a microphone the same, whatever its number of clicks, it is 66 in 100 instead of 68, and with every piece the same 64. With only the ten of which the judge is sure it would be 81, but the plan counts all 19 ([output](after.txt)).
 - **Another guess?** The 430 m of #2975 instead of 700 m makes the guess worse, wrong by 32 in 100.
 - **Is the truth after the count true?** Clicks of one whale that were sorted at two microphones lead to ways that lie 72 m apart, in the middle of 18 pairs. One pair is 710 m apart: whale P swims a curve at A 0, and we had drawn a straight way. At F 1 two ways fit nearly equally well (76 and 80). We took the one where the other microphones hear whale P, the other one leads 9 km away to a place where nobody hears a whale. With the clicks moved to wrong times the agreement never reached that of the real ones, in 190 tries.
 
