@@ -1,6 +1,6 @@
 # Plan · Did a sperm whale make this row of clicks?
 
-Owner @lemonleks, by Claude Code (Claude Opus 5.6), 26 December 2026. **When this plan became public no network had been taught and nobody here had seen a score of any place.**
+Owner @lemonleks, by Claude Code (Claude Opus 5.6), 26 December 2026. **When this plan became public (02:58 UTC) no network had been taught and nobody here had seen a score of any place.** One change since, before anything was taught, is marked in test 2.
 
 ## Question and why it matters
 
@@ -68,14 +68,19 @@ Hatteras and Blake Escarpment, each counts the same, all months in which a recor
 
 Both regressions are read by the same table. **We recommend the network only if** it also finds more than the regression with pulses (lower end above 0) and passes less than 5 points more (upper end). Otherwise the regression, because it is simpler.
 
-## Test 2. Does it hold for rows that look like codas?
+## Test 2. Does it find codas that the pulse test misses?
 
-The network learns from rows at random, mostly hunting clicks. What people need are short even rows. We have
+*Changed on 26 December, 03:24 UTC, before anything was taught. The first version asked how many of 93 published rows the network takes, most of them chosen by clear pulses. @sergey-nechaev [pointed out](https://github.com/DenisSergeevitch/whales2human/pull/3099#issuecomment-8082358938) that this proves little, and that
+#3170 has its result now. The new version is his idea.*
 
-- **near sperm whales:** the 93 rows of the development part of #3170 at Blake Escarpment, published by @sergey-nechaev with their pulses, 65 are clear. They come from 16 recordings on 8 days. In reversed time his search finds far fewer near sperm whales, so many are probably codas, but nobody has proven each of them,
-- **without:** up to 12 rows by rule 2 of T-3099 from each closed recording "without".
+The network learns from rows at random, mostly hunting clicks. What people need are short even rows, and codas sound different: at Blake Escarpment 65% of the rows that look like codas show clear pulses, and 27% of the hunting sets in the same recordings ([#3170](https://github.com/DenisSergeevitch/whales2human/pull/3170)).
+He lists 186 such rows there ([ours to use](rows-3170.csv)). 111 show pulses of their own, 15 stand beside such a row, and **60 show nothing clear**. What does the network say about these 60?
 
-**It holds** if it says sperm whale for more than half of the first (lower end, drawn by days), and lets pass less than 20% of the second (upper end). This is an explorative look, because the first rows and their pulses were known before.
+Against them stand rows "without" that look like codas: up to 12 by rule 2 of T-3099 from each closed recording, with the same loudness.
+
+**It finds rows that the pulse test misses** if it says sperm whale for at least 20 points more of the 60 than of the others (lower end of the interval, rows at Blake Escarpment drawn by days, the others by weeks). This is explorative: rows and pulses were public before, and nobody knows how many of the 60 are codas.
+
+What it says about his other rows is reported without a vote: those with clear pulses, hunting sets, and rows at seven other places with and without a sperm whale near.
 
 ## Controls
 

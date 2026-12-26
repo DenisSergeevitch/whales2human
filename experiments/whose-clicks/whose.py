@@ -3,7 +3,7 @@
   python3 whose.py pack ROWS ROWS.npz                 all rows that rows.py cut, in one file
   python3 whose.py learn ROWS.npz MODELS STEPS        teaches the networks and the regressions at the open places, and sets the limits on fortnights that did not teach. Writes MODELS/*.pt, ways.json
   python3 whose.py score ROWS.npz MODELS PART         test 1. PART is check (the fortnights that did not teach) or closed (the places that nothing here has heard)
-  python3 whose.py codas ROWS.npz GIVEN.npz MODELS    test 2. GIVEN.npz holds the 93 rows of #3170 at Blake Escarpment
+  python3 whose.py codas ROWS.npz GIVEN.npz TABLE.csv MODELS   test 2. GIVEN.npz holds the rows of TABLE.csv, those of #3170 with loudness and what their pulses showed
   python3 whose.py apply GIVEN.npz MODELS OUT.csv.gz  what the ways say about rows of rows.py given
 
 The network gets 16 ms of each click from one hydrophone at a time, each click as loud as the others. It does not get the times of the clicks, their direction, their loudness, the place or the day.
@@ -413,24 +413,48 @@ def silence(rows, models):
     print("moments without a click: in order {:.3f} ({:.3f} to {:.3f}), 0.5 is chance".format(*order(quiet, np.ones(len(got), bool), v)))
 
 
-def codas(rows, given, models):
-    """Test 2: rows near sperm whales that somebody else has published, against rows that look like codas in closed recordings without one"""
+def codas(rows, given, table, models):
+    """Test 2, on the rows of #3170 that look like codas. What does the network say about those at Blake Escarpment whose clicks show no clear pulses?"""
     ways = json.loads((pathlib.Path(models) / "ways.json").read_text())
-    if len(given.side) != 93:
-        sys.exit(f"{len(given.side)} rows and not 93")
-    given.week = np.array([s[:8] for s in given.recording])  # drawn by days, there are only eight
-    none, clear = rows.like & ~rows.sperm, given["clear"] > 0
-    near, far = values(given, models, ways), values(rows, models, ways)
-    every = np.ones(93, bool)
-    print(
-        f"93 rows near sperm whales, {clear.sum()} with clear pulses, and {none.sum()} rows that look like codas without one, {len(set(rows.week[none]))} weeks"
-    )
-    print(f"  pulse test: {say(share(given, every, clear))} of the first, {say(share(rows, none, rows['clear'] > 0))} of the second")
+    with open(table) as f:
+        about = {(r["recorder"], r["recording"], round(float(r["times"].split()[0]), 2), r["kind"]): r for r in csv.DictReader(f)}
+    given.week = np.array([s[:8] for s in given.recording])  # drawn by days
+    near, far, group = values(given, models, ways), values(rows, models, ways), np.full(len(given.side), "", dtype="U60")
+    loud = np.zeros(len(group))
+    for kind in ("hunting", "backwards", "run"):  # a run wins if two sets begin with the same click
+        for n, key in enumerate(zip(given.recorder, given.recording, np.round(given["begin"], 2), strict=True)):
+            if r := about.get((*key, kind)):
+                shown = {"own pulses": "clear", "as its neighbour": "beside a clear one"}.get(r["shown_by"], "not clear")
+                place = (
+                    "Blake Escarpment"
+                    if r["recorder"].startswith("BLE")
+                    else "other places, " + ("a sperm whale near" if r["group"] == "near" else "none near")
+                )
+                group[n] = f"{place}, {shown}" if kind == "run" and place[0] == "B" else f"{place}, {kind}" if kind != "run" else place
+                loud[n] = float(r["loud"])
+    none = rows.like & ~rows.sperm
+    target = group == "Blake Escarpment, not clear"
+    level = np.digitize(loud, LEVELS)
+    print(f"{target.sum()} rows at Blake Escarpment without clear pulses, {none.sum()} rows without a sperm whale in {len(set(rows.week[none]))} weeks")
     for way, v in near.items():
-        yes, no = share(given, every, v > ways[way]["limit"]), share(rows, none, far[way] > ways[way]["limit"])
-        said = "it holds" if yes[1] > 0.5 and no[2] < 0.2 else "not shown"
-        some = f"{100 * (v[clear] > ways[way]['limit']).mean():.0f}% of those with clear pulses, {100 * (v[~clear] > ways[way]['limit']).mean():.0f}% of the others"
-        print(f"  {way}: {say(yes)} of the first ({some}), {say(no)} of the second -> {said}")
+        limit = ways[way]["limit"]
+        yes, passed, bins = share(given, target, v > limit), [], []
+        for b in np.unique(level[target]):  # rows without a sperm whale of the same loudness
+            k = none & (rows.level == b)
+            if k.sum() >= 5:
+                bins.append((level[target] == b).sum())
+                passed.append(share(rows, k, far[way] > limit))
+        w = np.array(bins) / sum(bins)
+        no = float(w @ [p[0] for p in passed])
+        low, high = no - np.sqrt((w**2) @ [(p[0] - p[1]) ** 2 for p in passed]), no + np.sqrt((w**2) @ [(p[2] - p[0]) ** 2 for p in passed])
+        more = yes[0] - no, yes[0] - no - np.hypot(yes[0] - yes[1], high - no), yes[0] - no + np.hypot(yes[2] - yes[0], no - low)
+        said = "it finds rows that the pulse test misses" if more[1] > MORE else "not shown"
+        print(f"  {way}: sperm whale for {say(yes)} of the first and {say((no, low, high))} of the second at the same loudness, {points(more)} -> {said}")
+    print("No vote: said to be a sperm whale by the network, by the regression with pulses, by the pulse test")
+    for name in np.unique(group[group != ""]):
+        k = group == name
+        both = [say(share(given, k, near[w] > ways[w]["limit"])) for w in ("network", "spectrum, fading and pulses")]
+        print(f"  {name}: {k.sum()} rows, {both[0]}, {both[1]}, {100 * (given['clear'][k] > 0).mean():.0f}%")
 
 
 def apply(rows, models, out):
@@ -447,7 +471,7 @@ def apply(rows, models, out):
 
 if __name__ == "__main__":
     step, *rest = sys.argv[1:] or [""]
-    if (step, len(rest)) not in {("pack", 2), ("learn", 3), ("score", 3), ("codas", 3), ("apply", 3)} or (
+    if (step, len(rest)) not in {("pack", 2), ("learn", 3), ("score", 3), ("codas", 4), ("apply", 3)} or (
         step == "score" and rest[2] not in ("check", "closed")
     ):
         sys.exit(__doc__)
@@ -458,6 +482,6 @@ if __name__ == "__main__":
     elif step == "score":
         score(Rows(rest[0], rest[2]), *rest[1:])
     elif step == "codas":
-        codas(Rows(rest[0], "closed"), Rows(rest[1], "given"), rest[2])
+        codas(Rows(rest[0], "closed"), Rows(rest[1], "given"), *rest[2:])
     else:
         apply(Rows(rest[0], "given"), *rest[1:])
