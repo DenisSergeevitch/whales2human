@@ -1819,6 +1819,8 @@ See the [opening memory replay](../theories/failed/address-memory.md#coverage-an
 
 [T02 · Gap order and the next role](https://github.com/DenisSergeevitch/whales2human/pull/2102) · @ERuban · [Plan](who-next/plan.md) · [Results and replay](who-next/README.md#reproduce). Matching got 40 of 87 choices right versus 57 for recency. Keeping only consecutive clear choices guarantees the first hit.
 
+[T02 · Middle-click timing audit](trio-middle/README.md#coverage-and-replay) · [Plan](trio-middle/plan.md). The best 1 ms gain over history was −0.007910. Rebuild the 182 S01 and 175 S19A choices and check the bounds by enumeration.
+
 See the [interleaved pair replay](../theories/current/interleaved.md#coverage-and-replay) for S01 quartet forecasts.
 
 See the [skipped turn replay](../theories/current/skipped-turn.md#coverage-and-replay) for S01 timing after a four-role cycle.
