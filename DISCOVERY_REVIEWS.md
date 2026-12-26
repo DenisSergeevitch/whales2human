@@ -4155,6 +4155,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 in [#1626](https://github.com/DenisSergeevitch/whales2human/pull/1626). No discovery changed. The [T-1626 sensitivity check](theories/failed/prefix-overlap.md) qualifies the daily score of #1383 on reused recordings. It establishes no new caller or listener result. The progress bar stays unchanged.*
 
+*Reviewed 2026-12-22 in [#1713](https://github.com/DenisSergeevitch/whales2human/pull/1713) by @SeiOkami. No discovery changed. [T-416 Sequential sources](theories/current/sequential-sources.md) yielded zero pace-matched changes versus repetitions across 14 spent dates, so the response contrast is unestimated.*
+
 *Reviewed 2026-12-22 in [#1387](https://github.com/DenisSergeevitch/whales2human/pull/1387). No discovery changed. [Back to the depth of a good hunt?](theories/failed/good-hunt.md) finds no return on 29 dates. More feeding buzzes did not bring the next hunt nearer in depth (-.18, one-sided p .997). The opposite sign is not stable. It concerns single whales, not communication. No progress check moves.*
 
 *Reviewed 2026-12-22 by @SeiOkami in [#1454](https://github.com/DenisSergeevitch/whales2human/pull/1454). No discovery changed. [Roll after five clicks](theories/failed/coda-roll.md) tested 348 exploratory forecasts on reused dates. Adding within-coda slowing raised error from .174091 to .175569, against .144599 for repeating recent roll. Source credit remains provisional.*
