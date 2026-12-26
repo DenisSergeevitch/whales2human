@@ -1,0 +1,13 @@
+recount S19A disputed rows flagged: 109; tags spanning >1 date: 0
+recount S19A tally: {'wearer': 1423, 'fewer than 2 earlier': 43, 'scored': 1112, 'gap rule': 162, 'disputed': 106} dev 890 later 222
+recount S04 sw140a/sw140b disputed rows flagged: 0
+recount S04 tally: {'wearer': 228, 'fewer than 2 earlier': 34, 'scored': 192, 'gap rule': 2}
+recount: dev rows 890, S04 rows 192, theta +0.874
+recount S04 G -0.0167, file bootstrap [-0.0669, +0.0419]
+  sw140a n 31 gain +0.0663
+  sw140b n 82 gain -0.1057
+  sw143a n 79 gain +0.0430
+  placebo rows 175: cue -0.0214, t-3 placebo +0.0094
+RECOUNT VERDICT: FAIL
+recount S19A later: n 222, gain -0.0177
+recount post hoc (a) cue over the three-term rival, S04: +0.0529; (c) recent mix over the three-term rival, S04: +0.0373

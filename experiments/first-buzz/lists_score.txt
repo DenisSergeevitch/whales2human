@@ -1,0 +1,235 @@
+lists here that #2964 calls not whole: sw05_199c (32%), sw17_186a (45%), sw19_241b (55%), sw19_243a (8%), sw19_245a (64%), sw19_259b (80%)
+held-out lists without known exposure: 13, whole 3, not whole 0, not compared by #2964 10
+held-out lists with sonar exposure: 23, whole 18, not whole 5, not compared by #2964 0
+development lists: 12, whole 4, not whole 1, not compared 7
+
+--- 0 frozen, all 48 lists ---
+[0 frozen, all 48 lists] development: tags 12 dates 9 hunts 133 first buzzes 126 points 6744 positive 747 abstained 220
+[0 frozen, all 48 lists] held out: tags 36 dates 29 hunts 691 first buzzes 643 points 30832 positive 3743 abstained 2778
+[0 frozen, all 48 lists | (t+10, t+70]] dev points 6744 events 747 | held points 30832 events 3743 dates 29
+[0 frozen, all 48 lists | (t+10, t+70]] dev slope of log gap -1.511 per log unit | held loss R 0.34714 F 0.34949 gain -0.00235 nats/pt  95% date CI -0.00604 .. +0.00151
+[0 frozen, all 48 lists | (t+10, t+70]]   site Azores     points   2285 events  252 gain -0.02694
+[0 frozen, all 48 lists | (t+10, t+70]]   site Dominica   points   1037 events  197 gain -0.00409
+[0 frozen, all 48 lists | (t+10, t+70]]   site Norway     points  27510 events 3294 gain -0.00024
+[0 frozen, all 48 lists | (t+10, t+70]]   without one date: min gain -0.00295 (drop Norway:sw19_259), max -0.00169; dates with gain>0: 13/29
+[0 frozen, all 48 lists | (t+30, t+90]] dev points 6485 events 742 | held points 29483 events 3684 dates 29
+[0 frozen, all 48 lists | (t+30, t+90]] dev slope of log gap -1.277 per log unit | held loss R 0.35495 F 0.35764 gain -0.00269 nats/pt  95% date CI -0.00598 .. +0.00059
+[0 frozen, all 48 lists | (t+30, t+90]]   site Azores     points   2201 events  252 gain -0.02216
+[0 frozen, all 48 lists | (t+30, t+90]]   site Dominica   points    971 events  197 gain +0.00326
+[0 frozen, all 48 lists | (t+30, t+90]]   site Norway     points  26311 events 3235 gain -0.00128
+[0 frozen, all 48 lists | (t+30, t+90]]   without one date: min gain -0.00334 (drop Norway:sw19_241), max -0.00206; dates with gain>0: 12/29
+[0 frozen, all 48 lists] rules 1 to 4: yes no no no -> NOT HELD
+[0 frozen, all 48 lists | (t+10, t+70]] no known exposure: tags 13 dates 12 points 4929 (16.0%) first buzzes 114 gain -0.01473  95% date CI -0.02404 .. -0.00478
+[0 frozen, all 48 lists | (t+10, t+70]] sonar exposure: tags 23 dates 20 points 25903 (84.0%) first buzzes 529 gain +0.00001  95% date CI -0.00336 .. +0.00388
+[0 frozen, all 48 lists | (t+30, t+90]] no known exposure: tags 13 dates 12 points 4698 (15.9%) first buzzes 114 gain -0.01184  95% date CI -0.01997 .. -0.00335
+[0 frozen, all 48 lists | (t+30, t+90]] sonar exposure: tags 23 dates 20 points 24785 (84.1%) first buzzes 521 gain -0.00096  95% date CI -0.00396 .. +0.00239
+[0 frozen, all 48 lists] 6 site-years: 95% -0.01164 .. +0.00002; Azores:2021 -0.02694, Dominica:2017 +0.00887, Dominica:2018 -0.00573, Norway:2016 -0.00013, Norway:2017 -0.00089, Norway:2019 +0.00030
+[0 frozen, all 48 lists] refitted on held out: slope -0.779, in-sample gain +0.00215; median gap Norway 0.780 s, Azores 0.543 s
+[0 frozen, all 48 lists] (t+10, t+40]: gain -0.00038
+[0 frozen, all 48 lists] (t+10, t+130]: gain -0.00109
+[0 frozen, all 48 lists | relative pace] dev points 6584 events 746 | held points 29936 events 3720 dates 29
+[0 frozen, all 48 lists | relative pace] dev slope of log gap -1.291 per log unit | held loss R 0.35316 F 0.36175 gain -0.00860 nats/pt  95% date CI -0.01383 .. -0.00427
+[0 frozen, all 48 lists | relative pace]   site Azores     points   2243 events  252 gain -0.00605
+[0 frozen, all 48 lists | relative pace]   site Dominica   points    998 events  197 gain -0.02911
+[0 frozen, all 48 lists | relative pace]   site Norway     points  26695 events 3271 gain -0.00804
+[0 frozen, all 48 lists | relative pace]   without one date: min gain -0.00995 (drop Norway:sw16_126), max -0.00748; dates with gain>0: 6/29
+[0 frozen, all 48 lists | current gap, common rows] dev points 6103 events 736 | held points 27302 events 3624 dates 29
+[0 frozen, all 48 lists | current gap, common rows] dev slope of log gap -1.459 per log unit | held loss R 0.37161 F 0.37525 gain -0.00365 nats/pt  95% date CI -0.00738 .. +0.00012
+[0 frozen, all 48 lists | current gap, common rows]   site Azores     points   2093 events  252 gain -0.02886
+[0 frozen, all 48 lists | current gap, common rows]   site Dominica   points    888 events  196 gain -0.00769
+[0 frozen, all 48 lists | current gap, common rows]   site Norway     points  24321 events 3176 gain -0.00133
+[0 frozen, all 48 lists | gap 60-90 s old, common rows] dev points 6103 events 736 | held points 27302 events 3624 dates 29
+[0 frozen, all 48 lists | gap 60-90 s old, common rows] dev slope of log gap -0.990 per log unit | held loss R 0.37161 F 0.36987 gain +0.00174 nats/pt  95% date CI -0.00149 .. +0.00545
+[0 frozen, all 48 lists | gap 60-90 s old, common rows]   site Azores     points   2093 events  252 gain -0.01508
+[0 frozen, all 48 lists | gap 60-90 s old, common rows]   site Dominica   points    888 events  196 gain +0.01913
+[0 frozen, all 48 lists | gap 60-90 s old, common rows]   site Norway     points  24321 events 3176 gain +0.00255
+
+--- 1 without sw19_243a ---
+[1 without sw19_243a] development: tags 12 dates 9 hunts 133 first buzzes 126 points 6744 positive 747 abstained 220
+[1 without sw19_243a] held out: tags 35 dates 28 hunts 671 first buzzes 629 points 30614 positive 3700 abstained 2311
+[1 without sw19_243a | (t+10, t+70]] dev points 6744 events 747 | held points 30614 events 3700 dates 28
+[1 without sw19_243a | (t+10, t+70]] dev slope of log gap -1.511 per log unit | held loss R 0.34407 F 0.34699 gain -0.00292 nats/pt  95% date CI -0.00660 .. +0.00036
+[1 without sw19_243a | (t+10, t+70]]   site Azores     points   2285 events  252 gain -0.02694
+[1 without sw19_243a | (t+10, t+70]]   site Dominica   points   1037 events  197 gain -0.00409
+[1 without sw19_243a | (t+10, t+70]]   site Norway     points  27292 events 3251 gain -0.00086
+[1 without sw19_243a | (t+10, t+70]]   without one date: min gain -0.00354 (drop Norway:sw19_259), max -0.00229; dates with gain>0: 12/28
+[1 without sw19_243a | (t+30, t+90]] dev points 6485 events 742 | held points 29290 events 3658 dates 28
+[1 without sw19_243a | (t+30, t+90]] dev slope of log gap -1.277 per log unit | held loss R 0.35424 F 0.35706 gain -0.00281 nats/pt  95% date CI -0.00608 .. +0.00037
+[1 without sw19_243a | (t+30, t+90]]   site Azores     points   2201 events  252 gain -0.02216
+[1 without sw19_243a | (t+30, t+90]]   site Dominica   points    971 events  197 gain +0.00326
+[1 without sw19_243a | (t+30, t+90]]   site Norway     points  26118 events 3209 gain -0.00141
+[1 without sw19_243a | (t+30, t+90]]   without one date: min gain -0.00347 (drop Norway:sw19_241), max -0.00218; dates with gain>0: 11/28
+[1 without sw19_243a] rules 1 to 4: yes no no no -> NOT HELD
+[1 without sw19_243a | (t+10, t+70]] no known exposure: tags 13 dates 12 points 4929 (16.1%) first buzzes 114 gain -0.01473  95% date CI -0.02404 .. -0.00478
+[1 without sw19_243a | (t+10, t+70]] sonar exposure: tags 22 dates 19 points 25685 (83.9%) first buzzes 515 gain -0.00065  95% date CI -0.00397 .. +0.00278
+[1 without sw19_243a | (t+30, t+90]] no known exposure: tags 13 dates 12 points 4698 (16.0%) first buzzes 114 gain -0.01184  95% date CI -0.02011 .. -0.00315
+[1 without sw19_243a | (t+30, t+90]] sonar exposure: tags 22 dates 19 points 24592 (84.0%) first buzzes 513 gain -0.00109  95% date CI -0.00418 .. +0.00253
+[1 without sw19_243a] 6 site-years: 95% -0.01183 .. -0.00047; Azores:2021 -0.02694, Dominica:2017 +0.00887, Dominica:2018 -0.00573, Norway:2016 -0.00013, Norway:2017 -0.00089, Norway:2019 -0.00176
+[1 without sw19_243a] refitted on held out: slope -0.743, in-sample gain +0.00193; median gap Norway 0.780 s, Azores 0.543 s
+[1 without sw19_243a] (t+10, t+40]: gain -0.00089
+[1 without sw19_243a] (t+10, t+130]: gain -0.00165
+[1 without sw19_243a | relative pace] dev points 6584 events 746 | held points 29738 events 3687 dates 28
+[1 without sw19_243a | relative pace] dev slope of log gap -1.291 per log unit | held loss R 0.35152 F 0.35994 gain -0.00842 nats/pt  95% date CI -0.01361 .. -0.00412
+[1 without sw19_243a | relative pace]   site Azores     points   2243 events  252 gain -0.00605
+[1 without sw19_243a | relative pace]   site Dominica   points    998 events  197 gain -0.02911
+[1 without sw19_243a | relative pace]   site Norway     points  26497 events 3238 gain -0.00784
+[1 without sw19_243a | relative pace]   without one date: min gain -0.00976 (drop Norway:sw16_126), max -0.00728; dates with gain>0: 6/28
+[1 without sw19_243a | current gap, common rows] dev points 6103 events 736 | held points 27171 events 3608 dates 28
+[1 without sw19_243a | current gap, common rows] dev slope of log gap -1.459 per log unit | held loss R 0.37148 F 0.37531 gain -0.00382 nats/pt  95% date CI -0.00770 .. -0.00038
+[1 without sw19_243a | current gap, common rows]   site Azores     points   2093 events  252 gain -0.02886
+[1 without sw19_243a | current gap, common rows]   site Dominica   points    888 events  196 gain -0.00769
+[1 without sw19_243a | current gap, common rows]   site Norway     points  24190 events 3160 gain -0.00152
+[1 without sw19_243a | gap 60-90 s old, common rows] dev points 6103 events 736 | held points 27171 events 3608 dates 28
+[1 without sw19_243a | gap 60-90 s old, common rows] dev slope of log gap -0.990 per log unit | held loss R 0.37148 F 0.36984 gain +0.00164 nats/pt  95% date CI -0.00162 .. +0.00522
+[1 without sw19_243a | gap 60-90 s old, common rows]   site Azores     points   2093 events  252 gain -0.01508
+[1 without sw19_243a | gap 60-90 s old, common rows]   site Dominica   points    888 events  196 gain +0.01913
+[1 without sw19_243a | gap 60-90 s old, common rows]   site Norway     points  24190 events 3160 gain +0.00244
+recount.py, its own code and draws:
+primary: dev 6744 pts 747 ev; held 30614 pts 3700 ev, 28 dates
+primary: dev slope -1.511; held loss R 0.34407 F 0.34699 gain -0.00292 CI -0.00660 .. +0.00041
+   Azores      2285 pts gain -0.02694
+   Dominica    1037 pts gain -0.00410
+   Norway     27292 pts gain -0.00086
++30 s: dev 6485 pts 742 ev; held 29290 pts 3658 ev, 28 dates
++30 s: dev slope -1.277; held loss R 0.35424 F 0.35706 gain -0.00281 CI -0.00598 .. +0.00033
+   Azores      2201 pts gain -0.02216
+   Dominica     971 pts gain +0.00326
+   Norway     26118 pts gain -0.00141
+rules 1 to 4: yes no no no -> NOT HELD
+
+--- 2 without sw19_241a, sw19_243a kept ---
+[2 without sw19_241a, sw19_243a kept] development: tags 12 dates 9 hunts 133 first buzzes 126 points 6744 positive 747 abstained 220
+[2 without sw19_241a, sw19_243a kept] held out: tags 35 dates 29 hunts 665 first buzzes 619 points 29901 positive 3600 abstained 2633
+[2 without sw19_241a, sw19_243a kept | (t+10, t+70]] dev points 6744 events 747 | held points 29901 events 3600 dates 29
+[2 without sw19_241a, sw19_243a kept | (t+10, t+70]] dev slope of log gap -1.511 per log unit | held loss R 0.34582 F 0.34831 gain -0.00249 nats/pt  95% date CI -0.00622 .. +0.00150
+[2 without sw19_241a, sw19_243a kept | (t+10, t+70]]   site Azores     points   2285 events  252 gain -0.02694
+[2 without sw19_241a, sw19_243a kept | (t+10, t+70]]   site Dominica   points   1037 events  197 gain -0.00409
+[2 without sw19_241a, sw19_243a kept | (t+10, t+70]]   site Norway     points  26579 events 3151 gain -0.00032
+[2 without sw19_241a, sw19_243a kept | (t+10, t+70]]   without one date: min gain -0.00311 (drop Norway:sw19_259), max -0.00181; dates with gain>0: 13/29
+[2 without sw19_241a, sw19_243a kept | (t+30, t+90]] dev points 6485 events 742 | held points 28603 events 3541 dates 29
+[2 without sw19_241a, sw19_243a kept | (t+30, t+90]] dev slope of log gap -1.277 per log unit | held loss R 0.35321 F 0.35625 gain -0.00304 nats/pt  95% date CI -0.00615 .. +0.00024
+[2 without sw19_241a, sw19_243a kept | (t+30, t+90]]   site Azores     points   2201 events  252 gain -0.02216
+[2 without sw19_241a, sw19_243a kept | (t+30, t+90]]   site Dominica   points    971 events  197 gain +0.00326
+[2 without sw19_241a, sw19_243a kept | (t+30, t+90]]   site Norway     points  25431 events 3092 gain -0.00162
+[2 without sw19_241a, sw19_243a kept | (t+30, t+90]]   without one date: min gain -0.00361 (drop Norway:sw19_254), max -0.00240; dates with gain>0: 12/29
+[2 without sw19_241a, sw19_243a kept] rules 1 to 4: yes no no no -> NOT HELD
+[2 without sw19_241a, sw19_243a kept | (t+10, t+70]] no known exposure: tags 13 dates 12 points 4929 (16.5%) first buzzes 114 gain -0.01473  95% date CI -0.02404 .. -0.00478
+[2 without sw19_241a, sw19_243a kept | (t+10, t+70]] sonar exposure: tags 22 dates 20 points 24972 (83.5%) first buzzes 505 gain -0.00007  95% date CI -0.00350 .. +0.00395
+[2 without sw19_241a, sw19_243a kept | (t+30, t+90]] no known exposure: tags 13 dates 12 points 4698 (16.4%) first buzzes 114 gain -0.01184  95% date CI -0.01997 .. -0.00335
+[2 without sw19_241a, sw19_243a kept | (t+30, t+90]] sonar exposure: tags 22 dates 20 points 23905 (83.6%) first buzzes 497 gain -0.00131  95% date CI -0.00411 .. +0.00206
+[2 without sw19_241a, sw19_243a kept] 6 site-years: 95% -0.01183 .. -0.00013; Azores:2021 -0.02694, Dominica:2017 +0.00887, Dominica:2018 -0.00573, Norway:2016 -0.00013, Norway:2017 -0.00089, Norway:2019 +0.00007
+
+--- 3 without the 5 held-out short lists ---
+[3 without the 5 held-out short lists] development: tags 12 dates 9 hunts 133 first buzzes 126 points 6744 positive 747 abstained 220
+[3 without the 5 held-out short lists] held out: tags 31 dates 27 hunts 583 first buzzes 546 points 26592 positive 3219 abstained 1918
+[3 without the 5 held-out short lists | (t+10, t+70]] dev points 6744 events 747 | held points 26592 events 3219 dates 27
+[3 without the 5 held-out short lists | (t+10, t+70]] dev slope of log gap -1.511 per log unit | held loss R 0.34254 F 0.34611 gain -0.00356 nats/pt  95% date CI -0.00757 .. -0.00011
+[3 without the 5 held-out short lists | (t+10, t+70]]   site Azores     points   2285 events  252 gain -0.02694
+[3 without the 5 held-out short lists | (t+10, t+70]]   site Dominica   points   1037 events  197 gain -0.00409
+[3 without the 5 held-out short lists | (t+10, t+70]]   site Norway     points  23270 events 2770 gain -0.00124
+[3 without the 5 held-out short lists | (t+10, t+70]]   without one date: min gain -0.00425 (drop Norway:sw17_184), max -0.00288; dates with gain>0: 11/27
+[3 without the 5 held-out short lists | (t+30, t+90]] dev points 6485 events 742 | held points 25442 events 3188 dates 27
+[3 without the 5 held-out short lists | (t+30, t+90]] dev slope of log gap -1.277 per log unit | held loss R 0.35406 F 0.35737 gain -0.00332 nats/pt  95% date CI -0.00654 .. -0.00004
+[3 without the 5 held-out short lists | (t+30, t+90]]   site Azores     points   2201 events  252 gain -0.02216
+[3 without the 5 held-out short lists | (t+30, t+90]]   site Dominica   points    971 events  197 gain +0.00326
+[3 without the 5 held-out short lists | (t+30, t+90]]   site Norway     points  22270 events 2739 gain -0.00174
+[3 without the 5 held-out short lists | (t+30, t+90]]   without one date: min gain -0.00397 (drop Norway:sw19_254), max -0.00260; dates with gain>0: 10/27
+[3 without the 5 held-out short lists] rules 1 to 4: yes no no no -> NOT HELD
+[3 without the 5 held-out short lists | (t+10, t+70]] no known exposure: tags 13 dates 12 points 4929 (18.5%) first buzzes 114 gain -0.01473  95% date CI -0.02404 .. -0.00478
+[3 without the 5 held-out short lists | (t+10, t+70]] sonar exposure: tags 18 dates 17 points 21663 (81.5%) first buzzes 432 gain -0.00102  95% date CI -0.00419 .. +0.00229
+[3 without the 5 held-out short lists | (t+30, t+90]] no known exposure: tags 13 dates 12 points 4698 (18.5%) first buzzes 114 gain -0.01184  95% date CI -0.01992 .. -0.00333
+[3 without the 5 held-out short lists | (t+30, t+90]] sonar exposure: tags 18 dates 17 points 20744 (81.5%) first buzzes 431 gain -0.00139  95% date CI -0.00425 .. +0.00208
+[3 without the 5 held-out short lists] 6 site-years: 95% -0.01361 .. +0.00018; Azores:2021 -0.02694, Dominica:2017 +0.00887, Dominica:2018 -0.00573, Norway:2016 -0.00013, Norway:2017 +0.00073, Norway:2019 -0.00578
+
+--- 4 without all 6 short lists, refitted ---
+[4 without all 6 short lists, refitted] development: tags 11 dates 8 hunts 126 first buzzes 120 points 6441 positive 711 abstained 194
+[4 without all 6 short lists, refitted] held out: tags 31 dates 27 hunts 583 first buzzes 546 points 26592 positive 3219 abstained 1918
+[4 without all 6 short lists, refitted | (t+10, t+70]] dev points 6441 events 711 | held points 26592 events 3219 dates 27
+[4 without all 6 short lists, refitted | (t+10, t+70]] dev slope of log gap -1.788 per log unit | held loss R 0.34457 F 0.35396 gain -0.00940 nats/pt  95% date CI -0.01689 .. -0.00352
+[4 without all 6 short lists, refitted | (t+10, t+70]]   site Azores     points   2285 events  252 gain -0.04817
+[4 without all 6 short lists, refitted | (t+10, t+70]]   site Dominica   points   1037 events  197 gain -0.03210
+[4 without all 6 short lists, refitted | (t+10, t+70]]   site Norway     points  23270 events 2770 gain -0.00458
+[4 without all 6 short lists, refitted | (t+10, t+70]]   without one date: min gain -0.01053 (drop Norway:sw17_184), max -0.00809; dates with gain>0: 8/27
+[4 without all 6 short lists, refitted | (t+30, t+90]] dev points 6194 events 706 | held points 25442 events 3188 dates 27
+[4 without all 6 short lists, refitted | (t+30, t+90]] dev slope of log gap -1.527 per log unit | held loss R 0.35590 F 0.36407 gain -0.00816 nats/pt  95% date CI -0.01417 .. -0.00330
+[4 without all 6 short lists, refitted | (t+30, t+90]]   site Azores     points   2201 events  252 gain -0.03997
+[4 without all 6 short lists, refitted | (t+30, t+90]]   site Dominica   points    971 events  197 gain -0.02133
+[4 without all 6 short lists, refitted | (t+30, t+90]]   site Norway     points  22270 events 2739 gain -0.00445
+[4 without all 6 short lists, refitted | (t+30, t+90]]   without one date: min gain -0.00893 (drop Norway:sw19_254), max -0.00706; dates with gain>0: 7/27
+[4 without all 6 short lists, refitted] rules 1 to 4: yes no no no -> NOT HELD
+[4 without all 6 short lists, refitted | (t+10, t+70]] no known exposure: tags 13 dates 12 points 4929 (18.5%) first buzzes 114 gain -0.03263  95% date CI -0.04767 .. -0.01630
+[4 without all 6 short lists, refitted | (t+10, t+70]] sonar exposure: tags 18 dates 17 points 21663 (81.5%) first buzzes 432 gain -0.00411  95% date CI -0.01026 .. +0.00095
+[4 without all 6 short lists, refitted | (t+30, t+90]] no known exposure: tags 13 dates 12 points 4698 (18.5%) first buzzes 114 gain -0.02724  95% date CI -0.03986 .. -0.01455
+[4 without all 6 short lists, refitted | (t+30, t+90]] sonar exposure: tags 18 dates 17 points 20744 (81.5%) first buzzes 431 gain -0.00384  95% date CI -0.00880 .. +0.00069
+[4 without all 6 short lists, refitted] 6 site-years: 95% -0.02842 .. -0.00254; Azores:2021 -0.04817, Dominica:2017 +0.01391, Dominica:2018 -0.03789, Norway:2016 -0.00077, Norway:2017 -0.00366, Norway:2019 -0.01272
+
+--- 5 held-out lists that are whole ---
+[5 held-out lists that are whole] development: tags 12 dates 9 hunts 133 first buzzes 126 points 6744 positive 747 abstained 220
+[5 held-out lists that are whole] held out: tags 21 dates 18 hunts 504 first buzzes 467 points 23171 positive 2747 abstained 1713
+[5 held-out lists that are whole | (t+10, t+70]] dev points 6744 events 747 | held points 23171 events 2747 dates 18
+[5 held-out lists that are whole | (t+10, t+70]] dev slope of log gap -1.511 per log unit | held loss R 0.34098 F 0.34216 gain -0.00118 nats/pt  95% date CI -0.00422 .. +0.00200
+[5 held-out lists that are whole | (t+10, t+70]]   site Norway     points  23171 events 2747 gain -0.00118
+[5 held-out lists that are whole | (t+10, t+70]]   without one date: min gain -0.00182 (drop Norway:sw17_184), max -0.00056; dates with gain>0: 9/18
+[5 held-out lists that are whole | (t+30, t+90]] dev points 6485 events 742 | held points 22179 events 2717 dates 18
+[5 held-out lists that are whole | (t+30, t+90]] dev slope of log gap -1.277 per log unit | held loss R 0.35216 F 0.35383 gain -0.00168 nats/pt  95% date CI -0.00444 .. +0.00144
+[5 held-out lists that are whole | (t+30, t+90]]   site Norway     points  22179 events 2717 gain -0.00168
+[5 held-out lists that are whole | (t+30, t+90]]   without one date: min gain -0.00237 (drop Norway:sw19_254), max -0.00100; dates with gain>0: 7/18
+[5 held-out lists that are whole] rules 1 to 4: yes no no no -> NOT HELD
+[5 held-out lists that are whole | (t+10, t+70]] no known exposure: tags 3 dates 3 points 1508 (6.5%) first buzzes 35 gain -0.00348  95% date CI -0.02701 .. +0.00432
+[5 held-out lists that are whole | (t+10, t+70]] sonar exposure: tags 18 dates 17 points 21663 (93.5%) first buzzes 432 gain -0.00102  95% date CI -0.00411 .. +0.00219
+[5 held-out lists that are whole | (t+30, t+90]] no known exposure: tags 3 dates 3 points 1435 (6.5%) first buzzes 35 gain -0.00587  95% date CI -0.02980 .. +0.00158
+[5 held-out lists that are whole | (t+30, t+90]] sonar exposure: tags 18 dates 17 points 20744 (93.5%) first buzzes 431 gain -0.00139  95% date CI -0.00431 .. +0.00202
+[5 held-out lists that are whole] 3 site-years: 95% -0.00560 .. +0.00073; Norway:2016 -0.00013, Norway:2017 +0.00073, Norway:2019 -0.00560
+
+--- 6 those of 5 with 80% of their buzzes marked ---
+[6 those of 5 with 80% of their buzzes marked] development: tags 12 dates 9 hunts 133 first buzzes 126 points 6744 positive 747 abstained 220
+[6 those of 5 with 80% of their buzzes marked] held out: tags 16 dates 14 hunts 352 first buzzes 336 points 15265 positive 1998 abstained 1168
+[6 those of 5 with 80% of their buzzes marked | (t+10, t+70]] dev points 6744 events 747 | held points 15265 events 1998 dates 14
+[6 those of 5 with 80% of their buzzes marked | (t+10, t+70]] dev slope of log gap -1.511 per log unit | held loss R 0.36425 F 0.36588 gain -0.00163 nats/pt  95% date CI -0.00598 .. +0.00264
+[6 those of 5 with 80% of their buzzes marked | (t+10, t+70]]   site Norway     points  15265 events 1998 gain -0.00163
+[6 those of 5 with 80% of their buzzes marked | (t+10, t+70]]   without one date: min gain -0.00268 (drop Norway:sw17_184), max -0.00070; dates with gain>0: 7/14
+[6 those of 5 with 80% of their buzzes marked | (t+30, t+90]] dev points 6485 events 742 | held points 14565 events 1985 dates 14
+[6 those of 5 with 80% of their buzzes marked | (t+30, t+90]] dev slope of log gap -1.277 per log unit | held loss R 0.37783 F 0.37919 gain -0.00136 nats/pt  95% date CI -0.00555 .. +0.00269
+[6 those of 5 with 80% of their buzzes marked | (t+30, t+90]]   site Norway     points  14565 events 1985 gain -0.00136
+[6 those of 5 with 80% of their buzzes marked | (t+30, t+90]]   without one date: min gain -0.00243 (drop Norway:sw19_254), max -0.00060; dates with gain>0: 6/14
+[6 those of 5 with 80% of their buzzes marked] rules 1 to 4: yes no no no -> NOT HELD
+[6 those of 5 with 80% of their buzzes marked | (t+10, t+70]] no known exposure: tags 1 dates 1 points 248 (1.6%) first buzzes 9 gain -0.02701  95% date CI -0.02701 .. -0.02701
+[6 those of 5 with 80% of their buzzes marked | (t+10, t+70]] sonar exposure: tags 15 dates 14 points 15017 (98.4%) first buzzes 327 gain -0.00121  95% date CI -0.00552 .. +0.00248
+[6 those of 5 with 80% of their buzzes marked | (t+30, t+90]] no known exposure: tags 1 dates 1 points 230 (1.6%) first buzzes 9 gain -0.02980  95% date CI -0.02980 .. -0.02980
+[6 those of 5 with 80% of their buzzes marked | (t+30, t+90]] sonar exposure: tags 15 dates 14 points 14335 (98.4%) first buzzes 327 gain -0.00091  95% date CI -0.00477 .. +0.00312
+[6 those of 5 with 80% of their buzzes marked] 3 site-years: 95% -0.00560 .. +0.00073; Norway:2016 +0.00047, Norway:2017 +0.00073, Norway:2019 -0.00560
+
+--- together ---
+0 frozen, all 48 lists: slope -1.511, gain -0.00235 (change +0.00000), lower bound -0.00604, sites above zero 0 of 3, 30 s lead -0.00269 -> NOT HELD
+1 without sw19_243a: slope -1.511, gain -0.00292 (change -0.00057), lower bound -0.00660, sites above zero 0 of 3, 30 s lead -0.00281 -> NOT HELD
+2 without sw19_241a, sw19_243a kept: slope -1.511, gain -0.00249 (change -0.00014), lower bound -0.00622, sites above zero 0 of 3, 30 s lead -0.00304 -> NOT HELD
+3 without the 5 held-out short lists: slope -1.511, gain -0.00356 (change -0.00121), lower bound -0.00757, sites above zero 0 of 3, 30 s lead -0.00332 -> NOT HELD
+4 without all 6 short lists, refitted: slope -1.788, gain -0.00940 (change -0.00705), lower bound -0.01689, sites above zero 0 of 3, 30 s lead -0.00816 -> NOT HELD
+5 held-out lists that are whole: slope -1.511, gain -0.00118 (change +0.00117), lower bound -0.00422, sites above zero 0 of 1, 30 s lead -0.00168 -> NOT HELD
+6 those of 5 with 80% of their buzzes marked: slope -1.511, gain -0.00163 (change +0.00072), lower bound -0.00598, sites above zero 0 of 1, 30 s lead -0.00136 -> NOT HELD
+
+--- the fit without each development list in turn, gain at (t+10, t+70] with 95% date CI ---
+   development without none      | all 36 -0.00235 (-0.00604 .. +0.00151) | without sw19_243a -0.00292 (-0.00660 .. +0.00036) | no known exposure -0.01473 (-0.02406 .. -0.00504)
+   development without pm13_056a | all 36 -0.00158 (-0.00517 .. +0.00197) | without sw19_243a -0.00211 (-0.00556 .. +0.00099) | no known exposure -0.01338 (-0.02250 .. -0.00420)
+   development without pm13_061a | all 36 -0.00137 (-0.00487 .. +0.00195) | without sw19_243a -0.00190 (-0.00567 .. +0.00098) | no known exposure -0.01507 (-0.02506 .. -0.00558)
+   development without pm13_061b | all 36 -0.00199 (-0.00509 .. +0.00110) | without sw19_243a -0.00250 (-0.00586 .. +0.00023) | no known exposure -0.01213 (-0.02112 .. -0.00310)
+   development without sw03_249c | all 36 -0.00161 (-0.00467 .. +0.00166) | without sw19_243a -0.00213 (-0.00537 .. +0.00073) | no known exposure -0.01191 (-0.01985 .. -0.00357)
+   development without sw03_253a | all 36 -0.00143 (-0.00516 .. +0.00254) | without sw19_243a -0.00200 (-0.00570 .. +0.00143) | no known exposure -0.01180 (-0.02230 .. -0.00068)
+   development without sw03_253b | all 36 -0.00204 (-0.00740 .. +0.00325) | without sw19_243a -0.00268 (-0.00803 .. +0.00202) | no known exposure -0.01968 (-0.03288 .. -0.00617)
+   development without sw03_253c | all 36 -0.00238 (-0.00616 .. +0.00160) | without sw19_243a -0.00296 (-0.00670 .. +0.00061) | no known exposure -0.01243 (-0.02274 .. -0.00188)
+   development without sw05_196a | all 36 -0.00128 (-0.00544 .. +0.00249) | without sw19_243a -0.00193 (-0.00579 .. +0.00140) | no known exposure -0.01271 (-0.02073 .. -0.00438)
+   development without sw05_199c | all 36 -0.00869 (-0.01584 .. -0.00232) | without sw19_243a -0.00939 (-0.01660 .. -0.00363) | no known exposure -0.03263 (-0.04760 .. -0.01636)
+   development without sw09_153a | all 36 -0.00460 (-0.00950 .. +0.00055) | without sw19_243a -0.00523 (-0.00980 .. -0.00081) | no known exposure -0.01660 (-0.02773 .. -0.00487)
+   development without sw09_160a | all 36 -0.00465 (-0.00924 .. +0.00015) | without sw19_243a -0.00523 (-0.00980 .. -0.00112) | no known exposure -0.01838 (-0.02914 .. -0.00687)
+   development without sw10_150a | all 36 +0.00087 (-0.00189 .. +0.00353) | without sw19_243a +0.00045 (-0.00228 .. +0.00288) | no known exposure -0.00597 (-0.01115 .. -0.00047)
+   all 36: from -0.00869 (sw05_199c) to +0.00087 (sw10_150a), below zero in 11 of 12
+   without sw19_243a: from -0.00939 (sw05_199c) to +0.00045 (sw10_150a), below zero in 11 of 12
+   no known exposure: from -0.03263 (sw05_199c) to -0.00597 (sw10_150a), below zero in 12 of 12
+
+--- against a constant rate fitted on development, with 95% date CI ---
+   (t+10, t+70] all 36: gain over the constant, gap alone +0.00623 (+0.00233 .. +0.01081), R +0.02312 (+0.01517 .. +0.03168), F +0.02077 (+0.01226 .. +0.02950)
+   (t+10, t+70] without sw19_243a: gain over the constant, gap alone +0.00612 (+0.00228 .. +0.01041), R +0.02507 (+0.01830 .. +0.03339), F +0.02215 (+0.01484 .. +0.03009)
+   (t+10, t+70] no known exposure: gain over the constant, gap alone +0.01120 (-0.00159 .. +0.02546), R +0.04727 (+0.02606 .. +0.07485), F +0.03254 (+0.00581 .. +0.06413)
+   (t+30, t+90] all 36: gain over the constant, gap alone +0.00409 (+0.00022 .. +0.00874), R +0.02226 (+0.01565 .. +0.03036), F +0.01957 (+0.01175 .. +0.02883)
+   (t+30, t+90] without sw19_243a: gain over the constant, gap alone +0.00414 (+0.00026 .. +0.00846), R +0.02284 (+0.01649 .. +0.03098), F +0.02002 (+0.01264 .. +0.02873)
+   (t+30, t+90] no known exposure: gain over the constant, gap alone +0.01007 (-0.00293 .. +0.02553), R +0.04532 (+0.02569 .. +0.07094), F +0.03348 (+0.00843 .. +0.06414)
