@@ -33,7 +33,7 @@ To compare pre-coda and post-coda coupling on the **exact same set of codas** an
 
 ## 2. Pinned Inputs, SHA-256 Verification, and Structural Eligibility
 
-All input CSVs are read from outside the Git checkout (`/home/antigravity/whales2human-inputs/`) and verified by exact SHA-256 before any calculation. No source rows are committed to Git.
+All input CSVs are read from outside the Git checkout (via `--input-root` / `$WHALES2HUMAN_INPUTS`) and verified by exact SHA-256 before any calculation. No source rows are committed to Git.
 
 | Corpus | File | SHA-256 | Onset Timestamp (`TsTo`) | Role |
 | --- | --- | --- | --- | --- |

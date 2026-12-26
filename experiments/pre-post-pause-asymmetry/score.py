@@ -12,6 +12,7 @@ import datetime
 import hashlib
 import json
 import math
+import os
 import random
 from collections import defaultdict
 from dataclasses import dataclass
@@ -849,7 +850,7 @@ def main() -> None:
     ap.add_argument(
         "--input-root",
         type=Path,
-        default=Path("/home/antigravity/whales2human-inputs"),
+        default=Path(os.environ.get("WHALES2HUMAN_INPUTS", str(Path.home() / "whales2human-inputs"))),
         help="Root directory containing S19A/ and S01/ inputs.",
     )
     ap.add_argument(

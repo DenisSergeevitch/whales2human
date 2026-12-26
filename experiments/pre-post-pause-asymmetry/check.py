@@ -14,6 +14,7 @@ import datetime
 import hashlib
 import json
 import math
+import os
 import random
 import sys
 from collections import defaultdict
@@ -474,7 +475,11 @@ def verify_analysis(name: str, by_date: dict[str, list[tuple[float, ...]]], expe
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--input-root", type=Path, default=Path("/home/antigravity/whales2human-inputs"))
+    ap.add_argument(
+        "--input-root",
+        type=Path,
+        default=Path(os.environ.get("WHALES2HUMAN_INPUTS", str(Path.home() / "whales2human-inputs"))),
+    )
     ap.add_argument("--results", type=Path, default=Path("experiments/pre-post-pause-asymmetry/results.json"))
     args = ap.parse_args()
 
