@@ -1467,6 +1467,9 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-21 in [#1056](https://github.com/DenisSergeevitch/whales2human/pull/1056). No discovery changed. In [remote shortage](theories/current/remote-shortage.md), T-465's own-cycle shortage was scored on the CETI 2022–23 remote recordings, with listeners told apart by pulse interval. They are a separate collection from the same Dominica population (units A, R and F&U per [S120](SOURCES.md#s120-dominica-pulse-intervals)). Under the frozen rule it is supported (hazard ratio 0.44, encounter jackknife 0.23–0.83), but fragile (post hoc). It is sensitive to missed quick codas (HR 0.60–0.61, interval includes 1), to listeners with overlapping own codas (0.59, 0.32–1.08) and to one recording day ([checks after an internal review](theories/current/remote-shortage.md#checks-added-after-an-internal-review-post-hoc)). Whether it matches the tags is open (added 22 December): on comparable cues the 2014–2016 tags show no shortage for labelled wearers (T-465: 0.946, 0.777–1.152), but the same listener rule on those tags gives 0.57 to 0.73 (#1081, post hoc). Listener identity has no ground truth, and timing alone cannot show who adjusts. Whether this counts as a transfer check for the listener stage is the maintainer's decision; the evidence argues against it. (Earlier version of this entry: "post hoc checks of the censoring rule and of missed annotations did not explain it".)*
 
+
+*Reviewed 2026-12-22 in [#1679](https://github.com/DenisSergeevitch/whales2human/pull/1679). No discovery changed. [T-1679](theories/failed/id-driftrank.md) The 30% recovery target failed despite high conditional agreement.*
+
 *Reviewed 2026-12-21 · @artkruglov with OpenAI Codex · [#1057](https://github.com/DenisSergeevitch/whales2human/pull/1057). No discovery changed. [T02 · Acoustic rivals](theories/failed/shortlist.md) found that the apparent advantage of two random names vanished with the closest competitors. No recipient was identified.*
 
 *Reviewed 2026-12-21 in [#1058](https://github.com/DenisSergeevitch/whales2human/pull/1058). No discovery changed. On 2022–2023 CETI remote sheets never used for W04, the frozen [fourth-click rule](theories/current/fourth-remote.md) gave 6/7 matched sevens vs 0.00 expected, on 2 recordings from one or two March 2023 days (inferred). The planned verdict is inconclusive. The cases form 4 peer-sharing groups. The contrast is mostly 7-click versus 5-click rows, possibly merged calls. At a 0.40 cutoff it is 4/13 vs 0.00. Same population, so no progress check passes.*
@@ -1512,8 +1515,6 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-22 in [#1072](https://github.com/DenisSergeevitch/whales2human/pull/1072). No discovery changed. [T-1072](theories/current/head-hold.md) found no matched posture comparison and cannot establish a timing effect.*
 
 *Reviewed 2026-12-22 in [#1538](https://github.com/DenisSergeevitch/whales2human/pull/1538). No discovery changed. [T-1538](theories/failed/id-verifier.md) The 10% cap failed by one trial and the decision flipped under three date omissions.*
-
-*Reviewed 2026-12-22 in [#1679](https://github.com/DenisSergeevitch/whales2human/pull/1679). No discovery changed. [T-1679](theories/failed/id-driftrank.md) The 30% recovery target failed despite high conditional agreement.*
 
 *Reviewed 2026-12-22 in [#1414](https://github.com/DenisSergeevitch/whales2human/pull/1414). No discovery changed. [T-1414](theories/failed/id-pair.md) The stable gain criterion failed.*
 

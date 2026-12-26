@@ -449,8 +449,6 @@ The [three-role order replay](three-order/README.md) measures sensitivity to mis
 
 [T-1538 · Verification against a missing caller](id-verifier.md)
 
-[T-1679 · Ranking raw peaks across California drifts](id-driftrank.md)
-
 [T-1414 · Two adult labels on shared dates](id-pair.md)
 
 [T-1073 · Spectrum before a longer gap](click-accent.md)
@@ -495,6 +493,8 @@ The [three-role order replay](three-order/README.md) measures sensitivity to mis
 
 [T-1183 · Within-day rhythm dispersion](juvenile-support.md)
 
+
+[T-1679 · Ranking raw peaks across California drifts](id-driftrank.md)
 [T-1472 · Starting two tracks from four ungrouped marks](id-bootstrap.md)
 
 [T-1076 · Rhythm in adult repeats](adult-practice.md)
