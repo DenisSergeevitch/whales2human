@@ -70,3 +70,10 @@ Check it under both time shifts. Report which Norwegian list lacked
 support for the 104 eligible geometries. Check whether the pace
 contrast persists after removing the fastest gaps by raising the
 lower endpoint from 0.2 to 0.4 seconds as a detection sensitivity.
+
+The independent PDF scan found an implementation error before review.
+At 79182 the C grid slot was empty. The initial code discarded that
+slot even though an earlier depth under 60 s old qualified. It scored
+52 cases at +15 s (25.126 vs 23.916 m) and 33 with the 0.4 s floor
+(25.730 vs 25.639 m). Use the latest finite companion depth as planned.
+Keep B on its original grid. Recheck all cases.
