@@ -34026,6 +34026,17 @@ The first two are the planned scores. Expect `MEAN COSINE +0.85, limit 0.797: CA
 
 **With distances measured inside** ([plan for the distances](gulf-water/plan-near.md), [plan for the water](gulf-water/plan-near-water.md)). `near_water.py score` is the third planned score, three minutes. Expect `WATER ALONE STAYS POSSIBLE (3 of 4 cases below 5%, 1 of 4 without the heaviest run)` ([output](gulf-water/near-water-score.txt)). `near_water.py count` says how many whales, pairs and strangers there are ([output](gulf-water/near-water-count.txt), [output](gulf-water/near-water-strangers.txt)). `built.py score` sets the likeness of the new tracks beside the published one ([output](gulf-water/built-score.txt)), and `built.py north` gives the norths from them ([output](gulf-water/built-north.txt)). From the clicks, as `scan.py` of [click pace in the Gulf](#click-pace-in-the-gulf-of-maine) keeps them, one folder for each recorder: `python3 late.py WORK [WORK ...]` for the speeds ([output](gulf-water/late-inside.txt)), `python3 built.py SITE=WORK [SITE=WORK ...]` for the tables of [tracks](aeon/built-inside.csv.gz) and [distances](gulf-water/ranges.csv) ([output](gulf-water/built.txt)), `python3 near_water.py nearer currents.csv.gz` repeats the water test with every whale nearer ([output](gulf-water/near-water-nearer.txt)). `python3 ruler.py NAME=WORK [NAME=WORK ...]` for the comparison with [#2986](https://github.com/DenisSergeevitch/whales2human/pull/2986) ([output](gulf-water/ruler.txt)).
 
+**The water that was measured** ([plan](gulf-water/plan-hour-by-hour.md)). The sixth planned score, ten seconds:
+
+```sh
+python3 hour_by_hour.py score      # hour-score.txt. Expect 0.43 (-0.10 to 1.02) of the tide, WATER ALONE STAYS POSSIBLE
+python3 hour_by_hour.py attacks    # hour-attacks.txt, one minute
+python3 hour_by_hour.py water      # hour-water.txt, the buoy against the model
+python3 hour_by_hour.py power      # hour-power.txt, ten minutes on four cores, made-up whales only
+```
+
+With `--distances` at the end `near_water.py score currents.csv.gz` and `yardstick.py score` take the [distances of @lemonleks](gulf-water/measured/ranges.csv) ([output](gulf-water/near-water-score-theirs.txt), [output](gulf-water/yardstick-score-theirs.txt)). `yardstick.py power --distances` comes before the latter. `currents.py buoy-model.csv.gz --buoy` reads the model at the buoy over the network, half an hour.
+
 **The tide as a yardstick** ([plan](gulf-water/plan-yardstick.md)). The planned score, three minutes:
 
 ```sh

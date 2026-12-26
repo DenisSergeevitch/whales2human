@@ -1,2 +1,4 @@
+mean of 100 to 200 m: model at the buoy, 2025: 0.159 m/s, tide 0.148, rest 0.058
 mean of 100 to 200 m: buoy measured 0.183 m/s, tide 0.140, rest 0.118. Tide at the recorder over tide at the buoy, by the model: 1.27, turned -18. So water at the recorder 0.214 m/s. Its tide, measured and brought over, against that of the model alone: 0.92 times, turned -7, alike 0.98
+strongest level below 50 m: model at the buoy, 2025: 0.200 m/s, tide 0.185, rest 0.077
 strongest level below 50 m: buoy measured 0.299 m/s, tide 0.227, rest 0.196. Tide at the recorder over tide at the buoy, by the model: 1.21, turned -17. So water at the recorder 0.337 m/s. Its tide, measured and brought over, against that of the model alone: 1.21 times, turned -7, alike 0.99

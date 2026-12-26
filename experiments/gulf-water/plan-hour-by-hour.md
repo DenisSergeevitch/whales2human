@@ -55,3 +55,7 @@ Made-up whales, real strangers with a movement added ([output](hour-power.txt)):
 - Whales that swim with the tide look like whales that are carried by it
 - The current at the whale's own depth is not known, nor the rest of the current at the recorder
 - "Falls short" would still leave prey, slopes and each other as causes
+
+## Outcome
+
+Scored once at 18:49 UTC ([output](hour-score.txt)). **Question 1: not shown to go with the tide,** 0.43 (-0.10 to 1.02) of it. **Question 2: water alone stays possible,** 10.6 and 24.2% of tries, 18.6 and 32.0% without the heaviest run of dates. Changed after the score: the line of the program that said "not with the tide" now says "not shown to go with the tide", since the rule never had a verdict "against", and `water` also prints the model at the buoy. The [attacks](hour-attacks.txt) turn nothing.

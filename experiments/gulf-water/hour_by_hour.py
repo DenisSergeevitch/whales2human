@@ -199,7 +199,7 @@ def report(P, waters, n):
     for kind, f, a, b, s in out:
         print(f"    water {f} times {WATERS[kind]}: gives {speed(s):.2f} m/s, as strong as real pairs in {a:.1%}, without the heaviest run of dates {b:.1%}")
     a = answer(P, waters["mean"], P.pool[:, 2], P.pool[:, 3])
-    print("    BY THE RULE:", "NOT WITH THE TIDE" if a[1] <= 0 else "WITH THE TIDE, " + ("LESS THAN IN FULL" if a[2] < 1 else "PERHAPS IN FULL"), "|", verdict(out), flush=True)
+    print("    BY THE RULE:", "NOT SHOWN TO GO WITH THE TIDE" if a[1] <= 0 else "WITH THE TIDE, " + ("LESS THAN IN FULL" if a[2] < 1 else "PERHAPS IN FULL"), "|", verdict(out), flush=True)
 
 
 WATERS = {"mean": "mean of 100 to 200 m", "top": "strongest level below 50 m"}
@@ -226,6 +226,10 @@ if __name__ == "__main__":
             t = tides(W.h)[:, 1:] @ W.b[1:]
             m = Y.water(Y.tide("jordan", k), W.h) @ [1, 1j]
             s = (np.conj(m) @ W.tide(W.h)) / (np.conj(m) @ m)
+            r = [W.model[q]["buoy"] for q in W.model if len(W.model[q]) == 2]
+            X = tides(np.array([hour(q) for q in W.model if len(W.model[q]) == 2]))
+            part = X[:, 1:] @ np.linalg.lstsq(X.astype(complex), np.array(r), rcond=None)[0][1:]
+            print(f"{name}: model at the buoy, 2025: {np.sqrt((abs(np.array(r)) ** 2).mean()):.3f} m/s, tide {np.sqrt((abs(part) ** 2).mean()):.3f}, rest {np.sqrt((abs(np.array(r) - part) ** 2).mean()):.3f}")
             print(f"{name}: buoy measured {np.sqrt((abs(t + W.rest) ** 2).mean()):.3f} m/s, tide {np.sqrt((abs(t) ** 2).mean()):.3f}, rest {np.sqrt((abs(W.rest) ** 2).mean()):.3f}. "
                   f"Tide at the recorder over tide at the buoy, by the model: {abs(W.over):.2f}, turned {np.degrees(np.angle(W.over)):.0f}. So water at the recorder {np.sqrt((abs(W.tide(W.h) + W.rest) ** 2).mean()):.3f} m/s. "
                   f"Its tide, measured and brought over, against that of the model alone: {abs(s):.2f} times, turned {np.degrees(np.angle(s)):.0f}, alike {abs(np.vdot(m, W.tide(W.h))) / np.linalg.norm(m) / np.linalg.norm(W.tide(W.h)):.2f}")
