@@ -58,3 +58,15 @@ means inconclusive. A potential lead must also beat nearer depth and
 the earlier pace on common cases, survive recipient omissions and the
 clock shifts. Even perfect separation here would cover only two
 previously used encounters. No absence or communication inference.
+
+## After the first run
+
+Gulf error rose from 22.09 to 23.61 m. Norway had no usable contrasts.
+Check whether any nonnegative constant adjustment could save 1 m
+on the same Gulf cases. For absolute loss the minimizing adjustment
+is the median of direction times motion residual clipped below at
+zero. This uses the outcomes and gives an optimistic bound only.
+Check it under both time shifts. Report which Norwegian list lacked
+support for the 104 eligible geometries. Check whether the pace
+contrast persists after removing the fastest gaps by raising the
+lower endpoint from 0.2 to 0.4 seconds as a detection sensitivity.
