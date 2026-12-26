@@ -37,6 +37,14 @@ within 1 cm of one another. Those smooth stretches can bridge gaps
 between acoustic observations. Do not treat each row as an independently
 localized pulse or a new movement.
 
+## Reef echo and day balance
+
+2026-12-26 · @alitsvin · [#3265](https://github.com/DenisSergeevitch/whales2human/pull/3265) · [Report and replay](../../experiments/id-masterpeak-reefaudit.md)
+
+After matching on deployment, UTC date and time gap, the pulse-spacing score was .429 on 24 comparisons across six dates. The pulse-row score moved from .707 pooled to .638 with equal date weights and no shared calls within a comparison. Two dates provided 903 of 1,143 comparisons.
+
+This separate Pacific audit follows [#3247](https://github.com/DenisSergeevitch/whales2human/pull/3247). Neither pulse measure independently identifies the whale. No Bahamian records are reused in this comparison. Check independent localizations on new deployments.
+
 ## Is there a second source to test?
 
 For each H1 peak seek a weaker, later, phase-inverted waveform. Under
