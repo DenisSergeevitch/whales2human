@@ -46721,11 +46721,19 @@ Expect "READING: no change of more than 8 points" at the end. Without the 12 fil
 
 **Where the tables come from.** 42 of the 46 were text here already. The four large ones hold 423 of the 451 cases. The score was first run on the files of #1171, pinned in [beat-pace.sha256](beat-pace.sha256) and stored only in that fork. The text here is not a copy of them: on 23 December 2026 we made the four again with [beat_clicks.py](beat_clicks.py) from 899 one-minute files of NOAA (167 GB pass through, 20 GB stay, see [Side by side](#side-by-side)), and they do **not** match those hashes. The number of clicks agrees with a reviewer's count of the pinned ones (472,537 with the 42 text tables), and so do the click times and directions of all 3,562 tracks that [beat-pace-trains.txt](beat-pace-trains.txt) lists for three of the four. The primary score is the same digit for digit. A second session of the same agent rebuilt them from a separate download and got the same clicks.
 
+**What "one in five" means, 26 December 2026.** [Paired trials](track-persistence/README.md) ([plan](track-persistence/plan.md)), after a [count of the tracks](recurring-tracks/README.md) ([plan](recurring-tracks/plan.md)) and a [replay of the 24 trials](pause-sensitivity/README.md) ([plan](pause-sensitivity/plan.md)) · [#3165](https://github.com/DenisSergeevitch/whales2human/pull/3165). The counts repeat in seconds, without packages, from the [table of all trials](track-persistence/per-trial.tsv):
+
+```sh
+python3 -I experiments/track-persistence/recount.py experiments/track-persistence/per-trial.tsv
+```
+
+Expect `none 3 157 92 68 28` first and `Checked 4,000 rows and the reported intervals.` last. The three pages give the full replay from the click tables.
+
 ## T-3356 Bearings of whales and the tide at the entrance to the Gulf of Maine
 
-[Plan](tide-north/plan.md) · [program](tide-north/tide_north.py) · recorded [made-up causes](tide-north/plant.txt), [north from ships](tide-north/north.txt), [score](tide-north/score.txt), [north of the third recorder](tide-north/north-2022.txt), [all three](tide-north/all-three.txt), [after the score](tide-north/after.txt), [other recorders](tide-north/elsewhere.txt) · [result](../discoveries/whales-with-the-tide.md).
+[Plan](tide-north/plan.md) · [program](tide-north/tide_north.py) · recorded [made-up causes](tide-north/plant.txt), [north from ships](tide-north/north.txt), [score](tide-north/score.txt), [first outputs, with the wrong axes](tide-north/first-outputs.txt), [north of the third recorder](tide-north/north-2022.txt), [all three](tide-north/all-three.txt), [after the score](tide-north/after.txt), [other recorders](tide-north/elsewhere.txt) · [result](../discoveries/whales-with-the-tide.md).
 
-Python 3 with numpy, for the picture matplotlib. The whales are in [whale-minutes/minutes](whale-minutes/minutes), the tide in [tide/tides.json](tide/tides.json). No sound is needed, each step takes some seconds, the first two minutes.
+Python 3 with numpy, for the picture matplotlib. The whales are in [whale-minutes/minutes](whale-minutes/minutes), the tide in [tide/tides.json](tide/tides.json), which counts along the axes of the model's grid and is turned to true east and north by the program. No sound is needed, each step takes some seconds, the first two minutes.
 
 ```sh
 cd experiments/tide-north
@@ -46738,13 +46746,6 @@ python3 inside_gulf.py                                                    # insi
 ```
 
 The numbers after each recorder are north, for the score its error, and -1 for bearings that run anticlockwise. They come from `gulf.py north` of [#3158](https://github.com/DenisSergeevitch/whales2human/pull/3158).
-**What "one in five" means, 26 December 2026.** [Paired trials](track-persistence/README.md) ([plan](track-persistence/plan.md)), after a [count of the tracks](recurring-tracks/README.md) ([plan](recurring-tracks/plan.md)) and a [replay of the 24 trials](pause-sensitivity/README.md) ([plan](pause-sensitivity/plan.md)) · [#3165](https://github.com/DenisSergeevitch/whales2human/pull/3165). The counts repeat in seconds, without packages, from the [table of all trials](track-persistence/per-trial.tsv):
-
-```sh
-python3 -I experiments/track-persistence/recount.py experiments/track-persistence/per-trial.tsv
-```
-
-Expect `none 3 157 92 68 28` first and `Checked 4,000 rows and the reported intervals.` last. The three pages give the full replay from the click tables.
 
 ## Side by side, the 4 ms limit
 
