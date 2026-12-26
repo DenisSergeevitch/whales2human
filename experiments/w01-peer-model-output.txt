@@ -1,0 +1,41 @@
+Eligible codas: Pacific 354, Dominica 115. Reproduced 123/129 vs 105.17 and 52/54 vs 32.67.
+
+== B (primary). S02 leave one year out: 129 matched forecasts in 9 year groups; 123/129 within two vs 105.17 expected from peers; O = +17.83
+   misses among matched forecasts: 6
+   R1: model excess E = +15.55 (forecast mean p 0.832, peer mean p 0.711); share E/O = 0.872; residual O-E = +2.28
+   R2: model excess E = +27.50 (forecast mean p 0.873, peer mean p 0.660); share E/O = 1.542; residual O-E = -9.66
+   W: model excess E = +41.37 (forecast mean p 0.924, peer mean p 0.603); share E/O = 2.320; residual O-E = -23.53
+   R2 bootstrap by year (9999 draws, seed 20261226): share 95% 1.002 to 6.286 (52 draws with O <= 0 left out); residual 95% -24.33 to -0.09
+   R2 share with one year left out: 1.157 to 2.092
+   block Galapagos 2013: 44 forecasts, O = +9.00, E_R2 = +8.24, O-E = +0.76
+   block Ogasawara 2007-2008: 11 forecasts, O = +7.17, E_R2 = +3.24, O-E = +3.92
+   block rest: 74 forecasts, O = +1.67, E_R2 = +16.01, O-E = -14.35
+
+== A (secondary). Fit S01 -> S02: 129 matched forecasts in 9 year groups; 123/129 within two vs 105.17 expected from peers; O = +17.83
+   misses among matched forecasts: 6
+   R1: model excess E = +18.34 (forecast mean p 0.829, peer mean p 0.687); share E/O = 1.028; residual O-E = -0.51
+   R2: model excess E = +26.07 (forecast mean p 0.888, peer mean p 0.686); share E/O = 1.462; residual O-E = -8.23
+   W: model excess E = +50.17 (forecast mean p 0.975, peer mean p 0.586); share E/O = 2.813; residual O-E = -32.34
+   R2 bootstrap by year (9999 draws, seed 20261226): share 95% 0.804 to 6.935 (52 draws with O <= 0 left out); residual 95% -26.96 to +4.82
+   R2 share with one year left out: 1.007 to 1.969
+   block Galapagos 2013: 44 forecasts, O = +9.00, E_R2 = +7.60, O-E = +1.40
+   block Ogasawara 2007-2008: 11 forecasts, O = +7.17, E_R2 = +3.80, O-E = +3.36
+   block rest: 74 forecasts, O = +1.67, E_R2 = +14.67, O-E = -13.00
+
+== D (secondary). Fit S02 -> S01 development dates: 54 matched forecasts in 5 day groups; 52/54 within two vs 32.67 expected from peers; O = +19.33
+   misses among matched forecasts: 2
+   R1: model excess E = +9.08 (forecast mean p 0.824, peer mean p 0.656); share E/O = 0.470; residual O-E = +10.25
+   R2: model excess E = +10.84 (forecast mean p 0.831, peer mean p 0.630); share E/O = 0.561; residual O-E = +8.49
+   W: model excess E = +16.42 (forecast mean p 0.901, peer mean p 0.597); share E/O = 0.849; residual O-E = +2.92
+   R2 bootstrap by day (9999 draws, seed 20261226): share 95% 0.386 to 0.959 (4 draws with O <= 0 left out); residual 95% +0.09 to +18.64
+   R2 share with one day left out: 0.480 to 0.613
+
+== D' (secondary). As D without S01 rows 2494 and 2496: 52 matched forecasts in 5 day groups; 50/52 within two vs 31.83 expected from peers; O = +18.17
+   misses among matched forecasts: 2
+   R1: model excess E = +8.90 (forecast mean p 0.824, peer mean p 0.653); share E/O = 0.490; residual O-E = +9.27
+   R2: model excess E = +10.49 (forecast mean p 0.831, peer mean p 0.629); share E/O = 0.577; residual O-E = +7.68
+   W: model excess E = +15.84 (forecast mean p 0.900, peer mean p 0.596); share E/O = 0.872; residual O-E = +2.33
+   R2 bootstrap by day (9999 draws, seed 20261226): share 95% 0.409 to 0.959 (4 draws with O <= 0 left out); residual 95% +0.09 to +18.03
+   R2 share with one day left out: 0.525 to 0.613
+
+VERDICT (split B, planned rules): partial, undecided
