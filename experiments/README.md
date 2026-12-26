@@ -60414,6 +60414,8 @@ The download takes a minute or two, `power.py` about three minutes with six proc
 
 ## T-3145 A neighbour's click arrives
 
+[Past-click calibration audit](heard-prefix/README.md) · [Plan](heard-prefix/plan.md) · [Paired results](heard-prefix/summary.txt). Run `python3 -I experiments/heard-prefix/summary.py` with the Python 3.11+ standard library, or follow the [full replay](heard-prefix/README.md#replay-and-checks). At a known 2.2 ms amplitude expect 0 of 64 limits too low with the completed cycle and 64 of 64 with the past-click rule.
+
 [Result](../theories/failed/heard-click.md) · [plan](heard-click/plan.md) · [program](heard-click/heard.py) · [second program](heard-click/second.py) · [attempts to fool it](heard-click/attack.py) · [like beats, made after the score](heard-click/bands.py) · [picture](heard-click/figure.py) · [recordings left out](heard-click/left-out.csv) · [outputs](heard-click/results)
 
 Python 3.9 or later with numpy and duckdb, pandas for the second program and matplotlib for the picture. The first command downloads four click tables of [T-2986](../tools/whale-minutes.md), 224 MB, into a folder of yours and checks them against [inputs.csv](heard-click/inputs.csv). Without `--keep` it removes them again, but the second program needs them.
