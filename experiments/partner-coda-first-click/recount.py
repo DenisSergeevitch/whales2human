@@ -2,6 +2,7 @@
 
 Recomputes counts, the leave-one-group-out gain, the placebo, the C30 sign, exposure and the verdict
 (time-shift null with 199 draws and another seed).
+Added 26 December 2026, post hoc: which cue dives begin with clicks on both lists, and the matched count without them.
 python3 -I experiments/partner-coda-first-click/recount.py RETAG.csv CLALL.txt S06_FOLDER --out recount.txt"""
 import hashlib
 import sys
@@ -195,7 +196,7 @@ print(f"C30 coefficient (standardised) {w[-1]:+.4f}")
 rng = np.random.default_rng(7)
 null = []
 for _ in range(199):
-    u = {p: rng.choice([-1, 1]) * rng.uniform(120, 1200) for p in set(D.P)}
+    u = {p: rng.choice([-1, 1]) * rng.uniform(120, 1200) for p in sorted(set(D.P))}   # sorted since 26 December: the order of a set changes from run to run
     q = cues(u)
     null.append(gain(q[:, 0], q[:, 2:])[0])
 p = (1 + np.sum(np.array(null) >= G)) / 200
@@ -204,3 +205,41 @@ ok = dict(a=G > 0, b=p <= .05, c=w[-1] > 0, d=G > GF, e=sum(v > 0 for v in per.v
           f=len(dv) >= 10 and len({d for d, c in zip(D.grp, c30) if c}) >= 2)
 print("conditions", ok)
 print("verdict", "inconclusive (exposure)" if not ok["f"] else ("found passes" if all(ok.values()) else "forecast fails"))
+
+# Post hoc, added 26 December 2026 after an independent review; decides nothing. Same author as posthoc.py, separate code and another way to find the lag.
+print("\npost hoc: clicks of the first 60 s that the partner's list has at one lag (densest 20 ms of all differences up to 5 s)")
+both = {}
+for (L, s0), P, sh in D[["dive", "P", "sh"]].drop_duplicates().itertuples(index=False):
+    k = K[L]
+    i = first_click(k, s0 - 60, s0 + 600)
+    if i is None:
+        continue
+    k = k[(k >= k[i]) & (k < k[i] + 60)]
+    o = K[P] + sh
+    diff = np.concatenate([o[(o >= x - 5) & (o <= x + 5)] - x for x in k])
+    n = 0
+    if len(diff):
+        diff.sort()
+        width = np.searchsorted(diff, diff + 0.020, side="right") - np.arange(len(diff))
+        lo = diff[np.argmax(width)]
+        n = sum(((o >= x + lo) & (o <= x + lo + 0.0201)).any() for x in k)
+    both[(L, s0)] = n / len(k)
+    if (L, s0) in dv:
+        print(f"  {L} {s0}: {n} of {len(k)}")
+drop = {d for d, v in both.items() if v >= .5}
+print("scored dives", D.dive.nunique(), "of them with half or more shared", sorted(f"{a} {b}" for a, b in drop))
+
+
+def matched():
+    el, z = (D.b - D.dive.str[1]) // 30, D.zL // 50
+    on = cues()[:, 0] == 1
+    rate = D[~on].groupby([el[~on], z[~on]]).y.mean()
+    return int(D.y[on].sum()), sum(rate.get(q, 0.0) for q in zip(el[on], z[on])), int(on.sum()), D.dive[on].nunique()
+
+
+print("matched count, first clicks in cue steps / expected / cue steps / cue dives: %d / %.2f / %d / %d" % matched())
+D = D[~D.dive.isin(drop)].reset_index(drop=True)
+print("the same without the shared dives: %d / %.2f / %d / %d" % matched())
+Q = cues()
+G2, per2 = gain(Q[:, 0], Q[:, 2:])
+print(f"planned gain without them {G2:+.2f} bits, placebo {gain(Q[:, 1], Q[:, 2:])[0]:+.2f}")
