@@ -58477,3 +58477,17 @@ python3 -I $E/comeback.py worlds null 200 7   # also residents, place, names 200
 Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT days: yes` and `near 0.222, far 0.092` with `VERDICT years: yes`. The score takes a minute or two, the made-up seas hours. No manual step.
 
 **One line changed after the score.** A loop over a set ran in another order each time, so `score.txt` cannot be repeated to the last digit. The program now sorts it and gives `score_again.txt`, which differs by at most 0.003 in some ranges and one mean. `worlds.txt` was made before that change and was not run again.
+
+## Own tempo momentum
+
+[Plan](tempo-momentum/plan.md) · [Result](../theories/failed/tempo-momentum.md) · [Scorer](tempo-momentum/score.py) · [Sensitivity](tempo-momentum/sensitivity.py) · [Recount](tempo-momentum/recount.py)
+
+Does the change between a whale's last two same-count coda durations forecast its next coda's duration beyond repeat-last, its usual tempo, time since its last coda and position in the record? Fit on S19A wearer codas of the seven development dates, scored once on S04 May 2018 wearer codas. D holds `S19A/dswp-2014-2016-retagged-maor-2025.csv` and the S04 worksheets of [inputs.sha256](inputs.sha256). Python 3.13 with NumPy, pandas and xlrd.
+
+```sh
+python3 -I experiments/tempo-momentum/score.py "$D" --out experiments/tempo-momentum/results.txt
+python3 -I experiments/tempo-momentum/sensitivity.py "$D" --out experiments/tempo-momentum/sensitivity.txt
+python3 -I experiments/tempo-momentum/recount.py "$D" --out experiments/tempo-momentum/recount.txt
+```
+
+Expect 574 development, 157 later and 109 S04 targets, `e = +0.0090`, S04 gain `-0.00300` nats (clip bootstrap `[-0.00698, -0.00034]`), permutation p 0.734. The score takes about a minute. No manual step.

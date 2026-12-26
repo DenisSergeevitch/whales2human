@@ -5396,3 +5396,5 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-25 · [#2754](https://github.com/DenisSergeevitch/whales2human/pull/2754) · No discovery changed and the progress bar is unchanged. [Do singing fin whales time their notes to each other?](theories/failed/fin-duet.md): the planned test is undecided (the next note moves by up to 0.124 s, p .001, where 0.15 s was needed), and the cause of this small link is unknown. Another species, and nothing about sperm whales follows.
 
+2026-12-26 · @aklto · PR pending (not opened) · No discovery changed and the progress bar is unchanged. [Own tempo momentum](theories/failed/tempo-momentum.md): the change between a whale's last two same-count coda durations did not improve the forecast of its next coda's duration on the held-out May 2018 tags (−0.0030 nats per coda, clip bootstrap −0.0070 to −0.0003; repeat-last was best). A failed prediction moves no check; Stage 2 "settled" stays unpassed.
+
