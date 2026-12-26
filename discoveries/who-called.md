@@ -53,11 +53,11 @@ The plan said of rule 1: whoever passes it knows more than "it sounds like the l
 ## How we tried to break it
 
 - **It is not the microphone, not the loudness, not the length and not the rhythm.** Heard at the other end of the line, 38 m away, the new call still finds its whale in 77 of 100. How loud, how long and how fast it is name the right whale in 54 to 59.
-- **It is not one encounter.** Without the largest it is 79, and 68 under rule 4. With the sounds dealt out anew by lot it is 50.
+- **It is not one encounter.** Without the largest it is 79, and 68 under rule 4. If every encounter counts the same, big or small, it is 79 (68 to 90) and 77 (66 to 89). With the sounds dealt out anew by lot it is 50.
 - **One check speaks against us.** The card of the table asks to take only *likely* calls. With these alone the sound names the right whale in 79 of 100, but rule 1 comes to only .68 (.62 to 1.00; .31 to 1.00), and as a check on the simple rule it would lose 4.6 of 100. There are only 7 calls among them where another whale takes over.
 - **In a crowd it is not enough.** With one other direction to choose from the own whale comes out on top in 87 of 100 cases, with two in 64, with three in 47.
 
-[All 17 checks](../experiments/who-called/details.md#how-we-tried-to-break-it) · [more than two whales](../experiments/who-called/details.md#more-than-two-whales)
+[All 18 checks](../experiments/who-called/details.md#how-we-tried-to-break-it) · [more than two whales](../experiments/who-called/details.md#more-than-two-whales)
 
 ## What it does not show
 
