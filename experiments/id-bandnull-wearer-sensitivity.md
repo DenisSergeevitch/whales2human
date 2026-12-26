@@ -1,0 +1,3 @@
+# Does the available stereo subset survive the clock controls?
+
+After seeing the 5 s result, keep the same 061b openings, inferred clip membership, clock shift and literal REC groups. Compare all three published #3054 target margins (0, 5 and 305 seconds). The last requires the same opening to remain within the trimmed target span under every displaced control. Count joined rows in mixed groups by Focal flag, and groups with both flags joined. Report the intersection across margins. No additional clock fits, waveform measurements or attribution. If any of the three joined groups loses a role, do not treat it as available for every control.

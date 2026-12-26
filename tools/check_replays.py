@@ -73,7 +73,7 @@ def guide_errors(text, files=None):
         # can supply the required replay for a section.
         spans = [line] if fence else re.split(r"(`[^`]+`)", line)
         for index, span in enumerate(spans):
-            for script in re.findall(r" -I experiments/([\w-]+\.py)", span):
+            for script in re.findall(r" -I experiments/([\w-]+(?:/[\w-]+)*\.py)", span):
                 if not (shell or index % 2) or not present(
                     ROOT / "experiments" / script
                 ):
