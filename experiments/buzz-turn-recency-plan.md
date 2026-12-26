@@ -65,3 +65,16 @@ Run python -m experiments.buzz_turn_recency S160W PLOTS.pdf --rows with
 the pinned files outside the tree. Compare the original scores with
 #300. Independently check flags, decision histories, turn assignments,
 fits and losses. No retraining on test outcomes or per-date tuning.
+
+## After the first scores
+
+The primary tilt lost to the fraction, reversal and mean permutation.
+Its oldest coefficient is 1/5 minus 2/6, below zero. Could a weaker
+tilt help? With all fits fixed, compute the weighted log loss derivative
+at zero tilt. Each trial contributes (predicted fraction probability
+minus outcome) times log(1.5) times order. The second derivative is
+nonnegative. A nonnegative derivative at zero therefore excludes
+any improvement for every positive multiple of this tilt, including
+the range (0, .6] keeping all five coefficients nonnegative. Otherwise
+report that the bound fails. Check each date omission. Do not tune
+a replacement. This check uses the same outcomes.
