@@ -4,6 +4,8 @@
 
 2026-12-26 · @mussolene with OpenAI Codex · [#3109](https://github.com/DenisSergeevitch/whales2human/pull/3109) · No discovery changed. [Offline control](theories/current/multi-scene.md) scores a processing method without verified listeners.
 
+2026-12-26 · @alitsvin · [#3536](https://github.com/DenisSergeevitch/whales2human/pull/3536) · No discovery changed. [T-3536](theories/failed/id-landmatch.md) tests rejection on previously linked tracks. Matched clicks enter both windows. No independent caller labels or progress change. [Separate lists](experiments/id-landcal.md) still share detections with their timing labels. [Later clicks](experiments/id-landforward.md) test persistence conditional on the original axes.
+
 2026-12-25 · @crimeacs · [#3120](https://github.com/DenisSergeevitch/whales2human/pull/3120), replaces [#3036](https://github.com/DenisSergeevitch/whales2human/pull/3036) · No discovery changed and the progress bar is unchanged. [Table of calls off Dominica labelled as diving or not](experiments/dive-call-labels/README.md), from recordings already behind [W02](discoveries/dive.md) and [T-1947](theories/current/way-down.md).
 
 2026-12-26 · @SeiOkami · [#3219](https://github.com/DenisSergeevitch/whales2human/pull/3219) · No discovery changed. [T-3219](theories/current/galapagos-photo-unit-transport.md) found two comparable target days on reused Galápagos records, both using the same donor pair. The photo-ID transfer comparison fell short of its coverage floor. The progress bar is unchanged.
