@@ -5396,3 +5396,5 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-25 · [#2754](https://github.com/DenisSergeevitch/whales2human/pull/2754) · No discovery changed and the progress bar is unchanged. [Do singing fin whales time their notes to each other?](theories/failed/fin-duet.md): the planned test is undecided (the next note moves by up to 0.124 s, p .001, where 0.15 s was needed), and the cause of this small link is unknown. Another species, and nothing about sperm whales follows.
 
+
+2026-12-26 · @aklto · PR pending · No discovery changed and the progress bar is unchanged. [Head or tail?](theories/current/head-tail.md) tested the faint-tail rival of where a call ends (Stage 1 *Hear*, check *settled*) on the shapes of four-click S19A calls. The planned test is inconclusive because its tolerance could not see a lost last click (200 of 200 plants still read "ruled out"). Post hoc, 2 of 239 short calls of other whales look like a 1+1+3 without its last click, where about 35 more were expected under the rival; most are the regular `4R2`, which shape cannot check. Reused dates and a post hoc rule pass no check.

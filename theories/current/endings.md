@@ -20,6 +20,8 @@ A [one-click omission replay](../failed/w04-first-mark.md) created two new sharp
 
 The same sheets hold 162 seven-click rows (155 without the repeats of two second annotation passes) and no eights. [A seven-click ceiling?](seven-ceiling.md) On the audio, an unannotated click with the row's pulse interval followed 28 of 92 sevens and 31 of 83 sixes, and was at least as common before the first click. The frozen verdict is inconclusive (D −0.069, 95% −0.20 to +0.31). The test has little power. Post hoc, the matches on both sides often keep the row's rhythm, so comparing after with before cannot separate a cut train from a same-rhythm copy. Whether sevens are cut, or long codas were dropped whole, remains open.
 
+On the S19A tags other whales have more four-click calls per 1+1+3 than the wearers. [Head or tail?](head-tail.md) asked whether they are 1+1+3 calls that lost a faint last click. The planned test is inconclusive: its tolerance called 93% of planted losses ambiguous. Post hoc, a tighter rule finds 2 such calls among 239 where about 35 more were expected if lost last clicks made up a third of the excess; most of the short calls are the regular `4R2`, 207 on one tag and day. Regular calls cannot be checked by shape, and the later dates hold only 3 four-click calls.
+
 ## Proposed test
 
 Use the [100 ms rule](../../discoveries/closing.md#try-it-by-ear-or-by-hand) unchanged. Find a separate recording with enough sound after the supposed ending to establish whether another click belongs to the same train. Keep a second annotator blind to the rule and existing boundary. Record uncertainty, overlap and plausible echoes. If a click cannot be assigned, show the range of scores over the plausible readings.
