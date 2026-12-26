@@ -307,22 +307,29 @@ changes the verdict.*
   10 m and the time until the next dive; it abstained on reused dates.
 - #1572 (merged): one coda tells whether its caller is deep, on spent
   dates.
-- #1870 and #1827 (open): click cues for the caller's own dive (slow
+- #1870 and #1827 (merged): click cues for the caller's own dive (slow
   clicks after the last hunting click; the click beat during a descent
   and the dive's depth). Both failed on unseen sets.
-- #1927, #2032 and #2019 (open): S06 depth faults and lost record ends
+- #1927, #2032 and #2019 (merged): S06 depth faults and lost record ends
   (above).
-- #2054 (open, opened after these commits): a Stage 3 test of W02 on the
-  May 2018 tags, never scored before, with depth read from surface
-  echoes. It notes that #1576 asks nobody to approximate W02's outcome
-  on those tags.
+- #2054 (merged, opened after these commits): is the caller deeper 10 to
+  60 s after a fast start, on tags of 20 and 23 May 2018 not scored
+  before, with depth read from surface echoes. Inconclusive. It did not
+  compute the time to the next surfacing. #1576 asks nobody to
+  approximate W02's outcome on those tags.
+- [T-2893](../current/own-clock.md) (#2893, merged) forecasts the end of a
+  hunt from the whale's own clock. Outside Norway 77% of 571 hunts last 30
+  to 45 minutes. While the whale is still at depth, the clock with depth
+  and climb takes 29% off the squared error of a constant. Its outcome is
+  the last click of the hunt, not the return to 10 m.
 
 **Next decisive test.** Record a coda + depth rule in advance and run it
 on unreleased tags, with movement as the baseline. #1576 (@egbred)
 packages only W02's frozen test for a data holder. A deep-coda rule
-would need its own package, or an addition to that one. #2054 shows
-that unscored dates exist (May 2018), but their depth comes from
+would need its own package, or an addition to that one. #2054 has
+scored tags of May 2018 for another outcome. Their depth comes from
 surface echoes and #1576's request covers W02's outcome on them, so
-using them for this question needs agreement first. A coda cue for the
+using them for this question needs agreement first. *(Replaced on 26
+December: "#2054 shows that unscored dates exist (May 2018)".)* A coda cue for the
 time left at depth needs a rival that is weaker than dive phase, or more
 excursions than S19A holds.
