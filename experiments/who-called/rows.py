@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """The sound of every known caller off Hawaii (calls of T-1539) at two hydrophones of the towed line, one near each end.
 
-    python3 rows.py FOLDER PROCESSES near.csv far.csv       reads the minutes that hold these calls, 170 MB each, and keeps no sound (FOLDER: room for one minute per process)
+    python3 rows.py FOLDER PROCESSES near.csv far.csv       reads the minutes that hold these calls, 170 MB each, and keeps no sound (FOLDER: room for one minute per process. What lies there stays as it is)
 
 Same calls, same minutes and same checksums as in the test of #3086. Each file has one line for each call, with two strings.
 row: the mean of the clicks after their main pulse. Each click is matched with its own first 1.6 ms. 260 letters, one each .02 ms from 1.60 to 6.78 ms, 1 is the main pulse itself. It keeps the sign: a pulse that comes upside down stays so.
 tone: the mean spectrum of the first 1.3 ms, 100 steps of 195 Hz from 2.5 to 21.9 kHz, natural logarithm less its mean, two letters each.
 """
-import csv, hashlib, os, pathlib, subprocess, sys
+import csv, hashlib, pathlib, subprocess, sys, tempfile
 import numpy as np
 from collections import defaultdict
 from multiprocessing import Pool
@@ -29,11 +29,14 @@ def write(row, tone):
 
 
 def read(a):
-    """One minute: load, check, cut both hydrophones, throw away."""
+    """One minute: load into a new folder of its own, check, throw the folder away, cut both hydrophones. Nothing else in FOLDER is touched, also not after an error."""
     import soundfile as sf
-    name, digest, C, folder = a; raw = pathlib.Path(folder) / f"{os.getpid()}.flac"; subprocess.run(["curl", "-sSf", "--retry", "5", "-o", str(raw), d.BUCKET + name], check=True); b = raw.read_bytes()
-    if hashlib.new("md5" if len(digest) == 32 else "sha256", b).hexdigest() != digest: raise ValueError(f"{name} is not the file of T-1539")
-    n = len(b); del b; x, fs = sf.read(raw, dtype="int16", always_2d=True); raw.unlink(); assert fs == d.RATE; o = []
+    name, digest, C, folder = a
+    with tempfile.TemporaryDirectory(prefix="who-called-", dir=folder) as own:
+        raw = pathlib.Path(own) / "minute.flac"; subprocess.run(["curl", "-sSf", "--retry", "5", "-o", str(raw), d.BUCKET + name], check=True); b = raw.read_bytes()
+        if hashlib.new("md5" if len(digest) == 32 else "sha256", b).hexdigest() != digest: raise ValueError(f"{name} is not the file of T-1539")
+        n = len(b); del b; x, fs = sf.read(raw, dtype="int16", always_2d=True)
+    assert fs == d.RATE; o = []
     for c in C:
         for end, ear, late in (("near", c["ear"], 0.), ("far", c["other"], c["delay"] / 1e3)):
             s = [d.shape(x[:, ear], t + late) for t in c["at"]]

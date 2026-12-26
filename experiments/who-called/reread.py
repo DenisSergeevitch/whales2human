@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """The sound read a second time, by other means, from the words of plan.md. Shares no line with rows.py and pieces.py: one Fourier transform does all the filtering, without a shift in time.
 
-    python3 reread.py FOLDER PROCESSES second-near.csv second-far.csv       395 minutes, 71 GB, keeps no sound (FOLDER: room for one minute per process)
+    python3 reread.py FOLDER PROCESSES second-near.csv second-far.csv       395 minutes, 71 GB, keeps no sound (FOLDER: room for one minute per process. What lies there stays as it is)
 
 Then `python3 recount.py second-near.csv` counts the rules on it. The two files are written as those of rows.py.
 """
-import collections, csv, hashlib, os, pathlib, sys, urllib.request
+import collections, csv, hashlib, pathlib, shutil, sys, tempfile, urllib.request
 import numpy as np
 import recount
 
+ARCHIVE = "https://storage.googleapis.com/noaa-pifsc-bioacoustic/"
 STEP = 2e-5                                                    # s between two samples after the filter
 UP = pathlib.Path(__file__).resolve().parent.parent
 
@@ -51,10 +52,15 @@ def strings(x, calls):
 
 
 def minute(job):
+    """One minute. It goes into a new file under a name that nobody had, and only this file is removed again."""
     import soundfile
-    address, digest, calls, folder = job; path = pathlib.Path(folder) / f"again{os.getpid()}.flac"; urllib.request.urlretrieve("https://storage.googleapis.com/noaa-pifsc-bioacoustic/" + address, path)
-    if hashlib.sha256(path.read_bytes()).hexdigest() != digest: raise ValueError(f"{address} is not the file of recordings.csv")
-    x, rate = soundfile.read(path, dtype="int16", always_2d=True); path.unlink(); assert rate == 500000; return strings(x, calls)
+    address, digest, calls, folder = job
+    with tempfile.NamedTemporaryFile(prefix="again-", suffix=".flac", dir=folder) as own:
+        with urllib.request.urlopen(ARCHIVE + address) as far: shutil.copyfileobj(far, own, 1 << 20)
+        own.seek(0)
+        if hashlib.sha256(own.read()).hexdigest() != digest: raise ValueError(f"{address} is not the file of recordings.csv")
+        own.seek(0); x, rate = soundfile.read(own, dtype="int16", always_2d=True)
+    assert rate == 500000; return strings(x, calls)
 
 
 def write(lines, near, far):

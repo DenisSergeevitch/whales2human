@@ -1,0 +1,27 @@
+Files of others in FOLDER: do they survive the programs of today?
+
+rows.py    as it should be   strings: 2           the same with workers   10 files and folders of others: all the same, nothing left behind
+rows.py    a wrong checksum  ValueError           the same with workers   10 files and folders of others: all the same, nothing left behind
+rows.py    no sound          LibsndfileError      the same with workers   10 files and folders of others: all the same, nothing left behind
+rows.py    nothing there     CalledProcessError   the same with workers   10 files and folders of others: all the same, nothing left behind
+reread.py  as it should be   strings: 2           the same with workers   10 files and folders of others: all the same, nothing left behind
+reread.py  a wrong checksum  ValueError           the same with workers   10 files and folders of others: all the same, nothing left behind
+reread.py  no sound          LibsndfileError      the same with workers   10 files and folders of others: all the same, nothing left behind
+reread.py  nothing there     URLError             the same with workers   10 files and folders of others: all the same, nothing left behind
+
+All survive.
+
+Files of others in FOLDER: do they survive the programs in the folder older?
+
+rows.py    as it should be   strings: 2           the same with workers   10 files and folders of others: some LOST
+rows.py    a wrong checksum  ValueError           the same with workers   10 files and folders of others: some CHANGED
+rows.py    no sound          LibsndfileError      the same with workers   10 files and folders of others: some CHANGED
+rows.py    nothing there     CalledProcessError   the same with workers   10 files and folders of others: all the same, nothing left behind
+reread.py  as it should be   strings: 2           the same with workers   10 files and folders of others: some LOST
+reread.py  a wrong checksum  ValueError           the same with workers   10 files and folders of others: some CHANGED
+reread.py  no sound          LibsndfileError      the same with workers   10 files and folders of others: some CHANGED
+reread.py  nothing there     URLError             the same with workers   10 files and folders of others: all the same, nothing left behind
+
+6 of 8 ways did harm.
+
+17 real minutes, one of each encounter, with 103 calls, through both programs: 306 strings as in our tables, 0 others. 6 files and folders of others: all the same, nothing left behind
