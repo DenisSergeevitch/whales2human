@@ -154,3 +154,7 @@ In [listeners.py](listeners.py) this is `encounters()` alone. The open part has 
 
 - **"At 8,000 two thirds of the codas are lost".** The two encounters of the open part, thinned to 8,000 samples a second and heard with the settings for the 8 kHz recorders: of 148 codas 51 are found again, 34%, and 49 with the lower threshold of hear.py ([output](eight.txt), [program](eight.py)).
 - **"9 to 15% false alarms" without the first minute.** The program of that night was not kept, so we wrote a [new one](circle.py) with made-up whales of its own. Without the first minute it gives 5.2 to 10.4% false alarms at a limit of 5%, the more the slower and stronger a habit changes. With the full circle it gives 4.2 to 5.3% ([output](circle.txt)). The reason for the full circle stays, but the numbers above are too high for these made-up whales.
+
+## Scored on 26 December 2026, 00:08 UTC
+
+Once, after [the numbers of the gate](gate-test.txt) were public at 00:07. Pause: "no change of more than 8 points". Pace: "at most 4%" ([output](score-test.txt), [result](../../theories/failed/coda-listeners.md)). Nothing above was changed after that.
