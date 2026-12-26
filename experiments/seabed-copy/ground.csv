@@ -1,0 +1,26 @@
+place,step_of_the_rule,source,what_it_says,distance_km,depth_there_m,word,decides,link
+S1,1 samples,usSEABED,"6 sites, all mud, grain size 7.0 phi (set from the description)",within 25,within 30%,soft,yes,https://pubs.usgs.gov/ds/2006/146/
+S1,3 world maps,Dutkiewicz and others 2015; Diesing 2020,clay; calcareous sediment,0,,soft,,https://doi.org/10.1130/G36883.1
+S3,1 samples,usSEABED,"3 sites, all mud, 7.0 phi. One trawl nearby brought up shells",within 25,within 30%,soft,yes,https://pubs.usgs.gov/ds/2006/146/
+S6,1 samples,usSEABED,"2 sites, all mud, 7.0 phi",within 25,within 30%,soft,yes,https://pubs.usgs.gov/ds/2006/146/
+S9,1 samples,usSEABED,"11 sites, all mud, 7.0 phi",within 25,within 30%,soft,yes,https://pubs.usgs.gov/ds/2006/146/
+S3 moved,1 samples,usSEABED,"7 sites, all mud, 7.0 phi",within 25,within 30%,soft,yes,https://pubs.usgs.gov/ds/2006/146/
+S9 moved,1 samples,usSEABED,"4 sites, all mud, 7.0 phi",within 25,within 30%,soft,yes,https://pubs.usgs.gov/ds/2006/146/
+S1 moved,1 samples,usSEABED; IMLGS; Deck41,"none at the listed depth of 2,148 m. All cores around its position lie at 1,010 to 1,200 m, so the archive's depth or position is wrong",within 25,1010 to 1200,,,https://pubs.usgs.gov/ds/2006/146/
+S1 moved,3 world maps,Dutkiewicz and others 2015; Diesing 2020,clay; calcareous sediment,0,,soft,yes,https://doi.org/10.1130/G36883.1
+PHR A,1 samples,"IMLGS, dredge KK760806 station 18 RD7",weathered volcanic boulders with a crust of manganese,3.8,844,rock,yes,https://imlgs.geosamples.org/
+PHR A,2 cameras,"NOAA deep-sea coral database, dive P4-104","no notes on the ground; the dive's report has a cliff and a slope, sand over carbonate at 350 m",within 10,350 to 750,,,https://deepseacoraldata.noaa.gov/data
+PHR A,3 world maps,Dutkiewicz and others 2015; Diesing 2020,calcareous ooze; calcareous sediment,0,,soft,,https://doi.org/10.1130/G36883.1
+PHR B,1 samples,"IMLGS, dredges KK760806 station 18 RD7 and KK720702 station 10 RD24","the same volcanic boulders; four bags of volcanic rock with a crust of manganese",9.8 and 12.0,844 and 1415,rock,yes,https://imlgs.geosamples.org/
+PHR B,3 world maps,Dutkiewicz and others 2015; Diesing 2020,calcareous ooze; calcareous sediment,0,,soft,,https://doi.org/10.1130/G36883.1
+Saipan,1 samples,"IMLGS, dredges of cruise COOK07MV","100 kg of volcaniclastic rock with a crust of manganese; ten pieces of coral and shells",1.8 and 2.2,561 and 617,rock,yes,https://imlgs.geosamples.org/
+Saipan,3 world maps,Dutkiewicz and others 2015; Diesing 2020,sand; calcareous sediment,0,,sand,,https://doi.org/10.1130/G36883.1
+Wake,1 samples,usSEABED; IMLGS; Deck41,none at the right depth,within 25,,,,https://imlgs.geosamples.org/
+Wake,2 cameras,"NOAA deep-sea coral database, Okeanos dives EX1606-09 and -11","89 records: limestone bedrock 53, bedrock 19, boulders 10, sediment 6, other 1",within 10,within 30%,rock,yes,https://deepseacoraldata.noaa.gov/data
+Wake,3 world maps,Dutkiewicz and others 2015; Diesing 2020,clay; calcareous sediment,0,,soft,,https://doi.org/10.1130/G36883.1
+Kona,1 samples,IMLGS; Deck41,none at the right depth. Two casts 6 to 7 km away noted 'hard; no sample' without a depth,within 25,,,,https://imlgs.geosamples.org/
+Kona,2 cameras,NOAA deep-sea coral database,94 records without a note on the ground,within 10,within 30%,,,https://deepseacoraldata.noaa.gov/data
+Kona,3 world maps,Dutkiewicz and others 2015; Diesing 2020,empty there; calcareous sediment (probability .45),0,,soft,yes,https://doi.org/10.1594/PANGAEA.911692
+Kona,4 papers,"Hawaii Undersea Research Laboratory, dives P5-302, P5-303 and P5-482","steep, many basalt flows and outcrops at 390 to 537 m; much sediment with basalt cobbles and boulders at 900 to 1,300 m; thick sediment with outcrops",same slope,390 to 1300,rock and sediment,,https://ftp.soest.hawaii.edu/hurlarchive/HURL_data/QuickLookReports/P5/P5-302_QLR.pdf
+Kauai,3 world maps,Dutkiewicz and others 2015; Diesing 2020,clay; calcareous sediment,0,,soft,not counted,https://doi.org/10.1130/G36883.1
+Tinian,3 world maps,Dutkiewicz and others 2015; Diesing 2020,sand; calcareous sediment,0,,sand,not counted,https://doi.org/10.1130/G36883.1
