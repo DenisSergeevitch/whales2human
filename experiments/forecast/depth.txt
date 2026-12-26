@@ -1,0 +1,29 @@
+own                  coefficients [17.863, 1.013, 161.812, -38.12, 18.96, 6.359, -83.067]
+own and another      coefficients [16.478, 1.007, 161.101, -34.785, 18.328, 5.186, -82.963, 0.009]
+own and the others   coefficients [16.236, 1.006, 160.977, -34.205, 18.219, 4.982, -82.945, 0.011]
+own and the hour     coefficients [2.015, 1.003, 168.504, -56.294, 56.634, 17.671, -86.936, -0.019]
+-- every recording alike
+  own depth and speed                          +94.5% (+92.9 to +95.5), 3447 forecasts, 30 days
+  own and another: what it adds                 +0.1% (+0.0 to +0.1), 3447 forecasts, 30 days
+  own and the others: what it adds              +0.1% (+0.0 to +0.1), 3447 forecasts, 30 days
+  own and the hour: what it adds                +0.0% (-0.1 to +0.1), 3304 forecasts, 26 days
+-- every forecast alike
+  own depth and speed                          +94.4% (+92.7 to +95.7), 3447 forecasts, 30 days
+  own and another: what it adds                 +0.1% (+0.0 to +0.1), 3447 forecasts, 30 days
+  own and the others: what it adds              +0.1% (+0.0 to +0.1), 3447 forecasts, 30 days
+  own and the hour: what it adds                +0.0% (-0.1 to +0.1), 3304 forecasts, 26 days
+-- every day alike
+  own depth and speed                          +93.7% (+90.5 to +95.8), 3447 forecasts, 30 days
+  own and another: what it adds                 +0.1% (-0.0 to +0.2), 3447 forecasts, 30 days
+  own and the others: what it adds              +0.1% (-0.0 to +0.2), 3447 forecasts, 30 days
+  own and the hour: what it adds                -0.0% (-0.3 to +0.2), 3304 forecasts, 26 days
+-- the distance taken out: depth less a curve of the distance, fitted on 2018-2019, for both whales
+  ble: usual depth at 1, 2 and 3 km 479, 402, 364 m
+  sav: usual depth at 1, 2 and 3 km 411, 420, 395 m
+  wil: usual depth at 1, 2 and 3 km 150, 175, 194 m
+  every recording alike, another whale         +16.1% (+2.7 to +28.4), 3447 forecasts, 30 days
+  every recording alike, a whale of the hour    +8.7% (+1.8 to +15.3), 3304 forecasts, 26 days
+  every forecast alike, another whale          +17.6% (+2.0 to +28.2), 3447 forecasts, 30 days
+  every forecast alike, a whale of the hour     +6.2% (+1.7 to +11.8), 3304 forecasts, 26 days
+  every day alike, another whale               +28.7% (+8.5 to +42.3), 3447 forecasts, 30 days
+  every day alike, a whale of the hour         +17.7% (+2.5 to +28.1), 3304 forecasts, 26 days

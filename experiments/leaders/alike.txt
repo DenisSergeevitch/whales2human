@@ -1,0 +1,8 @@
+Every day alike, 1 to 3 minutes
+  front and rear     days added up, then divided        +0.004 (-0.121 to +0.116), 123 days
+  front and rear     index of each day, then the mean   -0.032 (-0.128 to +0.062), 123 days
+  partners of other days give the newcomer +0.019 and +0.016 in the two ways, taken off below:
+  newcomer           days added up, then divided        +0.047 (-0.079 to +0.166), 128 days
+  newcomer           index of each day, then the mean   +0.107 (+0.024 to +0.193), 128 days
+  10% taken over by the whale ahead, planted: -0.075 and -0.073
+  15% taken over by the whale ahead, planted: -0.103 and -0.105

@@ -17227,6 +17227,27 @@ unconditional extra reduction and rotated A. Expect 33, 8 and 15
 primary trials with increased error on all three dates. The best
 in-sample multiplier is 1, .935 and 1 respectively.
 
+## Click pace by day
+
+[Page](../discoveries/pace-by-day.md), [plan](daylight/plan.md), [plan for the depth](daylight/depth-plan.md). **Without the audio**, three minutes with Python 3.11, numpy and matplotlib:
+
+```sh
+cd experiments/daylight
+python3 daylight.py 2022
+python3 daylight.py test
+python3 daylight.py after
+python3 coast.py
+python3 own.py
+python3 depth.py score depth.csv ble
+python3 depth.py score depth.csv sav wil
+python3 depth.py score range-fix/depth.csv sav wil
+python3 figure.py daylight.png
+```
+
+The second command is the planned test. Expect **-9% (-13% to -4%)** for the Northeast Channel, held, -4% (-12% to +5%) inside the Gulf of Maine, -4% (-6% to -2%) off Virginia to Florida and +14% (-5% to +33%) in the Pacific ([output](daylight/test.txt)). The sixth is the planned test of the depth, +2 m (-93 to +50), not confirmed.
+
+The paces come from the tables in `aeon/` and `adeon/`, `pacific.csv` from [#1979](https://github.com/DenisSergeevitch/whales2human/pull/1979). `depth.py make` needs the tracks and `moves.py` of [#2097](https://github.com/DenisSergeevitch/whales2human/pull/2097). No step needs a manual decision.
+
 ## Search gaps and feeding
 
 [T-292](../theories/failed/search-gap.md) · [plan and decisions](search-gap-plan.md)
@@ -26102,6 +26123,36 @@ uv run --no-project --python 3.12.13 --with numpy==2.2.6 --with scipy==1.15.3 --
 ```
 
 Expect maximum 0.00133813 sample on the compact array and minimum 52.11937753 on the hypothetical distant receiver. The separate ADEON replay uses 70 four-channel FLACs from NOAA NCEI. Both fitted paths win the same 4,950 of 4,996 comparisons with unchanged direction.
+
+## One table of forecasts
+
+[Page](../discoveries/neighbour-forecast.md), [plan](forecast/plan.md). Half a minute with Python 3.11, numpy and matplotlib, without the audio:
+
+```sh
+cd experiments/forecast
+python3 forecast.py development
+python3 forecast.py plant
+python3 forecast.py test
+python3 after.py
+python3 depth.py
+python3 strict.py line
+python3 figure.py forecast.png
+```
+
+The learner needs scikit-learn 1.10 too and takes ten minutes. The last command needs `experiments/who` of [#2310](https://github.com/DenisSergeevitch/whales2human/pull/2310), without it only the bearings are compared:
+
+```sh
+python3 learn.py development
+python3 learn.py test
+python3 strict.py learn
+python3 learn_after.py path/to/who
+```
+
+Expect companions against strangers at -0.1, -0.1, -0.9 and 0.0% ([plan](forecast/learn-plan.md), [output](forecast/learn-test.txt), [development](forecast/learn-development.txt), [after the score](forecast/learn-after.txt)). `strict.py` repeats both without anything from the future, after review: depth +23.6% (10.5 to 37.2) ([lines](forecast/strict.txt), [learner](forecast/strict-learn.txt)).
+
+`forecast.py test` is the first planned score. Expect for one other whale **+21.1% (7.4 to 34.9)** for the depth, +1.4% (-2.6 to 5.9) for the sideways speed, +0.5% (-3.4 to 4.2) for the click pace and -1.6% (-5.7 to 1.6) for the speed up or down ([output](forecast/test.txt), [development](forecast/development.txt), [planted reactions](forecast/plant.txt), [checks after the score](forecast/after.txt), [more on the depth](forecast/depth.txt)).
+
+**From the audio.** `minutes.py` makes the three tables of minutes from the tracks of `scan.py`, with `heading.py` and `vertical.py` of [#2272](https://github.com/DenisSergeevitch/whales2human/pull/2272). The click intervals come from [the whale ahead or behind](#the-whale-ahead-or-behind). No step needs a manual decision.
 
 ## Surface echo clock
 
@@ -50227,6 +50278,45 @@ The separate reader checks both and prints Figure 4.7 matches
 at 0, −30, −20, −10, +10, +20 and +30 s. The separate movie
 is unnecessary for scoring. To check its exclusion, inspect
 the first frame date and absence of an audio stream.
+
+## The whale ahead or behind
+
+[Page](../theories/failed/ahead-or-behind.md). [Plan](leaders/plan.md). About a minute with Python 3.11, numpy and matplotlib, without the audio:
+
+```sh
+cd experiments/leaders
+python3 lead.py labels
+python3 lead.py design
+python3 lead.py score development
+python3 lead.py score test
+python3 after.py
+```
+
+Expect **-0.002 (-0.058 to +0.059)** for front and rear at 1 to 3 minutes ([output](leaders/test.txt), [labels](leaders/labels.txt), [design](leaders/design.txt), [development](leaders/development.txt), [checks after the score](leaders/after.txt)).
+
+The newcomer, two minutes:
+
+```sh
+python3 newcomer.py design
+python3 newcomer.py score development
+python3 newcomer.py score test
+python3 newcomer_after.py
+python3 alike.py
+```
+
+Expect **+0.025 (-0.047 to +0.076)** at 1 to 3 minutes ([output](leaders/newcomer-test.txt), [plan](leaders/newcomer-plan.md), [design](leaders/newcomer-design.txt), [development](leaders/newcomer-development.txt), [checks](leaders/newcomer-after.txt)).
+
+The dives need the program of [#2295](https://github.com/DenisSergeevitch/whales2human/pull/2295), `experiments/front-rear/front_rear.py`, SHA-256 `d0e5e501848bb12cee363ea8b590c4f347a03d28913e316b6a00bc7bd22f7af2`:
+
+```sh
+python3 third.py path/to/front_rear.py design
+python3 third.py path/to/front_rear.py score
+python3 figure.py leaders.png
+```
+
+Expect **+0.061 (-0.12 to +0.37)** and "not shown, copying of half is excluded" for three seasons ([output](leaders/third.txt), [design](leaders/third-design.txt)).
+
+**From the audio.** `lead.py measure` makes the two tables of a set from the clicks of `scan.py` and the tracks of `far.py`, as for [the shared pace](../discoveries/shared-pace.md). `third-windows`, `third-pairs` and `third-minutes` come from `heading_tables.py write` and `vertical_tables.py write` on the 2018-2019 tracks of BLE, SAV and WIL, with the programs of [#2272](https://github.com/DenisSergeevitch/whales2human/pull/2272).
 
 ## T-785 Returning callers
 
