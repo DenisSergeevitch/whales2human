@@ -7,7 +7,6 @@ from pathlib import Path
 import struct
 
 import numpy as np
-from statistics import mean
 
 from .dive_floor import M, dives, ms
 from . import buzz_level as level
@@ -84,6 +83,7 @@ def run(tracks, events, shift):
     means = {}
     for left, right in level.TEST:
         scores = []
+        slopes = []
         for a, b in ((left, right), (right, left)):
             at, ad = tracks[a][:2]
             bt, bd, _, _, rows, _ = tracks[b]
@@ -108,6 +108,12 @@ def run(tracks, events, shift):
                 pred = [past, *(brake if c == "L" else past+10 for c in key), brake]
                 err = np.abs(np.array(pred)-actual)
                 scores.append(err)
+                # Post hoc lower bound on change of MAE per metre of adjustment.
+                # Short raises error by h on overpredictions, can save at most h
+                # otherwise. A floored long adjustment saves at most h when
+                # past > actual and cannot help when past <= actual.
+                slope = (1 if past >= actual else -1) if key[0] == "S" else -int(past > actual)
+                slopes.append(slope)
                 k = bt.searchsorted(cue[0][2])-1
                 before = bd[k]-bd[k-1] if k >= 1 else np.nan
                 print("case", shift, b, rows[i], key, *(x[1] for x in cue),
@@ -116,6 +122,7 @@ def run(tracks, events, shift):
             print("counts", shift, b, dict(counts))
         if scores:
             means[left] = np.mean(scores, axis=0)
+            print("bound", shift, left, sum(slopes), len(slopes))
             print("date", shift, left, len(scores), means[left])
     for omit in [None, *means]:
         subset = [v for key, v in means.items() if key != omit]
