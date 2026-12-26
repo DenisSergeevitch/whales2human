@@ -756,6 +756,8 @@ def main():
     ap.add_argument("--out-dir", type=pathlib.Path, required=True, help="Output directory for screen.tsv, processed.tsv, tracks.tsv")
     ap.add_argument("--screen-workers", type=int, default=16, help="Threads for Stage-A HTTP Range screening")
     ap.add_argument("--proc-workers", type=int, default=4, help="Processes for Stage-B download + DSP")
+    ap.add_argument("--cap-atlantic", type=int, default=CAP_PER_WEEK["Atlantic"], help="Max Stage-B files per Atlantic ISO week")
+    ap.add_argument("--cap-pacific", type=int, default=CAP_PER_WEEK["Pacific"], help="Max Stage-B files per Pacific ISO week")
     ap.add_argument("--skip-stage-a", action="store_true", help="Reuse existing screen.tsv in out-dir and run Stage B")
     ap.add_argument("--local-manifest", type=pathlib.Path, help="Optional local TSV (ocean,deployment,iso_week,date_utc,local_path,z_h_m,h_bot_m) for DEV or replay")
     args = ap.parse_args()
@@ -815,7 +817,8 @@ def main():
         with open(screen_path) as f:
             screen_rows = list(csv.DictReader(f, delimiter="\t"))
 
-    # Select up to CAP_PER_WEEK[ocean] Stage-A hits per (ocean, iso_week) in deterministic chronological order
+    # Select up to cap_by_ocean[ocean] Stage-A hits per (ocean, iso_week) in deterministic chronological order
+    cap_by_ocean = {"Atlantic": args.cap_atlantic, "Pacific": args.cap_pacific}
     by_ow: dict[tuple[str, str], list[dict]] = {}
     for r in screen_rows:
         if int(r["screen_pass"]) == 1:
@@ -823,8 +826,8 @@ def main():
     selected = []
     for (oc, wk), grp in sorted(by_ow.items()):
         grp.sort(key=lambda r: (r["date_utc"], r["gcs_object"].split("/")[-1], r["deployment"]))
-        selected.extend(grp[: CAP_PER_WEEK[oc]])
-    print(f"[Stage B] Selected {len(selected)} files across {len(by_ow)} active ocean-weeks (Atlantic cap={CAP_PER_WEEK['Atlantic']}/wk, Pacific cap={CAP_PER_WEEK['Pacific']}/wk)", flush=True)
+        selected.extend(grp[: cap_by_ocean[oc]])
+    print(f"[Stage B] Selected {len(selected)} files across {len(by_ow)} active ocean-weeks (Atlantic cap={cap_by_ocean['Atlantic']}/wk, Pacific cap={cap_by_ocean['Pacific']}/wk)", flush=True)
 
     # Resume support if processed.tsv already exists
     done_objs: set[str] = set()
