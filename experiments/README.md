@@ -58477,3 +58477,17 @@ python3 -I $E/comeback.py worlds null 200 7   # also residents, place, names 200
 Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT days: yes` and `near 0.222, far 0.092` with `VERDICT years: yes`. The score takes a minute or two, the made-up seas hours. No manual step.
 
 **One line changed after the score.** A loop over a set ran in another order each time, so `score.txt` cannot be repeated to the last digit. The program now sorts it and gives `score_again.txt`, which differs by at most 0.003 in some ranges and one mean. `worlds.txt` was made before that change and was not run again.
+
+## Third voice turn
+
+[Plan](third-voice-turn/plan.md) · [scorer](third_voice_turn.py) · [separate recount and post hoc fates](third_voice_turn_check.py) · [result](../theories/failed/third-voice-turn.md) · [cue census](third-voice-turn/census.txt) · [expected output](third-voice-turn/output.txt) · [recount output](third-voice-turn/check-output.txt).
+
+Needs the [S19A](../SOURCES.md#s19a-retagged-deployment) table and the [S06](../SOURCES.md#s06-depth-and-posture) prh10 files of 119a/b, 078a/c, 090a/b and 091a/b, read through `tools/s06.py` (all repairs on). The scorer checks every file against [inputs.sha256](inputs.sha256). Python 3, numpy, scipy, pandas. Each script writes its own output file.
+
+```sh
+python3 -I experiments/third_voice_turn.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" "$D/S06" --census --out experiments/third-voice-turn/census.txt
+python3 -I experiments/third_voice_turn.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" "$D/S06" --out experiments/third-voice-turn/output.txt
+python3 -I experiments/third_voice_turn_check.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" "$D/S06" --out experiments/third-voice-turn/check-output.txt
+```
+
+Expect 806 heard codas (162 partner, 214 third, 430 listener-only), 140 used (90 third) in 9 episodes, `F -1.77 deg [-7.55, +3.22]`, `D -8.11 [-29.59, +2.54]`, pooled held-out error `955.12 -> 980.67`, `VERDICT: NOT SUPPORTED`. The recount gives 139 moments (plan-text span rule) and the same F, P and D.
