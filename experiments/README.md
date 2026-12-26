@@ -58477,3 +58477,18 @@ python3 -I $E/comeback.py worlds null 200 7   # also residents, place, names 200
 Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT days: yes` and `near 0.222, far 0.092` with `VERDICT years: yes`. The score takes a minute or two, the made-up seas hours. No manual step.
 
 **One line changed after the score.** A loop over a set ran in another order each time, so `score.txt` cannot be repeated to the last digit. The program now sorts it and gives `score_again.txt`, which differs by at most 0.003 in some ranges and one mean. `worlds.txt` was made before that change and was not run again.
+
+## Click copies
+
+[Page](../theories/current/click-copies.md) · [plan](hear-who-copies/plan.md) (first commit of the branch). Uses [S19A](../SOURCES.md#s19a-retagged-deployment) `retag.csv` (SHA-256 `17b37605…069856`) for the coda clock and [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) `clall.txt` (SHA-256 `26606776…808eb2`) for the click lists; every script checks the hashes of the files it reads. NumPy. `$D` is a local copy of the source files listed in SOURCES.md, outside the checkout. The S19A table is saved as `retag.csv`, because the scorer prints the file name.
+
+```sh
+python3 -I experiments/hear-who-copies/score.py "$D/S19A/retag.csv" "$D/S429C/clall.txt"            # output.txt, writes clocks.tsv
+python3 -I experiments/hear-who-copies/score.py "$D/S19A/retag.csv" "$D/S429C/clall.txt" --e-mult 2 # output-e2.txt
+python3 -I experiments/hear-who-copies/posthoc.py "$D/S19A/retag.csv" "$D/S429C/clall.txt"          # posthoc-output.txt
+python3 -I experiments/hear-who-copies/review_check.py "$D/S19A/retag.csv"                          # review-check-output.txt (post hoc, after review)
+python3 -I experiments/hear-who-copies/second_review.py "$D/S19A/retag.csv" "$D/S429C/clall.txt"    # second-review-output.txt (post hoc, after the second review)
+python3 -I experiments/hear-who-copies/drift_check.py "$D/S429C/clall.txt"                         # drift-check-output.txt (post hoc, separate check)
+```
+
+Expected: shared blocks 14 (090a/b) and 12 (119a/b), 0 on 078a/c and 078b/c; 446 and 471 shared clicks; 0 decided; `OVERALL: insufficient`. From `second_review.py`: 180 and 111 covered blocks before the 078c clock break, `at least 917 of 75007 = 1.22%`, and 0 of 458 blocks at 50 m or more by the chain screen. `second_review.py` takes about a minute, the others a few seconds.

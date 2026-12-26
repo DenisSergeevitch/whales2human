@@ -1,0 +1,15 @@
+blocks passing / covered, by depth gap 0-10, 10-50, 50-150, >=150 m
+sw15_090a/b real lists: 13/33, 1/115, 0/200, 0/94; planted copies of A's train at 50 m or more, 0 m apart sideways: 294/294
+  passing blocks (clicks on one line of the smaller list, depth gap): 5910 s (21 of 21, 5.0 m); 5940 s (40 of 40, 5.6 m); 5970 s (41 of 41, 6.4 m); 6000 s (45 of 45, 7.2 m); 6030 s (32 of 32, 3.6 m); 6060 s (49 of 49, 7.2 m); 6090 s (25 of 51, 8.3 m); 21630 s (46 of 46, 6.4 m); 21660 s (49 of 49, 7.3 m); 21690 s (34 of 50, 8.7 m); 29910 s (11 of 12, 0.1 m); 29940 s (37 of 37, 0.2 m); 29970 s (40 of 40, 0.9 m); 30000 s (13 of 13, 16.7 m)
+sw15_090a/b second tag moved +97.3 s: 0/25, 0/114, 0/217, 0/98
+sw15_090a/b second tag moved +211.3 s: 0/37, 0/123, 0/189, 0/110
+sw14_119a/b real lists: 13/38, 0/85, 0/90, 0/74; planted copies of A's train at 50 m or more, 0 m apart sideways: 164/164
+  passing blocks (clicks on one line of the smaller list, depth gap): 4500 s (11 of 11, 0.9 m); 4530 s (38 of 38, 0.6 m); 4560 s (42 of 42, 0.6 m); 4590 s (42 of 42, 0.2 m); 4620 s (38 of 37, 1.9 m); 4650 s (32 of 32, 2.6 m); 4680 s (49 of 49, 1.7 m); 4710 s (36 of 36, 3.1 m); 4740 s (51 of 51, 6.9 m); 4770 s (52 of 52, 4.3 m); 4800 s (56 of 56, 3.7 m); 4830 s (37 of 50, 3.3 m); 4860 s (22 of 67, 2.3 m)
+sw14_119a/b second tag moved +97.3 s: 0/24, 0/74, 0/122, 0/68
+sw14_119a/b second tag moved +211.3 s: 0/21, 0/89, 0/91, 0/82
+sw15_078a/c real lists: 0/14, 0/58, 0/76, 0/32; planted copies of A's train at 50 m or more, 0 m apart sideways: 108/108
+sw15_078a/c second tag moved +97.3 s: 0/10, 0/45, 0/86, 0/32
+sw15_078a/c second tag moved +211.3 s: 0/13, 0/27, 0/80, 0/42
+sw15_078b/c real lists: 0/18, 0/44, 0/20, 0/29; planted copies of A's train at 50 m or more, 0 m apart sideways: 49/49
+sw15_078b/c second tag moved +97.3 s: 0/16, 0/46, 0/17, 0/35
+sw15_078b/c second tag moved +211.3 s: 0/20, 0/39, 0/18, 0/41
