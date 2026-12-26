@@ -26,6 +26,10 @@
 [T-3274 · Male slow clicks, question guide](../theories/current/slow-click-summary.md#new-calculation-the-20-seconds-after-the-second-slow-click) · [Plan](slow-click-guide/plan.md). It reads only committed tables, those of T-2038 in `slow-listeners/`, two of T-1439 and, for `supply.py` alone, those of T-2986 in `whale-minutes/`. `power.py` takes over a minute, the other seven together well under one. `python3 -I experiments/slow-click-guide/rate.py` is the planned score. Expect `E -0.106 [-0.202, -0.007] ... 1047 cases, 54 weeks` and the lines of [rate.txt](slow-click-guide/rate.txt). `check.py` (standard library) should print `E -0.1067`. `after.py`, `seeds.py`, `review.py`, `chance.py`, `power.py` and `supply.py` hold checks made after the score. `review.py` should print `E -0.038 [-0.126, +0.043]` against the earlier baseline, `chance.py` the lines of [chance.txt](slow-click-guide/chance.txt): both baselines by season with exact chance, bouts moved to other recordings, and the width of the range by the number of cases. `power.py` prints [power.txt](slow-click-guide/power.txt), how often a next test would decide by its size, and `supply.py` [supply.txt](slow-click-guide/supply.txt), 94 pairs of a slow-click beginning and another whale on 29 other deployments.
 
 [T-3276 · Two codas at once on the remote recordings](hear-overlap-split/README.md) · [Result](../theories/failed/overlap-split.md) · [Plan](hear-overlap-split/plan.md) · [Output](hear-overlap-split/score.txt). Needs the 33 S62R sheets and WAVs. Expect (A) `-0.0108 [-0.0276, +0.0121]` FAIL and (B) `+0.7957 [+0.6422, +0.8490]` PASS. (B) re-checks [T-2163](id-blindpartition.md). At least two days, probably three, are in both halves, see [Dates](../theories/failed/overlap-split.md#what-was-tested).
+
+[T02 · A third voice after a joint start](../theories/current/third-coda.md) · [Quick recount and full replay](third-coda/README.md) · [Timing](third-coda/three-way-results.md) · [Caller ambiguity](third-coda/caller-results.md) · [Selection](third-coda/choice-results.md)
+
+[T02 · Does a whale change a coda while making it?](../theories/current/coda-in-progress.md) · [Methods](coda-in-progress/README.md) · [First plan](coda-in-progress/plan.md) · [Screen future opportunities](coda-in-progress/opportunity-plan.md). The comparison of 102 pending gaps matched at the same age gives −0.52 ms.
 ## Fifth-click ending from four-gap share order
 
 [T-2990 result](../theories/failed/fifth-click-ending.md) · [Frozen plan](fifth-click-ending/plan.md) · [Blind design check](fifth-click-ending/design.json) · [124-group summary](fifth-click-ending/groups.csv)
@@ -74,6 +78,14 @@ Expect `SELF_TEST PASS` and `PASS 8193 calls 124 groups ORD_SHARE=0.182892 RAW_S
 
 [T03 · Weak terminal clicks beside a competitor](recheck-s07-nuisance-terminal/README.md) · [Plan](recheck-s07-nuisance-terminal/plan.md). Two replays on pinned S07 and S19A compare 404 planted additions in 101 paired backgrounds and audit held real marks.
 
+[T-3314 · The sounder mark at Blake Escarpment](ble-recovery-marks/README.md) · [Plan](ble-recovery-marks/plan.md). The 2019 entries differ by 0.738 m. From the 2018 estimate to the mark it is 24.427 m, versus 24.935 m to the new estimate. Neither assignment identifies two positions.
+
+[T-3317 · Direction from BLE delay differences](ble-vector-bounds/README.md) · [Plan](ble-vector-bounds/plan.md). Nominally 259.4 m at 59.7° from north. Held dates give 21.66 ms mean error versus 177.21 ms reversed. At up to 14 m height difference the angular bound reaches 30.8°.
+
+[T-3318 · BLE recorder offsets from ship bearings](ble-ship-offsets/README.md) · [Plan](ble-ship-offsets/plan.md). At B the median gain was 0.174° against 0.25° required. Omitting a ship changed the estimated position by up to 47.4 m against a 25 m limit.
+
+[T-3325 · Can any displacement fit all BLE contrasts?](ble-common-vector/README.md) · [Plan](ble-common-vector/plan.md). No single deletion works across 60 file pairs or nine dates. After removing the known pair, the 139 remaining contrasts still require 121.59 m more tolerance on each side.
+
 [T-2256 · Search-click phase after a coda](../theories/current/coda-search-phase.md#replay) · [Frozen plan](recheck-coda-search-phase/plan.md). Rebuild the four spent Hawaiian click tables from pinned blobs. Expect 26 eligible opportunities, one matched shift and zero scorable interrupted pairs.
 
 [T-1443 · Three-way wearer-form audit](recheck-wearer-repertoire/README.md) · [Frozen plan](recheck-wearer-repertoire/plan.md) · Reconstruct the original 145 corrected returns and the only eligible three-way comparison with two standard-library replays.
@@ -83,6 +95,8 @@ Expect `SELF_TEST PASS` and `PASS 8193 calls 124 groups ORD_SHARE=0.182892 RAW_S
 [T01 · Two recent hunting depths](../theories/current/recent-buzz-layer.md#replay-and-evidence-limits) · [Plan](recheck-recent-buzz-layer/plan.md). Replay on pinned S160W. Expect 281 issues, 278 scores and only five band hits that can change cue under the local control.
 
 [T-3018 · Early and late coda tilt](recheck-disjoint-coda-tilt/README.md) · [Result](../theories/current/disjoint-coda-tilt.md). Replay and independently recount the late spacing forecast on four pinned CSVs.
+
+[T02 · A third listener](../theories/failed/third-listener.md) · [Methods and replay](third-listener/README.md) · [Archive search](third-listener/archives.md). Check the next local voice and wearer depth in Dominica. Compare Norwegian foraging trios separately.
 
 [T-3020 · Overdue clicks and wearer onset](../theories/current/overdue-entry.md#inputs-and-replay) · [Plan](recheck-overdue-entry/plan.md) · 249 opportunities and eight starts on reused dates. Recount all stops, order witnesses and at-risk time with pinned S19A and S06.
 
@@ -100,6 +114,8 @@ Both commands report 605 joint dives, 205 dorsal clusters, five frozen dorsal op
 [T-2748 · Was a listener direction eligible before onset?](recheck-slow-listener-prefix/README.md#replay) · [Frozen plan](recheck-slow-listener-prefix/plan.md) · The primary split is 185 certified, 96 below 30 clicks and 330 indeterminate in the pinned T-2038 tables.
 
 [T-2892 follow-up · Tag coverage after a companion leaves](../theories/failed/untagged-post-coverage.md) · [#3067](https://github.com/DenisSergeevitch/whales2human/pull/3067) · [Frozen plan](recheck-untagged-post-coverage/plan.md) · [Replay](../theories/failed/untagged-post-coverage.md#replay-and-sources). On 52 reused departures, expect 0.5 against 3.081 after matching, versus 3.527 expected under the original rule.
+
+[T02 · Do overlapping codas fill one another's gaps during descent?](../theories/failed/descent-coordination.md) · [Two-CSV check and full replay](descent-coordination/README.md) · [Acoustic examples](descent-coordination/sound.md)
 
 [T-2862 · Shared starts and incomplete coverage](../theories/current/shared-start-bounds.md#replay) · [Plan](recheck-shared-start-bounds/plan.md) · [Aggregate output](recheck-shared-start-bounds/output.json). Rebuild 106 dives with S429C and the pinned dive and wear tables. Expect −9.50% to +10.09% with dive-specific retention and −21.57% to +19.50% after widening five rows for follow-up coverage.
 
@@ -518,6 +534,10 @@ python3 -I experiments/s299r-lombard-click-level/check.py --data-dir "$D" --scor
 
 Expect `VERDICT: NOT_SUPPORTED`, `3,242` strictly pre-exposure trains (`15` tags, `12` day-clusters; `751` clipped `>= 187.9 dB`; `10` duplicate `(ind, sfromtot)` rows), `P1: zpeak0 ~ rms2_25` OLS `b=-0.0316 dB/dB` (`p_cl=0.7725`, `p_sh=0.4271`), post hoc Tobit MLE `+0.0855 dB/dB` (`p_cl=0.6172`, CI `[-0.1825, +0.4168]`; excl. `sw17_182b`: `-0.1004`), `P2` first-diff LODCO `+0.134%` (`p_cl=0.8940`), and `check.py PASSED` (`9` evaluations, max abs diff `4.665e-13 < 1e-7`).
 
+## T-3307 · Can the mapped seafloor supply the lateral reflection in the one-source example?
+
+[Plan](ble-reflector-map/plan.md) · [Replay](ble-reflector-map/README.md) · [Result](../theories/current/ble-reflector-map.md)
+
 ## T-2926 · Post-buzz locomotor effort in regular search trains (S299R)
 
 [Results](../theories/failed/s299r-post-buzz-kinematic-effort.md) · [Plan](s299r-post-buzz-kinematic-effort/plan.md) · [Scorer](s299r-post-buzz-kinematic-effort/score.py) · [Independent stdlib check](s299r-post-buzz-kinematic-effort/check.py).
@@ -530,6 +550,10 @@ python3 -I experiments/s299r-post-buzz-kinematic-effort/check.py --data-dir "$D"
 ```
 
 Expect `VERDICT: NOT_SUPPORTED`, `3,016` strictly pre-exposure deduplicated trains (`12` day-clusters), `P1: ln(odba_rms)` `rel=-0.199%` (`p_cl=0.4648`, `p_sh=0.5170`), `S1: fluken/duration` `-0.077%`, and `check.py PASSED` (`5` evaluations, max abs diff `7.172e-14 < 1e-9`).
+
+## T-3308 · Can an early click fingerprint recover a later partner at the other lander?
+
+[Plan](ble-pulse-transfer/plan.md) · [Replay](ble-pulse-transfer/README.md) · [Result](../theories/current/ble-pulse-transfer.md)
 
 ## T-2928 · Depth-controlled final-ascent click-pace ramp across 7 regions (S429C)
 
@@ -966,6 +990,8 @@ wins in disagreements (29 and 54).
 
 ## Paired rise
 
+[T-3490 · A bound from two tag sensors with unknown gain](force-limit/README.md) · [Result](../theories/current/force-limit.md). Exact joint exclusions in 284 of 4,657 controls, including 50 missed by both separate tests. Four-sample averages with unrestricted rotation can hide zero point acceleration.
+
 [T-2650 result](../theories/failed/paired-rise.md) · [Frozen plan](paired-rise-plan.md) · [2024 release replay](paired-rise-archive.md)
 
 Use the [paired swing download](#paired-swing) with the S19A CSV and
@@ -1050,6 +1076,10 @@ Expect at most 53 links after reassignment at 40 m, 15 m/s and 4 ms, and 137/192
 
 [Replay instructions and result](../theories/failed/echo-ridges.md#replay) · [Plan](echo-ridges/plan.md) · [Code](echo-ridges/replay.py)
 
+## T-3310 · Do the separated tracks contain delayed copies of the same clicks?
+
+[Plan](ble-copy-test/plan.md) · [Replay](ble-copy-test/README.md) · [Result](../theories/current/ble-copy-test.md)
+
 ## T-2946 · Can tag rotation pick the wearer’s coda in a held-out recording block?
 
 [Replay and credits](wearer-rotation-match/README.md) · [Report](../theories/failed/wearer-rotation-match.md)
@@ -1084,6 +1114,10 @@ python3 -I experiments/s299r-post-buzz-recovery/check.py --data-dir "$D" --score
 
 Expect `VERDICT: NOT_SUPPORTED`, `2,808` strictly pre-exposure trains (`12` day-clusters), `P1: ln(ICI_first)` `rel=-1.281%` (`p_cl=0.1445`, `p_sh=0.9880`), all-`BP` sensitivity `4,571` trains (`-0.489%`), and `check.py PASSED` (`7` evaluations, max abs diff `1.312e-13 < 1e-9`).
 
+## T-3311 · Can a joint physics check recover more two-track assignments?
+
+[Plan](ble-joint-assignment/plan.md) · [Replay](ble-joint-assignment/README.md) · [Result](../theories/current/ble-joint-assignment.md)
+
 ## T-2677 · Within-dive bottom-phase depth–click-pace coupling across 7 regions (S429C)
 
 [Results](../theories/failed/s429c-bottom-depth-click-pace.md) · [Plan](s429c-bottom-depth-click-pace/plan.md) · [Scorer](s429c-bottom-depth-click-pace/score.py) · [Independent stdlib check](s429c-bottom-depth-click-pace/check.py).
@@ -1100,6 +1134,10 @@ Expect `VERDICT: NULL_OR_NO_COUPLING`, `118` listed tags / `838` dives / `2,035,
 ## T-3238 · Which two-track minutes survive regrouping from the sound?
 
 [Plan](ble-regrouping/plan.md) · [Replay](ble-regrouping/README.md) · [Result](../theories/current/ble-regrouping.md)
+
+## T-3313 · Can a third hydrophone check a predicted sequence of arrivals?
+
+[Plan](third-hydrophone-check/plan.md) · [Replay](third-hydrophone-check/README.md) · [Result](../theories/current/third-hydrophone-check.md)
 
 ## T-2940 · Do the other receivers recover both paths of the July 19 overlap?
 
@@ -60060,4 +60098,21 @@ Under a minute each. Expect `linked call pairs: 77` and `verdict: NO VERDICT` on
 ## Coda type and activity near the surface
 
 [Replay and commands](arrive-leave/README.md) · [Plan](arrive-leave/plan.md) · [Result page](../theories/failed/surface-activity-type.md). Reuses S19A (all tags, own codas) and S06 through `tools/s06.py` (`faults,end`). Development: Unit A (in practice sw061b, 2 March 2015). Test: units F, J, S, U. Expected: gate p 0.1574 for `10i`, not found, and in `posthoc.txt` that 0 of 15 is a perfect split that could not pass (part 3), and how many codas would have (part 10).
+
+## T-3316 Does a quick hunting row end like a call
+
+[Page](../theories/current/hunting-rows.md) · [plan](hunting-rows/plan.md) · [program](hunting-rows/rows.py) · [output](hunting-rows/result.txt) · [checks after the score](hunting-rows/after.txt) · [inputs with SHA-256](hunting-rows/inputs.sha256)
+
+Python 3.10 or later, because `closing.py` needs it, with NumPy, and SciPy for the one `.mat` file. Put `clall.txt` and `ListOfTagsUsed.txt` of [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales), `sperm-whale-dialogues.csv` of [S01](../SOURCES.md#s01-dominica-dialogues) and `pacific_coda_data.csv` of [S02](../SOURCES.md#s02-pacific-codas) into the folder `D`. No sound is needed.
+
+```sh
+D=your-folder; H=$PWD/experiments/hunting-rows; mkdir -p "$D/gulf"
+curl -fLsS "https://zenodo.org/records/3981161/files/sw17_196a_data.mat?download=1" -o "$D/sw17_196a_data.mat"
+for n in 1 2; do curl -fLsS "https://raw.githubusercontent.com/Tenischev/whales2human/0c7dbb8e1aaacb63b0ffbf4dc803c7bf2279e518/experiments/own-clicks/calls-$n.csv" -o "$D/gulf/calls-$n.csv"; done
+(cd "$D" && shasum -a 256 -c "$H/inputs.sha256")
+python3 -I "$H/rows.py" "$D/clall.txt" "$D/sperm-whale-dialogues.csv" "$D/pacific_coda_data.csv" "$D/sw17_196a_data.mat" "$D/ListOfTagsUsed.txt" "$D/gulf" | cmp - "$H/result.txt" && echo "result.txt is the same"
+python3 -I "$H/after.py" "$D/clall.txt" "$D/sperm-whale-dialogues.csv" "$D/pacific_coda_data.csv" "$D/gulf" | cmp - "$H/after.txt" && echo "after.txt is the same"
+```
+
+Each program takes under half a minute. Expect 38 of 83 hunting forecasts right beside 93% in the calls, difference −0.47 (−0.73 to −0.25), verdict *it belongs to calls*. Counted a second time by the same agent with plain loops and with the reading rules as T-3250's `recount.py` has them: the same 83 forecasts, 38 right.
 
