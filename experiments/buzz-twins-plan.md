@@ -46,3 +46,14 @@ time-varying clock bias and shared prey remain possible. One date,
 no population inference. Preserve all #3404 exclusions regardless.
 
 Run python -I experiments/buzz-twins.py experiment_clean.RData clall.txt.
+## Post hoc check on the wide tolerance
+
+The planned +/-2 ms check left pair one unresolved (246 vs 238)
+and its reversal also reached the cutoff. The relaxed bound checks
+only successive matches. It could spend the same timing allowance
+repeatedly in one direction. Keep all original numbers. Additionally
+require every gap within a run of consecutive indices on both lists
+to satisfy the same condition, including gaps across multiple clicks.
+Keep the planned relaxation between runs. Apply to both primary
+pairs and controls at 2 ms. This is a tighter necessary condition
+on already examined pulses, with no new sample or threshold.
