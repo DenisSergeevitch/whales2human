@@ -1,0 +1,49 @@
+sample 2092 pool (173, 174) matched 160 retained 156 series 34 span_edges 7 pressure 1385 1385
+direct_receiver_floor_m 6.706838
+error_ms 0.5 conflicts 3 / 12090
+robust_deletions 32 no_exclusion [2100, 2101]
+max_gap_ms 1.357056 indices 71 74 A_line_and_ordinal (2100, 2) (2101, 2)
+error_ms 1.0 conflicts 0 / 12090
+robust_deletions 0 no_exclusion all
+trajectory 2092 pressure_m 0.997001 spacing_m 7.993958
+speed_m_s 1.945884 acceleration_m_s2 1.416613
+speed_m_s 1.947152 acceleration_m_s2 1.416613
+A_lines [2094, 2095] equal_range_window_ms 1546.568821
+source_separations_m 1800.000000
+reflected_mark_count 0 A_lines []
+reflected_mark_count 3 A_lines [2101]
+single error_ms 0.385252 range_m 977.073754 1015.152967 gap_ms 32.012182 same_source_interseries_ms -
+ABAB sources 2 common_pairs 156 series 27 7 pairs 125 31 same_source_interseries_ms 1820.112132
+ABBA sources 2 common_pairs 156 series 27 7 pairs 125 31 same_source_interseries_ms 1820.112132
+sample 2173 pool (282, 283) matched 238 retained 226 series 42 span_edges 11 pressure 1149 1149
+direct_receiver_floor_m 18.500837
+error_ms 0.5 conflicts 10 / 25425
+robust_deletions 42 no_exclusion []
+max_gap_ms 2.162513 indices 117 120 A_line_and_ordinal (2180, 2) (2181, 0)
+error_ms 1.0 conflicts 2 / 25425
+robust_deletions 40 no_exclusion [2180, 2181]
+max_gap_ms 0.162474 indices 117 120 A_line_and_ordinal (2180, 2) (2181, 0)
+trajectory 2173 pressure_m 0.997001 spacing_m 19.876158
+speed_m_s 3.015636 acceleration_m_s2 1.984116
+speed_m_s 2.358548 acceleration_m_s2 1.984108
+A_lines [2175, 2176] equal_range_window_ms 2179.681396
+source_separations_m 807.108728
+reflected_mark_count 37 A_lines [2163, 2166, 2168, 2179, 2181, 2182, 2186]
+reflected_mark_count 0 A_lines []
+single error_ms 0.471732 range_m 1154.781556 1176.502882 gap_ms 9.429700 same_source_interseries_ms -
+ABAB sources 2 common_pairs 226 series 26 16 pairs 121 105 same_source_interseries_ms 142.944216
+ABBA sources 2 common_pairs 226 series 26 16 pairs 121 105 same_source_interseries_ms 142.944216
+post hoc third-source extension, new tracks
+trajectory 2173 pressure_m 0.997001 spacing_m 19.876158
+speed_m_s 2.916949 acceleration_m_s2 1.984095
+speed_m_s 2.779539 acceleration_m_s2 1.984093
+A_lines [2175, 2176] equal_range_window_ms 2179.681396
+A_lines [2184] equal_range_window_ms 575.004428
+source_separations_m 807.108728 380.422002 1047.787096
+reflected_mark_count 37 A_lines [2163, 2166, 2168, 2179, 2181, 2182, 2186]
+reflected_mark_count 0 A_lines []
+single error_ms 0.468049 range_m 1155.771953 1176.505106 gap_ms 9.429819 same_source_interseries_ms -
+ABAB sources 2 common_pairs 226 series 26 16 pairs 121 105 same_source_interseries_ms 142.939115
+ABBA sources 2 common_pairs 226 series 26 16 pairs 121 105 same_source_interseries_ms 142.939115
+ABAB sources 3 common_pairs 226 series 25 16 1 pairs 116 105 5 same_source_interseries_ms 142.939115
+ABBA sources 3 common_pairs 226 series 25 16 1 pairs 116 105 5 same_source_interseries_ms 142.939115
