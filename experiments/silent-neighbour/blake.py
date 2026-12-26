@@ -43,6 +43,10 @@ def main():
     offset = ANCHOR - pooled
     print(f"Global {mean(blocks):+.6f}, Blake {pooled:+.6f}, offset {offset:+.6f}")
     print(f"Equal weeks {fmean(blocks[k][1] for k in blake) + offset:+.6f}")
+    # Descriptive count suggested in review. All 27 weeks stay in the audit.
+    small = [k for k in blake if blocks[k][0] <= 5]
+    votes = sum(blocks[k][0] for k in small)
+    print(f"At most five votes: {len(small)}/{len(blake)} weeks, {votes}/{total} votes")
     for year in sorted({k[1] for k in blake}):
         group = [k for k in blake if k[1] == year]
         print(year, len(group), sum(blocks[k][0] for k in group), f"{mean(group) + offset:+.6f}")
