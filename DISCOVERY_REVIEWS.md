@@ -2705,6 +2705,8 @@ Reviewed 2026-12-26 in [#3249](https://github.com/DenisSergeevitch/whales2human/
 
 *Reviewed 2026-12-23 in [#2167](https://github.com/DenisSergeevitch/whales2human/pull/2167). No discovery changed. [T-2167](theories/failed/id-partitionrisk.md) Remote missed both the error and false split limits.*
 
+*Reviewed 2026-12-26 in [#3464](https://github.com/DenisSergeevitch/whales2human/pull/3464). No discovery changed. [T-3464](theories/failed/id-midordercheck.md) failed the comparison in both encounters. Stage 1 stays unchanged. These are reused annotation links with artificial deletions and no independent caller labels.*
+
 *Reviewed 2026-12-23 in [#2196](https://github.com/DenisSergeevitch/whales2human/pull/2196). No discovery changed. [T-2196](theories/failed/id-trackrepeat.md) Eighth-mark availability excluded every S07 single-row error and the Remote gain depended on one file.*
 
 *Reviewed 2026-12-23 in [#2201](https://github.com/DenisSergeevitch/whales2human/pull/2201). No discovery changed. [T-2201](theories/failed/id-runtransfer.md) Removing one cluster erased the advantage over segment ranking on this single day.*
