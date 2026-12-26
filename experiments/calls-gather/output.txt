@@ -1,0 +1,5 @@
+508 looks, 7 tags, 1 SD of the change = 0.72 steps, 1 SD of calling = 0.134 of the time
+calling before look t      -0.025 SD per SD (-0.109 to +0.060), p 0.5181
+  one tag left out         gm09_137a -0.035  gm09_138a -0.021  gm09_156b -0.026  gm10_143a -0.042  gm10_152b -0.034  gm10_157b +0.006  gm10_158d -0.024
+calling between the looks  -0.045
+calling after look t+1     -0.042

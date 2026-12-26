@@ -61023,3 +61023,15 @@ python3 -I experiments/hear-who-copies/drift_check.py "$D/S429C/clall.txt"      
 
 Expected: shared blocks 14 (090a/b) and 12 (119a/b), 0 on 078a/c and 078b/c; 446 and 471 shared clicks; 0 decided; `OVERALL: insufficient`. Since 26 December 2026 the saved `output.txt` and `output-e2.txt` leave out the block rows, which locate clicks and which `score.py` prints. From `second_review.py`: 180 and 111 covered blocks before the 078c clock break, `at least 917 of 75007 = 1.22%`, and 0 of 458 blocks at 50 m or more by the chain screen. `second_review.py` takes about a minute, the others a few seconds.
 
+## Calls and spacing
+
+[T-3641](../theories/failed/calls-gather.md) · [#3641](https://github.com/DenisSergeevitch/whales2human/pull/3641) · [Plan](calls-gather/plan.md). Python 3.12, `numpy` and `openpyxl` (tested with 2.5.3 and 3.1.5). The input is one file of 61 KB, [S3641V](../SOURCES.md#s3641v-pilot-whale-calls-and-spacing). Keep it in a folder `$D` outside the repository.
+
+```sh
+curl -fsSL https://zenodo.org/api/records/4944921/files/Visser_data_vocal_foragers_silent_crowds_doi101007s002650172397y.xlsx/content -o "$D/pilot.xlsx"
+python3 experiments/calls-gather/gather.py "$D/pilot.xlsx" --score
+python3 experiments/calls-gather/check.py "$D/pilot.xlsx"
+python3 experiments/calls-gather/gather.py "$D/pilot.xlsx" --power
+```
+
+Expect [output.txt](calls-gather/output.txt), [check.txt](calls-gather/check.txt) and [power.txt](calls-gather/power.txt). `gather.py` stops if the file differs from [the checksum](calls-gather/inputs.sha256).

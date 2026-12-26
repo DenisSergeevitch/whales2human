@@ -1,0 +1,14 @@
+calling before look t -0.025 SD per SD, 508 looks
+
+After the score, no verdict
+two looks ahead                            +0.038  (501 looks)
+three looks ahead                          +0.002  (495 looks)
+only from loose, very loose or solitary    -0.031  (139 looks)
+only while foraging                        -0.009  (114 looks)
+only while not foraging                    -0.025  (394 looks)
+plain calls                                +0.008  (508 looks)
+inflected and highly inflected calls       -0.059  (508 looks)
+any call at all                            +0.062  (508 looks)
+more calling than at the look before       -0.038  (508 looks)
+same look: calling and spacing now, tag only +0.031  (508 looks)
+spacing now and at the next look, tag only +0.559  (508 looks)

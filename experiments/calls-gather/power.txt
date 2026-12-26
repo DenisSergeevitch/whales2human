@@ -1,0 +1,6 @@
+508 looks, 7 tags, 1 SD of the change = 0.72 steps, 1 SD of calling = 0.134 of the time
+planted 0.00: found 3%, 'smaller than 0.2' 94%, interval holds it 93%
+planted 0.10: found 55%, 'smaller than 0.2' 51%, interval holds it 93%
+planted 0.15: found 91%, 'smaller than 0.2' 15%, interval holds it 95%
+planted 0.20: found 98%, 'smaller than 0.2' 2%, interval holds it 95%
+planted 0.30: found 100%, 'smaller than 0.2' 0%, interval holds it 92%
