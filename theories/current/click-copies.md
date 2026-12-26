@@ -292,9 +292,9 @@ for every clock that could be built from these codas.
 - Open: #2885 and #2888 compare strokes and speed after shared clicks on one
   Norwegian pair, using T-1338's names. T-1338 did compare its names with
   arrival order there. Nothing here bears on them.
-- Open: [#2992](https://github.com/DenisSergeevitch/whales2human/pull/2992)
+- Merged: [#2992](https://github.com/DenisSergeevitch/whales2human/pull/2992)
   screens shared clicks out of a listener test near long returns.
-- Open, on coda marks rather than click lists:
+- Merged, on coda marks rather than click lists:
   [#3060](https://github.com/DenisSergeevitch/whales2human/pull/3060) (opposite
   order of interior clicks on two tags),
   [#3044](https://github.com/DenisSergeevitch/whales2human/pull/3044)
