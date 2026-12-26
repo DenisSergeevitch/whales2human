@@ -8,6 +8,7 @@ This is the ledger for the work published here. The original researchers collect
 
 | Date | Owner and PR | Work | Sources and use |
 | --- | --- | --- | --- |
+| 2026-12-26 | @mussolene · [#3424](https://github.com/DenisSergeevitch/whales2human/pull/3424) | [T-3424 · Peak count and turns](theories/failed/turn-context.md) | [S3424V](#s3424v-turn-videos) for three new video summaries and the reused Dominica comparison, [S130](#s130-mauritius-sparring) for reused Mauritius examples. Own visual judgments and peak counts. |
 | 2026-12-25 | @apodgaiko · [#2990](https://github.com/DenisSergeevitch/whales2human/pull/2990) | [T-2990 · Fifth-click ending from four-gap share order](theories/failed/fifth-click-ending.md) | Reuse [S28V](#s28v-caribbean-repertoires) (Vachon, Hersh, Rendell, Gero & Whitehead 2022; Dominica Sperm Whale Project & 2019–2020 Caribbean survey teams; `rsos211737_si_002.xlsx` sheet `FULL`, SHA-256 `0fbb7f496d866284b99a27c052cfd535a8c3b37e035f9a6851c63679c4ff63c8`, CC BY 4.0; `2018–2020` primary panel + `1981–1995` Watkins historical sensitivity), [S782M](#s782m-mediterranean-dialects) (Hersh, Alexiadou, Brotons, Cerdà, Pirotta, Frantzis & Rendell 2026; Balearic & Hellenic survey teams; `s782m_codas.csv`, SHA-256 `67148f6eed6d8373755eabe9409941e4fc033d34c365949d3a77897f5ebe2d71`, CC BY-SA 4.0; `codacontam == clean` primary + unfiltered sensitivity), and [S03](#s03-galapagos-codas) (Beguš 2026; 2023 Galápagos campaign; `codasp.galapagos.20260423.csv`, SHA-256 `7836c5e6c051927f2f4ead31414ad3250603664ceaadcb43edde3c5aa34c638d`, no separate dataset license listed on OSF). Checksums verified at runtime via [fifth-click-ending.sha256](experiments/fifth-click-ending/fifth-click-ending.sha256). Published: aggregate scores, [124-group derived summary](experiments/fifth-click-ending/groups.csv), and row-number counterexample references only; zero raw source rows redistributed. |
 | 2026-12-25 | @vectorvp · [#3089](https://github.com/DenisSergeevitch/whales2human/pull/3089) | Corrections to [T-2858](theories/current/tag-names.md#first-use), [T-2890](theories/failed/tail-slaps.md#one-lead-not-a-finding) and [T-2892](theories/failed/untagged-listeners.md) | Reuse, as in [#2858](https://github.com/DenisSergeevitch/whales2human/pull/2858), [#2890](https://github.com/DenisSergeevitch/whales2human/pull/2890) and [#2892](https://github.com/DenisSergeevitch/whales2human/pull/2892): click times of Marques and the tag teams [S429C](#s429c-click-times-of-tagged-sperm-whales), `clall.txt` (`26606776…`), for the last click of one tag before a departure, with dive starts and wear times of Jacobs et al. [S06](#s06-depth-and-posture) through two tables of this repository. Photographs of Konrad et al. [S1645B](#s1645b-dominica-sighting-records) (`10b03068…`, CC0) for the range against random minutes. No new source. Counts and ranges only. |
 | 2026-12-26 | @mussolene · [#3109](https://github.com/DenisSergeevitch/whales2human/pull/3109) | [T-3109](theories/current/multi-scene.md) | [S06](#s06-depth-and-posture) v2, deployment 1, 13 April 2018. Derived peak offsets and background selections for independent mixtures. Jacobs et al., CC BY 4.0. |
@@ -3061,6 +3062,32 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-26 | @SeiOkami · [#3203](https://github.com/DenisSergeevitch/whales2human/pull/3203) | [T-1645 · Direct pair history versus shared third parties](experiments/recheck-annual-third-party-rosters/README.md) | Reuse [S1645B](#s1645b-dominica-sighting-records), Konrad, Frasier, Whitehead and Gero with the Dominica Sperm Whale Project, CC0. Verified SHA-256 10b03068bc973250912de0b312e4845053d4be6cf3f2c62ac65d247fe7d1a30f. Pix DateTime, Encounter, IDN and Males yield exclusive companion profiles and roster residuals over the six previously scored year links from [#2427](https://github.com/DenisSergeevitch/whales2human/pull/2427). Source rows and individual cases stay private. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
+
+## S3424V Turn videos
+
+T-3424 uses these public uploads. Dates refer to uploads unless stated otherwise.
+The three WebM files used Opus at 48 kHz. We screened complete eight-second
+blocks from the start, mixed to mono and counted peaks independently.
+SHA-256 values identify the original local containers. A new remux may differ.
+
+- mzdkTV, [Sperm Whale Clicking Sounds](https://www.youtube.com/watch?v=0USXHVqJu64), 2012, 15.921 s, `ff5685e7b034bd6cd614f37400af089934740903bde9c634797150e1b2399219`.
+- Susan Bird (Way of the Whale), [Sperm Whale Codas](https://www.youtube.com/watch?v=5Jv0rKW4Ajk), 2020, 60.281 s, `ac9dfc9d922d39050e80c461ffc9d28365829231accd3c4668e47158d0e4d92b`.
+- A COTTON PHOTO, [What Does a Sperm Whale Sound Like?](https://www.youtube.com/watch?v=xMW8qHca56c), 2020, 148.148 s, `6d239e2cea902e4b91a6c0e414cd1ed2b8e174b51dc2de70b06dfd7aabda1930`.
+
+Earlier material shared with [#3401](https://github.com/DenisSergeevitch/whales2human/pull/3401)
+includes Juan-Carlos Martinez, [Dominica video](https://www.youtube.com/watch?v=RHSquCtlg8A)
+(2022 by title, filming date unknown) and Berkenbaum et al., [S130](#s130-mauritius-sparring),
+nine exports from 4 May 2023 and channel zero of three WAVs. See the
+[pinned digests](https://github.com/mussolene/whales2human/blob/12440e8fc172e4f2767ea7f9d6f9e175fc329d7c/experiments/turn-window/inputs.sha256).
+We masked the video legend and colour cues for the movement screen.
+No author label tables were used. Camera timing and edits are unverified.
+No separate media redistribution permission verified. Only original summaries
+and code are shared. [Methods](experiments/turn-context/README.md).
+
+Reading only, no data extracted for scoring. Riley Paige Macgregor,
+[Using Personality Traits to Predict Pectoral Fin Contact Initiation Role in Bottlenose Dolphins](https://aquila.usm.edu/masters_theses/593/),
+2018, university abstract, and Shane Gero, [On the Dynamics of Social Relationships and Vocal Communication Between Individuals and Social Units of Sperm Whales](https://dalspace.library.dal.ca/bitstreams/10ee017e-2a29-430d-82e5-385bdcac78a3/download),
+2012, Dalhousie thesis abstract. Rights remain with their respective holders.
 
 ## S2989A Irish and Scottish recording search
 
