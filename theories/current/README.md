@@ -18,6 +18,7 @@ These pages cover selected studies. Follow the links to the original comparisons
 ## Open tracks
 
 [T-3174 · Did a sperm whale make this row of clicks?](whose-clicks.md) A small network accepts many more rows of hunting whales than the pulse test, but its limit does not travel to every place. Rows from Hatteras that somebody names by listening would tell who passes there, and proven codas of a second place would be needed to teach it codas.
+[T-3109 · Can an array distinguish moving sources from their images?](multi-scene.md)
 
 [T-2862 · Shared starts and incomplete coverage](shared-start-bounds.md) checks the limits of the click catalogue. Synchronized audio on both occupied tags through the descent is needed to tell which whale started.
 
@@ -27,11 +28,15 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-3014 · Pursuit before reduced stroking](pursuit-before-stroke-drop.md) scored event order on four reused Norway deployments. Only one met the frozen cue-arm floor. A new test needs verified arrivals and time-resolved strokes and pursuits on fresh pairs.
 
+[T-3113 · Refitting the opener forecast](opener-completion-refits.md) finds that uncertain labels can reverse the apparent annotation-level gain when they enter training. The behavioral test needs new continuously recorded paired encounters. [#3113](https://github.com/DenisSergeevitch/whales2human/pull/3113)
+
 [T-2856 · Replaying the Mauritius directions](optical-times.md) recovers the measurement table and asks how another receiver could verify which arrival was picked.
 
 The [click-to-click check](../../experiments/recheck-mauritius-displacement/README.md) failed its criterion on the released display axes. The relative scores for matching and preceding movements changed under the parent bearing convention. The full criterion also failed in the post hoc checks.
 
 [T-1984 · Broken click matches](paired-dive.md) needs comparable movement histories and verified arrivals on new dives.
+
+[T-3110 · Can we recover every emitter in a crowded mixture?](multi-split.md)
 
 For T01, check the [blinded inventory proposal](paired-data.md) before requesting new paired records. The [six paired-descent cases](paired-descent-sources.md) agree within the broader agreement between overlapping annotation exports.
 
@@ -214,6 +219,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-1789 · How recent do the neighbours’ clicks have to be?](depth-refresh.md) · @ormeilu [#1789](https://github.com/DenisSergeevitch/whales2human/pull/1789) | Compare updated and projected depths with the same identified neighbour and an independent measure of the feeding layer. |
 | [T-1899 · Do different coda types rank recordings by speed alike in Dominica?](dominica-tempo.md) | On 29 eligible Dominica dates, ranking agreed for 58.90% of date-balanced comparisons versus 50% and 57.48% across click counts. Both pass the original thresholds, though the date resampling ranges include 50%. Compare repeated localized callers using calibrated clocks and independently assigned forms. |
 | [T-1801 · Keeping five clicks](keep-five.md) · @ormeilu [#1801](https://github.com/DenisSergeevitch/whales2human/pull/1801) | Inconclusive. Seek compressed and other five-click calls of equal duration in one caller and bout, with independent recipient tracks. |
+| [T01 · Marked pursuit episode endings](episode-cessation.md) | The end on A raised forecast loss on four reused pairs with the original buzz marks and on three after restoring missing marks. One pair fell below support in both runs. Seek continuous sound and more paired bouts with verified direct arrivals. |
 | [T-1805 · Order of calls beyond repeats, no direction in the Pacific](call-entropy.md) | In single callers of another clan the true order is no easier to guess than shuffles once repeats are out. Or a record that differs from itself read backward, which would point to a rule. |
 | [T-1923 · Does a recording rank carry from the focal role to other roles?](tempo-roles.md) | Only eight dates qualified against ten required. Across roles agreement was 67.07% with equal date weights and 61.07% when pooled. Requiring both forms in the focal role left 48.12% across roles versus 46.47% within the focal role on six dates. Collect more dates with both forms localized to both callers and compare the two directions on identical excerpts. |
 | [T-1834 · Whalers and learning between whales](whalers.md) | Whalers' success did fall on new grounds (1.8 times higher in the first 2.4 years), but 70 logbooks without recorded strikes made it look larger and faster. It is shown for one opening only, the grounds first sighted in 1822. Without the 70 a model of learning between family units no longer fits better than others. Check whether the scanned abstracts show the strikes, else the original logbooks are needed. |
