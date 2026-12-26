@@ -1,0 +1,11 @@
+coverage True draws 20000
+catalogue h means deletions majority all
+0 86 0 1336 0
+0.25 219 13 2505 13
+0.5 2494 155 8301 146
+1 15678 7188 12357 5761
+reverse h means deletions majority all
+0 2 0 8526 0
+0.25 15 0 10518 0
+0.5 393 8 15300 8
+1 14167 5448 16211 4495
