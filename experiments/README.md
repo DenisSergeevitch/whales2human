@@ -47,6 +47,8 @@ Expect `SELF_TEST PASS` and `PASS 8193 calls 124 groups ORD_SHARE=0.182892 RAW_S
 
 [T-3109 · Offline control](multi-scene/README.md) · [Report](../theories/current/multi-scene.md)
 
+[T-3148 · Sixth click after another sixth](../theories/current/sixth-after-six.md#reproduce) · [Plan](sixth-after-six/plan.md). Rebuild 189 S19A returns and check all 35 continuations.
+
 [T-2960 · Norwegian dive boundaries](../theories/current/transit-dive-boundaries.md#sources-and-replay) · [Plan](transit-dive-boundaries/plan.md) · [Results](transit-dive-boundaries/results.txt). Rebuild 237 segments and 437 archive dives from S429C and S2648R. Expect ascent excesses of 18.03 and 20.64 percentage points. The [depth comparison](transit-dive-boundaries/depth-results.txt) gives 21.29 points on the same 437 dives.
 
 [T-3189 · Faster ongoing turns](../theories/current/ongoing-turn-innovation.md#replay-and-limits) · [Frozen plan](recheck-ongoing-turn-innovation/plan.md). Rebuild 42 marked openings from pinned S19A and S06 v2. Expect zero earlier matches.
@@ -604,6 +606,20 @@ Expect eight tests and first overall row beginning
 `overall 102 49 77 27 25 50 0.435109890`, then eight reruns and
 `verdict retire`. Errors are in metres. Use the case header for the
 per-call columns and the summary header for the aggregate rows.
+
+## Sound and earlier Hawaiian bearings
+
+[Original triples](id-bandnull-nuisance.md) · [Prior-only choices](id-bandcopy-sound.md) · [T-3137 follow-up](../theories/current/id-soundaudit.md)
+
+[T-3137 · Similar ages](id-bandnull-age3137.md) · [Disjoint calls](id-centre-age3137.md) · [Held dates](id-masterpeak-age3137.md) · [Receiver changes](id-bandcopy-age3137.md)
+
+[T-3137 · Reading minimum](id-bandcopy-agree3137.md) · [Unanimity](id-masterpeak-agree3137.md) · [Threshold limits](id-centre-agree3137.md) · [Acoustic components](id-bandnull-agree3137.md)
+
+[T-3137 · Outside risk](id-bandcopy-out3137.md) · [Refusal](id-masterpeak-out3137.md) · [Unresolved labels](id-centre-out3137.md) · [Second extraction](id-bandnull-out3137.md)
+
+[T-3137 · Recording quality](id-bandcopy-quality3137.md) · [Query substitution](id-centre-quality3137.md) · [Forward transfer](id-bandnull-quality3137.md) · [Separate files](id-masterpeak-quality3137.md)
+
+[T-3137 · Within-field rank](id-bandcopy-rank3137.md) · [Conditional score](id-bandnull-rank3137.md)
 
 ## Paired surprise
 
@@ -21557,6 +21573,8 @@ python3 ../east.py compare
 Expect 22,370 FLAC and 639 WAV files, two files with the value 192 throughout, and for the two folders the checksums `6d44bff9e3c25231` and `2ae818eebd18231d`, as in [the output](repeated-recordings/east-coast.txt). All 4.5 million files took us an hour with four readers at once, each `read` with a part of the folders named in the output (put `adeon/audio/` or `aeon/audio/` before the name), then `sums` (five minutes) and `compare`. To repeat only the comparison of whole WAV files, put [`sums.csv`](repeated-recordings/sums.csv) beside `heads`.
 
 ## Slow clicks and hunting whales
+
+[T-2038 · Can a simulated pause remove its own evidence?](slow-silence-selection/README.md#replay) · [Plan](slow-silence-selection/plan.md). Recheck the 30-click minimum in the shift simulation. Expect 905 detections per 1,000 trials before selection and 897 after. [Post-review replay](slow-silence-selection/marks.md#reproduce-the-review-check) with T-2986 individual marks gives 893 for a minute and 779 for silence to file end.
 
 [Page](../discoveries/slow-click-listeners.md), [plan](slow-listeners/plan.md). **Without the audio**, five minutes with Python 3.11, numpy, scipy, numba and matplotlib:
 
