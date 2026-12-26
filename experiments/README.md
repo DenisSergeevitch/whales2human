@@ -46308,6 +46308,22 @@ Expect "READING: no change of more than 8 points" at the end. Without the 12 fil
 
 **Where the tables come from.** 42 of the 46 were text here already. The four large ones hold 423 of the 451 cases. The score was first run on the files of #1171, pinned in [beat-pace.sha256](beat-pace.sha256) and stored only in that fork. The text here is not a copy of them: on 23 December 2026 we made the four again with [beat_clicks.py](beat_clicks.py) from 899 one-minute files of NOAA (167 GB pass through, 20 GB stay, see [Side by side](#side-by-side)), and they do **not** match those hashes. The number of clicks agrees with a reviewer's count of the pinned ones (472,537 with the 42 text tables), and so do the click times and directions of all 3,562 tracks that [beat-pace-trains.txt](beat-pace-trains.txt) lists for three of the four. The primary score is the same digit for digit. A second session of the same agent rebuilt them from a separate download and got the same clicks.
 
+## T-3356 Bearings of whales and the tide at the entrance to the Gulf of Maine
+
+[Plan](tide-north/plan.md) · [program](tide-north/tide_north.py) · recorded [made-up causes](tide-north/plant.txt), [north from ships](tide-north/north.txt), [score](tide-north/score.txt), [north of the third recorder](tide-north/north-2022.txt), [all three](tide-north/all-three.txt), [after the score](tide-north/after.txt) · [result](../discoveries/whales-with-the-tide.md).
+
+Python 3 with numpy, for the picture matplotlib. The whales are in [whale-minutes/minutes](whale-minutes/minutes), the tide in [tide/tides.json](tide/tides.json). No sound is needed, each step takes some seconds, the first two minutes.
+
+```sh
+cd experiments/tide-north
+python3 tide_north.py plant                                               # plant.txt
+python3 tide_north.py score 2023:123.2:1.9:-1 2024:-142.8:1.3:-1          # score.txt, the test
+python3 tide_north.py score 2022:-141.9:0.8:-1 2023:123.2:1.9:-1 2024:-142.8:1.3:-1    # all-three.txt, where the first line is marked as having no vote
+python3 after.py 2022:-141.9:-1 2023:123.2:-1 2024:-142.8:-1              # after.txt and tide-north.png
+```
+
+The numbers after each recorder are north, for the score its error, and -1 for bearings that run anticlockwise. They come from `gulf.py north` of [#3158](https://github.com/DenisSergeevitch/whales2human/pull/3158).
+
 ## Side by side, the 4 ms limit
 
 [Results](travel-time-limit/results.md) · [plan](travel-time-limit/plan.md) · [settled before scoring](travel-time-limit/before-scoring.md) · [outside programs](travel-time-limit/outside/) · [on the page](../theories/current/side-by-side.md#for-which-pushes-does-the-4-ms-limit-hold) · [#2549](https://github.com/DenisSergeevitch/whales2human/pull/2549). Which planted pushes the score of [Side by side](#side-by-side) misses if the sound takes extra time, or if only one whale pushes. Runs from this repository alone in about ten minutes with 8 processes, with the [commands and expected output](travel-time-limit/results.md#repeat-it) on the page.

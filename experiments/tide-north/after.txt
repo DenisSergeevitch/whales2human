@@ -13,3 +13,6 @@ second model, near the floor: strongest towards 317 degrees from north at hour 3
     likeness with the model of the plan 0.60 (95% above 0.16). A path at random is as alike in 14.1%
     likeness with the second model, middle water 0.76 (95% above 0.36). A path at random is as alike in 6.7%
     likeness with the second model, near the floor 0.65 (95% above 0.20). A path at random is as alike in 11.8%
+2022: at the strongest current bearings turn by up to 0.016 degrees a minute (-0.001 to 0.034). A rocking recorder would make -0.005 to 0.005
+2023: at the strongest current bearings turn by up to 0.042 degrees a minute (0.022 to 0.058). A rocking recorder would make -0.005 to 0.006
+2024: at the strongest current bearings turn by up to 0.038 degrees a minute (0.026 to 0.048). A rocking recorder would make -0.006 to 0.008

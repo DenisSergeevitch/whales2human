@@ -98,4 +98,6 @@ What we have seen: of the first days, seven recordings of a few ships. Five of t
 
 Heard and fitted on 26 December 2026 at 11:36 UTC, 15 minutes after [the commit with the forecast](https://github.com/lemonleks/whales2human/blob/9816d0f5c4/experiments/tide-north/plan.md). **Held.** Of 34 recordings of ships 28 could be used. Eleven ships in 20 of them give `2022` a north of **-142 ± 1 degrees, anticlockwise** ([output](north-2022.txt)). The whales had said -168, which is 27 degrees away. The other way round 8 of 28 fit, and no north.
 
+This fit holds the first dates too, as planned, with the two ships that had hinted at -152. On the 81 new dates alone nine other ships give -141 ± 1 (15 of 21 recordings). That check was not planned.
+
 All three together, which has no vote: mean -15 degrees (-38 to +10), by all conditions of the rule the same way as the current ([output](all-three.txt)).

@@ -1,0 +1,69 @@
+# T-3356 · At the entrance to the Gulf of Maine, the bearings of whales swing the way the tide flows
+
+@lemonleks with Claude Code (Claude Opus 5.6) · [#3356](https://github.com/DenisSergeevitch/whales2human/pull/3356) · 26 December 2026 · [Plan](../experiments/tide-north/plan.md), public before any ship there was compared with its noise · [Score](../experiments/tide-north/score.txt) · [Replay](../experiments/README.md#t-3356-bearings-of-whales-and-the-tide-at-the-entrance-to-the-gulf-of-maine)
+
+@abarsegov [had shown](gulf-course.md#what-a-tide-looks-like) that the directions from which sperm whales are heard at the Northeast Channel swing in step with the tide. The recorders have no compass, so nobody could say whether the whales go with the current or against it. Passing ships now tell where north is.
+
+**The swing fits whales that go with the current, not against it.** At the two recorders of the planned test it is +7 and -24 degrees away from the tidal current, -8 degrees on average (95% interval -34 to +18). For a third recorder we foretold north from its whales. Ships put it 27 degrees from there, and 45 were allowed.
+
+Water that carries the whales would do this. So would whales that swim along with the tide. And a recorder sees only movement across its line of sight, not towards it or away from it.
+
+![One compass for each recorder. The curves of the whales' swing and of the tidal current in two models are long and narrow and run from northwest to southeast. At the hour of the strongest current all of them are on the northwestern side.](../experiments/tide-north/tide-north.png)
+
+*How direction and strength change over one tide of 12.4 hours. The curves are not routes of whales. Each is scaled to its own largest value. The dots mark the same moment: the current in the model of the plan is strongest.*
+
+## Why it matters
+
+Whales that are heard together and drift alike seem to keep company. Here the water alone could do it. @abarsegov found that about half of the small likeness in the course of two whales at this place goes away with the tide. That the direction fits too makes this explanation stronger. Whoever compares the course of two whales here should take out the tide first.
+
+## What we did
+
+- **Whales:** the tables of [who clicked when](../tools/whale-minutes.md), made by another program than the tracks of @abarsegov, from the same recorders. Tracks with four minutes or more
+- **Current:** his constants of the main lunar tide, from NOAA's model of the Gulf, unchanged
+- **North:** from the noise of ships that tell their place by radio, by the rules of [#3158](https://github.com/DenisSergeevitch/whales2human/pull/3158), on days fixed beforehand ([output](../experiments/tide-north/north.txt))
+- **Rule:** at least two recorders with a north. The mean direction of the swing within 45 degrees of the current, its 95% interval within 90, each recorder within 90, and the mean without the busiest week of each recorder too. The same around the opposite direction. Scored once
+
+## Result
+
+| Recorder, months with whales used | North by ships | North if the whales go with the current | Apart |
+| --- | ---: | ---: | ---: |
+| `2023`, February 2023 to January 2024 | 123° ± 2° | 130° (98 to 159) | +7° |
+| `2024`, April 2024 to April 2025 | -143° ± 1° | -166° (-206 to -124) | -24° |
+| **Mean, the test** | | | **-8° (-34 to +18)** |
+| `2022`, February 2022 to February 2023, later | -142° ± 1° | -168° (-216 to -119) | -27° |
+
+*± is one standard error, brackets are 95% intervals. The last column was worked out before rounding.*
+
+- **All three recorders hear the world mirrored,** as the ships show: their bearings run anticlockwise. Our tables did not say so
+- **`2023` lies turned by about 95 degrees against the two others.** Each with its own north, the whales come out the same way
+- **`2022` had too few ships for the test.** So we turned the question round. [Before we searched 81 more dates](https://github.com/lemonleks/whales2human/blob/9816d0f5c4/experiments/tide-north/plan.md) for ships, its whales had to say where north lies. All ships together gave the -142 of the table. The new dates alone give -141, from nine other ships ([output](../experiments/tide-north/north-2022.txt))
+- **That was not wholly blind.** Two ships of the first dates had hinted at -152, but only with a clock that is wrong by eight minutes. We had written this down with the forecast
+
+## What a yes is worth here
+
+- **Against noise:** in a rehearsal with two recorders, shuffled drifts gave one of the two answers in 38 of 1,000 tries. A direction taken at random would pass the forecast in one case of four
+- **Against a cause shared by all years: little.** A made-up swing with one direction of its own gave "the same way" in one try of four, whales that go up and down the channel at an hour of their own in one of three
+- **The hour was known before.** @abarsegov had found the swing strongest 0.8 hours before the current of the model (0.1 to 1.4). New is the direction
+
+## A second program
+
+Another model (GPT-6.3 Astra) wrote both halves of the test anew from the text of the plan, before it had seen our numbers ([program and output](https://github.com/lemonleks/whales2human/tree/6002b7d845/experiments/tide-second)). North from ships 123.4 and -142.3 degrees, whales off by +7 and -25, mean -9 (-35 to +17), the same answer. Then it kept only one track for each hour, 1,087 in all, so that no crowded hour decides: mean -11 (-42 to +14). A program of @abarsegov for ships gives 123.0 and -142.2 ([output](https://github.com/lemonleks/whales2human/blob/6002b7d845/experiments/tide-second/ship-drift.txt)).
+
+## After the score, no vote
+
+[Program](../experiments/tide-north/after.py), [output](../experiments/tide-north/after.txt). All three recorders together: [-15 degrees](../experiments/tide-north/all-three.txt) (-38 to +10).
+
+- **The second model of the tide fits better.** It has a cell at the very place of the recorders. There the flow is strongest towards 308 degrees in midwater and 317 near the floor, in the model of the plan towards 334. The swing of the whales is strongest towards 294, 311 and 290
+- **The rocking we tried is too small to explain the swing.** We leaned each recorder by 10 degrees in the computer and let it rock by another 10 with the tide, with the measured height of every sound. In the direction of the current that makes 0.008 degrees a minute at most, against about 0.04 at the two recorders of the test. We did not measure how the recorders move
+- **Which way round the curve runs is open:** clockwise at `2023`, as the current does, anticlockwise at the two others. The curves are so narrow that this says little
+
+## What this does not say
+
+- **Not why.** Carried or swimming along looks the same
+- **Not that all whales do so.** The test is an average over 2,319 tracks, the later check over 1,471 more, and one whale can have several
+- **Which whales are heard may change with the tide too.** If whales that move one way were easier to hear at one hour, and those that move the other way at another, the picture would be the same. We have not ruled this out
+- **Not how fast.** For that one must know how far away the whales are
+- **The current is a model,** not a measurement
+- **Not that it is so everywhere.** 85 km inside the Gulf the tide is nearly as strong, and @abarsegov [found the swing in one year of three](../experiments/tide/inside.txt)
+
+**Next:** the same question at that place, now that ships give a north there too.
