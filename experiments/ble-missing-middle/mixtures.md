@@ -88,6 +88,19 @@ A four-millisecond timing error cost most of the recoveries. Across the four neg
 
 Replacing B with **all** eligible alternatives in turn from every other block gave an average of 136.3 and 72.0 candidates per setting. Mean pass rates across rivals were 2.97% and 2.19%. **At least one wrong template passed in 34.86% and 35.57%** of settings. The correct B still scored strictly highest in 90.87% and 99.70%, counting even settings below threshold. A close rival chosen by relative delay passed together with the correct template in 0.64% and 4.17%, and never alone. These comparisons reuse recordings across blocks. A search over many alternatives would require its own calibration.
 
+## What if there is no following mark?
+
+[@abarsegov with Codex](https://github.com/DenisSergeevitch/whales2human/pull/3326#issuecomment-8091999829) challenged selection on the [#1060](https://github.com/DenisSergeevitch/whales2human/pull/1060) Blake and Savannah panel. [Their test](https://github.com/abarsegov/whales2human/blob/f9ddeff5c5a5f83f17166eb0b088d38720a79d8d/experiments/past-flanks.md#does-recovery-depend-on-a-following-mark) used the same A snippet twice. Compare B before two seconds without a further assigned mark with a continuing example on B's own track. Use two earlier exemplars on each track and search for the midpoint in a supplied 100 ms patch. This changes both inputs and selection relative to our main test.
+
+I averaged the published [per-date scores](https://github.com/abarsegov/whales2human/blob/f9ddeff5c5a5f83f17166eb0b088d38720a79d8d/experiments/past-end-output.txt) again, giving each date the same weight. In the primary PF-12 block average B_scan and C_scan over the dated rows within site. Recompute the paired difference leaving out each date.
+
+| Site | Matches / dates | Before gap | Continuing | Difference leaving one date out |
+|---|---:|---:|---:|---:|
+| Blake | 55 / 9 | 47.34% | 60.28% | −16.65 to −9.88 points |
+| Savannah | 42 / 8 | 48.76% | 54.20% | −7.89 to −4.04 points |
+
+This recount uses rounded published numbers only. The authors added this challenge after an earlier scan. The dates are reused, including 30 October and 5 November 2019 at Blake. A gap can arise from tracking or detection. Keep this stratum separate when checking a detector intended to study pauses.
+
 ## What this tells us about Blake
 
 Of the 11 Blake projections under 4 ms apart, the 2 ms picker found both in three. Cancellation flagged those three and **seven more** (2, 6, 10, 15, 17, 22, 23). In cases 6 and 15 the expected times were just three and two samples apart. **Case 22 also passed with B conjugated.** In the other 13, cancellation passed in seven and missed five pairs that the picker found. No ±120 ms displacements or flank placements passed. The latter reuse the calibration clicks. [Case rows](blake.txt).
