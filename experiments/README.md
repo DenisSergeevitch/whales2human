@@ -44041,6 +44041,24 @@ B −0.00941 and +0.03556. On the 17 trigger misses W loses 102.71 bits and R2
 elapsed to j−1), called R2r, and W the same way (Wr). At ridge 10⁻⁶ R2r and R2
 agree (3.44578 and 3.44580 in A, 2.62416 in B). At ridge 1 R2r scores 3.31249
 (A) and 2.56045 (B), and the gains R2r−Wr are +0.01011 and −0.00546.
+
+## W01 matched peers scored by the stopping model
+
+[Guide section](../theories/current/ending-guide.md#new-calculation-does-the-gap-length-explain-the-matched-peer-advantage) · [Plan](w01-peer-model-plan.md) (committed before scoring).
+Scores W01's matched forecasts and their peers (from `closing.py`) with the
+T-1177 models R1, R2 and W (from `w01_count_hazard.py`, unchanged). Inputs:
+[S01](../SOURCES.md#s01-dominica-dialogues) `sperm-whale-dialogues.csv` and
+[S02](../SOURCES.md#s02-pacific-codas) `pacific_coda_data.csv`, checked against
+`inputs.sha256`. Python 3.10+ with NumPy; the recount also needs SciPy. No manual steps.
+
+```sh
+python3 -I experiments/w01_peer_model.py --dominica "$S01" --pacific "$S02" --out experiments/w01-peer-model-output.txt
+python3 -I experiments/w01_peer_model_check.py --pacific "$S02" --out experiments/w01-peer-model-check-output.txt
+```
+
+Expected: split B observed excess +17.83, R2 expects +27.50, observed − R2
+95% by year −24.33 to −0.09, verdict `partial, undecided`; split D (Pacific →
+Dominica) R2 share 0.561.
 R2's gap term separates trigger clicks only partly: 80 of 359 (S01 and S02
 pooled) lie above every other opportunity. With the optional S28V workbook it prints eligible codas by length
 `{9: 113, 10: 39, 11: 4, 12: 5}`: only the five 12-click codas could miss,
