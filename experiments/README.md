@@ -60626,3 +60626,14 @@ python3 experiments/adeon/hatteras-from-sound/check.py
 
 It makes the pairs again from our tracks, sets them beside the table of T-1976 and prints the numbers posted on [#2969](https://github.com/DenisSergeevitch/whales2human/pull/2969) beside the new ones. Expect **ALL AGREE: 36 of 36 posted lines**.
 
+## Pre-coda planning latency vs. post-coda recovery period asymmetry
+
+[Summary](../theories/failed/pre-post-pause-asymmetry.md) · [plan](pre-post-pause-asymmetry/plan.md) · [report](pre-post-pause-asymmetry/report.md) · [results](pre-post-pause-asymmetry/results.json). From the repository root, with Python 3.11+ standard library only (pointing `--input-root` to the folder holding `S19A/` and `S01/`):
+
+```sh
+python3 -I experiments/pre-post-pause-asymmetry/score.py --input-root /path/to/inputs
+python3 -I experiments/pre-post-pause-asymmetry/check.py --input-root /path/to/inputs
+```
+
+Verifies SHA-256 hashes of `S19A` (`17b37605…`) and `S01` (`1856c8bf…`), recomputes interior bout codas, within-`(Date, Tag)` and within-`(Date, Tag, guy_coda_type)` correlations, partial correlations, 2,000-draw date-cluster bootstrap CIs, 2,000-draw within-date time-reversal permutations, LODO, and per-whale/per-type breakdowns independently of `score.py`. Expect **PASS** and verdict `SYMMETRIC_OR_NULL`.
+
