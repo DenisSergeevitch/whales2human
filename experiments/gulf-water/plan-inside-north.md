@@ -32,3 +32,12 @@ North by ships counts if it follows the rule of [#3158](https://github.com/Denis
 - **Not seen and not to be seen before this file is public:** the north of the recorder of 2022, which @lemonleks keeps back for us. We have no forecast for it, so it can be shown now.
 
 **Shown beside, no vote:** the strongest level of the model in place of the mean.
+
+## The forecast
+
+Added in a second commit, before we looked at any ship. In the bearings of [T-2986](../../tools/whale-minutes.md), table `AE22023-705` ([output](inside-north-predict.txt)).
+
+| Bearings grow | North if whales go with the tide | 95% of draws of weeks |
+| --- | ---: | ---: |
+| clockwise | **+107** | ± 43 |
+| anticlockwise, mirrored | **+44** | ± 49 |
