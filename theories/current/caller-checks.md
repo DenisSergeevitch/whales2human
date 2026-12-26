@@ -154,7 +154,18 @@ cover search [recover the fixed minima](../../experiments/caller-checks/audit.tx
 through E=3. Synthetic checks include [120 blocks](../../experiments/caller-checks/examples.txt)
 and [120 small products](../../experiments/caller-checks/small_trees.txt)
 with a [second continuation check](../../experiments/caller-checks/tree_check.txt).
-The adaptive results use the first reader's family construction.
+The adaptive searches use the first reader's family construction.
+
+**A shorter independent proof at E=2.** After these searches, a
+[standalone reader and counting check](../../experiments/caller-checks/cheap_path.md)
+found one cheapest answer vector whose path must distinguish
+152 rival lists. Grouping lists sharing questions gives 111
+disjoint groups and a lower bound of 86+16+8+6+6 = 122. The same
+check walks every local tree and counts all 13,284,352,000 feasible
+answer vectors by minimum price, giving 497,986,704 distinct score
+vectors. It verifies the worst path length of 122 without rerunning
+the adaptive optimization. Multiple histories can share an answer
+vector. None of these counts measures the number of encounters.
 
 All five DSWP dates and overlapping views are reused. S19A was
 retagged by Assayag et al. The [#3074 links](https://github.com/DenisSergeevitch/whales2human/pull/3074)

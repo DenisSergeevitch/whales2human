@@ -3,6 +3,10 @@
 [Result and proof](../../theories/current/caller-checks.md) ·
 [Fixed list](plan.md) · [Adaptive follow-up](sequential.md)
 
+For the shortest independent check of the 122-question lower bound
+see [one cheapest history](cheap_path.md). The optional upper check
+uses the trees generated below.
+
 ## Files
 
 Set D to a private directory with two unchanged inputs.
