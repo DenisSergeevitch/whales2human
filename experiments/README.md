@@ -1,4 +1,7 @@
 # Reproduce the findings
+
+[T-3423 · Earlier BLE models against the AR40 bearings](ble-departure-models/README.md) · [Plan](ble-departure-models/plan.md). The median error fell from 20.41° at the reported reference to 8.21° with the ship shift and 4.52° with the anchored projection. The required 5° advantage failed.
+
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
 
@@ -40,9 +43,13 @@ Expect `SELF_TEST PASS` and `PASS 8193 calls 124 groups ORD_SHARE=0.182892 RAW_S
 
 [T-3189 · Faster ongoing turns](../theories/current/ongoing-turn-innovation.md#replay-and-limits) · [Frozen plan](recheck-ongoing-turn-innovation/plan.md). Rebuild 42 marked openings from pinned S19A and S06 v2. Expect zero earlier matches.
 
+[T02 · Ordered coda prefix coverage](../theories/current/paired-ordered-prefix.md#recordings-and-replay) · [Frozen plan](recheck-paired-ordered-prefix/plan.md). With pinned S19A, expect seven issued cues, four jointly credited next marks and zero cue disagreements in both timing settings.
+
 [T-2256 · Search-click phase after a coda](../theories/current/coda-search-phase.md#replay) · [Frozen plan](recheck-coda-search-phase/plan.md). Rebuild the four spent Hawaiian click tables from pinned blobs. Expect 26 eligible opportunities, one matched shift and zero scorable interrupted pairs.
 
 [T-1443 · Three-way wearer-form audit](recheck-wearer-repertoire/README.md) · [Frozen plan](recheck-wearer-repertoire/plan.md) · Reconstruct the original 145 corrected returns and the only eligible three-way comparison with two standard-library replays.
+
+[T-1443 · Earlier own transitions](recheck-wearer-predecessor-form/README.md) · [Frozen plan](recheck-wearer-predecessor-form/plan.md) · Replay the 145 corrected returns. Ten forecasts differ from the intervening form and the unordered repertoire, zero from repeating the last form.
 
 [T01 · Two recent hunting depths](../theories/current/recent-buzz-layer.md#replay-and-evidence-limits) · [Plan](recheck-recent-buzz-layer/plan.md). Replay on pinned S160W. Expect 281 issues, 278 scores and only five band hits that can change cue under the local control.
 
@@ -1746,6 +1753,8 @@ Expect 191 forecasts issued and 129 scored on 11 reused dates, with equal-date M
 [T-2910 · Does one sample of channel skew hurt grouping before peaks disappear?](clock-or-masking/README.md) · [Result](../theories/failed/clock-or-masking.md)
 
 ## T-2415 · Coda impact on active echolocation
+
+Follow-up [#3191](https://github.com/DenisSergeevitch/whales2human/pull/3191): [first search beat replay](recheck-coda-first-search-beat/README.md) uses the three releases below and includes an independent Decimal checker.
 
 [Result](../theories/failed/coda-echolocation-pause.md) · [Frozen plan](coda-echolocation-pause/plan.md) · [Scorer](coda-echolocation-pause/score.py) · [Independent checker](coda-echolocation-pause/check.py). Place the pinned [S19A](../SOURCES.md#s19a-retagged-deployment) CSV as `S19A.csv`, [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) as `clall.txt`, and [S01](../SOURCES.md#s01-dominica-dialogues) `DominicaCodas.csv` in an external directory `$D`. Both programs verify all three SHA-256 digests before scoring. Scorer requires `numpy` and `pandas`; checker uses only the Python standard library.
 
@@ -27898,6 +27907,8 @@ gaps, minimum radii under credited and reversed order (metres), choice
 count and minimum and maximum credited radii across choices. Numeric
 violation keys are r in metres. The script tests the four branches of
 the bound before reading inputs. No manual selection.
+
+[April surface-path audit](recheck-reciprocal-surface-path/README.md) tests whether the direct reversal exclusions survive a physical reflection rival. Its two programs replay the S19A and S06 v2 calculation and independently verify the switch counts and geometry.
 
 ## Expected returns and turning
 

@@ -17,6 +17,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 ## Open tracks
 
+[T-3423 · Earlier BLE models against the AR40 bearings](ble-departure-models.md) · @eugeneasib · [#3423](https://github.com/DenisSergeevitch/whales2human/pull/3423). The median error fell from 20.41° at the reported reference to 8.21° with the ship shift and 4.52° with the anchored projection. The required 5° advantage failed. Check both frozen models on another approach with known emitter position.
+
 [T-3189 · Faster ongoing turns](ongoing-turn-innovation.md) had no matched comparison on eight reused dates. Check coverage and turn-phase support on synchronized paired tags before scoring heading changes.
 
 [T-2960 · Gaps within archive dives](transit-dive-boundaries.md) compares 437 Norwegian dives with 237 ten-minute segments. Continuous audio and measured strokes could distinguish silent glides from missed detections.
@@ -54,6 +56,7 @@ The [T01 surface-run audit](../../experiments/recheck-surface-run-coda/README.md
 | [T-2977 · Do minutes without a catch tell that a whale will soon surface?](no-catch-no-stay.md) | Not found off Norway (×0.94, 0.59 to 1.51), open for undisturbed whales and off Dominica. Bring depth and feeding buzzes of tags in neither collection, from dives before any sonar experiment. |
 | [T01 · Which recent hunting depth?](recent-buzz-layer.md) · @SeiOkami [#3003](https://github.com/DenisSergeevitch/whales2human/pull/3003) | Inconclusive on local-control support. Thirty band hits in 278 covered opportunities, five with a mutable cue. Bring new synchronized paired tags with verified incoming buzzes and depth at each start. |
 | [T02 · Paired recipient map](paired-recipient-map.md) | Zero of 497 cues qualified for a two-companion history map. Inventory continuous bouts with two independently localized candidates before testing the next caller. |
+| [T02 · Ordered coda prefix and next marked wearer](paired-ordered-prefix.md) | Four jointly credited first marks from seven opportunities, with no ordered-vs-sorted cue disagreements. Check coverage on localized pairs before fitting. |
 | [T-2900 · Same-evening Gulf dusk detections](dusk-depth-cochanges.md) · @SeiOkami [#3079](https://github.com/DenisSergeevitch/whales2human/pull/3079) | Unresolved on 651 reused dates: within-week and same-station-set alignment −4.11 points² (−46.20 to +36.95), p .4220. Bring continuous aligned cross-depth records with independent animal attribution. |
 | [T-2907 · Late rest clock at the record edge](rest-clock-edge.md) · @SeiOkami [#3096](https://github.com/DenisSergeevitch/whales2human/pull/3096) | Requiring a later recorded hunt raises the late rate from 7.07–7.22% to 7.52% in the planned cohort and from 6.82–7.05% to 7.52% across all 118 unexposed tags post hoc. Expanded cut inflation averages +3.79 points (+1.75 to +5.82). Bring continuous verified coverage of the late rest and its endpoint. |
 | [T-2859 · Final caller merge](near-quiet-pruning.md) · @SeiOkami [#3101](https://github.com/DenisSergeevitch/whales2human/pull/3101) | Zero newly creditable directions among 11 pruned rows, x0.599 before and after. Annotate slow-click candidates before upstream pruning with independently localized usual-click sources. |
@@ -600,7 +603,7 @@ The [T01 surface-run audit](../../experiments/recheck-surface-run-coda/README.md
 | [T-632 Pulse estimate warning](pulse-guard.md) | A .039% gain fell short on 23 dates. Compare to blinded waveform measurements for a known source. |
 | [T-636 · One new mark](fifth-stream.md) | Test the 120/127 worksheet result with independently localized tracks on new dates, including third sources. |
 | [T-638 · Reply delay curvature](reply-bend.md) | Resolve pulse picks and test the smooth track on independently localized sources with calibrated clocks and matched spacings. |
-| [T-640 Vertical path](vertical-path.md) | Test independently localized switches with measured source offsets. Depth added no exclusions on 27 switches. |
+| [T-640 Vertical path](vertical-path.md) | Depth added no exclusions on the original 27 switches. In a [reconstruction](../../experiments/recheck-reciprocal-surface-path/README.md) of 19 April switches, 10 direct-only reversal exclusions fell to zero when own-side surface reflections were allowed. Test switches with blind direct-path picks and independently measured separation. |
 | [T-642 · Expected returns and turning](expected-turn.md) | Identify both whales on continuously annotated recordings. Check whether a marked return improves the turn forecast on the returns themselves. |
 | [T-647 Prior delay](prior-delay.md) | Seek switches and repeats in the same paired recordings on several dates. None of six retained recordings had both. |
 | [T-659 · Paired clan labels](clan-pairs.md) | Compare earlier timing references with their midpoint on independently assigned repertoires in new areas. |
