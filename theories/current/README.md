@@ -17,6 +17,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 ## Open tracks
 
+[T-3417 · AR40 coverage of BLE paired minutes](ble-cruise-track.md) · @eugeneasib · [#3417](https://github.com/DenisSergeevitch/whales2human/pull/3417). GNSS covered 405/570 minutes. Three adjacent minutes in one pair qualified. Of 141 contrasts, 122 had coverage and none qualified. Check the complete recording inventory during the departure.
+
 [T-2960 · Gaps within archive dives](transit-dive-boundaries.md) compares 437 Norwegian dives with 237 ten-minute segments. Continuous audio and measured strokes could distinguish silent glides from missed detections.
 
 [T-3109 · Can an array distinguish moving sources from their images?](multi-scene.md)
