@@ -10,6 +10,7 @@
 | You can now | You can now review a fixed comparison between the map and year-round bottom recordings before the acoustic count is scored. |
 | Look here first | |
 | Check it yourself | |
+| One question | |
 | Found by | [@yesetsissenov](../../experiments/aeon-season/README.md) found the seasonal change in click detections; [@lemonleks](https://github.com/lemonleks/whales2human/blob/788f900dd6b72f9a0352e409ccfe351f4033d750/experiments/whales-per-area/plan.md) set the density comparison. |
 | Made by | |
 | Way | Archive: [feedback to the map maintainers](https://coastwatch.pfeg.noaa.gov/erddap/info/ECMM_Sperm_whale/index.html); Journal: [Marine Ecology Progress Series research note](https://www.int-res.com/journals/meps/about#c425) once there is a result. |

@@ -10,6 +10,7 @@
 | You can now | You can now try distance sampling with ranges estimated from recorded sperm whale echoes instead of simulating which clicks reach the recorder. |
 | Look here first | |
 | Check it yourself | |
+| One question | |
 | Found by | [@lemonleks](https://github.com/lemonleks/whales2human/blob/788f900dd6/experiments/whale-distances/README.md) |
 | Made by | |
 | Way | Program: [Distance methods forum](https://distancesampling.org/resources/distancelist.html); Meeting: [DCLDE abstract](https://www.dclde.org/submit-abstracts). |

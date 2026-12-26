@@ -8,10 +8,11 @@
 | For | Researchers using Balearic click gaps to measure call timing or estimate how often a group uses a call type. |
 | They say | On filtering before fitting: “[it has downstream implications for how repertoire sample sizes are calculated later on](https://osf.io/download/b38c7/?direct=1).” |
 | You can now | You can now run a sensitivity check that counts each exact match once without deleting either source row. |
-| Look here first | Corrected list: [19 matched pairs](../../theories/current/near-collision-cross-ocean.md#post-hoc-duplicate-and-distance-profile-audits-added-after-scoring) identify which IDs to count once. The same pairs occur in both releases. |
-| Check it yourself | Filter `recloc=BAL` in IDcall v2 or `loc=BAL` in the Mediterranean analysed CSV. Compare `codanum` 121–134 with 135–148 in order. Each pair has the same `date`, `nclicks` and click gaps. |
+| Look here first | Corrected list: [19 Balearic row pairs in both releases](repeated-rows/pairs.csv). The dates, click counts and all click gaps match exactly. Count each pair once in a sensitivity check; this is not a correction to either catalogue. |
+| Check it yourself | In [IDcall v2](https://osf.io/download/y5nrv/?version=2) and the [Mediterranean analysed codas CSV](https://osf.io/download/hvj6k/?direct=1), select `BAL` in `recloc` and `loc`, respectively. IDs 269 and 278 should both show 1 August 2004 and four clicks with gaps of 157, 126 and 357 ms. Group all `BAL` rows by date, click count and all click gaps: expect 19 pairs in each file, with matching IDs. |
+| One question | Can this list be linked as a note at IDcall before OSF projects become read-only on 19 February 2027? |
 | Found by | [@ilyakaznacheev](../../discoveries/balearic-pace.md), [@makifag](../../experiments/discovery-numbers/README.md), [@lebedevilya](../../theories/current/near-collision-cross-ocean.md). |
-| Made by | @lebedevilya, 2026-12-26, [pair list and sensitivity check](../../theories/current/near-collision-cross-ocean.md#post-hoc-duplicate-and-distance-profile-audits-added-after-scoring). |
+| Made by | [@lebedevilya's audit](../../theories/current/near-collision-cross-ocean.md#post-hoc-duplicate-and-distance-profile-audits-added-after-scoring); both releases counted again and [pairs as a table](repeated-rows/pairs.csv) by @lemonleks, 2026-12-26. |
 | Way | Archive: [IDcall file note](https://help.osf.io/article/126-comentarios-en-un-proyecto-en-osf-comment-on-a-project). Archive: [link the pair list to the Mediterranean registration](https://help.osf.io/article/330-registrations#Add-Resources-to-your-Registration-wvpiz). |
 | Date | 2027-02-19: the IDcall project becomes [read-only on OSF](https://help.osf.io/article/727-osf-projects-transition). |
 | Offered | |

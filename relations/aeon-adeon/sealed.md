@@ -10,6 +10,7 @@
 | You can now | You can now identify a logged AR103 reference event for a blind bearing check without scheduling another cruise. |
 | Look here first | |
 | Check it yourself | |
+| One question | |
 | Found by | @lemonleks [earlier known-source test](https://github.com/lemonleks/whales2human/blob/788f900dd6/experiments/whale-distances/their-ship/plan.md). |
 | Made by | |
 | Way | Meeting: [UNH symposium abstract call](https://eos.unh.edu/center-acoustics-research-education/outreach-events/northeast-regional-acoustics-symposium). Archive: [NOAA passive acoustic metadata guidance](https://www.ncei.noaa.gov/products/passive-acoustic-data). |

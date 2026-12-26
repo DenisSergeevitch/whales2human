@@ -10,6 +10,7 @@
 | You can now | You can now screen inferred WhAM labels against the audio before using them to score a rhythm classifier. |
 | Look here first | |
 | Check it yourself | |
+| One question | |
 | Found by | @egbred, [clip audit](../../experiments/s07-join-audit/README.md#support-at-the-crop). |
 | Made by | |
 | Way | Archive: [dataset discussion](https://huggingface.co/docs/hub/repositories-pull-requests-discussions), then Code page: [pull request](https://docs.github.com/en/pull-requests/reference/pull-requests) for the replay, through the member who already writes to them. |

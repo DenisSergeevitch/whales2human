@@ -10,6 +10,7 @@
 | You can now | You can now compare monthly sperm-whale click detections at a shallow channel recorder to decide when to monitor. |
 | Look here first | |
 | Check it yourself | |
+| One question | |
 | Found by | @yesetsissenov ([field note](../../experiments/aeon-season/README.md)) |
 | Made by | |
 | Way | Program: [area consultation](https://www.dfo-mpo.gc.ca/oceans/consultations/fundian-fundy-browns/index-eng.html); Program: [Canada Gazette Part I comments](https://www.dfo-mpo.gc.ca/oceans/aoi-si/index-eng.html) once draft regulations are published. |

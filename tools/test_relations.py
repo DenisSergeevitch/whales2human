@@ -12,7 +12,7 @@ import relations as r
 
 FULL = {
     "Data": "[S06](../../SOURCES.md)", "For": "keepers of tags", "They say": "[missing](https://a.example)", "You can now": "see it", "Look here first": "Function: x",
-    "Check it yourself": "run it", "Found by": "@finder", "Made by": "@Maker, 2027-01-02", "Way": "Program: tagtools, then archive: Dryad",
+    "Check it yourself": "run it", "One question": "keep it?", "Found by": "@finder", "Made by": "@Maker, 2027-01-02", "Way": "Program: tagtools, then archive: Dryad",
 }  # fmt: skip
 
 
@@ -48,6 +48,7 @@ class Relations(unittest.TestCase):
             ({"You can now": ""}, ["choose"]),
             ({"Made by": ""}, ["make"]),
             ({"Made by": "", "Way": ""}, ["make", "way"]),
+            ({"One question": ""}, ["ask"]),
             ({}, ["read", "check"]),
             ({"Way": ""}, ["read", "check", "way"]),
         ):
@@ -62,6 +63,7 @@ class Relations(unittest.TestCase):
         self.assertEqual(self.offer().steps(), ["read"])  # nor reads cold what he checked, in whatever order
         self.say("Clear", "c")
         self.assertTrue(self.offer().ready())
+        self.assertIn("@b has checked it, a second one is welcome", self.run_tool()[1])
         self.assertIn("READY     relations/tags/faults.md: a person decides", self.run_tool()[1])
 
     def test_a_no_stops_it_until_it_is_mended(self):
@@ -86,10 +88,29 @@ class Relations(unittest.TestCase):
         self.assertNotIn("tags/", self.run_tool()[1])
         self.assertIn("READY     relations/whales/north.md", self.run_tool()[1])
 
+    def test_what_a_team_asked_for_comes_first(self):
+        for n in range(4):
+            self.offer(f"tags/faults{n}")
+        self.offer("codas/question", **{"They say": "[how many?](https://github.com/DenisSergeevitch/whales2human/issues/9)", "Look here first": ""})
+        first = self.run_tool()[1].split("\n")[0]
+        self.assertIn("make", first)
+        self.assertIn("codas/question.md, a team has asked for it", first)
+
+    def test_an_objection_stands_until_it_is_answered_in_its_own_file(self):
+        self.offer()
+        no = "**Not clear.** @c, 2027-01-04\n\nOf which data?\n"
+        self.write("relations/tags/faults/check-b.md", "**Holds.** @b, 2027-01-04")
+        self.write("relations/tags/faults/read-c.md", no)
+        self.assertEqual(self.offer().steps(), ["mend"])
+        self.write("relations/tags/faults/read-c.md", no + "\n**Mended.** @maker, 2027-01-04: the title names them.\n")
+        self.assertEqual(self.offer().steps(), ["read"])
+
     def test_the_cold_reader_does_not_see_the_answer(self):
         self.offer()
         out = self.run_tool("cold", "relations/tags/faults.md")[1]
         self.assertIn("Function: x", out)
+        self.assertIn("run it", out)
+        self.assertIn("keep it?", out)
         self.assertNotIn("see it", out)
 
     def test_steps_for_a_source_or_for_a_plan_that_names_it(self):
@@ -111,6 +132,8 @@ class Relations(unittest.TestCase):
             ({"Made by": "@maker"}, "no date"),
             ({"Way": "Archive: someone@uni.example"}, "mail address"),
             ({"Came of it": "they wrote"}, "begins with one of"),
+            ({"Look here first": "Corrected list: [these](#the-list)"}, "leads back to this page"),
+            ({"Look here first": "Corrected list: [these](faults.md#the-list)"}, "leads back to this page"),
         ):
             self.offer(**lines)
             code, out = self.run_tool("check")

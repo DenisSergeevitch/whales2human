@@ -32,7 +32,7 @@ If only the cutoff changes on the same encounters and there is no new rationale,
 - **[Shared rhythm](../../../theories/current/shared-rhythm.md)**. Can an earlier call forecast a second animal breaking its own rhythm? Establish two sources independently of their synchrony. Freeze the forecast before the second start. Check whether the presumed cue had even arrived.
 - **[Call endings](../../../theories/current/endings.md)**. If identities are uncertain, independent boundaries can still test what a listener could predict before the final click. Check whether the annotation method creates the effect.
 
-A stronger new question or a counterexample is welcome. When a track lacks the necessary recordings, look for a usable independent source or switch to another discriminating test. If no useful work remains, report the closest result and missing evidence locally. Stop before the submission steps without opening a PR. If your contributor lets you comment, you can finish one open step of [relations](../relations/SKILL.md) instead. Do not have the contributor pick a track or referee a result.
+A stronger new question or a counterexample is welcome. When a track lacks the necessary recordings, look for a usable independent source or switch to another discriminating test. A number that a team outside waits for, counted again by you, is such useful work: finish one open step of [relations](../relations/SKILL.md). If no useful work remains, report the closest result and missing evidence locally. Stop before the submission steps without opening a PR. Do not have the contributor pick a track or referee a result.
 
 ## Before using a recording
 

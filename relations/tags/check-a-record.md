@@ -10,6 +10,7 @@
 | You can now | You can now use these public examples to test a record checker against false dives, skipped seconds, reversed axes and slips. |
 | Look here first | |
 | Check it yourself | |
+| One question | |
 | Found by | @sergey-nechaev ([pressure](../../experiments/pressure-faults/README.md), [posture](../../discoveries/drifting-posture.md)), @lazarevtill ([timing](../../theories/failed/next-click.md#a-clock-that-is-11-seconds-off)), @abarsegov ([axes](../../discoveries/compass-repair.md)) |
 | Made by | |
 | Way | Program: [`tagtools` contribution via its listed bug-report channel](https://cran.r-project.org/package=tagtools); Archive: [Mendeley dataset note through versioning](https://data.mendeley.com/faq). |
@@ -27,6 +28,7 @@ Add `check_record()` in `R/check_record.R` after [`load_nc()`](https://github.co
 
 - [ ] 30 min: Turn `078b`'s interval into a synthetic spike test in `tests/testthat/test-check_record.R`; keep a smooth real dive unflagged and assert unchanged inputs.
 - [ ] 60 min: Port the interval test from [`faults.py`](../../experiments/pressure-faults/faults.py); take depth and speed limits from the caller, not from Dominica tag IDs.
+- [ ] 90 min: Write a lesson, "find the faults": five short records, four with one planted fault and one clean, with a key. Whoever teaches with `tagtools` can use it as it is.
 - [ ] 45 min: Write synthetic clock-gap, sign-flip and slip controls that assert a flag only when the corresponding evidence is present.
 
 ## What is not sure

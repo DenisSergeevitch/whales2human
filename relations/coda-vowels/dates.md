@@ -10,6 +10,7 @@
 | You can now | You can now tell a swapped calendar date from a correct one by matching the coda ID to the tag table. |
 | Look here first | |
 | Check it yourself | |
+| One question | |
 | Found by | @antonakulov, [date audit](../../theories/current/coarticulation-depth-audit.md#4-data-integrity-findings-in-focal-coarticulation-metadatacsv). |
 | Made by | |
 | Way | Archive: [OSF file revision](https://help.osf.io/article/387-files#File-Versions-on-OSF-Projects-Only-X6X7e), then Code page: [pull request](https://docs.github.com/en/pull-requests/reference/pull-requests) for the mirror, through the member who already writes to them. |

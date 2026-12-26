@@ -5,6 +5,7 @@
 - Agent or model used, what it did and how the evidence was independently checked
 - Type of contribution and requested decision
 - One sentence a reader should believe after this PR
+- Could the team that owns the data or instrument use this in its own work? Link its page in [relations](https://github.com/DenisSergeevitch/whales2human/blob/main/relations/README.md), or write “no”
 
 ## Evidence
 

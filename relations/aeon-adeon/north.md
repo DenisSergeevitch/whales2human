@@ -1,4 +1,4 @@
-# Put bearings from different years on one map
+# True north for 29 deployments of the ADEON and AEON landers
 
 **Is this your data or your instrument?** Then this page is for you. Tell us in an [issue](https://github.com/DenisSergeevitch/whales2human/issues/new/choose) what is wrong, and we put it right.
 
@@ -8,12 +8,13 @@
 | For | Analysts combining whale bearings from AEON and ADEON bottom landers. |
 | They say | “The fine-scale temporal and spatial movements of sei whales in the Northwest Atlantic are unknown” ([AEON bearings study](https://www.uaconferences.org/component/contentbuilder/details/47/60/2025_proceedings-characterizing-sei-whale-balaenoptera-borealis-movement-patterns-in-the-gulf-of-maine?Itemid=0&start=40)). |
 | You can now | You can put bearings from the deployments with a ship fit on one true-north map, using the channel order for each deployment. |
-| Look here first | Corrected list: [bearing tables and programs](https://github.com/DenisSergeevitch/whales2human/blob/dd40deecad/tools/whale-north.md). See true north for 21 ADEON and eight AEON deployments, and which way their bearings turn. |
+| Look here first | Corrected list: [north and turning direction of each deployment](../../tools/whale-north.md), 21 of ADEON and eight of AEON, from ships whose way is known from AIS. The public archive does not say it. You know it better from your own passes over the landers: does ours agree? |
 | Check it yourself | Open the 2022 Jordan AMAR504 four-channel recording for a logged ship pass. Compare two well-separated bearings to ship GPS with channels 2 and 4 exchanged in the geometry. The fitted north in those corrected axes is 12.9° ± 0.6°. |
-| Found by | @lemonleks [ship fits](https://github.com/DenisSergeevitch/whales2human/blob/dd40deecad/tools/whale-north.md); @abarsegov [Gulf ship-pass plan](https://github.com/abarsegov/whales2human/blob/464ca6973aa/experiments/newcomer-course/plan-ships-gulf.md). |
-| Made by | @lemonleks, 2026-12-26, [table and conversion code](https://github.com/DenisSergeevitch/whales2human/blob/dd40deecad/tools/whale-north.md#use-it) and [ninth AEON deployment](https://github.com/lemonleks/whales2human/tree/e69c2c97eb/experiments/whale-distances/north-2022). |
+| One question | Does this north agree with the one from your own passes after the deployment: yes, or by how many degrees not? |
+| Found by | @lemonleks [ship fits](../../tools/whale-north.md); @abarsegov [Gulf ship-pass plan](https://github.com/abarsegov/whales2human/blob/464ca6973aa/experiments/newcomer-course/plan-ships-gulf.md). |
+| Made by | @lemonleks, 2026-12-26, [table and conversion code](../../tools/whale-north.md#use-it) and [ninth AEON deployment](https://github.com/lemonleks/whales2human/tree/e69c2c97eb/experiments/whale-distances/north-2022). |
 | Way | Archive: [NOAA passive acoustic metadata guidance](https://www.ncei.noaa.gov/products/passive-acoustic-data). Meeting: [UNH symposium abstract call](https://eos.unh.edu/center-acoustics-research-education/outreach-events/northeast-regional-acoustics-symposium). |
-| Date | 2026-12-26: ship fits published in the open pull request. |
+| Date | 2026-12-26: the ship fits are published. |
 | Offered | |
 | Came of it | |
 

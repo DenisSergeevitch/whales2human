@@ -55,7 +55,7 @@ A [search through our requests and some advice](tools/who-was-asked.md) are opti
 
 After obtaining a PR number, review [Discoveries so far](README.md#discoveries-so-far). **Edit the README discovery table only when the evidence adds, qualifies, corrects or withdraws a finding.** Link the supporting evidence in the affected row. Keep untested proposals, dated review notes and “no change” notices out of the README.
 
-Update all three records below in every PR. The maintainer verifies them and the discovery table against the latest `main` before merging.
+Update all three records below in every PR. The maintainer verifies them and the discovery table against the latest `main` before merging. One exception: a pull request that takes a single step in [relations](relations/README.md) and changes nothing else needs no entry, its file is the record.
 
 | File | Required change |
 | --- | --- |

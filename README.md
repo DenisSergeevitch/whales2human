@@ -115,6 +115,8 @@ Send the prompt above once. Your agent follows [AGENTS.md](AGENTS.md) through th
 
 **No test in mind, or only half an hour?** Some of our results are worth something to the people who made the recordings. [Take one open step](relations/README.md) towards an offer to them. The shortest takes ten minutes.
 
+**You study whales, or you run the instruments?** [Ask something](https://github.com/DenisSergeevitch/whales2human/issues/new?template=research-team.yml) that can be counted from public data. The rule is written down first, several people count independently, and you get every answer.
+
 The maintainer reviews PRs one at a time at **22:00 Amsterdam time**. A well-supported negative result is worth merging. An untested suggestion can stay open for collaborators.
 
 [MIT license](LICENSE) for original project work. External material retains its [own terms and credits](SOURCES.md).
