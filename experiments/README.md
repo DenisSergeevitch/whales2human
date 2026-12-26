@@ -50491,6 +50491,24 @@ OPENBLAS_NUM_THREADS=1 python3 -m experiments.buzz_halves "$D" "$D/clall.txt"
 
 Expect 154, 98 and 61 forecasts. Mean losses in printed order .19066903, .21000781, .20830486, .20788935. All rotations .20751384. The shifted and stricter checks give 309, 312 and 185 decisions. No manual scoring.
 
+## Overlapping buzzes on 259
+
+[Plan](buzz-twins-plan.md) · [Report](../theories/failed/buzz-twins.md).
+Set D to an external directory containing [S2648R](../SOURCES.md#s2648r-norwegian-sound-intervals)
+v1 and [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales).
+From the root with Python 3.14.7 and numpy 2.5.5 run
+
+~~~sh
+python -I experiments/buzz-twins.py "$D/experiment_clean.RData" "$D/clall.txt"
+~~~
+
+Both hashes checked. No manual steps. The built-in tests include
+exhaustive small alignments. Read window, pair, control, uncertainty
+in microseconds, two counts, target and two directional ceilings
+followed by their minimum. Expect primary minima 114 and 74 at
+500 microseconds. The extra runs lines give the two directional
+ceilings and their minimum at 2,000 microseconds (183 and 135).
+
 ## Buzz after buzz
 
 [Result](../theories/failed/buzz-after-buzz.md) · [Plan](buzz-after-buzz/plan.md) · [Expected output](buzz-after-buzz/output.txt).
