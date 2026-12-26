@@ -1,0 +1,53 @@
+{
+ "label": "post hoc",
+ "repo_commit": "020107111",
+ "branches": {
+  "3256": "055d0d6f0",
+  "3273": "ea67a943e",
+  "1949": "754f95e00",
+  "3257": "66edcb721"
+ },
+ "files_read": {
+  "lists": 6,
+  "replies": 667
+ },
+ "enumeration": {
+  "records": 657,
+  "distinct_titles": 426,
+  "titles_naming_cetacean_or_dtag": 269
+ },
+ "already_seen": {
+  "records": 144,
+  "distinct_titles": 112,
+  "titles_naming_cetacean_or_dtag": 116
+ },
+ "by_place": {
+  "replies": 72,
+  "repository": 30,
+  "repository + lists": 1,
+  "repository + lists + replies": 4,
+  "repository + replies": 37
+ },
+ "named_in_repository": {
+  "records": 72,
+  "distinct_titles": 56,
+  "titles_naming_cetacean_or_dtag": 67
+ },
+ "named_in_lists_but_not_repository": {
+  "records": 0,
+  "distinct_titles": 0,
+  "titles_naming_cetacean_or_dtag": 0
+ },
+ "named_only_in_saved_replies": {
+  "records": 72,
+  "distinct_titles": 56,
+  "titles_naming_cetacean_or_dtag": 49
+ },
+ "of_these_named_in_no_file_of_the_branches": {
+  "records": 57,
+  "distinct_titles": 44,
+  "titles_naming_cetacean_or_dtag": 34
+ },
+ "residual": 513,
+ "residual_with_the_repository_alone": 585
+}

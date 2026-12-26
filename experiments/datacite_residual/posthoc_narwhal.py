@@ -1,4 +1,4 @@
-"""POST HOC, 2026-12-26, after the second review. Four checks of the narwhal part.
+"""POST HOC, 2026-12-26, after the second review. Five checks of the narwhal part.
 
 codetect.py, blackwell_check.py, review_fix.py and their outputs are unchanged.
 1. Call rows against distinct call seconds. The plan's sanity check says "seconds", codetect.py counted rows.
@@ -7,6 +7,8 @@ codetect.py, blackwell_check.py, review_fix.py and their outputs are unchanged.
    inside the +/-600 s lag window (such a shift can reproduce the tested alignment).
 4. Planted calls: k of Eistla's own-call seconds, moved by one fixed offset, replace k of Balder's 67 flagged
    seconds. How often does the frozen test (codetect.test_pair, 1,000 shifts) then say "shown"?
+5. The null of Eistla's own calls -> Balder over every allowed shift (3,600 to 43,200 s, both directions), in place
+   of 1,000 random ones, and how much the 99th percentile of 1,000 draws moves with the seed.
 
 Usage: python3 -I posthoc_narwhal.py --blackwell FILE --ames-dir DIR --out FILE
 """
@@ -18,7 +20,7 @@ import sys
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from codetect import PUBLISHED, load_ames, load_blackwell, test_pair  # noqa: E402
+from codetect import LAGS, PUBLISHED, load_ames, load_blackwell, match_counts, test_pair  # noqa: E402
 
 REPEATS = 40
 
@@ -75,6 +77,18 @@ def main():
             shown += r['codetection_shown']
             above += r['max_M'] > r['null_p99']
         out['planted']['shown'][str(k)] = {'shown': int(shown), 'above_null_99th': int(above)}
+    target = np.zeros(hi - lo + 1, bool)
+    target[bt - lo] = True
+    cues = np.unique(ames['Eistla']['t'][ames['Eistla']['own']])
+    cues = cues[(cues >= lo) & (cues <= hi)] - lo
+    null = np.array([match_counts(cues, np.roll(target, s * d), LAGS).max() for s in (1, -1) for d in range(3600, 43201)])
+    obs = int(match_counts(cues, target, LAGS).max())
+    rng = np.random.default_rng(5)
+    p99 = [float(np.percentile(rng.choice(null, 1000), 99)) for _ in range(1000)]
+    out['eistla_balder_null_all_shifts'] = {
+        'cue_seconds': int(len(cues)), 'shifts': int(len(null)), 'observed_max': obs, 'mean': round(float(null.mean()), 3),
+        'p99': float(np.percentile(null, 99)), 'share_of_shifts_reaching_observed': round(float(np.mean(null >= obs)), 4),
+        'p99_of_1000_draws_over_1000_repeats': {'lowest': min(p99), 'median': float(np.median(p99)), 'highest': max(p99)}}
     with open(a.out, 'w') as f:
         json.dump(out, f, indent=1)
         f.write('\n')
