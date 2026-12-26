@@ -55,3 +55,17 @@ later inputs and check matches and losses separately from source rows.
 Run python -I experiments/third_clock.py D clall.txt --rows with
 the S160W path under D as in #641 and the pinned S429C list outside
 the repository. Only original code and aggregate evidence to be shared.
+
+## Stress test after seeing the 108 complete cases
+
+Five labels changed. Updating improved average Brier on both labels
+in these cases, with the gain confined to already-closing rows.
+Coverage differs by A flag. Compare the same fixed forecast on all
+232 lagged labels, on the covered lagged labels and on the covered
+common-clock labels. Include adding .05 on every trial and expected
+loss for uniform A flag permutations including identity within
+ten-minute UTC decision blocks on each sample. Report the number
+of decisions in blocks with both flags and score them separately.
+Also test deleting each 30-minute block from scoring at nominal
+alignment. Bound the full-sample gain over motion allowing arbitrary
+binary outcomes on all uncovered rows. This cannot promote a result.

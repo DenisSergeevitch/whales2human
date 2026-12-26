@@ -1,0 +1,119 @@
+"""Audit the two-minute closure labels of T-641 without refitting."""
+import argparse
+from collections import Counter
+import hashlib
+from pathlib import Path
+import sys
+
+import numpy as np
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from third_depth import read, windows
+
+ORIGIN = 1568275394.4
+SHA = "266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2"
+
+
+def pressure(path):
+    with path.open("rb") as stream:
+        if hashlib.file_digest(stream, "sha256").hexdigest() != SHA:
+            raise ValueError("S429C version")
+    data = {}
+    count = 0
+    with path.open("rb") as stream:
+        next(stream)
+        for line in stream:
+            if b'"sw19_255c"' in line:
+                _, time, tag, z = line.split()
+                if tag == b'"sw19_255c"' and time != b"NA":
+                    count += 1
+                    data.setdefault(float(time), np.nan if z == b"NA" else float(z))
+    print("listed and unique", count, len(data))
+    t, z = np.array(sorted(data.items())).T
+
+    def at(ticks, shift):
+        # Work in local seconds. Minute boundaries are exact tenths.
+        x = (int(ticks) - round(ORIGIN*10))/10 - shift
+        j = t.searchsorted(x)
+        if j < len(t) and t[j] == x:
+            return z[j]
+        if j == 0 or j == len(t) or t[j] - t[j-1] > 3:
+            return np.nan
+        return z[j-1] + (z[j]-z[j-1])*(x-t[j-1])/(t[j]-t[j-1])
+    return at
+
+
+def losses(rows, tag):
+    if len(rows) < 2:
+        print(tag, len(rows), "insufficient for rotation")
+        return
+    old, new, flag, projected, closing = np.array(rows).T
+    p = .25 + .5*projected
+    rotated = (flag.sum()-flag)/(len(rows)-1)
+    for name, y in (("lagged", old), ("aligned", new)):
+        base = (p-y)**2
+        delta = (p+.05-y)**2 - base
+        errors = np.stack((base, base+flag*delta, base+rotated*delta), axis=1)
+        for label, keep in (("all", flag >= 0), ("zero", flag == 0), ("start", flag == 1),
+                            ("already", closing == 1), ("other", closing == 0)):
+            if keep.any():
+                print(tag, name, label, int(keep.sum()), int(y[keep].sum()),
+                      *errors[keep].mean(axis=0).round(8))
+
+
+def run(root, file, details):
+    tracks = read(root, 1)
+    b, c = tracks["255b"], tracks["255c"]
+    primary = list(windows(tracks, "255d", False))
+    swapped = {r.row_a: r.y for r in windows(tracks, "255d", True)}
+    if len(primary) != 232 or {r.row_a for r in primary} != swapped.keys():
+        raise ValueError("Original sample changed")
+    swap = {r.row_a for r in primary if r.y != swapped[r.row_a]}
+    print("swap", len(swap), Counter((int(r.x[-1]), r.y) for r in primary))
+    at = pressure(file)
+    changes, stable = [], []
+    for shift in (-2, 0, 2):
+        err = np.abs([at(t, shift)-z for t, z in zip(c.time, c.depth)])
+        good = np.isfinite(err)
+        print("check", shift, good.sum(), np.nanmedian(err), np.nanmax(err))
+        if shift == 0 and (good.sum() < 50 or np.nanmedian(err) >= 1):
+            raise ValueError("C clock failed")
+        tally, rows, changed, same = Counter(), [], set(), set()
+        for r in primary:
+            i = b.time.searchsorted(r.t)
+            flag = int(r.x[-1])
+            z = np.array([at(r.t, shift), at(r.t+1200, shift)])
+            if not np.isfinite(z).all():
+                tally[flag, "missing", *np.isfinite(z).astype(int)] += 1
+                continue
+            gaps = abs(b.depth[[i, i+2]]-z)
+            margin = gaps[0]-gaps[1]-10
+            y = int(margin >= 0)
+            tally[flag, r.y, y] += 1
+            (changed if y != r.y else same).add(r.row_a)
+            rows.append((r.y, y, flag, r.projected, r.x[2]-r.x[3] >= 10))
+            if details:
+                print("row", shift, r.row_a, r.row_b, r.row_c, flag, r.y, y,
+                      swapped[r.row_a], r.projected, int(rows[-1][-1]), margin)
+        changes.append(changed)
+        stable.append(same)
+        print("coverage", shift, dict(tally))
+        print("changes, missed, possible", shift, len(changed), len(changed-swap),
+              len(primary)-len(same))
+        losses(rows, shift)
+    certain, unchanged = set.intersection(*changes), set.intersection(*stable)
+    print("bounds", len(certain), len(primary)-len(unchanged), "missed", len(certain-swap))
+    print("robust rows", sorted(certain))
+    blocks = {r.row_a: (r.t-primary[0].t)//18000 for r in primary}
+    for block in sorted(set(blocks.values())):
+        keep = {k for k, v in blocks.items() if v != block}
+        print("omit", block, len(keep), len(keep & certain), len(keep-unchanged))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("root", type=Path)
+    parser.add_argument("file", type=Path)
+    parser.add_argument("--rows", action="store_true")
+    args = parser.parse_args()
+    run(args.root, args.file, args.rows)
