@@ -4774,6 +4774,8 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 
 [T-2144 · Identical click windows under different names](id-sharedmarks.md)
 
+[T-2280 · The largest height gap recovered 87 of 139 counts on one stereo tag](id-taggrid.md)
+
 [T-1465 · Overlapping endings on May recordings](id-overlap.md)
 
 [T-1071 · Repeat speed after a gap](slower-retries.md)
