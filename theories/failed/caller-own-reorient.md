@@ -24,10 +24,12 @@ anyway.
   a known later-date result.** With nothing left out the gain is +0.76 deg² on 4 of
   7 dates, p .41 ([post hoc A](#the-first-10-minutes-post-hoc)). By the plan's rule
   that too is not held.
-- **The test could miss a real effect.** An extra turn of 5° after every own coda
+- **The test would often have missed a real extra turn of a few degrees.** An extra turn of 5° after every own coda
   would have met the plan's conditions on the gain and the contrast in 49% of
   made-up worlds, one of 1.3° (the size fitted on the development dates) in 10%
-  ([post hoc D](#what-could-this-test-have-seen-post-hoc)).
+  ([post hoc D](#what-could-this-test-have-seen-post-hoc)). Read the other way, the
+  later dates speak against an average extra turn above about 0.75° as filed, and above
+  about 4.25° with nothing left out.
 
 *Replaced on 26 December 2026 after a second review:* the cue "made the forecast
 […] **worse**" and "after an own coda the whale turned *less* than the rival
@@ -95,7 +97,9 @@ the same placebo (+5.141), null p .948 (gain) and .960 (contrast), and the
 same verdict. It was written after the later-date result. *Extended after the second
 review:* it now checks the input checksums and repeats the development choice (C1
 −0.636, C3 −0.623), the count of double credits and the variants of post hoc A and B
-that are quoted in the text, with the same gains.
+that are quoted in the text, with the same gains. Its coarser null gives other p values
+there, for example .532 (gain) and .634 (contrast) with no minutes dropped, against .408
+and .480 in posthoc.txt.
 
 **Measurement check** (same file). On 1,395 development points level
 (|pitch| < 30°) throughout, the A/M angle and the published heading change
@@ -204,10 +208,11 @@ the new cue points, and the plan's five conditions are applied (199 rotations ea
   23%.
 - **The placebo condition would have blocked most real effects.** Even a turn of 12°
   passes the whole rule in only 34% of worlds, though it meets the first four conditions
-  in all of them.
-- **How large an average extra turn do the later dates speak against?** Above 0.75° as
-  filed and above 4.25° with nothing dropped (one-sided 5%, same null). This limit,
-  too, hangs on the first 10 minutes.
+  in 100%.
+- **How large an average extra turn do the later dates speak against?** Above about 0.75°
+  as filed and above about 4.25° with nothing dropped (one-sided 5%, same null; tried in
+  steps of 0.25°, and other random draws move it by about one step). This limit, too,
+  hangs on the first 10 minutes.
 
 ## Data checks before scoring
 
@@ -239,7 +244,9 @@ posthoc.txt, part E), and the reason given for the larger A/M angle was not comp
 ## Reading
 
 - No gain from the wearer's own coda was found on these dates, with or without the
-  first 10 minutes. A small effect is not excluded. *Replaced:* "The planned test fails
+  first 10 minutes. The rule would often have missed an extra turn of a few degrees. The
+  dates speak against an average one above about 0.75° (as filed) or about 4.25° (nothing
+  dropped), not against a smaller one. *Replaced:* "The planned test fails
   clearly: the own coda carries no information about the next 10 s of whole-body
   reorientation beyond the wearer's motion and context; if anything the wearer moves
   less than expected just after calling."
