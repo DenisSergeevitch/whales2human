@@ -72,3 +72,7 @@ It is still the only open toothed-whale record I found that gives a call attribu
 ## Already seen
 
 The #1949 page, the #1476 and #1575 bodies, the issue #1062 thread. No search below has been run.
+
+## Dated note, 2026-12-26 (post hoc, licence)
+
+Nothing above is changed. The note above says that figshare 15050277 fails U1 because figshare shows no licence. The [DataCite record](https://api.datacite.org/dois/10.6084/m9.figshare.15050277) and figshare's [OAI-PMH record](https://api.figshare.com/v2/oai?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:figshare.com:article/15050277) list CC BY 4.0. Only the licence field of figshare's article API is empty. The table fails U3, not U1. The verdict is unchanged: no usable collection.
