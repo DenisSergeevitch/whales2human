@@ -1,0 +1,10 @@
+mono stereo 59 1
+S06 nonzero samples by channel 17208415 0 17133817 17020241 17139084
+exploratory1-3 17 37 40 0 0 0 0.95949619 0.57560195 1.24926469 0.31934928 -10 0.425000 15.5 False False
+block mono stereo larger missing
+May20 18 0 0 0
+May23 9 0 0 0
+CETI22 0 1 0 0
+CETI23 32 0 0 0
+background 249 0.20471667 0.00036095 lag +1 count 249
+marks 156 0.00683323 0.00084915 lag +1 count 156
