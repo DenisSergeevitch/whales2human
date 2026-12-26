@@ -1,0 +1,57 @@
+{
+ "table3": {
+  "Freya": {
+   "file": 21,
+   "table3": 39,
+   "diff": -18
+  },
+  "Thora": {
+   "file": 762,
+   "table3": 768,
+   "diff": -6
+  },
+  "Mara": {
+   "file": 1,
+   "table3": 1,
+   "diff": 0
+  },
+  "Frida": {
+   "file": 149,
+   "table3": 149,
+   "diff": 0
+  },
+  "Eistla": {
+   "file": 508,
+   "table3": 530,
+   "diff": -22
+  },
+  "Balder": {
+   "file": 146,
+   "table3": 148,
+   "diff": -2
+  },
+  "_all": {
+   "file": 1587,
+   "table3_sum": 1635,
+   "results_text": 1635
+  }
+ },
+ "shift": {
+  "Eistla": {
+   "best_shift_s": 0,
+   "best_share": 1.0,
+   "n": 19639,
+   "share_at_0": 1.0
+  },
+  "Thora": {
+   "best_shift_s": 0,
+   "best_share": 0.8204,
+   "n": 19706,
+   "share_at_0": 0.8204,
+   "disagree_seconds_at_0": 60516,
+   "disagree_first": "2014-08-12T01:06:57",
+   "disagree_last": "2014-08-15T20:46:27",
+   "agree_after_last_disagree": 614
+  }
+ }
+}

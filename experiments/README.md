@@ -58477,3 +58477,18 @@ python3 -I $E/comeback.py worlds null 200 7   # also residents, place, names 200
 Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT days: yes` and `near 0.222, far 0.092` with `VERDICT years: yes`. The score takes a minute or two, the made-up seas hours. No manual step.
 
 **One line changed after the score.** A loop over a set ran in another order each time, so `score.txt` cannot be repeated to the last digit. The program now sorts it and gives `score_again.txt`, which differs by at most 0.003 in some ranges and one mean. `worlds.txt` was made before that change and was not run again.
+
+## DataCite residual screen for listener data
+
+[Result](datacite-residual.md) · [Plan](datacite-residual-plan.md) · Stage 4 Listener, issue #1062 · sources [S-DCRES](../SOURCES.md#s-dcres-datacite-residual-screen) and [S-NARWHAL-SOUNDPROD](../SOURCES.md#s-narwhal-soundprod-east-greenland-narwhal-sound-production).
+
+`DATA` is the shared data folder. The first command needs network access and returns what DataCite holds on the day. The narwhal inputs are checked against [inputs.sha256](inputs.sha256).
+
+```sh
+python3 -I experiments/datacite_residual/enumerate.py --raw DATA/datacite-residual/pages2 --out DATA/datacite-residual/records.jsonl
+python3 -I experiments/datacite_residual/residual.py --records DATA/datacite-residual/records.jsonl --repo-commit 020107111 --data-dir DATA --out experiments/datacite_residual/out
+python3 -I experiments/datacite_residual/codetect.py --blackwell DATA/S-NARWHAL-SOUNDPROD/blackwell2018.txt --ames-dir DATA/S-NARWHAL-CALLS --out experiments/datacite_residual/out/codetect.json
+python3 -I experiments/datacite_residual/blackwell_check.py --blackwell DATA/S-NARWHAL-SOUNDPROD/blackwell2018.txt --ames-dir DATA/S-NARWHAL-CALLS --out experiments/datacite_residual/out/blackwell_check.json
+```
+
+Expect 657 records, 144 already seen, 513 residual, 111 candidates and 37 strict candidates (on 2026-12-26). For Eistla's own calls to Balder, expect a best match of 4 against a null 99th percentile of 9, and `codetection_shown: false` for every pair. The hand screen of the 37 records is a manual step, recorded in the result table.
