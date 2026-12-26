@@ -1,6 +1,6 @@
 """POST HOC after review (written after result.txt, robust.txt and the reviewer's report). Does not change the plan verdict.
 
-python3 -I experiments/caller-click-ascent/review_checks.py --data ~/whales-data --out experiments/caller-click-ascent/review_checks.txt
+python3 -I experiments/caller-click-ascent/review_checks.py --data "$D" --out experiments/caller-click-ascent/review_checks.txt
 
 R1 date-only bootstrap: resample the 5 held-out dates with replacement, keep every dive of a drawn date (two tags of one date
    stay together, so shared descents are never split). 2,000 resamples, seed 0. Plus a one-sided sign test over dates.

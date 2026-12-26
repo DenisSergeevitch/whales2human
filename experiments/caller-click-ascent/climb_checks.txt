@@ -1,0 +1,47 @@
+# POST HOC after the second review. Not in the plan. The frozen output stays in result.txt.
+P0 rows: development 18922, held out 8218
+P0 published comparison: rival 0.09839, gain +0.00110 (+0.00048 to +0.00157), 42 dives, 252 events, dates above 0: 5 of 5, coefficient -0.124; development leave-one-date-out gain +0.00012
+# P1 already climbing (30 s vertical speed below -0.35 m/s)
+P1 development: event rows climbing 73.4% of 564; other rows climbing 22.6% of 18358; steady climb before the plan's start A: median 58 s; event rows, median depth / maximum so far 0.828
+P1 held out: event rows climbing 77.8% of 252; other rows climbing 23.7% of 7966; steady climb before the plan's start A: median 58 s; event rows, median depth / maximum so far 0.838
+# P2 where the published held-out gain comes from (frozen fit)
+P2 rows climbing: 25.3% of the weight, 90.8% of the gain
+P2 frozen fit on rows not yet climbing: gain +0.00013 (-0.00060 to +0.00074), 42 dives, dates above 0: 2 of 5
+P2 frozen fit on rows already climbing: gain +0.00403 (+0.00232 to +0.00656), 42 dives, dates above 0: 5 of 5
+# P3 both models refitted on one kind of row
+P3 not yet climbing: rival 0.04500, gain +0.00001 (-0.00018 to +0.00015), 42 dives, 56 events, dates above 0: 2 of 5, coefficient -0.041; development leave-one-date-out gain -0.00002
+P3 already climbing: rival 0.21493, gain +0.00594 (+0.00181 to +0.00972), 42 dives, 196 events, dates above 0: 4 of 5, coefficient -0.202
+P3 rows at or above -0.2 m/s: rival 0.03869, gain -0.00001 (-0.00016 to +0.00011), 42 dives, 41 events, dates above 0: 2 of 5, coefficient -0.037
+P3 rows at or above -0.5 m/s: rival 0.05208, gain +0.00007 (-0.00019 to +0.00025), 42 dives, 74 events, dates above 0: 2 of 5, coefficient -0.052
+P3 rows at or above -0.7 m/s: rival 0.05923, gain +0.00017 (-0.00022 to +0.00047), 42 dives, 100 events, dates above 0: 2 of 5, coefficient -0.067
+# P4 outcome = beginning of the final rise
+P4 beginning of the final rise: rival 0.13106, gain -0.00005 (-0.00011 to +0.00002), 42 dives, 252 events, dates above 0: 2 of 5, coefficient +0.017; development leave-one-date-out gain -0.00012
+# P5 sw16_134a put back
+P5 listed depth against S06 depth: correlation 0.99988, slope 0.9831, intercept +0.87 m; median difference -8.46 m, median |residual| after the linear fit 0.97 m
+P5 offset with the smallest residual after a linear fit, -60 to +60 s in 1 s steps: +1 s (0.86 m)
+P5 frozen scorer with the tag: two-stage (date, dive) bootstrap 95% interval: -0.00002 to +0.00143
+P5 frozen scorer with the tag: VERDICT: NOT HELD (inconclusive)
+P5 with the tag: rival 0.09827, gain +0.00091 (-0.00002 to +0.00143), 45 dives, 270 events, dates above 0: 5 of 6, coefficient -0.124
+P5 the tag alone: gain -0.00176, 3 dives, 0 above 0
+P5 lower bound over bootstrap seeds 0 to 19: -0.00011 to +0.00007, below 0 for 15 of 20
+P5 lower bound with 200,000 resamples: -0.000013 with the tag, +0.000435 without it
+# P6 clock of sw15_091a
+P6 listed depth against S06 depth after 6,500 s: median |difference| 0.13 m on the record's own seconds, 7.07 m with 11.23 s taken off. The listed depths were read from the faulty record, so they cannot show the fault
+P6 091a repaired: rival 0.09785, gain +0.00115 (+0.00049 to +0.00162), 42 dives, 252 events, dates above 0: 5 of 5, coefficient -0.124; development leave-one-date-out gain +0.00012
+P6 091a repaired and 078c shifted by 9 s: rival 0.09784, gain +0.00117 (+0.00050 to +0.00165), 42 dives, 252 events, dates above 0: 5 of 5, coefficient -0.126; development leave-one-date-out gain +0.00013
+P6 091a repaired and 078c shifted by 11.23 s: rival 0.09782, gain +0.00120 (+0.00051 to +0.00170), 42 dives, 252 events, dates above 0: 5 of 5, coefficient -0.130; development leave-one-date-out gain +0.00015
+P6 091a repaired and 078c shifted by 17 s: rival 0.09782, gain +0.00122 (+0.00052 to +0.00173), 42 dives, 252 events, dates above 0: 5 of 5, coefficient -0.132; development leave-one-date-out gain +0.00016
+# P7 movement rivals that can bend (091a repaired)
+P7 linear, 7 features: rival 0.09785, gain +0.00115 (+0.00049 to +0.00162), 42 dives, 252 events, dates above 0: 5 of 5, coefficient -0.124; development leave-one-date-out gain +0.00012
+P7 hinges, 7 features: rival 0.07716, gain +0.00073 (+0.00018 to +0.00112), 42 dives, 252 events, dates above 0: 4 of 5, coefficient -0.106; development leave-one-date-out gain +0.00002
+P7 linear, 7 + robust.py's 5: rival 0.09056, gain +0.00079 (+0.00028 to +0.00116), 42 dives, 252 events, dates above 0: 5 of 5, coefficient -0.098; development leave-one-date-out gain +0.00001
+P7 hinges, 7 + 5: rival 0.07128, gain +0.00045 (+0.00005 to +0.00074), 42 dives, 252 events, dates above 0: 3 of 5, coefficient -0.080; development leave-one-date-out gain -0.00009
+P7 hinges, 7 + 5 + speed and pitch of the last 5 s: rival 0.06944, gain +0.00040 (+0.00004 to +0.00066), 42 dives, 252 events, dates above 0: 3 of 5, coefficient -0.075; development leave-one-date-out gain -0.00009
+# P8 combined
+P8 091a repaired, sw16_134a put back: rival 0.09776, gain +0.00096 (-0.00002 to +0.00149), 45 dives, 270 events, dates above 0: 5 of 6, coefficient -0.124; development leave-one-date-out gain +0.00012
+P8 091a repaired, not yet climbing: rival 0.04347, gain +0.00002 (-0.00018 to +0.00016), 42 dives, 54 events, dates above 0: 2 of 5, coefficient -0.041; development leave-one-date-out gain -0.00002
+P8 091a repaired, sw16_134a put back, not yet climbing: rival 0.04497, gain +0.00002 (-0.00016 to +0.00015), 45 dives, 62 events, dates above 0: 3 of 6, coefficient -0.041; development leave-one-date-out gain -0.00002
+P8 091a repaired, sw16_134a put back, already climbing: rival 0.21629, gain +0.00509 (-0.00066 to +0.00884), 45 dives, 208 events, dates above 0: 4 of 6, coefficient -0.202
+P8 091a repaired, sw16_134a put back, hinges on 7 features: rival 0.07713, gain +0.00057 (-0.00020 to +0.00101), 45 dives, 270 events, dates above 0: 4 of 6, coefficient -0.106; development leave-one-date-out gain +0.00002
+P8 091a repaired, not yet climbing, hinges on 7 features: rival 0.03647, gain +0.00003 (-0.00013 to +0.00013), 42 dives, 54 events, dates above 0: 2 of 5, coefficient -0.042
+P8 091a repaired, already climbing, hinges on 7 features: rival 0.17574, gain +0.00396 (+0.00082 to +0.00661), 42 dives, 198 events, dates above 0: 4 of 5, coefficient -0.165

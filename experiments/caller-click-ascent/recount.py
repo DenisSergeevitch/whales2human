@@ -1,9 +1,10 @@
 """Independent recount of caller-click-ascent (separately written: no import of common.py or score.py).
 Reads clall.txt with the csv module, the S06 prh files through tools/s06.py and the pitch repair (the same inputs the
 scorer reads), finds dives, builds the risk set, fits ridge logistic models by Newton steps and recomputes the cue
-choice, the held-out gain, the per-date signs, the two-stage bootstrap and the verdict.
+choice, the held-out gain, the per-date signs, the two-stage bootstrap and the verdict. The last lines, added after the
+two reviews, recount the per-date gains, the split by climbing and the run with sw16_134a put back.
 
-python3 -I experiments/caller-click-ascent/recount.py --data ~/whales-data --out experiments/caller-click-ascent/recount.txt
+python3 -I experiments/caller-click-ascent/recount.py --data "$D" --out experiments/caller-click-ascent/recount.txt
 """
 import argparse
 import csv
@@ -20,6 +21,7 @@ from frame import put_right  # noqa: E402
 DEV = {"sw14_106", "sw14_114", "sw14_119", "sw15_061", "sw15_078", "sw15_085", "sw15_090"}
 HELD = {"sw15_091", "sw15_097", "sw15_100", "sw16_103", "sw16_133"}
 SKIP = {"sw16_115b", "sw16_134a"}
+LISTED = {"sw16_134a": "sw16_134ad"}  # name in clall.txt where it differs
 
 
 def per_second(x, fs):
@@ -60,10 +62,10 @@ def feats(z, th, cl, t, s):
     return [z[t], vz, m, hs, np.log1p(t - s), mx, z[t] / mx], [sil, pc, np.log1p(len(w))]
 
 
-def build(data):
+def build(data, only=None):
     tags = sorted(p.name[:9] for p in (Path(data) / "S06").glob("sw*prh*.mat"))
-    tags = [t for t in tags if t[:8] in DEV | HELD and t not in SKIP]
-    cls = clicks(data, set(tags))
+    tags = only or [t for t in tags if t[:8] in DEV | HELD and t not in SKIP]
+    cls = clicks(data, {LISTED.get(t, t) for t in tags})
     R = []
     for tag in tags:
         f = sorted((Path(data) / "S06").glob(f"{tag}prh*.mat"))[0]
@@ -76,7 +78,7 @@ def build(data):
         th = per_second(np.asarray(m["pitch"], float).ravel(), fs)
         if tag in s06.END:
             z[int(s06.END[tag]):] = np.nan
-        cl = cls[tag]
+        cl = cls[LISTED.get(tag, tag)]
         below = np.where(np.isfinite(z), z > 10, False)
         i = 1
         while i < len(z):
@@ -187,6 +189,29 @@ def main():
              + f"; dives helped {sum(g[d] > 0 for d in dv)} of {len(dv)}")
     single = [d for d in dv if d[:8] not in ("sw15_091", "sw15_100")]
     L.append(f"post hoc after review: single-tag dates gain {np.mean([g[d] for d in single]):+.5f} over {len(single)} dives")
+    # POST HOC after the second review: rows already climbing (30 s vertical speed below -0.35 m/s) and sw16_134a put back
+    climbing = lambda r: r[3][1] < -0.35  # noqa: E731
+    for name, rs in (("development", dev), ("held out", held)):
+        ev = [climbing(r) for r in rs if r[2]]
+        L.append(f"post hoc after second review: {name} event rows already climbing {sum(ev)} of {len(ev)}")
+
+    def summary(tr, te, seed=12345):
+        h = gain(tr, te, 1, float(np.nanmedian([r[4][1] for r in tr])))
+        days = sorted({d[:8] for d in h})
+        group = {x: np.array([h[d] for d in sorted(h) if d[:8] == x]) for x in days}
+        rr = np.random.default_rng(seed)
+        b = []
+        for _ in range(2000):
+            b.append(np.concatenate([rr.choice(group[days[i]], len(group[days[i]])) for i in rr.integers(0, len(days), len(days))]).mean())
+        lo_, hi_ = np.percentile(b, [2.5, 97.5])
+        return f"{np.mean(list(h.values())):+.5f} ({lo_:+.5f} to {hi_:+.5f}, seed {seed}) over {len(h)} dives", lo_
+    L.append("post hoc after second review: refitted on rows not yet climbing, gain "
+             + summary([r for r in dev if not climbing(r)], [r for r in held if not climbing(r)])[0])
+    L.append("post hoc after second review: refitted on rows already climbing, gain "
+             + summary([r for r in dev if climbing(r)], [r for r in held if climbing(r)])[0])
+    extra = build(Path(a.data).expanduser(), only=["sw16_134a"])
+    text, lo6 = summary(dev, held + extra)
+    L.append(f"post hoc after second review: sw16_134a put back, gain {text}; bootstrap criterion met: {bool(lo6 > 0)}")
     Path(a.out).write_text("\n".join(L) + "\n")
     print("\n".join(L))
 

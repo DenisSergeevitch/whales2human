@@ -5,7 +5,7 @@ clall lists at each click equal the S06 depth at the same second (clock check),
 how many clicks find no S06 partner, and how many deep dives each tag has, with
 and without regular clicks. No outcome (time of ascent) is computed here.
 
-python3 -I experiments/caller-click-ascent/clock_check.py --data ~/whales-data --out experiments/caller-click-ascent/clock_check.txt
+python3 -I experiments/caller-click-ascent/clock_check.py --data "$D" --out experiments/caller-click-ascent/clock_check.txt
 """
 import argparse
 import sys

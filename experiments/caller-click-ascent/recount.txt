@@ -7,3 +7,8 @@ held-out gain +0.00110 over 42 dives; positive dates 5/5; two-stage bootstrap 2.
 recount verdict: HELD
 post hoc after review: sw15_091 +0.00139; sw15_097 +0.00028; sw15_100 +0.00135; sw16_103 +0.00155; sw16_133 +0.00036; dives helped 34 of 42
 post hoc after review: single-tag dates gain +0.00073 over 18 dives
+post hoc after second review: development event rows already climbing 414 of 564
+post hoc after second review: held out event rows already climbing 196 of 252
+post hoc after second review: refitted on rows not yet climbing, gain +0.00001 (-0.00018 to +0.00015, seed 12345) over 42 dives
+post hoc after second review: refitted on rows already climbing, gain +0.00594 (+0.00168 to +0.00965, seed 12345) over 42 dives
+post hoc after second review: sw16_134a put back, gain +0.00091 (+0.00002 to +0.00144, seed 12345) over 45 dives; bootstrap criterion met: True

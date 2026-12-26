@@ -1,7 +1,7 @@
 """POST HOC attempts to break the held-out result of score.py (written after result.txt was committed).
 Nothing here changes the verdict of plan.md; each line is a sensitivity or a null.
 
-python3 -I experiments/caller-click-ascent/robust.py --data ~/whales-data --out experiments/caller-click-ascent/robust.txt
+python3 -I experiments/caller-click-ascent/robust.py --data "$D" --out experiments/caller-click-ascent/robust.txt
 
 S1 richer movement rival: + vertical speed over 10, 60 and 180 s, SD of depth over 60 s, pitch change (mean of last 10 s
    minus mean of the 20 s before), the T-1420 kinematic set adapted to continuous depth.
