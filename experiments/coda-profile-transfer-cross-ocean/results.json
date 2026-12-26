@@ -12,6 +12,135 @@
     "perm_seed": 52053
   },
   "plan_commit": "08470d1c83a8d2dd23d261c25d8b85e95ea35b99",
+  "posthoc": {
+    "added_after_scoring": true,
+    "circularity_random_centroids": {
+      "datasets": {
+        "S01_ALL": {
+          "real_codas": {
+            "mae_count_only_mean": 0.10946156650406363,
+            "mae_exact_mean": 0.049295241949190834,
+            "mode": "real_codas",
+            "n_p_null_eq_0005": 20,
+            "n_pass_5pct_and_p005": 20,
+            "p_null_max": 0.005,
+            "pct_reduction_vs_count_max": 62.019495648777074,
+            "pct_reduction_vs_count_mean": 54.90420440182532,
+            "pct_reduction_vs_count_min": 47.694802455629734,
+            "pct_reduction_vs_zero_mean": 69.02735038558117,
+            "perm_draws": 199,
+            "seed": 52060,
+            "trials": 20
+          },
+          "typeless_shuffled_icis": {
+            "mae_count_only_mean": 0.18458657021991295,
+            "mae_exact_mean": 0.09846518437867036,
+            "mode": "typeless_shuffled_icis",
+            "n_p_null_eq_0005": 20,
+            "n_pass_5pct_and_p005": 20,
+            "p_null_max": 0.005,
+            "pct_reduction_vs_count_max": 53.089643128975446,
+            "pct_reduction_vs_count_mean": 46.50514992999993,
+            "pct_reduction_vs_count_min": 39.63487348033564,
+            "pct_reduction_vs_zero_mean": 54.744071328050666,
+            "perm_draws": 199,
+            "seed": 52062,
+            "trials": 20
+          }
+        },
+        "S782M_CLEAN_CONF80": {
+          "real_codas": {
+            "mae_count_only_mean": 0.18486037114002007,
+            "mae_exact_mean": 0.07098586965805509,
+            "mode": "real_codas",
+            "n_p_null_eq_0005": 20,
+            "n_pass_5pct_and_p005": 20,
+            "p_null_max": 0.005,
+            "pct_reduction_vs_count_max": 67.03796499635685,
+            "pct_reduction_vs_count_mean": 61.29804543426909,
+            "pct_reduction_vs_count_min": 52.533046729063415,
+            "pct_reduction_vs_zero_mean": 80.25703420082542,
+            "perm_draws": 199,
+            "seed": 52060,
+            "trials": 20
+          },
+          "typeless_shuffled_icis": {
+            "mae_count_only_mean": 0.36733335933792266,
+            "mae_exact_mean": 0.1349009993874603,
+            "mode": "typeless_shuffled_icis",
+            "n_p_null_eq_0005": 20,
+            "n_pass_5pct_and_p005": 20,
+            "p_null_max": 0.005,
+            "pct_reduction_vs_count_max": 68.22635149516607,
+            "pct_reduction_vs_count_mean": 63.190954579829075,
+            "pct_reduction_vs_count_min": 51.03477865254524,
+            "pct_reduction_vs_zero_mean": 73.60601755042953,
+            "perm_draws": 199,
+            "seed": 52062,
+            "trials": 20
+          }
+        }
+      },
+      "feature_space": "relative_ici_euclidean",
+      "perm_draws": 199,
+      "trials": 20
+    },
+    "day_shuffle_exploratory": {
+      "datasets": {
+        "S01_ALL": {
+          "diff_true_minus_shuffled_mean": 0.02097128346704033,
+          "draws": 200,
+          "n_shuffled_ge_true": 0,
+          "p_day_variation": 0.004975124378109453,
+          "seed": 52061,
+          "shuffled_days_mae_exact_max": 0.0457116770675009,
+          "shuffled_days_mae_exact_mean": 0.03996466473235317,
+          "shuffled_days_mae_exact_min": 0.03408563845581536,
+          "true_days_mae_exact": 0.0609359481993935
+        },
+        "S782M_CLEAN_CONF80": {
+          "diff_true_minus_shuffled_mean": 0.014904593152841233,
+          "draws": 200,
+          "n_shuffled_ge_true": 0,
+          "p_day_variation": 0.004975124378109453,
+          "seed": 52061,
+          "shuffled_days_mae_exact_max": 0.07691982138750388,
+          "shuffled_days_mae_exact_mean": 0.06810434031623107,
+          "shuffled_days_mae_exact_min": 0.05947013553996476,
+          "true_days_mae_exact": 0.0830089334690723
+        }
+      },
+      "draws": 200,
+      "seed": 52061
+    },
+    "ec1_donor_size_subsampling": {
+      "draws": 300,
+      "ec1_cells_with_small_ec2_donors_2to6_codas_2to3_days": 189,
+      "ec1_target_cells": 256,
+      "full_ec1_lodo_on_same_targets": {
+        "mae_count_only": 0.09640896865509221,
+        "mae_exact": 0.07595422288710627,
+        "mae_zero": 0.08358980156266473,
+        "pct_reduction_vs_count": 21.216642033754972,
+        "pct_reduction_vs_zero": 9.134581650889912
+      },
+      "seed": 52063,
+      "subsampled_ec1_matched_to_ec2": {
+        "mae_count_only_mean": 0.0990929170087981,
+        "mae_exact_mean": 0.0898614195508447,
+        "mae_zero_mean": 0.08336000966396954,
+        "n_pass_5pct_both": 27,
+        "n_pass_5pct_vs_count": 216,
+        "n_pass_5pct_vs_zero": 27,
+        "pass_rate_5pct_both_pct": 9.0,
+        "pct_reduction_vs_count_mean": 9.038246755770109,
+        "pct_reduction_vs_zero_mean": -7.82372931659301
+      }
+    },
+    "interpretation_reason": "Frozen pre-registered rule met numerically (overall_verdict=SUPPORTED), but post-hoc random-centroid and typeless-coda circularity controls show the test cannot fail.",
+    "interpretation_verdict": "CANNOT_TELL",
+    "label": "added after scoring"
+  },
   "subsets": {
     "S01_ALL": {
       "criteria": {

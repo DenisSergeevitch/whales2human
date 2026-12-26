@@ -29,6 +29,15 @@ MIN_DATES = 10
 MIN_REL_REDUCTION_PCT = 5.0
 MAX_P_NULL = 0.05
 
+# Post-hoc control suite constants (added after scoring)
+POSTHOC_CIRC_TRIALS = 20
+POSTHOC_CIRC_REAL_SEED = 52060
+POSTHOC_CIRC_TYPELESS_SEED = 52062
+POSTHOC_DAY_SHUFFLE_DRAWS = 200
+POSTHOC_DAY_SHUFFLE_SEED = 52061
+POSTHOC_EC1_SUBSAMPLE_DRAWS = 300
+POSTHOC_EC1_SUBSAMPLE_SEED = 52063
+
 
 def verify_sha256(path: Path, expected: str, label: str) -> None:
     digest = sha256(path.read_bytes()).hexdigest()
@@ -527,6 +536,359 @@ def run_subset(
     }
 
 
+def load_s782m_with_gaps(
+    path: Path, conf80: bool
+) -> list[tuple[str, str, str, int, float, tuple[float, ...]]]:
+    verify_sha256(path, SHA_S782M, "S782M")
+    seen: set[tuple[str, str, str, int, tuple[float, ...]]] = set()
+    records: list[tuple[str, str, str, int, float, tuple[float, ...]]] = []
+
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        for row in csv.DictReader(f):
+            if row.get("codacontam", "").strip() != "clean":
+                continue
+            try:
+                codamax = float(row["codamax"])
+            except (ValueError, TypeError, KeyError):
+                continue
+            if conf80 and (not isfinite(codamax) or codamax < 0.80):
+                continue
+            iso_date = parse_s782m_date(row)
+            if iso_date is None:
+                continue
+            loc = row.get("loc", "").strip()
+            form = row.get("codatype", "").strip()
+            if loc not in {"BAL", "HEL"} or form in MISSING:
+                continue
+            try:
+                n = int(row["nclicks"])
+            except (ValueError, TypeError, KeyError):
+                continue
+            if not 3 <= n <= 10:
+                continue
+            try:
+                gaps = tuple(float(row[f"ICI{i}"]) for i in range(1, n))
+            except (ValueError, KeyError):
+                continue
+            if len(gaps) != n - 1 or any((not isfinite(v)) or v <= 0.0 for v in gaps):
+                continue
+            dedup_key = (iso_date, loc, form, n, gaps)
+            if dedup_key in seen:
+                continue
+            seen.add(dedup_key)
+            records.append((iso_date, loc, form, n, log_ici_slope(gaps), gaps))
+
+    records.sort()
+    return records
+
+
+def load_s01_with_gaps(
+    path: Path,
+) -> list[tuple[str, str, str, int, float, tuple[float, ...]]]:
+    verify_sha256(path, SHA_S01, "S01")
+    seen: set[tuple[str, str, str, int, tuple[float, ...]]] = set()
+    records: list[tuple[str, str, str, int, float, tuple[float, ...]]] = []
+
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        for row in csv.DictReader(f):
+            iso_date = parse_s01_date(row.get("Date", ""))
+            if iso_date is None:
+                continue
+            clan = row.get("Clan", "").strip()
+            form = row.get("CodaType", "").strip()
+            if clan not in {"EC1", "EC2"} or form in MISSING:
+                continue
+            if form.upper().endswith("-NOISE"):
+                continue
+            try:
+                n = int(row["nClicks"])
+            except (ValueError, TypeError, KeyError):
+                continue
+            if not 3 <= n <= 10:
+                continue
+            try:
+                gaps = tuple(float(row[f"ICI{i}"]) for i in range(1, n))
+            except (ValueError, KeyError):
+                continue
+            if len(gaps) != n - 1 or any((not isfinite(v)) or v <= 0.0 for v in gaps):
+                continue
+            dedup_key = (iso_date, clan, form, n, gaps)
+            if dedup_key in seen:
+                continue
+            seen.add(dedup_key)
+            records.append((iso_date, clan, form, n, log_ici_slope(gaps), gaps))
+
+    records.sort()
+    return records
+
+
+def run_perm_p_null(
+    records: list[tuple[str, str, str, int, float]],
+    obs_gain_vs_count: float,
+    cross_group: bool = False,
+) -> float:
+    """Exact 199-draw within-(date, nclicks) form-label permutation p_null."""
+    strata: dict[tuple[str, int], list[tuple[str, str, str, int, float]]] = defaultdict(list)
+    for rec in records:
+        strata[(rec[0], rec[3])].append(rec)
+    strata_keys = sorted(strata)
+
+    rng_perm = Random(PERM_SEED)
+    exceed_count = 0
+    for _ in range(PERM_DRAWS):
+        perm_records: list[tuple[str, str, str, int, float]] = []
+        for sk in strata_keys:
+            rows_s = strata[sk]
+            forms = [r[2] for r in rows_s]
+            rng_perm.shuffle(forms)
+            for (d, g, _, n, b), new_f in zip(rows_s, forms):
+                perm_records.append((d, g, new_f, n, b))
+        p_cells = aggregate_cells(perm_records)
+        p_scored = score_cells_fast(p_cells, cross_group=cross_group)
+        _, p_ov = equal_date_losses(p_scored)
+        if p_ov[0] is not None and p_ov[1] is not None:
+            if (p_ov[1] - p_ov[0]) >= obs_gain_vs_count:
+                exceed_count += 1
+    return (1 + exceed_count) / (PERM_DRAWS + 1)
+
+
+def run_circularity_control(
+    records_with_gaps: list[tuple[str, str, str, int, float, tuple[float, ...]]],
+    mode: str,
+    seed: int,
+) -> dict[str, Any]:
+    """Post-hoc random-centroid circularity control (real or typeless shuffled-ICI codas)."""
+    by_n: dict[int, list[tuple[str, str, int, float, tuple[float, ...]]]] = defaultdict(list)
+    forms_by_n: dict[int, set[str]] = defaultdict(set)
+    for d, g, form, n, b, gaps in records_with_gaps:
+        by_n[n].append((d, g, n, b, gaps))
+        forms_by_n[n].add(form)
+
+    rng = Random(seed)
+    pct_vs_count_list: list[float] = []
+    pct_vs_zero_list: list[float] = []
+    mae_exact_list: list[float] = []
+    mae_count_list: list[float] = []
+    p_null_list: list[float] = []
+    n_pass_5pct_and_p005 = 0
+
+    for _ in range(POSTHOC_CIRC_TRIALS):
+        synth_recs: list[tuple[str, str, str, int, float]] = []
+        for n in sorted(by_n):
+            items = by_n[n]
+            k_forms = min(len(forms_by_n[n]), len(items))
+            if mode == "real_codas":
+                cur_gaps = [it[4] for it in items]
+                cur_bs = [it[3] for it in items]
+            elif mode == "typeless_shuffled_icis":
+                cols = [[it[4][j] for it in items] for j in range(n - 1)]
+                for col in cols:
+                    rng.shuffle(col)
+                cur_gaps = [tuple(cols[j][i] for j in range(n - 1)) for i in range(len(items))]
+                cur_bs = [log_ici_slope(g) for g in cur_gaps]
+            else:
+                raise ValueError(f"Unknown circularity mode: {mode}")
+
+            vecs = [tuple(v / sum(g) for v in g) for g in cur_gaps]
+            cent_idxs = rng.sample(range(len(items)), k_forms)
+            cents = [vecs[i] for i in cent_idxs]
+            for (d, grp, nn, _, _), vec, bval in zip(items, vecs, cur_bs):
+                best_c = min(
+                    range(k_forms),
+                    key=lambda ci: sum((vec[j] - cents[ci][j]) ** 2 for j in range(n - 1)),
+                )
+                synth_recs.append((d, grp, f"R{nn}_{best_c}", nn, bval))
+
+        synth_recs.sort()
+        cells = aggregate_cells(synth_recs)
+        scored = score_cells_fast(cells, cross_group=False)
+        _, ov = equal_date_losses(scored)
+        mae_e, mae_c, mae_z = ov
+        assert mae_e is not None and mae_c is not None and mae_z is not None
+        gain_c = mae_c - mae_e
+        pct_c = 100.0 * gain_c / mae_c
+        pct_z = 100.0 * (mae_z - mae_e) / mae_z
+        p_null = run_perm_p_null(synth_recs, gain_c, cross_group=False)
+
+        mae_exact_list.append(mae_e)
+        mae_count_list.append(mae_c)
+        pct_vs_count_list.append(pct_c)
+        pct_vs_zero_list.append(pct_z)
+        p_null_list.append(p_null)
+        if pct_c >= MIN_REL_REDUCTION_PCT and pct_z >= MIN_REL_REDUCTION_PCT and p_null <= MAX_P_NULL:
+            n_pass_5pct_and_p005 += 1
+
+    return {
+        "mode": mode,
+        "seed": seed,
+        "trials": POSTHOC_CIRC_TRIALS,
+        "perm_draws": PERM_DRAWS,
+        "mae_exact_mean": mean(mae_exact_list),
+        "mae_count_only_mean": mean(mae_count_list),
+        "pct_reduction_vs_count_mean": mean(pct_vs_count_list),
+        "pct_reduction_vs_count_min": min(pct_vs_count_list),
+        "pct_reduction_vs_count_max": max(pct_vs_count_list),
+        "pct_reduction_vs_zero_mean": mean(pct_vs_zero_list),
+        "p_null_max": max(p_null_list),
+        "n_p_null_eq_0005": sum(abs(p - 0.005) < 1e-12 for p in p_null_list),
+        "n_pass_5pct_and_p005": n_pass_5pct_and_p005,
+    }
+
+
+def run_day_shuffle_control(
+    records: list[tuple[str, str, str, int, float]],
+    seed: int,
+) -> dict[str, Any]:
+    """Post-hoc day-shuffle exploratory control (deal codas of each form anew over its days)."""
+    true_cells = aggregate_cells(records)
+    _, true_ov = equal_date_losses(score_cells_fast(true_cells, cross_group=False))
+    true_mae = true_ov[0]
+    assert true_mae is not None
+
+    by_fn: dict[tuple[str, int], list[tuple[str, str, float]]] = defaultdict(list)
+    for d, g, form, n, b in records:
+        by_fn[(form, n)].append((d, g, b))
+    fn_keys = sorted(by_fn)
+
+    rng = Random(seed)
+    shuf_maes: list[float] = []
+    n_ge = 0
+    for _ in range(POSTHOC_DAY_SHUFFLE_DRAWS):
+        shuf_recs: list[tuple[str, str, str, int, float]] = []
+        for f, n in fn_keys:
+            items = by_fn[(f, n)]
+            bs = [x[2] for x in items]
+            rng.shuffle(bs)
+            for (d, g, _), nb in zip(items, bs):
+                shuf_recs.append((d, g, f, n, nb))
+        c = aggregate_cells(shuf_recs)
+        _, ov = equal_date_losses(score_cells_fast(c, cross_group=False))
+        assert ov[0] is not None
+        shuf_maes.append(ov[0])
+        if ov[0] >= true_mae:
+            n_ge += 1
+
+    shuf_mean = mean(shuf_maes)
+    return {
+        "draws": POSTHOC_DAY_SHUFFLE_DRAWS,
+        "seed": seed,
+        "true_days_mae_exact": true_mae,
+        "shuffled_days_mae_exact_mean": shuf_mean,
+        "shuffled_days_mae_exact_min": min(shuf_maes),
+        "shuffled_days_mae_exact_max": max(shuf_maes),
+        "diff_true_minus_shuffled_mean": true_mae - shuf_mean,
+        "n_shuffled_ge_true": n_ge,
+        "p_day_variation": (1 + n_ge) / (POSTHOC_DAY_SHUFFLE_DRAWS + 1),
+    }
+
+
+def run_ec1_donor_subsample_control(
+    rec_s01: list[tuple[str, str, str, int, float]],
+    seed: int,
+) -> dict[str, Any]:
+    """Post-hoc EC1 donor-size subsampling control matching EC2's small donor counts."""
+    cells = aggregate_cells(rec_s01)
+    x_scored = score_cells_fast(cells, cross_group=True)
+    ec1_targets = [r[0] for r in x_scored if r[0][1] == "EC1"]
+    ec1_target_set = set(ec1_targets)
+
+    by_cell: dict[tuple[str, str, str, int], list[float]] = defaultdict(list)
+    for d, g, form, n, b in rec_s01:
+        by_cell[(d, g, form, n)].append(b)
+
+    ec2_by_fn_date: dict[tuple[str, int], dict[str, int]] = defaultdict(dict)
+    ec1_by_fn: dict[tuple[str, int], list[tuple[str, list[float]]]] = defaultdict(list)
+    for (d, g, form, n), bs in sorted(by_cell.items()):
+        if g == "EC2":
+            ec2_by_fn_date[(form, n)][d] = len(bs)
+        elif g == "EC1":
+            ec1_by_fn[(form, n)].append((d, bs))
+
+    small_ec2_cells = 0
+    for d, _, form, n in ec1_targets:
+        donors = {dd: cnt for dd, cnt in ec2_by_fn_date[(form, n)].items() if dd != d}
+        if 2 <= len(donors) <= 3 and 2 <= sum(donors.values()) <= 6:
+            small_ec2_cells += 1
+
+    # Full within-EC1 LODO on the exact same 256 EC1 target cells
+    ec1_only_cells = {k: v for k, v in cells.items() if k[1] == "EC1"}
+    sc_full = [r for r in score_cells_fast(ec1_only_cells, cross_group=False) if r[0] in ec1_target_set]
+    _, ov_full = equal_date_losses(sc_full)
+    assert ov_full[0] is not None and ov_full[1] is not None and ov_full[2] is not None
+
+    ec2_fn_sizes = {
+        fn: [cnt for _, cnt in sorted(dmap.items())]
+        for fn, dmap in sorted(ec2_by_fn_date.items())
+    }
+
+    rng = Random(seed)
+    mae_e_list: list[float] = []
+    mae_c_list: list[float] = []
+    mae_z_list: list[float] = []
+    pct_c_list: list[float] = []
+    pct_z_list: list[float] = []
+    n_pass_c = 0
+    n_pass_z = 0
+    n_pass_both = 0
+
+    for _ in range(POSTHOC_EC1_SUBSAMPLE_DRAWS):
+        donor_cells: dict[tuple[str, str, str, int], float] = {}
+        for fn, req_sizes in sorted(ec2_fn_sizes.items()):
+            avail = ec1_by_fn[fn]
+            k_days = min(len(req_sizes), len(avail))
+            if k_days < MIN_DONOR_DATES:
+                continue
+            chosen = rng.sample(avail, k_days)
+            for (dd, bs), m in zip(chosen, req_sizes[:k_days]):
+                samp = rng.sample(bs, min(m, len(bs)))
+                donor_cells[(dd, "EC1_SUB_DONOR", fn[0], fn[1])] = median(samp)
+
+        combined = dict(donor_cells)
+        for k in ec1_targets:
+            combined[k] = cells[k]
+        sc = [r for r in score_cells_fast(combined, cross_group=True) if r[0][1] == "EC1"]
+        _, ov = equal_date_losses(sc)
+        assert ov[0] is not None and ov[1] is not None and ov[2] is not None
+        pc = 100.0 * (ov[1] - ov[0]) / ov[1]
+        pz = 100.0 * (ov[2] - ov[0]) / ov[2]
+        mae_e_list.append(ov[0])
+        mae_c_list.append(ov[1])
+        mae_z_list.append(ov[2])
+        pct_c_list.append(pc)
+        pct_z_list.append(pz)
+        if pc >= MIN_REL_REDUCTION_PCT:
+            n_pass_c += 1
+        if pz >= MIN_REL_REDUCTION_PCT:
+            n_pass_z += 1
+        if pc >= MIN_REL_REDUCTION_PCT and pz >= MIN_REL_REDUCTION_PCT:
+            n_pass_both += 1
+
+    return {
+        "draws": POSTHOC_EC1_SUBSAMPLE_DRAWS,
+        "seed": seed,
+        "ec1_target_cells": len(ec1_targets),
+        "ec1_cells_with_small_ec2_donors_2to6_codas_2to3_days": small_ec2_cells,
+        "full_ec1_lodo_on_same_targets": {
+            "mae_exact": ov_full[0],
+            "mae_count_only": ov_full[1],
+            "mae_zero": ov_full[2],
+            "pct_reduction_vs_count": 100.0 * (ov_full[1] - ov_full[0]) / ov_full[1],
+            "pct_reduction_vs_zero": 100.0 * (ov_full[2] - ov_full[0]) / ov_full[2],
+        },
+        "subsampled_ec1_matched_to_ec2": {
+            "mae_exact_mean": mean(mae_e_list),
+            "mae_count_only_mean": mean(mae_c_list),
+            "mae_zero_mean": mean(mae_z_list),
+            "pct_reduction_vs_count_mean": mean(pct_c_list),
+            "pct_reduction_vs_zero_mean": mean(pct_z_list),
+            "n_pass_5pct_vs_count": n_pass_c,
+            "n_pass_5pct_vs_zero": n_pass_z,
+            "n_pass_5pct_both": n_pass_both,
+            "pass_rate_5pct_both_pct": 100.0 * n_pass_both / POSTHOC_EC1_SUBSAMPLE_DRAWS,
+        },
+    }
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description="Score cross-ocean T-2018 coda profile transfer.")
     ap.add_argument("--s782m", required=True, type=Path, help="Path to S782M CSV")
@@ -552,6 +914,58 @@ def main() -> None:
     )
     overall_verdict = "SUPPORTED" if primary_pass else "FAILED_NULL"
 
+    # Post-hoc control suite (added after scoring; does not alter frozen primary numbers)
+    gaps_s782m_conf80 = load_s782m_with_gaps(args.s782m, conf80=True)
+    gaps_s01 = load_s01_with_gaps(args.s01)
+
+    posthoc = {
+        "added_after_scoring": True,
+        "label": "added after scoring",
+        "interpretation_verdict": "CANNOT_TELL",
+        "interpretation_reason": (
+            "Frozen pre-registered rule met numerically (overall_verdict=SUPPORTED), "
+            "but post-hoc random-centroid and typeless-coda circularity controls show the test cannot fail."
+        ),
+        "circularity_random_centroids": {
+            "trials": POSTHOC_CIRC_TRIALS,
+            "perm_draws": PERM_DRAWS,
+            "feature_space": "relative_ici_euclidean",
+            "datasets": {
+                "S782M_CLEAN_CONF80": {
+                    "real_codas": run_circularity_control(
+                        gaps_s782m_conf80, "real_codas", POSTHOC_CIRC_REAL_SEED
+                    ),
+                    "typeless_shuffled_icis": run_circularity_control(
+                        gaps_s782m_conf80, "typeless_shuffled_icis", POSTHOC_CIRC_TYPELESS_SEED
+                    ),
+                },
+                "S01_ALL": {
+                    "real_codas": run_circularity_control(
+                        gaps_s01, "real_codas", POSTHOC_CIRC_REAL_SEED
+                    ),
+                    "typeless_shuffled_icis": run_circularity_control(
+                        gaps_s01, "typeless_shuffled_icis", POSTHOC_CIRC_TYPELESS_SEED
+                    ),
+                },
+            },
+        },
+        "day_shuffle_exploratory": {
+            "draws": POSTHOC_DAY_SHUFFLE_DRAWS,
+            "seed": POSTHOC_DAY_SHUFFLE_SEED,
+            "datasets": {
+                "S782M_CLEAN_CONF80": run_day_shuffle_control(
+                    rec_s782m_conf80, POSTHOC_DAY_SHUFFLE_SEED
+                ),
+                "S01_ALL": run_day_shuffle_control(
+                    rec_s01, POSTHOC_DAY_SHUFFLE_SEED
+                ),
+            },
+        },
+        "ec1_donor_size_subsampling": run_ec1_donor_subsample_control(
+            rec_s01, POSTHOC_EC1_SUBSAMPLE_SEED
+        ),
+    }
+
     payload = {
         "plan_commit": "08470d1c83a8d2dd23d261c25d8b85e95ea35b99",
         "inputs": {
@@ -567,11 +981,12 @@ def main() -> None:
         },
         "overall_verdict": overall_verdict,
         "subsets": subsets,
+        "posthoc": posthoc,
     }
 
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n", encoding="utf-8")
-    print(f"Wrote {args.out} | overall_verdict={overall_verdict}")
+    print(f"Wrote {args.out} | frozen_overall_verdict={overall_verdict} | posthoc_interpretation=CANNOT_TELL")
     for k, v in subsets.items():
         m = v["loss_mae_equal_date"]
         g = v["paired_gain"]
@@ -582,6 +997,27 @@ def main() -> None:
             f"pct_vs_count={g['pct_reduction_vs_count']:.1f}% pct_vs_zero={g['pct_reduction_vs_zero']:.1f}% "
             f"p_null={p:.4f}"
         )
+    print("  POSTHOC (added after scoring):")
+    for ds, modes in posthoc["circularity_random_centroids"]["datasets"].items():
+        for mname, mv in modes.items():
+            print(
+                f"    circularity[{ds}/{mname}]: pct_vs_count={mv['pct_reduction_vs_count_mean']:.1f}% "
+                f"[{mv['pct_reduction_vs_count_min']:.1f}%, {mv['pct_reduction_vs_count_max']:.1f}%] "
+                f"p_null=0.005 in {mv['n_p_null_eq_0005']}/{mv['trials']} "
+                f"pass_5pct_p005={mv['n_pass_5pct_and_p005']}/{mv['trials']}"
+            )
+    for ds, dv in posthoc["day_shuffle_exploratory"]["datasets"].items():
+        print(
+            f"    day_shuffle[{ds}]: true={dv['true_days_mae_exact']:.6f} "
+            f"shuf_mean={dv['shuffled_days_mae_exact_mean']:.6f} "
+            f"n_ge={dv['n_shuffled_ge_true']}/{dv['draws']} p={dv['p_day_variation']:.4f}"
+        )
+    ec = posthoc["ec1_donor_size_subsampling"]
+    sub = ec["subsampled_ec1_matched_to_ec2"]
+    print(
+        f"    ec1_donor_subsample: small_cells={ec['ec1_cells_with_small_ec2_donors_2to6_codas_2to3_days']}/{ec['ec1_target_cells']} "
+        f"pass_5pct_both={sub['n_pass_5pct_both']}/{ec['draws']} ({sub['pass_rate_5pct_both_pct']:.1f}%)"
+    )
 
 
 if __name__ == "__main__":
