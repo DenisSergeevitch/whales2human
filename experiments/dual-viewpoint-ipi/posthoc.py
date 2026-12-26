@@ -182,21 +182,26 @@ def main():
     lt374_min = [it for it in all_items if min(it["a"], it["b"]) < 3.74]
     lt374_max = [it for it in all_items if max(it["a"], it["b"]) < 3.74]
     lt374_hits = [it for it in lt374_min if it["abs_diff"] <= 0.15]
-    agree_hi = 0
+    agree_hi = agree_hi_q15 = two_low = 0
     for it in lt374_min:
         r = it["row"]
         hi = max(it["a"], it["b"])
-        vals = [float(r[k]) for k in ("d1_ipi_ms", "d2_ipi_ms", "e1_ipi_ms", "e2_ipi_ms") if r[k]]
-        if sum(1 for v in vals if abs(v - hi) <= 0.15) >= 2:
+        pairs = [(float(r[f"{k}_ipi_ms"]), float(r[f"{k}_q"] or 0)) for k in ("d1", "d2", "e1", "e2") if r[f"{k}_ipi_ms"]]
+        if sum(1 for v, _ in pairs if abs(v - hi) <= 0.15) >= 2:
             agree_hi += 1
+        if sum(1 for v, q in pairs if q >= 1.5 and abs(v - hi) <= 0.15) >= 2:
+            agree_hi_q15 += 1
+        if sum(1 for v, _ in pairs if v < 3.74) >= 2:
+            two_low += 1
     band_min = [it for it in all_items if 3.74 <= min(it["a"], it["b"]) < 4.3]
     band_max = [it for it in all_items if 3.74 <= max(it["a"], it["b"]) < 4.3]
     all_halves = [v for it in all_items for v in (it["a"], it["b"])]
     m_halves = [v for it in matched for v in (it["a"], it["b"])]
+    lt374_max_hits = sum(1 for x in lt374_max if x["abs_diff"] <= 0.15)
     out(f"  All clear halves range (incl. misses):   [{min(all_halves):.2f}, {max(all_halves):.2f}] ms")
     out(f"  Verified matched pairs range (n={len(matched)}):   [{min(m_halves):.2f}, {max(m_halves):.2f}] ms")
-    out(f"  Clear tracks with BOTH halves < 3.74 ms (max < 3.74):  0/{len(lt374_max)} (untested below 3.74 ms)")
-    out(f"  Clear tracks with ONE half < 3.74 ms (min < 3.74):     {len(lt374_hits)}/{len(lt374_min)} matched ({agree_hi}/{len(lt374_min)} have >=2 of 4 halves within 0.15 ms of the higher value)")
+    out(f"  Clear tracks with BOTH chosen halves < 3.74 ms (max < 3.74): {lt374_max_hits}/{len(lt374_max)} (untested below 3.74 ms)")
+    out(f"  Clear tracks with ONE chosen half < 3.74 ms (min < 3.74):    {len(lt374_hits)}/{len(lt374_min)} matched ({agree_hi}/{len(lt374_min)} have >=2 of 4 halves at any q [{agree_hi_q15}/{len(lt374_min)} at q>=1.5] within 0.15 ms of higher chosen half; {two_low}/{len(lt374_min)} have >=2 of 4 halves < 3.74 ms)")
     out(f"  3.74–4.3 ms sorted by min(a,b): {sum(1 for x in band_min if x['abs_diff']<=0.15)}/{len(band_min)} vs sorted by max(a,b): {sum(1 for x in band_max if x['abs_diff']<=0.15)}/{len(band_max)}")
     # @crimeacs exploratory direct-only short-lag lead at q >= 1.5
     d12_15, e12_15 = [], []
@@ -223,7 +228,7 @@ def main():
     out(
         f"  Direct-only short-lag lead (q >= 1.5, @crimeacs): D1-D2 has {len(d12_lt)}/{len(d12_15)} pairs both < 3.74 ms "
         f"({len(d12_lt_ag)}/{len(d12_lt)} agree <= 0.15 ms; {len(onslow_lt)}/{len(d12_lt)} from Onslow Bay across {len(onslow_dates)} dates; "
-        f"{len(d12_lt_em)}/{len(d12_lt_eq15)} echo halves at q >= 1.5 match direct), vs E1-E2 {len(e12_lt)}/{len(e12_15)} both < 3.74 ms"
+        f"{len(d12_lt_em)}/{len(d12_lt_eq15)} tracks with an echo half at q >= 1.5 match direct), vs E1-E2 {len(e12_lt)}/{len(e12_15)} both < 3.74 ms"
     )
     out("")
     lt374 = lt374_min
@@ -498,7 +503,8 @@ def main():
         by_block_raw[(r["file_name"], r["block_idx"])].append((idx, r))
 
     def _run_retrieval(groups, label: str, rival_pred=None):
-        elig = own_avail = own_fit = own_fit_riv = has_riv_pool = 0
+        """Require at least 2 clear E2 candidates AFTER rival_pred (so zero-rival pools are never scored as unique correct)."""
+        elig = own_avail = own_fit = own_fit_riv = 0
         u_corr = u_wrong = mult = nofit = 0
         miss_u = miss_m = 0
         for grp in groups.values():
@@ -508,17 +514,18 @@ def main():
             for qidx, qr in grp:
                 if float(qr["d1_q"] or 0) < 2.0:
                     continue
-                d1 = float(qr["d1_ipi_ms"])
-                elig += 1
                 own_e2 = [x for x in e2_pool if x[0] == qidx]
                 rivals = [x for x in e2_pool if x[0] != qidx]
                 if rival_pred is not None:
                     rivals = [x for x in rivals if rival_pred(qr, x[1])]
                 pool = own_e2 + rivals
+                # Must retain >= 1 competing rival and >= 2 total candidates after filtering
+                if len(rivals) == 0 or len(pool) < 2:
+                    continue
+                d1 = float(qr["d1_ipi_ms"])
+                elig += 1
                 if own_e2:
                     own_avail += 1
-                    if rivals:
-                        has_riv_pool += 1
                     ofit = abs(d1 - own_e2[0][2]) <= 0.15
                     rfit = [x for x in rivals if abs(d1 - x[2]) <= 0.15]
                     if ofit:
@@ -539,7 +546,7 @@ def main():
                 else:
                     u_wrong += 1
         out(
-            f"  {label:44s}: elig={elig:3d} own={own_avail:3d} (w/rival={has_riv_pool:3d}) own_fit={own_fit:2d} (+rival={own_fit_riv:2d}) | "
+            f"  {label:46s}: elig={elig:3d} own={own_avail:3d} own_fit={own_fit:2d} (+rival={own_fit_riv:2d}) | "
             f"u_corr={u_corr:2d} u_wrong={u_wrong:2d} mult={mult:3d} nofit={nofit:2d} | missing-target: unique={miss_u:2d}, multi={miss_m:2d}, any={miss_u+miss_m:2d}"
         )
 
@@ -547,9 +554,8 @@ def main():
     _run_retrieval(by_block_raw, "Same 5-min block (all rivals, @abarsegov)")
     _run_retrieval(
         by_block_raw,
-        "Same block + disjoint Δt drift spans",
-        lambda q, r: (float(r["dt_med_ms"]) + 0.5 * abs(float(r["dt_drift_ms"])) < float(q["dt_med_ms"]) - 0.5 * abs(float(q["dt_drift_ms"])))
-        or (float(q["dt_med_ms"]) + 0.5 * abs(float(q["dt_drift_ms"])) < float(r["dt_med_ms"]) - 0.5 * abs(float(r["dt_drift_ms"]))),
+        "Same block + guaranteed disjoint (|Δdt|>d1+d2)",
+        lambda q, r: abs(float(q["dt_med_ms"]) - float(r["dt_med_ms"])) > abs(float(q["dt_drift_ms"])) + abs(float(r["dt_drift_ms"])),
     )
     _run_retrieval(by_block_raw, "Same block + |Δdt| >= 20 ms", lambda q, r: abs(float(q["dt_med_ms"]) - float(r["dt_med_ms"])) >= 20.0)
     _run_retrieval(by_block_raw, "Same block + |Δdt| >= 50 ms", lambda q, r: abs(float(q["dt_med_ms"]) - float(r["dt_med_ms"])) >= 50.0)
@@ -559,7 +565,13 @@ def main():
         "Same block + overlap>300s & |Δdt|>=20ms",
         lambda q, r: (float(q["dur_s"]) + float(r["dur_s"]) > 300.0) and abs(float(q["dt_med_ms"]) - float(r["dt_med_ms"])) >= 20.0,
     )
-    out("  Note: full-tracks.tsv stores 5-min block_utc and dur_s (not intra-block start offsets), so exact sub-block overlap beyond dur1+dur2 > 300 s requires raw arrival times.")
+    _run_retrieval(
+        by_block_raw,
+        "Same block + overlap>300s & guar-disjoint",
+        lambda q, r: (float(q["dur_s"]) + float(r["dur_s"]) > 300.0)
+        and abs(float(q["dt_med_ms"]) - float(r["dt_med_ms"])) > abs(float(q["dt_drift_ms"])) + abs(float(r["dt_drift_ms"])),
+    )
+    out("  Note: full-tracks.tsv stores 5-min block_utc and dur_s (not intra-block start offsets). Disjoint Δt spans without proven time overlap can still be sequential fragments of one diving whale; guaranteed overlap dur1+dur2 > 300 s holds on only 4 queries (2 track pairs: rows 7/8 and 103/104), and 2/2 at |Δdt|>=20ms is the single pair rows 7/8 counted in both directions (0/0 meet both overlap>300s and guaranteed-disjoint |Δdt|>d1+d2).")
 
     text = "\n".join(lines) + "\n"
     (ROOT / "posthoc.txt").write_text(text, encoding="utf-8")

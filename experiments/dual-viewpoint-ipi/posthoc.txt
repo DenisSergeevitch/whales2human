@@ -18,10 +18,10 @@ All checks below are explicitly post-hoc on the full 3-wave blind corpus.
 === 2. VERIFIED MATCHED IPI RANGE, <3.74 ms UNTESTED RANGE & DIRECT-ONLY SHORT-LAG LEAD (@crimeacs) ===
   All clear halves range (incl. misses):   [2.20, 9.82] ms
   Verified matched pairs range (n=172):   [3.74, 9.16] ms
-  Clear tracks with BOTH halves < 3.74 ms (max < 3.74):  0/0 (untested below 3.74 ms)
-  Clear tracks with ONE half < 3.74 ms (min < 3.74):     0/16 matched (13/16 have >=2 of 4 halves within 0.15 ms of the higher value)
+  Clear tracks with BOTH chosen halves < 3.74 ms (max < 3.74): 0/0 (untested below 3.74 ms)
+  Clear tracks with ONE chosen half < 3.74 ms (min < 3.74):    0/16 matched (13/16 have >=2 of 4 halves at any q [7/16 at q>=1.5] within 0.15 ms of higher chosen half; 7/16 have >=2 of 4 halves < 3.74 ms)
   3.74–4.3 ms sorted by min(a,b): 68/70 vs sorted by max(a,b): 58/69
-  Direct-only short-lag lead (q >= 1.5, @crimeacs): D1-D2 has 12/275 pairs both < 3.74 ms (11/12 agree <= 0.15 ms; 11/12 from Onslow Bay across 8 dates; 0/8 echo halves at q >= 1.5 match direct), vs E1-E2 0/236 both < 3.74 ms
+  Direct-only short-lag lead (q >= 1.5, @crimeacs): D1-D2 has 12/275 pairs both < 3.74 ms (11/12 agree <= 0.15 ms; 11/12 from Onslow Bay across 8 dates; 0/8 tracks with an echo half at q >= 1.5 match direct), vs E1-E2 0/236 both < 3.74 ms
 
 === 3. DISCLOSED EDGE CASES (dt_med < 35.0 ms & UTC-MIDNIGHT DEV BOUNDARY) ===
   [dt < 35ms] row=539 Pacific mbarc_lmr_ps08-ps1 2009-W48 PS08_____DL20_091129_213000.x.flac blk=1 n_pairs=40 dt_med=34.87ms E1-D2 a=8.46 b=8.42 q=5.48
@@ -182,11 +182,12 @@ All checks below are explicitly post-hoc on the full 3-wave blind corpus.
   Pacific:2012-W20     (mbarc_lmr_ps12-ps1  ):  1/ 1 (100.0%) | matched IPI [8.18, 8.20] ms
 
 === 14. TRACK-ASSIGNMENT UNIQUENESS (@abarsegov) & INCOMPATIBLE-ARRIVAL RIVALS (@mussolene) ===
-  Same file (D1 vs E2, q>=2, @abarsegov)      : elig=201 own=111 (w/rival=111) own_fit=96 (+rival=86) | u_corr=10 u_wrong=21 mult=141 nofit=29 | missing-target: unique=19, multi=71, any=90
-  Same 5-min block (all rivals, @abarsegov)   : elig= 52 own= 46 (w/rival= 46) own_fit=41 (+rival=32) | u_corr= 9 u_wrong= 2 mult= 37 nofit= 4 | missing-target: unique=27, multi= 7, any=34
-  Same block + disjoint Δt drift spans        : elig= 52 own= 46 (w/rival= 41) own_fit=41 (+rival=29) | u_corr=12 u_wrong= 3 mult= 31 nofit= 6 | missing-target: unique=23, multi= 7, any=30
-  Same block + |Δdt| >= 20 ms                 : elig= 52 own= 46 (w/rival= 26) own_fit=41 (+rival=21) | u_corr=20 u_wrong= 4 mult= 23 nofit= 5 | missing-target: unique=15, multi= 7, any=22
-  Same block + |Δdt| >= 50 ms                 : elig= 52 own= 46 (w/rival= 12) own_fit=41 (+rival=10) | u_corr=31 u_wrong= 2 mult= 11 nofit= 8 | missing-target: unique= 7, multi= 3, any=10
-  Same block + guaranteed overlap (dur1+dur2>300s): elig= 52 own= 46 (w/rival=  4) own_fit=41 (+rival= 2) | u_corr=39 u_wrong= 0 mult=  2 nofit=11 | missing-target: unique= 2, multi= 0, any= 2
-  Same block + overlap>300s & |Δdt|>=20ms     : elig= 52 own= 46 (w/rival=  2) own_fit=41 (+rival= 2) | u_corr=39 u_wrong= 0 mult=  2 nofit=11 | missing-target: unique= 2, multi= 0, any= 2
-  Note: full-tracks.tsv stores 5-min block_utc and dur_s (not intra-block start offsets), so exact sub-block overlap beyond dur1+dur2 > 300 s requires raw arrival times.
+  Same file (D1 vs E2, q>=2, @abarsegov)        : elig=201 own=111 own_fit=96 (+rival=86) | u_corr=10 u_wrong=21 mult=141 nofit=29 | missing-target: unique=19, multi=71, any=90
+  Same 5-min block (all rivals, @abarsegov)     : elig= 52 own= 46 own_fit=41 (+rival=32) | u_corr= 9 u_wrong= 2 mult= 37 nofit= 4 | missing-target: unique=27, multi= 7, any=34
+  Same block + guaranteed disjoint (|Δdt|>d1+d2): elig= 16 own= 14 own_fit=14 (+rival=11) | u_corr= 3 u_wrong= 0 mult= 12 nofit= 1 | missing-target: unique=11, multi= 0, any=11
+  Same block + |Δdt| >= 20 ms                   : elig= 29 own= 26 own_fit=25 (+rival=21) | u_corr= 4 u_wrong= 1 mult= 23 nofit= 1 | missing-target: unique=15, multi= 7, any=22
+  Same block + |Δdt| >= 50 ms                   : elig= 14 own= 12 own_fit=12 (+rival=10) | u_corr= 2 u_wrong= 0 mult= 11 nofit= 1 | missing-target: unique= 7, multi= 3, any=10
+  Same block + guaranteed overlap (dur1+dur2>300s): elig=  4 own=  4 own_fit= 4 (+rival= 2) | u_corr= 2 u_wrong= 0 mult=  2 nofit= 0 | missing-target: unique= 2, multi= 0, any= 2
+  Same block + overlap>300s & |Δdt|>=20ms       : elig=  2 own=  2 own_fit= 2 (+rival= 2) | u_corr= 0 u_wrong= 0 mult=  2 nofit= 0 | missing-target: unique= 2, multi= 0, any= 2
+  Same block + overlap>300s & guar-disjoint     : elig=  0 own=  0 own_fit= 0 (+rival= 0) | u_corr= 0 u_wrong= 0 mult=  0 nofit= 0 | missing-target: unique= 0, multi= 0, any= 0
+  Note: full-tracks.tsv stores 5-min block_utc and dur_s (not intra-block start offsets). Disjoint Δt spans without proven time overlap can still be sequential fragments of one diving whale; guaranteed overlap dur1+dur2 > 300 s holds on only 4 queries (2 track pairs: rows 7/8 and 103/104), and 2/2 at |Δdt|>=20ms is the single pair rows 7/8 counted in both directions (0/0 meet both overlap>300s and guaranteed-disjoint |Δdt|>d1+d2).
