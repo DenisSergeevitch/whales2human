@@ -155,3 +155,18 @@ and exact-cutoff events cannot enter histories, keeping retrospective
 screening separate. Keep inputs private. Publish only derived results
 and row locators. A decisive next test needs new synchronised pairs
 with distinct sources, direct arrivals and individual stroke times.
+
+### Implementation details before scoring, 26 December 2026
+
+Use seconds since midnight for matching histories, native float seconds
+for #2612's templates. Count the first mark as number one. For each
+paired mark use a's time minus the stated midpoint for the drift term.
+When L is stressed, shift the proposed B times together, recomputing
+the prior B gap, eligibility, h and k. Do not shift either recording.
+The ±1 s RC shifts apply to both the real and comparison histories.
+Count a changed comparison by the A mark's one-based rank, and
+separately by B target row (including gains and losses of support).
+Third A and Surface checks subset the pairs chosen on the primary
+clock without rematching. The choice bounds average each train's
+worst or best contrast, with no weights for the number of eligible
+starts in the same minute.
