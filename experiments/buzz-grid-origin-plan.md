@@ -79,3 +79,20 @@ Run python -m experiments.buzz_grid_origin PLOTS.pdf DATA.zip
 and black paths with a second reader, reconstruct risk sets and
 solve the forecast equations separately. Keep the scores and
 any failures. No tuning.
+
+## After seeing two winning origins
+
+The proposed invariance failed at origins 0 and 51. Both also
+won under the alternate PDF reader. The original reader initially
+counted four legend symbols outside the scored windows in the
+alignment check. Filtering them out by the horizontal panel limits
+left every decision and score unchanged.
+
+Check how many individual turns at each winning origin suffice to
+remove the advantage over the fraction. Hold weights, test cases
+and training fixed. Replace the order forecast by the fraction at
+one turn at a time. Report those that remove the advantage, with
+relative time, flags and contribution. For each, also report
+whether the decision one second later qualifies and turns, with
+its flag history if present. Inspect the preceding second too.
+This is retrospective attribution, not model selection.
