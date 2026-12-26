@@ -1,0 +1,4 @@
+40 random clicks a minute, all one direction: loose >=10 in 18.2%, consecutive in 0.1%
+60 random clicks a minute, all one direction: loose >=10 in 99.0%, consecutive in 3.3%
+80 random clicks a minute, all one direction: loose >=10 in 100.0%, consecutive in 14.0%
+100 random clicks a minute, all one direction: loose >=10 in 100.0%, consecutive in 31.7%
