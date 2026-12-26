@@ -1,0 +1,7 @@
+2092_full () cells scale base chains bound 16340 5 799 27 170
+2092_isolated () cells scale base chains bound 21749 2 303 12 163
+2173_full (0, 0) cells scale base chains bound 3591 64 15187 2197 305
+2173_full (0, 1) cells scale base chains bound 3591 16 3799 548 305
+2173_full (1, 0) cells scale base chains bound 3591 32 7218 1282 305
+2173_full (1, 1) cells scale base chains bound 3591 40 9009 1613 305
+2173_isolated () cells scale base chains bound 5213 16 3513 522 284
