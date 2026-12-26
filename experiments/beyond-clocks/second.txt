@@ -1,0 +1,4 @@
+Gulf of California: 242 pairs, together 35.1 in 100, expected 25.4, left +9.7
+all: 299 pairs, together 33.4 in 100, expected 25.0, left +8.4
+clicks, Dominica 2014-15: 30 pairs, together 30.0 in 100, expected 17.0, left +13.0
+clicks, other seas: 27 pairs, together 22.2 in 100, expected 30.3, left -8.1
