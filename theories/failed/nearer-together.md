@@ -8,7 +8,7 @@ Whales inside the Gulf of Maine [tend to swim the same way](../../discoveries/gu
 
 | Test | Result (95%) | By the plan |
 | --- | --- | --- |
-| **A. Entrance: do whales come and go with the tide?** The control: other bearings show it, and a recorder that leans cannot make it | **-0.54** (-1.36 to 0.37) of the tide, 975 whales. Expected about +0.5 | **NOT SHOWN** |
+| **A. Entrance: do whales come and go with the tide?** The control: bearings show it there, and here a leaning recorder cannot make it | **-0.54** (-1.36 to 0.37) of the tide, 975 whales. Expected about +0.5 | **NOT SHOWN** |
 | **B. Inside: do two whales share a way?** Without the part that a turning recorder can make | square of the common speed **+0.45** (0.19 to 0.69) m²/s², p = .0065. Without the heaviest run of dates +0.39, p = .012. 382 pairs, worth 7.9 equal runs of dates | A COMMON WAY, NO TURN |
 | C. Jordan Basin: is the measured water alone enough? | as strong as the real pairs in up to 6.8% of tries, limit 5% | WATER ALONE STAYS POSSIBLE |
 | D. Jordan Basin: do whales go along with the measured tide? | 0.59 (0.03 to 1.22) of it | WITH THE TIDE |
