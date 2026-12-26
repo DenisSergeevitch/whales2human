@@ -229,3 +229,12 @@ The loader failed before reading the August and October values.
   possible time columns there and in the named nonshifted slots.
   These compare pixel counts, not estimates of how many whale clicks
   were actually present.
+
+The revised count crop gave a blank at April 25 15:40 in folder 2
+despite a visible count of 1,236 above it. Scan the **entire** height
+y [0,901) at the same x for that field. Retain 478–569 failures
+separately. During this layout check the coordinator independently
+reported this and an August crop miss, three truncated views, 242
+clicks and no IPI in the September extra view, 864 distinct loading
+lines vs 838 loaded and 81 loaded starts with neither plot. Those
+are now known comparisons. Keep the predeclared log and track rules.
