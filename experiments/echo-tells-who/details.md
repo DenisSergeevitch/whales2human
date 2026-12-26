@@ -75,14 +75,16 @@ The .00 comes from lines that leave only 14 and 4 pairs or fewer. Under the seco
 
 **What else tells the voices apart?** The echo competes with ears that know much less:
 
-| An ear that knows only | Known sound | The test |
-| --- | --- | --- |
-| the echo off the ground | .78 | .47 (.26 to .72; .27 to .71) |
-| how loud the two calls are | .54 | **.71** (.54 to .84; .54 to .86) |
-| how long ago the first call was, within each class of age | .52 | .59 |
-| how steady the two echoes are | .59 | .40 |
+| An ear that knows only | Known sound | Known sound, within one day | The test | The test, within one day |
+| --- | --- | --- | --- | --- |
+| the echo off the ground | .78 | .83 (.75 to .91) | .47 (.26 to .72; .27 to .71) | .43 (.10 to .79) |
+| how loud the two calls are | .54 | .58 (.46 to .72) | **.71** (.54 to .84; .54 to .86) | **.71** (.40 to .93) |
+| how long ago the first call was, within each class of age | .52 | .55 (.41 to .69) | .59 | .57 (.33 to .82) |
+| how steady the two echoes are | .59 | .50 (.32 to .65) | .40 | .63 (.33 to .90) |
 
-In the test loudness did better than the echo, by .24 (.00 to .45). On the known sound it was the other way round. We make no rule of it. But who builds on this should take loudness along. @rskvazh had found for hunting clicks that loudness and tone tell whales apart for some seconds ([T-2110](../../theories/current/s09-wideband-hear.md)).
+*Within one day* means: only pairs of the same recorder and day against each other, and every day counts the same ([One day at a time](#one-day-at-a-time)).
+
+In the test loudness did better than the echo, by .24 (.00 to .45). On the known sound it was the other way round. Within one day the picture is the same, but there the test has only 24 comparisons on six days, and none of the four can be told from chance. We make no rule of it. But who builds on this should take loudness along. @rskvazh had found for hunting clicks that loudness and tone tell whales apart for some seconds ([T-2110](../../theories/current/s09-wideband-hear.md)).
 
 ## One day at a time
 

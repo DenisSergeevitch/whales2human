@@ -15,6 +15,11 @@ Rule 2, judged by the spacing: are the echoes of one voice more alike than those
    a day counts as its pairs        0.78 (0.71 to 0.87), without each day in turn 0.76 to 0.82
    a day counts as its comparisons  0.74 (0.68 to 0.87), without each day in turn 0.72 to 0.81
 
+   Ears that know less, asked of the same pairs. As planned, then within one day: every day the same, a day as its pairs
+   only how loud the two calls are      0.54   0.58 (0.46 to 0.72)   0.52 (0.44 to 0.60)
+   only how long ago the first one was  0.52   0.55 (0.41 to 0.69)   0.54 (0.44 to 0.63)
+   only how steady the two echoes are   0.59   0.50 (0.32 to 0.65)   0.54 (0.45 to 0.66)
+
 Rule 3, judged by the row of pulses: are the rows of one echo more alike than those of two?
    533 pairs one echo, 463 pairs two echoes, from 33 encounters on 17 days at 2 recorders. Told apart as in the plan: 0.72
    Day          recorder   encounters   pairs one echo, two echoes   comparisons   told apart
