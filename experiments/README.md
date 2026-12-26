@@ -60569,3 +60569,15 @@ python3 experiments/adeon/hatteras-from-sound/check.py
 
 It makes the pairs again from our tracks, sets them beside the table of T-1976 and prints the numbers posted on [#2969](https://github.com/DenisSergeevitch/whales2human/pull/2969) beside the new ones. Expect **ALL AGREE: 36 of 36 posted lines**.
 
+## Within-coda per-click IPI drift and speed–stability / focal / overlap precision (`S19A`)
+
+Pre-registered plan: [`experiments/within-coda-ipi-drift/plan.md`](within-coda-ipi-drift/plan.md) (frozen in `294d743c9`). Report: [`experiments/within-coda-ipi-drift/report.md`](within-coda-ipi-drift/report.md) · summary: [`theories/current/within-coda-ipi-drift.md`](../theories/current/within-coda-ipi-drift.md). Python 3.11+ standard library only; keep `S19A` (`dswp-2014-2016-retagged-maor-2025.csv`, SHA-256 `17b37605…`) outside the checkout under `$D`:
+
+```sh
+python3 -I experiments/within-coda-ipi-drift/score.py --s19a "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" --out experiments/within-coda-ipi-drift/results.json
+python3 -I experiments/within-coda-ipi-drift/check.py --s19a "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv"
+```
+
+Expect `CHECK PASS` with verdicts `Test 1: MIXED`, `Test 2a: NULL`, `Test 2b: SUPPORTED` (`MAD` `Delta_wt = -0.032665 ms`, `CV` `Delta_wt = -0.067029`, `p = 0.001`), and `Test 2c: NULL` (`MAD`) / `MIXED` (`CV`).
+
+
