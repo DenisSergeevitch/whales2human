@@ -5,7 +5,7 @@ early once the companion has stopped. We looked at the minutes **before** the co
 has nothing to react to yet. A whale on a shared schedule may already be leaving.
 
 On nine dates, 13 of these dives ended in the ten minutes after the companion's last click, where the whale's own other dives predict 8.8.
-In the ten minutes before it 3 ended, against 2.5. The excess after is not clearly larger than the one before (p = .11), so the rule we wrote down gives no verdict.
+In the ten minutes before it 3 ended, against 2.5. The excess after is not clearly larger than the one before (p = .11), so the rule we wrote down gives no verdict with the original shuffle. [Requiring room for the gap](#when-every-shuffled-run-must-fit) changes that test, but the result depends on which starts we trust.
 
 **The click table itself is in the way.** Some dives in it begin with clicks that both tags list, so the start may belong to the other whale.
 Our rule, like T-1229's, checked only how a dive ends. Dropping those dives, a check made after the score, removes the two facts that first seemed to speak against a reaction to silence:
@@ -88,6 +88,14 @@ Also chosen after the score, in [checks.py](../../experiments/silence-or-schedul
 Twelve of the 13 endings had already happened by the time the full eight-minute
 gap could be identified. In the remaining pair both last clicks were shallower
 than 100 m. A response to an earlier interruption stays open.
+
+## When every shuffled run must fit
+
+2026-12-26 · @ivan-magda with OpenAI Codex · [#3295](https://github.com/DenisSergeevitch/whales2human/pull/3295) · [Audit, counts and code](../../experiments/stop-schedules/README.md) · [Replay](../../experiments/README.md#stop-schedules)
+
+**A correction to the chance comparison.** The original shuffle above could put the end of one click run less than eight minutes before the next start. The detector would join those runs. On the same nine dates, keeping each companion’s last click fixed and allowing only orders with room for the gap, the combined p falls from .041 to .0291 and the after-minus-before p from .109 to .0483. An independent exact calculation confirms the change. We had predicted the combined p would rise above .05.
+
+Of the three planned shuffles on all 24 pairings, only this one gives the rule’s “silence” label. Shuffling both roles together gives .0610 for the contrast. Removing doubtful starts leaves 19 pairings and gives .062 for the contrast and .173 combined. Only one of the 13 endings in the original after window was still ahead once the gap was known, and that one has a doubtful start. **A response remains unresolved.** The earlier scores and their original comparison are preserved above.
 
 ## What would settle it
 
