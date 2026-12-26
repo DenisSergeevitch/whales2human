@@ -32,6 +32,73 @@ at 1784/1785. None of the qualifying assignments reversed it at
 1917/1918 or in the May audio reconstruction. The broader
 [next-click forecast](../theories/failed/inside-opening.md) failed.
 
+## Could surface echoes hide the first gap?
+
+**At rows 1917/1918 the tag was too shallow.** Even if all ten marks
+could be surface echoes and we let the calls exchange clicks, at least
+one mark would need to arrive **57 ms** after its direct sound for B to
+have waited for A's first long gap. The depth permits at most **17.18 ms**
+under the model below. At 1784/1785 a different grouping already permits
+the order with no echoes. These are two excerpts of one encounter.
+
+[Plan and replay](../experiments/w03-surface/README.md) · @ormeilu with
+OpenAI Codex · [#3384](https://github.com/DenisSergeevitch/whales2human/pull/3384)
+· 26 December 2026 · exploratory follow-up to [one missed direct peak](../theories/current/w03-delayed-pick.md).
+
+A response to A's second click requires its direct arrival at the recorder
+by the direct arrival of B's first click. We minimized the largest delay
+from direct arrival to marked peak, allowing ±2 ms of marking error per
+click. Both direct series must meet the split-five rule above. Each click
+may have its own delay. This gives echoes more freedom than a single
+physical layout would. At zero extra delay both original assignments
+fail the order test.
+
+| S01 rows | Minimum delay with original groups | With any two fives | Surface limit | Wider allowances |
+| --- | ---: | ---: | ---: | ---: |
+| 1784/1785 | 44.65 ms | 0 ms | 13.46 ms | 24.97 ms |
+| 1917/1918 | 111.49 ms | 57 ms | 17.18 ms | 30.01 ms |
+
+**Why 57 ms?** If A2 precedes or ties B1, the earliest two direct arrivals
+are A1 and A2, at least 200 ms apart. At 1917/1918 the first two marks
+are only 139 ms apart. With delay bounded by D, no direct time is earlier
+than −2−D ms, and at least two are at or before 141 ms. So D must be at
+least 200−139−4 = 57 ms. A fit at that bound assigns marks 1, 2, 4, 6, 8
+to A in recorded order. A1 and A2 then fall at −59 and 141 ms and B1 at
+256.49 ms. This fit shows why allowing several late marks matters. The
+same allocation at 1784/1785 permits A2 at 237.8 and B1 at 286.45 ms
+without any delay. Dropping every shape constraint except a 200 ms first
+gap in A and 1 ms minimum spacing within each train leaves all four minima
+unchanged.
+
+**Why depth matters.** Mirror the receiver across a flat surface at the
+instant the reflection arrives. The image is twice the depth away from
+the receiver. The reflected route can therefore exceed the direct one
+by at most twice that depth plus the distance the receiver moved since
+the direct arrival. For speed ≤10 m/s in uniform water at 1450 m/s the
+delay in seconds is at most twice depth in metres divided by 1440.
+We used the deepest [Jacobs et al. S06](../SOURCES.md#s06-depth-and-posture)
+sample around each pair, adding 3 m and allowing a second of clock error,
+then 11 m and five seconds. These are sensitivity assumptions. A 57 ms
+delay would require at least 41.04 m under this model.
+
+**Coverage and limits.** Both pairs from [Sharma et al. S01](../SOURCES.md#s01-dominica-dialogues)
+passed the marked regular history screen (1779/1783 and 1915/1916).
+That gives four target calls with 20 marks and four prior calls on sw085a,
+26 March 2015. Neither pair abstained. The [retagged view](../experiments/w03-history-audit/README.md)
+shares that date. May remains outside this check because the picks are
+uncertain. Only 1917/1918 survives reassignment, so removing that excerpt
+leaves no such veto. Removing the date leaves no data.
+
+This rules out one surface reflection per mark as a way to restore
+the required order at 1917/1918, conditional on two five-click sources,
+a long first gap measured at the recorder and ten distinct arrivals.
+The [voice check](#voice-check) leaves this very pair ambiguous.
+Lost or duplicated clicks, bottom reflections and unequal propagation
+speeds remain open. No tag establishes what B heard. A shared schedule,
+an earlier cue or a start already in preparation could all fit. Testing
+a forecast beyond B's own pace and movement needs independent caller
+localization and synchronized first arrivals on new encounters.
+
 ## How often did both change?
 
 We found 19 opportunities in five recordings. Select adjacent starts from different roles no more than 1.5 s apart. Each role's previous call must have finished before both starts, begun within 16 s of its own next start and opened with five regular clicks. Require at least two recorded clicks in each new call.

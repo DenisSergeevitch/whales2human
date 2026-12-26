@@ -6028,6 +6028,20 @@ python -IB experiments/w03_delayed_pick.py /path/to/sperm-whale-dialogues.csv --
 
 Expect two scored pairs and agreement in all 5,298 candidate comparisons. With free groupings, 2/4 direct fits allow B1 at or after A2 for rows 1784/1785. The original grouping takes a 44.65160 ms correction of A2 to tie. For 1917/1918, 0/4 direct fits and 0/1,260 candidates in each of the single late-pick families allow the order. Add the `--details` option to list all rejected assignments.
 
+## W03 surface reflections
+
+[Plan](w03-surface/plan.md) · [Inputs and verification](w03-surface/README.md) · [Result](../discoveries/paired-starts.md#could-surface-echoes-hide-the-first-gap).
+
+With SciPy and z3-solver, place the pinned S01 dialogue CSV and S06 v2
+sw15_085aprh10.mat in the respective S01 and S06 folders under D.
+
+```sh
+python -I experiments/w03-surface/score.py "$D" --check
+```
+
+Expect 2/2 pairs and exact checks passed. With free assignment the
+required delays are 0 and 57 ms against ceilings of 13.46 and 17.18 ms.
+
 ## W03 partially shared marks
 
 [Plan](w03-shared-marks-plan.md) · [Result](../theories/current/w03-shared-marks.md).
