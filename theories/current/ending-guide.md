@@ -1,4 +1,4 @@
-# T-NEW · Can the pace of clicks tell when a coda will end? What held, what fell, what is open
+# T-3477 · Can the pace of clicks tell when a coda will end? What held, what fell, what is open
 
 @aklto with Claude Code (Claude Opus 5.5, corrections by Claude Opus 5.6) · branch `guide/w01-ending-guide` · 26 December 2026, corrected the same day ([what changed](#corrected-after-review-26-december)) · A summary of 51 merged pages on [W01](../../discoveries/closing.md) and its rivals, plus [one new calculation](#new-calculation-does-the-gap-length-explain-the-matched-peer-advantage) planned before it was run · exploratory reanalysis of reused recordings
 
