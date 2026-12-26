@@ -1,0 +1,162 @@
+page,id,scope,reason,move,recordings,found
+discoveries/dive-phase-session.md,T-373,part,partner's dive phase on top of B's own cycle clock; only the difference to the own clock is given,other,Norway; S148M; S160W,first list
+discoveries/dive-redundancy.md,T-224,in,"recount of the 45 W02 events, own opening against own descent",length of dive or hunt (at least 20 min to the next sustained visit to the top 10 m),Dominica; W02,named by a page of the first list
+discoveries/dive.md,,in,caller's own opening tempo and own descent speed against how long the same whale stays down,length of dive or hunt,Dominica; S01; S06; S19A,first list
+discoveries/slow-click-hunt-over.md,T-2258,in,"own slow click, and own silence, against hunting again in the same dive",end of hunt / hunt again,Norway; S300Z; S148M,first list
+theories/current/ascent-descent-click-pace.md,T-2463,out,"click pace compared between going up and going down, not a forecast of the turn",,,first list
+theories/current/asleep.md,T-1621,part,"asks whether two whales begin rest dives together, but also gives the error of the whale's own rest cycle",leave surface (start of an upright rest dive); length of rest dive,Dominica; S06; S19A,named by a page of the first list
+theories/current/buzz-dive-swap.md,T-1233,part,"asks about another whale's buzz, but also scores B's own record alone (H)",buzz,Norway; S148M; S160W,first list
+theories/current/buzz-gap.md,T-175,part,"asks about another whale's break, but scores the whale's own history on its next two minutes",buzz,Norway; S160W; S148M,named by one of those
+theories/current/buzz-pause.md,,out,a two-line stub that points to failed/buzz-pause.md; the outcome there is the pause to the next click,,,first list
+theories/current/buzz-placement.md,T-1208,part,splits the score of T-547; the own history has the same score there,buzz,Norway; S148M; S160W,named by one of those
+theories/current/buzz-roll.md,T-699,in,same whale's absolute mean roll speed over its next buzz,turn or roll,Dominica; S699R,first list
+theories/current/buzz-start-or-carry.md,T01,out,another whale's buzz as cue; no score of the whale's own past,,,first list
+theories/current/buzz-tempo-transfer.md,T-1400,out,"same whale, but the outcome is the time of its next click (pause after a buzz)",,,first list
+theories/current/buzz-vertical-retreat.md,T-1010,out,another whale's buzz as cue; the baseline mixes both whales' histories,,,first list
+theories/current/buzz-within.md,T-547,part,"cue is another whale's buzz, but the recipient's own history alone (H) is scored and wins on every pair",buzz (a new marked buzz start in the next minute),Norway; S148M; S160W,named by a page of the first list
+theories/current/caller-own-turn.md,T-1938,in,"own coda and the same whale's own heading change in the next 10 s, against its own prior motion",turn or roll,Dominica; S19A; S06,first list
+theories/current/click-stroke.md,T-1793,out,timing of hunting clicks against the tail stroke,,,first list
+theories/current/companion-done.md,T-2477,part,asks if a hunt ends sooner after a companion's; the whale's own other hunts give only the expected length,end of hunt,Gulf of California; S-GOC,named by one of those
+theories/current/companion-stop.md,T-1229,part,"cue is a companion falling silent; the listener's own dives give the expected end, with its mean error",end of hunt,Dominica; Azores; Gulf of Mexico; S429C,named by a page of the first list
+theories/current/covered-calls.md,T-1512,out,"method, when an empty tag table means silence",,,first list
+theories/current/descent-reinforcement.md,T-352,part,"cue is another whale's split opening, but the wearer's own vertical speed alone is scored and wins",depth (change over the next 20 s near the surface),Dominica; S01; S06,named by a page of the first list
+theories/current/dive-intention.md,T01,part,asks whether another whale's fast opening foretells the listener's departure; gives a few scores of the listener's own motion,leave surface,Dominica; S01; S06; S19A,first list
+theories/current/dive-memory-again.md,T-1567,in,a whale's own last dive against its next one,depth; length of rest (pause before the dive); length of dive,Gulf of California; S-GOC,first list
+theories/current/dive-memory.md,T-1376,in,"a whale's own last dive against its next one, with a forecast on dates left out",depth; length of rest (silence before the hunt); length of hunt,Norway; S429C,first list
+theories/current/ending-without-listener.md,T-2436,in,"own click gaps foretell the end of its own buzz, but mostly where the table cuts it","other (end of a buzz, within two clicks)",Dominica; Norway; Azores; S744C; S243C; S101B; S744A; S01,first list
+theories/current/fast-call-deeper.md,T-2054,in,caller's own fast opening against whether the same caller is deeper within a minute,depth (deeper within a minute of the call),Dominica; S04,named by a page of the first list
+theories/current/head-hold.md,T-1072,out,"own posture at the last click against another whale's entry, no estimate",,,first list
+theories/current/hunt-weber.md,T-1842,out,how exactly hunting clicks are timed,,,first list
+theories/current/last-ascent.md,,part,"a check of tag attachment for another page's forecasts (#509), but it counts how often the tag's own flat depth trace precedes its own descent",leave surface,S06; S429C,first list
+theories/current/last-tactic.md,T-2660,in,same whale's kind of buzz against whether that buzz is its last of the dive,last buzz,Dominica; S590Z,first list
+theories/current/late-click.md,T-1767,in,own click timing foretells its own next pause in clicking,"other (next pause of 3 s or more in hunting clicks, not the end of the hunt)",Dominica; Azores; S429C; S06,first list
+theories/current/left-roll.md,T-1838,in,"one section scores the side of the same whale's next roll from its last one; the page itself is about a preferred side, not a forecast",turn or roll (side of the next roll over),Dominica; S06; S19A,named by a page of the first list
+theories/current/level-switch.md,T-1875,part,"asks whether the other tag's tightening rhythm helps, but scores own movement and rhythm alone",turn or roll (reversal of at least 3 m in depth over the next 30 s),Kaikoura; S429C,first list
+theories/current/meerkat-control.md,T-2406,out,"meerkats, a power check of a listener test; no whale scored",,,first list
+theories/current/next-buzz.md,#1939,in,same whale's wait to its next listed buzz,buzz,Dominica; S590Z,first list
+theories/current/next-move.md,T-1577,in,"forecast from the whale's own state plus codas in the last minute, the whale's own included; a companion's movement is a second cue",leave surface,Dominica; Gulf of California; S06; S19A,first list
+theories/current/one-minute-departure.md,T01,part,cue is another voice's opening; shows that the wearer's own tilt came first and gives the own-state forecast score,leave surface,Dominica; S01; S06; S19A,first list
+theories/current/pacific-fast-start.md,T-2639,in,caller's own opening tempo and whether the same caller goes down in the next minute,depth,Pacific,first list
+theories/current/pause-or-rise.md,T-2482,part,"asks whether another whale's pause or climb foretells the ascent, but scores B's own record alone",ascent (reaching water shallower than 100 m within ten minutes),Dominica; Norway; S429C; S06; S148M; S160W,first list
+theories/current/prey-closure-buzz.md,T-624,in,"same whale's next buzz within 15 s, from its own echoes, clicks, depth and pitch",buzz,Azores,first list
+theories/current/quick-call-at-surface.md,T-2597,in,"the whale's own quick call and its own way down, but mostly at the same moment, not ahead",other,Dominica; S05; S62R; S120; S01; S19A; S06,first list
+theories/current/return-to-rest.md,T-2461,part,"asks whether another whale's call delays upright rest, but scores a forecast from the whale's own past posture",leave surface / start of an upright rest within five minutes,Dominica; S06; S19A,first list
+theories/current/rhythm-universals.md,T-1762,out,the outcome is the shape of codas (which gap is the longest) across oceans; one side result ties the last gap of hunting clicks to a pause,,,named by a page of the first list
+theories/current/s06-depth-carryover.md,T-1376,in,"own last dive depth against the next, pressure check of dive-memory.md",depth,Dominica; S06,first list
+theories/current/s299r-search-to-buzz.md,T-2472,in,"same whale, whether its search-click train ends in a buzz",buzz,Norway; S299R,first list
+theories/current/silence-or-schedule.md,T-1328,part,cue is a companion falling silent; the listener's own other dives give the expected number of endings,end of hunt,Norway; S429C; S148M; S160W,named by a page of the first list
+theories/current/silent-sleep.md,T-2447,out,"the outcome is whether codas are marked during upright rest, not a next move; one side line on when rest begins",,,first list
+theories/current/slow-groups.md,T-1681,out,"grouping of slow clicks, a plan not yet scored",,,first list
+theories/current/split-budget.md,T-795,out,"a bound on annotated clicking time around a buzz, no forecast",,,first list
+theories/current/stretch.md,T-212,part,cue is the time stretch of another whale's clicks; gives the listener's own last turn as a rival,turn or roll,Dominica; S01; S06; S19A,first list
+theories/current/surface-opening.md,T-1590,in,"own opening tempo near the surface and the same whale's next dive past 30 m, against its own state",leave surface,Dominica; S19A; S06,first list
+theories/current/tempo-pause.md,T-590,out,"same whale's own buzz as cue, but the outcome is the time of its next click (pause after the buzz)",,,named by a page of the first list
+theories/current/terminal-censoring.md,T-2019,out,"method, how a file edge affects the last dive boundary",,,first list
+theories/current/three-more-pairs.md,T-2501,part,"as T-2477, on five cases; the whale's own other hunts give only the expected length",end of hunt,Dominica; S429C; S19A,named by one of those
+theories/current/tide-by-pressure.md,T-2620,in,the clock (12.42-hour tide) against hunting depth of the same whale,depth,Gulf of California; Bahamas; S-GOC,first list
+theories/current/tide-depth.md,T-1977,in,"the clock (12.42-hour tide) against hunting depth, whales heard at one site and not followed one by one",depth,"US Atlantic, seabed",first list
+theories/current/turn-path.md,T-429,part,"asks about another cue, but prints 'goes on as now' beside a fitted forecast",turn or roll,Dominica,"named by the second reader, only its table of scores read"
+theories/current/w02-before-crossing.md,T-1721,in,"own motion, own last excursion and own opening against going below 10 m within a minute",leave surface,Dominica; S19A; S06,named by one of those
+theories/current/way-down.md,T-1947,out,"ties the type of a call to what the same whale is doing at that moment (going down), no forecast of a next move scored",,,named by a page of the first list
+theories/failed/ascent-start.md,,part,"asks whether the other whale's falling clicking foretells ascent, but scores the whale's own history alone","ascent (two successive depth decreases of at least 20 m, next two minutes)",Norway; S148M,first list
+theories/failed/backtrack.md,T-508,out,another whale's repeated buzz as cue; the baseline matches on both whales' records,,,first list
+theories/failed/before-buzz.md,T-2082,part,"another whale's buzz as cue, but repeating B's own last minute is scored and wins",depth,Dominica; Norway; S429C; S160W,first list
+theories/failed/bend-minute.md,T-701,part,"asks about another whale's buzz, but scores B's own path and a straight line",depth,Norway; S148M; S101T,first list
+theories/failed/bleik-clangs.md,T02,out,time of another male's next slow click,,,first list
+theories/failed/breath-ahead.md,T-1862,in,"own rest against its next hunt, and own last hunt against its rest",length of dive or hunt; length of rest,S429C; S06,first list
+theories/failed/buzz-after-buzz.md,T-2066,out,"another whale's buzz as cue; the listener's own share is an expected value, not a scored forecast",,,first list
+theories/failed/buzz-band-exit.md,T-1596,out,another whale's buzz as cue; the baseline uses both whales' depths,,,first list
+theories/failed/buzz-clustering.md,#581,part,"cue is another whale's buzz, but the recipient's own history alone is scored and wins on every pair","buzz (a new marked start in each of the next two minutes: 00, 01, 10, 11)",Norway; S160W,named by a page of the first list
+theories/failed/buzz-depth-band.md,#1995,in,same whale's leaving a 10 m depth band after 21 clicks of its own buzz,depth,Dominica; S601Z,first list
+theories/failed/buzz-depth-pull.md,T-1088,part,"asks about another cue, but prints 'goes on as now' beside a fitted forecast",depth,Norway,"named by the second reader, only its table of scores read"
+theories/failed/buzz-depth.md,T01,part,"another whale's buzz as cue, but 'B alone' (own depth trend) is scored",depth,Norway; S23; S95T,first list
+theories/failed/buzz-direction.md,T-368,part,"asks about another whale's buzz after three quiet minutes, but scores the whale's own history",buzz,Norway; S148M; S160W,named by one of those
+theories/failed/buzz-interval.md,T-1166,part,"another whale's buzz as cue, but B's own history (H) is scored and wins",depth,Norway; S148M; S160W,first list
+theories/failed/buzz-mean.md,T-300,part,"another whale's buzz as cue, but B alone is scored and wins",turn or roll,Norway; S148M,first list
+theories/failed/buzz-pause.md,T-153,out,"another whale's click rate as cue, and the outcome is the pause to the whale's next click after its buzz; it does score the whale's own last pause alone",,,named by a page of the first list
+theories/failed/buzz-retrace.md,T-1265,part,"another whale's buzz timing as cue, but B's own history (H) is scored and wins on average",turn or roll,Norway; S160W,first list
+theories/failed/buzz-second.md,T-878,part,"asks about another cue, but prints 'goes on as now' beside a fitted forecast",depth,Norway,"named by the second reader, only its table of scores read"
+theories/failed/buzz-slowdown.md,T-1197,part,"another whale's buzz as cue, but B's own history (H) is scored and wins on all four pairs",buzz,Norway; S148M; S160W,first list
+theories/failed/caller-ascent.md,T-1420,in,own click timing against own motion as forecast of its own ascent,ascent (at least 100 m up within 240 s),Azores; S429C; S744A,first list
+theories/failed/calls-after-leaving.md,T-1630,out,supply and power of a test on when codas come around leaving; no dive scored,,,first list
+theories/failed/clan-pause.md,,part,"asks about another cue, but prints 'goes on as now' beside a fitted forecast",turn or roll,Dominica,"named by the second reader, only its table of scores read"
+theories/failed/click-budget.md,T-1926,in,number of own clicks against the time as what ends its hunt,length of dive or hunt,S429C,first list
+theories/failed/coda-1516.md,T-1516,part,the cue is steadiness of A's detections; shows how well B's own short depth trend forecasts B's depth,depth,Dominica; S06; S429C; S19A,first list
+theories/failed/coda-then-hunt.md,T-2152,in,own coda on the way down and the start of the same whale's hunt,hunt again,Dominica; Azores; S300Z; S429C; S06; S19A,first list
+theories/failed/coda-then-slower.md,T-2177,in,own coda at the start of a descent and the same whale's speed further down,other,Dominica; Azores; S300Z; S429C,first list
+theories/failed/coda-then-stays.md,T-2139,in,own surface coda and the same whale staying up,leave surface,Azores; S300Z,first list
+theories/failed/companion-gain.md,T-2544,part,measures a companion's added value on top of the whale's own clock and gives the own-clock hit rate,leave surface,Dominica; Gulf of California; Bahamas; S06,first list
+theories/failed/companion-wait.md,T-1326,out,length of rest against a companion's clicking; the whale's own past sets the chance level but is not scored alone,,,named by a page of the first list
+theories/failed/cumulative-turn.md,T-59,part,asks about pulses inside another whale's clicks; earlier movement alone is scored with and without,turn or roll,Dominica; S19A; S06,named by one of those
+theories/failed/depth-direction.md,T-1581,part,"asks about another whale's click pace, but scores the whale's own speed carried on against a fitted history",depth,Dominica; Norway; S429C,named by one of those
+theories/failed/depth-retrace.md,T-693,part,"asks about another cue, but prints 'goes on as now' beside a fitted forecast",depth,Dominica,"named by the second reader, only its table of scores read"
+theories/failed/depth-surprise.md,T-784,out,another whale's click pace as cue; the baseline uses both whales' records,,,first list
+theories/failed/depth-trail.md,T-798,part,"another whale's earlier depth as cue, but B's own pace alone is scored",depth,Dominica; S01; S196T; S19A; S06,first list
+theories/failed/depthcurve.md,T-728,part,"asks about another cue, but prints 'goes on as now' beside a fitted forecast",depth,Dominica,"named by the second reader, only its table of scores read"
+theories/failed/depthflow.md,T-725,part,"asks about another cue, but prints 'goes on as now' beside a fitted forecast",depth,Dominica,"named by the second reader, only its table of scores read"
+theories/failed/depthreach.md,T-732,part,"another whale's coda clicks as cue, but the wearer's own preceding value (Prior) is scored",depth,Dominica; S19A; S06,first list
+theories/failed/depthsign.md,T-733,part,"another whale's coda clicks as cue, but the wearer's own preceding value (Prior) is scored",turn or roll,Dominica; S19A; S06,first list
+theories/failed/descent-beat.md,T-1827,in,own clicks and motion three minutes into a descent against how deep it will go,depth,Dominica; Norway; Azores; Gulf of Mexico; Mediterranean; Kaikoura; Delaware; S429C,first list
+theories/failed/descent-command.md,,part,cue is another whale's change of rhythm; shows that the wearer's own tilt came first and gives the share of own like moments that went deeper,depth (change over the next 20 s near the surface),Dominica; S01; S06,named by a page of the first list
+theories/failed/dialect-turn.md,T-329,part,"asks about another cue, but prints 'goes on as now' beside a fitted forecast",turn or roll,Dominica,"named by the second reader, only its table of scores read"
+theories/failed/dive-anchored.md,,part,asks about other voices before a dive; gives the wearer's own codas as a descriptive line,leave surface,Dominica; S06; S19A,first list
+theories/failed/dive-state.md,,out,"tie between coda type and the present dive state, nothing about the next move",,,first list
+theories/failed/dreams.md,T-1817,out,"when body jolts fall inside a rest; jolts do not warn of the end of a rest, but no forecast was scored",,,first list
+theories/failed/early-bend.md,T-601,in,"same whale's reversal of vertical direction around its own buzz, from the order of its first ten click gaps",turn or roll (sign of a ten-second depth slope before the first click against after click eleven),Dominica; S601Z; S590Z,named by a page of the first list
+theories/failed/echo-pace.md,T-624,out,the outcome is the time of the same whale's next click,,,first list
+theories/failed/eight-onsets.md,T-474,part,"another role's coda pace as cue, but the wearer's own vertical speed alone is scored and wins",depth,Dominica; S19A; S06,first list
+theories/failed/ending-change.md,T-1404,part,"the last gap of the whale's own call against its own change of speed, no forecast scored",depth,Dominica; S19A; S06,named by one of those
+theories/failed/equal-clicks.md,T-1971,out,"compares whales by body length, not a whale's own next move",,,first list
+theories/failed/far-edge.md,T-906,out,another whale's buzz as cue; the baseline uses both whales' records,,,first list
+theories/failed/fast-call-below.md,T-2084,in,caller's own opening tempo and own place at the call against where the same caller is 10 to 60 s later,depth,Dominica; S62R,first list
+theories/failed/feed-and-stay.md,T-1492,in,own buzzes so far against how much longer it hunts,length of dive or hunt (minutes left at minute 20),Norway; S429C,first list
+theories/failed/fifth-rank.md,T-1044,part,"asks about another cue, but prints 'goes on as now' beside a fitted forecast",turn or roll,Dominica,"named by the second reader, only its table of scores read"
+theories/failed/final-buzz.md,T-571,part,"another whale's lull as cue, but 'B only' is scored",last buzz,Norway; S160W,first list
+theories/failed/global-train-acceleration-pause.md,T-2630,out,the outcome is the length of the pause to the whale's next click train,,,first list
+theories/failed/good-hunt.md,T-1387,in,own feeding in the last hunt against the depth of the next,depth (nearness of the next hunt to the last),Norway; S429C,first list
+theories/failed/gulf-bend.md,T-1967,out,another whale's click count and B's depth bend under an unknown clock; no score of the own past alone,,,first list
+theories/failed/gulf-dive-order.md,T-1012,out,"method only, matches a plotted depth trace with a table to certify a clock",,,first list
+theories/failed/gulf-slowing.md,,part,cue is another click track; gives the scores of the second track's own history and of the base rate,end of hunt,Gulf of Mexico,first list
+theories/failed/gulf-turn.md,,part,cue is a companion's end of clicking; gives the recipient's own-history score,ascent,Gulf of Mexico; S174G; S344L; S400M; S180C,first list
+theories/failed/known-stop.md,T-1799,part,"warning from another whale's silence, with the whale's own hunts as the expectation",end of hunt,Norway; S429C; S06; S160W,first list
+theories/failed/last-buzz.md,T-1176,in,"same whale, whether this buzz is its last of the dive",last buzz,Dominica; S590Z,first list
+theories/failed/layer-gap.md,T-682,in,same whale's change of depth from this buzz to its next,depth,Dominica; S682D,first list
+theories/failed/long-return.md,#211,part,"cue is another whale's fast opening, but the listener's own descent is scored alone and wins",length of dive or hunt (no visit to 10 m or shallower for 20 more minutes),Dominica; S01; S06; S19A; W02,named by a page of the first list
+theories/failed/look-ahead.md,T-1920,in,same whale's own click gap against its own vertical speed 10 to 40 s later,depth (vertical speed over the next half minute),Dominica; Norway; Azores; Gulf of Mexico; S429C,named by a page of the first list
+theories/failed/minute-count.md,T-645,out,"a measurement check on two tags on one whale, no forecast",,,first list
+theories/failed/monterey-night.md,T-1673,out,"pace of click trains by day and night, whales not identified",,,first list
+theories/failed/next-move-again.md,T-1593,in,"same whale's leaving the surface, forecast from its own state, plus codas on its tag in the last minute (its own included)",leave surface,Dominica; Gulf of California; S06; S19A,named by a page of the first list
+theories/failed/own-return-clock.md,T-577,part,which of two whales reaches 30 m first; scores each whale's own previous interval against arrival order,length of rest,Dominica; Norway; S892R; S06,first list
+theories/failed/paired-stay.md,T-325,part,"cue is another tagged whale's fast opening, but the second whale's own descent is scored alone; a caller control repeats W02 on four later tags",length of dive or hunt (stays below 10 m for 20 minutes),Dominica; S01; S06,named by a page of the first list
+theories/failed/partner-silence.md,,part,cue is a companion's silence; the listener's own clock is the baseline and is scored,end of hunt,S429C,first list
+theories/failed/prior-dive-buzz.md,T-2343,in,"same whale, number of buzz minutes early in its next dive",buzz,Norway; S23,first list
+theories/failed/ramp-direction.md,T-600,in,"same whale's reversal of vertical direction over its own buzz, from the shape of that buzz",turn or roll (sign of vertical motion before against after the buzz),Dominica; S590Z,named by a page of the first list
+theories/failed/received-dive.md,T-1611,part,cue is another whale's coda; compares it with 'continue' and with the whale's elapsed travel time,leave surface,Azores; S117A,first list
+theories/failed/recipient-pitch.md,T01,part,"cue is another voice's fast opening, but holding the wearer's own pitch constant is scored and wins",turn or roll (change of nose angle over the next five seconds near the surface),Dominica; S01; S06; S19A,named by a page of the first list
+theories/failed/regular-time.md,T-216,part,"cue is another whale's clicking time, but the second whale's own history alone is scored and wins",other (seconds of regular clicking in the next minute; too few low minutes to judge the end of a hunt),Norway; S148M; S95T; S101T,named by a page of the first list
+theories/failed/remote-rhythm-vertical.md,#2348,part,"asks about another cue, but prints 'goes on as now' beside a fitted forecast",depth,Dominica,"named by the second reader, only its table of scores read"
+theories/failed/repeated-buzz.md,T-179,part,"asks about another whale's buzzes, but the whale's own history scores best on turning up or down",turn or roll,Norway; S148M; S160W,named by one of those
+theories/failed/restart-repeat.md,T-810,part,"another whale's buzz as cue, but B's own record (H) is scored",buzz,Norway; S148M; S160W,first list
+theories/failed/s299r-post-buzz-recovery.md,T-2674,out,the outcome is the click pace of the same whale's next search train,,,first list
+theories/failed/s429c-bottom-depth-click-pace.md,T-2677,out,"click pace against present depth, not a next move",,,first list
+theories/failed/s744a-search-to-buzz-transfer.md,T-2473,in,"same whale, whether its search-click train ends in a buzz",buzz,Azores; S744A,first list
+theories/failed/search-time.md,T-127,part,"asks about another whale's pace, but scores the whale's own history on the wait to its next buzz",time to the next buzz,Norway; S148M; S101B,named by one of those
+theories/failed/shared-foraging.md,T-95,part,"asks about other whales' buzzes, but scores the whale's own history on the next minute",buzz,Norway; S23,named by one of those
+theories/failed/shorter-rest.md,T-1656,out,length of rest against a companion's hunting; the whale's own past is not scored alone,,,first list
+theories/failed/silent-beat.md,T-1833,out,time of the first click after a pause,,,first list
+theories/failed/sleep-spin.md,T-1900,in,"which way a resting whale turns, with its own other rests as a side result (marginal)",turn or roll (slow turn during upright rest),Dominica; S06; S19A,first list
+theories/failed/slow-click-climb.md,T-2212,in,own slow click on the climb against its own way to the surface,ascent (speed of the climb to the surface),Norway; S300F,first list
+theories/failed/slow-click-surfacing.md,T-1870,in,"slow clicks after the last hunting click against a return to hunting, one hydrophone, caller not known to be the same whale",end of hunt / hunt again (no hunting for ten minutes),"hydrophone, place not stated",first list
+theories/failed/sound-at-the-tag.md,T-941,part,"asks about another cue, but prints 'goes on as now' beside a fitted forecast",depth,Norway,"named by the second reader, only its table of scores read"
+theories/failed/spectral-glide.md,T-644,part,"asks about another cue, but prints 'goes on as now' beside a fitted forecast",turn or roll,Dominica,"named by the second reader, only its table of scores read"
+theories/failed/stay-for-food.md,T-1445,part,cue is a companion's buzzes; one side check gives the listener's own buzzes against its further stay,length of dive or hunt (minutes left at minute 20),Dominica; Norway; Azores; Mediterranean; S429C,named by a page of the first list
+theories/failed/steering.md,T-498,part,"cue is another whale's rhythm and turn; gives scores of zero turn, repeat and own/pair history",turn or roll,Dominica; S01; S06; S19A,first list
+theories/failed/surface-buzz.md,T-191,part,"another whale's buzz as cue, but B's own surface history (H) is scored",leave surface,Norway; S148M; S160W,first list
+theories/failed/surface-event-latency.md,T-2047,out,counts of pressure coverage at record ends; no latency or forecast scored,,,first list
+theories/failed/tempo-step.md,T-600,in,same whale's reversal of vertical direction over a buzz,turn or roll,Dominica; S600Z; S590Z,first list
+theories/failed/timing-risk.md,T-156,out,the outcome is the timing of another whale's coda click,,,first list
+theories/failed/transit-click-pace-replication.md,T-2465,out,"click pace by direction of travel, replication",,,first list
+theories/failed/turn-excess.md,T-1307,part,"asks about another cue, but prints 'goes on as now' beside a fitted forecast",turn or roll,Dominica,"named by the second reader, only its table of scores read"
+theories/failed/unanswered-turn.md,T-1943,part,cue is another whale's missing reply to the whale's own coda; the baseline mixes own and partner's movement,turn or roll,Dominica; S19A; S06,first list
+theories/failed/w02-cycle-memory.md,#1917,in,"same whale's last excursion, own opening and own descent compared as forecasts of its next long stay",length of dive or hunt (no visit to 10 m or shallower within 20 minutes),Dominica; S01; S06; W02,named by a page of the first list
+theories/failed/w02-every-coda.md,#1937,in,"caller's own opening tempo on top of its own movement, against whether the same whale stays down 20 minutes","length of dive or hunt (no visit to 10 m or shallower within 1,200 s)",Dominica; S19A; S06,named by a page of the first list

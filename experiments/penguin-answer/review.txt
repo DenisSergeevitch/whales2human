@@ -1,0 +1,9 @@
+1. the planned forecast at 5 s, ours -2.0%. Made-up groups, 2,000 tries a row
+   true link 0.0: at or below ours in 12%, better than without the answer in 25%
+   true link 1.6: at or below ours in 8%, better than without the answer in 63%
+   true link 3.0: at or below ours in 3%, better than without the answer in 82%
+2. answers shuffled, 4,000 times a row
+   within the same date                       excess +6.7, shuffled +1.0 on average | p one-sided 0.007, two-sided 0.014
+   within the same activity and kind of call  excess +6.7, shuffled +0.6 on average | p one-sided 0.003, two-sided 0.006
+   within the same date and activity          excess +6.7, shuffled +3.2 on average | p one-sided 0.029, two-sided 0.058
+   within the same played recording           excess +6.7, shuffled +2.2 on average | p one-sided 0.021, two-sided 0.041

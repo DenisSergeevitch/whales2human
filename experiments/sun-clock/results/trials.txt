@@ -1,0 +1,73 @@
+Gulf dolphins, 6 series, 200 made-up tables a row: verdict on the clock | on summer time | middle 95% of the estimate
+   labels as assumed                    as assumed 0.80, cannot tell 0.20 | no summer time 0.76, cannot tell 0.22, summer time 0.02 | -0.2 to +1.7
+   shift +1 h                           cannot tell 0.76, as assumed 0.23, off, right to 2 h 0.01, OFF, WRONG 0.01 | no summer time 0.76, cannot tell 0.21, summer time 0.03 | +0.6 to +2.9
+   shift -4 h                           off, right to 2 h 0.69, cannot tell 0.32 | no summer time 0.73, cannot tell 0.25, summer time 0.02 | -4.3 to -2.0
+   shift -5 h                           off, right to 2 h 1.00 | no summer time 0.71, cannot tell 0.27, summer time 0.03 | -5.2 to -3.3
+   shift -8 h                           off, right to 2 h 0.99, OFF, WRONG 0.01 | no summer time 0.71, cannot tell 0.25, summer time 0.04 | -8.4 to -6.1
+   shift -10 h                          off, right to 2 h 0.99, cannot tell 0.01 | no summer time 0.79, cannot tell 0.17, summer time 0.04 | -10.3 to -8.1
+   summer time only                     cannot tell 0.61, as assumed 0.39 | summer time 0.71, cannot tell 0.26, no summer time 0.03 | +0.6 to +2.5
+   shift -5 h with summer time          off, right to 2 h 0.81, cannot tell 0.18 | summer time 0.67, cannot tell 0.30, no summer time 0.03 | -4.4 to -2.6
+   weak habit                           as assumed 0.60, cannot tell 0.40 | cannot tell 0.68, no summer time 0.31, summer time 0.01 | -0.4 to +2.0
+   weak habit, shift -5 h               off, right to 2 h 0.94, cannot tell 0.06 | cannot tell 0.69, no summer time 0.28, summer time 0.02 | -5.4 to -2.9
+   habit 2 h off the sun on average     as assumed 0.55, cannot tell 0.43, OFF, WRONG 0.02 | no summer time 0.63, cannot tell 0.34, summer time 0.03 | -1.3 to +2.8
+   habit moves 2 h with season          as assumed 0.76, cannot tell 0.24 | no summer time 0.60, cannot tell 0.36, summer time 0.04 | -0.5 to +2.1
+   habit by the clock, not the sun      as assumed 0.80, cannot tell 0.20 | no summer time 0.68, cannot tell 0.29, summer time 0.03 | -0.2 to +1.9
+   a third of the places click by day   cannot tell 0.86, as assumed 0.14 | cannot tell 0.72, no summer time 0.27, summer time 0.01 | -11.4 to +10.9
+   all click the other way round        cannot tell 0.94, OFF, WRONG 0.06 | no summer time 0.79, cannot tell 0.18, summer time 0.04 | -11.9 to +11.9
+Pacific white-sided dolphins, 4 series, 200 made-up tables a row: verdict on the clock | on summer time | middle 95% of the estimate
+   labels as assumed                    as assumed 0.76, cannot tell 0.23, OFF, WRONG 0.01 | cannot tell 0.65, no summer time 0.30, summer time 0.05 | -0.8 to +2.5
+   shift +1 h                           cannot tell 0.62, as assumed 0.33, off, right to 2 h 0.03, OFF, WRONG 0.01 | cannot tell 0.68, no summer time 0.29, summer time 0.03 | +0.3 to +3.2
+   shift -4 h                           off, right to 2 h 0.61, cannot tell 0.39 | cannot tell 0.66, no summer time 0.31, summer time 0.04 | -4.6 to -2.0
+   shift -5 h                           off, right to 2 h 0.94, cannot tell 0.07 | cannot tell 0.60, no summer time 0.36, summer time 0.04 | -5.7 to -2.8
+   shift -8 h                           off, right to 2 h 0.98, OFF, WRONG 0.01 | cannot tell 0.62, no summer time 0.34, summer time 0.03 | -8.4 to -5.6
+   shift -10 h                          off, right to 2 h 0.93, cannot tell 0.07, OFF, WRONG 0.01 | cannot tell 0.61, no summer time 0.36, summer time 0.03 | -10.7 to -7.9
+   summer time only                     cannot tell 0.56, as assumed 0.42, OFF, WRONG 0.02 | cannot tell 0.64, summer time 0.34, no summer time 0.03 | +0.1 to +2.8
+   shift -5 h with summer time          off, right to 2 h 0.77, cannot tell 0.23, as assumed 0.01 | cannot tell 0.60, summer time 0.36, no summer time 0.03 | -5.2 to -2.0
+   weak habit                           cannot tell 0.51, as assumed 0.49, OFF, WRONG 0.01 | cannot tell 0.90, no summer time 0.08, summer time 0.02 | -0.6 to +2.3
+   weak habit, shift -5 h               off, right to 2 h 0.84, cannot tell 0.16 | cannot tell 0.91, no summer time 0.07, summer time 0.03 | -5.8 to -2.5
+   habit 2 h off the sun on average     as assumed 0.63, cannot tell 0.33, OFF, WRONG 0.04 | cannot tell 0.67, no summer time 0.31, summer time 0.03 | -2.1 to +3.3
+   habit moves 2 h with season          as assumed 0.71, cannot tell 0.29 | cannot tell 0.64, no summer time 0.33, summer time 0.04 | -0.6 to +2.1
+   habit by the clock, not the sun      as assumed 0.79, cannot tell 0.21, OFF, WRONG 0.01 | cannot tell 0.56, no summer time 0.40, summer time 0.04 | -0.7 to +2.2
+   a third of the places click by day   cannot tell 0.83, as assumed 0.17, OFF, WRONG 0.01 | cannot tell 0.85, no summer time 0.13, summer time 0.02 | -11.5 to +11.6
+   all click the other way round        cannot tell 0.85, OFF, WRONG 0.15 | cannot tell 0.67, no summer time 0.33, summer time 0.01 | -11.9 to +11.9
+Western North Atlantic, 11 series, 200 made-up tables a row: verdict on the clock | on summer time | middle 95% of the estimate
+   labels as assumed                    as assumed 0.89, cannot tell 0.10, OFF, WRONG 0.01 | no summer time 0.96, cannot tell 0.04 | -0.7 to +2.1
+   shift +1 h                           cannot tell 0.49, as assumed 0.45, off, right to 2 h 0.05, OFF, WRONG 0.01 | no summer time 0.90, cannot tell 0.09, summer time 0.01 | +0.1 to +3.3
+   shift -4 h                           off, right to 2 h 0.66, cannot tell 0.32, as assumed 0.03 | no summer time 0.95, cannot tell 0.04, summer time 0.01 | -4.6 to -1.7
+   shift -5 h                           off, right to 2 h 0.98, cannot tell 0.01 | no summer time 0.92, cannot tell 0.07, summer time 0.01 | -5.6 to -3.1
+   shift -8 h                           off, right to 2 h 1.00 | no summer time 0.90, cannot tell 0.07, summer time 0.03 | -8.7 to -5.7
+   shift -10 h                          off, right to 2 h 0.94, cannot tell 0.04, OFF, WRONG 0.02 | no summer time 0.93, cannot tell 0.06, summer time 0.01 | -10.7 to -7.7
+   summer time only                     as assumed 0.70, cannot tell 0.28, OFF, WRONG 0.01 | summer time 0.93, cannot tell 0.06, no summer time 0.01 | -0.1 to +2.8
+   shift -5 h with summer time          off, right to 2 h 0.80, cannot tell 0.20, as assumed 0.01 | summer time 0.91, cannot tell 0.07, no summer time 0.02 | -4.8 to -2.0
+   weak habit                           as assumed 0.82, cannot tell 0.17 | no summer time 0.52, cannot tell 0.45, summer time 0.04 | -0.8 to +2.3
+   weak habit, shift -5 h               off, right to 2 h 0.98, cannot tell 0.02 | no summer time 0.51, cannot tell 0.46, summer time 0.03 | -5.6 to -3.1
+   habit 2 h off the sun on average     as assumed 0.69, cannot tell 0.24, OFF, WRONG 0.07 | no summer time 0.89, cannot tell 0.11, summer time 0.01 | -1.8 to +3.6
+   habit moves 2 h with season          as assumed 0.89, cannot tell 0.12 | no summer time 0.82, cannot tell 0.14, summer time 0.04 | -0.8 to +2.2
+   habit by the clock, not the sun      as assumed 0.89, cannot tell 0.12 | no summer time 0.91, cannot tell 0.07, summer time 0.03 | -0.9 to +2.3
+   a third of the places click by day   cannot tell 0.83, as assumed 0.17 | cannot tell 0.68, no summer time 0.29, summer time 0.03 | -10.4 to +9.6
+   all click the other way round        cannot tell 0.83, OFF, WRONG 0.17 | no summer time 0.93, cannot tell 0.06, summer time 0.01 | -11.9 to +11.9
+Hawaii, 12 series, 200 made-up tables a row: verdict on the clock | on summer time | middle 95% of the estimate
+   labels as assumed                    as assumed 0.97, cannot tell 0.03 | no summer time 0.83, cannot tell 0.14, summer time 0.03 | -0.1 to +1.4
+   shift +1 h                           cannot tell 0.81, as assumed 0.19 | no summer time 0.88, cannot tell 0.10, summer time 0.03 | +1.0 to +2.5
+   shift -4 h                           off, right to 2 h 0.75, cannot tell 0.25 | no summer time 0.81, cannot tell 0.14, summer time 0.05 | -4.0 to -2.6
+   shift -5 h                           off, right to 2 h 0.99, cannot tell 0.01 | no summer time 0.85, cannot tell 0.12, summer time 0.03 | -5.0 to -3.4
+   shift -8 h                           off, right to 2 h 1.00 | no summer time 0.83, cannot tell 0.14, summer time 0.03 | -8.1 to -6.5
+   shift -10 h                          off, right to 2 h 1.00 | no summer time 0.84, cannot tell 0.12, summer time 0.03 | -10.0 to -8.3
+   summer time only                     as assumed 0.54, cannot tell 0.46 | summer time 0.84, cannot tell 0.12, no summer time 0.04 | +0.7 to +2.2
+   shift -5 h with summer time          off, right to 2 h 0.93, cannot tell 0.07 | summer time 0.85, cannot tell 0.13, no summer time 0.02 | -4.4 to -2.8
+   weak habit                           as assumed 0.76, cannot tell 0.24 | cannot tell 0.65, no summer time 0.33, summer time 0.03 | -0.1 to +1.5
+   weak habit, shift -5 h               off, right to 2 h 0.98, cannot tell 0.01 | cannot tell 0.59, no summer time 0.39, summer time 0.03 | -5.1 to -3.4
+   habit 2 h off the sun on average     as assumed 0.68, cannot tell 0.31, OFF, WRONG 0.01 | no summer time 0.81, cannot tell 0.17, summer time 0.01 | -0.6 to +2.4
+   habit moves 2 h with season          as assumed 0.90, cannot tell 0.10 | no summer time 0.65, cannot tell 0.32, summer time 0.04 | -0.0 to +1.6
+   habit by the clock, not the sun      as assumed 0.94, cannot tell 0.06 | no summer time 0.83, cannot tell 0.14, summer time 0.04 | -0.0 to +1.5
+   a third of the places click by day   cannot tell 0.89, as assumed 0.12 | cannot tell 0.73, no summer time 0.26, summer time 0.01 | -11.0 to +7.9
+   all click the other way round        cannot tell 0.97, OFF, WRONG 0.03 | no summer time 0.83, cannot tell 0.14, summer time 0.04 | -11.9 to +11.4
+ship surveys, 41 with 10 or more dates, 20 made-up tables each
+   labels universal                 universal, the other clock has sightings in the dark 0.870, cannot tell 0.120, universal, by the middle of the day only 0.011
+   labels legal                     legal, the other clock has sightings in the dark 0.874, cannot tell 0.121, legal, by the middle of the day only 0.005
+   labels legal, watch 2 h later    legal, the other clock has sightings in the dark 0.833, cannot tell 0.165, legal, by the middle of the day only 0.002
+trips off the Azores, 200 made-up tables each
+   monicet-azores, labels legal: legal time 0.76, cannot tell 0.24
+   monicet-azores, labels universal: universal time 0.76, cannot tell 0.24
+   futurismo-azores, labels legal: legal time 0.79, cannot tell 0.21
+   futurismo-azores, labels universal: universal time 0.82, cannot tell 0.18
