@@ -50773,9 +50773,15 @@ as PLOTS.pdf in the same external folder. No manual adjustments.
 "$P" -m pip install PyMuPDF==2.3
 "$P" -I experiments/buzz-marks/plots.py read "$D/PLOTS.pdf" "$D/pages.npz"
 "$P" -I experiments/lull_repair.py "$D/data.Rdata" "$D/pages.npz" --details --blocks
+"$P" -I experiments/lull_repair.py "$D/data.Rdata" "$D/pages.npz" --edges
 ~~~
 
 Expect 78 panels, 10,190 circles and 140 / 117 restored marks.
+The optional [boundary check](../theories/failed/paired-lull.md#two-boundary-flags-can-reverse-the-sign)
+switches S160W rows 5379 and 14429 individually and together.
+Compare each both, train and test equal line (baseline, updated,
+rotated losses). Subtract the second from the first. Expect −.000336,
+−.000092 and +.000067 for both pools changed.
 Membership lines show experiment, common rows, removed, added and
 changes to cue, outcome and features among common rows. Training
 and test labels identify the two sources of cases. Added lines

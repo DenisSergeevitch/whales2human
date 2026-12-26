@@ -97,6 +97,38 @@ to no recent B start, 794 / 754 to A coverage, 797 / 661 to no prior
 A start and four each to follow-up. No field losses or training
 abstentions. There are 65 gaps among 500 restored tests.
 
+## Two boundary flags can reverse the sign
+
+[PR #3271](https://github.com/DenisSergeevitch/whales2human/pull/3271)
+reported 141 additions on 244a and 116 on 255b. After seeing
+[@Waland2's audit plan](https://github.com/DenisSergeevitch/whales2human/pull/3375)
+we [reproduced the difference](https://github.com/DenisSergeevitch/whales2human/pull/3355)
+on the S300F overview pages. That [two-row check](https://github.com/TeaOwl/whales2human/blob/4fb89ae268f9d500cab7da2f4b874c4de7a71787/experiments/buzz_turn_events.py) used
+[S2648R](../../SOURCES.md#s2648r-norwegian-sound-intervals)
+from Burslem, Miller and Isojunno to verify all 257 detailed additions.
+At one-based S160W row 5379, the nearest start was 0.559 s
+**before** the boundary, at 14429 it was 0.041 s **after**.
+Reading SVG coordinates put both on opposite sides. Keep 140/117
+as the primary repair. The following post hoc sensitivity uses the
+other two flags individually and jointly with the same 25 nearest neighbours
+rule, refitting on the other experiments each time.
+
+| Difference from detailed repair | Tests | Both pools changed | Training only | Test only |
+| --- | ---: | ---: | ---: | ---: |
+| None | 500 | −.000494 | −.000494 | −.000494 |
+| Set 5379 to one | 502 | −.000336 | −.000470 | −.000360 |
+| Set 14429 to zero | 499 | −.000092 | −.000491 | −.000095 |
+| Both changes | 501 | +.000067 | −.000466 | +.000039 |
+
+Entries are equal-experiment savings over the baseline in that run.
+The first change admits B rows 5380 and 6015. The second removes
+14430. Each also changes one cue on a shared decision. No shared
+target flips. An independent scan with rescaled distances confirmed
+all nine new gains. The two changes together yield .101880 loss
+versus .101947 baseline and .103280 rotated. This alternative would
+be **inconclusive**. It misses the .001 requirement and omitting
+experiment 8 leaves −.000769. Neither reading gives a useful lead.
+
 ## Limits
 
 This is a post hoc repair on the same four deployments. The independent

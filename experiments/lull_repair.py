@@ -60,7 +60,33 @@ def changes(old, new):
               sum(a[k].features != b[k].features for k in both))
 
 
-def run(path, pages, details, blocks):
+def boundaries(tags, baseline, details):
+    # One-based S160W positions from the two overview readings in #3355.
+    for label, flips in [("5379", {5379: 1}), ("14429", {14429: 0}),
+                         ("both", {5379: 1, 14429: 0})]:
+        modified = {name: rows.copy() for name, rows in tags.items()}
+        found = set()
+        for name in ("244a", "255b"):
+            for tick, (i, row, keep) in tags[name].items():
+                if i in flips:
+                    if row.BUZZ_pres != 1-flips[i]:
+                        raise ValueError("Unexpected boundary flag")
+                    modified[name][tick] = i, row._replace(BUZZ_pres=flips[i]), keep
+                    found.add(i)
+        if found != flips.keys():
+            raise ValueError("Missing boundary")
+        print("boundary", label)
+        pool = [q for exp, pair in study.PAIRS.items() for b, a in (pair, pair[::-1])
+                for q in study.select(exp, b, modified[b], modified[a])]
+        changes(baseline, pool)
+        before, after = [{q.row for q in cases} for cases in (baseline, pool)]
+        print("added and removed", sorted(after-before), sorted(before-after))
+        for which, train, test in [("both", pool, pool), ("train", pool, baseline),
+                                   ("test", baseline, pool)]:
+            study.report(which, list(study.predict(test, details, training=train)))
+
+
+def run(path, pages, details, blocks, edges=False):
     versions = repair(path, pages)
     pools = {}
     for name, tags in versions.items():
@@ -69,6 +95,9 @@ def run(path, pages, details, blocks):
                        for q in study.select(exp, b, tags[b], tags[a])]
         if name != "published":
             changes(pools["published"], pools[name])
+    if edges:
+        boundaries(versions["filled"], pools["filled"], details)
+        return
     for train, test in [("published", "published"), ("filled", "filled"),
                         ("dropped", "dropped"), ("filled", "published"),
                         ("published", "filled")]:
@@ -94,5 +123,6 @@ if __name__ == "__main__":
     parser.add_argument("pages", type=Path)
     parser.add_argument("--details", action="store_true")
     parser.add_argument("--blocks", action="store_true")
+    parser.add_argument("--edges", action="store_true")
     args = parser.parse_args()
-    run(args.file, args.pages, args.details, args.blocks)
+    run(args.file, args.pages, args.details, args.blocks, args.edges)
