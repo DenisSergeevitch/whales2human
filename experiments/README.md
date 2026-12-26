@@ -1,4 +1,7 @@
 # Reproduce the findings
+
+[T-3423 · Earlier BLE models against the AR40 bearings](ble-departure-models/README.md) · [Plan](ble-departure-models/plan.md). The median error fell from 20.41° at the reported reference to 8.21° with the ship shift and 4.52° with the anchored projection. The required 5° advantage failed.
+
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
 

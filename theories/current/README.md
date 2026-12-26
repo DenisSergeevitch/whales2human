@@ -17,6 +17,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 ## Open tracks
 
+[T-3423 · Earlier BLE models against the AR40 bearings](ble-departure-models.md) · @eugeneasib · [#3423](https://github.com/DenisSergeevitch/whales2human/pull/3423). The median error fell from 20.41° at the reported reference to 8.21° with the ship shift and 4.52° with the anchored projection. The required 5° advantage failed. Check both frozen models on another approach with known emitter position.
+
 [T-3189 · Faster ongoing turns](ongoing-turn-innovation.md) had no matched comparison on eight reused dates. Check coverage and turn-phase support on synchronized paired tags before scoring heading changes.
 
 [T-2960 · Gaps within archive dives](transit-dive-boundaries.md) compares 437 Norwegian dives with 237 ten-minute segments. Continuous audio and measured strokes could distinguish silent glides from missed detections.
