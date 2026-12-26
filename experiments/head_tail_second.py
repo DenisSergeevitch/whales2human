@@ -353,6 +353,8 @@ def facts(L, calls):
     big = [c for c in calls if (c["day"], c["tag"]) == BIG and c["role"] == "o" and c["n"] == 4]
     L.append("  sw061b four-click rows of other whales: %d, with caller number 2: %d" %
              (len(big), sum(float(c["who"]) == 2 for c in big)))
+    clip = Counter(c["role"] for c in calls if c["n"] == 4 and 2 <= c["line"] <= 219)
+    L.append("  four-click rows on lines 2 to 219, the stereo clips of T-748: other %d, wearer %d" % (clip["o"], clip["w"]))
     L.append("  four-click rows with a gap under 0.1 ms: " +
              ", ".join("line %d (%s, %s)" % (c["line"], c["tag"], c["lab"]) for c in calls if c["n"] == 4 and min(c["g"]) < 1e-4))
     five = [c for c in calls if c["five"]]

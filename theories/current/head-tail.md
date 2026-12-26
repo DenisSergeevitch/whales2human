@@ -16,10 +16,10 @@ would still have said "ruled out" in 181 of 200 plants. The plan allows
 **A four-click row need not be a four-click call** *(post hoc)*. Four of
 all 312 rows have a second view on another tag of that day, and all four
 second views have five clicks. In two the missing click is the last one:
-by the caller labels, once on a tag far from the caller, as the rival
-says, and once on the caller's own tag. In the other two, the extra mark
-is one that the five-click view enters for two overlapping calls, so
-whether the call had four or five clicks stays open.
+by the caller labels, once on another whale's tag and once on the
+caller's own. Distance is not shown as the reason in either. In the other
+two, the extra mark is one that the five-click view enters for two
+overlapping calls, so whether the call had four or five clicks stays open.
 
 **What the shapes say** *(post hoc)*. Of 239 four-click rows of other
 whales, 2 have the shape of a cut 1+1+3 by our rule, and 0 to 6 by
@@ -122,11 +122,20 @@ four:
 
 The shared clicks agree within 0.03, 0.82, 0.24 and 2.77 ms.
 
-- **Two rows are cut calls.** Line 2683 is what the rival predicts: the
-  far tag lacks the last click. Line 2194 is the reverse. The caller's own
-  tag lacks it, and the far tag has it. It is also the only head match of
-  a wearer by the tighter rule below. Why the clicks are missing cannot be
-  seen in a table.
+- **Two rows read as cut calls.** By the caller labels, line 2683 has the
+  direction the rival predicts: another whale's tag lacks the last click.
+  Line 2194 is the reverse. The caller's own tag lacks it, and another
+  whale's tag has it. It is also the only head match of a wearer by the
+  tighter rule below.
+- **Distance is not shown as the reason.** The rival needs a caller far
+  enough away for its last click to be faint. [T-297](pair-range.md) found
+  that calls credited to either whale reached both tags with nearly the
+  same delay: over the day the path difference was 1.9 m on sw091a/b and
+  0.1 m on sw090a/b. One of its bouts, S01 rows 2695–2735, covers line
+  2683 (S01 row 2719). For sw091a/b [T-208](own-tag-reply.md) puts the two whales about 1 m
+  apart if the labels are right, and cannot exclude one source credited to
+  both tags. The [pulse intervals](pair-voice.md) of that day do fit two
+  whales. Why the clicks are missing cannot be seen in a table.
 - **Two rows are open.** In the five-click view the extra mark lies within
   0.05 ms of a click of an overlapping call. In the four-click view the
   same moment is marked too, but only for the other call.
@@ -236,7 +245,7 @@ on the data.
 | First version | Now |
 | --- | --- |
 | The test failed because its tolerance could not see a lost last click. | That is one of two faults. A perfect rule fails the planted check as well. |
-| Most short calls are "a regular type (`4R2`)" that matches the merged shape "by coincidence". | The label does not show this. Two of the four rows with a second view are cut calls and two are open. |
+| Most short calls are "a regular type (`4R2`)" that matches the merged shape "by coincidence". | The label does not show this. Two of the four rows with a second view read as cut calls and two are open. |
 | "Without that tag-day, other whales have no excess of four-click calls at all." | The sign of what is left depends on the rows chosen. |
 | "Other whales have 3 four-click calls and wearers none" after 31 March 2015. | 35 and 5. Only three could be classified. |
 | About 35 more head matches expected, and at most 10.9 lost clicks (0.87%), "the number to use". | Withdrawn. Both use the recall over all dates. On the day that matters it is 33%, not 58%. |
@@ -253,10 +262,17 @@ Merged:
 - [T03 · Which coda labels survive losing an endpoint?](../failed/edge-types.md)
   ([#1014](https://github.com/DenisSergeevitch/whales2human/pull/1014))
   cut the first or last click from 1,911 labelled fives of 2010–2012 and
-  asked which type they then resemble. It found that labels cannot
-  separate cut fives from real fours (100 of 333 fours misread) and asked
-  for calls marked twice, independently. This page adds roles, other dates
-  (2014–2016) and four rows with a second view, marked by the same team.
+  let a classifier of gaps, which allows for a lost end click, name the
+  type. It misread 297 of them without their last click (16%), 348 without
+  their first (18%) and 100 of 333 real fours (30%), 98 of these as fives.
+  Most were read correctly. Its planned prediction, at least five points
+  more errors after a lost first click, failed. It asked for calls marked
+  twice, independently. This page adds roles, other dates (2014–2016) and
+  four rows with a second view, marked by the same team.
+- [T-297](pair-range.md), [T-208](own-tag-reply.md) and
+  [#747](pair-voice.md) timed and compared the calls that the same two tag
+  pairs share. They limit what line 2683 can say, see
+  [above](#what-the-second-tag-shows).
 - [T-1554](missed-click-slope.md#where-it-is-weak) compared 402 calls on
   two tags of these days: 11 differ in click count (2.7%).
 - [T-2698](ending-sound.md) searched the sound of 16 long calls of 2 March
@@ -278,8 +294,9 @@ Open on 26 December:
   start in 3. Where one view was the caller's own tag, the own view ended
   first 3 times and the far view never. On its scored dates 77 calls
   differ once at each end. **Our four rows are among its calls**: S01
-  lines 2228/2516, 2160/2445 and 2301/2598, and 2719/2789, its one early
-  ending of a far view. It counts 2301/2598 as a difference at the start.
+  lines 2719/2789, its one early ending of a view it calls far, which it
+  names, and 2228/2516, 2160/2445 and 2301/2598, which we found by running
+  its program on the development dates. It counts 2301/2598 as a difference at the start.
   By the table above, that one is a click entered for two calls.
 - [#3074](https://github.com/DenisSergeevitch/whales2human/pull/3074)
   lists the S19A rows that repeat a call of another tag. It reports that
@@ -308,13 +325,13 @@ python3 -I experiments/head_tail_review.py --s19a "$D/S19A/dswp-2014-2016-retagg
 python3 -I experiments/head_tail_second.py --s19a "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" --out experiments/head-tail/second.txt
 ```
 
-Under half a minute in all. The programs write every output themselves,
+Under a minute in all. The programs write every output themselves,
 and the seeds are fixed. `head_tail.py`, `head_tail_posthoc.py` and
 `head_tail_check.py` read the 27 May sheets. `head_tail.py` checks the
 sheets and the S19A file against their known checksums.
 
 **Next.** Listen past the last mark where the short rows are. The
-[stereo clips](../../SOURCES.md#s07-wham-clips) of 2 March 2015 cover part
-of sw061b, and T-2698 has a search for unmarked clicks that works on them.
-Mark the four-click calls of other whales in those clips blind to the
-table. A new planted check should swap calls in, not add them.
+[stereo clips](../../SOURCES.md#s07-wham-clips) of 2 March 2015 hold 46
+four-click rows of other whales on sw061b (S19A lines 2 to 219, by the
+join of [#748](caller-audio.md)), and T-2698 has a search for unmarked
+clicks that works on them. Mark these 46 blind to the table. A new planted check should swap calls in, not add them.
