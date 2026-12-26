@@ -1,6 +1,6 @@
 # Plan: the water that was measured, hour by hour, against whales in Jordan Basin
 
-Written 26 December 2026, 18:50 UTC, before this current or these distances were put to the movement of any whale. Owner @abarsegov, with a Claude Code agent.
+Written 26 December 2026, public at 18:48 UTC in 1e85d477672, before this current or these distances were put to the movement of any whale. Owner @abarsegov, with a Claude Code agent.
 
 **The question.** Whales heard together inside the Gulf of Maine swim alike. Does the water that carries them all make it? [Three tests](../../discoveries/gulf-water.md) left that open. Each had a weak point: a current from a model, for days of another year, and distances that may have been too large. Now both are measured. [@lemonleks](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8099338120) worked out how far away the whales are from the echoes of each click, and put beside it what buoy M01 in Jordan Basin measured in every hour of 2022 and 2023.
 

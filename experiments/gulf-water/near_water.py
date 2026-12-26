@@ -8,7 +8,7 @@ As carry.py, but nothing is assumed about how fast a whale swims. A stranger bri
 unknown gets the range of a whale of the same place that drifts about as fast.
 
 Strangers near a bearing come from the same recorder. As first scored they came from any recorder of the place, though bearings of two recorders cannot be compared.
-With --as-scored at the end it does that again."""
+With --as-scored at the end it does that again. With --distances the ranges are those of @lemonleks (measured/ranges.csv) without Wilkinson Basin."""
 import csv
 import gzip
 import sys
@@ -27,7 +27,16 @@ from again import AWAY, NEAR, when                                              
 from carry import AS_SCORED, DEG, FAST, PLACE, SEASON, Pairs, ear, model, rate, z      # noqa: E402
 
 TRACKS, RANGES = HERE.parent / "aeon" / "built-inside.csv.gz", HERE / "ranges.csv"
+THEIRS = "--distances" in sys.argv
+if THEIRS:
+    sys.argv.remove("--distances")
+    RANGES = HERE / "measured" / "ranges.csv"
 ALIKE, FEW, TRIES, LIMIT = 10, 5, 4000, 0.05                                          # whales with the nearest drift; strangers wanted near the bearing; tries; the rule
+
+
+def ranges():
+    """recording and whale -> range. @lemonleks asks not to use theirs in Wilkinson Basin"""
+    return {(r["recording"], int(r["whale"])): float(r["range_m"]) for r in csv.DictReader(open(RANGES)) if not (THEIRS and r["station_day"].startswith("aeon5"))}
 
 
 def whales():
@@ -41,7 +50,7 @@ def whales():
 
 class Measured:
     def __init__(self):
-        far = {(r["recording"], int(r["whale"])): float(r["range_m"]) for r in csv.DictReader(open(RANGES))}
+        far = ranges()
         files, pool, self.rows, own, self.any = whales(), [], [], [], [0, 0]
         for (name, day), v in files.items():
             pool += [(PLACE[day[:5]], when(day), w[:, 1].mean(), *rate(w), far[name, i]) for i, w in v if (name, i) in far and len(w) >= 4]

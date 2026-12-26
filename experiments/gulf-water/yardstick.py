@@ -7,7 +7,9 @@
     python3 yardstick.py score RECORDER=NORTH:SWAPPED [...]     the planned score
 
 A whale that water carries turns its bearing by current / distance. The tide is known to the hour, so the whales' answer to it gives the mean of 1 / distance,
-with nothing assumed about distance, depth or speed. If the tide moves them little, no other water of the model moves them much."""
+with nothing assumed about distance, depth or speed. If the tide moves them little, no other water of the model moves them much.
+
+With --distances: ranges of @lemonleks, and in power a whale has its own range where there is one. The others are dealt one as before."""
 import csv
 import gzip
 import json
@@ -20,10 +22,10 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 import north as N                                                                     # noqa: E402
 from carry import DEG, PLACE, model, rate                                             # noqa: E402
-from near_water import ALIKE, FAST, LIMIT, TRIES, Measured, whales                    # noqa: E402
+from near_water import ALIKE, FAST, LIMIT, THEIRS, TRIES, Measured, ranges, whales                    # noqa: E402
 
 T, HOURS = N.T, N.T.HOURS
-CURRENTS, FRAMES = HERE / "currents.csv.gz", HERE / "frames.json"
+CURRENTS, FRAMES, EXPECTED = HERE / "currents.csv.gz", HERE / "frames.json", HERE / ("yardstick-expected-theirs.json" if THEIRS else "yardstick-expected.json")
 KEY = {("aeon2", "AMAR507"): "2022-507", ("aeon2-ecs", "AMAR507"): "2024-507", ("aeon4", "AMAR504"): "2022-504", ("aeon4-job", "AMAR929"): "2023-929", ("aeon5-wib", "AMAR696"): "2023-696"}
 ENTRANCE = {"aeon1/AMAR511": ("AMAR511", -141.9, "yes"), "aeon1-nec/AMAR700": ("AMAR700", 123.0, "yes"), "aeon1-nec/AMAR370": ("AMAR370", -142.8, "yes")}
 FACTORS = (1, 1.5, 2, 3)
@@ -134,6 +136,10 @@ def made_up(a):
     pool, rng, out = Measured().pool, np.random.default_rng(3), {}
     h, b, d, e = tracks()[key]
     r = np.array([pool[rng.choice(np.argsort(abs(abs(pool[:, 2]) - abs(x)))[:ALIKE], size=sets), 4] for x in d])
+    if THEIRS:
+        far = ranges()
+        own = [far.get((name, i)) for (name, day), v in whales().items() if (day[:-8], name.split(".")[0]) == key for i, w in v if len(w) >= 4]
+        r = np.array([row if x is None else np.full(sets, x) for x, row in zip(own, r, strict=True)])
     near = [np.flatnonzero(abs(N.turned(b - x)) < 30) for x in b]
     for kind in ("mean", "top"):
         w = water(tide(PLACE[key[0][:5]], kind), h)
@@ -204,9 +210,9 @@ if __name__ == "__main__":
             for label, n, mean, x in p.imap(made_up, jobs):
                 out[label] = x
                 print(f"{label}: {n} whales, mean of 1/distance put in {mean:.3f} per km. Found, with error of one set:", "; ".join(f"{k} {a:.3f} ± {s:.3f}" for k, (a, s) in x.items()), flush=True)
-        json.dump(out, open(HERE / "yardstick-expected.json", "w"), indent=1)
+        json.dump(out, open(EXPECTED, "w"), indent=1)
     elif what == "score":
-        F, E, tr = json.load(open(FRAMES)), json.load(open(HERE / "yardstick-expected.json")), tracks()
+        F, E, tr = json.load(open(FRAMES)), json.load(open(EXPECTED)), tracks()
         given, name = dict(x.split("=") for x in sys.argv[2:]), {v: k for k, v in KEY.items()}
         parts, labels = [], sorted(given)
         for g in labels:
