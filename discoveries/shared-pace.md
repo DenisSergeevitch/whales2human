@@ -73,7 +73,7 @@ Each click is a series of pulses, and their spacing grows with the body ([Gordon
 
 - The same whales may return in several recordings of a day. The interval is therefore taken over station-days, but days in a row are not independent either.
 - In the test recordings whales on opposite sides of the recorder, 90 to 180 degrees apart, are not alike (+0.02, -0.27 to 0.34). In the first set they are (+0.44, 0.18 to 0.65). We do not know why.
-- Species was told by pitch and rhythm, not seen.
+- Species was told by pitch and rhythm, not seen. Without the days on which other animals were probably heard, pace at Savannah Deep and Wilmington is [+0.61 (0.36 to 0.80)](../experiments/which-animal/README.md). Off Cape Hatteras and Jacksonville there was no such day.
 
 ## What to keep
 

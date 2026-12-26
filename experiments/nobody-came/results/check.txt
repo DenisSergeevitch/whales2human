@@ -1,0 +1,39 @@
+T-2752 days: nearest real arrival 40 steps away (more than 36 wanted), change of the hour of the day [0]; next arrival within a week, real 0.72, moved 0.76
+T-2752 year: nearest real arrival 37 steps away (more than 36 wanted), change of the hour of the day [0]; next arrival within a week, real 0.72, moved 0.74
+T-2769 days: nearest real arrival 16 steps away (more than 15 wanted), change of the hour of the day [0]; next arrival within a week, real 0.99, moved 0.99
+T-2769 year: nearest real arrival 16 steps away (more than 15 wanted), change of the hour of the day [0]; next arrival within a week, real 0.99, moved 0.99
+T-2672 days: nearest real arrival 13 steps away (more than 12 wanted), change of the hour of the day [0]; next arrival within a week, real 0.64, moved 0.65
+T-2672 year: nearest real arrival 13 steps away (more than 12 wanted), change of the hour of the day [0]; next arrival within a week, real 0.65, moved 0.63
+T-2706 days: nearest real arrival 25 steps away (more than 24 wanted), change of the hour of the day [0]; next arrival within a week, real 1.00, moved 1.00
+T-2757 days: nearest real arrival 5 steps away (more than 4 wanted), change of the hour of the day [0]; next arrival within a week, real 0.88, moved 0.90
+T-2757 year: nearest real arrival 5 steps away (more than 4 wanted), change of the hour of the day [0]; next arrival within a week, real 0.88, moved 0.88
+T-2774 days: nearest real arrival 73 steps away (more than 72 wanted), change of the hour of the day [0]; next arrival within a week, real 0.52, moved 0.47
+T-2774 year: nearest real arrival 73 steps away (more than 72 wanted), change of the hour of the day [0]; next arrival within a week, real 0.52, moved 0.52
+T-2777 days: nearest real arrival 4 steps away (more than 0 wanted), change of the hour of the day [0]; next arrival within a week, real 0.17, moved 0.26
+T-2777 year: nearest real arrival 4 steps away (more than 0 wanted), change of the hour of the day [0]; next arrival within a week, real 0.17, moved 0.30
+T-2672 days 400 mean -0.0 sd 8.0 median -0.3; false loss 5, gain 0; range off 0 14 above, 8 below; mirror -1.1; as far as the page 0.444; loss at least as large 83
+T-2672 hit 200 mean +0.6 sd 8.0 median +0.9; false loss 3, gain 0; range off 0 5 above, 3 below; mirror -0.1; as far as the page 0.473; loss at least as large 44
+T-2672 plant 100 mean +9.2 sd 7.4 median +8.8; false loss 12, gain 0; range off 0 26 above, 0 below; mirror +1.2; as far as the page 0.743; loss at least as large 67
+T-2672 year 400 mean +1.7 sd 11.3 median +2.1; false loss 7, gain 0; range off 0 27 above, 11 below; mirror +0.1; as far as the page 0.648; loss at least as large 133
+T-2706 days 400 mean -1.2 sd 4.2 median -1.0; false loss 0, gain 0; range off 0 0 above, 14 below; mirror +0.2; as far as the page 0.721; loss at least as large 132
+T-2706 hit 200 mean +0.9 sd 4.0 median +1.7; false loss 1, gain 0; range off 0 3 above, 0 below; mirror +1.9; as far as the page 0.985; loss at least as large 116
+T-2706 plant 100 mean +6.9 sd 3.3 median +6.6; false loss 19, gain 0; range off 0 26 above, 0 below; mirror -2.4; as far as the page 0.149; loss at least as large 98
+T-2752 days 400 mean +0.8 sd 4.7 median +0.6; false loss 5, gain 1; range off 0 8 above, 4 below; mirror -0.3; as far as the page 0.017; loss at least as large 1
+T-2752 hit 200 mean +0.0 sd 4.9 median +0.4; false loss 0, gain 3; range off 0 1 above, 8 below; mirror +0.0; as far as the page 0.030; loss at least as large 0
+T-2752 plant 100 mean +10.0 sd 4.1 median +9.8; false loss 32, gain 0; range off 0 50 above, 0 below; mirror -1.7; as far as the page 0.604; loss at least as large 30
+T-2752 year 400 mean -0.5 sd 5.3 median -0.5; false loss 3, gain 10; range off 0 6 above, 13 below; mirror +0.2; as far as the page 0.032; loss at least as large 2
+T-2757 days 400 mean -0.2 sd 7.3 median +0.3; false loss 4, gain 0; range off 0 11 above, 6 below; mirror +1.5; as far as the page 0.284; loss at least as large 70
+T-2757 hit 200 mean -1.2 sd 7.9 median -1.4; false loss 0, gain 0; range off 0 4 above, 4 below; mirror +2.3; as far as the page 0.254; loss at least as large 30
+T-2757 plant 100 mean +9.3 sd 7.4 median +10.8; false loss 12, gain 0; range off 0 22 above, 0 below; mirror +1.2; as far as the page 0.693; loss at least as large 65
+T-2757 year 400 mean -3.2 sd 9.2 median -2.3; false loss 7, gain 0; range off 0 12 above, 37 below; mirror +2.0; as far as the page 0.244; loss at least as large 54
+T-2769 days 400 mean -1.1 sd 3.3 median -1.1; false loss 0, gain 1; range off 0 0 above, 2 below; mirror -1.4; as far as the page 0.002; loss at least as large 0
+T-2769 hit 200 mean +11.7 sd 3.9 median +12.0; false loss 14, gain 0; range off 0 126 above, 0 below; mirror +9.5; as far as the page 0.010; loss at least as large 1
+T-2769 plant 100 mean +8.1 sd 5.2 median +9.1; false loss 1, gain 0; range off 0 23 above, 0 below; mirror -7.7; as far as the page 0.010; loss at least as large 0
+T-2769 year 400 mean -1.4 sd 3.7 median -1.2; false loss 0, gain 1; range off 0 0 above, 3 below; mirror -2.2; as far as the page 0.002; loss at least as large 0
+T-2774 days 400 mean -3.2 sd 4.6 median -3.3; false loss 1, gain 33; range off 0 1 above, 33 below; mirror -0.1; as far as the page 0.613; loss at least as large 127
+T-2774 plant 100 mean +7.3 sd 3.6 median +7.4; false loss 18, gain 0; range off 0 18 above, 0 below; mirror +1.0; as far as the page 0.020; loss at least as large 99
+T-2774 year 400 mean -2.8 sd 4.8 median -2.4; false loss 1, gain 23; range off 0 1 above, 23 below; mirror -7.0; as far as the page 0.681; loss at least as large 142
+T-2777 days 400 mean +1.3 sd 3.8 median +1.6; false loss 2, gain 1; range off 0 7 above, 3 below; mirror +1.0; as far as the page 0.050; loss at least as large 10
+T-2777 hit 200 mean +3.3 sd 3.4 median +3.1; false loss 2, gain 0; range off 0 26 above, 0 below; mirror +2.0; as far as the page 0.144; loss at least as large 18
+T-2777 plant 100 mean +10.4 sd 3.9 median +10.3; false loss 38, gain 0; range off 0 68 above, 0 below; mirror +0.2; as far as the page 0.614; loss at least as large 67
+T-2777 year 400 mean +0.9 sd 3.7 median +1.0; false loss 1, gain 1; range off 0 10 above, 2 below; mirror +1.0; as far as the page 0.032; loss at least as large 3

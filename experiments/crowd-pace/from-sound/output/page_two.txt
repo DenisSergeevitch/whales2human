@@ -1,0 +1,11 @@
+all tracks   all recorders        -2.32% (-3.64 to -1.19), 8459 whales, 714 days
+all tracks   AMAR384 and AMAR705  -1.75% (-3.57 to -0.15), 3958 whales, 164 days
+all tracks   AMAR384              -1.36% (-3.83 to +0.79), 2164 whales, 88 days
+all tracks   AMAR705              -2.19% (-5.12 to +0.29), 1794 whales, 76 days
+all tracks   the other recorders  -2.90% (-5.20 to -1.26), 4501 whales, 550 days
+even tracks  all recorders        -2.56% (-3.96 to -1.26), 7193 whales, 694 days
+even tracks  AMAR384 and AMAR705  -1.70% (-3.59 to +0.01), 3378 whales, 157 days
+even tracks  AMAR384              -1.04% (-3.43 to +1.13), 1813 whales, 83 days
+even tracks  AMAR705              -2.43% (-5.24 to +0.51), 1565 whales, 74 days
+even tracks  the other recorders  -3.52% (-5.63 to -1.84), 3815 whales, 537 days
+uneven share on these two by others in the recording {'0': '12% of 687', '1': '11% of 814', '2-3': '17% of 1413', '4-7': '15% of 1017'}

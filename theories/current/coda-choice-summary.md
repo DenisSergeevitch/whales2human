@@ -4,6 +4,8 @@
 
 **Start with the returning whale’s own calls.** Suppose B calls, A calls, then B calls again. If A and B used different numbers of clicks, whose count is a better guess for B’s return? In [T-896](../failed/heard-count.md#what-the-wearer-actually-did-development-dates), the two predictions disagreed **156** times. B repeated its own count category **101** times, matched A’s **21** times and did neither **34** times. Those counts use the original annotations. Adding A’s coda still failed to improve the forecast after [removing disputed targets](../failed/heard-count.md#results-bits-per-wearer-coda-held-out-date).
 
+**How much can those 156 disagreements tell us?** [T-3092](../failed/count-roles.md) found that always guessing five got 104 right. When the same two counts traded places between A and B within recording sections, only 18 returns belonged to groups where the lead could change. In a stricter comparison just four did, all on one day. A common local count can favour whichever role usually offers it.
+
 A *coda* is a short sequence of clicks. Some studies group codas by count alone. Others distinguish rhythms within a count. A and B are labels in recordings. They can pool animals, and the recorder picking up A does not establish that B heard A. Most tests below ask **which coda B made, given a recorded return**. For whether or when B calls, see [pauses](pause-summary.md) and [joint starts](joining-summary.md).
 
 ## Which prediction are you testing?

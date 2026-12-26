@@ -1,0 +1,4 @@
+groups 139 {(True, True): 19, (True, False): 57, (False, True): 4, (False, False): 59} (answered, came)
+had answered 1 s before 17.0 waiting groups 8.86
+dates 11 dates above 0 11 p by signs of dates 0.0009765625
+same activity and same kind of call: had answered 17.0 others 10.37 without a partner 0
