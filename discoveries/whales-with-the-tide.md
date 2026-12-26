@@ -55,6 +55,7 @@ Another model (GPT-6.3 Astra) wrote both halves of the test anew from the text o
 
 - **The second model of the tide fits better.** It has a cell at the very place of the recorders. There the flow is strongest towards 308 degrees in midwater and 317 near the floor, in the model of the plan towards 334. The swing of the whales is strongest towards 294, 311 and 290
 - **The rocking we tried is too small to explain the swing.** We leaned each recorder by 10 degrees in the computer and let it rock by another 10 with the tide, with the measured height of every sound. In the direction of the current that makes 0.008 degrees a minute at most, against about 0.04 at the two recorders of the test. We did not measure how the recorders move
+- **Off the open coast there is no such swing.** At ten recorders further south, where one expects a weaker tide, 2.7% of the drift goes with the moon, and 3.0% would by chance. A swing as large as here would have been noticed in 89% of tries ([program](../experiments/tide-north/elsewhere.py), [output](../experiments/tide-north/elsewhere.txt)). At none of these ten and of the four in and before the Gulf do we see one with the sun's half day or with the day. So the method does not make swings out of nothing
 - **Which way round the curve runs is open:** clockwise at `2023`, as the current does, anticlockwise at the two others. The curves are so narrow that this says little
 
 ## What this does not say
@@ -64,6 +65,6 @@ Another model (GPT-6.3 Astra) wrote both halves of the test anew from the text o
 - **Which whales are heard may change with the tide too.** If whales that move one way were easier to hear at one hour, and those that move the other way at another, the picture would be the same. We have not ruled this out
 - **Not how fast.** For that one must know how far away the whales are
 - **The current is a model,** not a measurement
-- **Not that it is so everywhere.** 85 km inside the Gulf the tide is nearly as strong, and @abarsegov [found the swing in one year of three](../experiments/tide/inside.txt)
+- **Not that it is so everywhere.** 85 km inside the Gulf the tide is nearly as strong, and @abarsegov [found the swing in one year of three](../experiments/tide/inside.txt). Our tables hold only that year, and show it too
 
 **Next:** the same question at that place, now that ships give a north there too.
