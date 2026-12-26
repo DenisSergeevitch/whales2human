@@ -15,10 +15,11 @@ from decimal import Decimal, ROUND_HALF_UP
 from itertools import combinations, groupby, product
 from pathlib import Path
 
-from PIL import Image, ImageOps
+from PIL import Image, ImageChops, ImageFilter, ImageOps
 
 
 ZIP = "NEMO-OvDE_Dataset.zip"
+AXIS = "e2dc1b56b76b"  # exact time legend of 20061008_094500
 INPUTS = {
     ZIP: "3469ca0e38517199446fce57c052d578c30f3cfa4c094be7d01df1bdadcfea7b",
     "caruso.pdf": "07cd8b269418ad2df1508fd1ffbef366ba03ebe48370bf86cb6a6a3241f5d3b4",
@@ -56,10 +57,10 @@ def runs(mask):
 def number(strip):
     """Separate digits by blank columns. Fail closed on unexpected glyphs."""
     result = ""
-    for l, r in runs(strip.getprojection()[0]):
-        img = strip.crop((l, 0, r, strip.height))
+    for left, right in runs(strip.getprojection()[0]):
+        img = strip.crop((left, 0, right, strip.height))
         data = img.crop(img.getbbox()).tobytes()
-        lines = (data[i:i+r-l] for i in range(0, len(data), r-l))
+        lines = (data[i:i+img.width] for i in range(0, len(data), img.width))
         key = digest(b"".join(k for k, _ in groupby(lines)))[:12]
         result += GLYPHS[key]
     if result and not re.fullmatch(r"\d+(?:\.\d+)?", result):
@@ -84,7 +85,8 @@ def panel(data, clicks):
         zone = image.crop((1060, 0, 1128, 901)).convert("RGB").getchannel("R")
         axis = image.crop((131, 368, 981, 423)).convert("RGB")
         ink = ImageOps.invert(zone)
-        return int(number(ink)), digest(axis.tobytes())[:12], ink.crop((0, 478, 68, 570)).getbbox() is None
+        missed = ink.crop((0, 478, 68, 570)).getbbox() is None
+        return int(number(ink)), digest(axis.tobytes())[:12], missed
     rgb = image.crop((1064, 0, 1161, 460)).convert("RGB")
     column = [rgb.getpixel((0, y)) for y in range(460)]
     flags = []
@@ -133,7 +135,7 @@ def read_archive(source):
                 raise ValueError((stem, suffix, exc)) from exc
             views.append(dict(start=start.isoformat(), family=family, extra=suffix,
                               count=count, axis=axis, missed=missed, flag=flag, clipped=clipped,
-                              energy=red, waveform=blue,
+                              energy=red, waveform=blue, loads="",
                               click_file=paths[1], click_sha256=digest(a),
                               ipi_file=paths[2], ipi_sha256=digest(b)))
     return sorted(views, key=lambda v: (v["start"], v["family"], v["extra"]))
@@ -152,21 +154,26 @@ def check_logs(source, views, out):
             loading, loaded = [[line[len(p):].decode("ascii").replace("/", "_")
                                 for line in lines if line.startswith(p)]
                                for p in (b"Loading file: ", b"Loaded file: ")]
-            counts = Counter(loaded)
-            plotted = Counter()
+            attempts, counts = Counter(loading), Counter(loaded)
+            plotted, both = Counter(), set()
             for row in views:
                 if row["start"].startswith(month):
                     key = Path(row["click_file"]).name.split("_fig1_")[0]
                     row["loads"] = counts[key]
+                    both.add(key)
                     if row["family"] == "3":
                         plotted[key] += 1
-            print(month, "log order agrees", loading == loaded,
-                  "loads / names / 3 views / names / missing plots / unlogged views",
-                  len(loaded), len(counts), plotted.total(), len(plotted),
-                  (counts-plotted).total(), (plotted-counts).total())
-            for name in sorted(counts.keys() | plotted.keys()):
-                detail.append(dict(month=month, key=name, loads=counts[name], views3=plotted[name]))
+            print(month, "order agrees", loading == loaded,
+                  "attempts / loads / 3 views / loads minus 3 / 3 minus loads / loaded neither / unlogged",
+                  len(loading), len(loaded), plotted.total(),
+                  (counts-plotted).total(), (plotted-counts).total(),
+                  len(counts.keys()-both), len(both-counts.keys()))
+            for name in sorted(attempts.keys() | counts.keys() | both):
+                stamp = datetime.strptime(re.search(r"\d{8}_\d{6}", name)[0], "%Y%m%d_%H%M%S")
+                detail.append(dict(start=stamp.isoformat(), key=name, attempts=attempts[name],
+                                   loads=counts[name], views3=plotted[name], plotted=int(name in both)))
     save(out/"loads.csv", detail)
+    return detail
 
 
 def values(view, field="energy"):
@@ -195,8 +202,11 @@ def pairs(view, mode):
             yield a, b
 
 
-def support(group, mode="screened"):
+def support(group, mode="screened", chart=None):
     options = [list(pairs(v, mode)) for v in group]
+    if chart is not None:
+        options = [[p for p in choices if all(on_chart(chart, v["start"], x, 0) for x in p)]
+                   for v, choices in zip(group, options)]
     agree = False
     if group and all(options):
         for assignment in product(*options):
@@ -242,8 +252,8 @@ def summarize(views, grouped, chart):
               len(rows), len(days), len({v["start"] for v in rows}),
               sum(v["count"] >= 50 for v in rows), sum(bool(v["clipped"]) for v in rows),
               sum(v["missed"] for v in rows))
-        timed = [v for v in rows if v["axis"] == "e2dc1b56b76b"]
-        print("  five-minute axes / >271 / >811", len(timed),
+        timed = [v for v in rows if v["axis"] == AXIS]
+        print("  exact reference axes / >271 / >811", len(timed),
               *(sum(v["count"] > cutoff for v in timed) for cutoff in (271, 811)))
         for field in ["energy", "waveform"]:
             raw = [Decimal(x) for v in rows for x in v[field].split()]
@@ -256,6 +266,12 @@ def summarize(views, grouped, chart):
             print("  chart -7 -1 0 1 7",
                   *(sum(on_chart(chart, v["start"], x, shift) for v in rows for x in values(v))
                     for shift in [-7, -1, 0, 1, 7]))
+            for minimum in [1, 2]:
+                covered = [[on_chart(chart, v["start"], Decimal(x), 0)
+                            for x in v["energy"].split()] for v in rows if len(values(v)) >= minimum]
+                print("  chart by slot, minimum", minimum,
+                      [(sum(c[i] for c in covered if len(c) > i), sum(len(c) > i for c in covered))
+                       for i in range(4)])
         else:
             published = Counter("4.48 5.05 5.05 5.07 5.11 5.75 5.73 5.72 5.73 5.11 5.08 5.02 5.18 5.02 4.92".split())
             available = Counter(str(x.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
@@ -271,10 +287,10 @@ def summarize(views, grouped, chart):
               sum(s[2] and len({v["family"] for v in g}) == 2 for s, g in zip(scores, groups)))
 
 
-def track_hours(grouped, out):
+def track_hours(grouped, out, chart):
     """Panel labels transcribed from the Di Mauro PDF. No time-zone assumption."""
     scenarios = []
-    named = set()
+    named, direct = set(), set()
     for aug, octs, offset in product([0, 12], [(0, 1), (12, 13), (0, 13)], range(-2, 3)):
         times = [("6", 8, 11, aug), *(("11b", 10, 14, h) for h in octs),
                  ("5", 10, 8, 16), *(("11a", 8, 9, h) for h in (8, 9, 10)),
@@ -282,6 +298,8 @@ def track_hours(grouped, out):
         stamps = [(datetime(2005, m, d, h)+timedelta(hours=offset)).isoformat()
                   for fig, m, d, h in times]
         named.update(stamps)
+        if offset == 0:
+            direct.update(stamps)
         scenario = dict(aug=aug, oct_first=octs[0], oct_last=octs[1], offset=offset)
         for label, subset in [("two", stamps[:3]), ("other", stamps[3:])]:
             scores = [support(grouped.get(t, [])) for t in subset]
@@ -300,12 +318,110 @@ def track_hours(grouped, out):
             for v in group:
                 row = {k: v[k] for k in ("start", "family", "extra", "count", "flag",
                                           "clipped", "energy", "waveform", "loads")}
-                row["axis300"] = int(v["axis"] == "e2dc1b56b76b")
+                row["axis_ref"] = int(v["axis"] == AXIS)
+                row["clock_test"] = "named" if t in direct else ("shift" if t in named else "")
                 row["pair"] = int(bool(list(pairs(v, "screened"))))
+                row["fig7"] = " ".join(str(int(on_chart(chart, t, Decimal(x), 0)))
+                                       for x in v["energy"].split())
                 keep.append(row)
     save(out/"labels.csv", keep)
     print("named or shifted starts / found", len(named), len(named & grouped.keys()))
+    print("missing from plots", sorted(named-grouped.keys()))
+    timed = [r for r in keep if r["start"] in direct and r["axis_ref"]]
+    print("named exact reference axes / >271 / >811", len(timed),
+          *(sum(r["count"] > n for r in timed) for n in [271, 811]))
     print("labels rows", len(keep))
+
+
+def masks(z, path, box):
+    image = Image.open(io.BytesIO(z.read(path))).crop(box).convert("RGB")
+    r, g, b = image.split()
+    return [ImageChops.subtract(ch, g).point([0]*255+[255]) for ch in (r, b)]
+
+
+def compare(a, b, shift):
+    """Compare visible red pixels, ignoring any blue marker in either rendering."""
+    red, blue = a
+    other, stars = [ImageChops.offset(channel, shift, 0) for channel in b]
+    shared = ImageChops.darker(red, other)
+    diff = ImageChops.difference(red, other)
+    visible = ImageChops.subtract(diff, ImageChops.lighter(blue, stars))
+    return shared.histogram()[255], visible.histogram()[255]
+
+
+def diagnostics(archive, grouped, chart, out):
+    result = []
+    with zipfile.ZipFile(archive) as z:
+        for t, group in grouped.items():
+            duo = [v for v in group if not v["extra"]]
+            if {v["family"] for v in duo} != {"2", "3"}:
+                continue
+            [a, b] = [masks(z, v["click_file"], (157, 91, 966, 360)) for v in duo]
+            item = dict(start=t, same_axis=int(duo[0]["axis"] == duo[1]["axis"]))
+            for lag, tag in [(0, "same"), (-27, "before"), (27, "after")]:
+                common, changed = compare(a, b, lag)
+                item[tag] = int(bool(common) and not changed)
+                if not lag:
+                    item.update(common=common, changed=changed)
+            result.append(item)
+            if support(group)[2]:
+                print("pair", t, "trace", item["same"], "both labels on chart",
+                      support(group, chart=chart)[2])
+            if t == "2005-10-14T13:00:00":
+                print("13:00 trace", item)
+                for v in duo:
+                    red, _ = masks(z, v["ipi_file"], (150, 84, 973, 367))
+                    cols = red.filter(ImageFilter.MinFilter(5)).getprojection()[0]
+                    dots = [150+(lo+hi-1)/2 for lo, hi in runs(cols)]
+                    targets = [156+(float(x)-2)*810/8 for x in values(v)]
+                    print("  folder", v["family"], "red centers", dots, "unlabelled",
+                          [x for x in dots if all(abs(x-y) > 2 for y in targets)],
+                          "unmatched labels", sum(all(abs(x-y) > 2 for x in dots) for y in targets))
+    save(out/"traces.csv", result)
+    days = Counter(r["start"][:10] for r in result)
+    dominant = min(days, key=lambda d: (-days[d], d))
+    for drop in [None, dominant]:
+        kept = [r for r in result if r["start"][:10] != drop]
+        print("trace drop", drop, "total / same axis / exact / earlier / later", len(kept),
+              *(sum(r[k] for r in kept) for k in ["same_axis", "same", "before", "after"]))
+    return {r["start"]: r["same"] for r in result}
+
+
+def inventory(grouped, logs, traces, out):
+    """Single-clock keys, including named loads without an image."""
+    registry = defaultdict(list)
+    for entry in logs:
+        registry[entry["start"]].append(entry)
+    clocks = []
+    for t in sorted(registry.keys() | grouped.keys()):
+        if not t.startswith("2005"):
+            continue
+        group, keys = grouped.get(t, []), registry.get(t, [])
+        any_pair, _, agree = support(group)
+        row = dict(start=t, attempts=sum(x["attempts"] for x in keys) if keys else "",
+                   loads=sum(x["loads"] for x in keys) if keys else "", plotted=int(bool(group)),
+                   views2=sum(v["family"] == "2" for v in group),
+                   views3=sum(v["family"] == "3" for v in group), same_trace=traces.get(t, ""))
+        row["any_energy"] = int(any(values(v) for v in group)) if group else ""
+        row["any_pair"] = any_pair if group else ""
+        row["all_agree"] = agree if group else ""
+        row["both_agree"] = agree if t in traces else ""
+        clocks.append(row)
+    save(out/"clocks.csv", clocks)
+    days = []
+    for day, entries in groupby(clocks, key=lambda r: r["start"][:10]):
+        data = list(entries)
+        summary = dict(date=day, starts=len(data), paired=sum(r["same_trace"] != "" for r in data))
+        for field in list(data[0])[1:]:
+            available = [r[field] for r in data if r[field] != ""]
+            summary[field] = sum(available) if available else ""
+        days.append(summary)
+    save(out/"days.csv", days)
+    print("2005 dates / plotted or loaded starts / including attempts", len(days),
+          sum(bool(r["plotted"] or r["loads"]) for r in clocks), len(clocks))
+    print("2005 minimum seconds between plotted starts",
+          min((datetime.fromisoformat(b)-datetime.fromisoformat(a)).total_seconds()
+              for a, b in zip(grouped, list(grouped)[1:]) if b.startswith("2005")))
 
 
 def main():
@@ -321,15 +437,16 @@ def main():
                 raise ValueError("Input version changed: " + name)
     args.output.mkdir(exist_ok=True, parents=True)
     views = read_archive(archive)
-    for v in views:
-        v["loads"] = ""
-    check_logs(archive, views, args.output)
+    logs = check_logs(archive, views, args.output)
     save(args.output/"views.csv", views)
     grouped = defaultdict(list)
     for view in views:
         grouped[view["start"]].append(view)
-    summarize(views, grouped, figure7(args.inputs/"caruso.pdf"))
-    track_hours(grouped, args.output)
+    chart = figure7(args.inputs/"caruso.pdf")
+    summarize(views, grouped, chart)
+    track_hours(grouped, args.output, chart)
+    traces = diagnostics(archive, grouped, chart, args.output)
+    inventory(grouped, logs, traces, args.output)
 
 
 if __name__ == "__main__":
