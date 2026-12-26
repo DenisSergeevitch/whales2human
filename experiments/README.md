@@ -14635,6 +14635,11 @@ filter with explicit sample windows matched the odd and even counts
 on 225 at 0 and 20 s and all 56 pairs of raw and filtered peaks.
 No manual selection or audio export.
 
+## T-3579 · Does a secondary peak keep its delay?
+
+[Plan](secondary-delay/plan.md) · [Audio replay and independent recount](secondary-delay/) · [Verdict](../theories/failed/secondary-delay.md).
+Run `python3 -I experiments/secondary-delay/replay.py` with NumPy. Weekly gains of +1.34 and −3.01 points on 4,208 and 11,659 pairs fell short of five.
+
 ## Delayed matches to echo intervals
 
 [T-1907](../theories/failed/echo-recurrence.md) · [First plan](echo-recurrence-plan.md) · [S-AZORES-ECHO](../SOURCES.md#s-azores-echo-foraging-clicks-and-potential-prey-traces)
