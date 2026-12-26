@@ -18129,6 +18129,20 @@ Expect 827 unique matches over 17 fields. Each tab-separated row has the excerpt
 
 Development date means for history, span and shape are .237195, .240432 and .237179. The same scores for April 2016 are .246514, .231775 and .246434 and for May 2018 are .259609, .264267 and .263013. The 2016 case listing and excerpt deletions are post hoc. No manual choice determines a forecast.
 
+## Opposite forecasts of a return
+
+[T02 · Tempo and prior progress](../theories/failed/return-disagreements.md) · [Plan](return-disagreements/plan.md) · [Main results](return-disagreements/output.txt) · [Post hoc controls](return-disagreements/calibration.txt)
+
+Place the complete S01 and S19A CSVs and the 23 S04 workbooks for sw140b and sw143a at their [manifest paths](lead-runs/inputs.tsv) below an external directory `$D`. Skip sw140a. Both readers check SHA-256. Separate licences for the data are unclear. Keep the original files outside the checkout. Python 3.11+ with xlrd 2.0.2, no manual scoring.
+
+```sh
+python3 -I experiments/return-disagreements/score.py "$D"
+python3 -I experiments/return-disagreements/check.py "$D"
+python3 -I experiments/return-disagreements/score.py "$D" --calibration
+```
+
+Expect 103 training cases and 82 scored. Tempo wins 7 of 33 disagreements with a date-mean advantage of −.083612. Add `--rows` to the scorer for each triple, both adjustments, the outcome, timing and losses. With `--calibration`, the additional output after the main results compares lowering every forecast with using the training median of .8801 s.
+
 ## Return deadline
 
 [T02, #381](../theories/failed/return-deadline.md) compares role forecasts
