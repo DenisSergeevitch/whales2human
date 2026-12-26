@@ -5396,3 +5396,5 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-25 · [#2754](https://github.com/DenisSergeevitch/whales2human/pull/2754) · No discovery changed and the progress bar is unchanged. [Do singing fin whales time their notes to each other?](theories/failed/fin-duet.md): the planned test is undecided (the next note moves by up to 0.124 s, p .001, where 0.15 s was needed), and the cause of this small link is unknown. Another species, and nothing about sperm whales follows.
 
+
+2026-12-26 · @ivan-magda with OpenAI Codex · [#3295](https://github.com/DenisSergeevitch/whales2human/pull/3295) · No discovery changed. [T-1328’s corrected shuffle](theories/current/silence-or-schedule.md#when-every-shuffled-run-must-fit) changes the timing comparison on reused dates. Its result depends on doubtful starts, and 12 of 13 endings preceded recognition of the full gap. No listener check passes.
