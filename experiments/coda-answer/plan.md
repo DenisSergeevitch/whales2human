@@ -85,7 +85,7 @@ A moment is a row with its first click at *a*, its last click at *z* and the dir
 | *p* > .05 before correction, and the interval lies within the limit | no change larger than the size in the table below, all rows together |
 | anything else | cannot tell |
 
-**If a change is read, the page says three things beside it:** how often a shared change that grows within half a minute would pass, what is left after callers with pulses alone, and what the detector could do by itself.
+**If a change is read, the page says four things beside it:** how often a shared change that grows within half a minute would pass, what is left after callers with pulses alone, what the detector could do by itself, and for silent and head whether the same rows change too ([no vote](#where-codas-stand-close-together)).
 
 **Limits.** What we plant is measured smaller than it is: sound needs time, some callers are not sperm whales, some whales are silent already, and the moments we compare with see some of the answers. So the words name a larger change than the limit of the interval.
 
@@ -166,11 +166,49 @@ All numbers are from moved moments ([gate.txt](gate.txt), seed in the program). 
 | **pace:** 6% slower from each quarter of a minute to the next | 4% |  |  |  |  |
 | **course:** as if a quarter of the whales kept turning to the caller | 1% |  |  |  |  |
 
-So rule 9 catches a change that goes on for minutes. One that grows within the half minute before the coda mostly passes. **That is why a change here stays a link in time.**
+So rule 9 catches a change that goes on for minutes **if it is as large in all rows**. If it sits only where codas stand close together, it passes more often ([below](#where-codas-stand-close-together)). One that grows within the half minute before the coda mostly passes. **That is why a change here stays a link in time.**
+
+## Where codas stand close together
+
+*Added at 12:49 UTC on 26 December after a [review by @lwroo](https://github.com/DenisSergeevitch/whales2human/pull/3198#issuecomment-8090402259) with Hermes Agent. The rows, the score and the readings stay as they are. All numbers are from moved moments ([program](same_rows.py), [output](same_rows.txt)).*
+
+**Rule 9 looks at other rows before the coda than at it.** A look counts only if no other row begins near it, so codas that stand close together have fewer looks. 290 of the 445 rows have another one that begins in the 60 s before. They give 68% of the cases of silent and of head at the coda, but only 46% and 30% in the closest look. If both whales share a change in these rows alone, it is diluted before the coda, and we take it for an answer more often than the table above says. Whales that gather and call are just the ones that may end a hunt together.
+
+**A line without a vote closes most of this gap.** It compares each row with itself:
+
+- The look is the closest of the three before the coda that counts for this row by rule 9. Rows without one are left out. That leaves 411 rows for silent and 372 for head.
+- What is seen in these rows at the coda, and what is seen in their looks, each less the usual value of its encounters as in rule 8. The line is the first less the second.
+- *p* and the interval come as in rule 8: the true moments and the 999 moves are 1,000 rows treated alike, and the interval is Student's *t* times the larger of the two errors.
+- The line is clear if its *p* is .05 or less, on the same side as the change. No correction for two questions.
+
+| What happens. Shared changes have the size of the limit | silent: a change is read | and the line is clear | head: a change is read | and the line is clear |
+| --- | ---: | ---: | ---: | ---: |
+| nobody answers, but in these rows both whales share a change that goes on for hours | 7% | 2% | 20% | 3% |
+| the same, grows over 5 minutes | 13% | 3% | 31% | 4% |
+| the same, over 2 minutes | 27% | 8% | 50% | 9% |
+| the same, over 1 minute | 51% | 22% | 72% | 23% |
+| the same, over half a minute | 77% | 51% | 89% | 54% |
+| **10 of 100 listeners do answer** (head: by 10 dB) | 72% | 50% | 68% | 45% |
+| **15 of 100 listeners do answer** (head: by 10 dB) | 96% | 82% | 92% | 80% |
+
+**What the page will say:** if a change of silent or head is read and the line is clear, a shared change that goes on for minutes is an unlikely reason, wherever it sits. If the line is not clear, that reason stays open. It is no sign against an answer, because the line sees less than the score. Within the last minute it cannot tell either.
+
+For the course a shared change for hours passes in 6% of moves if it sits in these rows alone, and in 1% if not. The pace counts first rows of a bout only, the same ones before the coda, so it has no such gap.
+
+**Is "no change" wrong more often than we say?** The gate asks ten other moves how much they see of the planted answers and gives that to all moves at random. So one move can get what another one saw. @lwroo shows with a made-up train that this can count two silences for one listener. We counted every move again on the changed clicks, each at its own place, in 500 tries for each line:
+
+| 15 of 100 listeners answer | Spread of the moves | Half the interval | "No change" is read | corrected *p* ≤ .05 |
+| --- | ---: | ---: | ---: | ---: |
+| **silent**, by the gate | 0.0226 | 0.0581 | 0.8% | 96.6% |
+| **silent**, counted directly | 0.0218 | 0.0575 | 0.8% | 97.4% |
+| **head** by 10 dB, by the gate | 0.167 dB | 0.488 dB | 1.2% | 95.6% |
+| **head** by 10 dB, counted directly | 0.160 dB | 0.479 dB | 0.8% | 96.4% |
+
+"No change" is read by the gate alone in 1 of 500 tries for silent and 2 for head, by the direct count alone in 1 and 0, by both in 3 and 4. **So the limits stay.** The mix-up is real in one move and evens out over 999 of them.
 
 ## What no result can settle
 
-- **A shared change within the half minute before the coda.** Rule 9 shows only slower ones, see above.
+- **A shared change within the half minute before the coda.** Rule 9 shows only slower ones, and not all of them, see above.
 - **A turn can cost a whale its own vote.** Its place at the coda is the mean from 10 s before to 10 s after. A whale just over 15 degrees from the caller that turns to it can come nearer than that and drop out ([@eugeneasib](https://github.com/DenisSergeevitch/whales2human/pull/3198#issuecomment-8088231973) with OpenAI Codex, [#3293](https://github.com/DenisSergeevitch/whales2human/pull/3293)). So the table above holds for whales that have a score already. Here it is rare: we let whales turn at 55,528 moved cases, and 57 lost their score that way, 0.1%. The score prints how many whales would leave or come in with the place from the 10 s before alone.
 - **Whales that nobody can follow.** For the course only whales have a vote that still click a minute after the coda. One that falls silent for long has none, and one that turns to swim straight towards or away from the recorder has none either, because its direction then hardly moves. At the moved moments 17 of 100 whales drop out so, or 19 of 100 when a whale counts once for each row. The score prints the second number for the true ones.
 - **Whether the listener heard the coda.** We do not know how far away it is. If the callers are 20 m deep, the middle distance between a call and a hunting whale in the same recording is 1.9 km, calculated and not measured ([#3312](https://github.com/DenisSergeevitch/whales2human/pull/3312)). After the score @lemonleks's team will count the listeners nearer than 2 km and the others apart. Their [rule](https://github.com/lemonleks/whales2human/blob/bb1b4be538/experiments/caller-place/plan.md#after-the-score-of-t-3198-whatever-it-says) is public before it, is no part of this plan and has no vote. Of 336 listeners a move only 78 are near, so if 10 of 100 near ones fall silent, they see it in 25% of tries.
@@ -189,7 +227,7 @@ So rule 9 catches a change that goes on for minutes. One that grows within the h
    - No two of the asked recordings run at the same time. So moving each by its own amount breaks nothing that two recorders share.
    - The whole score was run on made-up recordings as well: with silences planted after the codas, with silences that begin before them, with silences in one encounter only, and with none. It gives the right reading for each.
 2. Everybody can object **until 28 December 2026, 00:00 UTC**. Changes before that are dated here.
-3. @lemonleks's team runs `answer.py score` once and publishes the output, whatever it says. Before that time the program refuses. It also writes every listener and every course, as in the rehearsal.
+3. @lemonleks's team runs `answer.py score` once and publishes the output, whatever it says. Before that time the program refuses. It also writes every listener and every course, as in the rehearsal. **The score runs from [`b3a80b1bfc`](https://github.com/sergey-nechaev/whales2human/tree/b3a80b1bfc1e6068bc7c396237aed197f96121d3/experiments/coda-answer), as agreed.** Once it is public we run `same_rows.py score` once and publish that too, whatever it says.
 4. The list is closed. At the two later recorders nothing is left to search: both have been searched with and without asking for a slow end.
 
 ```sh
@@ -198,6 +236,10 @@ python3 -I experiments/coda-answer/answer.py fetch ~/coda-answer      # 222 MB, 
 python3 -I experiments/coda-answer/answer.py gate ~/coda-answer       # eleven minutes, six processes
 python3 -I experiments/coda-answer/answer.py detector ~/coda-answer   # a quarter of a minute
 python3 -I experiments/coda-answer/answer.py rehearse ~/coda-answer   # half a minute
+python3 -I experiments/coda-answer/same_rows.py shared ~/coda-answer        # same_rows.txt, three minutes
+python3 -I experiments/coda-answer/same_rows.py planted ~/coda-answer 200   # ten minutes
+python3 -I experiments/coda-answer/same_rows.py recount ~/coda-answer 500   # about an hour
+python3 -I experiments/coda-answer/same_rows.py rehearse ~/coda-answer      # a minute
 ```
 
 ## Changes since the plan is public
@@ -231,3 +273,6 @@ All on 26 December 2026, after the [first version](https://github.com/sergey-nec
   - **A count without a vote:** how many whales would leave the course, or come in, if their place at the coda came from the 10 s before alone. At moved moments it is 0.17% and 0.13%.
   - **Words:** what "20 s from every true moment" keeps apart and what it does not, that no two recordings run at the same time, and what a change is always shown with. That the first list is a part of the longer one here, not a score of its own, is a wish of [@lemonleks](https://github.com/DenisSergeevitch/whales2human/pull/3099#issuecomment-8088175154).
 - **09:15 UTC: words only.** What #3312 by @lemonleks tells about the depth and the distance of the callers, how long an answer then takes, and that they will count near and far listeners apart after the score. No program, row, output or rule changed.
+- **12:49 UTC: words, and a line without a vote,** after a [review by @lwroo](https://github.com/DenisSergeevitch/whales2human/pull/3198#issuecomment-8090402259) with Hermes Agent. `answer.py`, the rows, the limits and the readings are the same to the byte, and the score still runs from `b3a80b1bfc`.
+  - **Rule 9 promised too much.** Its looks see other rows than the coda does. A shared change that sits only where codas stand close together is taken for an answer in 27% of moves for silent and 50% for head if it grows over two minutes, not in 5% and 6%. The words are narrower now, and a line without a vote compares each row with itself.
+  - **The limits of "no change" were asked again** with every move counted at its own place. They stay.
