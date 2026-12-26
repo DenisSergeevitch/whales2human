@@ -494,3 +494,63 @@ The records may reuse the same annotations. They cannot establish
 direct arrivals, exclude echoes, identify who heard a sound or
 separate shared prey from a response. The invariant ranking fails.
 Do not select a preferred clock from these dates.
+
+### Was 182a already pursuing prey?
+
+The turn shared by the two winning common grids falls **inside
+182a's own annotated buzz**. That gives a competing explanation
+for the movement. We cannot date prey capture or establish whether
+the other animal's earlier sound reached this tag.
+
+After identifying the shared peak we [planned an attribution and
+click check](https://github.com/TeaOwl/whales2human/commit/b31de2597a8404f963ec2c6dd2664351ff7013c3).
+The strong prediction that this one peak also accounts for all
+73 wins with separate clocks **failed**. On 182a, 29 decisions
+from −15804 to −15776 s use the same maximum. For all 3,600
+schedules, score the fraction instead of later weighting there
+alone, keeping training, membership and averaging fixed. Of the
+73, 17 lose the win over the fraction and **56 still beat both**
+controls. No new wins appear. With origins 0 and 1 s respectively
+the saving over the fraction drops from .000350 to .000013 but
+remains positive. This intervention uses hindsight.
+
+On the [#127 clocks](search-time.md#recording-origins), times
+relative to the first pass in seconds, the [S101B](../../SOURCES.md#s101b-buzz-tables)
+btab entries give the following sequence. Rows are one-based
+positions after the header.
+
+| Wearer | Row | Start | End | Interpretation |
+| --- | ---: | ---: | ---: | --- |
+| 182a | 2463 | −16031.5 | −16015.0 | Last own start before the −15789 decision |
+| 182b | 2606 | −15946.0 | −15936.2 | Mark in the fourth of the five bins on both grids |
+| 182a | 2464 | −15780.6 | −15765.5 | Includes the −15775.168 maximum |
+
+The later 182a buzz begins 8.4 s after one forecast and .6 s before
+the other. Moving 182a by +3 s changes the second ordering. Neither
+±3 s change moves the maximum outside that buzz or produces overlap
+with the earlier 182b buzz. Those are stress tests, not calibrated
+uncertainty intervals.
+
+We also checked [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)
+on those clocks. Over ±300 s around the maximum, the median absolute
+difference between listed depths and interpolated black pressure
+was 3.22 m on 182a (1,856 times) and .68 m on 182b (1,218).
+Nineteen overlapping rapid windows of 20 listed clicks on 182a
+span the maximum. These windows can come from one run.
+
+During row 2606, 182b has 261 overlapping windows with gaps ≤100 ms.
+Only 11 distinct finite-depth times on 182a fall in that interval.
+There is no candidate 20-click rapid window starting on 182a even
+when extending the interval 60 s on both sides. The nearest such
+window ends 69.93 s before the start. This is insufficient coverage
+for matching. It cannot demonstrate acoustic silence.
+
+Using the [earlier timing criteria](#did-the-train-reach-the-other-tag),
+we also moved 182a by every nonzero multiple of 10 s through ±100 s.
+At +80 s the earlier own series can be compared to row 2606.
+There are 4,705 compatible window pairs forward and 3,883 reversing
+the 182a gaps within a ±5 s search. The +70 s control gives one
+reversed match. All other shifted comparisons give zero matches.
+Large numbers of overlapping matches can arise between different
+bouts. A separate score solver, table scan and direct interval
+intersection check reproduced the attribution and match counts.

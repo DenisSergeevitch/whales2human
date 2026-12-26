@@ -124,7 +124,7 @@ def grids(pool, marks, shift, prior, details):
     return grouped
 
 
-def evaluate(pool, marks, label, shift=0, prior=False, details=False):
+def evaluate(pool, marks, label, shift=0, prior=False, details=False, peak=None):
     print("version", label)
     groups = grids(pool, marks, shift, prior, details)
     fits = {}
@@ -139,6 +139,7 @@ def evaluate(pool, marks, label, shift=0, prior=False, details=False):
         return
     # Test origin on rows, training origin on columns.
     scores, influence = [], {}
+    adjusted = np.zeros((60, 60))
     for day, other in (("182", "186"), ("186", "182")):
         beta = np.stack([fits[other, k] for k in range(60)]).T
         per_grid = []
@@ -149,6 +150,10 @@ def evaluate(pool, marks, label, shift=0, prior=False, details=False):
                 z = logit[:, :, None]+level.WEIGHT*order[:, None, None]*np.array([0, 1, -1])
                 loss = np.logaddexp(0, z)-z*y[:, None, None]
                 values.append(loss.mean(axis=0))
+                if peak is not None and tag == "182a":
+                    for j, t in enumerate(times):
+                        if t in peak:
+                            adjusted[k] += (loss[j, :, 0]-loss[j, :, 1])/(4*len(y))
                 if details:
                     for t, row, event in zip(times, loss[:, k], y):
                         influence[tag, t] = (int(event), (row[0]-row[1])/(4*len(y)))
@@ -168,6 +173,16 @@ def evaluate(pool, marks, label, shift=0, prior=False, details=False):
               (diff < 0).all(axis=1).sum())
 
 
+    if peak is not None:
+        base, later, reverse = joint.transpose(2, 0, 1)
+        won = (later < base) & (later < reverse)
+        replacement = later+adjusted
+        both = (replacement < base) & (replacement < reverse)
+        print("replace", len(peak), won.sum(), (won & (replacement < base)).sum(),
+              (won & both).sum(), (~won & both).sum())
+        for i, j in zip(*np.where(won)):
+            print("schedule", i, j, base[i,j]-later[i,j], base[i,j]-replacement[i,j],
+                  reverse[i,j]-replacement[i,j])
     if details:
         return joint, influence
 
@@ -195,7 +210,7 @@ def inspect(joint, influence, marks, tracks):
                         print("adjacent", j, "excluded")
 
 
-def run(pdf, archive, details):
+def run(pdf, archive, details, clicks=None):
     tracks, marks, listed = inputs(pdf, archive)
     pool = {(b, a): list(windows(tracks, b, a)) for b in tracks for a in tracks
             if b != a and b[:3] == a[:3]}
@@ -206,6 +221,10 @@ def run(pdf, archive, details):
     for shift in (-3, 3):
         evaluate(pool, marks, f"shift{shift}", shift=shift)
     evaluate(pool, marks, "prior", prior=True)
+    if clicks:
+        from .buzz_peak_audit import audit
+        peak = audit(tracks, pool, archive, clicks)
+        evaluate(pool, marks, "attribution", peak=peak)
 
 
 if __name__ == "__main__":
@@ -213,5 +232,6 @@ if __name__ == "__main__":
     parser.add_argument("pdf", type=Path)
     parser.add_argument("archive", type=Path)
     parser.add_argument("--rows", action="store_true")
+    parser.add_argument("--clicks", type=Path, help="S429C clall.txt for the peak audit")
     args = parser.parse_args()
-    run(args.pdf, args.archive, args.rows)
+    run(args.pdf, args.archive, args.rows, args.clicks)

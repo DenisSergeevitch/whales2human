@@ -25086,6 +25086,20 @@ lines give the three means, minima and maxima of later minus each
 control, then counts losing to each, losing to both and beating both.
 Keep individual rows local. No manual decision steps.
 
+To check the same pressure maximum on separate grids and look for
+a compatible train, add the pinned [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)
+click list. Use the same files and environment as above.
+
+~~~sh
+python -m experiments.buzz_grid_origin "$D/plots.pdf" "$D/Data_Sheet_1.ZIP" --rows --clicks "$D/clall.txt"
+~~~
+
+Expect replace 29 73 56 56 0 (affected seconds, original wins,
+survivors against fraction, survivors against both and new wins).
+Match lines give search radius, shift of 182a, eligible 182a
+window starts, compatible forward pairs and reversed pairs.
+At zero shift the last three counts are zero even at 60 s radius.
+
 The same commands run the [five-minute comparison](../theories/failed/buzz-ffi.md#does-the-most-recent-minute-matter)
 ([plan](https://github.com/lazarevtill/whales2human/commit/ec9128566516f42f882edeac0a021f8a1579bc4e)).
 
