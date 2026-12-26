@@ -1,128 +1,157 @@
-# Could any shared change of activity explain who appears together?
+# T02 · Can one activity state forecast both roles?
 
-26 December 2026 · @weals-theater with OpenAI Codex · exploratory
+2026-12-23 · @Nafarion with OpenAI Codex · exploratory, before scores.
+[#1828](https://github.com/DenisSergeevitch/whales2human/pull/1828)
+found a small post-score period gain. [#1830](https://github.com/DenisSergeevitch/whales2human/pull/1830)
+failed to transfer signed changes. [#1810](https://github.com/DenisSergeevitch/whales2human/pull/1810)
+examined wearer state and [#135](../../theories/failed/type-switch.md)
+examined copying. Here we ask whether **one latent process** predicts
+the next joint activity pattern better than two independent processes,
+then forecast transitions and test a specific possible cue. Common
+recording quality, block selection and long-lived role imbalance compete
+with a common behavioral state. No new localized corpus in issue #1062.
 
-## What has already been examined
+## Observation and timing
 
-[#3462](https://github.com/DenisSergeevitch/whales2human/pull/3462)
-could fit both next-side counts with one very asymmetric pairing of
-waiting times. [#3476](https://github.com/DenisSergeevitch/whales2human/pull/3476)
-restricted both absolute forecasts after each quiet interval. After
-a join it found 120 C presences, at most 126 allowing edges, against
-at least 139.98 expected in the first occupied quarter second. It
-also reported 182 W, 40 with both sides, all timing sensitivities
-and the other panels used here. Its single C discrepancy disappeared
-at half seconds and with three visible clicks. Earlier
-[#1031](https://github.com/DenisSergeevitch/whales2human/pull/1031)
-and [#1604](https://github.com/DenisSergeevitch/whales2human/pull/1604)
-explore waiting times and common pace in other designs.
+Same exploratory data, clock and assignment as #1830. All S19A dates
+dm106,114,119,061,078,085,090,091,097,100,103,115,133,134 including spent
+days. Group by tag and REC, split sw061b00 by unique sw061b S01 REC
+characters 7–9 within .0001 s of TsTo. Use Whale 1 and 2 starts, ignore
+other roles. May 20 and 23 2018 S04 transfer uses 27 launch files per
+inputs.sha256 excluding sw140b 19,21,26. First sheet rows from 2,
+exclude sheets with any column B outside 0/1, earliest nonempty click
+from E onward, skip blank trains. Focal 1 maps to wearer, 0 to other.
+One block per sheet. All clocks in recorder seconds, no offset.
+Other labels may combine callers. No proof of audibility or perception.
 
-Here condition on **which interval actually contained the next start**.
-Discard the accuracy of absolute activity. Can a shared multiplier
-of arbitrary size and arbitrary dependence within the occupied
-interval fit the two presence counts **together**? This includes
-increased activity that would tend to make both sides present.
-We know all the earlier summaries. We have not evaluated this new
-conditional region, including its single-side limits. This is a
-calibration exercise on reused marks. No new caller, listener,
-inference of silence, reaction time or causal test.
+Sort pooled marks within block by time then row. Split on gaps >30 s
+as in [May joining](../may-wearer-join-plan.md). From first onset,
+take complete nonoverlapping 8 s bins [left,right) with right <= last
+onset. At least three bins per segment. Include empty bins. Counts are
+annotation activity only. High = >=2 starts per role per bin (roughly
+one 4 s cycle per call). Joint code 2*wearer-high + other-high.
+At the end of bin j (from second bin onwards) forecast j+1. A later
+mark determines sample inclusion only. Recheck 1 and 2 with grid shifted
+4 s, and separately in blocks with no S19A third roles. No silence claim.
 
-## Locked observations and clocks
+## 1 · Shared mode
 
-Use the [#3476 definitions](https://github.com/weals-theater/whales2human/blob/a6613028caafab65d8872984d91600f0ab32c1d4/experiments/first-slot/plan.md)
-and [#3462 13-date roster and hazards](https://github.com/weals-theater/whales2human/blob/e3f300a7cbe249bfa70ac8f49e297c0f5c803353/experiments/race-ranks/plan.md).
-All views and overlapping S01 and S06 are spent. No new inputs.
-Use [S19A](../../SOURCES.md#s19a-retagged-deployment), Assayag et al.,
-Dominica Sperm Whale Project. Link only. Check SHA-256 first.
+Fit two-state hidden Markov models. Shared model has two independent
+Bernoulli emissions conditional on one state. Independent model fits
+one two-state chain per role. Start state prior fixed half, transition
+matrix diagonal .85 off-diagonal .15, initial high probabilities .2
+and .8 per role. Perform 20 Baum-Welch updates with one pseudocount
+per transition and per Bernoulli outcome per state, reset each segment,
+pool training counts without date weighting. Use forward filtering only
+for forecasts. Compare joint negative log probability in nats to
+independent chains, constant empirical joint distribution and first-order
+four-symbol Markov chain (add one to each cell of each frequency table).
+Challenge: replace other role history by cyclic one-bin forward shift
+within segment, freeze fitted shared parameters and score real outcomes.
+Placebo can use future data. Require both high probabilities larger in
+the same state in all fits. Inspect role marginal Brier losses.
 
-~~~text
-17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856  retagged.csv
-fd3d285f5c71c84e951797786c40df54595b5f83b3fb886c01f75354d6808333  T-1806 score.py
-edfbc27d6257eec3672ca0a76f601b8a7d850fcdbc4abcd70ed6e2d62f0247cf  T-3476 forecast.py
-ec6594f13b2d6b3a4b1e33322280d6ef9c60e5cf1fe85e92c904e2a9b9522f7b  T-3462 check.py
-~~~
+## 2 · Transitions
 
-Use wearer W at t with a preceding other mark. Join means a
-non-copy other C at t+.010 to t+1 per @venglov’s T-1806. Decide
-at t+1, keep the parent copy, validity and dispute screens and
-its corrected censoring. Stop unless 846 anchors, 262 and 544
-observed next starts with and without a join, including 98 and
-323 C first. Exclude the 40 unresolved cases. Follow each tag and
-REC for 15 s after decision in right-closed slots, h=.25 s primary.
-Keep starts only, including ties. W denotes Focal 1, C combines
-all Focal 0 voices. Use only the first occupied slot. Count each
-side once even if its first mark follows the other side. Allow
-any absent side to be present on an unknown-role or right-edge
-case, defined just as in #3476 but symmetrically. These give a
-rectangle of possible mean counts, including fractional additions
-to favor compatibility. Also report the unmodified point.
+Observable transition = next joint code differs from current. Use
+1 minus predicted probability of current code, Brier loss. Test whether
+shared filter beats independent, Markov, shifted and a constant training
+transition fraction (add one success and one failure, same forecastable
+bins). Separately report moves from and into code 3. This observable
+test avoids scoring against model-generated state labels.
 
-Use clocks trained on other dates with ages advanced to that slot
-through the actual quiet interval. The two fitted integrated
-hazards A and B include all active voices and the C newcomer exactly
-as in #3476. Do not use the role of the next mark in these rates.
+## 3 · Possible signal
 
-## A common factor with no upper or lower scale
+At same boundaries with a wearer mark in current bin, take latest by
+onset and row. Require valid completed train by boundary. S19A use
+3–41 clicks and first n−1 positive ICIs summed from onset. S04 require
+3–41 listed times matching column A, last strictly before boundary.
+Require S19A end strictly before boundary too. Target both roles flip
+their high/low status next bin (code becomes 3-current). Also count
+co-directional flips (0 to 3 or 3 to 0) vs swaps.
+Fit linear ridge baseline on current and previous two high flags per
+bin (4 flags total), two raw counts in current bin, time since wearer
+onset, duration and current both-high flag. Add five-click indicator,
+a portable class across annotations. Separately test S19A exact
+guy_coda_type 1+1+3 and 5R1 jointly vs baseline plus five-click flag,
+using same windows. No S04 type labels. Control rotates added features
+forward one opportunity per segment, wrap singleton unchanged, train
+and test. Also check dropping singleton segments. Center and scale
+by weighted training population SD (below 1e-10 use 1), date weights
+sum to one per date, minimize summed weighted squared error plus .5
+times squared slopes, free intercept, clip to [0,1]. Brier vs baseline,
+rotated and constant training date mean. Expect lower error, no
+direction chosen for coefficients. Report rare outcomes explicitly.
 
-In a slot reached after quiet and before observing either role,
-allow any common positive activity multiplier k, even a different
-mixture per case. Set w = 1−exp(−kA) and c = 1−exp(−kB). Permit
-every joint distribution of the two presence indicators with these
-marginals. Given occupancy with chance H, the conditional pair is
-(w/H,c/H) for max(w,c) ≤ H ≤ min(1,w+c). Mix these conditional
-pairs arbitrarily, including closure as k approaches zero or infinity.
-This allows unspecified time and case heterogeneity. Do not require
-that a common process reproduce the recorded occupancy times or
-respect overlapping windows. Many more constrained models are
-inside this one. If A or B is zero handle the absent side exactly.
-If both are zero, flag impossible occupancy and report separately.
+## Decision
 
-Prove or repair this proposed sharp construction before interpreting
-a gap. Write the more intense side first and r for smaller/larger
-integrated hazard. For 0<r≤1, take the convex hull of
+Leave each S19A date and its calendar neighbors out of training.
+Apply all S19A fits unchanged to S04. Each date gets equal weight in
+scores. Require >=5 S19A dates, lower loss than every control, majority
+date wins against each, positive gain deleting any single evaluation
+date (fixed fits), and wins on both May dates. For signals require
+>=20 events across >=5 S19A dates, >=1 per May date. Exact labels
+remain exploratory without transfer. Missing support is inconclusive.
+Report counterexamples and deletion ranges. No independent replication.
 
-    (1/(1+r),r/(1+r)), (1,r), (1,1), (x,1−x),
+## 2026-12-23 post-score challenges
 
-where x in [1/2,1) solves x=(1−x)^r. The first two arise at low
-activity, the third at saturation, the last where w+c=1. Use the
-convexity of 1−(1−p)^r to bound the less intense side at a given
-conditional proportion p on the more intense side. Restore original
-axes. Sum these polygons across cases. Find the minimum maximum
-absolute deviation in either expected count from the observed
-rectangle. Exhibit a supporting linear contrast and a feasible
-point meeting the bound, to 1e−5 counts or better. Compare with
-the separate one-dimensional checks. An unattained endpoint of
-the closure may give only an infimum.
+Primary shared model lost 1.24043 vs 1.20064 nats and its all-date
+emissions mostly separated the wearer. The five-click cue lost
+.15415 vs .15130. The first input attempt stopped before fitting on an
+out-of-range click count. Enforce the planned 3–41 gate before ICI lookup.
 
-**Prediction.** At .25 s after joining, even this model will miss
-at least one of the two edge-adjusted totals by more than five
-expected presences, with a strictly positive minimum discrepancy
-on each complete date deletion and refit. Require both conditions.
-Five is below half the known 13.98 gap after dropping absolute
-activity. If the new region covers, or a condition fails, report
-the failure. Use 1e−5 tolerance for comparisons. Do not interpret
-a gap between expected and recorded counts as significance.
+1. Resolve capacity confounding. Fit a four-state joint HMM initialized
+at the product of both trained chains, lexicographic state order 00,
+01,10,11. Allow arbitrary transitions, keep two Bernoulli probabilities
+per state free, start uniform, 20 further EM steps, same pseudocounts.
+Compare to separate filters on identical forecasts. Refit shared with
+reversed second-role initialization (.8,.2) to probe local solutions.
+2. Quantify usefulness of separate-filter transition forecasts against
+constant change rate, empirical Markov and static joint frequencies.
+Report calibration in [0,.5) vs [.5,1] bands. Test transfer beyond
+long-lived recording differences by a running within-segment joint
+histogram (unit pseudocount each, only bins through decision).
+3. Restrict to codes 0 and 3, so both flipping means a same-direction
+change. Refit five-click comparison. Also fit one extra indicator per
+S19A type present on >=3 training dates (missing or NOISE excluded)
+over baseline with five-click indicator, same ridge and rotation of
+full added vector. No per-label selection by outcomes. Report leading
+label counts. No transfer claims for labels missing in May. These are
+falsification checks only. Stop after these and independent verification
+on this material, without tuning bin widths or targeting rare subgroups.
 
-## Rival explanations and verification
+### 2026-12-23 · Response to an independent decomposition
 
-* Repeat without joining, at h=.05, .1, .5, 1, 2.5, 5 and 15,
-  with a half-step offset at .25, with three joining clicks
-  visible by decision and with pooled C clock training. At .25
-  give individual dates, equal date averages and all 13 complete
-  deletions. For each use exactly the parent's roster.
-* For both main panels permit the common multiplier to change
-  arbitrarily **within** the occupied slot, before integration.
-  Use the full range of C/W rate ratios on positive-length pieces
-  of the parent's step curves, including possible zeros. Show why
-  the endpoint polygons suffice or report a conservative enlargement.
-  The multiplier acts on rates, without changing within-slot ages.
-* For primary panels compare with fixing k=1 while conditioning on
-  the observed interval. Also allow separate unconstrained activity
-  factors as a check of what the restriction buys.
-* Validate representative sharp bounds with a separate linear
-  program over case weights and the other reader's integer times.
-  Check the geometry on at least 200 synthetic rate pairs including
-  extreme ratios, zero rates, equal rates, swapped axes, varying
-  occupancies and mixtures. Do not claim a result for a panel
-  whose two checks disagree beyond tolerance. Distinguish a failure
-  of a common multiplier from a medium, hearing or response effect.
+[@abarsegov](https://github.com/DenisSergeevitch/whales2human/pull/1837#issuecomment-7974846405)
+already reported that hiding the partner history does not hurt average
+wearer log loss. Verify that main-panel calculation using our original
+fits, keeping both the segment selection and future test flags unchanged.
+Use the four-state fit. Forecast each role separately with own past only
+(integrate the other emission out at every step), and reveal the other
+past one bin, two bins or all bins back, i.e. the last k observed flags.
+Compare marginal log losses at the same boundaries. Sum both role losses
+at each level. Decompose separate minus joint loss into changes in fit,
+revealing just the latest bin, adding the preceding one, adding the
+rest, and scoring the joint distribution instead of the product of its
+marginals. Report by date and equal-date averages as before. All outcomes
+already seen. No criterion change or biological interpretation.
+
+## 2026-12-23 · Attribution correction after review
+
+[Denis's review](https://github.com/DenisSergeevitch/whales2human/pull/1837#pullrequestreview-6471911442)
+identified sw133b with no labelled wearer and shared views. He supplied
+a partial exclusion comparison of 701 forecasts, 1.28693 vs 1.23586.
+Keep the initial output reproducible as original and that comparison
+as review (exclude sw133b, sw119b, sw090b and sw091b only). Also show
+removing only sw133b as labelled. Replace the main analysis with one
+tag per S19A date, alphabetically first among tags with a Whale 1
+label. Last is a sensitivity. Before selecting views, flag both sides
+of all equal-length, 3–41 click, positive-gap Whale 1 matches on
+different tags that date with every gap strictly within .002 s using
+decimal inputs. Drop those starts from the selected tag before building
+segments. Report how many original starts are lost. Also exclude
+sw140b_Coda_27 and sw143a_Coda_8 as disputed in S04 as in #1839.
+Keep otherwise eligible, distinct May launch sheets (no repeated
+exchanges found by reviewer). Recompute everything. No change to
+original criteria. A deleted mark can lower measured activity.
