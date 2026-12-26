@@ -1,0 +1,40 @@
+calls in a set, mean of 50: {'lonely': 1980, 'strangers': 2074, 'split': 1247, 'wrong names': 1929, 'shared pauses': 1302, 'planted 10%': 1910, 'planted 30%': 1944, 'real': 2116, 'real thinned': 1158, 'real backwards': 2116}
+
+All 32 real pairs at once
+  T-124 {'p': 0.04, 'notice': True, 'yes': False, 'side': 1, 'size': 1.5497}
+  T-178 {'p': 1.0, 'notice': False, 'yes': False, 'side': -1, 'size': -0.0915}
+  T-1027 {'p': 0.0005, 'notice': True, 'yes': True, 'side': 1, 'size': 3.8214, 'near': True, 'ratio': 3.893}
+  T-2381 {'p': 0.03, 'notice': True, 'yes': False, 'side': 1, 'size': 0.375}
+  T-2381 whole {'p': 0.03, 'notice': True, 'yes': True, 'side': 1, 'size': 0.5312}
+  T-2408 {'p': 0.3117, 'notice': False, 'yes': False, 'side': -1, 'size': 0.945, 'starts': 247}
+  T-2573 {'p': 0.6923, 'notice': False, 'yes': False, 'side': 1, 'size': 1.0211}
+
+T-124 and T-178 with the pairs spread over more dates (planned: 7)
+  T-124, 7, lonely       sets  100  notices 20.0%  says yes  2.0%  more than chance in  25% of these  no answer   1%  middle size 0.94
+  T-124, 7, strangers    sets  100  notices 30.0%  says yes  5.0%  more than chance in   3% of these  no answer   0%  middle size 0.90
+  T-124, 16, lonely      sets  100  notices 12.0%  says yes  1.0%  more than chance in   8% of these  no answer  19%  middle size 0.93
+  T-124, 16, strangers   sets  100  notices 19.0%  says yes  5.0%  more than chance in   5% of these  no answer   3%  middle size 0.92
+  T-178, 7, lonely       sets  100  notices 15.0%  says yes  2.0%  more than chance in  13% of these  no answer   0%  middle size -0.05
+  T-178, 7, strangers    sets  100  notices  8.0%  says yes  4.0%  more than chance in  50% of these  no answer   0%  middle size 0.02
+  T-178, 16, lonely      sets  100  notices 12.0%  says yes  1.0%  more than chance in   8% of these  no answer   0%  middle size -0.05
+  T-178, 16, strangers   sets  100  notices  6.0%  says yes  3.0%  more than chance in  50% of these  no answer   0%  middle size 0.02
+
+Without one of the two birds that give most lonely recordings, 12 pairs a set
+  without B1: 46 lonely recordings, 18 real pairs
+  T-124, lonely          sets  100  notices  6.0%  says yes  1.0%  more than chance in  33% of these  no answer  67%  middle size 0.97
+  T-124, real            sets  100  notices 99.0%  says yes  0.0%  more than chance in 100% of these  no answer   0%  middle size 2.04
+  T-178, lonely          sets  100  notices 21.0%  says yes  5.0%  more than chance in  24% of these  no answer   0%  middle size -0.04
+  T-178, real            sets  100  notices  8.0%  says yes  0.0%  more than chance in   0% of these  no answer   0%  middle size -0.13
+  T-1027, lonely         sets  100  notices 16.0%  says yes  0.0%  more than chance in 100% of these  no answer   0%  middle size 0.02  close starts seen 2.0%
+  T-1027, real           sets  100  notices 100.0%  says yes 97.0%  more than chance in 100% of these  no answer   0%  middle size 10.99  close starts seen 100.0%
+  T-2381 whole, lonely   sets  100  notices  0.0%  says yes  0.0%  more than chance in nan% of these  no answer   0%  middle size 0.06
+  T-2381 whole, real     sets  100  notices 100.0%  says yes 100.0%  more than chance in 100% of these  no answer   0%  middle size 0.92
+  without B4: 50 lonely recordings, 23 real pairs
+  T-124, lonely          sets  100  notices 16.0%  says yes  0.0%  more than chance in  12% of these  no answer   4%  middle size 0.92
+  T-124, real            sets  100  notices 62.0%  says yes  0.0%  more than chance in 100% of these  no answer   1%  middle size 1.65
+  T-178, lonely          sets  100  notices 17.0%  says yes  4.0%  more than chance in  24% of these  no answer   0%  middle size -0.01
+  T-178, real            sets  100  notices  6.0%  says yes  2.0%  more than chance in  33% of these  no answer   0%  middle size -0.11
+  T-1027, lonely         sets  100  notices 15.0%  says yes  0.0%  more than chance in 100% of these  no answer   0%  middle size -0.03  close starts seen 4.0%
+  T-1027, real           sets  100  notices 70.0%  says yes 56.0%  more than chance in 100% of these  no answer   0%  middle size 2.88  close starts seen 86.0%
+  T-2381 whole, lonely   sets  100  notices  3.0%  says yes  0.0%  more than chance in 100% of these  no answer   0%  middle size 0.12
+  T-2381 whole, real     sets  100  notices 100.0%  says yes 81.0%  more than chance in 100% of these  no answer   0%  middle size 0.50

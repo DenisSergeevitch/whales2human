@@ -1,0 +1,18 @@
+VERDICT of the list: undecided
+10 to 30 s after arrival, 10 to 45 km: 0 seen, 13.1 due, ratio 0.00
+worlds with the link cut that are as low: p = 0.0003 of 9999; their middle 0.99, 2nd percentile 0.42
+without each pair in turn (north-ahead, north-behind, ahead-behind): [0. 0. 0.]
+neither whale has heard the other: 0 seen, 12.8 due, ratio 0.00
+first 10 s after arrival: 3 seen, 6.6 due, ratio 0.46
+planned rows that do not decide
+  north and south, ahead: 0 seen, 3.6 due, ratio 0.00
+  north and south, behind: 0 seen, 6.4 due, ratio 0.00
+  south, ahead and south, behind: 0 seen, 3.1 due, ratio 0.00
+  listener north: 0 seen, 5.2 due, ratio 0.00
+  listener south, ahead: 0 seen, 3.3 due, ratio 0.00
+  listener south, behind: 0 seen, 4.6 due, ratio 0.00
+  places within 4 km only: 0 seen, 10.1 due, ratio 0.00
+  places after the second method (hypoDD): 0 seen, 11.1 due, ratio 0.00
+  usual level from all 300 s either side: 0 seen, 12.6 due, ratio 0.00
+  10 s steps from arrival, seen/due: -60: 0/6.6, -50: 0/6.6, -40: 0/6.6, -30: 3/6.6, -20: 0/6.6, -10: 0/6.6, 0: 3/6.6, 10: 0/6.6, 20: 0/6.6, 30: 0/6.6, 40: 2/6.6, 50: 6/6.6, 60: 9/6.6, 70: 12/6.6, 80: 10/6.6, 90: 16/6.6, 100: 12/6.6, 110: 16/6.6, 120: 13/6.6, 130: 6/6.6, 140: 6/6.6
+  other speeds of sound: 0.75: 0.00, 1: 0.00, 1.5: 0.00, 2: 0.00, 3: 0.00, at once: 0.23

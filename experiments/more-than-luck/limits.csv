@@ -1,0 +1,70 @@
+row,p,limit,sides,rule
+29,.118,.05,one,p ≤ .05 toward the buzz
+30,.73,.05,one,p ≤ .05 on the three dates
+34,.49,.05,two,"p at most .05, either ratio"
+47,.97,.025,two,two-sided p_flip < .025
+87,.30,.05,one,one-sided p ≤ .05
+88,.33,.05,one,one-sided p ≤ .05
+89,.27,.025,one,"two scores, each one-sided at p ≤ .025"
+89,.99,.025,one,"two scores, each one-sided at p ≤ .025"
+94,.20,.05,two,p < .05 two-sided
+95,.50,.05,two,"two-sided sign flips, p ≤ .05"
+108,.91,.0167,two,"two-sided p < .0167, three questions"
+109,.67,.0167,two,each two-sided p < .0167
+109,.23,.0167,two,each two-sided p < .0167
+158,.265,.05,one,above the 95th percentile of the rotations
+161,.074,.05,one,upper tail p < .05
+165,.71,.05,one,interval above 0 and rotation p ≤ .05
+166,.250,.05,one,stratified one-sided p ≤ .05
+178,.013,.05,one,"risk difference > 0, permutation p ≤ .05"
+185,.207,.05,one,shift p ≤ .05
+191,.005,.01,one,pooled one-sided p ≤ .01
+196,.033,.05,one,"test A, one-sided p < .05"
+196,.26,.05,one,"test B, one-sided p < .05"
+214,.29,.01,one,largest of five scores p ≤ .01
+226,.363,.05,one,permutation p ≤ .05
+254,.5190,.05,two,"p_shift ≤ .05, two-sided"
+256,.038,.05,one,"p ≤ .05, one-sided"
+260,.009,.05,two,"p ≤ .05, two-sided"
+261,.60,.05,two,"p ≤ .05, shallower or deeper"
+264,.712,.05,one,rotation p ≤ .05
+284,.109,.05,one,"p ≤ .05, one-sided"
+288,.0021,.05,one,"p ≤ .05 against rotated hunts, slope above 0"
+309,.19,.05,one,p ≤ .05
+313,.55,.025,one,two one-sided tests at p ≤ .025 each
+313,.18,.025,one,two one-sided tests at p ≤ .025 each
+316,.47,.05,one,p ≤ .05
+318,.19,.05,one,p ≤ .05
+319,.58,.05,two,"4,000 draws, two-sided, p ≤ .05"
+324,.569,.05,one,"a rise, rotation p ≤ .05"
+326,.006,.05,one,"one-sided for longer, p ≤ .05"
+327,.70,.05,one,one-sided p ≤ .05
+328,.004,.05,one,p ≤ .05
+332,.039,.05,one,"sum over all cells, at or below .05"
+337,.27,.05,one,support for A: upper p < .05
+338,.70,.05,one,partner p < .05
+339,.57,.05,one,other-voice p < .05
+341,.568,.05,one,one-sided p_rot < .05
+342,.7892,.05,one,p_shift < .05
+344,.14,.05,one,movement: one-sided p ≤ .05
+344,.001,.025,one,sound adds: p ≤ .025 each
+345,.196,.05,one,one-sided p ≤ .05
+349,.038,.05,one,p .05 or less
+369,.61,.05,one,"one-sided for later, p ≤ .05"
+372,.22,.05,one,"sum of squares, p of .05 or below"
+373,.13,.0167,one,"three tests, Holm .05, strictest step"
+373,.22,.0167,one,"three tests, Holm .05, strictest step"
+373,.47,.0167,one,"three tests, Holm .05, strictest step"
+379,.69,.05,one,"p ≤ .05 against dealt hunts, slope below zero"
+381,.002,.05,one,"last 60 s, p ≤ .05, fewer"
+384,.002,.01,one,"largest of five p ≤ .01, primary set without sw133b"
+385,.370,.05,two,"two-sided p, test at 5%"
+391,1.00,.025,one,"Bonferroni .025 per endpoint, one-sided"
+395,.24,.05,one,below zero with one-sided p ≤ .05
+401,.27,.05,one,p ≤ .05 and b > 0
+404,.050,.025,one,p ≤ .025
+407,.8262,.05,one,"p_mse < .05, one-sided"
+409,.61,.025,one,p < .025 against the decoys
+411,.63,.05,two,"p two-sided, ≤ .05"
+416,.9258,.025,one,one-sided p ≤ .025
+416,.4180,.025,one,one-sided p ≤ .025

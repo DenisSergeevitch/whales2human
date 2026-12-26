@@ -1,0 +1,467 @@
+{
+  "C": 1.2509414669386734,
+  "F": 1.2443563633764003,
+  "clock": {
+    "-20": {
+      "exclusions": {
+        "241": {
+          "A alignment or history": 1,
+          "A depth or recent starts": 91,
+          "B depth or strokes": 527,
+          "B history": 1978,
+          "scored": 63
+        },
+        "244": {
+          "A alignment or history": 493,
+          "A depth or recent starts": 102,
+          "B depth or strokes": 1176,
+          "B history": 1009,
+          "scored": 68
+        },
+        "255": {
+          "A alignment or history": 17,
+          "A depth or recent starts": 282,
+          "B depth or strokes": 559,
+          "B history": 589,
+          "follow-up missing X=0": 1,
+          "scored": 103
+        },
+        "259": {
+          "A alignment or history": 192,
+          "A depth or recent starts": 168,
+          "B depth or strokes": 554,
+          "B history": 750,
+          "scored": 51
+        }
+      },
+      "groups": {
+        "241": {
+          "C": 1.2596759527921753,
+          "F": 1.265345769206886,
+          "cells": [
+            [
+              20,
+              16,
+              5,
+              13
+            ],
+            [
+              2,
+              3,
+              2,
+              2
+            ]
+          ],
+          "decreased_loss": 35,
+          "earlier_contrast": -0.08333333333333333,
+          "eligible_for_lead_by_cue": [
+            24,
+            6
+          ],
+          "increased_loss": 28,
+          "later_on_earlier_subset": -0.25,
+          "raw_contrast": -0.18518518518518517,
+          "saving": -0.005669816414710649
+        },
+        "244": {
+          "C": 1.2647163168952953,
+          "F": 1.2590274141067963,
+          "cells": [
+            [
+              18,
+              23,
+              3,
+              17
+            ],
+            [
+              1,
+              1,
+              0,
+              5
+            ]
+          ],
+          "decreased_loss": 42,
+          "earlier_contrast": -0.9259259259259259,
+          "eligible_for_lead_by_cue": [
+            27,
+            1
+          ],
+          "increased_loss": 26,
+          "later_on_earlier_subset": 0.18518518518518517,
+          "raw_contrast": 0.08196721311475409,
+          "saving": 0.005688902788498984
+        },
+        "255": {
+          "C": 1.2753567382659141,
+          "F": 1.2766292086502127,
+          "cells": [
+            [
+              42,
+              23,
+              20,
+              13
+            ],
+            [
+              3,
+              0,
+              1,
+              1
+            ]
+          ],
+          "decreased_loss": 50,
+          "earlier_contrast": 0.6599999999999999,
+          "eligible_for_lead_by_cue": [
+            50,
+            3
+          ],
+          "increased_loss": 53,
+          "later_on_earlier_subset": 0.3466666666666666,
+          "raw_contrast": 0.4061224489795918,
+          "saving": -0.001272470384298563
+        },
+        "259": {
+          "C": 1.189397754061115,
+          "F": 1.168392765000187,
+          "cells": [
+            [
+              14,
+              11,
+              4,
+              6
+            ],
+            [
+              10,
+              2,
+              1,
+              3
+            ]
+          ],
+          "decreased_loss": 31,
+          "earlier_contrast": 0.39215686274509803,
+          "eligible_for_lead_by_cue": [
+            17,
+            12
+          ],
+          "increased_loss": 20,
+          "later_on_earlier_subset": -0.053921568627450955,
+          "raw_contrast": 0.41428571428571426,
+          "saving": 0.021004989060927848
+        }
+      },
+      "saving": 0.004937901262604405
+    },
+    "20": {
+      "exclusions": {
+        "241": {
+          "A alignment or history": 1,
+          "A depth or recent starts": 97,
+          "B depth or strokes": 527,
+          "B history": 1978,
+          "follow-up missing X=0": 1,
+          "scored": 56
+        },
+        "244": {
+          "A alignment or history": 493,
+          "A depth or recent starts": 102,
+          "B depth or strokes": 1176,
+          "B history": 1009,
+          "scored": 68
+        },
+        "255": {
+          "A alignment or history": 16,
+          "A depth or recent starts": 276,
+          "B depth or strokes": 559,
+          "B history": 589,
+          "follow-up missing X=1": 1,
+          "scored": 110
+        },
+        "259": {
+          "A alignment or history": 192,
+          "A depth or recent starts": 170,
+          "B depth or strokes": 554,
+          "B history": 750,
+          "scored": 49
+        }
+      },
+      "groups": {
+        "241": {
+          "C": 1.2392833499689577,
+          "F": 1.2372787776178622,
+          "cells": [
+            [
+              16,
+              17,
+              4,
+              13
+            ],
+            [
+              2,
+              2,
+              0,
+              2
+            ]
+          ],
+          "decreased_loss": 35,
+          "earlier_contrast": -0.07407407407407407,
+          "eligible_for_lead_by_cue": [
+            27,
+            5
+          ],
+          "increased_loss": 21,
+          "later_on_earlier_subset": 0.12592592592592594,
+          "raw_contrast": 0.02,
+          "saving": 0.002004572351095524
+        },
+        "244": {
+          "C": 1.2641248004350494,
+          "F": 1.25864420261962,
+          "cells": [
+            [
+              18,
+              23,
+              3,
+              17
+            ],
+            [
+              1,
+              1,
+              0,
+              5
+            ]
+          ],
+          "decreased_loss": 42,
+          "earlier_contrast": -0.08333333333333333,
+          "eligible_for_lead_by_cue": [
+            24,
+            3
+          ],
+          "increased_loss": 26,
+          "later_on_earlier_subset": 0.625,
+          "raw_contrast": 0.08196721311475409,
+          "saving": 0.005480597815429311
+        },
+        "255": {
+          "C": 1.2848697791000872,
+          "F": 1.2877711866381276,
+          "cells": [
+            [
+              41,
+              25,
+              21,
+              18
+            ],
+            [
+              3,
+              2,
+              0,
+              0
+            ]
+          ],
+          "decreased_loss": 59,
+          "earlier_contrast": 0.7636363636363637,
+          "eligible_for_lead_by_cue": [
+            55,
+            3
+          ],
+          "increased_loss": 51,
+          "later_on_earlier_subset": 0.09696969696969696,
+          "raw_contrast": 0.047619047619047616,
+          "saving": -0.002901407538040468
+        },
+        "259": {
+          "C": 1.2011834866693942,
+          "F": 1.1800900498314655,
+          "cells": [
+            [
+              12,
+              11,
+              4,
+              6
+            ],
+            [
+              9,
+              1,
+              3,
+              3
+            ]
+          ],
+          "decreased_loss": 30,
+          "earlier_contrast": 0.2857142857142857,
+          "eligible_for_lead_by_cue": [
+            13,
+            7
+          ],
+          "increased_loss": 19,
+          "later_on_earlier_subset": 0.4065934065934066,
+          "raw_contrast": 0.4696969696969697,
+          "saving": 0.021093436837928747
+        }
+      },
+      "saving": 0.0064192998666032786
+    }
+  },
+  "decoys": {
+    "as_good": 12,
+    "draws": 499,
+    "upper_tail": 0.026
+  },
+  "exclusions": {
+    "241": {
+      "A alignment or history": 1,
+      "A depth or recent starts": 97,
+      "B depth or strokes": 527,
+      "B history": 1978,
+      "follow-up missing X=0": 1,
+      "scored": 56
+    },
+    "244": {
+      "A alignment or history": 493,
+      "A depth or recent starts": 102,
+      "B depth or strokes": 1176,
+      "B history": 1009,
+      "scored": 68
+    },
+    "255": {
+      "A alignment or history": 16,
+      "A depth or recent starts": 276,
+      "B depth or strokes": 559,
+      "B history": 589,
+      "follow-up missing X=1": 1,
+      "scored": 110
+    },
+    "259": {
+      "A alignment or history": 192,
+      "A depth or recent starts": 170,
+      "B depth or strokes": 554,
+      "B history": 750,
+      "scored": 49
+    }
+  },
+  "groups": {
+    "241": {
+      "C": 1.2394888958430212,
+      "F": 1.2368770772378543,
+      "cells": [
+        [
+          16,
+          17,
+          4,
+          13
+        ],
+        [
+          2,
+          2,
+          0,
+          2
+        ]
+      ],
+      "decreased_loss": 34,
+      "earlier_contrast": -0.07407407407407407,
+      "eligible_for_lead_by_cue": [
+        27,
+        5
+      ],
+      "increased_loss": 22,
+      "later_on_earlier_subset": 0.12592592592592594,
+      "raw_contrast": 0.02,
+      "saving": 0.0026118186051669046
+    },
+    "244": {
+      "C": 1.2691246864555725,
+      "F": 1.263348976987846,
+      "cells": [
+        [
+          18,
+          23,
+          3,
+          17
+        ],
+        [
+          1,
+          1,
+          0,
+          5
+        ]
+      ],
+      "decreased_loss": 42,
+      "earlier_contrast": -0.08333333333333333,
+      "eligible_for_lead_by_cue": [
+        24,
+        3
+      ],
+      "increased_loss": 26,
+      "later_on_earlier_subset": 0.625,
+      "raw_contrast": 0.08196721311475409,
+      "saving": 0.005775709467726431
+    },
+    "255": {
+      "C": 1.292458232154163,
+      "F": 1.2954824573427752,
+      "cells": [
+        [
+          41,
+          25,
+          21,
+          18
+        ],
+        [
+          3,
+          2,
+          0,
+          0
+        ]
+      ],
+      "decreased_loss": 59,
+      "earlier_contrast": 0.3630952380952381,
+      "eligible_for_lead_by_cue": [
+        56,
+        3
+      ],
+      "increased_loss": 51,
+      "later_on_earlier_subset": 0.1369047619047619,
+      "raw_contrast": 0.047619047619047616,
+      "saving": -0.0030242251886123395
+    },
+    "259": {
+      "C": 1.2026940533019366,
+      "F": 1.181716941937125,
+      "cells": [
+        [
+          12,
+          11,
+          4,
+          6
+        ],
+        [
+          9,
+          1,
+          3,
+          3
+        ]
+      ],
+      "decreased_loss": 31,
+      "earlier_contrast": 0.2857142857142857,
+      "eligible_for_lead_by_cue": [
+        13,
+        7
+      ],
+      "increased_loss": 18,
+      "later_on_earlier_subset": 0.4065934065934066,
+      "raw_contrast": 0.4696969696969697,
+      "saving": 0.020977111364811618
+    }
+  },
+  "labels": [
+    "P",
+    "D",
+    "T",
+    "N"
+  ],
+  "leave_one_out_saving": {
+    "241": 0.00790953188130857,
+    "244": 0.0068549015937887274,
+    "255": 0.00978821314590165,
+    "259": 0.0017877676280936654
+  },
+  "saving": 0.0065851035622731535
+}

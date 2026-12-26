@@ -1,0 +1,52 @@
+
+COMPANIONS BY LOT: 4485 crowds, 11495 tracks
+ All tracks
+  bias for each doubling, whales as the finder counts them   +0.25% (-0.03 to +0.53)  folds [-0.3, 0.3, 0.4, 0.3, 0.7, -0.2, 0.3, 0.3, 0.1, 0.6]
+  VERDICT by the rule of the plan: it does not; the page minus the bias -2.55% (-3.78 to -1.32)
+  a) intervals of whales that are found, against their own   +0.03% (-0.04 to +0.10)
+  b) which whales are found, their known intervals           +0.32% (-0.01 to +0.65)
+  b) tracks of no whale                                      -0.10% (-0.35 to +0.14)  folds [-0.1, -0.2, -0.1, -0.7, -0.1, -0.0, 0.1, -0.1, 0.0, 0.3]
+  bias, by the true number of whales                         +0.06% (-0.31 to +0.43)
+  (slope of the known intervals on the true number)          -0.03% (-0.09 to +0.03)
+   AMAR384 alone: +0.19%
+   AMAR705 alone: +0.34%
+ Even tracks only
+  bias for each doubling, whales as the finder counts them   +0.56% (+0.14 to +0.99)  folds [1.0, 0.5, 0.7, 0.3, 1.5, -0.2, 0.6, 0.8, 0.2, 0.4]
+  VERDICT by the rule of the plan: it does not; the page minus the bias -3.16% (-4.58 to -1.75)
+  a) intervals of whales that are found, against their own   +0.03% (-0.03 to +0.09)
+  b) which whales are found, their known intervals           +0.56% (+0.11 to +1.01)
+  b) tracks of no whale                                      -0.03% (-0.27 to +0.21)  folds [0.2, -0.1, 0.0, -0.7, -0.1, -0.0, 0.1, 0.1, 0.0, 0.2]
+  bias, by the true number of whales                         +0.32% (-0.10 to +0.74)
+  (slope of the known intervals on the true number)          -0.03% (-0.09 to +0.03)
+   AMAR384 alone: +0.61%
+   AMAR705 alone: +0.49%
+  others 0  : 369 crowds, 369 whales, found 100.0% (faster half 100.0%, slower half 100.0%); interval against their own: median +0.00%, mean +0.00%, off by over 10% 0.0% (0 shorter, 0 longer); uneven 0.0%, of all tracks 0.0%; tracks of no whale 0 = 0.0% of all, geometric mean nan s; all tracks 0.6023 s, whales as known 0.6023 s
+  others 1  : 2196 crowds, 4392 whales, found 92.5% (faster half 91.0%, slower half 94.0%); interval against their own: median +0.00%, mean -0.01%, off by over 10% 0.6% (14 shorter, 10 longer); uneven 2.0%, of all tracks 2.2%; tracks of no whale 73 = 1.8% of all, geometric mean 0.575 s; all tracks 0.6032 s, whales as known 0.6025 s
+  others 2-3: 1260 crowds, 4320 whales, found 82.9% (faster half 81.2%, slower half 84.7%); interval against their own: median +0.00%, mean -0.01%, off by over 10% 1.1% (25 shorter, 13 longer); uneven 4.5%, of all tracks 4.9%; tracks of no whale 151 = 4.0% of all, geometric mean 0.590 s; all tracks 0.6042 s, whales as known 0.6025 s
+  others 4-7: 660 crowds, 4140 whales, found 70.8% (faster half 68.0%, slower half 73.7%); interval against their own: median +0.03%, mean +0.02%, off by over 10% 2.5% (44 shorter, 29 longer); uneven 8.6%, of all tracks 10.0%; tracks of no whale 260 = 8.1% of all, geometric mean 0.575 s; all tracks 0.6045 s, whales as known 0.6017 s
+
+COMPANIONS FROM CLOSE DIRECTIONS: 4485 crowds, 10705 tracks
+ All tracks
+  bias for each doubling, whales as the finder counts them   +0.16% (-0.69 to +1.00)  folds [-0.5, 0.7, -0.5, 0.7, 2.1, -0.4, 0.8, -0.3, -1.0, 0.1]
+  VERDICT by the rule of the plan: undecided; the page minus the bias -2.46% (-3.92 to -0.99)
+  a) intervals of whales that are found, against their own   -0.09% (-0.32 to +0.14)
+  b) which whales are found, their known intervals           +0.40% (-0.58 to +1.37)
+  b) tracks of no whale                                      -0.15% (-0.45 to +0.16)  folds [-0.1, -0.2, -0.3, -0.6, -0.4, -0.2, 0.4, 0.4, -0.5, 0.1]
+  bias, by the true number of whales                         -0.28% (-0.86 to +0.29)
+  (slope of the known intervals on the true number)          -0.03% (-0.16 to +0.10)
+   AMAR384 alone: +0.34%
+   AMAR705 alone: -0.12%
+ Even tracks only
+  bias for each doubling, whales as the finder counts them   +0.64% (-0.52 to +1.79)  folds [0.7, 1.2, 0.1, 1.3, 3.5, -0.2, 0.9, -0.4, -0.9, 0.1]
+  VERDICT by the rule of the plan: it does not; the page minus the bias -3.24% (-5.01 to -1.46)
+  a) intervals of whales that are found, against their own   -0.07% (-0.27 to +0.14)
+  b) which whales are found, their known intervals           +0.69% (-0.53 to +1.91)
+  b) tracks of no whale                                      +0.02% (-0.30 to +0.33)  folds [0.2, -0.1, -0.1, -0.5, -0.0, -0.1, 0.5, 0.5, -0.5, 0.1]
+  bias, by the true number of whales                         +0.15% (-0.57 to +0.87)
+  (slope of the known intervals on the true number)          -0.03% (-0.16 to +0.10)
+   AMAR384 alone: +1.11%
+   AMAR705 alone: -0.09%
+  others 0  : 369 crowds, 369 whales, found 100.0% (faster half 100.0%, slower half 100.0%); interval against their own: median +0.00%, mean +0.00%, off by over 10% 0.0% (0 shorter, 0 longer); uneven 0.0%, of all tracks 0.0%; tracks of no whale 0 = 0.0% of all, geometric mean nan s; all tracks 0.6023 s, whales as known 0.6023 s
+  others 1  : 2196 crowds, 4392 whales, found 86.5% (faster half 84.8%, slower half 88.2%); interval against their own: median +0.00%, mean -0.12%, off by over 10% 0.8% (19 shorter, 11 longer); uneven 2.8%, of all tracks 3.1%; tracks of no whale 171 = 4.3% of all, geometric mean 0.597 s; all tracks 0.6021 s, whales as known 0.6025 s
+  others 2-3: 1260 crowds, 4320 whales, found 72.0% (faster half 69.8%, slower half 74.2%); interval against their own: median +0.00%, mean -0.41%, off by over 10% 2.8% (65 shorter, 22 longer); uneven 5.6%, of all tracks 6.7%; tracks of no whale 356 = 10.2% of all, geometric mean 0.590 s; all tracks 0.6010 s, whales as known 0.6027 s
+  others 4-7: 660 crowds, 4140 whales, found 56.0% (faster half 54.0%, slower half 58.0%); interval against their own: median +0.00%, mean -0.36%, off by over 10% 4.2% (70 shorter, 29 longer); uneven 10.7%, of all tracks 13.8%; tracks of no whale 515 = 18.0% of all, geometric mean 0.572 s; all tracks 0.5985 s, whales as known 0.6018 s

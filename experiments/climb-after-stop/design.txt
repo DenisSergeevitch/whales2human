@@ -1,0 +1,59 @@
+Design run for experiments/climb-after-stop. The stops are dealt at random inside each recording. No real score is computed.
+
+Checksums of 9 tables: PASS
+
+Units and signs
+  PASS  2017-2018 depth is metres below the surface: 10.2 to 994.7 m, 6 of 2911 more than 40 m below the lander's depth
+  PASS  2017-2018 range is metres, at most 3,500: 11 to 3498 m
+  PASS  2017-2018 minute index below the length of the recording: lengths [4, 18] minutes
+  PASS  2017-2018 depth changes by less than 150 m a minute (2.5 m/s): 1 of 2062 steps are larger (largest 220.8 m), median 21.2 m. Cases with such a step are left out
+  PASS  2018-2019 depth is metres below the surface: 22.0 to 921.0 m, 3 of 3628 more than 40 m below the lander's depth
+  PASS  2018-2019 range is metres, at most 3,500: 102 to 3499 m
+  PASS  2018-2019 minute index below the length of the recording: lengths [5, 9] minutes
+  PASS  2018-2019 depth changes by less than 150 m a minute (2.5 m/s): 1 of 2348 steps are larger (largest 195.1 m), median 20.3 m. Cases with such a step are left out
+  PASS  2019-2020 depth is metres below the surface: 29.7 to 856.6 m, 0 of 2827 more than 40 m below the lander's depth
+  PASS  2019-2020 range is metres, at most 3,500: 69 to 3497 m
+  PASS  2019-2020 minute index below the length of the recording: lengths [5, 9] minutes
+  PASS  2019-2020 depth changes by less than 150 m a minute (2.5 m/s): 2 of 2049 steps are larger (largest 246.7 m), median 16.1 m. Cases with such a step are left out
+  PASS  no station-day in two seasons: 249 station-days
+  PASS  median step of a minute alike in the three seasons (within a factor 1.5): 2017-2018 21.2 m, 2018-2019 20.3 m, 2019-2020 16.1 m
+  PASS  2017-2018 a window is 60 s and a minute 60 s: median |window depth - minute depth| 11.0 m with 1 window(s) a minute (2601 minutes), 29.9 m with 2
+  PASS  2019-2020 a window is 30 s and a minute 60 s: median |window depth - minute depth| 4.6 m with 2 window(s) a minute (1705 minutes), 22.9 m with 1
+  PASS  2019-2020 rate x 60 s against the change of depth a minute: same sign in 186 of 202 rows with 0.5 m/s or more. Change of depth = 0.672 to 1.002 x rate x 60 s (regressed either way, 597 rows). 1 is expected; 0.5 or 2 if a minute were 30 or 120 s, negative if depth were height
+  PASS  2019-2020 depth_m of the forecast table against the minute table: median difference 5.4 m
+  all checks: PASS
+
+Support
+  cases 2011: 223 after the stop of a neighbour that was not sinking (A), 214 after the stop of a sinking one (B), 1574 without a stop
+  encounters 38, with A 24; station-days 54, with A 34
+  recordings 254, with A 99; listeners (recording and whale) 648
+  recordings that hold A and other cases: 88, with 211 A cases, in 21 encounters
+  2017-2018: cases 619, A 80, B 82, encounters 8, with A 6
+  2018-2019: cases 632, A 77, B 73, encounters 17, with A 9
+  2019-2020: cases 760, A 66, B 59, encounters 13, with A 9
+  A by site: ble 218, sav 4, wil 1
+  heaviest encounters by A: ble20180910 70, ble20191003 27, ble20200703 26, ble20191028 22, ble20200626 19 (31% in the first)
+
+Outcome of all cases together, with and without a stop (climb over two minutes, m)
+  mean -16.9, sd 57.5, quartiles -47.5 / -9.1 / +17.7; climbing 845, sinking 1164, level 2; climbs of 36 m or more 276
+
+Precision with the stops dealt at random inside each recording (seed 20261225, 100 deals, 1000 resamples of encounters each)
+  coefficient of the dealt A: mean +0.16 m, sd 3.93 m
+  half-width of the 95% interval: median 6.93 m, 90th percentile 8.78 m, largest 11.40 m
+  K* = 18.0 m, half of it 9.0 m; median half-width / (K*/2) = 0.77
+
+What the interval alone would say (of 100 deals each)
+  planted                                                          above 0   ends below K*   neither   mean coefficient
+  nothing                                                               7            93          0        +0.16 m
+  1 in 8 dealt A: the listener climbs 72 m more (K*/2)                 64            30          6        +9.15 m
+  1 in 4 dealt A: the listener climbs 72 m more (K*)                   98             0          2       +18.21 m
+  1 in 4 climbs 72 m more, half of these lose their depth              72            24          4       +10.61 m
+
+The same without the heaviest encounter, ble20180910 (1546 cases, 153 A; seed 20261275, 100 deals)
+  half-width: median 7.64 m, 90th percentile 10.17 m, largest 13.92 m
+  nothing planted: interval above 0 in 3, ends below K* in 95, neither in 2
+  1 in 4 dealt A climbs 72 m more (K*): interval above 0 in 94, ends below K* in 2, neither in 4
+
+The whole frozen rule on 20 dealt worlds each (seeds 20261325 on; 400 resamples, 50 decoy rotations and 199 deals a world, to save time)
+  nothing planted: CONFIRMED 0, REFUTED 20, INCONCLUSIVE 0
+  1 in 4 dealt A climbs 72 m more (K*): CONFIRMED 18, REFUTED 0, INCONCLUSIVE 2
