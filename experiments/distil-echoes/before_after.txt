@@ -1,0 +1,8 @@
+echoes that the finder listed as calls: 61 before, 1 after
+calls: 181 before, 181 after
+new ones: 4
+   new: dep02_s9_2 20181128_182036 2607.6077 s, 5 of its 7 clicks stand 46.6 ms behind the call at 2607.5611 s
+   echo: dep02_s9_2 20190214_035612 9.2988 s, 5 of its 5 clicks stand 18.4 ms behind the call at 9.0725 s
+   new: dep04_s3 20200528_022101 364.0979 s, 5 of its 5 clicks stand 5.1 ms behind the call at 364.0928 s
+   new: dep04_s3 20200528_022101 444.7066 s, 5 of its 5 clicks stand 5.2 ms behind the call at 444.7014 s
+   new: dep04_s6 20191214_191248 3226.0461 s, 7 of its 7 clicks stand 8.8 ms behind the call at 3225.9921 s

@@ -1,0 +1,3 @@
+G=6.0 one_tag=False: K=6 dev 152 test 47 gain -0.01401 cue -0.3361 boot -0.03120..+0.00923 -> FAIL
+G=15.0 one_tag=False: K=13 dev 62 test 19 gain -0.00003 cue -0.0037 boot -0.00009..+0.00001 -> FAIL
+G=10.0 one_tag=True: K=10 dev 70 test 19 gain -0.02664 cue -0.3529 boot -0.05596..+0.00038 -> FAIL

@@ -1,0 +1,83 @@
+== 1. Same forecasts, two sets of peers ==
+S02 all matched forecasts, W01 peers: 123/129 vs 105.17, advantage +17.83, 28 dates, pairs 71, +6 to +10
+S02 the 64 that B1 keeps, W01 peers: 62/64 vs 57.33, advantage +4.67, 19 dates, pairs 46, +3 to +4
+S02 the same 64, B1 peers: 62/64 vs 60.33, advantage +1.67, 19 dates, pairs 41, +1 to +2
+S02 the 65 without a B1 peer, W01 peers: 61/65 vs 47.83, advantage +13.17, 20 dates, pairs 40, +4 to +7
+S02 advantage lost 16.17: 13.17 with the dropped forecasts (81%), 3.00 from changing peers on the kept ones
+S02 W01 peers, all: every peer hits in 96 of 129 forecasts; at least one misses in 33, of which the forecast hits 30; 24 forecasts have 12 or more clicks and could miss
+S02 B1 peers: every peer hits in 60 of 64 forecasts; at least one misses in 4, of which the forecast hits 3 (rows 4600, 8056, 19341, 20482); 6 forecasts have 12 or more clicks and could miss
+S02 Ogasawara 2007-08: 11 matched, 1 left under B1; Galapagos 2013: 44 matched, 22 left
+S02 dates with a nonzero minimum under the W01 peers, and under B1:
+  2007-02-09: +1, B1 no peer
+  2007-10-11: +1, B1 no peer
+  2008-09-20: +1, B1 no peer
+  2008-09-23: +1, B1 no peer
+  2013-02-11: +1, B1 +0
+  2013-02-15: +1, B1 +0
+  2013-02-16: +1, B1 +1
+  2013-04-10: -1, B1 no peer
+S05 withheld all matched forecasts, W01 peers: 69/73 vs 38.83, advantage +30.17, 1 dates, pairs 27, +4 to +12
+S05 withheld the 36 that B1 keeps, W01 peers: 35/36 vs 23.17, advantage +11.83, 1 dates, pairs 21, +3 to +9
+S05 withheld the same 36, B1 peers: 35/36 vs 28.50, advantage +6.50, 1 dates, pairs 23, +4 to +9
+S05 withheld the 37 without a B1 peer, W01 peers: 34/37 vs 15.67, advantage +18.33, 1 dates, pairs 13, +2 to +7
+S05 withheld advantage lost 23.67: 18.33 with the dropped forecasts (77%), 5.33 from changing peers on the kept ones
+S05 withheld W01 peers, all: every peer hits in 9 of 73 forecasts; at least one misses in 64, of which the forecast hits 60; 72 forecasts have 12 or more clicks and could miss
+S05 withheld B1 peers: every peer hits in 23 of 36 forecasts; at least one misses in 13, of which the forecast hits 12; 36 forecasts have 12 or more clicks and could miss
+S02 limit on the gap before the trigger:
+  4 ms: 27/29 vs 28.00, 11 dates, pairs 22, -1 to -1; min after removing one date -1 to +0
+  5 ms: 35/37 vs 36.00, 13 dates, pairs 27, -1 to -1; min after removing one date -1 to +0
+  6 ms: 38/40 vs 38.00, 14 dates, pairs 29, +0 to +0; min after removing one date -1 to +1
+  7 ms: 47/49 vs 46.00, 16 dates, pairs 33, +1 to +1; min after removing one date +0 to +2
+  8 ms: 52/54 vs 51.00, 17 dates, pairs 35, +1 to +1; min after removing one date +0 to +2
+  9 ms: 54/56 vs 53.00, 17 dates, pairs 36, +1 to +1; min after removing one date +0 to +2
+  10 ms: 62/64 vs 60.33, 19 dates, pairs 41, +1 to +2; min after removing one date +0 to +2
+
+== 2. Numbers of #2656 not computed by the first three programs ==
+Rows 24237, reaching nine clicks 2069, dates with an eligible row 56
+Every eligible peer, without GAL 2013: 80/85 vs 70.71, advantage +9.29, 21 dates, pairs 53, +5 to +10
+Every eligible peer, without JPN_Og 2007-08: 115/118 vs 105.51, advantage +9.49, 23 dates, pairs 71, +3 to +6
+Largest set that can tie, nearest three: 65
+Dates with a losing pair 3, most forecasts with a losing peer on one date 1
+Peers used repeatedly 43, peers that also make a matched forecast 29
+Without both efforts and without 2007-02-09: 71/73 vs 70.33, advantage +0.67, 15 dates, pairs 40, +0 to +1
+Rows 19537 and 19539, almost the same coda:
+  without 19537, W01 peers: 122/128 vs 104.17, advantage +17.83, 28 dates, pairs 71, +6 to +10
+  without 19537, B1 peers: 61/63 vs 59.33, advantage +1.67, 19 dates, pairs 41, +1 to +2
+  without 19539, W01 peers: 122/128 vs 104.17, advantage +17.83, 28 dates, pairs 71, +6 to +10
+  without 19539, B1 peers: 61/63 vs 59.33, advantage +1.67, 19 dates, pairs 41, +1 to +2
+  without 19537 and 19539, W01 peers: 121/127 vs 103.17, advantage +17.83, 28 dates, pairs 71, +6 to +10
+  without 19537 and 19539, B1 peers: 60/62 vs 58.33, advantage +1.67, 19 dates, pairs 41, +1 to +2
+
+== 3. Exact decimals in every comparison ==
+S02 eligible 354, same rows as with floats: True
+All, nearest three: 123/129 vs 105.17, advantage +17.83, 28 dates, pairs 71, +7 to +10
+Without GAL 2013, nearest three: 80/85 vs 71.17, advantage +8.83, 21 dates, pairs 49, +5 to +8
+Without JPN_Og 2007-08, nearest three: 115/118 vs 104.33, advantage +10.67, 23 dates, pairs 63, +3 to +4
+Without both, nearest three: 72/74 vs 70.33, advantage +1.67, 16 dates, pairs 41, +1 to +2
+All, every eligible peer: 123/129 vs 106.41, advantage +16.59, 28 dates, pairs 79, +6 to +13
+Without GAL 2013, every eligible peer: 80/85 vs 70.86, advantage +9.14, 21 dates, pairs 53, +5 to +10
+Without JPN_Og 2007-08, every eligible peer: 115/118 vs 105.51, advantage +9.49, 23 dates, pairs 71, +3 to +6
+Without both, every eligible peer: 72/74 vs 69.96, advantage +2.04, 16 dates, pairs 45, +2 to +3
+B1 all: 63/66 vs 61.33, advantage +1.67, 21 dates, pairs 43, +1 to +2
+B1 without both: 40/41 vs 39.33, advantage +0.67, 13 dates, pairs 26, +0 to +1
+B1 forecasts added by exact decimals: [20401, 21034], removed: []
+S02 exact all matched forecasts, W01 peers: 123/129 vs 105.17, advantage +17.83, 28 dates, pairs 71, +7 to +10
+S02 exact the 66 that B1 keeps, W01 peers: 63/66 vs 57.67, advantage +5.33, 21 dates, pairs 48, +3 to +5
+S02 exact the same 66, B1 peers: 63/66 vs 61.33, advantage +1.67, 21 dates, pairs 43, +1 to +2
+S02 exact the 63 without a B1 peer, W01 peers: 60/63 vs 47.50, advantage +12.50, 20 dates, pairs 40, +6 to +7
+S02 exact advantage lost 16.17: 12.50 with the dropped forecasts (77%), 3.67 from changing peers on the kept ones
+S02 exact W01 peers, all: every peer hits in 96 of 129 forecasts; at least one misses in 33, of which the forecast hits 30; 24 forecasts have 12 or more clicks and could miss
+S02 exact B1 peers: every peer hits in 61 of 66 forecasts; at least one misses in 5, of which the forecast hits 3 (rows 4600, 8056, 19341, 20482, 21034); 7 forecasts have 12 or more clicks and could miss
+S02 exact Ogasawara 2007-08: 11 matched, 3 left under B1; dates with a positive minimum 7, without a B1 peer ['2007-02-09', '2008-09-20', '2008-09-23']
+
+== 4. The gap before the trigger, forecasts against W01 peers ==
+S02 the 65 without a B1 peer: 109 pairs with W01 peers; forecast gap longer by more than 10 ms in 102, shorter by more than 10 ms in 7, median +22.0 ms; forecast gap over its own opening pace, median 1.94, above 1 in 65 of 65
+S02 the 64 that B1 keeps: 140 pairs with W01 peers; forecast gap longer by more than 10 ms in 42, shorter by more than 10 ms in 5, median +6.2 ms; forecast gap over its own opening pace, median 1.82, above 1 in 64 of 64
+S02 kept forecasts with a peer that misses: 13 with W01 peers, 4 with B1 peers
+S02 every eligible peer of the kept forecasts (rows reused): within 10 ms 124/131 hit, others 90/106
+S02 change in expected hits on the kept forecasts by date: 2013-02-11 GAL +2.33, 2013-02-15 GAL +0.67
+S05 withheld the 37 without a B1 peer: 97 pairs with W01 peers; forecast gap longer by more than 10 ms in 97, shorter by more than 10 ms in 0, median +25.3 ms; forecast gap over its own opening pace, median 2.23, above 1 in 37 of 37
+S05 withheld the 36 that B1 keeps: 107 pairs with W01 peers; forecast gap longer by more than 10 ms in 54, shorter by more than 10 ms in 8, median +10.0 ms; forecast gap over its own opening pace, median 1.85, above 1 in 36 of 36
+S05 withheld kept forecasts with a peer that misses: 31 with W01 peers, 13 with B1 peers
+S05 withheld every eligible peer of the kept forecasts (rows reused): within 10 ms 191/294 hit, others 209/487
+S05 withheld change in expected hits on the kept forecasts by date: 2023-07-08 birth +5.33
