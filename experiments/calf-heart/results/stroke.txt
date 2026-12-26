@@ -1,0 +1,8 @@
+mn238a beating 31 | sway at the beat, mg 0.87 (0.66-1.33) | beside it 1.07 (0.64-1.36) | ratio 1.00 (0.68-1.26) | ratio at the double 1.58 (0.97-1.99) | swimming, mg 34.15 (21.35-45.13) 43
+mn239a beating 4 | sway at the beat, mg 2.64 (2.07-3.41) | beside it 2.59 (2.23-2.91) | ratio 1.11 (0.79-1.52) | ratio at the double 0.97 (0.76-1.22) | swimming, mg 52.63 (36.57-70.81) 36
+mn241a beating 6 | sway at the beat, mg 1.84 (1.42-2.10) | beside it 1.84 (1.58-1.85) | ratio 0.91 (0.80-1.11) | ratio at the double 1.05 (0.86-1.62) | swimming, mg 47.69 (37.79-58.67) 19
+mn242a beating 3 | sway at the beat, mg 3.39 (2.03-5.79) | beside it 2.00 (1.28-5.16) | ratio 1.22 (1.10-1.46) | ratio at the double 0.76 (0.74-1.08) | swimming, mg 37.83 (26.87-53.12) 28
+mn243a beating 25 | sway at the beat, mg 1.44 (0.97-2.33) | beside it 1.48 (1.36-1.92) | ratio 0.86 (0.67-1.72) | ratio at the double 1.04 (0.77-1.49) | swimming, mg 52.21 (37.74-68.39) 52
+mn246b beating 8 | sway at the beat, mg 2.51 (1.62-2.59) | beside it 2.55 (1.69-2.94) | ratio 0.95 (0.85-1.06) | ratio at the double 1.38 (1.11-1.56) | swimming, mg 54.96 (32.40-85.67) 76
+mn247a beating 61 | sway at the beat, mg 0.99 (0.66-1.22) | beside it 1.00 (0.69-1.28) | ratio 0.96 (0.74-1.32) | ratio at the double 1.22 (0.86-1.52) | swimming, mg 56.50 (47.46-72.93) 63
+mn247b beating 18 | sway at the beat, mg 2.42 (1.98-2.68) | beside it 3.15 (2.19-3.41) | ratio 0.86 (0.59-0.99) | ratio at the double 1.13 (0.92-1.24) | swimming, mg 22.41 (12.45-65.69) 85

@@ -1,0 +1,11 @@
+mn238a  31 of  48 windows beat, dealt 1.3 (most 6), p 0.001, 24.4 a minute: a beat (not in the vote)
+mn239a   4 of  11 windows beat, dealt 0.1 (most 3), p 0.001, 20.6 a minute: a beat 
+mn241a   6 of  19 windows beat, dealt 0.2 (most 3), p 0.001, 24.4 a minute: a beat 
+mn242a   3 of  11 windows beat, dealt 0.2 (most 2), p 0.001, 24.5 a minute: a beat 
+mn243a  25 of  36 windows beat, dealt 1.3 (most 7), p 0.001, 26.0 a minute: a beat 
+mn246b   8 of  29 windows beat, dealt 0.9 (most 5), p 0.001, 34.8 a minute: a beat 
+mn247a  61 of  69 windows beat, dealt 4.9 (most 13), p 0.001, 27.6 a minute: a beat 
+mn247b  18 of  47 windows beat, dealt 0.7 (most 4), p 0.001, 21.8 a minute: a beat 
+mn238b   1 of  44 windows beat, dealt 0.2 (most 2), p 0.142, 45.1 a minute: none (not in the vote)
+mn239b   0 of  21 windows beat, dealt 0.0 (most 2), p 1.000, nan a minute: none (not in the vote)
+closed calves that can vote: 7 with a beat: 7
