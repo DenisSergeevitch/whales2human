@@ -15,6 +15,7 @@ the same day and as high within 2 degrees, copies of the rows less those of hunt
   rows without clear pulses: 69 of 225 rows in 19 encounters, less hunting -17 points (-28 to -7), less half of hunting -5 points (-14 to +5)
   calls of sperm whales: 219 of 365 rows in 17 encounters, less hunting -27 points (-42 to -11), less half of hunting -8 points (-18 to +2)
 rows without clear pulses from lower than 12 degrees: 1 of 38 have a later copy, 11.0 would if they were hunting from as low and as loud within 2 dB
+of 389 copies of such hunting clicks 12% come in less than 8 degrees higher, where T-1524 wants silence beside a row
 rows from lower than 12 degrees by the list they come from:
   #3090: 2 of 41
   #3170: 5 of 59

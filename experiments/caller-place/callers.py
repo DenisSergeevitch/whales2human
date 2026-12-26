@@ -411,6 +411,10 @@ def after(found, known, name, asked, folder):
     print(
         f"rows without clear pulses from lower than {LOW} degrees: {sum(r['copy'] == '1' for r in low)} of {len(low)} have a later copy, {sum(like(r) for r in low):.1f} would if they were hunting from as low and as loud within 2 dB"
     )
+    above = np.array([float(h["copy_height"]) - float(h["height"]) for h in hunting if float(h["height"]) < LOW and h["copy"] == "1"])
+    print(
+        f"of {len(above)} copies of such hunting clicks {100 * np.mean(above < SIDE):.0f}% come in less than {SIDE} degrees higher, where T-1524 wants silence beside a row"
+    )
     print(f"rows from lower than {LOW} degrees by the list they come from:")
     for s in sorted(set(source.values())):
         k = [float(r["height"]) < LOW for r in read(name) if r["source"] == s]
