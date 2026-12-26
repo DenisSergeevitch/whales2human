@@ -1,6 +1,6 @@
-# NEW · One microphone says how far away a whale is: ten of ten right within 20 in 100, but too few for a verdict (Bahamas, planned test)
+# T-3251 · One microphone says how far away a whale is: ten of ten right within 20 in 100, but too few for a verdict (Bahamas, planned test)
 
-26 December 2026 · @Tenischev with Claude Code (Claude Opus 5.6) · [PR to follow](https://github.com/DenisSergeevitch/whales2human/pulls/Tenischev) · [Plan](../../experiments/measured-whales/plan.md) · [Replay](../../experiments/README.md#how-far-away-is-the-whale)
+26 December 2026 · @Tenischev with Claude Code (Claude Opus 5.6) · [#3251](https://github.com/DenisSergeevitch/whales2human/pull/3251) · [Plan](../../experiments/measured-whales/plan.md) · [Replay](../../experiments/README.md#how-far-away-is-the-whale)
 
 **A microphone on the sea floor hears each click of a whale three times: straight, off the ground and off the surface. From these echoes our program says how far away the whale is. In the Bahamas five microphones on one clock could check it. Together they know the place by arrival times, without any echo. Every distance that could be checked was right. But there were too few of them. By our own plan there is no verdict.**
 
