@@ -14,9 +14,10 @@ import runpy
 EXP = Path(__file__).resolve().parents[1]
 S19 = "S19A/dswp-2014-2016-retagged-maor-2025.csv"
 D19 = "17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856"
+# SHA-256 of sorted (digest, path) pairs for the 27 S04 workbooks in inputs.sha256.
+MAY_PIN = "31d2cf60bea1a9126b5db85d24fadb79bc371c70f48be9350a849ca5fc216f8a"
 PINS = {
     "s04_biff.py": "0ed9c3354d0ddb6d7359bc5d4e776a798de44ea8281caf084a098401e3d459b0",
-    "inputs.sha256": "6669ad80142cec467dc2a51f1e66f4121cc177c2f696edfbd5130e50f9fabbbb",
     "join-opening-match.sha256": "a3c9e34a1534e9b3d8a006b299b2efbd8fab8668a9368a34766619b46b19c68c",
 }
 PAIR = ("2015-03-31", "2015-04-01")
@@ -77,9 +78,21 @@ def dominica(root):
 
 
 def manifest(name):
-    path = checked(EXP/name, PINS[name])
-    return {f: digest for line in path.read_text().splitlines() if line and not line.startswith("#")
-            for digest, f in [line.split()] if f.startswith("S04/") and f.endswith(".xls")}
+    path = EXP / name
+    if name != "inputs.sha256":
+        checked(path, PINS[name])
+    rows = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        digest, filename = line.split(maxsplit=1)
+        if filename.startswith("S04/") and filename.endswith(".xls"):
+            rows.append((digest, filename))
+    if name == "inputs.sha256":
+        # Hash before conversion to a dict so duplicates cannot hide changed rows.
+        payload = "".join(f"{h}  {f}\n" for h, f in sorted(rows)).encode()
+        ensure(hashlib.sha256(payload).hexdigest() == MAY_PIN, "Input mismatch S04 in inputs.sha256")
+    return {f: h for h, f in rows}
 
 
 def may(root):

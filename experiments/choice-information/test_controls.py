@@ -140,6 +140,26 @@ class Controls(unittest.TestCase):
             with self.assertRaises(ValueError):
                 windows.checked(file,windows.D19)
 
+    def test_may_manifest_is_independent_of_unrelated_sources(self):
+        from unittest.mock import patch
+
+        name = "inputs.sha256"
+        original = (windows.EXP / name).read_text().splitlines()
+        may = [line for line in original if line.strip() and not line.lstrip().startswith("#")
+               and line.split(maxsplit=1)[1].startswith("S04/") and line.endswith(".xls")]
+        self.assertEqual(len(may), 27)
+        expected = {line.split()[1]: line.split()[0] for line in may}
+        with TemporaryDirectory() as tmp, patch.object(windows, "EXP", Path(tmp)):
+            path = Path(tmp) / name
+            path.write_text("\n".join(original + ["0" * 64 + "  other/labels.csv"]) + "\n")
+            self.assertEqual(windows.manifest(name), expected)
+            wrong = "0" * 64 + "  " + may[0].split()[1]
+            for rows in (may[1:], may + may[:1], [wrong] + may[1:],
+                         may + ["0" * 64 + "  S04/unexpected.xls"]):
+                path.write_text("\n".join(rows) + "\n")
+                with self.subTest(size=len(rows)), self.assertRaisesRegex(ValueError, "Input mismatch S04"):
+                    windows.manifest(name)
+
     def test_rejected_proof(self):
         if SDK is None:
             self.skipTest("Pass Lean bin directory to exercise kernel negatives")

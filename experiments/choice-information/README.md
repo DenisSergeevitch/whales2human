@@ -106,8 +106,11 @@ data are included and source terms stay with their respective holders.
   [annotation workbooks](https://drive.google.com/drive/folders/18QCPA8cVxPD4j2qKmZoVAfSkJGHuSi5K)
   named in [join-opening-match.sha256](../join-opening-match.sha256)
   under `S04/`. The 27-name May subset in [inputs.sha256](../inputs.sha256)
-  excludes three overlapping views. No other worksheets are expected
-  there. Dataset-specific redistribution rights were not established.
+  excludes three overlapping views. The replay pins the sorted S04
+  workbook hashes and paths in that shared list before collapsing any
+  duplicate keys. Entries for unrelated datasets can change. The separate
+  30-workbook manifest and each workbook still have full-file checks.
+  Dataset-specific redistribution rights were not established.
   The normal reader is the repository's [BIFF reader](../s04_biff.py),
   also pinned. The independent reconstruction uses xlrd.
 * Dates with the same day and year remain together in the inventory.
