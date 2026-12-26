@@ -42,7 +42,7 @@ The planned permutation treats the overlaps of one date as independent. They sha
 | Later dates only, planned statistic | +1.22 (+0.16 to +1.70) | −0.4 (−24.5 to +24.1) |
 | Without 2 March 2015, planned statistic | +1.06 (+0.47 to +1.68) | −12.0 (−26.4 to +7.1) |
 
-**The click-count gap survives.** Its interval excludes zero in every row but the regression, where it just touches it. **The type gap is borderline.** Its interval includes zero in every row but the regression. With 20 bands the click gap is smaller, so part of it comes from the coarse bands of the plan. We do not know what causes the rest, or the type gap.
+**The click-count gap survives.** Its interval excludes zero in every row but the regression, where it just includes it. The 135 overlaps of the later dates are too few for the stricter comparisons alone: inside single dates they give +0.53 (−0.16 to +1.43). **The type gap is borderline.** Its interval includes zero in every row but the regression. With 20 bands the click gap is smaller, so part of it comes from the coarse bands of the plan. We do not know what causes the rest, or the type gap.
 
 **The planned p values have a flaw.** Labels are shuffled inside each date, but the statistic compares across dates, so the shuffled values do not centre on zero. Measured from their true centre the p values are .001 for the clicks and .007 for the type, and A2 still fails. Two consequences:
 
