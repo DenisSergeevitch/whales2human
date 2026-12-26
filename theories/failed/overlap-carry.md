@@ -111,7 +111,8 @@ Refitting both models on the development dates and scoring May:
 | Only cues on another coda | 357 / 59 | +0.78 | +0.0167 | +0.0074 (−0.029 to +0.062), 23 May −0.041 |
 | The same, rival with B's silence by `a0` | 357 / 59 | +0.59 | +0.0079 | +0.0091 (−0.018 to +0.041), 23 May −0.021 |
 
-Nothing here rescues the idea: no May interval lies above zero. The negative
+The first interval differs from the planned one only by its random draws. Nothing
+here rescues the idea: no May interval lies above zero. The negative
 weight of the planned fit goes away once the late cues are left out. The 1.5 s
 window keeps far fewer cues on A's own coda (180 of 674 development changes, 21 of
 102 in May). Fitted apart, the weight there is −0.27, and +0.74 on another coda.
