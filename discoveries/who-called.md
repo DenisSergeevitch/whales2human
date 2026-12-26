@@ -4,9 +4,9 @@
 
 **Two whales have called at one place, and a new call comes. The sound of its clicks at one microphone names the right one of the two in 77 of 100 cases.** Tossing a coin would give 50. The judge is the direction, measured with a whole line of microphones that a ship towed off Hawaii.
 
-- **It is more than "it sounds like the last one".** Take an older call of its own whale, so that the other whale's is always the later one. Whoever goes by the last sound heard is then wrong every time. The sound of the clicks is right in 69 of 100.
+- **It is more than "it sounds like the last one".** Take an older call of its own whale, so that the other whale's is always the later one. Whoever goes by the last sound heard is then wrong every time. The sound of the clicks is right in 69 of 100. If both earlier calls are about equally old, it is 63 (58 to 68; 52 to 73).
 - **Alone it is not the best guess.** Whales often call several times in a row, so "the last one calls again" is right in 85 of 100. With the sound as a check on it, it would be 88. That gain can be chance, and it is the one of our four rules that failed.
-- **It is no name for life.** It holds for some minutes, and we cannot tell whether we hear the body of the whale or its place in the water. All calls come from eight encounters of one survey. This project knew these recordings, only the question is new.
+- **It is no name for life.** Up to a minute after the whale's own last call the sound is right in about 8 of 10 cases, later in about 6 of 10. And we cannot tell whether we hear the body of the whale or its place in the water. All calls come from eight encounters of one survey. This project knew these recordings, only the question is new.
 
 ![Two panels of dots, one row for each encounter. Left the 240 calls of the first count, 185 of them right of the line, where the sound names the right whale. Right the 123 cases in which the other whale's call is always the later one, 85 of them right of the line. In both, half or a third of the wrong ones lie in a narrow band around the line](../experiments/who-called/every-case.png)
 
@@ -40,7 +40,7 @@ The first step of this project is to hear the calls and to know who made each on
 
 The plan said of rule 1: whoever passes it knows more than "it sounds like the last one". **That was wrong.** Sound can drift, so that a call resembles whatever was heard last. [An ear without any voice, one that only knows how long ago each call was](../experiments/who-called/clock_time.txt), would reach .80 to .84. We should have asked this before the count.
 
-**So we wrote rule 4, made it public and only then counted it.** There the other whale's call is always the younger one, and an ear that goes by the time is wrong in every case. The sound is right in 85 of 123. These calls are held against 74 pairs of earlier ones, as @crimeacs [saw](https://github.com/DenisSergeevitch/whales2human/pull/3137#pullrequestreview-6510898577). If each pair counts once, it is right in 67 of 100 ([more on both rules](../experiments/who-called/details.md#a-fault-in-our-own-first-rule)).
+**So we wrote rule 4, made it public and only then counted it.** There the other whale's call is always the younger one, and an ear that goes by the time is wrong in every case. The sound is right in 85 of 123. These calls are held against 74 pairs of earlier ones, as @crimeacs [saw](https://github.com/DenisSergeevitch/whales2human/pull/3137#pullrequestreview-6510898577). If each pair counts once, it is right in 67 of 100. The plan had promised one more count, with two earlier calls that are about equally old. We made it on 25 December and forgot it on this page until 26 December: 73 of 116 ([more on both rules, and by age](../experiments/who-called/details.md#a-fault-in-our-own-first-rule)).
 
 ## Is the judge right?
 
@@ -57,12 +57,12 @@ The plan said of rule 1: whoever passes it knows more than "it sounds like the l
 - **One check speaks against us.** The card of the table asks to take only *likely* calls. With these alone the sound names the right whale in 79 of 100, but rule 1 comes to only .68 (.62 to 1.00; .31 to 1.00), and as a check on the simple rule it would lose 4.6 of 100. There are only 7 calls among them where another whale takes over.
 - **In a crowd it is not enough.** With one other direction to choose from the own whale comes out on top in 87 of 100 cases, with two in 64, with three in 47.
 
-[All 18 checks](../experiments/who-called/details.md#how-we-tried-to-break-it) · [more than two whales](../experiments/who-called/details.md#more-than-two-whales)
+[All 19 checks](../experiments/who-called/details.md#how-we-tried-to-break-it) · [more than two whales](../experiments/who-called/details.md#more-than-two-whales)
 
 ## What it does not show
 
 - **The body or the place.** A whale at another angle or distance sounds different, too. To know who called just now that is no harm. For a name that lasts for days it is, and nothing here shows one. @crimeacs [took a first look](../experiments/who-called/details.md#what-it-does-not-show): two whales far apart are not easier to tell than two close together, but the ranges are wide.
-- **A new sample.** Nobody had asked these calls this question, but the recordings are known. New encounters have to confirm it. Eight encounters of one survey are few, and 82 of the 240 cases come from one of them.
+- **A new sample.** The question is new, the recordings are known. New encounters have to confirm it. Eight of one survey are few, and 82 of the 240 cases come from one of them.
 - **A lone microphone from the start.** The calls were found and chosen with the whole line. Only the sounds are compared at one microphone.
 - **Every call.** The question can be put to 246 of 744 calls, one in three. The others have no call of their own whale or of another one shortly before.
 - **Meaning.** It says who called, not to whom, nor why.
