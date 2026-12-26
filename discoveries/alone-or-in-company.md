@@ -65,7 +65,7 @@ After the score ([output](../experiments/who/company-after.txt)).
 - **One week?** Without any single week the mean stays between -0.4 and +0.8%, and between -0.2 and +0.3 dB.
 - **The order?** Company later +1.7% (-1.5 to +4.7), company earlier -1.1% (-6.3 to +3.8).
 - **Do some whales hurry and others slow down?** Then the mean would hide it, but the changes would spread wider than between two times alone. They spread 1.11 times as wide (0.93 to 1.36) for the pace and 1.07 times (0.85 to 1.31) for the loudness. No sign of it, but mixed changes of some 10% in single whales are not excluded.
-- **A wrong whale?** If a spacing fits two whales, the pair compares two whales of the same hours. That adds noise and does not hide a common change.
+- **A wrong whale?** One lone track matched two concurrent, separated company tracks in 21 cases. The [identity audit and post hoc sensitivity check](company-identity.md#does-dropping-the-disputed-matches-change-the-result) found that dropping both disputed matches in each case kept the intervals inside the original limits of 8% and 2 dB. The 365 surviving matches still have unconfirmed identities.
 
 ## What it does not show
 
