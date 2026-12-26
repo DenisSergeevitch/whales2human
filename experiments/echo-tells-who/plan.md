@@ -117,3 +117,12 @@ python3 read.py cut KEEP phr_a_01 phr_a_02 phr_b_08 phr_b_09 phr_b_12 phr_b_15 p
 python3 read.py tables KEEP test-read.csv test-pairs.csv phr_a_01 phr_a_02 phr_b_08 phr_b_09 phr_b_12 phr_b_15 phr_b_16
 python3 judge.py test-read.csv test-pairs.csv every-pair.csv > test.txt
 ```
+
+## Notes after the count
+
+**26 December 2026, 00:20 UTC. Nothing above this line was changed.** [The version that was public before the count](https://github.com/Tenischev/whales2human/blob/9dbfe8d29/experiments/echo-tells-who/plan.md).
+
+- **When what happened.** The plan was seen online at 23:57:52 UTC on 25 December. The sound of the test was read from 23:57:53 to 23:59:10 and counted from 23:59:12 to 23:59:44 ([test.txt](test.txt)). Rules 1, 3 and 4 held, rule 2 did not.
+- **A fault of this plan, found after the count.** The pulses of a head come again at twice and three times the spacing. If twice the spacing is later than 6.6 ms, the third pulse stands in the fingerprint and brings some of the voice with it. So "the judge cannot hear the witness" is true, but the witness could hear a little of what the judge hears. [plant.py](plant.py) could not notice, because the calls that it makes up end their voice at 6.6 ms. [after.py](after.py) counts the same rules with a fingerprint from 10.4 ms on: rule 2 fails as before (.48), rule 3 holds (.66), the first half of rule 4 no longer does (69 of 100, 48 to 88).
+- **A fault of the list.** The calls come from our older finder, which added up energy in too few digits after a loud moment. @GusevV1987 found that in [#2975](https://github.com/DenisSergeevitch/whales2human/pull/2975#issuecomment-8074478069). #3086 read the sound again with the fault mended, and 29 of the calls were not found again ([fell-out.csv](fell-out.csv)), 2 of them in this test. Without them no verdict changes. The reader of this plan does not use that sum. The four calls that the mended finder adds at the recorders of the test were not read here.
+- **Written after the count, without a vote.** after.py also asks why rule 2 failed. [explain.py](explain.py) gives every pair behind rule 2 a reason ([every-pair-explained.csv](every-pair-explained.csv)). [figure.py](figure.py) draws the pictures.
