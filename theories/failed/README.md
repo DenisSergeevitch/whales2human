@@ -1553,3 +1553,5 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 [Live questions](../current/) · [Experiment log](../../LOG.md) · [Source credits](../../SOURCES.md)
 
 [T02 · Cross-call pace change](third-pull.md) lost to shifted cues without the busiest date.
+
+[T-3409 · A late direction cannot identify a third animal](late-field.md) · [#3409](https://github.com/DenisSergeevitch/whales2human/pull/3409). Several propagation paths still fit.
