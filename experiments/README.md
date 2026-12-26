@@ -54418,6 +54418,17 @@ beats) Role 1 lead `47.9%`, `R^2 = 5.90%` (`n = 329`), tempo `r = +0.9286` vs
 null `med +0.8435` (`p = 0.002`); and `4` mutually two-tag-confirmed
 `mixed_SG` beats. No manual labeling needed.
 
+## T-1765 · Short-call ICI heaping
+
+[Plan](gulf-interval-heaping-plan.md) · [Result](gulf-interval-heaping.md) · [#2046](https://github.com/DenisSergeevitch/whales2human/pull/2046). Reuses the published Gulf S6 derived coda and judge-card tables; no audio. Python standard library only.
+
+```sh
+python -I experiments/gulf_interval_heaping.py
+python -I experiments/gulf_interval_heaping_check.py
+```
+
+Expect 181 eligible calls (52 judged positive, 129 rejected) and seven matched pairs. Four dates meet the three-date minimum. Seven pairs from four hours fall short of 15 pairs and five hours. The paired difference is +0.0357 (encounter-bootstrap 95% 0.0000–0.0577), below the +0.10 effect gate. One 79.0 ms gap produces the entire difference. The independent check agrees. The [report](gulf-interval-heaping.md#review-checks-and-export-precision) gives the breakdown and the 9.7% whole-millisecond baseline across exported four- and five-click codas. Verdict: under-supported.
+
 ## T-2048 · Dominica type richness and catalogue effort
 
 [Result](../theories/failed/rareform-effort.md) · [frozen plan](rareform-effort-plan.md). Use the pinned S01 `DominicaCodas.csv` outside the checkout. Python 3.11+ standard library only; both programs verify the input SHA-256.
