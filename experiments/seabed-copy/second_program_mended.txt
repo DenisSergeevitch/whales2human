@@ -1,0 +1,9 @@
+286 paths. Height, and how many are the right way up / upside down
+
+S1         0 to 12 degrees:  18 paths 0.052   6/ 11   12 to 22 degrees:   3 paths 0.063   2/  0   22 to 90 degrees:   3 paths 0.058   3/  0
+S1 moved   0 to 12 degrees:   6 paths 0.048   0/  3   12 to 22 degrees:   2 paths 0.032   1/  1   22 to 90 degrees:   3 paths 0.043   2/  1
+S3         0 to 12 degrees:  30 paths 0.082   7/ 18   12 to 22 degrees:   0 paths nan   0/  0   22 to 90 degrees:   0 paths nan   0/  0
+S3 moved   0 to 12 degrees:  28 paths 0.065   7/ 14   12 to 22 degrees:  25 paths 0.061   7/ 17   22 to 90 degrees:  15 paths 0.047   5/  6
+S6         0 to 12 degrees:  44 paths 0.073   5/ 34   12 to 22 degrees:  11 paths 0.042   7/  2   22 to 90 degrees:   4 paths 0.051   1/  2
+S9         0 to 12 degrees:  39 paths 0.062   9/ 25   12 to 22 degrees:  42 paths 0.060  25/  8   22 to 90 degrees:  13 paths 0.060   8/  3
+all        0 to 12 degrees: 165 paths 0.064  34/105   12 to 22 degrees:  83 paths 0.054  42/ 28   22 to 90 degrees:  38 paths 0.050  19/ 12

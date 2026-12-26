@@ -1,0 +1,95 @@
+A. Last linked call of either place class within 60 s before each scored case
+   labels: S19A wearer label of target / own-place call / other-place call / last call
+   gap: end of the last call to start of the target on tag A, s; spacing of the last call on A and B, ms
+   31-03-2015 t=12426.22 none/none/none/none last=same start -4.11 gap +2.87 spacing 3.35 3.43 | spacing right 1, last readable caller right 1
+   31-03-2015 t=12430.35 none/none/none/none last=same start -4.13 gap +2.87 spacing 3.42 3.45 | spacing right 1, last readable caller right 1
+   31-03-2015 t=13057.96 A/A/A/A last=same start -4.52 gap +3.18 spacing 3.45 3.48 | spacing right 1, last readable caller right 1
+   31-03-2015 t=29098.89 none/none/none/none last=same start -6.31 gap +5.29 spacing 3.16 3.24 | spacing right 1, last readable caller right 1
+   31-03-2015 t=29946.82 A/B/both/B last=same start -28.21 gap +27.71 spacing 3.23 3.17 | spacing right 0, last readable caller right 1
+   31-03-2015 t=33058.35 A/A/none/A last=same start -5.61 gap +4.34 spacing 3.42 3.42 | spacing right 1, last readable caller right 1
+   31-03-2015 t=33690.65 A/A/none/A last=same start -4.10 gap +3.76 spacing 3.41 3.48 | spacing right 1, last readable caller right 1
+   01-04-2015 t=7999.69 A/A/both/A last=same start -3.98 gap +3.66 spacing 2.95 2.89 | spacing right 1, last readable caller right 1
+   01-04-2015 t=15118.20 B/A/B/A last=same start -1.33 gap +0.96 spacing 2.95 2.89 | spacing right 0, last readable caller right 1
+   01-04-2015 t=15130.56 B/A/B/A last=same start -0.67 gap +0.30 spacing 2.92 2.91 | spacing right 0, last readable caller right 1
+   01-04-2015 t=15134.94 A/A/B/A last=same start -9.16 gap +8.82 spacing 2.92 2.94 | spacing right 1, last readable caller right 1
+   01-04-2015 t=15154.18 B/A/B/A last=same start -19.24 gap +18.91 spacing 2.92 3.03 | spacing right 0, last readable caller right 1
+   01-04-2015 t=15171.07 A/A/B/B last=other start -0.44 gap +0.12 spacing 2.98 3.11 | spacing right 1, last readable caller right 0
+   01-04-2015 t=15175.29 A/A/B/B last=other start -0.68 gap +0.35 spacing 1.50 3.08 unreadable | spacing right 1, last readable caller right 1
+   01-04-2015 t=15179.57 A/A/B/B last=other start -0.56 gap +0.25 spacing 1.45 3.09 unreadable | spacing right 1, last readable caller right 1
+   01-04-2015 t=15184.10 A/A/B/B last=other start -0.59 gap +0.27 spacing 1.48 3.08 unreadable | spacing right 1, last readable caller right 1
+   01-04-2015 t=15188.74 A/A/B/B last=other start -0.56 gap +0.23 spacing 2.90 3.07 unreadable | spacing right 1, last readable caller right 1
+   01-04-2015 t=15193.50 A/A/B/A last=same start -4.76 gap +4.45 spacing 2.89 2.88 | spacing right 1, last readable caller right 1
+   01-04-2015 t=15198.21 A/A/B/B last=other start -0.96 gap +0.63 spacing 1.50 3.16 unreadable | spacing right 1, last readable caller right 1
+   29-04-2014 t=3609.64 none/none/A/none last=same start -3.89 gap +2.66 spacing 3.08 3.16 | spacing right 1, last readable caller right 1
+   other place called last: 1 of 20 by readable calls, 6 of 20 by all linked calls
+   in those 6: the call is also the linked coda directly before the target in 6 and ends before it in 6
+   in those 6: spacing right 6, last readable caller scored right 5, on 1 date, 1 connected group
+   delay difference beyond the motion allowance of #81 (2 ms + 6 ms per s): other-place call 0 of 20, the 6 last calls 0 of 6
+   spacing wrong in 4; own-place call carries the opposite single wearer label in 4 of them
+   target and own-place call, same single label: 12 cases, spacing right 12
+   target and own-place call, opposite single labels: 4 cases, spacing right 0
+   target and own-place call, no single label on one or both: 4 cases, spacing right 4
+B. Last classed call within 60 s before a link: from the other place / with any such call
+   all links: 51 of 279 (29-04-2014 12/67; 31-03-2015 20/155; 01-04-2015 19/57)
+   links with a readable spacing: 40 of 258 (29-04-2014 9/60; 31-03-2015 17/146; 01-04-2015 14/52)
+C. Pairs of links whose codas overlap in time (two callers): place class under R1
+   29-04-2014: pairs 2, same 0, between 1, other 1
+   31-03-2015: pairs 22, same 16, between 5, other 1
+   01-04-2015: pairs 4, same 2, between 1, other 1
+   all: pairs 28, same 18, between 7, other 3; overlap on both tags 28; equal click gaps within 2 ms (echo-like) 0; clicks shared within 2 ms at most 1
+   'same' pairs with both spacings readable: 15, of these 15 differ by 0.10 ms or more
+D. Place against S19A wearer labels, by date
+   delay sign, |delay| > 0.5 ms: A-only first at A / at B; B-only first at B / at A
+   29-04-2014: 7/1; 0/0; agree 7 of 8
+   31-03-2015: 24/2; 5/6; agree 29 of 37
+   01-04-2015: 13/1; 15/1; agree 28 of 30
+   pairs of singly labelled links at most 60 s apart: R1 class by equal / opposite labels
+   29-04-2014: equal labels same 94 between 18 other 2; opposite labels same 0 between 39 other 7
+   31-03-2015: equal labels same 131 between 85 other 50; opposite labels same 4 between 2 other 3
+   01-04-2015: equal labels same 105 between 49 other 87; opposite labels same 38 between 31 other 148
+   29-04-2014: consecutive singly labelled links at most 60 s apart 21, label switches 6
+   31-03-2015: consecutive singly labelled links at most 60 s apart 67, label switches 3
+   01-04-2015: consecutive singly labelled links at most 60 s apart 49, label switches 26
+E. Limits named in the plan and not run before the review, agreement 0.15 / 0.10 / 0.25 ms
+   same other ownwin otherwin agree | cases dates | spacing, last readable caller | other place last: spacing
+   1.0 4.0 30 60 0.15 | 7 1 | 7 6 | 1/1
+   1.0 4.0 15 30 0.15 | 6 1 | 6 5 | 1/1
+   1.0 4.0 60 120 0.15 | 9 1 | 9 7 | 2/2
+   3.0 10.0 30 60 0.15 | 0 0 | 0 0 | 0/0
+   3.0 10.0 15 30 0.15 | 0 0 | 0 0 | 0/0
+   3.0 10.0 60 120 0.15 | 0 0 | 0 0 | 0/0
+   1.0 4.0 30 60 0.1 | 7 1 | 7 6 | 1/1
+   1.0 4.0 15 30 0.1 | 6 1 | 6 5 | 1/1
+   1.0 4.0 60 120 0.1 | 9 1 | 9 7 | 2/2
+   3.0 10.0 30 60 0.1 | 0 0 | 0 0 | 0/0
+   3.0 10.0 15 30 0.1 | 0 0 | 0 0 | 0/0
+   3.0 10.0 60 120 0.1 | 0 0 | 0 0 | 0/0
+   1.0 4.0 30 60 0.25 | 6 1 | 5 4 | 1/2
+   1.0 4.0 15 30 0.25 | 5 1 | 5 4 | 1/1
+   1.0 4.0 60 120 0.25 | 8 1 | 7 5 | 2/3
+   3.0 10.0 30 60 0.25 | 0 0 | 0 0 | 0/0
+   3.0 10.0 15 30 0.25 | 0 0 | 0 0 | 0/0
+   3.0 10.0 60 120 0.25 | 0 0 | 0 0 | 0/0
+F. Largest change of the clock median between links at most 60 s apart, ms
+   29-04-2014: 1.40
+   31-03-2015: 3.20
+   01-04-2015: 0.00
+G. Spacing of another link in place of the target's, and the delay spread
+   29-04-2014: readable spacing median 2.92 ms, SD 0.094 ms
+   31-03-2015: readable spacing median 3.39 ms, SD 0.092 ms
+   01-04-2015: readable spacing median 3.03 ms, SD 0.099 ms
+   expected share right with a spacing from the other dates 0.276, from the same date 0.480
+   delays: 223 of 311 within 1 ms; extremes -14.2 and +3.2 ms; 31st smallest and 31st largest of 311 (about the 10th and 90th percentile) -1.50 and +1.55 ms
+H. From readable targets to scored cases (rules 5, 8 and 9, R1 limits)
+   29-04-2014 / 31-03-2015 / 01-04-2015 / all
+   no readable other-place call within 60 s: 42 / 98 / 22 / 162
+   no readable own-place call within 30 s: 9 / 13 / 7 / 29
+   neither: 7 / 26 / 6 / 39
+   both, spacings less than 0.10 ms apart (rule 9): 6 / 21 / 8 / 35
+   scored: 1 / 7 / 12 / 20
+   readable targets: 65 / 165 / 55 / 285
+   rule 9 cases, single wearer labels of the two earlier calls: equal 10, opposite 0, not both singly labelled 25
+I. Labels against place classes, all dates
+   equal single labels, links at most 60 s apart: same 330, between 152, other 139 of 621
+   opposite single labels, links at most 60 s apart: same 42, between 72, other 158 of 272
+   the 51 last classed calls from the other place (part B, all links): opposite labels 17, equal labels 10, not both singly labelled 24

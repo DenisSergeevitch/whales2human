@@ -129,6 +129,31 @@ We found no study that times sperm whale clicks by moonrise. The nearest ones ([
 - A change of 10 to 14% upward is not excluded. In the Atlantic alone, counting only pieces without dolphins, neither is a rise of a fifth or more.
 - Nothing here concerns one whale that hears another.
 
+## Common exposure at rise and set
+
+25 December 2026 · @SeiOkami with Codex · [#3084](https://github.com/DenisSergeevitch/whales2human/pull/3084) · [frozen plan](../../experiments/recheck-moonrise-common-exposure/plan.md) · [aggregate output](../../experiments/recheck-moonrise-common-exposure/results.json).
+
+The original turn is half the difference of two relative changes estimated separately. A local effect of the same size and sign at rise and set can remain in the difference if a recorder and lunar month receive different weights. This exploratory audit reused the published nearby-night expectations and aligned those weights where both crossings had positive expected exposure.
+
+| Dark, bright crossings | Available rise / set | Common support rise / set | Full turn | Common support turn | Balanced turn |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Both seas | 475 / 359 | 294 / 262 | +2.15% | +3.44% | +2.82% |
+| Atlantic | 230 / 159 | 122 / 94 | +2.45% | +5.97% | +4.63% |
+| Gulf | 245 / 200 | 172 / 168 | +2.19% | +2.67% | +2.08% |
+
+Aligning weights lowered the pooled turn by **0.62 percentage points** on the same rows. Restricting to common support first raised it by **1.29 points**. The 135 shared cells retained 62% of rise rows and 73% of set rows, or 68% and 81% of expected exposure. Of the other cells, 167 lacked one crossing type and four had a zero expected sum for a crossing. The pooled balanced rise and set changes were +5.23% and −0.41%. The Gulf set change stayed positive after balancing (+0.59%).
+
+**The attenuation was unstable under the planned deletions.** The pooled weight contribution ranged from +0.22 to +1.17 points across 13 recorder deletions and from −0.02 to +1.18 across 115 four-month block deletions. Omitting Atlantic lunar months 227–230 reversed it to −0.02 points, and omitting 228–231 reduced it to +0.02 points. Both values are numerically small by the plan.
+
+In the Atlantic, the weight contribution was +1.34 points with all shared cells. It ranged from −0.19 to +2.88 points across 10 recorder deletions and from −0.72 to +3.20 across 37 four-month block deletions. The contribution reversed without recorder NC (−0.19 points) and under three overlapping deletions spanning lunar months 227 to 232. The blocks 227–230, 228–231 and 229–232 gave −0.72, −0.67 and −0.27 points, respectively. All pooled and Atlantic deletions were defined.
+
+The pooled balanced turn ranged from +2.06% to +6.59% by recorder deletion and +1.05% to +3.80% by block deletion. MC carried 54% of the pooled overlap weight and its omission gave the highest recorder-deletion estimate. The Atlantic balanced turn changed sign under one or more block deletions (range −2.10% to +8.28%). These ranges describe influence on the same data.
+
+Under the plan's model, the pooled weight mismatch can carry up to 0.514 times the largest same-sign local relative change into the full turn. The multiplier falls to 0.339 on common support and to zero with identical weights. A local change bounded by 4.18% could account for the full +2.15% turn if its pattern across cells aligned with the weight differences. This bound applies to the specified model. Tide was unmeasured. The audit estimates sensitivity to weights in published detections. The case table lacks control-night identities and false-moon rows, so the original uncertainty range does not calibrate the balanced estimate.
+
+The published CSV has 7,974 rows. Replay verifies its Git blob. A separate SQL grouping and exact-fraction calculation reproduced all three turns in each panel, coverage counts, leverage and deletion extrema. The [experiment index](../../experiments/README.md#common-exposure-at-rise-and-set) gives both commands. The original planned verdict still applies to its own estimate. Testing the delayed hint would require newly covered recorders with jointly supported rise and set events and time-resolved controls.
+
+
 ## Next
 
 The hint in the third and fourth hour can be tested with one number fixed in advance (turn, two to four hours after) on recorders not used here. For hunting depth, tags that stay on for weeks would be needed.

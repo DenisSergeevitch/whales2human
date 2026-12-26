@@ -1,0 +1,57 @@
+the line of each place, from its samples with a sure sign
+
+place      density over water    speed over water          turns over at, speed for a density of 1.25 | height over the line's (median)
+S3        1.14 (1.10 to 1.38)   0.9850 (0.9725 to 0.9875)         18.7 0.972 | 0.99
+S6        1.16 (1.14 to 1.22)   0.9825 (0.9800 to 0.9825)         18.8 0.972 | 1.03
+S1        1.10 (1.10 to 1.10)   0.9875 (0.9875 to 0.9875)         20.4 0.968 | 0.94
+S3 moved  1.30 (1.20 to 1.42)   0.9725 (0.9600 to 0.9850)         16.8 0.977 | 1.02
+S9        1.42 (1.26 to 1.60)   0.9800 (0.9600 to 0.9875)         11.6 0.989 | 1.33
+S1 moved  1.12 (1.10 to 1.24)   0.9975 (0.9650 to 1.0000)          8.1 0.994 | 1.00
+S9 moved  1.10 (1.10 to 1.10)   0.9925 (0.9925 to 0.9925)         15.6 0.980 | 1.04
+
+every sample and its group
+
+place                 on the line       off the line          the whale  perhaps the whale         in between        few minutes            no sign   all   in the first picture
+S3                             10                  0                  7                  2                  6                  4                  0    29      28
+S6                             13                  0                 18                  7                 14                  6                  5    63      57
+S1                             11                  0                 15                  4                 11                  2                  0    43      43
+S3 moved                       12                  1                 28                  8                 24                  8                  5    86      81
+S9                             10                  2                 25                  4                 14                  6                  2    63      61
+S1 moved                       11                  1                  4                  0                  6                  2                  1    25      23
+S9 moved                        2                  0                  1                  0                  4                  1                  0     8       8
+PHR B                           6                  0                  2                  1                 15                  3                  2    29      27
+Saipan                          2                  2                  4                  3                 16                  3                  3    33      28
+Kona                            0                  0                  5                  1                  2                  2                  4    14       8
+Wake                            1                  0                  2                  5                  4                  3                  3    18      14
+PHR A                           0                  0                  1                  2                  3                  5                  1    12      11
+Kauai                           1                  0                  2                  0                  0                  0                  0     3       1
+Tinian                          0                  0                  0                  1                  0                  0                  0     1       1
+all Gulf                       69                  4                 98                 25                 79                 29                 13   317     301
+all islands                    10                  2                 16                 13                 40                 16                 13   110      90
+
+Gulf: does the result hang on the choice of samples? By the sign as it is in the first picture, however weak
+                                                            flat, upside down   steep, right way up   both   p by turning whole recordings over
+all samples, none left out                                      90 of 117              71 of 109        161 of 226   0.00001
+without those that are or may be the whale                      61 of  73              59 of  87        120 of 160   0.00001
+only a sure sign                                                37 of  39              27 of  29         64 of  68   0.00001
+only those without a clear sign                                 24 of  34              32 of  58         56 of  92   0.03038
+only those that are or may be the whale                         29 of  44              12 of  22         41 of  66   0.05959
+
+Gulf: were samples left out because they speak against the line? Then most of them would lie on the other side of zero
+                                  on the side of their line
+a sure sign                           69 of  73, 95%
+the whale                             59 of  96, 61%
+perhaps the whale                     14 of  24, 58%
+in between                            47 of  79, 59%
+few minutes                           15 of  29, 52%
+all left out                         135 of 228, 59%
+all                                  204 of 301, 68%
+
+Gulf: height over that of the line of the place, median, for all samples. The height needs no sign
+on the line            69 samples   1.01, half of them 0.84 to 1.23
+off the line            4 samples   1.07, half of them 0.62 to 1.86
+the whale              98 samples   1.43, half of them 0.91 to 2.69
+perhaps the whale      25 samples   1.36, half of them 0.99 to 2.96
+in between             79 samples   1.06, half of them 0.69 to 1.86
+few minutes            29 samples   0.87, half of them 0.40 to 1.38
+no sign                13 samples   0.73, half of them 0.62 to 0.92
