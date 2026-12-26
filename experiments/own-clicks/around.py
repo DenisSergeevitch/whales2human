@@ -22,6 +22,14 @@ def gain(T):
     d = [t[2] - t[3] for t in T]; a, b = count.limits(d, [str(t[0]) for t in T]); return f"right {sum(t[2] for t in T)} of {len(T)}, expected {sum(t[3] for t in T):.1f}, more by {np.mean(d):+.3f} ({a:+.3f} to {b:+.3f}), {len({t[0] for t in T})} encounters"
 
 
+def alike(units, x):
+    """mean of x when every encounter counts the same, with 95% limits when whole encounters are drawn again"""
+    B = collections.defaultdict(list)
+    for u, v in zip(units, x): B[u].append(v)
+    if len(B) < 2: return "too few"
+    v = np.array([np.mean(q) for q in B.values()]); g = v[np.random.default_rng(1).integers(0, len(v), (10000, len(v)))].mean(1); return f"{v.mean():.2f} ({np.percentile(g, 2.5):.2f} to {np.percentile(g, 97.5):.2f}), {len(v)} encounters"
+
+
 def beside(A):
     """as count.counting: encounter, click of the forecast, right or not, share of the calls beside it that end within two clicks"""
     B = collections.defaultdict(list); o = []
@@ -59,12 +67,14 @@ def main(calls, others, lengths):
             print(f"   {name:35s} {share([r for r in Q if f(r)])}")
         E = collections.Counter(r["encounter"] for r in Q); L = [np.mean([r["place"] == "right" for r in Q if r["encounter"] != e]) for e in E if len(Q) > E[e]]
         if L: print(f"   without each encounter in turn      {min(L):.2f} to {max(L):.2f}")
+        if Q: print(f"   every encounter counts the same     {alike([r['encounter'] for r in Q], [r['place'] == 'right' for r in Q])}")
         Y = collections.defaultdict(list); [Y[r["utc"][:4]].append(r["place"] == "right") for r in Q]; print("   by year                             " + ", ".join(f"{y} {sum(v)} of {len(v)}" for y, v in sorted(Y.items())))
         S = collections.defaultdict(list); [S["_".join(r["deployment"].split("_")[:2]) if sea == "pacific" else r["deployment"].split("_")[1]].append(r["place"] == "right") for r in Q]; print("   by place                            " + ", ".join(f"{y} {sum(v)} of {len(v)}" for y, v in sorted(S.items())))
         T = beside(A); print("   more than counting? Every call as read, also the open ones"); print(f"      all                              {gain(T)}")
         print(f"      forecasts at click 9 to 11       {gain([t for t in T if t[1] <= 11])}\n      forecasts at click 12 and later  {gain([t for t in T if t[1] > 11])}")
         G = [np.mean([t[2] - t[3] for t in T if t[0] != e]) for e in {t[0] for t in T} if any(t[0] != e for t in T)]
         if G: print(f"      without each encounter in turn   {min(G):+.3f} to {max(G):+.3f}")
+        if T: print(f"      every encounter counts the same  more by {alike([t[0] for t in T], [t[2] - t[3] for t in T])}")
         cut = [r for r in A if rest(r, sound) <= W.SILENCE]; whole = [r for r in A if rest(r, sound) > W.SILENCE]; print(f"      without the {len(cut)} calls after which the sound stops within {W.SILENCE:g} s   {gain(beside(whole))}")
         print(f"   days: {len({r['utc'][:10] for r in A})} with a call past the opening of W01, {len({r['utc'][:10] for r in Q})} with a sure forecast, {len({(r['utc'][:10], r['deployment'][:5]) for r in Q})} days and places")
         n = collections.Counter(len(r["g"]) + 1 for r in A if r["place"] == "no forecast"); m = [r["g"][-1] / np.median(r["g"][-5:-1]) for r in A if r["place"] == "no forecast"]
