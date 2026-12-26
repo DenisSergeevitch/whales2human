@@ -136,3 +136,21 @@ alone cannot distinguish the wearer from a neighbour, reject echoes,
 measure travel time or certify direct reception by B. No acoustic
 sample clock, cross-tag causal order, sustained attachment, genuine
 absence or freely swimming whale's response follows from this join.
+
+### 26 December, before the first score
+
+Use one-based positions in each source table, irrespective of R row
+names. A duplicate is each finite BUZZ time after the first at the
+same millisecond on that deployment. Counts with a nonfinite stamp
+on the clock being tested exclude that start only. Report the count
+at every nominal minute, [t + 1 s, t + 59 s) for definite presence
+and [t − 1 s, t + 61 s) for possible presence. For the ±60 s
+control the reference is the repair on the same interior minutes in
+all three comparisons. Also check the original there. For the depth
+control require exact common UTC rows at t, t ± 60 s in mtab_all
+with finite depths, and a finite S160W depth at t. For mtabs.rd
+compare all exact unique matches with finite counts in both, using
+the shared individual code only for that check. Use nearest
+centimetres with half ties to even. An audited minute here means
+only the OSF field is positive. Missing rows cannot certify coverage.
+Use the optional argument `--archive FILE` for a separate archive path.
