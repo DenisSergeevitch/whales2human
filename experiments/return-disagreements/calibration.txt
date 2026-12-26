@@ -1,0 +1,24 @@
+training anchors with B5 100 median seconds 0.8801000
+loss order: tempo / progress / down / elapsed
+091b 13 early/raised 0/12 0/9 0/0 0/2 progress vs elapsed differ 7 loss 0.1236709 0.1113632 0.0312533 0.0534144
+097a 5 early/raised 0/5 0/3 0/0 0/1 progress vs elapsed differ 2 loss 0.1336111 0.0869444 0.0296111 0.0402778
+100b 22 early/raised 1/8 4/11 0/0 4/7 progress vs elapsed differ 4 loss 0.1252368 0.1066412 0.1071416 0.0883078
+115b 5 early/raised 1/5 0/0 0/0 1/3 progress vs elapsed differ 3 loss 0.1923682 0.1337968 0.1337968 0.1457015
+133a 5 early/raised 0/0 0/0 0/0 0/0 progress vs elapsed differ 0 loss 0.0296111 0.0296111 0.0296111 0.0296111
+134a 2 early/raised 0/2 0/0 0/0 0/0 progress vs elapsed differ 0 loss 0.1534028 0.0367361 0.0367361 0.0367361
+140b 23 early/raised 2/9 6/11 0/0 5/11 progress vs elapsed differ 6 loss 0.1876211 0.1357772 0.1774969 0.1527958
+143a 7 early/raised 2/7 2/7 0/0 2/5 progress vs elapsed differ 2 loss 0.2284110 0.2284110 0.1889632 0.2131729
+all equal dates 0.1467416 0.1086601 0.0918262 0.0950022 pooled 0.1507543 0.1200099 0.1122822 0.1072573
+  omit one date, tempo minus down 0.0460938 0.0627604
+  omit one date, progress minus down 0.0077944 0.0251987
+  omit one date, elapsed minus down 0.0001711 0.0071584
+091b 3 early/raised 0/3 0/0 0/0 0/0 progress vs elapsed differ 0 loss 0.0544444 0.0011111 0.0011111 0.0011111
+097a 2 early/raised 0/2 0/0 0/0 0/0 progress vs elapsed differ 0 loss 0.1534028 0.0367361 0.0367361 0.0367361
+100b 11 early/raised 0/4 3/7 0/0 3/4 progress vs elapsed differ 3 loss 0.1326063 0.0954150 0.0959396 0.0693544
+115b 5 early/raised 1/5 0/0 0/0 1/3 progress vs elapsed differ 3 loss 0.1923682 0.1337968 0.1337968 0.1457015
+134a 2 early/raised 0/2 0/0 0/0 0/0 progress vs elapsed differ 0 loss 0.1534028 0.0367361 0.0367361 0.0367361
+140b 10 early/raised 0/4 4/6 0/0 4/8 progress vs elapsed differ 4 loss 0.2829647 0.1637238 0.2371552 0.1862000
+opposite equal dates 0.1615315 0.0779198 0.0902458 0.0793065 pooled 0.1826394 0.1062444 0.1286712 0.1061722
+  omit one date, tempo minus down 0.0622095 0.0782095
+  omit one date, progress minus down -0.0147912 -0.0001049
+  omit one date, elapsed minus down -0.0155081 -0.0029361

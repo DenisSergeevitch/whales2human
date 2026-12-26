@@ -8,7 +8,7 @@ from hashlib import sha256
 from itertools import product
 from pathlib import Path
 from runpy import run_path
-from statistics import mean
+from statistics import mean, median
 from typing import NamedTuple
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -67,7 +67,7 @@ def load(folder):
                 continue
             b, a, _ = (calls[x.rec, i] for i in x.rows)
             lead = a.start - b.start - sum(b.gaps[:4]) if len(b.gaps) >= 4 else None
-            cases.append(Case(x.rec, x.rows, x.cell, x.lag <= 3, x.span < D(".5"), lead, x.close))
+            cases.append(Case(x.rec, x.rows, x.cell, x.lag, x.span, a.start-b.start, lead, x.close))
         return cases
 
     train = select(split, training, disputed)
@@ -84,14 +84,23 @@ class Case(NamedTuple):
     rec: str
     rows: tuple
     cell: tuple
-    early: bool
-    tempo: bool
+    lag: D
+    span: D
+    age: D
     lead: D | None
     close: bool
 
     @property
     def day(self):
         return self.rec[2:6]
+
+    @property
+    def early(self):
+        return self.lag <= 3
+
+    @property
+    def tempo(self):
+        return self.span < D(".5")
 
     @property
     def progress(self):
@@ -177,10 +186,39 @@ def rotations(cases, prob):
           "tail", tail, "minimum", F(dist[max(dist)], dist.total()))
 
 
+def calibration(train, test, prob):
+    """Post hoc controls in after.md. Do either without knowing B's actual fifth mark."""
+    spans = [x.age - x.lead for x in train if x.lead is not None]
+    cutoff = median(spans)
+    print("training anchors with B5", len(spans), "median seconds", cutoff)
+    print("loss order: tempo / progress / down / elapsed")
+    for name, rows in (("all", test), ("opposite", [x for x in test if x.tempo != x.progress])):
+        by_day = defaultdict(list)
+        for x in rows:
+            by_day[x.day].append(x)
+        pooled, dates = [], []
+        for day, part in by_day.items():
+            flags = [(x.tempo, x.progress, False, x.age > cutoff) for x in part]
+            errors = [tuple(losses(x, prob[x.cell], flag)[1] for flag in choices)
+                      for x, choices in zip(part, flags)]
+            counts = [f"{sum(x.early and f for x, f in zip(part, fs))}/{sum(fs)}"
+                      for fs in zip(*flags)]
+            print(day, len(part), "early/raised", *counts, "progress vs elapsed differ",
+                  sum(b != t for _, b, _, t in flags), "loss", fmt(columns(errors)))
+            pooled.extend(errors)
+            dates.append(columns(errors))
+        print(name, "equal dates", fmt(columns(dates)), "pooled", fmt(columns(pooled)))
+        for j, label in [(0, "tempo"), (1, "progress"), (3, "elapsed")]:
+            gaps = [row[j] - row[2] for row in dates]
+            omitted = [mean(gaps[:i] + gaps[i+1:]) for i in range(len(gaps))]
+            print("  omit one date,", label, "minus down", fmt([min(omitted), max(omitted)]))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("folder", type=Path)
     parser.add_argument("--rows", action="store_true")
+    parser.add_argument("--calibration", action="store_true", help="post hoc controls in after.md")
     args = parser.parse_args()
     train, test, unsplit = load(args.folder)
     prob = {}
@@ -195,10 +233,10 @@ def main():
               sum(x.lead is not None and abs(x.lead) <= D(".004") for x in rows),
               sum(x.close for x in rows), sum(x.tempo != x.progress for x in rows))
     if args.rows:
-        print("REC/Bout B-A-B rows, cell, raise A/B, early, close, lead ms, H/A/B loss")
+        print("REC/Bout B-A-B rows, cell, raise A/B, early, close, B5 lead ms, A5 span and lag s, H/A/B loss")
         for x in test:
             print(x.rec, x.rows, x.cell, x.tempo, x.progress, x.early, x.close,
-                  None if x.lead is None else x.lead * 1000, fmt(losses(x, prob[x.cell])))
+                  None if x.lead is None else x.lead * 1000, x.span, x.lag, fmt(losses(x, prob[x.cell])))
     describe(test, prob, "all", all_cases=True, details=True)
     describe(test, prob, "disagreements", details=True)
     for name, days in (("S01", LATER), ("S04", MAY)):
@@ -209,6 +247,8 @@ def main():
     describe(unsplit, prob, "unsplit")
     describe([x for x in test if x.day != "091b"], prob, "without Apr 1")
     rotations(test, prob)
+    if args.calibration:
+        calibration(train, test, prob)
 
 
 if __name__ == "__main__":

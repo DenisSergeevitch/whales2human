@@ -89,6 +89,11 @@ useful for study design even when the timing contrast fails.
 
 ## A conditional forecast that got worse in May
 
+In a [later comparison of opposite forecasts](return-disagreements.md),
+the tempo update beat the adjustment based on B's prior progress in
+7 of 33 disagreements on later Dominica and May dates. All eight dates
+had been studied before.
+
 At A+1 s, among original B returns still ahead but marked by A+8 s,
 predict a start by A+3 s. The history estimate uses B's age at A and
 recent local activity, training on other development dates. Add .10

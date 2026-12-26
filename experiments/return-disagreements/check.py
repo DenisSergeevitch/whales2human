@@ -181,7 +181,9 @@ def rotations(rows):
     print("Rotation", variable, F(sum(n for x,n in law.items() if x >= 0), law.total()))
 
 
-manifest = Path(sys.argv[2]) if len(sys.argv) > 2 else Path(__file__).resolve().parents[1]/"lead-runs/inputs.tsv"
+manifest = Path(__file__).resolve().parents[1] / "lead-runs/inputs.tsv"
+if sha256(manifest.read_bytes()).hexdigest() != "3d992d1c477052c1b1548223c45b76db4cfd07b827480d3f69cd32fdf466183a":
+    raise ValueError("Unexpected input manifest")
 groups, marks = read(Path(sys.argv[1]), manifest)
 cases = list(build(groups, marks))
 train = [r for r in cases if r.tag in fit]
