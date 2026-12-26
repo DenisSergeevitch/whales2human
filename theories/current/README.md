@@ -571,6 +571,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-534 · Switch transfer](switch-transfer.md) | Resolve ambiguous links before scoring switches on independent paired dates. |
 | [T02 · Paired tempo](paired-pull.md) | Separate the other opening from a wearer-only rule on synchronized tags with localized callers. |
 | [T-540 · Next opening order](coda-order.md) | Test the previous order beyond recent pace and repetition on new dates with independent caller assignments. |
+| [T-1212 · Two later openings](two-later-openings.md) | Use disjoint windows within independently classified call forms on new dates. |
 | [T-546 · Variety in four calls](variety-next.md) | Only four changes, all fixed under the timing control. Seek recordings in which the control can move the cue on actual changes. |
 | [T-547 · Within-dive buzz timing](buzz-within.md) | The planned forecast lost to B alone on four pairs. Test the alternative update with measured arrivals on new pairs hunting in the same layer. |
 | [T-2893 · How early does a whale's own record foretell the end of its hunt?](own-clock.md) | Planned, held: about ten minutes ahead in six seas, from minutes, depth and climb alone. Not off Norway. Almost all hunts elsewhere last 30 to 45 minutes, so two strangers who begin together end within 10 minutes of each other in 71%. With a small program that gives the chance for any moment, to print beside a test of companions. |

@@ -1,0 +1,15 @@
+sample,date,n,next_win,second_win,both_win
+original,2014-04-16,6,5,4,4
+original,2015-03-02,49,40,40,38
+original,2015-03-19,8,8,8,8
+original,2015-03-26,12,11,10,10
+original,2015-03-31,2,1,1,1
+original,2015-04-01,2,2,2,2
+original,2015-04-10,1,1,1,1
+screened,2014-04-16,6,5,4,4
+screened,2015-03-02,45,36,38,36
+screened,2015-03-19,6,6,6,6
+screened,2015-03-26,6,5,4,4
+screened,2015-03-31,2,1,1,1
+screened,2015-04-01,2,2,2,2
+screened,2015-04-10,1,1,1,1
