@@ -26,3 +26,5 @@ The guards cover the 218 timed S19A rows and detector peaks in each crop. Unmapp
 ```sh
 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python3 -IB experiments/id_audiobackground.py ../inputs experiments experiments/id-audiopairs-pairs.csv
 ```
+
+[#3023](https://github.com/DenisSergeevitch/whales2human/pull/3023) tests [six spectral bands](id-bandstereo.md) and [time separation](id-bandnull.md) on the same pairs.

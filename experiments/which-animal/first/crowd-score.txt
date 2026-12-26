@@ -1,0 +1,15 @@
+all days, as published                               -2.3% (-3.6 to -1.2), 8459 whales, 714 days
+PLANNED  without doubtful days                       -2.6% (-4.1 to -1.4), 7429 whales, 627 days
+  -> DOES NOT REST ON OTHER ANIMALS
+  so weak or weaker after 0.935 of random choices of days of like size in the same recorder, so strong or stronger after 0.065
+Without a vote
+  doubtful days alone                                -0.0% (-3.4 to +3.3), 1030 whales, 102 days
+  sure days alone                                    -2.4% (-3.8 to -1.1), 6536 whales, 418 days
+  without days with JASCO's pilot whales             -2.6% (-4.1 to -1.3), 7540 whales, 662 days
+  without days called other                          -2.4% (-3.8 to -1.2), 8205 whales, 667 days
+  even tracks, all days                              -2.7% (-4.1 to -1.4), 7193 whales, 694 days
+  even tracks, without doubtful days                 -3.0% (-4.6 to -1.8), 6336 whales, 616 days
+  alone           middle interval on sure days 0.597 s, on doubtful days 0.593 s (408 whales)
+  with one other  middle interval on sure days 0.570 s, on doubtful days 0.574 s (270 whales)
+  with 2 to 4     middle interval on sure days 0.551 s, on doubtful days 0.569 s (319 whales)
+  with 5 or more  middle interval on sure days 0.553 s, on doubtful days 0.562 s (33 whales)

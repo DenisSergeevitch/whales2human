@@ -1,0 +1,51 @@
+17 bouts are left out because the eye takes their first call for none. 4853 moments in 119 encounters, 8 left out for a hole in the sound. In the 84 encounters of the test: 368 bouts, 190 of them with 300 listeners in 56 encounters (2 lines are the caller's own and left out), 924 quiet moments with 1761
+
+TEST ENCOUNTERS: after a whale begins to call, less the quiet moments of the same encounter
+   falls silent: strength of the line in the first 30 s: -0.075 (-0.175 to +0.036) in 190 bouts of 56 encounters, p = 0.2. If every listener answered it would be -0.86, so at most 20% do.
+      less the same 2 minutes before the call: -0.255 in 165 bouts of 49 encounters, p = 0.041; where the echo of the caller is read: +0.082 in 13 bouts of 10 encounters, p = 0.77
+   turns up or down: change of way in 2 minutes, ms/s: -0.002 (-0.021 to +0.014) in 190 bouts of 56 encounters, p = 0.84. If every listener answered it would be +0.10, so at most 14% do.
+      less the same 2 minutes before the call: -0.005 in 165 bouts of 49 encounters, p = 0.64; where the echo of the caller is read: +0.037 in 13 bouts of 10 encounters, p = 0.15
+   comes up: way less the way before, ms/s: -0.011 (-0.042 to +0.020) in 190 bouts of 56 encounters, p = 0.5. If every listener answered it would be -0.19, so at most 22% do.
+      less the same 2 minutes before the call: -0.011 in 165 bouts of 49 encounters, p = 0.62; where the echo of the caller is read: -0.075 in 13 bouts of 10 encounters, p = 0.17
+   ends its hunt: line over within 10 minutes: -0.004 (-0.089 to +0.076) in 90 bouts of 53 encounters, p = 0.93. If every listener answered it would be +0.31, so at most 24% do.
+      less the same 10 minutes before the call: -0.042 in 75 bouts of 47 encounters, p = 0.46; where the echo of the caller is read: -0.136 in 6 bouts of 6 encounters, p = 0.38
+
+VERDICT: no answer seen 
+
+Without a vote
+training encounters
+   falls silent: strength of the line in the first 30 s: +0.015 (-0.068 to +0.098) in 361 bouts of 34 encounters, p = 0.72. If every listener answered it would be -0.86, so at most 8% do.
+      less the same 2 minutes before the call: -0.107 in 332 bouts of 33 encounters, p = 0.05; where the echo of the caller is read: +0.066 in 54 bouts of 24 encounters, p = 0.65
+   turns up or down: change of way in 2 minutes, ms/s: +0.009 (-0.005 to +0.023) in 361 bouts of 34 encounters, p = 0.24. If every listener answered it would be +0.10, so at most 23% do.
+      less the same 2 minutes before the call: +0.001 in 332 bouts of 33 encounters, p = 0.94; where the echo of the caller is read: +0.019 in 54 bouts of 24 encounters, p = 0.19
+   comes up: way less the way before, ms/s: +0.008 (-0.016 to +0.037) in 361 bouts of 34 encounters, p = 0.55. If every listener answered it would be -0.19, so at most 9% do.
+      less the same 2 minutes before the call: -0.012 in 332 bouts of 33 encounters, p = 0.4; where the echo of the caller is read: +0.033 in 54 bouts of 24 encounters, p = 0.23
+   ends its hunt: line over within 10 minutes: -0.039 (-0.094 to +0.018) in 130 bouts of 32 encounters, p = 0.19. If every listener answered it would be +0.31, so at most 6% do.
+      less the same 10 minutes before the call: +0.051 in 117 bouts of 32 encounters, p = 0.29; where the echo of the caller is read: +0.038 in 23 bouts of 14 encounters, p = 0.57
+all encounters
+   falls silent: strength of the line in the first 30 s: -0.015 (-0.082 to +0.052) in 551 bouts of 90 encounters, p = 0.66. If every listener answered it would be -0.86, so at most 10% do.
+      less the same 2 minutes before the call: -0.156 in 497 bouts of 82 encounters, p = 0.0038; where the echo of the caller is read: +0.069 in 67 bouts of 34 encounters, p = 0.58
+   turns up or down: change of way in 2 minutes, ms/s: +0.006 (-0.006 to +0.016) in 551 bouts of 90 encounters, p = 0.34. If every listener answered it would be +0.10, so at most 16% do.
+      less the same 2 minutes before the call: -0.001 in 497 bouts of 82 encounters, p = 0.86; where the echo of the caller is read: +0.022 in 67 bouts of 34 encounters, p = 0.07
+   comes up: way less the way before, ms/s: +0.002 (-0.018 to +0.023) in 551 bouts of 90 encounters, p = 0.85. If every listener answered it would be -0.19, so at most 9% do.
+      less the same 2 minutes before the call: -0.011 in 497 bouts of 82 encounters, p = 0.32; where the echo of the caller is read: +0.012 in 67 bouts of 34 encounters, p = 0.62
+   ends its hunt: line over within 10 minutes: -0.025 (-0.071 to +0.023) in 220 bouts of 85 encounters, p = 0.31. If every listener answered it would be +0.31, so at most 7% do.
+      less the same 10 minutes before the call: +0.015 in 192 bouts of 79 encounters, p = 0.68; where the echo of the caller is read: +0.002 in 29 bouts of 20 encounters, p = 0.97
+test, bouts that begin with a fast call
+   falls silent: strength of the line in the first 30 s: -0.113 (-0.238 to +0.012) in 117 bouts of 45 encounters, p = 0.1. If every listener answered it would be -0.86, so at most 28% do.
+      less the same 2 minutes before the call: -0.317 in 99 bouts of 38 encounters, p = 0.027; where the echo of the caller is read: +0.725 in 6 bouts of 5 encounters, p = 0.062
+   turns up or down: change of way in 2 minutes, ms/s: -0.003 (-0.026 to +0.020) in 117 bouts of 45 encounters, p = 0.82. If every listener answered it would be +0.10, so at most 20% do.
+      less the same 2 minutes before the call: -0.004 in 99 bouts of 38 encounters, p = 0.81; where the echo of the caller is read: -0.016 in 6 bouts of 5 encounters, p = 0.56
+   comes up: way less the way before, ms/s: -0.020 (-0.056 to +0.020) in 117 bouts of 45 encounters, p = 0.35. If every listener answered it would be -0.19, so at most 29% do.
+      less the same 2 minutes before the call: -0.032 in 99 bouts of 38 encounters, p = 0.3; where the echo of the caller is read: +0.016 in 6 bouts of 5 encounters, p = 0.75
+   ends its hunt: line over within 10 minutes: -0.000 (-0.122 to +0.113) in 52 bouts of 39 encounters, p = 0.99. If every listener answered it would be +0.31, so at most 36% do.
+      less the same 10 minutes before the call: -0.026 in 43 bouts of 33 encounters, p = 0.68; where the echo of the caller is read: -0.120 in 3 bouts of 3 encounters, p = 0.5
+test, bouts that begin with a slower call
+   falls silent: strength of the line in the first 30 s: -0.015 (-0.226 to +0.203) in 73 bouts of 34 encounters, p = 0.89. If every listener answered it would be -0.86, so at most 26% do.
+      less the same 2 minutes before the call: -0.163 in 66 bouts of 32 encounters, p = 0.41; where the echo of the caller is read: -0.469 in 7 bouts of 5 encounters, p = 0.37
+   turns up or down: change of way in 2 minutes, ms/s: -0.000 (-0.029 to +0.022) in 73 bouts of 34 encounters, p = 0.98. If every listener answered it would be +0.10, so at most 22% do.
+      less the same 2 minutes before the call: -0.008 in 66 bouts of 32 encounters, p = 0.72; where the echo of the caller is read: +0.082 in 7 bouts of 5 encounters, p = 0.062
+   comes up: way less the way before, ms/s: +0.003 (-0.052 to +0.046) in 73 bouts of 34 encounters, p = 0.92. If every listener answered it would be -0.19, so at most 27% do.
+      less the same 2 minutes before the call: +0.022 in 66 bouts of 32 encounters, p = 0.5; where the echo of the caller is read: -0.152 in 7 bouts of 5 encounters, p = 0.12
+   ends its hunt: line over within 10 minutes: -0.008 (-0.134 to +0.117) in 38 bouts of 28 encounters, p = 0.9. If every listener answered it would be +0.31, so at most 38% do.
+      less the same 10 minutes before the call: -0.062 in 32 bouts of 26 encounters, p = 0.57; where the echo of the caller is read: -0.151 in 3 bouts of 3 encounters, p = 1

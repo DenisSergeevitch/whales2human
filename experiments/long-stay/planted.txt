@@ -1,0 +1,5 @@
+0% of the stays end within 10 min of a companion's departure: all +0.4, range above 0 in 3%, below 10 in 86% | by clicks only +0.2, range above 0 in 2%, below 10 in 82% of 300 worlds
+10% of the stays end within 10 min of a companion's departure: all +4.8, range above 0 in 25%, below 10 in 34% | by clicks only +3.1, range above 0 in 11%, below 10 in 50% of 300 worlds
+20% of the stays end within 10 min of a companion's departure: all +8.3, range above 0 in 56%, below 10 in 5% | by clicks only +5.7, range above 0 in 18%, below 10 in 18% of 300 worlds
+30% of the stays end within 10 min of a companion's departure: all +11.2, range above 0 in 78%, below 10 in 0% | by clicks only +8.3, range above 0 in 33%, below 10 in 6% of 300 worlds
+50% of the stays end within 10 min of a companion's departure: all +15.8, range above 0 in 97%, below 10 in 0% | by clicks only +12.3, range above 0 in 58%, below 10 in 0% of 300 worlds

@@ -1,0 +1,26 @@
+Frozen 2026-12-25 02:46:38 UTC, before any sample recording was opened.
+2d93ae60cb918266322bd099aeb77fedb346f51c0a02d371d29437bb1cd66de5  plan.md
+8f2fccc5641b5feafeb6dafc27a3aa969b8f9528786619f529eba8a13679ffdc  plan-second.md
+d58514b407e5a69db2761716f79d49a4418d678f31fcddc1b7063e3404a6bc6f  sample.csv
+80a4b759c24ba2f903a3f389caeef3a4c30c0c775b1be5a5c2b5b89c8019adfa  sample-files.csv
+bf7a14a442be9e72a7f8b85877a6c5b5df9567eb1e95ad7a283bf271680be402  sets.py
+687c0e4f1fb54964e60c90154acfb5b28d0e05c384f8fbb43a9739cd01c7fdb1  sclicks2.py
+ec78c8589d61a3704ea0bf1b037ef8de927b7bf8e3d30fbe3aada9a37878dafc  rule2.py
+b87ef819c6b9b196413f1cf18056cb317e368f298fbbcebca6fd38bc5ac2a71b  mine2.py
+1f0b92302a1d7acf1318892536bc75893d4155d72dff2d7d40131dc1dcbaee69  compare.py
+bee49ecacb52ed797ca8940761d87d7aaad9539c58f44c23b6b2158ac8ddc33b  target2.py
+bf4df8151d7db488dd6593e30a849fe96c64c831df9c585b60708d2c4680a5f4  ../depth/clicks.py
+fd09a04b4647253daa77ed633a94a0a85566d0cebb47db8d72119c1135bf9359  ../depth/track.py
+669fad5562eae9d47551cdac397903514bae0c0b84a9b941199fc66fd4372a94  ../depth/calib.py
+946a602f5e33529940444417a7da5f5dfb5d630c4d94d8b85cc467d3483d7001  ../gulf/beams.py
+2026-12-25 02:58:20 UTC first comparison of the sample
+2026-12-25 03:01:00 UTC comparison, target2.py, audience.py (written after the freeze, before the first comparison) and sim.py finished. sim.py: one number is now printed with a decimal.
+2026-12-25 03:12:50 UTC third version frozen, before the sample is read again:
+550922859eb9104dae12a121423378ac408f06adeeca0d0a18364b19f803590f  plan-third.md
+eef02bd56992bdb97851115247a29c07436098cb423c9f0de866c03278fc87cb  click3.py
+175d24fd9c4aca119966b824ed2767e94e3716baf88a5702620d02e752640367  mine3.py
+ec78c8589d61a3704ea0bf1b037ef8de927b7bf8e3d30fbe3aada9a37878dafc  rule2.py
+1f0b92302a1d7acf1318892536bc75893d4155d72dff2d7d40131dc1dcbaee69  compare.py
+2026-12-25 04:10:20 UTC third run: all 205 recordings read, first comparison
+2026-12-25 04:11:38 UTC third run finished: compare.py, audience.py, crowd.py, target4.py (same direction, other times), sim2.py
+2026-12-25 04:14:20 UTC s1-limits.txt: the planned run once more at loudness limits of 10.3, 10.0 and 9.5 dB (frozen: 10.6)
