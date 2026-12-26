@@ -91,6 +91,19 @@ from history. At the 078a tick B had already risen 1.42 m in five
 seconds before rising another 37.49 m. With this guard the update
 also loses at nominal timing (.131577) and −2 s (.133807).
 
+### Could A confirm an existing warning?
+
+In a [post hoc check by @abarsegov](https://github.com/DenisSergeevitch/whales2human/pull/3329#issuecomment-8090321127),
+five of the ten ticks already at 25% risk with A tightening led to
+reversals. Raising just those ten risks to 40% saves .000199 in
+equal-date error. Keeping 25% on the one turn already under way
+instead costs .000056 relative to history. We verified these changes
+from the case rows. Only one of 679 ticks common to all clocks has
+both warnings and no ongoing turn at every offset (090b, 1,170 s).
+This subset cannot establish a reliable confirmation rule.
+
+### Limits and verification
+
 Codex independently reconstructed all three samples with binary
 search on integer times, direct lag counting and integer percentage
 errors. All 2,541 rows and the date averages agreed. This checks the
