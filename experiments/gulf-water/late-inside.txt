@@ -1,0 +1,25 @@
+jordan2021: 87 whales, with a range 21, upside down 0
+aeon_aeon4_amar679: fitted frame bent. As built: arms 50.0, 47.2, 49.1 cm, 72% of loud clicks fit it
+aeon_aeon4_amar679: 142 whales, with a range 1, upside down 0
+jordan2022: 701 whales, with a range 193, upside down 1
+aeon_aeon4-job_amar929: fitted frame bent. As built: arms 50.0, 49.0, 47.8 cm, 79% of loud clicks fit it
+aeon_aeon4-job_amar929: 530 whales, with a range 141, upside down 0
+aeon_aeon2_amar507: fitted frame bent. As built: arms 50.0, 48.0, 48.1 cm, 83% of loud clicks fit it
+aeon_aeon2_amar507: 390 whales, with a range 125, upside down 0
+aeon_aeon2-ecs_amar507: 572 whales, with a range 71, upside down 0
+aeon_aeon3-geb_amar679: fitted frame bent. As built: arms 50.0, 48.8, 45.7 cm, 75% of loud clicks fit it
+aeon_aeon3-geb_amar679: 55 whales, with a range 0, upside down 0, not used
+aeon_aeon3-geb_amar501: fitted frame bent. As built: arms 50.0, 48.5, 48.7 cm, 66% of loud clicks fit it
+aeon_aeon3-geb_amar501: 16 whales, with a range 0, upside down 0, not used
+wilkinson2023: fitted frame bent. As built: arms 50.0, 43.9, 49.1 cm, 96% of loud clicks fit it
+wilkinson2023: 324 whales, with a range 25, upside down 0
+aeon_aeon5-wib_amar504: fitted frame bent. As built: arms 50.0, 47.8, 47.3 cm, 74% of loud clicks fit it
+aeon_aeon5-wib_amar504: 192 whales, with a range 0, upside down 0, not used
+  jordan2021: 21 whales in 5 runs of dates, range 4018 m (middle half 3128 to 5918), speed across the line of sight, middle 0.52 m/s (0.37 to 0.74), quarters 0.22 and 1.26
+  jordan2022: 193 whales in 18 runs of dates, range 4259 m (middle half 2931 to 7488), speed across the line of sight, middle 0.57 m/s (0.43 to 0.71), quarters 0.27 and 1.06
+  aeon_aeon4-job_amar929: 141 whales in 17 runs of dates, range 5283 m (middle half 3671 to 7009), speed across the line of sight, middle 0.59 m/s (0.41 to 0.81), quarters 0.27 and 1.06
+  aeon_aeon2_amar507: 125 whales in 12 runs of dates, range 6305 m (middle half 3450 to 10960), speed across the line of sight, middle 0.50 m/s (0.39 to 0.68), quarters 0.24 and 1.06
+  aeon_aeon2-ecs_amar507: 71 whales in 9 runs of dates, range 7863 m (middle half 5141 to 11294), speed across the line of sight, middle 0.45 m/s (0.27 to 0.58), quarters 0.23 and 0.77
+  wilkinson2023: 25 whales in 6 runs of dates, range 1942 m (middle half 1580 to 2467), speed across the line of sight, middle 0.17 m/s (0.15 to 0.54), quarters 0.11 and 0.41
+ALL, 3009 whales heard: 577 whales in 68 runs of dates, range 5192 m (middle half 3180 to 8138), speed across the line of sight, middle 0.51 m/s (0.43 to 0.60), quarters 0.24 and 1.02
+BY THE RULE: AS SLOW AS ELSEWHERE
