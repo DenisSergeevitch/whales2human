@@ -29,15 +29,17 @@ RUNS = [("PRIMARY", "fast", .5, 10, False), ("LABEL MAP 5R1", "5R1", .5, 10, Fal
 
 def ratio(T, how):
     """Mantel-Haenszel odds ratio of T[..., stratum, (cue, other), (down, not)].
-    half: 0.5 added to each cell (frozen); none: nothing added; size: added in proportion to the size of the group, 2 per stratum in all as with 0.5,
+    half: 0.5 added to each cell (frozen); able: the same, but only strata able to differ enter; none: nothing added; size: added in proportion to the size of the group, 2 per stratum in all as with 0.5,
     so that a stratum in which everybody (or nobody) goes down gives exactly 1"""
     both = (T.sum(-1) > 0).all(-1)
+    if how == "able":
+        both = both & (T.sum(-2) > 0).all(-1)
     if how == "size":
         r = T.sum(-1)
         with np.errstate(all="ignore"):
             X = T + np.nan_to_num(r / r.sum(-1, keepdims=True))[..., None]
     else:
-        X = T + (.5 if how == "half" else 0.)
+        X = T + (.5 if how in ("half", "able") else 0.)
     n = np.where(both, X.sum((-1, -2)), 1.)
     up = np.where(both, X[..., 0, 0] * X[..., 1, 1] / n, 0).sum(-1)
     dn = np.where(both, X[..., 0, 1] * X[..., 1, 0] / n, 0).sum(-1)
@@ -70,6 +72,11 @@ class Family:
     def boot(self, by, how):
         return ratio((self.W @ by.reshape(self.E, 36)).reshape(-1, 9, 2, 2), how)
 
+    def blind(self):
+        """for each resample: does it hold no stratum able to differ?"""
+        T = (self.W @ self.by.reshape(self.E, 36)).reshape(-1, 9, 2, 2)
+        return ~((T.sum(-1) > 0).all(-1) & (T.sum(-2) > 0).all(-1)).any(-1)
+
     def count(self, strata):
         """cue calls, other calls and excursions in these strata"""
         return int(self.T[strata, 0].sum()), int(self.T[strata, 1].sum()), int((self.by[:, strata].sum((1, 2, 3)) > 0).sum())
@@ -81,8 +88,9 @@ def low(b, undefined_is_one=False, plain=False):
     return float(np.nan if not len(b) else np.quantile(b, .025) if plain else np.quantile(b, .025, method="lower"))
 
 
-def judge(F, how="half", undefined_is_one=False, gate="frozen", drop_blind=False, plain=False):
-    """the frozen rule (plan.md, steps 5-7) with one thing changed at a time"""
+def judge(F, how="half", undefined_is_one=False, gate="frozen", drop_blind=False, plain=False, blind=None):
+    """the frozen rule (plan.md, steps 5-7) with one thing changed at a time. blind: what to do with resamples that hold no stratum able to differ
+    ("one": count them as OR 1; "drop": leave them out)"""
     LA = math.log(ratio(F["A"].T, how)) if np.isfinite(ratio(F["A"].T, how)) else math.inf
     if math.isinf(LA):
         return "threshold not defined: A has no exception, so its ratio is infinite", {}
@@ -94,7 +102,13 @@ def judge(F, how="half", undefined_is_one=False, gate="frozen", drop_blind=False
         if a < 10 or b < 10 or n < 5 or math.isnan(o) or (drop_blind and not f.able.any()):
             res[u] = "abstains"
             continue
-        lo = low(f.boot(f.by, how), undefined_is_one, plain)
+        boot = f.boot(f.by, how)
+        if blind:
+            boot = np.where(f.blind(), 1. if blind == "one" else np.nan, boot)
+        lo = low(boot, undefined_is_one, plain)
+        if math.isnan(lo):
+            res[u] = "abstains"
+            continue
         res[u] = "pass" if math.log(o) >= LA / 2 and lo > 1 + 1e-9 else "fail" if o >= 1 - 1e-9 else "fail, wrong side"
     p, q, w = (sum(v.startswith(x) if x != "wrong" else x in v for v in res.values()) for x in ("pass", "fail", "wrong"))
     v = "HELD ACROSS FAMILIES (exploratory)" if p >= 3 and not w else "FAILED" if q >= 2 else "INCONCLUSIVE"
@@ -170,6 +184,20 @@ def one_run(name, cue, vmin, mindepth, add, rows, say, shufrng, known):
     n = sum(passed[u].astype(int) for u in TESTS)
     say(f"  passes among F, J, S, U in one shuffle: " + ", ".join(f"{k}: {(n == k).mean():.1%}" for k in range(5)))
 
+    say("\nwhere the 2.5% bounds come from (+0.5, the frozen resamples): a resample with no stratum able to differ is either undefined, so dropped, or scored by the 0.5 alone")
+    for u in FAMS:
+        f = F[u]
+        b, no = f.boot(f.by, "half"), f.blind()
+        if np.isnan(b).all():
+            say(f"  {u}: no resample is scored")
+            continue
+        lo = low(b, plain=True)
+        at = ~np.isnan(b) & (b <= lo)
+        rest = low(np.where(no, np.nan, b), plain=True)
+        say(f"  {u}: bound {lo:.2f}; resamples with no stratum able to differ {no.sum()} of {len(b)}, of these undefined {np.isnan(b).sum()}; "
+            f"of the {at.sum()} resamples at or below the bound {(at & no).sum()} have none; bound if all such are left out {'none' if np.isnan(rest) else f'{rest:.2f}'}, "
+            f"if they count as OR 1 {low(np.where(no, 1., b), plain=True):.2f}")
+
     say("\nthe frozen rule with one thing changed at a time (post hoc; the frozen verdict stands in score.txt)")
     for label, kw in [("a. as frozen", dict(plain=True)),
                       ("b. as frozen, but a family with no stratum able to differ abstains", dict(plain=True, drop_blind=True)),
@@ -178,7 +206,12 @@ def one_run(name, cue, vmin, mindepth, add, rows, say, shufrng, known):
                       ("e. nothing added; undefined resamples count as OR 1", dict(how="none", undefined_is_one=True)),
                       ("f. nothing added; the gate (10, 10, 5 excursions) counts only strata able to differ", dict(how="none", gate="able")),
                       ("g. as frozen, but the gate counts only strata able to differ", dict(plain=True, gate="able")),
-                      ("h. size-weighted constant", dict(how="size"))]:
+                      ("h. size-weighted constant", dict(how="size")),
+                      ("i. as frozen, but every resample with no stratum able to differ counts as OR 1", dict(plain=True, blind="one")),
+                      ("j. as frozen, but every resample with no stratum able to differ is left out; a family with none left abstains", dict(plain=True, blind="drop")),
+                      ("k. b and i together", dict(plain=True, drop_blind=True, blind="one")),
+                      ("l. 0.5 added, but only strata able to differ enter the ratio; the gate as frozen", dict(how="able")),
+                      ("m. l, and the gate counts only strata able to differ", dict(how="able", gate="able"))]:
         v, res = judge(F, **kw)
         say(f"  {label}: {v}" + ("  [" + ", ".join(f"{u} {x}" for u, x in res.items()) + "]" if res else ""))
     return F

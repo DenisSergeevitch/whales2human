@@ -42,6 +42,13 @@ exact p = one-sided, share of deals with at least as many such calls going down 
   U: observed OR 25.95; shuffled OR median 0.82, 2.5-97.5% 0.82 to 5.17, different values 4; point 0.4%; rule 0.4%; exact p 7.3e-07
   passes among F, J, S, U in one shuffle: 0: 0.0%, 1: 98.9%, 2: 1.1%, 3: 0.0%, 4: 0.0%
 
+where the 2.5% bounds come from (+0.5, the frozen resamples): a resample with no stratum able to differ is either undefined, so dropped, or scored by the 0.5 alone
+  A: bound 4.67; resamples with no stratum able to differ 1 of 2000, of these undefined 0; of the 50 resamples at or below the bound 1 have none; bound if all such are left out 4.68, if they count as OR 1 4.67
+  F: bound 3.00; resamples with no stratum able to differ 2000 of 2000, of these undefined 205; of the 49 resamples at or below the bound 49 have none; bound if all such are left out none, if they count as OR 1 1.00
+  J: bound 0.50; resamples with no stratum able to differ 726 of 2000, of these undefined 7; of the 50 resamples at or below the bound 50 have none; bound if all such are left out 1.97, if they count as OR 1 1.00
+  S: bound 10.07; resamples with no stratum able to differ 394 of 2000, of these undefined 117; of the 48 resamples at or below the bound 26 have none; bound if all such are left out 15.00, if they count as OR 1 1.00
+  U: bound 1.77; resamples with no stratum able to differ 232 of 2000, of these undefined 15; of the 52 resamples at or below the bound 52 have none; bound if all such are left out 10.63, if they count as OR 1 1.00
+
 the frozen rule with one thing changed at a time (post hoc; the frozen verdict stands in score.txt)
   a. as frozen: passed 3, failed 1, abstained 0 -> HELD ACROSS FAMILIES (exploratory)  [F pass, J fail, S pass, U pass]
   b. as frozen, but a family with no stratum able to differ abstains: passed 2, failed 1, abstained 1 -> INCONCLUSIVE  [F abstains, J fail, S pass, U pass]
@@ -51,6 +58,11 @@ the frozen rule with one thing changed at a time (post hoc; the frozen verdict s
   f. nothing added; the gate (10, 10, 5 excursions) counts only strata able to differ: passed 1, failed 0, abstained 3 -> INCONCLUSIVE  [F abstains, J abstains, S pass, U abstains]
   g. as frozen, but the gate counts only strata able to differ: passed 1, failed 0, abstained 3 -> INCONCLUSIVE  [F abstains, J abstains, S pass, U abstains]
   h. size-weighted constant: passed 0, failed 4, abstained 0 -> FAILED  [F fail, J fail, S fail, U fail]
+  i. as frozen, but every resample with no stratum able to differ counts as OR 1: passed 0, failed 4, abstained 0 -> FAILED  [F fail, J fail, S fail, U fail]
+  j. as frozen, but every resample with no stratum able to differ is left out; a family with none left abstains: passed 2, failed 1, abstained 1 -> INCONCLUSIVE  [F abstains, J fail, S pass, U pass]
+  k. b and i together: passed 0, failed 3, abstained 1 -> FAILED  [F abstains, J fail, S fail, U fail]
+  l. 0.5 added, but only strata able to differ enter the ratio; the gate as frozen: passed 3, failed 0, abstained 1 -> HELD ACROSS FAMILIES (exploratory)  [F abstains, J pass, S pass, U pass]
+  m. l, and the gate counts only strata able to differ: passed 1, failed 0, abstained 3 -> INCONCLUSIVE  [F abstains, J abstains, S pass, U abstains]
 
 
 # LABEL MAP 5R1
@@ -89,6 +101,13 @@ exact p = one-sided, share of deals with at least as many such calls going down 
   U: no stratum with both kinds of call
   passes among F, J, S, U in one shuffle: 0: 86.2%, 1: 13.8%, 2: 0.0%, 3: 0.0%, 4: 0.0%
 
+where the 2.5% bounds come from (+0.5, the frozen resamples): a resample with no stratum able to differ is either undefined, so dropped, or scored by the 0.5 alone
+  A: bound 2.01; resamples with no stratum able to differ 3 of 2000, of these undefined 0; of the 50 resamples at or below the bound 3 have none; bound if all such are left out 2.05, if they count as OR 1 2.01
+  F: bound 1.55; resamples with no stratum able to differ 2000 of 2000, of these undefined 194; of the 66 resamples at or below the bound 66 have none; bound if all such are left out none, if they count as OR 1 1.00
+  J: bound 0.49; resamples with no stratum able to differ 726 of 2000, of these undefined 5; of the 50 resamples at or below the bound 50 have none; bound if all such are left out 2.22, if they count as OR 1 1.00
+  S: bound 2.08; resamples with no stratum able to differ 394 of 2000, of these undefined 7; of the 50 resamples at or below the bound 50 have none; bound if all such are left out 5.05, if they count as OR 1 1.00
+  U: no resample is scored
+
 the frozen rule with one thing changed at a time (post hoc; the frozen verdict stands in score.txt)
   a. as frozen: passed 1, failed 1, abstained 2 -> INCONCLUSIVE  [F abstains, J fail, S pass, U abstains]
   b. as frozen, but a family with no stratum able to differ abstains: passed 1, failed 1, abstained 2 -> INCONCLUSIVE  [F abstains, J fail, S pass, U abstains]
@@ -98,6 +117,11 @@ the frozen rule with one thing changed at a time (post hoc; the frozen verdict s
   f. nothing added; the gate (10, 10, 5 excursions) counts only strata able to differ: passed 0, failed 0, abstained 4 -> INCONCLUSIVE  [F abstains, J abstains, S abstains, U abstains]
   g. as frozen, but the gate counts only strata able to differ: passed 0, failed 0, abstained 4 -> INCONCLUSIVE  [F abstains, J abstains, S abstains, U abstains]
   h. size-weighted constant: passed 0, failed 2, abstained 2 -> FAILED  [F abstains, J fail, S fail, U abstains]
+  i. as frozen, but every resample with no stratum able to differ counts as OR 1: passed 0, failed 2, abstained 2 -> FAILED  [F abstains, J fail, S fail, U abstains]
+  j. as frozen, but every resample with no stratum able to differ is left out; a family with none left abstains: passed 2, failed 0, abstained 2 -> INCONCLUSIVE  [F abstains, J pass, S pass, U abstains]
+  k. b and i together: passed 0, failed 2, abstained 2 -> FAILED  [F abstains, J fail, S fail, U abstains]
+  l. 0.5 added, but only strata able to differ enter the ratio; the gate as frozen: passed 2, failed 0, abstained 2 -> INCONCLUSIVE  [F abstains, J pass, S pass, U abstains]
+  m. l, and the gate counts only strata able to differ: passed 0, failed 0, abstained 4 -> INCONCLUSIVE  [F abstains, J abstains, S abstains, U abstains]
 
 
 # GOING DOWN > 0.3 m/s
@@ -138,6 +162,13 @@ exact p = one-sided, share of deals with at least as many such calls going down 
   U: observed OR 25.95; shuffled OR median 0.82, 2.5-97.5% 0.82 to 5.17, different values 4; point 8.2%; rule 5.9%; exact p 7.3e-07
   passes among F, J, S, U in one shuffle: 0: 0.0%, 1: 86.0%, 2: 13.6%, 3: 0.4%, 4: 0.0%
 
+where the 2.5% bounds come from (+0.5, the frozen resamples): a resample with no stratum able to differ is either undefined, so dropped, or scored by the 0.5 alone
+  A: bound 2.08; resamples with no stratum able to differ 7 of 2000, of these undefined 0; of the 50 resamples at or below the bound 6 have none; bound if all such are left out 2.30, if they count as OR 1 2.05
+  F: bound 3.00; resamples with no stratum able to differ 2000 of 2000, of these undefined 205; of the 49 resamples at or below the bound 49 have none; bound if all such are left out none, if they count as OR 1 1.00
+  J: bound 0.50; resamples with no stratum able to differ 726 of 2000, of these undefined 7; of the 50 resamples at or below the bound 50 have none; bound if all such are left out 1.97, if they count as OR 1 1.00
+  S: bound 10.07; resamples with no stratum able to differ 394 of 2000, of these undefined 117; of the 48 resamples at or below the bound 26 have none; bound if all such are left out 15.00, if they count as OR 1 1.00
+  U: bound 1.77; resamples with no stratum able to differ 232 of 2000, of these undefined 15; of the 52 resamples at or below the bound 52 have none; bound if all such are left out 10.63, if they count as OR 1 1.00
+
 the frozen rule with one thing changed at a time (post hoc; the frozen verdict stands in score.txt)
   a. as frozen: passed 3, failed 1, abstained 0 -> HELD ACROSS FAMILIES (exploratory)  [F pass, J fail, S pass, U pass]
   b. as frozen, but a family with no stratum able to differ abstains: passed 2, failed 1, abstained 1 -> INCONCLUSIVE  [F abstains, J fail, S pass, U pass]
@@ -147,6 +178,11 @@ the frozen rule with one thing changed at a time (post hoc; the frozen verdict s
   f. nothing added; the gate (10, 10, 5 excursions) counts only strata able to differ: threshold not defined: A has no exception, so its ratio is infinite
   g. as frozen, but the gate counts only strata able to differ: passed 1, failed 0, abstained 3 -> INCONCLUSIVE  [F abstains, J abstains, S pass, U abstains]
   h. size-weighted constant: passed 0, failed 4, abstained 0 -> FAILED  [F fail, J fail, S fail, U fail]
+  i. as frozen, but every resample with no stratum able to differ counts as OR 1: passed 0, failed 4, abstained 0 -> FAILED  [F fail, J fail, S fail, U fail]
+  j. as frozen, but every resample with no stratum able to differ is left out; a family with none left abstains: passed 2, failed 1, abstained 1 -> INCONCLUSIVE  [F abstains, J fail, S pass, U pass]
+  k. b and i together: passed 0, failed 3, abstained 1 -> FAILED  [F abstains, J fail, S fail, U fail]
+  l. 0.5 added, but only strata able to differ enter the ratio; the gate as frozen: passed 3, failed 0, abstained 1 -> HELD ACROSS FAMILIES (exploratory)  [F abstains, J pass, S pass, U pass]
+  m. l, and the gate counts only strata able to differ: passed 1, failed 0, abstained 3 -> INCONCLUSIVE  [F abstains, J abstains, S pass, U abstains]
 
 
 # WITHOUT THE 10-60 m BAND
@@ -182,6 +218,13 @@ exact p = one-sided, share of deals with at least as many such calls going down 
   U: observed OR 1.56; shuffled OR median 1.56, 2.5-97.5% 1.56 to 1.56, different values 1; point 0.0%; rule 0.0%; exact p 1
   passes among F, J, S, U in one shuffle: 0: 99.7%, 1: 0.3%, 2: 0.0%, 3: 0.0%, 4: 0.0%
 
+where the 2.5% bounds come from (+0.5, the frozen resamples): a resample with no stratum able to differ is either undefined, so dropped, or scored by the 0.5 alone
+  A: bound 8.07; resamples with no stratum able to differ 14 of 2000, of these undefined 0; of the 50 resamples at or below the bound 13 have none; bound if all such are left out 8.63, if they count as OR 1 7.96
+  F: bound 2.36; resamples with no stratum able to differ 2000 of 2000, of these undefined 616; of the 43 resamples at or below the bound 43 have none; bound if all such are left out none, if they count as OR 1 1.00
+  J: bound 0.67; resamples with no stratum able to differ 695 of 2000, of these undefined 11; of the 51 resamples at or below the bound 51 have none; bound if all such are left out 3.24, if they count as OR 1 1.00
+  S: bound 9.00; resamples with no stratum able to differ 721 of 2000, of these undefined 217; of the 59 resamples at or below the bound 21 have none; bound if all such are left out 9.00, if they count as OR 1 1.00
+  U: bound 0.62; resamples with no stratum able to differ 2000 of 2000, of these undefined 7; of the 51 resamples at or below the bound 51 have none; bound if all such are left out none, if they count as OR 1 1.00
+
 the frozen rule with one thing changed at a time (post hoc; the frozen verdict stands in score.txt)
   a. as frozen: passed 0, failed 2, abstained 2 -> FAILED  [F abstains, J fail, S abstains, U fail]
   b. as frozen, but a family with no stratum able to differ abstains: passed 0, failed 1, abstained 3 -> INCONCLUSIVE  [F abstains, J fail, S abstains, U abstains]
@@ -191,6 +234,11 @@ the frozen rule with one thing changed at a time (post hoc; the frozen verdict s
   f. nothing added; the gate (10, 10, 5 excursions) counts only strata able to differ: threshold not defined: A has no exception, so its ratio is infinite
   g. as frozen, but the gate counts only strata able to differ: passed 0, failed 0, abstained 4 -> INCONCLUSIVE  [F abstains, J abstains, S abstains, U abstains]
   h. size-weighted constant: passed 0, failed 2, abstained 2 -> FAILED  [F abstains, J fail, S abstains, U fail]
+  i. as frozen, but every resample with no stratum able to differ counts as OR 1: passed 0, failed 2, abstained 2 -> FAILED  [F abstains, J fail, S abstains, U fail]
+  j. as frozen, but every resample with no stratum able to differ is left out; a family with none left abstains: passed 1, failed 0, abstained 3 -> INCONCLUSIVE  [F abstains, J pass, S abstains, U abstains]
+  k. b and i together: passed 0, failed 1, abstained 3 -> INCONCLUSIVE  [F abstains, J fail, S abstains, U abstains]
+  l. 0.5 added, but only strata able to differ enter the ratio; the gate as frozen: passed 1, failed 0, abstained 3 -> INCONCLUSIVE  [F abstains, J pass, S abstains, U abstains]
+  m. l, and the gate counts only strata able to differ: passed 0, failed 0, abstained 4 -> INCONCLUSIVE  [F abstains, J abstains, S abstains, U abstains]
 
 
 # WITH sw114a IN J
@@ -230,6 +278,13 @@ exact p = one-sided, share of deals with at least as many such calls going down 
   U: observed OR 25.95; shuffled OR median 0.82, 2.5-97.5% 0.82 to 5.17, different values 5; point 0.5%; rule 0.5%; exact p 7.3e-07
   passes among F, J, S, U in one shuffle: 0: 0.0%, 1: 98.2%, 2: 1.8%, 3: 0.0%, 4: 0.0%
 
+where the 2.5% bounds come from (+0.5, the frozen resamples): a resample with no stratum able to differ is either undefined, so dropped, or scored by the 0.5 alone
+  A: bound 4.67; resamples with no stratum able to differ 1 of 2000, of these undefined 0; of the 50 resamples at or below the bound 1 have none; bound if all such are left out 4.68, if they count as OR 1 4.67
+  F: bound 3.00; resamples with no stratum able to differ 2000 of 2000, of these undefined 205; of the 49 resamples at or below the bound 49 have none; bound if all such are left out none, if they count as OR 1 1.00
+  J: bound 0.52; resamples with no stratum able to differ 767 of 2000, of these undefined 10; of the 50 resamples at or below the bound 50 have none; bound if all such are left out 2.28, if they count as OR 1 1.00
+  S: bound 10.08; resamples with no stratum able to differ 380 of 2000, of these undefined 116; of the 48 resamples at or below the bound 29 have none; bound if all such are left out 15.00, if they count as OR 1 1.00
+  U: bound 1.77; resamples with no stratum able to differ 240 of 2000, of these undefined 18; of the 53 resamples at or below the bound 53 have none; bound if all such are left out 10.65, if they count as OR 1 1.00
+
 the frozen rule with one thing changed at a time (post hoc; the frozen verdict stands in score.txt)
   a. as frozen: passed 3, failed 1, abstained 0 -> HELD ACROSS FAMILIES (exploratory)  [F pass, J fail, S pass, U pass]
   b. as frozen, but a family with no stratum able to differ abstains: passed 2, failed 1, abstained 1 -> INCONCLUSIVE  [F abstains, J fail, S pass, U pass]
@@ -239,6 +294,11 @@ the frozen rule with one thing changed at a time (post hoc; the frozen verdict s
   f. nothing added; the gate (10, 10, 5 excursions) counts only strata able to differ: passed 1, failed 0, abstained 3 -> INCONCLUSIVE  [F abstains, J abstains, S pass, U abstains]
   g. as frozen, but the gate counts only strata able to differ: passed 1, failed 0, abstained 3 -> INCONCLUSIVE  [F abstains, J abstains, S pass, U abstains]
   h. size-weighted constant: passed 0, failed 4, abstained 0 -> FAILED  [F fail, J fail, S fail, U fail]
+  i. as frozen, but every resample with no stratum able to differ counts as OR 1: passed 0, failed 4, abstained 0 -> FAILED  [F fail, J fail, S fail, U fail]
+  j. as frozen, but every resample with no stratum able to differ is left out; a family with none left abstains: passed 2, failed 1, abstained 1 -> INCONCLUSIVE  [F abstains, J fail, S pass, U pass]
+  k. b and i together: passed 0, failed 3, abstained 1 -> FAILED  [F abstains, J fail, S fail, U fail]
+  l. 0.5 added, but only strata able to differ enter the ratio; the gate as frozen: passed 3, failed 0, abstained 1 -> HELD ACROSS FAMILIES (exploratory)  [F abstains, J pass, S pass, U pass]
+  m. l, and the gate counts only strata able to differ: passed 1, failed 0, abstained 3 -> INCONCLUSIVE  [F abstains, J abstains, S pass, U abstains]
 
 
 # WHAT T-1947 HAD ALREADY PRINTED: its fast-opening.txt, share going down of fast and of slower calls by whale, beside the counts here
