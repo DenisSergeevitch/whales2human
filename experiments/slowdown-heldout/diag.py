@@ -10,6 +10,11 @@
 4. End rate by slowdown flag and click number in S782M by place.
 None of these changes the frozen verdict.
 
+Correction, 26 December 2026: the value printed as "S alone" breaks ties by
+click number, so it is not S alone. With ties averaged S alone gives 0.502
+(S28V) and 0.668 (S782M); see posthoc_split.py. The code and its output are
+left as they were run.
+
 Usage: python3 -I experiments/slowdown-heldout/diag.py DATA_DIR
 """
 import sys

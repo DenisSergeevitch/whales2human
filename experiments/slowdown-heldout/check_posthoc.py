@@ -65,6 +65,8 @@ def summarise(lr, lw, groups):
 
 def main():
     d = sys.argv[1]
+    for rel, h in C.DIGESTS.items():  # added 26 December 2026, output unchanged
+        assert C.digest(os.path.join(d, rel)) == h, rel
     with open(os.path.join(d, "pacific_coda_data.csv"), newline="") as f:
         dev = C.codas_from_records(csv.DictReader(f), "nclicks")
     sheet = pd.read_excel(os.path.join(d, "S28V/rsos211737_si_002.xlsx"), sheet_name="FULL")
