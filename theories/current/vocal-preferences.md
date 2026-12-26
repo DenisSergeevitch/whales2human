@@ -35,6 +35,8 @@ For a given caller we compared its daily type mix on three dates. Two dates shar
 
 **The contrast was unstable.** Median lags were 1,098.5 and 717 days. Requiring both comparison dates in the same year changed +.061 to −.012 (24 triples, six animals). Requiring three codas per other caller gave −.021. Requiring equal list size gave +.079. Matching size and year left only two animals in F. Without lag matching the estimate was −.079. Dropping 5722 only as a target gave +.033, rebuilding all lists without 5722 gave −.012. Drawing three focal codas per day 2,000 times gave a central 95% range of −.020 to +.172. This describes thinning the same data. The list records who was identified vocalizing that day. Sampling effort, activity, distance and attribution all affect it. We have no contemporaneous attendance or hearing observations.
 
+**Can both rosters be held fixed across years?** A [crossed support audit](../../experiments/recheck-returning-caller-company/README.md) ([#3051](https://github.com/DenisSergeevitch/whales2human/pull/3051)) found 0 of 26 comparisons with both same-size rosters recorded in both years for the same focal caller. Three supplied three of the four required profiles. The within-roster and crossed comparisons remained unscored.
+
 ## Is a five-click rhythm distinctive across changes of speed?
 
 For each anchor, both alternatives came from the same other date and unit, one from the same whale and one from a peer. Both were longer or both shorter than the anchor. The longer-to-shorter ratio was at least 1.05 against the anchor and at most 1.02 between the two alternatives. We measured the Euclidean distance between four gap percentages, giving social units equal final weight. Smaller is closer. Anchors are reused.
