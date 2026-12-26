@@ -1,0 +1,8 @@
+whale, circles placed/all, dives, moments, marked moments, dives with a mark, cases (no outcome shown)
+  sw05_196a: 163/165, 34, 476, 19, 6, 5; clock shift 10 s, curve-table 2.9 m
+  sw05_199a: 19/19, 37, 339, 0, 0, 0; clock shift -30 s, curve-table 2.8 m
+  sw05_199b: 14/14, 16, 313, 0, 0, 0; clock shift -30 s, curve-table 2.1 m
+  sw05_199c: 45/45, 15, 136, 0, 0, 0; clock shift -25 s, curve-table 3.2 m
+  sw10_147a: 119/130, 23, 245, 1, 1, 0; clock shift -20 s, curve-table 2.5 m
+  sw10_149a: 29/29, 25, 401, 1, 1, 1; clock shift -30 s, curve-table 2.7 m
+  all: 389, 150, 1910, 21, 8, 6
