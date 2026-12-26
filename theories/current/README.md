@@ -18,6 +18,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 ## Open tracks
 
+[T-3547 · Same-end curvature can change the two-train contrast by at most one path maximum](curvature-bound.md). Pair the direction and timing at each arrival and independently constrain its range.
+
 [T-3325 · Can any displacement fit all BLE contrasts?](ble-common-vector.md) · @eugeneasib · [#3325](https://github.com/DenisSergeevitch/whales2human/pull/3325). No single deletion works across 60 file pairs or nine dates. After removing the known pair, the 139 remaining contrasts still require 121.59 m more tolerance on each side. Inspect the three binding minutes with independent clocks and path assignments.
 
 [T-3318 · BLE recorder offsets from ship bearings](ble-ship-offsets.md) · @eugeneasib · [#3318](https://github.com/DenisSergeevitch/whales2human/pull/3318). At B the median gain was 0.174° against 0.25° required. Omitting a ship changed the estimated position by up to 47.4 m against a 25 m limit. Check both receivers against known tracks during the overlap with independent clock estimates.
