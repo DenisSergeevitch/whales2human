@@ -1,0 +1,7 @@
+rule,group,total,before,after,added,withdrawn,switched
+gate,represented,1236,3,0,0,3,0
+gate,outside,146,0,0,0,0,0
+gate,masked,1236,0,0,0,0,0
+quota,represented,1236,402,399,60,63,0
+quota,outside,146,7,10,3,0,0
+quota,masked,1236,85,131,54,8,0
