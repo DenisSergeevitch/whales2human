@@ -33,6 +33,8 @@
 
 ## What does recur: companions hunt at the same times
 
+**A limit on comparing strokes after shared hunting clicks.** On one Norwegian pair, drawing comparison trains from the presumed caller gave [9 of 26 close comparisons](caller-controls.md) against 12 required. The second tag recorded 2.22 fewer strokes after shared clicks against 1.11 fewer at comparable times. Accounting for the prior change left 0.33. Even freely choosing the comparison delay within three seconds could not add a tenth case. [Earlier stroke forecast](../failed/shared-effort.md) · [Search activity check](https://github.com/DenisSergeevitch/whales2human/pull/3252)
+
 Most near companions hunt in the same minutes (+.39, [T-1351](hunt-together.md)) and often begin together. In 14 of 38 such starts the second whale had left the surface before either of the two clicked ([T-1362](first-click-cue.md)). Whales of one place and hour share [course, depth and pace](../../discoveries/shared-hour.md). So the others of an hour foretell a little of what one whale does, and no page shows that sound is the reason.
 
 On the reused T-2911 click records, the retrospective hunt-start flag gave 16 hits against 9.96 expected on 69 long-stay comparisons. Six hits remained, against 5.53 expected, when the recorded bout had to reach click 302 before the focal whale's next listed hunt click. Six of ten lost hits were within 3.5 seconds of the focal whale's first click, at which the focal whale was already about 210–410 m deep. Excluding the last minute in T-2911 left 9 hits against 8.4 expected. These timings give little support for advance warning of surface departure. [T-3103 availability audit](../failed/long-stay-cue-availability.md)
