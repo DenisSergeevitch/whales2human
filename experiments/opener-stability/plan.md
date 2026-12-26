@@ -276,3 +276,16 @@ variance across possible donors using the quadratic loss identity.
 This tests whether the gap against random mismatches survives
 averaging over those mismatches. No further model selection or
 external testing. These additions are stress tests only.
+
+## 26 December 2026 · crosswalk provenance, after the analyses
+
+Since fixing the alternate reading removes every successful world,
+check its exact provenance before reporting. The parent already
+[reports](../dialogue-seven-forecast/opener-crosswalk.md) the S01
+successor linking from 1211 to 1212 across a group boundary, about
+23 seconds later. Reopen the two pinned annotation files, test mutual
+uniqueness of each of these links by deployment, count, onset and
+all gaps within 0.5, 1 and 2 ms, and inspect the immediate S01 row
+within its recording and the S19A group keys. Use decimal times.
+Do not use this to change the target definition or assign any of the
+five primary unknowns. No new outcome modeling.
