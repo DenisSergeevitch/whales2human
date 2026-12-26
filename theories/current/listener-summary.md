@@ -67,6 +67,7 @@ Of 318 pages picked by topic and title and read in full, 303 ask the question at
 - **A cue that works before it exists.** In 90 dives a companion's *next* hunt told more than the one just heard ([T-1369](../failed/companion-depth.md)). Try the event after the decision too.
 - **Strangers pass as partners** when their first hunts begin together, in 52% of made-up studies by one usual way of counting chance ([T-1930](strangers.md)).
 - **Clocks and lists.** Seconds of clock error turn signs. One click may be listed for both whales. A call that is not listed is not silence.
+- **Two plots can come from the same sound.** In the [Ionian archive](ionian.md), 1,295 of 1,316 pairs show the same visible energy wherever the peak symbols leave it clear. Use the original recordings to check which whale made each click.
 - **One date carries the result.** Leave out the largest date and the strongest whale together.
 
 ## What would settle it
