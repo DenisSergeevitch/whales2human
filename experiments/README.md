@@ -57970,6 +57970,28 @@ python3 -I experiments/tide-by-pressure/checks.py "$D/accessory.csv.zip" "$D/BEH
 
 Expect `VERDICT HELD` and `swing 25 m (95% 13 to 37), p 0.0050`, for the Gulf `plan's chance 0.0014`, and in the review `p by dealt stretches 0.0050`. The first three take up to a minute each, the last about four. Fixed seeds, no manual step. Trial on made-up whales and counts are in the guide.
 
+## T-3158 Where is north for the whales?
+
+[Page](../tools/whale-north.md). Program [ships.py](whale-minutes/ships.py), outputs [ships.csv](whale-minutes/ships.csv), [ships-chance.txt](whale-minutes/ships-chance.txt), [ships-break.txt](whale-minutes/ships-break.txt), [ships-questions.txt](whale-minutes/ships-questions.txt), [ships-jumps.txt](whale-minutes/ships-jumps.txt). For the Gulf of Maine [gulf.py](whale-minutes/gulf.py) with [gulf/north.txt](whale-minutes/gulf/north.txt), for leans [ships_lean.py](whale-minutes/ships_lean.py) with [ships-lean.txt](whale-minutes/ships-lean.txt). Without sound, with numpy and scipy:
+
+```sh
+cd experiments/whale-minutes
+python3 ships.py fit                 # some minutes. Writes ships.csv and the columns north, north_error and north_until of recorders.csv
+python3 ships.py questions           # expect ships-questions.txt
+python3 ships.py jumps               # expect ships-jumps.txt, two minutes
+python3 ships.py break 4             # expect the counts of ships-break.txt. The details behind them can differ from one computer to another
+python3 ships.py chance 4 100
+python3 test_tables.py
+python3 gulf.py north                # expect gulf/north.txt, ten minutes
+python3 ships_lean.py                # expect ships-lean.txt
+python3 ships_lean.py gulf/all       # with the next line: gulf/lean.txt
+python3 ships_lean.py gulf/ours
+python3 ships_lean.py try HAT2018-381 0 0 9.5 -1 15.3 6 9.5 179    # expect ships-lean-try.txt
+python3 ships_lean.py whales HAT2018-381 9.5 -1 15.3 6             # expect ships-lean-whales.txt
+```
+
+From the start it takes 150 daily files of ship positions, about 300 MB each, and 803 recordings: `ships.py days`, `passes`, `hear` with 16 ships for each recorder, and `keep`, see the first lines of the program.
+
 ## Overlapping killer whale calls
 
 [T-2747](../theories/failed/orca-overlap.md) · [plan and later notes](orca-overlap/plan.md) · [program](orca-overlap/overlap.py), its [trials](orca-overlap/trial.txt) and [score](orca-overlap/score.txt) · [after the score](orca-overlap/after.py), [output](orca-overlap/after.txt) · [second agent's program](orca-overlap/check.py), [output](orca-overlap/check.txt) · [encounters, shared calls and the ratio without a link](orca-overlap/units.py), [output](orca-overlap/units.txt) · [calls merged in one box](orca-overlap/boxes.py), [output](orca-overlap/boxes.txt)
