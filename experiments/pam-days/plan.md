@@ -235,3 +235,33 @@ ceiling provides no evidence for the dates, crops or identities.
 
 The additional SHA-256 pins are in [inputs.sha256](inputs.sha256).
 No hunt pace or listener outcomes will be scored.
+
+## 26 December · Replacement partitions after seeing overlap
+
+Keeping all 1,151 VAE test files fixed and isolating their days left
+624 training parents. Both classifier examples allowed a day-only
+shortcut. After these results, try a different use of the 234 adjacent
+date blocks. Every row has now been inspected or counted. These are
+candidate partitions for a future **refit**, never a new blind batch.
+
+Assign each block with current labels to one of seven folds. This gives
+five training folds, one validation fold and one test fold, close to
+the original fractions. Balance file counts within each of the ten
+source and duration combinations. Do not consult Label, amplitude, any
+archived split or output. For each cell j let N_j be total files and
+x_j the number in the block. Visit blocks by decreasing sum of
+(x_j/N_j)², earlier anchor date first on ties. Assign to the fold
+minimizing the sum over j of (x_j times n_j) / N_j², where n_j is
+that fold's count to date. This minimizes the increase in total squared
+shares. Use rational arithmetic and smallest fold index on ties. Fold
+0 through 6 each serves once as test, next cyclic fold as validation.
+Route each linked child by its parent's fold. Always exclude unlinked
+children. Report counts and both-class support by role and cell. Any
+split parent, date or block, or missing current file, invalidates this
+construction. A missing source or class limits transfer claims. No
+selection between folds, label balancing or accuracy claim.
+
+Also resolve an inconsistency in the first plan. The count criterion
+of at least ten rows retained five T-1425 dates, while three went to
+the actual score. Report the count-only comparison and the one also
+requiring status beginning with ok. Both use the same date controls.
