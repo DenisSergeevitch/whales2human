@@ -1,0 +1,60 @@
+exchange 1 n 156 counts {'links': 34, 'candidates': 160, 'masked': 4}
+min adjacent gaps in ms 156469/5000 43867/1250
+mu 0.5 free 1 budget 0 speed 11.045 K^2 666625683016/628491763053 removed (-1, -1) None
+  P 3910562/3892337 post-deletion ranks (72, 73) rows [((2101, 1), (2386, 1)), ((2100, 2), (2385, 2))]
+  Q 170468/161469 post-deletion ranks (73, 74) rows [((2100, 2), (2385, 2)), ((2101, 2), (2386, 2))]
+mu 0.5 free 1 budget 1 speed 5.362 K^2 525645032657/510824556810 removed (73, 73) ((2100, 2), (2385, 2))
+  P 766357/763034 post-deletion ranks (70, 71) rows [((2101, 0), (2386, 0)), ((2100, 1), (2385, 1))]
+  Q 685901/669465 post-deletion ranks (71, 72) rows [((2100, 1), (2385, 1)), ((2101, 1), (2386, 1))]
+K10 passes True
+mu 0.5 free 0 budget 0 speed 20.337 K^2 29059339024/26072237961 removed (-1, -1) None
+  P 3910562/3892337 post-deletion ranks (72, 73) rows [((2101, 1), (2386, 1)), ((2100, 2), (2385, 2))]
+  Q 170468/161469 post-deletion ranks (73, 74) rows [((2100, 2), (2385, 2)), ((2101, 2), (2386, 2))]
+mu 0.5 free 0 budget 1 speed 9.095 K^2 470460181801/448183386225 removed (73, 73) ((2100, 2), (2385, 2))
+  P 766357/763034 post-deletion ranks (70, 71) rows [((2101, 0), (2386, 0)), ((2100, 1), (2385, 1))]
+  Q 685901/669465 post-deletion ranks (71, 72) rows [((2100, 1), (2385, 1)), ((2101, 1), (2386, 1))]
+K10 passes True
+mu 1.0 free 1 budget 0 speed 0.078 K^2 21835391656/21826352337 removed (-1, -1) None
+  P 690469/690467 post-deletion ranks (70, 135) rows [((2101, 0), (2386, 0)), ((2114, 0), (2399, 0))]
+  Q 31624/31611 post-deletion ranks (0, 5) rows [((2084, 0), (2369, 0)), ((2085, 0), (2370, 0))]
+mu 1.0 free 1 budget 1 speed 0.019 K^2 5915832166/5915230789 removed (5, 5) ((2085, 0), (2370, 0))
+  P 690469/690467 post-deletion ranks (69, 134) rows [((2101, 0), (2386, 0)), ((2114, 0), (2399, 0))]
+  Q 111382/111371 post-deletion ranks (0, 69) rows [((2084, 0), (2369, 0)), ((2101, 0), (2386, 0))]
+K10 passes True
+mu 1.0 free 0 budget 0 speed 0.154 K^2 1000077376/999255321 removed (-1, -1) None
+  P 690469/690467 post-deletion ranks (70, 135) rows [((2101, 0), (2386, 0)), ((2114, 0), (2399, 0))]
+  Q 31624/31611 post-deletion ranks (0, 5) rows [((2084, 0), (2369, 0)), ((2085, 0), (2370, 0))]
+mu 1.0 free 0 budget 1 speed 0.037 K^2 12405949924/12403499641 removed (5, 5) ((2085, 0), (2370, 0))
+  P 690469/690467 post-deletion ranks (69, 134) rows [((2101, 0), (2386, 0)), ((2114, 0), (2399, 0))]
+  Q 111382/111371 post-deletion ranks (0, 69) rows [((2084, 0), (2369, 0)), ((2101, 0), (2386, 0))]
+K10 passes True
+exchange 2 n 226 counts {'links': 42, 'candidates': 242, 'masked': 12, 'ambiguous': 4}
+min adjacent gaps in ms 118587/10000 99539/10000
+mu 0.5 free 1 budget 0 speed 36.173 K^2 75224903760/62023941983 removed (-1, -1) None
+  P 349065/324449 post-deletion ranks (122, 123) rows [((2180, 4), (2467, 4)), ((2181, 3), (2468, 3))]
+  Q 215504/191167 post-deletion ranks (117, 118) rows [((2181, 0), (2468, 0)), ((2180, 2), (2467, 2))]
+mu 0.5 free 1 budget 1 speed 20.591 K^2 124122278025/111212357077 removed (117, 117) ((2181, 0), (2468, 0))
+  P 349065/324449 post-deletion ranks (121, 122) rows [((2180, 4), (2467, 4)), ((2181, 3), (2468, 3))]
+  Q 355585/342773 post-deletion ranks (118, 119) rows [((2181, 1), (2468, 1)), ((2180, 3), (2467, 3))]
+K10 passes False
+mu 0.5 free 0 budget 0 speed 44.924 K^2 46441974016/36544821889 removed (-1, -1) None
+  P 349065/324449 post-deletion ranks (122, 123) rows [((2180, 4), (2467, 4)), ((2181, 3), (2468, 3))]
+  Q 215504/191167 post-deletion ranks (117, 118) rows [((2181, 0), (2468, 0)), ((2180, 2), (2467, 2))]
+mu 0.5 free 0 budget 1 speed 27.421 K^2 121846374225/105267153601 removed (117, 117) ((2181, 0), (2468, 0))
+  P 349065/324449 post-deletion ranks (121, 122) rows [((2180, 4), (2467, 4)), ((2181, 3), (2468, 3))]
+  Q 355585/342773 post-deletion ranks (118, 119) rows [((2181, 1), (2468, 1)), ((2180, 3), (2467, 3))]
+K10 passes False
+mu 1.0 free 1 budget 0 speed 6.569 K^2 69679213760/67280101983 removed (-1, -1) None
+  P 339065/334449 post-deletion ranks (122, 123) rows [((2180, 4), (2467, 4)), ((2181, 3), (2468, 3))]
+  Q 205504/201167 post-deletion ranks (117, 118) rows [((2181, 0), (2468, 0)), ((2180, 2), (2467, 2))]
+mu 1.0 free 1 budget 1 speed 4.080 K^2 118871103025/116312332077 removed (117, 117) ((2181, 0), (2468, 0))
+  P 339065/334449 post-deletion ranks (121, 122) rows [((2180, 4), (2467, 4)), ((2181, 3), (2468, 3))]
+  Q 350585/347773 post-deletion ranks (118, 119) rows [((2181, 1), (2468, 1)), ((2180, 3), (2467, 3))]
+K10 passes True
+mu 1.0 free 0 budget 0 speed 7.999 K^2 42231894016/40468161889 removed (-1, -1) None
+  P 339065/334449 post-deletion ranks (122, 123) rows [((2180, 4), (2467, 4)), ((2181, 3), (2468, 3))]
+  Q 205504/201167 post-deletion ranks (117, 118) rows [((2181, 0), (2468, 0)), ((2180, 2), (2467, 2))]
+mu 1.0 free 0 budget 1 speed 5.140 K^2 114965074225/111856133601 removed (117, 117) ((2181, 0), (2468, 0))
+  P 339065/334449 post-deletion ranks (121, 122) rows [((2180, 4), (2467, 4)), ((2181, 3), (2468, 3))]
+  Q 350585/347773 post-deletion ranks (118, 119) rows [((2181, 1), (2468, 1)), ((2180, 3), (2467, 3))]
+K10 passes True

@@ -4278,6 +4278,8 @@ Expected: 23,429 typed 3–10-click calls and 672 untyped 11–29-click calls, i
 
 [T-1512 · When silence in a tag table means silence](covered/README.md)
 
+[T-3437 · Speed limits with free matching](clock-free-ray/README.md) · [Result](../theories/current/clock-free-ray.md). At ±0.5 ms the two speed floors are 5.362 and 20.591 m/s. At ±1 ms both admit 10 m/s even without omissions.
+
 [T-1621 · Rest in step](asleep/README.md)
 
 [T-1685 · Contrast or style between the calls of one clan](contrast/README.md)

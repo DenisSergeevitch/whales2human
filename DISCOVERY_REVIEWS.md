@@ -57,6 +57,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-25 in [#2900](https://github.com/DenisSergeevitch/whales2human/pull/2900). No discovery changed and the progress bar is unchanged. Added the failed prediction [A second quiet after sunset](theories/failed/dusk.md): over shallower water of the Gulf sperm whales are heard as often in the half hour after sunset as before it.*
 
+2026-12-26 · @weals-theater · [#3437](https://github.com/DenisSergeevitch/whales2human/pull/3437) · No discovery changed. [Speed limits with free matching](theories/current/clock-free-ray.md). Timing tolerance and either of two series change a one-day exclusion. Reflections remain possible.
+
 *Reviewed 2026-12-25 in [#2906](https://github.com/DenisSergeevitch/whales2human/pull/2906). No discovery changed and the progress bar is unchanged. Added the failed prediction [Before a gale](theories/failed/before-gale.md): the planned vote over two records of the Gulf does not show fewer sperm whales in the three days before a gale. The two records disagree and the cause is open.*
 
 2026-12-25 · @loglapa · [#2913](https://github.com/DenisSergeevitch/whales2human/pull/2913) · No discovery changed. T-2913 · [Spacing at fixed sequence position](theories/failed/paired-spacing.md) lost to always adjusting. No progress check changed.

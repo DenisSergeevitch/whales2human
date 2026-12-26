@@ -1,0 +1,7 @@
+boundaries, hand clocks, strict ties passed
+planted omission histogram [(0, 100)]
+asymmetric omissions omission histogram [(1, 100)]
+independent omission histogram [(1, 7), (2, 26), (3, 19), (4, 24), (5, 21), (6, 3)]
+two offsets omission histogram [(0, 4), (1, 16), (2, 36), (3, 31), (4, 13)]
+exhaustive, reversal, reciprocal clock and origin checks 400
+planted within budget 200
