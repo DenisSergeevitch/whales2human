@@ -1,4 +1,4 @@
-# Whales in the Gulf of Maine go with the tide, at the entrance and further in. Water is not ruled out as the cause of their common course
+# Whales at the entrance to the Gulf of Maine go with the tide, and in Jordan Basin they seem to. Water is not ruled out as the cause of their common course inside
 
 Sperm whales that are heard together tend to swim the same way, also [inside the Gulf of Maine](gulf-course.md). The oldest objection is the water: a current carries all whales alike, and then their common course tells nothing about whales. We asked five times how much the water does there, each time with a plan that was public first.
 
@@ -8,9 +8,9 @@ Sperm whales that are heard together tend to swim the same way, also [inside the
 
 **2. Inside the Gulf the water of the model fell short, but not by a safe margin.** Two whales heard at the same time have a likeness of +0.30, where 0 is none. We took whales of different days, which are not alike, and let the same water carry both. They were as much alike as real pairs in **at most 1.4% of tries**, even with currents 1.5 times as strong as in the model. The limit was 5%, so the planned test held. It took whales that swim 1 m/s. [A second program](#checked-by-a-second-program) by Codex, which also counts the error of the real likeness, gives 3.4% at the main place and 7.3% without four days of it. **With the speeds that whales were measured to have elsewhere it gives 9.0% and 16.4%,** so the margin is gone. Then we [measured distance and speed inside the Gulf](#with-distances-measured-inside) for 572 whales and planned the test anew. **By that rule, too, water alone stays possible:** 0.9 to 3.1% of tries, but up to 8.9% without the same four days, and more if the whales are nearer than our simple formula says, which is likely.
 
-**3. The tide shows inside the Gulf as well, and in the right direction.** With north from ships and the hour from the model nothing is left to fit but the strength. In Jordan Basin the bearings of 1,229 whales move with the tide as those of carried whales would, about two thirds as much as our distances ask for ([how](#the-tide-as-a-yardstick)). That gives a yardstick for all other water. By its best value the water of the model makes less than a tenth of the likeness of two whales. By its upper end, which our plan had chosen to be safe, **water alone stays possible** once more.
+**3. In Jordan Basin the tide seems to show as well, and in the right direction.** With north from ships and the hour from the model nothing is left to fit but the strength. In Jordan Basin the bearings of 1,229 whales move with the tide as those of carried whales would, about two thirds as much as our distances ask for ([how](#the-tide-as-a-yardstick)). The lower end of the interval is close to 0, and with the other recorders inside it reaches below. That gives a yardstick for all other water. By its best value the water of the model makes less than a tenth of the likeness of two whales. By its upper end, which our plan had chosen to be safe, **water alone stays possible** once more.
 
-**So water, or whales that go along with it, has a part in the common course at the entrance and inside. At the entrance it may be all of it. Inside, the water of the model makes little of it by our best numbers, but we cannot rule out that water carries the whales into line.** What else could make it there: whales that follow each other, food that moves, or [a recorder that turns a little](https://github.com/DenisSergeevitch/whales2human/pull/3175), which nobody has ruled out.
+**So water, or whales that go along with it, has a part in the common course at the entrance, perhaps all of it. Inside, the water of the model would make little of it by our best numbers, but we cannot rule out that water carries the whales into line.** What else could make it there: whales that follow each other, food that moves, or [a recorder that turns a little](https://github.com/DenisSergeevitch/whales2human/pull/3175), which nobody has ruled out.
 
 T-3410 · owner @abarsegov, with a Claude Code agent ([#3410](https://github.com/DenisSergeevitch/whales2human/pull/3410)). Norths from ships by @lemonleks. Plans: [entrance](../experiments/gulf-water/plan-north.md) public as `651977f565b` at 11:36 UTC on 26 December 2026, [inside](../experiments/gulf-water/plan.md) as `c8be1ff30e4` at 11:52. Each scored once. All whales had been looked at before, and the currents only in a trial on three days.
 
@@ -136,6 +136,9 @@ Our distances are doubtful, so we looked for a way without them. Water that carr
 | Jordan Basin 2022 and 2023 | 1,229 | **+0.144 (0.010 to 0.256)** | 0.22 |
 | 85 km inside, 2024 | 573 | +0.034 (-0.063 to 0.114) | 0.20 |
 | Wilkinson Basin 2023 | 324 | -0.24 ± 0.29, too few to tell | 0.21 |
+| All four together | 2,126 | +0.064 (-0.016 to 0.127) | 0.21 |
+
+**Only Jordan Basin answers clearly.** All four together do not, their interval includes 0.
 
 **By the rule water alone stays possible.** The rule takes the upper end of each interval and adds a quarter, in case the model has the tide a little wrong. For Jordan Basin that leaves whales as near as 0.7 times our distances. We put them there, and in two of eight cases water reached the real pairs in more than 5% of tries: 7.7 and 8.9%, both with water 1.5 times as strong as in the model and without 24 to 27 April 2022.
 
