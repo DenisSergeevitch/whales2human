@@ -1,0 +1,6 @@
+Blake Escarpment, the whole of it (known before):
+   plain                                        +0.35 (+0.20 to +0.51), widened x1.13 (+0.18 to +0.53); 1833 whales, 10418 pairs, 63 station-days
+   against the place                            +0.33 (+0.19 to +0.48), widened x1.13 (+0.17 to +0.50); 1833 whales, 10418 pairs, 63 station-days
+line: plain +0.17, against the place +0.16; factors 1.43, 1.46
+as at Blake Escarpment: HELD 69, CONTRADICTED 10, UNDECIDED 221 of 300
+depths dealt anew, nothing to find: HELD 19, CONTRADICTED 152, UNDECIDED 129 of 300
