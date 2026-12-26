@@ -1,0 +1,313 @@
+date,start_s,held,status,slots_per_label
+2023-11-30,0,A,fewer than two early labels,0
+2023-11-30,0,C,fewer than two early labels,0
+2023-11-30,0,D,fewer than two early labels,0
+2023-11-30,40,A,fewer than two early labels,0
+2023-11-30,40,C,fewer than two early labels,0
+2023-11-30,40,D,fewer than two early labels,0
+2023-11-30,80,A,fewer than two early labels,0
+2023-11-30,80,C,fewer than two early labels,0
+2023-11-30,80,D,fewer than two early labels,0
+2023-11-30,120,A,fewer than two early labels,0
+2023-11-30,120,C,fewer than two early labels,0
+2023-11-30,120,D,fewer than two early labels,0
+2023-11-30,160,A,fewer than two early labels,0
+2023-11-30,160,C,fewer than two early labels,0
+2023-11-30,160,D,fewer than two early labels,0
+2023-11-30,200,A,no pair with two prior offsets,0
+2023-11-30,200,C,held calibration unavailable,0
+2023-11-30,200,D,no pair with two prior offsets,0
+2023-12-01,0,A,no pair with two prior offsets,0
+2023-12-01,0,D,no pair with two prior offsets,0
+2023-12-01,40,A,fewer than two early labels,0
+2023-12-01,40,D,fewer than two early labels,0
+2023-12-01,80,A,no pair with two prior offsets,0
+2023-12-01,80,D,no pair with two prior offsets,0
+2023-12-01,120,A,no pair with two prior offsets,0
+2023-12-01,120,D,no pair with two prior offsets,0
+2023-12-01,160,A,no pair with two prior offsets,0
+2023-12-01,160,D,no pair with two prior offsets,0
+2023-12-01,200,A,no pair with two prior offsets,0
+2023-12-01,200,D,no pair with two prior offsets,0
+2023-12-03,0,D,no pair with two prior offsets,0
+2023-12-03,40,D,no pair with two prior offsets,0
+2023-12-03,80,D,fewer than two early labels,0
+2023-12-03,120,D,fewer than two early labels,0
+2023-12-03,160,D,fewer than two early labels,0
+2023-12-03,200,D,fewer than two early labels,0
+2023-12-07,0,A,fewer than two early labels,0
+2023-12-07,0,C,fewer than two early labels,0
+2023-12-07,0,D,fewer than two early labels,0
+2023-12-07,40,A,fewer than two early labels,0
+2023-12-07,40,C,fewer than two early labels,0
+2023-12-07,40,D,fewer than two early labels,0
+2023-12-07,80,A,fewer than two early labels,0
+2023-12-07,80,C,fewer than two early labels,0
+2023-12-07,80,D,fewer than two early labels,0
+2023-12-07,120,A,fewer than two early labels,0
+2023-12-07,120,C,fewer than two early labels,0
+2023-12-07,120,D,fewer than two early labels,0
+2023-12-07,160,A,fewer than two early labels,0
+2023-12-07,160,C,fewer than two early labels,0
+2023-12-07,160,D,fewer than two early labels,0
+2023-12-07,200,A,fewer than two early labels,0
+2023-12-07,200,C,fewer than two early labels,0
+2023-12-07,200,D,fewer than two early labels,0
+2023-12-11,0,A,fewer than two early labels,0
+2023-12-11,0,C,fewer than two early labels,0
+2023-12-11,0,D,fewer than two early labels,0
+2023-12-11,40,A,insufficient late clicks,0
+2023-12-11,40,C,insufficient late clicks,0
+2023-12-11,40,D,insufficient late clicks,0
+2023-12-11,80,A,fewer than two early labels,0
+2023-12-11,80,C,fewer than two early labels,0
+2023-12-11,80,D,fewer than two early labels,0
+2023-12-11,120,A,fewer than two early labels,0
+2023-12-11,120,C,fewer than two early labels,0
+2023-12-11,120,D,fewer than two early labels,0
+2023-12-11,160,A,fewer than two early labels,0
+2023-12-11,160,C,fewer than two early labels,0
+2023-12-11,160,D,fewer than two early labels,0
+2023-12-11,200,A,fewer than two early labels,0
+2023-12-11,200,C,fewer than two early labels,0
+2023-12-11,200,D,fewer than two early labels,0
+2023-12-14,0,A,fewer than two early labels,0
+2023-12-14,0,C,fewer than two early labels,0
+2023-12-14,40,A,fewer than two early labels,0
+2023-12-14,40,C,fewer than two early labels,0
+2023-12-14,80,A,fewer than two early labels,0
+2023-12-14,80,C,fewer than two early labels,0
+2023-12-14,120,A,fewer than two early labels,0
+2023-12-14,120,C,fewer than two early labels,0
+2023-12-14,160,A,fewer than two early labels,0
+2023-12-14,160,C,fewer than two early labels,0
+2023-12-14,200,A,fewer than two early labels,0
+2023-12-14,200,C,fewer than two early labels,0
+2023-12-18,0,A,no pair with two prior offsets,0
+2023-12-18,0,C,no pair with two prior offsets,0
+2023-12-18,0,D,no pair with two prior offsets,0
+2023-12-18,40,A,fewer than two early labels,0
+2023-12-18,40,C,fewer than two early labels,0
+2023-12-18,40,D,fewer than two early labels,0
+2023-12-18,80,A,fewer than two early labels,0
+2023-12-18,80,C,fewer than two early labels,0
+2023-12-18,80,D,fewer than two early labels,0
+2023-12-18,120,A,no pair with two prior offsets,0
+2023-12-18,120,C,no pair with two prior offsets,0
+2023-12-18,120,D,held calibration unavailable,0
+2023-12-18,160,A,held calibration unavailable,0
+2023-12-18,160,C,no pair with two prior offsets,0
+2023-12-18,160,D,no pair with two prior offsets,0
+2023-12-18,200,A,fewer than two early labels,0
+2023-12-18,200,C,fewer than two early labels,0
+2023-12-18,200,D,fewer than two early labels,0
+2023-12-19,0,A,insufficient late clicks,0
+2023-12-19,0,C,insufficient late clicks,0
+2023-12-19,0,D,insufficient late clicks,0
+2023-12-19,40,A,no pair with two prior offsets,0
+2023-12-19,40,C,no pair with two prior offsets,0
+2023-12-19,40,D,no pair with two prior offsets,0
+2023-12-19,80,A,insufficient late clicks,0
+2023-12-19,80,C,insufficient late clicks,0
+2023-12-19,80,D,insufficient late clicks,0
+2023-12-19,120,A,insufficient late clicks,0
+2023-12-19,120,C,insufficient late clicks,0
+2023-12-19,120,D,insufficient late clicks,0
+2023-12-19,160,A,eligible,11
+2023-12-19,160,C,eligible,11
+2023-12-19,160,D,eligible,11
+2023-12-19,200,A,no pair with two prior offsets,0
+2023-12-19,200,C,held calibration unavailable,0
+2023-12-19,200,D,no pair with two prior offsets,0
+2023-12-22,0,C,fewer than two early labels,0
+2023-12-22,0,D,fewer than two early labels,0
+2023-12-22,40,C,fewer than two early labels,0
+2023-12-22,40,D,fewer than two early labels,0
+2023-12-22,80,C,fewer than two early labels,0
+2023-12-22,80,D,fewer than two early labels,0
+2023-12-22,120,C,fewer than two early labels,0
+2023-12-22,120,D,fewer than two early labels,0
+2023-12-22,160,C,fewer than two early labels,0
+2023-12-22,160,D,fewer than two early labels,0
+2023-12-22,200,C,fewer than two early labels,0
+2023-12-22,200,D,fewer than two early labels,0
+2023-12-24,0,A,fewer than two early labels,0
+2023-12-24,0,C,fewer than two early labels,0
+2023-12-24,0,D,fewer than two early labels,0
+2023-12-24,40,A,fewer than two early labels,0
+2023-12-24,40,C,fewer than two early labels,0
+2023-12-24,40,D,fewer than two early labels,0
+2023-12-24,80,A,fewer than two early labels,0
+2023-12-24,80,C,fewer than two early labels,0
+2023-12-24,80,D,fewer than two early labels,0
+2023-12-24,120,A,no pair with two prior offsets,0
+2023-12-24,120,C,no pair with two prior offsets,0
+2023-12-24,120,D,no pair with two prior offsets,0
+2023-12-24,160,A,held calibration unavailable,0
+2023-12-24,160,C,no pair with two prior offsets,0
+2023-12-24,160,D,no pair with two prior offsets,0
+2023-12-24,200,A,fewer than two early labels,0
+2023-12-24,200,C,fewer than two early labels,0
+2023-12-24,200,D,fewer than two early labels,0
+2023-12-28,0,A,fewer than two early labels,0
+2023-12-28,0,C,fewer than two early labels,0
+2023-12-28,0,D,fewer than two early labels,0
+2023-12-28,40,A,fewer than two early labels,0
+2023-12-28,40,C,fewer than two early labels,0
+2023-12-28,40,D,fewer than two early labels,0
+2023-12-28,80,A,fewer than two early labels,0
+2023-12-28,80,C,fewer than two early labels,0
+2023-12-28,80,D,fewer than two early labels,0
+2023-12-28,120,A,fewer than two early labels,0
+2023-12-28,120,C,fewer than two early labels,0
+2023-12-28,120,D,fewer than two early labels,0
+2023-12-28,160,A,fewer than two early labels,0
+2023-12-28,160,C,fewer than two early labels,0
+2023-12-28,160,D,fewer than two early labels,0
+2023-12-28,200,A,fewer than two early labels,0
+2023-12-28,200,C,fewer than two early labels,0
+2023-12-28,200,D,fewer than two early labels,0
+2023-12-29,0,A,insufficient late clicks,0
+2023-12-29,0,C,insufficient late clicks,0
+2023-12-29,0,D,insufficient late clicks,0
+2023-12-29,40,A,insufficient late clicks,0
+2023-12-29,40,C,insufficient late clicks,0
+2023-12-29,40,D,insufficient late clicks,0
+2023-12-29,80,A,insufficient late clicks,0
+2023-12-29,80,C,insufficient late clicks,0
+2023-12-29,80,D,insufficient late clicks,0
+2023-12-29,120,A,insufficient late clicks,0
+2023-12-29,120,C,insufficient late clicks,0
+2023-12-29,120,D,insufficient late clicks,0
+2023-12-29,160,A,insufficient late clicks,0
+2023-12-29,160,C,insufficient late clicks,0
+2023-12-29,160,D,insufficient late clicks,0
+2023-12-29,200,A,insufficient late clicks,0
+2023-12-29,200,C,insufficient late clicks,0
+2023-12-29,200,D,eligible,9
+2024-01-01,0,A,fewer than two early labels,0
+2024-01-01,0,C,fewer than two early labels,0
+2024-01-01,0,D,fewer than two early labels,0
+2024-01-01,40,A,no pair with two prior offsets,0
+2024-01-01,40,C,no pair with two prior offsets,0
+2024-01-01,40,D,no pair with two prior offsets,0
+2024-01-01,80,A,fewer than two early labels,0
+2024-01-01,80,C,fewer than two early labels,0
+2024-01-01,80,D,fewer than two early labels,0
+2024-01-01,120,A,insufficient late clicks,0
+2024-01-01,120,C,insufficient late clicks,0
+2024-01-01,120,D,insufficient late clicks,0
+2024-01-01,160,A,no pair with two prior offsets,0
+2024-01-01,160,C,no pair with two prior offsets,0
+2024-01-01,160,D,no pair with two prior offsets,0
+2024-01-01,200,A,insufficient late clicks,0
+2024-01-01,200,C,insufficient late clicks,0
+2024-01-01,200,D,insufficient late clicks,0
+2024-01-02,0,A,fewer than two early labels,0
+2024-01-02,0,C,fewer than two early labels,0
+2024-01-02,0,D,fewer than two early labels,0
+2024-01-02,40,A,fewer than two early labels,0
+2024-01-02,40,C,fewer than two early labels,0
+2024-01-02,40,D,fewer than two early labels,0
+2024-01-02,80,A,fewer than two early labels,0
+2024-01-02,80,C,fewer than two early labels,0
+2024-01-02,80,D,fewer than two early labels,0
+2024-01-02,120,A,fewer than two early labels,0
+2024-01-02,120,C,fewer than two early labels,0
+2024-01-02,120,D,fewer than two early labels,0
+2024-01-02,160,A,fewer than two early labels,0
+2024-01-02,160,C,fewer than two early labels,0
+2024-01-02,160,D,fewer than two early labels,0
+2024-01-02,200,A,no pair with two prior offsets,0
+2024-01-02,200,C,no pair with two prior offsets,0
+2024-01-02,200,D,no pair with two prior offsets,0
+2024-01-04,0,A,fewer than two early labels,0
+2024-01-04,0,C,fewer than two early labels,0
+2024-01-04,0,D,fewer than two early labels,0
+2024-01-04,40,A,fewer than two early labels,0
+2024-01-04,40,C,fewer than two early labels,0
+2024-01-04,40,D,fewer than two early labels,0
+2024-01-04,80,A,fewer than two early labels,0
+2024-01-04,80,C,fewer than two early labels,0
+2024-01-04,80,D,fewer than two early labels,0
+2024-01-04,120,A,fewer than two early labels,0
+2024-01-04,120,C,fewer than two early labels,0
+2024-01-04,120,D,fewer than two early labels,0
+2024-01-04,160,A,fewer than two early labels,0
+2024-01-04,160,C,fewer than two early labels,0
+2024-01-04,160,D,fewer than two early labels,0
+2024-01-04,200,A,fewer than two early labels,0
+2024-01-04,200,C,fewer than two early labels,0
+2024-01-04,200,D,fewer than two early labels,0
+2024-01-05,0,A,fewer than two early labels,0
+2024-01-05,0,C,fewer than two early labels,0
+2024-01-05,0,D,fewer than two early labels,0
+2024-01-05,40,A,fewer than two early labels,0
+2024-01-05,40,C,fewer than two early labels,0
+2024-01-05,40,D,fewer than two early labels,0
+2024-01-05,80,A,fewer than two early labels,0
+2024-01-05,80,C,fewer than two early labels,0
+2024-01-05,80,D,fewer than two early labels,0
+2024-01-05,120,A,fewer than two early labels,0
+2024-01-05,120,C,fewer than two early labels,0
+2024-01-05,120,D,fewer than two early labels,0
+2024-01-05,160,A,fewer than two early labels,0
+2024-01-05,160,C,fewer than two early labels,0
+2024-01-05,160,D,fewer than two early labels,0
+2024-01-05,200,A,fewer than two early labels,0
+2024-01-05,200,C,fewer than two early labels,0
+2024-01-05,200,D,fewer than two early labels,0
+2024-01-08,0,A,fewer than two early labels,0
+2024-01-08,0,C,fewer than two early labels,0
+2024-01-08,0,D,fewer than two early labels,0
+2024-01-08,40,A,fewer than two early labels,0
+2024-01-08,40,C,fewer than two early labels,0
+2024-01-08,40,D,fewer than two early labels,0
+2024-01-08,80,A,fewer than two early labels,0
+2024-01-08,80,C,fewer than two early labels,0
+2024-01-08,80,D,fewer than two early labels,0
+2024-01-08,120,A,fewer than two early labels,0
+2024-01-08,120,C,fewer than two early labels,0
+2024-01-08,120,D,fewer than two early labels,0
+2024-01-08,160,A,fewer than two early labels,0
+2024-01-08,160,C,fewer than two early labels,0
+2024-01-08,160,D,fewer than two early labels,0
+2024-01-08,200,A,fewer than two early labels,0
+2024-01-08,200,C,fewer than two early labels,0
+2024-01-08,200,D,fewer than two early labels,0
+2024-01-11,0,A,no pair with two prior offsets,0
+2024-01-11,0,C,no pair with two prior offsets,0
+2024-01-11,0,D,no pair with two prior offsets,0
+2024-01-11,40,A,insufficient late clicks,0
+2024-01-11,40,C,insufficient late clicks,0
+2024-01-11,40,D,insufficient late clicks,0
+2024-01-11,80,A,held calibration unavailable,0
+2024-01-11,80,C,insufficient late clicks,0
+2024-01-11,80,D,insufficient late clicks,0
+2024-01-11,120,A,no pair with two prior offsets,0
+2024-01-11,120,C,no pair with two prior offsets,0
+2024-01-11,120,D,no pair with two prior offsets,0
+2024-01-11,160,A,insufficient late clicks,0
+2024-01-11,160,C,insufficient late clicks,0
+2024-01-11,160,D,insufficient late clicks,0
+2024-01-11,200,A,insufficient late clicks,0
+2024-01-11,200,C,insufficient late clicks,0
+2024-01-11,200,D,insufficient late clicks,0
+2024-01-12,0,A,fewer than two early labels,0
+2024-01-12,0,C,fewer than two early labels,0
+2024-01-12,0,D,fewer than two early labels,0
+2024-01-12,40,A,fewer than two early labels,0
+2024-01-12,40,C,fewer than two early labels,0
+2024-01-12,40,D,fewer than two early labels,0
+2024-01-12,80,A,fewer than two early labels,0
+2024-01-12,80,C,fewer than two early labels,0
+2024-01-12,80,D,fewer than two early labels,0
+2024-01-12,120,A,fewer than two early labels,0
+2024-01-12,120,C,fewer than two early labels,0
+2024-01-12,120,D,fewer than two early labels,0
+2024-01-12,160,A,fewer than two early labels,0
+2024-01-12,160,C,fewer than two early labels,0
+2024-01-12,160,D,fewer than two early labels,0
+2024-01-12,200,A,fewer than two early labels,0
+2024-01-12,200,C,fewer than two early labels,0
+2024-01-12,200,D,fewer than two early labels,0
