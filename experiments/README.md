@@ -7645,6 +7645,17 @@ Expect 136 scoreable codas on 13 days in 10 components. The new model gives 93.7
 
 On a second environment with the documented Python, NumPy and SciPy versions, five per-date `new intercept` training errors differed from the frozen JSON by at most 2.5 × 10⁻¹⁴ ms. The strict comparison therefore stopped before scoring. As a diagnostic only, passing that environment's regenerated S01 output with `--training-lock` reproduced the expected score report and aggregate CSV byte for byte. This does not establish an exact match to the original training lock. The archived lock and strict check remain unchanged.
 
+## Balearic coda pace across releases
+
+[Report](balearic-extension/report.md) · [Plan](balearic-extension/plan.md) · [#2378](https://github.com/DenisSergeevitch/whales2human/pull/2378). Save [S19 IDcall v2](https://osf.io/download/y5nrv/?version=2) and the [S782M analyzed CSV](https://osf.io/download/hvj6k/) outside the checkout as shown. Python 3.11 or newer, standard library. From the repository root, set `D` to their directory.
+
+```sh
+python -I -X utf8 experiments/balearic-extension/run.py "$D/IDcallR_SpermWhaleCodas.csv" "$D/S782M.csv"
+python -I -X utf8 experiments/balearic-extension/check.py "$D/IDcallR_SpermWhaleCodas.csv" "$D/S782M.csv"
+```
+
+Expect 1,749 keyed same-date links, zero in each vector rotation and 76 separated codas on 15 dates in six years. Mean errors are 56.03 ms for the early mean and 56.25 ms for the Dominica median. The verifier reports gain +0.227 ms, unresolved. To preserve individual misses locally, append `--private-audit "$D/pace-misses.csv"` to the first command.
+
 ## Second look inside the Gulf
 
 [Page](../discoveries/gulf-second-look.md). Plans: [course](aeon/again-plan.md), [pace](aeon/again-pace-plan.md), [earlier course of another whale](who/way-again-plan.md). **Without the audio**, three minutes with Python 3.11, numpy, scipy and matplotlib:
