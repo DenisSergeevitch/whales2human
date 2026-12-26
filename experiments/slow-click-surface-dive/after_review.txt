@@ -8,3 +8,4 @@ each case +1 sooner / -1 later                         46      5      20      46
 3. Planned minute score without the 105-minute stay of sw05_199b (expected 7.3), same rotation
                                                     cases whales    seen  expected   chance    whales   signs
 without that one surfacing                             45      5     428     572.7   0.0102    4 to 1  0.0625
+   ^ Wrong, corrected on 26 December 2026: the stay is still in the expected values here. See second_review.txt, part 1.

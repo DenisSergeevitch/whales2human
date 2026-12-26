@@ -99,3 +99,14 @@ python3 -I test.py --data $D --out test.txt                        # the score, 
 ```
 
 A second, separately written count from this text is planned after the score (`recount.py`), reading the S148M table and the placed slow-click seconds itself.
+
+---
+
+*Note of 26 December 2026, after the score and a second review. Nothing above has changed since `6879ff233`, committed locally before the score and not public then. These statements above are wrong or incomplete; the [result page](../../theories/failed/slow-click-surface-dive.md#corrected-after-review) corrects them:*
+
+- *"Nobody has asked about the slow clicks made at the surface", "None uses surface slow clicks", "a question nobody has asked". The plan of #3271 (same owner) lists two earlier tries on the same development tags: the surface stay after a slow click on the climb (10 whales longer, 10 shorter), and a deep dive within 5 minutes after a slow click at the surface (7 seen, 7.3 expected), on the same 82 marked minutes.*
+- *The "parallel, not yet public study" `slow-click-rest` is the branch of #3271 itself. There is no separate study.*
+- *The guide #3274 (same owner) lists the test tags and the development plots as spent for slow-click questions about the caller's next move. A HELD here would have been a result on reused recordings, not a clean pass of the check "held".*
+- *"the majority" of slow clicks: 52% are at the surface in the source paper, but the placement used here puts nearly half of the circles drawn at the surface into the last climbing minute.*
+- *Development: 1,013 of 6,189 surface minutes lie outside the drawings and were counted as minutes without a slow click.*
+- *The folder name under Commands is a local one. Any folder with the listed files will do.*

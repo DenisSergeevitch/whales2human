@@ -1,0 +1,64 @@
+Post hoc, 26 December 2026. Chance from 200,000 rolls of marks, seed 1, unless stated.
+
+1. Without the 105-minute surfacing of sw05_199b, taken out before the expected values
+                                                    cases whales    seen  expected   chance    whales   signs
+the planned score, for comparison                      46      5     533     580.0   0.1357    3 to 2  0.5625
+  rolled among first minutes only                      46      5     533     580.0   0.2395    3 to 2  0.5625
+without that surfacing                                 45      5     428     530.8   0.0475    3 to 2  0.1875
+  rolled among first minutes only                      45      5     428     530.8   0.0067    3 to 2  0.1875
+  same, each case +1 sooner / -1 later                 45      5      20      45.0   0.0209    4 to 1  0.1250
+  rolled among first minutes only                      45      5      20      45.0   0.1195    4 to 1  0.1250
+  verdict of the planned rule without it: NOT HELD
+  second program (recount.py functions): cases 45, seen 428, expected 530.8, whales sooner 3 of 5
+  sw05_199b with it: seen 7, 7, 11, 105, 5; expected 21.3, 21.3, 20.7, 7.3, 6.0
+  sw05_199b without it: seen 7, 7, 11, 5; expected 7.3, 7.3, 6.7, 6.0
+
+2. The count of surfacings shorter than expected
+  sw05_196a, stays with a slow click in the first minute: 7, 7, 7, 7, 7, 8, 9, 9, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 14, 20; median 10
+  sw05_196a, stays without one: 6, 6, 8, 45, 74; median 8
+  stays over 40 min: sw05_196a 45, 74; sw05_199b 105; sw05_199c 137, 42
+  marked, expected = mean of the alike stays (as planned): 36 shorter, 10 longer, 0 equal, of 46
+  unmarked first minutes of the same five whales, same expected values: 33 shorter, 31 longer, 0 equal, of 64
+  marked, expected = median of the alike stays: 20 shorter, 18 longer, 8 equal, of 46
+  marked, no stay over 40 min anywhere: 24 shorter, 21 longer, 0 equal, of 45
+                                                    cases whales    seen  expected   chance    whales   signs
++1 / -1, expected = median                             46      5      44      46.0   0.1794    3 to 2  0.5000
+  rolled among first minutes only                      46      5      44      46.0   0.4878    3 to 2  0.5000
+minutes, no stay over 40 min                           45      5     428     429.5   0.2087    2 to 3  0.4375
+  rolled among first minutes only                      45      5     428     429.5   0.4608    2 to 3  0.4375
++1 / -1, no stay over 40 min                           45      5      42      45.0   0.4415    3 to 2  0.2500
+  rolled among first minutes only                      45      5      42      45.0   0.5564    3 to 2  0.2500
+
+3. What could this test detect? 500 tries each, 20,000 rolls, seed 1; five whales with their own stays and numbers of marks
+   0 min shorter: all five whales sooner in 17 of 500 tries, HELD in 7
+   1 min shorter: all five whales sooner in 90 of 500 tries, HELD in 48
+   2 min shorter: all five whales sooner in 177 of 500 tries, HELD in 95
+   3 min shorter: all five whales sooner in 275 of 500 tries, HELD in 194
+   5 min shorter: all five whales sooner in 343 of 500 tries, HELD in 329
+   8 min shorter: all five whales sooner in 343 of 500 tries, HELD in 343
+  the marks where they were, every marked stay but the 105-minute one shortened:
+   1 min: chance 0.1088, whales sooner 4 of 5, sign-flip 0.5312, NOT HELD
+   2 min: chance 0.0910, whales sooner 4 of 5, sign-flip 0.5312, NOT HELD
+   3 min: chance 0.0726, whales sooner 4 of 5, sign-flip 0.4688, NOT HELD
+   5 min: chance 0.0316, whales sooner 4 of 5, sign-flip 0.2812, NOT HELD
+   8 min: chance 0.0068, whales sooner 4 of 5, sign-flip 0.1875, NOT HELD
+  20 min: chance 0.0019, whales sooner 4 of 5, sign-flip 0.1875, NOT HELD
+
+4. Circles drawn at 10 m or less: 197 of 402
+  placed in the last climbing minute 87, in the first surface minute 89, in a later surface minute 8, in another row 0, not placed 13
+  cases whose dive just ended has a slow click in a climbing minute (T-2258: 30 m or deeper, risen 18 m or more): 27 of 46; any slow click in that dive: 40
+                                                    cases whales    seen  expected   chance    whales   signs
+surface circle within 60 s of surfacing also marks     49      5     552     616.3   0.0944    4 to 1  0.5312
+  rolled among first minutes only                      49      5     552     616.3   0.1144    4 to 1  0.5312
+  verdict of the planned rule, first minutes also marked by a surface circle within 60 s of their start: NOT HELD
+  added cases (whale, minutes): sw05_196a 6, sw05_196a 6, sw10_149a 7
+
+5. Development: 1013 of 6189 surface minutes lie outside the drawing. Marked surface minutes 82, first minutes among them 68
+                                                    cases whales    seen  expected   chance    whales   signs
+as published (all minutes with sound)                  74     17     577     579.4   0.3668   10 to 7  0.0979
+inside the drawing, the rule                           73     17     572     647.4   0.0422   11 to 6  0.1218
+inside the drawing, time up only                       77     17     590     725.9   0.0141   13 to 4  0.0040
+inside the drawing, 2016-2017 only                     59     10     460     447.1   0.6239    6 to 4  0.4961
+inside the drawing, 2019 only                          14      7     112     200.3   0.0270    5 to 2  0.0781
+inside the drawing, no stay over 40 min                73     17     572     565.4   0.3505   11 to 6  0.1286
+  the rule inside the drawing: NOT HELD; expected minus seen without any one whale at least -9.6 (without sw19_253c: 1 seen against 86.0 there)

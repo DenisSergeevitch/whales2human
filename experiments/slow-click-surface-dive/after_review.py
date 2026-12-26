@@ -3,7 +3,9 @@
 1. A null that compares marked first surface minutes only with the same whale's other first surface minutes: marks rolled
    along each whale's list of first minutes (minute 0 of each kept surfacing), expected values unchanged.
 2. Where the marked slow clicks of the cases lie: seconds after the start of the row and table depth at the placed second.
-3. The planned minute score without the single 105-minute stay of sw05_199b.
+3. The planned minute score without the single 105-minute stay of sw05_199b. WRONG, corrected on 26 December 2026 by
+   second_review.py, part 1: the row of the case is dropped here only after the expected values are computed, so the stay
+   still raises the expected values of the whale's other cases, and its later rows stay in the rotation.
 
 python3 -I after_review.py --data DIR --out after_review.txt"""
 import argparse
@@ -46,5 +48,6 @@ if __name__ == "__main__":
                f"{(deps > 10).sum()} deeper than 10 m, max {deps.max():.1f} m")
     out.append("\n3. Planned minute score without the 105-minute stay of sw05_199b (expected 7.3), same rotation" + "\n" + R.HEAD)
     R.line("without that one surfacing", R.score(drop), out)
+    out.append("   ^ Wrong, corrected on 26 December 2026: the stay is still in the expected values here. See second_review.txt, part 1.")
     open(a.out, "w").write("\n".join(out) + "\n")
     print("\n".join(out))
