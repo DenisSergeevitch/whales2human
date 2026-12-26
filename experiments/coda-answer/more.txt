@@ -18,3 +18,23 @@ more tries (445 rows, 999 tries)
   head   15% of listeners 10 dB louder or fainter         +0.753 |  93% |  88% |   1% |  90%
   pace   all listeners 10% slower                         +0.053 |  84% |  80% |   3% |  75%
   course 40% of whales turn straight to the caller        +0.213 |  93% |  91% |   1% |  91%
+only the moments never looked at before (341 rows, 200 tries)
+  silent 5% of listeners fall silent for 4 to 30 s        +0.033 |  13% |  11% |  64% |  12%
+  silent 10% of listeners fall silent for 4 to 30 s       +0.065 |  47% |  41% |  20% |  46%
+  silent 15% of listeners fall silent for 4 to 30 s       +0.096 |  87% |  82% |   4% |  82%
+  head   10% of listeners 10 dB louder or fainter         +0.490 |  62% |  56% |  16% |  52%
+  head   15% of listeners 10 dB louder or fainter         +0.712 |  90% |  80% |   4% |  84%
+  pace   all listeners 8% slower                          +0.043 |  48% |  44% |  10% |  36%
+  pace   all listeners 10% slower                         +0.053 |  74% |  70% |   0% |  66%
+  course 25% of whales turn straight to the caller        +0.134 |  47% |  44% |  27% |  41%
+  course 40% of whales turn straight to the caller        +0.216 |  90% |  88% |   2% |  87%
+only those 140 s or more from every moment that was (265 rows, 200 tries)
+  silent 5% of listeners fall silent for 4 to 30 s        +0.033 |   8% |   6% |  50% |   6%
+  silent 10% of listeners fall silent for 4 to 30 s       +0.064 |  40% |  33% |  18% |  30%
+  silent 15% of listeners fall silent for 4 to 30 s       +0.095 |  74% |  66% |   3% |  60%
+  head   10% of listeners 10 dB louder or fainter         +0.455 |  34% |  26% |  16% |  24%
+  head   15% of listeners 10 dB louder or fainter         +0.675 |  62% |  52% |   4% |  48%
+  pace   all listeners 8% slower                          +0.043 |  44% |  40% |   8% |  35%
+  pace   all listeners 10% slower                         +0.052 |  64% |  56% |   2% |  56%
+  course 25% of whales turn straight to the caller        +0.140 |  27% |  22% |  15% |  26%
+  course 40% of whales turn straight to the caller        +0.223 |  74% |  67% |   4% |  62%

@@ -58465,7 +58465,8 @@ python3 -I $E/answer.py fetch $D
 python3 -I $E/answer.py gate $D          # eleven minutes, six processes, gate.txt
 python3 -I $E/answer.py detector $D      # a quarter of a minute, detector.txt
 python3 -I $E/answer.py rehearse $D      # a minute, rehearsal.txt and two lists of listeners and courses
-python3 -I $E/more.py $D your-work-folder # half an hour, more.txt: other lists, late answers, more tries
+python3 -I $E/more.py $D your-work-folder # 45 minutes, more.txt: other lists, late answers, more tries, the moments never looked at alone
+python3 -I $E/unseen.py rehearse $D      # a minute, unseen.txt: the moments that somebody had looked at apart from the others
 ```
 
 Expect `Moved moments only. 129 recordings, 445 rows, 27 encounters`. No manual step. `answer.py list` makes the rows with a slow end again and `rows.py` adds those found without asking for a rhythm. The lists that they need are named in [inputs.csv](coda-answer/inputs.csv), with [seconds.csv](coda-answer/seconds.csv).

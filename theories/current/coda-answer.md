@@ -10,7 +10,7 @@ Off Hawaii three studies looked for an answer in silences ([T-2256](../failed/co
 
 ## The test
 
-- **445 codas or coda-like rows** on 129 recordings, 27 encounters. 182 of them were found without asking for a slow end ([#3213](https://github.com/DenisSergeevitch/whales2human/pull/3213) by @lemonleks). As far as we know, nobody has looked at listeners at 341 of these moments.
+- **445 codas or coda-like rows** on 129 recordings, 27 encounters. 182 of them were found without asking for a slow end ([#3213](https://github.com/DenisSergeevitch/whales2human/pull/3213) by @lemonleks). As far as we know, nobody has looked at listeners at 341 of these moments. The page will [show them apart](../../experiments/coda-answer/plan.md#moments-that-somebody-had-looked-at).
 - **Listeners** are found from the 15 s before the coda alone. They must click steadily and lie 15 degrees or more from the caller.
 - **Compared with** the same recordings with the codas moved in time, 999 times.
 - **The strongest rival** is a change of activity that both whales share. So everything is measured before the coda too. A shared change that goes on for hours would pass as an answer in 0% of tries, one that grows within the last half minute in 58%.

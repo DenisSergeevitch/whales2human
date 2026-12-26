@@ -206,6 +206,51 @@ For the course a shared change for hours passes in 6% of moves if it sits in the
 
 "No change" is read by the gate alone in 1 of 500 tries for silent and 2 for head, by the direct count alone in 1 and 0, by both in 3 and 4. **So the limits stay.** The mix-up is real in one move and evens out over 999 of them.
 
+## Moments that somebody had looked at
+
+*Added at 18:06 UTC on 26 December, because [@DenisSergeevitch asked](https://github.com/DenisSergeevitch/whales2human/pull/3198#pullrequestreview-6516149350) to keep the 341 moments that nobody had looked at apart from the other 104, above all before the coda and where a result hangs on one encounter. The rows, the score and the readings stay as they are. All numbers are from moved moments ([program](unseen.py), [output](unseen.txt)).*
+
+**The score alone does not do that.** `answer.py score` prints each question once more for the 341 moments, but only at the coda. The new program adds, for the 341 and for the 104 alone, what is seen before the coda, what is left without the encounter that carries most of it, and after callers with pulses. *p* is not corrected and nothing here has a vote.
+
+**Some of the 341 share clicks with a moment that was looked at.** 76 of them begin less than 140 s from one, and the course uses about 70 s on both sides of a coda. So the program prints all of it for the other **265** as well. The looks before the coda reach further back, about 63 s for silent and head and 202 s for the course, and can still share clicks.
+
+**The 104 moments are not spread evenly.** They lie in 9 of the 27 encounters, and 77 of them in three:
+
+| Encounter, by its first date | Never looked at | of these 140 s or more away | Looked at before |
+| --- | ---: | ---: | ---: |
+| 20181129 | 26 | 7 | 27 |
+| 20191003 | 34 | 16 | 25 |
+| 20190826 | 10 | 0 | 25 |
+| 20200414 | 10 | 3 | 12 |
+| 20191023 | 13 | 2 | 6 |
+| 20181218 | 8 | 2 | 5 |
+| 20191015, 20181125, 20200601 | 3, 5, 0 | 2, 2, 0 | 2, 1, 1 |
+| the other 18 | 232 | 231 | 0 |
+
+**What the page will say.** Beside every reading stands the same line for the 341 alone and for the 265, with cases, interval and *p*. If a change is read, the same sentence says
+
+- whether it is there at the 341 alone: the same sign and at least half the size, as in the reading for callers with pulses,
+- whether rule 9 finds it already under way there,
+- and whether one encounter carries it there: without it the sign changes or less than half is left.
+
+If a change hangs on one encounter, the page names it and says how many of its cases lie at moments looked at before. If a change is seen at the 104 and not at the 341, the page says in its first lines that no new moment supports it.
+
+**What these moments alone could show** (200 tries for each line, as in the table [above](#what-could-this-study-detect), [output](more.txt)):
+
+| Planted | A change is read: all 445 | the 341 | the 265 | No change larger than the limit: the 341 | the 265 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 5 of 100 listeners fall silent | 22% | 13% | 8% | 64% | 50% |
+| **10 of 100 fall silent** | 72% | 47% | 40% | 20% | 18% |
+| 15 of 100 | 96% | 87% | 74% | 4% | 3% |
+| 8% slower | 61% | 48% | 44% | 10% | 8% |
+| 10% slower | 81% | 74% | 64% | 0% | 2% |
+| **10 of 100 listeners change by 10 dB** | 68% | 62% | 34% | 16% | 16% |
+| 15 of 100 by 10 dB | 92% | 90% | 62% | 4% | 4% |
+| **25 of 100 whales turn straight to the caller** | 44% | 47% | 27% | 27% | 15% |
+| 40 of 100 | 90% | 90% | 74% | 2% | 4% |
+
+**So "not there at the 341 alone" is weak evidence against a small answer.** They would miss one listener in ten that falls silent about every second time. And one *p* below .05 among so many lines says little: in the rehearsal, where there is nothing to find, 2 of 49 are.
+
 ## What no result can settle
 
 - **A shared change within the half minute before the coda.** Rule 9 shows only slower ones, and not all of them, see above.
@@ -227,7 +272,7 @@ For the course a shared change for hours passes in 6% of moves if it sits in the
    - No two of the asked recordings run at the same time. So moving each by its own amount breaks nothing that two recorders share.
    - The whole score was run on made-up recordings as well: with silences planted after the codas, with silences that begin before them, with silences in one encounter only, and with none. It gives the right reading for each.
 2. Everybody can object **until 28 December 2026, 00:00 UTC**. Changes before that are dated here.
-3. @lemonleks's team runs `answer.py score` once and publishes the output, whatever it says. Before that time the program refuses. It also writes every listener and every course, as in the rehearsal. **The score runs from [`b3a80b1bfc`](https://github.com/sergey-nechaev/whales2human/tree/b3a80b1bfc1e6068bc7c396237aed197f96121d3/experiments/coda-answer), as agreed.** Once it is public we run `same_rows.py score` once and publish that too, whatever it says.
+3. @lemonleks's team runs `answer.py score` once and publishes the output, whatever it says. Before that time the program refuses. It also writes every listener and every course, as in the rehearsal. **The score runs from [`b3a80b1bfc`](https://github.com/sergey-nechaev/whales2human/tree/b3a80b1bfc1e6068bc7c396237aed197f96121d3/experiments/coda-answer), as agreed.** Once it is public we run `same_rows.py score` and `unseen.py score` once and publish that too, whatever it says.
 4. The list is closed. At the two later recorders nothing is left to search: both have been searched with and without asking for a slow end.
 
 ```sh
@@ -240,6 +285,8 @@ python3 -I experiments/coda-answer/same_rows.py shared ~/coda-answer        # sa
 python3 -I experiments/coda-answer/same_rows.py planted ~/coda-answer 200   # ten minutes
 python3 -I experiments/coda-answer/same_rows.py recount ~/coda-answer 500   # about an hour
 python3 -I experiments/coda-answer/same_rows.py rehearse ~/coda-answer      # a minute
+python3 -I experiments/coda-answer/unseen.py rehearse ~/coda-answer         # unseen.txt, a minute
+python3 -I experiments/coda-answer/more.py ~/coda-answer WORK "only the moments never looked at before" "only those 140 s or more from every moment that was"   # six minutes, into the new folder WORK
 ```
 
 ## Changes since the plan is public
@@ -276,3 +323,4 @@ All on 26 December 2026, after the [first version](https://github.com/sergey-nec
 - **12:49 UTC: words, and a line without a vote,** after a [review by @lwroo](https://github.com/DenisSergeevitch/whales2human/pull/3198#issuecomment-8090402259) with Hermes Agent. `answer.py`, the rows, the limits and the readings are the same to the byte, and the score still runs from `b3a80b1bfc`.
   - **Rule 9 promised too much.** Its looks see other rows than the coda does. A shared change that sits only where codas stand close together is taken for an answer in 27% of moves for silent and 50% for head if it grows over two minutes, not in 5% and 6%. The words are narrower now, and a line without a vote compares each row with itself.
   - **The limits of "no change" were asked again** with every move counted at its own place. They stay.
+- **18:06 UTC: a program without a vote,** after a [review by @DenisSergeevitch](https://github.com/DenisSergeevitch/whales2human/pull/3198#pullrequestreview-6516149350). It keeps the 341 moments that nobody had looked at apart from the other 104, before the coda and without the encounter that carries most of a result ([section](#moments-that-somebody-had-looked-at)). `answer.py`, `same_rows.py`, the rows, the limits and the readings are the same to the byte, and the score still runs from `b3a80b1bfc`. `more.py`, which only asks what can be found, has two more runs.
