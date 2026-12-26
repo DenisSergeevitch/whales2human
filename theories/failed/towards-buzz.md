@@ -48,6 +48,10 @@ The test would have found a pull of 4 m in 78% of made-up worlds and one of 6 m 
 
 - Norwegian whales of 2019 carried tags in a sonar experiment. Only their minutes without sonar are used. The other three dates had no sonar.
 
+### Do the three directions depend on which hunts we compare?
+
+In [#3156](https://github.com/DenisSergeevitch/whales2human/pull/3156) @ivan-magda with OpenAI Codex [recounted all eight directions on the two dates above](../../experiments/buzz-hunt-control/README.md). Comparing times in the same two hunts with the same whale deeper left +6.38 m for 140b → a, +3.86 m for 253c → a and +6.99 m for 253b → a. Each stayed positive on dropping any one recipient hunt. Matching the same five minutes of the recipient's hunt reduced them to +4.83, +2.31 and +3.68 m. Shifting 253c's clock by +20 s reversed its sign. These directions were selected from the earlier scores. The overall failed prediction stands.
+
 ## The lean on other dates
 
 The [second plan](../../experiments/towards-buzz/other-dates-plan.md) names three more Norwegian dates and changes nothing else. It also corrects the first plan, which said no other clocks were known.
@@ -112,6 +116,10 @@ Chosen after the first score, in [after.py](../../experiments/towards-buzz/after
 - Depth is one direction of three. A whale could swim toward a buzz without changing depth.
 - The buzzes are not independent trials: 14 listeners on seven dates, and three whales of 2003 share the same hours. The random steps keep the rhythm of each pair, but do not turn seven dates into more.
 - A buzz is an attempt, not a catch.
+
+## When either target works
+
+A [later audit of the two positive directions for 253a](buzz-depth-decoy.md) found only five cases with qualifying companions on opposite sides in depth. The buzzing whale was always deeper. Four movements favored it relative to the model, two were actual descents. [#3157](https://github.com/DenisSergeevitch/whales2human/pull/3157) leaves the seven-date result unchanged.
 
 ## What would settle it
 

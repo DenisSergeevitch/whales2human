@@ -1,0 +1,13 @@
+mode,group,files,dates,represented,outside,masked
+full,SAV,11,11,1842,281,1213
+full,transfer,14,6,1682,197,1236
+full,screen,6,6,425,75,333
+days,SAV,10,10,1323,177,737
+days,transfer,14,6,1682,197,1236
+days,screen,6,6,425,75,333
+geometry,SAV,11,11,1842,281,1213
+geometry,transfer,0,0,0,0,0
+geometry,screen,0,0,0,0,0
+both,SAV,10,10,1323,177,737
+both,transfer,0,0,0,0,0
+both,screen,0,0,0,0,0
