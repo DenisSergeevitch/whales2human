@@ -70,3 +70,12 @@ Independently reconstruct pressure outcomes and forecasts. No tuning.
 
 Run python -I experiments/reversal_transfer.py "$D/clall.txt" "$D" --rows
 with the same directory as T-784. No source data in the branch.
+
+## Post hoc attribution check, 26 December
+
+At +2 s the gain changed sign after dropping turns in progress.
+All five current warnings with an ongoing turn preceded reversals.
+Hold the denominator fixed. At every offset revert the extra 0.15
+to zero only where B already moved against trend in the last five
+seconds. Compare with the same baseline on every original tick.
+This diagnostic cannot change the verdict or select a clock.
