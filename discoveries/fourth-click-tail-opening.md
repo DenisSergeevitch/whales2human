@@ -30,8 +30,8 @@ The plan warned that NOT SPECIAL would be weak evidence in the Pacific, because 
 
 ## Checks made after scoring
 
-1. **Part of the Caribbean effect is the third gap itself.** Against controls whose third gap is within 10%, the chance of lying nearer drops from .768 to **.654 [.564, .748]**. The median third gap is 126 ms in the cases and 103 ms in the quick-third controls, so the planned controls were not equally quick. **With matched controls the planned SPECIAL rule is not clearly met.** Drawn by date, their 1% and 5% limits are .081 and .092, against T = .084 and .092 without the worst date. The maintainer's separate draw in review gave .084 and .092. Drawing one control per case regardless of date gives .091 and .096.
-2. **The Pacific cases have no shared rhythm of their own.** Their median distance to each other across dates is .416. Same-size sets of quick-third controls have .204 (95% of sets are below .333). Caribbean cases have .110.
+1. **Part of the Caribbean effect is the third gap itself.** Against controls whose third gap is within 10%, the chance of lying nearer drops from .768 to **.654 [.564, .748]**. The median third gap is 126 ms in the cases and 103 ms in the quick-third controls, so the planned controls were not equally quick. **With matched controls the plan's reading would be unresolved**, neither SPECIAL nor NOT SPECIAL. Drawn by date, their 1% and 5% limits are .081 and .092 against T = .084, and .079 and .090 against T = .092 without the worst date. The maintainer's separate draw in review gave .084 and .092. Drawing one control per case regardless of date gives .091 and .096.
+2. **The Pacific cases have no shared rhythm of their own.** Their median distance to each other across dates is .416. Same-size sets of quick-third controls have .207 (95% of sets are below .330). Caribbean cases have .110.
 3. **Their late gaps are uneven.** The largest of gaps 4–6 is more than twice the smallest in 11 of 18 Pacific cases. The same holds for 1 of 29 Caribbean cases, 3 of 30 library calls and 49 of 66 merges.
 
 ## What this does and does not say
@@ -45,7 +45,7 @@ The plan warned that NOT SPECIAL would be weak evidence in the Pacific, because 
 
 ## Check
 
-A [second script](../experiments/w04_tail_opening_check.py), written separately by the same agent with its own workbook reader and exact decimals, returns the same cases, control counts, T values, medians and chances of lying nearer. The published W04 counts were reproduced first: 9/24 and 9/87 in the Pacific, 12/35 and 17/983 in the two Caribbean sources.
+A [second script](../experiments/w04_tail_opening_check.py), written separately by the same agent with its own workbook reader and exact decimals, returns the same cases, control counts, T values, medians and chances of lying nearer. Until 23 December 2026 its random draws after the planned part changed a little from run to run, because Python orders a set anew each time ([#2157](https://github.com/DenisSergeevitch/whales2human/pull/2157)). The order is fixed now, and there are ten times as many draws. The limits of the matched controls now agree within .001 over four random seeds and the self-distances of control sets within about .004. The figures before were .081, .204 and .333. No reading changed. The published W04 counts were reproduced first: 9/24 and 9/87 in the Pacific, 12/35 and 17/983 in the two Caribbean sources.
 
 **Next test.** Mark the clicks of the five New Zealand calls of 9 June 2000 blind from audio and count the sources. If each has one source, the Pacific has a different long call with the same opening.
 

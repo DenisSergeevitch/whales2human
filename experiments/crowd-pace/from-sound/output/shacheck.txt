@@ -1,0 +1,7 @@
+775 recordings read, 17 with a published SHA-256, equal in 14
+AMAR384.20190410T150618Z e80b5f3f563a
+    id-delayreplicate-prefixes.sha256 AMAR384.20190410T150618Z.flac 460cb34f93e18c9344deef9ffeec0b5d06200ac77a7208696ae4a2a8abd4fff2
+AMAR705.20200415T025958Z c8b1604c649a
+    id-delayreplicate-prefixes.sha256 AMAR705.20200415T025958Z.flac 269423d5cc34a7b5e5a485e590f3e638c763ad6cd0c665fa7a4796f4f6d976f5
+AMAR705.20200612T205956Z 46c86b5bfcb9
+    id-delayreplicate-prefixes.sha256 AMAR705.20200612T205956Z.flac a43a5ea98389350aba4f9a3ed92f1aedba99033e27a90d27f86a6db9d95efe28

@@ -118,6 +118,13 @@ T-865's reading that part of the link needs no hearing is therefore supported he
 
 ## Next test
 
+**25 December 2026.** [The 116 pairs checked directly](../current/second-voice.md#the-116-pairs-in-the-timing-test)
+([#2887](https://github.com/DenisSergeevitch/whales2human/pull/2887), @weals-theater) reproduce the excess. The 22% limit sometimes
+carried over from T-2524 depends on another selection and a model.
+The [list for a blind check](../../experiments/near-start-bound/README.md#where-to-listen)
+gives the decision for the original benchmark separately from new
+simulations after joining suspect series.
+
 Listen to the pairs within 0.15 s of 2014 to 2016, blind, beside pairs 0.15 to 0.5 s apart. Are there two whales in both? If yes, look for what differs from May 2018 and the remote recordings. If not, the excess is a matter of labels. Do not use the balance of *before* and *after* to decide whether whales answer.
 
 *Added 2026-12-24 in [#2627](https://github.com/DenisSergeevitch/whales2human/pull/2627):* [run on callers we know](../current/known-callers.md), the near starts are high in people laughing (2.47) and bushcrickets (8.85), 1.30 in people talking and 0.72 to 0.78 in marmosets. Made-up whales that answer quickly get a high number too if 4 to 8% of their codas are listed for two whales, so the blind hearing above matters more.

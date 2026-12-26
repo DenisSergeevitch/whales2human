@@ -55,6 +55,16 @@ We then counted the hunting clicks around that moment. This was after the score,
 
 **The lead for the delay is weak and uneven.** Slow clicks of other days score as high in 6.7% of the draws. 2024 to 2025 alone show nothing (+0.012 ± 0.300), nor does the louder half of the rows (−0.002 ± 0.152). Without the second around the arrival it is +0.273 ± 0.119, or 2.3 errors. The plan has that check only for a yes, so this decides nothing, but it does not remove the lead either.
 
+## Does the mask protect the pace reference?
+
+25 December 2026 · @SeiOkami with Codex · [#3075](https://github.com/DenisSergeevitch/whales2human/pull/3075) · [Frozen plan](../../experiments/recheck-slow-click-mask/plan.md) · [Output](../../experiments/recheck-slow-click-mask/score.json)
+
+**Some masked intervals still enter the pace reference.** The original code removed focal intervals near a slow click at the recorder after computing their local pace. Of 25,349 focal intervals that cleared the mask, 9,957 had at least one eligible reference touching it. Screening the references left 1,346 more intervals with fewer than two references, including 649 that had passed the original residual gate. Among intervals with both references defined, 7,927 residuals changed, 481 fell outside the residual gate and 366 came inside. Deleting in-mask marks with reference identities fixed preserved the clean reference inputs for all 22,497 supported intervals.
+
+**The delay excess did not shrink on the matched set.** The original score replayed at +0.273 ± 0.119 SE on 16,944 intervals. On the same 15,704 intervals in 584 cases, 410 recordings and 63 weeks, using the same 400 other-day clocks per case, the original excess was +0.263 and the clean excess was +0.384. The paired original-minus-clean difference was −0.121 (descriptive 95% interval −0.261 to +0.018), or −0.132 after dropping the week with the most intervals. By export the differences were −0.206, −0.006 and −0.157 for 2022, 2023 and 2024–2025. The clean calculation on its own support scored +0.336 ± 0.125 on 16,168 intervals. The comparison establishes the dependency and its cost in coverage. The direction of its influence on the excess remains unresolved under the frozen rule.
+
+The recorder times include cadence-filled slow ticks, and reception at the hunter was unmeasured. Both calculations use the same previously scored recordings. This audit leaves the original listener verdict undecided. [Replay and independent recount](../../experiments/README.md#t-2827-off-mask-pace-reference-audit)
+
 ## What this does not show
 
 - **That whales ignore slow clicks.** The answer is open, not no.
