@@ -1,0 +1,49 @@
+persistence of one type alone: share of its days with it again 1, 2-4, 7-28 days later
+  swing 0.0, memory 10  SCB_H A  real [0.46  0.408 0.35 ]  made up [0.465 0.296 0.226]
+  swing 0.0, memory 10  SCB_H B  real [0.416 0.297 0.189]  made up [0.387 0.202 0.119]
+  swing 0.0, memory 10  SCB_N A  real [0.449 0.39  0.303]  made up [0.459 0.292 0.207]
+  swing 0.0, memory 10  SCB_N B  real [0.151 0.071 0.052]  made up [0.163 0.036 0.042]
+  swing 0.0, memory 10  SCB_M A  real [0.245 0.182 0.094]  made up [0.276 0.137 0.077]
+  swing 0.0, memory 10  SCB_M B  real [0.382 0.216 0.14 ]  made up [0.333 0.13  0.059]
+  swing 1.0, memory 10  SCB_H A  real [0.46  0.408 0.35 ]  made up [0.533 0.372 0.242]
+  swing 1.0, memory 10  SCB_H B  real [0.416 0.297 0.189]  made up [0.453 0.261 0.138]
+  swing 1.0, memory 10  SCB_N A  real [0.449 0.39  0.303]  made up [0.517 0.357 0.228]
+  swing 1.0, memory 10  SCB_N B  real [0.151 0.071 0.052]  made up [0.161 0.067 0.039]
+  swing 1.0, memory 10  SCB_M A  real [0.245 0.182 0.094]  made up [0.287 0.165 0.085]
+  swing 1.0, memory 10  SCB_M B  real [0.382 0.216 0.14 ]  made up [0.347 0.14  0.074]
+  swing 1.0, memory real  SCB_H A  real [0.46  0.408 0.35 ]  made up [0.551 0.396 0.302]
+  swing 1.0, memory real  SCB_H B  real [0.416 0.297 0.189]  made up [0.452 0.277 0.158]
+  swing 1.0, memory real  SCB_N A  real [0.449 0.39  0.303]  made up [0.515 0.36  0.261]
+  swing 1.0, memory real  SCB_N B  real [0.151 0.071 0.052]  made up [0.193 0.092 0.07 ]
+  swing 1.0, memory real  SCB_M A  real [0.245 0.182 0.094]  made up [0.299 0.167 0.1  ]
+  swing 1.0, memory real  SCB_M B  real [0.382 0.216 0.14 ]  made up [0.362 0.152 0.07 ]
+  swing 1.4, memory real  SCB_H A  real [0.46  0.408 0.35 ]  made up [0.585 0.44  0.333]
+  swing 1.4, memory real  SCB_H B  real [0.416 0.297 0.189]  made up [0.486 0.31  0.185]
+  swing 1.4, memory real  SCB_N A  real [0.449 0.39  0.303]  made up [0.563 0.418 0.299]
+  swing 1.4, memory real  SCB_N B  real [0.151 0.071 0.052]  made up [0.251 0.14  0.091]
+  swing 1.4, memory real  SCB_M A  real [0.245 0.182 0.094]  made up [0.338 0.214 0.112]
+  swing 1.4, memory real  SCB_M B  real [0.382 0.216 0.14 ]  made up [0.402 0.192 0.088]
+
+400 made-up worlds each. kind, size, memory in days, swing | visits, expected | median ratio near | inside | 2-4 days off | % apart, no halving, undecided, together | % apart and 2-4 days clean
+none        0   10 0.0 | 219 36.4 | 1.00 | 0.99 | 1.01 |   3.0  93.2   1.2   2.5 | 2.8
+none        0 real 1.0 | 225 36.2 | 1.00 | 1.00 | 1.01 |   3.2  93.0   1.5   2.2 | 3.0
+none        0 real 1.4 | 214 33.8 | 1.01 | 0.99 | 1.00 |   1.5  93.8   3.8   1.0 | 1.5
+none        0    4 1.4 | 211 35.3 | 1.00 | 0.99 | 1.01 |   1.2  94.2   2.2   2.2 | 1.2
+apart     0.3 real 1.0 | 225 34.8 | 0.84 | 0.71 | 0.99 |  25.5  67.0   7.5   0.0 | 22.5
+apart     0.5 real 1.0 | 224 33.9 | 0.66 | 0.59 | 0.97 |  68.5  20.0  11.5   0.0 | 66.5
+apart     0.7 real 1.0 | 226 32.6 | 0.46 | 0.36 | 0.96 |  97.0   0.0   3.0   0.0 | 96.2
+swallow     1 real 1.0 | 222 34.7 | 1.01 | 0.00 | 0.99 |   1.2  94.0   2.2   2.5 | 1.0
+stray    0.01 real 1.0 | 247 45.4 | 1.24 | 3.39 | 1.10 |   0.0  53.8   0.0  46.2 | 0.0
+stray    0.03 real 1.0 | 291 62.7 | 1.49 | 6.00 | 1.18 |   0.0   2.0   0.0  98.0 | 0.0
+water       0    4 1.0 | 213 34.6 | 0.60 | 0.55 | 0.75 |  83.5   7.5   9.0   0.0 | 22.2
+water       0   10 1.0 | 214 31.0 | 0.63 | 0.57 | 0.71 |  70.2  14.0  15.8   0.0 | 11.0
+water       0   30 1.0 | 210 24.5 | 0.75 | 0.72 | 0.81 |  31.0  35.5  33.5   0.0 | 12.2
+water       0 real 1.0 | 224 25.3 | 0.78 | 0.72 | 0.83 |  28.2  43.8  28.0   0.0 | 12.5
+real rhythms, B slid by whole years: visits 141, expected 30.0, median ratio 0.98 | apart 5.0%, no halving 88.0%, undecided 5.0%, together 2.0%
+
+THE WHOLE RULE, 800 worlds each
+years: median ratio 0.99 | YES 2.4%, apart, but 1.1%, no halving 90.0%, undecided 5.5%, together 1.0%
+0: median ratio 1.02 | YES 2.1%, apart, but 0.2%, no halving 94.5%, undecided 1.6%, together 1.5%
+0.5: median ratio 0.68 | YES 61.9%, apart, but 2.9%, no halving 21.1%, undecided 14.1%, together 0.0%
+0.65: median ratio 0.52 | YES 90.4%, apart, but 2.0%, no halving 1.6%, undecided 6.0%, together 0.0%
+0.8: median ratio 0.33 | YES 99.9%, apart, but 0.0%, no halving 0.0%, undecided 0.1%, together 0.0%

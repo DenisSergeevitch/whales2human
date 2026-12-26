@@ -167,6 +167,10 @@ history of calls from the program of T-866, as ours does. A slip there would be 
 - Two of the 14 tags have a [wrong compass axis](../../discoveries/compass-repair.md) (the plan says three, [by mistake](../../experiments/date-weights/plan.md#notes-after-the-score-2026-12-23)).
   Only turn could suffer, and it is never the largest measure in a planned score.
 
+## Recheck of pitch and roll, 25 December 2026
+
+[PR #2997](https://github.com/DenisSergeevitch/whales2human/pull/2997) decomposed the projection into pitch and roll on 84 marked 1+1+3 codas and 34 other marked five-click codas from six spent dates. The roll contribution was +0.116 after the coda and +0.117 before (difference −0.001, descriptive 95% interval −0.038 to +0.033). The point estimate leaves prior movement as a rival and the interval is too broad to distinguish the explanations. This [diagnostic](../../experiments/recheck-belly-projection/README.md) does not revise the original verdict or frozen test for new data.
+
 ## What would settle the lead
 
 New tags with labelled callers. The prediction: in the five seconds after a 1+1+3 coda the listener's belly-down share is higher than after the other codas of the
