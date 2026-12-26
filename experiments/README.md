@@ -50915,6 +50915,55 @@ python3 -I experiments/first-click-followers/check.py "$D/clall.txt"
 
 Expect 14 early and 24 possible pairs, 22 distinct possible second starts, 14.934 shifted and 74 of 999 shifts at least as high. The second program also reports 20 single and two double credits.
 
+## Gulf first click
+
+[T-1362 · Seven Gulf starts](../theories/current/first-click-cue.md#seven-gulf-starts-on-the-depth-plot)
+· [Timing plan](gulf-first-click/plan.md) · [Follow-up plan](gulf-first-click/delay-plan.md)
+· [Timing](gulf-first-click/output.txt) · [Substitutions](gulf-first-click/delays.txt)
+· [Recount](gulf-first-click/check.txt)
+
+Use the same [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)
+file as above. Save the [S344L appendices V2](../SOURCES.md#s344l-three-tag-distances)
+as latte.pdf in the same external directory. Both scripts verify both
+files. Tested with Python 3.11.15, NumPy 2.4.6 and pypdf 7.4.2.
+
+```sh
+E=experiments/gulf-first-click
+python3 -I "$E/score.py" "$D/clall.txt" "$D/latte.pdf"
+python3 -I "$E/score.py" "$D/clall.txt" "$D/latte.pdf" --delays
+python3 -I "$E/check.py" "$D/clall.txt" "$D/latte.pdf"
+```
+
+Expect 7 later crossings, 6 stable and 1.3243 on shifted clocks.
+Four earlier trains give 70 assignments of different delays. Expect
+56 with seven hits and 14 with six. The recount checks observed cases
+and assignments independently. It does not repeat the shifts.
+
+## First click transfer
+
+[T-1362 · Beyond the Gulf](../theories/current/first-click-cue.md#does-click-timing-help-outside-the-gulf)
+· [Plan](first-click-transfer/plan.md) · [Results](first-click-transfer/score.txt)
+· [Clock checks](first-click-transfer/diagnostic-plan.md) · [Recount](first-click-transfer/check.txt)
+
+In an external directory D keep the same clall.txt as above, the 17
+[S06 v2](../SOURCES.md#s06-depth-and-posture) MAT files under S06/
+as in [this manifest](three-more-pairs/inputs.sha256), and the original
+[S160W](../SOURCES.md#s160w-norway-2019-paired-tags) Supplementary_data.Rdata
+directly under D. Both scripts check all 19 digests. Tested with Python
+3.11.15, NumPy 2.4.6, SciPy 1.17.1 and rdata 1.1.0. The R reader warns
+about POSIXct and returns numeric UTC seconds, as used here.
+
+```sh
+python3 -I experiments/first-click-transfer/score.py "$D"
+python3 -I experiments/first-click-transfer/check.py "$D"
+```
+
+Expect 1 crossing in 6 opportunities against 0.67 substituted on the
+three additional Dominica dates. In Norway the two extra dates give
+0/1 against 0.20. The recount checks the unfiltered comparisons,
+paired order and clock diagnostics. The shared-run and fast-gap screens
+are in the primary script only.
+
 ## First click cue
 
 [Result](../theories/current/first-click-cue.md) · [Plan](first-click-cue/plan.md) · [Expected output](first-click-cue/output.txt).
