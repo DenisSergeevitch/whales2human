@@ -17170,6 +17170,27 @@ unconditional extra reduction and rotated A. Expect 33, 8 and 15
 primary trials with increased error on all three dates. The best
 in-sample multiplier is 1, .935 and 1 respectively.
 
+## Click pace by day
+
+[Page](../discoveries/pace-by-day.md), [plan](daylight/plan.md), [plan for the depth](daylight/depth-plan.md). **Without the audio**, three minutes with Python 3.11, numpy and matplotlib:
+
+```sh
+cd experiments/daylight
+python3 daylight.py 2022
+python3 daylight.py test
+python3 daylight.py after
+python3 coast.py
+python3 own.py
+python3 depth.py score depth.csv ble
+python3 depth.py score depth.csv sav wil
+python3 depth.py score range-fix/depth.csv sav wil
+python3 figure.py daylight.png
+```
+
+The second command is the planned test. Expect **-9% (-13% to -4%)** for the Northeast Channel, held, -4% (-12% to +5%) inside the Gulf of Maine, -4% (-6% to -2%) off Virginia to Florida and +14% (-5% to +33%) in the Pacific ([output](daylight/test.txt)). The sixth is the planned test of the depth, +2 m (-93 to +50), not confirmed.
+
+The paces come from the tables in `aeon/` and `adeon/`, `pacific.csv` from [#1979](https://github.com/DenisSergeevitch/whales2human/pull/1979). `depth.py make` needs the tracks and `moves.py` of [#2097](https://github.com/DenisSergeevitch/whales2human/pull/2097). No step needs a manual decision.
+
 ## Search gaps and feeding
 
 [T-292](../theories/failed/search-gap.md) · [plan and decisions](search-gap-plan.md)
