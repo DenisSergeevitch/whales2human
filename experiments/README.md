@@ -600,6 +600,10 @@ Expect `P1: 300s descent OLS | tags=117 dives= 826 ints=351320 | b_tag=-1.4743 (
 
 [Plan](course-window-audit/plan.md) · [Replay](course-window-audit/README.md) · [Result](../theories/current/course-window-audit.md)
 
+## T-3558 · Later windows in the pace calibration
+
+[Plan](pace-gate/plan.md) · [Synthetic examples](../theories/current/pace-gate.md) · [Pinned replay](pace-gate/README.md). Run `python3 -I experiments/pace-gate/check.py` with Python 3.11+ and the standard library. Expect changes to the post sum (−0.182322), earlier sum (+0.182322) and post count (−1) where the shortcut gives zero. No recordings required.
+
 ## T-2743 · Within-whale Lombard effect in regular search-click level (S299R)
 
 [Results](../theories/failed/s299r-lombard-click-level.md) · [Plan](s299r-lombard-click-level/plan.md) · [Scorer](s299r-lombard-click-level/score.py) · [Independent stdlib check](s299r-lombard-click-level/check.py).
