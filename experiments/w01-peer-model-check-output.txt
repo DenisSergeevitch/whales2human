@@ -1,0 +1,6 @@
+eligible 354, matched 129, within two 123, expected 105.17, O +17.83
+R1: E +15.55, share 0.872, residual +2.28
+R2: E +27.50, share 1.542, residual -9.66
+W: E +41.37, share 2.320, residual -23.54
+R2 residual 95% by year -24.33 to -0.09
+VERDICT (split B): partial, undecided
