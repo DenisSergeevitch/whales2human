@@ -1,4 +1,4 @@
-# [NEW] · Hunting whales are as far away as the echoes say, up to about 5 km
+# [T-3512] · Hunting whales are as far away as the echoes of their clicks say
 
 Nearly all we know about who hunts near whom at Blake Escarpment rests on distances from one lander at a time, read from the echo of each click off the sea floor. For two weeks in 2019 two landers stood side by side there and heard the same whales. **Seen from both, 235 whales are 0.98 times as far away as the echoes say (0.85 to 1.05), where 1 is right.** The planned test asked for an interval between 0.80 and 1.25.
 
