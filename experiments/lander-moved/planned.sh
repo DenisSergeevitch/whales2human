@@ -4,7 +4,8 @@
 # PLAIN holds the tracks of the landers, NAME.pkl, before echo_check.py. OUT gets the text of each result. The weights of forecast.txt come from tables/development-whales.csv.
 set -e
 P=$(cd "$1" && pwd); mkdir -p "$2"; O=$(cd "$2" && pwd); H=$(cd "$(dirname "$0")" && pwd); X=$(cd "$H/.." && pwd)
-rm -rf "$O/work"; mkdir "$O/work"; cp -r "$X/adeon" "$X/moves-together" "$O/work/"
+mkdir "$O/work"    # stops here if OUT has a folder of this name already, and deletes nothing
+cp -r "$X/adeon" "$X/moves-together" "$O/work/"
 A="$P/ble705.pkl $P/sav679.pkl $P/wil532.pkl $P/chb706.pkl"; B="$P/ble501.pkl $P/ble508.pkl $P/sav505.pkl $P/sav510.pkl $P/wil379.pkl $P/wil511.pkl"
 cd "$O/work/adeon"
 python3 heading.py $A > "$O/planned-course.txt"

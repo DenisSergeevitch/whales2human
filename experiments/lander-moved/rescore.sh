@@ -5,7 +5,7 @@
 # Needs experiments/ with adeon, moves-together, depth-ahead, depth-by-distance, depth-elsewhere, newcomer-depth and dive-step.
 set -e
 P=$(cd "$1" && pwd); C=$(cd "$2" && pwd); mkdir -p "$3"; O=$(cd "$3" && pwd); X=$(cd "$(dirname "$0")/.." && pwd)
-rm -rf "$O/work"; mkdir "$O/work"
+mkdir "$O/work"    # stops here if OUT has a folder of this name already, and deletes nothing
 for d in adeon moves-together depth-ahead depth-by-distance depth-elsewhere newcomer-depth dive-step; do cp -r "$X/$d" "$O/work/"; done
 cd "$O/work/adeon"
 python3 heading.py "$P/ble384.pkl" > "$O/course.txt"
