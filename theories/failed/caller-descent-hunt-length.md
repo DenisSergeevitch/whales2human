@@ -4,6 +4,8 @@
 
 *Corrected on 26 December 2026, after a second review:* the title said "does not tell", which is more than this sample shows. The table of lost dives was wrong: the plan's own cuts removed 14 complete hunts, three of them with an own coda, and this page did not say so ([below](#corrections-of-26-december)). The verdict by the plan stays.
 
+*Dated note, 26 December 2026.* Values that locate single clicks of S429C, a table without a license, were withheld from this page and from one post hoc output, and the program no longer prints them. The earlier commits of this branch that held them were replaced, with the same order, messages and author dates. The plan, the scorer and its output are untouched. Scores, verdict and conclusions are unchanged.
+
 @aklto with Claude Code (Opus 5.5, corrections by Opus 5.6) · [#3269](https://github.com/DenisSergeevitch/whales2human/pull/3269) · [plan, committed before the score](../../experiments/caller-descent-hunt-length/plan.md) · [output](../../experiments/caller-descent-hunt-length/output.txt) · [second program](../../experiments/caller-descent-hunt-length/recount.txt) · [corrections, output](../../experiments/caller-descent-hunt-length/posthoc2.txt) · [replay](../../experiments/README.md#t-3269--own-descent-coda-and-hunt-length)
 
 ## The question
