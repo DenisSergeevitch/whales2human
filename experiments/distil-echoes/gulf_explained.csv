@@ -1,0 +1,115 @@
+deployment,file,start,apart_ms,lag_ms,first_db,second_db,group,reason
+dep02_s9_2,20181226_093319,1584.2741,188.9,4.7,35.8,25.1,surface,"4.7 ms later, 11 dB weaker: too loud for this ground"
+dep02_s9_2,20181226_093319,1587.5958,4.7,4.7,38.7,26.7,surface,"4.7 ms later, 12 dB weaker: too loud for this ground"
+dep02_s9_2,20181226_093319,1631.0532,4.7,4.7,41.9,30.5,surface,"4.7 ms later, 11 dB weaker: too loud for this ground"
+dep02_s9_2,20181226_093319,2882.9612,4.7,4.7,36.8,25.5,surface,"4.7 ms later, 11 dB weaker: too loud for this ground"
+dep02_s9_2,20181226_093319,3401.2567,5.1,5.1,36.7,25.4,surface,"5.1 ms later, 11 dB weaker: too loud for this ground"
+dep02_s9_2,20181226_093319,2688.5962,183.8,5.8,34.7,24.2,surface,"5.8 ms later, 11 dB weaker: too loud for this ground"
+dep04_s3,20200528_022101,2107.4611,6.0,6.0,36.5,27.3,surface,"6.0 ms later, 9 dB weaker: too loud for this ground"
+dep04_s3,20200528_022101,2135.5526,6.0,6.0,36.8,27.2,surface,"6.0 ms later, 10 dB weaker: too loud for this ground"
+dep02_s9_2,20190214_065616,837.5645,7.0,7.0,39.0,27.5,surface,"7.0 ms later, 12 dB weaker: too loud for this ground"
+dep02_s9_2,20181109_161149,912.0911,7.5,7.5,47.2,33.7,surface,"7.5 ms later, 14 dB weaker: too loud for this ground"
+dep04_s6,20191214_191248,3171.4185,111.4,8.1,36.5,25.0,surface,"8.1 ms later, 12 dB weaker: too loud for this ground"
+dep02_s9_2,20190214_035612,387.8738,287.0,9.3,25.6,31.5,surface,"9.3 ms later, 6 dB louder: too loud for this ground"
+dep02_s1,20181223_101515,610.7799,9.7,9.7,26.0,28.6,surface,"9.7 ms later, 3 dB louder: too loud for this ground"
+dep04_s3,20200528_022101,1143.0039,45.5,-9.7,25.8,25.4,surface,"9.7 ms later, as loud: too loud for this ground"
+dep02_s1,20181223_081512,347.4296,10.2,10.2,24.8,26.5,surface,"10.2 ms later, 2 dB louder: too loud for this ground"
+dep02_s9_2,20181119_111620,2821.6519,310.7,10.8,34.1,25.1,surface,"10.8 ms later, 9 dB weaker: too loud for this ground"
+dep02_s1,20190427_021217,1593.6218,280.0,10.9,33.9,28.8,surface,"10.9 ms later, 5 dB weaker: too loud for this ground"
+dep02_s1,20181223_071511,10.6057,11.5,11.6,25.3,24.8,surface,"11.6 ms later, as loud: too loud for this ground"
+dep02_s1,20190427_021217,1682.7286,11.8,11.8,32.3,26.2,surface,"11.8 ms later, 6 dB weaker: too loud for this ground"
+dep02_s6,20181109_092129,2344.4712,288.7,11.9,39.6,29.2,surface,"11.9 ms later, 10 dB weaker: too loud for this ground"
+dep02_s9_2,20190214_035612,338.1777,12.2,12.2,43.7,30.4,surface,"12.2 ms later, 13 dB weaker: too loud for this ground"
+dep03_s1,20190617_173034,3579.6829,12.8,12.8,27.6,28.7,surface,"12.8 ms later, 1 dB louder: too loud for this ground"
+dep03_s6,20190810_025714,1015.4627,13.9,13.9,26.1,26.3,surface,"13.9 ms later, too late for the ground, as loud"
+dep02_s1,20181223_111516,481.8966,14.4,14.4,30.1,24.2,surface,"14.4 ms later, too late for the ground, 6 dB weaker"
+dep04_s6,20191214_191248,3225.6499,342.2,-14.4,30.9,31.1,surface,"14.4 ms later, too late for the ground, as loud"
+dep02_s9_2,20190214_025611,3467.3462,220.7,14.8,41.6,26.7,surface,"14.8 ms later, too late for the ground, 15 dB weaker"
+dep02_s9_2,20190214_025611,3494.2188,16.6,16.6,41.1,24.8,surface,"16.6 ms later, too late for the ground, 16 dB weaker"
+dep02_s9_2,20190214_035612,44.3634,16.6,16.6,30.9,27.7,surface,"16.6 ms later, too late for the ground, 3 dB weaker"
+dep02_s9_2,20190214_025611,3496.5407,16.9,16.9,35.6,27.6,surface,"16.9 ms later, too late for the ground, 8 dB weaker"
+dep02_s9_2,20190214_025611,3549.4610,238.4,17.5,33.9,24.3,surface,"17.5 ms later, too late for the ground, 10 dB weaker"
+dep02_s9_2,20190214_035612,52.4153,272.6,17.5,26.7,28.0,surface,"17.5 ms later, too late for the ground, 1 dB louder"
+dep02_s9_2,20190214_035612,66.0401,281.6,17.6,30.2,26.1,surface,"17.6 ms later, too late for the ground, 4 dB weaker"
+dep02_s9_2,20190214_035612,9.0725,226.3,18.5,35.5,28.4,surface,"18.5 ms later, too late for the ground, 7 dB weaker"
+dep02_s9_2,20190214_035612,7.4915,196.9,-18.7,29.3,32.0,surface,"18.7 ms later, too late for the ground, 3 dB weaker"
+dep02_s9_2,20190214_035612,139.6646,256.6,18.7,24.5,26.8,surface,"18.7 ms later, too late for the ground, 2 dB louder"
+dep02_s9_2,20190214_035612,172.8341,18.7,18.7,26.1,24.0,surface,"18.7 ms later, too late for the ground, 2 dB weaker"
+dep02_s9_2,20190214_035612,97.7011,273.9,19.0,29.5,29.8,surface,"19.0 ms later, too late for the ground, as loud"
+dep02_s3,20181111_114430,2718.9342,188.4,19.6,25.7,26.8,surface,"19.6 ms later, too late for the ground, 1 dB louder"
+dep02_s1,20190427_021217,1129.8985,93.4,20.8,32.8,27.8,surface,"20.8 ms later, too late for the ground, 5 dB weaker"
+dep03_s3,20190726_224719,1055.7239,40.6,40.6,24.1,26.2,surface,"40.6 ms later, too late for the ground, 2 dB louder"
+dep02_s9_2,20181128_182036,2628.5516,208.2,-41.7,37.1,33.8,surface,"41.7 ms later, too late for the ground, 3 dB louder"
+dep02_s9_2,20190214_035612,1072.4596,224.9,43.4,33.0,25.5,surface,"43.4 ms later, too late for the ground, 8 dB weaker"
+dep02_s1,20190106_222154,1847.7632,47.5,47.4,38.5,28.5,surface,"47.4 ms later, too late for the ground, 10 dB weaker"
+dep03_s1,20190706_053919,850.8678,30.2,-48.3,25.1,26.0,surface,"48.3 ms later, too late for the ground, 1 dB weaker"
+dep02_s9_2,20181128_182036,2607.5611,232.8,48.9,31.6,37.1,surface,"48.9 ms later, too late for the ground, 6 dB louder"
+dep02_s9_2,20181128_182036,2615.9907,220.1,49.3,29.8,40.3,surface,"49.3 ms later, too late for the ground, 10 dB louder"
+dep02_s9_2,20181128_182036,2603.9949,52.5,52.4,28.3,38.1,surface,"52.4 ms later, too late for the ground, 10 dB louder"
+dep02_s9_2,20190214_025611,3418.3040,4.6,4.6,40.2,25.0,either,"4.6 ms later, 15 dB weaker"
+dep04_s3,20200528_022101,455.5436,5.9,5.9,40.0,25.0,either,"5.9 ms later, 15 dB weaker"
+dep04_s3,20200528_012100,2628.5323,6.1,6.1,40.2,25.6,either,"6.1 ms later, 15 dB weaker"
+dep04_s3,20200528_022101,609.8349,6.4,6.4,40.6,25.9,either,"6.4 ms later, 15 dB weaker"
+dep04_s3,20200528_022101,778.3213,6.4,6.4,42.9,28.6,either,"6.4 ms later, 14 dB weaker"
+dep04_s3,20200528_022101,508.0123,6.5,6.5,44.8,30.2,either,"6.5 ms later, 15 dB weaker"
+dep04_s3,20200528_022101,695.3555,6.5,6.5,49.0,32.8,either,"6.5 ms later, 16 dB weaker"
+dep04_s3,20200528_022101,364.0928,6.6,6.6,43.7,27.8,either,"6.6 ms later, 16 dB weaker"
+dep04_s3,20200528_022101,444.7014,6.7,6.7,45.8,28.1,either,"6.7 ms later, 18 dB weaker"
+dep04_s3,20200528_022101,490.9060,6.7,6.7,42.0,26.9,either,"6.7 ms later, 15 dB weaker"
+dep02_s9_2,20181109_161149,901.1897,7.5,7.5,52.2,37.8,either,"7.5 ms later, 14 dB weaker"
+dep03_s3,20190620_213024,6.9909,8.1,8.1,41.6,24.1,either,"8.1 ms later, 18 dB weaker"
+dep04_s6,20191214_191248,3202.0179,174.0,8.5,44.2,29.9,either,"8.5 ms later, 14 dB weaker"
+dep03_s6,20190810_015712,3405.1871,11.8,11.8,49.7,26.6,either,"11.8 ms later, 23 dB weaker"
+dep02_s1,20181223_101515,1175.8919,206.7,203.1,31.2,26.5,part,"3 of 5 clicks at one lag of 203.1 ms: an echo cut wrongly, or chance"
+dep04_s3,20200323_195056,2618.5236,285.3,45.9,29.7,25.4,part,"3 of 5 clicks at one lag of 45.9 ms: an echo cut wrongly, or chance"
+dep02_s9_2,20181128_112028,1812.9470,66.2,-177.5,27.4,27.7,two,at most 2 of 5 clicks fit one lag
+dep01_s3,20180806_092716,1815.2123,70.1,70.1,41.4,37.5,two,at most 1 of 5 clicks fit one lag
+dep03_s1,20190617_013015,1257.7462,76.6,130.1,25.8,27.7,two,at most 2 of 5 clicks fit one lag
+dep03_s6,20190810_015712,56.1125,86.8,86.8,24.5,29.0,two,at most 1 of 6 clicks fit one lag
+dep04_s3,20200528_022101,1393.2678,88.7,88.7,33.6,29.3,two,at most 1 of 5 clicks fit one lag
+dep02_s9_2,20190214_025611,3455.3725,100.4,100.4,42.8,31.3,two,at most 1 of 6 clicks fit one lag
+dep03_s1,20190617_013015,1264.4713,101.5,329.7,33.3,28.9,two,at most 2 of 5 clicks fit one lag
+dep03_s1,20190617_013015,1854.0057,140.1,113.2,41.1,28.4,two,at most 2 of 5 clicks fit one lag
+dep02_s9_2,20190214_025611,3482.9409,177.3,177.3,33.7,31.9,two,at most 1 of 5 clicks fit one lag
+dep02_s3,20181128_035209,3592.4093,177.5,177.5,27.4,30.3,two,at most 1 of 5 clicks fit one lag
+dep03_s1,20190724_234811,1898.5997,198.0,296.1,25.7,24.3,two,at most 2 of 5 clicks fit one lag
+dep02_s9_2,20190214_035612,570.9581,202.5,202.4,24.1,27.8,two,at most 2 of 5 clicks fit one lag
+dep02_s6,20181207_013412,2715.9184,203.3,203.3,27.0,24.5,two,at most 1 of 5 clicks fit one lag
+dep04_s3,20200323_195056,434.7588,235.6,235.6,24.6,35.3,two,at most 1 of 5 clicks fit one lag
+dep04_s3,20200528_022101,476.5825,240.5,240.5,27.9,33.8,two,at most 1 of 6 clicks fit one lag
+dep04_s3,20200528_022101,1117.7172,255.4,433.2,30.7,30.0,two,at most 2 of 5 clicks fit one lag
+dep02_s9_2,20190214_035612,3.4188,285.9,417.9,37.0,34.0,two,at most 2 of 5 clicks fit one lag
+dep04_s6,20191214_191248,3202.1919,291.6,291.6,29.9,25.9,two,at most 1 of 5 clicks fit one lag; one is an echo from above
+dep02_s9_2,20190214_035612,32.0745,334.5,334.5,30.6,26.9,two,at most 1 of 5 clicks fit one lag
+dep02_s9_2,20190214_025611,3568.4574,365.4,365.4,24.1,25.1,two,at most 1 of 5 clicks fit one lag
+dep04_s3,20200528_022101,1299.8032,399.4,498.3,29.4,27.2,two,at most 2 of 5 clicks fit one lag
+dep04_s3,20200528_012100,3534.4039,408.4,498.9,26.3,29.4,two,at most 2 of 7 clicks fit one lag
+dep02_s9_2,20181109_161149,901.1972,411.5,411.5,37.8,33.4,two,at most 1 of 5 clicks fit one lag; one is an echo from above
+dep01_s3,20180608_165911,2729.2852,416.4,416.4,33.7,35.5,two,at most 1 of 5 clicks fit one lag
+dep02_s9_2,20181109_161149,901.1897,419.0,419.0,52.2,33.4,two,at most 1 of 5 clicks fit one lag
+dep03_s1,20190701_163711,1206.9657,427.3,412.1,27.3,34.6,two,at most 2 of 5 clicks fit one lag
+dep02_s9_2,20190214_025611,3414.5910,443.3,692.4,34.5,31.1,two,at most 2 of 6 clicks fit one lag
+dep04_s6,20191214_191248,3202.0179,465.6,465.6,44.2,25.9,two,at most 1 of 5 clicks fit one lag
+dep03_s6,20190810_025714,1786.6648,253.7,253.7,27.5,27.9,row,begins 254 ms after the other
+dep03_s6,20190810_005711,1160.6413,255.9,119.1,25.5,26.0,row,begins 256 ms after the other
+dep02_s9_2,20181226_113321,225.4573,272.4,294.6,25.5,27.0,row,begins 272 ms after the other
+dep03_s6,20190810_025714,2005.8626,310.9,218.7,25.1,25.8,row,begins 311 ms after the other
+dep04_s9,20191209_122935,422.3589,328.2,249.0,40.5,34.7,row,begins 328 ms after the other
+dep03_s6,20190810_025714,2013.3221,330.4,432.4,27.0,24.5,row,begins 330 ms after the other
+dep03_s6,20190810_005711,1160.3077,333.6,334.2,26.9,25.5,row,begins 334 ms after the other
+dep03_s6,20190907_101039,2948.3752,340.3,290.6,27.1,24.1,row,begins 340 ms after the other
+dep03_s6,20190810_025714,1754.1159,351.6,394.7,30.5,32.7,row,begins 352 ms after the other
+dep04_s3,20200528_002059,3446.8452,362.2,462.2,28.8,36.8,row,begins 362 ms after the other
+dep02_s1,20181223_071511,2575.3434,364.5,454.6,27.6,28.8,row,begins 364 ms after the other
+dep04_s3,20200323_185055,1164.6997,370.0,249.0,26.5,25.5,row,begins 370 ms after the other
+dep03_s7,20190825_073535,2870.8956,379.6,618.9,29.6,29.9,row,begins 380 ms after the other
+dep03_s6,20190810_025714,1766.0328,381.8,467.9,28.2,28.4,row,begins 382 ms after the other
+dep04_s3,20200410_065900,1731.2183,393.1,393.1,34.3,33.1,row,begins 393 ms after the other
+dep03_s6,20190810_025714,770.3911,397.6,329.3,29.2,26.3,row,begins 398 ms after the other
+dep03_s6,20190907_101039,2947.9563,418.9,421.9,29.6,27.1,row,begins 419 ms after the other
+dep04_s3,20200410_065900,1736.2841,451.4,384.0,31.3,31.0,row,begins 451 ms after the other
+dep03_s7,20190825_073535,2857.7186,468.1,524.0,29.0,29.5,row,begins 468 ms after the other
+dep03_s7,20190825_073535,2858.1867,472.8,472.8,29.5,24.4,row,begins 473 ms after the other
+dep02_s1,20181223_111516,947.2475,474.1,515.9,24.2,39.7,row,begins 474 ms after the other
+dep03_s9,20190706_064144,1805.0645,486.9,795.3,25.2,24.3,row,begins 487 ms after the other
+dep03_s3,20190515_061311,1279.6162,487.6,487.6,27.8,31.0,row,begins 488 ms after the other
