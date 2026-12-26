@@ -220,3 +220,38 @@ also at linked folds, and the full 41-label training policy on ordinary
 folds as a sensitivity. Report what happens with no unknown labels in
 training even if this weakens the result. Subset comparisons are
 audit feasibility bounds with hindsight, not new predictive evidence.
+
+## 26 December 2026 · after the first refits, before control forecasts
+
+The first full-deletion run leaves only 4/32 completions passing.
+Training on 40 readable cases gives at most about 0.015% improvement
+after removing 26 March. These results motivate a separate, exploratory
+diagnostic. It cannot replace the primary rejection. Use the same
+all-eight observed-only training, 32 completions, standard and linked
+folds. No disagreement here. Keep the 41-label sensitivity on ordinary
+folds. Refit after each whole deletion. Test the midpoint of the two
+clipped forecasts alongside the original endpoints. The direct replay
+already uses a midpoint internally on the original refit panels.
+
+Can simple averaging explain a gain? Compare to (i) just the weighted
+fraction of positives on training dates and (ii) the midpoint of history
+and that fraction. Also replace the evaluated current shape with a
+different opener's shape from its own held-out date, averaging losses
+over every other opener equally (including unrecorded endpoints as
+donors). Recompute the difference indicators and contrasts against
+the original case's prior same-role shape. Keep history, training and
+the recipient fixed. On the two singleton dates use the actual cue in
+both members of this comparison, giving zero contrast. Compare actual
+and replaced predictions at matching weights 1 and 1/2. Replacements
+can come from the future and need not be plausible in that history.
+They are diagnostic controls, never candidate online features. Test
+strict gains and the 2% floor as before. If a common λ can repair the
+comparison to history, report whether the controls support a specific
+contribution of the correctly matched cue. Do not interpret even
+unanimous success as biological replication.
+
+For the finite decision table, check the post hoc rule suggested by
+the first run. For fixed 40 S19A outcomes, in the 45-case refit the
+sign after removing 2 March seems determined by 3147, the sign after
+removing 26 March by 1211 and 3391 together. Test both directions,
+the 2% threshold and linked groups, including all other omissions.
