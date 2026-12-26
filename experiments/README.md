@@ -4118,7 +4118,7 @@ Expected: 23,429 typed 3–10-click calls and 672 untyped 11–29-click calls, i
 
 [T-2376 · A coda as a heading bookmark](course-bookmark/README.md)
 
-[T-1767 · A late click before a pause](late-click/README.md)
+[T-1767 · A late click before a pause](late-click/README.md) · [direction audit](late-click-direction/README.md)
 
 [T-2698 · The sound of 16 endings that W01 forecasts](ending-sound/README.md)
 
