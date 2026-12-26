@@ -1,6 +1,6 @@
 # T-2256 · Does a hunting whale fall silent to listen when another whale makes a coda?
 
-**No sign of a reaction in one listener in five or more. A rarer one is not excluded.** In the four seconds after another whale's coda, a towed array lost the clicks of a steadily clicking whale for 4 to 12 seconds in **71 of 451** cases (15.7%). At other moments of the same recordings it is 16.6%.
+**No increase in pauses on average. The [sensitivity check](#would-we-have-seen-it) gives no limit on the share of whales that react.** In the four seconds after another whale's coda, a towed array lost the clicks of a steadily clicking whale for 4 to 12 seconds in **71 of 451** cases (15.7%). At other moments of the same recordings it is 16.6%.
 The difference is −0.9 points (95% −7.0 to +5.2, p = .63). By the rule written down before the score, that reads **"no change of more than 8 points"**.
 **Hearing the coda did not help the forecast either.** It made it slightly worse than the listener's own last 15 seconds of clicking.
 
@@ -53,14 +53,16 @@ The one p below .05 is in a row that had no vote, one of a dozen, and its interv
 
 Checked after the score, by cutting pauses of 4.5 to 8 s into the click tables themselves and running tracker, scorer and chance again, 24 times each.
 
-| Listeners silenced after a coda | Difference found, points | p ≤ .05 | Also the interval above 0, as the frozen rule asks |
+| Chance of cutting a pause per coda and track | Difference found, points | p ≤ .05 | Also the interval above 0, as the frozen rule asks |
 | --- | ---: | ---: | ---: |
 | None | +0.5 | 0 of 24 | 0 of 24 |
 | 5% | +2.2 | 5 of 24 | 0 of 24 |
 | 10% | +5.8 | 19 of 24 | 13 of 24 |
 | 20% | +10.1 | 24 of 24 | 19 of 24 |
 
-About half of a planted reaction arrives in the score, because some of these whales would have paused anyway and some tracks break. **So if one listener in five hushed, the full rule would very likely have said so (19 of 24). With one in ten it is little better than a coin toss (13 of 24), and one in twenty would be missed.** The "8 points" of the frozen rule are points of the score. By this table they stand for about 15 listeners in 100.
+About half of a planted reaction arrives in the score, because some of these whales would have paused anyway and some tracks break. **With a fresh draw for each pairing of a coda and a track, the full rule passed in 19 of 24 trials at one in five, 13 at one in ten and none at one in twenty.** The "8 points" of the frozen rule are points of the score. By this table they stand for a chance of about 15 in 100 per pairing.
+
+*Corrected 26 December 2026 in [#3165](https://github.com/DenisSergeevitch/whales2human/pull/3165).* This page said "one listener in five". The draw was per pairing. When the same tracks pause every time, the checks that could be repeated pass in at most 92 of 200 trials, against 157 with fresh draws ([paired trials](../../experiments/track-persistence/README.md)). The scores above and the failed verdict stand.
 
 ## Other attempts to turn it round
 
@@ -88,7 +90,7 @@ About half of a planted reaction arrives in the score, because some of these wha
 - **With the mistake corrected the reading stays the same.** The cut drops 8 cases (4 pauses) and adds 5 (3 pauses). All others keep their outcome.
 - **The controls and the forecast used the same flags, so they were repeated with the cut.** Just before the coda +0.8 points (p .65), after ordinary clicks −0.5 (.68), after a burst +0.7 (.84). Fewer lost tracks just before the coda, −3.9 (.04). Adding the coda raises the Brier error by .0008 and helps in 1 of 5 encounters, as before. The codas from another recording and the planted pauses were not repeated.
 - **No version shows more pauses after a coda, but the "8 points" hang on the choice.** With the median of past intervals, or with the three large encounters alone, the range is wider than 8 points and the frozen rule would read "undetermined".
-- **Echoes.** A whale's echo from the surface or the bottom could pass for a second whale. None of the 448 listeners repeats another track at one lag. The same screen finds 409 of 448 made-up echoes. An echo whose delay changes fast could still slip through.
+- **Echoes.** A whale's echo from the surface or the bottom could pass for a second whale. In none of the 448 pairings does the listener track repeat another track at one lag. The same screen finds 409 of 448 made-up echoes. An echo whose delay changes fast could still slip through.
 - **The tables were built again from NOAA's audio**, see the [replay](../../experiments/README.md#a-pause-after-a-coda). The rebuilt files do not match the pinned hashes, for a reason we did not find. Their tracks do match the published ones, which exist for three of the four, and the primary score came out the same digit for digit.
 - **The four tables are now in this repository as text,** 371,109 clicks ([clicks](../../experiments/coda-hush/clicks), [reader](../../experiments/coda-hush/tables.py)). These are the rebuilt ones. A second session of the same agent made them again from a separate download of the audio and got the same clicks. [codas.csv](../../experiments/coda-hush/codas.csv) lists every coda the scorer used, with its cases and pauses.
 - **The maintainer counted the cases with separate code** on what was public before that: 61 pauses in 390 cases against 64.6 expected, −0.9 points (p .68), or −1.1 (p .57) with regularity judged by clicks before the coda. The range was about −12 to +10 points, so the frozen rule would read "undetermined" there. That count had no tracks for 31 July and used another list of codas.
@@ -107,7 +109,7 @@ About half of a planted reaction arrives in the score, because some of these wha
 
 ## What to keep, and the next test
 
-**Retire** the forecast that a hunting whale interrupts its clicking after another whale's coda, for reactions of about one listener in five or more within range of such an array.
-What remains is a small or a close-range reaction. It needs two tags with audio on one clock: score the same pause only for codas that the listener's own tag received, split by received level. A hush should grow with loudness. A shared habit should not.
+**Retire** the forecast of more pauses after another whale's coda on average within range of such an array. The [planted pauses](#would-we-have-seen-it) test a fresh chance of reacting at each pairing.
+Small or close-range reactions and differences between listeners remain open. It needs two tags with audio on one clock: score the same pause only for codas that the listener's own tag received, split by received level. A hush should grow with loudness. A shared habit should not.
 
 [Phase follow-up, #2999](../current/coda-search-phase.md). Reuse of four Hawaiian encounters with a shorter phase measurement left no matched apparent interruption with interpretable returns. Both clean unmatched returns fit their own earlier clock more closely than the second coda click's clock.
