@@ -10475,6 +10475,23 @@ Run the tests and the three scripts with the two pinned CSVs. Every maximum matc
 [T02 · #1766](https://github.com/DenisSergeevitch/whales2human/pull/1766) · @ERuban · [Timing plan](click-bend/plan.md) · [Report and replay](click-bend/README.md#replay).
 From `experiments/click-bend/`, run `bend.py`, `fingerprint.py`, `views.py`, `position.py` and `recount.py` as in the report. Expect +0.04185 ms on 271 next-click scores, no clean split in 64 masked attempts, and a selected 2.4 ms disagreement at two positions vs at most 0.075 ms elsewhere in the same calls.
 
+## Source paths at a shared coda mark
+
+[T02 · #2514](https://github.com/DenisSergeevitch/whales2human/pull/2514) · @SeiOkami · [Plan](shared-contact-paths/plan.md) · [Report](shared-contact-paths/README.md) · [Input checksums](stereo-caller-label.sha256).
+
+From the repository root, pass the external directory of 219 S07 WAVs and
+the pinned S19A retag CSV. The scorer requires NumPy. The independent
+check uses only the Python standard library.
+
+```sh
+python -I -X utf8 experiments/shared-contact-paths/score.py WAV_DIR RETAG_CSV
+python -I -X utf8 experiments/shared-contact-paths/check.py WAV_DIR RETAG_CSV
+```
+
+Expect 218 joined rows on one previously studied tag and four close
+contacts. One fails anchor isolation and three fail the anchor RMS
+requirement, leaving zero calibrated components against three required.
+
 ## Is a fourth-click delay recovered at click five?
 
 T02 · @ERuban · [#2117](https://github.com/DenisSergeevitch/whales2human/pull/2117) · [Plan](clock-recovery/plan.md) · [Replay](clock-recovery/README.md#reproduce). On 56 matched pairs, error after entry rose from 8.816 to 10.837 ms. [Post-score bounds](clock-recovery/ceiling.txt) separate relative gain from absolute improvement.

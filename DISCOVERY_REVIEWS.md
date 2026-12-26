@@ -702,6 +702,8 @@ Reviewed 2026-12-26 in [#3305](https://github.com/DenisSergeevitch/whales2human/
 
 *Reviewed 2026-12-23 in [#1712](https://github.com/DenisSergeevitch/whales2human/pull/1712). No discovery changed. [T-1712 · Vertical course](theories/current/course-error.md) had fewer than five comparisons per date and no verified arrivals. No progress check changed.*
 
+2026-12-24 · @SeiOkami · [#2514](https://github.com/DenisSergeevitch/whales2human/pull/2514) · No discovery changed. [The shared-contact audit](experiments/shared-contact-paths/README.md) found zero of four contacts with sufficient stereo anchors for calibration. Source credit at the contacts remains unresolved.
+
 *Reviewed 2026-12-23 in [#1816](https://github.com/DenisSergeevitch/whales2human/pull/1816). No discovery changed and the progress bar is unchanged. One planned test of whether heard codas help to forecast a whale's next movement: [not shown](theories/failed/heard-codas-next-move.md), place 618 of 1,000 on 13 reused dates. It speaks only against a frequent, prompt reaction that these whales share. The [plan](experiments/listener-plan/plan.md) was amended twice after review and was public before the run. Known compass errors in four tag files were not corrected. The maintainer's rerun with repairs gives the same verdict.*
 
 *2026-12-22 · @Nafarion · [#1707](https://github.com/DenisSergeevitch/whales2human/pull/1707). No discovery changed. [Return to earlier timing](theories/failed/phase-return.md) tested between-series offsets and tempo. No prediction cleared the local timing control.*
