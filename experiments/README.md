@@ -54418,6 +54418,20 @@ beats) Role 1 lead `47.9%`, `R^2 = 5.90%` (`n = 329`), tempo `r = +0.9286` vs
 null `med +0.8435` (`p = 0.002`); and `4` mutually two-tag-confirmed
 `mixed_SG` beats. No manual labeling needed.
 
+
+## T-2042 · Short angular jumps near calls and record edges
+
+[T-2042 result](../theories/failed/angular-jump-pressure.md) · [Plan](angular-jump-pressure-plan.md). Keep the pinned S06 v2 MAT files and S19A `retagged.csv` outside the checkout in `DATA/S06/` and `DATA/S19A/retagged.csv`. S06 v2 is CC BY 4.0; S19A terms are unclear, so publish aggregate results and links only. No manual labeling is needed.
+
+```sh
+python3 -I experiments/angular_jump_pressure.py DATA
+python3 -I experiments/angular_jump_pressure_check.py DATA
+python3 -I experiments/angular_jump_pressure_sensitivity.py DATA
+python3 -I experiments/angular_jump_pressure_sensitivity.py DATA --check
+```
+
+Expect 2,702 matched call starts on 19 tags and 11 dates; date-balanced call-minus-control joint-outlier difference `+0.010742` (25/2,702 call windows; 5/10,808 control windows), positive on seven dates, negative on none and empty in both arms on four. This misses the frozen two-thirds gate. The scorer also reports a post-review angular timing check at offsets from −3 through +4 seconds. This leaves the primary score unchanged. The check program independently reconstructs the same event/control samples and all date scores. In the [post-review sensitivity](../theories/failed/angular-jump-pressure.md#pressure-faults-and-estimated-tag-release), pressure repair removes all 55 joint outliers within five seconds of the original record boundary. Cutting at estimated release alone gives 2,648 calls and a +0.007461 contrast. Applying both leaves 22/2,648 joint-positive calls versus 4/10,592 controls, contrast +0.006484. Both sensitivity commands should agree on counts and date contrasts. The `release end` angular counts are 449/2,040 at the edges and 106,118/5,608,618 in the far interior. Add `--wear-start` to either sensitivity command to test both estimated wear bounds after pressure repair. Expect 2,615 calls with 22 joint-positive call windows, 4 among 10,460 controls, and the same +0.006484 contrast.
+
 ## T-2048 · Dominica type richness and catalogue effort
 
 [Result](../theories/failed/rareform-effort.md) · [frozen plan](rareform-effort-plan.md). Use the pinned S01 `DominicaCodas.csv` outside the checkout. Python 3.11+ standard library only; both programs verify the input SHA-256.
