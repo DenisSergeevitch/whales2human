@@ -1,0 +1,14 @@
+aeon1 aeon1511: arms 50.0, 49.3, 47.8 cm, 97% of loud clicks fit, 2207 whales, range 39, upside down 7
+aeon1-nec aeon1700: arms 50.0, 47.2, 44.9 cm, 99% of loud clicks fit, 2097 whales, range 24, upside down 16
+aeon1-nec aeon1370: arms 50.0, 49.3, 47.0 cm, 91% of loud clicks fit, 1444 whales, range 15, upside down 9
+aeon4 jordan2021: arms 50.0, 50.6, 44.6 cm, 99% of loud clicks fit, 91 whales, range 23, upside down 0
+aeon4 aeon_aeon4_amar679: arms 50.0, 47.2, 49.1 cm, 72% of loud clicks fit, 142 whales, range 1, upside down 0
+aeon4 jordan2022: arms 50.0, 47.6, 47.4 cm, 98% of loud clicks fit, 699 whales, range 197, upside down 0
+aeon4-job aeon_aeon4-job_amar929: arms 50.0, 49.0, 47.8 cm, 79% of loud clicks fit, 530 whales, range 141, upside down 0
+aeon2 aeon_aeon2_amar507: arms 50.0, 48.0, 48.1 cm, 83% of loud clicks fit, 390 whales, range 125, upside down 0
+aeon2-ecs aeon_aeon2-ecs_amar507: arms 50.0, 48.5, 48.1 cm, 96% of loud clicks fit, 573 whales, range 60, upside down 0
+aeon3-geb aeon_aeon3-geb_amar679: arms 50.0, 48.8, 45.7 cm, 75% of loud clicks fit, 55 whales, range 0, upside down 0
+aeon3-geb aeon_aeon3-geb_amar501: arms 50.0, 48.5, 48.7 cm, 66% of loud clicks fit, 16 whales, range 0, upside down 0
+aeon5-wib wilkinson2023: arms 50.0, 43.9, 49.1 cm, 96% of loud clicks fit, 324 whales, range 25, upside down 0
+aeon5-wib aeon_aeon5-wib_amar504: arms 50.0, 47.8, 47.3 cm, 74% of loud clicks fit, 192 whales, range 0, upside down 0
+aeon3 basin2021: arms 50.0, 49.2, 48.0 cm, 78% of loud clicks fit, 7 whales, range 0, upside down 0
