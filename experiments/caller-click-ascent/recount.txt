@@ -1,0 +1,7 @@
+recount: dev 18922 grid times / 94 dives; held 8218 / 42 dives; events dev 564, held 252
+C1_silence: dev LODO mean gain -0.00002
+C2_pace: dev LODO mean gain +0.00012
+C3_count: dev LODO mean gain -0.00017
+chosen: C2_pace
+held-out gain +0.00110 over 42 dives; positive dates 5/5; two-stage bootstrap 2.5% +0.00047 (seed 12345)
+recount verdict: HELD
