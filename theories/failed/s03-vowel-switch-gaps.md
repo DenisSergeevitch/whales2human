@@ -1,0 +1,15 @@
+# Within-coda vowel switches in 2023 Galápagos codas (`S03`) do not localize to longer rhythm gaps or coda edges
+
+- **Verdict:** **`NULL`** on both pre-registered hypotheses (`gap_duration = NULL`, `edge_localization = NULL`).
+- **Status:** Exploratory reanalysis of a familiar public catalogue ([S03](../../SOURCES.md#s03-galapagos-codas), Gašper Beguš 2026; previously analyzed in [T-560](prefix-mix.md), [T-639](../current/spectral-step.md), and [T-769](../current/dayvoice.md)). Describes within-caller acoustic/timing co-occurrence, not receiver behavior. Per-click `a`/`i` codes in `autovpkcodastr` are auto-classified spectral labels, not ground-truth vocal-tract measurements.
+- **Pre-registered plan & full report:** [plan.md](../../experiments/s03-vowel-switch-gaps/plan.md) (frozen at `7ca2402b9`) · [report.md](../../experiments/s03-vowel-switch-gaps/report.md) · [results.json](../../experiments/s03-vowel-switch-gaps/results.json).
+- **Owner:** @lebedevilya with Antigravity · 2026-12-26.
+
+## Summary
+
+Across `303` deduplicated mixed-vowel codas (`23` dates, `1469` gaps; `273` codas with `nClicks >= 4`) in `S03`, neither pre-registered hypothesis cleared its threshold (`p_perm < 0.01` and 95% equal-date cluster bootstrap CI excluding `0`, plus terminal-gap exclusion guard `p_perm < 0.05` and CI excluding `0`) against exact within-coda vowel-string permutations (`999` draws, seed `20261226`):
+
+- **Hypothesis A (Switch gap duration — `NULL`):** Equal-date permutation-adjusted `ln ICI` difference was `-0.117641` (`obs = -0.038665`, `perm_mean = +0.078975`, `p_perm = 0.0200`, 95% adj boot CI `[-0.211475, -0.032845]`, LODO `[-0.1365, -0.0877]`, `8/23` dates > 0). Dropping the terminal gap `ICI_m` gave `-0.114309` (`p_perm = 0.0590`, CI `[-0.295353, +0.006625]`). Raw pooled `ln ICI` (`+0.028138`) flips sign once the length/composition null (`+0.082996`) is subtracted (`adj = -0.054858`, `p = 0.1810`).
+- **Hypothesis B (Edge localization, `nClicks >= 4` — `NULL`):** Equal-date edge switch-rate excess was `+0.072227` (`perm_mean = +0.033553`, `adj = +0.038674`, `p_perm = 0.2840`, raw boot CI `[-0.030097, +0.174066]`). Pooled switch rates were `p_edge = 0.4139` (`p_first = 0.4579`, `p_last = 0.3700`) vs `p_int = 0.3418`. Despite strong terminal lengthening (`ICI_m` is `2.028x` non-terminal gaps, longest in `56.4%` of codas), closing-edge excess was null (`adj = -0.022909`, `p = 0.6000`); opening-gap `ICI_1` showed only a weak nominal excess (`adj = +0.100256`, `p = 0.0230`, adj CI `[-0.0138, +0.2195]`).
+- **Limitations & heterogeneity:** `S03` omits vocal-clan, coda-type, and individual caller IDs as well as raw waveforms, so per-clan/type heterogeneity cannot be directly partitioned (only click-count strata and 23-date variation are observable). Independently verified by `experiments/s03-vowel-switch-gaps/check.py` (`CHECK PASS`, zero imports from `score.py`).
+- **Next:** Test whether the weak nominal opening-gap excess (`ICI_1`, `p = 0.0230`) replicates on an independent corpus with per-click spectral labels, clan/coda-type annotations, and caller-resolved audio paired with SNR/reverberation checks.

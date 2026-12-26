@@ -60577,3 +60577,15 @@ python3 experiments/adeon/hatteras-from-sound/check.py
 
 It makes the pairs again from our tracks, sets them beside the table of T-1976 and prints the numbers posted on [#2969](https://github.com/DenisSergeevitch/whales2human/pull/2969) beside the new ones. Expect **ALL AGREE: 36 of 36 posted lines**.
 
+## Within-coda vowel-switch localization across rhythm gaps in 2023 Galápagos codas (`S03`)
+
+Pre-registered plan: [`experiments/s03-vowel-switch-gaps/plan.md`](s03-vowel-switch-gaps/plan.md) (frozen in `7ca2402b9`). Full report: [`experiments/s03-vowel-switch-gaps/report.md`](s03-vowel-switch-gaps/report.md). Summary note: [`theories/failed/s03-vowel-switch-gaps.md`](../theories/failed/s03-vowel-switch-gaps.md). Python 3.11+, standard library only; uses pinned [S03](../SOURCES.md#s03-galapagos-codas) `codasp.galapagos.20260423.csv` (SHA-256 `7836c5e6c051927f2f4ead31414ad3250603664ceaadcb43edde3c5aa34c638d`).
+
+```sh
+python3 -I experiments/s03-vowel-switch-gaps/score.py --s03 "$D/S03/codasp.galapagos.20260423.csv" --out experiments/s03-vowel-switch-gaps/results.json
+python3 -I experiments/s03-vowel-switch-gaps/check.py --s03 "$D/S03/codasp.galapagos.20260423.csv"
+python3 -I experiments/s03-vowel-switch-gaps/render_report.py --results experiments/s03-vowel-switch-gaps/results.json --out experiments/s03-vowel-switch-gaps/report.md --summary-out theories/failed/s03-vowel-switch-gaps.md
+```
+
+Expect `CHECK PASS (codas=303, dates=23, gap_duration=NULL, edge_localization=NULL)`.
+
