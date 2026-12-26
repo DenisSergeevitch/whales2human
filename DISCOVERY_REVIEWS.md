@@ -140,6 +140,10 @@ Reviewed 2026-12-26 in [#3300](https://github.com/DenisSergeevitch/whales2human/
 
 2026-12-24 · @loglapa · [#2658](https://github.com/DenisSergeevitch/whales2human/pull/2658) · No discovery changed. T-2658 · [Stretched middle and brief slowdown](theories/failed/paired-minimum.md) raised error in both duration groups. No progress check changed.
 
+
+
+2026-12-26 · [#3290](https://github.com/DenisSergeevitch/whales2human/pull/3290) · No discovery changed. [The two quartets](theories/current/four-sources.md) remain ambiguous under the two-recorder pulse test. The conditional third group in the second bout depends on one series. No verified count or change in progress.
+
 2026-12-24 · @loglapa · [#2665](https://github.com/DenisSergeevitch/whales2human/pull/2665) · No discovery changed. T-2665 · [Gap position and delayed following](theories/failed/paired-delay.md) lost to unconditional delay and B alone. No progress check changed.
 
 2026-12-24 · @loglapa · [#2667](https://github.com/DenisSergeevitch/whales2human/pull/2667) · No discovery changed. T-2667 · [Rhythm and changes in vertical pace](theories/failed/paired-surprise.md) lost to always raising the forecast. No progress check changed.
