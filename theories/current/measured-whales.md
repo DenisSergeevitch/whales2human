@@ -5,8 +5,8 @@
 **A microphone on the sea floor hears each click of a whale three times: straight, off the ground and off the surface. From these echoes our program says how far away the whale is. In the Bahamas five microphones on one clock could check it. Together they know the place by arrival times, without any echo. Every distance that could be checked was right. But there were too few of them. By our own plan there is no verdict.**
 
 - **The distance.** Ten of ten are right within 20 in 100, the middle one within 6, for whales 1.9 to 7.4 km away. But these ten are only six different pairs of a whale and a microphone. We had asked for eight.
-- **Whose click is it? This rule failed.** Of the clicks that the program gave to one whale 68 in 100 are clicks of that whale. We had asked for 80. Without any sorting it is 34.
-- **Two of the judge's seven whales are doubles.** With both put right and nothing else changed, both rules would have passed. We found this after the count. So it is a lead and no verdict.
+- **Whose click is it? Undecided, too.** Of the clicks that the program gave to one whale 68 in 100 are clicks of that whale (49 to 81). We had asked for 80. Without any sorting it is 34.
+- **Two of the judge's seven whales are doubles.** With both put right and nothing else changed, the rule on distance would have passed. Sorting would have come to 80 in 100, but not without every single whale. We found this after the count. So it is a lead and no verdict.
 - **The surface echo tells the depth, and every microphone says the same,** within 12 m in the middle.
 
 ![Two panels. Left the program with both echoes: ten filled dots lie on the line or in the grey band, of nine hollow marks four lie in the band. Right the guess with the surface echo alone: four of ten filled dots lie in the band](../../experiments/measured-whales/distances.png)
@@ -20,7 +20,9 @@
 | 1. Is the distance right? | eight pairs or more, wrong by 20 in 100 or less in the middle, upper end 30 or less | **6** (3 to 18), six pairs | **no verdict, too few** | right wherever we could check it, but we could not check it often enough |
 | 2. Does it take both echoes? | eight pairs, nearer to the truth than the guess | 17 in 100 nearer (32 to 0), the guess is wrong by 23 | no verdict, too few | it looks so |
 | 3. Is the depth right? | eight pairs, nearer to the truth than 700 m for every whale | wrong by 236 m, the 700 m by 176 m | no verdict, too few | and the judge itself hardly knows the depth |
-| 4. Does the echo sort the clicks? | 80 of 100 clicks right, lower end 70 or more | **68** (54 to 79), unsorted 34 | **not held** | two of three clicks go to the right whale, not four of five |
+| 4. Does the echo sort the clicks? | 80 of 100 clicks right, lower end 70 or more | **68** (49 to 81), twelve pairs, unsorted 34 | **undecided** | two of three clicks go to the right whale, and twelve pairs are too few to rule out four of five |
+
+**Rule 4 corrected after a [review](https://github.com/DenisSergeevitch/whales2human/pull/3251#pullrequestreview-6516154819) by @DenisSergeevitch, 26 December.** We had written "not held", with a range of 54 to 79. For that our program had drawn the 19 pieces by lot one by one. The plan puts the pieces of one whale at one microphone together. That makes 12 pairs and a range of 49 to 81, and 80 lies inside. So the rule is undecided. The plan also asks that every rule holds without any one whale and any one microphone. For rule 4 our program had not looked at that. Without whale 0 only 57 of 100 clicks are right.
 
 ## Why ask
 
@@ -43,9 +45,9 @@ These three mix-ups are all among the nine whales of which the judge is not sure
 
 ## Two doubles among the judge's whales
 
-**A mirror image.** The microphones B, C and F stand on one line, and three microphones on a line cannot tell on which side of it a whale is. The judge's whale 2 is the mirror image of its whale 0: 611 of its 754 clicks at B, C and F are clicks of whale 0, too. **A lost piece.** Its whale 4 is a part of the track of whale 1. We found both from the judge's own places and times ([doubles.py](../../experiments/measured-whales/doubles.py)), but we looked only because rule 4 had failed.
+**A mirror image.** The microphones B, C and F stand on one line, and three microphones on a line cannot tell on which side of it a whale is. The judge's whale 2 is the mirror image of its whale 0: 611 of its 754 clicks at B, C and F are clicks of whale 0, too. **A lost piece.** Its whale 4 is a part of the track of whale 1. We found both from the judge's own places and times ([doubles.py](../../experiments/measured-whales/doubles.py)), but we looked only because rule 4 had missed its 80.
 
-Without the doubles rule 1 comes to 7 in 100 (4 to 21) on eight pairs, and rule 4 to 80 of 100 clicks (73 to 85). Both would have passed ([all four rules](../../experiments/measured-whales/details.md#two-doubles-among-the-judges-whales)). **T-1254 stands.** Its finding, one shared course, rests on whales 0, 1 and 3, and these are three different whales.
+Without the doubles rule 1 comes to 7 in 100 (4 to 21) on eight pairs and would have passed. Rule 4 comes to 80 of 100 clicks (71 to 86), but to 74 without whale 0, so it would have stayed undecided ([all four rules](../../experiments/measured-whales/details.md#two-doubles-among-the-judges-whales)). **T-1254 stands.** Its finding, one shared course, rests on whales 0, 1 and 3, and these are three different whales.
 
 ## Every microphone says the same depth
 
