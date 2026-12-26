@@ -9,6 +9,7 @@ python3 moved.py blocks windows.csv.gz                      # blocks.txt
 python3 moved.py verticals windows.csv.gz verticals.json    # verticals.txt
 python3 second.py both.csv.gz verticals.json                # second.txt, and the vertical from 5 November 2019
 python3 horizon.py show horizon.csv                         # horizon.txt
+python3 hours.py windows.csv.gz horizon.csv verticals.json  # hours.txt, late October recording by recording
 python3 both.py compare both.csv.gz verticals.json          # both.txt
 python3 figure.py depth-by-two.png
 ```
