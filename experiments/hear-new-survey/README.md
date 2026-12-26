@@ -12,22 +12,33 @@ templates for 22 coda types were frozen on 4,590 Dominica catalogue codas of
 2005–2012 ([S01](../../SOURCES.md#s01-dominica-dialogues)). Each type accepts a
 coda inside the distance that holds 95% of its own training codas. Of the
 6,181 codas that Vachon et al. logged on their 2019–2020 Eastern Caribbean
-sailing surveys ([S28V](../../SOURCES.md#s28v-caribbean-repertoires)), a
-different team with different gear 7–15 years later, **0.7588** fall inside a
+sailing surveys ([S28V](../../SOURCES.md#s28v-caribbean-repertoires)), the
+authors' own surveys rather than the Dominica Sperm Whale Project, 7–15 years
+later, **0.7588** fall inside a
 template (date bootstrap 0.6998–0.8131, 57 dates). The plan needed 0.80 with a
 lower bound of 0.75 (P1): **P1 fails**. Random rhythms of the same length and
 duration fall inside only 0.0218, so the covered codas are clearly typed (P2,
 difference 0.7370, lower bound 0.6760, passes). Each year reaches 0.70 (2019
 0.7710, 2020 0.7484; P3 passes). The planned verdict is **BROKEN**. The
-recount, with its own code and random stream, prints the same coverage, P1–P3
-and verdict.
+recount, written by the same agent from the plan with its own code and random
+stream, prints the same coverage, years, P1–P3 and verdict; its surrogate share
+(0.0221) and bounds (0.6996, difference 0.6751) differ slightly because of its
+own random draws. It recomputes only the primary row, the years and unit 12,
+not the sensitivities or the post hoc numbers.
+
+**Same table, older years (post hoc after review).** The DSWP codas of
+2005–2012 as listed in the same S28V table (3–10 clicks) are covered at
+0.8947 (0.8630–0.9220); the same codas in S01, NOISE rows included, at 0.9028.
+So the S28V table itself costs about one point. Its 2019–2020 rows of 3–10
+clicks reach 0.7702, **0.1244 lower within one table**.
 
 What this affects: the **HEAR · held** row of the progress table. The merged
 re-check [hear-catalogue](../hear-catalogue/README.md) (#1948) found the
 catalogue held on the same programme's later tags (2014–2016). On an
 independent survey of the same population it describes three codas in four.
-That qualifies "held" (it held within one recording programme, not across
-teams); it does not withdraw the pass from #1948. The progress bar is not
+That is a limit on "held" (it held within one recording programme; on another
+survey it fell short of the planned bar); it does not withdraw the pass from
+#1948. The progress bar is not
 changed here; the maintainer decides whether the HEAR note needs this limit.
 
 ## Numbers
@@ -67,8 +78,9 @@ dates are below 0.80; the lowest are three dates of unit 16 (0.0909, 0.3478,
 ## Secondary readouts (planned, no verdict rests on them)
 
 - **S1 New clan.** Predicted: lower coverage on the unit-12 (EC3) days.
-  **Wrong:** 0.8629 there against 0.7476 elsewhere. The shortfall does not come
-  from the clan that the older catalogue never recorded.
+  **Wrong:** 0.8629 there against 0.7476 elsewhere (unit 12 has only 6
+  dates). On these days the shortfall is not explained by the clan that the
+  older catalogue never recorded.
 - **S2 Clan identity coda.** On all 34 date × unit groups with at least ten
   codas assigned to 1+1+3 or 5R3, the majority of the two matches the clan of
   Figure S3 (34 of 34). Vachon et al. clustered these same codas into clans,
@@ -87,8 +99,10 @@ These diagnostics were written after the primary verdict and do not change it.
   340 NOISE rows (those alone 0.2529), and **0.8799** of all S01 rows of
   2014–2016 (interval 0.8432–0.9252). The 2019–2020 survey (0.7588, interval
   0.6998–0.8131) lies below that later-DSWP reference, and the intervals do not
-  overlap. The bar was not too strict for DSWP data.
-- **Mostly tempo, partly slow long codas.** With rhythm alone (gaps over
+  overlap. The same-table control above (0.8947 for 2005–2012 rows in S28V)
+  says the same: under this rule DSWP codas clear the bar, the 2019–2020 codas
+  do not.
+- **About half the misses are duration only.** With rhythm alone (gaps over
   duration) the same radius rule covers 0.8732 of the 2019–2020 codas; with
   tempo alone (log duration) 0.8515; with both 0.7588. Of the 1,396 uncovered
   codas that have a template click count, 721 sit inside a rhythm-only region,
@@ -98,14 +112,20 @@ These diagnostics were written after the primary verdict and do not change it.
   4R1 (131, 2.89 times), 5R1 (111, 1.98 times) and 6i (104, 2.43 times).
 - **By unit.** Coverage is lowest for units 16 (0.3561), 21 (0.4848),
   5 (0.5465), 22 (0.5595), 1 (0.5610), J (0.5909) and A (0.6024), and above
-  0.90 for X, N, 10-11, 18, L, 12-Y and A-J-N-Z.
+  0.90 for X, N, 10-11, 18, L, 12-Y and A-J-N-Z. Post hoc after review:
+  without unit 16 coverage is 0.7874 (0.7431–0.8281, 54 dates), still below
+  0.80; leaving out one unit at a time gives 0.7476 to 0.7874 (34 units).
+  ([posthoc2.txt](posthoc2.txt))
 
 ## Strongest rival and what this cannot separate
 
 - **Wide radii** (any coda of the right length fits): ruled out by P2, random
   rhythms fit 2.2%.
-- **Annotation convention, not whales.** The two teams marked clicks with
-  different gear and software. A systematic difference in which click is
+- **Annotation convention, not whales.** The 2019–2020 recordings come from
+  the authors' own surveys; the table does not say who marked the clicks or
+  with what equipment, so a change of convention is possible but not shown.
+  The same-table control rules out the table's processing (one point), not
+  the marking. A systematic difference in which click is
   marked first or last, or in merging slow codas, would shift duration and
   leave rhythm, which is what D2 shows. Whale tempo drift over 7–15 years
   (proposed in [T-1421](../../theories/current/tempo-decades.md)) does the same.
@@ -116,6 +136,19 @@ These diagnostics were written after the primary verdict and do not change it.
 
 ## Limits
 
+- **Timeline.** The plan was committed (`dcc2f5a78`) before the scorer was
+  written or run. The scorer was committed together with its results, so the
+  history shows only that the plan came first. The plan's "4,590 rows" and
+  "22 types" were taken from #1948, which uses the same training rows; the
+  test click counts (including 21 twelve-click rows) were printed while
+  choosing the question. No template had been applied to a test coda.
+- **P2 is a weak null.** Dirichlet(1) gaps are far from real rhythms (0.0218);
+  near-regular gaps (α = 5) reach 0.1006. P2 only rules out radii so wide that
+  any coda fits; it does not test rhythm against tempo. That reading rests on
+  the post hoc libraries D2 and D3.
+- **11 and 12 clicks and bad rows.** 92 codas with no template length and 3
+  with a non-positive gap count as not covered (1.5%); the 3–10 click row
+  (0.7702) shows their effect.
 - Same population (Eastern Caribbean), different team and years: this is a
   held check on new recordings, not a transfer.
 - Units of the bootstrap are dates (57) or chained unit encounters (52); codas
@@ -136,7 +169,13 @@ These diagnostics were written after the primary verdict and do not change it.
 - Open #99 (@AlexVolkov31), #1944 and #1932 (@SeiOkami): forecasts or label
   audits inside S01; no new collection.
 - Earlier uses of the S28V 2019–2020 rows: T-329, T-28, T-358, T-1026, T-2603,
-  T-2657 (other outcomes).
+  T-2657 (other outcomes). Found after review, also merged and using S28V:
+  [T-3049](../../theories/current/dive-call-islands.md) (#3049, a 1+1+3 form
+  searched across S28V tables), [T-2733](../../theories/current/quick-slow-recordings.md)
+  (#2733, S01 types joined call by call to S28V recordings, so only rows
+  shared with S01) and [T-2617](../../theories/failed/day-style.md) (#2617,
+  day styles of call endings). None measures how much of the 2019–2020 table
+  the catalogue covers.
 
 ## Commands
 
@@ -146,6 +185,12 @@ Set `D` to the data folder.
 python3 -I experiments/hear_new_survey.py --dominica $D/S01/DominicaCodas.csv --s28v $D/S28V/rsos211737_si_002.xlsx --out experiments/hear-new-survey/result.txt
 python3 -I experiments/hear_new_survey_check.py --dominica $D/S01/DominicaCodas.csv --s28v $D/S28V/rsos211737_si_002.xlsx --out experiments/hear-new-survey/check.txt
 python3 -I experiments/hear_new_survey_posthoc.py --dominica $D/S01/DominicaCodas.csv --s28v $D/S28V/rsos211737_si_002.xlsx --out experiments/hear-new-survey/posthoc.txt
+```
+
+Post hoc after review:
+
+```sh
+python3 -I experiments/hear_new_survey_posthoc2.py --dominica $D/S01/DominicaCodas.csv --s28v $D/S28V/rsos211737_si_002.xlsx --out experiments/hear-new-survey/posthoc2.txt
 ```
 
 Expect `VERDICT BROKEN` with coverage 0.7588, the recount line

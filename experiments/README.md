@@ -58488,4 +58488,4 @@ python3 -I experiments/hear_new_survey_check.py --dominica $D/S01/DominicaCodas.
 python3 -I experiments/hear_new_survey_posthoc.py --dominica $D/S01/DominicaCodas.csv --s28v $D/S28V/rsos211737_si_002.xlsx --out experiments/hear-new-survey/posthoc.txt
 ```
 
-Expect coverage 0.7588 (0.6998–0.8131) on 6,181 codas and 57 dates, random rhythm 0.0218 and `VERDICT BROKEN`; the recount prints `P1 False P2 True P3 True -> BROKEN`; the post hoc reference is 0.8799 for S01 rows of 2014–2016. The 2019–2020 S28V rows are now used for coda-type coverage.
+Expect coverage 0.7588 (0.6998–0.8131) on 6,181 codas and 57 dates, random rhythm 0.0218 and `VERDICT BROKEN`; the recount prints `P1 False P2 True P3 True -> BROKEN`; the post hoc reference is 0.8799 for S01 rows of 2014–2016. Post hoc after review, `python3 -I experiments/hear_new_survey_posthoc2.py` with the same three options and `--out experiments/hear-new-survey/posthoc2.txt` prints the same-table control 0.8947 against 0.7702 and 0.7874 without unit 16. The 2019–2020 S28V rows are now used for coda-type coverage.
