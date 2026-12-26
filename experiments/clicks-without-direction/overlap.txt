@@ -1,0 +1,188 @@
+Verified 22 sensor files, click table, wear and pin manifests.
+tag rows unique leftover near skip wear middle early late
+
+extra grid wins from -E to +E by 0.1 s in each row
+106 five-mark matches 1
+106a 22859 22859 4667 4 0 77 4 177 117
+106b 27494 27494 5318 5 0 276 0 100 81
+106 matches early/late before calibration 50 2 unmatched by list 242 129
+106 calibration losses by list 0 0 lost matches 0 complete True
+single tag n A length direction flat
+106a 294 164.0 177.0 149.0 146.0
+106b 181 117.0 106.0 97.0 105.0
+106 single mean 0.602116 0.593838 0.521357 0.538355
+106 matched | wins losses ties | A, controls, other readings and pace
+A 34 18 0
+A-17 29 23 0
+A+17 25 27 0
+A-.25 23 29 0
+A+.25 15 37 0
+length 30 22 0
+direction 31 21 0
+flat 25 27 0
+pace 25 27 0
+106 first A loss 1 A wins, pace loses 18 pace wins, A loses 9 different tie status 0
+106 grid step, A and flat wins, grid ties 0
+A 30 34 31 31 32 29 35 30 33 33 35 33 28 32 31 37 35 31 30 32 34 34 39 34 32 34 29 35 32 32 36 32 38 34 34 31 32 31 36 36 32
+flat 29 23 30 32 31 26 28 30 30 31 27 26 29 32 30 29 27 29 30 30 25 30 32 30 27 29 28 35 31 29 29 28 35 32 28 30 28 29 31 29 27
+114 five-mark matches 6
+114a 26031 26031 4239 27 0 35 3 115 274
+114b 30547 30547 5731 21 0 3 0 233 260
+114 matches early/late before calibration 34 87 unmatched by list 268 372
+114 calibration losses by list 0 0 lost matches 0 complete True
+single tag n A length direction flat
+114a 389 267.0 221.0 258.0 259.0
+114b 493 377.0 274.0 351.0 350.0
+114 single mean 0.725541 0.561952 0.687603 0.687874
+114 matched | wins losses ties | A, controls, other readings and pace
+A 97 24 0
+A-17 67 54 0
+A+17 68 53 0
+A-.25 36 85 0
+A+.25 36 85 0
+length 88 33 0
+direction 78 43 0
+flat 83 38 0
+pace 92 29 0
+114 first A loss 10 A wins, pace loses 26 pace wins, A loses 21 different tie status 0
+114 grid step, A and flat wins, grid ties 0
+A 94 96 98 82 77 98 100 87 91 97 93 92 87 96 101 93 79 91 94 98 97 92 88 91 98 98 90 85 95 92 95 88 94 96 89 84 92 95 95 93 89
+flat 92 90 90 84 80 90 93 92 88 90 91 82 89 92 95 88 80 86 89 90 83 85 87 90 88 95 88 86 87 88 89 89 85 86 87 88 94 91 83 85 87
+100 five-mark matches 0
+100a 11118 11118 2574 0 0 53 3 104 18
+100b 28462 28462 5230 0 0 295 7 181 1
+100 matches early/late before calibration 24 0 unmatched by list 98 158
+100 calibration losses by list 104 181 lost matches 24 complete False
+INCOMPLETE, separate results only
+single tag n A length direction flat
+100a 18 15.0 5.0 14.0 13.0
+100b 1 1.0 0.0 1.0 1.0
+100 single mean 0.916667 0.138889 0.888889 0.861111
+100 no scoreable matched pairs
+extra INCONCLUSIVE. Descriptive only on complete dates. No panel decision.
+
+extra matched 173 per date 52 121
+single A length direction flat 0.663828 0.577895 0.60448 0.613115
+A -17 +17 -.25 +.25 length direction flat pace minA minFlat maxA maxFlat minDiff maxDiff
+106 0.653846 0.557692 0.480769 0.442308 0.288462 0.576923 0.596154 0.480769 0.480769 0.538462 0.442308 0.75 0.673077 -0.019231 0.211538
+114 0.801653 0.553719 0.561983 0.297521 0.297521 0.727273 0.644628 0.68595 0.760331 0.636364 0.661157 0.834711 0.785124 -0.041322 0.115702
+mean 0.72775 0.555706 0.521376 0.369914 0.292991 0.652098 0.620391 0.58336 0.62055 0.587413 0.551732 0.792355 0.7291 -0.030277 0.16362
+omit low 0.653846 0.553719 0.480769 0.297521 0.288462 0.576923 0.596154 0.480769 0.480769 0.538462 0.442308 0.75 0.673077 -0.041322 0.115702
+omit high 0.801653 0.557692 0.561983 0.442308 0.297521 0.727273 0.644628 0.68595 0.760331 0.636364 0.661157 0.834711 0.785124 -0.019231 0.211538
+linked 0.72775 0.555706 0.521376 0.369914 0.292991 0.652098 0.620391 0.58336 0.62055 0.587413 0.551732 0.792355 0.7291 -0.030277 0.16362
+central gains over 17, .25, pace 0.189209 0.396297 0.1072 pass NA
+omit low 0.134615 0.288462 0.041322 high 0.243802 0.504132 0.173077
+worst gains over 17, .25, pace 0.048872 0.25596 -0.033137 pass NA
+omit low 0.019231 0.173077 -0.123967 high 0.078512 0.338843 0.057692
+intact minus flat, omissions low/high, mean worst at same clock 0.14439 0.115702 0.173077 -0.030277 pass NA
+
+reference grid wins from -E to +E by 0.1 s in each row
+119 five-mark matches 501
+119a 34648 34648 7384 44 0 4 0 222 298
+119b 23139 23139 3891 45 0 0 0 90 266
+119 matches early/late before calibration 39 92 unmatched by list 389 225
+119 calibration losses by list 0 0 lost matches 0 complete True
+single tag n A length direction flat
+119a 520 359.0 281.0 334.0 341.0
+119b 356 233.0 198.0 234.0 231.0
+119 single mean 0.672439 0.548282 0.649806 0.652323
+119 matched | wins losses ties | A, controls, other readings and pace
+A 85 46 0
+A-17 55 76 0
+A+17 69 62 0
+A-.25 56 75 0
+A+.25 37 94 0
+length 66 65 0
+direction 86 45 0
+flat 87 44 0
+pace 91 40 0
+119 first A loss 3 A wins, pace loses 27 pace wins, A loses 33 different tie status 0
+119 grid step, A and flat wins, grid ties 0
+A 104 95 89 88 99 88 90 91 103 88 85 100 103 95 85 98 99 96 91 99 99
+flat 100 98 88 93 94 90 92 94 98 89 87 99 99 92 90 95 97 95 91 92 95
+061 five-mark matches 501
+061b 22812 22812 4908 26 0 86 0 169 92
+061c 24058 24058 4330 23 0 0 0 194 194
+061 matches early/late before calibration 101 58 unmatched by list 102 229
+061 calibration losses by list 0 0 lost matches 0 complete True
+single tag n A length direction flat
+061b 261 175.0 153.0 160.0 169.0
+061c 388 265.0 205.0 246.0 246.0
+061 single mean 0.676744 0.557279 0.623524 0.640765
+061 matched | wins losses ties | A, controls, other readings and pace
+A 119 40 0
+A-17 79 80 0
+A+17 80 79 0
+A-.25 57 102 0
+A+.25 51 108 0
+length 91 68 0
+direction 105 54 0
+flat 104 55 0
+pace 126 33 0
+061 first A loss 1 A wins, pace loses 24 pace wins, A loses 31 different tie status 0
+061 grid step, A and flat wins, grid ties 0
+A 119 114 108 115 111 121 121 113 125 110 119 115 114 118 119 112 107 116 116 110 103
+flat 109 99 101 107 107 113 100 107 109 110 104 107 101 110 113 100 97 107 109 109 93
+090 five-mark matches 465
+090a 28071 28071 6807 23 0 80 0 140 200
+090b 25531 25531 4891 31 0 0 0 193 206
+090 matches early/late before calibration 68 103 unmatched by list 169 228
+090 calibration losses by list 0 0 lost matches 0 complete True
+single tag n A length direction flat
+090a 340 198.0 178.0 203.0 205.0
+090b 399 225.0 244.0 205.0 213.0
+090 single mean 0.573131 0.567529 0.555422 0.568388
+090 matched | wins losses ties | A, controls, other readings and pace
+A 112 59 0
+A-17 88 83 0
+A+17 82 89 0
+A-.25 85 86 0
+A+.25 75 96 0
+length 99 72 0
+direction 105 66 0
+flat 111 60 0
+pace 81 90 0
+090 first A loss 3 A wins, pace loses 54 pace wins, A loses 23 different tie status 0
+090 grid step, A and flat wins, grid ties 0
+A 103 109 103 105 106 98 109 112 107 95 112 106 109 103 94 94 103 108 110 104 92
+flat 103 107 97 100 103 100 107 108 103 97 111 101 104 103 94 92 99 100 108 101 90
+091 five-mark matches 557
+091a 25788 25788 6300 27 1 47 4 140 187
+091b 24453 24453 6357 23 0 3 5 146 200
+091 matches early/late before calibration 61 72 unmatched by list 194 213
+091 calibration losses by list 0 0 lost matches 0 complete True
+single tag n A length direction flat
+091a 327 244.0 187.0 228.0 226.0
+091b 346 284.0 209.0 251.0 264.0
+091 single mean 0.783493 0.587956 0.711341 0.727069
+091 matched | wins losses ties | A, controls, other readings and pace
+A 113 20 0
+A-17 67 66 0
+A+17 64 69 0
+A-.25 22 111 0
+A+.25 33 100 0
+length 84 49 0
+direction 110 23 0
+flat 106 27 0
+pace 100 33 0
+091 first A loss 11 A wins, pace loses 26 pace wins, A loses 13 different tie status 0
+091 grid step, A and flat wins, grid ties 0
+A 118 119 117 121 122 116 115 119 122 116 113 116 119 121 116 111 117 117 122 118 117
+flat 111 114 109 117 114 109 107 117 115 111 106 106 115 118 109 106 112 110 117 110 109
+
+reference matched 594 per date 131 159 171 133
+single A length direction flat 0.676452 0.565261 0.635023 0.647136
+A -17 +17 -.25 +.25 length direction flat pace minA minFlat maxA maxFlat minDiff maxDiff
+119 0.648855 0.419847 0.526718 0.427481 0.282443 0.503817 0.656489 0.664122 0.694656 0.648855 0.664122 0.793893 0.763359 -0.038168 0.053435
+061 0.748428 0.496855 0.503145 0.358491 0.320755 0.572327 0.660377 0.654088 0.792453 0.647799 0.584906 0.786164 0.710692 0.0 0.132075
+090 0.654971 0.51462 0.479532 0.497076 0.438596 0.578947 0.614035 0.649123 0.473684 0.538012 0.526316 0.654971 0.649123 -0.011696 0.046784
+091 0.849624 0.503759 0.481203 0.165414 0.24812 0.631579 0.827068 0.796992 0.75188 0.834586 0.796992 0.917293 0.887218 0.015038 0.075188
+mean 0.725469 0.48377 0.497649 0.362115 0.322479 0.571668 0.689492 0.691081 0.678168 0.667313 0.643084 0.78808 0.752598 -0.008707 0.076871
+omit low 0.684084 0.473487 0.48796 0.317128 0.283773 0.551697 0.643634 0.655778 0.640073 0.611555 0.591781 0.745009 0.707724 -0.016621 0.058469
+omit high 0.751007 0.505078 0.503688 0.427683 0.347265 0.594284 0.714645 0.705068 0.74633 0.710413 0.682007 0.83245 0.78709 0.001114 0.0869
+linked 0.733122 0.488132 0.499481 0.360907 0.321904 0.571887 0.679787 0.67875 0.716263 0.660808 0.623691 0.787441 0.738629 -0.005804 0.095272
+central gains over 17, .25, pace 0.234759 0.383172 0.047301 pass False
+omit low 0.193965 0.296611 0.002639 high 0.260381 0.448518 0.078335
+worst gains over 17, .25, pace 0.176603 0.325016 -0.010855 pass False
+omit low 0.121436 0.224082 -0.042043 high 0.221826 0.409963 0.033744
+intact minus flat, omissions low/high, mean worst at same clock 0.034388 0.014404 0.05094 -0.008707 pass False

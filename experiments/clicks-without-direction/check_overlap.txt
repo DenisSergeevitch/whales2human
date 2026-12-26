@@ -1,0 +1,8 @@
+106 five-mark matches 1 blocks 177 117 100 81 scored 475 matches used / available 52 / 52
+114 five-mark matches 6 blocks 115 274 233 260 scored 882 matches used / available 121 / 121
+100 five-mark matches 0 blocks 104 18 181 1 scored 19 matches used / available 0 / 24
+119 five-mark matches 501 blocks 222 298 90 266 scored 876 matches used / available 131 / 131
+061 five-mark matches 501 blocks 169 92 194 194 scored 649 matches used / available 159 / 159
+090 five-mark matches 465 blocks 140 200 193 206 scored 739 matches used / available 171 / 171
+091 five-mark matches 557 blocks 140 187 146 200 scored 673 matches used / available 133 / 133
+80541 decisions agree, maximum absolute difference 5.58e-12

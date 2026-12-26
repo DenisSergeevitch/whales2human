@@ -118,10 +118,10 @@ def load(tag, file, bounds, order):
     return fs, data
 
 
-def shared(x, y, both=False):
+def fives(x, y, radius=3, both=False):
     """T-1338. Test the first-list floor alone and also both-list floors."""
     g, h = np.diff(x), np.diff(y)
-    lo, hi = (np.searchsorted(y[:-4], x[:-4] + k) for k in (-3, 3))
+    lo, hi = (np.searchsorted(y[:-4], x[:-4] + k) for k in (-radius, radius))
     i = np.repeat(np.arange(len(lo)), hi - lo)
     j = lo[i] + np.arange(len(i)) - np.r_[0, (hi - lo).cumsum()][i]
     good = np.ones(len(i), dtype=bool)
@@ -129,7 +129,12 @@ def shared(x, y, both=False):
         good &= (g[i + k] > 0.2) & (np.abs(g[i + k] - h[j + k]) < 0.002)
         if both:
             good &= h[j + k] > 0.2
-    pairs = {(x[p + k], y[q + k] - x[p + k]) for p, q in zip(i[good], j[good]) for k in range(5)}
+    return i[good], j[good]
+
+
+def shared(x, y, both=False):
+    i, j = fives(x, y, both=both)
+    pairs = {(x[p + k], y[q + k] - x[p + k]) for p, q in zip(i, j) for k in range(5)}
     chains = []
     for t, d in sorted(pairs):
         for chain in reversed(chains):
@@ -139,30 +144,38 @@ def shared(x, y, both=False):
             chain = []
             chains.append(chain)
         chain.append((t, d))
-    return int(good.sum()), [c for c in chains if len(c) >= 12]
+    return len(i), [c for c in chains if len(c) >= 12]
 
 
-def select(tags, times, rows, wear, offset=0):
-    """Block before masking. Keep common time, native sensor time and list owner."""
+def select(tags, times, rows, wear, offset=0, error=0):
+    """Block before masking. Positive error selects the stricter concurrent-plan screen."""
     streams = [times[tags[0]]]
     spans = []
     start, end = wear[tags[0]]
     skip = tags[0] == "091a"
     if len(tags) == 2:
         streams.append(times[tags[1]] + offset)
-        n, chains = shared(*streams)
-        other_n, other = shared(*streams, both=True)
-        print(
-            tags[0][:3],
-            "fives",
-            n,
-            other_n,
-            "chains",
-            [len(c) for c in chains],
-            "identical under both floors",
-            chains == other,
-        )
-        spans = [(c[0][0] - 60, c[-1][0] + 60) for c in chains]
+        if error:
+            x, y = streams
+            i, j = fives(x, y, radius=3 + error)
+            lo = np.minimum(x[i], y[j]) - (60 + error)
+            hi = np.maximum(x[i + 4], y[j + 4]) + (60 + error)
+            spans = list(zip(lo, hi))
+            print(tags[0][:3], "five-mark matches", len(spans))
+        else:
+            n, chains = shared(*streams)
+            other_n, other = shared(*streams, both=True)
+            print(
+                tags[0][:3],
+                "fives",
+                n,
+                other_n,
+                "chains",
+                [len(c) for c in chains],
+                "identical under both floors",
+                chains == other,
+            )
+            spans = [(c[0][0] - 60, c[-1][0] + 60) for c in chains]
         on, off = wear[tags[1]]
         start, end = max(start, on + offset), min(end + 11.23 * skip, off + offset)
     mid = (start + end) / 2
@@ -178,20 +191,21 @@ def select(tags, times, rows, wear, offset=0):
                 if any(first <= b and last >= a for a, b in spans):
                     lost["near"] += 1
                     continue
-                if skip and first <= 6443.23 + 18 and last >= 6432 - 18:
+                if skip and first <= 6443.23 + 18 + error and last >= 6432 - 18 - error:
                     lost["skip"] += 1
                     continue
                 local = [block - 11.23 if skip and first > 6443.23 else block]
                 if len(tags) == 2:
                     local.append(block - offset)
                 if any(
-                    v[0] < wear[k][0] + 48 or v[-1] > wear[k][1] - 48 for k, v in zip(tags, local)
+                    v[0] < wear[k][0] + 48 + error or v[-1] > wear[k][1] - 48 - error
+                    for k, v in zip(tags, local)
                 ):
                     lost["wear"] += 1
                     continue
-                if last < mid - 60:
+                if last < mid - 60 - 2 * error:
                     side = 0
-                elif first > mid + 60:
+                elif first > mid + 60 + 2 * error:
                     side = 1
                 else:
                     lost["middle"] += 1
