@@ -1,0 +1,13 @@
+# T-3112 · How many weeks carry the Blake estimate?
+
+26 December 2026 · @ignatnikitenko with Codex · Exploratory influence audit
+
+[The closest result](../../theories/failed/silent-neighbour.md) in [#3112](https://github.com/DenisSergeevitch/whales2human/pull/3112) reports +0.0337 for the 1,120 Blake listeners in 27 test weeks. We reuse those same weeks to ask whether the positive sign survives removal of any one or two weeks, as a broadly distributed excess might, or depends on particular weeks. The earlier largest-week deletion pooled all sites. I have seen the published scores, the 428-listener count, the scoring code and the first two non-Blake rows. No unused encounters, fit, new listener test or progress check.
+
+Use only the derived [weeks](results/weeks.csv) and [scores](results/score.txt) at f25cdeec1f5ba63adaeb9d0e7a58e33e332eafeb. Take every BLE row, any silence, including prior uses, excluding the development recorder as in the [original plan](plan.md). Retain its listener votes and assignments unchanged. At 8 s after the last click the other track at least 15° away is scored for movement towards the silent track over the next minute, adjusting for the preceding minute. One block is a place and ISO week of recording start. Label it by first_recording. Stop on missing dates, duplicate blocks, missing scores or count mismatch. No inference that tracks are unique whales or that silence reached a listener.
+
+[The exporter](silent.py) subtracts a common all-site moved-time mean. For each retained set subtract the full BLE listener-weighted mean of the CSV values from its listener-weighted mean and add +0.0337. This holds the original BLE moved-time comparison fixed. A new null after deletion could differ. Check the all-site weighted mean against +0.0128 within 0.00055. For each contrast use a worst-case rounding allowance of 0.00105 (two means rounded to 0.001 and the anchor to 0.0001).
+
+Enumerate all single and pair deletions. Report bounds across deletions, every nonpositive or ambiguous case, removed listener counts and dates. The sign survives only if every lower bound exceeds zero. An upper bound below zero refutes stability, otherwise a crossing is inconclusive. Also give the largest-week deletion (earliest on ties), equal-week mean on all weeks and each ISO year's listener-weighted mean against the same fixed comparison. Check extrema independently by direct summation. These are descriptive sensitivities, not confidence intervals. Test a persistent effect only on fresh recordings with their own shifted times.
+
+Run `python3 -I experiments/silent-neighbour/blake.py` from the repository root.
