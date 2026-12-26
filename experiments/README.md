@@ -51753,7 +51753,19 @@ No other inputs or manual scoring. Both sources are checksum checked.
 python -I experiments/depth_surprise.py "$D/clall.txt" "$D" --rows
 ```
 
-Expect 389 misses in 1,224 forecasts. Equal-date Brier scores in order
+For the [corrected forecast](../theories/failed/depth-surprise.md#corrected-depth-forecast)
+use the same inputs and [clock plan](depth-clock-plan.md).
+
+```sh
+python -I experiments/depth_surprise.py "$D/clall.txt" "$D" --repair --rows
+```
+
+Expect 321 misses in 1,030 forecasts and .219472, .190432, .190259,
+.189565 in the order below. The March-only run has 325 misses.
+The old to new counts give recipient, March-only miss flag and
+corrected miss flag. Rotated gives .190676 with the displaced cue.
+
+Without the repairs, expect 389 misses in 1,224 forecasts. Equal-date Brier scores in order
 are .216437 for training prevalence, .189344 for history, .189680
 with A's change and .189244 after removing B's latest pace from the
 full model. Cases give day, recipient, first-clock block start in

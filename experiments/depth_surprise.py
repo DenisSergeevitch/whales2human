@@ -53,7 +53,7 @@ def shared(x, y):
     return counts.max(initial=0) >= max(4, min(len(x), len(y))/5)
 
 
-def sample(data, root, shift=0):
+def sample(data, root, shift=0, repair=None):
     for day, offset in OFF.items():
         tags = sorted(k for k in S06 if k.startswith(day))
         tracks = [data[k] for k in tags]
@@ -73,7 +73,18 @@ def sample(data, root, shift=0):
             if shared(clicks[0][0], clicks[1][0]):
                 counts["shared"] += 2
                 continue
-            ix = local//(S//10)
+            # Click bins stay on the acoustic clocks. Convert only the
+            # pressure lookup, including the last-mark diagnostic.
+            skip = np.zeros(2, dtype=np.int64)
+            if repair and day == "078" and local[1]+40*S > 16346*S:
+                counts["march"] += 2
+                continue
+            if repair == "both" and day == "091" and local[0]+40*S >= 6432*S:
+                if local[0] < 644323*(S//100):
+                    counts["april"] += 2
+                    continue
+                skip[0] = 1123*(S//100)
+            ix = (local-skip)//(S//10)
             if any(i < 0 or i+300 >= len(p) for i, p in zip(ix, pressure)):
                 counts["edge"] += 2
                 continue
@@ -81,8 +92,8 @@ def sample(data, root, shift=0):
             if not np.isfinite(depth).all():
                 counts["pressure"] += 2
                 continue
-            for tag, c, p in zip(tags, clicks, pressure):
-                check[tag].append(abs(c[4]-p[c[3]//(S//10)]))
+            for tag, c, p, adjust in zip(tags, clicks, pressure, skip):
+                check[tag].append(abs(c[4]-p[(c[3]-adjust)//(S//10)]))
             for a, b in ((0, 1), (1, 0)):
                 if depth[b, -1] < 20:
                     counts["shallow"] += 1
@@ -165,18 +176,44 @@ def score(rows, details, extra=False):
         print("extreme", tag[i], t[i], a[i], b[i], miss[i], *pred[i, 1:3])
 
 
+def controls(data, root, rows):
+    print("March only")
+    march = list(sample(data, root, repair="march"))
+    score(march, False, True)
+    old = {(r[1], r[2]): r[8] > 2 for r in march}
+    flips = Counter()
+    by_tag = defaultdict(list)
+    rotated = []
+    for i, row in enumerate(rows):
+        key = row[1], row[2]
+        if key in old:
+            flips[row[1], int(old[key]), int(row[8] > 2)] += 1
+        by_tag[row[1]].append(i)
+        rotated.append((*row[:-1], row[-1].copy()))
+    print("old to new", sorted(flips.items()))
+    for indices in by_tag.values():
+        for i, previous in zip(indices, indices[-1:]+indices[:-1]):
+            rotated[i][-1][-1] = rows[previous][-1][-1]
+    print("rotated")
+    score(rotated, False, True)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("file", type=Path)
     parser.add_argument("root", type=Path)
     parser.add_argument("--rows", action="store_true")
+    parser.add_argument("--repair", action="store_const", const="both",
+                        help="apply the March and April pressure clock repairs")
     args = parser.parse_args()
     data = read(args.file)
-    rows = list(sample(data, args.root))
+    rows = list(sample(data, args.root, repair=args.repair))
     score(rows, args.rows)
+    if args.repair:
+        controls(data, args.root, rows)
     for d in OFF:
         print("refit without", d)
         score([r for r in rows if r[0] != d], False, True)
     for shift in (-2, 2):
         print("shift", shift)
-        score(list(sample(data, args.root, shift)), False, True)
+        score(list(sample(data, args.root, shift, args.repair)), False, True)
