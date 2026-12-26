@@ -157,7 +157,7 @@ Both readers read made-up calls that go on after the wide gap as ones that end m
 
 ### The call of the review
 
-It is `20190810_015712` at 420.3 s (dep03_s6). At the gap of 104 ms our program had not yet told this call from the one before it. Its row began 606 ms earlier and was only 19 dB over the noise, so W01 was not asked. It spoke at the next wide gap, but saw that one only when three more clicks had come. So this forecast is late, and it is open, too. The second reader spoke there in time and was wrong: 25 more clicks of its row followed.
+It is `20190810_015712` at 420.3 s (dep03_s6), line 1286 of [calls-1.csv](calls-1.csv). At the gap of 104 ms our program had not yet told this call from the one before it. Its row began 606 ms earlier and was only 19 dB over the noise, so W01 was not asked. It spoke at the next wide gap, but saw that one only when three more clicks had come. So this forecast is late, and it is open, too. The second reader spoke there in time and was wrong: 25 more clicks of its row followed.
 
 ## Is it more than counting?
 
