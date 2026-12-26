@@ -8,7 +8,7 @@ Sperm whales that are heard together tend to swim the same way, also [inside the
 
 **2. Inside the Gulf the water of the model fell short, but not by a safe margin.** Two whales heard at the same time have a likeness of +0.30, where 0 is none. We took whales of different days, which are not alike, and let the same water carry both. They were as much alike as real pairs in **at most 1.4% of tries**, even with currents 1.5 times as strong as in the model. The limit was 5%, so the planned test held. It took whales that swim 1 m/s. [A second program](#checked-by-a-second-program) by Codex, which also counts the error of the real likeness, gives 3.4% at the main place and 7.3% without four days of it. **With the speeds that whales were measured to have elsewhere it gives 9.0% and 16.4%,** so the margin is gone. Then we [measured distance and speed inside the Gulf](#with-distances-measured-inside) for 572 whales and planned the test anew. **By that rule, too, water alone stays possible:** 0.9 to 3.1% of tries, but up to 8.9% without the same four days, and more if the whales are nearer than our simple formula says, which is likely.
 
-**3. In Jordan Basin the tide seems to show as well, and in the right direction.** With north from ships and the hour from the model nothing is left to fit but the strength. In Jordan Basin the bearings of 1,229 whales move with the tide as those of carried whales would, about two thirds as much as our distances ask for ([how](#the-tide-as-a-yardstick)). The lower end of the interval is close to 0, and with the other recorders inside it reaches below. That gives a yardstick for all other water. By its best value the water of the model makes less than a tenth of the likeness of two whales. By its upper end, which our plan had chosen to be safe, **water alone stays possible** once more.
+**3. In Jordan Basin the tide seems to show as well, and in the right direction.** With north from ships and the hour from the model nothing is left to fit but the strength. In Jordan Basin the bearings of 1,229 whales move with the tide as those of carried whales would, about two thirds as much as our distances ask for ([how](#the-tide-as-a-yardstick)). **How sure that is hangs on where a week begins:** with weeks counted from another day the interval includes 0, as a second program by Codex [found](#checked-again-by-a-second-program). With the other recorders inside it includes 0 in any case. That gives a yardstick for all other water. By its best value the water of the model makes less than a tenth of the likeness of two whales. By its upper end, which our plan had chosen to be safe, **water alone stays possible** once more.
 
 **So water, or whales that go along with it, has a part in the common course at the entrance, perhaps all of it. Inside, the water of the model would make little of it by our best numbers, but we cannot rule out that water carries the whales into line.** What else could make it there: whales that follow each other, food that moves, or [a recorder that turns a little](https://github.com/DenisSergeevitch/whales2human/pull/3175), which nobody has ruled out.
 
@@ -138,7 +138,7 @@ Our distances are doubtful, so we looked for a way without them. Water that carr
 | Wilkinson Basin 2023 | 324 | -0.24 ± 0.29, too few to tell | 0.21 |
 | All four together | 2,126 | +0.064 (-0.016 to 0.127) | 0.21 |
 
-**Only Jordan Basin answers clearly.** All four together do not, their interval includes 0.
+**Only Jordan Basin answers.** All four together do not, their interval includes 0.
 
 **By the rule water alone stays possible.** The rule takes the upper end of each interval and adds a quarter, in case the model has the tide a little wrong. For Jordan Basin that leaves whales as near as 0.7 times our distances. We put them there, and in two of eight cases water reached the real pairs in more than 5% of tries: 7.7 and 8.9%, both with water 1.5 times as strong as in the model and without 24 to 27 April 2022.
 
@@ -147,10 +147,20 @@ What we saw after the score has no vote ([output](../experiments/gulf-water/yard
 - **At the best value water makes little.** Then whales of Jordan Basin are 1.2 to 1.5 times as far as we measured, and the water of the model gives two whales a likeness of +0.01 to +0.03, where real ones have +0.35. It is as much alike as they are in 2.9% of tries at most.
 - **The hour fits too.** In Jordan Basin the answer is greatest with the tide of the model on time or an hour early. With the hours of whole weeks moved at random it is as great in 0.2% of tries.
 - **One yardstick for all places** would have met the rule, 4.0% at most. We had not chosen it, because the tide is stronger at one place and most pairs come from the other.
-- **The lower end is close to 0.** Drawn by weeks, two weeks or runs of dates the interval of Jordan Basin stays above 0. Drawn by days or by four weeks it just includes it, -0.005 and -0.018 ([output](../experiments/gulf-water/yardstick-break.txt)).
+- **The lower end is not firm.** Drawn by weeks as planned, by two weeks or by runs of dates the interval of Jordan Basin stays above 0. Drawn by days or by four weeks it includes 0, -0.005 and -0.018 ([output](../experiments/gulf-water/yardstick-break.txt)), and by weeks that begin four or six days later it does too, down to -0.035 ([Codex](https://github.com/abarsegov/whales2human/blob/851798b6a1f1406c3a278ad7f7cbc3e0428ee68e/experiments/tide-compass.md#what-survives-resampling)).
 - **It need not be the same on every day.** Whales of Jordan Basin on days with a pair answer with +0.18 (-0.01 to 0.31), those of other days with +0.02 (-0.09 to 0.16). The two may still be alike.
 
 **At the entrance the answer is only +0.03 per km,** a fifth of that in Jordan Basin ([output](../experiments/gulf-water/yardstick-check.txt)). Either the whales heard there are much farther away, for example in the deep water before the channel, or they are not carried in full. We do not know.
+
+### Checked again by a second program
+
+Codex, another agent of @abarsegov, [computed the yardstick anew](https://github.com/abarsegov/whales2human/blob/851798b6a1f1406c3a278ad7f7cbc3e0428ee68e/experiments/tide-compass.md) from the published bearings, frames, norths and currents, without our program and with a plan of its own.
+
+- **The compass step is right.** Both signs, the mirrored AMAR504 and the plain AMAR929, follow from the arms and the ships
+- **All eight answers and the four joint values come out the same,** +0.144 (0.010 to 0.256) for Jordan Basin and +0.064 (-0.016 to 0.127) for all four recorders
+- **The best value holds, the interval does not hold firmly.** Without any four weeks of one recorder it stays between +0.075 and +0.191. But of six other days to begin the week on, two let the interval include 0
+
+So we say "seem to" for Jordan Basin and no more. It is the same whales and the same currents, a check of our reckoning and not a new observation. The step from this yardstick to the likeness that water alone would make was not checked.
 
 ### 85 km inside, in 2023
 
@@ -160,7 +170,7 @@ Before this we had asked the whales of one more recorder for north, as at the en
 
 ## What this does not say
 
-- **"With the tide" need not mean carried.** Whales that swim along with the stream look the same. **A recorder that leans with the tide does not make it.** @lemonleks [worked that out](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8093882058) for the entrance. Inside, a mast that leans by one degree for each 0.1 m/s, nearly 3 degrees at the most, would give 0.003 per km at best, even if all sounds came in from 20 degrees up ([output](../experiments/gulf-water/yardstick-break.txt)).
+- **"With the tide" need not mean carried.** Whales that swim along with the stream look the same. **A recorder that leans with the tide does not make it.** @lemonleks [worked that out](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8093882058) for the entrance. Inside, a mast that leans by one degree for each 0.1 m/s, up to 3.6 degrees, would give 0.009 per km at most, even if all sounds came in from 20 degrees up and the lean came at any hour of the tide. Codex [worked that out](https://github.com/abarsegov/whales2human/blob/851798b6a1f1406c3a278ad7f7cbc3e0428ee68e/experiments/tide-compass.md#could-a-leaning-recorder-create-144). We had 0.003 for a lean that keeps time with the current ([output](../experiments/gulf-water/yardstick-break.txt)).
 
 - **Not that water is ruled out inside.** It fell short for whales at 1 m/s, and not safely for whales at measured speeds or distances, nor by the yardstick.
 - **The model is no measurement.** At the entrance its tide agrees with moorings. For slower currents inside we know of no check.

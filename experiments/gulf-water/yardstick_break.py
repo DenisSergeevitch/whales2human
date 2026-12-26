@@ -3,7 +3,9 @@
     python3 yardstick_break.py RECORDER=NORTH:SWAPPED [...]
 
 A mast that leans by a small angle turns the bearing of a sound that comes in from a height above the horizon by lean x tan(height) x sin(bearing - direction of the lean).
-The lean follows the current, downstream, and is greatest with it. We put that turn into the bearings of the real whales, one height for all, and fit it as the score does."""
+The lean follows the current, downstream or across, without delay, and the sound is turned, not the recorder, which only changes the sign.
+Codex took every delay and direction and the full rotation and has up to 0.009 per km at 20 degrees (https://github.com/abarsegov/whales2human/blob/851798b6a1f1406c3a278ad7f7cbc3e0428ee68e/experiments/tide-compass.md).
+Here the lean is greatest with the current. We put that turn into the bearings of the real whales, one height for all, and fit it as the score does."""
 import json
 import sys
 
