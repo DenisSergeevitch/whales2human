@@ -182,6 +182,11 @@ def main():
     L.append(f"held-out gain {G:+.5f} over {len(dv)} dives; positive dates {pos}/5; two-stage bootstrap 2.5% {lo:+.5f} (seed 12345)")
     ok = lodo[j] > 0 and G > 0 and lo > 0 and pos >= 3
     L.append("recount verdict: " + ("HELD" if ok else ("FAILED" if G <= 0 else "NOT HELD")))
+    # POST HOC after review: the per-date gains, dives helped and the single-tag-date subset, recomputed here too
+    L.append("post hoc after review: " + "; ".join(f"{x} {np.mean([g[d] for d in dv if d[:8] == x]):+.5f}" for x in dates)
+             + f"; dives helped {sum(g[d] > 0 for d in dv)} of {len(dv)}")
+    single = [d for d in dv if d[:8] not in ("sw15_091", "sw15_100")]
+    L.append(f"post hoc after review: single-tag dates gain {np.mean([g[d] for d in single]):+.5f} over {len(single)} dives")
     Path(a.out).write_text("\n".join(L) + "\n")
     print("\n".join(L))
 

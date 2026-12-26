@@ -58480,7 +58480,7 @@ Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT da
 
 ## Caller click ascent
 
-[Result](../discoveries/click-pace-climb.md) · [Plan](caller-click-ascent/plan.md) · [Clock check](caller-click-ascent/clock_check.txt) · [Development run](caller-click-ascent/dev.txt) · [Held-out output](caller-click-ascent/result.txt) · [Post hoc checks](caller-click-ascent/robust.txt) · [Recount](caller-click-ascent/recount.txt). Inputs: `clall.txt` of [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales), SHA-256 `266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2`, in `D/S429C`; the 23 S06 prh files in `D/S06` (checked by `score.py` against `expected.sha256`). Python 3 with NumPy, SciPy and pandas. `D` is the data folder.
+[Result](../theories/current/click-pace-climb.md) · [Plan](caller-click-ascent/plan.md) · [Clock check](caller-click-ascent/clock_check.txt) · [Development run](caller-click-ascent/dev.txt) · [Held-out output](caller-click-ascent/result.txt) · [Post hoc checks](caller-click-ascent/robust.txt) · [Checks after review](caller-click-ascent/review_checks.txt) · [Recount](caller-click-ascent/recount.txt). Inputs: `clall.txt` of [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales), SHA-256 `266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2`, in `D/S429C`; the 23 S06 prh files in `D/S06` (checked by `score.py` against `expected.sha256`). Python 3 with NumPy, SciPy and pandas. `D` is the data folder.
 
 ```sh
 python3 -I experiments/caller-click-ascent/clock_check.py --data D --out experiments/caller-click-ascent/clock_check.txt
@@ -58488,6 +58488,7 @@ python3 -I experiments/caller-click-ascent/score.py --data D --dev-only --out ex
 python3 -I experiments/caller-click-ascent/score.py --data D --out experiments/caller-click-ascent/result.txt
 python3 -I experiments/caller-click-ascent/robust.py --data D --out experiments/caller-click-ascent/robust.txt
 python3 -I experiments/caller-click-ascent/recount.py --data D --out experiments/caller-click-ascent/recount.txt
+python3 -I experiments/caller-click-ascent/review_checks.py --data D --out experiments/caller-click-ascent/review_checks.txt
 ```
 
 Expect 94 development and 42 held-out dives, cue `C2_pace` chosen (+0.00012), held-out gain `+0.00110`, bootstrap `+0.00048 to +0.00157`, 5 of 5 dates and `VERDICT: HELD`; the recount prints the same gain and verdict. `robust.py` takes several minutes (200 rotations). No manual step. The held-out dates 2015-04-01, 2015-04-07, 2015-04-10, 2016-04-12 and 2016-05-12 are reused dates (see [Which recordings count](#which-recordings-count)).

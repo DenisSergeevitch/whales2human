@@ -5,3 +5,5 @@ C3_count: dev LODO mean gain -0.00017
 chosen: C2_pace
 held-out gain +0.00110 over 42 dives; positive dates 5/5; two-stage bootstrap 2.5% +0.00047 (seed 12345)
 recount verdict: HELD
+post hoc after review: sw15_091 +0.00139; sw15_097 +0.00028; sw15_100 +0.00135; sw16_103 +0.00155; sw16_133 +0.00036; dives helped 34 of 42
+post hoc after review: single-tag dates gain +0.00073 over 18 dives
