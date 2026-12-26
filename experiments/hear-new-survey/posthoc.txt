@@ -1,0 +1,59 @@
+POST HOC diagnostics (written after the primary verdict)
+
+D1 reference coverage, frozen library
+  S01 2005-2012 all rows incl. NOISE: n=4930 dates=83 coverage 0.9028 [0.8747, 0.9265]
+  S01 2005-2012 NOISE rows only: n=340 dates=51 coverage 0.2529 [0.1724, 0.3630]
+  S01 2014-2016 all rows: n=3789 dates=18 coverage 0.8799 [0.8432, 0.9252]
+  S01 2014-2016 without NOISE: n=3529 dates=18 coverage 0.9314 [0.9062, 0.9586]
+  S28V 2019-2020 (primary, repeated): coverage 0.7588
+
+D2 rhythm-only and tempo-only libraries (same radius rule)
+  rhythm only (g/D): training 0.9715; 2019-2020 0.8732
+  tempo only (ln D): training 0.9575; 2019-2020 0.8515
+
+D3 uncovered 2019-2020 codas with a template count: nearest type and tempo shift
+  uncovered with a template count: 1396; inside the rhythm-only region: 721
+  nearest 2+3: 340 codas; median ln D - template ln D = +0.200 (x1.221 duration); share longer 0.756
+  nearest 5R3: 244 codas; median ln D - template ln D = -0.175 (x0.839 duration); share longer 0.320
+  nearest 1+1+3: 151 codas; median ln D - template ln D = -0.250 (x0.779 duration); share longer 0.285
+  nearest 4R1: 131 codas; median ln D - template ln D = +1.062 (x2.891 duration); share longer 1.000
+  nearest 5R1: 111 codas; median ln D - template ln D = +0.681 (x1.975 duration); share longer 0.946
+  nearest 6i: 104 codas; median ln D - template ln D = +0.890 (x2.434 duration); share longer 1.000
+  nearest 5R2: 100 codas; median ln D - template ln D = +0.344 (x1.411 duration); share longer 0.930
+  nearest 3D: 86 codas; median ln D - template ln D = +0.067 (x1.069 duration); share longer 0.535
+
+D4 coverage by FVUnit (2019-2020)
+  unit 16: n=410 coverage 0.3561
+  unit 21: n=198 coverage 0.4848
+  unit 5: n=172 coverage 0.5465
+  unit 22: n=84 coverage 0.5595
+  unit 1: n=205 coverage 0.5610
+  unit J: n=44 coverage 0.5909
+  unit A: n=327 coverage 0.6024
+  unit N-Z: n=40 coverage 0.6500
+  unit 8: n=194 coverage 0.7526
+  unit 4: n=369 coverage 0.7561
+  unit 7-18: n=167 coverage 0.7784
+  unit 15: n=231 coverage 0.7792
+  unit 20-Y: n=314 coverage 0.7803
+  unit 6: n=180 coverage 0.7833
+  unit 7: n=116 coverage 0.8017
+  unit K: n=231 coverage 0.8095
+  unit 7-18-J: n=181 coverage 0.8177
+  unit 19-L: n=300 coverage 0.8400
+  unit 2: n=163 coverage 0.8528
+  unit 14: n=198 coverage 0.8535
+  unit F-U: n=212 coverage 0.8585
+  unit 12: n=598 coverage 0.8629
+  unit 3: n=44 coverage 0.8636
+  unit UNK: n=110 coverage 0.8636
+  unit 23: n=59 coverage 0.8644
+  unit 10-13: n=217 coverage 0.8802
+  unit 18-J: n=118 coverage 0.8814
+  unit 10-11: n=125 coverage 0.9280
+  unit X: n=212 coverage 0.9292
+  unit N: n=148 coverage 0.9324
+  unit 18: n=46 coverage 0.9348
+  unit L: n=67 coverage 0.9403
+  unit 12-Y: n=31 coverage 0.9677
+  unit A-J-N-Z: n=70 coverage 1.0000
