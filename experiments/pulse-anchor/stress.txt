@@ -1,0 +1,86 @@
+bout 2092 sites 18 tests [2103, 2104, 2105, 2106, 2107, 2108, 2109, 2110, 2111, 2112, 2113, 2114, 2115, 2116, 2117]
+3 clean agree highA highB changedA changedB maeAB maeBA 15 15 15 0 0 4.116667 3.500000
+  ranks a,b 222222222222222 222222222222222
+  single371 18 of 18 empty high b 0
+    agree [(15, 18)]
+    highA min mean max 15.000000 15.000000 15.000000
+    highB min mean max 15.000000 15.000000 15.000000
+    changedA min mean max 0.000000 0.000000 0.000000
+    changedB min mean max 0.000000 0.000000 0.000000
+    maeAB min mean max 4.116667 4.130556 4.183333
+    maeBA min mean max 3.500000 3.516667 3.533333
+  single555 18 of 18 empty high b 0
+    agree [(15, 18)]
+    highA min mean max 15.000000 15.000000 15.000000
+    highB min mean max 15.000000 15.000000 15.000000
+    changedA min mean max 0.000000 0.000000 0.000000
+    changedB min mean max 0.000000 0.000000 0.000000
+    maeAB min mean max 4.116667 4.130556 4.183333
+    maeBA min mean max 3.500000 3.516667 3.533333
+  double 306 of 306 empty high b 306
+    agree [(0, 306)]
+    highA min mean max 15.000000 15.000000 15.000000
+    highB min mean max 0.000000 0.000000 0.000000
+    changedA min mean max 0.000000 0.000000 0.000000
+    changedB min mean max 15.000000 15.000000 15.000000
+    maeAB min mean max 4.116667 4.156209 4.333333
+    maeBA min mean max 4.933333 6.154139 7.716667
+4 clean agree highA highB changedA changedB maeAB maeBA 15 15 15 0 0 4.116667 3.500000
+  ranks a,b 222222222222222 222222222222222
+  single371 18 of 18 empty high b 0
+    agree [(15, 18)]
+    highA min mean max 15.000000 15.000000 15.000000
+    highB min mean max 15.000000 15.000000 15.000000
+    changedA min mean max 0.000000 0.000000 0.000000
+    changedB min mean max 0.000000 0.000000 0.000000
+    maeAB min mean max 4.116667 4.130556 4.183333
+    maeBA min mean max 3.500000 3.516667 3.533333
+  single555 18 of 18 empty high b 0
+    agree [(15, 18)]
+    highA min mean max 15.000000 15.000000 15.000000
+    highB min mean max 15.000000 15.000000 15.000000
+    changedA min mean max 0.000000 0.000000 0.000000
+    changedB min mean max 0.000000 0.000000 0.000000
+    maeAB min mean max 4.116667 4.130556 4.183333
+    maeBA min mean max 3.500000 3.516667 3.533333
+  double 306 of 306 empty high b 0
+    agree [(15, 306)]
+    highA min mean max 15.000000 15.000000 15.000000
+    highB min mean max 15.000000 15.000000 15.000000
+    changedA min mean max 0.000000 0.000000 0.000000
+    changedB min mean max 0.000000 0.000000 0.000000
+    maeAB min mean max 4.116667 4.156209 4.333333
+    maeBA min mean max 3.500000 3.596078 3.833333
+5 clean agree highA highB changedA changedB maeAB maeBA 15 15 15 0 0 4.116667 3.500000
+  ranks a,b 222222222222222 222222222222222
+  single371 18 of 18 empty high b 0
+    agree [(15, 18)]
+    highA min mean max 15.000000 15.000000 15.000000
+    highB min mean max 15.000000 15.000000 15.000000
+    changedA min mean max 0.000000 0.000000 0.000000
+    changedB min mean max 0.000000 0.000000 0.000000
+    maeAB min mean max 4.116667 4.130556 4.183333
+    maeBA min mean max 3.500000 3.516667 3.533333
+  single555 18 of 18 empty high b 0
+    agree [(15, 18)]
+    highA min mean max 15.000000 15.000000 15.000000
+    highB min mean max 15.000000 15.000000 15.000000
+    changedA min mean max 0.000000 0.000000 0.000000
+    changedB min mean max 0.000000 0.000000 0.000000
+    maeAB min mean max 4.116667 4.130556 4.183333
+    maeBA min mean max 3.500000 3.516667 3.533333
+  double 306 of 306 empty high b 0
+    agree [(15, 306)]
+    highA min mean max 15.000000 15.000000 15.000000
+    highB min mean max 15.000000 15.000000 15.000000
+    changedA min mean max 0.000000 0.000000 0.000000
+    changedB min mean max 0.000000 0.000000 0.000000
+    maeAB min mean max 4.116667 4.156209 4.333333
+    maeBA min mean max 3.500000 3.596078 3.833333
+bout 2173 sites 16 tests [2193, 2194, 2195, 2196, 2197, 2198, 2199, 2200, 2201, 2202, 2203, 2204, 2205, 2206, 2207]
+3 clean agree highA highB changedA changedB maeAB maeBA 7 8 0 0 0 4.866667 11.816667
+  ranks a,b 222121212121211 111111111111111
+4 clean agree highA highB changedA changedB maeAB maeBA 14 8 7 0 0 4.866667 4.933333
+  ranks a,b 222121212121211 122121212121211
+5 clean agree highA highB changedA changedB maeAB maeBA 14 8 7 0 0 4.866667 4.366667
+  ranks a,b 222121212121211 122121212121211

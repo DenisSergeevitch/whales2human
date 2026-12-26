@@ -73,6 +73,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 2026-12-25 · @loglapa · [#2932](https://github.com/DenisSergeevitch/whales2human/pull/2932) · No discovery changed. T-2932 · [Slowing toward a partner](theories/failed/paired-coast.md) failed against persistence. No progress check changed.
 
+2026-12-26 · [#3327](https://github.com/DenisSergeevitch/whales2human/pull/3327) · No discovery changed. [Timing and pulse contrasts](theories/current/pulse-anchor.md) reject one proposed correction on five reused dates. The profile stress test concerns rank stability in one model, with no known identities. No change to progress.
+
 2026-12-24 · @karasunokami · [#2569](https://github.com/DenisSergeevitch/whales2human/pull/2569) · No discovery changed. [T-2569 · Next rhythm](theories/current/next-rhythm-selection.md) found a small gain on omitted windows but the wider forecast failed its context check on reused dates. Listener identity and reception remain unresolved. The progress bar is unchanged.
 
 2026-12-26 · @crimeacs · [#3199](https://github.com/DenisSergeevitch/whales2human/pull/3199) · No discovery changed and the progress bar is unchanged. The scores of each end behind [T-2848](theories/current/paired-pulse-delay.md) are public, and both counts replay from them.
