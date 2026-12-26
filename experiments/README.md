@@ -26014,6 +26014,20 @@ case line gives delay, ordered tags, one-based mtab positions A and B,
 regular time, absolute pitch, joint and extended predictions and
 squared error saved. Negative savings mark all misses.
 
+## T-480 Search clicks and heading
+
+[Question and results](../theories/failed/search-heading.md) ·
+[Plan](search-heading/plan.md) · [Download, commands and checks](search-heading/README.md)
+· [Hashes](search-heading/files.sha256). With [Marques's click table](../SOURCES.md#s480c-dominica-search-clicks)
+and [Jacobs et al.'s paired tags](../SOURCES.md#s06-depth-and-posture),
+predict whether B turns toward A's fixed earlier heading. The match
+raised Brier loss on 2,425 development forecasts and 506 April 1
+forecasts on the original clocks. In the [post hoc clock replay](search-heading/README.md#post-hoc-clock-replay),
+development still loses with every March clock tested. On April 1,
+aligning 091a alone gives 521 forecasts and a 0.10% saving. The two
+[119b repairs](search-heading/README.md#retest-with-the-compass-correction)
+give small losses instead.
+
 ## First to 30 m
 
 Use fresh output paths and an isolated Python 3.14.6 environment.
