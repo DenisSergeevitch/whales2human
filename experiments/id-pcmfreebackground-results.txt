@@ -1,0 +1,6 @@
+clips, marks, max profile discrepancy 231 1275 1.6653345369377348e-16
+runs, detections 116 8428
+retained, lost only via shared clock 889 4
+remaining per clip [(0, 2), (1, 14), (2, 24), (3, 32), (4, 66), (5, 91), (6, 2)]
+complete, clips 0 159
+complete, clips 1 88
