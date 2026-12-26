@@ -1,4 +1,6 @@
 # Reproduce the findings
+
+[T-3582 · The old beat after an early peak](../theories/current/early-peak.md) · [Plan](early-peak/plan.md) · [Audio replay and independent check](early-peak/README.md). Run `python3 -I experiments/early-peak/replay.py` with Python 3.12 and NumPy. Expect gains of 26.177 and 11.286 points and `INCONCLUSIVE`.
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
 **Inputs.** [`tools/originals.py`](../tools/originals.md) fetches the original files that a study pins, for example `python3 tools/originals.py get "$D" experiments/duet` ([#3093](https://github.com/DenisSergeevitch/whales2human/pull/3093)).
