@@ -1,0 +1,67 @@
+== corrections.py tables
+1. How often is the loss of a moved table as large as the printed one or larger (as it stands, not scaled), and how often 7% or more?
+   T-2752 days: as large as 12.4% in 1 of 400 (0.2%), 7% or more in 41 (10%)
+   T-2752 year: as large as 12.4% in 2 of 400 (0.5%), 7% or more in 23 (6%)
+   T-2769 days: as large as 23.8% in 0 of 400 (0.0%), 7% or more in 5 (1%)
+   T-2769 year: as large as 23.8% in 0 of 400 (0.0%), 7% or more in 1 (0%)
+   T-2672 days: as large as 6.7% in 83 of 400 (20.8%), 7% or more in 78 (20%)
+   T-2672 year: as large as 6.7% in 133 of 400 (33.2%), 7% or more in 130 (32%)
+   T-2706 days: as large as 0.8% in 132 of 400 (33.0%), 7% or more in 5 (1%)
+   T-2757 days: as large as 6.8% in 70 of 400 (17.5%), 7% or more in 68 (17%)
+   T-2757 year: as large as 6.8% in 54 of 400 (13.5%), 7% or more in 51 (13%)
+   T-2777 days: as large as 8.6% in 10 of 400 (2.5%), 7% or more in 22 (6%)
+   T-2777 year: as large as 8.6% in 3 of 400 (0.8%), 7% or more in 20 (5%)
+2. Tables with one first move kept together (days: 94 moves possible). Share of false answers, 95% range from 10,000 draws of moves; smallest share "as far off" that so many moves can give, and the same times seven
+   T-2752: 91 first moves; false answers 1.5% (0.0 to 3.6), one table a move 1.5%, its lower Wilson end 0.3%; floor 1/92 = 0.011, times seven 0.08
+   T-2769: 93 first moves; false answers 0.2% (0.0 to 0.8), one table a move 0.2%, its lower Wilson end 0.0%; floor 1/94 = 0.011, times seven 0.07
+   T-2672: 93 first moves; false answers 1.2% (0.3 to 2.4), one table a move 1.3%, its lower Wilson end 0.3%; floor 1/94 = 0.011, times seven 0.07
+   T-2706: 92 first moves; false answers 0.0% (0.0 to 0.0), one table a move 0.0%, its lower Wilson end 0.0%; floor 1/93 = 0.011, times seven 0.08
+   T-2757: 93 first moves; false answers 1.0% (0.0 to 2.4), one table a move 1.1%, its lower Wilson end 0.2%; floor 1/94 = 0.011, times seven 0.07
+   T-2774: 93 first moves; false answers 8.5% (5.1 to 12.3), one table a move 7.6%, its lower Wilson end 3.7%; floor 1/94 = 0.011, times seven 0.07
+   T-2777: 92 first moves; false answers 0.8% (0.0 to 1.7), one table a move 0.8%, its lower Wilson end 0.1%; floor 1/93 = 0.011, times seven 0.08
+   T-2757 year, false answers as printed: 194 first moves; 1.8% (0.5 to 3.1)
+   T-2757 year, false answers with a word for a gain: 194 first moves; 11.0% (7.9 to 14.4)
+   T-2774 year, false answers as printed: 192 first moves; 6.0% (3.8 to 8.5)
+   T-2774 year, false answers with a word for a gain: 192 first moves; 6.0% (3.8 to 8.5)
+   T-2769: largest loss in 800 moved tables 10.4%, largest gain 11.9%, page 23.8%
+3. The planned grade with a word for a gain on every page (10% or more too many and the range wholly below 0, as in T-2774)
+   T-2672 days: gain 8, loss 5 of 400, clean
+   T-2672 year: gain 11, loss 7 of 400, clean
+   T-2706 days: gain 12, loss 0 of 400, clean
+   T-2757 days: gain 6, loss 4 of 400, clean
+   T-2757 year: gain 37, loss 7 of 400, biased
+   biased pages 2: misleads
+4. Only the four pages that do not wait for a review (T-2769, T-2672, T-2757, T-2774), grades of the plan
+   {'T-2769': ['clean', 'clean'], 'T-2672': ['clean', 'clean'], 'T-2757': ['clean', 'clean'], 'T-2774': ['biased', 'in between']} -> mixed, since one is biased. "Sound" needs five clean pages and was out of reach with four
+5. Six pages without T-2769: what remains of the loss, and of loss minus mirror, weighted by 1 / scatter squared (gales as planned)
+   days, loss: +6.1 (+2.1 to +10.1)
+   days, loss minus mirror: +6.1 (-0.3 to +12.5)
+   year, loss: +6.2 (+1.9 to +10.4)
+   year, loss minus mirror: +6.5 (-0.0 to +13.1)
+
+== corrections.py bunches
+Arrivals of the scored tables, first 20 seeds of each set. Whole: bunches of arrivals no more than 3 days apart (T-2777: 7) in which all move by one number of days
+T-2752 days: 298 arrivals, 298 find a date, 0 left out; largest group with one move 256 (86%); 5 different moves in a table; neighbours that keep one move 85%; bunches of two or more that stay whole 80% of 75
+T-2752 year: 298 arrivals, 298 find a date, 0 left out; largest group with one move 142 (48%); 8 different moves in a table; neighbours that keep one move 85%; bunches of two or more that stay whole 79% of 75
+T-2769 days: 1552 arrivals, 1313 find a date, 239 left out; largest group with one move 561 (36%); 42 different moves in a table; neighbours that keep one move 30%; bunches of two or more that stay whole 16% of 32
+T-2769 year: 1552 arrivals, 1422 find a date, 130 left out; largest group with one move 469 (30%); 50 different moves in a table; neighbours that keep one move 39%; bunches of two or more that stay whole 5% of 32
+T-2672 days: 252 arrivals, 248 find a date, 4 left out; largest group with one move 157 (62%); 11 different moves in a table; neighbours that keep one move 61%; bunches of two or more that stay whole 52% of 50
+T-2672 year: 252 arrivals, 230 find a date, 22 left out; largest group with one move 66 (26%); 17 different moves in a table; neighbours that keep one move 75%; bunches of two or more that stay whole 69% of 50
+T-2706 days: 2224 arrivals, 1562 find a date, 662 left out; largest group with one move 696 (31%); 37 different moves in a table; neighbours that keep one move 34%; bunches of two or more that stay whole 15% of 74
+T-2757 days: 194 arrivals, 192 find a date, 2 left out; largest group with one move 100 (51%); 16 different moves in a table; neighbours that keep one move 47%; bunches of two or more that stay whole 31% of 35
+T-2757 year: 194 arrivals, 170 find a date, 24 left out; largest group with one move 77 (40%); 19 different moves in a table; neighbours that keep one move 41%; bunches of two or more that stay whole 25% of 35
+T-2774 days: 588 arrivals, 551 find a date, 37 left out; largest group with one move 241 (41%); 31 different moves in a table; neighbours that keep one move 42%; bunches of two or more that stay whole 39% of 72
+T-2774 year: 588 arrivals, 502 find a date, 86 left out; largest group with one move 133 (23%); 40 different moves in a table; neighbours that keep one move 31%; bunches of two or more that stay whole 28% of 72
+T-2777 days: 263 arrivals, 257 find a date, 6 left out; largest group with one move 114 (43%); 15 different moves in a table; neighbours that keep one move 38%; bunches of two or more that stay whole 37% of 39
+T-2777 year: 263 arrivals, 259 find a date, 4 left out; largest group with one move 77 (29%); 22 different moves in a table; neighbours that keep one move 39%; bunches of two or more that stay whole 33% of 39
+
+== corrections.py gales
+Planned landing rule. Scored: which moved gales count. In the wind table: which moved gales are written in and so change the comparison hours
+days, all written in, all scored (the score): 549 moved gales, 487 scored, mean -3.5 (-4.4 to -2.5, by first move) sd 4.8, false gain 9.5% loss 0.5%
+days, all written in, a random 43% scored: 549 moved gales, 209 scored, mean -3.4 (-4.6 to -2.2, by first move) sd 7.3, false gain 7.5% loss 2.0%
+days, a random 43% written in, all of these scored: 236 moved gales, 214 scored, mean -1.6 (-2.5 to -0.7, by first move) sd 5.8, false gain 3.0% loss 0.5%
+days, a random 20% written in, all of these scored: 109 moved gales, 100 scored, mean -1.0 (-2.2 to +0.2, by first move) sd 8.9, false gain 2.5% loss 3.0%
+year, all written in, all scored (the score): 502 moved gales, 451 scored, mean -2.5 (-3.2 to -1.8, by first move) sd 5.1, false gain 6.0% loss 0.5%
+year, all written in, a random 43% scored: 502 moved gales, 194 scored, mean -2.4 (-3.4 to -1.3, by first move) sd 7.8, false gain 5.0% loss 3.0%
+year, a random 43% written in, all of these scored: 216 moved gales, 200 scored, mean -0.4 (-1.3 to +0.5, by first move) sd 6.1, false gain 2.5% loss 0.5%
+year, a random 20% written in, all of these scored: 100 moved gales, 93 scored, mean -0.4 (-1.7 to +1.1, by first move) sd 9.3, false gain 5.0% loss 5.5%

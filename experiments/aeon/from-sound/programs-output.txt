@@ -1,0 +1,393 @@
+######## pairs of the table
+common part ['0.374', '0.241', '0.555', '238.000', '26.000'] recordings with a pair 155 {'p': {'AMAR504': 4, 'AMAR507': 80, 'AMAR679': 1, 'AMAR929': 153}, 'r': {'AMAR504': 4, 'AMAR507': 66, 'AMAR679': 1, 'AMAR929': 84}}
+whole tracks ['0.286', '0.113', '0.467', '239.000', '26.000'] recordings with a pair 156 {'p': {'AMAR504': 4, 'AMAR507': 81, 'AMAR679': 1, 'AMAR929': 153}, 'r': {'AMAR504': 4, 'AMAR507': 67, 'AMAR679': 1, 'AMAR929': 84}}
+weight in heaviest 20/40/60/80 recordings [np.float64(0.41), np.float64(0.61), np.float64(0.78), np.float64(0.88)]
+
+######## first run
+aeon2-AMAR507 turn: mirror 1 -19.8 score 0.87
+aeon2-ecs-AMAR507 turn: mirror -1 -137.2 score 0.97
+aeon3-geb-AMAR679 turn: mirror -1 +35.7 score 0.76
+aeon4-job-AMAR929 turn: mirror -1 +47.0 score 0.84
+aeon5-wib-AMAR504 turn: mirror -1 +125.0 score 0.82
+ALL: table whales 436, found 430 (99%), bearing within 3 deg 97%, drift r 0.82 (common part 0.90), same sign 98% of 170 clear ones
+aeon2-AMAR507: table whales 82, found 81 (99%), bearing within 3 deg 93%, drift r 0.91 (common part 0.92), same sign 100% of 33 clear ones
+aeon2-ecs-AMAR507: table whales 103, found 103 (100%), bearing within 3 deg 100%, drift r 0.47 (common part 0.83), same sign 89% of 27 clear ones
+aeon3-geb-AMAR679: table whales 2, found 2 (100%), bearing within 3 deg 50%, drift r -1.00 (common part 1.00), same sign nan% of 0 clear ones
+aeon4-job-AMAR929: table whales 234, found 229 (98%), bearing within 3 deg 98%, drift r 0.90 (common part 0.94), same sign 100% of 108 clear ones
+aeon5-wib-AMAR504: table whales 15, found 15 (100%), bearing within 3 deg 87%, drift r -0.20 (common part -0.29), same sign 50% of 2 clear ones
+my whales 600 of them not in the table 186
+
+######## lists
+531 217 314 others +0.0705 matched +0.3390
+
+######## round2
+== 1 plan rows
+all sampled whales: found 430 of 436, within 3 deg 416 of 430, drift r 0.817, same sign 166 of 170
+whales of table pairs: found 364 of 370, within 3 deg 356 of 364, drift r 0.843, same sign 148 of 149
+  whales of table pairs, one track for one whale: 355 of 370
+  aeon2-AMAR507: found 81 of 82, within 3 deg 75 of 81, drift r 0.913, same sign 33 of 33
+  aeon2-ecs-AMAR507: found 103 of 103, within 3 deg 103 of 103, drift r 0.471, same sign 24 of 27
+  aeon3-geb-AMAR679: found 2 of 2, within 3 deg 1 of 2, drift r -1.000, same sign 0 of 0
+  aeon4-job-AMAR929: found 229 of 234, within 3 deg 224 of 229, drift r 0.902, same sign 108 of 108
+  aeon5-wib-AMAR504: found 15 of 15, within 3 deg 13 of 15, drift r -0.200, same sign 1 of 2
+== 2 both matchings: score with and without the pairs the table lacks
+the planned comparison, a shared pair marked as in after.py (a track that stands for two whales counts for one of them)
+  pairs the table has too [Thu]: +0.3109 (+0.1313 to +0.5063), 215 pairs, 25 weeks
+  pairs the table lacks [Thu]: +0.0986 (-0.0394 to +0.2937), 316 pairs, 23 weeks
+  all my pairs [Thu]: +0.1958 (+0.0737 to +0.3706), 531 pairs, 25 weeks
+  pairs the table has too [Mon]: +0.3109 (+0.1346 to +0.4941), 215 pairs, 24 weeks
+  pairs the table lacks [Mon]: +0.0986 (-0.0179 to +0.2894), 316 pairs, 23 weeks
+  all my pairs [Mon]: +0.1958 (+0.0675 to +0.3744), 531 pairs, 24 weeks
+first matching (a track may stand for several whales) : whales with a track 430 , tracks with a whale 414 , tracks without 186
+  pairs the table has too [Thu]: +0.3054 (+0.1208 to +0.5000), 222 pairs, 25 weeks
+  pairs the table lacks [Thu]: +0.0960 (-0.0331 to +0.2889), 309 pairs, 23 weeks
+  all my pairs [Thu]: +0.1958 (+0.0737 to +0.3706), 531 pairs, 25 weeks
+  pairs with a track without a partner [Thu]: +0.0977 (-0.0446 to +0.3333), 286 pairs, 23 weeks
+  of the lacking pairs, both tracks with a partner: 23
+one track for one whale : whales with a track 418 , tracks with a whale 418 , tracks without 182
+  pairs the table has too [Thu]: +0.3293 (+0.1353 to +0.5357), 219 pairs, 25 weeks
+  pairs the table lacks [Thu]: +0.0770 (-0.0639 to +0.2468), 312 pairs, 23 weeks
+  all my pairs [Thu]: +0.1958 (+0.0737 to +0.3706), 531 pairs, 25 weeks
+  pairs with a track without a partner [Thu]: +0.0696 (-0.1095 to +0.2946), 283 pairs, 23 weeks
+  of the lacking pairs, both tracks with a partner: 29
+== 5 one change at a time, on the same pairs
+[Thu] your table, all its pairs: +0.3742, 238 pairs
+[Thu] your table, only the pairs of the next lines: +0.3493, 217 pairs; change -0.0250 (-0.0791 to +0.0130)
+[Thu] ... and only the half minutes in which my track is there too: +0.3493, 217 pairs; change +0.0001 (-0.0001 to +0.0002)
+[Thu] ... with my directions: +0.4409, 217 pairs; change +0.0915 (-0.0585 to +0.2331)
+[Thu] ... with my whole tracks: +0.3390, 217 pairs; change -0.1018 (-0.2259 to -0.0254)
+[Thu] and my other pairs of two of your whales: +0.3089, 248 pairs; change -0.0302 (-0.0956 to +0.0119)
+[Thu] and my pairs with a track that has no partner: +0.1958, 531 pairs; change -0.1130 (-0.2346 to +0.0215)
+[Mon] your table, all its pairs: +0.3742, 238 pairs
+[Mon] your table, only the pairs of the next lines: +0.3493, 217 pairs; change -0.0250 (-0.0809 to +0.0128)
+[Mon] ... and only the half minutes in which my track is there too: +0.3493, 217 pairs; change +0.0001 (-0.0001 to +0.0002)
+[Mon] ... with my directions: +0.4409, 217 pairs; change +0.0915 (-0.0552 to +0.2326)
+[Mon] ... with my whole tracks: +0.3390, 217 pairs; change -0.1018 (-0.2302 to -0.0212)
+[Mon] and my other pairs of two of your whales: +0.3089, 248 pairs; change -0.0302 (-0.1038 to +0.0372)
+[Mon] and my pairs with a track that has no partner: +0.1958, 531 pairs; change -0.1130 (-0.2415 to +0.0347)
+== 6 shortest track
+tracks by number of steps {4: 11, 5: 60, 6: 52, 7: 48}
+five steps or more [Thu]: +0.1926 (+0.0678 to +0.3743), 519 pairs, 25 weeks
+== 7 Wilkinson Basin
+clear drifts in the table, plain error 4 of 15
+  error as in far.py 3
+  my pairs there: 16, -0.0211; the pairs that the table has too: 4, -0.2264
+  table: 4, -1.0000
+== 8 the season 2024-25, 85 km inside, both weeks
+  table [Mon]: +0.4361 (+0.2649 to +0.7805), 43 pairs, 11 weeks
+  mine [Mon]: -0.0015 (-0.1493 to +0.5052), 156 pairs, 11 weeks
+  strict3 [Mon]: +0.4305 (-0.1957 to +0.9973), 26 pairs, 8 weeks
+  strict6 [Mon]: +0.3370 (-0.2114 to +0.9973), 29 pairs, 8 weeks
+  loose3 [Mon]: +0.1066 (-0.3819 to +0.5655), 40 pairs, 10 weeks
+  strict3-faint [Mon]: +0.1093 (-0.3837 to +0.7489), 64 pairs, 11 weeks
+  first-loud [Mon]: +0.2426 (-0.1914 to +0.5303), 65 pairs, 10 weeks
+  table [Thu]: +0.4361 (+0.2508 to +0.7915), 43 pairs, 9 weeks
+  mine [Thu]: -0.0015 (-0.2014 to +0.4848), 156 pairs, 9 weeks
+  strict3 [Thu]: +0.4305 (+0.1208 to +0.9962), 26 pairs, 7 weeks
+  strict6 [Thu]: +0.3370 (+0.0306 to +0.9964), 29 pairs, 7 weeks
+  loose3 [Thu]: +0.1066 (-0.3357 to +0.5435), 40 pairs, 9 weeks
+  strict3-faint [Thu]: +0.1093 (-0.2141 to +0.7745), 64 pairs, 9 weeks
+  first-loud [Thu]: +0.2426 (-0.0707 to +0.5499), 65 pairs, 9 weeks
+== 9 all places, both weeks
+  table [Mon]: +0.3742 (+0.2555 to +0.5359), 238 pairs, 25 weeks
+  mine [Mon]: +0.1958 (+0.0675 to +0.3744), 531 pairs, 24 weeks
+  strict3 [Mon]: +0.4125 (+0.1996 to +0.6482), 223 pairs, 21 weeks
+  strict6 [Mon]: +0.3567 (+0.1801 to +0.5748), 223 pairs, 21 weeks
+  loose3 [Mon]: +0.3677 (+0.1737 to +0.6034), 278 pairs, 23 weeks
+  strict3-faint [Mon]: +0.3739 (+0.1988 to +0.5357), 311 pairs, 24 weeks
+  first-loud [Mon]: +0.2487 (+0.1290 to +0.3836), 343 pairs, 23 weeks
+  table [Thu]: +0.3742 (+0.2413 to +0.5552), 238 pairs, 26 weeks
+  mine [Thu]: +0.1958 (+0.0737 to +0.3706), 531 pairs, 25 weeks
+  strict3 [Thu]: +0.4125 (+0.2059 to +0.6498), 223 pairs, 23 weeks
+  strict6 [Thu]: +0.3567 (+0.1850 to +0.5799), 223 pairs, 22 weeks
+  loose3 [Thu]: +0.3677 (+0.1790 to +0.6091), 278 pairs, 25 weeks
+  strict3-faint [Thu]: +0.3739 (+0.1809 to +0.5619), 311 pairs, 24 weeks
+  first-loud [Thu]: +0.2487 (+0.1345 to +0.3895), 343 pairs, 25 weeks
+== 10 one rule at a time, weeks drawn together
+[Thu] later run, a track may move 6 degrees from step to step and not 3: +0.4125 to +0.3567, change -0.0558 (-0.1187 to -0.0069)
+[Mon] later run, a track may move 6 degrees from step to step and not 3: +0.4125 to +0.3567, change -0.0558 (-0.1146 to -0.0061)
+[Thu] later run, my rule for steady and not theirs: +0.4125 to +0.3677, change -0.0449 (-0.1507 to +0.0089)
+[Mon] later run, my rule for steady and not theirs: +0.4125 to +0.3677, change -0.0449 (-0.1403 to +0.0137)
+[Thu] later run without the loudness limit: +0.4125 to +0.3739, change -0.0386 (-0.2999 to +0.1153)
+[Mon] later run without the loudness limit: +0.4125 to +0.3739, change -0.0386 (-0.2591 to +0.1074)
+[Thu] first run with the loudness limit: +0.1958 to +0.2487, change +0.0529 (-0.0296 to +0.1802)
+[Mon] first run with the loudness limit: +0.1958 to +0.2487, change +0.0529 (-0.0579 to +0.2064)
+[Thu] first run to later run, all rules together: +0.1958 to +0.4125, change +0.2167 (+0.0631 to +0.4241)
+[Mon] first run to later run, all rules together: +0.1958 to +0.4125, change +0.2167 (+0.0477 to +0.4459)
+== 11 the whole gap, another order of the steps, and the first run by place
+[Thu] whole gap, your table to my first run: +0.3742 to +0.1958, change -0.1784 (-0.3624 to -0.0575)
+[Thu] the 283 pairs with a track without a partner added first, to your 217 pairs: +0.3493 to +0.1962, change -0.1531 (-0.2907 to -0.0325)
+  first run, aeon2-AMAR507 [Thu]: +0.4553 (+0.2707 to +0.5336), 56 pairs, 5 weeks
+  first run, aeon2-ecs-AMAR507 [Thu]: -0.0015 (-0.2014 to +0.4848), 156 pairs, 9 weeks
+  first run, aeon4-job-AMAR929 [Thu]: +0.2174 (+0.1074 to +0.4435), 303 pairs, 9 weeks
+  first run, aeon5-wib-AMAR504 [Thu]: -0.0211 (-0.9630 to +0.6628), 16 pairs, 3 weeks
+[Mon] whole gap, your table to my first run: +0.3742 to +0.1958, change -0.1784 (-0.3486 to -0.0492)
+[Mon] the 283 pairs with a track without a partner added first, to your 217 pairs: +0.3493 to +0.1962, change -0.1531 (-0.2992 to -0.0245)
+  first run, aeon2-AMAR507 [Mon]: +0.4553 (+0.2780 to +0.6696), 56 pairs, 5 weeks
+  first run, aeon2-ecs-AMAR507 [Mon]: -0.0015 (-0.1493 to +0.5052), 156 pairs, 11 weeks
+  first run, aeon4-job-AMAR929 [Mon]: +0.2174 (+0.1159 to +0.4264), 303 pairs, 7 weeks
+  first run, aeon5-wib-AMAR504 [Mon]: -0.0211 (-0.9630 to +0.2632), 16 pairs, 2 weeks
+2024-25, drifts on the half minutes that both tracks have: r 0.834, same sign 26 of 26
+first tracks with a missing half minute 144 of 600
+== 12 the gap in two parts: the same 217 pairs by the table and by my whole tracks, and my further pairs
+further pairs 314 , alone +0.0705
+[Thu] the 217 pairs, your tracks to mine: +0.3493 to +0.3390, change -0.0102 (-0.2035 to +0.1162)
+[Thu] my 314 further pairs added to my 217: +0.3390 to +0.1958, change -0.1432 (-0.2511 to -0.0363)
+[Thu] my 314 further pairs added to your 217: +0.3493 to +0.1883, change -0.1609 (-0.2899 to -0.0609)
+[Mon] the 217 pairs, your tracks to mine: +0.3493 to +0.3390, change -0.0102 (-0.1819 to +0.0959)
+[Mon] my 314 further pairs added to my 217: +0.3390 to +0.1958, change -0.1432 (-0.2434 to -0.0362)
+[Mon] my 314 further pairs added to your 217: +0.3493 to +0.1883, change -0.1609 (-0.2867 to -0.0597)
+
+######## own
+author >=2: 64 (24.6%) signs +0.442 (+0.245 to +0.690) clear 0.987 own +0.442
+author 1-2: 57 (21.9%) signs +0.318 (+0.112 to +0.594) clear 0.833 own +0.373
+author <1: 139 (53.5%) signs +0.128 (-0.086 to +0.283) clear 0.282 own +0.126
+author all 260 signs +0.245 (+0.107 to +0.373) clear 0.571
+
+== far.py error pairs 531 same as lists True
+-- mon posted scores 0.38173092710573736 0.0423464417626855
+217 >=2: 75 (34.6%) signs +0.487 (+0.223 to +0.793) clear 0.989 own +0.487 author +0.443
+217 1-2: 66 (30.4%) signs +0.152 (-0.099 to +0.361) clear 0.801 own +0.395 author +0.358
+217 <1: 76 (35.0%) signs +0.048 (-0.177 to +0.256) clear 0.294 own +0.145 author +0.131
+314 >=2: 57 (18.2%) signs +0.046 (-0.127 to +0.396) clear 0.988 own +0.046 217 +0.487 author +0.442
+314 1-2: 96 (30.6%) signs +0.085 (-0.209 to +0.313) clear 0.810 own +0.038 217 +0.399 author +0.362
+314 <1: 161 (51.3%) signs +0.098 (-0.043 to +0.240) clear 0.293 own +0.014 217 +0.145 author +0.131
+signs [217,314]: matched +0.228 (+0.079 to +0.327) others +0.085 (+0.000 to +0.194) gap +0.143 (-0.019 to +0.274) errors +0.0334 (+0.009 to +0.066) rest +0.110 (-0.037 to +0.222)  share of draws rest<=0 0.0657
+score weight [217,314]: matched +0.382 (+0.185 to +0.602) others +0.042 (-0.083 to +0.237) gap +0.339 (+0.119 to +0.598) errors +0.0225 (+0.002 to +0.058) rest +0.317 (+0.112 to +0.547)  share of draws rest<=0 0.0020
+clear [75,57]: matched +0.487 (+0.221 to +0.794) others +0.046 (-0.130 to +0.402) gap +0.441 (+0.146 to +0.686) errors +0.0005 (-0.003 to +0.004) rest +0.441 (+0.146 to +0.685)  share of draws rest<=0 0.0047
+ without 2023-06-19 clear there 31 29
+  signs [150,210]: matched +0.233 (+0.036 to +0.346) others +0.084 (-0.024 to +0.235) gap +0.149 (-0.063 to +0.307) errors +0.0381 (+0.003 to +0.079) rest +0.111 (-0.078 to +0.246)  share of draws rest<=0 0.1440
+  score weight [150,210]: matched +0.483 (+0.190 to +0.633) others +0.053 (-0.116 to +0.299) gap +0.430 (+0.089 to +0.659) errors +0.0308 (-0.005 to +0.069) rest +0.399 (+0.085 to +0.599)  share of draws rest<=0 0.0060
+  clear [44,28]: matched +0.654 (+0.279 to +0.844) others +0.209 (-0.087 to +0.481) gap +0.445 (+0.047 to +0.765) errors +0.0003 (-0.004 to +0.005) rest +0.445 (+0.047 to +0.765)  share of draws rest<=0 0.0160
+ without 2023-07-17 clear there 17 0
+  signs [175,299]: matched +0.179 (+0.034 to +0.284) others +0.104 (+0.031 to +0.228) gap +0.075 (-0.062 to +0.145) errors +0.0255 (+0.003 to +0.044) rest +0.049 (-0.077 to +0.116)  share of draws rest<=0 0.1779
+  score weight [175,299]: matched +0.283 (+0.149 to +0.519) others +0.056 (-0.068 to +0.274) gap +0.227 (+0.071 to +0.440) errors +0.0149 (-0.003 to +0.035) rest +0.212 (+0.067 to +0.412)  share of draws rest<=0 0.0061
+  clear [58,57]: matched +0.375 (+0.173 to +0.798) others +0.046 (-0.130 to +0.401) gap +0.329 (+0.053 to +0.614) errors +0.0001 (-0.004 to +0.002) rest +0.328 (+0.053 to +0.615)  share of draws rest<=0 0.0147
+clear others with partnerless track 50
+leave one week out, clear gap [(np.float64(0.329), '2023-07-17'), (np.float64(0.401), '2022-07-11'), (np.float64(0.416), '2023-09-11')]
+within groups
+  >=2 [75,57]: matched +0.487 (+0.221 to +0.794) others +0.046 (-0.130 to +0.402) gap +0.441 (+0.146 to +0.686) errors +0.0005 (-0.003 to +0.004) rest +0.441 (+0.146 to +0.685)  share of draws rest<=0 0.0047
+  1-2 [66,96]: matched +0.152 (-0.103 to +0.363) others +0.085 (-0.211 to +0.314) gap +0.067 (-0.252 to +0.460) errors -0.0016 (-0.017 to +0.006) rest +0.069 (-0.254 to +0.474)  share of draws rest<=0 0.3627
+  <1 [76,161]: matched +0.048 (-0.180 to +0.257) others +0.098 (-0.043 to +0.240) gap -0.050 (-0.326 to +0.192) errors +0.0001 (-0.019 to +0.028) rest -0.050 (-0.325 to +0.185)  share of draws rest<=0 0.6587
+-- thu posted scores 0.38173092710573736 0.0423464417626855
+217 >=2: 75 (34.6%) signs +0.487 (+0.230 to +0.795) clear 0.989 own +0.487 author +0.443
+217 1-2: 66 (30.4%) signs +0.152 (-0.134 to +0.383) clear 0.801 own +0.395 author +0.358
+217 <1: 76 (35.0%) signs +0.048 (-0.133 to +0.259) clear 0.294 own +0.145 author +0.131
+314 >=2: 57 (18.2%) signs +0.046 (-0.186 to +0.376) clear 0.988 own +0.046 217 +0.487 author +0.442
+314 1-2: 96 (30.6%) signs +0.085 (-0.234 to +0.308) clear 0.810 own +0.038 217 +0.399 author +0.362
+314 <1: 161 (51.3%) signs +0.098 (+0.011 to +0.239) clear 0.293 own +0.014 217 +0.145 author +0.131
+signs [217,314]: matched +0.228 (+0.068 to +0.350) others +0.085 (+0.005 to +0.196) gap +0.143 (-0.023 to +0.286) errors +0.0334 (+0.006 to +0.072) rest +0.110 (-0.039 to +0.231)  share of draws rest<=0 0.0688
+score weight [217,314]: matched +0.382 (+0.181 to +0.607) others +0.042 (-0.097 to +0.218) gap +0.339 (+0.130 to +0.624) errors +0.0225 (+0.002 to +0.058) rest +0.317 (+0.123 to +0.570)  share of draws rest<=0 0.0004
+clear [75,57]: matched +0.487 (+0.227 to +0.796) others +0.046 (-0.192 to +0.381) gap +0.441 (+0.171 to +0.764) errors +0.0005 (-0.004 to +0.004) rest +0.441 (+0.172 to +0.764)  share of draws rest<=0 0.0016
+
+== plain pairs 531 same as lists True
+-- mon posted scores 0.33904473126847456 0.0704926193248199
+217 >=2: 104 (47.9%) signs +0.382 (+0.160 to +0.638) clear 0.991 own +0.382 author +0.443
+217 1-2: 57 (26.3%) signs +0.276 (+0.005 to +0.552) clear 0.850 own +0.328 author +0.380
+217 <1: 56 (25.8%) signs -0.085 (-0.376 to +0.246) clear 0.293 own +0.113 author +0.131
+314 >=2: 101 (32.2%) signs +0.085 (-0.072 to +0.261) clear 0.989 own +0.085 217 +0.381 author +0.442
+314 1-2: 93 (29.6%) signs +0.003 (-0.177 to +0.199) clear 0.825 own +0.071 217 +0.318 author +0.369
+314 <1: 120 (38.2%) signs +0.149 (-0.042 to +0.305) clear 0.307 own +0.027 217 +0.119 author +0.137
+signs [217,314]: matched +0.228 (+0.079 to +0.327) others +0.085 (+0.000 to +0.194) gap +0.143 (-0.019 to +0.274) errors +0.0236 (+0.006 to +0.051) rest +0.120 (-0.033 to +0.237)  share of draws rest<=0 0.0584
+score weight [217,314]: matched +0.339 (+0.149 to +0.539) others +0.070 (-0.044 to +0.230) gap +0.269 (+0.059 to +0.511) errors +0.0127 (+0.004 to +0.030) rest +0.256 (+0.054 to +0.485)  share of draws rest<=0 0.0071
+clear [104,101]: matched +0.382 (+0.159 to +0.640) others +0.085 (-0.072 to +0.263) gap +0.297 (+0.075 to +0.598) errors +0.0010 (-0.000 to +0.003) rest +0.296 (+0.075 to +0.595)  share of draws rest<=0 0.0035
+ without 2023-06-19 clear there 43 44
+  signs [150,210]: matched +0.233 (+0.036 to +0.346) others +0.084 (-0.024 to +0.235) gap +0.149 (-0.063 to +0.307) errors +0.0281 (+0.002 to +0.062) rest +0.121 (-0.075 to +0.262)  share of draws rest<=0 0.1331
+  score weight [150,210]: matched +0.413 (+0.124 to +0.573) others +0.064 (-0.075 to +0.287) gap +0.349 (+0.024 to +0.569) errors +0.0176 (+0.002 to +0.036) rest +0.331 (+0.019 to +0.539)  share of draws rest<=0 0.0184
+  clear [61,57]: matched +0.492 (+0.140 to +0.681) others +0.069 (-0.117 to +0.326) gap +0.423 (+0.074 to +0.667) errors +0.0016 (-0.000 to +0.004) rest +0.422 (+0.074 to +0.664)  share of draws rest<=0 0.0085
+ without 2023-07-17 clear there 19 3
+  signs [175,299]: matched +0.179 (+0.034 to +0.284) others +0.104 (+0.031 to +0.228) gap +0.075 (-0.062 to +0.145) errors +0.0186 (+0.002 to +0.036) rest +0.056 (-0.075 to +0.125)  share of draws rest<=0 0.1597
+  score weight [175,299]: matched +0.254 (+0.100 to +0.466) others +0.086 (-0.024 to +0.269) gap +0.168 (+0.010 to +0.362) errors +0.0094 (+0.002 to +0.022) rest +0.158 (+0.005 to +0.344)  share of draws rest<=0 0.0224
+  clear [85,98]: matched +0.281 (+0.101 to +0.570) others +0.087 (-0.076 to +0.276) gap +0.194 (+0.031 to +0.491) errors +0.0005 (-0.000 to +0.001) rest +0.194 (+0.030 to +0.490)  share of draws rest<=0 0.0123
+-- thu posted scores 0.33904473126847456 0.0704926193248199
+217 >=2: 104 (47.9%) signs +0.382 (+0.152 to +0.650) clear 0.991 own +0.382 author +0.443
+217 1-2: 57 (26.3%) signs +0.276 (+0.010 to +0.545) clear 0.850 own +0.328 author +0.380
+217 <1: 56 (25.8%) signs -0.085 (-0.334 to +0.215) clear 0.293 own +0.113 author +0.131
+314 >=2: 101 (32.2%) signs +0.085 (-0.086 to +0.242) clear 0.989 own +0.085 217 +0.381 author +0.442
+314 1-2: 93 (29.6%) signs +0.003 (-0.222 to +0.179) clear 0.825 own +0.071 217 +0.318 author +0.369
+314 <1: 120 (38.2%) signs +0.149 (+0.024 to +0.329) clear 0.307 own +0.027 217 +0.119 author +0.137
+signs [217,314]: matched +0.228 (+0.068 to +0.350) others +0.085 (+0.005 to +0.196) gap +0.143 (-0.023 to +0.286) errors +0.0236 (+0.004 to +0.055) rest +0.120 (-0.035 to +0.247)  share of draws rest<=0 0.0614
+score weight [217,314]: matched +0.339 (+0.141 to +0.546) others +0.070 (-0.062 to +0.212) gap +0.269 (+0.058 to +0.547) errors +0.0127 (+0.003 to +0.032) rest +0.256 (+0.053 to +0.518)  share of draws rest<=0 0.0062
+clear [104,101]: matched +0.382 (+0.152 to +0.651) others +0.085 (-0.088 to +0.243) gap +0.297 (+0.077 to +0.627) errors +0.0010 (-0.000 to +0.003) rest +0.296 (+0.076 to +0.624)  share of draws rest<=0 0.0030
+
+my matching: whales with a track 418 table pairs in sample 238 my matched pairs 219 lists 217: 217 in both 217 only mine [('AMAR507.20220721T050110Z', 1, 2), ('AMAR929.20230722T162100Z', 0, 3)] only lists []
+other pairs with a partnerless track 283
+
+######## more
+the two pairs: [(('AMAR507.20220721T050110Z', 1, 2), np.float64(3.0), np.float64(-1.0)), (('AMAR929.20230722T162100Z', 0, 3), np.float64(1.8), np.float64(1.0))]
+counts by group with 219: [(76, 56), (67, 95), (76, 161)]
+219/312 signs [219,312]: matched +0.223 (+0.070 to +0.324) others +0.088 (+0.001 to +0.205) gap +0.135 (-0.042 to +0.272) errors +0.0336 (+0.009 to +0.067) rest +0.102 (-0.060 to +0.220)  share of draws rest<=0 0.0986
+219/312 score [219,312]: matched +0.369 (+0.172 to +0.591) others +0.051 (-0.083 to +0.278) gap +0.318 (+0.058 to +0.595) errors +0.0227 (+0.004 to +0.058) rest +0.295 (+0.051 to +0.542)  share of draws rest<=0 0.0107
+219/312 clear [76,56]: matched +0.467 (+0.209 to +0.756) others +0.065 (-0.129 to +0.482) gap +0.402 (+0.043 to +0.673) errors +0.0006 (-0.002 to +0.004) rest +0.401 (+0.043 to +0.672)  share of draws rest<=0 0.0156
+author 260 against 314, signs [260,314]: matched +0.245 (+0.107 to +0.373) others +0.085 (-0.000 to +0.195) gap +0.160 (-0.040 to +0.343) errors -0.0048 (-0.031 to +0.031) rest +0.165 (-0.039 to +0.341)  share of draws rest<=0 0.0522
+author 260 against 314, score [260,314]: matched +0.357 (+0.227 to +0.531) others +0.042 (-0.084 to +0.236) gap +0.315 (+0.134 to +0.549) errors +0.0082 (-0.012 to +0.030) rest +0.307 (+0.135 to +0.525)  share of draws rest<=0 0.0008
+week 19 June clear: {'aeon4-job-AMAR929'} ['20230622', '20230623'] recordings 25
+plain clear others 0.08534
+
+######## sameday
+my tracks: whole tracks +0.161 on 509 of 531 pairs; same day, other recording: middle +0.111, 95% of draws below +0.198, as high 17.4%
+table, the same recordings: whole tracks +0.276 on 229 of 238 pairs; same day, other recording: middle +0.193, 95% of draws below +0.321, as high 14.4%
+table, all recordings: whole tracks +0.272 on 237 of 238 pairs; same day, other recording: middle +0.147, 95% of draws below +0.280, as high 6.0%
+
+######## cut
+table: 1757 whales in 1318 recordings; sample 436 whales in 185
+one track for one whale: found 418 of 436 by place {'aeon2-AMAR507': 77, 'aeon2-ecs-AMAR507': 100, 'aeon3-geb-AMAR679': 2, 'aeon4-job-AMAR929': 224, 'aeon5-wib-AMAR504': 15}
+table: +0.374 (+0.241 to +0.555), 238 pairs, 26 weeks
+the table's whales and minutes, the table's directions: +0.358 (+0.220 to +0.548), 219 pairs, 26 weeks
+the table's whales and minutes, MY directions: +0.448 (+0.267 to +0.688), 218 pairs, 25 weeks
+  the same pairs, table directions: +0.358 (+0.220 to +0.548), 218 pairs, 25 weeks
+  the same pairs, my directions: +0.448 (+0.267 to +0.688), 218 pairs, 25 weeks
+first run, all: +0.196 (+0.074 to +0.371), 531 pairs, 25 weeks
+  both whales in the table: +0.309 (+0.121 to +0.516), 248 pairs, 25 weeks
+  with a track that the table lacks: +0.070 (-0.110 to +0.295), 283 pairs, 23 weeks
+tracks the table lacks 182 of 600
+
+by recorder and season (pairs)
+  table aeon2-AMAR507: +0.413 (+0.222 to +0.899), 37 pairs, 5 weeks
+  table aeon2-ecs-AMAR507: +0.436 (+0.251 to +0.791), 43 pairs, 9 weeks
+  table aeon3-geb-AMAR679: +1.00, 1 pairs
+  table aeon4-job-AMAR929: +0.373 (+0.204 to +0.631), 153 pairs, 9 weeks
+  table aeon5-wib-AMAR504: -1.00, 4 pairs
+  first run aeon2-AMAR507: +0.455 (+0.271 to +0.534), 56 pairs, 5 weeks
+  first run aeon2-ecs-AMAR507: -0.001 (-0.201 to +0.485), 156 pairs, 9 weeks
+  first run aeon4-job-AMAR929: +0.217 (+0.107 to +0.444), 303 pairs, 9 weeks
+  first run aeon5-wib-AMAR504: -0.021 (-0.963 to +0.663), 16 pairs, 3 weeks
+  strict3 {'aeon2-AMAR507': '+0.56 (25)', 'aeon2-ecs-AMAR507': '+0.43 (26)', 'aeon4-job-AMAR929': '+0.38 (169)', 'aeon5-wib-AMAR504': '+0.78 (3)'}
+  strict6 {'aeon2-AMAR507': '+0.51 (25)', 'aeon2-ecs-AMAR507': '+0.34 (29)', 'aeon4-job-AMAR929': '+0.33 (167)', 'aeon5-wib-AMAR504': '+0.77 (2)'}
+  loose3 {'aeon2-AMAR507': '+0.60 (35)', 'aeon2-ecs-AMAR507': '+0.11 (40)', 'aeon4-job-AMAR929': '+0.35 (199)', 'aeon5-wib-AMAR504': '+0.87 (4)'}
+  strict3-faint {'aeon2-AMAR507': '+0.55 (42)', 'aeon2-ecs-AMAR507': '+0.11 (64)', 'aeon4-job-AMAR929': '+0.40 (202)', 'aeon5-wib-AMAR504': '+0.11 (3)'}
+  first-loud {'aeon2-AMAR507': '+0.36 (40)', 'aeon2-ecs-AMAR507': '+0.24 (65)', 'aeon4-job-AMAR929': '+0.24 (231)', 'aeon5-wib-AMAR504': '+0.01 (7)'}
+
+same day, other recording, the page's way: the partner is a whale within 20 degrees of the one it replaces; the pair is scored on its common part
+  table: heard together +0.369 (237 of 238 pairs); exchanged: mean +0.175, 95% below +0.295, as high 0.5%
+  first run: heard together +0.193 (494 of 531 pairs); exchanged: mean +0.103, 95% below +0.187, as high 3.6%
+  strict3: heard together +0.390 (206 of 223 pairs); exchanged: mean +0.174, 95% below +0.297, as high 0.2%
+
+are the longer tracks the reason?
+my full tracks, only the pairs that are also scored in shared minutes: +0.339 (+0.147 to +0.545), 217 pairs, 25 weeks
+my full tracks, further pairs of two table whales: +0.077 (-0.374 to +0.441), 31 pairs, 14 weeks
+
+######## exchange day
+table, all recordings | error of a drift as in far.py : score +0.3739 of 238 pairs (237 can be exchanged, +0.3703); exchanged: mean +0.2064, 95% below +0.3366, 97.5% below +0.3704, as high 45 of 2000, p 0.0230
+table, all recordings | plain error : score +0.3742 of 238 pairs (237 can be exchanged, +0.3685); exchanged: mean +0.1849, 95% below +0.3092, 97.5% below +0.3339, as high 15 of 2000, p 0.0080
+first run | error of a drift as in far.py : score +0.2097 of 531 pairs (494 can be exchanged, +0.2067); exchanged: mean +0.1266, 95% below +0.2166, 97.5% below +0.2299, as high 130 of 2000, p 0.0655
+first run | plain error : score +0.1958 of 531 pairs (494 can be exchanged, +0.1932); exchanged: mean +0.1025, 95% below +0.1860, 97.5% below +0.1979, as high 57 of 2000, p 0.0290
+later run | error of a drift as in far.py : score +0.4423 of 223 pairs (206 can be exchanged, +0.4314); exchanged: mean +0.1999, 95% below +0.3259, 97.5% below +0.3519, as high 3 of 2000, p 0.0020
+later run | plain error : score +0.4125 of 223 pairs (206 can be exchanged, +0.3905); exchanged: mean +0.1743, 95% below +0.2945, 97.5% below +0.3183, as high 2 of 2000, p 0.0015
+
+######## exchange other
+table, all recordings | error of a drift as in far.py : score +0.3739 of 238 pairs (237 can be exchanged, +0.3737); exchanged: mean -0.0253, 95% below +0.1292, 97.5% below +0.1519, as high 0 of 2000, p 0.0005
+table, all recordings | plain error : score +0.3742 of 238 pairs (237 can be exchanged, +0.3739); exchanged: mean -0.0221, 95% below +0.1204, 97.5% below +0.1492, as high 0 of 2000, p 0.0005
+first run | error of a drift as in far.py : score +0.2097 of 531 pairs (531 can be exchanged, +0.2097); exchanged: mean -0.0071, 95% below +0.0883, 97.5% below +0.1051, as high 1 of 2000, p 0.0010
+first run | plain error : score +0.1958 of 531 pairs (531 can be exchanged, +0.1958); exchanged: mean -0.0048, 95% below +0.0854, 97.5% below +0.0974, as high 2 of 2000, p 0.0015
+later run | error of a drift as in far.py : score +0.4423 of 223 pairs (220 can be exchanged, +0.4374); exchanged: mean +0.0213, 95% below +0.1697, 97.5% below +0.1933, as high 0 of 2000, p 0.0005
+later run | plain error : score +0.4125 of 223 pairs (220 can be exchanged, +0.4083); exchanged: mean +0.0165, 95% below +0.1549, 97.5% below +0.1784, as high 0 of 2000, p 0.0005
+
+######## after
+{'pairs': 155, 'single': 30}
+table, sampled recordings, all its pairs: +0.374 (+0.241 to +0.555), 238 pairs, 26 weeks, same way 61%
+my tracks alone, all recordings: +0.202 (+0.074 to +0.380), 549 pairs, 28 weeks, same way 57%
+my tracks alone, the recordings of group 1: +0.196 (+0.074 to +0.371), 531 pairs, 25 weeks, same way 57%
+my tracks alone, group 2: +0.391 (-0.213 to +0.856), 18 pairs, 9 weeks, same way 67%
+my tracks, pairs that the table has too: +0.311 (+0.131 to +0.506), 215 pairs, 25 weeks, same way 59%
+my tracks, pairs that the table lacks: +0.114 (-0.016 to +0.313), 334 pairs, 26 weeks, same way 56%
+of the pairs the table lacks, both whales in the table: 31 ; one whale new: 303
+table, pairs whose two whales I found: +0.366 (+0.234 to +0.549), 231 pairs, 26 weeks, same way 61%
+table, pairs with a whale I did not find: +0.680 (-1.000 to +0.929), 7 pairs, 3 weeks, same way 57%
+strangers: whole tracks +0.151 on 531 of 531 pairs; draws middle +0.005, 95% -0.099 to +0.111; mine beats 99.9%
+our score lies above 1997 of 2000 draws
+
+######## root2
+table +0.374 (+0.224 to +0.569) 238 pairs 26 weeks
+mine +0.210 (+0.065 to +0.423) 531 pairs 25 weeks
+first-loud +0.292 (+0.157 to +0.446) 343 pairs 25 weeks
+strict3 +0.442 (+0.226 to +0.685) 223 pairs 23 weeks
+strict6 +0.383 (+0.197 to +0.617) 223 pairs 22 weeks
+loose3 +0.399 (+0.186 to +0.659) 278 pairs 25 weeks
+strict3-faint +0.419 (+0.231 to +0.604) 311 pairs 24 weeks
+
+######## turnfree
+raw bearings: +0.196 (+0.074 to +0.371), 531 pairs, 25 weeks
+turned and mirrored to the table: +0.196 (+0.074 to +0.371), 531 pairs, 25 weeks
+
+######## split after
+matched 75 pairs, 14 weeks, +0.487
+    aeon2-AMAR507 10 pairs, 4 weeks, +0.983
+    aeon2-ecs-AMAR507 4 pairs, 4 weeks, -0.005
+    aeon4-job-AMAR929 61 pairs, 6 weeks, +0.436
+    largest weeks share [0.35, 0.27, 0.09]
+    one week left out: +0.375 to +0.654
+others 57 pairs, 12 weeks, +0.046
+    aeon2-AMAR507 12 pairs, 4 weeks, +0.347
+    aeon2-ecs-AMAR507 9 pairs, 3 weeks, +0.229
+    aeon4-job-AMAR929 35 pairs, 4 weeks, -0.118
+    aeon5-wib-AMAR504 1 pairs, 1 weeks, -1.000
+    largest weeks share [0.45, 0.15, 0.11]
+    one week left out: -0.026 to +0.209
+others, a track without partner 50 pairs, 11 weeks, +0.047
+    aeon2-AMAR507 9 pairs, 4 weeks, +0.551
+    aeon2-ecs-AMAR507 8 pairs, 3 weeks, +0.104
+    aeon4-job-AMAR929 32 pairs, 3 weeks, -0.143
+    aeon5-wib-AMAR504 1 pairs, 1 weeks, -1.000
+    largest weeks share [0.5, 0.15, 0.13]
+    one week left out: -0.060 to +0.269
+all matched
+    aeon2-AMAR507 31 pairs, 5 weeks, +0.253 below 1: 29%
+    aeon2-ecs-AMAR507 40 pairs, 11 weeks, -0.135 below 1: 60%
+    aeon4-job-AMAR929 142 pairs, 7 weeks, +0.325 below 1: 30%
+    aeon5-wib-AMAR504 4 pairs, 2 weeks, -0.004 below 1: 25%
+all others
+    aeon2-AMAR507 25 pairs, 5 weeks, +0.309 below 1: 28%
+    aeon2-ecs-AMAR507 116 pairs, 9 weeks, +0.034 below 1: 65%
+    aeon4-job-AMAR929 161 pairs, 7 weeks, +0.083 below 1: 44%
+    aeon5-wib-AMAR504 12 pairs, 2 weeks, +0.197 below 1: 67%
+one week left out of both sets: matched less others
+  both 2 or more, gap: all +0.441, left out +0.329 (week 2793) to +0.489 (week 2741)
+  all pairs, author's weight, D: all -0.110, left out -0.126 (week 2741) to -0.049 (week 2793)
+  all pairs, posted weight, D: all -0.317, left out -0.399 (week 2789) to -0.212 (week 2793)
+  heaviest week of the clear others: 2789 29 pairs
+  without that week clear gap +0.445 [0.051 0.763] [0.049 0.768] | with it [0.144 0.684]
+  without that week author's weight D -0.111 [-0.246  0.078] [-0.246  0.078] | with it [-0.223  0.035]
+  without that week posted weight D -0.399 [-0.599 -0.084] [-0.6   -0.084] | with it [-0.549 -0.111]
+  clear, without that week, matched 44 +0.654
+  clear, without that week, others 28 +0.209
+that week, clear:
+   others 29 14 recordings -0.156 AMAR929.20230622T040100Z
+   matched 31 20 recordings +0.183 AMAR929.20230622T012100Z
+  without week 2793 clear gap +0.329 [0.054 0.613]
+  without week 2793 author's weight D -0.049 [-0.116  0.078]
+  without week 2793 posted weight D -0.212 [-0.412 -0.067]
+groups, pairs with a track without a partner: [('2 or more', 50), ('1 to 2', 86), ('below 1', 147)]
+
+######## split without unwrapping
+  matched 217                  2 or more    74 pairs (34%): signs agree +0.486 (+0.215 to +0.796), 51 of 74 plainly; clear share 0.989; foretold by own first group +0.486
+  matched 217                  1 to 2       66 pairs (30%): signs agree +0.162 (-0.098 to +0.367), 38 of 66 plainly; clear share 0.802; foretold by own first group +0.394
+  matched 217                  below 1      77 pairs (35%): signs agree +0.051 (-0.176 to +0.261), 40 of 77 plainly; clear share 0.295; foretold by own first group +0.145
+  wsign [mon, seed 0]: matched +0.2309 (+0.082 to +0.327), others +0.0845 (+0.000 to +0.195); clear share 0.6829 and 0.5825; likeness +0.3381 and +0.1451 (+0.000 to +0.351)
+     gap G +0.1464 (-0.016 to +0.275); errors take off +0.0340 (+0.009 to +0.066); foretold for the others +0.1969; rest D -0.1124 (-0.223 to +0.035); likeness others less matched -0.1930 (-0.411 to +0.063); draws with D>=0 0.0609
+  wscore [mon, seed 0]: matched +0.3835 (+0.189 to +0.602), others +0.0423 (-0.083 to +0.239); clear share 0.9058 and 0.8528; likeness +0.4234 and +0.0497 (-0.102 to +0.274)
+     gap G +0.3412 (+0.120 to +0.600); errors take off +0.0224 (+0.002 to +0.057); foretold for the others +0.3611; rest D -0.3188 (-0.549 to -0.114); likeness others less matched -0.3738 (-0.675 to -0.131); draws with D>=0 0.0018
+  clear [mon, seed 0]: matched +0.4860 (+0.217 to +0.794), others +0.0461 (-0.130 to +0.403); clear share 0.9894 and 0.9884; likeness +0.4911 and +0.0467 (-0.132 to +0.407)
+     gap G +0.4398 (+0.143 to +0.684); errors take off +0.0005 (-0.003 to +0.004); foretold for the others +0.4854; rest D -0.4393 (-0.683 to -0.142); likeness others less matched -0.4445 (-0.691 to -0.144); draws with D>=0 0.0050
+
+######## split final
+  matched 217                  2 or more    75 pairs (35%): signs agree +0.487 (+0.2188 to +0.7971), 52 of 75 plainly; clear share 0.989; foretold by own first group +0.487
+  matched 217                  1 to 2       66 pairs (30%): signs agree +0.152 (-0.1046 to +0.3642), 38 of 66 plainly; clear share 0.801; foretold by own first group +0.395
+  matched 217                  below 1      76 pairs (35%): signs agree +0.048 (-0.1783 to +0.2568), 39 of 76 plainly; clear share 0.294; foretold by own first group +0.145
+  others 314                   2 or more    57 pairs (18%): signs agree +0.046 (-0.1311 to +0.4058), 32 of 57 plainly; clear share 0.988; foretold by own first group +0.046, by matched +0.487
+  others 314                   1 to 2       96 pairs (31%): signs agree +0.085 (-0.2117 to +0.3152), 53 of 96 plainly; clear share 0.810; foretold by own first group +0.038, by matched +0.399
+  others 314                   below 1     161 pairs (51%): signs agree +0.098 (-0.0434 to +0.2399), 87 of 161 plainly; clear share 0.293; foretold by own first group +0.014, by matched +0.145
+  all pairs, author's weight [mon, seed 0]: matched +0.2278 (+0.0806 to +0.3267), others +0.0845 (+0.0001 to +0.1945); clear share 0.6825 and 0.5825; likeness +0.3338 and +0.1451 (+0.0002 to +0.3506)
+     gap G +0.1433 (-0.0184 to +0.2741); errors take off +0.0334 (+0.0091 to +0.0662); foretold for the others +0.1944; rest D -0.1099 (-0.2225 to +0.0363); likeness others less matched -0.1887 (-0.4094 to +0.0659); draws with D>=0 0.0643
+  all pairs, posted weight [mon, seed 0]: matched +0.3817 (+0.1854 to +0.6017), others +0.0423 (-0.0837 to +0.2361); clear share 0.9062 and 0.8528; likeness +0.4212 and +0.0497 (-0.1029 to +0.2708)
+     gap G +0.3394 (+0.1194 to +0.6000); errors take off +0.0225 (+0.0019 to +0.0576); foretold for the others +0.3592; rest D -0.3169 (-0.5486 to -0.1117); likeness others less matched -0.3716 (-0.6746 to -0.1286); draws with D>=0 0.0018
+  both 2 or more [mon, seed 0]: matched +0.4875 (+0.2213 to +0.7945), others +0.0461 (-0.1298 to +0.4024); clear share 0.9895 and 0.9884; likeness +0.4927 and +0.0467 (-0.1313 to +0.4070)
+     gap G +0.4413 (+0.1457 to +0.6860); errors take off +0.0005 (-0.0029 to +0.0035); foretold for the others +0.4869; rest D -0.4408 (-0.6851 to -0.1456); likeness others less matched -0.4460 (-0.6934 to -0.1476); draws with D>=0 0.0048
+  posted weight without week 2789 [mon, seed 0]: matched +0.4830 (+0.1906 to +0.6337), others +0.0529 (-0.1163 to +0.3002); clear share 0.8922 and 0.8354; likeness +0.5413 and +0.0634 (-0.1449 to +0.3397)
+     gap G +0.4301 (+0.0888 to +0.6594); errors take off +0.0308 (-0.0049 to +0.0692); foretold for the others +0.4522; rest D -0.3993 (-0.5998 to -0.0852); likeness others less matched -0.4780 (-0.7452 to -0.0987); draws with D>=0 0.0059
+  both 2 or more without week 2789 [mon, seed 0]: matched +0.6537 (+0.2816 to +0.8437), others +0.2087 (-0.0852 to +0.4808); clear share 0.9884 and 0.9880; likeness +0.6613 and +0.2112 (-0.0864 to +0.4866)
+     gap G +0.4450 (+0.0485 to +0.7644); errors take off +0.0003 (-0.0039 to +0.0052); foretold for the others +0.6534; rest D -0.4447 (-0.7638 to -0.0484); likeness others less matched -0.4501 (-0.7730 to -0.0491); draws with D>=0 0.0158
+  posted weight without week 2793 [mon, seed 0]: matched +0.2828 (+0.1497 to +0.5197), others +0.0556 (-0.0676 to +0.2742); clear share 0.9034 and 0.8558; likeness +0.3130 and +0.0649 (-0.0826 to +0.3127)
+     gap G +0.2272 (+0.0720 to +0.4403); errors take off +0.0149 (-0.0026 to +0.0353); foretold for the others +0.2679; rest D -0.2123 (-0.4120 to -0.0673); likeness others less matched -0.2481 (-0.5018 to -0.0774); draws with D>=0 0.0061
+  both 2 or more without week 2793 [mon, seed 0]: matched +0.3747 (+0.1738 to +0.7978), others +0.0461 (-0.1289 to +0.4013); clear share 0.9887 and 0.9884; likeness +0.3790 and +0.0467 (-0.1305 to +0.4058)
+     gap G +0.3286 (+0.0549 to +0.6143); errors take off +0.0001 (-0.0037 to +0.0015); foretold for the others +0.3746; rest D -0.3285 (-0.6156 to -0.0552); likeness others less matched -0.3323 (-0.6226 to -0.0560); draws with D>=0 0.0143

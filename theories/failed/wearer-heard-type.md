@@ -108,3 +108,9 @@ New encounters with a documented identity for the heard caller and several times
 ## Two-form order extension
 
 [#1698](https://github.com/DenisSergeevitch/whales2human/pull/1698) tested whether cue order matters when both distinct types are available. The [replay](../../experiments/relative-coda-order/README.md) found zero eligible contrasts among 1,019 marked wearer starts. An order effect remains unestimated.
+
+## Three-way repertoire comparison
+
+[#3001](https://github.com/DenisSergeevitch/whales2human/pull/3001) · @SeiOkami with OpenAI Codex · [Plan, replay and results](../../experiments/recheck-wearer-repertoire/README.md)
+
+A wearer can match the intervening form, return to a form it used in at least two of its three earlier calls, or repeat its last form. To distinguish those predictions, the three forms must differ. An independent-code recount recovered all 145 corrected opportunities, but only one qualified for this three-way comparison. The wearer repeated its last form in that case. The data fall short of the planned support across connected groups, so the comparison cannot distinguish copying from repertoire reversion. It leaves the earlier bound for the original test unchanged.
