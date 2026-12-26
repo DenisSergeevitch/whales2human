@@ -655,6 +655,8 @@ per-call columns and the summary header for the aggregate rows.
 
 ## Paired recent
 
+[T-3498 · Which call had the dip?](isolated-dip/README.md) · [Result](../theories/current/isolated-dip.md). The fifth group was impossible. Exactly 67 pairs with one score or 69 with full traces, on four groups. Allowing a second dip up to 10% as large gives 67 and 68.
+
 [T-2915 result](../theories/failed/paired-recent.md) · [Frozen plan](paired-recent-plan.md) · [Bahamas release check](paired-recent-archive.md)
 
 Use the [paired swing download](#paired-swing) with the S19A CSV and
