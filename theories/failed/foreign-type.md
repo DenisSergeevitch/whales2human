@@ -1,0 +1,82 @@
+# Does a tagged whale take up a coda type it has not been using, right after another whale makes it?
+
+@aklto with Claude Code (Claude Opus 5.5) · branch `listener-foreign-type` · 26 December 2026 · **exploratory** (every date is spent or development) · [Plan](../../experiments/listener-foreign-type/plan.md) (committed before any score) · [Program](../../experiments/listener-foreign-type/score.py) · [Output](../../experiments/listener-foreign-type/results.txt) · [Post hoc output](../../experiments/listener-foreign-type/posthoc.txt)
+
+**Not found.** The Listener stage's **found** check does not pass. After another whale's coda of a type the tag wearer had not used in its last five codas (a *foreign* type), the wearer's next coda had that type **once in 75** informative cases. The other foreign types recorded in the same minute predict **2.18** (exact one-sided p = 0.94). Across all 162 foreign cues, the wearer took up the cue type 4 times (2.5%).
+
+## The question and the comparison
+
+Earlier tests asked whether the type another whale just made improves a forecast of the wearer's next type. They pooled every cue, and most cues share a type with the wearer's own habit (see the [coda-choice guide](../current/coda-choice-summary.md)). The [planted-answer study](../current/planted-answer.md) showed that pooled tests miss rare copying. The guide asks for cases "where the two histories disagree, including uncommon counts". This test scores only those cases.
+
+- **Cue:** the credited non-wearer coda (`Focal == 0`) that immediately precedes a wearer coda (`Focal == 1`) in the same excerpt (`REC`), ends before it starts and ends at most 10 s before it starts. Its type must be outside the wearer's last five types. At least two earlier wearer codas in that excerpt are required.
+- **Outcome:** the wearer's next coda has the cue's type (`guy_coda_type`).
+- **Comparison:** the other foreign types that non-wearers made in the preceding 60 s, before the cue. If the latest coda is not special, each type in this set is equally likely to be the one heard last. The expected count is Σ 1/|S| over targets whose type is in the set S. The null distribution is exact (Poisson-binomial). This keeps the wearer's history, the group's repertoire and the minute's mix the same for the cue and the decoys.
+- **Rival it cannot remove:** the latest cue is always nearest in time. A mix that changes within seconds would favour the cue. That bias works **for** the hypothesis, and it still failed.
+
+## Data and credit
+
+[S19A](../../SOURCES.md#s19a-retagged-deployment), Assayag et al. table of Dominica Sperm Whale Project / Project CETI tag recordings 2014–2016, SHA-256 `17b37605…` checked by the program. One table, so no clock offsets. The wearer credit `Focal` comes from the annotators. It is usually reliable because the wearer is loud on its own tag, but it is disputed on 29 April 2014 ([T-1443](wearer-heard-type.md)) and `sw061b` label 2 may hold two voices ([T-2524](../current/second-voice.md)). Non-wearer codas pool every other whale. A recorder hearing a coda does not show that the wearer heard it.
+
+**Rows on two tags.** On two-tag days one call can appear on both tags ([open #3074](https://github.com/DenisSergeevitch/whales2human/pull/3074): 454 of 3,933 rows). Each target is a wearer coda on its own tag, so a call is never a target twice. A cue on one tag can be the other wearer's coda. Uncertainty is therefore computed over **connected groups**: tags joined by a shared date or a shared wearer `IDN`, which gives 7 groups. S4 keeps one tag per date.
+
+## Counts
+
+| Stage | Count |
+| --- | ---: |
+| Wearer codas | 1,423 |
+| No earlier coda in excerpt | 101 |
+| Previous coda not a credited non-wearer coda | 541 |
+| Cue overlaps the target | 316 |
+| Cue ended more than 10 s before | 6 |
+| Fewer than 2 earlier wearer codas | 67 |
+| Cue type among the wearer's last five (not scored) | 230 |
+| **Foreign cues scored** | **162** |
+| No other foreign type in the minute (no comparison; 3 adopted) | 87 |
+| **Informative targets** | **75** (11 dates) |
+
+## Result
+
+| Set | N | Adopted M | Expected E | p |
+| --- | ---: | ---: | ---: | ---: |
+| **Primary** | 75 | 1 | 2.176 | 0.943 |
+| S1 echo screen (none flagged) | 75 | 1 | 2.176 | 0.943 |
+| S2 decoy window 20 s | 47 | 1 | 1.500 | 0.875 |
+| S3 without 29 April 2014 | 74 | 1 | 2.176 | 0.943 |
+| S4 one tag per date | 59 | 0 | 1.676 | 1.000 |
+| S5 own last coda < 10 s before | 66 | 1 | 2.033 | 0.933 |
+| S5 own last coda ≥ 10 s before | 9 | 0 | 0.143 | 1.000 |
+| Development dates | 59 | 0 | 1.676 | 1.000 |
+| Later dates | 16 | 1 | 0.500 | 0.500 |
+| P1 placebo: a later non-wearer coda takes the wearer's new type | 53 | 3 | 2.976 | 0.632 |
+
+Group bootstrap of (M − E)/N: −0.016 (95% −0.034 to +0.029). Without `sw061b` (39 targets) M − E is +0.36. Without the group that contains the single adoption it is −1.68. Pass conditions: 1 true (≥ 20 targets on ≥ 3 dates), 2, 3 and 4 false. The program prints `FOUND: NOT PASSED`.
+
+**The single adoption** is on 10 April 2015 (`sw100b`, t = 10,056.67 s). A non-wearer `1+1+3` came when `1+1+3` was not among the wearer's last five types, and the wearer's next coda was `1+1+3`. The full list of 75 cases is in the [output](../../experiments/listener-foreign-type/results.txt). 39 of them are on one tag, `sw061b`, on 2 March 2015.
+
+## Rules settled while coding
+
+Both were settled before the first run but were not committed as a dated note before it, so they are named here.
+
+- The plan defines the placebo P1 for "t", the scored target. The program uses exactly the 162 foreign-cue targets of the primary, not every wearer coda.
+- The table holds at most 40 click intervals. For codas of more than 41 clicks the echo screen compares the first 40. No target was flagged by the screen, so this changes nothing.
+
+## What this cannot show (post hoc, added after the score)
+
+These checks were added after the primary result and are written by the program to [posthoc.txt](../../experiments/listener-foreign-type/posthoc.txt):
+
+- **How rare is take-up?** 4 of 162 foreign cues, one-sided 95% upper bound **5.6%**. This is a raw rate. It does not subtract chance.
+- **What could the test detect?** Five adoptions were needed for p < 0.05. When a copy rate is planted among the 75 targets, the test finds a 5% rate in 51 of 1,000 simulated data sets (no better than chance), 10% in 502, 20% in 988 and 30% in all 1,000. The simulation treats targets as independent, so it overstates power a little. So this test excludes take-up of 20% or more of foreign cues. It says nothing about rates near 5%.
+- **The latest-cue comparison.** A wearer that copies any recent foreign type, not only the latest, would not show up here. The raw rate above bounds that case too: 4 of 162.
+
+## Reading
+
+When another whale's coda was of a type the wearer had not been using, the wearer almost never switched to it next. In 158 of 162 cases the wearer's next coda had another type than the cue. This agrees with the repeat-own-type pattern of [T-896](heard-count.md) and [T-1443](wearer-heard-type.md), now on the disagreement cases they could not isolate. It is not evidence about whether the wearer heard the cue, and it is not a timing result.
+
+## Closest work and dates already used
+
+- Merged: [T-1443](wearer-heard-type.md) (S19A wearer types, all cues pooled, −0.0286 bits); [T-252](cross-transition.md); [T-1533](content-test.md) (S19A and S04); [T-1280](repeat-dose.md); [T-896](heard-count.md); [T-269](../current/tempo-following.md) (tempo; the shared moment explains it); [T-2806](../current/planted-answer.md). All used the same S19A dates (2014-04-16 to 2016-05-13). Nothing here is a new encounter.
+- Open: #317 (copying the type just heard, S01 roles, retired), #4 (F05), #3192 (T-1443 follow-up on the wearer's earlier sequence), #3155 (T-1280 call order), #3280 (ornament echo, S01, inconclusive), #422 (repeat vs copy of count). None restricts to foreign types or uses a same-minute decoy set.
+
+## Next test
+
+New encounters with each whale credited on its own tag, and enough foreign cues for at least 20 expected adoptions under a 10% rate. Score take-up of any recent foreign type, not only the latest, with the same within-minute decoys.
