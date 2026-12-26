@@ -217,3 +217,29 @@ minimum between grid points as well. Allow an observed auxiliary
 random seed to mix policies and tests, as in #1676. This refinement
 can certify the best-case transition count only if the two sides
 cross .80 on adjacent integers. Otherwise retain the bracket.
+
+## Timing sensitivity after the adaptive grid
+
+At k=768 the adaptive numerical enclosure first points to 614.
+This is close to the 596 ceiling. Test whether this comparison
+depends on fixing all endpoints. Allow a separate center shift in
+[−h,h] seconds for every cutoff with h=0, .02, .1, .25, .5 or 1.
+Use the full continuum. The first two nonzero values are timing
+stress scales used in #2015, not empirical error bounds for these
+recordings. Also test one-sided delays [0,h]. Keep B onsets fixed.
+For the primary, donor, near, expanded, pooled and all-roles-erased
+inventories allow hindsight to place a ten-second window whenever
+it can contain at least one listed start. Optimize window placement
+and selection jointly on each stream, also without the largest
+group. Report when it is possible to cross 614. If the wide
+two-sided case crosses by one second, bracket the first h to
+one millisecond. Real animal times and feasible schedules could
+differ. Do not infer that a shifted or duplicate choice is valid.
+
+Also count a label-independent upper number of opportunities using
+the first-eligible rule without any response restriction and compare
+to this conditional-on-start design. A candidate-free time shift or
+an actually missing start changes the fixed inventory. Under a
+different absolute-effect assumption test the low-risk counterexample
+p=.01 versus .06 at the primary count, preserving the original odds
+result rather than generalizing it.

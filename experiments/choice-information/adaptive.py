@@ -38,14 +38,14 @@ def setup(s=1024, radius=12, odds=F(11,9)):
 
 def upper(binary, steps=617, s=1024, radius=12, odds=F(11,9)):
     width,w,rows=setup(s,radius,odds)
-    command=f"{s*radius} {width} {steps}\n"
+    command=f"{s*radius} {width} {steps} 0 {Q}\n"
     command+=" ".join(map(str,w))+"\n"
-    command+="".join(f"{v} {t}\n" for v,t in rows)
+    command+="".join(f"{v} {t} 0\n" for v,t in rows)
     r=subprocess.run([str(Path(binary).resolve())],text=True,input=command,
                      check=True,capture_output=True,timeout=600)
     bounds={}
     for line in r.stdout.splitlines():
-        n,b,j=map(int,line.split())
+        n,b,j,_=map(int,line.split())
         assert 0 < b <= 20*Q
         bounds[n]=(F(b,20*Q),j)
     assert list(bounds)==list(range(1,steps+1))
