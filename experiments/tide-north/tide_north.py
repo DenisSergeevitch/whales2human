@@ -1,9 +1,10 @@
-"""Do the whales at the entrance to the Gulf of Maine go with the tide or against it? See plan.md.
+"""Do the bearings of whales at the entrance to the Gulf of Maine swing the way the tide flows, or the opposite way? See plan.md.
 
-  python3 tide_north.py plant                     made-up tides in shuffled whales: does the program find their direction, and how often does it say yes to nothing?
-  python3 tide_north.py score 2022:NORTH:SENSE 2023:NORTH:SENSE 2024:NORTH:SENSE      once. NORTH and SENSE (1 clockwise, -1 the other way round) come from ships
+  python3 tide_north.py plant                     made-up causes in shuffled whales: how often does the rule give which answer?
+  python3 tide_north.py score 2022:NORTH:ERROR:SENSE 2023:... 2024:...      once. NORTH, its ERROR and SENSE (1 clockwise, -1 the other way round) come from ships
 
-The whales are those of ../whale-minutes/minutes, the current is that of ../tide/tides.json. Nothing here knows of ships but the numbers given."""
+The whales are those of ../whale-minutes/minutes, the current is that of ../tide/tides.json. Nothing here knows of ships but the numbers given. For a mirrored recorder NORTH is that of the
+bearings 90 - b, as `gulf.py north` of #3158 gives it."""
 
 import collections
 import csv
@@ -18,14 +19,20 @@ HERE = pathlib.Path(__file__).resolve().parent
 M2 = 12.4206012  # hours
 FEWEST, CUT, LEAST = 4, 3.0, 0.05  # minutes with a bearing; largest drift over its error, as in ../adeon/far.py; degrees of scatter
 SEASONS = ("2022", "2023", "2024")
+NEAR, HALF = 45, 90  # degrees
 
 
 def turn(a):
     return (np.asarray(a) + 180) % 360 - 180
 
 
+def middle(a):
+    """The mean direction, along the last axis"""
+    return np.degrees(np.angle(np.exp(1j * np.radians(a)).mean(-1)))
+
+
 def whales(season):
-    """For each whale the hour since 2020 began, its bearing in the middle, and how fast the bearing changes over the error of that"""
+    """For each track the hour since 2020 began, its bearing in the middle, how fast the bearing changes over the error of that, and this error (degrees a minute)"""
     tracks = collections.defaultdict(list)
     with gzip.open(HERE.parent / "whale-minutes" / "minutes" / f"{season}.csv.gz", "rt") as f:
         for r in csv.DictReader(f):
@@ -45,7 +52,7 @@ def whales(season):
             np.datetime64(f"{recording[:4]}-{recording[4:6]}-{recording[6:8]}T{recording[9:11]}:{recording[11:13]}:{recording[13:15]}")
             - np.datetime64("2020-01-01")
         ) / np.timedelta64(1, "h")
-        out.append((begin + t0 / 60, b.mean(), np.clip(slope / error, -CUT, CUT)))
+        out.append((begin + t0 / 60, b.mean(), np.clip(slope / error, -CUT, CUT), error))
     return np.array(out).T
 
 
@@ -55,101 +62,121 @@ def flow(tide, h):
     return [tide[k]["M2"][0] * np.cos(p) + tide[k]["M2"][1] * np.sin(p) for k in "uv"]
 
 
-def columns(tide, h, b):
-    """What a whale's bearing would do: a constant, a steady current, a recorder that turns with the tide, and the tide, for a recorder whose zero looks north and one whose zero
-    looks west (north at bearing 0 and at bearing 90)"""
+def columns(tide, h, b, more=()):
+    """What moves a bearing: a constant, a steady current, a turn in step with the tide, and last the tide itself, for a recorder with north at bearing 0 and for one with north at 90"""
     r, p, (u, v) = np.radians(b), 2 * np.pi * h / M2, flow(tide, h)
-    return np.stack([np.ones(len(h)), np.cos(r), np.sin(r), np.cos(p), np.sin(p), u * np.cos(r) - v * np.sin(r), u * np.sin(r) + v * np.cos(r)], 1)
+    return np.stack([np.ones(len(h)), np.cos(r), np.sin(r), np.cos(p), np.sin(p), *more, u * np.cos(r) - v * np.sin(r), u * np.sin(r) + v * np.cos(r)], 1)
 
 
-def fit(tide, h, b, z):
-    """The bearing at which north would lie if the whales went with the current, and the share of the spread that the tide explains"""
-    X = columns(tide, h, b)
-    w = np.linalg.lstsq(X, z, rcond=None)[0]
-    without = z - X[:, :5] @ np.linalg.lstsq(X[:, :5], z, rcond=None)[0]
-    return np.degrees(np.arctan2(w[6], w[5])), 1 - ((z - X @ w) ** 2).sum() / (without @ without)
+class Recorder:
+    """The sums for each week, so that weeks can be drawn or left out quickly"""
+
+    def __init__(self, tide, h, b, more=()):
+        self.X, week = columns(tide, h, b, more), np.unique(h // 168, return_inverse=True)[1]
+        self.weeks = [np.flatnonzero(week == k) for k in range(week.max() + 1)]
+        self.busiest = max(range(len(self.weeks)), key=lambda k: len(self.weeks[k]))
+
+    def sums(self, z):
+        Z = np.column_stack([self.X, z])
+        return np.stack([Z[k].T @ Z[k] for k in self.weeks])
+
+    @staticmethod
+    def north(G):
+        """The bearing at which north would lie if the bearings swung with the current"""
+        w = np.linalg.solve(G[..., :-1, :-1], G[..., :-1, -1:])[..., 0]
+        return np.degrees(np.arctan2(w[..., -1], w[..., -2]))
+
+    def draws(self, parts, reps, rng):
+        return self.north(parts[rng.integers(len(parts), size=(reps, len(parts)))].sum(1))
 
 
-def sensed(b, z, sense):
-    """Bearings that grow clockwise. In a mirrored array the two level arms are swapped"""
-    return (b, z) if sense == 1 else (90 - b, -z)
-
-
-def interval(tide, h, b, z, reps=2000, seed=0):
-    """95% of the directions when whole weeks are drawn"""
-    rng, week = np.random.default_rng(seed), np.unique(h // 168, return_inverse=True)[1]
-    X = np.column_stack([columns(tide, h, b), z])
-    parts = np.stack([X[week == k].T @ X[week == k] for k in range(week.max() + 1)])
-    whole, out = fit(tide, h, b, z)[0], []
-    for _ in range(reps):
-        G = parts[rng.integers(len(parts), size=len(parts))].sum(0)
-        w = np.linalg.solve(G[:7, :7], G[:7, 7])
-        out.append(turn(np.degrees(np.arctan2(w[6], w[5])) - whole))
-    return np.percentile(out, [2.5, 97.5])
-
-
-def chance(total, n, draws=1_000_000, seed=0):
-    """How often do n norths taken at random agree as well?"""
-    return (np.cos(np.random.default_rng(seed).uniform(0, 2 * np.pi, (draws, n))).sum(1) >= total).mean()
-
-
-def verdict(off):
-    """off: degrees between the direction of the whales' swing and that of the current, one for each recorder"""
-    total, n = np.cos(np.radians(off)).sum(), len(off)
-    p, against = chance(total, n), chance(-total, n)
-    if n < 2:
-        return "TOO FEW RECORDERS WITH A NORTH", p, against
-    if p <= 0.05 and max(abs(off)) < 90:
-        return "WITH THE CURRENT", p, against
-    if against <= 0.05 and min(abs(off)) > 90:
-        return "AGAINST THE CURRENT", p, against
-    return "CANNOT TELL", p, against
+def answer(recorders, drifts, norths, errors, reps, rng):
+    """How far each recorder is off, the mean of them, its 95% interval (weeks drawn anew, north of the ships within its error), the mean without the busiest week of each recorder,
+    and what the rule says"""
+    parts = [r.sums(z) for r, z in zip(recorders, drifts, strict=True)]
+    off = np.array([turn(Recorder.north(p.sum(0)) - n) for p, n in zip(parts, norths, strict=True)])
+    mean = float(middle(off))
+    drawn = middle(np.stack([r.draws(p, reps, rng) - rng.normal(n, e, reps) for r, p, n, e in zip(recorders, parts, norths, errors, strict=True)], -1))
+    low, high = np.percentile(turn(drawn - mean), [2.5, 97.5])
+    without = float(middle(np.array([Recorder.north(np.delete(p, r.busiest, 0).sum(0)) - n for r, p, n in zip(recorders, parts, norths, strict=True)])))
+    says = "CANNOT TELL" if len(off) > 1 else "TOO FEW RECORDERS WITH A NORTH"
+    for name, to in (("THE SAME WAY AS THE CURRENT", 0), ("THE OPPOSITE WAY", 180)):
+        a = turn(mean - to)
+        if len(off) > 1 and abs(a) <= NEAR and a + low > -HALF and a + high < HALF and max(abs(turn(off - to))) < HALF and abs(turn(without - to)) < HALF:
+            says = name
+    return off, mean, low, high, without, says
 
 
 def plant():
-    tide, rng = json.loads((HERE.parent / "tide" / "tides.json").read_text()), np.random.default_rng(1)
-    data = {s: whales(s) for s in SEASONS}
-    print("whales", {s: len(d[0]) for s, d in data.items()})
-    for share in (0.0, 0.01, 0.02, 0.03):
-        misses, says, widths = [], collections.Counter(), []
-        for _ in range(200):
-            off = []
-            for h, b, z in data.values():
-                z, north = rng.permutation(z), rng.uniform(-180, 180)
-                X = columns(tide, h, b)
-                swing = X[:, 5] * np.cos(np.radians(north)) + X[:, 6] * np.sin(np.radians(north))
-                z = np.clip(z + swing / swing.std() * z.std() * np.sqrt(share / (1 - share)), -CUT, CUT)
-                off.append(float(turn(fit(tide, h, b, z)[0] - north)))
-            misses += off
-            says[verdict(np.array(off))[0]] += 1
-            if len(widths) < 6 and share:
-                widths.append(np.ptp(interval(tide, h, b, z, 200)))
+    tide, rng = json.loads((HERE.parent / "tide" / "tides.json").read_text()), np.random.default_rng(3356)
+    data = [whales(s) for s in SEASONS]
+    recorders = [Recorder(tide, h, b) for h, b, *_ in data]
+    along = np.linalg.svd(np.array([tide[k]["M2"] for k in "uv"]))[0][:, 0]  # the long axis of the tide, which is that of the channel
+    print("tracks", {s: len(d[0]) for s, d in zip(SEASONS, data, strict=True)}, "| 1,000 tries for each line")
+    for name, share, kind in (
+        ("nothing", 0, "tide"),
+        ("the tide, 1%", 0.01, "tide"),
+        ("the tide, 2%", 0.02, "tide"),
+        ("the tide, 3%", 0.03, "tide"),
+        ("the tide turned by one unknown angle, the same in all years, 2%", 0.02, "turned"),
+        ("whales that swim up and down the channel at an hour of their own, 2%", 0.02, "axis"),
+        ("the tide in the busiest week of each recorder only, 2%", 0.02, "week"),
+    ):
+        says, means = collections.Counter(), []
+        for _ in range(1000):
+            drifts, norths, angle = [], rng.uniform(-180, 180, 3), rng.uniform(0, 2 * np.pi)
+            for (h, b, z, _), r, north in zip(data, recorders, norths, strict=True):
+                n, a = np.radians(north), np.radians(b - north)
+                f = r.X[:, -2] * np.cos(n + angle * (kind == "turned")) + r.X[:, -1] * np.sin(n + angle * (kind == "turned"))
+                if kind == "axis":
+                    f = np.cos(2 * np.pi * h / M2 + angle) * (along[0] * np.cos(a) - along[1] * np.sin(a))
+                f = f / f.std() * z.std() * np.sqrt(share / (1 - share))
+                if kind == "week":
+                    f = np.where(np.isin(np.arange(len(h)), r.weeks[r.busiest]), f, 0)
+                drifts.append(np.clip(rng.permutation(z) + f, -CUT, CUT))
+            _, mean, *_, word = answer(recorders, drifts, norths, (2, 2, 2), 200, rng)
+            says[word] += 1
+            means.append(abs(mean))
         print(
-            f"tide explains {share:.0%}: half of the directions within {np.median(np.abs(misses)):.0f} degrees, 95% within {np.percentile(np.abs(misses), 95):.0f}",
-            f"| the rule says {dict(says)} in 200 tries" + (f" | interval of one recorder {np.mean(widths):.0f} degrees wide" if widths else ""),
+            f"{name}: same way {says['THE SAME WAY AS THE CURRENT'] / 10:.1f}%, opposite way {says['THE OPPOSITE WAY'] / 10:.1f}%, cannot tell {says['CANNOT TELL'] / 10:.1f}% | mean direction off by {np.median(means):.0f} degrees or less in half of the tries",
             flush=True,
         )
 
 
 def score(given):
-    tide, off = json.loads((HERE.parent / "tide" / "tides.json").read_text()), []
-    for word in given:
-        season, north, sense = word.split(":")
-        h, b, z = whales(season)
-        for name, s in (("as ships say", int(sense)), ("the other way round, no vote", -int(sense))):
-            bearing, drift = sensed(b, z, s)
-            at, share = fit(tide, h, bearing, drift)
-            lo, hi = interval(tide, h, bearing, drift)
-            miss = float(turn(at - float(north)))
-            print(
-                f"{season}, turning sense {name}: {len(h)} whales, the tide explains {share:.2%}, north by the whales {at:+.0f} ({at + lo:+.0f} to {at + hi:+.0f}), by ships {north}: apart {miss:+.0f} degrees",
-                flush=True,
-            )
-            if s == int(sense):
-                off.append(miss)
-    says, p, against = verdict(np.array(off))
-    print(f"norths at random agree as well with a whale that goes with the current in {p:.2%}, against it in {against:.2%}")
-    print("BY THE RULE:", says)
+    tide, words = json.loads((HERE.parent / "tide" / "tides.json").read_text()), [w.split(":") for w in given]
+    seasons, senses = [w[0] for w in words], [int(w[3]) for w in words]
+    if len(set(seasons)) < len(seasons) or not set(seasons) <= set(SEASONS) or not set(senses) <= {1, -1}:
+        sys.exit("each season once, and a sense of 1 or -1")
+    norths, errors = (np.array([float(w[k]) for w in words]) for k in (1, 2))
+
+    def look(name, more):
+        recorders, drifts, tracks = [], [], []
+        for season, sense in zip(seasons, senses, strict=True):
+            h, b, z, e = whales(season)
+            if sense == -1:  # the level arms are swapped
+                b, z = 90 - b, -z
+            recorders.append(Recorder(tide, h, b, more(h, e)))
+            drifts.append(z)
+            tracks.append(len(h))
+        off, mean, low, high, without, says = answer(recorders, drifts, norths, errors, 4000, np.random.default_rng(0))
+        each = ", ".join(f"{s} {o:+.0f}" for s, o in zip(seasons, off, strict=True))
+        print(
+            f"{name}: {tracks} tracks, off by {each}. Mean {mean:+.0f} degrees ({mean + low:+.0f} to {mean + high:+.0f}), without the busiest weeks {without:+.0f}: {says}",
+            flush=True,
+        )
+        return recorders, drifts
+
+    recorders, drifts = look("BY THE RULE", lambda h, e: ())
+    p = lambda h: 2 * np.pi * h / M2
+    look("no vote, a recorder that turns with the tide by degrees and not by errors", lambda h, e: (np.cos(p(h)) / e, np.sin(p(h)) / e))
+    for season, r, z in zip(seasons, recorders, drifts, strict=True):
+        X, base = r.X, r.X[:, :-2]
+        left = lambda M, z=z: ((z - M @ np.linalg.lstsq(M, z, rcond=None)[0]) ** 2).sum()
+        lo, hi = np.percentile(turn(r.draws(r.sums(z), 4000, np.random.default_rng(0)) - Recorder.north(r.sums(z).sum(0))), [2.5, 97.5])
+        print(
+            f"no vote, {season}: the tide explains {1 - left(X) / left(base):.2%} of what is left, interval of its own direction {lo:+.0f} to {hi:+.0f} degrees"
+        )
 
 
 if __name__ == "__main__":

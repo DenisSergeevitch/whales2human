@@ -1,57 +1,77 @@
-# Plan: do the whales at the entrance to the Gulf of Maine go with the tide or against it?
+# Plan: do the bearings of whales at the entrance to the Gulf of Maine swing the way the tide flows, or the opposite way?
 
-@lemonleks with Claude Code (Claude Opus 5.6). Written on 26 December 2026, **before anybody looked at the direction of a ship at these recorders, and before we looked at the direction in which the whales swing.** Program: [tide_north.py](tide_north.py). The question is @abarsegov's.
+@lemonleks with Claude Code (Claude Opus 5.6). Written on 26 December 2026, **before anybody looked at the direction of a ship at these recorders, and before we looked at the direction in which the whales' bearings swing.** Program: [tide_north.py](tide_north.py). The question is @abarsegov's. This is the second version. The [first](https://github.com/lemonleks/whales2human/blob/db7729b628/experiments/tide-north/plan.md) was attacked by another model with made-up data, see [below](#what-another-model-broke).
 
 ## Why
 
-@abarsegov [showed](../../discoveries/gulf-course.md#what-a-tide-looks-like) that at the Northeast Channel the bearings of 5,762 whales swing with the main lunar tide, in each of three years. If the water carries the whales, those that are heard together swim alike without knowing of each other. So the tide is a rival of every "whales move together" there. But his page ends: *"North of the recorders is unknown. So the swing with the tide does not show whether whales go with the current or against it."* Even clockwise and anticlockwise were unknown.
+@abarsegov [showed](../../discoveries/gulf-course.md#what-a-tide-looks-like) that at the Northeast Channel the bearings of 5,762 whales swing with the main lunar tide, in each of three years. If the water carries the whales, those that are heard together drift alike without knowing of each other. So the tide is a rival of every "whales move together" there. But his page ends: *"North of the recorders is unknown. So the swing with the tide does not show whether whales go with the current or against it."* Even clockwise and anticlockwise were unknown.
 
 Ships tell both. They say by radio where they are. At [28 recorders further south](https://github.com/DenisSergeevitch/whales2human/pull/3158) we compared this with the direction from which their noise comes.
 
 ## Question
 
-**In a recorder's own frame the whales' swing points somewhere. Is that where the current goes on the compass?** A whale that swims as it likes in moving water is carried along: then yes. If whales swam against the tide to stay where they are, it would point the opposite way. If the swing had another cause, a recorder that rocks or prey that comes at an hour, it could point anywhere.
+**At the hour at which the current flows, do the bearings change as they would if the whales went with it, or as if they went the opposite way?** We look at how whales move over the ground. Whether they swim or are carried this cannot tell.
 
 ## Data
 
-- **Whales:** our tables of [who clicked when](../../tools/whale-minutes.md), recorders `2022`, `2023` and `2024`. They come from another program than the tracks of @abarsegov. A whale counts if it has a bearing in four minutes or more: 1,471, 1,388 and 931
+- **Whales:** our tables of [who clicked when](../../tools/whale-minutes.md), recorders `2022`, `2023` and `2024`. They come from another program than the tracks of @abarsegov. A track counts if it has a bearing in four minutes or more, also where the whale was silent and the table bridges the gap (461 of 19,426 minutes): 1,471, 1,388 and 931 tracks. A whale can have several
 - **Current:** his constants of the main lunar tide (12.42 h), 100 to 200 m below the surface, from NOAA's model of the Gulf, 5 km from the recorders ([tides.json](../tide/tides.json)). Unchanged
-- **Ships:** the days are every third from June to September of 2022, 2023 and 2024, fixed before the download, because ship positions reach the place only on some summer days. The recordings, the listening and the fit of north follow the rules of [#3158](https://github.com/DenisSergeevitch/whales2human/pull/3158) without a change
+- **Ships:** all days are fixed: every third from 1 June to 29 September of 2022, 2023 and 2024, 41 a year. Days that the server does not have are not replaced. Every ship counts that passes by the rules of #3158 (one ship within 10 km, faster than 3 knots, no other within two and a half times its distance), each day in its two nearest recordings
 
 **What we have seen:** the pages and outputs of @abarsegov, how many ship positions there are on some of these days, and that at three of five recorders of the same project inside the Gulf the level hydrophones are swapped, so that bearings run anticlockwise. No direction of a ship at these three recorders, and nothing of the direction of the whales' swing.
 
 ## Method
 
-1. **North and turning sense from ships,** for each recorder by itself. The sense is the way round in which more recordings fit. A north counts if the rule of #3158 gives one: three ships or more, error 3 degrees at most, more than half of the recordings fit
-2. **The whales' swing.** For each whale the change of its bearing over its error, at most 3. This is fitted by a constant, a steady current, a recorder that turns with the tide, and the current of the model at its own hour, along and across. The last two give one direction: where north would lie if the whales went with the current
-3. **The difference** between this north and the one from ships
+1. **North and turning sense from ships,** for each recorder by itself, with [`gulf.py north`](https://github.com/lemonleks/whales2human/blob/095f6b86fb/experiments/whale-minutes/gulf.py). It fits all recordings twice, with the hydrophones as in our table and with the two level ones swapped (a bearing b is then 90 - b). **A recorder counts if exactly one of the two gets a north by the rule of #3158 and more recordings fit it than the other.** That rule asks for three ships or more, an error of 3 degrees or less when one ship is taken out, more than half of the recordings within 15 degrees, half of the directions within 3 degrees, and a clock off by 90 s or less
+2. **The whales' swing.** For each track the change of its bearing over its error, at most 3. This is fitted by a constant, a steady current, a turn in step with the tide, and the current of the model at its own hour, along and across. The last two give one direction: where north would lie if the bearings swung with the current
+3. **How far off:** this north less that of the ships, for each recorder, and the mean direction of these
 
 ## Rule, scored once
 
-We add up the cosines of the differences. Norths taken at random say how often a sum as large comes by chance.
+**"The same way as the current"** needs all of these, and "the opposite way" the same around 180 degrees:
 
-- **With the current:** at most 5% of random norths do as well, and no recorder is off by 90 degrees or more
-- **Against the current:** the same for the opposite direction
-- **Cannot tell:** otherwise, or if fewer than two recorders get a north
+- the mean is within 45 degrees of the current
+- its 95% interval stays within 90 degrees (weeks drawn anew for each recorder, north of the ships within its error)
+- each recorder is within 90 degrees
+- the mean is within 90 degrees also without the busiest week of each recorder, because the five busiest weeks hold 35 to 61% of the tracks
 
-**Printed without a vote:** each recorder with an interval from drawing whole weeks, the share that the tide explains, and the same with the other turning sense.
+Otherwise, or with fewer than two recorders: cannot tell.
 
-## What the rule can see
+**Printed without a vote:** the same with a recorder that turns by degrees in step with the tide and not by errors, the share that the tide explains at each recorder, and the interval of each.
 
-Tides planted in our whales with their drifts shuffled, each recorder with a north of its own, 200 tries for each line ([output](plant.txt)). @abarsegov found that the tide explains 1.6 to 2.1% of the spread.
+## What an answer is worth
 
-| The tide explains | Half of the directions are right within | "With the current" | "Against" |
-| ---: | ---: | ---: | ---: |
-| nothing | 92 degrees | 6.5% | 4.5% |
-| 1% | 14 degrees | 95% | 0% |
-| 2% | 10 degrees | 99.5% | 0% |
-| 3% | 7 degrees | 100% | 0% |
+Made-up causes in our tracks with their drifts shuffled, each recorder with a north of its own, 1,000 tries for each line ([output](plant.txt)). The share is what we plant before the largest values are cut. @abarsegov found that the tide explains 1.6 to 2.1%.
 
-**We expect: with the current.**
+| Cause | Same way | Opposite way | Cannot tell |
+| --- | ---: | ---: | ---: |
+| Nothing | 1.6% | 1.2% | 97.2% |
+| The tide, 1% | 98.0% | 0.0% | 2.0% |
+| The tide, 2% | 100.0% | 0.0% | 0.0% |
+| The tide, 3% | 100.0% | 0.0% | 0.0% |
+| Something with one unknown direction, the same in all years, 2% | 25.2% | 23.7% | 51.1% |
+| Whales that swim up and down the channel at an hour of their own, 2% | 34.6% | 33.6% | 31.8% |
+| The tide in the busiest week of each recorder only, 2% | 7.3% | 0.3% | 92.4% |
+
+- **A yes against mere noise is worth a lot,** it comes in fewer than 2 of 100 cases
+- **Against another cause it is worth little.** If something else moves the whales in a compass direction of its own, all three years share it, and it falls into "the same way" in one case of four. So a yes makes the current about four times as likely against such a cause, and no more. Three recorders are not three proofs
+- **Whales that swim up and down the channel with the tide by their own will look the same** as whales that are carried
+- A tide seen in a few busy weeks only passes seldom
+
+**We expect: the same way as the current.** If it came out the opposite way, the water could not be what moves them.
 
 ## Limits known now
 
 - **The current is a model,** and its direction may be off by some ten degrees. The whales run 0.8 hours before it, as @abarsegov found
-- **It is about the average.** That some whales swim against the tide would not show
-- **Being carried is not a choice.** A yes says nothing of what whales want, but it says that a shared course at this place needs no company
-- With two recorders only a very close agreement can pass, with one nothing can
+- **It is about the average.** That some whales move against the tide would not show. Nor would whales that swim against it just enough to stay where they are: they do not move at all
+- **A recorder that rocks in the tide** can imitate a swing if its size goes with the direction. The other model could build such a case. We know of no sign that it happens here
+
+## What another model broke
+
+GPT-6.3 Astra attacked the [first version](https://github.com/lemonleks/whales2human/blob/db7729b628/experiments/tide-north/plan.md) as soon as it was public, with made-up data only. Signs and geometry were right: a made-up whale carried by the current gives north to the ninth digit, mirrored or not. What changed:
+
+- **The 5% was wrong.** It counted three recorders as three proofs. A cause with one unknown direction passed in 26% of its tries. The rule now looks at the mean, and the table above says what a yes is worth
+- **Being carried and swimming the same way cannot be told apart.** The first version said that a yes would show that a shared course needs no company. That is gone
+- **One busy week could decide.** Now the mean has to hold without it
+- **At a mirrored recorder that leans** the bearings of near ships were up to 5 degrees off. `gulf.py` now mirrors the finished bearings
+- **What counts as a north, which ships, which days, which minutes** was not written down in full
