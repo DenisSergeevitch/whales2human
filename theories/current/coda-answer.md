@@ -13,10 +13,10 @@ Off Hawaii three studies looked for an answer in silences ([T-2256](../failed/co
 - **263 codas or coda-like rows** on 95 recordings, 19 encounters. As far as we know, nobody has looked at listeners at 173 of these moments.
 - **Listeners** are found from the 15 s before the coda alone. They must click steadily and lie 15 degrees or more from the caller.
 - **Compared with** the same recordings with the codas moved in time, 999 times.
-- **The strongest rival,** a change of activity that both whales share, would show before the coda too. So everything is measured there as well.
-- **It would see** an answer of one listener in ten in 70% of tries, of one in seven in 99%.
+- **The strongest rival** is a change of activity that both whales share. So everything is measured before the coda too. A shared change that goes on for hours would pass as an answer in 1% of tries, one that grows within the last half minute in 64%.
+- **It would see** an answer of one listener in ten in 50% of tries, of one in seven in 90%.
 
-**What would count against a reaction:** the interval stays within 10 silences in 100 listeners, 6% of pace, 0.7 dB or a quarter of the whales turning to the caller. Then we say "no change larger than that". A miss outside these limits says nothing.
+**What would count against a reaction:** the interval stays within 10 silences in 100 listeners, 6% of pace, 0.7 dB or a quarter of the whales turning to the caller. Then an answer of 15 in 100 listeners is ruled out, and so on for the others. A miss outside these limits says nothing.
 
 A change would be a link in time at one place. It would not show what a coda means.
 
