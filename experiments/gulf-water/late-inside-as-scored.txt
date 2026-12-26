@@ -1,0 +1,17 @@
+jordan2021: 87 whales, with a range 21, upside down 0
+aeon_aeon4_amar679: 150 whales, with a range 0, upside down 0, not used
+jordan2022: 701 whales, with a range 193, upside down 1
+aeon_aeon4-job_amar929: 528 whales, with a range 43, upside down 0
+aeon_aeon2_amar507: 405 whales, with a range 104, upside down 0
+aeon_aeon2-ecs_amar507: 572 whales, with a range 71, upside down 0
+aeon_aeon3-geb_amar679: 54 whales, with a range 0, upside down 0, not used
+aeon_aeon3-geb_amar501: 16 whales, with a range 0, upside down 0, not used
+wilkinson2023: 310 whales, with a range 0, upside down 0, not used
+aeon_aeon5-wib_amar504: 198 whales, with a range 0, upside down 0, not used
+  jordan2021: 21 whales in 5 runs of dates, range 4018 m (middle half 3128 to 5918), speed across the line of sight, middle 0.52 m/s (0.37 to 0.74), quarters 0.22 and 1.26
+  jordan2022: 193 whales in 18 runs of dates, range 4259 m (middle half 2931 to 7488), speed across the line of sight, middle 0.57 m/s (0.43 to 0.71), quarters 0.27 and 1.06
+  aeon_aeon4-job_amar929: 43 whales in 12 runs of dates, range 10656 m (middle half 9290 to 12220), speed across the line of sight, middle 2.37 m/s (1.37 to 3.14), quarters 1.35 and 3.33
+  aeon_aeon2_amar507: 104 whales in 10 runs of dates, range 7590 m (middle half 4704 to 12073), speed across the line of sight, middle 0.79 m/s (0.57 to 1.00), quarters 0.36 and 1.52
+  aeon_aeon2-ecs_amar507: 71 whales in 9 runs of dates, range 7863 m (middle half 5141 to 11294), speed across the line of sight, middle 0.45 m/s (0.27 to 0.58), quarters 0.23 and 0.77
+ALL, 3021 whales heard: 432 whales in 54 runs of dates, range 6429 m (middle half 3531 to 9598), speed across the line of sight, middle 0.64 m/s (0.53 to 0.82), quarters 0.31 and 1.34
+BY THE RULE: FASTER THAN ELSEWHERE
