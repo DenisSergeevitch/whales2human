@@ -50,6 +50,8 @@ A young gray whale in a tank had 15 to 25 beats a minute between breaths and 34 
 - mn246b is the odd one: 35 a minute in the noisiest record. We do not know if it was younger, more active or something else.
 - Which tags sat on mothers we took from a figure of [Bejder and colleagues 2019](https://doi.org/10.1038/s41598-018-36870-7) and not from a list. We do not know whether two tags were ever on the same calf.
 
+**One unplanned look, two answers.** In mn247a, 735 jolts averaged, a short sharp tremor at 12 to 25 Hz comes 0.28 s before the main push and a second, smaller push 0.45 s after it. A heart that fills and empties could do that. In mn243a, 284 jolts, the tremor is faint and comes with the push, not before it ([output](../../experiments/calf-heart/results/tones.txt)). So we do not count it as evidence.
+
 **Next decisive test.** The same tags recorded sound at 120 kHz. If the beat is a heart, heart sounds should fall at one fixed moment of each jolt in mn247a. If it is sucking, that sound should come instead, and only while the calf is at its mother. Better still is a tag with electrodes and an accelerometer on one calf.
 
 ## Credit

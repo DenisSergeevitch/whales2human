@@ -1,0 +1,14 @@
+mn247a
+(3, 12) beats 735 odd-even r 1.00 largest rise 2.17 at -0.02 s, z 44.5
+(12, 25) beats 735 odd-even r 0.93 largest rise 0.51 at -0.28 s, z 15.6
+(25, 50) beats 735 odd-even r 0.31 largest rise 0.13 at -0.08 s, z 2.8
+(50, 100) beats 735 odd-even r 0.57 largest rise 0.16 at 0.02 s, z 2.9
+(100, 200) beats 735 odd-even r 0.60 largest rise 0.15 at 0.00 s, z 2.6
+(200, 300) beats 735 odd-even r 0.72 largest rise 0.16 at 0.00 s, z 2.8
+mn243a
+(3, 12) beats 284 odd-even r 0.98 largest rise 1.75 at 0.02 s, z 24.2
+(12, 25) beats 284 odd-even r 0.49 largest rise 0.22 at 0.02 s, z 3.4
+(25, 50) beats 284 odd-even r 0.41 largest rise 0.18 at 0.02 s, z 3.1
+(50, 100) beats 284 odd-even r 0.19 largest rise 0.13 at -0.10 s, z 2.7
+(100, 200) beats 284 odd-even r 0.17 largest rise 0.14 at 0.02 s, z 2.2
+(200, 300) beats 284 odd-even r 0.13 largest rise 0.10 at 0.10 s, z 1.8
