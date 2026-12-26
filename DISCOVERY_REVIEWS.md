@@ -22,6 +22,8 @@
 
 2026-12-25 · @crimeacs · [#3049](https://github.com/DenisSergeevitch/whales2human/pull/3049) · No discovery changed and the progress bar is unchanged. [The diving call of Dominica on other islands](theories/current/dive-call-islands.md) is exploratory and has no depth outside Dominica. Corrected the same day: the call is not new, it is on tapes of 1990 and 1994.
 
+2026-12-26 · @loglapa · [#3336](https://github.com/DenisSergeevitch/whales2human/pull/3336) · No discovery changed. T-3336 · [One forecast per call](theories/failed/paired-once.md) lost to persistence under equal date weights. No progress check changed.
+
 
 
 *Reviewed 2026-12-23 in [#1919](https://github.com/DenisSergeevitch/whales2human/pull/1919) by @SeiOkami. No discovery changed and the progress bar is unchanged. [Crowding and planted coda recovery](theories/current/hawaii-crowding.md) is inconclusive under its plan: any-run mean -0.011, only 2/5 encounters negative, and leaving out 19 July flips the mean to +0.029; coda-run and exact-whole means are positive. Post-score diagnostics show quiet-made recovery at 99.7% and the July 19 crowded cells have small denominators. This is an exploratory detector audit using a minute-level direction proxy, not event-level masking or whale behavior.*
