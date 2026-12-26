@@ -2876,6 +2876,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-23 in [#2144](https://github.com/DenisSergeevitch/whales2human/pull/2144). No discovery changed. [T-2144](theories/current/id-sharedmarks.md) Shared input cannot resolve the caller. Dropping affected training clips increased false assignments.*
 
+*Reviewed 2026-12-26 in [#3442](https://github.com/DenisSergeevitch/whales2human/pull/3442). Clean replay of #2280. No discovery changed. [T-2280](theories/current/id-taggrid.md) Both channels observed one deployment. The channels agreed on 49 incorrect counts.*
+
 *Reviewed 2026-12-22 in [#1465](https://github.com/DenisSergeevitch/whales2human/pull/1465). No discovery changed. [T-1465](theories/current/id-overlap.md) Transfer remains inconclusive.*
 
 *Reviewed 2026-12-22 in [#1071](https://github.com/DenisSergeevitch/whales2human/pull/1071). No discovery changed. [T-1071](theories/current/slower-retries.md) lacked enough matched repeats to assess slowing after an unfilled gap.*
