@@ -7,6 +7,10 @@ R1  Same-table control: coverage of S28V rows of 2005-2012 with 3-10 clicks
     the S01 table) and against S28V 2019-2020 rows with 3-10 clicks.
 R2  Dominant units: coverage of 2019-2020 without unit 16, and the range of
     leave-one-unit-out coverage.
+
+Correction, 26 December 2026 (this text only, code and output unchanged): the
+two 2005-2012 rows of R1 are not the same codas (4,534 of 4,681 are in both),
+and most of them are training codas. See hear_new_survey_posthoc3.py, part C.
 """
 import argparse
 import os

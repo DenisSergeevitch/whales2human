@@ -1,0 +1,66 @@
+POST HOC 3, after the second independent review (planned verdict unchanged)
+library: 22 types on 4590 rows; 2019-2020 again: n=6181 dates=57 coverage 0.7588 [0.6998, 0.8131]
+
+A. The gate of merged T-1386 (#1386) on the same 2019-2020 rows
+  its shapes 16 (5-10 clicks, rhythm only, nearest shape); rows kept 5485 of 6181, 2019-02-10 to 2020-03-13
+  T-1386 gate: 4441 inside; n=5485 dates=57 coverage 0.8097 [0.7547, 0.8605]
+  this study's gate, rhythm and tempo: 4372 inside; n=5485 dates=57 coverage 0.7971 [0.7330, 0.8515]
+  this study's gate, rhythm alone:     4861 inside; n=5485 dates=57 coverage 0.8862 [0.8425, 0.9255]
+  inside both (T-1386 and rhythm-and-tempo) 4059, only T-1386 382, only this study 313, neither 731
+
+B. Recording files and places, 2019-2020
+  files DSWP19_...: n=747 dates=11 coverage 0.7604 [0.6205, 0.9198]; 2019-04-13 to 2019-05-04
+  all other files: n=5434 dates=46 coverage 0.7586 [0.6958, 0.8127]; 2019-02-10 to 2020-03-13
+  all other files, Dominica: n=793 dates=8 coverage 0.8462 [0.7847, 0.9014]; 2019-02-13 to 2020-03-10
+  all other files, elsewhere: n=4641 dates=38 coverage 0.7436 [0.6736, 0.8046]; 2019-02-10 to 2020-03-13
+  all files, Dominica: n=1537 dates=19 coverage 0.8048 [0.7014, 0.8895]; 2019-02-13 to 2020-03-10
+  name patterns of the other files: 99999999_9999_codas 5301, 99999999_999999_codas 123, 99999999_9999A_codas 5, 99999999_9999B_codas 5
+  dates holding both kinds of file: 0
+  other files without unit 16: n=5024 dates=43 coverage 0.7914 [0.7493, 0.8291]
+
+C. The same table by period, 3-10 clicks
+  2005-2012: n=4681 dates=57 coverage 0.8947 [0.8630, 0.9220]; rhythm alone 0.9402
+  2014-2016: n=3921 dates=14 coverage 0.8837 [0.8420, 0.9348]; rhythm alone 0.9163
+  2018: n=1217 dates=9 coverage 0.8012 [0.7133, 0.8852]; rhythm alone 0.8833
+  2014-2018: n=5138 dates=23 coverage 0.8641 [0.8246, 0.9101]; rhythm alone 0.9085
+  2019-2020: n=6089 dates=57 coverage 0.7702 [0.7084, 0.8278]; rhythm alone 0.8864
+  2018 file names: DSWP18_ 612, ST_ 605
+  2018 minus 2005-2012: -0.0935 [-0.1868, -0.0041]
+  2018 minus 2014-2016: -0.0826 [-0.1875, +0.0109]
+  2019-2020 minus 2018: -0.0309 [-0.1348, +0.0727]
+  2019-2020 minus 2014-2018: -0.0939 [-0.1710, -0.0235]
+  2019-2020 minus 2005-2012: -0.1244 [-0.1921, -0.0590]
+  2018 by date: 2018-03-15 0.971 (34), 2018-03-19 0.969 (97), 2018-03-21 0.828 (116), 2018-03-30 0.950 (161), 2018-04-10 0.520 (25), 2018-05-11 0.781 (329), 2018-05-13 0.822 (213), 2018-05-16 0.776 (67), 2018-05-25 0.583 (175)
+  2005-2012 rows of the table also in S01 (same date and count, gaps within 2 ms): 4534 of 4681; S01 rows also in the table: 4534 of 4930
+  coverage of the shared rows 0.9012 here, 0.9012 in S01; only here 0.6939 (147), only in S01 0.9217 (396)
+  training rows inside that control: 4210 of 4590
+  2018 rows found in S01: 0 of 1217
+
+D. Other radius percentiles (all click counts of 2019-2020; P1 needs 0.80 and a lower bound of 0.75)
+  90th: n=6181 dates=57 coverage 0.6861 [0.6270, 0.7427]; 2019 0.6890, 2020 0.6837; P1 FAIL; 2018 rows 0.7428
+  95th: n=6181 dates=57 coverage 0.7588 [0.6998, 0.8131]; 2019 0.7710, 2020 0.7484; P1 FAIL; 2018 rows 0.8012
+  96th: n=6181 dates=57 coverage 0.7780 [0.7185, 0.8313]; 2019 0.7876, 2020 0.7699; P1 FAIL; 2018 rows 0.8225
+  97th: n=6181 dates=57 coverage 0.8089 [0.7506, 0.8571]; 2019 0.8155, 2020 0.8033; P1 pass; 2018 rows 0.8414
+  97.5th: n=6181 dates=57 coverage 0.8194 [0.7607, 0.8675]; 2019 0.8258, 2020 0.8141; P1 pass; 2018 rows 0.8537
+  99th: n=6181 dates=57 coverage 0.8804 [0.8414, 0.9147]; 2019 0.8770, 2020 0.8833; P1 pass; 2018 rows 0.9376
+
+E. Misses of 2019-2020 that fit on rhythm alone
+  721 of 1396 misses with a same-count type and usable gaps
+  duration over nearest type, percentiles 10/25/50/75/90: 0.74, 0.81, 1.42, 2.32, 2.99
+  more than 1.5 times longer 0.462; within 10% 0.071; shorter 0.373
+  by unit label: 16 104, 21 90, A 77, 20-Y 50, 4 38, 15 36
+  unit label 16: 410 codas on 3 dates, DSWP19_ files 0
+  unit label 21: 198 codas on 1 dates, DSWP19_ files 0
+  unit label A: 327 codas on 3 dates, DSWP19_ files 327
+  misses nearest 2+3: 150 of 340 from unit label 16
+  misses nearest 4R1: 84 of 131 from unit label 21 and A
+  without 16, 21 and A: n=5246 dates=50 coverage 0.8103 [0.7777, 0.8414]
+
+F. Numbers of posthoc.txt and posthoc2.txt, repeated
+  S01 2005-2012, all labels: n=4930 dates=83 coverage 0.9028 [0.8747, 0.9265]
+  S01 2005-2012, NOISE only: n=340 dates=51 coverage 0.2529 [0.1724, 0.3630]
+  S01 2014-2016, all labels: n=3789 dates=14 coverage 0.8799 [0.8375, 0.9329]
+  2019-2020, rhythm alone 0.8732, tempo alone 0.8515
+  2019-2020 without unit 16: n=5771 dates=54 coverage 0.7874 [0.7431, 0.8281]
+  one unit left out at a time: 0.7476 to 0.7874, 34 units
+  misses by nearest type, median duration ratio: 2+3 340 x1.22, 5R3 244 x0.84, 1+1+3 151 x0.78, 4R1 131 x2.89, 5R1 111 x1.98, 6i 104 x2.43

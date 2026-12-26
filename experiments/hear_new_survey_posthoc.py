@@ -10,6 +10,10 @@ D2  Rhythm-only and tempo-only libraries (radius rule unchanged), to see
 D3  For uncovered 2019-2020 codas with a template count: nearest type by
     d2/r2 and the tempo difference ln D - template mean ln D.
 D4  Coverage by FVUnit.
+
+Correction, 26 December 2026 (this text only, code and output unchanged): S01
+writes 2014-2016 dates in two formats, so D1 counts 18 dates where there are
+14. The interval by true dates is in hear_new_survey_posthoc3.py, part F.
 """
 import argparse
 import os
