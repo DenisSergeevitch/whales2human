@@ -1,0 +1,113 @@
+POST HOC, 26 December 2026, after the independent review. Nothing here decides the verdict.
+Input hashes checked against inputs.sha256 for the coda table and 8 tag records.
+The regression and bootstrap used below give the frozen scorer's F, P and intervals on its own input: True
+
+1. The heard codas without a copy under the 2 ms rule (called 'listener tag only' before)
+  codas 430; codas the 2 ms rule does match differ in onset by at most 0.091 s
+  a row on the partner's tag within 0.05 s: 102, of them credited to the partner's wearer 35; clock shifted by 7 to 37 s, mean of 8: 4.6 and 1.1
+  a row on the partner's tag within 0.10 s: 184, of them credited to the partner's wearer 53; clock shifted by 7 to 37 s, mean of 8: 7.6 and 1.9
+  a row on the partner's tag within 0.15 s: 184, of them credited to the partner's wearer 54; clock shifted by 7 to 37 s, mean of 8: 11.9 and 2.2
+  of the 184 within 0.10 s: same click count 153 (largest interval difference, median 6.3 ms, range 2.0 to 82.1), other click count 31
+  no row within 0.10 s: 246, 117 of them between the first and last coda of the partner's tag
+  by date, with a row / without: 2014-04-29 22 / 1, 2015-03-19 20 / 118, 2015-03-31 132 / 56, 2015-04-01 10 / 71
+  classes of the 806 by onset: partner 217, third 343, listener tag only 246
+  third by the 2 ms rule but partner by onset: 2; the reverse: 0
+
+2. Different codas behind the moments
+  third voice: 90 moments from 53 codas (2014-04-29 13, 2015-03-31 40); counted once per listener: 37
+  partner: 50 moments from 50 codas (2014-04-29 13, 2015-03-19 1, 2015-03-31 36); counted once per listener: 0
+
+3. Clock hour. Written tag-on times against the clock offset from shared codas
+  sw14_119a/sw14_119b (2014-04-29): off by +0.2 s
+  sw15_078a/sw15_078c (2015-03-19): off by -3599.2 s
+  sw15_090a/sw15_090b (2015-03-31): off by +3599.7 s
+  sw15_091a/sw15_091b (2015-04-01): off by -9.8 s
+  one hour added to sw15_078a, sw15_090b, sw15_091a, sw15_091b; moments with a changed hour: 76 of 140
+  FROZEN, hour as written (repeats output.txt): n 140 (90 third, 50 partner), episodes 9
+    F -1.77 [-7.55, +3.22]  P +6.34 [-0.41, +21.68]  D -8.11 [-29.59, +2.54]  resamples lost 0 of 2000
+    held-out error 955.12 -> 980.67 (variance of the outcome 163); by date left out 2014-04-29 498 -> 495, 2015-03-19 170 -> 139, 2015-03-31 1135 -> 1172
+    F per date 2014-04-29 -0.11 (25 third of 38), 2015-03-19 not counted (0 third of 1), 2015-03-31 +0.56 (65 third of 101)
+    planned criteria on this input: (a) not met, (b) not met, (c) not met, (d) not met
+  HOUR CORRECTED: n 140 (90 third, 50 partner), episodes 9
+    F -1.44 [-7.31, +3.55]  P +6.23 [+0.98, +22.01]  D -7.67 [-29.73, +1.84]  resamples lost 0 of 2000
+    held-out error 1927.52 -> 2022.27 (variance of the outcome 163); by date left out 2014-04-29 468 -> 469, 2015-03-19 135 -> 111, 2015-03-31 2494 -> 2626
+    F per date 2014-04-29 -0.11 (25 third of 38), 2015-03-19 not counted (0 third of 1), 2015-03-31 +0.55 (65 third of 101)
+    planned criteria on this input: (a) not met, (b) not met, (c) not met, (d) not met
+  Planned sensitivities, 500 resamples as in the scorer. First as frozen, then with the hour corrected:
+    horizon 15 s, frozen: n 141, F +0.95 [-2.24, +6.04]
+    horizon 15 s, hour corrected: n 141, F +0.99 [-2.84, +4.79]
+    horizon 60 s, frozen: n 141, F -3.04 [-9.09, +2.34]
+    horizon 60 s, hour corrected: n 141, F -3.09 [-9.20, +4.49]
+    depth gate 10 m, frozen: n 116, F -2.41 [-13.43, +1.83], D -9.76 [-40.05, +3.60]
+    depth gate 10 m, hour corrected: n 116, F -2.37 [-12.97, +3.62], D -9.01 [-38.32, +1.18]
+    click count in the rival: frozen -2.12, hour corrected -1.88
+  Other models, hour corrected:
+  listener effects in place of date effects: n 140 (90 third, 50 partner), episodes 9
+    F -0.30 [-7.67, +3.94]  P +6.55 [+1.24, +21.55]  D -6.85 [-29.12, +2.29]  resamples lost 0 of 2000
+  without listener sw15_090a (all third): n 114, F +0.31
+  date effects only, no rival: F -0.91 [-9.62, +1.61]
+
+4. Caller class by onset (a row on the partner's tag within 0.10 s) in place of the 2 ms rule
+  the 140 frozen moments kept: 140, with another class: 0
+  by onset, hour as written: n 194 (126 third, 68 partner), episodes 9
+    F -0.73 [-2.25, +1.93]  P +1.18 [-1.04, +5.72]  D -1.91 [-7.03, +1.35]  resamples lost 0 of 2000
+    held-out error 4284.00 -> 3347.24 (variance of the outcome 284); by date left out 2014-04-29 435 -> 442, 2015-03-19 192 -> 204, 2015-03-31 5857 -> 4537
+    F per date 2014-04-29 -1.32 (29 third of 50), 2015-03-19 not counted (5 third of 6), 2015-03-31 +1.17 (92 third of 138)
+    planned criteria on this input: (a) not met, (b) not met, (c) met, (d) not met
+  by onset, HOUR CORRECTED: n 194 (126 third, 68 partner), episodes 9
+    F -0.68 [-1.79, +2.98]  P +0.66 [-0.30, +6.36]  D -1.34 [-6.56, +0.86]  resamples lost 0 of 2000
+    held-out error 23083.86 -> 22744.69 (variance of the outcome 284); by date left out 2014-04-29 360 -> 363, 2015-03-19 117 -> 125, 2015-03-31 32316 -> 31837
+    F per date 2014-04-29 -1.32 (29 third of 50), 2015-03-19 not counted (5 third of 6), 2015-03-31 +0.89 (92 third of 138)
+    planned criteria on this input: (a) not met, (b) not met, (c) met, (d) not met
+  by onset within 0.15 s, HOUR CORRECTED: n 194 (126 third, 68 partner), episodes 9
+    F -0.68 [-1.79, +2.98]  P +0.66 [-0.30, +6.36]  D -1.34 [-6.56, +0.86]  resamples lost 0 of 2000
+  planned sensitivity 'listener-only codas counted as third' added 55 moments: on both tags 54 (partner's own 18), listener's tag only 1
+  that sensitivity as frozen: n 195 (145 third, 50 partner), episodes 9
+    F -1.21 [-2.18, +2.51]  P +5.50 [+1.25, +9.99]  D -6.71 [-9.94, -0.33]  resamples lost 0 of 500
+  same moments, classes by onset, hour as written: n 195 (127 third, 68 partner), episodes 9
+    F -0.74 [-2.13, +1.79]  P +1.17 [-0.78, +6.07]  D -1.91 [-7.33, +1.18]  resamples lost 0 of 500
+  same moments, classes by onset, HOUR CORRECTED: n 195 (127 third, 68 partner), episodes 9
+    F -0.68 [-1.83, +2.56]  P +0.65 [+0.29, +6.49]  D -1.34 [-7.23, +0.73]  resamples lost 0 of 500
+
+5. The cue inside the rival, and the time at which the placebo's covariates are read (hour corrected)
+  partner's own codas in the last 60 s, frozen count: partner moments at least 1, third-voice moments at least 0
+  moments with a placebo: 139 of 140 in the frozen score, 134 with covariates read before its window
+  counts end before the cue: n 140 (90 third, 50 partner), episodes 9
+    F -1.60 [-7.19, +4.22]  P +5.17 [+0.38, +22.70]  D -6.77 [-29.56, +2.35]  resamples lost 0 of 2000
+    held-out error 478.21 -> 1482.45 (variance of the outcome 163); by date left out 2014-04-29 496 -> 478, 2015-03-19 133 -> 109, 2015-03-31 475 -> 1874
+    F per date 2014-04-29 +0.74 (25 third of 38), 2015-03-19 not counted (0 third of 1), 2015-03-31 -0.27 (65 third of 101)
+    planned criteria on this input: (a) not met, (b) not met, (c) not met, (d) not met
+  counts end before the cue, placebo covariates read before the placebo window: n 140 (90 third, 50 partner), episodes 9
+    F -1.60 [-7.19, +4.22]  P +8.43 [+3.76, +23.74]  D -10.03 [-29.16, -0.57]  resamples lost 0 of 2000
+
+6. A coda of the other class inside the moment's own outcome window (start of the cue to 30 s after it)
+  2 ms rule: 47 of 140 (third 19 of 90, partner 28 of 50)
+    without them, counts before the cue: n 93 (71 third), episodes 8, F -0.57 [-52.18, +17.55]; rival of prior turn, depth and vertical speed only +4.26 [-1.32, +8.03]
+  by onset: 48 of 140 (third 20 of 90, partner 28 of 50)
+    without them, counts before the cue: n 92 (70 third), episodes 8, F -0.58 [-52.18, +17.55]; rival of prior turn, depth and vertical speed only +4.40 [-1.38, +8.82]
+  outcome windows of one listener that do not overlap (first come, first kept): 36 of 140 (25 third)
+
+7. What could have passed: a constant added to the outcome of every third-voice moment (degrees)
+  frozen: (a) needs more than +7.55, (b) more than +29.59, (c) +4 in whole degrees; (d) never, two dates
+  hour corrected: (a) needs more than +7.31, (b) more than +29.73, (c) +3 in whole degrees; (d) never, two dates
+  mean turn after a third voice 14.14, after a partner 15.15
+  2014-04-29 has 3 episodes, 1 of them with a third voice: a resample holds none of it with chance 0.296
+
+8. Same-day pairs of S19A left out, same 2 ms rule, codas of at least 4 clicks
+  106a/106b: rows 104 and 67, credited to the wearer 50 and 35; codas with equal intervals at the commonest clock difference 0
+  114a/114b: rows 1 and 50, credited to the wearer 1 and 28; codas with equal intervals at the commonest clock difference 0
+  078a/078b: rows 182 and 14, credited to the wearer 70 and 9; codas with equal intervals at the commonest clock difference 0
+  078b/078c: rows 14 and 58, credited to the wearer 9 and 22; codas with equal intervals at the commonest clock difference 4
+  100a/100b: rows 47 and 173, credited to the wearer 25 and 55; codas with equal intervals at the commonest clock difference 1
+  133a/133b: rows 52 and 157, credited to the wearer 31 and 0; codas with equal intervals at the commonest clock difference 9
+  Codas that both tags of a used pair credit to their own wearer, of the codas matched at the offset:
+  sw14_119a/sw14_119b: 37 of 73
+  sw15_078a/sw15_078c: 0 of 9
+  sw15_090a/sw15_090b: 8 of 176
+  sw15_091a/sw15_091b: 6 of 60
+
+The same with the code of the separate recount (third_voice_turn_posthoc.py), episode intervals from its own bootstrap
+  hour corrected: n 140 (90 third), F -1.44 [-7.31, +3.55]  P +6.23  D -7.67 [-29.73, +1.84]  held-out 1927.52 -> 2022.27  resamples lost 0
+  hour corrected, class by onset: n 194 (126 third), F -0.68 [-1.79, +2.98]  P +0.66  D -1.34 [-6.56, +0.86]  held-out 23083.86 -> 22744.69  resamples lost 0
+
+Frozen verdict: NOT SUPPORTED (output.txt). It is not changed by anything above.
