@@ -181,6 +181,8 @@ A direction needs the shape of the array and its vertical. The shape is no secre
 | `WIL2019-532` before 6 April 2020 | 12° | 1° | 0% | 0% |
 | `BLE2018-384` from 28 October to 4 November 2019 | 11° | 1° | 25% | 0% |
 
+**Which published results does this touch?** 148 of them use these recorders. [The list](../experiments/whale-minutes/studies.md) says for each whether it can matter, and what happens without the doubtful rows.
+
 **Two tests that rest on bearings, again with our directions** ([plan](../experiments/whale-minutes/recount-plan.md), public before the numbers, [output](../experiments/whale-minutes/recount.txt)). **Both stay failed:**
 
 | | As published | With our directions |
