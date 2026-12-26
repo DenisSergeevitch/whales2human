@@ -37,6 +37,18 @@ Each metre past the target raises D relative to S by two metres if the **fit** o
 
 [Post hoc check](https://github.com/raphaelorlev/whales2human/blob/f53635c51f3023c324cca5426bdde0908bb44296/experiments/buzz-distance/plan.md). The tick counts once among 40 cases and also enters both control means. Its contribution to the change in the half-shift margin was −0.291 m, from (3.6759 − 27.7898) × (0.025/2 − 0.0009375 + 0.0010169/2) using case, side and shift weights. All other ticks together contributed +0.059 m. The margin went from +0.1385 m to −0.0936 m. The nearest clicks were 0.051 s before A's target time, 4.597 s before B's start and 0.012 s after its end. Their listed depths also place B across the target, from 64.66 m deeper to 12.02 m shallower. This checks interpolation in one example only.
 
+## Does the reference depth itself stand out?
+
+**Post hoc after review.** [@abarsegov reproduced the 24 main contrasts](https://github.com/DenisSergeevitch/whales2human/pull/3503#issuecomment-8100626832) and tried moving each reference depth 30 m nearer to B's start and 30 m farther. We reproduced [that comparison](https://github.com/abarsegov/whales2human/blob/3c9dfa0fe79e9cdb8b87434bbef168e2f07a9191/experiments/buzz-depth-focus.md) and then [checked every shift in between](plan.md#26-december-post-hoc-after-the-independent-review). We kept the cases, predictions and matched comparison groups fixed.
+
+For the 1,307 cases across the seven original dates, weighting dates equally, the matched score was **−0.366 m nearer, −0.093 m at the reference and +0.005 m farther**. The reference beats the mean of the two substitutes by 0.088 m but loses to the farther one. In 1,155 cases both predicted and observed endpoints lay outside the 30 m band. Such a case contributes zero to the comparison against the mean of the substitutes before subtracting the controls. In particular, a partial approach can go unnoticed.
+
+![At the recorded depth the change is zero. The seven-date score gains at most 0.101 m when the target moves, with the maximum 23.1 m farther from B. Leaving a date out changes the location and height of the maximum.](profile.png)
+
+The curve can bend only where a shifted reference meets a predicted or observed endpoint. Evaluating all these points and the two ends of the interval gives a maximum of +0.009 m at a shift of +23.12 m. Leaving out one date at a time moves the peak from +2.83 to +29.28 m, with improvements of 0.004 to 0.203 m. Each curve uses its own zero-shift score as the baseline. The gray lines show sensitivity to individual dates.
+
+For 253c → a alone, the maximum sits **12.06 m farther**, exactly where case 29 finished. For 253b → a it is 14.57 m farther and for 140b → a it is 3.11 m nearer. These peaks were chosen with the outcomes in hand. They cannot identify a whale's intended destination.
+
 ## Limits and replay
 
 Moving 253c's clock 20 s later gave **−1.42 m** at side on 42 cases. The shift changes eligibility too. In Dominica, matching phase and recent B buzz starts gave +6.70 m with a start and +1.80 m without. In 19/93 cases no such comparison lay at least a minute away. Overlap, pursuit and movement already underway remain plausible. Missing clicks cannot establish silence.
@@ -53,3 +65,11 @@ python3 -I experiments/buzz-distance/check.py "$D/clall.txt"
 [Output](output.txt) covers 258,962 marks on sw03_253a/b/c (10 September 2003) and sw18_140a/b (20 May 2018). Of 1,209 buzz and potential recipient combinations, 275 fell outside the grid, 255 failed hunt or age rules, 210 lacked qualifying depths, 8 lacked past predictors and 21 lacked follow-up. Repeated ticks and overlapping minutes count. All eight signed contrasts for each comparison reproduce #3156 to four decimals.
 
 An independent Codex agent wrote the [recount](check.py) from the plans without reading the scorer. It reconstructed hunts, fitted changes and buzz eligibility directly from the original file. For each tick it counted eligible buzz ends and selected comparison times by matching their attributes. Both programs found 440 cases at 436 distinct direction–tick combinations and agreed to four decimals on all six contrasts in all eight directions and 52 hunt deletions. The clock shifts and the case 29 illustration are in the main script only.
+
+**Optional seven-date replay.** Also place `Manuscript_mtab_etab.Rd` ([S148M](../../SOURCES.md#s148m-norwegian-minute-records), Saana Isojunno, 2005 and 3S field teams, CC BY 4.0) and `Supplementary_data.Rdata` ([S160W](../../SOURCES.md#s160w-norway-2019-paired-tags), Paul Wensveen et al., 3S-2019-OPS, no separate data licence identified) in `$D`. The [profile](profile.py) checks all [three hashes](../towards-buzz/inputs.sha256) and follows the [original](../towards-buzz/plan.md) and [additional](../towards-buzz/other-dates-plan.md) clock and baseline rules. We used pandas 3.0.1 and rdata 1.1.0 in addition to NumPy. The optional plot uses Matplotlib 3.11.2.
+
+```sh
+python3 -I experiments/buzz-distance/profile.py "$D" --plot "$D/profile.png"
+```
+
+[All 17 directions, date means and omissions](profile.txt). Another implementation combined separate per-date curves and recovered all seven omission maxima, the three selected maxima and the equal-date peak. Both use #2061's tag readers and clocks.
