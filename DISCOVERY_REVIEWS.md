@@ -5396,3 +5396,4 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-25 · [#2754](https://github.com/DenisSergeevitch/whales2human/pull/2754) · No discovery changed and the progress bar is unchanged. [Do singing fin whales time their notes to each other?](theories/failed/fin-duet.md): the planned test is undecided (the next note moves by up to 0.124 s, p .001, where 0.15 s was needed), and the cause of this small link is unknown. Another species, and nothing about sperm whales follows.
 
+2026-12-26 · @Waland2 · [#3330](https://github.com/DenisSergeevitch/whales2human/pull/3330) · No discovery changed. The [clock audit](theories/failed/onset-phase.md) limits a post hoc timing score on reused dates. A future mark scored as well on average. No listener check passed.
