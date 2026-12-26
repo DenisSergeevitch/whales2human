@@ -71,6 +71,8 @@ The gain is a log score: +0.065 makes the forecast about 7% better per start. In
 
 - **Do others join the wearer?** In 2014–2016, without the codas that look like the wearer's own, 1.38 (0.82–2.30) is left ([T-548](join-cycle.md)). But many of those codas may be real other whales: in two stereo hours 24 of 28 came from another direction ([T-2524](second-voice.md)). On the 2018 tags it was undecided ([T-493](may-join.md)). Whether joining weakens when others are already calling is not shown ([T-1952](joining-when-busy.md)).
 
+**Do the rhythms fit after the start?** In a later [descent test](../failed/descent-coordination.md), only 4 of 42 pairs put their clicks in the best tenth for filling gaps. [Keeping the activity in each second](../../experiments/descent-coordination/timing.md#close-starts) gave 86.18 expected close starts against 116 observed overall. A [stereo check](../../experiments/descent-coordination/sound.md#checking-all-close-and-staggered-cases) missed many known mixtures. Two sources still need independent verification.
+
 ## Next test
 
 **Record the times we could actually issue forecasts.** In a separate

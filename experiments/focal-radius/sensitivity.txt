@@ -1,0 +1,40 @@
+delete one distinct maps 7
+shift rate_ppm -5.790516696 min_max_change_ms 0.150000000 0.150000000 lower_m 2.844682297 (138, 139, 140)
+echo False step 250 spacing_m 18.931670 pressure_error_m 0.219768
+speed_m_s 4.600733 accel_m_s2 1.995026
+at_some_knot_spacing_at_most_m 0.356504
+max_error_ms 0.499 count 226 focal 70 min_gap_ms 11.068430 min_triangle_slack_mm 2.006116
+sufficient_m 2.907667 index 138 a_line 2185
+compatible
+block0 rate_ppm -5.786548302 min_max_change_ms 0.043502464 0.043956610 lower_m 3.003546304 (138, 139, 140)
+excluded
+block1 rate_ppm -5.788341158 min_max_change_ms 0.016152603 0.016401574 lower_m 3.044592384 (138, 139, 140)
+excluded
+block2 rate_ppm -5.788341158 min_max_change_ms 0.042493000 0.042741971 lower_m 3.005213490 (138, 139, 140)
+excluded
+block3 rate_ppm -5.788341158 min_max_change_ms 0.016152603 0.016401574 lower_m 3.044592384 (138, 139, 140)
+excluded
+block4 rate_ppm -5.796242454 min_max_change_ms -0.078813471 -0.078158210 lower_m 3.186283540 (138, 139, 140)
+excluded
+block5 rate_ppm -5.796242454 min_max_change_ms -0.078813471 -0.078158210 lower_m 3.186283540 (138, 139, 140)
+excluded
+block6 rate_ppm -5.786466363 min_max_change_ms 0.119870981 0.120334505 lower_m 2.889368148 (138, 139, 140)
+echo False step 250 spacing_m 18.873578 pressure_error_m 0.246586
+speed_m_s 4.606660 accel_m_s2 1.995026
+at_some_knot_spacing_at_most_m 0.210222
+max_error_ms 0.499 count 226 focal 70 min_gap_ms 11.067850 min_triangle_slack_mm 1.999925
+sufficient_m 2.950268 index 138 a_line 2185
+compatible
+block7 rate_ppm -5.796141985 min_max_change_ms -0.104280310 -0.103636547 lower_m 3.224364798 (138, 139, 140)
+excluded
+block8 rate_ppm -5.796141985 min_max_change_ms -0.104280310 -0.103636547 lower_m 3.224364798 (138, 139, 140)
+excluded
+block9 rate_ppm -5.786384424 min_max_change_ms 0.121763780 0.122236681 lower_m 2.886531190 (138, 139, 140)
+echo False step 250 spacing_m 18.804548 pressure_error_m 0.241444
+speed_m_s 4.606879 accel_m_s2 1.995026
+at_some_knot_spacing_at_most_m 0.173599
+max_error_ms 0.499 count 226 focal 70 min_gap_ms 11.066722 min_triangle_slack_mm 2.000112
+sufficient_m 2.947564 index 138 a_line 2185
+compatible
+block10 rate_ppm -5.786384424 min_max_change_ms 0.121763780 0.122236681 lower_m 2.886531190 (138, 139, 140)
+repeat block9
