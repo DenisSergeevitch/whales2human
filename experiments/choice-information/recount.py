@@ -4,8 +4,6 @@ import csv
 from datetime import datetime
 from decimal import Decimal, InvalidOperation, localcontext
 import hashlib
-import itertools
-from pathlib import Path
 import xlrd
 
 
