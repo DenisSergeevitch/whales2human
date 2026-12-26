@@ -8832,6 +8832,10 @@ Offsets in samples label the earlier-motion and clock controls.
 
 ## Pulse spacing and turns
 
+[Stereo decay follow-up](stereo-ringdown/README.md) tests an early-tail
+forecast on one reused S07 deployment. The recorded flag excess is
+inconclusive after only 10/348 short and 9/349 long plant recoveries.
+
 Start with the [two-recorder check](../discoveries/pulse-views.md).
 Python 3.11+ and the [Assayag et al. annotations](../SOURCES.md#s19a-retagged-deployment)
 are enough. This is the same S19A file as in [Entry and movement](#entry-and-movement).
