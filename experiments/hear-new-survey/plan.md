@@ -156,7 +156,7 @@ it that do not hold. The rules and the verdict do not depend on them.
 - **"not DSWP", "a different survey team", "an independent survey".** 747 of the
   6,181 codas, on 11 dates, are in files named `DSWP19_…`. The qualification
   announced under "Break" (held on one programme's tags, not on an independent
-  survey) is therefore not drawn. See the
+  survey) is therefore dropped, after the result. The break itself stands. See the
   [result page](README.md#whose-recordings-are-these).
 
 Also, "years 13–15 later" should read 7–15 (from 2012 or 2005 to 2019–2020), and
