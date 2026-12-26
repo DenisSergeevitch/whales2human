@@ -43051,7 +43051,7 @@ Day and summary rows give eligible windows, gap windows, counts below, at or abo
 
 ## Does the ground tell who called
 
-[Page](../theories/failed/echo-tells-who.md) · [Plan, with its dated notes](echo-tells-who/plan.md) · Output of the test: [the four rules](echo-tells-who/test.txt), [the second program](echo-tells-who/test-recount.txt), [other lines, and each encounter left out](echo-tells-who/test-around.txt), [the second reader](echo-tells-who/test-second.txt), [the spacing from the cepstrum](echo-tells-who/test-cepstrum.txt), [the reasons](echo-tells-who/explain.txt), [what we asked after the count](echo-tells-who/after.txt) · Beside it: [the known sound](echo-tells-who/known.txt), [other places](echo-tells-who/other.txt), [what the test can see](echo-tells-who/power.txt) · Tables: [every call](echo-tells-who/test-read.csv) and [every pair](echo-tells-who/test-pairs.csv) of the test, [the 68 pairs behind the main rule with a reason each](echo-tells-who/every-pair-explained.csv), [302 recordings with size, MD5 and SHA-256](echo-tells-who/recordings.csv)
+[Page](../theories/failed/echo-tells-who.md) · [Plan, with its dated notes](echo-tells-who/plan.md) · Output of the test: [the four rules](echo-tells-who/test.txt), [the second program](echo-tells-who/test-recount.txt), [other lines, and each encounter left out](echo-tells-who/test-around.txt), [the second reader](echo-tells-who/test-second.txt), [the spacing from the cepstrum](echo-tells-who/test-cepstrum.txt), [the reasons](echo-tells-who/explain.txt), [one day at a time](echo-tells-who/test-days.txt), [what we asked after the count](echo-tells-who/after.txt) · Beside it: [the known sound](echo-tells-who/known.txt), [other places](echo-tells-who/other.txt), [what the test can see](echo-tells-who/power.txt) · Tables: [every call](echo-tells-who/test-read.csv) and [every pair](echo-tells-who/test-pairs.csv) of the test, [the 68 pairs behind the main rule with a reason each](echo-tells-who/every-pair-explained.csv), [302 recordings with size, MD5 and SHA-256](echo-tells-who/recordings.csv)
 
 **The counts need no sound,** only the tables here, Python 3.10 or later, NumPy and SciPy, and Matplotlib and Pillow for the picture. They take about a minute, `power.py` two or three more.
 
@@ -43063,6 +43063,8 @@ python3 around.py test-read.csv test-pairs.csv > "$D/test-around.txt"
 python3 judge.py test-second-read.csv test-second-pairs.csv > "$D/test-second.txt"
 python3 judge.py test-cepstrum-read.csv test-cepstrum-pairs.csv > "$D/test-cepstrum.txt"
 python3 explain.py test-read.csv test-pairs.csv test-second-read.csv "$D/every-pair-explained.csv" > "$D/explain.txt"
+python3 days.py test-read.csv test-pairs.csv > "$D/test-days.txt"
+python3 days.py known-read.csv known-pairs.csv > "$D/known-days.txt"
 python3 judge.py known-read.csv known-pairs.csv > "$D/known.txt"
 python3 judge.py other-read.csv other-pairs.csv > "$D/other.txt"
 python3 power.py known-read.csv known-pairs.csv 814 200 > "$D/power.txt"

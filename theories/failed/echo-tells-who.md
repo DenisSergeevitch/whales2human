@@ -7,7 +7,7 @@
 - **The fingerprint is real.** In 85 of 100 calls the echo of one half of the clicks looks like that of the other half. With a call from another hour it is alike in only 3 of 1,000.
 - **It does not name the caller.** The pulses of the whale's own head say whether two calls have one voice or two. The echo guesses that no better than a coin: .47, where .50 is chance and we had asked for .65. On the sound on which we made the rules it was .78.
 - **Two voices often share one echo.** That is the reason, and we found it afterwards. In 9 of 17 pairs of calls with two different voices both had the same echo. Whales that call one after the other are probably close together, and one place has one echo.
-- **Still, place and voice go together.** Calls with one echo sound more alike than calls with two (.71, this rule held). So the echo can help the voice. It cannot replace it.
+- **Still, place and voice go together, a little.** Calls with one echo sound more alike than calls with two (.71, this rule held). Within one and the same day this is less clear, .64 to .69. So the echo may help the voice. It cannot replace it.
 
 ![Four panels of dots, known sound left, the test right. In both the blue dots, one voice, lie above the grey band in two of three cases. The orange dots, two voices, lie mostly below it on the known sound, but 9 of 17 lie above it in the test](../../experiments/echo-tells-who/pairs.png)
 
@@ -19,7 +19,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 1. Is there a fingerprint? | 50 of 100 calls steady, at most 2 of 100 alike by chance | 84, and .4 | **85, and .3** | held | the ground marks nearly every call with its place |
 | 2. Does it tell who, judged by the spacing of the head's pulses? | told apart .65 or more, both ranges above .50 | .78 (.71 to .89; .70 to .87) | **.47** (.26 to .72; .27 to .71), 51 and 17 pairs | **not held** | no better than a coin |
-| 3. Does it tell who, judged by the whole row of pulses? | the same | .72 (.66 to .75; .66 to .77) | **.71** (.64 to .75; .62 to .78), 245 and 96 pairs | held | calls with one echo also sound more alike |
+| 3. Does it tell who, judged by the whole row of pulses? | the same | .72 (.66 to .75; .66 to .77) | **.71** (.64 to .75; .62 to .78), 245 and 96 pairs | held | calls with one echo also sound more alike, [within one day](../../experiments/echo-tells-who/details.md#one-day-at-a-time) a little less clearly |
 | 4. Does a quick next call come from the same whale? | from one place: both lower ends above 50 of 100. With one spacing: above 37 | 69 and 86 | **77** (64 to 88; 64 to 89) of 64 next calls, and 9 of 9 | held, but it counts for nothing | "from one place" is not "from one whale" |
 
 **Rules 2 and 3 were to carry the question together. One of them failed, so the answer is no.**
@@ -53,6 +53,7 @@ All of this was asked after the count. It explains, it does not prove ([details]
 ## What could fool us
 
 - **The witness heard a little of the voice.** In some whales the third pulse of the head falls into our fingerprint. The plan had overlooked that. Counted again without it rule 2 fails as before, .48, rule 3 holds with .66, and the first half of rule 4 no longer holds.
+- **Two busy days carry rule 3.** Our plan holds pairs of equal age against each other, whatever their day. @alitsvin allowed only pairs of the same recorder and day, and let every day count the same ([#3265](https://github.com/DenisSergeevitch/whales2human/pull/3265)). A program of our own gives the same numbers. Rule 3 falls from .71 to .64 (.48 to .78, the eight days drawn by lot). If a day counts as its pairs it is .67 (.56 to .72). So the rule held as planned, but the true value may lie below the .65 that we had asked for. Rule 2 fails either way, with .43 and .50 ([day by day](../../experiments/echo-tells-who/details.md#one-day-at-a-time)).
 - **An ear that knows only how loud the two calls are does better than the echo in the test,** .71 against .47. On the known sound it was the other way round, .54 against .78. We make no rule of it, but who builds on this should take loudness along.
 - **Other readers and other lines do not save rule 2.** A second reader that works by other means has .47, too. With the spacing from the cepstrum, the common way, it is .55. Without each encounter in turn it is .44 to .53 ([all changes](../../experiments/echo-tells-who/details.md#how-we-tried-to-break-it-or-to-save-it)).
 
@@ -73,4 +74,4 @@ The [plan](https://github.com/Tenischev/whales2human/blob/9dbfe8d29/experiments/
 - **Place and voice together.** One echo and one voice: that is one whale. Whether a rule that uses both beats the voice alone needs calls that nobody has read for this.
 - **A test with known callers** needs a microphone some metres above the ground beside others that give the direction of each call. We know of no public recording of that kind with calls. Whoever has one can use the programs of this folder.
 
-The sound is NOAA's: Pacific Islands Passive Acoustic Network at 200 kHz, [doi:10.25921/69ge-bc95](https://doi.org/10.25921/69ge-bc95) ([SPIPAN](../../SOURCES.md#spipan-pacific-islands-seabed-recordings)). The spacing as a judge goes back to [T-2686](../../discoveries/who-clicks.md) by @gulldan, the question to T02 by @vezmenov. The list of calls is that of [#3086](https://github.com/DenisSergeevitch/whales2human/pull/3086).
+The sound is NOAA's: Pacific Islands Passive Acoustic Network at 200 kHz, [doi:10.25921/69ge-bc95](https://doi.org/10.25921/69ge-bc95) ([SPIPAN](../../SOURCES.md#spipan-pacific-islands-seabed-recordings)). The spacing as a judge goes back to [T-2686](../../discoveries/who-clicks.md) by @gulldan, the question to T02 by @vezmenov, the look at single days to @alitsvin. The list of calls is that of [#3086](https://github.com/DenisSergeevitch/whales2human/pull/3086).
