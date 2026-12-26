@@ -2,6 +2,7 @@
 from itertools import combinations
 import numpy as np
 
+from enclose import MARCH
 from independent import dual
 from study import EPS, FULL, RATES, Scores, agree, operators, predict, require
 
@@ -101,6 +102,25 @@ def replaced_shape(data, target, donor):
     return np.concatenate((x, z, change))
 
 
+def donor_check(data, losses, active):
+    """Keep the fits and remove automatic ties from scoring only."""
+    days, counts = np.unique(data.date[active], return_counts=True)
+    single = days[counts == 1]
+    tied = active & np.isin(data.date, single)
+    available = active & ~tied
+    require(available.any(), "No date with a different opener")
+    for name in ("wrong", "mean_wrong"):
+        agree(losses[name][:, tied], losses["cue"][:, tied], "Singleton fallback", 1e-12)
+    agree(losses["variance"][:, tied], np.zeros_like(losses["variance"][:, tied]),
+          "Singleton variance", 1e-12)
+    w = data.weights(available)
+    out = {"tied_dates": single.tolist(), "weight": float(data.weights(active)[tied[active]].sum()),
+           "dates": int(len(days) - len(single)), "rows": int(available.sum())}
+    for name in ("cue", "wrong", "mean_wrong"):
+        out[name] = losses[name][:, available] @ w
+    return out
+
+
 def controls(data, fixed, linked):
     """Train only on observed labels. Average losses, never probabilities, over decoys."""
     pool = data.kept | data.eight | (data.ninth if fixed == "41" else False)
@@ -140,6 +160,8 @@ def controls(data, fixed, linked):
         scores[omit] = {k: v[:, m] @ data.weights(m) for k, v in losses.items()}
         q = 2 * ((p[m]-a[m])**2) @ data.weights(m)
         s = scores[omit]
+        if fixed == "40" and not linked and omit == MARCH:
+            s["donor_only"] = donor_check(data, losses, m)
         agree(s["mean_wrong"] + s["variance"], s["wrong"], "Bias/variance", 1e-12)
         s["curve"] = Scores(s["history"], s["history"] - s["cue"] + q, np.full(len(y), q))
         agree(s["curve"].margin(0., .5), s["history"]-s["half"], "Midpoint")

@@ -117,6 +117,11 @@ def summary(data, panels, refusals):
                     for values in (s.b, s.l, s.q):
                         agree(values, values[first[codes]], "Omitted label changed a fit", 1e-11)
                 z = outcome(s.b, s.gain)
+                if fixed == "40" and name in ("refit_eval", "refit_both"):
+                    rec.setdefault("by_date", {})[key] = {
+                        "removed": int((~keep).sum()), "rows": int(keep.sum()),
+                        "relative": z["relative"], "negative": z["negative"], "above_2": z["above_2"],
+                    }
                 by_date.append([name, fixed, key, int(keep.sum()), len(s.b), unique, distinct,
                                 *span(s.b), *span(s.b-s.gain), *z["gain"], *z["relative"],
                                 z["negative"], z["ties"], z["above_2"], z["ties_2"], *span(s.l)])

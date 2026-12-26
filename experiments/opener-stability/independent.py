@@ -11,7 +11,8 @@ import numpy as np
 from study import agree, require, public
 
 
-def reconstruct(path):
+def reconstruct(path, *, history_from_end=False):
+    """The review alternative moves only three lags and two counts to issue."""
     types = ("1+1+3 5R1 4R2 10i 5R2 6i 5R3 8R 3D 9i 7D2 7i 10R 2+3 6R 9R 4R1 7D1 8D 7C "
              "1+31 3R 4D").split()
     with open(path, encoding="utf-8-sig", newline="") as f:
@@ -81,10 +82,11 @@ def reconstruct(path):
             other = past[f[past] == 0]
             a = marks[i]
             own = [k for k in other if marks[k][2] == a[2]]
-            recent = f[past[t[i] - end[past] <= 10]]
+            clock = end[i] if history_from_end else t[i]
+            recent = f[past[clock - end[past] <= 10]]
             last = f[past[-5:]]
             x = [0, log1p(len(past)), log1p(t[i] - end[i-1])]
-            x.extend(log1p(t[i] - end[v[-1]] if len(v) else 60) for v in (focal, other, own))
+            x.extend(log1p(clock - end[v[-1]] if len(v) else 60) for v in (focal, other, own))
             x.extend([log1p(np.sum(recent == 1)), log1p(np.sum(recent == 0)),
                       np.count_nonzero(np.diff(last)) / max(1, len(last) - 1)])
             for v in (focal, own, other):
@@ -216,7 +218,13 @@ def direct_controls(data, scores, fixed, linked):
         linked_days = {"2015-03-31", "2015-04-01"}
         drop = linked_days if omitted == "pair" else {omitted}
         days = sorted(set(dates)-drop)
-        out = {name: np.zeros(len(y)) for name in reference if name != "curve"}
+        out = {name: np.zeros(len(y)) for name in reference if name not in ("curve", "donor_only")}
+        decoys = reference.get("donor_only")
+        if decoys is not None:
+            eligible = [d for d in days if dates.count(d) > 1]
+            check = {name: np.zeros(len(y)) for name in ("cue", "wrong", "mean_wrong")}
+            require(decoys["tied_dates"] == sorted(set(days)-set(eligible)), "Singleton dates")
+            agree(decoys["weight"], 1-len(eligible)/len(days), "Singleton weights")
         for day in days:
             exclude = linked_days if linked and day in linked_days else {day}
             ix = [j for j, date in enumerate(dates) if pool[j] and date not in (exclude | drop)]
@@ -256,6 +264,11 @@ def direct_controls(data, scores, fixed, linked):
                 for name, pred in values.items():
                     terms = sum(2*(y[:, i]-v)**2 for v in pred)/len(pred)
                     out[name] += terms/(len(days)*len(ids))
+                    if decoys is not None and day in eligible and name in check:
+                        check[name] += terms/(len(eligible)*len(ids))
+        if decoys is not None:
+            for name, values in check.items():
+                agree(values, decoys[name], "Scored only where donors exist", 1e-10)
         out["variance"] = out["wrong"]-out["mean_wrong"]
         for name, actual in out.items():
             agree(actual, reference[name], "Counterfactual replay", 1e-10)

@@ -9,11 +9,15 @@
 [Checked numbers](../../experiments/opener-stability/expected.json)
 
 **Confirming eight readings cannot guarantee a 2% gain if a recording date is lost.**
-With those readings held fixed, the shape of a just-completed coda beats
+With those readings fixed and history timed at onset, opener shape beats
 the history forecast by more than 2% in all 32 possible completions when
 each date is removed from scoring alone. Remove that date from training
-as well and only **4 of 32** completions survive every check. Against
-the positive fraction on training dates, even the best blend of the
+as well and only **4 of 32** completions survive every check. All four
+require a rapid focal successor at window 1211. Adopting the provisional
+S01 reading of zero there leaves **0 of 16**. Excluding that window
+entirely also leaves **0 of 16**. S19A leaves its outcome unresolved.
+
+Against the positive fraction on training dates, even the best blend of the
 three predictions falls short of 2% without 2 March 2015. This last
 comparison was added after seeing the primary result. The 2% floor is a
 relative reduction in loss. The comparison uses a different denominator
@@ -26,7 +30,10 @@ At the annotated last click of a nonfocal coda after a gap of at least
 and start within 5 s? Compare local history and activity with that
 same information plus the current shape and its change from the
 previous coda by the same local role. The history already contains
-earlier shapes. A gain measures the incremental value of this opener
+earlier shapes. The [history clock](../../experiments/opener-stability/plan.md#fits-and-decisions)
+measures the gap, three lags and the preceding ten seconds of activity
+at the opener's **start**. The forecast and its five-second horizon
+begin at the opener's **end**. A gain measures the incremental value of this opener
 under one particular fit.
 
 The [S19A source](../../SOURCES.md#s19a-retagged-deployment) is the
@@ -66,20 +73,20 @@ we retrain every remaining fold, still holding out the scored date.
 The ranges below span the 32 possible outcomes of the five unresolved
 windows. Dates in the table are removed one at a time.
 
-| Omitted | Relative gain, scoring only | Relative gain, also refit | Negative after refit | Above 2% after refit |
-|---|---:|---:|---:|---:|
-| None | 17.84 to 45.59% | 17.84 to 45.59% | 0 | 32 |
-| 16 Apr 2014 | 23.98 to 42.09% | 30.43 to 43.38% | 0 | 32 |
-| 29 Apr 2014 | 3.11 to 33.67% | −1.12 to 30.48% | 1 | 31 |
-| **2 Mar 2015** | 17.24 to 46.40% | **−8.08 to 11.42%** | 16 | 16 |
-| 19 Mar 2015 | 21.02 to 50.02% | 18.48 to 45.63% | 0 | 32 |
-| **26 Mar 2015** | 15.47 to 47.09% | **−19.75 to 10.37%** | 24 | 8 |
-| 31 Mar 2015 | 24.83 to 54.62% | 25.69 to 50.50% | 0 | 32 |
-| 1 Apr 2015 | 14.61 to 44.44% | 6.97 to 44.01% | 0 | 32 |
-| 10 Apr 2015 | 18.39 to 46.28% | 12.30 to 38.17% | 0 | 32 |
-| 12 Apr 2016 | 19.82 to 46.80% | 20.98 to 42.97% | 0 | 32 |
-| 24 Apr 2016 | 10.91 to 36.07% | 7.22 to 22.99% | 0 | 32 |
-| 12 May 2016 | 20.51 to 50.57% | −8.95 to 42.28% | 4 | 27 |
+| Omitted | Windows removed | Relative gain, scoring only | Relative gain, also refit | Negative after refit | Above 2% after refit |
+|---|---:|---:|---:|---:|---:|
+| None | 0 | 17.84 to 45.59% | 17.84 to 45.59% | 0 | 32 |
+| 16 Apr 2014 | 2 | 23.98 to 42.09% | 30.43 to 43.38% | 0 | 32 |
+| 29 Apr 2014 | 5 | 3.11 to 33.67% | −1.12 to 30.48% | 1 | 31 |
+| **2 Mar 2015** | 14 | 17.24 to 46.40% | **−8.08 to 11.42%** | 16 | 16 |
+| 19 Mar 2015 | 3 | 21.02 to 50.02% | 18.48 to 45.63% | 0 | 32 |
+| **26 Mar 2015** | 6 | 15.47 to 47.09% | **−19.75 to 10.37%** | 24 | 8 |
+| 31 Mar 2015 | 4 | 24.83 to 54.62% | 25.69 to 50.50% | 0 | 32 |
+| 1 Apr 2015 | 1 | 14.61 to 44.44% | 6.97 to 44.01% | 0 | 32 |
+| 10 Apr 2015 | 1 | 18.39 to 46.28% | 12.30 to 38.17% | 0 | 32 |
+| 12 Apr 2016 | 4 | 19.82 to 46.80% | 20.98 to 42.97% | 0 | 32 |
+| 24 Apr 2016 | 2 | 10.91 to 36.07% | 7.22 to 22.99% | 0 | 32 |
+| 12 May 2016 | 3 | 20.51 to 50.57% | −8.95 to 42.28% | 4 | 27 |
 
 For example, set all five unknowns to zero as a hypothetical stress
 case. The absolute gain is +.212315. Removing 26 March from scoring
@@ -90,7 +97,9 @@ to rebuilding the fits after this omission is between −.269440 and
 −.170886. The scoring mix alone changes gain by −.018082 to +.004639.
 These intervals use differences within completions.
 
-The largest date has 14 windows. Removing it completely also removes
+The 14 windows on 2 March and the six on 26 March contribute the
+same weight per date before deletion. Each omission leaves ten dates,
+again weighted equally. Removing 2 March completely also removes
 two unknowns, leaving eight distinct label patterns repeated four times
 in the original indexing. Scoring-only deletion retains their training
 influence. Counts describe a finite set with no probability model for
@@ -132,6 +141,39 @@ opener, across an S19A Bout boundary in the same REC. Adopting that
 reading leaves **0 of 16** passing. The exports describe the same
 events under different grouping rules. S19A alone leaves the endpoint
 open and neither export establishes continuous coverage.
+
+## How much depends on window 1211?
+
+The [review check](../../experiments/opener-stability/sensitivity.py)
+pairs the 32 completions that agree on 454, 3102, 3147 and 3391. Only 1211
+changes. With the original history clock, changing its label from zero
+to one turns **four failures into passes**. The other twelve pairs
+fail either way. This holds both for ordinary date folds and for the
+check grouping 31 March with 1 April. Even a confirmed one would
+leave 3147 and 3391 to check.
+
+As a separate stress test we removed window 1211 from scaling,
+training and scoring. We retained the features of the other 44
+windows and recomputed date weights. None of the 16 completions
+passes in either scheme. For each completion take the smallest
+relative gain over the full panel and the deletions. The best of
+those minima is **−5.10%** on ordinary folds and **−3.65%** on linked
+folds. Removing 2 March already removes 1211. In that panel both
+losses agree under both assignments and under exclusion.
+
+**What if history is measured at issue?** The
+[review plan](../../experiments/opener-stability/plan.md#26-december-2026--review-checks)
+also moves the three lags and two ten-second counts to the end of
+the opener. It keeps eligibility, the inter-coda gap, history rows,
+targets and fitting rules fixed. In ordinary folds, 3 of 16 pass
+with 1211 set to zero and 8 of 16 with it set to one, giving **11
+of 32**. With linked folds the counts are 5 and 8, giving **13 of
+32**. End-based lags incorporate the current coda's duration, so
+this changes the history comparison. The 2% guarantee still fails.
+The three-reading rule and the decision from a zero at 1211 apply
+to the original onset convention. These additional checks are
+numerical and use the same recordings. The replay checks the original
+losses against both fits before reporting these comparisons.
 
 ## Try to rescue the forecast
 
@@ -191,11 +233,19 @@ models and supplies a feasible lower bound in the triangle.
 
 One further control exposes a trap in testing acoustic specificity.
 Without 26 March, in the readable-label fit, the real cue beats a
-random different same-date cue by 1.30–3.59% across completions.
-Against the **mean prediction** over the same replacements the real
-cue loses by 2.47–5.99%. The random donor adds .030344 Brier through
-forecast variance. The controls keep the actual history and recompute
-the changes from its last same-role coda. Donors may be later and
+random same-date replacement by 1.30–3.59% across completions.
+On **1 and 10 April 2015** each date has just one opener. Both sides
+use the actual cue. These two automatic ties carry **20%** of the
+weight (two of ten dates). Against the **mean prediction** over the
+same replacements the real cue loses by 2.47–5.99%. The random donor
+adds .030344 Brier through forecast variance on this ten-date panel.
+
+Keeping those fits and scoring only the eight dates with alternative
+donors (37 windows), the real cue still beats the random substitute
+by 1.32–3.66% and loses to the mean prediction by 2.51–6.12%.
+The [control calculation](../../experiments/opener-stability/observed.py)
+reweights those eight dates equally. The controls keep the actual
+history and recompute the changes from its last same-role coda. Donors may be later and
 need not fit that history. That makes the replacement suitable only as an offline diagnostic.
 
 ## What this adds to the earlier studies
@@ -244,7 +294,7 @@ may exist. If continuous audio becomes available, prioritize 1211,
 where the exports differ in grouping. An independent curator should
 hide the required answers and mix in control windows. Ask raters to
 check coverage, timing and source attribution and allow unresolved
-outcomes. A reliable zero at 1211 would settle this particular test.
+outcomes. A reliable zero at 1211 would settle the original onset-based test.
 
 Before a new test, fix the training-only frequency comparison and the
 rule for losing a whole encounter. Compare the mean prediction over

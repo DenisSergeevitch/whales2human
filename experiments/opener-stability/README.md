@@ -13,8 +13,10 @@ and the completion refits in
 Neither parent claimed to survive all the new training deletions.
 Holding 40 readings fixed, 32/32 pass the 2% comparison with history
 when omissions affect scores only, falling to 4/32 with training
-deletions. Under the alternate reading the latter count is 0/16.
-All cases were used previously.
+deletions. All four passes require 1211 to equal one. Under the
+provisional S01 zero the latter count is 0/16. Excluding window
+1211 altogether also gives 0/16. These counts use the original
+onset clock. All cases were used previously.
 
 @astandrik selected the question and asked for the joint test and
 formal bounds. OpenAI Codex specified the protocol, carried out both
@@ -35,6 +37,10 @@ paths on the same data. They do not represent external peer review.
    followed the training-fraction control. The
    [crosswalk check](https://github.com/astandrik/whales2human/commit/33abf30cc1b64e88cc38e1952d3f525b82fa16db)
    followed the decision analysis. None of these is a fresh holdout.
+4. The [review checks](https://github.com/astandrik/whales2human/blob/8cbd5e1ba4a54de601e6d0309e49273a396cbc5b/experiments/opener-stability/plan.md#26-december-2026--review-checks)
+   followed the known 4/32 and 0/16. They pair labels at 1211, remove
+   its window, change the history clock and score a donor control
+   only where a different donor exists.
 
 ## Run from the repository root
 
@@ -118,16 +124,26 @@ PY
    reproduces both historical budget gates. [observed.py](observed.py)
    checks 256 training subsets and compares conditional endpoint bounds
    against direct enumeration. An augmented least-squares fit with
-   transported shape differences checks 8,928 control losses.
+   transported shape differences checks 8,928 control losses. It also
+   checks three losses across 32 completions on the eight dates with
+   an alternative donor after omitting 26 March.
 3. [oracle.py](oracle.py) bounds hindsight forecasts.
    [enclose.py](enclose.py) certifies 410 linear solves on fixed
    binary64 inputs. The generated [table](OpenerData.lean) must match
    byte for byte. [proof.py](proof.py) checks all 27 statements,
    axiom reports and the kernel replay. The [assumptions](arithmetic.md)
    are explicit. The feature extraction and numerical solver are outside Lean.
-4. [test_controls.py](test_controls.py) includes source-version,
-   training-leakage, support, counterexample, review, optimum and
-   deliberately damaged numerical and Lean cases. Expect 12 tests to pass.
+4. [sensitivity.py](sensitivity.py) reconstructs the 16 matched pairs
+   with the dual solver and compares the original losses to the primal
+   solver. It redoes both date schemes without window 1211 and with
+   only the three lags and two counts moved to issue. The alternative
+   clock and 44-window results are computational checks outside Lean.
+5. [test_controls.py](test_controls.py) covers source versions, held-out
+   isolation, support, paired labels, timing, donor ties, the article
+   table, single-field receipt mutations and deliberately damaged
+   numerical and Lean cases. Expect 18 tests with the documented inputs.
+   Standard unittest discovery without those inputs runs the two
+   table and tie checks and skips the data-dependent class.
 
 ### Output dictionary
 
@@ -143,8 +159,23 @@ compares discrete fields exactly and rounded floating fields within
 | `panels.csv` | 210 rows. Each policy, number of labels fixed, deletion, surviving rows, global worlds, distinct evaluated label patterns and distinct patterns used in either fitting or scoring. Includes losses, gains, sign counts and initial slopes. |
 | `paths.csv` | 90 within-completion decompositions. Mix changes the evaluation set. Fit then changes the training set. Net compares final to full. |
 | `corners.csv` | 60 comparisons of retained-only and all-case fits in both orders on common supported panels. Interaction is the change of the training-policy contrast after deletion. |
-| `controls.csv` | 370 matched comparisons. `rate` is the training fraction. `half` and `half_rate` average history with the cue and rate respectively. `wrong` averages losses over other shapes. `mean_wrong` scores the average of those forecasts. |
+| `controls.csv` | 370 matched comparisons. `rate` is the training fraction. `half` and `half_rate` average history with the cue and rate respectively. `wrong` averages losses over other shapes. `mean_wrong` scores the average of those forecasts. Both use the actual cue on the two singleton dates, 1 and 10 April 2015. |
 | `verified.json` and `SHA256SUMS` | Input pins, local versions, independent numerical discrepancies, proof inventory and file digests. |
+
+In `summary.json`, `omissions_40` records the full row and all eleven
+date deletions for both `refit_eval` and `refit_both`. Each entry gives
+the numbers of removed and surviving windows, relative gain bounds,
+negative counts and counts strictly above 2%. `nonpositive_l_worlds`
+counts completions with some nonpositive initial slope on the ordinary
+refit panels. All six have a strictly negative slope on a deletion.
+`variance_at_26` is the range of the Brier contribution from donor
+variance across completions. `donor_only_at_26` identifies the ties
+and records the contrasts after excluding them from scoring.
+`sensitivity` gives counts and the range of each completion's minimum
+relative gain. `zero` and `one` condition on 1211. Transition counts
+read from zero to one. `drop_1211` refits after removing that window.
+`changed_lag_and_count_columns` counts changed windows separately
+for the three lags and two counts in [plan order](plan.md#fits-and-decisions).
 
 `retained` uses 32 training candidates. `refit` uses all 45 under a
 single completion. `linked` additionally holds 31 March and 1 April 2015

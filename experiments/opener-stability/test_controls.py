@@ -1,4 +1,6 @@
 """Focused adversarial checks. Pass the external CSV and Lean bin directory."""
+from datetime import date
+import json
 import os
 from pathlib import Path
 import subprocess
@@ -13,14 +15,58 @@ import numpy as np
 
 import decisions
 import enclose
+import independent
+import observed
 import oracle
 import proof
+import sensitivity
 from study import Cases, FULL, HERE, HUGE, Scores, agree, calculate, operators, predict
+
+
+CSV = SDK = None
+
+
+class TableTests(unittest.TestCase):
+    def test_omission_table(self):
+        page = HERE.parents[1] / "theories/failed/opener-stability.md"
+        if not page.is_file():
+            self.skipTest("Run in a repository checkout to check the article")
+        receipt = json.loads((HERE / "expected.json").read_text())["omissions_40"]
+        table = page.read_text().split("## Which comparison changes the answer?", 1)[1].split("For example,", 1)[0]
+        rows = [s.replace("**", "").replace("−", "-") for s in table.splitlines() if s.startswith("| ")]
+        self.assertEqual(len(rows), 13)
+        self.assertIn("Windows removed", rows[0])
+        for key, line in zip([FULL, *sorted(set(receipt["refit_both"]) - {FULL})], rows[1:], strict=True):
+            label = "None"
+            if key != FULL:
+                day = date.fromisoformat(key)
+                month = ("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split())[day.month - 1]
+                label = f"{day.day} {month} {day.year}"
+            fields = [label, str(receipt["refit_both"][key]["removed"])]
+            for policy in ("refit_eval", "refit_both"):
+                row = receipt[policy][key]
+                fields.append(" to ".join(f"{100*x:.2f}" for x in row["relative"]) + "%")
+            fields.extend([str(row["negative"]), str(row["above_2"])])
+            self.assertEqual([s.strip() for s in line.split("|")[1:-1]], fields)
+
+    def test_singleton_must_tie(self):
+        from types import SimpleNamespace
+        data = SimpleNamespace(date=np.array(["x", "x", "y"]))
+        active = np.ones(3, bool)
+        data.weights = lambda mask: np.array([.25, .25, .5]) if mask.all() else np.array([.5, .5])
+        losses = {k: np.zeros((1, 3)) for k in ("wrong", "mean_wrong", "cue", "variance")}
+        check = observed.donor_check(data, losses, active)
+        self.assertEqual((check["tied_dates"], check["weight"]), (["y"], .5))
+        losses["wrong"][0, 2] = .01
+        with self.assertRaisesRegex(ValueError, "Singleton fallback"):
+            observed.donor_check(data, losses, active)
 
 
 class Tests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        if CSV is None:
+            raise unittest.SkipTest("Pass S19A and the Lean bin directory as documented")
         cls.d = Cases(CSV)
         cls.panels, cls.fail = calculate(cls.d)
 
@@ -119,6 +165,75 @@ class Tests(unittest.TestCase):
         with patch.object(enclose, "corrected", lambda a, k: np.zeros_like(k)):
             with self.assertRaisesRegex(ValueError, "residual accuracy"):
                 enclose.certify_operator(enclose.integers(d.x[0]), mask, inv)
+
+    def test_1211_pairs_and_removal(self):
+        audit = sensitivity.audit(CSV, self.d, self.panels)
+        for name in ("refit_both", "linked_both"):
+            result = audit[name]
+            original = result["onset"]
+            self.assertEqual([original[k]["completions"] for k in ("zero", "one")], [16, 16])
+            self.assertEqual([original[k]["pass"] for k in ("zero", "one")], [0, 4])
+            self.assertEqual((original["fail_to_pass"], original["pass_to_fail"]), (4, 0))
+            drop = result["drop_1211"]
+            self.assertEqual((drop["completions"], drop["pass"]), (16, 0))
+            self.assertLess(drop["worst_relative"][1], 0)
+            shifted = result["end"]
+            self.assertEqual([shifted[k]["pass"] for k in ("zero", "one")],
+                             [3, 8] if name == "refit_both" else [5, 8])
+
+    def test_history_clock(self):
+        original = independent.reconstruct(CSV)
+        shifted = independent.reconstruct(CSV, history_from_end=True)
+        base = np.array([r[5] for r in original])
+        agree(base, self.d.x[0], "Clock at anchor onset", 1e-12)
+        change = np.array([r[5] for r in shifted]) - base
+        self.assertEqual((abs(change[:, 3:8]) > 1e-12).sum(0).tolist(), [45, 37, 29, 3, 3])
+        self.assertTrue((change[:, 3:6] >= 0).all())
+        self.assertTrue((change[:, 6:8] <= 0).all())
+        self.assertFalse(change[:, :3].any() or change[:, 8:].any())
+
+    def test_donor_fallback(self):
+        scores = observed.controls(self.d, "40", False)
+        independent.direct_controls(self.d, scores, "40", False)
+        row = scores[enclose.MARCH]["donor_only"]
+        self.assertEqual(row["tied_dates"], ["2015-04-01", "2015-04-10"])
+        self.assertAlmostEqual(row["weight"], .2)
+        self.assertEqual((row["dates"], row["rows"]), (8, 37))
+        self.assertTrue((row["cue"] < row["wrong"]).all())
+        self.assertTrue((row["cue"] > row["mean_wrong"]).all())
+
+    def test_receipt_detects_changes(self):
+        report, _, _, _ = replay.analyse(CSV)
+        golden = json.loads((HERE / "expected.json").read_text())
+        replay.check_reference(replay.extract(report), golden)
+        omitted = [s.l[self.d.worlds["40"]] for day, s in self.panels["refit_both"].items()
+                   if day != FULL]
+        negative = (np.min(omitted, axis=0) < 0).sum()
+        self.assertEqual(negative, 6)
+        self.assertEqual(negative, golden["nonpositive_l_worlds"])
+        self.assertEqual([round(v, 6) for v in golden["variance_at_26"]], [.030344, .030344])
+        targets = [
+            (report["panels"]["refit_both"]["40"]["steps"][0], "nonpositive_l_worlds"),
+            (report["controls"]["observed"]["variance_at_26"], 1),
+            (report["sensitivity"]["refit_both"]["onset"]["zero"], "pass"),
+        ]
+        for name in ("refit_eval", "refit_both"):
+            by_date = report["panels"][name]["40"]["by_date"]
+            self.assertEqual(set(by_date), {FULL, *self.d.days})
+            self.assertEqual(sum(v["removed"] for v in by_date.values()), 45)
+            for day, row in by_date.items():
+                self.assertEqual(row["removed"], int((self.d.date == day).sum()))
+                targets.extend((row, key) for key in ("negative", "above_2", "removed", "rows"))
+                targets.extend((row["relative"], i) for i in (0, 1))
+        for index, (obj, key) in enumerate(targets):
+            with self.subTest(index=index, field=key):
+                old = obj[key]
+                try:
+                    obj[key] += 1e-5 if isinstance(old, float) else 1
+                    with self.assertRaisesRegex(ValueError, "Changed value"):
+                        replay.check_reference(replay.extract(report), golden)
+                finally:
+                    obj[key] = old
 
     def test_expected_guard(self):
         with self.assertRaises(ValueError):

@@ -21,6 +21,7 @@ import independent
 import observed
 import oracle
 import proof
+import sensitivity
 from study import (Cases, EPS, FULL, HERE, HUGE, PINS, RATES, SOURCE, agree, calculate,
                    public, require)
 
@@ -113,6 +114,13 @@ def control_tables(data):
                 "obstruction": list(scores)[j], "there": decisions.span(ratio[j]),
             }
         result["variance_at_26"] = decisions.span(scores[enclose.MARCH]["variance"])
+        if name == "observed":
+            donor = scores[enclose.MARCH]["donor_only"]
+            review = {k: donor[k] for k in ("tied_dates", "weight", "dates", "rows")}
+            for comparator in ("wrong", "mean_wrong"):
+                base = donor[comparator]
+                review[comparator] = decisions.outcome(base, base - donor["cue"])
+            result["donor_only_at_26"] = review
     return summary, rows, checks
 
 
@@ -163,6 +171,12 @@ def extract(report):
            "refusals": report["refusals"], "witnesses": report["witnesses"]}
     out["pass_counts"] = {k: {s: list(v["joint"]["all_pass"][h] for h in ("positive", "floor"))
                               for s, v in r.items()} for k, r in report["panels"].items()}
+    out["omissions_40"] = {name: report["panels"][name]["40"]["by_date"]
+                           for name in ("refit_eval", "refit_both")}
+    out["nonpositive_l_worlds"] = report["panels"]["refit_both"]["40"]["steps"][0]["nonpositive_l_worlds"]
+    out["variance_at_26"] = report["controls"]["observed"]["variance_at_26"]
+    out["donor_only_at_26"] = report["controls"]["observed"]["donor_only_at_26"]
+    out["sensitivity"] = report["sensitivity"]
     out["margin_steps"] = {k: [[v["step"], v["lower"]] for v in r["40"]["steps"]]
                            for k, r in report["panels"].items() if "steps" in r["40"]}
     out["essential"] = {k: [v["five"]["required"] for v in (r["gain"], r["floor"])]
@@ -186,6 +200,7 @@ def analyse(csv_path):
     panels, refusals = calculate(data)
     report = {"parents": parents(data, panels), "refusals": refusals, "witnesses": witnesses(data, panels)}
     verify = {"independent": independent.check(csv_path, data, panels, refusals)}
+    report["sensitivity"] = sensitivity.audit(csv_path, data, panels)
     report["panels"], dates, report["plans"] = decisions.summary(data, panels, refusals)
     changes, corners = decisions.paths(data, panels)
     report["historical"] = decisions.historical()
