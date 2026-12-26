@@ -108,8 +108,10 @@ def days(work, wanted):
             ):  # the file of 18 October 2024 is damaged on the server from 13:54 UTC on. The rows are in the order of their times
                 print(day, "is damaged after", last, flush=True)
         whole.unlink()
-        with gzip.open(out, "wt", newline="") as f:
+        new = out.with_suffix(".new")  # a run that is stopped here leaves no half a day that would pass for a whole one
+        with gzip.open(new, "wt", newline="") as f:
             csv.writer(f, lineterminator="\n").writerows([("ship", "time", "lat", "lon", "knots", "length"), *sorted(kept)])
+        new.replace(out)
         print(day, len(kept), "positions", flush=True)
 
 
