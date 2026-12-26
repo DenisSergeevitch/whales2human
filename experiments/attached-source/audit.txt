@@ -1,0 +1,16 @@
+pairs 226 focal series 16
+single 5 8.346078731 183
+single 3 4.332700804 183
+single 3.13 4.593570370 183
+R 3.13 fixed False return None upper 3.782954311
+R 3.14340 fixed False return None upper 3.999928779
+R 3.15244 fixed True return None upper 3.999943433
+R 3.20 fixed False return ('0', '0') upper 4.714712130
+R 3.20 fixed True return ('0', '0') upper 4.561374488
+R 3.20 fixed False return ('-.001', '.0006') upper 4.723693295
+R 3.20 fixed True return ('-.001', '.0006') upper 4.567626767
+direct distance_m 5 spacing_at_least_m 8.283990 focal_max_ms 0.493864263 gap_ms 11.068166980
+echo distance_m 3 spacing_at_least_m 4.283990 focal_max_ms 0.492333123 gap_ms 11.068509733
+inverse distance_m 3.446071 spacing_at_least_m 4 focal_max_ms 0.494410462 gap_ms 11.066594806
+turn distance_m 3.327516 spacing_at_least_m 4 focal_max_ms 0.496606750 gap_ms 11.068596220
+attached distance_m 3.231044 spacing_at_least_m 4 focal_max_ms 0.498594353 gap_ms 11.068173893
