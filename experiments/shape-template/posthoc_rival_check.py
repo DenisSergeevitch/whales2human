@@ -1,10 +1,11 @@
 """POST HOC. Separately written recount of the deciding lines of posthoc_rival.txt.
 
-Same-input rival F on H1, H2 and S03, and H1 split by units present in / absent from
-development. Uses the readers, features and SciPy fit of the two earlier recounts (check.py,
-addendum_check.py) and imports neither score.py nor addendum.py. Neighbours: one row at a
-time, sorted on (distance, file order). Not recounted: other K, clicks 3-5 against 6-9, F+T,
-the models inside S02, H3 and the repeats.
+Same-information rivals F and M on H1, H2, S03 and inside S02, and H1 split by units present
+in / absent from development. Uses the readers, features and SciPy fit of the two earlier
+recounts (check.py, addendum_check.py) and imports neither score.py nor addendum.py.
+Neighbours: one row at a time, sorted on (distance, file order). M is built from R2's five
+inputs alone, never from the gaps, so it cannot use anything R2 lacks.
+Not recounted: other K, clicks 3-5 against 6-9, F+T, H1 by year, H3 and the repeats.
 
 Usage: python3 -I experiments/shape-template/posthoc_rival_check.py <data-dir> --out <file>
 """
@@ -32,6 +33,30 @@ def five(X, k, moments):
     return np.array([(x[6:] - moments[j][0]) / moments[j][1] for x, j in zip(X, k)])
 
 
+def from_inputs(X, k):
+    """Log gaps so far as far as R2's inputs tell them; a sum is spread evenly over its gaps."""
+    out = np.zeros((len(X), 8))
+    for r, j in enumerate(k):
+        first, upto_prev, upto_now, prev, mean3 = np.exp(X[r, 6:])
+        g = [first] + [None] * (j - 2)          # g1 ... g(j-1)
+        g[j - 2] = upto_now - upto_prev
+        g[j - 3] = prev
+        window = min(3, j - 2)                  # how many gaps the mean covers
+        start = j - 2 - window                  # index of its first gap
+        holes = [i for i in range(start, j - 2) if g[i] is None]
+        if holes:
+            rest = window * mean3 - sum(g[i] for i in range(start, j - 2) if g[i] is not None)
+            for i in holes:
+                g[i] = rest / len(holes)
+        holes = [i for i in range(j - 1) if g[i] is None]
+        if holes:
+            rest = upto_now - sum(x for x in g if x is not None)
+            for i in holes:
+                g[i] = rest / len(holes)
+        out[r, : j - 1] = np.log(np.round(g, 12))
+    return out
+
+
 def share(P, kp, end, grp, Q, kq, own, K=50):
     out = np.empty(len(Q))
     for j in range(3, 10):
@@ -45,7 +70,7 @@ def share(P, kp, end, grp, Q, kq, own, K=50):
 
 
 def score(dev, test, field, all_gap_share):
-    """Bits per coda under R2, T and F. field: tuple position that keeps neighbours apart."""
+    """Bits per coda under R2, T, F and M. field: tuple position that keeps neighbours apart."""
     od, ot = B.opps(dev), B.opps(test)
     y, yt = (np.array([o[2] for o in q], float) for q in (od, ot))
     kd, kt = (np.array([o[1] for o in q]) for q in (od, ot))
@@ -57,6 +82,8 @@ def score(dev, test, field, all_gap_share):
     pairs = {"R2": None,
              "T": (all_gap_share(dev, dev, od, 50, True), all_gap_share(dev, test, ot, 50, False)),
              "F": (share(I, kd, y, grp, I, kd, grp), share(I, kd, y, grp, J, kt, None))}
+    U, V = from_inputs(X, kd), from_inputs(Z, kt)
+    pairs["M"] = (share(U, kd, y, grp, U, kd, grp), share(U, kd, y, grp, V, kt, None))
     res = {}
     for name, pq in pairs.items():
         a, b = (X - mu) / sd, (Z - mu) / sd
@@ -68,7 +95,33 @@ def score(dev, test, field, all_gap_share):
         res[name] = np.zeros(len(test))
         for (i, _, _), x in zip(ot, loss):
             res[name][i] += x
+    return res, pairs
+
+
+def inside(cs, pairs, scale_from):
+    """S02 alone: weights refitted without the scored year; shares as in the S03 fit."""
+    op = B.opps(cs)
+    y = np.array([o[2] for o in op], float)
+    yr = np.array([cs[o[0]][3] for o in op])
+    D = C.feats(scale_from, B.opps(scale_from))
+    X = (C.feats(cs, op) - D.mean(0)) / D.std(0)
+    res = {}
+    for name, pq in pairs.items():
+        loss = np.empty(len(y))
+        for g in sorted(set(yr)):
+            tr = yr != g
+            A = X
+            if pq is not None:
+                u = np.log(pq[0] / (1 - pq[0]))
+                A = np.column_stack([X, (u - u[tr].mean()) / u[tr].std()])
+            loss[~tr] = C.bits(C.fit(A[tr], y[tr], 1.0), A[~tr], y[~tr])
+        res[name] = np.zeros(len(cs))
+        for (i, _, _), x in zip(op, loss):
+            res[name][i] += x
     return res
+
+
+COMPARE = (("R2", "T"), ("R2", "F"), ("R2", "M"), ("F", "T"), ("M", "T"))
 
 
 def line(label, test, res, a, b, keep=None):
@@ -100,14 +153,18 @@ def main():
     known = {c[4] for c in dev}
     for name, d, t, field, fn in (("H1", dev, h1, 2, C.knn_share), ("H2", dev, s02, 2, C.knn_share),
                                   ("S03", s02, s03, 3, B.share)):
-        r = score(d, t, field, fn)
-        for p, q in (("R2", "T"), ("R2", "F"), ("F", "T")):
+        r, shares = score(d, t, field, fn)
+        for p, q in COMPARE:
             out.append(line(name, t, r, p, q))
         if name == "H1":
             for label, want in (("H1 units in development", True), ("H1 units absent from development", False)):
                 keep = [(c[4] in known) == want for c in t]
-                for p, q in (("R2", "T"), ("R2", "F"), ("F", "T")):
+                for p, q in COMPARE:
                     out.append(line(label, t, r, p, q, keep))
+        if name == "S03":
+            r = inside(s02, shares, dev)
+            for p, q in COMPARE:
+                out.append(line("inside S02", s02, r, p, q))
     with open(a.out, "w") as f:
         f.write("\n".join(out) + "\n")
     print("\n".join(out))

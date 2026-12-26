@@ -1,19 +1,22 @@
-"""POST HOC, written after the frozen verdict and after a second review. Decides nothing.
+"""POST HOC, written after the frozen verdict, extended after two reviews. Decides nothing.
 
 Question: is the template's gain over R2 due to gaps that R2 does not see, or to R2 being a
 stiff additive formula? R2 holds log g1, log E(k-1), log E(k), log g(k-2) and the log mean of
 up to three earlier gaps.
 
-A. Which gaps those five inputs already fix, click by click.
-B. The same nearest-coda step as the template, run on R2's own five inputs instead of on all
-   gaps (each input scaled by its development mean and SD at that click). Four models:
+A. Which gaps, and which sums of neighbouring gaps, those five inputs fix at each click.
+B. The template's nearest-coda step on what R2 knows, in two versions, next to the template:
      R2    the frozen rival
      T     R2 + template on all gaps so far (the frozen model)
-     F     R2 + the same K-nearest share on R2's five inputs
+     F     R2 + the same K-nearest share, distance on R2's five inputs (each scaled by its
+           development mean and SD at that click)
+     M     R2 + the same K-nearest share, distance on log gaps as in T, but gaps that R2
+           knows only as a sum are replaced by their mean. M is a function of R2's inputs.
      F+T   both added
    on H1, H2, S03 and inside S02. Ridge, smoothing, K and date weights as in plan.md.
-C. H1 by social unit: units present in development against units absent from it.
-D. H3 with dates in one format, and near-repeats; exact repeats in S02.
+   M was added after the second review of this program's first version.
+C. H1 by social unit (present in or absent from development) and by year.
+D. H3 with dates in one format, near-repeats and three gaps near zero; exact repeats in S02.
 
 It reuses the loaders, features and fit of score.py and addendum.py, so it is not a recount.
 
@@ -30,7 +33,9 @@ import addendum as A  # noqa: E402
 import score as S  # noqa: E402
 
 CLICKS = range(3, S.KMAX + 1)
-NAMES = ("R2", "T", "F", "F+T")
+NAMES = ("R2", "T", "F", "M", "F+T")
+# Gaps R2 knows only as a sum at click k (section A checks this); all others it knows singly.
+SUMS = {3: (), 4: (), 5: (), 6: ((2, 3),), 7: ((3, 4),), 8: ((2, 3), (4, 5)), 9: ((2, 3, 4), (5, 6))}
 
 
 def inputs(codas, opp):
@@ -42,6 +47,18 @@ def all_gaps(codas, opp):
     X = np.zeros((len(opp), S.KMAX - 1))
     for r, (ci, k, _) in enumerate(opp):
         X[r, : k - 1] = np.log(codas[ci]["gaps"][: k - 1])
+    return X
+
+
+def merged_gaps(codas, opp):
+    """Log gaps so far, with gaps that R2 knows only as a sum replaced by their mean."""
+    X = np.zeros((len(opp), S.KMAX - 1))
+    for r, (ci, k, _) in enumerate(opp):
+        g = codas[ci]["gaps"][: k - 1].copy()
+        for grp in SUMS[k]:
+            ix = [j - 1 for j in grp]
+            g[ix] = np.round(sum(g[j] for j in ix), 12) / len(ix)
+        X[r, : k - 1] = np.log(g)
     return X
 
 
@@ -92,7 +109,7 @@ def four_models(dev, test, group, K=50, lam=1.0):
     I, ref = scale(inputs(dev, od), kd)
     J, _ = scale(inputs(test, ot), kt, ref)
     extra = {}
-    for name, P, Q in (("T", G, H), ("F", I, J)):
+    for name, P, Q in (("T", G, H), ("F", I, J), ("M", merged_gaps(dev, od), merged_gaps(test, ot))):
         a = share(P, kd, y, gd, P, kd, gd, K)
         b = share(P, kd, y, gd, Q, kt, None, K)
         extra[name] = (((a - a.mean()) / a.std())[:, None], ((b - a.mean()) / a.std())[:, None])
@@ -113,7 +130,8 @@ def inside(codas, opp, dev, K=50, lam=1.0):
     D = S.r2_features(dev, S.opportunities(dev))
     X = (S.r2_features(codas, opp) - D.mean(0)) / D.std(0)
     extra = {}
-    for name, P in (("T", all_gaps(codas, opp)), ("F", scale(inputs(codas, opp), k)[0])):
+    for name, P in (("T", all_gaps(codas, opp)), ("F", scale(inputs(codas, opp), k)[0]),
+                    ("M", merged_gaps(codas, opp))):
         extra[name] = share(P, k, y, yr, P, k, yr, K)[:, None]
     bits = {}
     for name in NAMES:
@@ -155,7 +173,8 @@ def losses(out, label, codas, bits, opp, cluster="date"):
     out.append(f"   {label:34s} loss  " + "  ".join(vals))
 
 
-PAIRS = (("R2", "T"), ("R2", "F"), ("F", "T"), ("F", "F+T"))
+MAIN = (("R2", "T"), ("R2", "F"), ("R2", "M"), ("F", "T"), ("M", "T"))
+PAIRS = MAIN + (("F", "F+T"),)
 
 
 def near_repeats(codas, tol=0.002):
@@ -171,22 +190,28 @@ def near_repeats(codas, tol=0.002):
 
 
 def section_a(out, dev):
-    out.append("A. Largest error (ms) when each gap is rebuilt from R2's five inputs alone, development rows")
+    out.append("A. What R2's five inputs fix, rebuilt from those inputs alone on the development rows")
     opp = S.opportunities(dev)
     X = np.exp(inputs(dev, opp))
     for k in CLICKS:
         r = np.where(opp[:, 1] == k)[0]
         g = np.array([dev[c]["gaps"][: k - 1] for c in opp[r, 0]])
-        g1, before, now, prev, _ = X[r].T
-        known = {1: g1, k - 2: prev, k - 1: now - before}
-        if k == 5:
-            known[2] = before - g1 - prev
-        free = [j for j in range(1, k) if j not in known]
-        err = max(np.abs(known[j] - g[:, j - 1]).max() for j in known) * 1000
-        tail = "all gaps fixed" if not free else (
-            "not fixed one by one: " + ", ".join(f"g{j}" for j in free) + " (their sum is fixed)")
-        out.append(f"   click {k}: rebuilt {', '.join('g%d' % j for j in sorted(known))}; "
-                   f"error {err:.6f}; {tail}")
+        g1, before, now, prev, recent = X[r].T
+        lo = max(1, k - 4)
+        late = recent * (k - 1 - lo) - prev  # g(lo)..g(k-3)
+        known = {(1,): g1, (k - 2,): prev, (k - 1,): now - before}
+        if k >= 5:
+            first = tuple(range(2, lo)) if lo > 2 else ()
+            if first:
+                known[first] = before - g1 - prev - late
+            known[tuple(range(max(2, lo), k - 2))] = late if lo > 1 else late - g1
+        assert {q for q in known if len(q) > 1} == set(SUMS[k])  # M uses exactly these sums
+        assert {j for q in known for j in q} == set(range(1, k))
+        err = max(np.abs(v - g[:, [j - 1 for j in q]].sum(1)).max() for q, v in known.items()) * 1000
+        one = ", ".join(f"g{q[0]}" for q in sorted(known) if len(q) == 1)
+        sums = " and ".join("+".join(f"g{j}" for j in q) for q in sorted(known) if len(q) > 1)
+        out.append(f"   click {k}: one by one {one}; " + (f"only as sums {sums}" if sums else "that is every gap")
+                   + f"; largest error {err:.6f} ms")
 
 
 def short_pools(out, dev, K):
@@ -211,13 +236,22 @@ def section_c(out, dev, h1, opp, bits):
         n = int(keep.sum())
         out.append(f"   {label}: {n} of {len(h1)} codas ({100 * n / len(h1):.1f}%), "
                    f"units {', '.join(sorted({c['unit'] for c, s in zip(h1, keep) if s}))}")
-        compare(out, label, h1, opp, bits, PAIRS[:3], keep=keep)
+        compare(out, label, h1, opp, bits, MAIN, keep=keep)
     for u in sorted({c["unit"] for c in h1}):
         keep = np.array([c["unit"] == u for c in h1])
         d = [c["date"] for c, s in zip(h1, keep) if s]
         L = np.bincount(opp[:, 0], weights=bits["R2"] - bits["T"], minlength=len(h1))[keep]
         out.append(f"   unit {u:3s} {'absent ' if u not in units else 'present'} codas {keep.sum():4d} "
                    f"dates {len(set(d)):2d} R2 - T {S.cluster_means(L, d)[1].mean():+.5f}")
+    compare(out, "development units without F", h1, opp, bits, MAIN,
+            keep=~new & np.array([c["unit"] != "F" for c in h1]))
+    out.append("   H1 by year")
+    for label, years in (("2010", (2010,)), ("2011 and 2012", (2011, 2012))):
+        keep = np.array([c["year"] in years for c in h1])
+        some = [c for c, s in zip(h1, keep) if s]
+        out.append(f"   {label}: {len(some)} codas ({100 * len(some) / len(h1):.1f}%), "
+                   f"{len({c['date'] for c in some})} dates, units {', '.join(sorted({c['unit'] for c in some}))}")
+        compare(out, label, h1, opp, bits, MAIN, keep=keep)
 
 
 def main():
@@ -242,10 +276,12 @@ def main():
     section_a(out, dev)
 
     out.append("")
-    out.append("B. Same neighbour step on all gaps (T) and on R2's own five inputs (F). Bits per coda;")
+    out.append("B. Same neighbour step on all gaps (T) and on what R2 knows (F and M). Bits per coda;")
     out.append("   x - y is the loss of x minus the loss of y, so a positive number favours y.")
     out.append("   R2 and T repeat score.txt, addendum.txt and posthoc.txt up to ties at the last neighbour.")
-    out.append("   K = 50 unless named. At clicks 3-5 T and F hold the same information (section A).")
+    out.append("   K = 50 unless named. At clicks 3-5 all hold the same information (section A), and the")
+    out.append("   neighbour shares of M and T are the same number. F: distance on R2's five inputs.")
+    out.append("   M: distance on log gaps as in T, gaps known only as a sum replaced by their mean.")
     o1, b1 = four_models(dev, h1, "date")
     o2, b2 = four_models(dev, pac, "date")
     o3, b3 = four_models(pac, s03, "year")
@@ -254,14 +290,14 @@ def main():
         losses(out, label, cs, b, o)
         compare(out, label, cs, o, b, PAIRS)
         for lo, hi in ((3, 5), (6, 9)):
-            compare(out, f"  clicks {lo}-{hi} only", cs, o, b, PAIRS[:3], clicks=list(range(lo, hi + 1)))
+            compare(out, f"  clicks {lo}-{hi} only", cs, o, b, MAIN, clicks=list(range(lo, hi + 1)))
     for K in (20, 50, 100):
         short_pools(out, dev, K)
     out.append("   Other K (not chosen by score; the plan's sensitivity values):")
     for K in (20, 100):
         for label, d, cs, grp in (("H1", dev, h1, "date"), ("H2", dev, pac, "date"), ("S03", pac, s03, "year")):
             o, b = four_models(d, cs, grp, K=K)
-            compare(out, f"{label} K={K}", cs, o, b, PAIRS[:3])
+            compare(out, f"{label} K={K}", cs, o, b, MAIN)
 
     out.append("")
     out.append("   Inside S02, in the design of posthoc.py section 4: neighbours from other years, weights")
@@ -271,7 +307,7 @@ def main():
         losses(out, f"S02 by {cl}", pac, bits, o2, cl)
         compare(out, f"S02 by {cl}", pac, o2, bits, PAIRS, cluster=cl)
         for lo, hi in ((3, 5), (6, 9)):
-            compare(out, f"  clicks {lo}-{hi} only", pac, o2, bits, PAIRS[:3], cluster=cl,
+            compare(out, f"  clicks {lo}-{hi} only", pac, o2, bits, MAIN, cluster=cl,
                     clicks=list(range(lo, hi + 1)))
 
     section_c(out, dev, h1, o1, b1)
@@ -287,13 +323,19 @@ def main():
     slim = near_repeats(one)
     out.append(f"   H3 rows within 2 ms on every gap of an earlier row, same date and count: "
                f"{len(one) - len(slim)} of {len(one)} (raw date strings: {len(h3) - len(near_repeats(h3))})")
-    for label, cs in (("H3 as scored", h3), ("H3 one date format", one), ("H3 without near-repeats", slim)):
+    tiny = [c for c in one if c["gaps"].min() < 1e-5]
+    out.append(f"   H3 rows with a gap below 0.01 ms: {len(tiny)}")
+    clean = [c for c in one if c["gaps"].min() >= 1e-5]
+    out.append(f"   the same in development, H1, S02 and S03: "
+               f"{sum(c['gaps'].min() < 1e-5 for c in dev + h1 + pac + s03)}")
+    for label, cs in (("H3 as scored", h3), ("H3 one date format", one), ("H3 without near-repeats", slim),
+                      ("H3 without the tiny gaps", clean)):
         o, b = four_models(dev, cs, "date")
-        compare(out, label, cs, o, b, PAIRS[:3])
+        compare(out, label, cs, o, b, MAIN)
     d2, t2 = near_repeats(dev), near_repeats(h1)
     out.append(f"   near-repeats: development {len(dev) - len(d2)}, H1 {len(h1) - len(t2)}")
     o, b = four_models(d2, t2, "date")
-    compare(out, "H1 without near-repeats", t2, o, b, PAIRS[:3])
+    compare(out, "H1 without near-repeats", t2, o, b, MAIN)
     seen, uniq, three = set(), [], 0
     for c in pac:
         key = (c["date"], c["n"]) + tuple(c["gaps"])
@@ -305,7 +347,7 @@ def main():
     out.append(f"   S02 rows repeating an earlier row's date, click count and gaps: {len(pac) - len(uniq)} "
                f"({three} have three clicks)")
     o, b = four_models(dev, uniq, "date")
-    compare(out, "H2 without those rows", uniq, o, b, PAIRS[:3])
+    compare(out, "H2 without those rows", uniq, o, b, MAIN)
     with open(a.out, "w") as f:
         f.write("\n".join(out) + "\n")
     print("\n".join(out))
