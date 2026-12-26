@@ -72,6 +72,7 @@ The number says how often the right whale is named, of 100.
 | chance? The sounds of each encounter dealt out anew, 200 times | 50 (44 to 57) | |
 | the same two earlier calls again and again? Each pair counted once | 77 (74 to 83; pairs drawn by lot 72 to 82) | 67 (62 to 74; pairs drawn by lot 57 to 76) |
 | one encounter? Without the largest, 28 October | 79 (74 to 84; 71 to 87) | 68 (60 to 78; 54 to 81) |
+| a few big encounters? Each one counts the same, big or small ([output](pairs.txt)) | 79 (68 to 90), 8 encounters. Those with 3 cases or more 81 (73 to 90), 6 encounters | 77 (66 to 89), 7 encounters. Those with 3 cases or more 73 (63 to 85), 6 encounters |
 | a neighbour? Only directions within .15 ms count as one whale | 77 (72 to 82; 69 to 85) | 67 (60 to 79; 53 to 82) |
 | the way we look back? Judged by the next calls instead of the last ones | 76 (70 to 84; 70 to 82) | |
 | the shorter look back of T-2686, 60 s and 120 s | 74 (66 to 83; 66 to 83) | |

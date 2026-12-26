@@ -11,6 +11,11 @@ Rules 1 to 3: 240 cases, right 185 = 77 of 100
    over 8 ms between the two whales: right 17 of 21 = 81 of 100
    4 ms or more, less the closer ones: +5 of 100, encounters drawn by lot -7 to +18
 
+3. EVERY ENCOUNTER COUNTS THE SAME
+   right: 26 of 30, 12 of 18, 33 of 42, 2 of 2, 48 of 61, 1 of 2, 3 of 3, 60 of 82
+   all: 79 of 100, encounters drawn by lot 68 to 90, 8 encounters
+   those with 3 cases or more: 81 of 100, encounters drawn by lot 73 to 90, 6 encounters
+
 Rule 4: 123 cases, right 85 = 69 of 100
 
 1. ONE PAIR, MANY CASES
@@ -23,4 +28,9 @@ Rule 4: 123 cases, right 85 = 69 of 100
    4 to 8 ms between the two whales: right 10 of 15 = 67 of 100
    over 8 ms between the two whales: right 9 of 13 = 69 of 100
    4 ms or more, less the closer ones: -2 of 100, encounters drawn by lot -19 to +18
+
+3. EVERY ENCOUNTER COUNTS THE SAME
+   right: 16 of 22, 9 of 14, 11 of 15, 1 of 1, 14 of 25, 3 of 3, 31 of 43
+   all: 77 of 100, encounters drawn by lot 66 to 89, 7 encounters
+   those with 3 cases or more: 73 of 100, encounters drawn by lot 63 to 85, 6 encounters
 
