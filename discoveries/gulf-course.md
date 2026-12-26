@@ -54,6 +54,7 @@ Recorders on the sea floor, each with four hydrophones, tell the direction of ev
 - **What is assumed:** that the recorders inside turn like those at the entrance, where the tide is stronger, 0.6 m/s against 0.2 to 0.3 in the basins. Nobody has measured this.
 - **The whales inside, by themselves,** speak for a common way and against a turn as the whole cause, but only just. Whales on opposite sides tell the two apart: common way +1.31 (0.03 to 2.35), turn +0.07 (-0.80 to 1.10), 472 pairs, not widened ([output](../experiments/newcomer-course/after-turns.txt)).
 - **New whales** that move the way of those heard before them do not help here. For them [a turn stays possible](newcomer-course.md#could-the-recorders-turn).
+- **Echoes, which no turn can change,** [could not decide it](../theories/failed/nearer-together.md): the speeds we read from them failed their control at the entrance.
 
 **Two recorders hear the world mirrored,** AMAR504 and AMAR507, as ships showed @lemonleks. That changes nothing on this page. Our likeness takes two drifts of one recording, and both change their sign. The [test of the tide](#what-a-tide-looks-like) had left the sense of each recorder open from the start.
 
