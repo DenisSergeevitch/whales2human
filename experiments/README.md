@@ -11,8 +11,6 @@
 
 [T-2934 · Hawaiian pulse spacing when rhythm favors the rival](recheck-hawaii-age-matched-pattern/README.md) · [Report](../theories/current/hawaii-age-matched-pattern.md). Expect 23/30 pulse choices versus 16/30 recency and insufficient field coverage.
 
-[T-3339 · Can a shortage of close clicks flag split trains?](../theories/current/split-timing.md) · [Replay](split-timing/README.md). Check whether a shortage of close approaches ranks pairs with similar array delays higher, and why a high score can be misleading.
-
 [T-2389 · Lone controls shared by simultaneous hunters](../discoveries/company-identity.md) · [Plan](recheck-company-identity/plan.md). Two offline count replays and a post hoc score replay from pinned S-AEON derived tables. Expect 365 of 407 matches after abstention and both acoustic intervals within the original limits.
 
 [T-2399 · Return versus projected beat](../theories/failed/return-clock-profile.md#replay) · [Frozen plan](recheck-return-clock-profile/plan.md). On 497 marked returns, alignment by the marked start gains over the projected beat after the return, but the gain is larger before the return on later dates. Replay needs the pinned S19A CSV and ten S06 v2 MATs.
@@ -92,6 +90,8 @@ Both commands report 605 joint dives, 205 dorsal clusters, five frozen dorsal op
 [T-3110 · Receiver benchmark](multi-split/README.md) · [Report](../theories/current/multi-split.md)
 
 [T-3049 · The diving call on other islands](../theories/current/dive-call-islands.md). With openpyxl and the four public tables: `python3 experiments/dive-call-islands/count.py S28V.xlsx S02.csv S782M.csv S19A.csv` should print [count.txt](dive-call-islands/count.txt), in about a minute. In `experiments/dive-call-islands`: `python3 depth.py S19A.csv ../galapagos-ocean/extensions/dominica/retag_context.csv` ([depth.txt](dive-call-islands/depth.txt)), `python3 old.py ../watkins-masters/clicks` ([old.txt](dive-call-islands/old.txt), under a minute), `python3 boats.py S28V.xlsx` ([boats.txt](dive-call-islands/boats.txt)). `python3 cuts.py 9400*.flac` needs the public cuts of S63W: 10 matches in the true order, 0 to 2 in the orders that change the shape.
+
+[T-3339 · Can a shortage of close clicks flag split trains?](../theories/current/split-timing.md) · [Replay](split-timing/README.md). Check whether a shortage of close approaches ranks pairs with similar array delays higher, and why a high score can be misleading.
 
 [T-3123 · One reference per click train](../theories/failed/one-use-pulse-matching.md#replay) · [Plan and four pinned inputs](recheck-one-use-pulse-matching/plan.md) · [Focal decisions](recheck-one-use-pulse-matching/decisions.csv). Both implementations recover a bound of 89 correct of 321 at the 10% false-acceptance limit, versus 85 with independent matching.
 
