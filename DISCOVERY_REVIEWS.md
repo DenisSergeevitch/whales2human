@@ -5396,3 +5396,5 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-25 · [#2754](https://github.com/DenisSergeevitch/whales2human/pull/2754) · No discovery changed and the progress bar is unchanged. [Do singing fin whales time their notes to each other?](theories/failed/fin-duet.md): the planned test is undecided (the next note moves by up to 0.124 s, p .001, where 0.15 s was needed), and the cause of this small link is unknown. Another species, and nothing about sperm whales follows.
 
+2026-12-26 · @lebedevilya · (PR pending) · No discovery changed and the progress bar is unchanged. [Expand `tools/check_whale_guides.py` to validate all `.agents/skills/` entries and add offline unit tests](tools/whale-checks.md): follow-up to [#145](https://github.com/DenisSergeevitch/whales2human/pull/145) adding a `main(root)` entry guard, YAML frontmatter (`name:` / `description:`), non-empty body, and relative Markdown link checks across all 8 `.agents/skills/` directories, plus stdlib-only offline tests in `tools/test_whale_guides.py`.
+
