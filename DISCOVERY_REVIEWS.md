@@ -5391,3 +5391,5 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-25 · [#2754](https://github.com/DenisSergeevitch/whales2human/pull/2754) · No discovery changed and the progress bar is unchanged. [Do singing fin whales time their notes to each other?](theories/failed/fin-duet.md): the planned test is undecided (the next note moves by up to 0.124 s, p .001, where 0.15 s was needed), and the cause of this small link is unknown. Another species, and nothing about sperm whales follows.
 
+
+2026-12-26 · @SeiOkami · [#3195](https://github.com/DenisSergeevitch/whales2human/pull/3195) · No discovery changed. [Angular drift and shared travel](experiments/recheck-adeon-angular-drift/README.md) uses the spent BLE pair recordings to compare range-scaled translation with common angular drift. On 82 pair-windows the losses are 4.9251 and 4.8204 respectively. Only 97/200 and 129/200 planted runs identified the correct model, below 160/200. The same-side distinction remains unresolved and the progress bar is unchanged.
