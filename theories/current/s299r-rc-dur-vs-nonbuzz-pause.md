@@ -1,6 +1,6 @@
-# T-2982 · Longer regular click trains precede slightly longer non-buzz search pauses in all 12 baseline day-clusters (`S299R`, just below frozen 0.08 threshold)
+# T-2982 · Longer unfiltered regular click trains precede slightly longer non-buzz search pauses across 12 day-clusters (`S299R`, just below frozen 0.08 threshold)
 
-- **Verdict:** `INCONCLUSIVE` (Stage 3; zero listener claim — statistically universal across `12/12` clusters at `p_cluster = 0.0005`, `p_shift = 0.0020`, but `b_cluster = +0.0799` misses the frozen `>= 0.08` magnitude gate by `0.00009`)
+- **Verdict:** `INCONCLUSIVE` (Stage 3; zero listener claim — positive across `12/12` **unfiltered** clusters at `p_cluster = 0.0005`, `p_shift = 0.0020`, but `b_cluster = +0.0799` misses the frozen `>= 0.08` magnitude gate by `0.00009`, and removing `415` unreliable short/high-rate trains leaves `11/12` in `P1` and `5/9` in deep `G1`)
 - **PR:** [#2982](https://github.com/DenisSergeevitch/whales2human/pull/2982)
 - **Frozen plan:** [`experiments/s299r-rc-dur-vs-nonbuzz-pause/plan.md`](../../experiments/s299r-rc-dur-vs-nonbuzz-pause/plan.md)
 - **Scorer & independent verifier:** [`score.py`](../../experiments/s299r-rc-dur-vs-nonbuzz-pause/score.py) · [`check.py`](../../experiments/s299r-rc-dur-vs-nonbuzz-pause/check.py) (pure Python stdlib, max diff `2.907e-15`)
@@ -23,9 +23,9 @@ All rows are deduplicated on `(ind, sfromtot)` (keeping first), restricted to `F
 
 ### Post-Hoc Detection-Reliability Check (Added 2026-12-25 After Review)
 
-*Chosen after seeing the frozen results above:* Isojunno et al. (2021, §2.3, §3.1) excluded regular trains with `< 5` detected clicks or `> 5` clicks/s where the detector is unreliable. In `P1`, **`415` of `1,957` trains** fail that rule (`186` last `< 1 s`, `79` have `0` detected clicks). Excluding those unreliable fragments:
+*Chosen after seeing the frozen results above (values from the maintainer's review; no committed script computes this post hoc cut, whereas `score.py` and `check.py` reproduce and verify only the frozen unfiltered `P1`, `G1`, `G2`, and `G3` results):* Isojunno et al. (2021, §2.3, §3.1) excluded regular trains with `< 5` detected clicks or `> 5` clicks/s where the detector is unreliable. In `P1`, **`415` of `1,957` trains** fail that rule (`186` last `< 1 s`, `79` have `0` detected clicks). Excluding those unreliable fragments:
 - `P1` increases to **`+0.154`** (`11/12` clusters positive, `p = 0.001`).
-- Deep `G1` (`depth_last >= 200 m`) is **`+0.080`** with only **`5/9` clusters positive (`p = 0.18`)**.
+- Deep `G1` (`depth_last >= 200 m`) stays at **`+0.080`** (vs. `+0.0777` unfiltered), while its cluster consistency weakens from `9/9` to **`5/9` clusters positive (`p = 0.18`)**.
 - Thus both the unfiltered `+0.08` slope magnitude and the apparent `9/9` deep-cluster consistency depend on those short fragments; the frozen verdict remains **`INCONCLUSIVE`**.
 
 ## Strongest limitation & next decisive test
