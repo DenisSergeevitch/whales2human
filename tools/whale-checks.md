@@ -22,7 +22,7 @@ The [April counterexample](../theories/failed/vertical-order.md) fails the
 nominal path bound even with highly similar waveforms. A listener already
 tilting before a cue cannot establish initiation at that cue.
 
-The standard-library check verifies routing, file links and nine worked examples of overlap, coverage, prior movement and bounded arrival order. The examples assume the supplied encounter keys and path decisions. Review
+For every bundled skill, the standard-library check verifies that `SKILL.md` starts with its folder name and a description, and that relative links in its Markdown files lead to something in this repository. It also checks the routing to the two whale guides and nine worked examples of overlap, coverage, prior movement and bounded arrival order. The examples assume the supplied encounter keys and path decisions. Review
 these cases by hand when changing the guides. No extra permissions, software
 or field contact are needed.
 

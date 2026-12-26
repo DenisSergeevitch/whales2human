@@ -1,4 +1,4 @@
-"""Check routing and relative references of the two whale guides offline."""
+"""Check the bundled skills offline: names, descriptions, relative links and routing."""
 
 import re
 from pathlib import Path
@@ -7,17 +7,18 @@ root = Path(__file__).resolve().parents[1]
 skills = root / ".agents" / "skills"
 entry = (skills / "autoresearch" / "SKILL.md").read_text()
 for name in ("whale-data-audit", "whale-acoustic-validation"):
-    path = skills / name / "SKILL.md"
-    text = path.read_text()
-    if (
-        not text.startswith(f"---\nname: {name}\ndescription: ")
-        or f"../{name}/SKILL.md" not in entry
-    ):
+    if f"../{name}/SKILL.md" not in entry:
         raise ValueError(f"Check discovery for {name}")
-    for link in re.findall(r"\]\(([^)#]+)", text):
-        target = (path.parent / link).resolve()
-        if not target.is_relative_to(root) or not target.exists():
-            raise ValueError(f"Check {name} link {link}")
+for folder in sorted(p for p in skills.iterdir() if p.is_dir()):
+    name = folder.name
+    text = (folder / "SKILL.md").read_text()
+    if not re.match(rf"---\nname: {re.escape(name)}\ndescription: +(?!\"\"|'')[^\s>|#]", text):
+        raise ValueError(f"Check name and description of {name}")
+    for path in sorted(folder.rglob("*.md")):
+        for link in re.findall(r"\]\((?!https?:)([^)#]+)", path.read_text()):
+            target = (path.parent / link).resolve()
+            if not target.is_relative_to(root) or not target.exists():
+                raise ValueError(f"Check {path.relative_to(root)} link {link}")
     print(name, "OK")
 
 
