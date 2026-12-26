@@ -924,7 +924,7 @@ def main() -> None:
         "interpretation_verdict": "CANNOT_TELL",
         "interpretation_reason": (
             "Frozen pre-registered rule met numerically (overall_verdict=SUPPORTED), "
-            "but post-hoc random-centroid and typeless-coda circularity controls show the test cannot fail."
+            "but post-hoc random-centroid and typeless-coda circularity controls also pass the rule in 20/20 trials each, so a pass does not separate whale structure from interval-derived labels."
         ),
         "circularity_random_centroids": {
             "trials": POSTHOC_CIRC_TRIALS,

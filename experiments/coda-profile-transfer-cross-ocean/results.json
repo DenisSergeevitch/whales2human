@@ -137,7 +137,7 @@
         "pct_reduction_vs_zero_mean": -7.82372931659301
       }
     },
-    "interpretation_reason": "Frozen pre-registered rule met numerically (overall_verdict=SUPPORTED), but post-hoc random-centroid and typeless-coda circularity controls show the test cannot fail.",
+    "interpretation_reason": "Frozen pre-registered rule met numerically (overall_verdict=SUPPORTED), but post-hoc random-centroid and typeless-coda circularity controls also pass the rule in 20/20 trials each, so a pass does not separate whale structure from interval-derived labels.",
     "interpretation_verdict": "CANNOT_TELL",
     "label": "added after scoring"
   },
