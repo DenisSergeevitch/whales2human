@@ -13,6 +13,7 @@ import gate
 import horizon
 import power
 import renew
+import tight
 import timing
 import windows
 from windows import Mark
@@ -279,6 +280,25 @@ class ReviewTests(unittest.TestCase):
                 value=obj[path[-1]]
                 obj[path[-1]]=value+1 if isinstance(value,int) else "2015-03-02"
                 self.assertNotEqual(replay.receipt(changed),baseline)
+
+    def test_tight_summary_without_passing_bound(self):
+        # An upper bound equal to the target proves neither failure nor success.
+        bounds={1:(F(1,2),F(3,4),0),2:(F(3,4),F(4,5),0)}
+        result=tight.summary(bounds,[3,2,2])
+        self.assertEqual(result["fails_through"],1)
+        self.assertIsNone(result["passes_by"])
+        self.assertEqual(list(result["bounds"]),["1","2"])
+        self.assertEqual(result["bounds"]["2"],[7500000000,8000000000])
+
+    def test_tight_summary_threshold_and_empty_grid(self):
+        empty=tight.summary({},[])
+        self.assertEqual(empty["fails_through"],0)
+        self.assertIsNone(empty["passes_by"])
+        self.assertEqual(empty["bounds"],{})
+        bounds={1:(F(3,4),F(4,5),0),2:(F(4,5),F(9,10),0)}
+        result=tight.summary(bounds,[1])
+        self.assertEqual((result["fails_through"],result["passes_by"]),(0,2))
+        self.assertEqual(list(result["bounds"]),["1","2"])
 
     def test_clock_receipt_survives_sorted_json(self):
         import json

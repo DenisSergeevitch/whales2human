@@ -82,6 +82,7 @@ def summary(bounds,counts):
     no=max((n for n,(_,u,_) in bounds.items() if u<F(4,5)),default=0)
     yes=min((n for n,(l,_,_) in bounds.items() if l>=F(4,5)),default=None)
     assert yes is None or no<yes
+    selected=(set(counts)|{no,yes}) & bounds.keys()
     return dict(fails_through=no,passes_by=yes,scale=10**10,
                 bounds={str(n):[bracket(bounds[n][0])[0],bracket(bounds[n][1])[1]]
-                        for n in sorted(set(counts)|{no,yes}) if n in bounds})
+                        for n in sorted(selected)})
