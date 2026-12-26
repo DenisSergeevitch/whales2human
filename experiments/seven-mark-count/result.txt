@@ -1,0 +1,100 @@
+S04 to 2005 rows n 67 one two many 31 35 1
+count false splits, missed, double hits, 3+ hits, BA% 8 3 32 1 82.9301
+errors 22 59 83 95 106 134 140 142 277 318 346
+spectrum false splits, missed, double hits, 3+ hits, BA% 4 26 10 0 57.4373
+errors 22 24 59 64 66 93 97 100 103 106 169 176 183 197 200 210 214 217 218 219 226 230 239 240 276 277 304 319 346 350
+level false splits, missed, double hits, 3+ hits, BA% 11 16 19 1 60.0358
+errors 22 24 59 83 95 97 98 100 101 106 125 138 142 143 169 180 209 217 218 232 239 240 276 277 318 319 350
+issued false splits, missed, double hits, 3+ hits, BA% 2 12 23 1 80.1075
+errors 22 24 59 93 97 100 183 200 214 217 276 277 318 346
+omit 2005-01-23 41 false splits 2 of 17 BA% 92.0343 55.7598 70.3431 81.6176
+omit 2005-02-01 61 false splits 8 of 31 BA% 82.0968 55.2151 58.9247 78.4409
+omit 2005-02-02 65 false splits 8 of 31 BA% 82.6850 58.2543 58.7287 80.5977
+omit 2005-02-03 54 false splits 8 of 31 BA% 80.5750 56.5919 60.5189 75.0351
+omit 2005-02-07 60 false splits 8 of 26 BA% 81.6742 57.0136 58.2579 81.4480
+omit 2005-02-17 63 false splits 7 of 28 BA% 83.2143 58.9286 61.0714 81.0714
+omit 2005-02-18 58 false splits 7 of 22 BA% 79.9242 59.3434 55.0505 81.0606
+S04 to 2005 names n 67 one two many 32 35 0
+count false splits, missed, double hits, 3+ hits, BA% 8 2 33 0 84.6429
+errors 22 83 95 106 134 140 142 277 318 346
+spectrum false splits, missed, double hits, 3+ hits, BA% 4 25 10 0 58.0357
+errors 22 24 64 66 93 97 100 103 106 169 176 183 197 200 210 214 217 218 219 226 230 239 240 276 277 304 319 346 350
+level false splits, missed, double hits, 3+ hits, BA% 11 15 20 0 61.3839
+errors 22 24 83 95 97 98 100 101 106 125 138 142 143 169 180 209 217 218 232 239 240 276 277 318 319 350
+issued false splits, missed, double hits, 3+ hits, BA% 2 11 24 0 81.1607
+errors 22 24 93 97 100 183 200 214 217 276 277 318 346
+omit 2005-01-23 41 false splits 2 of 17 BA% 92.0343 55.7598 70.3431 81.6176
+omit 2005-02-01 61 false splits 8 of 32 BA% 84.0517 55.8190 60.3987 79.6336
+omit 2005-02-02 65 false splits 8 of 32 BA% 84.4697 58.9015 60.0852 81.7235
+omit 2005-02-03 54 false splits 8 of 32 BA% 82.9545 57.3864 62.3580 76.4205
+omit 2005-02-07 60 false splits 8 of 27 BA% 83.6700 57.7441 59.9327 82.6599
+omit 2005-02-17 63 false splits 7 of 29 BA% 84.9899 59.5335 62.4239 82.0994
+omit 2005-02-18 58 false splits 7 of 23 BA% 81.9255 59.9379 56.8323 82.1118
+S04 to Remote tracks n 391 one two many 97 281 13
+count false splits, missed, double hits, 3+ hits, BA% 36 32 250 12 76.0011
+spectrum false splits, missed, double hits, 3+ hits, BA% 6 144 148 2 72.4174
+level false splits, missed, double hits, 3+ hits, BA% 28 111 178 5 66.6895
+issued false splits, missed, double hits, 3+ hits, BA% 11 84 203 7 80.0442
+omit 2022-07-09 362 false splits 36 of 96 BA% 75.4229 70.1833 66.9525 79.0453
+omit 2023-03-01 390 false splits 36 of 96 BA% 75.8078 72.3852 66.5391 79.9851
+omit 2023-03-02 387 false splits 35 of 95 BA% 76.0995 72.5270 66.2563 79.8270
+omit 2023-03-03 387 false splits 35 of 93 BA% 75.7406 72.2844 66.6063 79.8003
+omit 2023-03-04 381 false splits 33 of 94 BA% 76.8719 72.9502 67.5291 81.4590
+omit 2023-03-07 387 false splits 36 of 97 BA% 75.9261 72.4245 66.4291 80.0196
+omit 2023-03-10 388 false splits 36 of 97 BA% 76.1168 72.5086 66.4948 80.4124
+omit 2023-03-13 369 false splits 36 of 95 BA% 75.5782 71.2947 67.5413 79.6120
+omit 2023-03-15 388 false splits 35 of 95 BA% 76.1182 72.2687 67.0181 79.8761
+omit CETI23-037 377 false splits 34 of 95 BA% 76.4315 73.2549 67.1669 80.3751
+omit CETI23-038 383 false splits 36 of 95 BA% 75.8443 72.3629 66.1659 80.3216
+omit CETI23-093 389 false splits 36 of 96 BA% 75.7892 72.3016 66.4747 79.9364
+omit CETI23-131 390 false splits 36 of 97 BA% 76.1532 72.5045 66.7957 80.1661
+omit CETI23-163 381 false splits 34 of 92 BA% 76.3314 72.6907 66.8140 80.1809
+omit CETI23-164 385 false splits 34 of 93 BA% 76.4122 72.4591 66.6483 80.4113
+omit CETI23-181 388 false splits 36 of 96 BA% 75.7705 72.7383 66.4098 80.4081
+omit CETI23-190 384 false splits 35 of 96 BA% 76.3889 72.3958 67.0139 80.2083
+omit CETI23-203 341 false splits 35 of 92 BA% 75.7574 73.2452 66.1079 79.9655
+omit CETI23-213 375 false splits 35 of 93 BA% 75.8636 72.1288 66.5122 80.0789
+omit CETI23-222 318 false splits 31 of 74 BA% 73.3163 73.0560 67.4291 79.5747
+omit CETI23-223 297 false splits 20 of 68 BA% 79.6173 74.3514 67.1718 79.4888
+omit CETI23-224 373 false splits 36 of 93 BA% 75.4666 71.7742 65.8391 79.9789
+omit CETI23-239 382 false splits 36 of 96 BA% 75.6556 71.8750 66.1859 79.5855
+omit undated 80 false splits 6 of 15 BA% 76.9231 84.3590 60.0000 80.0000
+Remote to 2005 rows n 67 one two many 31 35 1
+count false splits, missed, double hits, 3+ hits, BA% 6 10 25 1 76.4337
+errors 22 24 59 100 106 134 140 142 200 214 217 240 276 277 318 346
+spectrum false splits, missed, double hits, 3+ hits, BA% 11 20 15 1 54.4803
+errors 22 24 64 66 97 100 106 134 140 142 169 176 183 200 210 214 217 218 230 239 240 276 277 304 319 341 343 346 347 349 350
+level false splits, missed, double hits, 3+ hits, BA% 12 16 19 1 58.4229
+errors 22 24 59 83 95 97 98 100 101 106 125 138 140 142 143 169 180 209 217 218 232 239 240 276 277 318 319 350
+issued false splits, missed, double hits, 3+ hits, BA% 1 19 16 1 71.9982
+errors 22 24 59 64 93 97 100 103 183 197 200 210 214 217 218 239 240 276 277 318
+omit 2005-01-23 41 false splits 2 of 17 BA% 81.6176 50.2451 70.3431 74.1422
+omit 2005-02-01 61 false splits 6 of 31 BA% 73.6559 53.9247 57.3118 68.3871
+omit 2005-02-02 65 false splits 6 of 31 BA% 77.0873 54.3169 57.1157 73.3871
+omit 2005-02-03 54 false splits 6 of 31 BA% 75.1052 53.9972 58.9060 70.1262
+omit 2005-02-07 60 false splits 6 of 26 BA% 76.6968 52.3756 56.3348 73.0769
+omit 2005-02-17 63 false splits 5 of 28 BA% 76.7857 55.0000 59.2857 72.8571
+omit 2005-02-18 58 false splits 5 of 22 BA% 74.7475 60.8586 52.7778 71.3384
+Remote to 2005 names n 67 one two many 32 35 0
+count false splits, missed, double hits, 3+ hits, BA% 6 9 26 0 77.7679
+errors 22 24 100 106 134 140 142 200 214 217 240 276 277 318 346
+spectrum false splits, missed, double hits, 3+ hits, BA% 12 20 15 0 52.6786
+errors 22 24 59 64 66 97 100 106 134 140 142 169 176 183 200 210 214 217 218 230 239 240 276 277 304 319 341 343 346 347 349 350
+level false splits, missed, double hits, 3+ hits, BA% 12 15 20 0 59.8214
+errors 22 24 83 95 97 98 100 101 106 125 138 140 142 143 169 180 209 217 218 232 239 240 276 277 318 319 350
+issued false splits, missed, double hits, 3+ hits, BA% 1 18 17 0 72.7232
+errors 22 24 64 93 97 100 103 183 197 200 210 214 217 218 239 240 276 277 318
+omit 2005-01-23 41 false splits 2 of 17 BA% 81.6176 50.2451 70.3431 74.1422
+omit 2005-02-01 61 false splits 6 of 32 BA% 75.1078 51.9397 58.8362 69.1272
+omit 2005-02-02 65 false splits 6 of 32 BA% 78.5038 52.4621 58.5227 74.1951
+omit 2005-02-03 54 false splits 6 of 32 BA% 76.9886 51.7045 60.7955 71.1648
+omit 2005-02-07 60 false splits 6 of 27 BA% 78.2828 50.5051 58.0808 73.9057
+omit 2005-02-17 63 false splits 5 of 29 BA% 78.1440 53.0933 60.6998 73.5294
+omit 2005-02-18 58 false splits 5 of 23 BA% 76.2733 58.3851 54.6584 72.1118
+Remote to S04 tracks n 146 one two many 60 83 3
+count false splits, missed, double hits, 3+ hits, BA% 6 19 66 1 83.9535
+spectrum false splits, missed, double hits, 3+ hits, BA% 35 18 67 1 60.3682
+level false splits, missed, double hits, 3+ hits, BA% 22 21 62 3 69.4574
+issued false splits, missed, double hits, 3+ hits, BA% 3 29 57 0 80.6395
+omit 2018-05-20 5 false splits 1 of 3 BA% 58.3333 41.6667 100.0000 58.3333
+omit 2018-05-23 141 false splits 5 of 57 BA% 84.8997 60.9336 68.2018 81.5789

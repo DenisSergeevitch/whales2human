@@ -67,6 +67,10 @@ An independent pure-Python stdlib checker ([`check.py`](../../experiments/coda-c
 
 Any future test of within-coda contour contagion must include `A`'s coda-type mean slope in the baseline model, use an explicitly documented per-row date mapping, and test on **untouched, independently localized multi-whale exchanges** requiring `ΔMSE(A_past) > ΔMSE(A_future)` beyond coda type.
 
+## Follow-up at the third click
+
+[#3059](https://github.com/DenisSergeevitch/whales2human/pull/3059) tested a cue available before A's completed type and B's onset, with a prefix-derived repertoire forecast and the pair's prior contours. Adding the signed opening tilt increased equal-date error from 0.012095 to 0.012556 on 129 scored returns of 191 issued forecasts. The gain changed direction after deleting the largest date. The [failed fresh forecast](../failed/third-click-partner-late-contour.md) gives the coverage and prior-sign comparisons. The parent result and its limitations still apply.
+
 ## Sources
 
 - [S19A](../../SOURCES.md#s19a-retagged-deployment): Assayag, Gero, Paradise & Diamant (2026) / DSWP (`dswp-2014-2016-retagged-maor-2025.csv`, SHA-256 `17b37605...`).

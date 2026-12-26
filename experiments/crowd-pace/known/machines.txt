@@ -1,0 +1,14 @@
+15458 tracks measured. Regular to 0.3%: 9. The next ones: 0.54%, 0.64%, 0.71%, 0.72%, 0.73%
+   Off Virginia to Florida, AMAR493.20180826T093936Z, interval 0.7424 s, 0.016%
+   Off Virginia to Florida, AMAR379.20180624T211759Z, interval 0.9999 s, 0.012%
+   Off Virginia to Florida, AMAR379.20180829T081759Z, interval 0.7835 s, 0.016%
+   Off Virginia to Florida, AMAR379.20180829T081759Z, interval 0.8233 s, 0.037%
+   Off Virginia to Florida, AMAR379.20181110T001759Z, interval 0.8228 s, 0.015%
+   Off Virginia to Florida, AMAR532.20200818T143731Z, interval 0.7486 s, 0.053%
+   Off Virginia to Florida, AMAR532.20200818T145731Z, interval 0.9114 s, 0.022%
+   Gulf of Mexico, slope2019, 2020_0110_150646, interval 0.5081 s, 0.05%
+   Gulf of Mexico, slope2019, 2020_0110_150646, interval 0.5095 s, 0.08%
+  Off Virginia to Florida, only even tracks                  -2.6% (-3.7 to -1.5), 7193 whales, 694 days
+    without the machines                                     -2.6% (-3.6 to -1.6), 7186 whales, 691 days
+  Gulf of Mexico, new hours, only even tracks                -2.3% (-3.6 to -1.2), 923 whales, 61 days
+    without the machines                                     -2.3% (-3.6 to -1.2), 921 whales, 60 days

@@ -1,0 +1,8 @@
+545 tests in the list, 427 planned with a chance value
+  pattern      94   {'moored': 10, 'other': 16, 'dominica': 19, 'pacific': 43, 'clicks': 3, 'norway': 2, 'gulf': 1}
+  reply        91   {'dominica': 76, 'moored': 6, 'pacific': 8, 'clicks': 1}
+  listener     69   {'clicks': 12, 'norway': 7, 'moored': 7, 'dominica': 34, 'gulf': 8, 'pacific': 1}
+  own          62   {'moored': 2, 'norway': 5, 'other': 6, 'dominica': 33, 'clicks': 12, 'gulf': 3, 'pacific': 1}
+  alike        45   {'moored': 7, 'dominica': 20, 'clicks': 5, 'norway': 2, 'gulf': 10, 'other': 1}
+  method       40   {'moored': 7, 'dominica': 21, 'clicks': 3, 'norway': 6, 'pacific': 2, 'gulf': 1}
+  animals      26   {'other': 26}
