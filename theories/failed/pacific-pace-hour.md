@@ -134,3 +134,7 @@ python3 -I sample_positions.py                                          # their 
 - **Shuffles.** The first version said 374 of 1,000 ([kept](../../experiments/pacific-pace-hour/recount-first.txt)). That program gave another number on every run (374 to 411), because the order of a set changes. It is fixed and now gives 406.
 - **Place in the file.** Nothing said that `second` in pieces.csv is clock time and not a place in the sound. Found while preparing the checksums that @DenisSergeevitch [asked for](https://github.com/DenisSergeevitch/whales2human/pull/2636#pullrequestreview-6496716530).
 - **Added:** the 3 in 10 studies with a crowd, the weak spots of the two tests of our measures, the hours at which Merkens and colleagues heard whales, and the terms of the sound.
+
+## Later use
+
+25 December 2026. [T-2808](../current/table-clocks.md) took the idea of checking a clock by the sun from the evening chorus here and applied it to tables. The hourly click table for Kauai and Pearl and Hermes Reef (Manawai) by Ziegenhorn runs on Hawaiian time, 10 hours behind the universal time of the sound files used on this page. Nothing here used that table.

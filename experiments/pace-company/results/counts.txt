@@ -1,0 +1,4 @@
+22584 calls on 195 days in order, 3 days left out as sorted by clicks
+91 types with 30 calls or more, 22467 calls, 1353 blocks
+pairs of types with 5 days or more: 342, two clicks apart or more 170, of 57 types; days a pair 7 in the middle, 44 at most
+rank correlation of the differences in pace and in clicks over the far pairs: +0.15
