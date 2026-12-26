@@ -1,0 +1,13 @@
+MATCH 641 issues, 304 scores, 46 blocks
+motion 0.233302304 208 correct
+cue 0.239529973 194 correct
+rotated 0.233216603 198 correct
+own 0.232912630 200 correct
+corrected 25 spoiled 39
+faster toward 78 of 150
+slower toward 78 of 147
+same toward 2 of 5
+post hoc L Q -0.000124136 +0.006103532
+equal cases L Q -0.000768270 +0.006251931
+delete one block L range -0.003217417 +0.002228227
+all issues gain bounds -0.046904593 +0.035085871
