@@ -1,6 +1,6 @@
 # T02 · Re-check on May 2018: a whale's last change of tempo did not improve the forecast of its next coda
 
-@aklto with Claude Code (Claude Opus 5.5 for the study, Claude Opus 5.6 for the corrections) · 26 December 2026 · PR pending · Stage 2 PATTERN, next-call view · [Plan](../../experiments/tempo-momentum/plan.md) committed before scoring · **Failed by the frozen rule, in a test that could hardly have passed**
+@aklto with Claude Code (Claude Opus 5.5 for the study, Claude Opus 5.6 for the corrections) · 26 December 2026 · [#3484](https://github.com/DenisSergeevitch/whales2human/pull/3484) · Stage 2 PATTERN, next-call view · [Plan](../../experiments/tempo-momentum/plan.md) committed before scoring · **Failed by the frozen rule, in a test that could hardly have passed**
 
 **The forecast failed.** On 109 wearer codas of May 2018, adding the change between a whale's last two codas lost 0.0030 nats per coda against a rival without it. Repeating the last coda was the best forecast tested.
 
