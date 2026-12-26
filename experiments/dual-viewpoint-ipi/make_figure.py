@@ -91,7 +91,7 @@ def main():
     ax.plot(xs, xs, color="#222222", lw=1.0, ls="--", zorder=3)
     ax.axvline(3.74, color="#95a5a6", lw=0.85, ls="--", zorder=2)
     ax.axvline(4.3, color="#555555", lw=0.85, ls=":", zorder=2)
-    ax.text(3.66, 2.08, "3.74 ms\n(0/16 below)", fontsize=7.1, color="#666666", ha="right", va="bottom")
+    ax.text(3.66, 2.08, "3.74 ms\n(untested\nbelow)", fontsize=7.0, color="#666666", ha="right", va="bottom")
     ax.text(4.38, 2.08, "4.3 ms\n(T-2788)", fontsize=7.2, color="#555555", ha="left", va="bottom")
 
     ax.scatter(atl_dir, atl_echo, s=25, color=c_atl, alpha=0.82, edgecolors="white", linewidths=0.4,

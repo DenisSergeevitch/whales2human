@@ -84,7 +84,7 @@ python3 experiments/dual-viewpoint-ipi/pipeline.py \
 | `score.py` | Pure-stdlib scorer (updated post-review to enforce Rule 19 within-ocean decoy inside `Combined`) |
 | `check.py` | Independent zero-shared-code pure-stdlib derived-table verifier (`--self-test`, per-wave checks, `--verify-full`) |
 | `planted.py`, `power.py` | Pre-freeze synthetic `200 kHz` planted-signal suite and week-clustered Monte Carlo power script |
-| `posthoc.py`, `posthoc.txt` | Post-hoc stress audit (exact seabed geometry, within-week/within-file permutations, `< 3.74 ms` breakdown, symmetric `< 4.3 ms`, strong `±3 dB` sign-flip, paired 4-half check, miss autopsy) |
+| `posthoc.py`, `posthoc.txt` | Post-hoc stress audit (exact seabed geometry, within-week/within-file permutations, `< 3.74 ms` untested-range & direct-only short-lag check, symmetric `< 4.3 ms`, strong `±3 dB` sign-flip, paired 4-half check, miss autopsy, track-assignment uniqueness & incompatible-arrival-track rival check) |
 | `make_figure.py`, `dual-viewpoint-ipi.png` | Three-panel summary figure script and rendered PNG (all 204/204 tracks visible, zero clipping) |
 | `schedule.tsv`, `screen.tsv`, `processed.tsv`, `tracks.tsv`, `results.json` | Wave 1 schedule, Stage-A screen, SHA-256 manifest, track summaries, and scores |
 | `wave2/{schedule,screen,processed,tracks}.tsv`, `wave2/results.json` | Wave 2 schedule, Stage-A screen, SHA-256 manifest, track summaries, and scores |
