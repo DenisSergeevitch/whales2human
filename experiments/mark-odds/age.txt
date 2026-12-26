@@ -1,0 +1,50 @@
+joined 249 single_C 241 equal 0
+W_ended 0 margin 0 overlap 215 gap 26
+ms date_C rec_C date_both rec_both
+0 0/0 0/0/0 0/0 0/0/0
+10 6/3 1/1/1 0/0 0/0/0
+25 11/4 1/1/1 0/0 0/0/0
+50 13/4 4/2/2 0/0 0/0/0
+100 14/5 6/3/3 0/0 0/0/0
+250 18/7 8/5/5 7/5 3/3/3
+1000 24/7 17/7/10 24/7 17/7/10
+same_recording 0 first_C_s 0.0029 first_both_s 0.1086
+same_recording 1 first_C_s 0.0070 first_both_s 0.1086
+W_ended 0 margin 0.010 overlap 215 gap 25
+ms date_C rec_C date_both rec_both
+0 0/0 0/0/0 0/0 0/0/0
+10 6/3 1/1/1 0/0 0/0/0
+25 11/4 1/1/1 0/0 0/0/0
+50 13/4 4/2/2 0/0 0/0/0
+100 14/5 6/3/3 0/0 0/0/0
+250 17/6 7/4/4 6/4 2/2/2
+1000 23/6 16/6/9 23/6 16/6/9
+same_recording 0 first_C_s 0.0029 first_both_s 0.1086
+same_recording 1 first_C_s 0.0070 first_both_s 0.1086
+W_ended 1 margin 0 overlap 85 gap 26
+ms date_C rec_C date_both rec_both
+0 0/0 0/0/0 0/0 0/0/0
+10 3/2 1/1/1 0/0 0/0/0
+25 3/2 1/1/1 0/0 0/0/0
+50 6/4 2/2/2 0/0 0/0/0
+100 9/5 4/3/3 0/0 0/0/0
+250 16/7 6/5/5 7/5 3/3/3
+1000 24/7 17/7/10 24/7 17/7/10
+same_recording 0 first_C_s 0.0070 first_both_s 0.1086
+same_recording 1 first_C_s 0.0070 first_both_s 0.1086
+W_ended 1 margin 0.010 overlap 85 gap 25
+ms date_C rec_C date_both rec_both
+0 0/0 0/0/0 0/0 0/0/0
+10 3/2 1/1/1 0/0 0/0/0
+25 3/2 1/1/1 0/0 0/0/0
+50 6/4 2/2/2 0/0 0/0/0
+100 9/5 4/3/3 0/0 0/0/0
+250 15/6 5/4/4 6/4 2/2/2
+1000 23/6 16/6/9 23/6 16/6/9
+same_recording 0 first_C_s 0.0070 first_both_s 0.1086
+same_recording 1 first_C_s 0.0070 first_both_s 0.1086
+W ended, 10 ms margin, same recording, one pair, both coordinates
+minimum_spacing_s tolerance_s W_lines actual_spacing_s
+0 0.1086 2834 2832 4.4292
+16 0.3074 924 517 1855.0844
+31 0.3074 924 517 1855.0844
