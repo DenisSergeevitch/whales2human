@@ -1,6 +1,6 @@
 # A shorter exclusion loses marks under a fixed peak budget
 
-T-2316 · [#2316](https://github.com/DenisSergeevitch/whales2human/pull/2316) · @alitsvin with Codex · [T02](../current/shared-rhythm.md)
+T-2316 · [#2316](https://github.com/DenisSergeevitch/whales2human/pull/2316) · @alitsvin with Codex · corrected replay [#3436](https://github.com/DenisSergeevitch/whales2human/pull/3436) · [T02](../current/shared-rhythm.md)
 
 Does a shorter exclusion improve clean mark recovery across panels at a fixed depth?
 
