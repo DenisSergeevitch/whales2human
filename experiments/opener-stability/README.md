@@ -1,4 +1,6 @@
-# Opener stability under two kinds of date removal
+# T-3263 · Opener stability under two kinds of date removal
+
+[PR #3263](https://github.com/DenisSergeevitch/whales2human/pull/3263) · @astandrik · 26 December 2026
 
 [Findings and counterexample](../../theories/failed/opener-stability.md) ·
 [Plan](plan.md) · [Derivations and proof boundary](arithmetic.md) ·
@@ -13,6 +15,26 @@ Holding 40 readings fixed, 32/32 pass the 2% comparison with history
 when omissions affect scores only, falling to 4/32 with training
 deletions. Under the alternate reading the latter count is 0/16.
 All cases were used previously.
+
+@astandrik selected the question and asked for the joint test and
+formal bounds. OpenAI Codex specified the protocol, carried out both
+computational implementations, wrote the Lean proofs and drafted the
+report. The independent checks below use different computational
+paths on the same data. They do not represent external peer review.
+
+### Plan history
+
+1. [First plan](https://github.com/astandrik/whales2human/commit/f53a5bd90d723231e907d5754a3f7f29c3851c57) and
+   [implementation note](https://github.com/astandrik/whales2human/commit/758285aad3b002e96452f14528f6ce73302325fb)
+   preceded the joint omissions. The two parent results and our earlier
+   fixed-fit audit were already known.
+2. [Midpoint, training fraction and same-date replacements](https://github.com/astandrik/whales2human/commit/e6358f511dcaafb6266e78ba772f4c49bada15fa)
+   followed the first failure. The three-bit rule was checked after it
+   had been seen in the enumeration.
+3. [Mixture ceiling and donor variance](https://github.com/astandrik/whales2human/commit/98ebb35bc6584422fa7ce8917ba771775d679605)
+   followed the training-fraction control. The
+   [crosswalk check](https://github.com/astandrik/whales2human/commit/33abf30cc1b64e88cc38e1952d3f525b82fa16db)
+   followed the decision analysis. None of these is a fresh holdout.
 
 ## Run from the repository root
 
@@ -66,6 +88,22 @@ The pinned file is left intact.
   objects. All 175 checks agreed within 1.60·10⁻¹⁴. The replay above
   independently reconstructs those panels and checks the published
   ranges and replay counts. It does not execute a second checkout.
+
+The [published placement map](../dialogue-seven-forecast/opener-crosswalk.json)
+allows a small separate coverage check from the repository root.
+This reads mapped seconds in the 5 s follow-up, without accessing audio.
+
+```sh
+python3 -I - <<'PY'
+import json
+from pathlib import Path
+p = Path("experiments/dialogue-seven-forecast/opener-crosswalk.json")
+cases = json.loads(p.read_text())["audio_placement"]["cases"]
+coverage = {x["anchor"]: x["known_mapped_seconds"] for x in cases}
+assert len(cases) == len(coverage) == 45
+assert [coverage[i] for i in (1211, 3147, 3391)] == [0, 0, 0]
+PY
+```
 
 ### What the command checks
 
@@ -127,3 +165,6 @@ The new results concern a contrast of two losses, all date deletions,
 a minimal determining set and an attainable bound for this particular
 forecast family. The general scoring rule, regression method and
 concept of bounding unknown outcomes are established methods.
+The ledger credits [Manski](../../SOURCES.md#s3263m-partial-identification),
+[Gneiting and Raftery](../../SOURCES.md#s3263b-probability-scoring) and
+[Meyer et al.](../../SOURCES.md#s3263r-training-label-robustness).

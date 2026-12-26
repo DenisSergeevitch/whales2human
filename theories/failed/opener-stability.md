@@ -1,20 +1,23 @@
-# Two March dates decide whether the opener forecast survives refitting
+# T-3263 · Two March dates decide whether the opener forecast survives refitting
 
-26 December 2026 · @astandrik with OpenAI Codex · exploratory reanalysis
+26 December 2026 · [PR #3263](https://github.com/DenisSergeevitch/whales2human/pull/3263) · @astandrik with OpenAI Codex · exploratory reanalysis
 
-[Plan and dated additions](../../experiments/opener-stability/plan.md) ·
+[Initial plan](https://github.com/astandrik/whales2human/blob/f53a5bd90d723231e907d5754a3f7f29c3851c57/experiments/opener-stability/plan.md) ·
+[Plan with dated additions](../../experiments/opener-stability/plan.md) ·
 [Replay](../../experiments/opener-stability/README.md) ·
 [Mathematics and Lean](../../experiments/opener-stability/arithmetic.md) ·
 [Checked numbers](../../experiments/opener-stability/expected.json)
 
-**Retire the guarantee that confirming eight readings protects a 2% gain.**
+**Confirming eight readings cannot guarantee a 2% gain if a recording date is lost.**
 With those readings held fixed, the shape of a just-completed coda beats
 the history forecast by more than 2% in all 32 possible completions when
 each date is removed from scoring alone. Remove that date from training
 as well and only **4 of 32** completions survive every check. Against
 the positive fraction on training dates, even the best blend of the
 three predictions falls short of 2% without 2 March 2015. This last
-comparison was added after seeing the primary result.
+comparison was added after seeing the primary result. The 2% floor is a
+relative reduction in loss. The comparison uses a different denominator
+when the training fraction replaces the history model.
 
 ## What was forecast
 
@@ -164,8 +167,8 @@ subset with these outcomes in hand would bias the comparison.
 
 These diagnostics were added after the primary failure. A constant
 within each fold, the fraction of fast responses on training dates
-weighted just like the fit, beats history by at least **5.99%** in the
-40-readable training analysis. Its blend halfway toward history
+weighted just like the fit, beats history in every comparison when
+training uses the 40 readable outcomes. The minimum gain rounds to **5.99%**. Its blend halfway toward history
 also beats history by at least 8.81%. Neither calculation uses the current acoustic cue.
 
 Allow hindsight to pick a different convex blend of history, history
@@ -178,7 +181,13 @@ used for completed-label training instead, without **2 March** even
 the maximum across the 32 completions lies between **1.3501110% and
 1.3501111%**. With linked folds the corresponding interval is
 0.0467533% to 0.0467534%. These narrow computational bounds concern
-only this family of predictions on the reconstructed features.
+only this family of predictions on the reconstructed features. Even
+the most favorable completion falls short. A feasible witness gives
+the cue model weight .132224, the training fraction .867776 and the
+history model zero on the ordinary folds with the three surviving
+unknowns set to zero. The [proof](../../experiments/opener-stability/OpenerCases.lean)
+bounds the gain from above over all nonnegative weights on the two
+models and supplies a feasible lower bound in the triangle.
 
 One further control exposes a trap in testing acoustic specificity.
 Without 26 March, in the readable-label fit, the real cue beats a
@@ -189,16 +198,36 @@ forecast variance. The controls keep the actual history and recompute
 the changes from its last same-role coda. Donors may be later and
 need not fit that history. That makes the replacement suitable only as an offline diagnostic.
 
-## What this changes
+## What this adds to the earlier studies
 
-The contribution is the paired deletion and refitting test, the minimal
-reading list for this decision, and an attainable bound against a
-cue-free rival. The approach extends the common-label discipline of
-[#2015](early-arrival.md) and the missing-date checks in
-[#1301](risk-availability.md). [#258](opener-invites.md) instead used a
-10 s window on S01. For the broader questions see the
+| Earlier work and overlap | What changes here |
+|---|---|
+| [#1301](https://github.com/DenisSergeevitch/whales2human/pull/1301) · [Third-click risk](risk-availability.md) · @astandrik | Changing recorder lost 12 May 2016 while the other five dates kept their predictions. Four of those six dates also occur here. We now separate the change in scoring mix from the change in the remaining fits, on each completion. The earlier .005 threshold was absolute. |
+| [#2015](https://github.com/DenisSergeevitch/whales2human/pull/2015) · [Early warning](early-arrival.md) · @astandrik | Its [correction](../../experiments/early-arrival/joint.py) keeps one membership choice in both terms of an excess. Its timing analysis reused S19A, while its 200 ms forecast used May 2018. Here one unknown outcome must agree across training, scoring and every deletion. We also extend the quadratic Brier calculation to two model directions. |
+| [#2937](https://github.com/DenisSergeevitch/whales2human/pull/2937) · [Seven forecasts](../current/dialogue-seven-forecast.md) · @hey-dmitri | We keep the same 45 openings, features, definition of the outcome and retrospective exclusions. The original fixed-fit review budget covers two scoring panels. We ask what survives losing any date and which readings then decide the verdict. |
+| [#3113](https://github.com/DenisSergeevitch/whales2human/pull/3113) · [Completion refits at 94f2c24a](https://github.com/SeiOkami/whales2human/blob/94f2c24a3862c93f90061b8a5e027bee5250b148/theories/current/opener-completion-refits.md) · @SeiOkami | We reproduce its four panels. We remove each date from both fitting and scoring, try fitting only on reviewed outcomes, and ask whether even a hindsight blend could beat the training fraction by 2%. |
+
+The specific result is an exact reduction of this 32-completion decision
+to two date removals and three readings, plus a checked ceiling against
+a stronger rival. The two-date rule was found after enumeration. It
+does not transfer automatically to another dataset. The
+[general methods](../../experiments/opener-stability/README.md#relation-to-prior-work)
+for scoring and bounding uncertain labels have prior literature.
+
+Related tests ask different questions. [#258](opener-invites.md) uses
+10 s of prior quiet and a 2 s reply window.
+[#2334](https://github.com/DenisSergeevitch/whales2human/pull/2334)
+tests which coda kind follows the opening.
+[#2996](https://github.com/DenisSergeevitch/whales2human/pull/2996)
+predicts a restart one second ahead from four seconds into a pause.
+[#3194](https://github.com/DenisSergeevitch/whales2human/pull/3194)
+asks about gap order on paired views and also groups 31 March and
+1 April 2015. Shared dates and exports give no independent replication.
+See the [joining](../current/joining-summary.md),
 [coda-choice](../current/coda-choice-summary.md) and
 [chance](../current/chance-summary.md) guides.
+
+## What a reviewer can do
 
 All dates were previously examined. Animals can recur, local role labels
 can mix voices, and annotations can miss whole exchanges
@@ -207,9 +236,18 @@ time, arrival at a second animal and hearing are unverified. This
 rejects a finite robustness claim for a particular estimator. We
 cannot infer a biological absence, a response mechanism or a message.
 
-Before a new test, fix the training-only frequency comparison and
-the rule for losing a whole encounter. For a blind review, seek
-continuous coverage around the three decisive windows, mask the
-required answers from annotators, and retain an unresolved category.
-For a new biological test use independently dated, identified pairs
-with verified sound arrival and follow-up. No reserve was consumed.
+First check whether audio can support a blind review. The
+[#2937 placement map](../../experiments/dialogue-seven-forecast/opener-crosswalk.json)
+documents **zero of the following five seconds** at each of 1211, 3147
+and 3391. Its scope is limited to the mapped excerpts. Other recordings
+may exist. If continuous audio becomes available, prioritize 1211,
+where the exports differ in grouping. An independent curator should
+hide the required answers and mix in control windows. Ask raters to
+check coverage, timing and source attribution and allow unresolved
+outcomes. A reliable zero at 1211 would settle this particular test.
+
+Before a new test, fix the training-only frequency comparison and the
+rule for losing a whole encounter. Compare the mean prediction over
+replacement cues alongside their mean loss. Use independently dated,
+identified pairs with verified sound arrival and follow-up for a
+biological test. No reserve was consumed.
