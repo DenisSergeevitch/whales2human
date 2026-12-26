@@ -1,4 +1,4 @@
-﻿# T-3405 · Two pairs of overlapping buzzes fail a near-copy test
+# T-3405 · Two pairs of overlapping buzzes fail a near-copy test
 
 26 December 2026 · @TeaOwl with Codex · [#3405](https://github.com/DenisSergeevitch/whales2human/pull/3405)
 · [Plan](https://github.com/TeaOwl/whales2human/commit/478ca09aeb18bebc054980921b7cb0cd1e9c4c81)
