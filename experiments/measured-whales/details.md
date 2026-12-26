@@ -49,7 +49,7 @@ The program heard 19 whales at single microphones. As far as we can tell after t
 
 **What went wrong most: a mix-up.** At A 0, A 1 and A 6 the program took the ground's copy for a pulse of the head. It leaves the place of such a pulse out, so it had to take some other mark for the copy. At A 0 this was the pulse of the head itself. At A 3 both seem to fall on one place, so the copy was left out, too. The distance then comes out half as large, or more than half as large again.
 
-**In all, 13 of 19 are right within 20 in 100.** Of the ten that count by the plan it is nine, because F 1 is wrong by 21 now. Three of the four mix-ups are among the nine whales of which the judge of the plan is not sure. So it had shown us the better half. The nineteen are 11 of the 20 pairs that four whales and five microphones can make.
+**In all, 13 of 19 are right within 20 in 100.** Of the ten that count by the plan it is nine, because F 1 is wrong by 21 now. Three of the four mix-ups are among the nine whales of which the judge of the plan is not sure. So it had shown us the better half. The nineteen are 11 of the 20 pairs that four whales and five microphones can make. By the judge of the plan with its seven whales it is 6 of 35.
 
 ## Two doubles among the judge's whales
 
@@ -96,6 +96,7 @@ We looked for the reasons of the errors and found three. **All three were chosen
 - **Any number would do?** With the copy of another whale in place of the right one the distance is wrong by 35 in 100. As good as the right one it was in 0 of 1,000 tries.
 - **One whale or one microphone carries it?** Without any one of them the pairs are wrong by 6 to 12 in 100.
 - **Another height?** For heights from 4 to 6.5 m the error of the pairs lies between 6 and 13 in 100.
+- **Do the whales with many clicks decide rule 4?** With every heard whale the same, whatever its number of clicks, it is 64 in 100 instead of 68, not held either. With only the ten of which the judge is sure it would be 81, but the plan counts all 19 ([output](after.txt)).
 - **Another guess?** The 430 m of #2975 instead of 700 m makes the guess worse, wrong by 32 in 100.
 - **Is the truth after the count true?** Clicks of one whale that were sorted at two microphones lead to ways that lie 72 m apart, in the middle of 18 pairs. One pair is 710 m apart: whale P swims a curve at A 0, and we had drawn a straight way. At F 1 two ways fit nearly equally well (76 and 80). We took the one where the other microphones hear whale P, the other one leads 9 km away to a place where nobody hears a whale. With the clicks moved to wrong times the agreement never reached that of the real ones, in 190 tries.
 

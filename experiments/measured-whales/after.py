@@ -107,6 +107,7 @@ def judge():
     names = {g: "PQRSTUVW"[i] for i, g in enumerate(dict.fromkeys(group))}
     for r, g in zip(R, group): r["same"] = names[g]
     print("\nThe same whale:"); [print(f"   {names[g]}:", ", ".join(f"{r['microphone']} {r['whale']} ({r['pulse']} ms, {100 * r['wrong' if r['way'] == 1 else 'wrong_2']:+.0f})" for r, h in zip(R, group) if h == g)) for g in names]
+    share = [(float(w["right"]), float(w["given"])) for w in W]; print(f"\nRule 4 by clicks, as planned: {100 * sum(a for a, _ in share) / sum(b for _, b in share):.0f} in 100. With every heard whale the same, whatever its number of clicks: {100 * np.mean([a / b for a, b in share]):.0f}")
     c.write(HERE / "after.csv", [{k: v for k, v in r.items() if k[0] != "_"} for r in R])
 
 

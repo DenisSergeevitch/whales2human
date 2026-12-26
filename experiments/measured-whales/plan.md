@@ -111,3 +111,5 @@ cd practice && python3 ../count.py hear FOLDER practice && cd .. && python3 coun
 python3 practice.py read FOLDER 0 45 practice/scenes.csv && python3 practice.py practice/scenes.csv > practice/scenes.txt
 python3 two.py FOLDER practice/two > practice/two.txt
 ```
+
+*Note of 12:22 UTC, 26 December 2026, after the count.* No rule and no verdict changes. We went through this plan line by line once more and put three numbers on the page or its details that stood only in the outputs. By the judge of this plan the ear has 6 of 35 pairs of a whale and a microphone ([count.txt](count.txt)). Of the ten whales that count, nine are right within 20 in 100 by the better judge that we found after the count, the tenth is off by 21. And rule 4 with every heard whale the same, whatever its number of clicks: 64 in 100 instead of 68, not held either ([after.py](after.py) prints it now, [output](after.txt)).
