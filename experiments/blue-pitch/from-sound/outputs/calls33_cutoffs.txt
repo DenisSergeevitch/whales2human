@@ -1,0 +1,5 @@
+cutoff 5: a call within 4 s in 28 of 33, lowest score 13.8; middle pitch within 0.5 Hz after one constant (1.74 Hz) in 27; rows without [11, 16, 24, 27, 28]
+cutoff 9: a call within 4 s in 28 of 33, lowest score 13.8; middle pitch within 0.5 Hz after one constant (1.74 Hz) in 27; rows without [11, 16, 24, 27, 28]
+cutoff 12: a call within 4 s in 28 of 33, lowest score 13.8; middle pitch within 0.5 Hz after one constant (1.74 Hz) in 27; rows without [11, 16, 24, 27, 28]
+same rows and pitches at all three: True
+minutes of sound, rows with less than 20 because the file begins or ends there: {3: 16.6, 5: 11.8, 6: 19.1, 8: 10.9, 23: 12.1}
