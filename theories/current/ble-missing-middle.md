@@ -28,7 +28,7 @@ A **gap** means no intermediate non-echo mark anywhere between the flanking clic
 | Re-pair with second prediction shifted +120 ms | 7/36 | 2/36 | +13.9 |
 | Re-pair with second prediction shifted −120 ms | 3/30 | 3/30 | 0.0 |
 
-**Inconclusive by the first plan.** We required 30 matches. Of 2,136 full minutes on 384, 570 had unique full coverage on 705. Of 28,571 eligible pairs, 44 were close and 300 in the control band. Only 24 could be matched, in 16 minutes, 12 recording pairs and six dates. Sixteen comparisons had a gap only when close, six in both, two in neither and zero only in the control. Both tracks had gaps in four close pairs and one control.
+**Inconclusive by the first plan.** We required 30 matches. After the file fit and day screens, 2,136 full minutes remained on 384. Of these, 570 had unique full coverage on 705. Of 28,571 eligible pairs, 44 were close and 300 in the control band. Only 24 could be matched, in 16 minutes, 12 recording pairs and six dates. Sixteen comparisons had a gap only when close, six in both, two in neither and zero only in the control. Both tracks had gaps in four close pairs and one control.
 
 - In all 18 close cases with one gap the missing track had fainter flanks at the target. At the witness its middle click was fainter 13 times, tied once and louder four times. Local masking is plausible. Fading and incorrect links could also lose a faint train.
 - Ignoring track and echo labels, at least one expected direction was missing within ±12 ms and 6° in 22/24 close pairs and 3/24 controls. Cases 1 and 5 changed in opposite directions between the two close-pair definitions.

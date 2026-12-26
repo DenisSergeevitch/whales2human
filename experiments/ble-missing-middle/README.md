@@ -75,7 +75,7 @@ Expect an empty diff. In [audio-result.txt](audio-result.txt) the original detec
 
 ## Inspect one gain
 
-Case 7, 31 October. On 384 the witness clicks are 809 samples apart. On 705 the projected centres are 7,512,419 at 106.50° and 7,512,313 at 131.85°. Track 4 has no mark between samples 7,501,373 and 7,522,855. Inspect the peaks near those projections before assigning tracks.
+Case 7, 31 October. On 384 the witness clicks are 809 samples apart. On 705 the projected centres are 7,512,419 at 106.50° and 7,512,313 at 131.85°. Track 4 has no qualifying non-echo mark between samples 7,501,373 and 7,522,855. Inspect the peaks near those projections before assigning tracks.
 
 ```sh
 "$py" -IB - "$d" <<'PY'

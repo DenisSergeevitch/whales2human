@@ -6,7 +6,7 @@ T-3326 · [Blake observations](../../theories/current/ble-missing-middle.md) · 
 
 **One input can give several peaks.** When we added only one selected click to another background, the 2 ms detector often kept two or more peaks near it. It never gave both expected directions at the assigned times in those 3,408 solo trials. With **two** inputs 0–3 ms apart, even the 2 ms detector found both directions less than 4% of the time in either deployment.
 
-We used four-channel sound from [S-AEON](../../SOURCES.md#s-aeon-aeon-recordings), Northeast Channel, 16 kHz, and track and delay tables from [T-2986](../../tools/whale-minutes.md). The [38 selected files](donors.csv) predate the experiment. No dates or instruments overlap the Blake panel. We know the input cuts because we added them. The cuts can contain reflections, unmarked clicks and noise. We have no source identities.
+We used four-channel sound from [S-AEON](../../SOURCES.md#s-aeon-aeon-recordings), Northeast Channel, 16 kHz, and track and delay tables from [T-2986](../../tools/whale-minutes.md). We chose the [38 files](donors.csv) from recording summaries before opening their audio. No dates or instruments overlap the Blake panel. We know the input cuts because we added them. The cuts can contain reflections, unmarked clicks and noise. We have no source identities.
 
 ## First test · predict a hidden hydrophone
 
@@ -17,7 +17,7 @@ For each of two directions estimated from adjacent clicks, assume a plane wave w
 | 10 May – 26 Nov 2023 | 5,375 → 1,586 → 152 | 72 | 9/10 | 864 |
 | 26 Apr – 28 Nov 2024 | 4,828 → 1,992 → 142 | 70 | 9/9 | 840 |
 
-Each row below averages within each file pair first, then equally across pairs. A pair of files is one block. The 12 primary settings per rank are **repeated measures** (four offsets at three relative levels). Raw counts therefore need not equal these percentages. The same animals can return on other days.
+Eight selected centres in 2023 and two in 2024 had no matching rank in the other file. No equal-rank pair failed the angular screen. Each row below averages within each file pair first, then equally across pairs. A pair of files is one block. The 12 primary settings per rank are **repeated measures** (four offsets at three relative levels). Raw counts therefore need not equal these percentages. The same animals can return on other days.
 
 | Both contributions detected | 2023 | 2024 |
 | --- | ---: | ---: |
@@ -38,11 +38,11 @@ Each row below averages within each file pair first, then equally across pairs. 
 
 **Coding details.** “Three days apart” refers to UTC file dates. Block 6 in 2024 is 50 h 40 min apart by clock. One flank in `AMAR700.20230626T090138Z.flac` was only 113 samples from the start. The first run stopped on this incomplete clipping window. Requiring full windows left 67 candidates there vs 68 using the available samples. Both choices selected the same eight, and all 38 files gave identical selected centres under both readings.
 
-## Return to Blake
+## The first model on Blake
 
 In the [same 24 examples](blake.txt), the hidden-channel rule passed in cases 3, 7, 8, 17, 20 and 21 and abstained in six. No reversals or ±120 ms displacements passed. One of 96 flank placements passed (case 11). The 90 unique flank clicks also helped specify the directions. They supply no independent truth labels.
 
-Three **post hoc** checks leave the earlier decisions unchanged. Using 32 or 48 samples per lag profile instead of 64 made all 12 peak gains separable by window, with both profiles closer to their own flanks. Requiring an assigned non-echo click within ±12 ms of the forecast gave 23 vs 6 gaps. Restricting the shifted matches to minutes, targets and four-track groups present in the original comparison left just seven matches at +120 ms (1 vs 0 gaps) and six at −120 ms (1 vs 1). The shifted results exchange much of the sample.
+Three **post hoc** checks leave the earlier decisions unchanged. Using 32 or 48 samples per lag profile instead of 64 made all 12 peak gains separable by window, with both profiles closer to their own flanks. Requiring an assigned non-echo click within ±12 ms of the forecast gave 23 vs 6 gaps. Restricting the shifted matches to minutes, targets and four-track groups present in the original comparison left just seven matches at +120 ms (1 vs 0 gaps) and six at −120 ms (1 vs 1). The shifted comparisons rely largely on different minutes or tracks.
 
 ## Second test with cancellation
 
@@ -50,7 +50,7 @@ When two clicks land at exactly the same sample, asking for two peaks gives litt
 
 Use the clicks immediately before and after each selected input to estimate how it sounds across the four hydrophones at each frequency. On each of two disjoint pairs, subtract the predicted contribution from A. If B is present, the two residuals should agree after allowing for the response to B. Exchange A and B. Pool the three ways of pairing the sensors into a single score per cancellation direction. [Equations and controls](cancel-plan.md#four-channel-rule) · [Code](cancel.py) · [Replay from the archive](replay-mixtures.md).
 
-The new panel covers 40 different UTC dates and two devices unused in development. We used [S-AEON](../../SOURCES.md#s-aeon-aeon-recordings) and [SADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), University of New Hampshire and JASCO Applied Sciences through NOAA NCEI. It contains **160 donor pairs** in 20 separate pairs of files. Within each one, eight ranks × four offsets × three relative levels give 96 primary settings. All selected ranks qualified, so raw and equally weighted rates agree here. [File list](test-files.csv) · [Eligibility by file](test/selection.csv) · [Every decision](test/mix.csv).
+The new panel covers 40 different UTC dates and two devices unused in development. The recordings come from [S-AEON](../../SOURCES.md#s-aeon-aeon-recordings) and [SADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), University of New Hampshire and JASCO Applied Sciences through NOAA NCEI. The panel contains **160 donor pairs** in 20 separate pairs of files. Within each one, eight ranks × four offsets × three relative levels give 96 primary settings. All selected ranks qualified, so raw and equally weighted rates agree here. [File list](test-files.csv) · [Eligibility by file](test/selection.csv) · [Every decision](test/mix.csv).
 
 | Test panel | Northeast Channel, AMAR511 | Virginia Canyons, AMAR510 |
 | --- | ---: | ---: |
@@ -71,8 +71,8 @@ The new panel covers 40 different UTC dates and two devices unused in developmen
 
 **The overlap flag passed the planned criteria on both test deployments.** No cancellation abstentions. The first hidden-channel method failed again. Repeating the cancellation calculation from scratch with a separate Sol implementation using singular vectors of stacked flank spectra and squared disagreement gave exactly the same selected centres and all **26,880** decisions (3,840 settings at 0–7 ms × seven conditions). This is an independent calculation on identical recordings.
 
-- **Where it failed.** At the Northeast Channel, 62 of 104 pairs passed all 12 settings, but four passed none (block/rank 10/3, 10/4, 13/2, 13/5). Recovery was only 45.83% in block 13. At Virginia Canyons 50 of 56 passed all settings and all passed at least one. At 4–7 ms the same short window tapers the arrivals. Recovery fell to 58.33% and 74.55%, compared with 34.62% and 61.61% for 2 ms peak spacing.
-- **Wrong direction.** The additional real-decoy criterion passed on the test data. All 26 wrong-template positives came from block 7 in the respective deployments. Only 12 distinct substitute templates were used at the Northeast Channel and four at Virginia Canyons. A conjugated template also passed often, including 62.50% of Northeast Channel block 6. The real-decoy test on the earlier development panel reached 5.00% in 2023 and **failed** at 10.03% in 2024.
+- **Where it failed.** At the Northeast Channel, 62 of 104 pairs passed all 12 settings, but four passed none (block/rank 10/3, 10/4, 13/2, 13/5). Recovery was only 45.83% in block 13. At Virginia Canyons 50 of 56 passed all settings and all passed at least one. At 4–7 ms the same short window downweights arrivals near its edges. Recovery fell to 58.33% and 74.55%, compared with 34.62% and 61.61% for 2 ms peak spacing.
+- **Wrong direction.** The additional real-decoy criterion passed on the test data. Every primary setting had a decoy. All 26 wrong-template positives came from block 7 in the respective deployments and also passed with the true template. Only 12 distinct substitute templates were used at the Northeast Channel and four at Virginia Canyons. A conjugated template also passed often, including 62.50% of Northeast Channel block 6. The real-decoy test on the earlier development panel reached 5.00% in 2023 and **failed** at 10.03% in 2024.
 - **Comparison limit.** This is a retrospective compatibility check given two nearby trains and a midpoint. The picker has to find peaks and bearings. Cancellation can pass with no distinct peaks and supplies no separate arrival times. Neither control removes the possibility of a second path from one emitter. A decoy can pass along with the right template.
 
 ## What happens if we look in the wrong place?
@@ -84,7 +84,7 @@ The new panel covers 40 different UTC dates and two devices unused in developmen
 | Northeast Channel | 84.38% | 82.97% | 68.03% | 22.48% | 4.69% |
 | Virginia Canyons | 98.51% | 97.99% | 85.19% | 26.79% | 1.79% |
 
-A four-millisecond timing error cost most of the recoveries. Across the four negative controls the largest rate at any tested shift was 0.07%. No selected cut on any panel reached the clipping threshold, including the delayed copies' source samples. There were also no exceedances across 456 reads for the Blake model windows.
+A four-millisecond timing error cost most of the recoveries. Across the four negative controls the largest rate after averaging both signs was 0.07% (one B-only hit in 1,344 placements at ±8 ms at Virginia Canyons). No selected cut on any panel reached the clipping threshold, including the delayed copies' source samples. There were also no exceedances across 456 reads for the Blake model windows.
 
 Replacing B with **all** eligible alternatives in turn from every other block gave an average of 136.3 and 72.0 candidates per setting. Mean pass rates across rivals were 2.97% and 2.19%. **At least one wrong template passed in 34.86% and 35.57%** of settings. The correct B still scored strictly highest in 90.87% and 99.70%, counting even settings below threshold. A close rival chosen by relative delay passed together with the correct template in 0.64% and 4.17%, and never alone. These comparisons reuse recordings across blocks. A search over many alternatives would require its own calibration.
 

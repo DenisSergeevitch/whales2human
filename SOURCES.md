@@ -2947,7 +2947,7 @@ For a new entry use the date, owner, linked PR number, experiment ID, linked sou
 
 ## S3326X Cross relation
 
-Lang Tong and Sylvie Perreau (1998). [Multichannel blind identification, from subspace to maximum likelihood methods](https://doi.org/10.1109/5.720247), Proceedings of the IEEE, [Fig. 5 and the cross relation](https://people.ece.cornell.edu/ltong/papers/TongPerreau.pdf#page=6), consulted 26 December 2026. Method background for [T-3326](experiments/ble-missing-middle/cancel-plan.md). The analysis estimates the channels from adjacent clicks, then compares residuals across disjoint sensor pairs. Publisher terms apply. No text, figures, code or data reproduced.
+Lang Tong and Sylvie Perreau (1998). [Multichannel Blind Identification: From Subspace to Maximum Likelihood Methods](https://doi.org/10.1109/5.720247), Proceedings of the IEEE, [Fig. 5 and the cross relation](https://people.ece.cornell.edu/ltong/papers/TongPerreau.pdf#page=6), consulted 26 December 2026. Method background for [T-3326](experiments/ble-missing-middle/cancel-plan.md). The analysis estimates the channels from adjacent clicks, then compares residuals across disjoint sensor pairs. Publisher terms apply. No text, figures, code or data reproduced.
 
 ## S2989A Irish and Scottish recording search
 
