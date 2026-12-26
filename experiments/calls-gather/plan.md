@@ -32,3 +32,7 @@ Owner @aliseychik with Claude Code (Claude Opus 5.6). Committed before any score
 [power.txt](power.txt), sound turned round and an effect planted: 0.15 is found in 91% of 300 trials, 0.20 in 98%. With nothing planted 3% pass, and 94% end as "smaller than 0.20". A true 0.20 is called smaller in 2%. The interval holds the planted value in 92 to 95%.
 
 **Limits known now.** Seven tags. The tag hears its wearer best, so the calls may be the wearer's own. Spacing is judged by eye, at the surface, in coarse steps. The follows had other aims, and some may hold experiments: the table does not say.
+
+## Corrected after the score
+
+*26 December 2026.* The data DOI above is wrong. The right one is [10.5061/dryad.6rj64](https://doi.org/10.5061/dryad.6rj64), as the linked Zenodo record says. "Off Norway" was my assumption: the record says Northeast Atlantic. The abstract, read after the score, adds that outside foraging these whales were more silent in larger and closer groups. No rule, file or number changes.
