@@ -25292,6 +25292,23 @@ from one before filtering. A separate local calculation read both
 archives, matched each animal with scalar distances and reproduced
 every primary trial, external row and the first three losses.
 
+For the [repair](azores-repair-plan.md) add the separate
+[S300F](../SOURCES.md#s300f-norwegian-depth-plots) Appendix B PDF.
+
+~~~sh
+python -m pip install PyMuPDF==2.3 pandas==3.1.2 xarray==2026.12.0
+python -I experiments/buzz-marks/plots.py read ../PLOTS.pdf ../pages.npz
+python -I experiments/azores_repair.py ../Supplementary_data.Rdata ../azores.tab ../pages.npz --rows
+~~~
+
+Expect 2,161 original, 2,159 filled and 1,877 dropped-version forecasts.
+The three digits after roles, common and direction indicate repairs
+to B, A's cue and A's previous matching flag respectively (1 means
+repaired). The last field gives substitute minus actual Brier.
+For experiment 3 expect +.00016410 at 000 and −.00028814 at 111.
+Alert rows give B tag, B and A rows, outcome, original probability
+and change in squared error on adding the cue alone.
+
 ## Buzz turn-back
 
 The [frozen plan](buzz-turnback-plan.md) tests whether a first marked minute after one clear minute predicts a turn *back toward the other whale's prior depth* in two minutes. [Result](../theories/failed/buzz-turnback.md). From the repository root, store the authors' archive and the environment **outside** the checkout:
