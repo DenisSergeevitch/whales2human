@@ -458,6 +458,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-23 in [#1829](https://github.com/DenisSergeevitch/whales2human/pull/1829). No discovery changed and the progress bar is unchanged. [The beat of resting whales after they turn head up](theories/current/heart-turn.md): planned test passed on two whales. Physiology, no call involved.*
 
+*Reviewed 2026-12-23 in [#2031](https://github.com/DenisSergeevitch/whales2human/pull/2031) (@SeiOkami). No discovery changed. The frozen Hawaii detector-yield clock model is not identifiable: after the prespecified time exclusion, the full place/date/species/clock design has rank 43 of 67 and its clock terms add only two of three required dimensions. The independent metadata-only check agrees. No model substitution or detector/species/noise claim is made; see [the result](experiments/within-place-clock-yield.md).*
+
 2026-12-24 · @SeiOkami · [#2456](https://github.com/DenisSergeevitch/whales2human/pull/2456) · No discovery changed. [The T-914 late-arrival audit](experiments/stereo-path-veto/README.md) recovered at most 17 of 103 planted copy trains. The post hoc check recovered 102 per arm after dropping the own-click discriminator. The registered audit remains inconclusive about natural echoes.
 
 2026-12-23 · @weals-theater · [#1880](https://github.com/DenisSergeevitch/whales2human/pull/1880) · No discovery changed. [Only eight May comparisons placed the longer interval second](theories/current/gap-budget.md). This comparison reuses previously examined recordings and does not establish a new encounter or an identified response.
