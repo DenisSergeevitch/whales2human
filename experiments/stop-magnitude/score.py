@@ -78,7 +78,7 @@ def choose(c, on, ready, k, a):
     return b,z,cost
 
 
-def events(code, rec, t, s, n, counts, guard):
+def events(code, rec, t, s, n, counts, guard, levels):
     c, on, r = grid(t,s,n)
     eligible = r & (c==0)
     counts["regular_histories"] += int(r[:-1].sum())
@@ -110,7 +110,7 @@ def events(code, rec, t, s, n, counts, guard):
                int(c[k+1,b]==0),int(c[z+1,b]==0),cost]
 
 
-def extract(folder,code,days):
+def extract(folder,code,days,emit=events):
     meta = {}
     screened = Counter()
     with gzip.open(MA/"recordings"/(code+".csv.gz"),"rt") as f:
@@ -127,7 +127,8 @@ def extract(folder,code,days):
     screened["eligible_dates"]=len({r[:8] for r in meta})
     screened["input_clicks"]=sum(pair[1] for pair in meta.values())
     sql = """select recording, second::double as t,
-             round(bearing::double*10)::integer as angle, echo
+             round(bearing::double*10)::integer as angle, echo,
+             round(loud::double*10)::integer as level10
              from read_parquet(?)
              where round(loud::double*10)>=120 and round(khz::double*100)<460
                and abs(round(height::double*10))<=300 order by recording,second"""
@@ -144,6 +145,7 @@ def extract(folder,code,days):
         t=u[live]
         az=data["angle"][x:y][live]
         echo=data["echo"][x:y][live]
+        level=data["level10"][x:y][live]
         screened["retained"]+=len(t)
         if len(t)<9:
             continue
@@ -152,7 +154,8 @@ def extract(folder,code,days):
             v,sector=(t[~echo],ang[~echo]) if lab=="no_echo" else (t,ang)
             if len(v)<9:
                 continue
-            rows.extend(events(code,rec,v,sector,n,count,lab=="main"))
+            levels=level[~echo] if lab=="no_echo" else level
+            rows.extend(emit(code,rec,v,sector,n,count,lab=="main",levels))
     return screened,variants
 
 
