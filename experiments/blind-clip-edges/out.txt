@@ -1,0 +1,28 @@
+1032 absolute edge errors (ms) inf inf
+1080 absolute edge errors (ms) 0.271 0.416
+1106 absolute edge errors (ms) 0.167 231.916
+1150 absolute edge errors (ms) 10.0 0.208
+1496 absolute edge errors (ms) 0.25 0.167
+235 absolute edge errors (ms) 4.853 0.249
+238 absolute edge errors (ms) 0.159 0.295
+391 absolute edge errors (ms) 0.125 0.105
+425 absolute edge errors (ms) 0.292 393.687
+552 absolute edge errors (ms) 0.063 39.479
+553 absolute edge errors (ms) 0.208 7.146
+57 absolute edge errors (ms) 20.137 0.181
+605 absolute edge errors (ms) 0.396 2.583
+725 absolute edge errors (ms) 0.188 0.104
+751 absolute edge errors (ms) 0.25 0.104
+782 absolute edge errors (ms) 0.354 0.041
+85 absolute edge errors (ms) 141.224 0.068
+898 absolute edge errors (ms) 0.083 697.396
+912 absolute edge errors (ms) 0.188 752.083
+919 absolute edge errors (ms) 0.083 452.146
+panel n abstain start end both2 both5 both10 reflected5
+all 20 1 16 12 7 9 11 0
+only44100 4 0 2 4 1 2 2 0
+omit44100 16 1 14 8 6 7 9 0
+only48000 15 1 13 7 5 6 8 0
+omit48000 5 0 3 5 2 3 3 0
+only96000 1 0 1 1 1 1 1 0
+omit96000 19 1 15 11 6 8 10 0
