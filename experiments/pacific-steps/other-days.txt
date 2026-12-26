@@ -1,0 +1,5 @@
+nothing left out: 0 rows less, 219 pairs of 44 sites, +9.8% from 500 to 10,000 km, p 0.0340
+400 other sets of days, 2276 to 2296 rows less: p below .025 in 27.3%, .0166 or below in 14.8%
+p: 5% 0.0080, 25% 0.0230, 50% 0.0425, 75% 0.0802, 95% 0.2184
+change from 500 to 10,000 km in %: 5% +6.3, 25% +8.7, 50% +9.7, 75% +11.0, 95% +13.7
+sites: 5% 40, 25% 41, 50% 42, 75% 43, 95% 44

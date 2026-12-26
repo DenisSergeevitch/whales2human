@@ -57,10 +57,13 @@ def write(path, out, kind):
                 for i in by[d]: keep[i] = False
             if left <= 0: break
     if kind == "loose":
+        length = head.index("duration" if "duration" in head else "totdur")
         for r, c in zip(rows, is_coarse):
             if c:
+                moved = 0.
                 for i in gaps:
-                    if r[i] not in ("", "NA") and float(r[i]) > 0: r[i] = repr(round(float(r[i]) + rng.uniform(-STEP, STEP) / 2000, 6))
+                    if r[i] not in ("", "NA") and float(r[i]) > 0: was = float(r[i]); r[i] = repr(round(was + rng.uniform(-STEP, STEP) / 2000, 6)); moved += float(r[i]) - was
+                r[length] = repr(round(float(r[length]) + moved, 6))                    # the length of the call follows its gaps
     raw = open(path, "rb").read(3); end = "\r\n" if b"\r\n" in open(path, "rb").read(4000) else "\n"
     with open(out, "w", newline="", encoding="utf-8-sig" if raw == b"\xef\xbb\xbf" else "utf-8") as f: w = csv.writer(f, lineterminator=end); w.writerow(head); w.writerows(r for r, k in zip(rows, keep) if k)
     print(kind, sum(keep), "rows")

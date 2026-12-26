@@ -37,7 +37,9 @@ OWN = {"experiments/file_split": {"F": MED}, "experiments/type_flags": {"F": MED
        "experiments/skew_sign": {"M": MED, "P": PACIFIC}, "experiments/coda_1433": {"PAC": PACIFIC}, "experiments/click_rounding": {"G": "$D/S03.csv", "M": MED, "MAY": MAY},
        "experiments/w01_count": {"S782M": MED, "S28V": names_again.BOOK}, "experiments/hellenic_substitute": {"CSV": MED},
        "experiments/cross-ocean-gap-elasticity": {"OUT/t2631.json": "/tmp/t2631.json"}, "experiments/fourth-return/": {"mktemp": "$D/fourth-return"},
-       "experiments/recheck-disjoint-coda-tilt": {"D/S01.csv": "$D/S01/sperm-whale-dialogues.csv"}, "experiments/two-forms-apart/pieces": {"l": "0.15"}}
+       "experiments/recheck-disjoint-coda-tilt": {"D/S01.csv": "$D/S01/sperm-whale-dialogues.csv"}, "experiments/two-forms-apart/pieces": {"l": "0.15"},
+       "experiments/pace-company/": {"l": "0.5"}, "experiments/width_library_": {"W": "$D"},
+       **{f"experiments/{p}": {"F": PACIFIC} for p in ("donorpairs_", "shoreline", "footprint", "form_profile_transfer")}}
 PLACES = {"experiments/interior-break-balance/": [PACIFIC, MED], "experiments/local-file-span/": [MED]}         # their pages say "<Mediterranean CSV>"
 picked, first_blocks, first_run = rerun.chosen, names_again.filled, rerun.run_block
 OTHERS = "loose", "same", "sham1", "sham2"
@@ -80,6 +82,7 @@ def blocks(wanted, programs):
             s["given"] = [w for a in s["given"] for w in (a.split() if re.fullmatch(r"(\S+\.(csv|xlsx)\s*){2,}", a) else [a])]            # three tables in one variable
             s["given"] = [f"$D/{a}" if re.fullmatch(r"S0\w+\.(csv|xlsx)", a) else a for a in s["given"]]                                    # rerun.py leaves these names as they are
             s["given"] = ["$D/IPI_dataset.xlsx" if a.endswith("/IPI_dataset.xlsx") else a for a in s["given"]]                             # a source of remote_endings.py, no output
+            s["given"] = ["$D/S02.csv" if re.fullmatch(r"PATH_TO_(PINNED_)?(S02|PACIFIC)\w*(\.csv)?", a) else a for a in s["given"]]
             direct = re.search(TABLE, text(s["program"])) or any(re.search(GIVEN, a) for a in s["given"])
             s["id"] = 0 if s["id"] is not None and direct and not re.search("one-day-two-names|pacific-steps", s["program"]) and (FEW is None or s["program"] in FEW) else None
             if s["id"] == 0:

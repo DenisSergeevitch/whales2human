@@ -68,3 +68,7 @@ A note at S02 and S19 in the ledger, where a new study looks first, with the row
   - [T-1844](../../tools/corpus-hygiene.md) lists 1,121 near-copies in S02 by the same 2 ms
 
   Their programs are among the 632. If the excess of equal calls is gone on `loose`, the steps made it.
+
+## Added on 26 December, 14:36 UTC, while the commands ran
+
+**In `loose` the stored length of a call now follows its gaps.** Both tables also hold the length of each call (`duration` in S02, `totdur` in S19). The first `loose` copy moved the gaps and left the length as it was. 18 programs read the length from S02, most of them to measure tempo, and for them the steps would have stayed in place. We saw this in the output of T-2077, which compares the length with the sum of the gaps. The gaps are the same numbers in both copies, only the length differs. Four finished blocks run again: T-2077, T-1125, `hear_catalogue.py` and, to be safe, T-2020, which adds up the gaps itself. The programs on the moon, the weekend, the wind, sessions, decades, company and worn words had not run yet.
