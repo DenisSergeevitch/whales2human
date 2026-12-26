@@ -23,10 +23,12 @@ import itertools
 import json
 import math
 import multiprocessing
+import os
 import pathlib
 import re
 import subprocess
 import sys
+import tempfile
 import time
 import urllib.parse
 import urllib.request
@@ -75,43 +77,67 @@ def spot(recorder):
     return next(v for (place, _), v in PLACES.items() if place == r["place"])
 
 
+def fetch(day, folder):
+    """The archive of a day, or None. Only a transfer that curl calls complete counts. No --retry: with it curl 8.14.1 says 0 after a 404 and after half a file"""
+    whole = folder / f"{day}.zip"
+    for wait in (3, 15, 0):
+        failed = subprocess.run(["curl", "-sSL", "--fail", "-o", str(whole), AIS.format(day[:4], day[4:6], day[6:])], check=False).returncode
+        if not failed:
+            break
+        time.sleep(wait)
+    if failed or not zipfile.is_zipfile(whole):
+        print(day, f"could not be fetched, curl {failed}" if failed else "is no archive", flush=True)
+        return None
+    return whole
+
+
+def reduced(whole):
+    """The rows of an archive that lie near a recorder"""
+    kept = []
+    with zipfile.ZipFile(whole) as z, z.open(z.namelist()[0]) as f:
+        rows = csv.reader(io.TextIOWrapper(f, "utf-8", errors="replace"))
+        head = [x.strip().lower() for x in next(rows)]
+        mmsi, when, lat, lon, knots, length = (head.index(k) for k in ("mmsi", "basedatetime", "lat", "lon", "sog", "length"))
+        last = ""
+        try:
+            for r in rows:
+                a, b = float(r[lat]), float(r[lon])
+                if (
+                    BOX[0] < a < BOX[1]
+                    and BOX[2] < b < BOX[3]
+                    and any(abs(a - p) * KM < 25 and abs(b - q) * KM * math.cos(math.radians(p)) < 25 for p, q in PLACES.values())
+                ):
+                    kept.append((r[mmsi], r[when], f"{a:.5f}", f"{b:.5f}", r[knots], r[length]))
+                last = r[when]
+        except (
+            ValueError,
+            IndexError,
+            zlib.error,
+        ):  # the file of 18 October 2024 is damaged on the server from 13:54 UTC on. The rows are in the order of their times
+            print(whole.stem, "is damaged after", last, flush=True)
+    return sorted(kept)
+
+
 def days(work, wanted):
     (work / "ais").mkdir(parents=True, exist_ok=True)
     for day in wanted:
-        out, whole = work / "ais" / f"{day}.csv.gz", work / f"{day}.zip"
+        out = work / "ais" / f"{day}.csv.gz"
         if out.exists():
             continue
-        subprocess.run(["curl", "-sSL", "--fail", "--retry", "3", "-o", str(whole), AIS.format(day[:4], day[4:6], day[6:])], check=False)
-        if not whole.exists() or not zipfile.is_zipfile(whole):
-            print(day, "is not there", flush=True)
-            continue
-        kept = []
-        with zipfile.ZipFile(whole) as z, z.open(z.namelist()[0]) as f:
-            rows = csv.reader(io.TextIOWrapper(f, "utf-8", errors="replace"))
-            head = [x.strip().lower() for x in next(rows)]
-            mmsi, when, lat, lon, knots, length = (head.index(k) for k in ("mmsi", "basedatetime", "lat", "lon", "sog", "length"))
-            last = ""
+        with tempfile.TemporaryDirectory(
+            prefix=f"{day}-", dir=work
+        ) as private:  # nothing that lies in WORK already is touched, by this run or another one beside it
+            whole = fetch(day, pathlib.Path(private))
+            if not whole:
+                continue
+            kept, new = reduced(whole), pathlib.Path(private) / out.name
+            with gzip.open(new, "wt", newline="") as f:
+                csv.writer(f, lineterminator="\n").writerows([("ship", "time", "lat", "lon", "knots", "length"), *kept])
             try:
-                for r in rows:
-                    a, b = float(r[lat]), float(r[lon])
-                    if (
-                        BOX[0] < a < BOX[1]
-                        and BOX[2] < b < BOX[3]
-                        and any(abs(a - p) * KM < 25 and abs(b - q) * KM * math.cos(math.radians(p)) < 25 for p, q in PLACES.values())
-                    ):
-                        kept.append((r[mmsi], r[when], f"{a:.5f}", f"{b:.5f}", r[knots], r[length]))
-                    last = r[when]
-            except (
-                ValueError,
-                IndexError,
-                zlib.error,
-            ):  # the file of 18 October 2024 is damaged on the server from 13:54 UTC on. The rows are in the order of their times
-                print(day, "is damaged after", last, flush=True)
-        whole.unlink()
-        new = out.with_suffix(".new")  # a run that is stopped here leaves no half a day that would pass for a whole one
-        with gzip.open(new, "wt", newline="") as f:
-            csv.writer(f, lineterminator="\n").writerows([("ship", "time", "lat", "lon", "knots", "length"), *sorted(kept)])
-        new.replace(out)
+                os.link(new, out)  # the whole day at once, and never over a result that is there
+            except FileExistsError:
+                print(day, "was finished by another run", flush=True)
+                continue
         print(day, len(kept), "positions", flush=True)
 
 
