@@ -54883,3 +54883,15 @@ python3 -I $E/porpoises.py $DATA $RULES 2017 thin 100 3
 
 Expect `PLANNED T-2757, a ship comes, hours +1 to +4: fewer, perhaps hidden. scored 634, weeks 43. missing +0.165 (+0.022 to +0.274)` for 2017 and `no. scored 1278, weeks 102. missing -0.037 (-0.117 to +0.047)` for 2018 and 2019. The scores and checks take a few minutes, each long line 10 to 60 minutes. Fixed seeds, no manual step.
 
+### T-3527 · S299R buzz vs. preceding RC body acceleration (`odba_rms`)
+
+[Result](../theories/current/s299r-buzz-odba-vs-rc-odba.md) · [plan](s299r-buzz-odba-vs-rc-odba/plan.md) · [scorer](s299r-buzz-odba-vs-rc-odba/score.py) · [independent stdlib check](s299r-buzz-odba-vs-rc-odba/check.py). Reuses pinned `s299r_supplement.csv` (`S299R`) outside the repository (SHA-256 verified).
+
+```bash
+python3 -I experiments/s299r-buzz-odba-vs-rc-odba/score.py --self-test
+python3 -I experiments/s299r-buzz-odba-vs-rc-odba/score.py --data-dir "$D" --json-out "$D/t3527.json"
+python3 -I experiments/s299r-buzz-odba-vs-rc-odba/check.py --data-dir "$D" --score-json "$D/t3527.json"
+```
+
+Expect `SELF_TEST_PASS`, `verdict: "SUPPORTED"` (`P1` `+0.5306`, exact `p = 0.00098`; `G2` before `NS` `+0.5182`, `12/12` days), and `CHECK_PASS max_diff=1.110e-16`.
+
