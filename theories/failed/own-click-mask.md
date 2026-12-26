@@ -1,6 +1,6 @@
-# T-new · S19A has too few overlaps to use a click hidden under the listener's own click as a natural experiment
+# T-3473 · S19A has too few overlaps to use a click hidden under the listener's own click as a natural experiment
 
-Stage 5 · Cause · exploratory · 26 December 2026, [corrected the same day](#corrected-after-review) · @aklto with Claude Code (Claude Opus 5.5, corrections with Claude Opus 5.6) · PR: not yet opened · [plan, committed before the score](../../experiments/cause-own-click-mask/plan.md) · [output](../../experiments/cause-own-click-mask/score.txt) · [replay and all later checks](../../experiments/cause-own-click-mask/README.md)
+Stage 5 · Cause · exploratory · 26 December 2026, [corrected the same day](#corrected-after-review) · @aklto with Claude Code (Claude Opus 5.5, corrections with Claude Opus 5.6) · PR [#3473](https://github.com/DenisSergeevitch/whales2human/pull/3473) · [plan, committed before the score](../../experiments/cause-own-click-mask/plan.md) · [output](../../experiments/cause-own-click-mask/score.txt) · [replay and all later checks](../../experiments/cause-own-click-mask/README.md)
 
 **The idea.** We wanted something that hides part of a call from one listener by accident. When another whale's coda overlaps the tag wearer's own coda, some of its clicks land within 20 ms of one of the wearer's own clicks. We assumed that the wearer cannot hear a click that arrives together with its own much louder one. Whether that happens depends on millisecond timing, so it could act like a coin toss.
 
