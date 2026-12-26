@@ -5396,3 +5396,5 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-25 · [#2754](https://github.com/DenisSergeevitch/whales2human/pull/2754) · No discovery changed and the progress bar is unchanged. [Do singing fin whales time their notes to each other?](theories/failed/fin-duet.md): the planned test is undecided (the next note moves by up to 0.124 s, p .001, where 0.15 s was needed), and the cause of this small link is unknown. Another species, and nothing about sperm whales follows.
 
+2026-12-26 · PR pending (@aklto) · No discovery changed and the progress bar is unchanged. [The fast diving call family by family](theories/current/meaning-units.md): by a rule set on unit A, a fast-start coda goes with going down in families F, S and U as strongly as in A, with depth and time since leaving the surface held equal; J fails. Stage 6 Meaning, check `found`, is named as a candidate only: all tags were used by [T-1947](theories/current/way-down.md), the families are few whales (U is one), and without the 10–60 m band the same rule fails, so the call is not separated from depth. Left for the maintainer, as with T-1947.
+
