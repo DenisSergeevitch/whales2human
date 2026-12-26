@@ -126,6 +126,8 @@ Too few for going down (0.5 or 0.7 expected). No verdict uses these rows.
 - **For going down:** listeners that had been silent. 14 dates gave 0.9 expected dives. If nobody answers and dives are independent, 28 such dates (1.8 expected) would bring the limit below 5 in 89% of cases, 45 dates (2.9) in 99%, and 90 dates (5.8) would bring it to about 2.3. This is arithmetic for the *day* comparison, not a trial, so take it as the least.
 - **For turning and effort:** first codas after a silence, with the caller known. More dates of long conversations only measure the mood better.
 
+**Planning check, 25 December 2026.** [T-3037](clustered-listener-departure.md) used the same expected exposure on 28 synthetic encounters. Its exact conditional day comparison excluded a fivefold rate in 73.11% of repetitions under independent departures and 54.25% under moderate dependence after calibration. The earlier 89% is an arithmetic planning estimate. The number of field encounters needed depends on actual exposure and clustering.
+
 ## Limits
 
 - **The average listed coda.** A strong answer to a rare kind of coda, or by few whales, is diluted. Ten times as often after one coda in ten looks like twice.
