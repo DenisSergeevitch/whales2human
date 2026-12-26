@@ -106,7 +106,8 @@ the scorer and their saved output are unchanged, and the verdict is still the fr
 
 - **Criterion (c) is met, and it carries no weight.** The pooled error with the right hour is about 225,900.
   A plain average of the other dates' turns has 183 on the same 74 moments. So both models forecast a new date
-  more than a thousand times worse than an average does, with the cue and without it. Without 2015-03-31, the
+  more than a thousand times worse than an average does, with the cue and without it. The pooled failure with
+  the hour as written was no better as evidence (1,837,332 against the same 183). Without 2015-03-31, the
   only date with moments deeper than 20 m, the cue raises the error by 17% (786.7 → 921.6).
 - **The other criteria do not change.** The intervals of `F` and `D` include zero. The effects within dates stay
   +0.19° and −0.51°, one positive date of two against the three asked for.
