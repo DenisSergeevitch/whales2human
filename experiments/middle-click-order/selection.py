@@ -46,7 +46,7 @@ def exchange(selected, c, edges):
            "disjoint and eligible")
     insist(Counter(e.section for e in kept) == Counter(e.section for e in selected),
            "same section sizes")
-    return True
+    return sum(e.agreement for e in kept), len(kept)
 
 
 def main(path, details):
@@ -68,11 +68,13 @@ def main(path, details):
             if c.agreement == 1:
                 continue
             kind = "opposite" if c.agreement == 0 else "tie"
-            feasible = exchange(selected, c, edges)
-            counts[kind, feasible] += 1
+            result = exchange(selected, c, edges)
+            counts[kind, bool(result)] += 1
+            x, y = edges[c]
+            print(kind, "A/B contrasts in ms", float(c.a*x), float(c.b*y),
+                  "replacement points and pairs for this date", result)
             if details:
-                print("local", c.ids, kind, "abs contrasts in ms",
-                      *(float(x) for x in edges[c]), "replaceable", feasible)
+                print("local", c.ids, "abs contrasts in ms", float(x), float(y))
         print("local substitutions", dict(counts))
 
 
