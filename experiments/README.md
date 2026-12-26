@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T01 · Interruptions during ascent](ascent-recrossing/) follows 090b to its shallow return after opening 2061.
+
 ## Fifth-click ending from four-gap share order
 
 [T-2990 result](../theories/failed/fifth-click-ending.md) · [Frozen plan](fifth-click-ending/plan.md) · [Blind design check](fifth-click-ending/design.json) · [124-group summary](fifth-click-ending/groups.csv)

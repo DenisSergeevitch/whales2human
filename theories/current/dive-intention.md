@@ -21,6 +21,10 @@ so there were **zero matched pairs**. The test still needs new encounters.
 A [20-minute stay check](calf-stay.md) found the potential recipients
 already 589 and 890 m deep in both cases where tempo beat their speed.
 The 12 outcomes also matched a forecast from prior depth and speed.
+On the [rising trace](../../experiments/ascent-recrossing/), subtracting
+the longest interruption of ascent still leaves 1382.9 seconds before
+shallow water. Subtracting the longest two leaves 1048.7 seconds.
+A long stay can include renewed descents well after the opening.
 
 ## Can motion on other dates explain both speed errors?
 
