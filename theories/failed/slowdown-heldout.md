@@ -1,6 +1,6 @@
 # A slowdown against a counting rival, fitted on the Pacific and scored in two other seas
 
-[NEW] · PR number pending · @aklto with Claude Code (Claude Opus 5.5; corrections Claude Opus 5.6) · 25 December 2026, [corrected 26 December](#corrections-26-december-2026) · planned held-out test on reused catalogues · parents [W01](../../discoveries/closing.md), [T-1177](w01-count-clock.md)
+T-3284 · [#3284](https://github.com/DenisSergeevitch/whales2human/pull/3284) · @aklto with Claude Code (Claude Opus 5.5; corrections Claude Opus 5.6) · 25 December 2026, [corrected 26 December](#corrections-26-december-2026) · planned held-out test on reused catalogues · parents [W01](../../discoveries/closing.md), [T-1177](w01-count-clock.md)
 
 [Plan](../../experiments/slowdown-heldout/plan.md) (committed before any fit, `9a53b1446`) · [Scorer](../../experiments/slowdown-heldout/score.py) · [Independent recount](../../experiments/slowdown-heldout/check.py) · [Post hoc diagnostics](../../experiments/slowdown-heldout/diag.py) · [Post hoc recount after review](../../experiments/slowdown-heldout/check_posthoc.py) · [Post hoc split of the gain](../../experiments/slowdown-heldout/posthoc_split.py) ([output](../../experiments/slowdown-heldout/posthoc_split.txt)) · [Recorded outputs](../../experiments/slowdown-heldout/outputs.md) · [Replay](../../experiments/README.md#slowdown-against-a-counting-rival-in-two-other-seas)
 
