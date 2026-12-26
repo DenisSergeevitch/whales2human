@@ -92,6 +92,8 @@ All rows are without the days of two clocks and were chosen after the score. [Ev
 
 **Why did T-2023 not see it?** It dropped every whale that was called a mature male even once. That removed Pinchy, Rounder and Jocasta, females with 470 to 666 rows as adults and one or two as male, most likely slips of the pen. It counted only photo codes that begin with F, which leaves out most dives beside a calf. And it asked pair by pair, where we ask whale by whale. On the joint dives it did read, our way gives 58% of 305 (p .07) and its way 52% of 206. **Its own results stand** without the days of two clocks: Knife goes first in 29 of 33 joint dives 3 to 300 s apart, or in 26 of 30 if only pairs seen on two days count, as in T-2023's own forecast. Without her and without 2015 that forecast is right in 51% of 146 ([output](../../experiments/dive-lead/t2023-again.txt)).
 
+**Added 25 December 2026, how much is 62%?** [T-2837](../failed/lemur-next.md) put the same rule to red-fronted lemurs. For two females it is right in 61.3% of 305 joint departures (p .07), and in 58.5% once the departures next in line are kept out of the record. A lasting order is not shown there. So a share near 60% need not mean a leader. The comparison is blunt, and it changes nothing about the whales.
+
 ## A lead: the young go second
 
 We saw this after the score, so it is a lead and no result. We call a whale *young* if its rows as a calf are more than 2% of its rows as an adult, over all years. When one of them dived with a whale that is not, **the other whale went first in 64% of 159 joint dives** (55 to 73%, p .005). With gaps of 5 s and more it is 62% of 99 (p .07).
@@ -109,6 +111,7 @@ Age is not the whole story. Among whales not young by this rule the record still
 - **With no link at all** the first test says yes in 3% of tries and the second in 6.5% of 200, a little more than the 5% it should.
 - On 26 March 2011 one whale has two rows in the same second under two cluster numbers, which the plan did not settle. Read the other way it is 38 of 64 (47 to 72%), still undecided.
 - It is one island, usually one boat, and only whales that were photographed at both dives.
+- **It counts only pairs that left together both times.** In the same photographs 45% of 152 pairs that left side by side were not in one cluster at the next photograph ([T-2844](dive-mates.md), added 25 December 2026).
 
 ## Who checked it
 
@@ -125,6 +128,24 @@ All of it is by @siriusfreak, 24 December 2026, counted again by us ([program](.
 - Which reading each row uses, with the other reading beside it.
 - The family without an order, and the check by quality of the photographs.
 - Rules that stood only in the program. The main one: the plan leaves out rows without a whale number, but the program kept `UNID` and names like `XX005` as whales. Without them the first test is unchanged and the second gives 62.3% of 302 (56 to 68%, p .007). The [notes under the plan](../../experiments/dive-lead/plan.md#notes-added-after-the-score) list the others.
+
+## Can earlier dorsal photographs separate pair history from photo order?
+
+[#3039](https://github.com/DenisSergeevitch/whales2human/pull/3039) · @SeiOkami with OpenAI Codex · 25 December 2026 · [Frozen plan](../../experiments/recheck-dorsal-photo-order/plan.md) · [Coverage counts](../../experiments/recheck-dorsal-photo-order/output.json)
+
+**The annotations did not support the comparison.** We asked whether the first adult photographed by its dorsal fin would also be the first photographed by its flukes, against the pair's first-fluke order on earlier dates. The earlier dorsal order could carry information about which individual the camera tracks within that sighting.
+
+| Planned screen | Count |
+| --- | ---: |
+| Reconstructed corrected, numeric-ID joint dives on 210 dates | 605 |
+| Clusters with at least one qualifying dorsal photograph | 205 |
+| Clusters with two distinct adults photographed in order within 300 s and before either adult's fluke mark | 5 |
+| These five with a directional earlier-date pair history at the cutoff | 2 |
+| These five that match the reconstructed joint-dive cohort | 2 |
+| Matched joint dives with both fluke photographs in the forecast horizon | 1 |
+| Joint dives with both forecasts and an eligible outcome | 0 |
+
+Of the 205 dorsal clusters, 199 had no second distinct adult within the window and one had tied first dorsal images. Three of the five clusters with an eligible dorsal order lacked at least one eligible fluke photograph for the selected pair. The single joint dive within the forecast horizon lacked a directional history vote. The two rules therefore have no paired accuracy, disagreement or date-deletion estimate. An independent reconstruction with openpyxl and SQLite reproduced every aggregate from the raw XML replay. The previous order results are unchanged. The next observation needed is synchronized, individually identified coverage of both adults before and through the dive, with enough repeated pairs to estimate earlier-day order.
 
 ## Next test
 

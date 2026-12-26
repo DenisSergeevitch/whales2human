@@ -1,0 +1,43 @@
+T-2559 from the sound: posted numbers beside those from the tables of this folder
+
+THE TWO SCORES, second run
+ok  score fixed beforehand: plain; less strangers: posted +0.20 (0.08 to 0.35); +0.28 (0.14 to 0.41) | recalculated 0.2 0.08 0.35 0.28 0.14 0.41
+ok  definitions of the page: posted +0.29 (0.17 to 0.44); +0.23 (0.06 to 0.42) | recalculated 0.29 0.17 0.44 0.23 0.06 0.42
+ok  the table: posted +0.43 (0.27 to 0.58); +0.37 (0.18 to 0.54) | recalculated 0.43 0.27 0.58 0.37 0.18 0.54
+ok  never turned to the table: fixed score: posted +0.20, +0.28 | recalculated 0.2 0.28
+ok    definitions of the page: posted +0.27, +0.30 | recalculated 0.27 0.3
+
+WHAT THE PLAN ASKED FOR
+ok  recordings: scored pair, others of the table, outside it: posted 70, 30, 60 | recalculated 70 30 60
+ok  recorders: posted 8 | recalculated 8
+ok  whales of the table found: posted 236 of 336, 70%, chance 14% | recalculated 236 336 70.238 14
+ok  bearings within 3 degrees: posted 177 of 236, 75% | recalculated 177 236 75
+ok  distance: middle ratio, within 20%: posted 1.01, 211 of 236, 89% | recalculated 1.01 211 236 89.407
+ok  depth: middle difference, within 100 m: posted 26 m, 201 of 236, 85% | recalculated 26 201 236 85.169
+ok  vertical more than 15 degrees from the mast: recorders, from, to: posted 3 of 8, 18.5 to 20.5 | recalculated 3 8 18.456 20.455
+    sav505 1.5, sav509 1.9, sav510 7.6, sav679 6.7, wil379 19.5, wil504 18.5, wil511 20.5, wil532 12.1
+
+AFTERWARDS
+ok  whales at the three tilted recorders, all: posted 181 of 465 | recalculated 181 465
+ok    without them: posted +0.26 (0.08 to 0.52); +0.30 (0.14 to 0.52) | recalculated 0.26 0.08 0.52 0.3 0.14 0.52
+ok  one depth from the table, one from us: posted +0.40 (0.25 to 0.55) | recalculated 0.4 0.25 0.55
+ok  first run, fixed score: posted +0.20 (0.06 to 0.35); +0.28 (0.13 to 0.43) | recalculated 0.2 0.06 0.35 0.28 0.13 0.43
+ok    definitions of the page: posted +0.21 (0.07 to 0.39); +0.16 (-0.01 to 0.37) | recalculated 0.21 0.07 0.39 0.16 -0.01 0.37
+ok    first, looser matching: posted 304 of 336 | recalculated 304 336
+ok  our whales without a partner: posted 262 of 465, 56% | recalculated 262 465 56.344
+ok    with a whale of the table within 6 degrees: posted 152 | recalculated 152
+ok  echo sought 4.3 and 6.9 s late: whales: posted 141 and 144 | recalculated 141 144
+ok    in recordings, of those with a whale of ours: posted 19 of 68 | recalculated 19 68
+ok    for every 100 real ones: posted 30 and 31 | recalculated 30.323 30.968
+ok    at wil532, beside the real ones: posted 92 and 94, beside 159 | recalculated 92 94 159
+ok    without these recordings: posted +0.35 (0.14 to 0.55); +0.41 (0.24 to 0.57) | recalculated 0.35 0.14 0.55 0.41 0.24 0.57
+ok    scores of the table that are lower in the 19 recordings than in the others (posted in words): posted 2 | recalculated 2
+ok  Wilmington alone: posted +0.20; +0.14 (-0.05 to 0.36) | recalculated 0.2 0.14 -0.05 0.36
+ok  recordings outside the table with whales by our rules: posted 3 of 60 | recalculated 3 60
+ok    the three that were named: posted 3 | recalculated 3
+
+Posted, but not recalculated here
+--  the tracks themselves, the arrays and the whales with a late echo: clicks, echoes and depths need the sound (README, "From the sound")
+--  that the last score of the first run rose through wil379 and not sav679: a trial of a critic, its program is not here
+
+ALL AGREE: 29 of 29 posted lines come out of the committed tables, 2 are listed as not recalculated.

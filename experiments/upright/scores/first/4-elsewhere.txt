@@ -1,0 +1,21 @@
+603 whales on 132 days, 301 pairs in 69 recordings on 40 days
+  sav505: 21 whales, 4 pairs on 2 days
+  sav509: 191 whales, 125 pairs on 9 days
+  sav510: 9 whales, 1 pairs on 1 days
+  sav679: 62 whales, 9 pairs on 4 days
+  wil379: 84 whales, 18 pairs on 6 days
+  wil504: 99 whales, 60 pairs on 8 days
+  wil511: 22 whales, 7 pairs on 3 days
+  wil532: 115 whales, 77 pairs on 7 days
+two whales of one recording        +0.42 (+0.23 to +0.61), 301 pairs on 40 days
+less strangers at the same place   +0.30 (+0.05 to +0.55), 289 pairs on 38 days
+  -> HELD
+  sav: +0.43 (+0.13 to +0.73), 139 pairs on 16 days
+  wil: +0.41 (+0.16 to +0.63), 162 pairs on 24 days
+    sav509: +0.37 (+0.01 to +0.74), 125 pairs on 9 days
+    sav679: +0.68 (+0.07 to +0.93), 9 pairs on 4 days
+    wil379: +0.05 (-0.19 to +0.44), 18 pairs on 6 days
+    wil504: +0.66 (+0.43 to +0.90), 60 pairs on 8 days
+    wil511: +0.35 (+0.07 to +0.73), 7 pairs on 3 days
+    wil532: +0.30 (-0.17 to +0.70), 77 pairs on 7 days
+  nearer than 2 km: +0.54 (+0.33 to +0.71), 221 pairs on 31 days

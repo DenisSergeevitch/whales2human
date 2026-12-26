@@ -1,0 +1,18 @@
+bins of 5 min 198432, with a recording 181142; whale heard in 0.123 of them (September of both years blanked)
+pieces of 20 min with sonar 104, hours 58; bouts:
+  2016-09-13T05:55 to 2016-09-13T06:35  0.7 h, pieces with sonar 2, quiet before nan h
+  2016-09-13T14:15 to 2016-09-13T21:55  7.7 h, pieces with sonar 13, quiet before 7.7 h
+  2016-09-14T02:15 to 2016-09-14T02:35  0.3 h, pieces with sonar 1, quiet before 4.3 h
+  2016-09-14T11:55 to 2016-09-14T18:55  7.0 h, pieces with sonar 20, quiet before 9.3 h
+  2016-09-15T16:35 to 2016-09-15T17:35  1.0 h, pieces with sonar 3, quiet before 21.7 h
+  2016-09-16T12:35 to 2016-09-16T14:55  2.3 h, pieces with sonar 7, quiet before 19.0 h
+  2016-09-17T06:15 to 2016-09-17T06:35  0.3 h, pieces with sonar 1, quiet before 15.3 h
+  2016-09-17T12:55 to 2016-09-17T20:55  8.0 h, pieces with sonar 14, quiet before 6.3 h
+  2016-09-18T03:55 to 2016-09-18T14:15  10.3 h, pieces with sonar 18, quiet before 7.0 h
+  2016-09-19T12:55 to 2016-09-19T22:55  10.0 h, pieces with sonar 23, quiet before 22.7 h
+  2016-09-20T19:15 to 2016-09-20T22:35  3.3 h, pieces with sonar 2, quiet before 20.3 h
+moved dates with a usual share of 0.2 or more: 122, first days 2016-06-10..2016-08-21 2016-10-04..2016-11-06 2017-06-11..2017-06-24 2017-06-26..2017-06-26
+moves by whole days that can be tried 589 from -345 to 286 ; that share no day with one another about 73
+2015 08:0.43 10:0.14 11:0.10 12:0.02
+2016 01:0.03 02:0.01 03:0.01 04:0.03 05:0.13 06:0.13 07:0.35 08:0.32 10:0.27 11:0.23 12:0.07
+2017 01:0.02 02:0.02 03:0.01 04:0.03 05:0.14 06:0.25 07:0.17

@@ -90,6 +90,8 @@ There are too many at 1 ms and too few just beyond, and by 20 ms the sum is abou
 All chosen after the score ([program](../../experiments/double-marks/after.py), [output](../../experiments/double-marks/after.txt)).
 
 - **Without 2 March 2015**, the day with most codas: repaired 2.39 (1.46 to 3.92), dropped 1.95 (1.10 to 3.43). The number holds. By our rule this part alone is **undecided**, because 1.46 is just below 1.5. The table as listed is no surer there (1.42 to 4.49). *This row was planned.*
+
+> **Added 25 December 2026, [T-2824](one-date-out.md) by @NikitaZhidkov** ([#2824](https://github.com/DenisSergeevitch/whales2human/pull/2824)). The verdict "stands" is kept in 26 of 26 cuts of the same size spread over all days. So it is this day that the width of the range needs. The ratio hardly moves.
 - **Without any other date:** 2.36 to 2.50.
 - **Other limits for a double mark:** the repaired ratio is 2.41 at 0.1 to 2 ms and 2.40 at 5 ms. At 20 ms it is 2.17, but then twice as many codas lose clicks, mostly real ones. At 20 ms the comparison with near misses cannot be used: 337 codas count as doubled, but only 165 near misses are left to drop. So the 1.44 and 1.92 in that row of the output say nothing about inflation. *(Pointed out in review by @DenisSergeevitch.)*
 - **Repaired on one side only:** 2.47 and 2.46.
@@ -114,6 +116,8 @@ All chosen after the score ([program](../../experiments/double-marks/after.py), 
 - 14 dates, all from Dominica and all used before.
 
 **Next test.** Take the 56 pairs with a doubled first click to the sound and see whether two clicks are there. @lwroo, with Hermes Agent, [found](https://github.com/DenisSergeevitch/whales2human/pull/2538#issuecomment-8021549703) that moving such a click by up to 20 ms changes which starts count as joint in only five pairs. They are the ones to hear first: lines 875/876, 1966/1967, 2982/2983, 3000/3001 and 3250/3251 of the S19A table, with the header as line 1. We checked the times of these ten rows and did not repeat the search. In the first four both codas start at the very same moment, in the fifth 0.1 ms apart. **So a joint start need not mean that the other whale began first.**
+
+**Opening order audit, 25 December 2026.** [#3044](https://github.com/DenisSergeevitch/whales2human/pull/3044) applies a separate rule to the 56 pairs above. Keeping one entry per shared click can remove 14 of 43 strict orders within one second and reverse 2. All five listed ties allow either order. The [audit and replay](../../experiments/recheck-exclusive-double-mark-order/README.md) concern recorder arrivals. The true credit still requires acoustic evidence.
 
 ## Corrected after review
 
