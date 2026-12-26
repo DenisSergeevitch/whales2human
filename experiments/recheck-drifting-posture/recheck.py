@@ -276,9 +276,13 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--dives", default=None, help="per-dive csv")
     ap.add_argument("--plants", type=int, default=10)
+    ap.add_argument("--off-end", action="store_true",
+                    help="POST HOC (after review, open #2572): off time = the later of off_whale_s and the end repair of tools/s06.py")
     a = ap.parse_args()
     deploy = {row["tag"]: (float(row["on_whale_s"]), float(row["off_whale_s"]))
               for row in csv.DictReader(open(ROOT / "experiments/behaviour-labels/deployments.csv"))}
+    if a.off_end:
+        deploy = {t: (on, max(off, float(s06.END.get(t, off)))) for t, (on, off) in deploy.items()}
     files = sorted(Path(a.data).glob("sw*prh*.mat"))
     lines = []
     def say(s=""):
