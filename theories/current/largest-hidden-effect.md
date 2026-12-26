@@ -11,7 +11,7 @@
 
 **What to believe now.**
 1. Off Dominica a whale at the surface hardly ever begins a dive in the two minutes after another whale's coda (once in 135 minutes), so a coda is not a common signal to dive now.
-2. That holds for whales that are themselves in the conversation. For a listener that had been silent, and for coming up from depth, these recordings are too few to exclude even a strong answer.
+2. The 0.72 limit pools times when the wearer had called with times when it had not. [Matching recent own calls](../../experiments/departure-own-history/) gives an upper limit of 4.75. For coming up from depth the recordings are also too few to exclude a strong answer.
 3. Whales turn and work harder around codas, but in the seconds just before a coda no less than in those just after it, so this looks like a lively mood and not like an answer.
 
 **What was known and what is new.** That whales hardly dive after a coda was already found in these recordings, by [T-1577](next-move.md) (1 of 61 departures came within a minute of a coda) and [T-1606](../failed/silence-before-leaving.md). [T-128](../failed/voice-quorum.md) saw no dive after two or more callers either, but only 0.7 were expected. New is the upper limit for each act, tried on planted answers first.
@@ -83,6 +83,8 @@ By the letter of the plan a rise is shown: both lower ends are above 1. **It doe
 On false times this interval holds the truth in 94 to 99% of tries. It speaks against a doubling just after the first coda, but we chose it after seeing the result.
 
 ## "Goes down": why the low number is not a reaction either
+
+**25 December 2026 · [Follow-up by @Waland2](../../experiments/departure-own-history/) · [#3087](https://github.com/DenisSergeevitch/whales2human/pull/3087).** The day result reproduces. Comparing within the same recent wearer calling history leaves 32 of 48 departures with comparison time, one after another whale's coda against 1.78 expected. The upper rate ratio rises to 4.75. Among wearers with a recent call, only one group has any departure and both kinds of time. It gives no finite upper limit. Moving the wearer's history back by two minutes gives 1.27 across both histories. Call order within the exchange matters to the interpretation.
 
 - **Whales in a conversation stay up, whoever calls.** Most of these moments come while the listener itself is calling. After its own coda, with no other whale calling, it also did not go down (0 seen, 0.9 expected).
 - **For a silent listener we cannot tell.** If it had not called for two minutes, 0 dives were seen and 0.9 expected in 37 minutes. The limit is then **4.7 times** the like moments of the day. If we also ask that it does not call in the next two minutes, it is 9.6.

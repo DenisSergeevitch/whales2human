@@ -12,7 +12,7 @@
 
 | The other whale … | Does the listener … | Best answer so far | Page |
 | --- | --- | --- | --- |
-| **makes a coda** | leave the surface? | **Open.** Whales rarely left within a minute of a coda (planned, p = .023, own codas included). For other whales' codas alone, with the listener silent, it is not shown (p = .15 to .27). A later count gave 0 of 18 rests against 4.4, but the quiet begins minutes earlier. Among alike moments little is left to explain. Two repeats did not pass: one had too few codas, one, on the whales' own codas only, gave p = .08. In T-1577, 457 ticks already under water depend on how the dive ends. Issuing from prior observations gives no stable gain for deep departures | [T-2863](dive-risk.md), [T-1577](next-move.md), [T-1606](../failed/silence-before-leaving.md), [T-1593](../failed/next-move-again.md), [T-2139](../failed/coda-then-stays.md) |
+| **makes a coda** | leave the surface? | **Open.** Whales rarely left within a minute of a coda (planned, p = .023, own codas included). For other whales' codas alone, with the listener silent, it is not shown (p = .15 to .27). A later count gave 0 of 18 rests against 4.4, but the quiet begins minutes earlier. Among alike moments little is left to explain. Two repeats did not pass: one had too few codas, one, on the whales' own codas only, gave p = .08. In T-1577, 457 ticks already under water depend on how the dive ends. Issuing from prior observations gives no stable gain for deep departures. In T-2642 the upper rate ratio for departure within two minutes rises from 0.72 to 4.75 when recent wearer calling is matched | [T-2642 audit](../../experiments/departure-own-history/), [T-2863](dive-risk.md), [T-1577](next-move.md), [T-1606](../failed/silence-before-leaving.md), [T-1593](../failed/next-move-again.md), [T-2139](../failed/coda-then-stays.md) |
 | | turn less? | **Open.** Slightly less 2 to 4 s after a call, but a similar dip comes before it, and a test inside single exchanges failed. With a sensor fault repaired one of the two passes became inconclusive | [stillness](stillness.md), [T-551](../failed/turn-timing.md) |
 | | move suddenly? | No sign. 0.348 after, 0.361 before, 391 codas. A startle after 30 in 100 would have been found | [T-286](../failed/sudden-move.md), [T-2374](nod-control.md) |
 | | swim harder? | No rise seen, 154 calls. After a silence undecided | [new tags](../failed/other-voice-strokes.md), [T-1493](woken.md) |
@@ -35,7 +35,10 @@
 
 Most near companions hunt in the same minutes (+.39, [T-1351](hunt-together.md)) and often begin together. In 14 of 38 such starts the second whale had left the surface before either of the two clicked ([T-1362](first-click-cue.md)). Whales of one place and hour share [course, depth and pace](../../discoveries/shared-hour.md). So the others of an hour foretell a little of what one whale does, and no page shows that sound is the reason.
 
+On the reused T-2911 click records, the retrospective hunt-start flag gave 16 hits against 9.96 expected on 69 long-stay comparisons. Six hits remained, against 5.53 expected, when the recorded bout had to reach click 302 before the focal whale's next listed hunt click. Six of ten lost hits were within 3.5 seconds of the focal whale's first click, at which the focal whale was already about 210–410 m deep. Excluding the last minute in T-2911 left 9 hits against 8.4 expected. These timings give little support for advance warning of surface departure. [T-3103 availability audit](../failed/long-stay-cue-availability.md)
+
 **Follow-up across recordings, 25 December.** [T-2310](../../discoveries/own-pace.md) compared earlier histories for tracks heard again. Starting with two tracks instead, [T-2930](../failed/forward-pace.md) could check the next pace in only 165 of 386 cases. Giving the other track a fifth of the forecast lost per check and gained per date. Neither interval excludes zero.
+
 
 ## How much a "no" is worth
 

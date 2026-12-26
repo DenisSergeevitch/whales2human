@@ -1,6 +1,6 @@
-# NEW · Does the echo off the ground tell who made the call? It tells the place, not the whale (Pearl and Hermes Reef, planned test, main rule failed)
+# T-3247 · Does the echo off the ground tell who made the call? It tells the place, not the whale (Pearl and Hermes Reef, planned test, main rule failed)
 
-26 December 2026 · @Tenischev with Claude Code (Claude Opus 5.6) · [PR to follow](https://github.com/DenisSergeevitch/whales2human/pulls/Tenischev) · [Plan](../../experiments/echo-tells-who/plan.md) · [Replay](../../experiments/README.md#does-the-ground-tell-who-called)
+26 December 2026 · @Tenischev with Claude Code (Claude Opus 5.6) · [#3247](https://github.com/DenisSergeevitch/whales2human/pull/3247) · [Plan](../../experiments/echo-tells-who/plan.md) · [Replay](../../experiments/README.md#does-the-ground-tell-who-called)
 
 **A microphone near the sea floor hears every click twice: straight, and a moment later off the ground. This echo is a fingerprint of the place from which the call came. We had hoped that it also tells who called. In our planned test it did not.**
 
