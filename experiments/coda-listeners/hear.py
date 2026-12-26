@@ -6,6 +6,7 @@
 Each file has what whale-minutes/listen.py keeps: every click with the delays between the hydrophones, the background, and the pulses of each hunting whale."""
 
 import bisect
+import contextlib
 import csv
 import datetime
 import gzip
@@ -14,6 +15,7 @@ import multiprocessing
 import os
 import pathlib
 import sys
+import tempfile
 
 for k in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "VECLIB_MAXIMUM_THREADS"):
     os.environ.setdefault(k, "1")
@@ -71,9 +73,11 @@ def one(job):
                 y = np.stack([signal.sosfiltfilt(length.SOS, h).astype("f4") for h in x]) if y is None else y
                 c = length.cepstra(y, clicks)
                 keep |= {f"clicks{i}": clicks.astype("f4"), f"pulses{i}": np.stack([c[0::2].mean(0), c[1::2].mean(0)]).astype("f2")}
-        part = target.with_suffix(".part.npz")
-        np.savez_compressed(part, **keep)
-        os.replace(part, target)
+        with tempfile.TemporaryDirectory(dir=target.parent) as own:  # two runs beside each other cannot write into one file
+            part = pathlib.Path(own) / target.name
+            np.savez_compressed(part, **keep)
+            with contextlib.suppress(FileExistsError):  # a result that is there stays
+                os.link(part, target)
         return ""
     except Exception as e:  # written down and tried again at the next start
         return f"{recorder} {name} {e!r}"
