@@ -66,7 +66,7 @@ Of 318 pages picked by topic and title and read in full, 303 ask the question at
 - **The whale's own last move forecasts as well.** Beat that first.
 - **A cue that works before it exists.** In 90 dives a companion's *next* hunt told more than the one just heard ([T-1369](../failed/companion-depth.md)). Try the event after the decision too.
 - **Strangers pass as partners** when their first hunts begin together, in 52% of made-up studies by one usual way of counting chance ([T-1930](strangers.md)).
-- **Clocks and lists.** Seconds of clock error turn signs. One click may be listed for both whales. A call that is not listed is not silence.
+- **Clocks and lists.** Seconds of clock error turn signs. One click may be listed for both whales. A call that is not listed is not silence. Even the published role and link decisions can use later marks. In the [T-2913 deadline audit](../failed/paired-spacing-prefix.md), five of 600 decisions changed when only completed marks were available at issue.
 - **One date carries the result.** Leave out the largest date and the strongest whale together.
 
 ## What would settle it
