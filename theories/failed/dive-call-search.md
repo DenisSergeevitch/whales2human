@@ -115,6 +115,22 @@ The pitch rule refuses 12 of the 50. The answers rank a dolphin call over a sper
 
 **A warning.** The quietest two seconds also tell the four sperm whale recordings at Madeira from the rest (AUC 0.99). Faint clicks may do that, or the network may partly know the setting.
 
+## The looser cut fails on new sound
+
+The cut of −2 was then fixed and read once on [364 clips of 8 s from California](../../SOURCES.md#sdclde15-dclde-2015-california-harps), which this network had never heard ([plan and result](../../experiments/dive-call-search/plan-segmenter-california.md)). Labels are for whole clips.
+
+| Clips | Clips | Refused | Needed |
+| --- | ---: | ---: | ---: |
+| Dolphins | 117 | 106 (91%, 84 to 96) | at least 80% |
+| Sperm whales | 152 | **74 (49%, 37 to 60)** | **at most 10%** |
+| None listed | 68 | 63 | shown only |
+
+**It throws away half the sperm whales.** In 51 of the 74 the network heard neither animal, and in 38 no sound stands out. The cut takes "not sure" for "dolphin". Seen afterwards: a cut that keeps 90% of these whales refuses 53% of the dolphins, so no single cut would pass.
+
+**The control is also over its limit.** The background of each clip, laid under the same foreign clips, still ranks dolphin clips over sperm whale clips at AUC 0.69 inside places (limit 0.60). So part of the 0.88 for the clips themselves may be the setting, or very faint clicks. The pitch rule has 0.70.
+
+The call detector finds one call in all these clips, so the test says nothing about false calls.
+
 ## What survives
 
 - **Do not pool sources.** One row for Dominica hid an excess in one source, and one draw of decoys hid how much the counts move: 195 to 322 for the tags of May 2018.
@@ -122,7 +138,7 @@ The pitch rule refuses 12 of the 50. The answers rank a dolphin call over a sper
 - **A lead, not tested.** In the short 2005 clips the setting found 1 of 21 at 7 false per 100 h, though the clicks are loud. In the one we looked at, every click is doubled and more clicks follow at once.
 - **A trap.** 16 of 73 marked calls in the first half were the very calls that the patterns came from, once as tag tables and once as public sound clips. The same setting wins without them.
 - **Repeated sound.** 345 of the Gulf files (28.7 h) come from the part of S9 that holds [sound of S7 from 2018](../../SOURCES.md#srhgom-gulf-rockhopper-recordings). Their names say 2020, and 67 of them were also scanned under their true name. We noticed after the scan. Without them the Gulf gives 835 against 417.
-- **Next.** Fix the looser cut and test it once on DCLDE 2015 clips from California, which hold both animals on the same recorders. Then judge calls at sea again, on recordings not used here.
+- **Next.** No third cut. Teach a version that may say "not sure" with the detector's own false calls and more recorders, and test it on sound not used here. Only then judge calls at sea again, on recordings not used here.
 
 No listener was tested.
 

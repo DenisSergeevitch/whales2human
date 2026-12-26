@@ -55,3 +55,14 @@ print("two answers, sperm whale and dolphin: calls refused as dolphin")
 G = rows("segmenter-calls.csv"); w = lambda r: r["kind"] == "sperm whale"; a = lambda r: float(r["dolphin"]) - float(r["sperm_whale"])
 for nm, f in (("Dominica, sperm whale", lambda r: r["place"] == "Dominica"), ("Madeira, sperm whale", lambda r: r["place"] == "Madeira" and w(r)), ("Madeira, dolphins", lambda r: not w(r))):
     q = [r for r in G if f(r)]; print(f"  {nm:22s} {len(q):3d} calls: network {sum(a(r) > 2.417606 for r in q)}, pitch rule {sum(float(r['share_above_14khz']) > .497489 for r in q)}, looser cut -2 (chosen afterwards) {sum(a(r) > -2 for r in q)}")
+print("looser cut -2 on California clips, read once")
+K = rows("segmenter-california.csv"); P = lambda k: [r for r in K if r["kind"] == k]
+def auc(x, y): return sum((u > v) + .5 * (u == v) for u in x for v in y) / len(x) / len(y)
+for k in ("dolphin", "sperm whale", "none", "beaked whale"): print(f"  {k:12s} {len(P(k)):3d} clips: refused {sum(a(r) > -2 for r in P(k))}, pitch rule {sum(float(r['share_above_14khz']) > .497489 for r in P(k))}")
+for nm, f in (("network", a), ("pitch rule", lambda r: float(r["share_above_14khz"])), ("swap control", lambda r: float(r["swap"])), ("quietest 2 s", lambda r: float(r["quiet_2s"]))):
+    v = []
+    for p in sorted({r["place"] for r in K}):
+        x, y = ([f(r) for r in P(k) if r["place"] == p] for k in ("dolphin", "sperm whale"))
+        if x and y: v.append(auc(x, y))
+    print(f"  {nm}: AUC inside {len(v)} places {sum(v) / len(v):.2f}")
+q = [r for r in P("sperm whale") if a(r) > -2]; print(f"  refused sperm whale clips: {len(q)}, neither answer over 0 in {sum(float(r['dolphin']) <= 0 and float(r['sperm_whale']) <= 0 for r in q)}, no sound stands out in {sum(r['sound_stands_out'] == '0' for r in q)}")
