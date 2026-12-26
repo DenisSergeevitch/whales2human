@@ -67,14 +67,15 @@ class Forecast(NamedTuple):
     step: F
 
 
-def fit(trials, omit=None):
+def fit(trials, omit=None, *, flags=None):
     cases = [x for x in trials if x.lag > 1 and x.rec[2:6] != omit]
     out = []
     for x in cases:
         peers = [y for y in cases if y.rec[2:6] != x.rec[2:6] and y.cell == x.cell]
         p = F(1 + sum(y.lag <= 3 for y in peers), 2 + len(peers))
         lo, hi = max(0, p - F(1, 10)), min(1, p + F(1, 10))
-        fast, early = x.span < Decimal(".5"), x.lag <= 3
+        fast = x.span < Decimal(".5") if flags is None else flags[x.rows[1]]
+        early = x.lag <= 3
         loss = (p - early) ** 2
         gain = loss - ((hi if fast else lo) - early) ** 2
         out.append(Forecast(x.rec, x.cell, x.rows[1], fast, early, loss, gain, 2 * (hi - lo)))
@@ -153,11 +154,58 @@ def cut_check(files, cases, real_tail):
           "of 999, ties:", tails.count(real_tail), "range:", min(tails), max(tails))
 
 
+def prior_check(path, groups, trials, cases, labels):
+    """Post hoc restrictions and substitution in after.md. Same forecasts throughout."""
+    calls = {c.row: c for rows in groups.values() for c in rows}
+    with path.open(newline="") as f:
+        roles = {i: r["Whale"] for i, r in enumerate(csv.DictReader(f), 2)}
+    witness = {}
+    short = ties = 0
+    for t in trials:
+        if t.lag <= 1:
+            continue
+        b, a, _ = t.rows
+        gap = calls[a].start - calls[b].start
+        enough = len(calls[b].gaps) >= 4
+        span = sum(calls[b].gaps[:4])
+        witness[a] = enough and span < gap
+        short += not enough
+        ties += enough and span == gap
+    print("B under five marks, B5 tied with A, B5 before A:", short, ties, sum(witness.values()))
+    seven = {1905, 1907, 1910, 1916, 1918, 1920, 1922}
+    fixed = labels | {j: ("fixed", j) for j in seven}
+    for name, keys in [("fix-seven", fixed), ("B5", witness), ("role", roles),
+                       ("both", {j: (roles[j], v) for j, v in witness.items()})]:
+        extra = {j: (labels.get(j), keys[j]) for j in witness} if name != "fix-seven" else fixed
+        report(name, cases, extra)
+        report(name + "-rotate", cases, extra, rotate=True)
+
+    alt = {x.row: x for x in fit(trials, flags=witness)}
+    print("scope n agree A-errors B-errors A-loss B-loss (equal dates)")
+    def compare(name, rows):
+        days = sorted({x.rec[2:6] for x in rows})
+        def loss(sample):
+            return mean(mean(x.loss - x.gain for x in sample if x.rec[2:6] == d) for d in days)
+        other = [alt[x.row] for x in rows]
+        print(name, len(rows), sum(x.fast == y.fast for x, y in zip(rows, other)),
+              sum(x.fast != x.early for x in rows), sum(y.fast != y.early for y in other),
+              f"{float(loss(rows)):.7f}", f"{float(loss(other)):.7f}")
+    compare("all", cases)
+    for day in dict.fromkeys(x.rec[2:6] for x in cases):
+        compare(day, [x for x in cases if x.rec[2:6] == day])
+    selected = [x for x in cases if x.row in seven]
+    compare("seven", selected)
+    print("A row, fast, B5 before A, early")
+    for x in selected:
+        print(x.row, x.fast, witness[x.row], x.early)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("s01", type=Path)
     parser.add_argument("s19a", type=Path)
     parser.add_argument("--rows", action="store_true", help="show each triple and its losses")
+    parser.add_argument("--prior", action="store_true", help="post hoc check in after.md")
     args = parser.parse_args()
     if sha256(PARENT.read_bytes()).hexdigest() != PARENT_SHA:
         raise SystemExit("Unexpected target_clock.py version")
@@ -177,6 +225,9 @@ def main():
             print(t.rec, t.rows, labels.get(a), t.cell, t.span < Decimal(".5"),
                   (x.early, float(x.loss), float(x.loss - x.gain)) if x else "already started")
     print("scope n early movable informative history updated gain mean_shuffle tail (decimal) min_tail")
+    if args.prior:
+        prior_check(args.s01, groups, trials, cases, labels)
+        return
     report("REC", cases, {}, detail=True)
     tail = report("Bout", cases, labels, detail=True)
     print("distant scored A rows:", sorted(distant.intersection(x.row for x in cases)))
