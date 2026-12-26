@@ -58478,14 +58478,16 @@ Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT da
 
 **One line changed after the score.** A loop over a set ran in another order each time, so `score.txt` cannot be repeated to the last digit. The program now sorts it and gives `score_again.txt`, which differs by at most 0.003 in some ranges and one mean. `worlds.txt` was made before that change and was not run again.
 
-## Hear · held re-check on a 2019–2020 survey
+## Hear · held re-check on 2019–2020 Caribbean rows
 
-[Result](hear-new-survey/README.md) · [Plan](hear-new-survey/plan.md) (committed before any template met a test coda). Templates frozen on 2005–2012 [S01](../SOURCES.md#s01-dominica-dialogues) catalogue codas are applied to the unlabelled 2019–2020 [S28V](../SOURCES.md#s28v-caribbean-repertoires) codas. Set `D` to the data folder.
+[Result](hear-new-survey/README.md) · [Plan](hear-new-survey/plan.md) (committed before its templates met a test coda). Templates frozen on 2005–2012 [S01](../SOURCES.md#s01-dominica-dialogues) catalogue codas are applied to the unlabelled 2019–2020 [S28V](../SOURCES.md#s28v-caribbean-repertoires) codas. [T-1386](#coda-1386) had already put the same rows through a similar gate. Set `D` to the data folder.
 
 ```sh
 python3 -I experiments/hear_new_survey.py --dominica $D/S01/DominicaCodas.csv --s28v $D/S28V/rsos211737_si_002.xlsx --out experiments/hear-new-survey/result.txt
 python3 -I experiments/hear_new_survey_check.py --dominica $D/S01/DominicaCodas.csv --s28v $D/S28V/rsos211737_si_002.xlsx --out experiments/hear-new-survey/check.txt
 python3 -I experiments/hear_new_survey_posthoc.py --dominica $D/S01/DominicaCodas.csv --s28v $D/S28V/rsos211737_si_002.xlsx --out experiments/hear-new-survey/posthoc.txt
+python3 -I experiments/hear_new_survey_posthoc2.py --dominica $D/S01/DominicaCodas.csv --s28v $D/S28V/rsos211737_si_002.xlsx --out experiments/hear-new-survey/posthoc2.txt
+python3 -I experiments/hear_new_survey_posthoc3.py --dominica $D/S01/DominicaCodas.csv --s28v $D/S28V/rsos211737_si_002.xlsx --out experiments/hear-new-survey/posthoc3.txt
 ```
 
-Expect coverage 0.7588 (0.6998–0.8131) on 6,181 codas and 57 dates, random rhythm 0.0218 and `VERDICT BROKEN`; the recount prints `P1 False P2 True P3 True -> BROKEN`; the post hoc reference is 0.8799 for S01 rows of 2014–2016. Post hoc after review, `python3 -I experiments/hear_new_survey_posthoc2.py` with the same three options and `--out experiments/hear-new-survey/posthoc2.txt` prints the same-table control 0.8947 against 0.7702 and 0.7874 without unit 16. The 2019–2020 S28V rows are now used for coda-type coverage.
+Expect coverage 0.7588 (0.6998–0.8131) on 6,181 codas and 57 dates, random rhythm 0.0218 and `VERDICT BROKEN`; the recount prints `P1 False P2 True P3 True -> BROKEN`. The three post hoc outputs do not change the verdict. The last one runs `coda_1386.py` unchanged and prints `T-1386 gate: 4441 inside`, the split by file name (0.7604 and 0.7586), the 2018 rows (0.8012) and other radii.

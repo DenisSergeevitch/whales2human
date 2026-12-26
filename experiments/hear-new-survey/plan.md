@@ -142,3 +142,22 @@ python3 -I experiments/hear_new_survey.py --dominica <S01>/DominicaCodas.csv \
   --s28v <S28V>/rsos211737_si_002.xlsx --out experiments/hear-new-survey/result.txt
 python3 -I experiments/hear_new_survey_check.py ...   # separately written recount
 ```
+
+## Note added after the results, 26 December 2026
+
+The text above is unchanged since `dcc2f5a78`. A review found two statements in
+it that do not hold. The rules and the verdict do not depend on them.
+
+- **"None fitted or applied a type template … but not on this outcome."** Merged
+  [T-1386](../../theories/failed/coda-1386.md) (#1386, 22 December) had put the
+  same 2019–2020 rows, 5–10 clicks, through a 95th-percentile gate around shapes
+  frozen on S01 2005–2012: 4,441 of 5,485 inside, 81%. The search before this
+  plan missed it. The rows were already used for nearly this outcome.
+- **"not DSWP", "a different survey team", "an independent survey".** 747 of the
+  6,181 codas, on 11 dates, are in files named `DSWP19_…`. The qualification
+  announced under "Break" (held on one programme's tags, not on an independent
+  survey) is therefore not drawn. See the
+  [result page](README.md#whose-recordings-are-these).
+
+Also, "years 13–15 later" should read 7–15 (from 2012 or 2005 to 2019–2020), and
+"different recording gear" was not checked.
