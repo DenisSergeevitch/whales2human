@@ -3018,6 +3018,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-25 | @GusevV1987 · [#2918](https://github.com/DenisSergeevitch/whales2human/pull/2918) | [T-2918 West of Svalbard, sperm whales are not heard more in the noon half of the day](theories/failed/svalbard-clock.md) | New source [S2918S](#s2918s-svalbard-hours-with-sperm-whales), Pöyhönen et al. 2023: for each hour in the table at Eastern Fram Strait, Atwain and Isfjorden, whether sperm whales were heard, SHA-256 `b35de706…`. Published here: counts, and for each day at Eastern Fram Strait the hours in the table and the hours heard in two halves of the day. The table is not copied. The paper of [S2107A](#s2107a-svalbard-click-examples) by the same authors for its method, positions and claim, its five sounds not used. The hourly Alaska rows of [S2672G](#s2672g-gulf-of-alaska-recorders), which @NikitaZhidkov prepared, only to make made-up tables. |
 | 2026-12-25 | @khakhulin · [#2930](https://github.com/DenisSergeevitch/whales2human/pull/2930) | [T-2930](theories/failed/forward-pace.md) | Reuse [S-AEON](#s-aeon-aeon-recordings) by UNH and JASCO via NOAA NCEI, found by @yesetsissenov. Four pace tables and nine pulse peak tables derived by @abarsegov ([#2022](https://github.com/DenisSergeevitch/whales2human/pull/2022), [#2310](https://github.com/DenisSergeevitch/whales2human/pull/2310)), also used by @Shalimov04 ([#2444](https://github.com/DenisSergeevitch/whales2human/pull/2444)). [13 hashes](experiments/forward-pace/tables.sha256). Recount earlier regressions and test forward pace forecasts, missing follow-up and alternative links on the same Gulf of Maine deployments. No audio read or new recordings. |
 | 2026-12-25 | @sergey-nechaev · [#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964) | [T-2964 Are the marks of feeding complete?](experiments/buzz-marks/README.md) | Compare `BUZZ_pres`, `datetime`, `depth_first` and `fitBool_baseline` of [S160W](#s160w-norway-2019-paired-tags) with the depth lines, clocks and buzz circles of [S300F](#s300f-norwegian-depth-plots), Appendix B. Compare `nBUZZ` of [S148M](#s148m-norwegian-minute-records) with the same plots for 2016 and 2017 and with the marks of [S101B](#s101b-buzz-tables) for 2005 to 2017. Compare the click lists of [S429C](#s429c-click-times-of-tagged-sperm-whales) with one another, with the marks of S101B and [S243C](#s243c-individual-buzz-clicks) and with those plots. Run published programs again, each with the inputs its page names. We publish counts, shares and the start and end of dives. No external data redistributed. |
+| 2026-12-26 | @Waland2 · [#3375](https://github.com/DenisSergeevitch/whales2human/pull/3375) | [T-3375 · Which minutes have a listed buzz?](theories/current/buzz-key.md) | [S160W](#s160w-norway-2019-paired-tags), [S2648R](#s2648r-norwegian-sound-intervals), [S300F](#s300f-norwegian-depth-plots), [S148M](#s148m-norwegian-minute-records). Reuse [T-2964](experiments/buzz-marks/README.md) chart assignments, [T-2648](experiments/click-imprint/intervals.md) event layout and [T-1286](experiments/buzz-side/score.py) paired windows. Compare released starts and two native count fields to the same 2019 tags. [Row keys](experiments/buzz-key/README.md) and counts only. |
 | 2026-12-24 | @stghoul · [#2976](https://github.com/DenisSergeevitch/whales2human/pull/2976) (first opened as [#2723](https://github.com/DenisSergeevitch/whales2human/pull/2723)) | [T-93] Record-date correction of the #2127 review history | No new data or external material: the correction cites the public GitHub timeline of the already-merged [#2127](https://github.com/DenisSergeevitch/whales2human/pull/2127) (recount event 2026-12-23T15:38:06Z). No source rows redistributed. |
 | 2026-12-25 | @alitsvin · [#2993](https://github.com/DenisSergeevitch/whales2human/pull/2993) | [T-2540](theories/failed/id-audioabsent.md) | Reuse Sharma et al. and the Dominica Sperm Whale Project [S01](#s01-dominica-dialogues) timing and Paradise et al. / DSWP [S07](#s07-wham-clips) recordings for [five alignments](experiments/id-finepolicy.md) on 231 clips. Replay tied choices jointly and audit disjoint support by query. Compare calibrated profiles with six-band spectra on 405 marks from 81 clips and the same windows 30 ms earlier. Only derived decisions, timing choices and checks supplied. |
 | 2026-12-25 | @alitsvin · [#3023](https://github.com/DenisSergeevitch/whales2human/pull/3023) | [T-2535](theories/failed/id-audiochannel.md) | Reuse Sharma et al. [S01](#s01-dominica-dialogues) catalogue linkage, Paradise et al. [S07](#s07-wham-clips) stereo audio and Assayag et al. [S19A](#s19a-retagged-deployment) timing from the Dominica Sperm Whale Project. [Match alternate clicks](experiments/id-bandstereo.md) in 98 sw061b clips. Screen 218 linked crops for overlap and verify common audio by sample displacement. Check [S62R](#s62r-remote-codas) CETI22-027 tracks and worksheet marks from Project CETI, DSWP and the University of Haifa annotation team against the paired-opening manifest. Audit [S04](#s04-may-recordings) paired excerpts 15/19 and 16/21 from Gubnitsky et al., DSWP, CETI and Haifa for time-matched alternatives. Check S01 and S19A click selections, doubled S07 peaks and [S58B](#s58b-spectral-labels) cue coverage from Beguš et al. Test synthetic sums and copies of 14 S07 clicks from clips 1360 and 1381 and test the same gate on 45 other disjoint S07 pairs under local, fixed and equal-size calibration. Rotate the calibration pair and count distinct clicks. Compare S01 and S19A times and scan 219 S07 crops for duplicate pulse windows. Derived comparisons and timing checks only. |
@@ -5053,6 +5054,12 @@ takes these dives out of the baseline. Give a result with both. `state`, `NF_pro
 used the marks, and have no repair. [How we know, and which results change](experiments/buzz-marks/README.md)
 (@sergey-nechaev, [#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964), 2026-12-25; the gap was [counted again](https://github.com/DenisSergeevitch/whales2human/pull/2964#issuecomment-8066769278) by @solucas1). Not confirmed by the authors.
 
+**[T-3375](theories/current/buzz-key.md)** compared these minutes with
+[S2648R](#s2648r-norwegian-sound-intervals) on the same recordings.
+All 257 repairs match the listed starts. Among the 1,371 minutes above,
+two more zeros on sw19_243a have starts. The native count fields
+differ there. Keep both readings. [Row keys](experiments/buzz-key/README.md) for the comparison.
+
 - [Supplementary_data.Rdata](https://github.com/PaulWens/sperm-whale-RL-v-Distance/blob/0a36e4c7cccc514bf19796b3ae5f087bda9d4904/Supplementary_data.Rdata)
   SHA-256 `aba021b76f73f759ac98bc435e85faaca4320812a3526502917365b6cbdbd7b8`.
   Reuse [#160](https://github.com/DenisSergeevitch/whales2human/pull/160)
@@ -6456,6 +6463,23 @@ and indsummary Start_UTC as a check. Compare regular-click intervals with
 [S429C](#s429c-click-times-of-tagged-sperm-whales) times. Same 29–30 August
 2019 encounter as [S160W](#s160w-norway-2019-paired-tags),
 [S164F](#s164f-double-deployments) and [S300F](#s300f-norwegian-depth-plots).
+
+[T-3375](theories/current/buzz-key.md) extends this to the 2019 BUZZ
+events across all available deployments and to the 37,301 × 182
+mtab_all frame at uncompressed offset 177151528. Compare deployment
+(`Deploy`), UTC and elapsed time, depths, audit flag and two counts.
+In this frame `ind` can pool two tags. Compare the smaller export
+[mtabs.rd](https://osf.io/download/6ac6e05b40a132e1f4265b93/?version=1)
+(v1, 893851 bytes, SHA-256
+`d400813cf6e4485c13ea6d9cfe15bb9f378a61cecac0a6ea0d19752641bfb0fe`)
+on individual, elapsed time and mean depth. The authors'
+[README](https://osf.io/download/6ac70a2aa00dc5cddbc0af0d/?version=1)
+defines nBUZZ as a count in a minute. Their
+[5_model_BUZZ.R](https://osf.io/download/6ac6e02655eba6ab6f265c2e/?version=1)
+derives presence from nBUZZ. Both v1 files were inspected as text.
+The released UTC starts match nBUZZ2 exactly on 12,758 audited minutes.
+The reason for the 12 differences from nBUZZ remains open.
+[Inputs, field names and transformations](experiments/buzz-key/README.md).
 
 The [clock check](experiments/click-imprint/pings.md) uses the same event
 table's SON starts and the RLdata fields wavfile, signal, GMTtime and range

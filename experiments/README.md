@@ -65,6 +65,8 @@ Both commands report 605 joint dives, 205 dorsal clusters, five frozen dorsal op
 
 [T-2862 · Shared starts and incomplete coverage](../theories/current/shared-start-bounds.md#replay) · [Plan](recheck-shared-start-bounds/plan.md) · [Aggregate output](recheck-shared-start-bounds/output.json). Rebuild 106 dives with S429C and the pinned dive and wear tables. Expect −9.50% to +10.09% with dive-specific retention and −21.57% to +19.50% after widening five rows for follow-up coverage.
 
+[T-3375 · Locate the Norwegian buzz starts](buzz-key/README.md) · [Plan](buzz-key/plan.md) · [Result](../theories/current/buzz-key.md). Rebuild 6,190 event links, all 257 chart additions and the 1,121 paired windows of T-1286. Two further minutes depend on the count definition.
+
 [T-3100 · Calls behind both Dominica W01 scores](../theories/current/w01-coda-support.md#check-and-limits) · [Plan](recheck-w01-coda-support/plan.md). Replay pinned S01 and S19A dialogue CSVs with Python 3.11+. Expect 52/54 vs 32.67 and 49/51 vs 31.17 unrestricted, then zero matched release-only forecasts for either table.
 
 [T-3103 · When a companion's recorded hunt is identifiable](../theories/failed/long-stay-cue-availability.md#replay) · Replay on pinned S429C clall.txt. Expect 16 vs 9.96 first-click hits and 6 vs 5.53 prefix-confirmed hits across 69 rows. The review replay checks all ten lost-hit lead times, the focal depth range, the original one-minute exclusion and both 95% encounter ranges.
