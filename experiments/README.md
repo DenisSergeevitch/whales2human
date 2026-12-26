@@ -1,4 +1,7 @@
 # Reproduce the findings
+
+[T-3543 · Changing lag representatives alone leaves at least 27.91 m unexplained](lag-conflict/README.md) · [Plan](lag-conflict/plan.md) · [Output](lag-conflict/result.txt). Even a 90 m perturbation falls short of the 117.910 m minimum. In 26 nonreserved bins the largest nearest-pair change was 2.460 ms versus 5.257 ms for farthest pairs.
+
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
 **Inputs.** [`tools/originals.py`](../tools/originals.md) fetches the original files that a study pins, for example `python3 tools/originals.py get "$D" experiments/duet` ([#3093](https://github.com/DenisSergeevitch/whales2human/pull/3093)).
