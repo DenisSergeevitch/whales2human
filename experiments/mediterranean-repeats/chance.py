@@ -6,6 +6,9 @@ Step 1, by region, clicks and whether the gaps are whole milliseconds: the pairs
 share of pairs from two files within 8 ms that are also within 0.2 ms. Step 2, for each file with three sure pairs or more: the places looked
 at, times the share of the other pairs of that file within 10 ms.
 
+Step 3, after a check by @abarsegov with OpenAI Codex: the pairs found by their place, if the codas that are in no sure pair are dealt out anew among
+the places of the file with the same number of clicks, 2,000 times.
+
 Added after the published programs had run: does one coda stand in two recordings of a day? The pairs of equal length from two files of one day
 within 0.2 ms, against the share of such pairs from two days. The second rows are left out.
 """
@@ -60,6 +63,25 @@ def step2(files):
     print(f"step 2: {total:.2f} pairs expected by chance")
 
 
+def step3(files, tries=2000):
+    rng = np.random.default_rng(7)
+    for key, rows in files.items():
+        found = repeats.pairs(rows)
+        seen, fixed = sum(p[3] == "place" for p in found), {x for p in found if p[3] == "sure" for x in p[:2]}
+        for words, group in (("whole file", lambda i: len(rows[i][2])), ("within a dozen rows", lambda i: (len(rows[i][2]), i // 12))) if seen else ():
+            places, counts = defaultdict(list), []
+            for i in range(len(rows)):
+                if i not in fixed:
+                    places[group(i)].append(i)
+            for _ in range(tries):
+                new = list(rows)
+                for old in places.values():
+                    for a, b in zip(old, rng.permutation(old)):
+                        new[a] = rows[b]
+                counts.append(sum(p[3] == "place" for p in repeats.pairs(new)))
+            print(f"step 3: {key[1]}, {seen} pairs by place. Dealt out anew, {words}: {np.mean(counts):.2f} on average, {seen} or more in {np.mean(np.array(counts) >= seen):.1%}")
+
+
 def two_recordings(files, second):
     kinds, near, every = defaultdict(list), Counter(), Counter()
     for (region, name, *day), rows in files.items():
@@ -86,4 +108,5 @@ if __name__ == "__main__":
     tables = repeats.codas(sys.argv[1])
     step1(tables, {tuple(sorted((rows[i][0], rows[j][0]))) for rows in tables.values() for i, j, _, kind in repeats.pairs(rows) if kind != "open"})
     step2(tables)
+    step3(tables)
     two_recordings(tables, {int(r["second"]) for r in repeats.listed()})

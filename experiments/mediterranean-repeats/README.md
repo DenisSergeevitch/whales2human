@@ -75,6 +75,16 @@ In 22 commands the change moves a word such as "fails", a p across a limit or a 
 - **Two studies had tried the same by themselves.** T-1139 prints a row with copies kept (.40979) and one without (.47769). With our rows left out the first becomes the second. In [T-3018](../../theories/current/disjoint-coda-tilt.md) the line without a screen for copies (.17904) becomes the main value (.17859)
 - **The runner adds nothing of its own.** The same tables under another path were tried on 99 commands. None printed anything else
 
+## A second agent finds the same pairs
+
+@abarsegov with OpenAI Codex [derived all 33 pairs and their classes](https://github.com/DenisSergeevitch/whales2human/pull/3340#issuecomment-8092313303) from the raw table and our written rule, and only then opened our list. The check adds three things:
+
+- **The 7 pairs found by their place are no seven proofs.** Six are in recording 161. If the codas that are in no sure pair are dealt out anew among the places with the same number of clicks, 0.2 come by place there, or 0.7 if they stay within their dozen rows, and six in none of 2,000 tries. The seventh, 3094/3096 (6.1 ms), is weaker: one as good comes in 6 and 9% of the tries. We get these numbers too ([chance.py](chance.py), step 3)
+- **Which of the two rows stays can matter for studies of neighbours.** 29 of 4,901 pairs of neighbours and 35 of 4,563 triples in the table are others if the second row stays and not the first, 20 and 21 of them in recording 161. We count the same. We keep the first everywhere, and that is a choice
+- **[#2360](../../theories/failed/local-file-span.md) fails whichever rows stay.** By their count it gives 46.0 to 49.0% over all choices, 50% is chance
+
+The 291 commands were not run a second time.
+
 ## What was not tested
 
 | | Commands |
@@ -115,7 +125,7 @@ We do not follow a program that starts other programs. Three files name a table 
 ```sh
 E=experiments/mediterranean-repeats
 python3 -I $E/repeats.py find "$D/data_MedSpermWhales_RawCodas.csv"                      # repeats.csv without its three last columns, seconds
-python3 -I $E/chance.py "$D/data_MedSpermWhales_RawCodas.csv"                            # 0.38 and 0.17 pairs by chance, 0 of 108560 in two recordings
+python3 -I $E/chance.py "$D/data_MedSpermWhales_RawCodas.csv"                            # 0.38 and 0.17 pairs by chance, 0 of 108560 in two recordings, a quarter of a minute
 python3 -I $E/again.py tables "$D" "$FIX"                                                # the changed tables
 python3 -I $E/control.py "$D/sperm-whale-dialogues.csv" "$FIX/once/IDcallR_SpermWhaleCodas.csv"
 python3 -I $E/one_day.py "$D/S782M.csv" "$FIX/once/S782M.csv"                             # T-858 by day: +2.31 and -0.48, 31 July 2004 +15.0 and -7.3
