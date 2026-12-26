@@ -44699,6 +44699,19 @@ test prediction, outcome and last history row on both tags.
 [PR #1046](https://github.com/DenisSergeevitch/whales2human/pull/1046) · [plan](noise-wearer-join-plan.md) · [report and exact replay](../theories/failed/noise-wearer-join.md). Pinned S82R Results.xlsx, run `python3 experiments/noise_wearer_join.py "$D/Results.xlsx" --events "$D/events.csv"` then `python3 experiments/noise_wearer_join_verify.py "$D/Results.xlsx" "$D/events.csv"`. Expect 630 eligible, 491 matched cases, 4,752 control uses, prior-label difference +.0116253 vs .05 floor, earlier-window difference −.0808290, descriptive sign-flip 62/128. No actual received-noise inference or biological replication.
 
 
+<a id="t-1997-local-tempo-innovation"></a>
+
+## T-1997 · Local tempo innovation and W01
+
+[Result](../theories/failed/tempo-innovation.md) · [frozen plan](tempo-innovation-plan.md) · [case table](tempo-innovation-cases.csv). Use Python 3.11+ with NumPy and SciPy. The commands verify the pinned SHA-256 values before selection. The checker is separately implemented with SciPy optimization.
+
+```sh
+python -I experiments/tempo_innovation.py --s01 "$D/S01/sperm-whale-dialogues.csv" --s02 "$D/S02/pacific_coda_data.csv" --check
+python -I experiments/tempo_innovation_check.py --s01 "$D/S01/sperm-whale-dialogues.csv" --s02 "$D/S02/pacific_coda_data.csv"
+```
+
+Expect 115 S01 training codas on five dates and 354 S02 codas on 56 dates (1,119 S02 opportunities). Date-equal H vs H+I log losses are 0.68354 vs 0.67546 bits/coda in S01→S02 (gain +0.00808; year-block 95% interval −0.00001 to +0.01475) and 0.60832 vs 0.60581 in S02 leave-one-year-out (+0.00251; −0.00038 to +0.00399). Both are inconclusive under the frozen 0.01-bit floor and zero-bound rule. The scorer writes the per-coda row-locator/error table above and prints reliability bins and Brier loss for each model and split. The checker compares those exported case losses, date means and threshold counts against its own predictions. The case table contains no source intervals.
+
 ## W01 threshold against a continuous gap
 
 [Result](../theories/failed/w01-count-clock.md) (T-1177) · [Plan](w01-count-hazard-plan.md).
