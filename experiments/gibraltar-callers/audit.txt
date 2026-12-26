@@ -1,0 +1,40 @@
+gm12_207
+  gm12_207a  Male            68 calls, from  12333 to  24739 s,  35 in deep dives
+  gm12_207c  Female          72 calls, from   9647 to  21937 s,   0 in deep dives
+  gm12_207d  Indeterminate   87 calls, from     22 to  13362 s,   9 in deep dives
+  gm12_207f  Calf            45 calls, from   2975 to  10949 s,   0 in deep dives
+gm12_224
+  gm12_224a  Male            32 calls, from   9472 to  14261 s,   0 in deep dives
+  gm12_224b  Indeterminate   36 calls, from  10169 to  13998 s,   0 in deep dives
+  gm12_224c  Indeterminate  138 calls, from   4513 to  12550 s,   0 in deep dives
+  gm12_224d  Male            30 calls, from   7135 to   8734 s,   0 in deep dives
+gm12_242
+  gm12_242a  Male            66 calls, from   3177 to  13541 s,  41 in deep dives
+  gm12_242b  Female          59 calls, from   2465 to  12638 s,  24 in deep dives
+  gm12_242c  Calf           157 calls, from     30 to  10924 s,  14 in deep dives
+  gm12_242d  Indeterminate    2 calls, from    132 to   1793 s,   1 in deep dives
+gm13_220
+  gm13_220b  Indeterminate   37 calls, from   5111 to  20023 s,  22 in deep dives
+  gm13_220c  Female          21 calls, from   4519 to   4753 s,   0 in deep dives
+  gm13_220d  Male            26 calls, from   4381 to  19084 s,  16 in deep dives
+  gm13_220e  Juvenile       325 calls, from    740 to  12463 s,  91 in deep dives
+gm15_257
+  gm15_257e  Indeterminate   90 calls, from  10966 to  18781 s,  24 in deep dives
+  gm15_257f  Indeterminate   78 calls, from   8633 to  13332 s,  18 in deep dives
+  gm15_257g  Female          31 calls, from   4596 to  12420 s,   4 in deep dives
+  gm15_257h  Indeterminate    7 calls, from   3136 to   8470 s,   1 in deep dives
+gm15_265
+  gm15_265a  Male            13 calls, from   1980 to  35819 s,  10 in deep dives
+  gm15_265b  Indeterminate    1 calls, from   8765 to   8765 s,   1 in deep dives
+  gm15_265c  Indeterminate   11 calls, from   3267 to  31130 s,   9 in deep dives
+
+1432 calls, 23 tags, 6 groups; with 20 calls or more: 18 tags, 5 groups, 1398 calls
+tag with the earliest first call: gm12_207d at 22 s of a, c, d, f, gm12_224c at 4513 s of a, b, c, d, gm12_242c at 30 s of a, b, c, d, gm13_220e at 740 s of b, c, d, e, gm15_257h at 3136 s of e, f, g, h, gm15_265a at 1980 s of a, b, c
+
+noise at the nearest calls of two whales, within 60 s if the times were on one clock
+  gm12_207: r +0.05, 13 pairs
+  gm12_224: r -0.57, 60 pairs
+  gm12_242: r -0.04, 65 pairs
+  gm13_220: too few pairs
+  gm15_257: too few pairs
+  gm15_265: too few pairs

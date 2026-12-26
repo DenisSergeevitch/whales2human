@@ -61054,3 +61054,14 @@ python3 -I experiments/hear-who-copies/drift_check.py "$D/S429C/clall.txt"      
 
 Expected: shared blocks 14 (090a/b) and 12 (119a/b), 0 on 078a/c and 078b/c; 446 and 471 shared clicks; 0 decided; `OVERALL: insufficient`. Since 26 December 2026 the saved `output.txt` and `output-e2.txt` leave out the block rows, which locate clicks and which `score.py` prints. From `second_review.py`: 180 and 111 covered blocks before the 078c clock break, `at least 917 of 75007 = 1.22%`, and 0 of 458 blocks at 50 m or more by the chain screen. `second_review.py` takes about a minute, the others a few seconds.
 
+## Gibraltar callers
+
+[T-3646](gibraltar-callers/README.md) · [#3646](https://github.com/DenisSergeevitch/whales2human/pull/3646) · [Plan](gibraltar-callers/plan.md). Python 3.12 and `numpy` (tested with 2.5.3). The input is one table of 239 KB, [S-GIB](../SOURCES.md#s-gib-named-callers-in-pilot-whale-groups). Keep it in a folder `$D` outside the repository.
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/milouh1/Pilot-whale-lombard/016066f/Hegeman_Tarifa_PW_Parameters_2025_05_07.csv -o "$D/calls.csv"
+python3 experiments/gibraltar-callers/callers.py "$D/calls.csv" --audit
+python3 experiments/gibraltar-callers/callers.py "$D/calls.csv" --power
+```
+
+Expect [audit.txt](gibraltar-callers/audit.txt) and [power.txt](gibraltar-callers/power.txt). `--score` waits for the start of each tag, which is not public.
