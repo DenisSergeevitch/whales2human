@@ -44041,6 +44041,18 @@ B −0.00941 and +0.03556. On the 17 trigger misses W loses 102.71 bits and R2
 elapsed to j−1), called R2r, and W the same way (Wr). At ridge 10⁻⁶ R2r and R2
 agree (3.44578 and 3.44580 in A, 2.62416 in B). At ridge 1 R2r scores 3.31249
 (A) and 2.56045 (B), and the gains R2r−Wr are +0.01011 and −0.00546.
+R2's gap term separates trigger clicks only partly: 80 of 359 (S01 and S02
+pooled) lie above every other opportunity. With the optional S28V workbook it prints eligible codas by length
+`{9: 113, 10: 39, 11: 4, 12: 5}`: only the five 12-click codas could miss,
+and none triggered.
+
+Expect 115 Dominica and 354 Pacific eligible codas and 970 Pacific
+opportunities. Gains R2−W are −0.04967 for S01→S02 and +0.02615 for
+Pacific leave-one-year-out, with 95% date intervals −0.20568 to
++0.09799 and −0.04634 to +0.10322. The S03 gain is −0.04393, and the last
+line reads `VERDICT: FAIL`. The checker prints the same losses and
+`recount verdict: FAIL`. Coverage gives 9 eligible codas with 0 misses
+for S782M and 161 eligible with 12 triggered and 0 misses for S28V.
 
 ## W01 matched peers scored by the stopping model
 
@@ -44054,23 +44066,13 @@ T-1177 models R1, R2 and W (from `w01_count_hazard.py`, unchanged). Inputs:
 ```sh
 python3 -I experiments/w01_peer_model.py --dominica "$S01" --pacific "$S02" --out experiments/w01-peer-model-output.txt
 python3 -I experiments/w01_peer_model_check.py --pacific "$S02" --out experiments/w01-peer-model-check-output.txt
+python3 -I experiments/w01_peer_model_posthoc.py --dominica "$S01" --pacific "$S02" --out experiments/w01-peer-model-posthoc-output.txt   # post hoc, after review
 ```
 
 Expected: split B observed excess +17.83, R2 expects +27.50, observed − R2
 95% by year −24.33 to −0.09, verdict `partial, undecided`; split D (Pacific →
-Dominica) R2 share 0.561.
-R2's gap term separates trigger clicks only partly: 80 of 359 (S01 and S02
-pooled) lie above every other opportunity. With the optional S28V workbook it prints eligible codas by length
-`{9: 113, 10: 39, 11: 4, 12: 5}`: only the five 12-click codas could miss,
-and none triggered.
-
-Expect 115 Dominica and 354 Pacific eligible codas and 970 Pacific
-opportunities. Gains R2−W are −0.04967 for S01→S02 and +0.02615 for
-Pacific leave-one-year-out, with 95% date intervals −0.20568 to
-+0.09799 and −0.04634 to +0.10322. The S03 gain is −0.04393, and the last
-line reads `VERDICT: FAIL`. The checker prints the same losses and
-`recount verdict: FAIL`. Coverage gives 9 eligible codas with 0 misses
-for S782M and 161 eligible with 12 triggered and 0 misses for S28V.
+Dominica) R2 share 0.561. The recount covers split B only. Post hoc:
+E(R2) − E(R1) is +11.94 (B) and +1.76 (D).
 
 ## Last buzz of the dive
 
