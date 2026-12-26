@@ -43163,6 +43163,31 @@ Both commands also print a **post hoc** split by the worksheet inter-pulse inter
 
 Expect 194 near and 120 away on May 20 (18 and 16 files), then 29 near and 27 away on May 23 (8 and 5 files). Scaling error minus local error is .1114070 and .0942293 on May 20, then .1185192 and .0118020 on May 23. The last gain falls below .02. Of the 41 and 5 intervals below the 2.5 ms search floor, 6 and 0 fall within tolerance. The overall other-file errors are 1.7066767 and 1.2866190. Predicting zero gives 1.0.
 
+## When the pace breaks
+
+[Page](../discoveries/own-clicks.md) · [Plan, with its dated note](own-clicks/plan.md) · Output of the test: [the count and the verdicts](own-clicks/count.txt), [a jump or a length](own-clicks/jump.txt), [how the readers misread](own-clicks/made-up.txt), [the second program](own-clicks/recount.txt), [the reasons](own-clicks/reasons.txt), [the blind look](own-clicks/look.txt) · Asked after the count: [from more sides](own-clicks/around.txt), [is the last click an echo?](own-clicks/echoed.txt) · Tables: every call with its gaps ([first half](own-clicks/calls-1.csv), [second half](own-clicks/calls-2.csv)), the same calls as the other readers have them ([first half](own-clicks/others-1.csv), [second half](own-clicks/others-2.csv)), made-up calls ([Gulf](own-clicks/made-gulf.csv), [Pacific](own-clicks/made-pacific.csv), without a jump: [Gulf](own-clicks/slow-gulf.csv), [Pacific](own-clicks/slow-pacific.csv)), [every call that W01 gets wrong or leaves open, with a reason](own-clicks/reasons.csv), [what the eye wrote down](own-clicks/looks.csv), [the same beside the readers](own-clicks/looked.csv), [603 recordings with size, MD5 and SHA-256](own-clicks/recordings.csv), [how long each of them is](own-clicks/lengths.csv), read from its head by [lengths.py](own-clicks/lengths.py) · [The practice](own-clicks/practice)
+
+**The counts need no sound,** only the tables here, Python 3.10 or later, NumPy, SciPy and Numba, and Matplotlib for the pictures. They take about two minutes.
+
+```sh
+D=$(mktemp -d); cd experiments/own-clicks
+for t in calls others; do { cat $t-1.csv; tail -n +2 $t-2.csv; } > "$D/$t.csv"; done
+python3 made_up.py made-gulf.csv made-pacific.csv > "$D/made-up.txt"
+python3 count.py "$D/calls.csv" "$D/others.csv" made-gulf.csv made-pacific.csv > "$D/count.txt"
+python3 jump.py "$D/calls.csv" "$D/others.csv" made-gulf.csv made-pacific.csv slow-gulf.csv slow-pacific.csv > "$D/jump.txt"
+python3 recount.py "$D/calls.csv" "$D/others.csv" made-gulf.csv made-pacific.csv slow-gulf.csv slow-pacific.csv > "$D/recount.txt"
+python3 reasons.py "$D/calls.csv" "$D/others.csv" "$D/reasons.csv" > "$D/reasons.txt"
+python3 around.py "$D/calls.csv" "$D/others.csv" lengths.csv > "$D/around.txt"
+python3 echoed.py echoed.csv > "$D/echoed.txt"
+python3 look.py count "$D/calls.csv" "$D/others.csv" . > "$D/look.txt"
+python3 figure.py ways "$D/calls.csv" "$D/ways.png"
+for f in made-up count jump recount reasons around echoed look; do cmp "$D/$f.txt" $f.txt && echo "$f.txt is the same"; done
+```
+
+Expect [count.txt](own-clicks/count.txt): in the Gulf of Mexico 795 of 846 right, verdicts 1 and 2 held. For the Pacific it prints "held", too, but [look.txt](own-clicks/look.txt) ends with "more than one of four", and by the plan that makes both verdicts there undecided. Rule 3 is the line "both" in [made-up.txt](own-clicks/made-up.txt), +7.9 (+6.4 to +9.5), rule 4 the last line of [jump.txt](own-clicks/jump.txt).
+
+**From the sound:** [ear.py](own-clicks/ear.py) follows one caller, [listen.py](own-clicks/listen.py) feeds it with the stretches of [test.csv](own-clicks/test.csv). It reads them in pieces out of the public buckets of [SRHGOM](../SOURCES.md#srhgom-gulf-rockhopper-recordings) and [SPIPAN](../SOURCES.md#spipan-pacific-islands-seabed-recordings) and keeps none of the sound, about 80 minutes with four processes. `KEEP` is a folder of your own for what it reads. The commands stand in the plan, with one change: run `count.py collect` before `donors.py`, because it reads every `.pkl` in `KEEP` ([output](own-clicks/collect.txt)). The made-up calls, the pictures of the blind look and of single calls, and the first step of [echoed.py](own-clicks/echoed.py) need the sound, too.
+
 ## Coda 1196
 
 [Which direct switches happen during the wait?](../theories/current/coda-1196.md) · [Plan after pilot counts](https://github.com/weals-theater/whales2human/blob/ec30fa24ee72421824e28d30f58b8a1a9a3b77e9/experiments/surviving-warnings-plan.md) · [Original comparison](../theories/current/coda-1120.md)
@@ -57853,6 +57878,22 @@ python3 -I $E/porpoises.py $DATA $RULES 2017 thin 100 3
 ```
 
 Expect `PLANNED T-2757, a ship comes, hours +1 to +4: fewer, perhaps hidden. scored 634, weeks 43. missing +0.165 (+0.022 to +0.274)` for 2017 and `no. scored 1278, weeks 102. missing -0.037 (-0.117 to +0.047)` for 2018 and 2019. The scores and checks take a few minutes, each long line 10 to 60 minutes. Fixed seeds, no manual step.
+
+## T-2988 Climb after a stop
+
+[Result](../theories/failed/climb-after-stop.md) · [plan](climb-after-stop/plan.md) · [program](climb-after-stop/climb_after_stop.py), [blind design run](climb-after-stop/design.txt), [score](climb-after-stop/output.txt), [numbers](climb-after-stop/results.json), [by encounter](climb-after-stop/encounters.csv) · [second count](climb-after-stop/recount.py), [output](climb-after-stop/recount.txt) · [checks after the score](climb-after-stop/after_score.py), [output](climb-after-stop/after-score.txt). Python 3, standard library only.
+
+Nine tables of [SADEON](../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) that are checked in under `experiments/adeon/`. No audio, no download, no manual step. The programs stop if a table differs from the checksums of the plan.
+
+```sh
+E=experiments/climb-after-stop
+python3 -I $E/climb_after_stop.py design
+python3 -I $E/climb_after_stop.py score
+python3 -I $E/recount.py
+python3 -I $E/after_score.py
+```
+
+Expect `all checks: PASS` and `nothing planted: CONFIRMED 0, REFUTED 20, INCONCLUSIVE 0` in the design run, `+3.500 m (95% -1.030 to +7.336)` and `Verdict by the frozen rule: REFUTED` in the score, and `167 of 167 numbers agree with results.json` with `PASS` from the second count. Fixed seeds, so all outputs repeat. The design run takes about two minutes, the others under half a minute each. In `results.json` the readings without a vote are the first item of the list `sensitivity`.
 
 ## T-2844 Dive mates
 
