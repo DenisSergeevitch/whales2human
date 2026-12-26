@@ -1,0 +1,3 @@
+# Implementation notes after initial results
+
+26 December 2026. The [plan](plan.md) omits a letter d in the Pacific digest (63 characters). The file and identification as Hersh et al. OSF 9hwmj v2 are unchanged. Both programs have used the full [S02](../../SOURCES.md#s02-pacific-codas) SHA-256 from the start, verified on the input bytes: `96bbf264286eadc94c3d2d68229b133fa135733f759c0bad915c66ccd7a84acf`. No substitution of data or score. The first fourth-moment implementation checked the diagonal against a coefficient of 1 for the variance of the conditional variance. It stopped at the first transfer. The coefficient is 3 by the Gaussian fourth moment. The planned off-diagonal contrast, the fitted models and all scores are unchanged.
