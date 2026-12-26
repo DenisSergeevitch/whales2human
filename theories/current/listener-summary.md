@@ -25,6 +25,7 @@
 | | head for that depth within a minute? | Not supported. +0.15 m (−1.47 to +1.76), 1,307 buzzes, some perhaps out of earshot. On the Mediterranean trio, [choosing deeper](../failed/buzz-depth-decoy.md) tied the buzzer on all five opposing choices. | [T-2061](../failed/towards-buzz.md) |
 | | come nearer? | Not shown, one day. Closing in faster by more than about 0.09 m/s is excluded | [T-1710](../failed/come-closer.md) |
 | **clicks on the hunt** | follow its pace? | Not shown. At most about 5% of the change | [T-1171](side-by-side.md) |
+| | change its next interval with the other train’s beat? | Open. Adding phase raised forecast error from 35.77 to 36.03 ms on 1,528 Atlantic marks. The test missed its sensitivity requirement. | [Hawaii](past-phase.md), [Atlantic](frozen-directions.md) |
 | | change its pace by more, in either direction, next minute? | None of three cues cut squared error by 5% across two Atlantic sites. Later cues did better in two of three comparisons on 497 cases. | [T-3091](../failed/pace-change-warning.md) |
 | | turn with it? | No sign. Copying half of its turning or more is excluded, nearly all from one site | [T-2229](unseen-turns.md) |
 | | reduce tail strokes after clicks listed on both tags? | Open. On one Norwegian pair, strokes fell by 1.75 versus 2.25 at other breaks matched on search activity. None of 26 trains also had a close movement match under those rules. | [T-2612](../failed/shared-effort.md), [#2885](https://github.com/DenisSergeevitch/whales2human/pull/2885), [T-3252](../failed/search-before-strokes.md) |

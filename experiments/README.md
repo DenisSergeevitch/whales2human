@@ -47483,6 +47483,8 @@ Expect 50 clicks, "same as the published table". Without `--only` the second com
 
 [T02 result](../theories/current/past-phase.md) · [Plan](past-phase/plan.md) · [Inputs, counts and case columns](past-phase/README.md)
 
+[Atlantic extension, #3574](frozen-directions/README.md) · Learn two directions from the previous minute, then forecast 1,528 later intervals. [Sensitivity and limits](../theories/current/frozen-directions.md) · [Every date](frozen-directions/output.txt)
+
 Run `python3 -I experiments/past-phase/score.py --replay` with NumPy
 to rebuild all 272 forecasts from [21 minutes of marks](past-phase/marks.txt)
 by @lemonleks in [#1171](https://github.com/DenisSergeevitch/whales2human/pull/1171).
