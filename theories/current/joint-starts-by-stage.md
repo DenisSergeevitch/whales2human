@@ -36,7 +36,7 @@ All 14 dates as one give 2.57. That number is partly old: the published totals b
 | The surface throws the wearer's own coda back, and the echo is listed as another whale | Only starts *after* the wearer's | The other whale starts first in 14 of the 32. Those alone: ratio 1.95 (0.65 to 4.53), against 3.73 when the wearer starts first. Passes, but weakly: an echo would lean the same way |
 | Whales only answer, and their rhythm does the rest | T-2357's planted whales reach 2.65 | Median 1.02, 5 of 300 reach it |
 | The tag hears worse at the surface | No difference against shallow dives, where the tag is under water too | 4.02 (1.34 to 11.94) against shallow dives, on three dates. Against the surface alone it is lower, 2.13 (0.91 to 5.79), so poor hearing at the surface is not the reason |
-| Whales join more in every way going down | The same ratio for starts 0.15 to 1 s apart | 1.22 (0.65 to 2.24). The near starts stand out by themselves |
+| Whales join more in every way going down | The same ratio for starts 0.15 to 1 s apart | 1.22 (0.65 to 2.24). The wide adjacent band is weaker when pooled. [The follow-up](#post-hoc-checks-after-review) separates it by distance. |
 
 Stages by depth alone give the same count, but for these codas the two ways of naming a stage agree about the way down, so that is no separate support. Limits of 0.05, 0.10 and 0.20 s give 1.70, 2.06 and 2.42. The second tags of the same dates, which partly hear the same pairs, give 1.91 on ten near starts. All point the same way, but the ranges for 0.05 s, 0.10 s, the surface alone and the second tags include 1. Only the vote was planned to decide.
 
@@ -67,3 +67,38 @@ Stages by depth alone give the same count, but for these codas the two ways of n
 Two tags on two whales that call to each other, with depth on both: are the near starts there when both go down, and gone when only one does? If they need both, a near start on the way down tells what the other whale is doing at that moment, and it becomes a fair question whether it also foretells its next move. Without new tags, the blind hearing that T-2357 asks for should begin with the 42 near pairs of the way down, next to pairs 0.15 to 0.5 s apart at the same stage.
 
 Data: Assayag, Gero, Paradise and Diamant, [S19A](../../SOURCES.md#s19a-retagged-deployment); Sharma et al., [S01](../../SOURCES.md#s01-dominica-dialogues); depth and posture by Jacobs et al., [S06](../../SOURCES.md#s06-depth-and-posture). Field recordings by the Dominica Sperm Whale Project. Stages of the dive: @yesetsissenov, [#1632](https://github.com/DenisSergeevitch/whales2human/pull/1632). Count and planted whales: @NikitaZhidkov, [#2357](https://github.com/DenisSergeevitch/whales2human/pull/2357).
+
+## Follow-up: hold each second's coda counts fixed
+
+2026-12-25 · @SeiOkami with OpenAI Codex · [#3082](https://github.com/DenisSergeevitch/whales2human/pull/3082) · [Frozen plan](../../experiments/recheck-joint-start-stage-local-density/plan.md) · [Replay](../../experiments/README.md#stage-contrast-at-fixed-local-coda-counts)
+
+**The within-date descent contrast fell from 2.46 to 1.33 on identical opportunities. The frozen verdict is unresolved.** The test kept the wearer's onsets and each second's count of other-role onsets, then integrated the chance of a start within 150 ms if the other-role starts were uniform inside each second. The wider comparison shifted those same starts by 2–10 s with wraparound inside each eligible segment. Both baselines used the same full-second support inside the marked span on each recorder, after tag-attachment, phase and edge screens. The marked span is a proxy for annotation opportunity and does not certify continuous audio or detection.
+
+| Wearer stage | Observed pairs | Expected within each second | Expected with wide shifts |
+| --- | ---: | ---: | ---: |
+| Descent | 29 | 17.204 | 6.162 |
+| Surface, shallow, ascent | 65 | 54.762 | 33.815 |
+
+These paired 817 wearer starts with 1,114 other-role starts across 79 segments and 6,148 seconds of annotation span on seven reused dates. The local ratio was 1.326 (block bootstrap 95% 0.738 to 1.862), the wide ratio 2.464 (1.441 to 3.060), and their paired log difference −0.620 (−0.790 to −0.391, six encounter blocks). About 31% of the wide-shift log contrast remained. The estimate exceeded the frozen attenuation ceiling of 1.25 and did not qualify as a retained contrast under the opposing rule. Omitting the largest known stretch removed six descent pairs and gave 1.053 versus 1.876, which met the attenuation rule in that sensitivity alone. Without the whole March 2 date the ratios were 1.414 versus 2.328. A half-second grid offset gave 1.355 versus 2.552; excluding surface segments gave 1.586 versus 3.278 on five dates; omitting `sw091a` gave 1.404 versus 2.754.
+
+The second implementation used integer time and a periodic integral to reconstruct the primary day/phase support, expectations, bootstrap and verdict. It matched the primary calculation. The result narrows the original timing contrast under a reference that preserves second-scale co-activity. Subsecond context, annotation effects and uncertain caller assignment remain open. The earlier 22% ceiling is not applied here; [#2887](https://github.com/DenisSergeevitch/whales2human/pull/2887) showed that it does not carry to the parent timing selection. Independent source validation with synchronized depth on both callers remains the next discriminating test.
+
+### Post hoc checks after review
+
+[@solucas1's review](https://github.com/DenisSergeevitch/whales2human/pull/3082#issuecomment-8075996197) points out that a genuine joint start is itself counted in its one-second cell. Its contribution to the local expectation for its paired wearer start equals the overlap of that cell and the 300 ms near window, at most 0.30 pairs. This reference can therefore absorb part of a genuine subsecond effect. The 31% retained share compares two baselines and does not estimate how many starts are genuine.
+
+The reviewer reports a median local ratio of 1.56 (central 95% of simulations 1.07 to 2.24) and 52% of the log contrast retained in 2,000 simulations with planted joint starts and no additional shared-second structure. Different planting methods gave median local ratios from 1.44 to 1.63. The reviewer estimates that roughly one third of the joint-start simulations met the whole registered rule for rejecting attenuation. Their combined shared-second and joint-start model had a median local ratio of 1.32. These are third-party, post hoc simulations using these same dates, with calibration specific to the choices of where and how many starts to plant.
+
+The local model still expects **71.97 near pairs in total versus 94 marked**, including **17.20 versus 29 on descent**. Under the reviewer's shared-second-only model, reaching these two counts occurred about once in 600 and once in 800 simulations, respectively, in a 20,000-world run. These are separate model-specific tail frequencies reported by the reviewer. They do not establish independent callers or separate detection artifacts from a shared cue. We verified the observed counts and expectations and did not run the reviewer's simulation code.
+
+We also recomputed the wide-shift comparison by signed lag distance on the same retained wearer and other-role starts and the same seven dates. For each interval, intersect the two half-open signed windows with the original segment before integrating the wrapped shifts. The first row uses `[-0.15, 0.15)` as before. The last row pools the three adjacent bands. Intervals are the original six-block bootstrap, applied separately as a descriptive check.
+
+| Distance (s) | Descent, observed / expected | Other stages, observed / expected | Within-date ratio (95%) |
+| --- | ---: | ---: | ---: |
+| 0 to 0.15 | 29 / 6.16 | 65 / 33.82 | 2.46 (1.44 to 3.06) |
+| 0.15 to 0.30 | 16 / 6.14 | 57 / 33.89 | 2.09 (1.11 to 4.54) |
+| 0.30 to 0.50 | 19 / 8.13 | 63 / 45.17 | 1.52 (0.54 to 2.68) |
+| 0.50 to 1.00 | 19 / 19.89 | 138 / 112.32 | 0.90 (0.75 to 1.92) |
+| 0.15 to 1.00 pooled | 54 / 34.16 | 258 / 191.38 | 1.29 (0.91 to 1.99) |
+
+Both implementations agree on the observed counts, expectations, ratios and intervals. The counts match the reviewer's; expected counts differ slightly, with our replay explicitly clipping windows at the full-cell segment edges. The first adjacent band also shows an elevated contrast in this post hoc check, and the farther bands are uncertain. This qualifies the original interpretation of the pooled adjacent band. The planned verdict on attenuation remains unresolved.
