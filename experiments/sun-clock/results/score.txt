@@ -1,0 +1,60 @@
+Western North Atlantic: middle -0.49 h (-0.85 to -0.17) from where the assumed clock puts it. AS ASSUMED
+   each series, hours (strength 0 to 1, dates): ShortBeakedCommonDolphin WAT_HZ -1.0 (0.42, 900), ShortBeakedCommonDolphin WAT_OC -0.3 (0.42, 951), ShortBeakedCommonDolphin WAT_NC -0.5 (0.47, 1011), ShortBeakedCommonDolphin WAT_BC -0.3 (0.51, 1040), ShortBeakedCommonDolphin WAT_WC -0.4 (0.50, 1083), ShortBeakedCommonDolphin NFC -0.3 (0.49, 1043), ShortBeakedCommonDolphin HAT +0.5 (0.31, 956), ShortBeakedCommonDolphin WAT_GS -1.5 (0.41, 372), ShortBeakedCommonDolphin WAT_BP -1.2 (0.45, 487), ShortBeakedCommonDolphin WAT_BS -0.2 (0.50, 557), ShortBeakedCommonDolphin JAX -0.0 (0.44, 514)
+   step at summer time: -0.14 h (-0.44 to +0.17), dates [731, 713, 668, 675]. NO SUMMER TIME
+Hawaii: middle -9.80 h (-10.36 to -9.24) from where the assumed clock puts it. OFF BY -10
+   each series, hours (strength 0 to 1, dates): St Hawaii -10.3 (0.61, 2379), Tt_Pe Hawaii -8.7 (0.63, 177), Sb Hawaii -9.0 (0.39, 304), Gm Hawaii -8.0 (0.35, 1131), St Kauai -11.0 (0.40, 457), Tt_Pe Kauai -9.4 (0.67, 137), Sb Kauai -9.1 (0.33, 518), Gm Kauai -10.3 (0.39, 155), St Manawai -9.7 (0.56, 381), Tt_Pe Manawai -10.0 (0.64, 255), Sb Manawai -11.1 (0.49, 428), Gm Manawai -10.7 (0.54, 92)
+   step at summer time: +0.05 h (-0.37 to +0.48), dates [553, 340, 366, 449]. NO SUMMER TIME
+reported only: Western North Atlantic, other kinds: middle -0.21 h (-1.09 to +0.76) from where the assumed clock puts it. AS ASSUMED
+   each series, hours (strength 0 to 1, dates): RissoGg1 WAT_HZ -0.7 (0.39, 478), RissoGg1 WAT_OC -1.4 (0.39, 553), RissoGg1 WAT_BC -1.7 (0.27, 830), RissoGg1 JAX -1.3 (0.47, 247), RissoGg2 WAT_NC +1.6 (0.32, 498), RissoGg2 WAT_BC +1.5 (0.36, 491), RissoGg2 WAT_WC +1.1 (0.26, 378), ShortFinnedPilotWhale HAT +0.0 (0.34, 754)
+   step at summer time: -0.33 h (-1.13 to +0.50), dates [289, 320, 300, 244]. NO SUMMER TIME
+reported only: Hawaii, day kinds: middle -11.22 h (-14.50 to -8.65) from where the assumed clock puts it. CANNOT TELL
+   each series, hours (strength 0 to 1, dates): Ko Hawaii -9.6 (0.16, 426), Pc Kauai +11.3 (0.18, 120)
+   step at summer time: too few dates. CANNOT TELL
+ship surveys: middle of the sightings from solar noon if labels are universal | legal, dates with a sighting in the dark, verdict
+   1991 731820d0 NEFSC Harbor Porpoise 1991: 24 dates | -5.4 (-6.3 to -4.4), dark 21 | -1.4 (-2.3 to -0.3), dark 0 | cannot tell
+   1992 452c007f SEFSC Atlantic surveys 1992: 22 dates | -5.7 (-6.7 to -4.6), dark 16 | -0.7 (-1.7 to +0.3), dark 0 | legal, the other clock has sightings in the dark
+   1992 9f5eb59d SEFSC GoMex Oceanic 1992 (199): 35 dates | -4.9 (-6.1 to -3.9), dark 27 | +0.0 (-1.2 to +1.1), dark 0 | legal, the other clock has sightings in the dark
+   1993 21ad676e SEFSC GoMex Oceanic 1993 (W): 18 dates | -6.4 (-7.8 to -4.9), dark 12 | -0.4 (-1.9 to +1.2), dark 1 | legal, the other clock has sightings in the dark
+   1993 65bdcbf8 SEFSC GoMex Oceanic 1993 (S): 37 dates | -4.5 (-5.5 to -3.4), dark 21 | +0.5 (-0.6 to +1.5), dark 0 | legal, the other clock has sightings in the dark
+   1994 fd412600 SEFSC GoMex Oceanic 1994: 36 dates | -3.7 (-4.6 to -2.8), dark 22 | +1.2 (+0.3 to +2.1), dark 5 | cannot tell
+   1994 44638b52 SEFSC Gomex Shelf 1994: 22 dates | -4.4 (-5.4 to -3.3), dark 18 | -0.0 (-1.1 to +1.1), dark 6 | cannot tell
+   1995 44ead6c2 SEFSC Caribbean Survey 1995: 23 dates | -3.6 (-4.7 to -2.5), dark 10 | +0.7 (-0.6 to +1.8), dark 2 | legal, the other clock has sightings in the dark
+   1995 f2276bd7 NEFSC 1995 pe9501: 21 dates | -4.3 (-5.4 to -3.2), dark 18 | -0.3 (-1.3 to +0.9), dark 0 | legal, the other clock has sightings in the dark
+   1995 0c77e38a NEFSC 1995 AJ9501 (Part I): 15 dates | -4.8 (-5.8 to -3.6), dark 11 | -0.8 (-1.9 to +0.4), dark 0 | legal, the other clock has sightings in the dark
+   1995 820ebc77 NEFSC 1995 pe9502: 14 dates | -3.3 (-5.4 to -1.3), dark 10 | +0.7 (-1.4 to +2.7), dark 0 | cannot tell
+   1996 56f10d68 SEFSC GoMex Oceanic 1996: 46 dates | -4.3 (-5.4 to -3.3), dark 26 | +0.5 (-0.6 to +1.6), dark 1 | legal, the other clock has sightings in the dark
+   1997 72ea2b98 SEFSC GoMex Oceanic 1997: 38 dates | -4.2 (-5.2 to -3.4), dark 27 | +0.7 (-0.2 to +1.6), dark 2 | legal, the other clock has sightings in the dark
+   1997 7844aadd NEFSC Survey 1997: 11 dates | -4.8 (-7.1 to -2.5), dark 7 | -0.8 (-3.1 to +1.6), dark 0 | cannot tell
+   1998 0f1784e3 NEFSC Survey 1998 1: 23 dates | -5.0 (-6.0 to -3.7), dark 17 | -1.0 (-1.9 to +0.2), dark 0 | legal, the other clock has sightings in the dark
+   1998 52b430e7 SEFSC Atlantic surveys, 1998 (3): 32 dates | -2.8 (-4.6 to -1.4), dark 22 | +1.2 (-0.5 to +2.5), dark 0 | cannot tell
+   1998 1f821639 NEFSC Survey 1998 2: 13 dates | -4.7 (-6.5 to -2.8), dark 10 | -0.7 (-2.6 to +1.0), dark 0 | cannot tell
+   1999 185fe247 SEFSC GoMex Oceanic 1999: 32 dates | -4.8 (-5.9 to -3.6), dark 24 | +0.0 (-1.0 to +1.2), dark 0 | legal, the other clock has sightings in the dark
+   1999 9be55037 SEFSC Atlantic surveys 1999: 30 dates | -3.7 (-4.6 to -2.7), dark 26 | +0.3 (-0.7 to +1.3), dark 0 | legal, the other clock has sightings in the dark
+   2000 b7d5f7db SEFSC Caribbean Survey 2000: 35 dates | -3.9 (-4.7 to -3.1), dark 21 | +0.2 (-0.7 to +1.0), dark 1 | legal, the other clock has sightings in the dark
+   2000 7e639463 SEFSC GoMex Oceanic 2000: 32 dates | -5.1 (-6.3 to -3.9), dark 27 | -0.3 (-1.5 to +0.9), dark 1 | legal, the other clock has sightings in the dark
+   2000 82c4c3d2 Gomex Sperm Whale Survey 2000: 22 dates | -7.1 (-8.2 to -5.8), dark 17 | -2.1 (-3.2 to -0.8), dark 0 | cannot tell
+   2000 34b60255 SEFSC Gomex Shelf 2000: 15 dates | -4.8 (-6.1 to -3.4), dark 11 | +0.1 (-1.3 to +1.6), dark 0 | legal, the other clock has sightings in the dark
+   2001 d3e48d53 SEFSC GoMex Oceanic 2001: 36 dates | -5.0 (-6.8 to -3.2), dark 26 | -0.1 (-1.8 to +1.5), dark 0 | legal, the other clock has sightings in the dark
+   2001 2c308770 SEFSC Gomex Shelf 2001: 25 dates | -4.3 (-5.2 to -3.4), dark 16 | +0.5 (-0.6 to +1.4), dark 3 | cannot tell
+   2002 a4ab13a5 NEFSC Deepwater Marine Mammal 2002: 10 dates | -4.9 (-6.2 to -3.3), dark 8 | -0.9 (-2.2 to +0.8), dark 0 | cannot tell
+   2004 eca6ce5b NEFSC Mid-Atlantic Marine Mammal Abundance Survey 2004: 30 dates | -3.7 (-4.7 to -2.8), dark 20 | +0.3 (-0.7 to +1.1), dark 0 | legal, the other clock has sightings in the dark
+   2011 ae7dfcab AMAPPS Northeast Shipboard Cruise Summer 2011: 34 dates | -5.5 (-6.8 to -4.1), dark 27 | -1.5 (-2.9 to -0.1), dark 0 | cannot tell
+   2011 402fe4b9 AMAPPS_NOAA/NMFS_NEFSCBoat2011: 14 dates | -3.1 (-5.6 to -1.5), dark 3 | +0.9 (-1.6 to +2.5), dark 0 | cannot tell
+   2013 a5662ff8 AMAPPS Northeast Shipboard Cruise Summer 2013: 33 dates | -4.6 (-5.8 to -3.4), dark 22 | -0.6 (-1.7 to +0.7), dark 0 | legal, the other clock has sightings in the dark
+   2014 de8134a7 AMAPPS Northeast Shipboard Cruise Spring 2014: 26 dates | -4.0 (-5.0 to -2.9), dark 18 | +0.0 (-1.0 to +1.1), dark 0 | legal, the other clock has sightings in the dark
+   2016 5d89b3ba AMAPPS Northeast Shipboard Cruise Summer 2016: 35 dates | -6.2 (-7.2 to -5.1), dark 32 | -2.2 (-3.2 to -1.1), dark 0 | cannot tell
+   2016 40234e8a AMAPPS Southeast Shipboard Cruise Summer 2016: 40 dates | -4.4 (-5.2 to -3.7), dark 29 | -0.4 (-1.2 to +0.4), dark 0 | legal, the other clock has sightings in the dark
+   2017 d9c4fc62 SEFSC GoMMAPPS Vessel Survey 2017 Summer: 39 dates | -4.4 (-5.5 to -3.5), dark 22 | +0.4 (-0.6 to +1.3), dark 1 | legal, the other clock has sightings in the dark
+   2018 5af68f8f SEFSC GoMMAPPS Vessel Survey 2018 Winter: 31 dates | -5.5 (-6.4 to -4.7), dark 19 | +0.2 (-0.7 to +1.0), dark 0 | legal, the other clock has sightings in the dark
+   2018 8bd1df3e SEFSC GoMMAPPS Vessel Survey 2018 Summer: 33 dates | -5.5 (-6.4 to -4.6), dark 25 | -0.7 (-1.7 to +0.2), dark 0 | legal, the other clock has sightings in the dark
+   2021 5a915296 NOAA Ship Gordon Gunter Vessel Line-transect Survey 2021 (GU: 40 dates | -3.8 (-4.6 to -3.0), dark 30 | +0.2 (-0.6 to +1.0), dark 0 | legal, the other clock has sightings in the dark
+   2021 e5de46e1 AMAPPS Northeast Shipboard Cruise Summer 2021: 33 dates | -0.7 (-2.0 to +0.5), dark 0 | +3.3 (+2.0 to +4.4), dark 19 | universal, the other clock has sightings in the dark
+   2023 0a785fa9 NOAA Ship Gordon Gunter Vessel Line-transect Survey 2023 (GU: 34 dates | -4.0 (-5.0 to -2.9), dark 28 | +0.3 (-0.6 to +1.4), dark 0 | legal, the other clock has sightings in the dark
+   2023 5012a30d Vessel Surveys for Abundance and Distribution of Marine Mamm: 32 dates | -4.7 (-5.6 to -3.9), dark 29 | +0.1 (-0.8 to +1.1), dark 0 | legal, the other clock has sightings in the dark
+   2024 46a7de85 Vessel Surveys for Abundance and Distribution of Marine Mamm: 47 dates | -4.8 (-5.3 to -4.1), dark 38 | +0.1 (-0.5 to +0.8), dark 0 | legal, the other clock has sightings in the dark
+    {'cannot tell': 13, 'legal, the other clock has sightings in the dark': 27, 'universal, the other clock has sightings in the dark': 1}
+Chilean longliners: 544 dates | +0.6 (+0.2 to +1.0), dark 55 | +3.8 (+3.4 to +4.3), dark 180 | cannot tell
+monicet-azores: trips start +0.00 h (-0.08 to +0.00) off across the clock change, trips [218, 623, 467, 174], March and October +0.00 +0.00. LEGAL TIME
+   the same six weeks further into summer, no clock change there: +0.00 h (-0.04 to +0.04)
+futurismo-azores: trips start -0.17 h (-0.25 to -0.12) off across the clock change, trips [202, 313, 313, 200], March and October +0.17 -0.17. CANNOT TELL
+   the same six weeks further into summer, no clock change there: -0.04 h (-0.08 to +0.00)

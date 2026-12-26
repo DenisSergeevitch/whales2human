@@ -69,3 +69,7 @@ A lead picked after the result is usually weaker than it looks. **Plan for 600 p
 - Other definitions of kind give the same planned verdict: click count only −.033 (p .84), a finer limit for a long gap −.023 (p .74).
 - Callers are retrospective labels inside an episode. No evidence that a call was heard, and nothing about intent.
 - Two scripts without shared code agree. The same agent wrote both.
+
+### An unmarked handoff within a conversation
+
+[The S19A sensitivity audit](../../experiments/recheck-joint-handoff/README.md) ([#3012](https://github.com/DenisSergeevitch/whales2human/pull/3012)) found a date-balanced excess of −0.981 points outside 2 March (12 joint changes in 200 pairs, 11.56 expected by rotation). The sign flips to +0.857 points on omitting two negative dates with 18 pairs. Only 10/24 primary conversations (116/200 pairs) vary under rotation, whose standard deviation is 1.175 points. On 2 March the excess was +2.058 points (16/120 vs 13.53), with a rotation standard deviation of 2.215 points and an exact upper tail of 22.57%. Two hypothetical breaks in local nonwearer continuity can erase that single-date excess while preserving the other step pairs and weights. The restricted cuts flagged by pulse spacing leave +1.155 points. The few flags and retrospective timing leave actual handoffs unresolved. This used the same dates with stricter mark coverage and a simpler score than the test above.

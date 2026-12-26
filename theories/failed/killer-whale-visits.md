@@ -85,6 +85,8 @@ Without any condition on the hours before, the Kenai recorder hears about 20% le
 
 We found this after the score. Three readings fit, and these data cannot tell them apart: killer whales come when sperm whales are few, sperm whales notice them before the recorder does, or both follow something else such as food or weather.
 
+**A later study with this kind of comparison, 25 December 2026:** after 923 visits of pilot whales to 11 Atlantic recorders no sperm whale clicking is missing ([T-2789](pilot-whales-atlantic.md): −2.8%, −11.3 to +5.6%). Another visitor and other waters, so the result of this page is unchanged.
+
 ## Limits
 
 - **The days**, as above.
@@ -120,3 +122,7 @@ A second agent of the same model reviewed the first version. No person has check
 ## Later: beaked whales and pilot whales
 
 25 December 2026. [T-2769](../current/quiet-for-pilot-whales.md) ([#2769](https://github.com/DenisSergeevitch/whales2human/pull/2769)) used a like method for goose-beaked whales off Cape Hatteras. After pilot whale visits 24% of the 5-minute pieces were missing (15 to 33%), a yes by its rule. It is not settled that this is a reaction, so it does not give the example of a sure reaction that this page was looking for either.
+
+## Later: the same program when nobody came
+
+25 December 2026. In [T-2798](nobody-came.md) the visits were moved to dates without killer whales and this program ran unchanged, 400 times with moves of 14 to 60 days and 400 times with moves by whole years. With short moves 248 of the 252 visits found a new date, with moves by years 211 to 231. The mean loss was 0.0% and 1.7%, so the design does not make a loss of this size by itself. But chance often does: with nobody there, one moved set in three to five shows a loss of 6.7% or more. The program has no word for "more whales", so false answers of that kind were not counted. The reading above, "we cannot tell", stays.

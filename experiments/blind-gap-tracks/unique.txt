@@ -1,0 +1,30 @@
+inputs verified: 220 files
+M1 (scorer): {'clicks': 1310, 'edge': 0, 'collision': 16, 'clipped': 13, 'weak': 1, 'low_corr': 8, 'accepted': 1272}
+wearer other supplied M1@us M2@us commonUnique match clears6
+9 10 010101001 missing missing False - False
+21 20 010101101 010101101@17.708 010101101@17.765 True True True
+32 31 010101101 010101101@10.938 010101101@12.300 True True True
+34 33 010101101 missing missing False - False
+72 71 011101100 011101100@8.594 011101100@8.845 True True True
+93 92 010101101 011101101@15.625,010101101@10.938 011101101@14.504,010101101@11.020 False - False
+95 94 010101101 010101101@11.979 010101101@10.283 True True True
+113 112 010101101 missing missing False - False
+116 117 010110001000 010110001000@5.469 010110001000@8.544 True True False
+137 136 01101101 none none False - False
+143 142 01010111 01010111@4.167 none False - False
+173 172 01001010111 01001010111@21.615 01001010111@21.049 True True True
+184 183 0101001011 0101001011@11.979 0101001011@13.326 True True True
+post hoc: discordant union, order, line, within-line mark, clip, M1, M2
+1 189 1 1404 0.000 0.908 same
+2 190 1 1392 8.333 8.673 same
+3 189 2 1404 0.521 0.156 same
+4 190 2 1392 8.333 8.589 same
+5 190 3 1392 8.333 8.559 same
+6 189 3 1404 8.854 8.834 differs
+7 190 4 1392 8.594 8.731 same
+8 189 4 1404 0.781 0.718 same
+9 190 5 1392 8.854 8.908 same
+10 189 5 1404 3.906 3.409 same
+preceding gap (ms) at each disagreement [6.2787]
+190 189 0101101010 0101111010@4.427 0101111010@5.151 True False False
+complete M1 M2, same unique, match, clears6, matches at 6 11 11 8 7 6 6
