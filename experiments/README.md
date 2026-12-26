@@ -1179,6 +1179,46 @@ python3 -I experiments/coda-bout-tempo-drift/check.py --data-dir "$D" --score-js
 
 Expect `VERDICT: NOT_SUPPORTED`, `84` bouts / `834` codas (`14` dates, after post-scoring `DD-MM-YYYY` fix and excluding both copies of cross-tag duplicates), `P1` `b_date=+0.0120` (`p_date=0.4570`, `p_perm=0.0819`), `P2` `rel=+2.481%` (pooled `+0.304%`, `p_date=0.8567`, `p_shift=0.0319`), `G2` (`dt<=10s`) `P2` `-6.087%` (`7/14` dates), and `check.py PASSED` (`7` evaluations, max abs diff `1.048e-13 < 1e-9`).
 
+## Double gaps in the Gulf
+
+[T-2644 plan](gulf-midpoint/plan.md) · [SRHGOM](../SOURCES.md#srhgom-gulf-rockhopper-recordings)
+· [All dates](gulf-midpoint/dates.csv)
+
+Run from the repository root with curl and a Python environment containing
+NumPy, SciPy and SoundFile. Tested with Python 3.12.13, NumPy 2.5.5,
+SciPy 1.18.1, SoundFile 0.14.0 and libsndfile 1.2.2. No manual steps
+or trained weights. Allow space for 5 GiB of partial FLACs outside the
+checkout. Hashes cover only the requested byte ranges.
+
+```sh
+D="$(mktemp -d)"
+P=experiments/gulf-midpoint
+python3 -I "$P/fetch.py" "$D" > "$D/prefix.sha256"
+diff "$P/prefix.sha256" "$D/prefix.sha256"
+python3 -I "$P/measure.py" "$D"
+python3 -I "$P/check.py" "$D"
+```
+
+Expect `160 distinct decoded excerpts`. The scorer checks each compressed
+prefix, then compares SHA-256 hashes of the full 75 s decoded sample
+arrays before trimming incomplete frames. It stops on a duplicate.
+`exclusions.csv` records counts per recorder, including sequential
+exclusions for clipping, outer gaps and the middle gap ratio.
+`cases.csv` in the scratch folder gives every retained quartet, including
+misses. Multiply each zero-based frame number by 197 to get the first
+sample in that frame. `dates.csv` includes dates with no cases. Empty
+means are undefined. The guard drops cases where a window reaches 13 dB.
+
+Run `python3 -I experiments/gulf-midpoint/replay.py` with NumPy alone to
+recompute the date contrasts from the published table. Expect +6.49241
+and +6.78343 dB, or +4.89543 and +6.28690 after the guard. The audio
+check should report 616 quartets. For the later descriptive check run
+`python3 -I experiments/gulf-midpoint/interior.py "$D"` after measurement
+and compare with [all 12 interiors](gulf-midpoint/interiors.csv).
+The last column gives the lower of the two peak levels at frames
+`b` and `c`, added after review to compare with the 13 dB threshold.
+[Result](../theories/current/gulf-midpoint.md) · Inconclusive.
+
 ## T-34 · One duration per call
 
 [Results](../theories/failed/rubato-consistency.md) · [Plan](rubato-consistency/plan.md) · [Expected output](rubato-consistency/output.txt).
@@ -3945,6 +3985,8 @@ python3 -I experiments/named-spread/check.py "$D/S01/DominicaCodas.csv"
 
 ## Level-invariant physical wearer-vs-other attribution
 
+
+[T-2293 · Scaling and timing did not consistently improve on the simple level gap](id-fourreject.md)
 [T-1418 retired report](../theories/failed/wearer-physics.md) · [Frozen plan](wearer-physics-plan.md) · [SHA-256 manifest](wearer-physics-archives.sha256)
 
 Offline replay (~30 s with 1,000 permutations and 2,000 recording-grouped bootstraps on both panels; zero audio downloads required) and independent zero-shared-code check (pure-NumPy Newton-Raphson solver, exact pairwise Mann-Whitney U AUC, <1 s):
@@ -4309,6 +4351,8 @@ interpretation audit, not a held-out test or biological replication. See the
 
 [T02 · Does a listener follow the sound, or the beat?](#off-beat-starts)
 
+
+[T-2327 · Cross-receiver waveforms for reviewing track assignments](id-weakrecover.md)
 [T-1404 · Endings and events](ending-change/README.md)
 
 [T-1406 · One-sided listening](which-ear/README.md)
@@ -4461,6 +4505,8 @@ Expected: 23,429 typed 3–10-click calls and 672 untyped 11–29-click calls, i
 
 [T-1796 · Bits a second in nine clans](bit-rate/README.md)
 
+
+[T-2333 · Of 61 calls in 15 label–date–type groups, gap shape misassigned 27](id-fourblind.md)
 [T-1784 · Which way sleeping whales face](sleepers-face/README.md)
 
 [T-1850 · The side of rolling killer whales](orca-side/README.md)
@@ -4469,6 +4515,8 @@ Expected: 23,429 typed 3–10-click calls and 672 untyped 11–29-click calls, i
 
 
 [T-2267 · A close runner-up gap did not improve complete-time predictions](id-countambiguity.md)
+
+[T-2294 · A cutoff failed across all paired offers on one stereo tag](id-tagprefix.md)
 [T-1845 · The corkscrew of diving sperm whales](corkscrew/README.md)
 
 [T-1842 · Weber's law in hunting clicks](hunt-weber/README.md)
@@ -43862,7 +43910,7 @@ Expect 194 near and 120 away on May 20 (18 and 16 files), then 29 near and 27 aw
 
 [Page](../discoveries/own-clicks.md) · [Plan, with its dated notes](own-clicks/plan.md) · Output of the test, with calls read afterwards: [the count and the verdicts](own-clicks/count.txt), [a jump or a length](own-clicks/jump.txt), [how the readers misread](own-clicks/made-up.txt), [the second program](own-clicks/recount.txt), [the reasons](own-clicks/reasons.txt), [the blind look](own-clicks/look.txt) · **The forecast at its moment:** [the count](own-clicks/live.txt), asked in a review and planned before the sound was read that way · Asked after the count: [from more sides](own-clicks/around.txt), [is the last click an echo?](own-clicks/echoed.txt), [does a call stand twice?](own-clicks/twice.txt), [do the calls slow down or break off?](own-clicks/slowing.txt) and [the same off Dominica](own-clicks/slowing-dominica.txt), both asked in the review · Tables: every call with its gaps ([first half](own-clicks/calls-1.csv), [second half](own-clicks/calls-2.csv)), the same calls as the other readers have them ([first half](own-clicks/others-1.csv), [second half](own-clicks/others-2.csv)), made-up calls ([Gulf](own-clicks/made-gulf.csv), [Pacific](own-clicks/made-pacific.csv), without a jump: [Gulf](own-clicks/slow-gulf.csv), [Pacific](own-clicks/slow-pacific.csv)), [every call that W01 gets wrong or leaves open, with a reason](own-clicks/reasons.csv), [what the eye wrote down](own-clicks/looks.csv), [the same beside the readers](own-clicks/looked.csv), what each reader had at the moment of its forecast ([first half](own-clicks/live-1.csv), [second half](own-clicks/live-2.csv)), the same for made-up calls ([Gulf](own-clicks/made-live-gulf.csv), [Pacific](own-clicks/made-live-pacific.csv)), [why a forecast is not made at its moment](own-clicks/silent.csv), [603 recordings with size, MD5 and SHA-256](own-clicks/recordings.csv), [how long each of them is](own-clicks/lengths.csv), read from its head by [lengths.py](own-clicks/lengths.py) · [The practice](own-clicks/practice)
 
-**The counts need no sound,** only the tables here, Python 3.10 or later, NumPy, SciPy and Numba, and Matplotlib for the pictures. They take about two minutes.
+**The counts need no sound,** only the tables here, Python 3.10 or later, NumPy, SciPy and Numba, and Matplotlib for the pictures. They take about two minutes. Long tables come in two halves. Those of the calls are cut between two encounters. [T-3316](../theories/current/hunting-rows.md) reads them from an older commit, where the cut lay nine rows later. Joined they are the same to the byte.
 
 ```sh
 D=$(mktemp -d); cd experiments/own-clicks

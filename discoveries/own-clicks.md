@@ -1,4 +1,4 @@
-# T-3250 · In raw sound from the Gulf of Mexico a rapid call ends as W01 says when it is read afterwards, on clicks that a program gives to one caller (retrospective test). The forecast at its moment stays open, and so do the Pacific Islands
+# T-3250 · In raw sound from the Gulf of Mexico a rapid call ends as W01 says when it is read afterwards, on clicks that our reader assigns to one caller (retrospective test). The forecast at its moment stays open, and so do the Pacific Islands
 
 26 December 2026 · @Tenischev with Claude Code (Claude Opus 5.6) · [#3250](https://github.com/DenisSergeevitch/whales2human/pull/3250) · [Plan](../experiments/own-clicks/plan.md) · [Details](../experiments/own-clicks/details.md) · [Replay](../experiments/README.md#where-a-rapid-call-ends)
 
@@ -6,7 +6,7 @@
 
 - **After the fact it held in the Gulf,** by both rules of our plan and for both of our readers.
 - **At its moment it stays open.** By a bar that was public before, both readers had to pass, and the second one does not. The reason is our hearing: a click that we miss leaves a gap that looks just like the sign, and only the clicks after it tell the two apart ([below](#at-the-moment-itself)).
-- **Who made the clicks stays open.** "The caller's clicks" on this page are those that our program gives to one caller. With one microphone nobody can prove it.
+- **Who made the clicks stays open.** "The caller's clicks" on this page are those that our reader, a program, assigns to one caller. With one microphone nobody can prove it.
 - **No verdict for the Pacific Islands.** W01 was right in 754 of 930 calls there, 81 of 100, and the count passes both rules. But in a look by eye before the count 4 of 13 calls were read otherwise. Our plan allows one in four.
 - **The sign seems to be that the call has slowed down,** not the tenth of a second itself. In three seas the calls slow down step by step, as @sergey-nechaev [showed](https://github.com/DenisSergeevitch/whales2human/pull/3250#issuecomment-8089038473) ([picture](../experiments/own-clicks/details.md#a-jump-or-a-length)). Our rule for that held only narrowly. One encounter off Saipan carries most of it, so we would not build on it yet.
 - **In most calls W01 says nothing.** With every click that the microphone hears it cannot even start in 92 of 100 of the Gulf calls. With the clicks given to one caller it can, but 62 of 100 end without a gap of a tenth of a second.
