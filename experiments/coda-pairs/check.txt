@@ -1,0 +1,41 @@
+The list is made again as it stands: True
+
+S19A: 3933 rows
+tags        rows       pairs   usual rule finds   usual rule, other codas   with clocks 20 to 400 s wrong   from the clock, ms
+sw078a/b    182   14       5                  0                         0                             0.0   -143 to -42
+sw078a/c    182   58      21                  9                         0                             0.2   -50 to +16
+sw078b/c     14   58       5                  4                         0                             0.0   -2 to +2
+sw090a/b    333  295     256                176                         3                             0.6   -11 to +10
+sw091a/b    119  128      70                 60                        28                             0.4   -4 to +4
+sw100a/b     47  173       0                  0                         2                             0.0   
+sw106a/b    105   68       0                  0                         0                             0.0   
+sw114a/b      1   50       0                  0                         0                             0.0   
+sw119a/b     95   94      94                 75                         2                             0.2   -6 to +18
+sw133a/b     52  157      10                  9                         0                             0.0   -1 to +1
+all: 461 pairs, 6 of them with a row that holds two codas; the usual rule finds 333 and pairs 35 others; with wrong clocks 1.5; credited to both wearers 51
+rows that are another view of a coda in the table: 454, 11.5%
+pairs in which one row has a click twice and the other has not: 12, in 4 of them the first row
+time between pulses alike within 0.1 ms, which the pairing does not use:
+  pairs found by both           290 of 333, 87%
+  pairs found by time only      91 of 122, 75%
+  pairs found by the rule only  24 of 35, 69%
+  any two codas of these tags  61189 of 144477, 42%
+whole pairs that the rule misses have the same number of clicks 102, another number of clicks 20
+
+dialogues: 3840 rows
+tags        rows       pairs   usual rule finds   usual rule, other codas   with clocks 20 to 400 s wrong   from the clock, ms
+sw078a/b    185   20       5                  0                         0                             0.0   -143 to -42
+sw078a/c    185   59      21                 10                         0                             0.2   -51 to +15
+sw078b/c     20   59       6                  4                         0                             0.0   -4 to +3
+sw090a/b    334  297     256                181                         3                             0.6   -11 to +10
+sw091a/b    119  130      70                 60                        28                             0.4   -4 to +4
+sw100a/b     47  173       0                  0                         2                             0.0   
+sw106a/b    107   68       0                  0                         0                             0.0   
+sw114a/b      1   50       0                  0                         0                             0.0   
+sw119a/b     95   94      94                 75                         2                             0.2   -6 to +18
+sw133a/b     52  158      10                  9                         0                             0.0   -1 to +1
+all: 462 pairs, 0 of them with a row that holds two codas; the usual rule finds 339 and pairs 35 others; with wrong clocks 1.5
+rows that are another view of a coda in the table: 457, 11.9%
+pairs in which one row has a click twice and the other has not: 3, in 0 of them the first row
+
+DominicaCodas: 448 pairs by the numbers of the codas, the usual rule finds 336
