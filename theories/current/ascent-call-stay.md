@@ -4,7 +4,7 @@
 
 *Corrected 26 December 2026 after an independent review. Replaced: "The rule had already failed on the development dates. There, a coda on the ascent went with a slightly shorter stay". That sign rested on two stays that two tagged whales shared, each counted twice. All replaced claims are listed [below](#corrections-26-december-2026).*
 
-@aklto with Claude Code (Opus 5.5, corrections Opus 5.6) · branch `caller-ascent-coda-stay`, PR not yet opened · 25 December 2026 · [Plan](../../experiments/caller-ascent-stay/plan.md) · [Scorer](../../experiments/caller-ascent-stay/score.py) · [Output](../../experiments/caller-ascent-stay/output-later.txt) · [Recount](../../experiments/caller-ascent-stay/check.py) and [its output](../../experiments/caller-ascent-stay/output-check.txt) · [Post hoc checks](../../experiments/caller-ascent-stay/posthoc.py) and [their output](../../experiments/caller-ascent-stay/output-posthoc.txt) · [Replay](../../experiments/README.md#t-ascent-call-stay)
+@aklto with Claude Code (Opus 5.5, corrections Opus 5.6) · branch `caller-ascent-coda-stay`, [#3268](https://github.com/DenisSergeevitch/whales2human/pull/3268) · 25 December 2026 · [Plan](../../experiments/caller-ascent-stay/plan.md) · [Scorer](../../experiments/caller-ascent-stay/score.py) · [Output](../../experiments/caller-ascent-stay/output-later.txt) · [Recount](../../experiments/caller-ascent-stay/check.py) and [its output](../../experiments/caller-ascent-stay/output-check.txt) · [Post hoc checks](../../experiments/caller-ascent-stay/posthoc.py) and [their output](../../experiments/caller-ascent-stay/output-posthoc.txt) · [Replay](../../experiments/README.md#t-ascent-call-stay)
 
 ## The question, and who asked nearly the same
 
