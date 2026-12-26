@@ -1,5 +1,5 @@
 reference: origins exact/baseline/extended, separated minutes and lag
-21 21 21 (3, np.float64(1870.1711)) (3, np.float64(1870.1711))
+21 21 21 (3, 1870.1711) (3, 1870.1711)
 decoys: original origins, baseline/new support, replacement and addition hits (baseline/new)
 0 pm13_061a sw02_238a 0 0 0 0 0 supported 1 1 0 0
 1 pm13_061a sw02_239a 0 0 0 0 0 supported 1 1 0 1

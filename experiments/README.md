@@ -52587,6 +52587,14 @@ pair count then minimum and maximum wins.
 
 ## Broken clocks
 
+[T-1627 · Interleaved trains](interleaved-clock/README.md) · [Plan](interleaved-clock/plan.md) · [Results](interleaved-clock/output.txt). Use the same pinned [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) file outside the checkout with Python 3.11+, NumPy and SciPy. Expect recovery of all 28 replacements, 0 vs 25 with the background intact and no new real offset.
+
+```sh
+python3 -I experiments/interleaved-clock/search.py "$D/clall.txt"
+python3 -I experiments/interleaved-clock/check.py "$D/clall.txt"
+```
+
+
 [Plan](broken-clocks-plan.md) · [T-1627 · Broken trains](../theories/failed/broken-clocks.md) · Python 3.14.8, NumPy 2.5.5 and SciPy 1.18.1.
 
 ```sh

@@ -2,8 +2,8 @@
 import os
 import sys
 from collections import defaultdict
-from hashlib import sha256
-from itertools import combinations
+from hashlib import file_digest
+from itertools import combinations, product
 from pathlib import Path
 
 os.environ["OPENBLAS_NUM_THREADS"] = "1"
@@ -13,17 +13,20 @@ import numpy as np
 from numpy.lib.stride_tricks import sliding_window_view
 
 days = "pm13_061 sw02_238 sw02_239 sw02_240 sw03_165 sw03_197 sw03_206 sw03_249".split()
-data = Path(sys.argv[1]).read_bytes()
-if sha256(data).hexdigest() != "266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2":
-    raise ValueError("Wrong release")
 streams = defaultdict(list)
-for line in data.splitlines()[1:]:
-    _, seconds, name, _ = line.split()
-    tag = name.decode().strip('"')
-    if tag[:-1] in days + ["sw14_119", "sw03_253"]:
-        streams[tag].append(float(seconds))
+selected = set(days + ["sw14_119", "sw03_253"])
+with Path(sys.argv[1]).open("rb") as f:
+    if file_digest(f, "sha256").hexdigest() != "266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2":
+        raise ValueError("Wrong release")
+    f.seek(0)
+    next(f)
+    for line in f:
+        _, seconds, name, _ = line.split()
+        tag = name.decode().strip('"')
+        if tag[:-1] in selected:
+            streams[tag].append(float(seconds))
 times = {key: np.unique(values) for key, values in streams.items()}
-del data, streams
+del streams
 
 
 def eligible(gaps):
@@ -54,10 +57,12 @@ def matches(x, y, parent):
                 continue
             origins = np.arange(len(y)-shift)
             coords = y[origins[:, None]+[first,shift]] - y[origins,None]
-            low = ((coords-.002) // .004).astype(int) @ np.array([2048, 1])
-            for delta in (0, 1, 2048, 2049):
-                left = bins.searchsorted(low + delta)
-                right = bins.searchsorted(low + delta, side="right")
+            centers = (coords // .004).astype(int) @ np.array([2048, 1])
+            # Include the adjacent bins on each side even at a rounding boundary.
+            for dx, dy in product((-1, 0, 1), repeat=2):
+                code = centers + 2048*dx + dy
+                left = bins.searchsorted(code)
+                right = bins.searchsorted(code, side="right")
                 j = np.repeat(origins, right-left)
                 i = np.arange(len(j)) + (left - (right-left).cumsum() + right-left)[j]
                 mask = (np.abs(wanted[i,:2]-coords[j]) <= .002).all(axis=1)
@@ -111,7 +116,7 @@ def compare(x,y):
     return [best(x,y,s) for s in (exact, old | exact, old | new)]
 
 
-def plant(x,y,i):
+def plant(x,y,i,minimum):
     rng = np.random.default_rng(352600+i)
     windows = sliding_window_view(x,8)
     minutes = np.floor(x[:len(windows)]/60).astype(int)
@@ -121,7 +126,7 @@ def plant(x,y,i):
         shift = ((x[0]+x[-1])/2 - (y[0]+y[-1])/2) + rng.uniform(-radius,radius)
         start, end = windows[:,0]-shift, windows[:,-1]-shift
         inside = y.searchsorted(end) - y.searchsorted(start,side="right")
-        ok = valid & (start>=y[0]) & (end<=y[-1]) & (inside>=3)
+        ok = valid & (start>=y[0]) & (end<=y[-1]) & (inside>=minimum)
         choices = separated(minutes[ok])
         if len(choices)>=4:
             break
@@ -149,10 +154,11 @@ for a,b in [("sw14_119a","sw14_119b"), *combinations(sorted(t for t in times if 
     print(a,b,counts(outcome), "near reference", [s is not None and abs(s-1870)<=5 for _,s in outcome],flush=True)
 
 totals = np.zeros((2,3),int)
+minimum = 0 if "--unselected" in sys.argv else 3
 for i,(a,b) in enumerate(controls):
     x,y = times[a],times[b]
     original = compare(x,y)
-    trial = plant(x,y,i)
+    trial = plant(x,y,i,minimum)
     if trial is None:
         print(i,counts(original),"unsupported",flush=True)
         continue

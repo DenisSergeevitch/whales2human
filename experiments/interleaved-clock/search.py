@@ -1,7 +1,7 @@
 """T-1627 follow-up. Search for eight marks with other detections between them."""
 import argparse
 import hashlib
-from collections import defaultdict
+from collections import Counter, defaultdict
 from itertools import combinations, product
 from pathlib import Path
 from runpy import run_path
@@ -85,20 +85,22 @@ def peak(hits, x, y):
         n = len(separated(minutes))
         if n > best:
             best, edge = n, low
-    return best, edge
+    return best, None if edge is None else float(edge)
 
 
-def score(old, x, y):
+def score(old, x, y, collect=None):
     a, b = old.windows(x, 8), old.windows(y, 8)
     exact = set(old.matches(a, b, False))
     base = exact | set(old.matches(a, old.windows(y, 7), True))
     base.update((j, i) for i, j in old.matches(b, old.windows(x, 7), True))
     all_hits = base | set(extended(a, y))
     all_hits.update((j, i) for i, j in extended(b, x))
+    if collect is not None:
+        collect.update(all_hits)
     return len(exact), len(base), len(all_hits), peak(base, x, y), peak(all_hits, x, y)
 
 
-def plant(old, x, y, seed):
+def plant(old, x, y, seed, minimum=3):
     """Same 32 marks on a cleared background and on the intact one."""
     rng = np.random.default_rng(seed)
     starts, _ = old.windows(x, 8)
@@ -108,7 +110,7 @@ def plant(old, x, y, seed):
         lag = center + rng.uniform(-.25, .25) * span
         first, end = x[starts] - lag, x[starts+7] - lag
         inner = np.searchsorted(y, end) - np.searchsorted(y, first, side="right")
-        ok = starts[(first >= y[0]) & (end <= y[-1]) & (inner >= 3)]
+        ok = starts[(first >= y[0]) & (end <= y[-1]) & (inner >= minimum)]
         minutes = (x[ok] // 60).astype(int)
         valid = separated(minutes)
         if len(valid) >= 4:
@@ -121,7 +123,7 @@ def plant(old, x, y, seed):
     keep = np.ones(len(y), bool)
     for a in target:
         keep &= (y < a[0] - .05) | (y > a[-1] + .05)
-    return lag, np.union1d(y[keep], added), np.union1d(y, added)
+    return lag, np.union1d(y[keep], added), np.union1d(y, added), indices, added.reshape(4, 8)
 
 
 def recover(result, expected):
@@ -133,13 +135,58 @@ def slow_gap_screen(t):
     return t[~(np.r_[False, short] | np.r_[short, False])]
 
 
+def diagnose(old, x, y, index, counts, occupancy):
+    lag, _, union, starts, copied = plant(old, x, y, 352600 + index)
+    hits = set()
+    result = score(old, x, union, hits)
+    paths = []
+    for i, actual in zip(starts, copied):
+        intended = x[i:i+8]
+        positions = np.searchsorted(union, actual)
+        gaps = np.diff(actual)
+        if max(abs((intended - intended[0]) - (actual - actual[0]))) > TOL:
+            reason = "time"
+        elif min(gaps) < .1 or max(gaps) > 2 or gaps.std() <= .025:
+            reason = "shape"
+        elif max(np.diff(positions)) > 3:
+            reason = "crowded"
+        else:
+            reason = "ok"
+            if (i, positions[0]) not in hits:
+                raise ValueError("Admissible direct path missed")
+        counts[reason] += 1
+        paths.append(reason)
+        if reason != "ok" and any(k == i and abs(x[k]-union[j]-lag) <= 2 for k, j in hits):
+            counts["other_path_at_same_origin"] += 1
+    trial = plant(old, x, y, 352600 + index, minimum=0)
+    if trial is None:
+        print(index, paths, "unselected unsupported")
+        return [0] * 4
+    shift, replacement, addition, origins, _ = trial
+    for i in origins:
+        inner = y.searchsorted(x[i+7] - shift) - y.searchsorted(x[i] - shift, "right")
+        occupancy[min(3, int(inner))] += 1
+    wins = recover(score(old, x, replacement), shift) + recover(score(old, x, addition), shift)
+    print(index, paths, "support", result[4][0], "unselected hits", *wins, flush=True)
+    return wins
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("clall", type=Path)
     parser.add_argument("--controls-only", action="store_true")
+    parser.add_argument("--diagnose", action="store_true", help="post hoc background checks")
     args = parser.parse_args()
     old, stamps = inputs(args.clall)
     tags = lambda day: sorted(k for k in stamps if k[:8] == day)
+    if args.diagnose:
+        reasons, occupancy = Counter(), Counter()
+        wins = [diagnose(old, stamps[tags(d)[0]], stamps[tags(e)[0]], i, reasons, occupancy)
+                for i, (d, e) in enumerate(combinations(old.DAYS, 2))]
+        print("original paths", dict(reasons))
+        print("unselected, original counts (3 means 3+)", dict(sorted(occupancy.items())))
+        print("unselected replacement and addition hits (baseline/new)", *np.sum(wins, axis=0))
+        return
     control = score(old, *(stamps[k] for k in tags("sw14_119")))
     print("reference: origins exact/baseline/extended, separated minutes and lag")
     print(*control, flush=True)
@@ -154,7 +201,7 @@ def main():
         draws = plant(old, x, y, 352600+i)
         hits = [0, 0, 0, 0]
         if draws is not None:
-            lag, replacement, addition = draws
+            lag, replacement, addition, _, _ = draws
             hits = recover(score(old, x, replacement), lag) + recover(score(old, x, addition), lag)
         counts.append((d, e, blank[3][0], blank[4][0], draws is not None, *hits))
         print(i, a, b, *blank[:3], blank[3][0], blank[4][0],

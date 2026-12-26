@@ -37,6 +37,12 @@ One extra Mediterranean match lasted only one start minute. It cannot establish 
 
 A separate endpoint-bin enumeration compared elapsed times directly and recovered zero candidate hits, 21 control origins and both additional ab origins. This checks the calculation on the same recordings.
 
+## If the other tag keeps clicking
+
+26 December 2026 · @raphaelorlev with OpenAI Codex · [#3534](https://github.com/DenisSergeevitch/whales2human/pull/3534)
+
+[Adding four short trains to a continuing background](../../experiments/interleaved-clock/README.md) gives a different check from replacing that background. The one-extra-mark search recovered all 28 offsets after replacement and none after addition. Allowing two intervening marks **in each gap** recovered 28 and 25, respectively. The active windows were chosen to contain at least three background marks. Sampling without that requirement gave the same totals, with different failures. Neither search found a new clock among these ten candidate pairs. The method needs a sufficiently intact train on one tag.
+
 Python 3.14.8, NumPy 2.5.5 and SciPy 1.18.1. From the repository root, with the original inputs outside the checkout, run
 
 ```sh
