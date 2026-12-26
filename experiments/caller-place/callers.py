@@ -343,6 +343,13 @@ def most(rows, hunting):
     return d.mean(), d.mean() - half, d.mean() + half, len(both), sum(len(a[e]) for e in both), x.mean(), y.mean()
 
 
+def student(x):
+    """Half of the 95% interval of the mean of each column (Student's t)"""
+    from scipy.stats import t as law
+
+    return law.ppf(0.975, len(x) - 1) * x.std(0, ddof=1) / np.sqrt(len(x))
+
+
 def reading(lo, hi, n, rows):
     if rows < ROWS or n < ENCOUNTERS:
         return "too few"
@@ -378,6 +385,32 @@ def after(found, known, name, asked, folder):
             print(
                 f"  {lo} to {hi} {words:26s}{len(k):4d} {100 * np.mean([r['copy'] == '1' for r in k]):3.0f}% {100 * np.mean([float(r['height']) < LOW for r in k]):3.0f}%"
             )
+    hunting, day = sets["hunting"], lambda r: (r["recorder"], r["recording"][:8])
+    print("the same day and as high within 2 degrees, copies of the rows less those of hunting, each encounter the same (asked by @crimeacs):")
+    for words, some, theirs in (
+        ("rows without clear pulses", sets["rows without clear pulses"], hunting),
+        ("calls of sperm whales", sets["calls of sperm whales"], [r for r in calls if r["kind"] == "hunting"]),
+    ):
+        at = collections.defaultdict(list)
+        for r in theirs:
+            at[day(r)].append((float(r["height"]), r["copy"] == "1"))
+        pairs = []
+        for r in some:
+            like = [c for h, c in at[day(r)] if abs(h - float(r["height"])) <= 2]
+            if like:
+                pairs.append((day(r), (r["copy"] == "1") - np.mean(like), (r["copy"] == "1") - np.mean(like) / 2))
+        of, by = encounters([d for d, *_ in pairs]), collections.defaultdict(list)
+        for d, *v in pairs:
+            by[of[d]].append(v)
+        x = np.array([np.mean(v, 0) for v in by.values()])
+        half = student(x)
+        less = [f"{100 * m:+.0f} points ({100 * (m - w):+.0f} to {100 * (m + w):+.0f})" for m, w in zip(x.mean(0), half, strict=True)]
+        print(f"  {words}: {len(pairs)} of {len(some)} rows in {len(x)} encounters, less hunting {less[0]}, less half of hunting {less[1]}")
+    low = [r for r in sets["rows without clear pulses"] if float(r["height"]) < LOW]
+    like = lambda r: np.mean([h["copy"] == "1" for h in hunting if float(h["height"]) < LOW and abs(float(h["loud"]) - float(r["loud"])) <= 2])
+    print(
+        f"rows without clear pulses from lower than {LOW} degrees: {sum(r['copy'] == '1' for r in low)} of {len(low)} have a later copy, {sum(like(r) for r in low):.1f} would if they were hunting from as low and as loud within 2 dB"
+    )
     print(f"rows from lower than {LOW} degrees by the list they come from:")
     for s in sorted(set(source.values())):
         k = [float(r["height"]) < LOW for r in read(name) if r["source"] == s]

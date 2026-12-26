@@ -8,7 +8,7 @@
 
 @lemonleks · [#3312](https://github.com/DenisSergeevitch/whales2human/pull/3312) · by Claude Code (Opus 5.6) · 26 December 2026 · [plan](../../experiments/caller-place/plan.md), public before the test · [output of the test](../../experiments/caller-place/test.txt) · [of the calls](../../experiments/caller-place/open.txt) · [replay](../../experiments/README.md#t-3312-where-are-the-whales-that-call)
 
-**Credit.** The way to tell depth from the echo off the surface, the detector and the array are by @abarsegov, the tables of clicks are [T-2986](../../tools/whale-minutes.md). The first calls there were found by @yesetsissenov ([T-1524](adeon-codas.md)), more by @sergey-nechaev ([#3090](https://github.com/DenisSergeevitch/whales2human/pull/3090)), who asked how deep the caller is. GPT-6.3 Astra attacked the plan and checked this page. Sound: [ADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), University of New Hampshire and JASCO Applied Sciences. Speed of sound: [Argo](../../SOURCES.md#s3312a-argo-floats-near-blake-escarpment).
+**Credit.** The way to tell depth from the echo off the surface, the detector and the array are by @abarsegov, the tables of clicks are [T-2986](../../tools/whale-minutes.md). The first calls there were found by @yesetsissenov ([T-1524](adeon-codas.md)), more by @sergey-nechaev ([#3090](https://github.com/DenisSergeevitch/whales2human/pull/3090)), who asked how deep the caller is. GPT-6.3 Astra attacked the plan and checked this page. @crimeacs counted the result again with a program of his own (Claude Opus 5.6). Sound: [ADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), University of New Hampshire and JASCO Applied Sciences. Speed of sound: [Argo](../../SOURCES.md#s3312a-argo-floats-near-blake-escarpment).
 
 ## Why ask
 
@@ -45,6 +45,7 @@ Three numbers are measured: from how high a call comes in, from how high its cop
 | Hunting clicks in the recordings of the test | 464 | 49% | 64% |
 
 - **Copies put in by calculation** are found. Had the calls been made 200 to 400 m deep, 61 to 71% would show one, if it loses 6 dB more than its longer way costs. At 10 dB more it is 36 to 45%. If it is also scattered by 3 ms, it is 33 to 38% and 20 to 24%.
+- **The two signs are not one.** How high a click comes in also decides how far off its copy stands. @crimeacs therefore compared calls only with hunting clicks from the same day and height, and still found fewer copies, by 23 points (7 to 38). By our count it is 27 points (11 to 42), for the 219 calls that have such a partner. That fewer than half of the calls are like hunting is no longer shown then: less half of hunting it is -8 points (-18 to +2).
 - **From 60 to 200 m we are half blind.** There the copy stands close beside the call, and one of the searches that found the calls leaves such rows out, up to 61% of them. Callers at these depths can be missing here.
 - **Most calls have no place,** 342 of 365, nearly always because we find no copy. That fits a caller high up, but it does not measure one.
 - **Ten of the 373 calls come from low.** Seven of these come from the direction of a hunting whale. They may be calls of hunters, or pieces of hunting.
@@ -60,7 +61,7 @@ At the same two recorders 242 rows like a coda show no clear pulses. T-3198 leav
 
 *All together: 3 of the 225 rows that the click tables have show a copy, and 43 of the 242 come from low. Only encounters with hunting whales count.*
 
-**So by the plan it is not shown that most of these rows were made above the hunting depth.** The list may be a mixture: of the rows by the rule of T-1524 36 of 142 come from low, of the others 7 of 100 ([output](../../experiments/caller-place/after.txt), after the score). That speaks for leaving them out of T-3198 until somebody knows more.
+**So by the plan it is not shown that most of these rows were made above the hunting depth.** The list may be a mixture: of the rows by the rule of T-1524 36 of 142 come from low, of the others 7 of 100. **But hunting alone does not explain the low ones,** as @crimeacs [found](https://github.com/DenisSergeevitch/whales2human/pull/3312#pullrequestreview-6513544629): 1 of 38 has a later copy, and 11 would if they were hunting clicks from as low and as loud. No caller near the surface would come from so low either. Their direction may be wrong, or the search that made the list drops rows with a copy, or something else made them. So they stay out of T-3198 until somebody knows more ([output](../../experiments/caller-place/after.txt), after the score).
 
 **The 72 rows of `BLE2018-508`** are asked in T-3198 although no pulses can be seen there. They stand in five encounters, too few for a test ([output](../../experiments/caller-place/early.txt)). The 18 that can be placed fit best at 150 m or less, like most of the proven calls.
 

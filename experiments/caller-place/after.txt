@@ -11,6 +11,10 @@ loud, dB: how many, with a later copy, from lower than 12 degrees
   26 to 60 rows without clear pulses   25   8%   4%
   26 to 60 calls of sperm whales      126  13%   1%
   26 to 60 hunting                    215  73%  58%
+the same day and as high within 2 degrees, copies of the rows less those of hunting, each encounter the same (asked by @crimeacs):
+  rows without clear pulses: 69 of 225 rows in 19 encounters, less hunting -17 points (-28 to -7), less half of hunting -5 points (-14 to +5)
+  calls of sperm whales: 219 of 365 rows in 17 encounters, less hunting -27 points (-42 to -11), less half of hunting -8 points (-18 to +2)
+rows without clear pulses from lower than 12 degrees: 1 of 38 have a later copy, 11.0 would if they were hunting from as low and as loud within 2 dB
 rows from lower than 12 degrees by the list they come from:
   #3090: 2 of 41
   #3170: 5 of 59
