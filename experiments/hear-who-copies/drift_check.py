@@ -52,7 +52,7 @@ def main():
         x, y = np.array(sorted(d[A])), np.array(sorted(d[B]))
         y[:, 0] += a0 + b0 * y[:, 0]
         for shift in (0, 97.3, 211.3):
-            tb, hit, cov, planted, far = y[:, 0] + shift, [0] * 4, [0] * 4, 0, 0
+            tb, hit, cov, planted, far, names = y[:, 0] + shift, [0] * 4, [0] * 4, 0, 0, []
             for k in range(int(max(x[0, 0], tb[0]) // 30), int(min(x[-1, 0], tb[-1]) // 30) + 1):
                 s = 30 * k
                 if s + 30 > brk + a0:
@@ -65,7 +65,10 @@ def main():
                 g = int(np.searchsorted([10, 50, 150], dz, "right"))
                 b, a = tb[(tb >= s - .8) & (tb < s + 30.8)], x[ia, 0]
                 cov[g] += 1
-                hit[g] += on_line(a, b, s) >= max(8, .3 * min(nA, nB))
+                n = on_line(a, b, s)
+                if n >= max(8, .3 * min(nA, nB)):
+                    hit[g] += 1
+                    names.append(f"{s} s ({n} of {min(nA, nB)}, {dz:.1f} m)")
                 if shift == 0 and g >= 2:
                     late = np.abs(np.interp(a, tb, y[:, 1]) - x[ia, 1]) / 1500
                     far += 1
@@ -73,6 +76,8 @@ def main():
             what = "real lists" if shift == 0 else f"second tag moved {shift:+} s"
             print(f"{A}/{B[-1]} {what}: " + ", ".join(f"{h}/{c}" for h, c in zip(hit, cov))
                   + (f"; planted copies of A's train at 50 m or more, 0 m apart sideways: {planted}/{far}" if shift == 0 else ""))
+            if names:
+                print("  passing blocks (clicks on one line of the smaller list, depth gap): " + "; ".join(names))
 
 
 if __name__ == "__main__":

@@ -153,12 +153,13 @@ the first 090a/b descent (6,090 s, depth gap 8.3 m). **At 50 m or more it
 finds 0 of 458.** With only half of the clicks copied, at random, it finds
 50–67 % of the blocks. A [separate check](../../experiments/hear-who-copies/drift-check-output.txt)
 that scans straight lines of drift gives the same 0 of 458 and finds all 458
-planted trains at 0 m.
+planted trains at 0 m. Under 10 m it also passes the next block of the 119a/b
+descent (4,860 s, 22 of 67 clicks, depth gap 2.3 m).
 
 So on these two pairs no train is copied whole between lists at a gap of 50 m
-or more. Partial copies could be missed, and copies under 30 % of the smaller
-list cannot pass either rule. We have not tested why the double listings stop
-at larger gaps.
+or more, at lags up to 0.8 s (1.2 km of path). Partial copies could be missed,
+and copies under 30 % of the smaller list cannot pass either rule. We have not
+tested why the double listings stop at larger gaps.
 
 ### 19 March 2015
 
@@ -172,8 +173,8 @@ at larger gaps.
   the 2 ms window, so it has the limits shown above.
 - **078c/d do share a train that day.** T-1338 lists it. We find it at an
   offset of 586.553 s, in the 30 s blocks from 21,270 to 21,300 s on 078c, with
-  the two tags at 238 and 245 m. The plan did not include this pair, because
-  078d has no codas in S19A.
+  the two tags at 238 and 245 m. The plan does not mention 078d.
+  It has no codas in S19A, so a coda clock was not possible.
 
 ### 119a/b, other clocks
 
@@ -205,6 +206,9 @@ time, as milliseconds from the frozen clock:
 | Without the last bout | 58 | 3.98 | 28.0–31.3 | +10.5 to +13.5 | 0 of 12 |
 | Last bout only | 17 | 0.17 | 10.5–13.7 | −2.2 to +0.9 | 0 of 12 |
 | Line through all, as T-1940 | 75 | 5.54 | 26.6–29.8 | +1.9 to +5.8 | 0 of 12 |
+
+The line's residual is 5.54 ms here and 5.50 ms in T-1940, because the plan
+takes off two degrees of freedom and T-1940 one.
 
 No clock decides a block under the planned allowance. The choice of clock
 moves the lags by as much as the lags themselves. "The coda clock cannot say
