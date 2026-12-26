@@ -4,6 +4,8 @@
 
 
 [T-2907 · Late rest clock at the record edge](../theories/current/rest-clock-edge.md#replay) · [Plan](recheck-rest-clock-edge/plan.md) · [Score](recheck-rest-clock-edge/score.txt) · [Recount](recheck-rest-clock-edge/check.txt). Use the pinned S429C click file. Expect 445/5,914 versus 445–455/6,298 and +3.53 points across artificial cuts. With `--all-unexposed`, expect 445–460/6,527 and +3.79 points. [Expanded recount](recheck-rest-clock-edge/all-check.txt).
+
+[T-3117 · Signed Gulf echo-slope agreement](../theories/failed/gulf-echo-slope-agreement.md#replay-and-credits) · [Plan](recheck-gulf-echo-slope-agreement/plan.md) · [Score](recheck-gulf-echo-slope-agreement/result.json) · [Independent replay](recheck-gulf-echo-slope-agreement/recount.json). Expect 58 scored bouts and +7.53 pp relative to matched quiet, below the planned +10 pp.
 ## Fifth-click ending from four-gap share order
 
 [T-2990 result](../theories/failed/fifth-click-ending.md) · [Frozen plan](fifth-click-ending/plan.md) · [Blind design check](fifth-click-ending/design.json) · [124-group summary](fifth-click-ending/groups.csv)
@@ -17,6 +19,8 @@ python3 -I experiments/fifth-click-ending/recount.py "$D" "$D/results.json"
 ```
 
 Expect `SELF_TEST PASS` and `PASS 8193 calls 124 groups ORD_SHARE=0.182892 RAW_SORT=0.140071 gain=-0.042821 CI95=[-0.055628,-0.030293] L1O=[-0.044433,-0.041168] decoy_p=1.0000 REFUTED`.
+
+[T-3109 · Offline control](multi-scene/README.md) · [Report](../theories/current/multi-scene.md)
 
 [T-2256 · Search-click phase after a coda](../theories/current/coda-search-phase.md#replay) · [Frozen plan](recheck-coda-search-phase/plan.md). Rebuild the four spent Hawaiian click tables from pinned blobs. Expect 26 eligible opportunities, one matched shift and zero scorable interrupted pairs.
 
@@ -56,6 +60,8 @@ Both commands report 605 joint dives, 205 dorsal clusters, five frozen dorsal op
 [T-2937 · Seven dialogue forecasts](dialogue-seven-forecast/README.md) · [Report](../theories/current/dialogue-seven-forecast.md) · [Selection audit](dialogue-seven-forecast/selection-audit.md) · [Opener bounds](dialogue-seven-forecast/opener-bounds.md) · [Cross-export audit](dialogue-seven-forecast/opener-crosswalk.md) · [Conditional audit budget](dialogue-seven-forecast/opener-audit-budget.md) · [Immediate-transition crosswalk](dialogue-seven-forecast/transition-crosswalk.md) · [Repair issue crosswalk](dialogue-seven-forecast/repair-crosswalk.md) · [Adaptation support](dialogue-seven-forecast/adaptation-support.md) · [Triadic order and prospective design](dialogue-seven-forecast/triad-order.md). Negative family result, differential observed selection, conditional label bounds and agreement without acoustic validation. · [Three physical tags](dialogue-seven-forecast/tag-triad.md): one conditional date, 37 focal-ID windows, no movement score. · [AEON three-track and pace audit](dialogue-seven-forecast/aeon-neighbour.md): strict zero test, acoustic-only nearest gain zero.
 
 [T-2846 · Watkins cross-pair ordinary track audit](watkins-track-crosscheck/README.md) · [Report](../theories/failed/watkins-track-crosscheck.md) · Full-match and [four-click prefix-only](watkins-track-crosscheck/README.md#four-click-prefix-follow-up) engineering gates failed on both main tapes; replay needs six pinned derived gzip tables only.
+
+[T-3110 · Receiver benchmark](multi-split/README.md) · [Report](../theories/current/multi-split.md)
 
 [T-3049 · The diving call on other islands](../theories/current/dive-call-islands.md). With openpyxl and the four public tables: `python3 experiments/dive-call-islands/count.py S28V.xlsx S02.csv S782M.csv S19A.csv` should print [count.txt](dive-call-islands/count.txt), in about a minute. In `experiments/dive-call-islands`: `python3 depth.py S19A.csv ../galapagos-ocean/extensions/dominica/retag_context.csv` ([depth.txt](dive-call-islands/depth.txt)), `python3 old.py ../watkins-masters/clicks` ([old.txt](dive-call-islands/old.txt), under a minute), `python3 boats.py S28V.xlsx` ([boats.txt](dive-call-islands/boats.txt)). `python3 cuts.py 9400*.flac` needs the public cuts of S63W: 10 matches in the true order, 0 to 2 in the orders that change the shape.
 
@@ -565,6 +571,17 @@ Expect nine tests and first overall row beginning
 `overall 123 58 65 44 58 21 0.387850353`, then eight reruns and
 `verdict retire`. Errors are in metres. Use the case header for the
 per-call columns and the summary header for the aggregate rows.
+
+## Paired spacing prefix audit
+
+[T-2913 annotation deadline result](../theories/failed/paired-spacing-prefix.md) · [Frozen plan](recheck-paired-spacing-prefix/plan.md)
+
+Use the locally obtained [ledger-pinned S19A CSV](../SOURCES.md#s19a-retagged-deployment) as RETAG.csv. Both commands require Python 3 and its standard library. Run from the repository root.
+
+    python -I experiments/recheck-paired-spacing-prefix/score.py RETAG.csv
+    python -I experiments/recheck-paired-spacing-prefix/check.py RETAG.csv
+
+Expect 600 opportunities, 123 full-record links, 57 matched-position cases, and five divergences that survive every admitted cutoff, all on 1 April 2015. The independent replay checks 1,848 cutoff evaluations in each of three variants. Add the score command option --private-cases PATH only with a path outside the public tree to save a local audit trail. No audio or movement input is needed.
 
 ## Paired coast
 
@@ -8905,6 +8922,25 @@ Later arrival error rose .823382 → .872037 even as the paired score
 improved. Run `python3 -I experiments/pitch-phase/bound.py` without any
 downloads to check why no fixed shift can pass both score thresholds
 on these later pairs. The sum of the gains is at most .003923.
+
+## T-3114 · Common surface source across four buoys
+
+[Result](../theories/failed/common-surface-source.md) ·
+[Plan and SHA-256s](recheck-common-surface-source/plan.md) ·
+[S09](../SOURCES.md#s09-whalesonic) by Rychen et al., ETH Zürich, CC BY 4.0.
+Python 3.11+ standard library and Git. From the repository root run:
+
+```sh
+python -I experiments/recheck-common-surface-source/score.py
+python -I experiments/recheck-common-surface-source/check.py
+```
+
+Both scripts read the same four published T-1469 TSVs directly from the
+pinned Git revision, including under sparse checkout. At ±1 ms per mark
+and radius 0 m, expect 336 covered pairs, 108 reference passes, 3 separate
+four-buoy passes and 3 linked passes. The independent Decimal check gives
+the same counts and the three witness margins. All 166 selected under-buoy
+mirror controls pass, and their 166 splices also pass.
 
 ## T-2826 · How far does the surface path exclusion go?
 
@@ -58680,6 +58716,17 @@ python -I experiments/recheck-wearer-join-isolation/score.py PATH/retag.csv PATH
 python -I experiments/recheck-wearer-join-isolation/check.py PATH/retag.csv PATH/DominicaCodas.csv
 ```
 
+## T-3115 Svalbard missed-detection bounds
+
+[T-3115](../theories/current/svalbard-missed-windows.md) tests how many click-bearing windows could be missing from the detector labels in the published [T-2918 daily table](https://github.com/DenisSergeevitch/whales2human/blob/305cbbe9e0d59452704299e1af1ae9032ba7a6b4/experiments/svalbard-clock/days.csv). See the [plan](recheck-svalbard-missed-windows/plan.md) and [source credit](../SOURCES.md#s2918s-svalbard-hours-with-sperm-whales). Run from the repository root with Python 3.10 or later.
+
+```sh
+python -I experiments/recheck-svalbard-missed-windows/score.py
+python -I experiments/recheck-svalbard-missed-windows/check.py
+```
+
+Both scripts read the same byte-pinned Git input. If the object is absent, save the original linked CSV without changing line endings and pass its path as the single positional input to each script. Both scripts check the SHA-256. The expected pooled output is 218 dates, observed odds 1391/2367, direction minimum 81, and exact per-date equality with 141 noon plus 60 midnight additions. The checker uses dynamic programming and independent enumeration and reports six passing synthetic cases.
+
 ## T-2805 Chance summary
 
 [T-2805](../theories/current/chance-summary.md) · [Plan](chance-summary/plan.md) · [Table of the 269 pages](chance-summary/pages.csv) · [Counts](chance-summary/count.txt) · [Lookup of the numbers](chance-summary/lookup.txt). Python 3.11 or later, no packages, no input outside this repository
@@ -59189,4 +59236,24 @@ python3 -I $E/s6_years.py $Q
 ```
 
 Fixed seeds, no manual step. The made-up mornings take many minutes, the others seconds to a few minutes.
+
+## T-3112 · A neighbour falls silent
+
+[Result](../theories/failed/silent-neighbour.md) · [plan](silent-neighbour/plan.md) · [program](silent-neighbour/silent.py) · [second program](silent-neighbour/second.py) · [what it can find, corrected](silent-neighbour/power.py) · [what a silence means on tags](silent-neighbour/tags.py) · [looks after the score](silent-neighbour/after.py) · [recordings left out](silent-neighbour/left-out.csv) · [recordings scored before by others](silent-neighbour/seen.csv) · [silences whose sound we looked at](silent-neighbour/results/loudest.csv) · [outputs](silent-neighbour/results)
+
+Python 3 with numpy, scipy and duckdb. The first command downloads the tables of [#2986](https://github.com/DenisSergeevitch/whales2human/pull/2986) into a folder of yours, about 820 MB, and checks them against [inputs.csv](silent-neighbour/inputs.csv). Without `--keep` it removes the large ones again, but the second program needs them. `clall.txt` is the click list of [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales).
+
+```sh
+E=experiments/silent-neighbour; D=your-folder
+python3 $E/silent.py fetch $D tested BLE2018-384 --keep
+python3 $E/silent.py gate $D tested
+python3 $E/silent.py score $D tested --weeks $D/weeks.csv
+python3 $E/second.py $D $D/second tested
+python3 $E/second.py --sum $D/second
+python3 $E/power.py $D
+python3 $E/after.py $D
+python3 $E/tags.py clall.txt $D
+```
+
+The download takes a minute or two, `power.py` about three minutes with six processes, everything else under half a minute each. Expect `any silence       2109 listeners, 153 weeks: +0.0128 (95% -0.0173 to +0.0429), p 0.339`, and from `power.py` [this](silent-neighbour/results/power.txt), `any silence       kept to the end      0%: 1  2%: 9  4%: 25  6%: 61  8%: 85  10%: 96  15%: 100   adds 0.57`. What `silent.py gate` and the second part of `after.py` say about planted turns [is too good](../theories/failed/silent-neighbour.md#what-the-first-version-got-wrong).
 
