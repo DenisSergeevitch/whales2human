@@ -144,3 +144,32 @@ python3 ../count.py collect ../KEEP ../practice.csv calls.csv others.csv
 python3 ../made_up.py read gulf ../practice.csv ../$S ../KEEP 700 800 4 made-gulf.csv
 python3 ../made_up.py read pacific ../practice.csv ../$S ../KEEP 700 800 4 made-pacific.csv
 ```
+
+## Added at 03:42 UTC, before any call of the test was counted or looked at: a fourth rule
+
+The test sound is being read since 03:32 UTC, with the programs of the first commit ([4c320cf](https://github.com/Tenischev/whales2human/commit/4c320cf102ac52ed430f190cf173122d918e1e5c)). None of its calls has been counted or looked at. Meanwhile we asked the calls of the practice what sets the wrong forecasts apart.
+
+W01 takes any gap of 100 ms. But in the calls off Dominica, on which it was found, this gap was a **jump**. We measure it in times of the pace just before it, the middle of the four gaps before (the mean of the two middle ones). Off Dominica it was 1.5 times that pace or more in 73 of the 74 forecasts. On practice 39 of the 169 sure forecasts come without a jump, because the call was slow already:
+
+| Sure forecasts on practice, right ones ([output](practice/jump.txt)) | after a jump | without one |
+| --- | --- | --- |
+| The caller's clicks | 121 of 130 | 22 of 39 |
+| The second reader | 110 of 122 | 18 of 28 |
+
+Nearly all of those without a jump come from one day, 18 June 2011. On that day alone it is 30 of 36 against 20 of 35.
+
+4. **Is the sign a jump, and not a length?** Among the sure forecasts of both seas together, are those after a jump (1.5 times or more) right more often than those without one? *Held:* the lower 95% limit of the difference lies above zero for both readers, and with the misreading taken out the difference is still above zero for both. *Not held:* the lower limit lies above zero for neither reader. All else is *undecided*. It takes at least 30 forecasts in 8 encounters after a jump and 15 in 5 encounters without one, for each reader. The limits come from drawing whole encounters again, 2,000 times, for the misreading the made-up calls, too.
+
+If this rule holds, W01 can be put more sharply: a rapid call ends soon after its pace breaks, and a tenth of a second only marks the place where it does so off Dominica. If it does not hold, the other three rules stand as they are.
+
+**The misreading.** The made-up calls so far have the times of Dominica, so they all jump. [jump.py](jump.py) lays 400 more into the test sound of each sea, as before, with the times of the 37 practice calls of up to 25 clicks that have a sure forecast without a jump. The table of misreadings now has five kinds of calls: right or wrong, after a jump or without one, and no forecast. On practice we did this with 100 calls in each sea. The caller's clicks tell right from wrong as well without a jump as after one: of 100 right ones 43 are read as right and 3 as wrong, of 100 wrong ones 4 as right and 43 as wrong. The rest is open, or has no forecast, or is not found. So the difference on practice is not made by the reader.
+
+We will also show, without a verdict: each sea by itself, the difference within the encounters that have both kinds, the share of right ones by the size of the jump and by the pace before it, and both kinds against the calls that had not slowed.
+
+```sh
+python3 jump.py read gulf test.csv KEEP practice/calls.csv 0 400 4 slow-gulf.csv
+python3 jump.py read pacific test.csv KEEP practice/calls.csv 0 400 4 slow-pacific.csv
+python3 jump.py calls.csv others.csv made-gulf.csv made-pacific.csv slow-gulf.csv slow-pacific.csv > jump.txt
+```
+
+**Every call in which W01 is not right gets a reason,** the first one that fits ([reasons.py](reasons.py)). No verdict hangs on it. Wrong ones: a row of more than 25 clicks; no jump; a jump, and then the call goes on slowly; a jump, and then the quick pace comes back (the middle of the gaps after the wide one is less than 1/1.6 of it). Open ones: a hole that the sound does not settle; a click that could hide in a wide gap.
