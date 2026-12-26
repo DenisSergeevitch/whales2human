@@ -203,3 +203,24 @@ adds held-out likelihood on S04.
 where `D` holds `S19A/dswp-2014-2016-retagged-maor-2025.csv` and `S04/*.xls`.
 A separately written recount, `recount.py`, will rebuild targets and the
 primary gain from the raw files.
+
+## Dated notes after the score (26 December 2026)
+
+The plan above is unchanged. These notes correct what it says about earlier work and data.
+Details are on the [result page](../../theories/failed/tempo-momentum.md).
+
+- **Owner:** @aklto.
+- **Closest work missed.** [#1748, pace after pauses](../../theories/current/pace-reset.md) had
+  already added a multiple of the last change to the last pace on S19A, inside one type and
+  count (.03612 against .03515 for repeating the last pace). So "None tests the sign of the own
+  change" is wrong, and this study is a re-check on other dates.
+- **Disputed credits.** The plan counts the overlaps with sw140a clips 15 and 16 "once".
+  That removes the second view, not the doubt about the caller: nine sw140a codas in those
+  clips are [credited to both wearers](../reply-gap-audio-checks.md). The planned screen
+  cannot see them, because the other sheets are outside the launch list.
+- **Rhythm types.** Competing explanation 3 was left as a limit because S04 has no type labels. S19A has
+  them, so it could have been checked on the fitting dates. It matters for the sign of `e`:
+  [type_mixing.txt](type_mixing.txt).
+- **Already seen.** The owner had scored the click counts of these S04 wearer codas for #3283 the
+  day before this plan. What the plan says about durations stands.
+- "The lane" means the theme assigned to this run: Stage 2 seen from the next call.
