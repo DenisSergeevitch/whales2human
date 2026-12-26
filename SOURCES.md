@@ -8,6 +8,7 @@ This is the ledger for the work published here. The original researchers collect
 
 ## Use log
 
+| 2026-12-26 | @loglapa · [#3509](https://github.com/DenisSergeevitch/whales2human/pull/3509) | T-3509 · [Vertical travel](theories/failed/paired-travel.md) | Reuse DSWP observations via Assayag et al. [S19A](#s19a-retagged-deployment) for roles and timing and Jacobs et al. [S06](#s06-depth-and-posture) v2 for repaired depth on six 2015 tags at ledger hashes and terms. [S3509A](#s3509a-azores-travel-search) checks availability. |
 | Date | Owner and PR | Work | Sources and use |
 | --- | --- | --- | --- |
 | 2026-12-25 | @cheack · [#3062](https://github.com/DenisSergeevitch/whales2human/pull/3062) | [T-1978 · Counting and shared pace](experiments/shared-pace-counting/README.md) | Reuse published tables of @abarsegov made from [SADEON](#sadeon-adeon-4-channel-bottom-lander-acoustic-archive): paces and whales of [#1978](https://github.com/DenisSergeevitch/whales2human/pull/1978) and [#2564](https://github.com/DenisSergeevitch/whales2human/pull/2564) with the programs that found them, and the made-up seas of [#2876](https://github.com/DenisSergeevitch/whales2human/pull/2876). The loss rate 0.88 is from the output of [#2903](https://github.com/DenisSergeevitch/whales2human/pull/2903), not recounted. No audio, no new material. |
@@ -3177,6 +3178,10 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-25 | @GusevV1987 · [#3140](https://github.com/DenisSergeevitch/whales2human/pull/3140) | T-1976 · [Whales off Hatteras placed again from the sound](experiments/adeon/hatteras-from-sound/README.md) | [SADEON](#sadeon-adeon-4-channel-bottom-lander-acoustic-archive): all 251 recordings of HAT 2017-2018 with a listed whale (AMAR381 189, AMAR509 62; 1,004 files, 10 GB), read in full and deleted. All match the MD5 of the archive, 128 also the SHA-256 of [#1976](https://github.com/DenisSergeevitch/whales2human/pull/1976). Names and SHA-256 in [sound.csv](experiments/adeon/hatteras-from-sound/sound.csv). Which recordings, and the bearings to compare with, from the tables of @abarsegov in [#1976](https://github.com/DenisSergeevitch/whales2human/pull/1976). Published: our tracks, pairs and counts. No audio. On 26 December, at [@abarsegov’s invitation](https://github.com/DenisSergeevitch/whales2human/pull/3140#issuecomment-8096798475), we cited their [2017–2018 scores for the makers’ frame](https://github.com/abarsegov/whales2human/tree/28428ece0eac9041c2b45042d3a9cf267092bc8e/journal/frames) using the layout in [#2986](https://github.com/DenisSergeevitch/whales2human/pull/2986) by @lemonleks. We read the summaries and did not rerun that check. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
+
+## S3509A Azores travel search
+
+Pérez-Jorge et al. and Silva et al. (PANGAEA), Martín López et al. (Dryad) and DataCite checked 26 December 2026. [Credits and replay](experiments/paired-travel-archive.md). No new qualifying paired dives identified.
 
 ## S2989A Irish and Scottish recording search
 
