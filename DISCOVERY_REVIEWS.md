@@ -45,6 +45,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 2026-12-25 · @SeiOkami · [#3122](https://github.com/DenisSergeevitch/whales2human/pull/3122). No discovery changed. The [Gulf coda-gap audit](theories/failed/gulf-gap-clock.md) found 0 of 190 original bouts with both endpoint bins after the cue. Timed paths supplied in review recover later slopes for all 190, and adding the first gap still worsens primary prediction error.
 
+2026-12-26 · [#3371](https://github.com/DenisSergeevitch/whales2human/pull/3371) · No discovery changed. [Can one stationary source fit both pressure records?](theories/current/receiver-motion.md) constructs two coherent timing examples on one day. Unknown acceleration and missed rays preclude a claim of caller identity. No change to progress.
+
 *Reviewed 2026-12-25 in [#2802](https://github.com/DenisSergeevitch/whales2human/pull/2802). Added [Before sunrise sperm whales go quiet at some recorders of the Gulf](discoveries/before-sunrise.md) to the discovery table. Seen in one archive, it held in frozen tests at S3 and S9, on mornings already in a table that hinted at it. At S6, the only place new in every way, a first vote passed, and a stricter one after the review of @sergey-nechaev failed: a step from night to day, no hole. One Atlantic recorder of eleven, BC, falls as well. It says when whales are heard, nothing about a listener, so no stage gains a check. The progress bar is unchanged.*
 2026-12-26 · @mussolene with OpenAI Codex · [#3111](https://github.com/DenisSergeevitch/whales2human/pull/3111) · No discovery changed. [Negative control](theories/failed/multi-timing.md) scores a processing method without verified listeners.
 

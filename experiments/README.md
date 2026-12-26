@@ -4200,6 +4200,8 @@ interpretation audit, not a held-out test or biological replication. See the
 
 [T-1406 · One-sided listening](which-ear/README.md)
 
+[T-3371 · Can one stationary source fit both pressure records?](../theories/current/receiver-motion.md) · [Replay](receiver-motion/README.md). One stationary emitter per conversation fits the linked arrivals and both pressure series, allowing abrupt velocity changes.
+
 [T-1409 · Calls at the weekend](weekend/README.md)
 
 [T-2372 · Roll and rhythm](roll-and-rhythm/README.md)
