@@ -1,0 +1,45 @@
+whale 450 m deep and 1000 m away, in mild water seen at 439 m
+    sharp water instead of mild                  -7 m, misfit +0.53 degrees
+    upper 100 m faster, 10 m/s at the surface    -0 m, misfit +0.06 degrees
+    5 m/s faster above 200 m, fading to 400 m    -1 m, misfit +0.18 degrees
+    all layers 40 m deeper                       -1 m, misfit +0.02 degrees
+    lowest 200 m slower, 5 m/s at the floor      -3 m, misfit -0.08 degrees
+    lowest 60 m slower, 2 m/s at the floor       -1 m, misfit -0.05 degrees
+    all water 10 m/s faster                      -2 m, misfit +0.16 degrees
+    recorder tilted by 1 degree                  -8 m, misfit +0.34 degrees
+whale 450 m deep and 1800 m away, in mild water seen at 424 m
+    sharp water instead of mild                 -15 m, misfit +0.77 degrees
+    upper 100 m faster, 10 m/s at the surface    -1 m, misfit +0.11 degrees
+    5 m/s faster above 200 m, fading to 400 m    -2 m, misfit +0.31 degrees
+    all layers 40 m deeper                       -3 m, misfit -0.03 degrees
+    lowest 200 m slower, 5 m/s at the floor      -9 m, misfit -0.23 degrees
+    lowest 60 m slower, 2 m/s at the floor       -4 m, misfit -0.14 degrees
+    all water 10 m/s faster                      -1 m, misfit +0.13 degrees
+    recorder tilted by 1 degree                 -14 m, misfit +0.17 degrees
+whale 450 m deep and 2800 m away, in mild water seen at 392 m
+    sharp water instead of mild                 -32 m, misfit +0.97 degrees
+    upper 100 m faster, 10 m/s at the surface    -2 m, misfit +0.17 degrees
+    5 m/s faster above 200 m, fading to 400 m    -5 m, misfit +0.48 degrees
+    all layers 40 m deeper                       -7 m, misfit -0.08 degrees
+    lowest 200 m slower, 5 m/s at the floor     -19 m, misfit -0.40 degrees
+    lowest 60 m slower, 2 m/s at the floor       -9 m, misfit -0.22 degrees
+    all water 10 m/s faster                      -1 m, misfit +0.09 degrees
+    recorder tilted by 1 degree                 -20 m, misfit +0.08 degrees
+whale 600 m deep and 2800 m away, in mild water seen at 545 m
+    sharp water instead of mild                 -30 m, misfit +1.27 degrees
+    upper 100 m faster, 10 m/s at the surface    -1 m, misfit +0.15 degrees
+    5 m/s faster above 200 m, fading to 400 m    -3 m, misfit +0.42 degrees
+    all layers 40 m deeper                      -13 m, misfit -0.16 degrees
+    lowest 200 m slower, 5 m/s at the floor     -36 m, misfit -0.65 degrees
+    lowest 60 m slower, 2 m/s at the floor      -18 m, misfit -0.39 degrees
+    all water 10 m/s faster                      -1 m, misfit +0.12 degrees
+    recorder tilted by 1 degree                 -28 m, misfit +0.10 degrees
+whale 300 m deep and 1800 m away, in mild water seen at 278 m
+    sharp water instead of mild                 -12 m, misfit +0.48 degrees
+    upper 100 m faster, 10 m/s at the surface    -1 m, misfit +0.12 degrees
+    5 m/s faster above 200 m, fading to 400 m    -3 m, misfit +0.30 degrees
+    all layers 40 m deeper                       -2 m, misfit -0.00 degrees
+    lowest 200 m slower, 5 m/s at the floor      -5 m, misfit -0.14 degrees
+    lowest 60 m slower, 2 m/s at the floor       -2 m, misfit -0.08 degrees
+    all water 10 m/s faster                      -1 m, misfit +0.08 degrees
+    recorder tilted by 1 degree                  -9 m, misfit +0.12 degrees
