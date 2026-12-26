@@ -1,0 +1,27 @@
+cases 2011, A 223, B 214, encounters 38, station-days 54, recordings 254, listeners 648
+beta +3.499615 m (-1.030211 to +7.336282), 4000 resamples; B +3.384299 (-2.742067 to +10.834885)
+decoys: 200 rotations, 69.0 decoy A, mean -0.3374, sd 5.3894, 53 at or above, p 0.2687
+deals: mean +0.1391, sd 3.5778, 360 at or above, p 0.1805
+left out: +2.7267 to +4.2737, 38 above 0; forecast gain +0.01520%
+without ble20180910: +3.8445 (-2.4725 to +8.8110), 153 A in 1546 cases, 37 groups
+2017-2018: +0.7240 (-42.9753 to +3.3961), 80 A in 619 cases, 8 groups
+2018-2019: +9.7697 (+4.0763 to +13.0199), 77 A in 632 cases, 17 groups
+2019-2020: +1.8428 (-8.1202 to +11.4053), 66 A in 760 cases, 13 groups
+verdict REFUTED
+  any_stop: +3.4431 (-0.3767 to +7.5806), 437 A in 2011 cases, 38 groups
+  rising_18: +2.5821 (-7.2594 to +7.6702), 133 A in 2011 cases, 38 groups
+  pooled: -1.5791 (-6.5651 to +6.2957), 223 A in 2011 cases, 38 groups
+  station_days: +3.4996 (-1.5298 to +8.5631), 223 A in 2011 cases, 54 groups
+  raw: -8.4231 (-14.9973 to +0.1891), 223 A in 2011 cases, 38 groups
+  strict: +1.4974 (-2.0793 to +5.1466), 216 A in 1945 cases, 38 groups
+  before: -3.5271 (-8.2309 to +2.9128), 223 A in 2011 cases, 38 groups
+  for_good: +4.6712 (-1.8965 to +8.1895), 178 A in 1966 cases, 38 groups
+  no_new: -1.0097 (-6.8583 to +3.8325), 119 A in 1907 cases, 38 groups
+  heard: +0.8776 (-2.6759 to +6.1690), 223 A in 2011 cases, 38 groups
+  short: -25.0038 (-58.5112 to +3.6671), 26 A in 259 cases, 27 groups
+  long: +4.8665 (+1.1621 to +9.5535), 197 A in 1752 cases, 28 groups
+  near: +2.9638 (-1.4566 to +8.0512), 112 A in 1900 cases, 38 groups
+  far: +3.7551 (-5.4741 to +10.7459), 111 A in 1899 cases, 38 groups
+  no depth in minute s+1: 98 of 321 (A), 99 of 315 (B), 424 of 1999 (N)
+167 of 167 numbers agree with results.json
+PASS

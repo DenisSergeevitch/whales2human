@@ -1,0 +1,40 @@
+$ again.py clall.txt --plan
+67 hunts begun while a companion was hunting, 23 directed pairs, dates {'sw14_119': 6, 'sw15_061': 1, 'sw15_078': 8, 'sw15_090': 2, 'sw15_091': 5, 'sw18_140': 6, 'sw21_215': 7, 'sw02_254': 10, 'pm10_222': 7, 'pm10_228': 15}; spread of B's depth beyond its own past 11%
+  B goes 0% of the way: found in 1% of 360 seas
+  B goes 14% of the way: found in 19% of 360 seas
+  B goes 30% of the way: found in 93% of 360 seas
+  B goes 54% of the way: found in 100% of 360 seas
+
+$ again.py clall.txt --extra
+67 hunts begun while a companion was hunting, 23 directed pairs, dates {'sw14_119': 6, 'sw15_061': 1, 'sw15_078': 8, 'sw15_090': 2, 'sw15_091': 5, 'sw18_140': 6, 'sw21_215': 7, 'sw02_254': 10, 'pm10_222': 7, 'pm10_228': 15}; spread of B's depth beyond its own past 11%
+  B's depth and the depth at which A is hunting: goes +15% of the way, partial r +0.250, with A's other hunts +0.006 (to +0.262), p 0.0586, 67 hunts
+  -> not repeated
+  A hunting for 6 to 15 min: goes +24% of the way, partial r +0.374, with A's other hunts +0.016 (to +0.385), p 0.0565, 31 hunts
+  A hunting for more than 15 min: goes +30% of the way, partial r +0.545, with A's other hunts +0.042 (to +0.498), p 0.0305, 37 hunts
+  only clocks measured from shared clicks or depth: goes -2% of the way, partial r -0.021, with A's other hunts +0.013 (to +0.339), p 0.5735, 45 hunts
+  without sw14_119: goes +15% of the way, partial r +0.248, with A's other hunts +0.021 (to +0.280), p 0.0740, 61 hunts
+  without sw15_061: goes +15% of the way, partial r +0.250, with A's other hunts +0.018 (to +0.274), p 0.0690, 66 hunts
+  without sw15_078: goes +24% of the way, partial r +0.475, with A's other hunts -0.023 (to +0.246), p 0.0010, 59 hunts
+  without sw15_090: goes +15% of the way, partial r +0.249, with A's other hunts +0.011 (to +0.272), p 0.0690, 65 hunts
+  without sw15_091: goes +15% of the way, partial r +0.245, with A's other hunts -0.005 (to +0.256), p 0.0610, 62 hunts
+  without sw18_140: goes +13% of the way, partial r +0.224, with A's other hunts +0.017 (to +0.291), p 0.1140, 61 hunts
+  without sw21_215: goes +13% of the way, partial r +0.208, with A's other hunts -0.045 (to +0.217), p 0.0605, 60 hunts
+  without sw02_254: goes +17% of the way, partial r +0.276, with A's other hunts +0.043 (to +0.322), p 0.0880, 57 hunts
+  without pm10_222: goes +15% of the way, partial r +0.235, with A's other hunts -0.008 (to +0.265), p 0.0775, 60 hunts
+  without pm10_228: goes +3% of the way, partial r +0.041, with A's other hunts +0.035 (to +0.328), p 0.4995, 52 hunts
+
+$ recount.py clall.txt
+63 hunts, 14 pairs: nearer to A's present hunt than to those before and after by +0.0217 (log depth; chance to +0.0199), p 0.034; in 63% of hunts
+
+$ need.py clall.txt   (after the score)
+10 dates like these, about 66 hunts: a pull of 14% is found in 26% of 180 seas
+20 dates like these, about 132 hunts: a pull of 14% is found in 46% of 180 seas
+40 dates like these, about 269 hunts: a pull of 14% is found in 82% of 180 seas
+60 dates like these, about 402 hunts: a pull of 14% is found in 92% of 180 seas
+
+$ review.py clall.txt   (after an internal review)
+  as planned: goes +15%, r +0.250, substitutes +0.006 (to +0.265), p 0.0612, 67 hunts, 42 degrees of freedom
+  2002 without the time of the air guns: goes +17%, r +0.276, substitutes +0.048 (to +0.337), p 0.0988, 59 hunts, 37 degrees of freedom
+  only earlier hunts of A: goes +11%, r +0.195, substitutes +0.100 (to +0.388), p 0.2998, 62 hunts, 37 degrees of freedom
+  only later hunts of A: goes +17%, r +0.272, substitutes +0.004 (to +0.266), p 0.0462, 64 hunts, 39 degrees of freedom
+  only the hunt before and the hunt after: goes +13%, r +0.214, substitutes +0.188 (to +0.428), p 0.4469, 65 hunts, 40 degrees of freedom

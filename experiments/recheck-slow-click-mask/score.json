@@ -1,0 +1,157 @@
+{
+  "input_cases": 804,
+  "input_recordings": 509,
+  "input_weeks": 70,
+  "coverage": {
+    "in_bout": 35555,
+    "valid_phases": 35555,
+    "masked_focal": 10206,
+    "off_mask_focal": 25349,
+    "with_masked_reference": 9957,
+    "dependency_checks": 22497,
+    "defined_residual_changed": 7927,
+    "lost_residual_gate": 481,
+    "restored_residual_gate": 366,
+    "lost_reference_gate": 1346,
+    "lost_reference_gate_accepted_original": 649,
+    "original_residual_admitted": 17907,
+    "clean_residual_admitted": 17143,
+    "shared_residual_admitted": 16777,
+    "original_reference_rejected": 1506
+  },
+  "published_reproduced": true,
+  "original": {
+    "excess": 0.27281728217277823,
+    "se": 0.11909143035667179,
+    "intervals": 16944,
+    "cases": 622,
+    "weeks": 66,
+    "recordings": 432
+  },
+  "clean": {
+    "excess": 0.3362188340031076,
+    "se": 0.1253065237931126,
+    "intervals": 16168,
+    "cases": 600,
+    "weeks": 63,
+    "recordings": 415
+  },
+  "shared_original": {
+    "excess": 0.26286779966075985,
+    "se": 0.13215293751304438,
+    "intervals": 15704,
+    "cases": 584,
+    "weeks": 63,
+    "recordings": 410
+  },
+  "shared_clean": {
+    "excess": 0.38427996712872614,
+    "se": 0.1188334208625679,
+    "intervals": 15704,
+    "cases": 584,
+    "weeks": 63,
+    "recordings": 410
+  },
+  "paired": {
+    "excess": -0.12141216746796622,
+    "se": 0.07136033510246022,
+    "intervals": 15704,
+    "cases": 584,
+    "weeks": 63,
+    "recordings": 410,
+    "interval_95": [
+      -0.2612784242687882,
+      0.01845408933285579
+    ]
+  },
+  "dominant_week": 136,
+  "dominant_week_intervals": 1217,
+  "omit_dominant_week": {
+    "excess": -0.13159458924831427,
+    "se": 0.07669036199559079,
+    "intervals": 14487,
+    "cases": 541,
+    "weeks": 62,
+    "recordings": 382
+  },
+  "by_export": {
+    "2022": {
+      "shared_original": {
+        "excess": 0.26476223020767814,
+        "se": 0.24078691044778164,
+        "intervals": 5866,
+        "cases": 210,
+        "weeks": 28,
+        "recordings": 151
+      },
+      "shared_clean": {
+        "excess": 0.4709327630135578,
+        "se": 0.21729334285583124,
+        "intervals": 5866,
+        "cases": 210,
+        "weeks": 28,
+        "recordings": 151
+      },
+      "paired": {
+        "excess": -0.20617053280588005,
+        "se": 0.1251877151083129,
+        "intervals": 5866,
+        "cases": 210,
+        "weeks": 28,
+        "recordings": 151
+      }
+    },
+    "2023": {
+      "shared_original": {
+        "excess": 0.37757006102433416,
+        "se": 0.236599754519374,
+        "intervals": 5625,
+        "cases": 216,
+        "weeks": 18,
+        "recordings": 140
+      },
+      "shared_clean": {
+        "excess": 0.38374655973509303,
+        "se": 0.17734513105265448,
+        "intervals": 5625,
+        "cases": 216,
+        "weeks": 18,
+        "recordings": 140
+      },
+      "paired": {
+        "excess": -0.006176498710758583,
+        "se": 0.1335614406231784,
+        "intervals": 5625,
+        "cases": 216,
+        "weeks": 18,
+        "recordings": 140
+      }
+    },
+    "2024": {
+      "shared_original": {
+        "excess": 0.10708499649001932,
+        "se": 0.30382435864128376,
+        "intervals": 4213,
+        "cases": 158,
+        "weeks": 17,
+        "recordings": 119
+      },
+      "shared_clean": {
+        "excess": 0.2643405215860629,
+        "se": 0.3042055173403764,
+        "intervals": 4213,
+        "cases": 158,
+        "weeks": 17,
+        "recordings": 119
+      },
+      "paired": {
+        "excess": -0.15725552509604365,
+        "se": 0.09362176432169417,
+        "intervals": 4213,
+        "cases": 158,
+        "weeks": 17,
+        "recordings": 119
+      }
+    }
+  }
+}
