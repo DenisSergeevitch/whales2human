@@ -1,0 +1,17 @@
+calls 2914
+  S04    echo depth  diving      29
+  S04    echo depth  not diving  44
+  S04    no label    not known   753
+  S04    rule        diving      66
+  S07    no label    not known   372
+  S07    rule        diving      58
+  S19A   tag         diving      462
+  S19A   tag         not diving  694
+  S62R   no label    not known   356
+  S62R   rule        diving      80
+measured by a tag as diving 462
+tag labels that differ from sinking faster than .2 m/s in retag_context.csv: 0 of 1156
+rule labels that break the rule: 0 of 204
+tag calls with a fast start: 289 of them diving 270 | diving tag calls without one: 192
+order numbers used twice in a recording: 0 of 1164
+rows of S04 and S62R marked by the source that hold a time: 0
