@@ -40,3 +40,12 @@ Primary saving is mean squared error H minus P (ms²), **equal weight per UTC Mo
 * Call support insufficient below 1,000 decisions, 10 weeks or 3 sites, or when adding 10 ms fails to save ≥1 ms². Otherwise retain this rule as a candidate only at ≥1 ms² saved on real marks, positive lower bootstrap endpoint, lower error than M and the median, fewer than 50 rotations tying or winning, positive gain on every single deletion and the three timing and separation checks with nonempty support. Otherwise retire this specific adjustment on this sample. Irrespective of verdict, if the noiseless 2.2 ms gain misses 1, flag weak small-signal sensitivity. Never infer that listeners do not respond.
 
 No progress check claimed. Verify independently from source rows. Run `python3 -I experiments/frozen-directions/score.py D` with Python 3.13, NumPy 2.3.5, DuckDB 2.0.1 and the 19 Parquet files in D outside the repository. Keep the first plan and report changes.
+
+## 26 December · after the forecast
+
+Two implementations agree on 1,528 decisions. H−P was −18.788 ms² and +0.465 on the retrospective clear-next subset. Do not change the decision. Diagnose whether missing or misattributed marks, unequal week sizes or an oversized phase correction might account for the gap.
+
+1. Keep primary row weights to split the loss by next gap inside the ±50 ms band with and without a close A mark, outside the band above and below, and missing within 1.5 s (put gaps over 1.5 s in this last category). Also give scores reweighting weeks within each subset, and raw unweighted results across rows. Evaluate the linear and quadratic terms in the saving for H+s(P−H), s ≥ 0.
+2. Only now use T-2986's retrospective whale numbers and echo labels, read by file row. In each cone require the six input marks used for the latest five gaps to have one consistent nonnegative track number and no echo. Require different numbers for A and B. Then require B's next mark within 1.5 s to carry the same B number and no echo too. Compare these two subsets, reporting losses. The labels reuse the same audio. They can depend on future marks and cannot independently verify an animal.
+
+These are post hoc checks. No tuning or new claim of prediction in a selected subset.
