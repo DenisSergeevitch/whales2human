@@ -46336,6 +46336,13 @@ python3 longer.py whales BLAKE WHALES.csv 8 && python3 longer.py join known.csv 
 python3 known.py find blake-codas.csv KNOWN.pkl 8 OTHERS BLAKE && python3 known.py moved KNOWN.pkl     # moved times only
 ```
 
+**Real codas added at moved moments**, for [T-3198](https://github.com/DenisSergeevitch/whales2human/pull/3198). `ANSWER.py` is `experiments/coda-answer/answer.py` of that request at `9c82159378`, `CLICKS` the folder with the two tables of the release.
+
+```sh
+python3 chosen.py read ANSWER.py chosen.csv.gz | diff - <(tail -n +3 chosen.txt) && echo the same
+python3 chosen.py ANSWER.py CLICKS CODAS.py LIST.json,BLAKE.json CHOSEN.csv 8 40     # from the sound of 69 recordings, 17 minutes
+```
+
 `OTHERS` is the folder that `whale-minutes/listen.py` made, with only the recorders at 16 kHz and without Blake Escarpment.
 
 ## Side by side, the 4 ms limit

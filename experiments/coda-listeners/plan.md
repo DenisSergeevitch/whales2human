@@ -180,3 +180,17 @@ All together 243 of 490 rows are probably a sperm whale's ([blake-codas.csv](bla
 All clicks of the 250 recordings are in [this release](https://github.com/lemonleks/whales2human/releases/tag/coda-clicks), in the form of the click tables of T-2986.
 
 **A proposal for the next plan: does the listener turn its head?** A sperm whale clicks in a narrow beam, so its clicks would become louder or fainter at once. At moved times half of the listeners change by less than 1.6 dB within some seconds, and 4% by more than 6 dB. If 10 in 100 changed by 10 dB more, 97 in 100 tries would see it ([program](loudness.py), [output](loudness.txt)). Moved times only.
+
+**Does the choice of rows make the others silent, and what does a coda do to the detector?** Asked by [T-3198](https://github.com/DenisSergeevitch/whales2human/pull/3198) of @sergey-nechaev, 26 December, 06:14 UTC ([program](chosen.py), [output](chosen.txt)). A coda is easier to find when the whales around it are quiet. So we cut 191 of the codas asked there out of the sound, click by click, and added them at 17,539 random moments, 25 s and more from every row like a coda. Then everything was heard and searched again. Over 37% of them lies a row from the same direction with clear pulses.
+
+| At these 37%, less what the whales usually do at all added codas | the choice alone | with what the coda does to the detector |
+| --- | ---: | ---: |
+| falls silent, points | +0.4 (−0.5 to +1.3) | +0.6 (−0.3 to +1.6) |
+| loudness, dB | −0.03 (−0.07 to +0.03) | −0.03 (−0.07 to +0.03) |
+| pace | −0.06% (−0.29 to +0.24) | −0.08% (−0.31 to +0.23) |
+| score of the course | −0.003 (−0.018 to +0.013) | not measured |
+
+- **Both are small beside the limits of T-3198** (10 points, 0.7 dB, 6%, a quarter of the whales turning).
+- **The detector alone:** of 18,938 listeners 34 fall silent only in the sound with the coda and 5 only without it, +0.15 points.
+- **What this cannot tell:** all added codas had been found once. Of a coda that no rule finds, however quiet it is, we know nothing. Listeners were chosen in the sound without added codas. Each listener weighs the same, also for the pace, and the two recorders at 8,000 samples a second are not in it.
+- GPT-6.3 Astra counted it again from the table with its own program and found the same.
