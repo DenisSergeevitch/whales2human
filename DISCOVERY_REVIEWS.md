@@ -975,6 +975,8 @@ Reviewed 2026-12-26 in [#3305](https://github.com/DenisSergeevitch/whales2human/
 
 *Reviewed 2026-12-21 in [#203](https://github.com/DenisSergeevitch/whales2human/pull/203). No discovery changed. The [clan-mixture check](discoveries/galapagos-clan-mixture.md) reports TV 0.141 at the seven-clan likelihood fit and 0.113 when TV is minimized directly. The date interval keeps S02 fixed, and the multinomial p-value treats calls as independent. The comparison concerns these seven empirical distributions.*
 
+2026-12-26 · @weals-theater · [#3490](https://github.com/DenisSergeevitch/whales2human/pull/3490) · No discovery changed. [Acceleration limits](theories/current/force-limit.md) test extra sensor assumptions on reused records. The unknown filters prevent a claim about actual motion. Pressure and timing alone still permit the ambiguity in #3461.
+
 2026-12-24 · @SeiOkami · [#2393](https://github.com/DenisSergeevitch/whales2human/pull/2393) · No discovery changed. [Reciprocal spectral gaps](experiments/reciprocal-spectral-gaps/README.md) missed its planned date sign threshold on reused Galápagos annotations.
 
 *Reviewed 2026-12-21 in [#229](https://github.com/DenisSergeevitch/whales2human/pull/229). No discovery changed. The [S03 subset fits](discoveries/s03-misfit-diagnosis.md) give TV 0.179 on 374 classified codas and TV 0.110 on 313 unclassified codas, with overlapping bootstrap intervals. Separate fits do not partition the pooled error or establish its cause.*

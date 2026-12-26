@@ -990,6 +990,8 @@ wins in disagreements (29 and 54).
 
 ## Paired rise
 
+[T-3490 · A bound from two tag sensors with unknown gain](force-limit/README.md) · [Result](../theories/current/force-limit.md). Exact joint exclusions in 284 of 4,657 controls, including 50 missed by both separate tests. Four-sample averages with unrestricted rotation can hide zero point acceleration.
+
 [T-2650 result](../theories/failed/paired-rise.md) · [Frozen plan](paired-rise-plan.md) · [2024 release replay](paired-rise-archive.md)
 
 Use the [paired swing download](#paired-swing) with the S19A CSV and
