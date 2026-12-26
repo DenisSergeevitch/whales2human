@@ -1,4 +1,4 @@
-"""Ships near five recorders in the Gulf of Maine: which way do they look, and which way round do their bearings run? Rules and steps are those of ships.py.
+"""Ships near eight recorders in and before the Gulf of Maine: which way do they look, and which way round do their bearings run? Rules and steps are those of ships.py.
 
   python3 gulf.py days WORK SET [K N]        ships near the recorders. About 300 MB pass through for a day. K N: only every Nth day from the Kth on, to run side by side
   python3 gulf.py passes WORK SET            the recordings in which one ship passes and no other is near
@@ -7,8 +7,9 @@
   python3 gulf.py north                      do the directions point to where the ships are? North as in ships.py, with the level hydrophones as in gulf/recorders.csv and swapped
 
 SET. @abarsegov named days before anybody had looked, to learn how much four recorders turn (his plan-ships-gulf.md, 464ca6973aa): named (31 days), before (the day before each) and
-after (the day after). before2 and after2 (two days before and after) are ours, because his days gave few ships. A day that was there already does not come twice. ours: the 20 days
-with most whales at AE22023-705 (days.csv), a recorder of our own table. Two of the others were down on the same days.
+after (the day after). before2 and after2 (two days before and after) are ours, because his days gave few ships. A day that was there already does not come twice. ours: for the four
+recorders of our own table that lie here. The 20 days with most whales at AE22023-705 (days.csv), on which two of his recorders were down too, and at the Northeast Channel (2022, 2023,
+2024) every third day from June to September, because ship positions reach it on some summer days only.
 
 gulf/                     ships-heard.csv.gz and ships-passed.csv.gz by his plan: his three sets, the first 16 ships of each recorder
 gulf/all, gulf/ours       every ship of his days and of the rings around them; every ship of our 20 days
@@ -40,6 +41,7 @@ import ships
 ships.FAR_PLACES |= {"Jordan Basin": 10, "Wilkinson Basin": 10}  # km, as for the other places of the Gulf
 FOLDER, MOST = "aeon/audio/{0}/aeon_{0}_{1}.1-2-3-4.16000/audio/", 16
 SITE = {"AEON4-504": "aeon4", "AEON4JOB-929": "aeon4-job", "AEON2ECS-507": "aeon2-ecs", "AEON5WIB-696": "aeon5-wib", "AE22023-705": "aeon2-ecs"}
+SITE |= {"2022": "aeon1", "2023": "aeon1-nec", "2024": "aeon1-nec"}
 DAYS = {
     "AEON4-504": "20220425 20220426 20220524 20220529 20220603 20220613 20220618 20220814 20220824 20220825 20220908",
     "AEON4JOB-929": "20230411 20230413 20230613 20230622 20230623 20230709 20230714 20230722 20230912",
@@ -53,9 +55,10 @@ PLAN = ("named", "before", "after")
 
 def wanted(which):
     """For each recorder the days of this set that no earlier set holds"""
-    if which == "ours":
-        return {recorder: set(OURS.split()) for recorder in ("AE22023-705", "AEON4JOB-929", "AEON5WIB-696")}
     beside = lambda days, n: {(datetime.datetime.strptime(d, "%Y%m%d") + datetime.timedelta(n)).strftime("%Y%m%d") for d in days.split()}
+    if which == "ours":
+        summers = {year: set().union(*(beside(year + "0601", n) for n in range(0, 122, 3))) for year in ("2022", "2023", "2024")}
+        return summers | {recorder: set(OURS.split()) for recorder in ("AE22023-705", "AEON4JOB-929", "AEON5WIB-696")}
     earlier = list(SETS.values())[: list(SETS).index(which)]
     return {recorder: beside(days, SETS[which]).difference(*(beside(days, n) for n in earlier)) for recorder, days in DAYS.items()}
 
@@ -106,27 +109,17 @@ def tables(work):
         csv.writer(f, lineterminator="\n").writerows([("recorder", "recording", "set", "place_in_order", "km"), *his, *ours])
 
 
-def swap(folder, out):
-    """The same directions with the two level arms swapped"""
-    shutil.copy(folder / "ships-passed.csv.gz", out)
-    with gzip.open(folder / "ships-heard.csv.gz", "rt") as f, gzip.open(out / "ships-heard.csv.gz", "wt", newline="") as g:
-        rows = csv.DictReader(f)
-        new = csv.DictWriter(g, rows.fieldnames, lineterminator="\n")
-        new.writeheader()
-        new.writerows(r | {"x": r["y"], "y": r["x"]} for r in rows)
-
-
 def north():
+    """For both ways in which the level hydrophones can stand. The other way round a bearing b is 90 - b, a lean stays where it is, and all recordings are fitted anew"""
     for folder in (OUT / "all", OUT / "ours"):
-        with tempfile.TemporaryDirectory() as t:
-            swap(folder, pathlib.Path(t))
-            for name, where in (("level hydrophones as in gulf/recorders.csv", folder), ("the other way round", pathlib.Path(t))):
-                print(f"gulf/{folder.name}, {name}")
-                ships.HERE = where
-                for recorder, some in ships.load().items():
-                    row = ships.score(recorder, some)
-                    numbers = " ".join(f"{k} {v}" for k, v in row.items() if v != "" and k != "recorder")
-                    print(f"  {recorder:12s} {numbers} | north {'given' if ships.sure(row) else 'not given'} by the rule of ships.py", flush=True)
+        ships.HERE = folder
+        loaded = ships.load()
+        for name, other in (("level hydrophones as in gulf/recorders.csv", False), ("the other way round", True)):
+            print(f"gulf/{folder.name}, {name}")
+            for recorder, some in loaded.items():
+                row = ships.score(recorder, [p | {"bearing": ships.turn(90 - p["bearing"])} for p in some] if other else some)
+                numbers = " ".join(f"{k} {v}" for k, v in row.items() if v != "" and k != "recorder")
+                print(f"  {recorder:12s} {numbers} | north {'given' if ships.sure(row) else 'not given'} by the rule of ships.py", flush=True)
 
 
 if __name__ == "__main__":
