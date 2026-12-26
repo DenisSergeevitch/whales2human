@@ -55496,6 +55496,15 @@ found 5/52 vs 0.95202 and recovered 10/171.
 
 ## T-2506 Called over
 
+[Immediate-stop audit](../theories/failed/pending-stop.md) · [plan](pending-stop/plan.md).
+With the S19A file listed below, Python 3.12 standard library only.
+Expect 1/16 in the earlier check and 0/19 on 2,205 prefix decisions.
+
+```sh
+python3 -I experiments/pending-stop/audit.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv"
+python3 -I experiments/pending-stop/check.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv"
+```
+
 [Result](../theories/failed/called-over.md) · [plan](called-over/plan.md) · [program](called-over/score.py), [output](called-over/output.txt), [made-up copies](called-over/worlds.txt) · [after the score](called-over/posthoc.py), [output](called-over/posthoc.txt) · [second count](called-over/recount.py), [output](called-over/recount.txt) · [review](called-over/check.py), [output](called-over/check.txt) · [bunched reactions](called-over/check_clustered.py), [output](called-over/check_clustered.txt) · before a rounding fix: [output](called-over/output-before-fix.txt), [copies](called-over/worlds-before-fix.txt).
 
 Python 3.11 or newer with `xlrd==2.0.2`, and `numpy` for the second count. Nothing is fetched. `$D` holds, under these names:
