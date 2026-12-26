@@ -22,6 +22,8 @@
 
 2026-12-25 · @crimeacs · [#3049](https://github.com/DenisSergeevitch/whales2human/pull/3049) · No discovery changed and the progress bar is unchanged. [The diving call of Dominica on other islands](theories/current/dive-call-islands.md) is exploratory and has no depth outside Dominica. Corrected the same day: the call is not new, it is on tapes of 1990 and 1994.
 
+2026-12-26 · @loglapa · [#3336](https://github.com/DenisSergeevitch/whales2human/pull/3336) · No discovery changed. T-3336 · [One forecast per call](theories/failed/paired-once.md) lost to persistence under equal date weights. No progress check changed.
+
 
 
 *Reviewed 2026-12-23 in [#1919](https://github.com/DenisSergeevitch/whales2human/pull/1919) by @SeiOkami. No discovery changed and the progress bar is unchanged. [Crowding and planted coda recovery](theories/current/hawaii-crowding.md) is inconclusive under its plan: any-run mean -0.011, only 2/5 encounters negative, and leaving out 19 July flips the mean to +0.029; coda-run and exact-whole means are positive. Post-score diagnostics show quiet-made recovery at 99.7% and the July 19 crowded cells have small denominators. This is an exploratory detector audit using a minute-level direction proxy, not event-level masking or whale behavior.*
@@ -68,6 +70,10 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-24 in [#2731](https://github.com/DenisSergeevitch/whales2human/pull/2731). No discovery changed and the progress bar is unchanged. [A sperm whale does not keep its clicks off the echo of the surface](theories/failed/own-echo.md): a planned test on 115 tags, sharp and negative. It concerns one whale and its own echo, not a listener. Revised 2026-12-25: the test counts any later click near the echo, not only the next one as first written. The next click alone gives the same answer.*
 
 *Reviewed 2026-12-24 in [#2573](https://github.com/DenisSergeevitch/whales2human/pull/2573). No discovery changed and the progress bar is unchanged. [Do humpback whales answer each other?](theories/failed/hump-answer.md): a planned vote passed, the planned claim is withdrawn and the callers are unresolved, since loudness is a poor sign of the caller when whales are close.*
+
+
+
+2026-12-26 · [#3264](https://github.com/DenisSergeevitch/whales2human/pull/3264) · No discovery changed. [Forecasting a third number](theories/current/before-third.md) found no warning gain in S19A. Two matching four-start sequences disagree about a third number. Caller identity remains unresolved and no progress check changes.
 
 *Reviewed 2026-12-24 in [#2474](https://github.com/DenisSergeevitch/whales2human/pull/2474). No discovery changed and the progress bar is unchanged. [Resting humpbacks and the magnetic field](theories/failed/rest-compass.md): a planned test failed. No call between whales.*
 
@@ -136,6 +142,10 @@ Reviewed 2026-12-26 in [#3300](https://github.com/DenisSergeevitch/whales2human/
 
 2026-12-24 · @loglapa · [#2658](https://github.com/DenisSergeevitch/whales2human/pull/2658) · No discovery changed. T-2658 · [Stretched middle and brief slowdown](theories/failed/paired-minimum.md) raised error in both duration groups. No progress check changed.
 
+
+
+2026-12-26 · [#3290](https://github.com/DenisSergeevitch/whales2human/pull/3290) · No discovery changed. [The two quartets](theories/current/four-sources.md) remain ambiguous under the two-recorder pulse test. The conditional third group in the second bout depends on one series. No verified count or change in progress.
+
 2026-12-24 · @loglapa · [#2665](https://github.com/DenisSergeevitch/whales2human/pull/2665) · No discovery changed. T-2665 · [Gap position and delayed following](theories/failed/paired-delay.md) lost to unconditional delay and B alone. No progress check changed.
 
 2026-12-24 · @loglapa · [#2667](https://github.com/DenisSergeevitch/whales2human/pull/2667) · No discovery changed. T-2667 · [Rhythm and changes in vertical pace](theories/failed/paired-surprise.md) lost to always raising the forecast. No progress check changed.
@@ -147,6 +157,10 @@ Reviewed 2026-12-26 in [#3293](https://github.com/DenisSergeevitch/whales2human/
 2026-12-24 · @loglapa · [#2670](https://github.com/DenisSergeevitch/whales2human/pull/2670) · No discovery changed. T-2670 · [Closely spaced calls and pace matching](theories/failed/paired-context.md) raised error overall. No progress check changed.
 
 2026-12-25 · @alitsvin · [#3138](https://github.com/DenisSergeevitch/whales2human/pull/3138) · No discovery changed. [T-3138](theories/current/id-masterpeak.md) · The fourth channel matched 53 of 75 sequences from three channels across two reused tapes. None of the 967 shifts yielded a full match. The clock adjustment on 90040 assumes a shared clock for two channels. Delay agreement can reflect echoes or the same event on several receivers. A match does not establish a unique animal.
+
+
+
+2026-12-26 · [#3237](https://github.com/DenisSergeevitch/whales2human/pull/3237) · No discovery changed. [First or returning third number](theories/current/first-or-back.md) found no gain over the short rule on FORK. One decision elsewhere supplies the full advantage in two blocks from one date. No independent trio verification or progress change.
 
 *Reviewed 2026-12-24 in [#2498](https://github.com/DenisSergeevitch/whales2human/pull/2498). No discovery changed and the progress bar is unchanged. [The beat of resting humpbacks](theories/current/hump-heart.md): a planned prediction about the heartbeat of [T-1773](theories/current/sleeping-heart.md) held in another kind of whale. No call between whales.*
 
@@ -5786,6 +5800,8 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 2026-12-26 · @ivan-magda with OpenAI Codex · [#3152](https://github.com/DenisSergeevitch/whales2human/pull/3152) · No discovery changed. [T-3152](experiments/forced-approaches/README.md) limits the single-return comparison in T-1242 on reused dates. It establishes no identified listener response and changes no progress check.
 
 2026-12-26 · @ivan-magda · [#3156](https://github.com/DenisSergeevitch/whales2human/pull/3156) · No discovery changed. The [three directional leads](experiments/buzz-hunt-control/README.md) were selected on two previously scored dates. They lack verified arrivals and leave the overall T-2061 failure and listener stage unchanged.
+
+2026-12-26 · @ivan-magda · [#3252](https://github.com/DenisSergeevitch/whales2human/pull/3252) · No discovery changed. [T-3252](theories/failed/search-before-strokes.md) reproduces the stroke comparison on one reused Norwegian pair. The extra decline failed after matching search activity and no comparison also matched movement closely. No progress check changed.
 
 2026-12-26 · @sliday with Codex · [#3146](https://github.com/DenisSergeevitch/whales2human/pull/3146) · No discovery changed. The [T-2960 audit](theories/current/transit-dive-boundaries.md) supports an ascent excess in detection gaps at comparable depths on reused tags. We withdraw the earlier fork interpretation of unmarked gaps as proof of silence. No translation check changed.
 
