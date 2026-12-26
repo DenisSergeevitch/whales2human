@@ -1,0 +1,184 @@
+input sha256 17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856
+rows 3933, missing Focal excluded 157
+excluded duplicate/echo listings: 0
+
+=== PRIMARY 20 ms, all dates ===
+cases 673 dates 14 tags 20 C=1 331 sum p_hat 335.94
+A1 R = 0.985  95% date CI 0.863 to 1.171  pass=True
+mark distance bins (ms) 0-1,1-5,5-10,10-20,20-40 observed: [192, 42, 83, 233, 479] expected: [np.float64(26.9), np.float64(108.0), np.float64(135.0), np.float64(268.0), np.float64(491.1)] ratio: [np.float64(7.12), np.float64(0.39), np.float64(0.61), np.float64(0.87), np.float64(0.98)]
+hidden-click gaps near a wearer click: observed 78 expected 84.8
+cases with a mark pair under 1 ms: 152
+A2 o_n     n=673 diff=+1.0226 SMD=+0.292 perm p=0.0002
+A2 o_dur   n=673 diff=-0.0685 SMD=-0.205 perm p=0.1514
+A2 prior   n=673 diff=-0.1265 SMD=-0.258 perm p=0.0050
+A2 ofirst  n=673 diff=+0.0151 SMD=+0.030 perm p=0.7828
+A2 ltprev  n=628 diff=-0.0335 SMD=-0.061 perm p=0.5191
+A2 later   n=673 diff=+0.1228 SMD=+0.311 perm p=1.0000
+A2 pass=False (min p 0.0002)
+eligible (W type != O type): 319 with next wearer coda: 281 abstain (no next coda in 10 s): 38
+Y rate C=1: 0.127 (n=166) C=0: 0.078 (n=115)
+OUTCOME MH risk difference +0.0485  95% date CI -0.1116 to +0.1171  SE 0.0548  one-sided perm p=0.8768
+F copy excess E = +0.0252 (Y 0.1068 vs decoy 0.0816, n=281)  95% date CI +0.0087 to +0.0610
+F MDE = 0.1533  verdict = too weak
+PLACEBO (W starts first, W type == O type) n=348 RD -0.1455  95% date CI -0.2678 to +0.0970
+STAGE 5 found passes: False
+
+per date: date cases C=1 sum_p_hat eligible_with_next Y_C1 Y_C0
+2014-04-16 34 20 21.5 30 3/16 0/14
+2014-04-24 10 1 3.5 1 0/0 1/1
+2014-04-29 9 3 4.4 4 0/1 1/3
+2015-03-02 263 104 127.4 113 6/52 4/61
+2015-03-19 49 28 19.6 17 2/10 0/7
+2015-03-26 103 46 44.3 23 3/19 0/4
+2015-03-31 70 38 33.1 21 0/17 1/4
+2015-04-01 40 35 27.8 13 2/10 0/3
+2015-04-07 6 4 4.5 2 1/2 0/0
+2015-04-10 41 31 23.8 24 3/21 1/3
+2016-04-12 25 6 10.3 15 1/5 0/10
+2016-04-24 2 0 1.4 1 0/0 0/1
+2016-05-12 13 10 8.6 12 0/10 0/2
+2016-05-13 8 5 5.8 5 0/3 1/2
+
+=== development dates (before 2015-04-01) ===
+cases 538 dates 7 tags 11 C=1 240 sum p_hat 253.67
+A1 R = 0.946  95% date CI 0.834 to 1.171  pass=True
+A2 o_n     n=538 diff=+1.0089 SMD=+0.279 perm p=0.0010
+A2 o_dur   n=538 diff=-0.0376 SMD=-0.118 perm p=0.3397
+A2 prior   n=538 diff=-0.1400 SMD=-0.287 perm p=0.0090
+A2 ofirst  n=538 diff=-0.0282 SMD=-0.056 perm p=0.5225
+A2 ltprev  n=508 diff=-0.0419 SMD=-0.072 perm p=0.5275
+A2 later   n=538 diff=+0.0000 SMD=+nan perm p=1.0000
+A2 pass=False (min p 0.0010)
+eligible (W type != O type): 238 with next wearer coda: 209 abstain (no next coda in 10 s): 29
+Y rate C=1: 0.122 (n=115) C=0: 0.074 (n=94)
+OUTCOME MH risk difference +0.0791  95% date CI -0.0703 to +0.1514  SE 0.0551  one-sided perm p=0.9770
+F copy excess E = +0.0098 (Y 0.1005 vs decoy 0.0907, n=209)  95% date CI -0.0077 to +0.0350
+F MDE = 0.1544  verdict = too weak
+PLACEBO (W starts first, W type == O type) n=281 RD -0.2251  95% date CI -0.3049 to +0.0042
+STAGE 5 found passes: False
+
+=== later dates (2015-04-01 on) ===
+cases 135 dates 7 tags 9 C=1 91 sum p_hat 82.27
+A1 R = 1.106  95% date CI 0.747 to 1.241  pass=True
+A2 o_n     n=135 diff=+1.2156 SMD=+0.357 perm p=0.2557
+A2 o_dur   n=135 diff=-0.0888 SMD=-0.258 perm p=0.0739
+A2 prior   n=135 diff=-0.0036 SMD=-0.007 perm p=1.0000
+A2 ofirst  n=135 diff=+0.1088 SMD=+0.220 perm p=0.2148
+A2 ltprev  n=120 diff=-0.0450 SMD=-0.119 perm p=0.7512
+A2 later   n=135 diff=+0.0000 SMD=+nan perm p=1.0000
+A2 pass=True (min p 0.0739)
+eligible (W type != O type): 81 with next wearer coda: 72 abstain (no next coda in 10 s): 9
+Y rate C=1: 0.137 (n=51) C=0: 0.095 (n=21)
+OUTCOME MH risk difference -0.0037  95% date CI -0.3108 to +0.1448  SE 0.1146  one-sided perm p=0.0959
+F copy excess E = +0.0698 (Y 0.1250 vs decoy 0.0552, n=72)  95% date CI +0.0275 to +0.1353
+F MDE = 0.3209  verdict = too weak
+PLACEBO (W starts first, W type == O type) n=67 RD +0.1579  95% date CI -0.2827 to +0.5857
+STAGE 5 found passes: False
+
+=== one tag per date ===
+cases 585 dates 14 tags 14 C=1 264 sum p_hat 279.86
+A1 R = 0.943  95% date CI 0.833 to 1.149  pass=True
+A2 o_n     n=585 diff=+1.1436 SMD=+0.308 perm p=0.0010
+A2 o_dur   n=585 diff=-0.0474 SMD=-0.146 perm p=0.2458
+A2 prior   n=585 diff=-0.1168 SMD=-0.238 perm p=0.0060
+A2 ofirst  n=585 diff=-0.0026 SMD=-0.005 perm p=0.9850
+A2 ltprev  n=551 diff=-0.0352 SMD=-0.061 perm p=0.5734
+A2 later   n=585 diff=+0.0552 SMD=+0.153 perm p=1.0000
+A2 pass=False (min p 0.0010)
+eligible (W type != O type): 262 with next wearer coda: 227 abstain (no next coda in 10 s): 35
+Y rate C=1: 0.120 (n=125) C=0: 0.078 (n=102)
+OUTCOME MH risk difference +0.0561  95% date CI -0.1286 to +0.1227  SE 0.0606  one-sided perm p=0.8711
+F copy excess E = +0.0232 (Y 0.1013 vs decoy 0.0781, n=227)  95% date CI +0.0061 to +0.0655
+F MDE = 0.1697  verdict = too weak
+PLACEBO (W starts first, W type == O type) n=300 RD -0.1408  95% date CI -0.2606 to +0.1383
+STAGE 5 found passes: False
+
+=== without dominant date 2015-03-02 ===
+cases 410 dates 13 tags 19 C=1 227 sum p_hat 208.54
+A1 R = 1.089  95% date CI 0.948 to 1.193  pass=True
+A2 o_n     n=410 diff=+1.0642 SMD=+0.267 perm p=0.0050
+A2 o_dur   n=410 diff=-0.0903 SMD=-0.256 perm p=0.1289
+A2 prior   n=410 diff=-0.1199 SMD=-0.246 perm p=0.0529
+A2 ofirst  n=410 diff=+0.0367 SMD=+0.074 perm p=0.6993
+A2 ltprev  n=370 diff=-0.0195 SMD=-0.052 perm p=0.6663
+A2 later   n=410 diff=+0.1082 SMD=+0.235 perm p=1.0000
+A2 pass=False (min p 0.0050)
+eligible (W type != O type): 192 with next wearer coda: 168 abstain (no next coda in 10 s): 24
+Y rate C=1: 0.132 (n=114) C=0: 0.093 (n=54)
+OUTCOME MH risk difference +0.0277  95% date CI -0.1569 to +0.1272  SE 0.0738  one-sided perm p=0.3776
+F copy excess E = +0.0369 (Y 0.1190 vs decoy 0.0822, n=168)  95% date CI +0.0100 to +0.0714
+F MDE = 0.2065  verdict = too weak
+PLACEBO (W starts first, W type == O type) n=231 RD -0.0960  95% date CI -0.2613 to +0.1604
+STAGE 5 found passes: False
+
+=== drop cases with a mark pair under 1 ms ===
+cases 521 dates 14 tags 20 C=1 179 sum p_hat 264.69
+A1 R = 0.676  95% date CI 0.579 to 0.854  pass=False
+A2 o_n     n=521 diff=+1.0213 SMD=+0.272 perm p=0.0130
+A2 o_dur   n=521 diff=-0.0996 SMD=-0.295 perm p=0.0110
+A2 prior   n=521 diff=-0.1667 SMD=-0.346 perm p=0.0040
+A2 ofirst  n=521 diff=-0.0083 SMD=-0.017 perm p=0.9381
+A2 ltprev  n=492 diff=-0.0306 SMD=-0.054 perm p=0.6194
+A2 later   n=521 diff=+0.1052 SMD=+0.268 perm p=1.0000
+A2 pass=False (min p 0.0040)
+eligible (W type != O type): 247 with next wearer coda: 220 abstain (no next coda in 10 s): 27
+Y rate C=1: 0.124 (n=105) C=0: 0.078 (n=115)
+OUTCOME MH risk difference +0.0405  95% date CI -0.0791 to +0.1850  SE 0.0633  one-sided perm p=0.7243
+F copy excess E = +0.0242 (Y 0.1000 vs decoy 0.0758, n=220)  95% date CI +0.0053 to +0.0759
+F MDE = 0.1773  verdict = too weak
+PLACEBO (W starts first, W type == O type) n=274 RD -0.1598  95% date CI -0.2969 to +0.1427
+STAGE 5 found passes: False
+
+=== window 10 ms ===
+cases 673 dates 14 tags 20 C=1 226 sum p_hat 206.68
+A1 R = 1.093  95% date CI 0.931 to 1.319  pass=True
+A2 o_n     n=673 diff=+0.6239 SMD=+0.158 perm p=0.1878
+A2 o_dur   n=673 diff=-0.0501 SMD=-0.142 perm p=0.2448
+A2 prior   n=673 diff=-0.0648 SMD=-0.130 perm p=0.0699
+A2 ofirst  n=673 diff=-0.0285 SMD=-0.057 perm p=0.4226
+A2 ltprev  n=628 diff=-0.0091 SMD=-0.017 perm p=0.8561
+A2 later   n=673 diff=+0.1136 SMD=+0.277 perm p=1.0000
+A2 pass=True (min p 0.0699)
+eligible (W type != O type): 319 with next wearer coda: 281 abstain (no next coda in 10 s): 38
+Y rate C=1: 0.120 (n=108) C=0: 0.098 (n=173)
+OUTCOME MH risk difference +0.0264  95% date CI -0.1132 to +0.1253  SE 0.0575  one-sided perm p=0.8961
+F copy excess E = +0.0252 (Y 0.1068 vs decoy 0.0816, n=281)  95% date CI +0.0087 to +0.0610
+F MDE = 0.1611  verdict = too weak
+PLACEBO (W starts first, W type == O type) n=348 RD -0.1066  95% date CI -0.2398 to +0.0036
+STAGE 5 found passes: False
+
+=== window 30 ms ===
+cases 673 dates 14 tags 20 C=1 413 sum p_hat 425.26
+A1 R = 0.971  95% date CI 0.924 to 1.055  pass=True
+A2 o_n     n=673 diff=+0.9787 SMD=+0.305 perm p=0.0020
+A2 o_dur   n=673 diff=-0.0960 SMD=-0.304 perm p=0.0040
+A2 prior   n=673 diff=-0.1829 SMD=-0.379 perm p=0.0010
+A2 ofirst  n=673 diff=-0.0180 SMD=-0.036 perm p=0.6523
+A2 ltprev  n=628 diff=+0.0086 SMD=+0.015 perm p=0.8591
+A2 later   n=673 diff=+0.0817 SMD=+0.213 perm p=1.0000
+A2 pass=False (min p 0.0010)
+eligible (W type != O type): 319 with next wearer coda: 281 abstain (no next coda in 10 s): 38
+Y rate C=1: 0.103 (n=203) C=0: 0.115 (n=78)
+OUTCOME MH risk difference -0.0123  95% date CI -0.1834 to +0.0815  SE 0.0582  one-sided perm p=0.3217
+F copy excess E = +0.0252 (Y 0.1068 vs decoy 0.0816, n=281)  95% date CI +0.0087 to +0.0610
+F MDE = 0.1630  verdict = too weak
+PLACEBO (W starts first, W type == O type) n=348 RD -0.1508  95% date CI -0.2742 to +0.0948
+STAGE 5 found passes: False
+
+=== C counts only 1-20 ms ===
+cases 673 dates 14 tags 20 C=1 231 sum p_hat 325.79
+A1 R = 0.709  95% date CI 0.606 to 0.860  pass=False
+A2 o_n     n=673 diff=+1.0867 SMD=+0.271 perm p=0.0120
+A2 o_dur   n=673 diff=-0.0979 SMD=-0.286 perm p=0.0030
+A2 prior   n=673 diff=-0.1480 SMD=-0.305 perm p=0.0020
+A2 ofirst  n=673 diff=-0.0093 SMD=-0.019 perm p=0.8272
+A2 ltprev  n=628 diff=-0.0476 SMD=-0.088 perm p=0.3367
+A2 later   n=673 diff=+0.0740 SMD=+0.181 perm p=1.0000
+A2 pass=False (min p 0.0020)
+eligible (W type != O type): 319 with next wearer coda: 281 abstain (no next coda in 10 s): 38
+Y rate C=1: 0.116 (n=129) C=0: 0.099 (n=152)
+OUTCOME MH risk difference +0.0190  95% date CI -0.0630 to +0.1310  SE 0.0468  one-sided perm p=0.4625
+F copy excess E = +0.0252 (Y 0.1068 vs decoy 0.0816, n=281)  95% date CI +0.0087 to +0.0610
+F MDE = 0.1310  verdict = too weak
+PLACEBO (W starts first, W type == O type) n=348 RD -0.1316  95% date CI -0.2435 to +0.0881
+STAGE 5 found passes: False
