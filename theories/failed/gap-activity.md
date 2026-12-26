@@ -4,7 +4,90 @@
 · @TeaOwl with Codex · exploratory · [Plan](../../experiments/gap-activity-plan.md)
 · [Replay](../../experiments/README.md#t-801-gap-and-activity)
 
-**Retire this forecast.** In 24 of 49 comparisons the second tag's
+See the [movement and hunting guide](../current/listener-summary.md) and [listener forecasts](../current/listener-map.md).
+
+## Corrected activity comparison
+
+**The forecast remains retired.** In 15 of 38 comparisons, B's
+accelerometer activity grew more after a long interval on A than
+after regular clicking. This happened 27 times in the preceding
+window. With dates weighted equally the scores are 39.6% after
+and 71.5% earlier. The original scores below used an unsupported
+clock after a break on March 19.
+
+[#1562](https://github.com/DenisSergeevitch/whales2human/pull/1562) · @TeaOwl with Codex · 2026-12-26 ·
+[Post hoc plan](../../experiments/activity-clock-plan.md) ·
+[Corrected replay](../../experiments/README.md#t-801-clock-correction)
+
+The [#429 clock correction](https://github.com/DenisSergeevitch/whales2human/pull/429#issuecomment-7924180692) places a 9–17 s skip at
+16,346 s on 078c. This uncertainty spans about one response window.
+Keep only whole 40 s blocks ending by that point (18,812.84 s on
+078a). Apply the limit to both long and regular blocks before
+choosing controls. No estimate of the missing duration is needed.
+This is a correction using the same four previously examined dates,
+with no training or new replication. See also the [pace correction](https://github.com/DenisSergeevitch/whales2human/pull/1559)
+on overlapping click records.
+
+**Post hoc April repair.** The maintainer flagged the
+[091a sensor skip](next-click.md) and supplied the expected scores.
+All nine April matches follow the break at 6,432 s. Subtract 11.23 s
+from 091a click times before flooring to 10 Hz for depth and activity.
+Keep 091b unchanged and use 2,011.47 s between click records.
+The March-only revision scored 17/38 after vs 25/38 earlier
+(45.2% vs 65.9%). Its −2 and +2 s rebuilds appeared to pass at
+55.5% and 56.4%. Those scores used late 091a sensor samples.
+
+The original pool loses 11 long and 194 regular directed blocks.
+All 38 remaining long blocks found controls (three changed)
+among 1,030 available regular blocks. Seven of the 11 excluded
+comparisons favored the prediction. All four dates still clear
+the five-match minimum. Neither the 55% threshold nor the comparison
+against earlier growth holds. Dropping one date gives 34.3–45.5%
+afterward. Flipping whole dates gives at least the observed score
+in 15 of 16 assignments. This describes sensitivity to four dates.
+
+| Date | B tags | Matches by B | Earlier wins | Later wins |
+| --- | --- | ---: | ---: | ---: |
+| 2014-04-29 | 119a/b | 6 / 5 | 4 / 3 | 3 / 1 |
+| 2015-03-19 | 078a/c | 6 / 3 | 3 / 3 | 1 / 1 |
+| 2015-03-31 | 090a/b | 3 / 6 | 2 / 6 | 1 / 4 |
+| 2015-04-01 | 091a/b | 3 / 6 | 3 / 3 | 0 / 4 |
+
+Both counterexamples at 14,600 and 15,040 s below survive.
+The median control distance in time was 140 s. Even after matching,
+median differences in depth were 29.1 m on A and 35.4 m on B.
+Shared dive phase remains a competing explanation. Without April 1
+the later score falls to 38.0%. Earlier controls alone retain 36
+matches (51.0% after vs 63.1% earlier). Including previous growth
+in the matching cost gives 47.5% after vs 73.7% earlier on 38.
+
+### Clock checks on the corrected sample
+
+| Change to second clock | Rebuilt matches | Earlier | Later | Later on 38 fixed pairs |
+| --- | ---: | ---: | ---: | ---: |
+| −2 s | 38 | 46.8% | 50.5% | 46.5% |
+| +2 s | 41 | 46.1% | 51.4% | 48.0% |
+
+Neither rebuild reaches 55%. Only 14 and 16 pairs respectively
+retain both grid starts. Holding the original A times and controls
+fixed also fails. For the coda sensitivity, convert the April coda
+offset to a click offset by adding back 11.23 s (residual −0.04 s).
+Apply the sensor correction once on B when B is 091a. The resulting
+score is 39.6% after vs 71.5% earlier. The old coda check also moved
+091b and could not isolate the sensor skip.
+Neither data product establishes animal identity, attachment through
+the window, reception or the ordering of sound and response.
+
+Codex independently grouped the raw clicks by integer block, checked
+sorted lag spans and computed scalar vector norms. All 38 primary,
+38 negative-shift and 41 positive-shift matches agreed. A separate
+decimal coda alignment and log power ratios reproduced the 114 fixed
+readouts within 1e−9. Test new pairs with calibrated timing and
+continuous audio before interpreting changes in tag activity.
+
+## Original results before the March clock correction
+
+In 24 of 49 comparisons the second tag's
 activity grew more after a long interval on the first than after
 regular clicking. In the preceding window this happened 30 times.
 Giving each date equal weight gives 50.9% after and 63.0% earlier.
