@@ -13763,6 +13763,36 @@ The 2019 log loss goes from .412978 to .402993 on 411 decisions
 with 51 starts. Expect 21/999 shifts matching or beating the observed
 saving, a gain on one of four pairs and the final line `RETIRE`.
 
+## Repeat buzz placement
+
+[T-368 follow-up](../theories/failed/buzz-run-placement.md) · [Plan](buzz-run-placement/plan.md)
+· [Audit and independent calculation](buzz-run-placement/audit.py).
+Run from the root with Python 3.13 (tested on 3.13.14). Keep the
+[original tables](#feeding-buzzes-after-a-gap) and [Appendix B](../SOURCES.md#s300f-norwegian-depth-plots)
+outside the tree. The published readers verify the three SHA-256 digests.
+Recreate pages.npz from the pinned PDF on each clean replay.
+
+```sh
+D=$(mktemp -d)
+python3 -m venv "$D/env"
+P="$D/env/bin/python"
+"$P" -m pip install rdata==1.1.0 numpy==2.5.5 pandas==3.1.2 xarray==2026.12.0 pymupdf==2.3
+curl -fsSL --retry 2 https://pure.st-andrews.ac.uk/ws/portalfiles/portal/266434262/Manuscript_mtab_etab.Rd -o "$D/Manuscript_mtab_etab.Rd"
+curl -fsSL --retry 2 https://raw.githubusercontent.com/PaulWens/sperm-whale-RL-v-Distance/0a36e4c7cccc514bf19796b3ae5f087bda9d4904/Supplementary_data.Rdata -o "$D/Supplementary_data.Rdata"
+curl -fsSL --retry 2 'https://www.ffi.no/en/documents/FFI%2021_00688%20Appendix%20B%20%281%29-copy.pdf' -o "$D/plots.pdf"
+"$P" -I experiments/buzz-marks/plots.py read "$D/plots.pdf" "$D/pages.npz"
+"$P" -I experiments/buzz-run-placement/audit.py "$D" --details > "$D/run.txt"
+grep -E '^(reading|result|equal groups|RETIRE|CANDIDATE|mean G|retained|majority)' "$D/run.txt"
+```
+
+Expect 78 panels, 10,190 circles, then 411, 392 and 310 forecasts
+(original, filled, dropped). T-368 gives RETIRE, CANDIDATE, CANDIDATE.
+On filled, gain .013335, rotated .012200, difference .001135.
+The separate placement prediction fails (`False True False`).
+Each `row` gives pair, A tag and row, B tag and row, lag, repeat,
+target, later flag, B-only probability, context probability, q, updated
+probability and saving (negative for every worsened prediction).
+
 ## T02 · Turn and call
 
 [Rebuild the five-date roster and conditional tables](section-support.md) with the [S19A annotations](../SOURCES.md#s19a-retagged-deployment). None of 15 recording sections contains all four pulse and start combinations. The [failed forecast](../theories/failed/section-support.md) includes its own optional sensor replay.
