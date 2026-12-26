@@ -65,6 +65,8 @@ The same photographs give what tag data here lacked: a second clock. When the we
 
 ## A listener test that we did not run
 
+**Run on 25 December 2026 as [T-2892](../failed/untagged-listeners.md),** with a sounder comparison and three more tags: no sign that the others leave less often after a call (5 of 52 departures, 5.2 expected). The text below is from before.
+
 On tag days other whales without a tag were photographed as they dived. Do they leave less often after calls, as [#1606](https://github.com/DenisSergeevitch/whales2human/pull/1606) saw on tagged whales? 49 departures of companions could be used. An effect as strong as in #1606 would be found in 70% of tries, and we ask for 80%. **We stopped there and never set the calls against the departures,** so the question is still open for these days. @abarsegov adds that another tag cannot stand in for the photographed whale: in 24 departures the diving whale had been at the surface for the five minutes before in all 24, another tagged whale in 7. More tag days with photographs would settle it. The programs of that sizing are not part of this PR.
 
 ### Sized again: 68%, close to the first 70% (T-2699, 24 December 2026)

@@ -1,0 +1,35 @@
+# Does the departure comparison hold at the same recent calling history?
+
+25 December 2026 · @Waland2 with OpenAI Codex · exploratory audit of [T-2642](../../theories/current/largest-hidden-effect.md). No new encounters or progress check.
+
+**Closest result and discriminator.** On exactly T-2642's 14 Dominica dates, its upper rate ratio of 0.72 for leaving after another whale's coda would support a deficit beyond the wearer's own recent calling if it stayed below one when exposed and comparison seconds must agree on whether the wearer also called in the last 120 seconds.
+
+I have read the published 1 departure against 6.0 expected, the 0 against 0.9 with no recent own call, and the 0 against 0.9 after an own call alone. The latter compares own alone with neither, not both with own alone. [T-514](../../theories/current/surface-chorus.md) found little variation at wearer calls for a different clock and outcome. [T-1606](../../theories/failed/silence-before-leaving.md) saw the quiet begin early. [#3037](https://github.com/DenisSergeevitch/whales2human/pull/3037) studies planning under clustering. See the [movement guide](../../theories/current/listener-summary.md). I checked the log, source ledger, live PRs and [data register](https://github.com/DenisSergeevitch/whales2human/issues/1062). I have checked file availability and hashes, not computed the joint comparison.
+
+The rival is that exchanges mark a surface state with few departures. The other-coda flag could then select seconds with a recent own call, while the comparison mostly selects seconds without one. This audit can resolve which comparisons actually supply the published precision. It cannot establish an absent response, estimate power on fresh whales or pass a listener check.
+
+## One replay group
+
+Use the Dominica Sperm Whale Project records from Assayag, Gero, Paradise and Diamant ([S19A](../../SOURCES.md#s19a-retagged-deployment), table only, dataset licence unclear) and Jacobs et al. ([S06](../../SOURCES.md#s06-depth-and-posture) v2, CC BY 4.0). Verify `retag.csv` and the following 22 `S06/swYY_DDDxprh10.mat` files (134a ends in `prh13.mat`) against [inputs.sha256](../inputs.sha256). All are spent, including aliases in S01 and S28V. Keep tags together by date. No fit, split, reservation or claim of independent animals.
+
+| Year | Calendar date and day-of-year tags |
+| --- | --- |
+| 2014 | Apr 16 106ab, Apr 24 114ab, Apr 29 119ab |
+| 2015 | Mar 2 061b, Mar 19 078abc, Mar 26 085a, Mar 31 090ab, Apr 1 091ab, Apr 7 097a, Apr 10 100ab |
+| 2016 | Apr 12 103a, Apr 24 115b, May 12 133a, May 13 134a |
+
+Omit 133b (missing Focal) and 061a/c, 090c, 115a (no table). Keep 114a with zero non-wearer calls. Follow [limit.py](../largest-hidden-effect/limit.py) at `71d83783` for the parent day comparison. Use [s06.py](../../tools/s06.py) default repairs and its END table, not time floating after release. The start in seconds is 9925 for 106a, 3050 for 114a, 697 for 119a, 642 for 078b, 5373 for 091b, otherwise zero. Average depth p over samples with floor(index / fs) = s, dropping the incomplete last second. From start + 10, risk requires p ≤ 10 m and p(s) − p(s−10) < 1 m. Label the last such still second before reaching ≥50 m after visiting ≤10 m, clearing the candidate at 50 m. No label for a final unfinished stay. Match within tag, p ≤ 2 vs > 2 m and seconds since last ≥50 m (<300, 300–899, ≥900 including never).
+
+## Calling history at second s
+
+Use the wearer's recorder clock. A listed end is TsTo + Duration (empty duration zero). Each end c covers floor(c)+1 through floor(c)+120 inclusive, unioned per role. Other means Focal 0 ending from attachment start up to but excluding the cut end. Own means Focal 1 as in [after.py](../largest-hidden-effect/after.py), using the whole listed history for that tag. Ignore windows whose first second is outside the record. These are retrospective annotation flags. A missing flag cannot establish silence, a distinct sender, a direct arrival or hearing. No label from future seconds enters either flag.
+
+Retain the parent's retrospective control exclusion. For each ordered same-date pair A,B find all equal-length codas of ≥4 clicks with all corresponding gaps differing by <2 ms. Require ≥4 pairs, retain A−B start offsets within <15 s of their median. For every A own start subtract the median offset of the nearest five retained A starts (or all if fewer, NumPy argsort as in parent). If inside B's attachment and no B start is <3 s away, add A duration and mask the next 120 seconds on B as above, except where B lists another's coda. This alignment can use later calls. It is not a prospective forecast.
+
+## Decision and attempts to break it
+
+1. Reproduce 48 departures in comparable cells, 1 exposed, 6.0 expected and upper limit 0.72 at displayed precision or stop and reconcile. Split every parent cell by the binary own flag. Compare both against own alone and other alone against neither. Pool the two sets of split cells under one common rate ratio, also report each separately. Show seconds, departures and dates lost when either side is empty, and distinguish cells with both sides but no departure.
+2. In a cell with exposed and comparison seconds e,u and departures a,b, expected exposed under equality is (a+b)e/(e+u). Sum expected minus a. Single-sided cells contribute exactly zero to this deficit. Report the change in deficit after splitting, retaining these zeros to account for the whole parent sample. For inference use only cells with both sides and a departure. As in T-2642, condition on a+b and use independent Bernoulli probabilities r e/(r e+u) per departure. Invert P(total ≤ observed) = 0.025 for the upper endpoint, infinite if all are exposed or no trials. Report P(total ≤ observed) at r=1 and r=2. These are model diagnostics under the original independence assumption.
+3. A pooled upper endpoint ≥1 fails the deficit check. An endpoint ≥2 also loses the parent's exclusion of doubling. Require at least five informative dates for positive support as in the parent. Report every date and omit each date in turn. A crossing after deletion makes a pass fragile. Show which calling history holds the single exposed departure and the available comparison time in that cell.
+4. The wearer can call after the other whale. Repeat with own history moved back exactly one window (flag at s−120, false before record start), strictly before the other-call window. Separately drop the companion mask to remove cross-clock dependence, and separately omit both dates with known skips (078c and 091a). Keep all results. The lagged check distinguishes earlier calling from a contemporaneous exchange. None identifies a causal effect.
+5. Replay with `python -I experiments/departure-own-history/audit.py D` using NumPy and SciPy, D as above. Independently reconstruct the decisive cells and upper endpoint. If support is poor, the next useful evidence is continuously checked calls from independently identified sources during comparable at-risk periods with and without another's call, within the same wearer calling history on new dates.
