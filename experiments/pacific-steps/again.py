@@ -41,6 +41,7 @@ OWN = {"experiments/file_split": {"F": MED}, "experiments/type_flags": {"F": MED
 PLACES = {"experiments/interior-break-balance/": [PACIFIC, MED], "experiments/local-file-span/": [MED]}         # their pages say "<Mediterranean CSV>"
 picked, first_blocks, first_run = rerun.chosen, names_again.filled, rerun.run_block
 OTHERS = "loose", "same", "sham1", "sham2"
+HAND = HERE.parent / "hand.txt"                                    # commands that stand in a sentence, a loop or a docstring, written out
 FEW = None                                                         # programs named with --programs
 
 
@@ -51,12 +52,15 @@ def text(program):
 def chosen(reads, only):
     programs, found, alone = picked(TABLE, only)
     own = {f for f in found if re.search(TABLE, text(f)) and "one-day-two-names" not in f and "pacific-steps" not in f}
-    return programs, found, sorted(own & set(alone))
+    return programs, found, sorted(f for f in own & set(alone) if f not in HAND.read_text())
 
 
 def blocks(wanted, programs):
     """The blocks with their variables filled in. Only commands whose program names a table, or that are handed one, keep a number."""
     out, _ = first_blocks(wanted, programs)
+    for n, command in enumerate(HAND.read_text().splitlines(), 1):  # always at the end, so that the blocks of the pages keep their numbers
+        now, _ = rerun.steps(command, {}, "", "hand", programs, programs)
+        out.append((str(HAND.relative_to(ROOT)), n, [{**s, "id": 0} for s in now]))
     out = [(page, line, [s for s in steps if not (s["given"] and s["given"][0].endswith(".py"))]) for page, line, steps in out]        # "for p in a.py b.py; do" is no command
     given = {}
     for page, line, steps in out:

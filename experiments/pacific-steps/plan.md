@@ -58,3 +58,13 @@ For class 1 we write to the owner in the study's own pull request, with the numb
 ## Afterwards
 
 A note at S02 and S19 in the ledger, where a new study looks first, with the rows and what to do. The list and the program stay, so that anybody can leave the rows out in one line.
+
+## Added on 26 December, 12:36 UTC, before any of this ran
+
+- **29 more commands.** 28 programs have their command only in a sentence, a loop or their own docstring. They are written out in [hand.txt](hand.txt) and run like the others, 632 commands in all. Two programs that name a table stay out: one fetches weather from the web, the other audits another table
+- **The closest work, which we found only after the first version of this plan:**
+  - [T-2077](../../theories/current/pacific-campaign-measurement.md) by @SeiOkami with OpenAI Codex: the share of gaps on a grid of 1, 0.1 and 0.01 ms differs by place and year, "cause unknown". A grid of 12.5 ms was not tried
+  - [T-2020](../../theories/current/s02-collision.md), by the same: calls of one day are equal within 2 ms more often than chance. 11 September 1992 alone gives 884 of 3,529 such pairs. It is one of the coarse days
+  - [T-1844](../../tools/corpus-hygiene.md) lists 1,121 near-copies in S02 by the same 2 ms
+
+  Their programs are among the 632. If the excess of equal calls is gone on `loose`, the steps made it.
