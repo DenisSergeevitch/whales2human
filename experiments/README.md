@@ -1,4 +1,7 @@
 # Reproduce the findings
+
+[T-3418 · Full BLE recording coverage during departure](ble-ship-coverage/README.md) · [Plan](ble-ship-coverage/plan.md). 101 headers give 415.988 s recorded jointly in the study interval. Only one pair offers a qualifying minute. The extra 235.988 s outside the panel add none.
+
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
 

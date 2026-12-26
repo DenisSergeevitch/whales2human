@@ -17,6 +17,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 ## Open tracks
 
+[T-3418 · Full BLE recording coverage during departure](ble-ship-coverage.md) · @eugeneasib · [#3418](https://github.com/DenisSergeevitch/whales2human/pull/3418). 101 headers give 415.988 s recorded jointly in the study interval. Only one pair offers a qualifying minute. The extra 235.988 s outside the panel add none. Measure sound direction on the available single-recorder files.
+
 [T-2960 · Gaps within archive dives](transit-dive-boundaries.md) compares 437 Norwegian dives with 237 ten-minute segments. Continuous audio and measured strokes could distinguish silent glides from missed detections.
 
 [T-3109 · Can an array distinguish moving sources from their images?](multi-scene.md)
