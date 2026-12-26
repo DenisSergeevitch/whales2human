@@ -48,6 +48,11 @@ Expect `SELF_TEST PASS` and `PASS 8193 calls 124 groups ORD_SHARE=0.182892 RAW_S
 
 [T-3208 · Stereo spectral tilt across marked clicks](../theories/current/stereo-tilt-locality.md#coverage-and-replay) · [Frozen plan](recheck-s07-interchannel-spectral-tilt-locality/plan.md). Replay and independently recount 836 matched next-click targets from 219 pinned S07 WAVs and S19A annotations.
 
+[T-3216 · Pair order after a third role enters](../theories/current/pair-order-restoration.md#replay) · [Frozen plan](recheck-s01-pair-order-restoration/plan.md). Recount 188 parent scores and 77 outside entries using pinned S01 and S19A CSVs. Expect 30 issued forecasts, two strict pair returns, and zero resolved clock disagreements.
+
+[T-3217 · Bracketed pulse spacing off Hawaii](recheck-hawaii-bracketed-cross-receiver-pulse-residual/README.md) · [Frozen plan](recheck-hawaii-bracketed-cross-receiver-pulse-residual/plan.md). Two matched comparisons on one of eight studied encounters. The independent replay recounts both pairs and all exclusions.
+
+
 [T-2256 · Search-click phase after a coda](../theories/current/coda-search-phase.md#replay) · [Frozen plan](recheck-coda-search-phase/plan.md). Rebuild the four spent Hawaiian click tables from pinned blobs. Expect 26 eligible opportunities, one matched shift and zero scorable interrupted pairs.
 
 [T-1443 · Three-way wearer-form audit](recheck-wearer-repertoire/README.md) · [Frozen plan](recheck-wearer-repertoire/plan.md) · Reconstruct the original 145 corrected returns and the only eligible three-way comparison with two standard-library replays.
@@ -221,6 +226,14 @@ python3 -I "$E/postreview.py" "$D" --repo-root . --role scoring --workers 4
 ```
 
 Expect `CLAIM 1 (T-2952 4-ch validation): FAIL` (`18` trusted pairs / `4` dates, `ref_match 17/17`, `R_asym 14.1x`, `R_ctrl 7.9x`, `D/F/U = 40/10/154`, `placebo_plus 0/204`, net `+25.2 pp` date-equal / `+19.6 pp` pooled, `S2b_u_collide_4ch 8/121 = 6.6%`), `CLAIM 2 (confirmatory V3_uwave_echo): FAIL` (frozen-catalog coverage `-1.1 pp` date-equal / `-2.1 pp` pooled, excess/100 `-29.5%` date-equal / `-26.1%` pooled, `S1a -3.9 pp`, `S3 -4.2 pp`, `V4_refract12` `-35.5 pp` on `S2_close_2w`), blind `recount.py` confirming both `FAIL` verdicts (`all-46 g50 = 465`, `pl+ = 0`, `F = 13`), and `postreview.py` confirming `47.9%` / `74.4%` false `D` at `0.25x` / `0.00x` C-D amplitude (`pl+ = 0`) and `25.2%` deq / `25.7%` pooled `V3` excess reduction on the unfiltered raw catalog (`387` events).
+
+## T-3212 · Who starts before click three?
+
+[T-3212](../theories/current/turn-clock.md) · [Replay, five programs and input versions](turn-clock/README.md)
+
+Run `python3 -IB experiments/turn-clock/score.py "$D"` from the root.
+On S19A expect 274 decisions, 187 usable revisions at click three
+and 101 at click five. Neither could gain on more than two dates.
 
 ## T-3048 · At which click does a third number enter?
 
@@ -3050,6 +3063,10 @@ do
 done | python3 -IB experiments/northeast-dip/extra.py
 python3 -IB experiments/northeast-dip/run.py sw16_134aprh13.mat "$D/S06/sw16_134aprh13.mat"
 ```
+
+## T-3434 · A timing check from continuous BLE sound
+
+[Reproduction and credits](ble-ship-time/README.md) · [Plan](ble-ship-time/plan.md). Both 64 s epochs favoured the nominal half-second zone over a seven-second shift. Their winning scores were 2.735 and 5.550 times the runners-up. Both injected lags were detected.
 
 ## T-3063 · Can a second recorder confirm two active tracks in the same minute?
 
@@ -57384,6 +57401,17 @@ python3 -I experiments/recheck-dolphin-crossover/check.py FILE.xlsx
 
 Expect 8 complete rectangles, 3 reciprocal and 0 eligible. Of the three reciprocal rectangles, two pass only the female annotation gate and one passes none. Both scripts check the workbook hash. The second counts complete rectangles using row combinations and reciprocal rectangles by joining pairs with reversed caller roles. No duration is read when no rectangle qualifies.
 
+## Does the visible-response contrast survive unknown responder identity?
+
+[T-2555 follow-up](../theories/current/who-calls.md#does-the-visible-response-contrast-survive-unknown-responder-identity) · [plan](recheck-dolphin-individual-response/plan.md) · [#3215](https://github.com/DenisSergeevitch/whales2human/pull/3215). Use Python 3.11 or newer and the SHA-256-pinned [S2555K workbook](../SOURCES.md#s2555k-dolphin-alliance-playbacks) stored outside the repository. Substitute its path for `FILE.xlsx`.
+
+```sh
+python3 -I experiments/recheck-dolphin-individual-response/score.py FILE.xlsx
+python3 -I experiments/recheck-dolphin-individual-response/check.py FILE.xlsx
+```
+
+Expect 19/20 versus 15/20 published visible responses and 28 versus 35 opportunities across 12 equally weighted males. The exact individual bounds are `-59/180` to `53/90` against a same-opportunity proxy of `17/60`. The second program independently enumerates trial assignments and checks all aggregate output. To regenerate the private assignment and coverage list, add `--cases PRIVATE_FILE.json` to the first command and keep that file outside the repository.
+
 ## T-2707 Ashore together
 
 [Result](../theories/failed/ashore-together.md) · [plan](ashore-together/plan.md) · [program](ashore-together/strand.py), [score](ashore-together/output.txt), [made-up tables](ashore-together/plan-output.txt) · [checks](ashore-together/check.py), [output](ashore-together/check.txt) · [what could be missed](ashore-together/missed.py), [output](ashore-together/missed.txt) · [second reader](ashore-together/second-reader.py), [output](ashore-together/second-reader.txt) · [attacks](ashore-together/second-attack.py), [output](ashore-together/second-attack.txt) · [rows added after review](ashore-together/review-rows.py), [output](ashore-together/review-rows.txt). Python with NumPy. `second-reader.py` needs only the standard library.
@@ -57571,6 +57599,19 @@ python -I experiments/recheck-slow-click-mask/check.py
 ```
 
 Expect the original off-mask excess +0.272817, and on the same 15,704 focal intervals +0.262868 before and +0.384280 after screening the references. The independent recount verifies the shared paired difference −0.121412 and its week SE 0.071360.
+
+## T-2827 detection loss by slow-tick provenance
+
+[#3218](https://github.com/DenisSergeevitch/whales2human/pull/3218) · [Result](../theories/current/slow-click-beat.md#does-the-detection-loss-depend-on-which-slow-ticks-are-backed-by-marks) · [Plan](recheck-slow-click-recorder-loss/plan.md) · [Expected output](recheck-slow-click-recorder-loss/score.json)
+
+Run with Git and Python 3.11 from the repository root. The programs read the three pinned Git blobs and require no audio or installed Python packages.
+
+```sh
+python -I -W error experiments/recheck-slow-click-recorder-loss/score.py
+python -I -W error experiments/recheck-slow-click-recorder-loss/check.py
+```
+
+The check independently scans all 7,281 case-ticks and compares their labels, eligibility, counts and grouped scores with the replay. The paired difference is +0.076157184 on 172 cases in 39 weeks. For the complete local inclusion and exclusion list, pass an out-of-tree CSV path with the scorer's optional `--audit` argument.
 
 ## T-2620 Hunting depth and the tide, by pressure
 
@@ -59555,4 +59596,15 @@ python3 -I experiments/near-collision-cross-ocean/make_report.py \
 ```
 
 Both `score.py` and the independent `check.py` (zero imports from `score.py`) use Python standard library only and verify all three pinned SHA-256 checksums before parsing. Expect `VERDICT: REPLICATED_WITH_RESIDUAL (2/3 base replications)` and `CHECK PASS`. Fixed seed `20261225`, 999 permutations, no manual steps.
+
+## T-3214 · Pressure interruption and recovery during descent
+
+[Report](../theories/current/descent-pause-resumption.md) · [Plan](recheck-descent-pause-resumption/plan.md)
+
+Pass the pinned S19A table and directory of 12 S06 v2 files. Expect 13 nominal pairs, six common placebo pairs and 0 versus 0 joint slowing-and-recovery events.
+
+```sh
+python -I -B experiments/recheck-descent-pause-resumption/score.py /path/to/retag.csv /path/to/S06
+python -I -B experiments/recheck-descent-pause-resumption/check.py /path/to/retag.csv /path/to/S06
+```
 
