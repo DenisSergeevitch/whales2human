@@ -1,0 +1,132 @@
+caller-own-reorient: POST HOC, no vote. plan.md, score.py, dev.txt and held.txt are unchanged.
+rotation null 999 draws, seed 20261226; p = share of draws at least as large
+A. Seconds after tag-on that are dropped (600 = the plan; its reason was tag 115b, a later date)
+  600 s on every tag
+    development: 3015 points, 885 with C1; C1 -0.636 deg^2 (4/7 dates); C3 -0.623 deg^2 (3/7 dates); the plan's choice would be C1
+    later, C1: 677 points, 176 with C1; gain -1.159 deg^2 on 1/4 dates, p 0.898; contrast -3.31 deg, p 0.882; placebo +5.141; the plan's rule would print NOT HELD
+      2015-04-01: gain -0.692, contrast -6.18, points 157, cue 49
+      2015-04-10: gain -1.467, contrast -4.42, points 179, cue 54
+      2016-04-12: gain -3.224, contrast -3.83, points 218, cue 45
+      2016-05-12: gain +0.748, contrast +1.19, points 93, cue 26
+  300 s on every tag
+    development: 3054 points, 898 with C1; C1 -0.586 deg^2 (4/7 dates); C3 -0.605 deg^2 (3/7 dates); the plan's choice would be C1
+    later, C1: 758 points, 195 with C1; gain -0.378 deg^2 on 3/6 dates, p 0.796; contrast -3.45 deg, p 0.904; placebo +5.458; the plan's rule would print NOT HELD
+      2015-04-01: gain -0.901, contrast -6.24, points 157, cue 49
+      2015-04-07: gain +1.405, contrast -1.40, points 52, cue 13
+      2015-04-10: gain -1.591, contrast -4.20, points 183, cue 54
+      2016-04-12: gain -3.694, contrast -3.84, points 218, cue 45
+      2016-05-12: gain +0.602, contrast +0.76, points 106, cue 28
+      2016-05-13: gain +1.913, contrast -5.78, points 42, cue 6
+  120 s on every tag
+    development: 3139 points, 935 with C1; C1 -0.658 deg^2 (4/7 dates); C3 -0.605 deg^2 (1/7 dates); the plan's choice would be C1
+    later, C1: 832 points, 213 with C1; gain -0.551 deg^2 on 3/6 dates, p 0.859; contrast -3.91 deg, p 0.893; placebo +6.175; the plan's rule would print NOT HELD
+      2015-04-01: gain -1.077, contrast -6.26, points 157, cue 49
+      2015-04-07: gain +1.731, contrast -1.35, points 52, cue 13
+      2015-04-10: gain -2.108, contrast -6.02, points 219, cue 70
+      2016-04-12: gain -4.360, contrast -3.95, points 218, cue 45
+      2016-05-12: gain +0.104, contrast -0.12, points 108, cue 30
+      2016-05-13: gain +2.407, contrast -5.79, points 42, cue 6
+  0 s on every tag
+    development: 3154 points, 943 with C1; C1 -0.649 deg^2 (4/7 dates); C3 -0.559 deg^2 (1/7 dates); the plan's choice would be C1
+    later, C1: 868 points, 227 with C1; gain +0.760 deg^2 on 4/7 dates, p 0.408; contrast -0.47 deg, p 0.480; placebo +8.206; the plan's rule would print NOT HELD
+      2015-04-01: gain -1.006, contrast -6.24, points 157, cue 49
+      2015-04-07: gain +1.714, contrast -1.30, points 52, cue 13
+      2015-04-10: gain -2.279, contrast -6.17, points 223, cue 70
+      2016-04-12: gain -4.201, contrast -3.95, points 218, cue 45
+      2016-04-24: gain +3.913, contrast +7.37, points 50, cue 7
+      2016-05-12: gain +0.125, contrast -0.09, points 108, cue 30
+      2016-05-13: gain +7.052, contrast +7.11, points 60, cue 13
+      mean gain on the 4 dates of the filed run -1.840, on the 3 added dates +4.226, on the four dates T-1938 scored +1.920
+  600 s on development tags (models as filed), 0 s on later tags
+    development: 3015 points, 885 with C1; C1 -0.636 deg^2 (4/7 dates); C3 -0.623 deg^2 (3/7 dates); the plan's choice would be C1
+    later, C1: 868 points, 227 with C1; gain +0.737 deg^2 on 4/7 dates, p 0.412; contrast -0.39 deg, p 0.478; placebo +7.421; the plan's rule would print NOT HELD
+      2015-04-01: gain -0.692, contrast -6.18, points 157, cue 49
+      2015-04-07: gain +1.229, contrast -1.38, points 52, cue 13
+      2015-04-10: gain -1.694, contrast -6.02, points 223, cue 70
+      2016-04-12: gain -3.224, contrast -3.83, points 218, cue 45
+      2016-04-24: gain +3.720, contrast +7.27, points 50, cue 7
+      2016-05-12: gain +0.216, contrast +0.09, points 108, cue 30
+      2016-05-13: gain +5.606, contrast +7.35, points 60, cue 13
+      mean gain on the 4 dates of the filed run -1.348, on the 3 added dates +3.518, on the four dates T-1938 scored +1.735
+B. Own codas credited to both wearers of a pair (rule of duplicate_calls, w02_companions.py)
+  sw090a/sw090b: 8 pairs of own codas, offset 1449.8 s; own codas 142 and 40
+  sw091a/sw091b: 6 pairs of own codas, offset 2000.2 s; own codas 56 and 54
+  sw119a/sw119b: 37 pairs of own codas, offset 1870.2 s; own codas 59 and 54
+  own codas credited to both wearers: 102
+  development: 69 of 885 cue points have such a coda as cue: 2014-04-29 53/86, 2015-03-31 16/169
+  later: 5 of 176 cue points have such a coda as cue: 2015-04-01 5/49
+  the count the plan promised (lines 219-223): later cue points whose cue coda lies in an excerpt that overlaps an excerpt of the other tag
+    sw091a/sw091b (offset 2000.2 s from codas of any credit): sw091a 0 of 0, sw091b 34 of 49
+    sw100a/sw100b: no shared clock offset found
+  as filed
+    development: 3015 points, 885 with C1; C1 -0.636 deg^2 (4/7 dates); C3 -0.623 deg^2 (3/7 dates); the plan's choice would be C1
+    later, C1: 677 points, 176 with C1; gain -1.159 deg^2 on 1/4 dates, p 0.898; contrast -3.31 deg, p 0.882; placebo +5.141; the plan's rule would print NOT HELD
+  these codas not counted as own (they stay in the heard counts)
+    development: 3015 points, 816 with C1; C1 -0.147 deg^2 (5/7 dates); C3 -0.735 deg^2 (3/7 dates); the plan's choice would be C1
+    later, C1: 677 points, 171 with C1; gain -1.660 deg^2 on 1/4 dates, p 0.876; contrast -3.23 deg, p 0.867; placebo +5.949; the plan's rule would print NOT HELD
+      2015-04-01: gain -0.707, contrast -5.56, points 157, cue 44
+      2015-04-10: gain -2.163, contrast -4.69, points 179, cue 54
+      2016-04-12: gain -4.754, contrast -3.87, points 218, cue 45
+      2016-05-12: gain +0.984, contrast +1.20, points 93, cue 26
+  points left out when such a coda is their cue
+    development: 2946 points, 816 with C1; C1 -0.273 deg^2 (4/7 dates); C3 -0.856 deg^2 (3/7 dates); the plan's choice would be C1
+    later, C1: 672 points, 171 with C1; gain -1.651 deg^2 on 1/4 dates, p 0.891; contrast -3.41 deg, p 0.882; placebo +5.806; the plan's rule would print NOT HELD
+  points left out when such a coda starts in the 60 s before
+    development: 2817 points, 809 with C1; C1 -0.460 deg^2 (5/7 dates); C3 -0.686 deg^2 (3/7 dates); the plan's choice would be C1
+    later, C1: 661 points, 167 with C1; gain -1.352 deg^2 on 1/4 dates, p 0.883; contrast -3.37 deg, p 0.880; placebo +6.888; the plan's rule would print NOT HELD
+  not counted as own, and no seconds dropped after tag-on
+    development: 3154 points, 863 with C1; C1 +0.015 deg^2 (4/7 dates); C3 -0.739 deg^2 (3/7 dates); the plan's choice would be C1
+    later, C1: 868 points, 222 with C1; gain +1.303 deg^2 on 4/7 dates, p 0.362; contrast -0.50 deg, p 0.468; placebo +10.460; the plan's rule would print NOT HELD
+      2015-04-01: gain -1.093, contrast -5.68, points 157, cue 44
+      2015-04-07: gain +1.860, contrast -1.53, points 52, cue 13
+      2015-04-10: gain -3.328, contrast -6.50, points 223, cue 70
+      2016-04-12: gain -6.201, contrast -4.01, points 218, cue 45
+      2016-04-24: gain +8.235, contrast +7.18, points 50, cue 7
+      2016-05-12: gain +0.112, contrast -0.04, points 108, cue 30
+      2016-05-13: gain +9.539, contrast +7.08, points 60, cue 13
+C. Future placebo F1 (own coda in t + 10 to t + 15 s). Its test was chosen after its value was seen.
+  600 s dropped, as filed: development +1.042 deg^2 (4/7 dates); later +5.141 (4/4), null mean +0.13, 95th +4.33, p 0.024; contrast +5.22 deg, p 0.026
+      2015-04-01: gain +2.277, contrast -1.77, placebo points 41; without this date +6.096 and +7.55
+      2015-04-10: gain +1.740, contrast +1.33, placebo points 45; without this date +6.275 and +6.52
+      2016-04-12: gain +11.824, contrast +16.93, placebo points 40; without this date +2.914 and +1.32
+      2016-05-12: gain +4.725, contrast +4.41, placebo points 16; without this date +5.280 and +5.50
+  nothing dropped: development +1.314 deg^2 (4/7 dates); later +8.206 (7/7), null mean +0.53, 95th +5.95, p 0.015; contrast +6.91 deg, p 0.028
+      2015-04-01: gain +2.306, contrast -1.84, placebo points 41; without this date +9.189 and +8.37
+      2015-04-07: gain +10.366, contrast +7.02, placebo points 10; without this date +7.846 and +6.89
+      2015-04-10: gain +2.293, contrast +0.23, placebo points 61; without this date +9.191 and +8.03
+      2016-04-12: gain +13.333, contrast +16.65, placebo points 40; without this date +7.351 and +5.29
+      2016-04-24: gain +16.092, contrast +16.36, placebo points 7; without this date +6.892 and +5.34
+      2016-05-12: gain +3.227, contrast +2.10, placebo points 17; without this date +9.036 and +7.71
+      2016-05-13: gain +9.825, contrast +7.86, placebo points 7; without this date +7.936 and +6.75
+  600 s dropped, double credits not own: development +2.555 deg^2 (5/7 dates); later +5.949 (4/4), null mean -0.28, 95th +5.08, p 0.020; contrast +4.92 deg, p 0.030
+      2015-04-01: gain +0.791, contrast -2.81, placebo points 36; without this date +7.668 and +7.50
+      2015-04-10: gain +2.068, contrast +1.12, placebo points 45; without this date +7.243 and +6.19
+      2016-04-12: gain +14.971, contrast +16.91, placebo points 40; without this date +2.942 and +0.93
+      2016-05-12: gain +5.966, contrast +4.48, placebo points 16; without this date +5.943 and +5.07
+D. What could the later dates have shown?
+  the frozen model adds 1.29 deg at a cue point (fitted on development dates)
+  600 s dropped, as filed: 400 made-up worlds, 199 rotations each
+    planted  0.0 deg: mean gain +0.36, gain at or below 0 in 40%; conditions 1-4 met 3%; HELD 2%, INCONCLUSIVE 20%, NOT HELD 79%
+    planted  1.3 deg: mean gain +0.96, gain at or below 0 in 23%; conditions 1-4 met 10%; HELD 5%, INCONCLUSIVE 31%, NOT HELD 64%
+    planted  3.0 deg: mean gain +1.74, gain at or below 0 in 5%; conditions 1-4 met 23%; HELD 12%, INCONCLUSIVE 46%, NOT HELD 42%
+    planted  5.0 deg: mean gain +2.65, gain at or below 0 in 0%; conditions 1-4 met 49%; HELD 22%, INCONCLUSIVE 60%, NOT HELD 17%
+    planted  8.0 deg: mean gain +4.03, gain at or below 0 in 0%; conditions 1-4 met 86%; HELD 35%, INCONCLUSIVE 64%, NOT HELD 1%
+    planted 12.0 deg: mean gain +5.87, gain at or below 0 in 0%; conditions 1-4 met 100%; HELD 34%, INCONCLUSIVE 66%, NOT HELD 0%
+  nothing dropped: 400 made-up worlds, 199 rotations each
+    planted  0.0 deg: mean gain +0.51, gain at or below 0 in 36%; conditions 1-4 met 2%; HELD 1%, INCONCLUSIVE 18%, NOT HELD 81%
+    planted  1.3 deg: mean gain +1.16, gain at or below 0 in 23%; conditions 1-4 met 7%; HELD 3%, INCONCLUSIVE 30%, NOT HELD 68%
+    planted  3.0 deg: mean gain +2.02, gain at or below 0 in 8%; conditions 1-4 met 18%; HELD 9%, INCONCLUSIVE 48%, NOT HELD 43%
+    planted  5.0 deg: mean gain +3.02, gain at or below 0 in 1%; conditions 1-4 met 38%; HELD 18%, INCONCLUSIVE 60%, NOT HELD 22%
+    planted  8.0 deg: mean gain +4.53, gain at or below 0 in 0%; conditions 1-4 met 76%; HELD 34%, INCONCLUSIVE 64%, NOT HELD 2%
+    planted 12.0 deg: mean gain +6.55, gain at or below 0 in 0%; conditions 1-4 met 100%; HELD 40%, INCONCLUSIVE 60%, NOT HELD 0%
+  600 s dropped, as filed: a contrast this low or lower comes in a share 0.096 of rotations; an average extra turn of more than 0.75 deg is rejected at one-sided 5% (steps of 0.25 deg)
+  nothing dropped: a contrast this low or lower comes in a share 0.499 of rotations; an average extra turn of more than 4.25 deg is rejected at one-sided 5% (steps of 0.25 deg)
+E. Counts quoted on the result page
+  sw091a: 174 grid times, 6775 to 15255 s after tag-on; with nothing dropped 0 points, 0 with C1
+  sw115b: 50 grid times, 50 to 295 s after tag-on; with nothing dropped 50 points, 7 with C1, 48.6 to 275.3 m deep
+  sw134a: 62 grid times, 15 to 530 s after tag-on; with nothing dropped 60 points, 13 with C1, -0.2 to 240.3 m deep
+  2015-04-01: rival residual -0.98 deg on cue points, +5.20 on the others; cue points shallower than 10 m 0 of 49
+  2015-04-07: rival residual -1.04 deg on cue points, +1.10 on the others; cue points shallower than 10 m 0 of 2
+  2015-04-10: rival residual -3.80 deg on cue points, +0.63 on the others; cue points shallower than 10 m 24 of 54
+  2016-04-12: rival residual -1.45 deg on cue points, +2.39 on the others; cue points shallower than 10 m 0 of 45
+  2016-05-12: rival residual -1.92 deg on cue points, -3.11 on the others; cue points shallower than 10 m 1 of 26

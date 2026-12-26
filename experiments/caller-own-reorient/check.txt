@@ -7,3 +7,10 @@ measurement check (development, |pitch|<30 deg throughout, n=1395): Spearman(A/M
 later: gain -1.159 on 1/4 dates, contrast -3.312; placebo F1 gain (same dates) +5.141
 grid-roll null (499 draws): gain p 0.948, contrast p 0.960
 VERDICT (recount): NOT HELD
+added after review, post hoc (no vote):
+  checksums of the coda table and 22 tag records match
+  development, one date left out, gain in deg^2: C1 -0.636 (4/7), C3 -0.623 (3/7)
+  own codas credited to both wearers: 102
+  nothing dropped after tag-on: development 3154 points, C1 -0.649 (4/7), C3 -0.559 (1/7); later 868 points, 227 cue, gain +0.760 on 4/7 dates, contrast -0.467, grid-roll p 0.532 and 0.634
+  double credits not own: development 3015 points, C1 -0.147 (5/7), C3 -0.735 (3/7); later 677 points, 171 cue, gain -1.660 on 1/4 dates, contrast -3.228, grid-roll p 0.916 and 0.946
+  both: development 3154 points, C1 +0.015 (4/7), C3 -0.739 (3/7); later 868 points, 222 cue, gain +1.303 on 4/7 dates, contrast -0.498, grid-roll p 0.426 and 0.584

@@ -246,3 +246,23 @@ non-cue points alike unless calling coincides with it).
 
 None tests the wearer's own coda against its whole-body reorientation from
 `A`/`M` with a development/later date split.
+
+## Notes added after the result (26 December 2026)
+
+Nothing above was changed. The [result page](../../theories/failed/caller-own-reorient.md)
+has the numbers.
+
+- **The later dates did choose one rule.** The first 10 minutes are dropped because of
+  tag 115b, whose later-date gain in T-1938 was known. "They were not used to choose this
+  rule", "held out of every choice here" and "The later dates choose nothing here" are
+  wrong for this rule. Without it the later gain is +0.76 deg² instead of −1.16 (post hoc;
+  not held either way).
+- **Disputed credits.** The plan keeps own codas credited to both wearers of a pair
+  (102, the cue of 53 of the 86 cue points of 2014-04-29). The repository asks to exclude
+  them.
+- **The promised count of cue points in excerpts listed on both tags** was replaced in the
+  scorer by a match of single codas, and a sensitivity was added that is not listed above.
+- **Not stated above:** the 5-point depth median uses past samples only.
+- **Slips:** "1,819 of 2,232 grid times" is 1,819 of 4,232. "Same 23 checksums" is 22.
+  "#642" is the track of #1537. T-1938's development gain of +0.129 deg² is −0.558 with
+  the S06 records repaired (T-2646).
