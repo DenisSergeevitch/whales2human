@@ -34,8 +34,8 @@ PACE
   without any one station-day: same way +0.43 to +0.51, opposite +0.28 to +0.33, difference +0.14 to +0.20
 DEPTH all three seasons, 2018-2019 included
   all pairs                                           same way +0.40 (+0.26 to +0.57)  opposite +0.54 (+0.32 to +0.78)  difference -0.14 (-0.27 to -0.00)  2512/73 and 977/53
-  usual depth of the place known for 1564 of 1888 whales, it carries 10% of the spread
-  less the usual depth at the same bearing and range  same way +0.35 (+0.18 to +0.55)  opposite +0.47 (+0.22 to +0.75)  difference -0.12 (-0.24 to +0.01)  2108/57 and 862/42
+  usual depth of the place known for 1563 of 1888 whales, it carries 10% of the spread
+  less the usual depth at the same bearing and range  same way +0.36 (+0.19 to +0.56)  opposite +0.48 (+0.23 to +0.75)  difference -0.12 (-0.24 to +0.00)  2107/57 and 864/42
   the same recording, so two whales for certain       same way +0.57 (+0.32 to +0.85)  opposite +0.67 (+0.28 to +1.04)  difference -0.10 (-0.39 to +0.22)  259/38 and 92/23
   the same recording, any speed across                same way +0.49 (+0.32 to +0.68)  opposite +0.43 (+0.25 to +0.63)  difference +0.06 (-0.12 to +0.26)  534/47 and 299/38
   too far apart to be one whale at 2 m/s              same way +0.35 (+0.08 to +0.64)  opposite +0.81 (+0.09 to +1.52)  difference -0.46 (-0.95 to +0.06)  267/25 and 99/16

@@ -15,4 +15,4 @@ without a vote
   ble508 alone: +0.28 (+0.24 to +0.45), 2890 pairs, 497 later whales on 13 days
   ble501 alone: +0.54 (+0.23 to +0.82), 44 pairs, 36 later whales on 8 days
   sav509 alone: +0.16 (-0.18 to +0.55), 66 pairs, 39 later whales on 11 days
-  forecast 0.42 times the mean of the earlier whales, the number taken from the first seasons: 13% of the squared error (6% to 19%)
+  forecast 0.41 times the mean of the earlier whales, the number taken from the first seasons: 13% of the squared error (6% to 19%)

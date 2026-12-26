@@ -12,7 +12,7 @@ T-2968 · [#2968](https://github.com/DenisSergeevitch/whales2human/pull/2968). C
 
 ## How it came up
 
-AMAR384 and AMAR705 stood side by side from 28 October to 16 November 2019, 89 m apart by the positions in the archive. (We had written 280 m, without a source.) We looked for the same whales on both, by the pattern of their clicks. Whales within 4 km of both landers:
+AMAR384 and AMAR705 stood side by side from 28 October to 16 November 2019, 89 m apart by the positions in the archive. **The clicks of whales say 281 m (273 to 296)** ([two landers](https://github.com/abarsegov/whales2human/tree/claude/two-landers/experiments/two-landers), 26 December), and @eugeneasib had found 261 to 295 m before us ([#3414](https://github.com/DenisSergeevitch/whales2human/pull/3414)). Nothing on this page uses the way between them. We looked for the same whales on both, by the pattern of their clicks. Whales within 4 km of both landers:
 
 | Days | Vertical of AMAR384 | Whales | Half of them within | More than 100 m apart | The same with 900 m of water over AMAR705 |
 | --- | --- | ---: | ---: | ---: | --- |
@@ -43,6 +43,8 @@ To 4 November the new vertical knows nothing of AMAR705, so the second lander is
 
 **Added on 26 December 2026: it hardly turned, and 28 October is not the date of a step.** @eugeneasib took the track of the research ship that worked there on 27 and 28 October. The north that ships had given until 3 October still points to it within 5 degrees on both days ([#3429](https://github.com/DenisSergeevitch/whales2human/pull/3429)), and within one degree in two recordings of that afternoon ([#3422](https://github.com/DenisSergeevitch/whales2human/pull/3422)). On the morning of the 28th the lean of early October fits the ship slightly better than ours for "from 28 October". **That does not touch our depths.** After 23 October we have next to no whales until 15:06 UTC on the 28th, so the third stand is used from that afternoon on. There the clues disagree ([recording by recording](../lander-moved/hours.txt)): at 15:26, 16:06 and 16:26 the lean of early October puts 19%, 31% and 13% of the sounds below the horizon and the third stand 1%, 9% and 4%, but the echoes at 16:06 and 16:26 speak for early October, and from 17:06 on for the third. So the second lean came between 23 October and the afternoon of the 28th, and we cannot say when.
 
+**Corrected on 26 December 2026: bearings jumped on 5 November.** Our program measures a bearing from one axis of the instrument, and from another once the vertical comes within 26 degrees of the first. From 5 November it did, so 232 of 4,270 whales of AMAR384 had bearings 75 degrees off against those before. No depth or distance is touched. All programs that compare places or courses between days were run again, with one zero for all stands. No verdict changes. In the table three numbers move by 0.01, all from the first seasons and without a vote. The outputs and tables from before are in revision `7db71c20e8e`, and `follow.py --jump` makes them again. `scores/three`, `scores/other-shape` and `scores/listed-depths` were not run again.
+
 **Tried and not used:** to fit the vertical to the echoes, follow the whales again and fit again until it stands still. In the last week that comes near the right one. In the eight days before, it walks away from it.
 
 ## Every number again
@@ -53,7 +55,7 @@ To 4 November the new vertical knows nothing of AMAR705, so the second lander is
 | --- | --- | --- | --- | --- |
 | [Shared depth elsewhere](../../discoveries/shared-depth-elsewhere.md) | Two whales of one recording, Blake Escarpment | +0.44 (0.38 to 0.52) | **+0.47 (0.40 to 0.56)** | +0.50 (0.44 to 0.58) |
 | [Shared hour](../../discoveries/shared-hour.md) | Depth of a later whale, first seasons | +0.30 (0.17 to 0.42) | **+0.36 (0.26 to 0.46)**, held | +0.37 (0.24 to 0.50) |
-|  | The same, less day and strangers | +0.21 (0.11 to 0.32) | +0.28 (0.20 to 0.38), held | +0.29 (0.17 to 0.40) |
+|  | The same, less day and strangers | +0.21 (0.11 to 0.32) | +0.27 (0.18 to 0.37), held | +0.29 (0.17 to 0.40) |
 |  | The same, planned test | +0.29 (0.22 to 0.43) | the same, held | the same |
 |  | The same, part of the error taken off, all / waits of 12 minutes or more | 12% (7 to 18) / 2% (-4 to 17) | 13% (6 to 19) / **0% (-7 to 18)** | 13% (6 to 20) / 0% (-7 to 18) |
 |  | Beside the own past, 5 min ahead, part of the error | 7% (3 to 12) | 6% (3 to 9) | 6% (2 to 10) |
@@ -65,7 +67,7 @@ To 4 November the new vertical knows nothing of AMAR705, so the second lander is
 |  | Pace | -15.4 / -6.1% | -16.0 / -6.7% (far: -12.9 to -1.5) | -16.1 / -6.4% |
 | [How far](../../discoveries/shared-reach.md) | Far whales, all three seasons: course / pace | +0.70 / +0.30 | +0.68 (0.32 to 1.11) / +0.27 (0.14 to 0.44) | +0.75 / +0.25 |
 | [Opposite ways](../../discoveries/opposite-ways.md) | Depth on opposite ways, all three seasons | +0.49 (0.26 to 0.74) | +0.54 (0.32 to 0.78) | +0.49 (0.30 to 0.71) |
-| [Depth by distance](../../theories/failed/depth-by-distance.md) | Near pairs less far pairs, first seasons | +0.52 (0.36 to 0.67) | +0.39 (0.22 to 0.55), held | +0.30 (0.13 to 0.48) |
+| [Depth by distance](../../theories/failed/depth-by-distance.md) | Near pairs less far pairs, first seasons | +0.52 (0.36 to 0.67) | +0.40 (0.23 to 0.55), held | +0.30 (0.13 to 0.48) |
 |  | The same, planned test | +0.08 (-0.10 to 0.52) | the same, not confirmed | the same |
 | [Newcomers](../../theories/failed/newcomer-depth.md) | Slope on the depth of the hunters, first seasons only. The planned test on other landers, +0.17 (-0.11 to 0.51), did not confirm it and does not change | +0.50 (0.21 to 0.69) | +0.54 (0.22 to 0.73), held | +0.46 (0.10 to 0.67) |
 | [Shared depth](../../discoveries/shared-depth.md) | Same minute, AMAR384 | +0.41 (0.20 to 0.65) | **+0.37 (0.17 to 0.60)** | +0.40 (0.23 to 0.58) |
@@ -75,7 +77,7 @@ To 4 November the new vertical knows nothing of AMAR705, so the second lander is
 | [Group course](../../discoveries/group-keeps-course.md) | Neighbours, given the older course, all seasons | +0.10 (0.05 to 0.16) | +0.11 (0.05 to 0.16) | +0.11 (0.07 to 0.16) |
 |  | The same, given the pooled course | +0.02 (-0.03 to 0.07) | +0.01 (-0.05 to 0.06), still nothing | +0.03 (-0.01 to 0.07) |
 | [Side by side](../../discoveries/side-by-side.md) | Everyone in the recording, AMAR384 | -0.23 (-0.43 to -0.04) | -0.18 (-0.35 to -0.02) | -0.18 (-0.32 to 0.01), **reaches 0** |
-| [Whales of other days at the same place](../../discoveries/shared-reach.md#depth-for-the-record) | Depth of a pair less that of such strangers, 2018-2019 | +0.38 (0.19 to 0.57) | **+0.26 (0.06 to 0.50)** | +0.18 (0.01 to 0.37) |
+| [Whales of other days at the same place](../../discoveries/shared-reach.md#depth-for-the-record) | Depth of a pair less that of such strangers, 2018-2019 | +0.38 (0.19 to 0.57) | **+0.25 (0.06 to 0.48)** | +0.18 (0.01 to 0.37) |
 | [Tide and depth](../../theories/current/tide-depth.md) | Swing with the main tide, AMAR384 | +54 m (14 to 95) | +46 m (8 to 85) | +19 m (-19 to 57), **reaches 0** |
 | [Dives in step](../../theories/failed/dive-in-step.md) | Extra descents for 100 whales, AMAR384 | +0.1 (-3.2 to 3.6) | -3.5 (-7.3 to 1.0), still none | -4.1 (-7.5 to -0.2), **fewer than by chance** |
 
