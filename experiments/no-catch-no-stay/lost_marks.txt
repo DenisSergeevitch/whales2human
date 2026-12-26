@@ -1,0 +1,26 @@
+sw19_244a: 23 dives scored, 8 of them with a lost mark, 6 with five or more
+sw19_255b: 12 dives scored, 5 of them with a lost mark, 4 with five or more
+as planned
+  all Norwegian dates, 433 dives, 354 climbs at risk         hazard x0.94 (0.59 to 1.51), p 0.8032
+    the same, one minute earlier                             hazard x0.63 (0.48 to 0.83), p 0.0018
+  new dates alone, 198 dives, 181 climbs at risk             hazard x0.75 (0.38 to 1.48), p 0.3694
+  all, no new dives after a sonar experiment, 342 dives, 269 climbs at risk hazard x1.15 (0.66 to 2.01), p 0.6086
+    nor after other sonar or whales, 173 dives, 128 climbs at risk hazard x1.93 (0.98 to 3.82), p 0.0580
+without dives that lost five marks or more
+  all Norwegian dates, 423 dives, 352 climbs at risk         hazard x0.94 (0.59 to 1.51), p 0.7952
+    the same, one minute earlier                             hazard x0.63 (0.48 to 0.83), p 0.0019
+  new dates alone, 188 dives, 179 climbs at risk             hazard x0.75 (0.38 to 1.47), p 0.3555
+  all, no new dives after a sonar experiment, 333 dives, 267 climbs at risk hazard x1.15 (0.66 to 2.00), p 0.6160
+    nor after other sonar or whales, 172 dives, 128 climbs at risk hazard x1.93 (0.98 to 3.82), p 0.0580
+without any dive that lost a mark
+  all Norwegian dates, 420 dives, 349 climbs at risk         hazard x0.95 (0.60 to 1.53), p 0.8394
+    the same, one minute earlier                             hazard x0.63 (0.48 to 0.83), p 0.0020
+  new dates alone, 185 dives, 176 climbs at risk             hazard x0.77 (0.40 to 1.48), p 0.3861
+  all, no new dives after a sonar experiment, 330 dives, 264 climbs at risk hazard x1.17 (0.67 to 2.04), p 0.5712
+    nor after other sonar or whales, 171 dives, 127 climbs at risk hazard x1.96 (0.99 to 3.87), p 0.0526
+without both tags
+  all Norwegian dates, 398 dives, 329 climbs at risk         hazard x0.99 (0.62 to 1.60), p 0.9785
+    the same, one minute earlier                             hazard x0.66 (0.50 to 0.85), p 0.0029
+  new dates alone, 163 dives, 156 climbs at risk             hazard x0.84 (0.40 to 1.76), p 0.5992
+  all, no new dives after a sonar experiment, 311 dives, 246 climbs at risk hazard x1.19 (0.68 to 2.10), p 0.5336
+    nor after other sonar or whales, 168 dives, 125 climbs at risk hazard x1.95 (0.99 to 3.84), p 0.0529

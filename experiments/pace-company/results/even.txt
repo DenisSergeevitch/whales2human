@@ -1,0 +1,15 @@
+51 pieces: 29 of two even types, 12 of two uneven ones, 10 of one of each
+pairs of two even types within .25 in log of pace: 29, of them pieces 29
+all main pairs: 170 pairs, link +0.306, p 0.0003
+without pieces of two even types: 141 pairs, link +0.146, p 0.0703
+without the other pieces: 148 pairs, link +0.296, p 0.0021
+without any pieces: 119 pairs, link +0.048, p 0.3585
+two uneven types: 68 pairs, link +0.314, p 0.0145
+two uneven types, without pieces: 56 pairs, link +0.172, p 0.1629
+the 43 pairs that mix most freely: 24 pieces, 19 others
+alike in pace (under 1.35 times), two even types, pieces: 29 pairs, mean K +0.17
+alike in pace (under 1.35 times), two even types, others: 3 pairs, mean K +0.19
+alike in pace (under 1.35 times), two uneven types, pieces: 8 pairs, mean K +0.19
+alike in pace (under 1.35 times), two uneven types, others: 16 pairs, mean K +0.44
+alike in pace (under 1.35 times), one of each, pieces: 8 pairs, mean K +0.28
+alike in pace (under 1.35 times), one of each, others: 5 pairs, mean K +0.47

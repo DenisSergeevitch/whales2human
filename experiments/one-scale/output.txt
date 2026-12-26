@@ -1,0 +1,90 @@
+1. ANIMALS, one scale
+  Geese: a neighbour that answers flies along                its own      21 dates,    23 calls,    55 cases | odds x7.71 (1.67 to 5950000000.00) | of 100, 30 without: 77 (42 to 100) | at best 22.0%, left out +34.0% | needed 25 dates, 65 cases
+      found: 3:2% 4:6% 5:12% 6:16% 7:19% 8:26% 10:34% 12:46% 15:60% 20:77% 25:87% 30:95% 40:98% 50:100% 70:100% 100:100% 150:100% 200:100% 300:100% 500:100% 1000:100%
+  Penguins: a group that answers comes                       its own      12 dates,    23 calls,    23 cases | odds x4.52 (2.72 to 12.01) | of 100, 30 without: 66 (54 to 84) | at best 13.0%, left out +5.2% | needed 5 dates, 10 cases
+      found: 3:33% 4:76% 5:94% 6:99% 7:100% 8:100% 10:100% 12:100% 15:100% 20:100% 25:100% 30:100% 40:100% 50:100% 70:100% 100:100% 150:100% 200:100% 300:100% 500:100% 1000:100%
+  Baboons: a female that grunts is friendly                  its own     987 pairs,  3386 calls, 12215 cases | odds x4.53 (3.80 to 5.44) | of 100, 30 without: 66 (62 to 70) | at best 13.0%, left out +12.8% | needed 30 pairs, 371 cases
+      found: 3:3% 4:6% 5:9% 6:16% 7:19% 8:25% 10:35% 12:43% 15:52% 20:66% 25:78% 30:86% 40:95% 50:97% 70:99% 100:100% 150:100% 200:100% 300:100% 500:100% 1000:100%
+  Baboons: the other is friendly                             another's   987 pairs,  3386 calls, 12215 cases | odds x0.63 (0.31 to 1.24) | of 100, 30 without: 21 (12 to 35) | at best 1.0%, left out +0.4% | needed none up to 1000 pairs
+      found: 3:0% 4:0% 5:0% 6:0% 7:0% 8:0% 10:0% 12:0% 15:0% 20:0% 25:0% 30:0% 40:0% 50:0% 70:1% 100:2% 150:2% 200:2% 300:3% 500:2% 1000:2%
+  Bonobos: others begin something after a yelp, not a peep   another's    47 dates,   104 calls,   269 cases | odds x0.89 (0.52 to 1.51) | of 100, 30 without: 28 (18 to 39) | at best 0.1%, left out -0.4% | needed none up to 1000 dates
+      found: 3:1% 4:1% 5:2% 6:2% 7:2% 8:3% 10:4% 12:4% 15:4% 20:5% 25:4% 30:4% 40:6% 50:4% 70:4% 100:5% 150:4% 200:4% 300:4% 500:3% 1000:2%
+  Meerkats: one leaves after two others called               another's    22 dates,   442 calls,   442 cases | odds x1.55 (1.07 to 2.33) | of 100, 30 without: 40 (31 to 50) | at best 1.1%, left out - | needed 30 dates, 603 cases
+      found: 3:6% 4:10% 5:12% 6:21% 7:27% 8:32% 10:41% 12:42% 15:55% 20:68% 25:76% 30:84% 40:93% 50:97% 70:99% 100:100% 150:100% 200:100% 300:100% 500:100% 1000:100%
+  Meerkats: a companion comes to the caller                  another's    23 dates,   894 calls,   894 cases | odds x1.01 (0.91 to 1.12) | of 100, 30 without: 30 (28 to 32) | at best 0.0%, left out - | needed none up to 1000 dates
+      found: 3:4% 4:3% 5:5% 6:7% 7:6% 8:10% 10:10% 12:14% 15:15% 20:14% 25:14% 30:14% 40:11% 50:11% 70:11% 100:13% 150:16% 200:17% 300:24% 500:32% 1000:48%
+  Humpbacks: a group leaps after another group               another's    20 dates,   191 calls,   191 cases | odds x1.08 (0.70 to 1.60) | of 100, 30 without: 32 (23 to 41) | at best 0.0%, left out - | needed 1000 dates, 9550 cases
+      found: 3:5% 4:5% 5:5% 6:4% 7:4% 8:4% 10:7% 12:9% 15:12% 20:15% 25:13% 30:11% 40:14% 50:14% 70:17% 100:22% 150:29% 200:35% 300:44% 500:64% 1000:88%
+  Goats: a companion comes to the caller                     another's     9 dates,   161 calls,   161 cases | odds x1.13 (0.60 to 2.00) | of 100, 30 without: 33 (20 to 46) | at best 0.1%, left out - | needed 300 dates, 5367 cases
+      found: 3:9% 4:13% 5:15% 6:13% 7:13% 8:13% 10:13% 12:14% 15:16% 20:16% 25:18% 30:18% 40:24% 50:26% 70:34% 100:43% 150:53% 200:65% 300:83% 500:95% 1000:100%
+  People on the telephone: silent after hearing a goodbye (T-2499)           another's  counts of the page: odds x92.63 | of 100, 30 without: 98 | at best 49.4%
+  Humpbacks: a call within 5 s of a companion, clear callers (T-2408)        another's  counts of the page: odds x0.84 | of 100, 30 without: 26 | at best 0.2%
+  Minke whales: a call 4 to 19 s after a neighbour's arrives (T-2687)        another's  counts of the page: odds x0.96 | of 100, 30 without: 29 | at best 0.0%
+  Bryde's whales: a call 10 to 30 s after a neighbour's arrives (T-2751)     another's  counts of the page: odds x0.06 | of 100, 30 without: 3 | at best 13.8%
+PREDICTION 3 (the caller's own act: 20 dates or fewer in both tables; another's act: more than 20 in all five): [25, 5] [None, 30, None, 1000, 300] FAILED
+
+2. WHALE TESTS ON CALLS: share of studies that would find a link of this size (best of four date tests; pages / even spread) | every case by itself
+  F05              fast-listener          moves  4 dates | x15.30  45 /  49%, x3.91   6 /   8%, x1.59   1 /   1%, x1.31   1 /   1% | by itself  87%  35%  12%   8% | no odds: too few
+  T-131            matched-reply          calls  7 dates | x15.30  94 / 100%, x3.91  82 /  98%, x1.59  35 /  44%, x1.31  19 /  23% | by itself 100%  99%  57%  29% | x0.90 (0.57 to 1.42): weak at most
+  T-11             overlap                calls  5 dates | x15.30  75 /  87%, x3.91  44 /  47%, x1.59  13 /  14%, x1.31   9 /   9% | by itself  98%  68%  19%  12% | x1.00 (0.29 to 3.45): weak at most
+  T-53             resurfacing            moves  7 dates | x15.30  50 /  83%, x3.91  19 /  53%, x1.59   4 /  23%, x1.31   3 /  19% | by itself  76%   8%   0%   0% | no odds: too few
+  T-420            return-competition     calls  7 dates | x15.30 100 / 100%, x3.91  98 / 100%, x1.59  53 /  63%, x1.31  28 /  31% | by itself 100% 100%  74%  38% | x4.46 (2.77 to 7.17): a raw link
+  T-38             sixth-click            calls  9 dates | x15.30 100 / 100%, x3.91  83 /  95%, x1.59  17 /  22%, x1.31   9 /  12% | by itself 100%  97%  31%  17% | x1.58 (0.31 to 5.46): too few
+  T-403            size-reply             calls  6 dates | x15.30  99 / 100%, x3.91  78 /  93%, x1.59  21 /  27%, x1.31  11 /  15% | by itself 100%  95%  31%  16% | x0.58 (0.14 to 1.65): too few
+  T-51             thirdvoice             calls  5 dates | x15.30  92 / 100%, x3.91  68 /  92%, x1.59  22 /  24%, x1.31  12 /  14% | by itself 100%  99%  41%  19% | x2.04 (0.00 to 4.01): too few
+  T-156            timing-risk            calls  7 dates | x15.30 100 / 100%, x3.91  98 / 100%, x1.59  50 /  65%, x1.31  26 /  33% | by itself 100% 100%  75%  38% | x1.49 (0.45 to 2.19): weak at most
+  T-31             recipient-roll         moves  5 dates | x15.30  93 /  99%, x3.91  70 /  83%, x1.59  21 /  22%, x1.31  11 /  12% | by itself 100%  98%  34%  17% | x1.37 (0.34 to 2.99): weak at most
+  T-335            caller-acceleration    calls  7 dates | x15.30  99 / 100%, x3.91  74 /  94%, x1.59  21 /  27%, x1.31  13 /  13% | by itself 100%  98%  34%  18% | x0.85 (0.39 to 3.69): weak at most
+  T-386            voice-reply            calls  6 dates | x15.30  86 / 100%, x3.91  68 /  92%, x1.59  23 /  29%, x1.31  13 /  16% | by itself 100%  98%  37%  19% | x0.55 (0.28 to 1.61): weak at most
+  T-427            second-sensor          moves  6 dates | x15.30 100 / 100%, x3.91  77 /  88%, x1.59  18 /  18%, x1.31  10 /   9% | by itself 100%  99%  34%  19% | x0.93 (0.00 to 2.29): too few
+  T-500            phase-entry            calls 10 dates | x15.30  89 / 100%, x3.91  40 /  50%, x1.59  12 /  10%, x1.31   9 /   8% | by itself 100%  59%  14%  10% | x1.53 (0.25 to 1000000000.00): too few
+  T-211            long-return            moves  7 dates | x15.30  47 /  80%, x3.91  12 /  19%, x1.59   3 /   3%, x1.31   2 /   2% | by itself  89%  39%  13%  10% | x21.14 (2.58 to 1000000000.00): a raw link
+  T-1317           unanswered             calls 14 dates | x15.30 100 / 100%, x3.91 100 / 100%, x1.59  51 /  60%, x1.31  28 /  30% | by itself 100% 100%  57%  27% | x0.40 (0.22 to 0.73): a raw link
+  T-1832           type-change-turn       calls  7 dates | x15.30  92 /  99%, x3.91  60 /  70%, x1.59  18 /  18%, x1.31  10 /  10% | by itself 100%  80%  23%  12% | x0.68 (0.26 to 1.82): weak at most
+  T-2637           same-call-again        calls 14 dates | x15.30 100 / 100%, x3.91 100 / 100%, x1.59  80 /  86%, x1.31  44 /  51% | by itself 100% 100%  88%  53% | x1.02 (0.75 to 1.61): weak at most
+  T01              within-tag-listener    moves  7 dates | x15.30  79 /  96%, x3.91  27 /  23%, x1.59   5 /   3%, x1.31   3 /   1% | by itself 100%  67%  19%  13% | x0.40 (0.02 to 7.31): too few
+  T-325            paired-stay            moves  4 dates | x15.30   0 /  35%, x3.91   0 /  11%, x1.59   0 /   3%, x1.31   0 /   2% | by itself  39%   9%   1%   1% | no odds: too few
+  T-33             next-role              calls  6 dates | x15.30  72 / 100%, x3.91  28 /  86%, x1.59   8 /  23%, x1.31   5 /  12% | by itself 100%  91%  26%  15% | x1.31 (0.61 to 2.82): weak at most
+  T-80             recipient-latency      calls  7 dates | x15.30  97 / 100%, x3.91  69 /  79%, x1.59  19 /  19%, x1.31  11 /  11% | by itself 100%  87%  25%  14% | x1.52 (0.63 to 3.68): weak at most
+  T-1280           repeat-dose            calls  7 dates | x15.30 100 / 100%, x3.91  96 / 100%, x1.59  37 /  50%, x1.31  19 /  23% | by itself 100% 100%  57%  26% | x1.56 (0.93 to 2.61): weak at most
+  T-697            rhythm-bend            calls 10 dates | x15.30 100 / 100%, x3.91 100 / 100%, x1.59  59 /  69%, x1.31  29 /  35% | by itself 100% 100%  74%  35% | x0.62 (0.39 to 0.98): a raw link
+  T-135            type-switch            calls  6 dates | x15.30  92 / 100%, x3.91  53 /  90%, x1.59  14 /  22%, x1.31   8 /  11% | by itself 100%  98%  32%  18% | x1.32 (0.39 to 13.93): too few
+  T-73             opening-instability    calls  7 dates | x15.30   0 /  65%, x3.91   0 /  12%, x1.59   0 /   1%, x1.31   0 /   1% | by itself  89%  40%  14%  10% | x1.91 (0.28 to 12.99): too few
+  T-604            missed-beat            calls  7 dates | x15.30  98 / 100%, x3.91  69 /  95%, x1.59  18 /  25%, x1.31  11 /  12% | by itself 100%  99%  36%  18% | x4.17 (2.25 to 7.73): a raw link
+  T-388            first-voice            calls  6 dates | x15.30  82 /  93%, x3.91  40 /  54%, x1.59  11 /  13%, x1.31   7 /   8% | by itself  95%  59%  17%  11% | x1.69 (0.35 to 1000000000.00): too few
+  T-512            repeat-emphasis        calls  6 dates | x15.30  97 / 100%, x3.91  75 /  91%, x1.59  23 /  23%, x1.31  14 /  13% | by itself 100%  98%  34%  18% | x0.77 (0.36 to 1.63): weak at most
+  T-302            slower-restatement     calls  7 dates | x15.30  23 /  34%, x3.91   4 /   2%, x1.59   1 /   0%, x1.31   1 /   0% | by itself  72%  23%   8%   8% | no odds: too few
+  T-565            click-vowel            calls 14 dates | x15.30 100 / 100%, x3.91 100 / 100%, x1.59  86 /  96%, x1.31  51 /  62% | by itself 100% 100%  97%  67% | x1.38 (1.07 to 1.77): a raw link
+  T-370            deep-cadence           moves  1 dates | x15.30   0 /   0%, x3.91   0 /   0%, x1.59   0 /   0%, x1.31   0 /   0% | by itself  85%  44%  16%  10% | x1.93 (0.28 to 13.44): too few
+  T-446            audience-identity      calls 12 dates | x15.30 100 / 100%, x3.91  99 / 100%, x1.59  40 /  50%, x1.31  21 /  26% | by itself 100% 100%  48%  25% | x2.02 (0.62 to 9.63): too few
+  T-416            chorus-join            calls  6 dates | x15.30  92 / 100%, x3.91  56 /  80%, x1.59  14 /  19%, x1.31   9 /  10% | by itself 100%  92%  28%  17% | x1.16 (0.36 to 4.14): too few
+  T-362            deep-rise              moves  5 dates | x15.30  33 /  34%, x3.91   4 /   4%, x1.59   0 /   0%, x1.31   0 /   0% | by itself  81%  20%   5%   4% | no odds: too few
+  T-16             split-switch           calls  7 dates | x15.30   0 / 100%, x3.91   0 /  54%, x1.59   0 /   9%, x1.31   0 /   5% | by itself 100%  66%  16%  10% | x2.10 (0.60 to 7.40): too few
+  T-445            vowel-switch           calls 12 dates | x15.30 100 / 100%, x3.91  94 / 100%, x1.59  28 /  36%, x1.31  15 /  18% | by itself 100% 100%  38%  20% | x1.48 (0.60 to 5.12): too few
+  T-417            quiet-recruit          calls  4 dates | x15.30  69 /  95%, x3.91  38 /  68%, x1.59  13 /  14%, x1.31   8 /   8% | by itself 100%  99%  39%  21% | x3.98 (2.43 to 6.53): a raw link
+  T-426            stroke-pause           moves  7 dates | x15.30 100 / 100%, x3.91  71 /  94%, x1.59  17 /  20%, x1.31   8 /  10% | by itself 100%  99%  38%  20% | x2.75 (0.40 to 4.92): too few
+  T-1801           keep-five              calls 11 dates | x15.30  93 / 100%, x3.91  40 /  59%, x1.59  16 /  24%, x1.31  10 /  19% | by itself  98%  28%   4%   3% | x22.45 (0.77 to 1000000000.00): too few
+  T-357            clarification-repeat   calls  7 dates | x15.30   0 /  92%, x3.91   0 /  26%, x1.59   0 /   5%, x1.31   0 /   3% | by itself  94%  40%  10%   8% | no odds: too few
+  T-458            twin-start             calls  3 dates | x15.30   0 /  15%, x3.91   0 /   2%, x1.59   0 /   0%, x1.31   0 /   0% | by itself  79%  32%  14%  11% | x15.74 (1.36 to 181.97): a raw link
+  T-1493           before-answer          moves  5 dates | x15.30  97 /  98%, x3.91  63 /  66%, x1.59  16 /  15%, x1.31  10 /   9% | by itself 100%  86%  25%  13% | x0.72 (0.23 to 2.23): too few
+  T-225            overlap-repeat         calls  6 dates | x15.30  84 /  98%, x3.91  71 /  84%, x1.59  27 /  28%, x1.31  15 /  16% | by itself 100%  97%  42%  22% | x1.31 (0.69 to 7.67): too few
+  T02/backchannel  backchannel            calls  6 dates | x15.30  44 /  89%, x3.91  25 /  55%, x1.59   9 /  15%, x1.31   7 /  10% | by itself  88%  54%  14%  10% | x1.51 (0.00 to 1000000000.00): too few
+  as strong as the geese   x15.30 enough in 29 of 45 tests (dates as on the pages), 37 (cases spread evenly), 41 if every case counted by itself; middle test finds it in 92%
+  half of it               x3.91  enough in 11 of 45 tests (dates as on the pages), 24 (cases spread evenly), 28 if every case counted by itself; middle test finds it in 63%
+  as in olive baboons      x1.59  enough in 1 of 45 tests (dates as on the pages), 2 (cases spread evenly), 2 if every case counted by itself; middle test finds it in 17%
+  a tenth of it            x1.31  enough in 0 of 45 tests (dates as on the pages), 0 (cases spread evenly), 0 if every case counted by itself; middle test finds it in 10%
+  only tests whose next act is "moves", 11: enough for half of the geese in 0, for olive baboons in 0
+  only tests whose next act is "calls", 34: enough for half of the geese in 11, for olive baboons in 1
+PREDICTION 1 (fewer than half of the tests had enough for half of the geese's link): UNDECIDED
+PREDICTION 2 (at most one in ten had enough for the olive baboons' link): HELD
+  what the test itself says, half of the geese: weak at most  12 tests, of them 4 had enough
+  what the test itself says, half of the geese: too few       25 tests, of them 3 had enough
+  what the test itself says, half of the geese: a raw link     8 tests, of them 4 had enough
+
+3. WHAT A STUDY NEEDS: dates for 80%, by date, cases half with and half without a call
+   4 cases a date,  5 of 100 act without a call | x15.30: 8, x3.91: 40, x1.59: 500, x1.31: over 1000
+   4 cases a date, 30 of 100 act without a call | x15.30: 7, x3.91: 20, x1.59: 150, x1.31: 500
+  10 cases a date,  5 of 100 act without a call | x15.30: 5, x3.91: 20, x1.59: 200, x1.31: 1000
+  10 cases a date, 30 of 100 act without a call | x15.30: 4, x3.91: 8, x1.59: 70, x1.31: 200
+  40 cases a date,  5 of 100 act without a call | x15.30: 4, x3.91: 7, x1.59: 50, x1.31: 150
+  40 cases a date, 30 of 100 act without a call | x15.30: 3, x3.91: 4, x1.59: 20, x1.31: 50

@@ -150,6 +150,8 @@ With three calls of each length there are 76 dates and the link is +.50. Without
 
 Days on which two or more *named* whales each made fives and sixes. If each whale keeps its own lean across days, the link is a personal style and the day only picks the caller. If all whales of a day lean together, it is the day. The Dominica catalogue has nine such whale-days with five calls of each length, from six whales. That is too few, and for Greece we need more families with ten sixes. Marking some days again by a second person would test the other rival.
 
+The [within-visit coverage audit](file-five-six-closing.md) examined previously used Mediterranean visits for pairs of files with the same annotated type at each length. Only five dates met the two-calls-per-file-and-type rule, below the eight required to test a type-fixed shift. The file-level prediction remains open.
+
 ## Correction, 24 December 2026
 
 A second Claude Code session reviewed this page the same day. It got the planned number again with its own program and then attacked the rest ([recount](../../experiments/five-six-elsewhere/review_check.txt), [attacks](../../experiments/five-six-elsewhere/review_attacks.txt)). We checked its points and changed the page. The planned test and its verdict stay as they were.

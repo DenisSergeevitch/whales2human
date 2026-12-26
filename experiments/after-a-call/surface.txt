@@ -1,0 +1,35 @@
+87 encounters. The forecast is multiplied by 0.62, so that it is right on average a quarter hour and more away from the calls.
+In the quarter hour after the call 26 whales leave the surface, forecast 12.6. Beyond the first of each encounter 7, forecast 1.9
+
+beyond the first, less the forecast, all moments: 5.1 at the call, 1.2 at a moment drawn by lot, p = 0.032
+the same, only moments whose quarter hour ends before the call: 5.1 at the call, 1.3 at a moment drawn by lot, p = 0.027
+whales that leave one by one, as often as forecast: 1.9 beyond the first, p = 0.0085
+more than forecast for each call: +0.06, 95% limits -0.01 to +0.14
+by eye: 12 lines beyond the first after the calls, 1 after the other moments, p = 0.0082
+
+VERDICT on whales beyond the first after a call: not held  
+
+Without a vote
+all whales, less the forecast: 13.4 at the call, 2.8 at a moment drawn by lot, p = 0.005
+all whales: 26.0 at the call, 15.5 at a moment drawn by lot, p = 0.0065
+time turned round, all whales: 2.0 at the call, 1.1 at a moment drawn by lot, p = 0.29
+after a fast call, beyond the first, less the forecast: 3.5 at the call, 0.9 at a moment drawn by lot, p = 0.085
+after a slower call, beyond the first, less the forecast: 1.6 at the call, 0.3 at a moment drawn by lot, p = 0.054
+  place S1: 7 encounters, 1 whales leave, forecast 1.8; beyond the first 0, forecast 0.3
+  place S1 moved: 14 encounters, 2 whales leave, forecast 1.4; beyond the first 1, forecast 0.1
+  place S3: 6 encounters, 3 whales leave, forecast 1.3; beyond the first 0, forecast 0.2
+  place S3 moved: 20 encounters, 7 whales leave, forecast 2.9; beyond the first 2, forecast 0.4
+  place S6: 16 encounters, 6 whales leave, forecast 2.8; beyond the first 3, forecast 0.6
+  place S7: 4 encounters, 0 whales leave, forecast 0.0; beyond the first 0, forecast 0.0
+  place S9: 14 encounters, 7 whales leave, forecast 2.1; beyond the first 1, forecast 0.3
+  place S9 moved: 6 encounters, 0 whales leave, forecast 0.2; beyond the first 0, forecast 0.0
+  season dep01: 9 encounters, 2 whales leave, forecast 1.6; beyond the first 0, forecast 0.2
+  season dep02: 26 encounters, 13 whales leave, forecast 4.3; beyond the first 3, forecast 0.6
+  season dep03: 31 encounters, 4 whales leave, forecast 3.0; beyond the first 1, forecast 0.3
+  season dep04: 21 encounters, 7 whales leave, forecast 3.7; beyond the first 3, forecast 0.7
+by the moment, minutes from the call: whales that leave in the next quarter hour / forecast
+  -36:12/11 -33:12/11 -30:12/11 -27:9/12 -24:9/12 -21:13/12 -18:13/12 -15:15/12 -12:19/12 -9:17/12 -6:23/12 -3:27/13 0:26/13 3:22/12 6:26/12 9:19/12 12:15/11 15:15/11 18:14/11 21:12/11 24:12/11 27:11/12 30:9/13 33:11/14 36:8/15 39:10/15 42:16/16 45:18/16 48:18/16 51:22/16
+share of pieces going up in the five minutes from there on
+  -36:14% -33:15% -30:15% -27:15% -24:14% -21:19% -18:21% -15:19% -12:21% -9:23% -6:24% -3:18% 0:18% 3:15% 6:12% 9:13% 12:13% 15:12% 18:13% 21:18% 24:18% 27:18% 30:20% 33:20% 36:22% 39:23% 42:23% 45:28% 48:29% 51:26%
+share of pieces going down in the five minutes from there on
+  -36:24% -33:22% -30:21% -27:25% -24:24% -21:22% -18:21% -15:20% -12:19% -9:20% -6:18% -3:20% 0:22% 3:27% 6:36% 9:43% 12:42% 15:33% 18:26% 21:25% 24:23% 27:22% 30:22% 33:22% 36:21% 39:17% 42:16% 45:16% 48:14% 51:15%

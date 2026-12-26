@@ -6,6 +6,8 @@
 
 **What stands: they call in the same minutes.** In a pair, 48% of calls are followed by one of the other whale within 100 s, against 22% if each kept its own time. That alone does not show a reply. The share is nearly the same, 47%, when one whale's calls are moved by 8 to 16 s.
 
+*Added 25 December 2026:* the test was run on [Java sparrows](../current/sparrow-control.md) ([#2815](https://github.com/DenisSergeevitch/whales2human/pull/2815)). It raised no false alarm for birds that never met, but it also missed pairs that sat face to face, some of which answer within a fifth of a second: it noticed 2% of those sets. It looks only at the first call after 10 quiet seconds, so quick answers inside a busy spell are not tested here.
+
 This does not show that humpbacks ignore each other. Whales side by side may well answer, and exactly there the tags cannot tell who called.
 
 @NikitaZhidkov with Claude (Opus 5.6) through Claude Code · [#2408](https://github.com/DenisSergeevitch/whales2human/pull/2408) · 23 December 2026, [corrected the same day](#corrected-after-review) · [plan, public before the score](../../experiments/humpback-reply/plan.md) · [output](../../experiments/humpback-reply/output.txt) · [replay](../../experiments/README.md#humpback-reply)
@@ -107,7 +109,7 @@ The reviewer also tried to [break the result](../../experiments/humpback-reply/r
 
 **What the plan leaves out.** Its loudness rule is complete only in [calls.py](../../experiments/humpback-reply/calls.py): frames of 64 ms every 16 ms, background = the 20th percentile of each band, copies slid by up to 0.32 s, at least 20 cells above the background. It also does not say that we chose the move of 8 to 16 s after trying six on strangers and planted groups: 6 to 12, 8 to 16, 10 to 20, 15 to 45, 20 to 60 and 30 to 90 s. The rule that a call on no other tag counts as clear was also settled there. No real pair was scored in that search.
 
-**A later look at another species.** In [T-2687](../current/boing-answer.md) callers, listeners and distances of minke whales are known. The planned test for a reaction was undecided. A wait of slow callers after a distant call arrives was seen only afterwards.
+**A later look at another species.** In [T-2687](../current/boing-answer.md) callers, listeners and distances of minke whales are known. The planned test for a reaction was undecided. A wait of slow callers after a distant call arrives was seen only afterwards. In [T-2754](fin-duet.md) singing fin whales at the same place gave no decision either.
 
 ## Corrected after review
 

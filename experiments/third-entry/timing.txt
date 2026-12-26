@@ -1,0 +1,20 @@
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+panel variant blocks matched-first observed total undefined mean low enough both low/defined both/enough
+all all-offsets 43 8 -0.43287559 50000 0 +0.00414292 7 49807 7 +0.00014000 +0.00014054
+all screen 43 8 -0.43287559 50000 0 -0.13732217 249 49955 241 +0.00498000 +0.00482434
+first next [('B', 1), ('current', 2), ('none', 1), ('other', 1), ('previous', 3)]
+repeat next [('B', 45), ('current', 4), ('none', 10), ('other', 2)]
+B next vs B by 4s -0.57971582 -0.43287559
+first without prompt B [('by8', 3), ('no-mark', 2)]
+19-03-2015 overlaps B, next, by4, later True previous 1 -
+26-03-2015 overlaps B, next, by4, later True current 0 no-mark
+panel variant blocks matched-first observed total undefined mean low enough both low/defined both/enough
+FORK all-offsets 5 3 -0.38596491 9557100 221760 +0.05543682 245304 5247228 70056 +0.02627692 +0.01335105
+FORK screen 5 3 -0.38596491 1680 0 -0.26182299 192 1680 192 +0.11428571 +0.11428571
+first next [('current', 1), ('other', 1), ('previous', 1)]
+repeat next [('B', 12), ('current', 1), ('none', 4), ('other', 1)]
+B next vs B by 4s -0.66666667 -0.38596491
+first without prompt B [('no-mark', 2)]
+19-03-2015 overlaps B, next, by4, later True previous 1 -
+26-03-2015 overlaps B, next, by4, later True current 0 no-mark

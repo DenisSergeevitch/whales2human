@@ -1,0 +1,5 @@
+seven dates with 20 pairs or more: 36 episodes, 336 pairs, correlation +0.255, rotated -0.009, p 0.0005
+twelve other dates: 43 episodes, 385 pairs, correlation +0.209, rotated -0.009, p 0.0005
+2 March 2015: 8 episodes, 122 pairs, correlation +0.016, rotated +0.005, p 0.4588
+all dates: 51 episodes, 507 pairs, correlation +0.155, rotated +0.000, p 0.0080
+names: {'named': 7474, 'not in the table': 178}

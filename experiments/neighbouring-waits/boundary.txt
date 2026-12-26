@@ -1,0 +1,99 @@
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+[build_intervals] 1580 candidate wearer rows: retained 1002, no follow-up 50, origin blocked 6, unknown end 2, duplicate flag 363, focal unknown 157
+[build_intervals] 1002 intervals, 959 events
+home waits events tags dates clusters O E 1002 959 20 14 79 262 135.903082
+constant multiplier ceiling, all 143 64 +0.01712511
+disjoint size and raw win bounds 458 (0.580952380952381, 61, 105) (0.8130841121495327, 87, 107)
+[load] 3933 rows, 23 tags, 14 dates
+home all n 626 both win 23 boundary side +0.1206070 -0.0583067
+F 85 46 495 +0.0623003
+R 142 30 454 +0.1789137
+end 61 117 448 -0.0894569
+earlier 37 54 535 -0.0271565
+home screen n 626 both win 15 boundary side +0.0910543 -0.0495208
+F 75 49 502 +0.0415335
+R 122 34 470 +0.1405751
+end 61 108 457 -0.0750799
+earlier 36 51 539 -0.0239617
+home buffer n 626 both win 13 boundary side +0.0790735 -0.0279553
+F 65 33 528 +0.0511182
+R 91 24 511 +0.1070288
+end 52 83 491 -0.0495208
+earlier 29 33 564 -0.0063898
+home disjoint windows n 90 both win 6 boundary side +0.1888889 -0.0666667
+F 14 3 73 +0.1222222
+R 26 3 61 +0.2555556
+end 10 23 57 -0.1444444
+earlier 6 5 79 +0.0111111
+home without 2 March n 375 both win 12 boundary side +0.1186667 -0.0600000
+F 45 23 307 +0.0586667
+R 81 14 280 +0.1786667
+end 32 70 273 -0.1013333
+earlier 19 26 330 -0.0186667
+[load] 27 worksheets, 758 rows
+[flag_duplicates] 2 rows flagged, 1 wearer rows
+[build_intervals] 517 candidate wearer rows: retained 258, no follow-up 14, duplicate flag 1, own overlap 1, focal unknown 243
+[build_intervals] 258 intervals, 248 events
+may waits events tags dates clusters O E 258 248 3 2 24 53 28.141110
+constant multiplier ceiling, all 37 21 +0.00972076
+disjoint size and raw win bounds 115 (0.4782608695652174, 11, 23) (0.7941176470588235, 27, 34)
+[load] 27 worksheets, 758 rows
+may all n 134 both win 4 boundary side +0.0485075 -0.0335821
+F 14 12 108 +0.0149254
+R 20 9 105 +0.0820896
+end 10 17 107 -0.0522388
+earlier 9 11 114 -0.0149254
+may screen n 134 both win 4 boundary side +0.0485075 -0.0335821
+F 14 12 108 +0.0149254
+R 20 9 105 +0.0820896
+end 10 17 107 -0.0522388
+earlier 9 11 114 -0.0149254
+may buffer n 134 both win 4 boundary side +0.0447761 -0.0223881
+F 13 10 111 +0.0223881
+R 17 8 109 +0.0671642
+end 10 11 113 -0.0074627
+earlier 7 12 115 -0.0373134
+may 20-05-2018 n 88 both win 3 boundary side +0.0965909 -0.0284091
+F 11 5 72 +0.0681818
+R 16 5 67 +0.1250000
+end 7 14 67 -0.0795455
+earlier 7 5 76 +0.0227273
+may disjoint windows n 23 both win 1 boundary side +0.0000000 +0.0000000
+F 3 3 17 +0.0000000
+R 3 3 17 +0.0000000
+end 2 3 18 -0.0434783
+earlier 3 2 18 +0.0434783
+may 23-05-2018 n 46 both win 1 boundary side -0.0434783 -0.0434783
+F 3 7 36 -0.0869565
+R 4 4 38 +0.0000000
+end 3 3 40 +0.0000000
+earlier 2 6 38 -0.0869565
+rows, flags, intervals, events, members 3933 457 1002 959 100565
+sw061b 2015-03-02 members {'ok': 75752} events {'ok': 378}
+sw078a 2015-03-19 members {'ok': 867} events {'ok': 41}
+sw078b 2015-03-19 members {'ok': 28} events {'ok': 7}
+sw078c 2015-03-19 members {'clock': 78} events {'clock': 12}
+sw085a 2015-03-26 members {'margin': 556, 'ok': 17287} events {'margin': 5, 'ok': 179}
+sw090a 2015-03-31 members {'ok': 1128} events {'ok': 47}
+sw090b 2015-03-31 members {'ok': 89} events {'ok': 12}
+sw091a 2015-04-01 members {'clock': 170} events {'clock': 17}
+sw091b 2015-04-01 members {'ok': 14} events {'ok': 4}
+sw097a 2015-04-07 members {'ok': 116} events {'ok': 13}
+sw100a 2015-04-10 members {'ok': 234} events {'ok': 20}
+sw100b 2015-04-10 members {'ok': 1174} events {'ok': 47}
+sw103a 2016-04-12 members {'ok': 894} events {'ok': 40}
+sw106a 2014-04-16 members {'margin': 54, 'ok': 373, 'after': 606} events {'margin': 3, 'ok': 18, 'after': 23}
+sw106b 2014-04-16 members {'ok': 493} events {'ok': 29}
+sw114b 2014-04-24 members {'ok': 299} events {'ok': 23}
+sw115b 2016-04-24 members {'margin': 15, 'ok': 12} events {'margin': 4, 'ok': 2}
+sw119a 2014-04-29 members {'ok': 3} events {'ok': 2}
+sw133a 2016-05-12 members {'clock': 188} events {'clock': 18}
+sw134a 2016-05-13 members {'margin': 64, 'ok': 71} events {'margin': 9, 'ok': 6}
+1810 events pairs disagreements state wins 860 419 43 13
+1810 two unequal observed waits 402
+1810 all n 302 both win 8 boundary side +0.1092715 -0.0132450
+F 44 15 243 +0.0960265
+R 55 18 229 +0.1225166
+end 36 45 221 -0.0298013
+earlier 20 19 263 +0.0033113

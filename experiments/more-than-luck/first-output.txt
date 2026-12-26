@@ -1,0 +1,10 @@
+listener     71 tests,  14 passed their limit, luck gives   3.3; +15.0 in 100 (+4.2 to +25.8) | lean +0.58 sd (+0.38 to +0.78) | p below .5 in 43 of 65 | p in steps of .1: 16 9 12 3 3 6 6 4 1 5
+VERDICT 1, passes: more than luck
+VERDICT 2, lean: towards the prediction
+no vote:
+reply        91 tests,  19 passed their limit, luck gives   3.1; +17.5 in 100 (-31.8 to +66.7) | lean +0.61 sd (-0.36 to +1.57) | p below .5 in 52 of 85 | p in steps of .1: 27 8 7 4 6 6 8 4 5 10
+alike        45 tests,  20 passed their limit, luck gives   2.1; +39.7 in 100 (+24.8 to +54.5) | lean +1.30 sd (+0.81 to +1.79) | p below .5 in 36 of 45 | p in steps of .1: 20 8 3 3 2 1 2 2 0 4
+own          62 tests,  25 passed their limit, luck gives   2.7; +35.9 in 100 (-2.4 to +74.2) | lean +1.43 sd (+0.17 to +2.69) | p below .5 in 47 of 57 | p in steps of .1: 34 3 3 3 4 2 2 2 0 4
+pattern      94 tests,  37 passed their limit, luck gives   3.6; +35.5 in 100 (+11.5 to +59.5) | lean +1.21 sd (+0.20 to +2.21) | p below .5 in 51 of 69 | p in steps of .1: 35 6 5 3 2 3 4 3 1 7
+method       40 tests,  22 passed their limit, luck gives   1.8; +50.6 in 100 (+24.1 to +77.0) | lean +1.76 sd (+0.74 to +2.78) | p below .5 in 32 of 38 | p in steps of .1: 26 2 2 2 0 2 0 1 2 1
+animals      26 tests,   9 passed their limit, luck gives   1.2; +30.2 in 100 (+nan to +nan) | lean +0.99 sd (+nan to +nan) | p below .5 in 17 of 26 | p in steps of .1: 13 2 1 1 0 3 0 3 1 2

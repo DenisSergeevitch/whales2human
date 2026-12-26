@@ -59,7 +59,7 @@ Types come from the [S01](../../SOURCES.md#s01-dominica-dialogues) table and rec
 | Eastern Mediterranean | 19 | +.77, p .002 | 12 pairs, +.69, p .015 |
 | Western Mediterranean | 22 | +.75, p .002 | 16 pairs, +.69, p .008 |
 
-**Off Dominica pace can no longer be told from likeness of rhythm.** The five pairs of pieces, mean K +.10, carry much of the link. That is few pairs, so it is not shown that pace plays no part. **In the Mediterranean the link does not hang on pieces,** but it was found by looking around and rests on 12 and 16 pairs. The first test, on two forms of one call, does not use such pairs. The third test below compares the pace of all calls of a whale and does not separate the two readings either.
+**Off Dominica pace can no longer be told from likeness of rhythm.** The five pairs of pieces, mean K +.10, carry much of the link. That is few pairs, so it is not shown that pace plays no part. **In the Mediterranean the link does not hang on pieces,** but it was found by looking around and rests on 12 and 16 pairs. *(Added on 25 December, after the review: the limit of .25 had no plan. At .35 it is +.59, p .049, in the east on 11 pairs and +.42, p .09, in the west on 12, [output](../../experiments/two-forms-apart/results/pieces-limits.txt). Among evenly spaced types a piece and like pace are the same thing, [T-2767](../failed/pace-company.md).)* The first test, on two forms of one call, does not use such pairs. The third test below compares the pace of all calls of a whale and does not separate the two readings either.
 
 ## Diving is the first suspect
 

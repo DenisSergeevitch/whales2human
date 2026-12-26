@@ -3,7 +3,7 @@
 A hunting sperm whale clicks once every half second to second. **At four sites whales heard at one recorder within the same hours kept a similar pace. At Blake Escarpment, where most of our whales are, the planned test did not confirm it.**
 
 - **The main planned test did not confirm it**: +0.24 (-0.17 to 0.60) at Blake Escarpment, on a scale where 1 means always the same pace. The planned forecast of a whale's pace failed there too.
-- **Two more planned tests did**, at four other sites: +0.63 (0.21 to 0.88) and +0.59 (0.36 to 0.76).
+- **Two more planned tests did**, at four other sites: +0.63 (0.21 to 0.88) and +0.59 (0.36 to 0.76). Both intervals are too narrow for so few days. [Widened](../experiments/interval-width/README.md) they are -0.01 to 1.02 and 0.29 to 0.81. By two other ways the first still differs from 0, there and in [#2721](https://github.com/DenisSergeevitch/whales2human/pull/2721) by @cheack, but it is weak.
 - **Being together adds nothing we can see.** Two whales of one recording are no more alike than two whales heard on the same day in different recordings. So this is about a place and a day, and there is **no evidence that whales listen to each other**.
 
 The likeness fades within a day. Body length, as far as the clicks show it, does not explain all of it.
@@ -73,7 +73,7 @@ Each click is a series of pulses, and their spacing grows with the body ([Gordon
 
 - The same whales may return in several recordings of a day. The interval is therefore taken over station-days, but days in a row are not independent either.
 - In the test recordings whales on opposite sides of the recorder, 90 to 180 degrees apart, are not alike (+0.02, -0.27 to 0.34). In the first set they are (+0.44, 0.18 to 0.65). We do not know why.
-- Species was told by pitch and rhythm, not seen.
+- Species was told by pitch and rhythm, not seen. Without the days on which other animals were probably heard, pace at Savannah Deep and Wilmington is [+0.61 (0.36 to 0.80)](../experiments/which-animal/README.md). Off Cape Hatteras and Jacksonville there was no such day.
 
 ## What to keep
 

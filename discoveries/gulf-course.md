@@ -6,6 +6,8 @@ Sperm whales that hunt at the same time [tend to swim the same way](shared-cours
 
 **Inside the Gulf of Maine whales of one recording tend to swim the same way too: +0.37** (0.24 to 0.56), where +1 means always the same way, 0 no relation and -1 opposite ways. It held in one planned test that we had expected to fail. A second test on other seasons found whales together on two days only and gives **no verdict**. Of the five recorders in the first test, three gave nearly all pairs. A fourth gave four pairs, all in opposite directions (-1.00).
 
+**How large it is hangs on what counts as a track.** @GusevV1987 [measured the whales again from the sound](#measured-again-from-the-sound) with their own program. The common course is there, but at +0.20 (0.07 to 0.37) by rules they had fixed beforehand. With our rules, adapted to their clicks afterwards, they get +0.41.
+
 **About half of it belongs to the day and not to the recording.** If one whale of a pair is replaced by a whale of the same day from another recording, +0.21 is left on average, and the +0.37 of whales heard together is seldom reached (p .02). @siriusfreak [found this](https://github.com/DenisSergeevitch/whales2human/pull/2233#pullrequestreview-6483641163) in review. So either a situation lasts for hours, or the same whales are heard again. This test cannot tell the two apart.
 
 **A tide that keeps its phase, as in the models, does not explain it.** At the entrance of the Gulf, where the tide is strong, our measure does see it: whales heard days apart swim alike when the tide is in the same phase and opposite ways half a period later. Inside the Gulf we see nothing of the kind. A swing as small as that at the entrance would escape us there.
@@ -26,11 +28,29 @@ Recorders on the sea floor, each with four hydrophones, tell the direction of ev
 | [Second](../experiments/aeon/course-plan.md), three more, 2021 to 2025 | +0.16, one week only | 24% | 22 on 2 | **no verdict** |
 | All eight, not a test of its own | +0.36 (0.23 to 0.53) | 0.05% | 260 on 43 | |
 
-- It is there at two places: +0.51 and +0.38 in two years 85 km inside the entrance, +0.36 in Jordan Basin. Wilkinson Basin gave four pairs, -1.00, and Georges Basin one.
+- It is there at two places: +0.51 in 2022 to 2023 and +0.38 in 2024 to 2025, 85 km inside the entrance, and +0.36 in Jordan Basin. **2024 to 2025 is open:** it gives -0.00 from 156 pairs by the other program's own rules. Wilkinson Basin gave four pairs, -1.00, and Georges Basin one.
 - **Few days carry it.** Jordan Basin has 153 of the 238 pairs. Two of its days hold 42% of all pairs. Without them +0.30 (0.03 to 0.54).
 - **Same day, other recording:** +0.21 on average, 95% of draws below +0.34 ([output](../experiments/aeon/inner-days.txt)). Whales up to 1.5 hours apart give +0.39 if the later one is ahead, where it may be the same whale, and +0.06 (-0.06 to +0.20) if it is behind.
 - [Checks after the first score](../experiments/aeon/inner-after.txt): only whales 20 degrees apart or more +0.39. Without echoes and split trains +0.36. Without any one day +0.32 to +0.44. Every day counted once +0.28, above 0 on 29 of 41.
 - The second test needed eight weeks with a pair and got one. [We had judged the supply](../experiments/aeon/course-plan.md) by hours with clicks, not by hours with two whales.
+
+## Measured again from the sound
+
+@GusevV1987 took all 155 recordings with a scored pair and 30 others ([report](https://github.com/DenisSergeevitch/whales2human/pull/2233#issuecomment-8062795257)). Their clicks, directions and tracks are their own, and they read our programs only after their first score.
+
+| The same 155 recordings | Common course | Pairs |
+| --- | --- | --- |
+| Their tracks, rules fixed beforehand | **+0.20** (0.07 to 0.37) | 531 |
+| Their clicks, our rules for a track adapted to them, afterwards | **+0.41** (0.21 to 0.65) | 223 |
+| Our table | +0.37 (0.24 to 0.56) | 238 |
+
+- **The whales are there:** 430 of 436 found again, 97% of the directions within 3 degrees, the drifts alike (0.82).
+- **The pairs differ.** On 217 pairs that both have, the two agree (+0.35 and +0.34). 314 more pairs that only their tracks give are alike by much less, +0.07 where a track has no partner in our table. Weakly measured drifts could be the reason. In our own table pairs agree the less, the smaller a drift is beside its error: +0.44, +0.32 and +0.13, where the error alone would give +0.44, +0.37 and +0.13 ([output](../experiments/aeon/weak.txt), exploratory).
+- **Do errors explain the 314 pairs? Not decided.** @GusevV1987 [split both sets](https://github.com/DenisSergeevitch/whales2human/pull/2233#issuecomment-8068058282) by a plan of their own, exploratory. The signs of the two drifts agree by +0.23 in the 217 and +0.08 in the 314. By our weights errors take 0.03 of this gap of 0.14, and the rest, 0.11 (-0.04 to 0.22), may be chance. If clear drifts count more, 0.32 of 0.34 is left (0.11 to 0.55), so errors alone would not do. Where both drifts are clear, an error can hardly turn a sign, and still 75 pairs of the 217 agree by +0.49 and 57 of the 314 by +0.05 (-0.13 to 0.41). **So either these whales share a course less, or some of the tracks are no whales.** The numbers cannot tell which. Two days in Jordan Basin give 60 of the 132 clear pairs. Without that week the two sets still differ.
+- **Where it is weak:** at 85 km inside in 2024 to 2025 and at Wilkinson Basin the drifts do not agree well enough either.
+- **Same day, another recording:** by our way of counting +0.13 of their +0.21 is left, so there too about half or more belongs to the day.
+
+**Rules that stood in the programs only:** a click counts from 11.8 dB above the noise and fits the array within 12%. In a window of 60 s, one every 30 s, a whale has 12 clicks or more and 10 steady intervals, each less than a fifth away from the one before, and clicks closer than 0.12 s count as one. Two whales are 6 degrees apart or more, and a track moves less than 3 degrees from step to step. The error of a drift is multiplied by the root of 2, with at least 0.05 degrees of scatter around the line. [All 9,888 recordings we read](../experiments/aeon/inner-read.csv.gz) are listed now, with the number of whales in each, 1,757 together. In 8,570 it is 0.
 
 ## What a tide looks like
 
