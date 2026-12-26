@@ -827,6 +827,8 @@ to actual and cyclically shifted flags respectively.
 
 ## Vocal preferences
 
+[T-3462 · Can dependence alone change who goes next?](race-ranks/README.md) · [Result](../theories/current/race-ranks.md). The planned 64-bin fit missed by 0.185 points. A finer asymmetric law fits 98/262 and 323/544. Every symmetric law misses the joined rate by at least 9.25 points.
+
 [T-2736 · Returning callers](../theories/current/vocal-preferences.md) · [Plan](vocal-preferences/plan.md) · [Additional checks](vocal-preferences/checks.md)
 
 [#3030 shared-recording follow-up](recheck-returning-caller-recordings/README.md#replay). Use the pinned S01 CSV and S82R workbook. With names reconciled, expect +.27434 on shared recordings and +.28993 on the same full days (22 comparisons, only three margins change). The frozen literal-name result remains reproducible.
