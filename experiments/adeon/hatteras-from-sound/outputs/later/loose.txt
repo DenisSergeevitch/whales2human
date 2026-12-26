@@ -1,0 +1,11 @@
+arrivals a minute | first reading | consecutive rule
+  15 | 0% | 0%
+  20 | 0% | 0%
+  30 | 0% | 0%
+  40 | 7% | 0%
+  60 | 90% | 2%
+  80 | 100% | 15%
+ 100 | 100% | 30%
+ 150 | 100% | 62%
+in the page's table 349 tracks; ten consecutive steady intervals in no window: 1 ; in fewer than half: 6 ; 40 clicks a minute or more 326
+not in it 259 tracks; ten consecutive steady intervals in no window: 60 ; in fewer than half: 87 ; 40 clicks a minute or more 223
