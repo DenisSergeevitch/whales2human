@@ -8,6 +8,8 @@
 
 A *coda* is a short sequence of clicks. Some studies group codas by count alone. Others distinguish rhythms within a count. A and B are labels in recordings. They can pool animals, and the recorder picking up A does not establish that B heard A. Most tests below ask **which coda B made, given a recorded return**. For whether or when B calls, see [pauses](pause-summary.md) and [joint starts](joining-summary.md).
 
+**Does a match last?** A [follow-up to T-3092](retained-count.md) traced the next call too. Of 19 exact matches with follow-up, 15 repeated, 13 of those at five. Only one change could be compared with and without a match in the same section. B went from five to four and repeated four both times. The stricter screen left no matches.
+
 ## Which prediction are you testing?
 
 | Prediction | What the comparison showed | What limits the answer |

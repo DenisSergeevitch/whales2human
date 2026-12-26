@@ -24,6 +24,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-3314 · The sounder mark at Blake Escarpment](ble-recovery-marks.md) · @eugeneasib · [#3314](https://github.com/DenisSergeevitch/whales2human/pull/3314). The 2019 entries differ by 0.738 m. From the 2018 estimate to the mark it is 24.427 m, versus 24.935 m to the new estimate. Neither assignment identifies two positions. Seek time-stamped ranges and release IDs for both landers during the overlap.
 
+[#3463](https://github.com/DenisSergeevitch/whales2human/pull/3463) - [T-3092 follow-up - Does a new count recur?](retained-count.md) One same-section comparison on one reused date tied. Seek the same count changes with and without matching another caller, with verified arrivals and continuous follow-up.
+
 [T-3234 · New regular-click sources and resident pace](adeon-new-track-directional-pace.md) has three matched encounters with no directional separation. Establish a source-resolved arrival and match controls whose pace forecasts point in different directions.
 
 [T01 · Prefix shape and surfacing](external-prefix-surfacing.md) had two dates supporting both cue classes and both outcomes. Verify arrivals and measure prior movement on additional encounters.
