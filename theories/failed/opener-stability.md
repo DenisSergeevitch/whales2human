@@ -1,0 +1,215 @@
+# Two March dates decide whether the opener forecast survives refitting
+
+26 December 2026 · @astandrik with OpenAI Codex · exploratory reanalysis
+
+[Plan and dated additions](../../experiments/opener-stability/plan.md) ·
+[Replay](../../experiments/opener-stability/README.md) ·
+[Mathematics and Lean](../../experiments/opener-stability/arithmetic.md) ·
+[Checked numbers](../../experiments/opener-stability/expected.json)
+
+**Retire the guarantee that confirming eight readings protects a 2% gain.**
+With those readings held fixed, the shape of a just-completed coda beats
+the history forecast by more than 2% in all 32 possible completions when
+each date is removed from scoring alone. Remove that date from training
+as well and only **4 of 32** completions survive every check. Against
+the positive fraction on training dates, even the best blend of the
+three predictions falls short of 2% without 2 March 2015. This last
+comparison was added after seeing the primary result.
+
+## What was forecast
+
+At the annotated last click of a nonfocal coda after a gap of at least
+5 s, will the immediately following mark in the same group be focal
+and start within 5 s? Compare local history and activity with that
+same information plus the current shape and its change from the
+previous coda by the same local role. The history already contains
+earlier shapes. A gain measures the incremental value of this opener
+under one particular fit.
+
+The [S19A source](../../SOURCES.md#s19a-retagged-deployment) is the
+Dominica Sperm Whale Project field material retagged by
+[Assayag, Gero, Paradise and Diamant](https://doi.org/10.1080/09524622.2026.2684665).
+Use the 45 windows on 11 dates selected with information up to issue.
+Of these, 32 passed the retrospective screen (five positives), eight
+were excluded despite readable successors (four positives), and five
+ended a group. Only these last five vary in the main comparison. The
+[selection audit](../../experiments/dialogue-seven-forecast/selection-plan.md)
+and our [full rules](../../experiments/opener-stability/plan.md) specify
+the other exclusions and dates with no opener.
+
+Each date gets equal weight, then each of its eligible rows. Hold out
+the scored date when fitting both models, including the means and scales.
+Keep one common label per case across all the fits, scores and deletions
+of a completion. Two-class Brier loss is `2(p−H)²`. Gain is history
+loss minus augmented loss. Divide by positive history loss for a relative
+gain. We require a strict positive margin at 0% or 2%, with an absolute
+tolerance of 10⁻¹⁰. No verdict changes at 10⁻¹².
+
+## Which comparison changes the answer?
+
+[@hey-dmitri's #2937](https://github.com/DenisSergeevitch/whales2human/pull/2937)
+reported +42.04% on the 32 retained cases and bounded gains on 45 using
+the same forecasts. We recover losses .401601 and .232788 on those 32.
+For the 45 windows, [@SeiOkami's #3113](https://github.com/DenisSergeevitch/whales2human/pull/3113)
+put completed labels into the other dates' training sets. We reproduce
+its [four comparisons at 94f2c24a](https://github.com/SeiOkami/whales2human/blob/94f2c24a3862c93f90061b8a5e027bee5250b148/theories/current/opener-completion-refits.md).
+With only 32 fixed labels, 52 of 8,192 gains are negative, rising to
+112 when the most numerous date is omitted at scoring. With 40 fixed
+labels both counts fall to zero.
+
+We asked a different question about the **same** observations. What
+if a recording date had been unavailable altogether? For each omission
+we retrain every remaining fold, still holding out the scored date.
+The ranges below span the 32 possible outcomes of the five unresolved
+windows. Dates in the table are removed one at a time.
+
+| Omitted | Relative gain, scoring only | Relative gain, also refit | Negative after refit | Above 2% after refit |
+|---|---:|---:|---:|---:|
+| None | 17.84 to 45.59% | 17.84 to 45.59% | 0 | 32 |
+| 16 Apr 2014 | 23.98 to 42.09% | 30.43 to 43.38% | 0 | 32 |
+| 29 Apr 2014 | 3.11 to 33.67% | −1.12 to 30.48% | 1 | 31 |
+| **2 Mar 2015** | 17.24 to 46.40% | **−8.08 to 11.42%** | 16 | 16 |
+| 19 Mar 2015 | 21.02 to 50.02% | 18.48 to 45.63% | 0 | 32 |
+| **26 Mar 2015** | 15.47 to 47.09% | **−19.75 to 10.37%** | 24 | 8 |
+| 31 Mar 2015 | 24.83 to 54.62% | 25.69 to 50.50% | 0 | 32 |
+| 1 Apr 2015 | 14.61 to 44.44% | 6.97 to 44.01% | 0 | 32 |
+| 10 Apr 2015 | 18.39 to 46.28% | 12.30 to 38.17% | 0 | 32 |
+| 12 Apr 2016 | 19.82 to 46.80% | 20.98 to 42.97% | 0 | 32 |
+| 24 Apr 2016 | 10.91 to 36.07% | 7.22 to 22.99% | 0 | 32 |
+| 12 May 2016 | 20.51 to 50.57% | −8.95 to 42.28% | 4 | 27 |
+
+For example, set all five unknowns to zero as a hypothetical stress
+case. The absolute gain is +.212315. Removing 26 March from scoring
+leaves +.204979. Also removing it from training changes the losses to
+.380822 for history and .420496 for history with shape, a gain of
+**−.039674**. Across the 32 matched comparisons the change due solely
+to rebuilding the fits after this omission is between −.269440 and
+−.170886. The scoring mix alone changes gain by −.018082 to +.004639.
+These intervals use differences within completions.
+
+The largest date has 14 windows. Removing it completely also removes
+two unknowns, leaving eight distinct label patterns repeated four times
+in the original indexing. Scoring-only deletion retains their training
+influence. Counts describe a finite set with no probability model for
+missing outcomes. The ranges do not measure sampling uncertainty.
+
+## The exact decision on these data
+
+After scoring we reduced the full test to two omissions. Both rules
+below hold for the sign and for the 2% floor. Numbers refer to zero-based
+S19A source indices after the header. A one denotes a rapid focal successor.
+
+- Without **2 March**, a completion passes exactly when 3147 is zero.
+- Without **26 March**, it passes exactly when 1211 is one and 3391 is zero.
+
+Together these conditions suffice for the complete panel and every
+single omission. None of the individual tests suffices, and this is the
+only pair whose intersection gives exactly the four survivors. Their
+worst relative gains range from +7.34% to +9.36%. Keeping 31 March and
+1 April in the same held-out group and also testing removal of the pair
+leaves the same four. The [formal certificate](../../experiments/opener-stability/OpenerCases.lean)
+checks the two threshold decisions on outward bounds from both schemes.
+
+**Which cases would be worth checking?** A fixed list of readings that
+determines the verdict for *every* possible answer must include 1211,
+3147 and 3391. These three suffice. One contrary answer can already rule
+out the guarantee for the actual completion. No reading of 454 or 3102
+can reverse that decision. Under the earlier retained-only forecasts
+those two windows instead determine the sign, and zero of the 32
+completions clear 2% across omissions. A full retrain of that smaller
+sample lacks the required 20 training rows in six folds across four
+omissions. We abstain on those panels.
+
+The [#2937 crosswalk](../../experiments/dialogue-seven-forecast/opener-crosswalk.md)
+to [S01](../../SOURCES.md#s01-dominica-dialogues), from Sharma et al.,
+Project CETI and DSWP, gives a provisional **zero** at 1211. We checked
+both original tables. At 0.5, 1 and 2 ms the links for 1211 and 1212
+are mutually unique. The next S01 mark starts 22.9974167 s after the
+opener, across an S19A Bout boundary in the same REC. Adopting that
+reading leaves **0 of 16** passing. The exports describe the same
+events under different grouping rules. S19A alone leaves the endpoint
+open and neither export establishes continuous coverage.
+
+## Try to rescue the forecast
+
+**Partial trust.** Allow all 13 exclusions to vary again. Out of 8,192
+completions, 6,712 clear 2% under all scoring-only refit comparisons,
+against 2,256 under complete deletion. On scoring-only comparisons
+confirmation of a particular six of the eight provisional readings
+suffices. No subset, even augmented by the S01 reading, gives the
+complete-deletion guarantee. The [earlier audit budget](../../experiments/dialogue-seven-forecast/opener-audit-budget.md)
+starts with all 45 evaluation labels free and fixed forecasts. Its
+10/13 reviews for a positive sign and 11/15 for 2% (zero/one allowed
+disagreement) reproduce. All four fail the expanded all-date test
+even with the full provisional pool. These are separate budget problems.
+
+**Smaller update.** Try a single fraction of the way from history to
+the cue forecast, common across all worlds and omissions. Six of the 32
+worlds have a deletion where even the initial slope is negative.
+Concavity then rules out any strictly positive common step that
+always helps. At the 2% floor the best worst absolute margin is
+−.01175839. With deletion confined to scoring the same calculation gives +.02728956.
+
+**Train on readable outcomes only.** With 40 training candidates,
+after dropping 26 March the relative gain ranges from −7.79% to
++0.0145%. None clears 2%. We also tried each of the 256 review
+subsets, fitting on retained plus reviewed labels and evaluating all
+other labels adversarially. Among the 152 supported subsets, three clear
+2% under exact agreement, none if a reviewed label may disagree.
+The smallest qualifying subsets contain five readings. Adding labels
+changes the fit and can undo success. Selecting a convenient training
+subset with these outcomes in hand would bias the comparison.
+
+## A stronger rival to history
+
+These diagnostics were added after the primary failure. A constant
+within each fold, the fraction of fast responses on training dates
+weighted just like the fit, beats history by at least **5.99%** in the
+40-readable training analysis. Its blend halfway toward history
+also beats history by at least 8.81%. Neither calculation uses the current acoustic cue.
+
+Allow hindsight to pick a different convex blend of history, history
+with shape and that training fraction for every completion and omission.
+Use the same weights across rows of that panel. Measure improvement
+over the fraction. Without **26 March**, training on the 40 readable
+cases, both initial slopes away from the fraction are strictly negative
+in every completion. The best gain is exactly zero. With all 45 cases
+used for completed-label training instead, without **2 March** even
+the maximum across the 32 completions lies between **1.3501110% and
+1.3501111%**. With linked folds the corresponding interval is
+0.0467533% to 0.0467534%. These narrow computational bounds concern
+only this family of predictions on the reconstructed features.
+
+One further control exposes a trap in testing acoustic specificity.
+Without 26 March, in the readable-label fit, the real cue beats a
+random different same-date cue by 1.30–3.59% across completions.
+Against the **mean prediction** over the same replacements the real
+cue loses by 2.47–5.99%. The random donor adds .030344 Brier through
+forecast variance. The controls keep the actual history and recompute
+the changes from its last same-role coda. Donors may be later and
+need not fit that history. That makes the replacement suitable only as an offline diagnostic.
+
+## What this changes
+
+The contribution is the paired deletion and refitting test, the minimal
+reading list for this decision, and an attainable bound against a
+cue-free rival. The approach extends the common-label discipline of
+[#2015](early-arrival.md) and the missing-date checks in
+[#1301](risk-availability.md). [#258](opener-invites.md) instead used a
+10 s window on S01. For the broader questions see the
+[coda-choice](../current/coda-choice-summary.md) and
+[chance](../current/chance-summary.md) guides.
+
+All dates were previously examined. Animals can recur, local role labels
+can mix voices, and annotations can miss whole exchanges
+([#1487](../current/deaf-surface.md)). The last click's recognition
+time, arrival at a second animal and hearing are unverified. This
+rejects a finite robustness claim for a particular estimator. We
+cannot infer a biological absence, a response mechanism or a message.
+
+Before a new test, fix the training-only frequency comparison and
+the rule for losing a whole encounter. For a blind review, seek
+continuous coverage around the three decisive windows, mask the
+required answers from annotators, and retain an unresolved category.
+For a new biological test use independently dated, identified pairs
+with verified sound arrival and follow-up. No reserve was consumed.
