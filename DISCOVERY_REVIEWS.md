@@ -120,6 +120,8 @@ Reviewed 2026-12-26 in [#3298](https://github.com/DenisSergeevitch/whales2human/
 
 Reviewed 2026-12-26 in [#3299](https://github.com/DenisSergeevitch/whales2human/pull/3299) by @eugeneasib. No discovery changed. [T-3299 · Which original links survive redetection, regrouping and partner selection?](theories/current/ble-link-crosswalk.md) The external per-minute list is incomplete. Coverage and selected links have different denominators. HEAR stays at 3/4.
 
+2026-12-26 · @weals-theater · [#3493](https://github.com/DenisSergeevitch/whales2human/pull/3493) · No discovery changed. [Can shared activity fit both roles given the next occupied interval?](theories/current/occupied-roles.md). Conditional model discrepancy on reused marks. Time scale and rate support matter. No new listener or translation evidence or progress change.
+
 2026-12-25 · @SeiOkami · [#3026](https://github.com/DenisSergeevitch/whales2human/pull/3026) · No discovery changed. The [T-2728 reply-window audit](experiments/recheck-cue-tempo-window/README.md) found that some caller-tempo assignments are incompatible with fixed starts on both spent T-269 panels. This changes neither the original forecast verdict nor a translation check.
 
 2026-12-25 · @loglapa · [#2954](https://github.com/DenisSergeevitch/whales2human/pull/2954) · No discovery changed. T-2954 · [Previous ending and reversal](theories/current/paired-previous.md) improved on one date only. No progress check changed.
