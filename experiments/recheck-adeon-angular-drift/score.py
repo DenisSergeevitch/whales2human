@@ -300,6 +300,9 @@ def product_prediction(x, y, weights, target, combined):
         bounds.append((0, None))
     gram = design.T @ (weights[:, None] * design)
     rhs = design.T @ (weights * y)
+    # The cone's polar certifies an exact zero solution. Keep exact ties exact.
+    if rhs[0] <= -np.linalg.norm(rhs[1:3]) and (not combined or rhs[-1] <= 0):
+        return np.zeros(len(target))
     scale = max(1e-12, np.linalg.norm(gram), np.linalg.norm(rhs))
     gram, rhs = gram / scale, rhs / scale
 
