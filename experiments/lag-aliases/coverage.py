@@ -51,6 +51,14 @@ def main():
                 bridge = 10 * (delays[j] - delays[i])
             row.update(measure(x, y, bridge))
             verify.check_pair(x, y, (name, i, j))
+            if row["flag"]:
+                # Show every winning band after the specific witnessed deletion.
+                idx = row["index"]
+                side = row["removed"]
+                _, fits = verify.sweep(x, y)
+                n, spans = fits[side, idx]
+                print(name, i, j, "drop", side, idx, "at", (x if side == "A" else y)[idx],
+                      "best", n, "intervals", spans, "ticks")
             group["flag"] += row["flag"]
             group["certified"] += row["certified"]
             group["deletions"] += len(x) + len(y)

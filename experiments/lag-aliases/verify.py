@@ -125,11 +125,10 @@ def verify():
             require((part["choices"], part["link_flags"], part["rival_flags"]) ==
                     (len(flags), sum(x for x, _ in flags), sum(y for _, y in flags)), day)
         print(name, len(choices), "choices,", len(rows), "pairs,", probes, "single deletions OK")
-    if output.exists():
-        with output.open(encoding="ascii", newline="") as f:
-            require(list(csv.DictReader(f)) == [{k: str(v) for k, v in r.items()} for r in saved],
-                    "Stale cases.csv")
-        print("cases.csv OK")
+    with output.open(encoding="ascii", newline="") as f:
+        require(list(csv.DictReader(f)) == [{k: str(v) for k, v in r.items()} for r in saved],
+                "Stale cases.csv")
+    print("cases.csv OK")
 
 
 if __name__ == "__main__":
