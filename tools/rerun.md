@@ -36,7 +36,7 @@ python3 tools/rerun.py show "$WORK" myfix part-of-a-name
 ## How it works
 
 - **No program is changed, and no reading function either.** Each audit so far had a wrapper around `loadmat` or `open`. Here the program gets another input folder, so it does not matter how it reads.
-- **Checks of a hash or a size pass.** Most programs here refuse an input whose SHA-256 is not the published one, and some compare its size. For a corrected file `hashlib` and `os.stat` answer with the values of the published one.
+- **Checks of a hash or a size pass.** Most programs here refuse an input whose SHA-256 is not the published one, and some compare its size. For a corrected file `hashlib` and `os.stat` answer with the values of the published one. On Python 3.14 and later this did not work for `os.stat` until 26 December 2026: a program that asked whether a corrected file is a file, or how large it is, broke off and stood in the table under `stops`. If you ran it there, run those commands again.
 - **What was opened is noted, not guessed.** The column `opened` of the table names the inputs that each command opened. A step that reads the output of an earlier step counts too.
 - **On macOS** the programs have no network, cannot write outside their own folder and cannot read keys. **Elsewhere nothing holds them.** The tool then stops unless you add `--unfenced`. Use a container for that.
 
