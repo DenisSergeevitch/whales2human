@@ -1,0 +1,56 @@
+BLE sensor 0 coverage True
+BLE sensor 1 coverage True
+SAV sensor 0 coverage True
+SAV sensor 1 coverage True
+151956 complete 59
+153956 complete 107
+primary
+missing weak 0 0
+early later first last stable 59 107 54 53 107
+common later median absolute bearing error deg 4.600
+model early_raw offset later_raw later_cal first_cal last_cal delta_ms
+uniform 1.217 -1.217 2.254 3.444 3.671 2.717 0.000
+BLE 1.708 -1.708 1.447 3.100 3.548 1.622 -9.344
+SAV 1.458 -1.458 1.864 3.308 3.625 2.178 0.306
+reversed 0.749 -0.748 3.064 3.779 3.767 3.870 -9.344
+gain later first last +0.344 +0.122 +1.095 specific True pass False
+strong
+missing weak 0 7
+early later first last stable 59 100 47 53 100
+common later median absolute bearing error deg 4.520
+model early_raw offset later_raw later_cal first_cal last_cal delta_ms
+uniform 1.217 -1.217 2.217 3.403 3.640 2.717 0.000
+BLE 1.708 -1.708 1.388 3.011 3.518 1.622 -9.703
+SAV 1.458 -1.458 1.840 3.284 3.613 2.178 0.309
+reversed 0.749 -0.748 3.035 3.771 3.755 3.870 -9.703
+gain later first last +0.392 +0.122 +1.095 specific True pass False
+clock0
+missing weak 0 0
+early later first last stable 59 107 54 53 107
+common later median absolute bearing error deg 3.911
+model early_raw offset later_raw later_cal first_cal last_cal delta_ms
+uniform 1.837 -1.837 2.731 4.418 4.712 4.024 0.000
+BLE 2.383 -2.383 1.986 4.240 4.554 2.955 -9.483
+SAV 2.125 -2.125 2.446 4.335 4.694 3.572 0.307
+reversed 1.280 -1.280 3.701 4.963 4.748 5.058 -9.483
+gain later first last +0.178 +0.158 +1.069 specific True pass False
+clock17
+missing weak 0 0
+early later first last stable 59 107 54 53 107
+common later median absolute bearing error deg 5.201
+model early_raw offset later_raw later_cal first_cal last_cal delta_ms
+uniform 0.607 -0.607 1.152 1.760 2.917 1.197 0.000
+BLE 1.123 -1.123 1.359 1.371 2.839 0.511 -9.150
+SAV 0.849 -0.849 0.817 1.607 2.892 0.592 0.306
+reversed 0.461 -0.182 2.201 2.383 3.031 2.207 -9.150
+gain later first last +0.388 +0.078 +0.686 specific True pass False
+sensor1
+missing weak 0 0
+early later first last stable 59 107 54 53 107
+common later median absolute bearing error deg 4.600
+model early_raw offset later_raw later_cal first_cal last_cal delta_ms
+uniform 1.217 -1.217 2.254 3.444 3.671 2.717 0.000
+BLE 1.708 -1.708 1.447 3.100 3.548 1.622 -9.346
+SAV 1.458 -1.458 1.864 3.308 3.625 2.178 0.304
+reversed 0.749 -0.748 3.063 3.779 3.767 3.870 -9.346
+gain later first last +0.344 +0.122 +1.095 specific True pass False
