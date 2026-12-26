@@ -16,6 +16,7 @@ coda_1261,theories/current/coda-1261.md,2,a number moves,,19,9,70
 coda_1386,theories/failed/coda-1386.md,2,only counts move,,0,0,59
 coda_1433,theories/failed/coda-1433.md,2,a number moves,,1,0,67
 coda_ensemble,theories/failed/coda-ensemble.md,2,only counts move,,0,4,94
+coda_order_reversibility,theories/current/coda-order-reversibility.md,2,a number moves,sign,56,8,644
 count_rhythm,theories/current/count-rhythm.md,3,nothing changes,,0,0,0
 cross-ocean-coda-adjacent-gap-corr,theories/current/cross-ocean-coda-adjacent-gap-corr.md,2,a number moves,,9,1,63
 cross-ocean-coda-interior-vs-edge-var,theories/failed/cross-ocean-coda-interior-vs-edge-var.md,3,a number moves,,2,5,76
@@ -74,7 +75,7 @@ recheck-disjoint-coda-tilt,experiments/recheck-disjoint-coda-tilt/README.md theo
 remote_endings,theories/current/remote-endings.md,2,only counts move,,0,1,97
 residual-profile-tempo-coupling,theories/failed/residual-profile-tempo-coupling.md,2,a number moves,sign,35,1,118
 reversed-forms,theories/failed/reversed-forms.md,2,a number moves,,4,1,6
-rhythm-universals,experiments/rhythm-universals/README.md theories/current/rhythm-universals.md,4,only counts move,,0,1,82
+rhythm-universals,experiments/rhythm-universals/README.md theories/current/rhythm-universals.md,5,a number moves,,6,1,91
 session-rhythm-trough,experiments/session-rhythm-trough/README.md theories/current/rhythm-universals.md,2,only counts move,,0,0,88
 session-trend,experiments/session-trend/README.md theories/failed/session-trend.md,5,only counts move,,0,0,76
 shared,theories/current/shared-order.md,1,only counts move,,0,0,43

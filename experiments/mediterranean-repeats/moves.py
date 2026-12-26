@@ -5,7 +5,8 @@
 For every command it pairs the numbers of the two outputs, line by line. A number on a page that names the program moves if
 it equals an output in the digits given there (also times 100 or 1000, or with the other sign), and no equal output keeps those digits.
 A count, a number without a point, has to equal a count.
-MOVES.csv has one row for each such number. "several" means that outputs with different new values fit it, then the closest is given.
+MOVES.csv has one row for each such number. "several" means that outputs with different new values fit it. Then the output closest to
+the number is given, and of equally close ones the lowest new value.
 STUDIES.csv has one row for each study, with the class of the plan. "Only counts move" also stands for digits that no page gives. Read a row before you trust it: a short number can fit an output by chance.
 """
 import bisect
@@ -56,7 +57,7 @@ def couples(a, b):
 
 
 def moved(token, pairs, old):
-    """None: no output fits. (): it stays. Else the new values that fit, the closest first."""
+    """None: no output fits. (): it stays. Else the new values that fit: the closest output first, of equals the lowest."""
     digits = len(token.partition(".")[2])
     x, half, new = value(token), .5000001 * 10 ** -digits, []
     whole = "." not in token                                         # a count: it fits only the same count

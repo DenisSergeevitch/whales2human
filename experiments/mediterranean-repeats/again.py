@@ -176,6 +176,7 @@ if __name__ == "__main__":
         sys.exit(names_again.child())
     if sys.argv[1:2] == ["tables"] and len(sys.argv) == 4:
         sys.exit(tables(sys.argv[2], sys.argv[3]))
+    rerun.chosen, rerun.blocks, rerun.run_block = chosen, blocks, fewer              # rerun.py looks for the commands with these too, so `collect` needs them as well
     if sys.argv[1:2] == ["collect"] and len(sys.argv) > 3:
         sys.exit(collect(sys.argv[2], sys.argv[3:]))
     if len(sys.argv) < 2 or sys.argv[1] not in ("list", "run", "table", "show"):
@@ -190,5 +191,4 @@ if __name__ == "__main__":
     if sys.argv[1] == "run":
         names_again.WORK = str(Path(sys.argv[2]).resolve()) + "/"
         threading.Thread(target=names_again.guard, kwargs=dict(limit=900), daemon=True).start()
-    rerun.chosen, rerun.blocks, rerun.run_block = chosen, blocks, fewer
     rerun.main()
