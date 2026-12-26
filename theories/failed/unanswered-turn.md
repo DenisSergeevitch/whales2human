@@ -104,10 +104,11 @@ output are unchanged, and the frozen result is still the result of the plan.
 | Criteria met | none | (c), by 0.06% | (c), by 1.0% | **none** |
 | Verdict | not supported | not supported | not supported | **not supported** |
 
-- **Criterion (c) is no result in any column.** It is met only while one of the two errors stays in. The pooled error
-  is nearly all from 2015-03-31, the only date with moments deeper than 20 m. With both corrected, the rival is 3.5 times
-  worse than a plain average of the other dates' turns on 2014-04-29, 1.3 times on 2015-03-19 and 230 times on
-  2015-03-31 (912 times with the cue). With the hour alone it is 1.5, 7.4 (9.1 with the cue) and 3,670 times worse.
+- **Criterion (c) is no result in any column.** In this table it is met only when one of the two errors is corrected and
+  the other left in. The pooled error is nearly all from 2015-03-31, the only date with moments deeper than 20 m. With both
+  corrected, the error of the rival is 3.5 times that of a plain average of the other dates' turns on 2014-04-29, 1.3 times
+  on 2015-03-19 and 230 times on 2015-03-31 (912 times with the cue). With the hour alone it is 1.5, 7.4 (9.1 with the
+  cue) and 3,672 times.
 - **Which tag is early.** The codas that both tags recorded show a difference of one hour inside the 078 and the 090
   pair, not which tag is wrong. That 078a and 090b are the early ones follows from the photographs of T-2023, where 078c
   and 090a fit the camera as written and 090b only with an hour added. 078a has no fit of its own there. The verdict is
