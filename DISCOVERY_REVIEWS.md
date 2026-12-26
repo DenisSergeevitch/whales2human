@@ -3873,6 +3873,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 in [#1233](https://github.com/DenisSergeevitch/whales2human/pull/1233). No discovery changed. [A feeding buzz beat a substitute from an earlier dive](theories/current/buzz-dive-swap.md) on three of four reused pairs, but B's activity already differed before the cue and 27 of 81 clock settings erased the gain. No listener check or progress change.*
 
+*Reviewed 2026-12-26 in [#3432](https://github.com/DenisSergeevitch/whales2human/pull/3432) by @ERuban. No discovery changed. Neither [the caller's old beat nor a restarted one](theories/failed/grid-or-reset.md) forecast the next voice better than its own recent timing. No progress check changed.*
+
 *2026-12-22 · @Nafarion · [#1260](https://github.com/DenisSergeevitch/whales2human/pull/1260). No discovery changed. [Two edges of a gap](theories/failed/quiet-clock.md) showed only small excesses over local timing controls. A common clock lost to sharing the period alone. W03 and listener evidence remain unchanged.*
 
 

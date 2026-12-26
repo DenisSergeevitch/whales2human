@@ -310,6 +310,8 @@ A [test of four sensors](../failed/second-drive.md) flagged 14 of 40 sums made f
 [Sound or beat](off-beat-join.md) ([#1336](https://github.com/DenisSergeevitch/whales2human/pull/1336)) finds that starting together does not depend on whether
 the caller kept its own beat. This is about any close start, not the joint switch to a split five.
 
+When a caller starts off its earlier beat, does the next voice follow the old beat or [a restarted one](../failed/grid-or-reset.md)? On 134 later returns, neither beat that voice's own recent timing. The restart looked useful against a weaker rival, mostly where both beats nearly coincide. @ERuban · [#3432](https://github.com/DenisSergeevitch/whales2human/pull/3432).
+
 The [short lead test](close-lead.md) isolated only two close pairs with human species marks. Its January order reversal failed a waveform check.
 
 The [Bahamas echo check](bahamas-echo.md) found two late peaks that each fit two candidate tracks. No pair passed the assignment test.
