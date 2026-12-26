@@ -43708,6 +43708,14 @@ Expect an empty diff. The first block drops near copies. The known pilot gives 5
 
 Case lines list mode, year, area, clan, start date, anchor count and code, test date, target count and code, number of alternative forms and absolute log errors. Pair lines aggregate cases. Gain lines give control number, control minus first error, ranges on omitting each area then each clan, and paired area percentile bounds. Dates list the eligible calendar dates for each area, year and clan. The two programs use separate readers and calculate errors from log ratios and direct log predictions respectively.
 
+## The Gulf pages read again
+
+[Page](gulf-mended/README.md) with its own replay. It corrects the numbers of [T-2871](../theories/failed/gulf-fast-start.md), [T-2886](../theories/failed/after-a-call.md) and [T-2891](../discoveries/echo-and-waves.md) after a fault in their click finder. The outputs read again stand in [gulf-fast-start](gulf-mended/gulf-fast-start), [after-a-call](gulf-mended/after-a-call) and [echo-and-waves](gulf-mended/echo-and-waves) under the names of the published ones, so `diff` shows every change.
+
+```sh
+diff -r experiments/echo-and-waves experiments/gulf-mended/echo-and-waves | grep -v "^Only in"
+```
+
 ## May onset join
 
 [T-493](../theories/current/may-join.md) · [plan](may-join-plan.md). Inputs: the 27 launch [S04](../SOURCES.md#s04-may-recordings) worksheets in `$D/S04` (checked against [inputs.sha256](inputs.sha256)), plus sw140b 19, 21 and 26 read **for the cross-view wearer-credit screen only** (checked against [sensor-shape.sha256](sensor-shape.sha256); never scored) and the [S19A](../SOURCES.md#s19a-retagged-deployment) table in `$D/S19A/` (`Tag` and `Date` only, to check the day-of-year date convention). Both scripts need `xlrd==2.0.2` and otherwise use only the standard library. Tested with Python 3.12.

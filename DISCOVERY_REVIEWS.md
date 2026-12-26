@@ -2855,6 +2855,8 @@ Reviewed 2026-12-26 in [#3249](https://github.com/DenisSergeevitch/whales2human/
 
 *Reviewed 2026-12-24 in [#2542](https://github.com/DenisSergeevitch/whales2human/pull/2542). No discovery changed. [T-2542](theories/failed/id-audiorhythmsearch.md) The template fails the recovery test. Recorded names are unverified.*
 
+*Reviewed 2026-12-26 in [#3248](https://github.com/DenisSergeevitch/whales2human/pull/3248) by @Tenischev. **The numbers of one finding corrected,** none added or withdrawn, the progress bar unchanged. [Three pages on the Gulf of Mexico](experiments/gulf-mended/README.md) were read again after a fault in their click finder. [T-2891](discoveries/echo-and-waves.md) now has +0.65 with the wind (0.45 to 0.79, published +0.66) and +0.79 with the height of the waves (0.67 to 0.87, published +0.78). In the row of [W02](discoveries/dive.md) the Gulf has 4 of 46 fast callers on their way down (published 5 of 45) and 2 of 15 slower ones. Both rows of the README have the corrected numbers and link the recount. The verdicts of [T-2871](theories/failed/gulf-fast-start.md) and [T-2886](theories/failed/after-a-call.md) stand. The listeners of T-2886 are lines of echoes. With near lines left out, as a conservative check, still no answer is seen, and how many single whales listen stays open.*
+
 *Reviewed 2026-12-22 in [#1535](https://github.com/DenisSergeevitch/whales2human/pull/1535). No discovery changed. [T-1535](theories/failed/id-outsiders.md) The 10% limit failed on conditionally linked clips.*
 
 *Reviewed 2026-12-23 in [#2131](https://github.com/DenisSergeevitch/whales2human/pull/2131). No discovery changed. [T-2131](theories/failed/id-daycontext.md) Across the expanded panel the gain came entirely from March 3.*
