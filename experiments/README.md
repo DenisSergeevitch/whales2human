@@ -11,8 +11,6 @@
 
 [T-2934 · Hawaiian pulse spacing when rhythm favors the rival](recheck-hawaii-age-matched-pattern/README.md) · [Report](../theories/current/hawaii-age-matched-pattern.md). Expect 23/30 pulse choices versus 16/30 recency and insufficient field coverage.
 
-[T-3327 · Do timing and pulse spacing share a displaced mark?](../theories/current/pulse-anchor.md) · [Replay](pulse-anchor/README.md). Check local lag changes, spacing ratios and how two unusual links affect later ranks.
-
 [T-2389 · Lone controls shared by simultaneous hunters](../discoveries/company-identity.md) · [Plan](recheck-company-identity/plan.md). Two offline count replays and a post hoc score replay from pinned S-AEON derived tables. Expect 365 of 407 matches after abstention and both acoustic intervals within the original limits.
 
 [T-2399 · Return versus projected beat](../theories/failed/return-clock-profile.md#replay) · [Frozen plan](recheck-return-clock-profile/plan.md). On 497 marked returns, alignment by the marked start gains over the projected beat after the return, but the gain is larger before the return on later dates. Replay needs the pinned S19A CSV and ten S06 v2 MATs.
@@ -80,6 +78,8 @@ Both commands report 605 joint dives, 205 dorsal clusters, five frozen dorsal op
 [T-3103 · When a companion's recorded hunt is identifiable](../theories/failed/long-stay-cue-availability.md#replay) · Replay on pinned S429C clall.txt. Expect 16 vs 9.96 first-click hits and 6 vs 5.53 prefix-confirmed hits across 69 rows. The review replay checks all ten lost-hit lead times, the focal depth range, the original one-minute exclusion and both 95% encounter ranges.
 
 [T-3105 · Conditional forecast of detected activity clustering](../theories/failed/slow-click-activity-clustering.md#replay) · [Plan](recheck-slow-click-activity-clustering/plan.md) · [Aggregate result](recheck-slow-click-activity-clustering/result.json). Replay via the nine pinned T-2038 derived tables in Git. Expect Brier loss 0.255313 vs 0.260500 on 337 informative test cases.
+
+[T-3327 · Do timing and pulse spacing share a displaced mark?](../theories/current/pulse-anchor.md) · [Replay](pulse-anchor/README.md). Check local lag changes, spacing ratios and how two unusual links affect later ranks.
 
 [T-2868 follow-up · Preceding companion turn](../theories/current/prior-companion-turn.md#replay) · [Frozen plan](recheck-prior-companion-turn/plan.md) · [Aggregate output](recheck-prior-companion-turn/result.json). Replay the six pinned S06 v2 files and recount 66 outcome-covered, 50 matched and 46 trio forecasts.
 
