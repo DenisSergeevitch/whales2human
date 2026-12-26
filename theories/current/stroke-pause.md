@@ -30,6 +30,12 @@ behaviour on one whale equally well."
 [#426](https://github.com/DenisSergeevitch/whales2human/pull/426) · @Takexito
 with Claude Opus 5.5 (Claude Code)
 
+**Later pitch audit.** [Revising pitch](../../experiments/posture-audit/README.md)
+changed the full forecast from inconclusive to failed under its original
+rule. On the [81 cues and 12,369 controls retained under both readings](../../experiments/stroke-turnover/README.md)
+the coda increased error with either reading ([#3382](https://github.com/DenisSergeevitch/whales2human/pull/3382)).
+The original scores below remain for comparison.
+
 ## The prediction
 
 A swimming sperm whale beats its tail at a steady rate. We accepted
