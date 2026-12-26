@@ -5,9 +5,9 @@
 - **Frozen plan:** [`experiments/s429c-dive-duration-vs-bottom-pace/plan.md`](../../experiments/s429c-dive-duration-vs-bottom-pace/plan.md) (committed and pushed at `46149089f` before scoring)
 - **Verdict:** **`NOT_SUPPORTED`** — across `67` listed `S429C` tags with `>= 6` qualifying deep dives (`693` dives across `6` regions; Delaware had `0` tags reaching `>= 6` dives), within-whale partial OLS `mean_ln_ici_bot ~ ln_dive_dur` given `max_dive_z_km` is centered on zero (`P1: b_tag = -0.0102`, `33/67` positive, `p_tag = 0.7611`, `p_shift = 0.8044`, 95% CI `[-0.0757, +0.0530]`), with null bivariate OLS (`G1: +0.0152`, `p_tag = 0.6743`), null Spearman `rho` (`G2: +0.0139`, `p_tag = 0.7869`), and null all-tags partial OLS (`G3: -0.0032`, `p_tag = 0.9015`).
 
-## 1. Motivation and Scope
+## 1. Motivation, Prior Work, and Scope
 
-If sperm whales modulate their bottom-phase echolocation search pace in longer foraging dives (e.g., slowing down during longer dives to conserve effort or speeding up in richer patches that keep the whale at depth longer), `mean_ln_ici_bot` would covary systematically with `ln(dive_dur)` (first-to-last click duration) within the same whale beyond `max_dive_z_km`.
+Merged track [T-1926](click-budget.md) ([#1926](https://github.com/DenisSergeevitch/whales2human/pull/1926)) already examined the relation between hunt length and click gap within tags on this same `S429C` table with greatest depth removed (`+0.22`, `-0.08` to `+0.53` on listed tags; `+0.40`, `0.19` to `0.72` off Dominica). Our test reuses the same `S429C` archive and differs by pairing total acoustic dive duration (`ln(dive_dur)`, first-to-last click span) specifically against **bottom-phase** regular search-click pace (`mean_ln_ici_bot` on strictly consecutive `usual()` intervals at `z >= 0.75 * max_dive_z`), requiring `>= 6` deep dives per tag and evaluating an equal-tag partial OLS slope (`mean_ln_ici_bot ~ ln_dive_dur` given `max_dive_z_km`) with circular-shift `p_shift`.
 
 ## 2. Dataset, Filtering, and Verification
 
@@ -39,5 +39,5 @@ If sperm whales modulate their bottom-phase echolocation search pace in longer f
 
 ## 4. What to Preserve
 
-- Within a single whale, bottom-phase regular search-click pace (`mean_ln_ici_bot`) does not covary systematically with click-record dive duration (`ln dive_dur`) beyond maximum dive depth (`b_tag = -0.0102`, `33/67` positive, 95% CI `[-0.0757, +0.0530]`, excluding effects larger than ~`±5%` per doubling of dive duration).
+- Averaged across the `67` qualifying listed tags, **no systematic average slope was shown** between bottom-phase regular search-click pace (`mean_ln_ici_bot`) and click-record dive duration (`ln dive_dur`) beyond maximum dive depth (`b_tag = -0.0102`, `33/67` positive, 95% CI `[-0.0757, +0.0530]`). Because the 95% CI still contains the plan's `±0.05` meaningful-effect threshold in both directions (and reflects an average over tags rather than every individual whale), modest slopes of either sign remain open.
 - Note that `dive_dur` here is first-to-last click span rather than full submerged submergence time (surface-to-surface); testing true breath-hold duration vs. click pace requires continuous surface-to-surface pressure records.
