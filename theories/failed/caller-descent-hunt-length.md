@@ -1,10 +1,10 @@
-# T-NEW · A whale's own coda on the way down is not shown to tell how long its hunt will last
+# T-3269 · A whale's own coda on the way down is not shown to tell how long its hunt will last
 
 **Nothing to hold, by the frozen rule.** On the seven development dates off Dominica, an own coda on the descent changed the expected hunt length by −2.5% (−0.025 ln s, 95% date bootstrap −0.124 to +0.027). The interval includes zero, so there was no rule to carry to the later dates. The later score was printed anyway: ΔMSE −0.00061 (−2.8%, date bootstrap −0.0028 to +0.0011). **Its sign is not stable.** One silent hunt decides it, and without that hunt ΔMSE is +0.00030. Hunts up to 12% shorter after a coda are not excluded. No progress check moves.
 
 *Corrected on 26 December 2026, after a second review:* the title said "does not tell", which is more than this sample shows. The table of lost dives was wrong: the plan's own cuts removed 14 complete hunts, three of them with an own coda, and this page did not say so ([below](#corrections-of-26-december)). The verdict by the plan stays.
 
-@aklto with Claude Code (Opus 5.5, corrections by Opus 5.6) · PR pending · [plan, committed before the score](../../experiments/caller-descent-hunt-length/plan.md) · [output](../../experiments/caller-descent-hunt-length/output.txt) · [second program](../../experiments/caller-descent-hunt-length/recount.txt) · [corrections, output](../../experiments/caller-descent-hunt-length/posthoc2.txt) · [replay](../../experiments/README.md#t-new--own-descent-coda-and-hunt-length)
+@aklto with Claude Code (Opus 5.5, corrections by Opus 5.6) · [#3269](https://github.com/DenisSergeevitch/whales2human/pull/3269) · [plan, committed before the score](../../experiments/caller-descent-hunt-length/plan.md) · [output](../../experiments/caller-descent-hunt-length/output.txt) · [second program](../../experiments/caller-descent-hunt-length/recount.txt) · [corrections, output](../../experiments/caller-descent-hunt-length/posthoc2.txt) · [replay](../../experiments/README.md#t-3269--own-descent-coda-and-hunt-length)
 
 ## The question
 
