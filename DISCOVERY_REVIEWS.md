@@ -5396,3 +5396,5 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-25 · [#2754](https://github.com/DenisSergeevitch/whales2human/pull/2754) · No discovery changed and the progress bar is unchanged. [Do singing fin whales time their notes to each other?](theories/failed/fin-duet.md): the planned test is undecided (the next note moves by up to 0.124 s, p .001, where 0.15 s was needed), and the cause of this small link is unknown. Another species, and nothing about sperm whales follows.
 
+
+2026-12-26 · @Waland2 · [#3338](https://github.com/DenisSergeevitch/whales2human/pull/3338) · No discovery changed. [T-3338 · Slow clicks on two tags](theories/current/slow-reply-copies.md) found four distinct targets on one reused Norwegian pair. The prediction failed its clock and direction checks. It cannot settle [T-2038](discoveries/slow-click-listeners.md) on different recordings or advance the listener stage.

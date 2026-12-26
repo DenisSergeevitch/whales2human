@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-3338 · Slow-click replies or copies](slow-reply-copies/README.md) · [Preserved plan](slow-reply-copies/plan.md) · [Result](../theories/current/slow-reply-copies.md). Replay the two Norwegian tag lists and prior depths. Expect 86 matched cues and four distinct targets. A separate recount tests all 365 single omissions.
+
 [T-2256 · Search-click phase after a coda](../theories/current/coda-search-phase.md#replay) · [Frozen plan](recheck-coda-search-phase/plan.md). Rebuild the four spent Hawaiian click tables from pinned blobs. Expect 26 eligible opportunities, one matched shift and zero scorable interrupted pairs.
 
 [T-1443 · Three-way wearer-form audit](recheck-wearer-repertoire/README.md) · [Frozen plan](recheck-wearer-repertoire/plan.md) · Reconstruct the original 145 corrected returns and the only eligible three-way comparison with two standard-library replays.
