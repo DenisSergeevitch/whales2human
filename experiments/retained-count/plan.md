@@ -106,3 +106,15 @@ propagation, attachment, missing calls and shared behavior remain open.
 Run `python -I experiments/retained-count/run.py DATA --cases` with
 `retag.csv`, `dialogues.csv`, `pairs.csv` in DATA. Independently recount
 the key cases from source lines before reporting.
+
+## After scoring - 26 December 2026
+
+The primary contrast was 1/1 versus 1/1. The strict screen first rejected
+two non-five matches for their view and one for missing intervals. On
+inspecting these three locators and the paired control, other marked
+starts were visible too. To see whether the view choice is essential,
+also report the two existing order checks alone, across all eligible
+changes, ignoring quality and tag exclusions. Require A start > P end
+and no other-role start in (A start, R start). Show the two failures
+separately, allowing overlap. This post hoc diagnostic changes no primary
+comparison. It uses complete annotations and cannot verify hearing.
