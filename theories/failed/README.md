@@ -6,6 +6,7 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 
 | Claim we set aside | What defeated it | What to preserve |
 | --- | --- | --- |
+| [T-3374 · Regular 38 kHz pulses add five click marks per hundred off Monterey](monterey-ping.md) | 1/596 on schedule and 0/1,192 at comparison times across 26 dates. | The alternating schedule caught 596/596 high peaks. Check busy minutes against transmission logs. |
 | [T-3000 · Equal weight for each return period](return-period-weights.md) | The joint gain fell from +0.278760 to +0.172931 bits per 1,000 ticks, a 38% reduction against the planned 50%. Binary deep-departure gain was negative under both weights. | One return period supplied most of the tick-weighted gain. Predeclare the opportunity unit on new encounters with verified call arrivals. |
 | [T-1539 · The Hawaii gate rejects more candidates during other-species marks](hawaii-co-detection-gate.md) | 10/32 versus 9/23 in supported directions, −13.7 points with equal encounter weight. The planned positive contrast failed. | Only offsets supported a comparison. Keep candidate generation and gate rejection separate and obtain true coda labels before measuring recall. |
 | [T-2856 · Mauritius sender labels from recent optical positions](mauritius-sender.md) | Direction recovered 174/275 labels and timing 187/275 in four scenes on one spent date, with 47 versus 60 disagreement wins. | Recovering adjudicated labels is an annotation audit. Seek independent identities, verified direct arrivals and fixed-time optical tracks. |

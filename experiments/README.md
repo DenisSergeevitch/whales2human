@@ -50356,6 +50356,8 @@ Context and Risk on phone 4. Smaller is better.
 
 ## Codas in Monterey samples
 
+[T-3374 · Do regular high pulses enter the click list?](monterey-ping/README.md) · Two frozen plans, original WAV ranges, per-beat counts and a separate recount on 87 dates.
+
 [Results](../theories/failed/monterey-codas.md) · [search](monterey-codas/search.py) ·
 [first search, which was blind](monterey-codas/first_search.py) ·
 [1,389 MBARI keys & offsets (all 1,325 4–49 click + 64 busy flagged)](monterey-codas/sample_windows.csv) ·
